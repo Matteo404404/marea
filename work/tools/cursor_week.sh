@@ -5,7 +5,7 @@
 # PROMPT_FILE=file runs that prompt instead. Output goes to work/tools/logs/week-FIRST-LAST.log; the reviewer checks every
 # lesson afterwards, as for any writer.
 set -euo pipefail
-REPO=$(cd "$(dirname "$0")/../.." && pwd)  # the repository root
+REPO=$(cd "$(dirname "$0")/../.." && pwd -P)  # the repository root
 A=$1; B=$2; MODEL=${3:-grok-4.7-medium}
 mkdir -p "$REPO/work/tools/logs"
 printf -v FA "%03d" "$A"; printf -v FB "%03d" "$B"
