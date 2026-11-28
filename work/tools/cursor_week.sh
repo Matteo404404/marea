@@ -10,7 +10,18 @@ A=$1; B=$2; MODEL=${3:-grok-4.7-medium}
 mkdir -p "$REPO/work/tools/logs"
 printf -v FA "%03d" "$A"; printf -v FB "%03d" "$B"
 PREV=$((A - 7)); printf -v FP "%03d" "$PREV"; printf -v FPE "%03d" $((A - 1))
-if [ "${STAGE:-perfectionnement}" = nl-foundation ]; then
+if [ "${STAGE:-perfectionnement}" = pt-perfectionnement ] || [ "${STAGE:-perfectionnement}" = pt-mastery ]; then
+C=${STAGE#pt-}; W=perf-writer.md; [ "$C" = mastery ] && W=mastery-writer.md
+PROMPT="You write lessons $A–$B of the $C course of European Portuguese for Italian speakers, in the repository $REPO.
+
+Your full instructions are in work/pt/it/$W: read it first and follow it exactly, including every section \"Rules added after week N\" at its end (the mistakes of the last weeks, the ones most often broken). It lists what to read and in which order, the lesson format, the rules and the checks to run before you finish. The plan is work/pt/it/$C.md: your lessons are its blocks \"### $A\" to \"### $B\". The approved lessons are in work/pt/it/$C/: read all of the previous week ($FP.txt to $FPE.txt) and enough earlier ones to match their voice, length and format exactly.
+
+Write work/pt/it/$C/$FA.txt to $FB.txt, one file per lesson. Everything original: never open any PDF or reference course book, and never invent a legend, tradition or anecdote about a real place, person or work.
+
+Strict limits: create or edit only those lesson files. Never touch src/, content/, work/tools/ or any other file. Never run git or cargo. Run only the commands the brief allows.
+
+Work strictly in order, one lesson at a time, and run the brief's checks. At the end report briefly as the brief says."
+elif [ "${STAGE:-perfectionnement}" = nl-foundation ]; then
 PROMPT="You write lessons $A–$B of the Dutch Foundation course for Italian speakers (standard Netherlands Dutch), in the repository $REPO.
 
 Your full instructions are in work/nl/it/writer.md: read it first and follow every rule, including everything it tells you to read (work/BRIEF.md sections, METHOD.md section 1, content/FORMAT.md, work/PATTERNS.md, the key content/nl/pronunciation.md). The plan is work/nl/it/foundation.md: your lessons are its blocks \"### $A\" to \"### $B\". Lessons already written and approved are in work/nl/it/foundation/: read all of them (at least the two weeks before yours) to reuse their words and match their voice, length and format exactly.
@@ -80,6 +91,8 @@ run_cursor() { agent -p --model "$MODEL" --force --trust --workspace "$REPO" "$P
 # fix would be waiting for the renewal; a transient failure gets one retry.
 LIMIT='out of usage|usage limit|quota|rate limit|out of (requests|credits)|limit reached|exceeded|upgrade your plan|resets? (on|at|in)'
 : >"$LOG"
+# CODEX=1: the user's ChatGPT plan only (the user resets its limit when it runs out).
+if [ -n "${CODEX:-}" ]; then codex exec -C "$REPO" -s workspace-write "$PROMPT" >>"$LOG" 2>&1; exit $?; fi
 if run_cursor; then exit 0; fi
 if ! grep -Eiq "$LIMIT" "$LOG"; then
     sleep 60
