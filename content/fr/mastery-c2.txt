@@ -3,148 +3,354 @@ stage: mastery
 bases: es
 
 == 26 C2
-title: Lettre de Paris
-title.it: Lettera da Parigi
-title.en: Letter from Paris
-title.es: Carta desde París
+numeral: Vingt-sixième leçon
+title: L'ennui
+title.es: El aburrimiento
 
 dialogue:
-- Cher Marco, depuis votre départ, l'immeuble s'est résigné à une tranquillité que je qualifierais volontiers de suspecte.
-  it: Caro Marco, dalla Sua partenza il palazzo si è rassegnato a una tranquillità che definirei volentieri sospetta.
-  en: Dear Marco, since you left, the building has resigned itself to a calm I would readily call suspicious.
-  es: Querido Marco: desde su partida, el edificio se ha resignado a una tranquilidad que yo calificaría gustosamente de sospechosa.
-- Le troisième étage, que vous animiez de vos maquettes et de vos airs d'opéra, est désormais loué à un jeune homme qui ne rentre jamais avant l'aube et ne sort jamais avant midi.
-  it: Il terzo piano, che Lei animava con i Suoi plastici e le Sue arie d'opera, è ora affittato a un giovanotto che non rientra mai prima dell'alba e non esce mai prima di mezzogiorno.
-  en: The third floor, which you livened up with your models and your opera arias, is now let to a young man who never comes home before dawn and never goes out before noon.
-  es: El tercer piso, que usted animaba con sus maquetas y sus arias de ópera, está ahora alquilado a un joven que nunca vuelve a casa antes del alba y nunca sale antes del mediodía.
-- On m'assure qu'il « travaille dans le digital » ; j'ai renoncé à comprendre ce que cela recouvre, et je ne m'en porte pas plus mal.
-  it: Mi assicurano che «lavora nel digitale»; ho rinunciato a capire che cosa significhi, e non me ne trovo peggio.
-  en: I am assured that he "works in digital"; I have given up trying to understand what that covers, and I am none the worse for it.
-  es: Me aseguran que «trabaja en lo digital»; he renunciado a comprender qué abarca eso, y no me encuentro peor por ello.
-- La boulangerie du coin a cédé la place à une enseigne qui vend des croissants « revisités » au triple de leur prix : le progrès, sans doute, a ce goût-là.
-  it: La panetteria all'angolo ha ceduto il posto a un negozio che vende croissant «rivisitati» al triplo del prezzo: il progresso, senza dubbio, ha questo sapore.
-  en: The corner bakery has given way to a shop selling "reinvented" croissants at three times the price: such, no doubt, is the taste of progress.
-  es: La panadería de la esquina ha cedido el sitio a una tienda que vende cruasanes «revisitados» al triple de su precio: el progreso, sin duda, tiene ese sabor.
-- Lorsque l'article de votre ami Hugo parut, toute la rue se découvrit soudain une passion pour l'architecture lyonnaise.
-  it: Quando uscì l'articolo del Suo amico Hugo, tutta la via si scoprì all'improvviso una passione per l'architettura lionese.
-  en: When your friend Hugo's article came out, the whole street suddenly discovered a passion for the architecture of Lyon.
-  es: Cuando apareció el artículo de su amigo Hugo, toda la calle se descubrió de pronto una pasión por la arquitectura lionesa.
-- On démolit aujourd'hui plus volontiers qu'on ne répare, les immeubles comme les amitiés.
-  it: Oggi si demolisce più volentieri di quanto non si ripari, i palazzi come le amicizie.
-  en: Nowadays people would rather demolish than repair, buildings and friendships alike.
-  es: Hoy en día se prefiere derribar antes que reparar, tanto los edificios como las amistades.
-- Il ne faut pas pour autant jeter le manche après la cognée : la mairie, dit-on, envisagerait de faire classer notre façade.
-  it: Non per questo bisogna gettare la spugna (il manico dietro la scure): il comune, si dice, starebbe pensando di far vincolare la nostra facciata.
-  en: That is no reason to throw in the towel (the handle after the axe head), though: the town hall, so they say, may be considering having our façade listed.
-  es: Pero no por ello hay que tirar la toalla (tirar el mango tras el hacha): el ayuntamiento, según dicen, estaría pensando en catalogar nuestra fachada como patrimonio protegido.
-- Je doute qu'elle s'y résolve avant que je ne sois moi-même classée monument historique ; mais l'espérance est une vertu qui se cultive mieux à mon âge qu'au vôtre.
-  it: Dubito che vi si decida prima che io stessa venga dichiarata monumento storico; ma la speranza è una virtù che si coltiva meglio alla mia età che alla Sua.
-  en: I doubt it will bring itself to do so before I am myself listed as a historic monument; but hope is a virtue better cultivated at my age than at yours.
-  es: Dudo que se decida antes de que me cataloguen a mí misma como monumento histórico; pero la esperanza es una virtud que se cultiva mejor a mi edad que a la suya.
-- Revenez quand bon vous semblera : votre chambre n'existe plus, mais mon canapé, lui, est d'une fidélité à toute épreuve.
-  it: Torni quando Le pare: la Sua camera non esiste più, ma il mio divano è di una fedeltà a tutta prova.
-  en: Come back whenever you please: your room no longer exists, but my sofa is of unfailing loyalty.
-  es: Vuelva cuando bien le parezca: su habitación ya no existe, pero mi sofá, en cambio, es de una fidelidad a toda prueba.
-- Je vous prie d'agréer, cher Marco, l'expression de mes sentiments les meilleurs, bien moins protocolaires, soit dit entre nous, que la formule ne le laisse croire.
-  it: La prego di gradire, caro Marco, i miei più cordiali saluti, assai meno protocollari, detto tra noi, di quanto la formula lasci credere.
-  en: Yours sincerely, dear Marco, and, between ourselves, a good deal less formally than the phrase suggests.
-  es: Le ruego acepte, querido Marco, la expresión de mis mejores sentimientos, mucho menos protocolarios, dicho sea entre nosotros, de lo que la fórmula da a entender.
-- P.-S. Léa passe me voir le dimanche ; elle prétend venir pour le chat, mais le chat n'est pas dupe.
-  it: P.S. Léa passa a trovarmi la domenica; sostiene di venire per il gatto, ma il gatto non ci casca.
-  en: P.S. Léa drops in on Sundays; she claims she comes for the cat, but the cat is not fooled.
-  es: P. D. Léa viene a verme los domingos; asegura que viene por el gato, pero el gato no se deja engañar.
+- Il pleuvait depuis le déjeuner, et la pendule du salon battait les minutes comme on frappe à une porte qui ne s'ouvre pas.
+  es: Llovía desde la comida, y el reloj del salón daba los minutos como quien golpea una puerta que no se abre.
+- Adèle était assise près de la fenêtre, le livre ouvert sur ses genoux, et elle ne lisait plus.
+  es: Adèle estaba sentada junto a la ventana, con el libro abierto sobre las rodillas, y ya no leía.
+- Le chien dormait au pied du fauteuil, et il rêvait, les pattes en l'air.
+  es: El perro dormía a los pies del sillón, y soñaba con las patas al aire.
+- Comme les jours étaient longs, dans ce bourg !
+  es: ¡Qué largos eran los días en aquel pueblo!
+- Le pharmacien, sous la fenêtre, parlait à une cliente de ses rhumatismes, et sa voix montait jusqu'à elle, lente et sûre d'elle.
+  es: El farmacéutico, bajo la ventana, hablaba a una clienta de sus reumatismos, y su voz subía hasta ella, lenta y segura de sí misma.
+- Le pharmacien répétait toujours les mêmes mots, et sa cliente, à chaque fois, riait poliment.
+  es: El farmacéutico repetía siempre las mismas palabras, y su clienta, cada vez, se reía con educación.
+- Elle reconnaissait chaque mot, et elle aurait voulu fermer la fenêtre pour ne plus les entendre.
+  es: Reconocía cada palabra, y habría querido cerrar la ventana para no oírlas más.
+- Le docteur Vasseur était parti à six heures du matin, pour une femme qui accouchait à la ferme, et il ne rentrerait pas avant la nuit.
+  es: El doctor Vasseur se había marchado a las seis de la mañana, para atender a una mujer que daba a luz en la granja, y no volvería antes de la noche.
+- Son mari ne lui parlait presque plus de ses malades, et elle n'osait pas lui demander pourquoi.
+  es: Su marido ya casi no le hablaba de sus enfermos, y ella no se atrevía a preguntarle por qué.
+- La soupe mijotait sur le feu depuis midi, et elle n'avait pas faim.
+  es: La sopa llevaba al fuego desde mediodía, y ella no tenía hambre.
+- Elle se souvenait du bal de la préfecture, où elle avait dansé jusqu'à l'aube avec un officier qui sentait le cuir et le tabac.
+  es: Recordaba el baile de la prefectura, donde había bailado hasta el alba con un oficial que olía a cuero y a tabaco.
+- Elle avait dix-neuf ans, et l'on disait qu'elle aurait pu épouser quelqu'un de Rouen.
+  es: Tenía diecinueve años, y se decía que habría podido casarse con alguien de Ruan.
+- À vingt ans, on l'avait mariée à un médecin, et elle s'était habituée à la pluie.
+  es: A los veinte años la habían casado con un médico, y se había acostumbrado a la lluvia.
+- Mais ce n'était pas ce qu'elle voulait, ni ce qu'elle avait voulu, et elle ne savait plus ce qu'elle voulait.
+  es: Pero no era eso lo que quería, ni lo que había querido, y ya no sabía lo que quería.
+- Dehors, la pluie tombait sur la place vide, sur les pavés luisants et sur la halle où personne ne venait plus.
+  es: Fuera, la lluvia caía sobre la plaza vacía, sobre los adoquines relucientes y sobre el mercado cubierto, donde ya nadie iba.
+- Sur le mur de la salle à manger, une gravure représentait un bateau qui n'avançait jamais.
+  es: En la pared del comedor, un grabado mostraba un barco que nunca avanzaba.
+- Elle ouvrit le roman qu'elle avait commencé en septembre, et elle lut une page, puis deux, sans y croire.
+  es: Abrió la novela que había empezado en septiembre, y leyó una página, luego dos, sin creer en ella.
+- Les héroïnes souffraient beaucoup, et la dernière page arrivait toujours trop vite.
+  es: Las heroínas sufrían mucho, y la última página llegaba siempre demasiado pronto.
+- Elle avait acheté ce livre à Rouen, un jour de marché, en pensant qu'il la distrairait.
+  es: Había comprado aquel libro en Ruan, un día de mercado, pensando que la distraería.
+- Elle ne le finirait pas, elle le savait déjà.
+  es: No lo terminaría, ya lo sabía.
+- Le pharmacien rit sous la fenêtre, et ce rire lui parut venir d'un autre monde.
+  es: El farmacéutico rió bajo la ventana, y aquella risa le pareció venir de otro mundo.
+- Elle se leva, alla jusqu'à la fenêtre, et écarta le rideau : la rue était vide, et le ciel avait la même couleur que le pavé.
+  es: Se levantó, fue hasta la ventana y apartó la cortina: la calle estaba vacía, y el cielo tenía el mismo color que el empedrado.
+- Comme la vie était grise ! Et s'il pleuvait encore demain ? Et après-demain ?
+  es: ¡Qué gris era la vida! ¿Y si lloviera otra vez mañana? ¿Y pasado mañana?
+- Elle entendit des pas dans l'escalier, puis une porte, puis plus rien. Ce n'était pas lui : elle le reconnaissait à ses pas, plus lents.
+  es: Oyó pasos en la escalera, luego una puerta, y después nada. No era él: lo reconocía por sus pasos, más lentos.
+- Le clocher sonna cinq heures, et la pendule du salon lui répondit avec trois minutes de retard, comme toujours.
+  es: El campanario dio las cinco, y el reloj del salón le respondió con tres minutos de retraso, como siempre.
+- Elle aurait voulu que quelque chose arrive… une lettre, un voyage, n'importe quoi.
+  es: Habría querido que pasara algo… una carta, un viaje, cualquier cosa.
+- Le temps passait, mais il passait sans elle, comme un train qu'on regarde de la gare.
+  es: El tiempo pasaba, pero pasaba sin ella, como un tren que se mira desde la estación.
+- Mais rien n'arrivait jamais ici, ou alors cela arrivait sans bruit, et l'on ne s'en apercevait qu'après.
+  es: Pero aquí nunca llegaba nada, o llegaba sin ruido, y uno no se daba cuenta hasta después.
+- Elle prit la cuillère sur la table, la reposa, et resta immobile, les mains à plat sur la nappe.
+  es: Cogió la cuchara de la mesa, la volvió a dejar, y se quedó inmóvil, con las manos planas sobre el mantel.
+- Le plafond était bas, les meubles étaient sombres, et tout le salon avait l'air de dormir.
+  es: El techo era bajo, los muebles eran oscuros, y todo el salón parecía dormir.
+- Des pas remontèrent l'escalier, lents cette fois, et la porte de l'entrée claqua.
+  es: Unos pasos subieron la escalera, lentos esta vez, y la puerta de la entrada se cerró de golpe.
+- Il entra, le visage rouge de froid, les cheveux mouillés, et il embrassa sa femme sur le front, comme on embrasse une chose précieuse.
+  es: Entró, con la cara roja de frío y el pelo mojado, y besó a su mujer en la frente, como se besa algo precioso.
+- « Ça sent bon, dit-il. Je suis content de rentrer. »
+  es: «Huele bien la sopa», dijo. «Me alegra volver a casa.»
+- Elle sourit. Il ne s'aperçut de rien.
+  es: Ella sonrió. Él no se dio cuenta de nada.
 
-notes.it:
-1. Il passé simple (parut, se découvrit) è il tempo della narrazione scritta e
-   letteraria. A differenza del passato remoto italiano, che in molte regioni
-   vive ancora nel parlato, in francese non si usa mai in conversazione.
-2. Il ne explétif: plus volontiers qu'on ne répare, avant que je ne sois, que la
-   formule ne le laisse croire. Quel ne non nega nulla; è un segno di registro
-   sorvegliato, simile al "non" di "di quanto non si ripari".
-3. Jeter le manche après la cognée (gettare il manico dietro la scure) significa
-   arrendersi per lo scoraggiamento. Quand bon vous semblera vuol dire "quando
-   Le pare"; n'être pas dupe, "non farsi ingannare".
-4. L'ironia di Madame Girard passa per la litote (je ne m'en porte pas plus mal),
-   la solennità finta (le progrès a ce goût-là, une fidélité à toute épreuve) e
-   il doppio senso di classer: si "classano" gli edifici storici, e lei applica
-   la parola a se stessa.
-5. Je vous prie d'agréer l'expression de mes sentiments les meilleurs è la
-   chiusa classica della lettera formale, che lei incrina con un inciso. Dopo un
-   anno continua a dare del vous a Marco: in Francia il vouvoiement convive
-   benissimo con l'affetto.
-notes.en:
-1. The passé simple (parut, se découvrit) is the tense of written, literary
-   narrative. It is never used in conversation.
-2. The expletive ne: plus volontiers qu'on ne répare, avant que je ne sois, que
-   la formule ne le laisse croire. This ne negates nothing; it marks a careful,
-   formal register.
-3. Jeter le manche après la cognée (to throw the handle after the axe head)
-   means to give up in discouragement. Quand bon vous semblera means "whenever
-   you please"; n'être pas dupe, "not to be fooled".
-4. Madame Girard's irony works through litotes (je ne m'en porte pas plus mal),
-   mock solemnity (le progrès a ce goût-là, une fidélité à toute épreuve) and
-   the double meaning of classer: historic buildings are "listed", and she
-   applies the word to herself.
-5. Je vous prie d'agréer l'expression de mes sentiments les meilleurs is the
-   classic closing of a formal letter, which she cracks open with an aside.
-   After a year she still says vous to Marco: in France the vouvoiement sits
-   perfectly well with affection.
 notes.es:
-1. El passé simple (parut, se découvrit) es el tiempo de la narración escrita y
-   literaria. A diferencia de nuestro pretérito indefinido (apareció,
-   descubrió), que usamos a diario, en francés nunca se emplea en la
-   conversación, donde lo sustituye el passé composé.
-2. El ne expletivo: plus volontiers qu'on ne répare, avant que je ne sois, que
-   la formule ne le laisse croire. Ese ne no niega nada; es una marca de
-   registro cuidado, parecida al "no" expletivo de "no me iré hasta que no
-   vuelvas".
-3. Jeter le manche après la cognée (tirar el mango tras el hacha) significa
-   rendirse por desánimo, como nuestro "echar la soga tras el caldero". Quand
-   bon vous semblera significa "cuando bien le parezca"; n'être pas dupe, "no
-   dejarse engañar". Y cuidado con prétendre, que significa "asegurar, afirmar",
-   no "pretender".
-4. La ironía de Madame Girard se apoya en la lítote (je ne m'en porte pas plus
-   mal), la falsa solemnidad (le progrès a ce goût-là, une fidélité à toute
-   épreuve) y el doble sentido de classer: se "catalogan" los edificios
-   históricos, y ella se aplica la palabra a sí misma.
-5. Je vous prie d'agréer l'expression de mes sentiments les meilleurs es el
-   cierre clásico de la carta formal, que ella resquebraja con un inciso.
-   Después de un año sigue tratando de vous a Marco: en Francia el vouvoiement
-   convive perfectamente con el cariño, mucho más de lo que suele hacerlo el
-   "usted" en España.
+1. L'ennui (título): «l'ennui» es el aburrimiento, la sensación de que el tiempo no pasa. F: «des ennuis» son problemas, en plural, y no tienen que ver con el aburrimiento.
+2. Il pleuvait depuis le déjeuner (frase 1): el imperfecto pinta la lluvia que dura y el reloj que marca el tiempo. F: «le déjeuner» es la comida del mediodía, no la de la noche.
+3. Comme les jours étaient longs, dans ce bourg ! (frase 4): estilo indirecto libre: la exclamación es de Adèle, pero el texto no dice «pensó» ni «se dijo»; el lector la oye por el tono. En español, «¡Qué largos eran los días en aquel pueblo!» conserva la misma voz.
+4. Le pharmacien, sous la fenêtre, parlait à une cliente (frase 5): F: «le pharmacien» es el farmacéutico; «la pharmacie» es la farmacia. La voz de la clienta llega a Adèle sin comillas: la narración pasa por la mirada de ella.
+5. Elle aurait voulu fermer la fenêtre pour ne plus les entendre (frase 7): condicional del deseo: lo que ella querría hacer se dice sin que ella lo diga. En español, «habría querido cerrar».
+6. Le docteur Vasseur était parti à six heures (frase 8): plus-que-parfait para lo ocurrido antes del momento de la escena; «accouchait» en imperfecto describe la mujer de la granja. En español, «daba a luz».
+7. Elle se souvenait du bal de la préfecture (frase 11): el recuerdo va en imperfecto, «se souvenait», y lo recordado en plus-que-parfait, «avait dansé», porque es anterior al recuerdo. En español, «había bailado».
+8. L'on disait qu'elle aurait pu épouser quelqu'un de Rouen (frase 12): el condicional de pasado en boca de otros: es lo que se decía de ella, no lo que ella dice. En español, «se decía que habría podido casarse».
+9. Elle ouvrit le roman, et elle lut une page, puis deux, sans y croire (frase 17): passé simple para hechos concretos de la tarde; «sans y croire» es «sin creer en ello», sin convicción. En español, el pretérito indefinido sirve para los dos hechos.
+10. Les héroïnes souffraient beaucoup (frase 18): imperfecto de la descripción de las novelas que lee Adèle. El texto no cita la novela de Flaubert, Madame Bovary (1857), pero la alude: su autor fue juzgado en 1857 por ella y absuelto.
+11. Elle ne le finirait pas, elle le savait déjà (frase 20): el condicional mira desde el pasado de la escena: «finirait» es un futuro que ella ya ve. En español, «no lo terminaría» con el condicional.
+12. Comme la vie était grise ! Et s'il pleuvait encore demain ? (frase 23): exclamación y pregunta de la mente. En francés, «s'il pleuvait» lleva imperfecto con «si», nunca condicional. En español, «si lloviera» pide subjuntivo.
+13. Le clocher sonna cinq heures (frase 25): passé simple del sonido, y la pendule «répondit»: el reloj habla como si respondiera, con tres minutos de retraso, como siempre.
+14. Elle aurait voulu que quelque chose arrive… (frase 26): los puntos suspensivos marcan la pausa del deseo, y «voulu que» pide subjuntivo: «arrive». En español, «habría querido que pasara algo» con imperfecto de subjuntivo.
+15. Il entra, le visage rouge de froid (frase 32): el marido aparece en passé simple, con los hechos de la llegada, y sus gestos van todos en el mismo tiempo que los de ella.
+16. Ça sent bon, dit-il (frase 33): estilo directo sin verbo de lengua: la frase del marido queda sin comentario. En español, «Huele bien la sopa» dice lo mismo.
+17. Elle sourit. Il ne s'aperçut de rien (última línea): «s'apercevoir de» es «darse cuenta de». La última frase devuelve la ceguera del marido, y el texto no la comenta.
 
 ex1:
-- Il fit semblant de ne rien entendre.
-  it: Fece finta di non sentire nulla.
-  en: He pretended not to hear anything.
-  es: Fingió no oír nada.
-- Je crains qu'il ne soit trop tard.
-  it: Temo che sia troppo tardi.
-  en: I fear it may be too late.
-  es: Temo que sea demasiado tarde.
-- Il ne faut pas jeter le manche après la cognée.
-  it: Non bisogna gettare la spugna.
-  en: One mustn't throw in the towel.
-  es: No hay que tirar la toalla.
-- Venez quand bon vous semblera.
-  it: Venga quando Le pare.
-  en: Come whenever you please.
-  es: Venga cuando bien le parezca.
+- Il ne s'est aperçu de rien, mais j'aurais voulu qu'il le remarque.
+  es: No se dio cuenta de nada, pero yo habría querido que lo notara. (a un amigo)
+- Le temps passait, et pourtant rien ne changeait, comme si la pendule avait décidé de se taire.
+  es: El tiempo pasaba, y sin embargo nada cambiaba, como si el reloj hubiera decidido callarse. (formal)
+- S'il pleuvait encore demain, ce serait la troisième semaine de pluie.
+  es: Si lloviera otra vez mañana, sería la tercera semana de lluvia. (a un amigo)
+- Elle lisait sans comprendre, puis elle recommençait la même page, comme on refait un chemin.
+  es: Leía sin entender, y luego volvía a empezar la misma página, como quien vuelve sobre sus pasos. (formal)
+- Ce n'était pas le bal qui lui manquait, mais la personne qu'elle était alors.
+  es: No era el baile lo que le faltaba, sino la persona que era entonces. (formal)
 
 ex2:
-- Lorsque la nouvelle [parut], toute la rue s'en [étonna].
-  it: Quando uscì la notizia, tutta la via se ne stupì.
-  en: When the news came out, the whole street was amazed.
-  es: Cuando se publicó la noticia, toda la calle se asombró.
-- On démolit plus volontiers qu'on [ne] répare.
-  it: Si demolisce più volentieri di quanto non si ripari.
-  en: People would rather demolish than repair.
-  es: Se prefiere derribar antes que reparar.
-- Je doute qu'elle s'y [résolve] avant l'été.
-  it: Dubito che vi si decida prima dell'estate.
-  en: I doubt she will bring herself to do it before the summer.
-  es: Dudo que se decida antes del verano.
-- Je ne m'en [porte] pas plus [mal].
-  it: Non me ne trovo peggio.
-  en: I'm none the worse for it.
-  es: No me encuentro peor por ello.
+- Elle lut une page, puis deux, sans y [croire].
+  es: Leyó una página, luego dos, sin convicción.
+- Le chien dormait au [pied] du fauteuil.
+  es: El perro dormía a los pies del sillón.
+- Il ne rentrerait pas avant la [nuit].
+  es: No volvería antes de la noche.
+- Le plafond était bas, et tout le salon avait l'[air] de dormir.
+  es: El techo era bajo, y todo el salón parecía dormir.
+- Il embrassa sa femme sur le [front].
+  es: Besó a su mujer en la frente.
+
+tasks:
+- Il faisait encore nuit, et la maison dormait. Solenne restait sous la couverture, et elle écoutait la pluie sur les toits. Comme les matins étaient longs ! Et si la journée recommençait comme les autres ? Puis elle se leva, et dans la cuisine la bouilloire sifflait déjà, comme toujours.
+  task.es: Escribe unos diez minutos de tu propia mañana en este estilo: tercera persona e imperfecto, dos exclamaciones o preguntas de la mente, un solo hecho en passé simple y ningún «elle pensait que».
+  rubric.es: Hay tercera persona e imperfecto; hay dos exclamaciones o preguntas de la mente; aparece un solo hecho en passé simple; no hay «elle pensait que»; el francés es natural.
+
+== 27 C2
+numeral: Vingt-septième leçon
+title: La finale de l'oncle
+title.es: La final del tío
+
+dialogue:
+- Mon oncle Jacky raconte la finale de 1998 à chaque repas de famille, et chaque fois il y ajoute un détail.
+  es: Mi tío Jacky cuenta la final de 1998 en cada comida familiar, y cada vez añade un detalle.
+- Ce dimanche-là, il s'est assis avec son verre à la main, et il a annoncé qu'il avait tout vu.
+  es: Aquel domingo se sentó con el vaso en la mano, y anunció que lo había visto todo.
+- « Le 12 juillet 1998, au Stade de France, à Saint-Denis, la France bat le Brésil, et j'étais dans la tribune. (Non, tu étais devant la télé, comme nous tous.) »
+  es: «El 12 de julio de 1998, en el Stade de France, en Saint-Denis, Francia gana a Brasil, y yo estaba en la tribuna.» (No, estabas delante de la tele, como todos nosotros.)
+- Soi-disant témoin oculaire, il décrit la foule qui se lève d'un bloc, à l'en croire, dès le premier but.
+  es: Presunto testigo presencial, describe la multitud que se levanta de golpe, según él, desde el primer gol.
+- « Le premier but, c'est Zidane, de la tête, à la vingt-septième minute. (Tu ne peux pas avoir vu ça de près : c'est la reprise que tout le monde a vue à la télé.) »
+  es: «El primer gol es de Zidane, de cabeza, a los veintisiete minutos.» (No puedes haberlo visto de cerca: es la repetición que todo el mundo vio en la tele.)
+- Ma cousine Anaïs lève les yeux de son assiette, et demande comment il a pu voir le ballon d'où il était.
+  es: Mi prima Anaïs levanta los ojos del plato, y pregunta cómo pudo ver el balón desde donde estaba.
+- « Je le voyais parce que je ne regardais que le ballon, Anaïs. (Tu ne regardais rien du tout, tu regardais la tarte.) »
+  es: «Lo veía porque solo miraba el balón, Anaïs.» (No mirabas nada: mirabas la tarta.)
+- Il a juré qu'il avait vu le premier but de près, et qu'il s'en souviendrait toujours.
+  es: Juró que había visto el primer gol de cerca, y que lo recordaría siempre.
+- « Deuxième but, juste avant la mi-temps : une tête encore, de Zidane, et le stade a explosé. (À la télé, on a entendu la foule avec dix secondes de retard.) »
+  es: «Segundo gol, justo antes del descanso: otra cabeza de Zidane, y el estadio ha explotado.» (En la tele, la gente se oyó con diez segundos de retraso.)
+- Paraît-il, il a même pleuré à ce moment-là, à sa place, sans que personne ait pu le voir.
+  es: Según parece, incluso lloró en ese momento, en su asiento, sin que nadie pudiera verlo.
+- « Le troisième but, à la fin, c'est Petit, dans les arrêts de jeu. (Tu n'as jamais regardé l'horloge de ta vie.) »
+  es: «El tercer gol, al final, es de Petit, en el tiempo añadido.» (Tú no has mirado un reloj en tu vida.)
+- Il a répété trois fois le geste de la main qui tranche, et il a dit que c'était le seul détail dont il était sûr.
+  es: Repitió tres veces el gesto de la mano que corta el aire, y dijo que era el único detalle del que estaba seguro.
+- « Ce soir-là, prétendument, Zidane aurait marqué deux fois de la tête, et tout le monde se serait tu. (Tout le monde ne se tait jamais, Jacky.) »
+  es: «Aquella noche, supuestamente, Zidane habría marcado dos veces de cabeza, y todo el mundo se habría callado.» (Nadie se calla nunca, Jacky.)
+- Corinne, sa femme, a demandé ce qu'il avait mangé à la mi-temps, et il a répondu que la mi-temps n'existait pas pour lui.
+  es: Corinne, su mujer, preguntó qué había comido en el descanso, y él contestó que el descanso no existía para él.
+- « Je vous dis que je n'ai pas bougé de ma place. (C'est bien ça le problème : tu n'as pas bougé, et tu n'as rien vu.) »
+  es: «Les digo que no me moví de mi sitio.» (Por eso mismo: no te moviste, y no viste nada.)
+- Il a juré qu'il ne s'était jamais trompé sur un match.
+  es: Juró que nunca se había equivocado en un partido.
+- « Les Brésiliens étaient en jaune, les Français en bleu, et la pluie tombait sur la tribune. (Ça, tu l'as lu quelque part, pas vu.) »
+  es: «Los brasileños iban de amarillo, los franceses de azul, y llovía sobre la tribuna.» (Eso lo leíste en algún sitio, no lo viste.)
+- Paraît-il, il a chanté dans le métro jusqu'à Châtelet, avec tout un wagon.
+  es: Según parece, cantó en el metro hasta Châtelet, con todo un vagón.
+- « Dans le métro, on chantait jusqu'à Châtelet, et je chantais le plus fort. (Tu es rentré en voiture, Jacky.) »
+  es: «En el metro cantábamos hasta Châtelet, y yo cantaba más fuerte que nadie.» (Esa noche volviste en coche, Jacky.)
+- Corinne a posé sa fourchette, et elle a demandé à Jacky s'il avait gardé les billets.
+  es: Corinne dejó el tenedor, y preguntó a Jacky si había guardado las entradas.
+- « Les billets, je les ai encore, dans la boîte à chaussures. (Des billets, tu n'en as jamais eu : tu regardais la finale à la télé, comme nous.) »
+  es: «Las entradas las tengo todavía, en la caja de los zapatos.» (Entradas no tuviste nunca: viste la final en la tele, como nosotros.)
+- Il a juré qu'il s'en souviendrait toujours, et il a levé son verre à la France.
+  es: Juró que se acordaría siempre, y levantó el vaso por Francia.
+- « À la France, qui a gagné, et à Zidane, qui a marqué deux fois, soi-disant de la tribune ! »
+  es: «¡A Francia, que ganó, y a Zidane, que marcó dos veces, supuestamente desde la tribuna!»
+- Ma cousine a demandé pourquoi il n'avait pas de photo.
+  es: Mi prima preguntó por qué no tenía ninguna foto.
+- « Je n'avais pas d'appareil : il fallait choisir entre la photo et le match. (Tu avais un appareil, Jacky : tu l'as donné à ton fils en 2000.) »
+  es: «No tenía cámara: había que elegir entre la foto y el partido.» (Sí tenías cámara, Jacky: se la diste a tu hijo en el año 2000.)
+- Il a répété qu'il avait vu le troisième but, et il aurait même suivi la trajectoire du ballon.
+  es: Repitió que había visto el tercer gol, y que incluso habría seguido la trayectoria del balón.
+- « La trajectoire, je l'ai suivie de bout en bout, avec mes yeux. (Impossible : on la voit à la télé, au ralenti.) »
+  es: «La trayectoria la seguí de principio a fin, con mis ojos.» (Imposible: se ve en la tele, a cámara lenta.)
+- Il a fini par dire que le reste, il l'avait oublié, sauf la dernière chose.
+  es: Acabó por decir que de lo demás ya no se acordaba, salvo de una cosa.
+- « Et la dernière chose, c'est que j'étais là, dans le stade, avec mon badge. (Un badge ? Tu l'as trouvé dans un tiroir.) »
+  es: «Y lo último es que yo estaba allí, en el estadio, con mi acreditación.» (¿Una acreditación? La encontraste en un cajón.)
+- Personne ne l'a cru, et personne ne l'a repris.
+  es: Nadie le creyó, y nadie volvió a sacar el tema.
+- Son petit-fils, lui, demanda s'il pouvait avoir une autre part de tarte.
+  es: Su nieto, en cambio, preguntó si podía tomar otro trozo de tarta.
+- Ce soir-là, il était bien au Stade de France, mais comme stadier : il a eu le dos tourné au terrain pendant tout le match.
+  es: Aquella noche sí estuvo en el Stade de France, pero como vigilante: tuvo la espalda vuelta al campo durante todo el partido.
+
+notes.es:
+1. La finale de l'oncle (título): «la finale» es la final de una competición, no «el final», que en francés es «la fin». El título dice de quién es el relato: la historia del tío, no la del partido.
+2. Mon oncle Jacky raconte la finale de 1998 à chaque repas de famille (frase 1): presente de costumbre: el tío cuenta la historia cada vez, y cada vez cambia. La frase siguiente lo dice con «chaque fois».
+3. Non, tu étais devant la télé (frase 3): los paréntesis son la voz de la familia dentro de la cita del tío. No forman parte de sus palabras, y cada corrección dice lo mismo: que no pudo ver lo que cuenta. En francés y en español van entre paréntesis.
+4. Soi-disant témoin oculaire (frase 4): modalización. «Soi-disant» pone en duda una condición que el hablante se atribuye; «à l'en croire» quiere decir «según él» y se distancia sin acusar. En español, «presunto testigo» y «según él».
+5. Le premier but, c'est Zidane, de la tête, à la vingt-septième minute (frase 5): el dato es real: Zidane marcó de cabeza a los veintisiete minutos. Lo que la familia discute es si el tío pudo verlo, no si el gol existió.
+6. Il a juré qu'il avait vu le premier but de près (frase 8): estilo indirecto. «A juré» va en pasado; «avait vu» es plus-que-parfait, anterior a la declaración, y «s'en souviendrait» es condicional en el relato. En español, «juró que lo había visto y que lo recordaría siempre».
+7. Paraît-il, il a même pleuré (frase 10): «paraît-il» es «según parece», otra forma de no responder del dato. «Sans que personne ait pu le voir» pide subjuntivo: «ait pu».
+8. Le troisième but, c'est Petit, dans les arrêts de jeu (frase 11): el tercer gol es de Petit, en el tiempo añadido. «Arrêts de jeu» es el tiempo añadido del partido.
+9. Zidane aurait marqué deux fois de la tête (frase 13): condicional de informe: el hablante transmite lo que dice, sin asumirlo, y «prétendument» indica que no se puede probar. En español, «supuestamente» y el condicional «habría marcado».
+10. Les Brésiliens étaient en jaune, les Français en bleu (frase 17): imperfecto de descripción. F: «la tribune» es la tribuna o la grada del estadio, y también el estrado de los oradores.
+11. Il a répété qu'il avait vu le troisième but, et il aurait même suivi la trajectoire (frase 26): concordancia de tiempos en el estilo indirecto, y de nuevo el condicional para lo que no se puede comprobar.
+12. Et la dernière chose, c'est que j'étais là, dans le stade, avec mon badge (frase 29): aquí está la pista. «Le badge» es una acreditación, y la corrección lo lleva a un cajón. En español, «acreditación» o «distintivo».
+13. Ce soir-là, il était bien au Stade de France, mais comme stadier (frase 32): F: «le stadier» es el vigilante o empleado de seguridad del estadio, no el estadio. «Il a eu le dos tourné» es «tuvo la espalda vuelta». La última frase da el único dato que nadie había dicho.
+
+ex1:
+- À l'en croire, il était le seul à avoir compris le match.
+  es: Según él, era el único que había entendido el partido. (formal)
+- Paraît-il, elle a pleuré, mais je ne l'ai jamais vue pleurer.
+  es: Según parece, lloró, pero yo nunca la vi llorar. (a un amigo)
+- Elle a juré qu'elle ne l'avait jamais dit, et qu'elle le répéterait volontiers.
+  es: Juró que nunca lo había dicho, y que lo repetiría con gusto. (formal)
+- Soi-disant spécialiste, il n'a jamais su nommer le gardien de but.
+  es: Supuesto especialista, nunca supo nombrar al portero. (formal)
+- Il aurait gagné, prétendument, s'il avait été sur le terrain.
+  es: Habría ganado, supuestamente, si hubiera estado en el campo. (a un amigo)
+
+ex2:
+- À l'en [croire], la foule était debout dès le premier but.
+  es: Según él, la multitud estaba de pie desde el primer gol.
+- Paraît-[il], il a même pleuré à ce moment-là.
+  es: Según parece, lloró en ese momento.
+- Un soi-[disant] témoin oculaire.
+  es: Un supuesto testigo presencial.
+- Il a eu le dos [tourné] au terrain.
+  es: Tuvo la espalda vuelta al campo.
+- La trajectoire, je l'ai suivie de bout en [bout].
+  es: La trayectoria la seguí de principio a fin.
+
+tasks:
+- Le 12 juillet 1998, Jacky était au Stade de France, à Saint-Denis. Il n'a pas vu les buts : il avait le dos tourné au terrain pendant tout le match. Pourtant, il a raconté la finale à table, en disant qu'il avait tout vu de la tribune. À l'en croire, il l'a vue de bout en bout. Il a juré qu'il s'en souviendrait toujours. Zidane a marqué de la tête, la France a gagné trois à zéro, et Petit a marqué à la fin. Ce soir-là, Jacky avait son badge, et il surveillait les portes. Il a donc raté le spectacle, et il a gagné une histoire.
+  task.es: Escribe la versión de la tía en unas 150 palabras: los mismos hechos, dichos con llaneza; estilo indirecto con los tiempos justos; un modalizador; y un final seco.
+  rubric.es: Los hechos son los del texto, dichos sin adornos; el estilo indirecto tiene los tiempos correctos; hay un modalizador; el final es seco; el francés es natural.
+
+== 28 C2
+kind: revision
+numeral: Vingt-huitième leçon
+title: Révision
+title.es: Repaso
+
+dialogue:
+- Anaïs : Il est onze heures moins le quart, et Corinne cherche sa bague partout.
+  es: Anaïs: Son las once menos cuarto, y Corinne busca su anillo por todas partes.
+  refs: 22
+- Corinne : Je l'avais au doigt pendant l'apéritif, j'en suis sûre.
+  es: Corinne: Lo llevaba en el dedo durante el aperitivo, estoy segura.
+  refs: 23
+- Jacky : À t'en croire, tu l'as perdue entre deux toasts.
+  es: Jacky: Según tú, lo perdiste entre dos brindis.
+  refs: 27
+- Yvonne : Ne cherchez plus : un soir de réveillon, on retrouve toujours tout.
+  es: Yvonne: Dejad de buscar: una noche de Nochevieja, siempre aparece todo.
+  refs: 26
+- Anaïs : En attendant, tonton, raconte-nous une histoire.
+  es: Anaïs: Mientras tanto, tito, cuéntanos una historia.
+  refs: 27
+- Jacky : Une nuit de juillet 1998, je suis dans un train de nuit ; le train s'arrête en pleine campagne, et soudain le contrôleur crie : « But ! »
+  es: Jacky: Una noche de julio de 1998, estoy en un tren nocturno; el tren se para en pleno campo, y de repente el revisor grita: «¡Gol!»
+  refs: 22 27
+- Corinne : Soi-disant. Tu as vu la finale à la télé, chez nous, en pyjama.
+  es: Corinne: Eso dices tú. Viste la final en la tele, en nuestra casa, en pijama.
+  refs: 27
+- Jacky : Prétendument en pyjama.
+  es: Jacky: Supuestamente en pijama.
+  refs: 27
+- Yvonne : Moi, je vous raconte mes étés : chaque été, nous partions en Ardèche ; j'entendais les cigales chanter, et je regardais les hommes lancer les boules.
+  es: Yvonne: Yo os cuento mis veranos: cada verano nos íbamos al Ardèche; oía cantar a las cigarras, y miraba a los hombres lanzar las bolas.
+  refs: 24
+- Anaïs : Et puis ?
+  es: Anaïs: ¿Y luego?
+  refs: 25
+- Yvonne : Et puis rien : il faisait chaud, la rivière était fraîche, et cela suffisait.
+  es: Yvonne: Y luego nada: hacía calor, el río estaba fresco, y con eso bastaba.
+  refs: 23 26
+- Corinne : Tu oublies les orages, mamie.
+  es: Corinne: Te olvidas de las tormentas, abuela.
+  refs: 24
+- Yvonne : Je n'oublie rien : je choisis.
+  es: Yvonne: No me olvido de nada: elijo.
+  refs: 26
+- Jacky : Un été, elle tomba dans la rivière avec sa robe du dimanche, et le curé la repêcha.
+  es: Jacky: Un verano se cayó al río con el vestido de los domingos, y el cura la sacó del agua.
+  refs: 23
+- Yvonne : Ce n'était pas le curé, Jacky : c'était ton grand-père.
+  es: Yvonne: No fue el cura, Jacky: fue tu abuelo.
+  refs: 27
+- Corinne : Et toi, Anaïs, tu as une histoire ?
+  es: Corinne: ¿Y tú, Anaïs, tienes una historia?
+  refs: 25
+- Anaïs : Une histoire en une phrase : « Il jura de ne plus jamais raconter la finale, et il tint parole jusqu'au dessert. »
+  es: Anaïs: Una historia en una frase: «Juró no volver a contar nunca la final, y cumplió su palabra hasta el postre.»
+  refs: 23 25
+- Jacky : Calomnie.
+  es: Jacky: Calumnia.
+  refs: 27
+- Yvonne : Autrefois, on ne s'ennuyait pas, les soirs d'hiver : on se racontait des histoires, et les heures passaient.
+  es: Yvonne: Antes no nos aburríamos, las noches de invierno: nos contábamos historias, y las horas pasaban.
+  refs: 26
+- Anaïs : Onze heures ! Mamie, on sert la soupe ?
+  es: Anaïs: ¡Las once! Abuela, ¿servimos la sopa?
+  refs: 22
+- Corinne : Attendez… il y a quelque chose de dur dans la louche. Ma bague ! Dans la soupe !
+  es: Corinne: Esperad… hay algo duro en el cucharón. ¡Mi anillo! ¡En la sopa!
+  refs: 22
+- Yvonne : Qu'est-ce que je disais : un soir de réveillon, on retrouve toujours tout.
+  es: Yvonne: Lo que yo decía: una noche de Nochevieja, siempre aparece todo.
+  refs: 26
+- Anaïs : Minuit ! Bonne année à tous !
+  es: Anaïs: ¡Medianoche! ¡Feliz año a todos!
+  refs: 22
+- Jacky : Et maintenant, la meilleure histoire de l'année : il y a une heure, Corinne plonge la louche dans la soupe, et la bague sort au milieu des carottes.
+  es: Jacky: Y ahora, la mejor historia del año: hace una hora, Corinne mete el cucharón en la sopa, y el anillo sale entre las zanahorias.
+  refs: 22
+- Anaïs : Pour une fois, personne ne te corrige, tonton : on était tous à cette table.
+  es: Anaïs: Por una vez, nadie te corrige, tito: estábamos todos en esta mesa.
+  refs: 27
+
+notes.es:
+Esta semana, cada escena pide su tiempo: el presente pone al lector dentro, el pasado simple ordena los hechos, el imperfecto da la costumbre y la voz de cada personaje, y la mentira se descubre sola.
+Cada tabla cita una frase exacta de una lección de esta semana, con su número.
+1. El presente de narración (lección 22): el relato en presente mantiene al lector en la escena, y lo que pasó antes entra con el pasado compuesto sin cambiar de marco. «Le train de nuit pour Briançon quitte la gare d'Austerlitz à la nuit tombée» (lección 22, frase 1) abre el relato en presente; «Hélène a quitté Lyon en mars» (lección 22, frase 13) cuenta lo anterior.
+2. El pasado simple y el imperfecto (tabla, lecciones 23 y 26):
+| Forma | Sentido | Ejemplo del texto |
+|---|---|---|
+| passé simple | el hecho puntual del relato | Un jour de février, un étudiant en droit demanda une seconde tranche (lección 23, frase 12) |
+| imparfait | la descripción y la costumbre | Le papier peint, rose autrefois, présentait des fleurs qu'on ne reconnaissait plus (lección 23, frase 8) |
+| passé simple en un relato de otra voz | el gesto de ella, en tercera persona | Elle se leva, alla jusqu'à la fenêtre, et écarta le rideau (lección 26, frase 22) |
+3. El infinitivo tras verbos de percepción (tabla, lección 24):
+| Forma | Sentido | Ejemplo del texto |
+|---|---|---|
+| verbo de percepción con sujeto detrás del infinitivo | se ve el objeto en acción | Je regardais passer les voitures sur la départementale (lección 24, frase 22) |
+| pronombre delante del verbo de percepción | el objeto del infinitivo va con el verbo principal | Je les entendais crier les points (lección 24, frase 9) |
+| ne plus con infinitivo | acabar por no hacer algo | que l'on finissait par ne plus les entendre (lección 24, frase 17) |
+4. La compresión (lección 25): una frase puede contar una historia entera, y la frase sin verbo es deliberada. «Le train, la gare, le silence, puis rien» (lección 25, frase 21) es una lista que hace de relato; «Le feu prend dans la cuisine, et personne ne sait où est l'extincteur» (lección 25, frase 18) usa el presente de urgencia en una sola línea.
+5. El estilo indirecto libre (lección 26): los pensamientos de un personaje se cuentan en tercera persona, sin verbo de lengua. «Comme les jours étaient longs, dans ce bourg !» (lección 26, frase 4) es la exclamación de Adèle sin «pensó»; «Elle ne le finirait pas, elle le savait déjà» (lección 26, frase 20) usa el condicional para lo que ella ya ve.
+6. La modalización y el estilo indirecto (tabla, lección 27):
+| Forma | Sentido | Ejemplo del texto |
+|---|---|---|
+| soi-disant | presunto | Soi-disant témoin oculaire (lección 27, frase 4) |
+| à l'en croire | según él | il décrit la foule qui se lève d'un bloc, à l'en croire, dès le premier but (lección 27, frase 4) |
+| paraît-il | según parece | Paraît-il, il a même pleuré à ce moment-là (lección 27, frase 10) |
+| prétendument | supuestamente | Ce soir-là, prétendument, Zidane aurait marqué deux fois de la tête (lección 27, frase 13) |
+| estilo indirecto con plus-que-parfait | lo dicho, en pasado anterior | Il a juré qu'il avait vu le premier but de près (lección 27, frase 8) |
+
+tasks:
+- Il est neuf heures, et la maison de Thibault est silencieuse. Sa sœur a promis de passer ce soir, avec le gâteau de leur mère, et il a préparé deux verres, comme chaque année ; il a même vérifié la date sur le calendrier de la cuisine, celui qu'il n'a pas encore changé depuis janvier. Il regarde la pluie tomber sur le jardin, et il voit les voisins rentrer, les parapluies à la main. Comme la soirée est longue ! Et si elle avait oublié ? À neuf heures et demie, il ouvre la porte pour regarder la rue. Sur le paillasson, sous la pluie, une boîte l'attend, avec un mot : « Je suis passée hier soir. Tu n'as pas ouvert. Bon anniversaire quand même. »
+  task.es: Escribe una historia con giro en unas 200 palabras: un solo marco de tiempos, una construcción de infinitivo tras un verbo de percepción, una línea de estilo indirecto libre y un giro preparado pero no anunciado.
+  rubric.es: El marco de tiempos se mantiene de principio a fin; hay una construcción de infinitivo tras un verbo de percepción; hay una línea de estilo indirecto libre; el giro está preparado y no anunciado; el francés es natural.
