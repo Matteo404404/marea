@@ -42,6 +42,7 @@ pub const BUILTIN: &[(&str, &str)] = files!("en", "es", "fr", "de", "nl", "pt", 
 const PRONUNCIATION: &[(&str, &str)] = &[
     ("en", include_str!("../content/en/pronunciation.md")),
     ("es", include_str!("../content/es/pronunciation.md")),
+    ("fr", include_str!("../content/fr/pronunciation.md")),
     ("nl", include_str!("../content/nl/pronunciation.md")),
     ("pt", include_str!("../content/pt/pronunciation.md")),
     ("vi", include_str!("../content/vi/pronunciation.md")),

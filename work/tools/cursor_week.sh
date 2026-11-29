@@ -31,6 +31,16 @@ Write work/nl/it/foundation/$FA.txt to $FB.txt, one file per lesson. Every 7th l
 Strict limits: create or edit only those lesson files. Never touch src/, content/, work/tools/ or any other file. Never run git or cargo. The only commands you may run besides reading files and grep are: target/release/marea --check work/nl/it/foundation/NNN.txt ; python3 -I work/tools/figure_nl.py work/nl/it/foundation/NNN.txt --write ; python3 -I work/tools/progression.py . nl/it foundation 1 $B
 
 Work strictly in order, one lesson at a time. Run the figure tool and the checker on each file and fix everything the checker reports. At the end report briefly as writer.md says."
+elif [ "${STAGE:-perfectionnement}" = fr-foundation ]; then
+PROMPT="You write lessons $A–$B of the French Foundation course for Spanish speakers (standard French of France; all Spanish text in the Spanish of Spain), in the repository $REPO.
+
+Your full instructions are in work/fr/es/writer.md: read it first and follow every rule, including everything it tells you to read (work/BRIEF.md sections, METHOD.md section 1, content/FORMAT.md, work/PATTERNS.md, the key content/fr/pronunciation.md). The plan is work/fr/es/foundation.md: your lessons are its blocks \"### $A\" to \"### $B\". Lessons already written and approved are in work/fr/es/foundation/: read all of them (at least the two weeks before yours, $FP.txt to $FPE.txt) to reuse their words and match their voice, length and format exactly; 001.txt and 002.txt are the model.
+
+Write work/fr/es/foundation/$FA.txt to $FB.txt, one file per lesson. Every 7th lesson is the revision lesson of the six before it: its dialogue is a NEW little scene between two people, never a montage of the week's lines. Never write pron.es lines by hand: the figure tool adds them. Spanish text stays Spanish: no French words used as Spanish words.
+
+Strict limits: create or edit only those lesson files. Never touch src/, content/, work/tools/, the plan, the brief or any other file. Never run git or cargo. Never open any PDF or reference course book. The only commands you may run besides reading files and grep are: target/release/marea --check work/fr/es/foundation/NNN.txt ; python3 -I work/tools/figure_fr.py work/fr/es/foundation/NNN.txt --write ; python3 -I work/tools/figure_fr.py --say \"French words\" ; python3 -I work/tools/progression.py . fr/es foundation 1 $B ; python3 -I work/tools/first_seen.py work/fr/es/foundation 'PATTERN'
+
+Work strictly in order, one lesson at a time. Run the figure tool and the checker on each file and fix everything the checker reports. At the end report briefly as writer.md says."
 elif [ "${STAGE:-perfectionnement}" = vi-foundation ]; then
 PROMPT="You write lessons $A–$B of the Vietnamese Foundation course for Spanish speakers (northern Vietnamese), in the repository $REPO.
 
