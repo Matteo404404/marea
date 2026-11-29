@@ -1,7 +1,859 @@
 course: fr
 stage: mastery
+bases: es
 name: French – Mastery (C1 → C2)
 name.it: Francese – Padronanza (C1 → C2)
 name.en: French – Mastery (C1 → C2)
 name.es: Francés – Maestría (C1 → C2)
 
+== 1 C1
+numeral: Première leçon
+title: Viens-tu ?
+title.es: ¿Vienes?
+
+dialogue:
+- Je passe mes samedis à apprendre le français à des adultes, et l'une des questions qui reviennent le plus souvent est la plus simple en apparence : comment pose-t-on une question ?
+  es: Paso los sábados enseñando francés a adultos, y una de las preguntas que más se repiten es la más sencilla en apariencia: ¿cómo se hace una pregunta?
+- Il y a trois façons, et chacune dit quelque chose de celui qui parle et de celui à qui il parle.
+  es: Hay tres maneras, y cada una dice algo de quien habla y de la persona con quien se habla.
+- La première est la plus fréquente à l'oral : on garde la phrase telle quelle et l'on monte la voix à la fin.
+  es: La primera es la más frecuente en la conversación: se mantiene la frase tal cual y se sube la voz al final.
+- Tu viens ?
+  es: ¿Vienes?
+- La deuxième ajoute « est-ce que » au début : « Est-ce que tu viens ? »
+  es: La segunda añade «est-ce que» al principio: «Est-ce que tu viens?»
+- C'est la forme qu'on enseigne d'abord, parce qu'elle ne change rien à l'ordre des mots.
+  es: Es la forma que se enseña primero, porque no cambia el orden de las palabras.
+- La troisième, l'inversion, change l'ordre du sujet et du verbe : « Viens-tu ? »
+  es: La tercera, la inversión, cambia el orden del sujeto y del verbo: «¿Viens-tu?»
+- C'est une tournure plus ancienne et plus compacte, et les élèves la redoutent.
+  es: Es una construcción más antigua y más compacta, y los alumnos le tienen miedo.
+- Si le verbe finit par une voyelle et que le sujet est il, elle ou on, on ajoute un -t- : « A-t-elle fini ? » « Y a-t-il du pain ? »
+  es: Si el verbo acaba en vocal y el sujeto es «il», «elle» u «on», se añade una -t-: «¿Ha terminado ella?» «¿Hay pan?»
+- Ce -t- ne porte aucun sens : il sert à séparer deux voyelles qui se heurteraient.
+  es: Esa -t- no tiene ningún significado: sirve para separar dos vocales que chocarían.
+- Quand le sujet est un nom, on garde ce nom, puis on reprend le sujet par un pronom : « Ton frère vient-il ? »
+  es: Con un nombre como sujeto, el nombre se conserva y se retoma con un pronombre: «¿Viene tu hermano?»
+- Ces trois formes veulent dire la même chose, mais elles ne disent pas la même chose de celui qui parle.
+  es: Estas tres formas quieren decir lo mismo, pero no dicen lo mismo de quien habla.
+- À l'écrit, la forme inversée est la règle : on la trouve dans les lettres, les articles et les discours, et dans toute conversation soignée.
+  es: Por escrito, la forma invertida es lo normal: aparece en las cartas, en los artículos, en los discursos y en cualquier conversación cuidada.
+- À table, en revanche, elle est rare : personne ne demande « Vient-il manger ? » à celui qui a déjà la fourchette à la main.
+  es: En la mesa, en cambio, es rara: nadie pregunta «¿Viene a comer?» a quien ya tiene el tenedor en la mano.
+- À la maison, on dit plutôt : « On y va ? »
+  es: En casa se dice más bien: «¿Nos vamos?»
+- Le on remplace nous, et il est partout dans la conversation : on mange, on part, on se voit demain.
+  es: El «on» ocupa el lugar de «nous» y aparece por todas partes: comemos, nos vamos, nos vemos mañana.
+- Dans la langue parlée, on laisse aussi tomber le ne : « Je sais pas », « Il vient pas ce soir ».
+  es: En el habla también se omite el «ne»: «No lo sé», «No viene esta noche».
+- Ça remplace cela, et personne ne dit « cela » au téléphone à sa mère.
+  es: «Ça» sustituye a «cela», y nadie dice «cela» por teléfono a su madre.
+- L'écrit garde le ne, écrit cela là où l'on dit ça, et nous là où l'on dit on.
+  es: El escrito conserva el «ne», escribe «cela» donde se dice «ça» y «nous» donde se dice «on».
+- Dans les écoles françaises, on parle de trois niveaux de langue : familier, courant et soutenu.
+  es: En las escuelas francesas se habla de tres niveles de lengua: familiar, corriente y elevado.
+- Une élève les appelle des tiroirs : on ouvre celui dont on a besoin.
+  es: Una alumna los llama «cajones»: se abre el que hace falta.
+- Le registre n'est pas seulement une question de politesse : c'est une question de situation.
+  es: El registro no es solo cuestión de cortesía: es cuestión de situación.
+- Chaque tournure a son registre, et le bon registre dépend de la personne qu'on a en face.
+  es: Cada construcción tiene su registro, y el adecuado depende de la persona que tienes delante.
+- En espagnol aussi, la voix suffit pour poser la question ; le choix entre tu et vous est une autre affaire.
+  es: En español también basta la voz para hacer la pregunta; la elección entre tú y usted es otra cuestión.
+- Je le reconnais : à la maison, il m'arrive de parler comme dans mes cours.
+  es: Lo reconozco: en casa, a veces hablo como en mis clases.
+- Pour l'instant, retenez l'essentiel : la voix ne change pas le mot, mais elle change le ton.
+  es: Por ahora, quedémonos con lo esencial: la voz no cambia la palabra, pero cambia el tono.
+- Hier soir, j'ai crié depuis la cuisine : « Viens-tu à table ? »
+  es: Anoche grité desde la cocina: «¿Vienes a la mesa?»
+- Mon fils, qui a seize ans, a répondu sans lever les yeux de son téléphone : « Pourquoi tu parles comme un livre ? »
+  es: Mi hijo, que tiene dieciséis años, contestó sin levantar la vista del teléfono: «¿Por qué hablas como un libro?»
+
+notes.es:
+1. Viens-tu ? (título): en español la misma pregunta se hace con la voz sola, «¿Vienes?», y el francés añade la forma invertida, que es la que da título al ensayo. El texto empieza por la forma más sencilla y acaba con la más marcada.
+2. Il y a trois façons (frase 2): «façon» aquí es «manera», no «forma» (forme). La frase dice que cada una de las tres formas revela algo de la relación entre quien habla y quien escucha, no solo el contenido de la pregunta.
+3. La première est la plus fréquente à l'oral (frase 3): la voz sola conserva el orden de la frase y sube al final. «À l'oral» es «en la lengua hablada». Es la forma más común en la conversación; por escrito aparece sobre todo en los diálogos.
+4. Est-ce que tu viens ? (frase 5): «est-ce que» va delante de la frase y no cambia el orden de sujeto y verbo. Ya aparece en «Qu'est-ce que vous prenez ?» (Fundamentos, lección 17). En español no hay una partícula equivalente.
+5. Viens-tu ? (frase 7): la inversión une el verbo y el sujeto con un guion. El mismo mecanismo aparece en «jura-t-il» (Perfeccionamiento, lección 23, nota 9), pero allí se usa después de una cita, no en una pregunta directa.
+6. A-t-elle fini ? Y a-t-il du pain ? (frase 9): la -t- aparece solo si el verbo acaba en vocal y el sujeto es il, elle u on. «Vient-il» no la necesita, porque vient ya acaba en -t. En español la pregunta «¿Ha terminado ella?» no lleva ninguna marca de este tipo.
+7. Ton frère vient-il ? (frase 11): con un nombre como sujeto, el francés conserva el nombre y repite el sujeto como pronombre después del verbo. El español dice «¿Viene tu hermano?» sin pronombre, y en francés el pronombre es obligatorio.
+8. À l'écrit, la forme inversée est la règle (frase 13): «la règle» aquí significa lo habitual, no un precepto. La forma también aparece en la conversación cuidada, pero no es la de todos los días.
+9. À table, en revanche, elle est rare (frase 14): la imagen es de alguien ya sentado y dispuesto a comer. El «il» de «Vient-il manger ?» se refiere a una persona presente, y por eso la pregunta sobra.
+10. On y va ? (frase 15) y Le on remplace nous (frase 16): «on» toma el lugar de «nous» en la conversación corriente, y el verbo va en tercera persona del singular, «on va». En español la forma es «nos vamos». Ya aparece en «On mange à quelle heure ?» (Fundamentos, lección 11).
+11. Je sais pas (frase 17): sin «ne», «Il vient pas ce soir» es familiar. En el habla corriente se oye, y en el escrito el «ne» se mantiene (frase 19): «L'écrit garde le ne». Son dos registros distintos de la misma frase.
+12. Ça remplace cela (frase 18): «ça» es la forma hablada de «cela»; en la lengua escrita se dice «cela». Ya aparece «Ça va ?» (Fundamentos, lección 3).
+13. Dans les écoles françaises, on parle de trois niveaux de langue (frase 20): «niveau de langue» es «nivel de lengua». «Soutenu» es «elevado» o «cuidado», no «sostenido». «Familier» es familiar y «courant» es corriente.
+14. Le registre n'est pas seulement une question de politesse (frase 22): «registre» es el nivel de lengua que pide una situación. La cortesía es solo una parte; también cuentan el lugar y la persona con quien se habla.
+15. Chaque tournure a son registre (frase 23): «tournure» es una construcción o una manera de decir, no un giro de la voz. Cada construcción pertenece a un registro, y el texto lo desarrolla en las frases siguientes.
+16. En espagnol aussi, la voix suffit (frase 24): el «tú» y el «usted» del francés se tratan en «On se tutoie ?» (Perfeccionamiento, lección 17), y los tres registros y el verlan, en «Trois versions» (Perfeccionamiento, lección 26).
+17. parle comme un livre (frase 28): «hablar como un libro» se dice también en España de quien habla con un registro más cuidado de lo que la ocasión pide.
+
+ex1:
+- Pourquoi ne vient-il pas, à ton avis ?
+  es: ¿Por qué no viene, en tu opinión? (a un amigo)
+- Ton cousin a-t-il pris le train ou la voiture ?
+  es: ¿Ha cogido tu primo el tren o el coche? (a un amigo)
+- On se voit demain, si tu veux, ou on attend la semaine prochaine ?
+  es: ¿Nos vemos mañana, si quieres, o esperamos a la semana que viene? (a un amigo)
+- Ça ne me dérange pas, Monsieur, mais cela ne change rien à la décision.
+  es: No me molesta, señor, pero eso no cambia nada de la decisión. (formal)
+- Je sais pas trop ce qu'elle veut dire, mais je sais qu'elle n'est pas contente.
+  es: No sé muy bien qué quiere decir, pero sé que no está contenta. (a un amigo)
+
+ex2:
+- Quand il crie, mon père parle comme un [livre].
+  es: Cuando se enfada, mi padre habla como un libro.
+- Il attendait à table, la fourchette à la [main].
+  es: Esperaba a la mesa, con el tenedor en la mano.
+- Dans une lettre on écrit « cela », mais à la maison on dit « [ça] ».
+  es: En una carta se escribe «cela», pero en casa se dice «ça».
+- À l'[écrit], la forme inversée est la règle.
+  es: Por escrito, la forma invertida es la regla.
+- Dans la conversation, le on remplace [nous].
+  es: En la conversación, el «on» sustituye a «nous».
+
+tasks:
+- L'auteure enseigne le français à des adultes. Il existe trois façons de poser une question : la voix seule (Tu viens ?), est-ce que (Est-ce que tu viens ?) et l'inversion (Viens-tu ?). Chacune dit quelque chose de celui qui parle. À l'oral, on laisse tomber le ne, on dit on pour nous et ça pour cela ; l'écrit garde ces formes. À la fin, la mère demande « Viens-tu à table ? », et son fils répond : « Pourquoi tu parles comme un livre ? »
+  task.es: Resume el ensayo en unas 60 palabras, en francés: qué formas de preguntar hay y qué señala cada una, cómo se habla y cómo se escribe, y cómo acaba el texto.
+  rubric.es: Las tres formas de preguntar y lo que señala cada una están bien; ne, on y ça aparecen en el habla y en el escrito; no hay opinión propia; el resumen tiene unas 60 palabras; el final, la cena y la respuesta del hijo, está bien contado.
+- Tu viens ce soir ? / Est-ce que tu viens ce soir ? / Viens-tu ce soir ?
+  task.es: Haz cinco preguntas del tipo del texto, en las tres formas (voz sola, est-ce que e inversión), a un amigo, a un compañero o a un desconocido, cada una con su forma de tratamiento.
+  rubric.es: Cada pregunta aparece en las tres formas; cada inversión es correcta (-t- solo con il, elle o on y verbo en vocal; nombre más pronombre); el tratamiento (tu o vous) se mantiene dentro de cada pregunta; el sentido de cada pregunta no cambia.
+
+== 2 C1
+numeral: Deuxième leçon
+title: Cordialement
+title.es: Un saludo
+
+dialogue:
+- Dans un bureau, le premier courriel de la journée se juge souvent à sa dernière ligne.
+  es: En una oficina, el primer correo del día se juzga a menudo por su última línea.
+- Je fais ce métier depuis onze ans, et j'ai appris à lire les formules de politesse comme d'autres lisent le bulletin météo.
+  es: Llevo once años en este trabajo, y he aprendido a leer las fórmulas de cortesía como otros leen el parte del tiempo.
+- Commençons par la plus chaleureuse : « Bien à vous » s'écrit à quelqu'un qu'on connaît et qu'on apprécie.
+  es: Empecemos por la más cálida: «Bien à vous» se escribe a alguien a quien se conoce y se aprecia.
+- Viennent ensuite « Bien cordialement », qui reste agréable, puis « Cordialement », tout seul.
+  es: Después vienen «Bien cordialement», que sigue siendo agradable, y «Cordialement», a secas.
+- « Cordialement » est correct, mais il est froid.
+  es: «Cordialement» es correcto, pero frío.
+- « Sincères salutations » sonne plus administratif : je le vois surtout dans les lettres de réclamation.
+  es: «Sincères salutations» suena más administrativo: lo veo sobre todo en las cartas de reclamación.
+- En haut de l'échelle, il y a la formule longue de la lettre : « Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées. »
+  es: En lo alto de la escala está la fórmula larga de la carta: «Le ruego que acepte, señora, señor, la expresión de mis distinguidos saludos.»
+- Elle se trouve encore dans les lettres officielles, mais on ne l'écrit plus guère à un collègue du même service.
+  es: Todavía se encuentra en las cartas oficiales, pero casi nadie la escribe ya a un compañero del mismo servicio.
+- Pour un supérieur, on écrit souvent « sentiments respectueux » ; « meilleurs sentiments » est une variante plus détendue.
+  es: A un superior se le suele escribir «sentimientos respetuosos»; «mejores sentimientos» es una variante más relajada.
+- Les ouvertures suivent la même échelle.
+  es: Las aperturas siguen la misma escala.
+- « Bonjour Madame » est le plus courant, et « Madame, » tout seul est la forme la plus sobre.
+  es: «Bonjour Madame» es lo más habitual, y «Madame,» a secas es la forma más sobria.
+- « Chère Madame » ne s'écrit qu'à quelqu'un qu'on connaît : pour un inconnu, « Madame, » suffit.
+  es: «Chère Madame» solo se escribe a alguien a quien se conoce; con un desconocido basta «Madame,».
+- Au milieu du courriel, il y a les formules du corps, celles qu'on copie et qu'on colle chaque matin.
+  es: En el cuerpo del correo están las fórmulas que se copian y se pegan cada mañana.
+- « Je me permets de revenir vers vous » veut dire que j'ai déjà écrit et que je n'ai pas oublié.
+  es: «Je me permets de revenir vers vous» quiere decir que ya había escrito y que no lo he olvidado.
+- « Je reste à votre disposition » promet peu et laisse la porte ouverte.
+  es: «Je reste à votre disposition» promete poco y deja la puerta abierta.
+- « N'hésitez pas à me contacter » est aimable, sauf quand on l'écrit à quelqu'un qui n'a pas hésité à se plaindre.
+  es: «N'hésitez pas à me contacter» es amable, salvo cuando se escribe a alguien que no ha dudado en quejarse.
+- « Dans l'attente de votre retour » sert surtout à demander une réponse.
+  es: «Dans l'attente de votre retour» sirve sobre todo para pedir una respuesta.
+- Pour relancer un client qui n'a pas répondu, on commence souvent par « Je me permets de revenir vers vous ».
+  es: Para volver a reclamar a un cliente que no ha contestado, suele empezarse por «Je me permets de revenir vers vous».
+- Les puristes n'aiment pas « revenir vers quelqu'un » ; ils préfèrent « reprendre contact ».
+  es: Los puristas no ven con buenos ojos «revenir vers quelqu'un»; prefieren «reprendre contact».
+- Je souhaiterais savoir si la date vous convient : c'est le conditionnel de politesse, qui demande sans exiger.
+  es: Quisiera saber si la fecha le conviene: es el condicional de cortesía, que pide sin exigir.
+- Pourriez-vous me renvoyer le devis ? Le verbe est au conditionnel, mais la question reste une demande.
+  es: ¿Podría reenviarme el presupuesto? El verbo está en condicional, pero la pregunta sigue siendo una petición.
+- Un « Cordialement » tout sec, après un message froid, se lit comme une porte qui se referme.
+  es: Un «Cordialement» seco, después de un mensaje frío, se lee como una puerta que se cierra.
+- Les abréviations parlent aussi : « Cdlt » est la version la plus sèche.
+  es: Las abreviaturas también hablan: «Cdlt» es la versión más seca.
+- L'objet du courriel compte autant que la signature : « Relance » ne se lit pas comme « Question rapide ».
+  es: El asunto del correo cuenta tanto como la firma: «Relance» no se lee igual que «Pregunta rápida».
+- Les formules sont courtes, mais elles disent qui écrit à qui et depuis quand.
+  es: Las fórmulas son breves, pero dicen quién escribe a quién y desde cuándo.
+- Le plus instructif, c'est le vendredi soir : personne n'écrit un long courriel à dix-huit heures.
+  es: Lo más revelador es el viernes por la tarde: nadie escribe un correo largo a las seis.
+- Un vendredi, à 18 h 59, arrive le courriel de mon responsable : deux lignes, signées « Cdlt ».
+  es: Un viernes, a las 18:59, llega el correo de mi responsable: dos líneas, firmadas con «Cdlt».
+- Je sais que j'ai un problème.
+  es: Sé que tengo un problema.
+
+notes.es:
+1. Cordialement (título): es el cierre más neutro de la escala, y su equivalente en el registro neutro es «Un saludo»: correcto y poco cálido, nunca afectuoso.
+2. Le courriel (frase 1): «courriel» es el término oficial francés para el correo electrónico. «Mail» se dice igual en la conversación. En español, «correo» o «email».
+3. Les formules de politesse (frase 2): «formule de politesse» es «fórmula de cortesía». Las fórmulas de cierre francesas son más largas que las españolas, y por eso este texto las mira una a una.
+4. Bien à vous (frase 3): la más cálida de las que aquí aparecen. Se escribe a alguien que se conoce, y no sirve para una primera carta a un desconocido.
+5. Cordialement est correct, mais il est froid (frase 5): «Cordialement» se usa como cierre neutro, y «Un saludo» es su equivalente español en el mismo registro. Nunca se lee como cálido: un «Cordialement» seco tras un mensaje frío ya lo dice todo (frase 22).
+6. Sincères salutations (frase 6): suena administrativo, por eso aparece en las cartas de reclamación. Es una fórmula de registro neutro, no de cariño.
+7. Je vous prie d'agréer (frase 7): la fórmula completa es una oración: «Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées». Aparece ya en la carta al administrador de la finca (Fundamentos, lección 89).
+8. sentiments respectueux (frase 9): «sentimientos respetuosos» con un superior. «Meilleurs sentiments» es una variante más relajada, y el texto la dice así.
+9. Chère Madame (frase 12): en español, «Estimado señor» no equivale a «Cher Monsieur», porque «Cher» pide cierta confianza. Con un desconocido basta «Monsieur,» solo, como «Madame,».
+10. revenir vers (frase 14): «Je me permets de revenir vers vous» es una fórmula frecuente en la oficina, pero no es la mejor. Los puristas la critican (frase 19), y «reprendre contact» es la alternativa que el texto propone.
+11. relancer (frase 18): «relancer» es «volver a reclamar» a alguien que no ha respondido. Es la palabra de la oficina para el recordatorio: «relancer un client» es insistir sin ser grosero.
+12. N'hésitez pas à me contacter (frase 16): el «pas» con «ne» forma la negación, y «hésiter à» va con infinitivo. «No dude en» es el equivalente español.
+13. Dans l'attente de votre retour (frase 17): «attente» es «espera». La fórmula sirve para pedir una respuesta, y se escribe al final, antes de la despedida.
+14. Je souhaiterais savoir (frase 20): es el condicional de cortesía, que suaviza la petición. Se forma con la base del futuro y las terminaciones del imperfecto (Fundamentos, lección 85); «quisiera» es el equivalente español.
+15. Pourriez-vous me renvoyer le devis (frase 21): «pourriez» también es condicional, y pide sin mandar, como «¿podría?». «Devis» es «presupuesto».
+16. Cdlt (frase 23): la abreviatura de «cordialement». Una firma abreviada suena a prisa o a distancia, según el mensaje que la precede.
+17. Relance (frase 24): «l'objet» es el asunto del correo. «Relance» en el asunto anuncia que es un segundo mensaje, y «Question rapide» anuncia otra cosa.
+18. dix-huit heures (frase 26) y 18 h 59 (frase 27): en Francia se escribe «18 h 59»; en España, «18:59». Las horas cuentan aquí: a esa hora de un viernes nadie escribe un mensaje largo.
+
+ex1:
+- Je vous demande pardon pour mon retard, Monsieur.
+  es: Le ruego que tenga a bien disculpar mi retraso, señor. (formal)
+- Pourriez-vous m'envoyer le contrat avant vendredi ?
+  es: ¿Podría hacerme llegar el contrato antes del viernes? (formal)
+- Nous ne sommes pas en mesure de donner suite à votre demande.
+  es: No estamos en condiciones de dar curso a su solicitud. (formal)
+- Je me permets de revenir vers vous au sujet de notre rendez-vous.
+  es: Me permito volver a dirigirme a usted a propósito de nuestra reunión. (formal)
+- Tu peux me dire si on se voit toujours demain ?
+  es: ¿Me dices si quedamos mañana? (a un compañero)
+
+ex2:
+- Je reste à votre [disposition] pour toute question.
+  es: Quedo a su disposición para cualquier pregunta. (formal)
+- Dans l'[attente] de votre réponse, je vous souhaite une bonne journée.
+  es: A la espera de su respuesta, le deseo un buen día. (formal)
+- N'hésitez [pas] à me contacter si besoin.
+  es: No dude en ponerse en contacto conmigo si hace falta. (formal)
+- Je vous prie d'[agréer], Madame, l'expression de mes salutations distinguées.
+  es: Le ruego que acepte, señora, la expresión de mis distinguidos saludos.
+- Nous [serions] heureux d'étudier votre offre.
+  es: Estaríamos encantados de estudiar su oferta. (formal)
+
+tasks:
+- (1) Chère Madame, je vous remercie pour votre proposition. Malheureusement, nous ne pourrons pas la retenir cette année. Bien à vous. (2) Madame, merci pour votre proposition. Nous ne pourrons pas y donner suite cette année. Cordialement. (3) Madame, nous avons bien reçu votre proposition. Nous ne pourrons pas y donner suite cette année. Je vous prie d'agréer, Madame, l'expression de mes salutations distinguées.
+  task.es: Escribe tres veces el mismo rechazo breve a una clienta, de más cálido a más frío: en cada versión cambia el saludo, las dos frases del cuerpo y la despedida, pero el mensaje es siempre el mismo.
+  rubric.es: El mismo mensaje tres veces; cada versión coherente de principio a fin; las fórmulas son reales; se nota el cambio de registro de una versión a otra; la versión más fría sigue siendo cortés.
+
+== 3 C1
+numeral: Troisième leçon
+title: La galette des rois
+title.es: La galette de Reyes
+
+dialogue:
+- La directrice : Bon, on attend Théo, et on coupe la galette des rois.
+  es: La directora: Bueno, esperamos a Théo y cortamos la galette de Reyes.
+- Julien : Il est déjà sous la table, il veut distribuer les parts.
+  es: Julien: Ya está debajo de la mesa, quiere repartir las porciones.
+- Théo : Je suis l'alternant, c'est ma troisième galette ici, et je connais la règle : celui qui est sous la table dit à qui revient chaque part.
+  es: Théo: Soy el alternante, es mi tercera galette aquí, y me sé la regla: el que está debajo de la mesa dice a quién le toca cada porción.
+- Nadia : Julien, je voudrais la plus petite part, s'il te plaît.
+  es: Nadia: Julien, para mí querría la porción más pequeña, por favor.
+- Julien : Tu fais attention, ou tu as peur de la fève ?
+  es: Julien: ¿Te cuidas, o tienes miedo del haba?
+- Nadia : Je fais attention, et je n'ai jamais trouvé la fève de ma vie.
+  es: Nadia: Me cuido, y en mi vida he encontrado el haba.
+- Marion : Moi, je n'ai rien contre la frangipane, mais chez moi, dans le Sud, on mange plutôt une brioche.
+  es: Marion: Yo no tengo nada contra la frangipane, pero en mi tierra, en el Sur, se suele comer una brioche.
+- La directrice : Marion, vous aurez une brioche la prochaine fois. Pour aujourd'hui, on va faire simple.
+  es: La directora: Marion, la próxima vez tendrá su brioche. Hoy lo hacemos sencillo.
+- Théo : Je commence par vous, madame la directrice : c'est la règle.
+  es: Théo: Empiezo por usted, señora directora: es la norma.
+- Julien : Vous aurez la plus grosse part, madame, c'est normal.
+  es: Julien: Usted tendrá la porción más grande, señora, es lo normal.
+- Marion : Quelle bonne idée, la frangipane.
+  es: Marion: Qué buena idea, lo de la frangipane.
+- Julien : Tu n'en reprends pas, Nadia ?
+  es: Julien: ¿No repites, Nadia?
+- Nadia : Non, je n'en reprendrai pas, je fais attention.
+  es: Nadia: No, no repetiré, me cuido.
+- Marion : C'est très… feuilleté.
+  es: Marion: Está muy… hojaldrada.
+- Théo : Pour la fève, je ne regarde jamais : je regarde le plafond, c'est plus honnête.
+  es: Théo: Con el haba nunca miro: miro al techo, es más honrado.
+- La directrice : Théo, coupez, et on verra bien qui sera roi ou reine aujourd'hui.
+  es: La directora: Théo, corte usted, y ya veremos quién será rey o reina hoy.
+- Nadia : Et la couronne, elle va à qui ?
+  es: Nadia: ¿Y la corona, para quién es?
+- Théo : À celui ou à celle qui trouve la fève : il ou elle devient roi ou reine, et porte la couronne en papier toute l'après-midi.
+  es: Théo: Para el que encuentra el haba: se convierte en rey o reina y lleva la corona de papel toda la tarde.
+- Julien : Et souvent, quand on tire les rois, celui qui trouve la fève apporte la galette de l'année suivante.
+  es: Julien: Y a menudo, cuando se reparten las galettes, el que encuentra el haba trae la del año siguiente.
+- Théo : Voici votre part, madame, avec beaucoup de frangipane.
+  es: Théo: Aquí tiene su porción, señora, con mucha frangipane.
+- Julien : Théo, tu n'oublies pas les autres ? Il ne reste que des petites parts.
+  es: Julien: Théo, ¿no te olvidas de los demás? Solo quedan porciones pequeñas.
+- Théo : Chacun a la sienne, ne t'inquiète pas.
+  es: Théo: Cada uno tiene la suya, no te preocupes.
+- Marion : Vous ne goûtez pas, madame ?
+  es: Marion: ¿No prueba usted, señora?
+- La directrice : Si, je goûte. Attention, il y a quelque chose de dur.
+  es: La directora: Sí, pruebo. Cuidado, hay algo duro.
+- Julien : Une fève ?
+  es: Julien: ¿Un haba?
+- La directrice : Une fève, oui. Je suis reine.
+  es: La directora: Un haba, sí. Soy la reina.
+- Nadia : Pour la troisième année de suite, madame, vous êtes reine.
+  es: Nadia: Por tercer año seguido, señora, usted es la reina.
+- Marion : Et le plafond, Théo, il est toujours aussi intéressant ?
+  es: Marion: Y el techo, Théo, ¿sigue siendo tan interesante?
+- Théo : Très intéressant, oui.
+  es: Théo: Muy interesante, sí.
+- La directrice : Quel hasard !
+  es: La directora: ¡Qué casualidad!
+
+notes.es:
+1. La galette des rois (título): la galette de Reyes es un hojaldre con crema de almendra, la frangipane, que se come sobre todo en París y en el norte; en el Sur se suele comer una brioche. Quien encuentra la fève es rey o reina.
+2. Je suis l'alternant (frase 3): un alternant es un estudiante que alterna clases y trabajo en una empresa. Théo es el más joven del equipo, y por eso le toca repartir.
+3. on attend Théo, on coupe (frase 1): la directora usa «on» para hablar del equipo y «vous» con cada persona: «Marion, vous aurez» (frase 8), «Théo, coupez» (frase 16). Es el tratamiento de jefa con su equipo.
+4. je voudrais la plus petite part (frase 4): «je voudrais» es el condicional de cortesía, que pide sin exigir (Fundamentos, lección 85). «Querría» es el equivalente español.
+5. Tu fais attention, ou tu as peur de la fève ? (frase 5): entre colegas que se tutean, Julien usa «tu». «Avoir peur de» es «tener miedo de». «Fève» es «haba».
+6. je n'ai jamais trouvé la fève de ma vie (frase 6): «de ma vie» es «en mi vida». «Ne ... jamais» niega la experiencia: nunca.
+7. je n'ai rien contre la frangipane (frase 7): «n'ai rien contre» es «no tengo nada contra». La brioche, dice Marion, es la de su tierra: el texto lo presenta como costumbre del Sur, no como regla de todo el país.
+8. Quelle bonne idée, la frangipane (frase 11): lo que dice es «qué buena idea». Lo que quiere decir es que no era la suya. Se sabe porque Marion ya había preferido la brioche (frase 7).
+9. je n'en reprendrai pas, je fais attention (frase 13): «en» sustituye a la galette y «reprendre» es «repetir» (servirse otra vez). La frase dice que no repetirá, y el lector entiende que la galette no le gusta, porque Nadia ya se había descrito como alguien que se cuida (frase 6).
+10. Il ne reste que des petites parts (frase 21): «ne ... que» equivale a «solo». Tras «que» va lo que queda, y aquí es el resto del reparto.
+11. C'est très… feuilleté (frase 14): «feuilleté» es «hojaldrado», y la pausa de los puntos suspensivos cambia el sentido: Marion no termina la frase, y el lector la completa con la brioche de la frase 7.
+12. Pour la fève, je ne regarde jamais : je regarde le plafond (frase 15): «regarder» aquí es «mirar», y «c'est plus honnête» es «es más honrado». La frase vuelve al final del texto.
+13. Théo, coupez, et on verra bien (frase 16): «coupez» es el imperativo de «couper» con «vous». «On verra bien» es «ya veremos». Con «roi ou reine» no va artículo: el sustantivo indica el papel.
+14. Il ou elle devient roi ou reine (frase 18): «celui ou à celle» concuerda en género; en el texto, el premio se describe con «porte la couronne en papier».
+15. quand on tire les rois (frase 19): «tirer les rois» es repartir la galette y buscar la fève. En España, quien encuentra el haba suele pagar el siguiente roscón; en Francia, en muchas oficinas, trae la galette del año siguiente.
+16. Théo, tu n'oublies pas les autres ? (frase 21): entre los colegas, «tu». Théo, en cambio, usa «vous» con la directora (frase 9).
+17. Pour la troisième année de suite (frase 27): «de suite» es «seguido»; «tout de suite» es «enseguida», otra expresión. Y a una pregunta negativa, el francés responde «si», no «oui» (frase 24).
+18. Quel hasard ! (frase 30): «hasard» es «azar» o «casualidad». La palabra no aparece antes del final, y al final se dice en una frase corta.
+
+ex1:
+- Si tu veux, on coupe la brioche en deux, mais moi, je n'en reprendrai pas.
+  es: Si quieres, la partimos en dos, pero yo no repetiré. (a un amigo)
+- Il ne reste que deux parts, et personne ne les a prises.
+  es: Solo quedan dos porciones, y nadie las ha cogido.
+- Pourriez-vous nous dire qui a apporté la galette des rois ?
+  es: ¿Podría decirnos quién ha traído el pastel de Reyes? (formal)
+- Je me demande si la fève est encore dans la part de Théo.
+  es: Me pregunto si el haba sigue en la porción de Théo. (a un amigo)
+- C'est la troisième année de suite qu'elle tombe dans la même part.
+  es: Es el tercer año seguido que cae en la misma porción.
+
+ex2:
+- Tu as [peur] de la fève ?
+  es: ¿Tienes miedo del haba? (a un amigo)
+- Il a gagné trois fois de [suite].
+  es: Ganó tres veces seguidas.
+- Je n'ai jamais trouvé une fève de ma [vie].
+  es: En mi vida he encontrado un haba.
+- Vous avez [raison], madame : la frangipane est trop sèche.
+  es: Tiene usted razón, señora: la frangipane está demasiado seca. (formal)
+- Pour aujourd'hui, on va faire [simple].
+  es: Hoy lo hacemos sencillo.
+
+tasks:
+- Julien : Théo en fait un peu trop, mais j'aime bien le voir s'amuser. Nadia : Cette frangipane est sèche, et je ne veux pas le dire devant la directrice. Marion : La brioche me manque, et tout le monde le sait. Théo : Je sais où est la fève, et le plafond est très intéressant.
+  task.es: Escribe en francés lo que piensa de verdad cada uno de los cuatro, una frase por persona, como si lo pensaran en voz baja.
+  rubric.es: Una idea por persona y fiel al texto; el sobrentendido queda claro; el registro familiar, si se usa, es coherente; no aparece ningún hecho nuevo.
+- Bonjour à toutes et à tous, la galette des rois de la semaine prochaine aura lieu jeudi à seize heures, dans la salle de réunion. Julien apporte la galette, et Théo s'occupe des couronnes en papier. Merci de confirmer votre présence avant mercredi. Bien à vous.
+  task.es: Escribe el correo que invita al equipo a la galette de la semana que viene: día, hora y quién la trae, con fórmulas de oficina y un tono ligero.
+  rubric.es: El registro es de oficina, con vous o con el on del equipo, sin mezclarlos; día, hora y quién trae la galette están dichos; la apertura y la despedida son fórmulas reales; el tono es ligero.
+
+== 4 C1
+numeral: Quatrième leçon
+title: Les mots du hall
+title.es: Las notas del portal
+
+dialogue:
+- Il est rappelé aux résidents que le hall n'est pas un local à vélos.
+  es: Se recuerda a los vecinos que el portal no es un local para bicicletas.
+- Merci de bien vouloir les ranger dans le local prévu à cet effet.
+  es: Rogamos que tengan a bien guardarlas en el local previsto para ello.
+- Merci pour ce rappel, mais le local est fermé depuis mars.
+  es: Gracias por el aviso, pero el local lleva cerrado desde marzo.
+- Les vélos sont donc au hall, faute de mieux.
+  es: Así que las bicicletas están en el portal, a falta de algo mejor.
+- Il serait souhaitable que quelqu'un fasse réparer la serrure avant l'été.
+  es: Sería deseable que alguien hiciera reparar la cerradura antes del verano.
+- Certaines personnes se reconnaîtront, et la serrure sera réparée dans les meilleurs délais.
+  es: Algunas personas se reconocerán, y la cerradura se arreglará lo antes posible.
+- Merci de votre compréhension.
+  es: Gracias por su comprensión.
+- Le vélo, c'est le mien. Pardon.
+  es: La bici es mía. Perdón.
+- Il est inadmissible que les poubelles restent dans le hall depuis trois jours.
+  es: Es inadmisible que las basuras se queden en el portal desde hace tres días.
+- Un voisin excédé.
+  es: Un vecino harto.
+- Il est demandé de ne pas laisser les poubelles dans le hall en dehors du jour de collecte.
+  es: Se pide que no se dejen las basuras en el portal fuera del día de recogida.
+- Merci de votre civisme.
+  es: Gracias por su civismo.
+- Le civisme, justement, consiste à baisser la musique après vingt-deux heures.
+  es: El civismo, precisamente, consiste en bajar la música después de las diez de la noche.
+- Sans vouloir vous offenser, le troisième étage n'est pas le seul à faire du bruit.
+  es: Sin ánimo de ofender, el tercero tampoco es el único que hace ruido.
+- Il est rappelé que le tapage nocturne gêne tout l'immeuble.
+  es: Se recuerda que el ruido nocturno molesta a todo el edificio.
+- Je ne fais pas de tapage nocturne : je joue du piano avant vingt-deux heures.
+  es: Yo no hago ruido nocturno: toco el piano antes de las diez de la noche.
+- Il serait souhaitable que les voisins s'expliquent de vive voix, plutôt que sur la porte.
+  es: Sería deseable que los vecinos se explicaran en persona, y no en la puerta.
+- Un colis destiné au 2e a été pris par erreur au 4e.
+  es: Un paquete destinado al 2.º ha sido cogido por error en el 4.º.
+- Merci de bien vouloir le rapporter à la loge.
+  es: Rogamos que lo devuelvan a la portería.
+- Le colis était sur mon palier depuis une semaine, et je l'ai rapporté hier.
+  es: El paquete estaba en mi rellano desde hace una semana, y lo devolví ayer.
+- Le locataire du 2e, qui attend toujours son colis.
+  es: El inquilino del 2.º, que todavía espera su paquete.
+- Le colis a été rendu. Merci de votre compréhension.
+  es: El paquete ha sido devuelto. Gracias por su comprensión.
+- Je ne vois pas pourquoi le hall devrait servir de dépôt.
+  es: No veo por qué el portal debería servir de almacén.
+- Il serait souhaitable que chacun range ses affaires dans son propre palier.
+  es: Sería deseable que cada uno guardara sus cosas en su propio rellano.
+- Certaines personnes ne lisent plus les notes, c'est dommage.
+  es: Algunas personas ya no leen las notas, y es una pena.
+- Merci de bien vouloir noter, dans ce cas, le nom de la personne concernée.
+  es: Rogamos que, en ese caso, anoten el nombre de la persona afectada.
+- Un voisin excédé, encore, et de plus en plus.
+  es: Un vecino harto, otra vez, y cada vez más.
+- Je propose que nous nous retrouvions autour d'un café, plutôt que devant cette porte.
+  es: Propongo que nos veamos tomando un café, en vez de delante de esta puerta.
+- Il est vrai que la porte, à force, ressemble à un journal.
+  es: Lo cierto es que la puerta, a fuerza de notas, parece un periódico.
+- Le conseil syndical vous remercie, par avance, de votre bonne volonté.
+  es: El consejo de la comunidad les da las gracias de antemano por su buena voluntad.
+- Il est souhaitable que chacun relise les notes avant de les commenter.
+  es: Es deseable que cada uno lea las notas antes de comentarlas.
+- Merci de ne plus coller de mots sur cette porte.
+  es: Rogamos que dejen de pegar palabras en esta puerta.
+
+notes.es:
+1. Les mots du hall (título): «hall» aquí es el portal del edificio, no el vestíbulo de un hotel. «Les mots» son las notas pegadas en la puerta, y el texto las lee en orden.
+2. Il est rappelé aux résidents que (frase 1): «il est rappelé que» es una fórmula impersonal de aviso, y «rappeler» es «recordar». «Résidents» son los vecinos que viven en el edificio.
+3. Merci de bien vouloir les ranger (frase 2): «merci de» va con infinitivo, y «bien vouloir» es «tener a bien». Juntas dan una petición educada, y el texto la usa para algo que no se pide con educación.
+4. Merci pour ce rappel, mais le local est fermé (frase 3): la cortesía del «merci» es el arma: el «mais» devuelve la nota a quien la escribió. Lo que se quiere decir es que el aviso no sirve, porque el local está cerrado.
+5. Il serait souhaitable que quelqu'un fasse réparer (frase 5): tras «il serait souhaitable que», va subjuntivo: «fasse». Sería deseable que alguien hiciera reparar... El condicional de «serait» suaviza la frase, igual que «je souhaiterais» (lección 2, nota 14).
+6. Certaines personnes se reconnaîtront (frase 6): «se reconnaître» es «reconocerse». El futuro sirve para decir que el aviso va dirigido a alguien concreto, sin nombrarlo.
+7. Le vélo, c'est le mien. Pardon. (frase 8): «le mien» es «el mío», pronombre posesivo que sustituye a «mon vélo». La nota de un niño es la única que pide perdón sin ironía.
+8. Il est inadmissible que les poubelles restent (frase 9): tras «il est inadmissible que» va subjuntivo. En «restent», con verbos del primer grupo, la forma del subjuntivo coincide con la del indicativo en la tercera del plural: el texto no cambia la forma, solo el modo.
+9. Un voisin excédé (frase 10): «excédé» es «harto», de quien ya no aguanta. F: no es el español «excedido», que habla de cantidad; aquí se dice de una persona.
+10. Il est demandé de ne pas laisser (frase 11): «il est demandé de» más infinitivo es la pasiva impersonal: «se pide no dejar». La fórmula es de oficina, y la nota la usa para un hecho muy concreto.
+11. Le civisme, justement, consiste à baisser (frase 13): «justement» aquí es una réplica: «precisamente». «Consiste à» más infinitivo es «consiste en» más sustantivo.
+12. Il est rappelé que le tapage nocturne gêne (frase 15): «tapage nocturne» es el ruido de noche. La expresión suena a aviso oficial, y el texto la usa así para ironizar.
+13. Je ne fais pas de tapage nocturne (frase 16): tras «ne ... pas» el artículo indefinido o partitivo se convierte en «de»: «pas de tapage». «Joue du piano» es «toca el piano» con el partitivo «du».
+14. Un colis destiné au 2e a été pris (frase 18): la pasiva «a été pris» y, después, «a été rendu» (frase 22), con el mismo verbo en participio. «Colis» es «paquete», y «destiné à» es «destinado a».
+15. Merci de bien vouloir le rapporter à la loge (frase 19): «la loge» es la portería del edificio, donde está el portero. F: no es «la logia».
+16. Le colis était sur mon palier depuis une semaine (frase 20): «palier» es el rellano de la escalera, no la palanca. El imperfecto describe lo que estaba ocurriendo, y «depuis» da la duración.
+17. Le colis a été rendu (frase 22): la pasiva en pasado, con «a été». Frente al aviso del portero, aquí la frase es breve y definitiva.
+18. Merci de ne plus coller de mots sur cette porte (frase 32): «ne plus» es «ya no», y «coller» es «pegar». Es la última nota, y cierra la serie.
+
+ex1:
+- Il serait souhaitable que les poubelles soient prêtes le soir même, sans faute.
+  es: Sería deseable que las basuras estuvieran listas esa misma noche, sin falta. (formal)
+- Il est inadmissible que la porte reste ouverte toute la nuit.
+  es: Es inadmisible que la puerta se quede abierta toda la noche. (formal)
+- Un colis a été remis au mauvais étage, et le facteur n'a rien laissé.
+  es: Un paquete se ha entregado en la planta equivocada, y el cartero no ha dejado nada. (formal)
+- Merci de bien vouloir baisser le son, sans vouloir vous déranger.
+  es: Le rogamos que tenga a bien bajar el volumen, sin ánimo de molestarle. (formal)
+- Certaines personnes ont oublié qu'un hall n'est pas un garage à vélos.
+  es: Algunas personas han olvidado que un portal no es un garaje para bicicletas.
+
+ex2:
+- Les vélos sont donc au hall, faute de [mieux].
+  es: Las bicicletas están, pues, en el portal, a falta de algo mejor.
+- Merci de bien [vouloir] ranger vos affaires.
+  es: Le rogamos que tenga a bien recoger sus cosas. (formal)
+- Certaines personnes se [reconnaîtront].
+  es: Algunas personas se reconocerán.
+- La serrure sera réparée dans les meilleurs [délais].
+  es: La cerradura se arreglará lo antes posible.
+- Le hall n'est pas un local à [vélos].
+  es: El portal no es un local para bicicletas.
+
+tasks:
+- Merci de votre rappel. Il serait souhaitable que nous nous parlions de vive voix, mais merci de bien vouloir frapper à ma porte plutôt que d'écrire sur la vôtre. Merci de votre compréhension. Un voisin qui lit toujours les notes.
+  task.es: Responde a la última nota con una nota tuya: el mismo género y su registro, una petición clara, la ironía dentro de la cortesía y una firma de este tipo de notas.
+  rubric.es: El registro es el de la nota de portal; hay una sola petición clara; la ironía se mantiene dentro de la cortesía; la firma es propia del género; la respuesta es breve.
+- Bonjour, pourriez-vous ranger votre vélo dans le local à vélos ? Il est à nouveau ouvert depuis hier. Merci beaucoup, et bonne journée !
+  task.es: Convierte una de las notas en un mensaje amable a la vecina o al vecino: la misma petición, tú o usted elegido y mantenido, sin fórmulas impersonales y con calidez.
+  rubric.es: La petición es la misma de la nota; se usa tú o usted de principio a fin; no aparece ninguna fórmula impersonal; el tono es cálido; el mensaje cabe en unas pocas líneas.
+
+== 5 C1
+numeral: Cinquième leçon
+title: La fête des voisins
+title.es: La fiesta de los vecinos
+
+dialogue:
+- Mes chers voisins, bonsoir à toutes et à tous, et merci d'être venus dans la cour.
+  es: Queridos vecinos, buenas noches a todos, y gracias por venir al patio.
+- Je suis la plus ancienne de l'immeuble, et je vous demande pardon d'avance si je parle un peu longtemps.
+  es: Soy la más antigua del edificio, y les pido perdón de antemano si hablo un poco largo.
+- Alors, bon, je vais faire court.
+  es: Bueno, voy a ser breve.
+- Cela fait quarante ans que j'habite dans cette maison, et j'ai vu passer des familles, des chiens, deux ascenseurs et une dizaine de gardiens.
+  es: Hace cuarenta años que vivo en esta casa, y he visto pasar familias, perros, dos ascensores y una docena de porteros.
+- Vous savez, on ne se connaît pas toujours, mais on se reconnaît.
+  es: Ya saben, no siempre nos conocemos, pero nos reconocemos.
+- Cette soirée, au printemps, nous rappelle que le voisinage peut manger ensemble sans rien attendre des autres.
+  es: Esta velada, en primavera, nos recuerda que el vecindario puede comer junto sin esperar nada de los demás.
+- Je tiens à remercier ceux qui ont installé les tables, et ceux qui ont descendu les chaises du troisième sans se plaindre.
+  es: Quiero dar las gracias a quienes han puesto las mesas, y a quienes han bajado las sillas del tercero sin quejarse.
+- Enfin, bon, je n'ai pas fini : il y a les desserts.
+  es: En fin, bueno, todavía no he terminado: quedan los postres.
+- Il y a une chose que je veux raconter, parce qu'elle s'est passée ici, dans cette cour.
+  es: Hay algo que quiero contar, porque ocurrió aquí, en este patio.
+- Un soir, la porte de l'immeuble s'est refermée derrière nous, et nous nous sommes retrouvés tous sur le palier, sans clés.
+  es: Una noche, la puerta del portal se cerró detrás de nosotros, y nos quedamos todos en el rellano, sin llaves.
+- Monsieur Lacombe, qui habitait au cinquième à l'époque, avait le double des clés, et personne ne savait où il l'avait mis.
+  es: El señor Lacombe, que vivía en el quinto, tenía el duplicado de las llaves, y nadie sabía dónde lo había puesto.
+- Alors, il a fallu attendre le serrurier, qui est arrivé à minuit, et pendant ce temps nous avons chanté, bon, à voix basse.
+  es: Así que hubo que esperar al cerrajero, que llegó a medianoche, y mientras tanto cantamos, bueno, en voz baja.
+- Vous savez ce que c'est, quand la nuit n'en finit plus.
+  es: Ya saben lo que es cuando la noche no se acaba nunca.
+- Et puis le serrurier a ouvert la porte, et nous sommes rentrés, un peu honteux, comme des enfants.
+  es: Y luego el cerrajero abrió la puerta, y entramos, un poco avergonzados, como niños.
+- Enfin, voilà : ce jour-là, j'ai compris qu'un immeuble, c'est aussi une famille qu'on ne choisit pas.
+  es: Bueno, así fue: ese día entendí que un edificio es también una familia, y que no se elige.
+- Je ne vais pas vous faire un discours, mais je voudrais dire une chose.
+  es: No voy a hacerles un discurso, pero quiero decir una cosa.
+- Je pense à ceux qui ne sont plus là, et à ceux qui viennent d'arriver.
+  es: Pienso en quienes ya no están, y en quienes acaban de llegar.
+- Que cette soirée soit longue, et que personne ne rentre tôt.
+  es: Que esta velada sea larga, y que nadie se vaya temprano.
+- Que la musique reste raisonnable, pourvu que monsieur Lacombe ne frappe pas au plafond.
+  es: Que la música no se pase, con tal de que el señor Lacombe no dé golpes en el techo.
+- Vive les voisins, vive le printemps, et vive la cour de cet immeuble !
+  es: ¡Vivan los vecinos, viva la primavera y viva el patio de este edificio!
+- Bon, je vous demande de lever vos verres.
+  es: Bueno, les pido que alcen sus copas.
+- À la vôtre ! Santé !
+  es: ¡Por ustedes! ¡Salud!
+- Regardez-vous dans les yeux en trinquant : on dit que ça porte malheur de ne pas le faire.
+  es: Mírense a los ojos al brindar: se dice que da mala suerte no hacerlo.
+- Santé, tout le monde !
+  es: ¡Salud, a todos!
+- Et maintenant, mangez, parce que le gâteau de madame Renard refroidit.
+  es: Y ahora, coman, que el bizcocho de la señora Renard se enfría.
+- Enfin, je vous souhaite une bonne soirée, et surtout, pas de bruit après minuit.
+  es: En fin, les deseo una buena velada, y sobre todo, nada de ruido después de medianoche.
+- Je lève mon verre à monsieur Lacombe, du cinquième, qui ne descend jamais.
+  es: Levanto mi copa por el señor Lacombe, del quinto, que nunca baja.
+- Monsieur Lacombe, je vous vois derrière votre rideau !
+  es: Señor Lacombe, le veo detrás de la cortina.
+
+notes.es:
+1. La fête des voisins (título): «fête» es «fiesta» y «voisins» son los vecinos. Es una cena de primavera en la que el edificio come junto, en el patio. El texto no da fecha ni autor de la costumbre, y tampoco hace falta.
+2. Mes chers voisins (frase 1): «chers» aquí es afectuoso, y el discurso habla a todos a la vez, con «vous» y «toutes et tous». No es el tratamiento de «Chère Madame» (lección 2, nota 9).
+3. Je suis la plus ancienne de l'immeuble (frase 2): «la plus ancienne» es «la más antigua». «Je vous demande pardon d'avance» es una fórmula de cortesía de quien habla en público.
+4. Alors, bon, je vais faire court (frase 3): «alors» y «bon» abren y ordenan el discurso. Son marcas de la lengua hablada, y «faire court» es «ser breve».
+5. Vous savez, on ne se connaît pas toujours (frase 5): «vous savez» pide al oyente que comparta lo que sigue. «On» aquí vale por «nosotros» y por «la gente» a la vez.
+6. Cela fait quarante ans que j'habite (frase 4): «cela fait ... que» con el presente equivale a «hace ... que». La duración va en el centro de la frase: «quarante ans».
+7. Que cette soirée soit longue (frase 18): deseo con «que» y subjuntivo (Perfeccionamiento, lección 69, nota 10). Aquí, «que» no es una conjunción sin más: es el deseo del orador.
+8. pourvu que monsieur Lacombe ne frappe pas (frase 19): «pourvu que» con subjuntivo equivale a «con tal de que» (Perfeccionamiento, lección 69, nota 11). Lo que se teme va en subjuntivo, no en indicativo.
+9. Vive les voisins (frase 20): «vive» es una exclamación con sustantivo. La forma es la de «vivre», pero aquí no marca subjuntivo: basta con «vive» y el nombre.
+10. À la vôtre ! Santé ! (frase 22): «à la vôtre» es el brindis dirigido a un grupo, y equivale a «¡por ustedes!». «Santé» es «salud», y se dice al chocar las copas.
+11. trinquer (frase 23): F: «trinquer» es «brindar» chocando los vasos. No es el verbo español «trincar», que tiene otro sentido.
+12. on dit que ça porte malheur (frase 23): la costumbre se cuenta como costumbre, con «on dit que». La idea de la mala suerte pertenece a la tradición, no a una regla del edificio.
+13. au cinquième (frase 11): «du cinquième» es «del quinto», con la planta baja sin contar, como en español.
+14. il a fallu attendre (frase 12): «il a fallu» es «hubo que». Con infinitivo, expresa la necesidad de un trámite, aquí esperar al cerrajero.
+15. Monsieur Lacombe, je vous vois derrière votre rideau (frase 28): «je vous vois» es «le veo»: el «vous» francés equivale al «le» de usted en español.
+16. lever son verre à monsieur Lacombe (frase 27): «lever son verre à» es «levantar la copa por». «Qui ne descend jamais» es una relativa de hábito: «que nunca baja».
+
+ex1:
+- Il faut que chacun apporte quelque chose à manger, même un gâteau tout simple.
+  es: Hace falta que cada uno traiga algo de comer, aunque sea un bizcocho sencillo. (formal)
+- Je souhaite que vous passiez une bonne soirée, même si la musique est un peu forte.
+  es: Deseo que pasen una buena velada, aunque la música esté un poco alta. (formal)
+- Pourvu que le temps tienne, nous mangerons dehors ; sinon, nous mangerons dans le hall.
+  es: Con tal de que aguante el tiempo, comeremos fuera; si no, comeremos en el portal. (a un amigo)
+- Il est souhaitable que les enfants aillent dormir avant onze heures.
+  es: Es deseable que los niños se vayan a dormir antes de las once. (formal)
+- Vous savez, mes voisins ne viennent qu'une fois par an.
+  es: Ya saben, mis vecinos solo vienen una vez al año. (formal)
+
+ex2:
+- Je lève mon [verre] à nos voisins.
+  es: Levanto mi copa por nuestros vecinos.
+- Regardez-vous dans les [yeux] en trinquant.
+  es: Mírense a los ojos al brindar. (formal)
+- Je vais faire [court].
+  es: Voy a ser breve. (formal)
+- Trinquons à la [santé] de tous.
+  es: Brindemos por la salud de todos.
+- Je n'ai pas le [temps] de faire un discours.
+  es: No tengo tiempo de dar un discurso. (formal)
+
+tasks:
+- Chers voisins, Madame Renard, vous quittez l'immeuble après quinze ans. Je me souviens du jour où vous avez monté mon piano dans l'escalier, avec deux garçons et beaucoup de patience : nous sommes restés bloqués au deuxième, bon, une bonne heure. Que votre nouvelle maison soit lumineuse, que vos voisins soient aussi patients que nous, et pourvu que le piano passe la porte ! Alors, levons nos verres : à Madame Renard ! À la vôtre ! Santé !
+  task.es: Escribe un brindis de dos minutos para una vecina que se muda: una anécdota, deseos con «que» y subjuntivo, el registro hablado mantenido y la fórmula del brindis al final, con calidez sin dramatismo.
+  rubric.es: Hay una sola anécdota y es creíble; los deseos van con «que» y subjuntivo; el registro hablado se mantiene de principio a fin; la fórmula del brindis cierra el texto; hay calidez sin dramatismo.
+
+== 6 C1
+numeral: Sixième leçon
+title: Le carnet de correspondance
+title.es: La agenda escolar
+
+dialogue:
+- Il était malade.
+  es: Estaba enfermo.
+- Il avait de la fièvre, et il est resté sur le canapé toute la journée, avec du thé.
+  es: Tenía fiebre, y se quedó en el sofá todo el día, con té.
+- Un gros rhume, vous savez comment ça se passe : ça traîne.
+  es: Un buen resfriado, ya saben cómo es esto: se alarga.
+- Il a pas trop mangé.
+  es: No ha comido mucho. (a un amigo)
+- P.-S. : ça va mieux depuis hier soir.
+  es: P.D.: ya está mejor desde anoche.
+- Merci d'avance, et bonne fin de semaine.
+  es: Gracias de antemano, y que tengan buen fin de semana.
+- Signé : le papa de Mathis.
+  es: Firmado: el papá de Mathis.
+- Madame la professeure principale, je vous saurais gré de bien vouloir excuser l'absence de mon fils, en raison d'un souci de santé.
+  es: Señora profesora tutora, le agradecería que tuviera a bien disculpar la ausencia de mi hijo, a causa de un problema de salud.
+- Voici le mot d'excuse que je vous adresse, comme convenu.
+  es: Le envío, como habíamos acordado, la nota de justificación que le dirijo.
+- Il s'agissait en réalité d'un rendez-vous chez le dentiste, qu'il n'a pas été possible de décaler.
+  es: En realidad se trataba de una cita con el dentista, que no fue posible aplazar.
+- Mon fils est un élève sérieux du collège, et il ne manque jamais un cours sans motif sérieux.
+  es: Mi hijo es un alumno aplicado del instituto, y nunca falta a clase sin un motivo serio.
+- Je vous prie de bien vouloir m'excuser de vous importuner à ce sujet.
+  es: Le ruego que tenga a bien disculparme por molestarle con este asunto.
+- Nous vous remercions par avance de votre compréhension, suite à ce malentendu.
+  es: Les damos las gracias de antemano por su comprensión, a raíz de este malentendido.
+- Je reste à votre disposition pour toute information complémentaire.
+  es: Quedo a su disposición para cualquier información adicional.
+- Veuillez recevoir, Madame, mes salutations distinguées.
+  es: Le ruego que reciba, señora, mis distinguidos saludos.
+- Signé : la maman de Mathis.
+  es: Firmado: la mamá de Mathis.
+- Madame la professeure, c'est avec regret que je dois justifier l'absence de mon petit-fils, jeudi dernier.
+  es: Señora profesora, lamento tener que justificar la ausencia de mi nieto el jueves pasado.
+- Nous avons dû nous absenter pour une affaire de famille, et je n'ai pas pu prévenir l'établissement à la suite de cet imprévu.
+  es: Tuvimos que ausentarnos por un asunto de familia, y no pude avisar al centro a raíz de aquel imprevisto.
+- Mon petit-fils est resté avec moi toute la journée, et il vous présente ses excuses, bien qu'il ne les ait pas écrites lui-même.
+  es: Mi nieto estuvo conmigo todo el día, y les presenta sus disculpas, aunque no las haya escrito él mismo.
+- Il tient beaucoup à votre cours de français.
+  es: Le importa mucho su clase de francés.
+- Je vous prie de bien vouloir considérer cette absence comme justifiée.
+  es: Le ruego que tenga a bien considerar esta ausencia como justificada.
+- Je vous remercie par avance de votre attention, et je vous prie de transmettre mes respects à vos collègues.
+  es: Le doy las gracias de antemano por su atención, y le ruego que transmita mis respetos a sus compañeros.
+- Veuillez agréer, Madame, l'assurance de ma considération distinguée.
+  es: Le ruego que acepte, señora, la seguridad de mi distinguida consideración.
+- Signé : la grand-mère de Mathis.
+  es: Firmado: la abuela de Mathis.
+- Je reçois trois mots d'excuse pour le même jeudi, dans le même carnet de correspondance.
+  es: Recibo tres notas de excusa para el mismo jueves, en la misma agenda escolar.
+- Les motifs se contredisent, et je dois le signaler à la direction de l'établissement.
+  es: Los motivos se contradicen, y debo señalarlo a la dirección del centro.
+- Je vous rappelle que le carnet doit être signé chaque semaine par les deux parents.
+  es: Les recuerdo que la agenda debe firmarse cada semana por los dos padres.
+- Certains parents écrivent très bien, d'autres moins bien, et d'autres pas du tout.
+  es: Algunos padres escriben muy bien, otros no tanto, y otros nada en absoluto.
+- Merci pour ces trois mots.
+  es: Gracias por esas tres palabras.
+- Votre fils n'était pas absent jeudi : c'était l'Ascension.
+  es: Su hijo no estaba ausente el jueves: era la Ascensión.
+
+notes.es:
+1. Le carnet de correspondance (título): es la libreta en la que el instituto y la familia se escriben, y en ella se justifican las ausencias. «Carnet» aquí es la libreta, no el carné. El título español, «agenda escolar», dice lo mismo sin el nombre francés.
+2. Il était malade (frase 1): tres palabras, la nota más corta del texto. El imperfecto describe un estado que duró el día, y el padre no da más detalles.
+3. Il a pas trop mangé (frase 4): registro familiar. El padre omite el «ne» y usa «pas» solo, como en el habla corriente. En la carta de la madre el «ne» sí aparece.
+4. ça traîne (frase 3): familiar. «Traîner» aquí es «alargarse» o «durar», y «ça» es la forma hablada de «cela» (lección 1, nota 12).
+5. P.-S. (frase 5): «post-scriptum», en español «posdata» (P.D.). Va detrás de la firma en la carta, pero aquí el padre la escribe antes de firmar.
+6. Je vous saurais gré de bien vouloir excuser (frase 8): «je vous saurais gré de» más infinitivo es la fórmula más solemne para pedir disculpas, y su equivalente es «le agradecería que tuviera a bien». El condicional «saurais» suaviza la petición, y «gré» significa «agradecimiento».
+7. en raison d'un souci de santé (frase 8): «en raison de» es «a causa de». Es habitual en la oficina; la abuela usa la forma más cuidada, «à la suite de» (frase 18).
+8. Voici le mot d'excuse que je vous adresse (frase 9): «mot d'excuse» es la nota que justifica una ausencia. «Adresser» aquí es «dirigir», no «dirigir un discurso».
+9. en réalité (frase 10): «en réalité» es «en realidad». Introduce lo que la madre no había dicho: una cita con el dentista, que no se pudo aplazar.
+10. élève du collège (frase 11): «collège» es el instituto de los 11 a los 15 años, no «el colegio» (que en francés es «école»).
+11. la professeure principale (frase 8): el «professeur principal» es el tutor de una clase, y en femenino se dice «professeure principale», como en la nota de la madre.
+12. à la suite de cet imprévu (frase 18): «à la suite de» es «a raíz de». Los puristas la prefieren a «suite à» (frase 13), que se oye más en las oficinas.
+13. bien qu'il ne les ait pas écrites lui-même (frase 19): «bien que» con subjuntivo es «aunque». «Écrites» concuerda con «les excuses», femenino plural; el «ne ... pas» niega la escritura, no es un «ne» explétivo.
+14. Il tient beaucoup à votre cours (frase 20): «tenir à» es «importar» o «tener cariño a». Aquí es el nieto quien tiene cariño a la clase.
+15. Je vous remercie par avance de votre attention (frase 22): fórmula de cierre de la nota de la abuela, en el mismo registro que sus demás fórmulas.
+16. Veuillez agréer (frase 23): «veuillez» más infinitivo es la fórmula de cortesía de cierre, y repite la de la nota de la madre (frase 15), con el mismo «veuillez» de cortesía.
+17. Merci pour ces trois mots (frase 29): la profesora responde a la nota más corta, la del padre, que tiene tres palabras: «Il était malade.» El agradecimiento es irónico, y el lector lo ve en la cuenta de palabras.
+18. c'était l'Ascension (frase 30): la Ascensión es una fiesta religiosa, de día festivo en Francia, que cae siempre en jueves. Por eso el día no era un día de clase.
+
+ex1:
+- Je vous saurais gré de bien vouloir me transmettre le programme de la semaine prochaine.
+  es: Le agradecería que tuviera a bien enviarme el programa de la semana que viene. (formal)
+- Veuillez trouver ci-joint le document demandé.
+  es: Le ruego que encuentre adjunto el documento solicitado. (formal)
+- Mon fils n'est pas venu au cours de jeudi, à la suite d'une visite chez le docteur.
+  es: Mi hijo no ha venido a la clase del jueves, a raíz de una visita al médico. (formal)
+- C'est avec regret que je ne peux pas accepter votre proposition.
+  es: Lamento no poder aceptar su propuesta. (formal)
+- Il a pas trop mangé, mais ça va mieux.
+  es: No ha comido mucho, pero está mejor. (a un amigo)
+
+ex2:
+- Mon fils est un élève sérieux du [collège].
+  es: Mi hijo es un alumno aplicado del instituto. (formal)
+- Il s'agissait en [réalité] d'un rendez-vous chez le dentiste.
+  es: En realidad se trataba de una cita con el dentista. (formal)
+- Nous vous remercions par [avance] de votre compréhension.
+  es: Les damos las gracias de antemano por su comprensión. (formal)
+- Le cours se tient en salle quatre en [raison] d'un problème.
+  es: La clase se da en el aula cuatro a causa de un problema. (formal)
+- Je dois [justifier] son absence.
+  es: Tengo que justificar su ausencia. (formal)
+
+tasks:
+- Madame, je vous prie de bien vouloir excuser mon absence de jeudi. Je sais que c'était un jour férié, mais je crois que mes parents ont mal lu le calendrier. Je vous remercie de votre compréhension. Mathis
+  task.es: Escribe la nota que el chico escribiría él mismo: una excusa verosímil, un registro entre el del padre y el de la madre, las fórmulas del género y, si quieres, un guiño, sin presentar como cierta una mentira.
+  rubric.es: La excusa es verosímil; el registro está entre el del padre y el de la madre; las fórmulas son del género; el guiño es claro y no hay una mentira presentada como hecho; la firma es la del chico.
+
+== 7 C1
+kind: revision
+numeral: Septième leçon
+title: Révision
+title.es: Repaso
+
+dialogue:
+- Le papa : Bon, on passe à table, c'est prêt !
+  es: Bueno, nos sentamos a la mesa, está listo.
+  refs: 1
+- La grand-mère : Pas « on », Thierry : « nous ».
+  es: Nada de «on», Thierry: «nous».
+  refs: 1
+- Le papa : Ouais, bon, on y va, alors.
+  es: Vale, pues nos vamos.
+  refs: 1
+- La maman : Thierry, je te prie de bien vouloir attendre que tout le monde soit servi.
+  es: Thierry, te ruego que tengas a bien esperar a que todos estén servidos.
+  refs: 6
+- Le papa : Tu me parles comme à un salarié, Solange.
+  es: Me hablas como a un empleado, Solange.
+  refs: 2
+- La maman : Il serait souhaitable que tu attendes un peu.
+  es: Sería deseable que esperaras un poco.
+  refs: 4
+- La grand-mère : Nous y allons, mes enfants.
+  es: Vamos allá, hijos míos.
+  refs: 1
+- Mathis : Grand-mère, avez-vous goûté la tarte ?
+  es: Abuela, ¿ha probado la tarta?
+  refs: 1
+- La grand-mère : Oui, Mathis, et nous l'avons trouvée excellente.
+  es: Sí, Mathis, y nos ha parecido excelente.
+  refs: 1
+- Le papa : Elle est trop sucrée, à mon avis : on dirait du sirop.
+  es: Está demasiado dulce, a mi juicio: parece sirope.
+  refs: 1
+- La grand-mère : Nous dirions, Thierry, que tu as mangé deux parts.
+  es: Diríamos, Thierry, que te has comido dos porciones.
+  refs: 1
+- Le papa : Ouais, bon, c'est pas grave, Maman.
+  es: Vale, bueno, no pasa nada, mamá.
+  refs: 1
+- La maman : Thierry, ta note n'était pas la meilleure : elle était la plus courte.
+  es: Thierry, tu nota no era la mejor: era la más corta.
+  refs: 6
+- Le papa : La mienne était la meilleure : trois mots, et la prof a même dit merci.
+  es: La mía era la mejor: tres palabras, y la profesora incluso dio las gracias.
+  refs: 6
+- La grand-mère : Ce n'est pas une question de longueur : la mienne était la seule à contenir toutes les formules.
+  es: No es cuestión de longitud: la mía era la única que tenía todas las fórmulas.
+  refs: 2
+- Mathis : Moi, je trouve que la seule note vraie, c'est celle de la prof.
+  es: Yo creo que la única nota verdadera es la de la profe.
+  refs: 6
+- La grand-mère : Il faudrait que nous écrivions une quatrième note, pour présenter nos excuses.
+  es: Haría falta que escribiéramos una cuarta nota para presentar nuestras disculpas.
+  refs: 4
+- La maman : Je propose « Bien à vous ».
+  es: Propongo «Bien à vous».
+  refs: 2
+- Le papa : Trop chaud. Moi, « Cordialement ».
+  es: Demasiado cálido. Yo, «Cordialement».
+  refs: 2
+- La grand-mère : Pour une professeure, je préfère « Je vous prie d'agréer, Madame, l'expression de mes salutations distinguées ».
+  es: Para una profesora, prefiero «Le ruego que acepte, señora, la expresión de mis distinguidos saludos».
+  refs: 2
+- Mathis : Moi, je mets « Cdlt », ça va plus vite.
+  es: Yo pongo «Cdlt», que va más rápido.
+  refs: 2
+- La grand-mère : Nous ne terminons pas une lettre d'excuse par une abréviation, Mathis.
+  es: No se termina una carta de disculpas con una abreviatura, Mathis.
+  refs: 1 2
+- Mathis : Vous avez raison, grand-mère. Alors je mets « Veuillez agréer ».
+  es: Tiene razón, abuela. Entonces pongo «Veuillez agréer».
+  refs: 1 6
+- La grand-mère : Tu mets « Veuillez agréer », et la prof le lira.
+  es: Pones «Veuillez agréer», y la profesora lo leerá.
+  refs: 6
+- Le papa : Et le toast, alors ? Pour l'Ascension !
+  es: ¿Y el brindis, entonces? ¡Por la Ascensión!
+  refs: 5 6
+- La maman : Je lève mon verre à l'Ascension, qui nous a permis de nous reposer.
+  es: Levanto mi copa por la Ascensión, que nos ha permitido descansar.
+  refs: 5
+- La grand-mère : À la vôtre, mes enfants !
+  es: ¡Por ustedes, hijos míos!
+  refs: 5
+- Le papa : Santé !
+  es: ¡Salud!
+  refs: 5
+- Mathis : Votre téléphone sonne, grand-mère.
+  es: Su teléfono suena, abuela.
+  refs: 1
+- La grand-mère : Ouais, c'est moi. J'arrive !
+  es: Sí, soy yo. ¡Ya voy!
+  refs: 1
+
+notes.es:
+Esta semana, el registro dice más que las palabras: quién tutea a quién, qué forma se escribe y cuál se dice, y qué se da a entender sin decirlo. En la comida del domingo, cada forma aparece donde la situación la pide. «Ouais» y «c'est pas» son familiares: aparecen solo en la boca del padre y, al final, en la de la abuela.
+
+1. La pregunta en tres registros: la misma pregunta cambia según la forma de la frase, y el texto de la comida la usa a propósito.
+| Forma | Sentido | Ejemplo del texto |
+|---|---|---|
+| intonación | la frase no cambia; la voz sube al final | «Tu viens ?» (lección 1, frase 4) |
+| est-ce que | delante de la frase, sin cambiar el orden | «Est-ce que tu viens ?» (lección 1, frase 5) |
+| inversión | sujeto y verbo se invierten | «Viens-tu ?» (lección 1, frase 7) |
+| -t- con il, elle o on | separa dos vocales | «A-t-elle fini ?» (lección 1, frase 9) |
+| nombre y pronombre | el sujeto se repite con un pronombre | «Ton frère vient-il ?» (lección 1, frase 11) |
+
+2. De lo cálido a lo frío: cada cierre dice cuánta distancia hay entre quien escribe y quien lee.
+| Cierre | Sentido | Ejemplo del texto |
+|---|---|---|
+| Bien à vous | el más cálido | «Bien à vous» s'écrit à quelqu'un qu'on connaît (lección 2, frase 3) |
+| Cordialement | correcto y frío | « Cordialement » est correct, mais il est froid. (lección 2, frase 5) |
+| Je vous prie d'agréer, Madame, Monsieur | la fórmula completa | « Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées. » (lección 2, frase 7) |
+| Veuillez agréer, Madame | la fórmula de la abuela | Veuillez agréer, Madame, l'assurance de ma considération distinguée. (lección 6, frase 23) |
+| Cdlt | la más seca | « Cdlt » est la version la plus sèche. (lección 2, frase 23) |
+
+3. Lo que se dice y lo que se quiere decir: la galette sirve de escena para la ironía, y el lector lo deduce del contexto.
+| Lo que se dice | Lo que se quiere decir | Ejemplo del texto |
+|---|---|---|
+| Quelle bonne idée, la frangipane. | que no era la suya | « Quelle bonne idée, la frangipane. » (lección 3, frase 11) |
+| Non, je n'en reprendrai pas, je fais attention. | que la galette no le gusta | « Non, je n'en reprendrai pas, je fais attention. » (lección 3, frase 13) |
+| C'est très… feuilleté. | una crítica dicha a medias | « C'est très… feuilleté. » (lección 3, frase 14) |
+
+4. El aviso impersonal: la nota de la puerta dice una cosa con la forma de otra.
+| Forma | Sentido | Ejemplo del texto |
+|---|---|---|
+| Il est rappelé aux résidents que | se recuerda a los vecinos que | « Il est rappelé aux résidents que le hall n'est pas un local à vélos. » (lección 4, frase 1) |
+| Merci de bien vouloir | tengan a bien | « Merci de bien vouloir les ranger dans le local prévu à cet effet. » (lección 4, frase 2) |
+| Certaines personnes se reconnaîtront | algunas personas se reconocerán | « Certaines personnes se reconnaîtront, et la serrure sera réparée dans les meilleurs délais. » (lección 4, frase 6) |
+| Il serait souhaitable que | sería deseable que | « Il serait souhaitable que quelqu'un fasse réparer la serrure avant l'été. » (lección 4, frase 5) |
+| Il est inadmissible que | es inadmisible que | « Il est inadmissible que les poubelles restent dans le hall depuis trois jours. » (lección 4, frase 9) |
+
+5. Deseos y brindis: los deseos van con «que» y subjuntivo, y el brindis cierra la velada.
+| Forma | Sentido | Ejemplo del texto |
+|---|---|---|
+| que + subjonctif | deseo: que + subjuntivo | « Que cette soirée soit longue, et que personne ne rentre tôt. » (lección 5, frase 18) |
+| pourvu que + subjonctif | con tal de que | « Que la musique reste raisonnable, pourvu que monsieur Lacombe ne frappe pas au plafond. » (lección 5, frase 19) |
+| vive + sustantivo | viva | « Vive les voisins, vive le printemps, et vive la cour de cet immeuble ! » (lección 5, frase 20) |
+| à la vôtre | brindis a un grupo | « À la vôtre ! Santé ! » (lección 5, frase 22) |
+| trinquer | brindar chocando los vasos | « Regardez-vous dans les yeux en trinquant : on dit que ça porte malheur de ne pas le faire. » (lección 5, frase 23) |
+
+6. Hablar y escribir: ne, on, ça: lo que se omite en el habla se mantiene en el escrito.
+| Forma | En el habla | En el escrito | Ejemplo del texto |
+|---|---|---|---|
+| on por nous | on y va | nous y allons | « On y va ? » (lección 1, frase 15) |
+| ne omitido | je sais pas | je ne sais pas | « Je sais pas », « Il vient pas ce soir ». (lección 1, frase 17) |
+| ça por cela | ça | cela | Ça remplace cela (lección 1, frase 18) |
+| on en la conversación | on coupe la galette des rois | nous coupons la galette des rois | « on coupe la galette des rois » (lección 3, frase 1) |
+| ne mantenido en el discurso | on ne se connaît pas toujours | on ne se connaît pas toujours | « on ne se connaît pas toujours » (lección 5, frase 5) |
+
+tasks:
+- Nous allons passer à table, car le repas est prêt. Oui, eh bien, nous y allons donc. Tu me parles, Solange, comme à un simple employé. Quant à ma note, elle était, en vérité, la meilleure : trois mots, et la professeure a même remercié.
+  task.es: Reescribe en francés las réplicas del padre en registro culto, como lo diría él si se tomara muy en serio: cada línea con el mismo sentido y el mismo efecto cómico.
+  rubric.es: Cada réplica del padre conserva su sentido; nous sustituye a on en todas partes; ne se mantiene en cada negación; si hay una pregunta, va con inversión o con est-ce que; el registro culto es evidente; el efecto cómico del padre solemne sigue.
