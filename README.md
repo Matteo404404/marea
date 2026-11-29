@@ -59,7 +59,12 @@ appendix with the grammar, a grammar index, the words and the expressions)
 and Perfectionnement complete (70 lessons from B2 to C1, an introduction, and
 an appendix with the grammar, a grammar index and the expressions) and
 Mastery complete (100 lessons from C1 to C2 with open tasks, an introduction,
-and an appendix with style and grammar, an index and the expressions). The other
+and an appendix with style and grammar, an index and the expressions). French of
+France for Spanish speakers has Foundation complete (100 lessons with
+translations and notes in Spanish, figured pronunciation respelled for Spanish
+readers, an introduction and an appendix with the grammar, a grammar index,
+the words and the expressions); its Perfectionnement and Mastery are being
+written. The other
 languages have 13 sample
 lessons (lessons 1–8, 26, 51 and 76 of Foundation, one lesson each of
 Perfectionnement and Mastery), with translations and notes in Italian, English
