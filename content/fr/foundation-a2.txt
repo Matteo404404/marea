@@ -3,123 +3,288 @@ stage: foundation
 bases: es
 
 == 26 A2
-title: Le week-end dernier
-title.it: Lo scorso fine settimana
-title.en: Last weekend
-title.es: El fin de semana pasado
+numeral: Vingt-sixième leçon
+numeral.pron.es: vèⁿtsi*zyèm* lë*soⁿ*
+title: L'homme qui parle trop
+title.es: El hombre que habla demasiado
 
 dialogue:
-- Salut, Marco ! Tu as passé un bon week-end ?
-  it: Ciao, Marco! Hai passato un buon fine settimana?
-  en: Hi, Marco! Did you have (you have spent) a good weekend?
-  es: ¡Hola, Marco! ¿Has pasado un buen fin de semana?
-- Oui, excellent. Samedi, j'ai visité le musée d'Orsay, et dimanche, je suis allé au marché avec Madame Girard.
-  it: Sì, ottimo. Sabato ho visitato il museo d'Orsay e domenica sono andato al mercato con la signora Girard.
-  en: Yes, excellent. On Saturday I visited the Musée d'Orsay, and on Sunday I went (I am gone) to the market with Madame Girard.
-  es: Sí, estupendo. El sábado visité el Museo de Orsay y el domingo fui (soy ido) al mercado con la señora Girard.
-- Avec ta voisine ? Elle est sympa, alors !
-  it: Con la tua vicina? Allora è simpatica!
-  en: With your neighbour? She must be nice, then (she is nice, then)!
-  es: ¿Con tu vecina? ¡Entonces es maja (ella es simpática, entonces)!
-- Très sympa. Elle m'a montré tous les bons fromages. Et toi, qu'est-ce que tu as fait ?
-  it: Simpaticissima. Mi ha mostrato tutti i formaggi buoni. E tu, che cosa hai fatto (che cos'è che tu hai fatto)?
-  en: Very nice. She showed me all the good cheeses. And you, what did you do (what is it that you have done)?
-  es: Muy maja. Me enseñó todos los quesos buenos. Y tú, ¿qué has hecho (qué es lo que tú has hecho)?
-- Je suis partie en Normandie avec mon frère Hugo. Nous avons mangé des huîtres et nous sommes rentrés hier soir.
-  it: Sono partita per la Normandia (in Normandia) con mio fratello Hugo. Abbiamo mangiato delle ostriche e siamo tornati ieri sera.
-  en: I went off (I am left) to Normandy with my brother Hugo. We ate oysters and got back last night (yesterday evening).
-  es: Me fui (soy partida) a Normandía con mi hermano Hugo. Comimos ostras y volvimos ayer por la noche.
-- Tu as de la chance ! Moi, je n'ai jamais vu la mer en France.
-  it: Sei fortunata (tu hai della fortuna)! Io non ho mai visto il mare in Francia.
-  en: You're lucky (you have some luck)! I've never seen the sea in France.
-  es: ¡Qué suerte tienes (tú tienes de la suerte)! Yo nunca he visto el mar en Francia.
-- Alors, le mois prochain, on va aller à Étretat tous ensemble. Hugo va louer une voiture.
-  it: Allora il mese prossimo andiamo (si va andare) a Étretat tutti insieme. Hugo noleggerà (va noleggiare) una macchina.
-  en: Then next month we're going (one goes to go) to Étretat all together. Hugo is going to rent a car.
-  es: Entonces el mes que viene vamos a ir (se va a ir) a Étretat todos juntos. Hugo va a alquilar un coche.
-- Avec plaisir ! Je vais apporter des cannoli... si j'en trouve à Paris !
-  it: Con piacere! Porterò (vado portare) dei cannoli... se ne trovo a Parigi!
-  en: With pleasure! I'll bring (I go to bring) some cannoli... if I can find any (if I of-them find) in Paris!
-  es: ¡Con mucho gusto (con placer)! Voy a llevar unos cannoli... ¡si encuentro (si de ellos encuentro) en París!
+- Vous allez à Bordeaux ?
+  es: ¿Va usted a Burdeos?
+  pron.es: vuz‿a*le* a bOr*do*?
+- Oui.
+  es: Sí.
+  pron.es: ui.
+- Moi aussi. C'est la ville que je préfère. Vous connaissez ?
+  es: Yo también. Es la ciudad que prefiero. ¿La conoce?
+  pron.es: mua o*si*. sè la vil kë žë pre*fè‣r*. vu kOnè*se*?
+- Un peu.
+  es: Un poco.
+  pron.es: œⁿ pø.
+- Le vin qu'on boit là-bas, les gens qui sont gentils...
+  es: El vino que se bebe allí, la gente que es amable... (qu'on: que se).
+  pron.es: lë vèⁿ koⁿ bua la*ba*, le žaⁿ ki soⁿ žaⁿ*ti*...
+- Oui.
+  es: Sí.
+  pron.es: ui.
+- Et vous, qu'est-ce que vous faites à Bordeaux ?
+  es: ¿Y usted, qué hace en Burdeos?
+  pron.es: e vu, kès kë vu fèt a bOr*do*?
+- J'habite à Bordeaux.
+  es: Vivo en Burdeos.
+  pron.es: ža*bit* a bOr*do*.
+- Ah ! Et vous aimez ?
+  es: ¡Ah! ¿Y le gusta?
+  pron.es: a! e vuz‿è*me*?
+- J'aime beaucoup. Surtout le silence.
+  es: Me gusta mucho. Sobre todo, el silencio.
+  pron.es: žèm bo*ku*. sür*tu* lë si*laⁿs*.
 
-notes.it:
-1. Il passé composé si forma con avoir + participio (j'ai visité, nous avons
-   mangé), ma i verbi di movimento prendono être (je suis allé, nous sommes
-   rentrés) e il participio si accorda con il soggetto: Léa dice "je suis
-   partie". Funziona come in italiano, ma il francese usa avoir più spesso.
-2. Il futuro vicino: aller + infinito (on va aller, Hugo va louer) indica un
-   progetto. Nel parlato è molto più usato del futuro semplice.
-3. On va aller: nel parlato on sostituisce quasi sempre nous ("noi"), con il
-   verbo alla terza persona singolare.
-4. Falsi amici: avoir de la chance vuol dire "avere fortuna", non "avere una
-   possibilità". Louer significa "noleggiare" o "affittare"; solo nella lingua
-   letteraria vuol dire anche "lodare".
-5. Je n'ai jamais vu (non ho mai visto): la negazione ha due pezzi, ne... jamais,
-   attorno all'ausiliare. Étretat, in Normandia, è famosa per le sue falesie
-   bianche sulla Manica.
-notes.en:
-1. The passé composé uses avoir + past participle (j'ai visité, nous avons
-   mangé), but verbs of movement take être (je suis allé, nous sommes rentrés)
-   and the participle agrees with the subject: Léa says "je suis partie".
-2. The near future: aller + infinitive (on va aller, Hugo va louer) expresses a
-   plan, like "going to". In speech it is far more common than the simple future.
-3. On va aller: in spoken French on almost always replaces nous ("we"), with the
-   verb in the third person singular.
-4. Avoir de la chance means "to be lucky". Louer means "to rent", both renting a
-   car and renting a flat; in literary French it can also mean "to praise".
-5. Je n'ai jamais vu (I've never seen): the negation has two parts, ne... jamais,
-   placed around the auxiliary. Étretat, in Normandy, is famous for its white
-   cliffs on the Channel.
+sounds.es:
+1. Gentil se dice žaⁿ*ti*: la g delante de e suena ž, como la j de bonjour (lección 1), y la nasal aⁿ suena con la nariz, sin n.
+2. Boit se dice bua: la oi suena ua, como en el agua; la t final no suena.
+
 notes.es:
-1. El passé composé se forma con avoir + participio (j'ai visité, nous avons
-   mangé), pero los verbos de movimiento llevan être (je suis allé, nous sommes
-   rentrés) y el participio concuerda con el sujeto: Léa dice "je suis partie".
-   En la lengua hablada sirve a la vez para "he visitado" y para "visité",
-   porque sustituye a nuestro pretérito indefinido.
-2. El futuro próximo: aller + infinitivo (on va aller, Hugo va louer) indica un
-   plan, exactamente como nuestro "ir a" + infinitivo, pero sin la preposición.
-   En la lengua hablada es mucho más frecuente que el futuro simple.
-3. On va aller: en la lengua hablada on sustituye casi siempre a nous
-   ("nosotros"), con el verbo en tercera persona del singular.
-4. Avoir de la chance significa "tener suerte", no "tener una oportunidad".
-   Louer significa "alquilar", tanto un coche como un piso; solo en la lengua
-   literaria significa también "alabar", como nuestro "loar".
-5. Je n'ai jamais vu (nunca he visto): la negación tiene dos partes, ne...
-   jamais, que rodean al auxiliar. Étretat, en Normandía, es famoso por sus
-   acantilados blancos sobre el canal de la Mancha.
+1. Vous allez à Bordeaux ?: «¿va usted a Burdeos?». Aller es «ir», y vous allez es la forma de usted; la tabla de aller está en la lección 21. Los nombres de ciudad llevan à sin artículo: à Bordeaux.
+2. Moi aussi: «yo también». Aussi es «también», y va después del pronombre: moi aussi, toi aussi. Vous connaissez ?, «¿la conoce?», no necesita la: connaître es el conocer de tu connais le restaurant (lección 13).
+3. La ville que je préfère: «la ciudad que prefiero». Que es el objeto: la ciudad es lo que yo prefiero. Préférer es «preferir»: je préfère, nous préférons. La ville es «la ciudad», no una villa.
+4. Le vin qu'on boit là-bas: «el vino que se bebe allí». Qu'on es que + on: on boit es la forma de il, como en la lección 24. Boire es «beber»: je bois, nous buvons. Là-bas es «allí».
+5. Les gens qui sont gentils: «la gente que es amable». Qui es el relativo cuando es sujeto del verbo que sigue: qui sont. Que es el relativo cuando es objeto: que je préfère. En español, que sirve para los dos casos. Les gens es «la gente», en plural en francés. Gentil es la palabra de todos los días para «amable» o «majo»; nuestro «gentil» culto (pagano, o elegante) no tiene nada que ver.
+6. Qu'est-ce que vous faites à Bordeaux ?: «¿qué hace en Burdeos?». Faites es la forma de usted de faire (lección 25), y à Bordeaux va sin artículo. Qu'est-ce que es «qué», en la forma hablada.
+7. J'habite à Bordeaux: «vivo en Burdeos». Habiter es «vivir» en el sentido de residir, como en la lección 5.
+8. Surtout le silence: «sobre todo, el silencio». Surtout es «sobre todo», en una palabra. El hombre que habla demasiado es el del título: trop es «demasiado».
 
 ex1:
-- Hier soir, j'ai mangé des huîtres.
-  it: Ieri sera ho mangiato delle ostriche.
-  en: Last night I ate oysters.
-  es: Anoche comí ostras.
-- Nous sommes allés au marché samedi.
-  it: Siamo andati al mercato sabato.
-  en: We went to the market on Saturday.
-  es: Fuimos al mercado el sábado.
-- Le mois prochain, je vais louer une voiture.
-  it: Il mese prossimo noleggerò una macchina.
-  en: Next month I'm going to rent a car.
-  es: El mes que viene voy a alquilar un coche.
-- Tu as visité le musée ?
-  it: Hai visitato il museo?
-  en: Did you visit the museum?
-  es: ¿Has visitado el museo?
+- J'habite à Bordeaux, madame.
+  es: Vivo en Burdeos, señora.
+- C'est la ville que je préfère, monsieur.
+  es: Es la ciudad que prefiero, señor.
+- Les gens sont gentils, madame.
+  es: La gente es amable, señora.
+- Le vin est très bon ici.
+  es: El vino es muy bueno aquí.
+- J'aime beaucoup la ville.
+  es: Me gusta mucho la ciudad.
 
 ex2:
-- Léa est [partie] en Normandie.
-  it: Léa è partita per la Normandia.
-  en: Léa went off to Normandy.
-  es: Léa se fue a Normandía.
-- Nous [avons] mangé ensemble.
-  it: Abbiamo mangiato insieme.
-  en: We ate together.
-  es: Comimos juntos.
-- On [va] aller à la [mer].
-  it: Andremo al mare.
-  en: We're going to go to the seaside.
-  es: Vamos a ir al mar.
-- Je n'ai [jamais] vu Étretat.
-  it: Non ho mai visto Étretat.
-  en: I've never seen Étretat.
-  es: Nunca he visto Étretat.
+- Vous [allez] à Bordeaux ?
+  es: ¿Va usted a Burdeos?
+- C'est la ville que je [préfère].
+  es: Es la ciudad que prefiero.
+- Le vin qu'on [boit] là-bas.
+  es: El vino que se bebe allí.
+- Les gens [qui] sont gentils.
+  es: La gente que es amable.
+- J'[habite] à Bordeaux.
+  es: Vivo en Burdeos.
+
+culture.es:
+Burdeos está a orillas del Garona, y en la Place de la Bourse, frente al río, una lámina de agua poco profunda refleja los edificios de piedra de la plaza. Alrededor de la ciudad hay viñedos, de donde viene el vino que lleva su nombre.
+
+== 27 A2
+numeral: Vingt-septième leçon
+numeral.pron.es: vèⁿtsè*tyèm* lë*soⁿ*
+title: Tu veux venir ?
+title.es: ¿Quieres venir?
+
+dialogue:
+- Tu veux venir samedi ?
+  es: ¿Quieres venir el sábado?
+  pron.es: tü vø vë*ni‣r* sam*di*?
+- Pour quoi faire ?
+  es: ¿Para qué?
+  pron.es: pu‣r kua fè‣r?
+- Je déménage.
+  es: Me mudo.
+  pron.es: žë deme*na‣ž*.
+- Ah. Je ne peux pas, samedi.
+  es: Ah. No puedo el sábado.
+  pron.es: a. žë në pø pa, sam*di*.
+- Et dimanche ?
+  es: ¿Y el domingo?
+  pron.es: e di*maⁿsh*?
+- Dimanche, je vais voir ma grand-mère.
+  es: El domingo voy a ver a mi abuela.
+  pron.es: di*maⁿsh*, žë vè vua‣r ma graⁿ*mè‣r*.
+- Tu peux venir lundi, alors ?
+  es: ¿Puedes venir el lunes, entonces?
+  pron.es: tü pø vë*ni‣r* lœⁿ*di*, a*lO‣r*?
+- Lundi ? Mais tu déménages samedi !
+  es: ¿El lunes? ¡Pero si te mudas el sábado!
+  pron.es: lœⁿ*di*? mè tü deme*na‣ž* sam*di*!
+- Oui, mais lundi il y a les cartons à vider.
+  es: Sí, pero el lunes hay que vaciar las cajas (hay las cajas a vaciar).
+  pron.es: ui, mè lœⁿ*di* il ya le kar*toⁿ* a vi*de*.
+
+sounds.es:
+1. Veux se dice vø: la x no suena, y la eu se dice ø, como en deux (lección 12): labios de o y lengua de e.
+2. Peux se dice pø: la x final no suena, y la vocal es la misma ø de veux.
+
+notes.es:
+1. Tu veux venir samedi ?: «¿quieres venir el sábado?». Vouloir es «querer»: je veux, tu veux, il veut, nous voulons, vous voulez, ils veulent. Venir, «venir», va después sin preposición, como en español: veux venir.
+2. Pour quoi faire ?: «¿para qué?», literalmente «para qué hacer». Pourquoi, en una sola palabra, es «¿por qué?» (lección 19); pour quoi, separado, pregunta la finalidad, y faire, «hacer», va después.
+3. Je déménage: «me mudo». Déménager es «mudarse» de casa, y se conjuga como manger (lección 11): nous déménageons, con la e que mantiene el sonido ž.
+4. Je ne peux pas, samedi: «no puedo, el sábado». Pouvoir es «poder»: je peux, tu peux, il peut, nous pouvons, vous pouvez, ils peuvent. Pouvoir va seguido de infinitivo sin preposición, como vouloir: je ne peux pas venir.
+5. Dimanche, je vais voir ma grand-mère: «el domingo voy a ver a mi abuela». Voir es «ver», y en francés no lleva a delante de la persona: je vois ma grand-mère. Ma grand-mère es «mi abuela»: ma va con un nombre femenino, como mon con uno masculino.
+6. Tu peux venir lundi, alors ?: «¿puedes venir el lunes, entonces?». Lundi es «lunes», y los días van en minúscula, como en la lección 21. Alors, «entonces», cierra la pregunta.
+7. Mais tu déménages samedi !: «¡pero si te mudas el sábado!». Mais aquí sirve para sorprenderse; tu déménages es la forma de tú de déménager.
+8. Il y a les cartons à vider: «hay que vaciar las cajas». Le carton es «la caja de cartón», y carton, sin artículo, es «cartón», el material. Vider es «vaciar», y à vider va detrás del nombre, como en español «que vaciar».
+
+ex1:
+- Je ne peux pas venir, madame.
+  es: No puedo venir, señora.
+- Tu veux venir demain ?
+  es: ¿Quieres venir mañana?
+- Je vais voir ma grand-mère, monsieur.
+  es: Voy a ver a mi abuela, señor.
+- Il y a les cartons à vider.
+  es: Hay que vaciar las cajas.
+- Je déménage lundi, madame.
+  es: Me mudo el lunes, señora.
+
+ex2:
+- Tu [veux] venir samedi ?
+  es: ¿Quieres venir el sábado?
+- Je [peux] venir lundi.
+  es: Puedo venir el lunes.
+- Pour [quoi] faire ?
+  es: ¿Para qué?
+- Je [déménage] demain.
+  es: Me mudo mañana.
+- Il y a les [cartons] à vider.
+  es: Hay que vaciar las cajas.
+
+culture.es:
+En París muchos pisos son pequeños, y algunos están en las últimas plantas sin ascensor: mudarse allí significa subir muchas escaleras, con cajas en los brazos. Por eso se llama a los amigos, y se les paga con pizza y cerveza.
+
+== 28 A2
+kind: revision
+numeral: Vingt-huitième leçon
+numeral.pron.es: vèⁿtüi*syèm* lë*soⁿ*
+title: Révision
+title.es: Repaso
+
+dialogue:
+- Bonjour, monsieur. Vous choisissez quoi ?
+  es: Buenos días, señor. ¿Qué elige?
+  pron.es: boⁿ*žu‣r*, më*syø*. vu shuazi*se* kua?
+  refs: 1 25
+- Je voudrais des cartons. Quarante.
+  es: Quisiera cajas de cartón. Cuarenta.
+  pron.es: žë vu*drè* de kar*toⁿ*. ka*raⁿt*.
+  refs: 15 22 27
+- Quarante ? Vous déménagez ?
+  es: ¿Cuarenta? ¿Se muda usted?
+  pron.es: ka*raⁿt*? vu demena*že*?
+  refs: 22 27
+- Oui, samedi. On va à Bordeaux.
+  es: Sí, el sábado. Nos vamos a Burdeos.
+  pron.es: ui, sam*di*. oⁿ va a bOr*do*.
+  refs: 24 26 27
+- Ah, Bordeaux ! C'est la ville que je préfère.
+  es: ¡Ah, Burdeos! Es la ciudad que prefiero.
+  pron.es: a, bOr*do*! sè la vil kë žë pre*fè‣r*.
+  refs: 26
+- Vous prenez ceux-ci ou ceux-là ?
+  es: ¿Se lleva estas o esas? (ceux: los cartons, masculino)
+  pron.es: vu prë*ne* sø*si* u sø*la*?
+  refs: 17 22
+- Ceux-là, les grands.
+  es: Esas, las grandes.
+  pron.es: sø*la*, le graⁿ.
+  refs: 10 22
+- Mon frère peut venir samedi, si vous voulez.
+  es: Mi hermano puede venir el sábado, si quiere.
+  pron.es: moⁿ frè‣r pø vë*ni‣r* sam*di*, si vu vu*le*.
+  refs: 10 27
+- Non, merci. C'est facile.
+  es: No, gracias. Es fácil.
+  pron.es: noⁿ, mèr*si*. sè fa*sil*.
+  refs: 1 23
+- Facile ? Quarante cartons ?
+  es: ¿Fácil? ¿Cuarenta cajas?
+  pron.es: fa*sil*? ka*raⁿt* kar*toⁿ*?
+  refs: 22 23 27
+- Je finis samedi soir, et dimanche, je dors.
+  es: Termino el sábado por la noche, y el domingo duermo.
+  pron.es: žë fi*ni* sam*di* sua‣r, e di*maⁿsh*, žë dO‣r.
+  refs: 8 24 25 27
+- Alors, c'est vous qui faites les cartons ?
+  es: Entonces, ¿es usted quien hace las cajas (quien embala)?
+  pron.es: a*lO‣r*, sè vu ki fèt le kar*toⁿ*?
+  refs: 23 25
+- Non. C'est ma femme.
+  es: No. Es mi mujer.
+  pron.es: noⁿ. sè ma fam.
+  refs: 10
+
+notes.es:
+Aquí no hay nada que aprender de memoria. Este repaso recoge las seis lecciones anteriores, de la 22 a la 27: las tablas sirven para volver a mirar, y las dudas son normales.
+
+1. On (lecciones 11, 18, 24 y 26)
+
+En la conversación, on es «nosotros», pero el verbo va siempre en la forma de il: on mange (lección 11), on va au cinéma (lección 18), on prend le métro (lección 24). También es el «se» de las frases generales: le vin qu'on boit là-bas, «el vino que se bebe allí» (lección 26).
+
+2. Los verbos en -ir con -iss- (lección 25)
+
+| Pronombre | finir | choisir |
+|---|---|---|
+| je | finis | choisis |
+| tu | finis | choisis |
+| il / elle / on | finit | choisit |
+| nous | finissons | choisissons |
+| vous | finissez | choisissez |
+| ils / elles | finissent | choisissent |
+
+Finissez es «termina usted» (lección 25), y choisis es «elijo» (lección 25). Las formas de nous, vous e ils llevan -iss-; las de je, tu e il, no.
+
+3. Vouloir, pouvoir y faire (lecciones 15, 25, 27)
+
+| Pronombre | vouloir | pouvoir | faire |
+|---|---|---|---|
+| je | veux | peux | fais |
+| tu | veux | peux | fais |
+| il / elle / on | veut | peut | fait |
+| nous | voulons | pouvons | faisons |
+| vous | voulez | pouvez | faites |
+| ils / elles | veulent | peuvent | font |
+
+Ejemplos: tu veux venir (lección 27), je ne peux pas (lección 27), vous faites les courses (lección 25). Je voudrais (lección 15) es la forma de cortesía de vouloir. Pouvoir y vouloir van seguidos de infinitivo.
+
+4. Qui y que (lecciones 23 y 26)
+
+| Función | Relativo | Ejemplo |
+|---|---|---|
+| sujeto del verbo que sigue | qui | les gens qui sont gentils (lección 26) |
+| objeto del verbo que sigue | que | la ville que je préfère (lección 26) |
+| después de c'est lui, c'est vous | qui | c'est lui qui compte les points (lección 23) |
+
+En español, «que» sirve para los dos casos. En francés, nunca se puede omitir el relativo.
+
+5. Ce, cet, cette, ces; celui, celle, ceux, celles (lecciones 5 y 22)
+
+| Forma | Uso | Ejemplo |
+|---|---|---|
+| ce | singular masculino ante consonante | ce café (ejercicios de la lección 22) |
+| cet | singular masculino ante vocal o h muda | cet hôtel |
+| cette | singular femenino | cette année (lección 5) |
+| ces | plural para los dos géneros | ces chaussures (lección 22) |
+
+| Pronombre | Con -ci (aquí, este) | Con -là (allí, ese) |
+|---|---|---|
+| celui (masc. sing.) | celui-ci | celui-là |
+| celle (fem. sing.) | celle-ci | celle-là (lección 22) |
+| ceux (masc. plural) | ceux-ci | ceux-là (este repaso) |
+| celles (fem. plural) | celles-ci (lección 22) | celles-là (lección 22) |
+
+El pronombre concuerda con el nombre francés: celles-là, les noires, «esos, los negros» (lección 22), porque chaussures es femenino; ceux-là, les grands, porque cartons es masculino (este repaso).
+
+6. El plural en -x
+
+Los nombres en -eu y en -au toman -x en plural: le jeu, les jeux (lección 23); le bureau, les bureaux. Los nombres en -al hacen -aux: le cheval, les chevaux. La x no suena: el plural se oye en les.
+
+7. Los números del 20 al 100
+
+Vingt, trente (lección 16), quarante (lección 22), cinquante, soixante, soixante-dix, quatre-vingts, quatre-vingt-dix, cent. En Bélgica y en Suiza se dice septante y nonante en lugar de soixante-dix y quatre-vingt-dix.
+
+Con esto has repasado la semana: lo que falte vendrá solo al escucharlo en las lecciones siguientes.
