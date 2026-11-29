@@ -3,146 +3,335 @@ stage: perfectionnement
 bases: es
 
 == 46 C1
-title: L'article de Hugo
-title.it: L'articolo di Hugo
-title.en: Hugo's article
-title.es: El artículo de Hugo
+numeral: Quarante-sixième leçon
+title: Le bureau de vote
+title.es: El colegio electoral
 
 dialogue:
-- Écoute ça et dis-moi franchement ce que tu en penses. « Croix-Rousse : un immeuble promis à la démolition renaît de ses cendres. »
-  it: Ascolta qui e dimmi sinceramente che cosa ne pensi. «Croix-Rousse, un palazzo destinato alla demolizione rinasce dalle sue ceneri.»
-  en: Listen to this and tell me honestly what you think. "Croix-Rousse: a building doomed to demolition rises from its ashes."
-  es: Escucha esto y dime con franqueza qué te parece. «Croix-Rousse: un edificio condenado a la demolición renace de sus cenizas».
-- Le titre accroche, mais « renaître de ses cendres », ça sent un peu le réchauffé, non ?
-  it: Il titolo attira, ma «rinascere dalle proprie ceneri» sa un po' di minestra riscaldata, no?
-  en: The headline grabs you, but "rising from its ashes" is a bit stale, isn't it?
-  es: El titular engancha, pero «renacer de sus cenizas» suena un poco trillado (huele un poco a recalentado), ¿no?
-- Touché. Et voici le chapeau. « Selon nos informations, la Métropole aurait renoncé à la démolition sous la pression d'un collectif d'habitants. »
-  it: Touché. Ed ecco il cappello. «Secondo nostre informazioni, la Metropoli avrebbe rinunciato alla demolizione sotto la pressione di un comitato di residenti.»
-  en: Touché. And here's the standfirst. "According to our information, the Métropole has reportedly dropped the demolition under pressure from a residents' group."
-  es: Touché. Y aquí está la entradilla (el sombrero). «Según nuestras informaciones, la Metrópoli habría renunciado a la demolición bajo la presión de un colectivo de vecinos».
-- Le conditionnel, c'est pour te couvrir ?
-  it: Il condizionale serve a pararti le spalle?
-  en: Is the conditional there to cover yourself?
-  es: El condicional, ¿es para cubrirte las espaldas?
-- Évidemment. Tant que la mairie n'a rien confirmé, je ne peux pas l'écrire noir sur blanc.
-  it: Ovviamente. Finché il comune non ha confermato nulla, non posso scriverlo nero su bianco.
-  en: Of course. As long as the town hall hasn't confirmed anything, I can't put it in black and white.
-  es: Evidentemente. Mientras el ayuntamiento no haya confirmado nada, no puedo ponerlo negro sobre blanco.
-- Et Marco, il apparaît dans l'article ?
-  it: E Marco compare nell'articolo?
-  en: And does Marco appear in the article?
-  es: ¿Y Marco aparece en el artículo?
-- Il m'a demandé de ne pas le citer. Son cabinet préfère rester discret, et à juste titre.
-  it: Mi ha chiesto di non citarlo. Il suo studio preferisce restare discreto, e a ragione.
-  en: He asked me not to quote him. His firm prefers to keep a low profile, and rightly so.
-  es: Me ha pedido que no lo cite. Su estudio prefiere mantenerse discreto, y con razón.
-- Dommage. S'il avait accepté, son nom aurait circulé dans tout le milieu.
-  it: Peccato. Se avesse accettato, il suo nome avrebbe fatto il giro di tutto l'ambiente.
-  en: Pity. If he'd agreed, his name would have gone round the whole profession.
-  es: Lástima. Si hubiera aceptado, su nombre habría corrido por todo el mundillo.
-- Ou il se serait fait remonter les bretelles par sa patronne. Quand on est stagiaire, mieux vaut ne pas jouer avec le feu.
-  it: Oppure si sarebbe preso una bella strigliata dalla sua capa. Quando si è tirocinanti, meglio non scherzare col fuoco.
-  en: Or he'd have been hauled over the coals by his boss. When you're an intern, you'd better not play with fire.
-  es: O su jefa le habría echado una buena bronca (le habría subido los tirantes). Cuando uno está de prácticas, más vale no jugar con fuego.
-- Pas faux. Envoie-moi la version définitive avant de la remettre au rédacteur en chef.
-  it: Non hai torto. Mandami la versione definitiva prima di consegnarla al caporedattore.
-  en: Fair point. Send me the final version before you hand it in to the editor-in-chief.
-  es: No te falta razón (no falso). Mándame la versión definitiva antes de entregársela al redactor jefe.
-- Promis. Et si elle passe à la trappe, tu auras le droit de me consoler.
-  it: Promesso. E se finisce nel dimenticatoio, avrai il diritto di consolarmi.
-  en: Promise. And if it gets spiked, you'll be allowed to console me.
-  es: Prometido. Y si acaba en un cajón (pasa por la trampilla), tendrás derecho a consolarme.
+- Bonjour, madame. Votre carte électorale et une pièce d'identité, s'il vous plaît : il ne vous faut que ça.
+  es: Buenos días, señora. Su tarjeta electoral y un documento de identidad, por favor: no le hace falta nada más.
+- Voici. Je suis espagnole, mais je peux voter aux élections municipales, n'est-ce pas ?
+  es: Aquí tiene. Soy española, pero puedo votar en las elecciones municipales, ¿verdad?
+- Tout à fait. Les citoyens européens votent aux municipales et aux européennes. Vous êtes bien inscrite sur la liste complémentaire. Vous prenez une enveloppe et le bulletin, puis vous allez à l'isoloir.
+  es: Exacto. Los ciudadanos europeos votan en las municipales y en las europeas. Está inscrita en la lista complementaria. Tome un sobre y la papeleta, y luego vaya al «isoloir».
+- Je peux voter sans passer par l'isoloir ?
+  es: ¿Puedo votar sin pasar por el «isoloir»?
+- Non. Il est obligatoire de passer par l'isoloir : personne ne doit voir votre bulletin.
+  es: No. Es obligatorio pasar por el «isoloir»: nadie debe ver su papeleta.
+- Donc je mets le bulletin dans l'enveloppe, et je la glisse dans l'urne ?
+  es: Entonces meto la papeleta en el sobre y lo echo en la urna, ¿no?
+- Exactement. L'urne est transparente, et il est interdit de la toucher avant la fin du scrutin.
+  es: Exacto. La urna es transparente, y está prohibido tocarla hasta que termine la votación.
+- Et après ?
+  es: ¿Y después?
+- Ensuite, il appartient à chaque électeur de signer la liste d'émargement, en face de son nom.
+  es: Después, corresponde a cada elector firmar la lista de votantes, frente a su nombre.
+- Voilà, j'ai signé.
+  es: Ya he firmado.
+- Parfait : A voté !
+  es: Perfecto: ¡ha votado!
+- C'est la première fois que je vote à une élection municipale.
+  es: Es la primera vez que voto en unas elecciones municipales.
+- Alors, bienvenue. Il n'y a guère de monde ce matin. Vous savez comment fonctionne une commune ?
+  es: Pues bienvenida. Hoy casi no hay gente. ¿Sabe cómo funciona un municipio?
+- Pas vraiment. Qui élit le maire ?
+  es: No mucho. ¿Quién elige al alcalde?
+- Les électeurs élisent le conseil municipal, pour six ans, et c'est lui qui choisit le maire.
+  es: Los electores eligen el concejo municipal por seis años, y es el concejo el que elige al alcalde.
+- Et la mairie, c'est ce bâtiment, là-bas ?
+  es: ¿Y el ayuntamiento es aquel edificio de allí?
+- Oui. Regardez la façade : il y a souvent Marianne, et la devise « Liberté, Égalité, Fraternité ».
+  es: Sí. Mire la fachada: a menudo hay una Marianne, y el lema «Liberté, Égalité, Fraternité».
+- Et le dépouillement, il se fait quand ?
+  es: ¿Y el recuento de votos, cuándo se hace?
+- À la fermeture du bureau de vote, devant les électeurs qui le souhaitent. Il convient d'attendre : le résultat est proclamé le soir même, à la mairie.
+  es: Al cerrar el colegio electoral, delante de quien quiera estar. Conviene esperar: el resultado se proclama esa misma noche, en el ayuntamiento.
+- Et si mon candidat perd ?
+  es: ¿Y si mi candidato pierde?
+- Aucun risque, madame : il n'y a qu'une liste.
+  es: Ningún riesgo, señora: solo hay una lista.
 
-notes.it:
-1. Il condizionale giornalistico: la Métropole aurait renoncé (avrebbe
-   rinunciato) presenta una notizia non ancora confermata, esattamente come in
-   italiano. È il modo in cui un giornalista "si copre".
-2. S'il avait accepté, son nom aurait circulé: dopo si ipotetico il francese non
-   usa mai né il condizionale né il congiuntivo, ma l'indicativo
-   (plus-que-parfait). Dove l'italiano dice "se avesse accettato", il francese
-   dice "s'il avait accepté". "S'il aurait" è un errore tipico da evitare.
-3. Espressioni: ça sent le réchauffé (sa di minestra riscaldata), se faire
-   remonter les bretelles (farsi tirare su le bretelle, cioè prendersi una
-   strigliata), jouer avec le feu, passer à la trappe (cadere nella botola,
-   cioè finire nel dimenticatoio).
-4. Lessico della stampa: le titre, le chapeau (il cappello, come nei giornali
-   italiani), le rédacteur en chef (caporedattore), selon nos informations. La
-   Métropole de Lyon è un ente locale, non semplicemente "la metropoli". À juste
-   titre significa "a ragione".
-5. Cambio di registro: Hugo legge la lingua scritta del giornale, poi parla per
-   ellissi tipiche dell'orale (Touché, Pas faux, Promis).
-notes.en:
-1. The journalistic conditional: la Métropole aurait renoncé ("has reportedly
-   dropped") presents news that is not yet confirmed. It is how a journalist
-   covers himself.
-2. S'il avait accepté, son nom aurait circulé: after a conditional si, French
-   never uses the conditional or the subjunctive, only the indicative
-   (plus-que-parfait). "S'il aurait" is a classic mistake.
-3. Idioms: ça sent le réchauffé (it smells reheated, it's stale), se faire
-   remonter les bretelles (to have your braces pulled up, to get a telling-off),
-   jouer avec le feu (to play with fire), passer à la trappe (to fall through
-   the trapdoor, to be dropped or forgotten).
-4. Press vocabulary: le titre (headline), le chapeau (standfirst, the short
-   intro under the headline), le rédacteur en chef (editor-in-chief), selon nos
-   informations (according to our sources). La Métropole de Lyon is a local
-   authority, not just "the city". À juste titre means "rightly".
-5. Register switch: Hugo reads the written language of the paper, then speaks in
-   the clipped style of spoken French (Touché, Pas faux, Promis).
 notes.es:
-1. El condicional periodístico: la Métropole aurait renoncé (habría renunciado)
-   presenta una noticia todavía no confirmada, igual que en la prensa española
-   ("el ministro habría dimitido"). Es la manera en que un periodista "se
-   cubre".
-2. S'il avait accepté, son nom aurait circulé: después de un si condicional, el
-   francés nunca usa ni el condicional ni el subjuntivo, sino el indicativo
-   (plus-que-parfait). Donde el español dice "si hubiera aceptado", el francés
-   dice "s'il avait accepté" (literalmente "si había aceptado"). "S'il aurait"
-   es un error típico que hay que evitar.
-3. Expresiones: ça sent le réchauffé (huele a recalentado, es decir, está muy
-   visto), se faire remonter les bretelles (que te suban los tirantes, es decir,
-   llevarse una bronca), jouer avec le feu (jugar con fuego), passer à la trappe
-   (caer por la trampilla, es decir, quedarse en un cajón o en el olvido).
-4. Vocabulario de prensa: le titre (titular), le chapeau (entradilla, el texto
-   breve bajo el titular), le rédacteur en chef (redactor jefe), selon nos
-   informations (según nuestras informaciones). La Métropole de Lyon es una
-   entidad local, no simplemente "la metrópoli". À juste titre significa "con
-   razón".
-5. Cambio de registro: Hugo lee la lengua escrita del periódico y luego habla
-   con las elipsis típicas del francés oral (Touché, Pas faux, Promis).
+1. Il ne vous faut que ça (frase 1): ne ... que significa «solo». El ne forma parte de la construcción y no niega nada. Ejemplo: «Il ne reste que deux places.» (solo quedan dos plazas).
+2. La carte électorale, une pièce d'identité (frase 1): la tarjeta electoral es la que identifica al elector en el colegio. F: une pièce d'identité es un documento de identidad, no una «pieza».
+3. La liste complémentaire (frase 3): la lista complementaria, en la que se inscriben los ciudadanos de la Unión Europea que viven en Francia para votar en las municipales y en las europeas.4. Le bulletin, l'enveloppe (frase 3): la papeleta de voto y el sobre. F: un bulletin también es un boletín o un informe; en las urnas es solo la papeleta.
+5. L'isoloir (frase 3): la cabina de votación, donde el elector prepara su papeleta en secreto. En la frase 5 se dice que es obligatorio pasar por ella.
+6. Il est obligatoire de (frase 5): impersonal con infinitivo, «es obligatorio + infinitivo». Ejemplo: «Il est obligatoire d'avoir une pièce d'identité.» (es obligatorio tener un documento de identidad). Ne ... personne, «nadie no»: personne ne doit voir, «nadie debe ver».
+7. Il est interdit de (frase 7): el contrario de obligatoire: «está prohibido + infinitivo». Ejemplo: «Il est interdit de parler dans le bureau.» (está prohibido hablar en el colegio). Le scrutin es la votación, el acto de votar en una fecha concreta.
+8. Il appartient à chaque électeur de (frase 9): il appartient à quelqu'un de + infinitivo es «corresponde a alguien + infinitivo». Ejemplo: «Il appartient à l'électeur de chercher son nom.» (corresponde al elector buscar su nombre). La liste d'émargement es la lista en la que el elector firma al votar.
+9. A voté (frase 11): voter es un verbo intransitivo, así que el participio no concuerda, aunque la persona sea mujer: elle a voté, «ha votado». Pasado compuesto con avoir.
+10. Ne ... guère (frase 13): apenas, casi no. Es más escrito y formal que ne ... pas beaucoup. Ejemplo: «Il n'y a guère de vent aujourd'hui.» (hoy casi no hay viento).
+11. Il convient de (frase 19): conviene + infinitivo. Es más formal que il faut. Ejemplo: «Il convient de prévenir la mairie.» (conviene avisar al ayuntamiento).
+12. Le conseil municipal, le maire (frase 15): el concejo municipal es el grupo de concejales elegido por seis años, y es quien elige al alcalde, le maire. F: la mairie es el ayuntamiento, no la «mayoría»; la mairie es el edificio y la institución.
+13. La devise, Marianne (frase 17): Marianne es la figura que representa a la República en muchos edificios públicos. La devise es el lema, y aquí es el de la República: «Liberté, Égalité, Fraternité». F: devise también es la moneda extranjera; en español, «divisa».
+14. Le dépouillement, le bureau de vote (frase 19): el recuento de los votos, que se hace al cerrar el colegio. F: dépouiller también significa «abrir y leer el correo»: dépouiller le courrier. Le bureau de vote es el colegio electoral, la mesa y el espacio donde se vota.
 
 ex1:
-- Selon nos informations, le maire aurait démissionné.
-  it: Secondo nostre informazioni, il sindaco si sarebbe dimesso.
-  en: According to our sources, the mayor has reportedly resigned.
-  es: Según nuestras informaciones, el alcalde habría dimitido.
-- Si j'avais su, je serais venu plus tôt.
-  it: Se l'avessi saputo, sarei venuto prima.
-  en: If I'd known, I would have come earlier.
-  es: Si lo hubiera sabido, habría venido antes.
-- Il s'est fait remonter les bretelles par son chef.
-  it: Si è preso una strigliata dal suo capo.
-  en: He got a telling-off from his boss.
-  es: Su jefe le echó una bronca.
-- Ce projet est passé à la trappe.
-  it: Questo progetto è finito nel dimenticatoio.
-  en: This project was quietly dropped.
-  es: Este proyecto acabó en un cajón.
+- Ce bureau de vote est ouvert jusqu'à dix-neuf heures.
+  es: Este colegio electoral está abierto hasta las siete de la tarde.
+- Il est interdit de parler dans l'isoloir.
+  es: Está prohibido hablar en la cabina.
+- Il appartient à l'électeur de chercher son nom sur la liste.
+  es: Corresponde al elector buscar su nombre en la lista.
+- Il n'y a guère de maisons dans ce village.
+  es: Casi no hay casas en este pueblo.
+- Il est obligatoire d'avoir une pièce d'identité au bureau.
+  es: Es obligatorio tener un documento de identidad en el colegio.
 
 ex2:
-- S'il [avait] accepté, il [aurait] été cité.
-  it: Se avesse accettato, sarebbe stato citato.
-  en: If he had agreed, he would have been quoted.
-  es: Si hubiera aceptado, lo habrían citado.
-- Le ministre [aurait] renoncé à sa réforme.
-  it: Il ministro avrebbe rinunciato alla sua riforma.
-  en: The minister has reportedly given up his reform.
-  es: El ministro habría renunciado a su reforma.
-- Mieux vaut ne pas [jouer] avec le [feu].
-  it: Meglio non scherzare col fuoco.
-  en: You'd better not play with fire.
-  es: Más vale no jugar con fuego.
-- Je ne peux pas l'écrire [noir] sur [blanc].
-  it: Non posso scriverlo nero su bianco.
-  en: I can't put it in black and white.
-  es: No puedo ponerlo negro sobre blanco.
+- Il est [interdit] de parler dans l'isoloir.
+  es: Está prohibido hablar en la cabina.
+- Il n'y a [guère] de soleil aujourd'hui.
+  es: Hoy casi no hay sol.
+- Le [dépouillement] a lieu à la fermeture.
+  es: El recuento se hace al cerrar.
+- La [mairie] est ouverte jusqu'à dix-sept heures.
+  es: El ayuntamiento está abierto hasta las cinco.
+- Vous [signez] la liste en face de votre nom.
+  es: Firme la lista frente a su nombre. (formal)
+
+== 47 C1
+numeral: Quarante-septième leçon
+title: Lettre à Madame la Maire
+title.es: Carta a la alcaldesa
+
+dialogue:
+- Le 12 octobre. Objet : nuisances sonores matinales.
+  es: El 12 de octubre. Asunto: molestias sonoras por la mañana.
+- Madame la Maire,
+  es: Señora alcaldesa:
+- Je me permets de vous écrire au sujet des cloches de l'église, qui sonnent chaque matin à sept heures.
+  es: Me tomo la libertad de escribirle sobre las campanas de la iglesia, que tocan cada mañana a las siete.
+- Par la présente, je souhaite vous signaler une gêne qui devient difficile à supporter.
+  es: Por la presente, quiero comunicarle una molestia que se hace difícil de soportar.
+- Installée depuis trois mois dans la commune, je pensais trouver le calme de la campagne ; je constate que les cloches n'ont pas le même avis.
+  es: Instalada desde hace tres meses en el municipio, pensaba encontrar la calma del campo; constato que las campanas no opinan lo mismo.
+- Elles sonnent pendant plus d'une minute, et elles me réveillent à chaque fois.
+  es: Suenan durante más de un minuto, y cada vez me despiertan.
+- Je ne conteste ni l'église ni ses cloches : je vous saurais gré de bien vouloir envisager un autre horaire.
+  es: No discuto ni la iglesia ni sus campanas: le agradecería que considerara otro horario.
+- Quant au coq de mon voisin, il chante dès quatre heures et demie, et je crains qu'il ne soit plus possible de dormir.
+  es: En cuanto al gallo de mi vecino, canta desde las cuatro y media, y temo que ya no sea posible dormir.
+- Il ne se tait qu'après neuf heures.
+  es: No se calla hasta después de las nueve.
+- Je vous demande que la commune prenne position avant la fin du mois.
+  es: Le pido que el municipio se pronuncie antes de fin de mes.
+- Je reconnais que la vie à la campagne implique certains bruits ; je demanderais seulement un peu de sommeil.
+  es: Reconozco que la vida en el campo trae algunos ruidos; solo pediría un poco de sueño.
+- Je suis prête à discuter de cette question lors d'une réunion en mairie, si cela peut vous aider.
+  es: Estoy dispuesta a hablar de este asunto en una reunión en el ayuntamiento, si eso le puede ayudar.
+- Je vous serais reconnaissante de bien vouloir examiner ce dossier dans les meilleurs délais.
+  es: Le agradecería que estudiara este expediente lo antes posible.
+- Je ne souhaite pas en venir à d'autres démarches, mais je ne veux plus perdre mes nuits.
+  es: No quiero recurrir a otros trámites, pero no quiero perder más noches de sueño.
+- Dans l'attente de votre réponse, je vous prie d'agréer, Madame la Maire, l'expression de ma considération distinguée.
+  es: En espera de su respuesta, le saluda atentamente, señora alcaldesa.
+
+notes.es:
+1. L'objet (frase 1): el asunto de una carta, la línea que dice de qué trata. F: objet también es «objeto», pero en una carta es el asunto: «Objet : demande de rendez-vous.» (asunto: petición de cita).
+2. Madame la Maire (frase 2): el tratamiento de la alcaldesa. La forma más usada hoy es la maire; también se ve Madame le Maire. El tratamiento se repite en el saludo y en la despedida.
+3. Je me permets de (frase 3): «me tomo la libertad de». Es una fórmula cortés para empezar una queja sin ser brusca. Ejemplo: «Je me permets de vous rappeler notre rendez-vous.» (me tomo la libertad de recordarle nuestra cita).
+4. Par la présente (frase 4): «por la presente», fórmula de la carta formal. Es más escrita que hablada. Ejemplo: «Par la présente, je vous confirme mon arrivée.» (por la presente le confirmo mi llegada).
+5. Installée depuis trois mois (frase 5): depuis con el presente para lo que sigue vigente: la autora sigue viviendo en el pueblo. Installée es un participio con valor de frase, y concuerda con la autora, en femenino.
+6. Sonnent (frase 6): sonar o tocar, dicho de campanas y de timbres: les cloches sonnent, «las campanas suenan». La cloche es la campana, y l'église es la iglesia.
+7. Je ne conteste ni... ni (frase 7): ne ... ni ... ni, «ni ... ni», con un verbo en negativo. Je vous saurais gré de es la forma soutenu de je vous serais reconnaissante de: «le agradecería», con tono más elevado.
+8. Quant au coq, craindre que... ne (frase 8): quant à es «en cuanto a». Craindre que va con subjuntivo, y el ne que aparece detrás es explétivo: no niega nada, como en la lección 8, nota 5.
+9. Il ne se tait qu'après neuf heures (frase 9): ne ... que (aquí, «no ... hasta»): el ne va con el verbo y el que con la expresión de tiempo. Ejemplo: «Il ne travaille qu'en été.» (solo trabaja en verano).
+10. Je vous demande que (frase 10): demander que va con subjuntivo: prenne es el subjuntivo de prendre. Ejemplo: «Je demande que l'on me réponde.» (pido que me contesten).
+11. Je demanderais (frase 11): condicional de cortesía: «pediría», «querría». Es más educado que el presente, y sirve para no imponer nada. Ejemplo: «Je voudrais savoir si c'est possible.» (querría saber si es posible).
+12. Je vous serais reconnaissante (frase 13): recuerda (Fundamentos, lección 89), donde aparece con el mismo sentido. Reconnaissante es femenino para la autora; un hombre diría reconnaissant.
+13. Dans l'attente de votre réponse (frase 15): «en espera de su respuesta», y justo después la fórmula final: je vous prie d'agréer ... l'expression de ma considération distinguée, «le saluda atentamente». Agréer es «aceptar», en el sentido de recibir un saludo.
+
+ex1:
+- Je me permets de vous rappeler notre rendez-vous de jeudi.
+  es: Me tomo la libertad de recordarle nuestra cita del jueves.
+- Par la présente, je vous donne mon nom.
+  es: Por la presente le doy mi nombre.
+- Je vous serais reconnaissant de bien vouloir m'envoyer le dossier.
+  es: Le agradecería que me enviara el expediente.
+- Je vous réponds dès demain, madame.
+  es: Le contesto mañana mismo, señora.
+- Je demande que la réunion ait lieu jeudi.
+  es: Pido que la reunión tenga lugar el jueves.
+
+ex2:
+- Je vous serais [reconnaissante] de bien vouloir répondre.
+  es: Le agradecería que me respondiera.
+- Par [la] présente, je vous dis ma décision.
+  es: Por la presente le digo mi decisión.
+- Le [coq] chante dès l'aube.
+  es: El gallo canta desde el amanecer.
+- Il ne se tait qu'[après] neuf heures.
+  es: No se calla hasta después de las nueve.
+- Dans [l'attente] de votre réponse, je vous écris.
+  es: En espera de su respuesta, le escribo.
+
+== 48 C1
+numeral: Quarante-huitième leçon
+title: La réponse de la mairie
+title.es: La respuesta del ayuntamiento
+
+dialogue:
+- Le 20 octobre.
+  es: El 20 de octubre.
+- Objet : réponse à votre demande.
+  es: Asunto: respuesta a su petición.
+- Madame,
+  es: Señora:
+- Suite à votre courrier en date du 12 octobre, j'ai bien pris connaissance de votre demande.
+  es: En respuesta a su carta del 12 de octubre, he tomado debida nota de su petición.
+- J'ai procédé à l'examen de votre dossier.
+  es: He examinado su expediente.
+- Les cloches de l'église, qui font partie du patrimoine communal, sonnent depuis 1850.
+  es: Las campanas de la iglesia, que forman parte del patrimonio municipal, suenan desde 1850.
+- La sonnerie de sept heures est un usage ancien, et il ne m'est pas possible de donner une suite favorable à votre demande de modification.
+  es: El toque de las siete es una costumbre antigua, y no me es posible dar curso favorable a su petición de cambio.
+- Il vous appartient, le cas échéant, de saisir la préfecture.
+  es: Le corresponde, si procede, acudir a la prefectura.
+- S'agissant des nuisances liées aux animaux, je vous invite à procéder à la vérification de votre déclaration auprès du service compétent.
+  es: En cuanto a las molestias de los animales, le invito a verificar su declaración ante el servicio competente.
+- Ledit dossier sera transmis à compter de la semaine prochaine.
+  es: Dicho expediente se remitirá a partir de la semana próxima.
+- En conséquence, je vous invite à patienter jusqu'à la prochaine séance du conseil.
+  es: En consecuencia, le invito a esperar hasta la próxima sesión del concejo.
+- Ladite question sera inscrite à l'ordre du jour de cette séance.
+  es: Dicha cuestión se incluirá en el orden del día de esa sesión.
+- Vous faites mention de nuisances privées : elles ne relèvent pas de la compétence de la commune.
+  es: Usted menciona molestias privadas, que no son competencia del municipio.
+- Je vous prie d'agréer, Madame, l'expression de ma considération distinguée.
+  es: Le saluda atentamente, señora.
+- P.-S. : Le coq dont vous faites mention est le mien.
+  es: P. D.: El gallo al que usted se refiere es el mío.
+
+notes.es:
+1. Suite à (frase 4): «en respuesta a», fórmula administrativa que abre la respuesta. Literal, «siguiendo a». F: la suite es «la continuación»; suite à quiere decir «tras» o «a raíz de».
+2. En date du (frase 4): «con fecha de». Se escribe antes de la fecha: votre courrier en date du 12 octobre, «su carta con fecha del 12 de octubre».3. J'ai bien pris connaissance de (frase 4): «he tomado nota de», en el sentido de haber leído y entendido. Ejemplo: «J'ai pris connaissance de votre rapport.» (he tomado nota de su informe). La forma plana sería j'ai lu votre demande.
+4. Procéder à l'examen de, procéder à la vérification de (frases 5 y 9): la forma nominal. Procéder à l'examen de es «examinar», y procéder à la vérification de es «verificar». Es la lengua de la administración: el verbo se convierte en un sustantivo con procéder à.
+5. Le patrimoine communal (frase 6): el patrimonio del municipio, lo que el municipio conserva. F: patrimoine es «patrimonio» en sentido colectivo, el de un pueblo o de una ciudad. Communal es «municipal».
+6. Donner une suite favorable (frase 7): dar curso favorable, es decir, aceptar la petición. Il ne m'est pas possible de + infinitivo es «no me es posible + infinitivo». F: donner suite es «dar curso», y un curso favorable es una respuesta positiva.
+7. Le cas échéant (frase 8): «si procede», «en su caso». Ejemplo: «Le cas échéant, prévenez-moi.» (si procede, avíseme).
+8. Il vous appartient de (frase 8): corresponde a usted + infinitivo. Es la misma construcción que il appartient à l'électeur de (lección 46, nota 8).
+9. Saisir (frase 8): acudir a un organismo, presentar un asunto ante él. F: saisir también es «agarrar» o «incautarse de», en el sentido material. Ejemplo: «J'ai saisi le tribunal.» (he acudido al tribunal).
+10. Ledit, ladite (frases 10 y 12): «dicho» y «dicha», el artículo y el adjetivo que vuelve a nombrar algo ya mencionado. Ledit dossier es «dicho expediente». Son formas de la lengua escrita y administrativa, y se usan para no repetir el nombre.
+11. À compter de (frase 10): a partir de, a contar desde una fecha. Ejemplo: «À compter de juin, les horaires changent.» (a partir de junio, los horarios cambian).
+12. Faire mention de (frase 13): mencionar, hacer referencia a. Vous faites mention de es «usted menciona». Ejemplo: «Il a fait mention de ce problème.» (ha mencionado este problema).
+13. Dont (frase 15): sustituye a de + sustantivo. Como faire mention de, «mencionar», lleva de, el relativo es dont: le coq dont vous faites mention, «el gallo al que usted se refiere». Recuerda (Fundamentos, lección 65, nota 2).
+14. P.-S. (frase 15): post-scriptum, la posdata: una línea añadida después del cierre. En español se escribe P. D. Es el único lugar de la carta donde el tono cambia.
+
+ex1:
+- Suite à votre courrier, je vous envoie le dossier.
+  es: En respuesta a su carta, le envío el expediente.
+- Ledit dossier doit être signé avant le quinze mars.
+  es: Dicho expediente debe firmarse antes del 15 de marzo.
+- À compter de lundi, la mairie sera fermée le matin.
+  es: A partir del lunes, el ayuntamiento estará cerrado por la mañana.
+- Il vous appartient de prévenir votre voisin.
+  es: Le corresponde avisar a su vecino.
+- Nous ne pouvons pas donner une suite favorable à votre demande.
+  es: No podemos dar curso favorable a su petición.
+
+ex2:
+- Le [cas] échéant, prévenez-moi.
+  es: Si procede, avíseme.
+- Votre lettre [en date] du 3 mars est bien arrivée.
+  es: Su carta con fecha del 3 de marzo ha llegado.
+- À [compter] de demain, la mairie sera fermée.
+  es: A partir de mañana, el ayuntamiento estará cerrado.
+- Vous faites [mention] de ce problème.
+  es: Usted menciona este problema.
+- Je vous [invite] à patienter.
+  es: Le invito a esperar.
+
+== 49 C1
+kind: revision
+numeral: Quarante-neuvième leçon
+title: Révision
+title.es: Repaso
+
+notes.es:
+Esta séptima semana ha terminado. Las lecciones 43 a 48 son tu depósito de ejemplos: cada tabla remite a una frase concreta de un texto.
+Lee cada tabla una vez y luego haz los diez ejercicios del final.
+
+1. La carta formal: fecha, saludo, cierre y posdata (lecciones 47 y 48). El saludo cambia según quién recibe la carta: Madame la Maire a la alcaldesa, Madame a una mujer sin cargo.
+
+| Parte de la carta | Qué expresa | Ejemplo del texto |
+|---|---|---|
+| Le 12 octobre. Objet : | fecha y asunto, al principio | «Le 12 octobre. Objet : nuisances sonores matinales.» (lección 47, frase 1) |
+| Madame la Maire, | saludo a la alcaldesa | «Madame la Maire,» (lección 47, frase 2) |
+| Madame, | saludo a una mujer sin cargo | «Madame,» (lección 48, frase 3) |
+| Je me permets de vous écrire | presentación de la queja | «Je me permets de vous écrire au sujet des cloches de l'église» (lección 47, frase 3) |
+| Par la présente, | apertura formal | «Par la présente, je souhaite vous signaler une gêne» (lección 47, frase 4) |
+| Dans l'attente de votre réponse, | cierre antes de la despedida | «Dans l'attente de votre réponse, je vous prie d'agréer, Madame la Maire, l'expression de ma considération distinguée.» (lección 47, frase 15) |
+| Je vous prie d'agréer, Madame, l'expression de ma considération distinguée. | despedida a una mujer sin cargo | «Je vous prie d'agréer, Madame, l'expression de ma considération distinguée.» (lección 48, frase 14) |
+| P.-S. : | posdata, después de la despedida | «P.-S. : Le coq dont vous faites mention est le mien.» (lección 48, frase 15) |
+
+2. El francés administrativo y el francés sencillo (lecciones 47 y 48). La forma administrativa es la de la oficina; la sencilla dice lo mismo, en otro registro.
+
+| Forma administrativa | Forma sencilla | Ejemplo del texto |
+|---|---|---|
+| procéder à l'examen de | examiner | «J'ai procédé à l'examen de votre dossier.» (lección 48, frase 5) |
+| procéder à la vérification de | vérifier | «je vous invite à procéder à la vérification de votre déclaration» (lección 48, frase 9) |
+| donner une suite favorable à | accepter | «il ne m'est pas possible de donner une suite favorable à votre demande» (lección 48, frase 7) |
+| il vous appartient de | vous devez | «Il vous appartient, le cas échéant, de saisir la préfecture.» (lección 48, frase 8) |
+| ledit dossier | le dossier | «Ledit dossier sera transmis à compter de la semaine prochaine.» (lección 48, frase 10) |
+| à compter de | à partir de | «Ledit dossier sera transmis à compter de la semaine prochaine.» (lección 48, frase 10) |
+
+3. El gerundio, el participio de presente y el adjetivo verbal (lección 44). Los tres se forman con -ant, pero no se escriben igual ni se comportan igual.
+
+| Forma | Qué es | Ejemplo del texto |
+|---|---|---|
+| en partant | gerundio: el mismo sujeto que el verbo principal | «En partant tôt, ils espéraient ne pas rester bloqués.» (lección 44, frase 5) |
+| partant | participio de presente, invariable | «Les automobilistes partant en vacances formaient déjà une file interminable.» (lección 44, frase 6) |
+| fatigant | adjetivo verbal, concuerda con el sustantivo | «Le voyage était fatigant» (lección 44, frase 13) |
+| en fatiguant | gerundio, escrito con -guant | «En fatiguant ses passagers» (lección 44, frase 14) |
+| convaincant | adjetivo verbal, concuerda | «un argument convaincant» (lección 44, frase 15) |
+| en convainquant | gerundio, escrito con -quant | «en convainquant les enfants» (lección 44, frase 15) |
+
+4. La familia de coup y du coup (lección 45). Coup + de + sustantivo nombra una acción rápida; du coup es familiar al hablar, y no se escribe en un texto formal.
+
+| Forma | Qué expresa | Ejemplo del texto |
+|---|---|---|
+| un coup de main | una ayuda | «je lui ai donné un coup de main pour porter une armoire» (lección 45, frase 6) |
+| un coup de fil | una llamada | «Non, un coup de fil : elle s'était trompée de numéro.» (lección 45, frase 22) |
+| un coup de théâtre | un giro inesperado | «Un jour, il a dit oui : un coup de théâtre !» (lección 45, frase 14) |
+| sur le coup | en ese momento | «Sur le coup, si.» (lección 45, frase 12) |
+| tenir le coup | aguantar | «Et tu as tenu le coup, toi, pendant toutes ces années ?» (lección 45, frase 17) |
+| du coup | así que (familiar) | «Du coup, le mariage a dû être épuisant ?» (lección 45, frase 15) |
+
+5. Las palabras de la votación y el lenguaje de las normas (lección 46). Estas construcciones impersonales dicen qué está permitido, qué no y a quién corresponde algo.
+
+| Forma | Qué expresa | Ejemplo del texto |
+|---|---|---|
+| il est obligatoire de | es obligatorio + infinitivo | «Il est obligatoire de passer par l'isoloir» (lección 46, frase 5) |
+| il est interdit de | está prohibido + infinitivo | «il est interdit de la toucher avant la fin du scrutin» (lección 46, frase 7) |
+| il convient de | conviene + infinitivo | «Il convient d'attendre» (lección 46, frase 19) |
+| il appartient à chaque électeur de | corresponde a cada elector + infinitivo | «il appartient à chaque électeur de signer la liste d'émargement» (lección 46, frase 9) |
+
+Ahora, los diez ejercicios: cinco para traducir y cinco para completar. Cada frase toca un solo punto.
+
+ex1:
+- Il convient de prévenir la mairie avant le départ.
+  es: Conviene avisar al ayuntamiento antes de la salida.
+- Il est obligatoire de fermer la porte à clé.
+  es: Es obligatorio cerrar la puerta con llave.
+- Il appartient à chaque élève de signer son nom.
+  es: Corresponde a cada alumno firmar con su nombre.
+- Il pleuvait, du coup je suis resté à la maison.
+  es: Llovía, así que me quedé en casa.
+- Ce film a eu un coup de théâtre à la fin.
+  es: Esta película tuvo un giro inesperado al final.
+
+ex2:
+- Il est [obligatoire] de signer la liste.
+  es: Es obligatorio firmar la lista.
+- Il [convient] de rester calme.
+  es: Conviene mantener la calma.
+- Mon père m'a donné un [coup] de main.
+  es: Mi padre me echó una mano.
+- Ce gâteau vaut le [coup].
+  es: Esta tarta merece la pena.
+- Il m'a passé un [coup] de fil hier.
+  es: Ayer me llamó por teléfono.
+
+aside.es:
+Mañana empieza la segunda oleada, la que Fundamentos llamaba así: desde la lección 50, cada lección trae de vuelta la que quedó 49 lecciones atrás.
