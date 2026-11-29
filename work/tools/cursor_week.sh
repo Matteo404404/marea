@@ -61,6 +61,16 @@ Write work/vi/es/perfectionnement/$FA.txt to $FB.txt, one file per lesson. The l
 Strict limits: create or edit only those lesson files. Never touch src/, content/, work/tools/ or any other file. Never run git or cargo. The only command you may run besides reading files and grep is: target/release/marea --check work/vi/es/perfectionnement/NNN.txt
 
 Work strictly in order, one lesson at a time. Run the checker on each file, reread each lesson against the checks in perf-writer.md, and verify every Fundamentos reference and every \"(lección N, nota M)\" reference by opening the cited text. At the end report briefly as perf-writer.md says."
+elif [ "${STAGE:-perfectionnement}" = fr-perfectionnement ]; then
+PROMPT="You write lessons $A–$B of the French Perfectionnement course for Spanish speakers (standard French of France, B2 to C1; all Spanish text in the Spanish of Spain), in the repository $REPO.
+
+Your full instructions are in work/fr/es/perf-writer.md: read it first and follow every rule, including every section \"Rules added after week N\" at its end. The plan is work/fr/es/perfectionnement.md: your lessons are its sections \"### $A\" to \"### $B\". Lessons already written and approved are in work/fr/es/perfectionnement/: read all of the previous week ($FP.txt to $FPE.txt, if they exist) to match their voice, length and format exactly.
+
+Write work/fr/es/perfectionnement/$FA.txt to $FB.txt, one file per lesson. The last lesson of the week is the revision lesson of the six before it. Word lessons end their notes with the expression list. Exercise 1 sentences are new, never copies of text lines. Spanish text stays Spanish: no French words used as Spanish words. Never run figure_fr.py on a lesson file: no pron lines in this course.
+
+Strict limits: create or edit only those lesson files. Never touch src/, content/, work/tools/, the plan, the brief or any other file. Never run git or cargo. Never open any PDF or reference course book. The only commands you may run besides reading files and grep are: target/release/marea --check work/fr/es/perfectionnement/NNN.txt ; python3 -I work/tools/progression.py . fr/es perfectionnement 1 $B ; python3 -I work/tools/first_seen.py DIR 'PATTERN' ; python3 -I work/tools/extra_checks.py work/fr/es/perfectionnement/*.txt ; python3 -I work/tools/figure_fr.py --say \"French words\"
+
+Work strictly in order, one lesson at a time. Run the checker on each file, reread each lesson against the checks in perf-writer.md, and verify every Fundamentos reference and every \"(lección N, nota M)\" reference by opening the cited text. At the end report briefly as perf-writer.md says."
 elif [ "${STAGE:-perfectionnement}" = vi-mastery ]; then
 PROMPT="You write lessons $A–$B of the Vietnamese Mastery course for Spanish speakers (northern Vietnamese, C1 to C2), in the repository $REPO.
 
