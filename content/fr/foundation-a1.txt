@@ -1,885 +1,552 @@
 course: fr
 stage: foundation
+bases: es
 name: French – Foundation (A1 → B2)
 name.it: Francese – Fondamenti (A1 → B2)
 name.en: French – Foundation (A1 → B2)
 name.es: Francés – Fundamentos (A1 → B2)
 
 == 1 A1
-title: Bonjour !
-title.it: Buongiorno!
-title.en: Hello!
-title.es: ¡Buenos días!
+numeral: Première leçon
+numeral.pron.es: prë*myè‣r* lë*soⁿ*
+title: Un café
+title.es: Un café
 
 dialogue:
-- Bonjour ! Je m'appelle Léa. Et toi ?
-  it: Buongiorno! Mi chiamo (io mi chiamo) Léa. E tu?
-  en: Hello! My name is (I call myself) Léa. And you?
-  es: ¡Buenos días! Me llamo (yo me llamo) Léa. ¿Y tú?
-- Moi, c'est Marco. Je suis italien.
-  it: Io sono Marco (io, è Marco). Sono italiano.
-  en: I'm Marco (me, it's Marco). I'm Italian.
-  es: Yo soy Marco (yo, es Marco). Soy italiano.
-- Enchantée, Marco ! Tu habites à Paris ?
-  it: Piacere (incantata), Marco! Abiti a Parigi?
-  en: Nice to meet you (enchanted), Marco! Do you live (you live) in Paris?
-  es: ¡Encantada, Marco! ¿Vives (tú habitas) en París?
-- Oui, j'habite ici depuis lundi.
-  it: Sì, abito qui da lunedì.
-  en: Yes, I've lived here since Monday (I live here since Monday).
-  es: Sí, vivo aquí desde el lunes.
-- Super ! Tu veux un café ?
-  it: Fantastico! Vuoi un caffè?
-  en: Great! Do you want (you want) a coffee?
-  es: ¡Genial! ¿Quieres un café?
-- Oui, merci. Un café, s'il te plaît.
-  it: Sì, grazie. Un caffè, per favore (se ti piace).
-  en: Yes, thanks. A coffee, please (if it pleases you).
-  es: Sí, gracias. Un café, por favor (si te place).
-- Deux cafés, s'il vous plaît !
-  it: Due caffè, per favore (se vi piace)!
-  en: Two coffees, please (if it pleases you)!
-  es: ¡Dos cafés, por favor (si le place)!
+- Bonjour, monsieur !
+  es: ¡Buenos días (buen día, señor)!
+  pron.es: boⁿ*žu‣r*, më*syø*!
+- Bonjour, madame. Un café ?
+  es: Buenos días (buen día, señora). ¿Un café?
+  pron.es: boⁿ*žu‣r*, ma*dam*. œⁿ ka*fe*?
+- Oui, un café, s'il vous plaît.
+  es: Sí, un café, por favor (si le place).
+  pron.es: ui, œⁿ ka*fe*, sil vu plè.
+- Voilà.
+  es: Aquí tiene (ve ahí).
+  pron.es: vua*la*.
+- Merci !
+  es: ¡Gracias!
+  pron.es: mèr*si*!
 
-notes.it:
-1. Je m'appelle (io mi chiamo): s'appeler è riflessivo come "chiamarsi". Tra
-   giovani si dice spesso anche "Moi, c'est Marco" (io sono Marco).
-2. Enchanté / enchantée (piacere): la -e del femminile non si pronuncia. Léa è
-   una ragazza, quindi scrive "enchantée"; Marco direbbe "enchanté".
-3. Tu e vous: "tu" si usa con amici e coetanei, "vous" con gli sconosciuti e per
-   il plurale. Per questo Marco dice a Léa "s'il te plaît", mentre Léa al
-   cameriere dice "s'il vous plaît".
-4. Le consonanti finali di solito non si pronunciano: Paris si legge "parì",
-   deux suona come "dö" (una e con le labbra arrotondate). La h di habiter è
-   muta, perciò si scrive "j'habite" e non "je habite".
-5. J'habite ici depuis lundi (abito qui da lunedì): come in italiano, depuis con
-   il presente indica un'azione che dura ancora.
-notes.en:
-1. Je m'appelle (I call myself): s'appeler is reflexive. Among young people you
-   will often hear "Moi, c'est Marco" (me, it's Marco) as well.
-2. Enchanté / enchantée (nice to meet you): the feminine -e is silent. Léa is a
-   woman, so she writes "enchantée"; Marco would say "enchanté".
-3. Tu and vous: "tu" is for friends and people your age, "vous" for strangers and
-   for more than one person. That is why Marco says "s'il te plaît" to Léa, while
-   Léa says "s'il vous plaît" to the waiter.
-4. Final consonants are usually silent: Paris sounds like "pa-REE", and deux has
-   a rounded vowel close to the "u" in "fur". The h of habiter is silent, so you
-   write "j'habite", not "je habite".
-5. J'habite ici depuis lundi (I've lived here since Monday): French uses the
-   present tense with depuis for something still going on, where English needs
-   the present perfect.
+sounds.es:
+1. Debajo de cada frase tienes la pronunciación figurada: léela como si fuera español, con los signos de la guía de pronunciación. La sílaba en negrita es la que lleva la voz, y en francés es siempre la última que se pronuncia: bonjour → boⁿ*žu‣r*, café → ka*fe*, merci → mèr*si*. Las palabras de una sílaba no la llevan.
+2. Muchas letras finales no suenan: s'il vous plaît se dice sil vu plè, sin la s de vous ni la t de plaît; madame se dice ma*dam*, sin la e final. Lee la línea 🔈, no las letras.
+3. El signo ⁿ marca una vocal nasal: el aire sale también por la nariz y la n no se pronuncia: un → œⁿ, y bon en bonjour → boⁿ*žu‣r*. La ž es una sh con voz, como la y de «yo» en Buenos Aires, y ‣ alarga un poco la vocal.
+
 notes.es:
-1. Je m'appelle (me llamo): s'appeler es reflexivo, igual que "llamarse". Entre
-   jóvenes también se oye a menudo "Moi, c'est Marco" (yo soy Marco).
-2. Enchanté / enchantée (encantado / encantada): la -e del femenino no se
-   pronuncia. Léa es una chica, así que escribe "enchantée"; Marco diría
-   "enchanté".
-3. Tu y vous: "tu" se usa con amigos y gente de tu edad; "vous", con
-   desconocidos (como nuestro "usted") y para dirigirse a varias personas (como
-   "vosotros"). Por eso Marco le dice a Léa "s'il te plaît", mientras que Léa le
-   dice al camarero "s'il vous plaît".
-4. Las consonantes finales normalmente no se pronuncian: Paris se lee "parí", y
-   deux suena parecido a "dö" (una e pronunciada con los labios redondeados). La
-   h de habiter es muda, como la nuestra, y delante de ella je pierde la e: se
-   escribe "j'habite" y no "je habite".
-5. J'habite ici depuis lundi (vivo aquí desde el lunes): como en español, depuis
-   con el presente indica una acción que todavía dura.
+1. Bonjour: buenos días, literalmente «buen día». Sirve para todo el día, hasta que cae la tarde; para la noche hay otro saludo, que verás en la lección 2.
+2. Monsieur, madame: señor, señora. En Francia el saludo va casi siempre con monsieur o madame: Bonjour, monsieur ! Es lo normal y educado al entrar en un bar o en una tienda, mucho más que «señor» en español, donde basta con «buenos días». Fíjate en cómo se dice monsieur: më*syø*, nada que ver con su ortografía.
+3. Un café: un es «un»; para una palabra femenina el francés dice une, que verás pronto. Un café, en un bar francés, es un café solo: un expreso pequeño.
+4. S'il vous plaît: por favor, literalmente «si le place». Es la fórmula para pedir algo, y suele ir al final de la frase. Vous es «usted» (y también «vosotros»): lo verás en la lección 2.
+5. Voilà: aquí tiene, aquí está. Lo dice quien entrega algo. Viene de vois là, «ve ahí», y es una de las palabras más oídas del francés.
+6. Merci: gracias. Es igual si lo dice un hombre o una mujer, y si se lo dice a una persona o a varias.
 
 ex1:
-- Je m'appelle Hugo.
-  it: Mi chiamo Hugo.
-  en: My name is Hugo.
-  es: Me llamo Hugo.
-- Tu veux un café, Léa ?
-  it: Vuoi un caffè, Léa?
-  en: Do you want a coffee, Léa?
-  es: ¿Quieres un café, Léa?
-- J'habite à Paris depuis lundi.
-  it: Abito a Parigi da lunedì.
-  en: I've lived in Paris since Monday.
-  es: Vivo en París desde el lunes.
-- Je suis italienne. Et toi ?
-  it: Sono italiana. E tu?
-  en: I'm Italian. And you?
-  es: Soy italiana. ¿Y tú?
+- Bonjour, madame !
+  es: ¡Buenos días, señora!
+- Un café.
+  es: Un café.
+- S'il vous plaît.
+  es: Por favor.
+- Voilà.
+  es: Aquí tiene.
+- Merci, monsieur !
+  es: ¡Gracias, señor!
 
 ex2:
-- Je [m'appelle] Marco.
-  it: Mi chiamo Marco.
-  en: My name is Marco.
-  es: Me llamo Marco.
-- [Deux] cafés, s'il [vous] plaît.
-  it: Due caffè, per favore.
-  en: Two coffees, please.
-  es: Dos cafés, por favor.
-- Tu [habites] à Paris ?
-  it: Abiti a Parigi?
-  en: Do you live in Paris?
-  es: ¿Vives en París?
-- Oui, [merci]. [Enchantée] !
-  it: Sì, grazie. Piacere!
-  en: Yes, thanks. Nice to meet you!
-  es: Sí, gracias. ¡Encantada!
+- [Bonjour], [madame].
+  es: Buenos días, señora.
+- Un café, [s'il] vous [plaît].
+  es: Un café, por favor.
+- [Voilà].
+  es: Aquí tiene.
+- [Merci], monsieur !
+  es: ¡Gracias, señor!
+
+culture.es:
+En Francia el café se toma a menudo de pie, en la barra (le comptoir, que muchos aún llaman le zinc, por el metal con que se cubrían las barras). Allí suele costar menos que sentado en la sala o en la terraza: los precios pueden ser distintos según dónde lo tomes, y el bar tiene que mostrarlos. Un café es un expreso pequeño y solo; un crème lleva leche caliente con espuma, y una noisette es un expreso con una nube de leche, del color de la avellana (noisette). Por la mañana, muchos lo acompañan con un croissant.
 
 == 2 A1
-title: Le nouveau voisin
-title.it: Il nuovo vicino
-title.en: The new neighbour
-title.es: El nuevo vecino
+numeral: Deuxième leçon
+numeral.pron.es: dø*zyèm* lë*soⁿ*
+title: Enchanté
+title.es: Encantado
 
 dialogue:
-- Bonjour, madame. Je m'appelle Marco. J'habite au troisième étage.
-  it: Buongiorno, signora. Mi chiamo Marco. Abito al terzo piano.
-  en: Good morning, madam. My name is Marco. I live on the third floor.
-  es: Buenos días, señora. Me llamo Marco. Vivo en el tercer piso.
-- Ah, le nouveau voisin ! Moi, c'est Madame Girard. Vous êtes étudiant ?
-  it: Ah, il nuovo vicino! Io sono la signora Girard. Lei è studente (voi siete studente)?
-  en: Ah, the new neighbour! I'm Madame Girard. Are you a student (you are student)?
-  es: ¡Ah, el nuevo vecino! Yo soy la señora Girard. ¿Es usted estudiante (sois estudiante)?
-- Oui, j'étudie l'architecture. Et j'aime beaucoup le quartier.
-  it: Sì, studio architettura (l'architettura). E il quartiere mi piace molto (amo molto il quartiere).
-  en: Yes, I study architecture. And I really like (I love much) the neighbourhood.
-  es: Sí, estudio arquitectura (la arquitectura). Y el barrio me gusta mucho (amo mucho el barrio).
-- Il est calme, et il y a une boulangerie au coin de la rue.
-  it: È tranquillo, e c'è (esso lì ha) una panetteria all'angolo della strada.
-  en: It's quiet, and there's (it there has) a bakery on the corner of the street.
-  es: Es tranquilo, y hay (él allí ha) una panadería en la esquina de la calle.
-- Super ! Le pain est bon ?
-  it: Fantastico! Il pane è buono?
-  en: Great! Is the bread good (the bread is good)?
-  es: ¡Genial! ¿Está bueno el pan (el pan es bueno)?
-- Très bon. Et les croissants sont excellents.
-  it: Buonissimo (molto buono). E i croissant sono eccellenti.
-  en: Very good. And the croissants are excellent.
-  es: Buenísimo (muy bueno). Y los cruasanes son excelentes.
-- Merci, madame. Bonne journée !
-  it: Grazie, signora. Buona giornata!
-  en: Thank you, madam. Have a nice day (good day)!
-  es: Gracias, señora. ¡Que tenga un buen día (buena jornada)!
-- Bonne journée, Marco !
-  it: Buona giornata, Marco!
-  en: Have a nice day, Marco!
-  es: ¡Que tenga un buen día, Marco!
+- Bonsoir ! Je m'appelle Claire.
+  es: ¡Buenas noches (buena tarde)! Me llamo Claire.
+  pron.es: boⁿ*sua‣r*! žë ma*pèl* klè‣r.
+- Enchanté. Moi, c'est Pablo.
+  es: Encantado. Yo soy Pablo (yo, es Pablo).
+  pron.es: aⁿshaⁿ*te*. mua, sè pa*blo*.
+- Vous êtes espagnol ?
+  es: ¿Es usted español (usted es español)?
+  pron.es: vuz‿è‣t èspa*ñOl*?
+- Oui, je suis de Madrid. Et vous ?
+  es: Sí, soy de Madrid (sí, yo soy de Madrid). ¿Y usted?
+  pron.es: ui, žë süi dë ma*drid*. e vu?
+- Je suis française. De Lyon.
+  es: Soy francesa (yo soy francesa). De Lyon.
+  pron.es: žë süi fraⁿ*sè‣z*. dë lyoⁿ.
+- Enchanté, Claire.
+  es: Encantado, Claire.
+  pron.es: aⁿshaⁿ*te*, klè‣r.
 
-notes.it:
-1. Vous êtes étudiant ? Madame Girard dà del "vous" a uno sconosciuto, come noi
-   diamo del "Lei". Il verbo essere: je suis, tu es, il/elle est, nous sommes,
-   vous êtes, ils/elles sont. In "vous êtes" la s si lega alla vocale: "vuzèt".
-2. Il y a (letteralmente "esso lì ha") significa sia "c'è" sia "ci sono" e non
-   cambia mai: il y a une boulangerie, il y a deux boulangeries.
-3. Au troisième étage: au = à + le. I piani si contano come in italiano: le
-   rez-de-chaussée è il piano terra, le premier étage il primo piano.
-4. J'aime beaucoup le quartier: aimer vuol dire sia "amare" sia "piacere". Per
-   dire "mi piace" il francese usa la persona come soggetto: j'aime le pain.
-5. Calme, detto di un luogo, significa "tranquillo" più che "calmo". La rue è la
-   strada o la via; non va confusa con la roue, che è la ruota.
-notes.en:
-1. Vous êtes étudiant ? Madame Girard uses "vous" with a stranger. The verb
-   "to be" goes je suis, tu es, il/elle est, nous sommes, vous êtes, ils/elles
-   sont. In "vous êtes" the s links to the vowel: "voo-ZET".
-2. Il y a (literally "it there has") means both "there is" and "there are" and
-   never changes: il y a une boulangerie, il y a deux boulangeries.
-3. Au troisième étage: au = à + le. French counts floors as British English
-   does, so le rez-de-chaussée is the ground floor and le premier étage the
-   floor above.
-4. J'aime beaucoup le quartier: aimer means both "to love" and "to like". The
-   person who likes is the subject, as in English: j'aime le pain.
-5. Calme often means "quiet" rather than "calm" when describing a place, and
-   la rue is the everyday word for "street".
+sounds.es:
+1. La e de je y de de es la e muda, que la guía escribe ë: una vocal breve y neutra, con los labios un poco redondos, entre la e y la o. Je suis de Madrid → žë süi dë ma*drid*. No la digas como la e española.
+2. La s de vous no suena sola (vous → vu), pero delante de una vocal reaparece, suena z y se une a la palabra siguiente: vous êtes → vuz‿è‣t. El signo ‿ marca esa unión, la liaison.
+3. En française la ç suena s y la s entre dos vocales suena z, una s con zumbido, como una abeja: fraⁿ*sè‣z*. Nunca la z de «zapato».
+
 notes.es:
-1. Vous êtes étudiant ? La señora Girard trata de "vous" a un desconocido, igual
-   que nosotros tratamos de "usted". Être equivale a la vez a "ser" y a "estar"
-   y se conjuga así: je suis, tu es, il/elle est, nous sommes, vous êtes,
-   ils/elles sont. En "vous êtes" la s se enlaza con la vocal y suena sonora,
-   como un zumbido: "vuzet".
-2. Il y a (literalmente "él allí ha") significa "hay" y nunca cambia: il y a une
-   boulangerie, il y a deux boulangeries. Curiosamente, nuestro "hay" se
-   formó igual: ha + y, un antiguo adverbio que significaba "allí".
-3. Au troisième étage: au = à + le, como nuestro "al" = a + el. Los pisos se
-   cuentan como en España: le rez-de-chaussée es la planta baja y le premier
-   étage, el primer piso.
-4. J'aime beaucoup le quartier: aimer significa a la vez "amar" y "gustar".
-   Pero, a diferencia del español, la persona a quien le gusta algo es
-   el sujeto: j'aime le pain (me gusta el pan, literalmente "amo el pan").
-5. Calme, referido a un lugar, significa "tranquilo" más que "en calma". La rue
-   es la calle; no hay que confundirla con la roue, que es la rueda.
+1. Bonsoir: buenas noches, literalmente «buena tarde». Es el saludo al llegar a partir de la tarde, en lugar del bonjour de la lección 1.
+2. Je m'appelle Claire: me llamo Claire. Como en español, el verbo va con el pronombre me, que delante de una vocal pierde la e y se escribe m' con apóstrofo. Lo verás muchas veces.
+3. Enchanté: encantado, al conocer a alguien, como en español. Una mujer escribe enchantée, con una e más, pero se pronuncia igual: aⁿshaⁿ*te*.
+4. Moi, c'est Pablo: yo soy Pablo, literalmente «yo, es Pablo». Es la forma más corriente de presentarse cuando el otro ya ha dicho su nombre. Moi es «yo» cuando va solo o destacado, separado por una coma.
+5. Vous êtes, je suis: usted es, yo soy, del verbo être, «ser». En francés el pronombre sujeto no se omite nunca: «soy de Madrid» es je suis de Madrid, jamás suis de Madrid. Verás el verbo entero en la lección 7.
+6. Vous: aquí es «usted». Entre adultos, los franceses tratan de vous a quien acaban de conocer mucho más que nosotros de usted; entre jóvenes se pasa enseguida al tu, que llegará en la lección 9. Vous sirve también para «vosotros» y «ustedes».
+7. Espagnol, française: los adjetivos de nacionalidad se escriben con minúscula, como en español, y tienen femenino: espagnol, espagnole; français, française. Muchas veces el femenino solo se oye porque suena la consonante final: français → fraⁿ*sè*, française → fraⁿ*sè‣z*.
 
 ex1:
-- J'habite au premier étage.
-  it: Abito al primo piano.
-  en: I live on the first floor.
-  es: Vivo en el primer piso.
-- Il y a un café au coin de la rue.
-  it: C'è un caffè all'angolo della strada.
-  en: There's a café on the corner of the street.
-  es: Hay un café en la esquina de la calle.
-- Vous êtes le nouveau voisin ?
-  it: Lei è il nuovo vicino?
-  en: Are you the new neighbour?
-  es: ¿Es usted el nuevo vecino?
-- J'aime beaucoup le pain.
-  it: Il pane mi piace molto.
-  en: I really like bread.
-  es: Me gusta mucho el pan.
+- Je m'appelle Pablo.
+  es: Me llamo Pablo.
+- Je suis espagnol.
+  es: Soy español.
+- Vous êtes française ?
+  es: ¿Es usted francesa?
+- Je suis de Lyon.
+  es: Soy de Lyon.
+- Bonsoir, Claire !
+  es: ¡Buenas noches, Claire!
 
 ex2:
-- Il y [a] une boulangerie dans le [quartier].
-  it: C'è una panetteria nel quartiere.
-  en: There's a bakery in the neighbourhood.
-  es: Hay una panadería en el barrio.
-- Vous [êtes] étudiante ?
-  it: Lei è studentessa?
-  en: Are you a student?
-  es: ¿Es usted estudiante?
-- [Bonne] journée, madame !
-  it: Buona giornata, signora!
-  en: Have a nice day, madam!
-  es: ¡Que tenga un buen día, señora!
-- Les croissants [sont] excellents.
-  it: I croissant sono eccellenti.
-  en: The croissants are excellent.
-  es: Los cruasanes son excelentes.
+- Je [m'appelle] Claire.
+  es: Me llamo Claire.
+- Vous [êtes] espagnol ?
+  es: ¿Es usted español?
+- Oui, je [suis] de Madrid.
+  es: Sí, soy de Madrid.
+- Je suis [française].
+  es: Soy francesa.
+
+culture.es:
+Entre amigos, en familia y en una fiesta, aunque acabéis de conoceros, los franceses se saludan con la bise: un beso en cada mejilla, o mejor dicho mejilla contra mejilla, con el ruido del beso. Cuántos se dan depende de la región: dos en París; en otras regiones, tres o incluso cuatro. En el trabajo, con desconocidos o en una situación formal, lo normal es estrecharse la mano. Si dudas, espera a ver qué hace el otro: nadie se ofenderá por una mano tendida.
 
 == 3 A1
+numeral: Troisième leçon
+numeral.pron.es: trua*zyèm* lë*soⁿ*
+title: Ça va ?
+title.es: ¿Qué tal?
+
+dialogue:
+- Bonjour, madame Morel ! Ça va ?
+  es: ¡Buenos días, señora Morel! ¿Qué tal?
+  pron.es: boⁿ*žu‣r*, ma*dam* mo*rèl*! sa va?
+- Ça va bien, merci. Et vous ?
+  es: Bien, gracias. ¿Y usted?
+  pron.es: sa va byèⁿ, mèr*si*. e vu?
+- Pas mal. Je suis un peu fatigué.
+  es: No me quejo (no mal). Estoy un poco cansado.
+  pron.es: pa mal. žë süi œⁿ pø fati*gue*.
+- C'est beaucoup de travail ?
+  es: ¿Es mucho trabajo?
+  pron.es: sè bo*ku* dë tra*vay*?
+- Oui, beaucoup.
+  es: Sí, mucho.
+  pron.es: ui, bo*ku*.
+
+sounds.es:
+1. La ç suena siempre como una s sorda, nunca como una z: ça se dice sa, sin zumbido.
+2. En beaucoup, eau suena o y ou suena u, como en «luna»: beaucoup se dice bo*ku*, con la voz en la última sílaba.
+3. La -il final de travail suena y, como la y de «hay», y la l no se pronuncia: travail se dice tra*vay*.
+
+notes.es:
+1. Ça va: «¿qué tal?» y «va bien», literalmente «eso va». Es la pregunta de cada día y la respuesta, igual que el «¿qué tal?» español. La verás en muchas lecciones.
+2. Madame Morel: señora Morel. En Francia se saluda casi siempre con madame o monsieur seguido del apellido, también a la vecina de toda la vida. La palabra madame la viste en la lección 1.
+3. Et vous ?: «¿y usted?». Vous es «usted» con una vecina, como ya viste en la lección 2. El tú llegará en la lección 9, con los amigos.
+4. Pas mal: literalmente «no mal». Es una respuesta corriente cuando las cosas van regular, y no suena a queja.
+5. Je suis un peu fatigué: «estoy un poco cansado». Un poco es un peu, y el adjetivo cambia de forma: fatigué para un hombre, fatiguée para una mujer, con el mismo sonido. Je suis (lección 2) sirve para estar, no solo para ser: en francés hay un solo verbo.
+6. C'est beaucoup de travail ?: «¿es mucho trabajo?». Beaucoup, sin más, quiere decir «mucho» en la respuesta: Oui, beaucoup. Cuando va delante de un nombre, lleva de: beaucoup de travail, nunca «beaucoup travail».
+7. Beaucoup de: el de después de una cantidad se explica en la lección 14, junto con el partitivo. Por ahora basta con repetir la forma tal cual.
+
+ex1:
+- Ça va bien, merci.
+  es: Bien, gracias.
+- Pas mal, madame.
+  es: No me quejo, señora.
+- Je suis un peu fatigué.
+  es: Estoy un poco cansado.
+- Beaucoup de travail.
+  es: Mucho trabajo.
+- Et vous, madame ?
+  es: ¿Y usted, señora?
+
+ex2:
+- Je [suis] un peu fatigué.
+  es: Estoy un poco cansado.
+- [C'est] beaucoup de travail ?
+  es: ¿Es mucho trabajo?
+- Oui, [beaucoup].
+  es: Sí, mucho.
+- Et [vous] ?
+  es: ¿Y usted?
+- Ça [va] bien, merci.
+  es: Bien, gracias.
+
+culture.es:
+En Francia, entre vecinos que se cruzan cada día en la escalera, se suele usar vous con madame o monsieur y el apellido. El tuteo llega cuando uno de los dos lo propone, y hasta entonces el usted no es una señal de distancia.
+
+== 4 A1
+numeral: Quatrième leçon
+numeral.pron.es: katri*èm* lë*soⁿ*
+title: Où est la gare ?
+title.es: ¿Dónde está la estación?
+
+dialogue:
+- Pardon, madame, où est la gare ?
+  es: Perdone, señora, ¿dónde está la estación?
+  pron.es: par*doⁿ*, ma*dam*, u è la ga‣r?
+- La gare de Lyon ? C'est là-bas, à droite.
+  es: ¿La estación de Lyon? Está allí, a la derecha (es allí, a la derecha).
+  pron.es: la ga‣r dë lyoⁿ? sè la*ba*, a druat.
+- C'est loin ?
+  es: ¿Está lejos?
+  pron.es: sè luèⁿ?
+- Non, ce n'est pas loin. Cinq minutes.
+  es: No, no está lejos. Cinco minutos.
+  pron.es: noⁿ, së nè pa luèⁿ. sèⁿk mi*nüt*.
+- Merci beaucoup !
+  es: ¡Muchas gracias!
+  pron.es: mèr*si* bo*ku*!
+- De rien.
+  es: De nada.
+  pron.es: dë ri*èⁿ*.
+
+sounds.es:
+1. Où se dice u, como la u de «luna», con los labios redondos: où → u. Y est suena è, sin la t: où est → u è.
+2. En à droite, oi suena ua, como en «agua»: droite → druat. La t final no suena.
+3. En cinq minutes, la q de cinq suena k y la s de minutes no suena: cinq minutes → sèⁿk mi*nüt*.
+
+notes.es:
+1. Pardon: perdone, disculpe. Es la forma de llamar la atención de alguien a quien no conoces, antes de preguntar.
+2. Où est la gare ?: «¿dónde está la estación?». Est es la forma de être para un lugar: el mismo verbo que ya usaste en la lección 3 sirve para ser y para estar. La gare es femenina, por eso el artículo es la.
+3. La gare: es la estación de tren, nunca un garaje. Un garaje en francés es un garage. La gare de Lyon es la estación de tren a la que van los trenes a Lyon y al sur.
+4. C'est là-bas, à droite: «está allí, a la derecha». Là-bas es «allí, a lo lejos», y à droite es «a la derecha»; à gauche es «a la izquierda», y todo recto se dice tout droit.
+5. C'est loin ?: «¿está lejos?». Para preguntar basta con subir la voz y no cambiar el orden de las palabras. La pregunta con inversión llegará en la lección 32.
+6. Ce n'est pas loin: «no está lejos». Ne va antes del verbo y pas después: ne est pas. Delante de una vocal, ce se escribe c' y ne se escribe n': ce n'est, nunca «ce ne est».
+7. Cinq minutes: cinco minutos. Los números de uno a cinco son un, deux, trois, quatre, cinq. Cinq se dice sèⁿk, y la s de minutes no suena: lo verás de nuevo en la lección 7.
+8. Merci beaucoup y de rien: «muchas gracias» y «de nada». La respuesta a merci es de rien, que se usa tanto con una persona como con varias.
+
+ex1:
+- Pardon, monsieur.
+  es: Perdone, señor.
+- Où est la gare ?
+  es: ¿Dónde está la estación?
+- C'est à droite.
+  es: Está a la derecha.
+- Ce n'est pas loin.
+  es: No está lejos.
+- Cinq minutes, madame.
+  es: Cinco minutos, señora.
+
+ex2:
+- [Pardon], monsieur.
+  es: Perdone, señor.
+- Où [est] la gare ?
+  es: ¿Dónde está la estación?
+- C'est [là-bas].
+  es: Está allí.
+- Ce n'est [pas] loin.
+  es: No está lejos.
+- [Merci] beaucoup !
+  es: ¡Muchas gracias!
+
+culture.es:
+París tiene seis grandes estaciones de tren: Nord, Est, Lyon, Austerlitz, Montparnasse y Saint-Lazare. Algunas toman el nombre de la dirección de sus trenes: la gare du Nord va al norte, la gare de l'Est al este, y la gare de Lyon, a Lyon y al sur, hacia Marsella o Niza. Saint-Lazare toma el nombre de un antiguo priorato del lugar.
+
+== 5 A1
+numeral: Cinquième leçon
+numeral.pron.es: sèⁿ*kyèm* lë*soⁿ*
+title: Vous habitez à Paris ?
+title.es: ¿Vive usted en París?
+
+dialogue:
+- Vous habitez à Paris ?
+  es: ¿Vive usted en París?
+  pron.es: vuz‿abi*te* a pa*ri*?
+- Non, j'habite à Lyon. Et vous ?
+  es: No, vivo en Lyon. ¿Y usted?
+  pron.es: noⁿ, ža*bit* a lyoⁿ. e vu?
+- J'habite à Madrid. Mais cette année, je travaille ici.
+  es: Vivo en Madrid. Pero este año trabajo aquí.
+  pron.es: ža*bit* a ma*drid*. mè sèt a*ne*, žë tra*vay* i*si*.
+- Vous aimez la France ?
+  es: ¿Le gusta Francia?
+  pron.es: vuz‿è*me* la fraⁿs?
+- Oui, beaucoup. Mais c'est cher.
+  es: Sí, mucho. Pero es caro.
+  pron.es: ui, bo*ku*. mè sè shè‣r.
+- Comme Madrid.
+  es: Como Madrid.
+  pron.es: kOm ma*drid*.
+
+sounds.es:
+1. La h de habiter no suena nunca: j'habite se dice žabi*te*, como si empezara por a.
+2. Delante de una vocal, la s de vous suena z y se une a la palabra siguiente: vous habitez → vuz‿abi*te*. Es la liaison de la lección 2, ahora con un verbo.
+3. En aimez, ai suena è y la -ez final suena solo e: vous aimez → vuz‿è*me*. La -ez de los verbos en -er es siempre e.
+
+notes.es:
+1. Vous habitez: «¿vive usted?». Los verbos en -er se leen por la persona: habiter para je (j'habite, «yo vivo») y para vous (vous habitez, «usted vive»). La -e de j'habite no suena; la -ez de vous habitez suena e. Los verbos en -er de la lección 7 los repasaremos en una tabla.
+2. J'habite: «vivo». Antes de h muda la e de je se escribe j' y la h no suena. Con j' ya viste la elisión en la lección 2 (je m'appelle, c'est).
+3. À Paris, à Lyon, à Madrid: «en París», «en Lyon», «en Madrid». Con las ciudades el francés usa à, y el artículo no aparece: à Paris, no «à la Paris».
+4. Mais cette année, je travaille ici: «pero este año trabajo aquí». Cette es la forma femenina de «este»; de ce y cette lo verás en la lección 22. Ici es «aquí», y en francés va después del verbo.
+5. Vous aimez la France ?: «¿le gusta Francia?». Aimer se usa con el artículo: j'aime la France, «me gusta Francia», donde el español pone el verbo gustar, y el francés conserva el artículo: la France. Lo verás otra vez en la lección 7.
+6. Mais c'est cher: «pero es caro». Cher es «caro». En una carta, Cher Pablo significa «querido Pablo».
+7. Comme Madrid: «como Madrid». Comme es «como» en una comparación, y el orden es el mismo que en español.
+
+ex1:
+- J'habite à Madrid.
+  es: Vivo en Madrid.
+- Vous habitez à Lyon ?
+  es: ¿Vive usted en Lyon?
+- Je travaille ici.
+  es: Trabajo aquí.
+- Vous aimez Paris ?
+  es: ¿Le gusta París?
+- C'est cher, Paris.
+  es: París es caro.
+
+ex2:
+- J'[habite] à Madrid.
+  es: Vivo en Madrid.
+- Vous [habitez] à Paris ?
+  es: ¿Vive usted en París?
+- Je [travaille] ici.
+  es: Trabajo aquí.
+- Vous [aimez] la France ?
+  es: ¿Le gusta Francia?
+- Oui, [beaucoup].
+  es: Sí, mucho.
+
+culture.es:
+El TGV (train à grande vitesse, «tren de gran velocidad») une París y Lyon desde 1981, en unas dos horas. Es el tren de alta velocidad más conocido de Francia.
+
+== 6 A1
+numeral: Sixième leçon
+numeral.pron.es: si*zyèm* lë*soⁿ*
 title: À la boulangerie
-title.it: In panetteria
-title.en: At the bakery
 title.es: En la panadería
 
 dialogue:
-- Bonjour, monsieur. Une baguette et deux croissants, s'il vous plaît.
-  it: Buongiorno, signore. Una baguette e due croissant, per favore.
-  en: Good morning, sir. A baguette and two croissants, please.
-  es: Buenos días, señor. Una baguette y dos cruasanes, por favor.
-- Voilà. Et avec ceci ?
-  it: Ecco. Desidera altro (e con questo)?
-  en: Here you are. Anything else (and with this)?
-  es: Aquí tiene. ¿Algo más (y con esto)?
-- C'est tout, merci. Ça fait combien ?
-  it: È tutto, grazie. Quanto fa (questo fa quanto)?
-  en: That's all, thanks. How much is it (that makes how much)?
-  es: Eso es todo, gracias. ¿Cuánto es (eso hace cuánto)?
-- Ça fait quatre euros.
-  it: Fa (questo fa) quattro euro.
-  en: That's (that makes) four euros.
-  es: Son (eso hace) cuatro euros.
-- Léa, tu as de la monnaie ?
-  it: Léa, hai degli spiccioli (della moneta)?
-  en: Léa, do you have any change (some coin)?
-  es: Léa, ¿tienes suelto (tú tienes de la moneda)?
-- Oui, j'ai un billet de cinq euros. Tiens !
-  it: Sì, ho una banconota (un biglietto) da cinque euro. Tieni!
-  en: Yes, I have a five-euro note (ticket). Here (hold)!
-  es: Sí, tengo un billete de cinco euros. ¡Toma (ten)!
-- Merci ! Demain matin, je t'invite au café.
-  it: Grazie! Domani mattina ti offro (ti invito) il caffè.
-  en: Thanks! Tomorrow morning the coffee's on me (I invite you to the café).
-  es: ¡Gracias! Mañana por la mañana te invito a un café (te invito al café).
-- D'accord. À demain !
-  it: D'accordo. A domani!
-  en: OK (of agreement). See you tomorrow (to tomorrow)!
-  es: De acuerdo. ¡Hasta mañana (a mañana)!
+- Bonjour ! Une baguette, s'il vous plaît.
+  es: ¡Buenos días! Una barra de pan, por favor.
+  pron.es: boⁿ*žu‣r*! ün ba*guèt*, sil vu plè.
+- Voilà. Et avec ça ?
+  es: Aquí tiene. ¿Algo más?
+  pron.es: vua*la*. e a*vèk* sa?
+- Des croissants. Et du pain de campagne.
+  es: Cruasanes. Y pan de campo (pan de pueblo).
+  pron.es: de krua*saⁿ*. e dü pèⁿ dë kaⁿ*pañ*.
+- Et de la confiture ?
+  es: ¿Y mermelada?
+  pron.es: e dë la koⁿfi*tü‣r*?
+- Oui, de la confiture de fraises.
+  es: Sí, mermelada de fresa.
+  pron.es: ui, dë la koⁿfi*tü‣r* dë frè‣z.
+- Des gâteaux, aussi ?
+  es: ¿Pasteles también?
+  pron.es: de ga*to*, o*si*?
+- Ah non, pas de gâteaux : je suis au régime.
+  es: Ay, no, nada de pasteles: estoy a dieta.
+  pron.es: a noⁿ, pa dë ga*to*: žë süi o re*žim*.
 
-notes.it:
-1. Ça fait combien ? (quanto fa?) è la domanda tipica alla cassa. Ça è la forma
-   parlata di cela, "questo".
-2. I numeri: un, deux, trois, quatre, cinq. Davanti a vocale la consonante
-   finale si lega: deux euros suona "dözörò", cinq euros "sènkörò".
-3. Falso amico: la monnaie sono gli spiccioli o il resto, non i soldi in
-   generale. I soldi sono l'argent (che vuol dire anche "argento").
-4. Tiens ! (tieni) viene da tenir e si usa quando si porge qualcosa; voilà
-   corrisponde a "ecco".
-5. Je t'invite: in Francia inviter qualcuno al bar o al ristorante significa
-   anche pagare per lui, cioè "offrire".
-notes.en:
-1. Ça fait combien ? (how much is it?) is the usual question at the till. Ça is
-   the spoken form of cela, "that".
-2. Numbers: un, deux, trois, quatre, cinq. Before a vowel the final consonant
-   is linked, so deux euros sounds like "duh-zuh-ROH" and cinq euros like
-   "sank-uh-ROH".
-3. La monnaie means small change, not money in general. Money is l'argent, which
-   also means "silver".
-4. Tiens ! (here, literally "hold") comes from tenir and is said when handing
-   something over; voilà means "here it is, there you go".
-5. Je t'invite: in France, inviting someone to a café or restaurant usually means
-   you pay, so it is close to "it's on me".
+sounds.es:
+1. La s final del plural no suena: croissants se dice krua*saⁿ*, igual que croissant, y el plural se oye en el artículo, no en el sustantivo.
+2. Pain y campagne llevan la nasal: pain se dice pèⁿ, y en campagne la an es nasal y la gn suena ñ: kaⁿ*pañ*.
+3. Entre vocales la s suena z, como en fraises: frè‣z. Es la misma regla de la lección 2, con un plural.
+
 notes.es:
-1. Ça fait combien ? (¿cuánto es?) es la pregunta típica en la caja. Ça es la
-   forma hablada de cela, "eso".
-2. Los números: un, deux, trois, quatre, cinq. Delante de vocal, la consonante
-   final se enlaza con la palabra siguiente: deux euros suena "dö-zö-RÓ" (con
-   una s sonora, como un zumbido) y cinq euros, "san-kö-RÓ".
-3. Falso amigo: la monnaie es el suelto o el cambio; una moneda se dice une
-   pièce. El dinero es l'argent, que también significa "plata", igual que en
-   gran parte de América se llama "plata" al dinero.
-4. Tiens ! (toma, literalmente "ten") viene de tenir y se dice al dar algo;
-   voilà corresponde a "aquí tiene" o "ahí está".
-5. Je t'invite: en Francia, como en España, invitar a alguien a un café o a un
-   restaurante significa que pagas tú.
+1. Une baguette: «una barra de pan». Une es la forma femenina de un (un café, lección 1). La baguette es femenina, y lo verás en el cuadro de artículos de la lección 7.
+2. Voilà, et avec ça ?: «aquí tiene, ¿algo más?». Avec ça es «con eso»: ça ya lo conoces de la lección 3, con ça va. Es la pregunta habitual del panadero al terminar un pedido.
+3. Des croissants: «cruasanes». Des es el plural de un y una y en español no tiene equivalente: se dice cruasanes sin artículo, como en francés se dice des croissants con él.
+4. Du pain y de la confiture: el partitivo, «un poco de pan» y «un poco de mermelada». Se explica en la lección 14.
+5. Pas de gâteaux: «nada de pasteles». Después de una negación, el artículo se convierte en de: pas de gâteaux. Lo verás junto al partitivo en la lección 14.
+6. Je suis au régime: «estoy a dieta». Au es la contracción de à + le, que llegará en la lección 18. Je suis ya lo conoces de la lección 2, y aquí el verbo expresa un estado, como estar en español.
+7. Aussi: «también». Va al final de la frase, después del sustantivo: des gâteaux, aussi ?
 
 ex1:
-- Un café et un croissant, s'il vous plaît.
-  it: Un caffè e un croissant, per favore.
-  en: A coffee and a croissant, please.
-  es: Un café y un cruasán, por favor.
-- Ça fait combien, la baguette ?
-  it: Quanto costa la baguette?
-  en: How much is the baguette?
-  es: ¿Cuánto es la baguette?
-- Demain, je t'invite au café.
-  it: Domani ti offro il caffè.
-  en: Tomorrow the coffee's on me.
-  es: Mañana te invito a un café.
-- Tu as un billet de vingt euros ?
-  it: Hai una banconota da venti euro?
-  en: Do you have a twenty-euro note?
-  es: ¿Tienes un billete de veinte euros?
+- Une baguette, s'il vous plaît.
+  es: Una barra de pan, por favor.
+- Des croissants, monsieur ?
+  es: ¿Cruasanes, señor?
+- Du pain de campagne.
+  es: Pan de campo.
+- Et avec ça ?
+  es: ¿Algo más?
+- Je suis au régime.
+  es: Estoy a dieta.
 
 ex2:
-- Ça [fait] trois euros.
-  it: Fa tre euro.
-  en: That's three euros.
-  es: Son tres euros.
-- C'est [tout], merci.
-  it: È tutto, grazie.
-  en: That's all, thanks.
-  es: Eso es todo, gracias.
-- J'[ai] de la [monnaie].
-  it: Ho degli spiccioli.
-  en: I have some change.
-  es: Tengo suelto.
-- D'[accord]. À [demain] !
-  it: D'accordo. A domani!
-  en: OK. See you tomorrow!
-  es: De acuerdo. ¡Hasta mañana!
+- [Bonjour] !
+  es: ¡Buenos días!
+- Des [croissants] et du pain.
+  es: Cruasanes y pan.
+- Et de la [confiture] ?
+  es: ¿Y mermelada?
+- Des gâteaux, [aussi] ?
+  es: ¿Pasteles también?
+- Je suis au [régime].
+  es: Estoy a dieta.
 
-== 4 A1
-title: Au café
-title.it: Al bar
-title.en: At the café
-title.es: En el café
+culture.es:
+La baguette es un pan largo y fino, de corteza crujiente y miga blanda. El oficio de hacerla a mano figura en la lista del patrimonio cultural inmaterial de la UNESCO.
 
-dialogue:
-- Bonjour ! Vous désirez ?
-  it: Buongiorno! Cosa vi porto (voi desiderate)?
-  en: Good morning! What would you like (you desire)?
-  es: ¡Buenos días! ¿Qué desean (ustedes desean)?
-- Un café, s'il vous plaît. Et toi, Léa, qu'est-ce que tu prends ?
-  it: Un caffè, per favore. E tu, Léa, cosa prendi (che cos'è che tu prendi)?
-  en: A coffee, please. And you, Léa, what are you having (what is it that you take)?
-  es: Un café, por favor. ¿Y tú, Léa, qué tomas (qué es lo que tú tomas)?
-- Un thé, s'il vous plaît. Le matin, je ne bois pas de café.
-  it: Un tè, per favore. La mattina (il mattino) non bevo caffè (non bevo di caffè).
-  en: A tea, please. I don't drink coffee in the morning (the morning, I not drink of coffee).
-  es: Un té, por favor. Por la mañana (la mañana) no bebo café (no bebo de café).
-- Ah bon ? Moi, je bois trois cafés par jour !
-  it: Ah sì (ah buono)? Io bevo tre caffè al giorno (per giorno)!
-  en: Really (ah good)? I drink three coffees a day (per day)!
-  es: ¿Ah, sí (ah bueno)? ¡Yo bebo tres cafés al día (por día)!
-- Trois ? C'est beaucoup ! Tu travailles aujourd'hui ?
-  it: Tre? Sono tanti (è molto)! Lavori oggi?
-  en: Three? That's a lot (it's much)! Are you working today (you work today)?
-  es: ¿Tres? ¡Es mucho! ¿Trabajas hoy?
-- Non, aujourd'hui, j'étudie à la maison. Et toi ?
-  it: No, oggi studio a casa (alla casa). E tu?
-  en: No, today I'm studying at home (I study at the house). And you?
-  es: No, hoy estudio en casa (en la casa). ¿Y tú?
-- Moi, je travaille dans une librairie. Je commence à dix heures.
-  it: Io lavoro in una libreria. Comincio alle dieci (a dieci ore).
-  en: I work in a bookshop. I start at ten (at ten hours).
-  es: Yo trabajo en una librería. Empiezo a las diez (a diez horas).
-- Et il est quelle heure maintenant ?
-  it: E che ore sono adesso (ed è quale ora adesso)?
-  en: And what time is it now (and it is which hour now)?
-  es: ¿Y qué hora es ahora (y es cuál hora ahora)?
-- Il est neuf heures et demie. Ça va, j'ai le temps !
-  it: Sono le nove e mezza (è nove ore e mezza). Va bene, ho tempo (ho il tempo)!
-  en: It's half past nine (it is nine hours and half). It's fine, I have time (the time)!
-  es: Son las nueve y media (es nueve horas y media). ¡Vale, tengo tiempo (tengo el tiempo)!
-
-notes.it:
-1. Qu'est-ce que tu prends ? (che cosa prendi?): prendre si usa per cibi e
-   bevande, come il nostro "prendere": je prends, tu prends, il prend. Qu'est-ce
-   que (letteralmente "che cos'è che") apre una domanda: qu'est-ce que tu
-   étudies ?
-2. Je ne bois pas de café (non bevo caffè): la negazione ha due pezzi, ne prima
-   del verbo e pas dopo. Dopo la negazione un, une, des, du e de la si riducono
-   a de: je bois du café, ma je ne bois pas de café.
-3. Il est neuf heures (sono le nove, letteralmente "è nove ore"): l'ora si dice
-   sempre al singolare con il est. Et demie vuol dire "e mezza". I numeri da sei
-   a dieci: six, sept, huit, neuf, dix. In neuf heures la f si pronuncia v.
-4. Le matin (la mattina): con le parti del giorno l'articolo indica
-   un'abitudine. À la maison significa "a casa". La librairie è proprio la
-   libreria; la biblioteca si dice invece la bibliothèque.
-5. In Francia un café è un espresso, spesso un po' più lungo del nostro; per
-   avere il latte si ordina un café crème, o semplicemente un crème. Ah bon ?
-   (ah sì? davvero?) esprime sorpresa.
-notes.en:
-1. Qu'est-ce que tu prends ? (what are you having?): prendre, "to take", is the
-   usual verb for food and drink: je prends, tu prends, il prend. Qu'est-ce que
-   (literally "what is it that") opens a question: qu'est-ce que tu étudies ?
-2. Je ne bois pas de café (I don't drink coffee): the negation has two parts, ne
-   before the verb and pas after it. After a negation, un, une, des, du and de
-   la become de, so je bois du café turns into je ne bois pas de café.
-3. Il est neuf heures (it's nine o'clock, literally "it is nine hours"): the
-   time always starts with il est. Et demie means "half past". Numbers six to
-   ten are six, sept, huit, neuf, dix. In neuf heures the f sounds like a v.
-4. False friend: une librairie is a bookshop, not a library; a library is une
-   bibliothèque. Le matin (in the morning) takes the article because it is a
-   habit, and à la maison means "at home".
-5. In France un café is an espresso, often a little longer than an Italian one;
-   with milk you order un café crème, or just un crème. Ah bon ? (really?) shows
-   surprise.
-notes.es:
-1. Qu'est-ce que tu prends ? (¿qué tomas?): prendre, "tomar", es el verbo
-   habitual para comidas y bebidas: je prends, tu prends, il prend. Qu'est-ce
-   que (literalmente "qué es lo que") abre una pregunta: qu'est-ce que tu
-   étudies ?
-2. Je ne bois pas de café (no bebo café): la negación tiene dos partes, ne antes
-   del verbo y pas después. Tras una negación, un, une, des, du y de la se
-   convierten en de, así que je bois du café pasa a je ne bois pas de café.
-3. Il est neuf heures (son las nueve, literalmente "es nueve horas"): la hora se
-   dice siempre en singular con il est. Et demie significa "y media". Los
-   números del seis al diez son six, sept, huit, neuf, dix. En neuf heures la f
-   se pronuncia como una v francesa, es decir, como una f sonora.
-4. La librairie es la librería, como en español; la biblioteca se dice la
-   bibliothèque. Le matin (por la mañana) lleva artículo porque habla de una
-   costumbre, y à la maison significa "en casa".
-5. En Francia un café es un expreso, a menudo algo más largo que el italiano;
-   con leche se pide un café crème, o simplemente un crème. Ah bon ? (¿ah, sí?,
-   ¿de verdad?) expresa sorpresa.
-
-ex1:
-- Qu'est-ce que tu prends, Marco ?
-  it: Cosa prendi, Marco?
-  en: What are you having, Marco?
-  es: ¿Qué tomas, Marco?
-- Je ne bois pas de thé.
-  it: Non bevo tè.
-  en: I don't drink tea.
-  es: No bebo té.
-- Il est dix heures et demie.
-  it: Sono le dieci e mezza.
-  en: It's half past ten.
-  es: Son las diez y media.
-- Léa travaille dans une librairie.
-  it: Léa lavora in una libreria.
-  en: Léa works in a bookshop.
-  es: Léa trabaja en una librería.
-
-ex2:
-- Le [matin], je ne [bois] pas de café.
-  it: La mattina non bevo caffè.
-  en: In the morning I don't drink coffee.
-  es: Por la mañana no bebo café.
-- Il [est] quelle [heure] ?
-  it: Che ore sono?
-  en: What time is it?
-  es: ¿Qué hora es?
-- Je [commence] à huit heures.
-  it: Comincio alle otto.
-  en: I start at eight.
-  es: Empiezo a las ocho.
-- Moi, je [prends] un [thé].
-  it: Io prendo un tè.
-  en: I'll have a tea.
-  es: Yo tomo un té.
-
-== 5 A1
-title: Une photo de famille
-title.it: Una foto di famiglia
-title.en: A family photo
-title.es: Una foto de familia
-
-dialogue:
-- C'est qui, sur la photo ?
-  it: Chi è, nella foto (è chi, sulla foto)?
-  en: Who's that in the photo (it's who, on the photo)?
-  es: ¿Quién es, en la foto (es quién, sobre la foto)?
-- C'est ma famille. Voilà mon père, ma mère et mon frère Hugo.
-  it: È la mia famiglia. Ecco mio padre, mia madre e mio fratello Hugo.
-  en: It's my family. Here are my father, my mother and my brother Hugo.
-  es: Es mi familia. Aquí están mi padre, mi madre y mi hermano Hugo.
-- Il a quel âge, Hugo ?
-  it: Quanti anni ha, Hugo (lui ha quale età)?
-  en: How old is Hugo (he has which age, Hugo)?
-  es: ¿Cuántos años tiene Hugo (él tiene qué edad, Hugo)?
-- Il a vingt-six ans. Il est cuisinier dans un restaurant, ici à Paris.
-  it: Ha ventisei anni. Fa il cuoco (è cuoco) in un ristorante, qui a Parigi.
-  en: He's twenty-six (he has twenty-six years). He's a cook (he is cook) in a restaurant, here in Paris.
-  es: Tiene veintiséis años. Es cocinero en un restaurante, aquí en París.
-- Et tes parents ? Ils habitent à Paris aussi ?
-  it: E i tuoi genitori? Abitano anche loro a Parigi (abitano a Parigi anche)?
-  en: And your parents? Do they live in Paris too (they live in Paris also)?
-  es: ¿Y tus padres? ¿Viven también en París (viven en París también)?
-- Non, à Rouen, en Normandie. Et toi, tu as des frères et sœurs ?
-  it: No, a Rouen, in Normandia. E tu, hai fratelli (dei fratelli e sorelle)?
-  en: No, in Rouen, in Normandy. And you, do you have any brothers or sisters (some brothers and sisters)?
-  es: No, en Ruan, en Normandía. ¿Y tú, tienes hermanos (unos hermanos y hermanas)?
-- Oui, une petite sœur, Chiara. Elle a seize ans et elle habite à Bologne avec mes parents.
-  it: Sì, una sorella minore (una piccola sorella), Chiara. Ha sedici anni e abita a Bologna con i miei genitori.
-  en: Yes, a younger sister (a little sister), Chiara. She's sixteen and she lives in Bologna with my parents.
-  es: Sí, una hermana menor (una pequeña hermana), Chiara. Tiene dieciséis años y vive en Bolonia con mis padres.
-- Seize ans ! Elle parle français ?
-  it: Sedici anni! Parla francese?
-  en: Sixteen! Does she speak French (she speaks French)?
-  es: ¡Dieciséis años! ¿Habla francés?
-- Un peu. Elle étudie le français au lycée.
-  it: Un po'. Studia francese (il francese) al liceo.
-  en: A little. She's learning French (she studies the French) at secondary school (at the lycée).
-  es: Un poco. Estudia francés (el francés) en el instituto (en el liceo).
-
-notes.it:
-1. Mon père, ma mère, mes parents: il possessivo concorda con la cosa posseduta
-   (mon al maschile, ma al femminile, mes al plurale) e non vuole mai
-   l'articolo: mes parents, "i miei genitori". Allo stesso modo ton, ta, tes
-   (tuo) e son, sa, ses (suo).
-2. Il a vingt-six ans (ha ventisei anni): l'età si dice con avoir, come in
-   italiano, e la parola ans non si può omettere: elle a seize ans.
-3. I numeri da 11 a 16 hanno una forma propria: onze, douze, treize, quatorze,
-   quinze, seize. Poi si somma: dix-sept, dix-huit, dix-neuf, vingt, vingt et
-   un, vingt-deux... Si dice vingt et un con et, ma vingt-deux con il trattino.
-4. Il est cuisinier (fa il cuoco): con être il mestiere non vuole articolo, come
-   in italiano. Tu as des frères et sœurs ? è il modo normale di chiedere se
-   qualcuno ha fratelli o sorelle.
-5. Pronuncia: peu ha la stessa vocale di deux, una e con le labbra arrotondate;
-   in sœur lo stesso suono è un po' più aperto. Le lycée corrisponde agli ultimi
-   tre anni delle superiori, dai 15 ai 18 anni.
-notes.en:
-1. Mon père, ma mère, mes parents: the possessive agrees with the thing owned,
-   not with the owner: mon (masculine), ma (feminine), mes (plural). Likewise
-   ton, ta, tes (your) and son, sa, ses, which mean both "his" and "her", so sa
-   mère is his mother or her mother.
-2. Il a vingt-six ans (he's twenty-six, literally "he has twenty-six years"):
-   French gives your age with avoir, "to have", and the word ans cannot be
-   dropped, as in elle a seize ans.
-3. Numbers 11 to 16 have their own words: onze, douze, treize, quatorze, quinze,
-   seize. Then you add: dix-sept, dix-huit, dix-neuf, vingt, vingt et un,
-   vingt-deux... Note vingt et un with et, but vingt-deux with a hyphen.
-4. Il est cuisinier (he's a cook): after être, jobs take no article. Tu as des
-   frères et sœurs ? is the everyday way to ask about brothers and sisters.
-5. Pronunciation: peu has the same rounded vowel as deux; in sœur it is a little
-   more open, close to the vowel of "fur". Le lycée is upper secondary school,
-   the last three years, from about 15 to 18.
-notes.es:
-1. Mon père, ma mère, mes parents: el posesivo concuerda con lo poseído, mon en
-   masculino, ma en femenino y mes en plural. Igual con ton, ta, tes (tu, tus) y
-   con son, sa, ses (su, sus).
-2. Il a vingt-six ans (tiene veintiséis años): la edad se dice con avoir
-   (tener), como en español, y la palabra ans no se puede omitir, como en elle a
-   seize ans.
-3. Los números del 11 al 16 tienen forma propia: onze, douze, treize, quatorze,
-   quinze, seize. Después se suma: dix-sept, dix-huit, dix-neuf, vingt, vingt et
-   un, vingt-deux... Se dice vingt et un con et, pero vingt-deux con guion.
-4. Il est cuisinier (es cocinero): con être, la profesión va sin artículo, como
-   en español. Tu as des frères et sœurs ? es la forma normal de preguntar si
-   alguien tiene hermanos.
-5. Pronunciación: peu tiene la misma vocal que deux, una e con los labios
-   redondeados; en sœur el mismo sonido es algo más abierto. Le lycée son los
-   tres últimos cursos de secundaria, de los 15 a los 18 años.
-
-ex1:
-- Mon frère a dix-huit ans.
-  it: Mio fratello ha diciotto anni.
-  en: My brother is eighteen.
-  es: Mi hermano tiene dieciocho años.
-- Tes parents habitent à Rouen ?
-  it: I tuoi genitori abitano a Rouen?
-  en: Do your parents live in Rouen?
-  es: ¿Tus padres viven en Ruan?
-- Ma sœur est cuisinière.
-  it: Mia sorella fa la cuoca.
-  en: My sister is a cook.
-  es: Mi hermana es cocinera.
-- Elle parle un peu français.
-  it: Parla un po' di francese (un po' francese).
-  en: She speaks a little French.
-  es: Habla un poco de francés (un poco francés).
-
-ex2:
-- Il [a] quel [âge] ?
-  it: Quanti anni ha?
-  en: How old is he?
-  es: ¿Cuántos años tiene?
-- Voilà [ma] mère et [mon] père.
-  it: Ecco mia madre e mio padre.
-  en: Here are my mother and my father.
-  es: Aquí están mi madre y mi padre.
-- J'ai une petite [sœur].
-  it: Ho una sorella minore.
-  en: I have a younger sister.
-  es: Tengo una hermana menor.
-- Elle a [seize] [ans].
-  it: Ha sedici anni.
-  en: She's sixteen.
-  es: Tiene dieciséis años.
-
-== 6 A1
-title: Où est la pharmacie ?
-title.it: Dov'è la farmacia?
-title.en: Where's the chemist's?
-title.es: ¿Dónde está la farmacia?
-
-dialogue:
-- Bonjour, Madame Girard ! Excusez-moi, il y a une pharmacie près d'ici ?
-  it: Buongiorno, signora Girard! Mi scusi, c'è una farmacia qui vicino (vicino di qui)?
-  en: Good morning, Madame Girard! Excuse me, is there a chemist's near here (near of here)?
-  es: ¡Buenos días, señora Girard! Disculpe, ¿hay una farmacia cerca de aquí?
-- Oui, ce n'est pas loin. Vous allez tout droit, puis vous tournez à droite au feu.
-  it: Sì, non è lontano. Vada sempre dritto (voi andate tutto dritto), poi giri a destra al semaforo (al fuoco).
-  en: Yes, it isn't far. You go straight on (all straight), then you turn right at the traffic lights (at the fire).
-  es: Sí, no está lejos. Siga todo recto (usted va todo recto) y luego gire a la derecha en el semáforo (en el fuego).
-- À droite au feu... C'est à côté de la boulangerie ?
-  it: A destra al semaforo... È accanto alla panetteria?
-  en: Right at the lights... Is it next to the bakery?
-  es: A la derecha en el semáforo... ¿Está al lado de la panadería?
-- Non, en face de la banque. Elle est ouverte jusqu'à dix-neuf heures.
-  it: No, di fronte alla banca (in faccia della banca). È aperta fino alle diciannove (fino a diciannove ore).
-  en: No, opposite the bank (in face of the bank). It's open until 7 p.m. (until nineteen hours).
-  es: No, enfrente del banco (en cara del banco). Está abierta hasta las diecinueve (hasta diecinueve horas).
-- Merci ! Et pour faire les courses, il y a un supermarché ?
-  it: Grazie! E per fare la spesa (fare le corse), c'è un supermercato?
-  en: Thanks! And to do the shopping (to do the errands), is there a supermarket?
-  es: ¡Gracias! Y para hacer la compra (hacer las carreras), ¿hay un supermercado?
-- Oui, à côté de la poste. Mais moi, le dimanche, je vais au marché.
-  it: Sì, accanto alla posta. Ma io la domenica (il domenica) vado al mercato.
-  en: Yes, next to the post office. But on Sundays (the Sunday) I go to the market.
-  es: Sí, al lado de Correos. Pero yo los domingos (el domingo) voy al mercado.
-- Au marché ? J'adore les marchés !
-  it: Al mercato? Adoro i mercati!
-  en: To the market? I love markets (I adore the markets)!
-  es: ¿Al mercado? ¡Me encantan los mercados (adoro los mercados)!
-- Alors, venez avec moi dimanche ! À huit heures, devant l'immeuble.
-  it: Allora venga con me (venite con me) domenica! Alle otto, davanti al palazzo.
-  en: Then come with me on Sunday! At eight, in front of the building.
-  es: ¡Entonces venga conmigo el domingo! A las ocho, delante del edificio.
-- D'accord ! À dimanche, madame !
-  it: D'accordo! A domenica, signora!
-  en: OK! See you on Sunday (to Sunday), madam!
-  es: ¡De acuerdo! ¡Hasta el domingo (a domingo), señora!
-
-notes.it:
-1. Per indicare la strada: tout droit (sempre dritto), à droite (a destra), à
-   gauche (a sinistra), au feu (al semaforo). Le feu è il fuoco, ma anche il
-   semaforo. Non confondere tout droit (dritto) con à droite (a destra).
-2. Près de (vicino a), à côté de (accanto a) ed en face de (di fronte a) sono
-   seguiti da de, che con le diventa du (en face du café) e con les diventa des.
-   In elle est ouverte, elle è la farmacia, perché la pharmacie è femminile.
-3. Aller (andare) è irregolare: je vais, tu vas, il va, nous allons, vous allez,
-   ils vont. Per dare indicazioni si usa spesso il presente (vous allez, vous
-   tournez); all'imperativo si toglie il pronome: venez avec moi !
-4. Le dimanche, con l'articolo, vuol dire "ogni domenica"; dimanche da solo è
-   "domenica", cioè la prossima. I giorni sono lundi, mardi, mercredi, jeudi,
-   vendredi, samedi, dimanche, sempre con la minuscola.
-5. Falsi amici: faire les courses è "fare la spesa" (une course è anche una
-   corsa) e l'immeuble è il palazzo, il condominio. Gli orari ufficiali usano le
-   24 ore, quindi dix-neuf heures sono le sette di sera.
-notes.en:
-1. Directions: tout droit (straight on), à droite (right), à gauche (left), au
-   feu (at the traffic lights). Le feu is fire, but also a traffic light. Don't
-   mix up tout droit (straight on) and à droite (on the right).
-2. Près de (near), à côté de (next to) and en face de (opposite) are followed by
-   de, which joins le to make du (en face du café) and les to make des. In elle
-   est ouverte, elle is the chemist's, because la pharmacie is feminine.
-3. Aller (to go) is irregular: je vais, tu vas, il va, nous allons, vous allez,
-   ils vont. Directions are often given in the present (vous allez, vous
-   tournez); in the imperative the pronoun is dropped, as in venez avec moi !
-4. Le dimanche, with the article, means "on Sundays, every Sunday"; dimanche
-   alone means "this Sunday". The days are lundi, mardi, mercredi, jeudi,
-   vendredi, samedi, dimanche, always lower case.
-5. Faire les courses means "to do the shopping" (une course is also a race or an
-   errand), and l'immeuble is a block of flats. Opening hours use the 24-hour
-   clock, so dix-neuf heures is 7 p.m.
-notes.es:
-1. Para indicar el camino: tout droit (todo recto), à droite (a la derecha), à
-   gauche (a la izquierda), au feu (en el semáforo). Le feu es el fuego, pero
-   también el semáforo. No confundas tout droit (recto) con à droite (a la
-   derecha).
-2. Près de (cerca de), à côté de (al lado de) y en face de (enfrente de) llevan
-   de, que con le forma du (en face du café) y con les forma des. En elle est
-   ouverte, elle es la farmacia, porque pharmacie es una palabra femenina.
-   También banque es femenina, aunque en español banco es masculino.
-3. Aller (ir) es irregular: je vais, tu vas, il va, nous allons, vous allez, ils
-   vont. Para dar indicaciones se usa a menudo el presente (vous allez, vous
-   tournez); en el imperativo se quita el pronombre, como en venez avec moi !
-4. Le dimanche, con artículo, significa "los domingos, cada domingo"; dimanche
-   solo es "este domingo". Los días son lundi, mardi, mercredi, jeudi, vendredi,
-   samedi, dimanche, siempre con minúscula, como en español.
-5. Falsos amigos: faire les courses es "hacer la compra" (une course es también
-   una carrera) y l'immeuble es el edificio de viviendas, no cualquier inmueble.
-   Los horarios usan las 24 horas, así que dix-neuf heures son las siete de la
-   tarde.
-
-ex1:
-- La banque est en face de la poste.
-  it: La banca è di fronte alla posta.
-  en: The bank is opposite the post office.
-  es: El banco está enfrente de Correos.
-- Vous tournez à gauche au feu.
-  it: Al semaforo giri a sinistra.
-  en: You turn left at the lights.
-  es: En el semáforo gire a la izquierda.
-- Le samedi, je fais les courses.
-  it: Il sabato faccio la spesa.
-  en: On Saturdays I do the shopping.
-  es: Los sábados hago la compra.
-- Le supermarché est ouvert jusqu'à vingt heures.
-  it: Il supermercato è aperto fino alle venti.
-  en: The supermarket is open until 8 p.m.
-  es: El supermercado está abierto hasta las veinte horas.
-
-ex2:
-- Vous allez tout [droit].
-  it: Vada sempre dritto.
-  en: You go straight on.
-  es: Siga todo recto.
-- C'est à [côté] de la boulangerie.
-  it: È accanto alla panetteria.
-  en: It's next to the bakery.
-  es: Está al lado de la panadería.
-- Le [dimanche], je [vais] au marché.
-  it: La domenica vado al mercato.
-  en: On Sundays I go to the market.
-  es: Los domingos voy al mercado.
-- La pharmacie est [ouverte] jusqu'à dix-neuf [heures].
-  it: La farmacia è aperta fino alle diciannove.
-  en: The chemist's is open until 7 p.m.
-  es: La farmacia está abierta hasta las diecinueve horas.
+aside.es:
+Mañana llega una lección de repaso: nada nuevo, solo lo que ya sabes, puesto en orden.
 
 == 7 A1
-title: Le frère de Léa
-title.it: Il fratello di Léa
-title.en: Léa's brother
-title.es: El hermano de Léa
+kind: revision
+numeral: Septième leçon
+numeral.pron.es: sè*tyèm* lë*soⁿ*
+title: Révision
+title.es: Repaso
 
 dialogue:
-- Marco, je te présente mon frère, Hugo.
-  it: Marco, ti presento mio fratello, Hugo.
-  en: Marco, this is my brother, Hugo (I present to you my brother).
-  es: Marco, te presento a mi hermano, Hugo.
-- Enchanté, Marco ! Tu es italien, c'est ça ?
-  it: Piacere, Marco! Sei italiano, giusto (è questo)?
-  en: Nice to meet you, Marco! You're Italian, right (it's that)?
-  es: ¡Encantado, Marco! Eres italiano, ¿verdad (es eso)?
-- Oui, de Bologne. J'habite à Paris depuis trois semaines et j'aime beaucoup mon quartier.
-  it: Sì, di Bologna. Abito a Parigi da tre settimane e il mio quartiere mi piace molto (amo molto il mio quartiere).
-  en: Yes, from Bologna. I've been living in Paris for three weeks (I live in Paris since three weeks) and I really like my neighbourhood.
-  es: Sí, de Bolonia. Vivo en París desde hace tres semanas (desde tres semanas) y me gusta mucho mi barrio (amo mucho mi barrio).
-- Bon, qu'est-ce que vous prenez ? Aujourd'hui, c'est moi qui invite !
-  it: Bene, cosa prendete? Oggi offro io (sono io che invito)!
-  en: Right (good), what are you having? Today it's on me (it's me who invites)!
-  es: Bueno, ¿qué tomáis? ¡Hoy invito yo (soy yo quien invita)!
-- Merci ! Pour moi, un café et un croissant.
-  it: Grazie! Per me un caffè e un croissant.
-  en: Thanks! A coffee and a croissant for me.
-  es: ¡Gracias! Para mí, un café y un cruasán.
-- Moi aussi. Le matin, je ne bois pas de café, mais l'après-midi, oui !
-  it: Anch'io. La mattina non bevo caffè, ma il pomeriggio sì!
-  en: Me too. In the morning I don't drink coffee, but in the afternoon I do (yes)!
-  es: Yo también. Por la mañana no bebo café, ¡pero por la tarde sí!
-- Il est quelle heure ? Ce soir, je travaille au restaurant.
-  it: Che ore sono? Stasera (questa sera) lavoro al ristorante.
-  en: What time is it? This evening I'm working (I work) at the restaurant.
-  es: ¿Qué hora es? Esta noche trabajo en el restaurante.
-- Il est seulement quatre heures et quart. Tu as le temps !
-  it: Sono solo le quattro e un quarto. Hai tempo (hai il tempo)!
-  en: It's only a quarter past four (four hours and quarter). You've got time (you have the time)!
-  es: Solo son las cuatro y cuarto. ¡Tienes tiempo (tienes el tiempo)!
+- Pardon, monsieur. Où est la gare de Lyon ?
+  es: Perdone, señor. ¿Dónde está la estación de Lyon?
+  pron.es: par*doⁿ*, më*syø*. u è la ga‣r dë lyoⁿ?
+  refs: 1 4
+- Là-bas, à droite. Cinq minutes.
+  es: Allí, a la derecha. Cinco minutos.
+  pron.es: la*ba*, a druat. sèⁿk mi*nüt*.
+  refs: 4
+- Merci beaucoup ! Vous habitez à Paris ?
+  es: ¡Muchas gracias! ¿Vive usted en París?
+  pron.es: mèr*si* bo*ku*! vuz‿abi*te* a pa*ri*?
+  refs: 4 5
+- Non, j'habite à Lyon. Et vous ?
+  es: No, vivo en Lyon. ¿Y usted?
+  pron.es: noⁿ, ža*bit* a lyoⁿ. e vu?
+  refs: 5 2
+- Moi, j'habite à Madrid. Je suis espagnole.
+  es: Yo vivo en Madrid. Soy española.
+  pron.es: mua, ža*bit* a ma*drid*. žë süi èspa*ñOl*.
+  refs: 5 2
+- Ah ! Vous aimez Paris ?
+  es: ¡Ah! ¿Le gusta París?
+  pron.es: a! vuz‿è*me* pa*ri*?
+  refs: 6 5
+- Oui, beaucoup. Mais c'est cher.
+  es: Sí, mucho. Pero es caro.
+  pron.es: ui, bo*ku*. mè sè shè‣r.
+  refs: 3 5
+- Comme Lyon.
+  es: Como Lyon.
+  pron.es: kOm lyoⁿ.
+  refs: 5
+- Et la gare de Lyon, c'est à droite ?
+  es: ¿Y la estación de Lyon, está a la derecha?
+  pron.es: e la ga‣r dë lyoⁿ, sèt‿a druat?
+  refs: 2 4
+- Ah, à droite ? Moi, je ne suis pas de Paris !
+  es: ¿Ah, a la derecha? ¡Yo no soy de París!
+  pron.es: a, a druat? mua, žë në süi pa dë pa*ri*!
+  refs: 4 2
 
-notes.it:
-1. Ripasso dei verbi in -er (habiter, aimer, travailler, étudier, commencer):
-   j'habite, tu habites, il/elle habite, nous habitons, vous habitez, ils/elles
-   habitent. Le forme habite, habites e habitent si pronunciano allo stesso
-   modo.
-2. I verbi irregolari visti finora sono être (je suis, tu es, il est, nous
-   sommes, vous êtes, ils sont), avoir (j'ai, tu as, il a), aller (je vais, tu
-   vas, il va), prendre (je prends, vous prenez), boire (je bois) e faire (je
-   fais, ça fait).
-3. Gli articoli sono le, la, l', les e un, une, des; du e de la indicano una
-   quantità non precisa (du café, de la monnaie). À + le = au, de + le = du.
-   Dopo ne... pas resta solo de: pas de café.
-4. Per le domande basta l'intonazione (tu travailles aujourd'hui ?), oppure si
-   usano qu'est-ce que (qu'est-ce que vous prenez ?) e le parole interrogative
-   où, combien, quel e quelle (quel âge, quelle heure). C'est ça ? in fondo alla
-   frase vuol dire "giusto?".
-5. Tu e vous: Hugo dice vous a Léa e Marco perché sono in due. C'est moi qui
-   invite (offro io, letteralmente "sono io che invito") mette in rilievo la
-   persona. Per presentare qualcuno si dice je te présente... e si risponde
-   enchanté o enchantée.
-notes.en:
-1. Review of -er verbs (habiter, aimer, travailler, étudier, commencer):
-   j'habite, tu habites, il/elle habite, nous habitons, vous habitez, ils/elles
-   habitent. Habite, habites and habitent all sound the same.
-2. The irregular verbs met so far are être (je suis, tu es, il est, nous sommes,
-   vous êtes, ils sont), avoir (j'ai, tu as, il a), aller (je vais, tu vas, il
-   va), prendre (je prends, vous prenez), boire (je bois) and faire (je fais, ça
-   fait).
-3. The articles are le, la, l', les and un, une, des; du and de la mean "some"
-   (du café, de la monnaie). À + le = au, de + le = du. After ne... pas only de
-   is left, as in pas de café.
-4. To ask a question, rising intonation is enough (tu travailles aujourd'hui ?),
-   or you use qu'est-ce que (qu'est-ce que vous prenez ?) and the question words
-   où, combien, quel and quelle (quel âge, quelle heure). C'est ça ? at the end
-   means "right?".
-5. Tu and vous: Hugo says vous to Léa and Marco because there are two of them.
-   C'est moi qui invite (it's on me, literally "it's me who invites") stresses
-   the person. To introduce someone you say je te présente..., and the answer is
-   enchanté or enchantée.
 notes.es:
-1. Repaso de los verbos en -er (habiter, aimer, travailler, étudier, commencer):
-   j'habite, tu habites, il/elle habite, nous habitons, vous habitez, ils/elles
-   habitent. Habite, habites y habitent se pronuncian igual.
-2. Los verbos irregulares vistos hasta ahora son être (je suis, tu es, il est,
-   nous sommes, vous êtes, ils sont), avoir (j'ai, tu as, il a), aller (je vais,
-   tu vas, il va), prendre (je prends, vous prenez), boire (je bois) y faire (je
-   fais, ça fait).
-3. Los artículos son le, la, l', les y un, une, des; du y de la indican una
-   cantidad imprecisa (du café, de la monnaie). À + le = au, de + le = du. Tras
-   ne... pas solo queda de, como en pas de café.
-4. Para preguntar basta la entonación (tu travailles aujourd'hui ?), o se usan
-   qu'est-ce que (qu'est-ce que vous prenez ?) y las palabras interrogativas où,
-   combien, quel y quelle (quel âge, quelle heure). C'est ça ? al final de la
-   frase significa "¿verdad?".
-5. Tu y vous: Hugo dice vous a Léa y a Marco porque son dos personas. C'est moi
-   qui invite (invito yo, literalmente "soy yo quien invita") destaca a la
-   persona. Para presentar a alguien se dice je te présente..., y se responde
-   enchanté o enchantée.
+Aquí no hay nada que aprender de memoria. Las dudas son normales, y cada punto vuelve en las lecciones que vienen: estas tablas sirven para volver a mirar, no como reglas que memorizar.
 
-ex1:
-- Je te présente ma sœur.
-  it: Ti presento mia sorella.
-  en: This is my sister.
-  es: Te presento a mi hermana.
-- Qu'est-ce que vous prenez ?
-  it: Cosa prendete?
-  en: What are you having?
-  es: ¿Qué tomáis?
-- Hugo travaille dans un restaurant depuis deux ans.
-  it: Hugo lavora in un ristorante da due anni.
-  en: Hugo has been working in a restaurant for two years.
-  es: Hugo trabaja en un restaurante desde hace dos años.
-- Il est onze heures et quart.
-  it: Sono le undici e un quarto.
-  en: It's a quarter past eleven.
-  es: Son las once y cuarto.
+1. Las letras que no suenan (lecciones 1, 2, 4, 5 y 6)
 
-ex2:
-- C'est [moi] qui [invite] !
-  it: Offro io!
-  en: It's on me!
-  es: ¡Invito yo!
-- Le matin, je ne bois [pas] de [thé].
-  it: La mattina non bevo tè.
-  en: In the morning I don't drink tea.
-  es: Por la mañana no bebo té.
-- J'[habite] à Paris [depuis] trois semaines.
-  it: Abito a Parigi da tre settimane.
-  en: I've been living in Paris for three weeks.
-  es: Vivo en París desde hace tres semanas.
-- Tu [as] le [temps] !
-  it: Hai tempo!
-  en: You've got time!
-  es: ¡Tienes tiempo!
+| Caso | Ejemplo | Se dice | Lección |
+|---|---|---|---|
+| s final | vous | vu | 1 |
+| t final | plaît | plè | 1 |
+| s del plural | croissants | krua*saⁿ* | 6 |
+| e final | madame | ma*dam* | 1 |
+| h | habiter | abi*te* | 5 |
+| -ez de un verbo | vous habitez | e | 5 |
+
+2. Las vocales (lecciones 1 a 6)
+
+| Letra | Ejemplo | Se dice | Lección |
+|---|---|---|---|
+| a | madame | ma*dam* | 1 |
+| é | café | ka*fe* | 1 |
+| è, ê, e ante consonante | est | è | 4 |
+| e muda | je | žë | 2 |
+| o, au | aussi | o*si* | 6 |
+| O (o abierta) | comme | kOm | 5 |
+| u (ü) | minute | mi*nüt* | 4 |
+| ou | où | u | 4 |
+| oi | voilà | vua*la* | 1 |
+| ai | aimez | è*me* | 5 |
+| eu (ø) | monsieur | më*syø* | 1 |
+
+3. Las vocales nasales (lecciones 1 a 4)
+
+| Letras | Símbolo | Ejemplo | Se dice | Lección |
+|---|---|---|---|---|
+| an, en | aⁿ | enchanté | aⁿshaⁿ*te* | 2 |
+| in, ain, ien | èⁿ | bien | byèⁿ | 3 |
+| on | oⁿ | bonjour | boⁿ*žu‣r* | 1 |
+| un | œⁿ | un | œⁿ | 1 |
+
+La nasal desaparece delante de vocal: un se dice œⁿ, pero une (lección 6) se dice ün.
+
+4. Liaison y elisión (lecciones 2, 4 y 5)
+
+| Caso | Ejemplo | Se dice | Lección |
+|---|---|---|---|
+| liaison con s | vous êtes | vuz‿è‣t | 2 |
+| liaison con s | vous habitez | vuz‿abi*te* | 5 |
+| elisión de ce | c'est | sè | 2 |
+| elisión de je | j'habite | žabi*te* | 5 |
+| ce n'est pas | ce n'est pas | së nè pa | 4 |
+
+5. Être, presente completo (lecciones 2, 3 y 4)
+
+| Pronombre | Forma | Equivale a |
+|---|---|---|
+| je | suis | soy, estoy |
+| tu | es | eres, estás (lo verás en la lección 9) |
+| il / elle / on | est | es, está |
+| nous | sommes | somos, estamos |
+| vous | êtes | sois, estáis (vosotros); es, está (usted); son, están (ustedes) |
+| ils / elles | sont | son, están |
+
+Je suis espagnole (lección 2) es «soy española», y je suis fatigué (lección 3) es «estoy cansado»: un solo verbo para ser y estar. El pronombre sujeto no se omite nunca.
+
+6. Los artículos (lecciones 1, 4 y 6)
+
+| Forma | Uso | Ejemplo |
+|---|---|---|
+| un | masculino, indefinido | un café (lección 1) |
+| une | femenino, indefinido | une baguette (lección 6) |
+| des | plural indefinido | des croissants (lección 6) |
+| le | masculino, definido | le pain (se verá más adelante) |
+| la | femenino, definido | la gare (lección 4) |
+| l' | delante de vocal | l'eau (se verá más adelante) |
+| les | plural definido | les croissants (se verá más adelante) |
+
+El género no siempre sigue al español: le lait, le nez y le sang son masculinos, mientras que la dent, la couleur y l'équipe son femeninos. Cuando dudes, aprende el artículo junto con la palabra.
+
+7. Verbos en -er: je y vous (lección 5)
+
+| Persona | habiter | travailler | aimer |
+|---|---|---|---|
+| je | j'habite | je travaille | j'aime |
+| vous | vous habitez | vous travaillez | vous aimez |
+
+Con je la -e no suena; con vous la -ez se oye como e. Así funcionan todos los verbos en -er; la conjugación completa llegará en la lección 11.
+
+8. Los números del uno al diez (lecciones 4 y 7)
+
+un, deux, trois, quatre, cinq, six, sept, huit, neuf, dix
+
+Delante de una consonante, six, huit y dix pierden su consonante final: six minutes se dice si mi*nüt*, huit minutes üi mi*nüt* y dix minutes di mi*nüt*. Sin nada detrás se dicen sis, üit y dis.
+
+Con esto has repasado la semana: lo que falte vendrá solo al escucharlo en las lecciones siguientes.
 
 == 8 A1
 title: Un dîner chez Marco
