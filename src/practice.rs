@@ -331,7 +331,7 @@ impl App {
                 p.shown.extend(offset..offset + items.len());
             }
         });
-        let cur = self.current(tag);
+        let cur = self.heard(tag);
         let mut play = None;
         theme::card().inner_margin(8).show(ui, |ui| {
             ui.set_width(ui.available_width());

@@ -513,6 +513,12 @@ impl App {
         self.seq.as_ref().filter(|s| s.tag == tag && s.running()).map(|s| s.sentence())
     }
 
+    /// The sentence to light up: as `current`, but not while its voice is
+    /// still being made, so the line lights up with the sound.
+    pub(crate) fn heard(&self, tag: &str) -> Option<usize> {
+        self.current(tag).filter(|_| self.seq.as_ref().is_some_and(|s| !matches!(s.phase, Phase::Wait)))
+    }
+
     /// Play/pause controls for a list of sentences: the lesson recording when
     /// there is one, else the voice (the whole list in one go, or sentence by
     /// sentence with pauses), else how to get audio.
@@ -821,7 +827,7 @@ impl App {
     }
 
     pub(crate) fn dialogue_block(&mut self, ui: &mut egui::Ui, tag: &str, lang: &str, items: &[Item], show_target: bool, show_tr: bool) {
-        let cur = self.current(tag);
+        let cur = self.heard(tag);
         let can_play = self.voices.ready(lang);
         let mut play = None;
         theme::card().inner_margin(8).show(ui, |ui| {
@@ -1060,7 +1066,7 @@ impl App {
                 match step {
                     Step::BlindListen | Step::FinalListen => {
                         self.listen_panel(ui, "dlg", &lang, &lesson.dialogue, rec);
-                        let cur = self.current("dlg");
+                        let cur = self.heard("dlg");
                         self.listening_hero(ui, cur, lesson.dialogue.len());
                         if step == Step::FinalListen {
                             egui::CollapsingHeader::new(muted(tr("Peek at the text (only if you are stuck)"))).show(ui, |ui| {

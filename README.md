@@ -111,8 +111,8 @@ The same command updates the app. To remove it and keep your progress:
 `curl -fsSL https://raw.githubusercontent.com/Matteo404404/marea/main/packaging/install.sh | sh -s -- --uninstall`.
 
 Sound works out of the box (PipeWire, PulseAudio or ALSA). Installing `mpv`
-(`sudo apt install mpv`, `sudo dnf install mpv` or `sudo pacman -S mpv`) adds
-pause and rewind and plays your own MP3 recordings. The window uses the graphics libraries that come with
+(`sudo apt install mpv`, `sudo dnf install mpv` or `sudo pacman -S mpv`) plays
+your own MP3 recordings, with pause and rewind. The window uses the graphics libraries that come with
 a normal desktop (Vulkan, Wayland or X11). The installer names anything that
 is missing. On Ubuntu that is usually
 `sudo apt install mesa-vulkan-drivers libxkbcommon0 libwayland-client0 libx11-6`.
@@ -127,8 +127,7 @@ you only, adds Marea to the Start menu (and, if you tick it, the
 desktop), and puts an uninstaller in Settings, Apps. Uninstalling asks
 whether to delete your progress too; the answer "No" keeps it. If you prefer
 no install, `marea-windows-x86_64.exe` is the same app as one file
-that runs from any folder. The voices play out of the box through Windows' own sound
-player. To play your own MP3 recordings, download the Windows build from
+that runs from any folder. The voices play out of the box, inside the app. To play your own MP3 recordings, download the Windows build from
 https://mpv.io/installation/ and unzip it so `mpv.exe` and the other files
 from that zip sit in the same folder as the app (with the setup, that is
 `%LOCALAPPDATA%\Programs\Marea`).
@@ -140,8 +139,8 @@ Apple silicon (M1 and later) or `marea-macos-x86_64.dmg` for Intel Macs
 open it and drag "Marea" onto the Applications folder beside it. (The
 `.zip` files hold the same app; the updater uses them.) The first time, right-click
 it and choose Open. If macOS still blocks it, open System Settings, Privacy
-& Security, and choose Open Anyway. Sound works out of the box (`afplay`).
-`brew install mpv` adds pause and rewind. The first recording asks for the
+& Security, and choose Open Anyway. Sound works out of the box.
+`brew install mpv` plays your own MP3 recordings, with pause and rewind. The first recording asks for the
 microphone; if you said no, allow it in System Settings, Privacy & Security,
 Microphone.
 
@@ -149,7 +148,7 @@ Microphone.
 
 You need Rust 1.95 or newer (`edition = "2024"`). Install the current stable
 toolchain from https://rustup.rs if `cargo` is missing. The voices play
-through the system's own player; `mpv`, if installed, adds pause and rewind.
+inside the app; `mpv`, if installed, plays your own recordings with pause and rewind.
 The first voice download uses `curl` and `tar`. On Linux the microphone
 library needs ALSA's headers to build: `sudo apt install libasound2-dev
 pkg-config` (Fedora: `alsa-lib-devel`, Arch: `alsa-lib`).
@@ -289,12 +288,15 @@ time, Home offers the last dialogue to listen to and repeat.
   into one WAV with a short silence between lines (a little longer after a
   question), and plays it in one go; the lit sentence follows from the
   sentences' lengths. "Pause to repeat" is kept per step.
-- The voices need nothing installed: they play through the system's own
-  player (Windows' sound player, `afplay` on macOS, PipeWire, PulseAudio or
-  ALSA on Linux), and their speed, slower in Foundation's first lessons, is
-  made by the voice engine itself. `mpv`, if present, is used first: it adds
-  pause, rewind 5 s and position (Linux and macOS) and plays your own MP3
-  recordings; `ffplay` also plays them, without pause.
+- The voices need nothing installed: the app plays their WAV files itself on
+  the default sound device (cpal), so the sound starts within about 60 ms and
+  the lit line follows the samples actually heard, with pause and rewind 5 s on
+  every system. Their speed, slower in Foundation's first lessons, is made by
+  the voice engine itself. Your own recordings, and any file the app cannot
+  play itself, go to `mpv` (pause, rewind 5 s and position on Linux and
+  macOS), else `ffplay`, `afplay`, Windows' sound player, PipeWire,
+  PulseAudio or ALSA. An outside player took up to a second to start, so the
+  line lit up before the voice.
 - Speech recognition: the 🎤 Record button records you from the default
   microphone (until Stop, or a few seconds more than the sentence needs),
   whisper.cpp transcribes it offline, and the sentence comes back with the
@@ -378,7 +380,8 @@ That also downloads voices, speaks, and runs the listening both ways
 recording), makes two spoken sentences for speech recognition
 (`speech_fixtures`), transcribes one (`recorded_format_transcribes`, which
 needs the speech engine: a release's, or `whisper-cli` on the PATH) and opens
-the microphone (`microphone_answers`).
+the microphone (`microphone_answers`). `voice_starts_at_once` plays a silent WAV
+on the sound card and checks the start and the position.
 
 ## License
 
