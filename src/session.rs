@@ -246,14 +246,17 @@ impl App {
         // Let the voice prepare everything this session will speak.
         let lang = self.courses[ci].lang.clone();
         let c = &self.courses[ci];
-        let mut speak = texts(&lesson.dialogue);
-        speak.extend(texts(&lesson.ex1));
-        speak.extend(texts(&lesson.ex2));
-        for j in previous_dialogues(c, li) {
-            speak.extend(texts(&c.lessons[j].dialogue));
-        }
-        speak.extend(wave_text.into_iter().flatten());
         self.voices.set_speed(self.voice_speed_at(ci, li));
+        // Dialogue lines in their speakers' voices, the dialogue first.
+        let earlier = previous_dialogues(c, li).into_iter().flat_map(|j| &c.lessons[j].dialogue);
+        for it in lesson.dialogue.iter().chain(earlier) {
+            let code = crate::model::voice_code(&lang, it.voice);
+            let code = if self.voices.ready(&code) { code } else { lang.clone() };
+            self.voices.prepare(&code, &[it.plain()]);
+        }
+        let mut speak = texts(&lesson.ex1);
+        speak.extend(texts(&lesson.ex2));
+        speak.extend(wave_text.into_iter().flatten());
         self.voices.prepare(&lang, &speak);
 
         self.session = Some(Session {
@@ -363,6 +366,19 @@ impl App {
         self.start_seq(tag, parts, 1, from, single);
     }
 
+    /// As `play_seq`, each line in its speaker's voice when the dialogue
+    /// says who speaks (and that voice is here).
+    pub(crate) fn play_items(&mut self, tag: &str, lang: &str, items: &[Item], from: usize, single: bool) {
+        let parts = items
+            .iter()
+            .map(|it| {
+                let code = crate::model::voice_code(lang, it.voice);
+                (if self.voices.ready(&code) { code } else { lang.to_string() }, it.plain())
+            })
+            .collect();
+        self.start_seq(tag, parts, 1, from, single);
+    }
+
     /// Prompt and answer: each prompt (in `base`) is followed by the learner's
     /// turn, then the answer (in `lang`) and a pause to repeat it.
     pub(crate) fn play_pairs(&mut self, tag: &str, base: &str, prompts: Vec<String>, lang: &str, answers: Vec<String>) {
@@ -413,13 +429,15 @@ impl App {
             let now = Instant::now();
             match seq.phase {
                 Phase::Wait if seq.whole => {
-                    let lang = seq.parts[seq.idx].0.clone();
-                    let texts: Vec<String> = seq.parts[seq.idx..].iter().map(|(_, t)| t.clone()).collect();
-                    let joined = if self.voices.ready(&lang) { self.voices.joined(&lang, &texts) } else { Some(Err(String::new())) };
+                    let parts = &seq.parts[seq.idx..];
+                    let ready = parts.iter().all(|(code, _)| self.voices.ready(code));
+                    let joined = if ready { self.voices.joined(parts) } else { Some(Err(String::new())) };
                     match joined {
                         None if seq.asked != seq.idx => {
                             seq.asked = seq.idx;
-                            self.voices.prepare(&lang, &texts);
+                            for (code, text) in parts {
+                                self.voices.prepare(code, std::slice::from_ref(text));
+                            }
                         }
                         None => {}
                         Some(Ok((file, starts))) => match self.player.play(&file, 1.0) {
@@ -618,7 +636,7 @@ impl App {
                         } else if running {
                             self.stop_audio();
                         } else {
-                            self.play_seq(tag, lang, texts(items), 0, false);
+                            self.play_items(tag, lang, items, 0, false);
                         }
                     }
                     ui.vertical(|ui| {
@@ -669,13 +687,13 @@ impl App {
                                 self.stop_audio();
                             }
                             if theme::icon_ghost(ui, theme::Icon::SkipNext, tr("Next sentence")).clicked() {
-                                self.play_seq(tag, lang, texts(items), idx + 1, false);
+                                self.play_items(tag, lang, items, idx + 1, false);
                             }
                             if theme::icon_ghost(ui, theme::Icon::Review, tr("Repeat this sentence")).clicked() {
-                                self.play_seq(tag, lang, texts(items), idx, false);
+                                self.play_items(tag, lang, items, idx, false);
                             }
                             if theme::icon_ghost(ui, theme::Icon::SkipBack, tr("Previous sentence")).clicked() {
-                                self.play_seq(tag, lang, texts(items), idx.saturating_sub(1), false);
+                                self.play_items(tag, lang, items, idx.saturating_sub(1), false);
                             }
                         }
                         // The speed, here as well as in Settings: the learner finds the voice too fast or slow while listening.
@@ -840,7 +858,7 @@ impl App {
             }
         });
         if let Some(i) = play {
-            self.play_seq(tag, lang, texts(items), i, true);
+            self.play_items(tag, lang, items, i, true);
         }
     }
 

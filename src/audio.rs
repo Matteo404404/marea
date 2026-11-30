@@ -18,7 +18,7 @@ use cpal::traits::{DeviceTrait, HostTrait, StreamTrait};
 use eframe::egui;
 
 use crate::i18n::{tr, trf};
-use crate::model::lang;
+use crate::model::{LANGS, lang, voice_of};
 
 /// A command for a helper program that opens no console window on Windows
 /// (the app is a window program; every child would otherwise flash one).
@@ -504,7 +504,7 @@ impl Voices {
     }
 
     fn files(dir: &Path, code: &str) -> Option<(PathBuf, PathBuf)> {
-        let (path, espeak) = lang(code)?.voice;
+        let (path, espeak, _) = voice_of(code)?;
         let name = path.rsplit('/').next()?;
         let model = dir.join(format!("{name}.onnx"));
         let config = match espeak {
@@ -630,8 +630,9 @@ fn download_voice(dir: &Path, code: &str, set: &dyn Fn(&str)) -> Result<(), Stri
             return Err(tr("the voice engine's libraries are missing").into());
         }
     }
-    let info = lang(code).ok_or(tr("unknown language"))?;
-    let (path, espeak) = info.voice;
+    // Held only for the engine: the second voice below takes it again.
+    drop(_engine);
+    let (path, espeak, _) = voice_of(code).ok_or(tr("unknown language"))?;
     let (model, config) = Voices::files(dir, code).ok_or(tr("unknown language"))?;
     let name = path.rsplit('/').next().unwrap_or(path);
     if !model.is_file() {
@@ -654,6 +655,10 @@ fn download_voice(dir: &Path, code: &str, set: &dyn Fn(&str)) -> Result<(), Stri
             std::fs::write(&config, v.to_string()).map_err(|e| e.to_string())?;
         }
     }
+    // Dialogues are spoken by two voices where the language has a second one.
+    if !code.ends_with('+') && lang(code).is_some_and(|l| l.other.is_some()) {
+        return download_voice(dir, &format!("{code}+"), set);
+    }
     Ok(())
 }
 
@@ -670,12 +675,13 @@ impl Voices {
         Some(self.dir.join("cache").join(format!("{:016x}.wav", fnv(&key))))
     }
 
-    /// The sentences as one recording, a short silence between them, and the
-    /// second each sentence starts at; None while one is still being spoken.
-    pub fn joined(&self, code: &str, texts: &[String]) -> Option<Result<(PathBuf, Vec<f64>), String>> {
-        let texts: Vec<String> = texts.iter().map(|t| t.replace(['[', ']'], "")).collect();
+    /// The sentences (voice code, text) as one recording, a short silence
+    /// between them, and the second each sentence starts at; None while one
+    /// is still being spoken.
+    pub fn joined(&self, parts: &[(String, String)]) -> Option<Result<(PathBuf, Vec<f64>), String>> {
+        let texts: Vec<String> = parts.iter().map(|(_, t)| t.replace(['[', ']'], "")).collect();
         let spoken: Vec<usize> = (0..texts.len()).filter(|&i| !texts[i].trim().is_empty()).collect();
-        let files: Vec<PathBuf> = spoken.iter().map(|&i| self.speech_file(code, &texts[i])).collect::<Option<_>>()?;
+        let files: Vec<PathBuf> = spoken.iter().map(|&i| self.speech_file(&parts[i].0, &texts[i])).collect::<Option<_>>()?;
         if !files.iter().all(|f| f.is_file()) {
             return None;
         }
@@ -713,6 +719,17 @@ impl Voices {
             }
         }
         Some(Ok((out, starts)))
+    }
+
+    /// Fetches the second voice of every language whose first one is already
+    /// here: dialogues are spoken by two voices since they have one.
+    pub fn fetch_second(&self, ctx: &egui::Context) {
+        for l in LANGS.iter().filter(|l| l.other.is_some() && self.ready(l.code)) {
+            let code = format!("{}+", l.code);
+            if !self.ready(&code) {
+                self.download(&code, ctx.clone());
+            }
+        }
     }
 
     /// Queue sentences to be spoken ahead of time; files appear as they're done.
@@ -820,7 +837,9 @@ fn speech_worker(dir: PathBuf, rx: Receiver<Job>, ctx: egui::Context) {
             let Some((model, config)) = Voices::files(&dir, &job.lang) else {
                 continue;
             };
+            let speaker = voice_of(&job.lang).and_then(|v| v.2).map(|s| s.to_string());
             let spawned = engine_command(&dir)
+                .args(speaker.iter().flat_map(|s| ["--speaker", s.as_str()]))
                 .arg("--model")
                 .arg(&model)
                 .arg("--config")
@@ -907,6 +926,34 @@ mod tests {
                 None => eprintln!("no system player on this machine"),
             }
         }
+    }
+
+    /// Downloads Spanish's two voices (~140 MB): the second, a speaker of a
+    /// two-speaker model, speaks, and a dialogue in both joins into one file.
+    /// Run on purpose: `cargo test -- --ignored second_voice`.
+    #[test]
+    #[ignore]
+    fn second_voice_speaks() {
+        let dir = std::env::temp_dir().join("marea-voice-test");
+        let v = Voices::new(dir.clone(), egui::Context::default());
+        download_voice(&dir, "es", &|s| eprintln!("es: {s}")).unwrap();
+        assert!(v.ready("es") && v.ready("es+"), "the second voice came with the first");
+        let parts = [("es".to_string(), "Buenas noches, señora.".to_string()), ("es+".to_string(), "¡Tengo treinta años!".to_string())];
+        for (code, text) in &parts {
+            v.prepare(code, std::slice::from_ref(text));
+        }
+        let start = Instant::now();
+        let joined = loop {
+            if let Some(j) = v.joined(&parts) {
+                break j.unwrap();
+            }
+            assert!(start.elapsed() < Duration::from_secs(90), "not spoken");
+            std::thread::sleep(Duration::from_millis(200));
+        };
+        let (a, b) = (v.speech_file("es", &parts[0].1).unwrap(), v.speech_file("es+", &parts[1].1).unwrap());
+        assert_ne!(std::fs::read(&a).unwrap(), std::fs::read(&b).unwrap());
+        assert!(joined.1[1] > 0.5, "starts {:?}", joined.1);
+        eprintln!("dialogue in two voices: {}", joined.0.display());
     }
 
     /// Needs mpv and the file from `voice_download_and_speech`; mute it with

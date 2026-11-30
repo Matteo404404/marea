@@ -151,6 +151,8 @@ pub struct Item {
     pub rubric: BTreeMap<String, String>,
     /// In a revision dialogue: the lessons this line's words come from (`refs: 1 3`).
     pub refs: Vec<u32>,
+    /// In a dialogue: the speaker's gender ('f' or 'm'), from the lesson's `voices:` line.
+    pub voice: Option<char>,
 }
 
 impl Item {
@@ -252,6 +254,9 @@ pub struct Lesson {
     /// reuses their words; exercises are optional.
     pub revision: bool,
     pub dialogue: Vec<Item>,
+    /// The gender of each dialogue line's speaker (`voices: f m f`), so a
+    /// dialogue is spoken by two voices.
+    pub voices: Vec<char>,
     /// Pronunciation observations per base language (`sounds.it:`).
     pub sounds: BTreeMap<String, String>,
     /// Notes per base language; key "" = written for every language.
@@ -348,6 +353,9 @@ pub struct LangInfo {
     /// Piper voice path on the voice repository, and an espeak language
     /// override (Latin is spoken by the Italian voice with Latin phonemes).
     pub voice: (&'static str, Option<&'static str>),
+    /// The voice of the other gender for dialogues (path, speaker number in
+    /// a model of several speakers, its gender); the main voice has the other.
+    pub other: Option<(&'static str, Option<u32>, char)>,
 }
 
 pub const LANGS: &[LangInfo] = &[
@@ -359,6 +367,7 @@ pub const LANGS: &[LangInfo] = &[
         native: "Español",
         color: Color32::from_rgb(196, 50, 34),
         voice: ("es/es_ES/davefx/medium/es_ES-davefx-medium", None),
+        other: Some(("es/es_ES/sharvard/medium/es_ES-sharvard-medium", Some(1), 'f')),
     },
     LangInfo {
         code: "fr",
@@ -368,6 +377,7 @@ pub const LANGS: &[LangInfo] = &[
         native: "Français",
         color: Color32::from_rgb(44, 88, 178),
         voice: ("fr/fr_FR/siwis/medium/fr_FR-siwis-medium", None),
+        other: Some(("fr/fr_FR/tom/medium/fr_FR-tom-medium", None, 'm')),
     },
     LangInfo {
         code: "de",
@@ -377,6 +387,7 @@ pub const LANGS: &[LangInfo] = &[
         native: "Deutsch",
         color: Color32::from_rgb(58, 58, 68),
         voice: ("de/de_DE/thorsten/medium/de_DE-thorsten-medium", None),
+        other: None,
     },
     LangInfo {
         code: "nl",
@@ -386,6 +397,7 @@ pub const LANGS: &[LangInfo] = &[
         native: "Nederlands",
         color: Color32::from_rgb(184, 78, 12),
         voice: ("nl/nl_NL/pim/medium/nl_NL-pim-medium", None),
+        other: None,
     },
     LangInfo {
         code: "pt",
@@ -395,6 +407,7 @@ pub const LANGS: &[LangInfo] = &[
         native: "Português",
         color: Color32::from_rgb(27, 125, 68),
         voice: ("pt/pt_PT/tug%C3%A3o/medium/pt_PT-tug%C3%A3o-medium", None),
+        other: None,
     },
     LangInfo {
         code: "zh",
@@ -404,6 +417,7 @@ pub const LANGS: &[LangInfo] = &[
         native: "中文",
         color: Color32::from_rgb(180, 34, 46),
         voice: ("zh/zh_CN/huayan/medium/zh_CN-huayan-medium", None),
+        other: None,
     },
     LangInfo {
         code: "la",
@@ -413,6 +427,7 @@ pub const LANGS: &[LangInfo] = &[
         native: "Latina",
         color: Color32::from_rgb(138, 98, 46),
         voice: ("it/it_IT/paola/medium/it_IT-paola-medium", Some("la")),
+        other: None,
     },
     LangInfo {
         code: "vi",
@@ -422,6 +437,7 @@ pub const LANGS: &[LangInfo] = &[
         native: "Tiếng Việt",
         color: Color32::from_rgb(224, 168, 30),
         voice: ("vi/vi_VN/vais1000/medium/vi_VN-vais1000-medium", None),
+        other: None,
     },
     LangInfo {
         code: "it",
@@ -431,6 +447,7 @@ pub const LANGS: &[LangInfo] = &[
         native: "Italiano",
         color: Color32::from_rgb(32, 128, 72),
         voice: ("it/it_IT/paola/medium/it_IT-paola-medium", None),
+        other: None,
     },
     LangInfo {
         code: "en",
@@ -440,11 +457,29 @@ pub const LANGS: &[LangInfo] = &[
         native: "English",
         color: Color32::from_rgb(40, 74, 154),
         voice: ("en/en_GB/cori/medium/en_GB-cori-medium", None),
+        other: Some(("en/en_GB/alan/medium/en_GB-alan-medium", None, 'm')),
     },
 ];
 
 pub fn lang(code: &str) -> Option<&'static LangInfo> {
     LANGS.iter().find(|l| l.code == code)
+}
+
+/// The voice a dialogue line is spoken in: "fr+", the language's second
+/// voice, when the speaker has its gender; else the language's own.
+pub fn voice_code(code: &str, gender: Option<char>) -> String {
+    match (lang(code).and_then(|l| l.other), gender) {
+        (Some((_, _, g)), Some(want)) if g == want => format!("{code}+"),
+        _ => code.to_string(),
+    }
+}
+
+/// A voice code's Piper path, espeak override and speaker number.
+pub fn voice_of(code: &str) -> Option<(&'static str, Option<&'static str>, Option<u32>)> {
+    match code.strip_suffix('+') {
+        Some(base) => lang(base)?.other.map(|(path, speaker, _)| (path, None, speaker)),
+        None => lang(code).map(|l| (l.voice.0, l.voice.1, None)),
+    }
 }
 
 /// The language's name as the learner reads it.

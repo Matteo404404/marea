@@ -43,6 +43,11 @@ written `key: value`; a key may carry a language (`title.it`, `notes.en`).
   audio folder. Without it the app looks in that folder for a file whose name
   ends with the lesson number (`Leccion 12.mp3`, `L012.mp3`), and otherwise
   reads the text aloud with a downloaded voice.
+- `voices:` (optional) the gender of each dialogue line's speaker, `f` or
+  `m`, one per line in order: `voices: f m f m`. A monologue (a letter, a
+  voicemail) has one letter repeated. Where the language has a voice of each
+  gender (French, Spanish, English), the dialogue is spoken by both. The
+  number of letters must match the dialogue's lines.
 
 Sections, in this order:
 
@@ -130,6 +135,7 @@ title: ¡Hola!
 title.it: Ciao!
 numeral: Lección primera
 numeral.pron.it: lecthióm priméra
+voices: m
 
 dialogue:
 - Hola, Marta. ¿Qué tal?

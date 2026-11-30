@@ -240,6 +240,12 @@ pub fn parse_course(src: &str, id: &str) -> Result<Course, String> {
             Some(l) => match key {
                 "title" => l.title = value.to_string(),
                 "audio" => l.audio = value.to_string(),
+                "voices" => {
+                    if value.split_whitespace().any(|w| w != "f" && w != "m") {
+                        return Err(format!("line {n}: `voices:` takes f or m for each dialogue line"));
+                    }
+                    l.voices = value.split_whitespace().filter_map(|w| w.chars().next()).collect();
+                }
                 "numeral" => l.numeral = value.to_string(),
                 "kind" if value == "revision" => l.revision = true,
                 "kind" => return Err(format!("line {n}: the only lesson kind is `revision`")),
@@ -257,6 +263,17 @@ pub fn parse_course(src: &str, id: &str) -> Result<Course, String> {
         }
     }
     finish(&mut lesson, &mut course);
+    for l in &mut course.lessons {
+        if l.voices.is_empty() {
+            continue;
+        }
+        if l.voices.len() != l.dialogue.len() {
+            return Err(format!("lesson {}: `voices:` has {} letters for {} dialogue lines", l.number, l.voices.len(), l.dialogue.len()));
+        }
+        for (it, &g) in l.dialogue.iter_mut().zip(&l.voices) {
+            it.voice = Some(g);
+        }
+    }
 
     if course.lang.is_empty() {
         return Err("the file must start with `course: <language code>`".into());
@@ -516,6 +533,12 @@ pub fn write_course(c: &Course) -> String {
         if l.revision {
             out.push_str("kind: revision\n");
         }
+        // From the lines themselves: a line added in the editor has no voice,
+        // and then the dialogue is read by one voice again.
+        if !l.dialogue.is_empty() && l.dialogue.iter().all(|i| i.voice.is_some()) {
+            let v: Vec<String> = l.dialogue.iter().filter_map(|i| i.voice).map(String::from).collect();
+            out.push_str(&format!("voices: {}\n", v.join(" ")));
+        }
         out.push('\n');
         write_items(&mut out, "dialogue", &l.dialogue);
         write_text(&mut out, "sounds", &l.sounds);
@@ -572,6 +595,21 @@ mod tests {
         let c = parse_course(SAMPLE, "t").unwrap();
         let again = parse_course(&write_course(&c), "t").unwrap();
         assert_eq!(c.lessons, again.lessons);
+    }
+
+    #[test]
+    fn voices_per_line() {
+        let src = "course: fr\n\n== 1 A1\ntitle: T\nvoices: f m\n\ndialogue:\n- Bonjour, monsieur !\n- Bonjour, madame.\n";
+        let c = parse_course(src, "t").unwrap();
+        let voices: Vec<Option<char>> = c.lessons[0].dialogue.iter().map(|i| i.voice).collect();
+        assert_eq!(voices, [Some('f'), Some('m')]);
+        assert_eq!(parse_course(&write_course(&c), "t").unwrap().lessons, c.lessons);
+        let err = parse_course(&src.replace("f m", "f m f"), "t").unwrap_err();
+        assert!(err.contains("3 letters for 2"), "{err}");
+        assert!(parse_course(&src.replace("f m", "f x"), "t").is_err());
+        assert_eq!(crate::model::voice_code("fr", Some('m')), "fr+");
+        assert_eq!(crate::model::voice_code("fr", Some('f')), "fr");
+        assert_eq!(crate::model::voice_code("pt", Some('m')), "pt");
     }
 
     #[test]

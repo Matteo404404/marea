@@ -101,6 +101,7 @@ impl App {
         let saved = Saved::load();
         crate::i18n::set_base(&saved.base);
         let voices = Voices::new(store::data_dir().join("voices"), ctx.clone());
+        voices.fetch_second(ctx);
         let mut app = App {
             courses,
             problems,

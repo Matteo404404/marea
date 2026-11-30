@@ -283,7 +283,12 @@ time, Home offers the last dialogue to listen to and repeat.
   you already own. Do not put someone else's course recordings into this repo.
 - Voices: Settings and voices, "Download" fetches the free offline Piper
   engine (about 25 MB, once) and one voice per language (about 60 MB). Latin
-  is read by the Italian voice with Latin pronunciation rules. In the
+  is read by the Italian voice with Latin pronunciation rules. French,
+  Spanish and English dialogues are spoken by two voices, a woman's and a
+  man's, as each lesson's `voices:` line says (fr: siwis and tom; es: davefx
+  and sharvard's female speaker; en: cori and alan); the second voice (about
+  65 MB) comes with the first, and where the first is already there the app
+  fetches it once in the background. In the
   listening steps the voice speaks every sentence once (cached), joins them
   into one WAV with a short silence between lines (a little longer after a
   question), and plays it in one go; the lit sentence follows from the
