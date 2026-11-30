@@ -52,6 +52,13 @@ Each lesson is a small scene complete in itself, not an episode of a story:
   (a café, a shop, the phone, the station, home, work, the doctor, a
   holiday...), seen with a smile. Most scenes end with a twist or a joke in
   the last line. At most a scene may run over two lessons ("..., continued").
+- `voices:` on the line just before `dialogue:`: the gender of each line's
+  speaker, `f` or `m`, one per dialogue line in order (`voices: f m f m f`),
+  so the app speaks the dialogue with two voices. Decide each person's gender
+  when you write the scene and keep it consistent with the text (`je suis
+  contente`, "monsieur", the names). A letter, voicemail or speech: the same
+  letter on every line. In a scene of three or more people, the same letter
+  for people of the same gender. `marea --check` counts the letters.
 - Short lines, as people really speak. A narrator line or scene change
   ("A little later:") is rare: Lo Spagnolo has three in lessons 26–50. Use
   one only where the scene truly moves on, never to open a lesson; the
