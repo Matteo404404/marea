@@ -2352,54 +2352,85 @@ Con questo hai ripassato le sei lezioni: il resto arriverà da solo, ascoltandol
 == 43 A2
 numeral: Quarante-troisième leçon
 numeral.pron.es: karaⁿttrua*zyèm* lë*soⁿ*
+numeral.pron.it: karaⁿttrua*zyèm* lë*ssoⁿ*
 title: Qu'est-ce que vous faites dans la vie ?
 title.es: ¿A qué se dedica?
+title.it: Che lavoro fa?
 
 voices: m f m f m f m f m f m f m f
 dialogue:
 - Qu'est-ce que vous faites dans la vie ?
   es: ¿A qué se dedica usted (qué hace en la vida)?
   pron.es: … daⁿ … vi
+  it: Che lavoro fa (che cosa fa nella vita)?
+  pron.it: … daⁿ … vi
 - Je travaille avec le public.
   es: Trabajo con el público.
   pron.es: … pü*blik*
+  it: Lavoro con il pubblico.
+  pron.it: … pü*blik*
 - Vous êtes professeur ?
   es: ¿Es usted profesor?
   pron.es: … profè*sœ‣r*
+  it: Lei è professore?
+  pron.it: … profè*ssœ‣r*
 - Non.
   es: No.
+  it: No.
 - Vendeuse ?
   es: ¿Dependienta?
   pron.es: vaⁿ*dø‣z*
+  it: Commessa?
+  pron.it: vaⁿ*dø‣z*
 - Non plus.
   es: Tampoco.
   pron.es: … plü
+  it: Neanche.
+  pron.it: … plü
 - Médecin ?
   es: ¿Médica?
   pron.es: medë*sèⁿ*
+  it: Medico?
+  pron.it: medë*ssèⁿ*
 - Pas du tout.
   es: En absoluto.
+  it: Per niente.
 - Comédienne ?
   es: ¿Actriz?
   pron.es: kome*dyèn*
+  it: Attrice?
+  pron.it: kome*dyèn*
 - Presque. Je suis magicienne.
   es: Casi. Soy maga.
   pron.es: prèsk … maži*syèn*
+  it: Quasi. Sono maga.
+  pron.it: prèsk … maži*ssyèn*
 - Vraiment ? Faites un tour !
   es: ¿De verdad? ¡Haga un truco!
   pron.es: vrè*maⁿ* … tu‣r
+  it: Davvero? Faccia un trucco!
+  pron.it: vrè*maⁿ* … tu‣r
 - Je viens de le faire.
   es: Acabo de hacerlo (vengo de hacerlo).
   pron.es: … vyèⁿ …
+  it: L'ho appena fatto.
+  pron.it: … vyèⁿ …
 - Quand ?
   es: ¿Cuándo?
+  it: Quando?
 - Regardez votre poignet. Vous avez encore votre montre ?
   es: Mire su muñeca. ¿Todavía tiene su reloj?
   pron.es: … vOtr(ë) pua*ñè* … aⁿ*kO‣r* … moⁿtr(ë)
+  it: Guardi il polso. Ha ancora il suo orologio?
+  pron.it: … vOtr(ë) pua*gnè* … aⁿ*kO‣r* … moⁿtr(ë)
 
 sounds.es:
 1. Magicienne se dice maži*syèn*: la g delante de i suena ž, como en bonjour, y la nn doble no nasaliza la vocal: la n se oye, y la -e final no suena.
 2. Poignet se dice pua*ñè*: la gn suena ñ, como en «niño», y la oi suena ua, como en trois (trua).
+
+sounds.it:
+1. Magicienne si dice maži*ssyèn*: la g davanti a i suona ž, come la g di garage, mai quella di giorno; la nn doppia non rende nasale la vocale, la n si sente, e la -e finale non suona.
+2. Poignet si dice pua*gnè*: la gn suona come in «bagno», e la oi suona ua, come in trois (trua).
 
 notes.es:
 1. Qu'est-ce que vous faites dans la vie ?: «¿a qué se dedica?», literalmente «¿qué hace en la vida?». Faites es de faire, «hacer», y vous faites ya lo viste en la lección 25, con vous faites les courses.
@@ -2411,75 +2442,124 @@ notes.es:
 7. Faites un tour: le tour es «el truco», y también «la vuelta». Cuidado: la tour es «la torre»: son palabras distintas, con artículo distinto.
 8. La montre es el reloj de pulsera; l'horloge, el de pared (lección 39). Le poignet es «la muñeca», y encore es «todavía».
 
+notes.it:
+1. Qu'est-ce que vous faites dans la vie ?: «che lavoro fa?», letteralmente «che cosa fa nella vita?». Faites è il verbo faire, «fare», alla forma di vous: in francese è la seconda plurale, come in vous faites les courses (lezione 25), mentre l'italiano dà del Lei con la terza persona singolare.
+2. Vous êtes professeur ?: con être la professione non vuole l'articolo, come in italiano: sono professore. Ma con c'est l'articolo c'è: c'est un professeur, «è un professore». Vous êtes è «Lei è», letteralmente «voi siete» (lezione 2).
+3. Vendeuse, comédienne, magicienne: sono i femminili dei mestieri. -eur diventa -euse (vendeur, vendeuse), -ien diventa -ienne (comédien, comédienne; magicien, magicienne). In italiano il femminile è in -a o in -trice (commesso, commessa; attore, attrice). In -ienne la n si sente, e la vocale non è più nasale.
+4. Non plus: «neanche», come in pas de beurre non plus (lezione 12). Pas du tout è «per niente», e suona più deciso di un semplice non.
+5. Presque: «quasi». Comédienne è «attrice»; il comico degli sketch si dice humoriste, non comédienne.
+6. Je viens de le faire: venir de con l'infinito vuol dire «appena»: je viens de le faire è «l'ho appena fatto». Le sta davanti all'infinito che lo regge, come in italiano il pronome sta davanti all'ausiliare: l'ho visto (je l'ai vu, lezione 37).
+7. Faites un tour: le tour è «il trucco», ma anche «il giro», come in italiano. Attenzione: la tour è «la torre»; le due parole si distinguono solo dall'articolo.
+8. La montre è l'orologio da polso; l'horloge, quello da parete (lezione 39). Le poignet è «il polso», ed encore è «ancora».
+
 ex1:
 - Je suis professeur, monsieur.
   es: Soy profesor, señor.
+  it: Sono professore, signore.
 - Vous êtes médecin, madame ?
   es: ¿Es usted médica, señora?
+  it: Lei è medico, signora?
 - Pas du tout, monsieur.
   es: En absoluto, señor.
+  it: Per niente, signore.
 - Je viens de déjeuner.
   es: Acabo de almorzar.
+  it: Ho appena pranzato.
 - Ma femme est vendeuse.
   es: Mi mujer es dependienta.
+  it: Mia moglie è commessa.
 
 ex2:
 - Qu'est-ce que vous [faites] dans la vie ?
   es: ¿A qué se dedica usted?
+  it: Che lavoro fa nella vita?
 - Je [suis] magicienne.
   es: Soy maga.
+  it: Sono maga.
 - Il est [médecin].
   es: Es médico.
+  it: È medico.
 - Je viens [de] le faire.
   es: Acabo de hacerlo.
+  it: L'ho appena fatto.
 - Vous avez encore [votre] montre ?
   es: ¿Todavía tiene su reloj?
+  it: Ha ancora il suo orologio?
 
 culture.es:
 En Francia, la pregunta «Vous faites quoi dans la vie ?» es corriente, también entre adultos que acaban de conocerse; la forma familiar es «tu fais quoi dans la vie ?». La expresión popular «métro, boulot, dodo» (metro, trabajo, cama) describe con humor la rutina diaria de la vida urbana, sobre todo en París.
 
+culture.it:
+In Francia la domanda «Vous faites quoi dans la vie ?» è normale, anche tra adulti che si sono appena conosciuti; la forma familiare è «tu fais quoi dans la vie ?». L'espressione popolare «métro, boulot, dodo» (metro, lavoro, nanna) descrive con ironia la routine della vita urbana, soprattutto a Parigi.
+
 == 44 A2
 numeral: Quarante-quatrième leçon
 numeral.pron.es: karaⁿtkatri*èm* lë*soⁿ*
+numeral.pron.it: karaⁿtkatri*èm* lë*ssoⁿ*
 title: Le service client
 title.es: Atención al cliente
+title.it: Servizio clienti
 
 voices: f m f m f m f m f m
 dialogue:
 - Pour ceux qui ont une question sur une facture, tapez un.
   es: Para los que tengan una pregunta sobre una factura, marque el uno.
   pron.es: … oⁿ … kès*tyoⁿ* … fak*tü‣r* ta*pe* …
+  it: Per quelli che hanno una domanda sulla fattura, digiti uno.
+  pron.it: … oⁿ … kès*tyoⁿ* … fak*tü‣r* ta*pe* …
 - Pour ceux qui veulent changer d'offre, tapez deux.
   es: Para los que quieran cambiar de tarifa, marque el dos.
   pron.es: … vœl shaⁿ*že* dOfr(ë) …
+  it: Per quelli che vogliono cambiare offerta, digiti due.
+  pron.it: … vœl sciaⁿ*že* dOfr(ë) …
 - Pour les autres, restez en ligne.
   es: Para los demás, permanezca en línea.
   pron.es: … o‣tr(ë) rès*te* … liñ
+  it: Per gli altri, resti in linea.
+  pron.it: … o‣tr(ë) rès*te* … lign
 - Je reste en ligne...
   es: Sigo en línea...
   pron.es: … rèst …
+  it: Resto in linea...
+  pron.it: … rèst …
 - Bonjour, je m'occupe de vous. Votre numéro de client ?
   es: Buenos días, le atiendo (me ocupo de usted). ¿Su número de cliente?
   pron.es: … mO*küp* … kli*aⁿ*
+  it: Buongiorno, mi occupo di Lei. Il suo numero di cliente?
+  pron.it: … mO*küp* … kli*aⁿ*
 - Le voici.
   es: Aquí lo tiene.
   pron.es: … vua*si*
+  it: Eccolo.
+  pron.it: … vua*ssi*
 - Quel est votre problème ?
   es: ¿Cuál es su problema?
   pron.es: … prO*blèm*
+  it: Qual è il suo problema?
+  pron.it: … prO*blèm*
 - Celui que j'ai depuis un mois : ma ligne ne marche pas.
   es: El que tengo desde hace un mes: mi línea no funciona.
   pron.es: … marsh …
+  it: Quello che ho da un mese: la mia linea non funziona.
+  pron.it: … marsc' …
 - Mais vous m'appelez avec quelle ligne ?
   es: Pero ¿con qué línea me llama?
   pron.es: … ma*ple* …
+  it: Ma con quale linea mi chiama?
+  pron.it: … ma*ple* …
 - Celle de ma voisine.
   es: Con la de mi vecina.
   pron.es: sèl … vua*zin*
+  it: Quella della mia vicina.
+  pron.it: sèl … vua*zin*
 
 sounds.es:
 1. Facture se dice fak*tü‣r*: la -ure final suena ü‣r, con la ü francesa y la r al fondo de la garganta; la -e no suena.
 2. Ligne se dice liñ: la gn suena ñ, como en «niño», y la -e final no suena.
+
+sounds.it:
+1. Facture si dice fak*tü‣r*: la -ure finale suona ü‣r, con la ü francese e la r in fondo alla gola; la -e non si sente.
+2. Ligne si dice lign: la gn suona come in «bagno», e la -e finale non suona.
 
 notes.es:
 1. Pour ceux qui ont une question: ceux es «los que» o «aquellos que», y va seguido de qui. Pour ceux qui... es «para los que...». Ont es el verbo avoir en tercera persona del plural, «tienen». Taper un es «marque el uno»: en un teléfono, taper es pulsar una tecla.
@@ -2490,73 +2570,116 @@ notes.es:
 6. Ma ligne ne marche pas: marcher, dicho de cosas, es «funcionar». Ne ... pas rodea al verbo: ne marche pas.
 7. Celle de ma voisine: celle de es «la de», el femenino de celui. Ma voisine es «mi vecina»: el posesivo mon pasa a ma delante de un nombre femenino, como ma femme (lección 10).
 
+notes.it:
+1. Pour ceux qui ont une question: ceux è «quelli» (o «coloro»), e va seguito da qui: pour ceux qui... è «per quelli che...». Ont è il verbo avoir alla terza persona plurale, «hanno». Taper un è «digiti uno»: taper vuol dire premere un tasto del telefono.
+2. Pour les autres, restez en ligne: restez è la seconda plurale dell'imperativo di rester, «restare», e il francese la usa anche per dare del Lei; l'italiano dice «resti in linea», con la terza persona. En ligne è «in linea».
+3. Je m'occupe de vous: s'occuper de è «occuparsi di», e in un servizio clienti vuol dire «seguire» il cliente.4. Le voici: «eccolo». Le è il pronome «lo» che va davanti a voici, come in italiano eccolo. Voilà, della lezione 1, è «ecco», detto da chi porge qualcosa.
+5. Celui que j'ai depuis un mois: celui è «quello», e celui, celle, ceux, celles vogliono dopo di sé qui, que o de: celui que j'ai è «quello che ho». Depuis un mois va con il presente, come nella lezione 40: «da un mese».
+6. Ma ligne ne marche pas: marcher, detto di cose, è «funzionare», come in italiano «la linea non funziona». Ne ... pas circonda il verbo, mentre l'italiano ha solo «non»: je ne sais pas (lezione 15) è «non so».
+7. Celle de ma voisine: celle de è «quella di», il femminile di celui. Ma voisine è «la mia vicina»: il francese non mette l'articolo davanti al possessivo, l'italiano sì, tranne con un parente al singolare, come in sa femme (lezione 10), «sua moglie».
+
 ex1:
 - Restez en ligne, monsieur.
   es: Quédese en línea, señor.
+  it: Resti in linea, signore.
 - Tapez deux, madame.
   es: Marque el dos, señora.
+  it: Digiti due, signora.
 - Le téléphone ne marche pas, madame.
   es: El teléfono no funciona, señora.
+  it: Il telefono non funziona, signora.
 - Vous avez une question sur la facture, monsieur ?
   es: ¿Tiene una pregunta sobre la factura, señor?
+  it: Ha una domanda sulla fattura, signore?
 - Celle de ma voisine est là.
   es: La de mi vecina está ahí.
+  it: Quella della mia vicina è lì.
 
 ex2:
 - Pour [ceux] qui ont une question, [tapez] un.
   es: Para los que tengan una pregunta, marque el uno.
+  it: Per quelli che hanno una domanda, digiti uno.
 - Je m'[occupe] de vous.
   es: Me ocupo de usted.
+  it: Mi occupo di Lei.
 - Celui que j'[ai] depuis un mois.
   es: El que tengo desde hace un mes.
+  it: Quello che ho da un mese.
 - Ma [ligne] ne marche pas.
   es: Mi línea no funciona.
+  it: La mia linea non funziona.
 - Celle de ma [voisine].
   es: La de mi vecina.
+  it: Quella della mia vicina.
 
 == 45 A2
 numeral: Quarante-cinquième leçon
 numeral.pron.es: karaⁿtsèⁿ*kyèm* lë*soⁿ*
+numeral.pron.it: karaⁿtsèⁿ*kyèm* lë*ssoⁿ*
 title: Il doit être malade
 title.es: Debe de estar enfermo
+title.it: Deve essere malato
 
 voices: m f m f m f m f m f m f
 dialogue:
 - Les volets de monsieur Bertin sont fermés depuis trois jours.
   es: Las contraventanas del señor Bertin están cerradas desde hace tres días.
   pron.es: … vo*lè* … bèr*tèⁿ* … fèr*me* …
+  it: Le persiane del signor Bertin sono chiuse da tre giorni.
+  pron.it: … vo*lè* … bèr*tèⁿ* … fèr*me* …
 - Il doit être en vacances.
   es: Debe de estar de vacaciones.
   pron.es: … dua è‣tr(ë) …
+  it: Deve essere in vacanza.
+  pron.it: … dua è‣tr(ë) …
 - En novembre ?
   es: ¿En noviembre?
   pron.es: … no*vaⁿbr*(ë)
+  it: A novembre?
+  pron.it: … no*vaⁿbr*(ë)
 - Il doit être malade, alors.
   es: Entonces debe de estar enfermo.
+  it: Allora deve essere malato.
 - Ou il doit être chez sa fille.
   es: O debe de estar en casa de su hija.
   pron.es: … fiy
+  it: O deve essere da sua figlia.
+  pron.it: … fiy
 - Je dois lui téléphoner ?
   es: ¿Tengo que llamarle?
   pron.es: … dua … telefo*ne*
+  it: Devo telefonargli?
+  pron.it: … dua … telefo*ne*
 - Tu dois frapper à sa porte.
   es: Tienes que llamar a su puerta.
   pron.es: … fra*pe* … pOrt
+  it: Devi bussare alla sua porta.
+  pron.it: … fra*pe* … pOrt
 - Monsieur Bertin ! C'est votre voisine !
   es: ¡Señor Bertin! ¡Soy su vecina!
+  it: Signor Bertin! Sono la sua vicina!
 - Vous êtes malade ?
   es: ¿Está usted enfermo?
+  it: Lei è malato?
 - Non.
   es: No.
+  it: No.
 - En vacances ?
   es: ¿De vacaciones?
+  it: In vacanza?
 - Non plus. J'apprends l'espagnol. J'ai un examen demain.
   es: Tampoco. Estoy aprendiendo español. Mañana tengo un examen.
   pron.es: … plü … ža*praⁿ* lèspa*ñOl* … ègza*mèⁿ* …
+  it: Neanche. Sto imparando lo spagnolo. Domani ho un esame.
+  pron.it: … plü … ža*praⁿ* lèspa*gnOl* … ègza*mèⁿ* …
 
 sounds.es:
 1. Doivent se dice dua‣v: la oi suena ua, como en trois, y la -ent final no suena.
 2. Volets se dice vo*lè*: la -ets final no suena, y la è es abierta: la boca se abre más que en «perro».
+
+sounds.it:
+1. Doivent si dice dua‣v: la oi suona ua, come in trois (trua), e la -ent finale non si sente.
+2. Volets si dice vo*lè*: la -ets finale non si sente, e la è è aperta, come in «bello».
 
 notes.es:
 1. Les volets de monsieur Bertin: le volet es la contraventana que se cierra por fuera de la ventana. Volet es masculino, aunque en español sea «contraventana», femenino: por eso fermés va en masculino plural. Fermer es «cerrar».
@@ -2568,77 +2691,127 @@ notes.es:
 7. Devoir: je dois, tu dois, il doit, nous devons, vous devez, ils doivent. Su participio es dû, «debido».
 8. Non plus es «tampoco» (lección 12). C'est votre voisine, «es su vecina»: en francés se dice c'est, aunque en español digamos «soy».
 
+notes.it:
+1. Les volets de monsieur Bertin: le volet è «la persiana», quella che si chiude fuori dalla finestra. Volet è maschile, anche se in italiano persiana è femminile: per questo fermés va al plurale maschile. Fermer è «chiudere», non «fermare», che in francese è arrêter.
+2. Il doit être en vacances: devoir con l'infinito esprime ciò che è probabilmente vero: il doit être è «deve essere». Qui non è un obbligo ma una supposizione, come in italiano.
+3. Ou il doit être chez sa fille: chez è «da» o «a casa di», e chez sa fille è «da sua figlia». La fille qui è «la figlia», ma anche «la ragazza»: il contesto decide.
+4. Je dois lui téléphoner ?: devoir con l'infinito esprime anche l'obbligo: je dois è «devo», tu dois è «devi». Téléphoner à è «telefonare a», e il complemento va con à: lui diventa «gli», come in devo telefonargli. Frapper è «bussare», e anche «colpire».
+5. Tu dois frapper à sa porte: la porte è «la porta», e sa concorda con lei, come in sa fille (nota 3). Sa porte è «la sua porta»: il francese non mette l'articolo davanti al possessivo, l'italiano sì.
+6. J'apprends l'espagnol: apprendre è «imparare»; il nome della lingua vuole l'articolo in francese, l'espagnol, come in italiano lo spagnolo.
+7. Devoir: je dois, tu dois, il doit, nous devons, vous devez, ils doivent. Il participio è dû, «dovuto».
+8. Non plus è «neanche» (lezione 12). C'est votre voisine, «sono la sua vicina»: in francese c'est vale per ogni persona, mentre in italiano il verbo cambia con chi parla.
+
 ex1:
 - Il doit être fatigué, madame.
   es: Debe de estar cansado, señora.
+  it: Deve essere stanco, signora.
 - Tu dois frapper, papa.
   es: Tienes que llamar a la puerta, papá.
+  it: Devi bussare, papà.
 - Je téléphone à ma fille, madame.
   es: Llamo a mi hija, señora.
+  it: Telefono a mia figlia, signora.
 - Elle est en vacances, madame.
   es: Está de vacaciones, señora.
+  it: È in vacanza, signora.
 - Je suis malade, madame.
   es: Estoy enferma, señora.
+  it: Sono malata, signora.
 
 ex2:
 - Il [doit] être malade.
   es: Debe de estar enfermo.
+  it: Deve essere malato.
 - Tu [dois] frapper à la porte.
   es: Tienes que llamar a la puerta.
+  it: Devi bussare alla porta.
 - Je [dois] lui téléphoner ?
   es: ¿Tengo que llamarle?
+  it: Devo telefonargli?
 - Les [volets] sont fermés.
   es: Las contraventanas están cerradas.
+  it: Le persiane sono chiuse.
 - J'apprends l'[espagnol].
   es: Estoy aprendiendo español.
+  it: Sto imparando lo spagnolo.
 
 culture.es:
 En Francia muchas casas tienen volets, contraventanas que se cierran por fuera de la ventana. Sirven para cerrar la casa por la noche y para protegerse del calor del verano.
 
+culture.it:
+In Francia molte case hanno i volets, persiane che si chiudono fuori dalla finestra, come da noi. Servono a chiudere la casa di notte e a proteggersi dal caldo d'estate.
+
 == 46 A2
 numeral: Quarante-sixième leçon
 numeral.pron.es: karaⁿtsi*zyèm* lë*soⁿ*
+numeral.pron.it: karaⁿtsi*zyèm* lë*ssoⁿ*
 title: Ça vous plaît ?
 title.es: ¿Le gusta?
+title.it: Le piace?
 
 voices: f m f m f m f m f m f
 dialogue:
 - Ce tableau vous plaît ?
   es: ¿Le gusta este cuadro?
   pron.es: … ta*blo* …
+  it: Le piace questo quadro?
+  pron.it: … ta*blo* …
 - Beaucoup. Les couleurs me plaisent.
   es: Mucho. Me gustan los colores.
   pron.es: … ku*lœ‣r* më …
+  it: Molto. Mi piacciono i colori.
+  pron.it: … ku*lœ‣r* më …
 - Et la forme ?
   es: ¿Y la forma?
   pron.es: … fOrm
+  it: E la forma?
+  pron.it: … fOrm
 - Elle me plaît aussi. C'est simple, c'est fort.
   es: También me gusta. Es sencilla, es fuerte.
   pron.es: … sèⁿpl(ë) … fO‣r
+  it: Anche la forma mi piace. È semplice, è forte.
+  pron.it: … sèⁿpl(ë) … fO‣r
 - Vous aimez l'art moderne ?
   es: ¿Le gusta el arte moderno?
   pron.es: … la‣r mo*dèrn*
+  it: Le piace l'arte moderna?
+  pron.it: … la‣r mo*dèrn*
 - J'adore. Et ces deux tableaux, là ?
   es: Lo adoro. ¿Y esos dos cuadros de allí?
   pron.es: ža*dO‣r* … ta*blo* …
+  it: L'adoro. E quei due quadri, lì?
+  pron.it: ža*dO‣r* … ta*blo* …
 - Lesquels ?
   es: ¿Cuáles?
   pron.es: le*kèl*
+  it: Quali?
+  pron.it: le*kèl*
 - Le blanc et le rouge, près de la porte.
   es: El blanco y el rojo, cerca de la puerta.
   pron.es: … blaⁿ … prè …
+  it: Il bianco e il rosso, vicino alla porta.
+  pron.it: … blaⁿ … prè …
 - Ah, ceux-là.
   es: Ah, esos.
+  it: Ah, quelli lì.
 - Ils me plaisent encore plus.
   es: Me gustan todavía más.
   pron.es: il … plüs
+  it: Mi piacciono ancora di più.
+  pron.it: il … plüs
 - Ce ne sont pas des tableaux, monsieur. C'est l'alarme incendie.
   es: Esos no son cuadros, señor. Es la alarma de incendios.
   pron.es: … la*larm* èⁿsaⁿ*di*
+  it: Non sono quadri, signore. È l'allarme antincendio.
+  pron.it: … la*larm* èⁿsaⁿ*di*
 
 sounds.es:
 1. Plaisent se dice plè‣z: la ai suena è, la s entre vocales suena z, con zumbido, y la -ent final no suena.
 2. Incendie se dice èⁿsaⁿ*di*: la in- inicial es nasal, y la -ie final suena i.
+
+sounds.it:
+1. Plaisent si dice plè‣z: la ai suona è, la s tra due vocali suona z, come in «sbaglio», e la -ent finale non si sente.
+2. Incendie si dice èⁿsaⁿ*di*: la in- iniziale è nasale, e la -ie finale suona i.
 
 notes.es:
 1. Ce tableau vous plaît ?: plaire à no tiene el mismo sujeto que en español: lo que gusta, ce tableau, es el sujeto, y la persona va con vous, como un complemento. Por eso se dice «¿le gusta este cuadro?».
@@ -2650,73 +2823,119 @@ notes.es:
 7. Ils me plaisent encore plus: plus delante de un adjetivo o adverbio, como en la lección 41, da el comparativo, y encore, «todavía», lo refuerza: encore plus es «todavía más».
 8. C'est l'alarme incendie: l'alarme incendie es «la alarma de incendios», y se dice sin de. Ce ne sont pas es «no son»: ne ... pas rodea al verbo sont.
 
+notes.it:
+1. Ce tableau vous plaît ?: plaire, come piacere, ha come soggetto la cosa che piace; la persona va come complemento, e qui è vous, «Le piace questo quadro?». Qui francese e italiano vanno d'accordo.
+2. Les couleurs me plaisent: come il soggetto è plurale, il verbo va al plurale: plaisent, «piacciono», come in «mi piacciono i colori». Elle me plaît aussi: con la forme, che è femminile singolare, il verbo è singolare, plaît. Aussi è «anche», come in italiano.
+3. Vous aimez l'art moderne ?: con aimer la persona è il soggetto, e ciò che si ama è il complemento oggetto: vous aimez è «Lei ama». Nel parlato di tutti i giorni si dice però «Le piace»: «Lei ama» suona più forte. Adorer è «adorare», aimer bien è «piacere abbastanza», détester è «detestare».
+4. Lesquels ?: lesquels è «quali?», plurale maschile. Lo vedremo più avanti.
+5. Le blanc et le rouge: le blanc è «il bianco» e le rouge è «il rosso»: i colori funzionano come nomi con l'articolo, come in italiano.
+6. Ah, ceux-là: ceux, «quelli», qui con -là per indicare qualcosa di lontano: ceux-là è «quelli lì». Ceux-ci sarebbe «questi qui».
+7. Ils me plaisent encore plus: plus davanti a un avverbio o a un aggettivo dà il comparativo, come nella lezione 41 (plus lentement, «più lentamente»); encore plus è «ancora di più», come in italiano.
+8. C'est l'alarme incendie: l'alarme incendie è «l'allarme antincendio», senza de, come in italiano. Ce ne sont pas è «non sono»: ne ... pas circonda il verbo, come in je ne sais pas (lezione 15).
+
 ex1:
 - Ça me plaît, madame.
   es: Me gusta, señora.
+  it: Mi piace, signora.
 - Les couleurs vous plaisent, monsieur ?
   es: ¿Le gustan los colores, señor?
+  it: Le piacciono i colori, signore?
 - J'aime bien la forme.
   es: Me gusta bastante la forma.
+  it: Mi piace abbastanza la forma.
 - Je n'aime pas l'alarme, madame.
   es: No me gusta la alarma, señora.
+  it: Non mi piace l'allarme, signora.
 - Ce tableau est très simple.
   es: Este cuadro es muy sencillo.
+  it: Questo quadro è molto semplice.
 
 ex2:
 - Les couleurs me [plaisent].
   es: Me gustan los colores.
+  it: Mi piacciono i colori.
 - La forme [me] plaît.
   es: Me gusta la forma.
+  it: Mi piace la forma.
 - J'[adore] l'art moderne.
   es: Adoro el arte moderno.
+  it: Adoro l'arte moderna.
 - C'est le [blanc].
   es: Es el blanco.
+  it: È il bianco.
 - Ils me plaisent [encore] plus.
   es: Me gustan todavía más.
+  it: Mi piacciono ancora di più.
 
 culture.es:
 El Centre Pompidou, en París, se inauguró en 1977. Sus tuberías, sus escaleras y sus conductos van por fuera del edificio, pintados según su función: azul para el aire, verde para el agua, amarillo para la electricidad y rojo para la circulación de las personas, es decir, ascensores y escaleras mecánicas.
 
+culture.it:
+Il Centre Pompidou, a Parigi, è stato inaugurato nel 1977. Le sue tubature, le scale e i condotti corrono fuori dall'edificio, dipinti secondo la loro funzione: azzurro per l'aria, verde per l'acqua, giallo per l'elettricità e rosso per la circolazione delle persone, cioè ascensori e scale mobili.
+
 == 47 A2
 numeral: Quarante-septième leçon
 numeral.pron.es: karaⁿtsè*tyèm* lë*soⁿ*
+numeral.pron.it: karaⁿtsè*tyèm* lë*ssoⁿ*
 title: Il vaut mieux
 title.es: Más vale
+title.it: Conviene
 
 voices: f m f m f m f m f m f
 dialogue:
 - Il vaut mieux acheter une voiture neuve ou d'occasion ?
   es: ¿Más vale comprar un coche nuevo o de segunda mano?
   pron.es: … vo myø ash*te* … vua*tü‣r* nœ‣v … dOka*zyoⁿ*
+  it: Conviene comprare un'auto nuova o di seconda mano?
+  pron.it: … vo myø asc'*te* … vua*tü‣r* nœ‣v … dOka*zyoⁿ*
 - Une neuve, ça vaut combien ?
   es: ¿Uno nuevo, cuánto vale?
   pron.es: … koⁿ*byèⁿ*
+  it: Una nuova, quanto vale?
+  pron.it: … koⁿ*byèⁿ*
 - Celle-ci vaut vingt mille euros.
   es: Este vale veinte mil euros.
   pron.es: … mil …
+  it: Questa vale ventimila euro.
+  pron.it: … mil …
 - Et celle-là, d'occasion ?
   es: ¿Y ese de allí, de segunda mano?
+  it: E quella lì, di seconda mano?
 - Huit mille.
   es: Ocho mil.
+  it: Ottomila.
 - Elle a beaucoup de kilomètres ?
   es: ¿Tiene muchos kilómetros?
+  it: Ha molti chilometri?
 - Elle a fait deux fois le tour du monde.
   es: Ha dado dos veces la vuelta al mundo.
+  it: Ha fatto due volte il giro del mondo.
 - Il vaut mieux ne pas l'acheter.
   es: Más vale no comprarlo.
   pron.es: … lash*te*
+  it: Conviene non comprarla.
+  pron.it: … lasc'*te*
 - Ce qui est sûr, c'est qu'elle marche.
   es: Lo que sí es seguro es que funciona.
   pron.es: … sü‣r … kèl …
+  it: Quello che è sicuro è che funziona.
+  pron.it: … sü‣r … kèl …
 - Et ce qui ne marche pas ?
   es: ¿Y lo que no funciona?
+  it: E quello che non funziona?
 - La radio. Elle ne joue que de l'accordéon.
   es: La radio. Solo suena el acordeón.
   pron.es: … žu … lakOrde*oⁿ*
+  it: La radio. Suona solo la fisarmonica.
+  pron.it: … žu … lakOrde*oⁿ*
 
 sounds.es:
 1. Neuve se dice nœ‣v: la eu delante de v suena œ, y la -e final no suena. Neuf, «nueve», se dice nœf: sin la v.
 2. Occasion se dice Oka*zyoⁿ*: la c suena k, la -ion se dice yoⁿ, y la s entre vocales suena z.
+
+sounds.it:
+1. Neuve si dice nœ‣v: la eu davanti a v suona œ, e la -e finale non si sente. Neuf, «nove», si dice nœf: la f finale si sente, e la v compare solo nel femminile.
+2. Occasion si dice Oka*zyoⁿ*: la c suona k, la -ion si dice yoⁿ, e la s tra due vocali suona z, come in «sbaglio».
 
 notes.es:
 1. Il vaut mieux acheter: il vaut mieux es «más vale» o «es mejor», y va seguido de infinitivo: il vaut mieux acheter es «más vale comprar».
@@ -2728,69 +2947,113 @@ notes.es:
 7. Elle ne joue que de l'accordéon: ne ... que es «solo», y va alrededor del verbo: ne joue que es «solo suena». Jouer de es «tocar» un instrumento: jouer de l'accordéon, con de + l' delante del nombre del instrumento.
 8. Le tour du monde: le tour es «la vuelta», y faire le tour du monde es «dar la vuelta al mundo». Lo viste en la lección 43 con faites un tour.
 
+notes.it:
+1. Il vaut mieux acheter: il vaut mieux è «conviene» o «è meglio», e va seguito dall'infinito, come in italiano: il vaut mieux acheter è «conviene comprare». Qui francese e italiano vanno d'accordo.
+2. Une voiture neuve ou d'occasion: neuve è il femminile di neuf, «nuovo». Il maschile neuf si scrive e si dice come neuf, «nove»: cambia solo il femminile. D'occasion è «di seconda mano», usato. Attenzione: in italiano «d'occasione» vuol dire «a prezzo di favore».
+3. Une neuve, ça vaut combien ?: valoir è «valere». Ça vaut combien è «quanto vale?»: ça è «questo», il pronome della cosa di cui si parla. In italiano per il prezzo si dice più spesso «quanto costa?».
+4. Celle-ci, celle-là: celle-ci è «questa», e celle-là è «quella lì»: -ci per il vicino, -là per il lontano, come in ceux-là (lezione 28).
+5. Vingt mille euros: mille è «mille» e non prende la -s al plurale: huit mille, deux mille, vingt mille. In italiano il plurale è «mila»: ottomila, duemila, ventimila.
+6. Ce qui est sûr, c'est qu'elle marche: ce qui è «quello che» quando è soggetto del verbo: ce qui est sûr è «quello che è sicuro». Ce que, invece, è «quello che» come complemento: ce que tu as fait è «quello che hai fatto». C'est qu'elle marche è «è che funziona».
+7. Elle ne joue que de l'accordéon: ne ... que è «solo» e circonda il verbo: ne joue que è «suona solo». Jouer de è «suonare» uno strumento, con de e l' davanti al nome: jouer de l'accordéon. In italiano «suonare la fisarmonica» non ha preposizione: il francese la mette.
+8. Le tour du monde: le tour è «il giro», e faire le tour du monde è «fare il giro del mondo». Lo hai visto nella lezione 43 con faites un tour.
+
 ex1:
 - Il vaut mieux téléphoner, monsieur.
   es: Más vale llamar, señor.
+  it: Conviene telefonare, signore.
 - Ça vaut combien, monsieur ?
   es: ¿Cuánto vale, señor?
+  it: Quanto vale, signore?
 - Celle-ci est neuve, madame.
   es: Esta es nueva, señora.
+  it: Questa è nuova, signora.
 - Ce que je veux, c'est un café.
   es: Lo que quiero es un café.
+  it: Quello che voglio è un caffè.
 - Elle a fait mille kilomètres.
   es: Ha hecho mil kilómetros.
+  it: Ha fatto mille chilometri.
 
 ex2:
 - Il [vaut] mieux acheter une voiture neuve.
   es: Más vale comprar un coche nuevo.
+  it: Conviene comprare un'auto nuova.
 - Ce qui est sûr, c'est qu'elle [marche].
   es: Lo que sí es seguro es que funciona.
+  it: Quello che è sicuro è che funziona.
 - Elle ne joue [que] de l'accordéon.
   es: Solo suena el acordeón.
+  it: Suona solo la fisarmonica.
 - Celle-là vaut [huit] mille euros.
   es: Ese vale ocho mil euros.
+  it: Quella vale ottomila euro.
 - Elle a fait deux fois le [tour] du monde.
   es: Ha dado dos veces la vuelta al mundo.
+  it: Ha fatto due volte il giro del mondo.
 
 culture.es:
 El acordeón es el instrumento del bal musette, los bailes populares de París. Las guinguettes eran terrazas al aire libre a orillas del Marne, a las afueras de la ciudad, donde se bailaba con acordeón.
 
+culture.it:
+La fisarmonica è lo strumento del «bal musette», i balli popolari di Parigi. Le «guinguette» erano terrazze all'aperto sulle rive della Marna, alla periferia della città, dove si ballava al suono della fisarmonica.
+
 == 48 A2
 numeral: Quarante-huitième leçon
 numeral.pron.es: karaⁿtüi*syèm* lë*soⁿ*
+numeral.pron.it: karaⁿtüi*ssyèm* lë*ssoⁿ*
 title: Ce que je veux
 title.es: Lo que quiero
+title.it: Quello che voglio
 
 voices: f m f m f m f m f
 dialogue:
 - Vous avez choisi ?
   es: ¿Ya ha elegido?
   pron.es: … shua*zi*
+  it: Ha già scelto?
+  pron.it: … sciua*zi*
 - Je ne sais pas ce que je veux.
   es: No sé lo que quiero.
+  it: Non so cosa voglio.
 - Ce qui est bon ici, c'est le poisson.
   es: Lo bueno de aquí es el pescado.
   pron.es: … pua*soⁿ*
+  it: Qui la cosa buona è il pesce.
+  pron.it: … pua*ssoⁿ*
 - Je n'aime pas le poisson.
   es: No me gusta el pescado.
+  it: Non mi piace il pesce.
 - La viande, alors ?
   es: ¿Entonces, la carne?
   pron.es: … vyaⁿd …
+  it: E la carne, allora?
+  pron.it: … vyaⁿd …
 - Ce que je n'aime pas, c'est choisir.
   es: Lo que no me gusta es elegir.
   pron.es: … shua*zi‣r*
+  it: Quello che non mi piace è scegliere.
+  pron.it: … sciua*zi‣r*
 - Je vous apporte le plat du jour ?
   es: ¿Le traigo el plato del día?
   pron.es: … a*pOrt* …
+  it: Le porto il piatto del giorno?
+  pron.it: … a*pOrt* …
 - Non. Je veux ce qu'il mange, lui.
   es: No. Quiero lo que come él.
   pron.es: … kil …
+  it: No. Voglio quello che mangia lui.
+  pron.it: … kil …
 - Lui, monsieur, c'est le chef. Il mange toujours le plat du jour.
   es: Él, señor, es el chef. Siempre come el plato del día.
+  it: Lui, signore, è lo chef. Mangia sempre il piatto del giorno.
 
 sounds.es:
 1. Poisson se dice pua*soⁿ*: la doble s suena s, como en «sí». Poison, «veneno», se dice pua*zoⁿ*: la s entre vocales suena z, con zumbido, y cambia el sentido.
 2. Viande se dice vyaⁿd: la -e final no suena, y la -nde final se oye como una d.
+
+sounds.it:
+1. Poisson si dice pua*ssoⁿ*: la ss è una s sorda, come in «rosso». Una s sola tra vocali suona z, come in «sbaglio»: per questo si scrive doppia. Poison, «veleno», si dice pua*zoⁿ*: la s tra vocali suona z e cambia il senso.
+2. Viande si dice vyaⁿd: la -e finale non si sente, e la -nde finale si sente come una d.
 
 notes.es:
 1. Vous avez choisi ?: choisir es «elegir». Avez choisi es el pasado compuesto con avoir, como en la lección 36: «¿ya ha elegido?».
@@ -2802,87 +3065,127 @@ notes.es:
 7. Je veux ce qu'il mange, lui: ce que con sujeto detrás es «lo que come él». Lui, con coma delante, es «él», como moi en la lección 2 (moi, c'est Pablo).
 8. Lui, monsieur, c'est le chef: en un restaurante, le chef es «el jefe de cocina», el chef; en una oficina es «el jefe», como c'est ma chef en la lección 33.
 
+notes.it:
+1. Vous avez choisi ?: choisir è «scegliere». Avez choisi è il passato prossimo con avoir, come nella lezione 36: in italiano «ha scelto?», con avere.
+2. Je ne sais pas ce que je veux: je ne sais pas, già visto nella lezione 15, è «non so». Ce que è «quello che» quando è complemento del verbo: ce que je veux è «quello che voglio».
+3. Ce qui est bon ici, c'est le poisson: ce qui è «quello che» quando è soggetto: ce qui est bon è «quello che è buono». C'est le poisson mette la parola importante alla fine: «è il pesce». Le poisson è «il pesce», anche come cibo. Attenzione a le poison, «il veleno», che si scrive quasi uguale.
+4. Je n'aime pas le poisson: con aimer il nome in generale vuole l'articolo, come in italiano con «amo il caffè». Qui però l'italiano dice «non mi piace il pesce»: con piacere la cosa è il soggetto, come nella lezione 46. La viande, alors ?: viande è «carne», alors è «allora».
+5. Ce que je n'aime pas, c'est choisir: il francese mette per primo ciò che vuole sottolineare: ce que je n'aime pas è «quello che non mi piace», e c'est choisir, «è scegliere», lo completa. È la stessa costruzione di ce qui della lezione 47.
+6. Je vous apporte le plat du jour ?: apporter è «portare» (qualcosa a qualcuno), e vous diventa «Le», a Lei: Le porto il piatto del giorno. Le plat du jour è «il piatto del giorno».
+7. Je veux ce qu'il mange, lui: ce que con un soggetto dopo è «quello che mangia lui». Lui, staccato da una virgola, è «lui», come moi nella lezione 2: moi, c'est Pablo, «io sono Pablo».
+8. Lui, monsieur, c'est le chef: in un ristorante le chef è «lo chef», il capocuoco. Non confonderlo con ma chef della lezione 33, che è «il mio capo», anche per una donna.
+
 ex1:
 - Je ne sais pas ce que vous voulez, madame.
   es: No sé lo que usted quiere, señora.
+  it: Non so cosa vuole, signora.
 - Le poisson est bon, madame.
   es: El pescado está bueno, señora.
+  it: Il pesce è buono, signora.
 - Je vous apporte un café, monsieur.
   es: Le traigo un café, señor.
+  it: Le porto un caffè, signore.
 - Ce que j'aime, c'est la viande.
   es: Lo que me gusta es la carne.
+  it: Quello che mi piace è la carne.
 - Ce qui est simple, c'est bon.
   es: Lo sencillo es bueno.
+  it: Ciò che è semplice è buono.
 
 ex2:
 - Ce qui est bon ici, c'est le [poisson].
   es: Lo bueno de aquí es el pescado.
+  it: Qui la cosa buona è il pesce.
 - Ce que je n'aime [pas], c'est choisir.
   es: Lo que no me gusta es elegir.
+  it: Quello che non mi piace è scegliere.
 - Je [veux] ce qu'il mange.
   es: Quiero lo que él come.
+  it: Voglio quello che mangia.
 - Vous avez [choisi] ?
   es: ¿Ya ha elegido?
+  it: Ha già scelto?
 - [Lui], monsieur, c'est le chef.
   es: Él, señor, es el chef.
+  it: Lui, signore, è lo chef.
 
 culture.es:
 La brasserie viene de brasser, «elaborar cerveza»: en su origen era una cervecería con cocina. Hoy, en Francia, sirve comida a casi cualquier hora del día.
+
+culture.it:
+La «brasserie» viene da «brasser», «fabbricare la birra»: in origine era una birreria con cucina. Oggi, in Francia, serve pasti a quasi qualsiasi ora del giorno.
 
 == 49 A2
 kind: revision
 numeral: Quarante-neuvième leçon
 numeral.pron.es: karaⁿtnø*vyèm* lë*soⁿ*
+numeral.pron.it: karaⁿtnø*vyèm* lë*ssoⁿ*
 title: Révision
 title.es: Repaso
+title.it: Ripasso
 
 voices: f m f m f m f m f m f m f m f
 dialogue:
 - Vous attendez le train pour Lyon ?
   es: ¿Espera usted el tren de Lyon?
   refs: 16 40
+  it: Aspetta il treno per Lione?
 - Oui. Je dois être à Lyon ce soir.
   es: Sí. Tengo que estar en Lyon esta noche.
   refs: 8 45
+  it: Sì. Devo essere a Lione stasera.
 - Il n'y a pas de train. Il y a une grève.
   es: No hay tren. Hay huelga.
   refs: 12 38
+  it: Non c'è nessun treno. C'è uno sciopero.
 - Une grève ? Depuis quand ?
   es: ¿Una huelga? ¿Desde cuándo?
   refs: 40
+  it: Uno sciopero? Da quando?
 - Depuis ce matin. Vous n'avez pas entendu ?
   es: Desde esta mañana. ¿No lo ha oído?
   refs: 21 36 40
+  it: Da stamattina. Lei non ha sentito?
 - Non. Alors, qu'est-ce que je dois faire ?
   es: No. Entonces, ¿qué tengo que hacer?
   refs: 45
+  it: No. Allora, cosa devo fare?
 - Il vaut mieux prendre un car.
   es: Más vale coger un autocar.
   refs: 17 47
+  it: Conviene prendere un pullman.
 - Un car ? Ça vaut combien ?
   es: ¿Un autocar? ¿Cuánto vale?
   refs: 47
+  it: Un pullman? Quanto costa?
 - Il ne vaut que dix euros.
   es: Solo vale diez euros.
   refs: 41 47
+  it: Costa solo dieci euro.
 - Je n'aime pas le car. Il vaut mieux attendre le train.
   es: No me gusta el autocar. Más vale esperar el tren.
   refs: 16 47
+  it: Non mi piace il pullman. Conviene aspettare il treno.
 - Ce qui est sûr, c'est que vous allez attendre longtemps.
   es: Lo que es seguro es que va a esperar mucho tiempo.
   refs: 40 47
+  it: Quello che è sicuro è che aspetterà a lungo.
 - Pourquoi ?
   es: ¿Por qué?
   refs: 19
+  it: Perché?
 - Ce que je sais, c'est que le train ne part pas ce soir.
   es: Lo que sé es que el tren no sale esta noche.
   refs: 32 48
+  it: Quello che so è che il treno non parte stasera.
 - Vraiment ? Vous le savez ?
   es: ¿De verdad? ¿Usted lo sabe?
   refs: 31 43
+  it: Davvero? Lo sa Lei?
 - Je suis le conducteur.
   es: Soy el maquinista.
   refs: 2
+  it: Sono il conducente.
 
 notes.es:
 Esta lección recoge las seis anteriores, de la 43 a la 48. No hay nada que aprender de memoria: las tablas sirven para volver a mirar, y las dudas son normales.
@@ -2957,8 +3260,81 @@ La z francesa es una s con zumbido, la que el español no tiene. Y la b y la v, 
 
 Con esto has repasado las seis lecciones: el resto vendrá al escucharlo en las lecciones siguientes.
 
+notes.it:
+Questa lezione raccoglie le sei precedenti, dalla 43 alla 48. Non c'è niente da imparare a memoria: le tabelle servono per tornarci sopra, e i dubbi sono normali.
+
+1. Celui, celle, ceux, celles (lezioni 22, 28, 44 e 47)
+
+| Forma | Italiano | Esempio |
+|---|---|---|
+| celui que | quello che | celui que j'ai depuis un mois (44) |
+| celle de | quella di | celle de ma voisine (44) |
+| ceux qui | quelli che | ceux qui ont une question (44) |
+| celles-ci | queste | Lesquelles ? Celles-ci ? (lezione 22) |
+| celui-là / ceux-là | quello lì / quelli lì | Vous prenez ceux-ci ou ceux-là ? (28) |
+| celle-ci / celle-là | questa / quella lì | Celle-ci vaut vingt mille euros (47) |
+
+Celui, celle, ceux e celles non stanno mai da soli: vogliono dopo di sé qui, que, de oppure -ci e -là. Ceux-ci è «questi qui», e ceux-là «quelli lì».
+
+2. Ce qui, ce que, c'est (lezioni 47 e 48)
+
+| Forma | Italiano | Esempio |
+|---|---|---|
+| ce qui + verbo | quello che (soggetto) | Ce qui est sûr (47) |
+| ce que + soggetto + verbo | quello che (complemento) | Ce que je veux (48) |
+| c'est + parola | è + la parola | c'est le poisson (48) |
+| c'est qu'... | è che ... | c'est qu'elle marche (47) |
+
+Ce qui vuole il verbo subito dopo; ce que vuole un soggetto dopo di sé. C'est mette in fondo la parola importante, come in italiano «quello che non mi piace è scegliere» (48).
+
+3. Devoir: obbligo e probabilità (lezione 45 e questo ripasso)
+
+| Persona | Forma | Esempio |
+|---|---|---|
+| je | je dois | Je dois lui téléphoner ? (45); je dois être à Lyon ce soir |
+| tu | tu dois | Tu dois frapper à sa porte (45) |
+| il | il doit | Il doit être en vacances (45) |
+
+Le altre forme, nous devons, vous devez e ils doivent, stanno nella nota 7 della lezione 45. Con un infinito d'azione, devoir è «dovere» (tu dois frapper, «devi bussare»). Con être esprime una probabilità: il doit être malade è «deve essere malato».
+
+4. Valoir, il vaut mieux e ne ... que (lezione 47)
+
+| Forma | Italiano | Esempio |
+|---|---|---|
+| ça vaut | vale | Une neuve, ça vaut combien ? (47) |
+| il vaut mieux + infinito | conviene, è meglio | Il vaut mieux acheter une voiture neuve (47) |
+| il vaut mieux ne pas + infinito | conviene non | Il vaut mieux ne pas l'acheter (47) |
+| ne ... que | solo | Elle ne joue que de l'accordéon (47) |
+
+Ne ... que circonda il verbo, come ne ... pas, ma vuol dire «solo».
+
+5. Plaire e aimer (lezioni 29 e 46)
+
+| Frase | Italiano | Esempio |
+|---|---|---|
+| elle me plaît | mi piace (la cosa che piace è il soggetto) | Elle me plaît aussi (46) |
+| ils me plaisent | mi piacciono | Ils me plaisent encore plus (46) |
+| vous aimez | Lei ama (la persona è il soggetto) | Vous aimez l'art moderne ? (46) |
+| papa aime les petits cadeaux | a papà piacciono i regalini | Papa aime les petits cadeaux (29) |
+
+Con plaire, la cosa che piace è il soggetto e concorda con il verbo: plaît al singolare, plaisent al plurale, come in italiano piace e piacciono. Con aimer, la persona è il soggetto.
+
+6. La s e la z (lezioni 47 e 48)
+
+| Lettere | Suono | Esempi |
+|---|---|---|
+| s sola tra vocali | z | poison, pua*zoⁿ* (veleno); désert, de*zè‣r* (deserto) |
+| ss | ss | poisson, pua*ssoⁿ* (pesce); dessert, dè*ssè‣r* (dolce) |
+| s di liaison | z | ils‿ont, ilz‿oⁿ (hanno); ils sont, il soⁿ (sono) |
+
+La z francese è una s sonora, come in «sbaglio», e la ss è la s sorda, come in «rosso».
+Con questo hai ripassato le sei lezioni: il resto arriverà ascoltandolo nelle lezioni successive.
+
 aside.es:
 Mañana empieza la segunda oleada: las instrucciones están en la lección 50.
+
+aside.it:
+Domani comincia la seconda ondata: le istruzioni sono nella lezione 50.
 
 == 50 A2
 numeral: Cinquantième leçon
