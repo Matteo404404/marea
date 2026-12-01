@@ -5,51 +5,80 @@ bases: es
 == 76 B2
 numeral: Soixante-seizième leçon
 numeral.pron.es: suasaⁿtsè*zyèm* lë*soⁿ*
+numeral.pron.it: suassaⁿtsè*zyèm* lë*ssoⁿ*
 title: J'avais tout prévu
 title.es: Lo tenía todo previsto
+title.it: Avevo previsto tutto
 
 voices: f m f m f m f m f m f m f
 dialogue:
 - Votre passeport, s'il vous plaît.
   es: Su pasaporte, por favor.
   pron.es: … pas*pO‣r* …
+  it: Il Suo passaporto, per favore.
+  pron.it: … pas*pO‣r* …
 - Le voici. J'avais tout prévu : le taxi, l'heure, les valises.
   es: Aquí lo tiene. Lo tenía todo previsto: el taxi, la hora, las maletas.
   pron.es: … pre*vü* …
+  it: Eccolo. Avevo previsto tutto: il taxi, l'ora, le valigie.
+  pron.it: … pre*vü* …
 - Votre vol est parti hier, monsieur.
   es: Su vuelo salió ayer, señor.
   pron.es: … vOl …
+  it: Il Suo volo è partito ieri, signore.
+  pron.it: … vOl …
 - Hier ? J'avais réservé pour le douze.
   es: ¿Ayer? Había reservado para el doce.
   pron.es: … rezèr*ve* …
+  it: Ieri? Avevo prenotato per il dodici.
+  pron.it: … rezèr*ve* …
 - Nous sommes le treize.
   es: Estamos a trece.
   pron.es: … sOm … trè‣z
+  it: Siamo al tredici.
+  pron.it: … sOm … trè‣z
 - Mais j'avais noté le douze dans mon agenda !
   es: ¡Pero había anotado el doce en mi agenda!
   pron.es: … no*te* … ažèⁿ*da*
+  it: Ma avevo annotato il dodici nella mia agenda!
+  pron.it: … no*te* … ažèⁿ*da*
 - Vous aviez noté l'heure aussi ?
   es: ¿Había anotado también la hora?
   pron.es: … a*vye* …
+  it: Aveva annotato anche l'ora?
+  pron.it: … a*vye* …
 - Bien sûr. Six heures.
   es: Claro. Las seis.
+  it: Certo. Le sei.
 - Le vol était à six heures du matin.
   es: El vuelo era a las seis de la mañana.
+  it: Il volo era alle sei del mattino.
 - Et j'étais arrivé à six heures du soir. Douze heures d'avance.
   es: Y yo había llegado a las seis de la tarde. ¡Doce horas de adelanto!
   pron.es: … da*vaⁿs*
+  it: E io ero arrivato alle sei di sera. Dodici ore di anticipo.
+  pron.it: … da*vaⁿs*
 - Douze heures de retard, monsieur.
   es: Doce horas de retraso, señor.
   pron.es: … rë*ta‣r* …
+  it: Dodici ore di ritardo, signore.
+  pron.it: … rë*ta‣r* …
 - Il y a un vol ce soir ?
   es: ¿Hay algún vuelo esta noche?
+  it: C'è un volo stasera?
 - Oui. Ne le notez pas : restez ici.
   es: Sí. No lo apunte: quédese aquí.
   pron.es: … no*te* …
+  it: Sì. Non lo annoti: resti qui.
+  pron.it: … no*te* …
 
 sounds.es:
 1. Passeport se dice pas*pO‣r*: la -ort final suena O‣r, con la o abierta, y la t no se pronuncia.
 2. Prévu se dice pre*vü*: la é es una e cerrada, y la -u final es la ü francesa, con los labios redondos.
+
+sounds.it:
+1. Passeport si dice pas*pO‣r*: l'accento cade sull'ultima sillaba; la -ort finale suona O‣r, con la o aperta, e la t non si pronuncia.
+2. Prévu si dice pre*vü*: la é è una e chiusa, e la -u finale è la ü francese, con le labbra arrotondate.
 
 notes.es:
 1. Le voici: «aquí lo tiene». El le de voici se refiere al pasaporte, que es masculino.
@@ -61,81 +90,117 @@ notes.es:
 7. Douze heures d'avance, douze heures de retard: d'avance es «de adelanto», y de retard es «de retraso». L'avance es el adelanto, le retard es el retraso, y être en retard es «llegar tarde».
 8. Ne le notez pas : restez ici: en la orden negativa, el pronombre va delante del verbo: ne le notez pas, «no lo apunte»; en la afirmativa iría detrás, con guion.
 
+notes.it:
+1. Le voici: «eccolo». Il pronome le si riferisce al passaporto, che è maschile. In francese il pronome sta prima di voici; in italiano è attaccato a ecco, come in eccolo.
+2. J'avais tout prévu: il plus-que-parfait si forma con l'imperfetto di avoir o di être e il participio: j'avais prévu, «avevo previsto». Serve per un fatto avvenuto prima di un altro momento del passato, come il trapassato prossimo in italiano. Qui francese e italiano vanno d'accordo.
+3. J'avais réservé pour le douze: réserver è «prenotare», e j'avais réservé è «avevo prenotato», una prenotazione fatta prima di oggi.
+4. Nous sommes le treize: in francese la data va con le e senza preposizione. In italiano si dice «siamo al tredici»: al, con la preposizione, e il numero del giorno.
+5. L'agenda è maschile in francese (mon agenda) e femminile in italiano (la mia agenda); noter è «annotare». Vous aviez noté l'heure ? è il trapassato prossimo in una domanda, «aveva annotato l'ora?», come nella nota 2.
+6. Le vol è «il volo», in aereo, e vuol dire anche «il furto»: il contesto dice quale. Il primo senso è lo stesso in italiano; il secondo, «furto», resta solo in francese.
+7. Douze heures d'avance, douze heures de retard: d'avance è «di anticipo», e de retard è «di ritardo». Être en retard è «essere in ritardo», come in italiano.
+8. Ne le notez pas : restez ici: nell'imperativo negativo il pronome va prima del verbo: ne le notez pas, «non lo annoti». Nell'affermativo il francese lo mette dopo, con il trattino: notez-le, «lo annoti». In italiano, con Lei, il pronome sta sempre prima del verbo: lo annoti.
+
 ex1:
 - Le vol est à huit heures.
   es: El vuelo es a las ocho.
+  it: Il volo è alle otto.
 - J'avais réservé une chambre.
   es: Había reservado una habitación.
+  it: Avevo prenotato una camera.
 - Nous sommes le quinze.
   es: Estamos a quince.
+  it: Siamo al quindici.
 - Ne le notez pas, madame.
   es: No lo apunte, señora.
+  it: Non lo annoti, signora.
 - Il avait pris le train de midi.
   es: Había cogido el tren de mediodía.
+  it: Aveva preso il treno di mezzogiorno.
 
 ex2:
 - J'[avais] tout prévu.
   es: Lo había previsto todo.
+  it: Avevo previsto tutto.
 - Le vol était à six heures du [matin].
   es: El vuelo era a las seis de la mañana.
+  it: Il volo era alle sei del mattino.
 - Douze heures de [retard].
   es: Doce horas de retraso.
+  it: Dodici ore di ritardo.
 - Ne le [notez] pas.
   es: No lo apunte.
+  it: Non lo annoti.
 - Mon père [était] arrivé.
   es: Mi padre había llegado.
+  it: Mio padre era arrivato.
 
 == 77 B2
 kind: revision
 numeral: Soixante-dix-septième leçon
 numeral.pron.es: suasaⁿtdisè*tyèm* lë*soⁿ*
+numeral.pron.it: suassaⁿtdissè*tyèm* lë*ssoⁿ*
 title: Révision
 title.es: Repaso
+title.it: Ripasso
 
 voices: f m f m f m f m f m f m f m
 dialogue:
 - Bonjour, monsieur. J'ai besoin de mon échelle, aujourd'hui.
   es: Buenos días, señor. Hoy necesito mi escalera.
   refs: 52 65
+  it: Buongiorno, signore. Oggi ho bisogno della mia scala.
 - Votre échelle ? Vous me l'avez prêtée il y a des mois.
   es: ¿Su escalera? Me la prestó hace meses.
   refs: 40 71
+  it: La Sua scala? Me l'ha prestata mesi fa.
 - Je sais. Mais aujourd'hui, j'en ai besoin. Si vous me la rendez aujourd'hui, je vous prête ma perceuse.
   es: Ya lo sé. Pero hoy la necesito. Si me la devuelve hoy, le presto mi taladro.
   refs: 52 71 73
+  it: Lo so. Ma oggi ne ho bisogno. Se me la restituisce oggi, Le presto il mio trapano.
 - Votre perceuse ? Volontiers. Mais l'échelle, je ne l'ai plus. Je l'ai prêtée à mon voisin.
   es: ¿Su taladro? Con mucho gusto. Pero la escalera ya no la tengo. Se la presté a mi vecino.
   refs: 38 71
+  it: Il Suo trapano? Volentieri. Ma la scala non ce l'ho più. L'ho prestata al mio vicino.
 - Quel voisin ?
   es: ¿Qué vecino?
   refs: 11 44
+  it: Quale vicino?
 - Celui du troisième, qui a la voiture bleue.
   es: El del tercero, el que tiene el coche azul.
   refs: 33 47 72
+  it: Quello del terzo piano, quello che ha la macchina blu.
 - Ah, lui. Celui qui ronfle ?
   es: Ah, ese. ¿El que ronca?
   refs: 23 68
+  it: Ah, lui. Quello che russa?
 - Oui, celui-là.
   es: Sí, ese.
   refs: 22
+  it: Sì, quello lì.
 - Vous pouvez la lui demander ?
   es: ¿Puede pedírsela?
   refs: 33 71
+  it: Può chiedergliela?
 - Je la lui ai demandée hier.
   es: Se la pedí ayer.
   refs: 71 75
+  it: Gliel'ho chiesta ieri.
 - Et il vous l'a rendue ?
   es: ¿Y se la ha devuelto?
   refs: 71 75
+  it: E gliel'ha restituita?
 - Non. Il l'a prêtée à quelqu'un d'autre.
   es: No. Se la ha prestado a otra persona.
   refs: 33 71
+  it: No. L'ha prestata a qualcun altro.
 - Ah bon ? À qui ?
   es: ¿Ah, sí? ¿A quién?
   refs: 64
+  it: Ah sì? A chi?
 - À vous, je crois.
   es: A usted, creo.
   refs: 71
+  it: A Lei, credo.
 
 notes.es:
 Esta lección recoge las seis anteriores, de la 71 a la 76. No hay nada que aprender de memoria: las tablas sirven para volver a mirar, y las dudas son normales.
@@ -205,6 +270,75 @@ Lequel concuerda con el nombre al que sustituye. Detrás de una preposición es 
 Detrás de si nunca va futuro ni condicional: no se dice si tu finiras. Si + il se escribe s'il.
 
 Con esto has repasado las lecciones de la 71 a la 76: lo que todavía no te salga, vuelve a leerlo en voz alta mañana.
+
+notes.it:
+Questa lezione raccoglie le sei precedenti, dalla 71 alla 76. Non c'è niente da imparare a memoria: le tabelle servono per tornarci sopra, e i dubbi sono normali.
+
+1. Due pronomi insieme (lezioni 31, 34, 59, 64, 71)
+
+| Forma | Italiano | Esempio |
+|---|---|---|
+| vous me la prêtez | me la presta | Vous me la prêtez jusqu'à demain ? (71) |
+| je vous la prête | gliela presto | Je vous la prête, si vous voulez (71) |
+| je vous les donne | glieli do | Je vous les donne aussi ? (71) |
+| je la lui ai demandée | gliel'ho chiesta (a lui o a lei) | Je la lui ai demandée hier (questo ripasso) |
+| je ne le vois pas | non lo vedo | Non, je ne le vois pas (31) |
+| j'en ai un litre | ne ho un litro | J'en ai un litre (59) |
+| donne-moi | dammi | Donne-moi ton téléphone (34) |
+| ouvrons-la | apriamola | Ouvrons-la (64) |
+
+Il pronome di persona (me, te, nous, vous) va prima di quello di cosa (le, la, les), come in italiano: me la presta, gliela presto. Con lui e leur l'ordine si inverte, prima la cosa e poi la persona: je la lui prête, «gliela presto». Nell'affermativo il francese mette il pronome dopo il verbo, con il trattino, e la persona diventa moi: donne-moi, «dammi». Nel negativo il pronome sta prima del verbo, come in ne le vois pas, «non lo vedo», e in italiano è lo stesso.
+
+2. Il participio con avoir: quando concorda (lezioni 75 e questo ripasso)
+
+| Forma | Italiano | Esempio |
+|---|---|---|
+| les pommes que vous m'avez vendues | concorda con que, femminile plurale; in italiano no: «le mele che mi ha venduto» | Les pommes que vous m'avez vendues (75) |
+| je les ai goûtées | concorda con les, le mele: «le ho assaggiate» | Je les ai goûtées (75) |
+| toutes celles que j'ai mangées | concorda con celles, femminile plurale; in italiano no: «tutte quelle che ho mangiato» | Toutes celles que j'ai mangées (75) |
+| vous en avez mangé combien ? | non concorda con en: resta mangé | Vous en avez mangé combien ? (75) |
+| je la lui ai demandée | concorda con la, che va davanti: «gliel'ho chiesta» | Je la lui ai demandée hier (questo ripasso) |
+
+Con avoir il participio concorda se il complemento diretto viene prima, come in italiano con lo, la, le: le ho viste. Il francese concorda anche dopo que, dove l'italiano non concorda. Con en non concorda mai. Nel suono la -e di solito non si sente: goûtées si dice come goûté. Il femminile si distingue dal maschile quando compare la consonante finale: prise si dice pri‣z, pris si dice pri.
+
+3. Il plus-que-parfait (lezioni 74 e 76)
+
+| Forma | Italiano | Esempio |
+|---|---|---|
+| j'avais prévu | avevo previsto | J'avais tout prévu (76) |
+| j'avais réservé | avevo prenotato | J'avais réservé pour le douze (76) |
+| vous aviez noté | aveva annotato? | Vous aviez noté l'heure aussi ? (76) |
+| j'étais arrivé | ero arrivato | Et j'étais arrivé à six heures du soir (76) |
+| avait été | era stata | la ville avait été allemande (74) |
+
+Si forma con l'imperfetto di avoir o di être più il participio, e serve per un fatto avvenuto prima di un altro momento del passato, come il trapassato prossimo in italiano. Qui francese e italiano vanno d'accordo; attenzione solo all'ausiliare: avait été è «era stata», con essere in italiano.
+
+4. Lequel, laquelle, lesquels, lesquelles (lezioni 22 e 72)
+
+| Forma | Italiano | Esempio |
+|---|---|---|
+| lequel | quale (maschile) | Lequel tu préfères ? (72) |
+| laquelle | quale (femminile) | Laquelle ? On en a vu vingt. (72) |
+| lesquelles | quali (femminile plurale) | Lesquelles ? Celles-ci ? (22) |
+| sur lequel | sul quale | Celui sur lequel tu es assis (72) |
+| dans lequel | nel quale | C'est celui dans lequel je dors chaque samedi (72) |
+| auquel, duquel (à + lequel, de + lequel) | al quale, del quale | (72, nota 8) |
+
+Lequel concorda con il nome che sostituisce: con canapé, maschile, è lequel; con table, femminile, è laquelle. Dopo una preposizione è la forma che completa la frase, come sur lequel. Con à e de si contrae nel maschile: auquel, duquel.
+
+5. Si + presente (lezioni 1 e 73, e questo ripasso)
+
+| Forma | Italiano | Esempio |
+|---|---|---|
+| si + presente, futuro | se + presente, futuro | Si tu finis ta soupe, tu auras un dessert (73) |
+| si + presente, «vedrai» | se + presente, «vedrai» | Si tu la finis, tu verras (73) |
+| si + presente, presente | se + presente, presente | Si vous me la rendez aujourd'hui, je vous prête ma perceuse (questo ripasso) |
+| si + presente in una domanda | «e se...?» | Si je ne la finis pas ? (73) |
+| s'il | se lui | s'il vous plaît (1) |
+
+Dopo si nel senso di «se» il francese non vuole mai il futuro, anche dove l'italiano lo ammette («se finirai»): non si dice si tu finiras. Si + il si scrive s'il. Qui francese e italiano vanno d'accordo.
+
+Con questo hai ripassato le lezioni dalla 71 alla 76: quello che ancora non ti esce, rileggilo ad alta voce domani.
 
 == 78 B2
 numeral: Soixante-dix-huitième leçon
