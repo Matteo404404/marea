@@ -919,37 +919,58 @@ Con questo hai ripassato la settimana: quello che manca arriverà da solo, ascol
 == 8 A1
 numeral: Huitième leçon
 numeral.pron.es: üi*tyèm* lë*soⁿ*
+numeral.pron.it: üi*tyèm* lë*ssoⁿ*
 title: Une chambre pour ce soir
 title.es: Una habitación para esta noche
+title.it: Una camera per stasera
 
 voices: f m f m f m f
 dialogue:
 - Bonsoir. Vous avez une chambre pour ce soir ?
   es: Buenas noches. ¿Tiene usted una habitación para esta noche?
   pron.es: boⁿ*sua‣r*. vuz‿a*ve* ün shaⁿbr(ë) pu‣r së sua‣r?
+  it: Buonasera. Ha una camera per stasera?
+  pron.it: boⁿ*sua‣r*. vuz‿a*ve* ün sciaⁿbr(ë) pu‣r së sua‣r?
 - Pour une personne ?
   es: ¿Para una persona?
   pron.es: pu‣r ün pèr*sOn*?
+  it: Per una persona?
+  pron.it: pu‣r ün pèr*sOn*?
 - Oui. Il y a une salle de bains ?
   es: Sí. ¿Hay cuarto de baño?
   pron.es: ui. il ya ün sal dë bèⁿ?
+  it: Sì. C'è un bagno?
+  pron.it: ui. il ya ün sal dë bèⁿ?
 - Oui, et une belle vue.
   es: Sí, y una vista preciosa.
   pron.es: ui, e ün bèl vü.
+  it: Sì, e una bella vista.
+  pron.it: ui, e ün bèl vü.
 - Sur Paris ?
   es: ¿Con vistas a París?
   pron.es: sü‣r pa*ri*?
+  it: Con vista su Parigi?
+  pron.it: sü‣r pa*ri*?
 - Sur le toit.
   es: Con vistas al tejado.
   pron.es: sü‣r lë tua.
+  it: Con vista sul tetto.
+  pron.it: sü‣r lë tua.
 - Parfait. Je la prends.
   es: Perfecto. La tomo.
   pron.es: par*fè*. žë la praⁿ.
+  it: Perfetto. La prendo.
+  pron.it: par*fè*. žë la praⁿ.
 
 sounds.es:
 1. La ch de chambre suena sh, el sonido de «¡sh!» para pedir silencio: chambre se dice shaⁿbr(ë), con un soplo final de ë apenas oído.
 2. Bains se dice bèⁿ, como pain (lección 6): la n no suena, pero la vocal es nasal. Mira sal dë bèⁿ en la línea 🔈.
 3. En personne, la o es abierta, como una O mayúscula: pèr*sOn*. La -ne final no suena.
+
+sounds.it:
+1. La ch di chambre si legge sc, come in «sciarpa»: chambre si dice sciaⁿbr(ë), con un soffio finale di ë appena sentito.
+2. Bains si dice bèⁿ, come pain (lezione 6): la n non si sente, ma la vocale è nasale. Guarda sal dë bèⁿ nella riga 🔈.
+3. In personne la o è aperta, come in «porta»: pèr*sOn*. La -ne finale non si sente.
 
 notes.es:
 1. Bonsoir: buenas noches. Ya lo viste en la lección 2, al llegar por la tarde; por la mañana se dice bonjour (lección 1).
@@ -960,67 +981,110 @@ notes.es:
 6. Sur: «sobre», y también «con vistas a». Une vue sur es «una vista a». Sur le toit es «con vistas al tejado», y sur Paris es «con vistas a París». Y ojo: la chambre es la habitación, no la cámara.
 7. Je la prends: la es «la» (la habitación, que es femenina), y va delante del verbo. Prendre es «tomar»; lo verás a fondo en la lección 17, y la forma la en la lección 31.
 
+notes.it:
+1. Bonsoir: buonasera. L'hai già visto nella lezione 2, per l'arrivo dal tardo pomeriggio in poi; al mattino si dice bonjour (lezione 1).
+2. Vous avez: «Lei ha». Il verbo è avoir, «avere», con la forma avez per vous e a per il. Vous è la seconda persona plurale, come il voi di cortesia: vous avez è letteralmente «voi avete». Lo vedrai intero nella lezione 14.
+3. Pour une personne: «per una persona». Pour è il «per» dell'italiano: non cambia né per numero né per genere.
+4. Il y a: «c'è» o «ci sono», con una cosa o con più: il y a une salle de bains, il y a une chambre. In italiano c'è e ci sono cambiano con il numero; in francese il y a resta uguale. La forma negativa, il n'y a pas de, arriva nella lezione 12.
+5. Une belle vue: «una bella vista». Beau sta davanti al nome, come bello in italiano; il femminile è belle. Con être va dopo il verbo, come in italiano: la vue est belle.
+6. Sur: «su», e anche «con vista su». Une vue sur è «una vista su»; sur le toit è «con vista sul tetto», sur Paris è «con vista su Parigi». Attenzione: la chambre è la camera da letto, non una stanza qualunque; per quella si dice la pièce.
+7. Je la prends: «la prendo». La è «la», cioè la camera, femminile, e va davanti al verbo, come in italiano. Prendre, «prendere», lo vedrai a fondo nella lezione 17, e la forma la nella lezione 31.
+
 ex1:
 - Bonsoir, monsieur !
   es: ¡Buenas noches, señor!
+  it: Buonasera, signore!
 - Vous avez un café ?
   es: ¿Tiene usted un café?
+  it: Ha un caffè?
 - Il y a une belle chambre.
   es: Hay una habitación bonita.
+  it: C'è una bella camera.
 - La vue est belle.
   es: La vista es bonita.
+  it: La vista è bella.
 - Ce soir, je travaille.
   es: Esta noche trabajo.
+  it: Stasera lavoro.
 
 ex2:
 - Vous [avez] une belle vue ?
   es: ¿Tiene usted una vista bonita?
+  it: Ha una bella vista?
 - Il [y] a une chambre.
   es: Hay una habitación.
+  it: C'è una camera (il y a).
 - Pour [une] personne, ce soir.
   es: Para una persona, esta noche.
+  it: Per una persona, stasera.
 - La chambre est [belle].
   es: La habitación es bonita.
+  it: La camera è bella.
 - Je [la] prends.
   es: La tomo.
+  it: La prendo (la camera).
 
 culture.es:
 Montmartre es un barrio alto del norte de París, con una colina y calles empinadas. En lo alto está la basílica del Sacré-Cœur, y en la plaza du Tertre pintan desde hace mucho tiempo artistas que venden sus cuadros a los turistas.
 
+culture.it:
+Montmartre è un quartiere alto a nord di Parigi, su una collina con strade ripide. In cima c'è la basilica del Sacro Cuore, e in place du Tertre da molto tempo i pittori dipingono e vendono i loro quadri ai turisti.
+
 == 9 A1
 numeral: Neuvième leçon
 numeral.pron.es: nœ*vyèm* lë*soⁿ*
+numeral.pron.it: nœ*vyèm* lë*ssoⁿ*
 title: Tu es où ?
 title.es: ¿Dónde estás?
+title.it: Dove sei?
 
 voices: f m f m f m f
 dialogue:
 - Allô, Léa ? Tu es où ?
   es: ¿Diga? ¿Léa? ¿Dónde estás?
   pron.es: a*lo*, le*a*? tü è u?
+  it: Pronto, Léa? Dove sei?
+  pron.it: a*lo*, le*a*? tü è u?
 - Je suis au bureau. Je travaille.
   es: Estoy en la oficina. Trabajo.
   pron.es: žë süi o bü*ro*. žë tra*vay*.
+  it: Sono in ufficio. Lavoro.
+  pron.it: žë süi o bü*ro*. žë tra*vay*.
 - Tu travailles ? Il est neuf heures du soir !
   es: ¿Trabajas? ¡Son las nueve de la noche!
   pron.es: tü tra*vay*? il è nœv‿œ‣r dü sua‣r!
+  it: Lavori? Sono le nove di sera!
+  pron.it: tü tra*vay*? il è nœv‿œ‣r dü sua‣r!
 - J'ai beaucoup de travail.
   es: Tengo mucho trabajo.
   pron.es: že bo*ku* dë tra*vay*.
+  it: Ho molto lavoro.
+  pron.it: že bo*ku* dë tra*vay*.
 - Et ce bruit ?
   es: ¿Y ese ruido?
   pron.es: e së brüi?
+  it: E questo rumore?
+  pron.it: e së brüi?
 - C'est la radio.
   es: Es la radio.
   pron.es: sè la ra*dyo*.
+  it: È la radio.
+  pron.it: sè la ra*dyo*.
 - La radio ? On entend des verres et de la musique...
   es: ¿La radio? Se oyen vasos y música...
   pron.es: la ra*dyo*? oⁿ‿aⁿ*taⁿ* de vè‣r e dë la mü*zik*...
+  it: La radio? Si sentono dei bicchieri e della musica...
+  pron.it: la ra*dyo*? oⁿ‿aⁿ*taⁿ* de vè‣r e dë la mü*zik*...
 
 sounds.es:
 1. Tu se dice tü, con la u francesa de los labios redondos, y où se dice u, como la u de «luna»: tu es où se lee tü è u.
 2. Neuf heures se dice nœv‿œ‣r: la f de neuf suena v cuando la palabra siguiente empieza por vocal, como la s de la liaison de la lección 2.
 3. Bruit se dice brüi, en una sola sílaba: la ü y la i se oyen juntas, sin pausa, como en «cuidado».
+
+sounds.it:
+1. Tu si dice tü, con la ü francese e le labbra arrotondate, e où si dice u, come la u di «luna»: tu es où si legge tü è u.
+2. Neuf heures si dice nœv‿œ‣r: la f di neuf suona v quando la parola dopo comincia con una vocale, come la s della liaison nella lezione 2 (vous êtes).
+3. Bruit si dice brüi, in una sola sillaba, come «guida» o «quando»: la ü e la i si sentono insieme, senza pausa.
 
 notes.es:
 1. Allô: así se contesta el teléfono en Francia. Solo se dice por teléfono, como «¿diga?» en España.
@@ -1031,64 +1095,105 @@ notes.es:
 6. J'ai beaucoup de travail: «tengo mucho trabajo». J'ai es el verbo avoir, «tener», en la forma yo; lo verás entero en la lección 14. Beaucoup de ya lo viste en la lección 3, con su de; la razón de ese de se explica en la lección 14.
 7. On entend: «se oyen». On es un pronombre que en la conversación suena como nosotros y que en español se dice con se; lo verás a fondo en la lección 11. Con on, el verbo va en la forma de il: on entend, il entend.
 
+notes.it:
+1. Allô: così si risponde al telefono in Francia. Si dice solo al telefono, come il nostro «pronto».
+2. Tu es où ?: «dove sei?». Per il luogo in cui si trova qualcuno si usa être, come essere in italiano: tu es, je suis au bureau. La forma con l'inversione, où es-tu ?, arriverà nella lezione 32.
+3. Tu travailles: «tu lavori». Il tu si usa con amici, famiglia e giovani, come in italiano. I verbi in -er hanno la -es finale in tu, che non si sente: travailles si dice tra*vay*, come travaille.
+4. Au bureau: «in ufficio». Au è à + le in una sola parola, come «al» in italiano; qui però l'italiano dice in e il francese dice à. Le bureau è l'ufficio, ma anche la scrivania: è la stessa parola del nostro burò. L'hai già visto nella lezione 6 (au régime), e la contrazione si spiega nella lezione 18.
+5. Il est neuf heures du soir: «sono le nove di sera». L'ora comincia sempre con il est, anche per l'una (il est une heure), mentre in italiano si dice sono le nove ma è l'una. Du soir è «di sera», per le ore del tardo pomeriggio e della sera. L'ora intera si spiega nella lezione 39.
+6. J'ai beaucoup de travail: «ho molto lavoro». J'ai è avoir alla forma io; lo vedrai intero nella lezione 14. Beaucoup de lo hai già visto nella lezione 3: in italiano molto lavoro non ha preposizione, mentre il francese vuole de. La ragione si spiega nella lezione 14.
+7. On entend: «si sente». On vale «noi» nel parlato, e in italiano si rende spesso con si; lo vedrai a fondo nella lezione 11. Con on il verbo ha la forma di il: on entend, come il entend. In italiano il verbo concorda con il plurale (si sentono dei bicchieri); in francese on entend resta uguale.
+
 ex1:
 - Allô, bonsoir !
   es: ¡Diga, buenas noches!
+  it: Pronto, buonasera!
 - Tu es au bureau ?
   es: ¿Estás en la oficina?
+  it: Sei in ufficio?
 - Tu travailles beaucoup.
   es: Trabajas mucho.
+  it: Lavori molto.
 - Il est neuf heures.
   es: Son las nueve.
+  it: Sono le nove.
 - Il y a du bruit.
   es: Hay ruido.
+  it: C'è del rumore.
 
 ex2:
 - Tu [es] où ?
   es: ¿Dónde estás?
+  it: Dove sei?
 - Je [suis] au bureau.
   es: Estoy en la oficina.
+  it: Sono in ufficio.
 - Tu [travailles] beaucoup.
   es: Trabajas mucho.
+  it: Lavori molto.
 - Il est [neuf] heures.
   es: Son las nueve.
+  it: Sono le nove.
 - J'ai beaucoup [de] travail.
   es: Tengo mucho trabajo.
+  it: Ho molto lavoro (dopo beaucoup va de).
 
 culture.es:
 En Francia, tú se usa con amigos y familia; vous, con desconocidos, dependientes, personas mayores y, a menudo, compañeros de trabajo. El paso al tú lo propone uno de los dos, y a veces se oye: on se tutoie ? (¿nos tuteamos?).
 
+culture.it:
+In Francia il tu si usa con amici e famiglia; il vous con sconosciuti, commessi, persone anziane e spesso anche tra colleghi. Il passaggio al tu lo propone una delle due persone, e a volte si sente la domanda: on se tutoie ? (ci diamo del tu?).
+
 == 10 A1
 numeral: Dixième leçon
 numeral.pron.es: di*zyèm* lë*soⁿ*
+numeral.pron.it: di*zyèm* lë*ssoⁿ*
 title: C'est mon frère
 title.es: Es mi hermano
+title.it: È mio fratello
 
 voices: f m f m f m
 dialogue:
 - C'est qui, le grand monsieur ?
   es: ¿Quién es el señor alto?
   pron.es: sè ki, lë graⁿ më*syø*?
+  it: Chi è il signore alto?
+  pron.it: sè ki, lë graⁿ më*ssyø*?
 - C'est mon frère.
   es: Es mi hermano.
   pron.es: sè moⁿ frè‣r.
+  it: È mio fratello.
+  pron.it: sè moⁿ frè‣r.
 - Et la dame à côté ?
   es: ¿Y la señora de al lado?
   pron.es: e la dam a ko*te*?
+  it: E la signora accanto?
+  pron.it: e la dam a ko*te*?
 - C'est sa femme. Ce sont ses enfants. Mes neveux.
   es: Es su mujer. Son sus hijos. Son mis sobrinos.
   pron.es: sè sa fam. së soⁿ sez‿aⁿ*faⁿ*. me në*vø*.
+  it: È sua moglie. Sono i suoi figli. Sono i miei nipoti.
+  pron.it: sè sa fam. së soⁿ sez‿aⁿ*faⁿ*. me në*vø*.
 - Et le petit chien ?
   es: ¿Y el perrito?
   pron.es: e lë pë*ti* shyèⁿ?
+  it: E il cagnolino?
+  pron.it: e lë pë*ti* sciyèⁿ?
 - Le chien ? Il n'est pas à nous... Il aime le gâteau.
   es: ¿El perro? No es nuestro... Le gusta el pastel.
   pron.es: lë shyèⁿ? il nè paz‿a nu... il èm lë ga*to*.
+  it: Il cane? Non è nostro... Gli piace la torta.
+  pron.it: lë sciyèⁿ? il nè paz‿a nu... il èm lë ga*to*.
 
 sounds.es:
 1. Femme se dice fam: la e final no suena, y la doble m se dice como una sola m.
 2. Chien se dice shyèⁿ: la ch suena sh, y ien se lee yèⁿ, con la vocal nasal.
 3. Ses enfants se dice sez‿aⁿ*faⁿ*: la s de ses suena z delante de vocal, como en la liaison de la lección 2.
+
+sounds.it:
+1. Femme si dice fam: la e finale non si sente, e la doppia m si dice come una m sola.
+2. Chien si dice sciyèⁿ: la ch suona sc, come in «sciarpa», e ien si legge yèⁿ, con la vocale nasale.
+3. Ses enfants si dice sez‿aⁿ*faⁿ*: la s di ses suona z davanti a vocale, come nella liaison della lezione 2.
 
 notes.es:
 1. Grand: «alto», referido a una persona. Va delante del nombre: le grand monsieur. Su femenino es grande, y ahí la d sí suena: grand se dice graⁿ, grande se dice graⁿd.
@@ -1099,64 +1204,105 @@ notes.es:
 6. Il n'est pas à nous: «no es nuestro». Ne ... pas van alrededor del verbo, y à nous es «nuestro»: à + pronombre sirve para decir de quién es algo.
 7. Il aime le gâteau: «le gusta el pastel». Aimer va con el artículo, como en la lección 5, en Vous aimez la France ?: il aime le gâteau.
 
+notes.it:
+1. Grand: «alto», riferito a una persona, e sta davanti al nome: le grand monsieur, il signore alto. Il femminile è grande, e la d si sente: grand si dice graⁿ, grande si dice graⁿd. In italiano grande non cambia tra maschile e femminile: qui sì.
+2. Mon frère: «mio fratello». Mon, ma, mes concordano con la cosa posseduta, non con il padrone, come suo e sua in italiano; il francese lo marca anche nel genere: sa femme, son frère, ses enfants. Il possessivo non vuole mai l'articolo: mon frère è «mio fratello», e con un parente al singolare anche l'italiano non lo mette; con il plurale sì: mes frères sono «i miei fratelli». Lo vedrai completo nella lezione 14.
+3. C'est qui ?: è la forma parlata di «chi è?», quella che si sente per strada. La risposta comincia con c'est: c'est mon frère, «è mio fratello».
+4. Ce sont ses enfants: «sono i suoi figli». Ce sont è il plurale di c'est, come in italiano è / sono: c'est per uno, ce sont per più.
+5. La femme: «la donna» e anche «la moglie»; in italiano sono due parole, qui il contesto decide. Per questo c'est sa femme è «è sua moglie».
+6. Il n'est pas à nous: «non è nostro». Ne ... pas: due parole intorno al verbo, dove l'italiano ha solo non. À nous dice di chi è qualcosa: il francese dice «è a noi», e in italiano basta il possessivo: è nostro.
+7. Il aime le gâteau: «gli piace la torta». Aimer vuole l'articolo, come nella lezione 5 (Vous aimez la France ?). In francese chi prova il piacere è il soggetto: il aime, «lui ama». In italiano è la cosa piaciuta a fare da soggetto: gli piace la torta.
+
 ex1:
 - Le grand monsieur, là-bas ?
   es: ¿El señor alto, allí?
+  it: Il signore alto, laggiù?
 - Il est à moi.
   es: Es mío.
+  it: È mio.
 - Le petit chien est à nous.
   es: El perrito es nuestro.
+  it: Il cagnolino è nostro.
 - Mes neveux sont là-bas.
   es: Mis sobrinos están allí.
+  it: I miei nipoti sono laggiù.
 - Il aime le café.
   es: Le gusta el café.
+  it: Gli piace il caffè.
 
 ex2:
 - Ce sont [mes] enfants.
   es: Son mis hijos.
+  it: Sono i miei figli.
 - C'est [mon] chien ?
   es: ¿Es mi perro?
+  it: È il mio cane?
 - Ce n'est pas [à] moi.
   es: No es mío.
+  it: Non è mio (à moi).
 - Il [aime] le pain.
   es: Le gusta el pan.
+  it: Gli piace il pane.
 - Le chien est [à] côté.
   es: El perro está al lado.
+  it: Il cane è accanto (à côté).
 
 culture.es:
 En Francia, una boda empieza casi siempre en la mairie, el ayuntamiento, ante el alcalde o su representante: es la única ceremonia que tiene efecto legal. La celebración religiosa, si la hay, puede venir después.
 
+culture.it:
+In Francia il matrimonio inizia quasi sempre alla mairie, il municipio, davanti al sindaco o a un suo rappresentante: è l'unica cerimonia con valore legale. La cerimonia religiosa, se c'è, può venire dopo. Da noi il matrimonio in chiesa può avere effetti civili, se viene trascritto.
+
 == 11 A1
 numeral: Onzième leçon
 numeral.pron.es: oⁿ*zyèm* lë*soⁿ*
+numeral.pron.it: oⁿ*zyèm* lë*ssoⁿ*
 title: On mange à quelle heure ?
 title.es: ¿A qué hora comemos?
+title.it: A che ora mangiamo?
 
 voices: f m f m f m
 dialogue:
 - On mange à quelle heure ?
   es: ¿A qué hora comemos?
   pron.es: oⁿ maⁿž a kèl œ‣r?
+  it: A che ora mangiamo?
+  pron.it: oⁿ maⁿž a kèl œ‣r?
 - À une heure.
   es: A la una.
   pron.es: a ün œ‣r.
+  it: All'una.
+  pron.it: a ün œ‣r.
 - Une heure ? J'ai faim !
   es: ¿A la una? ¡Tengo hambre!
   pron.es: ün œ‣r? že fèⁿ!
+  it: All'una? Ho fame!
+  pron.it: ün œ‣r? že fèⁿ!
 - Tu as toujours faim.
   es: Siempre tienes hambre.
   pron.es: tü a tu*žu‣r* fèⁿ.
+  it: Hai sempre fame.
+  pron.it: tü a tu*žu‣r* fèⁿ.
 - Qu'est-ce qu'on mange ?
   es: ¿Qué comemos?
   pron.es: kès koⁿ maⁿž?
+  it: Che mangiamo?
+  pron.it: kès koⁿ maⁿž?
 - Du poulet et des frites. Et pour le dessert, tu laves la vaisselle.
   es: Pollo y patatas fritas. Y de postre, lavas los platos.
   pron.es: dü pu*lè* e de frit. e pu‣r lë dè*sè‣r*, tü la‣v la vè*sèl*.
+  it: Pollo e patatine fritte. E per il dolce, lavi i piatti.
+  pron.it: dü pu*lè* e de frit. e pu‣r lë dè*ssè‣r*, tü la‣v la vè*ssèl*.
 
 sounds.es:
 1. La ss de dessert suena s sorda, como en «sol»: dessert se dice dè*sè‣r*.
 2. Mange, manges, mangent se dicen igual, maⁿž: la -e, la -es y la -ent finales no suenan. Mira la línea 🔈 de la primera frase: on mange se lee oⁿ maⁿž.
 3. Frites se dice frit: la s y la e finales no suenan, como en croissants (lección 6).
+
+sounds.it:
+1. La ss di dessert è s sorda, come nel «sole»: dessert si dice dè*ssè‣r*.
+2. Mange, manges, mangent si dicono uguali, maⁿž: la -e, la -es e la -ent finali non si sentono. Nella riga 🔈 della prima frase, on mange si legge oⁿ maⁿž.
+3. Frites si dice frit: la s e la e finali non si sentono, come in croissants (lezione 6).
 
 notes.es:
 1. On mange: on es el «nosotros» de la conversación; on mange significa «comemos». Como en la lección 9 con on entend, el verbo va en la forma de il.
@@ -1167,73 +1313,121 @@ notes.es:
 6. Qu'est-ce qu'on mange ?: «¿qué comemos?». Qu'est-ce que es la forma hablada de «¿qué?»; la pregunta con inversión se explica en la lección 32.
 7. Les verbes en -er: manger se conjuga je mange, tu manges, il mange, nous mangeons, vous mangez, ils mangent. Je, tu, il e ils se dicen igual, y nous mangeons (maⁿ*žoⁿ*) y vous mangez (maⁿ*že*) suenan distintas. Laver sigue el mismo modelo: tu laves, «tú lavas».
 
+notes.it:
+1. On mange: on è il «noi» della conversazione, e on mange vuol dire «mangiamo». Come nella lezione 9, con on il verbo ha la forma di il: on mange, come il mange.
+2. À quelle heure: «a che ora?». Quel si accorda con il nome: quelle è femminile perché heure è femminile. In italiano «che» non cambia per genere; in francese sì.
+3. Une heure: «l'una». In francese l'una è une heure, con l'articolo une, e le altre ore sono deux heures, trois heures..., senza articolo. In italiano le ore hanno l'articolo (l'una, le due). La spiegazione completa arriva nella lezione 39.
+4. J'ai faim: «ho fame». Come in italiano, la fame si ha: avoir faim, «avere fame». Tu as toujours faim è «hai sempre fame»; avoir si vede intero nella lezione 14.
+5. Toujours: «sempre». Sta dopo il verbo coniugato, come in italiano: tu as toujours faim, «hai sempre fame». Il suo altro senso, «ancora», arriva nella lezione 54.
+6. Qu'est-ce qu'on mange ?: «che mangiamo?». Qu'est-ce que è la forma parlata di «che cosa?». La domanda con inversione si spiega nella lezione 32.
+7. I verbi in -er: manger si coniuga je mange, tu manges, il mange, nous mangeons, vous mangez, ils mangent. Je, tu, il e ils si dicono allo stesso modo, maⁿž; nous mangeons (maⁿ*žoⁿ*) e vous mangez (maⁿ*že*) suonano diversi. Laver segue lo stesso modello: tu laves, «tu lavi».
+
 ex1:
 - Il est quelle heure ?
   es: ¿Qué hora es?
+  it: Che ore sono?
 - On mange du poulet.
   es: Comemos pollo.
+  it: Mangiamo del pollo.
 - Pas de frites, ce soir.
   es: Nada de patatas fritas esta noche.
+  it: Niente patatine fritte, stasera.
 - Ce soir, on mange.
   es: Esta noche comemos.
+  it: Stasera mangiamo.
 - Il y a du poulet ?
   es: ¿Hay pollo?
+  it: C'è del pollo?
 
 ex2:
 - On [mange] à une heure.
   es: Comemos a la una.
+  it: Mangiamo all'una.
 - Ce soir, on [mange] des frites.
   es: Esta noche comemos patatas fritas.
+  it: Stasera mangiamo delle patatine fritte.
 - Tu [as] faim ?
   es: ¿Tienes hambre?
+  it: Hai fame?
 - Du [poulet] pour ce soir.
   es: Pollo para esta noche.
+  it: Pollo per stasera.
 - À [quelle] heure ?
   es: ¿A qué hora?
+  it: A che ora?
 
 culture.es:
 Los franceses tienen tres comidas con nombre propio: le petit-déjeuner por la mañana, le déjeuner a mediodía y le dîner por la noche. El déjeuner del domingo suele ser una comida familiar larga. Los horarios son algo más tempranos que en España: el almuerzo suele ser hacia las doce y media o la una, y la cena, hacia las ocho.
 
+culture.it:
+I francesi hanno tre pasti con un nome proprio: le petit-déjeuner la mattina, le déjeuner a mezzogiorno e le dîner la sera. Il déjeuner della domenica è spesso un pranzo lungo, in famiglia. Gli orari sono simili ai nostri, a volte appena più anticipati: il pranzo verso le dodici e mezza o l'una, la cena verso le otto.
+
 aside.es:
 Ya llevas dos semanas. No intentes recordarlo todo: lo que hoy no recuerdes volverá en las lecciones que vienen.
+
+aside.it:
+Ormai sono due settimane che studi. Non cercare di ricordare tutto: quello che oggi non ricordi tornerà nelle lezioni che seguono.
 
 == 12 A1
 numeral: Douzième leçon
 numeral.pron.es: du*zyèm* lë*soⁿ*
+numeral.pron.it: du*zyèm* lë*ssoⁿ*
 title: Pas de lait ?
 title.es: ¿No hay leche?
+title.it: Non c'è latte?
 
 voices: f m f m f m f m
 dialogue:
 - Il y a du lait ?
   es: ¿Hay leche?
   pron.es: il ya dü lè?
+  it: C'è del latte?
+  pron.it: il ya dü lè?
 - Non, il n'y a pas de lait. Pas de beurre non plus.
   es: No, no hay leche. Tampoco hay mantequilla.
   pron.es: noⁿ, il ni a pa dë lè. pa dë bœ‣r noⁿ plü.
+  it: No, non c'è latte. Neanche burro.
+  pron.it: noⁿ, il ni a pa dë lè. pa dë bœ‣r noⁿ plü.
 - Des œufs ?
   es: ¿Huevos?
   pron.es: dez‿ø?
+  it: Uova?
+  pron.it: dez‿ø?
 - Deux œufs.
   es: Dos huevos.
   pron.es: døz‿ø.
+  it: Due uova.
+  pron.it: døz‿ø.
 - Et de la farine ?
   es: ¿Y harina?
   pron.es: e dë la fa*rin*?
+  it: E farina?
+  pron.it: e dë la fa*rin*?
 - Un peu. Bon, pas de crêpes ce soir.
   es: Un poco. Bueno, esta noche no hay crepes.
   pron.es: œⁿ pø. boⁿ, pa dë krè‣p së sua‣r.
+  it: Un po'. Va bene, niente crêpe stasera.
+  pron.it: œⁿ pø. boⁿ, pa dë krè‣p së sua‣r.
 - Mais si ! Je vais au supermarché...
   es: ¡Pero sí! Voy al supermercado...
   pron.es: mè si! žë vè o süpèrmar*she*...
+  it: Ma sì! Vado al supermercato...
+  pron.it: mè si! žë vè o süpèrmar*sce*...
 - Tu as de l'argent ?
   es: ¿Tienes dinero?
   pron.es: tü a dë lar*žaⁿ*?
+  it: Hai dei soldi?
+  pron.it: tü a dë lar*žaⁿ*?
 
 sounds.es:
 1. Œuf se dice œf, con la f final que suena; œufs, en plural, se dice ø: ni la f ni la s se oyen.
 2. Crêpe se dice krè‣p: la ê suena è larga, y la -e final no suena.
 3. Lait se dice lè: la ai suena è y la t final no suena, como en la lección 1 con plaît.
+
+sounds.it:
+1. Œuf si dice œf, con la f finale che si sente; œufs, al plurale, si dice ø: né la f né la s si sentono.
+2. Crêpe si dice krè‣p: la ê suona una è lunga, e la -e finale non si sente.
+3. Lait si dice lè: ai suona è, e la t finale non si sente, come in plaît (lezione 1).
 
 notes.es:
 1. Il y a du lait: «¿hay leche?». Du lait es «leche» en una cantidad sin contar. El francés pone du (de + le) donde el español no pone nada; el partitivo se explica en la lección 14.
@@ -1244,70 +1438,115 @@ notes.es:
 6. Je vais au supermarché: «voy al supermercado». Je vais es el verbo aller, «ir», en la forma yo; se explica en la lección 18, y au es à + le, ya visto en la lección 6.
 7. Tu as de l'argent ?: «¿tienes dinero?». L'argent es el dinero; la plata, el metal, también se dice argent. De l' se usa delante de vocal, como du o de la, y el resto de el partitivo se explica en la lección 14.
 
+notes.it:
+1. Il y a du lait: «c'è del latte?». Du lait è «del latte», cioè il latte in una quantità non contata. Il partitivo (du è de + le) è obbligatorio dove l'italiano può farne a meno: je bois du café, «bevo caffè» o «bevo del caffè». Si spiega a fondo nella lezione 14.
+2. Il n'y a pas de lait: «non c'è latte». Ne ... pas: due parole intorno al verbo, dove l'italiano ha solo non; il ne resta davanti a y. Dopo la negazione, du, de la e des diventano de: pas de lait, come pas de gâteaux (lezione 6).
+3. Pas de beurre non plus: «neanche burro». Non plus va nelle frasi negative; in quelle affermative si dice aussi, «anche», come nella lezione 6.
+4. Des œufs: «uova». L'œuf è l'uovo ed è maschile, come le lait: un œuf, deux œufs. In italiano il plurale è femminile (le uova); in francese œufs resta maschile.
+5. Un peu de farine: «un po' di farina». Un peu è «un po'», come nella lezione 3 (un peu fatigué); davanti a un nome vuole de, come in italiano «un po' di».
+6. Je vais au supermarché: «vado al supermercato». Je vais è il verbo aller, «andare», alla forma io; si spiega nella lezione 18. Au è à + le, come «al» in italiano: l'hai già visto nella lezione 6.
+7. Tu as de l'argent ?: «hai dei soldi?». L'argent è il denaro; la stessa parola vale anche per il metallo, «l'argento». De l' si usa davanti a vocale, come du e de la; il resto del partitivo si spiega nella lezione 14.
+
 ex1:
 - Il n'y a pas de beurre.
   es: No hay mantequilla.
+  it: Non c'è burro.
 - Je vais à Paris.
   es: Voy a París.
+  it: Vado a Parigi.
 - Il y a des crêpes.
   es: Hay crêpes.
+  it: Ci sono delle crêpe.
 - Pas de lait, mais des œufs.
   es: No hay leche, pero hay huevos.
+  it: Niente latte, ma uova.
 - Tu as du beurre ?
   es: ¿Tienes mantequilla?
+  it: Hai del burro?
 
 ex2:
 - Il [y] a des œufs ce soir.
   es: Hay huevos esta noche.
+  it: Stasera ci sono uova (il y a).
 - Un [peu] de farine.
   es: Un poco de harina.
+  it: Un po' di farina.
 - Des crêpes [pour] ce soir.
   es: Crêpes para esta noche.
+  it: Crêpe per stasera.
 - Je [vais] au supermarché.
   es: Voy al supermercado.
+  it: Vado al supermercato.
 - Tu [as] de l'argent ?
   es: ¿Tienes dinero?
+  it: Hai dei soldi?
 
 culture.es:
 El 2 de febrero es la Chandeleur, el día de las crêpes en Francia, y muchas familias las hacen en casa. Se dice que dar la vuelta a la crêpe con una moneda en la mano trae suerte.
 
+culture.it:
+Il 2 febbraio, che da noi è la Candelora, in Francia è la Chandeleur, il giorno delle crêpe, e molte famiglie le fanno in casa. Si dice che girare la crêpe con una moneta in mano porti fortuna.
+
 == 13 A1
 numeral: Treizième leçon
 numeral.pron.es: trè*zyèm* lë*soⁿ*
+numeral.pron.it: trè*zyèm* lë*ssoⁿ*
 title: C'est un bon restaurant
 title.es: Es un buen restaurante
+title.it: È un buon ristorante
 
 voices: f m f m f m f m
 dialogue:
 - Tu connais le restaurant en face ?
   es: ¿Conoces el restaurante de enfrente?
   pron.es: tü kO*nè* lë rèsto*raⁿ* aⁿ fas?
+  it: Conosci il ristorante di fronte?
+  pron.it: tü kO*nè* lë rèsto*raⁿ* aⁿ fas?
 - Oui, c'est un bon restaurant.
   es: Sí, es un buen restaurante.
   pron.es: ui, sèt‿œⁿ boⁿ rèsto*raⁿ*.
+  it: Sì, è un buon ristorante.
+  pron.it: ui, sèt‿œⁿ boⁿ rèsto*raⁿ*.
 - Il est cher ?
   es: ¿Es caro?
   pron.es: il è shè‣r?
+  it: È caro?
+  pron.it: il è scè‣r?
 - Il est assez cher. Mais le chef est très bon.
   es: Es bastante caro. Pero el jefe de cocina es muy bueno.
   pron.es: il èt‿a*se* shè‣r. mè lë shèf è trè boⁿ.
+  it: È abbastanza caro. Ma lo chef è molto buono.
+  pron.it: il èt‿a*sse* scè‣r. mè lë scèf è trè boⁿ.
 - Il est français ?
   es: ¿Es francés?
   pron.es: il è fraⁿ*sè*?
+  it: È francese?
+  pron.it: il è fraⁿ*sè*?
 - Non, il est italien.
   es: No, es italiano.
   pron.es: noⁿ, il èt‿ita*lyèⁿ*.
+  it: No, è italiano.
+  pron.it: noⁿ, il èt‿ita*lyèⁿ*.
 - Et la cuisine ?
   es: ¿Y la cocina?
   pron.es: e la küi*zin*?
+  it: E la cucina?
+  pron.it: e la küi*zin*?
 - La cuisine est japonaise.
   es: La cocina es japonesa.
   pron.es: la küi*zin* è žapo*nè‣z*.
+  it: La cucina è giapponese.
+  pron.it: la küi*zin* è žapo*nè‣z*.
 
 sounds.es:
 1. Italien se dice ita*lyèⁿ*: la vocal es nasal y la n no suena, como en bien (lección 3).
 2. Italienne se dice ita*lyèn*: delante de la -ne la vocal deja de ser nasal y la n sí se oye.
 3. Japonaise se dice žapo*nè‣z*: la j suena ž y la s entre vocales suena z, como en française (lección 2).
+
+sounds.it:
+1. Italien si dice ita*lyèⁿ*: la vocale è nasale e la n non si sente, come in bien (lezione 3).
+2. Italienne si dice ita*lyèn*: davanti alla -ne la vocale non è più nasale, e la n si sente.
+3. Japonaise si dice žapo*nè‣z*: la j suona ž e la s tra due vocali suona z, come in française (lezione 2).
 
 notes.es:
 1. Tu connais: «tú conoces». Connaître es conocer a una persona o a un lugar; lo verás a fondo en la lección 33.
@@ -1319,39 +1558,64 @@ notes.es:
 7. Le chef: «el jefe de cocina». En un restaurante es quien dirige la cocina; en francés, la palabra también sirve para «jefe» en general.
 8. La cuisine: «la cocina», tanto el lugar donde se cocina como la comida que se sirve. Con la misma palabra en francés, el contexto dice cuál de los dos.
 
+notes.it:
+1. Tu connais: «tu conosci». Connaître vuol dire conoscere una persona o un luogo. Come in italiano, conoscere vale per persone e luoghi, sapere per le cose; in francese sono connaître e savoir. Lo vedrai a fondo nella lezione 33.
+2. Le restaurant en face: «il ristorante di fronte». Da solo, en face non vuole de; con un nome si dice en face de, come «di fronte a» in italiano.
+3. C'est un bon restaurant: c'est vuole il nome con il suo articolo, «è un buon ristorante». Bon sta davanti al nome, come buon in italiano.
+4. Il est cher: il est vuole un aggettivo, che viene dopo il verbo: «è caro». Il est français: le nazionalità si scrivono con la minuscola, come in italiano.
+5. Il est assez cher. Le chef est très bon: assez «abbastanza» e très «molto» stanno davanti all'aggettivo, come in italiano. Beaucoup, invece, non va con un aggettivo: va con un verbo o con de, come nella lezione 3.
+6. Italien, japonaise: gli aggettivi di nazionalità cambiano al femminile come in italiano: italien, italienne; japonais, japonaise.
+7. Le chef: lo chef, chi dirige la cucina di un ristorante. In francese la parola ha anche il senso generale di «capo».
+8. La cuisine: «la cucina», sia il luogo dove si cucina sia il cibo servito. In francese è la stessa parola: il contesto dice quale dei due, come in italiano.
+
 ex1:
 - Le restaurant est en face de la gare.
   es: El restaurante está enfrente de la estación.
+  it: Il ristorante è di fronte alla stazione.
 - C'est une cuisine japonaise.
   es: Es una cocina japonesa.
+  it: È una cucina giapponese.
 - Il est très cher, ce restaurant ?
   es: ¿Es muy caro este restaurante?
+  it: È molto caro, questo ristorante?
 - Le chef est assez bon.
   es: El jefe de cocina es bastante bueno.
+  it: Lo chef è abbastanza buono.
 - Le chef est italien.
   es: El jefe de cocina es italiano.
+  it: Lo chef è italiano.
 
 ex2:
 - C'est [un] bon chef.
   es: Es un buen jefe de cocina.
+  it: È un buon chef.
 - Il est [très] bon.
   es: Es muy bueno.
+  it: È molto buono.
 - Tu [connais] la gare ?
   es: ¿Conoces la estación?
+  it: Conosci la stazione?
 - Il est [assez] cher.
   es: Es bastante caro.
+  it: È abbastanza caro.
 - La cuisine est [japonaise].
   es: La cocina es japonesa.
+  it: La cucina è giapponese.
 
 culture.es:
 A mediodía, muchos restaurantes franceses ofrecen una formule o un menu du jour: un menú fijo a precio fijo, con entrée y plat, o con plat y dessert. Suele ser una manera sencilla de comer bien a buen precio.
+
+culture.it:
+A mezzogiorno molti ristoranti francesi offrono una formule o un menu du jour: un menù fisso a prezzo fisso, con antipasto e piatto principale, oppure piatto principale e dolce. Anche in Italia a pranzo si trova spesso il menù del giorno, ma in Francia è molto diffuso. Di solito è un modo semplice di mangiare bene e a buon prezzo.
 
 == 14 A1
 kind: revision
 numeral: Quatorzième leçon
 numeral.pron.es: katOr*zyèm* lë*soⁿ*
+numeral.pron.it: katOr*zyèm* lë*ssoⁿ*
 title: Révision
 title.es: Repaso
+title.it: Ripasso
 
 voices: f m f m f m f m f m f
 dialogue:
@@ -1359,46 +1623,68 @@ dialogue:
   es: Buenos días, señor. ¿Tiene huevos?
   pron.es: boⁿ*žu‣r*, më*syø*. vuz‿a*ve* dez‿ø?
   refs: 1 2 8 12
+  it: Buongiorno, signore. Ha delle uova?
+  pron.it: boⁿ*žu‣r*, më*ssyø*. vuz‿a*ve* dez‿ø?
 - Oui, madame. Et avec ça ?
   es: Sí, señora. ¿Algo más?
   pron.es: ui, ma*dam*. e a*vèk* sa?
   refs: 1 3 6
+  it: Sì, signora. Altro?
+  pron.it: ui, ma*dam*. e a*vèk* sa?
 - Du lait, et de la farine.
   es: Leche y harina.
   pron.es: dü lè, e dë la fa*rin*.
   refs: 12
+  it: Del latte, e della farina.
+  pron.it: dü lè, e dë la fa*rin*.
 - Vous êtes chef ?
   es: ¿Es usted chef?
   pron.es: vuz‿è‣t shèf?
   refs: 2 13
+  it: Lei è chef?
+  pron.it: vuz‿è‣t scèf?
 - Non, je ne suis pas chef. C'est pour des crêpes.
   es: No, no soy chef. Es para unas crepes.
   pron.es: noⁿ, žë në süi pa shèf. sè pu‣r de krè‣p.
   refs: 2 4 8 12 13
+  it: No, non sono chef. È per delle crêpe.
+  pron.it: noⁿ, žë në süi pa scèf. sè pu‣r de krè‣p.
 - Des crêpes ? Pour une personne ?
   es: ¿Crepes? ¿Para una persona?
   pron.es: de krè‣p? pu‣r ün pèr*sOn*?
   refs: 8 12
+  it: Crêpe? Per una persona?
+  pron.it: de krè‣p? pu‣r ün pèr*sOn*?
 - Non, pour mon frère.
   es: No, para mi hermano.
   pron.es: noⁿ, pu‣r moⁿ frè‣r.
   refs: 8 10
+  it: No, per mio fratello.
+  pron.it: noⁿ, pu‣r moⁿ frè‣r.
 - Il est au régime ?
   es: ¿Está a dieta?
   pron.es: il èt‿o re*žim*?
   refs: 6 13
+  it: È a dieta?
+  pron.it: il èt‿o re*žim*?
 - Oui, il est au régime.
   es: Sí, está a dieta.
   pron.es: ui, il èt‿o re*žim*.
   refs: 1 6 13
+  it: Sì, è a dieta.
+  pron.it: ui, il èt‿o re*žim*.
 - Et des crêpes pour vous ?
   es: ¿Y crepes para usted?
   pron.es: e de krè‣p pu‣r vu?
   refs: 1 2 8 12
+  it: E crêpe per Lei?
+  pron.it: e de krè‣p pu‣r vu?
 - Pour moi, oui. Je ne suis pas au régime.
   es: Para mí, sí. Yo no estoy a dieta.
   pron.es: pu‣r mua, ui. žë në süi paz‿o re*žim*.
   refs: 2 4 6 8
+  it: Per me sì. Io non sono a dieta.
+  pron.it: pu‣r mua, ui. žë në süi paz‿o re*žim*.
 
 notes.es:
 Aquí no hay nada que aprender de memoria. Las dudas son normales: cada punto vuelve en las lecciones que vienen, y lo importante es entenderse, no decirlo perfecto a la primera.
@@ -1480,6 +1766,86 @@ Vous sirve también para «vosotros» y «ustedes». Con cada persona, usa siemp
 onze, douze, treize, quatorze, quinze, seize, dix-sept, dix-huit, dix-neuf, vingt. Dix-sept, dix-huit y dix-neuf (17, 18 y 19) se forman con dix y van con guion.
 
 Con esto has repasado la semana: lo que falte vendrá solo al escucharlo en las lecciones siguientes.
+
+notes.it:
+Qui non c'è nulla da imparare a memoria. I dubbi sono normali: ogni punto torna nelle lezioni che seguono, e l'importante è capirsi, non dirlo perfetto subito.
+1. Avoir, «avere» (lezioni 8, 9, 11 e 12)
+
+| Pronome | Forma | In italiano | Esempio |
+|---|---|---|---|
+| je | ai | ho | j'ai beaucoup de travail (lezione 9) |
+| tu | as | hai | tu as toujours faim (lezione 11) |
+| il / elle / on | a | ha | il y a une salle de bains (lezione 8) |
+| nous | avons | abbiamo | — |
+| vous | avez | ha (Lei), avete (voi) | vous avez une chambre (lezione 8) |
+| ils / elles | ont | hanno | — |
+
+Il y a è «c'è» o «ci sono», con una cosa o con più: il y a une salle de bains (lezione 8). La forma negativa è il n'y a pas de: il n'y a pas de lait (lezione 12). Nella pronuncia, j'ai si dice že, e tu as, con la s muta, si dice tü a.
+
+2. I verbi in -er (lezione 11)
+
+| Pronome | Forma | In italiano |
+|---|---|---|
+| je | mange | mangio |
+| tu | manges | mangi |
+| il / on | mange | mangia / mangiamo (nel parlato) |
+| nous | mangeons | mangiamo |
+| vous | mangez | mangiate (voi), mangia (Lei) |
+| ils / elles | mangent | mangiano |
+
+Je, tu, il e ils si dicono uguali, maⁿž. Parler («parlare») e laver («lavare») seguono lo stesso modello. Le uniche forme che si sentono diverse sono nous mangeons e vous mangez.
+
+3. I possessivi (lezione 10)
+
+| Forma maschile | Forma femminile | Plurale | Esempio |
+|---|---|---|---|
+| mon | ma | mes | mon frère, mes neveux (lezione 10) |
+| ton | ta | tes | — |
+| son | sa | ses | sa femme, ses enfants (lezione 10) |
+| notre | notre | nos | — |
+| votre | votre | vos | — |
+| leur | leur | leurs | — |
+
+Come in italiano, il possessivo concorda con la cosa posseduta, non con il padrone: son frère è «suo fratello», sa femme è «sua moglie». A differenza dell'italiano, non ha mai l'articolo: mes neveux sono «i miei nipoti». Davanti a vocale si usa la forma maschile, anche se il nome è femminile: mon amie, «mia amica».
+
+4. Il partitivo: du, de la, de l', des (lezioni 3, 6 e 12)
+
+| Forma | Uso | Esempio |
+|---|---|---|
+| du | maschile, una quantità non contata | du lait (lezione 12) |
+| de la | femminile, una quantità non contata | de la farine (lezione 12) |
+| de l' | davanti a vocale | de l'argent (lezione 12) |
+| des | plurale | des croissants (lezione 6) |
+| de | dopo una negazione | pas de lait (lezione 12); pas de gâteaux (lezione 6) |
+| de | dopo una quantità | beaucoup de travail (lezione 3); un peu de farine (lezione 12) |
+
+L'italiano ha anche il partitivo (del, della, dei), ma lo usa meno: «c'è latte?» si dice senza articolo, e il francese invece il y a du lait. Cambia la preposizione: dopo una negazione o una quantità, du, de la e des diventano de.
+
+5. C'est o il est (lezioni 10 e 13)
+
+| Forma | Uso | Esempio |
+|---|---|---|
+| c'est | con un nome e il suo articolo o possessivo | c'est mon frère (lezione 10); c'est un bon restaurant (lezione 13) |
+| ce sont | plurale con un nome | ce sont ses enfants (lezione 10) |
+| il est | con un aggettivo | il est cher (lezione 13) |
+| il est | con una nazionalità, in minuscola | il est italien (lezione 13) |
+
+Così si distingue: c'est un bon restaurant è «è un buon ristorante», e il est cher è «è caro». In italiano il verbo è uno solo; in francese cambia la forma.
+
+6. Tu e vous (lezioni 2, 8, 9 e 13)
+
+| Forma | Uso | Esempio |
+|---|---|---|
+| tu | amici, famiglia, giovani | tu es où ? (lezione 9); tu connais (lezione 13) |
+| vous | sconosciuti, commessi, persone anziane, spesso colleghi | vous êtes espagnol (lezione 2); vous avez une chambre (lezione 8) |
+
+Vous vale anche per «voi», rivolto a più persone. Con ogni persona usa sempre la stessa forma per tutta la conversazione.
+
+7. I numeri dall'11 al 20
+
+onze, douze, treize, quatorze, quinze, seize, dix-sept, dix-huit, dix-neuf, vingt. Dix-sept, dix-huit e dix-neuf (17, 18 e 19) si formano con dix e vanno con il trattino.
+
+Con questo hai ripassato la settimana: quello che manca arriverà da solo, ascoltandolo nelle lezioni successive.
 
 == 15 A1
 numeral: Quinzième leçon
