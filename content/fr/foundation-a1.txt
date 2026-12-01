@@ -1850,37 +1850,58 @@ Con questo hai ripassato la settimana: quello che manca arriverà da solo, ascol
 == 15 A1
 numeral: Quinzième leçon
 numeral.pron.es: kèⁿ*zyèm* lë*soⁿ*
+numeral.pron.it: kèⁿ*zyèm* lë*ssoⁿ*
 title: Allô ?
 title.es: ¿Diga?
+title.it: Pronto?
 
 voices: f m f m f m f
 dialogue:
 - Allô ? Bonjour, je voudrais parler à monsieur Durand.
   es: ¿Diga? Buenos días, quisiera hablar con el señor Durand.
   pron.es: a*lo*? boⁿ*žu‣r*, žë vu*drè* par*le* a më*syø* dü*raⁿ*.
+  it: Pronto? Buongiorno, vorrei parlare con il signor Durand.
+  pron.it: a*lo*? boⁿ*žu‣r*, žë vu*drè* par*le* a më*ssyø* dü*raⁿ*.
 - Il n'est pas là. C'est de la part de qui ?
   es: No está. ¿De parte de quién?
   pron.es: il nè pa la. sè dë la pa‣r dë ki?
+  it: Non c'è. Da parte di chi?
+  pron.it: il nè pa la. sè dë la pa‣r dë ki?
 - De madame Roux. Il rentre à quelle heure ?
   es: De la señora Roux. ¿A qué hora vuelve a casa?
   pron.es: dë ma*dam* ru. il raⁿtr a kèl œ‣r?
+  it: Da parte della signora Roux. A che ora rientra?
+  pron.it: dë ma*dam* ru. il raⁿtr a kèl œ‣r?
 - Je ne sais pas.
   es: No lo sé.
   pron.es: žë në sè pa.
+  it: Non lo so.
+  pron.it: žë në sè pa.
 - Vous êtes son frère ?
   es: ¿Es usted su hermano?
   pron.es: vuz‿è‣t soⁿ frè‣r?
+  it: Lei è suo fratello?
+  pron.it: vuz‿è‣t soⁿ frè‣r?
 - Non, je suis le plombier.
   es: No, soy el fontanero.
   pron.es: noⁿ, žë süi lë ploⁿ*bye*.
+  it: No, sono l'idraulico.
+  pron.it: noⁿ, žë süi lë ploⁿ*bye*.
 - Le plombier ? Alors je rappelle demain.
   es: ¿El fontanero? Pues llamo mañana.
   pron.es: lë ploⁿ*bye*? a*lO‣r* žë ra*pèl* dë*mèⁿ*.
+  it: L'idraulico? Allora richiamo domani.
+  pron.it: lë ploⁿ*bye*? a*lO‣r* žë ra*pèl* dë*mèⁿ*.
 
 sounds.es:
 1. La r de rentrer se dice al fondo de la garganta, nunca con la punta de la lengua, y la -er final sí suena e: rentrer → raⁿ*tre*.
-2. La b de plombier no suena, y la mb se convierte en una n nasal: plombier → ploⁿ*bye*. Compáralo con bon (lección 1): la vocal es nasal y la n no se oye.
+2. La m de plombier no suena: la o se vuelve nasal, como en bon (lección 1), pero la b sí se oye: plombier → ploⁿ*bye*.
 3. Demain termina en -ain, que se dice èⁿ como en pain (lección 6): dë*mèⁿ*. Es una vocal nasal, no una e seguida de n.
+
+sounds.it:
+1. La r di rentrer si dice in gola, come la r moscia, mai con la punta della lingua. Nei verbi in -er la r finale non si sente, ma la e sì: rentrer si legge raⁿ*tre*.
+2. La m di plombier non si pronuncia: la o diventa nasale, come in bon (lezione 1), ma la b si sente: plombier si legge ploⁿ*bye*.
+3. Demain finisce in -ain, che si dice èⁿ come in pain (lezione 6): dë*mèⁿ*. È una vocale nasale, non una e seguita da una n.
 
 notes.es:
 1. Allô: ya lo viste en la lección 9, al contestar el teléfono. Es la forma de decir «¿diga?» en Francia, y solo se dice por teléfono.
@@ -1892,69 +1913,114 @@ notes.es:
 7. Vous êtes son frère ?: «¿es usted su hermano?». Son es «su», como sa femme en la lección 10, y aquí se usa para preguntar si quien contesta es de la familia.
 8. Le plombier: «el fontanero». Es masculino, y por eso va con le. Alors es «entonces, pues», y rappeler es volver a llamar: el prefijo re- indica que la acción se repite, como en re-llamar.
 
+notes.it:
+1. Allô: l'hai già visto nella lezione 9. Si dice solo al telefono, come il nostro «pronto».
+2. Je voudrais parler à monsieur Durand: «vorrei parlare con il signor Durand». Je voudrais è la forma di cortesia di vouloir, «volere» (lezione 27): in italiano è il vorrei. La rivedrai nella lezione 30, e la tabella completa arriva nella lezione 91. Parler vuole à davanti alla persona: parler à monsieur Durand è «parlare con il signor Durand». Il de serve per l'argomento: parler de Paris, «parlare di Parigi».
+3. Il n'est pas là: «non c'è». Être là, «essere lì», in italiano si dice «esserci», e si usa per una persona che non è al suo posto. Ne ... pas va attorno al verbo, come nella lezione 4.
+4. C'est de la part de qui ?: «da parte di chi?». È la frase che si usa al telefono per chiedere chi chiama. Qui è «chi», come in c'est qui ? (lezione 10). Qui francese e italiano vanno d'accordo: anche in italiano si dice «da parte di chi?».
+5. Il rentre à quelle heure ?: «a che ora rientra?». Rentrer vuol dire «rientrare», tornare a casa o al proprio posto, e non è entrer, che significa «entrare». Quelle heure l'hai visto nella lezione 11.
+6. Je ne sais pas: «non lo so». Sais è la forma di io di savoir, «sapere»; il verbo intero arriva nella lezione 19. In italiano diciamo «non lo so», con il lo; in francese je ne sais pas non ha nessun pronome da aggiungere.
+7. Vous êtes son frère ?: «è suo fratello?». Son è «suo»: come in italiano concorda con la cosa posseduta, son frère, «suo fratello», e sa femme, «sua moglie», nella lezione 10. Serve qui per chiedere se chi risponde è della famiglia.
+8. Le plombier: «l'idraulico». È maschile, quindi vuole le. Alors vuol dire «allora», e rappeler è «richiamare»: il prefisso re- indica che l'azione si ripete, come il ri- di «richiamare».
+
 ex1:
 - Je voudrais parler à madame Roux.
   es: Quisiera hablar con la señora Roux.
+  it: Vorrei parlare con la signora Roux.
 - Il rentre demain, monsieur ?
   es: ¿Vuelve mañana, señor?
+  it: Rientra domani, signore?
 - Je ne sais pas, madame.
   es: No lo sé, señora.
+  it: Non lo so, signora.
 - Vous êtes le plombier ?
   es: ¿Es usted el fontanero?
+  it: Lei è l'idraulico?
 - Je suis la femme de monsieur Durand.
   es: Soy la mujer del señor Durand.
+  it: Sono la moglie del signor Durand.
 
 ex2:
 - Je [voudrais] parler à monsieur Durand.
   es: Quisiera hablar con el señor Durand.
+  it: Vorrei parlare con il signor Durand.
 - Il n'est [pas] là.
   es: No está.
+  it: Non c'è.
 - C'est de la [part] de qui ?
   es: ¿De parte de quién?
+  it: Da parte di chi?
 - Je [rappelle] demain.
   es: Vuelvo a llamar mañana.
+  it: Richiamo domani.
 - Je ne [sais] pas.
   es: No lo sé.
+  it: Non lo so.
 
 culture.es:
 Al teléfono, los números franceses se dicen por parejas de cifras, no una a una. Los móviles empiezan siempre por 06 o 07, y los teléfonos de casa empiezan por otras cifras.
 
+culture.it:
+In Francia i numeri di telefono hanno dieci cifre e si dicono a coppie, non una per una. I cellulari cominciano sempre per 06 o 07, mentre i telefoni fissi hanno altre cifre iniziali (per esempio 01 a Parigi). In Italia i cellulari cominciano per 3 e i fissi per 0.
+
 == 16 A1
 numeral: Seizième leçon
 numeral.pron.es: sè*zyèm* lë*soⁿ*
+numeral.pron.it: sè*zyèm* lë*ssoⁿ*
 title: J'attends le bus
 title.es: Espero el autobús
+title.it: Aspetto l'autobus
 
 voices: f m f m f m f m
 dialogue:
 - Vous attendez le trente-huit ?
   es: ¿Espera usted el treinta y ocho?
   pron.es: vuz‿ataⁿ*de* lë traⁿ*tüit*?
+  it: Aspetta il trentotto?
+  pron.it: vuz‿ataⁿ*de* lë traⁿ*tüit*?
 - Oui, j'attends depuis vingt minutes.
   es: Sí, llevo veinte minutos esperando (espero desde hace veinte minutos).
   pron.es: ui, ža*taⁿ* dë*püi* vèⁿ mi*nüt*.
+  it: Sì, aspetto da venti minuti.
+  pron.it: ui, ža*taⁿ* dë*püi* vèⁿ mi*nüt*.
 - Il passe toutes les dix minutes, normalement.
   es: Pasa cada diez minutos, normalmente.
   pron.es: il pas tut le di mi*nüt*, nOrmal*maⁿ*.
+  it: Passa ogni dieci minuti, normalmente.
+  pron.it: il pas tut le di mi*nüt*, nOrmal*maⁿ*.
 - Normalement, oui.
   es: Normalmente, sí.
   pron.es: nOrmal*maⁿ*, ui.
+  it: Normalmente, sì.
+  pron.it: nOrmal*maⁿ*, ui.
 - Vous prenez le bus tous les jours ?
   es: ¿Coge usted el autobús todos los días?
   pron.es: vu prë*ne* lë büs tu le žu‣r?
+  it: Prende l'autobus tutti i giorni?
+  pron.it: vu prë*ne* lë büs tus le žu‣r?
 - Tous les jours.
   es: Todos los días.
   pron.es: tu le žu‣r.
+  it: Tutti i giorni.
+  pron.it: tus le žu‣r.
 - Et il arrive à l'heure ?
   es: ¿Y llega a tiempo?
   pron.es: e il a*ri‣v* a lœ‣r?
+  it: E arriva in orario?
+  pron.it: e il a*ri‣v* a lœ‣r?
 - Je ne sais pas : il n'arrive jamais.
   es: No lo sé: nunca llega.
   pron.es: žë në sè pa: il na*ri‣v* ža*mè*.
+  it: Non lo so: non arriva mai.
+  pron.it: žë në sè pa: il na*ri‣v* ža*mè*.
 
 sounds.es:
 1. Attends se dice a*taⁿ*, sin la -s final; attendent, la forma de ellos, se dice a*taⁿd*: aquí la -d sí se oye, y es lo que distingue el plural del singular, que no lleva d.
 2. Vingt minutes se dice vèⁿ, sin la t, porque la t de vingt no suena delante de consonante. Se oye solo cuando la palabra siguiente empieza por vocal, como en vingt‿et un (lección 20).
+
+sounds.it:
+1. Attends si dice a*taⁿ*, senza la -s finale. Attendent, la forma di ils, si dice a*taⁿd*: qui la d si sente, ed è ciò che distingue il plurale dal singolare, che non la porta.
+2. Vingt minutes si dice vèⁿ: la t di vingt non si sente davanti a consonante, e si sente solo se la parola dopo comincia per vocale, come in vingt et un (lezione 20).
 
 notes.es:
 1. Vous attendez le trente-huit ?: «¿espera usted el treinta y ocho?». Attendre es «esperar»; no es atender. Le trente-huit es el autobús con ese número: el artículo le va delante del número.
@@ -1966,69 +2032,114 @@ notes.es:
 7. Et il arrive à l'heure ?: «¿y llega a tiempo?». Arriver es «llegar», y à l'heure es «a tiempo», literalmente «a la hora».
 8. Je ne sais pas : il n'arrive jamais: «no lo sé: nunca llega». Ne ... jamais va alrededor del verbo, como ne ... pas en la lección 4; la forma completa de ne ... jamais llega en la lección 38.
 
+notes.it:
+1. Vous attendez le trente-huit ?: «aspetta il trentotto?». Attendre è «aspettare», il verbo di tutti i giorni; in italiano «attendere» esiste ma è formale. Le trente-huit è «il trentotto», cioè l'autobus con quel numero: il francese mette l'articolo le davanti al numero.
+2. J'attends depuis vingt minutes: «aspetto da venti minuti». Depuis con il presente vale per ciò che continua ancora adesso, e in italiano dice la stessa cosa con «da»: aspetto da venti minuti. Lo vedrai di nuovo nella lezione 40.
+3. Il passe toutes les dix minutes: «passa ogni dieci minuti». Passer è «passare», e toutes concorda con minutes, che è femminile plurale. Tout, toute, tous, toutes cambiano con il nome, come «tutto, tutta, tutti, tutte» in italiano: tous les jours, «tutti i giorni»; toutes les dix minutes si rende con «ogni dieci minuti».
+4. Normalement, oui: «normalmente, sì». Ripetere l'avverbio è il modo naturale di rispondere, come in italiano.
+5. Vous prenez le bus tous les jours ?: «prende l'autobus tutti i giorni?». Prendre è «prendere», anche nel senso di «prendere l'autobus»; vous prenez è la forma di Lei, e la tabella completa arriva nella lezione 17.
+6. Tous les jours: «tutti i giorni». Con jours c'è tous al maschile plurale, perché jour è maschile, come giorno in italiano.
+7. Et il arrive à l'heure ?: «e arriva in orario?». Arriver è «arrivare», e à l'heure è «in orario», letteralmente «all'ora».
+8. Je ne sais pas : il n'arrive jamais: «non lo so: non arriva mai». Ne ... jamais va attorno al verbo, come ne ... pas nella lezione 4, e in italiano il non ... mai è lo stesso schema. La forma completa di ne ... jamais arriva nella lezione 38.
+
 ex1:
 - Il arrive à l'heure, monsieur ?
   es: ¿Llega a tiempo, señor?
+  it: Arriva in orario, signore?
 - Vous prenez un café ?
   es: ¿Toma usted un café?
+  it: Prende un caffè?
 - Le bus passe à la gare, madame ?
   es: ¿El autobús pasa por la estación, señora?
+  it: L'autobus passa dalla stazione, signora?
 - Vous attendez le bus, monsieur ?
   es: ¿Espera usted el autobús, señor?
+  it: Aspetta l'autobus, signore?
 - Je suis là depuis une heure.
   es: Llevo una hora aquí.
+  it: Sono qui da un'ora.
 
 ex2:
 - Vous [attendez] le bus.
   es: Usted espera el autobús.
+  it: Aspetta l'autobus.
 - Il [passe] toutes les dix minutes.
   es: Pasa cada diez minutos.
+  it: Passa ogni dieci minuti.
 - Il n'arrive [jamais] à l'heure.
   es: Nunca llega a tiempo.
+  it: Non arriva mai in orario.
 - Vous [prenez] le bus ?
   es: ¿Coge usted el autobús?
+  it: Prende l'autobus?
 - Je [prends] le bus tous les jours.
   es: Cojo el autobús todos los días.
+  it: Prendo l'autobus tutti i giorni.
 
 culture.es:
 En París, los autobuses y el metro los gestiona la RATP (Régie autonome des transports parisiens), la empresa pública de transportes de la ciudad. El pase Navigo es una tarjeta recargable que sirve para el metro, el autobús y el RER dentro de la región de París.
 
+culture.it:
+A Parigi autobus e metro sono gestiti dalla RATP (Régie autonome des transports parisiens), l'azienda pubblica dei trasporti della città. Il pass Navigo è una tessera ricaricabile che vale per metro, autobus e RER nella regione di Parigi.
+
 == 17 A1
 numeral: Dix-septième leçon
 numeral.pron.es: disè*tyèm* lë*soⁿ*
+numeral.pron.it: dissè*tyèm* lë*ssoⁿ*
 title: Qu'est-ce que vous prenez ?
 title.es: ¿Qué van a tomar?
+title.it: Cosa prendete?
 
 voices: m f m f m f m f
 dialogue:
 - Qu'est-ce que vous prenez ?
   es: ¿Qué van a tomar?
   pron.es: kès kë vu prë*ne*?
+  it: Cosa prendete?
+  pron.it: kès kë vu prë*ne*?
 - Je prends le plat du jour.
   es: Yo tomo el plato del día.
   pron.es: žë praⁿ lë pla dü žu‣r.
+  it: Prendo il piatto del giorno.
+  pron.it: žë praⁿ lë pla dü žu‣r.
 - Et comme boisson ?
   es: ¿Y de bebida?
   pron.es: e kOm bua*soⁿ*?
+  it: E da bere?
+  pron.it: e kOm bua*ssoⁿ*?
 - Une carafe d'eau.
   es: Una jarra de agua.
   pron.es: ün ka*raf* do.
+  it: Una caraffa d'acqua.
+  pron.it: ün ka*raf* do.
 - Et pour vous, madame ?
   es: ¿Y para usted, señora?
   pron.es: e pu‣r vu, ma*dam*?
+  it: E per Lei, signora?
+  pron.it: e pu‣r vu, ma*dam*?
 - Je ne prends rien. Je regarde.
   es: No tomo nada. Miro.
   pron.es: žë në praⁿ ri*èⁿ*. žë rë*gard*.
+  it: Non prendo niente. Guardo.
+  pron.it: žë në praⁿ ri*èⁿ*. žë rë*gard*.
 - Vous regardez ?
   es: ¿Mira usted?
   pron.es: vu rëgar*de*?
+  it: Guarda?
+  pron.it: vu rëgar*de*?
 - Oui, je regarde son assiette. Elle est grande.
   es: Sí, miro su plato. Es grande.
   pron.es: ui, žë rë*gard* soⁿ‿a*syèt*. èl è graⁿd.
+  it: Sì, guardo il suo piatto. È grande.
+  pron.it: ui, žë rë*gard* soⁿ‿a*ssyèt*. èl è graⁿd.
 
 sounds.es:
 1. Prends se dice praⁿ: la -s final no suena, y la vocal es nasal, como en la línea de je la prends (lección 8). Prenez, en cambio, termina en e: prë*ne*. Las dos formas se oyen distintas aunque se escriban casi igual.
 2. Assiette se dice a*syèt*: la doble ss suena s sorda, como en «sol», y la -tte final se pronuncia con su t, sin e detrás. Es una palabra en que la t sí se oye.
+
+sounds.it:
+1. Prends si dice praⁿ: la -s finale non si sente e la vocale è nasale, come in je la prends (lezione 8). Prenez, invece, finisce in e: prë*ne*. Le due forme si sentono diverse anche se si scrivono quasi uguali.
+2. Assiette si dice a*syèt*: la doppia ss si legge s sorda, come in «sole», e la -tte finale si pronuncia con la sua t, senza una e dietro. È una parola in cui la t si sente.
 
 notes.es:
 1. Qu'est-ce que vous prenez ?: «¿qué van a tomar?». Qu'est-ce que es la forma hablada de «¿qué?», como qu'est-ce qu'on mange en la lección 11. Prendre es tomar o coger, y en la carta se usa para todo lo que se come o se bebe. Vous prenez es la forma de usted, y también la de ustedes.
@@ -2040,69 +2151,114 @@ notes.es:
 7. Son assiette: «su plato». Assiette es femenino, pero delante de una palabra femenina que empieza por vocal el posesivo toma la forma masculina: son, como en mon amie (lección 14, nota 3).
 8. Elle est grande: «es grande». Elle es «ella» y se refiere a assiette, que es femenina; grande es el femenino de grand, que en la lección 10 vimos como «alto» para personas. Aquí es «grande» para cosas.
 
+notes.it:
+1. Qu'est-ce que vous prenez ?: «cosa prendete?». Qu'est-ce que è la forma parlata di «che cosa?», come qu'est-ce qu'on mange nella lezione 11. Prendre vuol dire «prendere», e al ristorante serve per tutto ciò che si mangia o si beve. Vous prenez è sia «voi prendete» sia la forma di Lei: il francese non distingue, mentre l'italiano sì.
+2. Je prends le plat du jour: «prendo il piatto del giorno». Le plat du jour è il piatto che cambia ogni giorno, come il menù del giorno. Le plat è il piatto come pietanza; il piatto come oggetto, dove si serve, è l'assiette (nota 7).
+3. Et comme boisson ?: «e da bere?». Comme di solito vuol dire «come», ma qui significa «da»: comme boisson è «da bere».
+4. Une carafe d'eau: «una caraffa d'acqua». Carafe è «caraffa», e d'eau dice che cosa contiene. De + eau diventa d'eau con l'elisione, come c'est nella lezione 2. Qui francese e italiano vanno d'accordo: d'eau come d'acqua.
+5. Je ne prends rien: «non prendo niente». Ne ... rien va attorno al verbo, come ne ... pas nella lezione 4, e in italiano non ... niente segue lo stesso schema. L'uso completo di ne ... rien arriva nella lezione 38.
+6. Je regarde: «guardo». Regarder è «guardare»; non è «riguardare», che in francese si dice di solito concerner. Vous regardez ? è «guarda?», una domanda semplice.
+7. Son assiette: «il suo piatto». Assiette è femminile, ma davanti a un nome femminile che comincia per vocale il possessivo prende la forma maschile: son, come mon amie (lezione 14, nota 3). In italiano «suo» concorda con il piatto, che è maschile.
+8. Elle est grande: «è grande». Elle è «lei» e si riferisce ad assiette, femminile; grande è il femminile di grand, che nella lezione 10 abbiamo visto come «alto» per le persone. Qui è «grande» per le cose. In italiano grande non cambia tra maschile e femminile: qui il francese sì.
+
 ex1:
 - Je prends un café, madame.
   es: Tomo un café, señora.
+  it: Prendo un caffè, signora.
 - Qu'est-ce que vous regardez ?
   es: ¿Qué mira usted?
+  it: Che cosa guarda?
 - Je ne prends pas de café, madame.
   es: No tomo café, señora.
+  it: Non prendo caffè, signora.
 - Une carafe d'eau, s'il vous plaît.
   es: Una jarra de agua, por favor.
+  it: Una caraffa d'acqua, per favore.
 - Elle est grande, la chambre ?
   es: ¿Es grande la habitación?
+  it: È grande, la camera?
 
 ex2:
 - Qu'est-ce que vous [prenez] ?
   es: ¿Qué van a tomar?
+  it: Cosa prendete?
 - Je [prends] le plat du jour.
   es: Tomo el plato del día.
+  it: Prendo il piatto del giorno.
 - Et comme [boisson] ?
   es: ¿Y de bebida?
+  it: E da bere?
 - Vous ne [prenez] rien ?
   es: ¿No toma usted nada?
+  it: Non prende niente?
 - Elle est [grande].
   es: Es grande.
+  it: È grande.
 
 culture.es:
 En Francia, la carafe d'eau es una jarra de agua del grifo, y suele ser gratuita en los restaurantes: se pide sin dudar, y no hace falta comprar agua embotellada. El pan suele venir con la comida.
 
+culture.it:
+In Francia la carafe d'eau è una caraffa d'acqua del rubinetto, di solito gratuita nei ristoranti: si chiede senza esitare, senza comprare acqua in bottiglia. Il pane di solito arriva con il pasto, e non si paga il coperto, che in Francia non esiste.
+
 == 18 A1
 numeral: Dix-huitième leçon
 numeral.pron.es: dizüi*syèm* lë*soⁿ*
+numeral.pron.it: dizüi*ssyèm* lë*ssoⁿ*
 title: On va au cinéma ?
 title.es: ¿Vamos al cine?
+title.it: Andiamo al cinema?
 
 voices: f m f m f m f m
 dialogue:
 - On va au cinéma ce soir ?
   es: ¿Vamos al cine esta noche?
   pron.es: oⁿ va o sine*ma* së sua‣r?
+  it: Andiamo al cinema stasera?
+  pron.it: oⁿ va o sine*ma* së sua‣r?
 - Je ne peux pas. Je vais chez mes parents.
   es: No puedo. Voy a casa de mis padres.
   pron.es: žë në pø pa. žë vè she me pa*raⁿ*.
+  it: Non posso. Vado a casa dei miei genitori.
+  pron.it: žë në pø pa. žë vè sce me pa*raⁿ*.
 - Et demain ?
   es: ¿Y mañana?
   pron.es: e dë*mèⁿ*?
+  it: E domani?
+  pron.it: e dë*mèⁿ*?
 - Demain je vais au marché, puis à la piscine.
   es: Mañana voy al mercado y luego a la piscina.
   pron.es: dë*mèⁿ* žë vè o mar*she*, püi a la pi*sin*.
+  it: Domani vado al mercato, poi in piscina.
+  pron.it: dë*mèⁿ* žë vè o mar*sce*, püi a la pi*ssin*.
 - Dimanche, alors ?
   es: ¿Y el domingo, pues?
   pron.es: di*maⁿsh*, a*lO‣r*?
+  it: E domenica, allora?
+  pron.it: di*maⁿsc'*, a*lO‣r*?
 - Dimanche, je vais aux Puces avec ma mère.
   es: El domingo voy al rastro con mi madre.
   pron.es: di*maⁿsh*, žë vè o püs a*vèk* ma mè‣r.
+  it: Domenica vado al mercato delle pulci con mia madre.
+  pron.it: di*maⁿsc'*, žë vè o püs a*vèk* ma mè‣r.
 - Alors, tu vas au cinéma quand ?
   es: Entonces, ¿cuándo vas tú al cine?
   pron.es: a*lO‣r*, tü va o sine*ma* kaⁿ?
+  it: Allora, quando vai al cinema?
+  pron.it: a*lO‣r*, tü va o sine*ma* kaⁿ?
 - Quand mes parents vont au cinéma.
   es: Cuando mis padres van al cine.
   pron.es: kaⁿ me pa*raⁿ* voⁿ o sine*ma*.
+  it: Quando i miei genitori vanno al cinema.
+  pron.it: kaⁿ me pa*raⁿ* voⁿ o sine*ma*.
 
 sounds.es:
 1. Vont se dice voⁿ: la t final no suena, y la vocal es nasal, como en bon (lección 1). Va, en cambio, se dice va y la vocal es una a clara, como en «casa».
 2. Aux Puces se dice o püs: la x de aux no suena delante de consonante, y la u de Puces es la ü francesa de tu (lección 9).
+
+sounds.it:
+1. Vont si dice voⁿ: la t finale non si sente e la vocale è nasale, come in bon (lezione 1). Va, invece, si dice va, con una a chiara, come in «casa».
+2. Aux Puces si dice o püs: la x di aux non si sente davanti a consonante, e la u di Puces è la ü francese di tu (lezione 9).
 
 notes.es:
 1. On va au cinéma ce soir ?: «¿vamos al cine esta noche?». On es el «nosotros» de la conversación, como en la lección 11, y el verbo va en la forma de il: on va se dice «vamos».
@@ -2114,69 +2270,114 @@ notes.es:
 7. Alors, tu vas au cinéma quand ?: «entonces, ¿cuándo vas tú al cine?». Quand es «cuándo». En la conversación la palabra de la pregunta puede ir al final, y la voz sube al final de la frase.
 8. Quand mes parents vont au cinéma: «cuando mis padres van al cine». Vont es la forma de ils, «ellos»: ils vont. Con ils la t no suena, y la vocal queda nasal.
 
+notes.it:
+1. On va au cinéma ce soir ?: «andiamo al cinema stasera?». On è il «noi» della conversazione, come nella lezione 11, e il verbo ha la forma di il: on va si rende con «andiamo».
+2. Je ne peux pas: «non posso». Pouvoir è spiegato nella lezione 27; per ora basta sapere che ne ... pas va attorno alla forma del verbo.
+3. Je vais chez mes parents: «vado a casa dei miei genitori». Chez con una persona vuol dire «a casa di» quella persona; chez moi è «a casa mia», senza nessuno dietro. Les parents sono «i genitori», non solo «i parenti»: il francese usa parents per dire genitori.
+4. Je vais: «vado». Aller, «andare», è irregolare: je vais, tu vas, il va, nous allons, vous allez, ils vont. Lo vedrai completo nella lezione 21, nella tabella delle sue forme.
+5. Demain je vais au marché, puis à la piscine: «domani vado al mercato, poi in piscina». Au è à + le, come «al» in italiano, come in au régime (lezione 6) e au bureau (lezione 9). À la piscine non si contrae, mentre in italiano «a + la» diventa «alla»; puis è «poi».
+6. Je vais aux Puces: aux è à + les, e ora hai le quattro forme: au, à la, à l' e aux. Les Puces è il mercato dell'usato di Parigi, detto «mercato delle pulci». Attenzione: aller aux courses sono le corse dei cavalli, mentre fare la spesa si dice faire les courses.
+7. Alors, tu vas au cinéma quand ?: «allora, quando vai al cinema?». Quand è «quando». Nel parlato la parola interrogativa può stare alla fine, e la voce sale alla fine della frase, come in italiano «vai al cinema quando?».
+8. Quand mes parents vont au cinéma: «quando i miei genitori vanno al cinema». Vont è la forma di ils, «loro»: ils vont. Con ils la t non si sente, e la vocale resta nasale.
+
 ex1:
 - Je vais au cinéma demain.
   es: Voy al cine mañana.
+  it: Domani vado al cinema.
 - Tu vas chez mon frère ?
   es: ¿Vas a casa de mi hermano?
+  it: Vai a casa di mio fratello?
 - Elle va au marché, madame ?
   es: ¿Va al mercado, señora?
+  it: Va al mercato, signora?
 - Il va à la piscine demain.
   es: Va a la piscina mañana.
+  it: Domani va in piscina.
 - Mes parents vont au cinéma, monsieur ?
   es: ¿Mis padres van al cine, señor?
+  it: I miei genitori vanno al cinema, signore?
 
 ex2:
 - Je [vais] au marché, madame.
   es: Voy al mercado, señora.
+  it: Vado al mercato, signora.
 - Tu [vas] au cinéma ?
   es: ¿Vas al cine?
+  it: Vai al cinema?
 - Elle [va] chez sa mère.
   es: Ella va a casa de su madre.
+  it: Va a casa di sua madre.
 - Mes parents [vont] à la piscine.
   es: Mis padres van a la piscina.
+  it: I miei genitori vanno in piscina.
 - On [va] aux Puces.
   es: Vamos al rastro.
+  it: Andiamo al mercato delle pulci.
 
 culture.es:
 En muchos barrios de Francia, el marché se monta algunas mañanas a la semana, con puestos de fruta, verdura, queso y pan.
 
+culture.it:
+In molti quartieri francesi il mercato si allestisce alcune mattine alla settimana, con bancarelle di frutta, verdura, formaggi e pane, come i mercati rionali italiani.
+
 == 19 A1
 numeral: Dix-neuvième leçon
 numeral.pron.es: dinø*vyèm* lë*soⁿ*
+numeral.pron.it: dinø*vyèm* lë*ssoⁿ*
 title: Vous savez nager ?
 title.es: ¿Sabe usted nadar?
+title.it: Sa nuotare?
 
 voices: f m f m f m f m
 dialogue:
 - Monsieur ! Vous savez nager ?
   es: ¡Señor! ¿Sabe usted nadar?
   pron.es: më*syø*! vu sa*ve* na*že*?
+  it: Signore! Sa nuotare?
+  pron.it: më*ssyø*! vu sa*ve* na*že*?
 - Pourquoi ?
   es: ¿Por qué?
   pron.es: pur*kua*?
+  it: Perché?
+  pron.it: pur*kua*?
 - Ici, l'eau est très profonde.
   es: Aquí el agua es muy profunda.
   pron.es: i*si*, lo è trè pro*foⁿd*.
+  it: Qui l'acqua è molto profonda.
+  pron.it: i*ssi*, lo è trè pro*foⁿd*.
 - Je sais.
   es: Ya lo sé.
   pron.es: žë sè.
+  it: Lo so.
+  pron.it: žë sè.
 - Vous savez nager, alors ?
   es: Entonces, ¿sabe usted nadar?
   pron.es: vu sa*ve* na*že*, a*lO‣r*?
+  it: Allora, sa nuotare?
+  pron.it: vu sa*ve* na*že*, a*lO‣r*?
 - Non. Mais je sais flotter.
   es: No. Pero sé flotar.
   pron.es: noⁿ. mè žë sè flO*te*.
+  it: No. Ma so galleggiare.
+  pron.it: noⁿ. mè žë sè flO*te*.
 - Et vous savez sortir de l'eau ?
   es: ¿Y sabe usted salir del agua?
   pron.es: e vu sa*ve* sOr*ti‣r* dë lo?
+  it: E sa uscire dall'acqua?
+  pron.it: e vu sa*ve* sOr*ti‣r* dë lo?
 - Ça, je ne sais pas. Vous êtes là pour ça.
   es: Eso no lo sé. Para eso está usted aquí.
   pron.es: sa, žë në sè pa. vuz‿è‣t la pu‣r sa.
+  it: Questo non lo so. Lei è qui per questo.
+  pron.it: sa, žë në sè pa. vuz‿è‣t la pu‣r sa.
 
 sounds.es:
 1. Profond se dice pro*foⁿ*, sin la d; profonde, en femenino, se dice pro*foⁿd*: la d vuelve a oírse en el femenino, como en grand y grande (lección 10).
 2. Nager se dice na*že*: la g delante de e suena ž, como la j de bonjour (lección 1), y la -er final sí suena e.
+
+sounds.it:
+1. Profond si dice pro*foⁿ*, senza la d; profonde, al femminile, si dice pro*foⁿd*: la d torna a sentirsi al femminile, come in grand e grande (lezione 10).
+2. Nager si dice na*že*: la g davanti a e suona ž, come la j di bonjour (lezione 1), e la r finale dei verbi in -er non si sente, ma la e sì.
 
 notes.es:
 1. Monsieur ! Vous savez nager ?: «¡señor! ¿sabe usted nadar?». Savoir es «saber», y aquí habla de una habilidad: vous savez es la forma de usted, como vous êtes en la lección 2. Su tabla completa llega en la lección 21.
@@ -2188,73 +2389,122 @@ notes.es:
 7. Vous savez sortir de l'eau ?: «¿sabe usted salir del agua?». Sortir es salir de un sitio, y se dice sortir de l'eau. Ojo: el francés salir existe, pero quiere decir «ensuciar».
 8. Ça, je ne sais pas: «eso no lo sé». Ça va delante, como «eso» en español, y después viene je ne sais pas. Vous êtes là pour ça es «para eso está usted aquí» (être là, estar aquí).
 
+notes.it:
+1. Monsieur ! Vous savez nager ?: «signore! Sa nuotare?». Savoir è «sapere», e qui parla di una capacità: vous savez è la forma di Lei, come vous êtes nella lezione 2. La tabella completa arriva nella lezione 21.
+2. Pourquoi ?: «perché?». Si scrive tutto attaccato. Pour quoi, separato, è «per cosa?».
+3. Ici, l'eau est très profonde: «qui l'acqua è molto profonda». L'eau è femminile, per questo profonde ha la e; très, «molto», sta davanti all'aggettivo, come nella lezione 13.
+4. Je sais: «lo so». Savoir vale per i fatti e per le capacità, come il «sapere» italiano; la differenza con connaître, «conoscere», arriva nella lezione 33.
+5. Vous savez nager, alors ?: «allora, sa nuotare?». Savoir seguito da infinito vuol dire «sapere fare»: savoir nager è «sapere nuotare», senza preposizione, come in italiano.
+6. Non. Mais je sais flotter: «no. Ma so galleggiare». Mais è «ma», e flotter, «galleggiare», è un altro infinito che segue sais.
+7. Vous savez sortir de l'eau ?: «sa uscire dall'acqua?». Sortir vuol dire «uscire» da un luogo, e si dice sortir de l'eau. Attenzione: salir in francese vuol dire «sporcare», non «salire», che è monter.
+8. Ça, je ne sais pas: «questo non lo so». Ça va davanti, come «questo» in italiano, e poi viene je ne sais pas. Vous êtes là pour ça è «Lei è qui per questo» (être là, «esserci»).
+
 ex1:
 - Vous savez parler français, monsieur ?
   es: ¿Sabe usted hablar francés, señor?
+  it: Sa parlare francese, signore?
 - Je sais pourquoi, madame.
   es: Sé por qué, señora.
+  it: So perché, signora.
 - Je ne sais pas nager, monsieur.
   es: No sé nadar, señor.
+  it: Non so nuotare, signore.
 - Cette gare est très loin, madame.
   es: Esta estación está muy lejos, señora.
+  it: Questa stazione è molto lontana, signora.
 - Je suis là pour nager.
   es: Estoy aquí para nadar.
+  it: Sono qui per nuotare.
 
 ex2:
 - Je [sais] nager.
   es: Sé nadar.
+  it: So nuotare.
 - Vous [savez] où est la gare ?
   es: ¿Sabe usted dónde está la estación?
+  it: Sa dov'è la stazione?
 - Ici, l'eau est très [profonde].
   es: Aquí el agua es muy profunda.
+  it: Qui l'acqua è molto profonda.
 - Vous [êtes] là pour ça.
   es: Usted está aquí para eso.
+  it: Lei è qui per questo.
 - Tu [sais] pourquoi ?
   es: ¿Sabes por qué?
+  it: Sai perché?
 
 culture.es:
 En Francia, muchas piscinas municipales piden el gorro de baño (le bonnet de bain), y el bañador ajustado, sin pantalones cortos holgados. Al socorrista y al monitor de natación se les dice le maître-nageur, «maestro nadador».
 
+culture.it:
+In molte piscine comunali francesi si chiedono la cuffia (le bonnet de bain) e il costume aderente, niente pantaloncini larghi. Il bagnino e l'istruttore di nuoto si dicono le maître-nageur, «maestro nuotatore».
+
 aside.es:
 Ya entiendes frases cortas sin necesidad de la traducción. Las lecciones crecerán una o dos líneas cada vez, y no hace falta retenerlo todo ahora.
+
+aside.it:
+Ormai capisci frasi brevi senza bisogno della traduzione. Le lezioni cresceranno di una o due righe alla volta, e non serve ricordare tutto adesso.
 
 == 20 A1
 numeral: Vingtième leçon
 numeral.pron.es: vèⁿ*tyèm* lë*soⁿ*
+numeral.pron.it: vèⁿ*tyèm* lë*ssoⁿ*
 title: J'ai vingt ans
 title.es: Tengo veinte años
+title.it: Ho vent'anni
 
 voices: f m f m f m f m
 dialogue:
 - Joyeux anniversaire ! Tu as quel âge ?
   es: ¡Feliz cumpleaños! ¿Cuántos años tienes?
   pron.es: žua*yø* anivèr*sè‣r*! tü a kèl a‣ž?
+  it: Buon compleanno! Quanti anni hai?
+  pron.it: žua*yø* anivèr*sè‣r*! tü a kèl a‣ž?
 - J'ai vingt ans.
   es: Tengo veinte años.
   pron.es: že vèⁿt‿aⁿ.
+  it: Ho vent'anni.
+  pron.it: že vèⁿt‿aⁿ.
 - Vingt ans ? Tu as de la chance.
   es: ¿Veinte años? Tienes suerte.
   pron.es: vèⁿt‿aⁿ? tü a dë la shaⁿs.
+  it: Vent'anni? Sei fortunato.
+  pron.it: vèⁿt‿aⁿ? tü a dë la sciaⁿs.
 - Pourquoi ?
   es: ¿Por qué?
   pron.es: pur*kua*?
+  it: Perché?
+  pron.it: pur*kua*?
 - Moi, j'ai froid, j'ai sommeil, et j'ai mal aux pieds.
   es: Yo tengo frío, tengo sueño y me duelen los pies.
   pron.es: mua, že frua, že sO*mèy*, e že mal o pye.
+  it: Io ho freddo, ho sonno e mi fanno male i piedi.
+  pron.it: mua, že frua, že sO*mèy*, e že mal o pye.
 - Tu as quel âge, toi ?
   es: ¿Y tú qué edad tienes?
   pron.es: tü a kèl a‣ž, tua?
+  it: E tu quanti anni hai?
+  pron.it: tü a kèl a‣ž, tua?
 - J'ai vingt et un ans.
   es: Tengo veintiún años.
   pron.es: že vèⁿt‿e œⁿ‿aⁿ.
+  it: Ho ventuno anni.
+  pron.it: že vèⁿt‿e œⁿ‿aⁿ.
 - Vingt et un ? Tu as raison : tu es très vieux.
   es: ¿Veintiuno? Tienes razón: eres muy viejo.
   pron.es: vèⁿt‿e œⁿ? tü a rè*zoⁿ*: tü è trè vyø.
+  it: Ventuno? Hai ragione: sei molto vecchio.
+  pron.it: vèⁿt‿e œⁿ? tü a rè*zoⁿ*: tü è trè vyø.
 
 sounds.es:
 1. Vingt ans se dice vèⁿt‿aⁿ: la t de vingt suena delante de vocal, porque se une a ans, y la -s de ans no suena. Compara vingt minutes (lección 16), donde la t no suena.
 2. En vingt et un, la t de vingt suena otra vez: vèⁿt‿e œⁿ. La liaison se hace con la palabra siguiente, aunque et sea una palabra corta.
 3. Anniversaire tiene dos n y se dice anivèr*sè‣r*: la n se oye una sola vez, y la a delante no es nasal.
+
+sounds.it:
+1. Vingt ans si dice vèⁿt‿aⁿ: la t di vingt si sente davanti a vocale, perché si lega a ans, e la -s di ans non si sente. Confronta con vingt minutes (lezione 16), dove la t non si sente.
+2. In vingt et un la t di vingt torna a sentirsi: vèⁿt‿e œⁿ. La liaison si fa con la parola seguente, anche se et è una parola corta.
+3. Anniversaire ha due n e si dice anivèr*sè‣r*: la n si sente una volta sola, e la a davanti non è nasale.
 
 notes.es:
 1. Tu as quel âge ?: «¿cuántos años tienes?». La edad se pregunta con avoir, como tener en español, y quel âge es «qué edad». Joyeux anniversaire es «feliz cumpleaños».
@@ -2266,39 +2516,64 @@ notes.es:
 7. J'ai vingt et un ans: «tengo veintiún años». Et aparece solo con el uno de las decenas: vingt et un, pero vingt-deux, vingt-trois, sin et.
 8. Tu as raison : tu es très vieux: «tienes razón: eres muy viejo». Avoir raison es «tener razón», con avoir como tener. Très va delante del adjetivo, como en la lección 13. Vieux es masculino; para una mujer se dice vieille.
 
+notes.it:
+1. Tu as quel âge ?: «quanti anni hai?». Anche in francese l'età si chiede con avoir, come in italiano: avere vent'anni. Quel âge è «quale età», e Joyeux anniversaire è «buon compleanno».
+2. J'ai vingt ans: «ho vent'anni», come in italiano. Un anno è un an, e al plurale è ans, con la -s muta.
+3. Tu as de la chance: «sei fortunato». Avoir de la chance vuol dire «avere fortuna», cioè essere fortunati: de la è il partitivo della lezione 14, con un nome che non si conta.
+4. Pourquoi ?: «perché?», come nella lezione 19.
+5. J'ai froid, j'ai sommeil, j'ai mal aux pieds: «ho freddo, ho sonno, mi fanno male i piedi». Con sommeil non c'è articolo, come con faim (lezione 11). Mal aux pieds ha aux, cioè à + les, come au nella lezione 18. In italiano il dolore ha come soggetto i piedi: mi fanno male.
+6. Tu as quel âge, toi ?: «e tu quanti anni hai?». Toi, «tu», mette in risalto la persona, come moi nella lezione 2 (moi, c'est Pablo). Qui sta alla fine della domanda, per chiedere all'altra persona la sua età.
+7. J'ai vingt et un ans: «ho ventuno anni». Et compare solo con l'uno delle decine: vingt et un, ma vingt-deux, vingt-trois, senza et. In italiano ventuno non ha la e.
+8. Tu as raison : tu es très vieux: «hai ragione: sei molto vecchio». Avoir raison è «avere ragione», come in italiano. Très va davanti all'aggettivo, come nella lezione 13. Vieux è maschile; per una donna si dice vieille.
+
 ex1:
 - Vous avez quel âge, monsieur ?
   es: ¿Qué edad tiene usted, señor?
+  it: Quanti anni ha, signore?
 - Il a froid, madame ?
   es: ¿Tiene frío, señora?
+  it: Ha freddo, signora?
 - J'ai de la chance, monsieur.
   es: Tengo suerte, señor.
+  it: Ho fortuna, signore.
 - Tu as raison, toi !
   es: ¡Tú sí que tienes razón!
+  it: Hai ragione, tu!
 - J'ai sommeil, madame.
   es: Tengo sueño, señora.
+  it: Ho sonno, signora.
 
 ex2:
 - J'[ai] vingt ans.
   es: Tengo veinte años.
+  it: Ho vent'anni.
 - Tu [as] froid ?
   es: ¿Tienes frío?
+  it: Hai freddo?
 - Il [a] mal aux pieds.
   es: Le duelen los pies.
+  it: Ha male ai piedi.
 - Vous avez [raison].
   es: Tiene usted razón.
+  it: Ha ragione.
 - J'ai [de la] chance.
   es: Tengo suerte.
+  it: Ho fortuna.
 
 culture.es:
 En Francia, el cumpleaños se celebra con una tarta y velas, y se canta Joyeux anniversaire, con la misma melodía que el cumpleaños feliz en español.
+
+culture.it:
+In Francia il compleanno si festeggia con una torta e le candeline, e si canta Joyeux anniversaire sulla stessa melodia di «Tanti auguri a te».
 
 == 21 A1
 kind: revision
 numeral: Vingt et unième leçon
 numeral.pron.es: vèⁿt‿e ü*nyèm* lë*soⁿ*
+numeral.pron.it: vèⁿt‿e ü*nyèm* lë*ssoⁿ*
 title: Révision
 title.es: Repaso
+title.it: Ripasso
 
 voices: m f m f m f m f m f m f
 dialogue:
@@ -2306,50 +2581,74 @@ dialogue:
   es: Buenas noches, señora. ¿Lleva una hora esperando?
   pron.es: boⁿ*sua‣r*, ma*dam*. vuz‿ataⁿ*de* dë*püi* ün œ‣r?
   refs: 2 11 16
+  it: Buonasera, signora. Aspetta da un'ora?
+  pron.it: boⁿ*sua‣r*, ma*dam*. vuz‿ataⁿ*de* dë*püi* ün œ‣r?
 - Oui. Le cinéma, c'est à neuf heures.
   es: Sí. El cine es a las nueve.
   pron.es: ui. lë sine*ma*, sèt‿a nœv‿œ‣r.
   refs: 2 9 18
+  it: Sì. Il cinema è alle nove.
+  pron.it: ui. lë sine*ma*, sèt‿a nœv‿œ‣r.
 - Vous aimez le cinéma ?
   es: ¿Le gusta el cine?
   pron.es: vuz‿è*me* lë sine*ma*?
   refs: 5 18
+  it: Le piace il cinema?
+  pron.it: vuz‿è*me* lë sine*ma*?
 - Non. C'est cher, et je n'aime pas ça.
   es: No. Es caro, y no me gusta.
   pron.es: noⁿ. sè shè‣r, e žë nèm pa sa.
   refs: 4 5 13
+  it: No. È caro, e non mi piace.
+  pron.it: noⁿ. sè scè‣r, e žë nèm pa sa.
 - Vous n'avez pas froid ?
   es: ¿No tiene frío?
   pron.es: vu na*ve* pa frua?
   refs: 4 8 20
+  it: Non ha freddo?
+  pron.it: vu na*ve* pa frua?
 - Si, j'ai froid. Mais j'attends.
   es: Sí, tengo frío. Pero espero.
   pron.es: si, že frua. mè ža*taⁿ*.
   refs: 12 16 20
+  it: Sì, ho freddo. Ma aspetto.
+  pron.it: si, že frua. mè ža*taⁿ*.
 - Vous avez de la chance : le café est en face.
   es: Tiene suerte: el café está enfrente.
   pron.es: vuz‿a*ve* dë la shaⁿs: lë ka*fe* èt‿aⁿ fas.
   refs: 1 13 20
+  it: Lei è fortunata: il bar è di fronte.
+  pron.it: vuz‿a*ve* dë la sciaⁿs: lë ka*fe* èt‿aⁿ fas.
 - Non, je ne vais pas au café.
   es: No, no voy al café.
   pron.es: noⁿ, žë në vè paz‿o ka*fe*.
   refs: 1 4 6 12
+  it: No, non vado al bar.
+  pron.it: noⁿ, žë në vè paz‿o ka*fe*.
 - Alors, pourquoi vous attendez ?
   es: Entonces, ¿por qué espera?
   pron.es: a*lO‣r*, pur*kua* vuz‿ataⁿ*de*?
   refs: 16 19
+  it: Allora, perché aspetta?
+  pron.it: a*lO‣r*, pur*kua* vuz‿ataⁿ*de*?
 - J'attends.
   es: Espero.
   pron.es: ža*taⁿ*.
   refs: 16
+  it: Aspetto.
+  pron.it: ža*taⁿ*.
 - Mais qui ?
   es: ¿Pero a quién?
   pron.es: mè ki?
   refs: 5 10
+  it: Ma chi?
+  pron.it: mè ki?
 - Mon frère. Il aime beaucoup le cinéma.
   es: Mi hermano. Le gusta mucho el cine.
   pron.es: moⁿ frè‣r. il èm bo*ku* lë sine*ma*.
   refs: 3 10 18
+  it: Mio fratello. Gli piace molto il cinema.
+  pron.it: moⁿ frè‣r. il èm bo*ku* lë sine*ma*.
 
 notes.es:
 Aquí no hay nada que aprender de memoria. Este repaso recoge las seis lecciones anteriores, de la 15 a la 20: las tablas sirven para volver a mirar, y las dudas son normales.
@@ -2435,6 +2734,83 @@ un, deux, trois, quatre, cinq, six, sept, huit, neuf, dix, onze, douze, treize, 
 Delante de vocal, la liaison hace oír la consonante final: vingt‿ans (lección 20), neuf‿heures (lección 9). Delante de consonante, six y dix pierden la consonante: six minutes (lección 7), dix minutes (lección 16).
 
 Con esto has repasado la semana: lo que falte vendrá solo al escucharlo en las lecciones siguientes.
+
+notes.it:
+Qui non c'è nulla da imparare a memoria. Questo ripasso raccoglie le sei lezioni precedenti, dalla 15 alla 20: le tabelle servono per tornarci sopra, e i dubbi sono normali.
+1. I verbi in -re (lezioni 9 e 16)
+| Pronome | attendre | entendre |
+|---|---|---|
+| je | attends | entends |
+| tu | attends | entends |
+| il / elle / on | attend | entend |
+| nous | attendons | entendons |
+| vous | attendez | entendez |
+| ils / elles | attendent | entendent |
+
+I due verbi seguono lo stesso modello: tolgono la -re dell'infinito e aggiungono le desinenze, come il -er della lezione 11. Attendre è «aspettare» ed entendre è «sentire»; attendez (lezione 16) ed entend (lezione 9) sono esempi della tabella. La d di attendent si sente solo al plurale: le forme del singolare non la hanno. I participi in -u (attendu, entendu) arrivano più avanti, con il passé composé.
+
+2. Prendre, savoir e aller (lezioni 8, 12, 15, 17, 18 e 19)
+| Pronome | prendre | savoir | aller |
+|---|---|---|---|
+| je | prends | sais | vais |
+| tu | prends | sais | vas |
+| il / elle / on | prend | sait | va |
+| nous | prenons | savons | allons |
+| vous | prenez | savez | allez |
+| ils / elles | prennent | savent | vont |
+
+Prends (lezione 8) è «prendo», e prenez (lezione 17) è «prendete» o, con Lei, «prende». Je sais (lezione 15) è «so», e vous savez (lezione 19) è «sapete» o, con Lei, «sa». Je vais (lezione 12) è «vado», e vont (lezione 18) è «vanno». Aller + infinito, senza preposizione, è il futuro vicino: je vais manger è «sto per mangiare» o «mangio tra poco», con manger della lezione 11. L'italiano «vado a mangiare» vuole la a, il francese no.
+
+3. Au, aux, à la, à l', du e des (lezioni 6, 9, 12, 16 e 18)
+| Forma | Viene da | Esempio |
+|---|---|---|
+| au | à + le | au régime (lezione 6); au bureau (lezione 9) |
+| aux | à + les | aux Puces (lezione 18) |
+| à la | à + la (non si contrae) | à la piscine (lezione 18) |
+| à l' | à + parola che comincia per vocale | à l'heure (lezione 16) |
+| du | de + le | du lait (lezione 12) |
+| des | de + les, o plurale indefinito | des œufs (lezione 12); des croissants (lezione 6) |
+
+Au e aux sono à + articolo, come «al» e «ai» in italiano; à la non si contrae, mentre in italiano «a la» diventa «alla». À l' è solo l'elisione davanti a vocale, come «all'» in italiano. Du e des sono de + articolo, come «del» e «dei».
+
+4. Avoir nelle espressioni fisse (lezioni 8, 11, 12, 20)
+| Francese | In italiano | Esempio |
+|---|---|---|
+| avoir faim | avere fame | j'ai faim (lezione 11) |
+| avoir froid | avere freddo | j'ai froid (lezione 20) |
+| avoir sommeil | avere sonno | j'ai sommeil (lezione 20) |
+| avoir mal aux pieds | mi fanno male i piedi | j'ai mal aux pieds (lezione 20) |
+| avoir raison | avere ragione | tu as raison (lezione 20) |
+| avoir de la chance | avere fortuna, essere fortunati | tu as de la chance (lezione 20) |
+| avoir vingt ans | avere vent'anni | j'ai vingt ans (lezione 20) |
+| il y a | c'è, ci sono | il y a une salle de bains (lezione 8) |
+
+Avoir si usa come «avere» in quasi tutto, e fame, freddo, sonno e ragione si hanno in tutte e due le lingue. La fortuna vuole de la (il partitivo), e il dolore si dice con avoir mal: j'ai mal aux pieds, «mi fanno male i piedi». La forma negativa di il y a è il n'y a pas de (lezione 12).
+
+5. I giorni della settimana (lezioni 18 e 15)
+| Giorno | In italiano | Esempio |
+|---|---|---|
+| lundi | lunedì | — |
+| mardi | martedì | — |
+| mercredi | mercoledì | — |
+| jeudi | giovedì | — |
+| vendredi | venerdì | — |
+| samedi | sabato | — |
+| dimanche | domenica | dimanche, je vais aux Puces (lezione 18) |
+
+I giorni vanno in minuscolo, come in italiano. Con le, un giorno si ripete ogni settimana: le lundi è «il lunedì» nel senso di «ogni lunedì». Demain (lezione 15) è «domani», e non è un giorno della settimana.
+
+6. I mesi
+janvier, février, mars, avril, mai, juin, juillet, août, septembre, octobre, novembre, décembre.
+
+I mesi vanno in minuscolo, come in italiano.
+
+7. I numeri dall'1 al 20, con la liaison
+un, deux, trois, quatre, cinq, six, sept, huit, neuf, dix, onze, douze, treize, quatorze, quinze, seize, dix-sept, dix-huit, dix-neuf, vingt.
+
+Davanti a vocale la liaison fa sentire la consonante finale: vingt‿ans (lezione 20), neuf‿heures (lezione 9). Davanti a consonante, six e dix perdono la consonante: six minutes (lezione 7), dix minutes (lezione 16).
+
+Con questo hai ripassato la settimana: quello che manca arriverà da solo, ascoltandolo nelle lezioni successive.
 
 == 22 A1
 numeral: Vingt-deuxième leçon
