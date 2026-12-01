@@ -41,6 +41,26 @@ Write work/fr/es/foundation/$FA.txt to $FB.txt, one file per lesson. Every 7th l
 Strict limits: create or edit only those lesson files. Never touch src/, content/, work/tools/, the plan, the brief or any other file. Never run git or cargo. Never open any PDF or reference course book. The only commands you may run besides reading files and grep are: target/release/marea --check work/fr/es/foundation/NNN.txt ; python3 -I work/tools/figure_fr.py work/fr/es/foundation/NNN.txt --write ; python3 -I work/tools/figure_fr.py --say \"French words\" ; python3 -I work/tools/progression.py . fr/es foundation 1 $B ; python3 -I work/tools/first_seen.py work/fr/es/foundation 'PATTERN'
 
 Work strictly in order, one lesson at a time. Run the figure tool and the checker on each file and fix everything the checker reports. At the end report briefly as writer.md says."
+elif [ "${STAGE:-perfectionnement}" = fr-it-perfectionnement ]; then
+PROMPT="You add the Italian side to lessons $A–$B of the French Perfectionnement course (standard French of France, B2 to C1), first written for Spanish speakers, in the repository $REPO. The Italian side is an adaptation for Italian speakers, not a translation of the Spanish.
+
+Your full instructions are in work/fr/it/perf-writer.md: read it first, and through it work/fr/it/writer.md with every section \"Rules added after week N\" at the end of both. Lessons already completed in work/fr/it/perfectionnement/ are the model (at least $FP.txt to $FPE.txt, if they exist).
+
+Edit only work/fr/it/perfectionnement/$FA.txt to $FB.txt, and in them only add the Italian lines (title.it, it:, sounds.it, notes.it, culture.it, aside.it). The French lines, voices:, refs: and every es line stay exactly as they are. No pron lines. Italian text stays Italian: no French words used as Italian words, no Spanish left.
+
+Strict limits: never touch src/, content/, work/tools/, the briefs or any other file. Never run git or cargo. Never open any PDF or reference course book. The only command you may run besides reading files and grep is: target/release/marea --check work/fr/it/perfectionnement/NNN.txt
+
+Work strictly in order, one lesson at a time. Run the checker on each file and fix everything it reports; go through the review checklist for each lesson. At the end report briefly as perf-writer.md says."
+elif [ "${STAGE:-perfectionnement}" = fr-it-foundation ]; then
+PROMPT="You add the Italian side to lessons $A–$B of the French Foundation course (standard French of France), first written for Spanish speakers, in the repository $REPO. The Italian side is an adaptation for Italian speakers, not a translation of the Spanish.
+
+Your full instructions are in work/fr/it/writer.md: read it first and follow every rule, including everything it tells you to read (content/FORMAT.md, the Italian section of the key content/fr/pronunciation.md) and every section \"Rules added after week N\" at its end. Lessons already completed in work/fr/it/foundation/ are the model: 001.txt and 002.txt, and all the finished weeks before yours (at least $FP.txt to $FPE.txt); reuse their Italian and match their voice, length and format exactly.
+
+Edit only work/fr/it/foundation/$FA.txt to $FB.txt, and in them only add the Italian lines (title.it, it:, sounds.it, notes.it, culture.it, aside.it). The French lines, voices:, refs: and every es line stay exactly as they are. Never write pron.it lines by hand, except to mirror a hand correction of pron.es as the brief says. Italian text stays Italian: no French words used as Italian words, no Spanish left.
+
+Strict limits: never touch src/, content/, work/tools/, the brief or any other file. Never run git or cargo. Never open any PDF or reference course book. The only commands you may run besides reading files and grep are: target/release/marea --check work/fr/it/foundation/NNN.txt ; python3 -I work/tools/figure_fr.py --base it work/fr/it/foundation/NNN.txt --write ; python3 -I work/tools/figure_fr.py --base it --say \"French words\"
+
+Work strictly in order, one lesson at a time. Run the figure tool and the checker on each file and fix everything the checker reports; go through the brief's review checklist for each lesson. At the end report briefly as writer.md says."
 elif [ "${STAGE:-perfectionnement}" = vi-foundation ]; then
 PROMPT="You write lessons $A–$B of the Vietnamese Foundation course for Spanish speakers (northern Vietnamese), in the repository $REPO.
 
