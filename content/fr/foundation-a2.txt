@@ -470,51 +470,81 @@ Con questo hai ripassato la settimana: quello che manca arriverà da solo, ascol
 == 29 A2
 numeral: Vingt-neuvième leçon
 numeral.pron.es: vèⁿtnø*vyèm* lë*soⁿ*
+numeral.pron.it: vèⁿtnø*vyèm* lë*ssoⁿ*
 title: Le grand magasin
 title.es: Los grandes almacenes
+title.it: I grandi magazzini
 
 voices: f m f m f m f m f m f m
 dialogue:
 - Une cravate ?
   es: ¿Una corbata?
   pron.es: … kra*vat*
+  it: Una cravatta?
+  pron.it: … kra*vat*
 - Il a déjà trente cravates.
   es: Ya tiene treinta corbatas.
   pron.es: … de*ža* … kra*vat*
+  it: Ha già trenta cravatte.
+  pron.it: … de*ža* … kra*vat*
 - Un pull ?
   es: ¿Un jersey?
   pron.es: … pül
+  it: Un maglione?
+  pron.it: … pül
 - Plus chaud que le sien ? Impossible.
   es: ¿Más abrigado que el suyo? Imposible.
   pron.es: … sho … syèⁿ èⁿpO*sibl*(ë)
+  it: Più caldo del suo? Impossibile.
+  pron.it: … scio … syèⁿ èⁿpO*ssibl*(ë)
 - Un parfum, alors.
   es: Entonces, un perfume.
   pron.es: … par*fœⁿ* …
+  it: Allora un profumo.
+  pron.it: … par*fœⁿ* …
 - Moins cher que le parfum de l'année dernière, s'il te plaît.
   es: Más barato que el perfume del año pasado, por favor.
   pron.es: muèⁿ … la*ne* dèr*nyè‣r* … të …
+  it: Meno caro del profumo dell'anno scorso, per favore.
+  pron.it: muèⁿ … la*ne* dèr*nyè‣r* … të …
 - Celui-ci est le moins cher.
   es: Este es el más barato.
   pron.es: sëlüi*si* …
+  it: Questo è il meno caro.
+  pron.it: sëlüi*ssi* …
 - Et le plus petit.
   es: Y el más pequeño.
+  it: E il più piccolo.
 - Il est plus petit que ma main !
   es: ¡Es más pequeño que mi mano!
   pron.es: … mèⁿ
+  it: È più piccolo della mia mano!
+  pron.it: … mèⁿ
 - Papa aime les petits cadeaux.
   es: A papá le gustan los regalitos.
   pron.es: pa*pa* … pë*ti* ka*do*
+  it: A papà piacciono i regalini.
+  pron.it: pa*pa* … pë*ti* ka*do*
 - Papa aime surtout les cadeaux qui ne sont pas chers.
   es: A papá le gustan sobre todo los regalos que no son caros.
   pron.es: … shè‣r
+  it: A papà piacciono soprattutto i regali che non sono cari.
+  pron.it: … scè‣r
 - C'est vrai. On lui achète des chaussettes ?
   es: Es verdad. ¿Le compramos calcetines?
   pron.es: … vrè … a*shèt* … sho*sèt*
+  it: È vero. Gli compriamo dei calzini?
+  pron.it: … vrè … a*scèt* … scio*ssèt*
 
 sounds.es:
 1. Parfum se dice par*fœⁿ*: la -um final no suena como m, sino como la nasal œⁿ de un; la m no se oye, igual que la n de bon.
 2. Cadeau se dice ka*do*: la -eau suena o, una vocal que no se desliza hacia la u; la -x de cadeaux tampoco suena.
 3. Chaud se dice sho: la ch suena sh, el mismo sonido de «¡sh!» para pedir silencio.
+
+sounds.it:
+1. Parfum si dice par*fœⁿ*: la voce cade sull'ultima sillaba, non su par come in «pàrfum»; la -um finale non suona come m ma come la nasale œⁿ di un, e la m non si sente, come la n di bon.
+2. Cadeau si dice ka*do*: la -eau suona o chiusa, come in «nome», senza scivolare verso la u; la -x di cadeaux non si sente.
+3. Chaud si dice scio: la ch non è quella di «chiaro», ma suona sc come in «sciarpa», il suono di «sciò!» detto per mandare via qualcuno.
 
 notes.es:
 1. Le grand magasin es el título: los grandes almacenes. Le magasin, sin grand, es la tienda, y un almacén en francés es un entrepôt, no un magasin.
@@ -526,70 +556,115 @@ notes.es:
 7. Papa aime les petits cadeaux: con aimer, papa es el sujeto, al revés que en español: «a papá le gustan los regalos», literalmente «papá ama los pequeños regalos». Surtout es «sobre todo». Los cadeaux qui ne sont pas chers son «los regalos que no son caros»: qui es el relativo de sujeto, como en la lección 26, y ne ... pas rodea al verbo sont.
 8. On lui achète: on es «nosotros», con el verbo en forma de il. Acheter es «comprar», y on achète es «compramos». Lui es «le», a él o a ella, y va delante del verbo; lo veremos más adelante.
 
+notes.it:
+1. Le grand magasin è il titolo: i grandi magazzini, cioè il negozio che vende di tutto su più piani. Le magasin da solo è il negozio, non il magazzino (l'entrepôt).
+2. Une cravate è «una cravatta». Il a déjà trente cravates: déjà è «già» e sta tra il verbo avere e il complemento, come in italiano: ha già trenta cravatte. Le pull è «il maglione»; in italiano si dice anche «il pullover».
+3. Plus chaud que le sien: plus ... que è «più ... di», e il francese usa que dove l'italiano usa di. Chaud, detto di un capo d'abbigliamento, è «caldo» anche in italiano. Le sien è «il suo»: il pronome concorda con la cosa posseduta, come in italiano. Per «tanto ... quanto» si usa aussi ... que: aussi chaud que, «tanto caldo quanto».
+4. Moins cher que le parfum de l'année dernière: moins ... que è «meno ... di», e cher è «caro». L'année dernière è «l'anno scorso»: dernier vuol dire «ultimo», ma con anno si dice «scorso». S'il te plaît è la forma con tu di s'il vous plaît (lezione 1): «per favore» vale per tutte e due.
+5. Celui-ci est le moins cher. Et le plus petit: le plus e le moins sono «il più» e «il meno», e l'articolo concorda con il nome, come in italiano: le plus petit, «il più piccolo»; la plus petite, «la più piccola»; les moins chers, «i meno cari».
+6. Il est plus petit que ma main: in francese il soggetto si dice sempre, anche per una cosa, e il pronome segue il genere della cosa: parfum è maschile, quindi il. In italiano basta «è». Ma main è «la mia mano»: il francese non mette l'articolo davanti al possessivo, l'italiano sì, e main è femminile, per questo ma.
+7. Papa aime les petits cadeaux: con aimer papà è il soggetto, mentre in italiano è la cosa piaciuta a farsi soggetto: «a papà piacciono i regalini», come mi piace la Francia contro j'aime la France. Surtout è «soprattutto». In les cadeaux qui ne sont pas chers, qui è il relativo di soggetto, come nella lezione 26 (les gens qui sont gentils); ne ... pas circonda il verbo sont, perché in italiano c'è solo non.
+8. On lui achète des chaussettes: on è «noi», con il verbo alla forma di lui: on achète è «compriamo». Acheter è «comprare». Lui vale sia «gli» (a lui) sia «le» (a lei) e sta davanti al verbo: gli compriamo. Qui francese e italiano vanno d'accordo.
+
 ex1:
 - Le pull est plus chaud que la cravate.
   es: El jersey es más abrigado que la corbata.
+  it: Il maglione è più caldo della cravatta.
 - Ce parfum est moins cher que celui-là.
   es: Este perfume es menos caro que aquel.
+  it: Questo profumo è meno caro di quello là.
 - Je voudrais le plus petit, s'il te plaît.
   es: Quisiera el más pequeño, por favor.
+  it: Vorrei il più piccolo, per favore.
 - Vous prenez quoi, madame ?
   es: ¿Qué lleva usted, señora?
+  it: Cosa prende, signora?
 - Mon frère est aussi grand que moi.
   es: Mi hermano es tan alto como yo.
+  it: Mio fratello è alto quanto me.
 
 ex2:
 - Ce pull est [plus] chaud que la cravate.
   es: Este jersey es más abrigado que la corbata.
+  it: Questo maglione è più caldo della cravatta.
 - Celui-ci est le [moins] cher.
   es: Este es el menos caro.
+  it: Questo è il meno caro.
 - Papa [aime] les petits cadeaux.
   es: A papá le gustan los regalitos.
+  it: A papà piacciono i regalini.
 - On [lui] achète des chaussettes ?
   es: ¿Le compramos calcetines?
+  it: Gli compriamo dei calzini?
 - Il est plus petit que ma [main].
   es: Es más pequeño que mi mano.
+  it: È più piccolo della mia mano.
 
 culture.es:
 En París están los grandes almacenes Galeries Lafayette, Printemps y Le Bon Marché. Se dice que el Bon Marché, abierto en 1852, fue el primero de este tipo, y sus escaparates de Navidad, con escenas animadas, son una visita clásica en diciembre.
 
+culture.it:
+A Parigi ci sono i grandi magazzini Galeries Lafayette, Printemps e Le Bon Marché. Si dice che Le Bon Marché, aperto nel 1852, sia stato il primo del genere, e le sue vetrine di Natale, con scene animate, sono una visita classica a dicembre.
+
 == 30 A2
 numeral: Trentième leçon
 numeral.pron.es: traⁿ*syèm* lë*soⁿ*
+numeral.pron.it: traⁿ*syèm* lë*ssoⁿ*
 title: Je voudrais un rendez-vous
 title.es: Quería una cita
+title.it: Vorrei un appuntamento
 
 voices: f m f m f m f m f
 dialogue:
 - Je voudrais un rendez-vous, s'il vous plaît.
   es: Quisiera una cita, por favor.
   pron.es: … raⁿde*vu* …
+  it: Vorrei un appuntamento, per favore.
+  pron.it: … raⁿde*vu* …
 - Mardi à neuf heures ?
   es: ¿El martes a las nueve?
   pron.es: mar*di* …
+  it: Martedì alle nove?
+  pron.it: mar*di* …
 - Mardi, je ne peux pas.
   es: El martes no puedo.
+  it: Martedì non posso.
 - Jeudi à quinze heures ?
   es: ¿El jueves a las tres?
   pron.es: žø*di* … kèⁿz …
+  it: Giovedì alle quindici?
+  pron.it: žø*di* … kèⁿz …
 - Je préfère le matin.
   es: Prefiero por la mañana.
   pron.es: … ma*tèⁿ*
+  it: Preferisco la mattina.
+  pron.it: … ma*tèⁿ*
 - Vendredi matin, alors ?
   es: ¿Entonces, el viernes por la mañana?
   pron.es: vaⁿdrë*di* …
+  it: Allora venerdì mattina?
+  pron.it: vaⁿdrë*di* …
 - Vendredi... Vous n'avez rien en août ?
   es: El viernes... ¿No tiene nada en agosto?
   pron.es: … ut
+  it: Venerdì... Lei non ha niente in agosto?
+  pron.it: … ut
 - En août, le docteur est en vacances.
   es: En agosto, el doctor está de vacaciones.
   pron.es: … dOk*tœ‣r* … va*kaⁿs*
+  it: In agosto il medico è in vacanza.
+  pron.it: … dOk*tœ‣r* … va*kaⁿs*
 - Moi aussi. Bon, vendredi.
   es: Yo también. Bueno, el viernes.
+  it: Anch'io. Va bene, venerdì.
 
 sounds.es:
 1. Août se dice ut: la a no suena, y oû da una sola u, como la u de «tú» sin la t que la sigue.
 2. Vacances se dice va*kaⁿs*: la -ces suena s, y la nasal aⁿ es la misma de grand (lección 10), sin n.
+
+sounds.it:
+1. Août si dice ut: la a non si sente, oû dà una sola u, come in «luna», e la t finale si pronuncia netta, senza la vocale d'appoggio.
+2. Vacances si dice va*kaⁿs*: la -ces finale suona s, come la s sorda di «sole», e la nasale aⁿ è quella di grand (lezione 10): una a che esce anche dal naso, senza la n.
 
 notes.es:
 1. Je voudrais un rendez-vous: «quisiera una cita». Je voudrais es el condicional de cortesía de vouloir, como quería en español; lo veremos más adelante. Un rendez-vous es «una cita», también con el médico: el francés usa la misma palabra para cualquier cita.
@@ -600,75 +675,123 @@ notes.es:
 6. En août, le docteur est en vacances: con los meses y con el verano se usa en: en août, en été (en verano). Con la primavera se dice au: au printemps. Les vacances es siempre plural, y être en vacances es «estar de vacaciones».
 7. Moi aussi: «yo también». Aussi va después del pronombre, como en la lección 26.
 
+notes.it:
+1. Je voudrais un rendez-vous: «vorrei un appuntamento». Je voudrais è il condizionale di cortesia di vouloir, come il nostro vorrei (lo hai già visto nella lezione 15). Un rendez-vous è «un appuntamento», anche dal medico: il francese usa la stessa parola per ogni appuntamento.
+2. Mardi, jeudi, vendredi: «martedì», «giovedì», «venerdì». Qui francese e italiano vanno d'accordo: i giorni vanno in minuscola e senza articolo, come nella tabella della lezione 21.
+3. Mardi, je ne peux pas: «non posso». Ne ... pas circonda il verbo: ne va prima di peux, pas dopo, come nella lezione 27. In italiano c'è solo non, prima del verbo.
+4. Je préfère le matin: préférer è «preferire». Le matin è «la mattina» e le soir è «la sera», senza preposizione, come in italiano: preferisco la mattina.
+5. Vous n'avez rien en août ?: rien è «niente» o «nulla». Come pas, sta intorno al verbo con ne: vous n'avez rien è «Lei non ha niente».
+6. En août, le docteur est en vacances: le docteur è «il medico». Con i mesi si usa en, come in italiano: en août, «in agosto»; con le stagioni si dice en été (l'été è maschile, l'estate femminile) e au printemps, mentre l'italiano dice in primavera. Les vacances è sempre al plurale in francese: être en vacances è «essere in vacanza», dove l'italiano usa anche il singolare.
+7. Moi aussi: «anch'io». Aussi va dopo il pronome, come nella lezione 26 (moi aussi), mentre in italiano anche sta davanti: anch'io.
+
 ex1:
 - Mardi, je ne peux pas, monsieur.
   es: El martes no puedo, señor.
+  it: Martedì non posso, signore.
 - Je préfère le soir.
   es: Prefiero por la noche.
+  it: Preferisco la sera.
 - Vous êtes en vacances, madame ?
   es: ¿Está usted de vacaciones, señora?
+  it: È in vacanza, signora?
 - Il n'y a rien en août, monsieur.
   es: No hay nada en agosto, señor.
+  it: Non c'è niente in agosto, signore.
 - Jeudi, je travaille le matin.
   es: El jueves trabajo por la mañana.
+  it: Giovedì lavoro la mattina.
 
 ex2:
 - Je [préfère] le matin.
   es: Prefiero por la mañana.
+  it: Preferisco la mattina.
 - Vendredi, je ne [peux] pas.
   es: El viernes no puedo.
+  it: Venerdì non posso.
 - En [août], le docteur est en vacances.
   es: En agosto, el doctor está de vacaciones.
+  it: In agosto il medico è in vacanza.
 - Il n'y a [rien] en août.
   es: No hay nada en agosto.
+  it: Non c'è niente in agosto.
 - Moi [aussi].
   es: Yo también.
+  it: Anch'io.
 
 culture.es:
 En agosto muchas tiendas, consultas y panaderías cierran durante dos o tres semanas, así que conviene pedir la cita antes o después de las vacaciones de verano.
 
+culture.it:
+In agosto molti negozi, studi medici e panetterie chiudono per due o tre settimane, così conviene fissare l'appuntamento prima o dopo le ferie d'estate. In Italia succede lo stesso ad agosto, quando molte attività abbassano la saracinesca.
+
 == 31 A2
 numeral: Trente et unième leçon
 numeral.pron.es: traⁿt e ü*nyèm* lë*soⁿ*
+numeral.pron.it: traⁿt e ü*nyèm* lë*ssoⁿ*
 title: Tu le vois ?
 title.es: ¿Lo ves?
+title.it: Lo vedi?
 
 voices: f m f m f m f m f m
 dialogue:
 - Tu vois Marc ?
   es: ¿Ves a Marc?
   pron.es: … vua mark
+  it: Vedi Marc?
+  pron.it: … vua mark
 - Non, je ne le vois pas.
   es: No, no lo veo.
+  it: No, non lo vedo.
 - Tu l'appelles ?
   es: ¿Lo llamas?
   pron.es: … la*pèl*
+  it: Lo chiami?
+  pron.it: … la*pèl*
 - Je l'appelle... Il ne répond pas.
   es: Lo llamo... No contesta.
   pron.es: … la*pèl* … re*poⁿ* …
+  it: Lo chiamo... Non risponde.
+  pron.it: … la*pèl* … re*poⁿ* …
 - Tu lui envoies un message ?
   es: ¿Le mandas un mensaje?
   pron.es: … aⁿ*vua* … mè*sa‣ž*
+  it: Gli mandi un messaggio?
+  pron.it: … aⁿ*vua* … mè*ssa‣ž*
 - Je lui envoie un message.
   es: Le mando un mensaje.
   pron.es: … aⁿ*vua* …
+  it: Gli mando un messaggio.
+  pron.it: … aⁿ*vua* …
 - Et sa sœur ? Tu la connais ?
   es: ¿Y su hermana? ¿La conoces?
   pron.es: … sœ‣r …
+  it: E sua sorella? La conosci?
+  pron.it: … sœ‣r …
 - Je la connais, mais je n'ai pas son numéro.
   es: La conozco, pero no tengo su número.
   pron.es: … ne … nüme*ro*
+  it: La conosco, ma non ho il suo numero.
+  pron.it: … ne … nüme*ro*
 - Regarde ! Là-bas, le monsieur avec la valise rouge !
   es: ¡Mira! Allí, el señor con la maleta roja.
   pron.es: … va*li‣z* ru‣ž
+  it: Guarda! Laggiù, il signore con la valigia rossa!
+  pron.it: … va*li‣z* ru‣ž
 - C'est lui ? Il a changé de cheveux.
   es: ¿Es él? Ha cambiado de peinado.
   pron.es: … shaⁿ*že* … shë*vø*
+  it: È lui? Ha cambiato pettinatura.
+  pron.it: … sciaⁿ*že* … scë*vø*
 
 sounds.es:
 1. Sœur se dice sœ‣r: la œu suena œ, con los labios redondos como para una o y la lengua como para una è; la r va al fondo de la garganta.
 2. Cheveux se dice shë*vø*: la ch suena sh, y la -x final no suena.
 3. Appelle se dice a*pèl*: las dobles pp y ll suenan simples, y la è es abierta.
+
+sounds.it:
+1. Sœur si dice sœ‣r: la œu suona œ, con le labbra tonde come per una o e la lingua come per una è; la r va in gola, come la «r moscia».
+2. Cheveux si dice scë*vø*: la ch suona sc, come in «scena», e la -x finale non si sente.
+3. Appelle si dice a*pèl*: le doppie pp e ll si dicono semplici, senza allungarle, e la è è aperta, come in «bello».
 
 notes.es:
 1. Tu vois Marc ?: «¿ves a Marc?». Voir es «ver»: je vois, tu vois. En francés no hay «a» personal: la persona va detrás del verbo sin preposición, tu vois Marc.
@@ -680,72 +803,118 @@ notes.es:
 7. Regarde ! Là-bas, le monsieur avec la valise rouge !: regarder es «mirar»; là-bas es «allí», como en la lección 4. La valise es «la maleta», y rouge es «rojo», con la misma forma en femenino.
 8. C'est lui ? Il a changé de cheveux: lui es «él», la forma que va sola, como en la lección 23. Changer de es «cambiar de», y les cheveux, «el pelo», van en plural. Il a changé es un pasado que lo veremos más adelante.
 
+notes.it:
+1. Tu vois Marc ?: «vedi Marc?». Voir è «vedere»: je vois, tu vois. Come in italiano, la persona che si vede non ha preposizione davanti.
+2. Je ne le vois pas: «non lo vedo». Le è il complemento diretto, «lo» per un uomo o una cosa maschile; sta tra ne e il verbo, come in italiano. La è «la», e les è «li» o «le», secondo il genere.
+3. Tu l'appelles ? Je l'appelle: «lo chiami? Lo chiamo». Appeler è «chiamare», e l' sta per le o la davanti a vocale. Il ne répond pas è «non risponde»: répondre è «rispondere», e come in italiano si dice anche per il telefono.
+4. Tu lui envoies un message ?: «gli mandi un messaggio?». Envoyer è «mandare» (anche «inviare»), e le message è «il messaggio». Lui è il complemento indiretto: vale «gli» (a lui) e «le» (a lei), e sta davanti al verbo, come in italiano. Leur, «a loro», in italiano è «gli» davanti al verbo, come lui.
+5. Et sa sœur ? Tu la connais ?: «e sua sorella? La conosci?». Sœur è «sorella». La è il complemento diretto di connaître, «conoscere», e sta davanti al verbo, come in italiano. Connaître è «conoscere» per persone e luoghi, come nella lezione 13 (tu connais le restaurant).
+6. Je la connais, mais je n'ai pas son numéro: «la conosco, ma non ho il suo numero». Il francese non mette l'articolo davanti al possessivo: son numéro. L'italiano sì: il suo numero. Son concorda con la cosa posseduta, numéro, che è maschile, anche se si parla di una donna, come suo in italiano.
+7. Regarde ! Là-bas, le monsieur avec la valise rouge !: regarder è «guardare»; là-bas è «laggiù». La valise è «la valigia», e rouge non cambia al femminile, mentre in italiano rosso fa rossa: la valigia rossa.
+8. C'est lui ? Il a changé de cheveux: lui vale «lui» quando sta da solo, come nella lezione 23. Changer de è «cambiare», e cheveux è «capelli», sempre al plurale: il francese dice «cambiare di capelli», l'italiano «cambiare pettinatura». Il a changé è il passato prossimo con avoir, come in italiano: ha cambiato.
+
 ex1:
 - Je ne peux pas venir, monsieur.
   es: No puedo venir, señor.
+  it: Non posso venire, signore.
 - Je lui envoie un message, madame.
   es: Le mando un mensaje, señora.
+  it: Le mando un messaggio, signora.
 - Vous la connaissez, monsieur ?
   es: ¿La conoce, señor?
+  it: La conosce, signore?
 - Je ne la vois pas, madame.
   es: No la veo, señora.
+  it: Non la vedo, signora.
 - Il ne répond pas, madame.
   es: No contesta, señora.
+  it: Non risponde, signora.
 
 ex2:
 - Tu [vois] la valise rouge ?
   es: ¿Ves la maleta roja?
+  it: Vedi la valigia rossa?
 - Je ne [le] vois pas.
   es: No lo veo.
+  it: Non lo vedo.
 - Tu [lui] envoies un message ?
   es: ¿Le mandas un mensaje?
+  it: Gli mandi un messaggio?
 - Je [la] connais.
   es: La conozco.
+  it: La conosco.
 - C'est [lui] ?
   es: ¿Es él?
+  it: È lui?
 
 culture.es:
 En los mensajes, los franceses escriben muchas abreviaturas: mdr (mort de rire, «muerto de risa»), stp (s'il te plaît, por favor), bjr (bonjour, buenos días) y slt (salut, hola). Son habituales entre amigos y en mensajes cortos.
 
+culture.it:
+Nei messaggi i francesi usano molte abbreviazioni: mdr (mort de rire, «morto dalle risate»), stp (s'il te plaît, per favore), bjr (bonjour, buongiorno) e slt (salut, ciao). Sono comuni tra amici e nei messaggi brevi. Anche in italiano si abbrevia: «tvb» vuol dire «ti voglio bene».
+
 == 32 A2
 numeral: Trente-deuxième leçon
 numeral.pron.es: traⁿtdø*zyèm* lë*soⁿ*
+numeral.pron.it: traⁿtdø*zyèm* lë*ssoⁿ*
 title: Où allez-vous ?
 title.es: ¿Adónde va usted?
+title.it: Dove va?
 
 voices: m f m f m f m f m f
 dialogue:
 - Où allez-vous, madame ?
   es: ¿Adónde va, señora?
+  it: Dove va, signora?
 - À l'aéroport, s'il vous plaît.
   es: Al aeropuerto, por favor.
   pron.es: … laero*pO‣r* …
+  it: All'aeroporto, per favore.
+  pron.it: … laero*pO‣r* …
 - Vous partez en vacances ?
   es: ¿Se va de vacaciones?
   pron.es: … par*te* …
+  it: Parte per le vacanze?
+  pron.it: … par*te* …
 - Non, je rentre chez moi.
   es: No, vuelvo a casa.
+  it: No, torno a casa.
 - Où habitez-vous ?
   es: ¿Dónde vive usted?
+  it: Dove abita?
 - À Séville.
   es: En Sevilla.
   pron.es: … se*vil*
+  it: A Siviglia.
+  pron.it: … se*vil*
 - Et que faites-vous à Paris ?
   es: ¿Y qué hace usted en París?
+  it: E cosa fa a Parigi?
 - Je travaille ici une semaine par mois.
   es: Trabajo aquí una semana al mes.
   pron.es: … së*mèn* pa‣r mua
+  it: Lavoro qui una settimana al mese.
+  pron.it: … së*mèn* pa‣r mua
 - Et vous préférez Paris ou Séville ?
   es: ¿Y usted prefiere París o Sevilla?
   pron.es: … prefe*re* …
+  it: E Lei preferisce Parigi o Siviglia?
+  pron.it: … prefe*re* …
 - Je préfère le taxi de Séville. Le chauffeur ne pose pas de questions.
   es: Prefiero el taxi de Sevilla. El conductor no hace preguntas.
   pron.es: … tak*si* … sho*fœ‣r* … po‣z … kès*tyoⁿ*
+  it: Preferisco il taxi di Siviglia. Il tassista non fa domande.
+  pron.it: … tak*si* … scio*fœ‣r* … po‣z … kès*tyoⁿ*
 
 sounds.es:
 1. Allez-vous se dice ale*vu*: la -ez de allez suena e, y la -s de vous no suena.
 2. La -ille de Séville suena il, con la l clara: se*vil*, como en facile (lección 23).
 3. Aéroport se dice aero*pO‣r*: la o de -port es abierta y se alarga delante de la r final.
+
+sounds.it:
+1. Allez-vous si dice ale*vu*: la -ez di allez suona e chiusa, come in «sera», e la -s di vous non si sente.
+2. La -ille di Séville suona il, con la l chiara, come in «vile»: non il «gli» di «figlio».
+3. Aéroport si dice aero*pO‣r*: la o di -port è aperta, come in «porta», e si allunga davanti alla r finale.
 
 notes.es:
 1. Où allez-vous, madame ?: «¿adónde va, señora?». Hay tres formas de preguntarlo: Vous allez où ? (la hablada), Où est-ce que vous allez ? (la de todos los días) y Où allez-vous ? (la de inversión, más cuidada, con guion). Aller es «ir»: vous allez es «usted va».
@@ -757,73 +926,120 @@ notes.es:
 7. Je travaille ici une semaine par mois: une semaine es «una semana», y par mois es «al mes»: par es «por», y aquí se traduce por «al». Ici es «aquí».
 8. Le chauffeur ne pose pas de questions: le chauffeur es «el conductor» (el chófer viene de ahí). Después de ne ... pas, el artículo des se convierte en de: pas de questions es «no hace preguntas», como pas de lait en la lección 12.
 
+notes.it:
+1. Où allez-vous, madame ?: «dove va, signora?». In francese ci sono tre modi per chiederlo: Vous allez où ? (quello parlato), Où est-ce que vous allez ? (quello di tutti i giorni) e Où allez-vous ? (quello con l'inversione, più curato, con il trattino). Aller è «andare»: vous allez è «Lei va».
+2. À l'aéroport: l'aéroport è «l'aeroporto». Davanti a vocale à resta com'è, mentre in italiano a + l' diventa all'. Il francese fonde à con le in au, e con les in aux: au musée, «al museo».
+3. Vous partez en vacances ?: partir è «partire», come quando si parte per un viaggio: je pars, il part, vous partez, «Lei parte». Vacances è sempre al plurale, come in italiano: le vacanze.
+4. Je rentre chez moi: rentrer è «tornare a casa», come rientrare in italiano; non è «entrare», che si dice entrer. Chez moi è «a casa mia».
+5. Où habitez-vous ?: habiter è «abitare», come nella lezione 5. Séville, con à e senza articolo, è «a Siviglia», come Bordeaux nella lezione 26: «a Bordeaux». Qui francese e italiano vanno d'accordo.
+6. Et que faites-vous à Paris ?: faites è la seconda plurale di faire, usata da Lei, come in vous faites les courses (lezione 25). In italiano il Lei vuole la terza persona singolare: «Lei fa». Que faites-vous è la forma più curata; qu'est-ce que vous faites è quella di tutti i giorni.
+7. Je travaille ici une semaine par mois: une semaine è «una settimana», e par mois è «al mese»: par vuol dire «per», ma con i periodi si traduce con «al». Ici è «qui».
+8. Le chauffeur ne pose pas de questions: le chauffeur è «il tassista», qui. Dopo ne ... pas, il des diventa de: pas de questions è «non fa domande», come pas de lait nella lezione 12.
+
 ex1:
 - Vous allez où, monsieur ?
   es: ¿Adónde va, señor?
+  it: Dove va, signore?
 - Je rentre chez moi, madame.
   es: Vuelvo a casa, señora.
+  it: Torno a casa, signora.
 - Je travaille ici le lundi, monsieur.
   es: Trabajo aquí los lunes, señor.
+  it: Lavoro qui il lunedì, signore.
 - Vous partez à Paris, madame ?
   es: ¿Se va a París, señora?
+  it: Parte per Parigi, signora?
 - Je préfère le taxi, monsieur.
   es: Prefiero el taxi, señor.
+  it: Preferisco il taxi, signore.
 
 ex2:
 - [Où] allez-vous, madame ?
   es: ¿Adónde va, señora?
+  it: Dove va, signora?
 - À l'[aéroport], s'il vous plaît.
   es: Al aeropuerto, por favor.
+  it: All'aeroporto, per favore.
 - Je [rentre] chez moi.
   es: Vuelvo a casa.
+  it: Torno a casa.
 - Je travaille ici une semaine [par] mois.
   es: Trabajo aquí una semana al mes.
+  it: Lavoro qui una settimana al mese.
 - Vous [habitez] à Séville ?
   es: ¿Vive usted en Sevilla?
+  it: Abita a Siviglia?
 
 culture.es:
 París tiene dos grandes aeropuertos: Roissy-Charles-de-Gaulle, al norte de la ciudad, y Orly, al sur. Desde los dos se llega al centro en el RER, la red de trenes que cruza la ciudad, más rápida que el metro para las distancias largas.
 
+culture.it:
+Parigi ha due grandi aeroporti: Roissy-Charles-de-Gaulle, a nord della città, e Orly, a sud. Da entrambi si arriva in centro con il RER, la rete di treni che attraversa la città, più veloce della metropolitana sulle distanze lunghe.
+
 == 33 A2
 numeral: Trente-troisième leçon
 numeral.pron.es: traⁿttrua*zyèm* lë*soⁿ*
+numeral.pron.it: traⁿttrua*zyèm* lë*ssoⁿ*
 title: Vous connaissez quelqu'un ?
 title.es: ¿Conoce a alguien?
+title.it: Conosce qualcuno?
 
 voices: f m f m f m f m f m
 dialogue:
 - Vous connaissez quelqu'un qui parle espagnol ?
   es: ¿Conoce a alguien que hable español?
   pron.es: … kèl*kœⁿ* … parl …
+  it: Conosce qualcuno che parla spagnolo?
+  pron.it: … kèl*kœⁿ* … parl …
 - Oui, je connais madame Leroy.
   es: Sí, conozco a la señora Leroy.
   pron.es: … lë*rua*
+  it: Sì, conosco la signora Leroy.
+  pron.it: … lë*rua*
 - Elle sait traduire ?
   es: ¿Sabe traducir?
   pron.es: … sè tra*düi‣r*
+  it: Sa tradurre?
+  pron.it: … sè tra*düi‣r*
 - Elle sait tout faire.
   es: Sabe hacer de todo.
   pron.es: … tu …
+  it: Sa fare di tutto.
+  pron.it: … tu …
 - Elle est où ?
   es: ¿Dónde está?
+  it: Dov'è?
 - Au troisième étage.
   es: En la tercera planta.
   pron.es: … trua*zyèm* e*ta‣ž*
+  it: Al terzo piano.
+  pron.it: … trua*zyèm* e*ta‣ž*
 - Vous pouvez lui demander ?
   es: ¿Puede preguntarle?
   pron.es: … pu*ve* … dëmaⁿ*de*
+  it: Può chiederle?
+  pron.it: … pu*ve* … dëmaⁿ*de*
 - Je ne peux pas.
   es: No puedo.
+  it: Non posso.
 - Pourquoi ?
   es: ¿Por qué?
+  it: Perché?
 - C'est ma chef. On ne lui demande rien, on attend.
   es: Es mi jefa. A ella no se le pregunta nada: se espera.
   pron.es: … dë*maⁿd* … a*taⁿ*
+  it: È il mio capo. A lei non si chiede niente, si aspetta.
+  pron.it: … dë*maⁿd* … a*taⁿ*
 
 sounds.es:
 1. Connaissez se dice kOnè*se*: la -ss- suena s, y la -ez final suena e, como en finissez de la lección 25.
 2. Quelqu'un se dice kèl*kœⁿ*: la qu suena k, y la -un final es la nasal œⁿ, sin n.
 3. Troisième se dice trua*zyèm*: la oi suena ua, y la s entre vocales suena z, como en la lección 2 con française.
+
+sounds.it:
+1. Connaissez si dice kOnè*sse*: la -ss- si dice s semplice, senza allungarla come in «sasso», e la -ez finale suona e chiusa, come in «sera», come in finissez (lezione 25).
+2. Quelqu'un si dice kèl*kœⁿ*: la qu suona k, come in «casa», e la -un finale è la nasale œⁿ, senza la n.
+3. Troisième si dice trua*zyèm*: la oi suona ua, come in «quando», e la s tra due vocali è sonora, come in «sbaglio», non la z di «zio».
 
 notes.es:
 1. Vous connaissez quelqu'un qui parle espagnol ?: connaître es «conocer», con personas y lugares, y savoir es «saber», con hechos y con saber hacer algo. Es la misma división que en español: conocer y saber.
@@ -835,65 +1051,106 @@ notes.es:
 7. C'est ma chef. On ne lui demande rien, on attend: la chef es la forma hablada para una jefa, y le chef es el jefe. Rien es «nada», con ne alrededor del verbo; on es «se» en esta frase, y on attend es «se espera».
 8. Quelqu'un y rien aparecen aquí, como «alguien» y «nada». Personne («nadie») y quelque chose («algo») pertenecen a la misma familia: ne ... personne lo veremos más adelante.
 
+notes.it:
+1. Vous connaissez quelqu'un qui parle espagnol ?: connaître è «conoscere», con persone e luoghi, e savoir è «sapere», con i fatti e con il saper fare. È la stessa divisione dell'italiano: conoscere e sapere.
+2. Quelqu'un è «qualcuno», e qui è il relativo di soggetto di parle, come nella lezione 26: quelqu'un qui parle è «qualcuno che parla».
+3. Je connais madame Leroy: «conosco la signora Leroy». Davanti a madame e monsieur seguiti dal cognome il francese non mette l'articolo, l'italiano sì: madame Leroy, la signora Leroy.
+4. Elle sait traduire ? Elle sait tout faire.: savoir davanti a un verbo è «saper fare», come in italiano: elle sait traduire è «sa tradurre». Tout è «tutto»; tout faire è «fare di tutto».
+5. Au troisième étage: étage è «piano», e troisième è «terzo». Au è à + le, come in italiano: al terzo piano.
+6. Vous pouvez lui demander ? Je ne peux pas: demander è «chiedere» (o «domandare»). Lui è «a lei» qui, come nella lezione 31, e va davanti al verbo: può chiederle. Ne ... pas circonda peux.
+7. C'est ma chef. On ne lui demande rien, on attend: chef al femminile è la chef, con l'articolo che cambia; in italiano si dice di solito «il mio capo» anche per una donna. Rien è «niente», con ne intorno al verbo, come pas. On è «si» in questa frase, come in italiano: on attend è «si aspetta».
+8. Quelqu'un e rien compaiono qui, come «qualcuno» e «niente». Personne («nessuno») e quelque chose («qualcosa») sono della stessa famiglia: ne ... personne lo vedremo più avanti.
+
 ex1:
 - Je connais quelqu'un à Lyon.
   es: Conozco a alguien en Lyon.
+  it: Conosco qualcuno a Lione.
 - Elle sait faire la cuisine, madame ?
   es: ¿Sabe cocinar, señora?
+  it: Sa cucinare, signora?
 - Il est au troisième étage, monsieur.
   es: Está en la tercera planta, señor.
+  it: È al terzo piano, signore.
 - Je ne sais pas, madame.
   es: No lo sé, señora.
+  it: Non lo so, signora.
 - Vous pouvez demander, monsieur ?
   es: ¿Puede preguntar, señor?
+  it: Può chiedere, signore?
 
 ex2:
 - Je [connais] madame Leroy.
   es: Conozco a la señora Leroy.
+  it: Conosco la signora Leroy.
 - Elle [sait] traduire.
   es: Sabe traducir.
+  it: Sa tradurre.
 - Elle sait [tout] faire.
   es: Sabe hacer de todo.
+  it: Sa fare di tutto.
 - Vous pouvez [lui] demander ?
   es: ¿Puede preguntarle?
+  it: Può chiederle?
 - On ne lui demande [rien].
   es: No se le pregunta nada.
+  it: A lei non si chiede niente.
 
 culture.es:
 En Francia la planta baja se llama le rez-de-chaussée, y los pisos se cuentan desde el primero que está encima, como en España: le premier étage es el primer piso.
 
+culture.it:
+In Francia il pianterreno si chiama rez-de-chaussée, e i piani si contano a partire dal primo sopra, come in Italia: le premier étage è il primo piano.
+
 == 34 A2
 numeral: Trente-quatrième leçon
 numeral.pron.es: traⁿtkatri*èm* lë*soⁿ*
+numeral.pron.it: traⁿtkatri*èm* lë*ssoⁿ*
 title: Donnez-moi ça !
 title.es: ¡Deme eso!
+title.it: Mi dia quello!
 
 voices: f m f m f m f m
 dialogue:
 - Donne-moi ton téléphone.
   es: Dame tu móvil.
   pron.es: dOn*mua* toⁿ tele*fOn*
+  it: Dammi il tuo telefono.
+  pron.it: dOn*mua* toⁿ tele*fOn*
 - Pourquoi ?
   es: ¿Por qué?
+  it: Perché?
 - Parce que tu ne manges pas.
   es: Porque no comes.
   pron.es: … maⁿž …
+  it: Perché non mangi.
+  pron.it: … maⁿž …
 - Je mange !
   es: ¡Como!
+  it: Mangio!
 - Tu regardes ton écran. Mange !
   es: Miras la pantalla. ¡Come!
   pron.es: … rë*gard* … e*kraⁿ* …
+  it: Guardi il tuo schermo. Mangia!
+  pron.it: … rë*gard* … e*kraⁿ* …
 - Bon, prends-le.
   es: Vale, cógelo.
+  it: Va bene, prendilo.
 - Merci. Maintenant, mange.
   es: Gracias. Ahora, come.
   pron.es: … mèⁿt*naⁿ* …
+  it: Grazie. Adesso, mangia.
+  pron.it: … mèⁿt*naⁿ* …
 - Mais toi, tu regardes mon téléphone !
   es: ¡Pero tú miras mi móvil!
+  it: Ma tu guardi il mio telefono!
 
 sounds.es:
 1. Écran se dice e*kraⁿ*: la é es una e cerrada, y la -an final es la nasal aⁿ, sin n.
 2. Donne-moi se dice dOn*mua*: la -e de donne no suena, la o es abierta, y moi se dice mua.
+
+sounds.it:
+1. Écran si dice e*kraⁿ*: la é è una e chiusa, come in «sera», e la -an finale è la nasale aⁿ, senza la n.
+2. Donne-moi si dice dOn*mua*: la -e di donne non si sente, la o è aperta, come in «porta», e moi si dice mua.
 
 notes.es:
 1. Donnez-moi ça !, el título, es la forma de usted (vous): donnez. Donne-moi ton téléphone es la de tú: donne, con la forma del imperativo de donner, «dar». El imperativo se forma con el verbo sin pronombre: donne, mange, prends.
@@ -904,78 +1161,114 @@ notes.es:
 6. Bon, prends-le. Merci. Maintenant, mange.: prends es el imperativo de prendre, «coger» o «tomar»; le es «lo», y va detrás con guion. Maintenant es «ahora»: no tiene nada que ver con mantener, que es maintenir.
 7. Mais toi, tu regardes mon téléphone !: toi es «tú» destacado, como moi en la lección 2. Después del imperativo van moi y toi, como en donne-moi.
 
+notes.it:
+1. Donnez-moi ça !, il titolo, è la forma di Lei (vous): donnez. Donne-moi ton téléphone è la forma di tu: donne, la forma dell'imperativo di donner, «dare». L'imperativo è il verbo da solo, come in italiano: donne, mange, prends. Per Lei l'imperativo italiano viene dal congiuntivo: «mi dia», «mangi», «prenda».
+2. Donne-moi: il pronome va dopo l'imperativo. Il francese lo unisce con il trattino, l'italiano lo attacca al verbo: dammi, prendilo. Nella negazione il pronome torna davanti al verbo e senza trattino: ne le prends pas, «non lo prendere».
+3. Parce que tu ne manges pas: parce que sono due parole in francese, mentre in italiano perché è una sola (lezione 23). Ne ... pas circonda il verbo manges, «mangi».
+4. Je mange !: manger è «mangiare»; all'imperativo di tu perde la -s: mange, «mangia». Con Lei sarebbe mangez, «mangi»; con noi mangeons, «mangiamo».
+5. Tu regardes ton écran: ton è «tuo» davanti a un nome maschile. Il francese non mette l'articolo, mentre l'italiano dice il tuo schermo, come per il possessivo della lezione 31. Écran è «schermo».
+6. Bon, prends-le. Merci. Maintenant, mange.: prends è l'imperativo di prendre, «prendere»; le è «lo», e va dietro con trattino. Maintenant è «adesso»: non ha nulla a che fare con «mantenere», che è maintenir.
+7. Mais toi, tu regardes mon téléphone !: toi è «tu» messo in risalto, e in italiano si dice «ma tu». Mon è «il mio»: l'italiano aggiunge l'articolo, il francese no, come ton nella nota 5.
+
 ex1:
 - Donne-moi ça, papa.
   es: Dame eso, papá.
+  it: Dammi quello, papà.
 - Mange, mon petit !
   es: ¡Come, pequeño!
+  it: Mangia, piccolo mio!
 - Ne prends pas ça, papa.
   es: No cojas eso, papá.
+  it: Non prendere quello, papà.
 - Ton écran est grand, papa.
   es: Tu pantalla es grande, papá.
+  it: Il tuo schermo è grande, papà.
 - Prenez-le, madame.
   es: Cójalo, señora.
+  it: Lo prenda, signora.
 
 ex2:
 - [Donne]-moi ton téléphone.
   es: Dame tu móvil.
+  it: Dammi il tuo telefono.
 - [Mange] !
   es: ¡Come!
+  it: Mangia!
 - Tu ne [manges] pas.
   es: No comes.
+  it: Non mangi.
 - Bon, [prends]-le.
   es: Vale, cógelo.
+  it: Va bene, prendilo.
 - Mais toi, tu regardes [mon] téléphone !
   es: ¡Pero tú miras mi móvil!
+  it: Ma tu guardi il mio telefono!
 
 aside.es:
 Mañana llega una lección de repaso, y después el curso empieza a usar el pasado.
+
+aside.it:
+Domani arriva una lezione di ripasso, e dopo il corso comincia a usare il passato.
 
 == 35 A2
 kind: revision
 numeral: Trente-cinquième leçon
 numeral.pron.es: traⁿtsèⁿ*kyèm* lë*soⁿ*
+numeral.pron.it: traⁿtsèⁿ*kyèm* lë*ssoⁿ*
 title: Révision
 title.es: Repaso
+title.it: Ripasso
 
 voices: f m f m f m f m f m f m
 dialogue:
 - Bonjour, monsieur. Vous avez mon parapluie ?
   es: Buenos días, señor. ¿Tiene usted mi paraguas?
   refs: 1 8
+  it: Buongiorno, signore. Lei ha il mio ombrello?
 - Il est rouge ou noir ?
   es: ¿Es rojo o negro?
   refs: 22 31
+  it: È rosso o nero?
 - Rouge. Et très petit.
   es: Rojo. Y muy pequeño.
   refs: 22 31
+  it: Rosso. E molto piccolo.
 - Plus petit que ma main ?
   es: ¿Más pequeño que mi mano?
   refs: 29
+  it: Più piccolo della mia mano?
 - Non ! Mais il est très vieux. Je le connais depuis vingt ans.
   es: ¡No! Pero es muy viejo. Lo conozco desde hace veinte años.
   refs: 16 20 31 33
+  it: No! Ma è molto vecchio. Lo conosco da vent'anni.
 - Rouge, petit, vieux... Je ne le vois pas.
   es: Rojo, pequeño, viejo... No lo veo.
   refs: 20 31
+  it: Rosso, piccolo, vecchio... Non lo vedo.
 - Regardez bien, s'il vous plaît. Là-bas ?
   es: Mire bien, por favor. ¿Allí?
   refs: 4 31 34
+  it: Guardi bene, per favore. Laggiù?
 - Là-bas, il y a ce parapluie noir.
   es: Allí hay este paraguas negro.
   refs: 8 22
+  it: Laggiù c'è quell'ombrello nero.
 - Il est beaucoup plus grand que mon parapluie.
   es: Es mucho más grande que mi paraguas.
   refs: 3 29
+  it: È molto più grande del mio ombrello.
 - Et beaucoup plus beau. Prenez-le, madame.
   es: Y mucho más bonito. Lléveselo, señora.
   refs: 29 34
+  it: E molto più bello. Lo prenda, signora.
 - Mais ce n'est pas mon parapluie !
   es: ¡Pero este no es mi paraguas!
   refs: 4
+  it: Ma non è il mio ombrello!
 - Je sais. Mais il est plus beau que le vôtre.
   es: Ya lo sé. Pero es más bonito que el suyo.
   refs: 15 29 33
+  it: Lo so. Ma è più bello del Suo.
 
 notes.es:
 Aquí no hay nada que aprender de memoria. Este repaso recoge las seis lecciones anteriores, de la 29 a la 34: las tablas sirven para volver a mirar, y las dudas son normales.
@@ -1041,6 +1334,53 @@ Connaître va con personas y lugares, y savoir con hechos y con saber hacer algo
 Usted, vous, se usa con desconocidos, con personas mayores, en tiendas y en oficinas: vous êtes espagnol ? (lección 2). Tú, tu, se usa entre amigos, en familia y con los jóvenes: tu veux venir ? (lección 27). Cuando dos personas adultas pasan del usted al tú, lo propone una de ellas; hasta entonces, vous.
 
 Con esto has repasado la semana: lo que falte vendrá solo al escucharlo en las lecciones siguientes.
+
+notes.it:
+Qui non c'è nulla da imparare a memoria. Questo ripasso raccoglie le sei lezioni precedenti, dalla 29 alla 34: le tabelle servono per tornarci sopra, e i dubbi sono normali.
+1. Il comparativo (lezione 29)
+| Forma | Significato | Esempio |
+|---|---|---|
+| plus + aggettivo + que | più ... di | plus chaud que le sien |
+| moins + aggettivo + que | meno ... di | moins cher que le parfum de l'année dernière |
+| le plus + aggettivo | il più ... | le plus petit |
+| le moins + aggettivo | il meno ... | le moins cher |
+Aussi ... que, «tanto ... quanto», esprime l'uguaglianza, come nella nota della lezione 29. In questo ripasso: plus petit que ma main ?, beaucoup plus grand que mon parapluie; beaucoup plus è «molto più». Le vôtre, «il Suo» (di Lei), è della famiglia di le sien (lezione 29): lo vedremo più avanti.
+2. I pronomi di complemento diretto e indiretto (lezione 31)
+| Pronome | Significato | Esempio |
+|---|---|---|
+| le | lo | je ne le vois pas |
+| la | la | je la connais |
+| les | li, le | (plurale di le e la) |
+| lui | gli, le (a lui o a lei) | tu lui envoies un message |
+| leur | gli (a loro) | (come lui, al plurale) |
+Vanno davanti al verbo coniugato, e tra ne e il verbo nella negazione, come in italiano: non lo vedo. Con il nome di persona non c'è preposizione, come in italiano: je vois Marc, «vedo Marc».
+3. L'imperativo (lezione 34)
+| Verbo | Forma di tu | Esempio |
+|---|---|---|
+| donner | donne | donne-moi ton téléphone |
+| manger | mange | mange ! |
+| prendre | prends | prends-le |
+| regarder | regarde | regarde ! (lezione 31) |
+Con Lei la forma finisce in -ez: donnez (Donnez-moi ça !, titolo della lezione 34), regardez, prenez-le (questo ripasso). In italiano il Lei dell'imperativo viene dal congiuntivo: «mi dia», «guardi», «prenda». Con -moi, -toi, -le il pronome va dietro al verbo: il francese lo unisce con il trattino, l'italiano lo attacca, come in dammi, prendilo. Nella negazione va davanti al verbo e senza trattino.
+4. Le tre forme per chiedere (lezione 32)
+| Forma | Uso | Esempio |
+|---|---|---|
+| Vous allez où ? | parlata | Vous allez à Bordeaux ? (lezione 26) |
+| Où est-ce que vous allez ? | di tutti i giorni | Qu'est-ce que vous prenez ? (lezione 17) |
+| Où allez-vous ? | con inversione, più curata | Où allez-vous, madame ? |
+Con l'inversione il pronome va dietro al verbo, unito con il trattino: où habitez-vous ?, «dove abita?».
+5. Connaître e savoir (lezioni 13, 19, 33)
+| Verbo | Forma | Esempio |
+|---|---|---|
+| connaître | je connais | je connais madame Leroy |
+| connaître | tu connais | tu connais le restaurant en face ? |
+| connaître | vous connaissez | vous connaissez quelqu'un qui parle espagnol ? |
+| savoir | je sais | je ne sais pas |
+| savoir | elle sait | elle sait traduire |
+Connaître va con persone e luoghi, e savoir con i fatti e con il saper fare: la stessa divisione dell'italiano, conoscere e sapere.
+6. Tu e Lei
+Il Lei (vous) si usa con gli sconosciuti, con le persone anziane, nei negozi e negli uffici: vous êtes espagnol ? (lezione 2). In italiano il Lei vuole la terza persona, «Lei è spagnolo»; in francese vous è la seconda plurale. Il tu si usa tra amici, in famiglia e con i giovani: tu veux venir ? (lezione 27). Quando due adulti passano dal Lei al tu, di solito lo propone uno dei due; fino ad allora, vous.
+Con questo hai ripassato la settimana: quello che manca arriverà da solo, ascoltandolo nelle lezioni successive.
 
 == 36 A2
 numeral: Trente-sixième leçon
