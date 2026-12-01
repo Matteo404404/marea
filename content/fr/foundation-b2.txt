@@ -2437,56 +2437,88 @@ Con questo hai ripassato le lezioni dalla 85 alla 90: quello che ancora non ti e
 == 92 B2
 numeral: Quatre-vingt-douzième leçon
 numeral.pron.es: katrvèⁿdu*zyèm* lë*soⁿ*
+numeral.pron.it: katrvèⁿdu*zyèm* lë*ssoⁿ*
 title: Il faut que tu viennes
 title.es: Tienes que venir
+title.it: Bisogna che tu venga
 
 voices: f m f m f m f m f m f m f m f
 dialogue:
 - Il faut que tu viennes pour Noël.
   es: Tienes que venir por Navidad.
   pron.es: … vyèn …
+  it: Bisogna che tu venga per Natale.
+  pron.it: … vyèn …
 - Je ne sais pas si je peux.
   es: No sé si puedo.
+  it: Non so se posso.
 - Il faut que tu sois là. Toute la famille vient.
   es: Tienes que estar aquí. Viene toda la familia.
   pron.es: … sua …
+  it: Bisogna che tu ci sia. Viene tutta la famiglia.
+  pron.it: … sua …
 - Toute ?
   es: ¿Toda?
+  it: Tutta?
 - Ta tante, ton oncle, tes cousins.
   es: Tu tía, tu tío, tus primos.
   pron.es: … taⁿt … oⁿkl(ë) …
+  it: Tua zia, tuo zio, i tuoi cugini.
+  pron.it: … taⁿt … oⁿkl(ë) …
 - Ma tante qui chante ?
   es: ¿Mi tía, la que canta?
   pron.es: … shaⁿt
+  it: Mia zia, quella che canta?
+  pron.it: … sciaⁿt
 - Elle ne chantera pas. Il faut que tu lui fasses plaisir.
   es: No cantará. Tienes que darle una alegría.
   pron.es: … shaⁿ*tra* … fas plè*zi‣r*
+  it: Non canterà. Bisogna che tu le faccia piacere.
+  pron.it: … sciaⁿ*tra* … fas plè*zi‣r*
 - Je veux bien venir, mais je veux que tu ne fasses pas de dinde.
   es: Vale, iré, pero quiero que no hagas pavo.
   pron.es: … dèⁿd
+  it: Vengo volentieri, ma voglio che tu non faccia il tacchino.
+  pron.it: … dèⁿd
 - Pourquoi ?
   es: ¿Por qué?
+  it: Perché?
 - Pour que je puisse manger autre chose.
   es: Para que pueda comer otra cosa.
   pron.es: … püis maⁿ*že* …
+  it: Perché possa mangiare un'altra cosa.
+  pron.it: … püis maⁿ*že* …
 - Je ferai du saumon.
   es: Haré salmón.
   pron.es: … so*moⁿ*
+  it: Farò del salmone.
+  pron.it: … so*moⁿ*
 - Alors je viens.
   es: Entonces, iré.
+  it: Allora vengo.
 - Et il faut que tu apportes ta guitare.
   es: Y tienes que traer tu guitarra.
   pron.es: … a*pOrt* … gui*ta‣r*
+  it: E bisogna che tu porti la tua chitarra.
+  pron.it: … a*pOrt* … ghi*ta‣r*
 - Pourquoi ?
   es: ¿Por qué?
+  it: Perché?
 - Pour que ta tante ait quelqu'un pour l'accompagner.
   es: Para que tu tía tenga a alguien que la acompañe.
   pron.es: … è … lakoⁿpa*ñe*
+  it: Perché tua zia abbia qualcuno che l'accompagni.
+  pron.it: … è … lakoⁿpa*gne*
 
 sounds.es:
 1. Viennes se dice vyèn: la -es final no suena, y la nn doble no hace nasal la vocal, así que la n sí se oye. No es vient (vyèⁿ), que sí es nasal.
 2. Dinde se dice dèⁿd: la i de din- es una è nasal, y la -e final no suena, pero la d final sí se oye.
 3. Saumon se dice so*moⁿ*: la au suena o, y la -on final es una o nasal, oⁿ, sin n.
+
+sounds.it:
+1. Viennes si dice vyèn: la -es finale non si sente, e la nn doppia si dice una sola n, che non rende nasale la vocale: la n si sente, come in «bene». Non è vient (vyèⁿ), che invece è nasale.
+2. Dinde si dice dèⁿd: la i di din- è una è nasale, la e finale non si dice, ma la d finale si sente, perché la parola è al femminile.
+3. Saumon si dice so*moⁿ*: la au suona o, e la -on finale è una o nasale, oⁿ, senza n.
 
 notes.es:
 1. Il faut que tu viennes: «tienes que venir». En español, después de «tener que» va el infinitivo; en francés, después de il faut que el verbo va en subjuntivo (viennes, de venir). Es siempre así, con cualquier verbo.
@@ -2497,78 +2529,127 @@ notes.es:
 6. Pour que je puisse manger autre chose: pour que es «para que» y lleva subjuntivo, como en español. Puisse es el subjuntivo de pouvoir, con la base ils peuvent (puiss-). Autre chose es «otra cosa».
 7. Ta tante, ma tante: los posesivos cambian según quien habla. La madre dice ta tante a su hijo, y el hijo responde ma tante: la tía es la misma, pero cada uno la nombra desde su lugar.
 
+notes.it:
+1. Il faut que tu viennes: «bisogna che tu venga». Come in italiano dopo «bisogna che» o «è necessario che», il verbo va al congiuntivo (viennes, di venir). Vale per ogni verbo.
+2. Il faut que tu sois là: sois è il congiuntivo di être, viennes quello di venir. Il congiuntivo presente si forma con la base di ils (ils viennent, base vienn-) e le desinenze -e, -es, -e, -ions, -iez, -ent: que tu chantes, que tu viennes. Irregolari frequenti: sois, aies, ait, fasses, ailles, puisses, saches.
+3. Elle ne chantera pas: il futuro, che conosci già, con ne ... pas. Qui la negazione sono due parole attorno al verbo, mentre in italiano c'è solo «non»: «non canterà».
+4. Il faut que tu lui fasses plaisir: faire plaisir à quelqu'un è «fare piacere a qualcuno», la stessa espressione dell'italiano. Lui è «a lei» (la zia) e va davanti al verbo coniugato, prima di fasses. Con «devi» e l'infinito, in italiano il pronome si attacca all'infinito (devi farle piacere); con il congiuntivo sta davanti al verbo, come in francese.
+5. Je veux bien venir è «vengo volentieri»: vouloir bien è accettare con piacere, non un semplice «volere». Je veux que tu ne fasses pas de dinde: dopo vouloir que il verbo va al congiuntivo, come in italiano «voglio che tu non faccia». Dopo la negazione, dinde va con de e senza articolo, come in pas de lait («niente latte»).
+6. Pour que je puisse manger autre chose: pour que è «perché» e vuole il congiuntivo, come in italiano «perché possa». Puisse è il congiuntivo di pouvoir, con la base irregolare puiss-, che non viene da ils peuvent. Autre chose è «un'altra cosa».
+7. Ta tante, ma tante: i possessivi cambiano secondo chi parla. La madre dice ta tante al figlio, e il figlio risponde ma tante: è la stessa zia, nominata da ciascuno dal proprio posto. Con un parente al singolare l'italiano di solito toglie l'articolo, come il francese: mia zia, tua zia. In francese il possessivo non vuole mai l'articolo.
+
 ex1:
 - Il faut que tu viennes ce soir.
   es: Tienes que venir esta noche.
+  it: Bisogna che tu venga stasera.
 - Je veux que tu sois là.
   es: Quiero que estés ahí.
+  it: Voglio che tu ci sia.
 - Je ferai du saumon pour Noël.
   es: Haré salmón para Navidad.
+  it: Farò del salmone per Natale.
 - Elle ne chantera pas.
   es: No cantará.
+  it: Non canterà.
 - Il faut que tu apportes ta guitare.
   es: Tienes que traer tu guitarra.
+  it: Bisogna che tu porti la tua chitarra.
 
 ex2:
 - Il faut que tu [viennes] pour Noël.
   es: Tienes que venir por Navidad.
+  it: Bisogna che tu venga per Natale.
 - Je veux que tu ne [fasses] pas de dinde.
   es: Quiero que no hagas pavo.
+  it: Voglio che tu non faccia il tacchino.
 - Pour que je [puisse] manger autre chose.
   es: Para que pueda comer otra cosa.
+  it: Perché possa mangiare un'altra cosa.
 - Je [ferai] du saumon.
   es: Haré salmón.
+  it: Farò del salmone.
 - Il faut que tu [apportes] ta guitare.
   es: Tienes que traer tu guitarra.
+  it: Bisogna che tu porti la tua chitarra.
 
 culture.es:
 En Francia, la gran cena de Navidad es la del 24 de diciembre, el réveillon, que puede alargarse hasta muy tarde. Entre sus platos típicos están las ostras y el foie gras, y de postre la bûche de Noël, un bizcocho enrollado con forma de tronco de leño.
 
+culture.it:
+In Francia la grande cena di Natale è quella del 24 dicembre, il réveillon, che come il cenone della vigilia in Italia può durare fino a notte fonda. Tra i suoi piatti tipici ci sono le ostriche e il foie gras, e come dolce la bûche de Noël, un biscotto arrotolato a forma di tronco di legno.
+
 == 93 B2
 numeral: Quatre-vingt-treizième leçon
 numeral.pron.es: katrvèⁿrè*zyèm* lë*soⁿ*
+numeral.pron.it: katrvèⁿrè*zyèm* lë*ssoⁿ*
 title: Bien qu'il pleuve
 title.es: Aunque llueva
+title.it: Anche se piove
 
 voices: f m f m f m f m f m f m
 dialogue:
 - Tu cours, bien qu'il pleuve ?
   es: ¿Corres aunque llueva?
   pron.es: … plœ‣v
+  it: Corri anche se piove?
+  pron.it: … plœ‣v
 - Bien qu'il pleuve. Je me suis entraîné six mois.
   es: Aunque llueva. Me he entrenado seis meses.
   pron.es: … aⁿtrè*ne* …
+  it: Anche se piove. Mi sono allenato per sei mesi.
+  pron.it: … aⁿtrè*ne* …
 - Avant que tu partes, mange quelque chose.
   es: Antes de que salgas, come algo.
   pron.es: … part …
+  it: Prima che tu parta, mangia qualcosa.
+  pron.it: … part …
 - J'ai mangé. J'espère que je finirai.
   es: He comido. Espero acabar.
   pron.es: … žès*pè‣r* … fini*re*
+  it: Ho mangiato. Spero di finire.
+  pron.it: … žès*pè‣r* … fini*re*
 - Tu finiras, à condition que tu ne partes pas trop vite.
   es: Acabarás, siempre que no salgas demasiado deprisa.
   pron.es: … fini*ra* … koⁿdi*syoⁿ* …
+  it: Finirai, a condizione che tu non parta troppo in fretta.
+  pron.it: … fini*ra* … koⁿdi*ssyoⁿ* …
 - Je partirai lentement.
   es: Saldré despacio.
   pron.es: … parti*re* …
+  it: Partirò piano.
+  pron.it: … parti*re* …
 - Et après que tu auras fini ?
   es: ¿Y después de que hayas terminado?
+  it: E dopo che avrai finito?
 - Je dormirai deux jours.
   es: Dormiré dos días.
   pron.es: … dOrmi*re* …
+  it: Dormirò due giorni.
+  pron.it: … dOrmi*re* …
 - Et si tu ne finis pas ?
   es: ¿Y si no terminas?
+  it: E se non finisci?
 - Je ferai comme si j'avais fini.
   es: Haré como si hubiera terminado.
+  it: Farò come se avessi finito.
 - Sans que personne le voie ?
   es: ¿Sin que nadie lo vea?
+  it: Senza che nessuno lo veda?
 - Personne ne regarde la fin. Tout le monde regarde le début.
   es: Nadie mira el final. Todo el mundo mira el principio.
   pron.es: … de*bü*
+  it: Nessuno guarda la fine. Tutti guardano l'inizio.
+  pron.it: … de*bü*
 
 sounds.es:
 1. Pleuve se dice plœ‣v: la eu suena œ, con los labios de la o y la lengua de la è; la -e final no suena, y la v final sí se oye, alargada por el signo ‣.
 2. Entraîné se dice aⁿtrè*ne*: la en- es una a nasal, aⁿ, y la ai suena è, abierta; la -é final suena e cerrada, como en café.
 3. Marathon se dice mara*toⁿ*: la th no se pronuncia como en inglés, es una t, y la -on final es una o nasal, oⁿ, sin n.
+
+sounds.it:
+1. Pleuve si dice plœ‣v: la eu suona œ, con le labbra della O e la lingua della è; la e finale non si sente, e la v finale si sente, allungata dal segno ‣.
+2. Entraîné si dice aⁿtrè*ne*: la en- è una a nasale, aⁿ, e la ai suona è, aperta; la -é finale suona e chiusa, come in «sera».
+3. Marathon si dice mara*toⁿ*: la th si legge semplicemente t, e la -on finale è una o nasale, oⁿ, senza n.
 
 notes.es:
 1. Bien qu'il pleuve: bien que va con subjuntivo, como «aunque» con subjuntivo en español (aunque llueva). Pleuve es el subjuntivo de pleuvoir, el verbo de la lluvia, que se usa solo con il: il pleut, «llueve».
@@ -2580,87 +2661,140 @@ notes.es:
 7. Sans que personne le voie: sans que va con subjuntivo, «sin que». Le es «lo», y va delante del verbo voie, de voir: «sin que nadie lo vea».
 8. Personne ne regarde la fin: personne, «nadie», como sujeto va delante de ne y del verbo. Tout le monde, «todo el mundo» (lección 64), lleva el verbo en singular: tout le monde regarde.
 
+notes.it:
+1. Bien qu'il pleuve: bien que va con il congiuntivo, come «benché» in italiano («benché piova»); qui la traduzione dice «anche se piove», più naturale. Pleuve è il congiuntivo di pleuvoir, il verbo della pioggia, che si usa solo con il: il pleut, «piove».
+2. Avant que tu partes: avant que va con il congiuntivo, come «prima che» in italiano («prima che tu parta»). Con lo stesso soggetto il francese usa avant de con l'infinito, come in italiano «prima di partire»: avant de partir.
+3. J'espère que je finirai: espérer que vuole l'indicativo, qui il futuro, e non il congiuntivo. In italiano «spero che» vuole il congiuntivo («spero che tu finisca»), e con lo stesso soggetto si dice «spero di finire»: qui la differenza c'è. Espérer è «sperare» nel senso di desiderare; attendre è «aspettare» qualcuno (lezione 49).
+4. À condition que: vuole il congiuntivo, come «a condizione che» in italiano: «a condizione che tu non parta troppo in fretta». Vite è «in fretta».
+5. Après que tu auras fini: après que va con l'indicativo, qui con il futuro anteriore (auras fini, «avrai finito»), come in italiano «dopo che avrai finito». Qui francese e italiano vanno d'accordo.
+6. Je ferai comme si j'avais fini: comme si vuole l'imperfetto o il piuccheperfetto dell'indicativo, mai il futuro né il condizionale, come «si» della lezione 85. In italiano invece «come se» vuole il congiuntivo: «farò come se avessi finito».
+7. Sans que personne le voie: sans que vuole il congiuntivo, come «senza che» in italiano: «senza che nessuno lo veda». Le è «lo» e va davanti al verbo voie, di voir.
+8. Personne ne regarde la fin: personne, «nessuno», come soggetto va davanti a ne e al verbo; in italiano basta «nessuno guarda», senza «non». Tout le monde, «tutti» (lezione 64), in francese vuole il verbo al singolare, tout le monde regarde; in italiano «tutti» è plurale: guardano.
+
 ex1:
 - Je dormirai deux jours.
   es: Dormiré dos días.
+  it: Dormirò due giorni.
 - Il faut que tu partes.
   es: Tienes que irte.
+  it: Bisogna che tu parta.
 - Bien qu'il pleuve, je cours.
   es: Aunque llueva, corro.
+  it: Anche se piove, corro.
 - J'espère que tu finiras demain.
   es: Espero que acabes mañana.
+  it: Spero che tu finisca domani.
 - Je ferai comme si j'avais le temps.
   es: Haré como si tuviera tiempo.
+  it: Farò come se avessi tempo.
 
 ex2:
 - Avant que tu [partes], mange quelque chose.
   es: Antes de que salgas, come algo.
+  it: Prima che tu parta, mangia qualcosa.
 - Tu finiras, à [condition] que tu ne partes pas trop vite.
   es: Acabarás, siempre que no salgas demasiado deprisa.
+  it: Finirai, a condizione che tu non parta troppo in fretta.
 - Et après que tu [auras] fini ?
   es: ¿Y después de que hayas terminado?
+  it: E dopo che avrai finito?
 - Je ferai comme [si] j'avais fini.
   es: Haré como si hubiera terminado.
+  it: Farò come se avessi finito.
 - Sans que personne le [voie] ?
   es: ¿Sin que nadie lo vea?
+  it: Senza che nessuno lo veda?
 
 == 94 B2
 numeral: Quatre-vingt-quatorzième leçon
 numeral.pron.es: katrvèⁿkatOr*zyèm* lë*soⁿ*
+numeral.pron.it: katrvèⁿkatOr*zyèm* lë*ssoⁿ*
 title: N'importe quoi !
 title.es: ¡Tonterías!
+title.it: Sciocchezze!
 
 voices: f m f m f m f m f m f m f m f m f m
 dialogue:
 - Qu'est-ce que je vous sers ?
   es: ¿Qué le sirvo?
   pron.es: … sè‣r
+  it: Cosa Le servo?
+  pron.it: … sè‣r
 - N'importe quoi.
   es: Lo que sea.
   pron.es: nèⁿ*pOrt* …
+  it: Qualunque cosa.
+  pron.it: nèⁿ*pOrt* …
 - N'importe quoi ?
   es: ¿Lo que sea?
+  it: Qualunque cosa?
 - Oui. Je ne suis pas difficile.
   es: Sí. No soy exigente.
+  it: Sì. Non sono difficile.
 - Un café, alors ?
   es: ¿Un café, entonces?
+  it: Allora un caffè?
 - N'importe quel café.
   es: Cualquier café.
+  it: Qualunque caffè.
 - Vous vous asseyez où ?
   es: ¿Dónde se sienta?
   pron.es: … asè*ye* …
+  it: Dove si siede?
+  pron.it: … assè*ye* …
 - N'importe où.
   es: Donde sea.
+  it: Dovunque.
 - Je vous apporte l'addition quand ?
   es: ¿Cuándo le traigo la cuenta?
   pron.es: … ladi*syoⁿ* …
+  it: Quando Le porto il conto?
+  pron.it: … ladi*ssyoⁿ* …
 - N'importe quand.
   es: Cuando sea.
+  it: Quando vuole.
 - Et vous payez comment ?
   es: ¿Y cómo paga?
   pron.es: … pè*ye* …
+  it: E come paga?
+  pron.it: … pè*ye* …
 - N'importe comment.
   es: Como sea.
+  it: Come vuole.
 - Vous plaisantez ?
   es: ¿Está de broma?
   pron.es: … plèzaⁿ*te*
+  it: Scherza?
+  pron.it: … plèzaⁿ*te*
 - Non. Je suis critique gastronomique. Je teste les serveurs.
   es: No. Soy crítico gastronómico. Pruebo a los camareros.
   pron.es: … kri*tik* gastrono*mik* … tèst … sèr*vœ‣r*
+  it: No. Sono un critico gastronomico. Metto alla prova i camerieri.
+  pron.it: … kri*tik* gastrono*mik* … tèst … sèr*vœ‣r*
 - Et alors ?
   es: ¿Y qué?
+  it: E allora?
 - Vous avez gagné.
   es: Ha ganado.
   pron.es: … ga*ñe*
+  it: Ha vinto.
+  pron.it: … ga*gne*
 - Qu'est-ce que je gagne ?
   es: ¿Y qué gano?
+  it: Che cosa vinco?
 - N'importe quoi.
   es: Lo que sea.
+  it: Qualunque cosa.
 
 sounds.es:
 1. N'importe se dice nèⁿ*pOrt*: la im- es una è nasal, y la -te final sí se oye, la t, porque va delante de la e muda; la O es abierta, como en bonne.
 2. Asseyez se dice asè*ye*: la ss doble suena una sola s, y la -ez final suena e cerrada, como en emmenez (lección 86), no es muda.
 3. Addition se dice adi*syoⁿ*: la dd doble suena una sola d, y la -tion final suena syoⁿ, con la o nasal, oⁿ, sin n.
+
+sounds.it:
+1. N'importe si dice nèⁿ*pOrt*: la im- è una è nasale, la t finale si sente perché precede la e muta, e la O è aperta, come in «porta».
+2. Asseyez si dice asè*ye*: la ss doppia si dice una sola s, e la -ez finale suona e chiusa, come in «emmenez» (lezione 86): non è muta.
+3. Addition si dice adi*syoⁿ*: la dd doppia si dice una sola d, e la -tion finale suona syoⁿ, con la o nasale, oⁿ, senza n.
 
 notes.es:
 1. N'importe quoi: «lo que sea» o «cualquier cosa». Literalmente es «no importa qué»: n'importe + pronombre interrogativo (quoi, quel, où, quand, comment).
@@ -2672,76 +2806,125 @@ notes.es:
 7. Vous plaisantez ?: plaisanter es «bromear»; Vous plaisantez ?, «¿está de broma?». Tester es «probar», poner a prueba: je teste les serveurs, «pruebo a los camareros».
 8. N'importe qui y tu dis n'importe quoi: n'importe qui es «cualquiera» (cualquier persona); no sale en el diálogo. Tu dis n'importe quoi es «dices tonterías»; el título de la lección es esa misma expresión.
 
+notes.it:
+1. N'importe quoi: «qualunque cosa». Alla lettera è «non importa che cosa»: n'importe più un interrogativo (quoi, quel, où, quand, comment). In italiano si rende con «qualunque», «dovunque», «quando vuole», «come vuole».
+2. Je ne suis pas difficile: «non sono difficile», cioè «non sono esigente». Qui francese e italiano vanno d'accordo: difficile si dice di una persona anche in italiano.
+3. N'importe quel café: quel concorda con il nome, come quale: n'importe quel café (maschile), n'importe quelle femme (femminile). In italiano «qualunque» non cambia con il genere.
+4. Vous vous asseyez où ?: s'asseoir è «sedersi»; vous vous asseyez, detto a una persona, è «si siede» (Lei). È irregolare: je m'assieds, vous vous asseyez. N'importe où è «dovunque».
+5. L'addition: il conto del ristorante. Attenzione: l'addition non è «l'addizione».
+6. N'importe quand, N'importe comment: lo stesso con quand e comment: «quando vuole», «come vuole». Vous payez comment ?, «E come paga?», è la domanda a cui si risponde con n'importe comment.
+7. Vous plaisantez ?: plaisanter è «scherzare»; Vous plaisantez ? è «Scherza?». Tester è «mettere alla prova»: je teste les serveurs, «metto alla prova i camerieri».
+8. N'importe qui e tu dis n'importe quoi: n'importe qui è «chiunque» (qualsiasi persona) e non compare nel dialogo. Tu dis n'importe quoi è «dici sciocchezze»: il titolo della lezione è questa stessa espressione.
+
 ex1:
 - Je prends n'importe quoi.
   es: Tomo lo que sea.
+  it: Prendo qualunque cosa.
 - Ne plaisantez pas !
   es: ¡No bromee!
+  it: Non scherzi!
 - L'addition, s'il vous plaît.
   es: La cuenta, por favor.
+  it: Il conto, per favore.
 - Vous êtes difficile ?
   es: ¿Es usted exigente?
+  it: Lei è difficile?
 - Je teste ce café.
   es: Pruebo este café.
+  it: Provo questo caffè.
 
 ex2:
 - Qu'est-ce que je vous [sers] ?
   es: ¿Qué le sirvo?
+  it: Cosa Le servo?
 - Je ne suis pas [difficile].
   es: No soy exigente.
+  it: Non sono difficile.
 - [N'importe] quel café.
   es: Cualquier café.
+  it: Qualunque caffè.
 - Vous vous [asseyez] où ?
   es: ¿Dónde se sienta?
+  it: Dove si siede?
 - Vous avez [gagné].
   es: Ha ganado.
+  it: Ha vinto.
 
 == 95 B2
 numeral: Quatre-vingt-quinzième leçon
 numeral.pron.es: katrvèⁿkèⁿ*zyèm* lë*soⁿ*
+numeral.pron.it: katrvèⁿkèⁿ*zyèm* lë*ssoⁿ*
 title: La langue française dans le monde
 title.es: La lengua francesa en el mundo
+title.it: La lingua francese nel mondo
 
 voices: f f f f f f f f f f f
 dialogue:
 - Le français est une langue officielle dans une trentaine de pays.
   es: El francés es lengua oficial en unos treinta países.
   pron.es: … Ofi*syèl* … traⁿ*tèn* … pè*i*
+  it: Il francese è una lingua ufficiale in una trentina di paesi.
+  pron.it: … Ofi*ssyèl* … traⁿ*tèn* … pè*i*
 - Il est parlé sur cinq continents.
   es: Se habla en cinco continentes.
   pron.es: … koⁿti*naⁿ*
+  it: È parlato su cinque continenti.
+  pron.it: … koⁿti*naⁿ*
 - Il y a plus de locuteurs en Afrique qu'en Europe.
   es: Hay más hablantes en África que en Europa.
   pron.es: … lokü*tœ‣r* … a*frik* kaⁿ ø*rOp*
+  it: Ci sono più parlanti in Africa che in Europa.
+  pron.it: … lokü*tœ‣r* … a*frik* kaⁿ ø*rOp*
 - Bien que la langue soit la même, quelques mots changent au Québec, en Belgique et en Suisse.
   es: Aunque la lengua sea la misma, algunas palabras cambian en Quebec, Bélgica y Suiza.
   pron.es: … sua … shaⁿž … ke*bèk* … bèl*žik* … süis
+  it: Benché la lingua sia la stessa, alcune parole cambiano in Quebec, in Belgio e in Svizzera.
+  pron.it: … sua … sciaⁿž … ke*bèk* … bèl*žik* … süis
 - En Belgique et en Suisse, on dit septante et nonante.
   es: En Bélgica y Suiza se dice septante y nonante, en lugar de setenta y noventa.
   pron.es: … sèp*taⁿt* … no*naⁿt*
+  it: In Belgio e in Svizzera si dice septante e nonante.
+  pron.it: … sèp*taⁿt* … no*naⁿt*
 - Au Québec et en Belgique, le déjeuner est le matin et le dîner est à midi.
   es: En Quebec y Bélgica, el déjeuner es por la mañana y el dîner, a mediodía.
   pron.es: … di*ne* …
+  it: In Quebec e in Belgio il «déjeuner» è al mattino e il «dîner» è a mezzogiorno.
+  pron.it: … di*ne* …
 - Au Québec, une voiture se dit un char.
   es: En Quebec, el coche se dice «char».
   pron.es: … sha‣r
+  it: In Quebec una macchina si dice «un char».
+  pron.it: … scia‣r
 - L'Organisation internationale de la Francophonie, dont la première forme date de 1970, réunit des pays où on parle français.
   es: La Organización Internacional de la Francofonía, cuya primera forma se remonta a 1970, reúne a países donde se habla francés.
   pron.es: lOrganiza*syoⁿ* èⁿtèrnasyo*nal* … fraⁿkofo*ni* … reü*ni* …
+  it: L'Organizzazione internazionale della Francofonia, la cui prima forma risale al 1970, riunisce paesi in cui si parla francese.
+  pron.it: lOrganiza*ssyoⁿ* èⁿtèrnassyo*nal* … fraⁿkofo*ni* … reü*ni* …
 - L'Académie française a été fondée par Richelieu en 1635.
   es: La Academia Francesa fue fundada por Richelieu en 1635.
   pron.es: lakade*mi* … foⁿ*de* … rishë*lyø* …
+  it: L'Accademia francese è stata fondata da Richelieu nel 1635.
+  pron.it: lakade*mi* … foⁿ*de* … riscë*lyø* …
 - Elle écrit le dictionnaire.
   es: Y redacta el diccionario.
   pron.es: … diksyO*nè‣r*
+  it: Redige il dizionario.
+  pron.it: … diksyO*nè‣r*
 - Le français n'est pas parlé de la même façon partout.
   es: El francés no se habla igual en todas partes.
   pron.es: … fa*soⁿ* par*tu*
+  it: Il francese non si parla allo stesso modo ovunque.
+  pron.it: … fa*ssoⁿ* par*tu*
 
 sounds.es:
 1. Québec se dice ke*bèk*: la qu suena k, la é cerrada suena e, y la -ec final se dice bèk, con la e abierta ante consonante; la c final sí suena k.
 2. Francophonie se dice fraⁿkofo*ni*: la an de fran- es una a nasal, aⁿ; la o de -pho- no es nasal, y la -ie final suena i, con la última sílaba acentuada.
 3. Richelieu se dice rishë*lyø*: la ch suena sh, un silbido que el español no tiene, y la -ieu final suena yø: la i pasa a y y la eu final es ø, con los labios de la o y la lengua de la e.
+
+sounds.it:
+1. Québec si dice ke*bèk*: la qu si legge k, la prima é è una e chiusa, come in «sera»; la -ec finale si sente, bèk: la c finale suona k, e la e prima è aperta.
+2. Francophonie si dice fraⁿkofo*ni*: la an di fran- è una a nasale, aⁿ; la o di -pho- non è nasale, e la -ie finale suona i, con l'accento sull'ultima sillaba.
+3. Richelieu si dice riscë*lyø*: la ch suona sc, come in «scena»; la -ieu finale suona yø: la i diventa y e la eu finale è ø, con le labbra della O e la lingua della e.
 
 notes.es:
 1. Une trentaine: «una treintena», unos treinta. Sale de trente con el sufijo -aine; une centaine es «un centenar».
@@ -2753,88 +2936,143 @@ notes.es:
 7. Une voiture se dit un char: en Quebec, la palabra para el coche es char. En Francia se dice voiture.
 8. Dont la première forme date de 1970: dont, «cuyo, cuya», sustituye a de + nombre; date de es «se remonta a». F: la Francophonie es la comunidad de los países francófonos, no un idioma aparte.
 
+notes.it:
+1. Une trentaine: «una trentina», circa trenta. Viene da trente con il suffisso -aine, come l'italiano «trentina» da «trenta»; une centaine è «un centinaio».
+2. Il est parlé: la forma passiva francese è essere più il participio, che concorda con il soggetto, come in italiano: est parlé, «è parlato»; l'Académie a été fondée, «è stata fondata», con fondée al femminile.
+3. Il y a plus de locuteurs en Afrique qu'en Europe: locuteur è «parlante». Plus de ... que confronta le quantità, come «più ... che» in italiano.
+4. Bien que la langue soit la même: bien que vuole il congiuntivo, come nella lezione 93 e come «benché» in italiano; soit è il congiuntivo di être.
+5. Septante et nonante: in Belgio e in Svizzera si dice septante («settanta») e nonante («novanta»). In Francia si dice soixante-dix, «sessanta-dieci», e quatre-vingt-dix, «quattro-venti-dieci».
+6. Le déjeuner, le dîner: in Quebec e in Belgio «déjeuner» è la colazione del mattino e «dîner» è il pranzo di mezzogiorno. In Francia è al contrario: «déjeuner» è il pranzo, e «dîner» la cena.
+7. Une voiture se dit un char: in Quebec la parola per «macchina» è char. In Francia si dice voiture.
+8. Dont la première forme date de 1970: dont, «la cui», sostituisce de + nome. Date de è «risale a». La Francophonie è la comunità dei paesi francofoni, non una lingua a parte.
+
 ex1:
 - Le français est une langue officielle.
   es: El francés es una lengua oficial.
+  it: Il francese è una lingua ufficiale.
 - Il y a plus de locuteurs en Afrique.
   es: Hay más hablantes en África.
+  it: Ci sono più parlanti in Africa.
 - En Belgique, on dit septante.
   es: En Bélgica se dice septante.
+  it: In Belgio si dice «septante».
 - Au Québec, une voiture se dit un char.
   es: En Quebec, el coche se dice «char».
+  it: In Quebec una macchina si dice «un char».
 - L'Académie française a été fondée en 1635.
   es: La Academia Francesa se fundó en 1635.
+  it: L'Accademia francese è stata fondata nel 1635.
 
 ex2:
 - Le français est [parlé] sur cinq continents.
   es: El francés se habla en cinco continentes.
+  it: Il francese è parlato su cinque continenti.
 - Il y a plus de [locuteurs] en Afrique qu'en Europe.
   es: Hay más hablantes en África que en Europa.
+  it: Ci sono più parlanti in Africa che in Europa.
 - Bien que la langue [soit] la même.
   es: Aunque la lengua sea la misma.
+  it: Benché la lingua sia la stessa.
 - En Belgique, on dit [septante].
   es: En Bélgica se dice septante.
+  it: In Belgio si dice «septante».
 - L'Académie a été [fondée] en 1635.
   es: La Academia fue fundada en 1635.
+  it: L'Accademia è stata fondata nel 1635.
 
 == 96 B2
 numeral: Quatre-vingt-seizième leçon
 numeral.pron.es: katrvèⁿsè*zyèm* lë*soⁿ*
+numeral.pron.it: katrvèⁿsè*zyèm* lë*ssoⁿ*
 title: Faux amis
 title.es: Falsos amigos
+title.it: Falsi amici
 
 voices: f m f m f m f m f m f m f m f m f
 dialogue:
 - Le premier jour, j'ai dit au médecin : je suis constipée.
   es: El primer día le dije al médico: estoy estreñida.
   pron.es: … koⁿsti*pe*
+  it: Il primo giorno ho detto al medico: sono stitica.
+  pron.it: … koⁿsti*pe*
 - Et tu étais enrhumée.
   es: Y tú estabas resfriada.
   pron.es: … e*tè* aⁿrü*me*
+  it: E tu eri raffreddata.
+  pron.it: … e*tè* aⁿrü*me*
 - Il m'a donné un médicament... pas pour le nez.
   es: Me dio un medicamento... pero no para la nariz.
   pron.es: … dO*ne* … medika*maⁿ* … ne
+  it: Mi ha dato un medicinale... non per il naso.
+  pron.it: … dO*ne* … medika*maⁿ* … ne
 - Et à la fac ?
   es: ¿Y en la facultad?
   pron.es: … fak
+  it: E all'università?
+  pron.it: … fak
 - J'ai dit au prof : je suis embarrassée.
   es: Le dije al profesor: estoy incómoda.
   pron.es: … prOf … aⁿbara*se*
+  it: Ho detto al professore: sono imbarazzata.
+  pron.it: … prOf … aⁿbara*sse*
 - Tu voulais dire enceinte ?
   es: ¿Querías decir embarazada?
   pron.es: … aⁿ*sèⁿt*
+  it: Volevi dire incinta?
+  pron.it: … aⁿ*sèⁿt*
 - Non ! Je voulais dire que j'avais honte de mon retard.
   es: ¡No! Quería decir que me daba vergüenza mi retraso.
   pron.es: … oⁿt …
+  it: No! Volevo dire che avevo vergogna del mio ritardo.
+  pron.it: … oⁿt …
 - Ça, c'est juste.
   es: Eso sí está bien dicho.
   pron.es: … žüst
+  it: Questo è giusto.
+  pron.it: … žüst
 - Et au restaurant, j'ai demandé la carte pour payer.
   es: Y en el restaurante pedí la carta para pagar.
   pron.es: … dëmaⁿ*de* …
+  it: E al ristorante ho chiesto la carta per pagare.
+  pron.it: … dëmaⁿ*de* …
 - L'addition.
   es: La cuenta.
+  it: Il conto.
 - Et on m'a apporté le menu.
   es: Y me trajeron el menú.
   pron.es: … apOr*te* … më*nü*
+  it: E mi hanno portato il menù.
+  pron.it: … apOr*te* … më*nü*
 - Et maintenant ?
   es: ¿Y ahora?
+  it: E adesso?
 - Maintenant je fais attention à tout.
   es: Ahora tengo cuidado con todo.
   pron.es: … ataⁿ*syoⁿ* …
+  it: Adesso faccio attenzione a tutto.
+  pron.it: … ataⁿ*syoⁿ* …
 - Bravo. Tu veux un verre ?
   es: Bravo. ¿Quieres una copa?
+  it: Bravo. Vuoi un bicchiere?
 - Non, merci. Je suis constipée.
   es: No, gracias. Estoy estreñida.
+  it: No, grazie. Sono stitica.
 - Enrhumée ?
   es: ¿Resfriada?
+  it: Raffreddata?
 - Non. Cette fois, constipée.
   es: No. Esta vez, estreñida.
+  it: No. Questa volta, stitica.
 
 sounds.es:
 1. Enrhumée se dice aⁿrü*me*: la en- es una a nasal, aⁿ; la rh suena r, y la u es la ü francesa, sin nasal, porque la m va seguida de vocal.
 2. Enceinte se dice aⁿ*sèⁿt*: la c delante de e suena s, y la -inte final suena èⁿt, con la t que sí se oye.
 3. Honte se dice oⁿt: la h no suena, la o es nasal, oⁿ, y la t final sí se oye. Es una h aspirada: se dice la honte, sin elisión ni liaison.
+
+sounds.it:
+1. Enrhumée si dice aⁿrü*me*: la en- è una a nasale, aⁿ; la rh si legge r, e la u è la ü francese, senza nasale, perché la m è seguita da vocale.
+2. Enceinte si dice aⁿ*sèⁿt*: la c davanti alla e si legge s, e la -inte finale suona èⁿt, con la t che si sente.
+3. Honte si dice oⁿt: la h non si sente, la o è nasale, oⁿ, e la t finale si sente. È una h aspirata: si dice la honte, senza elisione né liaison.
 
 notes.es:
 1. Je suis constipée: constipé es «estreñido». F: en español «constipado» es el resfriado, que en francés es enrhumé.
@@ -2846,73 +3084,120 @@ notes.es:
 7. Ça, c'est juste: juste es «exacto», «correcto»: ça, c'est juste, «eso sí está bien dicho». También es «justo».
 8. La carte y l'addition: la carte es la carta del restaurante, la lista de platos; l'addition es la cuenta. Le menu es el menú de precio fijo, distinto de la carte.
 
+notes.it:
+1. Je suis constipée: constipé è «stitico». Attenzione: in italiano «costipato» è il raffreddato, che in francese è enrhumé.
+2. Et tu étais enrhumée: enrhumé è «raffreddato». Tu étais è l'imperfetto di être, «eri», per dire come stava la persona.
+3. Il m'a donné un médicament: le médicament è «il medicinale». Le nez è maschile: pas pour le nez, «non per il naso».
+4. Et à la fac: la fac è il nome corto di la faculté, usato nel parlato per «università». Qui francese e italiano vanno d'accordo: anche in italiano si dice «all'università». Va con à, come à la gare, «alla stazione».
+5. J'ai dit au prof : je suis embarrassée: embarrassé è «imbarazzato», come in italiano. Enceinte, nella battuta successiva, è «incinta», la stessa parola in italiano: qui non c'è trappola.
+6. J'avais honte de mon retard: avoir honte de è «avere vergogna di», come in italiano. Honte è femminile, come «vergogna», e per questo si dice la honte.
+7. Ça, c'est juste: juste è «giusto», nel senso di «esatto» e di «giusto», come in italiano: ça, c'est juste, «questo è giusto».
+8. La carte e l'addition: la carte è la carta del ristorante, la lista dei piatti. In italiano «carta» può voler dire anche la carta di credito, e per questo la battuta funziona: ha chiesto la carta per pagare. L'addition è il conto, non l'addizione. Le menu è il menù a prezzo fisso, diverso dalla carte.
+
 ex1:
 - Je n'ai pas honte.
   es: No tengo vergüenza.
+  it: Non ho vergogna.
 - Je suis enrhumée.
   es: Estoy resfriada.
+  it: Sono raffreddata.
 - Ce médicament est bon.
   es: Este medicamento es bueno.
+  it: Questo medicinale è buono.
 - Je vais à la fac demain.
   es: Mañana voy a la facultad.
+  it: Domani vado all'università.
 - Je demande l'addition.
   es: Pido la cuenta.
+  it: Chiedo il conto.
 
 ex2:
 - Je suis [constipée].
   es: Estoy estreñida.
+  it: Sono stitica.
 - Et [tu] étais enrhumée.
   es: Y estabas resfriada.
+  it: E tu eri raffreddata.
 - Il m'a donné un [médicament].
   es: Me dio un medicamento.
+  it: Mi ha dato un medicinale.
 - Je suis [embarrassée].
   es: Estoy incómoda.
+  it: Sono imbarazzata.
 - J'avais [honte] de mon retard.
   es: Tenía vergüenza de mi retraso.
+  it: Avevo vergogna del mio ritardo.
 
 == 97 B2
 numeral: Quatre-vingt-dix-septième leçon
 numeral.pron.es: katrvèⁿdisè*tyèm* lë*soⁿ*
+numeral.pron.it: katrvèⁿdissè*tyèm* lë*ssoⁿ*
 title: De l'autre côté des Pyrénées
 title.es: Al otro lado de los Pirineos
+title.it: Dall'altra parte dei Pirenei
 
 voices: f f f f f f f f f f
 dialogue:
 - La frontière entre la France et l'Espagne suit les Pyrénées.
   es: La frontera entre Francia y España sigue los Pirineos.
   pron.es: … froⁿ*tyè‣r* … lès*pañ* süi … pire*ne*
+  it: La frontiera tra la Francia e la Spagna segue i Pirenei.
+  pron.it: … froⁿ*tyè‣r* … lès*pagn* süi … pire*ne*
 - Le Pays basque est partagé par la frontière.
   es: El País Vasco queda dividido por la frontera.
   pron.es: … bask … parta*že* …
+  it: Il Paese Basco è diviso dalla frontiera.
+  pron.it: … bask … parta*že* …
 - En 1659, les deux pays signèrent le traité des Pyrénées.
   es: En 1659, los dos países firmaron el Tratado de los Pirineos.
   pron.es: … si*ñè‣r* … trè*te* …
+  it: Nel 1659, i due paesi firmarono il trattato dei Pirenei.
+  pron.it: … si*gnè‣r* … trè*te* …
 - L'année suivante, Louis XIV épousa la fille du roi d'Espagne.
   es: Al año siguiente, Luis XIV se casó con la hija del rey de España.
   pron.es: … süi*vaⁿt* lui ka*tOrz* epu*za* … dès*pañ*
+  it: L'anno dopo, Luigi XIV sposò la figlia del re di Spagna.
+  pron.it: … süi*vaⁿt* lui ka*tOrz* epu*za* … dès*pagn*
 - Au milieu de la rivière Bidassoa, il y a l'île aux Faisans.
   es: En medio del río Bidasoa está la isla de los Faisanes.
   pron.es: … mi*lyø* … ri*vyè‣r* bidaso*a* … lil … fë*zaⁿ*
+  it: In mezzo al fiume Bidasoa c'è l'isola dei Fagiani.
+  pron.it: … mi*lyø* … ri*vyè‣r* bidasso*a* … lil … fë*zaⁿ*
 - Six mois, elle est gérée par la France ; les six autres mois, par l'Espagne.
   es: Seis meses la administra Francia; los otros seis, España.
   pron.es: … že*re* …
+  it: Per sei mesi è amministrata dalla Francia; gli altri sei mesi, dalla Spagna.
+  pron.it: … že*re* …
 - On peut traverser la frontière à pied.
   es: Se puede cruzar la frontera a pie.
   pron.es: … travèr*se* …
+  it: Si può attraversare la frontiera a piedi.
+  pron.it: … travèr*se* …
 - Des mots français sont passés en espagnol : le menu, le garage, le chauffeur.
   es: Algunas palabras francesas pasaron al español: menú, garaje, chófer.
   pron.es: … pa*se* …
+  it: Alcune parole francesi sono passate in spagnolo: «le menu», «le garage», «le chauffeur».
+  pron.it: … pa*sse* …
 - D'autres ont fait le chemin inverse : la vanille, la guérilla.
   es: Otras hicieron el camino inverso: la vanille (vainilla) y la guérilla (guerrilla).
   pron.es: do‣tr(ë) … shë*mèⁿ* èⁿ*vèrs* … va*niy* … gueri*ya*
+  it: Altre hanno fatto il cammino inverso: la vanille (vaniglia) e la guérilla (guerriglia).
+  pron.it: do‣tr(ë) … scë*mèⁿ* èⁿ*vèrs* … va*niy* … gheri*ya*
 - Sur l'île aux Faisans, les deux pays se relaient, à tour de rôle.
   es: En la isla de los Faisanes, los dos países se turnan.
   pron.es: … rë*lè* …
+  it: Sull'isola dei Fagiani, i due paesi si alternano, a turno.
+  pron.it: … rë*lè* …
 
 sounds.es:
 1. Pyrénées se dice pire*ne*: la y suena i, la é cerrada suena e, y la -es final no suena.
 2. Traité se dice trè*te*: la ai suena è, abierta, y la -é final suena e cerrada, como en café.
 3. Bidassoa se dice bidaso*a*: la ss doble suena una sola s, sorda, y la -oa final se oye a, con la voz en la última sílaba.
+
+sounds.it:
+1. Pyrénées si dice pire*ne*: la y si legge i, la é chiusa si dice e, e la -es finale non si sente.
+2. Traité si dice trè*te*: la ai si legge è, aperta, e la -é finale suona e chiusa, come in «sera».
+3. Bidassoa si dice bidaso*a*: la ss doppia si dice una sola s, sorda, e la -oa finale si sente a, con la voce sull'ultima sillaba.
 
 notes.es:
 1. Est partagé, est gérée: la pasiva con être, que concuerda con el sujeto: le Pays basque es masculino, partagé; l'île es femenina, gérée. Significa «queda dividido» y «la administra».
@@ -2923,87 +3208,124 @@ notes.es:
 6. Des mots français sont passés en espagnol: menu, garage y chauffeur pasaron al español como menú, garaje y chófer. Vanille y guérilla hicieron el camino inverso.
 7. À tour de rôle: «por turnos», cada uno a su vez.
 
+notes.it:
+1. Est partagé, est gérée: la passiva con être, che concorda con il soggetto, come in italiano: le Pays basque è maschile, partagé; l'île è femminile, gérée. Significa «è diviso» e «è amministrata».
+2. Signèrent, épousa: il passato semplice, il passato remoto della lingua scritta e della storia, come nella lezione 88. Va riconosciuto quando si legge; nel parlato si direbbe ont signé, a épousé.
+3. Le Pays basque: «il Paese Basco». La frontière lo divide: una parte sta in Francia e l'altra in Spagna.
+4. Une rivière: «un fiume». Un fleuve è un fiume che arriva al mare; in italiano si dicono entrambi «fiume».
+5. Traverser: «attraversare», lo stesso verbo che in italiano. Traverser la frontière è «attraversare la frontiera».
+6. Des mots français sont passés en espagnol: «le menu», «le garage», «le chauffeur» sono passati allo spagnolo come «menú», «garaje», «chófer». In italiano «menù» e «garage» vengono dallo stesso francese. «La vanille» e «la guérilla» hanno fatto il percorso inverso: sono parole spagnole arrivate in francese, e in italiano sono «vaniglia» e «guerriglia».
+7. À tour de rôle: «a turno», ciascuno a sua volta.
+
 ex1:
 - Le Pays basque est partagé.
   es: El País Vasco está dividido.
+  it: Il Paese Basco è diviso.
 - L'île est gérée par deux pays.
   es: La isla la administran dos países.
+  it: L'isola è amministrata da due paesi.
 - Des mots sont passés en espagnol.
   es: Algunas palabras pasaron al español.
+  it: Alcune parole sono passate in spagnolo.
 - La rivière est très belle.
   es: El río es muy bonito.
+  it: Il fiume è molto bello.
 - L'île est sur la rivière.
   es: La isla está en el río.
+  it: L'isola è sul fiume.
 
 ex2:
 - La frontière entre la France et l'Espagne suit les [Pyrénées].
   es: La frontera entre Francia y España sigue los Pirineos.
+  it: La frontiera tra la Francia e la Spagna segue i Pirenei.
 - En 1659, les deux pays [signèrent] le traité.
   es: En 1659, los dos países firmaron el tratado.
+  it: Nel 1659, i due paesi firmarono il trattato.
 - Louis XIV [épousa] la fille du roi d'Espagne.
   es: Luis XIV se casó con la hija del rey de España.
+  it: Luigi XIV sposò la figlia del re di Spagna.
 - On peut [traverser] la frontière à pied.
   es: Se puede cruzar la frontera a pie.
+  it: Si può attraversare la frontiera a piedi.
 - Six mois, elle est [gérée] par la France.
   es: Seis meses la administra Francia.
+  it: Per sei mesi è amministrata dalla Francia.
 
 == 98 B2
 kind: revision
 numeral: Quatre-vingt-dix-huitième leçon
 numeral.pron.es: katrvèⁿdizüi*syèm* lë*soⁿ*
+numeral.pron.it: katrvèⁿdizüi*ssyèm* lë*ssoⁿ*
 title: Révision
 title.es: Repaso
+title.it: Ripasso
 
 voices: f m f m f m f m f m f m f m f m
 dialogue:
 - Bonjour, monsieur. Bien que je ne veuille pas vous déranger, pourriez-vous m'aider ?
   es: Buenos días, señor. Aunque no quiera molestarle, ¿podría ayudarme?
   refs: 85 93
+  it: Buongiorno, signore. Benché non voglia disturbarLa, potrebbe aiutarmi?
 - Bien sûr, madame.
   es: Claro, señora.
   refs: 60
+  it: Certo, signora.
 - Il faudrait que je sache où est la rue de Rivoli.
   es: Haría falta que supiera dónde está la calle de Rivoli.
   refs: 59 85 92
+  it: Bisognerebbe che sapessi dov'è la rue de Rivoli.
 - La rue de Rivoli ?
   es: ¿La calle de Rivoli?
   refs: 54
+  it: La rue de Rivoli?
 - Oui. Il faut que j'y sois avant midi, pour que mon mari ne m'attende pas.
   es: Sí. Tengo que estar allí antes de mediodía, para que mi marido no me espere.
   refs: 78 92
+  it: Sì. Bisogna che ci sia prima di mezzogiorno, perché mio marito non mi aspetti.
 - Vous parlez très bien français, madame.
   es: Habla usted muy bien francés, señora.
   refs: 15
+  it: Parla molto bene il francese, signora.
 - Merci. Je l'ai appris toute seule.
   es: Gracias. Lo he aprendido yo sola.
   refs: 80 81
+  it: Grazie. L'ho imparato da sola.
 - Vous êtes à pied ?
   es: ¿Va usted a pie?
   refs: 24
+  it: Va a piedi?
 - Oui. J'aurais dû prendre le métro, mais il y avait une grève.
   es: Sí. Debería haber cogido el metro, pero había huelga.
   refs: 55 86
+  it: Sì. Avrei dovuto prendere la metro, ma c'era uno sciopero.
 - Vous avez une carte ?
   es: ¿Tiene un mapa?
   refs: 59
+  it: Ha una cartina?
 - Non. Si j'en avais une, je ne vous demanderais rien.
   es: No. Si tuviera uno, no le preguntaría nada.
   refs: 79 85
+  it: No. Se ne avessi una, non Le chiederei niente.
 - Ce n'est pas loin.
   es: No está lejos.
   refs: 4
+  it: Non è lontano.
 - Je vous serais très reconnaissante de me dire le chemin, à condition que ce ne soit pas trop difficile.
   es: Le agradecería mucho que me indicara el camino, siempre que no sea demasiado difícil.
   refs: 89 93
+  it: Le sarei molto grata se mi indicasse la strada, a condizione che non sia troppo difficile.
 - C'est très facile.
   es: Es muy fácil.
   refs: 23
+  it: È molto facile.
 - Je vous écoute.
   es: Le escucho.
   refs: 2
+  it: La ascolto.
 - Es la siguiente a la derecha. Soy de Burgos.
   es: Es la siguiente a la derecha. Soy de Burgos.
   refs: 96
+  it: È la successiva a destra. Sono di Burgos.
 
 notes.es:
 Esta lección recoge las seis anteriores, de la 92 a la 97. No hay nada que aprender de memoria: las tablas sirven para volver a mirar, y las dudas son normales. Lo que no te salga a la primera, vuelve a leerlo en voz alta.
@@ -3093,6 +3415,95 @@ El passé simple (épousa, signèrent) se reconoce al leer; en la conversación 
 | lengua hablada | la fac, le prof, le boulot | 96, 83 | la facu, el profe, el curro |
 
 Con esto has repasado las lecciones de la 92 a la 97: lo que todavía no te salga, vuelve a leerlo en voz alta mañana.
+
+notes.it:
+Questa lezione raccoglie le sei precedenti, dalla 92 alla 97. Non c'è niente da imparare a memoria: le tabelle servono per tornarci sopra, e i dubbi sono normali. Quello che non ti esce al primo colpo, rileggilo ad alta voce.
+
+1. Il congiuntivo presente (lezioni 92, 93, 95)
+
+| Infinito | Congiuntivo | Italiano | Esempio |
+|---|---|---|---|
+| être | que je sois, qu'il soit | sia | Il faut que je sois là (92); bien que la langue soit (95) |
+| venir | que tu viennes | venga | Il faut que tu viennes (92) |
+| avoir | qu'elle ait | abbia | pour que ta tante ait quelqu'un (92) |
+| faire | que tu fasses | faccia | je veux que tu ne fasses pas de dinde (92) |
+| pouvoir | que je puisse | possa | Pour que je puisse manger (92) |
+| partir | que tu partes | parta | Avant que tu partes (93) |
+| pleuvoir | qu'il pleuve | piova | Bien qu'il pleuve (93) |
+| voir | que personne le voie | veda | Sans que personne le voie (93) |
+| savoir | que je sache | sappia | il faudrait que je sache (questo ripasso) |
+| vouloir | que je veuille | voglia | bien que je ne veuille pas (questo ripasso) |
+
+Si forma con la base di ils (ils viennent, base vienn-; ils font, base fass-) e le desinenze -e, -es, -e, -ions, -iez, -ent. Alcune forme sono irregolari, come sois, ait o puisse. Aller al congiuntivo (que j'aille) non è ancora uscito; lo vedrai più avanti.
+
+2. Ciò che lo chiede e ciò che no (lezioni 92, 93, 85)
+
+| Francese | Italiano | Esempio |
+|---|---|---|
+| il faut que | bisogna che + congiuntivo | Il faut que tu viennes (92) |
+| vouloir que | volere che + congiuntivo | je veux que tu ne fasses pas de dinde (92) |
+| pour que | perché + congiuntivo | Pour que je puisse manger autre chose (92) |
+| bien que | benché + congiuntivo | Bien qu'il pleuve (93) |
+| avant que | prima che + congiuntivo | Avant que tu partes (93) |
+| sans que | senza che + congiuntivo | Sans que personne le voie (93) |
+| à condition que | a condizione che + congiuntivo | à condition que tu ne partes pas trop vite (93) |
+| espérer que | sperare che + congiuntivo in italiano; indicativo in francese | J'espère que je finirai (93) |
+| après que | dopo che + indicativo, come in francese | Après que tu auras fini (93) |
+| si | se + presente o imperfetto, come in francese | Si tu ne finis pas (93); Si je gagnais au loto (85) |
+
+Con espérer que il francese usa l'indicativo e l'italiano il congiuntivo; con après que francese e italiano usano entrambi l'indicativo. Con si non vanno mai il futuro né il condizionale.
+
+3. N'importe (lezione 94)
+
+| Francese | Italiano | Esempio |
+|---|---|---|
+| n'importe quoi | qualunque cosa | N'importe quoi. (94) |
+| n'importe quel café | qualunque caffè | N'importe quel café. (94) |
+| n'importe où | dovunque | N'importe où. (94) |
+| n'importe quand | quando vuole | N'importe quand. (94) |
+| n'importe comment | come vuole | N'importe comment. (94) |
+
+4. I tempi insieme (lezioni 85 a 97)
+
+| Tempo | Francese | Italiano |
+|---|---|---|
+| présent | Tu cours, bien qu'il pleuve ? (93) | Corri anche se piove? |
+| passé composé | Il s'est plaint du bruit. (87) | Si è lamentato del rumore. |
+| imparfait | Je pensais que c'était toi. (85) | Pensavo che l'avessi comprato tu. |
+| plus-que-parfait | Je ferai comme si j'avais fini. (93) | Farò come se avessi finito. |
+| futur | Je dormirai deux jours. (93) | Dormirò due giorni. |
+| futur antérieur | Après que tu auras fini ? (93) | Dopo che avrai finito? |
+| conditionnel | Je serais reconnaissante. (89) | Le sarei grata. |
+| subjonctif | Il faut que tu viennes. (92) | Bisogna che tu venga. |
+| passé simple | Louis XIV épousa la fille du roi. (97) | Luigi XIV sposò la figlia del re. |
+
+Il passé simple (épousa, signèrent) si riconosce quando si legge: è il passato remoto della lingua scritta e della storia. Nel parlato si usa il passé composé, come in italiano il passato prossimo: ils ont signé, il a épousé, «hanno firmato», «ha sposato».
+
+5. Falsi amici (lezioni 49, 93, 96)
+
+| Francese | Italiano | Lezione |
+|---|---|---|
+| constipé | stitico (non costipato) | 96 |
+| enrhumé | raffreddato (in italiano costipato) | 96 |
+| embarrassé | imbarazzato, come in italiano | 96 |
+| enceinte | incinta, come in italiano | 96 |
+| la carte | la carta del ristorante (non la carta di credito) | 96 |
+| l'addition | il conto (non l'addizione) | 96 |
+| espérer | sperare (non aspettare) | 93 |
+| attendre | aspettare (non sperare; attendere è formale) | 49 |
+
+6. I registri (lezioni 6, 10, 74, 83, 94, 96)
+
+| Registro | Francese | Lezione | Italiano |
+|---|---|---|---|
+| tu | Tu veux un verre ? | 96 | Vuoi un bicchiere? |
+| vous | Vous plaisantez ? | 94 | Scherza? |
+| on | On dit que… | 74 | si dice che… |
+| ça | Ça, c'est juste. | 96 | Questo è giusto. |
+| cela | C'est pour cela que… | 74 | è per questo che… |
+| lingua parlata | la fac, le prof, le boulot | 96, 83 | l'università, il prof, il lavoro |
+
+Con questo hai ripassato le lezioni dalla 92 alla 97: quello che ancora non ti esce, rileggilo ad alta voce domani.
 
 == 99 B2
 numeral: Quatre-vingt-dix-neuvième leçon
