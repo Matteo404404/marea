@@ -571,7 +571,8 @@ impl App {
         let lang = c.lang.clone();
         let detail = match c.stage.filter(|_| c.builtin) {
             Some(st) => format!("{} · {}", st.name(&base), st.span()),
-            None => c.name_in(&base).to_string(),
+            // a person's own course: its name is in the menu, too long for here
+            None => tr("My lessons").to_string(),
         };
         let size = if compact { egui::vec2(ui.available_width(), 48.0) } else { egui::vec2(ui.available_width(), 58.0) };
         let (rect, resp) = ui.allocate_exact_size(size, egui::Sense::click());

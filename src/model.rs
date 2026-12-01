@@ -375,7 +375,7 @@ pub const LANGS: &[LangInfo] = &[
         italian: "Francese",
         spanish: "Francés",
         native: "Français",
-        color: Color32::from_rgb(44, 88, 178),
+        color: Color32::from_rgb(28, 48, 118), // a darker blue than English
         voice: ("fr/fr_FR/siwis/medium/fr_FR-siwis-medium", None),
         other: Some(("fr/fr_FR/tom/medium/fr_FR-tom-medium", None, 'm')),
     },
@@ -405,7 +405,7 @@ pub const LANGS: &[LangInfo] = &[
         italian: "Portoghese",
         spanish: "Portugués",
         native: "Português",
-        color: Color32::from_rgb(27, 125, 68),
+        color: Color32::from_rgb(14, 112, 104), // teal, apart from Italian green
         voice: ("pt/pt_PT/tug%C3%A3o/medium/pt_PT-tug%C3%A3o-medium", None),
         other: None,
     },
@@ -415,7 +415,7 @@ pub const LANGS: &[LangInfo] = &[
         italian: "Cinese",
         spanish: "Chino",
         native: "中文",
-        color: Color32::from_rgb(180, 34, 46),
+        color: Color32::from_rgb(142, 22, 56), // crimson, apart from Spanish red
         voice: ("zh/zh_CN/huayan/medium/zh_CN-huayan-medium", None),
         other: None,
     },
