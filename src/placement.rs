@@ -494,7 +494,8 @@ enum Act {
     Find,
     Stop,
     Answer(f32),
-    SkipListening,
+    /// Listening without a voice, speaking without recognition: no longer asked.
+    Skip(Skill),
     Start(usize, usize, Option<Level>),
 }
 
@@ -587,7 +588,8 @@ impl App {
         let Some(lang) = self.placement.as_ref().map(|st| st.lang.clone()) else { return };
         let bands = self.level_bands(&lang);
         let seed = SystemTime::now().duration_since(UNIX_EPOCH).map_or(1, |d| d.as_nanos() as u64);
-        let test = Test::new(&self.courses, &bands, &self.base(), seed, speech::available(&lang));
+        // Speaking counts wherever recognition knows the language; its download starts with the test.
+        let test = Test::new(&self.courses, &bands, &self.base(), seed, speech::supported(&lang));
         // The voice gets the listening lines ready while the reading ones are asked.
         self.voices.prepare(&lang, &test.heard());
         self.placement = Some(LevelState {
@@ -643,11 +645,11 @@ impl App {
                     }
                 }
             }
-            Act::SkipListening => {
+            Act::Skip(skill) => {
                 if let Some(st) = self.placement.as_mut() {
                     reset(st);
                     if let Some(t) = st.test.as_mut() {
-                        t.turn_off(Skill::Listening);
+                        t.turn_off(skill);
                     }
                 }
             }
@@ -743,6 +745,11 @@ impl App {
         let levels = test.levels.clone();
         let results = test.result.clone();
         let mut act = Act::None;
+        // Speech recognition comes on its own while the first questions are
+        // asked; a failed download is not retried here (the Say question offers it).
+        if !test.off.contains(&Skill::Speaking) && !speech::available(&lang) && speech::status().is_empty() {
+            speech::prepare(ui.ctx());
+        }
 
         ui.horizontal(|ui| {
             ui.label(theme::display(tr("Find your level")).size(24.0));
@@ -768,6 +775,8 @@ impl App {
 
         // Listening needs a voice and a player; without them it can only be skipped.
         let no_sound = q.skill == Skill::Listening && !(Player::available() && self.voices.ready(&lang));
+        // Speaking needs recognition: while it downloads, the question waits or is skipped.
+        let no_speech = matches!(q.kind, Kind::Say(_)) && !speech::available(&lang);
         let mut score = None;
         theme::card().inner_margin(22).show(ui, |ui| {
             ui.set_width(ui.available_width());
@@ -798,7 +807,7 @@ impl App {
                     });
                 }
                 if no_sound && ui.add(theme::secondary(tr("Skip the listening questions"))).clicked() {
-                    act = Act::SkipListening;
+                    act = Act::Skip(Skill::Listening);
                 }
             }
             match &q.kind {
@@ -881,6 +890,9 @@ impl App {
                     if let Some(a) = speech::check_button(ui, &lang, &item.plain()) {
                         st.attempt = Some(a);
                     }
+                    if no_speech && ui.add(theme::secondary(tr("Skip the speaking questions"))).clicked() {
+                        act = Act::Skip(Skill::Speaking);
+                    }
                     if let Some(a) = &st.attempt {
                         score = Some(a.score);
                     }
@@ -888,7 +900,7 @@ impl App {
             }
         });
         ui.add_space(10.0);
-        if !no_sound {
+        if !no_sound && !no_speech {
             ui.horizontal(|ui| {
                 // A question not known counts as wrong.
                 if ui.add(theme::ghost(tr("I don't know"))).clicked() {
@@ -934,8 +946,8 @@ impl App {
             if let Some(s) = test.weakest() {
                 ui.label(muted(advice(s)).size(14.5));
             }
-            if test.off.contains(&Skill::Speaking) && !speech::available(&st.lang) {
-                ui.label(muted(tr("Speaking is not part of the test yet: its questions were left out.")).size(13.5));
+            if test.off.contains(&Skill::Speaking) && speech::supported(&st.lang) {
+                ui.label(muted(tr("The speaking questions were skipped: they do not count.")).size(13.5));
             }
             if test.off.contains(&Skill::Listening) {
                 ui.label(muted(tr("The listening questions were skipped: they do not count.")).size(13.5));

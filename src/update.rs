@@ -12,7 +12,7 @@ use std::sync::{Arc, Mutex};
 
 use eframe::egui;
 
-use crate::audio::{command, curl, find_program};
+use crate::audio::{command, curl, find_program, untar};
 use crate::i18n::{tr, trf};
 
 pub const REPO: &str = "Matteo404404/marea";
@@ -38,6 +38,53 @@ fn asset() -> Option<&'static str> {
         ("macos", "x86_64") => "marea-macos-x86_64.zip",
         _ => return None,
     })
+}
+
+/// The same build packed with tar and gzip, a third of the download; tar
+/// unpacks it (Windows 10 has it too). The plain build is the fallback.
+fn packed() -> Option<&'static str> {
+    Some(match (std::env::consts::OS, std::env::consts::ARCH) {
+        ("linux", "x86_64") => "marea-linux-x86_64.tar.gz",
+        ("windows", "x86_64") => "marea-windows-x86_64.tar.gz",
+        _ => return None,
+    })
+}
+
+/// The file being downloaded, for the progress shown while updating.
+static DOWNLOADING: Mutex<Option<PathBuf>> = Mutex::new(None);
+
+/// Megabytes downloaded so far by a running update.
+pub fn downloaded_mb() -> Option<f64> {
+    let part = DOWNLOADING.lock().unwrap_or_else(|e| e.into_inner()).clone()?;
+    Some(std::fs::metadata(part).ok()?.len() as f64 / 1_048_576.0)
+}
+
+fn fetch(url: &str, to: &Path) -> Result<(), String> {
+    *DOWNLOADING.lock().unwrap_or_else(|e| e.into_inner()) = Some(to.to_path_buf());
+    curl(url, to)
+}
+
+/// Downloads the packed build into `dir`/.marea-update; the program in it.
+fn unpack(url: &str, dir: &Path) -> Result<PathBuf, String> {
+    let part = dir.join(".marea-update.tar.gz");
+    let into = dir.join(".marea-update");
+    let _ = std::fs::remove_dir_all(&into);
+    std::fs::create_dir_all(&into).map_err(|e| e.to_string())?;
+    let result = (|| {
+        fetch(url, &part)?;
+        untar(&part, &into, &[])?;
+        let exe = into.join(if cfg!(windows) { "marea.exe" } else { "marea" });
+        // A GitHub error page is small; the app is megabytes.
+        if std::fs::metadata(&exe).map(|m| m.len()).unwrap_or(0) < 1_000_000 {
+            return Err(tr("the download is incomplete").to_string());
+        }
+        Ok(exe)
+    })();
+    let _ = std::fs::remove_file(&part);
+    if result.is_err() {
+        let _ = std::fs::remove_dir_all(&into);
+    }
+    result
 }
 
 #[derive(Clone, Default, PartialEq, Debug)]
@@ -159,17 +206,23 @@ fn replace_self(tag: &str) -> Result<(), String> {
         return Err(tr("Marea is running from the disk image: drag it onto Applications, open it from there, then update").to_string());
     }
     let dir = target.parent().ok_or("no folder")?.to_path_buf();
-    let url = format!("https://github.com/{REPO}/releases/download/{tag}/{name}");
+    let url = |file: &str| format!("https://github.com/{REPO}/releases/download/{tag}/{file}");
     let part = dir.join(format!(".{name}.part"));
     let fail = |e: String| {
         let _ = std::fs::remove_file(&part);
         trf("Could not update: {0}", &[&e])
     };
-    curl(&url, &part).map_err(fail)?;
-    // A GitHub error page is small; the app is megabytes.
-    if std::fs::metadata(&part).map(|m| m.len()).unwrap_or(0) < 1_000_000 {
-        return Err(fail(tr("the download is incomplete").to_string()));
-    }
+    // Releases before v1.15.1 have no packed build: the plain one then.
+    let new = if let Some(exe) = packed().and_then(|p| unpack(&url(p), &dir).ok()) {
+        exe
+    } else {
+        fetch(&url(name), &part).map_err(fail)?;
+        // A GitHub error page is small; the app is megabytes.
+        if std::fs::metadata(&part).map(|m| m.len()).unwrap_or(0) < 1_000_000 {
+            return Err(fail(tr("the download is incomplete").to_string()));
+        }
+        part.clone()
+    };
     let new = if cfg!(target_os = "macos") {
         let unpacked = dir.join(".marea-update");
         let _ = std::fs::remove_dir_all(&unpacked);
@@ -194,9 +247,9 @@ fn replace_self(tag: &str) -> Result<(), String> {
         #[cfg(unix)]
         {
             use std::os::unix::fs::PermissionsExt;
-            std::fs::set_permissions(&part, std::fs::Permissions::from_mode(0o755)).map_err(|e| fail(e.to_string()))?;
+            std::fs::set_permissions(&new, std::fs::Permissions::from_mode(0o755)).map_err(|e| fail(e.to_string()))?;
         }
-        part.clone()
+        new
     };
     // Move the running build aside, then the new one into its place; put the
     // old one back if that fails, so the app is never left missing.
@@ -231,6 +284,22 @@ pub fn restart() {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    /// The packed build unpacks next to the program (curl reads file:// too).
+    #[test]
+    fn packed_build_unpacks() {
+        let dir = std::env::temp_dir().join(format!("marea-unpack-{}", std::process::id()));
+        let src = dir.join("src");
+        std::fs::create_dir_all(&src).unwrap();
+        let exe = if cfg!(windows) { "marea.exe" } else { "marea" };
+        std::fs::write(src.join(exe), vec![7u8; 1_500_000]).unwrap();
+        let tgz = dir.join("p.tar.gz");
+        assert!(command("tar").arg("-czf").arg(&tgz).arg("-C").arg(&src).arg(exe).status().unwrap().success());
+        let got = unpack(&format!("file://{}", tgz.display()), &dir).unwrap();
+        assert_eq!(std::fs::metadata(&got).unwrap().len(), 1_500_000);
+        assert!(unpack(&format!("file://{}", dir.join("missing.tar.gz").display()), &dir).is_err());
+        let _ = std::fs::remove_dir_all(&dir);
+    }
 
     #[test]
     fn versions_compare_as_numbers() {

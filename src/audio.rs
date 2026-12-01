@@ -79,7 +79,11 @@ impl Default for Player {
 
 impl Player {
     pub fn available() -> bool {
+        // The app plays voices itself (Sound) wherever there is a sound card;
+        // looked up once, as this is asked every frame.
+        static INSIDE: std::sync::LazyLock<bool> = std::sync::LazyLock::new(|| cpal::default_host().default_output_device().is_some());
         cfg!(windows)
+            || *INSIDE
             || ["mpv", "ffplay", "afplay", "pw-play", "paplay", "aplay"]
                 .iter()
                 .any(|p| find_program(p).is_some())
@@ -89,8 +93,10 @@ impl Player {
         self.stop();
         let speed = speed.clamp(0.5, 2.0);
         // An outside player takes up to a second to make a sound; the line
-        // lit up would run ahead of the voice. Other speeds keep their pitch in mpv.
-        if (speed - 1.0).abs() < 0.01
+        // lit up would run ahead of the voice. Other speeds keep their pitch in
+        // mpv; without a player that changes speed, the voice plays at its own.
+        let speeds = ["mpv", "ffplay", "afplay"].iter().any(|p| find_program(p).is_some());
+        if ((speed - 1.0).abs() < 0.01 || !speeds)
             && let Ok(s) = Sound::open(file)
         {
             self.sound = Some(s);
@@ -561,10 +567,19 @@ pub fn downloading(status: &str) -> bool {
 }
 
 pub fn curl(url: &str, to: &Path) -> Result<(), String> {
-    let curl = find_program("curl").ok_or(tr("curl is needed to download voices"))?;
-    let ok = command(curl)
-        .args(["-L", "--fail", "--silent", "--show-error", "-o"])
-        .arg(to)
+    // curl comes with Windows 10, macOS and most Linux desktops; some Linux
+    // desktops have only wget.
+    let mut cmd = if let Some(curl) = find_program("curl") {
+        let mut c = command(curl);
+        // a stalled connection fails after a minute instead of waiting forever
+        c.args(["-L", "--fail", "--silent", "--show-error", "--connect-timeout", "30", "--speed-limit", "1024", "--speed-time", "60", "-o"]).arg(to);
+        c
+    } else {
+        let mut c = command(find_program("wget").ok_or(tr("curl is needed to download voices"))?);
+        c.args(["--no-verbose", "--timeout=60", "-O"]).arg(to);
+        c
+    };
+    let ok = cmd
         .arg(url)
         .stdin(Stdio::null())
         .output()

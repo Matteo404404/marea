@@ -2171,6 +2171,9 @@ impl App {
                 State::Installing(tag) | State::Ready(tag) => {
                     ui.spinner();
                     ui.label(medium(trf("Updating to {0}… The app restarts by itself, and your progress stays.", &[tag])));
+                    if let (State::Installing(_), Some(mb)) = (&state, crate::update::downloaded_mb()) {
+                        ui.label(muted(format!("{mb:.0} MB")));
+                    }
                 }
                 State::Failed(e) => {
                     ui.label(RichText::new(e).color(BAD()));
