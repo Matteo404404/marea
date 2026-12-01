@@ -5,45 +5,71 @@ bases: es
 == 26 A2
 numeral: Vingt-sixième leçon
 numeral.pron.es: vèⁿtsi*zyèm* lë*soⁿ*
+numeral.pron.it: vèⁿtsi*zyèm* lë*ssoⁿ*
 title: L'homme qui parle trop
 title.es: El hombre que habla demasiado
+title.it: L'uomo che parla troppo
 
 voices: f m f m f m f m f m
 dialogue:
 - Vous allez à Bordeaux ?
   es: ¿Va usted a Burdeos?
   pron.es: vuz‿a*le* a bOr*do*?
+  it: Va a Bordeaux?
+  pron.it: vuz‿a*le* a bOr*do*?
 - Oui.
   es: Sí.
   pron.es: ui.
+  it: Sì.
+  pron.it: ui.
 - Moi aussi. C'est la ville que je préfère. Vous connaissez ?
   es: Yo también. Es la ciudad que prefiero. ¿La conoce?
   pron.es: mua o*si*. sè la vil kë žë pre*fè‣r*. vu kOnè*se*?
+  it: Anch'io. È la città che preferisco. La conosce?
+  pron.it: mua o*ssi*. sè la vil kë žë pre*fè‣r*. vu kOnè*sse*?
 - Un peu.
   es: Un poco.
   pron.es: œⁿ pø.
+  it: Un po'.
+  pron.it: œⁿ pø.
 - Le vin qu'on boit là-bas, les gens qui sont gentils...
   es: El vino que se bebe allí, la gente que es amable... (qu'on: que se).
   pron.es: lë vèⁿ koⁿ bua la*ba*, le žaⁿ ki soⁿ žaⁿ*ti*...
+  it: Il vino che si beve laggiù, la gente che è gentile...
+  pron.it: lë vèⁿ koⁿ bua la*ba*, le žaⁿ ki soⁿ žaⁿ*ti*...
 - Oui.
   es: Sí.
   pron.es: ui.
+  it: Sì.
+  pron.it: ui.
 - Et vous, qu'est-ce que vous faites à Bordeaux ?
   es: ¿Y usted, qué hace en Burdeos?
   pron.es: e vu, kès kë vu fèt a bOr*do*?
+  it: E Lei, che cosa fa a Bordeaux?
+  pron.it: e vu, kès kë vu fèt a bOr*do*?
 - J'habite à Bordeaux.
   es: Vivo en Burdeos.
   pron.es: ža*bit* a bOr*do*.
+  it: Abito a Bordeaux.
+  pron.it: ža*bit* a bOr*do*.
 - Ah ! Et vous aimez ?
   es: ¡Ah! ¿Y le gusta?
   pron.es: a! e vuz‿è*me*?
+  it: Ah! E Le piace?
+  pron.it: a! e vuz‿è*me*?
 - J'aime beaucoup. Surtout le silence.
   es: Me gusta mucho. Sobre todo, el silencio.
   pron.es: žèm bo*ku*. sür*tu* lë si*laⁿs*.
+  it: Mi piace molto. Soprattutto il silenzio.
+  pron.it: žèm bo*ku*. sür*tu* lë si*laⁿs*.
 
 sounds.es:
 1. Gentil se dice žaⁿ*ti*: la g delante de e suena ž, como la j de bonjour (lección 1), y la nasal aⁿ suena con la nariz, sin n.
 2. Boit se dice bua: la oi suena ua, como en el agua; la t final no suena.
+
+sounds.it:
+1. Gentil si dice žaⁿ*ti*: la g davanti a e si legge ž, come la j di bonjour (lezione 1), mai come la g di «giorno»; la nasale aⁿ si fa con il naso, senza la n.
+2. Boit si dice bua: la oi si legge ua, come in «quando», e la t finale non si sente.
 
 notes.es:
 1. Vous allez à Bordeaux ?: «¿va usted a Burdeos?». Aller es «ir», y vous allez es la forma de usted; la tabla de aller está en la lección 21. Los nombres de ciudad llevan à sin artículo: à Bordeaux.
@@ -55,72 +81,119 @@ notes.es:
 7. J'habite à Bordeaux: «vivo en Burdeos». Habiter es «vivir» en el sentido de residir, como en la lección 5.
 8. Surtout le silence: «sobre todo, el silencio». Surtout es «sobre todo», en una palabra. El hombre que habla demasiado es el del título: trop es «demasiado».
 
+notes.it:
+1. Vous allez à Bordeaux ?: «va a Bordeaux?». Aller è «andare»; vous allez è la forma di Lei, che in francese è la seconda plurale, come in vous êtes (lezione 2). La tabella di aller è nel ripasso della lezione 21. I nomi di città vogliono à senza articolo, come in italiano: à Bordeaux.
+2. Moi aussi: «anch'io». Aussi è «anche», ma in francese va dopo il pronome (moi aussi), mentre in italiano sta davanti: anch'io. Vous connaissez ?: «la conosce?». In italiano il complemento va detto (la conosce?), in francese si omette. Connaître è «conoscere» per persone e luoghi, come in italiano: tu connais le restaurant (lezione 13).
+3. La ville que je préfère: «la città che preferisco». Que è l'oggetto: la città è quella che preferisco. Préférer è «preferire»: je préfère, nous préférons. La ville è «la città», non «la villa», che è un'altra cosa.
+4. Le vin qu'on boit là-bas: «il vino che si beve laggiù». Qu'on è que + on, e on boit è la forma di lui, come nella lezione 24; in italiano il si fa lo stesso lavoro. Boire è «bere»: je bois, nous buvons. Là-bas è «laggiù».
+5. Les gens qui sont gentils: «la gente che è gentile». Qui è il relativo quando è soggetto del verbo che segue (qui sont); que è il relativo quando è oggetto (que je préfère). In italiano «che» vale per tutti e due i casi. Les gens è plurale in francese (les gens sont), mentre in italiano gente vuole il singolare: la gente è gentile. Gentil è «gentile»: qui francese e italiano vanno d'accordo.
+6. Qu'est-ce que vous faites à Bordeaux ?: «che cosa fa a Bordeaux?». Faites è la forma di Lei di faire (lezione 25), e à Bordeaux non ha articolo. Qu'est-ce que è «che cosa» nella forma parlata, la più comune.
+7. J'habite à Bordeaux: «abito a Bordeaux». Habiter è «abitare», nel senso di risiedere, come nella lezione 5.
+8. Surtout le silence: «soprattutto il silenzio». Surtout è «soprattutto», in una parola. Il titolo è L'homme qui parle trop, «l'uomo che parla troppo»: trop è «troppo», e qui il relativo è qui soggetto, come nella nota 5.
+
 ex1:
 - J'habite à Bordeaux, madame.
   es: Vivo en Burdeos, señora.
+  it: Abito a Bordeaux, signora.
 - C'est la ville que je préfère, monsieur.
   es: Es la ciudad que prefiero, señor.
+  it: È la città che preferisco, signore.
 - Les gens sont gentils, madame.
   es: La gente es amable, señora.
+  it: La gente è gentile, signora.
 - Le vin est très bon ici.
   es: El vino es muy bueno aquí.
+  it: Il vino è molto buono qui.
 - J'aime beaucoup la ville.
   es: Me gusta mucho la ciudad.
+  it: Mi piace molto la città.
 
 ex2:
 - Vous [allez] à Bordeaux ?
   es: ¿Va usted a Burdeos?
+  it: Va a Bordeaux?
 - C'est la ville que je [préfère].
   es: Es la ciudad que prefiero.
+  it: È la città che preferisco.
 - Le vin qu'on [boit] là-bas.
   es: El vino que se bebe allí.
+  it: Il vino che si beve laggiù.
 - Les gens [qui] sont gentils.
   es: La gente que es amable.
+  it: La gente che è gentile.
 - J'[habite] à Bordeaux.
   es: Vivo en Burdeos.
+  it: Abito a Bordeaux.
 
 culture.es:
 Burdeos está a orillas del Garona, y en la Place de la Bourse, frente al río, una lámina de agua poco profunda refleja los edificios de piedra de la plaza. Alrededor de la ciudad hay viñedos, de donde viene el vino que lleva su nombre.
 
+culture.it:
+Bordeaux sorge sulle rive della Garonna. In place de la Bourse, di fronte al fiume, una lama d'acqua poco profonda riflette gli edifici di pietra della piazza. Intorno alla città ci sono vigneti, da cui viene il vino che porta il suo nome.
+
 == 27 A2
 numeral: Vingt-septième leçon
 numeral.pron.es: vèⁿtsè*tyèm* lë*soⁿ*
+numeral.pron.it: vèⁿtsè*tyèm* lë*ssoⁿ*
 title: Tu veux venir ?
 title.es: ¿Quieres venir?
+title.it: Vuoi venire?
 
 voices: f m f m f m f m f
 dialogue:
 - Tu veux venir samedi ?
   es: ¿Quieres venir el sábado?
   pron.es: tü vø vë*ni‣r* sam*di*?
+  it: Vuoi venire sabato?
+  pron.it: tü vø vë*ni‣r* sam*di*?
 - Pour quoi faire ?
   es: ¿Para qué?
   pron.es: pu‣r kua fè‣r?
+  it: Per fare cosa?
+  pron.it: pu‣r kua fè‣r?
 - Je déménage.
   es: Me mudo.
   pron.es: žë deme*na‣ž*.
+  it: Trasloco.
+  pron.it: žë deme*na‣ž*.
 - Ah. Je ne peux pas, samedi.
   es: Ah. No puedo el sábado.
   pron.es: a. žë në pø pa, sam*di*.
+  it: Ah. Non posso, sabato.
+  pron.it: a. žë në pø pa, sam*di*.
 - Et dimanche ?
   es: ¿Y el domingo?
   pron.es: e di*maⁿsh*?
+  it: E domenica?
+  pron.it: e di*maⁿsc'*?
 - Dimanche, je vais voir ma grand-mère.
   es: El domingo voy a ver a mi abuela.
   pron.es: di*maⁿsh*, žë vè vua‣r ma graⁿ*mè‣r*.
+  it: Domenica vado a trovare mia nonna.
+  pron.it: di*maⁿsc'*, žë vè vua‣r ma graⁿ*mè‣r*.
 - Tu peux venir lundi, alors ?
   es: ¿Puedes venir el lunes, entonces?
   pron.es: tü pø vë*ni‣r* lœⁿ*di*, a*lO‣r*?
+  it: Puoi venire lunedì, allora?
+  pron.it: tü pø vë*ni‣r* lœⁿ*di*, a*lO‣r*?
 - Lundi ? Mais tu déménages samedi !
   es: ¿El lunes? ¡Pero si te mudas el sábado!
   pron.es: lœⁿ*di*? mè tü deme*na‣ž* sam*di*!
+  it: Lunedì? Ma sabato traslochi!
+  pron.it: lœⁿ*di*? mè tü deme*na‣ž* sam*di*!
 - Oui, mais lundi il y a les cartons à vider.
   es: Sí, pero el lunes hay que vaciar las cajas (hay las cajas a vaciar).
   pron.es: ui, mè lœⁿ*di* il ya le kar*toⁿ* a vi*de*.
+  it: Sì, ma lunedì ci sono gli scatoloni da svuotare.
+  pron.it: ui, mè lœⁿ*di* il ya le kar*toⁿ* a vi*de*.
 
 sounds.es:
 1. Veux se dice vø: la x no suena, y la eu se dice ø, como en deux (lección 12): labios de o y lengua de e.
 2. Peux se dice pø: la x final no suena, y la vocal es la misma ø de veux.
+
+sounds.it:
+1. Veux si dice vø: la x non si sente, e eu si legge ø, come in deux (lezione 12): labbra come per la o, lingua come per la e.
+2. Peux si dice pø: la x finale non si sente, e la vocale è la stessa ø di veux.
 
 notes.es:
 1. Tu veux venir samedi ?: «¿quieres venir el sábado?». Vouloir es «querer»: je veux, tu veux, il veut, nous voulons, vous voulez, ils veulent. Venir, «venir», va después sin preposición, como en español: veux venir.
@@ -132,39 +205,64 @@ notes.es:
 7. Mais tu déménages samedi !: «¡pero si te mudas el sábado!». Mais aquí sirve para sorprenderse; tu déménages es la forma de tú de déménager.
 8. Il y a les cartons à vider: «hay que vaciar las cajas». Le carton es «la caja de cartón», y carton, sin artículo, es «cartón», el material. Vider es «vaciar», y à vider va detrás del nombre, como en español «que vaciar».
 
+notes.it:
+1. Tu veux venir samedi ?: «vuoi venire sabato?». Vouloir è «volere»: je veux, tu veux, il veut, nous voulons, vous voulez, ils veulent. Venir va dopo senza preposizione, come in italiano: vuoi venire.
+2. Pour quoi faire ?: «per fare cosa?», letteralmente «per cosa fare». Pourquoi, tutto attaccato, è «perché» (lezione 19); pour quoi, separato, chiede lo scopo, e faire, «fare», va dopo.
+3. Je déménage: «trasloco». Déménager è «traslocare» e si coniuga come manger (lezione 11): nous déménageons, dove la e dopo la g serve a tenere il suono ž davanti alla o.
+4. Je ne peux pas, samedi: «non posso, sabato». Pouvoir è «potere»: je peux, tu peux, il peut, nous pouvons, vous pouvez, ils peuvent. Come vouloir, vuole l'infinito senza preposizione: je ne peux pas venir, come in italiano non posso venire.
+5. Dimanche, je vais voir ma grand-mère: «domenica vado a trovare mia nonna». Aller voir quelqu'un è «andare a trovare» qualcuno: aller + infinito, senza la a dell'italiano «vado a trovare». Ma grand-mère è «mia nonna»: ma va con un nome femminile, come mon con uno maschile.
+6. Tu peux venir lundi, alors ?: «puoi venire lunedì, allora?». Lundi è «lunedì», e i giorni vanno in minuscolo, come in italiano. Alors, «allora», chiude la domanda.
+7. Mais tu déménages samedi !: «ma sabato traslochi!». Mais in italiano è «ma», e qui serve per sorprendersi, come nel nostro «ma sabato traslochi!». Tu déménages è la forma di tu di déménager.
+8. Il y a les cartons à vider: «ci sono gli scatoloni da svuotare». Le carton è lo scatolone di cartone; carton, senza articolo, è il materiale, «il cartone». Vider è «svuotare», e à vider va dopo il nome, come in italiano «da svuotare».
+
 ex1:
 - Je ne peux pas venir, madame.
   es: No puedo venir, señora.
+  it: Non posso venire, signora.
 - Tu veux venir demain ?
   es: ¿Quieres venir mañana?
+  it: Vuoi venire domani?
 - Je vais voir ma grand-mère, monsieur.
   es: Voy a ver a mi abuela, señor.
+  it: Vado a trovare mia nonna, signore.
 - Il y a les cartons à vider.
   es: Hay que vaciar las cajas.
+  it: Ci sono gli scatoloni da svuotare.
 - Je déménage lundi, madame.
   es: Me mudo el lunes, señora.
+  it: Trasloco lunedì, signora.
 
 ex2:
 - Tu [veux] venir samedi ?
   es: ¿Quieres venir el sábado?
+  it: Vuoi venire sabato?
 - Je [peux] venir lundi.
   es: Puedo venir el lunes.
+  it: Posso venire lunedì.
 - Pour [quoi] faire ?
   es: ¿Para qué?
+  it: Per fare cosa?
 - Je [déménage] demain.
   es: Me mudo mañana.
+  it: Trasloco domani.
 - Il y a les [cartons] à vider.
   es: Hay que vaciar las cajas.
+  it: Ci sono gli scatoloni da svuotare.
 
 culture.es:
 En París muchos pisos son pequeños, y algunos están en las últimas plantas sin ascensor: mudarse allí significa subir muchas escaleras, con cajas en los brazos. Por eso se llama a los amigos, y se les paga con pizza y cerveza.
+
+culture.it:
+A Parigi molti appartamenti sono piccoli, e alcuni stanno all'ultimo piano senza ascensore: traslocare lì vuol dire salire molte scale, con le scatole in braccio. Per questo si chiamano gli amici, e li si ripaga con pizza e birra.
 
 == 28 A2
 kind: revision
 numeral: Vingt-huitième leçon
 numeral.pron.es: vèⁿtüi*syèm* lë*soⁿ*
+numeral.pron.it: vèⁿtüi*ssyèm* lë*ssoⁿ*
 title: Révision
 title.es: Repaso
+title.it: Ripasso
 
 voices: f m f m f m f m f m f m f
 dialogue:
@@ -172,54 +270,80 @@ dialogue:
   es: Buenos días, señor. ¿Qué elige?
   pron.es: boⁿ*žu‣r*, më*syø*. vu shuazi*se* kua?
   refs: 1 25
+  it: Buongiorno, signore. Cosa sceglie?
+  pron.it: boⁿ*žu‣r*, më*ssyø*. vu sciuazi*sse* kua?
 - Je voudrais des cartons. Quarante.
   es: Quisiera cajas de cartón. Cuarenta.
   pron.es: žë vu*drè* de kar*toⁿ*. ka*raⁿt*.
   refs: 15 22 27
+  it: Vorrei degli scatoloni. Quaranta.
+  pron.it: žë vu*drè* de kar*toⁿ*. ka*raⁿt*.
 - Quarante ? Vous déménagez ?
   es: ¿Cuarenta? ¿Se muda usted?
   pron.es: ka*raⁿt*? vu demena*že*?
   refs: 22 27
+  it: Quaranta? Lei trasloca?
+  pron.it: ka*raⁿt*? vu demena*že*?
 - Oui, samedi. On va à Bordeaux.
   es: Sí, el sábado. Nos vamos a Burdeos.
   pron.es: ui, sam*di*. oⁿ va a bOr*do*.
   refs: 24 26 27
+  it: Sì, sabato. Andiamo a Bordeaux.
+  pron.it: ui, sam*di*. oⁿ va a bOr*do*.
 - Ah, Bordeaux ! C'est la ville que je préfère.
   es: ¡Ah, Burdeos! Es la ciudad que prefiero.
   pron.es: a, bOr*do*! sè la vil kë žë pre*fè‣r*.
   refs: 26
+  it: Ah, Bordeaux! È la città che preferisco.
+  pron.it: a, bOr*do*! sè la vil kë žë pre*fè‣r*.
 - Vous prenez ceux-ci ou ceux-là ?
   es: ¿Se lleva estas o esas? (ceux: los cartons, masculino)
   pron.es: vu prë*ne* sø*si* u sø*la*?
   refs: 17 22
+  it: Prende questi o quelli?
+  pron.it: vu prë*ne* sø*ssi* u sø*la*?
 - Ceux-là, les grands.
   es: Esas, las grandes.
   pron.es: sø*la*, le graⁿ.
   refs: 10 22
+  it: Quelli là, i grandi.
+  pron.it: sø*la*, le graⁿ.
 - Mon frère peut venir samedi, si vous voulez.
   es: Mi hermano puede venir el sábado, si quiere.
   pron.es: moⁿ frè‣r pø vë*ni‣r* sam*di*, si vu vu*le*.
   refs: 10 27
+  it: Mio fratello può venire sabato, se vuole.
+  pron.it: moⁿ frè‣r pø vë*ni‣r* sam*di*, si vu vu*le*.
 - Non, merci. C'est facile.
   es: No, gracias. Es fácil.
   pron.es: noⁿ, mèr*si*. sè fa*sil*.
   refs: 1 23
+  it: No, grazie. È facile.
+  pron.it: noⁿ, mèr*si*. sè fa*ssil*.
 - Facile ? Quarante cartons ?
   es: ¿Fácil? ¿Cuarenta cajas?
   pron.es: fa*sil*? ka*raⁿt* kar*toⁿ*?
   refs: 22 23 27
+  it: Facile? Quaranta scatoloni?
+  pron.it: fa*ssil*? ka*raⁿt* kar*toⁿ*?
 - Je finis samedi soir, et dimanche, je dors.
   es: Termino el sábado por la noche, y el domingo duermo.
   pron.es: žë fi*ni* sam*di* sua‣r, e di*maⁿsh*, žë dO‣r.
   refs: 8 24 25 27
+  it: Finisco sabato sera, e domenica dormo.
+  pron.it: žë fi*ni* sam*di* sua‣r, e di*maⁿsc'*, žë dO‣r.
 - Alors, c'est vous qui faites les cartons ?
   es: Entonces, ¿es usted quien hace las cajas (quien embala)?
   pron.es: a*lO‣r*, sè vu ki fèt le kar*toⁿ*?
   refs: 23 25
+  it: Allora, è Lei che fa gli scatoloni?
+  pron.it: a*lO‣r*, sè vu ki fèt le kar*toⁿ*?
 - Non. C'est ma femme.
   es: No. Es mi mujer.
   pron.es: noⁿ. sè ma fam.
   refs: 10
+  it: No. È mia moglie.
+  pron.it: noⁿ. sè ma fam.
 
 notes.es:
 Aquí no hay nada que aprender de memoria. Este repaso recoge las seis lecciones anteriores, de la 22 a la 27: las tablas sirven para volver a mirar, y las dudas son normales.
@@ -291,6 +415,57 @@ Los nombres en -eu y en -au toman -x en plural: le jeu, les jeux (lección 23); 
 Vingt, trente (lección 16), quarante (lección 22), cinquante, soixante, soixante-dix, quatre-vingts, quatre-vingt-dix, cent. En Bélgica y en Suiza se dice septante y nonante en lugar de soixante-dix y quatre-vingt-dix.
 
 Con esto has repasado la semana: lo que falte vendrá solo al escucharlo en las lecciones siguientes.
+
+notes.it:
+Qui non c'è nulla da imparare a memoria. Questo ripasso raccoglie le sei lezioni precedenti, dalla 22 alla 27: le tabelle servono per tornarci sopra, e i dubbi sono normali.
+1. On (lezioni 11, 18, 24 e 26)
+In conversazione on è «noi», ma il verbo ha sempre la forma di lui: on mange (lezione 11), on va au cinéma (lezione 18), on prend le métro (lezione 24). È anche il «si» delle frasi generali: le vin qu'on boit là-bas, «il vino che si beve laggiù» (lezione 26).
+2. I verbi in -ir con -iss- (lezione 25)
+| Pronome | finir | choisir |
+|---|---|---|
+| je | finis | choisis |
+| tu | finis | choisis |
+| il / elle / on | finit | choisit |
+| nous | finissons | choisissons |
+| vous | finissez | choisissez |
+| ils / elles | finissent | choisissent |
+Finissez è «finite», o con Lei «finisce» (lezione 25), e choisis è «scelgo» (lezione 25). In francese -iss- sta in nous, vous e ils; in italiano -isc- sta nelle persone singolari e in loro (finisco, finisce, finiscono). È quasi il contrario, e conviene ricordarlo.
+3. Vouloir, pouvoir e faire (lezioni 15, 25, 27)
+| Pronome | vouloir | pouvoir | faire |
+|---|---|---|---|
+| je | veux | peux | fais |
+| tu | veux | peux | fais |
+| il / elle / on | veut | peut | fait |
+| nous | voulons | pouvons | faisons |
+| vous | voulez | pouvez | faites |
+| ils / elles | veulent | peuvent | font |
+Esempi: tu veux venir (lezione 27), je ne peux pas (lezione 27), vous faites les courses (lezione 25). Je voudrais (lezione 15) è la forma di cortesia di vouloir, come «vorrei». Pouvoir e vouloir vogliono l'infinito senza preposizione, come in italiano: voglio venire, posso venire.
+4. Qui e que (lezioni 23 e 26)
+| Funzione | Relativo | Esempio |
+|---|---|---|
+| soggetto del verbo che segue | qui | les gens qui sont gentils (lezione 26) |
+| oggetto del verbo che segue | que | la ville que je préfère (lezione 26) |
+| dopo c'est lui, c'est vous | qui | c'est lui qui compte les points (lezione 23) |
+In italiano «che» vale per tutti e due i casi. In francese il relativo non si omette mai, come in italiano.
+5. Ce, cet, cette, ces; celui, celle, ceux, celles (lezioni 5 e 22)
+| Forma | Uso | Esempio |
+|---|---|---|
+| ce | singolare maschile davanti a consonante | ce café (esercizi della lezione 22) |
+| cet | singolare maschile davanti a vocale o h muta | cet hôtel |
+| cette | singolare femminile | cette année (lezione 5) |
+| ces | plurale per i due generi | ces chaussures (lezione 22) |
+| Pronome | Con -ci (qui, questo) | Con -là (lì, quello) |
+|---|---|---|
+| celui (masc. sing.) | celui-ci | celui-là |
+| celle (fem. sing.) | celle-ci | celle-là (lezione 22) |
+| ceux (masc. plur.) | ceux-ci | ceux-là (questo ripasso) |
+| celles (fem. plur.) | celles-ci (lezione 22) | celles-là (lezione 22) |
+Il pronome concorda con il nome francese: celles-là, les noires, «quelle là, le nere» (lezione 22), perché chaussures è femminile; ceux-là, les grands, «quelli là, i grandi», perché cartons è maschile (questo ripasso).
+6. Il plurale in -x
+I nomi in -eu e in -au prendono -x al plurale: le jeu, les jeux (lezione 23); le bureau, les bureaux. I nomi in -al fanno -aux: le cheval, les chevaux. La x non si sente: il plurale si sente solo in les.
+7. I numeri dal 20 al 100
+Vingt (venti), trente (trenta, lezione 16), quarante (quaranta, lezione 22), cinquante (cinquanta), soixante (sessanta), soixante-dix (settanta), quatre-vingts (ottanta), quatre-vingt-dix (novanta), cent (cento). In Belgio e in Svizzera si dice septante (settanta) e nonante (novanta) invece di soixante-dix e quatre-vingt-dix.
+Con questo hai ripassato la settimana: quello che manca arriverà da solo, ascoltandolo nelle lezioni successive.
 
 == 29 A2
 numeral: Vingt-neuvième leçon

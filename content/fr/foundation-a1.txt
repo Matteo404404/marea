@@ -2815,43 +2815,68 @@ Con questo hai ripassato la settimana: quello che manca arriverà da solo, ascol
 == 22 A1
 numeral: Vingt-deuxième leçon
 numeral.pron.es: vèⁿtdø*zyèm* lë*soⁿ*
+numeral.pron.it: vèⁿtdø*zyèm* lë*ssoⁿ*
 title: Celui-ci ou celui-là ?
 title.es: ¿Este o ese?
+title.it: Questo o quello?
 
 voices: f m f m f m f m f
 dialogue:
 - Je voudrais ces chaussures, s'il vous plaît.
   es: Quisiera estos zapatos, por favor.
   pron.es: žë vu*drè* se sho*sü‣r*, sil vu plè.
+  it: Vorrei queste scarpe, per favore.
+  pron.it: žë vu*drè* se scio*ssü‣r*, sil vu plè.
 - Lesquelles ? Celles-ci ?
   es: ¿Cuáles? ¿Estos?
   pron.es: le*kèl*? sèl*si*?
+  it: Quali? Queste?
+  pron.it: le*kèl*? sèl*si*?
 - Non, celles-là, les noires.
   es: No, esos, los negros (celles: femenino, como chaussures).
   pron.es: noⁿ, sèl*la*, le nua‣r.
+  it: No, quelle là, le nere.
+  pron.it: noⁿ, sèl*la*, le nua‣r.
 - Quelle pointure ?
   es: ¿Qué número calza?
   pron.es: kèl puèⁿ*tü‣r*?
+  it: Che numero porta?
+  pron.it: kèl puèⁿ*tü‣r*?
 - Trente-neuf.
   es: Treinta y nueve.
   pron.es: traⁿt*nœf*.
+  it: Trentanove.
+  pron.it: traⁿt*nœf*.
 - Voilà. Elles vous plaisent ?
   es: Aquí tiene. ¿Le gustan? (ellos le placen)
   pron.es: vua*la*. èl vu plè‣z?
+  it: Ecco. Le piacciono?
+  pron.it: vua*la*. èl vu plè‣z?
 - Elles sont jolies, mais petites.
   es: Son bonitas, pero pequeñas.
   pron.es: èl soⁿ žo*li*, mè pë*tit*.
+  it: Sono belle, ma piccole.
+  pron.it: èl soⁿ žo*li*, mè pë*tit*.
 - Et celles-ci, en quarante ?
   es: ¿Y estos, en cuarenta?
   pron.es: e sèl*si*, aⁿ ka*raⁿt*?
+  it: E queste, in quaranta?
+  pron.it: e sèl*si*, aⁿ ka*raⁿt*?
 - Celles-ci sont grandes... Je prends les deux.
   es: Estos son grandes... Me llevo los dos.
   pron.es: sèl*si* soⁿ graⁿd... žë praⁿ le dø.
+  it: Queste sono grandi... Le prendo tutte e due.
+  pron.it: sèl*si* soⁿ graⁿd... žë praⁿ le dø.
 
 sounds.es:
 1. Chaussures se dice sho*sü‣r*: la -s final no suena, y la ü es la misma de tu (lección 9): labios redondos como para una u, y lengua como para una i.
 2. Celles-ci se dice sèl*si*: la -es de celles no suena, y el -ci final suena si. Celles-là termina en la, sèl*la*, con la a clara.
 3. Quarante se dice ka*raⁿt*: la -e final no suena y la nasal aⁿ es la de grand (lección 10): una a que sale también por la nariz, sin n.
+
+sounds.it:
+1. Chaussures si legge scio*ssü‣r*: la -s finale non si sente, e la ü è quella di tu (lezione 9), con le labbra tonde come per una u e la lingua come per una i. La ch qui è sc, come in «scena», e la s tra due vocali è sorda: si scrive ss, come in «sasso».
+2. Celles-ci si legge sèl*si*: la -es di celles non si sente, e il -ci finale si dice si, come la sì. Celles-là finisce in la, sèl*la*, con la a chiara.
+3. Quarante si legge ka*raⁿt*: la -e finale non si sente, e la nasale aⁿ è quella di grand (lezione 10): una a che esce anche dal naso, senza la n.
 
 notes.es:
 1. Je voudrais ces chaussures: «quisiera estos zapatos». Ces es el demostrativo de plural, como estos y estas. Para el singular hay tres formas: ce delante de consonante (ce bus), cet delante de vocal o h muda (cet hôtel), y cette en femenino (cette année, lección 5).
@@ -2863,70 +2888,116 @@ notes.es:
 7. Trente-neuf, quarante: «treinta y nueve, cuarenta». Los números compuestos llevan guion, y el 39 se escribe trente-neuf. Las tallas de zapato en Francia y en España son las mismas (nota de cultura).
 8. Je prends les deux: «me llevo los dos». Prendre, tomar o coger, también se usa para comprar algo: je prends es «me lo llevo». Les deux es «los dos»: les es el artículo de plural, y deux, el número.
 
+notes.it:
+1. Je voudrais ces chaussures: «vorrei queste scarpe». Ces è il dimostrativo plurale, come questi e queste, ma in francese vale sia per il maschile sia per il femminile: ces chaussures (femminile), ces croissants (maschile). Per il singolare ci sono tre forme: ce davanti a consonante (ce bus), cet davanti a vocale o h muta (cet hôtel), e cette al femminile (cette année, lezione 5). Je voudrais è il condizionale di cortesia, come il nostro vorrei.
+2. Lesquelles ? Celles-ci ?: «quali? queste?». Lesquelles è «quali» al femminile plurale; lo vedremo più avanti. Il francese ha celui, celle, ceux e celles per «quello», «quella», «quelli» e «quelle» (quello di, quella di), e li completa con -ci (questo, qui) o -là (quello, lì). Celles è femminile plurale perché chaussures è femminile: per questo non si dice ceux, che è il maschile.
+3. Non, celles-là, les noires: «no, quelle là, le nere». Noire è il femminile di noir, e al plurale prende la -s come jolies e petites della nota 6. Les è l'articolo plurale per tutti e due i generi, mentre l'italiano distingue i e le: les noires sono «le nere», les grands «i grandi».
+4. Quelle pointure ?: «che numero porta?». La pointure è il numero della scarpa; per i vestiti si dice la taille, la taglia. Quelle è «che» davanti a un nome femminile, come in quelle heure (lezione 11), «che ora»: in italiano «che» non cambia per genere, in francese sì.
+5. Elles vous plaisent ?: «le piacciono?», letteralmente «a Lei piacciono?». È lo stesso verbo di s'il vous plaît (lezione 1). Qui francese e italiano vanno d'accordo: con plaire, come con piacere, la cosa che piace è il soggetto e il verbo concorda con lei, mentre la persona sta in vous, il Lei della lezione 2. Con aimer è il contrario: la persona è il soggetto, come in j'aime la France, «amo la Francia».
+6. Elles sont jolies, mais petites: «sono belle, ma piccole». Gli aggettivi concordano con il nome come in italiano: joli, jolie, jolies; petit, petite, petites. Mais è «ma». Il femminile spesso si sente solo perché si pronuncia la consonante finale: petit si dice pë*ti*, petite si dice pë*tit*.
+7. Trente-neuf, quarante: «trentanove, quaranta». I numeri composti hanno il trattino in francese (trente-neuf), mentre in italiano trentanove si scrive tutto attaccato. Le taglie di scarpa sono le stesse in Francia e in Italia (vedi la nota di cultura).
+8. Je prends les deux: «le prendo tutte e due». Prendre vuol dire anche comprare, come in italiano «prendo questo». Les è l'articolo plurale e deux il numero: les deux è «tutte e due».
+
 ex1:
 - Je voudrais ce café, monsieur.
   es: Quisiera este café, señor.
+  it: Vorrei questo caffè, signore.
 - Ce café est très bon.
   es: Este café es muy bueno.
+  it: Questo caffè è molto buono.
 - Je prends ces croissants.
   es: Me llevo estos cruasanes.
+  it: Prendo questi croissant.
 - Ces chaussures sont très jolies.
   es: Estos zapatos son muy bonitos.
+  it: Queste scarpe sono molto belle.
 - Elles vous plaisent, madame ?
   es: ¿Le gustan, señora?
+  it: Le piacciono, signora?
 
 ex2:
 - [Ces] chaussures sont très jolies.
   es: Estos zapatos son muy bonitos.
+  it: Queste scarpe sono molto belle.
 - Vous prenez [ce] café, madame ?
   es: ¿Toma este café, señora?
+  it: Prende questo caffè, signora?
 - [Quelle] pointure ?
   es: ¿Qué número calza?
+  it: Che numero porta?
 - Je prends les [deux].
   es: Me llevo los dos.
+  it: Le prendo tutte e due.
 - Elles sont [petites], mais jolies.
   es: Son pequeñas, pero bonitas.
+  it: Sono piccole, ma belle.
 
 culture.es:
 En Francia las tallas de zapato siguen la numeración europea, la misma que en España: un 39 es un 39 en París y en Madrid. Por eso, en una zapatería, basta con decir el número y probarse el par.
 
+culture.it:
+In Francia le misure delle scarpe seguono la numerazione europea, la stessa dell'Italia: un 39 è un 39 a Parigi come a Roma. Perciò, in un negozio di scarpe, basta dire il numero e provare il paio.
+
 == 23 A1
 numeral: Vingt-troisième leçon
 numeral.pron.es: vèⁿttrua*zyèm* lë*soⁿ*
+numeral.pron.it: vèⁿttrua*zyèm* lë*ssoⁿ*
 title: Les jeux
 title.es: Los juegos
+title.it: I giochi
 
 voices: f m f m f m f m
 dialogue:
 - Tu joues à quoi ?
   es: ¿A qué juegas?
   pron.es: tü žu a kua?
+  it: A cosa giochi?
+  pron.it: tü žu a kua?
 - Aux cartes. À la belote.
   es: A las cartas. Al belote.
   pron.es: o kart. a la bë*lOt*.
+  it: A carte. Alla belote.
+  pron.it: o kart. a la bë*lOt*.
 - C'est difficile ?
   es: ¿Es difícil?
   pron.es: sè difi*sil*?
+  it: È difficile?
+  pron.it: sè difi*ssil*?
 - Non, c'est facile.
   es: No, es fácil.
   pron.es: noⁿ, sè fa*sil*.
+  it: No, è facile.
+  pron.it: noⁿ, sè fa*ssil*.
 - Qui gagne ?
   es: ¿Quién gana?
   pron.es: ki gañ?
+  it: Chi vince?
+  pron.it: ki gagn?
 - Lui. Toujours.
   es: Él. Siempre.
   pron.es: lüi. tu*žu‣r*.
+  it: Lui. Sempre.
+  pron.it: lüi. tu*žu‣r*.
 - Pourquoi ?
   es: ¿Por qué?
   pron.es: pur*kua*?
+  it: Perché?
+  pron.it: pur*kua*?
 - Parce que c'est lui qui compte les points.
   es: Porque es él quien cuenta los puntos (c'est lui qui: es él quien).
   pron.es: pars kë sè lüi ki koⁿt le puèⁿ.
+  it: Perché è lui che conta i punti.
+  pron.it: pars kë sè lüi ki koⁿt le puèⁿ.
 
 sounds.es:
 1. Gagne se dice gañ: la -e final no suena, y gn suena ñ, como en «año»: gañ, con la ñ de «año».
 2. Jeux se dice žø: la x final no suena, y eu es la ø de deux (lección 12).
 3. Difficile se dice difi*sil*: la doble ff suena f simple, y la -ile final suena il, con la l clara, como en «fácil».
+
+sounds.it:
+1. Gagne si dice gagn: la -e finale non si sente, e gn si legge come in «bagno».
+2. Jeux si dice žø: la x finale non si sente, la j è la g di «garage», non quella di «giorno», e eu è la ø di deux (lezione 12).
+3. Difficile si dice difi*ssil*: la doppia ff si dice f semplice, senza allungarla come in italiano; la c davanti a i si legge s sorda, scritta ss tra due vocali; la -ile finale suona il, con la l chiara, come in «sale».
 
 notes.es:
 1. Tu joues à quoi ?: «¿a qué juegas?». Jouer es «jugar». Jouer à se usa con los juegos y los deportes: jouer à la belote, jouer au football. A quoi es «a qué», y va al final de la pregunta.
@@ -2938,67 +3009,111 @@ notes.es:
 7. Les jeux: «los juegos», el título. Los nombres en -eu y en -au hacen el plural en -x: le jeu, les jeux; le bureau, les bureaux. Los nombres en -al lo hacen en -aux: le cheval, les chevaux. La x no suena: el plural se oye solo en les.
 8. Parce que c'est lui qui compte les points: «porque es él quien cuenta los puntos». Parce que es «porque», en dos palabras, y responde a pourquoi. Compter es «contar», y les points son «los puntos» del juego. C'est lui qui es «es él quien»: el qui de esta frase vuelve en la lección 26.
 
+notes.it:
+1. Tu joues à quoi ?: «a cosa giochi?». Jouer vuol dire «giocare». Jouer à si usa con i giochi e con gli sport, come «giocare a» in italiano: jouer à la belote, jouer au football. In italiano «a cosa» va in testa alla domanda; in francese à quoi va alla fine.
+2. Aux cartes. À la belote.: «a carte. Alla belote.». Aux è à + les, come in aux Puces (lezione 18), «al mercato delle pulci». In italiano «a carte» non ha l'articolo; il francese lo ha, con les. À la non si contrae, mentre in italiano «a la» diventa «alla».
+3. Les cartes: «le carte» da gioco. La carte è anche la carta geografica, la carta di credito e il menù del ristorante, come in italiano. La lettera spedita per posta è une lettre, «la lettera».
+4. Difficile, facile: «difficile, facile». Terminano in -e e non cambiano tra maschile e femminile, come in italiano. Qui francese e italiano vanno d'accordo.
+5. Qui gagne ?: «chi vince?». Qui è «chi»; gagner è «vincere», una partita o un gioco. Per «guadagnare» soldi si dice gagner de l'argent, con l'argent della lezione 12.
+6. Lui. Toujours.: «lui. Sempre.». Lui vale «lui» quando sta da solo, senza verbo, come moi (lezione 2) vale «io». Toujours è «sempre».
+7. Les jeux: «i giochi», il titolo. I nomi in -eu e in -au fanno il plurale in -x: le jeu, les jeux; le bureau, les bureaux. I nomi in -al fanno -aux: le cheval, les chevaux. In italiano il plurale è in -i: il gioco, i giochi. In francese la x non si sente, e il plurale si sente solo in les.
+8. Parce que c'est lui qui compte les points: «perché è lui che conta i punti». Parce que sono due parole, mentre in italiano perché è una sola; risponde a pourquoi. Compter è «contare», e les points sono «i punti» del gioco. C'est lui qui è «è lui che»: il qui di questa frase torna nella lezione 26, come relativo di soggetto.
+
 ex1:
 - Tu joues aux cartes avec moi ?
   es: ¿Juegas a las cartas conmigo?
+  it: Giochi a carte con me?
 - C'est facile, madame.
   es: Es fácil, señora.
+  it: È facile, signora.
 - Qui gagne, monsieur ?
   es: ¿Quién gana, señor?
+  it: Chi vince, signore?
 - Pourquoi ? Parce que c'est facile.
   es: ¿Por qué? Porque es fácil.
+  it: Perché? Perché è facile.
 - Moi, je compte les points.
   es: Yo cuento los puntos.
+  it: Io conto i punti.
 
 ex2:
 - Tu [joues] aux cartes ?
   es: ¿Juegas a las cartas?
+  it: Giochi a carte?
 - [Aux] cartes.
   es: A las cartas.
+  it: A carte.
 - C'est [facile] !
   es: ¡Es fácil!
+  it: È facile!
 - [Parce que] c'est moi.
   es: Porque soy yo.
+  it: Perché sono io.
 - Qui [gagne] ?
   es: ¿Quién gana?
+  it: Chi vince?
 
 culture.es:
 La belote se juega con una baraja de 32 cartas, en las mesas de los cafés y en casa. La pétanque, con bolas de metal, se juega al aire libre, en las plazas y bajo los plátanos de los pueblos del sur. Las dos son juegos para pasar la tarde con los amigos, y para discutir los puntos.
 
+culture.it:
+La belote si gioca con un mazzo di 32 carte, ai tavolini dei bar e in casa. La pétanque, con le bocce di metallo, si gioca all'aperto, nelle piazze e sotto i platani dei paesi del sud. Sono due giochi per passare il pomeriggio con gli amici, e per discutere sui punti.
+
 == 24 A1
 numeral: Vingt-quatrième leçon
 numeral.pron.es: vèⁿtkatri*èm* lë*soⁿ*
+numeral.pron.it: vèⁿtkatri*èm* lë*ssoⁿ*
 title: On y va ?
 title.es: ¿Vamos?
+title.it: Andiamo?
 
 voices: f m f m f m f
 dialogue:
 - On visite le Louvre, dimanche ?
   es: ¿Visitamos el Louvre el domingo?
   pron.es: oⁿ vi*zit* lë lu‣vr(ë), di*maⁿsh*?
+  it: Visitiamo il Louvre domenica?
+  pron.it: oⁿ vi*zit* lë lu‣vr(ë), di*maⁿsc'*?
 - Pourquoi pas ? On y va à pied ?
   es: ¿Por qué no? ¿Vamos a pie?
   pron.es: pur*kua* pa? oⁿ‿i va a pye?
+  it: Perché no? Ci andiamo a piedi?
+  pron.it: pur*kua* pa? oⁿ‿i va a pye?
 - Non, on prend le métro.
   es: No, cogemos el metro.
   pron.es: noⁿ, oⁿ praⁿ lë me*tro*.
+  it: No, prendiamo la metropolitana.
+  pron.it: noⁿ, oⁿ praⁿ lë me*tro*.
 - Il y a beaucoup de monde, le dimanche.
   es: Hay mucha gente los domingos.
   pron.es: il ya bo*ku* dë moⁿd, lë di*maⁿsh*.
+  it: La domenica c'è molta gente.
+  pron.it: il ya bo*ku* dë moⁿd, lë di*maⁿsc'*.
 - On y va tôt, alors.
   es: Entonces vamos temprano.
   pron.es: oⁿ‿i va to, a*lO‣r*.
+  it: Allora ci andiamo presto.
+  pron.it: oⁿ‿i va to, a*lO‣r*.
 - À neuf heures ? Moi, le dimanche, je dors !
   es: ¿A las nueve? ¡Yo los domingos duermo!
   pron.es: a nœv‿œ‣r? mua, lë di*maⁿsh*, žë dO‣r!
+  it: Alle nove? Io la domenica dormo!
+  pron.it: a nœv‿œ‣r? mua, lë di*maⁿsc'*, žë dO‣r!
 - Bon. On y va l'après-midi, alors.
   es: Bueno. Entonces vamos por la tarde.
   pron.es: boⁿ. oⁿ‿i va laprèmi*di*, a*lO‣r*.
+  it: Va bene. Allora ci andiamo di pomeriggio.
+  pron.it: boⁿ. oⁿ‿i va laprèmi*di*, a*lO‣r*.
 
 sounds.es:
 1. On y va se dice oⁿ‿i va: la n de on se une a la y, como una liaison.
 2. Après-midi se dice aprèmi*di*: la è de après es abierta, la -s no suena, y las dos partes se dicen seguidas, sin pausa.
 3. Tôt se dice to: la t final no suena, y la ô es una o como la nuestra.
+
+sounds.it:
+1. On y va si dice oⁿ‿i va: la o è nasale e la n non si sente; la y si dice i e si lega alla vocale che segue, con il segno ‿ (la liaison).
+2. Après-midi si dice aprèmi*di*: la è di après è aperta, la -s non si sente, e le due parti si dicono di seguito, senza pausa, come un'unica parola.
+3. Tôt si dice to: la t finale non si sente, e la ô è la o chiusa di «nome».
 
 notes.es:
 1. On visite le Louvre, dimanche ?: «¿visitamos el Louvre el domingo?». On es «nosotros» en la conversación, pero el verbo va en la forma de il: on visite, como on va en la lección 18. Visiter es «visitar» un lugar; con personas se dice rendre visite à.
@@ -3009,69 +3124,113 @@ notes.es:
 6. Moi, le dimanche, je dors !: «¡yo los domingos duermo!». Dormir es «dormir»: je dors, tu dors, il dort. Moi, puesto delante, destaca a la persona, como en la lección 2.
 7. L'après-midi: «por la tarde», la parte del día que va después de comer. El francés no pone preposición delante: se dice l'après-midi a secas, como en la frase de la lección.
 
+notes.it:
+1. On visite le Louvre, dimanche ?: «visitiamo il Louvre domenica?». On è «noi» nella conversazione, ma il verbo ha la forma di lui: on visite, come on va nella lezione 18. Visiter vale per i luoghi, e in italiano anche per le persone («visitare un amico»); in francese con le persone si dice rendre visite à.
+2. On y va à pied ?: «ci andiamo a piedi?». Y indica un luogo e si comporta come «ci» (ci vado, ci andiamo): on y va è «ci andiamo». À pied è «a piedi».
+3. On prend le métro: «prendiamo la metropolitana». Prendre è «prendere», come nella lezione 17. Le métro è la metropolitana ed è maschile, mentre noi diciamo «la metro»; il metro come unità di misura, in francese, è le mètre.
+4. Il y a beaucoup de monde, le dimanche: «c'è molta gente la domenica». Il y a è «c'è» (lezione 8), e beaucoup de è «molto» davanti a un nome (lezione 3). Monde vuol dire «mondo», ma qui, con beaucoup de, significa «gente». Le dimanche è «la domenica» nel senso di «ogni domenica», come nella lezione 21.
+5. On y va tôt, alors: «allora ci andiamo presto». Tôt è «presto». Alors è «allora» o «dunque», e in questa frase va alla fine.
+6. Moi, le dimanche, je dors !: «io, la domenica, dormo!». Dormir è «dormire»: je dors, tu dors, il dort. Moi in testa mette in rilievo la persona, come in «Moi, c'est Pablo» (lezione 2).
+7. L'après-midi: «il pomeriggio», il tempo dopo pranzo. In italiano si dice «di pomeriggio» o «nel pomeriggio»; in francese non c'è preposizione: je dors l'après-midi, «dormo di pomeriggio».
+
 ex1:
 - On prend le métro, madame ?
   es: ¿Cogemos el metro, señora?
+  it: Prendiamo la metropolitana, signora?
 - Il y a beaucoup de monde ici.
   es: Aquí hay mucha gente.
+  it: Qui c'è molta gente.
 - On y va à neuf heures.
   es: Vamos a las nueve.
+  it: Ci andiamo alle nove.
 - Je dors l'après-midi, monsieur.
   es: Duermo por la tarde, señor.
+  it: Dormo di pomeriggio, signore.
 - On visite Paris, madame ?
   es: ¿Visitamos París, señora?
+  it: Visitiamo Parigi, signora?
 
 ex2:
 - On [visite] le Louvre.
   es: Visitamos el Louvre.
+  it: Visitiamo il Louvre.
 - On [prend] le bus.
   es: Cogemos el autobús.
+  it: Prendiamo l'autobus.
 - Il y a [beaucoup] de monde.
   es: Hay mucha gente.
+  it: C'è molta gente.
 - Moi, je [dors] le dimanche.
   es: Yo duermo los domingos.
+  it: Io dormo la domenica.
 - On y [va] à pied.
   es: Vamos a pie.
+  it: Ci andiamo a piedi.
 
 culture.es:
 El Louvre fue palacio real antes de ser museo, y abrió como museo en 1793. Su pirámide de cristal, de 1989, es hoy la entrada principal para muchos visitantes.
 
+culture.it:
+Il Louvre fu reggia prima di diventare museo, e aprì come museo nel 1793. La sua piramide di vetro, del 1989, è oggi l'ingresso principale per molti visitatori.
+
 == 25 A1
 numeral: Vingt-cinquième leçon
 numeral.pron.es: vèⁿtsèⁿ*kyèm* lë*soⁿ*
+numeral.pron.it: vèⁿtsèⁿ*kyèm* lë*ssoⁿ*
 title: Vous finissez à quelle heure ?
 title.es: ¿A qué hora termina?
+title.it: A che ora finisce?
 
 voices: f m f m f m f m
 dialogue:
 - Vous finissez à quelle heure ?
   es: ¿A qué hora termina usted?
   pron.es: vu fini*se* a kèl œ‣r?
+  it: A che ora finisce?
+  pron.it: vu fini*sse* a kèl œ‣r?
 - À vingt heures.
   es: A las veinte horas (las ocho de la noche).
   pron.es: a vèⁿt‿œ‣r.
+  it: Alle venti (le otto di sera).
+  pron.it: a vèⁿt‿œ‣r.
 - Et après, vous faites les courses ?
   es: ¿Y después hace la compra?
   pron.es: e a*prè*, vu fèt le kurs?
+  it: E dopo, fa la spesa?
+  pron.it: e a*prè*, vu fèt le kurs?
 - Non, après je choisis un bon livre et je dors.
   es: No, después elijo un buen libro y duermo.
   pron.es: noⁿ, a*prè* žë shua*zi* œⁿ boⁿ li‣vr e žë dO‣r.
+  it: No, dopo scelgo un buon libro e dormo.
+  pron.it: noⁿ, a*prè* žë sciua*zi* œⁿ boⁿ li‣vr e žë dO‣r.
 - Vous ne faites jamais les courses ?
   es: ¿No hace nunca la compra?
   pron.es: vu në fèt ža*mè* le kurs?
+  it: Non fa mai la spesa?
+  pron.it: vu në fèt ža*mè* le kurs?
 - Jamais. Je travaille ici.
   es: Nunca. Yo trabajo aquí.
   pron.es: ža*mè*. žë tra*vay* i*si*.
+  it: Mai. Lavoro qui.
+  pron.it: ža*mè*. žë tra*vay* i*ssi*.
 - Alors vous choisissez quoi ce soir ?
   es: Entonces, ¿qué elige esta noche?
   pron.es: a*lO‣r* vu shuazi*se* kua së sua‣r?
+  it: Allora, cosa sceglie stasera?
+  pron.it: a*lO‣r* vu sciuazi*sse* kua së sua‣r?
 - Un livre de cuisine.
   es: Un libro de cocina.
   pron.es: œⁿ li‣vr(ë) dë küi*zin*.
+  it: Un libro di cucina.
+  pron.it: œⁿ li‣vr(ë) dë küi*zin*.
 
 sounds.es:
 1. Finissez se dice fini*se*: la -ss- suena s, y la -ez final suena e, sin r.
 2. Faites se dice fèt: la ai suena è abierta, y la -es final no suena, aunque se escriba.
+
+sounds.it:
+1. Finissez si dice fini*sse*: la doppia ss è una s sorda tra due vocali, come in «sasso»; la -ez finale si dice e chiusa, come in «sera», senza la r.
+2. Faites si dice fèt: la ai si legge è aperta, come in «bello», e la -es finale non si sente, anche se si scrive.
 
 notes.es:
 1. Vous finissez à quelle heure ?: «¿a qué hora termina usted?». Finir es «terminar». Es un verbo en -ir que añade -iss- en nous, vous e ils: finis, finit, finissons, finissez, finissent. La tabla completa está en el repaso de la lección 28.
@@ -3083,32 +3242,58 @@ notes.es:
 7. Alors vous choisissez quoi ce soir ?: «entonces, ¿qué elige esta noche?». Quoi es «qué» al final de la pregunta, como en tu joues à quoi ? (lección 23). Ce soir es «esta noche», como en la lección 8.
 8. Un livre de cuisine: «un libro de cocina». Cuisine es «cocina», la habitación y el arte de cocinar, como en la lección 13.
 
+notes.it:
+1. Vous finissez à quelle heure ?: «a che ora finisce?». Finir è «finire». È un verbo in -ir che aggiunge -iss- in nous, vous e ils: finis, finit, finissons, finissez, finissent. L'italiano fa il contrario: finire ha -isc- nelle persone singolari e in loro (finisco, finisce, finiscono). La tabella completa è nel ripasso della lezione 28.
+2. À vingt heures: «alle venti», letteralmente «a venti ore». Negli orari di negozi e treni le ore si contano da 0 a 24, come in italiano: alle venti sono le otto di sera.
+3. Vous faites les courses ?: «fa la spesa?». Faire è «fare», e faire les courses è «fare la spesa»; les courses è plurale in francese. Vous faites è la forma di Lei, ma in francese è la seconda plurale, «voi fate», come in vous êtes (lezione 2). Il resto della tabella di faire è nel ripasso della lezione 28.
+4. Après je choisis un bon livre et je dors: «dopo scelgo un buon libro e dormo». Choisir è «scegliere» e fa come finir: nous choisissons, vous choisissez. Bon va davanti al nome, come in italiano: un buon libro, un bon restaurant (lezione 13).
+5. Vous ne faites jamais les courses ?: «non fa mai la spesa?». Ne ... jamais sta attorno al verbo, come ne ... pas nella lezione 4, e in italiano «non ... mai» segue lo stesso schema. Jamais è «mai». Livre è «libro»; la livre, con la stessa grafia, è un'altra parola: la libbra, unità di peso.
+6. Je travaille ici: «lavoro qui». Travailler è «lavorare», e ici è «qui», come nella lezione 5.
+7. Alors vous choisissez quoi ce soir ?: «allora cosa sceglie stasera?». Quoi è «cosa», e in francese va alla fine della domanda, come in tu joues à quoi ? (lezione 23). Ce soir è «stasera», come nella lezione 8.
+8. Un livre de cuisine: «un libro di cucina». Cuisine è «cucina», sia la stanza sia l'arte di cucinare, come nella lezione 13.
+
 ex1:
 - Vous finissez à neuf heures, monsieur ?
   es: ¿Termina usted a las nueve, señor?
+  it: Finisce alle nove, signore?
 - Je choisis un bon livre, madame.
   es: Elijo un buen libro, señora.
+  it: Scelgo un buon libro, signora.
 - Je travaille ici, monsieur.
   es: Trabajo aquí, señor.
+  it: Lavoro qui, signore.
 - Après, je dors, madame.
   es: Después duermo, señora.
+  it: Dopo dormo, signora.
 - Vous faites les courses, madame ?
   es: ¿Hace usted la compra, señora?
+  it: Fa la spesa, signora?
 
 ex2:
 - Vous [finissez] à quelle heure ?
   es: ¿A qué hora termina usted?
+  it: A che ora finisce?
 - À vingt [heures].
   es: A las veinte horas.
+  it: Alle venti (le otto di sera).
 - Vous ne [faites] jamais les courses ?
   es: ¿No hace nunca la compra?
+  it: Non fa mai la spesa?
 - Après, je [choisis] un livre.
   es: Después elijo un libro.
+  it: Dopo scelgo un libro.
 - Vous choisissez quoi, [ce soir] ?
   es: ¿Qué elige, esta noche?
+  it: Cosa sceglie, stasera?
 
 culture.es:
 Muchas tiendas de Francia cierran los domingos, sobre todo fuera de las grandes ciudades, pero la boulangerie suele abrir por la mañana.
 
+culture.it:
+In Francia molti negozi chiudono la domenica, soprattutto fuori dalle grandi città, ma il panificio (la boulangerie) di solito apre la mattina.
+
 aside.es:
 Ya llevas una cuarta parte del curso de base. Las lecciones serán un poco más largas a partir de ahora, así que tómatelas con calma.
+
+aside.it:
+Hai già fatto un quarto del corso di base. Da qui in poi le lezioni saranno un po' più lunghe, quindi prendile con calma.
