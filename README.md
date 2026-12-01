@@ -67,7 +67,10 @@ the words and the expressions) and Perfectionnement complete (70 lessons
 from B2 to C1, an introduction, and an appendix with the grammar, a grammar
 index and the expressions) and Mastery complete (100 lessons from C1 to C2
 with open tasks, an introduction, and an appendix with style and grammar, an
-index and the expressions). The other
+index and the expressions). The same French lessons now also speak to Italian
+speakers: Foundation is complete for them (translations, notes rethought for
+Italian readers, figured pronunciation respelled for Italian readers, and its own
+book in Italian); Perfectionnement and Mastery follow. The other
 languages have 13 sample
 lessons (lessons 1–8, 26, 51 and 76 of Foundation, one lesson each of
 Perfectionnement and Mastery), with translations and notes in Italian, English
