@@ -51,6 +51,16 @@ Edit only work/fr/it/perfectionnement/$FA.txt to $FB.txt, and in them only add t
 Strict limits: never touch src/, content/, work/tools/, the briefs or any other file. Never run git or cargo. Never open any PDF or reference course book. The only command you may run besides reading files and grep is: target/release/marea --check work/fr/it/perfectionnement/NNN.txt
 
 Work strictly in order, one lesson at a time. Run the checker on each file and fix everything it reports; go through the review checklist for each lesson. At the end report briefly as perf-writer.md says."
+elif [ "${STAGE:-perfectionnement}" = fr-it-mastery ]; then
+PROMPT="You add the Italian side to lessons $A–$B of the French Mastery course (standard French of France, C1 to C2), first written for Spanish speakers, in the repository $REPO. The Italian side is an adaptation for Italian speakers, not a translation of the Spanish.
+
+Your full instructions are in work/fr/it/mastery-writer.md: read it first, and through it work/fr/it/perf-writer.md and work/fr/it/writer.md with every section \"Rules added after week N\" at the end of all three. Lessons already completed in work/fr/it/mastery/ are the model (001.txt and 002.txt, and at least $FP.txt to $FPE.txt, if they exist).
+
+Edit only work/fr/it/mastery/$FA.txt to $FB.txt, and in them only add the Italian lines (title.it, it:, notes.it, task.it, rubric.it, aside.it). The French lines, voices:, refs: and every es line stay exactly as they are. No pron lines. Italian text stays Italian: no French words used as Italian words, no Spanish left.
+
+Strict limits: never touch src/, content/, work/tools/, the briefs or any other file. Never run git or cargo. Never open any PDF or reference course book. The only command you may run besides reading files and grep is: target/release/marea --check work/fr/it/mastery/NNN.txt
+
+Work strictly in order, one lesson at a time. Run the checker on each file and fix everything it reports; go through the review checklist for each lesson. At the end report briefly as mastery-writer.md says."
 elif [ "${STAGE:-perfectionnement}" = fr-it-foundation ]; then
 PROMPT="You add the Italian side to lessons $A–$B of the French Foundation course (standard French of France), first written for Spanish speakers, in the repository $REPO. The Italian side is an adaptation for Italian speakers, not a translation of the Spanish.
 
