@@ -9817,7 +9817,7 @@ dialogue:
   it: Lucas: Puoi, ma è matto, quel tipo, con il suo furgone.
 - Inès : Fou ? Pourquoi ? Il a jamais refusé un service, que je sache.
   es: Inès: ¿Loco? ¿Por qué? Nunca se ha negado a hacer un favor, que yo sepa.
-  it: Inès: Matto? Perché? Non ha mai rifiutato un favore, per quanto ne so.
+  it: Inès: Matto? Perché? Non ha mai rifiutato un favore, che io sappia.
 - Lucas : Il a jamais refusé, c'est vrai. Il a toujours trouvé une bonne raison.
   es: Lucas: Es verdad, nunca se ha negado. Siempre encuentra una buena razón.
   it: Lucas: È vero, non ha mai rifiutato. Ha sempre trovato una buona scusa.
@@ -9891,7 +9891,7 @@ notes.it:
 10. Ça, c'est pas la question (frase 8): «c'est pas» è familiare: nel parlato cade il «ne». «Ça» scarta ciò che è stato detto. In italiano: «questo non è il punto», con la negazione piena.
 11. Ce que je veux savoir, c'est si tu as vraiment besoin (frase 10): «ce que… c'est» mette in rilievo ciò che si vuole sapere. Dopo «si» va l'indicativo, in francese come in italiano: «se hai davvero bisogno».
 12. Ton lit, il rentre dans la camionnette, au moins ? (frase 12): il tema «ton lit» va a sinistra, e «il» lo riprende. «Au moins» chiede il minimo: in italiano «almeno», in fondo alla frase o dopo il tema.
-13. Il a jamais refusé un service, que je sache (frase 19): «il a jamais» è familiare: manca il «ne». «Que je sache» vuol dire «per quanto ne so»: in francese il verbo va al congiuntivo, mentre in italiano «per quanto ne so» vuole l'indicativo. La costruzione è diversa.
+13. Il a jamais refusé un service, que je sache (frase 19): «il a jamais» è familiare: manca il «ne». «Que je sache» ha l'equivalente esatto «che io sappia», con lo stesso congiuntivo; nel parlato si dice anche «per quanto ne so».
 14. C'est toi que je veux, Lucas (frase 15): «c'est… que» mette in rilievo «toi»; dopo «c'est» va il pronome tonico «toi», non «tu». In italiano si dice «quello che voglio sei tu».
 15. Il est fou, ce type (frase 18): «il» annuncia e «ce type» precisa dopo: è una dislocazione a destra. In italiano: «è matto, quel tipo».
 16. Moi, je viens filer un coup de main (frase 24): «filer un coup de main» vuol dire dare una mano, in tono familiare. «Moi» riporta Lucas in testa per dire ciò che può fare lui. In italiano: «io vengo a darti una mano».
@@ -9950,69 +9950,100 @@ tasks:
 numeral: Quatre-vingtième leçon
 title: Mince !
 title.es: ¡Caramba!
+title.it: Accidenti!
 
 voices: f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f
 dialogue:
 - Il y a des mots qu'on ne dit pas devant les enfants, et il y en a d'autres qu'on dit sans y penser.
   es: Hay palabras que no se dicen delante de los niños, y otras que se sueltan sin pensar.
+  it: Ci sono parole che non si dicono davanti ai bambini, e altre che si dicono senza pensarci.
 - Le français en possède beaucoup, et il les range, comme on range des outils, selon l'endroit où l'on en a besoin.
   es: El francés tiene muchas, y las clasifica como quien guarda herramientas, según el sitio donde hagan falta.
+  it: Il francese ne possiede molte e le sistema, come si sistemano gli attrezzi, a seconda del posto in cui servono.
 - Un gros mot est un mot grossier ; un juron est une expression qu'on lance sous le coup de la colère ou de la surprise.
   es: Un gros mot es una palabrota; un juron es una expresión que se suelta por enfado o por sorpresa.
+  it: Una parolaccia è una parola volgare; un'imprecazione è un'espressione che si lancia sotto l'effetto della rabbia o della sorpresa.
 - La plus connue est « merde », et sa force change selon qu'on la dit à table ou au théâtre.
   es: La más conocida es «merde», y su fuerza cambia según se diga en la mesa o en el teatro.
+  it: La più nota è «merde», e la sua forza cambia a seconda che la si dica a tavola o a teatro.
 - Les acteurs se disent « merde » avant d'entrer en scène, car, dit-on, « bonne chance » porte malheur.
   es: Los actores se dicen «merde» antes de salir a escena, porque, se dice, «buena suerte» trae mala suerte.
+  it: Gli attori si dicono «merde» prima di entrare in scena, perché, si dice, «bonne chance» porta sfortuna.
 - Mais beaucoup de jurons ne choquent personne, parce que ce qui compte, c'est la manière de les dire.
   es: Pero muchas palabrotas no escandalizan a nadie, porque lo que cuenta es la manera de decirlas.
+  it: Ma molte imprecazioni non scandalizzano nessuno, perché ciò che conta è il modo in cui si dicono.
 - La force d'un mot dépend moins du mot que de la personne qui le dit et du lieu où elle le dit.
   es: La fuerza de una palabra depende menos de la palabra que de quien la dice y del lugar donde lo hace.
+  it: La forza di una parola dipende meno dalla parola che da chi la dice e dal luogo in cui la dice.
 - Dans une cuisine entre amis, un mot fort passe presque inaperçu ; au bureau, devant le patron, le même mot fait scandale.
   es: En una cocina entre amigos, una palabra fuerte pasa casi desapercibida; en la oficina, delante del jefe, la misma palabra arma un escándalo.
+  it: In cucina tra amici, una parola forte passa quasi inosservata; in ufficio, davanti al capo, la stessa parola fa scandalo.
 - C'est pour cela que les Français ont inventé des euphémismes : des mots qui ressemblent à un gros mot sans en être vraiment.
   es: Por eso los franceses han inventado eufemismos: palabras que se parecen a una palabrota sin serlo del todo.
+  it: È per questo che i francesi hanno inventato gli eufemismi: parole che somigliano a una parolaccia senza esserlo davvero.
 - Le plus célèbre est « mince », qui remplace « merde » en gardant sa consonne initiale : on dit « Mince ! » là où l'on dirait « Merde ! ».
   es: El más conocido es «mince», que ocupa el lugar de «merde» y conserva su consonante inicial: se dice «¡Mince!» donde se diría «¡Merde!».
+  it: Il più famoso è «mince», che sostituisce «merde» conservandone la consonante iniziale: si dice «Mince!» dove si direbbe «Merde!».
 - Zut, flûte et bon sang sont d'autres façons d'exprimer la même colère, sans la dire tout à fait.
   es: «Zut», «flûte» y «bon sang» son otras maneras de expresar el mismo enfado, sin decirlo del todo.
+  it: «Zut», «flûte» e «bon sang» sono altri modi di esprimere la stessa rabbia, senza dirla del tutto.
 - « Zut » est une interjection courte, qu'on lâche sans y penser quand on laisse tomber ses clés.
   es: «Zut» es una interjección breve, que se suelta sin pensar cuando a uno se le caen las llaves.
+  it: «Zut» è un'interiezione breve, che si lascia sfuggire senza pensarci quando si lasciano cadere le chiavi.
 - « Flûte » est aussi le nom d'un pain long et fin.
   es: «Flûte» es también el nombre de un pan largo y fino.
+  it: «Flûte» è anche il nome di un pane lungo e sottile.
 - « Punaise » et « purée » sont des euphémismes d'un mot beaucoup plus fort : elles en gardent les deux premières lettres.
   es: «Punaise» y «purée» son eufemismos de una palabra mucho más fuerte: conservan sus dos primeras letras.
+  it: «Punaise» e «purée» sono eufemismi di una parola molto più forte: ne conservano le prime due lettere.
 - Elles sonnent comme le mot fort, mais leur force est moindre, et on peut les dire presque partout.
   es: Suenan como la palabra fuerte, pero su fuerza es menor, y se pueden decir casi en cualquier sitio.
+  it: Suonano come la parola forte, ma la loro forza è minore, e si possono dire quasi dappertutto.
 - « Bon sang » sert à marquer une vraie surprise ou un vrai agacement.
   es: «Bon sang» sirve para mostrar una sorpresa o un fastidio de verdad.
+  it: «Bon sang» serve a mostrare una vera sorpresa o un vero fastidio.
 - « La vache » est une exclamation de surprise très courante, qui n'a rien d'une insulte, même si elle en a l'air.
   es: «La vache» es una exclamación de sorpresa muy corriente, que no tiene nada de insulto, aunque lo parezca.
+  it: «La vache» è un'esclamazione di sorpresa molto comune, che non ha niente dell'insulto, anche se ne ha l'aria.
 - Elle se dit surtout entre amis, et beaucoup moins devant un chef de service.
   es: Se dice sobre todo entre amigos, y mucho menos delante de un jefe de servicio.
+  it: Si dice soprattutto tra amici, e molto meno davanti a un capo reparto.
 - Une interjection exprime un sentiment, pas une idée : « zut » ne décrit rien.
   es: Una interjección expresa un sentimiento, no una idea: «zut» no describe nada.
+  it: Un'interiezione esprime un sentimento, non un'idea: «zut» non descrive nulla.
 - Le juron, lui, a un autre rôle : il soulage, comme un cri qu'on pousse en se cognant le pied.
   es: El juron, en cambio, cumple otra función: alivia, como un grito que uno da al darse un golpe en el pie.
+  it: L'imprecazione, invece, ha un'altra funzione: sfoga, come un grido che si lancia quando si sbatte un piede.
 - Le verbe jurer a deux sens en français : promettre sous serment, et proférer des gros mots.
   es: El verbo «jurer» tiene dos sentidos en francés: prometer bajo juramento y soltar palabrotas.
+  it: In francese il verbo «jurer» ha due sensi: promettere con giuramento, e imprecare.
 - On peut jurer qu'on dira la vérité, ou jurer parce qu'on a raté son train : le même verbe, deux registres très différents.
   es: Se puede jurar que se dirá la verdad, o jurar porque se ha perdido el tren: el mismo verbo, con dos registros muy distintos.
+  it: Si può giurare che si dirà la verità, o imprecare perché si è perso il treno: in francese è un solo verbo, con due registri molto diversi.
 - Dans une école ou à la mairie, on évite le juron ; dans un bar du port, on l'entend sans que personne s'étonne.
   es: En un colegio o en el ayuntamiento se evita el juron; en un bar del puerto se oye sin que nadie se sorprenda.
+  it: A scuola o in municipio si evita l'imprecazione; in un bar del porto la si sente senza che nessuno si stupisca.
 - Ce qui change, ce n'est pas le mot, ce sont le lieu et le public.
   es: Lo que cambia no es la palabra, sino el lugar y el público.
+  it: Ciò che cambia non è la parola, sono il luogo e il pubblico.
 - Un adulte qui dit « flûte » à table n'a rien à craindre ; un enfant qui dit « merde » se fait gronder.
   es: Un adulto que dice «flûte» a la mesa no tiene nada que temer; un niño que dice «merde» se lleva una regañina.
+  it: Un adulto che dice «flûte» a tavola non ha niente da temere; un bambino che dice «merde» viene sgridato.
 - Les euphémismes sont donc des mots de tous les jours, qui permettent de se fâcher sans manquer aux convenances.
   es: Los eufemismos son, pues, palabras de todos los días, que permiten enfadarse sin faltar a las buenas maneras.
+  it: Gli eufemismi sono quindi parole di tutti i giorni, che permettono di arrabbiarsi senza mancare alle buone maniere.
 - Il suffit de savoir où l'on se trouve pour les employer sans problème.
   es: Basta con saber dónde se está para usarlos sin problemas.
+  it: Basta sapere dove ci si trova per usarli senza problemi.
 - Le gros mot, lui, garde toute sa force : il choque, et c'est pour cela qu'on le dit rarement devant les autres.
   es: La palabrota, en cambio, conserva toda su fuerza: escandaliza, y por eso se dice poco delante de los demás.
+  it: La parolaccia, invece, conserva tutta la sua forza: scandalizza, ed è per questo che la si dice raramente davanti agli altri.
 - Il y a une façon simple de savoir si l'on exagère : écouter ce que l'on dit quand on n'y pense pas.
   es: Hay una manera sencilla de saber si uno exagera: escuchar lo que dice cuando no piensa en ello.
+  it: C'è un modo semplice per sapere se si esagera: ascoltare ciò che si dice quando non ci si pensa.
 - Ma grand-mère a dit « flûte » pendant quatre-vingts ans.
   es: Mi abuela dijo «flûte» durante ochenta años.
+  it: Mia nonna ha detto «flûte» per ottant'anni.
 
 notes.es:
 1. Mince ! (título): «mince» sustituye a «merde» en la conversación; en español, el equivalente más cercano es «¡mecachis!».
@@ -10034,105 +10065,170 @@ notes.es:
 17. Une interjection exprime un sentiment (frase 19): «interjection» es «interjección» en español; reacciona ante algo, pero no describe nada.
 18. Le verbe jurer a deux sens (frase 21): F: «jurer» es «jurar»; los dos sentidos existen en español: prometer bajo juramento y soltar palabrotas.
 
+notes.it:
+1. Mince ! (titolo): «mince» sostituisce «merde» nella conversazione e ne conserva la consonante iniziale. L'italiano fa lo stesso con «cavolo», che tiene l'inizio di un'altra parola; per la stessa rabbia si dice anche «accidenti!», il titolo italiano.
+2. Un gros mot est un mot grossier (frase 3): «un gros mot» è una parolaccia; «un juron» è un'imprecazione, detta sotto l'effetto della rabbia o della sorpresa, come in italiano.
+3. La plus connue est « merde » (frase 4): «merde» è la parola che il testo nomina e non pronuncia. Compare già in Fondamenti, dove si spiega che a teatro non si dice «bonne chance», ma «merde» (Fondamenti, lezione 90).
+4. car, dit-on, « bonne chance » porte malheur (frase 5): «dit-on», dopo una frase, indica una credenza tramandata: in italiano «si dice». A teatro l'augurio italiano è «in bocca al lupo», e chi lo riceve risponde «crepi!».
+5. Mais beaucoup de jurons ne choquent personne (frase 6): «ne… personne» corrisponde a «non… nessuno», con le due parti intorno al verbo; nel parlato il «ne» cade. «Ce qui compte, c'est» mette in primo piano ciò che conta: in italiano «ciò che conta è».
+6. La force d'un mot dépend moins du mot que de la personne (frase 7): «moins… que» è «meno… che», e «dépendre de» è «dipendere da», con la stessa preposizione. Qui francese e italiano vanno d'accordo.
+7. Dans une cuisine entre amis, un mot fort passe presque inaperçu (frase 8): «passer inaperçu» è passare inosservato, e «faire scandale» è fare scandalo: in italiano sono le stesse immagini.
+8. C'est pour cela que les Français ont inventé des euphémismes (frase 9): «euphémisme» è «eufemismo», la stessa parola in italiano; «en» riprende «un gros mot», e «sans en être vraiment» è «senza esserlo davvero».
+9. Le plus célèbre est « mince », qui remplace « merde » (frase 10): «mince» conserva la consonante iniziale di «merde»: la somiglianza è di suono, non di significato.
+10. Zut, flûte et bon sang sont d'autres façons (frase 11): tre esclamazioni di registro familiare; in italiano «accidenti» e «santo cielo» fanno lo stesso lavoro, per la rabbia e per la sorpresa, senza parolacce.
+11. « Zut » est une interjection courte (frase 12): «qu'on lâche» è «che si lascia sfuggire»: si dice senza pensarci; «laisser tomber» è lasciar cadere.
+12. « Flûte » est aussi le nom d'un pain (frase 13): «une flûte» è un pane lungo e sottile, che in Italia si chiama «filone» o «baguette». La stessa parola nomina il pane e l'esclamazione.
+13. « Punaise » et « purée » sont des euphémismes d'un mot beaucoup plus fort (frase 14): «putain», la parola forte da cui vengono, è volgare: non si dice davanti ai bambini né al lavoro, e il testo non la scrive. «Punaise» e «purée» conservano «pu-» e suonano più leggere.
+14. Elles sonnent comme le mot fort (frase 15): «moindre» è «minore»; «presque partout» è «quasi dappertutto», e in italiano si dice anche «quasi ovunque».
+15. « Bon sang » sert à marquer une vraie surprise (frase 16): «sert à» con l'infinito è «serve a», come in italiano; «un vrai agacement» è un vero fastidio.
+16. « La vache » est une exclamation de surprise (frase 17): «même si elle en a l'air» è «anche se ne ha l'aria», con «en» che riprende «insulte». In italiano la mucca compare anche in «porca vacca», con lo stesso valore di sorpresa.
+17. Une interjection exprime un sentiment (frase 19): «interjection» è «interiezione» in italiano; reagisce a qualcosa, ma non descrive nulla.
+18. Le verbe jurer a deux sens (frase 21): Attenzione: «jurer» è «giurare» nel primo senso, promettere con giuramento; il secondo, dire parolacce, in italiano è «imprecare», e «giurare» non lo copre.
+
 ex1:
 - Je ne vais pas dire un gros mot devant tes parents, même si la voiture vient de tomber en panne.
   es: No voy a soltar ninguna palabrota delante de tus padres, aunque el coche se acaba de averiar.
+  it: Non dirò nessuna parolaccia davanti ai tuoi genitori, anche se la macchina si è appena guastata.
 - Si le juron avait été plus fort, la voisine aurait fermé la fenêtre.
   es: Si la palabrota hubiera sido más fuerte, la vecina habría cerrado la ventana.
+  it: Se l'imprecazione fosse stata più forte, la vicina avrebbe chiuso la finestra.
 - Il est possible qu'elle ait juré, mais personne ne l'a entendue.
   es: Es posible que haya soltado alguna palabrota, pero nadie la ha oído.
+  it: È possibile che abbia imprecato, ma nessuno l'ha sentita.
 - Plus on se met en colère, plus les mots sortent vite, et moins on les choisit.
   es: Cuanto más se enfada uno, más deprisa salen las palabras, y menos se escogen.
+  it: Più ci si arrabbia, più le parole escono in fretta, e meno le si sceglie.
 - Le mot que tu dis entre amis ne passe pas toujours devant le patron, et tu le sais.
   es: La palabra que dices entre amigos no siempre se puede decir delante del jefe, y lo sabes.
+  it: La parola che dici tra amici non sempre va bene davanti al capo, e lo sai.
 
 ex2:
 - Le verbe [jurer] a deux sens.
   es: El verbo «jurar» tiene dos sentidos.
+  it: Il verbo «jurer» ha due sensi.
 - Les acteurs se disent « [merde] » avant d'entrer en scène.
   es: Los actores se desean «merde» antes de salir a escena.
+  it: Gli attori si dicono «merde» prima di entrare in scena.
 - « Mince » est un [euphémisme] de « merde ».
   es: «Mince» es un eufemismo de «merde».
+  it: «Mince» è un eufemismo di «merde».
 - « Bon [sang] » sert à marquer une vraie surprise.
   es: «Bon sang» sirve para mostrar una sorpresa de verdad.
+  it: «Bon sang» serve a mostrare una vera sorpresa.
 - Une [interjection] exprime un sentiment, pas une idée.
   es: Una interjección expresa un sentimiento, no una idea.
+  it: Un'interiezione esprime un sentimento, non un'idea.
 
 tasks:
 - Je te propose cinq interjections françaises qu'on peut dire en famille, avec leur registre et une situation pour chacune. « Zut », familier et doux : quand tes clés tombent dans la rue. « Flûte », familier : quand tu rates le train de deux minutes. « Mince », familier : quand tu te rends compte que tu as oublié l'anniversaire de quelqu'un. « Bon sang », familier : quand tu apprends quelque chose qui te surprend vraiment. « La vache », familier : quand quelqu'un te raconte qu'il a gagné un prix.
   es: Te propongo cinco interjecciones francesas que se pueden decir en familia, con su registro y una situación para cada una. «Zut», de registro familiar y suave: cuando se te caen las llaves en la calle. «Flûte», de registro familiar: cuando pierdes el tren por dos minutos. «Mince», de registro familiar: cuando te das cuenta de que te has olvidado del cumpleaños de alguien. «Bon sang», de registro familiar: cuando te enteras de algo que te sorprende de verdad. «La vache», de registro familiar: cuando alguien te cuenta que ha ganado un premio.
+  it: Ti propongo cinque interiezioni francesi che si possono dire in famiglia, con il loro registro e una situazione per ciascuna. «Zut», familiare e leggero: quando ti cadono le chiavi per strada. «Flûte», familiare: quando perdi il treno di due minuti. «Mince», familiare: quando ti accorgi di aver dimenticato il compleanno di qualcuno. «Bon sang», familiare: quando vieni a sapere qualcosa che ti sorprende davvero. «La vache», familiare: quando qualcuno ti racconta di aver vinto un premio.
   task.es: Explica en español a un amigo que habla español cinco interjecciones francesas que se pueden decir en familia: di el registro de cada una y una situación en la que se usa.
+  task.it: Spiega in italiano a un amico che parla italiano cinque interiezioni francesi che si possono dire in famiglia: indica il registro di ciascuna e una situazione in cui si usa.
   rubric.es: Hay cinco palabras correctas; el registro de cada una está dicho; cada una tiene una situación; no aparece ninguna palabra fuerte; el texto está en español de España.
+  rubric.it: Ci sono cinque parole corrette; il registro di ciascuna è indicato; ciascuna ha una situazione; non compare nessuna parolaccia; il testo è in italiano naturale, dell'Italia.
 
 == 81 C2
 numeral: Quatre-vingt-unième leçon
 title: Mdr
 title.es: Jajaja
+title.it: Ahah
 
 voices: f m f m f m f m f m f m f m f m f m f m f m f m f m f m f m f
 dialogue:
 - Odile : Maxime, explique-moi ce que tu écris à tes copains, parce que je ne comprends rien à tes textos.
   es: Odile: Maxime, explícame lo que escribes a tus amigos, porque no entiendo nada de tus mensajes.
+  it: Odile: Maxime, spiegami che cosa scrivi ai tuoi amici, perché non capisco niente dei tuoi messaggi.
 - Maxime : Mamie, c'est pas compliqué, ce sont des SMS. Je tape vite, avec des abréviations, c'est tout.
   es: Maxime: Abuela, no es complicado, son SMS. Escribo rápido, con abreviaturas, y ya está.
+  it: Maxime: Nonna, non è complicato, sono SMS. Scrivo in fretta, con le abbreviazioni, e basta.
 - Odile : Je lis : « slt, mdr, tu viens ce soir ? » Qu'est-ce que c'est que ce langage ?
   es: Odile: Leo: «slt, mdr, ¿vienes esta noche?». ¿Qué lenguaje es este?
+  it: Odile: Leggo: «slt, mdr, tu viens ce soir?» Che linguaggio è questo?
 - Maxime : Slt, c'est « salut ». Et mdr, c'est « mort de rire ». Tu vois, on raccourcit tout.
   es: Maxime: «Slt» es «salut», y «mdr» es «mort de rire». Ya ves, se acorta todo.
+  it: Maxime: «Slt» è «salut», e «mdr» è «mort de rire». Vedi, si accorcia tutto.
 - Odile : Mort de rire ? Donc ton amie rit toute seule devant son téléphone.
   es: Odile: ¿Morirse de risa? Entonces tu amiga se ríe sola delante del teléfono.
+  it: Odile: Morire dalle risate? Quindi la tua amica ride da sola davanti al telefono.
 - Maxime : Personne ne rit tout seul, Mamie. C'est juste pour dire que c'est drôle, sans écrire « ha ha » ni mettre un smiley.
   es: Maxime: Nadie se ríe solo, abuela. Es solo para decir que tiene gracia, sin escribir «ja ja» ni poner un smiley.
+  it: Maxime: Nessuno ride da solo, nonna. Serve solo a dire che è divertente, senza scrivere «ha ha» né mettere uno smiley.
 - Odile : Et là, un message : « dsl, je suis en retard, stp, garde-moi une place ». Ça veut dire quoi, « stp » ?
   es: Odile: Y esto, un mensaje: «dsl, je suis en retard, stp, garde-moi une place». ¿Qué significa «stp»?
+  it: Odile: E qui c'è un messaggio: «dsl, je suis en retard, stp, garde-moi une place». Che cosa vuol dire «stp»?
 - Maxime : Stp, c'est « s'il te plaît ». C'est une abréviation : on garde la première lettre de chaque mot. Dsl, c'est « désolé », sans les voyelles.
   es: Maxime: «Stp» es «s'il te plaît», por favor. Es una abreviatura: se queda la primera letra de cada palabra. «Dsl» es «désolé», sin las vocales.
+  it: Maxime: «Stp» è «s'il te plaît». È un'abbreviazione: si tiene la prima lettera di ogni parola. «Dsl» è «désolé», senza le vocali.
 - Odile : Et « jsp », dans un autre message, c'est une lettre de l'alphabet ?
   es: Odile: ¿Y «jsp», en otro mensaje, es una letra del alfabeto?
+  it: Odile: E «jsp», in un altro messaggio, è una lettera dell'alfabeto?
 - Maxime : C'est « je sais pas », sans le ne : la même règle, la première lettre de chaque mot.
   es: Maxime: Es «je sais pas», sin el «ne»: la misma regla, la primera letra de cada palabra.
+  it: Maxime: È «je sais pas», senza il «ne»: la stessa regola, la prima lettera di ogni parola.
 - Odile : Et le « ne », tu l'enlèves toujours ? Il n'y en a pas un seul dans tes messages.
   es: Odile: ¿Y el «ne»? ¿Siempre lo quitas? No hay ni uno en tus mensajes.
+  it: Odile: E il «ne»? Lo togli sempre? Non ce n'è neanche uno nei tuoi messaggi.
 - Maxime : Non, on le supprime, c'est plus rapide. Mais à l'oral, c'est pareil : on dit « j'sais pas », « c'est pas grave ».
   es: Maxime: No, se quita, es más rápido. Pero al hablar pasa lo mismo: se dice «j'sais pas», «c'est pas grave».
+  it: Maxime: No, si toglie, è più rapido. Ma a voce è lo stesso: si dice «j'sais pas», «c'est pas grave».
 - Odile : Donc, à l'oral aussi, on parle sans « ne ». Je ne le savais pas.
   es: Odile: Entonces, al hablar también se prescinde del «ne». No lo sabía.
+  it: Odile: Quindi, anche a voce, si parla senza «ne». Non lo sapevo.
 - Maxime : Dans la rue, personne ne dit « je ne sais pas » en entier. Ça fait trop long, en fait.
   es: Maxime: En la calle, nadie dice «je ne sais pas» entero. Es demasiado largo, en realidad.
+  it: Maxime: Per strada nessuno dice «je ne sais pas» per intero. È troppo lungo, in realtà.
 - Odile : Et « c'est grave bien », dans le message de ton copain ? Ça veut dire quoi, « grave » ?
   es: Odile: ¿Y «c'est grave bien», en el mensaje de tu amigo? ¿Qué quiere decir «grave»?
+  it: Odile: E «c'est grave bien», nel messaggio del tuo amico? Che vuol dire «grave»?
 - Maxime : Ça veut dire « très », comme « trop » : c'est grave bien, c'est très bien. Et « bcp », c'est « beaucoup », même logique.
   es: Maxime: Quiere decir «muy», como «trop»: «c'est grave bien» es «está muy bien». Y «bcp» es «beaucoup», con la misma lógica.
+  it: Maxime: Vuol dire «très», come «trop»: c'est grave bien, c'est très bien. E «bcp» è «beaucoup», stessa logica.
 - Odile : Grave ? Quand j'étais jeune, grave voulait dire « sérieux », et on disait « c'est grave » pour un accident.
   es: Odile: ¿Grave? Cuando yo era joven, «grave» quería decir «serio», y se decía «es grave» de un accidente.
+  it: Odile: Grave? Quando ero giovane, «grave» voleva dire «sérieux», e si diceva «c'est grave» per un incidente.
 - Maxime : Ça veut toujours dire ça. Mais maintenant, « grave » sert aussi à renforcer : les deux sens existent.
   es: Maxime: Sigue queriendo decir eso. Pero ahora «grave» sirve también para reforzar: existen los dos sentidos.
+  it: Maxime: Vuol dire ancora questo. Ma adesso «grave» serve anche a rafforzare: i due sensi esistono.
 - Odile : Et « trop », c'est pareil ? « Trop bien », « trop long » : ça ne marche pas de la même façon ?
   es: Odile: ¿Y «trop» es lo mismo? «Trop bien», «trop long»: ¿no funciona igual?
+  it: Odile: E «trop», è lo stesso? «Trop bien», «trop long»: non funziona allo stesso modo?
 - Maxime : Pour « trop bien », oui, c'est un renfort. Mais dans « trop long », trop veut dire « plus qu'il ne faut » : là, on se plaint.
   es: Maxime: En «trop bien», sí, es un refuerzo. Pero en «trop long», «trop» quiere decir «más de la cuenta»: ahí uno se queja.
+  it: Maxime: Per «trop bien» sì, è un rafforzativo. Ma in «trop long», «trop» vuol dire «più del necessario»: lì ci si lamenta.
 - Odile : Bon. Et « chelou », je l'ai entendu dans le bus. Ça veut dire quoi ?
   es: Odile: Bueno. Y «chelou», lo oí en el autobús. ¿Qué quiere decir?
+  it: Odile: Va bene. E «chelou», l'ho sentito sull'autobus. Che vuol dire?
 - Maxime : « Chelou » vient de « louche » en verlan : bizarre, un peu suspect. Comme un type qui te regarde sans raison.
   es: Maxime: «Chelou» viene de «louche» en verlan: raro, algo sospechoso. Como un tipo que te mira sin motivo.
+  it: Maxime: «Chelou» viene da «louche» in verlan: strano, un po' sospetto. Come un tipo che ti guarda senza motivo.
 - Odile : Et « genre », il y en a partout dans tes messages. Ça ne veut rien dire ?
   es: Odile: Y «genre», hay en todos tus mensajes. ¿No quiere decir nada?
+  it: Odile: E «genre», ce n'è dappertutto nei tuoi messaggi. Non vuol dire niente?
 - Maxime : Si, ça veut dire « du genre », « comme si ». Ça adoucit la phrase, c'est tout.
   es: Maxime: Sí: «du genre», «como si». Suaviza la frase, nada más.
+  it: Maxime: Sì, vuol dire «du genre», «comme si». Smussa la frase, tutto qui.
 - Odile : Bon. Ta mère vient de m'écrire : « Maman, tu sais où est Maxime ? Il répond à personne depuis ce matin. »
   es: Odile: Bueno. Tu madre acaba de escribirme: «Mamá, ¿sabes dónde está Maxime? No contesta a nadie desde esta mañana.»
+  it: Odile: Bene. Tua madre mi ha appena scritto: «Mamma, sai dov'è Maxime? Non risponde a nessuno da stamattina.»
 - Maxime : Elle s'inquiète pour rien. Je lui réponds demain, promis.
   es: Maxime: Se preocupa por nada. Le contesto mañana, te lo prometo.
+  it: Maxime: Si preoccupa per niente. Domani le rispondo, promesso.
 - Odile : Tu as raison, elle exagère. Mais je vais répondre, moi, et à ma façon.
   es: Odile: Tienes razón, exagera. Pero voy a contestar yo, a mi manera.
+  it: Odile: Hai ragione, esagera. Ma vado a rispondere io, a modo mio.
 - Maxime : Mamie, tu vas lui écrire quoi ? Tu n'as jamais écrit de textos.
   es: Maxime: Abuela, ¿qué le vas a escribir? Nunca has mandado mensajes.
+  it: Maxime: Nonna, che cosa le scrivi? Non hai mai scritto messaggi.
 - Odile : Quelque chose de simple, en français de texto, comme toi.
   es: Odile: Algo sencillo, en el idioma de los mensajes, como tú.
+  it: Odile: Qualcosa di semplice, nel francese dei messaggi, come fai tu.
 - Maxime : Alors écris court, elle va se calmer. Et surtout, ne mets pas de smiley.
   es: Maxime: Pues escribe corto, se calmará. Y sobre todo, no pongas ningún smiley.
+  it: Maxime: Allora scrivi corto, si calmerà. E soprattutto, non mettere nessuno smiley.
 - Odile : Tkt jsp ou il est mdr.
   es: Odile: Tranquila, no sé dónde está, jajaja.
+  it: Odile: Tranquilla, non so dov'è, ahah.
 
 notes.es:
 1. Mdr (título): «mdr» es la abreviatura de «mort de rire», la risa escrita. En español, la misma risa se escribe «jajaja».
@@ -10154,105 +10250,170 @@ notes.es:
 17. Ta mère vient de m'écrire (frase 25): «m'écrire» es escribirme, con el pronombre delante; «répond à personne» es no contesta a nadie, otra vez sin «ne».
 18. Tkt jsp ou il est mdr (frase 31): «tkt» es «t'inquiète», tranquila; «jsp» es «je sais pas»; «ou» es «où», sin acento en el mensaje; «mdr» es «mort de rire».
 
+notes.it:
+1. Mdr (titolo): «mdr» è l'abbreviazione di «mort de rire», la risata scritta. In italiano la stessa risata si scrive «ahah».
+2. Mamie, c'est pas compliqué, ce sont des SMS (frase 2): «c'est pas» è la forma parlata e familiare di «ce n'est pas». «Des SMS» sono i messaggi di testo del telefono: in italiano si dice anche «SMS».
+3. slt, mdr, tu viens ce soir ? (frase 3): «slt» è «salut», che qui è un saluto, «ciao»; «mdr» è «mort de rire». «Slt» tiene le consonanti di «salut», «mdr» le iniziali delle tre parole.
+4. Mort de rire (frase 4): la forma piena di «mdr» è «mort de rire», che vuol dire «morire dalle risate»; il senso è «che divertente», non un pericolo.
+5. Personne ne rit tout seul (frase 6): «ha ha» è la risata scritta per esteso; «smiley» è la faccina messa alla fine del messaggio. In italiano si dice «emoticon» o «faccina».
+6. dsl, je suis en retard (frase 7): «dsl» è «désolé», scusa; «garder une place» è tenere un posto.
+7. Stp, c'est « s'il te plaît » (frase 8): «stp» è «s'il te plaît», per favore. «Dsl» è «désolé» senza le vocali, mentre «stp» tiene solo la prima lettera di ogni parola. L'italiano dei messaggi fa lo stesso: «nn» per «non», «cmq» per «comunque», «xké» per «perché».
+8. C'est « je sais pas » (frase 10): «jsp» è «je sais pas», non lo so; si prendono le iniziali di ogni parola, e nel parlato familiare il «ne» cade.
+9. Il n'y en a pas un seul (frase 11): «pas un seul» è neanche uno. Qui il «ne» c'è: Odile lo scrive nella sua frase, e il nipote l'ha tolto dai suoi messaggi.
+10. Dans la rue, personne ne dit « je ne sais pas » en entier (frase 14): «en entier» è per intero, completo; «trop long» è troppo lungo.
+11. c'est grave bien (frase 15): «grave» usato come rafforzativo è familiare: qui vuol dire «molto». In italiano, nello stesso registro, si dice «un sacco» o «troppo».
+12. Ça veut dire « très », comme « trop » (frase 16): «très» è «molto»; «bcp» è «beaucoup» senza le vocali, come «dsl».
+13. Grave ? Quand j'étais jeune (frase 17): «grave» voleva dire «sérieux», cioè «serio»; il rafforzativo è l'uso di oggi, familiare.
+14. Ça veut toujours dire ça (frase 18): il significato di «grave» è rimasto: l'uso rafforzativo si aggiunge, non sostituisce il primo.
+15. Pour « trop bien », oui, c'est un renfort (frase 20): «trop» ha due valori: rafforzativo in «trop bien» (molto bene), eccesso in «trop long» (troppo lungo). In italiano «troppo» ha la stessa doppia possibilità: «troppo bello» e «troppo lungo». Qui francese e italiano vanno d'accordo.
+16. « Chelou » vient de « louche » en verlan (frase 22): «chelou» è il verlan di «louche», strano o sospetto. Il verlan è già spiegato (Perfezionamento, lezione 26, nota 4).
+17. Ta mère vient de m'écrire (frase 25): «m'écrire» è scrivermi, con il pronome davanti; «répond à personne» è non risponde a nessuno, ancora senza «ne».
+18. Tkt jsp ou il est mdr (frase 31): «tkt» è «t'inquiète», tranquilla; «jsp» è «je sais pas», non lo so; «ou» è «où», dove, scritto senza accento nel messaggio; «mdr» è «mort de rire».
+
 ex1:
 - Je ne suis pas sûre qu'il ait compris le message, mais il faut lui répondre avant ce soir.
   es: No estoy segura de que haya entendido el mensaje, pero hay que contestarle antes de esta noche.
+  it: Non sono sicura che abbia capito il messaggio, ma bisogna rispondergli prima di stasera.
 - Quoi qu'elle écrive, on ne lui répond jamais assez vite.
   es: Escriba lo que escriba, nunca se le contesta lo bastante rápido.
+  it: Qualunque cosa scriva, non le si risponde mai abbastanza in fretta.
 - Si tu avais écrit en entier, personne n'aurait eu besoin de demander.
   es: Si hubieras escrito entero, nadie habría tenido que preguntar.
+  it: Se avessi scritto per intero, nessuno avrebbe avuto bisogno di chiedere.
 - Il me semble que cette abréviation vient de l'anglais, même si je n'en suis pas certaine.
   es: Me parece que esa abreviatura viene del inglés, aunque no estoy segura.
+  it: Mi sembra che questa abbreviazione venga dall'inglese, anche se non ne sono certa.
 - Plus le message est court, plus on risque de se tromper.
   es: Cuanto más corto es el mensaje, más se corre el riesgo de equivocarse.
+  it: Più il messaggio è corto, più si rischia di sbagliare.
 
 ex2:
 - Le message a été écrit en [abréviations].
   es: El mensaje se ha escrito con abreviaturas.
+  it: Il messaggio è stato scritto con delle abbreviazioni.
 - Il m'a répondu : « [mdr] », sans rien ajouter.
   es: Me ha contestado «mdr», sin añadir nada.
+  it: Mi ha risposto «mdr», senza aggiungere niente.
 - « Bcp » est l'abréviation de « [beaucoup] ».
   es: «Bcp» es la abreviatura de «mucho».
+  it: «Bcp» è l'abbreviazione di «beaucoup».
 - Dis-lui « [stp] » et elle comprendra.
   es: Dile «stp» y ella lo entenderá.
+  it: Dille «stp» e capirà.
 - « Chelou » est un mot en [verlan].
   es: «Chelou» es una palabra en verlan.
+  it: «Chelou» è una parola in verlan.
 
 tasks:
 - Salut, tu viens ce soir ? Je ne sais pas si ça marchera, c'est à mourir de rire. S'il te plaît, réponds vite.
   task.es: Pasa a francés cuidado este mensaje de un nieto a su abuela, con cada abreviatura desarrollada y el mismo sentido: «slt, tu viens ce soir ? jsp si ça marche, mdr. stp réponds vite».
+  task.it: Riscrivi in francese corretto questo messaggio di un nipote alla nonna, con ogni abbreviazione sciolta e lo stesso senso: «slt, tu viens ce soir ? jsp si ça marche, mdr. stp réponds vite».
   rubric.es: Cada abreviatura está desarrollada (salut, je ne sais pas, s'il te plaît); el sentido se mantiene; el «ne» está restaurado; el registro es escrito y cuidado; el francés es natural.
+  rubric.it: Ogni abbreviazione è sciolta (salut, je ne sais pas, s'il te plaît); il senso resta; il «ne» è rimesso; il registro è scritto e curato; il francese è naturale, non una traduzione dall'italiano.
 - tkt, jsp quand il rentre.
   task.es: Pasa al lenguaje de mensajes esta respuesta de la abuela a su hija: «Ne t'inquiète pas, je ne sais pas quand il rentre.» Usa abreviaturas de uso común, sin el «ne» y con el mismo sentido.
+  task.it: Riscrivi nel linguaggio dei messaggi questa risposta della nonna alla figlia: «Ne t'inquiète pas, je ne sais pas quand il rentre.» Usa abbreviazioni d'uso comune, senza il «ne» e con lo stesso senso.
   rubric.es: Usa abreviaturas que se entienden (tkt, jsp); el «ne» desaparece; el sentido se mantiene; el registro es de mensaje de texto.
+  rubric.it: Usa abbreviazioni che si capiscono (tkt, jsp); il «ne» scompare; il senso resta; il registro è quello di un messaggio di testo.
 
 == 82 C2
 numeral: Quatre-vingt-deuxième leçon
 title: Maman
 title.es: Mamá
+title.it: Mamma
 
 voices: f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f
 dialogue:
 - Adrien, c'est maman. C'est le premier message vocal, et il n'y a rien de grave. Rappelle-moi quand tu peux.
   es: Adrien, soy mamá. Es el primer mensaje de voz, y no pasa nada grave. Llámame cuando puedas.
+  it: Adrien, sono mamma. È il primo messaggio vocale, e non c'è niente di grave. Richiamami quando puoi.
 - Tu n'as pas répondu depuis le déjeuner, enfin, je veux dire, depuis midi et demi, et je me pose des questions.
   es: No has contestado desde la comida, bueno, quiero decir, desde las doce y media, y me hago preguntas.
+  it: Non hai risposto dall'ora di pranzo, cioè, voglio dire, da mezzogiorno e mezzo, e mi faccio delle domande.
 - Je ne suis pas inquiète, hein. Pas du tout. Un petit peu.
   es: No estoy preocupada, ¿eh? Para nada. Un poquito.
+  it: Non sono preoccupata, eh. Per niente. Un pochino.
 - Le deuxième message, maintenant, parce que je me suis dit que tu étais peut-être sous la douche, ou dans le métro.
   es: El segundo mensaje, ahora, porque se me ha ocurrido que a lo mejor estabas en la ducha, o en el metro.
+  it: Il secondo messaggio, adesso, perché mi sono detta che forse eri sotto la doccia, o in metropolitana.
 - Le métro, le samedi soir, c'est pas l'endroit idéal pour répondre au téléphone.
   es: El metro, un sábado por la noche, no es el sitio ideal para coger el teléfono.
+  it: La metropolitana, il sabato sera, non è il posto ideale per rispondere al telefono.
 - Il est presque vingt-deux heures, et il pleut tellement que le chien a refusé de sortir. Il est revenu en tremblant.
   es: Son casi las diez de la noche, y llueve tanto que el perro se ha negado a salir. Ha vuelto temblando.
+  it: Sono quasi le dieci di sera, e piove così tanto che il cane si è rifiutato di uscire. È tornato tremando.
 - Le troisième. Pilou a mangé une chaussette, enfin, une partie. Je ne sais pas si elle va ressortir, mais je te tiens au courant.
   es: El tercero. Pilou se ha comido un calcetín, bueno, una parte. No sé si va a salir, pero te mantengo informado.
+  it: Il terzo. Pilou ha mangiato un calzino, o meglio una parte. Non so se verrà fuori, ma ti tengo informato.
 - Non, attends, je veux dire qu'il ne l'a pas avalée : il l'a seulement mâchée. Elle est dans le couloir, près de ta porte, et Pilou la surveille.
   es: No, espera, quiero decir que no se lo ha tragado: solo lo ha mordisqueado. Está en el pasillo, cerca de tu puerta, y Pilou la vigila.
+  it: No, aspetta, voglio dire che non l'ha inghiottito: l'ha soltanto masticato. È nel corridoio, vicino alla tua porta, e Pilou lo sorveglia.
 - Tu vas rappeler, hein ? Tu ne décroches jamais le samedi soir, je le sais, mais une minute, c'est pas long.
   es: ¿Me vas a llamar, eh? Nunca coges el teléfono un sábado por la noche, lo sé, pero un minuto no es mucho.
+  it: Mi richiami, eh? Non rispondi mai il sabato sera, lo so, ma un minuto non è tanto.
 - Le quatrième, parce que Madame Rault, celle du dessus, est venue frapper à la porte. Elle dit qu'elle a entendu de la musique dans l'appartement, à dix heures, et elle se plaint.
   es: El cuarto, porque la señora Rault, la de arriba, ha venido a llamar a la puerta. Dice que ha oído música en el piso a las diez, y se queja.
+  it: Il quarto, perché la signora Rault, quella di sopra, è venuta a bussare alla porta. Dice di aver sentito della musica nell'appartamento alle dieci, e si lamenta.
 - Je lui ai dit que ce n'était pas chez moi, enfin, je lui ai dit que je ne savais pas, ce qui revient au même.
   es: Le he dicho que no era en mi casa; bueno, le he dicho que no lo sabía, que viene a ser lo mismo.
+  it: Le ho detto che non era da me, o meglio le ho detto che non lo sapevo, che fa lo stesso.
 - Le cinquième message, parce que je ne suis pas allée voir, et je ne vais pas aller voir, parce que je ne veux pas t'embêter si tu es sorti.
   es: El quinto mensaje, porque no he ido a mirar, y no voy a ir, para no molestarte si has salido.
+  it: Il quinto messaggio, perché non sono andata a vedere, e non ci vado, perché non voglio disturbarti se sei uscito.
 - Il pleut depuis neuf heures, le balcon est trempé, comme en plein mois de novembre. Enfin, la pluie, ce n'est pas le sujet : le sujet, c'est toi, et ton silence.
   es: Llueve desde las nueve, el balcón está empapado, como en pleno noviembre. Bueno, la lluvia no es el tema: el tema eres tú, y tu silencio.
+  it: Piove dalle nove, il balcone è fradicio, come in pieno novembre. Insomma, la pioggia non è il punto: il punto sei tu, e il tuo silenzio.
 - Le sixième. Je pensais que tu étais sorti avec tes copains, mais personne ne sait où ils sont, alors je ne sais pas. Non mais je ne sais rien.
   es: El sexto. Pensaba que habías salido con tus amigos, pero nadie sabe dónde están, así que no sé nada. No, de verdad, no sé nada.
+  it: Il sesto. Pensavo che fossi uscito con i tuoi amici, ma nessuno sa dove sono, quindi non so niente. No, non so proprio niente.
 - Je vais te dire ce que je vais faire : je vais attendre encore un peu, et après je vais appeler ta tante.
   es: Te digo lo que voy a hacer: voy a esperar un poco más, y luego voy a llamar a tu tía.
+  it: Ti dico che cosa faccio: aspetto ancora un po', e dopo chiamo tua zia.
 - Le septième message. Il est vingt-trois heures moins le quart, et la voisine dit que la musique a changé de station.
   es: El séptimo mensaje. Son las once menos cuarto, y la vecina dice que la música ha cambiado de emisora.
+  it: Il settimo messaggio. Sono le undici meno un quarto, e la vicina dice che la musica ha cambiato stazione.
 - Je te répète que ce n'est rien de grave. Ta messagerie est pleine de moi, mais rappelle-moi quand tu peux, même demain matin, même si c'est tôt.
   es: Te repito que no es nada grave. Tu buzón de voz está lleno de mí, pero llámame cuando puedas, incluso mañana por la mañana, aunque sea temprano.
+  it: Ti ripeto che non è niente di grave. La tua segreteria è piena di me, ma richiamami quando puoi, anche domani mattina, anche se è presto.
 - Le huitième, et c'est le dernier avant que j'appelle ta tante. Enfin, je veux dire, avant que je fasse la liste de tes amis, et je vais la faire, je te préviens.
   es: El octavo, y es el último antes de llamar a tu tía. Bueno, quiero decir, antes de hacer la lista de tus amigos, y la voy a hacer, te lo aviso.
+  it: L'ottavo, ed è l'ultimo prima che chiami tua zia. Anzi, voglio dire, prima che faccia la lista dei tuoi amici, e la faccio, te lo avviso.
 - Non, je plaisante. Je ne vais rien faire du tout, je vais regarder la télé, et je laisse le téléphone allumé ; ton répondeur, je le remplis toute seule.
   es: No, bromeo. No voy a hacer nada, voy a ver la tele, dejo el teléfono encendido, y tu contestador lo lleno yo sola.
+  it: No, scherzo. Non faccio proprio niente, guardo la tv, e lascio il telefono acceso; la segreteria la riempio io da sola.
 - Le neuvième, parce que Pilou vient de rentrer dans la cuisine avec la chaussette. Il la garde comme un trésor.
   es: El noveno, porque Pilou acaba de entrar en la cocina con el calcetín. Lo guarda como un tesoro.
+  it: Il nono, perché Pilou è appena entrato in cucina con il calzino. Lo custodisce come un tesoro.
 - Le dixième, et là je suis sérieuse. J'ai appelé ton père, il ne sait rien, il m'a dit qu'il te rappellerait.
   es: El décimo, y ahora hablo en serio. He llamado a tu padre, no sabe nada, me ha dicho que te llamaría.
+  it: Il decimo, e adesso sono seria. Ho chiamato tuo padre, non sa niente, mi ha detto che ti avrebbe richiamato.
 - Il a dit qu'il t'avait vu partir ce matin, à la gare, avec ton sac à dos, et que tu avais dit que tu rentrais tard.
   es: Ha dicho que te había visto salir esta mañana, en la estación, con tu mochila, y que habías dicho que volvías tarde.
+  it: Ha detto che ti aveva visto partire stamattina, alla stazione, con il tuo zaino, e che avevi detto che tornavi tardi.
 - Donc tu es sorti, ou tu n'es pas sorti, ou tu es rentré sans que personne le voie, ce qui serait bizarre, mais bon.
   es: Así que has salido, o no has salido, o has vuelto sin que nadie te viera, lo cual sería raro, pero bueno.
+  it: Quindi sei uscito, o non sei uscito, o sei rientrato senza che nessuno ti vedesse, il che sarebbe strano, ma insomma.
 - Bon, je vais me coucher, enfin, je vais regarder un film, et après je me couche.
   es: Bueno, me voy a acostar, en realidad voy a ver una película, y luego me acuesto.
+  it: Bene, vado a letto, cioè, guardo un film, e poi vado a letto.
 - Adrien, réponds juste oui ou non, c'est tout. Par écrit, c'est très bien, comme ça je sais que tu es vivant.
   es: Adrien, contesta solo sí o no, nada más. Por escrito está muy bien, así sé que estás vivo.
+  it: Adrien, rispondi solo sì o no, tutto qui. Per iscritto va benissimo, così so che sei vivo.
 - Le onzième, et dernier : je t'aime, et rappelle-moi quand tu peux.
   es: El undécimo, y último: te quiero, y llámame cuando puedas.
+  it: L'undicesimo, e ultimo: ti voglio bene, e richiamami quando puoi.
 - Ah, et la pluie a presque cessé, enfin, un peu. Il reste des flaques sur le trottoir, mais le ciel se dégage.
   es: Ah, y la lluvia casi ha parado, bueno, un poco. Quedan charcos en la acera, pero el cielo se despeja.
+  it: Ah, e la pioggia ha quasi smesso, cioè, un po'. Restano delle pozzanghere sul marciapiede, ma il cielo si sta schiarendo.
 - Je ne sais pas pourquoi je te raconte le temps, mais bon, c'est la vie.
   es: No sé por qué te cuento el tiempo, pero bueno, así es la vida.
+  it: Non so perché ti racconto il tempo, ma insomma, è la vita.
 - Voilà, c'est tout pour ce soir. Bonne nuit, mon grand, si tu es là.
   es: Pues eso es todo por esta noche. Buenas noches, mi niño, si estás ahí.
+  it: Ecco, è tutto per stasera. Buonanotte, figlio mio, se sei lì.
 - Maman, je suis dans ma chambre.
   es: Mamá, estoy en mi cuarto.
+  it: Mamma, sono in camera mia.
 
 notes.es:
 1. Maman (título): «maman» es «mamá». La lección tiene una sola voz de madre, en mensajes de voz, y una única respuesta, por escrito, del hijo.
@@ -10274,102 +10435,165 @@ notes.es:
 17. Adrien, réponds juste oui ou non, c'est tout (frase 25): «juste» atenúa el imperativo; el «oui ou non» pide respuesta breve, y la madre lo dice sin dureza.
 18. Maman, je suis dans ma chambre (frase 30): es un mensaje escrito, la única respuesta del hijo. «Je suis dans ma chambre» es «estoy en mi cuarto», sin «ne» ni nada que no sea necesario.
 
+notes.it:
+1. Maman (titolo): «maman» è «mamma». La lezione ha una sola voce di madre, in messaggi vocali, e una sola risposta scritta del figlio.
+2. C'est le premier message vocal (frase 1): «message vocal» è il messaggio vocale, quello lasciato nella segreteria. «Rappelle-moi quand tu peux» attenua l'ordine: «quando puoi» toglie pressione a «richiamami».
+3. Tu n'as pas répondu depuis le déjeuner, enfin, je veux dire (frase 2): «enfin» e «je veux dire» correggono la frase mentre la si dice: la madre si rettifica da sola. «Le déjeuner» è il pranzo, lo stesso in italiano.
+4. Je ne suis pas inquiète, hein. Pas du tout. Un petit peu (frase 3): la madre si smentisce nella stessa frase: prima nega, poi ammette. «Hein» è familiare e cerca la complicità dell'altro: in italiano si dice «eh».
+5. Le métro, le samedi soir, c'est pas l'endroit idéal (frase 5): «c'est pas» è familiare, e nel parlato il «ne» cade. «Pour répondre au téléphone» indica lo scopo.
+6. Il est presque vingt-deux heures (frase 6): in francese l'ora si dice anche sulle ventiquattro: «vingt-deux heures» sono le dieci di sera. In italiano, nel parlato, si dice «le dieci di sera». «Il est revenu en tremblant» usa «être», perché «revenir» è un verbo di movimento.
+7. Pilou a mangé une chaussette, enfin, une partie (frase 7): «enfin» corregge: prima «une chaussette», poi «une partie». In italiano «o meglio» fa lo stesso lavoro. «Je te tiens au courant» è «ti tengo informato».
+8. Non, attends, je veux dire qu'il ne l'a pas avalée (frase 8): «attends» è «aspetta». «L'» e «la» riprendono «la chaussette», femminile in francese, e i participi concordano con lei. In italiano «calzino» è maschile: «l'ha inghiottito», «lo sorveglia».
+9. Tu ne décroches jamais le samedi soir (frase 9): «décrocher» indica alzare la cornetta per rispondere: in italiano si dice «rispondere». Il «ne» c'è, ma nel parlato familiare cade.
+10. Madame Rault, celle du dessus (frase 10): «celle» riprende «Madame Rault», al femminile; «du dessus» è «quella di sopra», la vicina del piano di sopra. In italiano «Madame» diventa «la signora».
+11. Je lui ai dit que ce n'était pas chez moi (frase 11): «ce qui revient au même» è «che fa lo stesso»: la madre lo ripete come equivalente, con «enfin». In italiano l'espressione è la stessa nel senso.
+12. Le cinquième message, parce que je ne suis pas allée voir (frase 12): «allée» è al femminile perché parla la madre; «aller voir» è andare a vedere, lo stesso in italiano.
+13. Je pensais que tu étais sorti avec tes copains (frase 14): «étais sorti» è il plus-que-parfait, l'azione prima del momento in cui si pensava: in italiano il trapassato prossimo, «eri uscito».
+14. Le huitième, et c'est le dernier avant que j'appelle ta tante (frase 18): «avant que» vuole il congiuntivo, «j'appelle»; in italiano «prima che» vuole il congiuntivo: «prima che chiami». Qui francese e italiano vanno d'accordo.
+15. Il la garde comme un trésor (frase 20): «garder» è tenere, custodire; «la» riprende «la chaussette». In italiano, con «calzino» maschile, si dice «lo custodisce come un tesoro».
+16. Il a dit qu'il t'avait vu partir ce matin (frase 22): «avait vu» è il plus-que-parfait del discorso riferito: in italiano «ti aveva visto partire». «Tu avais dit que tu rentrais tard» conserva la concordanza dei tempi: in italiano «avevi detto che tornavi tardi».
+17. Adrien, réponds juste oui ou non, c'est tout (frase 25): «juste» attenua l'imperativo, come «solo» in italiano («rispondi solo sì o no»). «Oui ou non» chiede una risposta breve; la madre lo dice senza durezza.
+18. Maman, je suis dans ma chambre (frase 30): è un messaggio scritto, l'unica risposta del figlio. «Je suis dans ma chambre» è «sono in camera mia», senza altro.
+
 ex1:
 - Si tu avais répondu plus tôt, je ne me serais pas inquiétée.
   es: Si hubieras contestado antes, no me habría preocupado.
+  it: Se tu avessi risposto prima, non mi sarei preoccupata.
 - Je pensais que tu étais rentré, mais ta chaussure est toujours dans le couloir.
   es: Pensaba que habías vuelto, pero tu zapato sigue en el pasillo.
+  it: Pensavo che fossi rientrato, ma la tua scarpa è ancora nel corridoio.
 - Il faut que tu rappelles ta mère avant qu'elle n'appelle la police.
   es: Tienes que llamar a tu madre antes de que llame a la policía.
+  it: Devi richiamare tua madre prima che chiami la polizia.
 - Ça ne sert à rien de s'inquiéter, puisque tu ne décroches jamais.
   es: No sirve de nada preocuparse, ya que nunca coges el teléfono.
+  it: Non serve a niente preoccuparsi, dato che non rispondi mai.
 - Plus le message est long, moins on l'écoute jusqu'au bout.
   es: Cuanto más largo es el mensaje, menos gente lo escucha hasta el final.
+  it: Più il messaggio è lungo, meno lo si ascolta fino in fondo.
 
 ex2:
 - Je te [tiens] au courant.
   es: Te mantengo informado.
+  it: Ti tengo informato.
 - Ça revient au [même].
   es: Viene a ser lo mismo.
+  it: Fa lo stesso.
 - Je ne suis pas [inquiète], enfin, pas vraiment.
   es: No estoy preocupada, bueno, no del todo.
+  it: Non sono preoccupata, insomma, non del tutto.
 - Il est [presque] vingt-deux heures.
   es: Son casi las diez de la noche.
+  it: Sono quasi le dieci di sera.
 - Tu ne [décroches] jamais.
   es: Nunca coges el teléfono.
+  it: Non rispondi mai al telefono.
 
 tasks:
 - Adrien, c'est maman. Je t'appelle pour savoir comment tu vas, rien de grave, je te le promets. Tu n'as pas besoin de répondre tout de suite. Rappelle-moi quand tu peux, ce soir ou demain, et dis-moi juste que tout va bien.
   task.es: Escribe en francés el primer mensaje de voz que la madre debió dejar, de unas 40 palabras: un solo mensaje, con calma, quién llama, por qué y qué tiene que hacer el hijo; en registro hablado.
+  task.it: Scrivi in francese il primo messaggio vocale che la madre deve aver lasciato, di circa quaranta parole: un solo messaggio, con calma, chi chiama, perché e che cosa deve fare il figlio; in registro parlato.
   rubric.es: Es un solo mensaje; el tono es tranquilo; dice quién llama, por qué y qué debe hacer el hijo; el registro es hablado; el francés es natural.
+  rubric.it: È un solo messaggio; il tono è tranquillo; dice chi chiama, perché e che cosa deve fare il figlio; il registro è parlato; il francese è naturale.
 
 == 83 C2
 numeral: Quatre-vingt-troisième leçon
 title: Le camelot
 title.es: El charlatán
+title.it: L'imbonitore
 
 voices: m m f m m m m f m m m f m f m m m f m m m f m f m m m m f m
 dialogue:
 - Le camelot : Approchez, approchez ! Mesdames, messieurs, venez voir mon étal : je ne vais pas vous retenir longtemps, mais je vais vous montrer le plus extraordinaire des éplucheurs !
   es: El vendedor: ¡Acérquense, acérquense! Señoras y señores, vengan a ver mi puesto: no les voy a entretener mucho, pero les voy a enseñar el pelador más extraordinario que hay.
+  it: L'imbonitore: Avvicinatevi, avvicinatevi! Signore e signori, venite a vedere il mio banco: non vi trattengo a lungo, ma vi mostro il più straordinario dei pelapatate!
 - Le camelot : Vous voyez ça ? C'est un éplucheur. Un simple éplucheur, que j'ai fabriqué moi-même, dans un atelier de Marseille.
   es: El vendedor: ¿Lo ven? Es un pelador. Un simple pelador, que he fabricado yo mismo en un taller de Marsella.
+  it: L'imbonitore: Vedete questo? È un pelapatate. Un semplice pelapatate, che ho fabbricato io stesso in un laboratorio di Marsiglia.
 - Une cliente : Combien ?
   es: Una clienta: ¿Cuánto cuesta?
+  it: Una cliente: Quanto costa?
 - Le camelot : Ah, madame, vous posez la question qu'il faut ! Combien ? Eh bien, c'est pas cher, c'est cadeau !
   es: El vendedor: ¡Ah, señora, hace la pregunta que hay que hacer! ¿Cuánto cuesta? Pues no es caro, ¡es un regalo!
+  it: L'imbonitore: Ah, signora, Lei fa la domanda giusta! Quanto costa? Ebbene, non è caro, è un regalo!
 - Le camelot : Vous me demandez pourquoi il est si bon marché ? Parce que je n'y gagne rien, enfin, presque rien.
   es: El vendedor: ¿Me preguntan por qué es tan barato? Porque no gano nada con él, bueno, casi nada.
+  it: L'imbonitore: Mi chiedete perché è così a buon mercato? Perché non ci guadagno niente, o quasi.
 - Un monsieur : Vous dites ça à chaque marché, vous, le camelot ?
   es: Un señor: ¿Lo dice en cada mercado, usted, el charlatán?
+  it: Un signore: Lo dice a ogni mercato, Lei, imbonitore?
 - Le camelot : À chaque marché, monsieur, et à chaque fois c'est vrai ! Regardez cette lame : elle épluche la pomme, la carotte, la patate, le melon, et même le pamplemousse, sans qu'on ait besoin de se fatiguer.
   es: El vendedor: ¡En cada mercado, caballero, y cada vez es verdad! Miren esta hoja: pela la manzana, la zanahoria, la patata, el melón y hasta el pomelo, sin que haga falta cansarse.
+  it: L'imbonitore: A ogni mercato, signore, e ogni volta è vero! Guardate questa lama: sbuccia la mela, la carota, la patata, il melone e perfino il pompelmo, senza che ci sia bisogno di faticare.
 - Une cliente : Même la pastèque ?
   es: Una clienta: ¿Incluso la sandía?
+  it: Una cliente: Anche l'anguria?
 - Le camelot : Même la pastèque, madame ! Je vous garantis que la pastèque tremble quand elle voit mon éplucheur.
   es: El vendedor: ¡Incluso la sandía, señora! Le garantizo que la sandía tiembla cuando ve mi pelador.
+  it: L'imbonitore: Anche l'anguria, signora! Le garantisco che l'anguria trema quando vede il mio pelapatate.
 - Le camelot : Vous voulez savoir si ça marche ? Je vous le montre. Une carotte ! Voilà, la peau s'en va comme une chemise qu'on enlève.
   es: El vendedor: ¿Quieren saber si funciona? Se lo enseño. ¡Una zanahoria! Miren: la piel se va como una camisa al quitársela.
+  it: L'imbonitore: Volete sapere se funziona? Ve lo mostro. Una carota! Ecco, la buccia se ne va come una camicia che si toglie.
 - Le camelot : Allez, approchez encore, il y en a pour toute la foule ! Je vous en mets deux pour le prix d'un.
   es: El vendedor: ¡Vamos, acérquense más, hay para todo el gentío! Les pongo dos por el precio de uno.
+  it: L'imbonitore: Avanti, avvicinatevi ancora, ce n'è per tutta la folla! Ve ne metto due al prezzo di uno.
 - Une passante : Et pour le prix d'un, c'est quel prix ?
   es: Una transeúnte: ¿Y cuál es el precio de uno?
+  it: Una passante: E al prezzo di uno, quanto viene?
 - Le camelot : Madame, je ne vais pas vous mentir : le prix d'un, c'est trois euros. Et le prix de deux, c'est toujours trois euros !
   es: El vendedor: Señora, no le voy a mentir: el precio de uno son tres euros. ¡Y el de dos, siguen siendo tres euros!
+  it: L'imbonitore: Signora, non Le mentirò: il prezzo di uno sono tre euro. E il prezzo di due è sempre tre euro!
 - Une passante : Et si on en prend trois ?
   es: Una transeúnte: ¿Y si cogemos tres?
+  it: Una passante: E se ne prendiamo tre?
 - Le camelot : Trois ? Madame, vous, je vous fais un prix ! Ce sera cinq euros les trois, et vous repartez avec un cadeau en plus.
   es: El vendedor: ¿Tres? ¡Señora, a usted le hago un precio! Serán cinco euros los tres, y se va con un regalo de más.
+  it: L'imbonitore: Tre? Signora, a Lei faccio un prezzo! Saranno cinque euro per tre, e Lei va via con un regalo in più.
 - Un monsieur : Et le cadeau, c'est quoi ?
   es: Un señor: ¿Y el regalo, qué es?
+  it: Un signore: E il regalo, cos'è?
 - Le camelot : Le cadeau, monsieur, c'est la surprise. Vous ne voulez pas la rater, n'est-ce pas ?
   es: El vendedor: El regalo, caballero, es la sorpresa. No querrá perdérsela, ¿verdad?
+  it: L'imbonitore: Il regalo, signore, è la sorpresa. Non vorrà perderla, vero?
 - Une cliente : Non, non, je veux bien la surprise !
   es: Una clienta: ¡Claro que quiero la sorpresa!
+  it: Una cliente: No, no, la sorpresa la voglio eccome!
 - Le camelot : Vous voyez ? Madame veut la surprise. Qui parmi vous a déjà épluché une pomme à la main sans se couper le pouce ? Levez la main, allez !
   es: El vendedor: ¿Lo ven? La señora quiere la sorpresa. ¿Quién de ustedes ha pelado una manzana a mano sin cortarse el pulgar? ¡Levanten la mano, vamos!
+  it: L'imbonitore: Vedete? La signora vuole la sorpresa. Chi di voi ha già sbucciato una mela a mano senza tagliarsi il pollice? Alzate la mano, forza!
 - Un monsieur : Moi, mais je me suis coupé quand même.
   es: Un señor: Yo, pero me corté igual.
+  it: Un signore: Io, ma mi sono tagliato lo stesso.
 - Le camelot : Ah ! Vous voyez, monsieur, vous n'avez pas le bon éplucheur ! Avec le mien, il est impossible de se couper. Impossible, je vous le garantis.
   es: El vendedor: ¡Ah! Lo ve, caballero: no tiene el pelador adecuado. Con el mío es imposible cortarse. Imposible, se lo garantizo.
+  it: L'imbonitore: Ah! Vede, signore: Lei non ha il pelapatate giusto! Con il mio è impossibile tagliarsi. Impossibile, glielo garantisco.
 - Une passante : Et si je me coupe quand même ?
   es: Una transeúnte: ¿Y si me corto igualmente?
+  it: Una passante: E se mi taglio lo stesso?
 - Le camelot : Madame, si vous vous coupez, c'est que vous le tenez mal ! Mais je vends aussi des pansements, juste à côté.
   es: El vendedor: ¡Señora, si se corta es que lo sujeta mal! Pero también vendo tiritas, justo al lado.
+  it: L'imbonitore: Signora, se si taglia, vuol dire che lo tiene male! Ma vendo anche cerotti, proprio qui accanto.
 - Une cliente : Bon, je veux bien le voir de plus près.
   es: Una clienta: Bueno, quiero verlo de cerca.
+  it: Una cliente: Va bene, voglio vederlo da vicino.
 - Le camelot : Voilà, madame, regardez de près : il n'y a rien à cacher ! Un éplucheur pour voir, et vous ne le regretterez pas.
   es: El vendedor: Pues mire, señora, de cerca: no hay nada que esconder. Un pelador para probar, y no se arrepentirá.
+  it: L'imbonitore: Ecco, signora, guardi da vicino: non c'è niente da nascondere! Un pelapatate per provare, e non se ne pentirà.
 - Le camelot : Qui d'autre veut voir ? Approchez, il y en a pour tout le monde, je vous fais le dernier prix.
   es: El vendedor: ¿Quién más quiere verlo? Acérquense, hay para todos, y les hago el último precio.
+  it: L'imbonitore: Chi altro vuole vedere? Avvicinatevi, ce n'è per tutti: vi faccio l'ultimo prezzo.
 - Un monsieur : Et il en reste combien ?
   es: Un señor: ¿Y cuántos quedan?
+  it: Un signore: E quanti ne restano?
 - Le camelot : Monsieur, ils sont tous de la même qualité, et il y en a assez pour tout le monde. Et vous, madame, qu'est-ce que je vous mets ?
   es: El vendedor: Caballero, todos son de la misma calidad, y hay de sobra para todos. Y usted, señora, ¿qué le pongo?
+  it: L'imbonitore: Signore, sono tutti della stessa qualità, e ce n'è abbastanza per tutti. E Lei, signora, che cosa Le metto?
 - Une cliente : Bon, moi, j'en reprends un, pour ma sœur.
   es: Una clienta: Bueno, pues yo cojo uno más, para mi hermana.
+  it: Una cliente: Va bene, io ne prendo ancora uno, per mia sorella.
 - Le camelot : Merci, madame : c'est le dernier. Attendez, j'en ai encore un, là, sous la table.
   es: El vendedor: Gracias, señora: es el último. Espere, todavía tengo otro, ahí, debajo de la mesa.
+  it: L'imbonitore: Grazie, signora: è l'ultimo. Aspetti, ne ho ancora uno, lì, sotto il banco.
 
 notes.es:
 1. Le camelot (título): el camelot es el vendedor ambulante que vende a voces en la calle o en el mercado; en español, «el charlatán».
@@ -10391,123 +10615,183 @@ notes.es:
 17. J'en reprends un, pour ma sœur (frase 29): «reprendre» es volver a tomar; «en» retoma «éplucheur», y «un» cuenta una unidad. «Pour ma sœur» es para mi hermana.
 18. Merci, madame : c'est le dernier (frase 30): «c'est le dernier» es «es el último»; «j'en ai encore un» es «todavía tengo otro»; la última frase contradice lo que acaba de decir.
 
+notes.it:
+1. Le camelot (titolo): il camelot è il venditore ambulante che vende a voce alta per strada o al mercato; in italiano è l'«imbonitore», chi attira la folla con la parlantina.
+2. Approchez, approchez ! (frase 1): l'imperativo di «approcher» è alla seconda persona plurale, rivolto alla folla: «avvicinatevi». «Venez voir mon étal» è «venite a vedere il mio banco»; «l'étal» è il banco del mercato, dove si mette la merce.
+3. Un simple éplucheur, que j'ai fabriqué moi-même (frase 2): «l'éplucheur» è il pelapatate, qui usato per tutta la frutta; «moi-même» rafforza il soggetto: «io stesso».
+4. C'est pas cher, c'est cadeau (frase 4): «c'est pas» è familiare: il «ne» cade. «C'est cadeau», senza articolo, è familiare: in italiano si dice «è un regalo».
+5. Vous dites ça à chaque marché, vous, le camelot (frase 6): «vous, le camelot» mette in primo piano il venditore. È la domanda di chi non si fida di quello che sente.
+6. Elle épluche la pomme, la carotte, la patate, le melon (frase 7): l'elenco è un'iperbole: l'imbonitore esagera ciò che sa fare il suo pelapatate. «Sans qu'on ait besoin de» vuole il congiuntivo: in italiano «senza che ci sia bisogno di», con lo stesso congiuntivo.
+7. La pastèque tremble quand elle voit mon éplucheur (frase 9): «elle» riprende «la pastèque», femminile come «l'anguria» in italiano. «Je vous garantis que» è «Le garantisco che»: la formula di garanzia del venditore, qui esagerata.
+8. La peau s'en va comme une chemise qu'on enlève (frase 10): il paragone è con una camicia; «qu'on enlève» è impersonale: in italiano «che si toglie».
+9. Je vous en mets deux pour le prix d'un (frase 11): «en» riprende «éplucheurs»; «le prix d'un» è il prezzo di uno. In italiano si dice «ve ne metto due al prezzo di uno», con «ne».
+10. Madame, vous, je vous fais un prix (frase 15): «faire un prix» è fare un prezzo, cioè abbassare la cifra. «Madame, vous» mette in primo piano la signora, e «je vous» la riprende: in italiano «Signora, a Lei faccio un prezzo», con la stessa enfasi (lezione 79, nota 2).
+11. Le cadeau, monsieur, c'est la surprise (frase 17): la frase mette «le cadeau» in testa e lo spiega con «c'est»; «n'est-ce pas ?» chiede l'accordo del pubblico: in italiano «vero?».
+12. Qui parmi vous a déjà épluché une pomme (frase 19): «qui parmi vous» è «chi di voi»; «sans se couper le pouce» è senza tagliarsi il pollice.
+13. Si vous vous coupez, c'est que vous le tenez mal (frase 23): «si» con il presente nella subordinata e nella principale: in italiano la costruzione è la stessa. «Le» riprende «éplucheur».
+14. Je vends aussi des pansements, juste à côté (frase 23): «un pansement» è un cerotto; «juste à côté» è proprio qui accanto.
+15. Il n'y a rien à cacher (frase 25): «rien à cacher» è non avere niente da nascondere: l'imbonitore lo dice come se dietro il banco non ci fosse niente.
+16. Il en reste combien ? (frase 27): «en» riprende i pelapatate; «combien» chiede la quantità: in italiano «quanti ne restano?».
+17. J'en reprends un, pour ma sœur (frase 29): «reprendre» è prenderne ancora; «en» riprende «éplucheur», e «un» conta un pezzo. In italiano «ne prendo ancora uno».
+18. Merci, madame : c'est le dernier (frase 30): «c'est le dernier» è «è l'ultimo»; «j'en ai encore un» è «ne ho ancora uno»: l'ultima frase smentisce quello che l'imbonitore ha appena detto.
+
 ex1:
 - Quoi que vous disiez, ça ne vaut pas trois euros.
   es: Diga lo que diga, no vale tres euros.
+  it: Qualunque cosa dica, non vale tre euro.
 - Si j'avais su que la foule serait si nombreuse, j'aurais apporté deux fois plus d'éplucheurs.
   es: Si hubiera sabido que el gentío iba a ser tan numeroso, habría traído el doble de peladores.
+  it: Se avessi saputo che la folla sarebbe stata così numerosa, avrei portato il doppio di pelapatate.
 - Il se peut que personne n'achète, mais je continue à crier, parce que c'est mon métier.
   es: Puede que nadie compre, pero sigo gritando, porque es mi oficio.
+  it: Può darsi che nessuno compri, ma continuo a gridare, perché è il mio mestiere.
 - Plus il crie, moins on le croit, et pourtant tout le monde s'arrête.
   es: Cuanto más grita, menos se le cree, y, sin embargo, todo el mundo se para.
+  it: Più grida, meno gli si crede, eppure tutti si fermano.
 - Dès que la dernière caisse sera vendue, je la remplacerai par une autre.
   es: En cuanto se venda la última caja, la sustituiré por otra.
+  it: Appena sarà venduta l'ultima cassa, la sostituirò con un'altra.
 
 ex2:
 - Je vous en mets deux pour le [prix] d'un.
   es: Les pongo dos por el precio de uno.
+  it: Ve ne metto due al prezzo di uno.
 - C'est pas cher, c'est [cadeau] !
   es: ¡No es caro, es un regalo!
+  it: Non è caro, è un regalo!
 - Il épluche la pomme, la [carotte], la patate.
   es: Pela la manzana, la zanahoria, la patata.
+  it: Sbuccia la mela, la carota, la patata.
 - La peau s'en va comme une [chemise] qu'on enlève.
   es: La piel se va como una camisa al quitársela.
+  it: La buccia se ne va come una camicia che si toglie.
 - Le camelot a sorti une caisse de sous son [étal].
   es: El charlatán sacó una caja de debajo de su puesto.
+  it: L'imbonitore ha tirato fuori una cassa da sotto il suo banco.
 
 tasks:
 - Au marché d'un village de Provence, un camelot a rassemblé la foule devant son étal. Il a affirmé que son éplucheur pelait tout, de la pomme au pamplemousse, et que la pastèque tremblait en le voyant. Un monsieur lui a demandé s'il parlait ainsi à chaque marché ; il a répondu que oui, et qu'il offrait deux éplucheurs pour le prix d'un. Il a promis un cadeau en plus à ceux qui en prendraient trois, puis il a demandé qui pouvait peler une pomme sans se couper. Une cliente a fini par acheter un éplucheur pour sa sœur. « Merci, madame : c'est le dernier », a-t-il déclaré, avant de sortir une autre caisse de sous la table.
   task.es: Escribe en francés, de unas 120 palabras, un retrato periodístico del camelot a partir de la escena: estilo indirecto con sus tiempos, una sola cita entre « » y registro de prensa; el final se conserva.
+  task.it: Scrivi in francese, in circa centoventi parole, un ritratto giornalistico dell'imbonitore a partire dalla scena: stile indiretto con i suoi tempi, una sola citazione tra « » e registro di giornale; la fine si conserva.
   rubric.es: El registro es el de la prensa; el estilo indirecto lleva bien sus tiempos; hay una sola cita entre « »; el final conserva el truco; el francés es natural.
+  rubric.it: Il registro è quello del giornale; lo stile indiretto ha i suoi tempi; c'è una sola citazione tra « »; la fine conserva il trucco; il francese è naturale, non un calco dell'italiano.
 
 == 84 C2
 kind: revision
 numeral: Quatre-vingt-quatrième leçon
 title: Révision
 title.es: Repaso
+title.it: Ripasso
 
 voices: f f m f m f m f m f m f m f m f m f m m f m f m f m f
 dialogue:
 - Maxime, le petit-fils : Mamie, tu es prête ? Le marché ferme à midi, du coup on n'a pas le temps de traîner.
   es: Maxime, el nieto: Abuela, ¿estás lista? El mercado cierra a mediodía, así que no tenemos tiempo de remolonear.
+  it: Maxime, il nipote: Nonna, sei pronta? Il mercato chiude a mezzogiorno, quindi non abbiamo tempo da perdere.
   refs: 78
 - Odile, la grand-mère : Je suis prête. Et toi, tu as pris la liste, ou tu comptes sur tes SMS ?
   es: Odile, la abuela: Estoy lista. ¿Y tú has cogido la lista o confías en tus mensajes?
+  it: Odile, la nonna: Sono pronta. E tu hai preso la lista, o conti sui tuoi SMS?
   refs: 81
 - Maxime : C'est un texto de maman : « stp, n'oublie pas le pain ». Tu vois ?
   es: Maxime: Es un mensaje de mamá: «stp, no te olvides del pan». ¿Lo ves?
+  it: Maxime: È un SMS della mamma: «stp, non dimenticare il pane». Vedi?
   refs: 81 78
 - Odile : Je n'ai pas besoin de traduction : « stp », c'est « s'il te plaît », et le pain, c'est le pain.
   es: Odile: No hace falta que me lo traduzcas: «stp» es «s'il te plaît», y el pan es el pan.
+  it: Odile: Non ho bisogno di traduzioni: «stp» è «s'il te plaît», e il pane è il pane.
   refs: 81
 - Maxime : Ben, la boulangerie, elle est en face du marché. On y passe avant, ou après ?
   es: Maxime: Pues la panadería está enfrente del mercado. ¿Pasamos antes o después?
+  it: Maxime: Beh, la panetteria è di fronte al mercato. Ci passiamo prima, o dopo?
   refs: 78 79
 - Odile : Moi, je veux passer après, le pain ne se mange pas tout de suite. Et le marché, lui, il est grand.
   es: Odile: Yo quiero pasar después, el pan no se come enseguida. Y el mercado, ese sí que es grande.
+  it: Odile: Io voglio passarci dopo: il pane non si mangia subito. E il mercato, invece, è grande.
   refs: 79
 - Maxime : Enfin, on verra. Tu m'avais dit ça la semaine dernière, et on a fini à la boulangerie.
   es: Maxime: Bueno, ya veremos. Me dijiste eso la semana pasada, y acabamos en la panadería.
+  it: Maxime: Insomma, vedremo. Me l'avevi detto la settimana scorsa, e siamo finiti in panetteria.
   refs: 82
 - Odile : Non mais ça, c'est une autre histoire. Je veux dire, c'était une urgence, et la boulangerie n'était pas prévue du tout.
   es: Odile: No, pero eso es otra historia. Quiero decir, fue una urgencia, y la panadería no estaba prevista para nada.
+  it: Odile: No, ma quella è un'altra storia. Voglio dire, era un'urgenza, e la panetteria non era prevista affatto.
   refs: 82
 - Maxime : La vache, mamie ! Tu m'as dit que c'était une urgence, et tu as acheté du pain.
   es: Maxime: ¡Madre mía, abuela! Me dijiste que era una urgencia, ¡y compraste pan!
+  it: Maxime: Porca vacca, nonna! Mi hai detto che era un'urgenza, e hai comprato il pane.
   refs: 80
 - Odile : Mince, tu es insupportable. Acheter du pain, c'est mon droit.
   es: Odile: ¡Caramba, qué pesado eres! Comprar pan es mi derecho.
+  it: Odile: Accidenti, come sei insopportabile. Comprare il pane è un mio diritto.
   refs: 80
 - Maxime : Ouais, et toi tu dis « flûte » pour tout, même pour un pain qui brûle.
   es: Maxime: Sí, y tú dices «flûte» para todo, hasta para un pan que se quema.
+  it: Maxime: Già, e tu dici «flûte» per tutto, anche per un pane che brucia.
   refs: 78 80
 - Odile : Flûte, c'est vrai. Et toi, tu dis « genre » à chaque phrase : tu crois que ça fait plus joli ?
   es: Odile: Flûte, es verdad. Y tú dices «genre» en cada frase: ¿crees que queda más bonito?
+  it: Odile: «Flûte», è vero. E tu dici «genre» a ogni frase: credi che faccia più carino?
   refs: 78
 - Maxime : C'est pas pareil : « genre », ça adoucit. Tu vois ?
   es: Maxime: No es lo mismo, abuela: «genre» suaviza. ¿Lo ves?
+  it: Maxime: Non è la stessa cosa: «genre» smussa la frase. Vedi?
   refs: 78 81
 - Odile : Bon, tu as raison. Et tes abréviations, je les apprends : tkt, jsp, mdr. T'inquiète, je m'y ferai.
   es: Odile: Bueno, tienes razón. Y tus abreviaturas me las estoy aprendiendo: tkt, jsp, mdr. Tranquilo, ya me acostumbraré.
+  it: Odile: Va bene, hai ragione. E le tue abbreviazioni le imparo: tkt, jsp, mdr. Tranquillo, ci farò l'abitudine.
   refs: 81
 - Maxime : Bon, on arrive. Tu vois le camelot, là-bas ? Il crie déjà.
   es: Maxime: Bueno, ya llegamos. ¿Ves al charlatán, allí? Ya está gritando.
+  it: Maxime: Va bene, arriviamo. Vedi l'imbonitore, laggiù? Sta già gridando.
   refs: 78 83
 - Odile : Approchez, approchez ! Mesdames, messieurs, c'est pas cher, c'est cadeau !
   es: Odile: ¡Acérquense, acérquense! Señoras y señores, ¡no es caro, es un regalo!
+  it: Odile: Avvicinatevi, avvicinatevi! Signore e signori, non è caro, è un regalo!
   refs: 81 83
 - Maxime : Mamie, ne fais pas sa voix, les gens vont nous regarder. Lui, le camelot, il crie depuis ce matin.
   es: Maxime: Abuela, no imites su voz, que nos van a mirar. Él, el charlatán, grita desde esta mañana.
+  it: Maxime: Nonna, non imitare la sua voce, la gente ci guarderà. Lui, l'imbonitore, grida da stamattina.
   refs: 79 83
 - Odile : Bon. Monsieur, moi, je vous achète un éplucheur : vous m'en mettez deux pour le prix d'un ?
   es: Odile: Bueno. Caballero, yo le compro un pelador: ¿me pone dos por el precio de uno?
+  it: Odile: Bene. Signore, io Le compro un pelapatate: me ne mette due al prezzo di uno?
   refs: 79 83
 - Le camelot : Madame, vous, je vous fais un prix ! Deux pour le prix d'un, et un cadeau en plus.
   es: El vendedor: ¡Señora, a usted le hago un precio! Dos por el precio de uno, y un regalo de más.
+  it: L'imbonitore: Signora, a Lei faccio un prezzo! Due al prezzo di uno, e un regalo in più.
   refs: 83 79
 - Maxime : Mamie, méfie-toi : le cadeau, c'est la surprise, il l'a dit lui-même.
   es: Maxime: Abuela, ojo: el regalo es la sorpresa, él mismo lo ha dicho.
+  it: Maxime: Nonna, attenta: il regalo è la sorpresa, l'ha detto lui stesso.
   refs: 83
 - Odile : Je me méfie, mais je veux bien la surprise.
   es: Odile: Me fío poco, pero quiero la sorpresa.
+  it: Odile: Sto attenta, ma la sorpresa la voglio.
   refs: 83
 - Le camelot : Madame, regardez : une carotte ! La peau s'en va comme une chemise qu'on enlève.
   es: El vendedor: Señora, mire: una zanahoria. La piel se va como una camisa al quitársela.
+  it: L'imbonitore: Signora, guardi: una carota! Ecco, la buccia se ne va come una camicia che si toglie.
   refs: 83
 - Odile : Ça marche ! Mais je me coupe quand même le pouce, moi. Bon sang !
   es: Odile: ¡Pues funciona! Pero yo me corto el pulgar igual, ¡vaya!
+  it: Odile: Funziona! Ma io mi taglio lo stesso il pollice. Santo cielo!
   refs: 80 83
 - Le camelot : Ce n'est pas l'éplucheur, madame, c'est la façon de le tenir ! Je vends aussi des pansements, juste à côté.
   es: El vendedor: No es culpa del pelador, señora, es cómo se sujeta. También vendo tiritas, justo al lado.
+  it: L'imbonitore: Non è colpa del pelapatate, signora, è il modo di tenerlo! Ma vendo anche cerotti, proprio qui accanto.
   refs: 83
 - Odile : Bon, j'en prends deux. Enfin, un pour moi, et un pour ta mère, qui a toujours voulu un éplucheur comme ça.
   es: Odile: Cojo dos. Bueno, uno para mí y otro para tu madre, que siempre ha querido un pelador así.
+  it: Odile: Va bene, ne prendo due. Anzi, uno per me, e uno per tua madre, che ha sempre voluto un pelapatate così.
   refs: 82 83
 - Maxime : On est rentrés, et tu as laissé un vocal à maman. Tu lui écris quoi, maintenant ?
   es: Maxime: Ya estamos en casa, y le has dejado un audio a mamá. ¿Qué le escribes ahora?
+  it: Maxime: Siamo tornati, e hai lasciato un messaggio vocale alla mamma. Cosa le scrivi, adesso?
   refs: 81 82
 - Odile : Vocal en attente. Rappelle-moi.
   es: Odile: Mensaje de voz en espera. Llámame.
+  it: Odile: Messaggio vocale in sospeso. Richiamami.
   refs: 82
 
 notes.es:
@@ -10555,76 +10839,153 @@ Esta semana, cada tabla cita una frase exacta de una lección de la semana, con 
 | Madame, vous, je vous fais un prix | a usted le hago un precio | « Madame, vous, je vous fais un prix » (lección 83, frase 15) |
 | qui parmi vous | quién de ustedes | « Qui parmi vous a déjà épluché une pomme à la main sans se couper le pouce ? » (lección 83, frase 19) |
 
+notes.it:
+Questa settimana, ogni tabella cita una frase esatta di una lezione della settimana, con il suo numero, e questa lezione mette in ordine gli usi delle sei precedenti.
+1. I segnali del discorso (lezione 78):
+| Forma | Significato | Esempio dal testo |
+|---|---|---|
+| ben | beh, allora | « Ben, c'est pas la fête, tu vois. » (lezione 78, frase 2) |
+| du coup | quindi, così (familiare) | « Et du coup, il a pris son sac, et il est parti sans rien dire ? » (lezione 78, frase 27) |
+| en fait | in realtà | « En fait, il dit qu'il l'a fait en janvier » (lezione 78, frase 4) |
+| genre | tipo | « genre, un truc comme ça. » (lezione 78, frase 18) |
+| j'veux dire | voglio dire (familiare) | « J'veux dire, j'ai pas crié » (lezione 78, frase 16) |
+| hein | eh? (familiare) | « Mais le jeudi, c'est lui qui passe la serpillière, hein ! » (lezione 78, frase 5) |
+2. La dislocazione e l'enfasi (lezione 79):
+| Forma | Significato | Esempio dal testo |
+|---|---|---|
+| Moi, je… | io (tema a sinistra) | « Moi, je n'ai pas de voiture assez grande pour les cartons » (lezione 79, frase 1) |
+| Ma sœur, elle… | mia sorella (tema e pronome) | « Ma sœur, elle est à Lille jusqu'en mars. » (lezione 79, frase 4) |
+| c'est lui qui… | è lui che | « c'est lui qui la conduit » (lezione 79, frase 8) |
+| c'est toi que… | quello che voglio sei tu | « c'est toi que je veux, Lucas » (lezione 79, frase 15) |
+| il est fou, ce type | dislocazione a destra: è matto, quel tipo | « il est fou, ce type, avec sa camionnette » (lezione 79, frase 18) |
+3. Le imprecazioni e i loro eufemismi (lezione 80): «mince» sostituisce «merde» conservando la consonante iniziale, ed è l'esempio più chiaro: « Le plus célèbre est « mince », qui remplace « merde » en gardant sa consonne initiale : on dit « Mince ! » là où l'on dirait « Merde ! » » (lezione 80, frase 10)
+4. Il linguaggio scritto del parlato (lezione 81):
+| Forma | Significato | Esempio dal testo |
+|---|---|---|
+| mdr | mort de rire, morire dalle risate | « slt, mdr, tu viens ce soir ? » (lezione 81, frase 3) |
+| stp | s'il te plaît, per favore | « Stp, c'est « s'il te plaît ». » (lezione 81, frase 8) |
+| jsp | je sais pas, non lo so | « C'est « je sais pas », sans le ne » (lezione 81, frase 10) |
+| bcp | beaucoup, molto | « Et « bcp », c'est « beaucoup », même logique. » (lezione 81, frase 16) |
+| grave | molto (familiare) | c'est grave bien (lezione 81, frase 15) |
+| trop | molto, con valore di rafforzativo (familiare) | « Pour « trop bien », oui, c'est un renfort » (lezione 81, frase 20) |
+5. L'autocorrezione (lezione 82):
+| Forma | Significato | Esempio dal testo |
+|---|---|---|
+| enfin | cioè, anzi, o meglio | « Tu n'as pas répondu depuis le déjeuner, enfin, je veux dire, depuis midi et demi » (lezione 82, frase 2) |
+| je veux dire | voglio dire | « Non, attends, je veux dire qu'il ne l'a pas avalée » (lezione 82, frase 8) |
+| non mais | no, ma | « Non mais je ne sais rien. » (lezione 82, frase 14) |
+| ce qui revient au même | che fa lo stesso | « ce qui revient au même. » (lezione 82, frase 11) |
+6. Il richiamo dell'imbonitore (lezione 83):
+| Forma | Significato | Esempio dal testo |
+|---|---|---|
+| Approchez, approchez ! | avvicinatevi! | « Approchez, approchez ! » (lezione 83, frase 1) |
+| c'est pas cher, c'est cadeau ! | non è caro, è un regalo | « c'est pas cher, c'est cadeau ! » (lezione 83, frase 4) |
+| je vous en mets deux pour le prix d'un | ve ne metto due al prezzo di uno | « Je vous en mets deux pour le prix d'un. » (lezione 83, frase 11) |
+| Madame, vous, je vous fais un prix | Signora, Le faccio un prezzo | « Madame, vous, je vous fais un prix » (lezione 83, frase 15) |
+| qui parmi vous | chi di voi | « Qui parmi vous a déjà épluché une pomme à la main sans se couper le pouce ? » (lezione 83, frase 19) |
+
 tasks:
 - Ben, tu viens ou quoi ? Attends, je trouve pas mes clés, genre, elles sont où ? Sur la table, j'veux dire, à côté du pain. Ah ouais, merci, du coup on y va. / Tu viens ? Attends, je ne trouve pas mes clés : où sont-elles ? Elles sont sur la table, à côté du pain. Merci, on peut partir. / La différence : la version écrite supprime les marqueurs (ben, genre, j'veux dire, du coup), restaure le « ne » et garde les faits : les clés, la table, le pain et le départ.
   task.es: Transcribe en francés, con sus muletillas, una conversación corta que hayas oído; después dale una versión escrita en francés, con los mismos hechos, y di en francés qué diferencia hay.
+  task.it: Trascrivi in francese, con i suoi intercalari, una breve conversazione che hai sentito; poi dagliene una versione scritta in francese, con gli stessi fatti, e di' in francese che differenza c'è.
   rubric.es: La transcripción tiene muletillas reales; la versión escrita no conserva ninguna y restaura el «ne»; los hechos se conservan; la diferencia está nombrada en francés; el francés es natural.
+  rubric.it: La trascrizione ha intercalari veri; la versione scritta non ne conserva nessuno e ripristina il «ne»; i fatti restano; la differenza è detta in francese; il francese è naturale.
 
 == 85 C2
 numeral: Quatre-vingt-cinquième leçon
 title: Sincères condoléances
 title.es: Mi más sentido pésame
+title.it: Sincere condoglianze
 
 voices: f f f f f f f f f f f f f f f f f f f f f f f f f f f f f
 dialogue:
 - Cher Éric, je viens de recevoir le faire-part de décès de votre mère, et je vous présente mes sincères condoléances.
   es: Querido Éric: acabo de recibir la esquela de su madre, y le presento mi más sentido pésame.
+  it: Caro Éric, ho appena ricevuto la partecipazione di lutto di Sua madre, e Le porgo le mie sincere condoglianze.
 - L'avis de décès paru hier dans le journal m'avait déjà appris la nouvelle, et je n'ai pas su quoi écrire.
   es: La esquela publicada ayer en el periódico ya me había dado la noticia, y no supe qué escribirle.
+  it: Il necrologio uscito ieri sul giornale mi aveva già dato la notizia, e non sapevo cosa scrivere.
 - J'ai attendu avant de vous écrire, parce qu'on ne sait jamais quel est le bon moment.
   es: He esperado antes de escribirle, porque nunca se sabe cuál es el momento adecuado.
+  it: Ho aspettato prima di scriverLe, perché non si sa mai qual è il momento giusto.
 - Cette lettre n'est pas facile à écrire.
   es: Esta carta no es fácil de escribir.
+  it: Questa lettera non è facile da scrivere.
 - Le mot « condoléances » paraît froid, mais c'est le seul qui convienne.
   es: Las condolencias suenan frías, pero son la única palabra que sirve aquí.
+  it: La parola «condoléances» sembra fredda, ma è l'unica che sia adatta.
 - Les obsèques ont eu lieu mardi, et l'avis précisait : « Ni fleurs ni couronnes ».
   es: El funeral tuvo lugar el martes, y en la esquela se precisaba: «Ni flores ni coronas».
+  it: Le esequie hanno avuto luogo martedì, e il necrologio precisava: «Né fiori né corone».
 - À l'heure des obsèques, au bureau, personne n'a osé s'asseoir à votre place.
   es: A la hora del funeral, en la oficina, nadie se atrevió a sentarse en su sitio.
+  it: All'ora delle esequie, in ufficio, nessuno ha osato sedersi al Suo posto.
 - Je n'ai donc pas envoyé de fleurs : j'avais d'abord pensé à des chrysanthèmes, puis je me suis souvenue de ce qu'ils évoquent.
   es: Así que no he mandado flores: al principio pensé en unos crisantemos, pero luego me acordé de lo que evocan.
+  it: Quindi non ho mandato fiori: all'inizio avevo pensato ai crisantemi, poi mi sono ricordata di ciò che evocano.
 - Le chrysanthème est la fleur des tombes : on le porte au cimetière, surtout à la Toussaint, et on évite de l'offrir.
   es: El crisantemo es la flor de las tumbas: se lleva al cementerio, sobre todo en Todos los Santos, y se evita regalarlo.
+  it: Il crisantemo è il fiore delle tombe: lo si porta al cimitero, soprattutto a Ognissanti, e si evita di offrirlo.
 - Je ne vais pas vous dire que le temps arrangera les choses : vous le savez mieux que moi.
   es: No le voy a decir que el tiempo lo arreglará todo: usted lo sabe mejor que yo.
+  it: Non Le dirò che il tempo sistemerà le cose: Lei lo sa meglio di me.
 - Je ne sais pas ce que vous ressentez, et je ne vais pas faire semblant de le savoir.
   es: No sé lo que siente, y no voy a fingir que lo sé.
+  it: Non so che cosa Lei provi, e non voglio fingere di saperlo.
 - Je partage votre peine.
   es: Comparto su pena.
+  it: Condivido il Suo dolore.
 - Je l'ai rencontrée une seule fois, au déjeuner de Noël de l'an dernier, et elle m'a demandé si je mangeais assez.
   es: La vi una sola vez, en la comida de Navidad del año pasado, y me preguntó si comía bastante.
+  it: L'ho incontrata una sola volta, al pranzo di Natale dell'anno scorso, e mi ha chiesto se mangiavo abbastanza.
 - Elle riait beaucoup ce jour-là, et elle parlait de vous avec une fierté qui se voyait de loin.
   es: Aquel día se reía mucho, y hablaba de su hijo con un orgullo que se veía de lejos.
+  it: Quel giorno rideva molto, e parlava di Lei con un orgoglio che si vedeva da lontano.
 - Vous parliez souvent d'elle avec tant de tendresse que j'avais l'impression de la connaître.
   es: Usted hablaba a menudo de ella con tanta ternura que tenía la impresión de conocerla.
+  it: Lei parlava spesso di Sua madre con tanta tenerezza che avevo l'impressione di conoscerla.
 - Je me souviens aussi de son gâteau au chocolat, le meilleur que j'aie jamais goûté.
   es: También me acuerdo de su tarta de chocolate, la mejor que he probado jamás.
+  it: Mi ricordo anche della sua torta al cioccolato, la migliore che abbia mai assaggiato.
 - Toutes mes pensées vous accompagnent, vous et votre famille.
   es: Le acompañan mis pensamientos, a usted y a su familia.
+  it: Tutti i miei pensieri La accompagnano, Lei e la Sua famiglia.
 - Que la terre lui soit légère.
   es: Que en paz descanse.
+  it: Che la terra le sia lieve.
 - Toute l'équipe pense à vous, et nous avons reporté la réunion de jeudi.
   es: Todo el equipo piensa en usted, y hemos aplazado la reunión del jueves.
+  it: Tutta la squadra pensa a Lei, e abbiamo rinviato la riunione di giovedì.
 - Ophélie a repris vos dossiers, sans se plaindre, comme vous l'auriez fait à sa place.
   es: Ophélie se ha hecho cargo de sus asuntos sin quejarse, como lo habría hecho usted en su lugar.
+  it: Ophélie ha ripreso in mano i Suoi fascicoli, senza lamentarsi, come avrebbe fatto Lei al suo posto.
 - Votre bureau reste comme vous l'avez laissé, et personne ne vous demandera de revenir avant que vous soyez prêt.
   es: Su despacho sigue como usted lo dejó, y nadie le pedirá que vuelva antes de que esté preparado.
+  it: Il Suo ufficio è rimasto com'era quando Lei l'ha lasciato, e nessuno Le chiederà di tornare prima che Lei sia pronto.
 - Une carte signée par toute l'équipe vous attend au bureau.
   es: Una tarjeta firmada por todo el equipo le espera en el despacho.
+  it: Un biglietto firmato da tutta la squadra La aspetta in ufficio.
 - Je ne veux surtout pas que ma lettre vous donne du travail.
   es: No quiero en absoluto que mi carta le dé trabajo.
+  it: Non voglio assolutamente che la mia lettera Le dia da fare.
 - Je ne sais pas si ces mots vous aideront, mais je tenais à les écrire.
   es: No sé si estas palabras le servirán de ayuda, pero quería escribirlas.
+  it: Non so se queste parole La aiuteranno, ma ci tenevo a scriverle.
 - Si vous avez envie d'en parler un jour, je vous écouterai.
   es: Si un día quiere hablar de ello, le escucharé.
+  it: Se un giorno avrà voglia di parlarne, La ascolterò.
 - Il y a des gens dont on se souvient par leur rire, et votre mère était de ceux-là.
   es: Hay gente de la que uno se acuerda por su risa, y su madre era de esas.
+  it: Ci sono persone di cui ci si ricorda per la loro risata, e Sua madre era una di quelle.
 - Ma porte reste ouverte.
   es: Mi puerta sigue abierta.
+  it: La mia porta resta aperta.
 - Prenez soin de vous.
   es: Cuídese.
+  it: Abbia cura di sé.
 - Très affectueusement, Véronique.
   es: Con todo cariño, Véronique.
+  it: Con affetto, Véronique.
 
 notes.es:
 1. Sincères condoléances (título): «les condoléances» son las palabras de pésame, en plural, y «sincères» es el adjetivo fijo de la fórmula. En español, «mi más sentido pésame».
@@ -10646,104 +11007,168 @@ notes.es:
 17. Si vous avez envie d'en parler un jour (frase 25): «avoir envie de» con infinitivo es tener ganas de. El pronombre «en» retoma algo que el texto no nombra, y esa omisión es la delicadeza de la carta.
 18. Il y a des gens dont on se souvient par leur rire (frase 26): «se souvenir de» lleva «dont» al relativizar: «dont» equivale a «de quienes». En español, «de la que uno se acuerda».
 
+notes.it:
+1. Sincères condoléances (titolo): «les condoléances» sono le parole di cordoglio, al plurale; «sincères» è l'aggettivo fisso della formula. In italiano si dice «sincere condoglianze», con lo stesso aggettivo.
+2. Cher Éric, je viens de recevoir le faire-part (frase 1): «le faire-part» è il biglietto stampato con cui la famiglia annuncia una morte, un matrimonio o una nascita: in italiano «partecipazione». «Venir de» con l'infinito vuol dire appena: «je viens de recevoir» è «ho appena ricevuto».
+3. L'avis de décès paru hier dans le journal (frase 2): «l'avis de décès» è il necrologio, l'annuncio della morte sul giornale; «paru» è il participio di «paraître», uscire su un giornale. Il trapassato «m'avait déjà appris» dice che il necrologio l'ha informata prima: in italiano «mi aveva già dato la notizia», con lo stesso trapassato.
+4. le seul qui convienne (frase 5): dopo «le seul qui» il francese usa il congiuntivo, come l'italiano dopo «l'unica che»: «l'unica che sia adatta». Qui francese e italiano vanno d'accordo.
+5. Les obsèques ont eu lieu mardi (frase 6): «les obsèques» è il funerale; in italiano «le esequie», anche al plurale. «Avoir lieu» è avere luogo. «Ni fleurs ni couronnes» non ha verbo: è la formula di un avviso, come «Né fiori né corone» nel necrologio.
+6. Je n'ai donc pas envoyé de fleurs (frase 8): «donc» segue il contenuto del testo: il necrologio chiedeva di non mandare fiori, e per questo non ne ha mandati. Dopo la negazione «des» diventa «de» in francese; in italiano l'articolo sparisce: «non ho mandato fiori».
+7. Le chrysanthème est la fleur des tombes (frase 9): il crisantemo si porta al cimitero, soprattutto a Ognissanti, il primo novembre, e si evita di regalarlo: anche in Italia è il fiore dei morti. «On évite de l'offrir»: «éviter de» con l'infinito è evitare di; «l'» riprende «le chrysanthème». In italiano: «si evita di offrirlo».
+8. Je ne vais pas vous dire que le temps arrangera les choses (frase 10): la lettera evita il consolatorio «il tempo aggiusta tutto». In italiano il luogo comune è «il tempo cura ogni ferita», e anche qui si evita.
+9. Je ne vais pas faire semblant de le savoir (frase 11): «faire semblant de» con l'infinito vuol dire fingere di; in italiano si dice «fingere di», con lo stesso uso.
+10. Je l'ai rencontrée une seule fois (frase 13): «l'» riprende la madre, e il pronome va prima del verbo. Nell'interrogativa indiretta il francese usa «si» con l'imperfetto: «si je mangeais assez»; in italiano «se mangiavo abbastanza», con l'imperfetto.
+11. tant de tendresse que j'avais l'impression de la connaître (frase 15): «tant de… que» vuole l'indicativo quando la conseguenza è reale; in italiano «con tanta tenerezza che avevo l'impressione di conoscerla», con l'indicativo. «Avoir l'impression de» con l'infinito è avere l'impressione di, in tutte e due le lingue.
+12. le meilleur que j'aie jamais goûté (frase 16): dopo il superlativo con «que» il francese usa il congiuntivo; in italiano «la migliore che abbia mai assaggiato» con il congiuntivo. Qui francese e italiano vanno d'accordo.
+13. Toutes mes pensées vous accompagnent (frase 17): «toutes» concorda con «pensées», femminile plurale; «accompagner» qui è accompagnare con il pensiero, come in italiano: «Tutti i miei pensieri La accompagnano».
+14. Que la terre lui soit légère (frase 18): il desiderio è espresso con «que» e il congiuntivo di être, «soit»; è una formula fissa dei funerali. «Lui» è la madre, non chi scrive: in italiano «Che la terra le sia lieve», con lo stesso congiuntivo.
+15. avant que vous soyez prêt (frase 21): «avant que» vuole il congiuntivo in francese, e «prima che» vuole il congiuntivo anche in italiano: qui francese e italiano vanno d'accordo.
+16. Je ne veux surtout pas que ma lettre vous donne du travail (frase 23): dopo «je ne veux pas que» va il congiuntivo; in italiano «non voglio che» con il congiuntivo: «non voglio che la mia lettera Le dia da fare». «Donne» ha la stessa forma nell'indicativo e nel congiuntivo; in italiano «dia» si distingue da «dà».
+17. Si vous avez envie d'en parler un jour (frase 25): «avoir envie de» con l'infinito è avere voglia di. «En» riprende qualcosa che il testo non nomina, e questa omissione è la delicatezza della lettera: in italiano si fa lo stesso.
+18. Il y a des gens dont on se souvient par leur rire (frase 26): «se souvenir de» diventa «dont» nel relativo, che vuol dire «di cui»; in italiano «di cui ci si ricorda», con la stessa costruzione.
+
 ex1:
 - Je regrette que vous ayez appris la nouvelle par le journal, et je me reproche de ne pas l'avoir su plus tôt. (formal)
   es: Lamento que se haya enterado de la noticia por el periódico, y me reprocho no haberlo sabido antes. (formal)
+  it: Mi dispiace che Lei abbia appreso la notizia dal giornale, e mi rimprovero di non averla saputa prima.
 - Si j'avais su quoi dire, je vous aurais écrit dès le premier jour. (formal)
   es: Si hubiera sabido qué decir, le habría escrito desde el primer día. (formal)
+  it: Se avessi saputo cosa dire, Le avrei scritto dal primo giorno.
 - Il se peut qu'elle n'ait pas souffert, mais personne ne peut le dire.
   es: Puede que no haya sufrido, pero nadie puede saberlo.
+  it: Può darsi che non abbia sofferto, ma nessuno può dirlo.
 - Ne vous croyez pas obligé de revenir au bureau avant d'aller mieux. (formal)
   es: No se crea obligado a volver al despacho antes de encontrarse mejor. (formal)
+  it: Non si creda obbligato a tornare in ufficio prima di stare meglio.
 - C'est le mot le plus juste que j'aie trouvé depuis mardi.
   es: Es la palabra más acertada que he encontrado desde el martes.
+  it: È la parola più giusta che abbia trovato da martedì.
 
 ex2:
 - Les obsèques ont eu [lieu] mardi.
   es: El funeral tuvo lugar el martes.
+  it: Le esequie hanno avuto luogo martedì.
 - Je [partage] votre peine.
   es: Comparto su pena.
+  it: Condivido il Suo dolore.
 - Votre bureau reste comme vous l'avez [laissé].
   es: Su despacho sigue como usted lo dejó.
+  it: Il Suo ufficio resta come Lei l'ha lasciato.
 - Je ne vais pas vous dire que le temps [arrangera] les choses.
   es: No le voy a decir que el tiempo lo arreglará todo.
+  it: Non Le dirò che il tempo sistemerà le cose.
 - Prenez [soin] de vous.
   es: Cuídese.
+  it: Abbia cura di sé.
 
 tasks:
 - Chère Juliette, je viens d'apprendre le décès de votre mari, et je vous présente mes sincères condoléances. Je me souviens de lui dans l'escalier, toujours prêt à dire bonjour et à retenir la porte. Je ne sais pas quoi vous dire de plus, et je ne vais pas vous donner de conseil. Je partage votre peine. Prenez soin de vous. Bien à vous, Delphine.
   task.es: Escribe en francés un mensaje breve de pésame a una vecina cuyo marido ha muerto, de unas 80 palabras: una fórmula de pésame, un recuerdo de él, ningún consejo y un cierre.
+  task.it: Scrivi in francese un breve messaggio di condoglianze a una vicina di casa il cui marito è morto, di circa ottanta parole: una formula di condoglianze, un ricordo di lui, nessun consiglio e una chiusura.
   rubric.es: Hay una fórmula de pésame; hay un recuerdo concreto del marido; no hay ningún consejo; el mensaje termina con un cierre cálido; el francés es natural y del registro de vecinos que se tratan de usted.
+  rubric.it: C'è una formula di condoglianze; c'è un ricordo concreto del marito; non c'è nessun consiglio; il messaggio finisce con una chiusura calda; il francese è naturale, del registro di vicini che si danno del Lei in italiano, cioè del vous.
 
 == 86 C2
 numeral: Quatre-vingt-sixième leçon
 title: Pour mon grand-père
 title.es: Para mi abuelo
+title.it: Per mio nonno
 
 voices: f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f
 dialogue:
 - Mesdames et messieurs, chers amis, merci d'être venus, et je voudrais parler de mon grand-père à ma manière : avec du pain.
   es: Señoras y señores, queridos amigos, gracias por venir. Quiero hablar de mi abuelo a mi manera: con pan.
+  it: Signore e signori, cari amici, grazie di essere venuti, e vorrei parlare di mio nonno a modo mio: con il pane.
 - Il s'appelait Léon Ribault, et il a été boulanger pendant quarante ans dans ce village.
   es: Se llamaba Léon Ribault, y fue panadero durante cuarenta años en este pueblo.
+  it: Si chiamava Léon Ribault, ed è stato panettiere per quarant'anni in questo paese.
 - Papi, tu te levais tous les matins à quatre heures, et tu descendais au fournil avant que le village se réveille.
   es: Abuelo, te levantabas todas las mañanas a las cuatro y bajabas al obrador antes de que se despertara el pueblo.
+  it: Nonno, ti alzavi ogni mattina alle quattro, e scendevi in laboratorio prima che il paese si svegliasse.
 - Tu pétrissais la pâte à la main, et tu me disais qu'une miche bien cuite sonne creux quand on la tape.
   es: Amasabas la masa a mano, y me decías que una hogaza bien cocida suena hueca cuando se golpea.
+  it: Impastavi la pasta a mano, e mi dicevi che una pagnotta ben cotta suona vuota quando la si batte.
 - La farine était partout : sur tes manteaux, sur tes chaussures, et même dans tes cheveux, qu'elle rendait encore plus blancs.
   es: La harina estaba en todas partes: en tus abrigos, en tus zapatos, y hasta en el pelo, que parecía aún más blanco.
+  it: La farina era dappertutto: sui tuoi cappotti, sulle tue scarpe, e perfino nei capelli, che rendeva ancora più bianchi.
 - Tu avais une règle : on ne touche pas au pain avant qu'il ait refroidi, même quand on a faim.
   es: Tenías una norma: no se toca el pan hasta que se haya enfriado, aunque uno tenga hambre.
+  it: Avevi una regola: il pane non si tocca prima che si sia raffreddato, anche quando si ha fame.
 - Tu n'en as jamais fait d'exception, pas même pour moi, et je te l'ai beaucoup reproché.
   es: Nunca hiciste una excepción, ni siquiera conmigo, y te lo he reprochado mucho.
+  it: Non hai mai fatto un'eccezione, nemmeno per me, e te l'ho rimproverato molto.
 - Tu avais une phrase pour chaque occasion : un mariage, une panne de four, un voisin mécontent.
   es: Tenías una frase para cada ocasión: una boda, una avería del horno, un vecino descontento.
+  it: Avevi una frase per ogni occasione: un matrimonio, un guasto del forno, un vicino scontento.
 - Tu la répétais avec le même sérieux, et ta préférée était : « Le pain attend, il ne s'énerve jamais. »
   es: La repetías con la misma seriedad, y tu preferida era: «El pan espera, nunca se impacienta.»
+  it: La ripetevi con la stessa serietà, e la tua preferita era: «Il pane aspetta, non si innervosisce mai.»
 - Tu la disais même au maire, qui n'a pas trouvé cela drôle.
   es: La decías incluso al alcalde, al que no le hizo gracia.
+  it: La dicevi anche al sindaco, che non l'ha trovata divertente.
 - Tu parlais peu, mais quand tu parlais, les gens écoutaient, parce que tu ne disais jamais deux fois la même chose.
   es: Hablabas poco, pero cuando hablabas la gente escuchaba, porque nunca repetías lo mismo dos veces.
+  it: Parlavi poco, ma quando parlavi la gente ascoltava, perché non dicevi mai due volte la stessa cosa.
 - Tu avais aussi un silence à toi, qui voulait dire « je t'ai entendu », ou « ça suffit », selon l'heure.
   es: Tenías además un silencio propio, que significaba «te he oído» o «basta», según la hora.
+  it: Avevi anche un silenzio tutto tuo, che voleva dire «ti ho sentito» o «basta», a seconda dell'ora.
 - Mes cousins et moi, nous avions appris à le lire : quand tu ne disais rien pendant le déjeuner, c'était que tu étais content.
   es: Mis primos y yo habíamos aprendido a interpretarte: cuando no decías nada durante la comida, era que estabas contento.
+  it: Io e i miei cugini avevamo imparato a leggerlo: quando non dicevi niente durante il pranzo, voleva dire che eri contento.
 - Et puis il y avait ton rire, qu'on entendait de la place du village.
   es: Y luego estaba tu risa, que se oía desde la plaza del pueblo.
+  it: E poi c'era la tua risata, che si sentiva dalla piazza del paese.
 - Mon frère Matthieu, lui, se souvient surtout de la voix qui le réveillait en bas de l'escalier, à quatre heures et quart.
   es: Mi hermano Matthieu, en cambio, recuerda sobre todo la voz que lo despertaba al pie de la escalera, a las cuatro y cuarto.
+  it: Mio fratello Matthieu, invece, ricorda soprattutto la voce che lo svegliava in fondo alle scale, alle quattro e un quarto.
 - Tu lui apprenais à enfourner un matin sur deux, et tu ne le laissais jamais toucher aux braises.
   es: Le enseñabas a meter el pan en el horno un día sí y otro no, y nunca lo dejabas tocar las brasas.
+  it: Gli insegnavi a infornare una mattina su due, e non lo lasciavi mai toccare le braci.
 - Moi, je me souviens de la farine sur mes genoux, quand je venais te voir après l'école.
   es: Yo me acuerdo de la harina en las rodillas, cuando iba a verte después del colegio.
+  it: Io mi ricordo della farina sulle ginocchia, quando venivo a trovarti dopo la scuola.
 - Chacun de nous a une histoire comme celle-là, et aucune n'est tout à fait la même.
   es: Cada uno de nosotros tiene una historia así, y ninguna es exactamente igual.
+  it: Ognuno di noi ha una storia così, e nessuna è proprio la stessa.
 - Le village te connaissait par ton odeur bien avant de te connaître par ton nom.
   es: El pueblo te conocía por tu olor mucho antes que por tu nombre.
+  it: Il paese ti conosceva dal tuo odore molto prima di conoscerti per il tuo nome.
 - Il fallait venir avant six heures pour avoir une baguette encore chaude, et tu le savais.
   es: Había que llegar antes de las seis para llevarse una barra todavía caliente, y tú lo sabías.
+  it: Bisognava arrivare prima delle sei per avere una baguette ancora calda, e tu lo sapevi.
 - Ces dernières années, tu n'as presque plus pétri, mais tu as gardé ta chaise près du four.
   es: En estos últimos años casi no has amasado, pero has conservado tu silla junto al horno.
+  it: In questi ultimi anni non hai quasi più impastato, ma hai tenuto la tua sedia vicino al forno.
 - Il y a quelques mois encore, tu me demandais de te raconter ce qui se passait au village, comme si tu ne le savais pas.
   es: Hace unos meses todavía me pedías que te contara lo que pasaba en el pueblo, como si no lo supieras.
+  it: Ancora pochi mesi fa mi chiedevi di raccontarti quello che succedeva al paese, come se non lo sapessi.
 - Tu écoutais les histoires en mangeant ton croissant, et tu ajoutais toujours un détail qui n'était pas vrai.
   es: Escuchabas las historias mientras te comías el cruasán, y siempre añadías un detalle que no era verdad.
+  it: Ascoltavi le storie mentre mangiavi il croissant, e aggiungevi sempre un dettaglio che non era vero.
 - Tu étais sérieux, mais tu riais de tout, surtout de toi-même.
   es: Eras serio, pero te reías de todo, sobre todo de ti mismo.
+  it: Eri serio, ma ridevi di tutto, soprattutto di te stesso.
 - Tu étais dur avec toi-même, et tendre avec les autres, ce qui est plus rare qu'on ne le croit.
   es: Eras duro contigo y tierno con los demás, y eso es más raro de lo que se cree.
+  it: Eri duro con te stesso, e tenero con gli altri, il che è più raro di quanto si creda.
 - Papi, je voudrais te dire quelque chose, même si tu détestais les discours.
   es: Abuelo, quiero decirte algo, aunque odiabas los discursos.
+  it: Nonno, vorrei dirti una cosa, anche se detestavi i discorsi.
 - Alors je serai brève.
   es: Así que seré breve.
+  it: Allora sarò breve.
 - Merci à tous d'être venus, et merci à ceux qui ont apporté du pain : il y en a sur la table du fond.
   es: Gracias a todos por venir, y a quienes han traído pan: hay pan en la mesa del fondo.
+  it: Grazie a tutti di essere venuti, e grazie a chi ha portato il pane: ce n'è sul tavolo in fondo.
 - Ce ne sera pas simple, mais on se débrouillera.
   es: No será fácil, pero nos las arreglaremos.
+  it: Non sarà semplice, ma ce la caveremo.
 - Papi, tu as bien travaillé : repose-toi.
   es: Abuelo, has trabajado bien: descansa.
+  it: Nonno, hai lavorato bene: riposati.
 - Demain matin, pour la première fois, la boulangerie ouvrira sans toi, et c'est Matthieu qui fera le pain.
   es: Mañana por la mañana, por primera vez, la panadería abrirá sin ti, y será Matthieu quien haga el pan.
+  it: Domani mattina, per la prima volta, la panetteria aprirà senza di te, e sarà Matthieu a fare il pane.
 
 notes.es:
 1. Pour mon grand-père (título): «éloge funèbre» es el elogio fúnebre, el discurso que se pronuncia en el entierro o en el funeral. En español, «para mi abuelo» es el título tal cual, sin más.
@@ -10755,7 +11180,7 @@ notes.es:
 7. Tu avais une règle : on ne touche pas au pain avant qu'il ait refroidi (frase 6): «avant que» lleva subjuntivo, y «ait refroidi» es el pasado del subjuntivo, porque el enfriamiento es anterior a tocar el pan. En español, «hasta que se haya enfriado», con el mismo tiempo. El «on» equivale a «uno».
 8. Tu la répétais avec le même sérieux (frase 9): «la» retoma «une phrase» de la frase 8, y el adjetivo sustantivado «ta préférée» equivale a «tu preferida».
 9. Tu parlais peu (frase 11): los imperfectos describen el hábito del abuelo, y «tu ne disais jamais deux fois la même chose» lo fija. Con «ne… jamais» se escribe la negación completa, y en español es «nunca».
-10. Mes cousins et moi, nous avions appris à le lire (frase 13): el pluscuamperfecto marca que aprendieron antes de las comidas que describen. «Le» es el abuelo, y en español se traduce como «interpretarte». «C'était que» equivale a «era que» y es de habla corriente.
+10. Mes cousins et moi, nous avions appris à le lire (frase 13): el pluscuamperfecto marca que aprendieron antes de las comidas que describen. «Le» es el silencio de la frase 12, no el abuelo: en español, «interpretarlo». «C'était que» equivale a «era que» y es de habla corriente.
 11. Mon frère Matthieu, lui, se souvient surtout de la voix (frase 15): «lui» refuerza el tema y separa al hermano de la oradora. «Qui le réveillait» es imperfecto de costumbre: «que lo despertaba».
 12. Tu lui apprenais à enfourner un matin sur deux (frase 16): «enfourner» es meter en el horno. «Un matin sur deux» equivale a «un día sí y otro no». «Ne… jamais» en la escritura.
 13. Ces dernières années, tu n'as presque plus pétri (frase 21): el pasado compuesto de los últimos años, en español el perfecto compuesto: «has amasado». El imperfecto se usa para lo que duraba, y aquí el pasado compuesto habla de lo que cambió.
@@ -10763,34 +11188,64 @@ notes.es:
 15. Papi, je voudrais te dire quelque chose, même si tu détestais les discours (frase 26): «voudrais» es un condicional de cortesía, y «même si» lleva indicativo, como «aunque» en español: «aunque odiabas».
 16. Demain matin, pour la première fois, la boulangerie ouvrira sans toi (frase 31): el futuro cierra el relato en el presente de la oradora. Es la última frase: el texto no añade nada después.
 
+notes.it:
+1. Pour mon grand-père (titolo): «éloge funèbre» è l'elogio funebre, il discorso che si pronuncia al funerale: in italiano si dice allo stesso modo, «elogio funebre».
+2. Mesdames et messieurs, chers amis (frase 1): l'oratrice si rivolge al pubblico con «vous», plurale: in italiano «voi» e «signore e signori». Quando si volge al nonno passa a «tu» (frase 3), e il tono cambia con lui.
+3. Il s'appelait Léon Ribault, et il a été boulanger pendant quarante ans (frase 2): il passé composé chiude una vita intera; in italiano è il passato prossimo, «è stato panettiere per quarant'anni». Il nome si dà con il mestiere: chi ascolta sa chi era prima che l'oratrice gli parli.
+4. Papi, tu te levais tous les matins à quatre heures (frase 3): imperfetto dell'abitudine, «ti alzavi», «scendevi». La oratrice parla al nonno morto con «tu», e questo cambia il tono. «Avant que le village se réveille» vuole il congiuntivo, come «prima che il paese si svegliasse» in italiano.
+5. Tu pétrissais la pâte à la main (frase 4): «pétrir» è impastare, e «à la main» è a mano, come in italiano. «Sonne creux» è «suona vuota»: il suono che dice se il pane è cotto.
+6. La farine était partout (frase 5): «qu'elle rendait encore plus blancs» riprende «cheveux» con un relativo; «blancs» concorda con «cheveux», maschile plurale, come «bianchi» in italiano.
+7. Tu avais une règle : on ne touche pas au pain avant qu'il ait refroidi (frase 6): «avant que» vuole il congiuntivo, e «ait refroidi» è il congiuntivo passato, perché il raffreddamento viene prima del toccare. In italiano «prima che si sia raffreddato», con lo stesso tempo. «On» vale come «si» impersonale.
+8. Tu la répétais avec le même sérieux (frase 9): «la» riprende «une phrase» della frase 8; «ta préférée» è il sostantivo aggettivato, femminile: in italiano «la tua preferita».
+9. Tu parlais peu (frase 11): gli imperfetti descrivono l'abitudine del nonno, e «tu ne disais jamais deux fois la même chose» la fissa. «Ne… jamais» è la negazione completa, in italiano «non… mai».
+10. Mes cousins et moi, nous avions appris à le lire (frase 13): il trapassato dice che l'avevano imparato prima dei pranzi descritti. «Le» riprende il silenzio della frase 12, non il nonno: in italiano «leggerlo». «C'était que» vale «voleva dire che» ed è parlato corrente.
+11. Mon frère Matthieu, lui, se souvient surtout de la voix (frase 15): «lui» rafforza il tema e separa il fratello dall'oratrice: in italiano «invece», «Mio fratello Matthieu, invece, ricorda». «Qui le réveillait» è imperfetto dell'abitudine: «che lo svegliava».
+12. Tu lui apprenais à enfourner un matin sur deux (frase 16): «enfourner» è infornare; «un matin sur deux» è «una mattina su due», con la stessa struttura. «Ne… jamais» è «non… mai», come nella nota 9.
+13. Ces dernières années, tu n'as presque plus pétri (frase 21): il passé composé degli ultimi anni; in italiano il passato prossimo, «non hai quasi più impastato». L'imperfetto serve a ciò che durava: qui il passato prossimo dice ciò che è cambiato.
+14. Il y a quelques mois encore, tu me demandais (frase 22): «il y a» con «encore» vuol dire «ancora pochi mesi fa». «Comme si tu ne le savais pas» usa l'imperfetto dopo «comme si» per ciò che non è vero: in italiano «come se non lo sapessi», con il congiuntivo imperfetto.
+15. Papi, je voudrais te dire quelque chose, même si tu détestais les discours (frase 26): «voudrais» è un condizionale di cortesia; «même si» vuole l'indicativo, come «anche se» in italiano: «anche se detestavi i discorsi».
+16. Demain matin, pour la première fois, la boulangerie ouvrira sans toi (frase 31): il futuro chiude il racconto nel presente di chi parla. È l'ultima frase: il testo non aggiunge niente dopo.
+
 ex1:
 - Si tu avais vu la boulangerie ce matin, tu aurais protesté contre le four, mais tu aurais ri.
   es: Si hubieras visto la panadería esta mañana, habrías protestado contra el horno, pero te habrías reído.
+  it: Se avessi visto la panetteria stamattina, avresti protestato contro il forno, ma avresti riso.
 - Il est possible que personne ne se souvienne de cette phrase, mais je la répéterai.
   es: Es posible que nadie recuerde esa frase, pero yo la repetiré.
+  it: È possibile che nessuno ricordi quella frase, ma io la ripeterò.
 - Bien que la boulangerie soit petite, elle a fait du pain pour tout le village pendant quarante ans.
   es: Aunque la panadería sea pequeña, ha hecho pan para todo el pueblo durante cuarenta años.
+  it: Benché la panetteria sia piccola, ha fatto pane per tutto il paese per quarant'anni.
 - Chaque matin, il sentait la farine avant même de se réveiller.
   es: Cada mañana olía a harina incluso antes de despertarse.
+  it: Ogni mattina odorava di farina prima ancora di svegliarsi.
 - C'est la phrase que je préfère, et peut-être la plus juste.
   es: Es la frase que más me gusta, y quizá la más justa.
+  it: È la frase che preferisco, e forse la più giusta.
 
 ex2:
 - Tu descendais au fournil [avant] que le village se réveille.
   es: Bajabas al obrador antes de que se despertara el pueblo.
+  it: Scendevi in laboratorio prima che il paese si svegliasse.
 - Ces dernières années, tu n'as presque plus [pétri].
   es: En estos últimos años casi no has amasado.
+  it: In questi ultimi anni non hai quasi più impastato.
 - Tu étais sérieux, mais tu riais de tout, [surtout] de toi-même.
   es: Eras serio, pero te reías de todo, sobre todo de ti mismo.
+  it: Eri serio, ma ridevi di tutto, soprattutto di te stesso.
 - Il y a quelques mois [encore], tu me demandais de te raconter ce qui se passait au village.
   es: Hace unos meses todavía me pedías que te contara lo que pasaba en el pueblo.
+  it: Ancora pochi mesi fa mi chiedevi di raccontarti quello che succedeva al paese.
 - Tu écoutais les histoires en mangeant ton croissant, et tu ajoutais [toujours] un détail qui n'était pas vrai.
   es: Escuchabas las historias mientras te comías el cruasán, y siempre añadías un detalle que no era verdad.
+  it: Ascoltavi le storie mentre mangiavi il croissant, e aggiungevi sempre un dettaglio che non era vero.
 
 tasks:
 - Mesdames et messieurs, ma grand-mère Odette n'aimait pas les discours, mais elle en faisait un chaque dimanche, à table, pour nous rappeler de manger lentement. Elle cuisinait en chantant, et elle chantait faux, ce qui la rendait encore plus heureuse. Quand l'un de nous pleurait, elle s'asseyait à côté, sans rien dire, jusqu'à ce que ça passe. Un hiver, elle a perdu son chat, et elle a pleuré avec nous, sans honte. Elle est partie un matin de gel, pendant que la soupe chauffait. Nous avons mangé cette soupe en silence, et elle aurait dit qu'elle était bien trop salée. Merci d'avoir été la nôtre.
   task.es: Escribe en francés un elogio fúnebre breve de alguien a quien admiras, de unas 120 palabras: una anécdota concreta, el imperfecto de costumbre, tacto con la muerte y una frase de cierre.
+  task.it: Scrivi in francese un breve elogio funebre di qualcuno che ammiri, di circa centoventi parole: un aneddoto concreto, l'imperfetto dell'abitudine, tatto nel parlare della morte e una frase di chiusura.
   rubric.es: Hay una anécdota concreta; el imperfecto de costumbre aparece varias veces; el tono es delicado y no describe la muerte con detalle; el texto termina con una frase de cierre; el francés es natural y del registro de un discurso.
+  rubric.it: C'è un aneddoto concreto; l'imperfetto dell'abitudine compare più volte; il tono è delicato e non descrive la morte nei dettagli; il testo finisce con una frase di chiusura; il francese è naturale e del registro di un discorso.
 
 == 87 C2
 numeral: Quatre-vingt-septième leçon
