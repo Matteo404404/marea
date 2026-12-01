@@ -17,7 +17,11 @@ Each language has three courses, studied one after the other:
 
 A course is written for the speakers of one language at a time (`bases:` in
 its files): English is written first for Italian speakers; Spanish is
-written for English speakers.
+written for English speakers. When a language already has its lessons for one
+base, a new base is added to the same lessons without new dialogues: the
+translations, figured pronunciation, notes, sounds, culture notes and the book
+are written afresh for the new reader, who has different traps and false
+friends, and the dialogue stays the same.
 
 What follows was checked against the books themselves (Lo Spagnolo, German
 with ease, Espagnol perfectionnement, Perfectionnement Allemand): their

@@ -1,4 +1,4 @@
-# Pronunciación figurada del francés
+# Pronunciación figurada del francés · Pronuncia figurata del francese
 
 ## Para hispanohablantes (Spanish readers)
 
@@ -166,3 +166,186 @@ p, t). Las dobles se dicen simples. **k** es siempre el sonido de «casa».
   palabra siguiente.
 - Cada grupo de palabras se dice de un tirón, como una sola palabra larga:
   il y a → il ya.
+
+## Per chi parla italiano (Italian readers)
+
+Sotto ogni frase del dialogo c'è la riga 🔈: il francese scritto come lo
+leggerebbe un italiano. È il francese standard della Francia, quello di
+Parigi, a velocità di conversazione. Il francese non si legge come si
+scrive: molte lettere finali non si pronunciano, due o tre lettere insieme
+danno un solo suono e ci sono vocali che l'italiano non ha. La pronuncia
+figurata scrive ogni suono sempre allo stesso modo, con le lettere
+dell'italiano e pochi segni in più (ë, ü, ø, œ, O, ⁿ, ‣, ‿, ž), come nei
+manuali di francese per italiani; qui sotto trovi come si leggono. Nelle
+lezioni 1–28 è data per tutta la frase, poi solo per le parole nuove
+(… ga‣r …).
+
+### L'accento: sull'ultima sillaba
+
+La sillaba in grassetto è quella su cui cade la voce, in ogni parola di due
+o più sillabe: ma*dam* (madame), ka*fe* (café), par*doⁿ* (pardon). In
+francese è sempre l'ultima sillaba che si pronuncia, mai la penultima come
+nella maggior parte delle parole italiane: madame si dice ma*dam*, non
+«màdame», e minute si dice mi*nüt*, con la voce sull'ultima sillaba. Dentro
+la frase l'accento si appoggia soprattutto sull'ultima parola del gruppo; le
+altre sillabe sono regolari, senza colpi. Gli accenti scritti (é, è, ê, à,
+ù) non segnano la sillaba accentata come in città o perché: cambiano il
+suono della vocale o distinguono parole (a / à, ou / où). In été → e*te* la
+prima é non porta la voce.
+
+### Le lettere che non si pronunciano
+
+- Quasi tutte le consonanti finali sono mute: vous → vu, plaît → plè,
+  trois → trua, croissant → krua*ssaⁿ*. Di solito si sentono la c, la r, la
+  f e la l finali (avec → a*vèk*, bonjour → boⁿ*žu‣r*, neuf → nœf, hôtel →
+  o*tèl*), ma non la r dei verbi in -er (manger → maⁿ*že*).
+- La e finale non si pronuncia: madame → ma*dam*, rouge → ru‣ž. Nemmeno le
+  desinenze -es e la -ent dei verbi: ils parlent → il parl.
+- La s del plurale non si sente: croissant e croissants si dicono uguali
+  (krua*ssaⁿ*); il plurale si sente nell'articolo: le → lë, les → le.
+- La h non si pronuncia mai, come in italiano: hôtel → o*tèl*, homme → Om.
+- Una consonante finale che si pronuncia si dice netta, senza la vocale
+  d'appoggio che in italiano viene spontanea: avec è a*vèk*, non «avècche».
+
+### Le vocali
+
+| Lettere | Nella riga 🔈 | Come si dice | Esempio |
+|---|---|---|---|
+| a, à, â | a | come in «casa» | madame → ma*dam* |
+| é, -er, -ez, et | e | e chiusa, come in «sera» | café → ka*fe*, été → e*te* |
+| è, ê, ai, ei, e davanti a consonante | è | e aperta, come in «bello» | mère → mè‣r, lait → lè, merci → mèr*si* |
+| e in sillaba aperta (je, le, petit) | ë | la e muta: vedi sotto | le → lë, petit → pë*ti* |
+| i, y | i | come in «vino» | si → si, taxi → tak*si* |
+| o finale, au, eau, ô | o | o chiusa, come in «nome» | chaud → scio, beau → bo, rose → ro‣z |
+| o davanti a consonante | O | o aperta, come in «porta» | pomme → pOm, homme → Om |
+| ou | u | come in «luna» | vous → vu, jour → žu‣r |
+| u, û | ü ★ | vedi sotto | rue → rü, une → ün |
+| eu, œu in fine di sillaba | ø ★ | vedi sotto | deux → dø |
+| eu, œu davanti a consonante | œ ★ | vedi sotto | heure → œ‣r, peur → pœ‣r |
+| oi | ua | come in «quando» | trois → trua, voilà → vua*la* |
+
+Come in italiano, la e e la o sono chiuse o aperte, e in francese la
+differenza cambia il senso: les → le (i, le) ma lait → lè (latte). Se nella
+tua pronuncia la e di sera e quella di bello suonano uguali, qui tienile
+distinte. La O maiuscola segna solo una o aperta: la riga 🔈 è sempre in
+minuscolo e la O non indica l'inizio di nulla.
+
+### La e muta (ë)
+
+- La **ë** è una vocale breve e neutra, con le labbra un po' arrotondate,
+  tra la e e la o: le → lë, de → dë, je → žë, monsieur → më*ssyø*. Non è una
+  e italiana: non aprirla e non allungarla. Somiglia alla vocale finale
+  indistinta di molti dialetti del Sud, ma con le labbra più tonde.
+- Spesso sparisce nel parlato, e allora non si scrive: samedi → sam*di*,
+  appeler → a*ple*.
+- **(ë)** alla fine: dopo una consonante seguita da r o da l, la voce lascia
+  un soffio di ë appena udibile: quatre → katr(ë), table → tabl(ë).
+  Davanti a una vocale sparisce del tutto.
+
+### Le vocali che l'italiano non ha (★)
+
+- **ü**: metti le labbra come per una u, molto tonde e spinte in avanti, e
+  di' una i senza muoverle: rue → rü, tu → tü. È la u di molti dialetti del
+  Nord, come il lombardo e il piemontese. Distingui bene vu (visto) → vü e
+  vous (voi, Lei) → vu.
+- **ø**: labbra come per la o, lingua come per la e: deux → dø, peu → pø.
+- **œ**: lo stesso con la bocca più aperta (labbra di O, lingua di è):
+  heure → œ‣r, sœur → sœ‣r.
+
+### Le vocali nasali
+
+Il segno **ⁿ** dopo una vocale vuol dire che l'aria esce insieme dalla bocca
+e dal naso: la n non si pronuncia e la lingua non tocca il palato. Non è la
+vocale italiana seguita da n, come in «canto», dove la n si sente: in
+francese la n sparisce dentro la vocale. Sono quattro:
+
+| Lettere | Nella riga 🔈 | Come si dice | Esempio |
+|---|---|---|---|
+| an, am, en, em | aⁿ | a nasale | temps → taⁿ, enfant → aⁿ*faⁿ* |
+| in, im, ain, ein, (i)en | èⁿ | è nasale | pain → pèⁿ, vin → vèⁿ, bien → byèⁿ |
+| on, om | oⁿ | o nasale | bon → boⁿ, pardon → par*doⁿ* |
+| un, um | œⁿ | œ nasale; a Parigi molti la dicono come èⁿ | un → œⁿ, lundi → lœⁿ*di* |
+
+Davanti a una vocale, o con la n o la m doppie, la nasale non c'è e la n si
+pronuncia: bon → boⁿ ma bonne → bOn; un → œⁿ ma une → ün.
+
+### Le vocali lunghe (‣)
+
+Il segno **‣** dopo una vocale vuol dire che si allunga un poco. Si scrive
+solo nell'ultima sillaba: davanti a una r, z, ž o v finali (mère → mè‣r,
+chose → scio‣z, rouge → ru‣ž), nella o e nella ø davanti a una consonante
+finale (rose → ro‣z), e nelle vocali con l'accento circonflesso (fenêtre →
+fë*nè‣tr*(ë)). Allunga senza cambiare il suono.
+
+### Le semivocali
+
+| Lettere | Nella riga 🔈 | Come si dice | Esempio |
+|---|---|---|---|
+| i, y davanti a vocale; il, ill | y | come la i di «ieri» o di «mai» | monsieur → më*ssyø*, travail → tra*vay*, fille → fiy |
+| ou davanti a vocale | u | come la u di «uomo» | oui → ui |
+| u davanti a vocale | ü | la ü francese, che scivola verso la vocale | huit → üit, suis → süi |
+
+Due vocali di seguito nella riga 🔈 (ui, ua, üi) si dicono in una sola
+sillaba, come in «guida» o «quando».
+
+### Le consonanti
+
+Le consonanti che non sono qui si leggono come in italiano (b, d, f, l, m,
+n, p, t, v). Le doppie si dicono semplici, senza allungarle come in
+italiano: pomme → pOm, belle → bèl. **k** è sempre il suono di «casa».
+
+| Lettere | Nella riga 🔈 | Come si dice | Esempio |
+|---|---|---|---|
+| c, qu, k; c + a, o, u | k | sempre dura, come in «casa» | quatre → katr(ë), café → ka*fe* |
+| c + e, i; ç; s iniziale, ss | s | s sorda, come in «sole» | merci → mèr*si*, garçon → gar*soⁿ* |
+| s sorda tra due vocali | ss | la stessa s sorda, scritta doppia perché una s sola tra vocali si leggerebbe come in «rosa»; non è una consonante lunga | dessert → dè*ssè‣r*, croissant → krua*ssaⁿ* |
+| s tra vocali; z | z ★ | vedi sotto | maison → mè*zoⁿ*, zéro → ze*ro* |
+| ch | sc, sci, sc' ★ | vedi sotto | chez → sce, chose → scio‣z, douche → dusc' |
+| j; g + e, i | ž ★ | vedi sotto | bonjour → boⁿ*žu‣r*, gentil → žaⁿ*ti* |
+| g + a, o, u | g | come in «gatto» | garçon → gar*soⁿ* |
+| gu + e, i; g di guide | gh | come in «ghiro»: la u non si sente | guide → ghid, baguette → ba*ghèt* |
+| gn | gn | come in «bagno» | montagne → moⁿ*tagn*, gagner → ga*gne* |
+| gl | gl, ghl | sempre g + l, mai come in «figli»; davanti a i si scrive ghl | anglais → aⁿ*glè*, église → e*ghli‣z* |
+| r, rr | r ★ | vedi sotto | Paris → pa*ri*, rouge → ru‣ž |
+| x | ks, gz | come in «taxi», o con la voce | taxi → tak*si*, examen → ègza*mèⁿ* |
+| h | — | non si pronuncia mai | hôtel → o*tèl* |
+
+### I suoni delle consonanti (★)
+
+- **z**: una s sonora, come in «sbaglio» o «smalto», o in «rosa» detta al
+  Nord; mai la z di «zio» o di «zero». Cambia il senso: poisson →
+  pua*ssoⁿ* (pesce), poison → pua*zoⁿ* (veleno); dessert → dè*ssè‣r*
+  (dolce), désert → de*zè‣r* (deserto).
+- **sc, sci, sc'**: il suono di «scena», «sciarpa», «pesce»: sc davanti a
+  e, i (chez → sce), sci davanti alle altre vocali (chose → scio‣z,
+  enchanté → aⁿsciaⁿ*te*), sc' dove non segue una vocale (douche → dusc').
+  L'apostrofo segna solo il suono dolce: non c'è nessuna vocale dopo.
+- **ž**: lo stesso suono di sc, ma con la voce: la g di «garage» e la j di
+  «abat-jour», parole francesi che l'italiano usa già. Mai la g di
+  «giorno», che comincia con un piccolo colpo di d: jour è žu‣r, non
+  «giur».
+- **r**: si dice in fondo alla bocca, in gola, come un leggero gargarismo
+  con la voce; mai con la punta della lingua, né semplice né doppia. È la r
+  che in Italia si chiama «r moscia» o «alla francese».
+
+### La liaison e l'elisione
+
+- **‿** (liaison): una consonante finale muta torna a sentirsi quando la
+  parola seguente comincia con una vocale o con una h muta, e si lega a
+  essa: nous avons → nuz‿a*voⁿ*, les enfants → lez‿aⁿ*faⁿ*, c'est à droite →
+  sèt‿a druat.
+- La s, la x e la z della liaison suonano z: deux heures → døz‿œ‣r, six
+  euros → siz‿ø*ro*. La d suona t (grand homme → graⁿt‿Om), la f di neuf
+  suona v (neuf heures → nœv‿œ‣r).
+- Dopo una vocale nasale, ‿ vuol dire che la n si sente e si lega: un ami →
+  œⁿ‿a*mi*. Con bon, la vocale smette di essere nasale: bon ami →
+  bOn‿a*mi*.
+- Non c'è liaison dopo et (et elle → e èl) né davanti a una h aspirata, che
+  non si pronuncia ma impedisce il legamento: les héros → le e*ro*.
+- L'elisione è come quella dell'italiano (l'amico), ma obbligatoria e più
+  estesa: le, la, je, ne, de, que, ce perdono la vocale davanti a un'altra
+  vocale o a una h muta e si scrivono con l'apostrofo (l'hôtel, j'habite,
+  c'est, d'accord → da*kO‣r*); la riga 🔈 le scrive attaccate alla parola
+  che segue (j'habite → ža*bit*).
+- Ogni gruppo di parole si dice tutto d'un fiato, come una sola parola
+  lunga: il y a → il ya.

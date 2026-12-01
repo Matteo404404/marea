@@ -15,7 +15,19 @@ part is for is explained in `METHOD.md`.
 - `bases: it` the learners' languages the course is written for. Without it,
   a built-in course gives Italian, English and Spanish (the Spanish course
   Italian and English).
-- `name:` and `name.it:`, `name.en:`... the course's name.
+- `name:` and `name.it:`, `name.en:`... the course's name. Every base the
+  course gains needs its `name.X:` line (a reader without one sees the English
+  name).
+
+A built-in course is one course per language and stage, however many bases it
+has. A new base is added to the same lessons: `title.X`, `numeral.pron.X`,
+`X:` and `pron.X` under dialogue lines, `sounds.X`, `notes.X`, `X:` under
+ex1 and ex2, `culture.X`, `aside.X`, `task.X` and `rubric.X` (Mastery), and a
+book `appendix-<stage>.X.txt`. Only the first file of a stage supplies its
+`bases:` line; the app reports a later file whose line differs, so change the
+line in every file of the stage at once, and only when the whole stage has the
+new base (`--check` requires `title.X`, `notes.X`, the translations and, in
+Foundation 1–28, `pron.X` for every base the header lists).
 
 A built-in course is split by level: `es/foundation-a1.txt`,
 `es/foundation-a2.txt`, ... `es/mastery-c2.txt`, each starting with the same

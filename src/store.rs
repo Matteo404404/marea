@@ -71,6 +71,10 @@ pub fn builtin_courses() -> (Vec<Course>, Vec<String>) {
         };
         match out.iter_mut().find(|o| o.lang == c.lang && o.stage == c.stage) {
             Some(o) => {
+                // Only the first file's header counts, so a stage's files must agree.
+                if o.bases != c.bases {
+                    problems.push(format!("built-in {file}: bases: line differs from the stage's first file"));
+                }
                 for l in c.lessons {
                     if o.lessons.iter().any(|x| x.number == l.number) {
                         problems.push(format!("built-in {file}: lesson {} is already in another file", l.number));

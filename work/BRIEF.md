@@ -284,6 +284,31 @@ English). The learner is C1 and becoming C2.
 - Files: `work/<lang>/mastery/NNN.txt`; the checks below apply with
   `mastery` in place of `foundation`.
 
+## Adding a base to an existing course
+
+When the target language already has its lessons for one base, a new reader
+(Italian for French now, English later) gets no new dialogues. The task gives
+the lessons copied to `work/<lang>/<base>/<stage>/NNN.txt` with
+`bases: <old> <new>`; you add the new base's lines to each (the list is in
+content/FORMAT.md) and nothing else.
+
+- Never change the dialogue, the exercises' target sentences, the first base's
+  lines, numbers, titles in the target language or `voices:`. If a target line
+  was written for the first base's readers (spoken in Spanish, a joke that needs
+  Spanish), do not edit it: quote it in the report, and it changes for every
+  base at once after review.
+- Everything around the dialogue is an adaptation, not a translation of the
+  first base's side. Do not open the first base's notes to render them.
+  Rethink the notes for this reader's traps and false friends and check each
+  claim. Compare the sounds with this reader's own sounds. Compare the culture
+  with this reader's country. Leave out any remark that only makes sense for
+  the first base (cognates, spellings or sounds the first base shares with the
+  target).
+- Translations (`X:` under lines) are your own natural rendering of the target
+  line, not copied from the other base. Figured pronunciation follows
+  content/<lang>/pronunciation.md for this reader.
+- Every other check below applies as it does for a new lesson.
+
 ## Checks, for every lesson file
 
 - Each lesson in its own file `work/<lang>/foundation/NNN.txt` (three digits),
