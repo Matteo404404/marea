@@ -1,7 +1,8 @@
 //! Find your level: a short test of reading, listening, writing and speaking
-//! built from the language's own lessons. It goes up from A1, stops at the
-//! first level not passed, and starts the learner at the lesson that fits;
-//! the lessons before it are marked as placed (passed by, not studied).
+//! built from the language's own lessons. It starts at the middle level, goes
+//! up after a pass and down after a fail until it finds the boundary, and
+//! starts the learner at the lesson that fits; the lessons before it are
+//! marked as placed (passed by, not studied).
 
 use std::collections::HashSet;
 use std::time::{SystemTime, UNIX_EPOCH};
@@ -12,17 +13,19 @@ use crate::app::{App, Screen};
 use crate::audio::Player;
 use crate::i18n::{tr, trf};
 use crate::model::{Course, Item, Lesson, Level, lang_name};
-use crate::practice::{Verdict, compare, fold};
+use crate::practice::{Verdict, Word, compare, fold, tokens};
 use crate::store::{LevelTest, day_key, today};
 use crate::theme::{self, ACCENT, ACCENT_SOFT, BAD, GOOD, INK, LINE, caps, medium, muted};
 
 use crate::speech;
 
-/// Items per skill and level: six to eight a level, the whole test within
-/// about ten minutes.
-const PER_SKILL: usize = 2;
+/// Questions a level holds, shared among the skills; most levels are decided
+/// before the last one.
+const PER_LEVEL: usize = 12;
 /// A level is passed with this share of the items that counted.
 const PASS: f32 = 0.7;
+/// The most answers a test asks, however the levels go.
+pub const MOST: usize = 40;
 
 #[derive(Clone, Copy, PartialEq, Eq, Debug)]
 pub enum Skill {
@@ -85,6 +88,8 @@ pub enum Kind {
     Choice { text: String, options: Vec<String>, answer: usize },
     /// An exercise 2 sentence and its missing words.
     Blank(Item),
+    /// A line heard, to be written down.
+    Dictation(String),
     /// A line to say aloud.
     Say(Item),
 }
@@ -93,9 +98,13 @@ pub enum Kind {
 pub struct Question {
     pub skill: Skill,
     pub kind: Kind,
+    /// The lesson it comes from: (course index, lesson number); the
+    /// calibration tests read it.
+    #[cfg_attr(not(test), allow(dead_code))]
+    pub from: (usize, u32),
 }
 
-/// The test: questions level by level, asked until a level is not passed.
+/// The test: questions level by level, from the middle level up or down.
 pub struct Test {
     pub levels: Vec<Level>,
     questions: Vec<Vec<Question>>,
@@ -104,6 +113,8 @@ pub struct Test {
     pub at: usize,
     /// Each answered question's skill and score, by level; None: it did not count.
     scores: Vec<Vec<(Skill, Option<f32>)>>,
+    /// Each level's outcome once asked: passed or not.
+    result: Vec<Option<bool>>,
     /// Skills that do not count: listening without a voice, speaking without
     /// the speech module.
     pub off: Vec<Skill>,
@@ -119,22 +130,31 @@ impl Test {
         let questions: Vec<Vec<Question>> = levels
             .iter()
             .map(|&level| {
-                let lessons: Vec<&Lesson> = bands
+                let lessons: Vec<(usize, &Lesson)> = bands
                     .iter()
                     .filter(|b| b.level == level)
-                    .flat_map(|b| courses[b.course].lessons.iter().filter(move |l| !l.revision && (b.from..=b.to).contains(&l.number)))
+                    .flat_map(|b| {
+                        courses[b.course]
+                            .lessons
+                            .iter()
+                            .filter(move |l| !l.revision && (b.from..=b.to).contains(&l.number))
+                            .map(move |l| (b.course, l))
+                    })
                     .collect();
-                level_questions(&lessons, base, &mut rng, speaking)
+                level_questions(&lessons, level, base, &mut rng, speaking)
             })
             .collect();
+        let n = levels.len();
         let mut test = Test {
-            scores: vec![Vec::new(); levels.len()],
+            scores: vec![Vec::new(); n],
+            result: vec![None; n],
             levels,
             questions,
-            level: 0,
+            // The middle level (B1 of A1–C2): the walk up or down from there is short either way.
+            level: n.saturating_sub(1) / 2,
             at: 0,
             off: if speaking { Vec::new() } else { vec![Skill::Speaking] },
-            done: false,
+            done: n == 0,
         };
         test.settle();
         test
@@ -170,8 +190,14 @@ impl Test {
         self.settle();
     }
 
-    /// Passes over questions that do not count; at the end of a level, goes
-    /// up to the next one if it was passed, else ends the test.
+    /// The answers that counted so far.
+    pub fn asked(&self) -> usize {
+        self.scores.iter().flatten().filter(|(_, s)| s.is_some()).count()
+    }
+
+    /// Passes over questions that do not count; once a level is decided,
+    /// goes up after a pass or down after a fail, and ends the test at the
+    /// boundary: the level there already asked, or none there.
     fn settle(&mut self) {
         while !self.done {
             match self.current().map(|q| q.skill) {
@@ -179,36 +205,67 @@ impl Test {
                     self.scores[self.level].push((skill, None));
                     self.at += 1;
                 }
-                Some(_) => break,
-                None if self.scores.get(self.level).is_some_and(|s| passed(s)) && self.level + 1 < self.levels.len() => {
-                    self.level += 1;
-                    self.at = 0;
+                Some(_) if !self.decided() && self.asked() < MOST => break,
+                _ => {
+                    let pass = passed(&self.scores[self.level]);
+                    self.result[self.level] = Some(pass);
+                    let next = if pass { self.level + 1 } else { self.level.wrapping_sub(1) };
+                    if self.result.get(next) == Some(&None) && self.asked() < MOST {
+                        self.level = next;
+                        self.at = 0;
+                    } else {
+                        self.done = true;
+                    }
                 }
-                None => self.done = true,
             }
         }
     }
 
-    /// The highest level passed, with every level below it.
+    /// Whether the level's outcome no longer depends on the questions left.
+    fn decided(&self) -> bool {
+        let got: Vec<f32> = self.scores[self.level].iter().filter_map(|(_, s)| *s).collect();
+        let left = self.questions[self.level][self.at..].iter().filter(|q| !self.off.contains(&q.skill)).count();
+        let need = PASS * (got.len() + left) as f32 - 1e-4;
+        let got: f32 = got.iter().sum();
+        got >= need || got + (left as f32) < need
+    }
+
+    /// The highest level passed; the walk leaves none failed below it.
     pub fn reached(&self) -> Option<Level> {
-        self.reached_by(|_| true)
+        self.levels.iter().zip(&self.result).rev().find(|(_, r)| **r == Some(true)).map(|(l, _)| *l)
     }
 
-    /// The same for one skill; None when it never counted.
-    pub fn skill_reached(&self, skill: Skill) -> Option<Level> {
-        self.reached_by(|s| s == skill)
+    /// The share right at a level asked.
+    fn score(&self, level: Level) -> Option<f32> {
+        let i = self.levels.iter().position(|&l| l == level)?;
+        mean(self.scores[i].iter().filter_map(|(_, s)| *s))
     }
 
-    fn reached_by(&self, which: impl Fn(Skill) -> bool) -> Option<Level> {
-        let mut out = None;
-        for (i, scores) in self.scores.iter().enumerate() {
-            let mine: Vec<(Skill, Option<f32>)> = scores.iter().filter(|(s, _)| which(*s)).copied().collect();
-            if !passed(&mine) {
-                break;
-            }
-            out = Some(self.levels[i]);
+    /// The share right in one skill over the whole test; None when it never counted.
+    pub fn skill_score(&self, skill: Skill) -> Option<f32> {
+        mean(self.scores.iter().flatten().filter(|(s, _)| *s == skill).filter_map(|(_, s)| *s))
+    }
+
+    /// The skill that did worst, when the skills that counted did not all do the same.
+    pub fn weakest(&self) -> Option<Skill> {
+        let s: Vec<(Skill, f32)> = Skill::ALL.into_iter().filter_map(|k| Some((k, self.skill_score(k)?))).collect();
+        let low = s.iter().min_by(|a, b| a.1.total_cmp(&b.1))?;
+        s.iter().any(|x| x.1 > low.1).then_some(low.0)
+    }
+
+    /// The band the learner starts in: the first above the level passed, its
+    /// `from` a third of the way in (at the start of a week) when that level
+    /// was passed well and this one nearly.
+    pub fn start(&self, bands: &[Band]) -> Option<Band> {
+        let passed = self.reached();
+        let mut b = start_band(bands, passed)?;
+        let well = passed.and_then(|p| self.score(p)).is_some_and(|s| s >= 0.9);
+        if well && self.score(b.level).is_some_and(|s| (0.5..PASS).contains(&s)) {
+            let third = b.from + (b.to - b.from + 1) / 3;
+            // Lessons 7k+1 open a week, right after a revision lesson.
+            b.from = ((third + 2) / 7 * 7 + 1).clamp(b.from, b.to);
         }
-        out
+        Some(b)
     }
 
     /// What the voice will say in the listening questions.
@@ -218,11 +275,16 @@ impl Test {
             .flatten()
             .filter(|q| q.skill == Skill::Listening)
             .filter_map(|q| match &q.kind {
-                Kind::Choice { text, .. } => Some(text.clone()),
+                Kind::Choice { text, .. } | Kind::Dictation(text) => Some(text.clone()),
                 _ => None,
             })
             .collect()
     }
+}
+
+fn mean(v: impl Iterator<Item = f32>) -> Option<f32> {
+    let v: Vec<f32> = v.collect();
+    (!v.is_empty()).then(|| v.iter().sum::<f32>() / v.len() as f32)
 }
 
 /// At least `PASS` of the scores that counted (and some counted).
@@ -231,61 +293,88 @@ fn passed(scores: &[(Skill, Option<f32>)]) -> bool {
     !counted.is_empty() && counted.iter().sum::<f32>() >= PASS * counted.len() as f32 - 1e-4
 }
 
+/// A dialogue line with its meaning in the learner's language, its lesson
+/// and the meaning's words, folded, sorted and each once.
+type Line<'a> = (&'a Item, String, (usize, u32), Vec<String>);
+
 /// One level's questions from its lessons: reading and listening from the
-/// dialogues, writing from exercise 2, speaking from the dialogues.
-fn level_questions(lessons: &[&Lesson], base: &str, rng: &mut Rng, speaking: bool) -> Vec<Question> {
+/// dialogues (from B1 up, listening is a dictation), writing from exercise 2,
+/// speaking from the dialogues.
+fn level_questions(lessons: &[(usize, &Lesson)], level: Level, base: &str, rng: &mut Rng, speaking: bool) -> Vec<Question> {
     // Lines with their meaning in the learner's language, not too short to
     // tell apart, not too long for one screen.
-    let lines: Vec<(&Item, String)> = lessons
+    let lines: Vec<Line> = lessons
         .iter()
-        .flat_map(|l| &l.dialogue)
-        .filter_map(|it| {
+        .flat_map(|&(c, l)| l.dialogue.iter().map(move |it| (it, (c, l.number))))
+        .filter_map(|(it, from)| {
             let tr = clean(it.tr.get(base)?);
-            ((12..=140).contains(&it.plain().chars().count()) && !tr.is_empty()).then_some((it, tr))
+            ((12..=140).contains(&it.plain().chars().count()) && !tr.is_empty()).then(|| (it, tr.clone(), from, words(&tr)))
         })
         .collect();
     let mut order: Vec<usize> = (0..lines.len()).collect();
     rng.shuffle(&mut order);
     let mut order = order.into_iter();
-    let mut out = Vec::new();
-    for skill in [Skill::Reading, Skill::Listening] {
-        for _ in 0..PER_SKILL {
-            if let Some(kind) = order.by_ref().find_map(|i| choice(&lines, i, rng)) {
-                out.push(Question { skill, kind });
-            }
-        }
-    }
-    let mut blanks: Vec<&Item> = lessons
+    let per = PER_LEVEL.div_ceil(if speaking { 4 } else { 3 });
+    let short = |i: &usize| lines[*i].0.plain().chars().count() <= 80;
+    let ask = |skill, kind, i: usize| Question { skill, kind, from: lines[i].2 };
+    let mut chosen = |skill, order: &mut std::vec::IntoIter<usize>| -> Vec<Question> {
+        order.filter_map(|i| choice(&lines, i, rng).map(|kind| ask(skill, kind, i))).take(per).collect()
+    };
+    let reading = chosen(Skill::Reading, &mut order);
+    let listening = if level >= Level::B1 {
+        order.by_ref().filter(short).take(per).map(|i| ask(Skill::Listening, Kind::Dictation(lines[i].0.plain()), i)).collect()
+    } else {
+        chosen(Skill::Listening, &mut order)
+    };
+    let mut blanks: Vec<(&Item, (usize, u32))> = lessons
         .iter()
-        .flat_map(|l| &l.ex2)
-        .filter(|it| it.tr.contains_key(base) && (1..=3).contains(&it.blanks().len()))
+        .flat_map(|&(c, l)| l.ex2.iter().map(move |it| (it, (c, l.number))))
+        .filter(|(it, _)| it.tr.contains_key(base) && (1..=3).contains(&it.blanks().len()))
         .collect();
     rng.shuffle(&mut blanks);
-    out.extend(blanks.into_iter().take(PER_SKILL).map(|it| Question {
-        skill: Skill::Writing,
-        kind: Kind::Blank(it.clone()),
-    }));
-    if speaking {
-        out.extend(order.filter(|&i| lines[i].0.plain().chars().count() <= 80).take(PER_SKILL).map(|i| Question {
-            skill: Skill::Speaking,
-            kind: Kind::Say(lines[i].0.clone()),
-        }));
+    let writing: Vec<Question> = blanks
+        .into_iter()
+        .take(per)
+        .map(|(it, from)| Question { skill: Skill::Writing, kind: Kind::Blank(it.clone()), from })
+        .collect();
+    let saying: Vec<Question> = if speaking {
+        order.filter(short).take(per).map(|i| ask(Skill::Speaking, Kind::Say(lines[i].0.clone()), i)).collect()
+    } else {
+        Vec::new()
+    };
+    // The skills take turns, so a level decided early has heard from each.
+    let mut groups = [reading, listening, writing, saying].map(Vec::into_iter);
+    let mut out = Vec::new();
+    loop {
+        let before = out.len();
+        for g in &mut groups {
+            out.extend(g.next());
+        }
+        if out.len() == before {
+            return out;
+        }
     }
-    out
 }
 
-/// Line `i` and its meaning among three others of about its length.
-fn choice(lines: &[(&Item, String)], i: usize, rng: &mut Rng) -> Option<Kind> {
-    let (item, answer) = &lines[i];
-    let mut seen = HashSet::from([fold(answer)]);
-    let mut others: Vec<&String> = lines.iter().map(|(_, t)| t).filter(|t| seen.insert(fold(t))).collect();
-    others.sort_by_key(|t| t.chars().count().abs_diff(answer.chars().count()));
-    others.truncate(8);
+/// Line `i` and its meaning among three others of the level: those sharing
+/// the most words with it, so that they are plausible, then those of about
+/// its length.
+fn choice(lines: &[Line], i: usize, rng: &mut Rng) -> Option<Kind> {
+    let (item, answer, _, words) = &lines[i];
+    let mut seen = HashSet::from([words]);
+    let mut others: Vec<(usize, usize, &String)> = lines
+        .iter()
+        .filter(|l| seen.insert(&l.3))
+        .map(|(_, t, _, w)| {
+            let shared = w.iter().filter(|x| words.binary_search(x).is_ok()).count();
+            (shared, t.chars().count().abs_diff(answer.chars().count()), t)
+        })
+        .collect();
     if others.len() < 3 {
         return None;
     }
-    rng.shuffle(&mut others);
-    let mut options: Vec<String> = others[..3].iter().map(|t| t.to_string()).collect();
+    others.sort_by_key(|&(shared, diff, _)| (std::cmp::Reverse(shared), diff));
+    let mut options: Vec<String> = others[..3].iter().map(|o| o.2.clone()).collect();
     let at = rng.below(4);
     options.insert(at, answer.clone());
     Some(Kind::Choice {
@@ -293,6 +382,13 @@ fn choice(lines: &[(&Item, String)], i: usize, rng: &mut Rng) -> Option<Kind> {
         options,
         answer: at,
     })
+}
+
+fn words(t: &str) -> Vec<String> {
+    let mut w = tokens(&fold(t));
+    w.sort();
+    w.dedup();
+    w
 }
 
 /// A translation without its literal sense in brackets and the [ ] around
@@ -326,6 +422,30 @@ fn blank_score(item: &Item, typed: &[String]) -> f32 {
         })
         .sum();
     sum / blanks.len().max(1) as f32
+}
+
+/// What to do more of when `skill` is the weakest.
+fn advice(skill: Skill) -> &'static str {
+    match skill {
+        Skill::Reading => tr("To read better: read each lesson's notes and pronunciation observations."),
+        Skill::Listening => tr("To hear better: play each lesson's whole dialogue, eyes off the text, before reading it."),
+        Skill::Writing => tr("To write better: do exercise 2 by typing the missing words, then check them."),
+        Skill::Speaking => tr("To speak better: after each lesson, use Check your pronunciation and say every sentence aloud."),
+    }
+}
+
+/// A dictation: right 1, right but for accents half, else half the share of
+/// the words right, so a near miss never beats a missing accent.
+fn dictation_score(typed: &str, line: &str) -> f32 {
+    let c = compare(typed, line);
+    match c.verdict {
+        Verdict::Right => 1.0,
+        Verdict::Accents => 0.5,
+        Verdict::Wrong => {
+            let right = c.words.iter().filter(|(_, w)| *w != Word::Missing).count();
+            0.5 * right as f32 / (c.words.len() + c.extra.len()).max(1) as f32
+        }
+    }
 }
 
 /// A small random generator (xorshift): the test's lines change from one
@@ -578,7 +698,7 @@ impl App {
             card(
                 ui,
                 tr("Find your level"),
-                tr("About ten minutes of reading, listening, writing and speaking, from A1 up. It stops at the first level that is too hard, and you start at the lesson that fits."),
+                tr("About ten minutes of reading, listening, writing and speaking. It starts in the middle, moves up or down with your answers, and you start at the lesson that fits."),
                 theme::primary(tr("Find your level")),
             )
         };
@@ -621,6 +741,7 @@ impl App {
         let (k, n) = test.progress();
         let at = (test.level, test.at);
         let levels = test.levels.clone();
+        let results = test.result.clone();
         let mut act = Act::None;
 
         ui.horizontal(|ui| {
@@ -633,10 +754,10 @@ impl App {
         });
         ui.horizontal(|ui| {
             for (i, l) in levels.iter().enumerate() {
-                let color = match i.cmp(&at.0) {
-                    std::cmp::Ordering::Less => GOOD(),
-                    std::cmp::Ordering::Equal => l.color(),
-                    std::cmp::Ordering::Greater => LINE(),
+                let color = match results[i] {
+                    Some(true) => GOOD(),
+                    _ if i == at.0 => l.color(),
+                    _ => LINE(),
                 };
                 theme::badge(ui, l.name(), color);
             }
@@ -650,33 +771,39 @@ impl App {
         let mut score = None;
         theme::card().inner_margin(22).show(ui, |ui| {
             ui.set_width(ui.available_width());
+            let heard = match &q.kind {
+                Kind::Dictation(text) => Some((tr("Listen, then write what you hear."), text)),
+                Kind::Choice { text, .. } if q.skill == Skill::Listening => Some((tr("Listen, then choose what it means."), text)),
+                _ => None,
+            };
+            if let Some((ask, text)) = heard {
+                ui.label(medium(ask).size(17.0));
+                if !Player::available() {
+                    ui.label(RichText::new(tr("No player found: install mpv to hear audio")).color(BAD()));
+                } else if !self.voices.ready(&lang) {
+                    ui.label(muted(tr("The listening questions need the voice of this language.")).size(14.5));
+                    self.get_voice(ui, &lang);
+                } else {
+                    if st.played != Some(at) {
+                        st.played = Some(at);
+                        self.play_seq("level-test", &lang, vec![text.clone()], 0, true);
+                    }
+                    let playing = self.current("level-test").is_some();
+                    ui.horizontal(|ui| {
+                        let glyph = if playing { theme::Icon::Speaker } else { theme::Icon::Play };
+                        if theme::round_button(ui, glyph, 46.0, ACCENT()).on_hover_text(tr("Listen again")).clicked() {
+                            self.play_seq("level-test", &lang, vec![text.clone()], 0, true);
+                        }
+                        ui.label(muted(if playing { tr("listen…") } else { tr("Listen again") }));
+                    });
+                }
+                if no_sound && ui.add(theme::secondary(tr("Skip the listening questions"))).clicked() {
+                    act = Act::SkipListening;
+                }
+            }
             match &q.kind {
                 Kind::Choice { text, options, answer } => {
-                    if q.skill == Skill::Listening {
-                        ui.label(medium(tr("Listen, then choose what it means.")).size(17.0));
-                        if !Player::available() {
-                            ui.label(RichText::new(tr("No player found: install mpv to hear audio")).color(BAD()));
-                        } else if !self.voices.ready(&lang) {
-                            ui.label(muted(tr("The listening questions need the voice of this language.")).size(14.5));
-                            self.get_voice(ui, &lang);
-                        } else {
-                            if st.played != Some(at) {
-                                st.played = Some(at);
-                                self.play_seq("level-test", &lang, vec![text.clone()], 0, true);
-                            }
-                            let playing = self.current("level-test").is_some();
-                            ui.horizontal(|ui| {
-                                let glyph = if playing { theme::Icon::Speaker } else { theme::Icon::Play };
-                                if theme::round_button(ui, glyph, 46.0, ACCENT()).on_hover_text(tr("Listen again")).clicked() {
-                                    self.play_seq("level-test", &lang, vec![text.clone()], 0, true);
-                                }
-                                ui.label(muted(if playing { tr("listen…") } else { tr("Listen again") }));
-                            });
-                        }
-                        if no_sound && ui.add(theme::secondary(tr("Skip the listening questions"))).clicked() {
-                            act = Act::SkipListening;
-                        }
-                    } else {
+                    if q.skill != Skill::Listening {
                         ui.label(medium(tr("What does it mean?")).size(17.0));
                         ui.label(RichText::new(text).size(22.0));
                     }
@@ -695,6 +822,23 @@ impl App {
                             }
                         }
                         score = st.choice.map(|c| if c == *answer { 1.0 } else { 0.0 });
+                    }
+                }
+                Kind::Dictation(text) => {
+                    if !no_sound {
+                        if st.typed.len() != 1 {
+                            st.typed = vec![String::new()];
+                        }
+                        ui.add_space(8.0);
+                        ui.add(
+                            egui::TextEdit::singleline(&mut st.typed[0])
+                                .desired_width(ui.available_width())
+                                .font(egui::FontId::proportional(18.0))
+                                .margin(egui::Margin::symmetric(8, 4)),
+                        );
+                        if !st.typed[0].trim().is_empty() {
+                            score = Some(dictation_score(&st.typed[0], text));
+                        }
                     }
                 }
                 Kind::Blank(item) => {
@@ -746,8 +890,8 @@ impl App {
         ui.add_space(10.0);
         if !no_sound {
             ui.horizontal(|ui| {
-                // A skipped question is one not known: it counts as wrong.
-                if ui.add(theme::ghost(tr("Skip this item"))).clicked() {
+                // A question not known counts as wrong.
+                if ui.add(theme::ghost(tr("I don't know"))).clicked() {
                     act = Act::Answer(0.0);
                 }
                 ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
@@ -765,7 +909,7 @@ impl App {
         let base = self.base();
         let Some(test) = st.test.as_ref() else { return Act::None };
         let level = test.reached();
-        let start = start_band(&self.level_bands(&st.lang), level).and_then(|b| self.band_start(b));
+        let start = test.start(&self.level_bands(&st.lang)).and_then(|b| self.band_start(b));
         let mut act = Act::None;
         ui.label(theme::display(tr("Find your level")).size(24.0));
         ui.add_space(6.0);
@@ -784,9 +928,12 @@ impl App {
             ui.add_space(6.0);
             let skills: Vec<String> = Skill::ALL
                 .iter()
-                .map(|&s| format!("{} {}", s.name(), test.skill_reached(s).map_or("—", |l| l.name())))
+                .filter_map(|&s| Some(format!("{} {:.0}%", s.name(), test.skill_score(s)? * 100.0)))
                 .collect();
             ui.label(medium(skills.join("   ·   ")).size(16.0));
+            if let Some(s) = test.weakest() {
+                ui.label(muted(advice(s)).size(14.5));
+            }
             if test.off.contains(&Skill::Speaking) && !speech::available(&st.lang) {
                 ui.label(muted(tr("Speaking is not part of the test yet: its questions were left out.")).size(13.5));
             }
@@ -902,54 +1049,161 @@ mod tests {
         assert_eq!(bands(&short, &[0, 1]).last().map(|b| (b.level, b.from)), Some((B1, 51)));
     }
 
+    /// The indices of a language's built-in courses written for `base`, in stage order.
+    fn courses_of(all: &[Course], lang: &str, base: &str) -> Vec<usize> {
+        let mut of: Vec<usize> = (0..all.len()).filter(|&i| all[i].lang == lang && all[i].speaks(base) && !all[i].lessons.is_empty()).collect();
+        of.sort_by_key(|&i| all[i].stage.map(|s| s as u8));
+        of
+    }
+
     #[test]
-    fn test_goes_up_until_a_level_is_not_passed() {
+    fn test_walks_from_the_middle_to_the_boundary() {
+        use Level::*;
         let all = vec![course(Stage::Foundation, 1..=100)];
         let b = bands(&all, &[0]);
-        let mut t = Test::new(&all, &b, "it", 7, false);
-        assert_eq!(t.levels, vec![Level::A1, Level::A2, Level::B1, Level::B2]);
-        assert_eq!(t.progress(), (1, 6), "two reading, two listening, two writing; no speaking yet");
-        // Every question comes from its level's lessons, none from a revision lesson.
-        for q in &t.questions[1] {
+        let t = Test::new(&all, &b, "it", 7, false);
+        assert_eq!(t.levels, vec![A1, A2, B1, B2]);
+        assert_eq!(t.levels[t.level], A2, "the middle of four");
+        assert_eq!(t.progress(), (1, 12));
+        // The skills take turns; every question comes from its level's lessons, none from a revision lesson.
+        let skills: Vec<Skill> = t.questions[1].iter().take(6).map(|q| q.skill).collect();
+        assert_eq!(skills, [Skill::Reading, Skill::Listening, Skill::Writing].repeat(2));
+        for q in t.questions[1].iter().chain(&t.questions[2]) {
             let text = match &q.kind {
                 Kind::Choice { text, options, answer } => {
                     assert_eq!(options.len(), 4);
                     assert!(!options[*answer].contains('('), "the literal sense is left out");
                     text.clone()
                 }
+                Kind::Dictation(text) => text.clone(),
                 Kind::Blank(it) | Kind::Say(it) => it.plain(),
             };
             let n: u32 = text.split_whitespace().find_map(|w| w.trim_end_matches('.').parse().ok().filter(|n| *n > 3)).unwrap();
-            assert!((26..=50).contains(&n) && n % 7 != 0, "{text}");
+            assert_eq!(q.from, (0, n));
+            assert!((26..=75).contains(&n) && n % 7 != 0, "{text}");
+            // Below B1 listening is a choice, from B1 a dictation.
+            if q.skill == Skill::Listening {
+                assert_eq!(matches!(q.kind, Kind::Dictation(_)), n > 50, "{text}");
+            }
         }
-        // A1 and A2 right, B1 at 4 out of 6 (67%): the test stops at B1.
-        let mut asked = 0;
-        while t.current().is_some() {
-            asked += 1;
-            t.answer(if t.level < 2 || t.at < 4 { 1.0 } else { 0.0 });
-        }
-        assert!(t.done);
-        assert_eq!(asked, 18, "three levels asked, B2 never");
-        assert_eq!(t.reached(), Some(Level::A2));
-        assert_eq!(t.skill_reached(Skill::Reading), Some(Level::B1));
-        assert_eq!(t.skill_reached(Skill::Writing), Some(Level::A2));
-        assert_eq!(t.skill_reached(Skill::Speaking), None);
 
-        // Without a voice, listening is left out and the rest decides.
-        let mut t = Test::new(&all, &b, "it", 9, false);
-        t.answer(1.0);
-        t.answer(1.0);
-        t.turn_off(Skill::Listening);
-        assert_eq!(t.current().map(|q| q.skill), Some(Skill::Writing));
-        t.answer(1.0);
-        t.answer(0.5);
-        assert_eq!((t.level, t.at), (1, 0), "3.5 of 4 counted: A1 passed");
-        assert_eq!(t.skill_reached(Skill::Listening), None);
-        // A level answered all wrong ends it.
+        // All right: A2, B1, B2 each decided after 9 of 12, and B2 is the top.
+        let mut t = Test::new(&all, &b, "it", 7, false);
+        while t.current().is_some() {
+            t.answer(1.0);
+        }
+        assert_eq!((t.reached(), t.asked()), (Some(B2), 27));
+        assert_eq!(t.start(&b).map(|b| b.from), Some(76), "the top: the last band");
+        // Nothing known: A2 then A1 fail after 4 each.
+        let mut t = Test::new(&all, &b, "it", 7, false);
         while t.current().is_some() {
             t.answer(0.0);
         }
-        assert_eq!(t.reached(), Some(Level::A1));
+        assert_eq!((t.reached(), t.asked()), (None, 8));
+        assert_eq!(t.start(&b).map(|b| b.from), Some(1));
+
+        // A2 right, B1 at two out of three (67%): B1 starts a third in, at a week's start.
+        let near = |pattern: &dyn Fn(usize) -> f32| {
+            let mut t = Test::new(&all, &b, "it", 3, false);
+            while t.current().is_some() {
+                let s = if t.level == 1 { 1.0 } else { pattern(t.at) };
+                t.answer(s);
+            }
+            (t.reached(), t.start(&b).map(|b| b.from))
+        };
+        assert_eq!(near(&|at| if at % 3 == 2 { 0.0 } else { 1.0 }), (Some(A2), Some(57)));
+        assert_eq!(near(&|_| 0.0), (Some(A2), Some(51)), "far from passing: the band's start");
+
+        // Without a voice, listening is left out and the rest decides.
+        let mut t = Test::new(&all, &b, "it", 9, false);
+        t.turn_off(Skill::Listening);
+        for _ in 0..6 {
+            assert_ne!(t.current().map(|q| q.skill), Some(Skill::Listening));
+            t.answer(1.0);
+        }
+        assert_eq!(t.levels[t.level], B1, "6 of 8 counted: A2 passed");
+        assert_eq!(t.skill_score(Skill::Listening), None);
+        while t.current().is_some() {
+            t.answer(if t.current().unwrap().skill == Skill::Reading { 1.0 } else { 0.0 });
+        }
+        assert_eq!(t.reached(), Some(A2));
+        assert_eq!(t.weakest(), Some(Skill::Writing));
+    }
+
+    #[test]
+    fn wrong_options_share_words_with_the_answer() {
+        let it = Item::default();
+        let lines: Vec<Line> = [
+            "Il gatto dorme sul divano.",
+            "Il gatto mangia.",
+            "Il cane dorme sul letto.",
+            "Buongiorno a tutti.",
+            "Che ore sono adesso?",
+            "il gatto dorme sul divano",
+            "Domani piove molto.",
+        ]
+        .iter()
+        .map(|t| (&it, t.to_string(), (0, 1), words(t)))
+        .collect();
+        let Some(Kind::Choice { options, answer, .. }) = choice(&lines, 0, &mut Rng(5)) else { panic!() };
+        assert_eq!(options[answer], "Il gatto dorme sul divano.");
+        let mut others: Vec<&str> = options.iter().map(String::as_str).filter(|o| *o != options[answer]).collect();
+        others.sort();
+        assert_eq!(others, ["Che ore sono adesso?", "Il cane dorme sul letto.", "Il gatto mangia."], "the same line differently written is left out");
+    }
+
+    /// A learner who knows Foundation up to lesson N (or everything) answers
+    /// what comes from those lessons and says "I don't know" to the rest.
+    #[test]
+    fn placement_lands_where_the_learner_is() {
+        let (all, _) = crate::store::builtin_courses();
+        for (lang, base) in [("en", "it"), ("es", "en")] {
+            let b = bands(&all, &courses_of(&all, lang, base));
+            assert_eq!((b[0].level, b[b.len() - 1].level), (Level::A1, Level::C2), "{lang}: full courses");
+            let foundation = b[0].course;
+            for knows in [Some(10), Some(40), Some(60), Some(90), None] {
+                let mut seen = Vec::new();
+                for seed in 1..=12 {
+                    let mut t = Test::new(&all, &b, base, seed, false);
+                    while let Some(q) = t.current() {
+                        let (c, n) = q.from;
+                        t.answer(if knows.is_none_or(|k| c == foundation && n <= k) { 1.0 } else { 0.0 });
+                    }
+                    let at = t.start(&b).unwrap();
+                    let got = b.iter().position(|x| (x.course, x.level) == (at.course, at.level)).unwrap();
+                    let home = match knows {
+                        Some(k) => b.iter().position(|x| x.course == foundation && (x.from..=x.to).contains(&k)).unwrap(),
+                        None => b.len() - 1,
+                    };
+                    assert!(got == home || (knows.is_some() && got == home + 1), "{lang} knows {knows:?}: placed at {at:?}");
+                    seen.push((at.course == foundation, at.from, t.asked()));
+                }
+                seen.sort();
+                seen.dedup();
+                eprintln!("{lang}/{base} knows {knows:?}: (Foundation?, lesson, answers) {seen:?}");
+            }
+        }
+    }
+
+    #[test]
+    fn a_test_never_asks_more_than_most() {
+        let (all, _) = crate::store::builtin_courses();
+        let b = bands(&all, &courses_of(&all, "es", "en"));
+        let mut rng = Rng(99);
+        let mut most = 0;
+        for seed in 1..=60 {
+            for speaking in [false, true] {
+                let mut t = Test::new(&all, &b, "en", seed, speaking);
+                // Learners right from never to always, borderline ones included.
+                let right = rng.below(11);
+                while t.current().is_some() {
+                    t.answer(if rng.below(10) < right { 1.0 } else { 0.5 * rng.below(2) as f32 });
+                }
+                assert!(t.done && t.asked() <= MOST, "{} answers", t.asked());
+                most = most.max(t.asked());
+            }
+        }
+        eprintln!("most answers asked: {most}");
     }
 
     #[test]
@@ -1024,19 +1278,16 @@ mod tests {
         app.open_placement("es");
         draw(&mut app);
         app.start_level_test();
-        // speaking counts only where the engine was ready when the test began
-        let speaking = app.placement.as_ref().and_then(|s| s.test.as_ref()).is_some_and(|t| !t.off.contains(&Skill::Speaking));
         let mut asked = 0;
         while app.placement.as_ref().and_then(|s| s.test.as_ref()).is_some_and(|t| !t.done) {
             draw(&mut app);
             let t = app.placement.as_mut().and_then(|s| s.test.as_mut()).unwrap();
-            t.answer(if t.level < 2 { 1.0 } else { 0.0 });
+            t.answer(if t.levels[t.level] < Level::B1 { 1.0 } else { 0.0 });
             asked += 1;
         }
         draw(&mut app);
-        // three levels asked (A1, A2 passed, B1 not), speaking only where the engine is installed
-        let skills = if speaking { 4 } else { 3 };
-        assert_eq!(asked, 3 * PER_SKILL * skills);
+        // B1 failed after 4, A2 passed after 9, with or without speaking
+        assert_eq!(asked, 13);
         assert!(app.placement.is_some(), "the result waits for the learner's choice");
         app.stop_audio();
     }
@@ -1051,6 +1302,8 @@ mod tests {
         assert_eq!(s(" Aquí ", "mismo."), 1.0);
         assert_eq!(s("aqui", "mismo"), 0.75, "a missing accent is half right");
         assert_eq!(s("alli", ""), 0.0);
+        let d = |typed: &str| dictation_score(typed, "Está aquí mismo.");
+        assert_eq!((d("está aquí mismo"), d("Esta aqui mismo."), d("Está aquí")), (1.0, 0.5, 0.5 * 2.0 / 3.0));
         assert_eq!(clean("Ecco a lei (qui lei è). Una [bella] tazza ."), "Ecco a lei. Una bella tazza.");
     }
 }

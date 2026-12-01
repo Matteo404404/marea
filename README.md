@@ -235,15 +235,25 @@ every lesson goes:
 Starting a new language offers two ways in: "Start from the first lesson", or
 "Find your level", also on each language's card in Courses at any time. The
 level test takes about ten minutes and is built from the course's own
-lessons: per level, from A1 up, two questions each of reading (a line and its
-meaning among four), listening (the same, only heard; it needs the voice, or
-can be skipped and then does not count), writing (an exercise 2 sentence,
-accents required, half right without them) and speaking (say a line aloud;
-it needs speech recognition, offered there, or is left out). A level is passed at 70% of the questions that counted, and the test
-stops at the first level not passed. The result gives the level, one line per
-skill, and the lesson to start at: the first lesson of the level above (A2
-passed: Foundation 51; B2: Perfectionnement 46; C1: Mastery 26), within the
-courses written for your language. The lessons before it are marked as
+lessons. It starts at the middle level (B1 when A1–C2 exist), goes up after
+a pass and down after a fail, and stops at the boundary: a passed level
+under a failed one, the top passed, or A1 failed. A level holds twelve
+questions, the skills taking turns: reading (a line and its meaning among
+four; the wrong ones are lines of the same level whose meaning shares the
+most words with the right one), listening (the same, only heard; from B1 a
+dictation, the line heard and typed; it needs the voice, or can be skipped
+and then does not count), writing (an exercise 2 sentence, accents
+required, half right without them) and speaking (say a line aloud; it needs
+speech recognition, offered there, or is left out). Every question has
+"I don't know", which counts as wrong. A level is passed at 70% of the
+questions that counted and ends as soon as that is settled, so a test is
+usually 15–25 answers and never more than 40. The result gives the level,
+each skill's share right with a tip for the weakest, and the lesson to start
+at: the first lesson of the level above (A2 passed: Foundation 51; B2:
+Perfectionnement 46; C1: Mastery 26), or a third of the way into it, at the
+start of a week, when the level below was passed with 90% and that one
+missed with at least 50% (B1: Foundation 57), within the courses written
+for your language. The lessons before it are marked as
 skipped, not studied: they never come back in the active wave or the reviews,
 Courses counts them apart, and they can still be opened. Taking the test
 again, or choosing the first lesson, takes the marks off.

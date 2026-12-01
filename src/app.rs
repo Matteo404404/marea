@@ -55,6 +55,8 @@ pub struct App {
     tick: Instant,
     new_course_lang: String,
     new_course_open: bool,
+    /// The course menu opens by itself (`--open switcher`, for screenshots).
+    switcher_open: bool,
     /// The pronunciation guide window is open.
     pub key_open: bool,
     /// The language whose guide is open, when it is not the active course's
@@ -125,6 +127,7 @@ impl App {
             tick: Instant::now(),
             new_course_lang: "es".into(),
             new_course_open: false,
+            switcher_open: false,
             key_open: false,
             key_lang: None,
             appendices: crate::appendix::builtin(),
@@ -153,6 +156,7 @@ impl App {
                 app.review.search = s.split(':').nth(2).unwrap_or_default().to_string();
             }
             Some("guide") => app.key_open = true,
+            Some("switcher") => app.switcher_open = true,
             Some(s) if s.starts_with("editor") => {
                 app.open_editor(None);
                 if let Some(li) = s.split(':').nth(1).and_then(|n| n.parse().ok()) {
@@ -557,7 +561,7 @@ impl App {
         }
     }
 
-    /// "Change course" menu: every course with lessons, one submenu per language.
+    /// "Change course" menu: this language's courses, then one line per other language.
     /// The course being studied, as a row (a badge when compact) that opens
     /// a flat list of every course, grouped by language.
     fn course_switcher(&mut self, ui: &mut egui::Ui, compact: bool) -> Option<usize> {
@@ -598,31 +602,45 @@ impl App {
         }
         let mut pick = None;
         let mut all = false;
-        egui::Popup::menu(&resp).show(|ui| {
-            ui.set_min_width(270.0);
-            let mut langs: Vec<&str> = Vec::new();
-            for c in &self.courses {
-                if !langs.contains(&c.lang.as_str()) {
-                    langs.push(&c.lang);
+        // As wide as the row it opens from, so it stays over the sidebar.
+        let w = if compact { 220.0 } else { rect.width() - 14.0 };
+        let set = if self.switcher_open { Some(egui::SetOpenCommand::Bool(true)) } else { resp.clicked().then_some(egui::SetOpenCommand::Toggle) };
+        // Popup::menu toggles on a click; open_memory replaces that, so keep it.
+        egui::Popup::menu(&resp).open_memory(set).show(|ui| {
+            ui.set_width(w);
+            let ready = |o: &Course| !o.lessons.is_empty();
+            // This language's courses, with their levels.
+            ui.label(caps(&lang_name(&lang, &base)));
+            let mut here: Vec<usize> = (0..self.courses.len()).filter(|&i| self.courses[i].lang == lang && ready(&self.courses[i])).collect();
+            here.sort_by_key(|&i| (!self.courses[i].builtin, self.courses[i].stage.map(|s| s as u8)));
+            for i in here {
+                let sc = &self.courses[i];
+                let (name, span) = match sc.stage.filter(|_| sc.builtin) {
+                    Some(st) => (st.name(&base).to_string(), st.span().to_string()),
+                    None => (sc.name_in(&base).to_string(), String::new()),
+                };
+                let r = ui.add(egui::Button::selectable(i == ci, name).min_size(egui::vec2(w, 0.0)));
+                let weak = ui.visuals().weak_text_color();
+                ui.painter().text(r.rect.right_center() - egui::vec2(8.0, 0.0), egui::Align2::RIGHT_CENTER, span, egui::FontId::proportional(12.0), weak);
+                if r.clicked() {
+                    pick = Some(i);
                 }
             }
-            for (n, lang) in langs.into_iter().enumerate() {
-                if n > 0 {
-                    ui.add_space(4.0);
+            // Other languages, one line each: they open where the person
+            // left off, else at their first course.
+            let mut others: Vec<&str> = Vec::new();
+            for o in self.courses.iter().filter(|o| o.lang != lang && ready(o)) {
+                if !others.contains(&o.lang.as_str()) {
+                    others.push(&o.lang);
                 }
-                ui.label(caps(&lang_name(lang, &base)));
-                let mut own: Vec<usize> = (0..self.courses.len())
-                    .filter(|&i| self.courses[i].lang == lang && !self.courses[i].lessons.is_empty())
-                    .collect();
-                own.sort_by_key(|&i| (!self.courses[i].builtin, self.courses[i].stage.map(|s| s as u8)));
-                for i in own {
-                    let sc = &self.courses[i];
-                    let name = match sc.stage.filter(|_| sc.builtin) {
-                        Some(st) => format!("{}   {}", st.name(&base), st.span()),
-                        None => sc.name_in(&base).to_string(),
-                    };
-                    if ui.add(egui::Button::selectable(i == ci, name)).clicked() {
-                        pick = Some(i);
+            }
+            if !others.is_empty() {
+                ui.separator();
+                ui.label(caps(tr("Other languages")));
+                for other in others {
+                    if ui.add(egui::Button::selectable(false, lang_name(other, &base)).min_size(egui::vec2(w, 0.0))).clicked() {
+                        let of: Vec<usize> = (0..self.courses.len()).filter(|&i| self.courses[i].lang == other && ready(&self.courses[i])).collect();
+                        pick = of.iter().rev().find(|&&i| self.done_count(i) > 0).or(of.first()).copied();
                     }
                 }
             }
