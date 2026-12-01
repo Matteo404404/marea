@@ -1870,49 +1870,76 @@ Con questo hai ripassato le lezioni dalla 57 alla 62: quello che ancora non ti e
 == 64 B1
 numeral: Soixante-quatrième leçon
 numeral.pron.es: suasaⁿtkatri*èm* lë*soⁿ*
+numeral.pron.it: suassaⁿtkatri*èm* lë*ssoⁿ*
 title: C'est la mienne !
 title.es: ¡Es la mía!
+title.it: È la mia!
 
 voices: f m f m f m f m f m f m f
 dialogue:
 - Pardon, c'est ma valise.
   es: Perdone, es mi maleta.
+  it: Scusi, è la mia valigia.
 - Non, c'est la mienne.
   es: No, es la mía.
   pron.es: … myèn
+  it: No, è la mia.
+  pron.it: … myèn
 - La vôtre ? Elle est noire, comme la mienne.
   es: ¿La suya? Es negra, como la mía.
   pron.es: … nua‣r …
+  it: La Sua? È nera, come la mia.
+  pron.it: … nua‣r …
 - Toutes les valises sont noires.
   es: Todas las maletas son negras.
   pron.es: … va*li‣z* …
+  it: Tutte le valigie sono nere.
+  pron.it: … va*li‣z* …
 - La mienne a un ruban rouge.
   es: La mía tiene una cinta roja.
   pron.es: … rü*baⁿ* …
+  it: La mia ha un nastro rosso.
+  pron.it: … rü*baⁿ* …
 - La mienne aussi.
   es: La mía también.
+  it: Anche la mia.
 - Ouvrons-la.
   es: Abrámosla.
   pron.es: uvroⁿ*la*
+  it: Apriamola.
+  pron.it: uvroⁿ*la*
 - Ici ? Devant tout le monde ?
   es: ¿Aquí? ¿Delante de todo el mundo?
+  it: Qui? Davanti a tutti?
 - Si c'est la vôtre, il y a vos affaires.
   es: Si es la suya, tiene sus cosas dentro.
   pron.es: … voz‿a*fè‣r*
+  it: Se è la Sua, dentro ci sono le Sue cose.
+  pron.it: … voz‿a*fè‣r*
 - Des livres. Ce ne sont pas les miens.
   es: Libros. No son míos (no son los míos).
   pron.es: … li‣vr(ë) … myèⁿ
+  it: Libri. Non sono i miei.
+  pron.it: … li‣vr(ë) … myèⁿ
 - Ni les miens.
   es: Ni los míos.
   pron.es: ni …
+  it: Neanche i miei.
+  pron.it: ni …
 - Alors à qui est-elle ?
   es: Entonces, ¿de quién es?
+  it: Allora, di chi è?
 - À ce monsieur, là-bas : il est en train d'ouvrir la vôtre.
   es: A ese señor, el de allí: está abriendo la suya.
+  it: A quel signore, laggiù: sta aprendo la Sua.
 
 sounds.es:
 1. Mienne se dice myèn: la i suena y ante la e, y la doble n no hace nasal, así que la n se oye y la vocal es una è abierta, sin el sonido nasal de bien.
 2. Vôtre se dice vo‣tr(ë): la ô es una o cerrada y larga, como en rose. En votre, en cambio, la o va ante consonante y es abierta: vOtr(ë).
+
+sounds.it:
+1. Mienne si dice myèn: la n si sente, e la vocale è una è aperta, come in «bello». La doppia n non rende nasale la vocale: non è la vocale di bien (byèⁿ).
+2. Vôtre si dice vo‣tr(ë): la ô è una o chiusa e lunga, come la o di «nome» allungata (rose → ro‣z). In votre, invece, la o è davanti a consonante e si apre: vOtr(ë).
 
 notes.es:
 1. Non, c'est la mienne: la mienne es «la mía». Es un pronombre posesivo que concuerda con lo poseído, no con quien lo posee: valise es femenino, así que la mienne. Le mien, la mienne, les miens, les miennes. En francés el artículo no se omite nunca: c'est la mienne, no «c'est mienne», como en «es mía».
@@ -1924,78 +1951,129 @@ notes.es:
 7. Alors à qui est-elle ?: «¿de quién es?». Con à qui se pregunta por el dueño: à + qui. La pregunta invierte el verbo: est-elle, «es ella», donde elle es la valise.
 8. Il est en train d'ouvrir la vôtre: être en train de más infinitivo, «estar + gerundio», como en la lección 53 (tu es en train de faire quoi ?). La vôtre es aquí «la suya»: se refiere a la maleta de usted.
 
+notes.it:
+1. La mienne è «la mia». È un pronome possessivo che concorda con la cosa posseduta, non con chi la possiede: valise è femminile, quindi la mienne. Le mien, la mienne, les miens, les miennes corrispondono a il mio, la mia, i miei, le mie. Il francese non toglie mai l'articolo: c'est la mienne, non «c'est mienne». In italiano «è mia», senza articolo, è normale: è una differenza da tenere a mente.
+2. La vôtre è «la Sua», cioè quella di Lei: è il pronome di votre, «Suo». Lo stesso vale per le tien, le sien, le nôtre, le vôtre e le leur, «il tuo, il suo, il nostro, il vostro, il loro»: la tabella completa è nel ripasso della lezione 70.
+3. Ouvrons-la: apriamola. Nell'imperativo positivo il pronome va dopo il verbo e si unisce con il trattino, come in lève-toi della lezione 57. In italiano il pronome si attacca al verbo senza trattino: apriamola. Il pronome la è quello della valigia.
+4. Devant tout le monde: devant è «davanti a», e tout le monde è «tutti». Attenzione: non è «tutto il mondo», che si dice le monde entier.
+5. Si c'est la vôtre, il y a vos affaires: vos è il plurale di votre, quindi vos affaires è «le Sue cose». Les affaires sono «le cose» di uno, il bagaglio; ma les affaires vuol dire anche «gli affari», come in italiano, e il contesto dice quale.
+6. Ni les miens: ni è «neanche», e risponde a una frase negativa: Ce ne sont pas les miens, «non sono i miei»; Ni les miens, «neanche i miei». La forma completa sarebbe les miens non plus, «i miei neanche».
+7. Alors à qui est-elle ?: «di chi è?». Per chiedere il proprietario il francese usa à + qui, e in italiano di + chi. La domanda inverte il verbo: est-elle, «è lei», dove elle è la valigia. In italiano basta «di chi è?», senza inversione.
+8. Il est en train d'ouvrir la vôtre: être en train de più infinito è «stare + gerundio», come in italiano: sta aprendo. In francese sono tre parole, in italiano un solo verbo. Lo hai visto nella lezione 53 (tu es en train de faire quoi ?). La vôtre è qui «la Sua», cioè la valigia di Lei.
+
 ex1:
 - Ta valise est là-bas.
   es: Tu maleta está allí.
+  it: La tua valigia è laggiù.
 - La mienne est ici.
   es: La mía está aquí.
+  it: La mia è qui.
 - Il y a des livres dans ma valise.
   es: Hay libros en mi maleta.
+  it: Nella mia valigia ci sono dei libri.
 - Tout le monde attend le train.
   es: Todo el mundo espera el tren.
+  it: Tutti aspettano il treno.
 - À qui est ce chapeau ?
   es: ¿De quién es este sombrero?
+  it: Di chi è questo cappello?
 
 ex2:
 - C'est [la] mienne, pas la vôtre.
   es: Es la mía, no la suya.
+  it: È la mia, non la Sua.
 - Ouvrons-[la] ici ?
   es: ¿La abrimos aquí?
+  it: La apriamo qui?
 - [Tout] le monde est là.
   es: Todo el mundo está aquí.
+  it: Tutti sono qui.
 - Elle est à [qui] ?
   es: ¿De quién es?
+  it: Di chi è?
 - Ce [sont] les miens.
   es: Estos son los míos.
+  it: Questi sono i miei.
 
 culture.es:
 Niza es la ciudad más grande de la Côte d'Azur, la costa mediterránea del sureste de Francia. Su paseo marítimo, la Promenade des Anglais, bordea la Baie des Anges, la bahía de los Ángeles, y sus playas son de guijarros, no de arena. El nombre del paseo se explica, según se dice, por la colonia inglesa que pasaba allí los inviernos en el siglo XIX.
 
+culture.it:
+Nizza è la città più grande della Costa Azzurra, la costa mediterranea del sud-est della Francia. La sua Promenade des Anglais, il lungomare, costeggia la Baie des Anges, e le sue spiagge sono di ciottoli, non di sabbia. Il nome del lungomare viene, si dice, dalla colonia inglese che nell'Ottocento passava lì gli inverni.
+
 == 65 B1
 numeral: Soixante-cinquième leçon
 numeral.pron.es: suasaⁿtsèⁿ*kyèm* lë*soⁿ*
+numeral.pron.it: suassaⁿtsèⁿ*kyèm* lë*ssoⁿ*
 title: Le canal du Midi
 title.es: El canal del Mediodía
+title.it: Il canal du Midi
 
 voices: f f f f f f f f f f f
 dialogue:
 - Le canal du Midi relie Toulouse à la Méditerranée.
   es: El canal del Mediodía une Toulouse con el Mediterráneo.
   pron.es: … ka*nal* … rë*li* tu*lu‣z* … meditèra*ne*
+  it: Il canal du Midi collega Tolosa al Mediterraneo.
+  pron.it: … ka*nal* … rë*li* tu*lu‣z* … meditèra*ne*
 - Avec la Garonne, il relie aussi l'Atlantique.
   es: Junto con el Garona, une también el Atlántico.
   pron.es: … ga*rOn* … latlaⁿ*tik*
+  it: Insieme alla Garonne collega anche l'Atlantico.
+  pron.it: … ga*rOn* … latlaⁿ*tik*
 - Le canal dont on parle date du XVIIe siècle.
   es: El canal del que se habla data del siglo XVII.
   pron.es: … doⁿ … dat … disè*tyèm* syèkl(ë)
+  it: Il canale di cui si parla risale al XVII secolo.
+  pron.it: … doⁿ … dat … dissè*tyèm* syèkl(ë)
 - Pierre-Paul Riquet, percepteur, l'a conçu.
   es: Pierre-Paul Riquet, recaudador de impuestos, lo concibió.
   pron.es: pyèr*pOl* ri*kè* pèrsèp*tœ‣r* … koⁿ*sü*
+  it: Pierre-Paul Riquet, esattore delle imposte, lo ha ideato.
+  pron.it: pyèr*pOl* ri*kè* pèrsèp*tœ‣r* … koⁿ*sü*
 - Il a dépensé toute sa fortune pour le canal.
   es: Gastó toda su fortuna en el canal.
   pron.es: … fOr*tün* …
+  it: Ha speso tutta la sua fortuna per il canale.
+  pron.it: … fOr*tün* …
 - On a construit le canal de 1666 à 1681, avec des milliers d'ouvriers.
   es: Se construyó el canal de 1666 a 1681, con miles de obreros.
   pron.es: … koⁿs*trüi* … mi*lye* duvri*ye*
+  it: Il canale è stato costruito dal 1666 al 1681, con migliaia di operai.
+  pron.it: … koⁿs*trüi* … mi*lye* duvri*ye*
 - Parmi eux, il y avait beaucoup de femmes.
   es: Entre ellos había muchas mujeres.
   pron.es: par*mi* ø … fam
+  it: Tra loro c'erano molte donne.
+  pron.it: par*mi* ø … fam
 - Le long des rives, il y a des platanes, des écluses et des ponts.
   es: A lo largo de las orillas hay plátanos, esclusas y puentes.
   pron.es: … loⁿ … ri‣v … pla*tan* … e*klü‣z* … poⁿ
+  it: Lungo le rive ci sono platani, chiuse e ponti.
+  pron.it: … loⁿ … ri‣v … pla*tan* … e*klü‣z* … poⁿ
 - Riquet est mort quelques mois avant l'ouverture du canal.
   es: Riquet murió unos meses antes de la inauguración del canal.
   pron.es: … mO‣r kèlk … luvèr*tü‣r* …
+  it: Riquet è morto qualche mese prima dell'inaugurazione del canale.
+  pron.it: … mO‣r kèlk … luvèr*tü‣r* …
 - Aujourd'hui, des bateaux de vacances passent sur le canal, et des cyclistes sur la rive.
   es: Hoy pasan barcos de vacaciones por el canal, y ciclistas por la orilla.
   pron.es: ožur*düi* … ba*to* … pas … si*klist* … ri‣v
+  it: Oggi sul canale passano barche da vacanza, e sulla riva ci sono ciclisti.
+  pron.it: ožur*düi* … ba*to* … pas … si*klist* … ri‣v
 - Depuis 1996, il est sur la liste de l'UNESCO.
   es: Desde 1996 está en la lista de la UNESCO.
   pron.es: … list … lünès*ko*
+  it: Dal 1996 è nella lista dell'UNESCO.
+  pron.it: … list … lünès*ko*
 
 sounds.es:
 1. Écluse se dice e*klü‣z*: la é es una e cerrada, la u es la ü francesa, con los labios redondos, y la -s final suena z, como en maison.
 2. Riquet se dice ri*kè*: la qu suena k, y la -et final no se pronuncia; la e que queda es una è abierta.
+
+sounds.it:
+1. Écluse si dice e*klü‣z*: la é è una e chiusa, la u è la ü francese, con le labbra tonde, e la s tra due vocali suona z, come nella s di «sbaglio», non come nella ss.
+2. Riquet si dice ri*kè*: la qu suona k, e la -et finale non si sente; la e che resta è una è aperta, come in «bello».
 
 notes.es:
 1. Le canal du Midi: con mayúscula, Midi es el sur de Francia (también se dice el Mediodía); pero le midi, en minúscula, es «el mediodía», las doce. Relier es «unir»: relier une ville à une autre, «unir una ciudad con otra».
@@ -2006,78 +2084,126 @@ notes.es:
 6. Le long des rives: le long de es «a lo largo de», y rive es «la orilla». Cuidado: le platane es el plátano de sombra, el árbol, no la fruta, que es la banane.
 7. Riquet est mort: mourir es «morir», y va con être, como los verbos de cambio; est mort es «murió». Quelques mois es «unos meses».
 
+notes.it:
+1. Le canal du Midi: con la maiuscola, Midi è il Sud della Francia; con la minuscola, le midi è «mezzogiorno», le dodici. Relier è «collegare»: relier une ville à une autre, «collegare una città a un'altra».
+2. Le canal dont on parle: dont è «di cui», e sostituisce di + il nome: on parle du canal, «si parla del canale», e così viene le canal dont on parle, «il canale di cui si parla». Qui francese e italiano vanno d'accordo: anche in italiano si dice «di cui». Lo vedremo più avanti.
+3. Date du XVIIe siècle: i secoli si scrivono in numeri romani, XVIIe, e si dicono dix-septième siècle, «secolo XVII». Dater de vuol dire «risalire a»: in francese vuole de, in italiano la preposizione è a, come in «risale al XVII secolo».
+4. Il a dépensé toute sa fortune: fortune, in questo senso, è il patrimonio, i soldi; in italiano «ha speso tutta la sua fortuna» dice lo stesso. La fortuna nel senso di sorte si dice la chance. Dépenser è «spendere». Pour le canal si traduce «per il canale».
+5. On a construit le canal: in francese on, il «si» generico, con avoir racconta quello che è successo; in italiano si direbbe «è stato costruito» o «si è costruito». Beaucoup de femmes, «molte donne»: dopo beaucoup, de non ha articolo, e in italiano «molte donne» non ne ha: qui le due lingue coincidono. Des milliers d'ouvriers, «migliaia di operai»: davanti a vocale de diventa d', come in italiano.
+6. Le long des rives: le long de è «lungo», e rive è «riva». Le platane è il platano, l'albero dei viali: qui francese e italiano vanno d'accordo.
+7. Riquet est mort: mourir è «morire», e va con être, come in italiano: è morto. Quelques mois è «qualche mese», «alcuni mesi».
+
 ex1:
 - Il y a des cyclistes sur la rive.
   es: Hay ciclistas en la orilla.
+  it: Ci sono ciclisti sulla riva.
 - Le canal est très long.
   es: El canal es muy largo.
+  it: Il canale è molto lungo.
 - Il y a des écluses sur le canal.
   es: Hay esclusas en el canal.
+  it: Ci sono chiuse sul canale.
 - Elle a dépensé tout son argent.
   es: Ella se gastó todo su dinero.
+  it: Ha speso tutti i suoi soldi.
 - Elle est partie avant midi.
   es: Ella se fue antes del mediodía.
+  it: È partita prima di mezzogiorno.
 
 ex2:
 - Il [a] dépensé toute sa fortune.
   es: Gastó toda su fortuna.
+  it: Ha speso tutta la sua fortuna.
 - Ils [ont] construit des ponts.
   es: Ellos construyeron puentes.
+  it: Hanno costruito dei ponti.
 - Le canal [dont] on parle est beau.
   es: El canal del que se habla es bonito.
+  it: Il canale di cui si parla è bello.
 - Le long des [rives], il y a des platanes.
   es: A lo largo de las orillas hay plátanos.
+  it: Lungo le rive ci sono dei platani.
 - Les [bateaux] passent sur le canal.
   es: Los barcos pasan por el canal.
+  it: Le barche passano sul canale.
 
 == 66 B1
 numeral: Soixante-sixième leçon
 numeral.pron.es: suasaⁿtsi*zyèm* lë*soⁿ*
+numeral.pron.it: suassaⁿtsi*zyèm* lë*ssoⁿ*
 title: Quand j'étais petit
 title.es: Cuando era pequeño
+title.it: Da piccolo
 
 voices: f m f m f m f m f m f m f
 dialogue:
 - Quand j'étais petit, on n'avait pas de télé.
   es: Cuando yo era pequeño, no teníamos tele.
   pron.es: … že*tè* … na*vè* … te*le*
+  it: Da piccolo, non avevamo la tele.
+  pron.it: … že*tè* … na*vè* … te*le*
 - Et qu'est-ce que tu faisais le soir ?
   es: ¿Y qué hacías por la noche?
   pron.es: … fë*zè* …
+  it: E tu, che cosa facevi la sera?
+  pron.it: … fë*zè* …
 - On lisait, on jouait aux cartes.
   es: Leíamos, jugábamos a las cartas.
   pron.es: … li*zè* …
+  it: Leggevamo, giocavamo a carte.
+  pron.it: … li*zè* …
 - Et pour aller à l'école ?
   es: ¿Y para ir al colegio?
   pron.es: … le*kOl*
+  it: E per andare a scuola?
+  pron.it: … le*kOl*
 - On allait à pied. Il fallait marcher une heure.
   es: Íbamos a pie. Había que caminar una hora.
   pron.es: … a*lè* … fa*lè* …
+  it: Andavamo a piedi. Bisognava camminare un'ora.
+  pron.it: … a*lè* … fa*lè* …
 - Une heure ! Dans la neige ?
   es: ¡Una hora! ¿Con nieve?
   pron.es: … nè‣ž
+  it: Un'ora! Con la neve?
+  pron.it: … nè‣ž
 - Quelquefois.
   es: A veces.
   pron.es: kèlkë*fua*
+  it: Qualche volta.
+  pron.it: kèlkë*fua*
 - C'était loin ?
   es: ¿Estaba lejos?
+  it: Era lontano?
 - Non, c'était à côté.
   es: No, estaba al lado.
+  it: No, era lì accanto.
 - Alors pourquoi une heure ?
   es: Entonces, ¿por qué una hora?
+  it: Allora perché un'ora?
 - Parce qu'on s'arrêtait chez le boulanger, chez le cordonnier, chez le...
   es: Porque nos parábamos en la panadería, en el zapatero, en el...
   pron.es: … sarè*tè* … bulaⁿ*že* … kOrdO*nye* …
+  it: Perché ci fermavamo dal panettiere, dal calzolaio, dal...
+  pron.it: … sarè*tè* … bulaⁿ*že* … kOrdO*nye* …
 - Papi, tu faisais le tour du village !
   es: ¡Abuelo, dabas la vuelta al pueblo!
   pron.es: … vi*la‣ž*
+  it: Nonno, facevi il giro del paese!
+  pron.it: … vi*la‣ž*
 - Exactement.
   es: Exacto.
   pron.es: ègzaktë*maⁿ*
+  it: Esatto.
+  pron.it: ègzaktë*maⁿ*
 
 sounds.es:
 1. Étais se dice e*tè*: la é es una e cerrada, la ai suena è abierta, y la -s final no suena. Lo mismo en el resto del imperfecto: -ais, -ait, -aient se dicen con è.
 2. Faisais se dice fë*zè*: la s entre vocales suena z, como en maison, y la -ais final se dice è, como en étais.
+
+sounds.it:
+1. Étais si dice e*tè*: la é iniziale è una e chiusa, come in «sera»; la ai è una è aperta, come in «bello»; la -s finale non si sente. Lo stesso vale per il resto dell'imperfetto: -ais, -ait, -aient si dicono con è.
+2. Faisais si dice fë*zè*: la s tra due vocali suona z, come nella s di «sbaglio», e la -ais finale si dice è, come in étais.
 
 notes.es:
 1. Quand j'étais petit: étais es el imperfecto de être, «era» o «estaba». La mayoría de verbos lo forman con la raíz de nous: nous faisons, je faisais; être es la excepción, con ét-. Las terminaciones son -ais, -ais, -ait, -ions, -iez, -aient. Quand con el imperfecto cuenta lo que pasaba entonces.
@@ -2088,84 +2214,137 @@ notes.es:
 6. Tu faisais le tour du village: faisais es el imperfecto de faire, «hacías». La costumbre de cada día va en imperfecto, como en español. Lo que pasó una vez se cuenta en pasado compuesto: je suis allé («fui»), j'ai fait («hice»).
 7. Exactement: «exacto». Se usa mucho en la conversación, igual que oui, c'est ça.
 
+notes.it:
+1. Quand j'étais petit: étais è l'imperfetto di être, «ero». La maggior parte dei verbi lo forma dalla radice di nous: nous faisons, je faisais; in italiano invece si parte dall'infinito: fare, facevo. Être fa eccezione, con ét-. Le desinenze sono -ais, -ais, -ait, -ions, -iez, -aient. Quand con l'imperfetto dice ciò che succedeva allora.
+2. On n'avait pas de télé: avoir all'imperfetto, «avevamo» (on è «noi», come nel parlato). In francese dopo la negazione c'è sempre de, senza articolo: pas de télé. In italiano il nome può avere l'articolo (non avevamo la tele) o no (non avevamo soldi). Ne ... pas circonda il verbo; nel parlato il ne spesso cade, e in italiano basta non.
+3. On lisait, on jouait aux cartes: lire, nous lisons → lisait; in italiano leggere, leggevamo. Jouer à è «giocare a», già visto nella lezione 23; à + les si contrae in aux, ma in italiano «giocare a carte» non ha articolo.
+4. On allait à pied. Il fallait marcher une heure: il fallait è l'imperfetto di falloir, «bisognava». Il passato prossimo, il a fallu, lo hai già visto nella lezione 55: «si è dovuto». Aller all'imperfetto: on allait, «andavamo».
+5. Chez le boulanger: chez è «da», e chez le boulanger è «dal panettiere», chez le cordonnier «dal calzolaio». In francese chez le non si contrae; in italiano dal e dai sì: qui le due lingue divergono.
+6. Tu faisais le tour du village: faisais è l'imperfetto di faire, «facevi». L'abitudine di ogni giorno va all'imperfetto, come in italiano. Ciò che è successo una volta si racconta con il passato prossimo, come in italiano: je suis allé («sono andato»), j'ai fait («ho fatto»).
+7. Exactement: «esatto». Si usa molto nella conversazione, come oui, c'est ça («sì, è così»).
+
 ex1:
 - On n'avait pas d'argent.
   es: No teníamos dinero.
+  it: Non avevamo soldi.
 - Il fallait partir tôt.
   es: Había que salir temprano.
+  it: Bisognava partire presto.
 - Ce n'est pas loin.
   es: No está lejos.
+  it: Non è lontano.
 - Tu faisais quoi le dimanche ?
   es: ¿Qué hacías los domingos?
+  it: Cosa facevi la domenica?
 - On lisait beaucoup le soir.
   es: Leíamos mucho por la noche.
+  it: Leggevamo molto la sera.
 
 ex2:
 - Quand j'[étais] petit, on lisait.
   es: Cuando era pequeño, leíamos.
+  it: Quando ero piccolo, leggevamo.
 - On [allait] à l'école à pied.
   es: Íbamos al colegio a pie.
+  it: Andavamo a scuola a piedi.
 - Il [fallait] attendre le train.
   es: Había que esperar el tren.
+  it: Bisognava aspettare il treno.
 - Elle [faisait] le tour du village.
   es: Ella daba la vuelta al pueblo.
+  it: Faceva il giro del paese.
 - Nous [étions] petits.
   es: Éramos pequeños.
+  it: Eravamo piccoli.
 
 culture.es:
 En Francia, la escuela primaria se hizo gratuita, laica y obligatoria en los años 1880, durante la Tercera República. El maestro de cada pueblo, el instituteur, era una figura muy respetada, y muchas escuelas rurales tenían una sola aula para todos los niños.
 
+culture.it:
+In Francia la scuola primaria divenne gratuita, laica e obbligatoria negli anni 1880, durante la Terza Repubblica. Il maestro di ogni paese (l'instituteur) era una figura molto rispettata, e molte scuole di campagna avevano una sola aula per tutti i bambini.
+
 == 67 B1
 numeral: Soixante-septième leçon
 numeral.pron.es: suasaⁿtsè*tyèm* lë*soⁿ*
+numeral.pron.it: suassaⁿtsè*tyèm* lë*ssoⁿ*
 title: Je viendrai demain
 title.es: Vendré mañana
+title.it: Verrò domani
 
 voices: f m f m f m f m f m f m f m
 dialogue:
 - Vous pouvez venir aujourd'hui ?
   es: ¿Puede venir hoy?
+  it: Può venire oggi?
 - Aujourd'hui, non. Je viendrai demain.
   es: Hoy, no. Vendré mañana.
   pron.es: … vyèⁿ*dre* …
+  it: Oggi no. Verrò domani.
+  pron.it: … vyèⁿ*dre* …
 - À quelle heure ?
   es: ¿A qué hora?
+  it: A che ora?
 - Je serai chez vous à neuf heures.
   es: Estaré en su casa a las nueve.
   pron.es: … së*re* …
+  it: Sarò da Lei alle nove.
+  pron.it: … së*re* …
 - Vous serez à l'heure ?
   es: ¿Llegará puntual?
   pron.es: … së*re* …
+  it: Sarà puntuale?
+  pron.it: … së*re* …
 - Je ferai mon possible.
   es: Haré lo posible.
   pron.es: … fë*re* … pO*sibl*(ë)
+  it: Farò il possibile.
+  pron.it: … fë*re* … pO*ssibl*(ë)
 - Et quand vous viendrez, vous apporterez le joint ?
   es: ¿Y cuando venga, traerá la junta?
   pron.es: … vyèⁿ*dre* … apOrtë*re* … žuèⁿ
+  it: E quando verrà, porterà la guarnizione?
+  pron.it: … vyèⁿ*dre* … apOrtë*re* … žuèⁿ
 - J'aurai tout.
   es: Lo tendré todo.
   pron.es: žo*re* …
+  it: Avrò tutto.
+  pron.it: žo*re* …
 - Et ça coûtera combien ?
   es: ¿Y cuánto costará?
   pron.es: … ku*tra* …
+  it: E quanto costerà?
+  pron.it: … ku*tra* …
 - On verra demain.
   es: Ya veremos mañana.
   pron.es: … vè*ra* …
+  it: Vedremo domani.
+  pron.it: … vè*ra* …
 - Et si demain l'eau arrive au salon ?
   es: ¿Y si mañana el agua llega al salón?
   pron.es: … sa*loⁿ*
+  it: E se domani l'acqua arriva in salotto?
+  pron.it: … sa*loⁿ*
 - Alors vous m'appellerez.
   es: Entonces me llamará.
   pron.es: … mapèl*re*
+  it: Allora mi chiamerà.
+  pron.it: … mapèl*re*
 - Et vous viendrez ?
   es: ¿Y vendrá usted?
+  it: E Lei verrà?
 - Non. Les pompiers viendront.
   es: No. Vendrán los bomberos.
   pron.es: … poⁿ*pye* vyèⁿ*droⁿ*
+  it: No. Verranno i vigili del fuoco.
+  pron.it: … poⁿ*pye* vyèⁿ*droⁿ*
 
 sounds.es:
 1. Viendrai se dice vyèⁿ*dre*: la -ien- suena yè nasal, como en vient, y la -ai final se dice e, así que la r se oye antes de ella.
 2. Coûtera se dice ku*tra*: la oû suena u, y la -era final del futuro se dice ra, sin la e. Pompiers se dice poⁿ*pye*: la -ier final suena ye.
+
+sounds.it:
+1. Viendrai si dice vyèⁿ*dre*: la -ien- suona yèⁿ, nasale, come in bien, e la n non si sente; la -ai finale si dice e, e per questo la r si sente prima di lei.
+2. Coûtera si dice ku*tra*: la oû suona u, e la -era finale del futuro si dice ra, senza la e. Pompiers si dice poⁿ*pye*: la -ier finale suona ye, senza la r.
 
 notes.es:
 1. Je viendrai demain: el futuro se forma con el infinitivo más -ai, -as, -a, -ons, -ez, -ont: je parlerai, «hablaré». En los verbos en -re se pierde la e: je prendrai, «tomaré». Viendrai, «vendré», sale de venir.
@@ -2177,80 +2356,131 @@ notes.es:
 7. J'aurai tout. On verra demain: on verra es «ya veremos»; verrai es futuro del verbo voir, y en la tercera persona queda verra. Tout es «todo», y aquí va sin el artículo.
 8. Les pompiers viendront: les pompiers son «los bomberos», no la policía. Viendront es el futuro de venir, con -ont en la tercera persona del plural.
 
+notes.it:
+1. Je viendrai demain: il futuro si forma con l'infinito più -ai, -as, -a, -ons, -ez, -ont: je parlerai, «parlerò». Qui francese e italiano vanno d'accordo: anche in italiano il futuro parte dall'infinito. In -re il francese perde la e (je prendrai), l'italiano la tiene (prenderò). Viendrai, «verrò», viene da venir.
+2. Je serai chez vous, j'aurai tout, je ferai, je verrai: serai, aurai, ferai, verrai, pourrai, viendrai hanno radici irregolari, come in italiano: sarò, avrò, farò, vedrò, potrò, verrò. Il futuro ha sempre la r davanti alla desinenza.
+3. Vous serez à l'heure ?: être à l'heure è «essere puntuale». Con vous il futuro è serez, ma in italiano Lei è di terza persona: «Sarà puntuale?».
+4. Je ferai mon possible: faire son possible è «fare il possibile». Il francese vuole il possessivo (je fais mon possible, il fait son possible); l'italiano no.
+5. Et quand vous viendrez: quand con il futuro dice quando succederà qualcosa. Come in italiano, «e quando verrà» usa il futuro. Lo stesso per quand je serai là, «quando sarò lì».
+6. Le joint: qui è «la guarnizione», il pezzo che chiude un rubinetto o un tubo. Nel gergo, le joint è lo spinello; il contesto dice quale.
+7. J'aurai tout. On verra demain: on verra è il futuro di voir alla terza persona (je verrai, «vedrò»), e in italiano diventa «vedremo», con noi. Tout è «tutto», e qui va senza articolo, come in italiano.
+8. Les pompiers viendront: les pompiers sono «i vigili del fuoco», non la polizia, che in francese è la police. Viendront è il futuro di venir, con -ont alla terza persona plurale. Nel parlato si dice anche «i pompieri».
+
 ex1:
 - Je viendrai demain matin.
   es: Vendré mañana por la mañana.
+  it: Verrò domani mattina.
 - Vous serez là ce soir ?
   es: ¿Estará usted aquí esta noche?
+  it: Sarà qui stasera?
 - Le pain coûtera deux euros.
   es: El pan costará dos euros.
+  it: Il pane costerà due euro.
 - Je ferai du café.
   es: Haré café.
+  it: Farò il caffè.
 - On verra ce soir.
   es: Ya veremos esta noche.
+  it: Vedremo stasera.
 
 ex2:
 - Je [serai] là à neuf heures.
   es: Estaré allí a las nueve.
+  it: Sarò lì alle nove.
 - J'[aurai] le temps.
   es: Tendré tiempo.
+  it: Avrò tempo.
 - Les pompiers [viendront] demain.
   es: Los bomberos vendrán mañana.
+  it: I vigili del fuoco verranno domani.
 - Je [ferai] du café pour vous.
   es: Haré café para usted.
+  it: Farò il caffè per Lei.
 - Vous [viendrez] demain ?
   es: ¿Vendrá usted mañana?
+  it: Verrà domani?
 
 culture.es:
 En Francia, los pompiers, los bomberos, atienden mucho más que los incendios: inundaciones, caídas y accidentes de tráfico. Se les llama al 18, y el número de emergencias de toda la Unión Europea es el 112.
 
+culture.it:
+In Francia si chiamano i pompiers, cioè i vigili del fuoco, al 18: intervengono molto più che per gli incendi, anche per alluvioni, cadute e incidenti stradali. In Italia i vigili del fuoco rispondono al 115, mentre il 112 è il numero unico di emergenza di tutta l'Unione Europea.
+
 == 68 B1
 numeral: Soixante-huitième leçon
 numeral.pron.es: suasaⁿtüi*syèm* lë*soⁿ*
+numeral.pron.it: suassaⁿtüi*ssyèm* lë*ssoⁿ*
 title: L'homme dont je rêve
 title.es: El hombre con el que sueño
+title.it: L'uomo che sogno
 
 voices: f m f m f m f m f m f m f
 dialogue:
 - L'homme dont je rêve est grand.
   es: El hombre con el que sueño es alto.
   pron.es: lOm … rè‣v …
+  it: L'uomo che sogno è alto.
+  pron.it: lOm … rè‣v …
 - Grand. Bien.
   es: Alto. Bien.
+  it: Alto. Bene.
 - Il a une voix dont on se souvient.
   es: Tiene una voz de la que uno se acuerda.
   pron.es: … vua … su*vyèⁿ*
+  it: Ha una voce di cui ci si ricorda.
+  pron.it: … vua … su*vyèⁿ*
 - Une belle voix.
   es: Una voz bonita.
+  it: Una bella voce.
 - Il fait la cuisine dont j'ai envie.
   es: Cocina lo que a mí me apetece.
   pron.es: … aⁿ*vi*
+  it: Cucina quello di cui ho voglia.
+  pron.it: … aⁿ*vi*
 - Il cuisine bien.
   es: Cocina bien.
+  it: Cucina bene.
 - Il a un chien dont il s'occupe bien.
   es: Tiene un perro del que se ocupa bien.
   pron.es: … sO*küp* …
+  it: Ha un cane di cui si occupa bene.
+  pron.it: … sO*küp* …
 - Un chien. D'accord.
   es: Un perro. De acuerdo.
   pron.es: … da*kO‣r*
+  it: Un cane. D'accordo.
+  pron.it: … da*kO‣r*
 - Il ronfle un peu.
   es: Ronca un poco.
   pron.es: … roⁿfl(ë) …
+  it: Russa un po'.
+  pron.it: … roⁿfl(ë) …
 - Il ronfle ?
   es: ¿Ronca?
+  it: Russa?
 - Un peu. Mais c'est un détail dont je ne parle pas.
   es: Un poco. Pero es un detalle del que no hablo.
   pron.es: … de*tay* …
+  it: Un po'. Ma è un dettaglio di cui non parlo.
+  pron.it: … de*tay* …
 - Madame, cet homme existe déjà, non ?
   es: Señora, ese hombre ya existe, ¿no?
   pron.es: … sèt Om èg*zist* …
+  it: Signora, quest'uomo esiste già, no?
+  pron.it: … sèt Om èg*zist* …
 - Oui. C'est mon mari. Je voulais savoir si vous en avez un deuxième.
   es: Sí. Es mi marido. Quería saber si tiene usted otro igual.
   pron.es: … vu*lè* sa*vua‣r* …
+  it: Sì. È mio marito. Volevo sapere se ne ha un secondo.
+  pron.it: … vu*lè* sa*vua‣r* …
 
 sounds.es:
 1. Voix se dice vua: la oi suena ua, como en voilà, y la x final no suena.
 2. Souvient se dice su*vyèⁿ*: la ou suena u, y la -ient final suena yèⁿ, como en vient, sin la t.
+
+sounds.it:
+1. Voix si dice vua: la oi suona ua, come in voilà, e la x finale non si sente.
+2. Souvient si dice su*vyèⁿ*: la ou suona u, e la -ient finale suona yèⁿ, nasale, come in bien, senza la t.
 
 notes.es:
 1. L'homme dont je rêve: dont es el relativo con de: rêver de es «soñar con», así que l'homme dont je rêve es «el hombre con el que sueño». Dont sustituye a de + el nombre, y el orden de la frase no cambia: je rêve de cet homme, «sueño con ese hombre».
@@ -2262,71 +2492,116 @@ notes.es:
 7. Cet homme existe déjà: exister es «existir», y déjà es «ya». Cet es la forma de ce delante de vocal o h muda, y se dice con la t: cet homme.
 8. Je voulais savoir si vous en avez un deuxième: voulais es el imperfecto de vouloir, «quería». En avez es el pronombre en, que sustituye a un nombre con de: lo veremos más adelante. Un deuxième es «un segundo»; en la traducción va como «otro igual».
 
+notes.it:
+1. L'homme dont je rêve: rêver de è «sognare», che in italiano non ha preposizione: per questo dont diventa «che» (l'uomo che sogno). Dont sostituisce de + il nome, e l'ordine della frase non cambia: je rêve de cet homme, «sogno quest'uomo».
+2. Une voix dont on se souvient: se souvenir de è «ricordarsi di»; con on il verbo va alla terza persona singolare: on se souvient, «ci si ricorda». Qui francese e italiano vanno d'accordo: anche «ricordarsi di» tiene la preposizione.
+3. La cuisine dont j'ai envie: avoir envie de è «avere voglia di», come in italiano. Attenzione: envie può voler dire anche «invidia», ma avoir envie de non ha niente a che vedere con l'invidia; la gelosia è la jalousie.
+4. Un chien dont il s'occupe: s'occuper de è «occuparsi di»; dont riprende quel de, così un chien dont il s'occupe è «un cane di cui si occupa».
+5. Il ronfle un peu: ronfler è «russare», e un peu è «un po'». Ronfle è il presente di il, come parle.
+6. Un détail dont je ne parle pas: parler de è «parlare di». Dont va davanti al soggetto je, come nella nota 1: «di cui non parlo». In italiano basta non: je ne parle pas, «non parlo».
+7. Cet homme existe déjà: exister è «esistere», e déjà è «già». Cet è la forma di ce davanti a vocale o h muta, e la t si sente: cet homme, sèt Om. In italiano c'è l'elisione: quest'uomo.
+8. Je voulais savoir si vous en avez un deuxième: voulais è l'imperfetto di vouloir, «volevo». En avez usa il pronome en, che in italiano è ne: «ne ha un secondo». Un deuxième è «un secondo». Lo vedremo più avanti.
+
 ex1:
 - L'homme dont je parle est là-bas.
   es: El hombre del que hablo está allí.
+  it: L'uomo di cui parlo è laggiù.
 - Je rêve de vacances.
   es: Sueño con unas vacaciones.
+  it: Sogno le vacanze.
 - J'ai envie de sortir.
   es: Tengo ganas de salir.
+  it: Ho voglia di uscire.
 - Il s'occupe de son chien.
   es: Se ocupa de su perro.
+  it: Si occupa del suo cane.
 - Il ronfle toujours.
   es: Siempre ronca.
+  it: Russa sempre.
 
 ex2:
 - Le chien [dont] elle s'occupe est petit.
   es: El perro del que ella se ocupa es pequeño.
+  it: Il cane di cui si occupa è piccolo.
 - J'ai [envie] de partir.
   es: Tengo ganas de irme.
+  it: Ho voglia di partire.
 - Cet homme [existe] vraiment.
   es: Ese hombre existe de verdad.
+  it: Quest'uomo esiste davvero.
 - Je [voulais] un café.
   es: Quería un café.
+  it: Volevo un caffè.
 - Il ne [parle] pas de ça.
   es: No habla de eso.
+  it: Non parla di questo.
 
 == 69 B1
 numeral: Soixante-neuvième leçon
 numeral.pron.es: suasaⁿtnø*vyèm* lë*soⁿ*
+numeral.pron.it: suassaⁿtnø*vyèm* lë*ssoⁿ*
 title: Le 14 Juillet
 title.es: El 14 de julio
+title.it: Il 14 luglio
 
 voices: f f f f f f f f f f
 dialogue:
 - Le 14 juillet, c'est la fête nationale de la France.
   es: El 14 de julio es la fiesta nacional de Francia.
   pron.es: … žüi*yè* … fè‣t nasyo*nal* …
+  it: Il 14 luglio è la festa nazionale della Francia.
+  pron.it: … žüi*yè* … fè‣t nassyo*nal* …
 - Le 14 juillet 1789, le peuple de Paris était en colère.
   es: El 14 de julio de 1789, el pueblo de París estaba indignado.
   pron.es: … pø‣pl(ë) … ko*lè‣r*
+  it: Il 14 luglio 1789, il popolo di Parigi era in collera.
+  pron.it: … pø‣pl(ë) … ko*lè‣r*
 - Il a pris la Bastille, une prison royale.
   es: Tomó la Bastilla, una prisión real.
   pron.es: … bas*tiy* … pri*zoⁿ* rua*yal*
+  it: Ha preso la Bastiglia, una prigione reale.
+  pron.it: … bas*tiy* … pri*zoⁿ* rua*yal*
 - Un an plus tard, on a fêté la Fédération sur le Champ-de-Mars.
   es: Un año después se celebró la Fiesta de la Federación en el Campo de Marte.
   pron.es: … aⁿ … fè*te* … federa*syoⁿ* … shaⁿdë*mars*
+  it: Un anno dopo si è celebrata la Festa della Federazione sul Campo di Marte.
+  pron.it: … aⁿ … fè*te* … federa*ssyoⁿ* … sciaⁿdë*mars*
 - C'est un jour férié depuis 1880.
   es: Es día festivo desde 1880.
   pron.es: … fe*rye* …
+  it: È un giorno festivo dal 1880.
+  pron.it: … fe*rye* …
 - Le matin, il y a un défilé militaire sur les Champs-Élysées.
   es: Por la mañana hay un desfile militar por los Campos Elíseos.
   pron.es: … defi*le* mili*tè‣r* … shaⁿzeli*ze*
+  it: La mattina c'è una sfilata militare sui Campi Elisi.
+  pron.it: … defi*le* mili*tè‣r* … sciaⁿzeli*ze*
 - Le soir, il y a des feux d'artifice près de la tour Eiffel et dans beaucoup de villes.
   es: Por la noche hay fuegos artificiales cerca de la torre Eiffel y en muchas ciudades.
   pron.es: … fø darti*fis* … è*fèl* … vil
+  it: La sera ci sono fuochi d'artificio vicino alla Torre Eiffel e in molte città.
+  pron.it: … fø darti*fis* … è*fèl* … vil
 - Dans les casernes, les pompiers organisent des bals.
   es: En los parques de bomberos, los bomberos organizan bailes.
   pron.es: … ka*zèrn* … Orga*ni‣z* … bal
+  it: Nelle caserme, i vigili del fuoco organizzano dei balli.
+  pron.it: … ka*zèrn* … Orga*ni‣z* … bal
 - C'est une fête dont tout le monde parle.
   es: Es una fiesta de la que todo el mundo habla.
+  it: È una festa di cui tutti parlano.
 - Mais on dit plutôt « le 14 Juillet » que « la fête nationale ».
   es: Pero se dice más «el 14 de julio» que «la fiesta nacional».
   pron.es: … di plü*to* …
+  it: Ma di solito si dice «le 14 Juillet» più che «la fête nationale».
+  pron.it: … di plü*to* …
 
 sounds.es:
 1. Juillet se dice žüi*yè*: la j suena ž, la u es la ü francesa, con los labios redondos, y la -illet final suena yè, sin la t.
 2. Artifice se dice arti*fis*: la c delante de e suena s, y la -e final no suena.
+
+sounds.it:
+1. Juillet si dice žüi*yè*: la j suona ž, come la g di «garage», la u è la ü francese, con le labbra tonde, e la -illet finale suona yè, senza la t.
+2. Artifice si dice arti*fis*: la c davanti a i ed e suona s, come la s di «sera», non come la c di «ciao» o di «cena»; la -e finale non si sente.
 
 notes.es:
 1. Le 14 juillet: la fecha se dice con le más el número y el mes, sin de: le 14 juillet, «el 14 de julio». Solo el primero del mes es premier: le premier mai, «el 1 de mayo».
@@ -2338,78 +2613,113 @@ notes.es:
 7. Une fête dont tout le monde parle: dont con parler de, «hablar de», sigue la regla de la lección 68: la fête dont on parle es «la fiesta de la que se habla».
 8. Mais on dit plutôt: en la conversación se dice más «le 14 Juillet» que «la fête nationale».
 
+notes.it:
+1. Le 14 juillet: la data si dice con le e il numero e il mese, senza de: le 14 juillet, «il 14 luglio». Solo il primo del mese è premier: le premier mai, «il primo maggio».
+2. Le 14 juillet 1789: gli anni si leggono a centinaia: 1789 è mille sept cent quatre-vingt-neuf, «millesettecentottantanove». Si dice anche dix-sept cent quatre-vingt-neuf.
+3. Le peuple était en colère, il a pris la Bastille: l'imperfetto di être, était, descrive com'era il popolo; il passato prossimo, a pris, racconta ciò che è successo. Qui francese e italiano vanno d'accordo: è lo stesso riparto tra imperfetto e passato prossimo. Pris è il participio di prendre, con avoir.
+4. Un an plus tard, on a fêté la Fédération: un an plus tard è «un anno dopo»; fêter è «celebrare», e on a fêté è «si è celebrata».
+5. C'est un jour férié: férié è «festivo», e un jour férié è un giorno in cui non si lavora; anche il primo maggio lo è.
+6. Les casernes: la caserne è «la caserma», e qui è la caserma dei vigili del fuoco. Le bal è un ballo pubblico, aperto a tutti, con musica: non il ballo di sala.
+7. Une fête dont tout le monde parle: dont con parler de, «parlare di», segue la regola della lezione 68: la fête dont on parle è «la festa di cui si parla».
+8. Mais on dit plutôt: nel parlato si dice più spesso «le 14 Juillet» che «la fête nationale».
+
 ex1:
 - Demain est un jour férié.
   es: Mañana es festivo.
+  it: Domani è un giorno festivo.
 - Le soir, il y a une fête.
   es: Por la noche hay una fiesta.
+  it: La sera c'è una festa.
 - Il a pris le train.
   es: Ha cogido el tren.
+  it: Ha preso il treno.
 - Il était fatigué.
   es: Estaba cansado.
+  it: Era stanco.
 - C'est la ville dont je parle.
   es: Es la ciudad de la que hablo.
+  it: È la città di cui parlo.
 
 ex2:
 - Il [a] pris la Bastille.
   es: Tomó la Bastilla.
+  it: Ha preso la Bastiglia.
 - Le peuple [était] en colère.
   es: El pueblo estaba indignado.
+  it: Il popolo era in collera.
 - C'est une [fête] nationale.
   es: Es una fiesta nacional.
+  it: È una festa nazionale.
 - Dans les [casernes], il y a des bals.
   es: En los parques de bomberos hay bailes.
+  it: Nelle caserme ci sono dei balli.
 - Le soir, il y a des feux d'[artifice].
   es: Por la noche hay fuegos artificiales.
+  it: La sera ci sono dei fuochi d'artificio.
 
 == 70 B1
 kind: revision
 numeral: Soixante-dixième leçon
 numeral.pron.es: suasaⁿtdi*zyèm* lë*soⁿ*
+numeral.pron.it: suassaⁿtdi*zyèm* lë*ssoⁿ*
 title: Révision
 title.es: Repaso
+title.it: Ripasso
 
 voices: m f m f m f m f m f m f m
 dialogue:
 - Bonjour. Je voudrais une chambre pour le 14 juillet.
   es: Buenos días. Quisiera una habitación para el 14 de julio.
   refs: 15 69
+  it: Buongiorno. Vorrei una camera per il 14 luglio.
 - Désolée, monsieur, il n'y a plus de chambres.
   es: Lo siento, señor, ya no quedan habitaciones.
   refs: 38 41
+  it: Mi dispiace, signore, non ci sono più camere.
 - Pas une seule ?
   es: ¿Ni una?
   refs: 63
+  it: Nemmeno una?
 - Pas une seule. Tout le monde viendra pour le feu d'artifice.
   es: Ni una. Todo el mundo vendrá para los fuegos artificiales.
   refs: 64 67 69
+  it: Nemmeno una. Tutti verranno per i fuochi d'artificio.
 - Je sais. C'est le feu d'artifice dont je rêve depuis longtemps.
   es: Ya lo sé. Son los fuegos artificiales con los que sueño desde hace mucho.
   refs: 40 68 69
+  it: Lo so. Sono i fuochi d'artificio che sogno da tanto tempo.
 - Si quelqu'un part, je vous téléphonerai. Votre numéro ?
   es: Si alguien se va, lo llamaré. ¿Su número?
   refs: 58 67
+  it: Se qualcuno parte, Le telefono. Il Suo numero?
 - Vous avez déjà le mien. J'ai téléphoné hier.
   es: Ya tiene usted el mío. Llamé ayer.
   refs: 45 64
+  it: Lei ha già il mio. Ho telefonato ieri.
 - Ah, c'était vous !
   es: ¡Ah, era usted!
   refs: 66
+  it: Ah, era Lei!
 - Oui. Vous savez, quand j'étais jeune, je dormais sur la plage.
   es: Sí. ¿Sabe? Cuando era joven, dormía en la playa.
   refs: 33 66
+  it: Sì. Sa, quando ero giovane dormivo sulla spiaggia.
 - Sur la plage ? Il faisait beau, alors ?
   es: ¿En la playa? ¿Entonces hacía buen tiempo?
   refs: 51
+  it: Sulla spiaggia? Allora faceva bel tempo?
 - Il faisait toujours beau.
   es: Siempre hacía buen tiempo.
   refs: 51 52
+  it: Faceva sempre bel tempo.
 - Vous viendrez quand même ?
   es: ¿Vendrá usted de todas formas?
   refs: 67
+  it: Verrà lo stesso?
 - Je viendrai. J'apporterai ma serviette.
   es: Vendré. Llevaré mi toalla.
   refs: 67
+  it: Verrò. Porterò il mio asciugamano.
 
 notes.es:
 Esta lección recoge las seis anteriores, de la 64 a la 69. No hay nada que aprender de memoria: las tablas sirven para volver a mirar, y las dudas son normales.
@@ -2484,6 +2794,80 @@ Concuerdan con lo poseído, no con quien posee: la mienne, porque valise es feme
 La fecha lleva le sin de: le 14 juillet. Cent, deux cents y un million de todavía no aparecen en los diálogos del curso, y por eso no están en esta tabla.
 
 Con esto has repasado las lecciones de la 64 a la 69: lo que todavía no te salga, vuelve a leerlo en voz alta mañana.
+
+notes.it:
+Questa lezione raccoglie le sei precedenti, dalla 64 alla 69. Non c'è niente da imparare a memoria: le tabelle servono per tornarci sopra, e i dubbi sono normali.
+
+1. Il futuro e aller + infinito (lezioni 67 e 63)
+
+| Forma | Italiano | Esempio |
+|---|---|---|
+| je viendrai | verrò | Je viendrai demain (67) |
+| vous serez | Lei sarà | Vous serez à l'heure ? (67) |
+| je serai | sarò | Je serai chez vous à neuf heures (67) |
+| j'aurai | avrò | J'aurai tout (67) |
+| je ferai | farò | Je ferai mon possible (67) |
+| on verra | vedremo | On verra demain (67) |
+| ils viendront | verranno | Les pompiers viendront (67) |
+| ça coûtera | costerà | Et ça coûtera combien ? (67) |
+
+Il futuro si forma con l'infinito e le desinenze -ai, -as, -a, -ons, -ez, -ont. Qui francese e italiano vanno d'accordo: anche in italiano il futuro parte dall'infinito. In -re il francese perde la e (je prendrai), l'italiano la tiene (prenderò), come si è visto nella lezione 67, nota 1. Le forme irregolari, serai, aurai, ferai, viendrai e verrai, cambiano la radice, ma la r resta davanti alla desinenza, come in italiano. Con quand, il futuro esprime un momento successivo: Et quand vous viendrez (67), «e quando verrà». Per ciò che sta per succedere il francese usa aller più infinito: Il va pleuvoir (63), «sta per piovere».
+
+2. L'imperfetto e il passato prossimo (lezioni 66 e 69)
+
+| Forma | Italiano | Esempio |
+|---|---|---|
+| tu faisais | facevi | Tu faisais le tour du village (66) |
+| on lisait | leggevamo | On lisait, on jouait aux cartes (66) |
+| j'étais | ero | Quand j'étais petit (66) |
+| c'était | era | C'était loin ? (66) |
+| il fallait | bisognava | Il fallait marcher une heure (66) |
+| on allait | andavamo | On allait à pied (66) |
+| il était en colère | era in collera (imperfetto) | Le peuple était en colère (69) |
+| il a pris la Bastille | ha preso la Bastiglia (passato prossimo) | Il a pris la Bastille (69) |
+
+L'imperfetto si forma con la radice di nous (nous faisons, je faisais) e le desinenze -ais, -ais, -ait, -ions, -iez, -aient; être è l'eccezione, con ét-. In italiano la radice è quella dell'infinito: fare, facevo. Descrive ciò che era abituale o come stavano le cose. Il passato prossimo racconta ciò che è successo una volta: il a pris la Bastille, «ha preso la Bastiglia». Qui francese e italiano vanno d'accordo: è lo stesso riparto tra imperfetto e passato prossimo.
+
+3. Dont con de (lezione 68)
+
+| Forma | Italiano | Esempio |
+|---|---|---|
+| rêver de | sognare | L'homme dont je rêve (68) |
+| parler de | parlare di | Un détail dont je ne parle pas (68) |
+| se souvenir de | ricordarsi di | Une voix dont on se souvient (68) |
+| avoir envie de | avere voglia di | La cuisine dont j'ai envie (68) |
+| s'occuper de | occuparsi di | Un chien dont il s'occupe bien (68) |
+
+Dont sostituisce de + nome. Con rêver de in italiano non c'è preposizione: sognare, e dont diventa «che», come in l'uomo che sogno. Con gli altri verbi la preposizione resta, e la traduzione è «di cui», come in un cane di cui si occupa.
+
+4. I pronomi possessivi (lezione 64)
+
+| Forma | Italiano | Esempio |
+|---|---|---|
+| la mienne | la mia | C'est la mienne (64) |
+| le mien | il mio | Vous avez déjà le mien (questo ripasso) |
+| les miens | i miei | Ce ne sont pas les miens (64) |
+| la vôtre | la Sua | La vôtre ? (64) |
+| le sien | il suo | Plus chaud que le sien ? (29) |
+| le tien | il tuo | lezione 64, nota 2 |
+| le nôtre | il nostro | lezione 64, nota 2 |
+| le leur | il loro | lezione 64, nota 2 |
+
+Concordano con la cosa posseduta, non con chi possiede: la mienne, perché valise è femminile. In francese l'articolo non si toglie mai: c'est la mienne, non «c'est mienne». In italiano «è mia», senza articolo, è normale: è una differenza da tenere a mente.
+
+5. Numeri fino a mille e date (lezioni 47, 65 e 69)
+
+| Forma | Italiano | Esempio |
+|---|---|---|
+| mille | mille | Celle-ci vaut vingt mille euros (47) |
+| le 14 juillet 1789 | il 14 luglio 1789 | Le 14 juillet 1789 (69) |
+| le premier mai | il primo maggio | Le premier mai (69, nota 1) |
+| le XVIIe siècle | il XVII secolo | Le canal dont on parle date du XVIIe siècle (65) |
+| mille sept cent quatre-vingt-neuf | millesettecentottantanove | 1789, lezione 69, nota 2 |
+
+La data si dice con le senza de, come in italiano «il 14 luglio». Cent, deux cents e un million non compaiono ancora nei dialoghi del corso, e per questo non sono in questa tabella.
+
+Con questo hai ripassato le lezioni dalla 64 alla 69: quello che ancora non ti esce, rileggilo ad alta voce domani.
 
 == 71 B1
 numeral: Soixante et onzième leçon
