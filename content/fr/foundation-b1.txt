@@ -5,49 +5,77 @@ bases: es
 == 51 B1
 numeral: Cinquante et unième leçon
 numeral.pron.es: sèⁿ*kaⁿt* e ü*nyèm* lë*soⁿ*
+numeral.pron.it: sèⁿ*kaⁿt* e ü*nyèm* lë*ssoⁿ*
 title: Quel temps !
 title.es: ¡Qué tiempo!
+title.it: Che tempo!
 
 voices: f m f m f m f m f m f m
 dialogue:
 - Quel temps !
   es: ¡Qué tiempo!
   pron.es: … taⁿ
+  it: Che tempo!
+  pron.it: … taⁿ
 - Quelle pluie !
   es: ¡Qué lluvia!
   pron.es: … plüi
+  it: Che pioggia!
+  pron.it: … plüi
 - Hier, il faisait si beau.
   es: Ayer hacía tan buen tiempo.
   pron.es: yè‣r … fë*zè* …
+  it: Ieri faceva così bel tempo.
+  pron.it: yè‣r … fë*zè* …
 - Hier, nous étions à Paris.
   es: Ayer estábamos en París.
   pron.es: … e*tyoⁿ* …
+  it: Ieri eravamo a Parigi.
+  pron.it: … e*tyoⁿ* …
 - Et il faisait beau à Paris ?
   es: ¿Y en París hacía buen tiempo?
+  it: E a Parigi faceva bel tempo?
 - Il faisait trente-cinq degrés.
   es: Hacía treinta y cinco grados.
   pron.es: … dë*gre*
+  it: Faceva trentacinque gradi.
+  pron.it: … dë*gre*
 - Quelle chaleur !
   es: ¡Qué calor!
   pron.es: … sha*lœ‣r*
+  it: Che caldo!
+  pron.it: … scia*lœ‣r*
 - Ici, il fait frais.
   es: Aquí hace fresco.
   pron.es: … frè
+  it: Qui fa fresco.
+  pron.it: … frè
 - Il fait froid, tu veux dire.
   es: Hace frío, querrás decir.
   pron.es: … di‣r
+  it: Fa freddo, vuoi dire.
+  pron.it: … di‣r
 - C'est la Normandie : il pleut, puis il fait soleil, puis il pleut.
   es: Es Normandía: llueve, luego hace sol, luego llueve otra vez.
   pron.es: … nOrmaⁿ*di* … so*lèy* …
+  it: È la Normandia: piove, poi c'è il sole, poi piove di nuovo.
+  pron.it: … nOrmaⁿ*di* … so*lèy* …
 - Quand est-ce qu'il fait soleil ?
   es: ¿Cuándo hace sol?
+  it: Quando c'è il sole?
 - Pendant que tu achètes un parapluie.
   es: Mientras compras un paraguas.
   pron.es: paⁿ*daⁿ* … a*shèt* …
+  it: Mentre compri un ombrello.
+  pron.it: paⁿ*daⁿ* … a*scèt* …
 
 sounds.es:
 1. Pluie se dice plüi: la u francesa, con los labios muy redondos, se desliza hacia la i. Chaleur se dice sha*lœ‣r*: la ch suena sh, como en «¡sh!», y la eu delante de r se dice œ, con los labios de la o abierta.
 2. Parapluie se dice para*plüi*: la misma pluie del diálogo, con el acento en la última sílaba.
+
+sounds.it:
+1. Pluie si dice plüi: la u francese, con le labbra molto tonde, scivola verso la i. Chaleur si dice scia*lœ‣r*: la ch suona sc, e la eu davanti alla r si dice œ, con le labbra della o aperta.
+2. Parapluie si dice para*plüi*: è la stessa pluie del dialogo, con la voce sull'ultima sillaba, non sulla penultima come in italiano.
 
 notes.es:
 1. Quel temps !, quelle pluie !, quelle chaleur !: quel y quelle son el «¡qué!» de las exclamaciones, como en la pregunta quelle heure (lección 11). Quel es masculino y quelle femenino, y concuerdan con el nombre: quel temps, quelle pluie.
@@ -59,78 +87,127 @@ notes.es:
 7. Il pleut, puis il fait soleil: llueve, luego hace sol. La lluvia y la nieve tienen verbo propio, pleuvoir (il pleut, «llueve») y neiger (il neige, «nieva»), pero el sol va con faire: il fait soleil, «hace sol». También se dice il y a du soleil, que verás en la lección 56.
 8. Pendant que tu achètes un parapluie: pendant que es «mientras», y va seguido de un verbo en presente como en español: pendant que tu achètes es «mientras compras». El parapluie, «el paraguas», ya lo viste en la lección 35.
 
+notes.it:
+1. Quel temps !, quelle pluie !, quelle chaleur !: quel e quelle sono il «che» delle esclamazioni, e concordano con il nome: quel temps è maschile, quelle pluie femminile. In italiano «che» non cambia mai, come nella domanda quelle heure (lezione 11), «che ora». Qui il francese cambia e l'italiano no.
+2. Il faisait si beau: con il tempo si usa faire, come in italiano: il fait beau, «fa bel tempo»; il fait froid, «fa freddo»; il fait chaud, «fa caldo». Qui francese e italiano vanno d'accordo.
+3. Ici, il fait frais: frais è «fresco», come in italiano. Froid è «freddo»: il fait froid, o j'ai froid, «ho freddo», come nella lezione 20.
+4. Hier, nous étions à Paris: hier è «ieri». Il faisait e nous étions sono l'imperfetto, «faceva» ed «eravamo»: lo vedremo più avanti.
+5. Trente-cinq degrés: trentacinque gradi. Degré è «grado», anche di temperatura, come in italiano: il faisait trente-cinq degrés, «faceva trentacinque gradi».
+6. Il fait froid, tu veux dire: vouloir dire è «voler dire», come in italiano. Tu veux dire serve a correggere ciò che l'altro ha appena detto, e il verbo vouloir l'hai visto nella lezione 27.
+7. Il pleut, puis il fait soleil: piove, poi c'è il sole. La pioggia e la neve hanno un verbo proprio, pleuvoir (il pleut, «piove») e neiger (il neige, «nevica»). Il sole va con faire, il fait soleil, dove l'italiano dice «c'è il sole». Il y a du soleil, «c'è del sole», lo vedrai nella lezione 56.
+8. Pendant que tu achètes un parapluie: pendant que è «mentre», e vuole il presente, come in italiano: pendant que tu achètes è «mentre compri». Il parapluie, «l'ombrello», l'hai visto nella lezione 35.
+
 ex1:
 - Il faisait froid hier.
   es: Ayer hacía frío.
+  it: Ieri faceva freddo.
 - Quel beau temps ce matin !
   es: ¡Qué buen tiempo hace esta mañana!
+  it: Che bel tempo stamattina!
 - Il pleut, puis il fait soleil.
   es: Llueve, luego hace sol.
+  it: Piove, poi c'è il sole.
 - Pendant que tu achètes le pain, je travaille.
   es: Mientras tú compras el pan, yo trabajo.
+  it: Mentre tu compri il pane, io lavoro.
 - Quelle chaleur dans cette ville !
   es: ¡Qué calor hace en esta ciudad!
+  it: Che caldo in questa città!
 
 ex2:
 - Hier, il [faisait] si beau.
   es: Ayer hacía tan buen tiempo.
+  it: Ieri faceva così bel tempo.
 - [Quelle] pluie !
   es: ¡Qué lluvia!
+  it: Che pioggia!
 - Ici, il [fait] frais.
   es: Aquí hace fresco.
+  it: Qui fa fresco.
 - Il pleut, [puis] il fait soleil.
   es: Llueve, luego hace sol.
+  it: Piove, poi c'è il sole.
 - [Pendant] que tu achètes un parapluie.
   es: Mientras compras un paraguas.
+  it: Mentre compri un ombrello.
 
 culture.es:
 Normandía tiene acantilados famosos, como los de Étretat, y playas donde desembarcaron las tropas aliadas el 6 de junio de 1944, el Día D. La sidra y el camembert son típicos de la región: el camembert toma su nombre de un pueblo normando.
 
+culture.it:
+La Normandia ha scogliere famose, come quelle di Étretat, e spiagge dove sbarcarono le truppe alleate il 6 giugno 1944, il D-Day. Il sidro e il camembert sono tipici della regione: il camembert prende il nome da un paese normanno.
+
 == 52 B1
 numeral: Cinquante-deuxième leçon
 numeral.pron.es: sèⁿkaⁿtdø*zyèm* lë*soⁿ*
+numeral.pron.it: sèⁿkaⁿtdø*zyèm* lë*ssoⁿ*
 title: Pas encore
 title.es: Todavía no
+title.it: Non ancora
 
 voices: f m f m f m f m f m f m f
 dialogue:
 - Tu as déjà fini tes devoirs ?
   es: ¿Ya has terminado los deberes?
   pron.es: … fi*ni* te dë*vua‣r*
+  it: Hai già finito i compiti?
+  pron.it: … fi*ni* te dë*vua‣r*
 - Pas encore.
   es: Todavía no.
+  it: Non ancora.
 - Tu as encore des exercices ?
   es: ¿Todavía te quedan ejercicios?
   pron.es: … ègzèr*sis*
+  it: Hai ancora degli esercizi?
+  pron.it: … ègzèr*sis*
 - Encore trois.
   es: Tres más.
+  it: Altri tre.
 - Tu es toujours sur les maths ?
   es: ¿Sigues con mates?
   pron.es: … mat
+  it: Sei ancora su matematica?
+  pron.it: … mat
 - Toujours.
   es: Todavía.
+  it: Sì, ancora.
 - Tu ne fais plus d'anglais ?
   es: ¿Ya no haces inglés?
   pron.es: … fè … daⁿ*glè*
+  it: Non fai più inglese?
+  pron.it: … fè … daⁿ*glè*
 - J'ai déjà fini l'anglais.
   es: Ya he terminado inglés.
   pron.es: … laⁿ*glè*
+  it: Ho già finito inglese.
+  pron.it: … laⁿ*glè*
 - Bravo. Et l'histoire ?
   es: ¡Muy bien! ¿Y la historia?
   pron.es: … lis*tua‣r*
+  it: Bravo. E la storia?
+  pron.it: … lis*tua‣r*
 - Je la fais toujours à la fin.
   es: La hago siempre al final.
+  it: La faccio sempre alla fine.
 - Tu as besoin d'aide ?
   es: ¿Necesitas ayuda?
   pron.es: … bë*zuèⁿ* dèd
+  it: Hai bisogno di aiuto?
+  pron.it: … bë*zuèⁿ* dèd
 - Oui. Tu peux faire les maths ?
   es: Sí. ¿Puedes hacer mates?
+  it: Sì. Puoi fare matematica?
 - Je ne sais plus faire les maths.
   es: Ya no sé hacer mates.
+  it: Non so più fare matematica.
 
 sounds.es:
 1. Devoirs se dice dë*vua‣r*: la oi suena ua, como en «agua», y la -s final no suena.
 2. Besoin se dice bë*zuèⁿ*: la -oin final suena uèⁿ, con la vocal nasal y sin oír la n.
+
+sounds.it:
+1. Devoirs si dice dë*vua‣r*: la oi suona ua, come in «quando», e la -s finale non suona.
+2. Besoin si dice bë*zuèⁿ*: la -oin finale suona uèⁿ, con la vocale nasale e senza sentire la n.
 
 notes.es:
 1. Déjà: ya, en una pregunta o en una respuesta: tu as déjà fini es «¿ya has terminado?». Ya lo viste en la lección 29 (il a déjà trente cravates).
@@ -142,76 +219,124 @@ notes.es:
 7. Tu peux faire: puedes hacer. Peux es de pouvoir, y ya lo viste en la lección 18 (je ne peux pas).
 8. Je la fais: la sustituye a l'histoire, que es femenino, y va delante del verbo, como le en la lección 31 (je ne le vois pas).
 
+notes.it:
+1. Déjà: già, in una domanda o in una risposta: tu as déjà fini è «hai già finito?». Qui francese e italiano vanno d'accordo. Lo hai visto nella lezione 29 (il a déjà trente cravates).
+2. Pas encore: non ancora. Encore, senza negazione, è «ancora», «altri» o «un'altra volta»: encore trois, «altri tre». Lo hai visto nella lezione 43 (vous avez encore votre montre ?).
+3. Toujours: sempre, e anche ancora. Come risposta vuol dire «sì, ancora»; je la fais toujours è «la faccio sempre». Lo hai visto nella lezione 11 (tu as toujours faim).
+4. Ne ... plus: non ... più. Ne circonda il verbo, come ne ... pas: tu ne fais plus è «non fai più», je ne sais plus è «non so più». In italiano c'è solo non davanti al verbo e più dopo. Lo vedrai in ordine nella lezione 56.
+5. Avoir besoin de: avere bisogno di, come in italiano. Tu as besoin d'aide è «hai bisogno di aiuto?»: dopo besoin va de, e il nome che segue va senza articolo, come in italiano: d'aide, «di aiuto».
+6. Les devoirs: i compiti per casa, non «i doveri». Attenzione: le devoir, al singolare, è «il dovere», e il verbo devoir l'hai visto nella lezione 45.
+7. Tu peux faire: puoi fare. Peux è di pouvoir, e lo hai visto nella lezione 18 (je ne peux pas).
+8. Je la fais: la sostituisce l'histoire, che è femminile, e sta davanti al verbo, come in italiano: la faccio. Lo hai visto con le nella lezione 31 (je ne le vois pas).
+
 ex1:
 - Tu as déjà mangé ?
   es: ¿Ya has comido?
+  it: Hai già mangiato?
 - Je n'ai plus faim.
   es: Ya no tengo hambre.
+  it: Non ho più fame.
 - Il a besoin de vacances.
   es: Necesita vacaciones.
+  it: Ha bisogno di vacanze.
 - Je n'ai pas encore fini.
   es: Todavía no he terminado.
+  it: Non ho ancora finito.
 - Mes devoirs sont toujours là.
   es: Mis deberes siguen ahí.
+  it: I miei compiti sono ancora lì.
 
 ex2:
 - Tu as [déjà] fini tes devoirs ?
   es: ¿Ya has terminado los deberes?
+  it: Hai già finito i compiti?
 - Pas [encore].
   es: Todavía no.
+  it: Non ancora.
 - Je ne sais [plus] faire les maths.
   es: Ya no sé hacer mates.
+  it: Non so più fare matematica.
 - Tu as [besoin] d'aide ?
   es: ¿Necesitas ayuda?
+  it: Hai bisogno di aiuto?
 - Je la [fais] toujours à la fin.
   es: La hago siempre al final.
+  it: La faccio sempre alla fine.
 
 culture.es:
 En Francia, la primaria se llama l'école primaire y la secundaria obligatoria es le collège, para alumnos de once a quince años. Después viene le lycée. Hacer los deberes se dice faire ses devoirs.
 
+culture.it:
+In Francia la scuola elementare si chiama école primaire e le medie sono il collège, per i ragazzi dagli undici ai quindici anni: le nostre medie finiscono a quattordici. Poi viene il lycée, il liceo. Fare i compiti si dice faire ses devoirs.
+
 == 53 B1
 numeral: Cinquante-troisième leçon
 numeral.pron.es: sèⁿkaⁿttrua*zyèm* lë*soⁿ*
+numeral.pron.it: sèⁿkaⁿttrua*zyèm* lë*ssoⁿ*
 title: Je suis en train de cuisiner
 title.es: Estoy cocinando
+title.it: Sto cucinando
 
 voices: f m f m f m f m f m f m
 dialogue:
 - Allô ? Tu es en train de faire quoi ?
   es: ¿Diga? ¿Qué estás haciendo?
+  it: Pronto? Che cosa stai facendo?
 - Je suis en train de cuisiner.
   es: Estoy cocinando.
   pron.es: … küizi*ne*
+  it: Sto cucinando.
+  pron.it: … küizi*ne*
 - Toi ? Cuisiner ? Qu'est-ce que tu prépares ?
   es: ¿Tú? ¿Cocinar? ¿Qué preparas?
   pron.es: … pre*pa‣r*
+  it: Tu? Cucinare? Che cosa prepari?
+  pron.it: … pre*pa‣r*
 - Un gratin dauphinois.
   es: Un gratin dauphinois (un gratinado de patatas).
   pron.es: … gra*tèⁿ* dofi*nua*
+  it: Un gratin dauphinois (un gratinato di patate).
+  pron.it: … gra*tèⁿ* dofi*nua*
 - Avec quoi ?
   es: ¿Con qué?
+  it: Con che cosa?
 - Des pommes de terre, de la crème, du fromage.
   es: Patatas, nata y queso.
   pron.es: … pOm … tè‣r … krèm … fro*ma‣ž*
+  it: Patate, panna e formaggio.
+  pron.it: … pOm … tè‣r … krèm … fro*ma‣ž*
 - Et ça sent bon ?
   es: ¿Y huele bien?
   pron.es: … saⁿ …
+  it: E profuma bene?
+  pron.it: … saⁿ …
 - Ça sent... fort.
   es: Huele... fuerte.
+  it: Ha un odore forte.
 - Et ce bruit ?
   es: ¿Y ese ruido?
+  it: E questo rumore?
 - C'est l'alarme.
   es: Es la alarma.
+  it: È l'allarme.
 - Quelle alarme ?
   es: ¿Qué alarma?
   pron.es: … a*larm*
+  it: Quale allarme?
+  pron.it: … a*larm*
 - L'alarme incendie. Elle est en train de sonner.
   es: La de incendios. Está sonando.
   pron.es: … sO*ne*
+  it: L'allarme antincendio. Sta suonando.
+  pron.it: … sO*ne*
 
 sounds.es:
 1. Gratin se dice gra*tèⁿ*: la -in final es la nasal èⁿ de vin (lección 26). Dauphinois se dice dofi*nua*: la -oi suena ua, como en trois.
 2. Pommes de terre se dice pOm dë tè‣r: la o de pomme es abierta, la -mm- suena m simple, y la -e final de terre se apaga.
+
+sounds.it:
+1. Gratin si dice gra*tèⁿ*: la -in finale è la nasale èⁿ, senza sentire la n, come in vin (lezione 16). Dauphinois si dice dofi*nua*: la -oi suona ua, come in «quando».
+2. Pommes de terre si dice pOm dë tè‣r: la o di pomme è aperta, la mm si dice m semplice, senza allungarla come in italiano, e la -e finale di terre non suona.
 
 notes.es:
 1. En train de: estar más gerundio. Je suis en train de cuisiner es «estoy cocinando», y se dice con être y un infinitivo, nunca «je suis cuisinant». Tu es en train de faire quoi es «¿qué estás haciendo?».
@@ -222,79 +347,129 @@ notes.es:
 6. L'alarme incendie: la alarma de incendios, sin de, como en la lección 46. C'est l'alarme es «es la alarma», con c'est y el artículo.
 7. Elle est en train de sonner: sonner es «sonar», y se dice de los timbres y las alarmas.
 
+notes.it:
+1. En train de è come l'italiano sta + gerundio: je suis en train de cuisiner è «sto cucinando». Si costruisce con être e un infinito, e non si dice «je suis cuisinant».
+2. Qu'est-ce que tu prépares ?: il presente semplice dice anche ciò che succede ora, come in italiano: tu prépares è «prepari», e in questa domanda «che cosa prepari?». La forma con en train de è più forte, ma non è obbligatoria. Qui francese e italiano vanno d'accordo.
+3. Toi ?: «tu», con enfasi. Come moi nella lezione 2, toi sta da solo o separato da una virgola, e qui reagisce a ciò che l'altro ha appena sentito.
+4. De la crème, du fromage: il partitivo (lezione 6), «della panna, del formaggio». In italiano si può anche dire «panna, formaggio», senza articolo: il francese non può. Des pommes de terre è il suo plurale: «patate». La pomme sola è «la mela»; la pomme de terre, letteralmente «mela di terra», è la patata.
+5. Ça sent bon, ça sent fort: sentir qui vuol dire «odorare»: ça sent bon è «profuma bene», ça sent fort è «ha un odore forte». In italiano per un buon odore si dice «profumare». Sentir vuol dire anche «sentire» (je sens, «sento»): il contesto decide.
+6. L'alarme incendie: «l'allarme antincendio». Il francese mette il tipo dopo il nome, senza preposizione; in italiano il tipo diventa un aggettivo: allarme antincendio. C'est l'alarme è «è l'allarme», con c'est e l'articolo.
+7. Elle est en train de sonner: sonner è «suonare», e si dice dei campanelli e delle sveglie. Elle riprende l'alarme, che in francese è femminile, mentre in italiano «allarme» è maschile.
+
 ex1:
 - Je suis en train de lire.
   es: Estoy leyendo.
+  it: Sto leggendo.
 - Qu'est-ce que tu fais dans la cuisine ?
   es: ¿Qué haces en la cocina?
+  it: Che cosa fai in cucina?
 - Ça sent bon dans la cuisine.
   es: Huele bien en la cocina.
+  it: In cucina profuma bene.
 - Il y a un café sur le bureau.
   es: Hay un café en el escritorio.
+  it: C'è un caffè sulla scrivania.
 - Je vais sonner à dix heures.
   es: Voy a llamar al timbre a las diez.
+  it: Suonerò alle dieci.
 
 ex2:
 - Je suis en [train] de cuisiner.
   es: Estoy cocinando.
+  it: Sto cucinando.
 - Tu [prépares] le déjeuner ?
   es: ¿Preparas el almuerzo?
+  it: Prepari il pranzo?
 - Ça [sent] bon.
   es: Huele bien.
+  it: Profuma bene.
 - Des pommes de [terre], de la crème.
   es: Patatas, nata.
+  it: Patate, panna.
 - Elle est en train de [sonner].
   es: Está sonando.
+  it: Sta suonando.
 
 culture.es:
 El gratin dauphinois viene del Delfinado (le Dauphiné), la antigua región de Grenoble. La receta tradicional lleva patatas en láminas, nata o leche y un poco de ajo, y no lleva queso: muchos cocineros caseros se lo ponen igualmente.
 
+culture.it:
+Il gratin dauphinois viene dal Delfinato (le Dauphiné), l'antica regione di Grenoble. La ricetta tradizionale prevede patate a fette, panna o latte e un po' d'aglio, e non prevede formaggio: molti cuochi casalinghi ce lo mettono lo stesso.
+
 == 54 B1
 numeral: Cinquante-quatrième leçon
 numeral.pron.es: sèⁿkaⁿtkatri*èm* lë*soⁿ*
+numeral.pron.it: sèⁿkaⁿtkatri*èm* lë*ssoⁿ*
 title: En même temps
 title.es: Al mismo tiempo
+title.it: Nello stesso tempo
 
 voices: f f f f m f m f m f m f
 dialogue:
 - Regarde-le : il court en téléphonant.
   es: Míralo: corre hablando por teléfono.
   pron.es: … ku‣r … telefo*naⁿ*
+  it: Guardalo: corre parlando al telefono.
+  pron.it: … ku‣r … telefo*naⁿ*
 - Et il mange en courant.
   es: Y come corriendo.
   pron.es: … ku*raⁿ*
+  it: E mangia correndo.
+  pron.it: … ku*raⁿ*
 - Il lit ses messages en traversant la rue.
   es: Lee sus mensajes al cruzar la calle.
   pron.es: … li … mè*sa‣ž* … travèr*saⁿ* … rü
+  it: Legge i messaggi attraversando la strada.
+  pron.it: … li … mè*ssa‣ž* … travèr*saⁿ* … rü
 - Il fait tout en même temps.
   es: Hace todo al mismo tiempo.
   pron.es: … mè‣m …
+  it: Fa tutto nello stesso tempo.
+  pron.it: … mè‣m …
 - C'est efficace.
   es: Es eficaz.
   pron.es: … efi*kas*
+  it: È efficace.
+  pron.it: … efi*kas*
 - C'est dangereux.
   es: Es peligroso.
   pron.es: … daⁿž*rø*
+  it: È pericoloso.
+  pron.it: … daⁿž*rø*
 - Tiens, il s'arrête.
   es: Mira, se para.
   pron.es: tyèⁿ … sa*rè‣t*
+  it: Guarda, si ferma.
+  pron.it: tyèⁿ … sa*rè‣t*
 - Il cherche quelque chose.
   es: Busca algo.
   pron.es: … shèrsh …
+  it: Cerca qualcosa.
+  pron.it: … scèrsc' …
 - Son téléphone ?
   es: ¿Su teléfono?
+  it: Il suo telefono?
 - Non, il l'a dans la main.
   es: No, lo tiene en la mano.
   pron.es: … la …
+  it: No, lo ha in mano.
+  pron.it: … la …
 - Alors quoi ?
   es: ¿Entonces qué?
+  it: E allora che cosa?
 - Il cherche le parc. Il ne sait pas où il est.
   es: Busca el parque. No sabe dónde está.
   pron.es: … park …
+  it: Cerca il parco. Non sa dov'è.
+  pron.it: … park …
 
 sounds.es:
 1. Téléphonant se dice telefo*naⁿ*: la -ant final se oye como aⁿ nasal, y la -t no suena.
 2. Dangereux se dice daⁿž*rø*: la g delante de e suena ž, y la -x final no suena; la eu se dice ø, con los labios de la o y la lengua de la e.
+
+sounds.it:
+1. Téléphonant si dice telefo*naⁿ*: la -ant finale suona aⁿ nasale, e la -t non suona.
+2. Dangereux si dice daⁿž*rø*: la g davanti alla e suona ž, la -x finale non suona, e la eu si dice ø, con le labbra della o e la lingua della e.
 
 notes.es:
 1. En téléphonant: el gerundio francés, en + -ant, «hablando por teléfono». Se forma con la base de la forma nous: nous téléphonons, en téléphonant; nous courons, en courant. Solo tres son irregulares: en étant (être), en ayant (avoir) y en sachant (savoir).
@@ -306,75 +481,123 @@ notes.es:
 7. Chercher es «buscar», y se dice sin preposición: il cherche quelque chose es «busca algo», no «busca de algo». Quelque chose, «algo», ya lo viste en la lección 38.
 8. Il l'a dans la main: l' es le, «lo», y va delante de avoir. La main lleva artículo, como en español «en la mano», y no sa main, porque es una parte del cuerpo. Il ne sait pas où il est: ne ... pas rodea a sait, «no sabe» (de savoir, lección 33), y est, «está», es de être.
 
+notes.it:
+1. En téléphonant: il gerundio francese, en + -ant, «parlando al telefono». Si forma dalla base della forma nous: nous téléphonons, en téléphonant; nous courons, en courant. Solo tre sono irregolari: en étant, en ayant, en sachant.
+2. Il mange en courant: «mangia correndo». Il gerundio dice ciò che succede insieme al verbo principale, come in italiano. Qui francese e italiano vanno d'accordo.
+3. En traversant la rue: «attraversando la strada». Con lo stesso en + -ant, traversant viene da nous traversons; in italiano si dice attraversando.
+4. En même temps: allo stesso tempo. Même va davanti al nome, come in italiano lo stesso tempo: même temps, «stesso tempo».
+5. Tiens: «guarda» o «ecco», dal verbo tenir. Qui è «guarda»: tiens, il s'arrête, «guarda, si ferma».
+6. S'arrêter è «fermarsi». È un verbo riflessivo, con il pronome se davanti, come in italiano: il s'arrête, «si ferma».
+7. Chercher è «cercare» e non vuole preposizione, come in italiano: il cherche quelque chose è «cerca qualcosa». Quelque chose, «qualcosa», l'hai visto nella lezione 38.
+8. Il l'a dans la main: l' è le, «lo», e sta davanti ad avoir, come in italiano: «lo ha in mano». Con le parti del corpo il francese usa l'articolo, la main, non il possessivo; in italiano si dice «in mano», senza articolo. Il ne sait pas où il est: ne ... pas circonda sait, «non sa» (savoir, lezione 33), e est è di être, «è».
+
 ex1:
 - Il court dans le parc.
   es: Corre por el parque.
+  it: Corre nel parco.
 - Il mange en téléphonant.
   es: Come hablando por teléfono.
+  it: Mangia parlando al telefono.
 - Ce n'est pas dangereux.
   es: No es peligroso.
+  it: Non è pericoloso.
 - Je cherche ma voiture.
   es: Busco mi coche.
+  it: Cerco la mia macchina.
 - Il est dans la rue.
   es: Está en la calle.
+  it: È in strada.
 
 ex2:
 - Il court en [téléphonant].
   es: Corre hablando por teléfono.
+  it: Corre parlando al telefono.
 - Il mange en [courant].
   es: Come corriendo.
+  it: Mangia correndo.
 - Il fait tout en même [temps].
   es: Hace todo al mismo tiempo.
+  it: Fa tutto nello stesso tempo.
 - Il [cherche] quelque chose.
   es: Busca algo.
+  it: Cerca qualcosa.
 - Il l'[a] dans la main.
   es: Lo tiene en la mano.
+  it: Lo ha in mano.
 
 aside.es:
 Si esta lección se te resiste, repásala mañana, antes de la nueva.
 
+aside.it:
+Se questa lezione ti sembra difficile, ripassala domani, prima della nuova.
+
 == 55 B1
 numeral: Cinquante-cinquième leçon
 numeral.pron.es: sèⁿkaⁿtsèⁿ*kyèm* lë*soⁿ*
+numeral.pron.it: sèⁿkaⁿtsèⁿ*kyèm* lë*ssoⁿ*
 title: Je n'ai pas pu venir
 title.es: No pude ir
+title.it: Non sono potuto venire
 
 voices: m f m f m f m f m f m
 dialogue:
 - Je suis désolé, je n'ai pas pu venir hier.
   es: Lo siento, ayer no pude ir.
   pron.es: … dezo*le* … pü …
+  it: Mi dispiace, ieri non sono potuto venire.
+  pron.it: … dezo*le* … pü …
 - Tu as eu un problème ?
   es: ¿Has tenido un problema?
   pron.es: … ü …
+  it: Hai avuto un problema?
+  pron.it: … ü …
 - J'ai voulu prendre le métro : grève.
   es: Quise coger el metro: huelga.
   pron.es: … vu*lü* …
+  it: Ho voluto prendere la metropolitana: sciopero.
+  pron.it: … vu*lü* …
 - Et le bus ?
   es: ¿Y el autobús?
+  it: E l'autobus?
 - Il a fallu marcher.
   es: Hubo que caminar.
   pron.es: … fa*lü* mar*she*
+  it: Si è dovuto camminare.
+  pron.it: … fa*lü* mar*sce*
 - Tu as marché longtemps ?
   es: ¿Has caminado mucho rato?
+  it: Hai camminato a lungo?
 - Deux heures. Je suis arrivé dans ton quartier à minuit.
   es: Dos horas. Llegué a tu barrio a medianoche.
   pron.es: … ari*ve* … kar*tye* … mi*nüi*
+  it: Due ore. Sono arrivato nel tuo quartiere a mezzanotte.
+  pron.it: … ari*ve* … kar*tye* … mi*nüi*
 - À minuit ? Mais j'ai ouvert à minuit, et il n'y avait personne.
   es: ¿A medianoche? Pero abrí a medianoche, y no había nadie.
   pron.es: … u*vè‣r* … a*vè* …
+  it: A mezzanotte? Ma ho aperto a mezzanotte, e non c'era nessuno.
+  pron.it: … u*vè‣r* … a*vè* …
 - Je n'ai pas pu sonner.
   es: No pude tocar el timbre.
+  it: Non ho potuto suonare.
 - Pourquoi ?
   es: ¿Por qué?
+  it: Perché?
 - Je n'ai pas trouvé ta rue.
   es: No encontré tu calle.
   pron.es: … tru*ve* ta …
+  it: Non ho trovato la tua via.
+  pron.it: … tru*ve* ta …
 
 sounds.es:
 1. Grève se dice grè‣v: la è es abierta y la ‣ alarga la vocal antes de la v final; la -e no suena.
 2. Fallu se dice fa*lü*: la -u final es la ü francesa, con los labios redondos como para una u y la lengua en la posición de una i.
 3. Ouvert se dice u*vè‣r*: la ou suena u, como en «luna», y la -t final no suena.
+
+sounds.it:
+1. Grève si dice grè‣v: la è è aperta, e il segno ‣ allunga la vocale prima della v finale; la -e non suona.
+2. Fallu si dice fa*lü*: la -u finale è la ü francese, con le labbra arrotondate come per una u e la lingua nella posizione di una i.
+3. Ouvert si dice u*vè‣r*: la ou suona u, come in «luna», e la -t finale non suona.
 
 notes.es:
 1. Je n'ai pas pu venir: pu es el participio de pouvoir, «he podido». Viene de je peux, que ya viste en la lección 18 (je ne peux pas), y ne ... pas rodea al auxiliar ai.
@@ -386,84 +609,123 @@ notes.es:
 7. À minuit: a medianoche. Minuit es «medianoche», y su contrario, midi, es «mediodía».
 8. Il n'y avait personne: il y avait es «había», el imperfecto de il y a, y lo veremos más adelante. Personne es «nadie», y con ne va alrededor del verbo: ne ... personne, como ne ... pas.
 
+notes.it:
+1. Je n'ai pas pu venir: pu è il participio di pouvoir, «potuto». Viene da je peux, che hai visto nella lezione 18 (je ne peux pas). Qui l'italiano cambia ausiliare: con venire vuole essere, «non sono potuto venire»; con suonare vuole avere, «non ho potuto suonare». Il francese usa avoir in tutti e due i casi.
+2. Tu as eu un problème: eu è il participio di avoir, «avuto». Tu as è l'ausiliare, e il participio va dopo, come in italiano: hai avuto. Qui francese e italiano vanno d'accordo.
+3. J'ai voulu prendre le métro: voulu è il participio di vouloir, «voluto», del verbo che hai visto nella lezione 27 con tu veux. Il métro è la metropolitana. Grève è lo sciopero, come nella lezione 49; ha anche il senso di «riva», ma qui non c'entra.
+4. Il a fallu marcher: fallu è il participio di falloir, «bisognare». In italiano si dice «si è dovuto camminare», con l'impersonale e essere. Il presente di falloir, il faut, lo vedremo più avanti. Il participio di devoir è dû, con l'accento circonflesso: j'ai dû marcher, «ho dovuto camminare».
+5. Tu as marché longtemps: marcher è «camminare» e vuole avere, come in italiano: hai camminato. Longtemps è «a lungo», come l'italiano; l'hai visto nella lezione 40.
+6. Je suis arrivé dans ton quartier: arrivé vuole essere, come in italiano: sono arrivato. Al femminile si dice arrivée, come sono arrivata. Il gruppo di verbi che vuole essere lo vedremo nella lezione 58.
+7. À minuit: a mezzanotte. Minuit è «mezzanotte», e il suo contrario, midi, è «mezzogiorno».
+8. Il n'y avait personne: il y avait è «c'era», l'imperfetto di il y a, che vedremo più avanti. Personne è «nessuno», e con ne va intorno al verbo: ne ... personne, come ne ... pas; in italiano c'è solo non: non c'era nessuno.
+
 ex1:
 - Il a voulu venir à pied.
   es: Quiso venir a pie.
+  it: Ha voluto venire a piedi.
 - Tu as ouvert la porte ?
   es: ¿Has abierto la puerta?
+  it: Hai aperto la porta?
 - Elle a marché une heure.
   es: Caminó una hora.
+  it: Ha camminato un'ora.
 - Vous n'avez pas trouvé la gare ?
   es: ¿No ha encontrado la estación?
+  it: Lei non ha trovato la stazione?
 - Il est arrivé à la gare à dix heures.
   es: Llegó a la estación a las diez.
+  it: È arrivato alla stazione alle dieci.
 
 ex2:
 - Tu as [eu] un problème ?
   es: ¿Has tenido un problema?
+  it: Hai avuto un problema?
 - J'ai [voulu] prendre le métro.
   es: Quise coger el metro.
+  it: Ho voluto prendere la metropolitana.
 - Il a [fallu] marcher.
   es: Hubo que caminar.
+  it: Si è dovuto camminare.
 - Je suis [arrivé] à minuit.
   es: Llegué a medianoche.
+  it: Sono arrivato a mezzanotte.
 - Il n'y [avait] personne.
   es: No había nadie.
+  it: Non c'era nessuno.
 
 culture.es:
 En Francia las huelgas son frecuentes, sobre todo en el transporte público: metro, tren y autobús. Para el transporte, la ley obliga a avisar con antelación de una huelga.
+
+culture.it:
+In Francia gli scioperi sono frequenti, soprattutto nei trasporti pubblici: metro, treni e autobus. Per i trasporti, la legge obbliga a dare un preavviso prima dello sciopero, come in Italia.
 
 == 56 B1
 kind: revision
 numeral: Cinquante-sixième leçon
 numeral.pron.es: sèⁿkaⁿtsi*zyèm* lë*soⁿ*
+numeral.pron.it: sèⁿkaⁿtsi*zyèm* lë*ssoⁿ*
 title: Révision
 title.es: Repaso
+title.it: Ripasso
 
 voices: f m f m f m f m f m f m f m
 dialogue:
 - Quel temps ! Hier, il faisait si beau.
   es: ¡Qué tiempo! Ayer hacía tan buen tiempo.
   refs: 51
+  it: Che tempo! Ieri faceva così bel tempo.
 - Et ce matin, il pleut, et il y a une grève.
   es: Y esta mañana llueve, y hay huelga.
   refs: 8 49 51
+  it: E stamattina piove, e c'è sciopero.
 - Une grève ? Je n'ai rien entendu.
   es: ¿Una huelga? No he oído nada.
   refs: 41 49
+  it: Uno sciopero? Non ho sentito niente.
 - Normal : vous lisez en téléphonant depuis une heure.
   es: Normal: lleva una hora leyendo y hablando por teléfono a la vez.
   refs: 40 54
+  it: Normale: Lei legge parlando al telefono da un'ora.
 - Et vous, qu'est-ce que vous faites ici ?
   es: ¿Y usted, qué hace aquí?
   refs: 25 43
+  it: E Lei, che cosa fa qui?
 - J'attends. J'ai déjà fait deux fois le tour de la gare.
   es: Espero. Ya he dado dos vueltas a la estación.
   refs: 36 47 52
+  it: Aspetto. Ho già fatto due volte il giro della stazione.
 - Il y a encore un train ce soir ?
   es: ¿Hay todavía algún tren esta noche?
   refs: 8 52
+  it: C'è ancora un treno stasera?
 - Je ne sais pas. La dernière fois, il a fallu attendre trois heures.
   es: No lo sé. La última vez hubo que esperar tres horas.
   refs: 29 37 55
+  it: Non lo so. L'ultima volta si è dovuto aspettare tre ore.
 - Vous attendez ce train tous les jours ?
   es: ¿Espera usted este tren todos los días?
   refs: 16 40
+  it: Aspetta questo treno tutti i giorni?
 - Tous les jours, depuis un mois.
   es: Todos los días, desde hace un mes.
   refs: 16 44
+  it: Tutti i giorni, da un mese.
 - Et il y a toujours une grève ?
   es: ¿Y siempre hay huelga?
   refs: 49 52
+  it: E c'è sempre uno sciopero?
 - Pas toujours.
   es: No siempre.
   refs: 52
+  it: Non sempre.
 - Vous avez déjà pris ce train ?
   es: ¿Ha cogido usted ya alguna vez este tren?
   refs: 52
+  it: Ha già preso questo treno?
 - Jamais. Je n'ai encore jamais réussi.
   es: Nunca. Todavía no lo he conseguido nunca.
   refs: 38 52
+  it: Mai. Non ci sono ancora riuscito.
 
 notes.es:
 Esta lección recoge las seis anteriores, de la 50 a la 55. No hay nada que aprender de memoria: las tablas sirven para volver a mirar, y las dudas son normales.
@@ -532,6 +794,76 @@ Todos estos participios van con avoir: il a fallu, tu as eu, j'ai ouvert. Réuss
 | il y a du soleil | hay sol | Il y a du soleil (51, nota 7) |
 
 Con esto has repasado las lecciones de la 50 a la 55: lo que todavía no te salga, vuelve a escucharlo y a leerlo en voz alta.
+
+notes.it:
+Questa lezione raccoglie le sei precedenti, dalla 50 alla 55. Non c'è niente da imparare a memoria: le tabelle servono per tornarci sopra, e i dubbi sono normali.
+
+1. Quel, quelle, quels, quelles (lezioni 11, 46 e 51)
+
+| Forma | Italiano | Esempio |
+|---|---|---|
+| quel temps ! | che tempo! | Quel temps ! (51) |
+| quelle pluie ! | che pioggia! | Quelle pluie ! (51) |
+| quelle heure ? | a che ora? | On mange à quelle heure ? (11) |
+| lesquels ? | quali? | Lesquels ? (46) |
+
+Quel e quelle concordano con il nome: quel è maschile, quelle femminile. In italiano «che» non cambia mai. Lesquels è il plurale maschile di «quale?», cioè «quali?».
+
+2. Déjà, encore, toujours, pas encore, ne ... plus, ne ... jamais (lezioni 11, 16, 29, 43 e 52)
+
+| Forma | Italiano | Esempio |
+|---|---|---|
+| déjà | già | Il a déjà trente cravates (29) |
+| encore | ancora; altri; più | Vous avez encore votre montre ? (43) |
+| toujours | sempre; ancora | Tu as toujours faim (11); Toujours. (52) |
+| pas encore | non ancora | Pas encore. (52) |
+| ne ... plus | non ... più | Tu ne fais plus d'anglais ? (52) |
+| ne ... jamais | non ... mai | Il n'arrive jamais (16) |
+
+Ne ... plus e ne ... jamais circondano il verbo, come ne ... pas. In italiano c'è solo non davanti al verbo, e più o mai dopo.
+
+3. Gerundio e être en train de (lezioni 53 e 54)
+
+| Forma | Italiano | Esempio |
+|---|---|---|
+| en téléphonant | parlando al telefono | Il court en téléphonant (54) |
+| en courant | correndo | Il mange en courant (54) |
+| en traversant | attraversando | Il lit ses messages en traversant la rue (54) |
+| en téléphonant | parlando al telefono | vous lisez en téléphonant (questo ripasso) |
+| être en train de + infinito | stare + gerundio | Je suis en train de cuisiner (53) |
+
+Il gerundio francese si forma con en e la base della forma nous in -ant: nous téléphonons, en téléphonant; nous courons, en courant. In italiano il gerundio finisce in -ando o -endo: parlando, correndo, attraversando.
+
+4. I participi (lezioni 49, 55 e questo ripasso)
+
+| Infinito | Participio | Esempio |
+|---|---|---|
+| pouvoir | potuto | Je n'ai pas pu venir (55) |
+| vouloir | voluto | J'ai voulu prendre le métro (55) |
+| falloir | bisognato | Il a fallu marcher (55) |
+| avoir | avuto | Tu as eu un problème (55) |
+| ouvrir | aperto | J'ai ouvert à minuit (55) |
+| entendre | sentito | Vous n'avez pas entendu ? (49) |
+| prendre | preso | Vous avez déjà pris ce train ? (questo ripasso) |
+| réussir | riuscito | Je n'ai encore jamais réussi (questo ripasso) |
+
+Tutti questi participi vanno con avoir: il a fallu, tu as eu, j'ai ouvert. In italiano l'ausiliare cambia con il verbo che segue: «si è dovuto camminare», «non sono potuto venire», ma «ho avuto», «ho aperto». Riuscito è regolare, come finito: i verbi in -ir con -iss- fanno il participio in -i.
+
+5. Il tempo (lezioni 50 e 51)
+
+| Frase | Italiano | Esempio |
+|---|---|---|
+| il fait beau | fa bel tempo | Il faisait si beau (51) |
+| il fait froid | fa freddo | Il fait froid, tu veux dire (51) |
+| il fait frais | fa fresco | Ici, il fait frais (51) |
+| il fait chaud | fa caldo | Il fait chaud (51, nota 2) |
+| il pleut | piove | Il pleut, puis il fait soleil (51) |
+| il fait soleil | c'è il sole | Quand est-ce qu'il fait soleil ? (51) |
+| il y a du soleil | c'è del sole | Il y a du soleil (51, nota 7) |
+
+Qui francese e italiano vanno d'accordo: il tempo si dice con fare, come in italiano. La pioggia ha un verbo proprio, pleuvoir, come piovere.
+
+Con questo hai ripassato le lezioni dalla 50 alla 55: quello che ancora non ti esce, riascoltalo e rileggilo ad alta voce.
 
 == 57 B1
 numeral: Cinquante-septième leçon
