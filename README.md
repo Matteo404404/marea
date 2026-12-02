@@ -297,7 +297,9 @@ time, Home offers the last dialogue to listen to and repeat.
   recording" creates text-less lessons so you can study with a printed book
   you already own. Do not put someone else's course recordings into this repo.
 - Voices: Settings and voices, "Download" fetches the free offline Piper
-  engine (about 25 MB, once) and one voice per language (about 60 MB). Latin
+  engine (about 25 MB, once; on a Mac the release's own `marea-voice-macos-*`
+  build, made by `packaging/build-piper.sh`, because upstream's Apple silicon
+  download is an Intel program that needs Rosetta) and one voice per language (about 60 MB). Latin
   is read by the Italian voice with Latin pronunciation rules. French,
   Spanish and English dialogues are spoken by two voices, a woman's and a
   man's, as each lesson's `voices:` line says (fr: siwis and tom; es: davefx
