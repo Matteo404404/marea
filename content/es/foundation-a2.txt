@@ -920,40 +920,43 @@ numeral.pron.en: lék*cion* *tréïn*ta i séïss
 title: Estaba en la ducha
 title.en: I was in the shower
 
-voices: m f m f m f m f m f m f
+voices: m f m f m f m f m f m f m f
 dialogue:
 - ¿Qué pasó ayer por la mañana?
   en: What happened yesterday morning?
-  pron.en: … pa*sso* …
-- Estaba en la ducha cuando sonó el timbre.
-  en: I was in the shower when the doorbell rang.
-  pron.en: … so*no* … *tim*bré
-- ¿Y abriste?
-  en: And did you answer the door? (And did you open?)
-  pron.en: … a*briss*té
-- Sí, abrí con una toalla.
-  en: Yes, I opened it in a towel.
-  pron.en: … a*bri* … to*a*ya
+- Estaba en la ducha cuando sonó el timbre, y salí corriendo.
+  en: I was in the shower when the doorbell rang, and I ran out.
+  pron.en: … so*no* … *tim*bré … sa*li* co*rrién*do
+- ¿Y abriste la puerta?
+  en: And did you open the door?
+  pron.en: … a*briss*té …
+- Sí, abrí con una toalla, porque no tuve tiempo de vestirme.
+  en: Yes, I opened it in a towel, because I didn't have time to get dressed.
+  pron.en: … a*bri* … to*a*ya … *tou*bé *tiém*po … béss*tir*mé
 - ¿Quién era?
   en: Who was it?
 - Un hombre con un paquete para el vecino de abajo.
   en: A man with a parcel for the neighbour downstairs.
   pron.en: … *om*bré … pa*ké*té … a*ba*Ho
+- ¿Y no lo dejó con el portero?
+  en: And didn't he leave it with the caretaker?
+  pron.en: … dé*Ho* … por*té*ro
+- No, porque el portero estaba de vacaciones.
+  en: No, because the caretaker was on holiday.
+  pron.en: … baca*cio*néss
 - ¿Y firmaste?
   en: And did you sign?
   pron.en: … fir*mass*té
-- Sí, pero mientras firmaba, se cerró la puerta.
-  en: Yes, but while I was signing, the door shut.
+- Sí, pero mientras firmaba, se cerró la puerta de casa.
+  en: Yes, but while I was signing, the door of the flat shut.
   pron.en: … *mién*trass fir*ma*ba … cé*rro* …
 - ¿Y qué hiciste después?
   en: And what did you do then?
-  pron.en: … déss*pouéss*
-- Nada. Esperé.
-  en: Nothing. I waited.
-  pron.en: … ésspé*ré*
+- Nada. Esperé, porque no tenía las llaves.
+  en: Nothing. I waited, because I didn't have my keys.
+  pron.en: … té*ni*a … *ya*béss
 - ¿Y cuánto tiempo?
   en: And how long?
-  pron.en: … *tiém*po
 - Una hora. En la escalera, con la toalla y su paquete.
   en: An hour. On the stairs, with the towel and his parcel.
   pron.en: … éssca*lé*ra …
@@ -1000,33 +1003,39 @@ numeral.pron.en: lék*cion* *tréïn*ta i *sié*té
 title: ¿A qué hora soléis cenar?
 title.en: What time do you usually have dinner?
 
-voices: m f m f m f m f m f m
+voices: m f m f m f m f m f m f m
 dialogue:
-- ¿A qué hora soléis cenar?
-  en: What time do you usually have dinner?
-  pron.en: … so*léïss* cé*nar*
-- A las diez, más o menos.
-  en: At ten, more or less.
+- ¿A qué hora soléis cenar entre semana?
+  en: What time do you usually have dinner during the week?
+  pron.en: … so*léïss* cé*nar* *én*tré …
+- A las diez, más o menos, porque mi padre llega tarde.
+  en: At ten, more or less, because my dad gets home late.
 - ¿A las diez? Yo a las diez suelo estar en la cama.
   en: At ten? I'm usually in bed by ten.
   pron.en: … *ca*ma
 - ¿Y a qué hora comes?
   en: And what time do you have lunch?
   pron.en: … *co*méss
-- A la una.
-  en: At one.
+- A la una, en la oficina, casi siempre.
+  en: At one, at the office, nearly always.
 - ¿A la una? Aquí a la una tomamos el aperitivo.
   en: At one? Here at one we have a drink before lunch.
   pron.en: … to*ma*moss … apéri*ti*bo
+- ¿Y qué tomáis en el aperitivo?
+  en: And what do you have for the aperitivo?
+  pron.en: … to*maïss* …
+- Vermut o una cerveza, con algo para picar.
+  en: Vermouth or a beer, with a few nibbles.
+  pron.en: bér*mout* … cér*bé*ça … pi*car*
 - ¿Y la merienda?
   en: And the afternoon snack?
   pron.en: … mé*rién*da
-- A las seis.
-  en: At six.
-  pron.en: … séïss
-- Entonces, ¿cuántas veces coméis al día?
-  en: So how many times a day do you eat?
-  pron.en: … *couan*tass … co*méïss* … *di*a
+- A las seis, con un café con leche.
+  en: At six, with a milky coffee.
+  pron.en: … séïss …
+- Entonces, ¿cuántas veces coméis al día normalmente?
+  en: So how many times a day do you usually eat?
+  pron.en: … *couan*tass … co*méïss* … *di*a nor*mal*-*mén*té
 - Cinco. Pero poco.
   en: Five. But not much each time. (Five. But little.)
 - ¿Poco? ¿Eso es poco?
@@ -1075,36 +1084,45 @@ numeral.pron.en: lék*cion* *tréïn*ta i *o*tcho
 title: ¡Qué vergüenza!
 title.en: How embarrassing!
 
-voices: f m f m f m f m f m f m
+voices: f m f m f m f m f m f m f m
 dialogue:
-- ¡Ay! He manchado el mantel.
-  en: Oh no! I've stained the tablecloth.
-  pron.en: … man*tcha*do … man*tél*
-- No pasa nada.
-  en: It doesn't matter.
+- ¡Ay! He manchado el mantel con el vino tinto.
+  en: Oh no! I've stained the tablecloth with the red wine.
+  pron.en: … man*tcha*do … man*tél* …
+- No pasa nada, es un mantel viejo, y ya tenía alguna mancha.
+  en: It doesn't matter, it's an old tablecloth, and it already had a stain.
+  pron.en: … *bié*Ho … *man*tcha
+- Es que soy muy torpe con el vino.
+  en: It's just that I'm very clumsy with wine.
+  pron.en: … *tor*pé …
+- Eso pasa a cualquiera, de verdad.
+  en: That happens to anyone, really.
+  pron.en: … coual*kié*ra …
 - ¡Qué vergüenza! Estoy muy embarazada.
   en: How embarrassing! I'm very pregnant.
   pron.en: … bér*gouén*ça … émbara*ça*da
-- ¿Embarazada? ¡Enhorabuena!
-  en: Pregnant? Congratulations!
-  pron.en: … énora*boué*na
-- Gracias.
-  en: Thank you.
-- ¿Para cuándo?
+- ¿Embarazada? ¡Enhorabuena, qué noticia tan bonita!
+  en: Pregnant? Congratulations, what lovely news!
+  pron.en: … énora*boué*na … no*ti*cia … bo*ni*ta
+- Gracias, qué amable.
+  en: Thank you, how kind.
+  pron.en: … a*ma*blé
+- ¿Para cuándo es?
   en: When is it due?
-- ¿Cómo?
-  en: Sorry?
-- El niño, ¿para cuándo?
+- ¿Cómo? Perdona, no te he oído bien.
+  en: Sorry? Excuse me, I didn't quite hear you.
+  pron.en: … o*i*do …
+- El niño, ¿para cuándo es?
   en: The baby, when is it due?
-  pron.en: … *ni*gno …
 - No, no. Estoy avergonzada. Embarazada no.
   en: No, no. I'm embarrassed. Not pregnant.
   pron.en: … abérgon*ça*da …
 - Ah. ¿Entonces no hay niño?
   en: Oh. So there's no baby?
   pron.en: a …
-- No. Lo siento mucho.
-  en: No. I'm so sorry.
+- No. Lo siento mucho, qué lío.
+  en: No. I'm so sorry, what a mix-up.
+  pron.en: … *li*o
 - Pues qué pena. Ya teníamos el nombre.
   en: Oh, what a shame. We'd already picked a name.
   pron.en: … *pé*na … té*ni*amoss … *nom*bré
@@ -1151,32 +1169,40 @@ numeral.pron.en: lék*cion* *tréïn*ta i *noué*bé
 title: Hace tres años que vivo aquí
 title.en: I've lived here for three years
 
-voices: m f m f m f m f m f m
+voices: m f m f m f m f m f m f m
 dialogue:
-- Hace tres años que vivo en Madrid.
-  en: I've lived in Madrid for three years.
-- ¿Y te gusta?
-  en: And do you like it?
-- Me encanta.
-  en: I love it.
-- ¿Y estudias español?
-  en: And do you study Spanish?
-  pron.en: … éss*tou*diass …
-- Sí, pero es difícil.
-  en: Yes, but it's hard.
-  pron.en: … di*fi*cil
+- Hace tres años que vivo en Madrid, en un piso cerca del centro.
+  en: I've lived in Madrid for three years, in a flat near the centre.
+  pron.en: … *cér*ca … *cén*tro
+- ¿Y te gusta vivir aquí?
+  en: And do you like living here?
+  pron.en: … bi*bir* …
+- Me encanta, sobre todo las terrazas en verano.
+  en: I love it, especially the terraces in summer.
+  pron.en: … *so*bré … té*rra*çass … bé*ra*no
+- ¿Y estudias español en una academia?
+  en: And do you study Spanish at a language school?
+  pron.en: … éss*tou*diass … aca*dé*mia
+- Sí, pero es difícil, sobre todo los verbos.
+  en: Yes, but it's hard, especially the verbs.
+  pron.en: … di*fi*cil … *bér*boss
+- ¿Y tienes amigos aquí?
+  en: And do you have friends here?
+- Sí, bastantes, pero casi todos son ingleses.
+  en: Yes, quite a few, but nearly all of them are English.
+  pron.en: … bass*tan*téss … in*glé*sséss
 - ¿Y hablas español con todo el mundo?
   en: And do you speak Spanish with everybody?
   pron.en: … *moun*do
-- Lo intento.
-  en: I try.
-  pron.en: … in*tén*to
+- Lo intento todos los días.
+  en: I try every day.
+  pron.en: … in*tén*to …
 - ¿Cómo que lo intentas?
   en: What do you mean, you try?
   pron.en: … in*tén*tass
-- Llevo tres años pidiendo el café en español.
-  en: I've been asking for coffee in Spanish for three years.
-  pron.en: *yé*bo … pi*dién*do …
+- Llevo tres años pidiendo el café en español en todas partes.
+  en: I've been asking for coffee in Spanish everywhere for three years.
+  pron.en: *yé*bo … pi*dién*do … *par*téss
 - ¿Y?
   en: And?
 - Y siempre me contestan en inglés.
@@ -1230,34 +1256,35 @@ dialogue:
 - ¿Por qué no viniste ayer?
   en: Why didn't you come yesterday?
   pron.en: … bi*niss*té …
-- No pude.
-  en: I couldn't.
-  pron.en: … *pou*dé
+- No pude, lo siento mucho.
+  en: I couldn't, I'm really sorry.
+  pron.en: … *pou*dé …
 - ¿Por qué?
   en: Why?
-- Tuve que trabajar hasta tarde.
-  en: I had to work until late.
-  pron.en: *tou*bé …
+- Tuve que trabajar hasta tarde, porque llegó un cliente a última hora.
+  en: I had to work until late, because a customer came in at the last minute.
+  pron.en: … yé*go* … *clién*té …
 - ¿Y después?
   en: And then?
-- Después fui a casa de mis padres.
-  en: Then I went to my parents' house.
+- Después fui a casa de mis padres, a cenar con ellos.
+  en: Then I went to my parents' house, to have dinner with them.
+  pron.en: … *é*yoss
 - ¿Y después?
   en: And then?
-- Después me puse enfermo.
-  en: Then I got ill.
-  pron.en: … *pou*ssé én*fér*mo
+- Después me puse enfermo, con un dolor de cabeza horrible.
+  en: Then I got ill, with a terrible headache.
+  pron.en: … *pou*ssé én*fér*mo … do*lor* … o*rri*blé
 - ¿Y después?
   en: And then?
 - Después quise llamarte, pero no tenía tu número.
   en: Then I wanted to call you, but I didn't have your number.
-  pron.en: … *ki*ssé ya*mar*té … té*ni*a …
+  pron.en: … *ki*ssé ya*mar*té …
 - Pero si estuviste en mi casa la semana pasada.
   en: But you were at my house last week.
-  pron.en: … ésstou*biss*té … sé*ma*na pa*ssa*da
-- Sí, pero no traje el móvil.
-  en: Yes, but I didn't bring my mobile.
-  pron.en: … *tra*Hé …
+  pron.en: … ésstou*biss*té … pa*ssa*da
+- Sí, pero no traje el móvil, lo dejé en el sofá.
+  en: Yes, but I didn't bring my mobile, I left it on the sofa.
+  pron.en: … *tra*Hé … dé*Hé* … so*fa*
 - ¿Y después?
   en: And then?
 - Me acosté ayer a las siete y me desperté hoy.
@@ -1272,9 +1299,6 @@ notes.en:
 5. Quise, estuviste and traje are irregular preterites: quise is "I wanted", estuviste is "you were", and traje is "I brought". No tenía tu número is the imperfect: not having the number was a state, not an event. The full table comes in the revision lesson.
 6. Me acosté and me desperté are regular -ar verbs in the preterite, with reflexive me before the verb. Me acosté is "I went to bed", me desperté is "I woke up".
 7. Ayer and hoy both sit in the same sentence: the day that is over and the day that is here.
-
-aside.en:
-This is a long lesson. The next one is short.
 
 ex1:
 - Ayer no pude ir al cine.
@@ -1306,24 +1330,36 @@ numeral.pron.en: lék*cion* coua*rén*ta i *ou*na
 title: ¿Qué tiempo hace?
 title.en: What's the weather like?
 
-voices: m f m f m f m f m f
+voices: m f m f m f m f m f m f m f
 dialogue:
 - ¿Qué tiempo hace en Santiago?
   en: What's the weather like in Santiago?
   pron.en: … san*tia*go
-- Hoy hace sol.
-  en: Today it's sunny.
-  pron.en: … sol
+- Hoy hace sol, pero hace mucho viento.
+  en: Today it's sunny, but it's very windy.
+  pron.en: … sol … *bién*to
+- ¿Y hace frío por la noche?
+  en: And is it cold at night?
+  pron.en: … *fri*o …
+- Sí, bastante frío, más de lo que parece.
+  en: Yes, quite cold, colder than it looks.
+  pron.en: … bass*tan*té …
 - ¿Y mañana?
   en: And tomorrow?
-- Mañana dicen que va a llover.
-  en: They say it's going to rain tomorrow.
-  pron.en: … *di*cén … yo*bér*
+- Mañana dicen que va a llover por la tarde.
+  en: They say it's going to rain tomorrow afternoon.
+  pron.en: … *di*cén … yo*bér* …
 - ¿Y el domingo?
   en: And Sunday?
-- El domingo lloverá.
-  en: It will rain on Sunday.
-  pron.en: … yobé*ra*
+- El domingo lloverá todo el día, sin parar.
+  en: On Sunday it will rain all day, without stopping.
+  pron.en: … yobé*ra* … pa*rar*
+- ¿Y el lunes?
+  en: And on Monday?
+  pron.en: … *lou*néss
+- El lunes no lo sé: aquí el tiempo cambia cada hora.
+  en: I don't know about Monday: here the weather changes every hour.
+  pron.en: … *cam*bia …
 - ¿Llevo el paraguas?
   en: Shall I take the umbrella?
   pron.en: … pa*ra*gouass
