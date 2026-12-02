@@ -1731,23 +1731,29 @@ numeral.pron.en: lék*cion* béïnti*doss*
 title: ¿Conoces a Pedro?
 title.en: Do you know Pedro?
 
-voices: m f m f m f m f m
+voices: m f m f m f m f m f m
 dialogue:
-- ¿Conoces a Pedro, el nuevo?
-  en: Do you know Pedro, the new one?
-  pron.en: ¿co*no*céss a *pé*dro, él *noué*bo?
-- Sí, lo conozco. Es muy simpático.
-  en: Yes, I know him. He's very nice.
-  pron.en: si, lo co*noç*co. éss moui sim*pa*tico.
+- ¿Conoces a Pedro, el nuevo del gimnasio?
+  en: Do you know Pedro, the new one at the gym?
+  pron.en: ¿co*no*céss a *pé*dro, él *noué*bo dél Him*na*ssio?
+- Sí, lo conozco. Es muy simpático, y habla mucho.
+  en: Yes, I know him. He's very nice, and he talks a lot.
+  pron.en: si, lo co*noç*co. éss moui sim*pa*tico, i *a*bla *mou*tcho.
 - ¿Sabes dónde vive?
   en: Do you know where he lives?
   pron.en: ¿*sa*béss *don*dé *bi*bé?
-- No lo sé. ¿Por qué?
-  en: I don't know. Why?
-  pron.en: no lo sé. ¿por ké?
+- No lo sé. ¿Por qué quieres saberlo?
+  en: I don't know. Why do you want to know?
+  pron.en: no lo sé. ¿por ké *kié*réss sa*bér*lo?
 - Tengo su cartera. Está en mi mesa.
   en: I've got his wallet. It's on my desk.
   pron.en: *tén*go sou car*té*ra. éss*ta* én mi *mé*ssa.
+- ¿Y no puedes llevarla al gimnasio?
+  en: Can't you take it to the gym?
+  pron.en: ¿i no *poué*déss yé*bar*la al Him*na*ssio?
+- No. Hoy el gimnasio está cerrado.
+  en: No. The gym is closed today.
+  pron.en: no. oï él Him*na*ssio éss*ta* cé*rra*do.
 - ¿Sabes su número de teléfono?
   en: Do you know his phone number?
   pron.en: ¿*sa*béss sou *nou*méro dé té*lé*fono?
@@ -1808,9 +1814,9 @@ dialogue:
 - Buenos días. ¿A cuánto están las naranjas?
   en: Good morning. How much are the oranges? (At how much are the oranges?)
   pron.en: *boué*noss *di*ass. ¿a *couan*to éss*tan* lass na*ran*Hass?
-- A dos euros el kilo. Son de Valencia.
-  en: Two euros a kilo. They're from Valencia.
-  pron.en: a doss *éou*ross él *ki*lo. son dé ba*lén*cia.
+- A dos euros el kilo. Son de Valencia, muy frescas.
+  en: Two euros a kilo. They're from Valencia, very fresh.
+  pron.en: a doss *éou*ross él *ki*lo. son dé ba*lén*cia, moui *fréss*cass.
 - ¿Y las de Murcia? Son más baratas.
   en: And the ones from Murcia? They're cheaper.
   pron.en: ¿i lass dé *mour*cia? son mass ba*ra*tass.
@@ -1820,9 +1826,9 @@ dialogue:
 - ¿Mejores que las de Murcia?
   en: Better than the ones from Murcia?
   pron.en: ¿mé*Ho*réss ké lass dé *mour*cia?
-- Mucho mejores. Y más dulces.
-  en: Much better. And sweeter.
-  pron.en: *mou*tcho mé*Ho*réss. i mass *doul*céss.
+- Mucho mejores. Y más dulces, con mucho zumo.
+  en: Much better. And sweeter, full of juice.
+  pron.en: *mou*tcho mé*Ho*réss. i mass *doul*céss, con *mou*tcho *çou*mo.
 - Pues un kilo de las mejores.
   en: Right, a kilo of the best ones.
   pron.en: pouéss oun *ki*lo dé lass mé*Ho*réss.
@@ -1886,15 +1892,15 @@ dialogue:
 - ¿Diga?
   en: Hello?
   pron.en: ¿*di*ga?
-- Hola, cariño. ¿Qué estás haciendo?
-  en: Hello, darling. What are you doing?
-  pron.en: *o*la, ca*ri*gno. ¿ké éss*tass* a*cién*do?
-- Estoy trabajando. Estoy escribiendo un informe.
-  en: I'm working. I'm writing a report.
-  pron.en: éss*toï* traba*Han*do. éss*toï* ésscri*bién*do oun in*for*mé.
-- ¿Y ese ruido?
-  en: And that noise?
-  pron.en: ¿i *é*ssé *roui*do?
+- Hola, cariño. ¿Qué estás haciendo a estas horas?
+  en: Hello, darling. What are you doing at this time?
+  pron.en: *o*la, ca*ri*gno. ¿ké éss*tass* a*cién*do a *éss*tass *o*rass?
+- Estoy trabajando. Estoy escribiendo un informe, y es para mañana.
+  en: I'm working. I'm writing a report, and it's for tomorrow.
+  pron.en: éss*toï* traba*Han*do. éss*toï* ésscri*bién*do oun in*for*mé, i éss *pa*ra ma*gna*na.
+- ¿Y ese ruido tan fuerte?
+  en: And what's that loud noise?
+  pron.en: ¿i *é*ssé *roui*do tan *fouér*té?
 - Es la radio. Están hablando de fútbol.
   en: It's the radio. They're talking about football.
   pron.en: éss la *ra*dio. éss*tan* a*blan*do dé *fout*bol.
@@ -1963,7 +1969,7 @@ numeral.pron.en: lék*cion* béïnti*cin*co
 title: El veintinueve de febrero
 title.en: The twenty-ninth of February
 
-voices: m f m f m f m f
+voices: m f m f m f m f m f
 dialogue:
 - ¿Cuándo es tu cumpleaños?
   en: When is your birthday?
@@ -1974,9 +1980,9 @@ dialogue:
 - ¡Qué mala suerte! Solo tienes fiesta cada cuatro años.
   en: What bad luck! You only get a party every four years.
   pron.en: ¡ké *ma*la *souér*té! *so*lo *tié*néss *fiéss*ta *ca*da *coua*tro *a*gnoss.
-- No, no. Lo celebro el veintiocho de febrero y el uno de marzo.
-  en: No, no. I celebrate it on the twenty-eighth of February and on the first of March.
-  pron.en: no, no. lo cé*lé*bro él béïn*tio*tcho dé fé*bré*ro i él *ou*no dé *mar*ço.
+- No, no. Lo celebro el veintiocho de febrero y el uno de marzo, con mis amigos.
+  en: No, no. I celebrate it on the twenty-eighth of February and on the first of March, with my friends.
+  pron.en: no, no. lo cé*lé*bro él béïn*tio*tcho dé fé*bré*ro i él *ou*no dé *mar*ço, con miss a*mi*goss.
 - ¡Dos fiestas! ¿Y cuántos años tienes?
   en: Two parties! And how old are you?
   pron.en: ¡doss *fiéss*tass! ¿i *couan*toss *a*gnoss *tié*néss?
@@ -1986,6 +1992,12 @@ dialogue:
 - ¿Cuarenta?
   en: Forty?
   pron.en: ¿coua*rén*ta?
+- Sí, cuarenta. ¿Qué te pasa?
+  en: Yes, forty. What's the matter?
+  pron.en: si, coua*rén*ta. ¿ké té *pa*ssa?
+- Nada, que no lo parece.
+  en: Nothing, it's just that you don't look it.
+  pron.en: *na*da, ké no lo pa*ré*cé.
 - Bueno: cuarenta años... y diez cumpleaños.
   en: Well: forty years... and ten birthdays.
   pron.en: *boué*no: coua*rén*ta *a*gnoss... i diéç coumplé*a*gnoss.

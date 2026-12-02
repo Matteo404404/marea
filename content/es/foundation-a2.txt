@@ -8,32 +8,44 @@ numeral.pron.en: lék*cion* béïnti*sséïss*
 title: ¿Me la puedo probar?
 title.en: Can I try it on?
 
-voices: m f m f m f m f m
+voices: m f m f m f m f m f m f m
 dialogue:
-- Perdone, ¿me puedo probar esta chaqueta?
-  en: Excuse me, can I try on this jacket?
-  pron.en: pér*do*né, ¿mé *poué*do pro*bar* *éss*ta tcha*ké*ta?
-- Claro. Los probadores están al fondo.
-  en: Of course. The fitting rooms are at the back.
-  pron.en: *cla*ro. loss proba*do*réss éss*tan* al *fon*do.
+- Perdone, ¿me puedo probar esta chaqueta gris, la del escaparate?
+  en: Excuse me, can I try on this grey jacket, the one in the window?
+  pron.en: pér*do*né, ¿mé *poué*do pro*bar* *éss*ta tcha*ké*ta griss, la dél ésscapa*ra*té?
+- Claro. Los probadores están al fondo, a la derecha.
+  en: Of course. The fitting rooms are at the back, on the right.
+  pron.en: *cla*ro. loss proba*do*réss éss*tan* al *fon*do, a la dé*ré*tcha.
 - Gracias.
   en: Thank you.
   pron.en: *gra*ciass.
+- De nada. ¿Necesita ayuda con algo?
+  en: You're welcome. Do you need any help?
+  pron.en: dé *na*da. ¿nécé*ssi*ta a*you*da con *al*go?
+- No, gracias, estoy bien.
+  en: No, thanks, I'm fine.
+  pron.en: no, *gra*ciass, éss*toï* bién.
 - ¿Qué tal le queda?
   en: How does it fit you?
   pron.en: ¿ké tal lé *ké*da?
-- Me queda un poco grande.
-  en: It's a bit big on me.
-  pron.en: mé *ké*da oun *po*co *gran*dé.
+- Me queda un poco grande, la verdad.
+  en: It's a bit big on me, to be honest.
+  pron.en: mé *ké*da oun *po*co *gran*dé, la bér*dad*.
 - ¿Quiere una talla menos?
   en: Would you like one size smaller?
   pron.en: ¿*kié*ré *ou*na *ta*ya *mé*noss?
 - Sí, por favor.
   en: Yes, please.
   pron.en: si, por fa*bor*.
-- Lo siento. Es la última. ¿Y esa chaqueta negra? Me gusta mucho.
-  en: I'm sorry. It's the last one. And that black jacket? I like it a lot.
-  pron.en: lo *sién*to. éss la *oul*tima. ¿i *é*ssa tcha*ké*ta *né*gra? mé *gouss*ta *mou*tcho.
+- Voy a mirar. Un momento, por favor.
+  en: I'll go and check. One moment, please.
+  pron.en: boï a mi*rar*. oun mo*mén*to, por fa*bor*.
+- Vale, le espero aquí.
+  en: Fine, I'll wait for you here.
+  pron.en: *ba*lé, lé éss*pé*ro a*ki*.
+- Lo siento. Es la última. ¿Y esa chaqueta negra? Me gusta mucho, de verdad.
+  en: I'm sorry. It's the last one. And that black jacket? I like it a lot, really.
+  pron.en: lo *sién*to. éss la *oul*tima. ¿i *é*ssa tcha*ké*ta *né*gra? mé *gouss*ta *mou*tcho, dé bér*dad*.
 - ¿Esa? Esa es mía.
   en: That one? That one is mine.
   pron.en: ¿*é*ssa? *é*ssa éss *mi*a.
@@ -83,7 +95,7 @@ numeral.pron.en: lék*cion* béïnti*ssié*té
 title: Un billete para Sevilla
 title.en: A ticket to Seville
 
-voices: m f m f m f m f m f m
+voices: m f m f m f m f m f m f m
 dialogue:
 - Un billete para Sevilla, por favor.
   en: A ticket to Seville, please.
@@ -91,9 +103,9 @@ dialogue:
 - ¿Para hoy?
   en: For today?
   pron.en: ¿*pa*ra oï?
-- Sí, para el tren de las cinco.
-  en: Yes, for the five o'clock train.
-  pron.en: si, *pa*ra él trén dé lass *cin*co.
+- Sí, para el tren de las cinco de la tarde.
+  en: Yes, for the five o'clock train in the afternoon.
+  pron.en: si, *pa*ra él trén dé lass *cin*co dé la *tar*dé.
 - ¿Ida y vuelta?
   en: Return?
   pron.en: ¿*i*da i *bouél*ta?
@@ -106,15 +118,21 @@ dialogue:
 - ¿Setenta euros por un billete?
   en: Seventy euros for a ticket?
   pron.en: ¿sé*tén*ta *éou*ross por oun bi*yé*té?
-- Es el AVE. Pasa por Córdoba y llega en dos horas y media.
-  en: It's the AVE. It goes through Córdoba and arrives in two and a half hours.
-  pron.en: éss él *a*bé. *pa*ssa por *cor*doba i *yé*ga én doss *o*rass i *mé*dia.
+- Es el AVE. Pasa por Córdoba y llega en dos horas y media, y es muy cómodo.
+  en: It's the AVE. It goes through Córdoba and arrives in two and a half hours, and it's very comfortable.
+  pron.en: éss él *a*bé. *pa*ssa por *cor*doba i *yé*ga én doss *o*rass i *mé*dia, i éss moui *co*modo.
 - ¿No hay nada más barato?
   en: Isn't there anything cheaper?
   pron.en: ¿no aï *na*da mass ba*ra*to?
 - Hay un autobús esta noche. Llega mañana por la mañana.
   en: There's a bus tonight. It arrives tomorrow morning.
   pron.en: aï oun aouto*bouss* *éss*ta *no*tché. *yé*ga ma*gna*na por la ma*gna*na.
+- ¿Y cuánto tarda?
+  en: And how long does it take?
+  pron.en: ¿i *couan*to *tar*da?
+- Unas diez horas, pero no es caro.
+  en: About ten hours, but it isn't expensive.
+  pron.en: *ou*nass diéç *o*rass, *pé*ro no éss *ca*ro.
 - Pues el autobús. Así no pago hotel.
   en: Right, the bus. That way I don't pay for a hotel.
   pron.en: pouéss él aouto*bouss*. a*ssi* no *pa*go o*tél*.
