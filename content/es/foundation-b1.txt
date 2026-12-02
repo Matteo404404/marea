@@ -515,44 +515,47 @@ title.en: The Way
 
 voices: m f m f m f m f m f m f m f m
 dialogue:
-- ¿Tienes el mapa en la mochila?
-  en: Have you got the map in your backpack?
-  pron.en: … *ma*pa … mo*tchi*la
-- No. Se me ha olvidado.
-  en: No. I've forgotten it. (It has forgotten itself on me.)
-  pron.en: … olbi*da*do
-- ¿Y el agua?
-  en: And the water?
-- Tampoco. Se me ha olvidado.
-  en: No water either. I've forgotten that too.
-- ¿Y la crema solar?
-  en: And the sun cream?
-  pron.en: … *cré*ma so*lar*
-- Esa también. Se me ha olvidado.
-  en: That one too. I've forgotten it.
-- No te preocupes.
-  en: Don't worry.
-  pron.en: … préo*cou*péss
-- ¿Y si no hay agua?
-  en: And what if there is no water?
-- Pues no te pares, y no mires atrás.
-  en: Then don't stop, and don't look back.
-  pron.en: … *pa*réss … *mi*réss a*trass*
-- ¿Y por qué no miro atrás?
-  en: And why mustn't I look back?
-  pron.en: … *mi*ro …
-- Porque si miras atrás, quieres volver.
-  en: Because if you look back, you want to go back.
-  pron.en: … *mi*rass … bol*bér*
-- Mira, el albergue de los peregrinos. Está completo.
-  en: Look, the pilgrims' hostel. It's full.
-  pron.en: … al*bér*gué … péré*gri*noss … com*plé*to
-- No te preocupes. Tenemos camas.
-  en: Don't worry. We've got beds.
-  pron.en: … té*né*moss *ca*mass
-- ¿Sí? ¿Llamaste ayer?
-  en: Really? Did you call yesterday?
-  pron.en: … ya*mass*té …
+- ¿Tienes el mapa en la mochila, o lo has puesto en el bolsillo?
+  en: Have you got the map in your backpack, or did you put it in your pocket? (Do you have the map in the backpack?)
+  pron.en: … *ma*pa … mo*tchi*la … *pouéss*to … bol*ssi*yo
+- No. Se me ha olvidado, de verdad.
+  en: No. I've forgotten it, honestly. (It has forgotten itself on me.)
+  pron.en: … olbi*da*do …
+- ¿Y el agua? Yo solo tengo una botella pequeña.
+  en: And the water? I've only got one small bottle. (I only have a bottle small.)
+  pron.en: … bo*té*ya pé*ké*gna
+- Tampoco. Se me ha olvidado, y la tenía en la mesa.
+  en: No water either. I've forgotten that too, and I had it on the table.
+- ¿Y la crema solar? Hoy hace demasiado sol, no puedes ir sin ella.
+  en: And the sun cream? Today there is far too much sun, you can't go without it. (Today it makes too much sun.)
+  pron.en: … *cré*ma so*lar* …
+- Esa también. Se me ha olvidado, como todo lo demás.
+  en: That one too. I've forgotten it, like everything else.
+  pron.en: … dé*mass*
+- No te preocupes, que llegamos antes de la noche.
+  en: Don't worry (Don't worry yourself), we'll be there before night.
+  pron.en: … préo*cou*péss …
+- ¿Y si no hay agua en el camino?
+  en: And what if there's no water on the way?
+  pron.en: … ca*mi*no
+- Pues no te pares, y no mires atrás. El pueblo está cerca.
+  en: Then don't stop, and don't look back. The village is close.
+  pron.en: … *pa*réss … *mi*réss a*trass* … *poué*blo …
+- ¿Y por qué no miro atrás, si nadie nos sigue?
+  en: And why mustn't I look back, if nobody is following us?
+  pron.en: … *mi*ro … *si*gué
+- Porque si miras atrás, quieres volver a casa, y no llegas nunca.
+  en: Because if you look back, you want to go home, and you never arrive.
+  pron.en: … *mi*rass … bol*bér* …
+- Mira, el albergue de los peregrinos. Está completo, no queda sitio.
+  en: Look, the pilgrims' hostel. It's full, there's no room left. (Room does not remain.)
+  pron.en: … al*bér*gué … péré*gri*noss … com*plé*to …
+- No te preocupes. Tenemos camas, seguro.
+  en: Don't worry. We've got beds, I'm sure.
+  pron.en: … té*né*moss *ca*mass …
+- ¿Sí? ¿Llamaste ayer, como dijimos?
+  en: Really? Did you call yesterday, as we said?
+  pron.en: … ya*mass*té … di*Hi*moss
 - Se me ha olvidado.
   en: I've forgotten.
 
@@ -600,7 +603,7 @@ numeral.pron.en: lék*cion* cin*couén*ta i *o*tcho
 title: La compostela
 title.en: The compostela
 
-voices: m f m f m f m f m f m f m
+voices: m f m f m f m f m f m f m f m
 dialogue:
 - Buenos días. ¿Me da la credencial, por favor?
   en: Good morning. Your credential, please?
@@ -609,35 +612,42 @@ dialogue:
   en: Here you are, with all the stamps. (Here [you] have it.)
   pron.en: … *sé*yoss
 - Muy bien. ¿Cuántos kilómetros ha hecho a pie?
-  en: Very good. How many kilometres have you walked?
-  pron.en: … ki*lo*métross … *é*tcho … pié
-- Casi todos. Desde Sarria, a pie.
-  en: Nearly all of them. From Sarria, on foot.
-  pron.en: … *sa*rria …
+  en: Very good. How many kilometres have you walked? (How many kilometres have you done on foot?)
+  pron.en: … ki*lo*métross … pié
+- Casi todos. Desde Sarria, a pie, pasando por muchos pueblos.
+  en: Nearly all of them. From Sarria, on foot, passing through lots of villages.
+  pron.en: … *sa*rria … pa*ssan*do … *poué*bloss
 - ¿Y dónde ha dormido?
   en: And where have you slept?
-- En albergues, y una noche en un granero.
-  en: In hostels, and one night in a barn.
-  pron.en: … al*bér*guéss … gra*né*ro
+- En albergues, y una noche en un granero, con mucho frío.
+  en: In hostels, and one night in a barn, very cold. (In hostels, and one night in a barn, with much cold.)
+  pron.en: … al*bér*guéss … gra*né*ro …
 - Menos mal que no llovió.
   en: It's just as well it didn't rain.
   pron.en: … yo*bio*
 - Sí. Solo llovió un día.
   en: Yes. It rained only one day.
-- ¿Y hoy ha llegado a Santiago?
-  en: And did you arrive in Santiago today?
+- ¿Y no ha tenido problemas?
+  en: And haven't you had any problems?
+  pron.en: … té*ni*do …
+- Ninguno. Me gusta caminar, y la gente del camino es muy amable.
+  en: None. I like walking, and the people along the way are very kind. (the people of the way)
+  pron.en: … cami*nar* … *Hén*té …
+- ¿Y hoy ha llegado a Santiago, por fin?
+  en: And did you arrive in Santiago today, at last?
   pron.en: … yé*ga*do …
-- Sí. Al llegar, lo primero fue la catedral.
-  en: Yes. On arriving, the first thing was the cathedral.
-- Muy bien. ¿Y la última etapa la hizo a pie?
-  en: Very good. And did you walk the last stage?
+- Sí. Al llegar, lo primero fue la catedral. ¡Lo conseguí!
+  en: Yes. On arriving, the first thing was the cathedral. I did it! (I achieved it.)
+  pron.en: … conssé*gui*
+- Muy bien. ¿Y la última etapa la hizo a pie, como antes?
+  en: Very good. And did you walk the last stage, as before?
   pron.en: … é*ta*pa … *i*ço …
-- Pues la última la hice en autobús.
-  en: Well, I did the last stage by bus.
+- Pues la última la hice en autobús, la verdad.
+  en: Well, I did the last stage by bus, to be honest. (The last one, I did it by bus.)
   pron.en: … *i*cé …
 - Entonces no le puedo dar la compostela.
   en: Then I can't give you the compostela.
-  pron.en: … dar … composs*té*la
+  pron.en: … composs*té*la
 
 notes.en:
 1. Menos mal means "just as well", literally "less badly". Menos mal que no llovió is "it's just as well it didn't rain": the nearest English is "thank goodness".
@@ -679,35 +689,49 @@ numeral.pron.en: lék*cion* cin*couén*ta i *noué*bé
 title: Se habla inglés
 title.en: English spoken
 
-voices: m f m f m f m f m f m f
+voices: m f m f m f m f m f m f m f m f
 dialogue:
 - Buenos días. ¿Se habla inglés aquí?
-  en: Good morning. Is English spoken here?
-- Sí.
-  en: Yes.
-- ¿Se venden recuerdos de Madrid?
-  en: Are souvenirs of Madrid sold here?
-  pron.en: … *bén*dén ré*couér*doss …
-- Sí.
-  en: Yes.
-- ¿Y se alquilan bicicletas?
-  en: And are bicycles rented?
-  pron.en: … al*ki*lan bici*clé*tass
-- Sí.
-  en: Yes.
-- ¿Y usted habla inglés?
-  en: And do you speak English?
+  en: Good morning. Is English spoken here? (Does English speak itself here?)
+- Sí, claro. Aquí se habla inglés, en nuestra tienda.
+  en: Yes, of course. English is spoken here, in our shop. (Here English speaks itself.)
+  pron.en: … *nouéss*tra *tién*da
+- ¿Se venden recuerdos de Madrid, para llevar a casa?
+  en: Are souvenirs of Madrid sold here, to take home?
+  pron.en: … *bén*dén ré*couér*doss … yé*bar* …
+- Sí, aquí se vende de todo.
+  en: Yes, here they sell everything. (Here one sells of everything.)
+  pron.en: … *bén*dé …
+- ¿Y se alquilan bicicletas, para ir por la ciudad?
+  en: And are bicycles rented, for riding round the city?
+  pron.en: … al*ki*lan bici*clé*tass …
+- Sí, y también se alquilan pisos.
+  en: Yes, and flats are rented too.
+  pron.en: … *pi*ssoss
+- ¿Y se puede pagar con tarjeta?
+  en: And can you pay by card?
+  pron.en: … tar*Hé*ta
+- Sí, claro, con tarjeta, y también en efectivo.
+  en: Yes, of course, by card, and in cash too. (with card, and also in cash)
+  pron.en: … éféc*ti*bo
+- ¿Y usted habla inglés, de verdad?
+  en: And do you really speak English?
 - ¿Yo? No, ni una palabra.
   en: Me? No, not a word.
   pron.en: … pa*la*bra
-- Pero el cartel dice que se habla inglés.
-  en: But the sign says English is spoken.
+- ¿Y cómo hablamos, entonces?
+  en: So how shall we talk, then?
+- Con las manos y con los ojos.
+  en: With hands and with eyes. (With the hands and with the eyes.)
+  pron.en: … *ma*noss …
+- Pero el cartel dice que se habla inglés, en la puerta de la tienda.
+  en: But the sign says English is spoken, on the shop door. (The sign says English speaks itself.)
   pron.en: … car*tél* …
-- Sí: se habla. Lo habla mi hijo.
-  en: Yes: it is spoken. My son speaks it.
-  pron.en: … *i*Ho
-- ¿Y dónde está su hijo?
-  en: And where is your son?
+- Sí: se habla. Lo habla mi hijo, desde pequeño.
+  en: Yes: it is spoken. My son speaks it, since he was small. (Yes: it speaks itself.)
+  pron.en: … *i*Ho …
+- ¿Y dónde está su hijo ahora mismo?
+  en: And where is your son right now?
 - En Londres.
   en: In London.
 
@@ -715,7 +739,7 @@ notes.en:
 1. Se habla inglés is the passive se: inglés is the thing spoken, so it is the subject, and the verb agrees with it. One language, a singular verb: the sign says "English is spoken", literally "English speaks itself".
 2. Se venden recuerdos and se alquilan bicicletas: the same passive se with a plural noun, so the verb is plural too. Se vende un recuerdo is singular; se venden recuerdos is plural. An English speaker is tempted to keep the verb singular, but flats for sale are se venden pisos, with a plural verb. Se with a verb and no noun after it is the impersonal se, "one" or "people": we will meet it in the revision lesson.
 3. Recuerdo is a souvenir, something to take home. The verb recordar is "to remember", not "to record", which is grabar.
-4. ¿Y usted habla inglés?: usted, because the tourist speaks to the shopkeeper as a stranger. Lo habla mi hijo: lo stands for el inglés, the language. Ni una palabra is "not a single word".
+4. Usted, in ¿Y usted habla inglés, de verdad?, is the form for a stranger: the tourist speaks to the shopkeeper as to someone older. Lo habla mi hijo: lo stands for el inglés, the language. Ni una palabra is "not a single word".
 5. We will see the whole table of the se forms, impersonal and passive, in the revision lesson, lesson 63.
 
 ex1:
@@ -750,33 +774,34 @@ title.en: I'm bored
 
 voices: m f m f m f m f m f m f
 dialogue:
-- ¿Qué tal la película?
-  en: How is the film?
-- Muy larga. Estoy aburrida.
-  en: Very long. I'm bored.
-  pron.en: … abou*rri*da
-- ¿Soy aburrido?
-  en: Am I boring?
-  pron.en: … abou*rri*do
-- No. Tú no eres aburrido. La película es aburrida.
-  en: No. You're not boring. The film is boring.
-- Vale. ¿Cenamos? En el bar de enfrente la comida está muy rica.
-  en: Okay. Shall we have dinner? The food in the bar opposite is very tasty.
-  pron.en: … cé*na*moss … co*mi*da … *ri*ca
-- Sí. ¿Estás listo para cenar?
-  en: Yes. Are you ready for dinner?
+- ¿Qué tal la película nueva, te ha gustado?
+  en: How was the new film? Did you like it? (Has it pleased you?)
+  pron.en: … *noué*ba … gouss*ta*do
+- Muy larga. Estoy aburrida, la verdad.
+  en: Very long. I'm bored, to be honest.
+  pron.en: … abou*rri*da …
+- ¿Soy aburrido? ¿Lo dices por mí?
+  en: Am I boring? Are you saying that about me? (Are you saying it for me?)
+  pron.en: … abou*rri*do … *di*céss …
+- No. Tú no eres aburrido. La película es aburrida, y tú eres muy amable.
+  en: No. You're not boring. The film is boring, and you're very kind.
+- Vale. ¿Cenamos? En el bar de enfrente la comida está muy rica, y no es cara.
+  en: OK. Shall we have dinner? In the bar opposite the food is delicious, and it isn't expensive. (the food is very rich)
+  pron.en: … cé*na*moss … co*mi*da … *ri*ca … *ca*ra
+- Sí. ¿Estás listo para cenar, después de una película tan larga?
+  en: Yes. Are you ready for dinner, after such a long film?
   pron.en: … *liss*to …
-- Sí. Soy muy listo.
-  en: Yes. I'm very clever.
-- No te pregunto si eres listo. Te pregunto si estás listo.
-  en: I'm not asking if you're clever. I'm asking if you're ready.
+- Sí. Soy muy listo, y tengo mucha hambre.
+  en: Yes. I'm very clever, and I'm very hungry. (I have much hunger.)
+- No te pregunto si eres listo. Te pregunto si estás listo, ahora mismo.
+  en: I'm not asking if you're clever. I'm asking if you're ready, right now.
   pron.en: … pré*goun*to …
-- Ah, perdona. Pues sí, estoy listo.
-  en: Oh, sorry. Well, yes, I'm ready.
-- Entonces, ¿nos vamos?
-  en: Then shall we go?
-- Vale. ¿Y tú estás lista?
-  en: Okay. And are you ready?
+- Ah, perdona. Pues sí, estoy listo, y ya tengo el abrigo puesto.
+  en: Oh, sorry. Well yes, I'm ready, and I've already got my coat on. (I already have the coat put.)
+- Entonces, ¿nos vamos al bar de enfrente?
+  en: Then shall we go to the bar opposite?
+- Vale. ¿Y tú estás lista, de verdad?
+  en: Okay. And are you really ready?
 - Soy lista: me voy.
   en: I'm clever: I'm off.
 
@@ -819,36 +844,36 @@ title.en: I went red
 
 voices: f m f m f m f m f m f m
 dialogue:
-- ¿Qué tal la boda?
-  en: How was the wedding?
-  pron.en: … *bo*da
-- Bien. Yo era el padrino.
-  en: Fine. I was the padrino.
-  pron.en: … pa*dri*no
-- ¿Y el discurso?
-  en: And the speech?
-  pron.en: … diss*cour*sso
-- Me puse rojo nada más empezar.
-  en: I went red as soon as I started. (I put myself red as soon as I started.)
-  pron.en: … émpé*çar*
+- ¿Qué tal la boda, con mucha gente?
+  en: How was the wedding, with so many people?
+  pron.en: … *bo*da …
+- Bien. Yo era el padrino, y tenía mucha vergüenza, la verdad.
+  en: Fine. I was the padrino, and I was very embarrassed, to be honest. (I had much shame.)
+  pron.en: … pa*dri*no …
+- ¿Y el discurso, cómo fue?
+  en: And the speech, how was it?
+  pron.en: … diss*cour*sso …
+- Me puse rojo nada más empezar, delante de toda la sala, y me subió la sangre a la cara.
+  en: I went red as soon as I started, in front of the whole room, and the blood rushed to my face. (The blood went up to my face.)
+  pron.en: … émpé*çar* … *sa*la … sou*bio* … *san*gré …
 - ¿Y eso?
   en: Why was that?
-- Porque todos me miraban.
-  en: Because everybody was looking at me.
-  pron.en: … mi*ra*ban
+- Porque todos me miraban, las chicas también, sin parar.
+  en: Because everybody was looking at me, the girls too, without stopping.
+  pron.en: … mi*ra*ban … *tchi*cass …
 - ¿Y luego?
   en: And then?
-- Me quedé en blanco. No sabía qué decir.
-  en: I went blank. I didn't know what to say.
-  pron.en: … ké*dé* … sa*bi*a … dé*cir*
+- Me quedé en blanco. No sabía qué decir, y me temblaba todo el cuerpo.
+  en: I went blank. I didn't know what to say, and my whole body was shaking. (My whole body trembled on me.)
+  pron.en: … ké*dé* … sa*bi*a … dé*cir* … tém*bla*ba …
 - ¿Y qué hiciste?
   en: And what did you do?
-- Me quedé callado.
-  en: I went quiet.
-  pron.en: … ca*ya*do
+- Me quedé callado, con el papel en la mano.
+  en: I stood there in silence, with the paper in my hand. (I stayed silent, with the paper in the hand.)
+  pron.en: … ca*ya*do … pa*pél* … *ma*no
 - ¿Y la gente qué dijo?
   en: And what did people say?
-  pron.en: … *Hén*té … *di*Ho
+  pron.en: … *di*Ho
 - Nada. Fue el mejor discurso de la noche: nadie lo escuchó.
   en: Nothing. It was the best speech of the night: nobody listened to it.
   pron.en: … ésscou*tcho*
@@ -895,21 +920,21 @@ title.en: I've been waiting two hours
 
 voices: m f m f m f m f m f m f
 dialogue:
-- Buenos días. ¿Tiene número?
-  en: Good morning. Do you have a number?
-- No, pero quisiera pasar ya. Tengo cita previa en el ayuntamiento a las diez.
-  en: No, but I'd like to go in now. I have an appointment at the town hall at ten. (No, but I would like to pass already ...)
-  pron.en: … ki*ssié*ra … *ci*ta *pré*bia … ayounta*mién*to …
-- Son las doce y media. Siga esperando, por favor.
-  en: It's half past twelve. Keep waiting, please.
+- Buenos días. ¿Tiene número, por favor?
+  en: Good morning. Do you have a number, please?
+- No, pero quisiera pasar ya, perdón. Tengo cita previa en el ayuntamiento a las diez.
+  en: No, but I'd like to go in now, sorry. I have an appointment at the town hall at ten. (No, but I would like to pass already, sorry.)
+  pron.en: … ki*ssié*ra … pér*don* … *ci*ta *pré*bia … ayounta*mién*to …
+- Son las doce y media. Siga esperando, por favor, que todavía hay muchas personas en esta oficina pequeña.
+  en: It's half past twelve. Keep waiting, please (Keep on waiting, please), there are still many people in this small office.
   pron.en: … *si*ga ésspé*ran*do …
-- Llevo dos horas esperando.
-  en: I've been waiting for two hours.
-- Ya lo sé. La cola va bajando. Siga esperando.
-  en: I know. The queue is getting shorter. Keep waiting.
+- Llevo dos horas esperando, y tengo hambre.
+  en: I've been waiting for two hours, and I'm hungry. (I have hunger.)
+- Ya lo sé. La cola va bajando. Siga esperando, de verdad.
+  en: I know. The queue is getting shorter (The queue is going down). Keep waiting, really.
   pron.en: … ba*Han*do …
-- ¿Y cuándo llega el jefe?
-  en: And when does the boss arrive?
+- ¿Y cuándo llega el jefe, más o menos?
+  en: And when does the boss arrive, more or less?
 - El jefe todavía no ha llegado. Siga esperando.
   en: The boss hasn't arrived yet. Keep waiting.
 - ¿Y a qué hora suele llegar?
