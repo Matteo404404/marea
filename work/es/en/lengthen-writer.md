@@ -81,3 +81,18 @@ One line per lesson: old → new words and lines, and anything you were unsure o
 - Do not add a question right before an original answer that answered something else: in
   lesson 19, "¿Y no te aburres?" before "No, sin subtítulos" made the answer muddled.
 - Glosses say what the Spanish says: "Es que tengo sueño" is "It's just that I'm sleepy".
+
+## Rules added after week 22–27
+
+- A new detail must not break the scene's logic: if the problem is returning a wallet, do
+  not make the owner a colleague the speaker sees at work every day.
+- Double object pronouns (se lo, se la, dársela) first appear in lesson 33: none before it.
+- No odd precision for its own sake ("the 29th of February, at ten in the evening" as a
+  birthday).
+
+## Rules added after week 29–34
+
+- An added clause must not answer a question the dialogue asks later, nor contradict the
+  answer it gives: "solo diez minutos, porque entró mucha gente" before "¿Por qué?" /
+  "Porque me perdí"; "después de ver una película" before "¿Qué hiciste hasta las tres?" /
+  "Preparé la reunión". Read the whole dialogue after each addition.

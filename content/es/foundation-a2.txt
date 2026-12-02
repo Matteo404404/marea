@@ -332,34 +332,39 @@ numeral.pron.en: lék*cion* béïnti*noué*bé
 title: ¿Qué hiciste el sábado?
 title.en: What did you do on Saturday?
 
-voices: m f m f m f m f m f
+voices: m f m f m f m f m f m f
 dialogue:
-- ¿Qué hiciste el sábado?
-  en: What did you do on Saturday?
+- ¿Qué hiciste el sábado por la mañana?
+  en: What did you do on Saturday morning?
   pron.en: … i*ciss*té …
-- Fui al Prado.
-  en: I went to the Prado.
-  pron.en: foui … *pra*do
-- ¿Y qué viste?
-  en: And what did you see?
-  pron.en: … *biss*té
-- Vi Las Meninas, de Velázquez.
-  en: I saw Las Meninas, by Velázquez.
-  pron.en: bi … mé*ni*nass … bé*laç*kéç
+- Fui al Prado con mi hermana.
+  en: I went to the Prado with my sister.
+  pron.en: foui … *pra*do …
+- ¿Y qué viste en el museo?
+  en: And what did you see in the museum?
+  pron.en: … *biss*té … mou*ssé*o
+- Vi Las Meninas, de Velázquez, el cuadro más famoso del museo.
+  en: I saw Las Meninas, by Velázquez, the most famous painting in the museum.
+  pron.en: bi … mé*ni*nass … bé*laç*kéç … *coua*dro … fa*mo*sso …
 - ¿Te gustó?
   en: Did you like it?
   pron.en: … gouss*to*
 - Mucho. Pero solo estuve diez minutos delante del cuadro.
   en: A lot. But I only stood in front of the painting for ten minutes.
-  pron.en: … éss*tou*bé … dé*lan*té … *coua*dro
+  pron.en: … éss*tou*bé … dé*lan*té …
 - ¿Solo diez minutos? ¿Por qué?
   en: Only ten minutes? Why?
-- Porque me perdí.
-  en: Because I got lost.
-  pron.en: … pér*di*
-- ¿Y luego?
-  en: And then?
-  pron.en: … *loué*go
+- Porque me perdí, y el museo es enorme.
+  en: Because I got lost, and the museum is enormous.
+  pron.en: … pér*di* … é*nor*mé
+- ¿Y no preguntaste a nadie?
+  en: And didn't you ask anyone?
+  pron.en: … prégoun*tass*té … *na*dié
+- Sí, pero nadie me contestó.
+  en: Yes, but nobody answered me.
+  pron.en: … contéss*to*
+- ¿Y luego qué hiciste?
+  en: And then what did you do?
 - Pasé tres horas buscando la salida.
   en: I spent three hours looking for the exit.
   pron.en: pa*ssé* … bouss*can*do … sa*li*da
@@ -413,31 +418,33 @@ title.en: Why were you late?
 
 voices: m f m f m f m f m f
 dialogue:
-- ¿Por qué llegaste tarde ayer?
-  en: Why were you late yesterday?
-  pron.en: … yé*gass*té … a*yér*
-- Porque perdí el autobús.
-  en: Because I missed the bus.
+- ¿Por qué llegaste tarde ayer al trabajo?
+  en: Why were you late for work yesterday?
+  pron.en: … yé*gass*té … a*yér* …
+- Porque perdí el autobús de las ocho, y luego esperé veinte minutos.
+  en: Because I missed the eight o'clock bus, and then I waited twenty minutes.
+  pron.en: … ésspé*ré* *béïn*té …
 - ¿Y por qué perdiste el autobús?
   en: And why did you miss the bus?
   pron.en: … pér*diss*té …
-- Porque me levanté tarde.
-  en: Because I got up late.
-  pron.en: … léban*té* …
+- Porque me levanté tarde, después de una noche muy larga.
+  en: Because I got up late, after a very long night.
+  pron.en: … léban*té* … déss*pouéss* …
 - ¿Y por qué te levantaste tarde?
   en: And why did you get up late?
   pron.en: … léban*tass*té …
-- Porque me acosté a las tres.
-  en: Because I went to bed at three.
+- Porque me acosté a las tres de la mañana.
+  en: Because I went to bed at three in the morning.
   pron.en: … acoss*té* …
 - ¿A las tres? ¿Qué hiciste hasta las tres?
   en: At three? What did you do until three?
   pron.en: … *ass*ta …
-- Preparé la reunión de hoy.
-  en: I prepared today's meeting.
-  pron.en: prépa*ré* … réou*nion* …
-- ¿Y dónde está?
-  en: And where is it?
+- Preparé la reunión de hoy con todos los datos.
+  en: I prepared today's meeting with all the details.
+  pron.en: prépa*ré* … réou*nion* … *da*toss
+- ¿Y dónde está el archivo?
+  en: And where is the file?
+  pron.en: … ar*tchi*bo
 - En mi ordenador. Y mi ordenador, en el autobús.
   en: On my computer. And my computer is on the bus.
   pron.en: … ordéna*dor* …
@@ -485,31 +492,36 @@ numeral.pron.en: lék*cion* *tréïn*ta i *ou*na
 title: ¿Has estado alguna vez en Granada?
 title.en: Have you ever been to Granada?
 
-voices: m f m f m f m f m f
+voices: m f m f m f m f m f m f
 dialogue:
-- ¿Has estado alguna vez en Granada?
-  en: Have you ever been to Granada?
-  pron.en: … éss*ta*do al*gou*na … gra*na*da
-- Sí, tres veces.
-  en: Yes, three times.
-  pron.en: … *bé*céss
+- ¿Has estado alguna vez en Granada? Es una ciudad preciosa.
+  en: Have you ever been to Granada? It's a lovely city.
+  pron.en: … éss*ta*do al*gou*na … gra*na*da … ciou*dad* pré*cio*ssa
+- Sí, tres veces. Me gusta mucho.
+  en: Yes, three times. I like it a lot.
+  pron.en: … *bé*céss …
 - ¿Y has visto la Alhambra?
   en: And have you seen the Alhambra?
   pron.en: … a*lam*bra
 - No, todavía no.
   en: No, not yet.
   pron.en: … toda*bi*a …
+- ¿Y por qué no?
+  en: And why not?
+- Porque siempre hay mucha cola en la puerta.
+  en: Because there is always a long queue at the door.
 - ¿Tres veces en Granada y nunca la has visto?
   en: Three times in Granada and you've never seen it?
   pron.en: … *noun*ca …
 - Fui hace cinco años, hace dos años y el año pasado.
   en: I went five years ago, two years ago and last year.
   pron.en: … *a*cé … *a*gno pa*ssa*do
-- ¿Y?
-  en: And?
-- Las tres veces no había entradas.
-  en: There were no tickets the three times.
-  pron.en: … én*tra*dass
+- ¿Y? ¿Qué pasó?
+  en: And? What happened?
+  pron.en: … pa*sso*
+- Las tres veces no había entradas para el palacio.
+  en: There were no tickets for the palace the three times.
+  pron.en: … én*tra*dass … pa*la*cio
 - ¿Y para mañana? ¿Ya las has comprado?
   en: And for tomorrow? Have you already bought them?
   pron.en: … com*pra*do
@@ -565,32 +577,33 @@ title.en: A weekend in Toledo
 
 voices: m f m f m f m f m f m f
 dialogue:
-- ¿Qué tal Toledo?
-  en: How was Toledo?
-  pron.en: … to*lé*do
-- Precioso. Pero no pudimos ver la catedral.
-  en: Lovely. But we couldn't see the cathedral.
-  pron.en: pré*cio*sso … pou*di*moss bér … caté*dral*
+- ¿Qué tal Toledo el fin de semana?
+  en: How was Toledo at the weekend?
+  pron.en: … to*lé*do … fin … sé*ma*na
+- Precioso. Pero no pudimos ver la catedral, que es enorme.
+  en: Lovely. But we couldn't see the cathedral, which is enormous.
+  pron.en: pré*cio*sso … pou*di*moss … caté*dral* …
 - ¿Por qué?
   en: Why?
-- Porque tuvimos que buscar aparcamiento.
-  en: Because we had to look for parking.
-  pron.en: … tou*bi*moss … bouss*car* aparca*mién*to
+- Porque tuvimos que buscar aparcamiento casi una hora.
+  en: Because we had to look for parking for nearly an hour.
+  pron.en: … tou*bi*moss … bouss*car* aparca*mién*to *ca*ssi …
 - ¿Y lo encontrasteis?
   en: And did the two of you find it?
   pron.en: … éncon*trass*téïss
-- Sí, el domingo por la tarde.
-  en: Yes, on Sunday afternoon.
+- Sí, el domingo por la tarde, en un garaje muy caro.
+  en: Yes, on Sunday afternoon, in a very expensive car park.
+  pron.en: … ga*ra*Hé …
 - ¿Y qué hicisteis entonces?
   en: And what did you two do then?
   pron.en: … i*ciss*téïss …
-- Fuimos a ver la catedral.
-  en: We went to see the cathedral.
-  pron.en: *foui*moss …
+- Fuimos a ver la catedral, después de comer.
+  en: We went to see the cathedral, after lunch.
+  pron.en: *foui*moss … co*mér*
 - ¿Y?
   en: And?
-- Estaba cerrada.
-  en: It was closed.
+- Estaba cerrada, y no había nadie en la puerta.
+  en: It was closed, and there was nobody at the door.
   pron.en: éss*ta*ba …
 - ¿Y qué dijisteis?
   en: And what did you two say?
@@ -647,27 +660,28 @@ title.en: Ask your father
 
 voices: m f m f m f m f m f
 dialogue:
-- Mamá, ¿me das treinta euros?
-  en: Mum, will you give me thirty euros?
-  pron.en: … dass …
-- ¿Para qué?
-  en: What for?
-- Para el cine.
-  en: For the cinema.
-- Pídeselos a tu padre.
-  en: Ask your father for them.
-  pron.en: *pi*désséloss … *pa*dré
-- Ya se los he pedido.
-  en: I've already asked him for them.
-  pron.en: … pé*di*do
+- Mamá, ¿me das treinta euros hasta el viernes?
+  en: Mum, will you give me thirty euros until Friday?
+  pron.en: … dass … *biér*néss
+- ¿Para qué? ¿Otra vez al cine?
+  en: What for? The cinema again?
+- Para el cine con unos amigos, el sábado.
+  en: For the cinema, with some friends, on Saturday.
+  pron.en: … *ou*noss …
+- Pídeselos a tu padre, que tiene más dinero.
+  en: Ask your father for them, he's got more money.
+  pron.en: *pi*désséloss … *pa*dré … di*né*ro
+- Ya se los he pedido, pero no quiere.
+  en: I've already asked him for them, but he won't.
+  pron.en: … pé*di*do …
 - ¿Y qué te ha dicho?
   en: And what did he say to you?
 - Me ha dicho que te los pida a ti.
   en: He told me to ask you for them.
   pron.en: … *pi*da …
-- Pues dile que yo no tengo dinero.
-  en: Then tell him I haven't got any money.
-  pron.en: … *di*lé … di*né*ro
+- Pues dile que yo no tengo dinero este mes.
+  en: Then tell him I haven't got any money this month.
+  pron.en: … *di*lé … méss
 - ¿Y si me dice que te los pida a ti?
   en: And if he says I should ask you for them?
   pron.en: … si … *di*cé …
@@ -718,36 +732,39 @@ title.en: The Spanish omelette
 
 voices: m f m f m f m f m f m f m
 dialogue:
-- Pela las patatas y córtalas.
-  en: Peel the potatoes and cut them.
-  pron.en: *pé*la … pa*ta*tass … *cor*talass
-- Ya está.
-  en: Done.
-- Pon aceite en la sartén.
-  en: Put oil in the frying pan.
-  pron.en: pon a*céï*té … sar*tén*
-- ¿Mucho?
-  en: A lot?
-- Mucho. Fríe las patatas despacio.
-  en: A lot. Fry the potatoes slowly.
-  pron.en: … *fri*é … déss*pa*cio
-- ¿Y la cebolla?
-  en: And the onion?
-  pron.en: … cé*bo*ya
-- ¡En esta casa, nunca!
-  en: Not in this house, never!
-- Bueno. ¿Y ahora?
-  en: All right. And now?
-- Bate los huevos y échalos con las patatas.
-  en: Beat the eggs and put them in with the potatoes.
-  pron.en: *ba*té … *é*tchaloss …
-- Ya está.
-  en: Done.
+- Pela las patatas y córtalas en rodajas finas.
+  en: Peel the potatoes and cut them into thin slices.
+  pron.en: *pé*la … pa*ta*tass … *cor*talass … ro*da*Hass *fi*nass
+- Ya está. Las he cortado todas.
+  en: Done. I've cut them all.
+  pron.en: … cor*ta*do *to*dass
+- Pon aceite en la sartén y caliéntala.
+  en: Put oil in the frying pan and heat it.
+  pron.en: pon a*céï*té … sar*tén* … ca*lién*tala
+- ¿Mucho o poco?
+  en: A lot or a little?
+- Mucho. Fríe las patatas despacio, sin prisa.
+  en: A lot. Fry the potatoes slowly, no rush.
+  pron.en: … *fri*é … déss*pa*cio … *pri*ssa
+- ¿Y la cebolla, también?
+  en: And the onion, too?
+  pron.en: … cé*bo*ya …
+- ¡En esta casa, nunca, y tú lo sabes!
+  en: Not in this house, never, and you know it!
+- Bueno. ¿Y ahora qué?
+  en: Fine. And now what?
+- Bate los huevos y échalos con las patatas, que ya están fritas.
+  en: Beat the eggs and put them in with the potatoes, which are already fried.
+  pron.en: *ba*té … *é*tchaloss … *fri*tass
+- Ya está. Tiene muy buena pinta.
+  en: Done. It looks very good.
+  pron.en: … *boué*na *pin*ta
 - Ahora dale la vuelta con un plato.
   en: Now turn it over with a plate.
   pron.en: … *da*lé … *pla*to
-- ¿Así?
-  en: Like this?
+- ¿Así? Es muy fácil.
+  en: Like this? It's very easy.
+  pron.en: … *fa*cil
 - ¡No! ¡La tortilla está en el suelo!
   en: No! The omelette is on the floor!
   pron.en: … tor*ti*ya … *soué*lo
