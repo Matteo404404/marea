@@ -19,13 +19,19 @@ git clone --quiet --depth 1 --branch 2023.11.14-4 https://github.com/rhasspy/pip
 # the dependencies built inside (espeak-ng, fmt, spdlog) read these too
 export CMAKE_BUILD_TYPE=Release
 export MACOSX_DEPLOYMENT_TARGET=11.0
-# onnxruntime for this Mac, unpacked here: piper-phonemize's own download
-# is not unpacked where its build looks for it
-arch=$([ "$(uname -m)" = arm64 ] && echo arm64 || echo x86_64)
-ort="onnxruntime-osx-$arch-1.14.1"
-curl -sSfL "https://github.com/microsoft/onnxruntime/releases/download/v1.14.1/$ort.tgz" | tar -xz -C "$work"
+# onnxruntime 1.14.1 for this Mac from Microsoft's NuGet package (its GitHub
+# releases, which piper-phonemize's build downloads, are gone)
+arch=$([ "$(uname -m)" = arm64 ] && echo arm64 || echo x64)
+ort="$work/onnxruntime"
+mkdir -p "$ort/lib"
+curl -sSfL -o "$work/ort.nupkg" https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime/1.14.1
+unzip -q "$work/ort.nupkg" 'build/native/include/*' "runtimes/osx.10.14-$arch/native/libonnxruntime.dylib" -d "$work/ort"
+mv "$work/ort/build/native/include" "$ort/include"
+# the name its install id gives, as the upstream archive has it
+mv "$work/ort/runtimes/osx.10.14-$arch/native/libonnxruntime.dylib" "$ort/lib/libonnxruntime.1.14.1.dylib"
+ln -s libonnxruntime.1.14.1.dylib "$ort/lib/libonnxruntime.dylib"
 pi="$work/pi"
-cmake -S "$work/phonemize" -B "$work/phonemize/build" -DCMAKE_INSTALL_PREFIX="$pi" -DONNXRUNTIME_DIR="$work/$ort"
+cmake -S "$work/phonemize" -B "$work/phonemize/build" -DCMAKE_INSTALL_PREFIX="$pi" -DONNXRUNTIME_DIR="$ort"
 cmake --build "$work/phonemize/build" --config Release -j 4
 cmake --install "$work/phonemize/build"
 cmake -S "$work" -B "$work/build" -DCMAKE_INSTALL_PREFIX="$work/install" -DPIPER_PHONEMIZE_DIR="$pi"
