@@ -42,7 +42,9 @@ stage="$work/stage/piper"
 mkdir -p "$stage"
 cp "$work/install/piper" "$stage/"
 cp -R "$work/install/espeak-ng-data" "$stage/"
-cp -P "$pi/lib/"libpiper_phonemize*.dylib "$pi/lib/"libespeak-ng*.dylib "$pi/lib/"libonnxruntime*.dylib "$stage/"
+cp -P "$pi/lib/"*.dylib "$stage/"
+# espeak-ng's Unicode library, wherever its build left it
+[ -e "$stage/libucd.dylib" ] || find "$work" -name 'libucd*.dylib' -exec cp -P {} "$stage/" \;
 cp "$work/LICENSE.md" "$stage/piper-LICENSE.md"
 
 # every library found beside the program, wherever it was built

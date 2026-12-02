@@ -87,7 +87,13 @@ jobs:
         if: runner.os == 'macOS'
         # piper, which the app downloads from this release to speak (src/audio.rs);
         # upstream's Apple silicon download is an Intel build
-        run: bash packaging/build-piper.sh "${{ matrix.voice }}"
+        run: |
+          bash packaging/build-piper.sh "${{ matrix.voice }}"
+          # it speaks: three voices downloaded and spoken at two speeds, as
+          # check-platforms.yml does; a release is published only if this passes
+          mkdir -p "${TMPDIR%/}/marea-voice-test"
+          tar -xf "${{ matrix.voice }}" -C "${TMPDIR%/}/marea-voice-test"
+          cargo test --release --locked -- --ignored voice_download_and_speech --nocapture
       - name: Package
         shell: bash
         run: |
