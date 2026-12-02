@@ -96,3 +96,22 @@ One line per lesson: old → new words and lines, and anything you were unsure o
   answer it gives: "solo diez minutos, porque entró mucha gente" before "¿Por qué?" /
   "Porque me perdí"; "después de ver una película" before "¿Qué hiciste hasta las tres?" /
   "Preparé la reunión". Read the whole dialogue after each addition.
+
+## Rules added after the course review (2026-12-02), from lesson 43 on
+
+- **Everyday words the course lacks.** work/freq/es-missing.txt lists the most frequent
+  Spanish words that no Foundation dialogue uses yet, most frequent first. In each lesson,
+  bring in 4–6 of them where they fit the scene naturally (hablar, nosotros, nuestro,
+  seguro, demasiado, encontrar, feliz, esposa, ojos, manos...). Skip swearing, slang,
+  violence, English words and anything the learner cannot meet yet. A word used counts:
+  do not pick one already in your earlier lessons of the week.
+- **Plural "you" and "our".** The course almost never addresses several people. Where a
+  speaker talks to two or more people, use vosotros (friends, family) or ustedes (polite):
+  ¿Queréis...?, ¿Ustedes vienen...? Use nuestro / nuestra / vuestro where natural.
+  Add a short note the first time one of these appears in a lesson of your week.
+- **Literal renderings.** In every en: line where Spanish says it differently, add the
+  literal rendering in brackets, as lessons 1–14 do: "I'm hungry. (I have hunger.)",
+  "It's a bit big on me (It stays me a bit big)". At least one line in three of a lesson
+  should have one from now on; not where the two languages say it the same way.
+- **No grammar drill.** If an original dialogue repeats one structure line after line,
+  your added lines use other, everyday constructions.
