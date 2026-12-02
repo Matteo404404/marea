@@ -1104,16 +1104,22 @@ numeral.pron.en: lék*cion* sé*ssén*ta i *coua*tro
 title: Las Meninas
 title.en: The Ladies-in-waiting
 
-voices: m m m m m m m m m m m m m
+voices: m m m m m m m m m m m m m m m
 dialogue:
 - Este cuadro fue pintado por Velázquez en mil seiscientos cincuenta y seis.
   en: This painting was painted by Velázquez in 1656.
   pron.en: … pin*ta*do … mil séïss*cién*toss cin*couén*ta …
+- ¿Lo conocen? Seguro.
+  en: Do you know it? I'm sure you do.
+  pron.en: … co*no*cén …
 - Hoy está en el Museo del Prado, en Madrid.
-  en: Today it is in the Prado Museum, in Madrid.
+  en: Today it is in the Prado Museum, in Madrid. (Today it is in the Museum of the Prado, in Madrid.)
 - La escena parece fácil, pero no lo es.
   en: The scene looks easy, but it is not.
   pron.en: … éss*cé*na …
+- Es una gran obra.
+  en: It is a great work of art.
+  pron.en: … *o*bra
 - Delante está la infanta Margarita, con sus meninas.
   en: In front is the infanta Margarita, with her meninas.
   pron.en: … in*fan*ta marga*ri*ta …
@@ -1124,10 +1130,10 @@ dialogue:
   en: On the left there is a painter with a brush: the one who paints is Velázquez himself.
   pron.en: … iç*kiér*da … pin*tor* … pin*cél* … *pro*pio …
 - Al fondo, en un espejo, se ven el rey y la reina.
-  en: At the back, in a mirror, the king and the queen can be seen.
+  en: At the back, in a mirror, the king and the queen can be seen. (At the back, in a mirror, one sees the king and the queen.)
   pron.en: … éss*pé*Ho … bén … réï … *réï*na
 - En la puerta hay un hombre que mira la escena.
-  en: In the doorway there is a man who is watching the scene.
+  en: In the doorway there is a man who is watching the scene. (In the door there is a man who looks at the scene.)
 - Hay también dos enanos.
   en: There are also two dwarfs.
   pron.en: … é*na*noss
@@ -1135,23 +1141,24 @@ dialogue:
   en: And a big dog.
   pron.en: … *pé*rro …
 - ¿Qué está pintando el pintor? Es una pregunta que el cuadro no contesta.
-  en: What is the painter painting? It is a question the picture does not answer.
+  en: What is the painter painting? (What is painting the painter?) It is a question the picture does not answer.
   pron.en: … pin*tan*do … pré*goun*ta … con*téss*ta
 - Muchos dicen que quien mira el cuadro está en el lugar del rey.
-  en: Many people say that whoever looks at the picture is in the king's place.
+  en: Many people say that whoever looks at the picture is in the king's place. (Many say that who looks at the picture is in the place of the king.)
   pron.en: … kién … lou*gar* …
 - Por eso, después de casi cuatrocientos años, la gente sigue mirándolo.
   en: That is why, after almost four hundred years, people keep on looking at it.
-  pron.en: … couatro*cién*toss … *si*gué mi*ran*dolo
+  pron.en: … couatro*cién*toss … mi*ran*dolo
 
 notes.en:
 1. Fue pintado por Velázquez: ser with a past participle is the passive. The participle agrees with the subject (pintado, pintada, pintados), and por names who did it, where English says "by". Fue is the preterite, because the painting was made once, in 1656.
-2. Del Prado: de + el becomes del, as in lesson 12 with del dormitorio. We will see the relatives all together in the revision lesson, lesson 70.
-3. Las damas que están con ella: que is the relative for people and things alike. English can leave "that" out ("a question the picture does not answer"); Spanish always keeps que: una pregunta que el cuadro no contesta.
-4. El que pinta: el que means "the one who" and agrees with the noun it stands for (el pintor, el que). Propio in el propio Velázquez means "own": "Velázquez himself".
-5. Se ven el rey y la reina: the passive se of lesson 59, with a plural noun, so the verb is ven, not ve. Ver means "to see", so se ven is "can be seen".
-6. Está pintando: estar with the gerund, as in lesson 24. Mirándolo: the pronoun joins the gerund, as it joins the command levántate in lesson 16.
-7. Quien mira el cuadro: quien means "whoever" or "the one who" when it stands for a person. It takes a singular verb here (mira); the plural is quienes.
+2. ¿Lo conocen?: the guide speaks to a group of visitors, so 'you' is plural. Spain uses ustedes for it, with the verb in the third person plural, conocen; vosotros is for friends and family.
+3. Del Prado: de + el becomes del, as in lesson 12 with del dormitorio. We will see the relatives all together in the revision lesson, lesson 70.
+4. Las damas que están con ella: que is the relative for people and things alike. English can leave "that" out ("a question the picture does not answer"); Spanish always keeps que: una pregunta que el cuadro no contesta.
+5. El que pinta: el que means "the one who" and agrees with the noun it stands for (el pintor, el que). Propio in el propio Velázquez means "own": "Velázquez himself".
+6. Se ven el rey y la reina: the passive se of lesson 59, with a plural noun, so the verb is ven, not ve. Ver means "to see", so se ven is "can be seen".
+7. Está pintando: estar with the gerund, as in lesson 24. Mirándolo: the pronoun joins the gerund, as it joins the command levántate in lesson 16.
+8. Quien mira el cuadro: quien means "whoever" or "the one who" when it stands for a person. It takes a singular verb here (mira); the plural is quienes.
 
 ex1:
 - Este cuadro fue pintado por Velázquez.
@@ -1188,31 +1195,30 @@ dialogue:
 - ¿En qué le puedo ayudar?
   en: How can I help you?
   pron.en: … ayou*dar*
-- Buenos días. Llamo por la avería del grifo. Ayer su fontanero me dijo que vendría por la mañana.
-  en: Good morning. I'm calling about the broken tap. Yesterday your plumber told me he would come in the morning.
+- Buenos días. Llamo por la avería del grifo. Ayer su fontanero me dijo que vendría por la mañana, y tenemos problemas con el agua de nuestra cocina.
+  en: Good morning. I'm calling about the faulty tap. Yesterday your plumber told me he would come in the morning, and we have problems with the water in our kitchen.
   pron.en: … abé*ri*a … *gri*fo … fonta*né*ro … bén*dri*a …
 - Un momento, por favor. Mire: aquí pone que ya ha salido.
   en: One moment, please. Look: it says here that he has already left.
 - ¿Cómo que ya ha salido? Pues no ha llegado.
-  en: What do you mean, he has already left? Well, he has not arrived.
+  en: What do you mean, he has already left? (How that he has already left?) Well, he has not arrived.
 - Está de camino, señora. Llega en media hora.
   en: He is on his way, madam. He arrives in half an hour.
-  pron.en: … ca*mi*no …
-- Llevo toda la mañana esperando.
-  en: I've been waiting all morning.
-- Lo siento. Siga esperando, por favor.
-  en: I'm sorry. Keep waiting, please.
+- Llevo toda la mañana esperando, y tengo que trabajar.
+  en: I've been waiting all morning, and I have to work. (I carry all the morning waiting.)
+- Lo siento. Siga esperando, por favor, que ya viene.
+  en: I'm sorry. (I feel it.) Keep waiting, please, he's coming now.
 - Ha pasado media hora y no ha llegado.
   en: Half an hour has gone by and he has not arrived.
 - Pues le dije que llegaría en media hora. ¿Puede mirar por la ventana?
   en: Well, I told you he would arrive in half an hour. Can you look out of the window?
   pron.en: … yéga*ri*a …
 - Sí... Ya veo al fontanero.
-  en: Yes... I can see the plumber now.
+  en: Yes... I can see the plumber now. (Already I see the plumber.)
 - ¿Lo ve? ¿Y ya ha llegado?
   en: You see? And has he arrived?
 - Sí, es él, pero llama a la puerta de la vecina.
-  en: Yes, it's him, but he's ringing at the neighbour's door.
+  en: Yes, it's him, but he's ringing at the neighbour's door. (Yes, it is him, but he calls at the door of the neighbour.)
   pron.en: … él … bé*ci*na
 
 notes.en:
@@ -1258,34 +1264,34 @@ title.en: I'm looking for a flat with a terrace
 voices: m f m f m f m f m f m f m
 dialogue:
 - Buenos días. ¿Qué buscan?
-  en: Good morning. What are you looking for?
+  en: Good morning. What are you looking for? (What do you look for?)
   pron.en: … *bouss*can
-- Un piso que tenga terraza, y que sea tranquilo.
-  en: A flat that has a terrace, and that is quiet.
-  pron.en: … *tén*ga té*rra*ça … *sé*a tran*ki*lo
-- ¿Y cuánto quieren pagar de alquiler?
-  en: And how much do you want to pay in rent?
-  pron.en: … *kié*rén … alki*lér*
-- Pues que no cueste mucho.
-  en: Well, one that does not cost much.
+- Un piso que tenga terraza, y que sea tranquilo, porque mi esposa trabaja de noche.
+  en: A flat that has a terrace, and that is quiet, because my wife works at night.
+  pron.en: … *tén*ga té*rra*ça … *sé*a tran*ki*lo …
+- ¿Y cuánto quieren pagar de alquiler al mes, más o menos?
+  en: And how much do you want to pay in rent a month, more or less? (And how much do you want to pay of rent to the month, more or less?)
+  pron.en: … alki*lér* …
+- Pues que no cueste mucho. Nosotros no tenemos mucho dinero.
+  en: Well, one that does not cost much. We haven't got much money.
   pron.en: … *couéss*té …
-- Tengo un piso que tiene terraza, es exterior, es tranquilo y cuesta poco.
-  en: I have a flat that has a terrace, it is an outside flat, it is quiet and it costs little.
+- Tengo un piso que tiene terraza, es exterior, es tranquilo y cuesta poco, y tiene la cocina nueva.
+  en: I have a flat that has a terrace, it is an outside flat, it is quiet and it costs little, and it has a new kitchen.
   pron.en: … éssté*rior* … *couéss*ta …
-- ¿Y tiene ascensor? No quiero subir cuatro plantas a pie.
-  en: Does it have a lift? I don't want to walk up four floors.
+- ¿Y tiene ascensor? No quiero subir cuatro plantas a pie con la compra.
+  en: Does it have a lift? I don't want to walk up four floors with the shopping.
   pron.en: … asscén*ssor* … sou*bir* … *plan*tass …
 - Sí, tiene ascensor. ¿Quieren verlo hoy?
   en: Yes, it has a lift. Do you want to see it today?
   pron.en: … *bér*lo …
 - Claro. ¿Está en Madrid?
-  en: Of course. Is it in Madrid?
+  en: Of course. (Clear.) Is it in Madrid?
 - Es precioso, pero está un poco lejos.
-  en: It's lovely, but it's a bit far.
+  en: It's lovely (It's precious), but it's a bit far.
 - ¿Lejos de dónde?
   en: Far from where?
 - De Madrid, claro.
-  en: From Madrid, of course.
+  en: From Madrid, of course. (Of Madrid, clear.)
 - ¿Y dónde está exactamente?
   en: And where exactly is it?
   pron.en: … ék*sac*ta-*mén*té
@@ -1294,13 +1300,14 @@ dialogue:
   pron.en: … *so*ria … doss*cién*toss …
 
 notes.en:
-1. Un piso que tenga terraza: the couple are looking for a flat they do not know yet, so the verb after que is in the subjunctive: tenga, and sea in que sea tranquilo. Pues que no cueste mucho is the same, with the flat left out.
-2. Pagar de alquiler: alquiler is "rent", and de alquiler means "for rent"; the thing rented is a piso.
-3. Tengo un piso que tiene terraza: the agent has the flat, so the verb is in the indicative, tiene. English uses "has" in both cases, so the Spanish verb form is the only sign of which one it is.
-4. Cuesta poco and no cueste mucho: costar, "to cost", changes o to ue; cueste is its subjunctive, for a flat not yet found, as in note 1.
-5. Es exterior: a flat that faces outside, onto a street or open space, not onto an inner courtyard. Ascensor is "lift" in Britain.
-6. Quiero verlo: the pronoun joins the infinitive, as ayudarme did in lesson 45. Lo is the flat.
-7. Soria is a small city north-east of Madrid, in Castilla y León.
+1. ¿Qué buscan?: the agent speaks to two people, so 'you' is plural and the verb takes the plural form, buscan, quieren; in Spain vosotros is used only among friends and family.
+2. Un piso que tenga terraza: the couple are looking for a flat they do not know yet, so the verb after que is in the subjunctive: tenga, and sea in que sea tranquilo. Pues que no cueste mucho is the same, with the flat left out.
+3. Pagar de alquiler: alquiler is "rent", and de alquiler means "for rent"; the thing rented is a piso.
+4. Tengo un piso que tiene terraza: the agent has the flat, so the verb is in the indicative, tiene. English uses "has" in both cases, so the Spanish verb form is the only sign of which one it is.
+5. Cuesta poco and no cueste mucho: costar, "to cost", changes o to ue; cueste is its subjunctive, for a flat not yet found, as in note 1.
+6. Es exterior: a flat that faces outside, onto a street or open space, not onto an inner courtyard. Ascensor is "lift" in Britain.
+7. Quiero verlo: the pronoun joins the infinitive, as ayudarme did in lesson 45. Lo is the flat.
+8. Soria is a small city north-east of Madrid, in Castilla y León.
 
 culture.en:
 Terraza is also the tables set outside a bar, where people sit in the sun in good weather. Sitting at a terraza with a coffee in the sun is a common habit in Spain in spring and summer.
@@ -1338,11 +1345,17 @@ numeral.pron.en: lék*cion* sé*ssén*ta i *sié*té
 title: Lo bueno es que...
 title.en: The good thing is that...
 
-voices: m f m f m f m f m f m f
+voices: m f m f m f m f m f m f m f m f
 dialogue:
 - El coche se ha parado en la autopista.
-  en: The car has stopped on the motorway.
+  en: The car has stopped on the motorway. (The car has stopped itself on the motorway.)
   pron.en: … pa*ra*do … aouto*piss*ta
+- ¡Qué mala suerte! ¿Y ahora qué hacemos? ¿Vamos a pasar la noche aquí?
+  en: What bad luck! And now what do we do? Are we going to spend the night here? (Are we going to pass the night here?)
+  pron.en: … a*cé*moss …
+- Yo llamo a la grúa y esperamos en el coche.
+  en: I'll call the tow truck and we'll wait in the car.
+  pron.en: … *grou*a … ésspé*ra*moss …
 - Lo bueno es que tenemos el móvil.
   en: The good thing is that we have a mobile phone.
 - Lo malo es que no hay ninguna gasolinera.
@@ -1350,9 +1363,14 @@ dialogue:
   pron.en: … *ma*lo … gassoli*né*ra
 - Lo bueno es que hace sol.
   en: The good thing is that it is sunny.
+- Tengo ganas de llegar a casa.
+  en: I want to get home. (I have desire of getting home.)
+  pron.en: … *ga*nass …
+- Y tengo las manos negras de aceite.
+  en: And my hands are black with oil. (And I have the hands black of oil.)
+  pron.en: … *né*grass …
 - Lo malo es que la grúa tarda tres horas.
   en: The bad thing is that the tow truck takes three hours.
-  pron.en: … *grou*a …
 - Lo bueno es que tenemos comida.
   en: The good thing is that we have some food.
 - Lo malo es que solo tenemos bombones.
@@ -1360,23 +1378,24 @@ dialogue:
 - Lo bueno es que son de los buenos.
   en: The good thing is that they are the good kind.
 - Lo que me preocupa es la avería. Tú eres muy optimista.
-  en: What worries me is the breakdown. You are very optimistic.
+  en: What worries me is the breakdown. (The thing that worries me is the breakdown.) You are very optimistic.
   pron.en: … préo*cou*pa … opti*miss*ta
 - Lo mejor es que no es nada.
   en: The best thing is that it is nothing.
 - Y entonces, ¿qué es lo que pasa?
   en: So what is actually happening?
 - Lo peor es que se me ha olvidado poner gasolina.
-  en: The worst thing is that I forgot to put petrol in.
+  en: The worst thing is that I forgot to put petrol in. (It has forgotten itself to me to put petrol in.)
   pron.en: … pé*or* … po*nér* gasso*li*na
 
 notes.en:
 1. Lo bueno, lo malo, lo mejor, lo peor: lo with a masculine adjective means "the good thing", "the bad thing", "the best", "the worst". Lo is neuter, so the adjective never agrees with a noun; it always takes the masculine form.
 2. Lo bueno es que tenemos el móvil: the phrase is followed by que and a sentence, as English says "the good thing is that...".
 3. Ninguna gasolinera: ninguna is used with a feminine noun, as in lesson 46. Gasolinera is a petrol station, and la avería is a breakdown.
-4. Lo que me preocupa: lo que means "what" or "the thing that", so it is "what worries me". It is the que of the relatives in lesson 64, with lo in front. Lo que pasa is "what is happening".
-5. Tú eres muy optimista: optimista has one form for a man and a woman, and it is close to the English "optimist", so it costs you nothing to learn.
-6. Se me ha olvidado poner gasolina: the involuntary se of lesson 57, with a person in front (me). The verb agrees with what is forgotten, here the infinitive, so it stays singular. Poner is the verb of lesson 34.
+4. Tengo ganas de llegar a casa: tener ganas de with an infinitive means 'to want to' or 'to feel like'; the literal sense is 'I have desire of getting home'.
+5. Lo que me preocupa: lo que means "what" or "the thing that", so it is "what worries me". It is the que of the relatives in lesson 64, with lo in front. Lo que pasa is "what is happening".
+6. Tú eres muy optimista: optimista has one form for a man and a woman, and it is close to the English "optimist", so it costs you nothing to learn.
+7. Se me ha olvidado poner gasolina: the involuntary se of lesson 57, with a person in front (me). The verb agrees with what is forgotten, here the infinitive, so it stays singular. Poner is the verb of lesson 34.
 
 ex1:
 - Lo bueno es que hace sol.
@@ -1408,15 +1427,20 @@ numeral.pron.en: lék*cion* sé*ssén*ta i *o*tcho
 title: ¿Dónde estará?
 title.en: Where can she be?
 
-voices: f m f m f m f m f m f m
+voices: f m f m f m f m f m f m f m f m
 dialogue:
 - Serán las nueve y media. ¿Dónde estará?
   en: It must be about half past nine. Where can she be?
   pron.en: sé*ran* … éssta*ra*
 - Estará en el metro. Siempre llega tarde.
   en: She'll be on the metro. She always arrives late.
+- ¿Y ha salido de casa?
+  en: And has she left the house?
+- No lo sé. Aún no sé nada, y no quiero preocuparme demasiado.
+  en: I don't know yet (still I know nothing), and I don't want to worry too much.
+  pron.en: … a*oun* … préocou*par*mé …
 - Se habrá olvidado de la cita.
-  en: She will have forgotten the appointment.
+  en: She will have forgotten the appointment. (She will have forgotten herself of the appointment.)
   pron.en: … a*bra* …
 - No se olvida nunca. Estará en camino.
   en: She never forgets. She'll be on her way.
@@ -1424,16 +1448,21 @@ dialogue:
 - Estará cansada: hoy ha trabajado mucho.
   en: She'll be tired: she has worked a lot today.
 - Puede ser. Yo también estoy cansado.
-  en: Maybe. I'm tired too.
+  en: Maybe. (It can be.) I'm tired too.
   pron.en: … sér …
+- Pues yo quiero hablar con ella cuando llegue.
+  en: Well, I want to talk to her when she gets here.
+- Tendrá un buen motivo.
+  en: She'll have a good reason.
+  pron.en: tén*dra* … mo*ti*bo
 - ¿Y si se ha quedado dormida?
   en: And what if she has fallen asleep?
   pron.en: … dor*mi*da
 - Qué va. Será un retraso, nada más.
-  en: No way. It'll just be a delay.
+  en: No way. (What goes.) It'll just be a delay.
   pron.en: … sé*ra* … ré*tra*sso …
 - Pues llevamos una hora esperando.
-  en: Well, we've been waiting for an hour.
+  en: Well, we've been waiting for an hour. (Well, we carry an hour waiting.)
   pron.en: … yé*ba*moss …
 - Ya lo sé. Son casi las diez.
   en: I know. It's almost ten.
@@ -1441,7 +1470,7 @@ dialogue:
   en: And what if we call her?
   pron.en: … ya*ma*moss
 - No hace falta. Ahí está: lleva una hora en la mesa de al lado.
-  en: There's no need. There she is: she has been at the next table for an hour.
+  en: There's no need. (It does not make need.) There she is: she has been at the next table for an hour.
   pron.en: … a*i* …
 
 notes.en:
@@ -1488,13 +1517,13 @@ title.en: The Fallas
 voices: m m m m m m m m m m m m m m
 dialogue:
 - En Valencia, del quince al diecinueve de marzo, se celebran las Fallas.
-  en: In Valencia, from the fifteenth to the nineteenth of March, the Fallas are celebrated.
+  en: In Valencia, from the fifteenth to the nineteenth of March, the Fallas are celebrated. (The Fallas celebrate themselves.)
   pron.en: … *kin*cé … diéci*noué*bé … cé*lé*bran … *fa*yass
 - Las fallas son monumentos de madera y cartón que construyen los grupos de vecinos durante meses.
-  en: The fallas are monuments of wood and cardboard that groups of neighbours build over many months.
+  en: The fallas are monuments of wood and cardboard that groups of neighbours build over many months. (... that groups of neighbours build during months.)
   pron.en: … monou*mén*toss … ma*dé*ra … car*ton* … conss*trou*yén … *grou*poss … dou*ran*té *mé*sséss
 - Muchos son satíricos: se ríen de políticos y de famosos.
-  en: Many are satirical: they make fun of politicians and famous people.
+  en: Many are satirical: they make fun of politicians and famous people. (They laugh of politicians and of famous people.)
   pron.en: … sa*ti*ricoss … *ri*én … po*li*ticoss … fa*mo*ssoss
 - Cada falla tiene muchos ninots: figuras que representan a personas.
   en: Each falla has many ninots: figures that represent people.
@@ -1503,10 +1532,10 @@ dialogue:
   en: Every day at two in the afternoon, the mascletá can be heard in the Town Hall square.
   pron.en: … *o*yé … massclé*ta* …
 - Es una serie de petardos que suenan muy fuerte.
-  en: It is a series of firecrackers that sound very loud.
+  en: It is a series of firecrackers that sound very loud. (... that sound very strong.)
   pron.en: … *sé*rié … pé*tar*doss … *soué*nan …
 - La gente que está en la plaza se tapa los oídos.
-  en: The people in the square cover their ears.
+  en: The people in the square cover their ears. (The people in the square cover themselves the ears.)
   pron.en: … *ta*pa … o*i*doss
 - La noche del diecinueve de marzo, día de San José, se queman las fallas.
   en: On the night of 19 March, Saint Joseph's day, the fallas are burned.
