@@ -42,7 +42,10 @@ pub fn find_program(name: &str) -> Option<PathBuf> {
     let path = std::env::var_os("PATH")
         .map(|p| std::env::split_paths(&p).collect::<Vec<_>>())
         .unwrap_or_default();
-    beside.into_iter().chain(path).map(|d| d.join(&exe)).find(|p| p.is_file())
+    // An app opened from the Dock gets only the system's folders: Homebrew's
+    // (mpv installed with brew) are looked in too.
+    let brew = if cfg!(target_os = "macos") { vec![PathBuf::from("/opt/homebrew/bin"), PathBuf::from("/usr/local/bin")] } else { Vec::new() };
+    beside.into_iter().chain(path).chain(brew).map(|d| d.join(&exe)).find(|p| p.is_file())
 }
 
 // ---------------------------------------------------------------- player

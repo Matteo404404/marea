@@ -14,19 +14,29 @@ out="$(pwd)/$1"
 work="${RUNNER_TEMP:-${TMPDIR:-/tmp}}/piper"
 rm -rf "$work"
 git clone --quiet --depth 1 --branch "$TAG" https://github.com/rhasspy/piper "$work"
+git clone --quiet --depth 1 --branch 2023.11.14-4 https://github.com/rhasspy/piper-phonemize "$work/phonemize"
 
-# the dependencies piper builds (piper-phonemize, espeak-ng) read these too
+# the dependencies built inside (espeak-ng, fmt, spdlog) read these too
 export CMAKE_BUILD_TYPE=Release
 export MACOSX_DEPLOYMENT_TARGET=11.0
-cmake -S "$work" -B "$work/build" -DCMAKE_INSTALL_PREFIX="$work/install"
-cmake --build "$work/build" --config Release -j 4
+# onnxruntime for this Mac, unpacked here: piper-phonemize's own download
+# is not unpacked where its build looks for it
+arch=$([ "$(uname -m)" = arm64 ] && echo arm64 || echo x86_64)
+ort="onnxruntime-osx-$arch-1.14.1"
+curl -sSfL "https://github.com/microsoft/onnxruntime/releases/download/v1.14.1/$ort.tgz" | tar -xz -C "$work"
+pi="$work/pi"
+cmake -S "$work/phonemize" -B "$work/phonemize/build" -DCMAKE_INSTALL_PREFIX="$pi" -DONNXRUNTIME_DIR="$work/$ort"
+cmake --build "$work/phonemize/build" --config Release -j 4
+cmake --install "$work/phonemize/build"
+cmake -S "$work" -B "$work/build" -DCMAKE_INSTALL_PREFIX="$work/install" -DPIPER_PHONEMIZE_DIR="$pi"
+cmake --build "$work/build" --config Release --target piper -j 4
 cmake --install "$work/build"
 
 stage="$work/stage/piper"
 mkdir -p "$stage"
 cp "$work/install/piper" "$stage/"
 cp -R "$work/install/espeak-ng-data" "$stage/"
-cp -P "$work/build/pi/lib/"libpiper_phonemize*.dylib "$work/build/pi/lib/"libespeak-ng*.dylib "$work/build/pi/lib/"libonnxruntime*.dylib "$stage/"
+cp -P "$pi/lib/"libpiper_phonemize*.dylib "$pi/lib/"libespeak-ng*.dylib "$pi/lib/"libonnxruntime*.dylib "$stage/"
 cp "$work/LICENSE.md" "$stage/piper-LICENSE.md"
 
 # every library found beside the program, wherever it was built
