@@ -1711,30 +1711,36 @@ numeral.pron.en: lék*cion* sé*tén*ta i *ou*na
 title: Si me tocara la lotería
 title.en: If I won the lottery
 
-voices: m f m f m f m f m f m f m
+voices: m f m f m f m f m f m f m f m
 dialogue:
 - Si te tocara la lotería, ¿qué harías?
-  en: If you won the lottery, what would you do?
+  en: If you won the lottery, what would you do? (If the lottery touched you, what would you do?)
   pron.en: … to*ca*ra … a*ri*ass
-- Dejaría el trabajo. Sin pensarlo.
-  en: I would leave my job. Without thinking about it.
-  pron.en: déHa*ri*a … pén*ssar*lo
+- Dejaría el trabajo. Sin pensarlo dos veces, porque trabajo demasiado.
+  en: I would leave my job. Without thinking twice, because I work too much. (Without thinking it twice.)
+  pron.en: déHa*ri*a … pén*ssar*lo …
 - ¿Y con el dinero?
   en: And with the money?
 - Viajaría por todo el mundo, y después me compraría una casa en la playa.
   en: I would travel all over the world, and then I'd buy a house on the beach.
   pron.en: biaHa*ri*a … compra*ri*a … *pla*ya
+- ¿Y tus padres qué dirían?
+  en: And what would your parents say?
+  pron.en: … di*ri*an
+- Dirían que estoy loca, pero seguro que sería feliz.
+  en: They would say I'm mad, but I'd surely be happy.
+  pron.en: … *lo*ca … fé*liç*
 - Yo me compraría un barco y un piso en el centro.
   en: I'd buy a boat and a flat in the centre.
   pron.en: … *bar*co …
-- Pues yo no volvería a la oficina nunca.
-  en: Well, I would never go back to the office.
-  pron.en: … bolbé*ri*a …
-- ¿Y si te aburrieras en casa?
-  en: And what if you got bored at home?
+- Pues yo no volvería a la oficina nunca, ni para llevarme mis cosas.
+  en: Well, I would never go back to the office, not even to fetch my things.
+  pron.en: … bolbé*ri*a … yé*bar*mé … *co*ssass
+- ¿Y si te aburrieras en casa, sin nadie con quien hablar?
+  en: And what if you got bored at home, with nobody to talk to?
   pron.en: … abou*rrié*rass …
 - Me aburriría, pero no volvería.
-  en: I would get bored, but I would not go back.
+  en: I would get bored (I would bore myself), but I would not go back.
   pron.en: … abourri*ri*a …
 - Pues yo seguiría viniendo cada día.
   en: Well, I would keep coming in every day.
@@ -1743,22 +1749,22 @@ dialogue:
   en: And why is that? If you were rich, you wouldn't have to come in.
   pron.en: … *foué*rass *ri*co … tén*dri*ass … bé*nir*
 - Porque me gusta ver caras de sorpresa.
-  en: Because I like seeing surprised faces.
+  en: Because I like seeing surprised faces. (Seeing surprised faces pleases me.)
   pron.en: … *ca*rass … sor*pré*ssa
 - ¿Y de quién?
-  en: Whose?
+  en: Whose? (And of whom?)
 - De las tuyas, por ejemplo. Soy el jefe.
   en: Yours, for one. I'm the boss.
   pron.en: … *tou*yass … é*Hém*plo …
 
 notes.en:
 1. Si te tocara la lotería: the imperfect subjunctive, the -ra form, after si for "if". It comes from the third person plural of the preterite: tocaron gives tocara, tuvieron gives tuviera. The other ending, -se, comes in the revision lesson.
-2. In a condition, si never takes the future: si me tocara, not si me tocará. The answer takes the conditional, with the -ía endings you met in vendría (lesson 65): dejaría, viajaría, compraría.
+2. Si never takes the future: si me tocara, not si me tocará. The answer takes the conditional, with the -ía endings you met in vendría (lesson 65): dejaría, viajaría, compraría.
 3. ¿Y con el dinero?: a question cut short. The rest, "¿qué harías?", is clear from the first line, and English does the same with "And the money, then?"
 4. Pues yo no volvería a la oficina nunca: no ... nunca is a double negative, like no ... nada. Nunca is the word for "never", as in lesson 31.
-5. Me gusta ver caras de sorpresa: gustar turned round. The thing liked is the subject, so the verb stays gusta with an infinitive: "seeing faces pleases me".
-6. De las tuyas: las agrees with caras, so las tuyas means "yours", your faces.
-7. Soy el jefe: ser for a job, as for a profession in lesson 10 (es médica).
+5. Soy el jefe: ser for a job, as for a profession in lesson 10 (es médica).
+6. Me gusta ver caras de sorpresa: gustar turned round. The thing liked is the subject, so the verb stays gusta with an infinitive: "seeing faces pleases me".
+7. De las tuyas: las agrees with caras, so las tuyas means "yours", your faces.
 
 ex1:
 - Pues yo me compraría una casa en la playa.
@@ -1784,38 +1790,40 @@ ex2:
 - Me [aburriría] en casa.
   en: I would get bored at home.
 
-aside.en:
-From here to lesson 76 comes the hardest stretch of the course: the past of the subjunctive. Take it one lesson at a time. For now it is enough to recognise these forms when you hear them; they will come back again and again, and each time they will feel more natural.
-
 == 72 B1
 numeral: Lección setenta y dos
 numeral.pron.en: lék*cion* sé*tén*ta i doss
 title: Como si nada
 title.en: As if nothing had happened
 
-voices: m f m f m f m f m f
+voices: f m f m f m f m f m f m
 dialogue:
-- Buenas noches.
-  en: Good evening.
-- ¿Buenas noches? Son las cuatro de la mañana.
-  en: Good evening? It's four in the morning.
-- ¿Ah, sí? No me había dado cuenta.
-  en: Oh, is it? I hadn't noticed.
-  pron.en: … *couén*ta
-- ¿Que no te habías dado cuenta? ¿Dónde estabas?
-  en: You hadn't noticed? Where were you?
-  pron.en: … a*bi*ass … éss*ta*bass
-- En casa de un amigo. Estudiando.
-  en: At a friend's house. Studying.
-  pron.en: … ésstou*dian*do
-- ¿Estudiando a las cuatro? Y entras como si nada.
-  en: Studying at four? And you walk in as if nothing had happened.
-  pron.en: … *én*trass …
-- Es que mañana tengo un examen.
-  en: It's just that I've got an exam tomorrow.
-- Ojalá fuera verdad.
-  en: I wish that were true.
-  pron.en: … *foué*ra …
+- Buenas noches, mamá.
+  en: Good evening, Mum. (Good nights, Mum.)
+- Soy papá. ¿Buenas noches? Son las cuatro de la mañana. ¿Sabes qué hora es?
+  en: It's Dad. Good evening? It's four in the morning. Do you know what time it is? (I am Dad.)
+- ¿Ah, sí? No me había dado cuenta de la hora.
+  en: Oh, is it? I hadn't noticed the time. (I had not given myself account of the time.)
+  pron.en: … *couén*ta …
+- ¿Que no te habías dado cuenta? ¿Dónde estabas, y con quién?
+  en: You hadn't noticed? Where were you, and with whom?
+  pron.en: … a*bi*ass … éss*ta*bass …
+- En casa de un amigo. Estudiando, te lo juro.
+  en: At a friend's house. Studying, I swear. (I swear it to you.)
+  pron.en: … ésstou*dian*do … *Hou*ro
+- ¿Estudiando a las cuatro? Y entras como si nada, sin ni siquiera mirarme.
+  en: Studying at four? And you walk in as if nothing had happened, without even looking at me.
+  pron.en: … *én*trass … si*kié*ra mi*rar*mé
+- No es para tanto. Estaba un rato, nada más.
+  en: It's not that much. I was there for a while, that's all. (It is not for so much.)
+- Pues no me lo creo ni un poco. Nuestra casa no es un hotel, ¿entendido?
+  en: Well, I don't believe it one bit. Our house is not a hotel, understood?
+  pron.en: … éntén*di*do
+- Es que mañana tengo un examen muy difícil.
+  en: It's just that I've got a very hard exam tomorrow.
+- Ojalá fuera verdad, y que estudiaras así todos los días.
+  en: I wish that were true, and that you studied like this every day.
+  pron.en: … *foué*ra … ésstou*dia*rass …
 - Es verdad. Pero, papá, ¿por qué estás vestido a las cuatro?
   en: It is true. But, Dad, why are you dressed at four in the morning?
   pron.en: … béss*ti*do …
@@ -1824,10 +1832,10 @@ dialogue:
   pron.en: … a*ca*bo …
 
 notes.en:
-1. No me había dado cuenta: "I hadn't noticed", the pluperfect of lesson 53, había + participle. Darse cuenta means to notice or realise, and the me comes in front of it.
-2. Estudiando: the gerund, as in esperando in lesson 65. Estudiando a las cuatro is "studying at four", the same -ando form.
-3. Entras como si nada: "you walk in as if nothing had happened"; como si nada is the short form, literally "as if nothing". Como si is "as if", and what follows it is in the imperfect subjunctive, the -ra form of lesson 71, when the thing is not true.
-4. Ojalá fuera verdad: "I wish that were true." With the imperfect subjunctive, ojalá is a wish that cannot come true now. A wish that may still come true takes the present subjunctive, as in ¡Ojalá les toque! (lesson 51).
+1. Entras como si nada: "you walk in as if nothing had happened"; como si nada is the short form, literally "as if nothing". Como si is "as if", and what follows it is in the imperfect subjunctive, the -ra form of lesson 71, when the thing is not true.
+2. Ojalá fuera verdad: "I wish that were true." With the imperfect subjunctive, ojalá is a wish that cannot come true now. A wish that may still come true takes the present subjunctive, as in ¡Ojalá les toque! (lesson 51).
+3. No me había dado cuenta: "I hadn't noticed", the pluperfect of lesson 53, había + participle. Darse cuenta means to notice or realise, and the me comes in front of it.
+4. Estudiando: the gerund, as in esperando in lesson 65. Estudiando a las cuatro is "studying at four", the same -ando form.
 5. Acabo de llegar: acabar de with an infinitive is "to have just done": "I've just got in". Vestido, "dressed", is the participle of vestirse (lesson 16).
 
 culture.en:
@@ -1863,50 +1871,57 @@ numeral.pron.en: lék*cion* sé*tén*ta i tréss
 title: Antes de que volvamos
 title.en: Before we come back
 
-voices: m f m f m f m f m f m f m
+voices: m f m f m f m f m f m f m f m
 dialogue:
+- Tu madre y yo nos vamos a Toledo dos días, y tú te quedas en casa.
+  en: Your mum and I are going to Toledo for two days, and you're staying at home.
+  pron.en: … *ké*dass …
+- ¿Otra vez? ¿Y cuándo volvéis?
+  en: Again? And when are you back? (And when do you come back?)
+  pron.en: … bol*béïss*
 - Antes de que volvamos, haz la cama todos los días.
   en: Before we come back, make your bed every day.
   pron.en: … bol*ba*moss aç …
-- ¿Y si me aburro?
-  en: And if I get bored?
-  pron.en: … a*bou*rro
-- Pues te aburres, pero no sales.
-  en: Then you get bored, but you don't go out.
-  pron.en: … a*bou*rréss … *sa*léss
+- ¿Y si me aburro yo sola?
+  en: And what if I get bored on my own?
+  pron.en: … a*bou*rro … *so*la
+- Pues te aburres, pero no sales de casa, ¿vale?
+  en: Then you get bored (you bore yourself), but you don't go out of the house, all right?
+  pron.en: … a*bou*rréss … *sa*léss …
 - ¿Y las plantas?
   en: And the plants?
-- Riega las plantas en cuanto te levantes.
-  en: Water the plants as soon as you get up.
-  pron.en: *rié*ga … *couan*to … lé*ban*téss
-- ¿Y la basura?
-  en: And the rubbish?
-  pron.en: … ba*ssou*ra
+- Riega las plantas en cuanto te levantes, que hace mucho calor.
+  en: Water the plants as soon as you get up, because it is very hot. (It makes a lot of heat.)
+  pron.en: *rié*ga … *couan*to … lé*ban*téss …
+- ¿Y la basura? ¿Cuándo la saco?
+  en: And the rubbish? When do I take it out?
+  pron.en: … ba*ssou*ra … *sa*co
 - Sácala el lunes, por la mañana.
-  en: Take it out on Monday morning.
+  en: Take it out on Monday morning. (Take it out the Monday, by the morning.)
   pron.en: *sa*cala …
-- ¿Y si pasa algo?
-  en: And if something happens?
-- No abras la puerta a nadie hasta que te llamemos.
-  en: Don't open the door to anyone until we phone you.
-  pron.en: … *a*brass … ya*mé*moss
+- ¿Y si pasa algo, o si hay problemas?
+  en: And if something happens, or if there are problems?
+- No abras la puerta a nadie hasta que te llamemos. Y cierra con llave.
+  en: Don't open the door to anyone until we phone you. And lock it with the key.
+  pron.en: … *a*brass … ya*mé*moss … *ya*bé
 - ¿Y quién se va a quedar conmigo?
   en: And who is going to stay with me?
   pron.en: … ké*dar* …
-- Eso ya lo verás.
-  en: You'll see.
-- ¿Y si quiero hacer una fiesta?
-  en: And what if I want to have a party?
+- Eso ya lo verás, amor.
+  en: You'll see, love.
+- ¿Y si quiero hacer una fiesta? ¿Una gran fiesta?
+  en: And if I want to have a party? A big one? (And if I want to make a party?)
 - Nada de fiestas. Pero la abuela se queda contigo, y ella sí quiere una fiesta.
   en: No parties. But Grandma is staying with you, and she does want a party.
 
 notes.en:
-1. Antes de que volvamos: antes de que always takes the subjunctive, volvamos and not volvemos. English uses the present, "before we come back", but Spanish needs the subjunctive for something that has not happened yet.
-2. ¿Y si me aburro?: in a condition, si takes the present, never the future: si me aburro, not si me aburriré, as in lesson 44.
-3. En cuanto te levantes: en cuanto with the subjunctive for a moment still to come, "as soon as you get up". Riega is the tú command of regar, "to water".
-4. Sácala: the la of la basura comes after the affirmative command and joins it, with an accent to keep the stress, as in levántate (lesson 16). The negative command keeps the pronoun in front: no abras, no salgas in lesson 55.
-5. Hasta que te llamemos: hasta que takes the subjunctive when the thing has not happened yet, as antes de que does. English says "until we phone you" with the present.
-6. Nada de fiestas: nada de means "no" with a noun, as in "no parties at all". It is the short way of saying no hay fiestas.
+1. ¿Y cuándo volvéis?: the girl speaks to both parents, so she says vosotros, the plural "you" of Spain; volvéis is the vosotros form of volver.
+2. Antes de que volvamos: antes de que always takes the subjunctive, volvamos and not volvemos. English uses the present, "before we come back", but Spanish needs the subjunctive for something that has not happened yet.
+3. ¿Y si me aburro yo sola?: in a condition, si takes the present, never the future: si me aburro, not si me aburriré, as in lesson 44.
+4. En cuanto te levantes: en cuanto with the subjunctive for a moment still to come, "as soon as you get up". Riega is the tú command of regar, "to water".
+5. Sácala: the la of la basura comes after the affirmative command and joins it, with an accent to keep the stress, as in levántate (lesson 16). The negative command keeps the pronoun in front: no abras, no salgas in lesson 55.
+6. Hasta que te llamemos: hasta que takes the subjunctive when the thing has not happened yet, as antes de que does. English says "until we phone you" with the present.
+7. Nada de fiestas: nada de means "no" with a noun, as in "no parties at all". It is the short way of saying no hay fiestas.
 
 ex1:
 - Sácala el lunes.
@@ -1938,38 +1953,43 @@ numeral.pron.en: lék*cion* sé*tén*ta i *coua*tro
 title: Me pidió que fuera
 title.en: She asked me to go
 
-voices: m f m f m f m f m f m f m
+voices: m f m f m f m f m f m f m f m
 dialogue:
-- Mi hermana me pidió que fuera testigo en su boda.
-  en: My sister asked me to be a witness at her wedding.
+- Mi hermana me pidió que fuera testigo en su boda, el sábado.
+  en: My sister asked me to be a witness at her wedding, on Saturday.
   pron.en: … pi*dio* … téss*ti*go …
 - ¿Y qué tenías que hacer?
   en: And what did you have to do?
-- Me pidió que me pusiera corbata, y que dijera un discurso.
-  en: She asked me to wear a tie, and to make a speech.
+- Me pidió que me pusiera corbata, y que dijera un discurso delante de todos.
+  en: She asked me to wear a tie (to put a tie on myself), and to make a speech in front of everyone.
   pron.en: … pou*ssié*ra cor*ba*ta … di*Hé*ra …
 - ¿Y eso es todo?
   en: And that's all?
-- También me pidió que llegara a tiempo.
-  en: She also asked me to arrive on time.
-  pron.en: … yé*ga*ra …
+- También me pidió que llegara a tiempo, y que no dijera nada malo del novio.
+  en: She also asked me to arrive on time, and not to say anything bad about the groom.
+  pron.en: … yé*ga*ra … *no*bio
 - Pues no parece tan difícil.
-  en: Well, that doesn't sound so hard.
-- Llegué a las once en punto, con corbata y con el discurso en el bolsillo.
-  en: I arrived at eleven sharp, in a tie, with the speech in my pocket.
-  pron.en: … *poun*to … bol*ssi*yo
+  en: Well, that doesn't sound so hard. (Well, it does not seem so difficult.)
+- Llegué a las once en punto, con corbata y con el discurso en el bolsillo de la chaqueta.
+  en: I arrived at eleven sharp, in a tie, with the speech in my jacket pocket. (I arrived at eleven on the point.)
+  pron.en: … *poun*to …
 - ¡Muy bien! ¿Y la novia?
-  en: Well done! And the bride?
+  en: Well done! And the bride? (Very well!)
 - Pues no la vi, la verdad.
   en: Well, to be honest, I didn't see her.
+- ¿Y eso? ¿No llegaste tarde?
+  en: How come? Didn't you arrive late?
+- No, llegué con tiempo de sobra, y encontré un buen sitio.
+  en: No, I arrived in plenty of time, and I found a good spot.
+  pron.en: … *so*bra … éncon*tré* …
 - ¿Y dónde estabas?
   en: And where were you?
 - En la iglesia de al lado.
-  en: In the church next door.
+  en: In the church next door. (In the church of the side.)
   pron.en: … i*glé*ssia …
-- ¿Y no te diste cuenta?
-  en: And you didn't notice?
-  pron.en: … *diss*té …
+- ¡Increíble! ¿Y no te diste cuenta?
+  en: Incredible! And you didn't notice?
+  pron.en: incré*i*blé … *diss*té …
 - No. Lo hice todo bien: corbata, discurso, y llegué puntual. En la iglesia equivocada.
   en: No. I did everything right: tie, speech, and I arrived on time. In the wrong church.
   pron.en: … poun*toual* … ékibo*ca*da
@@ -1978,8 +1998,8 @@ notes.en:
 1. Me pidió que fuera: pedir is to ask someone for something, or to do something, and with que it takes the subjunctive. It is not preguntar, which asks a question.
 2. Fuera is the same form for ser ("to be") and ir ("to go") in this tense. Here it is "to be", and the scene tells you which.
 3. Pidió que fuera, que dijera, que llegara: after a verb in the past, the verb after que goes into the past subjunctive too, the -ra form of lesson 71.
-4. Testigo: at a Spanish wedding a testigo is a witness who signs the register. It is not the best man, so the English word does not fit.
-5. Me pusiera corbata: ponerse corbata is "to put on a tie". The me comes in front of the verb, as in lesson 72.
+4. Me pusiera corbata: ponerse corbata is "to put on a tie". The me comes in front of the verb, as in lesson 72.
+5. Testigo: at a Spanish wedding a testigo is a witness who signs the register. It is not the best man, so the English word does not fit.
 6. A tiempo is "on time" in general. En punto is "on the dot", so a las once en punto is "at eleven sharp".
 7. ¿Y no te diste cuenta?: the preterite of darse cuenta, which was in the pluperfect in lesson 72 (no me había dado cuenta). Here it is what happened and is over.
 
@@ -2013,38 +2033,44 @@ numeral.pron.en: lék*cion* sé*tén*ta i *cin*co
 title: Aunque llueva
 title.en: Even if it rains
 
-voices: m f m f m f m f m f m f
+voices: m f m f m f m f m f m f m f
 dialogue:
-- Aunque llueva, iremos a caminar por la costa.
-  en: Even if it rains, we'll go for a walk along the coast.
-  pron.en: *aoun*ké … cami*nar* … *coss*ta
-- ¿Y si llueve mucho?
-  en: And what if it rains a lot?
-- Pues llevamos los paraguas.
-  en: Then we'll take the umbrellas.
+- Aunque llueva, iremos a caminar por la costa, como siempre.
+  en: Even if it rains, we'll go for a walk along the coast, as always.
+  pron.en: *aoun*ké … *coss*ta …
+- ¿Y si llueve mucho de verdad?
+  en: And what if it really rains a lot?
+- Pues llevamos los paraguas, y las botas.
+  en: Then we'll take the umbrellas, and the boots.
+  pron.en: … *bo*tass
 - Yo prefiero quedarme en casa.
-  en: I'd rather stay at home.
+  en: I'd rather stay at home. (I prefer to stay myself at home.)
   pron.en: … pré*fié*ro …
-- Aunque no quieras, vamos.
-  en: Even if you don't want to, we're going.
-  pron.en: … *kié*rass …
+- Aunque no quieras, vamos, amiga.
+  en: Even if you don't want to, we're going, my friend.
+  pron.en: … *kié*rass … a*mi*ga
 - Vale, pero el paseo es muy largo.
   en: All right, but the walk is very long.
   pron.en: … pa*ssé*o … *lar*go
+- Paramos a medio camino, que hay un banco.
+  en: We'll stop halfway, there's a bench. (We stop at half of the way, there is a bench.)
+  pron.en: pa*ra*moss …
+- Vale, así no está tan mal.
+  en: All right, then it's not so bad.
 - Aunque hace frío, lo bueno es que no llueve.
   en: Although it is cold, the good thing is that it isn't raining.
 - Y ahora, ¿vamos al chigre a tomar sidra?
-  en: And now, shall we go to the cider bar for a cider?
+  en: And now, shall we go to the cider bar to have a cider? (To take cider?)
   pron.en: … *tchi*gré … *si*dra
-- Sí, y quiero ver cómo escancian la sidra.
-  en: Yes, and I want to see how they pour the cider.
+- ¡Genial! Sí, y quiero ver cómo escancian la sidra.
+  en: Great! Yes, and I want to see how they pour the cider.
   pron.en: … éss*can*cian …
 - Mira, el camarero la echa desde muy arriba.
-  en: Look, the waiter pours it from very high up.
+  en: Look, the waiter pours it from very high up. (He throws it from very high up.)
   pron.en: … cama*ré*ro … *é*tcha …
-- ¡Qué altura! ¿Y si se cae?
-  en: How high! And what if it falls?
-  pron.en: … al*tou*ra … *ca*é
+- ¡Qué altura! ¿Y si se cae? Supongo que no pasa nada.
+  en: How high! (What a height!) And what if it falls? I suppose nothing happens.
+  pron.en: … al*tou*ra … *ca*é …
 - Pues no llueve, pero volvemos empapados de sidra.
   en: Well, it isn't raining, but we're coming back soaked in cider.
   pron.en: … bol*bé*moss émpa*pa*doss …
