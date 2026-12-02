@@ -1,7 +1,7 @@
 # How Assimil builds a course: the progression map
 
 Measured lesson by lesson in four books (details and per-lesson rows in
-`work/analysis/`): Lo Spagnolo (Spanish for Italians, 100 lessons), German
+`work/analysis/`; how the recordings are built: `work/analysis/spagnolo-audio.md`): Lo Spagnolo (Spanish for Italians, 100 lessons), German
 with ease (German for English speakers, lessons 1–50), Espagnol
 perfectionnement (60 lessons), and the introduction of Perfectionnement
 Allemand. Counts come from scanned text and are approximate (±1 line, ±15%
@@ -176,6 +176,29 @@ Announced at the end of lesson 49; from lesson 50 each lesson names an
 earlier one to rebuild (lesson n − 49: 50 → 1); the learner covers the
 target text and translates the learner's-language text aloud. It continues
 after lesson 100 to the end.
+
+### Length across all the books (2026-12-02)
+
+Words of target text per ordinary lesson, from the per-book notes in work/analysis/ (OCR
+counts, ±15%). Every book keeps the number of numbered sentences nearly flat from about
+lesson 15 (12–15) and grows the sentences instead: about 5 words in lesson 1, 10–12 by
+lesson 30, 12–20 with subordinate clauses by lesson 50.
+
+| Book | 1–7 | 15–21 | 29–35 | 36–49 | 50–55 | 64–75 | 90–100 |
+|---|---|---|---|---|---|---|---|
+| Lo Spagnolo (es for it, newest) | 20–40 | 50–70 | 45–90 | 70–150 | 70–150 | 70–150 | 85–190 |
+| Il nuovo spagnolo (es for it) | 40–60 | 85–110 | 150–175 | 150–175 | 170–210 | 150–330 | 80–190 |
+| Spanish with Ease (es for en) | 40–60 | 80–120 | 150–175 | 165–200 | 190–230 | 150–300 | 150–200 |
+| Il Francese senza sforzo (fr for it) | ~70 | ~110 | ~123 | ~130–136 | ~150 | 130–190 | 170–300 |
+| El nuevo portugués (pt for es) | 55–85 | 100–150 | 100–200 | 100–150 | 170 | 130–230 | 90–230 |
+| Le nouveau néerlandais (nl for fr) | 55–85 | 85–100 | 95–140 | 105–140 | 140–190 | 150–230 | – (84 lessons) |
+| Le Vietnamien (vi for fr), syllables | 30–60 | 85–100 | ~100 | ~100 | – | – | – (63 lessons) |
+| German with ease (de for en) | – | – | – | – | 85–120 | 85–140 | 120–230 |
+| **Marea, every course (avg)** | 20–35 | 39–50 | 41–59 | 56–83 | 72–99 | 63–99 | 79–129 |
+
+Marea matches the books in lines per lesson but its lines stay short (about 5 words), so
+from lesson 15 its dialogues carry a half to a third of the text of the books (measured
+with work/tools/audit.py; the user was asked on 2026-12-02 whether to lengthen them).
 
 ## Perfectionnement
 

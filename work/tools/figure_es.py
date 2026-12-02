@@ -333,7 +333,8 @@ def fill(path, write):
                 block.append(lines[j])
                 j += 1
             # A line said in English (its translation is the line itself) gets no Spanish figure.
-            english = any(b.strip() == f"{BASE}: {line[2:]}" for b in block)
+            # (one word, such as "No.", is the same in both: it is Spanish)
+            english = len(line[2:].split()) > 1 and any(b.strip() == f"{BASE}: {line[2:]}" for b in block)
             text = None if english else figure(line[2:]) if full else new_words_only(line[2:], met)
             if text is not None:
                 at = next((k for k, b in enumerate(block) if b.strip().startswith(f"{BASE}:")), len(block) - 1)
