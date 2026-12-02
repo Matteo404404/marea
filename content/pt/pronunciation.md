@@ -110,5 +110,9 @@ lij*bó*a (de Lisboa), chë *chè*ru (que quero). La congiunzione e si dice i.
   solo fiato.
 - La s finale davanti a vocale si lega alla parola dopo e diventa z: os
   amigos → u za*mi*gush, mas é → ma *zè*.
+- La s finale davanti a b, d, g, l, m, n, r, v della parola dopo prende la
+  voce, come dentro la parola: in todos os dias, os si dice uj (*tó*du zuj
+  *di*ash). Il corso la scrive sh di proposito, per tenere uguale la forma di
+  ogni parola: leggendo sh davanti a queste consonanti, dàgli la voce.
 - Una vocale debole in fine di parola si fonde con la vocale che segue: de
   Lisboa resta dë lij*bó*a, ma que é → chè.
