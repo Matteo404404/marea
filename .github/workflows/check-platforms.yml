@@ -27,6 +27,13 @@ jobs:
       - name: Linux libraries
         if: runner.os == 'Linux'
         run: sudo apt-get update && sudo apt-get install -y libasound2-dev
+      - name: Voice engine for macOS
+        if: runner.os == 'macOS'
+        # built as release.yml builds it, unpacked where the voice test looks
+        run: |
+          bash packaging/build-piper.sh voice.tar.gz
+          mkdir -p "${TMPDIR%/}/marea-voice-test"
+          tar -xf voice.tar.gz -C "${TMPDIR%/}/marea-voice-test"
       - name: Voices and sound
         run: cargo test --release --locked -- --ignored voice_download_and_speech --nocapture
       - name: Speech recognition

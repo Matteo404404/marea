@@ -447,17 +447,22 @@ fn engine_url() -> Option<String> {
     let file = match (std::env::consts::OS, std::env::consts::ARCH) {
         ("linux", "x86_64") => "piper_linux_x86_64.tar.gz",
         ("linux", "aarch64") => "piper_linux_aarch64.tar.gz",
-        ("macos", "x86_64") => "piper_macos_x64.tar.gz",
-        ("macos", "aarch64") => "piper_macos_aarch64.tar.gz",
+        // Upstream's macOS downloads lack their libraries, and its "aarch64"
+        // one is an Intel build; release.yml builds the engine for each Mac.
+        ("macos", arch) => {
+            let file = if arch == "aarch64" { "marea-voice-macos-arm64.tar.gz" } else { "marea-voice-macos-x86_64.tar.gz" };
+            let repo = crate::update::REPO;
+            // A build from source has no version: the latest release's engine.
+            return Some(match crate::update::current() {
+                Some(tag) => format!("https://github.com/{repo}/releases/download/{tag}/{file}"),
+                None => format!("https://github.com/{repo}/releases/latest/download/{file}"),
+            });
+        }
         ("windows", _) => "piper_windows_amd64.zip",
         _ => return None,
     };
     Some(format!("https://github.com/rhasspy/piper/releases/download/2023.11.14-2/{file}"))
 }
-
-/// The macOS engine archive lacks its libraries; piper-phonemize's archive of
-/// the same day has them (espeak-ng, piper_phonemize, onnxruntime).
-const MAC_LIBS: &str = "https://github.com/rhasspy/piper-phonemize/releases/download/2023.11.14-4/piper-phonemize_macos";
 
 /// FNV-1a: a stable name for cached speech files.
 fn fnv(text: &str) -> u64 {
@@ -481,19 +486,29 @@ pub struct Voices {
     /// The speed new speech is made at (the learner's setting, slower in the
     /// first lessons), in steps of 0.05 so a lesson reuses its files.
     speed: Cell<f32>,
+    /// Per language: why the engine could not speak, until it is read.
+    failed: Arc<Mutex<BTreeMap<String, String>>>,
 }
 
 impl Voices {
     pub fn new(dir: PathBuf, ctx: egui::Context) -> Voices {
         let (tx, rx) = channel::<Job>();
         let worker_dir = dir.clone();
-        std::thread::spawn(move || speech_worker(worker_dir, rx, ctx));
+        let failed: Arc<Mutex<BTreeMap<String, String>>> = Arc::default();
+        let worker_failed = failed.clone();
+        std::thread::spawn(move || speech_worker(worker_dir, rx, ctx, worker_failed));
         Voices {
             dir,
             status: Arc::default(),
             jobs: tx,
             speed: Cell::new(1.0),
+            failed,
         }
+    }
+
+    /// Why the engine could not speak `code` (once: the next sentence tries again).
+    pub fn take_failure(&self, code: &str) -> Option<String> {
+        self.failed.lock().unwrap_or_else(|e| e.into_inner()).remove(code)
     }
 
     fn piper_bin(dir: &Path) -> PathBuf {
@@ -592,7 +607,22 @@ pub fn curl(url: &str, to: &Path) -> Result<(), String> {
 }
 
 fn engine_installed(dir: &Path) -> bool {
-    Voices::piper_bin(dir).is_file() && (!cfg!(target_os = "macos") || dir.join("piper/libpiper_phonemize.1.dylib").exists())
+    let bin = Voices::piper_bin(dir);
+    if cfg!(all(target_os = "macos", target_arch = "aarch64")) {
+        // An Intel engine (downloaded before 1.15.2) runs only under Rosetta:
+        // the engine counts as installed when it is built for Apple silicon.
+        return mach_o_arm64(&bin) && dir.join("piper/libpiper_phonemize.1.dylib").exists();
+    }
+    bin.is_file() && (!cfg!(target_os = "macos") || dir.join("piper/libpiper_phonemize.1.dylib").exists())
+}
+
+/// A 64-bit Mach-O program for Apple silicon (CPU type 0x0100000C).
+fn mach_o_arm64(file: &Path) -> bool {
+    use std::io::Read;
+    let mut head = [0u8; 8];
+    std::fs::File::open(file).and_then(|mut f| f.read_exact(&mut head)).is_ok()
+        && head[..4] == [0xcf, 0xfa, 0xed, 0xfe]
+        && head[4..] == [0x0c, 0x00, 0x00, 0x01]
 }
 
 /// The engine, started so that it finds its own libraries.
@@ -628,18 +658,13 @@ fn download_voice(dir: &Path, code: &str, set: &dyn Fn(&str)) -> Result<(), Stri
     // Two languages downloading at once must not fetch the engine twice.
     static ENGINE: Mutex<()> = Mutex::new(());
     let _engine = ENGINE.lock().unwrap_or_else(|e| e.into_inner());
-    if !Voices::piper_bin(dir).is_file() {
+    if !engine_installed(dir) {
         set(tr("Downloading the voice engine (25 MB)…"));
         let url = engine_url().ok_or(tr("no voice engine is published for this computer"))?;
         curl(&url, &part)?;
+        // an earlier engine that cannot run here goes first
+        let _ = std::fs::remove_dir_all(dir.join("piper"));
         untar(&part, dir, &[])?;
-        let _ = std::fs::remove_file(&part);
-    }
-    if !engine_installed(dir) {
-        set(tr("Downloading the voice engine's libraries (25 MB)…"));
-        let arch = if cfg!(target_arch = "aarch64") { "aarch64" } else { "x64" };
-        curl(&format!("{MAC_LIBS}_{arch}.tar.gz"), &part)?;
-        untar(&part, &dir.join("piper"), &["--strip-components", "2", "piper-phonemize/lib"])?;
         let _ = std::fs::remove_file(&part);
         if !engine_installed(dir) {
             return Err(tr("the voice engine's libraries are missing").into());
@@ -739,6 +764,13 @@ impl Voices {
     /// Fetches the second voice of every language whose first one is already
     /// here: dialogues are spoken by two voices since they have one.
     pub fn fetch_second(&self, ctx: &egui::Context) {
+        // Voices already here but an engine that cannot run (the Intel one on
+        // Apple silicon): the engine is fetched again, the voices kept.
+        if !self.engine_ready()
+            && let Some(l) = LANGS.iter().find(|l| Self::files(&self.dir, l.code).is_some_and(|(m, c)| m.is_file() && c.is_file()))
+        {
+            self.download(l.code, ctx.clone());
+        }
         for l in LANGS.iter().filter(|l| l.other.is_some() && self.ready(l.code)) {
             let code = format!("{}+", l.code);
             if !self.ready(&code) {
@@ -835,7 +867,11 @@ pub fn sentence_at(starts: &[f64], secs: f64) -> usize {
 }
 
 /// One long-running piper per language, fed one JSON line per sentence.
-fn speech_worker(dir: PathBuf, rx: Receiver<Job>, ctx: egui::Context) {
+fn speech_worker(dir: PathBuf, rx: Receiver<Job>, ctx: egui::Context, failed: Arc<Mutex<BTreeMap<String, String>>>) {
+    let fail = |lang: &str, why: String| {
+        failed.lock().unwrap_or_else(|e| e.into_inner()).insert(lang.to_string(), why);
+        ctx.request_repaint();
+    };
     // One engine per language, started again when the speed changes.
     let mut engines: HashMap<String, (Child, ChildStdin, BufReader<ChildStdout>, f32)> = HashMap::new();
     let _ = std::fs::create_dir_all(dir.join("cache"));
@@ -866,7 +902,13 @@ fn speech_worker(dir: PathBuf, rx: Receiver<Job>, ctx: egui::Context) {
                 .stdout(Stdio::piped())
                 .stderr(Stdio::null())
                 .spawn();
-            let Ok(mut child) = spawned else { continue };
+            let mut child = match spawned {
+                Ok(c) => c,
+                Err(e) => {
+                    fail(&job.lang, trf("the voice engine could not start: {0}", &[&e]));
+                    continue;
+                }
+            };
             let (Some(stdin), Some(stdout)) = (child.stdin.take(), child.stdout.take()) else {
                 continue;
             };
@@ -880,8 +922,11 @@ fn speech_worker(dir: PathBuf, rx: Receiver<Job>, ctx: egui::Context) {
         if ok && tmp.is_file() {
             let _ = std::fs::rename(&tmp, &job.out);
             ctx.request_repaint();
-        } else if let Some((mut child, ..)) = engines.remove(&job.lang) {
-            let _ = child.kill();
+        } else {
+            fail(&job.lang, tr("the voice engine stopped; try again").to_string());
+            if let Some((mut child, ..)) = engines.remove(&job.lang) {
+                let _ = child.kill();
+            }
         }
     }
 }
@@ -1078,6 +1123,18 @@ mod tests {
         assert_eq!(sentence_at(&[], 1.0), 0);
         // A line with no sound (start at infinity) is never the one playing.
         assert_eq!(sentence_at(&[0.0, f64::INFINITY], 5.0), 0);
+    }
+
+    #[test]
+    fn apple_silicon_engine_is_recognised() {
+        let dir = std::env::temp_dir().join(format!("marea-macho-{}", std::process::id()));
+        std::fs::create_dir_all(&dir).unwrap();
+        let (arm, intel) = (dir.join("arm"), dir.join("intel"));
+        std::fs::write(&arm, [0xcf, 0xfa, 0xed, 0xfe, 0x0c, 0x00, 0x00, 0x01, 0, 0]).unwrap();
+        std::fs::write(&intel, [0xcf, 0xfa, 0xed, 0xfe, 0x07, 0x00, 0x00, 0x01, 0, 0]).unwrap();
+        assert!(mach_o_arm64(&arm));
+        assert!(!mach_o_arm64(&intel) && !mach_o_arm64(&dir.join("none")));
+        let _ = std::fs::remove_dir_all(&dir);
     }
 
     #[test]

@@ -427,6 +427,13 @@ impl App {
         self.voices.set_speed(self.voice_speed());
         if let Some(seq) = self.seq.as_mut() {
             let now = Instant::now();
+            // The engine could not speak: say why instead of waiting for ever.
+            if matches!(seq.phase, Phase::Wait)
+                && let Some(why) = seq.parts.iter().find_map(|(code, _)| self.voices.take_failure(code))
+            {
+                error = Some(why);
+                seq.phase = Phase::Stopped;
+            }
             match seq.phase {
                 Phase::Wait if seq.whole => {
                     let parts = &seq.parts[seq.idx..];

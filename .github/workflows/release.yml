@@ -41,6 +41,7 @@ jobs:
             # rename to Marea: their updater asks for this file
             old: lingua-onde-macos-arm64.zip
             speech: marea-speech-macos-arm64.tar.gz
+            voice: marea-voice-macos-arm64.tar.gz
           # Intel Macs (older ones, macOS 11 and 12 included): built natively,
           # so the x86_64 voice engine is the one tested.
           - os: macos-15-intel
@@ -50,6 +51,7 @@ jobs:
             # rename to Marea: their updater asks for this file
             old: lingua-onde-macos-x86_64.zip
             speech: marea-speech-macos-x86_64.tar.gz
+            voice: marea-voice-macos-x86_64.tar.gz
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4
@@ -81,6 +83,11 @@ jobs:
         # whisper-cli, which the app downloads from this release for speech
         # recognition (src/speech.rs); upstream publishes none for macOS
         run: bash packaging/build-whisper.sh "${{ matrix.speech }}"
+      - name: Voice engine
+        if: runner.os == 'macOS'
+        # piper, which the app downloads from this release to speak (src/audio.rs);
+        # upstream's Apple silicon download is an Intel build
+        run: bash packaging/build-piper.sh "${{ matrix.voice }}"
       - name: Package
         shell: bash
         run: |
@@ -214,6 +221,8 @@ jobs:
           test -f dist/marea-speech-windows-x86_64.zip
           test -f dist/marea-speech-macos-arm64.tar.gz
           test -f dist/marea-speech-macos-x86_64.tar.gz
+          test -f dist/marea-voice-macos-arm64.tar.gz
+          test -f dist/marea-voice-macos-x86_64.tar.gz
           test -f dist/lingua-onde-linux-x86_64
           test -f dist/lingua-onde-windows-x86_64.exe
           test -f dist/lingua-onde-macos-arm64.zip
@@ -229,7 +238,7 @@ jobs:
             - **Mac with Apple silicon (M1 and later):** `marea-macos-arm64.dmg`. **Intel Mac:** `marea-macos-x86_64.dmg`. Open it and drag Marea onto Applications. The first time, open System Settings, Privacy & Security, and choose "Open Anyway".
             - **Linux:** paste in a terminal: `curl -fsSL https://raw.githubusercontent.com/Matteo404404/marea/main/packaging/install.sh | sh`
 
-            Already installed? The app updates itself; nothing to download. The other files are used by the app: the plain `.exe`, the `.zip` files, the Linux binary and the two `marea-*-x86_64.tar.gz` files by the updater, and the four `marea-speech-*` files (the speech recognition engine) when you turn on pronunciation checking. The four `lingua-onde-*` files are the same app under its old name, so copies installed before the rename to Marea can update.
+            Already installed? The app updates itself; nothing to download. The other files are used by the app: the plain `.exe`, the `.zip` files, the Linux binary and the two `marea-*-x86_64.tar.gz` files by the updater, the four `marea-speech-*` files (the speech recognition engine) when you turn on pronunciation checking, and the two `marea-voice-macos-*` files (the voice engine on a Mac) when you download a voice. The four `lingua-onde-*` files are the same app under its old name, so copies installed before the rename to Marea can update.
           files: |
             dist/marea-linux-x86_64
             dist/marea-windows-x86_64.exe
@@ -244,6 +253,8 @@ jobs:
             dist/marea-speech-windows-x86_64.zip
             dist/marea-speech-macos-arm64.tar.gz
             dist/marea-speech-macos-x86_64.tar.gz
+            dist/marea-voice-macos-arm64.tar.gz
+            dist/marea-voice-macos-x86_64.tar.gz
             dist/lingua-onde-linux-x86_64
             dist/lingua-onde-windows-x86_64.exe
             dist/lingua-onde-macos-arm64.zip
