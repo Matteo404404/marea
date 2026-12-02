@@ -47,7 +47,8 @@ Mastery is complete too: 100 lessons with open tasks, an introduction, and an
 appendix with style and grammar, an index and the expressions).
 Spanish (of Madrid) for English speakers is complete too (Foundation: 100
 lessons with translations and notes in English, figured pronunciation for
-English readers, an introduction
+English readers, dialogues from lesson 15 as long as the
+reference books' (v1.15.3), an introduction
 and an appendix with the grammar, a grammar index, the words and the
 expressions; Perfectionnement: 70 lessons, an introduction, and an appendix
 with the grammar, a grammar index and the expressions; Mastery: 100 lessons
