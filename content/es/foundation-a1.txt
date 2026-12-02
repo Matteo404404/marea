@@ -65,10 +65,10 @@ ex1:
 ex2:
 - [Buenos] [días].
   en: Good morning.
-- Un café [con] [leche], por favor.
-  en: A coffee with milk, please.
-- ¿[Algo] [más]?
-  en: Anything else?
+- Una tostada, [por] favor.
+  en: Toast, please.
+- Sí, un [café] con leche.
+  en: Yes, a coffee with milk.
 - [Muchas] [gracias].
   en: Thank you very much.
 
@@ -134,10 +134,10 @@ ex1:
 ex2:
 - ¿[Cómo] te [llamas]?
   en: What's your name?
-- [Me] [llamo] Javier.
-  en: My name is Javier.
-- ¿[Eres] inglesa?
-  en: Are you English?
+- Hola, [soy] de Edimburgo.
+  en: Hello, I'm from Edinburgh.
+- ¿[Eres] de aquí?
+  en: Are you from here?
 - Soy [de] Madrid.
   en: I'm from Madrid.
 
@@ -198,16 +198,16 @@ ex1:
   en: I feel very bad.
 
 ex2:
-- [Estoy] muy cansado.
-  en: I'm very tired.
+- No [estoy] cansado.
+  en: I'm not tired.
 - ¿[Estás] muy mal?
   en: Are you feeling very bad?
-- ¿[Quieres] un café?
-  en: Do you want a coffee?
+- ¿[Quieres] una tostada?
+  en: Do you want toast?
 - [Uno] grande, por favor.
   en: A large one, please.
-- [He] dormido mal.
-  en: I slept badly.
+- No [he] dormido.
+  en: I haven't slept.
 
 == 4 A1
 numeral: Lección cuarta
@@ -263,14 +263,14 @@ ex1:
   en: No, no. The underground is over there.
 
 ex2:
-- ¿Dónde [está] el metro?
-  en: Where is the underground?
-- [Muchas] gracias.
-  en: Thank you very much.
+- ¿[Dónde] está el café?
+  en: Where is the café?
+- No, [muchas] gracias.
+  en: No, thank you very much.
 - El metro [está] allí.
   en: The underground is over there.
-- [Cinco] minutos.
-  en: Five minutes.
+- El metro está [lejos].
+  en: The underground is far.
 - [De] nada.
   en: You're welcome.
 
@@ -337,14 +337,14 @@ ex1:
   en: Are you from Spain?
 
 ex2:
-- [Vivo] en Dublín.
-  en: I live in Dublin.
-- [Estudio] español en Madrid.
-  en: I study Spanish in Madrid.
+- No [vivo] en España.
+  en: I don't live in Spain.
+- ¿[Hablas] inglés y español?
+  en: Do you speak English and Spanish?
 - ¿Eres [de] Madrid?
   en: Are you from Madrid?
-- No, [soy] irlandés.
-  en: No, I'm Irish. (a man speaking)
+- Soy [irlandés], no inglés.
+  en: I'm Irish, not English. (a man speaking)
 - Un [poco] de inglés.
   en: A little English.
 
@@ -360,7 +360,7 @@ title.en: Two hot chocolates
 voices: m f m f m f
 dialogue:
 - Buenas tardes. ¿Qué le pongo?
-  en: Good afternoon. What can I get you? (What [for] you do I put?)
+  en: Good afternoon. (Good afternoons.) What can I get you? (What [for] you do I put?)
   pron.en: *boué*nass *tar*déss. ¿ké lé *pon*go?
 - Dos chocolates con churros, por favor.
   en: Two hot chocolates with churros, please. (Two chocolates with churros, for favour.)
@@ -406,10 +406,10 @@ ex1:
 ex2:
 - [Buenas] tardes.
   en: Good afternoon.
-- Dos chocolates, [por] favor.
-  en: Two hot chocolates, please.
-- [Para] dos personas.
-  en: For two people.
+- Dos cafés, [por] favor.
+  en: Two coffees, please.
+- Una tostada [para] una persona.
+  en: Toast for one person.
 - [Hoy] estoy cansado.
   en: I'm tired today.
 - Uno [para] hoy.
@@ -589,7 +589,7 @@ title.en: A chemist's
 voices: m f m f m f m f m
 dialogue:
 - Perdone, ¿hay una farmacia por aquí?
-  en: Excuse me, is there a chemist's near here?
+  en: Excuse me, is there a chemist's near here? (Pardon, is there a chemist's by here?)
   pron.en: pér*do*né, ¿aï *ou*na far*ma*cia por a*ki*?
 - Sí, hay una en la plaza. Pero hoy es domingo y está cerrada.
   en: Yes, there is one in the square. But today is Sunday and it is closed.
@@ -598,13 +598,13 @@ dialogue:
   en: Is there another one?
   pron.en: ¿aï *o*tra?
 - Sí. Hay una de guardia en la calle Mayor.
-  en: Yes. There is one on duty in Calle Mayor.
+  en: Yes. There is one on duty in Calle Mayor. (Yes. There is one of guard in Calle Mayor.)
   pron.en: si. aï *ou*na dé *gouar*dia én la *ca*yé ma*yor*.
 - ¿Está lejos?
   en: Is [it] far?
   pron.en: ¿éss*ta* *lé*Hoss?
 - No. Pero hay una cola muy larga.
-  en: No. But there is a very long queue.
+  en: No. But there is a very long queue. (No. But there is a queue very long.)
   pron.en: no. *pé*ro aï *ou*na *co*la moui *lar*ga.
 - ¿Muy larga?
   en: Very long?
@@ -636,24 +636,24 @@ ex1:
   en: There is a chemist's in the square.
 - ¿Hay una cola?
   en: Is there a queue?
-- Hoy es domingo.
-  en: Today is Sunday.
+- Mañana es domingo.
+  en: Tomorrow is Sunday.
 - La farmacia está cerrada.
   en: The chemist's is closed.
-- Estoy en la cola.
-  en: I'm in the queue.
+- Estoy en la plaza.
+  en: I'm in the square.
 
 ex2:
-- Perdone, ¿[hay] una farmacia?
-  en: Excuse me, is there a chemist's?
+- ¿[Hay] un café en la plaza?
+  en: Is there a café in the square?
 - Hoy [es] domingo.
   en: Today is Sunday.
-- La farmacia [está] cerrada.
-  en: The chemist's is closed.
-- Hay una [de] guardia.
-  en: There is one on duty.
-- ¿[Está] lejos?
-  en: Is it far?
+- La cola [es] muy larga.
+  en: The queue is very long.
+- Hay una farmacia [de] guardia.
+  en: There is a chemist's on duty.
+- La plaza [está] lejos.
+  en: The square is far.
 
 culture.en:
 The green cross over the door is the sign of a farmacia, the place for medicine and for advice on a cold or a cut. When the chemist's is shut, the farmacia de guardia is the one on duty instead.
@@ -667,25 +667,25 @@ title.en: What time is it?
 voices: m f m f m f m
 dialogue:
 - Perdona, ¿qué hora es?
-  en: Excuse me, what time is it?
+  en: Excuse me, what time is it? (Pardon, what hour is it?)
   pron.en: pér*do*na, ¿ké *o*ra éss?
 - Son las nueve y cuarto.
-  en: It's a quarter past nine.
+  en: It's a quarter past nine. (They are the nine and quarter.)
   pron.en: son lass *noué*bé i *couar*to.
 - ¡Las nueve y cuarto! Tengo que estar en clase a las nueve.
-  en: A quarter past nine! I have to be in class at nine.
+  en: A quarter past nine! I have to be in class at nine. (I have that to be in class at the nine.)
   pron.en: ¡lass *noué*bé i *couar*to! *tén*go ké éss*tar* én *cla*ssé a lass *noué*bé.
 - Entonces llegas tarde.
   en: So you're late.
   pron.en: én*ton*céss *yé*gass *tar*dé.
 - No, no. La clase empieza cuando llego yo.
-  en: No, no. The class starts when I arrive.
+  en: No, no. The class starts when I arrive. (No, no. The class starts when arrive I.)
   pron.en: no, no. la *cla*ssé ém*pié*ça *couan*do *yé*go yo.
 - ¿Por qué?
-  en: Why?
+  en: Why? (For what?)
   pron.en: ¿por ké?
 - Porque el profesor soy yo.
-  en: Because I'm the teacher.
+  en: Because I'm the teacher. (Because the teacher am I.)
   pron.en: *por*ké él profé*ssor* soï yo.
 
 sounds.en:
@@ -712,20 +712,20 @@ ex1:
   en: I have to be here.
 - Porque soy de Madrid.
   en: Because I'm from Madrid.
-- ¿Qué hora es?
-  en: What time is it?
+- ¿Qué hora es en Madrid?
+  en: What time is it in Madrid?
 
 ex2:
 - [Son] las nueve y cuarto.
   en: It's a quarter past nine.
-- ¿Qué [hora] es?
-  en: What time is it?
-- Entonces llegas [tarde].
-  en: So you're late.
+- ¿A qué [hora] llegas?
+  en: What time do you arrive?
+- Hoy [llego] tarde.
+  en: I'm late today.
 - La clase [empieza] a las nueve.
   en: The class starts at nine.
-- ¿[Por] qué?
-  en: Why?
+- Llego tarde [porque] estoy cansado.
+  en: I'm late because I'm tired.
 
 culture.en:
 Spain keeps the clock of Central Europe, one hour ahead of Britain. Lunch is late, usually from about two in the afternoon, and dinner comes later still.
@@ -742,7 +742,7 @@ dialogue:
   en: Who is the girl in the photo?
   pron.en: ¿kién éss la *tchi*ca dé la *fo*to?
 - Es mi hermana Lucía. Es médica.
-  en: It's my sister Lucía. She's a doctor.
+  en: It's my sister Lucía. She's a doctor. (Is doctor.)
   pron.en: éss mi ér*ma*na lou*ci*a. éss *mé*dica.
 - ¿Y dónde vive?
   en: And where does she live?
@@ -757,10 +757,10 @@ dialogue:
   en: Very nice. But she is always tired.
   pron.en: moui sim*pa*tica. *pé*ro *siém*pré éss*ta* can*ssa*da.
 - ¿Por el trabajo?
-  en: Because of work?
+  en: Because of work? (For the work?)
   pron.en: ¿por él tra*ba*Ho?
 - No. Por sus tres niños.
-  en: No. Because of her three children.
+  en: No. Because of her three children. (No. For her three children.)
   pron.en: no. por souss tréss *ni*gnoss.
 
 sounds.en:
@@ -780,10 +780,10 @@ notes.en:
 ex1:
 - Mi hermana vive en Londres.
   en: My sister lives in London.
-- Es simpática.
-  en: She is nice.
-- Trabaja en el hospital.
-  en: She works in the hospital.
+- Mi hermana es simpática y trabaja aquí.
+  en: My sister is nice and she works here.
+- Mi hermana trabaja en Londres.
+  en: My sister works in London.
 - Mi hermana está cansada.
   en: My sister is tired.
 - ¿Quién vive aquí?
@@ -794,12 +794,12 @@ ex2:
   en: My sister is a doctor.
 - Mi hermana [vive] en Londres.
   en: My sister lives in London.
-- Trabaja en un [hospital].
-  en: She works in a hospital.
-- ¿[Es] simpática?
-  en: Is she nice?
-- Pero siempre [está] cansada.
-  en: But she is always tired.
+- Trabaja en un [hospital] de Londres.
+  en: She works in a hospital in London.
+- Mi hermana [es] muy simpática.
+  en: My sister is very nice.
+- Hoy [está] muy cansada.
+  en: Today she is very tired.
 
 culture.en:
 Spaniards have two surnames: the first from the father, the second from the mother. Married people keep their own names, and a woman does not have to take her husband's surname.
@@ -813,25 +813,25 @@ title.en: Where are you going?
 voices: m f m f m f m
 dialogue:
 - ¿Adónde vas?
-  en: Where are you going?
+  en: Where are you going? (To where go you?)
   pron.en: ¿a*don*dé bass?
 - Voy al mercado. ¿Vienes conmigo?
-  en: I'm going to the market. Are you coming with me?
+  en: I'm going to the market. Are you coming with me? (I go to the market. Come [you] with me?)
   pron.en: boï al mér*ca*do. ¿*bié*néss con*mi*go?
 - No puedo. Voy a estudiar.
-  en: I can't. I'm going to study.
+  en: I can't. I'm going to study. ([I] cannot. I go to study.)
   pron.en: no *poué*do. boï a ésstou*diar*.
 - ¿Estudiar? ¡Pero hoy es sábado!
   en: Study? But today is Saturday!
   pron.en: ¿ésstou*diar*? ¡*pé*ro oï éss *sa*bado!
 - Mañana tengo un examen.
-  en: I have an exam tomorrow.
+  en: I have an exam tomorrow. (Tomorrow I have an exam.)
   pron.en: ma*gna*na *tén*go oun ék*sa*mén.
 - ¿De qué?
-  en: What's it in?
+  en: What's it in? (Of what?)
   pron.en: ¿dé ké?
 - De cocina. ¡Espera! Voy contigo.
-  en: Cooking. Wait! I'm coming with you.
+  en: Cooking. (Of cooking.) Wait! I'm coming with you. (I go with you.)
   pron.en: dé co*ci*na. ¡éss*pé*ra! boï con*ti*go.
 
 sounds.en:
@@ -850,24 +850,24 @@ notes.en:
 8. ¿De qué?: literally "of what?", the English is "what's it in?" and it is a question about the subject of the exam. De cocina answers it.
 
 ex1:
-- Voy al mercado.
-  en: I'm going to the market.
-- ¿Adónde vas?
-  en: Where are you going?
+- Mañana voy al café.
+  en: Tomorrow I'm going to the café.
+- ¿Adónde vas hoy?
+  en: Where are you going today?
 - Mañana tengo un examen de cocina.
   en: I have a cooking exam tomorrow.
-- No puedo. Voy a estudiar.
-  en: I can't. I'm going to study.
+- No puedo: mañana trabajo.
+  en: I can't: tomorrow I work.
 - ¡Espera!
   en: Wait!
 
 ex2:
-- ¿[Adónde] vas?
-  en: Where are you going?
-- Voy [al] mercado.
-  en: I'm going to the market.
-- ¿[Vienes] conmigo?
-  en: Are you coming with me?
+- ¿[Adónde] vas mañana?
+  en: Where are you going tomorrow?
+- Mañana voy [al] mercado.
+  en: Tomorrow I'm going to the market.
+- ¿Vienes [conmigo] mañana?
+  en: Are you coming with me tomorrow?
 - Voy [contigo].
   en: I'm coming with you.
 - ¡Pero hoy [es] sábado!
@@ -888,7 +888,7 @@ dialogue:
   en: This is the living room.
   pron.en: *éss*té éss él sa*lon*.
 - ¡Qué pequeño!
-  en: How small!
+  en: How small! (What small!)
   pron.en: ¡ké pé*ké*gno!
 - Es pequeño, pero tiene mucha luz.
   en: [It]'s small, but [it] has a lot of light.
@@ -903,13 +903,13 @@ dialogue:
   en: And that window over there?
   pron.en: ¿i a*ké*ya bén*ta*na?
 - Aquella es del vecino.
-  en: That one is the neighbour's.
+  en: That one is the neighbour's. (That one is of the neighbour.)
   pron.en: a*ké*ya éss dél bé*ci*no.
 - ¿Y el dormitorio?
   en: And the bedroom?
   pron.en: ¿i él dormi*to*rio?
 - Señora, esto es todo el piso.
-  en: Madam, this is the whole flat.
+  en: Madam, this is the whole flat. (Madam, this is all the flat.)
   pron.en: sé*gno*ra, *éss*to éss *to*do él *pi*sso.
 
 sounds.en:
@@ -941,14 +941,14 @@ ex1:
 ex2:
 - [Este] es el salón.
   en: This is the living room.
-- ¡Qué [pequeño]!
-  en: How small!
-- Esa es la [cocina].
-  en: That's the kitchen.
-- Aquella [es] del vecino.
-  en: That one is the neighbour's.
-- ¿Y el [dormitorio]?
-  en: And the bedroom?
+- ¡Qué [grande] es el salón!
+  en: How big the living room is!
+- Esa es la [puerta] del dormitorio.
+  en: That is the bedroom door.
+- Aquella puerta [es] del vecino.
+  en: That door over there is the neighbour's.
+- El [dormitorio] es pequeño.
+  en: The bedroom is small.
 
 culture.en:
 A Spanish flat is a piso, and the floors of a building are counted from the bajo, the ground floor, then primero, segundo and so on up the stairs.
@@ -965,13 +965,13 @@ title.en: Formally
 voices: m f m f m f m m
 dialogue:
 - Buenas noches, señora. ¿Qué va a tomar?
-  en: Good evening, madam. What will you have?
+  en: Good evening, madam. (Good nights, madam.) What will you have? (What go [you] to take?)
   pron.en: *boué*nass *no*tchéss, sé*gno*ra. ¿ké ba a to*mar*?
 - ¿Señora? ¡Tengo treinta años!
-  en: Madam? I'm thirty!
+  en: Madam? I'm thirty! (Madam? [I] have thirty years!)
   pron.en: ¿sé*gno*ra? ¡*tén*go *tréïn*ta *a*gnoss!
 - Perdona. ¿Qué vas a tomar?
-  en: Sorry. What will you have?
+  en: Sorry. What will you have? (Pardon. What do [you] go to take?)
   pron.en: pér*do*na. ¿ké bass a to*mar*?
 - Una caña, por favor.
   en: A small beer, please.
@@ -983,7 +983,7 @@ dialogue:
   en: He isn't my friend. He's my grandfather.
   pron.en: no éss mi a*mi*go. éss mi a*boué*lo.
 - Perdone, señor. ¿Usted qué va a tomar?
-  en: Excuse me, sir. What will you have?
+  en: Excuse me, sir. What will you have? (Pardon, sir. You, what go [you] to take?)
   pron.en: pér*do*né, sé*gnor*. ¿ouss*téd* ké ba a to*mar*?
 - Un vino tinto, joven.
   en: A red wine, young man.
@@ -1005,28 +1005,28 @@ notes.en:
 8. ¿Y tu amigo?: tu, without an accent, is "your", as in lesson 7. With its accent, tú is the "you" of the verbs in lessons 2 and 5.
 
 ex1:
-- Es mi amigo.
-  en: He is my friend.
+- Mi amigo es joven.
+  en: My friend is young.
 - Un vino tinto, por favor.
   en: A red wine, please.
 - Una caña para mi abuelo.
   en: A small beer for my grandfather.
-- ¿Qué va a tomar?
-  en: What will you have?
+- ¿Qué va a tomar tu abuelo?
+  en: What will your grandfather have?
 - Buenas noches, señor.
   en: Good evening, sir.
 
 ex2:
-- ¿Qué [va] a tomar, señora?
-  en: What will you have, madam?
+- ¿Qué [va] a tomar tu amigo?
+  en: What will your friend have?
 - ¿Qué [vas] a tomar?
   en: What will you have?
-- Tengo [treinta] años.
-  en: I'm thirty.
-- Un vino [tinto], joven.
-  en: A red wine, young man.
-- ¿Y [tu] amigo?
-  en: And your friend?
+- Mi hermana [tiene] treinta años.
+  en: My sister is thirty.
+- Un vino [tinto] para mi abuelo.
+  en: A red wine for my grandfather.
+- ¿Dónde vive [tu] amigo?
+  en: Where does your friend live?
 
 culture.en:
 In Spain tú is used almost everywhere today, among friends, young people and colleagues. Usted is kept for older people, for formal settings and to show respect, and the phrase hablar de usted means to speak to someone in that way.
@@ -1041,11 +1041,11 @@ title.en: Revision and notes
 voices: f m f m f m f m f m f
 dialogue:
 - Perdona, ¿qué hora es?
-  en: Excuse me, what time is it?
+  en: Excuse me, what time is it? (Pardon, what hour is it?)
   pron.en: pér*do*na, ¿ké *o*ra éss?
   refs: 9
 - Son las once y media, señora. Hay mucha cola hoy.
-  en: It's half past eleven, madam. There's a long queue today. (... There is much queue today.)
+  en: It's half past eleven, madam. There's a long queue today. (They are the eleven and half, madam. There is much queue today.)
   pron.en: son lass *on*cé i *mé*dia, sé*gno*ra. aï *mou*tcha *co*la oï.
   refs: 8 9
 - Sí, mucha. ¿Y tú dónde vives?
