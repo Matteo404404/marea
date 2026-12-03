@@ -2518,55 +2518,65 @@ title: El horóscopo
 title.en: The horoscope
 title.it: L'oroscopo
 
-voices: m f m f m f m f m f m f m f m
+voices: m f m f m f m f m f m f m f m f m
 dialogue:
-- Escucha. Tendrás una semana muy buena.
-  en: Listen. You'll have a very good week.
+- Escucha. Tendrás una semana muy buena, con mucho sol.
+  en: Listen. You'll have a very good week, with lots of sun.
   pron.en: éss*cou*tcha tén*drass* …
-  it: Senti. Avrai una settimana molto bella.
+  it: Senti. Avrai una settimana molto bella, con tanto sole.
   pron.it: es*cu*cia ten*dras* …
-- ¿Sí?
-  en: Really?
-  it: Sì?
-- Sí, te lo leo entero. Seguro que te gusta.
-  en: Yes, I'll read you all of it. I'm sure you'll like it. (Sure that it pleases you.)
-  pron.en: … *lé*o én*té*ro sé*gou*ro …
-  it: Sì, te lo leggo intero. Sono sicuro che ti piace.
-  pron.it: … *le*o en*te*ro se*gu*ro …
+- ¿Sí, me lo lees?
+  en: Really? Will you read it to me?
+  pron.en: … *lé*éss
+  it: Davvero? Me lo leggi?
+  pron.it: … *le*es
+- Sí, te lo leo entero. Seguro que te gusta, es muy bonito.
+  en: Yes, I'll read you all of it. I'm sure you'll like it, it's very nice. (Sure that it pleases you.)
+  pron.en: … *lé*o én*té*ro …
+  it: Sì, te lo leggo intero. Sono sicuro che ti piace, è molto bello.
+  pron.it: … *le*o en*te*ro …
 - Vale, a ver.
   en: Go on, then. (Fine, let's see.)
   it: Va bene, vediamo.
-- Harás un viaje.
-  en: You'll go on a trip. (You'll make a trip.)
-  pron.en: a*rass* … *bia*Hé
-  it: Farai un viaggio.
-  pron.it: a*ras* … *bia*χe
+- Harás un viaje muy pronto.
+  en: You'll go on a trip very soon. (You'll make a trip.)
+  pron.en: a*rass* … *bia*Hé … *pron*to
+  it: Farai un viaggio molto presto.
+  pron.it: a*ras* … *bia*χe … *pron*to
+- ¿Un viaje? ¡Qué bonito!
+  en: A trip? How lovely!
+  it: Un viaggio? Che bello!
+- Sí, un viaje. Seguro que lo vas a pasar muy bien.
+  en: Yes, a trip. I'm sure you're going to have a great time.
+  pron.en: … pa*ssar* …
+  it: Sì, un viaggio. Sono sicuro che ti divertirai molto.
+  pron.it: … pa*ssar* …
 - ¿Adónde?
   en: Where to?
   it: Dove?
-- No lo dice. Conocerás a una persona interesante.
-  en: It doesn't say. You'll meet an interesting person. (… You will know to an interesting person.)
-  pron.en: … conocé*rass* … intéré*ssan*té
-  it: Non lo dice. Conoscerai una persona interessante.
-  pron.it: … conoθe*ras* … intere*ssan*te
+- No lo dice. Conocerás a una persona interesante, que te va a gustar.
+  en: It doesn't say. You'll meet an interesting person, someone you're going to like.
+  pron.en: … conocé*rass* …
+  it: Non lo dice. Conoscerai una persona interessante, che ti piacerà.
+  pron.it: … conoθe*ras* …
 - ¿Y qué más?
   en: And what else? (And what more?)
   it: E che altro?
 - Recibirás dinero, y eso nos hace felices a los dos.
   en: You'll get some money, and that makes us both happy. (… and that makes us happy to the two.)
-  pron.en: récibi*rass* … noss … fé*li*céss …
+  pron.en: récibi*rass* … noss …
   it: Riceverai dei soldi, e questo ci fa felici tutti e due.
-  pron.it: rreθibi*ras* … nos … fe*li*θes …
-- ¡Qué bien! Nosotros siempre estamos sin un euro.
-  en: How lovely! We're always broke. (We're always without a euro.)
-  pron.en: … no*sso*tross … éss*ta*moss … *éou*ro
-  it: Che bello! Noi siamo sempre senza un euro.
-  pron.it: … no*sso*tros … es*ta*mos … *eu*ro
-- Pues ya verás, que el horóscopo no falla.
-  en: Well, you'll see, the horoscope never fails.
-  pron.en: … bé*rass* … o*ross*copo … *fa*ya
-  it: Beh, vedrai, l'oroscopo non sbaglia mai.
-  pron.it: … be*ras* … o*ros*copo … *fa*glia
+  pron.it: rreθibi*ras* … nos …
+- ¡Qué bien! Nosotros siempre estamos sin un euro, ya lo sabes.
+  en: How lovely! We're always broke, as you know. (We're always without a euro.)
+  pron.en: … no*sso*tross … éss*ta*moss …
+  it: Che bello! Noi siamo sempre senza un euro, lo sai.
+  pron.it: … no*sso*tros … es*ta*mos …
+- Pues ya verás, que el horóscopo no falla. Siempre dice la verdad.
+  en: Well, you'll see, the horoscope never fails. It always tells the truth.
+  pron.en: … bé*rass* … o*ross*copo … *fa*ya …
+  it: Beh, vedrai, l'oroscopo non sbaglia mai. Dice sempre la verità.
+  pron.it: … be*ras* … o*ros*copo … *fa*glia …
 - Ya lo veremos.
   en: We'll see. (Already it we will see.)
   pron.en: … bé*ré*moss
@@ -2574,9 +2584,9 @@ dialogue:
   pron.it: … be*re*mos
 - Y podrás pagar todas tus deudas, que son demasiadas.
   en: And you'll be able to pay all your debts, which are too many.
-  pron.en: … po*drass* pa*gar* … touss *déou*dass … déma*ssia*dass
+  pron.en: … po*drass* pa*gar* … *déou*dass …
   it: E potrai pagare tutti i tuoi debiti, che sono troppi.
-  pron.it: … po*dras* pa*gar* … tus *deu*das … dema*ssia*das
+  pron.it: … po*dras* pa*gar* … *deu*das …
 - ¿Todas? ¡Es el mejor horóscopo del mundo!
   en: All of them? It's the best horoscope in the world!
   it: Tutti? È il migliore oroscopo del mondo!
@@ -2650,10 +2660,10 @@ title.it: Se c'è il sole
 
 voices: f m f m f m f m f m f m f m
 dialogue:
-- Si hace sol, iremos a la sierra este domingo.
-  en: If it's sunny (If it makes sun), we'll go to the mountains this Sunday.
+- Si hace sol, iremos a la sierra este domingo, por la mañana.
+  en: If it's sunny, we'll go to the mountains this Sunday morning.
   pron.en: … i*ré*moss … *sié*rra …
-  it: Se fa sole, andremo in montagna questa domenica.
+  it: Se fa sole, andremo in montagna questa domenica, la mattina.
   pron.it: … i*re*mos … *sie*rra …
 - Si vamos a la sierra, tendremos que salir temprano, porque hay mucho tráfico.
   en: If we go to the mountains, we'll have to leave early, because there's a lot of traffic. (… we will have that to leave early, because there is much traffic.)
@@ -2662,50 +2672,48 @@ dialogue:
   pron.it: … *ba*mos … ten*dre*mos … sa*lir* tem*pra*no … *tra*fico
 - ¿Vamos en nuestro coche?
   en: Shall we go in our car? (Do we go in our car?)
-  pron.en: … *nouéss*tro …
   it: Andiamo con la nostra macchina?
-  pron.it: … *nues*tro …
-- Sí, claro, en nuestro coche. Yo voy rápido, así llegamos antes.
-  en: Yes, of course, in our car. I'll drive fast, so we'll get there sooner. (I go fast.)
-  pron.en: … *ra*pido … yé*ga*moss …
-  it: Sì, certo, con la nostra macchina. Io guido veloce, così arriviamo prima.
-  pron.it: … *rra*pido … glie*ga*mos …
-- Si salimos temprano, no podré dormir.
-  en: If we leave early, I won't be able to sleep.
-  pron.en: … sa*li*moss … po*dré* dor*mir*
-  it: Se partiamo presto, non potrò dormire.
-  pron.it: … sa*li*mos … po*dre* dor*mir*
+- Sí, claro, en nuestro coche. Yo voy rápido, así llegamos antes, pero con cuidado.
+  en: Yes, of course, in our car. I'll drive fast, so we'll get there sooner, but carefully. (I go fast.)
+  pron.en: … yé*ga*moss … coui*da*do
+  it: Sì, certo, con la nostra macchina. Io guido veloce, così arriviamo prima, ma con prudenza.
+  pron.it: … glie*ga*mos … cui*da*do
+- Si salimos temprano, no podré dormir nada la noche anterior.
+  en: If we leave early, I won't be able to sleep at all the night before.
+  pron.en: … po*dré* dor*mir* … anté*rior*
+  it: Se partiamo presto, non potrò dormire niente la notte prima.
+  pron.it: … po*dre* dor*mir* … ante*rior*
 - Si no duermes, estarás de mal humor todo el día.
   en: If you don't sleep, you'll be in a bad mood all day. (You'll be of bad humour.)
-  pron.en: … *douér*méss éssta*rass* … ou*mor* …
+  pron.en: … *douér*méss éssta*rass* …
   it: Se non dormi, sarai di cattivo umore tutto il giorno.
-  pron.it: … *duer*mes esta*ras* … u*mor* …
-- Si estoy de mal humor, discutiremos.
-  en: If I'm in a bad mood, we'll argue.
-  pron.en: … disscouti*ré*moss
-  it: Se sono di cattivo umore, litigheremo.
-  pron.it: … discuti*re*mos
-- Si discutimos, volveremos a casa en seguida.
-  en: If we argue, we'll come straight back home. (… we will return to house at once.)
-  pron.en: … disscou*ti*moss bolbé*ré*moss … sé*gui*da
-  it: Se litighiamo, torneremo a casa subito.
-  pron.it: … discu*ti*mos bolbe*re*mos … se*ghi*da
+  pron.it: … *duer*mes esta*ras* …
+- Si estoy de mal humor, discutiremos, y tú tendrás la culpa.
+  en: If I'm in a bad mood, we'll argue, and it'll be your fault.
+  pron.en: … disscouti*ré*moss … *coul*pa
+  it: Se sono di cattivo umore, litigheremo, e la colpa sarà tua.
+  pron.it: … discuti*re*mos … *cul*pa
+- Si discutimos, volveremos a casa en seguida, sin hablar más.
+  en: If we argue, we'll come straight back home, without talking any more.
+  pron.en: … disscou*ti*moss bolbé*ré*moss … sé*gui*da …
+  it: Se litighiamo, torneremo a casa subito, senza parlare più.
+  pron.it: … discu*ti*mos bolbe*re*mos … se*ghi*da …
 - Entonces...
   en: So then...
   it: Allora...
-- Si hace sol, nos quedamos en casa.
-  en: If it's sunny, we'll stay at home. (If it makes sun, we stay at home.)
+- Si hace sol, nos quedamos en casa, que es más barato y más tranquilo.
+  en: If it's sunny, we'll stay at home, which is cheaper and quieter. (If it makes sun, we stay at home.)
   pron.en: … ké*da*moss …
-  it: Se fa sole, restiamo in casa.
+  it: Se fa sole, restiamo in casa, che è più economico e più tranquillo.
   pron.it: … che*da*mos …
 - ¿Y si llueve?
   en: And if it rains?
   it: E se piove?
-- Si llueve, nos quedamos también, y vemos una película.
-  en: If it rains, we'll stay in too, and watch a film. (and we see a film.)
-  pron.en: … *bé*moss … pé*li*coula
-  it: Se piove, restiamo anche noi, e guardiamo un film.
-  pron.it: … *be*mos … pe*li*cula
+- Si llueve, nos quedamos también, y vemos una película que tú eliges.
+  en: If it rains, we'll stay in too, and watch a film you choose. (and we see a film.)
+  pron.en: … *bé*moss … pé*li*coula … é*li*Héss
+  it: Se piove, restiamo anche noi, e guardiamo un film che scegli tu.
+  pron.it: … *be*mos … pe*li*cula … e*li*χes
 - Así no discutimos.
   en: That way we won't argue. (Like this we don't argue.)
   it: Così non litighiamo.
@@ -2780,26 +2788,36 @@ title: El éxito
 title.en: The exit
 title.it: Il successo
 
-voices: m f m f m f m f m f m f
+voices: m f m f m f m f m f m f m f m f
 dialogue:
-- Buenas tardes. ¿Podría ayudarme? Supongo que usted conoce bien la ciudad.
-  en: Good afternoon. Could you help me? I suppose you know the city well.
-  pron.en: … po*dri*a ayou*dar*mé sou*pon*go …
-  it: Buon pomeriggio. Potrebbe aiutarmi? Suppongo che Lei conosca bene la città.
-  pron.it: … po*dri*a aiu*dar*me su*pon*go …
-- Claro, señor. ¿Qué necesita?
-  en: Of course, sir. What do you need?
-  it: Certo, signore. Di che cosa ha bisogno?
-- Me gustaría ver el museo. Mi esposa también quiere ir.
-  en: I'd like to see the museum. (It would please me to see the museum.) My wife wants to go too.
+- Buenas tardes. ¿Podría ayudarme? Supongo que usted conoce bien la ciudad. Soy nuevo aquí y estoy un poco perdido.
+  en: Good afternoon. Could you help me? I suppose you know the city well. I'm new here and a bit lost.
+  pron.en: … po*dri*a ayou*dar*mé sou*pon*go … pér*di*do
+  it: Buon pomeriggio. Potrebbe aiutarmi? Suppongo che Lei conosca bene la città. Sono nuovo qui e sono un po' perso.
+  pron.it: … po*dri*a aiu*dar*me su*pon*go … per*di*do
+- Claro, señor. ¿Qué necesita? Con gusto le ayudo.
+  en: Of course, sir. What do you need? I'll gladly help you.
+  pron.en: … *gouss*to … a*you*do
+  it: Certo, signore. Di che cosa ha bisogno? La aiuto volentieri.
+  pron.it: … *gus*to … a*iu*do
+- Me gustaría ver el museo. Mi esposa también quiere ir. Ella dice que el museo es muy bonito.
+  en: I'd like to see the museum. (It would please me to see the museum.) My wife wants to go too. She says the museum is very nice.
   pron.en: … goussta*ri*a … éss*po*ssa …
-  it: Vorrei vedere il museo. (Mi piacerebbe vedere il museo.) Anche mia moglie vuole andare.
+  it: Vorrei vedere il museo. (Mi piacerebbe vedere il museo.) Anche mia moglie vuole andare. Dice che il museo è molto bello.
   pron.it: … gusta*ri*a … es*po*ssa …
+- ¡Qué bien! Seguro que le va a gustar.
+  en: How lovely! I'm sure she'll like it.
+  it: Che bello! Sono sicura che le piacerà.
+- Sí, a ella le gusta mucho el arte.
+  en: Yes, she likes art a lot.
+  pron.en: … *ar*té
+  it: Sì, a lei piace molto l'arte.
+  pron.it: … *ar*te
 - Muy bien. ¿Le importaría esperar un momento? Quizá tardo un poco.
   en: Very well. Would you mind waiting a moment? (Would it matter to you to wait a moment?) I may take a little while. (Perhaps I take a little.)
-  pron.en: … importa*ri*a ésspé*rar* … ki*ça* *tar*do …
+  pron.en: … importa*ri*a … *tar*do …
   it: Molto bene. Le dispiacerebbe aspettare un momento? Forse ci metto un po'.
-  pron.it: … importa*ri*a espe*rar* … chi*θa* *tar*do …
+  pron.it: … importa*ri*a … *tar*do …
 - No, claro. Pero primero querría salir del hotel, porque aquí dentro hace mucho calor.
   en: No, of course not. But first I'd like to get out of the hotel, because it's very hot in here. (…because here inside it makes a lot of heat.)
   pron.en: … pri*mé*ro ké*rri*a … *dén*tro … ca*lor*
@@ -2819,16 +2837,24 @@ dialogue:
 - Sí, el éxito del hotel.
   en: Yes, the hotel's éxito.
   it: Sì, il successo dell'hotel.
-- Señor, aquí todos buscamos el éxito.
-  en: Sir, here we all look for success. (Here all of us seek the success.)
+- Señor, aquí todos buscamos el éxito cada día, y es difícil.
+  en: Sir, here we all look for success every day, and it's hard. (Here all of us seek the success.)
   pron.en: … bouss*ca*moss …
-  it: Signore, qui tutti cerchiamo il successo.
+  it: Signore, qui tutti cerchiamo il successo ogni giorno, ed è difficile.
   pron.it: … bus*ca*mos …
 - ¿Cómo? Perdone, no lo entiendo.
   en: Sorry? I don't quite understand.
   pron.en: … én*tién*do
   it: Come? Scusi, non lo capisco.
   pron.it: … en*tien*do
+- No pasa nada. Le explico otra vez.
+  en: That's all right. Let me explain again.
+  pron.en: … éss*pli*co …
+  it: Non fa niente. Glielo spiego un'altra volta.
+  pron.it: … es*pli*co …
+- Gracias, es muy amable.
+  en: Thank you, that's very kind.
+  it: Grazie, è molto gentile.
 - La salida está a la derecha.
   en: The exit is on the right.
   it: L'uscita è sulla destra.
@@ -2899,56 +2925,60 @@ title.it: Non ho visto nessuno
 
 voices: m m m m m m m m m m m m m m
 dialogue:
-- ¿Ha visto a alguien esta noche?
-  en: Have you seen anyone tonight?
+- ¿Ha visto a alguien esta noche, en la escalera?
+  en: Have you seen anyone tonight, on the stairs?
   pron.en: … *al*guién …
-  it: Ha visto qualcuno stanotte?
+  it: Ha visto qualcuno stanotte, sulle scale?
   pron.it: … *al*ghien …
 - No, no he visto a nadie. Con estos ojos, ya no veo bien de noche.
   en: No, I haven't seen anybody. With these eyes, I don't see well at night any more. (No, I have not seen nobody.)
-  pron.en: … *éss*toss *o*Hoss … *bé*o …
+  pron.en: … *éss*toss … *bé*o …
   it: No, non ho visto nessuno. Con questi occhi, non vedo più bene di notte.
-  pron.it: … *es*tos *o*χos … *be*o …
-- ¿Ha oído algo?
-  en: Did you hear anything?
-  it: Ha sentito qualcosa?
-- No, no he oído nada. Ya soy viejo, qué quiere.
-  en: No, I didn't hear anything. I'm old, what do you expect? (No, I have not heard nothing. I'm already old, what do you want?)
-  it: No, non ho sentito niente. Ormai sono vecchio, che cosa vuole.
+  pron.it: … *es*tos … *be*o …
+- ¿Ha oído algo raro?
+  en: Did you hear anything strange?
+  pron.en: … *ra*ro
+  it: Ha sentito qualcosa di strano?
+  pron.it: … *rra*ro
+- No, no he oído nada. Ya soy viejo, qué quiere. Además tengo la radio puesta.
+  en: No, I didn't hear anything. I'm old, what do you expect? Besides, I have the radio on. (No, I have not heard nothing. I'm already old, what do you want?)
+  pron.en: … adé*mass* … *pouéss*ta
+  it: No, non ho sentito niente. Ormai sono vecchio, che cosa vuole. Inoltre ho la radio accesa.
+  pron.it: … ade*mas* … *pues*ta
 - ¿Alguna puerta abierta?
   en: Any door open?
   pron.en: … a*biér*ta
   it: Qualche porta aperta?
   pron.it: … a*bier*ta
-- Ninguna. Las cierro yo a las doce.
-  en: None. I shut them myself at twelve. (Not one. Them I shut I at the twelve.)
-  pron.en: nin*gou*na … *cié*rro … *do*cé
-  it: Nessuna. Le chiudo io a mezzanotte.
-  pron.it: nin*gu*na … *θie*rro … *do*θe
+- Ninguna. Las cierro yo a las doce, quizá un poco antes.
+  en: None. I shut them myself at twelve, perhaps a little earlier. (Not one. Them I shut I at the twelve.)
+  pron.en: nin*gou*na … *cié*rro … *do*cé …
+  it: Nessuna. Le chiudo io a mezzanotte, forse un po' prima.
+  pron.it: nin*gu*na … *θie*rro … *do*θe …
 - ¿Nunca sale de la portería?
   en: Do you never leave the porter's lodge?
   pron.en: … *sa*lé … porté*ri*a
   it: Non esce mai dalla portineria?
   pron.it: … *sa*le … porte*ri*a
-- Nunca.
-  en: Never.
-  it: Mai.
-- ¿Y ninguno de los vecinos ha llamado?
-  en: And has none of the neighbours called?
-  pron.en: … nin*gou*no … bé*ci*noss … ya*ma*do
-  it: E nessuno dei vicini ha chiamato?
-  pron.it: … nin*gu*no … be*θi*nos … glia*ma*do
-- Tampoco. Los chicos del tercero están en casa desde las diez.
-  en: Not them either. The boys on the third floor have been at home since ten. (…are at home since the ten.)
-  pron.en: … *tchi*coss … tér*cé*ro …
-  it: Neanche loro. I ragazzi del terzo piano sono in casa dalle dieci.
-  pron.it: … *ci*cos … ter*θe*ro …
-- Usted es el portero de noche, ¿no?
-  en: You're the night porter, aren't you? (You are the porter of night, no?)
-  it: Lei è il portiere di notte, no?
-- Sí, señor. Llevo aquí veinte años.
-  en: Yes, sir. I've been here twenty years. (I carry here twenty years.)
-  it: Sì, signore. Sono qui da vent'anni.
+- Nunca. Debo estar aquí todo el tiempo.
+  en: Never. I have to be here all the time.
+  it: Mai. Devo stare qui tutto il tempo.
+- ¿Y ninguno de los vecinos ha llamado por teléfono?
+  en: And has none of the neighbours called on the phone?
+  pron.en: … nin*gou*no … bé*ci*noss … ya*ma*do …
+  it: E nessuno dei vicini ha chiamato al telefono?
+  pron.it: … nin*gu*no … be*θi*nos … glia*ma*do …
+- Tampoco. Los chicos del tercero están en casa desde las diez, y no han salido.
+  en: Not them either. The boys on the third floor have been at home since ten, and they haven't gone out. (…are at home since the ten.)
+  pron.en: … *tchi*coss … tér*cé*ro … an sa*li*do
+  it: Neanche loro. I ragazzi del terzo piano sono in casa dalle dieci, e non sono usciti.
+  pron.it: … *ci*cos … ter*θe*ro … an sa*li*do
+- Es un trabajo muy tranquilo. Usted es el portero de noche, ¿no?
+  en: It's a very quiet job. You're the night porter, aren't you? (You are the porter of night, no?)
+  it: È un lavoro molto tranquillo. Lei è il portiere di notte, no?
+- Sí, señor. Llevo aquí veinte años. Conozco a todos los vecinos del edificio.
+  en: Yes, sir. I've been here twenty years. I know all the neighbours in the building. (I carry here twenty years.)
+  it: Sì, signore. Sono qui da vent'anni. Conosco tutti i vicini del palazzo.
 - ¿Y por la noche qué hace?
   en: And what do you do at night? (And at night what do you make?)
   it: E di notte che cosa fa?
@@ -3036,28 +3066,26 @@ title: El piso más bonito de Madrid
 title.en: The prettiest flat in Madrid
 title.it: L'appartamento più bello di Madrid
 
-voices: m f m f m f m f m f m f m f m
+voices: m f m f m f m f m f m f m f m f m
 dialogue:
-- Este es el piso más bonito de Madrid, y tiene techos muy altos.
-  en: This is the prettiest flat in Madrid, and it has very high ceilings.
-  pron.en: … bo*ni*to … *té*tchoss … *al*toss
-  it: Questo è l'appartamento più bello di Madrid, e ha soffitti molto alti.
-  pron.it: … bo*ni*to … *te*cios … *al*tos
-- ¿Y podemos pasar?
-  en: Can we come in? (Can we pass?)
-  pron.en: … pa*ssar*
-  it: E possiamo entrare?
-  pron.it: … pa*ssar*
+- Este es el piso más bonito de Madrid, y tiene techos muy altos y un balcón muy bonito.
+  en: This is the prettiest flat in Madrid, and it has very high ceilings and a very nice balcony.
+  pron.en: … *té*tchoss … *al*toss … bal*con* …
+  it: Questo è l'appartamento più bello di Madrid, e ha soffitti molto alti e un balcone molto bello.
+  pron.it: … *te*cios … *al*tos … bal*con* …
+- ¿Y podemos pasar ya?
+  en: Can we come in now? (Can we pass?)
+  it: E possiamo entrare ora?
 - Claro, adelante, que se ve todo desde aquí.
   en: Of course, come in, you can see everything from here. (Of course, forward, because everything is seen from here.)
   pron.en: … adé*lan*té … bé …
   it: Certo, avanti, da qui si vede tutto.
   pron.it: … ade*lan*te … be …
-- ¡Es pequeñísimo!
-  en: It's tiny!
-  pron.en: … péké*gni*ssimo
-  it: È piccolissimo!
-  pron.it: … peche*gni*ssimo
+- ¡Es pequeñísimo, de verdad!
+  en: It's tiny, really!
+  pron.en: … péké*gni*ssimo …
+  it: È piccolissimo, davvero!
+  pron.it: … peche*gni*ssimo …
 - Es pequeño, pero es luminosísimo.
   en: It's small, but it's very bright. (It's small, but it is very luminous.)
   pron.en: … loumino*ssi*ssimo
@@ -3066,42 +3094,46 @@ dialogue:
 - ¿Y la cocina? ¿Dónde está?
   en: And the kitchen? Where is it?
   it: E la cucina? Dov'è?
-- En el salón. Es lo mejor del piso.
-  en: In the living room. It's the best part of the flat. (It's the best of the flat.)
-  it: In soggiorno. È la cosa migliore dell'appartamento.
+- En el salón. Es lo mejor del piso. Tiene una ventana grande que da a la calle.
+  en: In the living room. It's the best part of the flat. It has a big window that looks onto the street. (It's the best of the flat.)
+  it: In soggiorno. È la cosa migliore dell'appartamento. Ha una finestra grande che dà sulla strada.
 - ¿Y el baño?
   en: And the bathroom?
-  pron.en: … *ba*gno
   it: E il bagno?
-  pron.it: … *ba*gno
 - Está al lado de la cocina.
   en: It's next to the kitchen. (It's at the side of the kitchen.)
-  pron.en: … *la*do …
   it: È accanto alla cucina.
-  pron.it: … *la*do …
 - ¿En el salón también?
   en: In the living room too?
   it: Anche in soggiorno?
-- Es un piso muy práctico. Ustedes van a estar muy bien aquí.
-  en: It's a very practical flat. You two will be very comfortable here. (…You go to be very well here.)
-  pron.en: … *prac*tico ouss*té*déss ban …
-  it: È un appartamento molto pratico. Voi starete molto bene qui.
-  pron.it: … *prac*tico us*te*des ban …
+- Es un piso muy práctico. Ustedes van a estar muy bien aquí, y tiene todo lo que necesitan.
+  en: It's a very practical flat. You two will be very comfortable here, and it has everything you need. (…You go to be very well here.)
+  pron.en: … *prac*tico ouss*té*déss ban … nécé*ssi*tan
+  it: È un appartamento molto pratico. Voi starete molto bene qui, e ha tutto quello che vi serve.
+  pron.it: … *prac*tico us*te*des ban … neθe*ssi*tan
+- ¡Qué bien! Nos gusta mucho el barrio.
+  en: How lovely! We really like the neighbourhood.
+  pron.en: … *ba*rrio
+  it: Che bello! Ci piace molto il quartiere.
+  pron.it: … *ba*rrio
+- Sí, y hay muchas tiendas cerca.
+  en: Yes, and there are lots of shops nearby.
+  pron.en: … *tién*dass …
+  it: Sì, e ci sono molti negozi qui vicino.
+  pron.it: … *tien*das …
 - ¿Y es buena idea para dos personas?
   en: Is it a good idea for two people?
-  pron.en: … i*dé*a …
   it: E è una buona idea per due persone?
-  pron.it: … i*de*a …
-- ¡Genial! Para dos personas es perfecto.
-  en: Great! For two people it's perfect.
-  pron.en: Hé*nial* … pér*féc*to
-  it: Ottimo! Per due persone è perfetto.
-  pron.it: χe*nial* … per*fec*to
-- ¿Y el precio?
-  en: And the price?
-  pron.en: … *pré*cio
-  it: E il prezzo?
-  pron.it: … *pre*θio
+- ¡Genial! Para dos personas es perfecto, de verdad.
+  en: Great! For two people it's perfect, really.
+  pron.en: … pér*féc*to …
+  it: Ottimo! Per due persone è perfetto, davvero.
+  pron.it: … per*fec*to …
+- ¿Y el precio? ¿Cuánto es?
+  en: And the price? How much is it?
+  pron.en: … *pré*cio …
+  it: E il prezzo? Quanto costa?
+  pron.it: … *pre*θio …
 - Eso es lo más interesante: carísimo.
   en: That's the most interesting part: very expensive.
   pron.en: … ca*ri*ssimo
@@ -3180,18 +3212,18 @@ title: ¿Cuál prefieres?
 title.en: Which one do you prefer?
 title.it: Quale preferisci?
 
-voices: m f m f m f m f m f m f m
+voices: m f m f m f m f m f m f m f m
 dialogue:
-- ¿Qué le compramos a mamá?
-  en: What are we buying for Mum? (What do we buy to Mum?)
+- ¿Qué le compramos a mamá este año?
+  en: What are we buying for Mum this year? (What do we buy to Mum?)
   pron.en: … com*pra*moss …
-  it: Che cosa compriamo alla mamma?
+  it: Che cosa compriamo alla mamma quest'anno?
   pron.it: … com*pra*mos …
-- ¿Un bolso? A mamá le encantan.
-  en: A bag? Mum loves them. (To Mum they delight her.)
-  pron.en: … *bol*sso … én*can*tan
-  it: Una borsa? Alla mamma piacciono moltissimo.
-  pron.it: … *bol*so … en*can*tan
+- ¿Un bolso? A mamá le encantan, y los usa todos los días.
+  en: A bag? Mum loves them, and she uses them every day. (To Mum they delight her.)
+  pron.en: … *bol*sso … én*can*tan … *ou*ssa …
+  it: Una borsa? Alla mamma piacciono moltissimo, e le usa tutti i giorni.
+  pron.it: … *bol*so … en*can*tan … *u*ssa …
 - ¿Cuál? ¿El rojo o el negro?
   en: Which one? The red or the black?
   pron.en: coual … *ro*Ho …
@@ -3202,37 +3234,45 @@ dialogue:
   pron.en: … pré*fié*réss …
   it: E tu, quale preferisci?
   pron.it: … pre*fie*res …
-- El negro. El rojo es muy llamativo, se ve desde lejos.
-  en: The black one. The red one is very eye-catching, you can see it from far away. (it sees itself from far.)
-  pron.en: … yama*ti*bo …
-  it: Il nero. Il rosso è molto vistoso, si vede da lontano.
-  pron.it: … gliama*ti*bo …
-- Pues el rojo es como el mío.
-  en: Well, the red one is like mine. (The red one is like the mine.)
-  pron.en: … *mi*o
-  it: Allora il rosso è come il mio.
-  pron.it: … *mi*o
+- El negro. El rojo es muy llamativo, se ve desde lejos. El negro es más elegante.
+  en: The black one. The red one is very eye-catching, you can see it from far away. The black one is more elegant. (it sees itself from far.)
+  pron.en: … yama*ti*bo … élé*gan*té
+  it: Il nero. Il rosso è molto vistoso, si vede da lontano. Il nero è più elegante.
+  pron.it: … gliama*ti*bo … ele*gan*te
+- Pues el rojo es como el mío, y a mí me gusta mucho.
+  en: Well, the red one is like mine, and I like it a lot. (The red one is like the mine.)
+  pron.en: … *mi*o …
+  it: Allora il rosso è come il mio, e a me piace molto.
+  pron.it: … *mi*o …
 - ¿Como el tuyo?
   en: Like yours? (Like the yours?)
   it: Come il tuo?
-- Sí, tengo uno igual, y me lo regaló con mucho amor.
-  en: Yes, I have one just the same, and it was given to me with a lot of love. (I have one equal, and [someone] it gave me with much love.)
-  pron.en: … i*goual* … réga*lo* … a*mor*
-  it: Sì, ne ho uno uguale, e me l'ha regalato con tanto amore.
-  pron.it: … i*gual* … rrega*lo* … a*mor*
+- Sí, tengo uno igual, y me lo regaló con mucho amor, en mi cumpleaños.
+  en: Yes, I have one just the same, and it was given to me with a lot of love, on my birthday. (I have one equal, and [someone] it gave me with much love.)
+  pron.en: … i*goual* … réga*lo* … a*mor* …
+  it: Sì, ne ho uno uguale, e me l'ha regalato con tanto amore, per il mio compleanno.
+  pron.it: … i*gual* … rrega*lo* … a*mor* …
 - ¿Y dónde lo dejaste?
   en: And where did you leave it?
   pron.en: … dé*Hass*té
   it: E dove l'hai lasciato?
   pron.it: … de*χas*te
-- En el cajón de casa, ya no lo uso.
-  en: In the drawer at home, I don't use it any more. (In the drawer of home.)
-  pron.en: … ca*Hon* … *ou*sso
-  it: Nel cassetto di casa, non lo uso più.
-  pron.it: … ca*χon* … *u*sso
+- En el cajón de casa, ya no lo uso. Está ahí desde el verano.
+  en: In the drawer at home, I don't use it any more. It's been there since the summer. (In the drawer of home.)
+  pron.en: … ca*Hon* … *ou*sso … a*i* …
+  it: Nel cassetto di casa, non lo uso più. È lì dall'estate.
+  pron.it: … ca*χon* … *u*sso … a*i* …
 - Entonces, el negro.
   en: Then the black one.
   it: Allora, il nero.
+- ¿Y lo compramos hoy mismo?
+  en: Shall we buy it today, then?
+  it: E lo compriamo oggi stesso?
+- Sí, hoy mismo. Mamá no sabe nada.
+  en: Yes, today. Mum doesn't know anything.
+  pron.en: … *sa*bé …
+  it: Sì, oggi stesso. La mamma non sa niente.
+  pron.it: … *sa*be …
 - ¿Y si tiene uno? ¿No sería buena oportunidad para cambiarlo?
   en: And what if she has one? Wouldn't it be a good opportunity to change it?
   pron.en: … sé*ri*a … oportouni*dad* … cam*biar*lo
@@ -3554,34 +3594,34 @@ dialogue:
 - ¿Habla usted inglés?
   en: Do you speak English?
   it: Lei parla inglese?
-- Sí, soy de Brístol, en el oeste de Inglaterra.
-  en: Yes, I'm from Bristol, in the west of England.
-  pron.en: … o*éss*té … ingla*té*rra
-  it: Sì, sono di Bristol, nell'ovest dell'Inghilterra.
-  pron.it: … o*es*te … ingla*te*rra
+- Sí, soy de Brístol, en el oeste de Inglaterra. Allí crecí con mi familia.
+  en: Yes, I'm from Bristol, in the west of England. I grew up there with my family.
+  pron.en: … o*éss*té … ingla*té*rra … cré*ci* …
+  it: Sì, sono di Bristol, nell'ovest dell'Inghilterra. Ci sono cresciuta con la mia famiglia.
+  pron.it: … o*es*te … ingla*te*rra … cre*θi* …
 - ¿Y español también?
   en: And Spanish too?
   it: E anche lo spagnolo?
-- Un poco, pero me gusta mucho hablar.
-  en: A little, but I really enjoy speaking it. (It pleases me a lot to speak.)
-  pron.en: … a*blar*
-  it: Un po', ma mi piace molto parlare.
-  pron.it: … a*blar*
+- Un poco, pero me gusta mucho hablar. Practico siempre que puedo, y cada vez me siento más segura.
+  en: A little, but I really enjoy speaking it. (It pleases me a lot to speak.) I practise whenever I can, and I feel more confident every time.
+  pron.en: … prac*ti*co …
+  it: Un po', ma mi piace molto parlare. Mi esercito ogni volta che posso, e mi sento sempre più sicura.
+  pron.it: … prac*ti*co …
 - ¿Ha trabajado en un bar?
   en: Have you worked in a bar?
   pron.en: … traba*Ha*do …
   it: Ha lavorato in un bar?
   pron.it: … traba*χa*do …
-- Sí. Trabajé dos años en Londres, en un gran bar del centro.
-  en: Yes. I worked for two years in London, in a big bar in the centre.
-  pron.en: … traba*Hé* … gran …
-  it: Sì. Ho lavorato due anni a Londra, in un gran bar del centro.
-  pron.it: … traba*χe* … gran …
+- Sí. Trabajé dos años en Londres, en un gran bar del centro. Me gustó mucho el trabajo.
+  en: Yes. I worked for two years in London, in a big bar in the centre. I really liked the job.
+  pron.en: … traba*Hé* …
+  it: Sì. Ho lavorato due anni a Londra, in un gran bar del centro. Il lavoro mi è piaciuto molto.
+  pron.it: … traba*χe* …
 - Perfecto. Quiero que empiece mañana.
   en: Perfect. I want you to start tomorrow. (I want that you start tomorrow.)
-  pron.en: … *kié*ro … ém*pié*cé …
+  pron.en: … ém*pié*cé …
   it: Perfetto. Voglio che Lei cominci domani.
-  pron.it: … *chie*ro … em*pie*θe …
+  pron.it: … em*pie*θe …
 - ¿A qué hora empiezo?
   en: What time do I start?
   pron.en: … ém*pié*ço
@@ -3592,24 +3632,24 @@ dialogue:
   pron.en: … *bié*nén *mou*tchoss tou*riss*tass … déma*ssia*do …
   it: Alle otto. Qui vengono molti turisti, e il bar è troppo piccolo per tanti.
   pron.it: … *bie*nen *mu*cios tu*ris*tas … dema*ssia*do …
-- Ya lo veo. ¿Y el cocinero habla inglés?
-  en: I can see that. (Already I see it.) Does the cook speak English?
-  pron.en: … coci*né*ro …
-  it: Lo vedo già. E il cuoco parla inglese?
-  pron.it: … coθi*ne*ro …
-- No. Es de Cádiz, y habla tan deprisa que no lo entiende nadie.
-  en: No. He's from Cádiz, and he speaks so fast that nobody understands him.
-  pron.en: … *ca*diç … dé*pri*ssa … én*tién*dé …
-  it: No. È di Cadice, e parla così in fretta che non lo capisce nessuno.
-  pron.it: … *ca*diθ … de*pri*ssa … en*tien*de …
+- Ya lo veo. ¿Y el cocinero habla inglés, por cierto?
+  en: I can see that. (Already I see it.) Does the cook speak English, by the way?
+  pron.en: … coci*né*ro … *ciér*to
+  it: Lo vedo già. A proposito, il cuoco parla inglese?
+  pron.it: … coθi*ne*ro … *θier*to
+- No. Es de Cádiz, y habla tan deprisa que no lo entiende nadie. Empezó hace poco.
+  en: No. He's from Cádiz, and he speaks so fast that nobody understands him. He started a short time ago.
+  pron.en: … *ca*diç … dé*pri*ssa … én*tién*dé … émpé*ço* …
+  it: No. È di Cadice, e parla così in fretta che non lo capisce nessuno. Ha cominciato da poco.
+  pron.it: … *ca*diθ … de*pri*ssa … en*tien*de … empe*θo* …
 - ¿Ni usted?
   en: Not even you?
   it: Neanche Lei?
-- Yo menos. Por eso necesito a alguien que hable inglés... y que lo entienda. Es difícil encontrar a alguien así.
-  en: Even less. (Me less.) That's why I need someone who speaks English... and who understands him. It's hard to find someone like that.
-  pron.en: … nécé*ssi*to … *a*blé … én*tién*da … éncon*trar* …
-  it: Io ancora meno. Per questo ho bisogno di qualcuno che parli inglese... e che lo capisca. È difficile trovare qualcuno così.
-  pron.it: … neθe*ssi*to … *a*ble … en*tien*da … encon*trar* …
+- Yo menos. Por eso necesito a alguien que hable inglés... y que lo entienda. Es difícil encontrar a alguien así. No tengo idea de dónde buscar.
+  en: Even less. (Me less.) That's why I need someone who speaks English... and who understands him. It's hard to find someone like that. I have no idea where to look.
+  pron.en: … nécé*ssi*to … *a*blé … én*tién*da …
+  it: Io ancora meno. Per questo ho bisogno di qualcuno che parli inglese... e che lo capisca. È difficile trovare qualcuno così. Non ho idea di dove cercare.
+  pron.it: … neθe*ssi*to … *a*ble … en*tien*da …
 - Pues mi madre es de Cádiz.
   en: Well, my mother is from Cádiz.
   it: Beh, mia madre è di Cadice.

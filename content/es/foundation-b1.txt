@@ -20,14 +20,14 @@ dialogue:
 - Sí. ¿Cuánto tiempo lleva en la cola?
   en: Yes. How long have you been in the queue? (How much time do you carry in the queue?)
   it: Sì. Da quanto tempo è in fila?
-- Dos horas. Y todavía hay muchas personas delante de nosotros.
-  en: Two hours. And there are still many people in front of us.
-  it: Due ore. E ci sono ancora molte persone davanti a noi.
-- Qué paciencia tiene. Pasar dos horas aquí no es fácil.
-  en: You have a lot of patience. (What patience you have.) Spending two hours here isn't easy.
-  pron.en: … pa*cién*cia …
-  it: Che pazienza ha. Passare due ore qui non è facile.
-  pron.it: … pa*θien*θia …
+- Dos horas. Y todavía hay muchas personas delante de nosotros. Hace mucho frío aquí, en la calle, y no sé cuánto falta.
+  en: Two hours. And there are still many people in front of us. It's very cold out here on the street, and I don't know how much longer.
+  it: Due ore. E ci sono ancora molte persone davanti a noi. Qui fuori fa molto freddo, in strada, e non so quanto manca.
+- Qué paciencia tiene. Pasar dos horas aquí no es fácil. Yo me aburro enseguida.
+  en: You have a lot of patience. (What patience you have.) Spending two hours here isn't easy. I get bored straight away.
+  pron.en: … pa*cién*cia … a*bou*rro …
+  it: Che pazienza ha. Passare due ore qui non è facile. Io mi annoio subito.
+  pron.it: … pa*θien*θia … a*bu*rro …
 - Ya lo sé. Pero es Navidad y todos quieren uno.
   en: I know. But it's Christmas and everybody wants one.
   pron.en: … nabi*dad* … *kié*rén …
@@ -40,9 +40,7 @@ dialogue:
   pron.it: … *de*θimos
 - Veinte. Para todos mis compañeros de la oficina.
   en: Twenty. For all my colleagues at the office.
-  pron.en: … compa*gné*ross …
   it: Venti. Per tutti i miei colleghi dell'ufficio.
-  pron.it: … compa*gne*ros …
 - ¡Ojalá les toque a todos!
   en: I hope they all win! (I hope it falls to all of them!)
   pron.en: oHa*la* léss *to*ké …
@@ -51,32 +49,30 @@ dialogue:
 - Ojalá.
   en: I hope so.
   it: Speriamo.
-- ¿Y usted no juega? Todo el mundo juega, ¿no cree?
-  en: And don't you play? Everybody plays, don't you think? (All the world plays…)
-  pron.en: … *Houé*ga … *cré*é
-  it: E Lei non gioca? Giocano tutti, non crede?
-  pron.it: … *χue*ga … *cre*e
-- Yo nunca juego. Es más seguro no jugar, y mi esposa está de acuerdo.
-  en: I never play. It's safer not to play (It's more safe not to play), and my wife agrees. (…is of agreement.)
-  pron.en: … *Houé*go … Hou*gar* … a*couér*do
-  it: Io non gioco mai. È più sicuro non giocare, e mia moglie è d'accordo.
-  pron.it: … *χue*go … χu*gar* … a*cuer*do
+- ¿Y usted no juega? Todo el mundo juega, ¿no cree? Mis vecinos juegan cada semana.
+  en: And don't you play? Everybody plays, don't you think? My neighbours play every week.
+  pron.en: … *cré*é … *Houé*gan …
+  it: E Lei non gioca? Giocano tutti, non crede? I miei vicini giocano ogni settimana.
+  pron.it: … *cre*e … *χue*gan …
+- Yo nunca juego. Es más seguro no jugar, y mi esposa está de acuerdo. Yo solo compro para los demás.
+  en: I never play. It's safer not to play (It's more safe not to play), and my wife agrees. (…is of agreement.) I only buy for other people.
+  pron.en: … *Houé*go … Hou*gar* … a*couér*do … *com*pro … dé*mass*
+  it: Io non gioco mai. È più sicuro non giocare, e mia moglie è d'accordo. Io compro solo per gli altri.
+  pron.it: … *χue*go … χu*gar* … a*cuer*do … *com*pro … de*mas*
 - ¿Y entonces?
   en: So?
   it: E allora?
 - Si les toca a todos y a mí no, ¿qué hago? ¿Voy a trabajar solo?
   en: If they all win and I don't (If it falls to all of them and not to me), what do I do? Am I going to work on my own?
-  pron.en: … *to*ca … *a*go …
+  pron.en: … *to*ca …
   it: Se tocca a tutti e a me no, che cosa faccio? Lavorerò da solo?
-  pron.it: … *to*ca … *a*go …
+  pron.it: … *to*ca …
 - ¿Y qué va a hacer?
   en: And what are you going to do?
   it: E che cosa farà?
 - Pues compro uno más. Para mí.
   en: Well, I'll buy one more. For myself.
-  pron.en: … *com*pro …
   it: Beh, ne compro uno in più. Per me.
-  pron.it: … *com*pro …
 
 notes.en:
 1. Ojalá means "I hope", and it is followed by the subjunctive: ¡Ojalá les toque! is "I hope it falls to them", which in English is "I hope they win".
@@ -145,24 +141,24 @@ title.it: Quando sarai grande
 
 voices: m f m f m f m f m f m f
 dialogue:
-- Escúchame un momento. Ahorra la mitad de tu paga, que es un buen consejo.
-  en: Listen to me for a moment. Save half of your pocket money (Save the half of your pay), which is good advice.
-  pron.en: éss*cou*tchamé … a*o*rra … mi*tad* … *pa*ga … bouén con*ssé*Ho
-  it: Ascoltami un momento. Risparmia la metà della tua paghetta, che è un buon consiglio.
-  pron.it: es*cu*ciame … a*o*rra … mi*ta* … *pa*ga … buen con*se*χo
+- Escúchame un momento. Ahorra la mitad de tu paga, que es un buen consejo. Yo lo hacía a tu edad.
+  en: Listen to me for a moment. Save half of your pocket money (Save the half of your pay), which is good advice. I used to do it at your age.
+  pron.en: éss*cou*tchamé … a*o*rra … mi*tad* … *pa*ga … con*ssé*Ho … a*ci*a … é*dad*
+  it: Ascoltami un momento. Risparmia la metà della tua paghetta, che è un buon consiglio. Lo facevo anch'io alla tua età.
+  pron.it: es*cu*ciame … a*o*rra … mi*ta* … *pa*ga … con*se*χo … a*θi*a … e*da*
 - ¿Para qué? ¿La mitad de todo?
   en: What for? Half of everything?
   it: Per che cosa? La metà di tutto?
-- Para que tengas algo cuando seas mayor. Ahora no lo ves, pero lo verás. Lo digo con mucho amor.
-  en: So that you have something when you're older (For that you have something when you're older). You can't see it now, but you will. I say it with a lot of love.
-  pron.en: … *tén*gass … *sé*ass … béss … *di*go …
-  it: Perché tu abbia qualcosa quando sarai grande. Adesso non lo vedi, ma lo vedrai. Lo dico con tanto amore.
-  pron.it: … *ten*gas … *se*as … bes … *di*go …
-- Pues yo no lo entiendo, y no me importa. Quiero gastar mi paga ahora, con mis amigos.
-  en: Well, I don't get it, and I don't care. I want to spend my pocket money now, with my friends.
-  pron.en: … im*por*ta … gass*tar* …
-  it: Beh, io non lo capisco, e non mi importa. Voglio spendere la mia paghetta adesso, con i miei amici.
-  pron.it: … im*por*ta … gas*tar* …
+- Para que tengas algo cuando seas mayor. Ahora no lo ves, pero lo verás. Lo digo con mucho amor. Tu madre piensa lo mismo.
+  en: So that you have something when you're older (For that you have something when you're older). You can't see it now, but you will. I say it with a lot of love. Your mother thinks the same.
+  pron.en: … *tén*gass … *sé*ass … béss … *di*go … *pién*ssa …
+  it: Perché tu abbia qualcosa quando sarai grande. Adesso non lo vedi, ma lo vedrai. Lo dico con tanto amore. Tua madre la pensa allo stesso modo.
+  pron.it: … *ten*gas … *se*as … bes … *di*go … *pien*sa …
+- Pues yo no lo entiendo, y no me importa. Quiero gastar mi paga ahora, con mis amigos. Ellos siempre compran algo nuevo.
+  en: Well, I don't get it, and I don't care. I want to spend my pocket money now, with my friends. They always buy something new.
+  pron.en: … im*por*ta … gass*tar* … *com*pran …
+  it: Beh, io non lo capisco, e non mi importa. Voglio spendere la mia paghetta adesso, con i miei amici. Loro comprano sempre qualcosa di nuovo.
+  pron.it: … im*por*ta … gas*tar* … *com*pran …
 - Cuando seas mayor, lo entenderás.
   en: You'll understand it when you're older.
   pron.en: … énténdé*rass*
@@ -178,24 +174,24 @@ dialogue:
   pron.it: … a*pren*das
 - ¿Y qué tengo que aprender? ¿Que el dinero es importante?
   en: And what am I supposed to learn? That money is important? (And what have I that to learn?)
-  pron.en: … aprén*dér* … impor*tan*té
+  pron.en: … aprén*dér* …
   it: E che cosa devo imparare? Che i soldi sono importanti?
-  pron.it: … apren*der* … impor*tan*te
+  pron.it: … apren*der* …
 - A no gastar la paga en un día. Es un error muy caro.
   en: Not to spend the pocket money in one day. It's a very costly mistake. (…a very dear mistake.)
   pron.en: … é*rror* …
   it: A non spendere la paghetta in un giorno. È un errore molto caro.
   pron.it: … e*rror* …
-- Vale, papá. Pero déjame, ahora no puedo pensar en eso.
-  en: Okay, Dad. But leave me alone, I can't think about that now.
-  pron.en: … pa*pa* … *dé*Hamé … pén*ssar* …
-  it: Va bene, papà. Ma lasciami stare, adesso non riesco a pensarci.
-  pron.it: … pa*pa* … *de*χame … pen*sar* …
-- Y ahora, ¿cómo pongo el móvil en silencio?
-  en: And now, how do I put the mobile on silent? (And now, how do I put the mobile in silence?)
-  pron.en: … si*lén*cio
-  it: E adesso, come metto il cellulare in silenzioso?
-  pron.it: … si*len*θio
+- Vale, papá. Pero déjame, ahora no puedo pensar en eso. Quiero pasar la tarde tranquila.
+  en: Okay, Dad. But leave me alone, I can't think about that now. I want to spend the afternoon quietly.
+  pron.en: … pa*pa* … *dé*Hamé … pén*ssar* … tran*ki*la
+  it: Va bene, papà. Ma lasciami stare, adesso non riesco a pensarci. Voglio passare il pomeriggio tranquilla.
+  pron.it: … pa*pa* … *de*χame … pen*sar* … tran*chi*la
+- Y ahora, ¿cómo pongo el móvil en silencio? Tú lo sabes bien.
+  en: And now, how do I put the mobile on silent? (And now, how do I put the mobile in silence?) You know that well.
+  pron.en: … si*lén*cio …
+  it: E adesso, come metto il cellulare in silenzioso? Tu lo sai bene.
+  pron.it: … si*len*θio …
 - Cuando seas joven, lo entenderás.
   en: You'll understand it when you're young.
   it: Quando sarai giovane, lo capirai.
@@ -264,37 +260,37 @@ dialogue:
 - ¿Qué tal el viaje?
   en: How was the journey? (What such the journey?)
   it: Com'è andato il viaggio?
-- Horrible. Llegué al andén y el tren ya había salido, y era la única opción que tenía.
-  en: Horrible. I got to the platform and the train had already left, and it was my only option.
-  pron.en: … an*dén* … sa*li*do … *ou*nica op*cion* …
-  it: Orribile. Sono arrivata al binario e il treno era già partito, ed era l'unica possibilità che avevo.
-  pron.it: … an*den* … sa*li*do … *u*nica op*θion* …
+- Horrible. Llegué al andén y el tren ya había salido, y era la única opción que tenía. Perdí todo el día.
+  en: Horrible. I got to the platform and the train had already left, and it was my only option. I lost the whole day.
+  pron.en: … an*dén* … *ou*nica op*cion* …
+  it: Orribile. Sono arrivata al binario e il treno era già partito, ed era l'unica possibilità che avevo. Ho perso tutta la giornata.
+  pron.it: … an*den* … *u*nica op*θion* …
 - ¿Y qué hiciste?
   en: And what did you do? (And what did you make?)
   it: E che cosa hai fatto?
-- Llamé al hotel, pero ya habían dado mi habitación a otra persona.
-  en: I phoned the hotel, but they had already given my room to someone else.
-  pron.en: ya*mé* … a*bi*an … abita*cion* …
-  it: Ho chiamato l'hotel, ma avevano già dato la mia camera a un'altra persona.
-  pron.it: glia*me* … a*bi*an … abita*θion* …
+- Llamé al hotel, pero ya habían dado mi habitación a otra persona. Me enfadé mucho con ellos.
+  en: I phoned the hotel, but they had already given my room to someone else. I got very angry with them.
+  pron.en: ya*mé* … a*bi*an … abita*cion* … énfa*dé* …
+  it: Ho chiamato l'hotel, ma avevano già dato la mia camera a un'altra persona. Mi sono arrabbiata molto con loro.
+  pron.it: glia*me* … a*bi*an … abita*θion* … enfa*de* …
 - ¡Qué faena! ¿Y dónde dormiste?
   en: What a nuisance! (What a task!) And where did you sleep?
   pron.en: … fa*é*na … dor*miss*té
   it: Che seccatura! E dove hai dormito?
   pron.it: … fa*e*na … dor*mis*te
-- En un banco de la estación. Hasta las cinco. Dormí medio sentada, y tuve frío incluso con el abrigo.
-  en: On a bench in the station. Until five. I slept half sitting up, and I was cold even with my coat on. (I had cold even with the coat.)
-  pron.en: … *ban*co … dor*mi* *mé*dio sén*ta*da … in*clou*sso … a*bri*go
-  it: In una panchina della stazione. Fino alle cinque. Ho dormito mezza seduta, e avevo freddo anche con il cappotto.
-  pron.it: … *ban*co … dor*mi* *me*dio sen*ta*da … in*clu*sso … a*bri*go
+- En un banco de la estación. Hasta las cinco. Dormí medio sentada, y tuve frío incluso con el abrigo. Me dolía todo el cuerpo, y tenía los ojos rojos.
+  en: On a bench in the station. Until five. I slept half sitting up, and I was cold even with my coat on. (I had cold even with the coat.) My whole body ached, and my eyes were red.
+  pron.en: … *ban*co … dor*mi* … sén*ta*da … a*bri*go … do*li*a … *ro*Hoss
+  it: In una panchina della stazione. Fino alle cinque. Ho dormito mezza seduta, e avevo freddo anche con il cappotto. Mi faceva male tutto il corpo e avevo gli occhi rossi.
+  pron.it: … *ban*co … dor*mi* … sen*ta*da … a*bri*go … do*li*a … *rro*χos
 - ¿Y llegaste a casa?
   en: And did you get home?
   it: E sei arrivata a casa?
-- Por fin, a las nueve de la noche, cuando ya estaba muy cansada y tenía mucha hambre.
-  en: At last (For the end), at nine in the evening, when I was already very tired and very hungry (I had a lot of hunger).
-  pron.en: … *am*bré
-  it: Finalmente, alle nove di sera, quando ero già molto stanca e avevo molta fame.
-  pron.it: … *am*bre
+- Por fin, a las nueve de la noche, cuando ya estaba muy cansada y tenía mucha hambre. Tomé un taxi desde la estación.
+  en: At last (For the end), at nine in the evening, when I was already very tired and very hungry (I had a lot of hunger). I took a taxi from the station.
+  pron.en: … to*mé* … *tak*si …
+  it: Finalmente, alle nove di sera, quando ero già molto stanca e avevo molta fame. Ho preso un taxi dalla stazione.
+  pron.it: … to*me* … *tak*si …
 - ¿Y tu marido te esperaba?
   en: And was your husband waiting for you?
   pron.en: … ma*ri*do …
@@ -384,36 +380,36 @@ title.it: Non credo che vincano
 
 voices: m f m f m f m f m f m f
 dialogue:
-- Creo que ganará el Atleti.
-  en: I think Atleti will win.
-  pron.en: *cré*o … gana*ra* … at*lé*ti
-  it: Credo che vincerà l'Atleti.
-  pron.it: *cre*o … gana*ra* … at*le*ti
-- Pues yo no creo que gane. Ya perdió el primer partido.
-  en: Well, I don't think they'll win. They already lost their first match.
-  pron.en: … *ga*né … pér*dio* … pri*mér* …
-  it: Beh, io non credo che vinca. Ha già perso la prima partita.
-  pron.it: … *ga*ne … per*dio* … pri*mer* …
-- Es posible que llueva y el campo esté mal. Eso puede dar problemas.
-  en: It may rain, and the pitch may be bad. (It is possible that it rains and the pitch is bad.) That could cause problems. (That can give problems.)
-  pron.en: … po*ssi*blé … *youé*ba … *cam*po éss*té* … dar pro*blé*mass
-  it: È possibile che piova e che il campo sia in cattive condizioni. Questo può dare problemi.
-  pron.it: … po*ssi*ble … *gliue*ba … *cam*po es*te* … dar pro*ble*mas
-- Puede que llueva, pero el Madrid va a ganar.
-  en: It may rain, but Madrid are going to win. (It can be that it rains…)
-  pron.en: … ga*nar*
-  it: Può darsi che piova, ma il Madrid vincerà.
-  pron.it: … ga*nar*
-- Quizás. ¿Apostamos una cena? ¿Trato hecho?
-  en: Maybe. Shall we bet a dinner? Deal? (Deal done?)
-  pron.en: ki*çass* aposs*ta*moss … *tra*to *é*tcho
-  it: Forse. Scommettiamo una cena? Affare fatto?
-  pron.it: chi*θas* apos*ta*mos … *tra*to *e*cio
+- Creo que ganará el Atleti. Tienen un equipo muy fuerte este año.
+  en: I think Atleti will win. They have a very strong team this year.
+  pron.en: *cré*o … gana*ra* … at*lé*ti … é*ki*po …
+  it: Credo che vincerà l'Atleti. Quest'anno hanno una squadra molto forte.
+  pron.it: *cre*o … gana*ra* … at*le*ti … e*chi*po …
+- Pues yo no creo que gane. Ya perdió el primer partido. Además, yo siempre apuesto por el Madrid.
+  en: Well, I don't think they'll win. They already lost their first match. Besides, I always back Madrid.
+  pron.en: … *ga*né … pér*dio* … pri*mér* … a*pouéss*to …
+  it: Beh, io non credo che vinca. Ha già perso la prima partita. Inoltre, io scommetto sempre sul Madrid.
+  pron.it: … *ga*ne … per*dio* … pri*mer* … a*pues*to …
+- Es posible que llueva y el campo esté mal. Eso puede dar problemas. Si llueve mucho, el balón no rueda bien.
+  en: It may rain, and the pitch may be bad. (It is possible that it rains and the pitch is bad.) That could cause problems. If it rains hard, the ball doesn't roll well.
+  pron.en: … po*ssi*blé … *youé*ba … *cam*po éss*té* … dar … ba*lon* … *roué*da …
+  it: È possibile che piova e che il campo sia in cattive condizioni. Questo può dare problemi. Se piove molto, il pallone non rotola bene.
+  pron.it: … po*ssi*ble … *gliue*ba … *cam*po es*te* … dar … ba*lon* … *rrue*da …
+- Puede que llueva, pero el Madrid va a ganar. Yo lo veo claro.
+  en: It may rain, but Madrid are going to win. (It can be that it rains…) I can see it clearly.
+  pron.en: … ga*nar* …
+  it: Può darsi che piova, ma il Madrid vincerà. Per me è chiaro.
+  pron.it: … ga*nar* …
+- Quizás. ¿Apostamos una cena? ¿Trato hecho? Va a ser una gran noche.
+  en: Maybe. Shall we bet a dinner? Deal? (Deal done?) It's going to be a great night.
+  pron.en: ki*çass* aposs*ta*moss … *tra*to *é*tcho …
+  it: Forse. Scommettiamo una cena? Affare fatto? Sarà una grande serata.
+  pron.it: chi*θas* apos*ta*mos … *tra*to *e*cio …
 - Vale. Si gana el Madrid, me invitas tú, y yo elijo el sitio.
   en: Okay. If Madrid win, you're buying me dinner. (You invite me.) And I choose the place.
-  pron.en: … *ga*na … in*bi*tass … é*li*Ho … *si*tio
+  pron.en: … *ga*na … in*bi*tass … é*li*Ho …
   it: Va bene. Se vince il Madrid, mi inviti tu, e io scelgo il posto.
-  pron.it: … *ga*na … in*bi*tas … e*li*χo … *si*tio
+  pron.it: … *ga*na … in*bi*tas … e*li*χo …
 - Y si gana el Atleti, me invitas tú a mí.
   en: And if Atleti win, you buy me dinner. (You invite me.)
   it: E se vince l'Atleti, mi inviti tu.
@@ -422,10 +418,10 @@ dialogue:
   pron.en: … ém*pa*tan
   it: E se pareggiano?
   pron.it: … em*pa*tan
-- No creo que empaten. Siempre gana alguien.
-  en: I don't think they'll draw. (I don't believe that they draw.) Somebody always wins.
+- No creo que empaten. Siempre gana alguien. El partido es muy importante para los dos.
+  en: I don't think they'll draw. (I don't believe that they draw.) Somebody always wins. The match is very important for both of them.
   pron.en: … ém*pa*tén …
-  it: Non credo che pareggino. Vince sempre qualcuno.
+  it: Non credo che pareggino. Vince sempre qualcuno. La partita è molto importante per tutti e due.
   pron.it: … em*pa*ten …
 - ¡Uno a uno! Empate.
   en: One-all! A draw.
@@ -508,37 +504,37 @@ title.it: È importante che tu riposi
 
 voices: f m f m f m f m f m f m f m
 dialogue:
-- ¿Qué tengo que hacer esta noche?
-  en: What do I have to do tonight?
-  it: Che cosa devo fare stasera?
-- Como entrenador te digo que es importante que descanses. El cuerpo necesita dormir.
-  en: As your coach, I'm telling you it's important that you rest (As coach, I tell you). Your body needs sleep.
-  pron.en: … éntréna*dor* … déss*can*sséss … *couér*po …
-  it: Come allenatore ti dico che è importante che tu riposi. Il corpo ha bisogno di dormire.
-  pron.it: … entrena*dor* … des*can*ses … *cuer*po …
+- ¿Qué tengo que hacer esta noche? Tengo muchas cosas en la cabeza.
+  en: What do I have to do tonight? I have a lot on my mind.
+  pron.en: … *co*ssass …
+  it: Che cosa devo fare stasera? Ho tante cose in testa.
+  pron.it: … *co*ssas …
+- Como entrenador te digo que es importante que descanses. El cuerpo necesita dormir. Mañana tienes una carrera importante.
+  en: As your coach, I'm telling you it's important that you rest (As coach, I tell you). Your body needs sleep. You have an important race tomorrow.
+  pron.en: … éntréna*dor* … déss*can*sséss … ca*rré*ra …
+  it: Come allenatore ti dico che è importante che tu riposi. Il corpo ha bisogno di dormire. Domani hai una gara importante.
+  pron.it: … entrena*dor* … des*can*ses … ca*rre*ra …
 - ¿Y cenar?
   en: And dinner?
   it: E la cena?
-- Es mejor que comas pasta y verdura.
-  en: It's better that you eat pasta and vegetables.
-  pron.en: … *co*mass *pass*ta … bér*dou*ra
-  it: È meglio che tu mangi pasta e verdura.
-  pron.it: … *co*mas *pas*ta … ber*du*ra
+- Es mejor que comas pasta y verdura. Y mucha agua, sin excusas.
+  en: It's better that you eat pasta and vegetables. And plenty of water, no excuses.
+  pron.en: … *co*mass *pass*ta … bér*dou*ra … éss*cou*ssass
+  it: È meglio che tu mangi pasta e verdura. E tanta acqua, senza scuse.
+  pron.it: … *co*mas *pas*ta … ber*du*ra … es*cu*ssas
 - ¿Y un postre? Algo dulce, por lo menos.
   en: And dessert? Something sweet, at least.
   pron.en: … *poss*tré … *doul*cé …
   it: E un dolce? Qualcosa di dolce, almeno.
   pron.it: … *pos*tre … *dul*θe …
-- Nada de dulces. Tienes que cuidar el cuerpo.
-  en: No sweets. (Nothing of sweets.) You have to look after your body. (You have to take care of the body.)
+- Nada de dulces. Tienes que cuidar el cuerpo. Hoy no es día de postre.
+  en: No sweets. (Nothing of sweets.) You have to look after your body. Today is not a dessert day.
   pron.en: … coui*dar* …
-  it: Niente dolci. Devi prenderti cura del corpo.
+  it: Niente dolci. Devi prenderti cura del corpo. Oggi non è giornata da dolce.
   pron.it: … cui*dar* …
 - ¿Y puedo salir un rato?
   en: And can I go out for a while?
-  pron.en: … *ra*to
   it: E posso uscire un po'?
-  pron.it: … *rra*to
 - No, no salgas. Mañana tienes que estar bien, y lo sabes.
   en: No, don't go out. You need to be on form tomorrow, and you know it. (Tomorrow you have to be well.)
   pron.en: … *sal*gass …
@@ -549,22 +545,22 @@ dialogue:
   it: Nemmeno per bere qualcosa?
 - Ni a tomar algo. Hace falta que duermas lo suficiente, de verdad.
   en: Not even for a drink. You need to get enough sleep, really. (You need that you sleep enough.)
-  pron.en: … *fal*ta … *douér*mass … soufi*cién*té …
+  pron.en: … *douér*mass …
   it: Nemmeno per bere qualcosa. Bisogna che tu dorma abbastanza, davvero.
-  pron.it: … *fal*ta … *duer*mas … sufi*θien*te …
+  pron.it: … *duer*mas …
 - ¿Y tú? ¿Qué haces esta noche?
   en: And you? What are you doing tonight?
   it: E tu? Che cosa fai stasera?
-- Pues voy a un concierto con unos amigos, que empieza muy tarde.
-  en: Well, I'm going to a concert with some friends, which starts very late. (Well, I go to a concert.)
-  pron.en: … con*ciér*to …
-  it: Beh, vado a un concerto con alcuni amici, che comincia molto tardi.
-  pron.it: … con*θier*to …
-- ¿Y no tienes que descansar, después de tanto trabajo?
-  en: And don't you have to rest, after so much work?
-  pron.en: … *tan*to …
-  it: E non devi riposare, dopo tanto lavoro?
-  pron.it: … *tan*to …
+- Pues voy a un concierto con unos amigos, que empieza muy tarde. Es mi grupo favorito, y me pone muy feliz.
+  en: Well, I'm going to a concert with some friends, which starts very late. (Well, I go to a concert.) It's my favourite band, and it makes me very happy.
+  pron.en: … con*ciér*to … *grou*po fabo*ri*to … *po*né … fé*liç*
+  it: Beh, vado a un concerto con alcuni amici, che comincia molto tardi. È il mio gruppo preferito, e mi rende molto felice.
+  pron.it: … con*θier*to … *gru*po fabo*ri*to … *po*ne … fe*liθ*
+- ¿Y no tienes que descansar, después de tanto trabajo? Tú siempre trabajas demasiado.
+  en: And don't you have to rest, after so much work? You always work far too hard.
+  pron.en: … tra*ba*Hass …
+  it: E non devi riposare, dopo tanto lavoro? Tu lavori sempre troppo.
+  pron.it: … tra*ba*χas …
 - Yo no corro mañana.
   en: I'm not running tomorrow. (I don't run tomorrow.)
   pron.en: … *co*rro …
