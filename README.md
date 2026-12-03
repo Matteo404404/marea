@@ -56,7 +56,10 @@ and an appendix with the grammar, a grammar index, the words and the
 expressions; Perfectionnement: 70 lessons, an introduction, and an appendix
 with the grammar, a grammar index and the expressions; Mastery: 100 lessons
 with open tasks, an introduction, and an appendix with style and grammar, an
-index and the expressions). Portuguese of Lisbon for Italian speakers has
+index and the expressions), and for Italian speakers too since v1.16.0: the
+same 270 lessons with translations, notes and tasks rethought in Italian,
+figured pronunciation for Italian readers, and an Italian book for each
+course. Portuguese of Lisbon for Italian speakers has
 Foundation complete (100 lessons with translations and notes in Italian,
 figured pronunciation respelled for Italian readers, an introduction and an
 appendix with the grammar, a grammar index, the words and the expressions)
