@@ -2172,14 +2172,14 @@ mod tests {
 
     #[test]
     fn notes_find_their_lines() {
-        // English for Italians, lesson 1: Good morning, A cup of tea, Please,
-        // Milk?, Here you are, Thank you.
-        assert_eq!(lines_of("core-en", 1, "it"), vec![vec![0, 1], vec![0, 3], vec![0, 2], vec![1], vec![3], vec![4]]);
+        // English for Italians, lesson 1: Good morning, A cup of tea, Please
+        // (said again by the second customer, line 4), Milk?, Here you are, Thank you.
+        assert_eq!(lines_of("core-en", 1, "it"), vec![vec![0, 1, 4], vec![0, 3, 4], vec![0, 2, 4], vec![1], vec![3], vec![6]]);
         // Spanish for English speakers: ¡Buenos días!, ¿Qué le pongo?... with
         // their marks, accents and capitals.
         assert_eq!(
             lines_of("core-es", 1, "en"),
-            vec![vec![0, 1], vec![1], vec![2], vec![2], vec![3], vec![5], vec![6]]
+            vec![vec![0, 1, 2], vec![1], vec![2], vec![2], vec![3], vec![5], vec![6], vec![8]]
         );
         // Dutch for Italians, lesson 2: "Hallo, hoi" names two lines; the
         // whole of "Ja, graag" (lesson 1) one; Alstublieft is in two.
@@ -2187,7 +2187,7 @@ mod tests {
         assert_eq!(nl2[0], vec![0, 1]);
         assert_eq!(nl2[3], vec![2, 4], "Italiaans, Nederlands");
         let nl1 = lines_of("core-nl", 1, "it");
-        assert_eq!(nl1[2], vec![0, 3], "Alstublieft");
+        assert_eq!(nl1[2], vec![0, 3, 5], "Alstublieft");
         assert_eq!(nl1[4], vec![2], "Ja, graag");
 
         // Cited lines win over the opening words, never another lesson's.

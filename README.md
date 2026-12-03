@@ -17,8 +17,10 @@ for its speakers); Settings changes it later.
 
 Each language has three courses in a row: Foundation (first words to B2, 100
 lessons), Perfectionnement (B2 to C1, 70 lessons) and Mastery (C1 to C2, 100
-lessons). From lesson 15 the Foundation dialogues are as long as the reference
-books' (Spanish in v1.15.3, the other finished courses in v1.15.4), with a
+lessons). Since v1.16.1 the Foundation and Perfectionnement texts follow the reference
+books' length lesson by lesson: they grow from about 35 words in Foundation
+lesson 1 to about 150 by lesson 60 and stay there, and in Perfectionnement
+from about 200 to about 320 by lesson 40, with a
 literal word-for-word rendering in brackets where the language says it
 differently, and exercises built from new sentences rather than the
 dialogue's own. The built-in courses are original lessons written for this app
