@@ -1839,18 +1839,18 @@ numeral.pron.it: enën*ze‣*vëntëχstë lès
 title: Hij zei dat ...
 title.it: Ha detto che ...
 
-voices: f m f m f m f m f m f m f m f
+voices: f m f m f m f m f m f m f m f m f
 
 dialogue:
-- Wat zei de baas vanochtend?
-  it: Che cosa ha detto il capo stamattina?
-  pron.it: … sèi …
-- Hij zei dat hij moe was.
-  it: Ha detto che era stanco (disse che lui stanco era).
-- Zei hij ook waarom?
-  it: Ha detto anche perché?
-- Ja. Hij zei dat hij het hele weekend had gewerkt.
-  it: Sì. Ha detto che aveva lavorato tutto il fine settimana (disse che lui tutto il fine settimana aveva lavorato).
+- Wat zei de baas vanochtend, toen hij binnenkwam?
+  it: Che cosa ha detto il capo stamattina, quando è entrato?
+  pron.it: … *bI*nënkwam
+- Hij zei dat hij moe was en dat hij waarschijnlijk slecht had geslapen.
+  it: Ha detto che era stanco e che probabilmente aveva dormito male (disse che lui stanco era e che male aveva dormito).
+- Zei hij ook waarom hij zo moe was?
+  it: Ha detto anche perché era così stanco?
+- Ja. Hij zei dat hij het hele weekend had gewerkt, ook op zondag.
+  it: Sì. Ha detto che aveva lavorato tutto il fine settimana, anche la domenica.
 - Mij vertelde hij dat hij het hele weekend had gezeild.
   it: A me invece ha raccontato che aveva fatto vela tutto il fine settimana (a me raccontò lui che lui tutto il fine settimana aveva navigato).
   pron.it: … vër*tèl*dë … χë*zèilt*
@@ -1859,12 +1859,17 @@ dialogue:
 - Ja, dat weet ik zeker, ik heb het zelf gehoord.
   it: Sì, ne sono sicura, l'ho sentito io stessa.
   pron.it: … χë*ho‣rt*
-- Ik geloof het helemaal niet. Misschien is het gewoon een grap.
-  it: Non ci credo affatto. Forse è solo uno scherzo (è semplicemente una burla).
-  pron.it: … χrap
+- Ik geloof het helemaal niet. Misschien is het gewoon een grap, ik had al zo'n gevoel.
+  it: Non ci credo affatto. Forse è solo uno scherzo, lo sospettavo già.
+  pron.it: … χrap … χë*vul*
 - Ik zag zijn boot op het meer. Hij zat erin, met een kopje koffie.
   it: Ho visto la sua barca sul lago. Era seduto dentro, con una tazza di caffè.
   pron.it: … zat è*rIn* …
+- Misschien zag je iemand anders, met een boot die er net zo uitziet.
+  it: Forse hai visto qualcun altro, con una barca che sembra uguale (che ha lo stesso aspetto).
+- Nee, het was zeker zijn boot, met die blauwe streep.
+  it: No, era sicuramente la sua barca, con quella striscia blu.
+  pron.it: … stre‣p
 - Dat is roddelen, hoor!
   it: Questo è spettegolare, eh!
   pron.it: … *ro*dëlë …
@@ -1872,8 +1877,9 @@ dialogue:
   it: No, è vero. Gli ho anche chiesto se aveva passato un bel weekend (chiesi a lui anche se lui un bel weekend aveva avuto).
 - En?
   it: E?
-- Eerst zei hij niets.
-  it: All'inizio non ha detto niente.
+- Eerst zei hij niets, maar hij keek wel op van zijn koffie.
+  it: All'inizio non ha detto niente, ma ha alzato lo sguardo dal caffè.
+  pron.it: … ke‣k …
 - En toen? Wat zei hij dan?
   it: E poi? Che cosa ha detto allora?
 - Toen zei hij dat zeilen ook werken is.
@@ -1922,22 +1928,26 @@ numeral.pron.it: tweën*ze‣*vëntëχstë lès
 title: Neem er gerust twee
 title.it: Prendine pure due
 
-voices: f m f m f m f m f m f m f m
+voices: f m f m f m f m f m f m f m f m
 
 dialogue:
-- Welkom! Komt u maar even binnen, het is koud buiten.
-  it: Benvenuto! Entri pure un momento (venga pure un attimo dentro), fuori fa freddo.
-  pron.it: *wèl*kom …
+- Welkom! Komt u maar even binnen, het is koud buiten, en het regent ook.
+  it: Benvenuto! Entri pure un momento, fuori fa freddo, e piove anche.
 - Ik blijf maar even, hoor. Ik wil u niet lang storen.
   it: Mi fermo solo un attimo, eh. Non vorrei disturbarla a lungo.
   pron.it: … blèif … *sto‣*rë
-- Gaat u toch zitten. Koffie of liever iets anders?
-  it: Si accomodi, dai. Caffè, o preferisce qualcos'altro?
+- Neemt u het rustig, we hebben de hele middag tijd.
+  it: Prenda pure con calma, abbiamo tutto il pomeriggio.
+- Dank u wel, dat is fijn.
+  it: Grazie, che bello.
+- Gaat u toch zitten. Koffie of liever iets anders, thee misschien?
+  it: Si accomodi, dai. Caffè, o preferisce qualcos'altro, magari un tè?
 - Graag, dat is lief.
   it: Volentieri, è molto gentile (questo è carino da parte sua).
   pron.it: … lif
-- Neemt u eens een koekje. Ze zijn heel lekker.
-  it: Prenda pure un biscotto. Sono davvero buonissimi.
+- Neemt u eens een koekje. Ze zijn heel lekker, ik bak ze zelf.
+  it: Prenda pure un biscotto. Sono buonissimi, li preparo io.
+  pron.it: … bak …
 - Dank u. Eentje dan.
   it: Grazie. Allora uno.
   pron.it: … *e‣n*cë …
@@ -1957,9 +1967,9 @@ dialogue:
 - Ik dacht dat Nederlanders zuinig waren, dat zegt iedereen.
   it: Pensavo che gli olandesi fossero parsimoniosi, lo dicono tutti.
   pron.it: … *sœi*nëχ …
-- Dat klopt niet. Wij zijn gewoon gastvrij.
-  it: Non è vero (questo non quadra). Noi siamo semplicemente ospitali.
-  pron.it: … klopt … wèi … χë*wo‣n* χast*frèi*
+- Dat klopt niet. Wij zijn gewoon gastvrij, en het is gezellig als er bezoek komt.
+  it: Non è vero (questo non torna). Noi siamo semplicemente ospitali, e fa piacere quando arriva qualcuno.
+  pron.it: … wèi … χast*frèi* … χë*zè*lëχ … bë*zuk* …
 - Bent u wel Nederlands?
   it: Ma lei è davvero olandese?
 
@@ -2007,22 +2017,29 @@ numeral.pron.it: driën*ze‣*vëntëχstë lès
 title: Als ik de loterij won
 title.it: Se vincessi la lotteria
 
-voices: f m f m f m f m f m f m f m
+voices: f m f m f m f m f m f m f m f m
 
 dialogue:
-- Als ik de loterij won, zou ik een boerderij kopen.
-  it: Se vincessi alla lotteria, comprerei una fattoria (se io la lotteria vincevo, vorrei una fattoria comprare).
+- Als ik de loterij won, zou ik een boerderij kopen met een grote tuin voor mijn vrienden.
+  it: Se vincessi alla lotteria, comprerei una fattoria con un grande giardino per i miei amici (se io la lotteria vincevo, vorrei una fattoria comprare con un grande giardino per i miei amici).
   pron.it: … lotë*rèi* won … burdë*rèi* …
 - Een boerderij? Wat zou je daar doen?
   it: Una fattoria? Che cosa ci faresti?
-- Ik zou koeien houden.
-  it: Terrei delle mucche (vorrei mucche tenere).
-- Jij? Je bent bang voor koeien.
-  it: Tu? Hai paura delle mucche (sei spaventato di mucche).
+- Ik zou koeien houden en elke ochtend verse melk drinken.
+  it: Terrei delle mucche e ogni mattina berrei latte fresco (terrei mucche e ogni mattina latte fresco berrei).
+  pron.it: … fër*se‣* …
+- Jij? Je bent bang voor koeien. Dat is best gek.
+  it: Tu? Hai paura delle mucche (sei spaventato di mucche). È davvero strano.
   pron.it: … bang …
 - Dan zou ik de koeien verkopen en een huisje aan zee kopen.
   it: Allora venderei le mucche e comprerei una casetta al mare.
   pron.it: … *hœi*scë …
+- Een huisje aan zee is wel een mooi plan, ik kom je graag opzoeken.
+  it: Una casetta al mare è proprio un bel progetto, verrò volentieri a trovarti.
+  pron.it: … plan … *op*zukë
+- Ja, dan zie ik de zee elke ochtend vanaf mijn terras.
+  it: Sì, così vedo il mare ogni mattina dalla mia terrazza.
+  pron.it: … fa*naf* …
 - Waarom koop je dat huisje niet nu?
   it: Perché non compri quella casetta adesso?
 - Omdat ik de loterij nog niet heb gewonnen.
@@ -2037,12 +2054,13 @@ dialogue:
 - Vorig jaar heb je er geen gekocht, hè?
   it: L'anno scorso non ne hai comprato nessuno, vero?
   pron.it: *vo‣*rëχ …
-- Nee, dat klopt.
-  it: No, è vero.
+- Nee, dat klopt, en de kans op winst is klein.
+  it: No, è vero, e la possibilità di vincere è piccola.
+  pron.it: … wInst …
 - Dan heb je nu nog geen boerderij.
   it: Allora adesso non hai ancora una fattoria.
-- Ik weet het. Maar ik heb wel een lot.
-  it: Lo so. Ma almeno ho un biglietto.
+- Ik weet het. Maar ik heb wel een lot, en dat is toch al iets.
+  it: Lo so. Ma almeno ho un biglietto, e questo è già qualcosa.
 - Als jij vorig jaar een lot had gekocht, had je nu een boerderij gehad.
   it: Se l'anno scorso avessi comprato un biglietto, adesso avresti una fattoria (se tu l'anno scorso un biglietto avevi comprato, avevi adesso una fattoria avuto).
 
@@ -2090,15 +2108,15 @@ numeral.pron.it: virën*ze‣*vëntëχstë lès
 title: Als ik dat had geweten
 title.it: Se l'avessi saputo
 
-voices: f m f m f m f m f m f m f m
+voices: f m f m f m f m f m f m f m f m
 
 dialogue:
 - Wat een dag. De trein reed niet.
   it: Che giornata. Il treno non circolava.
   pron.it: … re‣t …
-- Nee. En niemand wist het.
-  it: No. E nessuno lo sapeva.
-  pron.it: … wIst …
+- Nee. En niemand wist het van tevoren.
+  it: No. E nessuno lo sapeva in anticipo.
+  pron.it: … te*vo‣*rë
 - Het stond vanochtend op de radio. Had ik dat maar geweten!
   it: Stamattina lo dicevano alla radio (stava stamattina sulla radio). Se l'avessi saputo (avessi io ciò soltanto saputo)!
   pron.it: … stont … *ra‣*dio … χë*we‣*të
@@ -2107,9 +2125,9 @@ dialogue:
 - Als ik had geweten dat de trein niet reed, had ik de auto genomen.
   it: Se avessi saputo che il treno non circolava, avrei preso la macchina (se avevo saputo che il treno non guidava, avevo io la macchina preso).
   pron.it: … χë*no‣*më
-- Als je de auto had genomen, hadden we in de file gestaan.
-  it: Se avessi preso la macchina, saremmo stati in coda.
-  pron.it: … *fi*lë χë*sta‣n*
+- Als je de auto had genomen, hadden we in de file gestaan, zeker op de snelweg.
+  it: Se avessi preso la macchina, saremmo stati in coda, di sicuro in autostrada.
+  pron.it: … *fi*lë χë*sta‣n* … *snèl*wèχ
 - Als we in de file hadden gestaan, hadden we dat aardige stel niet ontmoet.
   it: Se fossimo stati in coda, non avremmo conosciuto quella coppia simpatica.
   pron.it: … *a‣r*dëχë stèl … ont*mut*
@@ -2121,14 +2139,20 @@ dialogue:
   pron.it: … *on*zë *ta*ssë … *me‣*χënomë
 - Wat? Hebben ze onze tassen meegenomen?
   it: Cosa? Ci hanno portato via le borse?
-- Ja. Maar wij hebben hun tassen ook.
-  it: Sì. Ma anche noi abbiamo le loro.
-  pron.it: … hœn …
+- Ja. Maar wij hebben hun tassen ook, we hebben ze per ongeluk gepakt.
+  it: Sì. Ma anche noi abbiamo le loro, le abbiamo prese per sbaglio.
+  pron.it: … *on*χëlœk χë*pakt*
 - Hoe kan dat nou?
   it: Come è possibile (come può quello ora)?
-- Het zijn dezelfde tassen. Ze lijken precies op elkaar.
-  it: Sono borse identiche. Si assomigliano del tutto.
-  pron.it: … dë*zèlv*dë … *lèi*kë … *èl*kar
+- Het zijn dezelfde tassen. Ze lijken precies op elkaar, met dezelfde rits en dezelfde kleur.
+  it: Sono borse identiche. Si assomigliano del tutto, stessa cerniera e stesso colore.
+  pron.it: … dë*zèlv*dë … *lèi*kë … rIts …
+- Wat een vreemd toeval, zoiets is nog nooit gebeurd.
+  it: Che strana coincidenza, una cosa così non è mai successa.
+  pron.it: … *tu*val …
+- Ja, straks moeten we ze bellen.
+  it: Sì, più tardi dobbiamo chiamarli.
+  pron.it: … *bè*lë
 - Dan hebben we toch een aardig stel ontmoet.
   it: Allora abbiamo conosciuto una coppia simpatica, dopo tutto.
 
@@ -2180,34 +2204,39 @@ numeral.pron.it: vèifën*ze‣*vëntëχstë lès
 title: Daar went u wel aan
 title.it: Ci si abitua
 
-voices: f m f m f m f m f m f m f
+voices: f m f m f m f m f m f m f m f
 
 dialogue:
-- Ik kan maar niet wennen aan de lunch, helaas.
-  it: Non riesco proprio ad abituarmi al pranzo, purtroppo.
+- Ik kan maar niet wennen aan de lunch, helaas, want ik heb al snel honger.
+  it: Non riesco proprio ad abituarmi al pranzo, purtroppo, perché ho fame presto.
   pron.it: … *wè*në …
 - Waaraan?
   it: A che cosa? (a che?)
   pron.it: wa*ra‣n*
-- Aan een boterham met kaas en een glas melk, dat vind ik vreemd.
-  it: A una fetta di pane imburrato con formaggio e un bicchiere di latte: la trovo strana.
-  pron.it: … χlas … fre‣mt
-- Daar went u wel aan. Het is gezond, hoor, en dat is belangrijk.
-  it: Ci si abitua (là si abitua lei bene a). È sano, eh, e questo è importante.
-  pron.it: … wènt … χë*zont* …
-- Ik ben gewend aan een warme lunch.
-  it: Io sono abituato a un pranzo caldo.
-  pron.it: … χë*wènt* … *war*më …
-- Bij ons is het warme eten 's avonds, als iedereen thuis is.
-  it: Da noi il pasto caldo è la sera (da noi è il cibo caldo di sera), quando tutti sono a casa.
+- Aan een boterham met kaas en een glas melk, dat vind ik vreemd, eerlijk gezegd.
+  it: A una fetta di pane con formaggio e un bicchiere di latte: la trovo strana, a dire il vero.
+  pron.it: … χlas …
+- Daar went u wel aan. Het is gezond, hoor, en dat is belangrijk, vooral voor kinderen.
+  it: Ci si abitua (là si abitua lei bene a). È sano, eh, e questo è importante, soprattutto per i bambini.
+  pron.it: … wènt …
+- Het is best moeilijk voor mij, ik ben daar nog niet aan gewend.
+  it: Per me è piuttosto difficile, non ci sono ancora abituata.
+  pron.it: … χë*wènt*
+- Probeer het gewoon eens, het is echt lekker.
+  it: Provi e basta, è davvero buono.
+- Ik ben gewend aan een warme lunch, met soep en aardappelen.
+  it: Sono abituata a un pranzo caldo, con zuppa e patate.
+  pron.it: … *war*më … arda*pe‣*lë
+- Bij ons is het warme eten 's avonds, als iedereen thuis is en samen aan tafel zit.
+  it: Da noi il pasto caldo è la sera, quando tutti sono a casa e siedono insieme a tavola.
 - Hoe laat dan?
   it: A che ora?
 - Om zes uur ongeveer.
   it: Verso le sei.
 - Om zes uur? Dan ben ik nog aan het werk, pas om zeven uur ben ik thuis.
   it: Alle sei? Allora sono ancora al lavoro, a casa ci arrivo solo alle sette (solo alle sette ore sono a casa).
-- Daarom zijn wij om vijf uur weg.
-  it: Per questo noi alle cinque siamo già via.
+- Daarom zijn wij om vijf uur weg, dan lopen we nog even in de tuin.
+  it: Per questo alle cinque siamo già via, poi facciamo due passi in giardino.
 - Vijf uur? Dat is vroeg!
   it: Alle cinque? È presto!
 - Voor ons is dat normaal.
