@@ -24,7 +24,7 @@ dialogue:
   pron.it: … rre*sse*gnas … opi*nio*nes … a*bri*amos sa*bi*do
 - Pues ya ves, no las leímos.
   en: Well, you see, we didn't read them.
-  pron.en: … béss … lé*i*moss
+  pron.en: … lé*i*moss
   it: Be', come vedi, non le abbiamo lette.
   pron.it: … le*i*mos
 - Y si no hubiéramos ido en agosto...
@@ -44,12 +44,12 @@ dialogue:
   pron.it: … che*ma*do
 - Tú te quemaste. Yo llevaba la sombrilla.
   en: You got burnt. I had the beach umbrella. (You burnt yourself. I carried the umbrella.)
-  pron.en: … ké*mass*té … yé*ba*ba … som*bri*ya
+  pron.en: … ké*mass*té … som*bri*ya
   it: Tu ti sei scottato. Io portavo l'ombrellone.
   pron.it: … che*mas*te … som*bri*glia
 - Pues la sombrilla se la llevó el viento.
   en: Well, the wind took the umbrella away. (Well, the umbrella, the wind took it away.)
-  pron.en: … yé*bo* … *bién*to
+  pron.en: … yé*bo* …
   it: Be', l'ombrellone se l'è portato via il vento.
   pron.it: … glie*bo* …
 - Y si hubiera sabido lo de la carretera, no habría dicho que sí.
@@ -345,12 +345,12 @@ dialogue:
   it: E il vino? È rimasto qualcosa?
 - Se nos ha acabado antes del postre.
   en: We've run out before dessert. (It has run out on us before the dessert.)
-  pron.en: … aca*ba*do … *poss*tré
+  pron.en: … aca*ba*do …
   it: Ci è finito prima del dolce.
   pron.it: … aca*ba*do …
 - ¿Y el hielo? ¿Quién lo iba a comprar?
   en: And the ice? Who was going to buy it?
-  pron.en: … *yé*lo … com*prar*
+  pron.en: … *yé*lo …
   it: E il ghiaccio? Chi doveva comprarlo?
   pron.it: … *ie*lo …
 - Mi hermano. Se le ha olvidado comprarlo.
@@ -617,7 +617,7 @@ voices: m f m f m f m f m f m f m
 dialogue:
 - Buenas noches. Leo el acta de la reunión anterior.
   en: Good evening. I'll read the minutes of the last meeting. (... I read the minutes ...)
-  pron.en: … *lé*o … *ac*ta … anté*rior*
+  pron.en: … *ac*ta … anté*rior*
   it: Buonasera. Leggo il verbale della riunione precedente.
   pron.it: … *ac*ta … ante*rior*
 - Perdone, ¿y lo de la derrama?
@@ -647,7 +647,7 @@ dialogue:
   pron.it: … *chie*nes pa*ga*mos … *so*mos …
 - Lo cual es cierto, y se tendrá en cuenta.
   en: Which is true, and it will be taken into account. (... it will be held in account.)
-  pron.en: … *ciér*to … tén*dra* …
+  pron.en: … *ciér*to …
   it: Il che è vero, e se ne terrà conto.
   pron.it: … *θier*to …
 - ¿Y el ascensor? Siempre se estropea.
@@ -677,7 +677,7 @@ dialogue:
   pron.it: … acor*da*do …
 - El único acuerdo es volver a reunirnos el mes que viene.
   en: The only agreement is to meet again next month. (... to return to gather ourselves the month that comes.)
-  pron.en: … *ou*nico a*couér*do … réou*nir*noss … méss …
+  pron.en: … *ou*nico … réou*nir*noss …
   it: L'unico accordo è tornare a riunirci il mese prossimo.
   pron.it: … *u*nico … rreu*nir*nos …
 
@@ -751,23 +751,27 @@ voices: f m f m f m f m f m f m f m
 dialogue:
 - El alquiler es muy caro y, además, el ruido de la calle no me deja dormir.
   en: The rent is very high and, on top of that, the noise from the street keeps me awake. (The rent is very expensive and, besides, the noise of the street does not let me sleep.)
+  pron.en: … adé*mass* … *dé*Ha …
   it: L'affitto è molto caro e, per di più, il rumore della strada non mi fa dormire.
   pron.it: … ade*mas* … *de*χa …
 - Ya, pero en un pueblo hay menos tiendas.
   en: I know, but a village has fewer shops.
-  pron.en: … *poué*blo … *tién*dass
+  pron.en: … *tién*dass
   it: Va bene, ma in un paese ci sono meno negozi.
   pron.it: … *tien*das
 - Con el teletrabajo podemos vivir donde queramos.
   en: With remote working we can live wherever we like. (With the telework we can live where we want.)
+  pron.en: … télétra*ba*Ho … *don*dé ké*ra*moss
   it: Con il telelavoro possiamo vivere dove vogliamo.
   pron.it: … teletra*ba*χo … *don*de che*ra*mos
 - Eso es verdad. Sin embargo, a mí me gusta la vida de la ciudad.
   en: That's true. However, I like city life. (... to me pleases the life of the city.)
+  pron.en: … ém*bar*go … *bi*da …
   it: È vero. Tuttavia, a me piace la vita di città.
   pron.it: … em*bar*go … *bi*da …
 - En el pueblo de mi madre se vive tranquilo y se duerme muy bien.
   en: In my mother's village life is quiet and you sleep really well. (In the village of my mother one lives calm and one sleeps very well.)
+  pron.en: … *douér*mé …
   it: Nel paese di mia madre si vive tranquilli e si dorme benissimo.
   pron.it: … *duer*me …
 - Eso lo dice tu madre.
@@ -775,6 +779,7 @@ dialogue:
   it: Questo lo dice tua madre.
 - Puede ser. Aun así, me gustaría probarlo.
   en: Maybe. Even so, I'd like to try it. (It can be. Even so, ...)
+  pron.en: … aoun … pro*bar*lo
   it: Può darsi. Anche così, mi piacerebbe provarlo.
   pron.it: … aun … pro*bar*lo
 - Vale, pues vamos un fin de semana a ver un pueblo.
@@ -785,7 +790,6 @@ dialogue:
   it: E quale?
 - Uno cerca de Madrid, en la sierra.
   en: One near Madrid, in the hills.
-  pron.en: … *cér*ca …
   it: Uno vicino a Madrid, in montagna.
 - No, mejor lejos de Madrid.
   en: No, better far from Madrid.
