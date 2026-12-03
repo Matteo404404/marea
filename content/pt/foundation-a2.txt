@@ -916,35 +916,45 @@ numeral.pron.it: tri*jè*zima *sèish*ta li*sauⁿ*
 title: Já está?
 title.it: È fatto?
 
+voices: f m f m f m f m f m f m f m
+
 dialogue:
-- Já mandaste o email ao cliente?
-  it: Hai già mandato l'email al cliente?
-  pron.it: … maⁿ*dash*të … ima*il* … cli*eⁿ*të
-- Ainda não.
-  it: Non ancora.
+- Já mandaste o email ao cliente que pediu o preço?
+  it: Hai già mandato l'email al cliente che ha chiesto il prezzo?
+  pron.it: … maⁿ*dash*të … ima*il* … cli*eⁿ*të … pë*di*u … *pré*su
+- Ainda não. Vou mandá-lo depois do almoço.
+  it: Non ancora. Lo mando dopo pranzo.
+  pron.it: … maⁿ*da*-lu …
 - Já ligaste ao fornecedor?
   it: Hai già chiamato il fornitore?
   pron.it: … li*gash*të … fur'nsë*dór*
-- Acabei de ligar. Não atendeu.
-  it: Ho appena chiamato. Non ha risposto.
-  pron.it: aca*bèi* … li*gar* … ateⁿ*déu*
-- Já fizeste a apresentação?
-  it: Hai già fatto la presentazione?
-  pron.it: … aprëzeⁿta*sauⁿ*
-- Está quase pronta.
-  it: È quasi pronta.
-  pron.it: … *proⁿ*ta
+- Acabei de ligar. Não atendeu. Deixei uma mensagem.
+  it: Ho appena chiamato (ho finito di chiamare). Non ha risposto. Ho lasciato un messaggio.
+  pron.it: aca*bèi* … li*gar* … ateⁿ*déu* dèi*scèi* … meⁿ*sa*jeiⁿ
+- Já fizeste a apresentação para a reunião de hoje?
+  it: Hai già fatto la presentazione per la riunione di oggi?
+  pron.it: … aprëzeⁿta*sauⁿ* … rrëuni*auⁿ* …
+- Está quase pronta. Falta apenas a última página.
+  it: È quasi pronta. Manca solo l'ultima pagina.
+  pron.it: … *proⁿ*ta … *ul*tima *pa*jina
 - Já reservaste a sala?
   it: Hai già prenotato la sala?
   pron.it: … rrëzër*vash*të … *sa*la
-- Ainda não.
-  it: Non ancora.
+- Ainda não. Vou ver se está livre.
+  it: Non ancora. Vedo se è libera (vado a vedere se è libera).
+  pron.it: … *li*vrë
+- Está bem. A reunião começa às três, por isso temos pouco tempo.
+  it: D'accordo. La riunione inizia alle tre, quindi abbiamo poco tempo.
+  pron.it: … cu*mè*sa … *i*su *té*mush …
+- Tens razão. Vou tratar disso já.
+  it: Hai ragione. Me ne occupo subito.
+  pron.it: … tra*tar* *di*su …
 - E os pastéis para a reunião? Já os compraste?
   it: E i pasticcini per la riunione? Li hai già comprati?
   pron.it: … rrëuni*auⁿ* … coⁿ*prash*të
-- Já. Comprei uma dúzia às oito.
-  it: Sì. Ho comprato una dozzina alle otto.
-  pron.it: … *du*zia …
+- Já. Comprei uma dúzia às oito, na pastelaria da esquina.
+  it: Sì. Ho comprato una dozzina alle otto, nella pasticceria all'angolo.
+  pron.it: … *du*zia … pash'tla*ri*a … 'sh*chi*na
 - Ainda bem! Então onde estão?
   it: Meno male! Allora dove sono?
 - Pois... acabei de os comer.
@@ -956,7 +966,7 @@ sounds.it:
 2. Já si dice ja: la j è quella di garage, e la a resta piena.
 
 notes.it:
-1. Já mandaste o email ao cliente?: já vuol dire "già". Con già in una domanda si usa il perfetto semplice (mandaste), dove l'italiano dice "hai mandato": la forma con tens mandado la vedrai nella lezione 40.
+1. Já mandaste o email ao cliente que pediu o preço?: já vuol dire "già". Con già in una domanda si usa il perfetto semplice (mandaste), dove l'italiano dice "hai mandato": la forma con tens mandado la vedrai nella lezione 40.
 2. Ainda não: ainda vuol dire "ancora", e ainda não è "non ancora". Alla domanda con já si risponde Já., che vuol dire "sì, già".
 3. Ligar a: ligar a una persona vuol dire "telefonare a". Ao è a + o, come in "ao cliente", "ao fornecedor".
 4. Acabei de ligar. Não atendeu.: acabar de + infinito vuol dire "avere appena fatto": acabei de ligar, "ho appena chiamato". Atender vuol dire "rispondere" (al telefono), e il soggetto, il fornecedor, è sottinteso.
@@ -995,13 +1005,15 @@ numeral.pron.it: tri*jè*zima *sè*tima li*sauⁿ*
 title: Lisboa ou Porto?
 title.it: Lisbona o Porto?
 
+voices: m f m f m f m f m f m f
+
 dialogue:
-- Lisboa é maior do que o Porto.
-  it: Lisbona è più grande di Porto.
-  pron.it: … mai*òr* …
-- Mas o Porto é mais bonito.
-  it: Ma Porto è più bello.
-  pron.it: … bu*ni*tu
+- Lisboa é maior do que o Porto, com muito mais gente e mais coisas para fazer.
+  it: Lisbona è più grande di Porto, con molta più gente e più cose da fare.
+  pron.it: … mai*òr* … *jeⁿ*të …
+- Mas o Porto é mais bonito, com as ruas velhas junto ao rio.
+  it: Ma Porto è più bello, con le strade vecchie vicino al fiume.
+  pron.it: … *rru*ash *vè*gliash *juⁿ*tu …
 - Lisboa tem mais sol.
   it: Lisbona ha più sole.
   pron.it: … sòl
@@ -1013,14 +1025,20 @@ dialogue:
   pron.it: … *té*ju … *lar*gu … *dó*ru
 - O Douro tem o vinho do Porto.
   it: Il Douro ha il vino di Porto.
-- Lisboa é a capital.
-  it: Lisbona è la capitale.
-  pron.it: … capi*tal*
+- Lisboa é a capital, e o governo está lá.
+  it: Lisbona è la capitale, e il governo è lì.
+  pron.it: … capi*tal* … gu*vér*nu …
 - O Porto deu o nome ao país.
   it: Porto ha dato il nome al paese.
   pron.it: … déu … *nó*më … pa*ish*
-- Então porque é que vives em Lisboa?
-  it: Allora perché vivi a Lisbona?
+- Mas Lisboa tem mais museus, e isso é importante.
+  it: Ma Lisbona ha più musei, e questo è importante.
+  pron.it: … mu*zéush* …
+- Para ti, talvez. Para mim, o que conta é a comida.
+  it: Per te, forse. Per me, quel che conta è il cibo.
+  pron.it: … tal*vésh* … *coⁿ*ta …
+- Então porque é que vives em Lisboa, se gostas tanto do Porto?
+  it: Allora perché vivi a Lisbona, se ti piace tanto Porto?
   pron.it: … *vi*vëz …
 - Para poder dizer todos os dias que o Porto é melhor.
   it: Per poter dire ogni giorno che Porto è migliore.
@@ -1071,34 +1089,43 @@ numeral.pron.it: tri*jè*zima oi*ta*va li*sauⁿ*
 title: Há quanto tempo?
 title.it: Da quanto tempo?
 
+voices: f m f m f m f m f m f m f m
+
 dialogue:
 - Há quanto tempo moras em Lisboa?
   it: Da quanto tempo abiti a Lisbona?
   pron.it: … *mò*raz …
-- Há cinco anos.
-  it: Da cinque anni.
+- Há cinco anos, e gosto muito da cidade.
+  it: Da cinque anni, e la città mi piace molto.
 - E desde quando falas português?
   it: E da quando parli portoghese?
   pron.it: … *fa*lash …
-- Há duas semanas.
-  it: Da due settimane.
-- Só? E antes?
-  it: Solo? E prima?
-  pron.it: … *aⁿ*tësh
-- Antes falava italiano.
-  it: Prima parlavo italiano.
-  pron.it: … fa*la*va …
-- Com os portugueses?
-  it: Con i portoghesi?
-  pron.it: … purtu*ghé*zësh
+- Há duas semanas, mais ou menos.
+  it: Da due settimane, più o meno.
+- Só? E antes, quando chegaste a Lisboa?
+  it: Solo? E prima, quando sei arrivato a Lisbona?
+  pron.it: … scë*gash*të …
+- Antes falava italiano, mesmo com os vizinhos.
+  it: Prima parlavo italiano, anche con i vicini.
+  pron.it: … fa*la*va … *méj*mu … vi*zi*gnush
+- Com os portugueses, na rua?
+  it: Con i portoghesi, per strada?
+  pron.it: … purtu*ghé*zësh …
 - Sim. Devagar e com as mãos.
   it: Sì. Piano e con le mani.
   pron.it: … mauⁿsh
+- E no mercado, como fazias as compras?
+  it: E al mercato, come facevi la spesa?
+  pron.it: … mër*ca*du … fa*zi*az … *coⁿ*prash
+- Apontava para os legumes e para o peixe, e pronto.
+  it: Indicavo le verdure e il pesce, e basta.
+  pron.it: apoⁿ*ta*va … lë*gu*mëz … *proⁿ*tu
 - E eles percebiam?
   it: E capivano?
   pron.it: … *é*lësh për's*bi*auⁿ
-- Percebiam tudo.
-  it: Capivano tutto.
+- Percebiam tudo, até as piadas.
+  it: Capivano tutto, anche le battute.
+  pron.it: … pi*a*dash
 - Então porque é que aprendeste português?
   it: Allora perché hai imparato il portoghese?
   pron.it: … apreⁿ*désh*të …
@@ -1152,31 +1179,39 @@ numeral.pron.it: tri*jè*zima *nó*na li*sauⁿ*
 title: Acho que vêm ondas grandes
 title.it: Credo che arrivino onde grandi
 
+voices: m f m f m f m f m f m f
+
 dialogue:
-- Achas que hoje vêm ondas grandes à Nazaré?
-  it: Credi che oggi arrivino onde grandi a Nazaré?
-  pron.it: *a*sciash … veiⁿ *oⁿ*dash *graⁿ*dëz … naza*rè*
-- Dizem que vêm ondas de vinte metros.
-  it: Dicono che arrivano onde di venti metri.
-  pron.it: *di*zeiⁿ … *mé*trush
+- Achas que hoje vêm ondas grandes à Nazaré, com este vento?
+  it: Credi che oggi arrivino onde grandi a Nazaré, con questo vento?
+  pron.it: *a*sciash … veiⁿ *oⁿ*dash *graⁿ*dëz … naza*rè* … *veⁿ*tu
+- Dizem que vêm ondas de vinte metros, segundo a previsão.
+  it: Dicono che arrivano onde di venti metri, secondo le previsioni.
+  pron.it: *di*zeiⁿ … *mé*trush së*guⁿ*du … prëvi*zauⁿ*
 - Vinte metros! Como um prédio de seis andares?
   it: Venti metri! Come un palazzo di sei piani?
   pron.it: … zaⁿ*da*rësh
 - Mais ou menos.
   it: Più o meno.
   pron.it: … *mé*nush
-- E tu vens surfar?
-  it: E tu vieni a fare surf?
-  pron.it: … veiⁿsh sur*far*
-- Venho, claro. Trouxe a prancha.
-  it: Certo che vengo. Ho portato la tavola.
-  pron.it: *vè*gnu … *tró*së … *praⁿ*scia
+- Realmente? Então a Nazaré vai estar cheia de gente.
+  it: Davvero? Allora Nazaré sarà piena di gente.
+  pron.it: rrial*meⁿ*të … 'sh*tar* …
+- Pois vai. Os surfistas já lá estão.
+  it: Sì, lo sarà. I surfisti sono già lì.
+  pron.it: … sur*fish*tash …
+- E tu vens surfar, ou só ver?
+  it: E tu vieni a fare surf, o solo a guardare?
+  pron.it: … veiⁿsh sur*far* …
+- Venho, claro. Trouxe a prancha nova.
+  it: Certo che vengo. Ho portato la tavola nuova.
+  pron.it: *vè*gnu … *tró*së … *praⁿ*scia …
 - E não tens medo?
   it: E non hai paura?
   pron.it: … *mé*du
-- Medo? Acho que não.
-  it: Paura? Credo di no.
-  pron.it: … *a*sciu …
+- Medo? Acho que não. Surfei muitas vezes no verão, e nunca aconteceu nada.
+  it: Paura? Credo di no. Ho fatto surf tante volte d'estate, e non è mai successo niente.
+  pron.it: … *a*sciu … sur*fèi* *muiⁿ*tash … vë*rauⁿ* …
 - Então onde é que vais entrar na água?
   it: Allora dove entri in acqua?
   pron.it: … zeⁿ*trar* …
@@ -1189,10 +1224,10 @@ sounds.it:
 2. Onda si dice *oⁿ*da: la o è nasale, e la d è dolce, come in Italia.
 
 notes.it:
-1. Achas que hoje vêm ondas grandes?: achar que vuol dire "credere che", "pensare che". In portoghese dopo acho que, achas que e dizem que si usa l'indicativo: vêm, "arrivano". In italiano "credo che arrivino" vuole il congiuntivo, ma in portoghese no.
+1. Achas que hoje vêm ondas grandes à Nazaré, com este vento?: achar que vuol dire "credere che", "pensare che". In portoghese dopo acho que, achas que e dizem que si usa l'indicativo: vêm, "arrivano". In italiano "credo che arrivino" vuole il congiuntivo, ma in portoghese no.
 2. Dizem que vêm ondas de vinte metros: dizer que vuol dire "dire che", e anche qui il verbo dopo que è all'indicativo. De prima di un numero e di una misura si usa come "di": ondas de vinte metros, "onde di venti metri".
 3. Como um prédio de seis andares?: prédio, già visto nella lezione 8, è il palazzo. Andar è "piano": um prédio de seis andares è un palazzo di sei piani.
-4. E tu vens surfar?: vir (venire) davanti a un infinito non vuole a: vens surfar, "vieni a fare surf". Venho, vens, vem: la prima persona è venho, con la h che non si sente.
+4. E tu vens surfar, ou só ver?: vir (venire) davanti a un infinito non vuole a: vens surfar, "vieni a fare surf". Venho, vens, vem: la prima persona è venho, con la h che non si sente.
 5. Trouxe a prancha: trouxe è il perfetto di trazer, "portare", e significa "ho portato" o "ha portato". Lo vedremo nella lezione di ripasso 42.
 6. E não tens medo? Medo? Acho que não.: ter medo vuol dire "avere paura", come in italiano avere paura. Acho que não vuol dire "credo di no", la risposta.
 7. Lá as ondas são de meio metro: ser è usato per una misura, "sono di mezzo metro". Meio vuol dire "mezzo".
@@ -1230,25 +1265,28 @@ numeral.pron.it: cuadra*jè*zima li*sauⁿ*
 title: Como tens andado?
 title.it: Come te la passi?
 
+voices: f m f m f m f m f m f m f m
+
 dialogue:
 - Então, como tens andado?
   it: Allora, come te la passi?
   pron.it: … zaⁿ*da*du
-- Mal. Tenho dormido pouco.
-  it: Male. Ultimamente dormo poco.
-  pron.it: mal … dur*mi*du …
-- Porquê? Tens trabalhado muito?
+- Mal. Tenho dormido pouco, e acordo cansado.
+  it: Male. Ultimamente dormo poco, e mi sveglio stanco.
+  pron.it: mal … dur*mi*du … a*cór*du …
+- Porquê? Tens trabalhado muito ultimamente?
   it: Perché? Lavori molto, ultimamente?
-  pron.it: … traba*glia*du …
-- Tenho trabalhado de noite.
-  it: Lavoro di notte.
+  pron.it: … traba*glia*du … ultima*meⁿ*të
+- Tenho trabalhado de noite, para acabar um projeto.
+  it: Lavoro di notte, per finire un progetto.
+  pron.it: … aca*bar* … pru*jè*tu
 - De noite?
   it: Di notte?
-- Sim. Tenho visto séries até às três.
-  it: Sì. Guardo serie fino alle tre.
-  pron.it: … *vish*tu *sè*riëz …
-- E tens comido bem?
-  it: E mangi bene?
+- Sim. Tenho visto séries até às três da manhã, e depois não durmo.
+  it: Sì. Guardo serie fino alle tre di notte, e poi non dormo.
+  pron.it: … *vish*tu *sè*riëz … *dur*mu
+- E tens comido bem, pelo menos?
+  it: E mangi bene, almeno?
   pron.it: … cu*mi*du …
 - Tenho comido pizza todos os dias.
   it: Mangio pizza tutti i giorni.
@@ -1256,14 +1294,15 @@ dialogue:
 - E desporto? Tens feito desporto?
   it: E sport? Fai dello sport?
   pron.it: … dësh*pór*tu … *fèi*tu …
-- Tenho visto muito desporto. Na televisão.
-  it: Guardo un sacco di sport. In tv.
-- Pá, tens de mudar de vida.
-  it: Dai, devi cambiare vita.
-  pron.it: … mu*dar* … *vi*da
-- Eu sei. Tenho pensado muito nisso.
-  it: Lo so. Ci penso parecchio.
-  pron.it: … peⁿ*sa*du … *ni*su
+- Tenho visto muito desporto. Na televisão, todas as noites.
+  it: Guardo un sacco di sport. In tv, tutte le sere.
+  pron.it: … *noi*tësh
+- Pá, tens de mudar de vida, a sério.
+  it: Dai, devi cambiare vita, sul serio.
+  pron.it: … *vi*da … *sè*riu
+- Eu sei. Tenho pensado muito nisso, juro.
+  it: Lo so. Ci penso parecchio (ho pensato molto a questo), lo giuro.
+  pron.it: … peⁿ*sa*du … *ni*su *ju*ru
 - E?
   it: E?
 - E penso melhor no sofá.
@@ -1316,34 +1355,44 @@ numeral.pron.it: cuadra*jè*zima pri*mèi*ra li*sauⁿ*
 title: Não te esqueças!
 title.it: Non dimenticare!
 
+voices: m f m f m f m f m f m f m f
+
 dialogue:
-- Vou estar fora uma semana. Rega as plantas.
-  it: Starò fuori una settimana. Annaffia le piante.
-  pron.it: … 'sh*tar* … *rrè*ga … *plaⁿ*tash
-- Está bem.
-  it: Va bene.
-- Dá comida ao gato. Duas vezes por dia.
-  it: Dai da mangiare al gatto. Due volte al giorno.
+- Vou estar fora uma semana. Rega as plantas da varanda.
+  it: Starò fuori una settimana. Annaffia le piante del balcone.
+  pron.it: … *rrè*ga … *plaⁿ*tash … va*raⁿ*da
+- Está bem, não há problema.
+  it: Va bene, nessun problema.
+  pron.it: … pru*blé*ma
+- Dá comida ao gato. Duas vezes por dia, de manhã e à noite.
+  it: Dai da mangiare al gatto. Due volte al giorno, la mattina e la sera.
   pron.it: da … *ga*tu …
-- Está bem.
-  it: Va bene.
-- Não comas o meu queijo.
-  it: Non mangiare il mio formaggio.
+- Está bem, não precisas de repetir.
+  it: Va bene, non serve ripetere.
+  pron.it: … prë*si*zash … rrë'p*tir*
+- Não comas o meu queijo, que é caro.
+  it: Non mangiare il mio formaggio, che è caro.
   pron.it: … *có*maz …
 - Não como.
   it: Non lo mangio.
-- Não convides ninguém para cá.
-  it: Non invitare nessuno qui.
-  pron.it: … coⁿ*vi*dësh niⁿ*gueiⁿ* … ca
-- Não convido.
-  it: Non invito nessuno.
-  pron.it: … coⁿ*vi*du
+- Não convides ninguém para cá, nem os amigos.
+  it: Non invitare nessuno qui, nemmeno gli amici.
+  pron.it: … coⁿ*vi*dësh niⁿ*gueiⁿ* …
+- Não convido ninguém, prometo.
+  it: Non invito nessuno, promesso.
+  pron.it: … coⁿ*vi*du … pru*mé*tu
 - E não te esqueças de pagar a renda.
   it: E non dimenticarti di pagare l'affitto.
   pron.it: … 'sh*ché*sash … pa*gar* … *rreⁿ*da
 - Não me esqueço. Mais alguma coisa?
   it: Non me ne dimentico. Qualcos'altro?
   pron.it: … 'sh*ché*su …
+- Deixo-te a chave e a lista na cozinha.
+  it: Ti lascio la chiave e la lista in cucina.
+  pron.it: *dèi*sciu-të … *scia*vë … *lish*ta …
+- Certo, leio-a antes de sair.
+  it: Va bene, la leggo prima di uscire.
+  pron.it: *sèr*tu *lèi*u-a …
 - Sim. Vais ter saudades minhas.
   it: Sì. Mi sentirai la mancanza.
   pron.it: … tér sau*da*dësh …
