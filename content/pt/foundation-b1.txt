@@ -1781,29 +1781,42 @@ numeral.pron.it: sëptua*jè*zima pri*mèi*ra li*sauⁿ*
 title: O médico disse que...
 title.it: Il medico ha detto che...
 
+voices: m f m f m f m f m f m f m f m f
+
 dialogue:
-- Então, mãe? Foste ao médico?
-  it: Allora, mamma? Sei stata dal dottore?
-- Fui. O médico disse que eu tinha de andar mais.
-  it: Sono stata. Il dottore ha detto che dovevo camminare di più.
+- Então, mãe? Foste ao médico, finalmente?
+  it: Allora, mamma? Sei stata dal dottore, finalmente?
+  pron.it: … final*meⁿ*të
+- Fui. O médico disse que eu tinha de andar mais todos os dias.
+  it: Sono stata. Il dottore ha detto che dovevo camminare di più (lett.: andare più), ogni giorno.
   pron.it: … aⁿ*dar* …
 - E mais?
   it: E altro?
+- Disse muitas coisas, mas apenas umas duas são importantes.
+  it: Ha detto un sacco di cose, ma solo due sono importanti.
+- E quais?
+  it: E quali?
+  pron.it: … cuaish
 - Disse que não podia comer doces.
   it: Ha detto che non potevo mangiare dolci.
   pron.it: … *dó*sësh
 - Nem um?
   it: Nemmeno uno?
-- Nem um.
-  it: Nemmeno uno.
+- Nem um. Nem ao domingo.
+  it: Nemmeno uno. Nemmeno la domenica.
+- E o café?
+  it: E il caffè?
+- Café, sim, mas sem açúcar.
+  it: Il caffè sì, ma senza zucchero.
+  pron.it: … a*su*car
 - E perguntou se fumavas?
   it: E ti ha chiesto se fumavi?
   pron.it: … fu*ma*vash
-- Perguntou. Disse-lhe que tinha deixado de fumar há vinte anos.
-  it: Sì, me l'ha chiesto. Gli ho detto che avevo smesso di fumare vent'anni fa.
+- Perguntou. Disse-lhe que tinha deixado de fumar há vinte anos, quando ainda era jovem.
+  it: Sì, me l'ha chiesto. Gli ho detto che avevo smesso di fumare vent'anni fa, quando ero ancora giovane.
   pron.it: … fu*mar* …
-- E ele?
-  it: E lui?
+- E ele? O que disse?
+  it: E lui? Che cosa ha detto?
 - Disse que então podia comer um pastel de nata por semana.
   it: Ha detto che allora potevo mangiare un pastel de nata a settimana.
 - Um por semana?
@@ -1812,7 +1825,7 @@ dialogue:
   it: Ha detto a settimana. Non ha detto quale settimana.
 
 notes.it:
-1. Fui: il pretérito perfeito di ir, il passato prossimo italiano (sono stata). Figlia e madre si danno del tu, come in italiano.
+1. Fui: il pretérito perfeito di ir, il passato prossimo italiano (sono stata). Figlio e madre si danno del tu, come in italiano.
 2. Disse que eu tinha de andar mais: il discorso indiretto. Quello che il medico ha detto al presente (tenho de, "devo") diventa all'imperfeito (tinha de, "dovevo"), come in italiano. Andar qui vuol dire camminare (andar a pé, camminare a piedi); ir è andare.
 3. Disse que não podia comer doces: podia è l'imperfeito di poder, e vale potevo. Os doces sono i dolci in generale, quelli che si mangiano dopo i pasti e a merenda.
 4. E perguntou se fumavas?: perguntar se vuol dire chiedere se. Fumavas è l'imperfeito di fumar, alla seconda persona: "fumavi".
@@ -1850,24 +1863,37 @@ numeral.pron.it: sëptua*jè*zima së*guⁿ*da li*sauⁿ*
 title: Então, pá?
 title.it: Allora, che si dice?
 
+voices: f m f m f m f m f m f m f
+
 dialogue:
 - Então, pá? Tudo bem?
   it: Allora, amico? Tutto bene?
-- Tudo fixe. E tu?
-  it: Tutto a posto. E tu?
+- Tudo fixe. E tu, estás bem?
+  it: Tutto a posto. E tu, stai bene?
   pron.it: … *fi*scë …
-- Pois... mais ou menos.
-  it: Già... più o meno.
-- Então?
-  it: Allora?
-- Olha, perdi o emprego.
-  it: Senti, ho perso il lavoro.
-  pron.it: *ò*glia … eⁿ*pré*gu
+- Pois... mais ou menos. Estou um bocado cansada, é uma semana difícil.
+  it: Già... più o meno. Sono un po' stanca, è una settimana difficile.
+- Então? Passa-se alguma coisa?
+  it: Allora? Succede qualcosa? (lett.: si passa qualche cosa?)
+- Olha, perdi o emprego, e foi uma injustiça.
+  it: Senti, ho perso il lavoro, ed è stata un'ingiustizia.
+  pron.it: *ò*glia … eⁿ*pré*gu … iⁿjush*ti*sa
+- Não me digas! Desde quando? Não sabia nada disto.
+  it: Non me lo dire! (lett.: non mi dire) Da quando? Non ne sapevo niente.
+  pron.it: … *di*gash … *dish*tu
+- Desde quinta-feira, e ainda não tenho ideia do que vou fazer.
+  it: Da giovedì, e non ho ancora idea di cosa farò.
+- E tens subsídio de desemprego?
+  it: E hai il sussidio di disoccupazione?
+  pron.it: … sub*si*diu … dëzeⁿ*pré*gu
+- Tenho, mas é muito pouco, e não chega para a renda.
+  it: Ce l'ho, ma è molto poco e non basta per l'affitto.
 - A sério? Bem, pronto. Já agora, pagas tu os copos?
   it: Davvero? Vabbè. Già che ci siamo, paghi tu da bere?
   pron.it: … *proⁿ*tu … *pa*gash … *cò*push
-- Pago.
-  it: Pago io.
+- Pago, claro, não te preocupes.
+  it: Pago io, certo, non preoccuparti.
+  pron.it: … priu*cu*pësh
 - Pagas? Mas perdeste o emprego!
   it: Paghi? Ma hai perso il lavoro!
   pron.it: … për*désh*të …
@@ -1883,7 +1909,7 @@ notes.it:
 5. Perdi o emprego: emprego è il lavoro, il posto.
 6. A sério? Bem, pronto.: a sério è "davvero", e serve a reagire a una notizia. Pronto, in questo uso, è "vabbè, ecco": chiude il discorso e cambia argomento.
 7. Já agora, pagas tu os copos?: já agora è "già che ci siamo". Copo è il bicchiere, ma in un bar pagar os copos vuol dire offrire da bere.
-8. Pago. Pagas? Mas perdeste o emprego! Pois. Mas encontrei um melhor.: pago è "pago io", senza pronome, come in italiano. Pagas? con lo stesso verbo è una domanda, e l'intonazione sale. Um melhor è "uno migliore", cioè un lavoro migliore.
+8. Pago, claro, não te preocupes. Pagas? Mas perdeste o emprego! Pois. Mas encontrei um melhor.: pago è "pago io", senza pronome, come in italiano. Pagas? con lo stesso verbo è una domanda, e l'intonazione sale. Um melhor è "uno migliore", cioè un lavoro migliore.
 
 culture.it:
 Tra amici si dà del tu; con sconosciuti, negli uffici e nei negozi si dice o senhor o a senhora, con il verbo alla terza persona: Quer mais alguma coisa? (Vuole altro?). Il você esiste, ma è poco usato e a Lisbona può suonare brusco, per questo molti lo evitano usando il nome o la terza persona.
@@ -1918,41 +1944,43 @@ numeral.pron.it: sëptua*jè*zima tër*sèi*ra li*sauⁿ*
 title: Se eu ganhasse o Euromilhões
 title.it: Se vincessi all'EuroMillions
 
+voices: f m f m f m f m f m f m f m
+
 dialogue:
-- Se eu ganhasse o Euromilhões, comprava um monte no Alentejo.
-  it: Se vincessi all'EuroMillions, comprerei un monte nell'Alentejo (una tenuta di campagna).
+- Se eu ganhasse o Euromilhões, comprava um monte no Alentejo, longe de tudo.
+  it: Se vincessi all'EuroMillions, comprerei un monte nell'Alentejo (una tenuta di campagna), lontano da tutto.
   pron.it: … ga*gna*së … éurumi*glioiⁿsh* coⁿ*pra*va … *moⁿ*të …
 - Um monte? Para quê?
   it: Un monte? E per fare che cosa?
-- Para plantar oliveiras e fazer azeite.
-  it: Per piantare ulivi e fare olio d'oliva (azeite).
-  pron.it: … plaⁿ*tar* uli*vèi*raz … a*zèi*të
-- Tu? Tu não sabes regar um cato.
-  it: Tu? Tu non sai innaffiare un cactus.
-  pron.it: … rrë*gar* … *ca*tu
-- Contratava pessoas.
-  it: Assumerei delle persone.
-  pron.it: coⁿtra*ta*va …
+- Para plantar oliveiras e fazer azeite, como o meu avô fazia, não é difícil.
+  it: Per piantare ulivi e fare olio d'oliva, come faceva mio nonno (lett.: come il mio nonno faceva), non è difficile.
+  pron.it: … plaⁿ*tar* uli*vèi*raz … a*zèi*të …
+- Tu? Tu não sabes regar um cato, nem uma planta.
+  it: Tu? Tu non sai innaffiare un cactus, né una pianta.
+  pron.it: … rrë*gar* … *ca*tu … *plaⁿ*ta
+- Contratava pessoas para tratar das coisas do campo.
+  it: Assumerei delle persone per occuparmi delle cose della campagna.
+  pron.it: coⁿtra*ta*va … *caⁿ*pu
 - E tu fazias o quê?
   it: E tu che cosa faresti?
   pron.it: … fa*zi*az …
-- Eu provava o azeite.
-  it: Io assaggerei l'olio.
-  pron.it: … pru*va*va …
+- Eu provava o azeite, e dizia se estava bom.
+  it: Io assaggerei l'olio, e direi se è buono.
+  pron.it: … pru*va*va … di*zi*a …
 - E quem trata das contas?
   it: E chi si occupa dei conti?
   pron.it: … *tra*ta … *coⁿ*tash
-- Um contabilista, claro.
-  it: Un commercialista, ovvio.
+- Um contabilista, claro. A ideia é não perder dinheiro.
+  it: Un commercialista, ovvio. L'idea è non perdere soldi.
   pron.it: … coⁿtabi*lish*ta …
-- Pois. Se eu fosse a ti, comprava um apartamento em Lisboa.
-  it: Già. Se fossi in te, comprerei un appartamento a Lisbona.
-  pron.it: … *fó*së … aparta*meⁿ*tu …
+- Pois. Se eu fosse a ti, comprava um apartamento em Lisboa, no centro.
+  it: Già. Se fossi in te, comprerei un appartamento a Lisbona, in centro.
+  pron.it: … *fó*së … aparta*meⁿ*tu … *seⁿ*tru
 - Porquê?
   it: Perché?
-- Porque, com o preço das casas, o Euromilhões chega para um T1.
-  it: Perché, con i prezzi delle case, l'EuroMillions basta per un bilocale.
-  pron.it: … *pré*su …
+- Porque, com o preço das casas, o Euromilhões chega para um T1, e sobra dinheiro para o carro.
+  it: Perché, con i prezzi delle case, l'EuroMillions basta per un bilocale (lett.: arriva per un bilocale), e avanza anche per la macchina.
+  pron.it: … *sò*bra …
 - E é grande?
   it: E com'è, grande?
 - Pequeno.
@@ -1966,7 +1994,7 @@ notes.it:
 5. Contratava pessoas: nella frase principale il parlato usa l'imperfetto al posto del condizionale: contratava e comprava valgono "assumerei" e "comprerei". Lo scritto usa il condizionale: compraria, contrataria.
 6. Eu provava o azeite: provar qui vuol dire assaggiare. Lo stesso schema del condizionale parlato vale anche per provava.
 7. Se eu fosse a ti: a ti è "a te", e il senso è "se fossi in te".
-8. Porque, com o preço das casas, o Euromilhões chega para um T1. Pequeno.: chegar vuol dire anche "bastare", come in chega! ("basta!"). Un T1 è un bilocale, cioè una stanza da letto più il soggiorno. Pequeno è la risposta che chiude la battuta.
+8. Porque, com o preço das casas, o Euromilhões chega para um T1, e sobra dinheiro. Pequeno.: chegar vuol dire anche "bastare", come in chega! ("basta!"). Un T1 è un bilocale, cioè una stanza da letto più il soggiorno. Pequeno è la risposta che chiude la battuta.
 
 culture.it:
 L'Alentejo è la regione a sud del Tago, larga e poco abitata, con grandi campi e oliveti; i montes sono case di campagna isolate, con le terre intorno, e l'olio d'oliva (azeite) è uno dei prodotti più tipici della regione. Da dire: Quanto custa? (Quanto costa?).
@@ -2001,9 +2029,11 @@ numeral.pron.it: sëptua*jè*zima *cuar*ta li*sauⁿ*
 title: Se tivéssemos saído mais cedo
 title.it: Se fossimo usciti prima
 
+voices: m m f m f m f m f m f m f
+
 dialogue:
 - Se tivéssemos saído mais cedo, não tínhamos perdido o avião.
-  it: Se fossimo usciti prima, non avremmo perso l'aereo.
+  it: Se fossimo usciti prima (lett.: più presto), non avremmo perso l'aereo.
   pron.it: … ti*vè*sëmush sa*i*du … *ti*gnamush për*di*du …
 - Se não tivesses ido buscar o casaco, já estávamos na porta de embarque.
   it: Se non fossi andata a prendere la giacca, saremmo già all'imbarco.
@@ -2017,22 +2047,23 @@ dialogue:
   it: Beh, se avessi fatto la valigia ieri, non saresti qui a discutere.
   pron.it: … 'shta*ri*az … dishcu*tir*
 - Fiz a mala ontem. Tu é que ficaste a ver o jogo.
-  it: Ho fatto la valigia ieri. Sei tu che sei rimasta a guardare la partita.
+  it: Ho fatto la valigia ieri. Sei tu che sei rimasta a guardare (lett.: a vedere) la partita.
   pron.it: … fi*cash*të …
 - Eu estava a ver as notícias, não o jogo.
   it: Io stavo guardando le notizie, non la partita.
-- E viste alguma coisa útil?
-  it: E hai visto qualcosa di utile?
-  pron.it: … *u*til
-- Vi que amanhã vai estar bom.
-  it: Ho visto che domani sarà bel tempo.
+- E viste alguma coisa útil ou importante?
+  it: E hai visto qualcosa di utile o importante?
+  pron.it: … *u*til …
+- Vi que amanhã vai estar bom, e fico feliz.
+  it: Ho visto che domani sarà bel tempo, e sono contenta.
 - Espera. Olha o ecrã.
   it: Aspetta. Guarda lo schermo.
   pron.it: … i*craⁿ*
-- O que é?
-  it: Che c'è?
+- O que é que está a acontecer?
+  it: Che cosa sta succedendo?
+  pron.it: … acoⁿ't*sér*
 - Olha a notícia: o avião para a Madeira não aterrou. Está a voltar para Lisboa por causa do vento.
-  it: Guarda la notizia: l'aereo per la Madeira non è atterrato. Sta tornando a Lisbona per via del vento.
+  it: Guarda la notizia: l'aereo per la Madeira non è atterrato. Sta tornando (lett.: sta a tornare) a Lisbona per via del vento.
   pron.it: … a't*rró* … *cau*za … *veⁿ*tu
 - Então, se o tivéssemos apanhado, tínhamos ido à Madeira ver o mar... do avião.
   it: Allora, se l'avessimo preso, saremmo andati in Madeira a vedere il mare... dall'aereo.
@@ -2084,22 +2115,24 @@ numeral.pron.it: sëptua*jè*zima *chiⁿ*ta li*sauⁿ*
 title: O couvert
 title.it: Il couvert
 
+voices: f m f f m f m f m f m f m
+
 dialogue:
-- Este é o restaurante de que te falei.
-  it: Questo è il ristorante di cui ti ho parlato.
-  pron.it: … rrështau*raⁿ*të … fa*lèi*
-- O tal onde se come o melhor polvo de Lisboa?
-  it: Quello dove si mangia il polpo migliore di Lisbona?
+- Este é o restaurante de que te falei, junto ao rio, difícil de encontrar.
+  it: Questo è il ristorante di cui ti ho parlato, vicino al fiume (lett.: accanto al fiume), difficile da trovare.
+  pron.it: … rrështau*raⁿ*të …
+- O tal onde se come o melhor polvo de Lisboa, pelo que dizem?
+  it: Quello dove si mangia il polpo migliore di Lisbona, a quanto dicono (lett.: secondo quello che si dice)?
   pron.it: … tal … *pól*vu …
-- Esse. E o senhor com quem falei ao telefone é o dono.
-  it: Quello. E il signore con cui ho parlato al telefono è il proprietario.
+- Esse. E o senhor com quem falei ao telefone é o dono, e é muito simpático.
+  it: Quello. E il signore con cui ho parlato al telefono è il proprietario, ed è molto simpatico.
   pron.it: … të'l*fò*në …
-- Desculpe, eu não pedi este pão.
-  it: Scusi, io non ho chiesto questo pane.
-  pron.it: … pë*di* …
-- É o couvert.
-  it: È il couvert.
-  pron.it: … co*vért*
+- Desculpe, eu não pedi este pão. Pode levá-lo, por favor?
+  it: Scusi, io non ho chiesto questo pane. Può portarlo via, per favore? (lett.: può portarlo?)
+  pron.it: … pë*di* … lë*va*-lu …
+- É o couvert, minha senhora.
+  it: È il couvert, signora.
+  pron.it: … co*vért* …
 - E as azeitonas?
   it: E le olive?
 - Também fazem parte do couvert.
@@ -2110,15 +2143,15 @@ dialogue:
   pron.it: … rrëzish*ti*
 - Também.
   it: Anche quello.
-- É oferta da casa?
-  it: È un omaggio della casa?
+- É oferta da casa? Não tinha ideia.
+  it: È un omaggio della casa? Non ne avevo idea.
   pron.it: … u*fèr*ta …
 - Se não comer, é. Se comer, paga.
   it: Se non lo mangia, sì. Se lo mangia, lo paga.
-- E se eu já comi tudo?
-  it: E se ho già mangiato tutto?
+- E se eu já comi tudo, sem perceber?
+  it: E se ho già mangiato tutto, senza accorgermene?
 - Então já não é oferta.
-  it: Allora non è più un omaggio.
+  it: Allora non è più un omaggio (lett.: non è più offerta).
 
 notes.it:
 1. Este é o restaurante de que te falei: de que vuol dire "di cui": falar de, "parlare di", tiene il suo de anche nella relativa.
@@ -2128,7 +2161,7 @@ notes.it:
 5. Também fazem parte do couvert: fazer parte de vuol dire "far parte di", come in italiano.
 6. E este queijo, ao qual não resisti: ao qual è a + o qual, la forma più formale di "al quale". Resistir a è "resistere a", e não resisti è "non ho resistito", con il pretérito perfeito dove l'italiano usa il passato prossimo.
 7. É oferta da casa? Se não comer, é. Se comer, paga: il é della risposta, senza il nome oferta, vuol dire "lo è", cioè "è un omaggio". Comer e paga sono alla terza persona, quella del senhor: "se non lo mangia... se lo mangia, lo paga".
-8. E se eu já comi tudo? Então já não é oferta: já con comi, pretérito perfeito, vuol dire "ho già mangiato", come il passato prossimo italiano.
+8. E se eu já comi tudo, sem perceber? Então já não é oferta: já con comi, pretérito perfeito, vuol dire "ho già mangiato", come il passato prossimo italiano.
 
 culture.it:
 In molti ristoranti di Lisbona, insieme al pane arrivano burro, olive o formaggio (il couvert): sono portati senza che tu li chieda e spesso si pagano solo se li mangi, ma conviene chiedere il prezzo prima. Se non li vuoi, chiedi di portarli via. Da chiedere: Quanto custa o couvert?
