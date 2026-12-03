@@ -14,7 +14,7 @@ title: Un café
 title.es: Un café
 title.it: Un caffè
 
-voices: f m f m f
+voices: f m f m f m f
 dialogue:
 - Bonjour, monsieur !
   es: ¡Buenos días (buen día, señor)!
@@ -26,16 +26,26 @@ dialogue:
   pron.es: boⁿ*žu‣r*, ma*dam*. œⁿ ka*fe*?
   it: Buongiorno, signora. Un caffè?
   pron.it: boⁿ*žu‣r*, ma*dam*. œⁿ ka*fe*?
-- Oui, un café, s'il vous plaît.
-  es: Sí, un café, por favor (si le place).
-  pron.es: ui, œⁿ ka*fe*, sil vu plè.
-  it: Sì, un caffè, per favore (se Le piace).
-  pron.it: ui, œⁿ ka*fe*, sil vu plè.
-- Voilà.
-  es: Aquí tiene (ve ahí).
-  pron.es: vua*la*.
-  it: Ecco (vedi là).
-  pron.it: vua*la*.
+- Oui, un café, s'il vous plaît. Et une eau aussi.
+  es: Sí, un café, por favor (si le place). Y un agua también.
+  pron.es: ui, œⁿ ka*fe*, sil vu plè. e ün o o*si*.
+  it: Sì, un caffè, per favore (se Le piace). E anche un'acqua.
+  pron.it: ui, œⁿ ka*fe*, sil vu plè. e ün o o*ssi*.
+- Bien sûr, tout de suite. Un instant, madame.
+  es: Claro, enseguida. Un momentito, señora.
+  pron.es: byèⁿ sü‣r, tu dë süit. œⁿ‿èⁿs*taⁿ*, ma*dam*.
+  it: Certo, subito. Un momento, signora.
+  pron.it: byèⁿ sü‣r, tu dë süit. œⁿ‿èⁿs*taⁿ*, ma*dam*.
+- Très aimable, monsieur. C'est vraiment gentil.
+  es: Muy amable, señor. Es usted muy atento (es verdaderamente gentil).
+  pron.es: trèz‿è*mabl*(ë), më*syø*. sè vrè*maⁿ* žaⁿ*ti*.
+  it: Molto gentile, signore. È davvero cortese.
+  pron.it: trèz‿è*mabl*(ë), më*ssyø*. sè vrè*maⁿ* žaⁿ*ti*.
+- Voilà. Bonne journée, madame. Au revoir.
+  es: Aquí tiene (ve ahí). Que tenga un buen día, señora. Adiós.
+  pron.es: vua*la*. bOn žur*ne*, ma*dam*. o rë*vua‣r*.
+  it: Ecco (vedi là). Buona giornata, signora. Arrivederci.
+  pron.it: vua*la*. bOn žur*ne*, ma*dam*. o rë*vua‣r*.
 - Merci !
   es: ¡Gracias!
   pron.es: mèr*si*!
@@ -113,13 +123,13 @@ title: Enchanté
 title.es: Encantado
 title.it: Piacere
 
-voices: f m f m f m
+voices: f m f m f m f m
 dialogue:
-- Bonsoir ! Je m'appelle Claire.
-  es: ¡Buenas noches (buena tarde)! Me llamo Claire.
-  pron.es: boⁿ*sua‣r*! žë ma*pèl* klè‣r.
-  it: Buonasera! Mi chiamo Claire.
-  pron.it: boⁿ*sua‣r*! žë ma*pèl* klè‣r.
+- Bonsoir ! Je m'appelle Claire. Et vous ?
+  es: ¡Buenas noches (buena tarde)! Me llamo Claire. ¿Y usted?
+  pron.es: boⁿ*sua‣r*! žë ma*pèl* klè‣r. e vu?
+  it: Buonasera! Mi chiamo Claire. E Lei?
+  pron.it: boⁿ*sua‣r*! žë ma*pèl* klè‣r. e vu?
 - Enchanté. Moi, c'est Pablo.
   es: Encantado. Yo soy Pablo (yo, es Pablo).
   pron.es: aⁿshaⁿ*te*. mua, sè pa*blo*.
@@ -140,6 +150,16 @@ dialogue:
   pron.es: žë süi fraⁿ*sè‣z*. dë lyoⁿ.
   it: Sono francese (io sono francese). Di Lione.
   pron.it: žë süi fraⁿ*sè‣z*. dë lyoⁿ.
+- Ah, Lyon ! C'est très beau.
+  es: ¡Ah, Lyon! Es muy bonita.
+  pron.es: a, lyoⁿ! sè trè bo.
+  it: Ah, Lione! È molto bella.
+  pron.it: a, lyoⁿ! sè trè bo.
+- Oui, c'est joli, la ville.
+  es: Sí, es bonita, la ciudad (sí, eso es bonito).
+  pron.es: ui, sè žo*li*, la vil.
+  it: Sì, è carina, la città.
+  pron.it: ui, sè žo*li*, la vil.
 - Enchanté, Claire.
   es: Encantado, Claire.
   pron.es: aⁿshaⁿ*te*, klè‣r.
@@ -219,7 +239,7 @@ title: Ça va ?
 title.es: ¿Qué tal?
 title.it: Come va?
 
-voices: m f m f m
+voices: m f m f m f m
 dialogue:
 - Bonjour, madame Morel ! Ça va ?
   es: ¡Buenos días, señora Morel! ¿Qué tal (¿eso va?)?
@@ -231,16 +251,26 @@ dialogue:
   pron.es: sa va byèⁿ, mèr*si*. e vu?
   it: Va bene, grazie. E Lei?
   pron.it: sa va byèⁿ, mèr*si*. e vu?
-- Pas mal. Je suis un peu fatigué.
-  es: No me quejo (no mal). Estoy un poco cansado.
-  pron.es: pa mal. žë süi œⁿ pø fati*gue*.
-  it: Non c'è male. Sono un po' stanco.
-  pron.it: pa mal. žë süi œⁿ pø fati*ghe*.
-- C'est beaucoup de travail ?
-  es: ¿Es mucho trabajo (es mucho de trabajo)?
-  pron.es: sè bo*ku* dë tra*vay*?
-  it: C'è molto lavoro (è molto di lavoro)?
-  pron.it: sè bo*ku* dë tra*vay*?
+- Pas mal. Je suis un peu fatigué, aujourd'hui.
+  es: No me quejo (no mal). Estoy un poco cansado, hoy.
+  pron.es: pa mal. žë süi œⁿ pø fati*gue*, ožur*düi*.
+  it: Non c'è male. Sono un po' stanco, oggi.
+  pron.it: pa mal. žë süi œⁿ pø fati*ghe*, ožur*düi*.
+- Ah, pourquoi ?
+  es: Ah, ¿por qué?
+  pron.es: a, pur*kua*?
+  it: Ah, perché?
+  pron.it: a, pur*kua*?
+- Je me lève très tôt, madame, chaque jour.
+  es: Me levanto muy temprano, señora, cada día.
+  pron.es: žë më lè‣v trè to, ma*dam*, shak žu‣r.
+  it: Mi alzo molto presto, signora, ogni giorno.
+  pron.it: žë më lè‣v trè to, ma*dam*, sciak žu‣r.
+- C'est beaucoup de travail en ce moment ?
+  es: ¿Es mucho trabajo en este momento (es mucho de trabajo)?
+  pron.es: sè bo*ku* dë tra*vay* aⁿ së mo*maⁿ*?
+  it: C'è molto lavoro in questo momento (è molto di lavoro)?
+  pron.it: sè bo*ku* dë tra*vay* aⁿ së mo*maⁿ*?
 - Oui, beaucoup.
   es: Sí, mucho.
   pron.es: ui, bo*ku*.
@@ -323,7 +353,7 @@ title: Où est la gare ?
 title.es: ¿Dónde está la estación?
 title.it: Dov'è la stazione?
 
-voices: m f m f m f
+voices: m f m f m f m f
 dialogue:
 - Pardon, madame, où est la gare ?
   es: Perdone, señora, ¿dónde está la estación?
@@ -335,21 +365,31 @@ dialogue:
   pron.es: la ga‣r dë lyoⁿ? sè la*ba*, a druat.
   it: La stazione di Lione? È laggiù, a destra.
   pron.it: la ga‣r dë lyoⁿ? sè la*ba*, a druat.
-- C'est loin ?
-  es: ¿Está lejos?
-  pron.es: sè luèⁿ?
-  it: È lontano?
-  pron.it: sè luèⁿ?
-- Non, ce n'est pas loin. Cinq minutes.
-  es: No, no está lejos. Cinco minutos.
-  pron.es: noⁿ, së nè pa luèⁿ. sèⁿk mi*nüt*.
-  it: No, non è lontano. Cinque minuti.
-  pron.it: noⁿ, së nè pa luèⁿ. sèⁿk mi*nüt*.
-- Merci beaucoup !
-  es: ¡Muchas gracias!
-  pron.es: mèr*si* bo*ku*!
-  it: Grazie tante!
-  pron.it: mèr*si* bo*ku*!
+- Je suis un peu perdu, madame.
+  es: Estoy un poco perdido, señora.
+  pron.es: žë süi œⁿ pø pèr*dü*, ma*dam*.
+  it: Sono un po' perso, signora.
+  pron.it: žë süi œⁿ pø pèr*dü*, ma*dam*.
+- Pas de problème, monsieur.
+  es: No hay problema (no pasa nada), señor.
+  pron.es: pa dë prO*blèm*, më*syø*.
+  it: Nessun problema, signore.
+  pron.it: pa dë prO*blèm*, më*ssyø*.
+- C'est loin à pied ?
+  es: ¿Está lejos a pie (andando)?
+  pron.es: sè luèⁿ a pye?
+  it: È lontano a piedi?
+  pron.it: sè luèⁿ a pye?
+- Non, ce n'est pas loin. Cinq minutes à pied.
+  es: No, no está lejos. Cinco minutos a pie.
+  pron.es: noⁿ, së nè pa luèⁿ. sèⁿk mi*nüt* a pye.
+  it: No, non è lontano. Cinque minuti a piedi.
+  pron.it: noⁿ, së nè pa luèⁿ. sèⁿk mi*nüt* a pye.
+- Merci beaucoup ! Bonne route.
+  es: ¡Muchas gracias! Buen camino (buena ruta).
+  pron.es: mèr*si* bo*ku*! bOn rut.
+  it: Grazie tante! Buon cammino.
+  pron.it: mèr*si* bo*ku*! bOn rut.
 - De rien.
   es: De nada.
   pron.es: dë ri*èⁿ*.
@@ -434,7 +474,7 @@ title: Vous habitez à Paris ?
 title.es: ¿Vive usted en París?
 title.it: Lei abita a Parigi?
 
-voices: f m f m f m
+voices: f m f m f m f m
 dialogue:
 - Vous habitez à Paris ?
   es: ¿Vive usted en París?
@@ -451,6 +491,16 @@ dialogue:
   pron.es: ža*bit* a ma*drid*. mè sèt a*ne*, žë tra*vay* i*si*.
   it: Abito a Madrid. Ma quest'anno lavoro qui.
   pron.it: ža*bit* a ma*drid*. mè sèt a*ne*, žë tra*vay* i*ssi*.
+- Et le travail, ici, ça va ?
+  es: ¿Y el trabajo aquí, va bien?
+  pron.es: e lë tra*vay*, i*si*, sa va?
+  it: E il lavoro qui, va bene?
+  pron.it: e lë tra*vay*, i*ssi*, sa va?
+- Oui, j'aime bien mon travail et mes amis.
+  es: Sí, me gusta bastante mi trabajo y mis amigos (me gusta bien).
+  pron.es: ui, žèm byèⁿ moⁿ tra*vay* e mez‿a*mi*.
+  it: Sì, il mio lavoro mi piace, e anche i miei amici.
+  pron.it: ui, žèm byèⁿ moⁿ tra*vay* e mez‿a*mi*.
 - Vous aimez la France ?
   es: ¿Le gusta Francia (¿ama usted Francia?)?
   pron.es: vuz‿è*me* la fraⁿs?
@@ -545,36 +595,36 @@ title.it: In panetteria
 
 voices: f m f m f m f
 dialogue:
-- Bonjour ! Une baguette, s'il vous plaît.
-  es: ¡Buenos días! Una barra de pan, por favor.
-  pron.es: boⁿ*žu‣r*! ün ba*guèt*, sil vu plè.
-  it: Buongiorno! Una baguette, per favore.
-  pron.it: boⁿ*žu‣r*! ün ba*ghèt*, sil vu plè.
+- Bonjour ! Une baguette, s'il vous plaît. Bien cuite.
+  es: ¡Buenos días! Una barra de pan, por favor (si le place). Bien cocida.
+  pron.es: boⁿ*žu‣r*! ün ba*guèt*, sil vu plè. byèⁿ küit.
+  it: Buongiorno! Una baguette, per favore (se Le piace). Ben cotta.
+  pron.it: boⁿ*žu‣r*! ün ba*ghèt*, sil vu plè. byèⁿ küit.
 - Voilà. Et avec ça ?
   es: Aquí tiene. ¿Algo más (¿y con eso?)?
   pron.es: vua*la*. e a*vèk* sa?
   it: Ecco. Altro (e con questo)?
   pron.it: vua*la*. e a*vèk* sa?
-- Des croissants. Et du pain de campagne.
-  es: Cruasanes. Y pan de campo (pan de pueblo).
-  pron.es: de krua*saⁿ*. e dü pèⁿ dë kaⁿ*pañ*.
-  it: Dei croissant. E del pane di campagna.
-  pron.it: de krua*ssaⁿ*. e dü pèⁿ dë kaⁿ*pagn*.
-- Et de la confiture ?
-  es: ¿Y mermelada?
-  pron.es: e dë la koⁿfi*tü‣r*?
-  it: E della marmellata?
-  pron.it: e dë la koⁿfi*tü‣r*?
-- Oui, de la confiture de fraises.
-  es: Sí, mermelada de fresa.
-  pron.es: ui, dë la koⁿfi*tü‣r* dë frè‣z.
-  it: Sì, della marmellata di fragole.
-  pron.it: ui, dë la koⁿfi*tü‣r* dë frè‣z.
-- Des gâteaux, aussi ?
-  es: ¿Pasteles también?
-  pron.es: de ga*to*, o*si*?
-  it: Anche dei dolci?
-  pron.it: de ga*to*, o*ssi*?
+- Des croissants. Et du pain de campagne, frais.
+  es: Cruasanes. Y pan de campo (pan de pueblo), fresco.
+  pron.es: de krua*saⁿ*. e dü pèⁿ dë kaⁿ*pañ*, frè.
+  it: Dei croissant. E del pane di campagna, fresco.
+  pron.it: de krua*ssaⁿ*. e dü pèⁿ dë kaⁿ*pagn*, frè.
+- Alors. Et de la confiture ?
+  es: Bueno. ¿Y mermelada?
+  pron.es: a*lO‣r*. e dë la koⁿfi*tü‣r*?
+  it: Allora. E della marmellata?
+  pron.it: a*lO‣r*. e dë la koⁿfi*tü‣r*?
+- Oui, de la confiture de fraises. C'est bon.
+  es: Sí, mermelada de fresa. Está buena (eso es bueno).
+  pron.es: ui, dë la koⁿfi*tü‣r* dë frè‣z. sè boⁿ.
+  it: Sì, della marmellata di fragole. È buona.
+  pron.it: ui, dë la koⁿfi*tü‣r* dë frè‣z. sè boⁿ.
+- Bon. Des gâteaux, aussi ?
+  es: Bueno, ¿pasteles también?
+  pron.es: boⁿ. de ga*to*, o*si*?
+  it: Bene. Anche dei dolci?
+  pron.it: boⁿ. de ga*to*, o*ssi*?
 - Ah non, pas de gâteaux : je suis au régime.
   es: Ay, no, nada de pasteles: estoy a dieta (estoy al régimen).
   pron.es: a noⁿ, pa dë ga*to*: žë süi o re*žim*.
@@ -924,7 +974,7 @@ title: Une chambre pour ce soir
 title.es: Una habitación para esta noche
 title.it: Una camera per stasera
 
-voices: f m f m f m f
+voices: f m f m f m f m f m f
 dialogue:
 - Bonsoir. Vous avez une chambre pour ce soir ?
   es: Buenas noches. ¿Tiene usted una habitación para esta noche?
@@ -946,16 +996,36 @@ dialogue:
   pron.es: ui, e ün bèl vü.
   it: Sì, e una bella vista.
   pron.it: ui, e ün bèl vü.
-- Sur Paris ?
-  es: ¿Con vistas a París?
-  pron.es: sü‣r pa*ri*?
-  it: Con vista su Parigi?
-  pron.it: sü‣r pa*ri*?
-- Sur le toit.
-  es: Con vistas al tejado (sobre el tejado).
-  pron.es: sü‣r lë tua.
-  it: Con vista sul tetto.
-  pron.it: sü‣r lë tua.
+- Très bien. C'est calme ?
+  es: Muy bien. ¿Es tranquila?
+  pron.es: trè byèⁿ. sè kalm?
+  it: Molto bene. È tranquilla?
+  pron.it: trè byèⁿ. sè kalm?
+- Oui, très calme.
+  es: Sí, muy tranquila.
+  pron.es: ui, trè kalm.
+  it: Sì, molto tranquilla.
+  pron.it: ui, trè kalm.
+- Ah, bon. Sur Paris ?
+  es: Ah, bien. ¿Con vistas a París?
+  pron.es: a, boⁿ. sü‣r pa*ri*?
+  it: Ah, bene. Con vista su Parigi?
+  pron.it: a, boⁿ. sü‣r pa*ri*?
+- Sur le toit, avec des fleurs.
+  es: Con vistas al tejado (sobre el tejado), con flores.
+  pron.es: sü‣r lë tua, a*vèk* de flœ‣r.
+  it: Con vista sul tetto, con fiori.
+  pron.it: sü‣r lë tua, a*vèk* de flœ‣r.
+- Et le prix, c'est cher ?
+  es: ¿Y el precio, es caro?
+  pron.es: e lë pri, sè shè‣r?
+  it: E il prezzo, è caro?
+  pron.it: e lë pri, sè scè‣r?
+- Non, pas trop. Voici la clé.
+  es: No, no mucho. Aquí tiene la llave.
+  pron.es: noⁿ, pa tro. vua*si* la kle.
+  it: No, non troppo. Ecco la chiave.
+  pron.it: noⁿ, pa tro. vua*ssi* la kle.
 - Parfait. Je la prends.
   es: Perfecto. La tomo.
   pron.es: par*fè*. žë la praⁿ.
@@ -1038,28 +1108,38 @@ title: Tu es où ?
 title.es: ¿Dónde estás?
 title.it: Dove sei?
 
-voices: m f m f m f m
+voices: m f m f m f m f m f m
 dialogue:
 - Allô, Léa ? Tu es où ?
   es: ¿Diga? ¿Léa? ¿Dónde estás?
   pron.es: a*lo*, le*a*? tü è u?
   it: Pronto, Léa? Dove sei?
   pron.it: a*lo*, le*a*? tü è u?
-- Je suis au bureau. Je travaille.
-  es: Estoy en la oficina. Trabajo.
-  pron.es: žë süi o bü*ro*. žë tra*vay*.
-  it: Sono in ufficio. Lavoro.
-  pron.it: žë süi o bü*ro*. žë tra*vay*.
+- Je suis au bureau. Je travaille, ce soir.
+  es: Estoy en la oficina. Trabajo esta noche.
+  pron.es: žë süi o bü*ro*. žë tra*vay*, së sua‣r.
+  it: Sono in ufficio. Lavoro stasera.
+  pron.it: žë süi o bü*ro*. žë tra*vay*, së sua‣r.
 - Tu travailles ? Il est neuf heures du soir !
   es: ¿Trabajas? ¡Son las nueve de la noche (es nueve horas de la noche)!
   pron.es: tü tra*vay*? il è nœv‿œ‣r dü sua‣r!
   it: Lavori? Sono le nove di sera (è nove ore di sera)!
   pron.it: tü tra*vay*? il è nœv‿œ‣r dü sua‣r!
-- J'ai beaucoup de travail.
-  es: Tengo mucho trabajo.
-  pron.es: že bo*ku* dë tra*vay*.
-  it: Ho molto lavoro.
-  pron.it: že bo*ku* dë tra*vay*.
+- Je sais, le patron est là.
+  es: Lo sé, el jefe está aquí.
+  pron.es: žë sè, lë pa*troⁿ* è la.
+  it: Lo so, il capo è qui.
+  pron.it: žë sè, lë pa*troⁿ* è la.
+- Courage, c'est dur.
+  es: Ánimo, es duro.
+  pron.es: ku*ra‣ž*, sè dü‣r.
+  it: Coraggio, è dura.
+  pron.it: ku*ra‣ž*, sè dü‣r.
+- J'ai beaucoup de travail pour demain.
+  es: Tengo mucho trabajo para mañana.
+  pron.es: že bo*ku* dë tra*vay* pu‣r dë*mèⁿ*.
+  it: Ho molto lavoro per domani.
+  pron.it: že bo*ku* dë tra*vay* pu‣r dë*mèⁿ*.
 - Et ce bruit ?
   es: ¿Y ese ruido?
   pron.es: e së brüi?
@@ -1070,6 +1150,16 @@ dialogue:
   pron.es: sè la ra*dyo*.
   it: È la radio.
   pron.it: sè la ra*dyo*.
+- Tu es vraiment au bureau ?
+  es: ¿De verdad estás en la oficina?
+  pron.es: tü è vrè*maⁿ* o bü*ro*?
+  it: Sei davvero in ufficio?
+  pron.it: tü è vrè*maⁿ* o bü*ro*?
+- Mais oui, je travaille sur un dossier !
+  es: ¡Pues claro, estoy con un expediente!
+  pron.es: mè ui, žë tra*vay* sü‣r œⁿ dO*sye*!
+  it: Ma sì, sto lavorando a una pratica!
+  pron.it: mè ui, žë tra*vay* sü‣r œⁿ dO*ssye*!
 - La radio ? On entend des verres et de la musique...
   es: ¿La radio? Se oyen (uno oye) vasos y música...
   pron.es: la ra*dyo*? oⁿ‿aⁿ*taⁿ* de vè‣r e dë la mü*zik*...
@@ -1152,28 +1242,48 @@ title: C'est mon frère
 title.es: Es mi hermano
 title.it: È mio fratello
 
-voices: f m f m f m
+voices: f m f m f m f m f m
 dialogue:
-- C'est qui, le grand monsieur ?
-  es: ¿Quién es (¿es quién?) el señor alto?
-  pron.es: sè ki, lë graⁿ më*syø*?
-  it: Chi è il signore alto?
-  pron.it: sè ki, lë graⁿ më*ssyø*?
+- Là-bas. C'est qui, le grand monsieur ?
+  es: Allí. ¿Quién es el señor alto?
+  pron.es: la*ba*. sè ki, lë graⁿ më*syø*?
+  it: Laggiù. Chi è il signore alto?
+  pron.it: la*ba*. sè ki, lë graⁿ më*ssyø*?
 - C'est mon frère.
   es: Es mi hermano.
   pron.es: sè moⁿ frè‣r.
   it: È mio fratello.
   pron.it: sè moⁿ frè‣r.
-- Et la dame à côté ?
-  es: ¿Y la señora de al lado?
-  pron.es: e la dam a ko*te*?
-  it: E la signora accanto?
-  pron.it: e la dam a ko*te*?
+- Il est sympa, ce monsieur ?
+  es: ¿Es simpático, ese señor?
+  pron.es: il è sèⁿ*pa*, së më*syø*?
+  it: È simpatico, quel signore?
+  pron.it: il è sèⁿ*pa*, së më*ssyø*?
+- Oui, il est très gentil et drôle.
+  es: Sí, es muy amable y muy divertido.
+  pron.es: ui, il è trè žaⁿ*ti* e dro‣l.
+  it: Sì, è molto gentile e molto divertente.
+  pron.it: ui, il è trè žaⁿ*ti* e dro‣l.
+- Ah, bon. Et la dame à côté ?
+  es: Ah, bueno. ¿Y la señora de al lado?
+  pron.es: a, boⁿ. e la dam a ko*te*?
+  it: Ah, bene. E la signora accanto?
+  pron.it: a, boⁿ. e la dam a ko*te*?
 - C'est sa femme. Ce sont ses enfants. Mes neveux.
   es: Es su mujer. Son sus hijos. Son mis sobrinos.
   pron.es: sè sa fam. së soⁿ sez‿aⁿ*faⁿ*. me në*vø*.
   it: È sua moglie. Sono i suoi figli. Sono i miei nipoti.
   pron.it: sè sa fam. së soⁿ sez‿aⁿ*faⁿ*. me në*vø*.
+- Ils sont grands, les enfants ?
+  es: ¿Son mayores, los niños?
+  pron.es: il soⁿ graⁿ, lez‿aⁿ*faⁿ*?
+  it: Sono grandi, i bambini?
+  pron.it: il soⁿ graⁿ, lez‿aⁿ*faⁿ*?
+- Non, ils sont petits. Ils aiment le jardin.
+  es: No, son pequeños. Les gusta el jardín.
+  pron.es: noⁿ, il soⁿ pë*ti*. ilz‿èm lë žar*dèⁿ*.
+  it: No, sono piccoli. Amano il giardino.
+  pron.it: noⁿ, il soⁿ pë*ti*. ilz‿èm lë žar*dèⁿ*.
 - Et le petit chien ?
   es: ¿Y el perrito?
   pron.es: e lë pë*ti* shyèⁿ?
@@ -1261,18 +1371,18 @@ title: On mange à quelle heure ?
 title.es: ¿A qué hora comemos?
 title.it: A che ora mangiamo?
 
-voices: f m f m f m
+voices: f m f m f m f m f m
 dialogue:
-- On mange à quelle heure ?
-  es: ¿A qué hora comemos (uno come a qué hora)?
-  pron.es: oⁿ maⁿž a kèl œ‣r?
-  it: A che ora mangiamo (si mangia a che ora)?
-  pron.it: oⁿ maⁿž a kèl œ‣r?
-- À une heure.
-  es: A la una.
-  pron.es: a ün œ‣r.
-  it: All'una.
-  pron.it: a ün œ‣r.
+- Bon. On mange à quelle heure ?
+  es: Bueno, ¿a qué hora comemos (uno come a qué hora)?
+  pron.es: boⁿ. oⁿ maⁿž a kèl œ‣r?
+  it: Allora, a che ora mangiamo (si mangia a che ora)?
+  pron.it: boⁿ. oⁿ maⁿž a kèl œ‣r?
+- À une heure, à la maison.
+  es: A la una, en casa.
+  pron.es: a ün œ‣r, a la mè*zoⁿ*.
+  it: All'una, a casa.
+  pron.it: a ün œ‣r, a la mè*zoⁿ*.
 - Une heure ? J'ai faim !
   es: ¿A la una? ¡Tengo hambre!
   pron.es: ün œ‣r? že fèⁿ!
@@ -1283,6 +1393,26 @@ dialogue:
   pron.es: tü a tu*žu‣r* fèⁿ.
   it: Hai sempre fame.
   pron.it: tü a tu*žu‣r* fèⁿ.
+- Non, j'ai très faim, en ce moment.
+  es: No, ahora mismo tengo mucha hambre.
+  pron.es: noⁿ, že trè fèⁿ, aⁿ së mo*maⁿ*.
+  it: No, adesso ho molta fame.
+  pron.it: noⁿ, že trè fèⁿ, aⁿ së mo*maⁿ*.
+- Bon. Alors, prends un fruit et attends un peu.
+  es: Bueno. Entonces, toma una fruta y espera un poco.
+  pron.es: boⁿ. a*lO‣r*, praⁿ œⁿ früi e a*taⁿ* œⁿ pø.
+  it: Va bene. Allora, prendi un frutto e aspetta un po'.
+  pron.it: boⁿ. a*lO‣r*, praⁿ œⁿ früi e a*taⁿ* œⁿ pø.
+- Un fruit ? Je veux un vrai repas, avec toi !
+  es: ¿Una fruta? ¡Quiero una comida de verdad, contigo!
+  pron.es: œⁿ früi? žë vø œⁿ vrè rë*pa*, a*vèk* tua!
+  it: Un frutto? Voglio un vero pasto, con te!
+  pron.it: œⁿ früi? žë vø œⁿ vrè rë*pa*, a*vèk* tua!
+- Moi aussi, mais ce n'est pas encore l'heure.
+  es: Yo también, pero todavía no es la hora.
+  pron.es: mua o*si*, mè së nè paz‿aⁿ*kO‣r* lœ‣r.
+  it: Anch'io, ma non è ancora l'ora.
+  pron.it: mua o*ssi*, mè së nè paz‿aⁿ*kO‣r* lœ‣r.
 - Qu'est-ce qu'on mange ?
   es: ¿Qué comemos (¿qué es lo que uno come?)?
   pron.es: kès koⁿ maⁿž?
@@ -1376,18 +1506,28 @@ title: Pas de lait ?
 title.es: ¿No hay leche?
 title.it: Non c'è latte?
 
-voices: f m f m f m f m
+voices: f m f m f m f m f m f m
 dialogue:
-- Il y a du lait ?
-  es: ¿Hay leche?
-  pron.es: il ya dü lè?
-  it: C'è del latte?
-  pron.it: il ya dü lè?
+- Bon. Il y a du lait ?
+  es: Vale. ¿Hay leche?
+  pron.es: boⁿ. il ya dü lè?
+  it: Va bene. C'è del latte?
+  pron.it: boⁿ. il ya dü lè?
 - Non, il n'y a pas de lait. Pas de beurre non plus.
   es: No, no hay leche. Tampoco hay mantequilla.
   pron.es: noⁿ, il ni a pa dë lè. pa dë bœ‣r noⁿ plü.
   it: No, non c'è latte. Neanche burro.
   pron.it: noⁿ, il ni a pa dë lè. pa dë bœ‣r noⁿ plü.
+- Et le sucre ?
+  es: ¿Y el azúcar?
+  pron.es: e lë sükr(ë)?
+  it: E lo zucchero?
+  pron.it: e lë sükr(ë)?
+- Pas de sucre.
+  es: No hay azúcar.
+  pron.es: pa dë sükr(ë).
+  it: Niente zucchero.
+  pron.it: pa dë sükr(ë).
 - Des œufs ?
   es: ¿Huevos?
   pron.es: dez‿ø?
@@ -1398,11 +1538,21 @@ dialogue:
   pron.es: døz‿ø.
   it: Due uova.
   pron.it: døz‿ø.
-- Et de la farine ?
-  es: ¿Y harina (¿y de la harina?)?
-  pron.es: e dë la fa*rin*?
-  it: E farina (e della farina)?
-  pron.it: e dë la fa*rin*?
+- Ils sont frais, au moins ?
+  es: ¿Son frescos, al menos?
+  pron.es: il soⁿ frè, o muèⁿ?
+  it: Sono freschi, almeno?
+  pron.it: il soⁿ frè, o muèⁿ?
+- Oui, ils sont très frais, dans le sac.
+  es: Sí, son muy frescos, están en la bolsa.
+  pron.es: ui, il soⁿ trè frè, daⁿ lë sak.
+  it: Sì, sono molto freschi, sono nel sacchetto.
+  pron.it: ui, il soⁿ trè frè, daⁿ lë sak.
+- Ah. Et de la farine ?
+  es: Ah, ¿y harina (¿y de la harina?)?
+  pron.es: a. e dë la fa*rin*?
+  it: Ah. E farina (e della farina)?
+  pron.it: a. e dë la fa*rin*?
 - Un peu. Bon, pas de crêpes ce soir.
   es: Un poco. Bueno, esta noche no hay crepes.
   pron.es: œⁿ pø. boⁿ, pa dë krè‣p së sua‣r.
@@ -1495,23 +1645,43 @@ title: C'est un bon restaurant
 title.es: Es un buen restaurante
 title.it: È un buon ristorante
 
-voices: f m f m f m f m
+voices: f m f m f m f m f m f m
 dialogue:
-- Tu connais le restaurant en face ?
-  es: ¿Conoces el restaurante de enfrente (en cara)?
-  pron.es: tü kO*nè* lë rèsto*raⁿ* aⁿ fas?
-  it: Conosci il ristorante di fronte (in faccia)?
-  pron.it: tü kO*nè* lë rèsto*raⁿ* aⁿ fas?
+- Alors. Tu connais le restaurant en face ?
+  es: Pues, ¿conoces el restaurante de enfrente (en cara)?
+  pron.es: a*lO‣r*. tü kO*nè* lë rèsto*raⁿ* aⁿ fas?
+  it: Allora. Conosci il ristorante di fronte (in faccia)?
+  pron.it: a*lO‣r*. tü kO*nè* lë rèsto*raⁿ* aⁿ fas?
 - Oui, c'est un bon restaurant.
   es: Sí, es un buen restaurante.
   pron.es: ui, sèt‿œⁿ boⁿ rèsto*raⁿ*.
   it: Sì, è un buon ristorante.
   pron.it: ui, sèt‿œⁿ boⁿ rèsto*raⁿ*.
-- Il est cher ?
-  es: ¿Es caro?
-  pron.es: il è shè‣r?
-  it: È caro?
-  pron.it: il è scè‣r?
+- Il y a un coin tranquille dehors ?
+  es: ¿Hay un rincón tranquilo fuera?
+  pron.es: il ya œⁿ kuèⁿ traⁿ*kil* dë*O‣r*?
+  it: C'è un angolo tranquillo fuori?
+  pron.it: il ya œⁿ kuèⁿ traⁿ*kil* dë*O‣r*?
+- Oui, devant la porte, au soleil.
+  es: Sí, delante de la puerta, al sol.
+  pron.es: ui, dë*vaⁿ* la pOrt, o so*lèy*.
+  it: Sì, davanti alla porta, al sole.
+  pron.it: ui, dë*vaⁿ* la pOrt, o so*lèy*.
+- Et on mange là-bas à midi ?
+  es: ¿Y se come allí a mediodía (uno come allí a mediodía)?
+  pron.es: e oⁿ maⁿž la*ba* a mi*di*?
+  it: E si mangia lì a mezzogiorno?
+  pron.it: e oⁿ maⁿž la*ba* a mi*di*?
+- Oui, il y a un menu, et le service est bon.
+  es: Sí, hay un menú, y el servicio es bueno.
+  pron.es: ui, il ya œⁿ më*nü*, e lë sèr*vis* è boⁿ.
+  it: Sì, c'è un menù, e il servizio è buono.
+  pron.it: ui, il ya œⁿ më*nü*, e lë sèr*vis* è boⁿ.
+- Ah. Il est cher ?
+  es: Ah. ¿Es caro?
+  pron.es: a. il è shè‣r?
+  it: Ah. È caro?
+  pron.it: a. il è scè‣r?
 - Il est assez cher. Mais le chef est très bon.
   es: Es bastante caro. Pero el jefe de cocina es muy bueno.
   pron.es: il èt‿a*se* shè‣r. mè lë shèf è trè boⁿ.
@@ -1527,11 +1697,11 @@ dialogue:
   pron.es: noⁿ, il èt‿ita*lyèⁿ*.
   it: No, è italiano.
   pron.it: noⁿ, il èt‿ita*lyèⁿ*.
-- Et la cuisine ?
-  es: ¿Y la cocina?
-  pron.es: e la küi*zin*?
-  it: E la cucina?
-  pron.it: e la küi*zin*?
+- Ah. Et la cuisine ?
+  es: Ah. ¿Y la cocina?
+  pron.es: a. e la küi*zin*?
+  it: Ah. E la cucina?
+  pron.it: a. e la küi*zin*?
 - La cuisine est japonaise.
   es: La cocina es japonesa.
   pron.es: la küi*zin* è žapo*nè‣z*.
