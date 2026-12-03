@@ -1,0 +1,107 @@
+course: nl
+
+== 104 B2
+title: Het sollicitatiegesprek
+title.it: Il colloquio di lavoro
+title.en: The job interview
+title.es: La entrevista de trabajo
+
+dialogue:
+- Goedemorgen, mevrouw Bakker, welkom in Gent. U hebt gesolliciteerd naar de functie van onderzoeker bij onze vakgroep. Kunt u zich even voorstellen?
+  it: Buongiorno, signora Bakker, benvenuta a Gand. Lei ha fatto domanda per il posto di ricercatrice nel nostro dipartimento. Può presentarsi brevemente?
+  en: Good morning, Ms Bakker, welcome to Ghent. You applied for the position of researcher in our department. Could you briefly introduce yourself?
+  es: Buenos días, señora Bakker, bienvenida a Gante. Usted ha solicitado el puesto de investigadora en nuestro departamento. ¿Puede presentarse brevemente?
+- Graag. Ik ben in Groningen opgegroeid en heb daar wiskunde gestudeerd. Sinds vier jaar werk ik als datawetenschapper bij een adviesbureau in Utrecht.
+  it: Volentieri. Sono cresciuta a Groninga e lì ho studiato matematica. Da quattro anni lavoro come data scientist in una società di consulenza a Utrecht.
+  en: Gladly. I grew up in Groningen and studied mathematics there. For four years I have worked as a data scientist at a consultancy in Utrecht.
+  es: Con mucho gusto. Crecí en Groninga y allí estudié matemáticas. Desde hace cuatro años trabajo como científica de datos en una consultora de Utrecht.
+- Wat is de belangrijkste les die u in die vier jaar hebt geleerd?
+  it: Qual è la lezione più importante che ha imparato in questi quattro anni?
+  en: What is the most important lesson you have learned in those four years?
+  es: ¿Cuál es la lección más importante que ha aprendido en estos cuatro años?
+- Dat een model zonder goede data niets waard is. Toen ik begon, dacht ik dat ik alles met een slim algoritme kon oplossen. Dat bleek niet zo te zijn.
+  it: Che un modello senza dati buoni non vale niente. Quando ho cominciato pensavo di poter risolvere tutto con un algoritmo intelligente. Si è rivelato che non era così.
+  en: That a model without good data is worth nothing. When I started, I thought I could solve everything with a clever algorithm. That turned out not to be so.
+  es: Que un modelo sin buenos datos no vale nada. Cuando empecé, pensaba que podía resolverlo todo con un algoritmo inteligente. Resultó que no era así.
+- Kunt u een voorbeeld geven van een project waarin dat duidelijk werd?
+  it: Può fare un esempio di un progetto in cui questo è diventato evidente?
+  en: Can you give an example of a project in which that became clear?
+  es: ¿Puede dar un ejemplo de un proyecto en el que eso quedó claro?
+- Vorig jaar hebben wij voor een waterschap de waterstand voorspeld. De eerste weken werkte het model prima, totdat bleek dat een sensor al maanden verkeerde waarden had doorgegeven.
+  it: L'anno scorso abbiamo previsto per un consorzio idrico il livello dell'acqua. Per le prime settimane il modello funzionò benissimo, finché si scoprì che un sensore da mesi trasmetteva valori sbagliati.
+  en: Last year we forecast the water level for a water board. For the first few weeks the model worked fine, until it turned out that a sensor had been passing on wrong values for months.
+  es: El año pasado predijimos para una junta de aguas el nivel del agua. Las primeras semanas el modelo funcionó muy bien, hasta que resultó que un sensor llevaba meses transmitiendo valores erróneos.
+- En hoe hebt u dat opgelost? Wij zijn in dit onderzoek ook vaak met onvolledige gegevens geconfronteerd.
+  it: E come l'ha risolto? Anche nella nostra ricerca ci siamo spesso confrontati con dati incompleti.
+  en: And how did you solve it? In our research too we have often been confronted with incomplete data.
+  es: ¿Y cómo lo resolvió? También en nuestra investigación nos hemos visto a menudo con datos incompletos.
+- Ik heb eerst met de technici gesproken, die mij hadden verteld dat de sensor al eens was vervangen. Daarna heb ik de oude gegevens opnieuw gecontroleerd en een nieuwe methode ontwikkeld.
+  it: Per prima cosa ho parlato con i tecnici, che mi avevano detto che il sensore era già stato sostituito una volta. Poi ho ricontrollato i vecchi dati e sviluppato un nuovo metodo.
+  en: First I spoke with the technicians, who had told me that the sensor had been replaced once already. Then I rechecked the old data and developed a new method.
+  es: Primero hablé con los técnicos, que me habían dicho que el sensor ya se había sustituido una vez. Luego volví a revisar los datos antiguos y desarrollé un método nuevo.
+- Interessant. En wat zou u hier willen bereiken? Wij zijn nu bezig met een project over rivieren, dat de komende jaren nog groter zal worden.
+  it: Interessante. E cosa vorrebbe ottenere qui? Stiamo lavorando a un progetto sui fiumi, che nei prossimi anni diventerà ancora più grande.
+  en: Interesting. And what would you like to achieve here? We are currently working on a project about rivers, which will grow even bigger in the coming years.
+  es: Interesante. ¿Y qué le gustaría conseguir aquí? Estamos trabajando en un proyecto sobre ríos, que en los próximos años será aún mayor.
+- Ik hoop dat ik mijn ervaring met waterbeheer kan inzetten. Als ik hier ben, wil ik vooral leren hoe wetenschappelijk onderzoek zich van advieswerk onderscheidt.
+  it: Spero di poter mettere a frutto la mia esperienza con la gestione delle acque. Una volta qui, voglio soprattutto imparare in che cosa la ricerca scientifica si distingue dalla consulenza.
+  en: I hope I can put my experience with water management to use. Once I'm here, I mainly want to learn how scientific research differs from advisory work.
+  es: Espero poder aprovechar mi experiencia en gestión del agua. Cuando esté aquí, quiero aprender sobre todo en qué se distingue la investigación científica del trabajo de asesoría.
+- Dat is een eerlijk antwoord, dat bevalt mij wel. Wij laten u binnen een week iets weten, en misschien zien wij elkaar snel opnieuw.
+  it: È una risposta onesta, mi piace. Le faremo sapere qualcosa entro una settimana, e forse ci rivedremo presto.
+  en: That is an honest answer, I like that. We will let you know within a week, and perhaps we will see each other again soon.
+  es: Es una respuesta sincera, me gusta. Le diremos algo en el plazo de una semana, y quizá nos veamos pronto otra vez.
+
+notes.it:
+1. ik ben opgegroeid, heb gestudeerd, werk sinds vier jaar: per narrare l'esperienza si usa il perfetto per ciò che è concluso e ha rilevanza per il presente (ik heb daar gestudeerd), il presente con sinds per ciò che dura ancora (sinds vier jaar werk ik), non il perfetto come in italiano "ho lavorato quattro anni" per un'azione non conclusa. Ik werk al vier jaar = lavoro da quattro anni.
+2. werkte, bleek, dacht: nel racconto di un episodio passato si usa il passato semplice per lo sfondo e gli eventi in sequenza (de eerste weken werkte het model, totdat bleek...). Il perfetto serve per un fatto isolato (vorig jaar hebben wij ... voorspeld). La coerenza è importante: non si cambia tempo senza motivo nello stesso episodio.
+3. mij hadden verteld, was vervangen, had doorgegeven: il piuccheperfetto indica ciò che avvenne prima del momento narrato: de technici hadden mij verteld dat de sensor al eens was vervangen. Si forma con hadden/waren + participio. Nota ik heb eerst met de technici gesproken: l'ordine dei fatti viene reso con eerst, daarna, totdat.
+4. Dat bleek niet zo te zijn: blijken + te + infinito significa "risultare". Dat bleek niet zo te zijn = si rivelò che non era così. Con een sensor die verkeerde waarden had doorgegeven il participio sta nel piuccheperfetto perché il fatto precede bleek.
+5. sollicitatiegesprek, waterschap, wetenschappelijk: sollicitatie viene da solliciteren (solliciteren naar een functie, ma anche op een vacature). Het gesprek è il colloquio. Een vakgroep è un dipartimento universitario in Belgio (in Olanda si dice vakgroep o afdeling); un onderzoeker è un ricercatore.
+notes.en:
+1. ik ben opgegroeid, heb gestudeerd, werk sinds vier jaar: to narrate experience, use the perfect for what is finished and relevant now (ik heb daar gestudeerd) and the present with sinds for what is still going on (sinds vier jaar werk ik), not the perfect as in "I have worked for four years" for something unfinished. Ik werk al vier jaar = I've been working for four years.
+2. werkte, bleek, dacht: in telling an episode, use the simple past for background and sequential events (de eerste weken werkte het model, totdat bleek...). The perfect is for an isolated fact (vorig jaar hebben wij ... voorspeld). Consistency matters: do not switch tense without reason within the same episode.
+3. mij hadden verteld, was vervangen, had doorgegeven: the pluperfect marks what happened before the narrated moment: de technici hadden mij verteld dat de sensor al eens was vervangen. It is formed with hadden/waren + participle. Note ik heb eerst met de technici gesproken: the order of events is shown with eerst, daarna, totdat.
+4. Dat bleek niet zo te zijn: blijken + te + infinitive means "to turn out". Dat bleek niet zo te zijn = it turned out not to be so. In een sensor die verkeerde waarden had doorgegeven the participle is in the pluperfect because the fact precedes bleek.
+5. sollicitatiegesprek, waterschap, wetenschappelijk: sollicitatie comes from solliciteren (solliciteren naar een functie, also op een vacature). Het gesprek is the interview. A vakgroep is a university department (mainly in Belgium; in the Netherlands also afdeling); an onderzoeker is a researcher.
+notes.es:
+1. ik ben opgegroeid, heb gestudeerd, werk sinds vier jaar: para narrar la experiencia se usa el perfecto para lo terminado y relevante ahora (ik heb daar gestudeerd) y el presente con sinds para lo que continúa (sinds vier jaar werk ik); no el perfecto, como en español "he trabajado cuatro años", para algo no concluido. Ik werk al vier jaar = llevo cuatro años trabajando.
+2. werkte, bleek, dacht: al contar un episodio se usa el pasado simple para el fondo y los hechos sucesivos (de eerste weken werkte het model, totdat bleek...). El perfecto sirve para un hecho aislado (vorig jaar hebben wij ... voorspeld). La coherencia importa: no se cambia de tiempo sin motivo dentro del mismo episodio.
+3. mij hadden verteld, was vervangen, had doorgegeven: el pluscuamperfecto marca lo ocurrido antes del momento narrado: de technici hadden mij verteld dat de sensor al eens was vervangen. Se forma con hadden/waren + participio. Fíjate en ik heb eerst met de technici gesproken: el orden de los hechos se marca con eerst, daarna, totdat.
+4. Dat bleek niet zo te zijn: blijken + te + infinitivo significa "resultar". Dat bleek niet zo te zijn = resultó que no era así. En een sensor die verkeerde waarden had doorgegeven el participio va en pluscuamperfecto porque el hecho es anterior a bleek.
+5. sollicitatiegesprek, waterschap, wetenschappelijk: sollicitatie viene de solliciteren (solliciteren naar een functie, también op een vacature). Het gesprek es la entrevista. Una vakgroep es un departamento universitario (sobre todo en Bélgica; en los Países Bajos también afdeling); un onderzoeker es un investigador.
+
+ex1:
+- Ik werk sinds vier jaar bij een adviesbureau.
+  it: Lavoro da quattro anni in una società di consulenza.
+  en: I have worked at a consultancy for four years.
+  es: Llevo cuatro años trabajando en una consultora.
+- Toen ik begon, dacht ik dat alles snel zou gaan.
+  it: Quando ho cominciato, pensavo che tutto sarebbe andato in fretta.
+  en: When I started, I thought everything would go quickly.
+  es: Cuando empecé, pensaba que todo iría rápido.
+- Het bleek dat de sensor al maanden verkeerde waarden had doorgegeven.
+  it: Si scoprì che il sensore da mesi trasmetteva valori sbagliati.
+  en: It turned out that the sensor had been passing on wrong values for months.
+  es: Resultó que el sensor llevaba meses transmitiendo valores erróneos.
+- De technici hadden mij verteld dat hij al was vervangen.
+  it: I tecnici mi avevano detto che era già stato sostituito.
+  en: The technicians had told me that it had already been replaced.
+  es: Los técnicos me habían dicho que ya se había sustituido.
+ex2:
+- Ik ben in Groningen [opgegroeid] en heb daar wiskunde [gestudeerd].
+  it: Sono cresciuta a Groninga e lì ho studiato matematica.
+  en: I grew up in Groningen and studied mathematics there.
+  es: Crecí en Groninga y allí estudié matemáticas.
+- De eerste weken [werkte] het model prima, [totdat] het misging.
+  it: Le prime settimane il modello funzionò benissimo, finché andò storto.
+  en: For the first few weeks the model worked fine, until it went wrong.
+  es: Las primeras semanas el modelo funcionó muy bien, hasta que salió mal.
+- Ik heb eerst met de technici [gesproken], [daarna] met de directie.
+  it: Ho parlato prima con i tecnici, poi con la direzione.
+  en: I first spoke to the technicians, then to the management.
+  es: Hablé primero con los técnicos y luego con la dirección.
+- Wij [laten] u binnen een week [iets] weten.
+  it: Le faremo sapere qualcosa entro una settimana.
+  en: We will let you know something within a week.
+  es: Le diremos algo en el plazo de una semana.

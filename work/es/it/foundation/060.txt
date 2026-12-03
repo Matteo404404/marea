@@ -1,0 +1,110 @@
+course: es
+stage: foundation
+bases: en it
+
+== 60 B1
+numeral: Lección sesenta
+numeral.pron.en: lék*cion* sé*ssén*ta
+numeral.pron.it: lek*θion* se*ssen*ta
+title: Estoy aburrida
+title.en: I'm bored
+title.it: Sono annoiata
+
+voices: m f m f m f m f m f m f
+dialogue:
+- ¿Qué tal la película nueva, te ha gustado?
+  en: How was the new film? Did you like it? (Has it pleased you?)
+  pron.en: … *noué*ba … gouss*ta*do
+  it: Com'è il film nuovo? Ti è piaciuto?
+  pron.it: … *nue*ba … gus*ta*do
+- Muy larga. Estoy aburrida, la verdad.
+  en: Very long. I'm bored, to be honest.
+  pron.en: … abou*rri*da …
+  it: Molto lunga. Sono annoiata, a dire il vero.
+  pron.it: … abu*rri*da …
+- ¿Soy aburrido? ¿Lo dices por mí?
+  en: Am I boring? Are you saying that about me? (Are you saying it for me?)
+  pron.en: … abou*rri*do … *di*céss …
+  it: Sono noioso? Lo dici per me?
+  pron.it: … abu*rri*do … *di*θes …
+- No. Tú no eres aburrido. La película es aburrida, y tú eres muy amable.
+  en: No. You're not boring. The film is boring, and you're very kind.
+  it: No. Tu non sei noioso. Il film è noioso, e tu sei molto gentile.
+- Vale. ¿Cenamos? En el bar de enfrente la comida está muy rica, y no es cara.
+  en: OK. Shall we have dinner? (Do we dine?) In the bar opposite the food is delicious, and it isn't expensive. (the food is very rich)
+  pron.en: … cé*na*moss … co*mi*da … *ri*ca … *ca*ra
+  it: Va bene. Ceniamo? Nel bar di fronte il cibo è molto buono, e non è caro.
+  pron.it: … θe*na*mos … co*mi*da … *rri*ca … *ca*ra
+- Sí. ¿Estás listo para cenar, después de una película tan larga?
+  en: Yes. Are you ready for dinner, after such a long film?
+  pron.en: … *liss*to …
+  it: Sì. Sei pronto per cenare, dopo un film così lungo?
+  pron.it: … *lis*to …
+- Sí. Soy muy listo, y tengo mucha hambre.
+  en: Yes. I'm very clever, and I'm very hungry. (I have much hunger.)
+  it: Sì. Sono molto intelligente, e ho molta fame.
+- No te pregunto si eres listo. Te pregunto si estás listo, ahora mismo.
+  en: I'm not asking if you're clever. I'm asking if you're ready, right now.
+  pron.en: … pré*goun*to …
+  it: Non ti chiedo se sei intelligente. Ti chiedo se sei pronto, adesso.
+  pron.it: … pre*gun*to …
+- Ah, perdona. Pues sí, estoy listo, y ya tengo el abrigo puesto.
+  en: Oh, sorry. Well yes, I'm ready, and I've already got my coat on. (I already have the coat put.)
+  it: Ah, scusa. Beh, sì, sono pronto, e ho già il cappotto addosso.
+- Entonces, ¿nos vamos al bar de enfrente?
+  en: Then shall we go to the bar opposite?
+  it: Allora, andiamo al bar di fronte?
+- Vale. ¿Y tú estás lista, de verdad?
+  en: Okay. And are you really ready?
+  it: Va bene. E tu sei pronta, davvero?
+- Soy lista: me voy.
+  en: I'm clever: I'm off. (I go myself.)
+  it: Sono intelligente: me ne vado.
+
+notes.en:
+1. Estoy aburrida: with estar, aburrido means "bored", a feeling that can change from one minute to the next. Eres aburrido, with ser, would say what you are like, as a person.
+2. La película es aburrida: the film is boring, with ser, because that is what the film is like, not how someone feels.
+3. La comida está muy rica: rica, "tasty", is said of food with estar. Said of a person with ser, rico means "rich".
+4. Listo changes with the verb: with ser, soy listo, it means "clever"; with estar, estoy listo, it means "ready". Notice that both sentences in the dialogue use the same word.
+5. The full table of ser and estar with adjectives, with the other adjectives that change their meaning, is in the revision lesson, lesson 63.
+
+notes.it:
+1. Con estar, aburrido vuol dire «annoiato», un sentimento che può cambiare da un minuto all'altro: «sono annoiata». Con ser, eres aburrido dice come sei, come persona: «sei noioso». In italiano sono due aggettivi diversi, annoiato e noioso, e il verbo è essere in tutti e due i casi.
+2. La película es aburrida: con ser, il film è noioso, perché è com'è, non come si sente qualcuno.
+3. La comida está muy rica: rica, detto del cibo con estar, vuol dire «buona»; in italiano si dice «buono», non «ricco». Detta di una persona con ser, rico vuol dire «ricco», come in italiano.
+4. Listo cambia con il verbo: con ser, soy listo, vuol dire «intelligente»; con estar, estoy listo, «pronto». Nel dialogo le due frasi usano la stessa parola, che in italiano diventa due parole diverse.
+5. La tabella completa di ser e estar con gli aggettivi, e gli altri aggettivi che cambiano senso, è nel ripasso, la lezione 63.
+
+ex1:
+- Mi amigo está aburrido.
+  en: My friend is bored.
+  it: Il mio amico è annoiato.
+- Eres aburrida.
+  en: You are boring.
+  it: Sei noiosa.
+- Estoy listo.
+  en: I'm ready.
+  it: Sono pronto.
+- Soy listo.
+  en: I'm clever.
+  it: Sono intelligente.
+- La pasta está muy rica.
+  en: The pasta is very tasty.
+  it: La pasta è molto buona.
+
+ex2:
+- Estoy [aburrida] en casa.
+  en: I'm bored at home.
+  it: Sono annoiata in casa.
+- La clase es [aburrida].
+  en: The class is boring.
+  it: La lezione è noiosa.
+- ¿Estás [listo] para salir?
+  en: Are you ready to go out?
+  it: Sei pronto per uscire?
+- Mis amigos no son [aburridos].
+  en: My friends are not boring.
+  it: I miei amici non sono noiosi.
+- Ella es [lista].
+  en: She is clever.
+  it: Lei è intelligente.

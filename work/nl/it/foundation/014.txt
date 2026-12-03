@@ -1,0 +1,159 @@
+course: nl
+stage: foundation
+bases: it
+
+== 14 A1
+kind: revision
+numeral: Veertiende les
+numeral.pron.it: *ve‣r*tindë lès
+title: Herhaling
+title.it: Ripasso
+
+dialogue:
+- Goedemorgen! Hoe laat is het?
+  it: Buongiorno! Che ore sono?
+  pron.it: χudë*mor*χë! hu la‣t Is hët?
+  refs: 1 3 13
+- Half tien.
+  it: Le nove e mezza.
+  pron.it: half tin.
+  refs: 13
+- Half tien? O, het is laat!
+  it: Le nove e mezza? Oh, è tardi!
+  pron.it: half tin? o‣, ët Is la‣t!
+  refs: 3 13
+- Laat? Waarom?
+  it: Tardi? Perché?
+  pron.it: la‣t? wa*rom*?
+  refs: 9 13
+- Om tien uur ben ik bij de bank.
+  it: Alle dieci devo essere in banca (alle dieci sono presso la banca).
+  pron.it: om tin ü‣r bèn Ig bèi dë bank.
+  refs: 2 4 9 10
+- Om tien uur? Dan heb je een half uur.
+  it: Alle dieci? Allora hai mezz'ora.
+  pron.it: om tin ü‣r? dan hèp yë ën half ü‣r.
+  refs: 10 11 12 13
+- Een half uur? Het is toch half elf?
+  it: Mezz'ora? Non sono le dieci e mezza?
+  pron.it: ën half ü‣r? ët Is toχ half èlf?
+  refs: 7 9 13
+- Nee. Half tien, niet half elf!
+  it: No. Le nove e mezza, non le dieci e mezza!
+  pron.it: ne‣. half tin, nit half èlf!
+  refs: 3 7 13
+- O, dan drinken we eerst koffie!
+  it: Oh, allora prima beviamo un caffè!
+  pron.it: o‣, dan *drIn*kë wë e‣rst *ko*fi!
+  refs: 3 13
+- Goed idee. Maar het is zondag, hè?
+  it: Ottima idea. Ma è domenica, no?
+  pron.it: χut i*de‣*. ma‣r ët I *son*daχ, hè?
+  refs: 3 5 10 13
+
+notes.it:
+Hai fatto sei lezioni, e hai già in mano quasi tutta la grammatica di base: il presente, i pronomi, i possessivi, l'orologio. Non serve impararla a memoria. I dubbi sono normali, e la lingua si fissa parlandola. Qui trovi tutto in ordine, da riprendere quando ti serve.
+
+1. Il presente: radice, radice + t, plurale in -en (lezioni 5, 8, 9)
+
+| Persona | wonen (abitare) | werken (lavorare) |
+|---|---|---|
+| ik (io) | woon | werk |
+| jij (tu) | woont | werkt |
+| u (lei) | woont | werkt |
+| hij, zij, het (lui, lei, esso) | woont | werkt |
+| wij, we (noi) | wonen | werken |
+| jullie (voi) | wonen | werken |
+| zij, ze (loro) | wonen | werken |
+
+Ricorda: per ik basta la radice, cioè l'infinito senza -en: werk da werken, woon da wonen (con la vocale lunga scritta doppia, come vedi sotto). Con jij, u, hij, zij, het si aggiunge -t. Il plurale prende -en, che in fine di parola si dice ë e non si sente la n (minuten, lezione 4). Jullie è il voi, zij e ze sono il loro.
+
+Ortografia, quattro regole:
+- Vocale lunga in sillaba chiusa: si scrive doppia (ik woon, con la n che chiude la sillaba). In sillaba aperta, come nell'infinito wo-nen, si scrive una volta sola.
+- Consonante doppia: nell'infinito zitten si scrive due volte, ma in ik zit una volta sola.
+- v e z diventano f e s alla fine della radice: leven (vivere) fa ik leef; lezen (leggere) fa ik lees.
+- d + t si scrive dt: vindt (lezione 9), houdt (lezione 9), e si dice t.
+
+2. La t dopo je e jij, e la t con u (lezioni 2, 5, 7, 8, 11)
+
+| Frase | Forma | Nota |
+|---|---|---|
+| woon je? | senza t | je dopo il verbo (lezione 5) |
+| ben jij? | senza t | jij dopo il verbo (lezione 2) |
+| heb je? | senza t | je dopo il verbo (lezione 11) |
+| kun je? | senza t | je dopo il verbo (lezione 11) |
+| bent u? | con t | u resta con la t (lezione 7) |
+| woont u? | con t | u resta con la t (lezione 7) |
+| heeft u? | con t | u resta con la t (lezione 8) |
+
+Regola: quando je o jij vengono dopo il verbo, la t cade. Con u la t resta.
+
+3. Hebben e kunnen, per intero (lezioni 3, 8, 11)
+
+| Persona | hebben (avere) | kunnen (potere, sapere) |
+|---|---|---|
+| ik (io) | heb (lezione 3) | kan |
+| jij (tu) | hebt, o heb je (lezione 11) | kunt, o kun je (lezione 11) |
+| u (lei) | heeft (lezione 8) | kunt |
+| hij, zij, het | heeft | kan |
+| wij, we | hebben | kunnen |
+| jullie (voi) | hebben | kunnen |
+| zij, ze (loro) | hebben | kunnen |
+
+Kunnen vuol dire sia potere sia sapere nel senso di saper fare: kun je koken? è "sai cucinare?" (lezione 11).
+
+4. I possessivi, per intero (lezioni 9, 12)
+
+| Persona | Possessivo | Esempio |
+|---|---|---|
+| ik (mio) | mijn | mijn man (lezione 12) |
+| jij (tuo) | jouw, o je | jouw zus (lezione 9) |
+| u (suo, di lei) | uw | uw fiets (completamento) |
+| hij (suo, di lui) | zijn | zijn fiets (completamento) |
+| zij, ze (sua, di lei) | haar | haar werk (lezione 9) |
+| wij (nostro) | ons, onze | ons huis (completamento) |
+| jullie (vostro) | jullie | jullie fiets (completamento) |
+| zij, ze (loro) | hun | hun fiets (completamento) |
+
+Mijn non cambia davanti a nessuna parola: mijn man, mijn fiets. Van vuol dire "di" con una persona o un gruppo di persone: van anderen (lezione 9), van mijn man (lezione 12).
+
+5. Er is, de e het, e hij per le cose (lezioni 4, 8, 10, 12)
+
+| Articolo | Uso | Esempio |
+|---|---|---|
+| een | un, uno, una, per ogni nome | een kopje koffie (lezione 1) |
+| de | la maggior parte dei nomi, e tutti i plurali | de bank (lezione 4), de fiets (lezione 11) |
+| het | circa un terzo dei nomi, da imparare con ogni parola | het station (lezione 4), het geld (lezione 9), het uitzicht (lezione 8) |
+
+Het si dice con la ë debole, ët: è la vocale di minuten (lezione 4), non una e breve.
+
+Per le cose, le parole de diventano hij: de fiets, hij is roze (completamento). Le parole het diventano het. Come oggetto, per le parole de si dice hem: ik neem hem (lezione 8).
+
+Er is vuol dire "c'è", er zijn vuol dire "ci sono" (completamento). Is er een douche? (lezione 8) è "c'è una doccia?". Il secondo er, in Er is er een (lezione 10), ripete il nome: lo vedremo più avanti.
+
+6. Il tempo: l'ora, i giorni (lezioni 10, 13)
+
+| Ora | Olandese | Italiano |
+|---|---|---|
+| 8.30 | half negen | le otto e mezza (lezione 13) |
+| 9.30 | half tien | le nove e mezza |
+| 10.30 | half elf | le dieci e mezza |
+| 9.00 | om negen uur | alle nove (lezione 13) |
+
+Half guarda all'ora successiva: half tien è le nove e mezza, non le dieci e mezza. Om con l'ora vuol dire "alle": om tien uur (lezione 10).
+I giorni, con op davanti (op zondag, lezione 10): maandag (lunedì), dinsdag (martedì), woensdag (mercoledì), donderdag (giovedì), vrijdag (venerdì), zaterdag (sabato), zondag (domenica).
+
+7. I numeri fino a cento (lezioni 6, 8, completamento)
+
+| Numero | Olandese | Numero | Olandese |
+|---|---|---|---|
+| 20 | twintig | 21 | eenentwintig (uno e venti) |
+| 22 | tweeëntwintig | 30 | dertig |
+| 40 | veertig | 50 | vijftig |
+| 60 | zestig | 70 | zeventig |
+| 80 | tachtig | 90 | negentig |
+| 100 | honderd | | |
+
+Le decine vengono dopo l'unità: eenentwintig è "uno e venti". Attenzione alla differenza: één (il numero uno, con l'accento, detto e‣n) e een (l'articolo, detto ën), come in voor één persoon (lezione 8).
+
+Chiudiamo la settimana con una parola che confonde molti italiani: half. Guarda sempre all'ora dopo: half tien sono le nove e mezza.

@@ -1,0 +1,127 @@
+course: vi
+stage: mastery
+bases: es
+
+== 82 C2
+numeral: Bài thứ tám mươi hai
+title: Gọi điện cho ông
+title.es: Una llamada al abuelo
+
+dialogue:
+- Tám giờ tối, Hà gọi Zalo về quê cho ông bà ngoại. Chuông đổ lâu mới có người nhấc máy.
+  es: A las ocho de la noche, Hà llama por Zalo al pueblo, a sus abuelos maternos. Suena un buen rato antes de que alguien conteste.
+- Ông: A lô! Ai đấy?
+  es: Abuelo: ¿Diga? ¿Quién es?
+- Hà: Dạ, cháu chào ông ạ. Cháu là Hà đây ạ.
+  es: Hà: Hola, abuelo. Soy Hà.
+- Ông: Hà nào?
+  es: Abuelo: ¿Qué Hà?
+- Hà: Dạ, Hà con mẹ Hoa ạ, Hà ở Hà Nội ạ.
+  es: Hà: Hà, la hija de Hoa; Hà, la de Hanói.
+- Ông: À, cái Hà! Bà ơi, cái Hà gọi này! Sao lâu thế mới gọi cho ông?
+  es: Abuelo: ¡Ah, Hà! ¡Abuela, que llama Hà! ¿Cómo has tardado tanto en llamarme?
+- Hà: Dạ, dạo này cháu bận quá ạ. Ông bà có khỏe không ạ?
+  es: Hà: Es que últimamente estoy muy liada. ¿Estáis bien de salud?
+- Ông: Khỏe, khỏe. Già rồi thì cũng thế thôi. Cháu ăn cơm chưa?
+  es: Abuelo: Bien, bien. A nuestra edad, ya se sabe. ¿Has cenado?
+- Hà: Dạ, cháu ăn rồi ạ. Ông bà ăn cơm chưa ạ?
+  es: Hà: Sí, ya he cenado. ¿Y vosotros?
+- Ông: Ăn từ sáu giờ rồi. Ở quê ăn sớm, ngủ sớm, đâu như trên ấy, mười giờ đêm còn đi ăn phở.
+  es: Abuelo: Desde las seis. En el pueblo se cena pronto y se acuesta uno pronto, no como allí arriba, que a las diez de la noche todavía salís a tomar pho.
+- Ông: Mẹ cháu có khỏe không? Bố cháu còn đau lưng không?
+  es: Abuelo: ¿Tu madre está bien? ¿A tu padre le sigue doliendo la espalda?
+- Hà: Dạ, bố mẹ cháu khỏe ạ, bố cháu đỡ đau lưng nhiều rồi ạ. Bố mẹ cháu gửi lời hỏi thăm ông bà ạ.
+  es: Hà: Están bien; a papá la espalda le duele mucho menos. Os mandan recuerdos.
+- Ông: Ừ. Thế thằng Nam đâu? Sắp cưới vợ rồi đấy nhỉ.
+  es: Abuelo: Bueno. ¿Y Nam? Se casa pronto, ¿no?
+- Hà: Dạ vâng ạ. Cháu gọi cũng là vì chuyện ấy ạ—
+  es: Hà: Sí. Precisamente te llamo por eso—
+- Ông: Trên ấy rét chưa? Ở đây mấy hôm nay rét lắm, gió bấc thổi suốt, bà cháu phải mặc hai cái áo bông.
+  es: Abuelo: ¿Allí ya hace frío? Aquí estos días hace un frío que pela, no para el viento del norte; tu abuela tiene que ponerse dos chaquetas acolchadas.
+- Hà: Dạ, Hà Nội cũng rét rồi ạ. Ông bà nhớ giữ ấm ạ.
+  es: Hà: En Hanói también hace frío ya. Abrigaos bien.
+- Ông: Ừ. Thôi, để ông đưa máy cho bà, bà cứ đứng cạnh hỏi mãi.
+  es: Abuelo: Sí. Bueno, te paso a tu abuela, que no para de preguntar aquí a mi lado.
+- Bà: Hà à? Cháu ăn cơm chưa?
+  es: Abuela: ¿Hà? ¿Has cenado?
+- Hà: Dạ, cháu ăn rồi ạ, cháu vừa thưa với ông ạ.
+  es: Hà: Sí, abuela, ya he cenado; se lo acabo de decir al abuelo.
+- Bà: Ăn gì? Có ăn uống đầy đủ không? Nghe giọng là bà biết gầy rồi.
+  es: Abuela: ¿Qué has cenado? ¿Comes como es debido? Por la voz ya sé que estás delgada.
+- Hà: Dạ không ạ, cháu béo lên rồi đấy bà ạ.
+  es: Hà: Que no, abuela, que he engordado.
+- Bà: Béo lên thì tốt. Tết này về sớm, bà gói bánh chưng cho mà mang lên, năm ngoái cháu về muộn, bánh hết mất.
+  es: Abuela: Engordar está bien. Este Tết ven pronto, que te envuelvo unos pasteles de arroz para que te los lleves; el año pasado llegaste tarde y se habían acabado.
+- Hà: Dạ, Tết cháu về ạ. Bà ơi, cháu gọi để báo là sáng thứ bảy—
+  es: Hà: Sí, para el Tết iré. Abuela, te llamo para decirte que el sábado por la mañana—
+- Bà: Thôi, cháu đi làm cả ngày mệt rồi, nghỉ đi. Gọi điện lâu tốn tiền, để dành tiền mà ăn cho béo.
+  es: Abuela: Anda, que habrás trabajado todo el día y estarás cansada; descansa. Hablar mucho por teléfono sale caro; guárdate el dinero para comer y engordar.
+- Hà: Dạ, gọi Zalo không mất tiền đâu bà ạ.
+  es: Hà: Por Zalo no cuesta nada, abuela.
+- Bà: Không mất tiền thì mất thì giờ. Thôi, bà cúp máy nhé, cháu ngủ sớm đi.
+  es: Abuela: Si no cuesta dinero, cuesta tiempo. Venga, que cuelgo; acuéstate pronto.
+- Hà: Dạ, cháu chào bà ạ, cháu chào ông ạ. Ông bà giữ gìn sức khỏe ạ.
+  es: Hà: Adiós, abuela; adiós, abuelo. Cuidaos mucho.
+- Hà tắt máy, rồi nhìn tờ giấy mẹ dán trên bàn: «Bảo ông bà: bảy giờ sáng thứ bảy, Nam về đón ông bà lên dự cưới.»
+  es: Hà cuelga y mira la nota que su madre le ha pegado en la mesa: «Decirles a los abuelos: el sábado a las siete de la mañana, Nam irá a buscarlos para traerlos a la boda.»
+- Hà gọi lại. Lần này chuông chưa đổ hết một hồi, ông đã nhấc máy.
+  es: Hà vuelve a llamar. Esta vez, antes de que termine de sonar el primer tono, el abuelo ya ha contestado.
+- Ông: A lô, cái Hà à? Lại quên gì à?
+  es: Abuelo: ¿Diga? ¿Hà? ¿Qué se te ha olvidado ahora?
+- Hà: Dạ, cháu xin lỗi ông ạ. Mẹ cháu dặn cháu thưa với ông là sáng thứ bảy—
+  es: Hà: Perdona, abuelo. Mamá me ha pedido que te diga que el sábado por la mañana—
+- Ông: Bảy giờ, thằng Nam về đón. Mẹ cháu gọi từ hôm qua rồi.
+  es: Abuelo: A las siete, Nam viene a buscarnos. Tu madre me llamó ayer.
+- Hà: Thế sao lúc nãy ông không bảo cháu ạ?
+  es: Hà: ¿Y por qué no me lo dijiste antes?
+- Ông: Bảo thì cháu cúp máy sớm.
+  es: Abuelo: Si te lo digo, cuelgas enseguida.
+
+notes.es:
+1. A lô! Ai đấy?: a lô, que también se escribe alô, es el «¿diga?» del teléfono. Ai đấy? = «¿quién es?», en la forma del norte. Que un mayor conteste en casa preguntando primero quién llama no es brusco: es lo normal, y obliga al que llama a presentarse.
+2. Dạ, cháu chào ông ạ. Cháu là Hà đây ạ: la entrada correcta ante un mayor: dạ delante, ạ detrás, chào con el parentesco, y el nombre con đây, «aquí está». Desde aquí hasta el final, Hà no dice una frase sin dạ, vâng o ạ; el abuelo le contesta con ừ (frases 13 y 17). La escalera solo sube en una dirección.
+3. Hà nào?… Hà con mẹ Hoa ạ, Hà ở Hà Nội ạ: en una familia numerosa, a un nieto se le sitúa por su padre o su madre: «Hà, la hija de Hoa». Mẹ Hoa funciona casi como un apellido: identifica la rama de la familia. Hà ở Hà Nội añade el lugar, por si hay otras Hà más cerca.
+4. À, cái Hà! Bà ơi, cái Hà gọi này!: cái delante del nombre de una chica, el trato cariñoso de un mayor de la familia (lección 78, nota 3). El abuelo llama bà a su mujer, como la llaman los nietos: muchas parejas mayores se nombran así entre ellas. Này al final señala lo que está pasando: «¡que llama Hà, mira!».
+5. Sao lâu thế mới gọi cho ông?: el reproche cariñoso que sirve de saludo. Lâu thế mới = tardar tanto en. No se contesta con una cuenta de días, sino con una excusa breve (bận quá) y enseguida una pregunta por la salud: el reproche pide atención, no explicaciones.
+6. Khỏe, khỏe. Già rồi thì cũng thế thôi: la fórmula de los mayores: «bien», y la edad como explicación de cualquier achaque. Thôi al final cierra el tema: «es lo que hay». No es una queja que haya que consolar.
+7. Cháu ăn cơm chưa?: el saludo de la lección 1, aquí en las dos direcciones. Entre abuelos y nietos es saludo y es pregunta de verdad. La abuela lo repite en cuanto coge el teléfono (frase 18): cada mayor tiene su propio rito, y al pasar el aparato el rito vuelve a empezar.
+8. Ở quê ăn sớm, ngủ sớm, đâu như trên ấy: quê es el pueblo de origen de la familia. Trên ấy, «allí arriba», es la ciudad vista desde la provincia: a Hanói se «sube» (lên Hà Nội), y de Hanói se «vuelve» al pueblo (về quê). Đâu như = no como: đâu niega.
+9. Bố mẹ cháu gửi lời hỏi thăm ông bà ạ: gửi lời hỏi thăm = mandar recuerdos, preguntar por la salud de alguien a través de otro. Es casi obligatorio en una llamada a los mayores: el que llama habla también en nombre de los suyos.
+10. Sắp cưới vợ rồi đấy nhỉ: cưới vợ = casarse, dicho de un hombre (a la letra, «casarse con esposa»); de una mujer se dice lấy chồng. Đấy nhỉ = «ya está, ¿no?»: el abuelo sabe la noticia y pide que se la confirmen.
+11. Cháu gọi cũng là vì chuyện ấy ạ— / Trên ấy rét chưa?: el motivo de la llamada queda cortado por el tiempo. En una llamada a un mayor, el orden de los temas lo lleva él: la salud, la cena, el frío, y el asunto al final, si queda sitio. En español se suele decir antes para qué se llama. Áo bông = chaqueta acolchada de invierno.
+12. Thôi, để ông đưa máy cho bà, bà cứ đứng cạnh hỏi mãi: đưa máy = pasar el teléfono; cứ… mãi = no parar de. Thôi abre el cambio de turno: el abuelo cierra su parte de la llamada, no la llamada.
+13. cháu vừa thưa với ông ạ: ya conoces thưa delante del trato, thưa bác, thưa cô (Perfeccionamiento, lección 3, nota 6). Aquí es verbo: thưa với ông = decírselo al abuelo, con respeto. Con un amigo, Hà diría vừa nói.
+14. Nghe giọng là bà biết gầy rồi… cháu béo lên rồi đấy bà ạ: para una abuela, un nieto siempre está delgado, y béo lên, engordar, es una buena noticia. Hablar del peso en familia no ofende: es una forma de cuidar. Là enlaza: «oigo la voz y ya sé». Bánh chưng es el pastel de arroz glutinoso del Tết, envuelto en hojas: gói = envolver.
+15. Gọi điện lâu tốn tiền… Không mất tiền thì mất thì giờ: la idea viene de cuando las llamadas largas eran caras. Hà la corrige con suavidad (đâu… bà ạ); la abuela no cede y cambia de argumento: X thì Y, si no es dinero, será tiempo. Y es ella la que cierra: Thôi, bà cúp máy nhé. Despedirse es cosa del mayor.
+16. Dạ, cháu chào bà ạ, cháu chào ông ạ. Ông bà giữ gìn sức khỏe ạ: la despedida se hace a cada uno por separado, aunque solo uno esté al teléfono, y se termina con el deseo de salud. Giữ gìn sức khỏe = cuidarse.
+17. chuông chưa đổ hết một hồi, ông đã nhấc máy: chưa… đã = «aún no… y ya» (Perfeccionamiento, lección 6, nota 11). La primera vez el teléfono sonó mucho; la segunda, el abuelo contesta enseguida: estaba esperando al lado del aparato.
+18. Bảo thì cháu cúp máy sớm: el final. El abuelo sabía la noticia desde el día anterior y la calló a propósito. La información era la excusa de la llamada; él quería la conversación. Cúp máy = colgar.
+
+ex1:
+- Dạ, cháu chào bác ạ, cháu là Minh, con bố Tuấn đây ạ.
+  es: Hola, tío, soy Minh, el hijo de Tuấn.
+- Sao lâu thế mới về thăm bà? — Dạ, dạo này cháu bận quá ạ.
+  es: ¿Cómo has tardado tanto en venir a ver a la abuela? — Es que últimamente estoy muy liado.
+- Bố mẹ cháu gửi lời hỏi thăm ông bà ạ.
+  es: Mis padres os mandan recuerdos.
+- Thôi, ông cúp máy nhé, cháu đi ngủ sớm đi.
+  es: Bueno, cuelgo; acuéstate pronto.
+- Lần đầu cô ấy quên việc chính, lần thứ hai thì người nghe đã biết từ trước.
+  es: La primera vez se le olvidó lo principal; la segunda, quien escuchaba ya lo sabía de antes.
+
+ex2:
+- Bố mẹ cháu gửi lời hỏi [thăm] ông bà ạ.
+  es: Mis padres os mandan recuerdos.
+- Ông bà nhớ giữ [ấm] ạ.
+  es: Abrigaos bien.
+- Ông bà giữ [gìn] sức khỏe ạ.
+  es: Cuidaos mucho.
+- Gọi điện lâu tốn [tiền].
+  es: Hablar mucho por teléfono cuesta dinero.
+- Lần này chuông chưa đổ hết một hồi, ông [đã] nhấc máy.
+  es: Esta vez, antes de que termine de sonar el primer tono, el abuelo ya ha contestado.
+
+tasks:
+- Hà: A lô, cháu chào chú ạ. Cho cháu hỏi có phải số của chủ nhà cho thuê phòng ở ngõ mười lăm không ạ? Chủ nhà: Đúng rồi. Ai đấy? Hà: Dạ, cháu tên là Hà, cháu thấy số của chú trên tấm biển ở đầu ngõ. Cháu muốn hỏi phòng tầng hai còn trống không ạ? Chủ nhà: Còn. Ba triệu rưỡi một tháng, chưa kể điện nước. Hà: Dạ, ba triệu rưỡi, chưa kể điện nước ạ. Thế chiều mai khoảng năm giờ cháu qua xem phòng có được không ạ? Chủ nhà: Được, đến thì gọi chú. Hà: Dạ vâng, năm giờ chiều mai cháu đến ạ. Cháu cảm ơn chú, xin lỗi đã làm phiền chú buổi tối. Cháu chào chú ạ.
+  task.es: Escribe en vietnamita la llamada de Hà a un desconocido (unas 100–130 palabras): un señor mayor que alquila una habitación y cuyo número ella ha visto en un cartel. Que se note todo lo que cambia frente a la llamada al abuelo.
+  rubric.es: El saludo y la presentación van en la primera frase y el motivo enseguida, sin preguntas por la salud ni la cena; el trato es el de una joven con un desconocido mayor (chú / cháu, dạ, ạ, cho cháu hỏi); los datos importantes (precio, hora) se repiten para confirmarlos; el cierre agradece, se disculpa por la molestia y saluda; la llamada la cierra quien llama, no el mayor.

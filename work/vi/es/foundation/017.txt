@@ -1,0 +1,61 @@
+course: vi
+stage: foundation
+bases: es
+
+== 17 A1
+numeral: Bài thứ mười bảy
+title: Bây giờ là mấy giờ?
+title.es: ¿Qué hora es?
+
+dialogue:
+- Bây giờ là mấy giờ?
+  es: ¿Qué hora es? (ahora es cuántas hora)
+- Tám giờ kém mười.
+  es: Las ocho menos diez. (ocho hora menos diez)
+- Cửa hàng mở lúc mấy giờ?
+  es: ¿A qué hora abre la tienda? (tienda abrir a cuántas hora)
+- Lúc tám giờ.
+  es: A las ocho. (a ocho hora)
+- Vậy còn mười phút.
+  es: Entonces quedan diez minutos. (así aún diez minuto)
+- Đồng hồ anh chậm!
+  es: ¡Tu reloj va atrasado! (reloj hermano mayor lento)
+- Bây giờ là tám giờ mười.
+  es: Ahora son las ocho y diez. (ahora es ocho hora diez)
+- Cửa hàng mở rồi!
+  es: ¡La tienda ya está abierta! (tienda abrir ya)
+
+notes.es:
+1. Bây giờ: ahora. Mấy giờ?: ¿qué hora? Bây giờ là mấy giờ? = ¿qué hora es? Giờ: hora.
+2. En el norte, «menos» se dice kém: tám giờ kém mười = las ocho menos diez. «Y media» es rưỡi: tám giờ rưỡi = las ocho y media. Los minutos van detrás: tám giờ mười = las ocho y diez. Phút (minuto) lo viste en la lección 10.
+3. Cửa hàng: tienda / comercio. Mở: abrir. Lúc + hora: a (tal hora). Cửa hàng mở lúc mấy giờ? = ¿a qué hora abre la tienda? Lúc tám giờ = a las ocho.
+4. Vậy: entonces / así que. Còn + tiempo: todavía quedan… Vậy còn mười phút = entonces quedan diez minutos.
+5. Đồng hồ: reloj. Chậm: lento / atrasado. Đồng hồ anh chậm = tu reloj va atrasado. (Nhanh, lección 11, era «rápido»; aquí chậm es lo contrario en el reloj.)
+6. Rồi después del verbo: ya (lo viste en la secuencia đi thẳng, rồi rẽ trái de la lección 10; aquí cierra la acción: mở rồi = ya ha abierto). El giro: creía que faltaban diez minutos… y la tienda ya está abierta.
+
+ex1:
+- Bây giờ là chín giờ rưỡi.
+  es: Ahora son las nueve y media.
+- Cửa hàng mở lúc bảy giờ.
+  es: La tienda abre a las siete.
+- Đồng hồ tôi chậm năm phút.
+  es: Mi reloj atrasa cinco minutos.
+- Vậy còn hai mươi phút.
+  es: Entonces quedan veinte minutos.
+- Cửa hàng mở lúc tám giờ kém mười.
+  es: La tienda abre a las ocho menos diez.
+
+ex2:
+- Bây giờ là [mấy] [giờ]?
+  es: ¿Qué hora es?
+- Tám giờ [kém] mười.
+  es: Las ocho menos diez.
+- Cửa hàng [mở] lúc mấy giờ?
+  es: ¿A qué hora abre la tienda?
+- [Lúc] tám giờ. Vậy [còn] mười phút.
+  es: A las ocho. Entonces quedan diez minutos.
+- Đồng hồ anh [chậm]!
+  es: ¡Tu reloj va atrasado!
+
+culture.es:
+En Hanói muchas tiendas y quán abren temprano (hacia las siete o las ocho) y a mediodía cierran un rato para comer. Por la tarde vuelven a abrir. Si llegas a las ocho menos diez a una tienda que abre a las ocho, a veces el dueño ya está dentro… y tu reloj, no.

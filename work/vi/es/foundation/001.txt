@@ -1,0 +1,62 @@
+course: vi
+stage: foundation
+bases: es
+
+== 1 A1
+numeral: Bài thứ nhất
+numeral.pron.es: bai→ thư↑ ñơt↑
+title: Cô tìm ai?
+title.es: ¿A quién busca usted?
+
+dialogue:
+- Chào ông!
+  es: ¡Buenos días, señor! (saludar señor)
+  pron.es: chau→ ong→!
+- Chào cô!
+  es: ¡Buenos días, señorita! (saludar señorita)
+  pron.es: chau→ co→!
+- Cô tìm ai?
+  es: ¿A quién busca usted? (señorita buscar quién)
+  pron.es: co→ tim→ ai→?
+- Tôi tìm ông Nam.
+  es: Busco al señor Nam. (yo buscar señor Nam)
+  pron.es: toi→ tim→ ong→ nam→.
+- Mời cô vào!
+  es: ¡Pase, señorita! (invitar señorita entrar)
+  pron.es: mơi→ co→ vau→!
+
+sounds.es:
+1. Cada sílaba vietnamita lleva un tono. Aquí solo hay dos, y los dos se marcan con la flecha →: el tono ngang (cô, ông, tôi, ai, Nam) suena medio-alto y llano, en la fila de arriba; el tono huyền (chào, tìm, mời, vào) es bajo y desciende despacio, en la fila de abajo. La flecha es la misma; la fila te dice cuál es.
+2. ch se dice como en «chico»: chào → chau→. La ô de cô y tôi es una o cerrada, como la o española: co→, toi→. No abras la boca como en «perro».
+
+notes.es:
+1. Chào: saludar. Es el saludo de todos los días, a cualquier hora. Va seguido del título de parentesco de la persona a la que hablas: chào ông, chào cô. No hay un «tú» y un «usted» como en español: eliges la palabra según la edad y el sexo.
+2. Ông: abuelo, y también «usted» o «señor» cuando hablas con un hombre mayor. Cô: tía (hermana menor del padre), y también «usted» o «señorita» con una mujer joven o de edad intermedia. Aquí el hombre mayor dice cô a la visitante, y ella le dice ông. Lo veremos otra vez en casi todas las lecciones.
+3. Tôi: yo. No cambia nunca: no hay conjugación. La frase Tôi tìm ông Nam es literalmente «yo buscar señor Nam».
+4. Ai: quién. En vietnamita la palabra interrogativa ocupa el lugar de la respuesta: Cô tìm ai? (señorita buscar quién), no se cambia el orden de las palabras. Lo veremos más adelante con gì, đâu y nào.
+5. Mời cô vào: invitar a entrar. Mời es «invitar / por favor (haga…)» y vào es «entrar». Es la fórmula de cortesía para hacer pasar a alguien.
+
+ex1:
+- Chào ông!
+  es: ¡Buenos días, señor!
+- Chào cô!
+  es: ¡Buenos días, señorita!
+- Cô tìm ai?
+  es: ¿A quién busca usted?
+- Tôi tìm ông Nam.
+  es: Busco al señor Nam.
+- Mời cô vào!
+  es: ¡Pase, señorita!
+
+ex2:
+- [Chào] ông!
+  es: ¡Buenos días, señor!
+- Cô [tìm] [ai]?
+  es: ¿A quién busca usted?
+- [Tôi] tìm ông Nam.
+  es: Busco al señor Nam.
+- Mời cô [vào]!
+  es: ¡Pase, señorita!
+
+culture.es:
+En Vietnam no se saluda con un «tú» o un «usted» fijo: se elige un título de parentesco según la edad y el sexo de la otra persona. Ông es para un hombre mayor, cô para una mujer más joven o de edad media, bà para una mujer mayor (la verás pronto). Antes del nombre propio suele ir ese título: ông Nam es «el señor Nam», no solo «Nam». En la puerta de una nhà ống (casa estrecha del casco antiguo de Hanói) es normal oír exactamente este intercambio: chào ông, chào cô, y luego mời vào.

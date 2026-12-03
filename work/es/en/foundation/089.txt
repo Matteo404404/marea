@@ -1,0 +1,97 @@
+course: es
+stage: foundation
+bases: en
+
+== 89 B2
+numeral: Lección ochenta y nueve
+numeral.pron.en: lék*cion* o*tchén*ta i *noué*bé
+title: Una carta de reclamación
+title.en: A letter of complaint
+
+dialogue:
+- Estimados señores:
+  en: Dear Sirs:
+  pron.en: éssti*ma*doss sé*gno*réss
+- Les escribo para presentar una reclamación por la pérdida de mi maleta.
+  en: I am writing to make a complaint about the loss of my suitcase.
+  pron.en: … éss*cri*bo … réclama*cion* … *pér*dida … ma*lé*ta
+- El tres de mayo facturé la maleta en el aeropuerto de Barajas, en el vuelo de Madrid a Roma.
+  en: On the third of May I checked my suitcase in at Barajas airport, on the flight from Madrid to Rome.
+  pron.en: … *ma*yo factou*ré* … aéro*pouér*to … ba*ra*Hass … *boué*lo … *ro*ma
+- Al llegar a Roma, la maleta no estaba en la cinta.
+  en: When I arrived in Rome, the suitcase was not on the carousel.
+  pron.en: … *cin*ta
+- Pregunté en el mostrador, y me dijeron que no sabían nada.
+  en: I asked at the desk, and they told me they knew nothing.
+  pron.en: prégoun*té* … mosstra*dor* … di*Hé*ron … sa*bi*an …
+- Mi vecino, que viajó en el mismo vuelo que yo, recogió la suya enseguida.
+  en: My neighbour, who was on the same flight as me, collected his straight away.
+  pron.en: … bia*Ho* … réco*Hio* … *sou*ya énssé*gui*da
+- Adjunto copia del billete y del resguardo de la maleta.
+  en: I enclose a copy of the ticket and of the baggage receipt.
+  pron.en: ad*Houn*to *co*pia … réss*gouar*do …
+- La maleta es azul, igual que la de mi vecino, con dos ruedas y una etiqueta con mi nombre.
+  en: The suitcase is blue, like my neighbour's, with two wheels and a label with my name.
+  pron.en: … a*çoul* … *roué*dass … éti*ké*ta …
+- Dentro hay ropa, documentos y regalos para mi familia.
+  en: Inside there are clothes, documents and presents for my family.
+  pron.en: *dén*tro … *ro*pa docou*mén*toss … ré*ga*loss …
+- Ustedes me dijeron que la encontrarían en dos días, pero no lo han hecho.
+  en: You told me you would find it within two days, but you have not done so.
+  pron.en: ouss*té*déss … éncontra*ri*an …
+- Llevo tres semanas sin ropa limpia.
+  en: I have been without clean clothes for three weeks.
+  pron.en: … sé*ma*nass … *lim*pia
+- Les ruego que investiguen el caso lo antes posible.
+  en: I ask you to investigate the case as soon as possible.
+  pron.en: … *roué*go … inbéss*ti*guén … *ca*sso …
+- Les ruego que me devuelvan la maleta o que me paguen una indemnización.
+  en: I ask you to return my suitcase or to pay me compensation.
+  pron.en: … dé*bouél*ban … *pa*guén … indémniça*cion*
+- Si no recibo respuesta en quince días, presentaré una hoja de reclamaciones oficial.
+  en: If I do not get a reply within fifteen days, I will file an official complaint form.
+  pron.en: … ré*ci*bo réss*pouéss*ta … préssénta*ré* … *o*Ha … réclama*cio*néss …
+- Gracias por su atención. Quedo a la espera de su respuesta.
+  en: Thank you for your attention. I look forward to your reply.
+  pron.en: … atén*cion* *ké*do …
+- Atentamente,
+  en: Yours faithfully,
+  pron.en: a*tén*ta-*mén*té
+- Posdata: mi vecino acaba de traerme la maleta. Se había llevado la mía.
+  en: P.S.: My neighbour has just brought me the suitcase. He had taken mine.
+  pron.en: poss*da*ta … a*ca*ba …
+
+notes.en:
+1. Les escribo (line 2): the letter is written to a company, and a company is addressed as ustedes. The pronoun is les, "to you", and the verb takes the third person plural, as usted does in lesson 2. The greeting Estimados señores is "Dear Sirs".
+2. Les ruego que investiguen (line 12): ruego que means "I ask you to", and the verb after que is in the subjunctive, because what is asked has not yet happened. The same is true of devuelvan and paguen (line 13).
+3. Si no recibo, presentaré (line 14): the si clause takes the present, and the future goes in the main clause, as in lesson 44. Spanish never puts a future after si.
+4. Facturé (line 3) is the verb facturar, "to check in" a bag. The preterite is used because it is a single event on a day that is over.
+5. Quedo a la espera de su respuesta (line 15) is a set phrase for the end of a formal letter: "I look forward to your reply", with the literal sense "I remain at the wait for your answer".
+6. Atentamente is the usual close of a formal letter, and in British English it is "Yours faithfully". The posdata, often written P.D., is the postscript, written after the signature.
+
+culture.en:
+In Spain, businesses that serve the public must keep an official complaints form, the hoja de reclamaciones, and give it to a customer who asks for one. A formal letter like this one is put in writing, so that the company has a record of the complaint.
+
+ex1:
+- Les escribo para presentar una reclamación.
+  en: I am writing to make a complaint.
+- Les ruego que me devuelvan la maleta.
+  en: I ask you to return my suitcase.
+- Quedo a la espera de su respuesta.
+  en: I look forward to your reply.
+- Facturé la maleta en Barajas.
+  en: I checked my suitcase in at Barajas.
+- Si no recibo respuesta, presentaré una reclamación.
+  en: If I do not get a reply, I will make a complaint.
+
+ex2:
+- Les [escribo] para presentar una reclamación.
+  en: I am writing to make a complaint.
+- Les ruego que me [devuelvan] la maleta.
+  en: I ask you to return my suitcase.
+- Les ruego que [investiguen] el caso.
+  en: I ask you to investigate the case.
+- Quedo a la [espera] de su respuesta.
+  en: I look forward to your reply.
+- [Atentamente],
+  en: Yours faithfully,

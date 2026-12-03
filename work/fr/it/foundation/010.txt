@@ -1,0 +1,112 @@
+course: fr
+stage: foundation
+bases: es it
+
+== 10 A1
+numeral: Dixième leçon
+numeral.pron.es: di*zyèm* lë*soⁿ*
+numeral.pron.it: di*zyèm* lë*ssoⁿ*
+title: C'est mon frère
+title.es: Es mi hermano
+title.it: È mio fratello
+
+voices: f m f m f m
+dialogue:
+- C'est qui, le grand monsieur ?
+  es: ¿Quién es el señor alto?
+  pron.es: sè ki, lë graⁿ më*syø*?
+  it: Chi è il signore alto?
+  pron.it: sè ki, lë graⁿ më*ssyø*?
+- C'est mon frère.
+  es: Es mi hermano.
+  pron.es: sè moⁿ frè‣r.
+  it: È mio fratello.
+  pron.it: sè moⁿ frè‣r.
+- Et la dame à côté ?
+  es: ¿Y la señora de al lado?
+  pron.es: e la dam a ko*te*?
+  it: E la signora accanto?
+  pron.it: e la dam a ko*te*?
+- C'est sa femme. Ce sont ses enfants. Mes neveux.
+  es: Es su mujer. Son sus hijos. Son mis sobrinos.
+  pron.es: sè sa fam. së soⁿ sez‿aⁿ*faⁿ*. me në*vø*.
+  it: È sua moglie. Sono i suoi figli. Sono i miei nipoti.
+  pron.it: sè sa fam. së soⁿ sez‿aⁿ*faⁿ*. me në*vø*.
+- Et le petit chien ?
+  es: ¿Y el perrito?
+  pron.es: e lë pë*ti* shyèⁿ?
+  it: E il cagnolino?
+  pron.it: e lë pë*ti* sciyèⁿ?
+- Le chien ? Il n'est pas à nous... Il aime le gâteau.
+  es: ¿El perro? No es nuestro... Le gusta el pastel.
+  pron.es: lë shyèⁿ? il nè paz‿a nu... il èm lë ga*to*.
+  it: Il cane? Non è nostro... Gli piace la torta.
+  pron.it: lë sciyèⁿ? il nè paz‿a nu... il èm lë ga*to*.
+
+sounds.es:
+1. Femme se dice fam: la e final no suena, y la doble m se dice como una sola m.
+2. Chien se dice shyèⁿ: la ch suena sh, y ien se lee yèⁿ, con la vocal nasal.
+3. Ses enfants se dice sez‿aⁿ*faⁿ*: la s de ses suena z delante de vocal, como en la liaison de la lección 2.
+
+sounds.it:
+1. Femme si dice fam: la e finale non si sente, e la doppia m si dice come una m sola.
+2. Chien si dice sciyèⁿ: la ch suona sc, come in «sciarpa», e ien si legge yèⁿ, con la vocale nasale.
+3. Ses enfants si dice sez‿aⁿ*faⁿ*: la s di ses suona z davanti a vocale, come nella liaison della lezione 2.
+
+notes.es:
+1. Grand: «alto», referido a una persona. Va delante del nombre: le grand monsieur. Su femenino es grande, y ahí la d sí suena: grand se dice graⁿ, grande se dice graⁿd.
+2. Mon frère: «mi hermano». Mon, ma, mes concuerdan con lo poseído (frère es masculino), no con el dueño, como su en español; el francés lo marca además en el género: sa femme, son frère, ses enfants. Lo verás completo en la lección 14.
+3. C'est qui ? es la forma hablada de «¿quién es?», la que se oye en la calle. La respuesta llega con c'est: c'est mon frère, «es mi hermano».
+4. Ce sont ses enfants: «son sus hijos». Ce sont es el plural de c'est: c'est se usa para uno, ce sont para varios.
+5. La femme: «la mujer» y también «la esposa». Por eso C'est sa femme se dice «es su mujer» en español, sin cambiar nada.
+6. Il n'est pas à nous: «no es nuestro». Ne ... pas van alrededor del verbo, y à nous es «nuestro»: à + pronombre sirve para decir de quién es algo.
+7. Il aime le gâteau: «le gusta el pastel». Aimer va con el artículo, como en la lección 5, en Vous aimez la France ?: il aime le gâteau.
+
+notes.it:
+1. Grand: «alto», riferito a una persona, e sta davanti al nome: le grand monsieur, il signore alto. Il femminile è grande, e la d si sente: grand si dice graⁿ, grande si dice graⁿd. In italiano grande non cambia tra maschile e femminile: qui sì.
+2. Mon frère: «mio fratello». Mon, ma, mes concordano con la cosa posseduta, non con il padrone, come suo e sua in italiano; il francese lo marca anche nel genere: sa femme, son frère, ses enfants. Il possessivo non vuole mai l'articolo: mon frère è «mio fratello», e con un parente al singolare anche l'italiano non lo mette; con il plurale sì: mes frères sono «i miei fratelli». Lo vedrai completo nella lezione 14.
+3. C'est qui ?: è la forma parlata di «chi è?», quella che si sente per strada. La risposta comincia con c'est: c'est mon frère, «è mio fratello».
+4. Ce sont ses enfants: «sono i suoi figli». Ce sont è il plurale di c'est, come in italiano è / sono: c'est per uno, ce sont per più.
+5. La femme: «la donna» e anche «la moglie»; in italiano sono due parole, qui il contesto decide. Per questo c'est sa femme è «è sua moglie».
+6. Il n'est pas à nous: «non è nostro». Ne ... pas: due parole intorno al verbo, dove l'italiano ha solo non. À nous dice di chi è qualcosa: il francese dice «è a noi», e in italiano basta il possessivo: è nostro.
+7. Il aime le gâteau: «gli piace la torta». Aimer vuole l'articolo, come nella lezione 5 (Vous aimez la France ?). In francese chi prova il piacere è il soggetto: il aime, «lui ama». In italiano è la cosa piaciuta a fare da soggetto: gli piace la torta.
+
+ex1:
+- Le grand monsieur, là-bas ?
+  es: ¿El señor alto, allí?
+  it: Il signore alto, laggiù?
+- Il est à moi.
+  es: Es mío.
+  it: È mio.
+- Le petit chien est à nous.
+  es: El perrito es nuestro.
+  it: Il cagnolino è nostro.
+- Mes neveux sont là-bas.
+  es: Mis sobrinos están allí.
+  it: I miei nipoti sono laggiù.
+- Il aime le café.
+  es: Le gusta el café.
+  it: Gli piace il caffè.
+
+ex2:
+- Ce sont [mes] enfants.
+  es: Son mis hijos.
+  it: Sono i miei figli.
+- C'est [mon] chien ?
+  es: ¿Es mi perro?
+  it: È il mio cane?
+- Ce n'est pas [à] moi.
+  es: No es mío.
+  it: Non è mio.
+- Il [aime] le pain.
+  es: Le gusta el pan.
+  it: Gli piace il pane.
+- Le chien est [à] côté.
+  es: El perro está al lado.
+  it: Il cane è accanto.
+
+culture.es:
+En Francia, una boda empieza casi siempre en la mairie, el ayuntamiento, ante el alcalde o su representante: es la única ceremonia que tiene efecto legal. La celebración religiosa, si la hay, puede venir después.
+
+culture.it:
+In Francia il matrimonio inizia quasi sempre alla mairie, il municipio, davanti al sindaco o a un suo rappresentante: è l'unica cerimonia con valore legale. La cerimonia religiosa, se c'è, può venire dopo. Da noi il matrimonio in chiesa può avere effetti civili, se viene trascritto.

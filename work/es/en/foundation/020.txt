@@ -1,0 +1,81 @@
+course: es
+stage: foundation
+bases: en
+
+== 20 A1
+numeral: Lección veinte
+numeral.pron.en: lék*cion* *béïn*té
+title: Me duele la cabeza
+title.en: I've got a headache
+
+dialogue:
+- Buenos días, doctora.
+  en: Good morning, Doctor.
+  pron.en: *boué*noss *di*ass, doc*to*ra.
+- Buenos días. ¿Qué le pasa?
+  en: Good morning. What's the matter?
+  pron.en: *boué*noss *di*ass. ¿ké lé *pa*ssa?
+- Me duele la cabeza y me duele la garganta.
+  en: My head hurts, and my throat hurts.
+  pron.en: mé *doué*lé la ca*bé*ça i mé *doué*lé la gar*gan*ta.
+- ¿Tiene fiebre?
+  en: Have you got a temperature?
+  pron.en: ¿*tié*né *fié*bré?
+- Un poco. Y estoy muy constipado.
+  en: A little. And I've got a bad cold.
+  pron.en: oun *po*co. i éss*toï* moui conssti*pa*do.
+- Es un resfriado. Tiene que descansar y beber mucha agua.
+  en: It's a cold. You have to rest and drink lots of water.
+  pron.en: éss oun réss*fria*do. *tié*né ké désscan*ssar* i bé*bér* *mou*tcha *a*goua.
+- ¿Puedo ir a trabajar?
+  en: Can I go to work?
+  pron.en: ¿*poué*do ir a traba*Har*?
+- ¿Quiere ir a trabajar?
+  en: Do you want to go to work?
+  pron.en: ¿*kié*ré ir a traba*Har*?
+- No.
+  en: No.
+  pron.en: no.
+- Entonces no puede.
+  en: Then you can't.
+  pron.en: én*ton*céss no *poué*dé.
+
+sounds.en:
+1. The g of garganta is the hard g of go: gar*gan*ta, and the stress falls on gan.
+2. The r at the start of resfriado is rolled, though it is written as one r: réss*fria*do.
+
+notes.en:
+1. Me duele la cabeza: doler works like gustar, so the thing that hurts is the subject, "the head hurts me". With a plural it is me duelen, as in me duelen los pies.
+2. The part of the body takes el or la, not "my": me duele la cabeza, "my head hurts". Spanish does not need the "my" for the body.
+3. ¿Qué le pasa?: with usted, le means "you", and pasar is "happen": "what is happening to you?", which in English is "what's the matter?".
+4. Tener fiebre: tener, "to have", is used for fever, as it is for age in lesson 13.
+5. Tiene que descansar: tener que with an infinitive is "have to", as in lesson 9, where tengo que estar meant "I have to be".
+6. Constipado means "with a cold". The English word "constipated" is estreñido, a false friend to avoid.
+7. El agua: agua is a feminine word, but it takes el in the singular, because the a is stressed. The adjective stays feminine, so it is mucha agua.
+
+culture.en:
+In Spain the family doctor is the médico de cabecera, and you see them at the centro de salud, the local health centre.
+
+ex1:
+- No me duele nada.
+  en: Nothing hurts.
+- No tengo fiebre.
+  en: I haven't got a temperature.
+- Tengo que descansar.
+  en: I have to rest.
+- Puedo beber agua.
+  en: I can drink water.
+- No puedo ir hoy.
+  en: I can't go today.
+
+ex2:
+- ¿Te [duele] la cabeza?
+  en: Does your head hurt?
+- ¿Qué le [pasa]?
+  en: What's the matter?
+- Es un [resfriado].
+  en: It's a cold.
+- Tiene que [descansar].
+  en: You have to rest.
+- ¿Tiene [fiebre]?
+  en: Have you got a temperature?

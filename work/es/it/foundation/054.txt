@@ -1,0 +1,127 @@
+course: es
+stage: foundation
+bases: en it
+
+== 54 B1
+numeral: Lección cincuenta y cuatro
+numeral.pron.en: lék*cion* cin*couén*ta i *coua*tro
+numeral.pron.it: lek*θion* θin*cuen*ta i *cua*tro
+title: No creo que ganen
+title.en: I don't think they'll win
+title.it: Non credo che vincano
+
+voices: m f m f m f m f m f m f
+dialogue:
+- Creo que ganará el Atleti.
+  en: I think Atleti will win.
+  pron.en: *cré*o … gana*ra* … at*lé*ti
+  it: Credo che vincerà l'Atleti.
+  pron.it: *cre*o … gana*ra* … at*le*ti
+- Pues yo no creo que gane. Ya perdió el primer partido.
+  en: Well, I don't think they'll win. They already lost their first match.
+  pron.en: … *ga*né … pér*dio* … pri*mér* …
+  it: Beh, io non credo che vinca. Ha già perso la prima partita.
+  pron.it: … *ga*ne … per*dio* … pri*mer* …
+- Es posible que llueva y el campo esté mal. Eso puede dar problemas.
+  en: It may rain, and the pitch may be bad. (It is possible that it rains and the pitch is bad.) That could cause problems. (That can give problems.)
+  pron.en: … po*ssi*blé … *youé*ba … *cam*po éss*té* … dar pro*blé*mass
+  it: È possibile che piova e che il campo sia in cattive condizioni. Questo può dare problemi.
+  pron.it: … po*ssi*ble … *gliue*ba … *cam*po es*te* … dar pro*ble*mas
+- Puede que llueva, pero el Madrid va a ganar.
+  en: It may rain, but Madrid are going to win. (It can be that it rains…)
+  pron.en: … ga*nar*
+  it: Può darsi che piova, ma il Madrid vincerà.
+  pron.it: … ga*nar*
+- Quizás. ¿Apostamos una cena? ¿Trato hecho?
+  en: Maybe. Shall we bet a dinner? Deal? (Deal done?)
+  pron.en: ki*çass* aposs*ta*moss … *tra*to *é*tcho
+  it: Forse. Scommettiamo una cena? Affare fatto?
+  pron.it: chi*θas* apos*ta*mos … *tra*to *e*cio
+- Vale. Si gana el Madrid, me invitas tú, y yo elijo el sitio.
+  en: Okay. If Madrid win, you're buying me dinner. (You invite me.) And I choose the place.
+  pron.en: … *ga*na … in*bi*tass … é*li*Ho … *si*tio
+  it: Va bene. Se vince il Madrid, mi inviti tu, e io scelgo il posto.
+  pron.it: … *ga*na … in*bi*tas … e*li*χo … *si*tio
+- Y si gana el Atleti, me invitas tú a mí.
+  en: And if Atleti win, you buy me dinner. (You invite me.)
+  it: E se vince l'Atleti, mi inviti tu.
+- ¿Y si empatan?
+  en: And if they draw?
+  pron.en: … ém*pa*tan
+  it: E se pareggiano?
+  pron.it: … em*pa*tan
+- No creo que empaten. Siempre gana alguien.
+  en: I don't think they'll draw. (I don't believe that they draw.) Somebody always wins.
+  pron.en: … ém*pa*tén …
+  it: Non credo che pareggino. Vince sempre qualcuno.
+  pron.it: … em*pa*ten …
+- ¡Uno a uno! Empate.
+  en: One-all! A draw.
+  pron.en: … ém*pa*té
+  it: Uno a uno! Pareggio.
+  pron.it: … em*pa*te
+- Pues pagas tú, que dijiste que ganaba el Madrid.
+  en: Then you pay, since you said Madrid would win.
+  pron.en: … *pa*gass … ga*na*ba …
+  it: Allora paghi tu, che hai detto che vinceva il Madrid.
+  pron.it: … *pa*gas … ga*na*ba …
+- No, paga tú, que dijiste que ganaba el Atleti.
+  en: No, you pay, since you said Atleti would win.
+  it: No, paghi tu, che hai detto che vinceva l'Atleti.
+
+notes.en:
+1. Creo que ganará el Atleti: creo que is followed by the indicative, the normal form after "I think", and ganará is the future from lesson 43.
+2. No creo que gane: after no creo que, Spanish uses the subjunctive, gane, where English keeps "they'll win" in the future. It is the same -ar ending as in lesson 51.
+3. Es posible que and puede que both take the subjunctive, llueva, because the rain is not yet certain. Llueva is the subjunctive of llover, and it has the same stem change as llueve, "it rains".
+4. Empatar is "to draw", said of a match; the noun is empate, the draw itself.
+5. Quizás means "maybe". It can stand alone, as here, or come before a verb in the subjunctive, as in quizás ganen.
+6. Dijiste que ganaba el Madrid reports what was said earlier, with the imperfect ganaba, which we met in lesson 36.
+
+notes.it:
+1. Creo que ganará el Atleti: dopo creo que lo spagnolo usa l'indicativo, il modo normale dopo «credo», e ganará è il futuro della lezione 43. In italiano è lo stesso: credo che vincerà. L'Atleti è il nome familiare dell'Atlético de Madrid.
+2. No creo que gane: dopo no creo que lo spagnolo usa il congiuntivo, gane, come in italiano: non credo che vinca. Gane è il congiuntivo di ganar, con la stessa -e della lezione 51.
+3. Es posible que e puede que vogliono il congiuntivo, llueva, perché la pioggia non è ancora sicura. In italiano è lo stesso: è possibile che piova, può darsi che piova. Llueva è il congiuntivo di llover e ha lo stesso cambio di radice di llueve, «piove».
+4. Empatar vuol dire «pareggiare», detto di una partita; il nome è empate, il pareggio stesso. In italiano pareggio è la stessa idea.
+5. Quizás vuol dire «forse». Sta da solo, come qui, oppure davanti a un verbo al congiuntivo, come in quizás ganen. In italiano forse fa lo stesso: forse piova.
+6. Dijiste que ganaba el Madrid riporta ciò che è stato detto prima, con l'imperfetto ganaba, già visto nella lezione 36. In italiano è lo stesso: hai detto che vinceva il Madrid.
+7. Partido qui è la partita. Attenzione: in spagnolo partido vuol dire anche il partito politico, mentre in italiano partito è il partito politico o il participio di «partire».
+
+culture.en:
+The Madrid derby is the match between Real Madrid and Atlético de Madrid, the two big clubs of the city.
+
+culture.it:
+Il derby di Madrid è la partita tra il Real Madrid e l'Atlético de Madrid, i due grandi club della città.
+
+ex1:
+- Creo que llueve.
+  en: I think it's raining.
+  it: Credo che piova.
+- No creo que llueva.
+  en: I don't think it'll rain.
+  it: Non credo che piova.
+- Puede que empaten.
+  en: They may draw.
+  it: Può darsi che pareggino.
+- Quizás llueva.
+  en: Perhaps it will rain.
+  it: Forse piova.
+- Apostamos un café.
+  en: We're betting a coffee.
+  it: Scommettiamo un caffè.
+
+ex2:
+- Creo que [ganará] el Madrid.
+  en: I think Madrid will win.
+  it: Credo che vincerà il Madrid.
+- No creo que [pierda] el Madrid.
+  en: I don't think Madrid will lose.
+  it: Non credo che perda il Madrid.
+- Es posible que [gane] el Atleti.
+  en: It's possible that Atleti will win.
+  it: È possibile che vinca l'Atleti.
+- Puede que [llueva] mañana.
+  en: It may rain tomorrow.
+  it: Può darsi che piova domani.
+- El partido es un [empate].
+  en: The match is a draw.
+  it: La partita è un pareggio.

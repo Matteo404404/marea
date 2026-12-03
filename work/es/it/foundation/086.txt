@@ -1,0 +1,112 @@
+course: es
+stage: foundation
+bases: en it
+
+== 86 B2
+numeral: Lección ochenta y seis
+numeral.pron.en: lék*cion* o*tchén*ta i séïss
+numeral.pron.it: lek*θion* o*cen*ta i seis
+title: Un momentito
+title.en: Just a moment
+title.it: Un momentino
+
+voices: m f m f m f m f m f m f
+dialogue:
+- Abuela, ¿me preparas un cafelito?
+  en: Grandma, could you make me a little coffee?
+  pron.en: … pré*pa*rass … café*li*to
+  it: Nonna, mi prepari un caffettino?
+  pron.it: … pre*pa*ras … cafe*li*to
+- Claro, cariño. Ahora mismo te lo preparo.
+  en: Of course, love. I'll make it for you right now.
+  pron.en: … pré*pa*ro
+  it: Certo, amore. Te lo preparo subito.
+  pron.it: … pre*pa*ro
+- Vale. Y mientras, me echo una siestecita en el sofá.
+  en: Fine. And meanwhile I'll have a little nap on the sofa. (... I throw myself a little nap ...)
+  pron.en: … *é*tcho … siéssté*ci*ta … so*fa*
+  it: Va bene. E intanto mi faccio un pisolino sul divano.
+  pron.it: … *e*cio … sieste*θi*ta …
+- Pues cuidado, que el sofá es muy duro.
+  en: Well, mind, the sofa is very hard.
+  pron.en: … coui*da*do … *dou*ro
+  it: Be', attenzione, che il divano è molto duro.
+  pron.it: … cui*da*do … *du*ro
+- No pasa nada. Es solo un ratito.
+  en: It's fine. It's only a little while.
+  pron.en: … ra*ti*to
+  it: Non fa niente. È solo un momentino.
+  pron.it: … rra*ti*to
+- Ahora mismito te traigo el café, cariño.
+  en: I'll bring you the coffee right away, love. (Right now-ish I bring you the coffee, ...)
+  pron.en: … miss*mi*to … *traï*go …
+  it: Adesso adesso ti porto il caffè, amore.
+  pron.it: … mis*mi*to … *trai*go …
+- Llevo media hora esperando, abuela.
+  en: I've been waiting for half an hour, Grandma. (I carry half an hour waiting, ...)
+  it: Aspetto da mezz'ora, nonna.
+- Ya lo sé, cariño. Ahora mismito.
+  en: I know, love. Right away.
+  it: Lo so già, amore. Adesso adesso.
+- ¿Ahora mismo, o ahora mismito?
+  en: Right now, or right now-ish?
+  it: Adesso, o adesso adesso?
+- Ahora mismito, que sí.
+  en: Right away, I said. (Right now-ish, that yes.)
+  it: Adesso adesso, ho detto!
+- ¿Y el café, entonces?
+  en: So what about the coffee?
+  it: E il caffè, allora?
+- Mañana mismito, cariño, que ya no queda café.
+  en: Tomorrow, love, there's no coffee left. (... that no longer remains coffee.)
+  it: Domani, amore, che il caffè è finito.
+
+notes.en:
+1. Cafelito (line 1) is a diminutive of café: the accent goes, and -elito is added. Ratito (line 5) comes from rato, "a while", and siestecita (line 3) from siesta. The -ito and -ita endings make a thing small, and they also make it friendly.
+2. Ahora mismo (line 2) is "right now". Mismito adds the diminutive to it, and it is said with affection, so the same phrase can sound warm or teasing, as the speaker chooses.
+3. Me echo una siestecita (line 3): echarse una siesta is "to have a nap". Echar is "to throw", and English uses "have" where Spanish uses it, as in echar una mano (lesson 87).
+4. Cuidado, que el sofá es muy duro (line 4): que here gives the reason, "because": "careful, the sofa's very hard". Spoken Spanish uses it this way all the time, as in que ya no queda café (line 12).
+5. Ya no queda café (line 12): quedar is "to be left": no queda café, "there's no coffee left".
+6. The augmentative works the other way. Sartén is "frying pan", and sartenazo is a blow with one. The full table of both endings comes in the revision lesson.
+
+notes.it:
+1. Cafelito (riga 1) è un diminutivo di café: l'accento scritto sparisce e si aggiunge -elito. In italiano il diminutivo è caffettino, con -ino. Ratito (riga 5) viene da rato, «un po' di tempo», e siestecita (riga 3) da siesta. Le desinenze -ito e -ita rendono piccola la cosa, e anche affettuosa, come -ino e -ina in italiano.
+2. Ahora mismo (riga 2) vuol dire «adesso», «proprio ora». Mismito aggiunge il diminutivo, e si dice con affetto: la stessa frase può suonare dolce o scherzosa, a seconda di chi parla. In italiano si ripete l'avverbio: adesso adesso.
+3. Me echo una siestecita (riga 3): echar vuol dire «buttare», ma echarse una siesta è «fare un pisolino». In italiano pisolino è un'altra parola, non un diminutivo di siesta, e qui il senso di «buttare» non c'è più.
+4. Cuidado, que el sofá es muy duro (riga 4): que introduce il motivo, come «perché»: «attenzione, il divano è molto duro». Lo spagnolo parlato lo usa così di continuo, come in que ya no queda café (riga 12). In italiano si dice che con lo stesso valore: attenzione, che il divano è molto duro.
+5. Ya no queda café (riga 12): quedar vuol dire «restare», «essere rimasto». No queda café è «non è rimasto caffè», cioè «il caffè è finito», che è la stessa cosa in italiano.
+6. L'accrescitivo fa il contrario del diminutivo: sartén è «padella», sartenazo è «colpo dato con la padella», con -azo. In italiano l'accrescitivo è -one: padellone. La tabella completa dei due suffissi viene nel ripasso della lezione 91.
+
+ex1:
+- Un cafelito, por favor.
+  en: A little coffee, please.
+  it: Un caffettino, per favore.
+- Me echo una siestecita.
+  en: I'm going to have a little nap.
+  it: Faccio un pisolino.
+- Mi hermano duerme un ratito en el sofá.
+  en: My brother sleeps for a little while on the sofa.
+  it: Mio fratello dorme un momentino sul divano.
+- Llevo dos horas esperando el autobús.
+  en: I've been waiting for the bus for two hours.
+  it: Aspetto l'autobus da due ore.
+- Ahora mismito llamo a mi hermano.
+  en: I'll call my brother right away.
+  it: Adesso adesso chiamo mio fratello.
+
+ex2:
+- Mi abuela me prepara un [cafelito] cada mañana.
+  en: My grandmother makes me a little coffee every morning.
+  it: Mia nonna mi prepara un caffettino ogni mattina.
+- Yo me echo una [siestecita] después de comer.
+  en: I have a little nap after lunch.
+  it: Io mi faccio un pisolino dopo pranzo.
+- Mi abuela duerme un [ratito] después de comer.
+  en: My grandmother sleeps for a little while after lunch.
+  it: Mia nonna dorme un momentino dopo pranzo.
+- Llevo tres días [hablando] del viaje.
+  en: I've been talking about the trip for three days.
+  it: Sto parlando del viaggio da tre giorni.
+- Ahora mismito te [lo] traigo.
+  en: I'll bring it to you right away.
+  it: Adesso adesso te lo porto.

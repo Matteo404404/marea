@@ -1,0 +1,117 @@
+course: vi
+stage: mastery
+bases: es
+
+== 75 C2
+numeral: Bài thứ bảy mươi lăm
+title: Phỏng vấn kiến trúc sư
+title.es: Entrevista con un arquitecto
+
+dialogue:
+- Kiến trúc sư Vũ Đình Thạch: «Chợ mới sẽ giữ được hồn cốt chợ cũ».
+  es: El arquitecto Vũ Đình Thạch: «El mercado nuevo conservará el alma del antiguo».
+- Sau ba năm xây dựng, chợ Sấu mới, năm tầng, mặt tiền bằng kính, dự kiến khánh thành vào tháng tới.
+  es: Tras tres años de obras, el nuevo mercado de la calle Sấu, de cinco plantas y fachada de cristal, se inaugurará previsiblemente el mes que viene.
+- Phóng viên Thu Trang của Ngõ Phố đã trò chuyện với kiến trúc sư Vũ Đình Thạch, người thiết kế công trình.
+  es: Thu Trang, periodista de Ngõ Phố, ha conversado con el arquitecto Vũ Đình Thạch, autor del proyecto.
+- PV: Thưa ông, công trình sắp hoàn thành; điều gì khiến ông hài lòng nhất?
+  es: P: Señor Thạch, la obra está a punto de terminarse; ¿qué es lo que más le satisface?
+- KTS Thạch: Tôi muốn trả lại cho phố một không gian giao thương văn minh, hiện đại, mà vẫn giữ được hồn cốt của chợ truyền thống.
+  es: R: He querido devolver a la calle un espacio comercial civilizado y moderno que conserve el alma del mercado tradicional.
+- PV: Hồn cốt ấy, cụ thể là gì, thưa ông?
+  es: P: Ese alma, en concreto, ¿qué es?
+- KTS Thạch: Nó là một cảm giác. Khi chị bước vào, chị sẽ cảm nhận được.
+  es: R: Es una sensación. Cuando usted entre, la sentirá.
+- PV: Chợ cũ có ba trăm mười hai hộ tiểu thương. Bao nhiêu hộ sẽ quay lại chợ mới?
+  es: P: El mercado antiguo tenía trescientos doce puestos familiares. ¿Cuántos volverán al nuevo?
+- KTS Thạch: Câu hỏi ấy thuộc thẩm quyền của chủ đầu tư và ban quản lý chợ. Tôi chỉ là người vẽ.
+  es: R: Esa pregunta es competencia del promotor y de la gerencia del mercado. Yo solo hago los planos.
+- PV: Nhưng chính ông vẽ sạp mới rộng hai mét vuông, trong khi sạp cũ rộng bốn mét vuông.
+  es: P: Pero es usted quien ha dibujado puestos nuevos de dos metros cuadrados, cuando los antiguos tenían cuatro.
+- KTS Thạch: Chúng tôi đã tối ưu hóa diện tích. Sạp nhỏ hơn, nhưng hiệu quả sử dụng cao hơn.
+  es: R: Hemos optimizado la superficie. El puesto es más pequeño, pero se aprovecha mejor.
+- PV: Tiểu thương nói tiền thuê sạp mới gấp ba lần sạp cũ. Điều đó có đúng không?
+  es: P: Los comerciantes dicen que el alquiler de un puesto nuevo triplica el del antiguo. ¿Es así?
+- KTS Thạch: Tôi không nắm con số cụ thể.
+  es: R: No tengo la cifra exacta.
+- PV: Mặt kính của chợ quay về hướng tây. Mùa hè, buổi chiều, trong chợ có nóng không?
+  es: P: La fachada de cristal da al oeste. En verano, por la tarde, ¿no hará calor dentro?
+- KTS Thạch: Chúng tôi đã tính đến. Hệ thống điều hòa trung tâm cơ bản đáp ứng được yêu cầu.
+  es: R: Lo hemos tenido en cuenta. El sistema de climatización central cumple en lo esencial con los requisitos.
+- PV: Còn hàng sấu trước cửa chợ thì sao, thưa ông?
+  es: P: ¿Y la hilera de sấu de delante del mercado?
+- KTS Thạch: À, câu hỏi rất hay.
+  es: R: Ah, muy buena pregunta.
+- KTS Thạch: Phương án cây xanh hiện đang được hoàn thiện.
+  es: R: La solución para el arbolado se está ultimando.
+- PV: Ông có hay đi chợ không?
+  es: P: ¿Usted va mucho al mercado?
+- KTS Thạch: Vợ tôi đi. Tôi thì đi siêu thị, tiện hơn.
+  es: R: Va mi mujer. Yo voy al supermercado, es más práctico.
+- PV: Có ý kiến cho rằng chợ mới đẹp, nhưng không dành cho những người đi chợ cũ.
+  es: P: Hay quien opina que el mercado nuevo es bonito, pero no está pensado para quienes iban al antiguo.
+- KTS Thạch: Tôi tôn trọng mọi ý kiến. Nhưng cái mới bao giờ cũng cần thời gian để được chấp nhận.
+  es: R: Respeto todas las opiniones. Pero lo nuevo siempre necesita tiempo para que lo acepten.
+- PV: Vậy có thể hiểu là đến giờ ông chưa biết bao nhiêu hộ sẽ quay lại, tiền thuê là bao nhiêu, và hàng sấu sẽ ra sao?
+  es: P: Entonces, ¿se puede entender que a día de hoy usted no sabe cuántos comerciantes volverán, cuánto costará el alquiler ni qué pasará con los sấu?
+- KTS Thạch: Chị đừng viết thế. Chị cứ viết là mọi việc đang được tính toán.
+  es: R: No escriba eso. Ponga simplemente que todo se está estudiando.
+- PV: Câu cuối, thưa ông: nếu được thiết kế lại từ đầu, ông sẽ đổi điều gì?
+  es: P: Última pregunta: si pudiera volver a diseñarlo desde el principio, ¿qué cambiaría?
+- KTS Thạch: Tôi sẽ làm sạp rộng hơn một chút. Nhưng chị đừng ghi câu ấy.
+  es: R: Haría los puestos un poco más grandes. Pero eso no lo apunte.
+- PV: Xin cảm ơn ông. Bài sẽ được gửi để ông xem lại các câu trích dẫn trước khi đăng.
+  es: P: Muchas gracias. Le enviaremos el texto para que revise sus citas antes de publicarlo.
+- KTS Thạch: Cảm ơn chị. Chỗ nào tôi nói «đang được hoàn thiện», chị bỏ đi giúp tôi.
+  es: R: Gracias a usted. Donde dije «se está ultimando», quítelo, por favor.
+- Ghi chú của tòa soạn: ông Thạch đã đọc lại bài và đề nghị bỏ các câu «đang được hoàn thiện», «đang được tính toán» và câu về chiếc sạp.
+  es: Nota de la redacción: el señor Thạch releyó el texto y pidió suprimir las frases «se está ultimando», «se está estudiando» y la del tamaño del puesto.
+- Tòa soạn giữ nguyên, vì nếu bỏ những câu ấy, bài chỉ còn lại một câu trả lời rõ ràng: ông đi siêu thị.
+  es: La redacción las mantiene, porque sin ellas a la entrevista solo le quedaría una respuesta clara: él va al supermercado.
+
+notes.es:
+1. Kiến trúc sư Vũ Đình Thạch: «Chợ mới sẽ giữ được hồn cốt chợ cũ»: el titular de cita, con nombre, dos puntos y comillas (lección 72, nota 6). El periódico pone arriba la frase que la entrevista va a poner a prueba: las comillas dicen que la promesa es del arquitecto, no del diario.
+2. Dự kiến khánh thành vào tháng tới… đã trò chuyện với: la entradilla de la entrevista: qué obra, cuándo, quién habla. Dự kiến = previsto, la cautela de la noticia. Trò chuyện = conversar, más amable que phỏng vấn; el periódico presenta la entrevista como una charla, y la charla resultará una entrevista.
+3. Thưa ông… chị: el trato de una entrevista de prensa. La periodista, joven, trata al arquitecto de ông y añade thưa ông al abrir, al insistir (frases 6 y 16) y al cerrar: el respeto le permite insistir. Él la llama chị, la cortesía con una profesional más joven; em sonaría paternal en una entrevista publicada. En español, usted en las dos direcciones.
+4. Văn minh, hiện đại… hồn cốt: palabras grandes sin contenido medible. Hồn cốt, «alma y huesos», es la esencia, lo que hace que una cosa sea ella misma. La pregunta siguiente es la técnica básica de la entrevista: pedir lo concreto (cụ thể là gì).
+5. Nó là một cảm giác. Khi chị bước vào, chị sẽ cảm nhận được: primera evasiva: la respuesta traslada la prueba al futuro y a la sensación de quien pregunta. No se puede comprobar hoy, y no se puede discutir una sensación ajena.
+6. Thuộc thẩm quyền của chủ đầu tư… Tôi chỉ là người vẽ: segunda evasiva, desviar hacia otro responsable. Thẩm quyền = competencia, en el sentido administrativo. Tôi chỉ là người vẽ es modestia que sirve de salida. Chủ đầu tư es el promotor (lección 31, nota 9). La periodista contesta con un dato que sí es del arquitecto: la superficie del puesto.
+7. Tối ưu hóa diện tích… hiệu quả sử dụng cao hơn: eufemismo técnico. Tối ưu hóa, «optimizar», nombra una reducción a la mitad sin decir mitad; hiệu quả sử dụng es un rendimiento que nadie ha medido. Son palabras Hán Việt de informe, que suenan a ingeniería.
+8. Tôi không nắm con số cụ thể: no nắm = no tener a mano, no manejar. No es ni un sí ni un no: no niega el triple, que queda en pie en la pregunta, y el lector lo nota.
+9. Cơ bản đáp ứng được yêu cầu: cumple en lo esencial, la atenuación del informe anual (lección 40, nota 2). Cơ bản deja sitio a todo lo que no cumple sin nombrarlo, y yêu cầu, «los requisitos», no dice de quién.
+10. «À, câu hỏi rất hay.» … đang được hoàn thiện: elogiar la pregunta es ganar tiempo. Después viene la pasiva sin agente ni fecha: algo se está ultimando, no se sabe quién, no se sabe cuándo. El texto lo publica en dos líneas para que se oiga la pausa.
+11. Vợ tôi đi. Tôi thì đi siêu thị, tiện hơn: la única respuesta clara de la entrevista, y es personal. Thì marca el contraste (yo, en cambio). Sin querer, el arquitecto dice para quién no ha diseñado el mercado.
+12. Tôi tôn trọng mọi ý kiến. Nhưng…: fórmula que parece abrir y cierra: respetar todas las opiniones es no responder a ninguna. Cái mới bao giờ cũng cần thời gian convierte la crítica en simple costumbre que el tiempo corregirá.
+13. Vậy có thể hiểu là…?: la técnica de la reformulación. La periodista resume las evasivas en una frase clara y la devuelve: el entrevistado tiene que confirmarla o corregirla. Thạch no la corrige: pide que no se escriba, y eso también es una respuesta.
+14. Chị cứ viết là mọi việc đang được tính toán: cứ = sin más, simplemente: «usted ponga…». El entrevistado intenta dictar el texto, algo que una periodista anota, no obedece.
+15. Tôi sẽ làm sạp rộng hơn một chút. Nhưng chị đừng ghi câu ấy: la respuesta sincera llega con su propia retirada. Pedir que algo no se publique después de decirlo no lo convierte en confidencial: esa condición se pacta antes de hablar.
+16. Gửi để ông xem lại các câu trích dẫn… Tòa soạn giữ nguyên: en la prensa vietnamita es habitual que el entrevistado relea sus citas antes de publicarse, y que pida cambios. La redacción decide. El remate pone la cuenta a la vista: quitadas las evasivas y la frase del puesto, solo queda el supermercado.
+
+ex1:
+- Câu trả lời ấy không sai, chỉ là nó không trả lời câu hỏi.
+  es: Esa respuesta no es falsa; simplemente no responde a la pregunta.
+- Khi người được phỏng vấn nói «câu hỏi rất hay», phóng viên nên chờ thêm một nhịp.
+  es: Cuando el entrevistado dice «muy buena pregunta», el periodista debería esperar un momento más.
+- «Đang được hoàn thiện» là câu không có người làm, cũng không có ngày xong.
+  es: «Se está ultimando» es una frase sin nadie que lo haga y sin fecha de entrega.
+- Bà không nói mình phản đối; bà chỉ hỏi sạp mới có đủ chỗ cho cái ghế của bà không.
+  es: Ella no dice que esté en contra; solo pregunta si en el puesto nuevo cabe su taburete.
+- Vậy có thể hiểu là dự án chưa có phương án cho hàng cây, đúng không, thưa ông?
+  es: Entonces, ¿se puede entender que el proyecto aún no tiene solución para los árboles, señor?
+
+ex2:
+- Câu hỏi ấy thuộc thẩm [quyền] của chủ đầu tư.
+  es: Esa pregunta es competencia del promotor.
+- Chúng tôi đã tối ưu [hóa] diện tích.
+  es: Hemos optimizado la superficie.
+- Phương án cây xanh đang được hoàn [thiện].
+  es: La solución para el arbolado se está ultimando.
+- Tôi tôn trọng [mọi] ý kiến.
+  es: Respeto todas las opiniones.
+- Vậy có thể [hiểu] là ông chưa biết, thưa ông?
+  es: Entonces, ¿se puede entender que usted aún no lo sabe, señor?
+
+tasks:
+- Chợ Sấu mới: năm tầng kính, bao nhiêu hộ sẽ quay lại? Sau ba năm xây dựng, chợ Sấu mới, năm tầng, mặt tiền bằng kính, dự kiến khánh thành vào tháng tới. Kiến trúc sư Vũ Đình Thạch, người thiết kế công trình, cho biết ông muốn tạo «một không gian giao thương văn minh, hiện đại, mà vẫn giữ được hồn cốt của chợ truyền thống». Tuy vậy, nhiều câu hỏi của tiểu thương vẫn chưa có lời đáp. Theo bản vẽ, mỗi sạp mới rộng hai mét vuông, bằng một nửa sạp cũ. Theo phản ánh của tiểu thương, tiền thuê sạp mới gấp ba lần sạp cũ; ông Thạch nói ông không nắm con số cụ thể. Chợ cũ có 312 hộ kinh doanh, nhưng số hộ sẽ quay lại chưa được công bố; theo kiến trúc sư, việc này thuộc thẩm quyền của chủ đầu tư và ban quản lý chợ. Phương án cho hàng sấu trước cửa chợ, theo ông Thạch, đang được hoàn thiện. Về mặt kính hướng tây, ông cho biết hệ thống điều hòa trung tâm «cơ bản đáp ứng được yêu cầu». Ngõ Phố sẽ tiếp tục liên hệ với chủ đầu tư để làm rõ những nội dung trên.
+  task.es: Escribe en vietnamita el artículo (unas 180–220 palabras) que resulta de esta entrevista: un título, una entradilla y el cuerpo, en estilo indirecto, con dos o tres citas literales. Di con claridad qué preguntas quedaron sin respuesta, sin burlarte del entrevistado.
+  rubric.es: Los hechos son los de la entrevista, sin añadir ninguno; el título y la entradilla dicen lo esencial; las citas van entre comillas y el resto en estilo indirecto (cho biết, theo…); las preguntas sin respuesta se nombran sin adjetivos de juicio; el tono es neutro y el artículo termina con lo que el periódico hará después.

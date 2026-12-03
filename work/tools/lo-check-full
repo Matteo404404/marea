@@ -1,0 +1,3 @@
+#!/bin/sh
+# Checks lesson files with every rule, figured pronunciation included: lo-check-full <file>...
+exec "$(dirname "$0")/lo-bin-full" --check "$@"

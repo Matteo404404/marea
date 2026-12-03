@@ -1,0 +1,85 @@
+course: es
+stage: foundation
+bases: en
+
+== 80 B2
+numeral: Lección ochenta
+numeral.pron.en: lék*cion* o*tchén*ta
+title: Cuyo
+title.en: Whose
+
+dialogue:
+- Buenas noches. Leo el acta de la reunión anterior.
+  en: Good evening. I'll read the minutes of the last meeting.
+  pron.en: … *lé*o … *ac*ta … anté*rior*
+- Perdone, ¿y lo de la derrama?
+  en: Excuse me, what about the special levy?
+  pron.en: … dé*rra*ma
+- Ese punto, el cual se aplazó dos veces, sigue pendiente.
+  en: That item, which was postponed twice, is still pending.
+  pron.en: … coual … apla*ço* … pén*dién*té
+- ¿Y quién lo propuso?
+  en: And who proposed it?
+  pron.en: … pro*pou*sso
+- El vecino del quinto, cuyo piso tiene humedad.
+  en: The neighbour on the fifth floor, whose flat has damp.
+  pron.en: … *kin*to *cou*yo … oumé*dad*
+- Pues quienes pagamos la derrama somos los del primero.
+  en: Well, we who pay the levy are the people on the first floor.
+  pron.en: … *kié*néss pa*ga*moss … *so*moss …
+- Lo cual es cierto, y se tendrá en cuenta.
+  en: Which is true, and it will be taken into account.
+  pron.en: … *ciér*to … tén*dra* …
+- ¿Y el ascensor? Siempre se estropea.
+  en: And the lift? It always breaks down.
+  pron.en: … ésstro*pé*a
+- Ese asunto se estudiará en la próxima reunión.
+  en: That matter will be studied at the next meeting.
+  pron.en: … a*ssoun*to … ésstoudia*ra* … *prok*sima …
+- ¿Y qué se ha decidido hoy, entonces?
+  en: So what has been decided today, then?
+  pron.en: … déci*di*do …
+- Todo queda pendiente, señora, hasta que lo estudiemos.
+  en: Everything stays pending, madam, until we study it.
+  pron.en: … ésstou*dié*moss
+- ¿Y qué se ha acordado, por fin?
+  en: So what has been agreed, at last?
+  pron.en: … acor*da*do …
+- El único acuerdo es volver a reunirnos el mes que viene.
+  en: The only agreement is to meet again next month.
+  pron.en: … *ou*nico a*couér*do … réou*nir*noss … méss …
+
+notes.en:
+1. Cuyo means "whose", and it agrees with the thing owned, not with the owner: cuyo piso, because piso is masculine. With a feminine noun it would be cuya, as in cuya cuenta.
+2. El cual and lo cual (lines 3 and 7): el cual agrees with the noun it follows, el punto. Lo cual points back to a whole statement, so it means "which" for what has just been said.
+3. Quienes is the plural of quien and stands for people: quienes pagamos is "we who pay" (line 6). Los del primero is "the people on the first floor". Quién, with the accent, asks who (line 4).
+4. Hasta que lo estudiemos: hasta que takes the subjunctive when the thing has not yet happened, as in lesson 73. Lo stands for the matter, the derrama.
+5. Se ha acordado and acuerdo: acordar is "to agree on", and acuerdo is the agreement that is made. Se ha acordado has no one named, so it is the impersonal se, "it has been agreed".
+6. Volver a reunirnos: the nos is joined to the end of the infinitive, as the lo is in comprarlo (lesson 78).
+
+culture.en:
+A block of flats in Spain is run by a comunidad de vecinos, the owners' association. It meets to approve the accounts, and a derrama is an extra payment for repairs or other costs that the ordinary budget does not cover.
+
+ex1:
+- El vecino del quinto, cuyo piso tiene humedad.
+  en: The neighbour on the fifth floor, whose flat has damp.
+- Lo cual es cierto.
+  en: Which is true.
+- Quienes pagamos somos los del primero.
+  en: We who pay are the people on the first floor.
+- Hasta que lo estudiemos, todo queda pendiente.
+  en: Until we study it, everything stays pending.
+- El único acuerdo es volver a reunirnos.
+  en: The only agreement is to meet again.
+
+ex2:
+- El vecino del quinto, [cuyo] piso tiene humedad.
+  en: The neighbour on the fifth floor, whose flat has damp.
+- Ese punto, [el] cual se aplazó dos veces.
+  en: That item, which was postponed twice.
+- [Quienes] pagamos la derrama somos los del primero.
+  en: Those of us who pay the levy are the people on the first floor.
+- Todo queda pendiente hasta que lo [estudiemos].
+  en: Everything stays pending until we study it.
+- Se ha [acordado] volver a reunirnos.
+  en: It has been agreed to meet again.

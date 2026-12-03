@@ -1,0 +1,117 @@
+course: vi
+stage: foundation
+bases: es
+
+== 7 A1
+kind: revision
+numeral: Bài thứ bảy
+numeral.pron.es: bai→ thư↑ băi✓
+title: Ôn tập
+title.es: Repaso
+
+dialogue:
+- Chào ông!
+  es: ¡Buenos días, señor!
+  pron.es: chau→ ong→!
+  refs: 1
+- Chào cô! Mời cô vào!
+  es: ¡Buenos días, señorita! ¡Pase!
+  pron.es: chau→ co→! mơi→ co→ vau→!
+  refs: 1
+- Cô uống gì?
+  es: ¿Qué bebe usted?
+  pron.es: co→ uơng↑ zi→?
+  refs: 2
+- Tôi uống nước cam. Ông là kỹ sư, phải không?
+  es: Bebo zumo de naranja. Usted es ingeniero, ¿verdad?
+  pron.es: toi→ uơng↑ nươc↑ cam→. ong→ la→ qui✓ sư→, fai✓ jong→?
+  refs: 2 5
+- Vâng, tôi là kỹ sư. Còn cô?
+  es: Sí, soy ingeniero. ¿Y usted?
+  pron.es: vơng→, toi→ la→ qui✓ sư→. còn→ co→?
+  refs: 4 5
+- Tôi là người Tây Ban Nha. Cô ấy là ai?
+  es: Soy española. ¿Quién es ella?
+  pron.es: toi→ la→ ngươi→ tơi→ ban→ ña→. co→ ơi↑ la→ ai→?
+  refs: 4
+- Cô ấy là Hoa. Cô ở đâu?
+  es: Ella es Hoa. ¿Dónde vive usted?
+  pron.es: co→ ơi↑ la→ hua→. co→ ơ✓ dơu→?
+  refs: 4 6
+- Tôi ở gần đây, gần hồ. Nhà tôi nhỏ mà đẹp.
+  es: Vivo cerca de aquí, cerca del lago. Mi casa es pequeña pero bonita.
+  pron.es: toi→ ơ✓ gơn→ dơi→, gơn→ ho→. ña→ toi→ ñò✓ ma→ dèp↓.
+  refs: 6
+- Gần hồ? Tôi cũng ở gần hồ!
+  es: ¿Cerca del lago? ¡Yo también vivo cerca del lago!
+  pron.es: gơn→ ho→? toi→ cung✓ ơ✓ gơn→ ho→!
+  refs: 6
+- Vâng. Xe máy của ông ngủ trong nhà tôi!
+  es: Sí. ¡Su moto duerme en mi casa! (sí. moto de señor dormir en casa yo)
+  pron.es: vơng→. sè→ măi↑ cuơ✓ ong→ ngu✓ chòng→ ña→ toi→!
+  refs: 5 6
+
+notes.es:
+Seis lecciones y ninguna regla para aprender de memoria. Esta lección no es un examen: solo ordena lo que ya has oído y repetido. Si algo no está claro, sigue adelante: volverá. El objetivo es hacerse entender, no ser perfecto.
+
+1. Los seis tonos (lecciones 1 a 6). Cada sílaba vietnamita lleva un tono. En la línea 🔈 la flecha lo marca y la fila (arriba o abajo) te dice la altura. Un tono distinto = una palabra distinta.
+
+| Marca | Nombre | Flecha | Fila | Ejemplo de la semana |
+|---|---|---|---|---|
+| (nada) | ngang | → | arriba | cô, ông, tôi, ai, Nam, đây, cam, hơi |
+| à | huyền | → | abajo | chào, tìm, mời, vào, là, trà, làm, nhà, gần |
+| á | sắc | ↑ | arriba | uống, nước, có, muốn, ấy, giáo, máy |
+| ả | hỏi | ✓ | abajo | cảm, ở, phải, nhỏ, của |
+| ã | ngã | ✓ | arriba | kỹ, cũng |
+| ạ | nặng | ↓ | abajo | mệt, Việt, đẹp, Nội |
+
+→ y ✓ aparecen en las dos filas: mira la fila, no grites ni susurres.
+
+2. Signos especiales hasta ahora (lecciones 1 a 6).
+
+| Signo | Cómo suena | Ejemplos |
+|---|---|---|
+| ch / tr | como «chico» | chào → chau→; trà → cha→ |
+| gi | z (s con zumbido) | giáo → zau↑ |
+| h | aspiración, siempre se oye | Hà → ha→ |
+| nh | ñ | nhà → ña→; Nha → ña→ |
+| ng | n de «tengo», también al inicio | ngồi → ngoi→; người → ngươi→ |
+| v | dientes sobre el labio, no b | vào → vau→; Việt → viet↓; vâng → vơng→ |
+| x | s | xe → sè→; xóm → som↑ |
+| ơ | entre e y o, labios sin redondear | mời → mơi→; ơn → ơn→; ở → ơ✓ |
+| ư | u con labios estirados (sonrisa) | thứ → thư↑; sư → sư→ |
+| ươ | ư que se desliza a ơ | nước → nươc↑; người → ngươi→ |
+| ô | o cerrada (española) | cô → co→; tôi → toi→; hồ → ho→ |
+| o | o abierta: ò | có → cò↑; còn → còn→; trong → chòng→ |
+| e | e abierta: è | xe → sè→; đẹp → dèp↓ |
+| ê | e española | mệt → met↓ |
+
+3. Tratamiento por edad (lecciones 1, 4, 5). No hay tú/usted fijos: eliges el título de parentesco.
+
+| Palabra | Con quién | Como «yo / usted / él-ella» |
+|---|---|---|
+| ông | hombre mayor | usted, señor; ông ấy = él |
+| cô | mujer joven o de edad media | usted, señorita; cô ấy = ella |
+| bà | mujer mayor | usted, señora; bà ấy = ella |
+| tôi | (el que habla) | yo (no cambia nunca) |
+
+Recuerda: chào ông, chào cô, bà Lan, ông Nam. Lo veremos ampliado (anh, chị, em…) más adelante.
+
+4. Vâng y dạ (lección 5). En el norte, vâng es el «sí» cortés habitual; dạ también se usa, sobre todo con mayores o al responder a una llamada. En el sur, dạ es el habitual. Esta semana solo has visto vâng; dạ volverá.
+
+5. Là, y adjetivos sin là (lecciones 2, 3, 4, 5, 6). Là identifica: Đây là nước cam; Cô ấy là Hoa; Tôi là kỹ sư; Bà ấy là giáo viên. Los adjetivos predicado van sin là y sin ser/estar: Tôi mệt; Nhà tôi nhỏ; Nhà nhỏ mà đẹp. El adjetivo no cambia de género ni de número.
+
+6. Palabras interrogativas y preguntas de sí/no (lecciones 1 a 5). Van en el lugar de la respuesta; el orden de la frase no cambia.
+
+| Palabra | Significado | Ejemplo |
+|---|---|---|
+| ai | quién | Cô tìm ai? Cô ấy là ai? |
+| gì | qué | Cô uống gì? Bà Lan làm gì? |
+| đâu | dónde | Ông làm ở đâu? Ông ở đâu? |
+| nào | cuál / qué (entre opciones) | người nước nào? |
+| có … không? | ¿…? (sí/no) | Cô có mệt không? |
+| phải không? | ¿verdad? | Ông là kỹ sư, phải không? |
+
+7. Mời … vào, muốn, làm gì (lecciones 1, 3, 5). Mời cô vào / mời cô ngồi: invitar a entrar o a sentarse. Muốn + verbo: muốn uống, muốn ngồi (querer hacer). Làm gì pregunta el oficio o la actividad; làm ở đâu, el lugar de trabajo. No hay conjugación: el verbo no cambia.
+
+El vecino de la moto era él. Los mecanismos empiezan a funcionar: mañana, lección 8.

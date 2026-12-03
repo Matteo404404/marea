@@ -1,0 +1,130 @@
+course: es
+stage: foundation
+bases: en it
+
+== 18 A1
+numeral: Lección dieciocho
+numeral.pron.en: lék*cion* dié*cio*tcho
+numeral.pron.it: lek*θion* die*θio*cio
+title: Se lo he dicho
+title.en: I've told her
+title.it: Gliel'ho detto
+
+voices: m f m f m f m f m f
+dialogue:
+- ¿Has visto a Marta hoy, en la oficina?
+  en: Have you seen Marta today, at the office?
+  pron.en: ¿ass *biss*to a *mar*ta oï, én la ofi*ci*na?
+  it: Hai visto Marta oggi, in ufficio?
+  pron.it: ¿as *bis*to a *mar*ta oi, en la ofi*θi*na?
+- Sí, la he visto esta mañana.
+  en: Yes, I saw her this morning. (Yes, her I have seen this morning.)
+  pron.en: si, la é *biss*to *éss*ta ma*gna*na.
+  it: Sì, l'ho vista stamattina.
+  pron.it: si, la e *bis*to *es*ta ma*gna*na.
+- ¿Le has dado el informe? Es para hoy.
+  en: Have you given her the report? It's needed today. (To her have you given the report? It is for today.)
+  pron.en: ¿lé ass *da*do él in*for*mé? éss *pa*ra oï.
+  it: Le hai dato il rapporto? È per oggi.
+  pron.it: ¿le as *da*do el in*for*me? es *pa*ra oi.
+- Sí, se lo he dado.
+  en: Yes, I've given it to her. (Yes, to-her it I have given.)
+  pron.en: si, sé lo é *da*do.
+  it: Sì, gliel'ho dato.
+  pron.it: si, se lo e *da*do.
+- ¿Y le has dicho que es para el jefe?
+  en: And have you told her it's for the boss?
+  pron.en: ¿i lé ass *di*tcho ké éss *pa*ra él *Hé*fé?
+  it: E le hai detto che è per il capo?
+  pron.it: ¿i le as *di*cio che es *pa*ra el *χe*fe?
+- Sí, se lo he dicho.
+  en: Yes, I've told her so.
+  pron.en: si, sé lo é *di*tcho.
+  it: Sì, gliel'ho detto.
+  pron.it: si, se lo e *di*cio.
+- ¿Y qué ha dicho, al final?
+  en: And what did she say in the end? (And what has she said, at the end?)
+  pron.en: ¿i ké a *di*tcho, al fi*nal*?
+  it: E alla fine che cosa ha detto?
+  pron.it: ¿i che a *di*cio, al fi*nal*?
+- Nada. Lo ha leído y se lo ha llevado.
+  en: Nothing. She read it and took it away. (Nothing. It she has read and herself it she has taken.)
+  pron.en: *na*da. lo a lé*i*do i sé lo a yé*ba*do.
+  it: Niente. L'ha letto e se l'è portato via.
+  pron.it: *na*da. lo a le*i*do i se lo a glie*ba*do.
+- ¿Y no se lo ha dado al jefe?
+  en: And hasn't she given it to the boss?
+  pron.en: ¿i no sé lo a *da*do al *Hé*fé?
+  it: E non l'ha dato al capo?
+  pron.it: ¿i no se lo a *da*do al *χe*fe?
+- No. La jefa es ella.
+  en: No. She's the boss. (No. The boss is she.)
+  pron.en: no. la *Hé*fa éss *é*ya.
+  it: No. Il capo è lei.
+  pron.it: no. la *χe*fa es *e*glia.
+
+sounds.en:
+1. The ch of dicho is the tch of church: *di*tcho.
+2. The h of hoy and the h of he are silent: the word starts on the vowel, as in hablo in lesson 5.
+
+sounds.it:
+1. La ch di dicho è la c dolce di «ciao», non la c dura di «casa»: *di*cio, con la voce sulla prima sillaba.
+2. La h di hoy e di he non si sente, come in hablo della lezione 5: la parola comincia sulla vocale, oi e e.
+
+notes.en:
+1. The perfect: he, has, ha, hemos, habéis, han, then the participle: he visto, he dado, he leído. Regular participles end in -ado for -ar verbs (dado, llevado) and -ido for -er verbs (leído).
+2. Some participles are irregular: visto (from ver, to see) and dicho (from decir, to say). You will meet more of them in the revision lesson.
+3. Spanish uses the perfect for today and this morning, while the time is still going: esta mañana, "this morning". Mañana on its own is also "tomorrow", and that is a trap for the English speaker. Yesterday takes the other past, which comes in lesson 29.
+4. La is "her" and lo is "him" or "it": la he visto, I've seen her; lo ha leído, she has read it. Informe is a masculine word, so the it of the report is lo, not la.
+5. Le is "to her", and le plus lo becomes se lo: se lo he dado, I've given it to her. The le changes to se before lo, so the two sounds do not come together.
+6. A before a person: ¿has visto a Marta? The a has no sense in English; it marks Marta as the person who is seen.
+7. La jefa es ella: a woman who is the boss is la jefa. The subject pronoun is usually dropped, so ella is said only to stress the person: she, and nobody else.
+
+notes.it:
+1. Il passato prossimo: he, has, ha, hemos, habéis, han, poi il participio. Lo spagnolo ha un solo ausiliare, haber: he ido è «sono andato», me he levantado è «mi sono alzato». Il participio dei verbi in -ar finisce in -ado (dado, «dato»; llevado, «portato»), quello dei verbi in -er e -ir in -ido (leído, «letto»). Il participio spagnolo non si accorda mai: la he visto, «l'ho vista», in italiano si accorda con la.
+2. Visto, da ver, «vedere», e dicho, da decir, «dire», sono irregolari. In italiano visto è uguale, e dicho corrisponde a detto.
+3. Lo spagnolo usa il passato prossimo per oggi e stamattina, mentre il tempo è ancora in corso: esta mañana è «stamattina», e mañana da sola è «domani». Per un fatto di ieri, ayer, si usa l'altro passato, il pretérito indefinido della lezione 29: ayer comí è «ieri mangiai», in italiano si dice ieri ho mangiato.
+4. La è «la», e lo è «lo»: la he visto, l'ho vista; lo ha leído, l'ha letto. Informe è maschile, quindi il pronome è lo, come in italiano: il rapporto, l'ha letto.
+5. Le è «a lei»: le + lo diventa se lo, come in italiano gliel'ho dato, dove gli e lo si fondono in glielo. Il le spagnolo cambia in se davanti a lo, perché i due suoni non si incontrino.
+6. A prima di una persona: ¿has visto a Marta? In italiano questa a non c'è: hai visto Marta.
+7. La jefa es ella: jefa è il femminile di jefe, «capo», e lo spagnolo lo dice di una donna. Il pronome soggetto spesso si omette, come in italiano: ella si dice solo per sottolineare la persona, come lei.
+
+ex1:
+- ¿Has visto a Nacho?
+  en: Have you seen Nacho?
+  it: Hai visto Nacho?
+- He dado el informe.
+  en: I've given the report.
+  it: Ho dato il rapporto.
+- Lo he leído.
+  en: I've read it.
+  it: L'ho letto.
+- Nada, gracias.
+  en: Nothing, thanks.
+  it: Niente, grazie.
+- Es para mi madre.
+  en: It's for my mother.
+  it: È per mia madre.
+
+ex2:
+- Hoy he [visto] a mi madre en casa.
+  en: Today I've seen my mother at home.
+  it: Oggi ho visto mia madre a casa.
+- Esta mañana [he] leído el informe.
+  en: I read the report this morning.
+  it: Stamattina ho letto il rapporto.
+- He [dado] la lista a Nacho.
+  en: I've given the list to Nacho.
+  it: Ho dato la lista a Nacho.
+- ¿El informe? [Se] lo he dado a la jefa.
+  en: The report? I've given it to the boss.
+  it: Il rapporto? Gliel'ho dato alla responsabile.
+- Mi madre lo ha [leído] hoy.
+  en: My mother has read it today.
+  it: Mia madre l'ha letto oggi.
+
+aside.en:
+When you have read a sentence, see if you can say it again without looking: that is how you begin to think in Spanish.
+
+aside.it:
+Quando hai letto una frase, prova a dirla di nuovo senza guardare: così si comincia a pensare in spagnolo.

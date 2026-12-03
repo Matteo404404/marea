@@ -1,0 +1,82 @@
+course: es
+stage: foundation
+bases: en
+
+== 88 B2
+numeral: Lección ochenta y ocho
+numeral.pron.en: lék*cion* o*tchén*ta i *o*tcho
+title: Las lenguas de España
+title.en: The languages of Spain
+
+dialogue:
+- En toda España se habla castellano, que es la lengua oficial del Estado.
+  en: Castilian is spoken throughout Spain; it is the official language of the state.
+  pron.en: … cassté*ya*no … *lén*goua ofi*cial* …
+- En Cataluña, en las Islas Baleares y en la Comunidad Valenciana, el catalán también es oficial.
+  en: In Catalonia, the Balearic Islands and the Valencian Community, Catalan is also official.
+  pron.en: … cata*lou*gna … *iss*lass balé*a*réss … comouni*dad* balén*cia*na … cata*lan* …
+- En la Comunidad Valenciana se llama valenciano.
+  en: In the Valencian Community it is called valenciano.
+  pron.en: … balén*cia*no
+- En Galicia se habla gallego, una lengua parecida al portugués.
+  en: In Galicia, Galician is spoken, a language similar to Portuguese.
+  pron.en: … ga*li*cia … ga*yé*go … paré*ci*da … portou*guéss*
+- En el País Vasco y en parte de Navarra se habla euskera, que no tiene parentesco con el castellano.
+  en: In the Basque Country and part of Navarre, Basque is spoken, and it is not related to Castilian.
+  pron.en: … pa*iss* *bass*co … *par*té … na*ba*rra … éouss*ké*ra … parén*téss*co …
+- En el Valle de Arán se habla aranés, una variante del occitano.
+  en: In the Aran Valley, Aranese is spoken, a variety of Occitan.
+  pron.en: … *ba*yé … a*ran* … ara*néss* … ba*rian*té … okci*ta*no
+- Estas lenguas son cooficiales en su comunidad, y los carteles suelen estar en dos idiomas.
+  en: These languages are co-official in their region, and signs are often in two languages.
+  pron.en: … *lén*gouass … coofi*cia*léss … car*té*léss *soué*lén … i*dio*mass
+- Por eso muchos españoles son bilingües.
+  en: That is why many Spanish people are bilingual.
+  pron.en: … ésspa*gno*léss … bi*lin*gouéss
+- Cada lengua tiene su saludo.
+  en: Each language has its own greeting.
+  pron.en: … sa*lou*do
+- Buenos días, en castellano.
+  en: Good morning, in Castilian.
+- Bon dia, en catalán.
+  en: Good morning, in Catalan.
+  pron.en: bon dia …
+- Bo día, en gallego.
+  en: Good morning, in Galician.
+  pron.en: bo …
+- Egun on, en euskera.
+  en: Good morning, in Basque.
+  pron.en: *é*goun on …
+- Y en cualquier parte de España, buenos días se entiende.
+  en: And anywhere in Spain, buenos días is understood.
+  pron.en: … coual*kiér* …
+
+notes.en:
+1. Que es la lengua oficial del Estado (line 1): que is the relative, "which", and it refers back to castellano. Castellano and español are the same language, and both words are used in Spain.
+2. Se habla (lines 1, 4, 5 and 6) is the impersonal se of lesson 59: nobody is named as the speaker, so the verb stays singular, even when the language is named afterwards.
+3. Es oficial (line 2) and son cooficiales (line 7): the adjective agrees with its subject, el catalán in the first case and estas lenguas in the second, so the plural takes the plural form.
+4. En catalán, en gallego, en euskera (lines 11 to 13): the name of a language comes after en with no article, as English says "in Catalan".
+
+ex1:
+- El castellano es la lengua oficial del Estado.
+  en: Castilian is the official language of the state.
+- En Galicia se habla gallego.
+  en: Galician is spoken in Galicia.
+- Estas lenguas son cooficiales.
+  en: These languages are co-official.
+- En el País Vasco se habla euskera.
+  en: Basque is spoken in the Basque Country.
+- Buenos días, en castellano.
+  en: Good morning, in Castilian.
+
+ex2:
+- En Galicia se [habla] gallego.
+  en: Galician is spoken in Galicia.
+- El catalán [también] es oficial.
+  en: Catalan is also official.
+- Estas lenguas son [cooficiales].
+  en: These languages are co-official.
+- Por eso muchos españoles son [bilingües].
+  en: That is why many Spanish people are bilingual.
+- En la Comunidad Valenciana se [llama] valenciano.
+  en: In the Valencian Community it is called valenciano.

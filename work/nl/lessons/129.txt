@@ -1,0 +1,111 @@
+course: nl
+
+== 129 B2
+title: De verzekering
+title.it: L'assicurazione
+title.en: The insurance
+title.es: El seguro
+
+dialogue:
+- Goedemorgen, u spreekt met mevrouw Kok van de schadeafdeling. Waar kan ik u mee helpen?
+  it: Buongiorno, sono la signora Kok dell'ufficio sinistri. Come posso aiutarla?
+  en: Good morning, this is Mrs Kok from the claims department. How can I help you?
+  es: Buenos días, le habla la señora Kok del departamento de siniestros. ¿En qué puedo ayudarle?
+- Goedemorgen, mijn naam is Daan de Vries. Ik bel naar aanleiding van een aanrijding van gisteren. Mijn fiets is verzekerd tegen schade, en ik wil die graag melden.
+  it: Buongiorno, mi chiamo Daan de Vries. Telefono a proposito di uno scontro di ieri. La mia bici è assicurata contro i danni e vorrei denunciarli.
+  en: Good morning, my name is Daan de Vries. I'm calling about a collision yesterday. My bike is insured against damage, and I would like to report it.
+  es: Buenos días, me llamo Daan de Vries. Llamo a propósito de una colisión de ayer. Mi bici está asegurada contra daños y quisiera comunicarlo.
+- Dat vind ik vervelend om te horen. Heeft u al een dossiernummer? Anders vraag ik u om uw polisnummer en geboortedatum.
+  it: Mi dispiace sentirlo. Ha già un numero di pratica? Altrimenti le chiedo il numero di polizza e la data di nascita.
+  en: I'm sorry to hear that. Do you already have a file number? If not, I'll ask you for your policy number and date of birth.
+  es: Lamento oírlo. ¿Tiene ya un número de expediente? Si no, le pediré su número de póliza y su fecha de nacimiento.
+- Nee, nog niet. Mijn polisnummer is 4471 en mijn geboortedatum is 12 maart 1995. Ik wacht nog op het schadeformulier dat u mij hebt toegestuurd.
+  it: No, non ancora. Il mio numero di polizza è 4471 e sono nato il 12 marzo 1995. Aspetto ancora il modulo di denuncia che mi ha inviato.
+  en: No, not yet. My policy number is 4471 and my date of birth is 12 March 1995. I'm still waiting for the claim form you sent me.
+  es: No, todavía no. Mi número de póliza es 4471 y nací el 12 de marzo de 1995. Todavía espero el formulario de siniestro que me ha enviado.
+- Dank u wel. Ik zie uw gegevens. Kunt u kort vertellen wat er is gebeurd? Ik zal het meteen noteren.
+  it: Grazie. Vedo i suoi dati. Può raccontare brevemente che cosa è successo? Lo annoto subito.
+  en: Thank you. I can see your details. Can you briefly tell me what happened? I'll note it down straight away.
+  es: Gracias. Veo sus datos. ¿Puede contar brevemente qué ha pasado? Lo apunto enseguida.
+- Een scooter heeft mij op een kruispunt aangereden, toen hij door rood reed. Ik heb de gegevens van de bestuurder, en ik verwijs u naar het politierapport dat ik vanochtend heb aangevraagd.
+  it: Uno scooter mi ha investito a un incrocio, passando con il rosso. Ho i dati del conducente, e la rimando al rapporto della polizia che ho richiesto stamattina.
+  en: A scooter hit me at a junction when it went through a red light. I have the rider's details, and I refer you to the police report that I requested this morning.
+  es: Un scooter me atropelló en un cruce al saltarse un semáforo en rojo. Tengo los datos del conductor y la remito al informe de la policía que he solicitado esta mañana.
+- Uitstekend. Weet u of de bestuurder een WA-verzekering heeft? Het hangt namelijk van zijn verzekeraar af of wij de kosten eerst voorschieten.
+  it: Ottimo. Sa se il conducente ha un'assicurazione di responsabilità civile? Dipende infatti dalla sua compagnia se anticipiamo noi i costi.
+  en: Excellent. Do you know whether the rider has liability insurance? Whether we advance the costs depends on his insurer.
+  es: Estupendo. ¿Sabe si el conductor tiene seguro de responsabilidad civil? De su aseguradora depende, en efecto, que nosotros adelantemos los costes.
+- Ik reken erop dat hij verzekerd is, want een scooter moet dat zijn. Maar ik heb er niet naar gevraagd, omdat hij helemaal van streek was.
+  it: Conto sul fatto che sia assicurato, perché uno scooter deve esserlo. Ma non gliel'ho chiesto, perché era del tutto sconvolto.
+  en: I'm counting on him being insured, because a scooter has to be. But I didn't ask him, because he was completely upset.
+  es: Cuento con que esté asegurado, porque un scooter debe estarlo. Pero no se lo pregunté, porque estaba completamente alterado.
+- Dat begrijp ik. Wij zullen bij de Nederlandse verzekeraars navragen of hij bij een maatschappij is aangesloten. U hoeft daar niets voor te doen.
+  it: Lo capisco. Verificheremo presso le compagnie olandesi se è iscritto presso una di esse. Lei non deve fare nulla.
+  en: I understand. We'll check with the Dutch insurers whether he is registered with a company. You don't need to do anything.
+  es: Lo entiendo. Averiguaremos en las aseguradoras neerlandesas si está inscrito en alguna. Usted no tiene que hacer nada.
+- Fijn. Verder vraag ik me af of mijn eigen risico ook in dit geval van toepassing is. Ik ben er niet aan gewend om zulke zaken te regelen.
+  it: Bene. Inoltre mi chiedo se la mia franchigia si applichi anche in questo caso. Non sono abituato a sbrigare cose del genere.
+  en: Good. I also wonder whether my own excess applies in this case too. I'm not used to dealing with such matters.
+  es: Bien. Además, me pregunto si mi franquicia también se aplica en este caso. No estoy acostumbrado a gestionar estos asuntos.
+- Dat is afhankelijk van de uitkomst. Is de schuldige verzekerd, dan verhalen wij de kosten op hem en betaalt u niets. Anders geldt uw eigen risico van honderd euro.
+  it: Dipende dall'esito. Se il responsabile è assicurato, rivalgiamo i costi su di lui e lei non paga nulla. Altrimenti vale la sua franchigia di cento euro.
+  en: That depends on the outcome. If the culprit is insured, we recover the costs from him and you pay nothing. Otherwise your own excess of one hundred euros applies.
+  es: Eso depende del resultado. Si el culpable está asegurado, repercutimos los costes en él y usted no paga nada. Si no, se aplica su franquicia de cien euros.
+- Dat is duidelijk. Dan wacht ik de brief af. Mag ik u nog één ding vragen? Hoe lang duurt het gemiddeld voordat ik uitsluitsel krijg?
+  it: Chiaro. Allora aspetto la lettera. Posso chiederle ancora una cosa? Quanto tempo ci vuole in media prima che io abbia una risposta definitiva?
+  en: That's clear. Then I'll wait for the letter. May I ask you one more thing? How long does it take on average before I get a definite answer?
+  es: Claro. Entonces espero la carta. ¿Puedo preguntarle una cosa más? ¿Cuánto se tarda de media en recibir una respuesta definitiva?
+
+notes.it:
+1. Verzekerd zijn tegen, vragen naar, wachten op, verwijzen naar, afhangen van, rekenen op, gewend zijn aan: molti verbi e aggettivi olandesi vogliono una preposizione fissa, che spesso non coincide con l'italiano. Conviene imparare ogni verbo insieme alla sua preposizione: wachten op (aspettare), vragen naar (chiedere di/su qualcosa), rekenen op (contare su).
+2. Avverbi pronominali: quando la preposizione regge una cosa, diventa er + preposizione: Ik wacht erop, ik heb er niet naar gevraagd, ik ben er niet aan gewend. Con una persona resta la preposizione: wachten op hem, vragen naar hem. Nelle frasi lunghe er può staccarsi dalla preposizione (Ik reken erop dat ...).
+3. Het hangt van zijn verzekeraar af / Dat is afhankelijk van de uitkomst: afhangen van è un verbo separabile, e la preposizione resta fissa. L'aggettivo afhankelijk vuole anch'esso van. Il pronome namelijk ("infatti") spiega la causa e sta in mezzo alla frase.
+4. Registro formale: u spreekt met, Waar kan ik u mee helpen?, naar aanleiding van, Dank u wel, voorschieten, verhalen op. Mevrouw Kok usa u e le formule di cortesia; Daan risponde in modo preciso, con frasi complete e senza particelle modali.
+5. Lessico: het schadeformulier il modulo di denuncia del sinistro; de polis la polizza; het eigen risico la franchigia (in Olanda esiste anche nell'assicurazione sanitaria); de WA-verzekering l'assicurazione di responsabilità civile (wettelijke aansprakelijkheid); uitsluitsel una risposta definitiva; verhalen "rivalersi su".
+notes.en:
+1. Verzekerd zijn tegen, vragen naar, wachten op, verwijzen naar, afhangen van, rekenen op, gewend zijn aan: many Dutch verbs and adjectives take a fixed preposition that often differs from English. It pays to learn each verb together with its preposition: wachten op (to wait for), vragen naar (to ask about), rekenen op (to count on).
+2. Pronominal adverbs: when the preposition governs a thing, it becomes er + preposition: Ik wacht erop, ik heb er niet naar gevraagd, ik ben er niet aan gewend. With a person the preposition stays: wachten op hem, vragen naar hem. In long sentences er can be split from the preposition (Ik reken erop dat ...).
+3. Het hangt van zijn verzekeraar af / Dat is afhankelijk van de uitkomst: afhangen van is a separable verb, and the preposition stays fixed. The adjective afhankelijk also takes van. Namelijk ("namely, you see") gives the reason and stands inside the clause.
+4. Formal register: u spreekt met, Waar kan ik u mee helpen?, naar aanleiding van, Dank u wel, voorschieten, verhalen op. Mrs Kok uses u and polite formulas; Daan answers precisely, in full sentences and without modal particles.
+5. Vocabulary: het schadeformulier the claim form; de polis the policy; het eigen risico the excess (in the Netherlands there is one in health insurance too); de WA-verzekering third-party liability insurance (wettelijke aansprakelijkheid); uitsluitsel a definite answer; verhalen "to recover from".
+notes.es:
+1. Verzekerd zijn tegen, vragen naar, wachten op, verwijzen naar, afhangen van, rekenen op, gewend zijn aan: muchos verbos y adjetivos neerlandeses llevan una preposición fija que a menudo no coincide con el español. Conviene aprender cada verbo con su preposición: wachten op (esperar), vragen naar (preguntar por), rekenen op (contar con).
+2. Adverbios pronominales: cuando la preposición rige una cosa, se convierte en er + preposición: Ik wacht erop, ik heb er niet naar gevraagd, ik ben er niet aan gewend. Con una persona se mantiene la preposición: wachten op hem, vragen naar hem. En frases largas er puede separarse de la preposición (Ik reken erop dat ...).
+3. Het hangt van zijn verzekeraar af / Dat is afhankelijk van de uitkomst: afhangen van es un verbo separable y la preposición es fija. El adjetivo afhankelijk también lleva van. Namelijk («en efecto, es que») da la razón y va dentro de la oración.
+4. Registro formal: u spreekt met, Waar kan ik u mee helpen?, naar aanleiding van, Dank u wel, voorschieten, verhalen op. La señora Kok usa u y fórmulas de cortesía; Daan responde con precisión, con frases completas y sin partículas modales.
+5. Vocabulario: het schadeformulier el formulario de siniestro; de polis la póliza; het eigen risico la franquicia (en los Países Bajos existe también en el seguro médico); de WA-verzekering el seguro de responsabilidad civil (wettelijke aansprakelijkheid); uitsluitsel una respuesta definitiva; verhalen «repercutir en».
+
+ex1:
+- Ik wacht al een week op een antwoord van de verzekering.
+  it: Aspetto da una settimana una risposta dall'assicurazione.
+  en: I have been waiting a week for an answer from the insurer.
+  es: Llevo una semana esperando una respuesta del seguro.
+- Hij heeft niet naar de polis gevraagd, maar ik reken erop dat alles verzekerd is.
+  it: Non ha chiesto della polizza, ma conto sul fatto che tutto sia assicurato.
+  en: He did not ask about the policy, but I'm counting on everything being insured.
+  es: No ha preguntado por la póliza, pero cuento con que todo esté asegurado.
+- Het hangt van de uitkomst af of u uw eigen risico moet betalen.
+  it: Dipende dall'esito se lei deve pagare la franchigia.
+  en: Whether you have to pay your excess depends on the outcome.
+  es: De la resolución depende que usted deba pagar su franquicia.
+- Ik ben niet gewend aan zulke formulieren.
+  it: Non sono abituato a questi moduli.
+  en: I'm not used to such forms.
+  es: No estoy acostumbrado a estos formularios.
+ex2:
+- Mijn fiets is [verzekerd] [tegen] schade.
+  it: La mia bici è assicurata contro i danni.
+  en: My bike is insured against damage.
+  es: Mi bici está asegurada contra daños.
+- Ik verwijs u [naar] het politierapport.
+  it: La rimando al rapporto della polizia.
+  en: I refer you to the police report.
+  es: Le remito al informe de la policía.
+- Ze [wacht] [erop] dat de brief komt.
+  it: Aspetta che arrivi la lettera.
+  en: She is waiting for the letter to come.
+  es: Espera a que llegue la carta.
+- Of wij de kosten voorschieten, [hangt] van de verzekeraar [af].
+  it: Se anticipiamo noi i costi dipende dalla compagnia.
+  en: Whether we advance the costs depends on the insurer.
+  es: Que adelantemos los costes depende de la aseguradora.

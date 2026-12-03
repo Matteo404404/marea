@@ -1,0 +1,85 @@
+course: nl
+stage: perfectionnement
+bases: it
+
+== 58 C1
+numeral: Achtenvijftigste les
+title: De betweter
+title.it: Il saputello
+
+dialogue:
+- Goedemorgen, meneer Blom. Uw bord is klaar. Wilt u het eerst zien?
+  it: Buongiorno, signor Blom. La sua insegna è pronta. Vuole vederla prima?
+- Ja, maar eerst de tekst. Ik heb u mijn briefje gegeven.
+  it: Sì, ma prima il testo. Le ho dato il mio biglietto.
+- Dat klopt. Ik heb alles letter voor letter overgenomen.
+  it: È vero. Ho copiato tutto lettera per lettera.
+- Dat zie ik. U schreef "pannekoek", zonder n. Dat is fout: het moet pannenkoek zijn, met een n ertussen, want pannen is het meervoud van pan.
+  it: Lo vedo. Lei ha scritto "pannekoek", senza n. È sbagliato: deve essere pannenkoek, con la n in mezzo, perché pannen è il plurale di pan.
+- Dat staat ook zo op uw briefje, meneer.
+  it: Anche sul suo biglietto c'è scritto così, signore.
+- Dat was een kladje, mevrouw. Een kladje telt niet.
+  it: Era una minuta, signora. Una minuta non conta.
+- Dan is het bord ook een kladje?
+  it: Allora anche il cartello è una minuta?
+- Het bord is de tekst die ik heb goedgekeurd: "Pannekoeken, de beste van de stad." Schilder die maar.
+  it: Il cartello è il testo che ho approvato: "Pannekoeken, la migliore della città." Lo dipinga pure.
+- Maar net hebt u mij verbeterd, meneer. Waarom mag het bord dan zonder n?
+  it: Ma poco fa mi ha corretta, signore. Perché il cartello può essere senza n?
+- Voor u geldt de spelling. Voor het bord geldt mijn smaak.
+  it: Per lei vale l'ortografia. Per il cartello vale il mio gusto.
+- En zonneschijn? Schrijf ik dat met een n of zonder?
+  it: E zonneschijn? Lo scrivo con la n o senza?
+- Zonder, want er is maar één zon. Het is zonneschijn, niet zonnenschijn.
+  it: Senza, perché c'è un solo sole. Si scrive zonneschijn, non zonnenschijn.
+- Dan nog één vraag: schrijf ik "het is gebeurd" of "het is gebeurt"?
+  it: E un'ultima domanda: scrivo "het is gebeurd" o "het is gebeurt"?
+- Gebeurd, met d. Het is gebeurd, niet gebeurt. Iedereen die de regels kent, ziet dat meteen.
+  it: Gebeurd, con la d. Het is gebeurd, non gebeurt. Chiunque conosca le regole lo vede subito.
+- En "word je moe" of "wordt je moe"? Ik zie het zo vaak fout.
+  it: E "word je moe" o "wordt je moe"? Lo vedo sbagliato così spesso.
+- Word je moe, zonder t, want je staat direct na het werkwoord. Maar wordt je broer moe? houdt de t, omdat je broer het onderwerp is.
+  it: Word je moe, senza t, perché je sta subito dopo il verbo. Ma wordt je broer moe? conserva la t, perché il soggetto è je broer.
+- Dank u, meneer. Het bord is klaar, ik hang het nu op.
+  it: Grazie, signore. L'insegna è pronta, la appendo adesso.
+- Mooi. Hang het boven de deur, dan zien de mensen meteen wat ze kunnen verwachten.
+  it: Bene. Appendila sopra la porta, così la gente vede subito che cosa può aspettarsi.
+- Dat doe ik al. Kijk maar naar buiten, meneer. Boven uw eigen winkel hangt het nu: Pannekoeken, zonder n.
+  it: Lo sto già facendo. Guardi pure fuori, signore. Sopra il suo negozio ora c'è scritto: Pannekoeken, senza n.
+
+notes.it:
+1. Briefje e kladje (frase 2, 6): il briefje è il biglietto scritto a mano; un kladje è la minuta, la brutta copia; esempio: Dit is maar een kladje, "questa è solo una minuta".
+2. Pannekoek e pannenkoek (frase 4): nell'ortografia di oggi la parola si scrive pannenkoek, con la n in mezzo; la n c'è perché il primo elemento è pannen, plurale di pan.
+3. Tussen-n (frase 4, 12): la n che si trova fra due parole composte, come in boekenkast, "libreria", da boeken, "libri", e kast, "armadio"; non tutti i composti la hanno, e quindi bisogna guardare la parola.
+4. Betweter (titolo): una persona che "weet het altijd beter", "sa sempre tutto meglio"; il termine viene da weten, "sapere", e il senso è ironico.
+5. Verbeteren (frase 9): vuol dire "correggere, migliorare"; esempio: Hij verbetert altijd de spelling van zijn collega's, "corregge sempre l'ortografia dei colleghi".
+6. Smaak (frase 10): qui il senso è "gusto personale", contrapposto all'ortografia, che è una regola; la battuta è che il betweter applica le regole agli altri, ma non a se stesso.
+7. Zonneschijn (frase 12): la parola si scrive senza n perché zon è al singolare: c'è un solo sole, e il composto non ha un plurale da cui venire; esempio: De zonneschijn is vandaag heel fel, "il sole è molto forte oggi".
+8. Gebeurd e gebeurt (frase 14): gebeurt è il presente di gebeuren, "succedere" (het gebeurt, "succede"), gebeurd è il participio passato: nel perfetto si usa sempre gebeurd, come in Het is gebeurd, "è successo".
+9. Ik word, hij wordt (frase 16): sono le forme del presente di worden, "diventare"; la t dipende dalla persona, e con je davanti al verbo si decide tutto.
+10. Word je e wordt je broer (frase 16): dopo il verbo il pronome je perde la t, come in word je moe?; se il soggetto è un nome, come je broer, la t resta: wordt je broer moe?
+11. Boven uw eigen winkel (frase 19): la battuta finale è che l'errore che il betweter ha voluto sta proprio sulla sua porta, dove tutti lo leggono, e la sua regola sulla n non vale per il proprio cartello.
+
+ex1:
+- Hij weet het altijd beter, en dat vinden de mensen vervelend.
+  it: Lui sa sempre tutto meglio, e la gente lo trova noioso.
+- Mijn zus heeft in haar kamer een boekenkast die bijna omvalt.
+  it: In camera sua mia sorella ha una libreria che quasi cade.
+- Het is gisteren gebeurd, en niemand weet waarom.
+  it: È successo ieri, e nessuno sa perché.
+- Wordt je broer ook zo moe van zijn werk?
+  it: Anche tuo fratello si stanca così tanto del suo lavoro?
+- Er is maar één zon aan de hemel.
+  it: C'è un solo sole in cielo.
+
+ex2:
+- Ik [word] moe van al die regels.
+  it: Mi stanco di tutte quelle regole.
+- Dat is nog nooit [gebeurd] in onze straat.
+  it: Non è mai successa una cosa del genere nella nostra strada.
+- Mijn [oom] heeft een grote tuin.
+  it: Mio zio ha un grande giardino.
+- Hij [weet] het altijd beter.
+  it: Lui sa sempre meglio.
+- Ik heb een [kladje] gemaakt.
+  it: Ho fatto una minuta.

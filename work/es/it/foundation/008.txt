@@ -1,0 +1,129 @@
+course: es
+stage: foundation
+bases: en it
+
+== 8 A1
+numeral: Lección octava
+numeral.pron.en: lék*cion* oc*ta*ba
+numeral.pron.it: lek*θion* oc*ta*ba
+title: Una farmacia
+title.en: A chemist's
+title.it: Una farmacia
+
+voices: m f m f m f m f m
+dialogue:
+- Perdone, ¿hay una farmacia por aquí?
+  en: Excuse me, is there a chemist's near here? (Pardon, is there a chemist's by here?)
+  pron.en: pér*do*né, ¿aï *ou*na far*ma*cia por a*ki*?
+  it: Scusi, c'è una farmacia da queste parti?
+  pron.it: per*do*ne, ¿ai *u*na far*ma*θia por a*chi*?
+- Sí, hay una en la plaza. Pero hoy es domingo y está cerrada.
+  en: Yes, there is one in the square. But today is Sunday and it is closed.
+  pron.en: si, aï *ou*na én la *pla*ça. *pé*ro oï éss do*min*go i éss*ta* cé*rra*da.
+  it: Sì, ce n'è una in piazza. Ma oggi è domenica ed è chiusa.
+  pron.it: si, ai *u*na en la *pla*θa. *pe*ro oi es do*min*go i es*ta* θe*rra*da.
+- ¿Hay otra?
+  en: Is there another one?
+  pron.en: ¿aï *o*tra?
+  it: Ce n'è un'altra?
+  pron.it: ¿ai *o*tra?
+- Sí. Hay una de guardia en la calle Mayor.
+  en: Yes. There is one on duty in Calle Mayor. (Yes. There is one of guard in Calle Mayor.)
+  pron.en: si. aï *ou*na dé *gouar*dia én la *ca*yé ma*yor*.
+  it: Sì. Ce n'è una di turno in calle Mayor.
+  pron.it: si. ai *u*na de *guar*dia en la *ca*glie ma*ior*.
+- ¿Está lejos?
+  en: Is [it] far?
+  pron.en: ¿éss*ta* *lé*Hoss?
+  it: È lontana?
+  pron.it: ¿es*ta* *le*χos?
+- No. Pero hay una cola muy larga.
+  en: No. But there is a very long queue. (No. But there is a queue very long.)
+  pron.en: no. *pé*ro aï *ou*na *co*la moui *lar*ga.
+  it: No. Ma c'è una fila molto lunga.
+  pron.it: no. *pe*ro ai *u*na *co*la mui *lar*ga.
+- ¿Muy larga?
+  en: Very long?
+  pron.en: ¿moui *lar*ga?
+  it: Molto lunga?
+  pron.it: ¿mui *lar*ga?
+- Sí. Empieza aquí.
+  en: Yes. [It] starts here.
+  pron.en: si. ém*pié*ça a*ki*.
+  it: Sì. Comincia qui.
+  pron.it: si. em*pie*θa a*chi*.
+- ¿Aquí? ¡Entonces estoy en la cola!
+  en: Here? Then I'm in the queue!
+  pron.en: ¿a*ki*? ¡én*ton*céss éss*toï* én la *co*la!
+  it: Qui? Allora sono in fila!
+  pron.it: ¿a*chi*? ¡en*ton*θes es*toi* en la *co*la!
+
+sounds.en:
+1. The gu of guardia keeps its u before the a, and it is said as an ou glide: *gouar*dia, the w of "war" with the vowel after it.
+2. The ll of calle is the y of yes, as in lesson 2: *ca*yé ma*yor*. The z of plaza is the th of think, written ç: *pla*ça.
+3. Hay is said aï, with the i closing the vowel as the y of "eye": aï *ou*na. Notice the h, silent, in hay and hoy.
+
+sounds.it:
+1. La u di guardia si sente davanti alla a, come nella guardia italiana: *guar*dia. Davanti a e, i la u è muta, come in guerra (*ghe*rra), e lì la g si legge gh.
+2. La z di plaza, la c di cerrada e la c di empieza, davanti a e, sono θ, il th inglese di think: *pla*θa, θe*rra*da, em*pie*θa. Non sono la z di «zio» né la c di «cena».
+3. Hay si dice ai: la h non si sente, e la y in fine di parola è una i. Calle si legge *ca*glie: la ll è gli, come in «figlio».
+
+notes.en:
+1. Hay: there is and there are both say hay, for something that is there but not yet known to the listener: hay una farmacia, hay una cola. It never changes its form, so the number of things makes no difference.
+2. Una in hay una en la plaza stands for farmacia, which is feminine, and so it is una and not uno, as in lesson 6. Spanish does not need to repeat the noun: the one is left out.
+3. Está cerrada: estar is used for a state, open or closed, and the -a agrees with farmacia. Hoy es domingo uses ser, as it does for the day of the week and for the time (we will come back to the time in lesson 9).
+4. Otra: another, feminine, with no una before it, as otro was with no un in lesson 6: ¿hay otra? is "is there another one?".
+5. De guardia: literally "of guard", the English is "on duty". It is the chemist's that is on duty when the others are shut.
+6. Está lejos: estar again, this time for where something is, and lejos, far, from lesson 4. Spanish has no word for "it" here, so the English puts one in: [it] is far.
+7. Una cola muy larga: a very long queue. Larga is the feminine of largo, long, and it is a false friend: "large" is grande (lesson 3). Muy, very, goes before it, as in lesson 3.
+8. Empieza: from empezar, to start. Its e becomes ie when the stress falls on it, a change we will meet again in other verbs. For now, empieza aquí is simply "it starts here".
+
+notes.it:
+1. Hay: c'è o ci sono, a seconda del numero. Lo spagnolo usa hay in tutti e due i casi e non cambia mai: hay una farmacia, hay una cola. In italiano invece c'è e ci sono cambiano con il numero.
+2. Una in hay una en la plaza sta per farmacia, che è femminile: quindi una e non uno, come nella lezione 6. Lo spagnolo non ripete il nome e non ha la particella ne. In italiano il nome si ripete con ne: ce n'è una.
+3. Está cerrada: estar dice lo stato, aperta o chiusa, e la -a si accorda con farmacia. Hoy es domingo usa ser, come per il giorno della settimana. In italiano tutte e due le frasi usano essere, quindi qui lo spagnolo distingue ciò che l'italiano non distingue. L'ora la vedremo nella lezione 9.
+4. Otra: altra, femminile, senza un davanti, come otro nella lezione 6. ¿Hay otra? in italiano è ce n'è un'altra?, e qui l'italiano vuole l'articolo un, lo spagnolo no.
+5. De guardia: letteralmente «di guardia». In italiano si dice farmacia di turno: la stessa idea, la farmacia che resta aperta quando le altre sono chiuse.
+6. Está lejos: estar di nuovo, questa volta per la distanza. Lejos è un avverbio e non cambia; in italiano lontano è un aggettivo e si accorda con la farmacia: è lontana. Nessuna delle due lingue dice il pronome «essa».
+7. Una cola muy larga: una fila molto lunga. Largo è un falso amico: in spagnolo vuol dire «lungo», mentre in italiano «largo» significa «ampio». Larga è il femminile di largo, e la fila è lunga. Muy, molto, va davanti all'aggettivo, come nella lezione 3.
+8. Empieza: da empezar, cominciare. La e diventa ie quando la voce cade sulla radice: empiezo, empiezas, empieza, empiezan. Non cambia in empezamos ed empezáis, come querer in quieres della lezione 3. In italiano comincia non cambia la radice.
+
+ex1:
+- Hay una farmacia en la plaza.
+  en: There is a chemist's in the square.
+  it: C'è una farmacia in piazza.
+- ¿Hay una cola?
+  en: Is there a queue?
+  it: C'è una fila?
+- Mañana es domingo.
+  en: Tomorrow is Sunday.
+  it: Domani è domenica.
+- La farmacia está cerrada.
+  en: The chemist's is closed.
+  it: La farmacia è chiusa.
+- Estoy en la plaza.
+  en: I'm in the square.
+  it: Sono in piazza.
+
+ex2:
+- ¿[Hay] un café en la plaza?
+  en: Is there a café in the square?
+  it: C'è un caffè in piazza?
+- Hoy [es] domingo.
+  en: Today is Sunday.
+  it: Oggi è domenica.
+- La cola [es] muy larga.
+  en: The queue is very long.
+  it: La fila è molto lunga.
+- Hay una farmacia [de] guardia.
+  en: There is a chemist's on duty.
+  it: C'è una farmacia di turno.
+- La plaza [está] lejos.
+  en: The square is far.
+  it: La piazza è lontana.
+
+culture.en:
+The green cross over the door is the sign of a farmacia, the place for medicine and for advice on a cold or a cut. When the chemist's is shut, the farmacia de guardia is the one on duty instead.
+
+culture.it:
+La croce verde sopra la porta è il segno della farmacia, il posto per le medicine e per un consiglio su un raffreddore o un taglio, come in Italia. Quando la farmacia è chiusa, si va alla farmacia di turno, in spagnolo farmacia de guardia: quella che resta aperta al suo posto.

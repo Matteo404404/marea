@@ -1,0 +1,112 @@
+course: nl
+
+== 180 C1
+title: Een slim model
+title.it: Un modello intelligente
+title.en: A smart model
+title.es: Un modelo inteligente
+
+dialogue:
+- Chiara, ik heb je net het nieuwe model gemaild. Heb je het al gedownload? Je moet eerst de laatste versie van de software hebben geüpdatet.
+  it: Chiara, ti ho appena mandato per mail il nuovo modello. L'hai già scaricato? Prima devi aver aggiornato l'ultima versione del software.
+  en: Chiara, I have just emailed you the new model. Have you downloaded it yet? You have to have updated the latest version of the software first.
+  es: Chiara, te acabo de enviar por correo el nuevo modelo. ¿Ya lo has descargado? Primero tienes que haber actualizado la última versión del programa.
+- Dat doe ik nu. Zodra het gedownload is, open ik het. Maar leg eerst uit wat het eigenlijk doet; vorige week was het nog een paar losse scripts.
+  it: Lo faccio ora. Appena scaricato, lo apro. Ma prima spiega che cosa fa in realtà; la settimana scorsa erano ancora pochi script sparsi.
+  en: I am doing that now. As soon as it has been downloaded, I will open it. But first explain what it actually does; last week it was still a few loose scripts.
+  es: Lo hago ahora. En cuanto esté descargado, lo abro. Pero primero explica qué hace en realidad; la semana pasada eran aún unos cuantos scripts sueltos.
+- Het is een algoritme dat is getraind op tien jaar sensordata van de Lek. Het leert zelf welke patronen aan een dijkdoorbraak voorafgaan.
+  it: È un algoritmo addestrato su dieci anni di dati dei sensori del Lek. Impara da solo quali schemi precedono il cedimento di una diga.
+  en: It is an algorithm trained on ten years of sensor data from the Lek. It learns by itself which patterns precede a dike breach.
+  es: Es un algoritmo entrenado con diez años de datos de los sensores del Lek. Aprende por sí mismo qué patrones preceden a la rotura de un dique.
+- Indrukwekkend. En hoe betrouwbaar is het? Ik wil niet dat we straks mensen evacueren omdat een algoritme zich vergist.
+  it: Impressionante. E quanto è affidabile? Non voglio che tra poco evacuiamo persone perché un algoritmo sbaglia.
+  en: Impressive. And how reliable is it? I do not want us to end up evacuating people because an algorithm is mistaken.
+  es: Impresionante. ¿Y cómo de fiable es? No quiero que acabemos evacuando a gente porque un algoritmo se equivoque.
+- Terecht. Daarom heb ik de uitkomsten gecheckt tegen de metingen van februari. Het model had het hoogwater twee uur eerder gesignaleerd dan wij.
+  it: Giusto. Per questo ho controllato i risultati con le misure di febbraio. Il modello aveva segnalato la piena due ore prima di noi.
+  en: Quite right. That is why I checked the results against the February measurements. The model had flagged the high water two hours earlier than we did.
+  es: Con razón. Por eso he comprobado los resultados con las mediciones de febrero. El modelo había detectado la crecida dos horas antes que nosotros.
+- Twee uur! Dat is precies het verschil tussen laat en op tijd waarschuwen. Hoe zit het met de privacy van de bewoners? Dat zijn toch ook gegevens?
+  it: Due ore! È proprio la differenza tra avvisare tardi e in tempo. E la privacy degli abitanti? Anche quelli sono dati, no?
+  en: Two hours! That is exactly the difference between warning late and warning in time. What about the privacy of the residents? Those are data too, aren't they?
+  es: ¡Dos horas! Es justo la diferencia entre avisar tarde y a tiempo. ¿Y la privacidad de los vecinos? Eso también son datos, ¿no?
+- Het model gebruikt alleen sensordata; adressen en namen worden nergens geüpload of opgeslagen. Alles draait op onze eigen server, niet in de cloud.
+  it: Il modello usa solo dati dei sensori; indirizzi e nomi non vengono caricati né salvati da nessuna parte. Tutto gira sul nostro server, non nel cloud.
+  en: The model uses only sensor data; addresses and names are not uploaded or stored anywhere. Everything runs on our own server, not in the cloud.
+  es: El modelo usa solo datos de sensores; las direcciones y los nombres no se suben ni se guardan en ninguna parte. Todo funciona en nuestro propio servidor, no en la nube.
+- Mooi. En als de server uitvalt? Ik heb geleerd dat je altijd moet zorgen dat er een back-up is, anders ben je alles kwijt.
+  it: Bene. E se il server si ferma? Ho imparato che bisogna sempre avere un backup, altrimenti si perde tutto.
+  en: Good. And if the server goes down? I have learned that you must always make sure there is a backup, otherwise you lose everything.
+  es: Bien. ¿Y si el servidor se cae? He aprendido que hay que asegurarse siempre de tener una copia de seguridad; si no, lo pierdes todo.
+- Elke nacht wordt er automatisch een back-up gemaakt, en vorige maand heb ik alles nog eens handmatig gebackupt, voor de zekerheid. Ook de oude versies zijn bewaard.
+  it: Ogni notte viene creato automaticamente un backup e il mese scorso ho rifatto tutto a mano, per sicurezza. Anche le vecchie versioni sono conservate.
+  en: A backup is made automatically every night, and last month I backed everything up manually once more, to be sure. The old versions have been kept as well.
+  es: Cada noche se hace una copia de seguridad automática y el mes pasado volví a copiarlo todo a mano, por si acaso. También se han conservado las versiones antiguas.
+- Is het veilig tegen hackers? Er is vorig jaar bij een ander waterschap een systeem gehackt, dat las ik in de krant.
+  it: È al sicuro dagli hacker? L'anno scorso in un altro consorzio idrico un sistema è stato violato, l'ho letto sul giornale.
+  en: Is it safe from hackers? A system at another water board was hacked last year; I read it in the paper.
+  es: ¿Es seguro frente a los hackers? El año pasado en otra junta de aguas hackearon un sistema; lo leí en el periódico.
+- Het is geen garantie, maar de beveiliging is geüpdatet en alle toegang loopt via een tweestapsverificatie. Volgende week print ik het protocol uit voor de directie.
+  it: Non è una garanzia, ma la sicurezza è stata aggiornata e ogni accesso passa per una verifica in due passaggi. La settimana prossima stampo il protocollo per la direzione.
+  en: It is no guarantee, but the security has been updated and all access goes through two-step verification. Next week I will print the protocol for the management.
+  es: No es una garantía, pero la seguridad se ha actualizado y todo el acceso pasa por una verificación en dos pasos. La semana que viene imprimo el protocolo para la dirección.
+- Prima. Dan presenteren we het model volgende maand aan Joost. En als hij het goedkeurt, laten we het in het hele rivierengebied uitrollen.
+  it: Ottimo. Allora presentiamo il modello a Joost il mese prossimo. E se lo approva, lo facciamo estendere a tutta la zona dei fiumi.
+  en: Great. Then we present the model to Joost next month. And if he approves it, we have it rolled out across the whole river area.
+  es: Estupendo. Entonces presentamos el modelo a Joost el mes que viene. Y si lo aprueba, lo hacemos extender a toda la zona de los ríos.
+
+notes.it:
+1. Gedownload, geüpdatet, geüpload, gemaild, gecheckt, gebackupt, geprint: i verbi inglesi si integrano come verbi deboli (downloaden, updaten, uploaden, mailen, checken, backuppen, printen). Il participio è ge- + radice + -d o -t, secondo la regola del 't kofschip (-t se la radice finisce in t, k, f, s, ch o p): gecheckt, gebackupt, geüpdatet, ma gemaild, getraind (si aggiunge -d); se la radice finisce già in d, non si aggiunge nulla: gedownload.
+2. La dieresi: ge + update diventa geüpdatet e ge + upload diventa geüpload; i puntini mostrano che la u si pronuncia a sé e non si fonde con la e di ge-.
+3. Nei verbi separabili ge- va in mezzo: ik print het uit, het is uitgeprint. Download e upload non sono separabili in questo modo: gedownload, geüpload.
+4. Back-up (nome con trattino) e il verbo backuppen (participio gebackupt); de cloud, de server, het algoritme, de hacker, de data. Femke e Ruben usano molti anglicismi, mentre i testi formali preferiscono parole olandesi: gegevens (dati) invece di data.
+5. Het model is getraind op ...: trainen (addestrare) ha il participio getraind (radice train, finale d per il 't kofschip). Evacueren, signaleren e uitrollen (estendere, lanciare su larga scala) sono verbi frequenti nel linguaggio tecnico.
+notes.en:
+1. Gedownload, geüpdatet, geüpload, gemaild, gecheckt, gebackupt, geprint: English verbs are integrated as weak verbs (downloaden, updaten, uploaden, mailen, checken, backuppen, printen). The participle is ge- + stem + -d or -t, following the 't kofschip rule (if the stem ends in t, k, f, s, ch or p): gecheckt, gebackupt, geüpdatet, but gedownload, gemaild, getraind.
+2. The diaeresis: ge + update becomes geüpdatet and ge + upload becomes geüpload; the dots show that the u is pronounced separately and does not merge with the e of ge-.
+3. Separable verbs put ge- inside: ik print het uit, het is uitgeprint. Download and upload are not separable in this way: gedownload, geüpload.
+4. Back-up (noun with hyphen) and the verb backuppen (participle gebackupt); de cloud, de server, het algoritme, de hacker, de data. Femke and Ruben use many anglicisms, while formal texts prefer Dutch words: gegevens (data) instead of data.
+5. Het model is getraind op ...: trainen (to train) has the participle getraind (stem train, final d by the 't kofschip rule). Evacueren, signaleren and uitrollen (to roll out) are common in technical language.
+notes.es:
+1. Gedownload, geüpdatet, geüpload, gemaild, gecheckt, gebackupt, geprint: los verbos ingleses se integran como verbos débiles (downloaden, updaten, uploaden, mailen, checken, backuppen, printen). El participio es ge- + raíz + -d o -t, según la regla del 't kofschip (si la raíz termina en t, k, f, s, ch o p): gecheckt, gebackupt, geüpdatet, pero gedownload, gemaild, getraind.
+2. La diéresis: ge + update da geüpdatet y ge + upload da geüpload; los puntos indican que la u se pronuncia aparte y no se funde con la e de ge-.
+3. Los verbos separables llevan ge- en medio: ik print het uit, het is uitgeprint. Download y upload no son separables así: gedownload, geüpload.
+4. Back-up (sustantivo con guion) y el verbo backuppen (participio gebackupt); de cloud, de server, het algoritme, de hacker, de data. Femke y Ruben usan muchos anglicismos, mientras que los textos formales prefieren palabras neerlandesas: gegevens (datos) en lugar de data.
+5. Het model is getraind op ...: trainen (entrenar) tiene el participio getraind (raíz train, final d por la regla del 't kofschip). Evacueren, signaleren y uitrollen (desplegar) son frecuentes en el lenguaje técnico.
+
+ex1:
+- Ik heb het bestand gedownload en geüpdatet.
+  it: Ho scaricato e aggiornato il file.
+  en: I have downloaded and updated the file.
+  es: He descargado y actualizado el archivo.
+- Het model is getraind op tien jaar data.
+  it: Il modello è addestrato su dieci anni di dati.
+  en: The model has been trained on ten years of data.
+  es: El modelo ha sido entrenado con diez años de datos.
+- Ik heb je het rapport gemaild en uitgeprint.
+  it: Ti ho mandato il rapporto per mail e l'ho stampato.
+  en: I have emailed you the report and printed it out.
+  es: Te he enviado el informe por correo y lo he imprimido.
+- Er wordt elke nacht een back-up gemaakt.
+  it: Ogni notte viene fatto un backup.
+  en: A backup is made every night.
+  es: Cada noche se hace una copia de seguridad.
+
+ex2:
+- Heb je de nieuwe versie al [gedownload]?
+  it: Hai già scaricato la nuova versione?
+  en: Have you already downloaded the new version?
+  es: ¿Ya has descargado la nueva versión?
+- De software is [geüpdatet].
+  it: Il software è stato aggiornato.
+  en: The software has been updated.
+  es: El programa ha sido actualizado.
+- Ik heb de uitkomsten [gecheckt].
+  it: Ho controllato i risultati.
+  en: I have checked the results.
+  es: He comprobado los resultados.
+- Alles draait op onze eigen [server], niet in de [cloud].
+  it: Tutto gira sul nostro server, non nel cloud.
+  en: Everything runs on our own server, not in the cloud.
+  es: Todo funciona en nuestro propio servidor, no en la nube.

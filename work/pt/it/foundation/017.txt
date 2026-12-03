@@ -1,0 +1,74 @@
+course: pt
+stage: foundation
+bases: it
+
+== 17 A1
+numeral: Décima sétima lição
+numeral.pron.it: *dè*sima *sè*tima li*sauⁿ*
+title: No centro de saúde
+title.it: Dal medico
+
+dialogue:
+- Então, o que é que tem?
+  it: Allora, che cos'ha?
+  pron.it: eⁿ*tauⁿ*, u chè chë teiⁿ?
+- Dói-me a cabeça, senhor doutor.
+  it: Mi fa male la testa, dottore.
+  pron.it: dòi-ma ca*bé*sa, së*gnór* do*tór*.
+- Desde quando?
+  it: Da quando?
+  pron.it: *déj*dë *cuaⁿ*du?
+- Desde segunda-feira.
+  it: Da lunedì.
+  pron.it: *déj*dë së*guⁿ*da-*fèi*ra.
+- Qual é a sua profissão?
+  it: Qual è la sua professione?
+  pron.it: cual è a *su*a prufi*sauⁿ*?
+- Sou professor de português para estrangeiros.
+  it: Sono professore di portoghese per stranieri.
+  pron.it: so pru'f*sór* dë purtu*ghésh* *pa*ra 'shtraⁿ*jèi*rush.
+- Ah. Tem de descansar. Duas semanas sem verbos irregulares.
+  it: Ah. Deve riposare. Due settimane senza verbi irregolari.
+  pron.it: a. teiⁿ dë dëshcaⁿ*sar*. *du*ash së*ma*nash seiⁿ *vér*bu zi'rrgu*la*rësh.
+
+sounds.it:
+1. La e di pro-fes-sor sparisce, e la sillaba accentata è l'ultima: professor si legge pru'f*sór*.
+2. Il ç di cabeça è una s sorda: ca*bé*sa, come in sole.
+
+notes.it:
+1. O que é que tem?: vuol dire che cos'ha, cioè che cosa non va. Non vuol dire "che cosa possiede": tem è il presente di ter, avere (lezione 8), usato qui per la salute.
+2. Dói-me a cabeça: doer, fare male. In portoghese la cosa che fa male è il soggetto (a cabeça dói), e la persona è un pronome dopo il verbo (me): mi fa male la testa.
+3. Desde quando?: da quando? Desde vuol dire da, nel senso di a partire da: desde segunda-feira, da lunedì.
+4. Qual é a sua profissão?: a sua è il possessivo seu, sua della lezione 14, usato qui con il senhor: la sua professione.
+5. Sou professor, estou cansado: ser dice che cosa una persona è (sono professore), estar come sta adesso (sono stanco, lezione 3). L'italiano usa essere per tutti e due.
+6. Tem de descansar: ter de più infinito vuol dire dovere: deve riposare. In Brasile si dice più spesso ter que.
+
+ex1:
+- Estou cansado desde segunda-feira.
+  it: Sono stanco da lunedì.
+- A senhora tem de descansar.
+  it: La signora deve riposare.
+- Sou professor de português.
+  it: Sono professore di portoghese.
+- Qual é a tua profissão?
+  it: Qual è il tuo lavoro?
+- Não me dói a cabeça.
+  it: Non mi fa male la testa.
+
+ex2:
+- Dói-me a [cabeça].
+  it: Mi fa male la testa.
+- Sou [professor] de português.
+  it: Sono professore di portoghese.
+- Tem [de] descansar.
+  it: Deve riposare.
+- Estou [cansado] desde segunda-feira.
+  it: Sono stanco da lunedì.
+- O que é que [tem]?
+  it: Che cos'ha?
+
+culture.it:
+In Portogallo la sanità pubblica si riceve al centro de saúde. Ognuno ha un médico de família e un número de utente, il numero con cui è iscritto al servizio sanitario. Doutor è il titolo che si dà ai medici e, più in generale, a chi ha una laurea: per questo il paziente dice senhor doutor.
+
+aside.it:
+Sei quasi arrivato alla terza settimana: le cose cominciano ad assestarsi da sole.

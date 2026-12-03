@@ -1,0 +1,90 @@
+"""Checks lengthened lessons against their originals.
+usage: python3 -I lengthen_check.py <dir> <orig dir> [from] [to]
+For each lesson: the dialogue's words against the books' curve (Perfectionnement
+when the path names it), every original dialogue line still inside one new line
+(word for word), the original last line still last, one voice per line, the
+line cap, notes in order.
+python3 -I lengthen_check.py --target <stage> <n> prints the target of lesson n."""
+import re
+import sys
+from pathlib import Path
+
+WORD = re.compile(r"[^\W\d_]+(?:['’][^\W\d_]+)*", re.UNICODE)
+# Median words per lesson of the Assimil books (work/analysis), smoothed: they grow,
+# then stay level (Foundation from about lesson 60, Perfectionnement from 40).
+CURVE = {
+    "foundation": [(1, 35), (7, 50), (14, 75), (20, 90), (30, 110), (40, 125), (50, 135), (60, 150), (70, 155), (100, 155)],
+    "perfectionnement": [(1, 200), (10, 220), (20, 255), (30, 290), (40, 320), (70, 320)],
+}
+
+
+def target(stage, n):
+    """(aim, lo, hi, max lines) for lesson n: lo 0.9 of the curve, hi 1.35."""
+    pts = CURVE[stage]
+    t = pts[-1][1]
+    for (a, x), (b, y) in zip(pts, pts[1:]):
+        if a <= n <= b:
+            t = x + (y - x) * (n - a) / (b - a)
+            break
+    cap = 28 if stage == "perfectionnement" else 12 if n < 15 else 16 if n < 30 else 18
+    return round(t), round(0.9 * t), round(1.35 * t), cap
+
+
+assert target("foundation", 1)[:3] == (35, 32, 47) and target("foundation", 80)[0] == 155
+assert target("perfectionnement", 45)[0] == 320 and target("foundation", 10)[3] == 12
+
+
+def parse(text):
+    sec, d, voices, kind = None, [], [], ""
+    for line in text.split("\n"):
+        if line.startswith("voices:"):
+            voices = line.split(":", 1)[1].split()
+        if line.startswith("kind:"):
+            kind = line.split(":", 1)[1].strip()
+        m = re.match(r"^([a-z0-9.]+):\s*$", line)
+        if m:
+            sec = m.group(1)
+        elif sec == "dialogue" and line.startswith("- "):
+            d.append(line[2:])
+    return d, voices, kind
+
+
+def norm(s):
+    return " ".join(w.lower() for w in WORD.findall(s))
+
+
+def main():
+    if sys.argv[1] == "--target":
+        print(*target(sys.argv[2], int(sys.argv[3])))
+        return
+    stage = "perfectionnement" if "perfectionnement" in sys.argv[1] else "foundation"
+    new, orig = Path(sys.argv[1]), Path(sys.argv[2])
+    a, b = (int(sys.argv[3]), int(sys.argv[4])) if len(sys.argv) > 4 else (1, 999)
+    for f in sorted(new.glob("*.txt")):
+        n = int(f.stem)
+        if not a <= n <= b:
+            continue
+        d, voices, kind = parse(f.read_text())
+        od, _, _ = parse((orig / f.name).read_text())
+        if kind == "revision":
+            continue
+        words = sum(len(WORD.findall(s)) for s in d)
+        _, lo, hi, cap = target(stage, n)
+        probs = []
+        if not lo <= words <= hi:
+            probs.append(f"{words} words (target {lo}-{hi})")
+        if len(d) > max(cap, len(od)):
+            probs.append(f"{len(d)} lines (at most {cap})")
+        if len(voices) != len(d):
+            probs.append(f"voices: {len(voices)} for {len(d)} lines")
+        for o in od:
+            # exactly, punctuation included: other lessons and the book quote it
+            # (a final . ? ! may give way to the clause that now follows)
+            if not any(o.strip().rstrip(".?!…") in x for x in d):
+                probs.append(f"original line changed or lost: {o}")
+        if od and d and norm(od[-1]) not in norm(d[-1]):
+            probs.append("the original last line is no longer last")
+        print(f"{f.name}: {'ok' if not probs else '; '.join(probs)} ({len(od)}→{len(d)} lines, {sum(len(WORD.findall(s)) for s in od)}→{words} words)")
+
+
+main()

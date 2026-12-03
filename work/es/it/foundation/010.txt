@@ -1,0 +1,122 @@
+course: es
+stage: foundation
+bases: en it
+
+== 10 A1
+numeral: Lección décima
+numeral.pron.en: lék*cion* *dé*cima
+numeral.pron.it: lek*θion* *de*θima
+title: Mi hermana
+title.en: My sister
+title.it: Mia sorella
+
+voices: m f m f m f m f
+dialogue:
+- ¿Quién es la chica de la foto?
+  en: Who is the girl in the photo?
+  pron.en: ¿kién éss la *tchi*ca dé la *fo*to?
+  it: Chi è la ragazza della foto?
+  pron.it: ¿chien es la *ci*ca de la *fo*to?
+- Es mi hermana Lucía. Es médica.
+  en: It's my sister Lucía. She's a doctor. (Is doctor.)
+  pron.en: éss mi ér*ma*na lou*ci*a. éss *mé*dica.
+  it: È mia sorella Lucía. È medico.
+  pron.it: es mi er*ma*na lu*θi*a. es *me*dica.
+- ¿Y dónde vive?
+  en: And where does she live?
+  pron.en: ¿i *don*dé *bi*bé?
+  it: E dove vive?
+  pron.it: ¿i *don*de *bi*be?
+- Vive en Londres. Trabaja en un hospital.
+  en: She lives in London. She works in a hospital.
+  pron.en: *bi*bé én *lon*dréss. tra*ba*Ha én oun osspi*tal*.
+  it: Vive a Londra. Lavora in un ospedale.
+  pron.it: *bi*be en *lon*dres. tra*ba*χa en un ospi*tal*.
+- ¿Es simpática?
+  en: Is she nice?
+  pron.en: ¿éss sim*pa*tica?
+  it: È simpatica?
+  pron.it: ¿es sim*pa*tica?
+- Muy simpática. Pero siempre está cansada.
+  en: Very nice. But she is always tired.
+  pron.en: moui sim*pa*tica. *pé*ro *siém*pré éss*ta* can*ssa*da.
+  it: Molto simpatica. Ma è sempre stanca.
+  pron.it: mui sim*pa*tica. *pe*ro *siem*pre es*ta* can*sa*da.
+- ¿Por el trabajo?
+  en: Because of work? (For the work?)
+  pron.en: ¿por él tra*ba*Ho?
+  it: Per il lavoro?
+  pron.it: ¿por el tra*ba*χo?
+- No. Por sus tres niños.
+  en: No. Because of her three children. (No. For her three children.)
+  pron.en: no. por souss tréss *ni*gnoss.
+  it: No. Per i suoi tre figli.
+  pron.it: no. por sus tres *ni*gnos.
+
+sounds.en:
+1. The j of trabaja is the rough H of Javier in lesson 2: tra*ba*Ha. The h of hospital is silent.
+2. The stress falls on the first syllable of médica and on the second of simpática: *mé*dica, sim*pa*tica. Both words carry a written accent, which shows where the voice goes.
+3. The ñ of niños is the ni of onion, as in lesson 5: *ni*gnoss.
+
+sounds.it:
+1. La j di trabaja è il χ della lezione 2, la aspirazione rauca di Javier: tra*ba*χa. La h di hospital non si sente, come la h di «hotel».
+2. Médica e simpática portano l'accento scritto, e la voce cade sulla sillaba che lo porta, come in italiano: *me*dica, sim*pa*tica.
+3. La ñ di niños è gn, come in «bagno», come in España della lezione 5: *ni*gnos.
+
+notes.en:
+1. Es médica, es simpática, está cansada: ser for what someone is, a doctor and nice; estar for how someone is today, tired. The same person takes either verb, and English says "she is" for both, so the meaning must choose.
+2. Médica after ser is a job with no article: es médica, "she's a doctor", where English says "a doctor" and Spanish needs no un.
+3. Mi, tu, su: mi hermana, "my sister". Tu without an accent is "your", as in lesson 7; su, "his, her, their or your", takes an -s before a plural noun: sus tres niños, "her three children".
+4. Vive is the form of vivir, to live, for she: vivo was the form for I in lesson 5. Trabaja is trabajar, to work, with the same -ar ending as hablar and estudiar in lesson 7: trabaja for she.
+5. Simpática: "nice" or "friendly". It is not the English "sympathetic", which is comprensivo: a false friend to watch.
+6. Siempre está cansada: "she is always tired". Siempre, always, usually goes before the verb in Spanish, where English puts it after "is".
+7. Por el trabajo, por sus niños: por means "because of" here, a cause. The other word for "for", para, was in lesson 6: para hoy. Lesson 14 puts the two side by side.
+
+notes.it:
+1. Es médica, es simpática, está cansada: ser per ciò che una persona è, estar per come sta oggi. In italiano sono tutti essere (è medico, è simpatica, è stanca), e qui lo spagnolo distingue, mentre il senso di una stessa persona sceglie il verbo.
+2. Médica dopo ser è una professione senza articolo: es médica. Anche in italiano, con essere, la professione non vuole articolo: è medico. Dove l'inglese mette «a doctor», qui non c'è nulla.
+3. Mi hermana è «mia sorella», senza articolo come in italiano. Mi casa invece vuole l'articolo in italiano: la mia casa. Tu senza accento è «tuo», come nella lezione 7. Su vale per lui, lei, Lei e loro, e davanti a un plurale prende la -s: sus tres niños = i suoi tre figli. Su non cambia con il genere della cosa posseduta; in italiano suo e sua sì.
+4. Vive è la forma di vivir per lei: vivo era per io, nella lezione 5. Trabaja è trabajar, lavorare, con la desinenza -a delle forme in -ar, come hablar e estudiar nella lezione 7. In italiano lavora ha la stessa desinenza.
+5. Simpática: «simpatica», con lo stesso senso dell'italiano: qui non c'è nessun falso amico.
+6. Siempre está cansada: in spagnolo siempre va prima del verbo. In italiano va tra il verbo essere e l'aggettivo: è sempre stanca. Cambia il posto, non il senso.
+7. Por el trabajo, por sus niños: por indica la causa, come l'italiano per il lavoro e per i figli. Para, «per» di destinazione o di scopo, è nella lezione 6: para hoy. L'italiano dice per in tutti e due i casi; lo spagnolo li separa, e le vedremo insieme nel ripasso della lezione 14.
+
+ex1:
+- Mi hermana vive en Londres.
+  en: My sister lives in London.
+  it: Mia sorella vive a Londra.
+- Mi hermana es simpática y trabaja aquí.
+  en: My sister is nice and she works here.
+  it: Mia sorella è simpatica e lavora qui.
+- Mi hermana trabaja en Londres.
+  en: My sister works in London.
+  it: Mia sorella lavora a Londra.
+- Mi hermana está cansada.
+  en: My sister is tired.
+  it: Mia sorella è stanca.
+- ¿Quién vive aquí?
+  en: Who lives here?
+  it: Chi vive qui?
+
+ex2:
+- Mi hermana es [médica].
+  en: My sister is a doctor.
+  it: Mia sorella è medico.
+- Mi hermana [vive] en Londres.
+  en: My sister lives in London.
+  it: Mia sorella vive a Londra.
+- Trabaja en un [hospital] de Londres.
+  en: She works in a hospital in London.
+  it: Lavora in un ospedale di Londra.
+- Mi hermana [es] muy simpática.
+  en: My sister is very nice.
+  it: Mia sorella è molto simpatica.
+- Hoy [está] muy cansada.
+  en: Today she is very tired.
+  it: Oggi è molto stanca.
+
+culture.en:
+Spaniards have two surnames: the first from the father, the second from the mother. Married people keep their own names, and a woman does not have to take her husband's surname.
+
+culture.it:
+Gli spagnoli hanno due cognomi: il primo del padre, il secondo della madre. In Italia di solito se ne porta uno solo. Anche in Italia la donna sposata conserva il proprio cognome, e non deve prendere quello del marito.

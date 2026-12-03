@@ -1,0 +1,127 @@
+course: zh
+
+== 107 B2
+title: 李明的应用上线了
+title.it: L'app di Li Ming è online
+title.en: Li Ming's app goes live
+title.es: La aplicación de Li Ming ya está en línea
+
+dialogue:
+- 马可，我的翻译应用今天终于上线了！你能不能帮我测试一下？
+  pron: Mǎkě, wǒ de fānyì yìngyòng jīntiān zhōngyú shàngxiàn le! Nǐ néng bu néng bāng wǒ cèshì yíxià?
+  it: Marco, la mia app di traduzione oggi è finalmente online (salita-linea)! Mi dai una mano a collaudarla?
+  en: Marco, my translation app finally went live (went up the line) today! Can you help me test it?
+  es: Marco, mi aplicación de traducción por fin ha salido hoy (subido a la línea). ¿Me ayudas a probarla?
+- 恭喜恭喜！我先用它来翻译一句意大利语试试。
+  pron: Gōngxǐ gōngxǐ! Wǒ xiān yòng tā lái fānyì yí jù Yìdàlìyǔ shìshi.
+  it: Congratulazioni! Intanto la uso per (usare lei venire) tradurre una frase italiana, per vedere.
+  en: Congratulations! First I'll use it to (use it come) translate an Italian sentence and see.
+  es: ¡Enhorabuena! Primero la uso para (usar ella venir) traducir una frase en italiano, a ver.
+- 你随便输入。我们根据几百万句真实的对话训练了它，准确率已经达到百分之九十五。
+  pron: Nǐ suíbiàn shūrù. Wǒmen gēnjù jǐ bǎi wàn jù zhēnshí de duìhuà xùnliànle tā, zhǔnquèlǜ yǐjīng dádào bǎi fēn zhī jiǔshíwǔ.
+  it: Scrivi quello che vuoi. L'abbiamo addestrata in base a (appoggiandoci a) qualche milione di frasi di dialoghi reali, e la precisione (tasso di esattezza) è già al 95 per cento.
+  en: Type whatever you like. We trained it on (relying on) a few million sentences of real dialogue, and its accuracy (exactness rate) has already reached 95 per cent.
+  es: Escribe lo que quieras. La hemos entrenado a partir de (basándonos en) unos millones de frases de diálogos reales, y la precisión (tasa de exactitud) ya llega al 95 por ciento.
+- 我输入的是“Non ho parole”。它翻成了“我没有单词”……这是什么意思？
+  pron: Wǒ shūrù de shì “Non ho parole”. Tā fānchéngle “wǒ méiyǒu dāncí”…… zhè shì shénme yìsi?
+  it: Ho scritto «Non ho parole». Ha tradotto «io non ho vocaboli»… che vuol dire?
+  en: I typed "Non ho parole". It came out as "I have no vocabulary words"... what does that mean?
+  es: He escrito «Non ho parole». Lo ha traducido como «no tengo vocablos»… ¿qué significa eso?
+- 哎呀，它把俗语当成字面意思了。看来固定说法还是它的弱点。
+  pron: Āiyā, tā bǎ súyǔ dàngchéng zìmiàn yìsi le. Kànlái gùdìng shuōfa háishi tā de ruòdiǎn.
+  it: Ahi, ha preso un modo di dire per il senso letterale (superficie-della-lettera). A quanto pare le espressioni fisse sono ancora il suo punto debole.
+  en: Oh dear, it took an idiom at its literal meaning (face-of-the-character meaning). It seems set phrases are still its weak point.
+  es: Vaya, ha tomado un dicho en su sentido literal (superficie del carácter). Parece que las expresiones fijas siguen siendo su punto débil.
+- 能否在应用里加一个“报告错误”的按钮？用户可以用它来告诉你们哪里翻错了。
+  pron: Néngfǒu zài yìngyòng li jiā yí ge “bàogào cuòwù” de ànniǔ? Yònghù kěyǐ yòng tā lái gàosu nǐmen nǎli fāncuò le.
+  it: Si potrebbe (può-o-no) aggiungere nell'app un pulsante «segnala un errore»? Gli utenti lo userebbero per dirvi dove ha sbagliato la traduzione.
+  en: Could you (can-or-not) add a "report an error" button to the app? Users could use it to tell you where it translated wrongly.
+  es: ¿Podríais (puede-o-no) añadir en la aplicación un botón de «informar de un error»? Los usuarios lo usarían para deciros dónde se ha traducido mal.
+- 好主意。我们还打算用用户的反馈来改进模型，一个月更新一次。
+  pron: Hǎo zhǔyi. Wǒmen hái dǎsuàn yòng yònghù de fǎnkuì lái gǎijìn móxíng, yí ge yuè gēngxīn yí cì.
+  it: Buona idea. Pensiamo anche di usare i riscontri degli utenti per migliorare il modello, con un aggiornamento al mese.
+  en: Good idea. We also plan to use user feedback to improve the model, with one update a month.
+  es: Buena idea. También pensamos usar las opiniones de los usuarios para mejorar el modelo, con una actualización al mes.
+- 不过它翻译日常句子确实很准。我用它来问路，对方马上就听懂了。
+  pron: Búguò tā fānyì rìcháng jùzi quèshí hěn zhǔn. Wǒ yòng tā lái wènlù, duìfāng mǎshàng jiù tīngdǒng le.
+  it: Però le frasi di tutti i giorni le traduce davvero bene. L'ho usata per chiedere la strada e l'altro ha capito subito.
+  en: But it really does translate everyday sentences accurately. I used it to ask the way and the other person understood at once.
+  es: Pero las frases cotidianas sí las traduce muy bien. La he usado para preguntar el camino y la otra persona ha entendido enseguida.
+- 太好了！那你能不能用意大利语帮我写一份使用说明？
+  pron: Tài hǎo le! Nà nǐ néng bu néng yòng Yìdàlìyǔ bāng wǒ xiě yí fèn shǐyòng shuōmíng?
+  it: Benissimo! Allora mi scriveresti in italiano le istruzioni per l'uso?
+  en: Wonderful! Then could you write the instructions for use in Italian for me?
+  es: ¡Estupendo! Entonces, ¿me escribirías en italiano las instrucciones de uso?
+- 没问题。不过我要收费，请我吃一顿火锅吧。
+  pron: Méi wèntí. Búguò wǒ yào shōufèi, qǐng wǒ chī yí dùn huǒguō ba.
+  it: Nessun problema. Ma voglio essere pagato: offrimi una fondue cinese (pentola di fuoco).
+  en: No problem. But I charge a fee: treat me to hotpot.
+  es: Ningún problema. Pero cobro: invítame a un fondue chino (olla de fuego).
+- 成交！明天晚上，老陈茶馆旁边那家。
+  pron: Chéngjiāo! Míngtiān wǎnshang, Lǎo Chén cháguǎn pángbiān nà jiā.
+  it: Affare fatto! Domani sera, in quello accanto alla casa da tè di Lao Chen.
+  en: Deal! Tomorrow evening, the one next to Lao Chen's teahouse.
+  es: ¡Trato hecho! Mañana por la noche, el que está al lado de la casa de té de Lao Chen.
+
+notes.it:
+1. 用……来…… "usare … per …": 用它来翻译, 用用户的反馈来改进模型. Prima si dice lo strumento (用 + oggetto), poi lo scopo (来 + verbo). È il modo normale di dire "serve a, lo uso per".
+2. 能否 è la forma scritta e un po' formale di 能不能 "è possibile?": 能否加一个按钮？ Si trova in email, annunci e richieste cortesi; a voce si preferisce 能不能.
+3. 根据 "in base a, sulla scorta di" introduce la fonte di un'affermazione: 根据几百万句对话训练. In 根据……训练 il verbo viene dopo, e 根据 può aprire anche la frase: 根据我的经验，……
+4. 准确率 "tasso di esattezza": 率 si aggiunge a un verbo o aggettivo per fare un tasso (成功率, 通过率, 出生率). 百分之九十五 si legge "per cento nove-dieci-cinque", cioè 95%; con le frazioni il modello è 百分之 + numero.
+5. 上线 "andare online" vale per app, siti, prodotti; 俗语 e 固定说法 sono modi di dire e locuzioni fisse, che le macchine traducono ancora alla lettera. 火锅 è la "pentola di fuoco" che si cuoce a tavola.
+notes.en:
+1. 用……来…… "use … to …": 用它来翻译, 用用户的反馈来改进模型. First the tool (用 + object), then the purpose (来 + verb). It is the normal way to say "use it for".
+2. 能否 is the written, slightly formal form of 能不能 "is it possible to?": 能否加一个按钮？ You see it in emails, notices and polite requests; speech prefers 能不能.
+3. 根据 "on the basis of" introduces the source of a claim: 根据几百万句对话训练. The verb follows (根据……训练), and 根据 can also open the sentence: 根据我的经验，……
+4. 准确率 "accuracy rate": 率 added to a verb or adjective makes a rate (成功率, 通过率, 出生率). 百分之九十五 is 95%; percentages always take the pattern 百分之 + number.
+5. 上线 "go live" is used for apps, websites and products; 俗语 and 固定说法 are idioms and fixed phrases, which machines still translate word for word. 火锅 is the "fire pot" you cook at the table.
+notes.es:
+1. 用……来…… "usar … para …": 用它来翻译, 用用户的反馈来改进模型. Primero la herramienta (用 + objeto), luego el fin (来 + verbo). Es la forma normal de decir "lo uso para".
+2. 能否 es la forma escrita y algo formal de 能不能 "¿es posible…?": 能否加一个按钮？ Aparece en correos, avisos y peticiones corteses; en la conversación se prefiere 能不能.
+3. 根据 "según, a partir de" introduce la fuente de una afirmación: 根据几百万句对话训练. El verbo va detrás, y 根据 también puede abrir la frase: 根据我的经验，……
+4. 准确率 "tasa de acierto": 率 añadido a un verbo o adjetivo forma una tasa (成功率, 通过率, 出生率). 百分之九十五 es el 95 %; los porcentajes siguen siempre el modelo 百分之 + número.
+5. 上线 "salir en línea" se dice de apps, webs y productos; 俗语 y 固定说法 son dichos y expresiones fijas, que las máquinas aún traducen palabra por palabra. 火锅 es la "olla de fuego" que se cuece en la mesa.
+
+ex1:
+- 我想用这个应用来学中文。
+  pron: Wǒ xiǎng yòng zhège yìngyòng lái xué Zhōngwén.
+  it: Voglio usare questa app per studiare il cinese.
+  en: I want to use this app to study Chinese.
+  es: Quiero usar esta aplicación para estudiar chino.
+- 根据天气预报，明天会下雨。
+  pron: Gēnjù tiānqì yùbào, míngtiān huì xià yǔ.
+  it: Secondo le previsioni del tempo, domani pioverà.
+  en: According to the weather forecast, it will rain tomorrow.
+  es: Según el pronóstico del tiempo, mañana lloverá.
+- 能否请您把这份说明翻译成中文？
+  pron: Néngfǒu qǐng nín bǎ zhè fèn shuōmíng fānyì chéng Zhōngwén?
+  it: Potrebbe tradurre in cinese queste istruzioni?
+  en: Could you translate these instructions into Chinese?
+  es: ¿Podría traducir estas instrucciones al chino?
+- 这个应用的准确率比去年高多了。
+  pron: Zhège yìngyòng de zhǔnquèlǜ bǐ qùnián gāo duō le.
+  it: La precisione di questa app è molto più alta dell'anno scorso.
+  en: This app's accuracy is much higher than last year.
+  es: La precisión de esta aplicación es mucho mayor que la del año pasado.
+
+ex2:
+- 我们[用]手机[来]付钱。
+  pron: Wǒmen yòng shǒujī lái fù qián.
+  it: Paghiamo con il cellulare.
+  en: We pay using our phones.
+  es: Pagamos con el móvil.
+- [根据]我的经验，这样做比较快。
+  pron: Gēnjù wǒ de jīngyàn, zhèyàng zuò bǐjiào kuài.
+  it: Per la mia esperienza, così è più veloce.
+  en: From my experience, doing it this way is quicker.
+  es: Por mi experiencia, así es más rápido.
+- [能否]给我一点儿时间考虑一下？
+  pron: Néngfǒu gěi wǒ yìdiǎnr shíjiān kǎolǜ yíxià?
+  it: Potrebbe darmi un po' di tempo per pensarci?
+  en: Could you give me a little time to think it over?
+  es: ¿Podría darme un poco de tiempo para pensarlo?
+- 这个软件的[准确率]已经达到百分之九十。
+  pron: Zhège ruǎnjiàn de zhǔnquèlǜ yǐjīng dádào bǎi fēn zhī jiǔshí.
+  it: La precisione di questo software ha già raggiunto il 90 per cento.
+  en: This software's accuracy has already reached 90 per cent.
+  es: La precisión de este programa ya ha llegado al 90 por ciento.

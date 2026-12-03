@@ -1,0 +1,77 @@
+course: es
+stage: foundation
+bases: en
+
+== 37 A2
+numeral: Lección treinta y siete
+numeral.pron.en: lék*cion* *tréïn*ta i *sié*té
+title: ¿A qué hora soléis cenar?
+title.en: What time do you usually have dinner?
+
+dialogue:
+- ¿A qué hora soléis cenar?
+  en: What time do you usually have dinner?
+  pron.en: … so*léïss* cé*nar*
+- A las diez, más o menos.
+  en: At ten, more or less.
+- ¿A las diez? Yo a las diez suelo estar en la cama.
+  en: At ten? I'm usually in bed by ten.
+  pron.en: … *ca*ma
+- ¿Y a qué hora comes?
+  en: And what time do you have lunch?
+  pron.en: … *co*méss
+- A la una.
+  en: At one.
+- ¿A la una? Aquí a la una tomamos el aperitivo.
+  en: At one? Here at one we have a drink before lunch.
+  pron.en: … to*ma*moss … apéri*ti*bo
+- ¿Y la merienda?
+  en: And the afternoon snack?
+  pron.en: … mé*rién*da
+- A las seis.
+  en: At six.
+  pron.en: … séïss
+- Entonces, ¿cuántas veces coméis al día?
+  en: So how many times a day do you eat?
+  pron.en: … *couan*tass … co*méïss* … *di*a
+- Cinco. Pero poco.
+  en: Five. But not much each time. (Five. But little.)
+- ¿Poco? ¿Eso es poco?
+  en: Not much? You call that not much? (Little? That is little?)
+  pron.en: … *é*sso …
+
+notes.en:
+1. Soler means "to usually do", and it takes an infinitive after it: suelo estar, "I am usually". Its stem changes to sue- in suelo, but not in soléis, the form for you all, which keeps the o.
+2. Soléis is the vosotros form, the Spanish "you all", used here to the whole family, as Spaniards use it for a group of people addressed together.
+3. Comer means both "to eat" and "to have lunch", the main meal of the middle of the day. So ¿A qué hora comes? is "What time do you have lunch?"
+4. Only one o'clock takes the singular: a la una. Every other hour takes the plural, a las diez, a las seis.
+5. Aperitivo is the drink, and often a small snack, before lunch. Tomamos is "we have", as in "we have a drink".
+6. English puts "usually" after "am"; Spanish puts suelo before the infinitive, so estar comes last: suelo estar en la cama.
+7. Poco means "little" or "not much". cinco, pero poco is "five, but not much each time".
+
+ex1:
+- Suelo cenar a las nueve.
+  en: I usually have dinner at nine.
+- ¿A qué hora comes?
+  en: What time do you have lunch?
+- Yo suelo estar en casa a las ocho.
+  en: I am usually at home at eight.
+- Coméis cuatro veces al día.
+  en: You eat four times a day.
+- Soléis cenar tarde, ¿no?
+  en: You usually have dinner late, don't you?
+
+ex2:
+- [Suelo] cenar tarde.
+  en: I usually have dinner late.
+- ¿A qué hora [comes]?
+  en: What time do you have lunch?
+- Yo [suelo] estar en casa a las ocho.
+  en: I am usually at home at eight.
+- [Coméis] cuatro veces al día.
+  en: You eat four times a day.
+- [Soléis] cenar tarde.
+  en: You usually have dinner late.
+
+culture.en:
+Spanish meal times are later than English ones: lunch is often at two or three, and dinner at nine or ten.

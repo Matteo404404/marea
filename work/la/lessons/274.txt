@@ -1,0 +1,163 @@
+course: la
+
+== 274 C2
+title: Editio critica
+title.it: L'edizione critica
+title.en: The critical edition
+title.es: La edición crítica
+
+dialogue:
+- Magister, ante me iacent tres testes: codex Pergulensis, quem Antonius invenit, apographum Romanum, et editio Veneta prima.
+  pron: Magister, ante mē iacent trēs testēs: cōdex Pergulēnsis, quem Antōnius invēnit, apographum Rōmānum, et ēditiō Venēta prīma.
+  it: Maestro, ho davanti a me tre testimoni: il codice di Pergola, che Antonio trovò, l'apografo romano e la prima edizione veneziana.
+  en: Master, I have three witnesses before me: the Pergola codex, which Antonius found, the Roman copy and the first Venetian edition.
+  es: Maestro, tengo delante tres testigos: el códice de Pérgola, que encontró Antonio, el apógrafo romano y la primera edición veneciana.
+- Primum quaerendum est quo ordine hi testes inter se cohaereant; non omnes enim aequi sunt ponderis.
+  pron: Prīmum quaerendum est quō ōrdine hī testēs inter sē cohaereant; nōn omnēs enim aequī sunt ponderis.
+  it: Prima di tutto bisogna chiedersi in quale ordine questi testimoni siano legati tra loro; non tutti, infatti, hanno uguale peso.
+  en: First we must ask in what order these witnesses are connected with one another; for not all are of equal weight.
+  es: Lo primero que hay que preguntarse es en qué orden se relacionan entre sí estos testigos; no todos, en efecto, tienen el mismo peso.
+- Codex Pergulensis, quem P notabimus, lacunas habet, in quibus apographum, quod R vocabimus, verba deficientia addit; editio autem V eadem omittit.
+  pron: Cōdex Pergulēnsis, quem P nōtābimus, lacūnās habet, in quibus apographum, quod R vocābimus, verba dēfīcientia addit; ēditiō autem V eadem omittit.
+  it: Il codice di Pergola, che indicheremo con P, ha delle lacune, dove l'apografo, che chiameremo R, aggiunge le parole mancanti; l'edizione V, invece, le omette.
+  en: The Pergola codex, which we shall mark P, has gaps, where the copy, which we shall call R, adds the missing words; the edition V, however, omits them.
+  es: El códice de Pérgola, que señalaremos con P, tiene lagunas donde el apógrafo, que llamaremos R, añade las palabras que faltan; la edición V, en cambio, las omite.
+- Ergo apographum ex alio exemplari defluxit? Fortasse ex ipso codice Fuldensi, qui nunc periit.
+  pron: Ergō apographum ex aliō exemplārī dēfluxit? Fortasse ex ipsō cōdice Fuldēnsī, quī nunc periit.
+  it: Dunque l'apografo deriva da un altro esemplare? Forse dallo stesso codice di Fulda, che ora è perduto.
+  en: Then the copy descends from another exemplar? Perhaps from the Fulda codex itself, which is now lost.
+  es: ¿Entonces el apógrafo procede de otro ejemplar? Quizá del propio códice de Fulda, que ahora está perdido.
+- Ita censeo; errores enim communes in P et V reperio, in R non reperio: ex quo concludo R a meliore fonte pendere.
+  pron: Ita cēnseō; errōrēs enim commūnēs in P et V reperiō, in R nōn reperiō: ex quō conclūdō R ā meliōre fonte pendēre.
+  it: Così penso; trovo infatti errori comuni in P e V, in R non li trovo: ne concludo che R dipende da una fonte migliore.
+  en: So I think; for I find common errors in P and V, and none in R: from which I conclude that R depends on a better source.
+  es: Así lo creo; encuentro, en efecto, errores comunes en P y V, y en R no los encuentro: de lo cual concluyo que R depende de una fuente mejor.
+- Quid de apparatu? Sub textu varias lectiones ponam, ut lector iudicare possit utrum mihi an codicibus credere malit.
+  pron: Quid dē apparātū? Sub textū variās lectiōnēs pōnam, ut lēctor iūdicāre possit utrum mihi an cōdicibus crēdere mālit.
+  it: E l'apparato? Sotto il testo porrò le varianti, perché il lettore possa giudicare se preferisca credere a me o ai codici.
+  en: And the apparatus? Under the text I shall put the variant readings, so that the reader can judge whether he prefers to trust me or the manuscripts.
+  es: ¿Y el aparato? Bajo el texto pondré las variantes, para que el lector pueda juzgar si prefiere creerme a mí o a los códices.
+- Sigla brevia sint: cod. et codd. pro "codex" et "codices", om. pro "omittit", add. pro "addit", corr. pro "correxit", coni. pro "coniecit".
+  pron: Sīgla brevia sint: cod. et codd. prō "cōdex" et "cōdicēs", om. prō "omittit", add. prō "addit", corr. prō "correxit", coni. prō "coniēcit".
+  it: Le sigle siano brevi: cod. e codd. per "codice" e "codici", om. per "omette", add. per "aggiunge", corr. per "corresse", coni. per "congetturò".
+  en: Let the abbreviations be short: cod. and codd. for "codex" and "codices", om. for "omits", add. for "adds", corr. for "corrected", coni. for "conjectured".
+  es: Que las siglas sean breves: cod. y codd. por "códice" y "códices", om. por "omite", add. por "añade", corr. por "corrigió", coni. por "conjeturó".
+- Sed ubi omnes codices peccant, quid facies? Textum corrigere audebis?
+  pron: Sed ubi omnēs cōdicēs peccant, quid faciēs? Textum corrigere audēbis?
+  it: Ma dove tutti i codici sbagliano, che farai? Oserai correggere il testo?
+  en: But where all the manuscripts err, what will you do? Will you dare to correct the text?
+  es: Pero donde todos los códices yerran, ¿qué harás? ¿Te atreverás a corregir el texto?
+- Audebo, sed modeste: emendationem, si certa est, in textu ponam; si dubia, in apparatu tantum adscribam, cruce notatam.
+  pron: Audēbō, sed modestē: ēmendātiōnem, sī certa est, in textū pōnam; sī dubia, in apparātū tantum adscrībam, cruce nōtātam.
+  it: Oserò, ma con misura: la correzione, se è certa, la porrò nel testo; se è dubbia, la scriverò soltanto nell'apparato, segnata con una croce.
+  en: I shall dare, but modestly: the emendation, if it is certain, I shall put in the text; if doubtful, I shall write it only in the apparatus, marked with a cross.
+  es: Me atreveré, pero con moderación: la enmienda, si es segura, la pondré en el texto; si es dudosa, la anotaré solo en el aparato, marcada con una cruz.
+- Nolo editionem facere quae omnia ad ingenium editoris referat; veritas enim ex testibus quaeritur, non ex arbitrio.
+  pron: Nōlō ēditiōnem facere quae omnia ad ingenium ēditōris referat; vēritās enim ex testibus quaeritur, nōn ex arbitriō.
+  it: Non voglio fare un'edizione che riferisca tutto all'ingegno dell'editore; la verità, infatti, si cerca nei testimoni, non nell'arbitrio.
+  en: I do not wish to make an edition that refers everything to the editor's talent; for truth is sought from the witnesses, not from one's own will.
+  es: No quiero hacer una edición que lo refiera todo al ingenio del editor; la verdad, en efecto, se busca en los testigos, no en el arbitrio.
+- Hoc tamen scias: editor qui nihil mutat saepe errorem retinet, qui nimium mutat, suum ingenium pro antiquo ponit.
+  pron: Hoc tamen sciās: ēditor quī nihil mūtat saepe errōrem retinet, quī nimium mūtat, suum ingenium prō antīquō pōnit.
+  it: Questo però devi saperlo: l'editore che non cambia nulla spesso conserva l'errore, quello che cambia troppo mette il proprio ingegno al posto dell'antico.
+  en: Yet know this: the editor who changes nothing often keeps the error, and the one who changes too much puts his own talent in place of the ancient.
+  es: Sin embargo, sábelo: el editor que no cambia nada suele conservar el error, y el que cambia demasiado pone su propio ingenio en lugar del antiguo.
+- Itaque laborem dividamus: tu codices conferes, ego lectiones iudicabo; post annum, si di volent, liber in lucem exibit.
+  pron: Itaque labōrem dīvidāmus: tū cōdicēs cōnferēs, ego lectiōnēs iūdicābō; post annum, sī dī volent, liber in lūcem exībit.
+  it: Dividiamoci dunque il lavoro: tu collazionerai i codici, io giudicherò le lezioni; fra un anno, se gli dei vorranno, il libro uscirà alla luce.
+  en: So let us divide the work: you will collate the manuscripts, I shall judge the readings; in a year, if the gods are willing, the book will come out into the light.
+  es: Dividamos, pues, el trabajo: tú cotejarás los códices, yo juzgaré las lecciones; dentro de un año, si los dioses quieren, el libro saldrá a la luz.
+
+notes.it:
+1. Primum quaerendum est. Il gerundivo con est esprime obbligo (perifrastica
+   passiva): "bisogna chiedersi". Quo ordine... cohaereant è
+   un'interrogativa indiretta, quindi con il congiuntivo; lo stesso in
+   utrum... mallit.
+2. P, R, V; cod., codd., om., add., corr., coni. Nel latino filologico
+   dell'Ottocento il testo si accompagna a un apparato critico: sigle per i
+   testimoni (codici, apografi, edizioni) e abbreviazioni per ciò che hanno
+   fatto. Il plurale codd. raddoppia la consonante.
+3. Errores communes in P et V... R a meliore fonte pendere. La genealogia
+   dei testimoni si basa sugli errori comuni: chi condivide un errore deriva
+   da un antenato comune. Pendere ab + ablativo, "dipendere da".
+4. Si certa est, ponam; si dubia, adscribam. Per le congetture dubbie
+   l'edizione usa la croce (†, "crux desperationis"). Sciās, congiuntivo
+   esortativo di seconda persona, è una forma educata: "sappi"; nolo +
+   infinito dà il divieto o il rifiuto.
+5. Dall'italiano: apographum → apografo, codex → codice, editio → edizione,
+   apparatus → apparato, lectio → lezione, emendatio → emendazione,
+   coniectura → congettura, lacuna → lacuna. Il lavoro di questi filologi ha
+   reso leggibili le lettere di Marco.
+notes.en:
+1. Primum quaerendum est. The gerundive with est expresses obligation (the
+   passive periphrastic): "we must ask". Quo ordine... cohaereant is an
+   indirect question, hence the subjunctive; so is utrum... malit.
+2. P, R, V; cod., codd., om., add., corr., coni. In nineteenth-century
+   philological Latin the text is accompanied by a critical apparatus: sigla
+   for the witnesses (codices, copies, editions) and abbreviations for what
+   they did. The plural codd. doubles the consonant.
+3. Errores communes in P et V... R a meliore fonte pendere. The family tree
+   of the witnesses rests on shared errors: whoever shares an error descends
+   from a common ancestor. Pendere ab + ablative, "to depend on".
+4. Si certa est, ponam; si dubia, adscribam. Doubtful conjectures are marked
+   in editions with a cross (†, "crux desperationis"). Scias, a second-
+   person jussive subjunctive, is a polite form: "know this"; nolo +
+   infinitive gives a refusal or prohibition.
+5. English keeps apograph, codex, edition, apparatus, lection, emendation,
+   conjecture and lacuna. The work of such philologists made Marcus's
+   letters readable.
+notes.es:
+1. Primum quaerendum est. El gerundivo con est expresa obligación
+   (perifrástica pasiva): "hay que preguntarse". Quo ordine... cohaereant es
+   una interrogativa indirecta, por eso lleva subjuntivo; igual utrum...
+   malit.
+2. P, R, V; cod., codd., om., add., corr., coni. En el latín filológico del
+   siglo XIX el texto va acompañado de un aparato crítico: siglas para los
+   testigos (códices, copias, ediciones) y abreviaturas para lo que
+   hicieron. El plural codd. duplica la consonante.
+3. Errores communes in P et V... R a meliore fonte pendere. La genealogía de
+   los testigos se basa en los errores comunes: quien comparte un error
+   procede de un antepasado común. Pendere ab + ablativo, "depender de".
+4. Si certa est, ponam; si dubia, adscribam. Las conjeturas dudosas se
+   marcan en las ediciones con una cruz (†, "crux desperationis"). Scias,
+   subjuntivo yusivo de segunda persona, es una forma cortés: "sábelo"; nolo
+   + infinitivo expresa negativa o prohibición.
+5. En español quedan apógrafo, códice, edición, aparato, lección, enmienda,
+   conjetura y laguna. El trabajo de estos filólogos hizo legibles las
+   cartas de Marcos.
+
+ex1:
+- Codex Pergulensis lacunas habet, quas apographum addit.
+  it: Il codice di Pergola ha delle lacune, che l'apografo aggiunge.
+  en: The Pergola codex has gaps, which the copy fills in.
+  es: El códice de Pérgola tiene lagunas, que el apógrafo añade.
+- Editor quaerit quo ordine testes inter se cohaereant.
+  it: L'editore si chiede in quale ordine i testimoni siano legati tra loro.
+  en: The editor asks in what order the witnesses are connected with one another.
+  es: El editor se pregunta en qué orden se relacionan entre sí los testigos.
+- Emendationem dubiam in apparatu tantum adscribam.
+  it: Scriverò la correzione dubbia soltanto nell'apparato.
+  en: I shall write the doubtful emendation only in the apparatus.
+  es: Anotaré la enmienda dudosa solo en el aparato.
+- Tu codices conferes, ego lectiones iudicabo.
+  it: Tu collazionerai i codici, io giudicherò le lezioni.
+  en: You will collate the manuscripts, I shall judge the readings.
+  es: Tú cotejarás los códices, yo juzgaré las lecciones.
+
+ex2:
+- Sub textu variae [lectiones] [ponuntur].
+  it: Sotto il testo si pongono le varianti.
+  en: Under the text the variant readings are placed.
+  es: Bajo el texto se ponen las variantes.
+- Editio Veneta eadem verba [omittit], apographum [addit].
+  it: L'edizione veneziana omette le stesse parole, l'apografo le aggiunge.
+  en: The Venetian edition omits the same words, the copy adds them.
+  es: La edición veneciana omite las mismas palabras, el apógrafo las añade.
+- Ubi omnes codices [peccant], textum corrigere [audebis]?
+  it: Dove tutti i codici sbagliano, oserai correggere il testo?
+  en: Where all the manuscripts err, will you dare to correct the text?
+  es: Donde todos los códices yerran, ¿te atreverás a corregir el texto?
+- Editor qui [nihil] mutat saepe errorem [retinet].
+  it: L'editore che non cambia nulla spesso conserva l'errore.
+  en: The editor who changes nothing often keeps the error.
+  es: El editor que no cambia nada suele conservar el error.

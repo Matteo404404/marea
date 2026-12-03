@@ -1,0 +1,119 @@
+course: fr
+stage: mastery
+bases: es
+
+== 60 C2
+numeral: Soixantième leçon
+title: Tapez 1
+title.es: Pulse 1
+
+dialogue:
+- La voix : Bonjour, vous êtes bien au service des dossiers de Mont-Vauclair. Votre appel est important pour nous.
+  es: La voz: Buenos días, ha llamado al servicio de expedientes de Mont-Vauclair. Su llamada es importante para nosotros.
+- L'appelant : Bonjour. Je voudrais parler à quelqu'un, s'il vous plaît.
+  es: El que llama: Buenos días. Querría hablar con alguien, por favor.
+- La voix : Pour un renseignement, tapez 1. Pour un paiement, tapez 2. Pour une réclamation, tapez 3.
+  es: La voz: Para información, pulse 1. Para un pago, pulse 2. Para una reclamación, pulse 3.
+- L'appelant : Je n'ai pas de renseignement à demander et je n'ai rien à payer. Je voudrais simplement parler à quelqu'un.
+  es: El que llama: No tengo nada que preguntar y no tengo que pagar nada. Solo querría hablar con alguien.
+- La voix : Pour toute autre demande, tapez 9. Merci de bien vouloir patienter.
+  es: La voz: Para cualquier otra consulta, pulse 9. Le rogamos que espere.
+- L'appelant : J'ai tapé 9. Vous allez me répondre, ou non ?
+  es: El que llama: He pulsado el 9. ¿Me va a contestar, o no?
+- La voix : Votre demande n'entre dans aucune catégorie. Merci de revenir au menu principal. Pour un renseignement, tapez 1.
+  es: La voz: Su consulta no entra en ninguna categoría. Le rogamos que vuelva al menú principal. Para información, pulse 1.
+- L'appelant : Très bien. Merci beaucoup de m'avoir renvoyé au début.
+  es: El que llama: Muy bien. Muchas gracias por haberme devuelto al principio.
+- La voix : Nous vous remercions de votre patience. Toutes nos lignes sont occupées.
+  es: La voz: Le agradecemos su paciencia. Todas nuestras líneas están ocupadas.
+- L'appelant : Ça fait combien de temps que je patiente ?
+  es: El que llama: ¿Cuánto tiempo llevo esperando?
+- La voix : Je n'ai pas compris votre réponse. Pour un renseignement, tapez 1.
+  es: La voz: No he entendido su respuesta. Para información, pulse 1.
+- L'appelant : Je ne veux pas de renseignement ! Je veux un conseiller. Vous ne comprenez vraiment rien ?
+  es: El que llama: ¡No quiero información! Quiero un asesor. ¿De verdad no entiende nada?
+- La voix : Votre appel est important pour nous. Merci de ne pas raccrocher.
+  es: La voz: Su llamada es importante para nosotros. Le rogamos que no cuelgue.
+- L'appelant : Je ne raccroche pas. J'appuie sur la touche 9 une deuxième fois, c'est tout. Dites-moi comment joindre un conseiller, ou je vous dis ce que je pense de votre service.
+  es: El que llama: No cuelgo. Pulso la tecla 9 por segunda vez, eso es todo. Dígame cómo hablar con un asesor, o le digo lo que pienso de su servicio.
+- La voix : Pour toute autre demande, tapez 9.
+  es: La voz: Para cualquier otra consulta, pulse 9.
+- L'appelant : J'ai tapé 9 une troisième fois ! Ça marche, ou pas ?
+  es: El que llama: ¡He pulsado el 9 por tercera vez! ¿Funciona, o no?
+- La voix : Pour une réclamation, tapez 3. Merci de bien vouloir patienter.
+  es: La voz: Para una reclamación, pulse 3. Le rogamos que espere.
+- L'appelant : Une réclamation, oui, voilà : je voudrais qu'on me passe quelqu'un. Vous pourriez faire ça, s'il vous plaît ?
+  es: El que llama: Una reclamación, sí, ya está: me gustaría que me pasaran con alguien. ¿Podría hacer eso, por favor?
+- La voix : Vous souhaiteriez une réclamation ? Il vous suffit de taper 3.
+  es: La voz: ¿Desea una reclamación? Basta con pulsar el 3.
+- L'appelant : Je viens de taper 3. Vous m'avez renvoyé au début. Vous ne voyez pas que je tourne en rond ?
+  es: El que llama: Acabo de pulsar el 3. Me ha devuelto al principio. ¿No ve que doy vueltas?
+- La voix : Toutes nos lignes sont occupées. Merci de rappeler plus tard.
+  es: La voz: Todas nuestras líneas están ocupadas. Le rogamos que vuelva a llamar más tarde.
+- L'appelant : J'attends depuis un quart d'heure. L'attente est longue : le service doit être très demandé.
+  es: El que llama: Llevo un cuarto de hora esperando. La espera es larga: el servicio debe de tener mucha demanda.
+- La voix : Votre appel est important pour nous. Merci de patienter.
+  es: La voz: Su llamada es importante para nosotros. Le rogamos que espere.
+- L'appelant : Ça fait vingt minutes que je patiente. Je demande à parler à une personne, une seule. Ce n'est pas trop demander, si ?
+  es: El que llama: Llevo veinte minutos esperando. Pido hablar con una persona, una sola. No es pedir demasiado, ¿no?
+- La voix : Pour un renseignement, tapez 1. Pour un paiement, tapez 2. Pour une réclamation, tapez 3. Pour toute autre demande, tapez 9. Pour toute information, consultez notre site internet.
+  es: La voz: Para información, pulse 1. Para un pago, pulse 2. Para una reclamación, pulse 3. Para cualquier otra consulta, pulse 9. Para cualquier información, consulte nuestra página web.
+- L'appelant : Je connais la liste par cœur, merci. Je n'en veux aucun.
+  es: El que llama: Me sé la lista de memoria, gracias. No quiero ninguna.
+- La voix : Nous vous remercions de votre compréhension.
+  es: La voz: Le agradecemos su comprensión.
+- L'appelant : Ma compréhension est épuisée. Vous pourriez me dire la seule chose utile : comment parler à un conseiller ?
+  es: El que llama: Mi comprensión se ha agotado. ¿Podría decirme lo único útil: cómo se habla con un asesor?
+- La voix : Votre demande est importante pour nous. Merci de patienter encore.
+  es: La voz: Su consulta es importante para nosotros. Le rogamos que siga esperando.
+- L'appelant : Encore un peu ? Vous êtes le seul à me répondre, et vous me répondez toujours la même chose.
+  es: El que llama: ¿Todavía más? Es usted el único que me contesta, y siempre me contesta lo mismo.
+- La voix : Pour parler à un conseiller, rendez-vous sur notre site internet.
+  es: La voz: Para hablar con un asesor, visite nuestra página web.
+
+notes.es:
+1. Tapez 1 (título): «taper» es pulsar una tecla; «tapez» es el imperativo de usted. La voz automática da esa orden una y otra vez, y el título es la primera de ellas.
+2. Votre appel est important pour nous (frase 1): fórmula de los servicios telefónicos. «Nous» habla en nombre de la oficina, no de una persona.
+3. Je voudrais parler à quelqu'un (frase 2): el condicional de cortesía, «voudrais» en lugar de «veux», suaviza la petición. Lo usa aquí el que llama, con «s'il vous plaît».
+4. Pour un renseignement, tapez 1 (frase 3): «un renseignement» es una información; «tapez» va con «1» como cifra. En español, el mismo menú dice «pulse 1».
+5. Merci de bien vouloir patienter (frase 5): «merci de» más infinitivo es una fórmula administrativa; «bien vouloir» se usa para suavizar la orden. En español se dice «le rogamos que espere». «Patienter» es esperar con paciencia, y no «ser paciente».
+6. Votre demande n'entre dans aucune catégorie (frase 7): «ne … aucune» niega la existencia de cualquier categoría. «Catégorie» es «categoría».
+7. Merci beaucoup de m'avoir renvoyé au début (frase 8): «merci de» con infinitivo compuesto, «m'avoir renvoyé»: lo que se agradece ya ha ocurrido. Aquí la cortesía es irónica.
+8. Toutes nos lignes sont occupées (frase 9): «la ligne» es la línea telefónica; «toutes» acompaña a «nos lignes»: «todas nuestras líneas».
+9. Vous souhaiteriez une réclamation ? (frase 19): el condicional de cortesía en una pregunta sobre algo que el que llama ya ha pedido; la voz lo convierte en una oferta absurda. «Il vous suffit de taper 3» es «basta con pulsar el 3».
+10. Vous pourriez faire ça, s'il vous plaît ? (frase 18): «pourriez» es el condicional de cortesía del que llama, con «s'il vous plaît» detrás.
+11. Je tourne en rond (frase 20): «tourner en rond» es dar vueltas sin salir de un sitio. En español, «dar vueltas».
+12. Ça fait vingt minutes que je patiente (frase 24): «ça fait» + duración + «que» + presente: «llevo veinte minutos esperando». El cuenta la espera.
+13. Je connais la liste par cœur (frase 26): «par cœur» es de memoria; el que llama dice que se sabe de memoria la lista de opciones.
+14. Pour toute information, consultez notre site internet (frase 25): es la única mención de la página web antes del final. Se trata como una fuente de información más, entre las opciones del menú.
+15. Pour parler à un conseiller, rendez-vous sur notre site internet (frase 31): la última frase repite el sitio web como única salida, y el «rendez-vous» es el imperativo de usted. «Un site internet» es masculino en francés.
+16. Ma compréhension est épuisée (frase 28): «épuiser» es agotar; el que llama dice con un adjetivo que su paciencia se ha acabado. «Vous pourriez me dire» vuelve al condicional de cortesía, ahora con tono seco.
+
+ex1:
+- Il faudrait que vous patientiez encore un peu, mais je ne sais pas combien de temps. (formal)
+  es: Habría que esperar un poco más, pero no sé cuánto tiempo.
+- Je voudrais qu'on me passe quelqu'un avant que je raccroche.
+  es: Querría que me pasaran con alguien antes de colgar.
+- Si la voix avait répondu plus vite, je ne serais pas en colère.
+  es: Si la voz hubiera respondido antes, no estaría enfadado.
+- Quoi que vous disiez, je ne raccrocherai pas avant d'avoir un conseiller. (formal)
+  es: Diga lo que diga, no colgaré antes de hablar con un asesor.
+- Je doute que cette touche serve à quelque chose.
+  es: Dudo que esta tecla sirva para algo.
+
+ex2:
+- Ça fait dix minutes que je [patiente].
+  es: Llevo diez minutos aguardando con paciencia.
+- Je [tourne] en rond depuis une heure.
+  es: Doy vueltas desde hace una hora.
+- Merci de bien [vouloir] patienter. (formal)
+  es: Le rogamos que espere. (formal)
+- Il vous [suffit] de taper 3. (formal)
+  es: Basta con pulsar el 3. (formal)
+- Ça ne sert à [rien] de rappeler.
+  es: No sirve de nada volver a llamar.
+
+tasks:
+- La conseillère : Service des dossiers, bonjour. Je vous écoute. L'appelant : Enfin ! Ça fait trente minutes que je tape sur le clavier. La conseillère : Vous avez tapé quel numéro ? L'appelant : Tous : le 1, le 2, le 3 et le 9. La conseillère : Alors vous êtes au 9. C'est la file d'attente, monsieur : pour parler à quelqu'un, il faut d'abord patienter dans la file. L'appelant : Donc, pour vous parler, il faut attendre, et pour attendre, il faut vous parler ? La conseillère : Exactement. Vous avez bien compris la procédure.
+  task.es: Escribe la siguiente escena en francés, en menos de doce líneas: el que llama por fin habla con una persona, de la oficina, y la conversación da una vuelta que sale de las reglas del menú.
+  rubric.es: Hay dos voces que se alternan; el registro de la oficina contrasta con el del que llama; el giro sale de las reglas del menú, con el 9 como cola de espera; hay menos de doce líneas; el francés es natural.

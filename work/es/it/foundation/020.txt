@@ -1,0 +1,130 @@
+course: es
+stage: foundation
+bases: en it
+
+== 20 A1
+numeral: Lección veinte
+numeral.pron.en: lék*cion* *béïn*té
+numeral.pron.it: lek*θion* *bein*te
+title: Me duele la cabeza
+title.en: I've got a headache
+title.it: Ho mal di testa
+
+voices: m f m f m f m f m f
+dialogue:
+- Buenos días, doctora. Me encuentro muy mal.
+  en: Good morning, Doctor. I feel very unwell. (Myself I find very badly.)
+  pron.en: *boué*noss *di*ass, doc*to*ra. mé én*couén*tro moui mal.
+  it: Buongiorno, dottoressa. Mi sento molto male.
+  pron.it: *bue*nos *di*as, doc*to*ra. me en*cuen*tro mui mal.
+- Buenos días. ¿Qué le pasa?
+  en: Good morning. What's the matter? (What to-you happens?)
+  pron.en: *boué*noss *di*ass. ¿ké lé *pa*ssa?
+  it: Buongiorno. Che cosa Le succede?
+  pron.it: *bue*nos *di*as. ¿che le *pa*ssa?
+- Me duele la cabeza y me duele la garganta desde esta mañana.
+  en: My head hurts, and my throat has been sore since this morning. (To me hurts the head and to me hurts the throat since this morning.)
+  pron.en: mé *doué*lé la ca*bé*ça i mé *doué*lé la gar*gan*ta *déss*dé *éss*ta ma*gna*na.
+  it: Mi fa male la testa e mi fa male la gola da stamattina.
+  pron.it: me *due*le la ca*be*θa i me *due*le la gar*gan*ta *des*de *es*ta ma*gna*na.
+- ¿Tiene fiebre?
+  en: Have you got a temperature? (Have you fever?)
+  pron.en: ¿*tié*né *fié*bré?
+  it: Ha la febbre?
+  pron.it: ¿*tie*ne *fie*bre?
+- Un poco. Y estoy muy constipado, con mucha tos.
+  en: A little. And I've got a bad cold, with a cough.
+  pron.en: oun *po*co. i éss*toï* moui conssti*pa*do, con *mou*tcha toss.
+  it: Un po'. E sono molto raffreddato, con tanta tosse.
+  pron.it: un *po*co. i es*toi* mui consti*pa*do, con *mu*cia tos.
+- Es un resfriado. Tiene que descansar y beber mucha agua. No es grave.
+  en: It's a cold. You have to rest and drink lots of water. It's nothing serious.
+  pron.en: éss oun réss*fria*do. *tié*né ké désscan*ssar* i bé*bér* *mou*tcha *a*goua. no éss *gra*bé.
+  it: È un raffreddore. Deve riposare e bere molta acqua. Non è grave.
+  pron.it: es un rres*fria*do. *tie*ne che descan*sar* i be*ber* *mu*cia *a*gua. no es *gra*be.
+- ¿Puedo ir a trabajar mañana, con este resfriado?
+  en: Can I go to work tomorrow, with this cold?
+  pron.en: ¿*poué*do ir a traba*Har* ma*gna*na, con *éss*té réss*fria*do?
+  it: Posso andare a lavorare domani, con questo raffreddore?
+  pron.it: ¿*pue*do ir a traba*χar* ma*gna*na, con *es*te rres*fria*do?
+- ¿Quiere ir a trabajar?
+  en: Do you want to go to work?
+  pron.en: ¿*kié*ré ir a traba*Har*?
+  it: Vuole andare a lavorare?
+  pron.it: ¿*chie*re ir a traba*χar*?
+- No.
+  en: No.
+  pron.en: no.
+  it: No.
+  pron.it: no.
+- Entonces no puede.
+  en: Then you can't.
+  pron.en: én*ton*céss no *poué*dé.
+  it: Allora non può.
+  pron.it: en*ton*θes no *pue*de.
+
+sounds.en:
+1. The g of garganta is the hard g of go: gar*gan*ta, and the stress falls on gan.
+2. The r at the start of resfriado is rolled, though it is written as one r: réss*fria*do.
+
+sounds.it:
+1. La g di garganta è dura, come nella g di «gatto»: gar*gan*ta, con la voce su gan.
+2. La r di resfriado, all'inizio della parola, è forte, come in «Roma»: non è la r leggera di «caro», anche se si scrive una sola volta.
+
+notes.en:
+1. ¿Qué le pasa?: with usted, le means "you", and pasar is "happen": "what is happening to you?", which in English is "what's the matter?".
+2. Me duele la cabeza: doler works like gustar, so the thing that hurts is the subject, "the head hurts me". With a plural it is me duelen, as in me duelen los pies.
+3. The part of the body takes el or la, not "my": me duele la cabeza, "my head hurts". Spanish does not need the "my" for the body.
+4. Tener fiebre: tener, "to have", is used for fever, as it is for age in lesson 13.
+5. Constipado means "with a cold". The English word "constipated" is estreñido, a false friend to avoid.
+6. Tiene que descansar: tener que with an infinitive is "have to", as in lesson 9, where tengo que estar meant "I have to be".
+7. El agua: agua is a feminine word, but it takes el in the singular, because the a is stressed. The adjective stays feminine, so it is mucha agua.
+
+notes.it:
+1. ¿Qué le pasa?: con usted, le vuol dire «Lei», e pasar vuol dire «succedere»: «che cosa Le succede?». In italiano si dice anche «che cosa ha?».
+2. Me duele la cabeza: doler funziona come gustar. La cosa che fa male è il soggetto, e il verbo si accorda con lei: me duele la cabeza, «mi fa male la testa»; me duelen los pies, «mi fanno male i piedi». In italiano è lo stesso.
+3. Il nome di una parte del corpo vuole l'articolo, non il possessivo: me duele la cabeza, «mi fa male la testa», senza mia, come in italiano.
+4. Tener fiebre vuol dire «avere la febbre»: tener vuole avere, come per l'età della lezione 13.
+5. Constipado vuol dire «raffreddato». Non è la parola italiana costipato, che di solito significa stitico (in spagnolo estreñido).
+6. Tiene que descansar: tener que con l'infinito è «dovere», come nella lezione 9, dove tengo que estar voleva dire «devo essere».
+7. El agua: agua è femminile, ma al singolare prende el, perché la a iniziale è accentata. In italiano acqua è femminile e prende la (l'acqua). L'aggettivo resta femminile: mucha agua, «molta acqua».
+
+culture.en:
+In Spain the family doctor is the médico de cabecera, and you see them at the centro de salud, the local health centre.
+
+culture.it:
+In Spagna il medico di famiglia è il médico de cabecera, come in Italia il medico di base, e le visite di base si fanno al centro de salud, il presidio sanitario del quartiere.
+
+ex1:
+- No me duele nada.
+  en: Nothing hurts.
+  it: Non mi fa male niente.
+- No tengo fiebre.
+  en: I haven't got a temperature.
+  it: Non ho la febbre.
+- Tengo que descansar.
+  en: I have to rest.
+  it: Devo riposare.
+- Puedo beber agua.
+  en: I can drink water.
+  it: Posso bere acqua.
+- No puedo ir hoy.
+  en: I can't go today.
+  it: Oggi non posso andare.
+
+ex2:
+- ¿Te [duele] la cabeza?
+  en: Does your head hurt?
+  it: Ti fa male la testa?
+- ¿Qué te [pasa], Nacho?
+  en: What's the matter, Nacho?
+  it: Che cosa ti succede, Nacho?
+- Tengo un [resfriado] y no puedo ir.
+  en: I have a cold and I can't go.
+  it: Ho un raffreddore e non posso andare.
+- Mi madre tiene que [beber] mucha agua.
+  en: My mother has to drink lots of water.
+  it: Mia madre deve bere molta acqua.
+- Nacho tiene [fiebre] y no puede ir.
+  en: Nacho has a temperature and can't go.
+  it: Nacho ha la febbre e non può andare.

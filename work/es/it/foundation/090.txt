@@ -1,0 +1,99 @@
+course: es
+stage: foundation
+bases: en it
+
+== 90 B2
+numeral: Lección noventa
+numeral.pron.en: lék*cion* no*bén*ta
+numeral.pron.it: lek*θion* no*ben*ta
+title: ¡Que te mejores!
+title.en: Get well soon!
+title.it: Guarisci presto!
+
+voices: f m f m f m m
+dialogue:
+- Estoy constipado desde el lunes.
+  en: I've had a cold since Monday. (I am constipated since Monday.)
+  it: Ho il raffreddore da lunedì.
+- ¡Que te mejores! Tómate un té con limón.
+  en: Get well soon! Have a tea with lemon. (That you get better!)
+  pron.en: … *to*maté … té … li*mon*
+  it: Guarisci presto! (Che tu guarisca!) Prenditi un tè al limone.
+  pron.it: … *to*mate … te … li*mon*
+- Gracias. Me duele todo.
+  en: Thanks. Everything hurts. (To me hurts everything.)
+  it: Grazie. Mi fa male tutto.
+- Que descanses, y que aproveche la sopa.
+  en: Rest, and enjoy the soup. (That you rest, and may the soup do you good.)
+  pron.en: … apro*bé*tché … *so*pa
+  it: Riposati, e buon appetito con la zuppa.
+  pron.it: … apro*be*ce … *so*pa
+- Ya me la he comido.
+  en: I've already had it.
+  it: Me la sono già mangiata tutta.
+- ¿Mañana al médico? Que tengas suerte.
+  en: The doctor tomorrow? Good luck. (Tomorrow to the doctor? That you have luck.)
+  pron.en: … *mé*dico …
+  it: Domani dal medico? Buona fortuna.
+  pron.it: … *me*dico …
+- Que te mejores, y que vuelvas pronto.
+  en: Get well soon, and come back soon. (That you get better, and that you come back soon.)
+  pron.en: … *bouél*bass *pron*to
+  it: Guarisci presto, e torna presto.
+  pron.it: … *buel*bas *pron*to
+
+notes.en:
+1. Estoy constipado (line 1) means "I have a cold", as in lesson 20. Careful: for English speakers the word looks like "constipated", which is something else. The full list of such false friends comes in lesson 96.
+2. ¡Que te mejores! (line 2) is que with the subjunctive, used for a wish: literally "that you get better". The verb is mejorarse, and the pronoun te comes before the verb.
+3. Tómate un té con limón (line 2): tomar is the everyday verb for food and drink, "to have", and tómate adds a friendly te: "have a tea with lemon".
+4. The same pattern gives que descanses (line 4), que tengas suerte (line 6) and que vuelvas pronto (line 7). Each is a wish made to someone, and the verb is in the subjunctive: descanses, tengas, vuelvas.
+5. Que aproveche (line 4) is said before a meal, and it is the same as "enjoy your meal". Here it is said about the soup, which is still to be eaten.
+6. Ya me la he comido (line 5): comerse is "to eat up", "to eat the lot". English adds "up" where Spanish adds the pronoun: me la he comido, "I've eaten it all up".
+
+notes.it:
+1. Estoy constipado (riga 1) vuol dire «ho il raffreddore», come nella lezione 20. Attenzione: costipato, in italiano, vuol dire soprattutto «stitico»: è un falso amico. Gli altri falsi amici di questo tipo vengono nella lezione 96.
+2. ¡Que te mejores! (riga 2) è que con il congiuntivo, per un augurio: letteralmente «che tu migliori». Il verbo è mejorarse, e il pronome te viene prima del verbo. In italiano il verbo è guarire, e l'augurio può avere il congiuntivo: che tu guarisca.
+3. Tómate un té con limón (riga 2): tomar è il verbo di tutti i giorni per cibi e bevande, come «prendere»; tómate, con il pronome te, vuol dire «prenditi», con un tono familiare. In italiano si dice prendere un tè, con lo stesso verbo.
+4. Que descanses (riga 4), que tengas suerte (riga 6) e que vuelvas pronto (riga 7) sono tutti auguri rivolti a una persona, con il verbo al congiuntivo: descanses, tengas, vuelvas. In italiano l'augurio ha il congiuntivo allo stesso modo: che tu riposi, che tu abbia fortuna, che tu torni.
+5. Que aproveche (riga 4) si dice prima di mangiare, come in italiano buon appetito. Qui è detto della zuppa, che non è ancora mangiata.
+6. Ya me la he comido (riga 5): comerse vuol dire «mangiarsi tutto», e in italiano il verbo è mangiarsi, con lo stesso pronome: me la sono mangiata tutta. Haber è l'unico ausiliare dello spagnolo: he comido, «ho mangiato»; con il pronome riflessivo l'italiano usa essere: me la sono mangiata.
+
+culture.en:
+When someone sneezes, Spanish speakers often say ¡Jesús! or ¡Salud!, and the person who sneezed answers with gracias. Before a meal, people say ¡que aproveche! to each other, as the friend does here with the soup.
+
+culture.it:
+Quando qualcuno starnutisce, gli spagnoli dicono spesso ¡Jesús! o ¡Salud!, e chi ha starnutito risponde gracias. In Italia si dice salute, e la risposta è grazie: la stessa idea, con un'altra parola. Prima di mangiare ci si augura que aproveche, il nostro buon appetito; qui lo dice a proposito della zuppa.
+
+ex1:
+- Me duele todo desde el lunes.
+  en: Everything has hurt since Monday.
+  it: Mi fa male tutto da lunedì.
+- Que descanses esta noche.
+  en: Rest tonight.
+  it: Riposati stanotte.
+- Que vuelvas pronto del médico.
+  en: Come back soon from the doctor.
+  it: Torna presto dal medico.
+- ¿Ya te has tomado el té?
+  en: Have you already had the tea?
+  it: Hai già preso il tè?
+- Estoy constipado y me duele todo.
+  en: I have a cold and everything hurts.
+  it: Ho il raffreddore e mi fa male tutto.
+
+ex2:
+- Que te [mejores] y que descanses.
+  en: Get well and rest.
+  it: Guarisci presto e riposati.
+- Que [descanses] esta noche.
+  en: Rest tonight.
+  it: Riposati stanotte.
+- Que [aproveche] el té con limón.
+  en: Enjoy the tea with lemon.
+  it: Buon appetito con il tè al limone.
+- ¿Ya te has [comido] la sopa?
+  en: Have you already eaten the soup?
+  it: Hai già mangiato la zuppa?
+- Que [tengas] suerte con el médico.
+  en: Good luck with the doctor.
+  it: Che tu abbia fortuna con il medico.

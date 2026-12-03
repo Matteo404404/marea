@@ -1,0 +1,108 @@
+course: vi
+
+== 188 C1
+title: Trí tuệ nhân tạo và tiếng Việt
+title.it: L'intelligenza artificiale e il vietnamita
+title.en: Artificial intelligence and Vietnamese
+title.es: La inteligencia artificial y el vietnamita
+
+dialogue:
+- Xin chào quý vị, đây là podcast “Chuyện chữ nghĩa”. Hôm nay tôi, Phương, mời anh Khôi, nghiên cứu viên về xử lý ngôn ngữ tự nhiên, đến nói về trí tuệ nhân tạo và tiếng Việt.
+  it: Buongiorno a tutti, questo è il podcast «Chuyện chữ nghĩa». Oggi io, Phương, ho invitato Khôi, ricercatore di elaborazione del linguaggio naturale, a parlare di intelligenza artificiale e vietnamita.
+  en: Hello, everyone, this is the podcast "Chuyện chữ nghĩa" ("About Words and Meanings"). Today I, Phương, have invited Khôi, a researcher in natural language processing, to talk about artificial intelligence and Vietnamese.
+  es: Hola a todos, este es el pódcast «Chuyện chữ nghĩa». Hoy yo, Phương, he invitado a Khôi, investigador en procesamiento del lenguaje natural, para hablar de inteligencia artificial y vietnamita.
+- Cảm ơn chị. Trước hết xin giải thích một thuật ngữ: “mô hình ngôn ngữ lớn” là một chương trình được huấn luyện trên lượng dữ liệu văn bản khổng lồ để đoán từ tiếp theo trong một câu.
+  it: Grazie. Prima di tutto spiego un termine: un «modello linguistico di grandi dimensioni» è un programma addestrato su un'enorme quantità di dati testuali per prevedere la parola successiva in una frase.
+  en: Thank you. First let me explain a term: a "large language model" is a program trained on a huge amount of text data to guess the next word in a sentence.
+  es: Gracias. Primero explicaré un término: un «modelo de lenguaje grande» es un programa entrenado con una cantidad enorme de datos textuales para predecir la palabra siguiente en una frase.
+- Nghe có vẻ đơn giản, nhưng với tiếng Việt thì không đơn giản chút nào, đúng không anh? Chữ viết của ta đầy dấu, mà chỉ cần thiếu một dấu là cả câu đổi nghĩa.
+  it: Sembra semplice, ma per il vietnamita non lo è affatto, vero? La nostra scrittura è piena di segni, e basta che ne manchi uno perché l'intera frase cambi significato.
+  en: It sounds simple, but for Vietnamese it is not simple at all, is it? Our script is full of marks, and if just one is missing the whole sentence changes meaning.
+  es: Suena sencillo, pero para el vietnamita no lo es en absoluto, ¿verdad? Nuestra escritura está llena de signos, y basta que falte uno para que toda la frase cambie de sentido.
+- Đúng vậy. Hãy lấy ví dụ “ma, má, mà, mả, mã, mạ”: sáu chữ chỉ khác nhau ở dấu thanh. Với người thì tai phân biệt được; với máy xử lý chữ viết không dấu thì đó là một cơn ác mộng.
+  it: Esatto. Prendiamo ad esempio «ma, má, mà, mả, mã, mạ»: sei parole che differiscono solo per il segno del tono. L'orecchio umano le distingue; per una macchina che tratta testo senza segni è un incubo.
+  en: Exactly. Take "ma, má, mà, mả, mã, mạ" as an example: six words differing only in the tone mark. People can tell them apart by ear; for a machine handling text without marks it is a nightmare.
+  es: Exacto. Tomemos como ejemplo «ma, má, mà, mả, mã, mạ»: seis palabras que difieren solo en el signo de tono. El oído humano las distingue; para una máquina que procesa texto sin signos es una pesadilla.
+- Một khó khăn nữa là dữ liệu. Tiếng Anh có hàng nghìn tỷ từ trên mạng, còn tiếng Việt thì ít hơn rất nhiều, nên người ta gọi nó là ngôn ngữ “ít tài nguyên”.
+  it: Un'altra difficoltà sono i dati. L'inglese ha migliaia di miliardi di parole in rete, mentre il vietnamita ne ha molte meno, per cui lo si definisce una lingua «a basse risorse».
+  en: Another difficulty is data. English has trillions of words on the internet, while Vietnamese has far fewer, so it is called a "low-resource" language.
+  es: Otra dificultad son los datos. El inglés tiene billones de palabras en la red, mientras que el vietnamita tiene muchas menos, por lo que se lo llama lengua «de pocos recursos».
+- Còn chuyện từ mới thì sao ạ? Mỗi ngày lại có một khái niệm công nghệ xuất hiện, mà ta phải tìm chữ Việt cho nó.
+  it: E le parole nuove? Ogni giorno compare un nuovo concetto tecnologico, e noi dobbiamo trovargli un termine vietnamita.
+  en: And what about new words? Every day a new technological concept appears, and we have to find a Vietnamese word for it.
+  es: ¿Y las palabras nuevas? Cada día aparece un nuevo concepto tecnológico y tenemos que encontrarle una palabra vietnamita.
+- Tiếng Việt có truyền thống dịch nghĩa, tức là “sao phỏng”. “Phần mềm” là sao phỏng của “software”, “phần cứng” của “hardware”, “điện toán đám mây” của “cloud computing”, “mạng xã hội” của “social network”.
+  it: Il vietnamita ha una tradizione di traduzione del senso, cioè di «calco». «Phần mềm» è un calco di «software», «phần cứng» di «hardware», «điện toán đám mây» di «cloud computing», «mạng xã hội» di «social network».
+  en: Vietnamese has a tradition of translating the meaning, that is, "calquing". "Phần mềm" ("soft part") is a calque of "software", "phần cứng" of "hardware", "điện toán đám mây" ("electric-calculation cloud") of "cloud computing", "mạng xã hội" ("net-society") of "social network".
+  es: El vietnamita tiene una tradición de traducir el sentido, es decir, de «calcar». «Phần mềm» es un calco de «software», «phần cứng» de «hardware», «điện toán đám mây» de «cloud computing», «mạng xã hội» de «social network».
+- Nhưng cũng có từ được giữ nguyên, như “internet” hay “email”. Còn giới trẻ thì tự sáng tạo, nói “check-in”, “deadline”, thậm chí “nhắn tin cho crush”.
+  it: Ma ci sono anche parole mantenute tali e quali, come «internet» o «email». E i giovani inventano per conto loro, dicendo «check-in», «deadline», persino «nhắn tin cho crush» (scrivere al proprio colpo di fulmine).
+  en: But some words are kept as they are, like "internet" or "email". And young people invent on their own, saying "check-in", "deadline", even "nhắn tin cho crush" (texting your crush).
+  es: Pero también hay palabras que se mantienen tal cual, como «internet» o «email». Y los jóvenes inventan por su cuenta, diciendo «check-in», «deadline», incluso «nhắn tin cho crush» (escribir a su amor platónico).
+- Theo anh, đâu là ranh giới giữa làm giàu và làm hỏng tiếng mẹ đẻ? Nhiều người lo rằng tiếng Việt bị pha tạp quá mức.
+  it: Secondo lei, dove passa il confine tra arricchire e rovinare la madrelingua? Molti temono che il vietnamita venga contaminato oltre misura.
+  en: In your view, where is the line between enriching and spoiling the mother tongue? Many people worry that Vietnamese is being mixed up too much.
+  es: En su opinión, ¿dónde está el límite entre enriquecer y estropear la lengua materna? Mucha gente teme que el vietnamita se esté mezclando en exceso.
+- Tôi cho rằng ngôn ngữ nào cũng vay mượn, và tiếng Việt đã vay Hán, vay Pháp từ lâu. Điều quan trọng là từ vay phải được “Việt hóa”: có chỗ đứng trong âm điệu và ngữ pháp của ta.
+  it: Penso che ogni lingua prenda in prestito, e il vietnamita ha preso dal cinese e dal francese da molto tempo. L'importante è che il prestito sia «vietnamizzato»: abbia un posto nella nostra melodia e nella nostra grammatica.
+  en: I think every language borrows, and Vietnamese borrowed from Chinese and French long ago. What matters is that a loanword is "Vietnamised": that it has a place in our melody and grammar.
+  es: Creo que toda lengua toma prestado, y el vietnamita tomó del chino y del francés hace mucho. Lo importante es que el préstamo se «vietnamice»: que tenga lugar en nuestra melodía y en nuestra gramática.
+- Xin cảm ơn anh Khôi. Vậy là chúng ta đã đi từ dấu thanh đến đám mây. Hẹn quý vị ở tập sau, khi chúng tôi sẽ bàn về giọng nói và nhận dạng giọng vùng miền.
+  it: Grazie, Khôi. Siamo dunque passati dai segni dei toni fino alle nuvole. Arrivederci al prossimo episodio, in cui parleremo della voce e del riconoscimento delle parlate regionali.
+  en: Thank you, Khôi. So we have gone from tone marks to the cloud. See you in the next episode, when we will discuss voice and the recognition of regional accents.
+  es: Gracias, Khôi. Hemos ido, pues, de los signos de tono a la nube. Hasta el próximo episodio, en el que hablaremos de la voz y del reconocimiento de los acentos regionales.
+
+notes.it:
+1. Spiegare un termine. Xin giải thích một thuật ngữ "spiego un termine"; X là ..., tức là ... "X è ..., cioè ..."; người ta gọi nó là ... "lo si chiama ...". La formula "là một chương trình được huấn luyện để ..." mostra il passivo neutro con được ancora una volta (vedi 151). Thuật ngữ "termine tecnico", khái niệm "concetto", nghiên cứu viên "ricercatore".
+2. Il sao phỏng. Il vietnamita traduce spesso il senso, non il suono: phần mềm "parte molle", phần cứng "parte dura", mạng xã hội "rete sociale", điện toán đám mây "calcolo elettrico + nuvola", trí tuệ nhân tạo "intelletto artificiale", học máy "apprendimento macchina". Phần mềm e mạng xã hội hanno l'ordine nativo, il nucleo prima e il determinante dopo; điện toán mescola una parola sino-vietnamita (điện toán, determinante prima) con un sintagma nativo.
+3. Prestiti e Việt hóa. Alcune parole restano come sono, internet, email, check-in; altre vengono adattate, come cà phê dal francese café o xà phòng da savon. Việt hóa "vietnamizzare" mostra di nuovo hóa. Tiếng mẹ đẻ "madrelingua" (alla lettera "lingua di madre-partorire").
+4. Segni e dati. Le sei sillabe ma, má, mà, mả, mã, mạ sono la coppia classica; dấu thanh "segno del tono"; chữ không dấu "testo senza segni". Ít tài nguyên "a poche risorse". Un'altra parola utile: huấn luyện "addestrare", xử lý "elaborare", dữ liệu "dati", nhận dạng "riconoscere".
+5. Stile del podcast. Il tono è semi-formale: chị / anh con Phương e Khôi, tôi, quý vị per gli ascoltatori. Đúng không anh? e ạ ammorbidiscono le domande. Il parlato giovanile mescola l'inglese, che gli ospiti notano senza giudicare.
+notes.en:
+1. Explaining a term. Xin giải thích một thuật ngữ "let me explain a term"; X là ..., tức là ... "X is ..., that is ..."; người ta gọi nó là ... "it is called ...". The formula "là một chương trình được huấn luyện để ..." shows the neutral passive with được once more (see 151). Thuật ngữ "technical term", khái niệm "concept", nghiên cứu viên "researcher".
+2. The calque (sao phỏng). Vietnamese often translates the sense, not the sound: phần mềm "soft part", phần cứng "hard part", mạng xã hội "social network", điện toán đám mây "electric-calculation + cloud", trí tuệ nhân tạo "artificial intellect", học máy "machine learning". Phần mềm and mạng xã hội have the native order, head first and modifier after; điện toán mixes a Sino-Vietnamese word (điện toán, modifier first) with a native phrase.
+3. Loans and Việt hóa. Some words stay as they are, internet, email, check-in; others are adapted, like cà phê from French café or xà phòng from savon. Việt hóa "to Vietnamise" shows hóa again. Tiếng mẹ đẻ "mother tongue" (literally "language of mother-giving birth").
+4. Marks and data. The six syllables ma, má, mà, mả, mã, mạ are the classic set; dấu thanh "tone mark"; chữ không dấu "text without marks". Ít tài nguyên "low-resource". More useful words: huấn luyện "to train", xử lý "to process", dữ liệu "data", nhận dạng "to recognise".
+5. Podcast style. The tone is semi-formal: chị / anh between Phương and Khôi, tôi, quý vị for listeners. Đúng không anh? and ạ soften the questions. Youth speech mixes in English, which the guests note without judging.
+notes.es:
+1. Explicar un término. Xin giải thích một thuật ngữ "explicaré un término"; X là ..., tức là ... "X es ..., es decir ..."; người ta gọi nó là ... "se lo llama ...". La fórmula "là một chương trình được huấn luyện để ..." muestra otra vez la pasiva neutra con được (véase 151). Thuật ngữ "término técnico", khái niệm "concepto", nghiên cứu viên "investigador".
+2. El calco (sao phỏng). El vietnamita traduce a menudo el sentido, no el sonido: phần mềm "parte blanda", phần cứng "parte dura", mạng xã hội "red social", điện toán đám mây "cálculo eléctrico + nube", trí tuệ nhân tạo "intelecto artificial", học máy "aprendizaje máquina". Phần mềm y mạng xã hội tienen el orden nativo, núcleo delante y modificador detrás; điện toán mezcla una palabra sinovietnamita (điện toán, modificador delante) con un sintagma nativo.
+3. Préstamos y Việt hóa. Algunas palabras se quedan como están, internet, email, check-in; otras se adaptan, como cà phê del francés café o xà phòng de savon. Việt hóa "vietnamizar" muestra otra vez hóa. Tiếng mẹ đẻ "lengua materna" (literalmente "lengua de madre-dar a luz").
+4. Signos y datos. Las seis sílabas ma, má, mà, mả, mã, mạ son el conjunto clásico; dấu thanh "signo de tono"; chữ không dấu "texto sin signos". Ít tài nguyên "de pocos recursos". Más palabras útiles: huấn luyện "entrenar", xử lý "procesar", dữ liệu "datos", nhận dạng "reconocer".
+5. Estilo del pódcast. El tono es semiformal: chị / anh entre Phương y Khôi, tôi, quý vị para los oyentes. Đúng không anh? y ạ suavizan las preguntas. El habla juvenil mezcla inglés, algo que los invitados señalan sin juzgar.
+
+ex1:
+- Mô hình ngôn ngữ lớn là một chương trình được huấn luyện trên lượng dữ liệu khổng lồ.
+  it: Un modello linguistico di grandi dimensioni è un programma addestrato su un'enorme quantità di dati.
+  en: A large language model is a program trained on a huge amount of data.
+  es: Un modelo de lenguaje grande es un programa entrenado con una cantidad enorme de datos.
+- Phần mềm là sao phỏng của chữ “software”, còn phần cứng là sao phỏng của “hardware”.
+  it: «Phần mềm» è un calco di «software» e «phần cứng» è un calco di «hardware».
+  en: "Phần mềm" is a calque of "software", and "phần cứng" is a calque of "hardware".
+  es: «Phần mềm» es un calco de «software» y «phần cứng» es un calco de «hardware».
+- Tiếng Việt có ít dữ liệu hơn tiếng Anh, nên được gọi là ngôn ngữ ít tài nguyên.
+  it: Il vietnamita ha meno dati dell'inglese, perciò è detto lingua a basse risorse.
+  en: Vietnamese has less data than English, so it is called a low-resource language.
+  es: El vietnamita tiene menos datos que el inglés, por eso se llama lengua de pocos recursos.
+- Từ vay phải được Việt hóa, tức là có chỗ đứng trong âm điệu và ngữ pháp của ta.
+  it: Il prestito deve essere vietnamizzato, cioè avere un posto nella nostra melodia e nella nostra grammatica.
+  en: A loanword must be Vietnamised, that is, it must have a place in our melody and grammar.
+  es: El préstamo debe vietnamizarse, es decir, tener un lugar en nuestra melodía y nuestra gramática.
+
+ex2:
+- Xin giải thích một thuật [ngữ] cho quý vị.
+  it: Vi spiego un termine tecnico.
+  en: Let me explain a technical term for you.
+  es: Les explico un término técnico.
+- Sáu chữ này chỉ khác nhau ở dấu [thanh].
+  it: Queste sei parole differiscono solo per il segno del tono.
+  en: These six words differ only in the tone mark.
+  es: Estas seis palabras difieren solo en el signo de tono.
+- Người ta [gọi] nó là mạng xã [hội].
+  it: Lo si chiama rete sociale.
+  en: It is called a social network.
+  es: Se lo llama red social.
+- Tiếng Việt cũng vay [mượn] từ tiếng Pháp từ lâu.
+  it: Anche il vietnamita prende in prestito dal francese da molto tempo.
+  en: Vietnamese too has borrowed from French for a long time.
+  es: El vietnamita también toma prestado del francés desde hace mucho.

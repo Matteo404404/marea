@@ -1,0 +1,112 @@
+course: vi
+stage: mastery
+bases: es
+
+== 40 C2
+numeral: Bài thứ bốn mươi
+title: Báo cáo thường niên
+title.es: El informe anual
+
+dialogue:
+- BÁO CÁO THƯỜNG NIÊN 2024 — Công ty Cổ phần Thực phẩm Đồng Nội (tên gọi tắt: Đồng Nội Foods).
+  es: INFORME ANUAL 2024 — Sociedad anónima Alimentos Đồng Nội (sigla: Đồng Nội Foods).
+- Lời mở đầu của Chủ tịch Hội đồng quản trị: «Năm qua, trong bối cảnh nhiều biến động, chúng ta cơ bản hoàn thành các mục tiêu đề ra.»
+  es: Prólogo del presidente del consejo: «El año pasado, en un contexto de no pocas fluctuaciones, cumplimos en lo esencial los objetivos fijados.»
+- «Nhiều biến động» không liệt kê giá nào; «cơ bản hoàn thành» không nêu mục tiêu nào đã lệch.
+  es: «No pocas fluctuaciones» no lista ningún precio; «cumplimos en lo esencial» no nombra qué objetivo se torció.
+- Phần I. Kết quả kinh doanh: doanh thu thuần đạt 1.248 tỷ đồng, tăng 3,2% so với năm trước; lợi nhuận sau thuế đạt 62 tỷ, giảm 11% so với kế hoạch và giảm 4% so với năm trước.
+  es: Parte I. Resultados: ingresos netos de 1.248 mil millones de đồng, +3,2% interanual; beneficio neto de 62 mil millones, −11% frente al plan y −4% frente al año anterior.
+- Trong đoạn văn, câu đứng cạnh nhau: tăng doanh thu được viết đầy đủ; giảm lợi nhuận được gói trong cụm «tối ưu hóa biên lợi nhuận đang trong quá trình điều chỉnh».
+  es: En el párrafo, las frases vecinas: el alza de ingresos se escribe entera; la baja del beneficio se envuelve en «la optimización del margen se halla en proceso de ajuste».
+- Phần II. Thị trường: «Chúng tôi tiếp tục củng cố vị thế tại các kênh truyền thống và bước đầu ghi nhận tín hiệu tích cực ở kênh số.»
+  es: Parte II. Mercado: «Seguimos consolidando la posición en los canales tradicionales y empezamos a registrar señales positivas en el canal digital.»
+- Phụ lục số liệu: kênh số chiếm 4,1% doanh thu, tăng từ 3,8%; cửa hàng truyền thống đóng cửa bảy điểm «theo định hướng tái cấu trúc mạng lưới».
+  es: Anexo de cifras: el canal digital es el 4,1% de los ingresos, desde el 3,8%; siete tiendas tradicionales cerraron «conforme a la orientación de reestructurar la red».
+- «Tín hiệu tích cực» trên 0,3 điểm phần trăm; «tái cấu trúc» là tên lịch sự của việc khóa cửa.
+  es: «Señales positivas» sobre 0,3 puntos porcentuales; «reestructurar» es el nombre cortés de cerrar con llave.
+- Phần III. Nhân sự: «Đội ngũ được kiện toàn; tỷ lệ nghỉ việc ở mức kiểm soát được.»
+  es: Parte III. Personal: «La plantilla se ha consolidado; la tasa de bajas se mantiene en un nivel controlable.»
+- Bảng 5: đầu năm 1.120 người, cuối năm 1.048 người; nghỉ việc 214, tuyển mới 142; «kiểm soát được» không có ngưỡng số trong chú thích.
+  es: Tabla 5: a principios de año 1.120 personas, al final 1.048; 214 bajas, 142 contrataciones; «controlable» no trae umbral numérico en la nota.
+- Phần IV. Định hướng 2025: «Tập trung nâng cao hiệu quả, đẩy mạnh chuyển đổi số, và lấy khách hàng làm trung tâm.»
+  es: Parte IV. Orientación 2025: «Centrarnos en elevar la eficiencia, impulsar la transformación digital, y poner al cliente en el centro.»
+- Ba cụm ấy có thể dán lên báo cáo của hầu hết công ty cùng ngành; chúng không sai, và cũng chưa nói việc sẽ làm tuần tới.
+  es: Esas tres fórmulas caben en el informe de casi cualquier empresa del sector; no son falsas, y aún no dicen qué se hará la semana que viene.
+- Trang cuối có chữ ký, dấu, và dòng: «Số liệu chi tiết xem các phụ lục đính kèm.»
+  es: La última página trae firma, sello y la línea: «Los datos detallados figuran en los anexos adjuntos.»
+- Đến đây là báo cáo in màu. Phần dưới là cùng các số ấy, viết lại bằng tiếng không phủ lớp.
+  es: Hasta aquí el informe a color. Abajo, las mismas cifras, reescritas en lengua sin capa.
+- Doanh thu tăng 3,2%. Lợi nhuận giảm 4% so với năm trước và thấp hơn kế hoạch 11%. Đó là năm «cơ bản hoàn thành» nếu mục tiêu chính được hiểu là doanh thu, không phải lãi.
+  es: Ingresos +3,2%. Beneficio −4% interanual y −11% frente al plan. Ese es un año «cumplido en lo esencial» si el objetivo principal se lee como ingresos, no como beneficio.
+- Kênh số tăng từ 3,8% lên 4,1% doanh thu: có tăng, nhỏ. Bảy cửa hàng đóng: không phải tín hiệu, mà là cửa có khóa.
+  es: El canal digital pasó del 3,8% al 4,1% de los ingresos: sube, poco. Siete tiendas cerradas: no es una señal, es una puerta con llave.
+- Nhân sự giảm ròng 72 người. «Kiện toàn» ở đây gồm cả người đi. «Mức kiểm soát được» là cụm chưa gắn mốc; bạn đọc tự gắn.
+  es: La plantilla baja en neto 72 personas. «Consolidar» aquí incluye a quienes se van. «Nivel controlable» es una fórmula sin marca; el lector se la pone solo.
+- Định hướng 2025 chưa có số. Muốn biết việc tuần tới, phải đọc kế hoạch nội bộ, không phải trang bốn màu.
+  es: La orientación 2025 aún no trae cifras. Para saber la semana que viene hay que leer el plan interno, no la página a todo color.
+- Một cổ đông nhỏ đọc báo cáo trên tàu điện, gạch dưới «tối ưu hóa biên lợi nhuận đang trong quá trình điều chỉnh».
+  es: Un accionista minoritario leyó el informe en el metro y subrayó «la optimización del margen se halla en proceso de ajuste».
+- Anh viết ra lề: «Lãi giảm.»
+  es: Escribió al margen: «Baja el beneficio.»
+- Rồi gạch «tái cấu trúc mạng lưới» và viết: «Đóng bảy cửa.»
+  es: Luego tachó «reestructurar la red» y escribió: «Cierran siete tiendas.»
+- Rồi gạch «tỷ lệ nghỉ việc ở mức kiểm soát được» và viết: «−72 người, chưa nói ngưỡng.»
+  es: Luego tachó «tasa de bajas en nivel controlable» y escribió: «−72 personas, sin umbral.»
+- Ở nhà, anh mở phụ lục PDF, đối chiếu từng câu mở đầu với từng bảng.
+  es: En casa abrió el PDF de anexos y confrontó cada frase del prólogo con cada tabla.
+- Kết luận của anh không phải «công ty nói dối»; kết luận là «công ty nói đúng lớp trên, và để lớp dưới ở phụ lục».
+  es: Su conclusión no fue «la empresa miente»; fue «la empresa dice la verdad de la capa de arriba, y deja la de abajo en el anexo».
+- Anh gửi bạn cùng lớp kế toán một tin: «Đọc lời Chủ tịch trước, rồi đọc bảng 5. Hai văn bản, một năm.»
+  es: Mandó un mensaje a un compañero de contabilidad: «Lee primero al presidente, luego la tabla 5. Dos textos, un año.»
+- Bạn trả lời: «Năm sau, nếu họ viết “hoàn thành vượt mức”, hãy tìm xem phụ lục có chữ “vượt” ở cột nào.»
+  es: Contestó: «El año que viene, si escriben “superado con creces”, mira en qué columna del anexo aparece “superar”.»
+- Cổ đông nhỏ cười trên ghế sofa, gấp báo cáo lại đúng chỗ có dấu.
+  es: El accionista minoritario sonrió en el sofá y dobló el informe justo por la página del sello.
+- Trên bìa vẫn in: cơ bản hoàn thành.
+  es: En la cubierta seguía impreso: cumplido en lo esencial.
+- Trong túi anh có tờ giấy nhỏ: lãi giảm; đóng bảy cửa; −72 người.
+  es: En el bolsillo llevaba un papelito: baja el beneficio; cierran siete; −72 personas.
+- Hai bản ấy cùng đúng; chỉ khác phòng: một phòng in màu cho đại hội, một phòng ghi chú cho người đọc phụ lục đến hết.
+  es: Las dos versiones son verdad; solo cambia la habitación: una sala a color para la junta, una nota para quien lee el anexo hasta el final.
+
+notes.es:
+1. Báo cáo thường niên… Công ty Cổ phần…: báo cáo thường niên = informe anual. Công ty cổ phần = sociedad anónima (inventada: Đồng Nội Foods). Chủ tịch Hội đồng quản trị = presidente del consejo de administración. El molde es corporativo: mayúsculas, năm, lời mở đầu.
+2. «Trong bối cảnh nhiều biến động, chúng ta cơ bản hoàn thành các mục tiêu đề ra.»: bối cảnh nhiều biến động = en un contexto de no pocas fluctuaciones: atenuación sin lista. Cơ bản hoàn thành ya visto en el acta (lección 38): cumple lo esencial y esconde el resto. Mục tiêu đề ra = los objetivos fijados, sin repetirlos aquí.
+3. Doanh thu thuần… lợi nhuận sau thuế…: doanh thu thuần = ingresos netos. Lợi nhuận sau thuế = beneficio neto. Tỷ = mil millones de đồng (orden de magnitud de empresa mediana inventada). Tăng / giảm con cifras: la capa numérica que el prólogo evita.
+4. «Tối ưu hóa biên lợi nhuận đang trong quá trình điều chỉnh»: tối ưu hóa = optimizar. Biên lợi nhuận = margen. Đang trong quá trình điều chỉnh = en proceso de ajuste: nominalización que no dice giảm. El texto enseña el envoltorio junto al số.
+5. «Củng cố vị thế»… «tín hiệu tích cực ở kênh số»: củng cố vị thế = consolidar la posición. Tín hiệu tích cực = señales positivas. Kênh số = canal digital. 4,1% từ 3,8%: el anexo mide lo que el eslogan hincha.
+6. «Theo định hướng tái cấu trúc mạng lưới»: tái cấu trúc = reestructurar. Mạng lưới = la red (de tiendas). Đóng cửa = cerrar: la glosa llana. Định hướng = orientación / línea directiva, palabra de plan.
+7. «Đội ngũ được kiện toàn; tỷ lệ nghỉ việc ở mức kiểm soát được.»: kiện toàn = consolidar / completar (plantilla). Tỷ lệ nghỉ việc = tasa de bajas / rotación. Kiểm soát được = controlable: sin ngưỡng (umbral) en la nota. Đầu năm / cuối năm y nghỉ / tuyển: el net −72.
+8. «Nâng cao hiệu quả, đẩy mạnh chuyển đổi số, lấy khách hàng làm trung tâm»: tam giác de eslóganes 2025. Không sai, chưa có số. Chuyển đổi số = transformación digital.
+9. «Số liệu chi tiết xem các phụ lục đính kèm.»: phụ lục = anexo. La frase empuja la verdad operable hacia atrás del PDF. Lớp trên / lớp dưới = capa de arriba / de abajo.
+10. Bản không phủ lớp: doanh thu tăng… lãi giảm…: phủ lớp = poner capa. El accionista gạch y viết lại: el ejercicio de la tarea. Không phải «nói dối» mà «hai văn bản, một năm»: matiz importante — eufemismo corporativo ≠ mentira directa.
+11. «Nếu họ viết “hoàn thành vượt mức”, hãy tìm xem phụ lục có chữ “vượt” ở cột nào.»: hoàn thành vượt mức = superar el plan con creces. La regla de lectura: buscar el verbo triunfal en la columna numérica. Hai phòng: đại hội in màu / ghi chú túi áo.
+
+ex1:
+- «Cơ bản hoàn thành» trong báo cáo thường niên thường cần một phụ lục để biết phần nào chưa xong.
+  es: «Cumplido en lo esencial» en un informe anual suele necesitar un anexo para saber qué parte no está lista.
+- «Tái cấu trúc mạng lưới» có thể là đóng cửa; hãy đối chiếu với số điểm bán còn lại.
+  es: «Reestructurar la red» puede ser cerrar tiendas; contrástalo con el número de puntos de venta que quedan.
+- «Mức kiểm soát được» mà không có ngưỡng thì là lời mời bạn đọc tự gắn mốc.
+  es: «Nivel controlable» sin umbral es una invitación a que el lector se ponga la marca solo.
+- Doanh thu tăng và lợi nhuận giảm có thể đứng cạnh nhau; câu văn đẹp thường kể một bên rõ hơn bên kia.
+  es: Ingresos al alza y beneficio a la baja pueden ser vecinos; la frase bonita suele contar un lado con más claridad que el otro.
+- Hai văn bản, một năm: lời Chủ tịch và bảng nhân sự không bắt buộc trùng giọng, nhưng phải cùng một bộ số.
+  es: Dos textos, un año: la voz del presidente y la tabla de personal no tienen por qué compartir tono, pero sí el mismo juego de cifras.
+
+ex2:
+- Công ty công bố [báo] cáo thường niên vào đầu năm sau.
+  es: La empresa publica el informe anual a comienzos del año siguiente.
+- Doanh thu tăng, nhưng [lợi] nhuận sau thuế giảm so với kế hoạch.
+  es: Los ingresos suben, pero el beneficio neto baja frente al plan.
+- Việc đóng cửa hàng được gọi là [tái] cấu trúc mạng lưới.
+  es: El cierre de tiendas se llama reestructuración de la red.
+- Tỷ lệ nghỉ việc được mô tả là ở mức [kiểm] soát được, không ghi ngưỡng.
+  es: La tasa de bajas se describe como de nivel controlable, sin umbral.
+- Số liệu chi tiết nằm ở các [phụ] lục đính kèm cuối báo cáo.
+  es: Los datos detallados están en los anexos al final del informe.
+
+tasks:
+- Đoạn phủ lớp: «Năm qua, trong bối cảnh nhiều biến động, chúng ta cơ bản hoàn thành mục tiêu; biên lợi nhuận đang trong quá trình điều chỉnh; kênh số ghi nhận tín hiệu tích cực; mạng lưới được tái cấu trúc; nhân sự kiện toàn ở mức kiểm soát được.» — Đoạn thẳng: «Doanh thu tăng 3,2%. Lợi nhuận giảm 4% so với năm trước và thấp hơn kế hoạch 11%. Kênh số chỉ tăng từ 3,8% lên 4,1% doanh thu. Bảy cửa hàng đóng. Nhân sự giảm ròng 72 người; báo cáo không nêu ngưỡng “kiểm soát được”.»
+  task.es: Reescribe con honestidad un párrafo del informe (el del modelo u otro). Sustituye eufemismos por cifras o hechos; no inventes números que el texto no tenga.
+  rubric.es: Cada fórmula vaga del original tiene un equivalente más concreto; no añade cifras nuevas sin base; el tono es claro sin volverse un ataque; el vietnamita suena a nota de lector, no a otro eslogan; se entiende la diferencia de «habitación».

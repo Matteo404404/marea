@@ -1,0 +1,8 @@
+#!/bin/sh
+# Writers' check: every rule, without the "gap:" lines (figured pronunciation,
+# revision structure, open tasks), which separate passes add. Prints "<file>: ok" or the problems.
+dir="$(dirname "$0")"
+for f in "$@"; do
+    out=$("$dir/lo-bin-full" --check "$f" | grep -v ": gap: ")
+    if [ -z "$out" ]; then echo "$f: ok"; else printf '%s\n' "$out"; fi
+done

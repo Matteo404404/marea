@@ -1,0 +1,88 @@
+course: fr
+stage: foundation
+bases: es
+
+== 100 B2
+numeral: Centième leçon
+numeral.pron.es: saⁿ*tyèm* lë*soⁿ*
+title: À vous de jouer !
+title.es: ¡Te toca!
+
+dialogue:
+- Voici la dernière leçon de ce cours.
+  es: Esta es la última lección de este curso.
+  pron.es: … lë*soⁿ* …
+- À partir de demain, une leçon ancienne par jour.
+  es: A partir de mañana, una lección antigua al día.
+  pron.es: … aⁿ*syèn* …
+- La cinquante-deuxième, la cinquante-troisième, jusqu'à la centième.
+  es: La cincuenta y dos, la cincuenta y tres, hasta la cien.
+  pron.es: … sèⁿkaⁿtdø*zyèm* … sèⁿkaⁿttrua*zyèm* … saⁿ*tyèm*
+- Cela fait quarante-neuf jours de plus.
+  es: Son cuarenta y nueve días más.
+  pron.es: … plüs
+- Écoute, lis, répète, chaque jour.
+  es: Escucha, lee, repite, cada día.
+  pron.es: … re*pèt* …
+- Pratique chaque jour, même dix minutes.
+  es: Practica cada día, aunque sean diez minutos.
+  pron.es: pra*tik* …
+- Le cours suivant s'appelle Perfectionnement.
+  es: El curso siguiente se llama Perfeccionamiento.
+  pron.es: … süi*vaⁿ* sa*pèl* pèrfèksyOn*maⁿ*
+- Tu peux le commencer tout de suite.
+  es: Puedes empezarlo enseguida.
+  pron.es: … kOmaⁿ*se* …
+- Chacune de ses premières leçons t'en rapportera une de celles-ci.
+  es: Cada una de sus primeras lecciones te traerá de vuelta una de estas.
+  pron.es: sha*kün* … prë*myè‣r* lë*soⁿ* taⁿ rapOrtë*ra* …
+- Comme ça, rien ne s'accumule.
+  es: Así, nada se acumula.
+  pron.es: … sakü*mül*
+- Si tu oublies un mot, ce n'est pas grave.
+  es: Si olvidas una palabra, no pasa nada.
+  pron.es: … u*bli* … mo … gra‣v
+- Le français ne s'arrête pas à la centième leçon.
+  es: El francés no se detiene en la lección cien.
+- Merci d'avoir été là jusqu'au bout.
+  es: Gracias por haber estado aquí hasta el final.
+  pron.es: … da*vua‣r* … žüs*ko* …
+- Bonne continuation !
+  es: ¡Que te vaya muy bien! (¡buena continuación!)
+  pron.es: … koⁿtinüa*syoⁿ*
+- Et à bientôt !
+  es: ¡Y hasta pronto!
+
+notes.es:
+1. Dernière leçon: «la última lección». Dernière va delante del nombre, como en la dernière fois.
+2. À partir de demain: a partir de mañana. Una leçon ancienne por día: desde la 52, cada día se repasa la lección n − 49; la 52 vuelve a la 3, y la 100 a la 51.
+3. La cinquante-deuxième, jusqu'à la centième: los números de lección en francés son ordinales: cinquante-deuxième leçon, «lección cincuenta y dos», y centième, «la cien».
+4. Quarante-neuf jours de plus: de la 52 a la 100 hay 49 lecciones, una por día.
+5. Chacune de ses premières leçons t'en rapportera une: t'en es «te» más en, el pronombre en de la lección 84. Rapporter es «traer de vuelta».
+6. Perfectionnement: el curso siguiente, el Perfeccionamiento. Sus primeras lecciones traen de vuelta una de estas, para que no se acumulen.
+7. Ne s'arrête pas: ne va delante del pronombre s', y pas detrás del verbo: s'arrêter es «detenerse», y el francés no se detiene.
+8. Merci d'avoir été là: gracias por haber estado aquí; d'avoir es el infinitivo compuesto de avoir con de. À bientôt, lección 82, es «hasta pronto».
+
+ex1:
+- Je pratique chaque jour.
+  es: Practico cada día.
+- Ce n'est pas grave.
+  es: No es grave.
+- Merci d'avoir été là.
+  es: Gracias por haber estado aquí.
+- Une leçon ancienne par jour.
+  es: Una lección antigua al día.
+- Le français ne s'arrête pas.
+  es: El francés no se detiene.
+
+ex2:
+- Écoute, lis, [répète], chaque jour.
+  es: Escucha, lee, repite, cada día.
+- [Bonne] continuation !
+  es: ¡Que te vaya muy bien!
+- Le cours [suivant] s'appelle Perfectionnement.
+  es: El curso siguiente se llama Perfeccionamiento.
+- Si tu [oublies] un mot, ce n'est pas grave.
+  es: Si olvidas una palabra, no pasa nada.
+- [Merci] d'avoir été là jusqu'au bout.
+  es: Gracias por haber estado aquí hasta el final.

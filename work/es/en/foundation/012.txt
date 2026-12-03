@@ -1,0 +1,82 @@
+course: es
+stage: foundation
+bases: en
+
+== 12 A1
+numeral: Lección doce
+numeral.pron.en: lék*cion* *do*cé
+title: Este es el salón
+title.en: This is the living room
+
+dialogue:
+- Este es el salón.
+  en: This is the living room.
+  pron.en: *éss*té éss él sa*lon*.
+- ¡Qué pequeño!
+  en: How small!
+  pron.en: ¡ké pé*ké*gno!
+- Es pequeño, pero tiene mucha luz.
+  en: [It]'s small, but [it] has a lot of light.
+  pron.en: éss pé*ké*gno, *pé*ro *tié*né *mou*tcha louç.
+- ¿Y esta puerta?
+  en: And this door?
+  pron.en: ¿i *éss*ta *pouér*ta?
+- Esa es la cocina.
+  en: That's the kitchen.
+  pron.en: *é*ssa éss la co*ci*na.
+- ¿Y aquella ventana?
+  en: And that window over there?
+  pron.en: ¿i a*ké*ya bén*ta*na?
+- Aquella es del vecino.
+  en: That one is the neighbour's.
+  pron.en: a*ké*ya éss dél bé*ci*no.
+- ¿Y el dormitorio?
+  en: And the bedroom?
+  pron.en: ¿i él dormi*to*rio?
+- Señora, esto es todo el piso.
+  en: Madam, this is the whole flat.
+  pron.en: sé*gno*ra, *éss*to éss *to*do él *pi*sso.
+
+sounds.en:
+1. The ñ of pequeño is the ni of onion, as in lesson 5: pé*ké*gno.
+2. The z of luz is the th of think, written ç: louç, the same as the z of plaza in lesson 8.
+3. The v of ventana is said b, as in lesson 1: bén*ta*na, and the c of cocina before i is the th of think, as in lesson 11.
+
+notes.en:
+1. Este es el salón, esta puerta: este, "this", goes with a masculine noun such as salón, and esta with a feminine one such as puerta. The ending follows the noun, and it is the noun that decides, not the speaker.
+2. Spanish has three words where English has two: este, this, near me; ese or esa, that, near you; aquel or aquella, that over there, far from both of us. Esa es la cocina is "that's the kitchen", and aquella ventana is the window over there.
+3. Esto is this with no noun after it, for a thing not yet named, as in the last line. Eso is the same for that.
+4. ¡Qué pequeño!: qué with an adjective is "how small!", and the exclamation carries its own accent on qué. Pequeño agrees with the thing it describes.
+5. Mucha luz: mucho means "a lot of" and agrees with the noun, so it is mucha with luz, which is feminine. Tiene is the form of tener, to have, for he, she or it: tengo for I, as in lesson 9.
+6. Del vecino: de with el becomes del, as a with el became al in lesson 11. The word de also shows whose a thing is: "the neighbour's".
+7. Piso is a flat in Spain, and the same word is a floor of a building: el primer piso is the first floor. The floor you walk on is suelo, which comes later.
+
+ex1:
+- Este salón tiene mucha luz.
+  en: This living room has a lot of light.
+- ¿Y esa ventana?
+  en: And that window?
+- Aquella puerta es grande.
+  en: That door over there is big.
+- Esto es muy pequeño.
+  en: This is very small.
+- ¡Qué pequeño es el piso!
+  en: How small the flat is!
+
+ex2:
+- [Este] es el salón.
+  en: This is the living room.
+- ¡Qué [pequeño]!
+  en: How small!
+- Esa es la [cocina].
+  en: That's the kitchen.
+- Aquella [es] del vecino.
+  en: That one is the neighbour's.
+- ¿Y el [dormitorio]?
+  en: And the bedroom?
+
+culture.en:
+A Spanish flat is a piso, and the floors of a building are counted from the bajo, the ground floor, then primero, segundo and so on up the stairs.
+
+aside.en:
+There is a lot of groundwork in these first lessons; it gets easier.

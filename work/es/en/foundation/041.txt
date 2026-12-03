@@ -1,0 +1,77 @@
+course: es
+stage: foundation
+bases: en
+
+== 41 A2
+numeral: Lección cuarenta y una
+numeral.pron.en: lék*cion* coua*rén*ta i *ou*na
+title: ¿Qué tiempo hace?
+title.en: What's the weather like?
+
+dialogue:
+- ¿Qué tiempo hace en Santiago?
+  en: What's the weather like in Santiago?
+  pron.en: … san*tia*go
+- Hoy hace sol.
+  en: Today it's sunny.
+  pron.en: … sol
+- ¿Y mañana?
+  en: And tomorrow?
+- Mañana dicen que va a llover.
+  en: They say it's going to rain tomorrow.
+  pron.en: … *di*cén … yo*bér*
+- ¿Y el domingo?
+  en: And Sunday?
+- El domingo lloverá.
+  en: It will rain on Sunday.
+  pron.en: … yobé*ra*
+- ¿Llevo el paraguas?
+  en: Shall I take the umbrella?
+  pron.en: … pa*ra*gouass
+- Lleva dos.
+  en: Take two.
+  pron.en: *yé*ba …
+- ¿Dos? ¿Por qué?
+  en: Two? Why?
+- Porque en Santiago, cuando no llueve, es que va a llover.
+  en: Because in Santiago, when it isn't raining, it's about to. (… when [it] does not rain, it is that [it] is going to rain.)
+  pron.en: … *youé*bé …
+
+sounds.en:
+1. The ll of llover is the y of yes, so llover is yo*bér*, with the r tapped once.
+
+notes.en:
+1. Tiempo here is the weather, not the time: ¿Qué tiempo hace? is "What's the weather like?". English uses "weather" for it, and Spanish uses tiempo, the same word that means "time".
+2. Hace with a noun is the weather: hace sol, "it is sunny". Hace takes no subject, and the weather is the whole sentence.
+3. Va a llover is ir a with an infinitive, "it is going to rain", as in lesson 11.
+4. Dicen que is "they say that": dicen is the present of decir, and que joins the clause that follows.
+5. Lloverá is the future of llover, "it will rain". The future is the next step, and we come back to it in lesson 43.
+6. ¿Llevo el paraguas?: llevar is "to take" something with you, and the present asks "shall I take?". Lleva dos is its tú command, "take two". It is the same verb as llevo tres años in lesson 39.
+7. Llueve is the present of llover, "it rains" or "it is raining": the o becomes ue, as in duermo (lesson 19). Es que va a llover is "it is that it is going to rain", with the es que of lesson 24.
+
+culture.en:
+Spain has many climates: Galicia in the north-west is green and rainy, Castile in the centre is dry, and the Mediterranean coast is sunnier.
+
+ex1:
+- ¿Qué tiempo hace hoy?
+  en: What's the weather like today?
+- Mañana va a llover.
+  en: It's going to rain tomorrow.
+- Dicen que el domingo hace sol.
+  en: They say it's sunny on Sunday.
+- Lleva el paraguas.
+  en: Take the umbrella.
+- Hoy no tengo tiempo.
+  en: Today I have no time.
+
+ex2:
+- ¿Qué [tiempo] hace hoy?
+  en: What's the weather like today?
+- Mañana [va] a llover.
+  en: It's going to rain tomorrow.
+- Dicen [que] el domingo hace sol.
+  en: They say it's sunny on Sunday.
+- [Llevo] el paraguas.
+  en: I'm taking the umbrella.
+- Hoy no tengo [tiempo].
+  en: Today I have no time.

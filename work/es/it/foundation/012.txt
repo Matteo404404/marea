@@ -1,0 +1,133 @@
+course: es
+stage: foundation
+bases: en it
+
+== 12 A1
+numeral: Lección doce
+numeral.pron.en: lék*cion* *do*cé
+numeral.pron.it: lek*θion* *do*θe
+title: Este es el salón
+title.en: This is the living room
+title.it: Questo è il soggiorno
+
+voices: m f m f m f m f m
+dialogue:
+- Este es el salón.
+  en: This is the living room.
+  pron.en: *éss*té éss él sa*lon*.
+  it: Questo è il soggiorno.
+  pron.it: *es*te es el sa*lon*.
+- ¡Qué pequeño!
+  en: How small! (What small!)
+  pron.en: ¡ké pé*ké*gno!
+  it: Com'è piccolo!
+  pron.it: ¡che pe*che*gno!
+- Es pequeño, pero tiene mucha luz.
+  en: [It]'s small, but [it] has a lot of light.
+  pron.en: éss pé*ké*gno, *pé*ro *tié*né *mou*tcha louç.
+  it: È piccolo, ma ha molta luce.
+  pron.it: es pe*che*gno, *pe*ro *tie*ne *mu*cia luθ.
+- ¿Y esta puerta?
+  en: And this door?
+  pron.en: ¿i *éss*ta *pouér*ta?
+  it: E questa porta?
+  pron.it: ¿i *es*ta *puer*ta?
+- Esa es la cocina.
+  en: That's the kitchen.
+  pron.en: *é*ssa éss la co*ci*na.
+  it: Quella è la cucina.
+  pron.it: *e*ssa es la co*θi*na.
+- ¿Y aquella ventana?
+  en: And that window over there?
+  pron.en: ¿i a*ké*ya bén*ta*na?
+  it: E quella finestra laggiù?
+  pron.it: ¿i a*che*glia ben*ta*na?
+- Aquella es del vecino.
+  en: That one is the neighbour's. (That one is of the neighbour.)
+  pron.en: a*ké*ya éss dél bé*ci*no.
+  it: Quella laggiù è del vicino.
+  pron.it: a*che*glia es del be*θi*no.
+- ¿Y el dormitorio?
+  en: And the bedroom?
+  pron.en: ¿i él dormi*to*rio?
+  it: E la camera da letto?
+  pron.it: ¿i el dormi*to*rio?
+- Señora, esto es todo el piso.
+  en: Madam, this is the whole flat. (Madam, this is all the flat.)
+  pron.en: sé*gno*ra, *éss*to éss *to*do él *pi*sso.
+  it: Signora, questo è tutto l'appartamento.
+  pron.it: se*gno*ra, *es*to es *to*do el *pi*sso.
+
+sounds.en:
+1. The ñ of pequeño is the ni of onion, as in lesson 5: pé*ké*gno.
+2. The z of luz is the th of think, written ç: louç, the same as the z of plaza in lesson 8.
+3. The v of ventana is said b, as in lesson 1: bén*ta*na, and the c of cocina before i is the th of think, as in lesson 11.
+
+sounds.it:
+1. La ñ di pequeño è gn, come in España della lezione 5, e la qu davanti a e è ch, come in qué della lezione 1: pe*che*gno.
+2. La z di luz è θ, come nella z di plaza della lezione 8, non la z di «zio»: luθ.
+3. La v di ventana è una b, come nella lezione 1: ben*ta*na. La c di cocina davanti alla i è θ, come nella lezione 11: co*θi*na.
+
+notes.en:
+1. Este es el salón, esta puerta: este, "this", goes with a masculine noun such as salón, and esta with a feminine one such as puerta. The ending follows the noun, and it is the noun that decides, not the speaker.
+2. Spanish has three words where English has two: este, this, near me; ese or esa, that, near you; aquel or aquella, that over there, far from both of us. Esa es la cocina is "that's the kitchen", and aquella ventana is the window over there.
+3. ¡Qué pequeño!: qué with an adjective is "how small!", and the exclamation carries its own accent on qué. Pequeño agrees with the thing it describes.
+4. Mucha luz: mucho means "a lot of" and agrees with the noun, so it is mucha with luz, which is feminine. Tiene is the form of tener, to have, for he, she or it: tengo for I, as in lesson 9.
+5. Del vecino: de with el becomes del, as a with el became al in lesson 11. The word de also shows whose a thing is: "the neighbour's".
+6. Esto is this with no noun after it, for a thing not yet named, as in the last line. Eso is the same for that.
+7. Piso is a flat in Spain, and the same word is a floor of a building: el primer piso is the first floor. The floor you walk on is suelo, which comes later.
+
+notes.it:
+1. Este es el salón, esta puerta: este si accorda con un nome maschile come salón, esta con uno femminile come puerta. La desinenza segue il nome, non chi parla. In italiano questo e questa fanno lo stesso: questo soggiorno, questa porta.
+2. Lo spagnolo ha tre parole dove l'italiano ne ha due. Este, questo, vicino a chi parla; ese, quello, vicino a chi ascolta; aquel, quello lontano da tutti e due. In italiano quello copre sia ese sia aquel, e per il lontano si aggiunge laggiù: aquella ventana è quella finestra laggiù.
+3. ¡Qué pequeño!: qué con un aggettivo vuol dire «com'è piccolo!». L'accento su qué c'è anche nell'esclamazione. Pequeño si accorda con la cosa che descrive.
+4. Mucha luz: mucho vuol dire «molto» e si accorda con il nome, quindi mucha con luz, femminile; in italiano molta luce. Mucho va con il nome, muy con l'aggettivo: muy pequeño. Tiene è la forma di tener per lui, lei o Lei: tengo per io, come nella lezione 9. In italiano ha.
+5. Del vecino: de più el diventa del, come a più el diventa al nella lezione 11. Anche in italiano di più il diventa del: del vicino. De indica anche di chi è una cosa.
+6. Esto è «questo» senza un nome dopo, per una cosa non ancora nominata, come nell'ultima battuta: esto es todo. Eso è lo stesso per quello. In italiano questo funziona allo stesso modo.
+7. Piso in Spagna è l'appartamento, non il piano; lo stesso nome vuol dire anche piano di un edificio: el primer piso è il primo piano. Il pavimento su cui si cammina è suelo, che vedremo più avanti.
+
+ex1:
+- Este salón tiene mucha luz.
+  en: This living room has a lot of light.
+  it: Questo soggiorno ha molta luce.
+- ¿Y esa ventana?
+  en: And that window?
+  it: E quella finestra?
+- Aquella puerta es grande.
+  en: That door over there is big.
+  it: Quella porta laggiù è grande.
+- Esto es muy pequeño.
+  en: This is very small.
+  it: Questo è molto piccolo.
+- ¡Qué pequeño es el piso!
+  en: How small the flat is!
+  it: Com'è piccolo l'appartamento!
+
+ex2:
+- [Este] es el salón.
+  en: This is the living room.
+  it: Questo è il soggiorno.
+- ¡Qué [grande] es el salón!
+  en: How big the living room is!
+  it: Com'è grande il soggiorno!
+- Esa es la [puerta] del dormitorio.
+  en: That is the bedroom door.
+  it: Quella è la porta della camera da letto.
+- Aquella puerta [es] del vecino.
+  en: That door over there is the neighbour's.
+  it: Quella porta laggiù è del vicino.
+- El [dormitorio] es pequeño.
+  en: The bedroom is small.
+  it: La camera da letto è piccola.
+
+culture.en:
+A Spanish flat is a piso, and the floors of a building are counted from the bajo, the ground floor, then primero, segundo and so on up the stairs.
+
+culture.it:
+In Spagna un appartamento è un piso, e i piani di un edificio si contano dal bajo, il pianterreno, poi primero, segundo e così via salendo le scale. Come in Italia, il primo piano è quello sopra il pianterreno.
+
+aside.en:
+There is a lot of groundwork in these first lessons; it gets easier.
+
+aside.it:
+Queste prime lezioni chiedono molto lavoro di base; poi diventa più facile.

@@ -1,0 +1,291 @@
+# Handoff — Marea content, from 2026-11-29
+
+State, rules and next steps for the next chat. Read this first, then the memory
+index (MEMORY.md is loaded automatically) and only the files named below.
+
+## Where things stand
+
+- Repo: /home/plugga404/Documents/VS_files/personal/marea (GitHub Matteo404404/marea, branch main).
+  /home/plugga404/Documents/VS_files/personal/lingua-onde is a symlink to it.
+- Last release: **v1.15.0** (2026-12-01): Italian→French complete. Mastery for Italian speakers:
+  Italian side of lessons 1–100 (bases: es it), book content/fr/appendix-mastery.it.txt (Opus, checked
+  against the final notes), Perfezionamento book intro now points to Padronanza. Haiku wrote it week
+  by week from work/fr/it/mastery-writer.md (rules after weeks 1–14); every week reviewed and fixed
+  by me, with Spanish-side fixes along the way. Lesson 88 voiced as a man.
+- Before it, v1.14.3 (2026-12-01): French Perfectionnement for Italian speakers (Italian side of
+  lessons 1–70, book content/fr/appendix-perfectionnement.it.txt).
+- Before it, v1.14.2 (2026-12-01): French Foundation for Italian speakers (Italian side of
+  lessons 1–100, bases: es it, book content/fr/appendix-foundation.it.txt), the new level test, the
+  course menu, distinct language colours (its book intro now says Perfezionamento is ready).
+  Before it, v1.14.1 (2026-11-30): voices play in the app (no highlight delay) and dialogues
+  of fr, es, en in two voices. Before it, v1.14.0 (2026-11-30): Spanish→French complete (Mastery 100 + book,
+  content/fr/appendix-mastery.es.txt); v1.13.1 and v1.13.2 were its Foundation and
+  Perfectionnement. Before them, v1.13.0: Italian→Portuguese complete.
+- App, 2026-12-02 (v1.15.2): voices on Apple silicon. Upstream piper's "macos_aarch64" archive (program and
+  libraries) is x86_64, so without Rosetta the engine never started and the app waited silently (level test,
+  dialogues). packaging/build-piper.sh builds piper 2023.11.14-2 + piper-phonemize 2023.11.14-4 natively on each
+  Mac runner, onnxruntime 1.14.1 from Microsoft's NuGet package (its GitHub repo is gone, 404); release.yml ships
+  marea-voice-macos-{arm64,x86_64}.tar.gz and speaks with it before publishing. The app downloads it from its own
+  release, replaces an Intel engine on Apple silicon at start (voices kept), and an engine that cannot speak now
+  shows why. Homebrew's bin folders are searched for mpv on macOS. Not tested on a real Mac.
+- App, 2026-12-01 (v1.15.1): the level test asks the speaking questions wherever recognition knows the
+  language and starts its download (engine + 190 MB model) when the test starts; "Skip the speaking questions"
+  while it is not ready. Voices play in-app when no outside player exists (Player::available counts the sound
+  card). Downloads fall back to wget, and a stalled one fails after a minute. Updates: release builds are
+  stripped (Linux 51 → 41 MB) and Linux/Windows also ship marea-*-x86_64.tar.gz (about a third), which the
+  updater tries first (fallback: the plain build); the banner shows the MB downloaded.
+- Done pairs: it→en, es→vi, it→nl, en→es, it→pt, es→fr, it→fr (all 3 courses + books).
+- App, 2026-11-30 (released in v1.14.1): voices now play inside the app (cpal, src/audio.rs `Sound`),
+  so the lit dialogue line no longer runs ahead of the voice (mpv took 0.5–0.9 s to start;
+  Windows' player gave no position at all). Test: `cargo test voice_starts_at_once -- --ignored`.
+  Two voices per dialogue, 2026-11-30 (released in v1.14.1): every lesson of
+  fr, es, en has `voices: f m ...` before `dialogue:` (one letter per line; a text read by one
+  person repeats the main voice's letter). Made by work/tools/voices.py (rules: turn-taking,
+  monsieur/madame, agreement, names in work/tools/names.json, a text-vs-conversation test) with
+  Haiku for the 112 lessons the rules could not settle. A 45-lesson sample matched Haiku's blind
+  labels except where Haiku was wrong (narratives) or genders were free. Second voices: fr tom,
+  es sharvard speaker 1 (F), en alan; nl (only a Flemish female), vi, it, pt have one voice.
+  Later maybe a sherpa-onnx engine for Kokoro voices (en/es/fr/it).
+- NEW COURSES: writers add the `voices:` line (rule in work/BRIEF.md and content/FORMAT.md; put
+  it in every new writer brief too). Each week run `python3 work/tools/voices.py
+  work/<lang>/<base>/<stage> --check` (missing lines, lines that contradict monsieur/madame,
+  agreement or names); `marea --check` counts the letters. For a language with no second voice
+  yet the line costs nothing and is ready when one comes.
+  Marc's fork (marcvoolpe/lingua-onde) has no commits of its own (checked 2026-11-30).
+- **Italian→French, started 2026-12-01 (user: "lets start with ita to french full")**, full auto.
+  It ADDS the Italian base to the 270 existing French lessons (one course per language and stage;
+  the French dialogues stay): title.it, it:, pron.it, sounds.it, notes.it (rewritten for Italians),
+  ex1/ex2 it:, culture.it, aside.it, task.it/rubric.it. Each lesson is copied to
+  work/fr/it/<stage>/NNN.txt (header "bases: es it"; marea --check lists what is missing).
+  Setup by Opus: key section "Per chi parla italiano (Italian readers)" in content/fr/pronunciation.md,
+  figure_fr.py --base it, brief work/fr/it/writer.md, model 001–002, runner STAGE=fr-it-foundation.
+  Haiku weekly, my review, merge_stage.py . fr <stage> --from work/fr/it/<stage> --write; add "it"
+  to the stage files' bases: line only when the whole stage is done. Books
+  content/fr/appendix-<stage>.it.txt (Opus). Releases: v1.14.2 Foundation, v1.14.3
+  Perfectionnement, v1.15.0 with Mastery. NEXT (user, 2026-12-01): Italian→Spanish, the same way (add the Italian base to the 270 Spanish lessons written for English speakers; the Italian Assimil "Lo Spagnolo" books are in /home/plugga404/Documents/VS_files/personal/marea-books/ for the key's signs). Then queued on the user's OK: en→fr, en→it. Italian→Spanish setup done 2026-12-03 (Opus agent): work/es/it/PLAN.md lists the key section, figure_es.py --base it, the working copies, the three briefs, the models and the weekly prompts.
+  User, 2026-12-01: a REAL adaptation, not a translation of the Spanish side: notes, sounds, culture
+  rethought for Italians (Italian false friends, Italian-specific traps, comparisons with Italy).
+  Check this in every weekly review.
+  Mastery setup (2026-12-01): brief work/fr/it/mastery-writer.md, model 001–002, runner
+  STAGE=fr-it-mastery; shared lines written for Spanish readers made neutral in
+  work/fr/it/mastery/ (list in work/fr/it/mastery-shared.md; they reach content/ at the merge).
+- User, 2026-11-29 (after v1.13.0): "Do Spanish to french full now full auto": **Spanish→French**
+  (French of France for Spanish speakers, bases: es) Foundation, Perfectionnement, Mastery with
+  books; patches v1.13.1 (Foundation) and v1.13.2 (Perfectionnement), **v1.14.0** when all three
+  are done. Setup by an Opus agent: plan work/fr/es/foundation.md, brief work/fr/es/writer.md,
+  key content/fr/pronunciation.md (section "Para hispanohablantes"; Italian/English readers will
+  need their own sections later), tool work/tools/figure_fr.py, runner STAGE=fr-foundation,
+  model lessons work/fr/es/foundation/001–002. Haiku writes weeks; I review each.
+- Call the courses by their Italian names when talking to the user:
+  Fondamenti, Perfezionamento, Padronanza. In code and files they are
+  foundation, perfectionnement, mastery.
+
+## Progress (update each week)
+
+- pt Mastery: done (100 lessons + book, released in v1.13.0, 2026-11-29).
+- fr/es Foundation: all 100 lessons + book, released in v1.13.1.
+- fr/es Perfectionnement: all 70 lessons + book, released in v1.13.2, 2026-11-29. Plan and brief:
+  work/fr/es/perfectionnement.md, perf-writer.md. Merge: merge_stage.py . fr perfectionnement
+  --from work/fr/es/perfectionnement --write (content/fr/perfectionnement-*.txt carry "bases: es").
+- fr/es Mastery: all 100 lessons + book, released in v1.14.0, 2026-11-30. Plan and brief by Opus
+  (work/fr/es/mastery.md, mastery-writer.md, STAGE=fr-mastery in cursor_week.sh); Haiku weekly,
+  book brief work/fr/es/mastery-appendix.md (Opus). Merge: merge_stage.py . fr mastery --from
+  work/fr/es/mastery --write (content/fr/mastery-*.txt carry "bases: es").
+- Reviewer helpers (mine, not for writers) in work/tools/review/: rep.py (exact
+  block replace, `<<<`/`===`/`>>>`, every old block whole lines or inside one
+  line), scan.py (note quotes vs frase N, English/Italian in Portuguese lines,
+  gerunds, você), revtab.py (revision table cells vs the week's dialogue),
+  renum.py (renumber notes, --drop N).
+
+Reference books: /home/plugga404/Documents/VS_files/personal/marea-books/ (moved from ~/Downloads
+2026-12-02). Per-book analyses in work/analysis/ (Lo Spagnolo 1–100, German with ease 1–50, Espagnol
+perfectionnement) and how the Lo Spagnolo recordings are built: work/analysis/spagnolo-audio.md.
+
+## v1.16.1: texts follow the books' length curve (user, 2026-12-03)
+
+User: follow the Assimil books' length and gradual growth; a later lesson is never shorter than
+an earlier one; Foundation levels off around lesson 60, Perfectionnement similarly. Curve =
+median words per lesson of the books in work/analysis/, smoothed: Foundation 35 (L1) → 90 (L20)
+→ 125 (L40) → 150 (L60) → 155 level; Perfectionnement 200 → 255 (L20) → 320 (L40) level
+(work/tools/lengthen_check.py CURVE; `--target <stage> <n>` prints a lesson's aim). Lessons under
+0.9 of the curve were lengthened (originals kept word for word), revision lessons and Perf 34
+(poem) untouched, Mastery untouched (beyond the books). 801 lessons in 62 chains, run headless
+by work/tools/len2/run.py (claude -p: Haiku writers per week, Sonnet reviewer
+work/LENGTHEN-REVIEW.md, gate, merge, commit; state.json, logs/). Brief: work/LENGTHEN-BRIEF.md
+(updated for the curve, Perfectionnement and lessons 1–14). de, la, zh are first drafts, not
+lengthened: they get the curve when their pair is written. Lesson: tools.Agent from the REPL
+returns at launch (async), so a REPL script cannot wait for agents; use the headless runner.
+
+## Pipeline to v1.16.0 (user, 2026-12-02: full auto, in this order)
+
+USER, 2026-12-02 (final): v1.15.3 = Spanish lengthening + Spanish review fixes; v1.15.4 = every
+
+   v1.15.4 (2026-12-03): every other course (fr es+it, pt, nl, vi, en) has Foundation 15–75 lengthened (Haiku per week, reviewed by diff, merges gated by lengthen_check), PASS-BRIEF passes on Foundation 1–100 (brackets + exercises), and its course-review fixes (Opus fixer per course). Released (CI green, 19 assets, installed). Next: v1.16.0 Italian→Spanish: setup done (work/es/it/PLAN.md, briefs, models, key section, figure_es --base it). Three streams in parallel (Foundation, Perfectionnement, Mastery), each week sequential, Haiku; REPL helpers itWeek/launchIt/itIdx. Before Foundation 99 / Mastery 99: make the English-speaker lines neutral (PLAN.md "Before"). DONE 2026-12-03: all 270 lessons with the Italian side merged (78e945c F, 2b54e05 P, 4627b2b M) and the three Italian books (f811fda, appendix-mastery.it.txt); v1.16.0 tagged. Open for later: English-side slips the it writers reported (wrong lesson refs in some notes.en), voices in older courses never audited systematically.
+other course (fr es+it sides, pt, nl, vi, en) lengthened 15–75 + its review fixes; v1.16.0 =
+Italian→Spanish complete (Foundation, Perfectionnement, Mastery + books). Then STOP and tell the user.
+
+1. DONE 2026-12-02. Book notes: every Assimil book in marea-books/ analysed lesson by lesson into work/analysis/
+   (BRIEF.md rules: structure in our words, no copied text). Scans OCR'd with tesseract from
+   /home/plugga404/.local/share/marea-ocr (micromamba env, no sudo) into the scratchpad; the OCR text
+   is deleted once the notes are checked (done: no 8-word overlap with the books left except
+   proverbs, a suffix list, a preposition list and short titles). Cross-book lengths: PATTERNS.md,
+   "Length across all the books". Finding: every Marea Foundation has Assimil's line counts but
+   a half to a third of its words from lesson 15 (work/tools/audit.py). Asked the user whether to
+   lengthen the Spanish dialogues 15–75 before it→es (pending).
+2a. User, 2026-12-02: "yes every course should be proper go full auto": lengthen the Foundation
+   dialogues 15–75 of EVERY course, Spanish first (before it→es), the others after v1.16.0.
+   Spanish setup: copies work/es/en/lengthen/NNN.txt (originals in lengthen-orig/), brief
+   work/es/en/lengthen-writer.md, checker work/tools/lengthen_check.py (targets per band, original
+   lines kept word for word, last line last), extract_lessons.py. Haiku per week (15–20, 22–27,
+   29–34, 36–41, 43–48, 50–55, 57–62, 64–69, 71–75; revisions untouched); I review each week, then
+   figure_es.py --write on the files, marea --check, merge_stage.py . es foundation --from
+   work/es/en/lengthen --write, cargo test → v1.15.3 when all 9 weeks are in. Then it→es
+   Foundation v1.15.4, Perfectionnement v1.15.5, Mastery v1.16.0.
+   Progress: 15–20 merged (1971c3d). Review steps per week: showDiff of "- "/en lines vs
+   lengthen-orig, fix, lengthen_check.py, figure_es.py --write, pron_same.py (kept lines keep their
+   pron), marea --check, merge, cargo test, commit. 22–27, 29–34, 36–41, 43–48, 50–55, 57–62, 64–69 merged (69 stays at 154 words: its original lines are already over the band); review fixes applied (14c83e5). All 9 weeks merged (b38dc50). PASS-BRIEF pass on 15–75 merged (83aff78); v1.15.3 released (CI green, 19 assets, installed locally). Local cargo test shows one failure only from the en fixer's uncommitted edits (`roll` in lesson 97); CI tests the committed tree. vi and pt review fixes committed (82cb577, 94ae334); fr review fixes + fr 15–20 merged (136d24c); pt 15–20 merged (2239b0e). vi 15–20 merged (4ae61c1). fr/pt/vi 22–27 merged (f129c3c). After figure_fr: sed "tus le "→"tu le "; after figure_pt: *gósh*→*gòsh*. Running: fr, pt, vi 29–34; en and nl fixers resumed after the limit (SendMessage); en and nl review fixes committed (64703b3, f24d949), their lengthen copies set up. Merged: pt 29–34, vi 29–34, fr 29–34. Lengthening 15–75 complete and merged for pt, vi, en, fr; passes merged for pt (925e840), vi (4be04b0), en (2a2ca9c), fr (e3b5285); cargo test 45 ok. nl lengthened to 69, 71–75 running, nl passes 1–14 and 76–100 running, 15–75 after. Then: README/HANDOFF, tag v1.15.4. Earlier note: fr up to 69 and nl up to 55 merged, fr 71–75 and nl 57–62 running. PASS-BRIEF passes running for pt (5 Sonnet batches), vi and en (3 each) in work/<lang>/passes (1–14, 76–100; -orig beside) and work/<lang>/lengthen (15–75); then merge_stage from both folders, ex check, cargo test. finishWeek in the REPL gates merges on lengthen_check (fr: never rebuild from -orig; lengthen-orig 56–75 refreshed with the fixer edits). pt: after figure_pt.py check gostar is gòsh (open o), the tool may write gósh. Wakeups: hourly :17 cron + one-shot 02:31 (session-only). Other courses: Opus review fixers launched 2026-12-02 for vi, en, nl, pt (edit content/ directly: set up their lengthen copies only after they finish) and fr (content/ + work/fr/lengthen 22–75, -orig in step). Passes (PASS-BRIEF.md: brackets + exercises) on 1–14 and 76–100 in work/es/en/passes/ (orig in passes-orig/), Sonnet; 15–75 after the lengthening.
+2c. FIX PLAN from the reviews (work/audit/*.md, all 7 done 2026-12-02), per course, before its release:
+   a) lengthening 15–75 (brief rules: frequent missing words work/freq/<lang>-missing.txt from
+      tools/vocab_missing.py, literal brackets, no drills; es: vosotros/ustedes/nuestro);
+   b) gloss pass Foundation 1–100: literal renderings in brackets where the structure differs
+      (all courses lost them after ~lesson 14);
+   c) exercise pass: ex1/ex2 items that copy a dialogue line become new sentences recombining
+      the lesson (only met words; progression.py);
+   d) every local finding of the course's report (wrong notes, tables, voices, translations);
+   e) Mastery/Perf ex2 blanks that test words absent from the lesson (script) fixed;
+   f) course-specific: es se habla/se venden one consistent label (59, 63, 79, 88, 94 "se bailan",
+      97), first imperfect subjunctive sighting before 71, "(to a friend)" labels off Spanish lines;
+      vi: rename the 11 titles of 1–25 copied from the book, rewrite Mastery 2–10 (translated from
+      the English course), 61 thứ tư = miércoles; fr: Spanish-only content in the Italian base
+      (P54, M33, M37, M96, M98 §5), drache/témoin notes; en: vocabulary (family, brother, parents,
+      month, learn never met), grammar-drill lessons 31–87, Mastery 71–98 serial.
+   Done: fr Foundation 78–80 culture.it lines (09690a7). es review fixes applied (14c83e5).
+   Other courses (v1.15.4): generic brief work/LENGTHEN-BRIEF.md, copies work/<lang>/lengthen/ (+ -orig),
+   missing words work/freq/<lang>-missing.txt; fr week 15–20 started in parallel with es (figure_fr.py, --base it). es-en review fixes 2026-12-02, uncommitted
+   (cargo test ok, marea --check ok): 2.1 se rule (59, 63 in lengthen/, 79, 88, 94 se bailan, 97, appendix §17),
+   2.4 all 209 Mastery ex2 blanks now from their lesson, 2.5 lesson 81 dialogue + quisiera in 62,
+   2.6–2.15 local fixes, possessive table in 49, hundreds in 28, notes in line order (F, P, M).
+   Left for lessons 43–48 (other writer): 44 note "never future after si" (whether-si), notes order 45/47/48.
+   Appendix-foundation has no possessives section (nuestro/vuestro not added).
+2b. User, 2026-12-02 ("either the length or other things"): sampled qualitative review of every
+   course (es-en, fr-it, fr-es, pt-it, nl-it, vi-es, en-it) by Opus agents, brief work/QUALITY-AUDIT.md,
+   reports in work/audit/<lang>-<base>.md (systematic vs local findings). Fix systematic findings
+   course by course (Spanish before it→es; the others with their lengthening pass after v1.16.0).
+2. Sampled quality check of the Spanish course (base of it→es) against the notes: scripts for the
+   measurable rules (dialogue growth, revision every 7th, notes per lesson, figured line whole until
+   28, active wave from 50, exercise shape) plus a read of a sample of lessons. Fix real deviations
+   in place (never renumber) → patch release if anything changed.
+3. Italian→Spanish (below, 2b) → v1.15.3 Foundation, v1.15.4 Perfectionnement, v1.16.0 Mastery.
+4. Then sampled checks of the other courses (fr, pt, nl, vi, en), each against its own book → patches.
+
+## The queue (user's order, full auto)
+
+1. ~~Italian→Portuguese Padronanza (Mastery)~~: done, v1.13.0.
+2. ~~Italian→French~~: done, v1.14.2, v1.14.3, v1.15.0 (2026-12-01).
+2b. **Italian→Spanish** (next, user 2026-12-01): add the Italian base to the 270 Spanish lessons;
+   patches after each course, then v1.16.0.
+3. **English→French** (after the user's OK): same three courses with English as base language → patches, then the next minor.
+4. **English→Italian** (after the user's OK): same, Italian as target language with English base → patches, then the next minor.
+   Italian is not yet a target language in the app: it needs a course id, a
+   pronunciation key (content/it/pronunciation.md for English readers), the speech
+   language (src/speech.rs already has "it" number words), a voice, and the
+   language offered only once its Foundation is complete (like pt).
+
+Release numbering (memory release-numbering.md): a new minor only when a pair has
+all three courses with books; a patch as soon as each course with its book is done;
+2.0.0 at 24 pairs. Never move existing tags.
+
+## Writer: Haiku (user's choice for these chats)
+
+Each week (7 lessons) is written by one **Haiku** subagent (Agent tool, `model: "haiku"`,
+general-purpose), strictly in sequence. Its prompt = the text of the matching branch
+of work/tools/cursor_week.sh (for pt-mastery: the `pt-perfectionnement|pt-mastery`
+branch with C=mastery, W=mastery-writer.md), with FIRST/LAST filled in. Codex is an
+alternative only if the user asks (`CODEX=1 STAGE=pt-mastery bash work/tools/cursor_week.sh 1 7`;
+on "usage limit" in the log, ask the user to reset).
+
+Subagents never run on Fable; Opus at most, always with an explicit model.
+
+## My job each week (never skip)
+
+1. Read the plan block for the week (`sed -n '/^## Week N/,/^## Week N+1/p' work/<lang>/<base>/<stage>.md`).
+2. Review every lesson against the plan, one by one: facts, plot coherence, the
+   plan's last line really last (nothing after it, twist not given away earlier),
+   line counts, target language norm (European Portuguese: no Brazilianisms
+   unless named as Brazilian), Italian correct and with no target-language words,
+   notes in text order with correct frase numbers and true grammar claims, Foundation
+   references real (grep the Foundation lesson), exercise blanks with one answer.
+   Expect to rewrite 3–6 lessons a week; Codex/Haiku often add moralising lines,
+   wrong grammar notes and course references inside dialogue lines.
+3. Rebuild the revision lesson (every 7th) from the final texts.
+4. Checks: `target/release/marea --check FILE`, `python3 -I work/tools/extra_checks.py FILES`
+   (only "Revisão" repeated is OK), `python3 -I work/tools/progression.py . pt/it mastery A B | grep "not met"`.
+5. Append "## Rules added after week N" (the week's mistakes) to the writer brief.
+6. Merge: `python3 -I work/tools/merge_stage.py . pt mastery --from work/pt/it/mastery --write`,
+   `cargo test --release --locked` (39 pass, 6 ignored), commit (only content/… files;
+   work/ is gitignored), push.
+
+Edit with Python scripts (`python3 -I - <<'EOF'`, `assert s.count(a)==1` before replace)
+or full-file heredocs. Never run `cargo fmt`.
+
+## Book (after each course)
+
+`python3 -I work/tools/appendix_draft.py . pt/it mastery work/pt/it/appendix-mastery`
+gives forms.tsv and grammar.tsv. An **Opus** agent writes
+content/<lang>/appendix-<stage>.<base>.txt modelled on the same stage's book of a
+finished pair (content/nl/appendix-mastery.it.txt for Mastery; content/en/appendix-mastery.it.txt),
+registers it in BUILTIN in src/appendix.rs, and must pass `builtin_appendices_match_their_lessons`.
+I then verify every grammar-table example is an exact substring of its lesson
+(script used for pt Perfectionnement: collect `- ` lines per lesson, strip `[ ]`, check each
+table row's Esempio against the cited lessons) and read the intro and several sections.
+
+## Release steps
+
+1. Update README.md (the per-language sentence near line 55) and memory
+   (content-one-pair-at-a-time.md, MEMORY.md line).
+2. Commit, `git tag vX.Y.Z`, `git push origin main`, `git push origin vX.Y.Z`.
+3. `gh run watch <id> --repo Matteo404404/marea --exit-status` (run in background;
+   use a tracked background task, never a self-matching pgrep loop).
+4. `gh release view vX.Y.Z --repo Matteo404404/marea --json assets` → 15 assets, including
+   the four lingua-onde-* updater files. Never change the Inno AppId.
+5. `sh packaging/install.sh`.
+6. Showcase check (CLAUDE.md rule): portfolio facts live in
+   /home/plugga404/Documents/VS_files/personal/Matteo404404.github.io/projects.json
+   (Marea: "270 lessons per language"); run the showcase skill only if a published fact changes.
+
+## New pair from scratch (French, then English base, then Italian target)
+
+Follow the path used for Portuguese (see memory content-one-pair-at-a-time.md and
+method-follows-assimil.md): read the reference books' structure in /home/plugga404/Documents/VS_files/personal/marea-books/ (structure only,
+never copy text; writers never open the PDFs), write the plan (work/<lang>/<base>/foundation.md),
+the writer brief (writer.md; copy work/pt/it/writer.md and adapt), the pronunciation key for the
+base language's readers (content/<lang>/pronunciation.md, registered in PRONUNCIATION in src/store.rs)
+and the figure tool (work/tools/figure_<lang>.py; figure_pt.py is the model), add a runner branch in
+cursor_week.sh, then weeks of 7 as above. content/fr already holds 13 old sample lessons to replace.
+Then Perfezionamento (perfectionnement.md + perf-writer.md) and Padronanza (mastery.md + mastery-writer.md).
+
+## New base for an existing target (e.g. French for Italian readers, then English readers)
+
+No new dialogues: the course gains a base (rule in content/FORMAT.md and work/BRIEF.md, "Adding a base").
+1. Key: add a "## ... (<Language> readers)" section to content/<lang>/pronunciation.md (reader_part in
+   src/app.rs picks the reader's section) and a figure mode for that reader in work/tools/figure_<lang>.py.
+2. Brief: work/<lang>/<base>/writer.md (copy the first base's, replace the reader-specific rules; the
+   BRIEF.md section "Adding a base" applies).
+3. Copy each lesson to work/<lang>/<base>/<stage>/NNN.txt with header "bases: <old> <new>"; marea --check
+   then lists what is missing. Add a runner branch in cursor_week.sh.
+4. Weekly loop as above (Haiku, 7 lessons, reviewer checks every week); merge with
+   work/tools/merge_stage.py . <lang> <stage> --from work/<lang>/<base>/<stage> --write.
+   A target line that needs changing for the first base's sake is changed once, for every base.
+5. Book per stage: content/<lang>/appendix-<stage>.<base>.txt, then its include_str! line in BUILTIN in
+   src/appendix.rs.
+6. When a whole stage has the base, add it to "bases:" in every file of that stage (the app reports files
+   that disagree) and check the name.<base> lines. Run cargo test --release --locked.
+7. Release a patch per finished stage; a minor when all three stages have the base.
+
+## Standing rules
+
+- Lesson content original; never invent legends, traditions or anecdotes about real things.
+- Name files to the user as full absolute paths from /home/plugga404/, nothing right after the path.
+- Never read real credentials; the user's email is private.
+- Keep MEMORY.md an index under 30 lines.
+- Push and release are authorized; full auto, stay on 1.x.

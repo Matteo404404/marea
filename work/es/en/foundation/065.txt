@@ -1,0 +1,75 @@
+course: es
+stage: foundation
+bases: en
+
+== 65 B1
+numeral: Lección sesenta y cinco
+numeral.pron.en: lék*cion* sé*ssén*ta i *cin*co
+title: Dijo que vendría
+title.en: He said he'd come
+
+dialogue:
+- ¿En qué le puedo ayudar?
+  en: How can I help you?
+  pron.en: … ayou*dar*
+- Buenos días. Llamo por la avería del grifo. Ayer su fontanero me dijo que vendría por la mañana.
+  en: Good morning. I'm calling about the broken tap. Yesterday your plumber told me he would come in the morning.
+  pron.en: … abé*ri*a … *gri*fo … fonta*né*ro … bén*dri*a …
+- Un momento, por favor. Mire: aquí pone que ya ha salido.
+  en: One moment, please. Look: it says here that he has already left.
+- ¿Cómo que ya ha salido? Pues no ha llegado.
+  en: What do you mean, he has already left? Well, he has not arrived.
+- Está de camino, señora. Llega en media hora.
+  en: He is on his way, madam. He arrives in half an hour.
+  pron.en: … ca*mi*no …
+- Llevo toda la mañana esperando.
+  en: I've been waiting all morning.
+- Lo siento. Siga esperando, por favor.
+  en: I'm sorry. Keep waiting, please.
+- Ha pasado media hora y no ha llegado.
+  en: Half an hour has gone by and he has not arrived.
+- Pues le dije que llegaría en media hora. ¿Puede mirar por la ventana?
+  en: Well, I told you he would arrive in half an hour. Can you look out of the window?
+  pron.en: … yéga*ri*a … mi*rar* …
+- Sí... Ya veo al fontanero.
+  en: Yes... I can see the plumber now.
+- ¿Lo ve? ¿Y ya ha llegado?
+  en: You see? And has he arrived?
+  pron.en: … bé …
+- Sí, es él, pero llama a la puerta de la vecina.
+  en: Yes, it's him, but he's ringing at the neighbour's door.
+  pron.en: … él … bé*ci*na
+
+notes.en:
+1. Avería is a fault or a breakdown, grifo is the tap, and fontanero is the plumber: the three words of this call.
+2. Me dijo que vendría: reported speech. After a past verb (dijo), the future of his words turns into the conditional, vendría, as English turns "he will come" into "he would come".
+3. Aquí pone que ya ha salido: a notice reports in the present, as dice que does for speech. The perfect stays, because it is still today: ha salido.
+4. ¿Cómo que ya ha salido?: cómo que means "what do you mean ...?" It is a quick way of showing surprise.
+5. Está de camino: "on the way", with de camino; en camino is also said. Llega en media hora: en with a time means "in" half an hour.
+6. Siga esperando and mire: usted commands, as in lesson 62 and the table in lesson 63. The clerk speaks to a stranger with usted, so the command is the usted form.
+7. Le dije que llegaría en media hora: the same shift as in note 2, "I told you he would arrive in half an hour"; le is "to you", the usted form.
+8. Ya veo al fontanero: a before a person who is the object, as in conozco a su novia (lesson 22). A + el is al.
+
+ex1:
+- Dijo que vendría.
+  en: He said he would come.
+- Dijo que llegaría a las doce.
+  en: He said he would arrive at twelve.
+- Aquí pone que llega mañana.
+  en: Here it says he arrives tomorrow.
+- Voy a mirar por la ventana.
+  en: I'm going to look out of the window.
+- Ya veo al vecino.
+  en: I can see the neighbour now.
+
+ex2:
+- Me dijo que [vendría] por la mañana.
+  en: He told me he would come in the morning.
+- Le dije que [llegaría] a las doce.
+  en: I told you he would arrive at twelve.
+- Aquí [pone] que ya ha salido.
+  en: It says here that he has already left.
+- ¿Cómo [que] ya ha salido?
+  en: What do you mean, he has already left?
+- Ya [veo] al fontanero.
+  en: I can see the plumber now.
