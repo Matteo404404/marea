@@ -226,7 +226,8 @@ every lesson goes:
    aloud (sentence by sentence, as before).
 2. The same, reading the translation in your language.
 3. The same, reading the original.
-4. Read the dialogue with the translation (literal sense in brackets) and,
+4. Read the dialogue with the translation beside it, sentence by sentence as on the
+   book's facing pages (below it on a narrow window; literal sense in brackets) and,
    the figured pronunciation for your language: the whole sentence in
    lessons 1–28, then the new words (the guide is under Notes,
    "Pronunciation guide").

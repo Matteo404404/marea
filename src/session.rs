@@ -826,7 +826,7 @@ impl App {
                     ui.vertical(|ui| {
                         ui.spacing_mut().item_spacing.y = 3.0;
                         let size = if big { 21.0 } else { 19.0 };
-                        if show_target {
+                        let target = |ui: &mut egui::Ui| {
                             ui.horizontal_wrapped(|ui| {
                                 ui.label(RichText::new(item.plain()).size(size));
                                 if !item.refs.is_empty() {
@@ -836,6 +836,21 @@ impl App {
                                 }
                             });
                             self.pron_lines(ui, item);
+                        };
+                        // Both languages on a wide window: side by side, as on the facing
+                        // pages of the books, so each sentence can be compared with its translation.
+                        if show_target && show_tr && ui.available_width() >= 520.0 {
+                            ui.columns(2, |cols| {
+                                target(&mut cols[0]);
+                                // Columns are justified; a plain top-down layout keeps the words' spacing.
+                                cols[1].with_layout(egui::Layout::top_down(egui::Align::LEFT), |ui| {
+                                    ui.label(RichText::new(item.tr(&base)).size(size - 2.0));
+                                });
+                            });
+                            return;
+                        }
+                        if show_target {
+                            target(ui);
                         }
                         if show_tr {
                             let tr = item.tr(&base);
