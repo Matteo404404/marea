@@ -2452,65 +2452,67 @@ title.it: Che lavoro fa?
 voices: m f m f m f m f m f m f m f
 
 dialogue:
-- Qu'est-ce que vous faites dans la vie ?
-  es: ¿A qué se dedica usted (qué hace en la vida)?
-  pron.es: … daⁿ … vi
-  it: Che lavoro fa (che cosa fa nella vita)?
-  pron.it: … daⁿ … vi
-- Je travaille avec le public.
-  es: Trabajo con el público.
-  pron.es: … pü*blik*
-  it: Lavoro con il pubblico.
-  pron.it: … pü*blik*
-- Vous êtes professeur ?
-  es: ¿Es usted profesor?
-  pron.es: … profè*sœ‣r*
-  it: Lei è professore?
-  pron.it: … profè*ssœ‣r*
+- Excusez-moi. Qu'est-ce que vous faites dans la vie ?
+  es: Perdone. ¿A qué se dedica usted (qué hace en la vida)?
+  pron.es: èksküze*mua* … vi
+  it: Scusi. Che lavoro fa (che cosa fa nella vita)?
+  pron.it: èksküze*mua* … vi
+- Je travaille avec le public depuis longtemps, surtout le soir.
+  es: Trabajo con el público desde hace mucho tiempo, sobre todo por la noche.
+  pron.es: … pü*blik* …
+  it: Lavoro con il pubblico da molto tempo, soprattutto la sera.
+  pron.it: … pü*blik* …
+- Vous êtes professeur ? Peut-être dans une école ?
+  es: ¿Es usted profesor? ¿Quizá en una escuela?
+  pron.es: … profè*sœ‣r* … e*kOl*
+  it: Lei è professore? Forse in una scuola?
+  pron.it: … profè*ssœ‣r* … e*kOl*
 - Non.
   es: No.
   it: No.
-- Vendeuse ?
-  es: ¿Dependienta?
-  pron.es: vaⁿ*dø‣z*
-  it: Commessa?
-  pron.it: vaⁿ*dø‣z*
+- Vendeuse ? Dans une boutique de vêtements ?
+  es: ¿Dependienta? ¿En una tienda de ropa?
+  pron.es: vaⁿ*dø‣z* … bu*tik* … vèt*maⁿ*
+  it: Commessa? In un negozio di abbigliamento?
+  pron.it: vaⁿ*dø‣z* … bu*tik* … vèt*maⁿ*
 - Non plus.
   es: Tampoco.
   pron.es: … plü
   it: Neanche.
   pron.it: … plü
-- Médecin ?
-  es: ¿Médica?
-  pron.es: medë*sèⁿ*
-  it: Medico?
-  pron.it: medë*ssèⁿ*
-- Pas du tout.
-  es: En absoluto.
-  it: Per niente.
-- Comédienne ?
-  es: ¿Actriz?
-  pron.es: kome*dyèn*
-  it: Attrice?
-  pron.it: kome*dyèn*
-- Presque. Je suis magicienne.
-  es: Casi. Soy maga.
-  pron.es: prèsk … maži*syèn*
-  it: Quasi. Sono maga.
-  pron.it: prèsk … maži*ssyèn*
-- Vraiment ? Faites un tour !
-  es: ¿De verdad? ¡Haga un truco!
-  pron.es: vrè*maⁿ* … tu‣r
-  it: Davvero? Faccia un trucco!
-  pron.it: vrè*maⁿ* … tu‣r
-- Je viens de le faire.
-  es: Acabo de hacerlo (vengo de hacerlo).
-  pron.es: … vyèⁿ …
-  it: L'ho appena fatto.
-  pron.it: … vyèⁿ …
-- Quand ?
-  es: ¿Cuándo?
-  it: Quando?
+- Médecin ? Vous travaillez dans un hôpital ?
+  es: ¿Médica? ¿Trabaja en un hospital?
+  pron.es: medë*sèⁿ* … opi*tal*
+  it: Medico? Lavora in un ospedale?
+  pron.it: medë*ssèⁿ* … opi*tal*
+- Pas du tout. Je ne travaille pas à l'hôpital.
+  es: En absoluto. No trabajo en un hospital.
+  pron.es: … lopi*tal*
+  it: Per niente. Non lavoro in ospedale.
+  pron.it: … lopi*tal*
+- Comédienne ? Vous jouez au théâtre ?
+  es: ¿Actriz? ¿Actúa en el teatro?
+  pron.es: kome*dyèn* … žue … te*a‣tr*(ë)
+  it: Attrice? Recita in teatro?
+  pron.it: kome*dyèn* … žue … te*a‣tr*(ë)
+- Presque. Je suis magicienne, depuis dix ans.
+  es: Casi. Soy maga desde hace diez años.
+  pron.es: … maži*syèn* …
+  it: Quasi. Sono maga da dieci anni.
+  pron.it: … maži*ssyèn* …
+- Vraiment ? Faites un tour ! Je veux voir ça de près.
+  es: ¿De verdad? ¡Haga un truco! Quiero verlo de cerca.
+  pron.es: vrè*maⁿ* … tu‣r …
+  it: Davvero? Faccia un trucco! Voglio vederlo da vicino.
+  pron.it: vrè*maⁿ* … tu‣r …
+- Je viens de le faire, c'était très rapide.
+  es: Acabo de hacerlo (vengo de hacerlo), ha sido muy rápido.
+  pron.es: … vyèⁿ … se*tè* … ra*pid*
+  it: L'ho appena fatto, è stato molto rapido.
+  pron.it: … vyèⁿ … se*tè* … ra*pid*
+- Quand ? Moi, je n'ai rien vu.
+  es: ¿Cuándo? Yo no he visto nada.
+  it: Quando? Io non ho visto niente.
 - Regardez votre poignet. Vous avez encore votre montre ?
   es: Mire su muñeca. ¿Todavía tiene su reloj?
   pron.es: … vOtr(ë) pua*ñè* … aⁿ*kO‣r* … moⁿtr(ë)
@@ -2524,8 +2526,8 @@ sounds.it:
 1. Magicienne si dice maži*ssyèn*: la g davanti a i suona ž, come la g di garage, mai quella di giorno; la nn doppia non rende nasale la vocale, la n si sente, e la -e finale non suona.
 
 notes.es:
-1. Qu'est-ce que vous faites dans la vie ?: «¿a qué se dedica?», literalmente «¿qué hace en la vida?». Faites es de faire, «hacer», y vous faites ya lo viste en la lección 25, con vous faites les courses.
-2. Vous êtes professeur ?: con être, la profesión va sin artículo, como en español: je suis professeur, «soy profesor». Pero con c'est el artículo sí va: c'est un professeur, «es un profesor». Vous êtes es «es usted», y vous lo viste en la lección 2.
+1. Qu'est-ce que vous faites dans la vie: «¿a qué se dedica?», literalmente «¿qué hace en la vida?». Faites es de faire, «hacer», y vous faites ya lo viste en la lección 25, con vous faites les courses.
+2. Vous êtes professeur: con être, la profesión va sin artículo, como en español: je suis professeur, «soy profesor». Pero con c'est el artículo sí va: c'est un professeur, «es un profesor». Vous êtes es «es usted», y vous lo viste en la lección 2.
 3. Vendeuse, comédienne, magicienne: son el femenino de los oficios. -eur pasa a -euse (vendeur, vendeuse), e -ien pasa a -ienne (comédien, comédienne; magicien, magicienne): en -ienne la n se oye, y la vocal deja de ser nasal.
 4. Non plus: «tampoco», como en pas de beurre non plus (lección 12). Pas du tout es «en absoluto», y suena más firme que un simple non.
 5. Presque: «casi». Comédienne es «actriz»; el cómico de sketches se dice humoriste.
@@ -2534,8 +2536,8 @@ notes.es:
 8. La montre es el reloj de pulsera; l'horloge, el de pared (lección 39). Le poignet es «la muñeca», y encore es «todavía».
 
 notes.it:
-1. Qu'est-ce que vous faites dans la vie ?: «che lavoro fa?», letteralmente «che cosa fa nella vita?». Faites è il verbo faire, «fare», alla forma di vous: in francese è la seconda plurale, come in vous faites les courses (lezione 25), mentre l'italiano dà del Lei con la terza persona singolare.
-2. Vous êtes professeur ?: con être la professione non vuole l'articolo, come in italiano: sono professore. Ma con c'est l'articolo c'è: c'est un professeur, «è un professore». Vous êtes è «Lei è», letteralmente «voi siete» (lezione 2).
+1. Qu'est-ce que vous faites dans la vie: «che lavoro fa?», letteralmente «che cosa fa nella vita?». Faites è il verbo faire, «fare», alla forma di vous: in francese è la seconda plurale, come in vous faites les courses (lezione 25), mentre l'italiano dà del Lei con la terza persona singolare.
+2. Vous êtes professeur: con être la professione non vuole l'articolo, come in italiano: sono professore. Ma con c'est l'articolo c'è: c'est un professeur, «è un professore». Vous êtes è «Lei è», letteralmente «voi siete» (lezione 2).
 3. Vendeuse, comédienne, magicienne: sono i femminili dei mestieri. -eur diventa -euse (vendeur, vendeuse), -ien diventa -ienne (comédien, comédienne; magicien, magicienne). In italiano il femminile è in -a o in -trice (commesso, commessa; attore, attrice). In -ienne la n si sente, e la vocale non è più nasale.
 4. Non plus: «neanche», come in pas de beurre non plus (lezione 12). Pas du tout è «per niente», e suona più deciso di un semplice non.
 5. Presque: «quasi». Comédienne è «attrice»; il comico degli sketch si dice humoriste, non comédienne.
@@ -2609,31 +2611,29 @@ dialogue:
   pron.es: … o‣tr(ë) rès*te* … liñ
   it: Per gli altri, resti in linea.
   pron.it: … o‣tr(ë) rès*te* … lign
-- Je reste en ligne...
-  es: Sigo en línea...
-  pron.es: … rèst …
-  it: Resto in linea...
-  pron.it: … rèst …
-- Bonjour, je m'occupe de vous. Votre numéro de client ?
-  es: Buenos días, le atiendo (me ocupo de usted). ¿Su número de cliente?
-  pron.es: … mO*küp* … kli*aⁿ*
-  it: Buongiorno, mi occupo di Lei. Il suo numero di cliente?
-  pron.it: … mO*küp* … kli*aⁿ*
-- Le voici.
-  es: Aquí lo tiene.
-  pron.es: … vua*si*
-  it: Eccolo.
-  pron.it: … vua*ssi*
-- Quel est votre problème ?
-  es: ¿Cuál es su problema?
-  pron.es: … prO*blèm*
-  it: Qual è il suo problema?
-  pron.it: … prO*blèm*
-- Celui que j'ai depuis un mois : ma ligne ne marche pas.
-  es: El que tengo desde hace un mes: mi línea no funciona.
-  pron.es: … marsh …
-  it: Quello che ho da un mese: la mia linea non funziona.
-  pron.it: … marsc' …
+- Je reste en ligne depuis vingt minutes...
+  es: Sigo en línea desde hace veinte minutos...
+  it: Resto in linea da venti minuti...
+- Bonjour, je m'occupe de vous. Votre numéro de client ? Il est sur votre facture.
+  es: Buenos días, le atiendo (me ocupo de usted). ¿Su número de cliente? Está en su factura.
+  pron.es: … mO*küp* … kli*aⁿ* …
+  it: Buongiorno, mi occupo di Lei. Il suo numero di cliente? È sulla sua fattura.
+  pron.it: … mO*küp* … kli*aⁿ* …
+- Le voici. Je l'ai trouvé sur ma facture.
+  es: Aquí lo tiene. Lo he encontrado en mi factura.
+  pron.es: … vua*si* … tru*ve* …
+  it: Eccolo. L'ho trovato sulla mia fattura.
+  pron.it: … vua*ssi* … tru*ve* …
+- Quel est votre problème ? Dites-moi tout.
+  es: ¿Cuál es su problema? Cuénteme todo.
+  pron.es: … prO*blèm* dit*mua* …
+  it: Qual è il suo problema? Mi dica tutto.
+  pron.it: … prO*blèm* dit*mua* …
+- Celui que j'ai depuis un mois : ma ligne ne marche pas quand j'appelle.
+  es: El que tengo desde hace un mes: mi línea no funciona cuando llamo.
+  pron.es: … marsh … ža*pèl*
+  it: Quello che ho da un mese: la mia linea non funziona quando chiamo.
+  pron.it: … marsc' … ža*pèl*
 - Mais vous m'appelez avec quelle ligne ?
   es: Pero ¿con qué línea me llama?
   pron.es: … ma*ple* …
@@ -2652,7 +2652,7 @@ notes.es:
 4. Le voici: «aquí lo tiene» o «aquí está». Le es el pronombre «lo» que va delante de voici. Voilà, de la lección 1, es el «aquí tiene» de quien entrega algo.
 5. Celui que j'ai depuis un mois: celui es «el que». Celui, celle, ceux y celles se usan con qui, que y de: celui que j'ai es «el que tengo». Depuis un mois va con presente, como en la lección 40.
 6. Ma ligne ne marche pas: marcher, dicho de cosas, es «funcionar». Ne ... pas rodea al verbo: ne marche pas.
-7. Celle de ma voisine: celle de es «la de», el femenino de celui. Ma voisine es «mi vecina»: el posesivo mon pasa a ma delante de un nombre femenino, como sa femme (lección 10).
+7. Celle de ma voisine: celle de es «la de», el femenino de celui. Ma voisine es «mi vecina»: el posesivo mon pasa a ma delante de un nombre femenino, como ma femme (lección 28).
 
 notes.it:
 1. Pour ceux qui ont une question: ceux è «quelli» (o «coloro»), e va seguito da qui: pour ceux qui... è «per quelli che...». Ont è il verbo avoir alla terza persona plurale, «hanno». Taper un è «digiti uno»: taper vuol dire premere un tasto del telefono.
@@ -2708,42 +2708,44 @@ title.it: Deve essere malato
 voices: m f m f m f m f m f m f
 
 dialogue:
-- Les volets de monsieur Bertin sont fermés depuis trois jours.
-  es: Las contraventanas del señor Bertin están cerradas desde hace tres días.
-  pron.es: … vo*lè* … bèr*tèⁿ* … fèr*me* …
-  it: Le persiane del signor Bertin sono chiuse da tre giorni.
-  pron.it: … vo*lè* … bèr*tèⁿ* … fèr*me* …
-- Il doit être en vacances.
-  es: Debe de estar de vacaciones.
-  pron.es: … dua è‣tr(ë) …
-  it: Deve essere in vacanza.
-  pron.it: … dua è‣tr(ë) …
-- En novembre ?
-  es: ¿En noviembre?
-  pron.es: … no*vaⁿbr*(ë)
-  it: A novembre?
-  pron.it: … no*vaⁿbr*(ë)
-- Il doit être malade, alors.
-  es: Entonces debe de estar enfermo.
-  it: Allora deve essere malato.
-- Ou il doit être chez sa fille.
-  es: O debe de estar en casa de su hija.
-  pron.es: … fiy
-  it: O deve essere da sua figlia.
-  pron.it: … fiy
-- Je dois lui téléphoner ?
-  es: ¿Tengo que llamarle?
-  pron.es: … dua … telefo*ne*
-  it: Devo telefonargli?
-  pron.it: … dua … telefo*ne*
-- Tu dois frapper à sa porte.
-  es: Tienes que llamar a su puerta.
-  pron.es: … fra*pe* … pOrt
-  it: Devi bussare alla sua porta.
-  pron.it: … fra*pe* … pOrt
-- Monsieur Bertin ! C'est votre voisine !
-  es: ¡Señor Bertin! ¡Soy su vecina!
-  it: Signor Bertin! Sono la sua vicina!
+- Les volets de monsieur Bertin sont fermés depuis trois jours, et les fenêtres aussi.
+  es: Las contraventanas del señor Bertin están cerradas desde hace tres días, y las ventanas también.
+  pron.es: … vo*lè* … bèr*tèⁿ* … fèr*me* … fë*nè‣tr*(ë) …
+  it: Le persiane del signor Bertin sono chiuse da tre giorni, e anche le finestre.
+  pron.it: … vo*lè* … bèr*tèⁿ* … fèr*me* … fë*nè‣tr*(ë) …
+- Il doit être en vacances, je pense.
+  es: Debe de estar de vacaciones, creo.
+  pron.es: … dua …
+  it: Deve essere in vacanza, penso.
+  pron.it: … dua …
+- En novembre ? En ce moment il pleut tous les jours.
+  es: ¿En noviembre? Ahora llueve todos los días.
+  pron.es: … no*vaⁿbr*(ë) … plø …
+  it: A novembre? In questo periodo piove tutti i giorni.
+  pron.it: … no*vaⁿbr*(ë) … plø …
+- Il doit être malade, alors, il reste au lit.
+  es: Entonces debe de estar enfermo, se queda en la cama.
+  pron.es: … li
+  it: Allora deve essere malato, resta a letto.
+  pron.it: … li
+- Ou il doit être chez sa fille, à la campagne.
+  es: O debe de estar en casa de su hija, en el campo.
+  pron.es: … kaⁿ*pañ*
+  it: Oppure deve essere da sua figlia, in campagna.
+  pron.it: … kaⁿ*pagn*
+- Je dois lui téléphoner ? Je n'ai pas son numéro.
+  es: ¿Tengo que llamarle? No tengo su número.
+  pron.es: … dua … telefo*ne* …
+  it: Devo telefonargli? Non ho il suo numero.
+  pron.it: … dua … telefo*ne* …
+- Tu dois frapper à sa porte, c'est plus simple.
+  es: Tienes que llamar a su puerta, es más sencillo.
+  pron.es: … fra*pe* … sèⁿpl(ë)
+  it: Devi bussare alla sua porta, è più semplice.
+  pron.it: … fra*pe* … sèⁿpl(ë)
+- Monsieur Bertin ! C'est votre voisine ! Ça va ?
+  es: ¡Señor Bertin! ¡Soy su vecina! ¿Está bien?
+  it: Signor Bertin! Sono la sua vicina! Va tutto bene?
 - Vous êtes malade ?
   es: ¿Está usted enfermo?
   it: Lei è malato?
@@ -2836,26 +2838,26 @@ title.it: Le piace?
 voices: f m f m f m f m f m f
 
 dialogue:
-- Ce tableau vous plaît ?
-  es: ¿Le gusta este cuadro?
-  pron.es: … ta*blo* …
-  it: Le piace questo quadro?
-  pron.it: … ta*blo* …
-- Beaucoup. Les couleurs me plaisent.
-  es: Mucho. Me gustan los colores.
-  pron.es: … ku*lœ‣r* më …
-  it: Molto. Mi piacciono i colori.
-  pron.it: … ku*lœ‣r* më …
+- Ce tableau vous plaît ? Il est arrivé ce matin, on l'a laissé là.
+  es: ¿Le gusta este cuadro? Ha llegado esta mañana, lo hemos dejado ahí.
+  pron.es: … ta*blo* … ari*ve* … la lè*se* …
+  it: Le piace questo quadro? È arrivato stamattina, l'abbiamo lasciato lì.
+  pron.it: … ta*blo* … ari*ve* … la lè*sse* …
+- Beaucoup. Les couleurs me plaisent, elles sont claires et douces.
+  es: Mucho. Me gustan los colores, son claros y suaves.
+  pron.es: … ku*lœ‣r* më … klè‣r … dus
+  it: Molto. Mi piacciono i colori, sono chiari e delicati.
+  pron.it: … ku*lœ‣r* më … klè‣r … dus
 - Et la forme ?
   es: ¿Y la forma?
   pron.es: … fOrm
   it: E la forma?
   pron.it: … fOrm
-- Elle me plaît aussi. C'est simple, c'est fort.
-  es: También me gusta. Es sencilla, es fuerte.
-  pron.es: … sèⁿpl(ë) … fO‣r
-  it: Anche la forma mi piace. È semplice, è forte.
-  pron.it: … sèⁿpl(ë) … fO‣r
+- Elle me plaît aussi. C'est simple, c'est fort, c'est très moderne.
+  es: También me gusta. Es sencilla, es fuerte, es muy moderna.
+  pron.es: … fO‣r … mo*dèrn*
+  it: Anche la forma mi piace. È semplice, è forte, è molto moderna.
+  pron.it: … fO‣r … mo*dèrn*
 - Vous aimez l'art moderne ?
   es: ¿Le gusta el arte moderno?
   pron.es: … la‣r mo*dèrn*
@@ -2871,19 +2873,21 @@ dialogue:
   pron.es: le*kèl*
   it: Quali?
   pron.it: le*kèl*
-- Le blanc et le rouge, près de la porte.
-  es: El blanco y el rojo, cerca de la puerta.
-  pron.es: … blaⁿ … prè …
-  it: Il bianco e il rosso, vicino alla porta.
-  pron.it: … blaⁿ … prè …
-- Ah, ceux-là.
-  es: Ah, esos.
-  it: Ah, quelli lì.
-- Ils me plaisent encore plus.
-  es: Me gustan todavía más.
-  pron.es: il … plüs
-  it: Mi piacciono ancora di più.
-  pron.it: il … plüs
+- Le blanc et le rouge, près de la porte, à droite.
+  es: El blanco y el rojo, cerca de la puerta, a la derecha.
+  pron.es: … blaⁿ … druat
+  it: Il bianco e il rosso, vicino alla porta, a destra.
+  pron.it: … blaⁿ … druat
+- Ah, ceux-là. On les voit bien.
+  es: Ah, esos. Se ven bien.
+  pron.es: … vua …
+  it: Ah, quelli lì. Si vedono bene.
+  pron.it: … vua …
+- Ils me plaisent encore plus, je crois.
+  es: Me gustan todavía más, creo.
+  pron.es: … krua
+  it: Mi piacciono ancora di più, credo.
+  pron.it: … krua
 - Ce ne sont pas des tableaux, monsieur. C'est l'alarme incendie.
   es: Esos no son cuadros, señor. Es la alarma de incendios.
   pron.es: … la*larm* èⁿsaⁿ*di*
@@ -2977,32 +2981,34 @@ dialogue:
   pron.es: … koⁿ*byèⁿ*
   it: Una nuova, quanto vale?
   pron.it: … koⁿ*byèⁿ*
-- Celle-ci vaut vingt mille euros.
-  es: Este vale veinte mil euros.
+- Celle-ci vaut vingt mille euros, elle est très propre.
+  es: Este vale veinte mil euros, y está muy limpio.
   pron.es: … mil …
-  it: Questa vale ventimila euro.
+  it: Questa vale ventimila euro, è molto pulita.
   pron.it: … mil …
-- Et celle-là, d'occasion ?
-  es: ¿Y ese de allí, de segunda mano?
-  it: E quella lì, di seconda mano?
-- Huit mille.
-  es: Ocho mil.
-  it: Ottomila.
+- Et celle-là, d'occasion ? Je peux l'essayer, et elle vaut combien ?
+  es: ¿Y ese de allí, de segunda mano? Puedo probarlo, ¿y cuánto vale?
+  it: E quella lì, di seconda mano? Posso provarla, e quanto vale?
+- Huit mille, mais c'est un ancien modèle.
+  es: Ocho mil, pero es un modelo antiguo.
+  pron.es: … aⁿ*syèⁿ* mo*dèl*
+  it: Ottomila, ma è un modello vecchio.
+  pron.it: … aⁿ*syèⁿ* mo*dèl*
 - Elle a beaucoup de kilomètres ?
   es: ¿Tiene muchos kilómetros?
   it: Ha molti chilometri?
 - Elle a fait deux fois le tour du monde.
   es: Ha dado dos veces la vuelta al mundo.
   it: Ha fatto due volte il giro del mondo.
-- Il vaut mieux ne pas l'acheter.
-  es: Más vale no comprarlo.
-  pron.es: … lash*te*
-  it: Conviene non comprarla.
-  pron.it: … lasc'*te*
-- Ce qui est sûr, c'est qu'elle marche.
-  es: Lo que sí es seguro es que funciona.
+- Il vaut mieux ne pas l'acheter, donc.
+  es: Más vale no comprarlo, entonces.
+  pron.es: … lash*te* doⁿk
+  it: Conviene non comprarla, quindi.
+  pron.it: … lasc'*te* doⁿk
+- Ce qui est sûr, c'est qu'elle marche très bien.
+  es: Lo que sí es seguro es que funciona muy bien.
   pron.es: … sü‣r … kèl …
-  it: Quello che è sicuro è che funziona.
+  it: Quello che è sicuro è che funziona molto bene.
   pron.it: … sü‣r … kèl …
 - Et ce qui ne marche pas ?
   es: ¿Y lo que no funciona?
@@ -3087,7 +3093,7 @@ title: Ce que je veux
 title.es: Lo que quiero
 title.it: Quello che voglio
 
-voices: f m f m f m f m f
+voices: f m m f m f m f m f
 
 dialogue:
 - Vous avez choisi ?
@@ -3095,6 +3101,11 @@ dialogue:
   pron.es: … shua*zi*
   it: Ha già scelto?
   pron.it: … sciua*zi*
+- Pas encore. Il y a tant de choses sur la carte.
+  es: Todavía no. Hay tantas cosas en la carta.
+  pron.es: … taⁿ … kart
+  it: Non ancora. Ci sono tante cose nel menù.
+  pron.it: … taⁿ … kart
 - Je ne sais pas ce que je veux.
   es: No sé lo que quiero.
   it: Non so cosa voglio.
@@ -3103,19 +3114,21 @@ dialogue:
   pron.es: … pua*soⁿ*
   it: Qui la cosa buona è il pesce.
   pron.it: … pua*ssoⁿ*
-- Je n'aime pas le poisson.
-  es: No me gusta el pescado.
-  it: Non mi piace il pesce.
-- La viande, alors ?
-  es: ¿Entonces, la carne?
-  pron.es: … vyaⁿd …
-  it: E la carne, allora?
-  pron.it: … vyaⁿd …
-- Ce que je n'aime pas, c'est choisir.
-  es: Lo que no me gusta es elegir.
-  pron.es: … shua*zi‣r*
-  it: Quello che non mi piace è scegliere.
-  pron.it: … sciua*zi‣r*
+- Je n'aime pas le poisson, il sent trop fort.
+  es: No me gusta el pescado, huele demasiado fuerte.
+  pron.es: … saⁿ tro …
+  it: Non mi piace il pesce, ha un odore troppo forte.
+  pron.it: … saⁿ tro …
+- La viande, alors ? Le bœuf est très bon, seulement il est cher.
+  es: ¿Entonces, la carne? La de vaca es muy buena, solo que es cara.
+  pron.es: … vyaⁿd … bœf …
+  it: E la carne, allora? Il manzo è molto buono, solo che è caro.
+  pron.it: … vyaⁿd … bœf …
+- Ce que je n'aime pas, c'est choisir entre l'entrée et le plat.
+  es: Lo que no me gusta es elegir entre la entrada y el plato.
+  pron.es: … shua*zi‣r* aⁿtr(ë) laⁿ*tre* …
+  it: Quello che non mi piace è scegliere tra l'antipasto e il piatto principale.
+  pron.it: … sciua*zi‣r* aⁿtr(ë) laⁿ*tre* …
 - Je vous apporte le plat du jour ?
   es: ¿Le traigo el plato del día?
   pron.es: … a*pOrt* …
