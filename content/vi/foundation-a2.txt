@@ -6,11 +6,11 @@ bases: es
 numeral: Bài thứ hai mươi sáu
 title: Đắt quá!
 title.es: ¡Qué caro!
-voices: m f m f m f m f m f m f
+voices: m f m f m f m f m f m f m f m f
 
 dialogue:
-- Hôm qua tôi đi chợ đêm.
-  es: Ayer fui al mercado nocturno. (ayer yo ir mercado noche)
+- Hôm qua tôi đi chợ đêm, đông người lắm.
+  es: Ayer fui al mercado nocturno, había muchísima gente. (ayer yo ir mercado noche, gente mucha mucha)
 - Ồ, anh mua gì thế?
   es: ¡Vaya! ¿Qué compraste? (oh, tú comprar qué así)
 - Cái nón lá này đẹp không?
@@ -25,10 +25,18 @@ dialogue:
   es: ¿Ochenta mil?
 - Ừ. Tôi đang học mặc cả.
   es: Sí. Estoy aprendiendo a regatear. (sí. yo estando aprender regatear)
+- Học mặc cả ở đâu thế?
+  es: ¿Y dónde estás aprendiendo a regatear? (aprender regatear en dónde así)
+- Ở chợ đêm, với người bán nón.
+  es: En el mercado nocturno, con el vendedor de sombreros. (en mercado noche, con persona vender nón)
 - Học bao lâu rồi?
   es: ¿Cuánto tiempo llevas aprendiendo? (aprender cuánto tiempo ya)
 - Mới một tuần thôi.
   es: Solo hace una semana. (recién una semana solamente)
+- Thế thì tuần sau phải học nhiều hơn nhé.
+  es: Entonces la semana que viene tienes que practicar más, ¿vale? (así que semana después deber aprender más vale)
+- Ừ, tôi sẽ tập mỗi ngày.
+  es: Sí, voy a practicar cada día. (sí, yo futuro practicar más cada día)
 - Đang học… chưa được.
   es: Estás aprendiendo… aún no te sale. (estando aprender… aún-no conseguir)
 - Chưa được thật!
@@ -75,23 +83,29 @@ El nón lá es sombrero de campo y de ciudad: sombra en la moto, en el mercado, 
 numeral: Bài thứ hai mươi bảy
 title: Mặc cả
 title.es: El regateo
-voices: f m f m f m f f m f
+voices: f m f m f m f m f m f m f
 
 dialogue:
 - Vải chín rồi, em mua đi!
-  es: ¡Los lichis ya están maduros, cómpralos! (lichi maduro ya, tú comprar ir)
+  es: ¡Los lichis ya están maduros, cómpralos, quedan muchos! (lichi maduro ya, tú comprar ir, quedar mucho)
 - Vải này đắt quá. Chị bớt được không ạ?
   es: Estos lichis son caros. ¿Puede bajar un poco, señora? (lichi este caro mucho. hermana mayor reducir conseguir no ạ)
-- Bớt năm nghìn, vải này ngon lắm.
-  es: Bajo cinco mil. Estos lichis están buenísimos. (reducir cinco mil, lichi este rico mucho)
+- Bớt năm nghìn, vải này ngon lắm, mới hái đấy.
+  es: Bajo cinco mil. Estos lichis están buenísimos, recién cogidos. (reducir cinco mil, lichi este rico mucho, nuevo fresco)
 - Ít quá. Mười nghìn thì em lấy.
   es: Muy poco. Si baja diez mil, me lo llevo. (poco mucho. diez mil entonces hermano-menor tomar)
-- Thôi, bảy nghìn. Được không?
-  es: Bueno, siete mil. ¿De acuerdo?
+- Mười nghìn thì lỗ mất rồi, em ơi.
+  es: Con diez mil pierdo dinero, chico. (diez mil entonces perder dinero, chico)
+- Vậy chị bớt thêm chút nữa đi, nhé.
+  es: Entonces baje un poco más, por favor. (así que hermana mayor reducir más poquito más ir vale)
+- Thôi, bảy nghìn. Được không? Chị chỉ bớt được thế thôi.
+  es: Bueno, siete mil. ¿De acuerdo? No puedo bajar más que eso.
 - Được. Nếu mai em đến, chị bớt nữa nhé, và giữ cho em vài quả?
   es: De acuerdo. Si mañana vengo, ¿baja un poco más y me guarda unos cuantos, vale? (conseguir. si mañana tú venir, hermana mayor reducir más vale, y guardar para tú unos fruto)
-- Chị không hứa được.
-  es: No puedo prometerlo. (hermana mayor no prometer conseguir)
+- Chị không hứa được, em ơi.
+  es: No puedo prometerlo, chico. (hermana mayor no prometer conseguir)
+- Sao chị không hứa được vậy?
+  es: ¿Por qué no puede prometerlo, señora? (por qué hermana mayor no prometer conseguir así)
 - Nếu mai… thì hết vải!
   es: Si es mañana… ¡se habrán acabado los lichis!
 - Hết vải?
@@ -101,11 +115,12 @@ dialogue:
 
 notes.es:
 1. Bớt: bajar (el precio) / reducir. Chị bớt được không ạ? = ¿puede bajar (el precio)? El comprador es más joven que la vendedora: cierra la pregunta con ạ (lección 16). Được không pide un favor o un acuerdo (¿se puede? / ¿vale?). Được (lección 26) aquí = sí, de acuerdo / se puede.
-2. Thì (lecciones 18, 24): aquí cierra la oferta: Mười nghìn thì em lấy = (si son) diez mil, me lo llevo. Em: el comprador más joven se llama a sí mismo em frente a chị (lección 12, 16).
-3. Nếu … thì: si … entonces. Nếu mai em đến, chị bớt nữa = si mañana vengo, baja un poco más. Primera vez que ves la pareja completa; en el repaso la ordenamos. Nếu: si. Đến: llegar / venir.
-4. Nữa: más / otro poco. Bớt nữa = bajar un poco más. Nhé (lección 13) suaviza: … nhé? = ¿vale?
-5. Hết: acabarse / no quedar. Hết vải = se han acabado los lichis. Vải: lichi (fruta). Còn (lección 17) = quedar: không còn quả nào = no queda ninguno (nào con negación, como chưa xong việc nào en la lección 19).
-6. Lấy (lección 22) al comprar. El giro: pide más descuento para mañana… y mañana no habrá vải. La temporada no espera al regateo.
+2. Hái: coger (la fruta del árbol). Mới hái = recién cogido. Lỗ: perder dinero al vender; lỗ mất = se pierde dinero.
+3. Thì (lecciones 18, 24): aquí cierra la oferta: Mười nghìn thì em lấy = (si son) diez mil, me lo llevo. Em: el comprador más joven se llama a sí mismo em frente a chị (lección 12, 16).
+4. Nếu … thì: si … entonces. Nếu mai em đến, chị bớt nữa = si mañana vengo, baja un poco más. Primera vez que ves la pareja completa; en el repaso la ordenamos. Nếu: si. Đến: llegar / venir.
+5. Nữa: más / otro poco. Bớt nữa = bajar un poco más. Nhé (lección 13) suaviza: … nhé? = ¿vale?
+6. Hết: acabarse / no quedar. Hết vải = se han acabado los lichis. Vải: lichi (fruta). Còn (lección 17) = quedar: không còn quả nào = no queda ninguno (nào con negación, como chưa xong việc nào en la lección 19).
+7. Lấy (lección 22) al comprar. El giro: pide más descuento para mañana… y mañana no habrá vải. La temporada no espera al regateo.
 
 ex1:
 - Anh bớt được không?
