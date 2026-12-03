@@ -1776,6 +1776,8 @@ numeral.pron.it: enën*ze‣*vëntëχstë lès
 title: Hij zei dat ...
 title.it: Ha detto che ...
 
+voices: f m f m f m f m f m f m f m f
+
 dialogue:
 - Wat zei de baas vanochtend?
   it: Che cosa ha detto il capo stamattina?
@@ -1791,6 +1793,12 @@ dialogue:
   pron.it: … vër*tèl*dë … χë*zèilt*
 - Gezeild? Weet je dat zeker?
   it: Fatto vela? Ne sei sicuro?
+- Ja, dat weet ik zeker, ik heb het zelf gehoord.
+  it: Sì, ne sono sicura, l'ho sentito io stessa.
+  pron.it: … χë*ho‣rt*
+- Ik geloof het helemaal niet. Misschien is het gewoon een grap.
+  it: Non ci credo affatto. Forse è solo uno scherzo (è semplicemente una burla).
+  pron.it: … χrap
 - Ik zag zijn boot op het meer. Hij zat erin, met een kopje koffie.
   it: Ho visto la sua barca sul lago. Era seduto dentro, con una tazza di caffè.
   pron.it: … zat è*rIn* …
@@ -1803,8 +1811,8 @@ dialogue:
   it: E?
 - Eerst zei hij niets.
   it: All'inizio non ha detto niente.
-- En toen?
-  it: E poi?
+- En toen? Wat zei hij dan?
+  it: E poi? Che cosa ha detto allora?
 - Toen zei hij dat zeilen ook werken is.
   it: Poi ha detto che anche navigare a vela è lavorare.
   pron.it: … *sèi*lë …
@@ -1851,32 +1859,40 @@ numeral.pron.it: tweën*ze‣*vëntëχstë lès
 title: Neem er gerust twee
 title.it: Prendine pure due
 
+voices: f m f m f m f m f m f m f m
+
 dialogue:
-- Welkom! Komt u maar even binnen.
-  it: Benvenuto! Entri pure un momento.
+- Welkom! Komt u maar even binnen, het is koud buiten.
+  it: Benvenuto! Entri pure un momento, fuori fa freddo.
   pron.it: *wèl*kom …
-- Ik blijf maar even, hoor.
-  it: Mi fermo solo un attimo, eh.
-  pron.it: … blèif …
-- Gaat u toch zitten. Koffie?
-  it: Si accomodi, dai. Caffè?
-- Graag.
-  it: Volentieri.
-- Neemt u eens een koekje.
-  it: Prenda pure un biscotto.
-  pron.it: … e‣ns …
+- Ik blijf maar even, hoor. Ik wil u niet lang storen.
+  it: Mi fermo solo un attimo, eh. Non vorrei disturbarla a lungo.
+  pron.it: … blèif … *sto‣*rë
+- Gaat u toch zitten. Koffie of liever iets anders?
+  it: Si accomodi, dai. Caffè, o preferisce qualcos'altro?
+- Graag, dat is lief.
+  it: Volentieri, è molto gentile (questo è carino da parte sua).
+  pron.it: … lif
+- Neemt u eens een koekje. Ze zijn heel lekker.
+  it: Prenda pure un biscotto. Sono davvero buonissimi.
 - Dank u. Eentje dan.
   it: Grazie. Allora uno.
   pron.it: … *e‣n*cë …
-- Neemt u er gerust twee, hoor.
-  it: Ne prenda pure due, davvero.
-  pron.it: … χë*rœst* …
+- Eentje is wel weinig, hoor.
+  it: Uno solo è un po' poco, eh.
+  pron.it: … *wèi*nëχ …
+- Ik heb net gegeten, ik ben al vol, dus één is genoeg.
+  it: Ho appena mangiato (ho mangiato proprio ora), sono già pieno, quindi uno basta.
+  pron.it: … χë*nuχ*
+- Neemt u er gerust twee, hoor. Die mag u ook mee naar huis nemen, en delen met de kinderen.
+  it: Ne prenda pure due, davvero. Può portarle a casa, da dividere con i bambini.
+  pron.it: … χë*rœst* … *de‣*lë …
 - Twee?
   it: Due?
 - Ja, twee. Het zijn maar koekjes.
   it: Sì, due. Sono solo biscotti.
-- Ik dacht dat Nederlanders zuinig waren.
-  it: Pensavo che gli olandesi fossero parsimoniosi.
+- Ik dacht dat Nederlanders zuinig waren, dat zegt iedereen.
+  it: Pensavo che gli olandesi fossero parsimoniosi, lo dicono tutti.
   pron.it: … *sœi*nëχ …
 - Dat klopt niet. Wij zijn gewoon gastvrij.
   it: Non è vero. Noi siamo semplicemente ospitali.
@@ -1927,6 +1943,8 @@ numeral: Drieënzeventigste les
 numeral.pron.it: driën*ze‣*vëntëχstë lès
 title: Als ik de loterij won
 title.it: Se vincessi la lotteria
+
+voices: f m f m f m f m f m f m f m
 
 dialogue:
 - Als ik de loterij won, zou ik een boerderij kopen.
@@ -2008,6 +2026,8 @@ numeral: Vierenzeventigste les
 numeral.pron.it: virën*ze‣*vëntëχstë lès
 title: Als ik dat had geweten
 title.it: Se l'avessi saputo
+
+voices: f m f m f m f m f m f m f m
 
 dialogue:
 - Wat een dag. De trein reed niet.
@@ -2097,31 +2117,32 @@ numeral.pron.it: vèifën*ze‣*vëntëχstë lès
 title: Daar went u wel aan
 title.it: Ci si abitua
 
+voices: f m f m f m f m f m f m f
+
 dialogue:
-- Ik kan maar niet wennen aan de lunch.
-  it: Non riesco proprio ad abituarmi al pranzo.
+- Ik kan maar niet wennen aan de lunch, helaas.
+  it: Non riesco proprio ad abituarmi al pranzo, purtroppo.
   pron.it: … *wè*në …
 - Waaraan?
   it: A che cosa?
   pron.it: wa*ra‣n*
-- Aan een boterham met kaas en een glas melk.
-  it: A una fetta di pane imburrato con formaggio e un bicchiere di latte.
-  pron.it: … *bo‣*tërha … χlas …
-- Daar went u wel aan. Het is gezond, hoor.
-  it: Ci si abitua. È sano, eh.
+- Aan een boterham met kaas en een glas melk, dat vind ik vreemd.
+  it: A una fetta di pane imburrato con formaggio e un bicchiere di latte: la trovo strana.
+  pron.it: … χlas … fre‣mt
+- Daar went u wel aan. Het is gezond, hoor, en dat is belangrijk.
+  it: Ci si abitua. È sano, eh, e questo è importante.
   pron.it: … wènt … χë*zont* …
 - Ik ben gewend aan een warme lunch.
   it: Io sono abituato a un pranzo caldo.
   pron.it: … χë*wènt* … *war*më …
-- Bij ons is het warme eten 's avonds.
-  it: Da noi il pasto caldo è la sera.
-  pron.it: … ons … *sa‣*vonts
+- Bij ons is het warme eten 's avonds, als iedereen thuis is.
+  it: Da noi il pasto caldo è la sera, quando tutti sono a casa.
 - Hoe laat dan?
   it: A che ora?
 - Om zes uur ongeveer.
   it: Verso le sei.
-- Om zes uur? Dan ben ik nog aan het werk.
-  it: Alle sei? Allora sono ancora al lavoro.
+- Om zes uur? Dan ben ik nog aan het werk, pas om zeven uur ben ik thuis.
+  it: Alle sei? Allora sono ancora al lavoro, a casa ci arrivo solo alle sette.
 - Daarom zijn wij om vijf uur weg.
   it: Per questo noi alle cinque siamo già via.
 - Vijf uur? Dat is vroeg!
