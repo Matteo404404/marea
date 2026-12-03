@@ -28,9 +28,9 @@ dialogue:
   it: Ieri faceva così bel tempo, con il cielo azzurro senza nuvole.
   pron.it: yè‣r … fë*zè* … syèl blø saⁿ nü*a‣ž*
 - Hier, nous étions à Paris. On a mangé dans un parc, au soleil.
-  es: Ayer estábamos en París. Comimos en un parque, al sol.
+  es: Ayer estábamos en París. Comimos (on a mangé: uno ha comido) en un parque, al sol.
   pron.es: … e*tyoⁿ* … park …
-  it: Ieri eravamo a Parigi. Abbiamo mangiato in un parco, al sole.
+  it: Ieri eravamo a Parigi. Abbiamo mangiato (on a mangé: uno ha mangiato) in un parco, al sole.
   pron.it: … e*tyoⁿ* … park …
 - Et il faisait beau à Paris toute la semaine ?
   es: ¿Y en París hacía buen tiempo toda la semana?
@@ -59,18 +59,18 @@ dialogue:
   it: Qui fa fresco. Ho trovato una giacca al mercato.
   pron.it: … frè … vèst …
 - Il fait froid, tu veux dire. Il vaut mieux mettre un pull.
-  es: Hace frío, querrás decir. Más vale ponerse un jersey.
+  es: Hace frío, querrás decir. Más vale (il vaut mieux: vale mejor) ponerse un jersey.
   pron.es: … di‣r … mètr(ë) …
-  it: Fa freddo, vuoi dire. Conviene mettersi un maglione.
+  it: Fa freddo, vuoi dire. Conviene (il vaut mieux: vale meglio) mettersi un maglione.
   pron.it: … di‣r … mètr(ë) …
 - C'est la Normandie : il pleut, puis il fait soleil, puis il pleut.
-  es: Es Normandía: llueve, luego hace sol, luego llueve otra vez.
+  es: Es Normandía: llueve, luego hace sol (il fait soleil: hace sol), luego llueve otra vez.
   pron.es: … nOrmaⁿ*di* … so*lèy* …
-  it: È la Normandia: piove, poi c'è il sole, poi piove di nuovo.
+  it: È la Normandia: piove, poi c'è il sole (il fait soleil: fa sole), poi piove di nuovo.
   pron.it: … nOrmaⁿ*di* … so*lèy* …
 - Quand est-ce qu'il fait soleil ?
-  es: ¿Cuándo hace sol?
-  it: Quando c'è il sole?
+  es: ¿Cuándo hace sol (quand est-ce qu'il fait soleil: cuándo es que hace sol)?
+  it: Quando c'è il sole (quand est-ce qu'il fait soleil: quando è che fa sole)?
 - Pendant que tu achètes un parapluie.
   es: Mientras compras un paraguas.
   pron.es: paⁿ*daⁿ* … a*shèt* …
@@ -104,9 +104,9 @@ ex1:
 - Quel beau temps ce matin !
   es: ¡Qué buen tiempo hace esta mañana!
   it: Che bel tempo stamattina!
-- Il pleut, puis il fait soleil.
-  es: Llueve, luego hace sol.
-  it: Piove, poi c'è il sole.
+- Il pleut toute la semaine et il fait froid.
+  es: Llueve toda la semana y hace frío.
+  it: Piove tutta la settimana e fa freddo.
 - Pendant que tu achètes le pain, je travaille.
   es: Mientras tú compras el pan, yo trabajo.
   it: Mentre tu compri il pane, io lavoro.
@@ -115,18 +115,18 @@ ex1:
   it: Che caldo in questa città!
 
 ex2:
-- Hier, il [faisait] si beau.
-  es: Ayer hacía tan buen tiempo.
-  it: Ieri faceva così bel tempo.
-- [Quelle] pluie !
-  es: ¡Qué lluvia!
-  it: Che pioggia!
-- Ici, il [fait] frais.
-  es: Aquí hace fresco.
-  it: Qui fa fresco.
-- Il pleut, [puis] il fait soleil.
-  es: Llueve, luego hace sol.
-  it: Piove, poi c'è il sole.
+- Hier soir, il [faisait] chaud.
+  es: Ayer por la noche hacía calor.
+  it: Ieri sera faceva caldo.
+- [Quel] froid !
+  es: ¡Qué frío!
+  it: Che freddo!
+- À Paris, il [fait] chaud.
+  es: En París hace calor.
+  it: A Parigi fa caldo.
+- Il fait chaud, [puis] il pleut.
+  es: Hace calor, luego llueve.
+  it: Fa caldo, poi piove.
 - [Pendant] que tu achètes un parapluie.
   es: Mientras compras un paraguas.
   it: Mentre compri un ombrello.
@@ -166,13 +166,13 @@ dialogue:
   es: Tres más. Estoy cansado.
   it: Altri tre. Sono stanco.
 - Tu es toujours sur les maths ?
-  es: ¿Sigues con mates?
+  es: ¿Sigues con mates (¿eres siempre sobre las mates?)?
   pron.es: … mat
   it: Sei ancora su matematica?
   pron.it: … mat
 - Toujours. C'est difficile. Ça prend du temps.
   es: Todavía. Es difícil, y lleva tiempo.
-  it: Sì, ancora. È difficile, e ci vuole tempo.
+  it: Sì, ancora. È difficile, e ci vuole tempo (ça prend du temps: prende tempo).
 - Tu ne fais plus d'anglais ?
   es: ¿Ya no haces inglés?
   pron.es: … fè … daⁿ*glè*
@@ -186,7 +186,7 @@ dialogue:
 - Bravo. Et l'histoire ? Reste calme, ça va aller.
   es: ¡Muy bien! ¿Y la historia? Tranquilo, va a salir bien (literal: va a ir bien).
   pron.es: … lis*tua‣r* …
-  it: Bravo. E la storia? Stai calmo, andrà bene.
+  it: Bravo. E la storia? Stai calmo, andrà bene (ça va aller: va ad andare).
   pron.it: … lis*tua‣r* …
 - Je la fais toujours à la fin, c'est moins important.
   es: La hago siempre al final, es menos importante.
@@ -194,7 +194,7 @@ dialogue:
   it: La faccio sempre alla fine, è meno importante.
   pron.it: … èⁿpOr*taⁿ*
 - Tu as besoin d'aide ?
-  es: ¿Necesitas ayuda?
+  es: ¿Necesitas ayuda (¿tienes necesidad de ayuda?)?
   pron.es: … bë*zuèⁿ* dèd
   it: Hai bisogno di aiuto?
   pron.it: … bë*zuèⁿ* dèd
@@ -204,7 +204,7 @@ dialogue:
   it: Sì. Puoi fare matematica? È davvero difficile.
   pron.it: … dü‣r
 - Je ne sais plus faire les maths.
-  es: Ya no sé hacer mates.
+  es: Ya no sé hacer mates (no sé más hacer las mates).
   it: Non so più fare matematica.
 
 notes.es:
@@ -245,21 +245,21 @@ ex1:
   it: I miei compiti sono ancora lì.
 
 ex2:
-- Tu as [déjà] fini tes devoirs ?
-  es: ¿Ya has terminado los deberes?
-  it: Hai già finito i compiti?
-- Pas [encore].
-  es: Todavía no.
-  it: Non ancora.
-- Je ne sais [plus] faire les maths.
-  es: Ya no sé hacer mates.
-  it: Non so più fare matematica.
-- Tu as [besoin] d'aide ?
-  es: ¿Necesitas ayuda?
-  it: Hai bisogno di aiuto?
-- Je la [fais] toujours à la fin.
-  es: La hago siempre al final.
-  it: La faccio sempre alla fine.
+- Il a [déjà] fini ses maths.
+  es: Ya ha terminado sus mates.
+  it: Ha già finito la sua matematica.
+- Elle n'a pas [encore] mangé.
+  es: Ella todavía no ha comido.
+  it: Non ha ancora mangiato.
+- Mon père ne travaille [plus] ici.
+  es: Mi padre ya no trabaja aquí.
+  it: Mio padre non lavora più qui.
+- Nous avons [besoin] de temps.
+  es: Necesitamos tiempo.
+  it: Abbiamo bisogno di tempo.
+- Elle [fait] toujours ses devoirs.
+  es: Ella hace siempre los deberes.
+  it: Lei fa sempre i compiti.
 
 culture.es:
 En Francia, la primaria se llama l'école primaire y la secundaria obligatoria es le collège, para alumnos de once a quince años. Después viene le lycée. Hacer los deberes se dice faire ses devoirs.
@@ -278,12 +278,12 @@ title.it: Sto cucinando
 voices: f m f m f m f m f m f m f m f m
 dialogue:
 - Allô ? Tu es en train de faire quoi ?
-  es: ¿Diga? ¿Qué estás haciendo?
-  it: Pronto? Che cosa stai facendo?
+  es: ¿Diga? ¿Qué estás haciendo (¿estás en tren de hacer qué?)?
+  it: Pronto? Che cosa stai facendo (sei in treno di fare che cosa)?
 - Je suis en train de cuisiner, pour une fois, pour toi.
-  es: Estoy cocinando, por una vez, para ti (literal: estoy en tren de cocinar).
+  es: Estoy cocinando (estoy en tren de cocinar), por una vez, para ti.
   pron.es: … küizi*ne* …
-  it: Sto cucinando, per una volta, per te.
+  it: Sto cucinando (sono in treno di cucinare), per una volta, per te.
   pron.it: … küizi*ne* …
 - Toi ? Cuisiner ? Qu'est-ce que tu prépares ? Tu n'as jamais cuisiné !
   es: ¿Tú? ¿Cocinar? ¿Qué preparas? ¡Nunca has cocinado!
@@ -304,23 +304,23 @@ dialogue:
   it: Patate, panna e formaggio grattugiato.
   pron.it: … pOm … tè‣r … krèm … fro*ma‣ž* ra*pe*
 - Et ça sent bon ?
-  es: ¿Y huele bien?
+  es: ¿Y huele bien (¿y eso huele bueno?)?
   pron.es: … saⁿ …
-  it: E profuma bene?
+  it: E profuma bene (ça sent bon: sente buono)?
   pron.it: … saⁿ …
 - Ça sent... fort.
   es: Huele... fuerte.
-  it: Ha un odore forte.
+  it: Ha un odore forte (ça sent fort: sente forte).
 - Arrête le four, alors !
-  es: ¡Apaga el horno, entonces!
+  es: ¡Apaga el horno (para el horno), entonces!
   pron.es: … fu‣r …
-  it: Spegni il forno, allora!
+  it: Spegni il forno (arrête: ferma), allora!
   pron.it: … fu‣r …
 - Je ne peux pas, la crème est sur le feu.
   es: No puedo, la nata está al fuego.
   it: Non posso, la panna è sul fuoco.
 - Donc, il y a de la fumée ? Tu n'as pas peur ?
-  es: Entonces, ¿hay humo? ¿No tienes miedo?
+  es: Entonces, ¿hay humo (hay del humo)? ¿No tienes miedo?
   pron.es: … fü*me* … pœ‣r
   it: Allora c'è del fumo? Non hai paura?
   pron.it: … fü*me* … pœ‣r
@@ -343,9 +343,9 @@ dialogue:
   it: Quale allarme?
   pron.it: … a*larm*
 - L'alarme incendie. Elle est en train de sonner.
-  es: La de incendios. Está sonando.
+  es: La de incendios. Está sonando (está en tren de sonar).
   pron.es: … sO*ne*
-  it: L'allarme antincendio. Sta suonando.
+  it: L'allarme antincendio. Sta suonando (è in treno di suonare).
   pron.it: … sO*ne*
 
 sounds.es:
@@ -390,21 +390,21 @@ ex1:
   it: Suonerò alle dieci.
 
 ex2:
-- Je suis en [train] de cuisiner.
-  es: Estoy cocinando.
-  it: Sto cucinando.
+- Nous sommes en [train] de manger.
+  es: Estamos comiendo.
+  it: Stiamo mangiando.
 - Tu [prépares] le déjeuner ?
   es: ¿Preparas el almuerzo?
   it: Prepari il pranzo?
-- Ça [sent] bon.
-  es: Huele bien.
-  it: Profuma bene.
-- Des pommes de [terre], de la crème.
-  es: Patatas, nata.
-  it: Patate, panna.
-- Elle est en train de [sonner].
-  es: Está sonando.
-  it: Sta suonando.
+- La cuisine [sent] bon.
+  es: La cocina huele bien.
+  it: La cucina profuma bene.
+- Ce soir, je mange des pommes de [terre].
+  es: Esta noche como patatas.
+  it: Stasera mangio patate.
+- Le téléphone est en train de [sonner].
+  es: El teléfono está sonando.
+  it: Il telefono sta suonando.
 
 culture.es:
 El gratin dauphinois viene del Delfinado (le Dauphiné), la antigua región de Grenoble. La receta tradicional lleva patatas en láminas, nata o leche y un poco de ajo, y no lleva queso: muchos cocineros caseros se lo ponen igualmente.
@@ -423,12 +423,12 @@ title.it: Nello stesso tempo
 voices: f f f f m f m f m f m f m f m f
 dialogue:
 - Regarde-le : il court en téléphonant.
-  es: Míralo: corre hablando por teléfono.
+  es: Míralo: corre hablando por teléfono (corre telefoneando).
   pron.es: … ku‣r … telefo*naⁿ*
-  it: Guardalo: corre parlando al telefono.
+  it: Guardalo: corre parlando al telefono (corre telefonando).
   pron.it: … ku‣r … telefo*naⁿ*
 - Et il mange en courant. Il ne perd pas une minute.
-  es: Y come corriendo. No pierde ni un minuto.
+  es: Y come corriendo (come en corriendo). No pierde ni un minuto.
   pron.es: … ku*raⁿ* … pè‣r … mi*nüt*
   it: E mangia correndo. Non perde un minuto.
   pron.it: … ku*raⁿ* … pè‣r … mi*nüt*
@@ -438,13 +438,13 @@ dialogue:
   it: Legge i messaggi attraversando la strada.
   pron.it: … li … mè*ssa‣ž* … travèr*saⁿ* … rü
 - Il fait tout en même temps.
-  es: Hace todo al mismo tiempo.
+  es: Hace todo al mismo tiempo (en el mismo tiempo).
   pron.es: … mè‣m …
   it: Fa tutto nello stesso tempo.
   pron.it: … mè‣m …
 - Et à qui il téléphone, pendant ce temps ?
-  es: ¿Y a quién llama mientras tanto?
-  it: E a chi telefona, nel frattempo?
+  es: ¿Y a quién llama mientras tanto (y a quién él telefonea durante ese tiempo)?
+  it: E a chi telefona, nel frattempo (et à qui il téléphone: e a chi lui telefona)?
 - À son patron, je crois. Il a toujours du travail.
   es: A su jefe, creo. Siempre tiene mucho trabajo.
   it: Al suo capo, credo. Ha sempre molto da fare.
@@ -529,21 +529,21 @@ ex1:
   it: È in strada.
 
 ex2:
-- Il court en [téléphonant].
-  es: Corre hablando por teléfono.
-  it: Corre parlando al telefono.
-- Il mange en [courant].
-  es: Come corriendo.
-  it: Mangia correndo.
-- Il fait tout en même [temps].
-  es: Hace todo al mismo tiempo.
-  it: Fa tutto nello stesso tempo.
-- Il [cherche] quelque chose.
-  es: Busca algo.
-  it: Cerca qualcosa.
-- Il l'[a] dans la main.
-  es: Lo tiene en la mano.
-  it: Lo ha in mano.
+- Elle lit en [mangeant].
+  es: Ella lee comiendo.
+  it: Lei legge mangiando.
+- Je mange en [lisant].
+  es: Como leyendo.
+  it: Mangio leggendo.
+- Je lis et je mange en même [temps].
+  es: Leo y como al mismo tiempo.
+  it: Leggo e mangio nello stesso tempo.
+- Tu [cherches] ton téléphone ?
+  es: ¿Buscas tu teléfono?
+  it: Cerchi il tuo telefono?
+- Elle [a] son téléphone dans la main.
+  es: Tiene el teléfono en la mano.
+  it: Ha il telefono in mano.
 
 aside.es:
 Si esta lección se te resiste, repásala mañana, antes de la nueva.
@@ -562,12 +562,12 @@ title.it: Non sono potuto venire
 voices: m f m f m f m f m f m f m
 dialogue:
 - Je suis désolé, je n'ai pas pu venir hier. Tu es vraiment gentille avec moi.
-  es: Lo siento, ayer no pude ir. Eres muy amable conmigo.
+  es: Lo siento (estoy desolado), ayer no pude ir. Eres muy amable conmigo.
   pron.es: … pü … žaⁿ*tiy* …
-  it: Mi dispiace, ieri non sono potuto venire. Sei davvero gentile con me.
+  it: Mi dispiace (je suis désolé: sono desolato), ieri non sono potuto venire. Sei davvero gentile con me.
   pron.it: … pü … žaⁿ*tiy* …
 - Tu as eu un problème ? Je me suis inquiétée pour toi.
-  es: ¿Has tenido un problema? Me preocupé por ti.
+  es: ¿Has tenido un problema? Me preocupé por ti (me he inquietado por ti).
   pron.es: … ü … èⁿkye*te* …
   it: Hai avuto un problema? Mi sono preoccupata per te.
   pron.it: … ü … èⁿkye*te* …
@@ -582,9 +582,9 @@ dialogue:
   it: E l'autobus? Era in sciopero anche lui?
   pron.it: … e*tè* …
 - Il a fallu marcher, sous la pluie.
-  es: Hubo que caminar, bajo la lluvia.
+  es: Hubo que caminar (ha hecho falta caminar), bajo la lluvia.
   pron.es: … fa*lü* mar*she* su …
-  it: Si è dovuto camminare, sotto la pioggia.
+  it: Si è dovuto camminare (il a fallu marcher: è occorso camminare), sotto la pioggia.
   pron.it: … fa*lü* mar*sce* su …
 - Tu n'avais pas de parapluie ?
   es: ¿No tenías paraguas?
@@ -659,21 +659,21 @@ ex1:
   it: È arrivato alla stazione alle dieci.
 
 ex2:
-- Tu as [eu] un problème ?
-  es: ¿Has tenido un problema?
-  it: Hai avuto un problema?
-- J'ai [voulu] prendre le métro.
-  es: Quise coger el metro.
-  it: Ho voluto prendere la metropolitana.
-- Il a [fallu] marcher.
-  es: Hubo que caminar.
-  it: Si è dovuto camminare.
-- Je suis [arrivé] à minuit.
-  es: Llegué a medianoche.
-  it: Sono arrivato a mezzanotte.
-- Il n'y [avait] personne.
-  es: No había nadie.
-  it: Non c'era nessuno.
+- Elle a [eu] peur hier.
+  es: Ayer tuvo miedo.
+  it: Ieri ha avuto paura.
+- Elle a [voulu] manger au parc.
+  es: Quiso comer en el parque.
+  it: Ha voluto mangiare al parco.
+- Il a [fallu] sonner deux fois.
+  es: Hubo que llamar dos veces.
+  it: Si è dovuto suonare due volte.
+- Il est [arrivé] à la maison à six heures.
+  es: Llegó a casa a las seis.
+  it: È arrivato a casa alle sei.
+- Il n'y [avait] pas de bus.
+  es: No había autobús.
+  it: Non c'era l'autobus.
 
 culture.es:
 En Francia las huelgas son frecuentes, sobre todo en el transporte público: metro, tren y autobús. Para el transporte, la ley obliga a avisar con antelación de una huelga.
@@ -705,7 +705,7 @@ dialogue:
   refs: 41 49
   it: Uno sciopero? Non ho sentito niente.
 - Normal : vous lisez en téléphonant depuis une heure.
-  es: Normal: lleva una hora leyendo y hablando por teléfono a la vez.
+  es: Normal: lleva una hora leyendo y hablando por teléfono a la vez (usted lee telefoneando desde hace una hora).
   refs: 40 54
   it: Normale: Lei legge parlando al telefono da un'ora.
 - Et vous, qu'est-ce que vous faites ici ?
@@ -713,7 +713,7 @@ dialogue:
   refs: 25 43
   it: E Lei, che cosa fa qui?
 - J'attends. J'ai déjà fait deux fois le tour de la gare.
-  es: Espero. Ya he dado dos vueltas a la estación.
+  es: Espero. Ya he dado dos vueltas a la estación (ya he hecho dos veces la vuelta de la estación).
   refs: 36 47 52
   it: Aspetto. Ho già fatto due volte il giro della stazione.
 - Il y a encore un train ce soir ?
@@ -721,9 +721,9 @@ dialogue:
   refs: 8 52
   it: C'è ancora un treno stasera?
 - Je ne sais pas. La dernière fois, il a fallu attendre trois heures.
-  es: No lo sé. La última vez hubo que esperar tres horas.
+  es: No lo sé. La última vez hubo que esperar tres horas (ha hecho falta esperar).
   refs: 29 37 55
-  it: Non lo so. L'ultima volta si è dovuto aspettare tre ore.
+  it: Non lo so. L'ultima volta si è dovuto aspettare tre ore (il a fallu attendre: è occorso aspettare).
 - Vous attendez ce train tous les jours ?
   es: ¿Espera usted este tren todos los días?
   refs: 16 40
@@ -745,9 +745,9 @@ dialogue:
   refs: 52
   it: Ha già preso questo treno?
 - Jamais. Je n'ai encore jamais réussi.
-  es: Nunca. Todavía no lo he conseguido nunca.
+  es: Nunca. Todavía no lo he conseguido nunca (no he todavía nunca conseguido).
   refs: 38 52
-  it: Mai. Non ci sono ancora riuscito.
+  it: Mai. Non ci sono ancora riuscito (je n'ai encore jamais réussi: non ho ancora mai riuscito).
 
 notes.es:
 Esta lección recoge las seis anteriores, de la 50 a la 55. No hay nada que aprender de memoria: las tablas sirven para volver a mirar, y las dudas son normales.
@@ -909,21 +909,21 @@ dialogue:
   it: Mi alzo alle sei, tutti i giorni.
   pron.it: … lè‣v …
 - Et tu te laves tout de suite ?
-  es: ¿Y te lavas enseguida?
+  es: ¿Y te lavas enseguida (todo de seguida)?
   pron.es: … süit
-  it: E ti lavi subito?
+  it: E ti lavi subito (tout de suite: tutto di seguito)?
   pron.it: … süit
 - Je me douche à six heures cinq, et je m'habille à six heures et quart.
   es: Me ducho a las seis y cinco, y me visto a las seis y cuarto.
   pron.es: … dush … ma*biy* …
-  it: Mi faccio la doccia alle sei e cinque, e mi vesto alle sei e un quarto.
+  it: Mi faccio la doccia (je me douche: mi doccio) alle sei e cinque, e mi vesto alle sei e un quarto.
   pron.it: … dusc' … ma*biy* …
 - Moi aussi, je me douche à six heures cinq, au même moment.
   es: Yo también me ducho a las seis y cinco, al mismo tiempo (literalmente «en el mismo momento»).
   it: Anch'io mi faccio la doccia alle sei e cinque, nello stesso momento.
 - Ça ne va pas marcher. Tu te lèves plus tôt, alors ?
-  es: Esto no va a funcionar. ¿Te levantas más temprano, entonces?
-  it: Non funzionerà. Allora ti alzi prima?
+  es: Esto no va a funcionar (esto no va a marchar). ¿Te levantas más temprano (más pronto), entonces?
+  it: Non funzionerà (ça ne va pas marcher: non va a camminare). Allora ti alzi prima (plus tôt: più presto)?
 - Non. Moi, je me lève plus tard.
   es: No. Yo me levanto más tarde.
   pron.es: … ta‣r
@@ -947,7 +947,7 @@ dialogue:
   es: ¿Por la mañana? ¿Por qué tan tarde?
   it: La mattina? Perché così tardi?
 - Je travaille la nuit. Je rentre à six heures du matin.
-  es: Trabajo de noche. Vuelvo a casa a las seis de la mañana.
+  es: Trabajo de noche. Vuelvo a casa (je rentre: vuelvo a entrar) a las seis de la mañana.
   pron.es: … nüi …
   it: Lavoro di notte. Rientro alle sei di mattina.
   pron.it: … nüi …
@@ -999,9 +999,9 @@ ex1:
 - Lève-toi, c'est l'heure !
   es: ¡Levántate, es la hora!
   it: Alzati, è l'ora!
-- Je travaille la nuit, moi.
-  es: Yo trabajo de noche.
-  it: Io lavoro di notte.
+- Il travaille le dimanche.
+  es: Él trabaja los domingos.
+  it: Lui lavora la domenica.
 
 ex2:
 - Je [me] lève tôt.
@@ -1010,12 +1010,12 @@ ex2:
 - Tu [te] couches tôt ?
   es: ¿Te acuestas temprano?
   it: Ti corichi presto?
-- Je [me] douche à six heures.
-  es: Me ducho a las seis.
-  it: Mi faccio la doccia alle sei.
-- Ça ne va pas [marcher].
-  es: Esto no va a funcionar.
-  it: Non funzionerà.
+- Je [me] couche à minuit.
+  es: Me acuesto a medianoche.
+  it: Mi corico a mezzanotte.
+- Ça va [marcher] ce soir.
+  es: Esto va a funcionar esta noche.
+  it: Funzionerà stasera.
 - Lève-[toi], il est tard !
   es: ¡Levántate, es tarde!
   it: Alzati, è tardi!
@@ -1034,7 +1034,7 @@ dialogue:
 - Bonsoir ! Claire est là ?
   es: ¡Buenas noches! ¿Está Claire?
   pron.es: … klè‣r …
-  it: Buonasera! Claire c'è?
+  it: Buonasera! Claire c'è (est là: è là)?
   pron.it: … klè‣r …
 - Elle est partie à dix heures.
   es: Se ha ido a las diez.
@@ -1053,9 +1053,9 @@ dialogue:
   it: E Paul?
   pron.it: … pOl
 - Il est rentré chez lui. Il a dit bonne nuit à tout le monde.
-  es: Ha vuelto a casa. Ha dado las buenas noches a todos (literalmente «ha dicho buena noche a todo el mundo»).
+  es: Ha vuelto a casa (ha vuelto a entrar en su casa). Ha dado las buenas noches a todos (literalmente «ha dicho buena noche a todo el mundo»).
   pron.es: … raⁿ*tre* … di bOn …
-  it: È rientrato a casa sua. Ha augurato la buonanotte a tutti.
+  it: È rientrato a casa sua (chez lui: da lui). Ha augurato la buonanotte (ha detto buona notte) a tutti (tout le monde: tutto il mondo).
   pron.it: … raⁿ*tre* … di bOn …
 - Les cousins de Lyon ?
   es: ¿Y los primos de Lyon?
@@ -1063,7 +1063,7 @@ dialogue:
   it: E i cugini di Lione?
   pron.it: … ku*zèⁿ* …
 - Ils sont repartis à Lyon, en voiture.
-  es: Han vuelto a irse a Lyon, en coche.
+  es: Han vuelto a irse (han vuelto a salir) a Lyon, en coche.
   pron.es: … rëpar*ti* …
   it: Sono ripartiti per Lione, in macchina.
   pron.it: … rëpar*ti* …
@@ -1172,7 +1172,7 @@ dialogue:
 - Il faut combien de temps pour le refuge ?
   es: ¿Cuánto se tarda hasta el refugio? (literalmente «hace falta cuánto tiempo para el refugio»)
   pron.es: … fo … rë*fü‣ž*
-  it: Quanto tempo ci vuole per il rifugio?
+  it: Quanto tempo ci vuole (il faut: occorre) per il rifugio?
   pron.it: … fo … rë*fü‣ž*
 - Trois heures, d'après le panneau, sans les pauses.
   es: Tres horas, según el cartel, sin contar las pausas.
@@ -1203,7 +1203,7 @@ dialogue:
   it: Ne ho un litro, nello zaino.
   pron.it: žaⁿ e … litr(ë) … sak
 - Il en faut deux.
-  es: Hacen falta dos.
+  es: Hacen falta dos (de ellos hace falta dos).
   it: Ne servono due.
 - Il faut partir maintenant, alors, avant la pluie.
   es: Hay que irse ya, entonces, antes de que llueva.
@@ -1221,12 +1221,12 @@ dialogue:
   it: Li hai sulla testa.
   pron.it: … tè‣t
 - Ah. Bon, on y va.
-  es: Ah. Bueno, vamos.
-  it: Ah. Va bene, andiamo.
+  es: Ah. Bueno, vamos (uno va allí).
+  it: Ah. Va bene, andiamo (on y va: si va là).
 - Il faut que tu marches devant, cette fois.
   es: Hace falta que vayas delante, esta vez.
   pron.es: … marsh dë*vaⁿ* …
-  it: Bisogna che tu cammini davanti, questa volta.
+  it: Bisogna che tu cammini davanti (il faut que: occorre che), questa volta.
   pron.it: … marsc' dë*vaⁿ* …
 - Pourquoi ?
   es: ¿Por qué?
@@ -1265,17 +1265,17 @@ ex1:
 - Tu as de l'eau ?
   es: ¿Tienes agua?
   it: Hai dell'acqua?
-- Pourquoi tu marches devant ?
-  es: ¿Por qué vas delante?
-  it: Perché cammini davanti?
+- Pourquoi tu cherches l'eau ?
+  es: ¿Por qué buscas el agua?
+  it: Perché cerchi l'acqua?
 - C'est toi qui as les lunettes.
   es: Eres tú el que tiene las gafas.
   it: Sei tu che hai gli occhiali.
 
 ex2:
-- Il [faut] partir.
-  es: Hay que irse.
-  it: Bisogna partire.
+- Il [faut] rentrer avant minuit.
+  es: Hay que volver a casa antes de medianoche.
+  it: Bisogna rientrare prima di mezzanotte.
 - Il [me] faut un litre d'eau.
   es: Me hace falta un litro de agua.
   it: Mi serve un litro d'acqua.
@@ -1285,9 +1285,9 @@ ex2:
 - [D'après] le panneau, c'est loin.
   es: Según el cartel, está lejos.
   it: Secondo il cartello, è lontano.
-- Il faut [que] tu marches devant.
-  es: Hace falta que vayas delante.
-  it: Bisogna che tu cammini davanti.
+- Il faut [que] tu cherches la carte.
+  es: Hace falta que busques el mapa.
+  it: Bisogna che tu cerchi la mappa.
 
 culture.es:
 En Francia, los senderos de largo recorrido se llaman GR (grande randonnée) y se señalan con marcas rojas y blancas. En la montaña hay refugios (les refuges) donde se puede dormir y comer, y se llega a ellos a pie.
@@ -1320,12 +1320,12 @@ dialogue:
   es: Cerca de la entrada, hace un momento (literalmente «hay un momento»).
   it: Vicino all'entrata, un momento fa.
 - Je viens de voir un petit garçon au rayon des jouets, près des voitures.
-  es: Acabo de ver a un niño pequeño en la sección de juguetes, cerca de los cochecitos.
+  es: Acabo de ver (vengo de ver) a un niño pequeño en la sección de juguetes, cerca de los cochecitos.
   pron.es: … rè*yoⁿ* … žuè … vua*tü‣r*
-  it: Ho appena visto un bambino piccolo nel reparto dei giocattoli, vicino alle macchinine.
+  it: Ho appena visto (je viens de voir: vengo da vedere) un bambino piccolo nel reparto dei giocattoli, vicino alle macchinine.
   pron.it: … rè*yoⁿ* … žuè … vua*tü‣r*
 - Il était comment ?
-  es: ¿Cómo era?
+  es: ¿Cómo era (¿él era cómo?)?
   pron.es: … e*tè* kO*maⁿ*
   it: Com'era?
   pron.it: … e*tè* kO*maⁿ*
@@ -1338,9 +1338,9 @@ dialogue:
   es: ¡Es él! ¿Sigue allí?
   it: È lui! È ancora laggiù?
 - Il vient de partir vers les bonbons, au fond du magasin.
-  es: Acaba de irse hacia los caramelos, al fondo de la tienda.
+  es: Acaba de irse (viene de partir) hacia los caramelos, al fondo de la tienda.
   pron.es: … vyèⁿ … vè‣r … boⁿ*boⁿ* … foⁿ … maga*zèⁿ*
-  it: È appena partito verso le caramelle, in fondo al negozio.
+  it: È appena partito (il vient de partir: viene di partire) verso le caramelle, in fondo al negozio.
   pron.it: … vyèⁿ … vè‣r … boⁿ*boⁿ* … foⁿ … maga*zèⁿ*
 - Il est très sage, d'habitude, il ne touche jamais aux bonbons.
   es: Se porta muy bien (literalmente «es muy sabio»), normalmente no toca los caramelos.
@@ -1451,7 +1451,7 @@ dialogue:
   it: A Julie. Penso sempre a lei, anche al lavoro.
   pron.it: … žü*li* …
 - Tu rêves d'elle ?
-  es: ¿Sueñas con ella?
+  es: ¿Sueñas con ella (¿sueñas de ella?)?
   pron.es: … rè‣v dèl
   it: Sogni di lei?
   pron.it: … rè‣v dèl
@@ -1461,7 +1461,7 @@ dialogue:
   it: Tutte le notti, e spesso anche la mattina.
   pron.it: … nüi …
 - Tu lui as parlé ?
-  es: ¿Has hablado con ella?
+  es: ¿Has hablado con ella (¿le has hablado?)?
   pron.es: … par*le*
   it: Le hai parlato?
   pron.it: … par*le*
@@ -1469,9 +1469,9 @@ dialogue:
   es: Todavía no. Tengo demasiado miedo de hablarle.
   it: Non ancora. Ho troppa paura di parlarle.
 - Tu es tombé amoureux d'elle quand ?
-  es: ¿Cuándo te enamoraste de ella?
+  es: ¿Cuándo te enamoraste de ella (¿cuándo has caído enamorado de ella?)?
   pron.es: … amu*rø* …
-  it: Quando ti sei innamorato di lei?
+  it: Quando ti sei innamorato di lei (tu es tombé amoureux d'elle: sei caduto innamorato di lei)?
   pron.it: … amu*rø* …
 - Mardi, dans le bus, après le travail.
   es: El martes, en el autobús, después del trabajo.
@@ -1526,9 +1526,9 @@ notes.it:
 8. C'est la conductrice du bus: conductrice è il femminile di conducteur, «conducente». Il francese cambia la parola: il maschile finisce in -eur e il femminile in -trice. In italiano «conducente» è uguale per il maschile e il femminile: il conducente, la conducente.
 
 ex1:
-- Je pense à toi tout le temps.
-  es: Pienso en ti todo el tiempo.
-  it: Penso sempre a te.
+- Elle pense à moi le matin.
+  es: Ella piensa en mí por la mañana.
+  it: Lei pensa a me la mattina.
 - Tu rêves de la mer ?
   es: ¿Sueñas con el mar?
   it: Sogni il mare?
@@ -1549,9 +1549,9 @@ ex2:
 - Tu rêves [de] la mer ?
   es: ¿Sueñas con el mar?
   it: Sogni il mare?
-- Il est tombé [amoureux] d'elle.
-  es: Se ha enamorado de ella.
-  it: Si è innamorato di lei.
+- Paul est tombé [amoureux] de ma sœur.
+  es: Paul se ha enamorado de mi hermana.
+  it: Paul si è innamorato di mia sorella.
 - Je [connais] Julie.
   es: Conozco a Julie.
   it: Conosco Julie.
@@ -1571,9 +1571,9 @@ voices: f m f m f m f m f m f m f m f
 
 dialogue:
 - Là, c'est mon beau-père.
-  es: Ese es mi suegro.
+  es: Ese es mi suegro (mi bello padre).
   pron.es: … bo*pè‣r*
-  it: Lì c'è mio suocero.
+  it: Lì c'è mio suocero (mon beau-père: mio bel padre).
   pron.it: … bo*pè‣r*
 - Le père de votre mari ?
   es: ¿El padre de su marido?
@@ -1581,9 +1581,9 @@ dialogue:
   it: Il padre di Suo marito?
   pron.it: … pè‣r …
 - Oui. Et à côté, ma belle-sœur, qui jouait du piano. Elle joue encore, de temps en temps.
-  es: Sí. Y al lado, mi cuñada, que tocaba el piano. Ahora sigue tocando de vez en cuando.
+  es: Sí. Y al lado, mi cuñada, que tocaba el piano (que jugaba del piano). Ahora sigue tocando de vez en cuando.
   pron.es: … žuè … pya*no* …
-  it: Sì. E accanto, mia cognata, che suonava il pianoforte. Suona ancora, ogni tanto.
+  it: Sì. E accanto, mia cognata, che suonava il pianoforte (che giocava del piano). Suona ancora, ogni tanto.
   pron.it: … žuè … pya*no* …
 - Et votre mari, il est où ?
   es: ¿Y su marido, dónde está?
@@ -1620,7 +1620,7 @@ dialogue:
   pron.it: … scia*po*
 - Je ne sais pas qui c'est.
   es: No sé quién es.
-  it: Non so chi sia.
+  it: Non so chi sia (je ne sais pas qui c'est: non so chi è).
 - Vous n'avez jamais demandé qui elle est ?
   es: ¿Nunca le ha preguntado quién es?
   pron.es: … dëmaⁿ*de* …
@@ -1635,9 +1635,9 @@ dialogue:
   it: Non è della famiglia?
   pron.it: … fa*miy*
 - Elle est sur toutes nos photos. Personne ne la connaît.
-  es: Sale en todas nuestras fotos. Nadie la conoce.
+  es: Sale en todas nuestras fotos (está sobre todas nuestras fotos). Nadie la conoce.
   pron.es: … no fo*to* … kO*nè*
-  it: È in tutte le nostre foto. Nessuno la conosce.
+  it: È in tutte le nostre foto (elle est sur toutes: è su tutte). Nessuno la conosce.
   pron.it: … no fo*to* … kO*nè*
 
 notes.es:
@@ -1681,15 +1681,15 @@ ex2:
 - Elle [joue] du piano.
   es: Ella toca el piano.
   it: Suona il pianoforte.
-- J'avais six [ans].
-  es: Tenía seis años.
-  it: Avevo sei anni.
-- Je ne [sais] pas qui c'est.
-  es: No sé quién es.
-  it: Non so chi sia.
-- Personne ne [la] connaît.
-  es: Nadie la conoce.
-  it: Nessuno la conosce.
+- Mon frère avait cinq [ans].
+  es: Mi hermano tenía cinco años.
+  it: Mio fratello aveva cinque anni.
+- Tu ne [sais] pas où elle est ?
+  es: ¿No sabes dónde está?
+  it: Non sai dov'è?
+- Je [la] connais depuis un mois.
+  es: La conozco desde hace un mes.
+  it: La conosco da un mese.
 - Ce [jour]-là, il faisait beau.
   es: Aquel día hacía buen tiempo.
   it: Quel giorno faceva bel tempo.
@@ -1716,9 +1716,9 @@ dialogue:
   refs: 43 60
   it: Buonasera. Lei è appena arrivata?
 - Oui, je viens d'arriver.
-  es: Sí, acabo de llegar.
+  es: Sí, acabo de llegar (vengo de llegar).
   refs: 60
-  it: Sì, sono appena arrivata.
+  it: Sì, sono appena arrivata (je viens d'arriver: vengo di arrivare).
 - Moi, je suis arrivé à six heures. Je suis parti à cinq heures du matin.
   es: Yo he llegado a las seis. He salido a las cinco de la mañana.
   refs: 58
@@ -1754,7 +1754,7 @@ dialogue:
 - Avant sept heures : il va pleuvoir. Et vous, vous êtes montée seule ?
   es: Antes de las siete: va a llover. ¿Y usted ha subido sola?
   refs: 51 58 59
-  it: Prima delle sette: sta per piovere. E Lei è salita da sola?
+  it: Prima delle sette: sta per piovere (il va pleuvoir: va a piovere). E Lei è salita da sola?
 - Je suis montée en téléphérique.
   es: He subido en teleférico.
   refs: 58
@@ -1764,9 +1764,9 @@ dialogue:
   refs: 8
   it: C'è una funivia?
 - Il vient d'ouvrir. Il y a dix minutes.
-  es: Lo acaban de abrir. Hace diez minutos.
+  es: Lo acaban de abrir. Hace diez minutos (hay diez minutos).
   refs: 40 60
-  it: Ha appena aperto. Dieci minuti fa.
+  it: Ha appena aperto. Dieci minuti fa (il y a dix minutes: ci sono dieci minuti).
 
 notes.es:
 Esta lección recoge las seis anteriores, de la 57 a la 62. No hay nada que aprender de memoria: las tablas sirven para volver a mirar, y las dudas son normales.
@@ -1983,7 +1983,7 @@ dialogue:
   it: Qui? Davanti a tutti? Non è una buona idea.
   pron.it: … i*de*
 - Si c'est la vôtre, il y a vos affaires.
-  es: Si es la suya, tiene sus cosas dentro.
+  es: Si es la suya, tiene sus cosas dentro (hay sus cosas).
   pron.es: … voz‿a*fè‣r*
   it: Se è la Sua, dentro ci sono le Sue cose.
   pron.it: … voz‿a*fè‣r*
@@ -1998,8 +1998,8 @@ dialogue:
   it: Neanche i miei.
   pron.it: ni …
 - Alors à qui est-elle maintenant ?
-  es: Entonces, ¿de quién es ahora?
-  it: Allora, di chi è adesso?
+  es: Entonces, ¿de quién es (¿a quién es?) ahora?
+  it: Allora, di chi è (à qui est-elle: a chi è) adesso?
 - À ce monsieur, là-bas : il est en train d'ouvrir la vôtre.
   es: A ese señor, el de allí: está abriendo la suya.
   it: A quel signore, laggiù: sta aprendo la Sua.
@@ -2084,7 +2084,7 @@ dialogue:
 - Le canal du Midi relie Toulouse à la Méditerranée.
   es: El canal del Mediodía une Toulouse con el Mediterráneo.
   pron.es: … ka*nal* … rë*li* tu*lu‣z* … meditèra*ne*
-  it: Il canal du Midi collega Tolosa al Mediterraneo.
+  it: Il canal du Midi (canale del Mezzogiorno) collega Tolosa al Mediterraneo.
   pron.it: … ka*nal* … rë*li* tu*lu‣z* … meditèra*ne*
 - Avec la Garonne, il relie aussi l'Atlantique.
   es: Junto con el Garona, une también el Atlántico.
@@ -2092,9 +2092,9 @@ dialogue:
   it: Insieme alla Garonne collega anche l'Atlantico.
   pron.it: … ga*rOn* … latlaⁿ*tik*
 - Le canal dont on parle date du XVIIe siècle.
-  es: El canal del que se habla data del siglo XVII.
+  es: El canal del que se habla (del cual uno habla) data del siglo XVII.
   pron.es: … doⁿ … dat … disè*tyèm* syèkl(ë)
-  it: Il canale di cui si parla risale al XVII secolo.
+  it: Il canale di cui si parla (dont on parle: del quale si parla) risale al XVII secolo.
   pron.it: … doⁿ … dat … dissè*tyèm* syèkl(ë)
 - Pierre-Paul Riquet, percepteur, l'a conçu.
   es: Pierre-Paul Riquet, recaudador de impuestos, lo concibió.
@@ -2107,9 +2107,9 @@ dialogue:
   it: Ha speso tutta la sua fortuna per il canale.
   pron.it: … fOr*tün* …
 - On a construit le canal de 1666 à 1681, avec des milliers d'ouvriers.
-  es: Se construyó el canal de 1666 a 1681, con miles de obreros.
+  es: Se construyó (uno construyó) el canal de 1666 a 1681, con miles de obreros.
   pron.es: … koⁿs*trüi* … mi*lye* duvri*ye*
-  it: Il canale è stato costruito dal 1666 al 1681, con migliaia di operai.
+  it: Il canale è stato costruito (on a construit: si è costruito) dal 1666 al 1681, con migliaia di operai.
   pron.it: … koⁿs*trüi* … mi*lye* duvri*ye*
 - Parmi eux, il y avait beaucoup de femmes.
   es: Entre ellos había muchas mujeres.
@@ -2179,18 +2179,18 @@ ex1:
   it: È partita prima di mezzogiorno.
 
 ex2:
-- Il [a] dépensé toute sa fortune.
-  es: Gastó toda su fortuna.
-  it: Ha speso tutta la sua fortuna.
+- Riquet [a] construit un canal.
+  es: Riquet construyó un canal.
+  it: Riquet ha costruito un canale.
 - Ils [ont] construit des ponts.
   es: Ellos construyeron puentes.
   it: Hanno costruito dei ponti.
-- Le canal [dont] on parle est beau.
-  es: El canal del que se habla es bonito.
-  it: Il canale di cui si parla è bello.
-- Le long des [rives], il y a des platanes.
-  es: A lo largo de las orillas hay plátanos.
-  it: Lungo le rive ci sono dei platani.
+- La ville [dont] on parle est loin.
+  es: La ciudad de la que se habla está lejos.
+  it: La città di cui si parla è lontana.
+- Le long du canal, il y a des [écluses].
+  es: A lo largo del canal hay esclusas.
+  it: Lungo il canale ci sono delle chiuse.
 - Les [bateaux] passent sur le canal.
   es: Los barcos pasan por el canal.
   it: Le barche passano sul canale.
@@ -2217,17 +2217,17 @@ dialogue:
   it: E tu, che cosa facevi la sera di solito?
   pron.it: … fë*zè* …
 - On lisait, on jouait aux cartes, et on dormait tôt.
-  es: Leíamos, jugábamos a las cartas, y nos acostábamos temprano.
+  es: Leíamos, jugábamos a las cartas, y nos acostábamos (dormíamos) temprano.
   pron.es: … li*zè* … dOr*mè* …
-  it: Leggevamo, giocavamo a carte, e andavamo a letto presto.
+  it: Leggevamo, giocavamo a carte, e andavamo a letto (on dormait tôt: dormivamo presto) presto.
   pron.it: … li*zè* … dOr*mè* …
 - Et pour aller à l'école le matin ?
   es: ¿Y para ir al colegio por la mañana?
   it: E per andare a scuola, la mattina?
 - On allait à pied. Il fallait marcher une heure, tous les jours et par tous les temps.
-  es: Íbamos a pie. Había que caminar una hora, todos los días y con cualquier tiempo.
+  es: Íbamos a pie. Había que caminar una hora, todos los días y con cualquier tiempo (por todos los tiempos).
   pron.es: … a*lè* … fa*lè* …
-  it: Andavamo a piedi. Bisognava camminare un'ora, tutti i giorni e con qualsiasi tempo.
+  it: Andavamo a piedi. Bisognava camminare un'ora, tutti i giorni e con qualsiasi tempo (par tous les temps: per tutti i tempi).
   pron.it: … a*lè* … fa*lè* …
 - Une heure ! Dans la neige ?
   es: ¡Una hora! ¿Con nieve?
@@ -2249,7 +2249,7 @@ dialogue:
   es: Entonces, ¿por qué una hora, si estaba tan cerca?
   it: Allora perché un'ora, se era così vicino?
 - Parce qu'on s'arrêtait chez le boulanger, chez le cordonnier, chez le... et on discutait avec tout le monde.
-  es: Porque nos parábamos en la panadería, en el zapatero, en el... y charlábamos con todo el mundo.
+  es: Porque nos parábamos en la panadería (en casa del panadero), en el zapatero, en el... y charlábamos con todo el mundo.
   pron.es: … sarè*tè* … bulaⁿ*že* … kOrdO*nye* … diskü*tè* …
   it: Perché ci fermavamo dal panettiere, dal calzolaio, dal... e chiacchieravamo con tutti.
   pron.it: … sarè*tè* … bulaⁿ*že* … kOrdO*nye* … diskü*tè* …
@@ -2300,18 +2300,18 @@ ex1:
   it: Leggevamo molto la sera.
 
 ex2:
-- Quand j'[étais] petit, on lisait.
-  es: Cuando era pequeño, leíamos.
-  it: Quando ero piccolo, leggevamo.
-- On [allait] à l'école à pied.
-  es: Íbamos al colegio a pie.
-  it: Andavamo a scuola a piedi.
+- Quand elle [était] petite, elle jouait au parc.
+  es: Cuando era pequeña, jugaba en el parque.
+  it: Da piccola giocava al parco.
+- Nous [allions] au parc à pied.
+  es: Íbamos al parque a pie.
+  it: Andavamo al parco a piedi.
 - Il [fallait] attendre le train.
   es: Había que esperar el tren.
   it: Bisognava aspettare il treno.
-- Elle [faisait] le tour du village.
-  es: Ella daba la vuelta al pueblo.
-  it: Faceva il giro del paese.
+- Mon père [faisait] du pain.
+  es: Mi padre hacía pan.
+  it: Mio padre faceva il pane.
 - Nous [étions] petits.
   es: Éramos pequeños.
   it: Eravamo piccoli.
@@ -2360,14 +2360,14 @@ dialogue:
   it: Vengo solo, non è un lavoro grande.
   pron.it: … gro …
 - Vous serez à l'heure ?
-  es: ¿Llegará puntual?
+  es: ¿Llegará puntual (¿estará a la hora?)?
   pron.es: … së*re* …
-  it: Sarà puntuale?
+  it: Sarà puntuale (vous serez à l'heure: sarà all'ora)?
   pron.it: … së*re* …
 - Je ferai mon possible, je vous le garantis.
-  es: Haré lo posible, se lo garantizo.
+  es: Haré lo posible (haré mi posible), se lo garantizo.
   pron.es: … fë*re* … garaⁿ*ti*
-  it: Farò il possibile, glielo garantisco.
+  it: Farò il possibile (je ferai mon possible: farò il mio possibile), glielo garantisco.
   pron.it: … fë*re* … garaⁿ*ti*
 - Et quand vous viendrez, vous apporterez le joint dont j'ai besoin ?
   es: ¿Y cuando venga, traerá la junta que necesito?
@@ -2380,7 +2380,7 @@ dialogue:
   it: Avrò tutto. Non si preoccupi.
   pron.it: žo*re* … èⁿkye*te* …
 - Et ça coûtera combien à peu près ?
-  es: ¿Y cuánto costará, más o menos?
+  es: ¿Y cuánto costará, más o menos (a poco cerca)?
   pron.es: … ku*tra* …
   it: E quanto costerà, più o meno?
   pron.it: … ku*tra* …
@@ -2395,7 +2395,7 @@ dialogue:
   it: E se domani l'acqua arriva in salotto di notte?
   pron.it: … sa*loⁿ* …
 - Alors vous m'appellerez tout de suite.
-  es: Entonces me llamará enseguida.
+  es: Entonces me llamará enseguida (todo de seguida).
   pron.es: … mapèl*re* …
   it: Allora mi chiamerà subito.
   pron.it: … mapèl*re* …
@@ -2452,15 +2452,15 @@ ex1:
   it: Vedremo stasera.
 
 ex2:
-- Je [serai] là à neuf heures.
-  es: Estaré allí a las nueve.
-  it: Sarò lì alle nove.
+- Elle [sera] là à dix heures.
+  es: Ella estará allí a las diez.
+  it: Sarà lì alle dieci.
 - J'[aurai] le temps.
   es: Tendré tiempo.
   it: Avrò tempo.
-- Les pompiers [viendront] demain.
-  es: Los bomberos vendrán mañana.
-  it: I vigili del fuoco verranno domani.
+- Mes amis [viendront] demain.
+  es: Mis amigos vendrán mañana.
+  it: I miei amici verranno domani.
 - Je [ferai] du café pour vous.
   es: Haré café para usted.
   it: Farò il caffè per Lei.
@@ -2486,9 +2486,9 @@ voices: f m f m f m f m f m f m f m f
 
 dialogue:
 - L'homme dont je rêve est grand et calme.
-  es: El hombre con el que sueño es alto y tranquilo.
+  es: El hombre con el que sueño (el hombre del cual sueño) es alto y tranquilo.
   pron.es: lOm … rè‣v …
-  it: L'uomo che sogno è alto e calmo.
+  it: L'uomo che sogno (l'homme dont je rêve: l'uomo di cui sogno) è alto e calmo.
   pron.it: lOm … rè‣v …
 - Grand. Bien.
   es: Alto. Bien.
@@ -2504,14 +2504,14 @@ dialogue:
   it: Una bella voce, e non è comune.
   pron.it: … ra‣r
 - Il fait la cuisine dont j'ai envie, surtout le dimanche.
-  es: Cocina lo que a mí me apetece, sobre todo los domingos.
+  es: Cocina lo que a mí me apetece (la cocina de la que tengo ganas), sobre todo los domingos.
   pron.es: … aⁿ*vi* …
-  it: Cucina quello di cui ho voglia, soprattutto la domenica.
+  it: Cucina quello di cui ho voglia (la cucina di cui ho voglia), soprattutto la domenica.
   pron.it: … aⁿ*vi* …
 - Il cuisine bien, c'est un bon point.
   es: Cocina bien, eso cuenta mucho.
   pron.es: … puèⁿ
-  it: Cucina bene, è un punto a favore.
+  it: Cucina bene, è un punto a favore (c'est un bon point: è un buon punto).
   pron.it: … puèⁿ
 - Il a un chien dont il s'occupe bien, et il le promène chaque matin.
   es: Tiene un perro del que se ocupa bien, y lo saca a pasear cada mañana.
@@ -2529,7 +2529,7 @@ dialogue:
   it: Gli piace viaggiare, è intelligente e parla inglese.
   pron.it: … vuaya*že* … èⁿtèli*žaⁿ* … aⁿ*glè*
 - Très bien, ça me plaît.
-  es: Muy bien, me gusta.
+  es: Muy bien, me gusta (me place).
   it: Molto bene, mi piace.
 - Il ronfle un peu.
   es: Ronca un poco.
@@ -2588,9 +2588,9 @@ ex1:
 - Il s'occupe de son chien.
   es: Se ocupa de su perro.
   it: Si occupa del suo cane.
-- Il ronfle toujours.
-  es: Siempre ronca.
-  it: Russa sempre.
+- Mon voisin ronfle toujours.
+  es: Mi vecino ronca siempre.
+  it: Il mio vicino russa sempre.
 
 ex2:
 - Le chien [dont] elle s'occupe est petit.
@@ -2599,9 +2599,9 @@ ex2:
 - J'ai [envie] de partir.
   es: Tengo ganas de irme.
   it: Ho voglia di partire.
-- Cet homme [existe] vraiment.
-  es: Ese hombre existe de verdad.
-  it: Quest'uomo esiste davvero.
+- Cette ville [existe] depuis longtemps.
+  es: Esta ciudad existe desde hace mucho tiempo.
+  it: Questa città esiste da molto tempo.
 - Je [voulais] un café.
   es: Quería un café.
   it: Volevo un caffè.
@@ -2636,12 +2636,12 @@ dialogue:
   it: Ha preso la Bastiglia, una prigione reale.
   pron.it: … bas*tiy* … pri*zoⁿ* rua*yal*
 - Un an plus tard, on a fêté la Fédération sur le Champ-de-Mars.
-  es: Un año después se celebró la Fiesta de la Federación en el Campo de Marte.
+  es: Un año después se celebró (uno ha celebrado) la Fiesta de la Federación en el Campo de Marte.
   pron.es: … aⁿ … fè*te* … federa*syoⁿ* … shaⁿdë*mars*
-  it: Un anno dopo si è celebrata la Festa della Federazione sul Campo di Marte.
+  it: Un anno dopo si è celebrata (on a fêté: si è festeggiata) la Festa della Federazione sul Campo di Marte.
   pron.it: … aⁿ … fè*te* … federa*ssyoⁿ* … sciaⁿdë*mars*
 - C'est un jour férié depuis 1880.
-  es: Es día festivo desde 1880.
+  es: Es día festivo (día feriado) desde 1880.
   pron.es: … fe*rye* …
   it: È un giorno festivo dal 1880.
   pron.it: … fe*rye* …
@@ -2664,9 +2664,9 @@ dialogue:
   es: Es una fiesta de la que todo el mundo habla.
   it: È una festa di cui tutti parlano.
 - Dans les rues, on mange et on boit.
-  es: En las calles, la gente come y bebe.
+  es: En las calles, la gente come y bebe (en las calles, uno come y uno bebe).
   pron.es: … rü …
-  it: Per le strade si mangia e si beve.
+  it: Per le strade si mangia e si beve (dans les rues, on mange: nelle strade, si mangia).
   pron.it: … rü …
 - Mais on dit plutôt « le 14 Juillet » que « la fête nationale ».
   es: Pero se dice más «el 14 de julio» que «la fiesta nacional».
@@ -2718,21 +2718,21 @@ ex1:
   it: È la città di cui parlo.
 
 ex2:
-- Il [a] pris la Bastille.
-  es: Tomó la Bastilla.
-  it: Ha preso la Bastiglia.
-- Le peuple [était] en colère.
-  es: El pueblo estaba indignado.
-  it: Il popolo era in collera.
+- Paul [a] pris un café au parc.
+  es: Paul tomó un café en el parque.
+  it: Paul ha preso un caffè al parco.
+- Mon frère [était] en colère hier.
+  es: Mi hermano estaba enfadado ayer.
+  it: Mio fratello era in collera ieri.
 - C'est une [fête] nationale.
   es: Es una fiesta nacional.
   it: È una festa nazionale.
 - Dans les [casernes], il y a des bals.
   es: En los parques de bomberos hay bailes.
   it: Nelle caserme ci sono dei balli.
-- Le soir, il y a des feux d'[artifice].
-  es: Por la noche hay fuegos artificiales.
-  it: La sera ci sono dei fuochi d'artificio.
+- Le soir, il y a un [bal] dans la rue.
+  es: Por la noche hay un baile en la calle.
+  it: La sera c'è un ballo per strada.
 
 aside.es:
 Si una frase te cuesta, no te detengas: escúchala, léela y sigue adelante. Muchas cosas que hoy parecen difíciles se aclaran solas unas lecciones más tarde, cuando vuelven en otra escena.
@@ -2760,17 +2760,17 @@ dialogue:
   refs: 38 41
   it: Mi dispiace, signore, non ci sono più camere.
 - Pas une seule ?
-  es: ¿Ni una?
+  es: ¿Ni una (ni una sola)?
   refs: 63
-  it: Nemmeno una?
+  it: Nemmeno una (pas une seule: non una sola)?
 - Pas une seule. Tout le monde viendra pour le feu d'artifice.
   es: Ni una. Todo el mundo vendrá para los fuegos artificiales.
   refs: 64 67 69
   it: Nemmeno una. Tutti verranno per i fuochi d'artificio.
 - Je sais. C'est le feu d'artifice dont je rêve depuis longtemps.
-  es: Ya lo sé. Son los fuegos artificiales con los que sueño desde hace mucho.
+  es: Ya lo sé. Son los fuegos artificiales con los que sueño (de los que sueño) desde hace mucho.
   refs: 40 68 69
-  it: Lo so. Sono i fuochi d'artificio che sogno da tanto tempo.
+  it: Lo so. Sono i fuochi d'artificio che sogno (dont je rêve: di cui sogno) da tanto tempo.
 - Si quelqu'un part, je vous téléphonerai. Votre numéro ?
   es: Si alguien se va, lo llamaré. ¿Su número?
   refs: 58 67
@@ -2796,9 +2796,9 @@ dialogue:
   refs: 51 52
   it: Faceva sempre bel tempo.
 - Vous viendrez quand même ?
-  es: ¿Vendrá usted de todas formas?
+  es: ¿Vendrá usted de todas formas (cuando mismo)?
   refs: 67
-  it: Verrà lo stesso?
+  it: Verrà lo stesso (vous viendrez quand même: verrà quando stesso)?
 - Je viendrai. J'apporterai ma serviette.
   es: Vendré. Llevaré mi toalla.
   refs: 67
@@ -3007,16 +3007,16 @@ dialogue:
   es: ¡Muchas gracias! Es usted un verdadero amigo.
   it: Grazie mille! Lei è un vero amico.
 - Elle marche bien, vous savez. Je l'ai depuis des années, et elle n'a jamais eu de problème.
-  es: Funciona bien, ¿sabe? La tengo desde hace años, y nunca ha dado problemas. [nunca ha tenido problemas]
+  es: Funciona bien (camina bien), ¿sabe? La tengo desde hace años, y nunca ha dado problemas. [nunca ha tenido problemas]
   pron.es: … a*ne* … na …
-  it: Funziona bene, sa. Ce l'ho da anni, e non ha mai dato problemi.
+  it: Funziona bene (cammina bene), sa. Ce l'ho da anni, e non ha mai dato problemi.
   pron.it: … a*ne* … na …
 - Je sais.
   es: Lo sé.
   it: Lo so.
 - Comment ça, vous savez ?
-  es: ¿Cómo que lo sabe?
-  it: Come sarebbe a dire che lo sa?
+  es: ¿Cómo que lo sabe (¿cómo eso, usted sabe?)?
+  it: Come sarebbe a dire che lo sa (comment ça: come questo)?
 - C'est la mienne. Je vous l'ai prêtée en mars.
   es: Es la mía. Se la presté en marzo.
   pron.es: … prè*te* …
@@ -3050,32 +3050,32 @@ ex1:
 - Vous me la rendrez ce soir ?
   es: ¿Me la devolverá esta noche?
   it: Me la restituirà stasera?
-- Elle marche bien.
-  es: Funciona bien.
-  it: Funziona bene.
-- Je l'ai depuis des années.
-  es: La tengo desde hace años.
-  it: Ce l'ho da anni.
+- Ma voiture marche bien.
+  es: Mi coche funciona bien.
+  it: La mia macchina funziona bene.
+- Je la connais depuis des années.
+  es: La conozco desde hace años.
+  it: La conosco da anni.
 - C'est la mienne, monsieur !
   es: ¡Es la mía, señor!
   it: È la mia, signore!
 
 ex2:
-- Je vous [la] prête, si vous voulez.
-  es: Se la presto, si quiere.
-  it: Gliela presto, se vuole.
-- Elle marche bien, vous [savez].
-  es: Funciona bien, ¿sabe?
-  it: Funziona bene, sa.
-- Je vous la [rendrai] ce soir.
-  es: Se la devolveré esta noche.
-  it: Gliela restituirò stasera.
-- Je l'ai [depuis] des années.
-  es: La tengo desde hace años.
-  it: Ce l'ho da anni.
-- Vous me la prêtez [jusqu'à] demain ?
-  es: ¿Me la presta hasta mañana?
-  it: Me la presta fino a domani?
+- Il me [la] prête ce soir.
+  es: Me la presta esta noche.
+  it: Me la presta stasera.
+- [Savez]-vous où est la perceuse ?
+  es: ¿Sabe dónde está el taladro?
+  it: Sa dov'è il trapano?
+- Elle me la [rendra] demain.
+  es: Ella me la devolverá mañana.
+  it: Me la restituirà domani.
+- Je l'ai [depuis] mars.
+  es: La tengo desde marzo.
+  it: Ce l'ho da marzo.
+- Je travaille [jusqu'à] six heures.
+  es: Trabajo hasta las seis.
+  it: Lavoro fino alle sei.
 
 == 72 B1
 numeral: Soixante-douzième leçon
@@ -3099,7 +3099,7 @@ dialogue:
 - Celui sur lequel tu es assis en ce moment.
   es: Ese en el que estás sentado en este momento. [el sobre el que estás sentado]
   pron.es: … a*si* …
-  it: Quello su cui sei seduto in questo momento.
+  it: Quello su cui sei seduto (celui sur lequel: quello sopra il quale) in questo momento.
   pron.it: … a*ssi* …
 - Celui-là, alors. Il est confortable ?
   es: Ese, entonces. ¿Es cómodo?
@@ -3109,7 +3109,7 @@ dialogue:
 - Très. C'est celui dans lequel je dors chaque samedi.
   es: Mucho. Es ese en el que duermo cada sábado.
   pron.es: … shak …
-  it: Molto. È quello in cui dormo ogni sabato.
+  it: Molto. È quello in cui dormo (celui dans lequel: quello nel quale) ogni sabato.
   pron.it: … sciak …
 - Ah bon ? Chaque samedi ?
   es: ¿Ah, sí? ¿Cada sábado?
@@ -3139,7 +3139,7 @@ dialogue:
   es: Ah. ¿Y la mesa de la que hablaste la semana pasada?
   it: Ah. E il tavolo di cui hai parlato la settimana scorsa?
 - Laquelle ? On en a vu vingt, au moins.
-  es: ¿Cuál? Hemos visto veinte, por lo menos.
+  es: ¿Cuál? Hemos visto veinte (hemos visto de ellas veinte), por lo menos.
   pron.es: la*kèl* …
   it: Quale? Ne abbiamo visti venti, almeno.
   pron.it: la*kèl* …
@@ -3202,9 +3202,9 @@ ex2:
 - Il pleut [depuis] ce matin.
   es: Llueve desde esta mañana.
   it: Piove da stamattina.
-- On revient samedi [prochain].
-  es: Volvemos el sábado que viene.
-  it: Torniamo sabato prossimo.
+- Je viens ici le mois [prochain].
+  es: Vengo aquí el mes que viene.
+  it: Vengo qui il mese prossimo.
 
 == 73 B1
 numeral: Soixante-treizième leçon
@@ -3239,7 +3239,7 @@ dialogue:
   it: Se non la finisci, niente dolce, è la regola.
   pron.it: … règl(ë)
 - Alors ? Et si j'en mange la moitié ?
-  es: ¿Y entonces? ¿Y si me como la mitad?
+  es: ¿Y entonces? ¿Y si me como la mitad (¿y si de ella como la mitad?)?
   pron.es: … mua*tye*
   it: E allora? E se ne mangio la metà?
   pron.it: … mua*tye*
@@ -3265,8 +3265,8 @@ dialogue:
   it: Due, se vai a letto subito dopo cena, senza discutere.
   pron.it: … di*ne* … diskü*te*
 - Bon, donc. D'accord... Voilà ! Le dessert ?
-  es: Bueno, pues. Vale... ¡Ya está! ¿El postre? [entonces]
-  it: Bene, quindi. D'accordo... Ecco! Il dolce?
+  es: Bueno, pues. Vale... ¡Ya está (ve ahí)! ¿El postre? [entonces]
+  it: Bene, quindi. D'accordo... Ecco (vedi là)! Il dolce?
 - Le dessert, c'est la soupe de demain.
   es: El postre es la sopa de mañana.
   it: Il dolce è la zuppa di domani.
@@ -3293,9 +3293,9 @@ ex1:
 - Si je finis la soupe, j'aurai un dessert.
   es: Si acabo la sopa, tendré postre.
   it: Se finisco la zuppa, avrò un dolce.
-- Je te lirai une histoire ce soir.
-  es: Te leeré un cuento esta noche.
-  it: Ti leggerò una storia stasera.
+- Je te lirai un livre demain.
+  es: Te leeré un libro mañana.
+  it: Ti leggerò un libro domani.
 - Tu te couches à neuf heures ?
   es: ¿Te acuestas a las nueve?
   it: Vai a letto alle nove?
@@ -3310,9 +3310,9 @@ ex2:
 - Si tu [finis] ton pain, tu auras du fromage.
   es: Si te acabas el pan, tendrás queso.
   it: Se finisci il pane, avrai del formaggio.
-- Je [lirai] un livre ce soir.
-  es: Leeré un libro esta noche.
-  it: Leggerò un libro stasera.
+- Elle [lira] une histoire à Paul.
+  es: Ella leerá un cuento a Paul.
+  it: Leggerà una storia a Paul.
 - Si tu viens, je [serai] là.
   es: Si vienes, estaré allí.
   it: Se vieni, sarò lì.
@@ -3350,14 +3350,14 @@ dialogue:
   it: Quando è tornata francese nel 1918, la città era stata tedesca per quarantasette anni.
   pron.it: … rëdëv*nü* …
 - C'est pour cela que beaucoup de villages ont des noms allemands.
-  es: Por eso muchos pueblos tienen nombres alemanes.
+  es: Por eso (es por eso que) muchos pueblos tienen nombres alemanes.
   pron.es: … së*la* … vi*la‣ž* … noⁿ al*maⁿ*
   it: È per questo che molti paesi hanno nomi tedeschi.
   pron.it: … së*la* … vi*la‣ž* … noⁿ al*maⁿ*
 - La cathédrale est en grès rose.
-  es: La catedral es de arenisca rosa.
+  es: La catedral es de arenisca rosa (es en arenisca rosa).
   pron.es: … kate*dral* … grè ro‣z
-  it: La cattedrale è di arenaria rosa.
+  it: La cattedrale è di arenaria rosa (est en grès rose: è in arenaria rosa).
   pron.it: … kate*dral* … grè ro‣z
 - Sa flèche a été achevée en 1439.
   es: Su aguja se terminó en 1439.
@@ -3370,9 +3370,9 @@ dialogue:
   it: La Petite France è un quartiere di cui si parla molto, con i suoi canali.
   pron.it: … ka*no*
 - Le Parlement européen siège à Strasbourg.
-  es: El Parlamento Europeo tiene su sede en Estrasburgo.
+  es: El Parlamento Europeo tiene su sede (se sienta) en Estrasburgo.
   pron.es: … parlë*maⁿ* ørope*èⁿ* syè‣ž …
-  it: Il Parlamento europeo ha sede a Strasburgo.
+  it: Il Parlamento europeo ha sede (siège: siede) a Strasburgo.
   pron.it: … parlë*maⁿ* ørope*èⁿ* syè‣ž …
 - Le marché de Noël attire beaucoup de monde ; on dit que c'est l'un des plus anciens d'Europe.
   es: El mercado de Navidad atrae a mucha gente; se dice que es uno de los más antiguos de Europa.
@@ -3437,15 +3437,15 @@ ex2:
 - La ville a [été] allemande.
   es: La ciudad ha sido alemana.
   it: La città è stata tedesca.
-- La cathédrale [est] en grès rose.
-  es: La catedral es de arenisca rosa.
-  it: La cattedrale è di arenaria rosa.
+- Le pont [est] très vieux.
+  es: El puente es muy viejo.
+  it: Il ponte è molto vecchio.
 - Il y a des [ponts] sur le canal.
   es: Hay puentes sobre el canal.
   it: Ci sono ponti sul canale.
-- On [mange] de la choucroute.
-  es: Se come chucrut.
-  it: Si mangiano crauti.
+- On [mange] du pain et du fromage.
+  es: Se come pan y queso.
+  it: Si mangiano pane e formaggio.
 - Le Parlement [siège] à Strasbourg.
   es: El Parlamento tiene su sede en Estrasburgo.
   it: Il Parlamento ha sede a Strasburgo.
@@ -3483,7 +3483,7 @@ dialogue:
   it: Tutte quelle che ho mangiato, una per una.
   pron.it: … maⁿ*že* …
 - Alors. Vous en avez mangé combien ?
-  es: Vale. ¿Cuántas ha comido?
+  es: Vale. ¿Cuántas ha comido (¿usted de ellas ha comido cuántas?)?
   it: Allora. Quante ne ha mangiate?
 - Six.
   es: Seis.
@@ -3502,9 +3502,9 @@ dialogue:
   es: ¿Y ahora está segura? [es segura]
   it: E ora è sicura?
 - Oui, tout à fait. Dans tous les cas, elles sont farineuses.
-  es: Sí, del todo. En cualquier caso, son harinosas.
+  es: Sí, del todo. En cualquier caso (en todos los casos), son harinosas.
   pron.es: … ka …
-  it: Sì, del tutto. In ogni caso sono farinose.
+  it: Sì, del tutto. In ogni caso (dans tous les cas: in tutti i casi) sono farinose.
   pron.it: … ka …
 - Bon. Et les autres ?
   es: Vale. ¿Y las demás?
@@ -3515,7 +3515,7 @@ dialogue:
   it: Le altre le ho riportate stamattina.
   pron.it: … rapOr*te* …
 - Il y en a deux, ici, sur le comptoir.
-  es: Hay dos, aquí, en el mostrador.
+  es: Hay dos (hay de ellos dos), aquí, en el mostrador.
   pron.es: … koⁿ*tua‣r*
   it: Ce ne sono due, qui, sul banco.
   pron.it: … koⁿ*tua‣r*
@@ -3552,9 +3552,9 @@ ex1:
 - Vous avez continué, madame ?
   es: ¿Ha seguido, señora?
   it: Ha continuato, signora?
-- Il y en a six sur la table.
-  es: Hay seis sobre la mesa.
-  it: Ce ne sono sei sul tavolo.
+- Il y en a dix dans le sac.
+  es: Hay diez en la bolsa.
+  it: Ce ne sono dieci nella borsa.
 - Les deux pommes que j'ai rapportées.
   es: Las dos manzanas que he devuelto.
   it: Le due mele che ho riportato.
@@ -3569,12 +3569,12 @@ ex2:
 - Les pommes que vous m'avez [vendues] sont là.
   es: Las manzanas que me vendió están ahí.
   it: Le mele che mi ha venduto sono lì.
-- Je les ai [goûtées].
-  es: Las he probado.
-  it: Le ho assaggiate.
-- J'en ai [mangé] six.
-  es: Me he comido seis.
-  it: Ne ho mangiato sei.
+- Tu les as [goûtées] hier ?
+  es: ¿Las has probado ayer?
+  it: Le hai assaggiate ieri?
+- Il en a [mangé] trois.
+  es: Se ha comido tres.
+  it: Ne ha mangiato tre.
 - Je suis [sûre].
   es: Estoy segura.
   it: Sono sicura.

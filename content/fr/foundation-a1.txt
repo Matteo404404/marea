@@ -195,12 +195,12 @@ ex2:
 - Je [m'appelle] Claire.
   es: Me llamo Claire.
   it: Mi chiamo Claire.
-- Vous [êtes] espagnol ?
-  es: ¿Es usted español?
-  it: Lei è spagnolo?
-- Oui, je [suis] de Madrid.
-  es: Sí, soy de Madrid.
-  it: Sì, sono di Madrid.
+- Claire, vous [êtes] de Lyon ?
+  es: Claire, ¿es usted de Lyon?
+  it: Claire, Lei è di Lione?
+- Je [suis] de Lyon. Et vous ?
+  es: Soy de Lyon. ¿Y usted?
+  it: Sono di Lione. E Lei?
 - Je suis [française].
   es: Soy francesa.
   it: Sono francese (lo dice una donna).
@@ -222,7 +222,7 @@ title.it: Come va?
 voices: m f m f m
 dialogue:
 - Bonjour, madame Morel ! Ça va ?
-  es: ¡Buenos días, señora Morel! ¿Qué tal?
+  es: ¡Buenos días, señora Morel! ¿Qué tal (¿eso va?)?
   pron.es: boⁿ*žu‣r*, ma*dam* mo*rèl*! sa va?
   it: Buongiorno, signora Morel! Come va?
   pron.it: boⁿ*žu‣r*, ma*dam* mo*rèl*! sa va?
@@ -237,9 +237,9 @@ dialogue:
   it: Non c'è male. Sono un po' stanco.
   pron.it: pa mal. žë süi œⁿ pø fati*ghe*.
 - C'est beaucoup de travail ?
-  es: ¿Es mucho trabajo?
+  es: ¿Es mucho trabajo (es mucho de trabajo)?
   pron.es: sè bo*ku* dë tra*vay*?
-  it: C'è molto lavoro?
+  it: C'è molto lavoro (è molto di lavoro)?
   pron.it: sè bo*ku* dë tra*vay*?
 - Oui, beaucoup.
   es: Sí, mucho.
@@ -296,18 +296,18 @@ ex2:
 - Je [suis] un peu fatigué.
   es: Estoy un poco cansado.
   it: Sono un po' stanco (lo dice un uomo).
-- [C'est] beaucoup de travail ?
-  es: ¿Es mucho trabajo?
-  it: C'è molto lavoro?
+- Oui, [c'est] beaucoup de travail.
+  es: Sí, es mucho trabajo.
+  it: Sì, c'è molto lavoro.
 - Oui, [beaucoup].
   es: Sí, mucho.
   it: Sì, molto.
 - Et [vous] ?
   es: ¿Y usted?
   it: E Lei?
-- Ça [va] bien, merci.
-  es: Bien, gracias.
-  it: Va bene, grazie.
+- Je suis [fatigué], madame.
+  es: Estoy cansado, señora.
+  it: Sono stanco, signora (lo dice un uomo).
 
 culture.es:
 En Francia, entre vecinos que se cruzan cada día en la escalera, se suele usar vous con madame o monsieur y el apellido. El tuteo llega cuando uno de los dos lo propone, y hasta entonces el usted no es una señal de distancia.
@@ -353,7 +353,7 @@ dialogue:
 - De rien.
   es: De nada.
   pron.es: dë ri*èⁿ*.
-  it: Prego.
+  it: Prego (di niente).
   pron.it: dë ri*èⁿ*.
 
 sounds.es:
@@ -407,15 +407,15 @@ ex2:
 - [Pardon], monsieur.
   es: Perdone, señor.
   it: Scusi, signore.
-- Où [est] la gare ?
-  es: ¿Dónde está la estación?
-  it: Dov'è la stazione?
+- La gare [est] à Lyon.
+  es: La estación está en Lyon.
+  it: La stazione è a Lione.
 - C'est [là-bas].
   es: Está allí.
   it: È laggiù.
-- Ce n'est [pas] loin.
-  es: No está lejos.
-  it: Non è lontano.
+- Ce n'est [pas] à droite.
+  es: No está a la derecha.
+  it: Non è a destra.
 - [Merci] beaucoup !
   es: ¡Muchas gracias!
   it: Grazie tante!
@@ -452,9 +452,9 @@ dialogue:
   it: Abito a Madrid. Ma quest'anno lavoro qui.
   pron.it: ža*bit* a ma*drid*. mè sèt a*ne*, žë tra*vay* i*ssi*.
 - Vous aimez la France ?
-  es: ¿Le gusta Francia?
+  es: ¿Le gusta Francia (¿ama usted Francia?)?
   pron.es: vuz‿è*me* la fraⁿs?
-  it: Le piace la Francia?
+  it: Le piace la Francia (amate la Francia)?
   pron.it: vuz‿è*me* la fraⁿs?
 - Oui, beaucoup. Mais c'est cher.
   es: Sí, mucho. Pero es caro.
@@ -513,15 +513,15 @@ ex1:
   it: Parigi è cara.
 
 ex2:
-- J'[habite] à Madrid.
-  es: Vivo en Madrid.
-  it: Abito a Madrid.
-- Vous [habitez] à Paris ?
-  es: ¿Vive usted en París?
-  it: Lei abita a Parigi?
-- Je [travaille] ici.
-  es: Trabajo aquí.
-  it: Lavoro qui.
+- Claire [habite] à Lyon.
+  es: Claire vive en Lyon.
+  it: Claire abita a Lione.
+- Vous [habitez] à Madrid ?
+  es: ¿Vive usted en Madrid?
+  it: Lei abita a Madrid?
+- Je [travaille] à Paris.
+  es: Trabajo en París.
+  it: Lavoro a Parigi.
 - Vous [aimez] la France ?
   es: ¿Le gusta Francia?
   it: Le piace la Francia?
@@ -551,9 +551,9 @@ dialogue:
   it: Buongiorno! Una baguette, per favore.
   pron.it: boⁿ*žu‣r*! ün ba*ghèt*, sil vu plè.
 - Voilà. Et avec ça ?
-  es: Aquí tiene. ¿Algo más?
+  es: Aquí tiene. ¿Algo más (¿y con eso?)?
   pron.es: vua*la*. e a*vèk* sa?
-  it: Ecco. Altro?
+  it: Ecco. Altro (e con questo)?
   pron.it: vua*la*. e a*vèk* sa?
 - Des croissants. Et du pain de campagne.
   es: Cruasanes. Y pan de campo (pan de pueblo).
@@ -576,9 +576,9 @@ dialogue:
   it: Anche dei dolci?
   pron.it: de ga*to*, o*ssi*?
 - Ah non, pas de gâteaux : je suis au régime.
-  es: Ay, no, nada de pasteles: estoy a dieta.
+  es: Ay, no, nada de pasteles: estoy a dieta (estoy al régimen).
   pron.es: a noⁿ, pa dë ga*to*: žë süi o re*žim*.
-  it: Ah no, niente dolci: sono a dieta.
+  it: Ah no, niente dolci: sono a dieta (sono al regime).
   pron.it: a noⁿ, pa dë ga*to*: žë süi o re*žim*.
 
 sounds.es:
@@ -633,15 +633,15 @@ ex2:
 - Des [croissants] et du pain.
   es: Cruasanes y pan.
   it: Dei croissant e del pane.
-- Et de la [confiture] ?
-  es: ¿Y mermelada?
-  it: E della marmellata?
-- Des gâteaux, [aussi] ?
-  es: ¿Pasteles también?
-  it: Anche dei dolci?
-- Je suis au [régime].
-  es: Estoy a dieta.
-  it: Sono a dieta.
+- Du pain et de la [confiture], s'il vous plaît.
+  es: Pan y mermelada, por favor.
+  it: Del pane e della marmellata, per favore.
+- Du pain, [aussi] ?
+  es: ¿Pan también?
+  it: Anche del pane?
+- Ah non, pas de [croissants] !
+  es: ¡Ay, no, nada de cruasanes!
+  it: Ah no, niente croissant!
 
 culture.es:
 La baguette es un pan largo y fino, de corteza crujiente y miga blanda. El oficio de hacerla a mano figura en la lista del patrimonio cultural inmaterial de la UNESCO.
@@ -937,7 +937,7 @@ dialogue:
   it: Per una persona?
   pron.it: pu‣r ün pèr*sOn*?
 - Oui. Il y a une salle de bains ?
-  es: Sí. ¿Hay cuarto de baño?
+  es: Sí. ¿Hay cuarto de baño (¿ahí tiene un cuarto de baño?)?
   pron.es: ui. il ya ün sal dë bèⁿ?
   it: Sì. C'è un bagno?
   pron.it: ui. il ya ün sal dë bèⁿ?
@@ -952,7 +952,7 @@ dialogue:
   it: Con vista su Parigi?
   pron.it: sü‣r pa*ri*?
 - Sur le toit.
-  es: Con vistas al tejado.
+  es: Con vistas al tejado (sobre el tejado).
   pron.es: sü‣r lë tua.
   it: Con vista sul tetto.
   pron.it: sü‣r lë tua.
@@ -1020,9 +1020,9 @@ ex2:
 - La chambre est [belle].
   es: La habitación es bonita.
   it: La camera è bella.
-- Je [la] prends.
-  es: La tomo.
-  it: La prendo.
+- Une chambre ? Je [la] prends pour ce soir.
+  es: ¿Una habitación? La tomo para esta noche.
+  it: Una camera? La prendo per stasera.
 
 culture.es:
 Montmartre es un barrio alto del norte de París, con una colina y calles empinadas. En lo alto está la basílica del Sacré-Cœur, y en la plaza du Tertre pintan desde hace mucho tiempo artistas que venden sus cuadros a los turistas.
@@ -1051,9 +1051,9 @@ dialogue:
   it: Sono in ufficio. Lavoro.
   pron.it: žë süi o bü*ro*. žë tra*vay*.
 - Tu travailles ? Il est neuf heures du soir !
-  es: ¿Trabajas? ¡Son las nueve de la noche!
+  es: ¿Trabajas? ¡Son las nueve de la noche (es nueve horas de la noche)!
   pron.es: tü tra*vay*? il è nœv‿œ‣r dü sua‣r!
-  it: Lavori? Sono le nove di sera!
+  it: Lavori? Sono le nove di sera (è nove ore di sera)!
   pron.it: tü tra*vay*? il è nœv‿œ‣r dü sua‣r!
 - J'ai beaucoup de travail.
   es: Tengo mucho trabajo.
@@ -1071,9 +1071,9 @@ dialogue:
   it: È la radio.
   pron.it: sè la ra*dyo*.
 - La radio ? On entend des verres et de la musique...
-  es: ¿La radio? Se oyen vasos y música...
+  es: ¿La radio? Se oyen (uno oye) vasos y música...
   pron.es: la ra*dyo*? oⁿ‿aⁿ*taⁿ* de vè‣r e dë la mü*zik*...
-  it: La radio? Si sentono dei bicchieri e della musica...
+  it: La radio? Si sentono (uno sente) dei bicchieri e della musica...
   pron.it: la ra*dyo*? oⁿ‿aⁿ*taⁿ* de vè‣r e dë la mü*zik*...
 
 sounds.es:
@@ -1122,21 +1122,21 @@ ex1:
   it: C'è del rumore.
 
 ex2:
-- Tu [es] où ?
-  es: ¿Dónde estás?
-  it: Dove sei?
-- Je [suis] au bureau.
-  es: Estoy en la oficina.
-  it: Sono in ufficio.
+- Tu [es] où, ce soir ?
+  es: ¿Dónde estás esta noche?
+  it: Dove sei stasera?
+- Je [suis] au bureau, ce soir.
+  es: Estoy en la oficina esta noche.
+  it: Sono in ufficio stasera.
 - Tu [travailles] beaucoup.
   es: Trabajas mucho.
   it: Lavori molto.
 - Il est [neuf] heures.
   es: Son las nueve.
   it: Sono le nove.
-- J'ai beaucoup [de] travail.
-  es: Tengo mucho trabajo.
-  it: Ho molto lavoro.
+- Il y a beaucoup [de] bruit.
+  es: Hay mucho ruido.
+  it: C'è molto rumore.
 
 culture.es:
 En Francia, tú se usa con amigos y familia; vous, con desconocidos, dependientes, personas mayores y, a menudo, compañeros de trabajo. El paso al tú lo propone uno de los dos, y a veces se oye: on se tutoie ? (¿nos tuteamos?).
@@ -1155,7 +1155,7 @@ title.it: È mio fratello
 voices: f m f m f m
 dialogue:
 - C'est qui, le grand monsieur ?
-  es: ¿Quién es el señor alto?
+  es: ¿Quién es (¿es quién?) el señor alto?
   pron.es: sè ki, lë graⁿ më*syø*?
   it: Chi è il signore alto?
   pron.it: sè ki, lë graⁿ më*ssyø*?
@@ -1180,9 +1180,9 @@ dialogue:
   it: E il cagnolino?
   pron.it: e lë pë*ti* sciyèⁿ?
 - Le chien ? Il n'est pas à nous... Il aime le gâteau.
-  es: ¿El perro? No es nuestro... Le gusta el pastel.
+  es: ¿El perro? No es nuestro (no es a nosotros)... Le gusta el pastel (él ama el pastel).
   pron.es: lë shyèⁿ? il nè paz‿a nu... il èm lë ga*to*.
-  it: Il cane? Non è nostro... Gli piace la torta.
+  it: Il cane? Non è nostro (non è a noi)... Gli piace la torta (ama la torta).
   pron.it: lë sciyèⁿ? il nè paz‿a nu... il èm lë ga*to*.
 
 sounds.es:
@@ -1231,9 +1231,9 @@ ex1:
   it: Gli piace il caffè.
 
 ex2:
-- Ce sont [mes] enfants.
-  es: Son mis hijos.
-  it: Sono i miei figli.
+- Ce sont [mes] chiens, là-bas.
+  es: Son mis perros, allí.
+  it: Sono i miei cani, laggiù.
 - C'est [mon] chien ?
   es: ¿Es mi perro?
   it: È il mio cane?
@@ -1264,9 +1264,9 @@ title.it: A che ora mangiamo?
 voices: f m f m f m
 dialogue:
 - On mange à quelle heure ?
-  es: ¿A qué hora comemos?
+  es: ¿A qué hora comemos (uno come a qué hora)?
   pron.es: oⁿ maⁿž a kèl œ‣r?
-  it: A che ora mangiamo?
+  it: A che ora mangiamo (si mangia a che ora)?
   pron.it: oⁿ maⁿž a kèl œ‣r?
 - À une heure.
   es: A la una.
@@ -1284,9 +1284,9 @@ dialogue:
   it: Hai sempre fame.
   pron.it: tü a tu*žu‣r* fèⁿ.
 - Qu'est-ce qu'on mange ?
-  es: ¿Qué comemos?
+  es: ¿Qué comemos (¿qué es lo que uno come?)?
   pron.es: kès koⁿ maⁿž?
-  it: Che mangiamo?
+  it: Che mangiamo (che cos'è che si mangia)?
   pron.it: kès koⁿ maⁿž?
 - Du poulet et des frites. Et pour le dessert, tu laves la vaisselle.
   es: Pollo y patatas fritas. Y de postre, lavas los platos.
@@ -1340,9 +1340,9 @@ ex1:
   it: C'è del pollo?
 
 ex2:
-- On [mange] à une heure.
-  es: Comemos a la una.
-  it: Mangiamo all'una.
+- Je [mange] du poulet à une heure.
+  es: Como pollo a la una.
+  it: Mangio del pollo all'una.
 - Ce soir, on [mange] des frites.
   es: Esta noche comemos patatas fritas.
   it: Stasera mangiamo delle patatine fritte.
@@ -1399,9 +1399,9 @@ dialogue:
   it: Due uova.
   pron.it: døz‿ø.
 - Et de la farine ?
-  es: ¿Y harina?
+  es: ¿Y harina (¿y de la harina?)?
   pron.es: e dë la fa*rin*?
-  it: E farina?
+  it: E farina (e della farina)?
   pron.it: e dë la fa*rin*?
 - Un peu. Bon, pas de crêpes ce soir.
   es: Un poco. Bueno, esta noche no hay crepes.
@@ -1414,9 +1414,9 @@ dialogue:
   it: Ma sì! Vado al supermercato...
   pron.it: mè si! žë vè o süpèrmar*sce*...
 - Tu as de l'argent ?
-  es: ¿Tienes dinero?
+  es: ¿Tienes dinero (¿tienes del dinero?)?
   pron.es: tü a dë lar*žaⁿ*?
-  it: Hai dei soldi?
+  it: Hai dei soldi (hai dell'argento)?
   pron.it: tü a dë lar*žaⁿ*?
 
 sounds.es:
@@ -1474,12 +1474,12 @@ ex2:
 - Des crêpes [pour] ce soir.
   es: Crêpes para esta noche.
   it: Crêpe per stasera.
-- Je [vais] au supermarché.
-  es: Voy al supermercado.
-  it: Vado al supermercato.
-- Tu [as] de l'argent ?
-  es: ¿Tienes dinero?
-  it: Hai dei soldi?
+- Je [vais] à la gare, ce soir.
+  es: Voy a la estación esta noche.
+  it: Vado alla stazione stasera.
+- Tu [as] du pain ?
+  es: ¿Tienes pan?
+  it: Hai del pane?
 
 culture.es:
 El 2 de febrero es la Chandeleur, el día de las crêpes en Francia, y muchas familias las hacen en casa. Se dice que dar la vuelta a la crêpe con una moneda en la mano trae suerte.
@@ -1498,9 +1498,9 @@ title.it: È un buon ristorante
 voices: f m f m f m f m
 dialogue:
 - Tu connais le restaurant en face ?
-  es: ¿Conoces el restaurante de enfrente?
+  es: ¿Conoces el restaurante de enfrente (en cara)?
   pron.es: tü kO*nè* lë rèsto*raⁿ* aⁿ fas?
-  it: Conosci il ristorante di fronte?
+  it: Conosci il ristorante di fronte (in faccia)?
   pron.it: tü kO*nè* lë rèsto*raⁿ* aⁿ fas?
 - Oui, c'est un bon restaurant.
   es: Sí, es un buen restaurante.
@@ -1595,12 +1595,12 @@ ex2:
 - Tu [connais] la gare ?
   es: ¿Conoces la estación?
   it: Conosci la stazione?
-- Il est [assez] cher.
-  es: Es bastante caro.
-  it: È abbastanza caro.
-- La cuisine est [japonaise].
-  es: La cocina es japonesa.
-  it: La cucina è giapponese.
+- Le restaurant est [assez] cher.
+  es: El restaurante es bastante caro.
+  it: Il ristorante è abbastanza caro.
+- Le chef est [japonais].
+  es: El jefe de cocina es japonés.
+  it: Lo chef è giapponese.
 
 culture.es:
 A mediodía, muchos restaurantes franceses ofrecen una formule o un menu du jour: un menú fijo a precio fijo, con entrée y plat, o con plat y dessert. Suele ser una manera sencilla de comer bien a buen precio.
@@ -1662,10 +1662,10 @@ dialogue:
   it: No, per mio fratello.
   pron.it: noⁿ, pu‣r moⁿ frè‣r.
 - Il est au régime ?
-  es: ¿Está a dieta?
+  es: ¿Está a dieta (está al régimen)?
   pron.es: il èt‿o re*žim*?
   refs: 6 13
-  it: È a dieta?
+  it: È a dieta (è al regime)?
   pron.it: il èt‿o re*žim*?
 - Oui, il est au régime.
   es: Sí, está a dieta.
@@ -1858,14 +1858,14 @@ title.it: Pronto?
 voices: f m f m f m f m f
 dialogue:
 - Allô ? Bonjour, je voudrais parler à monsieur Durand.
-  es: ¿Diga? Buenos días, quisiera hablar con el señor Durand.
+  es: ¿Diga? Buenos días, quisiera hablar con el señor Durand (hablar a).
   pron.es: a*lo*? boⁿ*žu‣r*, žë vu*drè* par*le* a më*syø* dü*raⁿ*.
-  it: Pronto? Buongiorno, vorrei parlare con il signor Durand.
+  it: Pronto? Buongiorno, vorrei parlare con il signor Durand (parlare a).
   pron.it: a*lo*? boⁿ*žu‣r*, žë vu*drè* par*le* a më*ssyø* dü*raⁿ*.
 - Il n'est pas là. C'est de la part de qui ?
-  es: No está. ¿De parte de quién?
+  es: No está (él no está ahí). ¿De parte de quién (¿es de la parte de quién?)?
   pron.es: il nè pa la. sè dë la pa‣r dë ki?
-  it: Non c'è. Da parte di chi?
+  it: Non c'è (non è là). Da parte di chi (è da parte di chi)?
   pron.it: il nè pa la. sè dë la pa‣r dë ki?
 - Ah bon. De madame Roux. Il rentre à quelle heure ?
   es: Ah, vale (ah, bueno). De la señora Roux. ¿A qué hora vuelve a casa?
@@ -1934,15 +1934,15 @@ notes.it:
 8. Le plombier: «l'idraulico». È maschile, quindi vuole le. Alors vuol dire «allora», e rappeler è «richiamare»: il prefisso re- indica che l'azione si ripete, come il ri- di «richiamare».
 
 ex1:
-- Je voudrais parler à madame Roux.
-  es: Quisiera hablar con la señora Roux.
-  it: Vorrei parlare con la signora Roux.
+- Je voudrais un café, s'il vous plaît.
+  es: Quisiera un café, por favor.
+  it: Vorrei un caffè, per favore.
 - Il rentre demain, monsieur ?
   es: ¿Vuelve mañana, señor?
   it: Rientra domani, signore?
-- Je ne sais pas, madame.
-  es: No lo sé, señora.
-  it: Non lo so, signora.
+- Je ne sais pas où est la gare.
+  es: No sé dónde está la estación.
+  it: Non so dov'è la stazione.
 - Vous êtes le plombier ?
   es: ¿Es usted el fontanero?
   it: Lei è l'idraulico?
@@ -1954,18 +1954,18 @@ ex2:
 - Je [voudrais] parler à monsieur Durand.
   es: Quisiera hablar con el señor Durand.
   it: Vorrei parlare con il signor Durand.
-- Il n'est [pas] là.
-  es: No está.
-  it: Non c'è.
+- Madame Roux n'est [pas] au bureau.
+  es: La señora Roux no está en la oficina.
+  it: La signora Roux non è in ufficio.
 - C'est de la [part] de qui ?
   es: ¿De parte de quién?
   it: Da parte di chi?
 - Je [rappelle] demain.
   es: Vuelvo a llamar mañana.
   it: Richiamo domani.
-- Je ne [sais] pas.
-  es: No lo sé.
-  it: Non lo so.
+- Je ne [sais] pas où il travaille.
+  es: No sé dónde trabaja.
+  it: Non so dove lavora.
 
 culture.es:
 Al teléfono, los números franceses se dicen por parejas de cifras, no una a una. Los móviles empiezan siempre por 06 o 07, y los teléfonos de casa empiezan por otras cifras.
@@ -2034,12 +2034,12 @@ dialogue:
   it: Sì, molto pulito, e non è caro.
   pron.it: ui, trè prOpr(ë), e il nè pa scè‣r.
 - Et il arrive à l'heure ?
-  es: ¿Y llega a tiempo?
+  es: ¿Y llega a tiempo (a la hora)?
   pron.es: e il a*ri‣v* a lœ‣r?
-  it: E arriva in orario?
+  it: E arriva in orario (all'ora)?
   pron.it: e il a*ri‣v* a lœ‣r?
 - Je ne sais pas : il n'arrive jamais.
-  es: No lo sé: nunca llega.
+  es: No lo sé: nunca llega (no llega jamás).
   pron.es: žë në sè pa: il na*ri‣v* ža*mè*.
   it: Non lo so: non arriva mai.
   pron.it: žë në sè pa: il na*ri‣v* ža*mè*.
@@ -2073,18 +2073,18 @@ notes.it:
 8. Je ne sais pas : il n'arrive jamais: «non lo so: non arriva mai». Ne ... jamais va attorno al verbo, come ne ... pas nella lezione 4, e in italiano il non ... mai è lo stesso schema. La forma completa di ne ... jamais arriva nella lezione 38.
 
 ex1:
-- Il arrive à l'heure, monsieur ?
-  es: ¿Llega a tiempo, señor?
-  it: Arriva in orario, signore?
+- Le bus arrive à quelle heure, madame ?
+  es: ¿A qué hora llega el autobús, señora?
+  it: A che ora arriva l'autobus, signora?
 - Vous prenez un café ?
   es: ¿Toma usted un café?
   it: Prende un caffè?
 - Le bus passe à la gare, madame ?
   es: ¿El autobús pasa por la estación, señora?
   it: L'autobus passa dalla stazione, signora?
-- Vous attendez le bus, monsieur ?
-  es: ¿Espera usted el autobús, señor?
-  it: Aspetta l'autobus, signore?
+- Je prends le bus à la gare.
+  es: Cojo el autobús en la estación.
+  it: Prendo l'autobus alla stazione.
 - Je suis là depuis une heure.
   es: Llevo una hora aquí.
   it: Sono qui da un'ora.
@@ -2093,12 +2093,12 @@ ex2:
 - Vous [attendez] le bus.
   es: Usted espera el autobús.
   it: Aspetta l'autobus.
-- Il [passe] toutes les dix minutes.
-  es: Pasa cada diez minutos.
-  it: Passa ogni dieci minuti.
-- Il n'arrive [jamais] à l'heure.
-  es: Nunca llega a tiempo.
-  it: Non arriva mai in orario.
+- Le bus [passe] à côté de l'école.
+  es: El autobús pasa al lado del colegio.
+  it: L'autobus passa accanto alla scuola.
+- Je ne [prends] jamais le bus.
+  es: Nunca cojo el autobús.
+  it: Non prendo mai l'autobus.
 - Vous [prenez] le bus ?
   es: ¿Coge usted el autobús?
   it: Prende l'autobus?
@@ -2123,9 +2123,9 @@ title.it: Cosa prendete?
 voices: m f m f m f m f m f
 dialogue:
 - Bonjour, bienvenue. Qu'est-ce que vous prenez ?
-  es: Buenos días, bienvenidos. ¿Qué van a tomar?
+  es: Buenos días, bienvenidos. ¿Qué van a tomar (¿qué es lo que toman?)?
   pron.es: boⁿ*žu‣r*, byèⁿv*nü*. kès kë vu prë*ne*?
-  it: Buongiorno, benvenuti. Cosa prendete?
+  it: Buongiorno, benvenuti. Cosa prendete (che cos'è che prendete)?
   pron.it: boⁿ*žu‣r*, byèⁿv*nü*. kès kë vu prë*ne*?
 - Je prends le plat du jour, s'il vous plaît.
   es: Yo tomo el plato del día (le plat du jour: el menú del día), por favor.
@@ -2211,23 +2211,23 @@ ex1:
 - Je ne prends pas de café, madame.
   es: No tomo café, señora.
   it: Non prendo caffè, signora.
-- Une carafe d'eau, s'il vous plaît.
-  es: Una jarra de agua, por favor.
-  it: Una caraffa d'acqua, per favore.
+- Une bière, s'il vous plaît.
+  es: Una cerveza, por favor.
+  it: Una birra, per favore.
 - Elle est grande, la chambre ?
   es: ¿Es grande la habitación?
   it: È grande, la camera?
 
 ex2:
-- Qu'est-ce que vous [prenez] ?
-  es: ¿Qué van a tomar?
-  it: Cosa prendete?
-- Je [prends] le plat du jour.
-  es: Tomo el plato del día.
-  it: Prendo il piatto del giorno.
-- Et comme [boisson] ?
-  es: ¿Y de bebida?
-  it: E da bere?
+- Qu'est-ce que tu [prends], Léa ?
+  es: ¿Qué tomas, Léa?
+  it: Cosa prendi, Léa?
+- Elle [prend] une carafe d'eau.
+  es: Ella toma una jarra de agua.
+  it: Prende una caraffa d'acqua.
+- Comme [boisson], je prends de l'eau.
+  es: De bebida, tomo agua.
+  it: Da bere, prendo dell'acqua.
 - Vous ne [prenez] rien ?
   es: ¿No toma usted nada?
   it: Non prende niente?
@@ -2252,9 +2252,9 @@ title.it: Andiamo al cinema?
 voices: f m f m f m f m f m
 dialogue:
 - On va au cinéma ce soir si tu es libre ?
-  es: ¿Vamos al cine esta noche si estás libre?
+  es: ¿Vamos (uno va) al cine esta noche si estás libre?
   pron.es: oⁿ va o sine*ma* së sua‣r si tü è libr(ë)?
-  it: Andiamo al cinema stasera se sei libero?
+  it: Andiamo (si va) al cinema stasera se sei libero?
   pron.it: oⁿ va o sine*ma* së sua‣r si tü è libr(ë)?
 - Désolé. Je ne peux pas. Je vais chez mes parents.
   es: Lo siento. No puedo (je ne peux pas: no puedo). Voy a casa de mis padres.
@@ -2287,9 +2287,9 @@ dialogue:
   it: E domenica, allora?
   pron.it: di*maⁿsc'*, a*lO‣r*?
 - Dimanche, je vais aux Puces avec ma mère.
-  es: El domingo voy al rastro con mi madre.
+  es: El domingo voy al rastro (a las Pulgas) con mi madre.
   pron.es: di*maⁿsh*, žë vè o püs a*vèk* ma mè‣r.
-  it: Domenica vado al mercato delle pulci con mia madre.
+  it: Domenica vado al mercato delle pulci (alle Pulci) con mia madre.
   pron.it: di*maⁿsc'*, žë vè o püs a*vèk* ma mè‣r.
 - Alors, tu vas au cinéma quand ?
   es: Entonces, ¿cuándo vas tú al cine?
@@ -2343,26 +2343,26 @@ ex1:
 - Il va à la piscine demain.
   es: Va a la piscina mañana.
   it: Domani va in piscina.
-- Mes parents vont au cinéma, monsieur ?
-  es: ¿Mis padres van al cine, señor?
-  it: I miei genitori vanno al cinema, signore?
+- Mes parents vont chez ma sœur.
+  es: Mis padres van a casa de mi hermana.
+  it: I miei genitori vanno a casa di mia sorella.
 
 ex2:
-- Je [vais] au marché, madame.
-  es: Voy al mercado, señora.
-  it: Vado al mercato, signora.
-- Tu [vas] au cinéma ?
-  es: ¿Vas al cine?
-  it: Vai al cinema?
+- Je [vais] à la piscine, madame.
+  es: Voy a la piscina, señora.
+  it: Vado in piscina, signora.
+- Tu [vas] à la piscine ?
+  es: ¿Vas a la piscina?
+  it: Vai in piscina?
 - Elle [va] chez sa mère.
   es: Ella va a casa de su madre.
   it: Va a casa di sua madre.
 - Mes parents [vont] à la piscine.
   es: Mis padres van a la piscina.
   it: I miei genitori vanno in piscina.
-- On [va] aux Puces.
-  es: Vamos al rastro.
-  it: Andiamo al mercato delle pulci.
+- On [va] au marché demain.
+  es: Vamos al mercado mañana.
+  it: Andiamo al mercato domani.
 
 culture.es:
 En muchos barrios de Francia, el marché se monta algunas mañanas a la semana, con puestos de fruta, verdura, queso y pan.
@@ -2406,9 +2406,9 @@ dialogue:
   it: Lei è qui per la prima volta? (pour la première fois: per la prima volta)
   pron.it: vuz‿è‣t i*ssi* pu‣r la prë*myè‣r* fua?
 - Oui, c'est la première fois. Je suis content, ici c'est calme.
-  es: Sí, es la primera vez. Estoy contento, aquí hay calma.
+  es: Sí, es la primera vez. Estoy contento, aquí hay calma (aquí es calma).
   pron.es: ui, sè la prë*myè‣r* fua. žë süi koⁿ*taⁿ*, i*si* sè kalm.
-  it: Sì, è la prima volta. Sono contento, qui c'è calma.
+  it: Sì, è la prima volta. Sono contento, qui c'è calma (qui è calma).
   pron.it: ui, sè la prë*myè‣r* fua. žë süi koⁿ*taⁿ*, i*ssi* sè kalm.
 - Vous savez nager, alors ?
   es: Entonces, ¿sabe usted nadar?
@@ -2436,9 +2436,9 @@ dialogue:
   it: E sa uscire dall'acqua?
   pron.it: e vu sa*ve* sOr*ti‣r* dë lo?
 - Ça, je ne sais pas. Vous êtes là pour ça.
-  es: Eso no lo sé. Para eso está usted aquí.
+  es: Eso no lo sé. Para eso está usted aquí (usted está ahí para eso).
   pron.es: sa, žë në sè pa. vuz‿è‣t la pu‣r sa.
-  it: Questo non lo so. Lei è qui per questo.
+  it: Questo non lo so. Lei è qui per questo (lei è là per questo).
   pron.it: sa, žë në sè pa. vuz‿è‣t la pu‣r sa.
 
 sounds.es:
@@ -2493,12 +2493,12 @@ ex2:
 - Vous [savez] où est la gare ?
   es: ¿Sabe usted dónde está la estación?
   it: Sa dov'è la stazione?
-- Ici, l'eau est très [profonde].
-  es: Aquí el agua es muy profunda.
-  it: Qui l'acqua è molto profonda.
-- Vous [êtes] là pour ça.
-  es: Usted está aquí para eso.
-  it: Lei è qui per questo.
+- Cette eau est [profonde], madame ?
+  es: ¿Esta agua es profunda, señora?
+  it: Quest'acqua è profonda, signora?
+- Vous [êtes] là pour nager ?
+  es: ¿Está usted aquí para nadar?
+  it: Lei è qui per nuotare?
 - Tu [sais] pourquoi ?
   es: ¿Sabes por qué?
   it: Sai perché?
@@ -2526,9 +2526,9 @@ title.it: Ho vent'anni
 voices: m f m f m f m f m f
 dialogue:
 - Joyeux anniversaire ! Tu as quel âge ?
-  es: ¡Feliz cumpleaños! ¿Cuántos años tienes?
+  es: ¡Feliz cumpleaños! ¿Cuántos años tienes (¿qué edad tienes?)?
   pron.es: žua*yø* anivèr*sè‣r*! tü a kèl a‣ž?
-  it: Buon compleanno! Quanti anni hai?
+  it: Buon compleanno! Quanti anni hai (che età hai)?
   pron.it: žua*yø* anivèr*sè‣r*! tü a kèl a‣ž?
 - Merci ! J'ai vingt ans.
   es: ¡Gracias! Tengo veinte años.
@@ -2536,9 +2536,9 @@ dialogue:
   it: Grazie! Ho vent'anni.
   pron.it: mèr*si*! že vèⁿt‿aⁿ.
 - Vingt ans ? Tu as de la chance.
-  es: ¿Veinte años? Tienes suerte.
+  es: ¿Veinte años? Tienes suerte (tienes de la suerte).
   pron.es: vèⁿt‿aⁿ? tü a dë la shaⁿs.
-  it: Vent'anni? Sei fortunata.
+  it: Vent'anni? Sei fortunata (hai della fortuna).
   pron.it: vèⁿt‿aⁿ? tü a dë la sciaⁿs.
 - Pourquoi ?
   es: ¿Por qué?
@@ -2546,14 +2546,14 @@ dialogue:
   it: Perché?
   pron.it: pur*kua*?
 - Moi, j'ai froid, j'ai sommeil, et j'ai mal aux pieds. Quelle soirée, je suis fatigué !
-  es: Yo tengo frío, tengo sueño y me duelen los pies. ¡Vaya noche, estoy cansado! (quelle soirée: qué velada)
+  es: Yo tengo frío, tengo sueño y me duelen los pies (tengo mal en los pies). ¡Vaya noche, estoy cansado! (quelle soirée: qué velada)
   pron.es: mua, že frua, že sO*mèy*, e že mal o pye. kèl sua*re*, žë süi fati*gue*!
-  it: Io ho freddo, ho sonno e mi fanno male i piedi. Che serata, sono stanco!
+  it: Io ho freddo, ho sonno e mi fanno male i piedi (ho male ai piedi). Che serata, sono stanco!
   pron.it: mua, že frua, že sO*mèy*, e že mal o pye. kèl sua*re*, žë süi fati*ghe*!
 - Alors, rentre à la maison !
-  es: ¡Pues vuelve a casa!
+  es: ¡Pues vuelve a casa (re-entra en la casa)!
   pron.es: a*lO‣r*, raⁿtr a la mè*zoⁿ*!
-  it: Allora, torna a casa!
+  it: Allora, torna a casa (rientra in casa)!
   pron.it: a*lO‣r*, raⁿtr a la mè*zoⁿ*!
 - Non, pas tout de suite. Je suis heureux, c'est ton anniversaire !
   es: No, ahora no (pas tout de suite: no enseguida). Estoy contento, ¡es tu cumpleaños!
@@ -2613,20 +2613,20 @@ ex1:
 - Il a froid, madame ?
   es: ¿Tiene frío, señora?
   it: Ha freddo, signora?
-- J'ai de la chance, monsieur.
-  es: Tengo suerte, señor.
-  it: Ho fortuna, signore.
-- Tu as raison, toi !
-  es: ¡Tú sí que tienes razón!
-  it: Hai ragione, tu!
+- J'ai faim, madame.
+  es: Tengo hambre, señora.
+  it: Ho fame, signora.
+- Ma mère a raison.
+  es: Mi madre tiene razón.
+  it: Mia madre ha ragione.
 - J'ai sommeil, madame.
   es: Tengo sueño, señora.
   it: Ho sonno, signora.
 
 ex2:
-- J'[ai] vingt ans.
-  es: Tengo veinte años.
-  it: Ho vent'anni.
+- Ma sœur [a] vingt ans.
+  es: Mi hermana tiene veinte años.
+  it: Mia sorella ha vent'anni.
 - Tu [as] froid ?
   es: ¿Tienes frío?
   it: Hai freddo?
@@ -2636,9 +2636,9 @@ ex2:
 - Vous avez [raison].
   es: Tiene usted razón.
   it: Ha ragione.
-- J'ai [de la] chance.
-  es: Tengo suerte.
-  it: Ho fortuna.
+- Mon frère a [de la] chance.
+  es: Mi hermano tiene suerte.
+  it: Mio fratello ha fortuna.
 
 culture.es:
 En Francia, el cumpleaños se celebra con una tarta y velas, y se canta Joyeux anniversaire, con la misma melodía que el cumpleaños feliz en español.
@@ -2658,7 +2658,7 @@ title.it: Ripasso
 voices: m f m f m f m f m f m f
 dialogue:
 - Bonsoir, madame. Vous attendez depuis une heure ?
-  es: Buenas noches, señora. ¿Lleva una hora esperando?
+  es: Buenas noches, señora. ¿Lleva una hora esperando (espera desde una hora)?
   pron.es: boⁿ*sua‣r*, ma*dam*. vuz‿ataⁿ*de* dë*püi* ün œ‣r?
   refs: 2 11 16
   it: Buonasera, signora. Aspetta da un'ora?
@@ -2694,10 +2694,10 @@ dialogue:
   it: Sì, ho freddo. Ma aspetto.
   pron.it: si, že frua. mè ža*taⁿ*.
 - Vous avez de la chance : le café est en face.
-  es: Tiene suerte: el café está enfrente.
+  es: Tiene suerte (tiene de la suerte): el café está enfrente.
   pron.es: vuz‿a*ve* dë la shaⁿs: lë ka*fe* èt‿aⁿ fas.
   refs: 1 13 20
-  it: Lei è fortunata: il bar è di fronte.
+  it: Lei è fortunata (ha della fortuna): il bar è di fronte.
   pron.it: vuz‿a*ve* dë la sciaⁿs: lë ka*fe* èt‿aⁿ fas.
 - Non, je ne vais pas au café.
   es: No, no voy al café.
@@ -2913,12 +2913,12 @@ dialogue:
   it: Quali? Queste?
   pron.it: le*kèl*? sèl*si*?
 - Non, celles-là, les noires. Je ne trouve pas les autres jolies.
-  es: No, esos, los negros (celles: femenino, como chaussures). No me parecen bonitos los otros.
+  es: No, esos, los negros (celles: femenino, como chaussures). No me parecen bonitos los otros (no encuentro bonitos los otros).
   pron.es: noⁿ, sèl*la*, le nua‣r. žë në tru‣v pa lez‿o‣tr(ë) žo*li*.
-  it: No, quelle là, le nere (celles: femminile, come chaussures). Le altre non mi sembrano belle.
+  it: No, quelle là, le nere (celles: femminile, come chaussures). Le altre non mi sembrano belle (non trovo belle le altre).
   pron.it: noⁿ, sèl*la*, le nua‣r. žë në tru‣v pa lez‿o‣tr(ë) žo*li*.
 - Quelle pointure ?
-  es: ¿Qué número calza?
+  es: ¿Qué número calza (¿qué punta?)?
   pron.es: kèl puèⁿ*tü‣r*?
   it: Che numero porta?
   pron.it: kèl puèⁿ*tü‣r*?
@@ -2943,7 +2943,7 @@ dialogue:
   it: E queste, in quaranta?
   pron.it: e sèl*si*, aⁿ ka*raⁿt*?
 - Celles-ci sont grandes... Je prends les deux.
-  es: Estos son grandes... Me llevo los dos.
+  es: Estos son grandes... Me llevo los dos (tomo los dos).
   pron.es: sèl*si* soⁿ graⁿd... žë praⁿ le dø.
   it: Queste sono grandi... Le prendo tutte e due.
   pron.it: sèl*si* soⁿ graⁿd... žë praⁿ le dø.
@@ -2991,9 +2991,9 @@ ex1:
 - Ces chaussures sont très jolies.
   es: Estos zapatos son muy bonitos.
   it: Queste scarpe sono molto belle.
-- Elles vous plaisent, madame ?
-  es: ¿Le gustan, señora?
-  it: Le piacciono, signora?
+- Ce croissant vous plaît, madame ?
+  es: ¿Le gusta este cruasán, señora?
+  it: Le piace questo croissant, signora?
 
 ex2:
 - [Ces] chaussures sont très jolies.
@@ -3002,15 +3002,15 @@ ex2:
 - Vous prenez [ce] café, madame ?
   es: ¿Toma este café, señora?
   it: Prende questo caffè, signora?
-- [Quelle] pointure ?
-  es: ¿Qué número calza?
-  it: Che numero porta?
-- Je prends les [deux].
-  es: Me llevo los dos.
-  it: Le prendo tutte e due.
-- Elles sont [petites], mais jolies.
-  es: Son pequeñas, pero bonitas.
-  it: Sono piccole, ma belle.
+- [Quelle] chambre, madame ?
+  es: ¿Qué habitación, señora?
+  it: Quale camera, signora?
+- Je prends ces [deux] croissants.
+  es: Me llevo estos dos cruasanes.
+  it: Prendo questi due croissant.
+- Ces chaussures sont [grandes], mais jolies.
+  es: Estos zapatos son grandes, pero bonitos.
+  it: Queste scarpe sono grandi, ma belle.
 
 culture.es:
 En Francia las tallas de zapato siguen la numeración europea, la misma que en España: un 39 es un 39 en París y en Madrid. Por eso, en una zapatería, basta con decir el número y probarse el par.
@@ -3044,9 +3044,9 @@ dialogue:
   it: È difficile?
   pron.it: sè difi*ssil*?
 - Non, c'est facile, même pour un enfant de cinq ans. Il faut juste savoir compter.
-  es: No, es fácil, incluso para un niño de cinco años. Hay que saber contar.
+  es: No, es fácil, incluso para un niño de cinco años. Hay que saber contar (hace falta solo saber contar).
   pron.es: noⁿ, sè fa*sil*, mè‣m pu‣r œⁿ‿aⁿ*faⁿ* dë sèⁿk aⁿ. il fo žüst sa*vua‣r* koⁿ*te*.
-  it: No, è facile, anche per un bambino di cinque anni. Basta saper contare.
+  it: No, è facile, anche per un bambino di cinque anni. Basta saper contare (bisogna solo saper contare).
   pron.it: noⁿ, sè fa*ssil*, mè‣m pu‣r œⁿ‿aⁿ*faⁿ* dë sèⁿk aⁿ. il fo žüst sa*vua‣r* koⁿ*te*.
 - Qui gagne ?
   es: ¿Quién gana?
@@ -3054,9 +3054,9 @@ dialogue:
   it: Chi vince?
   pron.it: ki gagn?
 - Lui. Toujours. Moi, je ne gagne pas du tout.
-  es: Él. Siempre. Yo no gano nunca.
+  es: Él. Siempre. Yo no gano nunca (no gano en absoluto).
   pron.es: lüi. tu*žu‣r*. mua, žë në gañ pa dü tu.
-  it: Lui. Sempre. Io non vinco mai.
+  it: Lui. Sempre. Io non vinco mai (non vinco per niente).
   pron.it: lüi. tu*žu‣r*. mua, žë në gagn pa dü tu.
 - Pourquoi ?
   es: ¿Por qué?
@@ -3106,9 +3106,9 @@ ex1:
 - C'est facile, madame.
   es: Es fácil, señora.
   it: È facile, signora.
-- Qui gagne, monsieur ?
-  es: ¿Quién gana, señor?
-  it: Chi vince, signore?
+- Qui compte les points, monsieur ?
+  es: ¿Quién cuenta los puntos, señor?
+  it: Chi conta i punti, signore?
 - Pourquoi ? Parce que c'est facile.
   es: ¿Por qué? Porque es fácil.
   it: Perché? Perché è facile.
@@ -3117,21 +3117,21 @@ ex1:
   it: Io conto i punti.
 
 ex2:
-- Tu [joues] aux cartes ?
-  es: ¿Juegas a las cartas?
-  it: Giochi a carte?
-- [Aux] cartes.
-  es: A las cartas.
-  it: A carte.
+- Vous [jouez] aux cartes, madame ?
+  es: ¿Juega usted a las cartas, señora?
+  it: Gioca a carte, signora?
+- Mon frère joue [aux] cartes le dimanche.
+  es: Mi hermano juega a las cartas los domingos.
+  it: Mio fratello gioca a carte la domenica.
 - C'est [facile] !
   es: ¡Es fácil!
   it: È facile!
 - [Parce que] c'est moi.
   es: Porque soy yo.
   it: Perché sono io.
-- Qui [gagne] ?
-  es: ¿Quién gana?
-  it: Chi vince?
+- Je ne [gagne] jamais, madame.
+  es: Nunca gano, señora.
+  it: Non vinco mai, signora.
 
 culture.es:
 La belote se juega con una baraja de 32 cartas, en las mesas de los cafés y en casa. La pétanque, con bolas de metal, se juega al aire libre, en las plazas y bajo los plátanos de los pueblos del sur. Las dos son juegos para pasar la tarde con los amigos, y para discutir los puntos.
@@ -3155,7 +3155,7 @@ dialogue:
   it: Visitiamo il Louvre domenica?
   pron.it: oⁿ vi*zit* lë lu‣vr(ë), di*maⁿsc'*?
 - Pourquoi pas ? On y va à pied ?
-  es: ¿Por qué no? ¿Vamos a pie?
+  es: ¿Por qué no? ¿Vamos a pie (¿se va allí a pie?)?
   pron.es: pur*kua* pa? oⁿ‿i va a pye?
   it: Perché no? Ci andiamo a piedi?
   pron.it: pur*kua* pa? oⁿ‿i va a pye?
@@ -3165,12 +3165,12 @@ dialogue:
   it: No, prendiamo la metropolitana. A piedi è lontano. Arriviamo stanchi.
   pron.it: noⁿ, oⁿ praⁿ lë me*tro*. a pye, sè luèⁿ. oⁿ‿a*ri‣v* fati*ghe*.
 - Il y a beaucoup de monde, le dimanche.
-  es: Hay mucha gente los domingos.
+  es: Hay mucha gente los domingos (hay mucho de mundo).
   pron.es: il ya bo*ku* dë moⁿd, lë di*maⁿsh*.
-  it: La domenica c'è molta gente.
+  it: La domenica c'è molta gente (c'è molto mondo).
   pron.it: il ya bo*ku* dë moⁿd, lë di*maⁿsc'*.
 - On y va tôt, alors.
-  es: Entonces vamos temprano.
+  es: Entonces vamos temprano (se va allí temprano).
   pron.es: oⁿ‿i va to, a*lO‣r*.
   it: Allora ci andiamo presto.
   pron.it: oⁿ‿i va to, a*lO‣r*.
@@ -3224,9 +3224,9 @@ notes.it:
 7. L'après-midi: «il pomeriggio», il tempo dopo pranzo. In italiano si dice «di pomeriggio» o «nel pomeriggio»; in francese non c'è preposizione: je dors l'après-midi, «dormo di pomeriggio».
 
 ex1:
-- On prend le métro, madame ?
-  es: ¿Cogemos el metro, señora?
-  it: Prendiamo la metropolitana, signora?
+- On prend le bus, madame ?
+  es: ¿Cogemos el autobús, señora?
+  it: Prendiamo l'autobus, signora?
 - Il y a beaucoup de monde ici.
   es: Aquí hay mucha gente.
   it: Qui c'è molta gente.
@@ -3241,21 +3241,21 @@ ex1:
   it: Visitiamo Parigi, signora?
 
 ex2:
-- On [visite] le Louvre.
-  es: Visitamos el Louvre.
-  it: Visitiamo il Louvre.
+- On [visite] Paris dimanche.
+  es: Visitamos París el domingo.
+  it: Visitiamo Parigi domenica.
 - On [prend] le bus.
   es: Cogemos el autobús.
   it: Prendiamo l'autobus.
-- Il y a [beaucoup] de monde.
-  es: Hay mucha gente.
-  it: C'è molta gente.
-- Moi, je [dors] le dimanche.
-  es: Yo duermo los domingos.
-  it: Io dormo la domenica.
-- On y [va] à pied.
-  es: Vamos a pie.
-  it: Ci andiamo a piedi.
+- Il y a [beaucoup] de monde à la gare.
+  es: Hay mucha gente en la estación.
+  it: C'è molta gente alla stazione.
+- Tu [dors] l'après-midi ?
+  es: ¿Duermes por la tarde?
+  it: Dormi di pomeriggio?
+- On [va] à pied à la gare.
+  es: Vamos a pie a la estación.
+  it: Andiamo a piedi alla stazione.
 
 culture.es:
 El Louvre fue palacio real antes de ser museo, y abrió como museo en 1793. Su pirámide de cristal, de 1989, es hoy la entrada principal para muchos visitantes.
@@ -3304,17 +3304,17 @@ dialogue:
   it: Mai. Lavoro qui.
   pron.it: ža*mè*. žë tra*vay* i*ssi*.
 - Et le dimanche, vous travaillez aussi ?
-  es: ¿Y los domingos también trabaja?
+  es: ¿Y los domingos también trabaja? (y el domingo, ¿usted trabaja también?)
   pron.es: e lë di*maⁿsh*, vu trava*ye* o*si*?
   it: E la domenica lavora anche Lei?
   pron.it: e lë di*maⁿsc'*, vu trava*ye* o*ssi*?
 - Non, le dimanche, je ne travaille pas. Je rentre chez moi.
-  es: No, los domingos no trabajo. Vuelvo a casa.
+  es: No, los domingos no trabajo. Vuelvo a casa (vuelvo en casa de mí).
   pron.es: noⁿ, lë di*maⁿsh*, žë në tra*vay* pa. žë raⁿtr(ë) she mua.
-  it: No, la domenica non lavoro. Torno a casa.
+  it: No, la domenica non lavoro. Torno a casa (rientro da me).
   pron.it: noⁿ, lë di*maⁿsc'*, žë në tra*vay* pa. žë raⁿtr(ë) sce mua.
 - Alors vous choisissez quoi ce soir ?
-  es: Entonces, ¿qué elige esta noche?
+  es: Entonces, ¿qué elige esta noche? (usted elige qué esta noche)
   pron.es: a*lO‣r* vu shuazi*se* kua së sua‣r?
   it: Allora, cosa sceglie stasera?
   pron.it: a*lO‣r* vu sciuazi*sse* kua së sua‣r?
@@ -3353,38 +3353,38 @@ notes.it:
 8. Un livre de cuisine: «un libro di cucina». Cuisine è «cucina», sia la stanza sia l'arte di cucinare, come nella lezione 13.
 
 ex1:
-- Vous finissez à neuf heures, monsieur ?
-  es: ¿Termina usted a las nueve, señor?
-  it: Finisce alle nove, signore?
-- Je choisis un bon livre, madame.
-  es: Elijo un buen libro, señora.
-  it: Scelgo un buon libro, signora.
-- Je travaille ici, monsieur.
-  es: Trabajo aquí, señor.
-  it: Lavoro qui, signore.
-- Après, je dors, madame.
-  es: Después duermo, señora.
-  it: Dopo dormo, signora.
-- Vous faites les courses, madame ?
-  es: ¿Hace usted la compra, señora?
-  it: Fa la spesa, signora?
+- Tu finis à neuf heures ce soir ?
+  es: ¿Terminas a las nueve esta noche?
+  it: Finisci alle nove stasera?
+- Je choisis un livre de cuisine.
+  es: Elijo un libro de cocina.
+  it: Scelgo un libro di cucina.
+- Je ne travaille jamais le dimanche.
+  es: No trabajo nunca los domingos.
+  it: Non lavoro mai la domenica.
+- Ce soir, je dors chez moi.
+  es: Esta noche duermo en casa.
+  it: Stasera dormo a casa mia.
+- Vous choisissez un bon livre de cuisine ?
+  es: ¿Elige un buen libro de cocina?
+  it: Sceglie un buon libro di cucina?
 
 ex2:
-- Vous [finissez] à quelle heure ?
-  es: ¿A qué hora termina usted?
-  it: A che ora finisce?
-- À vingt [heures].
-  es: A las veinte horas.
-  it: Alle venti (le otto di sera).
-- Vous ne [faites] jamais les courses ?
-  es: ¿No hace nunca la compra?
-  it: Non fa mai la spesa?
-- Après, je [choisis] un livre.
-  es: Después elijo un libro.
-  it: Dopo scelgo un libro.
-- Vous choisissez quoi, [ce soir] ?
-  es: ¿Qué elige, esta noche?
-  it: Cosa sceglie, stasera?
+- Tu [finis] à quelle heure ?
+  es: ¿A qué hora terminas?
+  it: A che ora finisci?
+- Je finis à dix [heures].
+  es: Termino a las diez.
+  it: Finisco alle dieci.
+- Je ne [travaille] jamais ici.
+  es: No trabajo nunca aquí.
+  it: Non lavoro mai qui.
+- Vous [choisissez] un bon livre ?
+  es: ¿Elige un buen libro?
+  it: Sceglie un buon libro?
+- Vous [faites] les courses le dimanche ?
+  es: ¿Hace la compra los domingos?
+  it: Fa la spesa la domenica?
 
 culture.es:
 Muchas tiendas de Francia cierran los domingos, sobre todo fuera de las grandes ciudades, pero la boulangerie suele abrir por la mañana.

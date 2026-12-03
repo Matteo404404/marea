@@ -19,7 +19,7 @@ dialogue:
   it: Il Suo passaporto, per favore.
   pron.it: … pas*pO‣r* …
 - Le voici. J'avais tout prévu : le taxi, l'heure, les valises.
-  es: Aquí lo tiene. Lo tenía todo previsto: el taxi, la hora, las maletas.
+  es: Aquí lo tiene (lo aquí). Lo tenía todo previsto (había todo previsto): el taxi, la hora, las maletas.
   pron.es: … pre*vü* …
   it: Eccolo. Avevo previsto tutto: il taxi, l'ora, le valigie.
   pron.it: … pre*vü* …
@@ -34,9 +34,9 @@ dialogue:
   it: Ieri? Avevo prenotato per il dodici.
   pron.it: … rezèr*ve* …
 - Nous sommes le treize.
-  es: Estamos a trece.
+  es: Estamos a trece (somos el trece).
   pron.es: … sOm … trè‣z
-  it: Siamo al tredici.
+  it: Siamo al tredici (siamo il tredici).
   pron.it: … sOm … trè‣z
 - Mais j'avais noté le douze dans mon agenda !
   es: ¡Pero había anotado el doce en mi agenda!
@@ -49,8 +49,8 @@ dialogue:
   it: Aveva annotato anche l'ora?
   pron.it: … a*vye* …
 - Bien sûr. Six heures.
-  es: Claro. Las seis.
-  it: Certo. Le sei.
+  es: Claro (bien seguro). Las seis.
+  it: Certo (bene sicuro). Le sei.
 - Le vol était à six heures du matin.
   es: El vuelo era a las seis de la mañana.
   it: Il volo era alle sei del mattino.
@@ -103,26 +103,26 @@ ex1:
 - Nous sommes le quinze.
   es: Estamos a quince.
   it: Siamo al quindici.
-- Ne le notez pas, madame.
-  es: No lo apunte, señora.
-  it: Non lo annoti, signora.
+- Ne le réservez pas, madame.
+  es: No lo reserve, señora.
+  it: Non lo prenoti, signora.
 - Il avait pris le train de midi.
   es: Había cogido el tren de mediodía.
   it: Aveva preso il treno di mezzogiorno.
 
 ex2:
-- J'[avais] tout prévu.
-  es: Lo había previsto todo.
-  it: Avevo previsto tutto.
-- Le vol était à six heures du [matin].
-  es: El vuelo era a las seis de la mañana.
-  it: Il volo era alle sei del mattino.
-- Douze heures de [retard].
-  es: Doce horas de retraso.
-  it: Dodici ore di ritardo.
-- Ne le [notez] pas.
-  es: No lo apunte.
-  it: Non lo annoti.
+- J'[avais] réservé le taxi.
+  es: Había reservado el taxi.
+  it: Avevo prenotato il taxi.
+- Le train était à huit heures du [soir].
+  es: El tren era a las ocho de la tarde.
+  it: Il treno era alle otto di sera.
+- Le train a deux heures de [retard].
+  es: El tren lleva dos horas de retraso.
+  it: Il treno ha due ore di ritardo.
+- Ne le [réservez] pas.
+  es: No lo reserve.
+  it: Non lo prenoti.
 - Mon père [était] arrivé.
   es: Mi padre había llegado.
   it: Mio padre era arrivato.
@@ -143,13 +143,13 @@ dialogue:
   refs: 52 65
   it: Buongiorno, signore. Oggi ho bisogno della mia scala.
 - Votre échelle ? Vous me l'avez prêtée il y a des mois.
-  es: ¿Su escalera? Me la prestó hace meses.
+  es: ¿Su escalera? Me la prestó hace meses (hay meses).
   refs: 40 71
-  it: La Sua scala? Me l'ha prestata mesi fa.
+  it: La Sua scala? Me l'ha prestata mesi fa (ci sono mesi).
 - Je sais. Mais aujourd'hui, j'en ai besoin. Si vous me la rendez aujourd'hui, je vous prête ma perceuse.
-  es: Ya lo sé. Pero hoy la necesito. Si me la devuelve hoy, le presto mi taladro.
+  es: Ya lo sé. Pero hoy la necesito (tengo necesidad de ella). Si me la devuelve hoy, le presto mi taladro.
   refs: 52 71 73
-  it: Lo so. Ma oggi ne ho bisogno. Se me la restituisce oggi, Le presto il mio trapano.
+  it: Lo so. Ma oggi ne ho bisogno (ho bisogno di esso). Se me la restituisce oggi, Le presto il mio trapano.
 - Votre perceuse ? Volontiers. Mais l'échelle, je ne l'ai plus. Je l'ai prêtée à mon voisin.
   es: ¿Su taladro? Con mucho gusto. Pero la escalera ya no la tengo. Se la presté a mi vecino.
   refs: 38 71
@@ -187,9 +187,9 @@ dialogue:
   refs: 33 71
   it: No. L'ha prestata a qualcun altro.
 - Ah bon ? À qui ?
-  es: ¿Ah, sí? ¿A quién?
+  es: ¿Ah, sí? (¿ah, bueno?) ¿A quién?
   refs: 64
-  it: Ah sì? A chi?
+  it: Ah sì? (ah, buono?) A chi?
 - À vous, je crois.
   es: A usted, creo.
   refs: 71
@@ -350,9 +350,9 @@ dialogue:
   it: Conosci la Provenza?
   pron.it: … pro*vaⁿs*
 - J'y suis allé il y a deux ans.
-  es: Estuve allí hace dos años.
+  es: Estuve allí (allí he ido) hace dos años (hay dos años).
   pron.es: ži … a*le* …
-  it: Ci sono andato due anni fa.
+  it: Ci sono andato due anni fa (ci sono due anni).
   pron.it: ži … a*le* …
 - Et tu veux y retourner ?
   es: ¿Y quieres volver allí?
@@ -368,9 +368,9 @@ dialogue:
   es: ¿Vamos allí en julio?
   it: Ci andiamo a luglio?
 - En juillet, il y a trop de monde.
-  es: En julio hay demasiada gente.
+  es: En julio hay demasiada gente (demasiado mundo).
   pron.es: … tro …
-  it: A luglio c'è troppa gente.
+  it: A luglio c'è troppa gente (troppo mondo).
   pron.it: … tro …
 - En juin, alors ?
   es: ¿Y en junio, entonces?
@@ -386,7 +386,7 @@ dialogue:
 - Je donne des cours de cuisine à Arles.
   es: Doy clases de cocina en Arlés.
   pron.es: … ku‣r … arl
-  it: Tengo corsi di cucina ad Arles.
+  it: Tengo corsi di cucina ad Arles (do corsi).
   pron.it: … ku‣r … arl
 - Et tu n'y as pas pensé plus tôt ?
   es: ¿Y no lo has pensado antes?
@@ -402,7 +402,7 @@ dialogue:
   it: A invitarmi!
   pron.it: … mèⁿvi*te*
 - Je n'y crois pas.
-  es: No me lo creo.
+  es: No me lo creo (no creo en ello).
   it: Non ci credo.
 - À quoi tu ne crois pas ?
   es: ¿En qué no crees?
@@ -440,38 +440,38 @@ notes.it:
 8. Je n'y crois pas: croire à è «credere a». Con una cosa, je n'y crois pas è «non ci credo»: y va davanti al verbo e ne ... pas lo circonda, come in n'y as pas pensé. À quoi tu ne crois pas ? è «a cosa non credi?», con la stessa costruzione della nota 4.
 
 ex1:
-- J'y suis allé hier.
-  es: Estuve allí ayer.
-  it: Ci sono andato ieri.
-- On y va demain ?
-  es: ¿Vamos allí mañana?
-  it: Ci andiamo domani?
-- Je n'y crois pas, monsieur.
-  es: No me lo creo, señor.
-  it: Non ci credo, signore.
-- Je donne des cours de cuisine à Lyon.
-  es: Doy clases de cocina en Lyon.
-  it: Tengo corsi di cucina a Lione.
+- J'y suis allé avec mon père.
+  es: Estuve allí con mi padre.
+  it: Ci sono andato con mio padre.
+- Tu y penses souvent ?
+  es: ¿Piensas en ello a menudo?
+  it: Ci pensi spesso?
+- Je n'y travaille pas.
+  es: No trabajo allí.
+  it: Non ci lavoro.
+- Il donne des cours en Provence.
+  es: Él da clases en la Provenza.
+  it: Tiene corsi in Provenza.
 - Je pense souvent à elle.
   es: Pienso en ella a menudo.
   it: Penso spesso a lei.
 
 ex2:
-- J'[y] suis allé.
-  es: He ido allí.
-  it: Ci sono andato.
-- Tu veux [y] retourner ?
-  es: ¿Quieres volver allí?
-  it: Ci vuoi tornare?
-- J'[y] pense souvent.
-  es: Pienso en ello a menudo.
-  it: Ci penso spesso.
-- On [y] va en juillet ?
-  es: ¿Vamos allí en julio?
-  it: Ci andiamo a luglio?
-- Je n'[y] crois pas.
-  es: No me lo creo.
-  it: Non ci credo.
+- Tu [y] vas en juin ?
+  es: ¿Vas allí en junio?
+  it: Ci vai a giugno?
+- Elle [y] retourne en juin.
+  es: Ella vuelve allí en junio.
+  it: Ci torna a giugno.
+- Il [y] pense souvent.
+  es: Él piensa en ello a menudo.
+  it: Ci pensa spesso.
+- Je n'[y] travaille pas.
+  es: No trabajo allí.
+  it: Non ci lavoro.
+- Je [y] suis allé avec mon père.
+  es: Estuve allí con mi padre.
+  it: Ci sono andato con mio padre.
 
 culture.es:
 La Provenza es famosa por sus campos de lavanda, que florecen sobre todo en junio y julio. En Arlés hay un anfiteatro romano, y en Orange, un teatro romano de gran tamaño. Van Gogh vivió y pintó en Arlés.
@@ -491,12 +491,12 @@ voices: f m f m f m f m f m f m f m f m
 
 dialogue:
 - Vous avez du comté ?
-  es: ¿Tiene comté?
+  es: ¿Tiene comté (tiene del comté)?
   pron.es: … koⁿ*te*
   it: Ha del comté?
   pron.it: … koⁿ*te*
 - J'en ai trois : douze, dix-huit et vingt-quatre mois.
-  es: Tengo tres: de doce, de dieciocho y de veinticuatro meses.
+  es: Tengo tres (tengo de ellos tres): de doce, de dieciocho y de veinticuatro meses.
   it: Ne ho tre: dodici, diciotto e ventiquattro mesi.
 - J'en voudrais un peu, du plus vieux.
   es: Querría un poco, del más viejo.
@@ -528,7 +528,7 @@ dialogue:
   it: Uno secco. E quello erborinato, lì?
   pron.it: … blø …
 - Il en reste un morceau.
-  es: Queda un trozo.
+  es: Queda un trozo (queda de ello un trozo).
   pron.es: … mOr*so*
   it: Ne resta un pezzo.
   pron.it: … mOr*so*
@@ -541,16 +541,16 @@ dialogue:
   it: Altro?
   pron.it: o‣tr(ë) …
 - Du camembert. Vous en avez un bien fait ?
-  es: Camembert. ¿Tiene uno en su punto?
+  es: Camembert. ¿Tiene uno en su punto (bien hecho)?
   pron.es: … kamaⁿ*bè‣r* …
-  it: Del camembert. Ne ha uno ben stagionato?
+  it: Del camembert. Ne ha uno ben stagionato (ben fatto)?
   pron.it: … kamaⁿ*bè‣r* …
 - J'en ai un. Il est très fait.
-  es: Tengo uno. Está muy maduro.
-  it: Ne ho uno. È molto stagionato.
+  es: Tengo uno. Está muy maduro (muy hecho).
+  it: Ne ho uno. È molto stagionato (molto fatto).
 - Comment vous le savez ?
   es: ¿Cómo lo sabe?
-  it: Come fa a saperlo?
+  it: Come fa a saperlo (come lo sa)?
 - Il est en train de sortir tout seul.
   es: Se está saliendo solo.
   it: Sta uscendo da solo.
@@ -599,21 +599,21 @@ ex1:
   it: È un formaggio ben stagionato.
 
 ex2:
-- J'[en] ai trois.
-  es: Tengo tres.
-  it: Ne ho tre.
+- Il [en] a trois.
+  es: Tiene tres.
+  it: Ne ha tre.
 - C'est un fromage [bien] fait.
   es: Es un queso en su punto.
   it: È un formaggio ben stagionato.
-- Il est [en] train de sortir.
-  es: Está saliendo.
+- Elle est [en] train de sortir.
+  es: Ella está saliendo.
   it: Sta uscendo.
 - Vous [en] voulez un ?
   es: ¿Quiere uno?
   it: Ne vuole uno?
-- Il [en] reste un morceau.
-  es: Queda un trozo.
-  it: Ne resta un pezzo.
+- Il [en] reste deux.
+  es: Quedan dos.
+  it: Ne restano due.
 
 culture.es:
 Muchos quesos franceses tienen una AOP, «appellation d'origine protégée»: el comté, el roquefort y el camembert de Normandía son ejemplos. En una comida, el queso suele servirse después del plato fuerte y antes del postre, en un «plateau de fromages» o en una tabla con varias variedades.
@@ -633,9 +633,9 @@ voices: f f f f f f f f f f f
 
 dialogue:
 - Molière est né à Paris en 1622, sous le nom de Jean-Baptiste Poquelin.
-  es: Molière nació en París en 1622, con el nombre de Jean-Baptiste Poquelin.
+  es: Molière nació en París en 1622, con el nombre (bajo el nombre) de Jean-Baptiste Poquelin.
   pron.es: mo*lyè‣r* … ne … su … noⁿ … žaⁿba*tist* po*klèⁿ*
-  it: Molière è nato a Parigi nel 1622, con il nome di Jean-Baptiste Poquelin.
+  it: Molière è nato a Parigi nel 1622, con il nome (sotto il nome) di Jean-Baptiste Poquelin.
   pron.it: mo*lyè‣r* … ne … su … noⁿ … žaⁿba*tist* po*klèⁿ*
 - Son père était tapissier du roi.
   es: Su padre era tapicero del rey.
@@ -648,9 +648,9 @@ dialogue:
   it: A ventun anni ha fondato una compagnia teatrale, l'Illustre Théâtre.
   pron.it: … foⁿ*de* … trup li*lüstr*(ë) te*a‣tr*(ë)
 - Elle a vite fait faillite.
-  es: La compañía quebró enseguida.
+  es: La compañía quebró enseguida (ha pronto hecho quiebra).
   pron.es: … fa*yit*
-  it: È fallita subito.
+  it: È fallita subito (ha presto fatto fallimento).
   pron.it: … fa*yit*
 - Pendant des années, il a joué sur les routes de province.
   es: Durante años actuó por los caminos de provincias.
@@ -663,9 +663,9 @@ dialogue:
   it: Quando è tornato a Parigi, aveva imparato il mestiere.
   pron.it: … rëv*nü* … a*pri* … me*tye*
 - Ses comédies faisaient rire la cour, mais elles lui faisaient aussi des ennemis.
-  es: Sus comedias hacían reír a la corte, pero también le creaban enemigos.
+  es: Sus comedias hacían reír a la corte, pero también le creaban enemigos (le hacían enemigos).
   pron.es: … kome*di* fë*zè* ri‣r … ku‣r … èn*mi*
-  it: Le sue commedie facevano ridere la corte, ma gli creavano anche dei nemici.
+  it: Le sue commedie facevano ridere la corte, ma gli creavano anche dei nemici (gli facevano dei nemici).
   pron.it: … kome*di* fë*zè* ri‣r … ku‣r … èn*mi*
 - Le Tartuffe, dont le héros est un faux dévot, a été interdit pendant plusieurs années.
   es: El Tartufo, cuyo protagonista es un falso devoto, fue prohibido durante varios años.
@@ -678,7 +678,7 @@ dialogue:
   it: Ha scritto anche L'Avaro, Il misantropo e Il borghese gentiluomo.
   pron.it: … e*kri* la*va‣r* … mizaⁿ*trOp* … bur*žua* žaⁿti*yOm*
 - En 1673, il s'est senti mal sur scène, en jouant le rôle principal du Malade imaginaire, et il est mort quelques heures plus tard.
-  es: En 1673 se sintió mal en el escenario mientras interpretaba el papel principal de El enfermo imaginario, y murió unas horas después.
+  es: En 1673 se sintió mal (se ha sentido mal) en el escenario mientras interpretaba el papel principal de El enfermo imaginario, y murió unas horas después.
   pron.es: … sè saⁿ*ti* … sèn … žuaⁿ … ro‣l prèⁿsi*pal* … imaži*nè‣r* …
   it: Nel 1673 si è sentito male in scena, mentre recitava la parte principale del Malato immaginario, ed è morto qualche ora dopo.
   pron.it: … sè saⁿ*ti* … sèn … žuaⁿ … ro‣l prèⁿsi*pal* … imaži*nè‣r* …
@@ -713,15 +713,15 @@ notes.it:
 7. Il s'est senti mal sur scène: se sentir è un verbo riflessivo e nel passato prossimo vuole être, come in italiano: s'est senti, «si è sentito».
 
 ex1:
-- Molière est né à Paris.
-  es: Molière nació en París.
-  it: Molière è nato a Parigi.
-- Son père était tapissier.
-  es: Su padre era tapicero.
-  it: Suo padre era tappezziere.
-- Il a joué sur les routes.
-  es: Actuó por los caminos.
-  it: Ha recitato sulle strade.
+- Ma mère est née à Paris.
+  es: Mi madre nació en París.
+  it: Mia madre è nata a Parigi.
+- Son père était à Lyon hier.
+  es: Su padre estaba en Lyon ayer.
+  it: Suo padre era a Lione ieri.
+- Il a joué à Lyon pendant des années.
+  es: Actuó en Lyon durante años.
+  it: Ha recitato a Lione per anni.
 - Ses comédies faisaient rire tout le monde.
   es: Sus comedias hacían reír a todo el mundo.
   it: Le sue commedie facevano ridere tutti.
@@ -730,18 +730,18 @@ ex1:
   it: Si è sentito male stamattina.
 
 ex2:
-- Molière [est] né à Paris.
-  es: Molière nació en París.
-  it: Molière è nato a Parigi.
-- Son père [était] tapissier.
-  es: Su padre era tapicero.
-  it: Suo padre era tappezziere.
-- Le Tartuffe a [été] interdit.
-  es: El Tartufo fue prohibido.
-  it: Il Tartufo è stato vietato.
-- Ses comédies [faisaient] rire la cour.
-  es: Sus comedias hacían reír a la corte.
-  it: Le sue commedie facevano ridere la corte.
+- Mon père [est] né à Lyon.
+  es: Mi padre nació en Lyon.
+  it: Mio padre è nato a Lione.
+- Son père [était] à Paris.
+  es: Su padre estaba en París.
+  it: Suo padre era a Parigi.
+- Cette comédie a [été] interdite.
+  es: Esta comedia fue prohibida.
+  it: Questa commedia è stata vietata.
+- Il [faisait] rire tout le monde.
+  es: Hacía reír a todo el mundo.
+  it: Faceva ridere tutti.
 - Il [s'est] senti mal.
   es: Se sintió mal.
   it: Si è sentito male.
@@ -764,9 +764,9 @@ voices: m f m f m f m f m f m f m f m
 
 dialogue:
 - Voilà ma cabane.
-  es: Mira, esta es mi caseta.
+  es: Mira, esta es mi caseta (ve ahí mi caseta).
   pron.es: … ka*ban*
-  it: Ecco la mia casetta.
+  it: Ecco la mia casetta (vedi là la mia casetta).
   pron.it: … ka*ban*
 - Tu l'as construite toi-même ?
   es: ¿La has construido tú mismo?
@@ -795,8 +795,8 @@ dialogue:
   es: Ha llegado sola.
   it: È arrivata da sola.
 - Comment ça ?
-  es: ¿Cómo que sola?
-  it: Come sarebbe?
+  es: ¿Cómo que sola (cómo eso)?
+  it: Come sarebbe (come ciò)?
 - Il y a eu un orage.
   es: Hubo una tormenta.
   pron.es: … O*ra‣ž*
@@ -822,9 +822,9 @@ dialogue:
   es: ¿Cuál?
   it: Quale?
 - Ah. La porte, je l'ai faite moi-même... à l'intérieur. Il faut que je pense à une deuxième porte.
-  es: Ah. La puerta, la hice yo mismo... por dentro. Tengo que pensar en una segunda puerta.
+  es: Ah. La puerta, la hice yo mismo... por dentro. Tengo que pensar (hace falta que piense) en una segunda puerta.
   pron.es: … fèt … lèⁿte*ryœ‣r* …
-  it: Ah. La porta, l'ho fatta io stesso... all'interno. Devo pensare a una seconda porta.
+  it: Ah. La porta, l'ho fatta io stesso... all'interno. Devo pensare (bisogna che io pensi) a una seconda porta.
   pron.it: … fèt … lèⁿte*ryœ‣r* …
 
 notes.es:
@@ -865,21 +865,21 @@ ex1:
   it: Perfino io posso entrare.
 
 ex2:
-- Tu l'as construite [toi-même] ?
-  es: ¿La has construido tú mismo?
-  it: L'hai costruita tu stesso?
-- Je l'ai faite [moi-même].
-  es: La hice yo mismo.
-  it: L'ho fatta io stesso.
-- Elle est arrivée [toute] seule.
-  es: Ha llegado sola.
-  it: È arrivata da sola.
+- Tu l'as faite [toi-même] ?
+  es: ¿La has hecho tú mismo?
+  it: L'hai fatta tu stesso?
+- Il a construit cette porte [lui-même].
+  es: Ha construido esta puerta él mismo.
+  it: Ha costruito questa porta lui stesso.
+- Elle est partie [toute] seule.
+  es: Se ha ido sola.
+  it: È partita da sola.
 - Il [y] a eu un orage.
-  es: Hubo una tormenta.
+  es: Hubo una tormenta (ha habido una tormenta).
   it: C'è stato un temporale.
-- [Même] les fenêtres.
-  es: Incluso las ventanas.
-  it: Perfino le finestre.
+- [Même] le toit est beau.
+  es: Incluso el tejado es bonito.
+  it: Perfino il tetto è bello.
 
 == 82 B2
 numeral: Quatre-vingt-deuxième leçon
@@ -898,7 +898,7 @@ dialogue:
   it: Metti in ordine la tua stanza?
   pron.it: … raⁿž …
 - Quand j'aurai fini mes examens.
-  es: Cuando haya terminado mis exámenes.
+  es: Cuando haya terminado mis exámenes (cuando habré terminado).
   pron.es: … ègza*mèⁿ*
   it: Quando avrò finito i miei esami.
   pron.it: … ègza*mèⁿ*
@@ -918,9 +918,9 @@ dialogue:
   it: E il bucato?
   pron.it: … lèⁿž
 - Je le laverai dès que j'aurai rendu mon mémoire.
-  es: La lavaré en cuanto haya entregado mi trabajo de fin de grado.
+  es: La lavaré en cuanto (desde que) haya entregado (habré entregado) mi trabajo de fin de grado (mi memoria).
   pron.es: … la*vre* dè … raⁿ*dü* … me*mua‣r*
-  it: Lo laverò appena avrò consegnato la mia tesi.
+  it: Lo laverò appena (fin da quando) avrò consegnato la mia tesi (la mia memoria).
   pron.it: … la*vre* dè … raⁿ*dü* … me*mua‣r*
 - Et les plats ?
   es: ¿Y los platos?
@@ -928,7 +928,7 @@ dialogue:
   it: E i piatti?
   pron.it: … pla
 - Quand j'aurai trouvé un travail.
-  es: Cuando haya encontrado trabajo.
+  es: Cuando haya encontrado trabajo (cuando habré encontrado).
   it: Quando avrò trovato un lavoro.
 - Et les cartons de ton déménagement ?
   es: ¿Y las cajas de tu mudanza?
@@ -941,8 +941,8 @@ dialogue:
   it: Quando avrò traslocato.
   pron.it: … demena*že*
 - Mais tu as déménagé il y a un an !
-  es: ¡Pero si te mudaste hace un año!
-  it: Ma hai traslocato un anno fa!
+  es: ¡Pero si te mudaste hace un año (hay un año)!
+  it: Ma hai traslocato un anno fa (c'è un anno)!
 - Alors je les ouvrirai bientôt.
   es: Entonces las abriré pronto.
   pron.es: … uvri*re* byèⁿ*to*
@@ -974,9 +974,9 @@ notes.it:
 6. Quand j'aurai retrouvé le couteau: ritrovare è «trovare di nuovo»; re- davanti a trouver, che hai visto nella lezione 55 con Je n'ai pas trouvé ta rue, in italiano diventa ri-. Le couteau è «il coltello», e la frase usa il futuro anteriore della nota 1.
 
 ex1:
-- Tu ranges ta chambre le samedi ?
-  es: ¿Recoges tu habitación los sábados?
-  it: Metti in ordine la tua stanza il sabato?
+- Tu ranges ta cuisine le samedi ?
+  es: ¿Recoges tu cocina los sábados?
+  it: Metti in ordine la tua cucina il sabato?
 - Ils finissent demain.
   es: Terminan mañana.
   it: Finiscono domani.
@@ -991,21 +991,21 @@ ex1:
   it: Non ho trovato il coltello.
 
 ex2:
-- Quand j'[aurai] fini mes examens.
-  es: Cuando haya terminado mis exámenes.
-  it: Quando avrò finito i miei esami.
-- Je le laverai dès que j'[aurai] rendu mon mémoire.
-  es: Lo lavaré en cuanto haya entregado mi trabajo de fin de grado.
-  it: Lo laverò appena avrò consegnato la mia tesi.
+- Quand j'[aurai] fini mon travail.
+  es: Cuando haya terminado mi trabajo.
+  it: Quando avrò finito il mio lavoro.
+- Je le rendrai dès que j'[aurai] fini.
+  es: Lo devolveré en cuanto haya terminado.
+  it: Lo restituirò appena avrò finito.
 - Les [cartons] de ton déménagement sont là.
   es: Las cajas de tu mudanza están ahí.
   it: Gli scatoloni del tuo trasloco sono lì.
-- Alors je les [ouvrirai] bientôt.
-  es: Entonces las abriré pronto.
-  it: Allora li aprirò presto.
-- Quand j'aurai [retrouvé] le couteau.
-  es: Cuando haya vuelto a encontrar el cuchillo.
-  it: Quando avrò ritrovato il coltello.
+- Alors je les [laverai] bientôt.
+  es: Entonces los lavaré pronto.
+  it: Allora li laverò presto.
+- Quand j'aurai [trouvé] le couteau.
+  es: Cuando haya encontrado el cuchillo.
+  it: Quando avrò trovato il coltello.
 
 == 83 B2
 numeral: Quatre-vingt-troisième leçon
@@ -1029,7 +1029,7 @@ dialogue:
   it: Andava dalla porte de Vincennes alla porte Maillot.
   pron.it: … vèⁿ*sèn* … ma*yo*
 - L'ingénieur Fulgence Bienvenüe est resté dans l'histoire comme « le père du métro ».
-  es: El ingeniero Fulgence Bienvenüe ha pasado a la historia como «el padre del metro».
+  es: El ingeniero Fulgence Bienvenüe ha pasado a la historia (se ha quedado en la historia) como «el padre del metro».
   pron.es: lèⁿže*nyœ‣r* fül*žaⁿs* byèⁿvë*nü* …
   it: L'ingegnere Fulgence Bienvenüe è rimasto nella storia come «il padre della metro».
   pron.it: lèⁿže*nyœ‣r* fül*žaⁿs* byèⁿvë*nü* …
@@ -1039,7 +1039,7 @@ dialogue:
   it: Gli ingressi, in ghisa verde e in vetro, sono stati disegnati da Hector Guimard, nello stile Art nouveau.
   pron.it: … aⁿ*tre* … foⁿt vèrt … vè‣r … dèssi*ne* … èk*tO‣r* ghi*ma‣r* … stil a‣r nu*vo*
 - Chaque trajet commence par un escalier et finit sur un quai.
-  es: Cada trayecto empieza por una escalera y acaba en un andén.
+  es: Cada trayecto empieza por (con) una escalera y acaba en un andén.
   pron.es: … tra*žè* kO*maⁿs* … èska*lye* … fi*ni* … ke
   it: Ogni tragitto comincia con una scala e finisce su una banchina.
   pron.it: … tra*žè* kO*maⁿs* … èska*lye* … fi*ni* … ke
@@ -1054,14 +1054,14 @@ dialogue:
   it: In metro si sente un odore particolare, si ascolta della musica e si viaggia con un abbonamento.
   pron.it: … o*dœ‣r* partikü*lyè‣r* … vua*ya‣ž* … pas
 - On dit que la vie tient en trois mots : « métro, boulot, dodo ».
-  es: Se dice que la vida cabe en tres palabras: «metro, curro, a dormir».
+  es: Se dice que la vida cabe (se tiene) en tres palabras: «metro, curro, a dormir» (metro, trabajo, dodó).
   pron.es: … tyèⁿ … mo … bu*lo* do*do*
-  it: Si dice che la vita sta in tre parole: «metro, lavoro, nanna».
+  it: Si dice che la vita sta (tiene) in tre parole: «metro, lavoro, nanna».
   pron.it: … tyèⁿ … mo … bu*lo* do*do*
 - Le réseau continue de grandir, et il dépasse maintenant les limites de la ville.
-  es: La red sigue creciendo, y ya va más allá de los límites de la ciudad.
+  es: La red sigue creciendo (continúa de crecer), y ya va más allá de los límites de la ciudad.
   pron.es: … re*zo* koⁿti*nü* … graⁿ*di‣r* … de*pas* … li*mit* …
-  it: La rete continua a crescere, e ormai supera i limiti della città.
+  it: La rete continua a crescere (continua di crescere), e ormai supera i limiti della città.
   pron.it: … re*zo* koⁿti*nü* … graⁿ*di‣r* … de*pas* … li*mit* …
 - Le métro a aujourd'hui plus de cent vingt ans.
   es: El metro tiene hoy más de ciento veinte años.
@@ -1102,9 +1102,9 @@ ex1:
 - Chaque trajet commence ici.
   es: Cada trayecto empieza aquí.
   it: Ogni tragitto comincia qui.
-- Il y a seize lignes.
-  es: Hay dieciséis líneas.
-  it: Ci sono sedici linee.
+- Il y a quinze stations.
+  es: Hay quince estaciones.
+  it: Ci sono quindici stazioni.
 - On voyage avec un pass.
   es: Se viaja con un abono.
   it: Si viaggia con un abbonamento.
@@ -1113,21 +1113,21 @@ ex1:
   it: La rete è molto grande.
 
 ex2:
-- La première ligne a [été] ouverte.
-  es: La primera línea se abrió.
-  it: La prima linea è stata aperta.
-- Les entrées ont été [dessinées] par Hector Guimard.
-  es: Las entradas fueron diseñadas por Hector Guimard.
-  it: Gli ingressi sono stati disegnati da Hector Guimard.
-- Elle [allait] de la porte de Vincennes à la porte Maillot.
-  es: Iba de la Puerta de Vincennes a la Puerta Maillot.
-  it: Andava dalla porte de Vincennes alla porte Maillot.
-- On [dit] que la vie tient en trois mots.
-  es: Se dice que la vida cabe en tres palabras.
-  it: Si dice che la vita sta in tre parole.
-- L'ingénieur est [resté] dans l'histoire.
-  es: El ingeniero ha pasado a la historia.
-  it: L'ingegnere è rimasto nella storia.
+- La station a [été] ouverte en 1900.
+  es: La estación se abrió en 1900.
+  it: La stazione è stata aperta nel 1900.
+- Cette porte a été [dessinée] par un ingénieur.
+  es: Esta puerta fue diseñada por un ingeniero.
+  it: Questa porta è stata disegnata da un ingegnere.
+- Elle [allait] de Paris à Lyon.
+  es: Iba de París a Lyon.
+  it: Andava da Parigi a Lione.
+- On [dit] que le réseau est très grand.
+  es: Se dice que la red es muy grande.
+  it: Si dice che la rete è molto grande.
+- Mon père est [resté] à Paris.
+  es: Mi padre se quedó en París.
+  it: Mio padre è rimasto a Parigi.
 
 aside.es:
 Desde aquí muchas lecciones son textos: léelas en voz alta, como si fueran un cuento.
@@ -1151,11 +1151,11 @@ dialogue:
   refs: 15 51
   it: Torna dalla Normandia?
 - Oui. J'y suis allé pour le camembert.
-  es: Sí. Fui allí por el camembert.
+  es: Sí. Fui allí (allí he ido) por el camembert.
   refs: 78 79
   it: Sì. Ci sono andato per il camembert.
 - Vous en avez acheté ?
-  es: ¿Y ha comprado?
+  es: ¿Y ha comprado (de ello)?
   refs: 59 79
   it: Ne ha comprato?
 - Oui. Une dame me les a vendus elle-même.
@@ -1183,7 +1183,7 @@ dialogue:
   refs: 13
   it: Dieci! Sono buoni?
 - Je vous le dirai quand je les aurai goûtés.
-  es: Se lo diré cuando los haya probado.
+  es: Se lo diré cuando los haya probado (cuando los habré probado).
   refs: 82
   it: Glielo dirò quando li avrò assaggiati.
 - Vous ne les avez pas encore goûtés ?
@@ -1195,11 +1195,11 @@ dialogue:
   refs: 63
   it: Nemmeno uno.
 - Et il vous en reste ?
-  es: ¿Y le queda alguno?
+  es: ¿Y le queda alguno (¿y de ello le queda?)?
   refs: 79
-  it: E ne ha ancora?
+  it: E ne ha ancora (e di essi le resta)?
 - Aucun. Le train était long, et il faisait chaud.
-  es: Ninguno. El tren era largo, y hacía calor.
+  es: Ninguno. El tren era largo, y hacía calor (hacía caliente).
   refs: 50 51
   it: Nessuno. Il treno era lungo, e faceva caldo.
 
@@ -1367,7 +1367,7 @@ voices: f m f m f m f m f m f m f m f
 
 dialogue:
 - Si je gagnais au loto, j'arrêterais de travailler.
-  es: Si me tocara la lotería, dejaría de trabajar.
+  es: Si me tocara la lotería (si yo ganara a la lotería), dejaría de trabajar.
   pron.es: … ga*ñè* … lo*to* žarè*trè* … trava*ye*
   it: Se vincessi alla lotteria, smetterei di lavorare.
   pron.it: … ga*gnè* … lo*to* žarè*trè* … trava*ye*
@@ -1403,19 +1403,19 @@ dialogue:
   it: E se vincessimo davvero?
   pron.it: … ga*gnè* …
 - On démissionnerait demain.
-  es: Dimitiríamos mañana.
+  es: Dimitiríamos mañana (se dimitiría).
   pron.es: … demisyOn*rè* …
-  it: Ci dimetteremmo domani.
+  it: Ci dimetteremmo domani (si dimetterebbe).
   pron.it: … demissyOn*rè* …
 - On dirait quoi au chef ?
-  es: ¿Qué le diríamos al jefe?
+  es: ¿Qué le diríamos al jefe (qué se diría)?
   pron.es: … di*rè* …
-  it: Cosa diremmo al capo?
+  it: Cosa diremmo al capo (cosa si direbbe)?
   pron.it: … di*rè* …
 - On ne lui dirait rien. On ne viendrait plus.
-  es: No le diríamos nada. Ya no volveríamos.
+  es: No le diríamos nada (no se le diría nada). Ya no volveríamos (no se vendría más).
   pron.es: … vyèⁿ*drè* … plü …
-  it: Non gli diremmo niente. Non ci torneremmo più.
+  it: Non gli diremmo niente (non gli si direbbe niente). Non ci torneremmo più (non si verrebbe più).
   pron.it: … vyèⁿ*drè* … plü …
 - Ce serait beau. Tu ne regretterais rien ?
   es: Sería precioso. ¿No te arrepentirías de nada?
@@ -1468,35 +1468,35 @@ ex1:
 - Si je gagnais au loto, j'achèterais une maison.
   es: Si me tocara la lotería, compraría una casa.
   it: Se vincessi alla lotteria, comprerei una casa.
-- Je partirais avec toi.
-  es: Me iría contigo.
-  it: Partirei con te.
-- Ce serait beau.
-  es: Sería precioso.
-  it: Sarebbe bello.
-- On ne lui dirait rien.
-  es: No le diríamos nada.
-  it: Non gli diremmo niente.
-- Tu as acheté le billet ?
-  es: ¿Has comprado el billete?
-  it: Hai comprato il biglietto?
+- Je partirais avec elle.
+  es: Me iría con ella.
+  it: Partirei con lei.
+- Ce serait trop long.
+  es: Sería demasiado largo.
+  it: Sarebbe troppo lungo.
+- Je ne lui dirais rien.
+  es: No le diría nada.
+  it: Non gli direi niente.
+- Tu as acheté la maison ?
+  es: ¿Has comprado la casa?
+  it: Hai comprato la casa?
 
 ex2:
-- Si je [gagnais] au loto, j'arrêterais de travailler.
-  es: Si me tocara la lotería, dejaría de trabajar.
-  it: Se vincessi alla lotteria, smetterei di lavorare.
-- Moi [aussi]. J'achèterais une maison en Bretagne.
-  es: Yo también. Compraría una casa en Bretaña.
-  it: Anch'io. Comprerei una casa in Bretagna.
-- Je partirais avec [toi], si tu voulais.
-  es: Me iría contigo, si quisieras.
-  it: Partirei con te, se tu volessi.
-- On [démissionnerait] demain.
-  es: Dimitiríamos mañana.
-  it: Ci dimetteremmo domani.
-- Je [pensais] que c'était toi.
-  es: Pensaba que lo habías comprado tú.
-  it: Pensavo che l'avessi comprato tu.
+- Si tu [gagnais] au loto, tu partirais ?
+  es: Si te tocara la lotería, ¿te irías?
+  it: Se vincessi alla lotteria, partiresti?
+- Moi [aussi], je prendrais le train.
+  es: Yo también cogería el tren.
+  it: Anch'io prenderei il treno.
+- Il partirait avec [toi], si tu voulais.
+  es: Se iría contigo, si quisieras.
+  it: Partirebbe con te, se tu volessi.
+- Ils [démissionneraient] demain.
+  es: Dimitirían mañana.
+  it: Si dimetterebbero domani.
+- Je [pensais] que c'était le chef.
+  es: Pensaba que era el jefe.
+  it: Pensavo che fosse il capo.
 
 culture.es:
 El Loto es la lotería de números más conocida de Francia. Se juega marcando una combinación de números en una grille (la rejilla del boleto), o pidiendo una combinación en la máquina, y el sorteo se hace varias veces por semana. Los boletos se venden sobre todo en los bureaux de tabac, los estancos, donde también se compra el tabaco. El juego lo gestiona la Française des Jeux.
@@ -1516,7 +1516,7 @@ voices: f m f m f m f m f m f m f m f
 
 dialogue:
 - Vous êtes en panne d'essence ?
-  es: ¿Se ha quedado sin gasolina?
+  es: ¿Se ha quedado sin gasolina (en avería de gasolina)?
   pron.es: … pan de*saⁿs*
   it: È rimasto senza benzina?
   pron.it: … pan de*ssaⁿs*
@@ -1531,7 +1531,7 @@ dialogue:
   it: C'era un distributore a Digione.
   pron.it: … sta*ssyoⁿ* …
 - Je sais. J'aurais pu m'arrêter.
-  es: Ya lo sé. Podría haber parado.
+  es: Ya lo sé. Podría haber parado (habría podido pararme).
   pron.es: … marè*te*
   it: Lo so. Avrei potuto fermarmi.
   pron.it: … marè*te*
@@ -1544,9 +1544,9 @@ dialogue:
   it: Se l'avessi saputo, l'avrei fatto.
   pron.it: … sü … lo*rè* …
 - Vous ne regardez pas la jauge ?
-  es: ¿No mira el indicador del depósito?
+  es: ¿No mira el indicador del depósito (el calibre)?
   pron.es: … žo‣ž
-  it: Non guarda l'indicatore del livello?
+  it: Non guarda l'indicatore del livello (il calibro)?
   pron.it: … žo‣ž
 - Si, mais elle est cassée.
   es: Sí, pero está rota.
@@ -1562,14 +1562,14 @@ dialogue:
   it: Dal mese scorso.
   pron.it: … dèr*nye*
 - Vous auriez dû la faire réparer.
-  es: Debería haberla mandado arreglar.
+  es: Debería haberla mandado arreglar (habría debido hacerla reparar).
   pron.es: … o*rye* … repa*re*
   it: Avrebbe dovuto farlo riparare.
   pron.it: … o*rye* … repa*re*
 - J'aurais dû. Vous m'emmenez au garage ?
-  es: Debería. ¿Me lleva al taller?
+  es: Debería. ¿Me lleva al taller (al garaje)?
   pron.es: … maⁿm*ne* … ga*ra‣ž*
-  it: Avrei dovuto. Mi porta all'officina?
+  it: Avrei dovuto. Mi porta all'officina (al garage)?
   pron.it: … maⁿm*ne* … ga*ra‣ž*
 - Bien sûr.
   es: Por supuesto.
@@ -1620,26 +1620,26 @@ ex1:
 - Vous m'emmenez à la gare ?
   es: ¿Me lleva a la estación?
   it: Mi porta alla stazione?
-- Il est loin ?
-  es: ¿Está lejos?
-  it: È lontana?
+- La gare est loin ?
+  es: ¿Está lejos la estación?
+  it: La stazione è lontana?
 
 ex2:
-- Si j'avais su, je l'[aurais] fait.
-  es: Si lo hubiera sabido, lo habría hecho.
-  it: Se l'avessi saputo, l'avrei fatto.
-- J'aurais [dû] faire le plein à Dijon.
-  es: Debería haber llenado el depósito en Dijon.
-  it: Avrei dovuto fare il pieno a Digione.
-- Il y avait une [station] à Dijon.
-  es: Había una gasolinera en Dijon.
-  it: C'era un distributore a Digione.
-- Vous ne regardez [pas] la jauge ?
-  es: ¿No mira el indicador del depósito?
-  it: Non guarda l'indicatore del livello?
-- Vous auriez dû la [faire] réparer.
-  es: Debería haberla mandado arreglar.
-  it: Avrebbe dovuto farlo riparare.
+- Si j'avais le temps, je le [ferais].
+  es: Si tuviera tiempo, lo haría.
+  it: Se avessi tempo, lo farei.
+- J'aurais [pu] prendre le train.
+  es: Podría haber cogido el tren.
+  it: Avrei potuto prendere il treno.
+- Il y avait une [gare] à Dijon.
+  es: Había una estación en Dijon.
+  it: C'era una stazione a Digione.
+- Vous ne [prenez] pas le train ?
+  es: ¿No coge el tren?
+  it: Non prende il treno?
+- Vous auriez dû [prendre] le bus.
+  es: Debería haber cogido el autobús.
+  it: Avrebbe dovuto prendere l'autobus.
 
 culture.es:
 En Francia, muchas autopistas (les autoroutes) son de peaje: el peaje (le péage) se paga en las barreras de salida, y a lo largo del trayecto hay áreas de descanso (les aires) con aseos y restaurantes, algunas con gasolinera (station-service). Conviene mirar el indicador del depósito antes de salir: en una carretera secundaria, la siguiente gasolinera puede estar lejos.
@@ -1675,23 +1675,23 @@ dialogue:
   es: ¿Ruido? ¿Qué ruido?
   it: Rumore? Quale rumore?
 - Il s'agirait d'un piano.
-  es: Al parecer, se trata de un piano.
+  es: Al parecer, se trata (se trataría) de un piano.
   pron.es: … saži*rè* dœⁿ …
   it: Si tratterebbe di un pianoforte.
   pron.it: … saži*rè* dœⁿ …
 - Je joue du piano, c'est vrai.
-  es: Sí, toco el piano, es verdad.
-  it: Sì, suono il pianoforte, è vero.
+  es: Sí, toco el piano (juego del piano), es verdad.
+  it: Sì, suono il pianoforte (gioco del piano), è vero.
 - À une heure du matin ?
-  es: ¿A la una de la madrugada?
-  it: All'una di notte?
+  es: ¿A la una de la madrugada (de la mañana)?
+  it: All'una di notte (del mattino)?
 - Il s'agit d'un concours. Il est demain.
   es: Es por un concurso. Es mañana.
   pron.es: … koⁿ*ku‣r* …
   it: Si tratta di un concorso. È domani.
   pron.it: … koⁿ*ku‣r* …
 - Je comprends. Mais il faut jouer moins fort.
-  es: Lo entiendo. Pero hay que tocar menos fuerte.
+  es: Lo entiendo. Pero hay que tocar (hace falta jugar) menos fuerte.
   pron.es: … koⁿ*praⁿ* …
   it: Capisco. Ma bisogna suonare meno forte.
   pron.it: … koⁿ*praⁿ* …
@@ -1704,7 +1704,7 @@ dialogue:
   es: Gracias. Buena suerte en el concurso.
   it: Grazie. Buona fortuna per il concorso.
 - Merci. Le voisin aussi y participe.
-  es: Gracias. El vecino también participa en él.
+  es: Gracias. El vecino también participa en él (participa allí).
   pron.es: … parti*sip*
   it: Grazie. Anche il vicino ci partecipa.
   pron.it: … parti*ssip*
@@ -1744,9 +1744,9 @@ ex1:
 - Il s'agit de ma voiture.
   es: Se trata de mi coche.
   it: Si tratta della mia macchina.
-- Il s'est plaint du bruit hier.
-  es: Ayer se quejó del ruido.
-  it: Ieri si è lamentato del rumore.
+- Elle s'est plainte du voisin.
+  es: Ella se quejó del vecino.
+  it: Si è lamentata del vicino.
 - Il faut jouer plus doucement.
   es: Hay que tocar más suavemente.
   it: Bisogna suonare più dolcemente.
@@ -1758,21 +1758,21 @@ ex1:
   it: Il concorso è domani.
 
 ex2:
-- Il [s'agit] de votre voisin.
-  es: Se trata de su vecino.
-  it: Si tratta del suo vicino.
-- Il [s'est] plaint du bruit.
-  es: Se ha quejado del ruido.
-  it: Si è lamentato del rumore.
-- Je joue [du] piano.
-  es: Toco el piano.
-  it: Suono il pianoforte.
-- Je jouerai [plus] doucement.
-  es: Tocaré más suavemente.
-  it: Suonerò più dolcemente.
-- Le voisin aussi y [participe].
-  es: El vecino también participa en él.
-  it: Anche il vicino ci partecipa.
+- Il [s'agit] de mon voisin.
+  es: Se trata de mi vecino.
+  it: Si tratta del mio vicino.
+- Le chef [s'est] plaint du concours.
+  es: El jefe se quejó del concurso.
+  it: Il capo si è lamentato del concorso.
+- Tu joues [du] piano ?
+  es: ¿Tocas el piano?
+  it: Suoni il pianoforte?
+- Il joue [plus] fort.
+  es: Toca más fuerte.
+  it: Suona più forte.
+- Le chef aussi y [participe].
+  es: El jefe también participa en él.
+  it: Anche il capo ci partecipa.
 
 culture.es:
 En Francia, el ruido que molesta por la noche es una infracción, el tapage nocturne, y la policía puede intervenir, como en esta escena. Muchos edificios tienen además su propio reglamento de convivencia, que fija horas de silencio y se llama règlement de copropriété.
@@ -1807,7 +1807,7 @@ dialogue:
   it: Nel 1831 pubblicò Notre-Dame de Paris.
   pron.it: … pübli*a* notr*dam* …
 - On dit que ce roman fit aimer la cathédrale, et qu'il aida à la sauver.
-  es: Se dice que esta novela hizo que la gente quisiera la catedral, y que ayudó a salvarla.
+  es: Se dice que esta novela hizo que la gente quisiera la catedral (hizo amar la catedral), y que ayudó a salvarla.
   pron.es: … ro*maⁿ* fi è*me* … è*da* … so*ve*
   it: Si dice che questo romanzo fece amare la cattedrale, e che aiutò a salvarla.
   pron.it: … ro*maⁿ* fi è*me* … è*da* … so*ve*
@@ -1822,14 +1822,14 @@ dialogue:
   it: Nel 1851 si oppose al colpo di Stato.
   pron.it: … sOpo*za* … ku de*ta*
 - Il vécut en exil près de vingt ans.
-  es: Vivió en el exilio casi veinte años.
+  es: Vivió en el exilio casi veinte años (cerca de veinte años).
   pron.es: … ve*küt* … èg*zil* …
-  it: Visse in esilio per quasi vent'anni.
+  it: Visse in esilio per quasi vent'anni (vicino a venti).
   pron.it: … ve*küt* … èg*zil* …
 - C'est pendant cet exil qu'il écrivit Les Misérables, publié en 1862.
-  es: Durante ese exilio escribió Los miserables, novela publicada en 1862.
+  es: Durante ese exilio (es durante este exilio que) escribió Los miserables, novela publicada en 1862.
   pron.es: … mize*rabl*(ë) pübli*e* …
-  it: È durante questo esilio che scrisse I miserabili, pubblicato nel 1862.
+  it: È durante questo esilio (è durante questo esilio che) scrisse I miserabili, pubblicato nel 1862.
   pron.it: … mize*rabl*(ë) pübli*e* …
 - En 1870, il rentra à Paris.
   es: En 1870 volvió a París.
@@ -1837,9 +1837,9 @@ dialogue:
   it: Nel 1870 rientrò a Parigi.
   pron.it: … raⁿ*tra* …
 - Il mourut en 1885, à quatre-vingt-trois ans.
-  es: Murió en 1885, a los ochenta y tres años.
+  es: Murió en 1885, a los ochenta y tres años (a cuatro-veinte-tres años).
   pron.es: … mu*rü* …
-  it: Morì nel 1885, a ottantatré anni.
+  it: Morì nel 1885, a ottantatré anni (a quattro-venti-tre anni).
   pron.it: … mu*rü* …
 - Son cercueil passa sous l'Arc de Triomphe, et une foule le suivit.
   es: Su ataúd pasó bajo el Arco del Triunfo, y una multitud lo acompañó.
@@ -1880,38 +1880,38 @@ notes.it:
 6. Le Panthéon è il Pantheon di Parigi, l'edificio dove sono sepolte grandi figure della Francia; in italiano si scrive senza accento.
 
 ex1:
-- Il fut vite connu.
-  es: Pronto fue conocido.
-  it: Fu presto conosciuto.
+- Elle fut vite connue.
+  es: Pronto fue conocida.
+  it: Fu presto conosciuta.
 - Il est né à Besançon.
   es: Nació en Besanzón.
   it: È nato a Besançon.
 - Il a écrit un roman en exil.
   es: Escribió una novela en el exilio.
   it: Ha scritto un romanzo in esilio.
-- Il mourut en 1885.
-  es: Murió en 1885.
-  it: Morì nel 1885.
-- Son cercueil passa sous l'Arc de Triomphe.
-  es: Su ataúd pasó bajo el Arco del Triunfo.
-  it: Il suo feretro passò sotto l'Arco di Trionfo.
+- Il mourut à Paris.
+  es: Murió en París.
+  it: Morì a Parigi.
+- Une foule passa sous l'Arc de Triomphe.
+  es: Una multitud pasó bajo el Arco del Triunfo.
+  it: Una folla passò sotto l'Arco di Trionfo.
 
 ex2:
-- Victor Hugo [naquit] à Besançon en 1802.
-  es: Victor Hugo nació en Besanzón en 1802.
-  it: Victor Hugo nacque a Besançon nel 1802.
-- Il [fut] vite connu.
-  es: Pronto fue conocido.
-  it: Fu presto conosciuto.
-- En 1831, il [publia] Notre-Dame de Paris.
-  es: En 1831 publicó Nuestra Señora de París.
-  it: Nel 1831 pubblicò Notre-Dame de Paris.
-- Il [vécut] en exil près de vingt ans.
-  es: Vivió en el exilio casi veinte años.
-  it: Visse in esilio per quasi vent'anni.
-- Il [repose] aujourd'hui au Panthéon.
-  es: Hoy descansa en el Panteón.
-  it: Oggi riposa al Pantheon.
+- Mon père [naquit] à Paris en 1802.
+  es: Mi padre nació en París en 1802.
+  it: Mio padre nacque a Parigi nel 1802.
+- Il [fut] député en 1848.
+  es: Fue diputado en 1848.
+  it: Fu deputato nel 1848.
+- En 1862, il [publia] Les Misérables.
+  es: En 1862 publicó Los miserables.
+  it: Nel 1862 pubblicò I miserabili.
+- Il [vécut] à Paris près de vingt ans.
+  es: Vivió en París casi veinte años.
+  it: Visse a Parigi per quasi vent'anni.
+- Mon père [repose] à Paris.
+  es: Mi padre descansa en París.
+  it: Mio padre riposa a Parigi.
 
 == 89 B2
 numeral: Quatre-vingt-neuvième leçon
@@ -1938,7 +1938,7 @@ dialogue:
   it: Mi permetto di scriverLe a proposito dell'ascensore del nostro palazzo.
   pron.it: … pèr*mè* … e*kri‣r* … sü*žè* … i*mø‣bl*(ë)
 - Il est en panne depuis la semaine dernière, et j'habite au sixième étage.
-  es: Lleva averiado desde la semana pasada, y vivo en el sexto piso.
+  es: Lleva averiado (está en avería) desde la semana pasada, y vivo en el sexto piso.
   pron.es: … si*zyèm* …
   it: È guasto dalla settimana scorsa, e abito al sesto piano.
   pron.it: … si*zyèm* …
@@ -1948,7 +1948,7 @@ dialogue:
   it: Ho già scritto due volte, senza risposta.
   pron.it: … saⁿ re*poⁿs*
 - Je vous serais reconnaissante de bien vouloir le faire réparer au plus vite.
-  es: Le agradecería que tuviera a bien mandarlo reparar cuanto antes.
+  es: Le agradecería que tuviera a bien mandarlo reparar cuanto antes (al más rápido).
   pron.es: … së*rè* rëkOnè*saⁿt* … vu*lua‣r* … plü …
   it: Le sarei grata se volesse farlo riparare al più presto.
   pron.it: … së*rè* rëkOnè*ssaⁿt* … vu*lua‣r* … plü …
@@ -1958,14 +1958,14 @@ dialogue:
   it: È necessario anche che Lei chiami la ditta di manutenzione.
   pron.it: … apë*lye* … sossye*te* daⁿtrë*tyèⁿ*
 - Je vous rappelle que les charges sont payées chaque mois, et sans retard.
-  es: Le recuerdo que los gastos de comunidad se pagan cada mes, y sin retraso.
+  es: Le recuerdo que los gastos de comunidad (las cargas) se pagan cada mes, y sin retraso.
   pron.es: … sharž … pè*ye* …
-  it: Le ricordo che le spese condominiali si pagano ogni mese, e senza ritardi.
+  it: Le ricordo che le spese condominiali (gli oneri) si pagano ogni mese, e senza ritardi.
   pron.it: … sciarž … pè*ye* …
 - Dans l'attente de votre réponse, je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.
-  es: Quedo a la espera de su respuesta. Le ruego que acepte, señores, mis más distinguidos saludos.
+  es: Quedo a la espera de su respuesta (en la espera de su respuesta). Le ruego que acepte, señores, mis más distinguidos saludos (la expresión de mis saludos distinguidos).
   pron.es: … la*taⁿt* … pri dagre*e* … lèksprè*syoⁿ* … salüta*syoⁿ* distèⁿ*gue*
-  it: In attesa di una Sua risposta, porgo distinti saluti.
+  it: In attesa di una Sua risposta, porgo distinti saluti (La prego di gradire l'espressione dei miei saluti distinti).
   pron.it: … la*taⁿt* … pri dagre*e* … lèksprè*ssyoⁿ* … salüta*ssyoⁿ* distèⁿ*ghe*
 - P.S. Je ne descendrai pas poster cette lettre : je vous l'envoie par courriel.
   es: P.D.: No bajaré a echar esta carta al correo: se la envío por correo electrónico.
@@ -2003,35 +2003,35 @@ ex1:
 - Je vous écris au sujet de l'ascenseur.
   es: Le escribo a propósito del ascensor.
   it: Le scrivo a proposito dell'ascensore.
-- Il est en panne depuis hier.
-  es: Lleva averiado desde ayer.
-  it: È guasto da ieri.
+- Mon train est en panne depuis ce matin.
+  es: Mi tren lleva averiado desde esta mañana.
+  it: Il mio treno è guasto da stamattina.
 - Il n'y a pas de réponse.
   es: No hay respuesta.
   it: Non c'è risposta.
-- Je vous prie d'agréer mes salutations.
-  es: Le ruego que acepte mis saludos.
-  it: Le porgo distinti saluti.
+- Je vous prie de bien vouloir réparer l'ascenseur.
+  es: Le ruego que tenga a bien reparar el ascensor.
+  it: La prego di voler riparare l'ascensore.
 - Je vous envoie la lettre par courriel.
   es: Le envío la carta por correo electrónico.
   it: Le invio la lettera via e-mail.
 
 ex2:
-- Je vous [serais] reconnaissante de bien vouloir le faire réparer.
-  es: Le agradecería que tuviera a bien mandarlo reparar.
-  it: Le sarei grata se volesse farlo riparare.
-- Il est en [panne] depuis la semaine dernière.
-  es: Lleva averiado desde la semana pasada.
-  it: È guasto dalla settimana scorsa.
-- J'ai déjà [écrit] deux fois.
-  es: He escrito ya dos veces.
-  it: Ho già scritto due volte.
-- Je vous [prie] d'agréer mes salutations distinguées.
-  es: Le ruego que acepte mis más distinguidos saludos.
-  it: Le porgo distinti saluti.
-- Je ne descendrai pas [poster] cette lettre.
-  es: No bajaré a echar esta carta.
-  it: Non scenderò a imbucare questa lettera.
+- Je vous [serais] reconnaissante de bien vouloir appeler la société.
+  es: Le agradecería que tuviera a bien llamar a la empresa.
+  it: Le sarei grata se volesse chiamare la ditta.
+- L'ascenseur est en [panne] depuis hier.
+  es: El ascensor lleva averiado desde ayer.
+  it: L'ascensore è guasto da ieri.
+- Il a déjà [écrit] trois fois.
+  es: Ya ha escrito tres veces.
+  it: Ha già scritto tre volte.
+- Je vous [prie] de bien vouloir le faire réparer.
+  es: Le ruego que tenga a bien mandarlo reparar.
+  it: La prego di volerlo far riparare.
+- Je vous [envoie] la lettre ce soir.
+  es: Le envío la carta esta noche.
+  it: Le invio la lettera stasera.
 
 culture.es:
 Las cartas formales en Francia empiezan y acaban con fórmulas largas y muy educadas: lo habitual es escribir Madame, Monsieur al principio, y al final una frase como «Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées». Son más largas que el «atentamente» de una carta española, y se usan también con personas a las que no conoces.
@@ -2057,7 +2057,7 @@ voices: m f m f m f m
 
 dialogue:
 - Ça va ?
-  es: ¿Qué tal?
+  es: ¿Qué tal (eso va)?
   it: Come va?
 - J'ai le trac.
   es: Tengo miedo escénico.
@@ -2070,9 +2070,9 @@ dialogue:
   it: È normale. Respira.
   pron.it: … rès*pi‣r*
 - Dis-moi bonne chance.
-  es: Deséame buena suerte.
+  es: Deséame buena suerte (dime buena suerte).
   pron.es: di*mua* …
-  it: Augurami buona fortuna.
+  it: Augurami buona fortuna (dimmi buona fortuna).
   pron.it: di*mua* …
 - Au théâtre, on ne dit pas bonne chance. On dit merde. Alors, merde !
   es: En el teatro no se dice buena suerte. Se dice mucha mierda. Pues eso, ¡mucha mierda!
@@ -2110,12 +2110,12 @@ ex1:
 - Tu as le trac ?
   es: ¿Tienes miedo escénico?
   it: Hai la tremarella?
-- Je suis le metteur en scène.
-  es: Soy el director de escena.
-  it: Sono il regista.
-- C'est ma première fois.
-  es: Es mi primera vez.
-  it: È la mia prima volta.
+- Tu es le metteur en scène ?
+  es: ¿Eres el director de escena?
+  it: Sei il regista?
+- C'est ta première fois ?
+  es: ¿Es tu primera vez?
+  it: È la tua prima volta?
 - Merci, c'est normal.
   es: Gracias, es normal.
   it: Grazie, è normale.
@@ -2124,21 +2124,21 @@ ex1:
   it: Merda, allora!
 
 ex2:
-- J'ai le [trac].
-  es: Tengo miedo escénico.
-  it: Ho la tremarella.
-- [Respire], c'est normal.
-  es: Respira, es normal.
-  it: Respira, è normale.
+- Elle a le [trac].
+  es: Tiene miedo escénico.
+  it: Ha la tremarella.
+- [Respire], c'est ta première fois.
+  es: Respira, es tu primera vez.
+  it: Respira, è la tua prima volta.
 - Au théâtre, on ne dit pas bonne chance, on dit [merde].
   es: En el teatro no se dice buena suerte, se dice mierda.
   it: A teatro non si dice buona fortuna, si dice merda.
-- C'est ma [première] fois sur scène.
-  es: Es mi primera vez en el escenario.
-  it: È la mia prima volta sul palco.
-- Je suis le [metteur] en scène.
-  es: Soy el director de escena.
-  it: Sono il regista.
+- C'est ma [première] fois au théâtre.
+  es: Es mi primera vez en el teatro.
+  it: È la mia prima volta a teatro.
+- Il est le [metteur] en scène aussi.
+  es: Él también es el director de escena.
+  it: Anche lui è il regista.
 
 == 91 B2
 kind: revision
@@ -2152,11 +2152,11 @@ title.it: Ripasso
 voices: f m f m f m f m f m f m f m f
 dialogue:
 - Vous savez pourquoi le train est en panne ?
-  es: ¿Sabe por qué está averiado el tren?
+  es: ¿Sabe por qué está averiado (en avería) el tren?
   refs: 19 86
   it: Sa perché il treno è guasto?
 - Il s'agirait d'une panne sur la ligne.
-  es: Al parecer, se trata de una avería en la línea.
+  es: Al parecer, se trata (se trataría) de una avería en la línea.
   refs: 87 83
   it: Si tratterebbe di un guasto sulla linea.
 - Depuis quand ?
@@ -2176,7 +2176,7 @@ dialogue:
   refs: 86 16
   it: Avrei dovuto prendere l'autobus.
 - Vous auriez dû, oui.
-  es: Sí, debería haberlo hecho.
+  es: Sí, debería haberlo hecho (habría debido, sí).
   refs: 86
   it: Sì, avrebbe dovuto.
 - Je ne le savais pas quand je suis monté.
@@ -2192,7 +2192,7 @@ dialogue:
   refs: 16
   it: Tutti i giorni.
 - Et la ligne est souvent en panne ?
-  es: ¿Y la línea suele estar averiada?
+  es: ¿Y la línea suele estar averiada (en avería)?
   refs: 83 78 86
   it: E la linea è spesso guasta?
 - Non. C'est la première fois.
@@ -2204,7 +2204,7 @@ dialogue:
   refs: 72 16
   it: Allora, la prossima volta, l'autobus?
 - Si j'avais su, je serais venu à pied.
-  es: Si lo hubiera sabido, habría venido andando.
+  es: Si lo hubiera sabido, habría venido andando (a pie).
   refs: 86 24
   it: Se l'avessi saputo, sarei venuto a piedi.
 - Moi aussi. J'habite à côté de la gare.
@@ -2386,7 +2386,7 @@ voices: f m f m f m f m f m f m f m f
 
 dialogue:
 - Il faut que tu viennes pour Noël.
-  es: Tienes que venir por Navidad.
+  es: Tienes que venir (hace falta que vengas) por Navidad.
   pron.es: … vyèn …
   it: Bisogna che tu venga per Natale.
   pron.it: … vyèn …
@@ -2394,7 +2394,7 @@ dialogue:
   es: No sé si puedo.
   it: Non so se posso.
 - Il faut que tu sois là. Toute la famille vient.
-  es: Tienes que estar aquí. Viene toda la familia.
+  es: Tienes que estar aquí (hace falta que estés). Viene toda la familia.
   pron.es: … sua …
   it: Bisogna che tu ci sia. Viene tutta la famiglia.
   pron.it: … sua …
@@ -2412,14 +2412,14 @@ dialogue:
   it: Mia zia, quella che canta?
   pron.it: … sciaⁿt
 - Elle ne chantera pas. Il faut que tu lui fasses plaisir.
-  es: No cantará. Tienes que darle una alegría.
+  es: No cantará. Tienes que darle una alegría (hacerle placer).
   pron.es: … shaⁿ*tra* … fas plè*zi‣r*
   it: Non canterà. Bisogna che tu le faccia piacere.
   pron.it: … sciaⁿ*tra* … fas plè*zi‣r*
 - Je veux bien venir, mais je veux que tu ne fasses pas de dinde.
-  es: Vale, iré, pero quiero que no hagas pavo.
+  es: Vale, iré (quiero bien venir), pero quiero que no hagas pavo.
   pron.es: … dèⁿd
-  it: Vengo volentieri, ma voglio che tu non faccia il tacchino.
+  it: Vengo volentieri (voglio ben venire), ma voglio che tu non faccia il tacchino.
   pron.it: … dèⁿd
 - Pourquoi ?
   es: ¿Por qué?
@@ -2435,7 +2435,7 @@ dialogue:
   it: Farò del salmone.
   pron.it: … so*moⁿ*
 - Alors je viens.
-  es: Entonces, iré.
+  es: Entonces, iré (vengo).
   it: Allora vengo.
 - Et il faut que tu apportes ta guitare.
   es: Y tienes que traer tu guitarra.
@@ -2476,32 +2476,32 @@ ex1:
 - Je veux que tu sois là.
   es: Quiero que estés ahí.
   it: Voglio che tu ci sia.
-- Je ferai du saumon pour Noël.
-  es: Haré salmón para Navidad.
-  it: Farò del salmone per Natale.
-- Elle ne chantera pas.
-  es: No cantará.
-  it: Non canterà.
-- Il faut que tu apportes ta guitare.
-  es: Tienes que traer tu guitarra.
-  it: Bisogna che tu porti la tua chitarra.
+- Je ferai de la dinde pour Noël.
+  es: Haré pavo para Navidad.
+  it: Farò il tacchino per Natale.
+- Ma tante ne chantera pas ce soir.
+  es: Mi tía no cantará esta noche.
+  it: Mia zia non canterà stasera.
+- Il faut que tu apportes du saumon.
+  es: Tienes que traer salmón.
+  it: Bisogna che tu porti del salmone.
 
 ex2:
-- Il faut que tu [viennes] pour Noël.
-  es: Tienes que venir por Navidad.
-  it: Bisogna che tu venga per Natale.
-- Je veux que tu ne [fasses] pas de dinde.
-  es: Quiero que no hagas pavo.
-  it: Voglio che tu non faccia il tacchino.
-- Pour que je [puisse] manger autre chose.
-  es: Para que pueda comer otra cosa.
-  it: Perché possa mangiare un'altra cosa.
-- Je [ferai] du saumon.
-  es: Haré salmón.
-  it: Farò del salmone.
-- Il faut que tu [apportes] ta guitare.
-  es: Tienes que traer tu guitarra.
-  it: Bisogna che tu porti la tua chitarra.
+- Il faut que tu [viennes] avec ton oncle.
+  es: Tienes que venir con tu tío.
+  it: Bisogna che tu venga con tuo zio.
+- Je veux que tu [fasses] du saumon.
+  es: Quiero que hagas salmón.
+  it: Voglio che tu faccia del salmone.
+- Je veux que tu [puisses] venir.
+  es: Quiero que puedas venir.
+  it: Voglio che tu possa venire.
+- Elle [fera] du saumon pour Noël.
+  es: Ella hará salmón para Navidad.
+  it: Farà del salmone per Natale.
+- Il faut que tu [apportes] la dinde.
+  es: Tienes que traer el pavo.
+  it: Bisogna che tu porti il tacchino.
 
 culture.es:
 En Francia, la gran cena de Navidad es la del 24 de diciembre, el réveillon, que puede alargarse hasta muy tarde. Entre sus platos típicos están las ostras y el foie gras, y de postre la bûche de Noël, un bizcocho enrollado con forma de tronco de leño.
@@ -2536,12 +2536,12 @@ dialogue:
   it: Prima che tu parta, mangia qualcosa.
   pron.it: … part …
 - J'ai mangé. J'espère que je finirai.
-  es: He comido. Espero acabar.
+  es: He comido. Espero acabar (espero que acabaré).
   pron.es: … žès*pè‣r* … fini*re*
-  it: Ho mangiato. Spero di finire.
+  it: Ho mangiato. Spero di finire (spero che finirò).
   pron.it: … žès*pè‣r* … fini*re*
 - Tu finiras, à condition que tu ne partes pas trop vite.
-  es: Acabarás, siempre que no salgas demasiado deprisa.
+  es: Acabarás, siempre que (a condición de que) no salgas demasiado deprisa.
   pron.es: … fini*ra* … koⁿdi*syoⁿ* …
   it: Finirai, a condizione che tu non parta troppo in fretta.
   pron.it: … fini*ra* … koⁿdi*ssyoⁿ* …
@@ -2551,7 +2551,7 @@ dialogue:
   it: Partirò piano.
   pron.it: … parti*re* …
 - Et après que tu auras fini ?
-  es: ¿Y después de que hayas terminado?
+  es: ¿Y después de que hayas terminado (habrás terminado)?
   it: E dopo che avrai finito?
 - Je dormirai deux jours.
   es: Dormiré dos días.
@@ -2600,9 +2600,9 @@ notes.it:
 8. Personne ne regarde la fin: personne, «nessuno», come soggetto va davanti a ne e al verbo; in italiano basta «nessuno guarda», senza «non». Tout le monde, «tutti» (lezione 64), in francese vuole il verbo al singolare, tout le monde regarde; in italiano «tutti» è plurale: guardano.
 
 ex1:
-- Je dormirai deux jours.
-  es: Dormiré dos días.
-  it: Dormirò due giorni.
+- Tu dormiras demain ?
+  es: ¿Dormirás mañana?
+  it: Dormirai domani?
 - Il faut que tu partes.
   es: Tienes que irte.
   it: Bisogna che tu parta.
@@ -2612,26 +2612,26 @@ ex1:
 - J'espère que tu finiras demain.
   es: Espero que acabes mañana.
   it: Spero che tu finisca domani.
-- Je ferai comme si j'avais le temps.
-  es: Haré como si tuviera tiempo.
-  it: Farò come se avessi tempo.
+- Je ferai comme si je ne savais rien.
+  es: Haré como si no supiera nada.
+  it: Farò come se non sapessi niente.
 
 ex2:
-- Avant que tu [partes], mange quelque chose.
-  es: Antes de que salgas, come algo.
-  it: Prima che tu parta, mangia qualcosa.
-- Tu finiras, à [condition] que tu ne partes pas trop vite.
-  es: Acabarás, siempre que no salgas demasiado deprisa.
-  it: Finirai, a condizione che tu non parta troppo in fretta.
-- Et après que tu [auras] fini ?
-  es: ¿Y después de que hayas terminado?
-  it: E dopo che avrai finito?
-- Je ferai comme [si] j'avais fini.
-  es: Haré como si hubiera terminado.
-  it: Farò come se avessi finito.
-- Sans que personne le [voie] ?
-  es: ¿Sin que nadie lo vea?
-  it: Senza che nessuno lo veda?
+- Avant que je [parte], mange quelque chose.
+  es: Antes de que me vaya, come algo.
+  it: Prima che io parta, mangia qualcosa.
+- Je viendrai, à [condition] que tu ne partes pas.
+  es: Vendré, siempre que no te vayas.
+  it: Verrò, a condizione che tu non parta.
+- Et après que tu [auras] mangé ?
+  es: ¿Y después de que hayas comido?
+  it: E dopo che avrai mangiato?
+- Tu feras comme [si] tu avais fini.
+  es: Harás como si hubieras terminado.
+  it: Farai come se avessi finito.
+- Sans que personne [parte] ?
+  es: ¿Sin que nadie se vaya?
+  it: Senza che nessuno parta?
 
 == 94 B2
 numeral: Quatre-vingt-quatorzième leçon
@@ -2650,9 +2650,9 @@ dialogue:
   it: Cosa Le servo?
   pron.it: … sè‣r
 - N'importe quoi.
-  es: Lo que sea.
+  es: Lo que sea (no importa qué).
   pron.es: nèⁿ*pOrt* …
-  it: Qualunque cosa.
+  it: Qualunque cosa (non importa cosa).
   pron.it: nèⁿ*pOrt* …
 - N'importe quoi ?
   es: ¿Lo que sea?
@@ -2664,7 +2664,7 @@ dialogue:
   es: ¿Un café, entonces?
   it: Allora un caffè?
 - N'importe quel café.
-  es: Cualquier café.
+  es: Cualquier café (no importa qué café).
   it: Qualunque caffè.
 - Vous vous asseyez où ?
   es: ¿Dónde se sienta?
@@ -2672,24 +2672,24 @@ dialogue:
   it: Dove si siede?
   pron.it: … assè*ye* …
 - N'importe où.
-  es: Donde sea.
-  it: Dovunque.
+  es: Donde sea (no importa dónde).
+  it: Dovunque (non importa dove).
 - Je vous apporte l'addition quand ?
   es: ¿Cuándo le traigo la cuenta?
   pron.es: … ladi*syoⁿ* …
   it: Quando Le porto il conto?
   pron.it: … ladi*ssyoⁿ* …
 - N'importe quand.
-  es: Cuando sea.
-  it: Quando vuole.
+  es: Cuando sea (no importa cuándo).
+  it: Quando vuole (non importa quando).
 - Et vous payez comment ?
   es: ¿Y cómo paga?
   pron.es: … pè*ye* …
   it: E come paga?
   pron.it: … pè*ye* …
 - N'importe comment.
-  es: Como sea.
-  it: Come vuole.
+  es: Como sea (no importa cómo).
+  it: Come vuole (non importa come).
 - Vous plaisantez ?
   es: ¿Está de broma?
   pron.es: … plèzaⁿ*te*
@@ -2753,21 +2753,21 @@ ex1:
   it: Provo questo caffè.
 
 ex2:
-- Qu'est-ce que je vous [sers] ?
-  es: ¿Qué le sirvo?
-  it: Cosa Le servo?
-- Je ne suis pas [difficile].
-  es: No soy exigente.
-  it: Non sono difficile.
-- [N'importe] quel café.
-  es: Cualquier café.
-  it: Qualunque caffè.
-- Vous vous [asseyez] où ?
-  es: ¿Dónde se sienta?
-  it: Dove si siede?
-- Vous avez [gagné].
-  es: Ha ganado.
-  it: Ha vinto.
+- Qu'est-ce que tu [prends] ?
+  es: ¿Qué tomas?
+  it: Cosa prendi?
+- Vous n'êtes pas [difficile].
+  es: No es usted exigente.
+  it: Lei non è difficile.
+- [N'importe] quel serveur.
+  es: Cualquier camarero.
+  it: Qualunque cameriere.
+- Vous vous [asseyez] n'importe où ?
+  es: ¿Se sienta donde sea?
+  it: Si siede dovunque?
+- J'ai [gagné] !
+  es: ¡He ganado!
+  it: Ho vinto!
 
 aside.es:
 Quedan pocas lecciones. No hace falta recordarlo todo: lo que has oído y repetido cada día ya está ahí, y la segunda oleada lo irá sacando.
@@ -2792,7 +2792,7 @@ dialogue:
   it: Il francese è una lingua ufficiale in una trentina di paesi.
   pron.it: … Ofi*ssyèl* … traⁿ*tèn* … pè*i*
 - Il est parlé sur cinq continents.
-  es: Se habla en cinco continentes.
+  es: Se habla (es hablado) en cinco continentes.
   pron.es: … koⁿti*naⁿ*
   it: È parlato su cinque continenti.
   pron.it: … koⁿti*naⁿ*
@@ -2837,9 +2837,9 @@ dialogue:
   it: Redige il dizionario.
   pron.it: … diksyO*nè‣r*
 - Le français n'est pas parlé de la même façon partout.
-  es: El francés no se habla igual en todas partes.
+  es: El francés no se habla (no es hablado) igual en todas partes.
   pron.es: … fa*soⁿ* par*tu*
-  it: Il francese non si parla allo stesso modo ovunque.
+  it: Il francese non si parla (non è parlato) allo stesso modo ovunque.
   pron.it: … fa*ssoⁿ* par*tu*
 
 sounds.es:
@@ -2869,38 +2869,38 @@ notes.it:
 8. Dont la première forme date de 1970: dont, «la cui», sostituisce de + nome. Date de è «risale a». La Francophonie è la comunità dei paesi francofoni, non una lingua a parte.
 
 ex1:
-- Le français est une langue officielle.
-  es: El francés es una lengua oficial.
-  it: Il francese è una lingua ufficiale.
-- Il y a plus de locuteurs en Afrique.
-  es: Hay más hablantes en África.
-  it: Ci sono più parlanti in Africa.
-- En Belgique, on dit septante.
-  es: En Bélgica se dice septante.
-  it: In Belgio si dice «septante».
+- Le français est parlé en Afrique.
+  es: El francés se habla en África.
+  it: Il francese è parlato in Africa.
+- Il y a cinq continents.
+  es: Hay cinco continentes.
+  it: Ci sono cinque continenti.
+- En Belgique, le dîner est à midi.
+  es: En Bélgica, el dîner es a mediodía.
+  it: In Belgio il «dîner» è a mezzogiorno.
 - Au Québec, une voiture se dit un char.
   es: En Quebec, el coche se dice «char».
   it: In Quebec una macchina si dice «un char».
-- L'Académie française a été fondée en 1635.
-  es: La Academia Francesa se fundó en 1635.
-  it: L'Accademia francese è stata fondata nel 1635.
+- L'Académie française écrit le dictionnaire.
+  es: La Academia Francesa redacta el diccionario.
+  it: L'Accademia francese redige il dizionario.
 
 ex2:
-- Le français est [parlé] sur cinq continents.
-  es: El francés se habla en cinco continentes.
-  it: Il francese è parlato su cinque continenti.
-- Il y a plus de [locuteurs] en Afrique qu'en Europe.
-  es: Hay más hablantes en África que en Europa.
-  it: Ci sono più parlanti in Africa che in Europa.
-- Bien que la langue [soit] la même.
-  es: Aunque la lengua sea la misma.
-  it: Benché la lingua sia la stessa.
-- En Belgique, on dit [septante].
-  es: En Bélgica se dice septante.
-  it: In Belgio si dice «septante».
-- L'Académie a été [fondée] en 1635.
-  es: La Academia fue fundada en 1635.
-  it: L'Accademia è stata fondata nel 1635.
+- Le français est [parlé] au Québec.
+  es: El francés se habla en Quebec.
+  it: Il francese è parlato in Quebec.
+- Il y a plus de [pays] en Afrique qu'en Europe.
+  es: Hay más países en África que en Europa.
+  it: Ci sono più paesi in Africa che in Europa.
+- Bien que le mot [soit] le même.
+  es: Aunque la palabra sea la misma.
+  it: Benché la parola sia la stessa.
+- En Suisse, on dit [nonante].
+  es: En Suiza se dice nonante.
+  it: In Svizzera si dice «nonante».
+- L'Organisation a été [fondée] en 1970.
+  es: La Organización se fundó en 1970.
+  it: L'Organizzazione è stata fondata nel 1970.
 
 == 96 B2
 numeral: Quatre-vingt-seizième leçon
@@ -2944,12 +2944,12 @@ dialogue:
   it: Volevi dire incinta?
   pron.it: … aⁿ*sèⁿt*
 - Non ! Je voulais dire que j'avais honte de mon retard.
-  es: ¡No! Quería decir que me daba vergüenza mi retraso.
+  es: ¡No! Quería decir que me daba vergüenza mi retraso (que tenía vergüenza).
   pron.es: … oⁿt …
   it: No! Volevo dire che avevo vergogna del mio ritardo.
   pron.it: … oⁿt …
 - Ça, c'est juste.
-  es: Eso sí está bien dicho.
+  es: Eso sí está bien dicho (eso es justo).
   pron.es: … žüst
   it: Questo è giusto.
   pron.it: … žüst
@@ -2970,12 +2970,12 @@ dialogue:
   es: ¿Y ahora?
   it: E adesso?
 - Maintenant je fais attention à tout.
-  es: Ahora tengo cuidado con todo.
+  es: Ahora tengo cuidado (hago atención) con todo.
   pron.es: … ataⁿ*syoⁿ* …
   it: Adesso faccio attenzione a tutto.
   pron.it: … ataⁿ*syoⁿ* …
 - Bravo. Tu veux un verre ?
-  es: Bravo. ¿Quieres una copa?
+  es: Bravo. ¿Quieres una copa (un vaso)?
   it: Bravo. Vuoi un bicchiere?
 - Non, merci. Je suis constipée.
   es: No, gracias. Estoy estreñida.
@@ -3017,9 +3017,9 @@ ex1:
 - Je n'ai pas honte.
   es: No tengo vergüenza.
   it: Non ho vergogna.
-- Je suis enrhumée.
-  es: Estoy resfriada.
-  it: Sono raffreddata.
+- Il est enrhumé aujourd'hui.
+  es: Hoy está resfriado.
+  it: Oggi è raffreddato.
 - Ce médicament est bon.
   es: Este medicamento es bueno.
   it: Questo medicinale è buono.
@@ -3031,21 +3031,21 @@ ex1:
   it: Chiedo il conto.
 
 ex2:
-- Je suis [constipée].
-  es: Estoy estreñida.
-  it: Sono stitica.
-- Et [tu] étais enrhumée.
-  es: Y estabas resfriada.
-  it: E tu eri raffreddata.
-- Il m'a donné un [médicament].
-  es: Me dio un medicamento.
-  it: Mi ha dato un medicinale.
-- Je suis [embarrassée].
-  es: Estoy incómoda.
-  it: Sono imbarazzata.
-- J'avais [honte] de mon retard.
-  es: Tenía vergüenza de mi retraso.
-  it: Avevo vergogna del mio ritardo.
+- Elle est [constipée] aujourd'hui.
+  es: Hoy está estreñida.
+  it: Oggi è stitica.
+- Et [tu] avais honte ?
+  es: ¿Y tenías vergüenza?
+  it: E avevi vergogna?
+- Il m'a donné un [verre].
+  es: Me dio un vaso.
+  it: Mi ha dato un bicchiere.
+- Il est [embarrassé] aujourd'hui.
+  es: Hoy está incómodo.
+  it: Oggi è imbarazzato.
+- Il avait [honte] du médecin.
+  es: Le daba vergüenza el médico.
+  it: Aveva vergogna del medico.
 
 == 97 B2
 numeral: Quatre-vingt-dix-septième leçon
@@ -3074,15 +3074,15 @@ dialogue:
   it: Nel 1659, i due paesi firmarono il trattato dei Pirenei.
   pron.it: … si*gnè‣r* … trè*te* …
 - L'année suivante, Louis XIV épousa la fille du roi d'Espagne.
-  es: Al año siguiente, Luis XIV se casó con la hija del rey de España.
+  es: Al año siguiente, Luis XIV se casó con (esposó) la hija del rey de España.
   pron.es: … süi*vaⁿt* lui ka*tOrz* epu*za* … dès*pañ*
   it: L'anno dopo, Luigi XIV sposò la figlia del re di Spagna.
   pron.it: … süi*vaⁿt* lui ka*tOrz* epu*za* … dès*pagn*
 - Au milieu du fleuve Bidassoa, il y a l'île aux Faisans.
-  es: En medio del río Bidasoa está la isla de los Faisanes.
-  it: In mezzo al fiume Bidasoa c'è l'isola dei Fagiani.
+  es: En medio del río Bidasoa está la isla de los Faisanes (la isla a los faisanes).
+  it: In mezzo al fiume Bidasoa c'è l'isola dei Fagiani (l'isola ai fagiani).
 - Six mois, elle est gérée par la France ; les six autres mois, par l'Espagne.
-  es: Seis meses la administra Francia; los otros seis, España.
+  es: Seis meses la administra Francia (seis meses ella es gestionada por Francia); los otros seis, España.
   pron.es: … že*re* …
   it: Per sei mesi è amministrata dalla Francia; gli altri sei mesi, dalla Spagna.
   pron.it: … že*re* …
@@ -3102,7 +3102,7 @@ dialogue:
   it: Altre hanno fatto il cammino inverso: la vanille (vaniglia) e la guérilla (guerriglia).
   pron.it: do‣tr(ë) … scë*mèⁿ* èⁿ*vèrs* … va*niy* … gheri*ya*
 - Sur l'île aux Faisans, les deux pays se relaient, à tour de rôle.
-  es: En la isla de los Faisanes, los dos países se turnan.
+  es: En la isla de los Faisanes, los dos países se turnan (se relevan, a turno de rol).
   pron.es: … rë*lè* …
   it: Sull'isola dei Fagiani, i due paesi si alternano, a turno.
   pron.it: … rë*lè* …
@@ -3132,15 +3132,15 @@ notes.it:
 7. À tour de rôle: «a turno», ciascuno a sua volta.
 
 ex1:
-- Le Pays basque est partagé.
-  es: El País Vasco está dividido.
-  it: Il Paese Basco è diviso.
+- L'île est partagée par deux pays.
+  es: La isla está dividida entre dos países.
+  it: L'isola è divisa tra due paesi.
 - L'île est gérée par deux pays.
   es: La isla la administran dos países.
   it: L'isola è amministrata da due paesi.
-- Des mots sont passés en espagnol.
-  es: Algunas palabras pasaron al español.
-  it: Alcune parole sono passate in spagnolo.
+- Le mot est passé en français.
+  es: La palabra pasó al francés.
+  it: La parola è passata in francese.
 - Le fleuve est très beau.
   es: El río es muy bonito.
   it: Il fiume è molto bello.
@@ -3149,21 +3149,21 @@ ex1:
   it: L'isola è in mezzo al fiume.
 
 ex2:
-- La frontière entre la France et l'Espagne suit les [Pyrénées].
-  es: La frontera entre Francia y España sigue los Pirineos.
-  it: La frontiera tra la Francia e la Spagna segue i Pirenei.
-- En 1659, les deux pays [signèrent] le traité.
-  es: En 1659, los dos países firmaron el tratado.
-  it: Nel 1659, i due paesi firmarono il trattato.
-- Louis XIV [épousa] la fille du roi d'Espagne.
-  es: Luis XIV se casó con la hija del rey de España.
-  it: Luigi XIV sposò la figlia del re di Spagna.
-- On peut [traverser] la frontière à pied.
-  es: Se puede cruzar la frontera a pie.
-  it: Si può attraversare la frontiera a piedi.
-- Six mois, elle est [gérée] par la France.
-  es: Seis meses la administra Francia.
-  it: Per sei mesi è amministrata dalla Francia.
+- La frontière suit le [fleuve].
+  es: La frontera sigue el río.
+  it: La frontiera segue il fiume.
+- En 1660, le roi [signa] le traité.
+  es: En 1660, el rey firmó el tratado.
+  it: Nel 1660 il re firmò il trattato.
+- Le roi [épousa] la fille de Louis XIV.
+  es: El rey se casó con la hija de Luis XIV.
+  it: Il re sposò la figlia di Luigi XIV.
+- On peut [traverser] le fleuve à pied.
+  es: Se puede cruzar el río a pie.
+  it: Si può attraversare il fiume a piedi.
+- L'île est [gérée] par la France.
+  es: La isla la administra Francia.
+  it: L'isola è amministrata dalla Francia.
 
 == 98 B2
 kind: revision
@@ -3201,23 +3201,23 @@ dialogue:
   refs: 15
   it: Parla molto bene il francese, signora.
 - Merci. Je l'ai appris toute seule.
-  es: Gracias. Lo he aprendido yo sola.
+  es: Gracias. Lo he aprendido yo sola (toda sola).
   refs: 80 81
-  it: Grazie. L'ho imparato da sola.
+  it: Grazie. L'ho imparato da sola (tutta sola).
 - Vous êtes à pied ?
-  es: ¿Va usted a pie?
+  es: ¿Va usted a pie (está usted a pie)?
   refs: 24
-  it: Va a piedi?
+  it: Va a piedi (è a piedi)?
 - Oui. J'aurais dû prendre le métro, mais il y avait une grève.
   es: Sí. Debería haber cogido el metro, pero había huelga.
   refs: 55 86
   it: Sì. Avrei dovuto prendere la metro, ma c'era uno sciopero.
 - Vous avez une carte ?
-  es: ¿Tiene un mapa?
+  es: ¿Tiene un mapa (una carta)?
   refs: 59
-  it: Ha una cartina?
+  it: Ha una cartina (una carta)?
 - Non. Si j'en avais une, je ne vous demanderais rien.
-  es: No. Si tuviera uno, no le preguntaría nada.
+  es: No. Si tuviera uno (si de ello tuviera una), no le preguntaría nada.
   refs: 79 85
   it: No. Se ne avessi una, non Le chiederei niente.
 - Ce n'est pas loin.
@@ -3445,9 +3445,9 @@ dialogue:
   it: France Inter e France Culture parlano tutti i giorni.
   pron.it: … èⁿ*tè‣r* … kül*tü‣r* parl …
 - RFI donne les informations en français facile.
-  es: RFI da las noticias en francés fácil.
+  es: RFI da las noticias (las informaciones) en francés fácil.
   pron.es: èrè*fi* … èⁿfOrma*syoⁿ* …
-  it: RFI dà le notizie in francese facile.
+  it: RFI dà le notizie (le informazioni) in francese facile.
   pron.it: èrè*fi* … èⁿfOrma*ssyoⁿ* …
 - TV5Monde montre des films et des émissions en français.
   es: TV5Monde emite películas y programas en francés.
@@ -3465,14 +3465,14 @@ dialogue:
   it: Ascolta delle canzoni: Brassens, Piaf, Stromae.
   pron.it: … sciaⁿ*soⁿ* bra*ssèⁿs* pyaf stro*me*
 - Lis une bande dessinée : Astérix est né en 1959.
-  es: Lee un cómic: Astérix nació en 1959.
+  es: Lee un cómic (una banda dibujada): Astérix nació en 1959.
   pron.es: li … baⁿd dèsi*ne* aste*riks* …
-  it: Leggi un fumetto: Asterix è nato nel 1959.
+  it: Leggi un fumetto (una striscia disegnata): Asterix è nato nel 1959.
   pron.it: li … baⁿd dèssi*ne* aste*riks* …
 - Tintin, lui, est belge.
-  es: Tintín, en cambio, es belga.
+  es: Tintín, en cambio (él), es belga.
   pron.es: tèⁿ*tèⁿ* … bèlž
-  it: Tintin, invece, è belga.
+  it: Tintin, invece (lui), è belga.
   pron.it: tèⁿ*tèⁿ* … bèlž
 - Lis aussi Le Petit Prince, ou un Maigret de Simenon.
   es: Lee también El principito, o un Maigret de Simenon.
@@ -3486,7 +3486,7 @@ dialogue:
   es: Si puedes, pasa un verano en una ciudad francesa.
   it: Se puoi, passa un'estate in una città francese.
 - Parle français, même quand on te répond en anglais.
-  es: Habla francés, aunque te contesten en inglés.
+  es: Habla francés, aunque te contesten en inglés (incluso cuando se te responde).
   pron.es: … aⁿ*glè*
   it: Parla francese, anche quando ti rispondono in inglese.
   pron.it: … aⁿ*glè*
@@ -3538,21 +3538,21 @@ ex1:
   it: Passo un'estate a Parigi.
 
 ex2:
-- Écoute la [radio].
-  es: Escucha la radio.
-  it: Ascolta la radio.
-- Parle français, [même] quand on te répond.
-  es: Habla francés, aunque te contesten.
-  it: Parla francese, anche quando ti rispondono.
-- Lis une bande [dessinée].
+- J'écoute la [radio] tous les jours.
+  es: Escucho la radio todos los días.
+  it: Ascolto la radio tutti i giorni.
+- [Même] une ligne par jour, c'est bien.
+  es: Incluso una línea al día está bien.
+  it: Anche solo una riga al giorno va bene.
+- Il lit une bande [dessinée].
   es: Lee un cómic.
-  it: Leggi un fumetto.
-- Tintin, lui, est [belge].
-  es: Tintín, en cambio, es belga.
-  it: Tintin, invece, è belga.
-- Si tu peux, [passe] un été dans une ville française.
-  es: Si puedes, pasa un verano en una ciudad francesa.
-  it: Se puoi, passa un'estate in una città francese.
+  it: Legge un fumetto.
+- Mon père est [belge].
+  es: Mi padre es belga.
+  it: Mio padre è belga.
+- Si tu peux, [lis] les journaux.
+  es: Si puedes, lee los periódicos.
+  it: Se puoi, leggi i giornali.
 
 == 100 B2
 numeral: Centième leçon
@@ -3600,9 +3600,9 @@ dialogue:
   it: Il corso successivo si chiama Perfezionamento.
   pron.it: … süi*vaⁿ* sa*pèl* pèrfèksyOn*maⁿ*
 - Tu peux le commencer tout de suite.
-  es: Puedes empezarlo enseguida.
+  es: Puedes empezarlo enseguida (todo de seguida).
   pron.es: … kOmaⁿ*se* …
-  it: Puoi cominciarlo subito.
+  it: Puoi cominciarlo subito (tutto di seguito).
   pron.it: … kOmaⁿ*se* …
 - Chacune de ses premières leçons t'en rapportera une de celles-ci.
   es: Cada una de sus primeras lecciones te traerá de vuelta una de estas.
@@ -3615,7 +3615,7 @@ dialogue:
   it: Così, niente si accumula.
   pron.it: … sakü*mül*
 - Si tu oublies un mot, ce n'est pas grave.
-  es: Si olvidas una palabra, no pasa nada.
+  es: Si olvidas una palabra, no pasa nada (no es grave).
   pron.es: … u*bli* … mo … gra‣v
   it: Se dimentichi una parola, non è grave.
   pron.it: … u*bli* … mo … gra‣v
@@ -3623,14 +3623,14 @@ dialogue:
   es: El francés no se detiene en la lección cien.
   it: Il francese non si ferma alla centesima lezione.
 - Merci d'avoir été là jusqu'au bout.
-  es: Gracias por haber estado aquí hasta el final.
+  es: Gracias por haber estado aquí (de haber estado ahí) hasta el final.
   pron.es: … da*vua‣r* … žüs*ko* …
-  it: Grazie di aver seguito il corso fino in fondo.
+  it: Grazie di aver seguito il corso (di essere stato qui) fino in fondo.
   pron.it: … da*vua‣r* … žüs*ko* …
 - Bonne continuation !
   es: ¡Que te vaya muy bien! (¡buena continuación!)
   pron.es: … koⁿtinüa*syoⁿ*
-  it: Buon proseguimento!
+  it: Buon proseguimento (buona continuazione)!
   pron.it: … koⁿtinüa*ssyoⁿ*
 - Et à bientôt !
   es: ¡Y hasta pronto!
@@ -3660,32 +3660,32 @@ ex1:
 - Je pratique chaque jour.
   es: Practico cada día.
   it: Pratico ogni giorno.
-- Ce n'est pas grave.
-  es: No es grave.
-  it: Non è grave.
-- Merci d'avoir été là.
-  es: Gracias por haber estado aquí.
-  it: Grazie di aver seguito il corso.
-- Une leçon ancienne par jour.
-  es: Una lección antigua al día.
-  it: Una lezione vecchia al giorno.
-- Le français ne s'arrête pas.
-  es: El francés no se detiene.
-  it: Il francese non si ferma.
+- Ce mot n'est pas difficile.
+  es: Esta palabra no es difícil.
+  it: Questa parola non è difficile.
+- Merci d'être là.
+  es: Gracias por estar aquí.
+  it: Grazie di essere qui.
+- Un film par jour.
+  es: Una película al día.
+  it: Un film al giorno.
+- Le cours ne s'arrête pas.
+  es: El curso no se detiene.
+  it: Il corso non si ferma.
 
 ex2:
-- Écoute, lis, [répète], chaque jour.
-  es: Escucha, lee, repite, cada día.
-  it: Ascolta, leggi, ripeti, ogni giorno.
+- [Répète] chaque jour.
+  es: Repite cada día.
+  it: Ripeti ogni giorno.
 - [Bonne] continuation !
   es: ¡Que te vaya muy bien!
   it: Buon proseguimento!
-- Le cours [suivant] s'appelle Perfectionnement.
-  es: El curso siguiente se llama Perfeccionamiento.
-  it: Il corso successivo si chiama Perfezionamento.
-- Si tu [oublies] un mot, ce n'est pas grave.
-  es: Si olvidas una palabra, no pasa nada.
-  it: Se dimentichi una parola, non è grave.
-- [Merci] d'avoir été là jusqu'au bout.
-  es: Gracias por haber estado aquí hasta el final.
-  it: Grazie di aver seguito il corso fino in fondo.
+- Le jour [suivant], je pratique.
+  es: Al día siguiente practico.
+  it: Il giorno dopo pratico.
+- Tu [oublies] un mot ?
+  es: ¿Olvidas una palabra?
+  it: Dimentichi una parola?
+- [Merci] d'avoir écouté jusqu'au bout.
+  es: Gracias por haber escuchado hasta el final.
+  it: Grazie di aver ascoltato fino in fondo.
