@@ -615,6 +615,7 @@ dialogue:
   it: Va bene. Abito al numero dodici di Bank Street.
 - Thank you. I'll come tomorrow, with my wallet.
   it: Grazie. Verrò domani, con il mio portafoglio.
+  pron.it: … *wo*lit
 
 notes.it:
 1. Right. That's forty-three pounds, please: right all'inizio di una frase è "bene, allora", la parola di chi comincia o chiude un'operazione. That's forty-three pounds è il totale: that's, al singolare.
@@ -663,26 +664,29 @@ dialogue:
 - No, she's at the supermarket. Can I help?
   it: No, è al supermercato. Posso aiutarla?
   pron.it: … *su‣*pëma‣kit …
-- Yesterday she paid for my shopping. I want to pay her back.
-  it: Ieri ha pagato la mia spesa. Voglio restituirle i soldi.
-  pron.it: … peid …
+- Yesterday she paid for my shopping. I want to pay her back as soon as I can.
+  it: Ieri ha pagato la mia spesa. Voglio restituirle i soldi appena posso (lett.: appena ci riesco).
+  pron.it: … peid … su‣n …
 - Oh! You're the man with no wallet!
   it: Oh! Lei è l'uomo senza portafoglio!
-- Yes. I'm very sorry about that.
-  it: Sì. Mi dispiace molto per questo.
+- Yes. I'm very sorry about that. I hope it wasn't too much trouble for her.
+  it: Sì. Mi dispiace molto per questo. Spero che non le abbia dato troppo fastidio.
+  pron.it: … *tra*bël …
 - She told me everything when she came home.
   it: Mi ha raccontato tutto quando è tornata a casa.
-- What did she tell you?
-  it: Che cosa le ha detto?
+- What did she tell you, exactly?
+  it: Che cosa le ha detto, esattamente?
+  pron.it: … ig*zèkt*li
 - She had found a wallet there the week before. It's black.
   it: Aveva trovato un portafoglio lì la settimana prima. È nero.
-- Black? That's my wallet! I lost it last week.
-  it: Nero? È il mio portafoglio! L'ho perso la settimana scorsa.
+- Black? That's my wallet! I lost it last week, I guess.
+  it: Nero? È il mio portafoglio! L'ho perso la settimana scorsa, credo.
 - So she paid for your shopping with your own money.
   it: Allora ha pagato la sua spesa con i suoi stessi soldi.
   pron.it: … oun …
-- So I came to pay her back with my own money!
-  it: Quindi sono venuto a restituirle i miei stessi soldi!
+- So I came to pay her back with my own money! Lucky me.
+  it: Quindi sono venuto a restituirle i miei stessi soldi! Beato me (lett.: fortunato io).
+  pron.it: … oun …
 - Come in. We'll have tea, with your money.
   it: Entri. Prenderemo il tè, con i suoi soldi.
 
@@ -736,9 +740,9 @@ title.it: Non vedo l'ora
 
 voices: f m f m f m f m f m f m f
 dialogue:
-- Hello, Tom? It's Anna. I'm coming on Saturday.
-  it: Pronto, Tom? Sono Anna. Vengo sabato.
-  pron.it: … *ka*ming …
+- Hello, Tom? It's Anna. I'm coming on Saturday, by train from London.
+  it: Pronto, Tom? Sono Anna. Vengo sabato, in treno da Londra.
+  pron.it: … *ka*ming … trein …
 - Great! I'm looking forward to seeing you.
   it: Fantastico! Non vedo l'ora di vederti.
   pron.it: … *fo‣*wëd … *si‣*ing …
@@ -752,23 +756,23 @@ dialogue:
 - No, they're near. Do you mind cycling, Anna?
   it: No, sono vicini. Ti dispiace andare in bicicletta, Anna?
   pron.it: … *sai*kling …
-- No, I enjoy cycling.
-  it: No, mi piace andare in bicicletta.
-  pron.it: … in*gioi* …
-- Good. We can cycle to all the colleges.
-  it: Bene. Possiamo andare in bicicletta a tutti i college.
-  pron.it: … *sai*kël …
+- No, I enjoy cycling. I'll bring my own bike.
+  it: No, mi piace andare in bicicletta. Porterò la mia bici.
+  pron.it: … in*gioi* *sai*kling … baik
+- Good. We can cycle to all the colleges. I'll pick you up at the station.
+  it: Bene. Possiamo pedalare fino a tutti i college (lett.: andare in bicicletta fino a tutti i college). Ti vengo a prendere alla stazione.
+  pron.it: … *sai*kël … *ko*ligiz …
 - Well... I stopped cycling last year.
   it: Beh... l'anno scorso ho smesso di andare in bicicletta.
   pron.it: … stopt …
 - Why did you stop? What happened?
   it: Perché hai smesso? Che cosa è successo?
-- I stopped to look at a cow and fell off.
-  it: Mi sono fermata a guardare una mucca e sono caduta.
-  pron.it: … kau … fel …
-- Don't worry. I want to show you the colleges, not cows.
-  it: Non preoccuparti. Voglio farti vedere i college, non le mucche.
-  pron.it: … kauz
+- I stopped to look at a cow and fell off. It was a bit embarrassing.
+  it: Mi sono fermata a guardare una mucca e sono caduta. È stato un po' imbarazzante.
+  pron.it: … stopt … kau … fel … im*bè*rëssing
+- Don't worry. I want to show you the colleges, not cows. Don't forget your helmet.
+  it: Non preoccuparti. Voglio farti vedere i college, non le mucche. Non dimenticare il casco.
+  pron.it: … sciou … kauz … *hel*mit
 - Fine. But if I see a cow, I'll stop.
   it: Va bene. Ma se vedo una mucca, mi fermo.
 
@@ -834,27 +838,27 @@ voices: f m f m f m f m f m f m
 dialogue:
 - Have you made the bed yet?
   it: Hai già fatto il letto?
-- Yes, and I've done the washing-up too.
-  it: Sì, e ho lavato anche i piatti.
-  pron.it: … *wo*scing-ap …
-- Good. And have you done the shopping?
-  it: Bene. E hai fatto la spesa?
-- Not yet. But I've made a list.
-  it: Non ancora. Ma ho fatto una lista.
-  pron.it: … list
-- A list? The shop is closed now.
-  it: Una lista? Il negozio adesso è chiuso.
-- Then I'll make dinner. What have we got?
-  it: Allora preparo io la cena. Che cosa abbiamo?
+- Yes, and I've done the washing-up too, even the stuff in the sink.
+  it: Sì, e ho lavato anche i piatti, perfino la roba nel lavandino.
+  pron.it: … *wo*scing-ap … sink
+- Good. And have you done the shopping, or is that a problem?
+  it: Bene. E hai fatto la spesa, o è un problema?
+- Not yet. But I've made a list of the important things.
+  it: Non ancora. Ma ho fatto una lista delle cose importanti.
+  pron.it: … list …
+- A list? The shop is closed now, so we'll have to go tomorrow.
+  it: Una lista? Il negozio adesso è chiuso, quindi dovremo andare domani.
+- Then I'll make dinner. What have we got in the fridge?
+  it: Allora preparo io la cena (lett.: faccio io la cena). Che cosa abbiamo in frigo?
 - We haven't got any bread, or cheese, or milk.
   it: Non abbiamo né pane, né formaggio, né latte.
-- Nothing? Well, then I've made a decision.
-  it: Niente? Beh, allora ho preso una decisione.
-  pron.it: … di*ssi*žën
+- Nothing? Well, then I've made a decision. It's a hard one.
+  it: Niente? Beh, allora ho preso una decisione. È una decisione difficile.
+  pron.it: … di*ssi*žën …
 - Another decision? What is it this time?
   it: Un'altra decisione? Qual è questa volta?
-- We're eating out. Get your coat.
-  it: Mangiamo fuori. Prendi il cappotto.
+- We're eating out. Get your coat, it's cold outside.
+  it: Mangiamo fuori. Prendi il cappotto, fuori fa freddo.
 - Lovely! Where shall we go? And who's paying?
   it: Bello! Dove andiamo? E chi paga?
   pron.it: … hu‣z *pei*ing
@@ -913,30 +917,33 @@ voices: f m f m f m f m f m f m
 dialogue:
 - Hello, Tom! Have you been waiting long?
   it: Ciao, Tom! Aspetti da molto?
-- For an hour. I've been sitting here since nine.
-  it: Da un'ora. Sono seduto qui dalle nove.
-  pron.it: … *au*ë …
+- For an hour. I've been sitting here since nine, by the window.
+  it: Da un'ora. Sono seduto qui dalle nove, vicino alla finestra.
+  pron.it: … *au*ë … *win*dou
 - Since nine? But we said ten!
   it: Dalle nove? Ma avevamo detto le dieci!
-- I know. I was early. I'm always early.
-  it: Lo so. Ero in anticipo. Sono sempre in anticipo.
+- I know. I was early. I'm always early, and pretty proud of it.
+  it: Lo so. Ero in anticipo. Sono sempre in anticipo, e piuttosto orgoglioso di esserlo.
+  pron.it: … praud …
 - What have you been doing all this time?
   it: Che cosa hai fatto per tutto questo tempo?
-- Drinking coffee. I've drunk four coffees already.
-  it: Ho bevuto caffè. Ne ho già bevuti quattro.
-  pron.it: *drin*king … drank … *ko*fiz …
+- Drinking coffee. I've drunk four coffees already, and read the paper.
+  it: Bevo caffè. Ne ho già bevuti quattro, e ho letto il giornale.
+  pron.it: *drin*king … drank … *ko*fiz … *pei*pë
 - Four! So you've been having a nice time.
   it: Quattro! Quindi ti sei divertito.
   pron.it: … *hè*ving …
-- Not really. I've been shaking for the last half hour.
-  it: Non proprio. Tremo da mezz'ora.
+- Not really. I've been shaking for the last half hour. My feet are cold.
+  it: Non proprio. Tremo da mezz'ora. Ho i piedi freddi.
+  pron.it: … *scei*king … fi‣t …
 - Shaking? Is it the coffee? Or the cold?
   it: Tremi? È il caffè? O il freddo?
-- No, it's the waiter. He's been looking at me for an hour.
-  it: No, è il cameriere. Mi guarda da un'ora.
-  pron.it: … *wei*të …
-- Then let's go. I'll pay.
-  it: Allora andiamo. Pago io.
+- No, it's the waiter. He's been looking at me for an hour. He hasn't stopped for a moment.
+  it: No, è il cameriere. Mi guarda da un'ora. Non smette un attimo.
+  pron.it: … *wei*të … *hè*zënt …
+- Then let's go. I'll pay, and I'll leave the change for the waiter.
+  it: Allora andiamo. Pago io, e lascio il resto (lett.: il cambio) al cameriere.
+  pron.it: … li‣v … ceing' …
 - Wait! One more coffee, please.
   it: Aspetta! Ancora un caffè, per favore.
   pron.it: weit …
@@ -1004,20 +1011,20 @@ title.it: All'aeroporto
 
 voices: f m f m f m f m f m f m
 dialogue:
-- Oh no! We've missed the plane!
-  it: Oh no! Abbiamo perso l'aereo!
-  pron.it: … wi‣v … plein
-- I know. We should have left earlier.
-  it: Lo so. Avremmo dovuto partire prima.
-- We could have taken a taxi.
-  it: Avremmo potuto prendere un taxi.
-  pron.it: … *tei*kën … *tèk*si
+- Oh no! We've missed the plane! It was the last one today.
+  it: Oh no! Abbiamo perso l'aereo! Era l'ultimo di oggi.
+  pron.it: … wi‣v … plein …
+- I know. We should have left earlier, much earlier.
+  it: Lo so. Avremmo dovuto partire prima, molto prima.
+- We could have taken a taxi. It would have been worth every penny.
+  it: Avremmo potuto prendere un taxi. Sarebbe valso ogni centesimo (lett.: ogni penny).
+  pron.it: … *tei*kën … *tèk*si … *pe*ni
 - And we shouldn't have stopped for breakfast.
   it: E non avremmo dovuto fermarci a fare colazione.
   pron.it: … *brek*fëst
-- It was your idea! You wanted a big breakfast.
-  it: È stata un'idea tua! Volevi una colazione abbondante.
-  pron.it: … *won*tid …
+- It was your idea! You wanted a big breakfast, and you ate it all.
+  it: È stata un'idea tua! Volevi una colazione abbondante, e te la sei mangiata tutta.
+  pron.it: … *won*tid … *brek*fëst …
 - And you should have looked at your watch.
   it: E tu avresti dovuto guardare l'orologio.
   pron.it: … lukt …
@@ -1025,11 +1032,12 @@ dialogue:
   it: L'ho fatto! Avremmo potuto correre, ma tu stavi ancora mangiando.
 - We should have stayed at home.
   it: Avremmo dovuto restare a casa.
-- Where is everyone? There's no one at the desk.
-  it: Dove sono tutti? Non c'è nessuno al banco.
-- Wait. Let me check the ticket.
-  it: Aspetta. Fammi controllare il biglietto.
-  pron.it: … cek …
+- Where is everyone? There's no one at the desk. Don't lose the tickets.
+  it: Dove sono tutti? Non c'è nessuno al banco. Non perdere i biglietti.
+  pron.it: … lu‣z …
+- Wait. Let me check the ticket. There might still be a chance.
+  it: Aspetta. Fammi controllare il biglietto. Forse c'è ancora una possibilità (lett.: un'occasione).
+  pron.it: … cek … mait …
 - Well? What does it say?
   it: Allora? Che cosa dice?
 - The flight is tomorrow. We're a day early!
