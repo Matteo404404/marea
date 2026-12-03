@@ -5,8 +5,8 @@ bases: it
 == 76 B2
 numeral: Lesson Seventy-Six
 numeral.pron.it: *le*ssën *se*vënti-siks
-title: Although it was raining
-title.it: Anche se pioveva
+title: The match
+title.it: La partita
 
 voices: f m f m f m f m f m f m f m
 dialogue:
@@ -22,20 +22,16 @@ dialogue:
 - You must be mad. It rained all day.
   it: Sei matto. Ha piovuto tutto il giorno.
   pron.it: … mèd …
-- In spite of the rain, we sang for ninety minutes.
-  it: Nonostante la pioggia, abbiamo cantato per novanta minuti.
-  pron.it: … spait … sèng …
+- We sang for ninety minutes in the rain.
+  it: Abbiamo cantato per novanta minuti sotto la pioggia.
 - And who won? Did your team play well?
   it: E chi ha vinto? La tua squadra ha giocato bene?
-- We lost four nil. However, nobody went home early.
-  it: Abbiamo perso quattro a zero. Tuttavia nessuno è tornato a casa presto.
-  pron.it: … nil hau*e*vë …
-- Even though you were losing?
-  it: Anche se perdevate?
-  pron.it: … dhou … *lu‣*zing
-- Despite the score, the singing never stopped.
-  it: Nonostante il risultato, il canto non si è mai fermato.
-  pron.it: di*spait* … sko‣ … *sing*ing …
+- We lost four nil. But nobody went home early.
+  it: Abbiamo perso quattro a zero. Ma nessuno è tornato a casa prima della fine.
+- Not even at three nil down?
+  it: Nemmeno sotto di tre gol (tre a zero giù)?
+- Not even then. The singing never stopped.
+  it: Nemmeno allora. I cori non si sono mai fermati.
 - Weren't you cold and wet in that rain?
   it: Non avevi freddo, e non eri bagnato, sotto quella pioggia?
 - Freezing. And wet. And the tickets were dear.
@@ -50,30 +46,25 @@ dialogue:
   it: E che cosa fai per il resto dell'anno?
 
 sounds.it:
-1. Match si dice mèc', con la è aperta di black (lezione 12) e c' come in much (lezione 20); mad è mèd, con la stessa è, e sang è sèng: la a scritta si dice è, non "a". Voice è vois, con il dittongo oi, e la c finale vale s.
-2. Although si dice o‣l*dhou*, con la o‣ lunga di all (lezione 11), poi dh come in the (lezione 4) e il dittongo ou di go (lezione 6): la voce è sull'ultima sillaba, e though, da solo, è dhou. Despite è di*spait*, con la voce sulla seconda sillaba e il dittongo ai di my (lezione 12), e however è hau*e*vë, con la voce su e.
+1. Although si dice o‣l*dhou*: le lettere ough qui sono il dittongo ou di go, e la voce cade sull'ultima sillaba. Though, da solo, è dhou.
 
 notes.it:
-1. Sorry. I can't talk much. I've lost my voice: voice (parola nuova) è "voce": lose your voice, "perdere la voce", con lost (lezione 24) al present perfect, I've lost. Lost torna più avanti, we lost four nil: prima ha perso la voce, poi la partita.
-2. Were you at the match?: match (parola nuova) è "partita", di calcio, di tennis, di rugby: a football match. Si dice anche game (parola nuova), ma match è più comune in Gran Bretagna per il calcio. At the match è "alla partita", e si dice go to the match, "andare alla partita". Match vuol dire anche "fiammifero", e il plurale è matches.
-3. Of course. Although it was raining, we went: although (parola nuova) è "benché, anche se": introduce un contrasto, e vuole una frase completa con il suo verbo, all'indicativo: although it was raining, mai un congiuntivo come in italiano, "benché piovesse". Dopo la frase con although non si mette but: Although it was raining, we went, mai "although..., but we went". Si può anche girare la frase: We went, although it was raining. You must be mad (mad, parola nuova) è "sei matto": mad è "pazzo", e in britannico vuol dire soprattutto questo; negli Stati Uniti si usa spesso anche per "arrabbiato".
-4. In spite of the rain, we sang for ninety minutes: in spite of (spite, parola nuova, "dispetto") è "nonostante", e vuole un nome o un -ing, non una frase con il verbo: in spite of the rain, in spite of working all day. Sang (parola nuova) è il passato di sing, "cantare": sing - sang - sung. For ninety minutes (for, lezione 8; ninety, lezione 38) è "per novanta minuti": for e un periodo di tempo.
-5. And who won? Did your team play well?: who won? (won, lezione 54) non vuole did, perché who è il soggetto, come what happened? (lezione 75). Did your team play well? (team, lezione 65; play, lezione 11) è la domanda normale con did: "la tua squadra ha giocato bene?".
-6. We lost four nil. However, nobody went home early: four nil (nil, parola nuova) è "quattro a zero": nil è lo zero del calcio inglese, e nei punteggi si dice anche four-nil. However (parola nuova) è "tuttavia, però": sta all'inizio della frase, con la virgola dopo, e dice che la frase che segue è una sorpresa. È più scritto e più formale di but: but nobody went home early dice la stessa cosa, ma however sta bene nel parlato di chi racconta. Con however non si unisce una frase all'altra con una virgola: due frasi, con un punto. Nobody went (lezione 36) vuole il verbo al singolare, e went home (lezione 22) non vuole to.
-7. Even though you were losing?: even though (even, lezione 67; though, parola nuova) è "anche se, pur se": dice lo stesso di although, ma con più forza, per un fatto che sorprende. Losing (parola nuova) è la forma in -ing di lose: even though you were losing, "anche se stavate perdendo". Non va confuso con even if, "anche se" di una cosa possibile: I'll go even if it rains, "andrò anche se piove", cioè se pioverà. Even though dice una cosa che è un fatto, even if una cosa che può essere: l'italiano "anche se" dice tutte e due.
+1. I've lost my voice: lose your voice, "perdere la voce", al present perfect perché la voce manca adesso.
+2. Were you at the match?: match è la partita: a football match. In Gran Bretagna si dice match più spesso di game. Match vuol dire anche "fiammifero".
+3. Although it was raining, we went: although, "benché, anche se", vuole una frase con il suo verbo all'indicativo: although it was raining, dove l'italiano preferisce il congiuntivo, "benché piovesse". Dopo la frase con although non si aggiunge but: mai "although it was raining, but we went". Lo stesso contrasto si dice in altri modi:
 
 | Parola | Dopo | Senso | Esempio |
 |---|---|---|---|
-| although, though, even though | frase con il verbo | benché, anche se | Although it was raining, we went. |
-| in spite of, despite | nome o -ing | nonostante | In spite of the rain, we sang. |
+| although, even though | frase con il verbo | benché, anche se | Although it was raining, we went. |
+| in spite of, despite | nome o -ing | nonostante | Despite the rain, we sang. |
 | however | frase nuova, con la virgola | tuttavia | However, nobody went home. |
 
-8. Despite the score, the singing never stopped: despite (parola nuova) è come in spite of, ma senza of: despite the score, "nonostante il risultato". Non si dice "despite of". Score (parola nuova) è "risultato, punteggio" di una partita: what's the score?, "come va, quanto è il risultato?". Singing (parola nuova) è la forma in -ing di sing, qui usata come nome: the singing, "il cantare, il canto". Never stopped (stopped, lezione 59) è "non si è mai fermato".
-9. Weren't you cold and wet in that rain?: weren't you...? (weren't, lezione 43) è una domanda con la negazione, "non avevi freddo?", e chi la fa si aspetta un sì. Cold (lezione 13) e wet (lezione 67) sono "freddo" e "bagnato", con be: you were cold, "avevi freddo", mai "you had cold".
-10. Freezing. And wet. And the tickets were dear: freezing (parola nuova) è "gelido, che gela": freezing è più forte di cold, e I'm freezing è "gelo, muoio di freddo". Una risposta senza verbo, come Freezing. And wet. è normale nel parlato: se ne capisce il soggetto. Dear (lezione 30, in dearer) qui è "caro, costoso", detto di un prezzo: the tickets were dear, "i biglietti erano cari". Tickets (lezione 6) è il plurale di ticket.
-11. So was it a terrible day?: so (lezione 38) all'inizio di una domanda è "quindi, dunque". Terrible (parola nuova) è "terribile, pessimo": a terrible day, "una giornata pessima". Nel parlato terrible dice quasi "molto brutto", e non fa paura.
-12. Even though we lost, it was the best day of the year!: the best (best, lezione 33) è "il migliore", e the best day of the year è "il giorno più bello dell'anno": con il superlativo si dice of, non "in the year".
-13. What do you do the rest of the year?: rest (lezione 17) qui è "il resto", e the rest of the year è "il resto dell'anno": the rest of the day, the rest of the week. Do you do (do, lezione 5) è il verbo di tutti i giorni: "che cosa fai?". La battuta è questa: il tifoso ha perso, ha preso la pioggia, ha perso la voce e ha pagato caro, e dice che è stato il giorno più bello dell'anno. L'amico non commenta: gli chiede che cosa fa per gli altri trecentosessantaquattro giorni, e così fa capire che la sua vita, senza la partita, deve essere piuttosto triste.
+Despite non vuole of: mai "despite of". However è più scritto di but. You must be mad: mad è "pazzo"; nell'inglese americano anche "arrabbiato". Must qui è una deduzione (lezione 64).
+4. We sang for ninety minutes in the rain: sing - sang - sung. In the rain, "sotto la pioggia", con in.
+5. We lost four nil: nil è lo zero dei risultati sportivi britannici: four nil, "quattro a zero". Three nil down, "sotto di tre a zero".
+6. Not even at three nil down?: not even, "nemmeno", senza verbo: è una domanda di sorpresa. Not even then, "nemmeno allora".
+7. Freezing. And wet. And the tickets were dear: freezing, "gelido", è più forte di cold: I'm freezing, "sto gelando". Dear qui è "caro" di prezzo (lezione 30).
+8. Even though we lost, it was the best day of the year!: even though è un although più forte, per un fatto che sorprende. Non confonderlo con even if, "anche se" per una cosa solo possibile: I'll go even if it rains. L'italiano usa "anche se" per tutti e due.
 
 ex1:
 - I've lost my voice.
@@ -263,19 +254,18 @@ dialogue:
 - A holiday? We have a deadline on Monday.
   it: Una vacanza? Lunedì abbiamo una scadenza.
   pron.it: … *ded*lain …
-- What I want is a week by the sea.
-  it: Quello che voglio è una settimana al mare.
+- Just a week by the sea.
+  it: Solo una settimana al mare.
 - Last year it was you who asked for more work.
   it: L'anno scorso sei stato tu a chiedere più lavoro.
 - I asked for more money, not more work.
   it: Ho chiesto più soldi, non più lavoro.
-- What you have is a good job.
-  it: Quello che hai è un buon lavoro.
-- What I have is three phones, two computers and no lunch.
-  it: Quello che ho sono tre telefoni, due computer e nessun pranzo.
-  pron.it: … founz … këm*pyu‣*tëz …
-- You're right. What I need is a holiday too.
-  it: Hai ragione. Quello che serve a me è una vacanza, anch'io.
+- You've got a good job here.
+  it: Qui hai un buon lavoro.
+- I've got three phones, two computers and no lunch.
+  it: Ho tre telefoni, due computer e niente pranzo.
+- You're right. I could do with a holiday too.
+  it: Hai ragione. Anche a me farebbe comodo (potrei fare con) una vacanza.
 - Really? Then we can both go!
   it: Davvero? Allora possiamo andare tutti e due!
   pron.it: … bouθ …
@@ -293,22 +283,15 @@ dialogue:
 - What I need now is a new job.
   it: Quello che mi serve adesso è un nuovo lavoro.
 
-sounds.it:
-1. Exhausted si dice eg*zo‣*stid, con la voce sulla seconda sillaba: la h non si sente, ex- diventa egz, e la o‣ lunga è quella di all (lezione 11), anche se si scrive au. Dopo st, -ed è una sillaba in più, id.
-2. Deadline si dice *ded*lain, con la e di bed (lezione 34) e il dittongo ai di my (lezione 12). Cover si dice *ka*vë, con la a breve di cup (lezione 1), come love (lezione 25) e come (lezione 26): la o si scrive, la a si dice.
-3. Both si dice bouθ, con il dittongo ou di go (lezione 6) e θ come in think (lezione 38). Phones si dice founz: ph è f, la o è ou, e la s finale è una z, come in is (lezione 4).
-
 notes.it:
-1. I'm exhausted, sir. What I need is a holiday: exhausted (parola nuova) è "esausto", più forte di tired (lezione 3). What I need is a holiday è una frase "scissa": al posto di I need a holiday si mette what + soggetto + verbo, poi is, e in fondo la cosa che conta, a holiday. Si legge "quello che mi serve è una vacanza", e la parte più importante viene per ultima. Need (parola nuova) è "avere bisogno di, servire": I need a holiday, "mi serve una vacanza". Dopo is il verbo resta singolare anche quando segue un plurale: nel parlato si dice What I have is three phones. Non c'è un tempo nuovo: la frase di oggi si fa con what e is.
-2. A holiday? We have a deadline on Monday: deadline (parola nuova) è la "scadenza", il giorno in cui un lavoro deve essere finito. Si dice meet a deadline, "rispettare una scadenza", e miss a deadline, "mancarla". On Monday (Monday, lezione 66) vuole on, come con tutti i giorni: on Monday, on Sunday, mai "in Monday".
-3. What I want is a week by the sea: want (lezione 6) segue lo stesso schema, What I want is.... By the sea (by, lezione 52; sea, lezione 8) è "in riva al mare, vicino al mare": by dice "accanto a", come by the door (door, lezione 36). Week (lezione 36) è "settimana": a week by the sea, "una settimana al mare".
-4. Last year it was you who asked for more work: it was you who è la seconda frase scissa della lezione: serve per dire chi è stato. L'italiano dice "sei stato tu a chiedere"; l'inglese mette it + be + la persona + who + il verbo: It was you who asked, It was Mary who called. Per una cosa si usa that: It was the phone that I lost, not the keys (keys, lezione 64). Il tempo di be segue la storia: it was nel passato, it is nel presente. Ask for (asked, lezione 66; ask, lezione 77) è "chiedere" una cosa: ask for more work, ask for a coffee. L'italiano non ha preposizione, e l'inglese ce l'ha: "ask a coffee" non si dice. Ask senza for si usa per le domande: ask a question.
-5. I asked for more money, not more work: money (lezione 9) e work (lezione 16): more money e more work (more, lezione 25). Work, "lavoro", non si conta: non ha plurale e non vuole a. Per un impiego, un lavoro preciso, si dice a job (job, lezione 9): a good job, ma a lot of work. Not more work è la correzione: l'ho chiesto io, ma non volevo questo.
-6. What you have is a good job. What I have is three phones, two computers and no lunch: phones (phone, lezione 36) e computers (parola nuova, "computer": il plurale è computers) sono plurali. No lunch (lunch, lezione 75) è "nessun pranzo": no davanti a un nome dice "nessuno, niente", come no money. Lo scherzo: ha più telefoni che pranzi, perché lavora troppo.
-7. You're right. What I need is a holiday too. Really? Then we can both go!: right (lezione 34) qui vuol dire "giusto": you're right, "hai ragione", mai "you have reason". Too (lezione 18) in fondo alla frase è "anche": a holiday too, "anche una vacanza". Really (lezione 29) è "davvero?", detto con sorpresa. Then (lezione 13) qui è "allora". Both (parola nuova) è "tutti e due, entrambi": si mette dopo can e prima del verbo, we can both go, o dopo il pronome, we both like tea: we both can go è più raro. Con un nome: both phones, "tutti e due i telefoni".
-8. No, no. It's me who's going tonight: it's me who's going è la frase scissa nel parlato di tutti i giorni. It is I who am going esiste, ma è molto formale e più raro: con me si dice it's me. Tonight (lezione 8) è "stasera, stanotte", senza preposizione, come tomorrow (lezione 27).
-9. Exactly. That's why you'll cover for me: exactly (parola nuova) è "esatto, appunto", una risposta da sola. That's why (that's, lezione 6; why, lezione 9) è "ecco perché, per questo". Cover for (cover, parola nuova) è "sostituire qualcuno che è assente, fare le sue veci": I'll cover for you tomorrow, "domani ti sostituisco". Cover, preso da solo, vuol dire anche "coprire" e "copertina": a book cover.
-10. It was you who asked for more work. Now you have mine: mine (lezione 24) è "il mio" senza nome: mine, il mio lavoro, come yours (lezione 24). La battuta è questa: il dipendente ha chiesto una vacanza, e il capo gliela rigira. L'anno scorso aveva chiesto più lavoro, e ora ha tutto il lavoro del capo, mentre il capo parte. What I need now is a new job (now, lezione 46; new, lezione 71) è l'ultima frase scissa, e l'unica soluzione che gli resta.
+1. I'm exhausted, sir. What I need is a holiday: exhausted, "esausto", è più forte di tired. What I need is a holiday mette in fondo, in rilievo, la cosa che conta: "quello che mi serve è una vacanza". Si fa con what + soggetto + verbo, poi is. Need, "avere bisogno di", si usa spesso dove l'italiano dice "mi serve".
+2. We have a deadline on Monday: deadline è la scadenza di un lavoro: meet a deadline, "rispettarla", miss a deadline, "mancarla". Just a week by the sea: by the sea, "in riva al mare, al mare": by è "accanto a".
+3. Last year it was you who asked for more work: per dire chi è stato, l'inglese mette it + be + la persona + who: it was you who asked, dove l'italiano dice "sei stato tu a chiedere". Per una cosa si usa that: it was the phone that I lost. Ask for, "chiedere" una cosa, vuole for: ask for more money; ask senza for è per le domande: ask a question.
+4. I asked for more money, not more work: work non si conta: more work, a lot of work. Un impiego è a job: a good job.
+5. You're right. I could do with a holiday too: you're right, "hai ragione": mai "you have reason". I could do with, "mi farebbe comodo, ci vorrebbe": I could do with a coffee. Il pranzo saltato di poco prima ha la sua parola: no lunch, "niente pranzo".
+6. Then we can both go!: both, "tutti e due, entrambi", va dopo il verbo modale e prima del verbo principale: we can both go; davanti a un nome, both phones.
+7. No, no. It's me who's going tonight: nel parlato si dice it's me who..., non it is I who..., che è molto formale.
+8. Exactly. That's why you'll cover for me: exactly, "esatto, appunto", basta da solo come risposta. That's why, "ecco perché". Cover for someone è "sostituire chi è assente, prendere il suo posto"; cover da solo è "coprire", e anche "copertina".
 
 ex1:
 - What I want is a cup of tea.
@@ -350,23 +333,19 @@ dialogue:
 - Great idea! Let's invite everyone. The more, the merrier.
   it: Ottima idea! Invitiamo tutti. Più siamo, meglio è (più, più allegri).
   pron.it: … *me*rië
-- The more guests, the more food we need.
-  it: Più ospiti, più cibo ci serve.
-  pron.it: … ghests …
-- The bigger the cake, the happier the guests.
-  it: Più grande è la torta, più contenti sono gli ospiti.
-  pron.it: … *hè*pië …
+- Then we'll need a lot of food.
+  it: Allora ci servirà un sacco di cibo.
+- I'll make a big cake. Guests love cake.
+  it: Farò una torta grande. Agli ospiti piacciono le torte.
 - But our flat is so small. Where will they sit?
   it: Ma il nostro appartamento è così piccolo. Dove si siederanno?
-- On the floor! The smaller the flat, the warmer the party.
-  it: Per terra! Più piccolo è l'appartamento, più calda è la festa.
-  pron.it: … flo‣ …
+- On the floor! A small flat makes a warm party.
+  it: Per terra! Un appartamento piccolo fa una festa calda.
 - And the music? Not too loud, please.
   it: E la musica? Non troppo alta, per favore.
   pron.it: … *myu‣*zik … laud …
-- The louder, the better! It's a party!
-  it: Più forte è, meglio è! È una festa!
-  pron.it: … *lau*dë …
+- Loud, of course! It's a party!
+  it: Alta, certo! È una festa!
 - The longer they stay, the less we sleep.
   it: Più restano, meno dormiamo.
   pron.it: … *lon*ghë …
@@ -382,29 +361,23 @@ dialogue:
   it: Più siamo, meglio è? Allora io resto da mamma.
   pron.it: … *stei*ing …
 
-sounds.it:
-1. Guests si dice ghests, con la e di bed (lezione 34): la u si scrive e non si dice, e gh è la g dura davanti a e, come in get (lezione 16). Cares si dice keëz, con c dura, il suono eë di where (lezione 26) e una z finale: la r non si sente da sola.
-2. Merrier si dice *me*rië e happier *hè*pië, con la voce sulla prima sillaba. La fine -ier è ië, come in here (lezione 1), con la ë debole in fondo. Merry è *me*ri, con la e di bed, mai "mèrri": le doppie non si dicono.
-3. Loud si dice laud, con il dittongo au di now (lezione 46), e louder è *lau*dë. Music si dice *myu‣*zik, con la voce sulla prima sillaba: mu si legge myu‣, con la y di yes (lezione 1) e la u‣ lunga di you (lezione 1), e s è una z.
-
 notes.it:
-1. Shall we have a party on Saturday night? Great idea! Let's invite everyone. The more, the merrier: shall we (shall, lezione 36) è la proposta, "facciamo?", come let's (lezione 13). Have a party (party, lezione 69; have, lezione 8) è "fare una festa": mai "make a party". Great (lezione 54) qui è "ottimo", e invite (lezione 18) è "invitare". The more, the merrier è un proverbio: merrier (parola nuova) è il comparativo di merry, "allegro". Merry oggi è una parola un po' antica, e si sente in Merry Christmas e in questo proverbio. Si traduce "più siamo, meglio è", e vuol dire che una festa con più gente è migliore. È la lezione di oggi: la costruzione the + comparativo, the + comparativo.
-2. The more guests, the more food we need. The bigger the cake, the happier the guests: la costruzione dice che due cose crescono insieme, "più... più...". Si mette the davanti a tutte e due le parti: in questo caso the non è l'articolo, vuol dire "di quanto... di tanto". Con un nome si usa the more: the more guests (guests, parola nuova, "ospiti"), the more food (food, lezione 75; need, lezione 78). Con un aggettivo corto si aggiunge -er: bigger (lezione 24), happier (parola nuova, da happy, lezione 19, con la y che diventa i). Con un aggettivo lungo si usa the more: the more tired I am, the less I eat (tired, lezione 3; less, lezione 46; eat, lezione 44). Il verbo si può togliere: the bigger the cake (cake, lezione 25), the happier the guests, senza is. Il comparativo sta all'inizio di ogni parte, e il resto della frase segue nell'ordine normale: soggetto e verbo.
+1. Let's invite everyone. The more, the merrier: è un proverbio, "più siamo, meglio è", alla lettera "più, più allegri". Merry, "allegro", oggi si sente quasi solo qui e in Merry Christmas. La costruzione the + comparativo, the + comparativo dice che due cose crescono insieme, "più... più...":
 
 | Costruzione | Esempio |
 |---|---|
 | the more + nome | The more guests, the more food. |
 | the + aggettivo in -er | The bigger the cake, the happier the guests. |
-| the more + aggettivo lungo | The more tired I am, the less I eat. |
 | soggetto e verbo in tutte e due | The longer they stay, the less we sleep. |
 
-3. But our flat is so small. Where will they sit? On the floor! The smaller the flat, the warmer the party: so (lezione 38) davanti a un aggettivo è "così": so small. Flat (lezione 30) è "appartamento". Will they sit (will, lezione 36; sit, lezione 32) è la domanda al futuro, "dove si siederanno?". Floor (parola nuova) è il "pavimento", e on the floor è "per terra": in una stanza non si dice on the ground: ground (parola nuova) è la terra all'aperto. Smaller (lezione 30) e warmer (lezione 27): warm è "caldo" di una temperatura, ma di una festa vuol dire "calorosa, accogliente".
-4. And the music? Not too loud, please. The louder, the better!: music (parola nuova) è "musica", e non si conta: music, mai "musics", come money (lezione 9). Loud (parola nuova) è "forte" di un suono: loud music, "musica alta", e louder (parola nuova) è "più forte". Per il volume non si dice high music: high (lezione 10) è per l'altezza, e per un suono acuto, a high note. Too (lezione 18) davanti a un aggettivo è "troppo": not too loud. The louder, the better: senza nome e senza verbo è la forma più breve, e va bene per un proverbio. The better (better, lezione 33) è il comparativo di good, e si dice anche così: the sooner, the better, "prima è, meglio è", the bigger, the better.
-5. The longer they stay, the less we sleep: longer (parola nuova) è il comparativo di long (lezione 15): "più a lungo", the longer they stay, "più restano". Qui ogni parte ha il suo verbo, they stay e we sleep, nell'ordine normale. Stay (lezione 36) è "restare, rimanere", e sleep (lezione 16) è "dormire". Less (lezione 46) è il contrario di more: the less we sleep, "meno dormiamo".
-6. Who cares? We can sleep on Sunday: cares (parola nuova) viene da care, "importare, stare a cuore": Who cares? è "chi se ne importa?", e dice che la cosa non conta. Nel parlato è spiccio, e a un orecchio sensibile suona scortese. Per dire "non mi importa" si dice I don't care. On Sunday (Sunday, lezione 64) vuole on, come on Saturday night: con i giorni si usa on.
-7. How many people have you invited?: how many (many, lezione 40) è "quanti", con un plurale: how many people. People (lezione 57) vuole il plurale: people have, mai "people has". Have you invited? è il present perfect (lezione 31), "hai invitato", e invited (parola nuova) è il participio di invite (lezione 18), con -ed come in washed (lezione 22): la domanda guarda a quello che è già fatto adesso.
-8. Forty. Well, forty-two: forty-two (forty, lezione 6) è "quarantadue". Well (lezione 22) all'inizio di una frase che corregge è "anzi, beh": Forty. Well, forty-two, "quaranta. Anzi, quarantadue". La correzione va verso l'alto, ed è la battuta: chi ha invitato non sa nemmeno quanti sono.
-9. The more, the merrier? Then I'm staying at Mum's: la battuta è questa: il proverbio ha un punto di domanda, e chi lo sente si preoccupa. In un appartamento piccolo quarantadue invitati sono troppi, e chi non ha organizzato la festa preferisce andarsene. Staying (parola nuova, da stay, lezione 36) è "stare, alloggiare": I'm staying at Mum's, "sto da mamma", con la forma in -ing per un'azione già decisa per i prossimi giorni. Mum's (lezione 77) è "casa di mamma": 's senza nome è la casa o il negozio di qualcuno, come hairdresser's (lezione 71). Mum è la parola britannica per "mamma", e negli Stati Uniti si dice mom.
+Qui the non è l'articolo. Il verbo si può togliere quando si capisce: the bigger the cake, the happier the guests. Si dice anche the sooner, the better, "prima è, meglio è".
+2. Then we'll need a lot of food: guest è l'ospite, chi viene invitato; host è chi riceve. Have a party, "fare una festa", con have: mai "make a party".
+3. On the floor!: floor è il pavimento di una stanza, ground la terra all'aperto: sit on the floor, sit on the ground. A warm party è una festa calorosa: warm, detto di persone e incontri, è "accogliente".
+4. And the music? Not too loud, please: music non si conta. Loud, "forte, alto", è il volume di un suono: loud music, "musica alta"; high è per l'altezza e per una nota acuta.
+5. The longer they stay, the less we sleep: less, "meno", è il contrario di more.
+6. Who cares? We can sleep on Sunday: Who cares? è "chi se ne importa?", spiccio e informale; "non m'importa" è I don't care.
+7. Forty. Well, forty-two: well qui corregge, "anzi".
+8. Then I'm staying at Mum's: at Mum's, "da mamma", a casa sua: 's senza nome dopo indica la casa o il negozio di qualcuno, come at the hairdresser's (lezione 71). Il present continuous dice una decisione già presa.
 
 ex1:
 - The longer we wait, the more tired I am.
@@ -477,20 +450,15 @@ dialogue:
 - But on the day it is closed, nobody knows the way.
   it: Ma il giorno in cui è chiuso, nessuno sa la strada.
 
-sounds.it:
-1. Underground si dice andë*graund*: under comincia con la a breve di cup (lezione 1), anche se si scrive u, e ground ha il dittongo au di now (lezione 46). Tunnels è *ta*nëlz, con la stessa a breve di cup, e la voce sulla prima sillaba. Railway è *reil*wei, con ei di day (lezione 16) due volte.
-2. Platform si dice *plèt*fo‣m, con la è aperta di black (lezione 12) e la o‣ lunga di all (lezione 11): la r non si sente. Gap è ghèp, con la stessa è di black: nella pronuncia figurata la g dura davanti a è si scrive gh. Escalators è *e*skëleitëz, con la voce sulla prima sillaba e c che si legge k.
-3. Steam si dice sti‣m, con la i‣ lunga di tea (lezione 1): ea si legge i‣. Straight è streit, con ei di day, e le lettere gh non si sentono. World è wë‣ld, con la ë‣ lunga di work (lezione 16): la o si scrive, la ë‣ si dice. Politely è pë*lait*li, con la voce sulla seconda sillaba e il dittongo ai di my (lezione 12).
-
 notes.it:
-1. London has the oldest underground railway in the world: oldest (parola nuova) è "il più antico": è il superlativo di old (lezione 19), con the e -est. Il superlativo vuole in davanti a un luogo o a un gruppo, in the world, in the town (town, lezione 33), e of davanti a un periodo o a un plurale, the best day of the year (lezione 76), the best of all. Underground (parola nuova) è "sotterraneo", e railway (parola nuova) è "ferrovia": una railway che va sotto la città. World (parola nuova) è "mondo".
-2. The first line was opened in eighteen sixty-three, and trains ran on steam: line (parola nuova) è "linea", e was opened (opened, parola nuova) è il passivo del passato: was + participio, come was designed (lezione 52), "fu aperta", senza dire da chi. Gli anni si dicono a coppie di cifre: eighteen sixty-three (1863), come sixteen oh five (lezione 69). Ran (parola nuova) è il passato di run (lezione 16): run - ran - run, e run on steam (steam, parola nuova), "andare a vapore". I treni sono trains (train, parola nuova). Nel 1863 la prima linea della metropolitana del mondo aprì a Londra.
-3. It is called the Tube because many lines run in round tunnels: is called (lezione 65) è il passivo del presente, "si chiama". The Tube (Tube, parola nuova, "tubo") è il nome della metropolitana di Londra, perché molte linee corrono in gallerie tonde: tunnels (parola nuova) è "gallerie". Il nome ufficiale è the Underground. Per l'americano la metropolitana è the subway, ma in Gran Bretagna subway è un sottopassaggio per i pedoni. Because (lezione 50) vuole una frase con il suo verbo, e many lines (many, lezione 40) il plurale. Round (lezione 65) qui è un aggettivo, "tondo".
-4. A voice on the platform says "Mind the gap". The gap is the space between train and platform: platform (parola nuova) è la "banchina" della stazione, e in una stazione di treni anche il binario: platform nine, "binario nove". Mind (lezione 51) qui è "fare attenzione a": mind the gap, "attenzione allo spazio". Si dice anche Mind the dog (dog, lezione 16), "attento al cane". Gap (parola nuova) è "vuoto, spazio" tra due cose, e space (parola nuova) è "spazio": between (parola nuova) è "tra, fra" due cose, between train and platform.
-5. The famous map was drawn in nineteen thirty-three by Harry Beck. The lines are straight on the map, but not in the streets: famous (parola nuova) è "famoso", map (parola nuova) "mappa, cartina", e was drawn (drawn, parola nuova) è il passivo di draw, "disegnare": draw - drew - drawn. By (lezione 52) dice chi ha disegnato, come designed by. Nineteen thirty-three è il 1933, e Harry Beck (Harry, lezione 33, in Harry's) era un disegnatore che lavorava per la metropolitana. Straight (parola nuova) è "dritto": sulla mappa le linee sono dritte, e le stazioni stanno in ordine, ma le distanze non sono vere: due stazioni che sembrano lontane possono essere vicine a piedi. Streets (street, lezione 10) è il plurale. Dopo but non si ripete il verbo: but not in the streets, "ma non nelle strade".
-6. On escalators people stand on the right and walk on the left. If you stand on the left, someone says "Excuse me", very politely: escalators (parola nuova) sono le "scale mobili", e a Londra si sta in piedi a destra e si cammina a sinistra: nessuna legge lo dice, ma lo sanno tutti. Stand (lezione 55) è "stare in piedi", e walk (lezione 39) "camminare". If you stand, someone says è lo stesso schema di If you heat water, it boils (lezione 72): se succede una cosa, ne segue un'altra, e tutte e due i verbi stanno al presente. Excuse me (excuse, lezione 4) si dice per chiedere a qualcuno di spostarsi, e politely (parola nuova) è "educatamente", da polite, "educato", con -ly come in carefully (lezione 41) e slowly (lezione 41). Very (lezione 5) lo rinforza: detto con cortesia, vuol dire "si sposti", senza dirlo.
-7. In the morning trains are full, and nobody talks to anyone: in the morning (morning, lezione 1) è "al mattino". Full (parola nuova) è "pieno". Nobody (lezione 36) vuole il verbo al singolare, nobody talks, e dopo nobody si dice anyone, non nobody: nobody talks to anyone, "nessuno parla con nessuno", e mai "nobody talks to nobody", perché in inglese una frase ha una negazione sola. Talks (lezione 18) è "parla": talk to someone, "parlare con qualcuno".
-8. Londoners complain about the Tube every day. But on the day it is closed, nobody knows the way: Londoners (parola nuova) sono "i londinesi": -er dà il nome di chi vive in un posto, come New Yorker. Complain (lezione 67, in complaining) è "lamentarsi": complain about, "lamentarsi di". Every day (every, lezione 16; day, lezione 16) è "ogni giorno", due parole: everyday in una parola è un aggettivo, everyday things (things, lezione 66). On the day it is closed (closed, lezione 30) è "il giorno in cui è chiuso": dopo day si può togliere when e that, the day it is closed, come in the man I met. Know the way (knows, lezione 65; way, lezione 73) è "sapere la strada". La battuta è questa: tutti si lamentano del Tube ogni giorno, e il testo finisce dicendo che senza il Tube nessuno sa dove andare. Il lamento è un modo di volergli bene.
+1. London has the oldest underground railway in the world: dopo il superlativo, in con un luogo o un gruppo (in the world), of con un periodo o un insieme (the best day of the year, lezione 76). Underground è "sotterraneo", e the Underground è anche il nome ufficiale della metropolitana di Londra.
+2. The first line was opened in eighteen sixty-three, and trains ran on steam: was opened, "fu aperta", è un passivo al passato. Run - ran - run; run on steam, "andare a vapore". 1863 si legge eighteen sixty-three.
+3. It is called the Tube because many lines run in round tunnels: the Tube, "il tubo", è il nome di tutti i giorni. La metropolitana americana è the subway; in Gran Bretagna a subway è un sottopassaggio pedonale.
+4. A voice on the platform says "Mind the gap": platform è la banchina, e nelle stazioni anche il binario: platform nine. Mind qui è "fare attenzione a": Mind the step, "attenzione al gradino". The gap is the space between train and platform: between, "tra" due cose.
+5. The famous map was drawn in nineteen thirty-three by Harry Beck: draw - drew - drawn, "disegnare"; by dice chi l'ha fatto. Straight è "dritto": sulla mappa di Beck le linee sono dritte e le distanze non sono vere.
+6. On escalators people stand on the right and walk on the left: nessuna legge lo dice, ma sulle scale mobili di Londra lo rispettano tutti. Very politely, "molto educatamente": polite, "educato", più -ly.
+7. In the morning trains are full, and nobody talks to anyone: dopo nobody si dice anyone: una sola negazione per frase, mai "nobody talks to nobody".
+8. Londoners complain about the Tube every day: complain about, "lamentarsi di". Every day, in due parole, è "ogni giorno"; everyday, in una, è un aggettivo, "quotidiano": everyday English. On the day it is closed, "il giorno in cui è chiuso": dopo day si può togliere when.
 
 ex1:
 - The trains are full in the morning.
@@ -522,8 +490,8 @@ Da oggi leggi per piacere, non per studiare: capisci molto più di quanto pensi.
 == 81 B2
 numeral: Lesson Eighty-One
 numeral.pron.it: *le*ssën *ei*ti-wan
-title: Never have I...
-title.it: Mai in vita mia...
+title: The soup
+title.it: La minestra
 
 voices: f m f m f m f m f m f m f
 dialogue:
@@ -540,14 +508,12 @@ dialogue:
   pron.it: … *o‣l*sou …
 - Cold, sir? I'm very sorry.
   it: Fredda, signore? Mi dispiace molto.
-- Never in my life have I paid so much for so little.
-  it: Non ho mai pagato così tanto per così poco in vita mia.
-  pron.it: … laif …
+- And I've paid twelve pounds for this!
+  it: E ho pagato dodici sterline per questa roba!
 - You haven't paid yet, sir.
   it: Non ha ancora pagato, signore.
-- And never have I seen such a slow waiter!
-  it: E non ho mai visto un cameriere così lento!
-  pron.it: … slou …
+- And the service is so slow!
+  it: E il servizio è così lento!
 - I'm doing my best, sir. The kitchen is very busy.
   it: Faccio del mio meglio, signore. La cucina è molto piena di lavoro.
 - I want to complain to the boss!
@@ -562,27 +528,23 @@ dialogue:
   it: E non solo, signore: è di qualcun altro.
   pron.it: … *el*siz
 
-sounds.it:
-1. Such si dice sac', con la a breve di cup (lezione 1) e c' come in much (lezione 20): la u si scrive, la a si dice. Soup è su‣p, con la u‣ lunga di food (lezione 75), e portion è *po‣*scën, con la o‣ lunga di all (lezione 11) e -tion = scën, come in station (lezione 4).
-2. Never si dice *ne*vë, con la voce sulla prima sillaba e la e di bed (lezione 34), e seen è si‣n, con la i‣ lunga di see (lezione 23). Slow è slou, con il dittongo ou di go (lezione 6).
-3. Certainly si dice *së‣*tënli, con la ë‣ lunga di work (lezione 16): c vale s, e la voce è sulla prima sillaba. Tastes è teists, con ei di day (lezione 16): la e finale di taste non si dice, e -es è una sillaba in più, ts.
-
 notes.it:
-1. No! Never have I seen such a small portion of soup: never have I seen è la costruzione di oggi, l'inversione. Di solito il soggetto sta prima del verbo, I have never seen: se si mette never all'inizio, per dare forza, l'ausiliare passa prima del soggetto, come in una domanda: Never have I seen. Non è una domanda, ma una frase che afferma. L'italiano dice "non ho mai visto" e non può girare la frase così: l'inversione è del parlato enfatico, o teatrale, e di chi scrive con cura. Never (lezione 16) con have (lezione 8) e il participio: seen (parola nuova) è il participio di see (lezione 23): see - saw - seen. Such (parola nuova) è "un tale, così" davanti a un nome: such a small portion, "una porzione così piccola", con a prima dell'aggettivo. Davanti a un aggettivo da solo si dice so, so small (lezione 79). Portion (parola nuova) è "porzione", e soup (parola nuova) è "zuppa, minestra", che non si conta: a portion of soup.
+1. Is everything all right?: la domanda di rito del cameriere (lezione 34). Sir torna a ogni frase: è la cortesia di chi serve.
+2. Never have I seen such a small portion of soup: di solito si dice I have never seen. Quando never va all'inizio, per dare forza, l'ausiliare passa davanti al soggetto, come in una domanda: Never have I seen. Non è una domanda: è un'affermazione enfatica, un po' teatrale, più frequente nello scritto. Such a, "un così", va davanti a un nome: such a small portion; davanti a un aggettivo da solo si dice so: so small.
 
 | Normale | Con l'inversione |
 |---|---|
 | I have never seen such a portion. | Never have I seen such a portion. |
-| I have never been so tired. | Never have I been so tired. |
-| It is not only small, it is also cold. | Not only is it small, it's also cold. |
+| It is not only small, it's also cold. | Not only is it small, it's also cold. |
+| He not only forgot the tickets... | Not only did he forget the tickets... |
 
-2. It's the same for everyone, sir: same (parola nuova) è "stesso, uguale", e vuole quasi sempre the: the same. Da solo si sente in poche frasi fatte, come Same here, "anch'io". The same for everyone (everyone, lezione 55) è "uguale per tutti". Sir (lezione 32) è la formula di chi serve un cliente, e si dice a ogni frase: il cameriere è molto cortese, e l'altro è teatrale.
-3. Not only is it small, it's also cold: not only all'inizio vuole la stessa inversione: not only + verbo + soggetto, not only is it small, "non solo è piccola". La seconda parte porta also (parola nuova), "anche", che sta dopo be e prima degli altri verbi: it's also cold. Too (lezione 18) sta in fondo: it's cold too. La forma completa è not only... but also, ma nel parlato il but si toglie. Con gli altri verbi si mette do: Not only did he forget the tickets, he lost the keys, "non solo ha dimenticato i biglietti, ha perso le chiavi" (forgets, lezione 69; tickets, lezione 6; lost, lezione 24; keys, lezione 64): did + soggetto + forma base, e il verbo principale resta alla forma base, forget.
-4. Never in my life have I paid so much for so little: never in my life (life, parola nuova) è "mai in vita mia": tutto il gruppo sta all'inizio, e l'inversione segue dopo: never in my life have I, never in ten years have I. Paid (lezione 58) è il participio di pay (lezione 57), e so much for so little (much, lezione 20; little, lezione 40) è "così tanto per così poco". L'inversione non è obbligatoria: I have never in my life paid so much è corretto, ma meno forte.
-5. You haven't paid yet, sir. And never have I seen such a slow waiter!: haven't paid yet (haven't, lezione 20; yet, lezione 15) è il present perfect negativo, "non ha ancora pagato": yet in fondo alla frase negativa è "ancora". La battuta del cameriere, discreta, dice che il cliente si lamenta di un conto che non ha ricevuto. Slow (parola nuova) è "lento", un aggettivo, e slowly (lezione 41) è l'avverbio: a slow waiter, "un cameriere lento", the waiter works slowly. Waiter (lezione 61) vuole a davanti: such a slow waiter.
-6. I'm doing my best, sir. I want to complain to the boss!: do my best (best, lezione 33; doing, lezione 15) è "fare del proprio meglio": I'm doing my best, "faccio del mio meglio": best è "il meglio" e prende il possessivo, my best, your best. Busy (lezione 22) è "occupato, pieno di lavoro". Complain (lezione 67, in complaining) è "lamentarsi", e dopo si dice to e la persona: complain to the boss, "lamentarsi con il capo". Boss (lezione 53) è "capo".
-7. Certainly, sir. What shall I tell him? Tell him it's small and cold, and it tastes of nothing!: certainly (parola nuova) è "certamente", molto cortese: lo dice chi serve il cliente. Shall I...? (shall, lezione 36) è un'offerta o una domanda su che cosa fare, "che cosa gli dico?". Tell (lezione 51) vuole la persona subito dopo: tell him, "digli": tell him it's small, e that si toglie, come in I think it's late. Tastes (parola nuova) viene da taste, "sapere di, avere sapore": it tastes of nothing, "non sa di niente", con of: it tastes of fish, "sa di pesce". Nothing (lezione 10) è "niente".
-8. Not only that, sir: it's someone else's: la battuta è questa. Il cliente ha elencato tutto quello che non va, e il cameriere usa la stessa formula del cliente, not only, per aggiungere la cosa peggiore: la zuppa che il cliente sta mangiando non è la sua, ma è la zuppa di un altro tavolo. Someone else's (someone, lezione 36; else, lezione 34) è "di qualcun altro": 's si mette dopo else, non dopo someone, someone else's, mai "someone's else".
+Con un verbo senza ausiliare si usa do: Not only did he forget.
+3. It's the same for everyone, sir: same vuole quasi sempre the: the same. Same here, "anch'io", è una delle poche frasi senza the.
+4. Not only is it small, it's also cold: not only all'inizio vuole la stessa inversione. Also, "anche", sta dopo be e prima degli altri verbi; too sta in fondo.
+5. And I've paid twelve pounds for this! You haven't paid yet, sir: yet, in fondo alla frase negativa, "ancora": il cameriere corregge, con garbo, il cliente.
+6. And the service is so slow!: service è il servizio in un ristorante o in un negozio; service charge è la percentuale aggiunta al conto. I'm doing my best, sir: do your best, "fare del proprio meglio", con il possessivo: my best, your best.
+7. I want to complain to the boss!: complain to, "lamentarsi con" una persona; complain about, "lamentarsi di" una cosa.
+8. Tell him it's small and cold, and it tastes of nothing!: taste of, "sapere di": it tastes of fish. It's someone else's, "è di qualcun altro": la 's va dopo else.
 
 ex1:
 - Never have I been so tired.
@@ -611,8 +573,8 @@ ex2:
 == 82 B2
 numeral: Lesson Eighty-Two
 numeral.pron.it: *le*ssën *ei*ti-tu‣
-title: You'd better...
-title.it: Faresti meglio a...
+title: Mrs Jones is coming
+title.it: Arriva la signora Jones
 
 voices: f m f m f m f m f m f m
 dialogue:
@@ -630,46 +592,40 @@ dialogue:
 - Mrs Jones always looks at everything. You'd better hurry.
   it: La signora Jones guarda sempre tutto. Faresti meglio a sbrigarti.
   pron.it: … luks …
-- Then I'd rather she didn't come.
-  it: Allora preferirei che non venisse.
-- And you'd better wash those cups. They're green.
-  it: E faresti meglio a lavare quelle tazze. Sono verdi.
-  pron.it: … wosc' dhouz kaps …
+- Then why invite her?
+  it: Allora perché invitarla?
+- And wash those cups. They're green.
+  it: E lava quelle tazze. Sono verdi.
 - They're my sister's, not mine.
   it: Sono di mia sorella, non mie.
   pron.it: … *si*stëz …
 - Your sister is in Paris.
   it: Tua sorella è a Parigi.
-- Then it's time she came home and washed them.
-  it: Allora è ora che torni a casa e le lavi.
+- Then she can wash them when she comes home.
+  it: Allora le laverà lei quando torna a casa.
 - Hurry up! The doorbell is ringing, and Mrs Jones is early.
   it: Sbrigati! Suonano alla porta, e la signora Jones è in anticipo.
 - Quick, Mum, tell them I'm in Paris too!
   it: Presto, mamma, di' loro che sono a Parigi anche io!
   pron.it: kwik …
 
-sounds.it:
-1. Rather si dice *ra‣*dhë, con la a‣ lunga di car (lezione 8), dh come in the (lezione 4) e la ë debole alla fine. Later è *lei*të, con ei di day (lezione 16), e tidy è *tai*di, con ai di my (lezione 12): la y finale si dice i breve, come in happy (lezione 19).
-2. Those si dice dhouz, con dh, il dittongo ou di go (lezione 6) e una z finale. Wash è wosc', con la o breve di not (lezione 6) e sc' come in fish (lezione 33): la a si scrive e si dice o, come in washed (lezione 22).
-3. Into si dice *in*tu, con la voce sulla prima sillaba, e quick è kwik: qu è kw, e la i è breve come in sit (lezione 32). Sister's è *si*stëz, con la i breve di sit e 's che si dice z.
-
 notes.it:
-1. The guests are coming at six. You'd better tidy up your room: are coming è il present continuous (lezione 15) per un programma, "arrivano alle sei". You'd better (better, lezione 33) è you had better, "faresti meglio a": 'd qui è had, e lo capisci perché dopo viene better, come in I'd like, dove 'd è would (lezione 25). Il verbo dopo had better è la forma base, senza to: You'd better hurry, mai "you'd better to hurry". Il senso non è passato: parla di adesso o del futuro, ed è un consiglio forte, con un avvertimento: se non lo fai, succede qualcosa. Il negativo è You'd better not be late, "faresti meglio a non fare tardi". Per un consiglio più dolce si dice you should (lezione 17). Tidy up (tidy, parola nuova; tidied, lezione 37) è "mettere in ordine", e tidy up your room è "metti in ordine la tua stanza": up (lezione 16) si aggiunge a molti verbi.
-2. I'd rather do it later. I'm watching TV: I'd rather è I would rather, "preferirei, preferisco", e dopo si mette la forma base, senza to: I'd rather do it. Rather (parola nuova) si usa per un'altra scelta: I'd rather have tea than coffee (tea, lezione 1; coffee, lezione 3; than, lezione 27), "preferisco il tè al caffè". Il negativo è I'd rather not, "preferirei di no". Later (parola nuova, da late, lezione 48) è "dopo, più tardi", e watching (lezione 43) con TV (lezione 39) è "guardo la TV".
-3. It's already five. It's high time you did it!: it's time you did it dice "è ora che tu lo faccia": dopo it's time e un soggetto nuovo si mette il passato, did, ma il senso è adesso: come nel secondo condizionale (lezione 54), il passato dice una cosa che adesso non è come dovrebbe. L'italiano usa il congiuntivo, "è ora che tu lo faccia". Con high davanti a time la frase è più forte: it's high time, "è proprio ora, ormai". Quando il soggetto non cambia, si dice it's time to + forma base: It's time to go, "è ora di andare". Already (lezione 25) è "già".
-4. Nobody ever comes into my room, Mum. Mrs Jones always looks at everything: into (parola nuova) è "dentro", con un movimento: in (lezione 5) dice dove si è, into dove si va, he comes into the room, he is in the room. Dopo nobody, che è già una negazione, si dice ever e non never: nobody ever comes, "non entra mai nessuno". Looks at (look, lezione 45, in looking) è "guarda": look at, "guardare", con at. Always (lezione 9) sta prima del verbo, always looks.
-5. Then I'd rather she didn't come: se dopo I'd rather il soggetto cambia, il verbo va al passato: I'd rather she didn't come, "preferirei che non venisse", come it's time you did it. Il passato qui è un modo di dire "adesso, o prossimamente", e l'italiano usa il congiuntivo imperfetto. Per riassumere:
+1. The guests are coming at six. You'd better tidy up your room: you'd better è you had better, "faresti meglio a": un consiglio forte, quasi un avvertimento. Il 'd qui è had, ma il senso non è passato: parla di adesso. Dopo had better il verbo è alla forma base, senza to: you'd better hurry, mai "you'd better to hurry". Il negativo è you'd better not. Per un consiglio più dolce si usa should (lezione 39). Tidy up, "mettere in ordine", come tidy (lezione 37).
+2. I'd rather do it later: I'd rather, "preferirei, preferisco", vuole la forma base: I'd rather do it later. Con un'alternativa si aggiunge than: I'd rather have tea than coffee. Il negativo è I'd rather not. Se il soggetto cambia, il verbo va al passato: I'd rather you stayed at home, "preferirei che restassi a casa".
+3. It's already five. It's high time you did it!: it's time + soggetto + passato è "è ora che...": it's time you did it, dove l'italiano usa il congiuntivo. Come dopo if nella lezione 54, il passato dice una cosa che non è come dovrebbe. High rinforza: "è proprio ora". Senza un soggetto nuovo si dice it's time to: It's time to go.
 
 | Costruzione | Esempio | In italiano |
 |---|---|---|
-| had better + forma base | You'd better hurry. | faresti meglio a |
+| had better + forma base | You'd better tidy up. | faresti meglio a |
 | would rather + forma base | I'd rather do it later. | preferisco |
-| would rather + soggetto + passato | I'd rather she didn't come. | preferirei che non venisse |
+| would rather + soggetto + passato | I'd rather you stayed. | preferirei che restassi |
 | it's time + soggetto + passato | It's high time you did it. | è ora che tu lo faccia |
 
-6. And you'd better wash those cups. They're green. They're my sister's, not mine: wash (lezione 22, in washed) è "lavare". Those (parola nuova) è il plurale di that (lezione 26): that cup, those cups, "quelle tazze", come this (lezione 12), plurale these (parola nuova). Green (lezione 64) è "verde": tazze verdi sono tazze dimenticate da tanto, con la muffa. Sister's (sister, lezione 9; 's, lezione 12) è "di mia sorella", con 's e senza nome dopo, come Mum's (lezione 79). Not mine (mine, lezione 24) è "non mie", con not per correggere.
-7. Your sister is in Paris. Then it's time she came home and washed them: Paris (lezione 68). It's time she came home and washed them ha due verbi, tutti e due al passato: dopo it's time il passato regge tutta la frase. Came home (home, lezione 22) è "tornasse a casa", senza to. Hurry up! The doorbell is ringing, and Mrs Jones is early: hurry up (hurry, lezione 72) è "sbrigati", e up dà fretta. Doorbell (lezione 64) è "il campanello", e is ringing (ringing, lezione 36) è "suona". Early (lezione 50) qui è "in anticipo": la signora Jones arriva prima delle sei.
-8. Quick, Mum, tell them I'm in Paris too!: quick (parola nuova) è "presto, in fretta" detto in un'esclamazione, e quick è anche un aggettivo, a quick tea; l'avverbio è quickly. Tell them (tell, lezione 51; them, lezione 18) è "di' loro", e dopo si dice I'm in Paris senza that. Too (lezione 18) in fondo è "anche". La battuta è questa: invece di mettere in ordine, il figlio chiede alla madre di dire che è a Parigi, come la sorella: se non c'è, nessuno lo sgrida per le tazze. Per tutta la lezione ha preferito non fare niente, e adesso preferisce non esserci.
+4. Nobody ever comes into my room, Mum: into indica un movimento verso l'interno: come into the room, "entrare nella stanza"; in indica dove si è. Dopo nobody, già negativo, si usa ever: nobody ever comes, "non viene mai nessuno".
+5. Then why invite her?: why + verbo base è una domanda breve che mette in dubbio: "perché invitarla, allora?".
+6. And wash those cups. They're green: those è il plurale di that, these di this. Tazze verdi sono tazze lasciate lì da settimane.
+7. They're my sister's, not mine: my sister's, "di mia sorella", con 's e senza nome dopo.
+8. Quick, Mum, tell them I'm in Paris too!: quick in un'esclamazione è "presto!"; come avverbio si usa quickly.
 
 ex1:
 - You'd better take an umbrella.
@@ -738,19 +694,14 @@ dialogue:
   it: Nessuno. È finita in pareggio. Ma il tè era squisito.
   pron.it: … *en*did … dro‣ …
 
-sounds.it:
-1. Cricket si dice *kri*kit, con la voce sulla prima sillaba e la i breve di sit (lezione 32): c è k, e -et finale si dice it, come in ticket (lezione 54), *ti*kit. Innings è *i*ningz, con la voce sulla prima sillaba e ng detta in fondo alla bocca, come in singing (lezione 76).
-2. Bat si dice bèt, con la è aperta di black (lezione 12), e ball è bo‣l, con la o‣ lunga di all (lezione 11), come sort, so‣t, dove la r non si sente. Draw si dice dro‣, perché le lettere aw si leggono o‣, come in Fawkes (lezione 69).
-3. Whole si dice houl: la w si scrive e non si dice, e la o è il dittongo ou di go (lezione 6). Bowled è bould, con lo stesso ou: ow si legge ou, e -ed qui è una d, non una sillaba in più.
-
 notes.it:
-1. Cricket is simple. There are two teams of eleven players: cricket (parola nuova) è il gioco inglese con la mazza e la palla, e cricket vuol dire anche "grillo", l'insetto. Simple (parola nuova) è "semplice": detto qui con ironia, perché il cricket non lo è. There are (there's, lezione 10) è "ci sono": there is con un nome singolare, there are con un plurale. Two teams of eleven players: team (lezione 65) è "squadra", eleven (lezione 73) è "undici", e of dice la composizione, "una squadra di undici giocatori". Players (parola nuova) viene da play (lezione 11) con -er, "chi fa": player, "giocatore", come driver (lezione 41) e Londoners (lezione 80). Like (lezione 5) nella domanda Like football? è una preposizione, "come": like football?, "come il calcio?". Football (lezione 46) è il calcio.
-2. Sort of. One team has a bat, the other has the ball: sort of (sort, parola nuova) è "più o meno, in un certo senso", una risposta del parlato, un po' vaga: a sort of è "una specie di". Bat (parola nuova) è la "mazza" del cricket, e bat è anche il pipistrello, l'animale. Ball (parola nuova) è "palla, pallina". The other (other, lezione 9) è "l'altra", e si dice the other has the ball, senza ripetere team: il nome si capisce dalla frase prima.
-3. The ball is bowled six times, and that is called an over: is bowled è un passivo, come is called (lezione 65) e was opened (lezione 80): "viene lanciata". Bowled (parola nuova) viene da bowl, il verbo del cricket per il lancio con il braccio dritto, che non si chiama throw, "tirare", dove il braccio si piega. Bowl vuol dire anche "ciotola", a bowl of soup (soup, lezione 81). Six times (times, lezione 39) è "sei volte". That is called an over (that, lezione 26; called, lezione 65) è "e questo si chiama un over": un over sono sei lanci.
-4. An over? Over what? Over nothing. It's only a name. When it's finished, another over starts: la battuta dell'italiano nasce dal doppio senso di over (lezione 13), che è anche una preposizione, "sopra", e vuol dire anche "finito": Over what? è "sopra che cosa?", come over there, "laggiù" (there, lezione 10). La risposta, over nothing, dice che è solo un nome, only a name (only, lezione 10). When it's finished (finished, lezione 43) vuole il presente, come dopo if (lezione 44), e another (lezione 19) è an + other, una parola sola, "un altro". Starts (parola nuova) è "comincia", da start (lezione 37, started).
-5. And what is an innings? It's when one team has the bat. Each team has two innings: innings (parola nuova) è il turno in cui una squadra batte: si scrive con la s alla fine anche al singolare, an innings, two innings, e il verbo è singolare. Each (parola nuova) è "ogni, ciascuno": each team, "ogni squadra", con il singolare, has: every (lezione 16) è tutti insieme, each uno per uno. When (lezione 19) in It's when è "è quando".
-6. Have you ever watched a whole match? Last year I watched one for five days, with tea every afternoon: Have you ever watched? è il present perfect (lezione 31) con ever (lezione 16), "hai mai guardato": chiede un'esperienza, senza dire quando. Appena si dice quando, last year (last, lezione 11; year, lezione 19), il tempo diventa il passato, I watched (watched, lezione 22): "l'anno scorso ho guardato", senza preposizione. Whole (parola nuova) è "intero": a whole match, "una partita intera", e the whole day, "tutto il giorno". One (lezione 3) sta per match: watched one, "ne ho guardata una", come the next one (lezione 65). For five days (for, lezione 8) è "per cinque giorni": for dice quanto dura. Una partita internazionale, un Test match, può durare cinque giorni, con una pausa per il pranzo e una per il tè: tea (lezione 1), every afternoon (afternoon, lezione 50).
-7. Five days! And who won? Nobody. It ended in a draw. But the tea was lovely: who won? (won, lezione 54) non vuole did, come in lezione 76. Nobody (lezione 36) è la risposta breve, "nessuno". Ended (parola nuova) è il passato di end (lezione 43): end in a draw, "finire in pareggio". Draw (parola nuova) è "pareggio": a draw, e nel calcio britannico si dice anche così. Draw è anche "disegnare", come in was drawn (lezione 80). Lovely (lezione 8) è "squisito, bellissimo", ed è la battuta: cinque giorni di partita, e nessuno vince, e l'unica cosa che l'amico ricorda con piacere è il tè. Il cricket è semplice, come dice all'inizio, solo per chi ha cinque giorni.
+1. Cricket is simple. There are two teams of eleven players: cricket è il gioco con la mazza e la palla, e anche il grillo. Simple, "semplice", qui è detto con ottimismo. Player è chi gioca: play + -er.
+2. Sort of. One team has a bat, the other has the ball: sort of, "più o meno, in un certo senso", è una risposta vaga del parlato; a sort of è "una specie di". Bat è la mazza, e anche il pipistrello.
+3. The ball is bowled six times, and that is called an over: bowl è il verbo del lancio nel cricket, a braccio teso; throw è "tirare" in generale. Bowl è anche la ciotola: a bowl of soup.
+4. An over? Over what?: over, preposizione, è "sopra"; qui è il nome di una serie di sei lanci, e la domanda gioca sui due sensi.
+5. And what is an innings?: innings, il turno in cui una squadra batte, finisce in -s anche al singolare: an innings, two innings. Each team, "ogni squadra", una per una; every guarda tutte insieme.
+6. Have you ever watched a whole match?: whole, houl, è "intero": a whole match, the whole day, "tutto il giorno". Un Test match, tra nazionali, può durare cinque giorni, con le pause per il pranzo e per il tè.
+7. Nobody. It ended in a draw: end in a draw, "finire in pareggio". Draw è anche "disegnare" (lezione 80).
 
 ex1:
 - A cricket match has two teams of eleven players.
@@ -841,7 +792,7 @@ La dodicesima settimana è finita. Anche questa volta non c'è niente da imparar
 | it + be + cosa + that | It was the phone that I lost, not the keys. (78) | è stato il telefono che ho perso |
 | it's me who + verbo | It's me who's going tonight. (78) | sono io che parto |
 
-Dopo la parte con what il verbo be è singolare, anche davanti a un plurale: What I have is three phones. Il tempo di be segue la storia, it was nel passato, it is nel presente, e il verbo dopo who ha il tempo che gli serve: It was you who asked. Con it's me si dice who's, come nel parlato: It is I who am è molto formale.
+Dopo la parte con what il verbo be è singolare, anche davanti a un plurale: What I need is two weeks by the sea. Il tempo di be segue la storia, it was nel passato, it is nel presente, e il verbo dopo who ha il tempo che gli serve: It was you who asked. Con it's me si dice who's, come nel parlato: It is I who am è molto formale.
 2. The + comparativo, the + comparativo (lezione 79). Due cose che crescono insieme: the davanti a tutte e due le parti. Il comparativo si forma così:
 
 | Aggettivo | Comparativo | Lezione |
@@ -878,7 +829,7 @@ L'ausiliare è have, is, was, can e gli altri: se non c'è, compare did o do, e 
 | had better + forma base | You'd better hurry. (82) | faresti meglio a |
 | had better not | You'd better not be late. | faresti meglio a non |
 | would rather + forma base | I'd rather do it later. (82) | preferisco |
-| would rather + soggetto + passato | I'd rather she didn't come. (82) | preferirei che non venisse |
+| would rather + soggetto + passato | I'd rather you stayed at home. (82) | preferirei che restassi a casa |
 | it's time + soggetto + passato | It's high time you did it. (82) | è ora che tu lo faccia |
 | it's time to + forma base | It's time to go. | è ora di andare |
 
@@ -963,15 +914,14 @@ dialogue:
   it: Mi dispiace tanto. Entri, le preparo un po' di tè.
 - No, thank you. I don't want tea, I just want some sleep.
   it: No, grazie. Non voglio il tè, voglio solo dormire un po'.
-- Then we must come up with a solution.
+- Then we must find a solution.
   it: Allora dobbiamo trovare una soluzione.
   pron.it: … së*lu‣*scën
 - There's only one solution: stop playing.
   it: C'è una sola soluzione: smettere di suonare.
   pron.it: … *plei*ing
-- I can't. I must get on with my practice.
-  it: Non posso. Devo andare avanti con le mie prove.
-  pron.it: … *prèk*tis
+- I can't. The concert is on Saturday, and I need the practice.
+  it: Non posso. Il concerto è sabato, e ho bisogno di esercitarmi (ho bisogno dell'esercizio).
 - Do you ever stop?
   it: Ma si ferma mai?
 - Only when I run out of sticks.
@@ -991,19 +941,17 @@ dialogue:
   pron.it: … *nei*bëz
 
 sounds.it:
-1. Patience si dice *pei*scëns, con ei di day (lezione 16) e -tience = scëns, come -tion in station (lezione 4): ti si legge sc. Solution è së*lu‣*scën, con la u‣ lunga di food (lezione 75) e la voce sulla seconda sillaba.
-2. Concert si dice *kon*sët: la prima c è k e la seconda è s, perché sta davanti a e. La o è breve, come in not (lezione 6), e la voce è sulla prima sillaba. Drums è dramz: la u si scrive e la a breve si dice, come in cup (lezione 1), e la -s finale è una z, come in is (lezione 4).
-3. Neighbour si dice *nei*bë: le lettere eigh si leggono ei, come day (lezione 16), la voce è sulla prima sillaba, e la -our finale è una ë debole, senza r. Practice e practising sono *prèk*tis e *prèk*tissing: la c e la s dicono tutte e due una s sorda, e nell'-ising la ss sta tra due vocali.
+1. Neighbour si dice *nei*bë: le lettere eigh si leggono ei, come in eight, e la -our finale è una ë debole.
 
 notes.it:
-1. It's two in the morning! I can't put up with this noise: it's two in the morning (morning, lezione 1) è "sono le due di notte": per l'inglese le ore piccole sono ancora "del mattino". Put up with (put, lezione 47; up, lezione 16; with, lezione 45) è il primo verbo di tre parole della lezione: vuol dire "sopportare, tollerare" una cosa che dà fastidio. Le tre parole stanno sempre insieme e il senso non si ricava dalle singole: put è "mettere", up "su", with "con", ma put up with è "sopportare". Dopo with viene la cosa o la persona: I can't put up with it, with this noise, with him. Ne conosci già uno: look forward to (lezione 59), "non vedere l'ora di". Noise (parola nuova) è "rumore", spesso fastidioso: What a noise!, "che rumore!". Nel parlato si dice anche I can't stand this noise: stand (lezione 55) qui è "sopportare". Un falso amico: to support non è "sopportare", ma "sostenere", e vuol dire anche "tifare per", come in support a team (team, lezione 65).
-2. Sorry! I'm practising the drums for the big concert on Saturday: sorry (lezione 32) detto subito, prima di spiegare. I'm practising è il present continuous (lezione 15): sta facendo una cosa adesso. Practising (parola nuova) viene da practise, "esercitarsi": practise the drums, "esercitarsi con la batteria", senza with. Il verbo si scrive con s, e il nome con c: ne riparliamo alla nota 6. Drums (parola nuova) è "la batteria" e si dice al plurale, the drums, come the toilets (lezione 51): a drum è un tamburo solo, the drums è lo strumento intero. Concert (parola nuova) è "concerto", lo spettacolo con la musica dal vivo. For (lezione 8) qui dice lo scopo: for the concert, "per il concerto". Big (lezione 3) è "grande", e on Saturday (Saturday, lezione 29) vuole on, come on Monday (lezione 78).
-3. My son can't sleep. I've run out of patience: son (lezione 64) è "figlio maschio". Can't sleep (sleep, lezione 16) è "non riesce a dormire": can't (lezione 11) dice anche che una cosa non è possibile. Run out of (run, lezione 16) è il secondo verbo di tre parole: "finire, esaurire" una scorta, we've run out of milk (milk, lezione 1), I've run out of money (money, lezione 9), "non ce n'è più". I've run è il present perfect (lezione 31), con run come participio: run - ran - run (lezione 84): la pazienza è finita, e questo conta adesso. Patience (parola nuova) è "pazienza", *pei*scëns. Non confonderlo con finish (lezione 43, in finished): finish si usa per un lavoro che si porta a termine, I've finished my tea, "ho finito il mio tè", mentre run out of dice che la scorta è finita senza che lo si volesse.
-4. I'm so sorry. Come in, and I'll make you some tea. No, thank you. I don't want tea, I just want some sleep: so (lezione 38) davanti a sorry dà forza, "tanto". Come in (come, lezione 26; in, lezione 5) è "entri", e lo conosci dalla lezione 30. I'll make (I'll, lezione 8; make, lezione 29) è "preparo": make you some tea ha la persona prima della cosa, senza to e senza for, come give me a cup of tea (give, lezione 57; cup, lezione 1): si può dire anche make some tea for you. Some (lezione 20) è "un po' di". No, thank you (thank you, lezione 1) è il modo gentile di rifiutare, come yes, please (lezione 1) di accettare: un no da solo è brusco. Just (lezione 37) qui è "soltanto, semplicemente": I just want some sleep, "voglio solo dormire un po'", e non "appena" come in I've just got home (lezione 37). Sleep, che era un verbo (lezione 16), qui è un nome: some sleep, "un po' di sonno".
-5. Then we must come up with a solution. There's only one solution: stop playing: then (lezione 13) è "allora". Must (lezione 32) vuole la forma base senza to: we must come up. Come up with (come, lezione 26; up, lezione 16; with, lezione 45) è il terzo verbo di tre parole, "trovare, tirare fuori, escogitare": si dice di un'idea, a plan, an answer, they came up with a good idea (idea, lezione 13). Solution (parola nuova) è "soluzione", e si dice come station, con -tion = scën (lezione 4). There's (lezione 10) e only (lezione 10): only one solution è "una sola soluzione". Stop playing (stop, lezione 54; playing, da play, lezione 11) è "smettere di suonare": stop + -ing vuol dire "smettere di", stop working (lezione 54), stop complaining (lezione 67), I stopped cycling (lezione 59). Con to il senso cambia: I stopped to look at a cow (lezione 59) è "mi sono fermato per guardare": stop playing è non suonare più, stop to play è fermarsi per suonare. Play (lezione 11) vale "giocare" e anche "suonare" uno strumento: play the guitar (guitar, lezione 11).
-6. I can't. I must get on with my practice: get on with (get, lezione 16; on, lezione 4; with, lezione 45) è il quarto verbo di tre parole, e ha due sensi. Il primo è "andare avanti con, proseguire": get on with your work, "continua il tuo lavoro", si dice a chi si distrae. Il secondo è "andare d'accordo con": I get on with my neighbour, "vado d'accordo con il mio vicino". Qui vale il primo. Practice (parola nuova) è il nome: "esercizio, prove". Nell'inglese britannico il verbo si scrive con s, practise, e il nome con c, practice: l'americano scrive practice per tutti e due, e la voce è sulla prima sillaba, *prèk*tis, anche nel verbo.
-7. Do you ever stop? Only when I run out of sticks: ever (lezione 16) in una domanda è "mai", do you ever stop?, "ti fermi mai?". Only when (only, lezione 10; when, lezione 19) è "solo quando", e dopo when il verbo è al presente: when I run out. È la seconda volta che compare run out of, e il gioco è questo: la pazienza di uno è finita, e l'altro smette soltanto quando finisce le bacchette. Sticks (parola nuova) sono le "bacchette" della batteria: stick (parola nuova) è "bastone, bastoncino".
-8. Tomorrow morning I'm buying a drum kit too. Because noise is only noise when it's the neighbour's: I'm buying è il present continuous (lezione 15) per un progetto già deciso, come are coming at six (lezione 82): "domani compro". Tomorrow morning (tomorrow, lezione 27) non vuole preposizione. Kit (parola nuova) è un "completo, attrezzatura": a drum kit è la batteria intera, tamburi e piatti. Il primo nome dice che tipo di kit è e non prende la s: a drum kit, non "a drums kit". Too (lezione 18) in fondo è "anche". Why (lezione 9) chiede il motivo, e because (lezione 50) risponde. Neighbour's (neighbour, parola nuova; 's, lezione 82) è "quello del vicino", con 's e senza il nome dopo, come sister's (lezione 82). Neighbour si scrive con -our nell'inglese britannico, come colour (lezione 12) e favourite (lezione 12): l'americano scrive neighbor. La battuta: chi si lamentava del rumore compra una batteria. Da domani il rumore sarà il suo, e un rumore proprio non è un rumore: sarà l'altro, il vicino di prima, a doverlo sopportare.
+1. It's two in the morning! I can't put up with this noise: put up with è "sopportare, tollerare" una cosa o una persona che dà fastidio. È un verbo di tre parole: il senso non si ricava dalle parti, e le tre parole restano unite: put up with it, put up with him. Si dice anche I can't stand this noise (lezione 55). Attenzione al falso amico: support non è "sopportare", ma "sostenere", e anche "tifare per" una squadra.
+2. I'm practising the drums for the big concert on Saturday: the drums, al plurale, è la batteria come strumento; a drum è un tamburo solo. In inglese britannico il verbo si scrive con la s, practise, e il nome con la c, practice; l'americano scrive practice per tutti e due.
+3. My son can't sleep. I've run out of patience: run out of è "finire, esaurire" una scorta: we've run out of milk, "è finito il latte". Run - ran - run: I've run out è un present perfect, perché la pazienza manca adesso. Finish si usa invece per un lavoro portato a termine: I've finished my tea.
+4. Come in, and I'll make you some tea: make you some tea, "farle un tè", con la persona subito dopo il verbo, come give me. No, thank you è il modo gentile di dire di no: un No da solo suona brusco.
+5. I just want some sleep: qui sleep è un nome: some sleep, "un po' di sonno". Just è "soltanto".
+6. There's only one solution: stop playing: stop + -ing è "smettere di" (lezione 59). Play è anche "suonare" uno strumento: play the drums, play the guitar. The concert is on Saturday, and I need the practice: practice, nome, è l'esercizio, le prove.
+7. Only when I run out of sticks: sticks sono le bacchette; a stick è un bastoncino. Dopo when, il presente.
+8. Tomorrow morning I'm buying a drum kit too: il present continuous per un acquisto già deciso. A drum kit, la batteria intera: il primo nome non prende la s. Because noise is only noise when it's the neighbour's: the neighbour's, "quello del vicino", con 's e senza nome dopo.
 
 ex1:
 - We've run out of milk.
@@ -1032,8 +980,8 @@ ex2:
 == 86 B2
 numeral: Lesson Eighty-Six
 numeral.pron.it: *le*ssën *ei*ti-siks
-title: She asked me why
-title.it: Mi ha chiesto perché
+title: A strange interview
+title.it: Un colloquio strano
 
 voices: f m f m f m f m f m f m f m
 dialogue:
@@ -1055,13 +1003,12 @@ dialogue:
   pron.it: … *ni‣*did … rout …
 - Did she ask about your old job?
   it: Ti ha chiesto del tuo vecchio lavoro?
-- She asked me where I had worked before.
-  it: Mi ha chiesto dove avevo lavorato prima.
+- Yes. I told her about the café and the bookshop.
+  it: Sì. Le ho parlato del bar e della libreria.
 - And what about the job? When do you start?
   it: E il lavoro? Quando cominci?
-- She asked whether I could start tomorrow.
-  it: Mi ha chiesto se potevo cominciare domani.
-  pron.it: … *we*dhër …
+- Tomorrow at nine, she said.
+  it: Domani alle nove, ha detto.
 - Tomorrow? Then you've got the job!
   it: Domani? Allora il posto è tuo!
 - Perhaps. At the end she asked me if I knew her.
@@ -1072,40 +1019,24 @@ dialogue:
 - Of course I did. She's my sister.
   it: Certo. È mia sorella.
 
-sounds.it:
-1. Whether si dice *we*dhë, come weather (lezione 27): le due parole si scrivono in modo diverso e si dicono uguali, con la e di bed (lezione 34), dh come in the (lezione 4) e la ë debole alla fine.
-2. Wrote si dice rout e knew si dice nyu‣: la w e la k all'inizio non si sentono, come la k in know, nou (lezione 15). Wrote ha il dittongo ou di go (lezione 6), e knew ha la u‣ lunga di food (lezione 75), preceduta da y. Write, che hai già visto, si dice rait, con ai di my (lezione 12).
-3. Interview si dice *in*tëvyu‣, con la voce sulla prima sillaba: er è una ë senza r, e view è vyu‣. Strange è streing', con ei di day (lezione 16) e g' dolce in fondo. Polite è pë*lait*, con la voce sulla seconda sillaba e ai di my.
-
 notes.it:
-1. So, how was the interview? Tell me everything: so (lezione 38) all'inizio di una frase è "allora", per riprendere il discorso. Interview (parola nuova) è il "colloquio" di lavoro, a job interview, e vuol dire anche "intervista" di un giornale: have an interview, "fare un colloquio". Was (lezione 23) è il passato di be: how was the interview?, "com'è andato il colloquio?". Tell me (tell, lezione 51) vuole la persona subito dopo: tell me everything (everything, lezione 34), "raccontami tutto".
-2. It was strange. First she told me to sit down. That's polite: strange (parola nuova) è "strano", e si dice streing'. Stranger (lezione 57) viene dalla stessa parola: lo "sconosciuto" è uno che ci sembra strano, perché non lo conosciamo. First (lezione 22) è "per prima cosa". She told me to sit down è il primo ordine riportato: l'ordine era Sit down (sit, lezione 32; down, lezione 17), come in Please sit down (lezione 50), e quando lo si racconta diventa told + persona + to + forma base: she told me to sit down, "mi ha detto di sedermi". Non c'è that, e il verbo dopo to non va al passato. Per un ordine negativo si mette not prima di to: she told me not to be late (late, lezione 48). Per un ordine più gentile si dice ask: She asked me to wait (wait, lezione 61), "mi ha chiesto di aspettare". Polite (parola nuova) è "educato, cortese", e politely (lezione 80) ne è l'avverbio.
-
-| Ordine | Ordine riportato |
-|---|---|
-| Sit down. | She told me to sit down. |
-| Don't be late. | She told me not to be late. |
-| Please wait. | She asked me to wait. |
-
-3. She asked me why I wanted the job: ecco il punto della lezione, la domanda riportata. La domanda era Why do you want the job?, con do. Quando la si racconta, il verbo va al suo posto normale, dopo il soggetto, come nella domanda indiretta della lezione 51 (where the toilets are), e senza do: why I wanted the job. Il tempo fa un passo indietro, come in He said he was tired (lezione 53): want diventa wanted (wanted, lezione 62). Non c'è il punto interrogativo, perché la frase non è più una domanda. Ask (asked, lezione 66; ask, lezione 77) vuole la persona subito dopo, come tell: she asked me. La persona si può togliere: she asked why I wanted the job.
+1. So, how was the interview? Tell me everything: interview è il colloquio di lavoro, e anche l'intervista di un giornale. Tell me everything, "raccontami tutto".
+2. First she told me to sit down: un ordine riportato si fa con tell + persona + to + verbo base: "Sit down" diventa she told me to sit down, "mi ha detto di sedermi". Il negativo mette not prima di to: she told me not to be late. Per una richiesta gentile si usa ask: she asked me to wait.
+3. That's polite: polite, "educato, cortese"; il contrario è rude.
+4. She asked me why I wanted the job: per riportare una domanda il verbo torna dopo il soggetto, senza do e senza punto interrogativo, come nella domanda indiretta della lezione 51; il tempo fa un passo indietro, come in he said he was tired (lezione 53).
 
 | Domanda | Domanda riportata |
 |---|---|
 | Why do you want the job? | She asked me why I wanted the job. |
-| Where do you live? | She asked me where I lived. |
-| What time can you start? | She asked me what time I could start. |
-
-4. And what did you say to that? I said I needed the money. She wrote it down, very slowly: say to that (say, lezione 53; that, lezione 26) è "dire a questo", cioè "rispondere": what did you say to that?, "e tu che cosa hai risposto?". I said I needed the money è un discorso riportato come quello della lezione 53: I need the money diventa I needed the money. Needed (parola nuova) è il passato di need (lezione 78). Wrote (parola nuova) è il passato di write (lezione 55): write - wrote, e si dice rout. Write down (down, lezione 17) è "annotare": wrote it down, "l'ha annotato", con it prima di down, come put it on (lezione 47). Slowly (lezione 41) è "lentamente", e very (lezione 5) lo rinforza.
-5. Did she ask about your old job? She asked me where I had worked before: ask about (about, lezione 18) è "chiedere di, chiedere notizie su": ask about your old job, "ti ha chiesto del tuo vecchio lavoro". Non confonderlo con ask for (lezione 78), "chiedere una cosa": ask for more money. Old (lezione 19) è "vecchio": old job è il lavoro di prima. La domanda era Where did you work?, al passato, e riportata fa un secondo passo indietro: where I had worked, "dove avevo lavorato". Had worked è il past perfect (lezioni 57, 58): had + participio, un passato prima di un altro passato. Nel parlato si sente anche where I worked, come he told me he worked (lezione 53), ma had worked è più chiaro. Before (lezione 16) in fondo alla frase è "prima".
-6. And what about the job? When do you start? She asked whether I could start tomorrow: whether (parola nuova) è "se" nelle domande a cui si risponde sì o no. La domanda era Can you start tomorrow?, "puoi cominciare domani?", e riportata diventa She asked whether I could start tomorrow. Le domande con why, where, when si riportano con la loro parola (nota 3); quelle a cui si risponde sì o no vogliono whether o if. Nel parlato si dice quasi sempre if, e whether è un po' più formale. In tutti e due i casi l'ordine è soggetto + verbo, senza do. Could (lezione 51) è il passato di can (lezione 11): can diventa could. Start (lezione 41) è "cominciare".
-
-| Domanda | Domanda riportata |
-|---|---|
+| Where did you work? | She asked me where I had worked. |
 | Can you start tomorrow? | She asked whether I could start tomorrow. |
 | Do you know her? | She asked if I knew her. |
 
-7. Tomorrow? Then you've got the job! Perhaps: tomorrow? ripete una parola con la voce che sale, per dire sorpresa: "domani?". Se ti chiedono di cominciare domani, vuol dire che ti hanno scelto, e l'amico lo capisce. You've got (lezione 8) è you have got, e got the job vale "hai ottenuto il posto". Perhaps (parola nuova) è "forse", si dice pë*hèps*, e la prima sillaba è debole.
-8. At the end she asked me if I knew her. And did you know her? Of course I did. She's my sister: at the end (end, lezione 43) è "alla fine". If I knew her è la domanda sì/no con if: Do you know her? diventa if I knew her. Knew (parola nuova) è il passato di know (lezione 15): know - knew - known (known, lezione 38), e si dice nyu‣. Of course I did (of course, lezione 27): nella risposta breve si ripete l'ausiliare, did, e non il verbo: Yes, I did. La battuta: chi fa il colloquio è la sorella, e fa la domanda di rito, come a una persona sconosciuta. La domanda è assurda e la risposta è ovvia: she asked me if I knew her, e lei è mia sorella.
+Le domande a cui si risponde sì o no si riportano con if o whether, "se"; whether è un po' più formale.
+5. And what did you say to that?: say to that, "rispondere a questo". She wrote it down, "l'ha annotato": write down, con il pronome in mezzo; write - wrote - written.
+6. Did she ask about your old job?: ask about, "chiedere di, informarsi su"; ask for, "chiedere" una cosa (lezione 78).
+7. I told her about the café and the bookshop: tell someone about something, "parlare a qualcuno di qualcosa". Perhaps: "forse", pë*hèps*, come maybe, più parlato.
+8. At the end she asked me if I knew her: know - knew - known: knew si dice nyu‣. Of course I did: nella risposta breve si ripete l'ausiliare, non il verbo.
 
 ex1:
 - She asked me why I was late.
@@ -1134,8 +1065,8 @@ ex2:
 == 87 B2
 numeral: Lesson Eighty-Seven
 numeral.pron.it: *le*ssën *ei*ti-*se*vën
-title: You're supposed to...
-title.it: Si dovrebbe...
+title: The first day
+title.it: Il primo giorno
 
 voices: f m f m f m f m f m f m f
 dialogue:
@@ -1161,11 +1092,10 @@ dialogue:
   pron.it: … auëz … wë‣d
 - And what am I supposed to say there?
   it: E io che cosa dovrei dire?
-- Nothing. You're supposed to listen, and to smile.
-  it: Niente. Si deve ascoltare, e sorridere.
-  pron.it: … *li*ssën … smail
-- And when am I supposed to go home?
-  it: E quando dovrei andare a casa?
+- Nothing. Just listen, and smile.
+  it: Niente. Ascolti e sorrida, e basta.
+- And when can I go home?
+  it: E quando posso andare a casa?
 - At six, but nobody leaves before eight, I'm afraid.
   it: Alle sei, ma nessuno se ne va prima delle otto, purtroppo.
   pron.it: … li‣vz …
@@ -1173,20 +1103,15 @@ dialogue:
   it: Magnifico. E io dovrei essere in vacanza questa settimana!
   pron.it: *wan*dëfël …
 
-sounds.it:
-1. Hours si dice auëz: la h non si sente, e ou si legge au, come in now (lezione 46), seguito da una ë debole e da z. Word si dice wë‣d, con la ë‣ lunga di work (lezione 16): la o si scrive, la ë‣ si dice, e la r non si sente.
-2. Supposed si dice së*pouzd*, con la voce sulla seconda sillaba, il dittongo ou di go (lezione 6) e -ed = d, senza sillaba in più. Bound si dice baund, con au di now.
-3. Wonderful si dice *wan*dëfël, con la voce sulla prima sillaba: la o si scrive, la a breve di cup (lezione 1) si dice, come in come (lezione 26). Smile è smail e tie è tai, con ai di my (lezione 12).
-
 notes.it:
-1. Good morning. It's my first day in the office, I think: office (parola nuova) è "ufficio", il posto di lavoro, e si dice *o*fis. Si dice in the office, con the, perché è l'ufficio di tutti. First day (first, lezione 22; day, lezione 16) è "primo giorno". I think (lezione 38) in fondo alla frase addolcisce quello che si dice, come in I think they're downstairs (lezione 51): qui chi parla non è sicuro che sia davvero il suo primo giorno. Lo scherzo comincia da qui.
-2. Welcome! You're supposed to wear a tie here, you know: welcome (lezione 4) è "benvenuto". Be supposed to (supposed, parola nuova) è la costruzione di oggi: "si dovrebbe, è previsto che". Dice quello che le regole, un accordo o un programma prevedono, anche se poi non succede. Si forma con be + supposed + to + forma base: I'm supposed to, you're supposed to, she's supposed to. Non è un obbligo forte come must (lezione 32): you must wear a tie dice che qualcuno lo impone adesso, you're supposed to wear a tie dice che è la regola dell'ufficio. Il negativo è You're not supposed to be here, "non dovresti essere qui". Al passato dice una cosa prevista che non è successa: I was supposed to be at work, "avrei dovuto essere al lavoro". Wear (lezione 32) è "indossare, portare addosso": wear a tie, "portare la cravatta". Tie (parola nuova) è "cravatta". You know (know, lezione 15) in fondo alla frase è un riempitivo, "sa, lo sa", per una cosa che si dà per ovvia.
-3. Nobody told me. I haven't got one. Take mine. The meeting is about to start: nobody (lezione 36) vuole un verbo affermativo, nobody told me, "nessuno me l'ha detto": una negazione sola (lezione 80). Told me (told, lezione 53). I haven't got one (haven't, lezione 20; got, lezione 8) è "non ne ho una": one (lezione 3) sta per tie e serve a non ripeterla, come the next one (lezione 65). Take mine (take, lezione 8; mine, lezione 24) è "prenda la mia", con mine senza nome, come yours (lezione 24). Be about to (about, lezione 18) + forma base è "stare per": the meeting is about to start, "la riunione sta per cominciare", the film is about to start (film, lezione 22), "il film sta per cominciare". Si dice quando manca un attimo: con tomorrow non va, perché non è un futuro lontano. Meeting (lezione 53) è "riunione".
-4. A meeting? Already? What is it about? Nobody knows. It's bound to be long: already (lezione 25) è "già", detto con sorpresa. What is it about? è "di che cosa parla?": in inglese la preposizione about sta in fondo alla domanda, mentre in italiano sta davanti. Bound to (bound, parola nuova) è "di sicuro": it's bound to be long, "sarà sicuramente lunga". Chi parla è certo, di solito per esperienza: it's bound to rain (rain, lezione 26), "pioverà di sicuro". È più forte di it will be (will, lezione 36), che è un semplice futuro. Si dice baund, con au di now. Nobody knows (knows, lezione 65) vuole il verbo singolare.
-5. How long was the last one? Three hours, and nobody said a single word: how long (how long, lezione 38) chiede la durata, "quanto è durata?". Last (lezione 11) è "ultimo": the last one è "l'ultima", con one al posto di meeting. Hours (hour, lezione 61) è "ore", e la h non si sente. Said (lezione 53) è il passato di say. A single word (single, lezione 6; word, parola nuova) è "una sola parola": single qui è "solo, unico", e non vuol dire "di sola andata" come in a single (lezione 6), un biglietto che vale per l'andata.
-6. And what am I supposed to say there? Nothing. You're supposed to listen, and to smile: la domanda con be supposed to si fa con be davanti al soggetto: am I supposed to say?, are you supposed to go?, senza do. There (lezione 10) qui è "lì, alla riunione". Nothing (lezione 10) è la risposta, "niente". Listen (parola nuova) è "ascoltare": listen to music (music, lezione 79) vuole to davanti a quello che si ascolta, mentre da solo, you're supposed to listen, vuol dire "si deve ascoltare". Smile (parola nuova) è "sorridere" e anche "sorriso": a smile, to smile. Il secondo verbo può ripetere to, to listen, and to smile, o no: supposed to listen and smile.
-7. And when am I supposed to go home? At six, but nobody leaves before eight, I'm afraid: go home (home, lezione 22) è "andare a casa", senza to, come came home (lezione 82). At six (at, lezione 13) è l'orario ufficiale. Leaves (parola nuova) è "se ne va, parte" da un posto: nobody leaves before eight, "nessuno se ne va prima delle otto", the train leaves at six, "il treno parte alle sei". Before (lezione 16) davanti a un'ora è "prima di". I'm afraid (afraid, lezione 75) qui non è "ho paura", come in afraid of (lezione 75): I'm afraid seguito da una frase è "purtroppo", un modo educato di dare una cattiva notizia, I'm afraid it's closed (closed, lezione 30), "purtroppo è chiuso".
-8. Wonderful. And I'm supposed to be on holiday this week!: wonderful (parola nuova) è "meraviglioso, magnifico", e qui è detto con ironia, perché per il nuovo arrivato non lo è. On holiday (holiday, lezione 45) è "in vacanza", con on, come nella lezione 78. This week (week, lezione 36) non vuole preposizione. La battuta: dopo tutto quello che si dovrebbe fare in ufficio, cravatta, riunione, orario, il nuovo arrivato dice qual è la sua cosa prevista: questa settimana avrebbe dovuto essere in vacanza. Quello che era previsto e quello che succede non coincidono, e lo dice con la stessa costruzione che hanno usato tutti.
+1. It's my first day in the office, I think: office, *o*fis, è l'ufficio; in the office, "in ufficio", con the. I think in fondo dice che chi parla non è del tutto sicuro.
+2. You're supposed to wear a tie here, you know: be supposed to + verbo base dice quello che una regola, un accordo o un programma prevede, anche se poi non succede: "qui si dovrebbe portare la cravatta". Non è un obbligo forte come must. Il negativo è You're not supposed to be here, "non dovresti essere qui"; la domanda mette be davanti: What am I supposed to say? Al passato dice una cosa prevista che non c'è stata: I was supposed to be at work. You know, in fondo alla frase, è un riempitivo: "sa". Nobody told me. I haven't got one: one sostituisce a tie, per non ripeterlo.
+3. Take mine. The meeting is about to start: be about to + verbo base è "stare per": la riunione comincia tra un attimo. Non si usa per un futuro lontano.
+4. What is it about? Nobody knows. It's bound to be long: in inglese la preposizione resta in fondo alla domanda: what is it about?, "di che cosa si tratta?". Be bound to, "di sicuro", dice una certezza nata dall'esperienza: it's bound to rain, "pioverà di sicuro". Bound si dice baund.
+5. Three hours, and nobody said a single word: a single word, "una sola parola": single qui è "unico, solo", come in not a single person, "nemmeno una persona".
+6. Nothing. Just listen, and smile: listen è "ascoltare", e vuole to davanti a ciò che si ascolta: listen to music; da solo, listen. Smile è "sorridere" e "sorriso".
+7. At six, but nobody leaves before eight, I'm afraid: leave è "andarsene, partire" da un posto: the train leaves at six. I'm afraid, davanti o dopo una frase, è "purtroppo": un modo educato di dare una cattiva notizia (lezione 75).
+8. Wonderful. And I'm supposed to be on holiday this week!: wonderful, "meraviglioso", detto con ironia. Supposed to be on holiday: la vacanza era prevista, ma non c'è.
 
 ex1:
 - The film is about to start.
@@ -1235,9 +1160,8 @@ dialogue:
 - Today the Fringe is bigger than the festival, with thousands of shows.
   it: Oggi il Fringe è più grande del festival, con migliaia di spettacoli.
   pron.it: … *θau*zëndz …
-- Shows are played in theatres, churches, cellars and pubs.
-  it: Gli spettacoli si danno nei teatri, nelle chiese, nelle cantine e nei pub.
-  pron.it: … *θië*tëz *cë‣*ciz *se*lëz …
+- Shows are put on in theatres, churches, cellars and pubs.
+  it: Gli spettacoli si mettono in scena nei teatri, nelle chiese, nelle cantine e nei pub.
 - The Royal Mile runs down from the castle.
   it: Il Royal Mile (il miglio reale) scende dal castello.
   pron.it: … *roi*ël mail …
@@ -1261,19 +1185,17 @@ dialogue:
   pron.it: … sep*tem*bë … li‣v …
 
 sounds.it:
-1. Edinburgh si dice *e*dinbrë, con la voce sulla prima sillaba: -burgh è brë, la gh non si sente e la r non si dice. Castle si dice *ka‣*ssël, con la a‣ lunga di car (lezione 8): la t non si sente, e la -le finale è ël.
-2. Fired si dice faiëd, con ai di my (lezione 12) e una ë debole, come hours, auëz (lezione 87): due suoni brevi di seguito. Theatres è *θië*tëz, con θ di think (lezione 38) e ië di here (lezione 1). Thousands è *θau*zëndz, con au di now (lezione 46).
-3. Their si dice dheë, come there (lezione 10) e they're (lezione 51): tre parole scritte in modo diverso e dette nello stesso modo, con dh come in the (lezione 4). Edge è eg' e fringe è fring': la -ge e la -dge finali si dicono g', dolci, come gi.
+1. Edinburgh si dice *e*dinbrë: -burgh è brë, la gh non si sente. Lo stesso -burgh, o -borough, si trova in molti nomi di luogo: Middlesbrough, *mi*dëlzbrë.
 
 notes.it:
-1. Every August, Edinburgh becomes one big stage: August (parola nuova) è "agosto": i mesi, come i giorni (Monday, lezione 66), si scrivono con la maiuscola. Every (lezione 16) August è "ogni agosto", senza preposizione, come every day (lezione 80). Edinburgh (parola nuova) è Edimburgo, la capitale della Scozia (Scotland, lezione 31). Becomes (parola nuova) è "diventa": become - became - become, e dopo si mette un nome o un aggettivo: becomes a stage. Stage (parola nuova) è il "palcoscenico": la città intera diventa un teatro, one big stage (one, lezione 3; big, lezione 3), "un unico grande palcoscenico".
-2. The International Festival was started in nineteen forty-seven, after the war: was started è il passivo del passato, come was opened (lezione 80): "fu fondato", e chi l'ha fondato non si dice. Start (started, lezione 37; start, lezione 41) qui è "avviare, far nascere". International (parola nuova) è "internazionale", e festival (parola nuova) è "festival": the International Festival è quello ufficiale, con orchestre, opera e teatro. Gli anni si dicono a coppie di cifre, come eighteen sixty-three (lezione 80): nineteen forty-seven è il 1947 (forty, lezione 6; seven, lezione 64). After (lezione 26) the war (war, parola nuova) è "dopo la guerra": il festival nacque come una festa della musica e del teatro a pochi anni dalla fine della seconda guerra mondiale.
-3. That year, groups that were not invited came and played anyway. Their shows were called the Fringe, which means the edge: that year (that, lezione 26; year, lezione 19) è "quell'anno", senza preposizione. Groups (parola nuova) è "gruppi, compagnie". Groups that were not invited è un passivo dentro una frase relativa: that per le cose e i gruppi (lezione 65), were not invited, "che non erano stati invitati" (invited, lezione 79). Played (lezione 11) qui è "si esibirono": play vale per la musica e per il teatro. Anyway (parola nuova) è "lo stesso, comunque". Their (parola nuova) è "loro" davanti a un nome: their shows, "i loro spettacoli". Shows (show, lezione 59) sono gli "spettacoli". Fringe (parola nuova) è "frangia, margine": the Fringe è il festival "ai margini" di quello ufficiale. Which means (which, lezione 19; means, da mean, lezione 50) è "che vuol dire", e edge (parola nuova) è "bordo, margine".
-4. Today the Fringe is bigger than the festival, with thousands of shows. Shows are played in theatres, churches, cellars and pubs: today (lezione 69) è "oggi". Bigger than (bigger, lezione 24; than, lezione 27) è "più grande di". Thousands of (thousand, lezione 40) è "migliaia di": senza un numero davanti thousand prende la -s e vuole of, thousands of shows; con un numero resta senza -s e senza of, two thousand shows. With (lezione 45) qui è "con". Are played è il passivo del presente, come is called (lezione 65): "si danno, vengono messi in scena". Theatres (parola nuova) è "teatri", scritto con -re all'inglese, come centre (lezione 30): l'americano scrive theaters. Churches (church, lezione 73) ha -es dopo ch. Cellars (cellar, lezione 69) sono le "cantine", e pubs (pub, lezione 10) i "pub": ogni posto con quattro pareti e un po' di pubblico va bene.
-5. The Royal Mile runs down from the castle. It is a mile long, but in August it takes an hour: Royal (parola nuova) è "reale", e mile (parola nuova) è "miglio". The Royal Mile è la strada principale della città vecchia: va dal castello (castle, lezione 54) giù fino al palazzo reale di Holyrood, ed è lunga un po' più di un miglio inglese. Runs (lezione 65) è "corre, va": anche una strada runs, come lines run (lezione 80), e down (lezione 17) dice che scende. A mile long (long, lezione 15) è "lungo un miglio": la misura sta prima di long, e mile resta al singolare, come two hours long. It takes (parola nuova) è "ci vuole": it takes an hour, "ci vuole un'ora", per fare un miglio nella folla di agosto.
-6. Street performers sing and give leaflets to everyone who walks past: performers (parola nuova) sono gli "artisti", chi si esibisce: a street performer (street, lezione 10) è "un artista di strada". Sing (sang e singing, lezione 76) è "cantare". Give (lezione 57) leaflets (parola nuova) è "dare volantini": ogni artista dà il volantino del suo spettacolo. Everyone (lezione 55) vuole il verbo singolare, walks (walk, lezione 39), e dopo si dice who per le persone (lezione 65). Past (lezione 13) qui non è "passato" e non è half past: è "oltre, davanti": walk past, "passare davanti". Il volantino arriva a chi non l'ha chiesto.
-7. Almost every day a gun is fired from the castle at one o'clock. Visitors jump, and the people who live there look at their watches: almost (parola nuova) è "quasi": almost every day, "quasi ogni giorno", la domenica no. A gun (parola nuova) è un "cannone" o un'arma da fuoco, e is fired (fired, parola nuova) è il passivo di fire, "sparare": a gun is fired, "si spara un colpo". Lo sparo dell'una parte dal castello, e un tempo serviva alle navi del porto per regolare i cronometri. Fire vuol dire anche "licenziare": he was fired, "è stato licenziato", ma qui non c'entra. O'clock (parola nuova) è "in punto" e si dice solo con le ore intere: one o'clock, six o'clock, e non "half past six o'clock". Visitors (parola nuova) sono i "visitatori". Jump (lezione 32) è "saltare", e qui vuol dire "sobbalzare": il colpo spaventa chi non lo conosce. The people who live there (people, lezione 57; live, lezione 5; who, lezione 36): people vuole il plurale, live. Look at (lezione 82) their watches (watch, lezione 34), "guardano l'orologio": chi abita lì usa il colpo per sapere che ora è. Watches ha -es dopo ch, come churches.
-8. The weather changes four times a day, so everyone carries an umbrella. In September the visitors leave, and the people of Edinburgh sleep: weather (lezione 27) non ha plurale. Changes (parola nuova) è "cambia", e change è anche un nome. Four times a day (four, lezione 4; times, lezione 39) è "quattro volte al giorno": per la frequenza si dice a più l'unità di tempo, a day, "al giorno". So (lezione 38) davanti a una frase è "perciò": the weather changes, so everyone carries an umbrella. Carries (parola nuova) è "porta con sé", e umbrella (lezione 12) è "ombrello". L'ultima frase è la battuta: dopo un mese di rumore, il testo dice che gli abitanti dormono. September (parola nuova) è "settembre", leave (leaves, lezione 87) è "se ne vanno" e sleep (lezione 16) è "dormono": la fine del festival è la quiete, come nella lezione 85 dopo il rumore.
+1. Every August, Edinburgh becomes one big stage: i mesi hanno la maiuscola. Edinburgh, Edimburgo, è la capitale della Scozia. Become - became - become, "diventare". Stage è il palcoscenico: one big stage, "un unico, grande palcoscenico".
+2. The International Festival was started in nineteen forty-seven, after the war: was started, "fu fondato", è un passivo: chi l'ha fondato non conta. Il festival nacque due anni dopo la seconda guerra mondiale. Groups that were not invited came and played anyway: anyway, "lo stesso, comunque", alla fine della frase. Play qui è "esibirsi", per la musica e per il teatro.
+3. Their shows were called the Fringe, which means the edge: their, "loro", il possessivo di they, si dice come there e they're: tre grafie per lo stesso suono. Fringe è la frangia, il margine: il festival nato ai margini di quello ufficiale. Which, dopo una virgola, si riferisce a tutto quello che precede.
+4. Today the Fringe is bigger than the festival, with thousands of shows: thousands of, senza numero davanti, prende -s e of; con un numero no: two thousand shows.
+5. Shows are put on in theatres, churches, cellars and pubs: put on a show, "mettere in scena uno spettacolo", allestirlo. Theatre si scrive con -re in Gran Bretagna.
+6. It is a mile long, but in August it takes an hour: a mile long, "lungo un miglio": la misura viene prima di long. It takes an hour, "ci vuole un'ora": it takes + tempo dice quanto serve per fare qualcosa. Street performers sing and give leaflets to everyone who walks past: performer è chi si esibisce; a leaflet è un volantino. Walk past, "passare davanti".
+7. Almost every day a gun is fired from the castle at one o'clock: is fired, "si spara": fire è anche "licenziare", ma non qui. O'clock, "in punto", va solo con le ore intere: one o'clock, mai "half past one o'clock". Il colpo dell'una un tempo serviva alle navi del porto per regolare gli orologi.
+8. The weather changes four times a day, so everyone carries an umbrella: four times a day, "quattro volte al giorno", con a. Carry è "portare con sé", "portare in mano".
 
 ex1:
 - The festival was started after the war.
@@ -1356,31 +1278,25 @@ dialogue:
 - Hiya?! Then write back: "Hiya! Where's my money?"
   it: "Hiya"?! Allora rispondi: "Hiya! Dove sono i miei soldi?"
 
-sounds.it:
-1. Faithfully si dice *feiθ*fëli: le lettere ai si leggono ei, come in day (lezione 16), seguite da θ come in think (lezione 38); -fully è fëli, con la ë debole. Sincerely è sin*sië*li, con ië di here (lezione 1) e la voce sulla seconda sillaba.
-2. Received si dice ri*ssi‣vd*, con la i‣ lunga di see (lezione 23): le lettere ei si leggono i‣, la c è s e -ed è una d, senza sillaba in più. Refund è ri*fand*, con la a breve di cup (lezione 1). Price è prais, con ai di my (lezione 12) e c = s.
-3. Rubbish si dice *ra*bisc', con la a breve di cup e sc' di fish (lezione 33): la u si scrive, la a si dice. Stupid è *styu‣*pid, con la voce sulla prima sillaba, e hiya è *hai*ë, con ai di my.
-
 notes.it:
-1. Dad, I'm ready. Who is the letter to? The fridge people! They sold me a rubbish fridge. I'll begin with Dear Sir or Madam: dad (lezione 47) è "papà", ready (lezione 41) "pronto". Who is the letter to? (who, lezione 36; letter, lezione 69) mette to in fondo, come si fa nel parlato: "a chi è la lettera?". The fridge people (fridge, lezione 39; people, lezione 57) sono "quelli dei frigoriferi", la ditta: il primo nome fa da aggettivo e non prende la -s. Sold (lezione 45) è il passato di sell. Rubbish (parola nuova) è "spazzatura, robaccia": a rubbish fridge è "un frigorifero schifoso". È parola britannica: l'americano dice garbage o trash. Begin (parola nuova) è "cominciare", come start (lezione 41), ma più formale: begin - began - begun. Dear Sir or Madam (sir, lezione 32; Madam, lezione 52) è "Egregio Signore o Gentile Signora": l'apertura di una lettera formale quando non si conosce il nome (vedi la nota culturale).
-2. Fine. Now say I'm furious. I am writing to express my disappointment: fine (lezione 29) qui è "va bene". Say (lezione 53) vuol dire "scrivi, metti", perché chi detta dice say. Furious (parola nuova) è "furioso", e si dice *fyo‣*riës. La figlia lo trasforma in I am writing to express my disappointment, ed è il punto della lezione: lo stesso contenuto in due registri. Il registro informale è quello del parlato, con contrazioni (I'm, can't), parole brevi e frasi dirette. Quello formale è delle lettere e dei documenti: forme intere (I am, do not, I would), parole più lunghe e frasi più curate. I am writing to + forma base è la formula con cui si apre una lettera formale, "scrivo per", e writing (write, lezione 55) dice "sto scrivendo in questa lettera". Express (parola nuova) è "esprimere", e disappointment (parola nuova) è "delusione": il padre è furioso, la figlia scrive che è deluso, che è molto più educato.
-3. The stupid thing died on Monday! Unfortunately, the fridge stopped working on Monday: stupid (parola nuova) è "stupido", e thing (things, lezione 66) è "cosa, coso": the stupid thing, "quel coso stupido". Died (parola nuova) viene da die, "morire": detto di un frigorifero, nel parlato vuol dire "si è rotto". La versione formale è stopped working (stopped, lezione 59; working, lezione 54): stop + -ing è "smettere di", come stop playing (lezione 85). Unfortunately (parola nuova) è "purtroppo": all'inizio della frase, con la virgola, è formale; nel parlato si dice I'm afraid (lezione 87). On Monday (lezione 66) vuole on, come con tutti i giorni.
-4. Everything in it went off: the milk, the cheese, my dinner! As a result, all the food inside it was spoiled: everything (lezione 34) vuole il verbo singolare. Went off (went, lezione 23; off, lezione 47) è "andare a male", detto del cibo: the milk went off, "il latte è andato a male". Ha altri sensi, come una sveglia che go off, "suona", ma qui è questo. I due punti aprono la lista: milk (lezione 1), cheese (lezione 20), dinner (lezione 15). As a result (as, lezione 72; result, parola nuova) è "di conseguenza", il modo formale di dire so, "perciò" (lezione 88). Inside (parola nuova) è "dentro, all'interno", più formale di in it. Spoiled (parola nuova) è "rovinato, andato a male", e was spoiled è un passivo (lezione 80): si trova anche spoilt, forma britannica ugualmente corretta. All the food (food, lezione 75) è "tutto il cibo", senza -s.
-5. I called them three times, and nobody got back to me! I telephoned your company three times, but I have received no reply: called them (called, lezione 65; them, lezione 18) è "li ho chiamati": call è "chiamare" e anche "telefonare". Three times (times, lezione 39). Got back to me (got, lezione 8; back, lezione 17) è get back to, il quinto verbo di tre parole che incontri dopo put up with, run out of, come up with e get on with (lezione 85): "richiamare, rispondere a chi ti ha cercato". I'll get back to you vuol dire "ti faccio sapere, ti richiamo". La figlia lo trasforma in una sola parola: telephoned (parola nuova), "ho telefonato", e received (parola nuova), da receive, "ricevere", al posto di got. Your company (company, parola nuova) è "la vostra azienda". Reply (parola nuova) è "risposta", e have received no reply è un present perfect (lezione 31): nessuna risposta fino a oggi. No davanti a un nome vuol dire "nessuno": no reply.
-6. I want my money back. Now! I would be grateful if you would refund the full price: want my money back (want, lezione 6; money, lezione 9; back, lezione 17) è "rivoglio i miei soldi": è un ordine, senza gentilezza, e now in fondo lo rende più brusco (now, lezione 46). La versione formale è I would be grateful if you would + forma base, "le sarei grato se voleste": would (lezione 25) rende la richiesta gentile, come in would you like? Il primo would dice "sarei", il secondo rende cortese la richiesta, e la formula si usa in tutte le lettere formali: I would be grateful if you would send me... Grateful (parola nuova) è "grato, riconoscente". Refund (parola nuova) è "rimborsare" e anche "il rimborso", a refund. Full price (full, lezione 80; price, parola nuova) è "l'intero prezzo". Ecco le coppie della lezione:
+1. Who is the letter to?: nel parlato la preposizione va in fondo alla domanda: who is it to?, "a chi è?". The fridge people, "quelli dei frigoriferi", la ditta: il primo nome descrive il secondo. Rubbish, "spazzatura, robaccia", è britannico; l'americano dice garbage o trash.
+2. I'll begin with Dear Sir or Madam: begin - began - begun, "cominciare", un po' più formale di start. Dear Sir or Madam apre una lettera formale quando non si conosce il nome di chi la legge.
+3. I am writing to express my disappointment: lo stesso contenuto in due registri. Il padre parla informale: contrazioni, parole brevi, frasi dirette. La figlia scrive formale: forme intere, parole più lunghe, frasi più misurate. I am writing to + verbo, "le scrivo per", è l'apertura classica di una lettera formale. Disappointment è la delusione.
 
 | Informale | Formale |
 |---|---|
 | I'm furious. | I am writing to express my disappointment. |
 | The stupid thing died. | The fridge stopped working. |
 | The food went off. | The food was spoiled. |
-| I called them. | I telephoned your company. |
 | Nobody got back to me. | I have received no reply. |
-| I want my money back. | I would be grateful if you would refund the price. |
+| I want my money back. | I would be grateful if you would refund the full price. |
 
-Quello che cambia: le contrazioni diventano forme intere (I'm, I am), i verbi del parlato, anche quelli di più parole (get back to, go off), diventano verbi più lunghi (receive, spoil), e le richieste prendono would.
-7. And how do we end it? Yours faithfully, because we don't know a name. With a name: Yours sincerely: end (lezione 43) qui è "chiudere": how do we end it?, "come la chiudiamo?". Una lettera formale britannica si chiude con una formula che dipende da come è cominciata: Dear Sir or Madam vuole Yours faithfully, e Dear + un nome, per esempio Dear Mr Jones (Mr, lezione 38; Jones, lezione 38), vuole Yours sincerely. Yours (lezione 24) è "suo, vostro", e le due formule non si traducono alla lettera: sono i "distinti saluti" della lettera inglese. Faithfully (parola nuova) viene da faith, "fede, fedeltà", e sincerely (parola nuova) da sincere, "sincero". Name (lezione 65) qui è il nome di chi riceve la lettera.
-8. Send it! They'll be sorry. Dad, they've replied already! It begins "Hiya!" Hiya?! Then write back: "Hiya! Where's my money?": send (parola nuova) è "spedire, mandare": send it!, "spediscila!". They'll (they, lezione 40; will, lezione 36) è they will, e be sorry (sorry, lezione 32) detto come una minaccia è "pentirsi": they'll be sorry, "se ne pentiranno". Replied (parola nuova) è il passato di reply (nota 5), e they've replied è il present perfect (lezione 31), con they've = they have, come we've (lezione 62): hanno risposto già, già è already (lezione 25). Begins (begin, nota 1) è "comincia". Hiya (parola nuova) è "ciao", un saluto molto informale: hello e hi (lezione 2), e hiya è il saluto da amici, che nessuno si aspetterebbe da una ditta. La battuta: il padre ha dettato una lettera in registro formale, e l'azienda risponde con il registro più informale che c'è. Il padre allora risponde nello stesso modo: write back (write, lezione 55; back, lezione 17) è "rispondere per iscritto", e Hiya! Where's my money? (where's, lezione 4) è il suo saluto in stile informale, e subito dopo la richiesta senza giri di parole.
+Nelle lettere e nei testi formali le forme intere restano: I am, I would, do not.
+4. Unfortunately, the fridge stopped working on Monday: unfortunately, "purtroppo", all'inizio della frase, è scritto e formale; nel parlato si dice I'm afraid (lezione 87). Die, detto di un apparecchio, nel parlato è "rompersi, morire".
+5. Everything in it went off: go off, detto del cibo, è "andare a male". As a result, "di conseguenza", è il so dello scritto. Spoiled, "rovinato, andato a male"; in Gran Bretagna si scrive anche spoilt.
+6. Nobody got back to me!: get back to someone è "richiamare, rispondere a chi ti ha cercato": I'll get back to you, "ti faccio sapere". La figlia lo traduce con I have received no reply: receive, "ricevere", e reply, "risposta".
+7. I would be grateful if you would refund the full price: la formula I would be grateful if you would..., "le sarei grato se volesse...", è la richiesta cortese di tutte le lettere formali. Refund è "rimborsare" e "rimborso": ask for a refund.
+8. Yours faithfully, because we don't know a name. With a name: Yours sincerely: la chiusura dipende dall'apertura: Dear Sir or Madam vuole Yours faithfully; Dear Mr Jones vuole Yours sincerely. Sono i "distinti saluti" inglesi, e non si traducono alla lettera. Dad, they've replied already! It begins "Hiya!": hiya, "ciao", è il saluto più informale che ci sia, da amici. Write back, "rispondere per iscritto".
 
 ex1:
 - The TV stopped working yesterday.
@@ -1442,18 +1358,16 @@ dialogue:
   pron.it: … *kro*ssing …
 
 sounds.it:
-1. Break si dice breik: le lettere ea qui si leggono ei, come ai in day (lezione 16), e non i‣ come in tea (lezione 1) o please (lezione 1). Piece è pi‣s, con ie = i‣ e c = s. Leg si dice leg, con la e di bed (lezione 34).
-2. Fingers si dice *fin*ghëz: dopo ng in fingers la g si sente, mentre in singing (lezione 76) non si sente. Crossed si dice krost: -ed dopo s è una t, come in stopped (lezione 59), e non una sillaba in più.
-3. Exam si dice ig*zèm*, con ex- = igz, come in exhausted (lezione 78), e la è aperta di black (lezione 12). Nervous è *në‣*vës, con la ë‣ lunga di work (lezione 16): er si dice ë‣, senza r, e -ous è ës.
+1. Break si dice breik: le lettere ea qui si leggono ei, e non i‣ come in tea. Fanno così anche steak, steik, e great, greit.
 
 notes.it:
-1. Is your exam today? You look nervous: exam (parola nuova) è "esame", l'abbreviazione di examination, e si dice ig*zèm*. You look nervous (look, lezione 46) è "hai l'aria nervosa": look + aggettivo vuol dire "sembrare, avere l'aria di", come you look tired (tired, lezione 3). Nervous (parola nuova) è un falso amico: non è il "nervoso" di chi è irritabile o arrabbiato, ma "teso, in ansia", di chi aspetta una cosa importante.
-2. A little. I didn't sleep much: a little (little, lezione 40) è "un po'", una risposta che si dà da sola. Didn't sleep (didn't, lezione 22; sleep, lezione 16) è "non ho dormito": dopo didn't il verbo è la forma base. Much (lezione 20) nelle frasi negative è "molto": I didn't sleep much. Nelle frasi affermative si preferisce a lot (lot, lezione 4): I slept a lot.
-3. Well, break a leg!: well (lezione 22) all'inizio della frase è "beh, allora". Break (parola nuova) è "rompere" e leg (parola nuova) è "gamba": break a leg vuol dire "rompiti una gamba", cioè "in bocca al lupo!". Si dice agli attori prima di entrare in scena, perché in teatro dire "buona fortuna" porta sfortuna, e si è inventata la frase contraria. Come "in bocca al lupo", non si traduce alla lettera. Alla risposta italiana "crepi!" l'inglese non ha un equivalente fisso: si dice thanks.
-4. That's for actors, not for students: actors (parola nuova) sono "gli attori", e students (parola nuova) "gli studenti". That's for (for, lezione 8) è "quello è per": chi ascolta corregge l'altro, perché break a leg è l'augurio del teatro, e un esame non è uno spettacolo. Nella lezione 78 la correzione era not more work: anche qui si corregge con not.
-5. Then I'll keep my fingers crossed: then (lezione 13) qui è "allora, in questo caso". Keep (parola nuova) è "tenere": keep my fingers crossed è "tengo le dita incrociate". Fingers (parola nuova) sono le "dita" della mano, e crossed (parola nuova) è "incrociate": si fa per augurare fortuna, e si fa anche in Italia. Si può dire anche solo Fingers crossed!, "dita incrociate!". Il participio crossed sta dopo fingers: my fingers crossed, "le mie dita incrociate".
-6. Thanks. I don't need luck. It's a piece of cake: need (lezione 78) e luck (lezione 71) sono "avere bisogno" e "fortuna": I don't need luck, "non mi serve fortuna". It's a piece of cake è "è un pezzo di torta", cioè "è facilissimo, è un gioco da ragazzi": chi lo dice vuole sembrare sicuro. Piece (pieces, lezione 25) è "pezzo", e dice una porzione di una cosa che non si conta: a piece of cake, a piece of bread, a piece of cheese (bread, cheese, lezione 20). Si dice pi‣s.
-7. Then why are you crossing your fingers?: crossing (parola nuova, da crossed) è il present continuous (lezione 15): "stai incrociando". La battuta: il primo ha detto che terrà le dita incrociate per lui, e lui risponde che non gli serve fortuna perché è facilissimo, ma intanto incrocia le dita anche lui. Le parole dicono "è facile", e le mani dicono "speriamo": è nervoso, come diceva all'inizio, e lo tradisce un gesto.
+1. Is your exam today? You look nervous: look + aggettivo è "sembrare, avere l'aria": you look tired. Nervous è un falso amico: vuol dire "teso, in ansia", non "irritato"; "nervoso" nel senso di arrabbiato è irritable o in a bad mood.
+2. A little. I didn't sleep much: much va nelle frasi negative e nelle domande; nelle affermative si dice a lot: I slept a lot.
+3. Well, break a leg!: "rompiti una gamba" è l'augurio che si fa agli attori prima di andare in scena, perché in teatro augurare buona fortuna porterebbe sfortuna: è il nostro "in bocca al lupo", e non si traduce alla lettera. A "crepi" l'inglese non ha un equivalente: si risponde thanks.
+4. That's for actors, not for students: break a leg è l'augurio del teatro, e un esame non è uno spettacolo.
+5. Then I'll keep my fingers crossed: keep your fingers crossed, "tenere le dita incrociate", è il gesto per augurare fortuna; si dice anche solo Fingers crossed!
+6. It's a piece of cake: "è facilissimo, un gioco da ragazzi". A piece of è "un pezzo di" per le cose che non si contano: a piece of bread, a piece of advice.
+7. Then why are you crossing your fingers?: il present continuous per un gesto che si fa in quel momento.
 
 ex1:
 - Are you nervous about the exam?
@@ -1567,7 +1481,7 @@ Nei verbi di due parole il pronome si mette in mezzo: put it on (47), wrote it d
 | I'm tired. | He said he was tired. | 53 |
 | Why do you want the job? | She asked me why I wanted the job. | 86 |
 | Where do you live? | She asked me where I lived. | 86 |
-| Can you start tomorrow? | She asked whether I could start tomorrow. | 86 |
+| Can you come tomorrow? | I asked whether she could come tomorrow. | 86 |
 | Do you know her? | She asked if I knew her. | 86 |
 | Sit down. | She told me to sit down. | 86 |
 | Don't be late. | She told me not to be late. | 86 |
@@ -1713,19 +1627,17 @@ dialogue:
   pron.it: … *pa‣t*li … saundz
 
 sounds.it:
-1. La lettera i si legge ai in molte parole di questa lezione: Vikings si dice *vai*kingz, sky è skai e biology è bai*o*lëgi, con ai di my (lezione 12). Sky, science (parola nuova, saiëns) e Vikings hanno la stessa vocale, anche se si scrivono in modo diverso.
-2. Le parole che l'inglese ha preso dall'italiano cambiano suono e accento: piano si dice pi*è*nou, con la è aperta di black (lezione 12) e la voce sulla seconda sillaba, e non "pià-no"; opera si dice *o*përë, con la voce sulla prima, e non "opèra"; volcano è vol*kei*nou, con ei di day (lezione 16), e umbrella è am*bre*lë, con la a breve di cup (lezione 1). Balcony è *bèl*këni, con la è di black.
-3. Mutton si dice *ma*tën, con la a breve di cup: la u si scrive, la a si dice, e la -on finale è ën. Battle è *bè*tël, con la è di black e -tle finale che si legge tël. Czech si dice cek, con la e di bed (lezione 34), e Chinese è ciai*ni‣z*, con la i‣ lunga alla fine.
+1. Le parole che l'inglese ha preso dall'italiano cambiano suono e accento: piano si dice pi*è*nou, opera *o*përë, con la voce sulla prima, volcano vol*kei*nou, umbrella am*bre*lë.
 
 notes.it:
-1. English takes words from everyone, and never gives them back: takes (take, lezione 8) è "prende", e gives (give, lezione 57) è "dà": give back è "restituire", come in get back to (lezione 89), dove back vuol dire "indietro". Words (word, lezione 87) è il plurale, "parole". Everyone (lezione 55) vuole il verbo al singolare, takes. Never (lezione 16) sta prima del verbo: never gives. Them (lezione 18) sta per words. Il titolo dice borrowings (parola nuova, da borrow, lezione 66): sono i "prestiti", le parole che una lingua prende da un'altra. Un prestito linguistico però non si restituisce mai, e questa è la battuta del testo.
-2. Old English was brought across the sea by people from the north. House, water, sea, mother and friend are still Old English: Old English (old, lezione 19) è l'"inglese antico", la lingua dei popoli germanici venuti dal nord dell'Europa: gli Angli, i Sassoni e gli Juti. Il nome England viene da loro, "terra degli Angli". Oggi chi non l'ha studiato non lo capisce. Was brought (brought, lezione 66) è un passivo, come was opened (lezione 80), e by dice chi l'ha portato (by, lezione 52). Across (parola nuova) è "oltre, attraverso": across the sea, "oltre il mare". North (parola nuova) è "nord": the north, "il nord". People (lezione 57) vuole il plurale. Le parole di casa e di famiglia sono quasi tutte antiche: house (lezione 65), water (lezione 72), mother (lezione 36), friend (friends, lezione 65) e sea (lezione 8). Still (lezione 27) è "ancora": sono ancora parole dell'inglese antico, scritte oggi in un altro modo.
-3. The Vikings gave English sky, egg, window, and even the word they: Vikings (parola nuova) sono i "vichinghi", i navigatori scandinavi. Dal nono secolo si stabilirono nel nord e nell'est dell'Inghilterra, e la loro lingua, il norreno, lasciò all'inglese tante parole di tutti i giorni. Gave (give, lezione 57) è il passato di give: give - gave - given. Sky (parola nuova) è "cielo" e si dice skai, egg (parola nuova) "uovo" e window (parola nuova) "finestra": window viene da una parola del norreno che vuol dire "occhio del vento". Even (lezione 67) davanti a una parola vuol dire "perfino": they (lezione 40) è passata all'inglese dai vichinghi, e con essa them (lezione 18) e their (lezione 88). Quelle parole piccole sono le più usate di tutte, e vengono dal nord.
-4. In ten sixty-six the Normans came and won a battle. For many years the court spoke French, and most people spoke English: gli anni si dicono a coppie di cifre, come eighteen sixty-three (lezione 80): ten sixty-six è il 1066. Ten (lezione 13), sixty (lezione 80). I Normans (parola nuova) sono i "Normanni", gente venuta dalla Normandia, nel nord della Francia. Came (lezione 26) e won (lezione 54): win - won - won. Battle (parola nuova) è "battaglia": nel 1066 Guglielmo, duca di Normandia, vinse la battaglia di Hastings e diventò re d'Inghilterra. Court (parola nuova) è la "corte" del re, e anche il "tribunale" (a court of law). For many years (for, lezione 8; many, lezione 40; years, year, lezione 19) è "per molti anni", e for dice per quanto tempo. Spoke (speaking, lezione 51) è il passato di speak: speak - spoke - spoken, e si dice di una lingua: speak English, "parlare inglese". French (parola nuova) è "il francese", con la maiuscola come English (lezione 2). Most people (most, lezione 33) è "la maggior parte della gente", senza the. Royal (lezione 88) e castle (lezione 54) vengono dal francese dei Normanni.
-5. Animals in the field kept English names: cow, sheep, pig. On the table they have French names: beef, mutton, pork: animals (parola nuova) sono "animali", e field (parola nuova) è il "campo" di chi coltiva e alleva. Kept (keep, lezione 90) è il passato di keep, "conservare, mantenere", e names (name, lezione 65) è "nomi". Cow (lezione 59) è la "mucca", sheep (parola nuova) la "pecora" e pig (parola nuova) il "maiale": sheep al plurale non cambia, one sheep, two sheep. Table (parola nuova) è "tavola" e anche "tavolo". Beef, mutton e pork (parole nuove) sono la carne di mucca, di pecora e di maiale, e vengono dal francese. La spiegazione più nota è questa: chi allevava gli animali parlava inglese, e chi mangiava la carne parlava francese. L'italiano ha un solo nome per "carne di maiale", l'inglese ne ha due, pig e pork.
-6. Latin and Greek gave English words of science: doctor, biology, telephone: Latin (parola nuova) è "il latino" e Greek (parola nuova) "il greco": sono le lingue da cui l'inglese prende le parole dotte. Science (parola nuova) è "scienza" e si dice saiëns, e doctor (lezione 17) viene dal latino. Biology (parola nuova) è "biologia", dal greco bios, "vita", e telephone (telephoned, lezione 89) è dal greco tele, "lontano", e phone, "voce": la voce da lontano. Chi parla italiano è fortunato: biologia e telefono sono quasi uguali, e centinaia di parole come queste si capiscono subito. Cambia l'accento: bai*o*lëgi, *te*lifoun.
-7. From Italian came piano, opera, balcony, volcano and umbrella. So when you say pasta or opera, you speak some English: Italian (lezione 2) è l'italiano. Piano, opera, balcony e volcano (parole nuove) e umbrella (lezione 12) sono parole nostre che l'inglese ha preso, e si dicono in un altro modo (vedi i suoni). Piano viene da pianoforte, balcony da balcone, umbrella da ombrello. So (lezione 38) qui è "perciò", e when (lezione 19) "quando". Say (lezione 53) è "dire", e speak some English (speaking, lezione 51; some, lezione 20) è "parlare un po' d'inglese". Pasta (lezione 75) è entrata in inglese così com'è, e opera (parola nuova) anche.
-8. Tea came from Chinese, and robot from Czech. Many borrowed words kept their spelling. That is partly why spelling is strange, and why we show the sounds: tea (lezione 1) viene dal cinese, Chinese (parola nuova), e robot (parola nuova) dal ceco, Czech (parola nuova): in ceco robota vuol dire "lavoro pesante", e la parola entrò in uso con una commedia dello scrittore ceco Karel Čapek. Borrowed (borrow, lezione 66) è "preso in prestito". Spelling (parola nuova) è "ortografia", cioè come si scrive una parola, e their (lezione 88) rimanda a words. Le parole prese in prestito hanno spesso tenuto la grafia della loro lingua, e anche molte parole inglesi antiche conservano lettere che oggi non si dicono più, ma che un tempo si pronunciavano: la k di know (lezione 15) e la w di write (lezione 55). La t di castle (lezione 54), parola di origine latina, non si sente più. Partly (parola nuova) è "in parte": non è l'unica ragione, ma è una. Strange (lezione 86) è "strano", e sounds (parola nuova) sono i "suoni": per questo, dalla lezione 29, sotto le parole nuove trovi la pronuncia figurata. Why (lezione 9) qui introduce la ragione, that is why, "ecco perché".
+1. English takes words from everyone, and never gives them back: i borrowings, il titolo, sono i "prestiti" tra lingue, da borrow (lezione 66). Give back, "restituire": un prestito di parole non si restituisce mai.
+2. Old English was brought across the sea by people from the north: Old English è l'inglese antico, la lingua dei popoli germanici arrivati dal continente, Angli, Sassoni e Juti; England vuol dire "terra degli Angli". Across, "attraverso, al di là di".
+3. House, water, sea, mother and friend are still Old English: le parole della casa e della famiglia sono quasi tutte di origine antica.
+4. The Vikings gave English sky, egg, window, and even the word they: i Vichinghi si stabilirono nel nord e nell'est dell'Inghilterra dal nono secolo; dalla loro lingua vengono parole di ogni giorno, e perfino they, them, their. Window viene da un'espressione che vuol dire "occhio del vento".
+5. In ten sixty-six the Normans came and won a battle: nel 1066 Guglielmo di Normandia vinse la battaglia di Hastings e diventò re d'Inghilterra. Court è la corte del re, e anche il tribunale. Speak - spoke - spoken. Most people, "la maggior parte della gente", senza the.
+6. Animals in the field kept English names: cow, sheep, pig. On the table they have French names: beef, mutton, pork: chi allevava gli animali parlava inglese, chi ne mangiava la carne a corte parlava francese: è la spiegazione più nota della doppia serie. Sheep non cambia al plurale.
+7. Latin and Greek gave English words of science: science, *sai*ëns. Per chi parla italiano queste parole sono facili da riconoscere, ma l'accento cambia: biology, bai*o*lëgi; telephone, *te*lifoun. From Italian came piano, opera, balcony, volcano and umbrella: le parole italiane in inglese cambiano suono e accento (vedi i suoni).
+8. Many borrowed words kept their spelling. That is partly why spelling is strange: spelling è il modo di scrivere le parole. Partly, "in parte". Anche lettere un tempo pronunciate, come la k di know e la w di write, sono rimaste nella grafia.
 
 ex1:
 - English takes many words from French.
@@ -1798,22 +1710,15 @@ dialogue:
   it: In America è il pianterreno, perciò un ospite britannico sale troppo in alto.
   pron.it: … ghest …
 
-sounds.it:
-1. Lift si dice lift, con la i breve di sit (lezione 32): la t finale si sente. Elevator è *e*liveitë, con la voce sulla prima sillaba e ei di day (lezione 16): la o finale è una ë debole. Apartment è ë*pa‣t*mënt, con la voce sulla seconda sillaba e la a‣ lunga di car (lezione 8).
-2. Boot si dice bu‣t, con la u‣ lunga di food (lezione 75), e trunk si dice trank, con la a breve di cup (lezione 1): la u si scrive, la a si dice. Hot è hot, con la o breve e aperta di coffee (lezione 3), e chip è cip, con c come in much (lezione 20).
-3. Bath si dice ba‣θ, con la a‣ lunga di car, e cat si dice kèt, con la è aperta di black (lezione 12): è tutta qui la differenza tra Londra e New York, e nella pronuncia figurata si vede subito. Pants, in Gran Bretagna, si dice pènts, con la è di cat.
-
 notes.it:
-1. British and American English: one language, two sets of words: British (parola nuova) è "britannico", e American (parola nuova) è "americano": British English è quello di questo corso, con la pronuncia, l'ortografia e le parole del sud dell'Inghilterra. Language (parola nuova) è "lingua", e si dice *lèn*gwig', con la g dolce in fondo. Sets (set, parola nuova) è "serie, gruppi": two sets of words, "due serie di parole", una per ogni paese. Chi parla l'americano e chi parla il britannico si capiscono senza fatica: cambiano alcune parole, qualche suono e qualche lettera.
-2. In London you live in a flat and take a lift. In New York it is an apartment and an elevator: flat (lezione 30) è l'"appartamento" britannico, e apartment (parola nuova) quello americano. Lift (parola nuova) è l'"ascensore", e elevator (parola nuova) lo stesso in America: l'inglese ha due parole per una sola cosa. Lift ha un altro senso: give someone a lift è "dare un passaggio in macchina", Can I give you a lift?, "ti do un passaggio?". Take a lift (take, lezione 8) è "prendere l'ascensore", e in America si dice take the elevator. Il titolo della lezione è una domanda, e il testo risponde con tutte e due le parole.
-3. A British car has a boot; an American car has a trunk: car (lezione 8) con has (lezione 8), "ha", e boot (parola nuova) è il "bagagliaio" dell'auto: è anche lo "stivale" (a pair of boots), perché il bagagliaio ricorda un grande stivale. Trunk (parola nuova) è il "bagagliaio" in America, ed è anche il "tronco" di un albero.
-4. A British chip is hot; an American chip comes in a bag: chip (chips, lezione 33) è la "patatina fritta" che si mangia con il pesce, fish and chips (lezione 33). Hot (parola nuova) è "caldo", il contrario di cold (lezione 13). In America una chip è la patatina che in Gran Bretagna si chiama crisp (crisps, lezione 75): croccante, in un sacchetto, a bag (bag, lezione 24). Le patatine fritte americane si chiamano French fries, o solo fries. Comes (come, lezione 26) in a bag è "si vende in un sacchetto".
-5. Spelling changes too: colour and color, centre and center: spelling (lezione 92) è "ortografia", e changes (lezione 88) "cambia". Colour (lezione 12) in americano perde la u, color (parola nuova), e centre (lezione 30) cambia -re in -er, center (parola nuova): sono le due differenze più comuni, come neighbour e neighbor (lezione 85), theatre e theater (lezione 88). Questo corso scrive all'inglese: colour, centre, favourite. Chi scrive in americano non sbaglia: scrive nel suo modo.
-6. So do sounds: Americans say the r in car, Londoners do not: so do è "anche": so + do + soggetto vuol dire "lo stesso vale per": spelling changes, so do sounds, "anche i suoni cambiano". Americans (parola nuova) sono "gli americani", e Londoners (lezione 80) "i londinesi": say (lezione 53) è "dicono". La r di car: a Londra, come in tutto il sud dell'Inghilterra, la r in fine di parola e davanti a consonante non si sente, ka‣ (vedi la chiave della pronuncia); in America sì, e anche in Scozia e in Irlanda. È la differenza di suono più nota tra le due varietà.
-7. In London the a of bath is long, as in car. In New York it is short, as in cat: bath (lezione 23) a Londra ha la a‣ lunga di car, ba‣θ, e a New York la è breve e aperta di cat (parola nuova), bèθ. Long (lezione 15) è "lunga" e short (lezione 71) "breve", e si dice delle vocali come delle strade. As in (as, lezione 72) è "come in": as in car, as in cat. Nel nord dell'Inghilterra bath si dice con la è breve, come in America: neanche in Inghilterra tutti dicono la stessa cosa.
-8. Pants are underwear in Britain, and trousers in America: pants (parola nuova) in Gran Bretagna sono le "mutande", underwear (parola nuova), la biancheria intima. In America pants sono i "pantaloni", che in Gran Bretagna sono trousers (parola nuova): a pair of trousers, "un paio di pantaloni", e trousers è sempre plurale. È una trappola vera: dire a Londra I like your pants non è un complimento. Pants vuol dire anche, nel britannico familiare, "robaccia": this film is pants.
-9. Someone said Britain and America are divided by a common language: someone (lezione 36) è "qualcuno": la battuta si attribuisce a più scrittori, e nessuno sa di preciso di chi sia. Divided (parola nuova) è "divisi", e by (lezione 52) dice da che cosa, come in drawn by (lezione 80). Britain (lezione 69) è la "Gran Bretagna" e America (parola nuova) l'"America", cioè gli Stati Uniti. Common (parola nuova) è "comune": a common language, "una lingua comune", che si dice *ko*mën.
-10. In Britain the first floor is above the ground floor. In America it is the ground floor, so a British guest goes too high: first floor (first, lezione 22; floor, lezione 79) è il "primo piano": above (parola nuova) è "sopra", e ground (parola nuova) è "terra", graund, con au di now (lezione 46): the ground floor è il "pianterreno". In Gran Bretagna il pianterreno è the ground floor e il piano sopra è the first floor, come in italiano. In America il pianterreno è the first floor, e il piano sopra è the second. La battuta: un ospite britannico a cui si dice first floor sale un piano di troppo. Guest (guests, lezione 79) è "ospite", goes (go, lezione 6) "va, sale", e too (lezione 18) davanti a un aggettivo vuol dire "troppo": too high, "troppo in alto".
+1. British and American English: one language, two sets of words: language, *lèn*gwig', è la lingua. Chi parla britannico e chi parla americano si capisce senza fatica: cambiano alcune parole, qualche suono, qualche lettera. Questo corso usa l'inglese britannico.
+2. In London you live in a flat and take a lift: lift, in America elevator, è l'ascensore. Give someone a lift è anche "dare un passaggio in macchina".
+3. A British car has a boot; an American car has a trunk: boot è il bagagliaio, e anche lo stivale; trunk è il bagagliaio americano, e anche il tronco.
+4. A British chip is hot; an American chip comes in a bag: le chips britanniche sono le patate fritte (in America French fries o fries); le chips americane sono le crisps britanniche (lezione 75). Spelling changes too: colour and color, centre and center: -our e -re sono britannici, -or e -er americani, come neighbour e neighbor, theatre e theater.
+5. So do sounds: Americans say the r in car, Londoners do not: so do sounds, "e così anche i suoni", come so do I (lezione 68). Nell'inglese del sud dell'Inghilterra la r davanti a consonante e in fondo alla parola non si pronuncia; in America, in Scozia e in Irlanda sì. In London the a of bath is long, as in car: ba‣θ; a New York, e anche nel nord dell'Inghilterra, bèθ, come cat.
+6. Pants are underwear in Britain, and trousers in America: pants, per un britannico, sono le mutande; i pantaloni sono trousers, sempre al plurale: a pair of trousers. Una trappola vera.
+7. Someone said Britain and America are divided by a common language: la battuta è attribuita a più scrittori, e non se ne conosce l'autore con certezza. Common, *ko*mën, è "comune".
+8. In Britain the first floor is above the ground floor: come in italiano, il primo piano britannico sta sopra il pianterreno, ground floor; in America the first floor è il pianterreno.
 
 ex1:
 - In London we take a lift, but in New York we take an elevator.
@@ -1885,20 +1790,15 @@ dialogue:
 - I know exactly what that means.
   it: So esattamente che cosa vuol dire.
 
-sounds.it:
-1. Read nel present perfect si dice red, con la e di bed (lezione 34): è il participio passato di read, e si scrive come l'infinito. L'infinito si dice ri‣d, con la i‣ lunga di see (lezione 23), come in reading (lezione 15). In una frase come I have read il verbo è al participio, red.
-2. Quite si dice kwait, con kw come in quando e il dittongo ai di my (lezione 12). Wrong si dice rong, con la w che non si sente, come in write (lezione 55), e la o breve e aperta di hot (lezione 93). Respect (parola nuova) è ri*spekt*, con la voce sulla seconda sillaba, e report (parola nuova) è ri*po‣t*, con la o‣ lunga di floor (lezione 79): la r finale non si sente.
-3. Bear si dice beë, con lo stesso suono di where (lezione 26): la a si scrive, e la r non si sente. Praise è preiz, con ei di day (lezione 16) e la s che suona come una z. Exactly è ig*zèkt*li, con la è aperta di black (lezione 12), e disappointment è dissë*point*mënt, come nella lezione 89.
-
 notes.it:
-1. Marco, I have read your report. Do sit down: Marco è il collega straniero, e il capo lo chiama per nome. I have read (read, reading, lezione 15) è un present perfect (lezione 31): "ho letto", e read si scrive come l'infinito, ma si dice red. Report (parola nuova) è la "relazione", il documento che si scrive per il lavoro, e a school report è la "pagella". Your (lezione 9) è "tuo". Do sit down (do, lezione 5; sit down, lezione 50) mette un do prima dell'ordine, e lo rende più caldo: "siediti pure, accomodati". Do non si traduce, e dà un tono di benvenuto.
-2. Good. And what did you think of it?: what did you think of it? (did, lezione 22; think, lezione 38) è "che cosa ne hai pensato?", e think of è "pensare di", per dire un'opinione. Se chiedi what do you think of it?, chiedi che cosa pensa adesso: con did chiedi che cosa ha pensato quando l'ha letta. Of it (of, lezione 1) è "ne", e in italiano il pronome sta prima del verbo, mentre in inglese sta in fondo.
-3. Well, it is not bad. Not bad? But I worked all weekend, even on Sunday!: well (lezione 22) apre la risposta: "beh". Bad (parola nuova, da badly, lezione 3) è "cattivo, brutto", e not bad è "non male": per un italiano è un complimento tiepido, per un britannico è un complimento vero (vedi la nota culturale). Worked (works, lezione 9) è il passato di work. Weekend (lezione 23) senza preposizione: all weekend, "tutto il fine settimana", come all day (lezione 16). Even (lezione 67) davanti a on Sunday vuol dire "perfino": on Sunday (Sundays, lezione 10) vuole on, come con tutti i giorni (lezione 66). Il capo dice not bad, e Marco, che non lo sa, si offende.
-4. Then be happy. In Britain, "not bad" is high praise: then (lezione 13) qui è "allora, in questo caso". Be happy (happy, lezione 19) è un ordine con be: "sii contento, sii felice", come be careful (carefully, lezione 41). Britain (lezione 69) è la "Gran Bretagna". High (lezione 10) davanti a praise non vuol dire "alto" ma "grande": high praise (praise, parola nuova), "grande elogio". Praise è "lode, elogio", ed è anche un verbo: to praise, "lodare". L'inglese britannico dice poco e intende molto: il tono è sempre più freddo di quello che si prova.
-5. Really? And what does "quite good" mean? That one is a disappointment, I'm afraid: really (lezione 29) con il punto interrogativo è "davvero?", detto con sorpresa. What does it mean? (does, lezione 9; mean, lezione 50) è "che cosa vuol dire?". Quite (parola nuova) è "abbastanza": quite good è "abbastanza buono", e in Gran Bretagna si sente spesso come un elogio tiepido: chi lo dice spesso pensava di meglio. Nella battuta il capo lo traduce con una delusione, a disappointment (lezione 89), per esagerare. That one (one, lezione 3) sta per quite good, come the last one (lezione 87). I'm afraid (lezione 87) è "purtroppo", un modo educato di dare una cattiva notizia.
-6. I see. And what about "with respect"? It means "you are wrong". "I'll bear it in mind" means "no": I see (lezione 50) è "capisco", e what about (lezione 86) è "e che dire di". With respect (respect, parola nuova) è "con rispetto, con tutto il rispetto": dicono così i britannici quando stanno per dire che non sono d'accordo, e quel "rispetto" è una cortesia davanti a una critica. Wrong (parola nuova) è "sbagliato": you are wrong, "hai torto", con be e non con avere. Bear it in mind (bear, parola nuova; mind, lezione 51) è "tenerlo a mente, tenerne conto": I'll bear it in mind è I will bear it in mind, con I'll = I will (lezione 8), e in teoria vuol dire "ci penserò", ma tra britannici spesso vuol dire "no". Bear vuol dire "portare, sopportare": bear - bore - borne, e qui è "portare in mente". Mind è "mente", e in mind, "nella mente", non è il mind di mind the gap (lezione 80).
-7. Then let me try. Your tie is not bad. Not bad? Marco, that is the nicest thing anyone has said all year!: let me (lezione 16) è "lasciami": let me try, "lasciami provare, provo io". Try (parola nuova) è "provare, tentare". Tie (lezione 87) è la cravatta del capo, e Marco ha capito il codice e lo usa. Nicest (nice, lezione 2) è il superlativo: the nicest thing, "la cosa più bella" (-est, come oldest, lezione 80). Anyone (lezione 55) in una frase affermativa dopo il superlativo vuol dire "qualcuno": the nicest thing anyone has said, "la cosa più bella che qualcuno abbia detto": has said è un present perfect (lezione 31). All year (year, lezione 19) è "in tutto l'anno", senza preposizione, come all weekend. La battuta è questa: Marco ha detto "not bad" per fare un complimento nello stile del capo, e il capo, che sa cosa vuol dire, è felicissimo.
-8. Thank you. Now, with respect, I would like a little more money. Ah. I will bear it in mind. I know exactly what that means: would like (would, lezione 25) è "vorrei": I would like a little more money, "vorrei un po' più di soldi". A little (lezione 40) è "un po'", more (lezione 25) è "più", money (lezione 9) è "soldi", e a little more money è "un po' più di soldi", senza of. With respect, qui, ha il senso che il capo ha spiegato: Marco sta per dire una cosa che il capo non vorrà sentire. Ah (parola nuova) è "ah", per una risposta che arriva dopo un attimo. Il capo risponde con le parole che ha appena tradotto, e Marco le capisce subito: know (lezione 15) exactly (lezione 78) what that means, "so esattamente che cosa vuol dire". Il capo ha detto "ci penserò", e Marco sa che vuol dire "no".
+1. Marco, I have read your report. Do sit down: read al participio si dice red. Report è la relazione di lavoro; a school report è la pagella. Do davanti a un ordine lo rende più caldo: Do sit down, "si accomodi pure".
+2. And what did you think of it?: think of, "pensare di", chiede un'opinione: what did you think of the film?, "che te n'è parso del film?".
+3. Well, it is not bad: in Gran Bretagna not bad, "non male", detto con il tono giusto è un complimento vero; per un italiano suona tiepido. È l'understatement: dire meno di quello che si pensa (vedi la nota di cultura). But I worked all weekend, even on Sunday!: all weekend, "tutto il fine settimana", senza preposizione; even, "perfino".
+4. In Britain, "not bad" is high praise: high praise, "un grande elogio": high qui non è "alto". Praise è la lode e anche il verbo lodare.
+5. And what does "quite good" mean?: quite good, "abbastanza buono", detto da un britannico è spesso un elogio tiepido, a volte una delusione garbata. A disappointment, "una delusione".
+6. And what about "with respect"? It means "you are wrong": with respect, "con tutto il rispetto", annuncia di solito un disaccordo. You are wrong, "hai torto", con be. I'll bear it in mind, "ne terrò conto": alla lettera "lo porterò nella mente", e spesso vuol dire un no gentile. Bear - bore - borne.
+7. Then let me try: try, "provare, tentare". The nicest thing anyone has said all year, "la cosa più carina che qualcuno abbia detto in tutto l'anno": dopo un superlativo, anyone in una frase affermativa è "qualcuno".
+8. Now, with respect, I would like a little more money: a little more money, "un po' più di soldi", senza of.
 
 ex1:
 - The report is not bad, but I am afraid it is quite long.
@@ -1978,21 +1878,17 @@ dialogue:
   pron.it: … kwi‣n … point
 
 sounds.it:
-1. Shakespeare si dice *sceik*spië: sh = sc come in she (lezione 9), ake = eik con ei di day (lezione 16), e la voce sulla prima sillaba. La r finale di -peare non si sente. Born è bo‣n, con la o‣ lunga di floor (lezione 79), e world è wë‣ld, con la ë‣ lunga di work (lezione 16).
-2. I nomi dei drammi si dicono all'inglese, e non come in italiano: Hamlet è *hèm*lit, Romeo *rou*miou, Juliet *giu‣*liët, Othello o*θe*lou, Caesar *si‣*zë. In italiano si dice "Amleto", "Otello", "Giulio Cesare": l'inglese ha altre parole e altri suoni, e Romeo non è "Romèo".
-3. Queen si dice kwi‣n, con kw come in quite (lezione 94) e la i‣ lunga di see (lezione 23). Speech è spi‣c', con c' come in much (lezione 20), e chase è ceis, con ei di day. Jealousy si dice *ge*lëssi, con g dolce, la e di bed (lezione 34) e la voce sulla prima sillaba: ea si legge e, e non i‣.
+1. Shakespeare si dice *sceik*spië, con la voce sulla prima sillaba: la r finale di -peare non si sente.
 
 notes.it:
-1. William Shakespeare was born in Stratford-upon-Avon in fifteen sixty-four. He was an actor, and he wrote plays. He died in the same town in sixteen sixteen: was born (born, lezione 19) è "nacque": è un passivo, come was opened (lezione 80). Stratford-upon-Avon (parola nuova) è una cittadina dell'Inghilterra centrale, sul fiume Avon: upon è un modo più antico di dire on, e vuol dire "sul fiume Avon". Gli anni si dicono a coppie di cifre, come ten sixty-six (lezione 92): fifteen sixty-four (fifteen, parola nuova) è il 1564, e sixteen sixteen (sixteen, lezione 69) è il 1616. Actor (actors, lezione 90) è "attore". Wrote (write, lezione 55) è il passato di write: write - wrote - written. Plays (play, lezione 11) qui è un nome: a play è "un'opera teatrale, un dramma". Died (lezione 89) è "morì", e same (lezione 81) "stesso": in the same town, "nella stessa città".
-2. Many phrases found in his plays are still used today: phrases (parola nuova) sono le "espressioni, frasi fatte". Found (lezione 47) qui è un participio: phrases found in his plays, "espressioni che si trovano nelle sue opere": found è il participio di find, e il passivo are used è "si usano", e used si dice qui yu‣zd, con la d finale, e non yu‣st come in used to (lezione 46). Still (lezione 27) è "ancora", e today (lezione 69) "oggi". Il testo dice "che si trovano nelle sue opere": non dice che le ha inventate lui, e di molte espressioni non si sa chi le abbia dette per prima.
-3. In Hamlet, a prince asks: "To be, or not to be?": prince (parola nuova) è "principe", e asks (lezione 66) "chiede, si chiede". To be, or not to be è la domanda più nota del teatro inglese: "essere o non essere": di solito si interpreta come una domanda sulla vita: vale la pena di viverla? Hamlet è il titolo di un dramma di Shakespeare, in italiano "Amleto".
-4. In As You Like It we find: "All the world's a stage": As You Like It è un'altra commedia di Shakespeare, in italiano "Come vi piace" ("come vi piace"). All the world's (world, lezione 80) è all the world is: "il mondo intero", e stage (lezione 88) è il "palcoscenico". Il verso continua: and all the men and women merely players, "e tutti gli uomini e le donne sono solo attori": la vita è un teatro, e noi recitiamo una parte. Find (parola nuova, da found) è "trovare": we find, "si trova".
-5. Romeo and Juliet has "a wild-goose chase", a useless search: Romeo and Juliet è il dramma dei due giovani innamorati di Verona. A wild-goose chase (wild, parola nuova; goose, parola nuova; chase, parola nuova) è una "caccia all'oca selvatica", e oggi vuol dire "una ricerca inutile": cerchi qualcosa dove non c'è. Ai tempi di Shakespeare il senso era un po' diverso: pare che si parlasse di una corsa a cavallo. Useless (parola nuova) è "inutile": use (lezione 46) più -less, "senza": useless, "senza uso". Search (parola nuova) è "ricerca", e anche il verbo, to search, "cercare".
-6. In Othello, a man calls jealousy "the green-eyed monster": Othello è un altro dramma di Shakespeare, in italiano "Otello". Calls (called, lezione 65) è "chiama", e jealousy (parola nuova) è "gelosia". Green (lezione 64) è "verde", eyed viene da eye, "occhio": green-eyed, "dagli occhi verdi", è un aggettivo con il trattino, come well-known. Monster (parola nuova) è "mostro". La gelosia come un mostro con gli occhi verdi: la frase è rimasta, e in inglese il verde è il colore della gelosia.
-7. In Julius Caesar, a man says: "It was Greek to me": Julius Caesar è un dramma sull'antica Roma, "Giulio Cesare" in italiano. Nel dramma un uomo racconta di un discorso, speech (parola nuova), pronunciato in greco, Greek (lezione 92): lui non lo capisce, e dice It was Greek to me, "per me era greco". Oggi si dice It's Greek to me per una cosa incomprensibile: in italiano si dice "è arabo". Was (lezione 23) è il passato di is.
-8. Some may be older, but his plays made them famous: some (lezione 20) qui sta per some phrases, e may be (may, parola nuova, e non il mese May della lezione 19) vuol dire "forse sono": may è un verbo che dice una possibilità, may be older, "forse sono più antiche". Older (old, lezione 19) è il comparativo, come bigger (lezione 24). Made them famous (made, lezione 52; famous, lezione 80) è "le ha rese famose": make + persona o cosa + aggettivo vuol dire "far diventare": made them famous, "le ha rese famose". Alcune frasi forse c'erano già: le sue opere le hanno rese famose.
-9. In Hamlet, an old man says: "Neither a borrower nor a lender be": old man (old, lezione 19; man, lezione 45) è "un vecchio". Neither (lezione 68) ... nor (parola nuova) è "né ... né": neither a borrower nor a lender, "né chi prende né chi dà in prestito". Borrower (borrow, lezione 66) è "chi prende in prestito" e lender (parola nuova, da lend) è "chi dà in prestito": lend è il contrario di borrow, e -er dà il nome di chi fa l'azione, come Londoners (lezione 80). La frase è poetica: be sta in fondo, mentre di solito si dice do not be a borrower, "non essere".
-10. The same man says: "Brevity is the soul of wit." He says it in a very long speech. Even the queen asks him to come to the point: the same man (same, lezione 81) è "lo stesso uomo". Brevity (parola nuova) è "brevità", da brief, "breve", soul (parola nuova) è "anima", e wit (parola nuova) è "spirito, arguzia": brevity is the soul of wit, "la brevità è l'anima dello spirito". La battuta è che l'uomo lo dice in un discorso molto lungo, a very long speech (very, lezione 5; long, lezione 15), e alla fine anche la regina, queen (parola nuova), gli chiede di venire al punto: come to the point (come, lezione 26; point, parola nuova), "venire al punto". Even (lezione 67) davanti a the queen è "perfino". Chi predica la brevità e non la pratica fa ridere: è la battuta del testo.
+1. William Shakespeare was born in Stratford-upon-Avon in fifteen sixty-four: was born, "nacque", è un passivo. Stratford-upon-Avon è una cittadina dell'Inghilterra centrale sul fiume Avon: upon è una forma antica di on. Plays sono qui le opere teatrali: a play, "un dramma, una commedia".
+2. Many phrases found in his plays are still used today: phrases found in his plays, "espressioni che si trovano nelle sue opere": found è un participio. Used, in are used, si dice yu‣zd, con la d; in used to si dice yu‣st (lezione 75).
+3. In Hamlet, a prince asks: "To be, or not to be?": "essere o non essere", la domanda di Amleto sul senso del vivere, è la battuta più citata del teatro inglese. "All the world's a stage": "il mondo intero è un palcoscenico": la vita come un teatro in cui ognuno recita la sua parte. World's è world is.
+4. Romeo and Juliet has "a wild-goose chase", a useless search: oggi a wild-goose chase, "una caccia all'oca selvatica", è una ricerca inutile, che non porterà a niente; ai tempi di Shakespeare era il nome di una gara a cavallo. Useless, "inutile": -less vuol dire "senza".
+5. In Othello, a man calls jealousy "the green-eyed monster": il "mostro dagli occhi verdi" è la gelosia, e in inglese il verde resta il colore dell'invidia e della gelosia: green with envy. In Julius Caesar, a man says: "It was Greek to me": It's Greek to me è ancora oggi "per me è arabo", detto di una cosa incomprensibile.
+6. Some may be older, but his plays made them famous: may be, "forse sono": may dice una possibilità. Make + nome + aggettivo, "rendere": made them famous, "le rese famose".
+7. "Neither a borrower nor a lender be": neither... nor, "né... né". L'ordine con be in fondo è poetico e antico; oggi si direbbe Don't borrow or lend money.
+8. "Brevity is the soul of wit": "la brevità è l'anima dell'arguzia". Wit è lo spirito, l'intelligenza brillante. Shakespeare la mette in bocca a un personaggio che fa un discorso lunghissimo, e la regina gli chiede di venire al punto: come to the point.
 
 ex1:
 - Shakespeare was born in fifteen sixty-four.
@@ -2063,20 +1959,15 @@ dialogue:
 - I know. I feel very sorry for you.
   it: Lo so. Mi dispiace molto per lei.
 
-sounds.it:
-1. Sensible si dice *sen*sibël e sensitive si dice *sen*sitiv: la voce cade sulla prima sillaba, con la e di bed (lezione 34), e la -ble finale è bël. Sympathetic è simpë*θe*tik: la voce cade sulla terza sillaba, e θ è quello di think (lezione 38), non una t.
-2. Preservative si dice pri*zë‣*vëtiv, con la voce sulla seconda sillaba, la z di is (lezione 4) e la ë‣ lunga di work (lezione 16): la r non si sente. Eventually è i*ven*ciu‣ëli, con la voce sulla seconda sillaba: -tu- si dice ciu‣, come in actually (lezione 25).
-3. Cream si dice kri‣m, con la i‣ lunga di see (lezione 23), e hat si dice hèt, con la è aperta di black (lezione 12): la h si sente. Jam è gèm, con g dolce e la stessa è. Chemist si dice *ke*mist: ch qui è k, come in chemist's (lezione 10).
-
 notes.it:
-1. Good morning. How can I help you?: how can I help you? (how, lezione 3; help, lezione 29) è la frase di chi serve in un negozio: "come posso aiutarla?", la stessa di can I help you? (lezione 56). La scena è nella farmacia, chemist's (lezione 10): in Gran Bretagna chemist si dice anche del farmacista, the chemist.
-2. Yes. I have a very sensible skin. Sensitive, you mean. Sensible means reasonable: sensible (parola nuova) è un falso amico: non vuol dire "sensibile", ma "ragionevole, di buon senso". "Sensibile" si dice sensitive (parola nuova): a sensitive skin, "una pelle sensibile"; a sensitive person, "una persona sensibile"; a sensible person è una persona che ragiona bene. Skin (parola nuova) è "pelle". Sensitive, you mean (mean, lezione 50) è "vuoi dire sensitive". Reasonable (parola nuova) è "ragionevole": sensible means reasonable, "sensible vuol dire ragionevole". Means (lezione 88) ha la -s, come ogni verbo alla terza persona.
-3. Then I am sensible, and my skin is sensitive. Exactly. This cream is very good for it: then (lezione 13) è "allora". Chi parla ha capito la differenza, e la dice con una battuta: lui è ragionevole, la pelle è sensibile. Exactly (lezione 78) è "esatto". Cream (parola nuova) è "crema". Good for (good, lezione 1) è "buono per, che fa bene a": this cream is very good for it, "questa crema le fa molto bene": it sta per skin.
-4. Thank you. I will take it, and eventually a hat for the sun. Eventually? You mean perhaps. Eventually means in the end: take it (take, lezione 8) è "la prendo", e will (lezione 36) è il futuro. Hat (parola nuova) è "cappello", e sun (parola nuova) è "sole": a hat for the sun, "un cappello per il sole". Eventually (parola nuova, ma la nota della lezione 58 ne parlava) è un altro falso amico: non vuol dire "eventualmente", cioè "forse, se serve", ma "alla fine, col tempo": he waited, and eventually the train came, "aspettò, e alla fine il treno arrivò". Per "eventualmente" si dice perhaps (lezione 86), o if necessary, "se serve". Perhaps è "forse": you mean perhaps, "vuoi dire forse".
-5. Then perhaps a hat. And a preservative, please. A preservative? We put those in jam: preservative (parola nuova) è un falso amico, e il più divertente: in inglese è il "conservante", la sostanza che si mette negli alimenti perché durino, come nella marmellata. Jam (parola nuova) è "marmellata", quella di frutta che si spalma sul pane: we put those in jam, "li mettiamo nella marmellata", con those al posto di preservatives. Per quello che il cliente vuole, "preservativo" in italiano, l'inglese dice un'altra parola, condom, che non somiglia a niente. Nel negozio una cosa così si chiede piano.
-6. Not for jam! For tonight. My wife is waiting. I see. I will write the word down for you: tonight (lezione 8) è "stasera, stanotte", e my wife is waiting (wife, lezione 29; waiting, lezione 51) lo dice come una scusa: "mia moglie aspetta". Il farmacista capisce, I see (lezione 50), e non dice la parola ad alta voce: scrive la parola, I will write the word down (write down, lezione 86; word, lezione 87), "ti scrivo la parola", come fa un britannico educato davanti a una cosa imbarazzante.
-7. Thank you! You are very sympathetic. I know. I feel very sorry for you: sympathetic (parola nuova) è l'ultimo falso amico, e fa la battuta. In italiano "simpatico" è una persona piacevole, e in inglese si dice nice (lezione 2): he is nice. Sympathetic vuol dire "comprensivo, che condivide il dolore di un altro", e sympathy è "compassione": a sympathy card è un biglietto di condoglianze. Il cliente vuole dire "lei è molto simpatico", e il farmacista lo prende alla lettera: "lo so, mi dispiace molto per lei". I know (know, lezione 15) è la risposta di chi accetta il complimento, e feel sorry for (feel, lezione 65; sorry, lezione 32) è "provare pena per, dispiacersi per": I feel sorry for you, "mi dispiace per te", cioè "mi fai pena". Il farmacista ha ragione: il cliente ha sbagliato tutte le parole, e ora è sympathetic, nel senso inglese, con lui.
-8. Altri falsi amici li hai già visti: actually (lezione 25) è "in realtà", e non "attualmente", che si dice currently (nota della lezione 25); library (lezione 51) è la biblioteca, e la libreria si dice bookshop (nota della lezione 51). Li trovi tutti nel ripasso della lezione 98. Nessun inglese si offende se sbagli una parola: ti corregge con un sorriso, come ha fatto il farmacista.
+1. How can I help you?: la frase di chi serve in un negozio. La scena è in farmacia: in Gran Bretagna chemist è il farmacista, e the chemist's la farmacia (lezione 10).
+2. I have a very sensible skin: sensible è un falso amico: vuol dire "ragionevole, assennato", non "sensibile", che è sensitive: a sensitive skin, a sensitive person. A sensible person è una persona con la testa sulle spalle. Reasonable, "ragionevole".
+3. This cream is very good for it: good for, "che fa bene a": it sta per skin.
+4. And eventually a hat for the sun: eventually è un altro falso amico: vuol dire "alla fine, col tempo" (We waited, and eventually the train came), non "eventualmente". Per "eventualmente" si dice perhaps o if necessary.
+5. And a preservative, please: preservative è il conservante degli alimenti, quello che si mette nella marmellata, jam. Il preservativo è a condom: la parola che il cliente cercava non somiglia affatto all'italiano.
+6. I will write the word down for you: write down, "scrivere, annotare". Il farmacista scrive la parola invece di dirla ad alta voce: una piccola cortesia britannica davanti a una cosa imbarazzante.
+7. You are very sympathetic: sympathetic è "comprensivo, partecipe del dolore altrui", non "simpatico", che è nice o friendly. Sympathy è la compassione: a sympathy card, un biglietto di condoglianze.
+8. I feel very sorry for you: feel sorry for someone, "provare pena per qualcuno, dispiacersi per lui". Il farmacista risponde al senso inglese della parola: comprensivo, sì, e dispiaciuto per il cliente.
 
 ex1:
 - A sensible person is not always sensitive.
@@ -2134,9 +2025,8 @@ dialogue:
 - A Brummie, from Birmingham, says the g in singing: sing-ging.
   it: Un brummie, di Birmingham, pronuncia la g di singing: sing-ging.
   pron.it: … *bra*mi … *bë‣*mingëm … gi‣ … sing-ging
-- In Scotland the r is rolled; wee means small, aye means yes.
-  it: In Scozia la r è arrotata; wee vuol dire piccolo, aye vuol dire sì.
-  pron.it: … rould wi‣ … ai …
+- In Scotland you hear the r; wee means small, aye means yes.
+  it: In Scozia la r si sente; wee vuol dire piccolo, aye vuol dire sì.
 - In Wales the voice goes up and down, like music.
   it: In Galles la voce sale e scende, come la musica.
   pron.it: … weilz …
@@ -2153,27 +2043,25 @@ dialogue:
   it: Se non capisci, di' "Sorry?" e tutti lo ripeteranno.
 
 sounds.it:
-1. Accent si dice *èk*sënt, con la è aperta di black (lezione 12) e la voce sulla prima sillaba: le lettere cc non si dicono due volte. Cockney è *kok*ni, con la o breve di hot (lezione 93), e Scouse è skaus, con au di now (lezione 46): scouse e house hanno lo stesso dittongo, anche se si scrivono in modo diverso.
-2. Geordie si dice *gio‣*di, con g dolce e la o‣ lunga di floor (lezione 79). Brummie è *bra*mi, con la a breve di cup (lezione 1), e Birmingham è *bë‣*mingëm, con la ë‣ lunga di work (lezione 16): la r non si sente, e la -ham finale si dice ëm. Newcastle è *nyu‣*ka‣ssël, con la a‣ lunga di car (lezione 8): la t non si sente.
-3. Craic si dice krèk, come crack: è una parola irlandese, e si scrive in un altro modo. Toon è tu‣n, con la u‣ lunga di food (lezione 75), e bairn è beën, come where (lezione 26): la r non si sente. Wee è wi‣, con la i‣ lunga di see (lezione 23), e aye è ai, con il dittongo di my (lezione 12).
+1. Geordie si dice *gio‣*di e Brummie *bra*mi. Birmingham è *bë‣*mingëm: la h di -ham non si sente, e la fine si dice ëm, come in molti nomi di luogo (Nottingham, Tottenham).
 
 notes.it:
-1. Britain and Ireland have many accents, and each is correct. Your course uses Received Pronunciation, a standard British accent. Not everyone speaks it, but everyone understands it: accents (parola nuova) sono gli "accenti" nel senso della pronuncia di una regione, e non l'accento di una parola: quello si chiama stress. Correct (parola nuova) è "corretto". Received Pronunciation, in breve RP, è la pronuncia detta standard dell'inglese britannico: non appartiene a una città o a una regione, anche se nacque nel sud dell'Inghilterra tra le persone istruite. È quella di questo corso (vedi la chiave della pronuncia), ed è quella che si sentiva tradizionalmente alla BBC. Received qui vuol dire "accettato" e pronunciation (parola nuova) è "pronuncia": si legge prënansi*ei*scën. Uses (use, lezione 46) è "usa", standard (parola nuova) "standard", e British (lezione 93) "britannico". Everyone (lezione 55) vuole il verbo singolare, speaks (speaking, lezione 51) e understands (parola nuova): "ognuno" capisce, perché si sente alla televisione e alla radio.
-2. Cockney, from east London, drops the h and says "fink" for think. Its rhyming slang is a game: "apples and pears" means stairs: Cockney (parola nuova) è l'accento tradizionale dell'est di Londra, l'East End. East (parola nuova) è "est". Drops (parola nuova) è "perde, lascia cadere": il cockney non dice la h, 'ello per hello, e dice f al posto di th: fink per think, bruvver per brother. Slang (parola nuova) è "gergo", e rhyming slang (rhyming, parola nuova, da rhyme, lezione 69) è il "gergo in rima": si dice due parole che fanno rima con la parola vera, e spesso si dice solo la prima. Apples and pears (pears, parola nuova) fa rima con stairs (stairs, lezione 51), "scale", e dog and bone vuol dire phone. Game (parola nuova) è "gioco". Think (lezione 38) si dice θink.
-3. In Liverpool you hear Scouse, the accent of the Beatles: Liverpool (parola nuova) è una grande città portuale del nord-ovest dell'Inghilterra, e Scouse (parola nuova) è il suo accento. Scouse è anche un tipo di stufato, e il nome viene da lì. Hear (parola nuova) è "sentire" con le orecchie: you hear, "si sente". I Beatles (parola nuova) vengono da Liverpool: la loro pronuncia è quella della città.
-4. A Geordie, from Newcastle, says "toon" for town, "bairn" for child: Newcastle (parola nuova) è una città del nord-est dell'Inghilterra, sul fiume Tyne, e un Geordie (parola nuova) è chi vi abita, e anche il suo accento. Toon è town detto alla geordie (town, lezione 33), e i tifosi del Newcastle si chiamano Toon Army. Bairn (parola nuova) vuol dire "bambino" è una parola del nord dell'Inghilterra, usata anche in Scozia, e child (parola nuova) è "bambino, figlio": il plurale è children. For (lezione 8) qui vuol dire "al posto di": toon for town, "toon al posto di town".
-5. A Brummie, from Birmingham, says the g in singing: sing-ging: Birmingham (parola nuova) è la seconda città dell'Inghilterra per grandezza, nelle Midlands, e un Brummie (parola nuova) è chi vi abita e il suo accento: il nome viene da Brum, il soprannome della città. In molti accenti la g di singing non si sente (lezione 76), mentre a Birmingham la g si dice: sing-ging.
-6. In Scotland the r is rolled; wee means small, aye means yes: Scotland (lezione 31) è la Scozia, e nella maggior parte degli accenti scozzesi la r si sente e vibra, come in italiano: rolled (parola nuova) è "arrotata". Wee (parola nuova) è "piccolo": a wee dog, "un cagnolino", e aye (parola nuova) è "sì". Small (smaller, lezione 30) è "piccolo" in inglese di tutti i giorni, e wee è la parola scozzese.
-7. In Wales the voice goes up and down, like music. In Ireland, grand means fine, and craic, said "crack", means fun: Wales (parola nuova) è il Galles, dove si parla anche una lingua molto diversa dall'inglese, il gallese: l'accento gallese si descrive spesso come musicale, perché la voce sale e scende (goes, lezione 6; up and down, lezione 17), e music (lezione 79) è "musica". Ireland (parola nuova) è l'Irlanda, e in inglese irlandese grand (parola nuova) vuol dire "bene, benissimo", come in the weather is grand, e non "grande". Craic (parola nuova) viene dall'irlandese e si dice come crack: vuol dire "divertimento, buona compagnia", e fun (parola nuova) è "divertimento": si dice good craic, "un bel divertimento". Said (lezione 53) qui è un participio: "che si dice".
-8. People from different towns understand each other, but not at once. Every accent is someone's home. If you do not understand, say "Sorry?" and everyone will say it again: different (lezione 29) è "diverso", towns (town, lezione 33) "città", e each other (each, lezione 83; other, lezione 9) è "l'un l'altro": understand each other, "capirsi". Understand (parola nuova) è "capire". At once (once, parola nuova) qui vuol dire "subito, al primo colpo": non sempre si capisce tutto al primo colpo, nemmeno tra inglesi. Someone's (someone, lezione 36) è "di qualcuno", con 's come in wife's (lezione 24), e home (lezione 22) è "casa": ogni accento è la casa di qualcuno. L'ultima è un consiglio: Sorry? (sorry, lezione 32), detto con il tono che sale, vuol dire "scusi? come?", e chiede di ripetere. Everyone will say it again (will, lezione 36; again, lezione 27) è "tutti lo ripeteranno": gli inglesi lo fanno volentieri.
+1. Britain and Ireland have many accents, and each is correct: accent è il modo di pronunciare di una regione o di un gruppo; l'accento di una parola si chiama stress.
+2. Your course uses Received Pronunciation, a standard British accent: Received Pronunciation, RP, è la pronuncia britannica detta standard, nata nel sud dell'Inghilterra tra le persone istruite e non legata a una città. È quella di questo corso. Pronunciation, prënansi*ei*scën, perde la o di pronounce.
+3. Not everyone speaks it, but everyone understands it: understand, "capire": understand - understood - understood. I don't understand, "non capisco", è la frase che apre ogni conversazione difficile.
+4. Cockney, from east London, drops the h and says "fink" for think: il cockney è l'accento tradizionale dell'East End di Londra: lascia cadere la h ('ello) e dice f per θ. Drop, "lasciar cadere".
+5. Its rhyming slang is a game: "apples and pears" means stairs: nel rhyming slang, "gergo in rima", una parola si sostituisce con due che fanno rima con lei, e spesso si dice solo la prima: apples and pears, stairs.
+6. A Geordie, from Newcastle, says "toon" for town, "bairn" for child: Geordie è chi viene da Newcastle e il suo accento. Bairn, "bambino", si sente nel nord dell'Inghilterra e in Scozia. Child, "bambino", ha un plurale irregolare: children.
+7. In Scotland you hear the r: in quasi tutta la Scozia la r si pronuncia anche dopo una vocale (car, hard), dove l'inglese del sud la tace. Oggi è quasi sempre una r leggera, un solo colpo di lingua o un suono senza vibrazione; la r arrotata, come in italiano, è rara. Wee, "piccolo", e aye, "sì", sono parole scozzesi. In Ireland, grand means fine, and craic, said "crack", means fun: in Irlanda grand è "bene, benissimo": I'm grand, "sto benissimo". Craic, "divertimento, compagnia": good craic.
+8. People from different towns understand each other, but not at once: each other, "l'un l'altro": understand each other, "capirsi". At once, "subito, al primo colpo". If you do not understand, say "Sorry?": Sorry? con la voce che sale vuol dire "come, scusi?", e chiede di ripetere.
 
 ex1:
 - Everyone understands a standard British accent.
   it: Tutti capiscono un accento britannico standard.
 - A Geordie says "toon" for town.
   it: Un geordie dice "toon" per town.
-- In Scotland the r is rolled.
-  it: In Scozia la r è arrotata.
+- In Scotland you hear the r.
+  it: In Scozia la r si sente.
 - Grand means fine in Ireland.
   it: In Irlanda grand vuol dire bene.
 - If you do not understand, say "Sorry?".
@@ -2420,14 +2308,13 @@ dialogue:
 - Listen to songs, and sing them in the car.
   it: Ascolta le canzoni, e cantale in macchina.
   pron.it: … songz …
-- Speak whenever you can: with a friend or a tourist.
-  it: Parla ogni volta che puoi: con un amico o un turista.
-  pron.it: … we*ne*vë … *to‣*rist
+- Speak whenever you can: with a friend, with your family or with a tourist.
+  it: Parla ogni volta che puoi: con un amico, con la tua famiglia o con un turista.
 - You can even speak alone: say aloud what you are doing.
   it: Puoi anche parlare da solo: di' ad alta voce quello che stai facendo.
   pron.it: … ë*loun* … ë*laud* …
-- Write a few lines each evening.
-  it: Scrivi qualche riga ogni sera.
+- Write a few lines each evening, and a longer letter once a month.
+  it: Scrivi qualche riga ogni sera, e una lettera più lunga una volta al mese.
 - Mistakes are fine: nobody learns without them.
   it: Gli errori vanno bene: nessuno impara senza.
   pron.it: mi*steiks* … lë‣nz …
@@ -2436,20 +2323,15 @@ dialogue:
 - Soon it will not be work any more: you will just live in English.
   it: Presto non sarà più un lavoro: vivrai in inglese e basta.
 
-sounds.it:
-1. Alone e aloud si scrivono quasi uguali e si dicono in modo diverso: alone è ë*loun*, con il dittongo ou di go (lezione 6), e aloud è ë*laud*, con il dittongo au di now (lezione 46). La prima sillaba è debole, ë, e la voce cade sulla seconda.
-2. Books si dice buks, con la u breve di good (lezione 1), e non con la u‣ lunga di food (lezione 75). Easy è *i‣*zi, con la i‣ lunga di see (lezione 23), e la s tra due vocali si dice z.
-3. Whenever si dice we*ne*vë: when (lezione 19) e ever (lezione 16) si fondono in una parola sola, con la voce su ne e la r finale che non si sente. Learns è lë‣nz, con la ë‣ lunga di work (lezione 16): la r non si sente.
-
 notes.it:
-1. You have come a long way, and the book is almost closed. English will not stay unless you give it time each day: a long way (come, lezione 26; way, lezione 73) è "molta strada", e closed (lezione 30) è "chiuso", e almost (lezione 88) è "quasi": il libro si chiude domani. Stay (lezione 36) è "restare", unless (lezione 72) "a meno che, se non", e each day (each, lezione 83) è "ogni giorno", come every day (lezione 16). L'inglese resta solo se gli dai tempo: dopo unless il verbo è al presente, come nella lezione 72.
-2. Listen to the radio in the kitchen or in the car. Podcasts are good too: listen on the bus or the train: radio (parola nuova) si dice *rei*diou, e listen (lezione 87) è "ascoltare": listen to the radio, con to, perché in inglese si ascolta "a" qualcosa. Hear (lezione 97) è invece "sentire", senza volerlo. Podcasts (parola nuova) sono i "podcast", programmi che si scaricano e si ascoltano quando si vuole. On the bus, on the train: si dice on, e non "in" come in italiano "in autobus" (kitchen, lezione 15; car, lezione 8; bus, lezione 24; train, lezione 80).
-3. Watch a film with English subtitles, and later without them. If you miss some words, do not worry: you will understand the story: watch (lezione 34) è "guardare" un film, e film (lezione 22) si usa anche per un film del cinema. Subtitles (parola nuova) sono i "sottotitoli": prima quelli in inglese, poi nessuno. Later (lezione 82) è "più tardi, più avanti", e without (parola nuova) è "senza": with (lezione 45) più out. Miss (missed, lezione 26; miss the bus, lezione 72) qui è "perdersi" una parola: se ne perdi qualcuna, non importa. Worry (lezione 57) è "preoccuparsi", e story (parola nuova), *sto‣*ri, è "storia" nel senso di racconto, di trama: la storia del passato si dice history.
-4. Read books too, and start with easy ones. Take a book you like, and read for fun, not for homework: read (lezione 94) si scrive allo stesso modo al presente e al passato, ma si dice ri‣d al presente, e red al passato. Books (parola nuova, book, lezione 67) è "libri", e easy (parola nuova) è "facile": easy ones (ones, lezione 74) è "quelli facili". Start (lezione 41) è "cominciare". For fun (fun, lezione 97) è "per divertimento", e homework (lezione 37) "compito da fare a casa": leggere per piacere, non per dovere.
-5. Listen to songs, and sing them in the car. Speak whenever you can: with a friend or a tourist: songs (parola nuova, da song) sono le "canzoni", e sing (lezione 88) è "cantare". Speak (lezione 92) è "parlare", e whenever (parola nuova) è "ogni volta che, quando vuoi": when (lezione 19) più ever (lezione 16). Friend (lezione 91) è "amico", e tourist (parola nuova) è "turista".
-6. You can even speak alone: say aloud what you are doing. Write a few lines each evening: alone (parola nuova) è "da solo", e aloud (parola nuova) è "ad alta voce": le due parole si scrivono quasi allo stesso modo, ma non vogliono dire la stessa cosa. Doing (lezione 15) è "facendo", e say (said, lezione 53) è "dire": dire ad alta voce quello che si fa è un buon esercizio. A few lines (few, lezione 40; lines, lezione 80) è "qualche riga", e each evening (evening, lezione 18) è "ogni sera".
-7. Mistakes are fine: nobody learns without them. A little every day is better than a lot once a week: mistakes (parola nuova) sono gli "errori", e fine (lezione 29) è "va bene". Learns (parola nuova, da learn) è "impara": nobody (lezione 36) vuole il verbo alla terza persona singolare, con la -s. Without them: vedi la nota 3. Better than (better, lezione 33; than, lezione 27) è "meglio di", a lot (lezione 4) è "molto", e once a week (once, lezione 97) è "una volta alla settimana", con a al posto del nostro "alla".
-8. Soon it will not be work any more: you will just live in English: soon (lezione 75) è "presto", work (lezione 16) è "lavoro", e not ... any more (any, lezione 20; more, lezione 25) è "non ... più". Just (lezione 37) qui è "soltanto", e live (lezione 5) è "vivere": vivere in inglese vuol dire che la lingua non è più un compito.
+1. You have come a long way: come a long way, "fare molta strada", si dice anche di un progresso: you've come a long way, "hai fatto molti progressi". English will not stay unless you give it time each day: unless, "se non", con il presente (lezione 72).
+2. Listen to the radio in the kitchen or in the car: listen to, "ascoltare", vuole to; hear è "sentire", anche senza volerlo. Radio, *rei*diou. On the bus, on the train, "in autobus, in treno", con on.
+3. Watch a film with English subtitles, and later without them: subtitles, i sottotitoli. Without, "senza". Story, "racconto, trama"; la storia del passato è history.
+4. Read books too, and start with easy ones: easy ones, "quelli facili": ones evita di ripetere books. Read for fun, "leggere per piacere".
+5. Speak whenever you can: whenever, "ogni volta che", è when + ever. Family, "famiglia", è un nome collettivo: in inglese britannico può avere il verbo al plurale, my family are coming, o al singolare.
+6. You can even speak alone: say aloud what you are doing: alone, ë*loun*, "da solo"; aloud, ë*laud*, "ad alta voce". Once a month, "una volta al mese", come once a week.
+7. Mistakes are fine: nobody learns without them: mistake, "errore", si fa con make: make a mistake, mai "do a mistake". Learn, "imparare"; "insegnare" è teach.
+8. Soon it will not be work any more: not... any more, "non... più". Live in English, "vivere in inglese".
 
 ex1:
 - Listen to the radio in the car.
@@ -2526,20 +2408,15 @@ dialogue:
   it: Arrivederci, e a presto!
   pron.it: gud*bai* …
 
-sounds.it:
-1. Fifty-two si dice *fif*ti-tu‣ e fifty-three *fif*ti-θri‣: come nella lezione 14, la voce cade su fif e la -ty finale è debole. Hundred è *han*drëd (lo hai visto nelle note della lezione 14), con la a breve di cup (lezione 1), e la -ed finale si dice ëd.
-2. Wave si dice weiv, con il dittongo ei di eight (lezione 13) e la v di very (lezione 5): la v non diventa f. Second è *se*kënd, con la voce sulla prima sillaba.
-3. Practise è *prèk*tis, con la è aperta di black (lezione 12), e goodbye è gud*bai*, con la voce sulla seconda parte: bye si dice bai, come my (lezione 12). Grammar è *grè*më, con la è aperta, e la r finale non si sente.
-
 notes.it:
-1. This is the last lesson, but it is not the end of your English: last (lezione 11) è "ultimo" e end (lezione 43) è "fine": l'ultima lezione non è la fine dell'inglese. Il corso si chiude, ma la lingua continua.
-2. The second wave goes on: tomorrow, take lesson fifty-two. Then fifty-three, and so on, up to one hundred: second (parola nuova) è "secondo", wave (parola nuova) è "onda", e the second wave è la "seconda onda" di cui ti parlava l'introduzione. Goes on (goes, lezione 72) è "continua", e tomorrow (lezione 27) è "domani". Lesson (lezione 41) vuole il numero dopo: lesson fifty-two, "la lezione cinquantadue", come nei titoli del corso. Fifty-two e fifty-three (fifty, nelle note della lezione 14; two, lezione 6) sono "cinquantadue" e "cinquantatré", e one hundred (hundred, nelle note della lezione 14) è "cento". Up to (up, lezione 16) è "fino a": and so on, up to one hundred è "e così via, fino a cento".
-3. That is forty-nine days more, one lesson a day. Cover the English, read the Italian, and say each sentence aloud: forty-nine è "quarantanove" (forty, lezione 6; nine, lezione 13), days (lezione 30) "giorni", more (lezione 25) "in più", e one lesson a day è "una lezione al giorno", con a al posto del nostro "al". Cover (lezione 78) è "coprire": si copre l'inglese e si legge solo l'italiano. Read è qui l'infinito e si dice ri‣d, come nella lezione 99: è un ordine. Sentence (parola nuova) è "frase", e aloud (lezione 99) è "ad alta voce". Each (lezione 83) è "ogni": say each sentence, "di' ogni frase".
-4. The next course can start at once: you need not wait. Each of its first lessons brings one of these back with it. So the two never pile up: next (lezione 4) è "prossimo, successivo", e course (lezione 27) è il "corso": il corso successivo è Perfezionamento, come nell'introduzione. At once (lezione 97) è "subito", e you need not wait (need, lezione 78; wait, lezione 61) è "non devi aspettare", con need come modale, senza do. Lessons (parola nuova, il plurale di lesson, lezione 41) sono "le lezioni", e brings back (brings, lezione 66; back, lezione 17) è "riporta": ognuna delle prime lezioni del nuovo corso riporta con sé una di queste, these (parola nuova), "queste". Pile up (pile, parola nuova, è un "mucchio"; up, lezione 16) è "accumularsi", e never (lezione 16) è "mai": le due cose non si accumulano mai.
-5. The appendix of the book is there to help: grammar, words, expressions: appendix (parola nuova) è l'"appendice", la parte in fondo al libro che raccoglie la grammatica, le parole e le espressioni del corso, da consultare quando serve. Grammar (parola nuova) è la "grammatica", words (lezione 92) "parole", e expressions (parola nuova) sono le "espressioni", cioè le frasi fatte. Is there to help (there, lezione 10; help, lezione 29) è "è lì per aiutare": l'appendice non va letta in ordine, ma consultata.
-6. Practise a little every day, even ten minutes. You do not need to be afraid of mistakes any more: practise (parola nuova) è "esercitarsi": in inglese britannico il verbo si scrive con la s, practise, e il nome con la c, practice (lezione 85). A little (lezione 40) è "un po'", every day (every, lezione 16) "ogni giorno", even (lezione 67) "anche, perfino", e ten minutes (ten, lezione 13; minutes, lezione 4) "dieci minuti". Afraid (lezione 75) è "spaventato": be afraid of è "avere paura di". Mistakes (lezione 99) sono gli "errori", e not ... any more (any, lezione 20; more, lezione 25) è "non ... più".
-7. You began with a cup of tea, and now you can talk about Shakespeare. Thank you for your work and your patience: began (parola nuova) è il passato di begin (lezione 89), "cominciasti", e a cup of tea (cup, lezione 1; tea, lezione 1) è "una tazza di tè": era il titolo della lezione 1, A cup of tea. Talk about (talk, lezione 72; about, lezione 18) è "parlare di", e Shakespeare (lezione 95) è l'autore delle parole di quella lezione. Work (lezione 16) è qui il "lavoro" che hai fatto, e patience (lezione 85) è "pazienza": thank you for, "grazie per", vuole un nome o un verbo in -ing.
-8. I wish you good luck, and many good books and songs. Goodbye for now, and see you soon!: wish (lezione 67) è "augurare": I wish you good luck, "ti auguro buona fortuna", e luck (lezione 71) è "fortuna". Many (lezione 40) è "molti", e books (lezione 99) e songs (lezione 99) sono i "libri" e le "canzoni". Goodbye (parola nuova) è "arrivederci": viene da God be with ye, una vecchia formula, e porta con sé un augurio. See you soon (see, lezione 23; soon, lezione 75) è "a presto", ed è il modo in cui si chiude questo corso.
+1. This is the last lesson, but it is not the end of your English: last, "ultimo"; the end, "la fine".
+2. The second wave goes on: tomorrow, take lesson fifty-two: go on, "continuare". Lesson fifty-two, "la lezione cinquantadue": il numero dopo il nome, come nei titoli del corso. Up to one hundred, "fino a cento".
+3. That is forty-nine days more, one lesson a day: forty-nine days more, "quarantanove giorni in più". Say each sentence aloud: sentence è la frase; each, "ogni", una per una.
+4. The next course can start at once: you need not wait: need not + verbo base, "non c'è bisogno di", è la forma più formale di don't need to.
+5. Each of its first lessons brings one of these back with it. So the two never pile up: bring back, "riportare". Pile up, "accumularsi": a pile è una pila, un mucchio.
+6. The appendix of the book is there to help: grammar, words, expressions: l'appendice si consulta quando serve, non si legge in ordine. Practise a little every day, even ten minutes: practise, verbo, con la s; practice, nome, con la c (lezione 85).
+7. You began with a cup of tea, and now you can talk about Shakespeare: begin - began - begun. Thank you for vuole un nome o un -ing: thank you for your patience, thank you for coming.
+8. Goodbye for now, and see you soon!: goodbye viene da un'antica formula, God be with ye, "Dio sia con voi". See you soon, "a presto".
 
 ex1:
 - Tomorrow we take lesson fifty-two.
