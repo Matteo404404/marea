@@ -1921,28 +1921,34 @@ numeral.pron.it: *le*ssën *se*vënti-wan
 title: A haircut
 title.it: Un taglio di capelli
 
-voices: f m f m f m f m f m f m f
+voices: f m f m f m f m f m f m f m f
 dialogue:
-- Good morning! I'd like to have my hair cut, please. It's getting a bit long at the front.
-  it: Buongiorno! Vorrei farmi tagliare i capelli (lett.: avere i miei capelli tagliati), per favore. Stanno diventando un po' lunghi davanti.
-  pron.it: … kat … *ghe*ting … frant
+- Good morning! I'd like to have my hair cut, please. It's getting a bit long at the front, and it keeps falling around my face.
+  it: Buongiorno! Vorrei farmi tagliare i capelli (lett.: avere i miei capelli tagliati), per favore. Stanno diventando un po' lunghi davanti e mi cadono continuamente sul viso.
+  pron.it: … kat … ki‣ps *fo‣*ling …
 - Of course. How would you like it, short or longer?
   it: Certo. Come li vuole, corti o più lunghi? (lett.: come lo vuole, corto o più lungo?)
   pron.it: … scio‣t … *lon*ghë
 - Shorter at the back, but not too short on top.
   it: Più corti dietro, ma non troppo corti sopra.
   pron.it: *scio‣*tër … scio‣t …
+- And the fringe? Shall I take a little off?
+  it: E la frangia? Ne tolgo un po'?
+  pron.it: … fring' …
+- Just a little, please. I don't want it too short.
+  it: Solo un po', per favore. Non lo voglio troppo corto.
+  pron.it: … scio‣t
 - Would you like it washed first?
   it: Li vuole lavati prima?
 - No, thank you. I washed it myself this morning.
-  it: No, grazie. Li ho lavati io stesso stamattina.
+  it: No, grazie. Li ho lavati io stessa stamattina.
   pron.it: … mai*sself* …
 - Are you going somewhere nice today?
   it: Va in qualche bel posto oggi?
   pron.it: … *sam*weë …
-- No. I'm having my photo taken for my new job. I want to look smart.
-  it: No. Mi faccio fare una foto (lett.: sto avendo la mia foto fatta) per il mio nuovo lavoro. Voglio avere un aspetto elegante (lett.: voglio guardare elegante).
-  pron.it: … sma‣t
+- No. I'm having my photo taken for my new job. I want to look smart for my first day.
+  it: No. Mi faccio fare una foto (lett.: sto avendo la mia foto fatta) per il mio nuovo lavoro. Voglio avere un aspetto elegante (lett.: voglio guardare elegante) per il primo giorno.
+  pron.it: … sma‣t …
 - Good luck! Do you often go to a hairdresser's?
   it: In bocca al lupo (lett.: buona fortuna)! Va spesso dal parrucchiere?
   pron.it: … lak … *o*fën … *heë*dressëz
@@ -1954,8 +1960,9 @@ dialogue:
 - No, I did it myself.
   it: No, li ho tagliati io.
   pron.it: … mai*sself*
-- I can see that. Thirty pounds, then. Fair enough.
-  it: Si vede. Allora trenta sterline. Mi sembra giusto (lett.: abbastanza giusto).
+- I can see that. Thirty pounds, then. Fair enough. I'll have to fix it first.
+  it: Si vede. Allora trenta sterline. Mi sembra giusto (lett.: abbastanza giusto). Prima dovrò sistemarli.
+  pron.it: … fiks …
 - Thirty? For a haircut?
   it: Trenta? Per un taglio di capelli?
   pron.it: … *heë*kat
@@ -2010,25 +2017,26 @@ title.it: A casa per le dieci
 
 voices: f m f m f m f m f m f m
 dialogue:
-- Unless you hurry, you'll miss the bus. I'm not driving you.
-  it: Se non ti sbrighi, perdi l'autobus. Non ti accompagno in macchina (lett.: non ti guido).
+- Unless you hurry, you'll miss the bus. I'm not driving you tonight.
+  it: Se non ti sbrighi, perdi l'autobus. Stasera non ti accompagno in macchina (lett.: non ti guido).
   pron.it: an*les* … mis …
 - It's only ten past seven. The stop is just round the corner.
   it: Sono solo le sette e dieci. La fermata è proprio dietro l'angolo.
 - The bus goes at twenty past. If you're late, it doesn't wait.
   it: L'autobus parte alle sette e venti. Se sei in ritardo, non aspetta.
   pron.it: … gouz …
-- Mum, can I go out tonight? I'll be careful.
-  it: Mamma, posso uscire stasera? Farò attenzione.
+- Mum, can I go out tonight? I'll be careful. My friends are all going too.
+  it: Mamma, posso uscire stasera? Farò attenzione. Ci vanno tutti i miei amici.
   pron.it: mam …
-- As long as you're back by ten, yes. Call me if you're late.
-  it: Purché tu sia a casa per le dieci, sì. Chiamami se fai tardi (lett.: se sei in ritardo).
+- As long as you're back by ten, yes. Call me if you're late. Bring your phone and text me when you get there.
+  it: Purché tu sia a casa per le dieci, sì. Chiamami se fai tardi (lett.: se sei in ritardo). Porta il telefono e scrivimi quando arrivi.
+  pron.it: … tekst …
 - Ten? Everyone stays out until twelve. Sometimes they're even later.
   it: Le dieci? Tutti restano fuori fino a mezzanotte. A volte tornano anche più tardi (lett.: a volte sono anche più tardi).
   pron.it: … steiz …
-- Ten, not twelve. And take a key, in case I'm asleep. Don't lose it.
-  it: Le dieci, non le dodici. E prendi una chiave, caso mai io dorma. Non perderla.
-  pron.it: … ki‣ … keis …
+- Ten, not twelve. And take a key, in case I'm asleep. Don't lose it. Put it in your pocket, not your bag.
+  it: Le dieci, non le dodici. E prendi una chiave, caso mai io dorma. Non perderla. Mettila in tasca, non nella borsa.
+  pron.it: … ki‣ … keis … *po*kit …
 - Asleep at ten? You're never asleep before twelve.
   it: Addormentata alle dieci? Non dormi mai prima di mezzanotte.
 - Don't talk. Hurry! What are you doing in the kitchen?
@@ -2037,9 +2045,9 @@ dialogue:
 - I'm heating water. If you heat water, it boils.
   it: Sto scaldando l'acqua. Se si scalda l'acqua, bolle.
   pron.it: … *hi‣*ting *wo‣*të … hi‣t … boilz
-- I know it boils. Are you making tea?
-  it: Lo so che bolle. Stai facendo il tè?
-  pron.it: … *mei*king …
+- I know it boils. Are you making tea, or just standing there?
+  it: Lo so che bolle. Stai facendo il tè, o te ne stai lì senza fare niente?
+  pron.it: … boilz … *mei*king … *stèn*ding …
 - No. I'm not making tea. I'm making excuses.
   it: No. Non sto facendo il tè. Sto facendo scuse.
   pron.it: … ek*skyu‣*ssiz
@@ -2091,16 +2099,16 @@ numeral.pron.it: *le*ssën *se*vënti-θri‣
 title: The wedding
 title.it: Il matrimonio
 
-voices: f m f m f m f m f m f m f m
+voices: f m f m f m f m f m f m f m f m
 dialogue:
-- Is it time to get up already?
-  it: È già ora di alzarsi?
+- Is it time to get up already? I only went to bed late.
+  it: È già ora di alzarsi? Sono andata a letto tardi.
 - Yes! Sue is getting married at eleven. Don't forget the present.
   it: Sì! Sue si sposa (lett.: sta ottenendo sposata) alle undici. Non dimenticare il regalo.
   pron.it: … i*le*vën …
-- I'm up! I'm just getting dressed. I can't find my blue hat.
-  it: Sono in piedi! Mi sto solo vestendo (lett.: sto solo ottenendo vestito). Non trovo il mio cappello blu.
-  pron.it: … drest … blu‣ hèt
+- I'm up! I'm just getting dressed. I can't find my blue hat. I left it in the hall yesterday.
+  it: Sono in piedi! Mi sto solo vestendo (lett.: sto solo ottenendo vestito). Non trovo il mio cappello blu. L'avevo lasciato in ingresso ieri.
+  pron.it: … drest … hèt …
 - Then hurry. We get the bus in ten minutes.
   it: Allora sbrigati. Prendiamo l'autobus tra dieci minuti.
 - Why don't we get a taxi?
@@ -2111,19 +2119,25 @@ dialogue:
 - I never get lost!
   it: Io non mi perdo mai!
 - Last year you got lost in our own street.
-  it: L'anno scorso ti sei perso nella nostra stessa strada.
+  it: L'anno scorso ti sei persa nella nostra stessa strada.
 - That was a different street.
   it: Era un'altra strada.
+- Then why did you ask the way three times?
+  it: E allora perché hai chiesto la strada tre volte?
+  pron.it: … wei …
+- Because I thought the baker's was just round the corner.
+  it: Perché pensavo che il panificio fosse proprio dietro l'angolo.
+  pron.it: … *bei*këz …
 - Twenty years ago you got lost on the way to our wedding.
-  it: Vent'anni fa ti sei perso mentre andavi al nostro matrimonio.
+  it: Vent'anni fa ti sei persa mentre andavi al nostro matrimonio.
   pron.it: … wei … *we*ding
 - But I got there. And we got married.
-  it: Ma sono arrivato. E ci siamo sposati.
-- You were an hour late. I waited at the church door. I was really worried.
-  it: Eri un'ora in ritardo. Ti ho aspettato alla porta della chiesa. Ero davvero preoccupato (lett.: ero davvero in pensiero).
-  pron.it: … *wei*tid … cë‣c' …
+  it: Ma sono arrivata. E ci siamo sposati.
+- You were an hour late. I waited at the church door. I was really worried. Everyone was staring at me.
+  it: Eri un'ora in ritardo. Ti ho aspettato alla porta della chiesa. Ero davvero preoccupato (lett.: ero davvero in pensiero). Tutti mi fissavano.
+  pron.it: … *wei*tid … cë‣c' … *steë*ring …
 - That was twenty years ago. We're getting old, dear.
-  it: Sono passati vent'anni. Stiamo invecchiando (lett.: stiamo diventando vecchi), cara.
+  it: Sono passati vent'anni. Stiamo invecchiando (lett.: stiamo diventando vecchi), caro.
 - You're getting on my nerves.
   it: Mi stai dando ai nervi (lett.: stai salendo sui miei nervi).
   pron.it: … në‣vz
@@ -2182,20 +2196,21 @@ title.it: Un giorno di festa
 
 voices: m f m f m f m f m f m f m f
 dialogue:
-- The museum is closed. So are the shops.
-  it: Il museo è chiuso. Lo sono anche i negozi.
-  pron.it: … sciops
-- It's a bank holiday today. Everything is shut.
-  it: Oggi è un giorno festivo (una vacanza delle banche). È tutto chiuso (lett.: tutto è chiuso).
-  pron.it: … sciat
-- If I'd known, I wouldn't have come.
-  it: Se l'avessi saputo, non sarei venuto.
-  pron.it: … *wu*dënt …
-- If you'd checked, we'd have stayed at home.
-  it: Se avessi controllato, saremmo rimasti a casa.
+- The museum is closed. So are the shops and the cafés.
+  it: Il museo è chiuso. Lo sono anche i negozi e i caffè.
+  pron.it: … kè*feiz*
+- It's a bank holiday today. Everything is shut, even the post office.
+  it: Oggi è un giorno festivo (una vacanza delle banche). È tutto chiuso, anche l'ufficio postale.
+  pron.it: … sciat … *o*fis
+- If I'd known, I wouldn't have come. I can hardly believe we came.
+  it: Se l'avessi saputo, non sarei venuto. Stento a credere che siamo venuti.
+  pron.it: … *wu*dënt … *ha‣d*li …
+- If you'd checked, we'd have stayed at home with the heating on.
+  it: Se avessi controllato, saremmo rimasti a casa con il riscaldamento acceso.
   pron.it: … cekt …
-- And now it's raining. Let's take a taxi. Walking in this is hard.
-  it: E adesso piove. Prendiamo un taxi. Con questo tempo camminare è faticoso (lett.: camminare con questo tempo è duro).
+- And now it's raining. Let's take a taxi. Walking in this is hard. I'm soaked already.
+  it: E adesso piove. Prendiamo un taxi. Con questo tempo camminare è faticoso (lett.: camminare con questo tempo è duro). Sono già bagnato fradicio.
+  pron.it: … soukt …
 - There aren't any. They're on holiday too, I'm sure.
   it: Non ce ne sono. Sono in vacanza anche loro, ne sono sicura.
 - There was one at the station.
@@ -2203,12 +2218,12 @@ dialogue:
 - We'd have got it if you hadn't stopped for a photo.
   it: Lo avremmo preso se tu non ti fossi fermato per una foto.
   pron.it: … *hè*dënt …
-- It was only a minute. A nice couple took our photo. They were very kind.
-  it: È stato solo un minuto. Una bella coppia ci ha fatto la foto (lett.: ha preso la nostra foto). Erano molto gentili.
-  pron.it: … *mi*nit … *ka*pël tuk …
-- If you'd checked the weather, we'd have brought an umbrella.
-  it: Se avessi controllato il tempo, avremmo portato un ombrello.
-  pron.it: … cekt …
+- It was only a minute. A nice couple took our photo. They were very kind. They even smiled.
+  it: È stato solo un minuto. Una bella coppia ci ha fatto la foto (lett.: ha preso la nostra foto). Erano molto gentili. Hanno anche sorriso.
+  pron.it: … *ka*pël tuk … smaild
+- If you'd checked the weather, we'd have brought an umbrella and some warm socks.
+  it: Se avessi controllato il tempo, avremmo portato un ombrello e dei calzini caldi.
+  pron.it: … soks
 - If I'd checked the weather, I'd have stayed in bed.
   it: Se avessi controllato il tempo, sarei rimasto a letto.
 - If you'd stayed in bed, I'd have been happy.
@@ -2274,13 +2289,13 @@ numeral.pron.it: *le*ssën *se*vënti-faiv
 title: You'll get used to it
 title.it: Ti abituerai
 
-voices: f m f m f m f m f m f m f
+voices: f m f m f m f m f m f m f m f
 dialogue:
-- I can't get used to the food here. Even the bread is sweet.
-  it: Non riesco ad abituarmi al cibo di qui. Perfino il pane è dolce.
-  pron.it: … fu‣d …
-- You'll get used to it. It's only your first week. Everyone feels like that at the start.
-  it: Ti abituerai. È solo la tua prima settimana. Tutti si sentono così all'inizio.
+- I can't get used to the food here. Even the bread is sweet. And the coffee is far too weak.
+  it: Non riesco ad abituarmi al cibo di qui. Perfino il pane è dolce. E il caffè è troppo debole.
+  pron.it: … fu‣d … wi‣k
+- You'll get used to it. It's only your first week. Everyone feels like that at the start. Give it a month.
+  it: Ti abituerai. È solo la tua prima settimana. Tutti si sentono così all'inizio. Dagli un mese.
   pron.it: … fi‣lz …
 - In Italy I used to eat pasta every day.
   it: In Italia mangiavo la pasta tutti i giorni.
@@ -2293,11 +2308,16 @@ dialogue:
 - I used to go out for lunch, too.
   it: Anch'io una volta uscivo a pranzo.
   pron.it: … lanc' …
+- Why did you stop going out?
+  it: Perché hai smesso di uscire?
+- The restaurants near the office were always full and slow.
+  it: I ristoranti vicino all'ufficio erano sempre pieni e lenti.
+  pron.it: … *re*stronts …
 - What happened then?
   it: Che cosa è successo allora?
-- I found the meal deal. I decided to buy it.
-  it: Ho scoperto (lett.: trovato) il meal deal (il pasto a prezzo fisso). Ho deciso di comprarlo.
-  pron.it: … mi‣l di‣l … di*ssai*did …
+- I found the meal deal. I decided to buy it. It was cheaper than I expected.
+  it: Ho scoperto (lett.: trovato) il meal deal (il pasto a prezzo fisso). Ho deciso di comprarlo. Costava meno di quanto pensavo.
+  pron.it: … mi‣l di‣l … di*ssai*did … *ci‣*pë … ik*spek*tid
 - What's a meal deal?
   it: Che cos'è un meal deal?
 - A sandwich, crisps and a drink for four pounds.
@@ -2306,8 +2326,8 @@ dialogue:
 - Four pounds? For lunch? And where is the pasta?
   it: Quattro sterline? Per il pranzo? E dov'è la pasta?
   pron.it: … lanc' … *pè*stë
-- I'm used to eating at my desk now. I don't mind.
-  it: Ormai sono abituato a mangiare alla scrivania. Non mi dà fastidio (lett.: non mi disturba).
+- I'm used to eating at my desk now. I don't mind, I guess.
+  it: Ormai sono abituato a mangiare alla scrivania. Non mi dà fastidio, credo (lett.: non mi disturba).
 - That's what I'm afraid of.
   it: È proprio quello che temo (lett.: ciò di cui ho paura).
   pron.it: … ë*freid* …
