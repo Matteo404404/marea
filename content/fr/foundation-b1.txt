@@ -17,11 +17,11 @@ dialogue:
   pron.es: … žaⁿ*taⁿ* … plüi … tua
   it: Che tempo! Piove dal lunedì. Sento la pioggia sul tetto.
   pron.it: … žaⁿ*taⁿ* … plüi … tua
-- Quelle pluie ! Mes chaussures sont toutes mouillées.
-  es: ¡Qué lluvia! Mis zapatos están todos mojados.
-  pron.es: … mu*ye*
-  it: Che pioggia! Le mie scarpe sono tutte bagnate.
-  pron.it: … mu*ye*
+- Quelle pluie ! Mes chaussures sont toutes mouillées, et j'espère que le soleil revient bientôt.
+  es: ¡Qué lluvia! Mis zapatos están todos mojados, y espero que vuelva pronto el sol.
+  pron.es: … sho*sü‣r* … tut mu*ye* … žès*pè‣r* … rë*vyèⁿ* byèⁿ*to*
+  it: Che pioggia! Le mie scarpe sono tutte bagnate, e spero che il sole torni presto.
+  pron.it: … scio*ssü‣r* … tut mu*ye* … žès*pè‣r* … rë*vyèⁿ* byèⁿ*to*
 - Hier, il faisait si beau, avec un ciel bleu sans nuages.
   es: Ayer hacía tan buen tiempo, con un cielo azul sin nubes.
   pron.es: yè‣r … fë*zè* … syèl blø saⁿ nü*a‣ž*
@@ -34,7 +34,9 @@ dialogue:
   pron.it: … e*tyoⁿ* … park …
 - Et il faisait beau à Paris toute la semaine ?
   es: ¿Y en París hacía buen tiempo toda la semana?
+  pron.es: … tut … së*mèn*
   it: E a Parigi faceva bel tempo tutta la settimana?
+  pron.it: … tut … së*mèn*
 - Il faisait trente-cinq degrés, même le soir.
   es: Hacía treinta y cinco grados, incluso por la noche.
   pron.es: … dë*gre* …
@@ -53,16 +55,16 @@ dialogue:
   pron.es: … sha*lœ‣r*
   it: Che caldo!
   pron.it: … scia*lœ‣r*
-- Ici, il fait frais. J'ai trouvé une veste au marché.
-  es: Aquí hace fresco. Encontré una chaqueta en el mercado.
-  pron.es: … frè … vèst …
-  it: Qui fa fresco. Ho trovato una giacca al mercato.
-  pron.it: … frè … vèst …
-- Il fait froid, tu veux dire. Il vaut mieux mettre un pull.
-  es: Hace frío, querrás decir. Más vale (il vaut mieux: vale mejor) ponerse un jersey.
-  pron.es: … di‣r … mètr(ë) …
-  it: Fa freddo, vuoi dire. Conviene (il vaut mieux: vale meglio) mettersi un maglione.
-  pron.it: … di‣r … mètr(ë) …
+- Ici, il fait frais. J'ai trouvé une veste au marché, où il n'y avait presque personne.
+  es: Aquí hace fresco. Encontré una chaqueta en el mercado, donde casi no había nadie.
+  pron.es: … frè … vèst … mar*she* u … a*vè* …
+  it: Qui fa fresco. Ho trovato una giacca al mercato, dove non c'era quasi nessuno.
+  pron.it: … frè … vèst … mar*sce* u … a*vè* …
+- Il fait froid, tu veux dire. Il vaut mieux mettre un pull et un manteau.
+  es: Hace frío, querrás decir. Más vale (il vaut mieux: vale mejor) ponerse un jersey y un abrigo.
+  pron.es: … di‣r … mètr(ë) … pül … maⁿ*to*
+  it: Fa freddo, vuoi dire. Conviene (il vaut mieux: vale meglio) mettersi un maglione e un cappotto.
+  pron.it: … di‣r … mètr(ë) … pül … maⁿ*to*
 - C'est la Normandie : il pleut, puis il fait soleil, puis il pleut.
   es: Es Normandía: llueve, luego hace sol (il fait soleil: hace sol), luego llueve otra vez.
   pron.es: … nOrmaⁿ*di* … so*lèy* …
@@ -145,34 +147,38 @@ title: Pas encore
 title.es: Todavía no
 title.it: Non ancora
 
-voices: f m f m f m f m f m f m f
+voices: f m f m f m f m f m f m f m f
 dialogue:
 - Tu as déjà fini tes devoirs ? Ton père rentre à six heures.
   es: ¿Ya has terminado los deberes? Tu padre vuelve a casa a las seis (literal: regresa a casa a las seis).
   pron.es: … fi*ni* te dë*vua‣r* … pè‣r … siz‿…
   it: Hai già finito i compiti? Papà torna a casa alle sei.
   pron.it: … fi*ni* te dë*vua‣r* … pè‣r … siz‿…
-- Pas encore. Je ne comprends pas le dernier exercice.
-  es: Todavía no. No entiendo el último ejercicio.
-  pron.es: … koⁿ*praⁿ* … dèr*nye*r‿ègzèr*sis*
-  it: Non ancora. Non capisco l'ultimo esercizio.
-  pron.it: … koⁿ*praⁿ* … dèr*nye*r‿ègzèr*sis*
+- Pas encore. Je ne comprends pas le dernier exercice, et le livre n'explique rien.
+  es: Todavía no. No entiendo el último ejercicio, y el libro no explica nada.
+  pron.es: … koⁿ*praⁿ* … dèr*nye*r‿ègzèr*sis* … li‣vr(ë) nèks*plik* …
+  it: Non ancora. Non capisco l'ultimo esercizio, e il libro non spiega niente.
+  pron.it: … koⁿ*praⁿ* … dèr*nye*r‿ègzèr*sis* … li‣vr(ë) nèks*plik* …
 - Tu as encore des exercices ? Tu travailles depuis une heure.
   es: ¿Todavía te quedan ejercicios? Llevas una hora trabajando.
   pron.es: … ègzèr*sis* … tra*vay* …
   it: Hai ancora degli esercizi? Lavori da un'ora.
   pron.it: … ègzèr*sis* … tra*vay* …
-- Encore trois. Je suis fatigué.
-  es: Tres más. Estoy cansado.
-  it: Altri tre. Sono stanco.
+- Encore trois. Je suis fatigué, et j'ai faim.
+  es: Tres más. Estoy cansado, y tengo hambre.
+  pron.es: … fati*gue* … fèⁿ
+  it: Altri tre. Sono stanco, e ho fame.
+  pron.it: … fati*ghe* … fèⁿ
 - Tu es toujours sur les maths ?
   es: ¿Sigues con mates (¿eres siempre sobre las mates?)?
   pron.es: … mat
   it: Sei ancora su matematica?
   pron.it: … mat
-- Toujours. C'est difficile. Ça prend du temps.
-  es: Todavía. Es difícil, y lleva tiempo.
-  it: Sì, ancora. È difficile, e ci vuole tempo (ça prend du temps: prende tempo).
+- Toujours. C'est difficile. Ça prend du temps, mais je veux bien finir.
+  es: Todavía. Es difícil, y lleva tiempo, pero quiero acabarlo.
+  pron.es: … difi*sil* … fi*ni‣r*
+  it: Sì, ancora. È difficile, e ci vuole tempo, ma voglio finirlo.
+  pron.it: … difi*ssil* … fi*ni‣r*
 - Tu ne fais plus d'anglais ?
   es: ¿Ya no haces inglés?
   pron.es: … fè … daⁿ*glè*
@@ -183,16 +189,26 @@ dialogue:
   pron.es: … laⁿ*glè* …
   it: Ho già finito inglese, era facile.
   pron.it: … laⁿ*glè* …
-- Bravo. Et l'histoire ? Reste calme, ça va aller.
-  es: ¡Muy bien! ¿Y la historia? Tranquilo, va a salir bien (literal: va a ir bien).
-  pron.es: … lis*tua‣r* …
-  it: Bravo. E la storia? Stai calmo, andrà bene (ça va aller: va ad andare).
-  pron.it: … lis*tua‣r* …
-- Je la fais toujours à la fin, c'est moins important.
-  es: La hago siempre al final, es menos importante.
-  pron.es: … èⁿpOr*taⁿ*
-  it: La faccio sempre alla fine, è meno importante.
-  pron.it: … èⁿpOr*taⁿ*
+- Bravo. Et l'histoire ? Reste calme, ça va aller, tu as le temps.
+  es: ¡Muy bien! ¿Y la historia? Tranquilo, va a salir bien, tienes tiempo.
+  pron.es: bra*vo* … lis*tua‣r* … a*le* …
+  it: Bravo. E la storia? Stai calmo, andrà bene, hai tempo.
+  pron.it: bra*vo* … lis*tua‣r* … a*le* …
+- Je la fais toujours à la fin, c'est moins important pour moi.
+  es: La hago siempre al final, es menos importante para mí.
+  pron.es: … fèⁿ … muèⁿ èⁿpOr*taⁿ* …
+  it: La faccio sempre alla fine, è meno importante per me.
+  pron.it: … fèⁿ … muèⁿ èⁿpOr*taⁿ* …
+- Tu vas finir tout ça avant demain ?
+  es: ¿Vas a terminar todo esto antes de mañana?
+  pron.es: … va … a*vaⁿ* …
+  it: Finirai tutto questo prima di domani?
+  pron.it: … va … a*vaⁿ* …
+- Demain, il n'y a pas école, donc je finis ce soir.
+  es: Mañana no hay colegio, así que termino esta noche.
+  pron.es: … fi*ni* …
+  it: Domani non c'è scuola, quindi finisco stasera.
+  pron.it: … fi*ni* …
 - Tu as besoin d'aide ?
   es: ¿Necesitas ayuda (¿tienes necesidad de ayuda?)?
   pron.es: … bë*zuèⁿ* dèd
@@ -277,58 +293,64 @@ title.it: Sto cucinando
 
 voices: f m f m f m f m f m f m f m f m
 dialogue:
-- Allô ? Tu es en train de faire quoi ?
-  es: ¿Diga? ¿Qué estás haciendo (¿estás en tren de hacer qué?)?
-  it: Pronto? Che cosa stai facendo (sei in treno di fare che cosa)?
-- Je suis en train de cuisiner, pour une fois, pour toi.
-  es: Estoy cocinando (estoy en tren de cocinar), por una vez, para ti.
+- Allô ? Tu es en train de faire quoi à cette heure-ci ?
+  es: ¿Diga? ¿Qué estás haciendo a estas horas?
+  pron.es: a*lo* … kua …
+  it: Pronto? Che cosa stai facendo a quest'ora?
+  pron.it: a*lo* … kua …
+- Je suis en train de cuisiner, pour une fois, pour toi, ce soir.
+  es: Estoy cocinando (estoy en tren de cocinar), por una vez, para ti, esta noche.
   pron.es: … küizi*ne* …
-  it: Sto cucinando (sono in treno di cucinare), per una volta, per te.
+  it: Sto cucinando (sono in treno di cucinare), per una volta, per te, stasera.
   pron.it: … küizi*ne* …
-- Toi ? Cuisiner ? Qu'est-ce que tu prépares ? Tu n'as jamais cuisiné !
-  es: ¿Tú? ¿Cocinar? ¿Qué preparas? ¡Nunca has cocinado!
-  pron.es: … pre*pa‣r* … na … küizi*ne*
-  it: Tu? Cucinare? Che cosa prepari? Non hai mai cucinato!
-  pron.it: … pre*pa‣r* … na … küizi*ne*
-- Un gratin dauphinois, comme chez ma mère.
-  es: Un gratin dauphinois, como el de mi madre (un gratinado de patatas).
-  pron.es: … gra*tèⁿ* dofi*nua* …
-  it: Un gratin dauphinois, come quello di mia madre (un gratinato di patate).
-  pron.it: … gra*tèⁿ* dofi*nua* …
+- Toi ? Cuisiner ? Qu'est-ce que tu prépares ? Tu n'as jamais cuisiné ! Ça m'étonne beaucoup !
+  es: ¿Tú? ¿Cocinar? ¿Qué preparas? ¡Nunca has cocinado! Me sorprende mucho.
+  pron.es: … pre*pa‣r* … na … küizi*ne* … me*tOn* …
+  it: Tu? Cucinare? Che cosa prepari? Non hai mai cucinato! Mi stupisce molto.
+  pron.it: … pre*pa‣r* … na … küizi*ne* … me*tOn* …
+- Un gratin dauphinois, comme chez ma mère, quand j'étais petit.
+  es: Un gratin dauphinois, como el que hacía mi madre cuando yo era pequeño (un gratinado de patatas).
+  pron.es: … gra*tèⁿ* dofi*nua* kOm … mè‣r … že*tè* pë*ti*
+  it: Un gratin dauphinois, come quello di mia madre, quando ero piccolo (un gratinato di patate).
+  pron.it: … gra*tèⁿ* dofi*nua* kOm … mè‣r … že*tè* pë*ti*
 - Avec quoi ?
   es: ¿Con qué?
   it: Con che cosa?
-- Des pommes de terre, de la crème, du fromage râpé.
-  es: Patatas, nata y queso rallado.
-  pron.es: … pOm … tè‣r … krèm … fro*ma‣ž* ra*pe*
-  it: Patate, panna e formaggio grattugiato.
-  pron.it: … pOm … tè‣r … krèm … fro*ma‣ž* ra*pe*
+- Des pommes de terre, de la crème, du fromage râpé. Et un peu de sel, bien sûr.
+  es: Patatas, nata y queso rallado. Y un poco de sal, claro.
+  pron.es: … pOm … tè‣r … krèm … fro*ma‣ž* ra*pe* … sèl …
+  it: Patate, panna e formaggio grattugiato. E un po' di sale, certo.
+  pron.it: … pOm … tè‣r … krèm … fro*ma‣ž* ra*pe* … sèl …
 - Et ça sent bon ?
   es: ¿Y huele bien (¿y eso huele bueno?)?
   pron.es: … saⁿ …
   it: E profuma bene (ça sent bon: sente buono)?
   pron.it: … saⁿ …
-- Ça sent... fort.
-  es: Huele... fuerte.
-  it: Ha un odore forte (ça sent fort: sente forte).
-- Arrête le four, alors !
-  es: ¡Apaga el horno (para el horno), entonces!
-  pron.es: … fu‣r …
-  it: Spegni il forno (arrête: ferma), allora!
-  pron.it: … fu‣r …
-- Je ne peux pas, la crème est sur le feu.
-  es: No puedo, la nata está al fuego.
-  it: Non posso, la panna è sul fuoco.
-- Donc, il y a de la fumée ? Tu n'as pas peur ?
-  es: Entonces, ¿hay humo (hay del humo)? ¿No tienes miedo?
-  pron.es: … fü*me* … pœ‣r
-  it: Allora c'è del fumo? Non hai paura?
-  pron.it: … fü*me* … pœ‣r
-- Un peu. Tu peux m'aider ?
-  es: Un poco. ¿Me puedes ayudar?
-  pron.es: … mè*de*
-  it: Un po'. Mi puoi aiutare?
-  pron.it: … mè*de*
+- Ça sent... fort, il y a une odeur brûlée.
+  es: Huele... fuerte, hay un olor a quemado.
+  pron.es: … o*dœ‣r* brü*le*
+  it: Ha un odore forte, c'è un odore di bruciato.
+  pron.it: … o*dœ‣r* brü*le*
+- Arrête le four, alors ! Tout va brûler.
+  es: ¡Apaga el horno (para el horno), entonces! ¡Todo se va a quemar!
+  pron.es: a*rè‣t* … fu‣r … brü*le*
+  it: Spegni il forno (arrête: ferma), allora! Tutto brucerà!
+  pron.it: a*rè‣t* … fu‣r … brü*le*
+- Je ne peux pas, la crème est sur le feu, et je ne veux pas tout rater.
+  es: No puedo, la nata está al fuego, y no quiero estropearlo todo.
+  pron.es: … ra*te*
+  it: Non posso, la panna è sul fuoco, e non voglio rovinare tutto.
+  pron.it: … ra*te*
+- Donc, il y a de la fumée ? Tu n'as pas peur au moins ?
+  es: Entonces, ¿hay humo (hay del humo)? ¿No tienes miedo, al menos?
+  pron.es: … fü*me* …
+  it: Allora c'è del fumo? Non hai paura, almeno?
+  pron.it: … fü*me* …
+- Un peu. Tu peux m'aider vite, s'il te plaît ?
+  es: Un poco. ¿Me puedes ayudar rápido, por favor?
+  pron.es: … mè*de* vit sil të …
+  it: Un po'. Mi puoi aiutare in fretta, per favore?
+  pron.it: … mè*de* vit sil të …
 - Et ce bruit ?
   es: ¿Y ese ruido?
   pron.es: … brüi
@@ -336,7 +358,9 @@ dialogue:
   pron.it: … brüi
 - C'est l'alarme, dans la cuisine.
   es: Es la alarma, en la cocina.
+  pron.es: … küi*zin*
   it: È l'allarme, in cucina.
+  pron.it: … küi*zin*
 - Quelle alarme ?
   es: ¿Qué alarma?
   pron.es: … a*larm*
@@ -422,66 +446,72 @@ title.it: Nello stesso tempo
 
 voices: f f f f m f m f m f m f m f m f
 dialogue:
-- Regarde-le : il court en téléphonant.
-  es: Míralo: corre hablando por teléfono (corre telefoneando).
-  pron.es: … ku‣r … telefo*naⁿ*
-  it: Guardalo: corre parlando al telefono (corre telefonando).
-  pron.it: … ku‣r … telefo*naⁿ*
-- Et il mange en courant. Il ne perd pas une minute.
-  es: Y come corriendo (come en corriendo). No pierde ni un minuto.
-  pron.es: … ku*raⁿ* … pè‣r … mi*nüt*
-  it: E mangia correndo. Non perde un minuto.
-  pron.it: … ku*raⁿ* … pè‣r … mi*nüt*
-- Il lit ses messages en traversant la rue.
-  es: Lee sus mensajes al cruzar la calle.
-  pron.es: … li … mè*sa‣ž* … travèr*saⁿ* … rü
-  it: Legge i messaggi attraversando la strada.
-  pron.it: … li … mè*ssa‣ž* … travèr*saⁿ* … rü
-- Il fait tout en même temps.
-  es: Hace todo al mismo tiempo (en el mismo tiempo).
-  pron.es: … mè‣m …
-  it: Fa tutto nello stesso tempo.
-  pron.it: … mè‣m …
+- Regarde-le : il court en téléphonant, sans regarder devant lui.
+  es: Míralo: corre hablando por teléfono (corre telefoneando), sin mirar hacia delante.
+  pron.es: … ku‣r … telefo*naⁿ* …
+  it: Guardalo: corre parlando al telefono (corre telefonando), senza guardare davanti a sé.
+  pron.it: … ku‣r … telefo*naⁿ* …
+- Et il mange en courant. Il ne perd pas une minute, il est toujours pressé.
+  es: Y come corriendo (come en corriendo). No pierde ni un minuto, siempre tiene prisa.
+  pron.es: … ku*raⁿ* … pè‣r … mi*nüt* … prè*se*
+  it: E mangia correndo. Non perde un minuto, ha sempre fretta.
+  pron.it: … ku*raⁿ* … pè‣r … mi*nüt* … prè*sse*
+- Il lit ses messages en traversant la rue. Heureusement, il n'y a pas beaucoup de voitures.
+  es: Lee sus mensajes al cruzar la calle. Por suerte, no hay muchos coches.
+  pron.es: … se mè*sa‣ž* … travèr*saⁿ* … rü ørøz*maⁿ* … vua*tü‣r*
+  it: Legge i messaggi attraversando la strada. Per fortuna non ci sono molte macchine.
+  pron.it: … se mè*ssa‣ž* … travèr*saⁿ* … rü ørøz*maⁿ* … vua*tü‣r*
+- Il fait tout en même temps. Quel drôle de type !
+  es: Hace todo al mismo tiempo (en el mismo tiempo). ¡Menudo tipo!
+  pron.es: … dro‣l … tip
+  it: Fa tutto nello stesso tempo. Che tipo strano!
+  pron.it: … dro‣l … tip
 - Et à qui il téléphone, pendant ce temps ?
   es: ¿Y a quién llama mientras tanto (y a quién él telefonea durante ese tiempo)?
+  pron.es: … tele*fOn* …
   it: E a chi telefona, nel frattempo (et à qui il téléphone: e a chi lui telefona)?
-- À son patron, je crois. Il a toujours du travail.
-  es: A su jefe, creo. Siempre tiene mucho trabajo.
-  it: Al suo capo, credo. Ha sempre molto da fare.
-- C'est efficace, mais c'est tellement fatigant.
-  es: Es eficaz, pero es tan agotador.
-  pron.es: … efi*kas* … fati*gaⁿ*
-  it: È efficace, ma è talmente faticoso.
-  pron.it: … efi*kas* … fati*gaⁿ*
-- C'est dangereux, mais c'est drôle.
-  es: Es peligroso, pero es gracioso.
-  pron.es: … daⁿž*rø* … dro‣l
-  it: È pericoloso, ma è buffo.
-  pron.it: … daⁿž*rø* … dro‣l
+  pron.it: … tele*fOn* …
+- À son patron, je crois. Il a toujours du travail, et il n'a jamais le temps de dormir.
+  es: A su jefe, creo. Siempre tiene mucho trabajo, y nunca tiene tiempo para dormir.
+  pron.es: … pa*troⁿ* … tra*vay* … na … dOr*mi‣r*
+  it: Al suo capo, credo. Ha sempre molto da fare, e non ha mai tempo per dormire.
+  pron.it: … pa*troⁿ* … tra*vay* … na … dOr*mi‣r*
+- C'est efficace, mais c'est tellement fatigant. Moi, je préfère marcher lentement.
+  es: Es eficaz, pero es tan agotador. Yo prefiero andar despacio.
+  pron.es: … efi*kas* … tèl*maⁿ* fati*gaⁿ* … mar*she* laⁿt*maⁿ*
+  it: È efficace, ma è talmente faticoso. Io preferisco camminare piano.
+  pron.it: … efi*kas* … tèl*maⁿ* fati*gaⁿ* … mar*sce* laⁿt*maⁿ*
+- C'est dangereux, mais c'est drôle. Il peut tomber quand même.
+  es: Es peligroso, pero es gracioso. Puede caerse, de todas formas.
+  pron.es: … daⁿž*rø* … toⁿ*be* …
+  it: È pericoloso, ma è buffo. Può cadere, comunque.
+  pron.it: … daⁿž*rø* … toⁿ*be* …
 - Tiens, il s'arrête. C'est bizarre.
   es: Mira, se para. Es raro.
   pron.es: … sa*rè‣t* … bi*za‣r*
   it: Guarda, si ferma. È strano.
   pron.it: … sa*rè‣t* … bi*za‣r*
-- Il cherche quelque chose par terre.
-  es: Busca algo en el suelo.
-  it: Cerca qualcosa per terra.
+- Il cherche quelque chose par terre. Il regarde partout.
+  es: Busca algo en el suelo. Mira por todas partes.
+  pron.es: … shèrsh kèlkë sho‣z pa‣r … par*tu*
+  it: Cerca qualcosa per terra. Guarda dappertutto.
+  pron.it: … scèrsc' kèlkë scio‣z pa‣r … par*tu*
 - Son téléphone ?
   es: ¿Su teléfono?
   it: Il suo telefono?
-- Non, il l'a dans la main.
-  es: No, lo tiene en la mano.
-  pron.es: … la …
-  it: No, lo ha in mano.
-  pron.it: … la …
+- Non, il l'a dans la main. Il est distrait, comme toujours.
+  es: No, lo tiene en la mano. Está distraído, como siempre.
+  pron.es: … mèⁿ … dis*trè* …
+  it: No, lo ha in mano. È distratto, come sempre.
+  pron.it: … mèⁿ … dis*trè* …
 - Il a oublié quelque chose, alors ?
   es: ¿Se ha olvidado algo, entonces?
   pron.es: … ubli*e* …
   it: Ha dimenticato qualcosa, allora?
   pron.it: … ubli*e* …
-- Il cherche encore, tu vois.
-  es: Sigue buscando, ya ves.
-  it: Cerca ancora, vedi.
+- Il cherche encore, tu vois. Il n'a encore rien trouvé.
+  es: Sigue buscando, ya ves. Todavía no ha encontrado nada.
+  it: Cerca ancora, vedi. Non ha ancora trovato niente.
 - Alors quoi ?
   es: ¿Entonces qué?
   it: E allora che cosa?
@@ -559,17 +589,17 @@ title: Je n'ai pas pu venir
 title.es: No pude ir
 title.it: Non sono potuto venire
 
-voices: m f m f m f m f m f m f m
+voices: m f m f m f m f m f m f m f m
 dialogue:
-- Je suis désolé, je n'ai pas pu venir hier. Tu es vraiment gentille avec moi.
-  es: Lo siento (estoy desolado), ayer no pude ir. Eres muy amable conmigo.
-  pron.es: … pü … žaⁿ*tiy* …
-  it: Mi dispiace (je suis désolé: sono desolato), ieri non sono potuto venire. Sei davvero gentile con me.
-  pron.it: … pü … žaⁿ*tiy* …
-- Tu as eu un problème ? Je me suis inquiétée pour toi.
-  es: ¿Has tenido un problema? Me preocupé por ti (me he inquietado por ti).
+- Je suis désolé, je n'ai pas pu venir hier. Tu es vraiment gentille avec moi, je voulais venir.
+  es: Lo siento (estoy desolado), ayer no pude ir. Eres muy amable conmigo, y de verdad quería ir.
+  pron.es: … dezo*le* … pü vë*ni‣r* … žaⁿ*tiy* … vu*lè* …
+  it: Mi dispiace (je suis désolé: sono desolato), ieri non sono potuto venire. Sei davvero gentile con me, e volevo davvero venire.
+  pron.it: … dezo*le* … pü vë*ni‣r* … žaⁿ*tiy* … vu*lè* …
+- Tu as eu un problème ? Je me suis inquiétée pour toi, hier soir.
+  es: ¿Has tenido un problema? Me preocupé por ti anoche.
   pron.es: … ü … èⁿkye*te* …
-  it: Hai avuto un problema? Mi sono preoccupata per te.
+  it: Hai avuto un problema? Mi sono preoccupata per te ieri sera.
   pron.it: … ü … èⁿkye*te* …
 - J'ai voulu prendre le métro : grève.
   es: Quise coger el metro: huelga.
@@ -581,29 +611,39 @@ dialogue:
   pron.es: … e*tè* …
   it: E l'autobus? Era in sciopero anche lui?
   pron.it: … e*tè* …
-- Il a fallu marcher, sous la pluie.
-  es: Hubo que caminar (ha hecho falta caminar), bajo la lluvia.
-  pron.es: … fa*lü* mar*she* su …
-  it: Si è dovuto camminare (il a fallu marcher: è occorso camminare), sotto la pioggia.
-  pron.it: … fa*lü* mar*sce* su …
+- Oui, tout était bloqué, et il n'y avait plus de taxis.
+  es: Sí, todo estaba bloqueado, y ya no había taxis.
+  pron.es: … blo*ke* … tak*si*
+  it: Sì, era tutto bloccato, e non c'erano più taxi.
+  pron.it: … blo*ke* … tak*si*
+- Et tu as fait comment, alors ?
+  es: ¿Y cómo lo hiciste, entonces?
+  pron.es: … kO*maⁿ* …
+  it: E come hai fatto, allora?
+  pron.it: … kO*maⁿ* …
+- Il a fallu marcher, sous la pluie. C'était long et désagréable.
+  es: Hubo que caminar (ha hecho falta caminar), bajo la lluvia. Fue largo y desagradable.
+  pron.es: … fa*lü* … su … loⁿ … dezagre*abl*(ë)
+  it: Si è dovuto camminare (il a fallu marcher: è occorso camminare), sotto la pioggia. È stato lungo e sgradevole.
+  pron.it: … fa*lü* … su … loⁿ … dezagre*abl*(ë)
 - Tu n'avais pas de parapluie ?
   es: ¿No tenías paraguas?
   pron.es: … na*vè* …
   it: Non avevi l'ombrello?
   pron.it: … na*vè* …
-- Si, mais il s'est cassé en route.
-  es: Sí, pero se rompió por el camino.
-  pron.es: … sè ka*se* …
-  it: Sì, ma si è rotto per strada.
-  pron.it: … sè ka*sse* …
+- Si, mais il s'est cassé en route. Le vent l'a complètement retourné.
+  es: Sí, pero se rompió por el camino. El viento le dio la vuelta del todo.
+  pron.es: … sè ka*se* … rut … vaⁿ … koⁿplèt*maⁿ* rëtur*ne*
+  it: Sì, ma si è rotto per strada. Il vento l'ha rivoltato del tutto.
+  pron.it: … sè ka*sse* … rut … vaⁿ … koⁿplèt*maⁿ* rëtur*ne*
 - Tu as marché longtemps ?
   es: ¿Has caminado mucho rato?
   it: Hai camminato a lungo?
-- Deux heures. Je suis arrivé dans ton quartier à minuit, très heureux de te voir.
-  es: Dos horas. Llegué a tu barrio a medianoche, muy contento de verte.
-  pron.es: … kar*tye* … mi*nüi* …
-  it: Due ore. Sono arrivato nel tuo quartiere a mezzanotte, molto felice di vederti.
-  pron.it: … kar*tye* … mi*nüi* …
+- Deux heures. Je suis arrivé dans ton quartier à minuit, très heureux de te voir. J'étais épuisé, mais content.
+  es: Dos horas. Llegué a tu barrio a medianoche, muy contento de verte. Estaba agotado, pero contento.
+  pron.es: … mi*nüi* … ø*rø* … epüi*ze* … koⁿ*taⁿ*
+  it: Due ore. Sono arrivato nel tuo quartiere a mezzanotte, molto felice di vederti. Ero esausto, ma contento.
+  pron.it: … mi*nüi* … ø*rø* … epüi*ze* … koⁿ*taⁿ*
 - À minuit ? Mais j'ai ouvert à minuit, et il n'y avait personne.
   es: ¿A medianoche? Pero abrí a medianoche, y no había nadie.
   pron.es: … u*vè‣r* … a*vè* …
