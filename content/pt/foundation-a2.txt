@@ -16,7 +16,7 @@ voices: f m f m f m f m f m
 
 dialogue:
 - O que vais fazer nas férias? Tens um plano?
-  it: Che cosa farai durante le ferie? Hai un piano?
+  it: Che cosa farai durante le ferie (che cosa vai a fare nelle ferie)? Hai un piano?
   pron.it: u chë vaish fa*zér* nash *fè*riash? teiⁿ zuⁿ *pla*nu?
 - Vou fazer o Caminho de Santiago.
   it: Farò il Cammino di Santiago (vado a fare).
@@ -28,10 +28,10 @@ dialogue:
   it: A piedi, dal Porto. Più di duecento chilometri. Comincio al mattino, quando non è ancora molto caldo.
   pron.it: a pè, *déj*dë u *pór*tu. maish dë du*zeⁿ*tush chi*lò*mëtrush. cu*mé*su dë ma*gnaⁿ*, *cuaⁿ*du a*iⁿ*da nauⁿ 'sh*ta* *muiⁿ*tu *cheⁿ*të.
 - Quantos dias vais demorar?
-  it: Quanti giorni ci metterai?
+  it: Quanti giorni ci metterai (quanti giorni vai tardare)?
   pron.it: *cuaⁿ*tush *di*ash vaish dëmu*rar*?
 - Uns dez dias, mais ou menos. Vou começar na próxima semana.
-  it: Una decina di giorni, più o meno. Inizio la settimana prossima (letteralmente: vado a cominciare la settimana prossima).
+  it: Una decina di giorni (alcuni dieci giorni), più o meno. Inizio la settimana prossima (letteralmente: vado a cominciare la settimana prossima).
   pron.it: uⁿsh dèsh *di*ash, mai zo *mé*nush. vo cu'm*sar* na *prò*sima së*ma*na.
 - Sozinho?
   it: Da solo?
@@ -43,7 +43,7 @@ dialogue:
   it: E il cane lo sa già?
   pron.it: i u cauⁿ ja *sa*bë?
 - Ainda não. Vou dizer-lhe amanhã.
-  it: Non ancora. Gli dirò domani.
+  it: Non ancora. Gli dirò domani (vado a dirgli domani).
   pron.it: a*iⁿ*da nauⁿ. vo di*zér*-glië ama*gnaⁿ*.
 
 sounds.it:
@@ -69,22 +69,22 @@ ex1:
   it: Non vado da solo.
 - Vou fazer o pão em casa.
   it: Farò il pane a casa.
-- Vou dizer-te amanhã.
-  it: Ti dirò domani.
+- Vou dizer ao meu cão.
+  it: Dirò al mio cane.
 - Duzentos quilómetros é muito.
   it: Duecento chilometri sono tanti.
 
 ex2:
-- Vou [fazer] o Caminho.
-  it: Farò il Cammino.
+- Vou [fazer] pão amanhã.
+  it: Domani farò il pane.
 - Estou de [férias].
   it: Sono in vacanza.
-- Mais de [duzentos] quilómetros.
-  it: Più di duecento chilometri.
-- Vou [dizer]-lhe amanhã.
-  it: Gli dirò domani.
-- Vou [sozinho].
-  it: Vado da solo.
+- São mais de [dez] dias.
+  it: Sono più di dieci giorni.
+- Vou [dizer]-lhe que não posso.
+  it: Gli dirò che non posso.
+- Ele vai [sozinho] ao cinema.
+  it: Lui va da solo al cinema.
 
 == 27 A2
 numeral: Vigésima sétima lição
@@ -96,16 +96,16 @@ voices: f m f m f m f m f m
 
 dialogue:
 - Fechaste a janela? Vai chover esta noite.
-  it: Hai chiuso la finestra? Stanotte piove.
+  it: Hai chiuso la finestra? Stanotte piove (va a piovere questa notte).
   pron.it: fë*sciash*të a ja*nè*la? vai sciu*vér* *èsh*ta *noi*të.
 - Fechei-a, antes de sair.
-  it: L'ho chiusa, prima di uscire.
+  it: L'ho chiusa (chiusi-la), prima di uscire.
   pron.it: fë*scèi*-a, *aⁿ*tësh dë sa*ir*.
 - Desligaste o gás? Não te esqueceste?
   it: Hai spento il gas? Non ti sei dimenticato?
   pron.it: dëjli*gash*të u gash? nauⁿ të 'shchë*sésh*të?
 - Desliguei-o. Não me esqueci.
-  it: L'ho spento. Non mi sono dimenticato.
+  it: L'ho spento (spensi-lo). Non mi sono dimenticato.
   pron.it: dëjli*ghèi*-u. nauⁿ më 'shchë*si*.
 - E a nossa filha? Também vai à Madeira?
   it: E nostra figlia? Va anche lei a Madeira?
@@ -117,7 +117,7 @@ dialogue:
   it: E i biglietti dell'aereo per Madeira? Hai i biglietti?
   pron.it: i ush bi*glié*tësh davi*auⁿ* *pa*ra a ma*dèi*ra? teiⁿ zush bi*glié*tësh?
 - Desculpa. Não os tenho. Tens tu, que és sempre a mais organizada.
-  it: Scusa. Non li ho. Li hai tu, che sei sempre la più organizzata.
+  it: Scusa. Non li ho (non li tengo). Li hai tu, che sei sempre la più organizzata.
   pron.it: dësh*cul*pa. nauⁿ ush *tè*gnu. teiⁿsh tu, chèsh *seⁿ*prë a mai zurgani*za*da.
 - Eu? Eu não! Onde estão?
   it: Io? Io no! Dove sono?
@@ -140,8 +140,8 @@ notes.it:
 7. Teu telemóvel: teu è tuo, telemóvel è il cellulare (in Brasile si dice celular). Pá è una parola informale tra amici e in famiglia, come dai o amico, senti.
 
 ex1:
-- Não os tenho.
-  it: Non li ho.
+- Não o tenho.
+  it: Non ce l'ho.
 - Desliguei o telemóvel.
   it: Ho spento il cellulare.
 - Fechei-a ontem.
@@ -152,16 +152,16 @@ ex1:
   it: Hai tu il cellulare?
 
 ex2:
-- Fechaste a janela? [Fechei]-a.
-  it: Hai chiuso la finestra? L'ho chiusa.
-- Desligaste o gás? [Desliguei]-o.
-  it: Hai spento il gas? L'ho spento.
-- Não [os] tenho.
-  it: Non li ho.
-- Estão no [teu] telemóvel.
-  it: Sono nel tuo cellulare.
-- Tens [tu] os bilhetes?
-  it: Hai tu i biglietti?
+- Bebeste o vinho? [Bebi]-o.
+  it: Hai bevuto il vino? L'ho bevuto.
+- Comeste o pastel? [Comi]-o.
+  it: Hai mangiato il pastel? L'ho mangiato.
+- O telemóvel? Não [o] tenho.
+  it: Il cellulare? Non ce l'ho.
+- O bilhete está na [minha] mala.
+  it: Il biglietto è nella mia borsa.
+- Tens [tu] a mala?
+  it: Ce l'hai tu la valigia?
 
 == 28 A2
 kind: revision
@@ -192,7 +192,7 @@ dialogue:
   pron.it: cua*reⁿ*ta? *oⁿ*teiⁿ coⁿ*prèi* uⁿ i*gual*, a*chi* *pèr*tu, pur *siⁿ*cu *éu*rush.
   refs: 10 22 23 24
 - Ontem? Então o meu filho é que vendeu.
-  it: Ieri? Allora è stato mio figlio a venderlo.
+  it: Ieri? Allora è stato mio figlio a venderlo (allora il mio figlio è che ha venduto).
   pron.it: *oⁿ*teiⁿ? eⁿ*tauⁿ* u méu *fi*gliu è chë veⁿ*déu*.
   refs: 15 19 24
 - Então o seu filho não percebe nada de azulejos.
@@ -200,7 +200,7 @@ dialogue:
   pron.it: eⁿ*tauⁿ* u séu *fi*gliu nauⁿ për*sè*bë *na*da dazu*lé*jush.
   refs: 4 12 15 23
 - Percebe, percebe. O seu é que é do século vinte e um.
-  it: Capisce, capisce. È il suo che è del ventunesimo secolo.
+  it: Capisce, capisce. È il suo che è del ventunesimo secolo (il suo è che è del secolo venti e uno).
   pron.it: për*sè*bë, për*sè*bë. u séu è chè du *sè*culu *viⁿ*të i uⁿ.
   refs: 15 23
 
@@ -309,7 +309,7 @@ voices: m f m f m f m f m f m f
 
 dialogue:
 - Este elétrico vai para a Graça?
-  it: Questo tram va alla Graça?
+  it: Questo tram va alla Graça (va per la Graça)?
   pron.it:  i*lè*tricu vai … *gra*sa
 - Vai. Entre e valide o cartão.
   it: Sì. Salga e convalidi la tessera.
@@ -317,7 +317,7 @@ dialogue:
 - Onde?
   it: Dove?
 - Ali, na máquina amarela. Encoste o cartão.
-  it: Lì, nella macchinetta gialla. Avvicini la tessera.
+  it: Lì, nella macchinetta gialla. Avvicini la tessera (appoggi il cartão).
   pron.it:  *ma*china ama*rè*la eⁿ*còsh*të …
 - E se não validar?
   it: E se non convalido?
@@ -326,21 +326,21 @@ dialogue:
   it: Paga una multa. Costa caro.
   pron.it: *pa*ga *mul*ta … *ca*ru
 - Já está. E agora?
-  it: Fatto. E adesso?
+  it: Fatto (già è). E adesso?
 - Agora segure-se bem. O 28 é uma montanha-russa.
-  it: Adesso si tenga bene. Il 28 è come le montagne russe.
+  it: Adesso si tenga bene. Il 28 è come le montagne russe (è una montagna russa).
   pron.it:  së*gu*rë-së … moⁿ*ta*gna-*rru*sa
 - Que rua tão estreita! Os turistas param em todo o lado, com as máquinas na mão.
   it: Che strada così stretta! I turisti si fermano dappertutto (letteralmente: in tutto il lato), con le macchine fotografiche in mano.
   pron.it: … *rru*a tauⁿ 'sh*trèi*ta … tu*rish*tash *pa*rauⁿ … *la*du … *ma*chinash … mauⁿ
 - Sempre assim. Eu já nem olho para as coisas.
-  it: Sempre così. Io ormai nemmeno guardo le cose.
+  it: Sempre così. Io ormai nemmeno guardo le cose (già nemmeno guardo per le cose).
   pron.it: … neiⁿ *ò*gliu …
 - E a senhora? Vai neste elétrico todos os dias?
-  it: E lei? Prende questo tram tutti i giorni?
+  it: E lei? Prende questo tram tutti i giorni (va in questo tram)?
   pron.it:  *nèsh*të …
 - Trinta anos, e nunca há lugar. Hoje tenho sorte: estou em pé ao pé da janela.
-  it: Trent'anni, e non c'è mai posto. Oggi ho fortuna: sono in piedi accanto alla finestra.
+  it: Trent'anni, e non c'è mai posto. Oggi ho fortuna: sono in piedi accanto alla finestra (in piede al piede della finestra).
   pron.it:  *nuⁿ*ca … lu*gar* … *sòr*të …
 
 sounds.it:
@@ -364,22 +364,22 @@ ex1:
   it: Non c'è posto, ma sto bene.
 - A máquina é amarela.
   it: La macchinetta è gialla.
-- Encoste o cartão aqui.
-  it: Avvicini la tessera qui.
+- Encoste a mão aqui.
+  it: Appoggi la mano qui.
 - O 28 vai para a estação?
   it: Il 28 va alla stazione?
 
 ex2:
-- [Entre] e valide o cartão.
-  it: Salga e convalidi la tessera.
-- Já [está].
-  it: Fatto.
-- Agora [segure-se] bem.
-  it: Adesso si tenga bene.
-- Estou [em] pé ao pé da janela.
-  it: Sono in piedi accanto alla finestra.
-- Trinta anos, e nunca há [lugar].
-  it: Trent'anni, e non c'è mai posto.
+- [Entre] por aqui, minha senhora.
+  it: Entri da qui, signora.
+- O elétrico já [está] aqui.
+  it: Il tram è già qui.
+- [Segure-se] bem, minha senhora!
+  it: Si tenga bene, signora!
+- Estou [em] pé, mas estou bem.
+  it: Sono in piedi, ma sto bene.
+- Nunca há [lugar] neste elétrico.
+  it: Non c'è mai posto in questo tram.
 
 culture.it:
 Il 28 è uno dei tram gialli di Lisbona: da Martim Moniz sale verso la Graça e l'Alfama, attraversa la Baixa e il Chiado, arriva all'Estrela e a Campo de Ourique. Sui tram molto affollati tieni d'occhio le tasche.
@@ -400,7 +400,7 @@ dialogue:
   it: Hai visto le mie chiavi?
   pron.it: vish*të … *mi*gnash *scia*vësh
 - Não estão em cima da mesa?
-  it: Non sono sul tavolo?
+  it: Non sono sul tavolo (sopra della tavola)?
   pron.it:  *mé*za
 - Não. Nem debaixo do jornal.
   it: No. Nemmeno sotto il giornale.
@@ -412,16 +412,16 @@ dialogue:
   it: Le ho già cercate lì e nella tasca dei pantaloni.
   pron.it: … prucu*rèi* la … *ból*su … *cal*sash
 - Tens de procurá-las melhor. No bolso do casaco?
-  it: Devi cercarle meglio. Nella tasca della giacca?
+  it: Devi cercarle meglio (hai da cercare-le). Nella tasca della giacca?
   pron.it:  prucu*ra*-lash më*gliòr* … *ból*su … ca*za*cu
 - Não. Olhei em todo o lado e, neste momento, não as encontro.
   it: No. Ho cercato dappertutto (letteralmente: in ogni lato) e, in questo momento, non le trovo.
   pron.it: … u*glièi* …
 - Tens a certeza de que não as deixaste em lado nenhum?
-  it: Sei sicuro di non averle lasciate da nessuna parte?
+  it: Sei sicuro di non averle lasciate da nessuna parte (hai la certezza che non le hai lasciate in nessun lato)?
   pron.it: … dèi*sciash*të …
 - Não estão em lado nenhum!
-  it: Non sono da nessuna parte!
+  it: Non sono da nessuna parte (in nessun lato)!
   pron.it:  ni*gnuⁿ*
 - Então estão na porta.
   it: Allora sono sulla porta.
@@ -429,7 +429,7 @@ dialogue:
 - Na porta?
   it: Sulla porta?
 - Sim, por fora. Desde ontem à noite.
-  it: Sì, da fuori. Da ieri sera.
+  it: Sì, da fuori (per fuori). Da ieri sera.
   pron.it:  *fò*ra …
 
 sounds.it:
@@ -460,16 +460,16 @@ ex1:
   it: Le chiavi sono fuori.
 
 ex2:
-- [Atrás] do sofá?
-  it: Dietro il divano?
-- Não estão em [cima] da mesa?
-  it: Non sono sul tavolo?
-- Tens de [procurá-las] melhor.
-  it: Devi cercarle meglio.
-- Não estão em [lado] nenhum!
-  it: Non sono da nessuna parte!
-- Já [as] procurei lá.
-  it: Le ho già cercate lì.
+- [Atrás] da porta?
+  it: Dietro la porta?
+- O jornal está em [cima] do sofá.
+  it: Il giornale è sopra il divano.
+- Tenho de [procurá-las] hoje.
+  it: Devo cercarle oggi.
+- O telemóvel não está em [lado] nenhum.
+  it: Il cellulare non è da nessuna parte.
+- O telemóvel? Já [o] procurei na mala.
+  it: Il cellulare? L'ho già cercato nella borsa.
 
 == 31 A2
 numeral: Trigésima primeira lição
@@ -490,13 +490,13 @@ dialogue:
   it: Hai visto il Palazzo della Pena? È il più importante di Sintra, no?
   pron.it: … pa*la*siu …
 - Vimos tudo: a Pena, os jardins, o castelo. A minha namorada ficou feliz.
-  it: Abbiamo visto tutto: la Pena, i giardini, il castello. La mia ragazza è stata felice.
+  it: Abbiamo visto tutto: la Pena, i giardini, il castello. La mia ragazza è stata felice (è rimasta felice).
   pron.it: *vi*mush … jar*diⁿsh* … cash*tè*lu … fi*có* …
 - Que sorte! Estava bom tempo?
-  it: Che fortuna! C'era bel tempo?
+  it: Che fortuna! C'era bel tempo (stava buon tempo)?
   pron.it:  'sh*ta*va … *teⁿ*pu
 - Estava nevoeiro.
-  it: C'era nebbia.
+  it: C'era nebbia (stava nebbia).
   pron.it:  nëvu*èi*ru
 - Então o que viram, com tanto nevoeiro?
   it: E allora cosa avete visto, con tutta questa nebbia (letteralmente: con tanta nebbia)?
@@ -508,7 +508,7 @@ dialogue:
   it: E poi? Avete mangiato qualcosa di buono?
   pron.it: … cu*mé*rauⁿ …
 - Depois comemos travesseiros. Esses vimos bem.
-  it: Poi abbiamo mangiato dei travesseiros. Quelli li abbiamo visti bene.
+  it: Poi abbiamo mangiato dei travesseiros. Quelli li abbiamo visti bene (quelli vedemmo bene).
   pron.it:  tra'v*sèi*rush *é*sësh …
 
 sounds.it:
@@ -533,24 +533,24 @@ ex1:
   it: Sono andato a casa.
 - Vimos tudo no castelo.
   it: Abbiamo visto tutto nel castello.
-- Estava nevoeiro ontem.
-  it: Ieri c'era nebbia.
+- Estava nevoeiro em Sintra.
+  it: C'era nebbia a Sintra.
 - Fizeste o trabalho?
   it: Hai fatto il lavoro?
 - Viram o palácio?
   it: Hanno visto il palazzo?
 
 ex2:
-- [Fui] a Sintra com a minha namorada.
-  it: Sono andato a Sintra con la mia ragazza.
-- [Viste] o Palácio da Pena?
-  it: Hai visto il Palazzo della Pena?
-- Que sorte! [Estava] bom tempo?
-  it: Che fortuna! C'era bel tempo?
-- Nevoeiro amarelo, nevoeiro [vermelho], nevoeiro cinzento.
-  it: Nebbia gialla, nebbia rossa, nebbia grigia.
-- Depois [comemos] travesseiros.
-  it: Poi abbiamo mangiato dei travesseiros.
+- [Fui] a Lisboa com os meus amigos.
+  it: Sono andato a Lisbona con i miei amici.
+- [Viste] o castelo?
+  it: Hai visto il castello?
+- Ontem [estava] bom tempo.
+  it: Ieri c'era bel tempo.
+- O palácio é amarelo e [vermelho].
+  it: Il palazzo è giallo e rosso.
+- Depois [comemos] pastéis de nata.
+  it: Poi abbiamo mangiato pastéis de nata.
 
 == 32 A2
 numeral: Trigésima segunda lição
@@ -573,10 +573,10 @@ dialogue:
   it: Scrivevamo lettere personali. Era l'unico modo.
   pron.it: 'shcrë*vi*amush *car*tash pësu*aish* *è*ra … *u*nica ma*nèi*ra
 - E quanto tempo esperavas pela resposta?
-  it: E quanto tempo aspettavi la risposta?
+  it: E quanto tempo aspettavi la risposta (aspettavi per la risposta)?
   pron.it:  'shpë*ra*vash *pé*la rrësh*pòsh*ta
 - Às vezes duas semanas. Mas eu ficava contente com cada carta.
-  it: A volte due settimane. Ma io ero contenta di ogni lettera.
+  it: A volte due settimane. Ma io ero contenta di ogni lettera (restavo contenta con ogni lettera).
   pron.it: … *vé*zësh … fi*ca*va coⁿ*teⁿ*të … *ca*da *car*ta
 - Duas semanas? E não havia outra forma?
   it: Due settimane? E non c'era un altro modo?
@@ -588,7 +588,7 @@ dialogue:
   it: E se la risposta era «no»?
   pron.it:  *è*ra nauⁿ
 - Escrevia outra vez. Ao irmão.
-  it: Scrivevo di nuovo. Al fratello.
+  it: Scrivevo di nuovo (un'altra volta). Al fratello.
   pron.it: shcrë*vi*a … vésh … ir*mauⁿ*
 - Ao irmão? E o avô?
   it: Al fratello? E il nonno?
@@ -624,16 +624,16 @@ ex1:
   it: Mia nonna era giovane.
 
 ex2:
-- Não [havia] telemóveis.
-  it: Non c'erano cellulari.
-- Escrevíamos [cartas].
-  it: Scrivevamo lettere.
-- [Escrevia] outra vez.
-  it: Scrivevo di nuovo.
-- Quanto tempo [esperavas] pela resposta?
-  it: Quanto tempo aspettavi la risposta?
-- O avô [era] o irmão.
-  it: Il nonno era il fratello.
+- Não [havia] pressa.
+  it: Non c'era fretta.
+- Escrevíamos [cartas] ao meu irmão.
+  it: Scrivevamo lettere a mio fratello.
+- [Escrevia] à minha avó.
+  it: Scrivevo a mia nonna.
+- Quanto tempo [esperavas] pelo avô?
+  it: Quanto tempo aspettavi il nonno?
+- O meu avô [era] muito novo.
+  it: Mio nonno era molto giovane.
 
 == 33 A2
 numeral: Trigésima terceira lição
@@ -648,7 +648,7 @@ dialogue:
   it: Allora, cosa è successo? Ha dei problemi?
   pron.it: … acoⁿ't*séu* …
 - Eu estava a tomar banho quando ouvi um barulho muito alto.
-  it: Stavo facendo la doccia quando ho sentito un rumore molto forte.
+  it: Stavo facendo la doccia (stavo a prendere bagno) quando ho sentito un rumore molto forte (molto alto).
   pron.it: … tu*mar* … o*vi* …
 - Que barulho foi esse?
   it: Che rumore è stato?
@@ -659,13 +659,13 @@ dialogue:
   it: E lei cosa ha fatto per prima cosa?
   pron.it: … fésh pri*mèi*ru
 - Saí da casa de banho e fui à cozinha, com muita pressa.
-  it: Sono uscito dal bagno e sono andato in cucina, di corsa (letteralmente: con molta fretta).
+  it: Sono uscito dal bagno e sono andato in cucina, di corsa (letteralmente: dalla casa di bagno, con molta fretta).
   pron.it: sa*i* …
 - E o que viu nessa altura?
-  it: E cosa ha visto in quel momento?
+  it: E cosa ha visto in quel momento (in quell'altezza)?
   pron.it: … viu *nè*sa al*tu*ra
 - Água a cair do teto. Vinha do vizinho de cima.
-  it: Acqua che cadeva dal soffitto. Veniva dal vicino di sopra.
+  it: Acqua che cadeva dal soffitto (acqua a cadere dal tetto). Veniva dal vicino di sopra.
   pron.it:  ca*ir* … *tè*tu …
 - E o vizinho?
   it: E il vicino?
@@ -699,14 +699,14 @@ ex1:
   it: Lui stava cantando in bagno.
 
 ex2:
-- Eu [estava] a tomar banho.
-  it: Stavo facendo la doccia.
-- Ouvi um [barulho].
-  it: Ho sentito un rumore.
-- Água a [cair] do teto.
-  it: Acqua che cadeva dal soffitto.
-- Saí da casa de [banho].
-  it: Sono uscito dal bagno.
+- Eu [estava] a cantar quando saí.
+  it: Stavo cantando quando sono uscito.
+- Ouvi um [barulho] na cozinha.
+  it: Ho sentito un rumore in cucina.
+- Vinha água a [cair] da janela.
+  it: Veniva giù acqua dalla finestra.
+- Saí da [cozinha] e fui para a casa de banho.
+  it: Sono uscito dalla cucina e sono andato in bagno.
 - Ele [estava] a cantar.
   it: Lui stava cantando.
 
@@ -720,10 +720,10 @@ voices: f m f m f m f m f m
 
 dialogue:
 - Falta muito para o miradouro? Já estou cansada.
-  it: Manca molto al belvedere? Sono già stanca.
+  it: Manca molto al belvedere (manca molto per il belvedere)? Sono già stanca.
   pron.it: *fal*ta … mira*dó*ru … caⁿ*sa*da
 - Só mais duzentos degraus. Depois a rua é plana.
-  it: Solo altri duecento gradini. Poi la strada è piatta.
+  it: Solo altri duecento gradini (solo più duecento). Poi la strada è piatta.
   pron.it: … dë*graush* … *pla*na
 - Duzentos! É demasiado para mim, com este calor.
   it: Duecento! È troppo per me, con questo caldo.
@@ -732,9 +732,9 @@ dialogue:
   it: Lisbona ha sette colline, signora. È una città difficile.
   pron.it: … *sè*të cu*li*nash … si*da*dë di*fi*sil
 - Pelo menos a vista vale a pena, não é?
-  it: Almeno il panorama vale la pena, no?
+  it: Almeno (per il meno) il panorama vale la pena, no?
 - Vale muito. Lá em cima, o rio parece apenas uma linha azul.
-  it: Vale molto. Lassù il fiume sembra solo una linea azzurra.
+  it: Vale molto. Lassù (là in cima) il fiume sembra solo una linea azzurra.
   pron.it: … pa*rè*së a*pé*naz … *li*gna …
 - E não há elevador, nem autocarro?
   it: E non c'è un ascensore, né un autobus?
@@ -742,7 +742,7 @@ dialogue:
 - Há três ou quatro. Mas não aqui.
   it: Ce ne sono tre o quattro. Ma non qui.
 - Então como é que os velhos sobem?
-  it: E allora come fanno i vecchi a salire?
+  it: E allora come fanno i vecchi a salire (come è che i vecchi salgono)?
   pron.it:  *vè*gliush *sò*beiⁿ
 - Devagar. E param nas tascas.
   it: Piano, piano. E si fermano nelle osterie.
@@ -768,8 +768,8 @@ aside.it:
 Un terzo del corso è fatto. Il prossimo ripasso ti aiuterà a mettere in ordine quello che hai visto finora.
 
 ex1:
-- Falta muito para o castelo.
-  it: Manca molto al castello.
+- Faltam duzentos degraus para o castelo.
+  it: Mancano duecento gradini al castello.
 - Ainda falta muito.
   it: Manca ancora molto.
 - Esta rua é estreita.
@@ -780,16 +780,16 @@ ex1:
   it: C'è un'osteria vicino a casa.
 
 ex2:
-- [Falta] muito para a estação?
-  it: Manca molto alla stazione?
-- Só mais [duzentos] degraus.
-  it: Solo altri duecento gradini.
-- É [demasiado] para mim.
-  it: È troppo per me.
-- Lisboa tem sete [colinas].
-  it: Lisbona ha sette colline.
-- Os velhos [param] nas tascas.
-  it: Gli anziani si fermano nelle osterie.
+- Ainda [falta] muito para a estação?
+  it: Manca ancora molto alla stazione?
+- Só mais [três] euros.
+  it: Solo altri tre euro.
+- O vinho é [demasiado] caro.
+  it: Il vino è troppo caro.
+- Lisboa tem [elétricos] amarelos.
+  it: Lisbona ha tram gialli.
+- Os velhos [sobem] devagar.
+  it: I vecchi salgono piano.
 
 == 35 A2
 kind: revision
@@ -803,16 +803,16 @@ dialogue:
   it: Scusi, ha visto una borsa azzurra?
   refs: 23 31
 - Uma mala azul? Quando é que chegou?
-  it: Una borsa azzurra? Quando è arrivato?
+  it: Una borsa azzurra? Quando è arrivato (quando è che arrivò)?
   refs: 13 23
 - Às quatro. Estava nevoeiro.
-  it: Alle quattro. C'era nebbia.
+  it: Alle quattro. C'era nebbia (stava nebbia).
   refs: 13 31
 - E onde estava?
   it: E dov'era?
   refs: 4 30
 - Ali, ao pé da janela.
-  it: Lì, accanto alla finestra.
+  it: Lì, accanto alla finestra (al piede della finestra).
   refs: 4 29
 - Já procurou debaixo da mesa?
   it: Ha già cercato sotto il tavolo?
@@ -824,7 +824,7 @@ dialogue:
   it: Allora cerchi di nuovo, con calma.
   refs: 29 32 34
 - Procurei em todo o lado. Não está em lado nenhum!
-  it: Ho cercato dappertutto. Non è da nessuna parte!
+  it: Ho cercato dappertutto (in tutto il lato). Non è da nessuna parte (in nessun lato)!
   refs: 29 30
 - E quando chegou, vinha com ela?
   it: E quando è arrivato, l'aveva con sé (veniva con lei)?
@@ -923,7 +923,7 @@ dialogue:
   it: Hai già mandato l'email al cliente che ha chiesto il prezzo?
   pron.it: … maⁿ*dash*të … ima*il* … cli*eⁿ*të … pë*di*u … *pré*su
 - Ainda não. Vou mandá-lo depois do almoço.
-  it: Non ancora. Lo mando dopo pranzo.
+  it: Non ancora. Lo mando dopo pranzo (vado a mandarlo dopo pranzo).
   pron.it: … maⁿ*da*-lu …
 - Já ligaste ao fornecedor?
   it: Hai già chiamato il fornitore?
@@ -947,7 +947,7 @@ dialogue:
   it: D'accordo. La riunione inizia alle tre, quindi abbiamo poco tempo.
   pron.it: … cu*mè*sa … *i*su *té*mush …
 - Tens razão. Vou tratar disso já.
-  it: Hai ragione. Me ne occupo subito.
+  it: Hai ragione. Me ne occupo subito (vado a occuparmi di questo già).
   pron.it: … tra*tar* *di*su …
 - E os pastéis para a reunião? Já os compraste?
   it: E i pasticcini per la riunione? Li hai già comprati?
@@ -956,7 +956,7 @@ dialogue:
   it: Sì. Ho comprato una dozzina alle otto, nella pasticceria all'angolo.
   pron.it: … *du*zia … pash'tla*ri*a … 'sh*chi*na
 - Ainda bem! Então onde estão?
-  it: Meno male! Allora dove sono?
+  it: Meno male (ancora bene)! Allora dove sono?
 - Pois... acabei de os comer.
   it: Beh... ho appena finito di mangiarli.
   pron.it: poish … cu*mér*
@@ -996,8 +996,8 @@ ex2:
   it: La riunione è alle tre.
 - Os pastéis estão [em] cima da mesa.
   it: I pasticcini sono sopra il tavolo.
-- [Ainda] não.
-  it: Non ancora.
+- [Ainda] não fiz a apresentação.
+  it: Non ho ancora fatto la presentazione.
 
 == 37 A2
 numeral: Trigésima sétima lição
@@ -1009,7 +1009,7 @@ voices: m f m f m f m f m f m f
 
 dialogue:
 - Lisboa é maior do que o Porto, com muito mais gente e mais coisas para fazer.
-  it: Lisbona è più grande di Porto, con molta più gente e più cose da fare.
+  it: Lisbona è più grande di Porto, con molta più gente e più cose da fare (maggiore che il Porto).
   pron.it: … mai*òr* … *jeⁿ*të …
 - Mas o Porto é mais bonito, com as ruas velhas junto ao rio.
   it: Ma Porto è più bello, con le strade vecchie vicino al fiume.
@@ -1018,10 +1018,10 @@ dialogue:
   it: Lisbona ha più sole.
   pron.it: … sòl
 - O Porto tem melhor comida. A francesinha!
-  it: Porto ha il cibo migliore. La francesinha!
+  it: Porto ha il cibo migliore (il Porto ha migliore cibo). La francesinha!
   pron.it: … cu*mi*da … fraⁿ's*zi*gna
 - Lisboa tem o Tejo, mais largo do que o Douro.
-  it: Lisbona ha il Tago, più largo del Douro.
+  it: Lisbona ha il Tago, più largo del Douro (più largo che il Douro).
   pron.it: … *té*ju … *lar*gu … *dó*ru
 - O Douro tem o vinho do Porto.
   it: Il Douro ha il vino di Porto.
@@ -1038,7 +1038,7 @@ dialogue:
   it: Per te, forse. Per me, quel che conta è il cibo.
   pron.it: … tal*vésh* … *coⁿ*ta …
 - Então porque é que vives em Lisboa, se gostas tanto do Porto?
-  it: Allora perché vivi a Lisbona, se ti piace tanto Porto?
+  it: Allora perché vivi a Lisbona, se ti piace tanto Porto (perché è che vivi a Lisbona, se gradisci tanto del Porto)?
   pron.it: … *vi*vëz …
 - Para poder dizer todos os dias que o Porto é melhor.
   it: Per poter dire ogni giorno che Porto è migliore.
@@ -1072,16 +1072,16 @@ ex1:
   it: Il Tago è largo, e anche il Douro.
 
 ex2:
-- Lisboa é [maior] do que o Porto.
-  it: Lisbona è più grande di Porto.
+- O castelo é [maior] do que a casa.
+  it: Il castello è più grande della casa.
 - O vinho é [melhor] aqui.
   it: Il vino è migliore qui.
-- Lisboa tem [mais] sol.
-  it: Lisbona ha più sole.
+- O Porto tem [mais] vinho.
+  it: Porto ha più vino.
 - O Porto é [mais] bonito do que Lisboa.
   it: Porto è più bello di Lisbona.
-- O Porto deu o [nome] ao país.
-  it: Porto ha dato il nome al paese.
+- O [nome] da cidade é bonito.
+  it: Il nome della città è bello.
 
 == 38 A2
 numeral: Trigésima oitava lição
@@ -1093,10 +1093,10 @@ voices: f m f m f m f m f m f m f m
 
 dialogue:
 - Há quanto tempo moras em Lisboa?
-  it: Da quanto tempo abiti a Lisbona?
+  it: Da quanto tempo abiti a Lisbona (c'è quanto tempo che abiti a Lisbona)?
   pron.it: … *mò*raz …
 - Há cinco anos, e gosto muito da cidade.
-  it: Da cinque anni, e la città mi piace molto.
+  it: Da cinque anni (ci sono cinque anni), e la città mi piace molto.
 - E desde quando falas português?
   it: E da quando parli portoghese?
   pron.it: … *fa*lash …
@@ -1118,7 +1118,7 @@ dialogue:
   it: E al mercato, come facevi la spesa?
   pron.it: … mër*ca*du … fa*zi*az … *coⁿ*prash
 - Apontava para os legumes e para o peixe, e pronto.
-  it: Indicavo le verdure e il pesce, e basta.
+  it: Indicavo le verdure e il pesce, e basta (indicavo verso le verdure e verso il pesce, e pronto).
   pron.it: apoⁿ*ta*va … lë*gu*mëz … *proⁿ*tu
 - E eles percebiam?
   it: E capivano?
@@ -1162,16 +1162,16 @@ ex1:
   it: Parli bene il portoghese?
 
 ex2:
-- Há quanto [tempo] moras em Lisboa?
-  it: Da quanto tempo abiti a Lisbona?
-- Há cinco anos. Antes [falava] italiano.
-  it: Da cinque anni. Prima parlavo italiano.
-- Eles [percebiam] tudo.
-  it: Capivano tutto.
-- E desde [quando] falas português?
-  it: E da quando parli portoghese?
-- Sim. Devagar e com as [mãos].
-  it: Sì. Piano e con le mani.
+- Há quanto [tempo] moras no Porto?
+  it: Da quanto tempo abiti a Porto?
+- Antes [falava] com as mãos.
+  it: Prima parlavo con le mani.
+- Os vizinhos [percebiam] as piadas.
+  it: I vicini capivano le battute.
+- Desde [quando] moras aqui?
+  it: Da quando abiti qui?
+- Aponto para o peixe com as [mãos].
+  it: Indico il pesce con le mani.
 
 == 39 A2
 numeral: Trigésima nona lição
@@ -1183,7 +1183,7 @@ voices: m f m f m f m f m f m f
 
 dialogue:
 - Achas que hoje vêm ondas grandes à Nazaré, com este vento?
-  it: Credi che oggi arrivino onde grandi a Nazaré, con questo vento?
+  it: Credi che oggi arrivino onde grandi a Nazaré, con questo vento (pensi che oggi vengono onde grandi alla Nazaré)?
   pron.it: *a*sciash … veiⁿ *oⁿ*dash *graⁿ*dëz … naza*rè* … *veⁿ*tu
 - Dizem que vêm ondas de vinte metros, segundo a previsão.
   it: Dicono che arrivano onde di venti metri, secondo le previsioni.
@@ -1195,10 +1195,10 @@ dialogue:
   it: Più o meno.
   pron.it: … *mé*nush
 - Realmente? Então a Nazaré vai estar cheia de gente.
-  it: Davvero? Allora Nazaré sarà piena di gente.
+  it: Davvero? Allora Nazaré sarà piena di gente (la Nazaré va a essere piena di gente).
   pron.it: rrial*meⁿ*të … 'sh*tar* …
 - Pois vai. Os surfistas já lá estão.
-  it: Sì, lo sarà. I surfisti sono già lì.
+  it: Sì, lo sarà (già va). I surfisti sono già lì.
   pron.it: … sur*fish*tash …
 - E tu vens surfar, ou só ver?
   it: E tu vieni a fare surf, o solo a guardare?
@@ -1210,7 +1210,7 @@ dialogue:
   it: E non hai paura?
   pron.it: … *mé*du
 - Medo? Acho que não. Surfei muitas vezes no verão, e nunca aconteceu nada.
-  it: Paura? Credo di no. Ho fatto surf tante volte d'estate, e non è mai successo niente.
+  it: Paura? Credo di no (trovo che no). Ho fatto surf tante volte d'estate, e non è mai successo niente.
   pron.it: … *a*sciu … sur*fèi* *muiⁿ*tash … vë*rauⁿ* …
 - Então onde é que vais entrar na água?
   it: Allora dove entri in acqua?
@@ -1236,28 +1236,28 @@ culture.it:
 Nazaré, sulla costa a nord di Lisbona, ha onde grandi d'inverno, perché un profondo canyon sottomarino le fa salire. Qui i surfisti hanno cavalcato onde di oltre venti metri, e Nazaré è una delle spiagge più famose tra i surfisti.
 
 ex1:
-- Achas que vêm ondas hoje?
-  it: Credi che oggi arrivino onde?
+- Achas que vêm amigos à praia?
+  it: Credi che vengano amici in spiaggia?
 - Dizem que vêm pessoas de Lisboa.
   it: Dicono che vengono persone da Lisbona.
-- Trouxe a prancha, e tu?
-  it: Ho portato la tavola, e tu?
+- Trouxe o telemóvel, e tu?
+  it: Ho portato il cellulare, e tu?
 - Não tenho medo das ondas grandes.
   it: Non ho paura delle onde grandi.
 - Venho amanhã com o meu irmão.
   it: Vengo domani con mio fratello.
 
 ex2:
-- Achas que hoje [vêm] ondas grandes?
-  it: Credi che oggi arrivino onde grandi?
-- Dizem que vêm ondas de [vinte] metros.
-  it: Dicono che arrivano onde di venti metri.
-- E tu [vens] surfar?
-  it: E tu vieni a fare surf?
-- E não [tens] medo?
-  it: E non hai paura?
-- Lá as ondas são de [meio] metro.
-  it: Lì le onde sono di mezzo metro.
+- Dizem que [vêm] muitos turistas.
+  it: Dicono che vengono molti turisti.
+- A prancha tem [dois] metros.
+  it: La tavola è lunga due metri.
+- Tu [vens] comigo à praia?
+  it: Vieni con me in spiaggia?
+- Tu [tens] medo das ondas?
+  it: Hai paura delle onde?
+- Trouxe [meio] bolo.
+  it: Ho portato mezza torta.
 
 == 40 A2
 numeral: Quadragésima lição
@@ -1269,10 +1269,10 @@ voices: f m f m f m f m f m f m f m
 
 dialogue:
 - Então, como tens andado?
-  it: Allora, come te la passi?
+  it: Allora, come te la passi (come hai camminato)?
   pron.it: … zaⁿ*da*du
 - Mal. Tenho dormido pouco, e acordo cansado.
-  it: Male. Ultimamente dormo poco, e mi sveglio stanco.
+  it: Male. Ultimamente dormo poco (ho dormito poco), e mi sveglio stanco.
   pron.it: mal … dur*mi*du … a*cór*du …
 - Porquê? Tens trabalhado muito ultimamente?
   it: Perché? Lavori molto, ultimamente?
@@ -1289,7 +1289,7 @@ dialogue:
   it: E mangi bene, almeno?
   pron.it: … cu*mi*du …
 - Tenho comido pizza todos os dias.
-  it: Mangio pizza tutti i giorni.
+  it: Mangio pizza tutti i giorni (ho mangiato pizza tutti i giorni).
   pron.it: … *pit*sa …
 - E desporto? Tens feito desporto?
   it: E sport? Fai dello sport?
@@ -1298,7 +1298,7 @@ dialogue:
   it: Guardo un sacco di sport. In tv, tutte le sere.
   pron.it: … *noi*tësh
 - Pá, tens de mudar de vida, a sério.
-  it: Dai, devi cambiare vita, sul serio.
+  it: Dai, devi cambiare vita (hai da cambiare vita), sul serio.
   pron.it: … *vi*da … *sè*riu
 - Eu sei. Tenho pensado muito nisso, juro.
   it: Lo so. Ci penso parecchio (ho pensato molto a questo), lo giuro.
@@ -1338,16 +1338,16 @@ ex1:
   it: Penso a te.
 
 ex2:
-- Como tens [andado]?
-  it: Come te la passi?
-- Tenho [dormido] pouco.
-  it: Ultimamente dormo poco.
-- Tenho [trabalhado] de noite.
-  it: Lavoro di notte.
-- Tenho comido pizza todos os [dias].
-  it: Mangio pizza tutti i giorni.
-- Tens de [mudar] de vida.
-  it: Devi cambiare vita.
+- Tens [andado] bem?
+  it: Te la passi bene?
+- Tenho [comido] pouco pão.
+  it: Mangio poco pane.
+- Tenho [trabalhado] muito em casa.
+  it: Lavoro molto in casa.
+- Tenho visto desporto todas as [noites].
+  it: Guardo sport tutte le sere.
+- Tens de [dormir] mais.
+  it: Devi dormire di più.
 
 == 41 A2
 numeral: Quadragésima primeira lição
@@ -1359,13 +1359,13 @@ voices: m f m f m f m f m f m f m f
 
 dialogue:
 - Vou estar fora uma semana. Rega as plantas da varanda.
-  it: Starò fuori una settimana. Annaffia le piante del balcone.
+  it: Starò fuori una settimana (vado a stare fuori una settimana). Annaffia le piante del balcone.
   pron.it: … *rrè*ga … *plaⁿ*tash … va*raⁿ*da
 - Está bem, não há problema.
   it: Va bene, nessun problema.
   pron.it: … pru*blé*ma
 - Dá comida ao gato. Duas vezes por dia, de manhã e à noite.
-  it: Dai da mangiare al gatto. Due volte al giorno, la mattina e la sera.
+  it: Dai da mangiare al gatto (dà cibo al gatto). Due volte al giorno, la mattina e la sera.
   pron.it: da … *ga*tu …
 - Está bem, não precisas de repetir.
   it: Va bene, non serve ripetere.
@@ -1385,7 +1385,7 @@ dialogue:
   it: E non dimenticarti di pagare l'affitto.
   pron.it: … 'sh*ché*sash … pa*gar* … *rreⁿ*da
 - Não me esqueço. Mais alguma coisa?
-  it: Non me ne dimentico. Qualcos'altro?
+  it: Non me ne dimentico (non mi dimentico). Qualcos'altro?
   pron.it: … 'sh*ché*su …
 - Deixo-te a chave e a lista na cozinha.
   it: Ti lascio la chiave e la lista in cucina.
@@ -1394,7 +1394,7 @@ dialogue:
   it: Va bene, la leggo prima di uscire.
   pron.it: *sèr*tu *lèi*u-a …
 - Sim. Vais ter saudades minhas.
-  it: Sì. Mi sentirai la mancanza.
+  it: Sì. Mi sentirai la mancanza (andrai ad avere nostalgia mia).
   pron.it: … tér sau*da*dësh …
 - Uma semana? Vou tentar.
   it: Una settimana? Ci proverò.
@@ -1418,8 +1418,8 @@ Saudade è una delle parole più tipiche del portoghese: indica una nostalgia do
 ex1:
 - Não te esqueças do telemóvel.
   it: Non dimenticarti il cellulare.
-- Rega as plantas, por favor.
-  it: Annaffia le piante, per favore.
+- Rega a planta da cozinha, por favor.
+  it: Annaffia la pianta della cucina, per favore.
 - Dá-me o queijo, por favor.
   it: Dammi il formaggio, per favore.
 - Tens de pagar a renda hoje.
@@ -1428,16 +1428,16 @@ ex1:
   it: Non mangiare tutto!
 
 ex2:
-- [Rega] as plantas.
-  it: Annaffia le piante.
-- Não [comas] o meu queijo.
-  it: Non mangiare il mio formaggio.
-- Não te [esqueças] de pagar a renda.
-  it: Non dimenticarti di pagare l'affitto.
-- Vais ter [saudades] minhas.
-  it: Mi sentirai la mancanza.
-- Dá comida ao [gato].
-  it: Dai da mangiare al gatto.
+- [Dá] o queijo ao gato.
+  it: Da' il formaggio al gatto.
+- Não [comas] o meu pão.
+  it: Non mangiare il mio pane.
+- Não te [esqueças] da chave.
+  it: Non dimenticarti la chiave.
+- Vou ter [saudades] tuas.
+  it: Avrò nostalgia di te.
+- Deixo a lista na [cozinha].
+  it: Lascio la lista in cucina.
 
 == 42 A2
 kind: revision
@@ -1454,10 +1454,10 @@ dialogue:
   it: Non ancora. Questa macchinetta fa molto rumore.
   refs: 9 29 36
 - E o fim de semana? Foste a algum lado?
-  it: E il fine settimana? Sei andato da qualche parte?
+  it: E il fine settimana? Sei andato da qualche parte (a qualche lato)?
   refs: 11 30 31
 - Fui à praia.
-  it: Sono andato al mare.
+  it: Sono andato al mare (sono andato alla spiaggia).
   refs: 4 8 31
 - Eu fui à Nazaré, a surfar.
   it: Io sono andato a Nazaré a fare surf.
@@ -1469,7 +1469,7 @@ dialogue:
   it: No, non ho paura. Ho cavalcato onde alte venti metri.
   refs: 24 39
 - Vinte metros? Não acredito.
-  it: Venti metri? Non ci credo.
+  it: Venti metri? Non ci credo (non credo).
   refs: 39
 - Vinte metros, quase um prédio de sete andares.
   it: Venti metri, quasi un palazzo di sette piani.
@@ -1487,7 +1487,7 @@ dialogue:
   it: Lì non ci sono onde grandi.
   refs: 10 39
 - Pois não. Vi-te lá, e as tuas ondas de vinte metros eram de meio metro.
-  it: Infatti no. Ti ho visto lì, e le tue onde di venti metri erano di mezzo metro.
+  it: Infatti no (già no). Ti ho visto lì, e le tue onde di venti metri erano di mezzo metro.
   refs: 11 16 32 33 39
 
 notes.it:
@@ -1567,13 +1567,13 @@ voices: f m f m f m f m f m f m f
 
 dialogue:
 - Quando chegares a Coimbra, liga-me logo, está bem?
-  it: Quando arriverai a Coimbra, chiamami subito, va bene? (sta bene?)
+  it: Quando arriverai (quando arrivi) a Coimbra, chiamami subito, va bene? (sta bene?)
   pron.it: … scë*ga*rëz … cu*iⁿ*bra *li*ga-më *lò*gu …
 - Sim, mãe, pode deixar.
   it: Sì, mamma, lascia pure (può lasciare).
   pron.it: … dèi*sciar*
 - Se tiveres fome, há sopa na mala para a viagem.
-  it: Se avrai fame, c'è della zuppa nella valigia per il viaggio.
+  it: Se avrai fame (se hai fame), c'è della zuppa nella valigia per il viaggio.
   pron.it: … ti*vé*rësh …
 - Sopa? Na mala? Que ideia! E se entornar?
   it: Zuppa? Nella valigia? Che idea! E se si rovescia?
@@ -1582,7 +1582,7 @@ dialogue:
   it: In un barattolo. E se avrai bisogno di soldi, dimmelo senza vergogna, ti aiuto io.
   pron.it: nuⁿ *frash*cu … prësi*za*rësh … di*gnèi*ru … vër*gó*gna … a*ju*du-të
 - Digo, prometo.
-  it: Lo dirò, promesso.
+  it: Lo dirò, promesso (dico, prometto).
   pron.it: *di*gu …
 - Quando vires a residência, manda fotografias do quarto e da cidade.
   it: Quando vedrai il collegio, manda delle foto della stanza e della città.
@@ -1591,7 +1591,7 @@ dialogue:
   it: Certo, te le mando, mamma.
   pron.it: *maⁿ*du …
 - E se fores a uma festa, não bebas muito, é importante.
-  it: E se andrai a una festa, non bere troppo, è importante.
+  it: E se andrai (se vai) a una festa, non bere troppo, è importante.
   pron.it: … *fó*rëz … *fèsh*ta … *bé*bash …
 - Mãe, vou para Coimbra estudar e levo tudo o que preciso.
   it: Mamma, vado a Coimbra a studiare (vado a Coimbra studiare) e porto con me tutto ciò che mi serve.
@@ -1625,26 +1625,26 @@ Coimbra è una delle università più antiche d'Europa: fondata nel 1290, fu per
 ex1:
 - Quando chegares, liga-me.
   it: Quando arriverai, chiamami.
-- Se tiveres fome, há sopa.
-  it: Se avrai fame, c'è la zuppa.
+- Se tiveres fome, come o pão.
+  it: Se avrai fame, mangia il pane.
 - Não te esqueças de ligar!
   it: Non dimenticarti di chiamare!
 - Quando vires o pai, diz-lhe que venho.
   it: Quando vedrai tuo padre, digli che arrivo.
-- Não bebas muito vinho.
-  it: Non bere troppo vino.
+- Não comas muito pão, por favor.
+  it: Non mangiare troppo pane, per favore.
 
 ex2:
-- Quando [chegares] a Coimbra, liga-me.
-  it: Quando arriverai a Coimbra, chiamami.
-- Se tiveres [fome], há sopa na mala.
-  it: Se avrai fame, c'è della zuppa nella valigia.
-- Quando [vires] a residência, manda fotografias.
-  it: Quando vedrai il collegio, manda delle foto.
-- E se [fores] a uma festa, não bebas muito.
-  it: E se andrai a una festa, non bere troppo.
-- Eu também [fui] estudar para Coimbra.
-  it: Anch'io sono andata a Coimbra a studiare.
+- Quando [chegares] a casa, liga-me.
+  it: Quando arriverai a casa, chiamami.
+- Se [tiveres] tempo, liga-me.
+  it: Se avrai tempo, chiamami.
+- Quando [vires] o gato, dá-lhe comida.
+  it: Quando vedrai il gatto, dagli da mangiare.
+- Se [fores] à praia, liga-me.
+  it: Se andrai in spiaggia, chiamami.
+- Eu [fui] ao Porto no domingo.
+  it: Sono andato a Porto domenica.
 
 == 44 A2
 numeral: Quadragésima quarta lição
@@ -1662,13 +1662,13 @@ dialogue:
   it: Adoro il baccalà alla Brás, soprattutto con tante uova.
   pron.it: a*dò*ru … subrë*tu*du …
 - Talvez esteja um pouco salgado, eu usei mais sal do que precisava.
-  it: Forse è un po' salato, ho usato più sale di quanto servisse.
+  it: Forse è un po' salato, ho usato più sale di quanto servisse (più sale che ciò di cui avevo bisogno).
   pron.it: … 'sh*té*ja … sal*ga*du … u*zèi* … sal … prësi*za*va
 - Não faz mal. Eu gosto bastante de coisas salgadas.
   it: Non fa niente. A me piacciono molto le cose salate.
   pron.it: … bash*taⁿ*të … sal*ga*dash
 - Quero que proves com azeitonas e um bocado de pão.
-  it: Voglio che tu lo assaggi con le olive e un po' di pane (voglio che assaggi).
+  it: Voglio che tu lo assaggi con le olive e un po' di pane (voglio che assaggi con le olive e un boccone di pane).
   pron.it: … *pró*vësh … azèi*tó*naz … bu*ca*du …
 - Hum... muito bom, e as batatas estão crocantes.
   it: Mmm... molto buono, e le patate sono croccanti.
@@ -1680,12 +1680,12 @@ dialogue:
   it: Mi piace davvero. È ottimo (sta ottimo), e le olive si abbinano molto bene.
   pron.it: … coⁿ*bi*nauⁿ …
 - Ainda bem, era importante para mim.
-  it: Meno male, per me era importante.
+  it: Meno male (ancora bene), per me era importante.
 - Porquê 'ainda bem'?
   it: Perché "meno male"?
   pron.it: … beiⁿ
 - Porque fiz bacalhau para a semana toda.
-  it: Perché ho fatto il baccalà per tutta la settimana.
+  it: Perché ho fatto il baccalà per tutta la settimana (per la settimana tutta).
   pron.it: … fish … *tó*da
 
 sounds.it:
@@ -1709,24 +1709,24 @@ ex1:
   it: Voglio che tu assaggi il baccalà.
 - Não faz mal, está bom.
   it: Non fa niente, è buono.
-- Espero que gostes da sopa.
-  it: Spero che ti piaccia la zuppa.
+- Espero que comas o pão.
+  it: Spero che tu mangi il pane.
 - Gosto mesmo do vinho.
   it: Mi piace davvero il vino.
 - Ainda bem que fizeste sopa.
   it: Meno male che hai fatto la zuppa.
 
 ex2:
-- Espero que [gostes] de bacalhau à Brás.
-  it: Spero che ti piaccia il baccalà alla Brás.
-- Quero que [proves] com azeitonas.
-  it: Voglio che tu lo assaggi con le olive.
-- Quero que [sejas] sincero.
-  it: Voglio che tu sia sincero.
-- Gostas [mesmo]?
-  it: Ti piace davvero?
-- Porque [fiz] bacalhau para a semana toda.
-  it: Perché ho fatto il baccalà per tutta la settimana.
+- Espero que [gostes] do vinho.
+  it: Spero che ti piaccia il vino.
+- Quero que [comas] a sopa.
+  it: Voglio che tu mangi la zuppa.
+- Espero que o bacalhau [seja] bom.
+  it: Spero che il baccalà sia buono.
+- Gosto [mesmo] de azeitonas.
+  it: Mi piacciono davvero le olive.
+- Hoje [fiz] sopa.
+  it: Oggi ho fatto la zuppa.
 
 == 45 A2
 numeral: Quadragésima quinta lição
@@ -1738,7 +1738,7 @@ voices: m f m f m f m f m f m f m f
 
 dialogue:
 - Lês o horóscopo ao pequeno-almoço?
-  it: Leggi l'oroscopo a colazione?
+  it: Leggi l'oroscopo a colazione (al piccolo-pranzo)?
   pron.it: léz … u*ròsh*cupu …
 - Todos os domingos. Qual é o teu signo, então?
   it: Ogni domenica. Qual è il tuo segno, allora?
@@ -1747,16 +1747,16 @@ dialogue:
   it: Ariete, da sempre.
   pron.it: car*nèi*ru …
 - Lá diz: "Carneiro: 'Esta semana terá uma surpresa no trabalho.'"
-  it: Lì c'è scritto: "Ariete: 'Questa settimana avrà una sorpresa al lavoro.'"
+  it: Lì c'è scritto (lì dice): "Ariete: 'Questa settimana avrà una sorpresa al lavoro.'"
   pron.it: … të*ra* … sur*pré*za …
 - Boa! E o amor? Também vem no horóscopo?
-  it: Bene! E l'amore? Anche questo è nell'oroscopo?
+  it: Bene (buona)! E l'amore? Anche questo è nell'oroscopo?
   pron.it: … a*mór* … veiⁿ …
 - Depois lê: "No amor, conhecerá uma pessoa especial."
   it: Poi legge: "In amore incontrerà una persona speciale."
   pron.it: … lé … cu'gnsë*ra* … 'shpësi*al*
 - E o dinheiro? Vou receber alguma coisa?
-  it: E i soldi? Riceverò qualcosa?
+  it: E i soldi? Riceverò qualcosa (vado a ricevere qualche cosa)?
   pron.it: … rrë's*bér* …
 - E lê também: "Receberá dinheiro de alguém da família."
   it: E legge anche: "Riceverà soldi da qualcuno di famiglia."
@@ -1807,16 +1807,16 @@ ex1:
   it: Questa settimana lavorerò molto.
 
 ex2:
-- Esta semana [terá] uma surpresa no trabalho.
-  it: Questa settimana avrà una sorpresa al lavoro.
-- No amor, [conhecerá] uma pessoa especial.
-  it: In amore incontrerà una persona speciale.
-- [Receberá] dinheiro de alguém da família.
-  it: Riceverà soldi da qualcuno di famiglia.
-- Esta semana [perderá] a carteira.
-  it: Questa settimana perderà il portafoglio.
-- Eu [perdi] a carteira na quarta-feira.
-  it: Ho perso il portafoglio mercoledì.
+- Amanhã [terá] uma surpresa.
+  it: Domani avrà una sorpresa.
+- No trabalho, [conhecerá] um amigo.
+  it: Al lavoro conoscerà un amico.
+- [Receberá] fotografias da família.
+  it: Riceverà foto dalla famiglia.
+- Amanhã [perderá] a chave.
+  it: Domani perderà la chiave.
+- Eu [perdi] o telemóvel no domingo.
+  it: Ho perso il cellulare domenica.
 
 == 46 A2
 numeral: Quadragésima sexta lição
@@ -1831,12 +1831,12 @@ dialogue:
   it: Domani andiamo al fado? Ho molta voglia di andare.
   pron.it: … voⁿ*ta*dë …
 - É melhor irmos cedo para a casa de fados, que enche depressa.
-  it: Meglio andare presto alla casa di fado, che si riempie in fretta.
+  it: Meglio andare presto alla casa di fado (è meglio andare-noi presto), che si riempie in fretta.
   pron.it: … *ir*mush *sé*du … *fa*dush … *eⁿ*scë …
 - Porquê?
   it: Perché?
 - Para termos mesa. Às dez já não há lugar, nem em pé.
-  it: Per avere un tavolo. Alle dieci non c'è più posto, nemmeno in piedi.
+  it: Per avere un tavolo (per avere-noi tavolo). Alle dieci non c'è più posto, nemmeno in piedi.
   pron.it: … *tér*mush …
 - E é preciso reservar, ou basta aparecer?
   it: E bisogna prenotare, o basta presentarsi?
@@ -1848,13 +1848,13 @@ dialogue:
   it: E durante il fado possiamo parlare con gli amici?
   pron.it: … du*raⁿ*të … pu*dé*mush fa*lar* …
 - Nem pensar! Quando cantam, todos ficam calados, tanto os turistas como os outros.
-  it: Neanche per sogno! Quando cantano, tutti restano zitti, tanto i turisti quanto gli altri.
+  it: Neanche per sogno (nemmeno pensare)! Quando cantano, tutti restano zitti, tanto i turisti quanto gli altri.
   pron.it: … peⁿ*sar* … *caⁿ*tauⁿ … *fi*cauⁿ ca*la*dush …
 - E se quisermos pedir outro vinho, sem fazer barulho?
   it: E se vogliamo ordinare un altro vino, senza fare rumore?
   pron.it: … chi*zér*mush pë*dir* …
 - Esperamos até eles acabarem a canção.
-  it: Aspettiamo che finiscano la canzone.
+  it: Aspettiamo che finiscano la canzone (fino a loro finire la canzone).
   pron.it: 'shpë*ra*muz … zaca*ba*reiⁿ … caⁿ*sauⁿ*
 - E se cantarem a noite toda, sem parar?
   it: E se cantano tutta la notte, senza fermarsi?
@@ -1884,28 +1884,28 @@ aside.it:
 Stai facendo progressi, anche se non ti sembra: ogni lezione lascia qualcosa, anche quando non te ne accorgi.
 
 ex1:
-- É melhor irmos cedo.
-  it: Meglio andare presto.
+- É melhor ficarmos em casa.
+  it: Meglio restare a casa.
 - Quero pedir duas garrafas.
   it: Voglio ordinare due bottiglie.
 - Podemos falar antes de eles cantarem.
   it: Possiamo parlare prima che cantino.
 - Esperamos até ao fim.
   it: Aspettiamo fino alla fine.
-- Nem pensar, é preciso reservar.
-  it: Neanche per sogno, bisogna prenotare.
+- Nem pensar, é preciso pagar.
+  it: Neanche per sogno, bisogna pagare.
 
 ex2:
-- É melhor [irmos] cedo.
-  it: Meglio andare presto.
-- Esperamos até eles [acabarem].
-  it: Aspettiamo che finiscano.
-- E se [quisermos] pedir outro vinho?
-  it: E se vogliamo ordinare un altro vino?
-- [Nem] pensar!
-  it: Neanche per sogno!
-- Então pedimos duas garrafas antes de eles [começarem].
-  it: Allora ordiniamo due bottiglie prima che comincino.
+- É melhor [chegarmos] cedo.
+  it: Meglio arrivare presto.
+- Esperamos até eles [cantarem].
+  it: Aspettiamo che cantino.
+- Se [quisermos], vamos ao fado.
+  it: Se vogliamo, andiamo al fado.
+- [Nem] os amigos falam.
+  it: Nemmeno gli amici parlano.
+- Vamos antes de eles [chegarem].
+  it: Andiamo prima che arrivino.
 
 == 47 A2
 numeral: Quadragésima sétima lição
@@ -1917,12 +1917,12 @@ voices: f m f m f m f m f m f
 
 dialogue:
 - Come mais um bocadinho, filho, que é importante comer bem.
-  it: Mangia ancora un pochino, figlio mio, è importante mangiare bene.
+  it: Mangia ancora un pochino (mangia più un pochino), figlio mio, è importante mangiare bene.
   pron.it: *có*më … buca*di*gnu …
 - Avó, já comi muito, o almoço foi ótimo.
   it: Nonna, ho già mangiato molto, il pranzo è stato ottimo.
 - Só uma sopinha, que é tão boa para a barriga.
-  it: Solo una zuppetta, che fa tanto bene alla pancia.
+  it: Solo una zuppetta, che fa tanto bene alla pancia (che è tanto buona per la pancia).
   pron.it: … su*pi*gna … ba*rri*ga
 - Está bem. Uma sopinha, e depois paro.
   it: Va bene. Una zuppetta, e poi mi fermo.
@@ -1940,10 +1940,10 @@ dialogue:
   it: Nonna, sono pieno, in questo momento non ci sta più niente.
   pron.it: … *scèi*u … *ca*bë …
 - Cheio? Estás tão magrinho! Nem parece que comeste nada.
-  it: Pieno? Sei così magrolino! Non sembra che tu abbia mangiato niente.
+  it: Pieno? Sei così magrolino! Non sembra che tu abbia mangiato niente (nemmeno sembra che hai mangiato niente).
   pron.it: … ma*gri*gnu … cu*mésh*të …
 - Avó, tenho trinta anos e oitenta quilos, já não sou criança.
-  it: Nonna, ho trent'anni e ottanta chili, non sono più un bambino.
+  it: Nonna, ho trent'anni e ottanta chili, non sono più un bambino (già non sono bambino).
   pron.it: … oi*teⁿ*ta *chi*lush … cri*aⁿ*sa
 - Pois. Quando eras miúdo comias o dobro.
   it: Già. Da piccolo mangiavi il doppio.
@@ -1967,10 +1967,10 @@ culture.it:
 Il pranzo della domenica in famiglia, a casa dei nonni, è un'abitudine ancora molto diffusa in Portogallo, con più piatti e spesso un dolce. Nei messaggi tra familiari e amici si chiude spesso con beijinhos, "bacetti": il diminutivo rende il saluto affettuoso.
 
 ex1:
-- Estou cheio, avó, obrigado.
-  it: Sono pieno, nonna, grazie.
-- Quando eras miúdo, comias muito.
-  it: Da piccolo mangiavi molto.
+- Estamos cheios, obrigado.
+  it: Siamo pieni, grazie.
+- Quando eras pequeno, bebias muito sumo.
+  it: Da piccolo bevevi molto succo.
 - Só mais um bocadinho de arroz.
   it: Solo ancora un pochino di riso.
 - Quero um bolo pequenino.
@@ -1979,16 +1979,16 @@ ex1:
   it: Sono sazio? No, ho fame.
 
 ex2:
-- Come mais um [bocadinho], filho.
-  it: Mangia ancora un pochino, figlio mio.
-- Só uma [sopinha].
-  it: Solo una zuppetta.
-- E uma [fatiazinha] de bolo.
-  it: E una fettina di torta.
-- Avó, estou [cheio].
-  it: Nonna, sono pieno.
-- Quando eras miúdo comias o [dobro].
-  it: Da piccolo mangiavi il doppio.
+- Quero só um [bocadinho] de pão.
+  it: Voglio solo un pochino di pane.
+- Só um [pratinho] de arroz.
+  it: Solo un piattino di riso.
+- Uma [sopinha] para a avó.
+  it: Una zuppetta per la nonna.
+- A avó está [cheia], não quer mais.
+  it: La nonna è piena, non vuole più.
+- Eu como o [dobro] do meu irmão.
+  it: Io mangio il doppio di mio fratello.
 
 == 48 A2
 numeral: Quadragésima oitava lição
@@ -2003,21 +2003,21 @@ dialogue:
   it: Questo vestito mi sta bene? Mi sembra che le maniche siano un po' larghe.
   pron.it: … vësh*ti*du … *maⁿ*gash … *lar*gash
 - Fica-te lindamente, parece feito para ti. As mangas estão bem.
-  it: Ti sta benissimo, sembra fatto per te. Le maniche vanno bene.
+  it: Ti sta benissimo (ti sta lindamente), sembra fatto per te. Le maniche vanno bene.
   pron.it: … liⁿda*meⁿ*të …
 - Sabes se há outro tamanho, do mesmo modelo?
   it: Sai se c'è un'altra taglia, dello stesso modello?
   pron.it: … ta*ma*gnu … mu*dé*lu
 - Não sei se há. Pergunta à senhora, que deve saber.
-  it: Non so se ce n'è. Chiedi alla signora, che dovrebbe saperlo.
+  it: Non so se ce n'è (non so se c'è). Chiedi alla signora, che dovrebbe saperlo (che deve sapere).
   pron.it: … për*guⁿ*ta … *dè*vë sa*bér*
 - Já perguntei, mas a senhora está ocupada.
   it: Ho già chiesto, ma la signora è occupata.
   pron.it: … përguⁿ*tèi* … ucu*pa*da
 - Então espera um bocadinho, ela já vem.
-  it: Allora aspetta un pochino, arriva subito.
+  it: Allora aspetta un pochino, arriva subito (già viene).
 - E sabes quanto custa, por acaso? Espero que não seja muito caro.
-  it: E sai quanto costa, per caso? Spero che non costi troppo.
+  it: E sai quanto costa, per caso? Spero che non costi troppo (che non sia molto caro).
   pron.it: … a*ca*zu … *sé*ja …
 - Não sei, mas sei onde vai ficar, acredita.
   it: Non lo so, ma so dove resterà, credimi.
@@ -2053,16 +2053,16 @@ ex1:
   it: Prendo il vestito.
 
 ex2:
-- Este vestido [fica-me] bem?
-  it: Questo vestito mi sta bene?
-- Sabes se há outro [tamanho]?
-  it: Sai se c'è un'altra taglia?
-- Não sei, mas sei onde vai [ficar].
-  it: Non lo so, ma so dove resterà.
-- No meu armário, com a minha [roupa].
-  it: Nel mio armadio, con i miei vestiti.
-- Somos do [mesmo] tamanho.
-  it: Siamo della stessa taglia.
+- A roupa [fica-te] bem.
+  it: I vestiti ti stanno bene.
+- Sabes se há outro [modelo]?
+  it: Sai se c'è un altro modello?
+- Sei onde [fica] a casa de banho.
+  it: So dov'è il bagno.
+- No meu [armário] há muita roupa.
+  it: Nel mio armadio c'è molta roba.
+- Tens o [mesmo] vestido que eu.
+  it: Hai lo stesso vestito che ho io.
 
 == 49 A2
 kind: revision
@@ -2073,13 +2073,13 @@ title.it: Ripasso
 
 dialogue:
 - A máquina ainda não acabou?
-  it: La lavatrice non ha ancora finito?
+  it: La lavatrice non ha ancora finito (la macchina ancora non ha finito)?
   refs: 36
 - Ainda não. Acabei de pôr a roupa.
-  it: Non ancora. Ho appena messo il bucato.
+  it: Non ancora. Ho appena messo il bucato (ho finito di mettere la roba).
   refs: 13 36
 - A minha roupa branca também está lá dentro?
-  it: Anche i miei panni bianchi sono lì dentro?
+  it: Anche i miei panni bianchi sono lì dentro (la mia roba bianca)?
   refs: 12 30
 - Está. Com a minha roupa vermelha.
   it: Sì. Con i miei panni rossi.
@@ -2091,7 +2091,7 @@ dialogue:
   it: Certo. Lavo i miei panni da molti anni.
   refs: 5 38
 - E a tua roupa branca nunca ficou vermelha?
-  it: E i tuoi panni bianchi non sono mai diventati rossi?
+  it: E i tuoi panni bianchi non sono mai diventati rossi (mai restò rossa)?
   refs: 29 48
 - Nunca.
   it: Mai.
@@ -2212,7 +2212,7 @@ voices: m f m f m f m f m f m f m f m
 
 dialogue:
 - Sente-se, por favor. Para nós, esta entrevista é importante.
-  it: Si accomodi, per favore. Per noi questo colloquio è importante.
+  it: Si accomodi (sieda-si), per favore. Per noi questo colloquio è importante.
   pron.it: *seⁿ*të-së … nòsh … eⁿtrë*vish*ta …
 - Obrigada. É um prazer estar aqui.
   it: Grazie. È un piacere essere qui.
@@ -2253,7 +2253,7 @@ dialogue:
   it: Oggi stesso, se vuole. In questo momento sono libera.
   pron.it: … chi*zèr* …
 - Então comece. Mas com histórias verdadeiras, se faz favor.
-  it: Allora cominci. Ma con storie vere, per favore.
+  it: Allora cominci. Ma con storie vere, per favore (se fa favore).
   pron.it: … cu*mè*së …
 sounds.it:
 1. Terramoto si dice tërra*mò*tu: la e non accentata diventa ë, la o accentata è aperta, e la rr di terra è forte, come in carro.
@@ -2282,16 +2282,16 @@ ex1:
   it: Posso cominciare domani, se vuole.
 
 ex2:
-- Sente-[se], por favor.
-  it: Si accomodi, per favore.
-- Porque quer trabalhar [connosco]?
-  it: Perché vuole lavorare con noi?
-- Gostaria de mostrar Lisboa aos [turistas].
-  it: Vorrei far vedere Lisbona ai turisti.
-- Um tuk-tuk [deve] ser mais fácil.
-  it: Un tuk-tuk dev'essere più facile.
-- Então [comece]. Mas com histórias verdadeiras, se faz favor.
-  it: Allora cominci. Ma con storie vere, per favore.
+- Sente-[se] aqui, por favor.
+  it: Si accomodi qui, per favore.
+- Quer ir [connosco] ao fado?
+  it: Vuole venire con noi al fado?
+- Gostaria de mostrar a casa aos [amigos].
+  it: Vorrei far vedere la casa agli amici.
+- A cidade [deve] ser bonita.
+  it: La città dev'essere bella.
+- Se quiser, [comece] amanhã.
+  it: Se vuole, cominci domani.
 
 aside.it:
 Da oggi il corso ti dà un lavoro in più: la seconda onda. Dopo ogni lezione nuova l'app aggiunge un passo che ti riporta una lezione già fatta: oggi la lezione 1, domani la 2, e così via, sempre 49 lezioni indietro, fino alla lezione 100, che riporta la 51. Il dialogo e l'esercizio 1 ti vengono mostrati solo in italiano: dici ogni frase ad alta voce in portoghese, poi fai comparire il portoghese e confronti. Gli errori fanno parte del lavoro: vuol dire che stai cercando la frase invece di riconoscerla.
