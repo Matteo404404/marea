@@ -8,12 +8,12 @@ numeral.pron.it: enën*vèif*tëχstë lès
 title: De trein die niet rijdt
 title.it: Il treno che non c'è
 
-voices: m f m f m f m f m f m f m f
+voices: m f m f m f m f m f m f m f m f
 
 dialogue:
-- Ik zoek de trein die naar Groningen gaat, en ik heb haast.
-  it: Cerco il treno che va a Groningen, e ho fretta (cerco il treno che a Groningen va).
-  pron.it: … *χro‣*nIngë … ha‣st
+- Ik zoek de trein die naar Groningen gaat, en ik heb haast, want ik heb om elf uur een afspraak.
+  it: Cerco il treno che va a Groningen, e ho fretta, perché alle undici ho un appuntamento (cerco il treno che a Groningen va).
+  pron.it: … *χro‣*nIngë … ha‣st … *af*sprak
 - De trein die om tien uur vertrekt, van spoor vijf?
   it: Il treno che parte alle dieci, dal binario cinque? (il treno che a dieci ore parte, di binario cinque?)
   pron.it: … vër*trèkt* … spo‣r …
@@ -37,6 +37,10 @@ dialogue:
   it: C'è un bus che va a Groningen?
 - Ja, de bus die daar staat. Over twee uur, en er is nog plek.
   it: Sì, il bus che è lì. Tra due ore (sopra due ore), e c'è ancora posto.
+- Twee uur? Dat is wel erg lang.
+  it: Due ore? È davvero tanto.
+- Het spijt me, meneer, het is vandaag erg druk.
+  it: Mi dispiace, signore, oggi è molto affollato.
 - Is er iets wat nu meteen gaat, want ik wil niet twee uur wachten?
   it: C'è qualcosa che va subito, perché non voglio aspettare due ore? (c'è qualcosa che ora subito va?)
   pron.it: … mè*te‣n* …
@@ -94,14 +98,14 @@ numeral.pron.it: tweën*vèif*tëχstë lès
 title: Ik ben er nooit geweest
 title.it: Non ci sono mai stato
 
-voices: f m m f m f m f m f m f m f m
+voices: f m m f m f m f m f m f m f m f m
 
 dialogue:
-- Ben je ooit in Friesland geweest, in het noorden?
-  it: Sei mai stato in Frisia, nel nord? (sei stato mai in Frisia, nel nord?)
-  pron.it: … o‣it … *fri*slant … *no‣r*dë
-- Nee, ik ben er nooit geweest, maar ik wil er wel naartoe.
-  it: No, non ci sono mai stato, ma ci vorrei andare (non ci sono mai stato, ma ci vorrei andare volentieri).
+- Ben je ooit in Friesland geweest, in het noorden van het land?
+  it: Sei mai stato in Frisia, nel nord del paese? (sei stato mai in Frisia, nel nord?)
+  pron.it: … o‣it … *fri*slant … *no‣r*dë …
+- Nee, ik ben er nooit geweest, maar ik wil er wel naartoe, al heel lang.
+  it: No, non ci sono mai stato, ma ci voglio andare da tanto tempo.
 - Ik ga er morgen naartoe. Ga je mee?
   it: Ci vado domani. Vieni? (ci vado domani. Vai tu con?)
 - Wat is er te zien, zoals dingen in de natuur?
@@ -110,6 +114,12 @@ dialogue:
 - Meren, koeien, kerkjes, en heel veel rust.
   it: Laghi, mucche, chiesette, e tanta pace.
   pron.it: *me‣*rë *ku*yë *kèrk*yës …
+- Dat klinkt rustig, dat hoor ik graag. Ik hou van rust.
+  it: Suona tranquillo, mi fa piacere sentirlo. Mi piace la calma (amo la quiete).
+  pron.it: … klInkt …
+- Ja, en er zijn heel veel schapen, ik wil ze graag zien.
+  it: Sì, e ci sono moltissime pecore, le voglio proprio vedere.
+  pron.it: … *sχa‣*pë …
 - Dat is mooi. Hoe ver is dat?
   it: Bello. Quanto è lontano?
 - Twee uur met de auto.
@@ -181,29 +191,27 @@ numeral.pron.it: driën*vèif*tëχstë lès
 title: Ik zal het doen
 title.it: Lo farò
 
-voices: f m f m f m f m f m f m f m
+voices: f m f m f m f m f m f m f m f m
 
 dialogue:
-- Zul je de planten water geven, als ik weg ben?
-  it: Annaffi tu le piante, quando sono via? (darai tu acqua alle piante, quando via sono?)
+- Zul je de planten water geven, als ik weg ben, een week lang?
+  it: Annaffi tu le piante, quando sono via per una settimana? (darai tu acqua alle piante, quando via sono?)
   pron.it: zœl … *plan*të … *χe‣*vë …
-- Dat zal ik doen, geen zorg.
-  it: Lo farò, non ti preoccupare (nessuna cura).
-  pron.it: … zorχ
+- Dat zal ik doen, geen zorg, je kunt gerust weg.
+  it: Lo farò, non ti preoccupare, puoi partire tranquillo.
+  pron.it: … zorχ …
 - Zul je de kat eten geven, elke ochtend?
   it: Dai tu da mangiare al gatto, ogni mattina? (darai tu al gatto da mangiare, ogni mattina?)
-- Ik zal het doen, geen problemen.
-  it: Lo farò, nessun problema (lo farò senza problemi).
-  pron.it: … pro*ble‣*më
+- Ik zal het doen, geen problemen. De kat kent me al heel goed.
+  it: Lo farò, nessun problema. Il gatto mi conosce già benissimo.
 - Zal ik een lijstje maken, zodat je niets vergeet?
   it: Ti preparo una listina (una lista piccola), così non dimentichi niente?
   pron.it: … *lèis*cë … zo*dat* …
-- Niet nodig. Ik zal alles onthouden.
-  it: Non serve. Ricorderò tutto.
-  pron.it: … *no‣*dëχ … ont*hau*dë
-- Weet je het zeker? Het is wel veel, en belangrijk.
-  it: Sei sicuro? Sono tante cose, e sono importanti.
-  pron.it: … bë*lang*rèik
+- Niet nodig. Ik zal alles onthouden, en anders zoek ik het op.
+  it: Non serve. Ricorderò tutto, e altrimenti lo cerco.
+  pron.it: … ont*hau*dë …
+- Weet je het zeker? Het is wel veel, en belangrijk, denk ik.
+  it: Sei sicuro? Sono tante cose, e sono importanti, credo.
 - Ja, ik ben er goed in, dat weet je toch.
   it: Sì, ci riesco bene, lo sai (sì, io sono buono in questo, questo sai).
 - Zul je de vuilnis buitenzetten, morgen al?
@@ -215,6 +223,11 @@ dialogue:
   it: E farai il bucato, nel fine settimana?
 - Ja, ik zal de was doen.
   it: Sì, farò il bucato.
+- En de post? Haal je die ook uit de brievenbus?
+  it: E la posta? La ritiri anche tu dalla buca delle lettere?
+  pron.it: … post … *bri*vënbœs
+- Ja, dat doe ik elke dag, ook als het regent.
+  it: Sì, lo faccio ogni giorno, anche quando piove.
 - En zul je mij ook missen, de hele tijd?
   it: E ti mancherò (e mi mancherai), per tutto il tempo?
   pron.it: … *mI*ssë …
@@ -265,11 +278,11 @@ numeral.pron.it: virën*vèif*tëχstë lès
 title: Zou u ...?
 title.it: Potrebbe ...?
 
-voices: m f m f m f m f m f m f m f
+voices: m f m f m f m f m f m f m f m f
 
 dialogue:
-- Zou u het raam dicht willen doen, want het is hier zo koud?
-  it: Potrebbe chiudere la finestra? Perché qui fa così freddo? (vorrebbe fare chiusa la finestra?)
+- Zou u het raam dicht willen doen, want het is hier zo koud, al de hele middag?
+  it: Potrebbe chiudere la finestra, visto che qui fa così freddo da tutto il pomeriggio?
   pron.it: … dIχt …
 - Het raam?
   it: La finestra?
@@ -278,10 +291,11 @@ dialogue:
   pron.it: … *mui*të …
 - Er is hier geen raam, meneer. Het spijt me.
   it: Qui non c'è nessuna finestra, signore. Mi dispiace.
-- Dat is jammer, want het is echt koud hier.
-  it: Peccato, qui fa davvero freddo.
-- Ik weet het, meneer. Het is hier altijd wat koud.
-  it: Lo so, signore. Qui è sempre un po' freddo.
+- Dat is jammer, want het is echt koud hier, en mijn handen zijn al blauw.
+  it: Peccato, qui fa davvero freddo, e ho già le mani blu.
+- Ik weet het, meneer. Het is hier altijd wat koud, al jaren.
+  it: Lo so, signore. Qui è sempre un po' freddo, da anni.
+  pron.it: … *ya‣*rë
 - Zou u dan de verwarming hoger kunnen zetten, alstublieft?
   it: Potrebbe alzare il riscaldamento, per favore? (potrebbe più alto mettere il riscaldamento?)
   pron.it: … *ho‣*χër …
@@ -298,6 +312,10 @@ dialogue:
   pron.it: … *frin*dëlëk …
 - Graag gedaan.
   it: Di niente (volentieri fatto).
+- Ik zit hier voor het eerst, maar het is een mooi café.
+  it: È la prima volta che vengo qui, ma è un bel bar.
+- Dat horen we graag, meneer.
+  it: Ci fa piacere sentirlo, signore.
 - Zou ik dan ook graag een kopje thee kunnen krijgen, als dat lukt?
   it: Allora potrei avere anche una tazza di tè, se è possibile (se questo riesce)?
   pron.it: … *krèi*χë … lœkt
@@ -350,23 +368,23 @@ numeral.pron.it: vèifën*vèif*tëχstë lès
 title: Niemand is perfect
 title.it: Nessuno è perfetto
 
-voices: f m f m f m f m f m f m f m
+voices: f m f m f m f m f m f m f m f m
 
 dialogue:
-- Hé, we moeten je profiel nog invullen, vandaag nog.
-  it: Ehi, dobbiamo ancora compilare il tuo profilo, oggi stesso (riempire dentro il tuo profilo).
-  pron.it: he‣ … pro*fil* … *In*vœlë …
-- Ja, dat weet ik. Vraag maar, ik heb tijd en zin.
-  it: Sì, lo so. Chiedi pure (chiedi soltanto), ho tempo e voglia.
+- Hé, we moeten je profiel nog invullen, vandaag nog, anders is het te laat.
+  it: Ehi, dobbiamo ancora compilare il tuo profilo, oggi stesso, altrimenti è troppo tardi (riempire dentro il tuo profilo).
+  pron.it: … pro*fil* … *In*vœlë …
+- Ja, dat weet ik. Vraag maar, ik heb tijd en zin, en ik ben niet moe.
+  it: Sì, lo so. Chiedi pure (chiedi soltanto), ho tempo e voglia, e non sono stanco.
 - Eerst iets over je eten, daarna over je leven, en dan vertel je over je werk.
   it: Prima qualcosa sul cibo, poi sulla vita, e dopo racconti del lavoro.
   pron.it: … *le‣*vë … vër*tèl* …
-- Prima, dat is goed.
-  it: Va bene, d'accordo (prima, questo è buono).
+- Prima, dat is goed, geweldig.
+  it: Va bene, d'accordo (prima, questo è buono), fantastico.
 - Wat eet je het liefst?
   it: Cosa mangi volentieri (che cosa mangi tu il più volentieri)?
-- Pasta, altijd weer.
-  it: Pasta, sempre (pasta, sempre di nuovo).
+- Pasta, altijd weer, het liefst met kaas.
+  it: Pasta, sempre (pasta, sempre di nuovo), possibilmente con il formaggio.
 - Ook soep?
   it: Anche la zuppa?
   pron.it: … sup
@@ -384,6 +402,12 @@ dialogue:
 - Nergens, ik ga overal graag heen.
   it: Da nessuna parte, vado ovunque volentieri (ovunque volentieri vado).
   pron.it: *nèr*χëns … he‣n
+- Hou je van dieren?
+  it: Ti piacciono gli animali?
+  pron.it: … *di‣*rë
+- Ja, vooral van honden. Katten hou ik minder van.
+  it: Sì, soprattutto i cani. I gatti mi piacciono meno.
+  pron.it: … *hon*dë *ka*të …
 - Is er iemand die je niet kunt uitstaan?
   it: C'è qualcuno che non sopporti (che non puoi sopportare)?
   pron.it: … *i*man … *œit*stan
