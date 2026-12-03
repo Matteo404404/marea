@@ -48,10 +48,20 @@ dialogue:
   it: «Già che ci siamo, qualcuno sa perché il re ha fatto costruire il convento?», ha chiesto Miguel.
 - «Foi uma promessa», disse o Artur. «Isso, aliás, está logo no princípio.»
   it: «Era una promessa», ha detto Artur. «Questo, del resto, è proprio all'inizio.»
-- A conversa continuou assim, uns por cima dos outros, até à meia-noite.
-  it: La conversazione è andata avanti così, uno sopra l'altro, fino a mezzanotte.
+- «Eu acho que devíamos ler o próximo livro com mais calma, e com um lápis na mão», disse o Vasco.
+  it: «Secondo me dovremmo leggere il prossimo libro con più calma, e con una matita in mano», ha detto Vasco.
+- «Boa ideia. Assim marcamos as falas, e não nos perdemos no meio da página», disse a Inês.
+  it: «Buona idea. Così segniamo le battute, e non ci perdiamo in mezzo alla pagina», ha detto Inês.
+- «Concordo. Há coisas que só se percebem à segunda leitura. Nesse caso, quem escolhe o próximo?», perguntou o Miguel.
+  it: «Sono d'accordo. Ci sono cose che si capiscono solo alla seconda lettura. In questo caso, chi sceglie il prossimo?», ha chiesto Miguel.
+- «Escolho eu, mas já tenho algo em mente, e não garanto que seja mais fácil», disse a Helena.
+  it: «Lo scelgo io, ma ho già in mente qualcosa, e non garantisco che sia più facile», ha detto Helena.
+- A conversa continuou assim, uns por cima dos outros, até à meia-noite, e depois ainda por um momento no café da esquina.
+  it: La conversazione è andata avanti così, uno sopra l'altro, fino a mezzanotte, e poi ancora per un momento al bar all'angolo.
 - No fim da noite, ninguém sabia dizer quem tinha dito o quê na própria discussão.
   it: Alla fine della serata, nessuno sapeva dire chi avesse detto che cosa nella loro stessa discussione.
+
+voices: f m f m m f m m f f f m m f f m m m m f m f f f
 
 notes.it:
 1. O Memorial do Convento (frase 1): romanzo di José Saramago (Azinhaga, 1922 – Lanzarote, 2010). Era: l'imperfetto per una cosa decisa prima, "toccava a".
@@ -68,7 +78,7 @@ notes.it:
 12. O leitor que adivinhe (frase 14): que + congiuntivo dà un ordine alla terza persona, con un tono rassegnato: "che se la sbrighi il lettore".
 13. Enfim (frase 15): "insomma, alla fine": chiude il discorso. Uma pessoa habitua-se: uma pessoa, come l'italiano "uno": "uno ci si abitua".
 14. Pronto (frase 16): nel parlato è "ecco, va be'": chiude o ammette (Fondamenti, lezione 72). Non è il "pronto?" del telefono, che a Lisbona è Estou?. Já agora (frase 17): "già che ci siamo" (Fondamenti, lezione 72). Mandou construir: mandar + infinito, "far costruire".
-15. Quem tinha dito o quê (frase 20): in fondo alla frase si scrive o quê, con l'accento: "chi avesse detto che cosa". Na própria discussão: "nella loro stessa discussione".
+15. Quem tinha dito o quê (frase 24): in fondo alla frase si scrive o quê, con l'accento: "chi avesse detto che cosa". Na própria discussão: "nella loro stessa discussione".
 
 ex1:
 - Por acaso, até li o artigo inteiro.
@@ -106,22 +116,30 @@ dialogue:
   it: Fernanda Ribeiro, insegnante in pensione, titolare della Carta d'Identità n. 01234567, residente in Rua da Fonte n. 8, in questo paese, viene a esporre e chiedere a Vostra Eccellenza quanto segue:
 - No passado domingo, a requerente foi notificada de uma coima por ter estendido roupa no estendal sobre a rua.
   it: Domenica scorsa, alla richiedente è stata notificata una multa per aver steso il bucato sul filo sopra la strada.
+- Foi a primeira vez que estendeu roupa na rua, e não teve a intenção de incomodar os vizinhos.
+  it: È stata la prima volta che ha steso il bucato sulla strada, e non aveva alcuna intenzione di disturbare i vicini.
 - A referida situação ocorreu entre as dez e as onze horas, sem qualquer prejuízo para a circulação.
   it: La suddetta situazione si è verificata fra le dieci e le undici, senza alcun danno alla circolazione.
-- A requerente vive sozinha e a máquina de secar avariou-se na véspera.
-  it: La richiedente vive sola, e l'asciugatrice si è guastata il giorno prima.
+- A requerente vive sozinha e a máquina de secar avariou-se na véspera, e o técnico só podia vir na semana seguinte.
+  it: La richiedente vive sola e l'asciugatrice si è guastata il giorno prima, e il tecnico poteva venire solo la settimana successiva.
+- Sem ninguém que a ajudasse e sem outra solução, pendurou a roupa no estendal que atravessa a rua, como se costuma fazer nesta vila.
+  it: Senza nessuno che l'aiutasse e senza altra soluzione, ha appeso il bucato al filo che attraversa la strada, come si usa fare in questo paese.
 - Nos termos do aviso afixado na praça, o estendal sobre a via pública não é permitido aos domingos.
   it: Ai sensi dell'avviso affisso in piazza, il filo sopra la via pubblica non è consentito la domenica.
 - A requerente leu o aviso, mas não imaginou que duas toalhas limpas constituíssem uma ameaça municipal.
   it: La richiedente ha letto l'avviso, ma non immaginava che due asciugamani puliti costituissero una minaccia comunale.
+- Reconhece que o aviso é claro, e que a regra foi pensada por boas razões.
+  it: Riconosce che l'avviso è chiaro, e che la regola è stata pensata per buone ragioni.
 - Ao abrigo do bom senso, vem requerer a anulação da coima aplicada.
   it: In virtù del buon senso, viene a chiedere l'annullamento della multa applicata.
-- Mais se informa que as toalhas foram retiradas antes do meio-dia e que não houve reclamações de vizinhos.
-  it: Si informa inoltre che gli asciugamani furono ritirati prima di mezzogiorno e che non ci furono reclami dei vicini.
+- Mais se informa que as toalhas foram retiradas antes do meio-dia e que não houve reclamações de vizinhos, e que a máquina já foi arranjada.
+  it: Si informa inoltre che gli asciugamani furono ritirati prima di mezzogiorno e che non ci furono reclami dei vicini, e che l'asciugatrice è già stata aggiustata.
 - Não pretende a requerente discutir a competência dessa Câmara para proteger a paz dominical.
   it: La richiedente non intende discutere la competenza di codesto Comune nel proteggere la pace domenicale.
 - Pretende apenas que V. Exa. considere se a paz foi realmente perturbada por roupa a secar ao sol.
   it: Intende soltanto che Vostra Eccellenza consideri se la pace sia stata davvero disturbata da bucato ad asciugare al sole.
+- Pede ainda que, em caso de dúvida, lhe seja enviada uma cópia do aviso, para que possa consultar a regra em casa.
+  it: Chiede anche che, in caso di dubbio, le sia inviata una copia dell'avviso, così da poter consultare la regola a casa.
 - Sem outro assunto, aguarda a requerente a decisão que V. Exa. se digne tomar.
   it: Senza altro da aggiungere, la richiedente attende la decisione che Vostra Eccellenza vorrà prendere.
 - Vila do Souto, 14 de maio.
@@ -133,21 +151,23 @@ dialogue:
 - Fernanda Ribeiro
   it: Fernanda Ribeiro
 
+voices: f f f f f f f f f f f f f f f f f f f f
+
 notes.it:
 1. Exmo. Senhor Presidente (frase 1): Exmo. abbrevia Excelentíssimo; è l'apertura tradizionale di una domanda formale diretta a un presidente. Câmara Municipal è il comune come ente.
 2. Professora aposentada, titular do Cartão de Cidadão ... residente em (frase 2): il requerimento presenta chi scrive in terza persona, con professione, documento e indirizzo: Fernanda Ribeiro vem, non venho. Aposentada: "in pensione". Nesta vila: "in questo paese", quello del comune a cui scrive.
 3. Vem expor e requerer a V. Exa. (frase 2): è una formula formale: "viene a esporre e a chiedere a Vostra Eccellenza". V. Exa. richiede sempre il verbo alla terza persona (Fondamenti, lezione 89).
 4. A requerente (frase 3): "la richiedente" è la persona che presenta il requerimento. Foi notificada de uma coima: "le è stata notificata una multa"; a coima è la multa amministrativa.
 5. Estendido roupa no estendal (frase 3): estender roupa è "stendere il bucato"; estendal è il filo o stendibiancheria. Sobre a rua significa sopra la strada.
-6. A referida situação (frase 4): referido è "suddetto"; è il registro che riprende una cosa già nominata. Circulação è la circolazione, qui della strada.
-7. Na véspera (frase 5): "il giorno prima". Avariar-se significa guastarsi: a máquina de secar avariou-se.
-8. Nos termos de (frase 6): "ai sensi di", introduce la regola o il documento su cui si fonda una richiesta. Afixado è "affisso".
-9. Ao abrigo de (frase 8): "in virtù di, sulla base di"; la formula con bom senso è volutamente molto formale per una ragione piccola. Anulação è l'annullamento.
-10. Mais se informa que (frase 9): "si informa inoltre che". Il se impersonale evita di dire eu informo e conserva il tono burocratico.
-11. A competência dessa Câmara (frase 10): competência è la competenza, il potere di decidere. Dessa Câmara è "di codesto Comune", quello a cui è diretta la lettera.
-12. Que V. Exa. considere (frase 11): depois de pretende que si usa il congiuntivo: considere. V. Exa. è una persona sola, quindi considere, non considereis.
-13. Sem outro assunto (frase 12): "senza altro da aggiungere" chiude una lettera formale. Que V. Exa. se digne tomar: dignar-se, "degnarsi", al congiuntivo; è una formula rispettosa, quasi cerimoniosa.
-14. Pede deferimento (frase 14): formula fissa di chiusura, letteralmente "chiede accoglimento". Si può abbreviare P. D.; qui è scritta per esteso.
+6. A referida situação (frase 5): referido è "suddetto"; è il registro che riprende una cosa già nominata. Circulação è la circolazione, qui della strada.
+7. Na véspera (frase 6): "il giorno prima". Avariar-se significa guastarsi: a máquina de secar avariou-se.
+8. Nos termos de (frase 8): "ai sensi di", introduce la regola o il documento su cui si fonda una richiesta. Afixado è "affisso".
+9. Ao abrigo de (frase 11): "in virtù di, sulla base di"; la formula con bom senso è volutamente molto formale per una ragione piccola. Anulação è l'annullamento.
+10. Mais se informa que (frase 12): "si informa inoltre che". Il se impersonale evita di dire eu informo e conserva il tono burocratico.
+11. A competência dessa Câmara (frase 13): competência è la competenza, il potere di decidere. Dessa Câmara è "di codesto Comune", quello a cui è diretta la lettera.
+12. Que V. Exa. considere (frase 14): depois de pretende que si usa il congiuntivo: considere. V. Exa. è una persona sola, quindi considere, non considereis.
+13. Sem outro assunto (frase 16): "senza altro da aggiungere" chiude una lettera formale. Que V. Exa. se digne tomar: dignar-se, "degnarsi", al congiuntivo; è una formula rispettosa, quasi cerimoniosa.
+14. Pede deferimento (frase 18): formula fissa di chiusura, letteralmente "chiede accoglimento". Si può abbreviare P. D.; qui è scritta per esteso.
 
 ex1:
 - A requerente vem pedir a anulação da coima.
@@ -187,8 +207,8 @@ dialogue:
   it: Dopo l'esame degli elementi contenuti nel fascicolo, esso è stato respinto per mancanza di fondamento giuridico.
 - Com efeito, a proibição de estendais sobre a via pública aos domingos encontra-se prevista no aviso municipal aplicável.
   it: In effetti, il divieto di fili per il bucato sopra la via pubblica di domenica è previsto nell'avviso comunale applicabile.
-- A avaria da máquina de secar e a reduzida dimensão da roupa não afastam a verificação da situação proibida.
-  it: Il guasto dell'asciugatrice e la piccola quantità di bucato non escludono l'accertamento della situazione vietata.
+- A avaria da máquina de secar e a reduzida dimensão da roupa não afastam a verificação da situação proibida, e a mesma regra vale para roupa de qualquer tamanho.
+  it: Il guasto dell'asciugatrice e la piccola quantità di bucato non escludono l'accertamento della situazione vietata, e la stessa regola vale per il bucato di qualsiasi dimensione.
 - Não cabe a estes serviços proceder à avaliação da perturbação efetiva da paz dominical.
   it: Non spetta a questi uffici procedere alla valutazione dell'effettivo disturbo della pace domenicale.
 - Cabe-lhes, sim, proceder à notificação de quem não cumprir as condições constantes do aviso.
@@ -203,6 +223,16 @@ dialogue:
   it: Si informa altresì che questi uffici non hanno competenza per la riparazione di asciugatrici.
 - Sem prejuízo do exposto, agradece-se a colaboração de V. Exa. no cumprimento das normas locais.
   it: Fermo restando quanto esposto, si ringrazia Vostra Eccellenza per la collaborazione nel rispetto delle norme locali.
+- Reconhece-se que a situação foi causada por uma avaria, e não por desrespeito.
+  it: Si riconosce che la situazione è stata causata da un guasto, e non da mancanza di rispetto.
+- Compreende-se que a situação tenha sido incómoda, e lamenta-se o incómodo que isso causou.
+  it: Si comprende che la situazione sia stata spiacevole, e si deplora il disagio che ne è derivato.
+- No entanto, nada altera a decisão tomada.
+  it: Tuttavia, nulla modifica la decisione presa.
+- Recomenda-se que, enquanto o aviso estiver em vigor, a roupa não fique no estendal aos domingos.
+  it: Si raccomanda che, finché l'avviso sarà in vigore, il bucato non resti sul filo di domenica.
+- A decisão baseia-se no aviso e nos documentos apresentados, analisados com atenção, e não em juízos de carácter pessoal.
+  it: La decisione si basa sull'avviso e sui documenti presentati, esaminati con attenzione, e non su giudizi di carattere personale.
 - Com os melhores cumprimentos,
   it: Con i migliori saluti,
 - O Presidente da Câmara Municipal de Vila do Souto
@@ -211,6 +241,8 @@ dialogue:
   it: P.S. Si comunica che la regola è stata rivista nella riunione di ieri.
 - A partir do próximo mês, é permitido estender roupa em estendais sobre a rua também aos domingos.
   it: A partire dal prossimo mese, è consentito stendere il bucato su fili sopra la strada anche di domenica.
+
+voices: m m m m m m m m m m m m m m m m m m m m m
 
 notes.it:
 1. Em resposta ao requerimento de V. Exa. (frase 2): "in risposta alla domanda di Vostra Eccellenza". V. Exa. resta alla terza persona, anche in una lettera di risposta.
@@ -226,7 +258,7 @@ notes.it:
 11. O não pagamento (frase 9): il burocratese trasforma non pagou in un nome, "il mancato pagamento". Procedimento de cobrança è una procedura per riscuotere.
 12. Mais se informa (frase 10): "si informa inoltre" (lezione 47, nota 10). Exposição posterior è una nuova lettera di chi protesta.
 13. Informa-se ainda (frase 11): "si informa altresì"; não dispõem de competência para a reparação, nel portoghese piano, è não podem reparar. Sem prejuízo do exposto (frase 12): formula per dire "fermo restando quanto detto". In linguaggio piano: apesar do que foi dito.
-14. Também aos domingos (frase 16): "anche di domenica". Dopo aver confermato la multa, il comune cambia la regola: dal mese prossimo, quello che la signora ha fatto sarà permesso.
+14. Também aos domingos (frase 21): "anche di domenica". Dopo aver confermato la multa, il comune cambia la regola: dal mese prossimo, quello che la signora ha fatto sarà permesso.
 
 ex1:
 - Cumpre informar que o pedido foi indeferido.
@@ -361,6 +393,7 @@ Da domani il corso ti dà un lavoro in più: la seconda onda, la fase attiva. Do
 numeral: Quinquagésima lição
 title: O Brasil
 title.it: Il Brasile
+voices: m m m m m m m m m m m m m m m m m m 
 
 dialogue:
 - O Brasil é o maior país de língua portuguesa e tem mais de duzentos milhões de habitantes.
@@ -449,8 +482,8 @@ title.it: Inês de Castro
 dialogue:
 - Inês de Castro era uma dama galega que chegou à corte portuguesa com a princesa Constança.
   it: Inês de Castro era una dama galiziana arrivata alla corte portoghese con la principessa Constança.
-- Constança casara com o príncipe Pedro, herdeiro do trono, mas Pedro apaixonou-se pela dama.
-  it: Constança aveva sposato il principe Pedro, erede al trono, ma Pedro si innamorò della dama.
+- Constança casara com o príncipe Pedro, herdeiro do trono, mas Pedro apaixonou-se pela dama, e a corte falava disso em voz baixa.
+  it: Constança aveva sposato il principe Pedro, erede al trono, ma Pedro si innamorò della dama, e la corte ne parlava a bassa voce.
 - Depois da morte de Constança, em 1345, Pedro viveu com Inês, e tiveram filhos.
   it: Dopo la morte di Constança, nel 1345, Pedro visse con Inês, ed ebbero dei figli.
 - O rei Afonso IV, pai de Pedro, receava os irmãos de Inês e a influência de Castela sobre o filho.
@@ -477,10 +510,22 @@ dialogue:
   it: Secondo la tradizione, sono così perché nel Giorno del Giudizio ciascuno veda per primo l'altro.
 - Dois séculos depois, Camões contou a morte de Inês no canto III de Os Lusíadas.
   it: Due secoli dopo, Camões raccontò la morte di Inês nel canto III dei Lusiadi.
+- Muitas pessoas acham que a história é mais triste do que a verdade, e talvez tenham razão.
+  it: Molti pensano che la storia sia più triste della verità, e forse hanno ragione.
+- Pedro, dizem, nunca mais deixou de pensar em Inês, nem no último dia da sua vida.
+  it: Pedro, dicono, non smise mai di pensare a Inês, nemmeno nell'ultimo giorno della sua vita.
+- Os visitantes de hoje ficam em silêncio, tanto os jovens como os mais velhos.
+  it: I visitatori di oggi restano in silenzio, tanto i giovani quanto gli anziani.
+- Quem ouve a história pela primeira vez fica sempre com a mesma pergunta: o que sentiu ele naquela altura?
+  it: Chi sente la storia per la prima volta si chiede sempre la stessa cosa: che cosa provò lui in quel momento?
+- Os anos passaram, e a dúvida ficou.
+  it: Gli anni sono passati, e il dubbio è rimasto.
 - E a língua guardou um ditado que ainda hoje se ouve, quando já não há remédio:
   it: E la lingua ha conservato un detto che si sente ancora oggi, quando non c'è più rimedio:
 - «Agora é tarde, Inês é morta.»
   it: «Ormai è tardi, Inês è morta.»
+
+voices: f f f f f f f f f f f f f f f f f f f f f f
 
 notes.it:
 1. Dama galega (frase 1): "dama galiziana": Inês veniva dalla Galizia, di cui leggerai nella lezione 55. Chegou à corte com a princesa: arrivò come dama di compagnia della principessa.
@@ -497,7 +542,7 @@ notes.it:
 12. Nenhum documento o confirma (frase 12): o riprende tutto quello che si è detto prima, come l'italiano "lo": nenhum documento o confirma, "nessun documento lo conferma".
 13. Frente a frente (frase 13): "l'una di fronte all'altra". Para que ... veja (frase 14): para que + congiuntivo, "perché, affinché".
 14. Canto III (frase 15): i canti del poema si leggono come ordinali, o canto terceiro. Di Camões hai letto nella lezione 39.
-15. Agora é tarde, Inês é morta (frase 17): si dice ancora oggi quando una cosa non ha più rimedio: "ormai è troppo tardi". Ser con morto è antico, e resta nel detto; oggi si dice está morta.
+15. Agora é tarde, Inês é morta (frase 22): si dice ancora oggi quando una cosa non ha più rimedio: "ormai è troppo tardi". Ser con morto è antico, e resta nel detto; oggi si dice está morta.
 
 ex1:
 - Pedro mandou construir um túmulo para Inês.
@@ -529,12 +574,12 @@ title: Vamos alinhar
 title.it: Allineiamoci
 
 dialogue:
-- «Bom dia a todos. Vamos fazer uma call rápida para alinharmos com o cliente», disse a Marta.
-  it: «Buongiorno a tutti. Facciamo una call veloce per allinearci con il cliente», ha detto Marta.
+- «Bom dia a todos. Vamos fazer uma call rápida para alinharmos com o cliente», disse a Marta, ainda com o café na mão.
+  it: «Buongiorno a tutti. Facciamo una call veloce per allinearci con il cliente», ha detto Marta, ancora con il caffè in mano.
 - «Antes disso, alguém partilha o ecrã?», perguntou o Tomás.
   it: «Prima di questo, qualcuno condivide lo schermo?», ha chiesto Tomás.
-- «Partilho eu. Tenho aqui o feedback do cliente e o deadline da entrega», respondeu a Marta.
-  it: «Condivido io. Ho qui il riscontro del cliente e la scadenza della consegna», ha risposto Marta.
+- «Partilho eu. Tenho aqui o feedback do cliente e o deadline da entrega», respondeu a Marta, a mexer nos papéis.
+  it: «Condivido io. Ho qui il riscontro del cliente e la scadenza della consegna», ha risposto Marta, frugando tra i fogli.
 - «O prazo é sexta-feira?», perguntou a Leonor.
   it: «Il termine è venerdì?», ha chiesto Leonor.
 - «Não exatamente. A ideia é fazer primeiro um brainstorming e depois agendar outra call.»
@@ -545,26 +590,38 @@ dialogue:
   it: «Serve perché siamo tutti sulla stessa pagina», ha spiegato Marta.
 - «Na mesma página de quê? Ainda nem abrimos o documento», disse a Leonor.
   it: «Sulla stessa pagina di che cosa? Non abbiamo ancora neanche aperto il documento», ha detto Leonor.
-- A Marta fez silêncio durante dois segundos, como quem espera que a frase se explique sozinha.
-  it: Marta tacque per due secondi, come chi aspetta che la frase si spieghi da sola.
+- A Marta fez silêncio durante dois segundos, como quem espera que a frase se explique sozinha, e olhou para a janela.
+  it: Marta tacque per due secondi, come chi aspetta che la frase si spieghi da sola, e guardò la finestra.
 - «Podemos fazer o follow-up das tarefas da semana passada», sugeriu ela.
   it: «Possiamo fare il seguito delle attività della settimana scorsa», ha suggerito.
-- «Eu ainda estou em modo reunião desde terça-feira», disse o Tomás.
-  it: «Io sono ancora in modalità riunione da martedì», ha detto Tomás.
+- «Eu ainda estou em modo reunião desde terça-feira», disse o Tomás, a rir.
+  it: «Io sono ancora in modalità riunione da martedì», ha detto Tomás, ridendo.
 - «E as tarefas?», perguntou a Leonor.
   it: «E le attività?», ha chiesto Leonor.
-- «Estão numa pasta partilhada. Depois descarrego-a e mando-vos o link», disse a Marta.
-  it: «Sono in una cartella condivisa. Poi la scarico e vi mando il link», ha detto Marta.
+- «Estão numa pasta partilhada. Depois descarrego-a e mando-vos o link», disse a Marta, a abrir o portátil.
+  it: «Sono in una cartella condivisa. Poi la scarico e vi mando il link», ha detto Marta, aprendo il portatile.
 - «Em Portugal, podia dizer-se reunião, prazo, resposta, seguimento e chamada», observou a Leonor.
   it: «In Portogallo si potrebbero dire riunione, termine, risposta, seguito e chiamata», ha osservato Leonor.
 - «Mas call é mais curto», respondeu o Tomás.
   it: «Ma call è più corto», ha risposto Tomás.
-- «E mais comprido de explicar», disse ela.
-  it: «E più lungo da spiegare», ha detto lei.
+- «E mais comprido de explicar», disse ela, sem tirar os olhos do ecrã.
+  it: «E più lungo da spiegare», ha detto lei, senza staccare gli occhi dallo schermo.
 - «Está bem: agendamos uma reunião para discutir se precisamos de uma call. Conto com todos», concluiu a Marta.
   it: «Va bene: fissiamo una riunione per discutere se abbiamo bisogno di una call. Conto su tutti», ha concluso Marta.
+- «Pelo menos, já que estamos aqui, podíamos abrir o documento», disse a Leonor.
+  it: «Almeno, visto che siamo qui, potremmo aprire il documento», ha detto Leonor.
+- «Concordo. Eu tomo notas, para não perdermos mais tempo», disse o Tomás.
+  it: «Sono d'accordo. Prendo io appunti, così non perdiamo altro tempo», ha detto Tomás.
+- «Vá, abrimos. Mas só depois de eu acabar o café», disse a Marta.
+  it: «Dai, apriamo. Ma solo dopo che avrò finito il caffè», ha detto Marta.
+- «Então quem decide a hora da reunião é o café, e não o cliente», disse a Leonor.
+  it: «Quindi a decidere l'ora della riunione è il caffè, non il cliente», ha detto Leonor.
+- Abriram o documento, e durante algum tempo ninguém disse a palavra call.
+  it: Aprirono il documento, e per un po' nessuno disse la parola call.
 - Foi a única decisão da reunião: marcar outra para alinhar.
   it: Fu l'unica decisione della riunione: fissarne un'altra per allinearci.
+
+voices: f m f f f m f f f f m f f f m f f f m f f f f
 
 notes.it:
 1. Fazer uma call (frase 1): call è un anglicismo molto usato negli uffici, per una chiamata o una riunione a distanza; prende il genere di chamada, a call. In portoghese piano: fazer uma chamada, fazer uma reunião.
