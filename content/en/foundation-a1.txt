@@ -12,11 +12,11 @@ numeral.pron.it: *le*ssën wan
 title: A cup of tea
 title.it: Una tazza di tè
 
-voices: f m f m f
+voices: f m f m f m f
 dialogue:
-- Good morning! A cup of tea, please.
-  it: Buongiorno (buon mattino)! Una tazza di tè, per favore.
-  pron.it: gud *mo‣*ning! ë kap ëv ti‣, pli‣z.
+- Hey! Good morning! A cup of tea, please.
+  it: Ehi! Buongiorno (buon mattino)! Una tazza di tè, per favore.
+  pron.it: hei! gud *mo‣*ning! ë kap ëv ti‣, pli‣z.
 - Good morning. Milk?
   it: Buongiorno. Latte?
   pron.it: gud *mo‣*ning. milk?
@@ -26,6 +26,12 @@ dialogue:
 - Here you are. A cup of tea.
   it: Ecco a lei (qui lei è). Una tazza di tè.
   pron.it: hië yu a‣. ë kap ëv ti‣.
+- Hi! Good morning. A cup of tea, please.
+  it: Salve! Buongiorno. Una tazza di tè, per favore.
+  pron.it: hai! gud *mo‣*ning. ë kap ëv ti‣, pli‣z.
+- Yeah, sure. Just a moment.
+  it: Sì, certo (sì, sicuro). Un attimo.
+  pron.it: yeh, scio‣. giast ë *mou*mënt.
 - Thank you.
   it: Grazie.
   pron.it: θènk yu‣.
@@ -74,11 +80,11 @@ numeral.pron.it: *le*ssën tu‣
 title: Nice to meet you
 title.it: Piacere di conoscerti
 
-voices: f m f m f m
+voices: f m f m f m f m
 dialogue:
-- Hello, I'm Anna.
-  it: Salve, sono Anna.
-  pron.it: hë*lou*, aim *è*në.
+- Hello, I'm Anna. Good morning!
+  it: Salve, sono Anna. Buongiorno!
+  pron.it: hë*lou*, aim *è*në. gud *mo‣*ning!
 - Hi, my name is Luca.
   it: Ciao, mi chiamo Luca (il mio nome è Luca).
   pron.it: hai, mai neim iz *lu‣*kë.
@@ -91,6 +97,12 @@ dialogue:
 - I'm English, from York.
   it: Sono inglese, di York (da York).
   pron.it: aim *in*glisc', frëm yo‣k.
+- Oh, you're English! Is York nice?
+  it: Oh, sei inglese! York è bella?
+  pron.it: ou, yo‣r *in*glisc'! iz yo‣k nais?
+- Yes, it is. It's a nice place.
+  it: Sì, è bella. È un bel posto.
+  pron.it: yes, it iz. its ë nais pleis.
 - Nice to meet you.
   it: Piacere di conoscerti (bello incontrarti).
   pron.it: nais të mi‣t yu‣.
@@ -140,7 +152,7 @@ numeral.pron.it: *le*ssën θri‣
 title: How are you?
 title.it: Come stai?
 
-voices: f m f m f
+voices: f m f m f m f
 dialogue:
 - Morning! How are you?
   it: Buongiorno (mattino)! Come stai (come sei)?
@@ -148,12 +160,18 @@ dialogue:
 - Tired. I slept badly.
   it: Stanco. Ho dormito male.
   pron.it: taiëd. ai slept *bèd*li.
+- Oh, a hard bed?
+  it: Oh, un letto duro?
+  pron.it: ou, ë ha‣d bed?
+- Yes, hard and cold. And the room is small.
+  it: Sì, duro e freddo. E la camera è piccola.
+  pron.it: yes, ha‣d ënd kould. ënd dhë ru‣m iz smo‣l.
 - Oh dear. Coffee?
   it: Poverino (oh caro). Un caffè?
   pron.it: ou dië. *ko*fi?
-- Yes, please. A big one.
-  it: Sì, grazie (sì, per favore). Uno grande.
-  pron.it: yes, pli‣z. ë big wan.
+- Yes, please. A big one. Thank you.
+  it: Sì, grazie (sì, per favore). Uno grande. Grazie.
+  pron.it: yes, pli‣z. ë big wan. θènk yu‣.
 - Here you are. A big one.
   it: Ecco (qui sei). Uno grande.
   pron.it: hië yu a‣. ë big wan.
@@ -276,7 +294,7 @@ numeral.pron.it: *le*ssën faiv
 title: Do you live in London?
 title.it: Abiti a Londra?
 
-voices: f m f m f m
+voices: f m f m f m f m
 dialogue:
 - Hello! Do you live in London?
   it: Salve! Abiti (vivi tu) a Londra?
@@ -290,6 +308,12 @@ dialogue:
 - Yes, I do. But it's very expensive.
   it: Sì, mi piace (sì, io faccio). Ma è molto cara.
   pron.it: yes, ai du‣. bat its *ve*ri ik*spen*siv.
+- Oh, really? Is a cup of tea expensive?
+  it: Oh, davvero? Una tazza di tè è cara?
+  pron.it: ou, *rië*li? iz ë kap ëv ti‣ ik*spen*siv?
+- Yes, a cup of tea is very expensive.
+  it: Sì, una tazza di tè è molto cara.
+  pron.it: yes, ë kap ëv ti‣ iz *ve*ri ik*spen*siv.
 - Like Milan.
   it: Come Milano.
   pron.it: laik mi*lèn*.
@@ -345,7 +369,7 @@ numeral.pron.it: *le*ssën siks
 title: Two returns
 title.it: Due andata e ritorno
 
-voices: f m f m f m
+voices: f m f m f m f m
 dialogue:
 - Good morning. Four tickets to Oxford, please: two adults and two children.
   it: Buongiorno. Quattro biglietti per Oxford, per favore: due adulti e due bambini.
@@ -356,12 +380,18 @@ dialogue:
 - Return, please.
   it: Andata e ritorno, per favore (ritorno, per favore).
   pron.it: ri*të‣n*, pli‣z.
+- Four returns? Just a minute.
+  it: Quattro andate e ritorno? Un attimo.
+  pron.it: fo‣ ri*të‣nz*? giast ë *mi*nit.
+- Yes, four returns, please.
+  it: Sì, quattro andate e ritorno, per favore.
+  pron.it: yes, fo‣ ri*të‣nz*, pli‣z.
 - Here you are. That's forty-two pounds, please.
   it: Ecco a lei (qui lei è). Sono quarantadue sterline, per favore (quello è quarantadue sterline).
   pron.it: hië yu a‣. dhèts *fo‣*ti-tu‣ paundz, pli‣z.
-- Forty-two pounds?
-  it: Quarantadue sterline?
-  pron.it: *fo‣*ti-tu‣ paundz?
+- Forty-two pounds? Oh dear.
+  it: Quarantadue sterline? Oh, povero me.
+  pron.it: *fo‣*ti-tu‣ paundz? ou dië.
 - We want to go to Oxford, not buy it!
   it: Noi vogliamo andare a Oxford, non comprarla!
   pron.it: wi‣ wont të gou tu *ok*sfëd, not bai it!
@@ -511,14 +541,20 @@ numeral.pron.it: *le*ssën eit
 title: A room for tonight
 title.it: Una camera per stanotte
 
-voices: f m f m f m f
+voices: f m f m f m f m f
 dialogue:
 - Excuse me. Have you got a room for tonight?
   it: Scusi. Avete una camera per stanotte?
   pron.it: ik*skyu‣z* mi‣. hèv yu got ë ru‣m fë të*nait*?
-- For one person?
-  it: Per una persona?
-  pron.it: fë wan *pë‣*ssën?
+- Just a moment. Yes, we've got one.
+  it: Un momento. Sì, ne abbiamo una.
+  pron.it: giast ë *mou*mënt. yes, wi‣v got wan.
+- Is it quiet at night?
+  it: È tranquilla di notte?
+  pron.it: iz it kwaiët ët nait?
+- Very quiet. For one person?
+  it: Molto tranquilla. Per una persona?
+  pron.it: *ve*ri kwaiët. fë wan *pë‣*ssën?
 - Yes. Has it got a bathroom?
   it: Sì. Ha il bagno (ha esso un bagno)?
   pron.it: yes. hèz it got ë *ba‣*θru‣m?
@@ -582,20 +618,26 @@ numeral.pron.it: *le*ssën nain
 title: What does she do?
 title.it: Che lavoro fa?
 
-voices: f m f m f m f
+voices: f m f m f m f m f
 dialogue:
 - What does your sister do?
   it: Che lavoro fa tua sorella (che cosa fa tua sorella)?
   pron.it: wot dëz yo‣ *si*stë du‣?
-- She works in a bank.
-  it: Lavora in una banca.
-  pron.it: sci‣ wë‣ks in ë bènk.
+- She works in a bank near the station.
+  it: Lavora in una banca vicino alla stazione.
+  pron.it: sci‣ wë‣ks in ë bènk nië dhë *stei*scën.
+- Is it a big bank?
+  it: È una banca grande?
+  pron.it: iz it ë big bènk?
+- Yes, very big, with a lot of people, and she walks there every day.
+  it: Sì, molto grande, con tanta gente, e ci va a piedi ogni giorno.
+  pron.it: yes, *ve*ri big, widh ë lot ëv *pi‣*pël, ënd sci‣ wo‣ks dheër *ev*ri dei.
 - Does she like her job?
   it: Le piace il suo lavoro (gradisce lei il suo lavoro)?
   pron.it: dëz sci‣ laik hë giob?
-- No, she doesn't.
-  it: No, non le piace (no, lei non fa).
-  pron.it: nou, sci‣ *da*zënt.
+- No, she doesn't. Not at all.
+  it: No, non le piace. Per niente.
+  pron.it: nou, sci‣ *da*zënt. not ët o‣l.
 - Why not?
   it: Perché no?
   pron.it: wai not?
@@ -649,14 +691,20 @@ numeral.pron.it: *le*ssën ten
 title: Is there a chemist's?
 title.it: C'è una farmacia?
 
-voices: f m f m f m f
+voices: f m f m f m f m f
 dialogue:
 - Excuse me. Is there a chemist's near here?
   it: Scusi. C'è una farmacia (lett.: [una bottega] del farmacista) qui vicino?
   pron.it: ik*skyu‣z* mi‣. iz dheër ë *ke*mists nië hië?
-- Yes, there's one in the High Street.
-  it: Sì, ce n'è una nella via principale (la High Street).
-  pron.it: yes, dheëz wan in dhë hai stri‣t.
+- Yes, there's one in the High Street, close to the bank.
+  it: Sì, ce n'è una nella via principale (la High Street), vicino alla banca.
+  pron.it: yes, dheëz wan in dhë hai stri‣t, klous të dhë bènk.
+- I think it's open all day.
+  it: Credo che sia aperta tutto il giorno.
+  pron.it: ai θink its *ou*pën o‣l dei.
+- Not true. It's closed for lunch, and in the evening.
+  it: Non è vero. È chiusa all'ora di pranzo e la sera.
+  pron.it: not tru‣. its klouzd fë lanc', ënd in dhi *i‣v*ning.
 - Is it open on Sundays?
   it: È aperta la domenica (lett.: nelle domeniche)?
   pron.it: iz it *ou*pën on *san*deiz?
@@ -666,9 +714,9 @@ dialogue:
 - Nothing?
   it: Niente?
   pron.it: *na*θing?
-- Only the pub.
-  it: Solo il pub.
-  pron.it: *oun*li dhë pab.
+- Only the pub, and maybe the chip shop.
+  it: Solo il pub, e forse la friggitoria (lett.: il negozio di patatine fritte).
+  pron.it: *oun*li dhë pab, ënd *mei*bi‣ dhë cip sciop.
 - Thank you. Where's the pub?
   it: Grazie. Dov'è il pub?
   pron.it: θènk yu‣. weëz dhë pab?
@@ -720,26 +768,38 @@ numeral.pron.it: *le*ssën i*le*vën
 title: Can you cook?
 title.it: Sai cucinare?
 
-voices: f m f m f m f
+voices: f m f m f m f m f m f
 dialogue:
 - Can you cook?
   it: Sai cucinare (lett.: puoi cucinare)?
   pron.it: kën yu kuk?
-- Yes, I can.
-  it: Sì, so farlo (sì, io posso).
-  pron.it: yes, ai kèn.
+- Yes, I can. Pasta, mostly.
+  it: Sì, so farlo (sì, io posso). Soprattutto la pasta.
+  pron.it: yes, ai kèn. *pè*stë, *moust*li.
+- Good. Who does the shopping?
+  it: Bene. Chi fa la spesa?
+  pron.it: gud. hu‣ dëz dhë *scio*ping?
+- I do, every Saturday, with a list.
+  it: Io, ogni sabato, con la lista (lett.: con una lista).
+  pron.it: ai du‣, *ev*ri *sè*tëdei, widh ë list.
 - Can you clean?
   it: Sai pulire?
   pron.it: kën yu kli‣n?
-- Yes, I can.
-  it: Sì, so farlo.
-  pron.it: yes, ai kèn.
+- Yes, I can. I'm pretty tidy.
+  it: Sì, so farlo. Sono abbastanza ordinato.
+  pron.it: yes, ai kèn. aim *pri*ti *tai*di.
+- Do you like the housework, then?
+  it: Allora ti piacciono le faccende di casa?
+  pron.it: du‣ yu laik dhë *hau*swë‣k, dhen?
+- Not really. It's hard. I prefer the cooking.
+  it: Non molto. È faticoso. Preferisco cucinare (lett.: preferisco la cucina).
+  pron.it: not *rië*li. its ha‣d. ai pri*fë‣* dhë *ku*king.
 - Can you play the guitar?
   it: Sai suonare la chitarra?
   pron.it: kën yu plei dhë ghi*ta‣*?
-- No, I can't.
-  it: No, non so farlo (no, io non posso).
-  pron.it: nou, ai ka‣nt.
+- No, I can't. I'm hopeless at music, believe me.
+  it: No, non so farlo (no, io non posso). Credimi, per la musica sono un disastro.
+  pron.it: nou, ai ka‣nt. aim *hou*plës ët *myu‣*zik, bi*li‣v* mi‣.
 - Perfect. The last one played the guitar all night.
   it: Perfetto. L'ultimo suonava la chitarra tutta la notte (lett.: l'ultimo [uno] ha suonato la chitarra tutta la notte).
   pron.it: *pë‣*fikt. dhë la‣st wan pleid dhë ghi*ta‣*r o‣l nait.
@@ -793,20 +853,32 @@ numeral.pron.it: *le*ssën twelv
 title: A pink umbrella
 title.it: Un ombrello rosa
 
-voices: f m f m f m
+voices: m f m f m f m f m f
 dialogue:
-- Excuse me. Is this your umbrella?
-  it: Scusi. È suo (lett.: tuo) questo ombrello?
-  pron.it: ik*skyu‣z* mi‣. iz dhis yo‣r am*bre*lë?
+- Excuse me. Is this your umbrella, by any chance?
+  it: Scusi. È suo (lett.: tuo) questo ombrello, per caso?
+  pron.it: ik*skyu‣z* mi‣. iz dhis yo‣r am*bre*lë, bai *e*ni cia‣ns?
 - No, it's my husband's.
   it: No, è di mio marito (lett.: è [quello] del mio marito).
   pron.it: nou, its mai *haz*bëndz.
-- It's pink!
-  it: È rosa!
-  pron.it: its pink!
+- Is he here now?
+  it: È qui adesso?
+  pron.it: iz hi‣ hië nau?
+- No, he's at work, in the city.
+  it: No, è al lavoro, in città.
+  pron.it: nou, hi‣z ët wë‣k, in dhë *si*ti.
+- It's pink! Really pink!
+  it: È rosa! Rosa davvero!
+  pron.it: its pink! *rië*li pink!
 - Yes. Pink is his favourite colour.
   it: Sì. Il rosa è il suo colore preferito (di lui).
   pron.it: yes. pink iz hiz *feiv*rit *ka*lë.
+- Does he take it to work?
+  it: Lo porta al lavoro?
+  pron.it: dëz hi‣ teik it të wë‣k?
+- Every day, even when it's sunny. He loves it.
+  it: Ogni giorno, anche quando c'è il sole. Ci tiene molto.
+  pron.it: *ev*ri dei, *i‣*vën wen its *sa*ni. hi‣ lavz it.
 - And what's your favourite colour?
   it: E il suo colore preferito qual è (e che cos'è il suo colore preferito)?
   pron.it: ënd wots yo‣ *feiv*rit *ka*lë?
@@ -860,29 +932,41 @@ numeral.pron.it: *le*ssën θë‣*ti‣n*
 title: Half past eight
 title.it: Le otto e mezza
 
-voices: f m f m f m f m
+voices: f m f m f m f m f m f m
 dialogue:
-- It's cold, isn't it?
-  it: Fa freddo, vero (lett.: è freddo, non è)?
-  pron.it: its kould, *i*zënt it?
-- Very. What time is it?
-  it: Molto. Che ore sono (lett.: che ora è)?
-  pron.it: *ve*ri. wot taim iz it?
+- It's cold, isn't it? My hands are blue.
+  it: Fa freddo, vero (lett.: è freddo, non è)? Ho le mani blu.
+  pron.it: its kould, *i*zënt it? mai hèndz ë blu‣.
+- Very. What time is it? I'm frozen.
+  it: Molto. Che ore sono (lett.: che ora è)? Sono congelato.
+  pron.it: *ve*ri. wot taim iz it? aim *frou*zën.
 - Half past eight.
   it: Le otto e mezza (lett.: mezzo passato otto).
   pron.it: ha‣f pa‣st eit.
-- The shop opens at nine.
-  it: Il negozio apre alle nove.
-  pron.it: dhë sciop *ou*pënz ët nain.
+- The shop opens at nine, not earlier.
+  it: Il negozio apre alle nove, non prima.
+  pron.it: dhë sciop *ou*pënz ët nain, not *ë‣*lië.
+- Oh dear, we're early again.
+  it: Oh, accidenti, siamo di nuovo in anticipo.
+  pron.it: ou dië, wiër *ë‣*li ë*ghen*.
+- Yes, it always happens to us.
+  it: Sì, succede sempre a noi (lett.: a noi succede sempre).
+  pron.it: yes, it *o‣l*weiz *hè*pënz tu as.
 - Let's have a coffee, then.
   it: Allora prendiamo un caffè (lett.: abbiamo un caffè, allora).
   pron.it: lets hèv ë *ko*fi, dhen.
 - Good idea. There's a café over there.
   it: Buona idea. C'è un bar laggiù (lett.: oltre là).
   pron.it: gud ai*dië*. dheëz ë *kè*fei *ou*vë dheë.
-- Is it open?
-  it: È aperto?
-  pron.it: iz it *ou*pën?
+- Let's go through the park.
+  it: Passiamo dal parco.
+  pron.it: lets gou θru‣ dhë pa‣k.
+- Yes, it's only two minutes away.
+  it: Sì, è a soli due minuti.
+  pron.it: yes, its *oun*li tu‣ *mi*nits ë*wei*.
+- Is it open yet?
+  it: È già aperto?
+  pron.it: iz it *ou*pën yet?
 - It opens at ten.
   it: Apre alle dieci.
   pron.it: it *ou*pënz ët ten.
