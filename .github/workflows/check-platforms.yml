@@ -22,7 +22,7 @@ jobs:
         os: [ubuntu-22.04, windows-latest, macos-15, macos-15-intel]
     runs-on: ${{ matrix.os }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
       - uses: dtolnay/rust-toolchain@stable
       - name: Linux libraries
         if: runner.os == 'Linux'

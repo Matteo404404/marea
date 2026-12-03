@@ -54,7 +54,7 @@ jobs:
             voice: marea-voice-macos-x86_64.tar.gz
     runs-on: ${{ matrix.os }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
       - uses: dtolnay/rust-toolchain@stable
       - name: Linux libraries
         if: runner.os == 'Linux'
@@ -192,7 +192,7 @@ jobs:
           if (Test-Path $key) { throw 'uninstall entry left behind' }
           if (!(Test-Path "$env:APPDATA\Marea\progress.json")) { throw 'progress deleted' }
           'setup ok'
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: ${{ matrix.target }}
           # the matrix file, the speech engine, plus the Windows setup or the macOS disk image
@@ -208,7 +208,7 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v7
         with:
           path: dist
           merge-multiple: true
@@ -233,7 +233,7 @@ jobs:
           test -f dist/lingua-onde-windows-x86_64.exe
           test -f dist/lingua-onde-macos-arm64.zip
           test -f dist/lingua-onde-macos-x86_64.zip
-      - uses: softprops/action-gh-release@v2
+      - uses: softprops/action-gh-release@v3
         with:
           generate_release_notes: true
           # above the generated notes: one download per system
