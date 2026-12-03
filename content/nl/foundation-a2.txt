@@ -1507,24 +1507,31 @@ numeral.pron.it: driën*ve‣r*tëχstë lès
 title: Gisteravond
 title.it: Ieri sera
 
+voices: f m f m f m f m f m f m f m f
+
 dialogue:
 - Waar was u gisteravond om negen uur?
   it: Dov'era lei ieri sera alle nove?
   pron.it: … χIstër*a‣*vont …
-- Thuis. Ik was aan het koken.
-  it: A casa. Stavo cucinando.
-  pron.it: tœis …
+- Thuis. Ik was aan het koken, zoals altijd.
+  it: A casa. Stavo cucinando, come sempre.
 - En daarna?
   it: E dopo?
-- Daarna belde ik mijn moeder.
-  it: Poi ho chiamato mia madre.
-  pron.it: … *bèl*dë … *mu*dër
+- Daarna belde ik mijn moeder. Dat doe ik vaak.
+  it: Poi ho chiamato mia madre. Lo faccio spesso.
+  pron.it: … *bèl*dë … *mu*dër …
+- Waar ging het gesprek over?
+  it: Di che cosa si parlava? (lett.: dove andava il discorso?)
+  pron.it: … χIng … χë*sprèk* …
+- Over de vakantie. Dat vertelt ze elke week.
+  it: Delle vacanze. Me lo racconta ogni settimana.
+  pron.it: … va*kan*si … fër*tèlt* …
 - Hoe lang praatte u?
   it: Quanto ha parlato?
   pron.it: … *pra‣*të …
-- Twee uur. Zij praatte, ik luisterde.
-  it: Due ore. Parlava lei, io ascoltavo.
-  pron.it: … *lœi*stërdë
+- Twee uur. Zij praatte, ik luisterde. Ik zei helemaal niets.
+  it: Due ore. Parlava lei, io ascoltavo. Non ho detto proprio niente (ho detto niente del tutto).
+  pron.it: … *lœi*stërdë … sèi …
 - En toen?
   it: E poi?
 - Toen stopte ze. Ik zette de televisie aan.
@@ -1533,9 +1540,9 @@ dialogue:
 - Wat zag u?
   it: Cosa ha visto?
   pron.it: … saχ …
-- Een detective. Maar ik viel in slaap.
-  it: Un poliziesco. Ma mi sono addormentato.
-  pron.it: … di*tèk*tIf … fil …
+- Een detective. Maar ik viel in slaap, misschien na een kwartier.
+  it: Un poliziesco. Ma mi sono addormentato, forse dopo un quarto d'ora.
+  pron.it: … di*tèk*tIf … fil … kwar*ti‣r*
 - Wie was de dader?
   it: Chi era l'assassino?
   pron.it: … *da‣*dër
@@ -1588,13 +1595,20 @@ numeral.pron.it: virën*ve‣r*tëχstë lès
 title: Als het mooi weer is
 title.it: Se fa bel tempo
 
+voices: m f m m f m f m f m f m f
+
 dialogue:
 - Als het mooi weer is, gaan we naar het strand.
   it: Se fa bel tempo, andiamo in spiaggia.
   pron.it: … strant
-- Als we naar het strand gaan, moeten we vroeg vertrekken.
-  it: Se andiamo in spiaggia, dobbiamo partire presto.
-  pron.it: … *mu*të … vruχ fër*trè*kë
+- Neem je dan een handdoek en de andere dingen mee?
+  it: Allora porti l'asciugamano e le altre cose?
+  pron.it: … han*duk* …
+- Ja, en ook een boek, want het is daar rustig.
+  it: Sì, e anche un libro, perché lì è tranquillo (lett.: perché è lì tranquillo).
+- Als we naar het strand gaan, moeten we vroeg vertrekken, anders is er geen plek meer.
+  it: Se andiamo in spiaggia, dobbiamo partire presto, altrimenti non c'è più posto.
+  pron.it: … *mu*të … fër*trè*kë *an*dërs …
 - Als we vroeg vertrekken, moet ik vroeg opstaan.
   it: Se partiamo presto, devo alzarmi presto.
   pron.it: … *op*sta‣n
@@ -1603,9 +1617,9 @@ dialogue:
   pron.it: … *op*sta‣t … scia*χrèi*nëχ
 - Ik ben niet chagrijnig. Ik ben alleen moe.
   it: Non sono di cattivo umore. Sono solo stanco.
-- En ik verveel me op het strand.
-  it: E in spiaggia mi annoio.
-  pron.it: … fër*ve‣l* …
+- En ik verveel me op het strand, zeker als het warm is.
+  it: E in spiaggia mi annoio, soprattutto quando fa caldo (lett.: quando è caldo).
+  pron.it: … fër*ve‣l* … warm …
 - Wanneer is het eigenlijk mooi weer?
   it: Quando fa bel tempo, in realtà?
 - Zondag.
@@ -1664,41 +1678,44 @@ numeral.pron.it: vèifën*ve‣r*tëχstë lès
 title: Ik verveel me
 title.it: Mi annoio
 
+voices: f m f m f m f m f m f m f m
+
 dialogue:
-- Ik verveel me.
-  it: Mi annoio.
-- Ga je je dan wassen.
-  it: Allora vai a lavarti.
-  pron.it: … *wa*ssë
-- Ik heb me al gewassen.
-  it: Mi sono già lavato.
-  pron.it: … χë*wa*ssë
-- Kleed je aan.
-  it: Vestiti.
+- Ik verveel me. Ik zit hier al de hele ochtend.
+  it: Mi annoio. Sono qui seduto da tutta la mattina.
+  pron.it: … sIt … *oχ*tënt
+- Ga je je dan wassen. Dan voel je je beter.
+  it: Allora vai a lavarti. Così ti senti meglio (lett.: allora ti senti meglio).
+  pron.it: … *wa*ssë … vul …
+- Ik heb me al gewassen, en mijn tanden ook.
+  it: Mi sono già lavato, e anche i denti.
+  pron.it: … χë*wa*ssë … *tan*dë …
+- Kleed je aan, want we gaan zo weg.
+  it: Vestiti, perché fra poco usciamo.
   pron.it: kle‣t …
-- Ik heb me al aangekleed.
-  it: Mi sono già vestito.
-  pron.it: … *a‣n*χëkle‣t
-- Kam je haar.
-  it: Pettinati.
+- Ik heb me al aangekleed. Vind je dat niet goed?
+  it: Mi sono già vestito. Non ti sembra bene?
+  pron.it: … *a‣n*χèklet …
+- Kam je haar. Je haar ziet er nog niet goed uit.
+  it: Pettinati. I capelli non sono ancora a posto (lett.: i tuoi capelli non sono ancora in ordine).
   pron.it: kam …
 - Dat heb ik ook al gedaan.
   it: Anche questo l'ho già fatto.
-- Hoe voel je je?
-  it: Come ti senti?
-  pron.it: … vul …
-- Ik voel me niet lekker.
-  it: Non mi sento bene.
-  pron.it: … ful …
+- Hoe voel je je op dit moment?
+  it: Come ti senti in questo momento?
+- Ik voel me niet lekker. Mijn hoofd doet pijn.
+  it: Non mi sento bene. Mi fa male la testa (lett.: la mia testa mi fa male).
+  pron.it: … ho‣f …
 - Waarom niet?
   it: Perché no?
-- Omdat ik me verveel.
-  it: Perché mi annoio.
-- Ik verveel me ook.
-  it: Anch'io mi annoio.
-- Zullen we naar huis gaan?
-  it: Andiamo a casa?
-  pron.it: … hœis …
+- Omdat ik me verveel. Hier is niets te doen.
+  it: Perché mi annoio. Qui non c'è niente da fare (lett.: qui è niente da fare).
+- Ik verveel me ook. Wat kunnen we dan doen?
+  it: Anch'io mi annoio. Cosa possiamo fare, allora?
+  pron.it: … *kœ*në …
+- Zullen we naar huis gaan, of een ijsje halen?
+  it: Andiamo a casa, o prendiamo un gelato?
+  pron.it: … *èi*scë *ha‣*lë
 - Nee! Het is vakantie!
   it: No! È vacanza!
   pron.it: … fa*kan*si
@@ -1749,37 +1766,44 @@ numeral.pron.it: zezën*ve‣r*tëχstë lès
 title: Toen ik klein was
 title.it: Quando ero piccolo
 
+voices: m f m f m f m f m f m f m f
+
 dialogue:
-- Toen ik klein was, liep ik elke dag naar school.
-  it: Da piccolo andavo a scuola a piedi, ogni giorno.
-  pron.it: … lip … sχo‣l
+- Toen ik klein was, liep ik elke dag naar school, net als alle kinderen.
+  it: Da piccolo andavo a scuola a piedi ogni giorno, come tutti i bambini.
+  pron.it: … lip … *a*lë *kIn*dërë
 - Hoe ver?
   it: Quanto era lontana?
 - Tien kilometer.
   it: Dieci chilometri.
   pron.it: … kilo*me‣*tër
+- Was dat niet te ver voor een kind?
+  it: Non era troppo lontano per un bambino?
+  pron.it: … kInt
+- Nee, dat was gewoon zo.
+  it: No, era così e basta (lett.: era gewoon così).
+  pron.it: … χë*wo‣n* …
 - Elke dag?
   it: Tutti i giorni?
-- In de regen, in de sneeuw.
-  it: Con la pioggia, con la neve.
-  pron.it: … sne‣u
+- In de regen, in de sneeuw. Mijn handen waren dan koud.
+  it: Con la pioggia, con la neve. Allora avevo le mani fredde (lett.: le mie mani erano allora fredde).
+  pron.it: … sne‣u … *han*dë …
 - Ook in de zomer?
   it: Anche d'estate?
   pron.it: … *zo‣*mër
-- Ook in de zomer. En de weg was bergop.
-  it: Anche d'estate. E la strada era in salita.
-  pron.it: … wèχ … bër*χop*
+- Ook in de zomer. En de weg was bergop, echt waar.
+  it: Anche d'estate. E la strada era in salita, davvero.
+  pron.it: … bër*χop* …
 - En terug?
   it: E al ritorno?
   pron.it: … të*rœχ*
-- Terug ook bergop.
-  it: Anche al ritorno, in salita.
-  pron.it: të*rœχ* … bër*χop*
+- Terug ook bergop. Dan was ik pas moe.
+  it: Anche al ritorno in salita. Solo allora ero stanco.
 - En had je geen fiets?
   it: E non avevi la bici?
-- Nee, ik had geen fiets. Ik liep.
-  it: No, non avevo la bici. Camminavo.
-  pron.it: … lip
+- Nee, ik had geen fiets. Ik liep, en ik was blij als ik thuis was.
+  it: No, non avevo la bici. Camminavo, e ero felice quando arrivavo a casa (lett.: ero felice quando ero a casa).
+  pron.it: … blèi …
 - Maar opa, Nederland is plat.
   it: Ma nonno, i Paesi Bassi sono piatti.
   pron.it: … *o‣*pa … plat
@@ -1833,15 +1857,17 @@ numeral.pron.it: zevënën*ve‣r*tëχstë lès
 title: Een rekeninkje?
 title.it: Un conticino?
 
+voices: f m f f m f m f m f m f m m f
+
 dialogue:
 - Een tafeltje voor twee?
   it: Un tavolino per due?
   pron.it: … *ta‣*fëlcë …
-- Ja, graag. Bij het raam.
-  it: Sì, volentieri. Vicino alla finestra.
-  pron.it: … ra‣m
-- Dat kan. Gaat u maar zitten.
-  it: Certo. Si accomodi pure.
+- Ja, graag. Bij het raam. Dan zie ik de mensen op de fiets.
+  it: Sì, volentieri. Vicino alla finestra. Così vedo la gente in bici (lett.: vedo le persone sulla bici).
+  pron.it: … ra‣m …
+- Dat kan. Gaat u maar zitten. Ik kom zo even terug.
+  it: Certo. Si accomodi pure. Torno subito.
 - Wat wilt u drinken?
   it: Cosa desidera da bere?
   pron.it: … wIlt …
@@ -1851,16 +1877,23 @@ dialogue:
 - Iets erbij?
   it: Qualcos'altro?
   pron.it: … èr*bèi*
+- Wat heeft u vandaag?
+  it: Cosa c'è oggi? (lett.: cosa ha lei oggi?)
+  pron.it: … van*da‣χ*
+- Appeltaart, en die maken we zelf in onze eigen keuken. Ik breng hem zo.
+  it: Torta di mele, la facciamo noi in cucina. Gliela porto subito.
+  pron.it: *a*pëltart … *ma‣*kë … zèlf … *on*zë *èi*χë … brèng …
 - Een stukje appeltaart, alstublieft.
   it: Una fetta di torta di mele, per favore.
   pron.it: … *stœk*yë *a*pëlta‣rt …
-- Met slagroom?
-  it: Con la panna?
+- Met slagroom, of zonder?
+  it: Con la panna, o senza?
+  pron.it: … *son*dër
 - Een klein beetje.
   it: Solo un pochino.
-- En een bolletje ijs?
-  it: E una pallina di gelato?
-  pron.it: … *bo*lëcë …
+- En een bolletje ijs bij de taart?
+  it: E una pallina di gelato con la torta? (lett.: vicino alla torta?)
+  pron.it: … *bo*lècë …
 - Een heel klein bolletje.
   it: Una pallina piccolissima.
   pron.it: … *bo*lëcë
@@ -1916,6 +1949,8 @@ numeral.pron.it: aχtën*ve‣r*tëχstë lès
 title: Weet jij of ...?
 title.it: Sai se ...?
 
+voices: f m f m f m f m f m m f
+
 dialogue:
 - Weet jij of de sleutels in de keuken liggen?
   it: Sai se le chiavi sono in cucina?
@@ -1928,15 +1963,23 @@ dialogue:
 - Die staat op tafel.
   it: È sul tavolo.
   pron.it: … sta‣t …
+- Weet jij ook of de melk in de koelkast staat?
+  it: Sai anche se il latte è in frigo?
+- Dat weet ik niet, ik heb die niet gezien.
+  it: Non lo so, non l'ho visto (lett.: non so, non l'ho visto).
 - Weet jij wanneer we vertrekken?
   it: Sai quando partiamo?
-- Om half negen. Dat weet ik wel!
-  it: Alle otto e mezza. Lo so benissimo!
+- Om half negen. Dat weet ik wel! Dat heb ik net nog gezien.
+  it: Alle otto e mezza. Lo so benissimo! L'ho visto poco fa.
 - En weet je waar mijn bril is?
   it: E sai dove sono i miei occhiali?
   pron.it: … brIl …
-- Ik weet niet waar hij is.
-  it: Non so dov'è.
+- Ik weet niet waar hij is. Ben je hem kwijt?
+  it: Non so dov'è. L'hai perso? (sei lui perso?)
+  pron.it: … kwèit
+- Ja, ik heb overal gezocht.
+  it: Sì, ho cercato dappertutto.
+  pron.it: … ovë*ral* χë*zoχt*
 - Die zit op je neus.
   it: Ce l'hai sul naso!
   pron.it: … zIt … nø‣s
