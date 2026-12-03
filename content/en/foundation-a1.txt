@@ -1233,7 +1233,7 @@ numeral.pron.it: *le*ssën sik*sti‣n*
 title: Every morning
 title.it: Ogni mattina
 
-voices: f m f m f m f m f m
+voices: f m f m f m m f m f m f m
 dialogue:
 - What time do you get up?
   it: A che ora ti alzi?
@@ -1247,6 +1247,15 @@ dialogue:
 - Usually. I always go for a run before work.
   it: Di solito. Vado sempre a correre (lett.: vado per una corsa) prima del lavoro.
   pron.it: *yu‣*žuëli. ai *o‣l*weiz gou fër ë ran bi*fo‣* wë‣k.
+- Where do you run?
+  it: Dove vai a correre (lett.: dove vai per una corsa)?
+  pron.it: weë du‣ yu ran?
+- In the park, just around the corner.
+  it: Nel parco, proprio dietro l'angolo.
+  pron.it: in dhë pa‣k, giast ë*raund* dhë *ko‣*në.
+- It's still dark, so I wear warm clothes.
+  it: È ancora buio, quindi mi metto vestiti caldi (lett.: indosso vestiti caldi).
+  pron.it: its stil da‣k, sou ai weë wo‣m kloudhz.
 - Who goes with you?
   it: Chi viene con te (lett.: chi va con te)?
   pron.it: hu‣ gouz widh yu‣?
@@ -1313,7 +1322,7 @@ numeral.pron.it: *le*ssën sevën*ti‣n*
 title: At the doctor's
 title.it: Dal dottore
 
-voices: f m f m f m f m f m
+voices: f m f m f m f m f f f m
 dialogue:
 - Good morning. What's the matter?
   it: Buongiorno. Che cosa c'è che non va (lett.: qual è la questione)?
@@ -1330,18 +1339,24 @@ dialogue:
 - And here?
   it: E qui?
   pron.it: ënd hië?
-- Yes, a lot.
-  it: Sì, molto.
-  pron.it: yes, ë lot.
+- Yes, a lot, on this side.
+  it: Sì, molto, da questo lato.
+  pron.it: yes, ë lot, on dhis said.
 - Do you carry heavy things at work?
   it: Porta cose pesanti al lavoro?
   pron.it: du‣ yu *kè*ri *he*vi θingz ët wë‣k?
 - Yes, bags of soil, every day. I'm always careful.
   it: Sì, sacchi di terra, ogni giorno. Faccio sempre attenzione (lett. sono sempre attento).
   pron.it: yes, bègz ëv soil, *ev*ri dei. aim *o‣l*weiz *keë*fël.
+- Then bend your knees when you lift them.
+  it: Allora pieghi le ginocchia quando li solleva.
+  pron.it: dhen bend yo‣ ni‣z wen yu lift dhem.
 - You should rest all day. No gardening for two weeks.
   it: Dovrebbe riposare tutto il giorno. Niente giardinaggio per due settimane.
   pron.it: yu sciud rest o‣l dei. nou *ga‣*dëning fë tu‣ wi‣ks.
+- I'll give you a pill for the pain.
+  it: Le darò una pastiglia per il dolore (lett.: per il male).
+  pron.it: ail ghiv yu ë pil fë dhë pein.
 - But doctor, I'm a gardener. It's my job!
   it: Ma dottore, io faccio il giardiniere (lett.: sono un giardiniere). È il mio lavoro!
   pron.it: bat *dok*të, aim ë *ga‣*dënë. its mai giob!
@@ -1396,7 +1411,7 @@ numeral.pron.it: *le*ssën ei*ti‣n*
 title: Let's go out
 title.it: Usciamo!
 
-voices: f m f m f m f m
+voices: f m m f m m f m m f m
 dialogue:
 - Let's go out tonight. It won't cost much.
   it: Usciamo (lett.: lasciaci uscire) stasera. Non costerà molto.
@@ -1404,21 +1419,30 @@ dialogue:
 - Good idea. I'm sick of staying in.
   it: Buona idea. Sono stufo di stare in casa (lett.: sono malato di restare dentro).
   pron.it: gud ai*dië*. aim sik ëv *stei*ing in.
+- Let's dance all night, then.
+  it: Allora balliamo tutta la notte.
+  pron.it: lets da‣ns o‣l nait, dhen.
 - Why don't we invite Tom and Sue?
   it: Perché non invitiamo Tom e Sue?
   pron.it: wai dount wi‣ in*vait* tom ënd su‣?
 - Them? He talks about his car all evening, even at dinner.
   it: Loro? Lui parla della sua macchina tutta la sera, anche a cena.
   pron.it: dhem? hi‣ to‣ks ë*baut* hiz ka‣r o‣l *i‣v*ning, *i‣*vën ët *di*në.
+- I'm not sure I want to sit next to him.
+  it: Non sono sicuro di voler sedermi accanto a lui.
+  pron.it: aim not scio‣r ai wont të sit nekst të him.
 - And her?
   it: E lei?
   pron.it: ënd hë‣?
 - She talks about his car too.
   it: Anche lei parla della macchina di lui.
   pron.it: sci‣ to‣ks ë*baut* hiz ka‣ tu‣.
-- Let's not invite them, then. Let's invite your sister and her daughter.
-  it: Allora non invitiamoli (lett.: non lasciaci invitarli). Invitiamo tua sorella e sua figlia.
-  pron.it: lets not in*vait* dhem, dhen. lets in*vait* yo‣ *si*stër ënd hë *do‣*të.
+- Honestly, they're both a bit boring.
+  it: Sinceramente, sono tutti e due un po' noiosi.
+  pron.it: *o*nistli, dheë bouθ ë bit *bo‣*ring.
+- Let's not invite them, then. Let's invite your sister and her daughter. That's a good plan.
+  it: Allora non invitiamoli (lett.: non lasciaci invitarli). Invitiamo tua sorella e sua figlia. Ottima idea (lett.: è un buon piano).
+  pron.it: lets not in*vait* dhem, dhen. lets in*vait* yo‣ *si*stër ënd hë *do‣*të. dhèts ë gud plèn.
 - My sister? She talks about her dog all evening.
   it: Mia sorella? Lei parla del suo cane tutta la sera.
   pron.it: mai *si*stë? sci‣ to‣ks ë*baut* hë dog o‣l *i‣v*ning.
@@ -1467,7 +1491,7 @@ numeral.pron.it: *le*ssën nain*ti‣n*
 title: Happy birthday!
 title.it: Buon compleanno!
 
-voices: m f m f m f m f m f
+voices: m f m f f m f m m f f m f
 dialogue:
 - Happy birthday, Mary! How old are you?
   it: Buon compleanno, Mary! Quanti anni hai? (lett. quanto vecchio sei?)
@@ -1481,18 +1505,27 @@ dialogue:
 - Not today. Ask my father, he knows.
   it: Non oggi. Chiedilo a mio padre, lui lo sa.
   pron.it: not të*dei*. a‣sk mai *fa‣*dhë, hi‣ nouz.
+- He always knows everything, even my age.
+  it: Lui sa sempre tutto, anche la mia età.
+  pron.it: hi‣ *o‣l*weiz nouz *ev*riθing, *i‣*vën mai eig'.
 - Are you forty? Or forty-two?
   it: Hai quarant'anni (lett. sei quaranta)? O quarantadue?
   pron.it: a‣ yu *fo‣*ti? o‣ *fo‣*ti-tu‣?
 - No, I'm not! And I'm not forty-two.
   it: No! E non ne ho nemmeno quarantadue.
   pron.it: nou, aim not! ënd aim not *fo‣*ti-tu‣.
+- Really? That's a surprise.
+  it: Davvero? Che sorpresa.
+  pron.it: *rië*li? dhèts ë së*praiz*.
 - When were you born, then?
   it: Allora, quando sei nata (lett. quando eri nata)?
   pron.it: wen wë yu bo‣n, dhen?
 - On the third of May, in the morning.
   it: Il tre maggio (lett. il terzo di maggio), la mattina.
   pron.it: on dhë θë‣d ëv mei, in dhë *mo‣*ning.
+- My father says it was a cold morning.
+  it: Mio padre dice che quella mattina faceva freddo.
+  pron.it: mai *fa‣*dhë sez it wëz ë kould *mo‣*ning.
 - Which year? My uncle and aunt want to know too.
   it: Di che anno (lett. quale anno)? Anche mio zio e mia zia vogliono saperlo.
   pron.it: wic' yië? mai *an*kël ënd a‣nt wont të nou tu‣.
@@ -1547,7 +1580,7 @@ numeral.pron.it: *le*ssën *twen*ti
 title: Have we got any bread?
 title.it: Abbiamo del pane (lett. abbiamo qualche pane)?
 
-voices: f m f m f m f m f m
+voices: f m f m f m m f m m f m f m
 dialogue:
 - I'm going shopping. Have we got any bread?
   it: Vado a fare la spesa. Abbiamo del pane?
@@ -1555,18 +1588,30 @@ dialogue:
 - No, we haven't. And there isn't any milk at all.
   it: No, non ne abbiamo. E non c'è latte (lett. non c'è alcun latte), proprio per niente.
   pron.it: nou, wi‣ *hè*vënt. ënd dheër *i*zënt *e*ni milk ët o‣l.
+- Do we need a lemon as well?
+  it: Ci serve anche un limone?
+  pron.it: du‣ wi‣ ni‣d ë *le*mën ëz wel?
+- No, we don't. We've still got one.
+  it: No, non serve. Ne abbiamo ancora uno.
+  pron.it: nou, wi‣ dount. wi‣v stil got wan.
 - OK. I'll get a loaf and some milk. I'm hungry too.
   it: Va bene. Prendo (lett. prenderò) una pagnotta e un po' di latte. Anch'io ho fame (lett. sono affamato anch'io).
   pron.it: ou*kei*. ail ghet ë louf ënd sam milk. aim *han*gri tu‣.
 - Thank you. And get some eggs, please.
   it: Grazie. E prendi delle uova, per favore.
   pron.it: θènk yu‣. ënd ghet sam egz, pli‣z.
+- Get a big bag, not a small one.
+  it: Prendi un sacchetto grande, non piccolo.
+  pron.it: ghet ë big bèg, not ë smo‣l wan.
 - Do we need bread for tomorrow?
   it: Ci serve (lett. abbiamo bisogno di) pane anche per domani?
   pron.it: du‣ wi‣ ni‣d bred fë të*mo*rou?
 - Yes, get two, please.
   it: Sì, prendine due, per favore.
   pron.it: yes, ghet tu‣, pli‣z.
+- And get some butter as well.
+  it: E prendi anche del burro.
+  pron.it: ënd ghet sam *ba*tër ëz wel.
 - Is there any cheese?
   it: C'è del formaggio (lett. c'è qualche formaggio)?
   pron.it: iz dheër *e*ni ci‣z?
@@ -1807,11 +1852,17 @@ numeral.pron.it: *le*ssën *twen*ti-tu‣
 title: Yesterday
 title.it: Ieri
 
-voices: f m f m f m f m f m f
+voices: f m f m f m f m f m f m f m f
 dialogue:
 - I stayed at home yesterday, with the kids.
-  it: Ieri sono rimasto a casa, con i bambini.
+  it: Ieri sono rimasta a casa, con i bambini.
   pron.it: ai steid ët houm *ye*stëdei, widh dhë kidz.
+- Lucky you! Were the kids good?
+  it: Beato te (lett. sei fortunato)! I bambini sono stati buoni?
+  pron.it: *la*ki yu‣! wë‣ dhë kidz gud?
+- Mostly. They were a bit noisy.
+  it: Quasi sempre. Sono stati un po' rumorosi.
+  pron.it: *moust*li. dhei wër ë bit *noi*zi.
 - All day? What did you do around the house?
   it: Tutto il giorno? Che cosa hai fatto in casa (lett. intorno alla casa)?
   pron.it: o‣l dei? wot did yu du‣ ë*raund* dhë haus?
@@ -1822,7 +1873,7 @@ dialogue:
   it: Io ho pulito la cucina e lavato la macchina.
   pron.it: ai kli‣nd dhë *ki*cën ënd wosc't dhë ka‣.
 - Very busy! You're always busy.
-  it: Molto occupata! Sei sempre occupata.
+  it: Molto occupato! Sei sempre occupato.
   pron.it: *ve*ri *bi*zi! yo‣r *o‣l*weiz *bi*zi.
 - Sure, I work hard.
   it: Certo (lett. sicuro), lavoro sodo (lett. lavoro duro).
@@ -1836,6 +1887,12 @@ dialogue:
 - No, I didn't. I watched the film first.
   it: No. Prima ho guardato il film.
   pron.it: nou, ai didnt. ai woc't dhë film fë‣st.
+- Was the film any good?
+  it: Il film era bello?
+  pron.it: woz dhë film *e*ni gud?
+- I guess so. Nothing much happened in it.
+  it: Credo di sì (lett. lo credo). Non è successo molto nel film.
+  pron.it: ai ghes sou. *na*θing mac' *hè*pënd in it.
 - And then? Did you finally wash the car?
   it: E poi? Hai lavato finalmente la macchina?
   pron.it: ënd dhen? did yu *fai*nëli wosc' dhë ka‣?
@@ -1887,7 +1944,7 @@ numeral.pron.it: *le*ssën *twen*ti-θri‣
 title: A weekend in Bath
 title.it: Un fine settimana a Bath
 
-voices: f m f m f m f m f
+voices: f m f m f m f m f m f m f m f
 dialogue:
 - Good morning! Did you have a nice weekend?
   it: Buongiorno! Hai passato un bel fine settimana (lett. hai avuto un bel fine settimana)?
@@ -1895,12 +1952,24 @@ dialogue:
 - Lovely, thank you. We went to Bath with the family.
   it: Splendido, grazie. Siamo andati a Bath con la famiglia.
   pron.it: *lav*li, θènk yu‣. wi‣ went të ba‣θ widh dhë *fè*mili.
+- Was it warm in the city?
+  it: Faceva caldo in città?
+  pron.it: woz it wo‣m in dhë *si*ti?
+- Not really. But the wind was strong.
+  it: Non molto (lett. non davvero). Ma tirava un vento forte.
+  pron.it: not *rië*li. bat dhë wind wëz strong.
 - Did you see the Roman baths?
   it: Avete visto le terme romane?
   pron.it: did yu si‣ dhë *rou*mën ba‣dhz?
 - Yes, we did. We saw them from the café.
   it: Sì (lett. sì, l'abbiamo fatto). Le abbiamo viste dal bar.
   pron.it: yes, wi‣ did. wi‣ so‣ dhëm frëm dhë *kè*fei.
+- Did you like the baths?
+  it: Le terme vi sono piaciute?
+  pron.it: did yu laik dhë ba‣dhz?
+- We loved them, really.
+  it: Ci sono piaciute moltissimo (lett. le abbiamo adorate, davvero).
+  pron.it: wi‣ lavd dhem, *rië*li.
 - Didn't you go in, even for a moment?
   it: Non siete entrati, neanche per un momento? (lett. anche solo per un momento)
   pron.it: didnt yu gou in, *i‣*vën fër ë *mou*mënt?
@@ -1913,6 +1982,12 @@ dialogue:
 - We had a lot of tea, and we were warm.
   it: Abbiamo bevuto (lett. abbiamo avuto) un sacco di tè, e stavamo al caldo (e eravamo caldi).
   pron.it: wi‣ hèd ë lot ëv ti‣, ënd wi‣ wë wo‣m.
+- Was the tea good?
+  it: Il tè era buono?
+  pron.it: woz dhë ti‣ gud?
+- Very good, and the owner was sweet.
+  it: Buonissimo, e il proprietario era gentile (lett.: dolce).
+  pron.it: *ve*ri gud, ënd dhi *ou*në wëz swi‣t.
 - You had tea. Very English!
   it: Avete preso (lett. avuto) il tè. Molto inglese!
   pron.it: yu hèd ti‣. *ve*ri *in*glisc'!
@@ -1965,7 +2040,7 @@ numeral.pron.it: *le*ssën *twen*ti-fo‣
 title: Lost property
 title.it: Oggetti smarriti
 
-voices: f m f m f m f m f m
+voices: m f m f m f m f m f m f m f m f
 dialogue:
 - Excuse me. I lost my bag on the bus this morning.
   it: Mi scusi. Stamattina ho perso la borsa sull'autobus.
@@ -1976,18 +2051,36 @@ dialogue:
 - Yes, twice. I'm a bit worried.
   it: Sì, due volte. Sono un po' preoccupato (lett. sono un po' in pensiero).
   pron.it: yes, twais. aim ë bit *wa*rid.
+- Don't worry, we'll find it.
+  it: Non si preoccupi, la troviamo.
+  pron.it: dount *wa*ri, wi‣l faind it.
+- Thank you. It's very important to me.
+  it: Grazie. Ci tengo molto (lett. per me è molto importante).
+  pron.it: θènk yu‣. its *ve*ri im*po‣*tënt të mi‣.
 - What colour is it?
   it: Di che colore è (lett. che colore è)?
   pron.it: wot *ka*lër iz it?
 - Black. A big one, with a red handle.
   it: Nera. Una grande, con il manico rosso (lett. con un manico rosso).
   pron.it: blèk. ë big wan, widh ë red *hèn*dël.
+- Is it heavy? What's in it?
+  it: È pesante? Che cosa c'è dentro?
+  pron.it: iz it *he*vi? wots in it?
+- No, it's quite light. Only a book and some keys.
+  it: No, è piuttosto leggera. Solo un libro e delle chiavi.
+  pron.it: nou, its kwait lait. *oun*li ë buk ënd sam ki‣z.
 - Is this one yours? It's black.
   it: Questa è sua? È nera.
   pron.it: iz dhis wan yo‣z? its blèk.
 - No, mine is bigger. Much bigger.
   it: No, la mia è più grande. Molto più grande.
   pron.it: nou, main iz *bi*ghë. mac' *bi*ghë.
+- Take your time. Have a look.
+  it: Si prenda il suo tempo. Dia un'occhiata.
+  pron.it: teik yo‣ taim. hèv ë luk.
+- Thank you, you're very kind.
+  it: Grazie, è molto gentile.
+  pron.it: θènk yu‣, yo‣ *ve*ri kaind.
 - And this one? Whose is it?
   it: E questa? Di chi è?
   pron.it: ënd dhis wan? hu‣z iz it?
@@ -2046,17 +2139,23 @@ numeral.pron.it: *le*ssën *twen*ti-faiv
 title: Some more cake?
 title.it: Ancora un po' di torta?
 
-voices: f m f m f m f m f m
+voices: f m f m f m f m f m f m
 dialogue:
 - Would you like some more tea, dear?
-  it: Vuoi ancora un po' di tè (lett. vorresti qualche altro tè), cara?
+  it: Vuoi ancora un po' di tè (lett. vorresti qualche altro tè), caro?
   pron.it: wud yu laik sam mo‣ ti‣, dië?
-- No, thank you. But I'd love some cake.
-  it: No, grazie. Ma una fetta di torta la prenderei volentieri (lett. ma amerei un po' di torta).
-  pron.it: nou, θènk yu‣. bat aid lav sam keik.
+- No, thank you. But I'd love some cake, it smells so good.
+  it: No, grazie. Ma una fetta di torta la prenderei volentieri, ha un profumo buonissimo (lett. ma amerei un po' di torta).
+  pron.it: nou, θènk yu‣. bat aid lav sam keik, it smelz sou gud.
 - Some more cake? Here you are.
   it: Ancora torta? Ecco (qui tu sei).
   pron.it: sam mo‣ keik? hië yu a‣.
+- It looks absolutely wonderful, Gran. I'll take some for the kids.
+  it: Ha un aspetto (lett. sembra) davvero delizioso, nonna. Ne prendo un po' per i bambini.
+  pron.it: it luks èbsë*lu‣t*li *wan*dëfël, grèn. ail teik sam fë dhë kidz.
+- Sure, dear. Take as much as you like.
+  it: Certo, caro (lett. tesoro). Prendine quanto vuoi.
+  pron.it: scio‣, dië. teik ëz mac' ëz yu laik.
 - Is it the same recipe as last time?
   it: È la stessa ricetta dell'ultima volta?
   pron.it: iz it dhë seim *re*ssëpi ëz la‣st taim?
@@ -2069,9 +2168,9 @@ dialogue:
 - Do you like it? It's my recipe. I made it this morning.
   it: Ti piace? È la mia ricetta. L'ho fatta stamattina.
   pron.it: du‣ yu laik it? its mai *re*ssëpi. ai meid it dhis *mo‣*ning.
-- Oh yes, I love it.
-  it: Oh sì, la adoro.
-  pron.it: ou yes, ai lav it.
+- Oh yes, I love it, I really do.
+  it: Oh sì, la adoro, davvero (lett. la amo proprio).
+  pron.it: ou yes, ai lav it, ai *rië*li du‣.
 - I know. You've already had four pieces.
   it: Lo so. Ne hai già mangiati quattro pezzi (lett. hai già avuto quattro pezzi).
   pron.it: ai nou. yu‣v o‣l*re*di hèd fo‣ *pi‣*ssiz.
