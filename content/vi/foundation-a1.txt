@@ -55,12 +55,12 @@ ex1:
 ex2:
 - [Chào] ông!
   es: ¡Buenos días, señor!
-- Cô [tìm] [ai]?
-  es: ¿A quién busca usted?
+- Ông Nam [tìm] [ai]?
+  es: ¿A quién busca el señor Nam?
 - [Tôi] tìm ông Nam.
   es: Busco al señor Nam.
-- Mời cô [vào]!
-  es: ¡Pase, señorita!
+- Chào cô! Tôi tìm [ông].
+  es: ¡Buenos días, señorita! Busco al señor.
 
 culture.es:
 En Vietnam no se saluda con un «tú» o un «usted» fijo: se elige un título de parentesco según la edad y el sexo de la otra persona. Ông es para un hombre mayor, cô para una mujer más joven o de edad media, bà para una mujer mayor (la verás pronto). Antes del nombre propio suele ir ese título: ông Nam es «el señor Nam», no solo «Nam». En la puerta de una nhà ống (casa estrecha del casco antiguo de Hanói) es normal oír exactamente este intercambio: chào ông, chào cô y luego mời vào.
@@ -115,14 +115,14 @@ ex1:
   es: Gracias, señor.
 
 ex2:
-- Cô [uống] [gì]?
-  es: ¿Qué bebe usted?
-- Tôi uống [nước] [cam].
-  es: Bebo zumo de naranja.
-- [Đây] [là] nước cam.
-  es: Esto es zumo de naranja.
-- [Cảm] [ơn] ông.
-  es: Gracias, señor.
+- Ông Nam [uống] trà.
+  es: El señor Nam bebe té.
+- Cô uống [nước] [cam].
+  es: La señorita bebe zumo de naranja.
+- Ông uống trà. [Đây] [là] nước cam.
+  es: Usted bebe té. Esto es zumo de naranja.
+- [Cảm] [ơn] cô. Tôi uống trà.
+  es: Gracias, señorita. Yo bebo té.
 
 == 3 A1
 numeral: Bài thứ ba
@@ -171,16 +171,16 @@ ex1:
   es: ¡Siéntese, señorita!
 
 ex2:
-- Cô [có] mệt [không]?
-  es: ¿Está usted cansada?
-- Tôi [hơi] mệt.
-  es: Estoy un poco cansada.
-- Tôi [muốn] [ngồi].
-  es: Quiero sentarme.
-- [Không], cảm ơn ông.
-  es: No, gracias, señor.
-- Mời cô [ngồi]!
-  es: ¡Siéntese, señorita!
+- Ông Nam [có] muốn uống trà [không]?
+  es: ¿Quiere el señor Nam beber té?
+- Cô [hơi] mệt. Mời cô ngồi.
+  es: Está un poco cansada. Siéntese, señorita.
+- Tôi [muốn] [uống] trà.
+  es: Quiero beber té.
+- [Không], cảm ơn cô. Tôi mệt.
+  es: No, gracias, señorita. Estoy cansado.
+- Mời ông [ngồi] uống trà.
+  es: Siéntese a beber té, señor.
 
 == 4 A1
 numeral: Bài thứ tư
@@ -233,16 +233,16 @@ ex1:
   es: Soy española.
 
 ex2:
-- Cô [ấy] là [ai]?
-  es: ¿Quién es ella?
-- Hoa là [người] Việt Nam.
-  es: Hoa es vietnamita.
-- Hoa là người nước [nào]?
-  es: ¿De qué país es Hoa?
-- [Còn] cô?
-  es: ¿Y usted?
-- Tôi [là] người Tây Ban Nha.
-  es: Soy española.
+- Ông Nam là [người] nước nào?
+  es: ¿De qué país es el señor Nam?
+- Cô ấy [là] người Tây Ban Nha.
+  es: Ella es española.
+- Tôi uống trà. [Còn] ông Nam?
+  es: Yo bebo té. ¿Y el señor Nam?
+- Ông [ấy] là người Việt Nam.
+  es: Él es vietnamita.
+- Ông Nam là [ai]?
+  es: ¿Quién es el señor Nam?
 
 culture.es:
 Los nombres vietnamitas suelen ir en el orden apellido + nombre intermedio + nombre de pila, pero en el trato diario se usa solo el nombre de pila, a menudo con el título de parentesco: cô Hoa, ông Nam (lección 1). El apellido casi nunca entra en el saludo. Tây Ban Nha es España, dicho en tres sílabas a la vietnamita; Việt Nam es Vietnam.
@@ -298,16 +298,16 @@ ex1:
   es: ¿Dónde trabaja usted?
 
 ex2:
-- Bà ấy [là] giáo viên.
-  es: Ella es profesora.
-- Ông là kỹ sư, [phải] [không]?
-  es: Usted es ingeniero, ¿verdad?
-- [Vâng], tôi là kỹ sư.
-  es: Sí, soy ingeniero.
-- Ông làm [ở] [đâu]?
-  es: ¿Dónde trabaja usted?
-- [Ở] Hà Nội.
-  es: En Hanói.
+- Cô Hoa [là] kỹ sư.
+  es: La señorita Hoa es ingeniera.
+- Bà Lan là giáo viên, [phải] [không]?
+  es: La señora Lan es profesora, ¿verdad?
+- [Vâng], bà ấy là người Hà Nội.
+  es: Sí, ella es de Hanói.
+- Cô Hoa làm [ở] [đâu]?
+  es: ¿Dónde trabaja la señorita Hoa?
+- Tôi làm [ở] Hà Nội.
+  es: Trabajo en Hanói.
 
 == 6 A1
 numeral: Bài thứ sáu
@@ -332,7 +332,7 @@ dialogue:
   es: ¿Pequeña pero bonita? (pequeña pero bonita)
   pron.es: ñò✓ ma→ dèp↓?
 - Đẹp… và xe máy của hàng xóm cũng ngủ trong nhà tôi!
-  es: Bonita… ¡y la moto del vecino también duerme en mi casa!
+  es: Bonita… ¡y la moto del vecino también duerme en mi casa! (bonita… y moto de vecino también dormir en casa yo)
   pron.es: dèp↓… va→ sè→ măi↑ cuơ✓ hang→ sòm↑ cung✓ ngu✓ chòng→ ña→ toi→!
 
 sounds.es:
@@ -360,16 +360,16 @@ ex1:
   es: La moto del vecino.
 
 ex2:
-- Tôi ở [gần] [đây].
-  es: Vivo cerca de aquí.
-- Nhà [tôi] nhỏ.
-  es: Mi casa es pequeña.
-- Nhỏ [mà] đẹp.
-  es: Pequeña pero bonita.
-- Xe máy [của] hàng xóm.
-  es: La moto del vecino.
-- Xe máy cũng [ngủ] trong nhà tôi.
-  es: La moto también duerme en mi casa.
+- Ông Nam ở [gần] hồ.
+  es: El señor Nam vive cerca del lago.
+- Nhà [của] cô Hoa đẹp.
+  es: La casa de la señorita Hoa es bonita.
+- Xe máy nhỏ [mà] đẹp.
+  es: La moto es pequeña pero bonita.
+- Hàng xóm [cũng] ở gần hồ.
+  es: El vecino también vive cerca del lago.
+- Tôi [ngủ] trong nhà nhỏ.
+  es: Duermo en la casa pequeña.
 
 culture.es:
 La xe máy es el transporte diario de Hanói: al trabajo, al mercado, a casa. Por la noche muchas se guardan dentro de la casa o en la planta baja, porque en la calle no siempre hay sitio seguro. Una nhà ống estrecha puede tener la moto «durmiendo» junto a la puerta. No es broma de la lección: es la vida cotidiana.
@@ -390,27 +390,27 @@ dialogue:
   pron.es: chau→ ong→!
   refs: 1
 - Chào cô! Mời cô vào!
-  es: ¡Buenos días, señorita! ¡Pase!
+  es: ¡Buenos días, señorita! ¡Pase! (saludar señorita! invitar señorita entrar!)
   pron.es: chau→ co→! mơi→ co→ vau→!
   refs: 1
 - Cô uống gì?
-  es: ¿Qué bebe usted?
+  es: ¿Qué bebe usted? (señorita beber qué)
   pron.es: co→ uơng↑ zi→?
   refs: 2
 - Tôi uống nước cam. Ông là kỹ sư, phải không?
-  es: Bebo zumo de naranja. Usted es ingeniero, ¿verdad?
+  es: Bebo zumo de naranja. Usted es ingeniero, ¿verdad? (yo beber agua naranja. señor es ingeniero, ¿cierto no?)
   pron.es: toi→ uơng↑ nươc↑ cam→. ong→ la→ qui✓ sư→, fai✓ jong→?
   refs: 2 5
 - Vâng, tôi là kỹ sư. Còn cô?
-  es: Sí, soy ingeniero. ¿Y usted?
+  es: Sí, soy ingeniero. ¿Y usted? (sí, yo es ingeniero. y señorita)
   pron.es: vơng→, toi→ la→ qui✓ sư→. còn→ co→?
   refs: 4 5
 - Tôi là người Tây Ban Nha. Cô ấy là ai?
-  es: Soy española. ¿Quién es ella?
+  es: Soy española. ¿Quién es ella? (yo es persona España. señorita aquella es quién)
   pron.es: toi→ la→ ngươi→ tơi→ ban→ ña→. co→ ơi↑ la→ ai→?
   refs: 4
 - Cô ấy là Hoa. Cô ở đâu?
-  es: Ella es Hoa. ¿Dónde vive usted?
+  es: Ella es Hoa. ¿Dónde vive usted? (señorita aquella es Hoa. señorita vivir dónde)
   pron.es: co→ ơi↑ la→ hua→. co→ ơ✓ dơu→?
   refs: 4 6
 - Tôi ở gần đây, gần hồ. Nhà tôi nhỏ mà đẹp.
@@ -539,22 +539,22 @@ ex1:
   es: ¿Quiere usted ir a comer pho?
 - Chúng ta đi uống trà đi!
   es: ¡Vamos a tomar un té!
-- Có một quán phở gần hồ.
-  es: Hay un puesto de pho cerca del lago.
-- Anh ăn gì?
-  es: ¿Qué comes?
+- Có một quán cơm gần nhà tôi.
+  es: Hay un puesto de arroz cerca de mi casa.
+- Anh uống gì?
+  es: ¿Qué bebes?
 
 ex2:
-- Chúng ta [đi] ăn cơm [đi]!
+- Cô Hoa [thích] ăn phở bò.
+  es: A la señorita Hoa le gusta comer pho de ternera.
+- Cô có [thích] nước cam [không]?
+  es: ¿Le gusta el zumo de naranja?
+- Tôi thích xe máy [lắm].
+  es: Me gusta mucho la moto.
+- Gần hồ có [một] quán phở bò.
+  es: Cerca del lago hay un puesto de pho de ternera.
+- [Đi] ăn cơm thôi!
   es: ¡Vamos a comer!
-- Anh có [thích] phở [không]?
-  es: ¿Te gusta el pho?
-- Thích [lắm].
-  es: Me gusta mucho.
-- Có [một] quán phở gần đây.
-  es: Hay un puesto de pho cerca de aquí.
-- [Đi] thôi!
-  es: ¡Vamos ya!
 
 culture.es:
 El phở es el plato diario de Hanói: se come de desayuno y también a mediodía. Phở bò es con ternera; phở gà, con pollo. Se pide en un quán (puesto o local pequeño), a menudo de pie o en banquetas bajas. No es solo «sopa»: es la comida completa de la mañana para mucha gente.
@@ -613,16 +613,16 @@ ex1:
   es: ¿Por qué está usted cansada?
 
 ex2:
-- Nhà [rộng] [quá]!
-  es: ¡Qué casa tan grande!
-- Có [mấy] phòng?
-  es: ¿Cuántas habitaciones hay?
-- Có [bốn] phòng.
-  es: Hay cuatro habitaciones.
-- Phòng nhỏ [này].
-  es: Esta habitación pequeña.
-- Hai [cái] giường. Một [cái] của tôi.
-  es: Dos camas. Una es mía.
+- Nhà ông Nam [rộng] [quá]!
+  es: ¡Qué grande es la casa del señor Nam!
+- Nhà hàng xóm có [mấy] phòng?
+  es: ¿Cuántas habitaciones tiene la casa del vecino?
+- Tôi có [hai] con mèo.
+  es: Tengo dos gatos.
+- Con mèo [này] ngủ trong nhà tôi.
+  es: Este gato duerme en mi casa.
+- Nhà tôi có bốn [cái] giường.
+  es: En mi casa hay cuatro camas.
 
 culture.es:
 En el casco antiguo de Hanói muchas casas son nhà ống: fachada estrecha (a veces solo unos metros) y varios pisos hacia arriba. Por fuera parecen delgadas; por dentro hay más habitaciones de lo que parece. Por eso «nhà rộng quá» puede sorprender a quien solo mira la calle.
@@ -671,8 +671,8 @@ notes.es:
 ex1:
 - Nhà chị có xa không?
   es: ¿Tu casa está lejos?
-- Đi thẳng, rồi rẽ phải.
-  es: Todo recto, luego a la derecha.
+- Đi thẳng năm phút, rồi rẽ phải.
+  es: Todo recto cinco minutos, luego a la derecha.
 - Tôi muốn mua xoài.
   es: Quiero comprar mangos.
 - Chợ ở gần đây. Năm phút.
@@ -681,16 +681,16 @@ ex1:
   es: ¿Te gustan los mangos?
 
 ex2:
-- Chợ Đồng Xuân [ở] [đâu]?
-  es: ¿Dónde está el mercado Đồng Xuân?
-- Đi [thẳng], rồi rẽ [trái].
-  es: Siga todo recto, luego gire a la izquierda.
-- [Xa] không?
-  es: ¿Está lejos?
-- Không [xa]. [Năm] phút.
-  es: No está lejos. Cinco minutos.
-- Cảm ơn [chị]!
-  es: ¡Gracias!
+- Nhà chị [ở] [đâu]?
+  es: ¿Dónde está tu casa?
+- Rẽ [trái], rồi đi [thẳng].
+  es: Gire a la izquierda, luego siga recto.
+- Nhà hàng xóm có [xa] không?
+  es: ¿Está lejos la casa del vecino?
+- Chợ gần nhà tôi. [Bốn] phút.
+  es: El mercado está cerca de mi casa. Cuatro minutos.
+- Chị [mua] [xoài] ở chợ.
+  es: Compras mangos en el mercado.
 
 culture.es:
 En Hanói se pregunta el camino en la calle todo el rato, y la gente responde con đi thẳng, rẽ trái, rẽ phải. Los mercados de barrio (chợ) venden fruta, verdura y de todo; Đồng Xuân es el grande del centro. Chị es el trato natural con una mujer de edad parecida o un poco mayor: no hace falta ser familia.
@@ -739,8 +739,8 @@ notes.es:
 ex1:
 - Cô đi chợ bằng gì?
   es: ¿En qué va usted al mercado?
-- Tôi đi bằng xe máy. Nhanh lắm!
-  es: Voy en moto. ¡Es muy rápido!
+- Chị tôi đi làm bằng xe máy. Nhanh lắm!
+  es: Mi hermana va al trabajo en moto. ¡Es muy rápido!
 - Nhà tôi có tám phòng.
   es: Mi casa tiene ocho habitaciones.
 - Xe đạp không nhanh, nhưng hay.
@@ -749,16 +749,16 @@ ex1:
   es: ¿Está usted bien?
 
 ex2:
-- Anh đi [làm] bằng [gì]?
-  es: ¿Con qué vas al trabajo?
-- Tôi đi [bằng] xe đạp.
-  es: Voy en bicicleta.
-- Hai [mươi] phút.
-  es: Veinte minutos.
-- Hay [quá]!
-  es: ¡Qué bien!
-- Nhanh… [nhưng] không [khỏe].
-  es: Rápido… pero no es sano.
+- Ông Nam đi [làm] bằng xe [đạp].
+  es: El señor Nam va al trabajo en bicicleta.
+- Hàng xóm đi chợ [bằng] xe máy.
+  es: El vecino va al mercado en moto.
+- Chợ xa nhà tôi. Năm [mươi] phút.
+  es: El mercado está lejos de mi casa. Cincuenta minutos.
+- Xe đạp hay [quá]!
+  es: ¡Qué buena es la bici!
+- Xe máy nhanh, [nhưng] xe đạp [khỏe].
+  es: La moto es rápida, pero la bici es sana.
 
 culture.es:
 Por la mañana Hanói se llena de xe đạp y, sobre todo, de xe máy. La bicicleta sigue siendo habitual para trayectos cortos; la moto, para casi todo lo demás. El atasco de motos a primera hora es el paisaje sonoro de la ciudad.
@@ -815,20 +815,20 @@ ex1:
   es: ¿Quieres ir al lago del Oeste?
 - Sao anh phải học?
   es: ¿Por qué tienes que estudiar?
-- Thứ ba em thi.
-  es: El martes tengo examen.
+- Thứ ba anh có thi không?
+  es: ¿Tienes examen el martes?
 
 ex2:
-- Chủ nhật anh đi [chơi] ở đâu?
-  es: ¿Dónde va usted a pasear el domingo?
-- Em muốn đi, nhưng em [phải] [học].
-  es: Quiero ir, pero tengo que estudiar.
-- Học [ngày] chủ nhật?
-  es: ¿Estudiar el domingo?
-- [Vâng].
-  es: Sí.
-- Thứ [hai] em [thi].
-  es: El lunes tengo examen.
+- Chúng ta đi [chơi] ở Hồ Tây.
+  es: Vamos a pasear al lago del Oeste.
+- Anh muốn đi chơi, nhưng anh [phải] đi [làm].
+  es: Quiero ir a pasear, pero tengo que ir a trabajar.
+- Em đi làm [ngày] thứ hai, [phải] không?
+  es: Vas a trabajar el lunes, ¿verdad?
+- [Vâng], em thích Hồ Tây.
+  es: Sí, me gusta el lago del Oeste.
+- Thứ [ba] anh phải [học].
+  es: El martes tengo que estudiar.
 
 culture.es:
 El Hồ Tây (lago del Oeste) es el paseo típico del domingo en Hanói: caminar, tomar algo en una terraza, alquilar una bici. Los días de la semana se dicen thứ hai (lunes) … thứ bảy (sábado) y chủ nhật (domingo): la semana empieza en lunes, como en España.
@@ -890,16 +890,16 @@ ex1:
   es: ¿Vamos a comer pho, vale?
 
 ex2:
-- Tối nay anh có [rảnh] không?
-  es: ¿Estás libre esta noche?
-- [Xin] [lỗi], tôi không rảnh.
-  es: Lo siento, no estoy libre.
-- Mai tôi cũng [bận].
-  es: Mañana también estoy ocupado.
-- Đi chơi [nhé]?
-  es: ¿Salimos, eh?
-- Tôi [định] [ngủ].
-  es: Pienso dormir.
+- Chủ nhật chị có [rảnh] không?
+  es: ¿Estás libre el domingo?
+- [Xin] [lỗi], tôi phải học.
+  es: Lo siento, tengo que estudiar.
+- Thứ hai em [bận] đi làm.
+  es: El lunes estoy ocupada trabajando.
+- Tối nay đi Hồ Tây [nhé]?
+  es: ¿Vamos esta noche al lago del Oeste, vale?
+- Mai tôi [định] [học].
+  es: Mañana pienso estudiar.
 
 == 14 A1
 kind: revision
@@ -910,19 +910,19 @@ title.es: Repaso
 
 dialogue:
 - Chào anh! Anh có thích phở không?
-  es: ¡Hola! ¿Te gusta el pho?
+  es: ¡Hola! ¿Te gusta el pho? (saludar hermano mayor! hermano mayor ¿hay gustar pho no?)
   pron.es: chau→ aiñ→! aiñ→ cò↑ thic↑ fơ✓ jong→?
   refs: 1 8
 - Thích lắm. Chúng ta đi ăn đi!
-  es: Me gusta mucho. ¡Vamos a comer!
+  es: Me gusta mucho. ¡Vamos a comer! (gustar mucho. nosotros ir comer ¡vamos!)
   pron.es: thic↑ lăm↑. chung↑ ta→ di→ ăn→ di→!
   refs: 8
 - Quán phở ở đâu?
-  es: ¿Dónde está el puesto de pho?
+  es: ¿Dónde está el puesto de pho? (puesto pho en dónde)
   pron.es: cuan↑ fơ✓ ơ✓ dơu→?
   refs: 5 8
 - Đi thẳng, rồi rẽ trái. Không xa.
-  es: Todo recto, luego a la izquierda. No está lejos.
+  es: Todo recto, luego a la izquierda. No está lejos. (ir recto, luego girar izquierda. no lejos)
   pron.es: di→ thăng✓, zoi→ zè✓ chai↑. jong→ sa→.
   refs: 10
 - Hay quá! Tối nay anh có rảnh không?
@@ -930,15 +930,15 @@ dialogue:
   pron.es: hăi→ cua↑! toi↑ năi→ aiñ→ cò↑ zaiñ✓ jong→?
   refs: 11 13
 - Xin lỗi, tối nay tôi bận.
-  es: Lo siento, esta noche estoy ocupado.
+  es: Lo siento, esta noche estoy ocupado. (pedir perdón, noche esta yo ocupado)
   pron.es: sin→ loi✓, toi↑ năi→ toi→ bơn↓.
   refs: 13
 - Chủ nhật thì sao?
-  es: ¿Y el domingo?
+  es: ¿Y el domingo? (domingo entonces cómo)
   pron.es: chu✓ ñơt↓ thi→ sau→?
   refs: 12 13
 - Chủ nhật tôi phải học.
-  es: El domingo tengo que estudiar.
+  es: El domingo tengo que estudiar. (domingo yo deber estudiar)
   pron.es: chu✓ ñơt↓ toi→ fai✓ hòc↓.
   refs: 12
 - Thứ bảy tôi đi chợ Đồng Xuân. Anh có đi không?
@@ -946,7 +946,7 @@ dialogue:
   pron.es: thư↑ băi✓ toi→ di→ chơ↓ dong→ suơn→. aiñ→ cò↑ di→ jong→?
   refs: 10 12
 - Đi! Chúng ta ăn phở ở chợ nhé?
-  es: ¡Voy! ¿Comemos pho en el mercado, vale?
+  es: ¡Voy! ¿Comemos pho en el mercado, vale? (¡ir! nosotros comer pho en mercado ¿vale?)
   pron.es: di→! chung↑ ta→ ăn→ fơ✓ ơ✓ chơ↓ ñè↑?
   refs: 8 13
 - Không phở! Ở chợ, chúng ta ăn xoài.
@@ -1052,7 +1052,7 @@ dialogue:
 - Đây là mẹ tôi. Còn đây là em gái tôi.
   es: Esta es mi madre. Y esta es mi hermana menor. (aquí es madre yo. y aquí es hermana-menor yo)
 - Anh có mấy anh chị em?
-  es: ¿Cuántos hermanos tienes? (hermano mayor ¿hay cuántos hermanos?)
+  es: ¿Cuántos hermanos tienes? (hermano mayor hay cuántos hermano-mayor hermana-mayor hermano-menor)
 - Tôi có hai em: một em gái, một em trai. Hai em tôi đều sống ở Hà Nội.
   es: Tengo dos hermanos menores: una hermana y un hermano. Los dos viven en Hanói. (yo hay dos hermanos menores: una hermana-menor, un hermano-menor. los dos ambos vivir en Hanói)
 - Gia đình nhỏ nhỉ!
@@ -1060,9 +1060,9 @@ dialogue:
 - Nhỏ?
   es: ¿Pequeña?
 - Còn bố anh có mấy anh chị em?
-  es: ¿Y tu padre cuántos hermanos tiene? (y padre tú hay cuántos hermanos)
+  es: ¿Y tu padre cuántos hermanos tiene? (y padre hermano mayor hay cuántos hermano-mayor hermana-mayor hermano-menor)
 - Bố tôi có chín anh chị em!
-  es: ¡Mi padre tiene nueve hermanos! (padre yo hay nueve hermanos)
+  es: ¡Mi padre tiene nueve hermanos! (padre yo hay nueve hermano-mayor hermana-mayor hermano-menor)
 
 notes.es:
 1. Bố: padre. Mẹ: madre. En el norte estas son las formas habituales; la nota de cultura dice cómo suenan en el sur. Đây là bố tôi = este es mi padre (của no hace falta con parentesco cercano: bố tôi, mẹ tôi, como nhà tôi en la lección 6).
@@ -1075,28 +1075,28 @@ notes.es:
 8. Chín: nueve (el número ya asomó en la lista de la lección 11; aquí lo usas de verdad). El giro: la familia de él es pequeña… la de su padre, no.
 
 ex1:
-- Đây là mẹ tôi.
-  es: Esta es mi madre.
+- Đây là em trai tôi.
+  es: Este es mi hermano menor.
 - Tôi có một em trai.
   es: Tengo un hermano menor.
 - Chị có mấy em?
   es: ¿Cuántos hermanos menores tienes?
 - Gia đình tôi nhỏ.
   es: Mi familia es pequeña.
-- Bố tôi có bốn anh chị em.
-  es: Mi padre tiene cuatro hermanos.
+- Mẹ tôi kể chuyện hay.
+  es: Mi madre cuenta bien las historias.
 
 ex2:
-- Đây là [bố] tôi.
-  es: Este es mi padre.
-- Đây là [mẹ] tôi. Còn đây là [em] gái tôi.
-  es: Esta es mi madre. Y esta es mi hermana menor.
-- Anh có [mấy] anh chị em?
-  es: ¿Cuántos hermanos tienes?
-- Tôi có hai [em]: một em [gái], một em [trai].
-  es: Tengo dos hermanos menores: una hermana y un hermano.
-- Gia đình nhỏ [nhỉ]!
-  es: ¡Qué familia tan pequeña, eh!
+- Em [gái] tôi sống ở Hà Nội.
+  es: Mi hermana menor vive en Hanói.
+- Gia đình tôi có [bốn] người.
+  es: Mi familia tiene cuatro personas.
+- Mẹ anh có [mấy] em gái?
+  es: ¿Cuántas hermanas menores tiene tu madre?
+- Em trai tôi [và] em gái tôi [đều] ở nhà.
+  es: Mi hermano y mi hermana están los dos en casa.
+- Nhà bố tôi rộng [nhỉ]!
+  es: ¡Qué grande es la casa de mi padre, eh!
 
 culture.es:
 En el norte se dice bố y mẹ para padre y madre. En el sur lo habitual es ba y má (mismas personas, otras palabras). Si oyes ba / má en una película sureña, es exactamente «papá / mamá». En Hanói, con la foto familiar en la mano, oirás bố tôi, mẹ tôi.
@@ -1113,7 +1113,7 @@ dialogue:
 - Dạ… vâng. Em tưởng chị bằng tuổi em.
   es: Eh… sí. Yo creía que tenías mi edad. (yo creer que tú igual edad yo)
 - Tôi lớn tuổi hơn anh. Anh phải gọi tôi là chị. Tôi hơn anh hai tuổi.
-  es: Soy mayor que tú. Tienes que llamarme chị. (yo grande edad más hermano mayor. hermano mayor deber llamar yo es hermana mayor) Te llevo dos años.
+  es: Soy mayor que tú. Tienes que llamarme chị. Te llevo dos años. (yo grande edad más hermano mayor. hermano mayor deber llamar yo es hermana mayor. yo más hermano mayor dos edad)
 - Xin lỗi chị ạ!
   es: ¡Perdón, chị! (pedir perdón hermana mayor ạ)
 - Không sao.
@@ -1137,26 +1137,26 @@ notes.es:
 ex1:
 - Chị lớn tuổi hơn em.
   es: Eres mayor que yo.
-- Anh phải gọi tôi là chị.
-  es: Tienes que llamarme chị.
-- Xin lỗi anh ạ!
-  es: ¡Perdón!
+- Em phải gọi anh ấy là anh.
+  es: Tienes que llamarle anh a él.
+- Xin lỗi chị, em phải đi!
+  es: ¡Perdón, chị, tengo que irme!
 - Không sao. Em gọi anh là anh.
   es: No pasa nada. Yo te llamo anh.
-- Chị gọi tôi là em à?
-  es: ¿Me estás llamando em?
+- Chị gọi anh ấy là em à?
+  es: ¿Llamas em a él?
 
 ex2:
-- Anh [gọi] tôi là em [à]?
-  es: ¿Me estás llamando em?
-- Tôi lớn tuổi [hơn] anh.
-  es: Soy mayor que tú.
-- Anh phải gọi tôi là [chị].
-  es: Tienes que llamarme chị.
-- Xin lỗi chị [ạ]!
-  es: ¡Perdón!
-- Không [sao].
-  es: No pasa nada.
+- Em [gọi] anh ấy là anh, [phải] không?
+  es: Tú le llamas anh, ¿verdad?
+- Chị Hoa lớn tuổi [hơn] tôi.
+  es: Hoa es mayor que yo.
+- Tôi phải gọi chị ấy là [chị].
+  es: Tengo que llamarla chị.
+- Em xin lỗi anh Nam [ạ].
+  es: Perdón, anh Nam.
+- Em mệt, nhưng không [sao].
+  es: Estoy cansada, pero no pasa nada.
 
 culture.es:
 Equivocarse con anh / chị / em es el error clásico del aprendiz: tratas de em a alguien un poco mayor, o de chị a quien es menor. En Vietnam la gente lo corrige con una sonrisa, no con enfado. Gọi tôi là chị no es vanidad: es poner en su sitio la edad, que organiza todo el trato.
@@ -1172,7 +1172,7 @@ voices: f m f m f m f m f m
 
 dialogue:
 - Buổi sáng đẹp nhỉ!
-  es: ¡Qué buena mañana, eh!
+  es: ¡Qué buena mañana, eh! (parte-del-día mañana bonita ¿eh!)
 - Bây giờ là mấy giờ?
   es: ¿Qué hora es? (ahora es cuántas hora)
 - Tám giờ kém mười.
@@ -1186,7 +1186,7 @@ dialogue:
 - Đồng hồ anh chậm! Anh xem lại đi.
   es: ¡Tu reloj va atrasado! Mira otra vez. (reloj hermano mayor lento. hermano mayor mirar lại ir)
 - Vậy à? Tôi không biết đồng hồ tôi chậm.
-  es: ¿Ah, sí? No sabía que mi reloj iba atrasado.
+  es: ¿Ah, sí? No sabía que mi reloj iba atrasado. (así ¿eh? yo no saber reloj yo lento)
 - Bây giờ là tám giờ mười.
   es: Ahora son las ocho y diez. (ahora es ocho hora diez)
 - Cửa hàng mở rồi!
@@ -1205,8 +1205,8 @@ notes.es:
 ex1:
 - Bây giờ là chín giờ rưỡi.
   es: Ahora son las nueve y media.
-- Cửa hàng mở lúc bảy giờ.
-  es: La tienda abre a las siete.
+- Chợ mở lúc năm giờ.
+  es: El mercado abre a las cinco.
 - Đồng hồ tôi chậm năm phút.
   es: Mi reloj atrasa cinco minutos.
 - Vậy còn hai mươi phút.
@@ -1215,16 +1215,16 @@ ex1:
   es: La tienda abre a las ocho menos diez.
 
 ex2:
-- Bây giờ là [mấy] [giờ]?
-  es: ¿Qué hora es?
-- Tám giờ [kém] mười.
-  es: Las ocho menos diez.
-- Cửa hàng [mở] lúc mấy giờ?
-  es: ¿A qué hora abre la tienda?
-- [Lúc] tám giờ. Vậy [còn] mười phút.
-  es: A las ocho. Entonces quedan diez minutos.
-- Đồng hồ anh [chậm]!
-  es: ¡Tu reloj va atrasado!
+- Chợ mở lúc [mấy] giờ?
+  es: ¿A qué hora abre el mercado?
+- Chín giờ [kém] năm.
+  es: Las nueve menos cinco.
+- Quán phở [mở] lúc bảy giờ.
+  es: El puesto de pho abre a las siete.
+- [Lúc] chín giờ, anh đi chợ.
+  es: A las nueve vas al mercado.
+- Đồng hồ chị [nhanh] quá!
+  es: ¡Tu reloj va muy adelantado!
 
 culture.es:
 En Hanói muchas tiendas y quán abren temprano (hacia las siete o las ocho) y a mediodía cierran un rato para comer. Por la tarde vuelven a abrir. Si llegas a las ocho menos diez a una tienda que abre a las ocho, a veces el dueño ya está dentro… y tu reloj, no.
@@ -1267,28 +1267,28 @@ notes.es:
 7. Lúc nào cũng: siempre / en cualquier momento (lúc nào = en qué momento; cũng = también, y juntos dan «siempre»). El giro: da igual el reloj; el estómago marca mediodía todo el día.
 
 ex1:
-- Đồng hồ này đúng.
-  es: Este reloj da bien.
+- Điện thoại này đúng.
+  es: Este teléfono da bien la hora.
 - Điện thoại chị nhanh năm phút.
   es: Tu teléfono adelanta cinco minutos.
 - Thì theo điện thoại tôi.
   es: Entonces nos guiamos por mi teléfono.
 - Bụng tôi đói quá!
   es: ¡Tengo mucha hambre!
-- Lúc nào cũng muốn ăn trưa.
-  es: Siempre quiere almorzar.
+- Em lúc nào cũng mệt.
+  es: Siempre estoy cansada.
 
 ex2:
-- Đồng hồ [nào] đúng?
-  es: ¿Qué reloj da la hora bien?
-- Đồng hồ [treo] tường đúng.
-  es: El reloj de pared da bien.
-- Điện thoại tôi [chậm] năm phút.
-  es: Mi teléfono atrasa cinco minutos.
-- [Thì] [theo] đồng hồ treo tường.
-  es: Entonces nos guiamos por el de pared.
-- Lúc nào cũng [đói]. Lúc nào cũng muốn [ăn] trưa!
-  es: Siempre tiene hambre. ¡Siempre quiere comer!
+- Điện thoại [nào] nhanh?
+  es: ¿Qué teléfono va adelantado?
+- Đồng hồ nhà tôi [treo] dưới cửa sổ.
+  es: El reloj de mi casa cuelga debajo de la ventana.
+- Đồng hồ treo tường [nhanh] hai phút.
+  es: El reloj de pared va dos minutos adelantado.
+- [Thì] ăn trưa [theo] điện thoại tôi.
+  es: Entonces comemos según mi teléfono.
+- Bụng tôi [đói], tôi muốn [ăn] cơm.
+  es: Tengo hambre, quiero comer arroz.
 
 == 19 A1
 numeral: Bài thứ mười chín
@@ -1325,8 +1325,8 @@ notes.es:
 8. Cốc: vaso / taza (medida para bebidas, en el norte). Ba cốc cà phê = tres cafés. Un número + cốc + bebida. El giro: no le da tiempo a tomar un café… y ya lleva tres, uno por tarea.
 
 ex1:
-- Hôm nay tôi nhiều việc quá.
-  es: Hoy tengo demasiado trabajo.
+- Tuần này tôi nhiều việc.
+  es: Esta semana tengo mucho trabajo.
 - Em chưa xong việc này.
   es: Aún no he terminado esta tarea.
 - Chúng ta uống cà phê đi!
@@ -1337,16 +1337,16 @@ ex1:
   es: No me da tiempo de ir al mercado.
 
 ex2:
-- Hôm nay [nhiều] việc [quá]!
-  es: ¡Hoy hay demasiado trabajo!
-- Ba việc. [Chưa] [xong] việc nào.
-  es: Tres. Aún no he terminado ninguna.
-- Uống [cà phê] đi.
-  es: Toma un café.
-- Không [kịp].
-  es: No me da tiempo.
-- Anh uống ba [cốc] rồi!
-  es: ¡Ya te has tomado tres tazas!
+- Chị có [nhiều] việc [không]?
+  es: ¿Tienes mucho trabajo?
+- Bốn việc, tôi [xong] hai việc [rồi].
+  es: Cuatro tareas, ya he terminado dos.
+- Tôi muốn uống [cà phê] sáng nay.
+  es: Esta mañana quiero tomar café.
+- Hôm nay tôi không [kịp] ăn trưa.
+  es: Hoy no me da tiempo de almorzar.
+- Em uống bốn [cốc] nước rồi!
+  es: ¡Ya has bebido cuatro vasos de agua!
 
 culture.es:
 El café de Hanói es fuerte y corto. Cà phê đen es solo, bien cargado; cà phê sữa đá lleva leche condensada y hielo: dulce, frío y muy de la ciudad. Se pide «một cốc» en el quán; a menudo el filtro metálico (phin) gotea despacio sobre el vaso. No es un café para beber de prisa… aunque hoy él no tenga tiempo.
@@ -1363,7 +1363,7 @@ dialogue:
 - Tôi quên rồi, buồn quá.
   es: Yo ya lo he olvidado, qué pena. (yo olvidar ya, triste mucho)
 - Tôi cũng vậy.
-  es: Yo también.
+  es: Yo también. (yo también así)
 - Có một người Tây Ban Nha trong phim… anh ấy đóng vai chính.
   es: Hay un español en la película… él hace el papel principal. (hay una persona España en película… él actuar papel principal)
 - Tôi nhớ! Anh ấy nói tiếng Việt giỏi như người Hà Nội, nhỉ?
@@ -1373,7 +1373,7 @@ dialogue:
 - Thật! Tuyệt quá!
   es: ¡De verdad! ¡Genial! (de-verdad!)
 - Anh ấy có nhớ tên phim không?
-  es: ¿Él recuerda el título de la película?
+  es: ¿Él recuerda el título de la película? (él ¿hay recordar nombre película no?)
 - Không. Anh ấy cũng quên rồi!
   es: No. ¡Él también lo ha olvidado! (no. él también olvidar ya)
 
@@ -1399,16 +1399,16 @@ ex1:
   es: ¿Quién ha olvidado su nombre?
 
 ex2:
-- Ai [nhớ] tên [phim]?
-  es: ¿Quién recuerda el título de la película?
+- Anh có [nhớ] tên quán phở không?
+  es: ¿Recuerdas el nombre del puesto de pho?
 - Tôi [quên] rồi.
   es: Yo ya lo he olvidado.
 - Anh ấy nói [tiếng] Việt [giỏi].
   es: Él habla bien vietnamita.
-- Giỏi [thật]?
-  es: ¿De verdad que habla bien?
-- Anh ấy cũng [quên] rồi!
-  es: ¡Él también lo ha olvidado!
+- Quán này đẹp [thật]!
+  es: ¡Qué bonito es este puesto, de verdad!
+- Em [cũng] quên tên quán rồi.
+  es: Yo también he olvidado el nombre del puesto.
 
 == 21 A1
 kind: revision
@@ -1427,10 +1427,10 @@ dialogue:
   es: ¡Sí, muchísima! ¿Vienes a comer? (dạ, hambre demasiado. hermana-mayor ¿hay ir comer mediodía no?)
   refs: 3 9 16 18
 - Chưa. Hôm nay chị nhiều việc quá.
-  es: Todavía no. Hoy tengo demasiado trabajo.
+  es: Todavía no. Hoy tengo demasiado trabajo. (aún-no. hoy yo mucho trabajo demasiado)
   refs: 19
 - Chị xong mấy việc rồi?
-  es: ¿Cuántas tareas has terminado ya?
+  es: ¿Cuántas tareas has terminado ya? (hermana-mayor terminar cuántas tarea ya)
   refs: 9 19
 - Một việc. Còn hai việc.
   es: Una. Me quedan dos. (una tarea. aún dos tarea)
@@ -1439,19 +1439,19 @@ dialogue:
   es: Pero el reloj de pared va atrasado. ¡Según mi móvil, ya son las doce!
   refs: 11 17 18
 - Điện thoại em nhanh mười phút. Đồng hồ treo tường đúng.
-  es: Tu móvil va diez minutos adelantado. El reloj de pared va bien.
+  es: Tu móvil va diez minutos adelantado. El reloj de pared va bien. (teléfono tú rápido diez minuto. reloj colgar pared correcto)
   refs: 11 18
 - Vậy theo bụng em, mười hai giờ rưỡi rồi!
-  es: Pues según mi barriga, ¡ya son las doce y media!
+  es: Pues según mi barriga, ¡ya son las doce y media! (así según barriga yo, doce hora y-media ya)
   refs: 17 18
 - Bụng em lúc nào cũng nhanh!
   es: ¡Tu barriga siempre va adelantada! (barriga hermano-menor cualquier momento también rápido)
   refs: 11 18
 - Thôi, em đi ăn trưa nhé?
-  es: Bueno, ¿me voy a comer, vale?
+  es: Bueno, ¿me voy a comer, vale? (basta, yo ir comer mediodía ¿vale?)
   refs: 8 13 18
 - Chị cũng đói rồi. Đi thôi!
-  es: Yo también tengo hambre ya. ¡Vamos!
+  es: Yo también tengo hambre ya. ¡Vamos! (yo también hambre ya. ¡ir ya!)
   refs: 6 8 18
 
 notes.es:
@@ -1583,10 +1583,10 @@ notes.es:
 6. Vì: porque. Sao không phải…? = ¿por qué no es / no son…? (sao, lección 9; không phải = no es). El giro: media chục barata… porque la vendedora mete seis mangos, no cinco. Él cuenta y paga.
 
 ex1:
-- Cam bao nhiêu tiền một chục?
-  es: ¿Cuánto cuestan las naranjas por decena?
-- Tôi lấy nửa chục xoài.
-  es: Me llevo media decena de mangos.
+- Một quả cam bao nhiêu tiền?
+  es: ¿Cuánto cuesta una naranja?
+- Chị lấy mười quả xoài.
+  es: Te llevas diez mangos.
 - Năm mươi nghìn đắt quá!
   es: ¡Cincuenta mil es demasiado caro!
 - Hai mươi mốt quả xoài.
@@ -1595,14 +1595,14 @@ ex1:
   es: ¿Cien mil la decena? ¿Barato?
 
 ex2:
-- Xoài [bao nhiêu] tiền một [chục]?
-  es: ¿Cuánto cuestan los mangos por decena?
-- [Đắt] quá! Tôi [lấy] nửa chục.
-  es: ¡Qué caros! Me llevo media decena.
-- Nửa chục ba [mươi] [nghìn].
-  es: Media decena, treinta mil.
-- Sao không phải hai mươi [lăm]?
-  es: ¿Por qué no son veinticinco?
+- Cam [bao nhiêu] tiền nửa [chục]?
+  es: ¿Cuánto cuesta media decena de naranjas?
+- Chợ này [rẻ] quá! Tôi [lấy] một chục.
+  es: ¡Qué barato es este mercado! Me llevo una decena.
+- Một chục cam sáu [mươi] [nghìn].
+  es: Una decena de naranjas, sesenta mil.
+- Tôi có ba mươi [lăm] quả cam.
+  es: Tengo treinta y cinco naranjas.
 - [Vì] nửa chục có sáu [quả]!
   es: Porque la media decena tiene seis mangos.
 
@@ -1631,7 +1631,7 @@ dialogue:
 - Tám tiếng?
   es: ¿Ocho horas?
 - Vâng. Nhiều thời gian quá!
-  es: Sí. ¡Demasiado tiempo!
+  es: Sí. ¡Demasiado tiempo! (sí. mucho tiempo demasiado)
 - Chị có hay nấu ở nhà không?
   es: ¿Lo cocinas a menudo en casa? (hermana mayor tener a menudo cocinar en casa no)
 - Không. Ở nhà thì không có thời gian.
@@ -1660,14 +1660,14 @@ ex1:
   es: ¡Así que comemos en el puesto!
 
 ex2:
-- Chị [nấu] phở [bằng] gì?
-  es: ¿Con qué haces el pho?
-- Bằng xương bò, [bánh] phở, rau, [gia vị].
-  es: Con hueso de ternera, fideos de pho, verduras, especias.
-- [Khó] không?
-  es: ¿Es difícil?
-- Không khó. [Chỉ] [cần] thời gian.
-  es: No es difícil. Solo hace falta tiempo.
+- Bà Lan [nấu] phở [bằng] xương bò.
+  es: La señora Lan hace el pho con hueso de ternera.
+- Tôi cần [bánh] phở và [gia vị].
+  es: Necesito fideos de pho y especias.
+- Tiếng Việt [khó] không?
+  es: ¿Es difícil el vietnamita?
+- Tôi [chỉ] [cần] một cốc nước.
+  es: Solo necesito un vaso de agua.
 - [Bao lâu]? [Tám] tiếng.
   es: ¿Cuánto tiempo? Ocho horas.
 
@@ -1716,8 +1716,8 @@ notes.es:
 6. El giro: estricta con el trabajo, dulce con la gente… y la impresora no cuenta como gente.
 
 ex1:
-- Anh ấy như thế nào?
-  es: ¿Cómo es él?
+- Em trai anh như thế nào?
+  es: ¿Cómo es tu hermano menor?
 - Cô ấy vui tính lắm.
   es: Ella es muy simpática.
 - Ông ấy hơi nghiêm với việc.
@@ -1728,14 +1728,14 @@ ex1:
   es: Esta impresora es un poco lenta.
 
 ex2:
-- Chị ấy [như thế nào]?
-  es: ¿Cómo es ella?
+- Nhà chị [như thế nào]?
+  es: ¿Cómo es tu casa?
 - Chị ấy [vui tính].
   es: Es simpática.
-- Có [nghiêm] không?
-  es: ¿Es estricta?
-- Hơi nghiêm… [với] việc.
-  es: Un poco estricta… con el trabajo.
+- Bà ấy có [hiền] không?
+  es: ¿Es amable ella?
+- Ông ấy hơi nghiêm [với] em.
+  es: Él es un poco estricto conmigo.
 - Với người thì [hiền]. Với [máy] in thì không!
   es: Con la gente, amable. ¡Con la impresora, no!
 
@@ -1761,7 +1761,7 @@ dialogue:
 - Thêm ớt không?
   es: ¿Le echo chile? (añadir chile no)
 - Thêm.
-  es: Sí, eche.
+  es: Sí, eche. (añadir)
 - Chờ một chút, nhé.
   es: Espere un momento, ¿vale? (esperar un poco, nhé)
 - Ừ, cảm ơn.
@@ -1780,28 +1780,28 @@ notes.es:
 6. Không phải + nombre: no ser / no soy. Không phải người Huế = no soy (una persona) de Huế. Contraste con là (lección 4): Tôi là người Tây Ban Nha. El giro: chile sí, pero ít thôi: no es de Huế.
 
 ex1:
-- Chị ăn sáng chưa?
-  es: ¿Has desayunado ya?
+- Em ăn trưa chưa?
+  es: ¿Has almorzado ya?
 - Cho tôi một cái bánh mì trứng.
   es: Deme un bocadillo de huevo.
-- Bánh mì này ngon quá!
-  es: ¡Este bocadillo está riquísimo!
+- Cà phê này ngon quá!
+  es: ¡Qué rico este café!
 - Ít thôi. Tôi không thích nhiều ớt.
   es: Poquito. No me gusta mucho chile.
 - Anh ấy không phải người Hà Nội.
   es: Él no es de Hanói.
 
 ex2:
-- Anh [ăn sáng] chưa?
-  es: ¿Has desayunado ya?
+- Sáng nay tôi [ăn sáng] ở nhà.
+  es: Esta mañana desayuné en casa.
 - Cho tôi một [cái] bánh mì [thịt].
   es: Deme un bocadillo de carne.
-- [Thêm] ớt không?
-  es: ¿Le echo chile?
-- Ớt… [ít] thôi.
-  es: El chile… poquito solo.
-- Tôi là người Tây Ban Nha, [không phải] người Huế.
-  es: Soy español, no soy de Huế.
+- [Thêm] một cốc cà phê không?
+  es: ¿Quiere otro café?
+- Tôi ăn [ít] thôi.
+  es: Como solo un poco.
+- Chị ấy là người Hà Nội, [không phải] người Huế.
+  es: Ella es de Hanói, no de Huế.
 
 culture.es:
 El bánh mì es desayuno de calle en todo Vietnam: baguette crujiente, thịt, trứng, patê, pepino, cilantro… y ớt. En Hanói el picante se pide; en Huế la fama es otra: la comida de allí pica de verdad. Un español que pide «ít thôi» no exagera: mide el chile con prudencia.
