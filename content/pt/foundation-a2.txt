@@ -1627,15 +1627,15 @@ numeral.pron.it: cuadra*jè*zima tër*sèi*ra li*sauⁿ*
 title: Quando chegares
 title.it: Quando arriverai
 
-voices: f m f m f m f m f m f m f
+voices: f m f m f m f m f m f m f m f
 
 dialogue:
 - Quando chegares a Coimbra, liga-me logo, está bem?
   it: Quando arriverai (quando arrivi) a Coimbra, chiamami subito, va bene? (sta bene?)
   pron.it: … scë*ga*rëz … cu*iⁿ*bra *li*ga-më *lò*gu …
-- Sim, mãe, pode deixar.
-  it: Sì, mamma, lascia pure (può lasciare).
-  pron.it: … dèi*sciar*
+- Sim, mãe, pode deixar. Ligo-te assim que chegar.
+  it: Sì, mamma, lascia pure (può lasciare). Ti chiamo appena arrivo.
+  pron.it: … dèi*sciar* *li*gu-të …
 - Se tiveres fome, há sopa na mala para a viagem.
   it: Se avrai fame (se hai fame), c'è della zuppa nella valigia per il viaggio.
   pron.it: … ti*vé*rësh …
@@ -1645,21 +1645,27 @@ dialogue:
 - Num frasco. E se precisares de dinheiro, diz-me sem vergonha, eu ajudo-te.
   it: In un barattolo. E se avrai bisogno di soldi, dimmelo senza vergogna, ti aiuto io.
   pron.it: nuⁿ *frash*cu … prësi*za*rësh … di*gnèi*ru … vër*gó*gna … a*ju*du-të
-- Digo, prometo.
-  it: Lo dirò, promesso (dico, prometto).
-  pron.it: *di*gu …
+- Digo, prometo. Podes confiar em mim.
+  it: Lo dirò, promesso (dico, prometto). Puoi fidarti di me.
+  pron.it: *di*gu … *pó*dësh …
 - Quando vires a residência, manda fotografias do quarto e da cidade.
   it: Quando vedrai il collegio, manda delle foto della stanza e della città.
   pron.it: … *vi*rëz … rrëzi*deⁿ*sia *maⁿ*da futugra*fi*ash …
-- Mando, claro, mãe.
-  it: Certo, te le mando, mamma.
-  pron.it: *maⁿ*du …
+- Mando, claro, mãe. Tiro fotos de tudo.
+  it: Certo, te le mando, mamma. Faccio foto di tutto.
+  pron.it: *maⁿ*du … *ti*ru *fó*tush …
+- Obrigada, filho. Neste momento fico mais descansada.
+  it: Grazie, figlio. In questo momento sono più tranquilla.
+  pron.it: … dëshcaⁿ*sa*da
+- De nada, mãe. Calma, vais ver que corre tudo bem.
+  it: Figurati, mamma. Stai tranquilla, vedrai che andrà tutto bene.
+  pron.it: … *cò*rrë …
 - E se fores a uma festa, não bebas muito, é importante.
   it: E se andrai (se vai) a una festa, non bere troppo, è importante.
   pron.it: … *fó*rëz … *fèsh*ta … *bé*bash …
-- Mãe, vou para Coimbra estudar e levo tudo o que preciso.
-  it: Mamma, vado a Coimbra a studiare (vado a Coimbra studiare) e porto con me tutto ciò che mi serve.
-  pron.it: … 'shtu*dar* … *lè*vu …
+- Mãe, vou para Coimbra estudar e levo tudo o que preciso, até o casaco e as coisas da faculdade.
+  it: Mamma, vado a Coimbra a studiare (vado a Coimbra studiare) e porto con me tutto ciò che mi serve, anche il giaccone e le cose dell'università.
+  pron.it: … 'shtu*dar* … *lè*vu … facul*da*dë
 - Eu sei. Eu também fui estudar para Coimbra, há muitos anos.
   it: Lo so. Anch'io sono andata a Coimbra a studiare, tanti anni fa.
   pron.it: … *muiⁿ*tuz …
@@ -1716,27 +1722,33 @@ numeral.pron.it: cuadra*jè*zima *cuar*ta li*sauⁿ*
 title: Espero que gostes
 title.it: Spero che ti piaccia
 
-voices: f m f m f m f m f m f
+voices: f m f m f m f m f m f m f
 
 dialogue:
 - Espero que gostes de bacalhau à Brás, com batata palha e ovos.
   it: Spero che ti piaccia il baccalà alla Brás, con le patate a fiammifero e le uova.
   pron.it: 'sh*pè*ru … *gòsh*tësh … brash … ba*ta*ta *pa*glia … *ò*vush
-- Adoro bacalhau à Brás, sobretudo com muitos ovos.
-  it: Adoro il baccalà alla Brás, soprattutto con tante uova.
-  pron.it: a*dò*ru … subrë*tu*du …
-- Talvez esteja um pouco salgado, eu usei mais sal do que precisava.
-  it: Forse è un po' salato, ho usato più sale di quanto servisse (più sale che ciò di cui avevo bisogno).
-  pron.it: … 'sh*té*ja … sal*ga*du … u*zèi* … sal … prësi*za*va
-- Não faz mal. Eu gosto bastante de coisas salgadas.
-  it: Non fa niente. A me piacciono molto le cose salate.
-  pron.it: … bash*taⁿ*të … sal*ga*dash
+- Adoro bacalhau à Brás, sobretudo com muitos ovos. Que cheiro tão bom!
+  it: Adoro il baccalà alla Brás, soprattutto con tante uova. Che buon profumo!
+  pron.it: a*dò*ru … subrë*tu*du … *scèi*ru …
+- Talvez esteja um pouco salgado, eu usei mais sal do que precisava. Desculpa.
+  it: Forse è un po' salato, ho usato più sale di quanto servisse (più sale che ciò di cui avevo bisogno). Scusa.
+  pron.it: … 'sh*té*ja … sal*ga*du … u*zèi* … sal … prësi*za*va …
+- Não faz mal. Eu gosto bastante de coisas salgadas, de verdade.
+  it: Non fa niente. A me piacciono molto le cose salate, davvero.
+  pron.it: … sal*ga*dash … vër*da*dë
 - Quero que proves com azeitonas e um bocado de pão.
   it: Voglio che tu lo assaggi con le olive e un po' di pane (voglio che assaggi con le olive e un boccone di pane).
   pron.it: … *pró*vësh … azèi*tó*naz … bu*ca*du …
 - Hum... muito bom, e as batatas estão crocantes.
   it: Mmm... molto buono, e le patate sono croccanti.
   pron.it: uⁿ … ba*ta*tash … cru*caⁿ*tësh
+- Muito obrigada! Não tinha ideia de quanto sal pôr, mas fiz o possível.
+  it: Grazie mille! Non avevo idea di quanto sale mettere, ma ho fatto del mio meglio.
+  pron.it: … *ti*gna … pór … fiz … pu*si*vèl
+- Pois, o sal é difícil de medir, e às vezes acontece algo assim.
+  it: Già, il sale è difficile da misurare, e a volte succede qualcosa del genere.
+  pron.it: … më*dir* … zacoⁿ*tè*së …
 - Quero que sejas sincero. Gostas mesmo, diz-me a verdade?
   it: Voglio che tu sia sincero. Ti piace davvero, dimmi la verità?
   pron.it: … *sé*jash siⁿ*sè*ru … vër*da*dë
@@ -1801,15 +1813,15 @@ title.it: Che cosa dicono le stelle
 voices: m f m f m f m f m f m f m f
 
 dialogue:
-- Lês o horóscopo ao pequeno-almoço?
-  it: Leggi l'oroscopo a colazione (al piccolo-pranzo)?
-  pron.it: léz … u*ròsh*cupu …
+- Lês o horóscopo ao pequeno-almoço, com a torrada?
+  it: Leggi l'oroscopo a colazione (al piccolo-pranzo), con il pane tostato?
+  pron.it: léz … u*ròsh*cupu … tu*rra*da
 - Todos os domingos. Qual é o teu signo, então?
   it: Ogni domenica. Qual è il tuo segno, allora?
   pron.it: … du*miⁿ*gush … *sig*nu …
-- Carneiro, desde sempre.
-  it: Ariete, da sempre.
-  pron.it: car*nèi*ru …
+- Carneiro, desde sempre, e confio muito nele.
+  it: Ariete, da sempre, e mi fido molto di lui.
+  pron.it: car*nèi*ru … coⁿ*fi*u … *né*lë
 - Lá diz: "Carneiro: 'Esta semana terá uma surpresa no trabalho.'"
   it: Lì c'è scritto (lì dice): "Ariete: 'Questa settimana avrà una sorpresa al lavoro.'"
   pron.it: … të*ra* … sur*pré*za …
@@ -1831,15 +1843,14 @@ dialogue:
 - "Escorpião: 'Esta semana perderá a carteira.'"
   it: "Scorpione: 'Questa settimana perderà il portafoglio.'"
   pron.it: 'shcurpi*auⁿ* … për'd*ra* … car*tèi*ra
-- Coitado! Mas o horóscopo nem sempre acerta, é só uma ideia.
-  it: Poverino! Ma l'oroscopo non sempre azzecca, è solo un'idea.
-  pron.it: coi*ta*du … a*sèr*ta …
-- Espera... que jornal é este?
-  it: Aspetta... che giornale è questo?
-  pron.it: 'sh*pè*ra …
-- É o de domingo passado, que ficou na mesa da cozinha.
-  it: È quello di domenica scorsa, che era rimasto sul tavolo della cucina.
-  pron.it: … pa*sa*du …
+- Coitado! Mas o horóscopo nem sempre acerta, é só uma ideia, não importa.
+  it: Poverino! Ma l'oroscopo non sempre azzecca, è solo un'idea, non importa.
+  pron.it: coi*ta*du … a*sèr*ta … iⁿ*pòr*ta
+- Espera... que jornal é este, afinal?
+  it: Aspetta... che giornale è questo, allora?
+- É o de domingo passado, que ficou na mesa da cozinha, ao lado da fruta.
+  it: È quello di domenica scorsa, che era rimasto sul tavolo della cucina, accanto alla frutta.
+  pron.it: … pa*sa*du … *fru*ta
 - Então foi por isso que perdi a carteira na quarta-feira!
   it: Allora è per questo che ho perso il portafoglio mercoledì!
   pron.it: … foi … *i*su … për*di* … *cuar*ta-*fèi*ra
@@ -1888,11 +1899,11 @@ numeral.pron.it: cuadra*jè*zima *sèish*ta li*sauⁿ*
 title: É melhor irmos cedo
 title.it: Meglio andare presto
 
-voices: f m f m f m f m f m f m
+voices: f m f m f m f m f m f m f m f m
 
 dialogue:
-- Amanhã vamos ao fado? Tenho muita vontade de ir.
-  it: Domani andiamo al fado? Ho molta voglia di andare.
+- Amanhã vamos ao fado? Tenho muita vontade de ir, ouvi tanto falar.
+  it: Domani andiamo al fado? Ho molta voglia di andare, ne ho sentito parlare tanto.
   pron.it: … voⁿ*ta*dë …
 - É melhor irmos cedo para a casa de fados, que enche depressa.
   it: Meglio andare presto alla casa di fado (è meglio andare-noi presto), che si riempie in fretta.
@@ -1902,6 +1913,10 @@ dialogue:
 - Para termos mesa. Às dez já não há lugar, nem em pé.
   it: Per avere un tavolo (per avere-noi tavolo). Alle dieci non c'è più posto, nemmeno in piedi.
   pron.it: … *tér*mush …
+- E quanto custa entrar, mais ou menos?
+  it: E quanto costa entrare, più o meno?
+- Não sei bem, mas acho que não é caro.
+  it: Non so bene, ma credo che non sia caro.
 - E é preciso reservar, ou basta aparecer?
   it: E bisogna prenotare, o basta presentarsi?
   pron.it: … rrëzër*var* … *bash*ta apa'r*sér*
@@ -1914,15 +1929,21 @@ dialogue:
 - Nem pensar! Quando cantam, todos ficam calados, tanto os turistas como os outros.
   it: Neanche per sogno (nemmeno pensare)! Quando cantano, tutti restano zitti, tanto i turisti quanto gli altri.
   pron.it: … peⁿ*sar* … *caⁿ*tauⁿ … *fi*cauⁿ ca*la*dush …
+- E os fadistas não se incomodam com o barulho?
+  it: E i fadisti non si disturbano con il rumore?
+  pron.it: … fa*dish*tash … iⁿcu*mò*dauⁿ …
+- Não, eles ficam concentrados, é o costume.
+  it: No, restano concentrati, è l'abitudine.
+  pron.it: … coⁿseⁿ*tra*dush … cush*tu*më
 - E se quisermos pedir outro vinho, sem fazer barulho?
   it: E se vogliamo ordinare un altro vino, senza fare rumore?
   pron.it: … chi*zér*mush pë*dir* …
-- Esperamos até eles acabarem a canção.
-  it: Aspettiamo che finiscano la canzone (fino a loro finire la canzone).
-  pron.it: 'shpë*ra*muz … zaca*ba*reiⁿ … caⁿ*sauⁿ*
-- E se cantarem a noite toda, sem parar?
-  it: E se cantano tutta la notte, senza fermarsi?
-  pron.it: … caⁿ*ta*reiⁿ … pa*rar*
+- Esperamos até eles acabarem a canção, sem pressa.
+  it: Aspettiamo che finiscano la canzone, senza fretta (fino a loro finire la canzone).
+  pron.it: 'shpë*ra*muz … zaca*ba*reiⁿ … caⁿ*sauⁿ* …
+- E se cantarem a noite toda, sem parar, até de manhã?
+  it: E se cantano tutta la notte, senza fermarsi, fino al mattino?
+  pron.it: … caⁿ*ta*reiⁿ … pa*rar* …
 - Então pedimos duas garrafas antes de eles começarem.
   it: Allora ordiniamo due bottiglie prima che comincino.
   pron.it: … pë*di*mush … ga*rra*faz … cu'm*sa*reiⁿ
@@ -1977,38 +1998,43 @@ numeral.pron.it: cuadra*jè*zima *sè*tima li*sauⁿ*
 title: Só mais um bocadinho
 title.it: Solo un pochino
 
-voices: f m f m f m f m f m f
+voices: f m f m f m f m f m f m f
 
 dialogue:
 - Come mais um bocadinho, filho, que é importante comer bem.
   it: Mangia ancora un pochino (mangia più un pochino), figlio mio, è importante mangiare bene.
   pron.it: *có*më … buca*di*gnu …
-- Avó, já comi muito, o almoço foi ótimo.
-  it: Nonna, ho già mangiato molto, il pranzo è stato ottimo.
-- Só uma sopinha, que é tão boa para a barriga.
-  it: Solo una zuppetta, che fa tanto bene alla pancia (che è tanto buona per la pancia).
-  pron.it: … su*pi*gna … ba*rri*ga
-- Está bem. Uma sopinha, e depois paro.
-  it: Va bene. Una zuppetta, e poi mi fermo.
-  pron.it: … *pa*ru
+- Avó, já comi muito, o almoço foi ótimo, como sempre.
+  it: Nonna, ho già mangiato molto, il pranzo è stato ottimo, come sempre.
+- Só uma sopinha, que é tão boa para a barriga e para os ossos.
+  it: Solo una zuppetta, che fa tanto bene alla pancia e per le ossa (che è tanto buona per la pancia e per le ossa).
+  pron.it: … su*pi*gna … ba*rri*ga … *zò*sush
+- Está bem. Uma sopinha, e depois paro de comer.
+  it: Va bene. Una zuppetta, e poi smetto di mangiare.
+  pron.it: … *pa*ru …
 - E um pratinho de arroz de pato, com bastante molho.
   it: E un piattino di riso all'anatra, con tanto sugo.
   pron.it: … pra*ti*gnu … a*rrósh* … *pa*tu … *mò*gliu
 - Um pratinho pequenino, só para provar.
   it: Un piattino piccolino, solo per assaggiare.
   pron.it: … pë'c*ni*nu …
-- E uma fatiazinha de bolo, a de chocolate.
-  it: E una fettina di torta, quella al cioccolato.
-  pron.it: … fatia*zi*gna … *bó*lu … sciucu*la*të
-- Avó, estou cheio, neste momento não cabe mais nada.
-  it: Nonna, sono pieno, in questo momento non ci sta più niente.
+- E uma fatiazinha de bolo, a de chocolate, que fiz esta manhã.
+  it: E una fettina di torta, quella al cioccolato, che ho fatto stamattina.
+  pron.it: … fatia*zi*gna … sciucu*la*të …
+- Avó, estou cheio, neste momento não cabe mais nada, desculpa.
+  it: Nonna, sono pieno, in questo momento non ci sta più niente, scusa.
   pron.it: … *scèi*u … *ca*bë …
-- Cheio? Estás tão magrinho! Nem parece que comeste nada.
-  it: Pieno? Sei così magrolino! Non sembra che tu abbia mangiato niente (nemmeno sembra che hai mangiato niente).
+- Então guardo o bolo para amanhã, um bocado para cada um.
+  it: Allora metto da parte la torta per domani, un pezzetto per ciascuno.
+  pron.it: … *guar*du …
+- Está bem, avó, amanhã como o bolo com um café.
+  it: Va bene, nonna, domani mangio la torta con un caffè.
+- Cheio? Estás tão magrinho! Nem parece que comeste nada, nem um bocadinho.
+  it: Pieno? Sei così magrolino! Non sembra che tu abbia mangiato niente, nemmeno un pochino (nemmeno sembra che hai mangiato niente).
   pron.it: … ma*gri*gnu … cu*mésh*të …
-- Avó, tenho trinta anos e oitenta quilos, já não sou criança.
-  it: Nonna, ho trent'anni e ottanta chili, non sono più un bambino (già non sono bambino).
-  pron.it: … oi*teⁿ*ta *chi*lush … cri*aⁿ*sa
+- Avó, tenho trinta anos e oitenta quilos, já não sou criança, sou um homem.
+  it: Nonna, ho trent'anni e ottanta chili, non sono più un bambino, sono un uomo.
+  pron.it: … oi*teⁿ*ta *chi*lush … cri*aⁿ*sa … *ò*meiⁿ
 - Pois. Quando eras miúdo comias o dobro.
   it: Già. Da piccolo mangiavi il doppio.
   pron.it: … mi*u*du cu*mi*az … *dó*bru
@@ -2060,32 +2086,38 @@ numeral.pron.it: cuadra*jè*zima oi*ta*va li*sauⁿ*
 title: Fica-te bem
 title.it: Ti sta bene
 
-voices: f f f f f f f f f f
+voices: f f f f f f f f f f f f
 
 dialogue:
-- Este vestido fica-me bem? Acho que as mangas são um bocado largas.
-  it: Questo vestito mi sta bene? Mi sembra che le maniche siano un po' larghe.
-  pron.it: … vësh*ti*du … *maⁿ*gash … *lar*gash
-- Fica-te lindamente, parece feito para ti. As mangas estão bem.
-  it: Ti sta benissimo (ti sta lindamente), sembra fatto per te. Le maniche vanno bene.
+- Este vestido fica-me bem? Acho que as mangas são um bocado largas, e a cintura também.
+  it: Questo vestito mi sta bene? Mi sembra che le maniche siano un po' larghe, e anche la vita.
+  pron.it: … vësh*ti*du … *maⁿ*gash … *lar*gash … siⁿ*tu*ra …
+- Fica-te lindamente, parece feito para ti. As mangas estão bem, e a cintura também.
+  it: Ti sta benissimo (ti sta lindamente), sembra fatto per te. Le maniche vanno bene, e anche la vita.
   pron.it: … liⁿda*meⁿ*të …
 - Sabes se há outro tamanho, do mesmo modelo?
   it: Sai se c'è un'altra taglia, dello stesso modello?
   pron.it: … ta*ma*gnu … mu*dé*lu
-- Não sei se há. Pergunta à senhora, que deve saber.
-  it: Non so se ce n'è (non so se c'è). Chiedi alla signora, che dovrebbe saperlo (che deve sapere).
-  pron.it: … për*guⁿ*ta … *dè*vë sa*bér*
+- Não sei se há. Pergunta à senhora, que deve saber e trabalha aqui.
+  it: Non so se ce n'è (non so se c'è). Chiedi alla signora, che dovrebbe saperlo e lavora qui.
+  pron.it: … për*guⁿ*ta … *dè*vë … tra*ba*glia …
+- Está bem, obrigada. Vou ali perguntar, e depois espero perto do espelho.
+  it: Va bene, grazie. Vado a chiederlo là, e poi aspetto vicino allo specchio.
+  pron.it: … përguⁿ*tar* … 'sh*pè*gliu
+- Eu espero aqui, sem pressa, para ver o vestido.
+  it: Io aspetto qui, senza fretta, per vedere il vestito.
 - Já perguntei, mas a senhora está ocupada.
   it: Ho già chiesto, ma la signora è occupata.
   pron.it: … përguⁿ*tèi* … ucu*pa*da
-- Então espera um bocadinho, ela já vem.
-  it: Allora aspetta un pochino, arriva subito (già viene).
-- E sabes quanto custa, por acaso? Espero que não seja muito caro.
-  it: E sai quanto costa, per caso? Spero che non costi troppo (che non sia molto caro).
+- Então espera um bocadinho, ela já vem e procura o tamanho.
+  it: Allora aspetta un pochino, arriva subito e cerca la taglia.
+  pron.it: … pru*cu*ra …
+- E sabes quanto custa, por acaso? Espero que não seja muito caro, porque hoje não trouxe muito dinheiro.
+  it: E sai quanto costa, per caso? Spero che non costi troppo (che non sia molto caro), perché oggi non ho portato molti soldi.
   pron.it: … a*ca*zu … *sé*ja …
-- Não sei, mas sei onde vai ficar, acredita.
+- Não sei, mas sei onde vai ficar, acredita em mim.
   it: Non lo so, ma so dove resterà, credimi.
-  pron.it: … fi*car* acrë*di*ta
+  pron.it: … acrë*di*ta …
 - Onde?
   it: Dove?
 - No meu armário, com a minha roupa. Somos do mesmo tamanho.
@@ -2272,32 +2304,39 @@ numeral.pron.it: cuiⁿcua*jè*zima li*sauⁿ*
 title: A entrevista
 title.it: Il colloquio
 
-voices: m f m f m f m f m f m f m f m
+voices: m f m f m f m f m f m f m f m f m
 
 dialogue:
 - Sente-se, por favor. Para nós, esta entrevista é importante.
   it: Si accomodi (sieda-si), per favore. Per noi questo colloquio è importante.
   pron.it: *seⁿ*të-së … nòsh … eⁿtrë*vish*ta …
-- Obrigada. É um prazer estar aqui.
-  it: Grazie. È un piacere essere qui.
+- Obrigada. É um prazer estar aqui. Estou um pouco nervosa, mas contente.
+  it: Grazie. È un piacere essere qui. Sono un po' nervosa, ma contenta.
+  pron.it: … nër*vò*za …
 - Porque quer trabalhar connosco?
   it: Perché vuole lavorare con noi?
   pron.it: … chèr … coⁿ*nósh*cu
-- Gostaria de mostrar Lisboa aos turistas. Há muitas coisas bonitas em cada bairro.
-  it: Vorrei far vedere Lisbona ai turisti. Ci sono molte cose belle in ogni quartiere.
-  pron.it: gushta*ri*a … mush*trar* … aush … bu*ni*taz …
+- Gostaria de mostrar Lisboa aos turistas. Há muitas coisas bonitas em cada bairro. Gosto de falar com as pessoas e de ajudar os turistas.
+  it: Vorrei far vedere Lisbona ai turisti. Ci sono molte cose belle in ogni quartiere. Mi piace parlare con la gente e aiutare i turisti.
+  pron.it: gushta*ri*a … mush*trar* … aush …
 - Conhece bem a cidade?
   it: Conosce bene la città?
   pron.it: cu*gnè*së … si*da*dë
-- Conheço todas as ruas de Alfama.
-  it: Conosco tutte le strade dell'Alfama.
-  pron.it: cu*gné*su … *rru*ash … al*fa*ma
+- Conheço todas as ruas de Alfama, desde miúda.
+  it: Conosco tutte le strade dell'Alfama, fin da bambina.
+  pron.it: cu*gné*su … al*fa*ma … mi*u*da
 - E sabe conduzir um tuk-tuk?
   it: E sa guidare un tuk-tuk?
   pron.it: … coⁿdu*zir* … tuc-tuc
 - Sei conduzir carros. Um tuk-tuk deve ser mais fácil.
   it: So guidare le auto. Un tuk-tuk dev'essere più facile.
   pron.it: … *ca*rrush … *dè*vë … *fa*sil
+- Não é assim tão fácil, com tanto trânsito.
+  it: Non è così facile, con tutto questo traffico.
+  pron.it: … *traⁿ*zitu
+- Tem razão, mas conduzo bem e com atenção.
+  it: Ha ragione (tiene ragione), ma guido bene e con attenzione.
+  pron.it: … coⁿ*du*zu …
 - E a história de Lisboa? O terramoto, os Descobrimentos?
   it: E la storia di Lisbona? Il terremoto, le grandi scoperte?
   pron.it: … ish*tò*ria … tërra*mò*tu … dëshcubri*meⁿ*tush
@@ -2313,9 +2352,9 @@ dialogue:
 - Quando poderia começar?
   it: Quando potrebbe cominciare?
   pron.it: … pu'd*ri*a cu'm*sar*
-- Hoje mesmo, se quiser. Neste momento estou livre.
-  it: Oggi stesso, se vuole. In questo momento sono libera.
-  pron.it: … chi*zèr* …
+- Hoje mesmo, se quiser. Neste momento estou livre, não tenho nada marcado.
+  it: Oggi stesso, se vuole. Adesso sono libera, non ho impegni (non ho niente segnato).
+  pron.it: … chi*zèr* … mar*ca*du
 - Então comece. Mas com histórias verdadeiras, se faz favor.
   it: Allora cominci. Ma con storie vere, per favore (se fa favore).
   pron.it: … cu*mè*së …
