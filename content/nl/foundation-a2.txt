@@ -889,40 +889,43 @@ numeral.pron.it: zezën*dèr*tëχstë lès
 title: Nog niet
 title.it: Non ancora
 
+voices: f m f m f m f m f m f m f m
+
 dialogue:
-- Heb je je kamer opgeruimd?
-  it: Hai riordinato la stanza?
+- Heb je je kamer opgeruimd, of moet ik het doen?
+  it: Hai riordinato la stanza, o devo farlo io?
 - Nog niet.
   it: Non ancora.
-- Heb je je huiswerk gemaakt?
-  it: Hai fatto i compiti?
-  pron.it: … *hœi*swèrk χë*ma‣kt*
+- Heb je je huiswerk gemaakt, voor morgen?
+  it: Hai fatto i compiti, per domani?
+  pron.it: … *hœi*swèrk χë*ma‣kt* …
 - Nog niet.
   it: Non ancora.
 - Heb je de hond uitgelaten?
   it: Hai portato fuori il cane?
   pron.it: … *œit*χëlatë
-- Die heb ik net uitgelaten.
-  it: L'ho appena portato fuori.
+- Die heb ik net uitgelaten, hij wilde zo graag naar buiten.
+  it: L'ho appena portato fuori (voleva tantissimo uscire).
+  pron.it: … *wIl*dë …
 - Heb je oma gebeld?
   it: Hai chiamato la nonna?
   pron.it: … *o‣*ma χë*bèlt*
-- Ik heb haar een berichtje gestuurd.
-  it: Le ho mandato un messaggino.
-  pron.it: … bë*rIχ*cë χë*stü‣rt*
-- Heb je de telefoonrekening betaald?
-  it: Hai pagato la bolletta del telefono?
-  pron.it: … telë*fo‣n*rëkenIng bë*ta‣lt*
+- Ik heb haar een berichtje gestuurd, het is al laat.
+  it: Le ho mandato un messaggino, è già tardi.
+  pron.it: … bë*rIχ*cë χë*stü‣rt* …
+- Heb je de telefoonrekening betaald? Die moet nog.
+  it: Hai pagato la bolletta del telefono? Deve ancora essere pagata.
+  pron.it: … telë*fo‣n*rëkenIng bë*ta‣lt* …
 - Nog niet.
   it: Non ancora.
-- Wat heb je dan wél gedaan?
-  it: Allora, che cosa hai fatto, invece?
+- Wat heb je dan wél gedaan, de hele dag?
+  it: Allora, che cosa hai fatto invece, tutto il giorno?
   pron.it: … we‣l …
-- Ik ben begonnen.
-  it: Ho cominciato.
-  pron.it: … bë*χo*në
-- Waarmee?
-  it: Con che cosa?
+- Ik ben begonnen, ik ben er al een tijd mee bezig.
+  it: Ho cominciato, e da un po' ci sto lavorando (sono occupato con questo da un po').
+  pron.it: … bë*χo*në … *be‣*zëχ
+- Waarmee dan?
+  it: Con che cosa, allora?
 - Met nadenken.
   it: Con il pensiero.
   pron.it: … *na‣*dènkë
@@ -970,30 +973,33 @@ numeral.pron.it: zevënën*dèr*tëχstë lès
 title: Je hebt gelijk
 title.it: Hai ragione
 
+voices: f m f m f m f m f m
+
 dialogue:
-- Ik denk dat Amsterdam mooier is dan Rotterdam.
-  it: Penso che Amsterdam sia più bella di Rotterdam.
-  pron.it: … *mo‣*yër … rotër*dam*
-- Rotterdam is moderner.
-  it: Rotterdam è più moderna.
-  pron.it: … mo*dèr*nër
-- Amsterdam is ouder.
-  it: Amsterdam è più antica.
-  pron.it: … *au*dër
-- De haven van Rotterdam is groter.
-  it: Il porto di Rotterdam è più grande.
-  pron.it: … *ha‣*vë … *χro‣*tër
-- Amsterdam is duurder.
-  it: Amsterdam è più cara.
-  pron.it: … *dü‣r*dër
+- Ik denk dat Amsterdam mooier is dan Rotterdam, dat is toch duidelijk?
+  it: Penso che Amsterdam sia più bella di Rotterdam, è chiaro, no?
+  pron.it: … *mo‣*yër … rotër*dam* … *dœi*dëlëk
+- Rotterdam is moderner, met al die nieuwe gebouwen.
+  it: Rotterdam è più moderna, con tutti quei palazzi nuovi.
+  pron.it: … mo*dèr*nër … *ni*wë χë*bau*ë
+- Amsterdam is ouder, dat zie je aan de huizen.
+  it: Amsterdam è più antica, si vede dalle case (lo vedi dalle case).
+  pron.it: … *au*dër … *hœi*zë
+- De haven van Rotterdam is groter, en belangrijker.
+  it: Il porto di Rotterdam è più grande, e più importante.
+  pron.it: … *ha‣*vë … *χro‣*tër … bë*lang*rèikër
+- Amsterdam is duurder, veel duurder dan Utrecht en Rotterdam.
+  it: Amsterdam è più cara, molto più cara di Utrecht e di Rotterdam.
+  pron.it: … *dü‣r*dër …
 - Daar heb je gelijk in.
   it: Su questo hai ragione.
   pron.it: … χë*lèik* …
 - Waar woon jij eigenlijk?
   it: Ma tu dove abiti, in realtà?
   pron.it: … *èi*χënlëk
-- In Utrecht.
-  it: A Utrecht.
+- In Utrecht, vlak bij het station, en het is er rustig.
+  it: A Utrecht, vicino alla stazione, ed è tranquilla.
+  pron.it: … vlag …
 - Utrecht? Dat is niet oud en niet modern.
   it: Utrecht? Non è né antica né moderna.
   pron.it: … mo*dèrn*
@@ -1020,6 +1026,7 @@ ex1:
   it: Rotterdam è più moderna di Amsterdam.
 - Daar heb je gelijk in.
   it: Su questo hai ragione.
+  pron.it: … χë*lèik* …
 - Ik denk dat Utrecht het beste is.
   it: Penso che Utrecht sia la migliore.
 - Deze fiets is duurder dan die.
@@ -1046,33 +1053,35 @@ numeral.pron.it: aχtën*dèr*tëχstë lès
 title: Vroeger
 title.it: Una volta
 
+voices: f m f m f m f m f m f
+
 dialogue:
-- Kijk! Toen had ik lang haar.
-  it: Guarda! Allora avevo i capelli lunghi.
-  pron.it: kèik tun …
-- En ik had een baard.
-  it: E io avevo la barba.
+- Kijk! Toen had ik lang haar en een rare trui.
+  it: Guarda! Allora avevo i capelli lunghi e un maglione strano.
+  pron.it: … tun … *ra‣*rë trœi
+- En ik had een baard, net als papa.
+  it: E io avevo la barba, come papà.
   pron.it: … ba‣rt
-- We waren zo slank.
-  it: Eravamo così snelli.
-  pron.it: … *wa‣*rë … slank
-- We waren zo jong.
-  it: Eravamo così giovani.
-  pron.it: … yong
-- Er was ijs op de grachten.
-  it: C'era ghiaccio sui canali.
-  pron.it: … èis … *χraχ*të
-- Elke winter.
-  it: Ogni inverno.
-  pron.it: … *wIn*tër
-- En we hadden altijd tijd.
-  it: E avevamo sempre tempo.
-  pron.it: … *ha*dë …
+- We waren zo slank, veel slanker dan nu.
+  it: Eravamo così snelli, molto più snelli di adesso.
+  pron.it: … *wa‣*rë … slank … *slan*kër …
+- We waren zo jong, en mijn broer en ik waren altijd buiten.
+  it: Eravamo così giovani, e mio fratello e io stavamo sempre fuori.
+  pron.it: … bru‣r …
+- Er was ijs op de grachten, zo dik dat we erop konden lopen.
+  it: C'era ghiaccio sui canali, così spesso che ci si poteva camminare sopra.
+  pron.it: … èis … *χraχ*të … dIg … *kon*dë *lo‣*pë
+- Elke winter, na school, met de vrienden.
+  it: Ogni inverno, dopo la scuola, con gli amici.
+  pron.it: … *wIn*tër na‣ sχo‣l …
+- En we hadden altijd tijd voor elkaar.
+  it: E avevamo sempre tempo l'uno per l'altro.
+  pron.it: … *ha*dë … *èl*kar
 - Vroeger was alles beter.
   it: Una volta tutto era migliore.
   pron.it: *vru*χër … *be‣*tër
-- Ja, echt waar.
-  it: Sì, è proprio vero.
+- Ja, echt waar, dat weet ik nog heel goed.
+  it: Sì, è proprio vero, me lo ricordo benissimo.
 - Ook het weer?
   it: Anche il tempo?
 - Nee. Het weer was toen ook slecht.
@@ -1100,6 +1109,7 @@ ex1:
   it: Una volta il tempo era migliore.
 - We waren zo jong.
   it: Eravamo così giovani.
+  pron.it: … yong
 - Toen waren we jong.
   it: Allora eravamo giovani.
 
@@ -1124,30 +1134,32 @@ numeral.pron.it: neχënën*dèr*tëχstë lès
 title: Ik denk dat het gaat regenen
 title.it: Penso che pioverà
 
+voices: f m f m f m f m f m
+
 dialogue:
-- Gaan we morgen fietsen?
-  it: Andiamo in bici domani?
-  pron.it: χa‣n …
-- Dat ligt aan het weer.
-  it: Dipende dal tempo.
+- Gaan we morgen fietsen, de hele dag?
+  it: Andiamo in bici domani, tutto il giorno?
+- Dat ligt aan het weer, en dat is moeilijk te zeggen.
+  it: Dipende dal tempo (lett. sta sul tempo), ed è difficile dirlo.
+  pron.it: … *mui*lëk …
 - Gaat het morgen regenen?
   it: Domani pioverà?
   pron.it: … *re‣*χënë
-- Ik denk dat het gaat regenen.
-  it: Penso che pioverà.
-- De app zegt dat het droog blijft.
-  it: L'app dice che resterà asciutto.
-  pron.it: … ap … dro‣χ blèift
+- Ik denk dat het gaat regenen, eerlijk gezegd.
+  it: Penso che pioverà, sinceramente.
+- De app zegt dat het droog blijft, de hele week.
+  it: L'app dice che resterà asciutto, per tutta la settimana.
+  pron.it: … ap … dro‣χ blèift … we‣k
 - De app zegt altijd dat het droog blijft.
   it: L'app dice sempre che resterà asciutto.
-- En wat zegt jouw knie?
-  it: E il tuo ginocchio che cosa dice?
-  pron.it: … kni
+- En wat zegt jouw knie eigenlijk?
+  it: E il tuo ginocchio che cosa dice, in realtà?
+  pron.it: … kni …
 - Mijn knie zegt dat het gaat regenen, omdat hij pijn doet.
   it: Il mio ginocchio dice che pioverà, perché fa male.
   pron.it: … om*dat* …
-- En wie heeft er gelijk?
-  it: E chi ha ragione?
+- En wie heeft er gelijk, de app of jouw knie?
+  it: E chi ha ragione, l'app o il tuo ginocchio?
 - Mijn knie. Die heeft altijd gelijk.
   it: Il mio ginocchio. Ha sempre ragione lui.
 
@@ -1197,6 +1209,8 @@ numeral.pron.it: *ve‣r*tëχstë lès
 title: De lekkerste haring
 title.it: L'aringa più buona
 
+voices: m f m f f m m f m f m f m f
+
 dialogue:
 - Twee haringen, alstublieft.
   it: Due aringhe, per favore.
@@ -1207,22 +1221,22 @@ dialogue:
 - Ja, graag. Is dit de lekkerste haring van de stad?
   it: Sì, grazie. È questa l'aringa più buona della città?
   pron.it: … *lè*kërstë *ha‣*rIng … stat
-- De lekkerste van het land, meneer.
-  it: La più buona del paese, signore.
-  pron.it: … lant …
+- De lekkerste van het land, meneer, en dat zeg ik niet vaak.
+  it: La più buona del paese, signore, e non lo dico spesso.
+  pron.it: … lant … sèχ …
 - Hoe eet u hem?
   it: Come la mangia?
   pron.it: … e‣t …
-- Bij de staart, en dan zo naar binnen.
-  it: Dalla coda, e poi così, giù in gola.
+- Bij de staart, en dan zo naar binnen, in één keer.
+  it: Dalla coda, e poi così, giù in gola, in un boccone (in una sola volta).
   pron.it: … sta‣rt …
 - Ik heb er nog nooit een gegeten.
   it: Non ne ho mai mangiata una.
 - Dan neemt u er twee.
   it: Allora ne prenda due.
   pron.it: … ne‣mt …
-- Hoeveel kosten ze?
-  it: Quanto costano?
+- Hoeveel kosten ze eigenlijk?
+  it: Quanto costano, in realtà?
 - Drie euro per stuk.
   it: Tre euro al pezzo.
   pron.it: dri … stœk
@@ -1285,23 +1299,25 @@ numeral.pron.it: enën*ve‣r*tëχstë lès
 title: Omdat het regent
 title.it: Perché piove
 
+voices: f m f m f m f m f m f m
+
 dialogue:
-- Kom je vanavond naar mijn feest?
-  it: Vieni stasera alla mia festa?
-  pron.it: kom … fe‣st
-- Ik weet niet of ik kom.
-  it: Non so se vengo.
+- Kom je vanavond naar mijn feest, in de tuin?
+  it: Vieni stasera alla mia festa, in giardino?
+  pron.it: kom … fe‣st … tœin
+- Ik weet niet of ik kom, het ziet er niet goed uit.
+  it: Non so se vengo, non sembra un bel tempo (il tempo non promette bene).
 - Waarom niet?
   it: Perché no?
-- Want het regent.
-  it: Perché piove.
-  pron.it: want … *re‣*χënt
+- Want het regent, en dat is niet leuk.
+  it: Perché piove, e non è piacevole.
+  pron.it: want … *re‣*χënt …
 - Je hebt een regenpak.
   it: Hai un impermeabile.
   pron.it: … *re‣*χënpak
-- Omdat ik moe ben.
-  it: Perché sono stanco.
-  pron.it: … mu …
+- Omdat ik moe ben. Ik ben pas om zes uur thuis.
+  it: Perché sono stanco. Sono tornato a casa solo alle sei.
+  pron.it: … pas … tœis
 - Je bent altijd moe.
   it: Sei sempre stanco.
 - Omdat ik niets heb om aan te trekken.
