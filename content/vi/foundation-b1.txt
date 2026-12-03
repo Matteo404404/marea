@@ -479,22 +479,22 @@ dialogue:
   es: Perdone… se me ha olvidado la cartera. Esta mañana he salido al trabajo muy temprano.
 - Quên ví à? Sáng nay anh bận quá mà.
   es: ¿Se le ha olvidado la cartera? Esta mañana ha tenido mucha prisa, ¿verdad?
-- Vâng. Để lại ở nhà, trong phòng ngủ.
-  es: Sí. La he dejado en casa, en el dormitorio (sí. dejar-atrás en casa, en habitación dormir).
+- Vâng. Để lại ở nhà, trong phòng ngủ. Chiếc ví nằm yên đó.
+  es: Sí. La he dejado en casa, en el dormitorio (sí. dejar-atrás en casa, en habitación dormir). La cartera sigue allí, sin tocar.
 - Bao nhiêu tiền?
   es: ¿Cuánto es?
 - Hai trăm nghìn.
   es: Doscientos mil.
-- Tôi trả giúp anh, anh đừng lo gì cả.
-  es: Se lo pago yo (yo pagar ayudar hermano mayor). No se preocupe.
-- Cảm ơn chị! Tôi không biết nói gì bây giờ.
-  es: ¡Gracias! No sé qué decir.
-- Không có gì, ai ở đây cũng giúp thôi.
-  es: De nada, aquí cualquiera ayuda (no tener nada).
+- Tôi trả giúp anh, anh đừng lo gì cả. Ai cũng hay quên mà.
+  es: Se lo pago yo (yo pagar ayudar hermano mayor). No se preocupe. A cualquiera se le olvidan las cosas.
+- Cảm ơn chị! Tôi không biết nói gì bây giờ. Tất cả nhờ chị đấy.
+  es: ¡Gracias! No sé qué decir. Todo se lo debo a usted.
+- Không có gì, ai ở đây cũng giúp thôi. Tôi luôn giúp người lạ mà.
+  es: De nada, aquí cualquiera ayuda (no tener nada). Yo siempre ayudo a los desconocidos.
 - Chị là người lạ… mà chị giúp tôi nhiều quá.
   es: Usted es una desconocida… y me ha ayudado muchísimo (hermana mayor ser persona extraña).
-- Không sao, việc nhỏ thôi mà.
-  es: No pasa nada, es poca cosa.
+- Không sao, việc nhỏ thôi mà. Chỉ mất vài phút thôi.
+  es: No pasa nada, es poca cosa. Ha sido cosa de un momento.
 - Chị cho tôi số điện thoại được không? Để trả lại tiền cho chị.
   es: ¿Me da su número de teléfono? Para devolverle el dinero (hermana mayor dar yo número teléfono).
 - Được. Anh viết đi. Số này nhớ được lắm.
@@ -551,18 +551,18 @@ voices: f m f m f m f m f m f m f m
 dialogue:
 - Anh ơi, sổ tay này của anh phải không?
   es: Oye, este cuaderno es tuyo, ¿verdad?
-- Đúng rồi! Cảm ơn chị nhiều! Tôi đang tìm từ sáng đấy.
-  es: ¡Sí, es mío! ¡Muchísimas gracias! Lo llevo buscando desde la mañana.
-- Tôi tìm thấy trên ghế, nó ở đó lâu rồi.
-  es: Lo he encontrado en la silla (yo buscar-encontrar sobre silla). Llevaba ahí mucho tiempo.
-- Hay quá! Tôi tìm mà không thấy.
-  es: ¡Qué bien! Lo había buscado sin encontrarlo.
+- Đúng rồi! Cảm ơn chị nhiều! Tôi đang tìm từ sáng đấy, tìm khắp nhà rồi.
+  es: ¡Sí, es mío! ¡Muchísimas gracias! Lo llevo buscando desde la mañana; he mirado por toda la casa.
+- Tôi tìm thấy trên ghế, nó ở đó lâu rồi. Trông nó cũ lắm rồi.
+  es: Lo he encontrado en la silla (yo buscar-encontrar sobre silla); llevaba allí mucho tiempo. Tiene pinta de muy viejo (trông: tener aspecto).
+- Hay quá! Tôi tìm mà không thấy. Ôi, tưởng mất hẳn rồi.
+  es: ¡Qué bien! Lo había buscado sin encontrarlo. ¡Ay, pensaba que lo había perdido del todo!
 - Tuần trước anh nhớ không?
   es: ¿Te acuerdas de la semana pasada? (semana pasada hermano mayor recordar no?)
 - Nhớ gì? Chị nói gì thế?
   es: ¿Acordarme de qué? ¿Qué quiere decir?
-- Chuyện điện thoại của tôi đó, anh biết mà!
-  es: ¡Lo de mi teléfono, lo sabes de sobra!
+- Chuyện điện thoại của tôi đó, anh biết mà! Để tôi kể lại cho anh.
+  es: Lo de mi teléfono, ¡que lo sabes de sobra! Déjame que te lo vuelva a contar.
 - Tuần trước anh đã nhặt điện thoại của chị ở cùng bàn này.
   es: La semana pasada recogí tu teléfono en esta misma mesa.
 - À, đúng rồi! Trước đó tôi để quên. Rồi anh nhặt, cảm ơn anh nhiều.
@@ -571,8 +571,8 @@ dialogue:
   es: Ah, así que resulta que…
 - Hóa ra sao?
   es: ¿Resulta que qué?
-- Hóa ra mình hay để quên đồ ở đây! Lúc nào cũng thế, quán này nhiều khách lắm.
-  es: ¡Resulta que solemos dejar cosas olvidadas aquí! Siempre igual, este sitio tiene mucha gente. (hóa ra: resulta que; mình hay để quên đồ ở đây: nosotros a-menudo dejar olvidar cosa aquí)
+- Hóa ra mình hay để quên đồ ở đây! Lúc nào cũng thế, quán này nhiều khách lắm, và ai cũng vội vàng.
+  es: ¡Resulta que solemos dejar cosas olvidadas aquí! Siempre igual, este sitio tiene mucha gente, y todos van con prisa (hóa ra: resulta que; mình hay để quên đồ ở đây: nosotros a-menudo dejar olvidar cosa aquí).
 - Sổ tay… điện thoại… và cả hôm nay nữa.
   es: El cuaderno… el teléfono… y lo de hoy también.
 - Thế thì tuần sau… để quên ví nữa đi!
@@ -618,12 +618,12 @@ title.es: No llegó al río
 voices: f m f m f m f m f m f m f m f
 
 dialogue:
-- Anh ơi, em mong được gặp anh ở Huế! Em nhớ anh lắm, em đợi từ lâu rồi.
-  es: ¡Ojalá pueda verte en Hue! Te echo mucho de menos, llevo mucho tiempo deseándolo (hermana menor desear conseguir encontrar hermano mayor en Huế).
-- Anh cũng muốn gặp em. Lâu quá rồi.
-  es: Yo también quiero verte. Hace mucho.
-- Em muốn chỉ cho anh sông Hương. Ở đó đẹp lắm.
-  es: Quiero enseñarte el río Perfume. Allí es muy bonito (hermana menor querer señalar dar hermano mayor río Hương).
+- Anh ơi, em mong được gặp anh ở Huế! Em nhớ anh lắm, em đợi từ lâu rồi. Em đã chọn sẵn chỗ ngồi bên sông rồi.
+  es: ¡Ojalá pueda verte en Hue! Te echo mucho de menos, llevo mucho tiempo esperando (hermana menor desear conseguir encontrar hermano mayor en Huế). Ya te he reservado sitio junto al río (chọn sẵn: elegir de antemano).
+- Anh cũng muốn gặp em. Lâu quá rồi, anh nhớ em nhiều lắm.
+  es: Yo también quiero verte. Hace mucho; te echo muchísimo de menos.
+- Em muốn chỉ cho anh sông Hương. Ở đó đẹp lắm, cảnh sông buổi chiều rất yên tĩnh.
+  es: Quiero enseñarte el río Perfume (quiero señalar dar hermano mayor río Hương). Allí es muy bonito: el paisaje del río al atardecer es muy tranquilo (cảnh: paisaje).
 - Hay quá! Anh thích đi những chỗ như vậy.
   es: ¡Qué bien! Me gustan esos sitios.
 - Anh có ngại đi bộ không, đường hơi xa đấy?
@@ -640,12 +640,12 @@ dialogue:
   es: Sí. Pero…
 - Nhưng sao?
   es: ¿Pero qué?
-- Anh dừng lại ở quán chè… để thử chè.
-  es: Me detuve en un puesto de che… para probar che (hermano mayor parar-quedar en puesto chè… para probar chè).
+- Anh dừng lại ở quán chè… để thử chè, nhìn có vẻ ngon lắm.
+  es: Me detuve en un puesto de che… para probar che (hermano mayor parar-quedar en puesto chè… para probar chè); tenía muy buena pinta (nhìn có vẻ ngon: mirar, tener aspecto de estar rico).
 - Thử bao nhiêu loại?
   es: ¿Cuántas clases probaste?
-- Hết loại! Chè nào cũng ngon, nhiều đường lắm.
-  es: ¡Todas! Todos los che estaban buenísimos, con muchísimo azúcar.
+- Hết loại! Chè nào cũng ngon, nhiều đường lắm. Anh không biết nên ăn cái nào.
+  es: ¡Todas! Todos los che estaban buenísimos, con muchísimo azúcar. No sabía cuál elegir.
 - Rồi… không đến sông Hương.
   es: Y luego… no llegué al río Perfume.
 
@@ -694,28 +694,28 @@ voices: m f m f m f m f m f m f m f
 dialogue:
 - Hôm nay ai làm cơm? Anh đói quá rồi.
   es: ¿Quién cocina hoy? Ya tengo hambre (hoy quién hacer arroz).
-- Em rửa bát rồi. Bát sạch hết rồi. Em rửa cả cốc nữa.
-  es: Yo ya he fregado (hermana menor lavar platos ya). Los platos están todos limpios. También he lavado las tazas.
-- Anh dọn nhà rồi. Phòng khách đẹp lắm rồi.
-  es: Yo ya he ordenado la casa. El salón ha quedado muy bonito.
-- Em đi chợ rồi. Em mua rau và thịt rồi.
-  es: Yo ya he ido al mercado (hermana menor ir mercado ya). Ya he comprado verdura y carne.
-- Anh viết danh sách rồi, để mua thêm đồ.
-  es: Yo ya he escrito la lista, para comprar lo que falte.
+- Em rửa bát rồi. Bát sạch hết rồi. Em rửa cả cốc nữa. Rồi cả cái chảo.
+  es: Yo ya he fregado (hermana menor lavar platos ya). Los platos están todos limpios. También he lavado las tazas, y luego la sartén.
+- Anh dọn nhà rồi. Phòng khách đẹp lắm rồi. Bàn ghế cũng hợp với nhau.
+  es: Yo ya he ordenado la casa. El salón ha quedado muy bonito. Las mesas y las sillas también combinan (hợp với nhau: encajar entre sí).
+- Em đi chợ rồi. Em mua rau và thịt rồi. Thịt còn tươi lắm.
+  es: Yo ya he ido al mercado (hermana menor ir mercado ya). Ya he comprado verdura y carne. La carne sigue muy fresca.
+- Anh viết danh sách rồi, để mua thêm đồ. Còn rau cũ thì bỏ hết.
+  es: Yo ya he escrito la lista, para comprar lo que falte. Y la verdura vieja, a tirarla toda (rau cũ thì bỏ hết: la verdura vieja, tirar todo).
 - Thế… ai nấu?
   es: Entonces… ¿quién cocina? (entonces quién cocinar)
 - Không ai! Hôm nay ai cũng bận.
   es: ¡Nadie! Hoy todos estamos ocupados.
 - Không ai muốn làm cơm. Em cũng mệt lắm rồi.
   es: Nadie quiere cocinar. Yo también estoy muy cansada.
-- Thế thì quyết định ăn ngoài đi! Gần đây có quán ngon.
-  es: ¡Pues decidamos comer fuera! Hay un buen sitio cerca.
-- Được, em cũng đói rồi.
-  es: Vale, yo también tengo hambre.
+- Thế thì quyết định ăn ngoài đi! Gần đây có quán ngon. Mùi thơm mạnh lắm.
+  es: ¡Pues decidamos comer fuera! Hay un buen sitio cerca. Se huele desde lejos (mùi thơm mạnh: olor fuerte y agradable).
+- Được, em cũng đói rồi. Em thay quần áo đã.
+  es: Vale, yo también tengo hambre. Voy a cambiarme de ropa primero (thay quần áo: cambiarse de ropa).
 - Anh thích quán nào, gần chợ hay gần nhà?
   es: ¿Qué sitio te gusta, cerca del mercado o cerca de casa?
-- Quán nào cũng được, chỉ cần có chỗ ngồi.
-  es: Cualquiera vale, con tal de que haya sitio.
+- Quán nào cũng được, chỉ cần có chỗ ngồi thoải mái.
+  es: Cualquiera vale, con tal de que haya sitio cómodo donde sentarse.
 - Việc khó nhất hôm nay là gì?
   es: ¿Cuál ha sido la tarea más difícil de hoy? (tarea difícil más hoy es qué)
 - Quyết định ăn ngoài!
@@ -763,16 +763,16 @@ voices: f m f m f m f m f m f m f m
 dialogue:
 - Anh đợi lâu chưa, em đến muộn quá?
   es: ¿Llevas mucho rato esperando? Llegué tarde (llevar largo aún-no esperar).
-- Tôi đợi được một tiếng rồi. Chờ lâu quá.
-  es: Llevo una hora esperando (yo esperar conseguir una hora). Se me ha hecho eterno.
-- Một tiếng? Xin lỗi anh nhiều! Tại trời mưa to quá.
-  es: ¿Una hora? ¡Perdona! Es que ha llovido mucho.
-- Không sao. Anh ngồi đây uống cà phê, quán này đẹp lắm.
-  es: No pasa nada. Me he sentado aquí a tomar café. Este local es muy bonito.
+- Tôi đợi được một tiếng rồi. Chờ lâu quá. Ghế ở đây cao quá, ngồi mỏi chân lắm.
+  es: Llevo una hora esperando (yo esperar conseguir una hora). Se me ha hecho eterno; esta silla es tan alta que me cansan las piernas.
+- Một tiếng? Xin lỗi anh nhiều! Tại trời mưa to quá. Đường ngập hết rồi.
+  es: ¿Una hora? ¡Perdona! Es que ha llovido mucho. Las calles están inundadas.
+- Không sao. Anh ngồi đây uống cà phê, quán này đẹp lắm. Cà phê ở đây đặc, và quán cũng cổ nữa.
+  es: No pasa nada. Me he sentado aquí a tomar café; este local es muy bonito. El café de aquí es muy cargado, y el local tiene aire antiguo (cà phê đặc: café espeso; quán cổ: local de estilo antiguo).
 - Anh làm gì trong lúc đợi em?
   es: ¿Qué has hecho mientras te esperaba? (tú hacer qué mientras esperar yo)
-- Uống cà phê, nghe nhạc, và nhìn người qua đường.
-  es: Tomar café, escuchar música y mirar a la gente que pasa.
+- Uống cà phê, nghe nhạc, và nhìn người qua đường. Ngoài phố vẫn còn mưa.
+  es: Tomar café, escuchar música y mirar a la gente que pasa. Fuera sigue lloviendo.
 - Anh uống đen hay có sữa?
   es: ¿Lo tomas solo o con leche? (tú tomar negro o tener leche)
 - Có, nhưng ít thôi, vì anh không thích ngọt.
@@ -783,10 +783,10 @@ dialogue:
   es: La cuarta, esta acaba de llegar (vaso ordinal cuatro).
 - Cốc thứ tư?
   es: ¿La cuarta?
-- Đúng rồi, cốc thứ tư.
-  es: Sí, la cuarta.
-- Thảo nào tay anh run! Anh uống nhiều quá.
-  es: ¡Con razón te tiemblan las manos! Bebes demasiado (con-razón mano tú temblar).
+- Đúng rồi, cốc thứ tư. Anh đếm kỹ rồi, không sai đâu.
+  es: Sí, la cuarta. Las he contado bien, no me equivoco (đếm kỹ: contar con cuidado).
+- Thảo nào tay anh run! Anh uống nhiều quá. Mà lại uống vội nữa.
+  es: ¡Con razón te tiemblan las manos! Bebes demasiado, y encima lo tomas deprisa.
 - Không phải vì cà phê. Vì đợi!
   es: No es por el café. ¡Es de esperar!
 
@@ -834,20 +834,20 @@ voices: m f m f m f m f m f m f m f
 dialogue:
 - Mình lỡ máy bay rồi! Trời ơi, muộn thế này rồi!
   es: ¡Hemos perdido el avión! ¡Dios mío, qué tarde es ya! (nosotros perder avión ya).
-- Lẽ ra mình đi sớm hơn, từ tối qua.
-  es: Tendríamos que haber salido antes, desde anoche (razón-salir nosotros antes).
-- Ừ, em nói đúng.
-  es: Sí, tienes razón.
-- Anh ngủ quên mà, em gọi mà anh không nghe.
-  es: Te quedaste dormido, eso es. Te llamé y no me oíste.
+- Lẽ ra mình đi sớm hơn, từ tối qua. Hành lý em đã xếp xong từ chiều rồi.
+  es: Tendríamos que haber salido antes, desde anoche. Yo ya tenía el equipaje hecho desde la tarde.
+- Ừ, em nói đúng. Anh xin lỗi nhé.
+  es: Sí, tienes razón. Perdona, de verdad.
+- Anh ngủ quên mà, em gọi mà anh không nghe. Em gọi mấy lần rồi đấy.
+  es: Te quedaste dormido, eso es. Te llamé y no me oíste. Te llamé varias veces, ya ves.
 - Đáng lẽ không ngủ muộn, không xem phim đến nửa đêm.
   es: No habría que haberse acostado tarde ni ver películas hasta medianoche (no razón acostar tarde).
-- Mình có thể đi taxi… vẫn kịp mà.
-  es: Podemos ir en taxi… seguro que llegamos a tiempo (nosotros poder ir taxi…).
+- Mình có thể đi taxi… vẫn kịp mà. Cố đi nhanh một chút là được.
+  es: Podemos ir en taxi… seguro que llegamos a tiempo; solo hay que darse un poco de prisa.
 - Lẽ ra không nên dừng ăn sáng ngoài đường. Mình đói quá nên mới dừng.
   es: No tendríamos que habernos parado a desayunar en la calle (no deber parar desayunar en la calle). Teníamos tanta hambre que paramos.
-- Suýt kịp! Gần kịp lắm rồi.
-  es: ¡Casi llegamos a tiempo! Ya casi lo logramos.
+- Suýt kịp! Gần kịp lắm rồi. Chỉ chậm vài phút thôi.
+  es: ¡Casi llegamos a tiempo! Ya casi lo logramos; solo nos faltaron unos minutos.
 - Nhưng không kịp rồi, xe chạy chậm quá, mà trời lại nóng.
   es: Pero no nos dio tiempo, el coche iba muy despacio y encima hace calor.
 - May mà còn tiền trong ví, nếu cần thì mua vé khác.
@@ -1031,32 +1031,32 @@ title.es: Otra vez sin llaves
 voices: f m f m m f m f m f m f m f
 
 dialogue:
-- Chuông cửa kêu! Mới bảy giờ sáng mà!
-  es: ¡Suena el timbre! ¡Y solo son las siete de la mañana!
-- Ai vậy?
-  es: ¿Quién es?
+- Chuông cửa kêu! Mới bảy giờ sáng mà, ai đến sớm thế này?
+  es: ¡Suena el timbre! Solo son las siete de la mañana, ¿quién viene tan temprano?
+- Ai vậy? Ngoài cửa có ai không?
+  es: ¿Quién es? ¿Hay alguien ahí fuera?
 - Chắc là hàng xóm. Họ là người tốt, hay đi làm sớm lắm.
   es: Seguro que es el vecino. Es buena gente y suele salir a trabajar muy temprano. (ellos: gente buena; salir a trabajar muy temprano)
-- Mình có hẹn với ai đâu.
-  es: Nosotros no hemos quedado con nadie. (nosotros tener cita con nadie, no)
-- Không thể. Hôm nay chủ nhật. Mình còn chưa dậy mà!
-  es: Imposible. Hoy es domingo. ¡Si todavía no nos hemos levantado! (nosotros todavía no haber levantado)
-- Có lẽ bà Hằng. Bà ấy thích đi sớm.
-  es: Quizá la señora Hằng. A ella le gusta salir temprano.
+- Mình có hẹn với ai đâu, hôm nay cũng chẳng có chuyện gì cả.
+  es: Nosotros no hemos quedado con nadie, y hoy tampoco hay nada especial. (nosotros tener cita con nadie, no)
+- Không thể. Hôm nay chủ nhật. Mình còn chưa dậy mà! Tất cả mọi người đều còn ngủ.
+  es: Imposible. Hoy es domingo. ¡Si todavía no nos hemos levantado! Todo el mundo sigue durmiendo. (nosotros todavía no haber levantado)
+- Có lẽ bà Hằng. Bà ấy thích đi sớm, và hay mang vài món ăn sang cho mình.
+  es: Quizá la señora Hằng. A ella le gusta salir temprano, y suele traernos algunos platos. (mang sang: traer a nuestra casa)
 - Không phải. Bà ấy vào Đà Nẵng rồi, đi từ hôm qua.
   es: No. Ella ya se fue a Da Nang, salió ayer.
 - Thế thì… ai?
   es: Entonces… ¿quién?
-- Khoan! Hãy đợi, để mình ra xem đã.
-  es: ¡Espera! Aguarda un momento, voy a ver primero.
-- Chuông lại kêu! Ai mà sốt ruột thế?
-  es: ¡El timbre suena otra vez! ¿Quién tiene tanta prisa? (sốt ruột: calentarse tripa = impaciente)
-- Chắc là con trai mình. Nó đi từ sáng sớm.
-  es: Seguro que es nuestro hijo. Salió desde temprano.
+- Khoan! Hãy đợi, để mình ra xem đã. Mình ra ngay, một lát thôi.
+  es: ¡Espera! Aguarda un momento, voy a ver primero. Voy enseguida, será un momento.
+- Chuông lại kêu! Ai mà sốt ruột thế? Đợi một chút cũng chẳng được.
+  es: ¡El timbre suena otra vez! ¿Quién tiene tanta prisa? Ni siquiera puede esperar un momento. (sốt ruột: calentarse tripa = impaciente)
+- Chắc là con trai mình. Nó đi từ sáng sớm, rồi đi xe máy cho nhanh.
+  es: Seguro que es nuestro hijo. Salió desde temprano y se fue en moto para llegar antes.
 - Con trai mình, nó đâu có nói sẽ về sớm?
   es: ¿Nuestro hijo? Pero si no dijo que volvería pronto. (hijo nosotros, él no realmente decir futuro volver pronto)
-- Ừ. Lại quên chìa khóa rồi!
-  es: Sí. ¡Otra vez se ha olvidado las llaves!
+- Ừ. Lại quên chìa khóa rồi! Lần nào cũng thế cả.
+  es: Sí. ¡Otra vez se ha olvidado las llaves! Siempre es lo mismo.
 - Con ơi! Chìa khóa đâu?
   es: ¡Hijo! ¿Dónde están las llaves?
 
@@ -1101,11 +1101,11 @@ numeral: Bài thứ sáu mươi lăm
 title: Quán cóc trên vỉa hè
 title.es: El café de la acera
 
-voices: f f f f f f f f f f f f f f f
+voices: f f f f f f f f f f f f f f f f f
 
 dialogue:
-- Ở Hà Nội, người ta hay ngồi quán cóc trên vỉa hè.
-  es: En Hanói la gente suele sentarse en un café de acera. (persona ta a-menudo sentarse local-sapo sobre acera)
+- Ở Hà Nội, người ta hay ngồi quán cóc trên vỉa hè. Đó là cuộc sống thường ngày của nhiều người.
+  es: En Hanói la gente suele sentarse en un café de acera. Es la vida de cada día de mucha gente. (persona ta a-menudo sentarse local-sapo sobre acera)
 - Ghế thấp, bàn cũng thấp, còn cà phê thì có đá.
   es: Las sillas son bajas, las mesas también; el café lleva hielo.
 - Quán lúc nào cũng đông, toàn người đi làm.
@@ -1114,14 +1114,18 @@ dialogue:
   es: La gente se sienta muy cerca de la calle.
 - Người ta uống cà phê và quan sát xe máy chạy qua.
   es: Se toma café y se observan las motos que pasan.
-- Chủ quán biết khách quen uống gì.
-  es: La dueña sabe qué toma cada cliente habitual.
+- Cà phê ở đây ngon tuyệt.
+  es: ¡El café de aquí está buenísimo!
+- Chủ quán biết khách quen uống gì, không cần hỏi lại lần nào.
+  es: La dueña sabe qué toma cada cliente habitual, y nunca hace falta volver a preguntar.
 - Có khi chủ quán bỏ thêm đá vào cốc cho khách.
   es: A veces la dueña echa más hielo en el vaso del cliente.
+- Có đá, cốc cà phê dễ uống hơn khi trời nóng.
+  es: Con hielo, el café se bebe mejor cuando hace calor.
 - Không cần quán đẹp: quán mà gần nhà cũng được.
   es: No hace falta un local bonito: uno que esté cerca de casa también vale.
-- Khách tự chọn chỗ ngồi.
-  es: Cada cual elige dónde sentarse. (cliente por sí mismo elegir lugar para sentarse)
+- Khách tự chọn chỗ ngồi, thích chỗ nào thì ngồi chỗ đó.
+  es: Cada cual elige dónde sentarse, donde más le guste. (cliente por sí mismo elegir lugar para sentarse)
 - Gặp ai thì gặp ở quán, không cần mời vào nhà.
   es: Si quedas con alguien, quedas en el café; no hace falta invitarlo a casa. (encontrar quién entonces encontrar en local, no necesitar invitar entrar casa)
 - Ngồi quán cóc, người ta hay gặp người quen.
@@ -1178,30 +1182,30 @@ title.es: ¿De quién es la escalera?
 voices: f m f m f m f m f m f m f f
 
 dialogue:
-- Chào anh, anh khỏe không ạ?
-  es: Buenas, ¿cómo está usted?
-- Anh khỏe. Em cần gì thế?
-  es: Estoy bien. ¿Qué necesitas? (yo bien; tú necesitar qué)
+- Chào anh, anh khỏe không ạ? Dạo này em bận quá.
+  es: Buenas, ¿cómo está usted? Últimamente estoy muy ocupada.
+- Anh khỏe. Em cần gì thế? Cứ nói anh nghe, anh sẽ cố giúp em.
+  es: Estoy bien. ¿Qué necesitas? Dime, que haré lo posible por ayudarte. (yo bien; tú necesitar qué)
 - Anh ơi, anh cho em mượn cái thang được không ạ? Em cần sửa cái đèn trên trần.
   es: Oiga, ¿me presta la escalera? Necesito arreglar la lámpara del techo. (hermano mayor dar yo pedir-prestado cosa escalera poder no)
-- Xin lỗi, anh cho ông Minh mượn rồi.
-  es: Lo siento, ya se la presté al señor Minh. (lo-siento, yo dar señor Minh pedir-prestado ya)
+- Xin lỗi, anh cho ông Minh mượn rồi. Anh tiếc quá.
+  es: Lo siento, ya se la presté al señor Minh. Lo siento de veras. (lo-siento, yo dar señor Minh pedir-prestado ya)
 - Ông Minh?
   es: ¿El señor Minh?
 - Ừ. Tuần trước. Ông ấy chuyển nhà nên cần thang.
   es: Sí. La semana pasada. Se muda de casa y la necesitaba.
 - Anh đem thang sang nhà ông ấy rồi à?
   es: ¿Ya llevó la escalera a su casa? (tú llevar escalera cruzar casa él ya ¿ah?)
-- Ừ. Ông ấy cần.
-  es: Sí. La necesitaba.
-- Cái thang đó… của ai?
-  es: Esa escalera… ¿de quién es?
-- Của anh.
-  es: Mía.
-- Của anh?
-  es: ¿Suya?
-- Không… tháng trước anh mượn của em, em nhớ không?
-  es: No… el mes pasado yo se la pedí a usted, ¿no se acuerda? (no… mes anterior hermano pedir-prestado de yo, yo recordar no)
+- Ừ. Ông ấy cần lắm, hình như không có thang thì không chuyển đồ được.
+  es: Sí. La necesitaba mucho, creo que sin escalera no podía mudar sus cosas.
+- Cái thang đó… của ai? Em hỏi cho chắc thôi.
+  es: Esa escalera… ¿de quién es? Pregunto solo para estar segura.
+- Của anh. Anh mua nó từ lâu rồi.
+  es: Mía. La compré hace mucho tiempo.
+- Của anh? Anh chắc không đấy?
+  es: ¿Suya? ¿Está seguro?
+- Không… tháng trước anh mượn của em, em nhớ không? Lúc đó anh bảo chỉ mượn một tuần thôi.
+  es: No… el mes pasado yo se la pedí a usted, ¿no se acuerda? Entonces le dije que solo la quería una semana. (no… mes anterior hermano pedir-prestado de yo, yo recordar no)
 - Thế thì…
   es: Entonces…
 - Thế thì ông Minh đang mượn thang của em!
@@ -1249,30 +1253,30 @@ title.es: El mar en la foto
 voices: m f m f m f m f m f m f f m
 
 dialogue:
-- Trời mưa quá! Biển rộng thế mà chẳng ai tắm.
-  es: ¡Cómo llueve! El mar es tan grande y nadie se baña. (mar tan ancho, nadie bañarse)
-- Giá mà trời nắng. Mình đã chờ được tắm biển cả tuần rồi.
-  es: Ojalá hiciera sol. Llevamos toda la semana esperando para bañarnos en el mar. (si-sólo cielo sol. nosotros esperar bañarse mar todo semana ya)
-- Ước gì mình mang ô! Mưa thế này ướt hết rồi.
-  es: Ojalá hubiéramos traído el paraguas. Con esta lluvia todo se moja. (con esta lluvia, todo mojarse)
+- Trời mưa quá! Biển rộng thế mà chẳng ai tắm. Cảnh này buồn thật, sao lại xảy ra thế!
+  es: ¡Cómo llueve! El mar es tan grande y nadie se baña. ¡Qué escena tan triste, cómo puede estar pasando esto! (mar tan ancho, nadie bañarse)
+- Giá mà trời nắng. Mình đã chờ được tắm biển cả tuần rồi, mà vẫn chưa được.
+  es: Ojalá hiciera sol. Llevamos toda la semana esperando para bañarnos en el mar, y todavía no hemos podido. (si-sólo cielo sol. nosotros esperar bañarse mar todo semana ya)
+- Ước gì mình mang ô! Mưa thế này ướt hết rồi. Ai ngờ trời lại mưa to thế, bất ngờ thật!
+  es: Ojalá hubiéramos traído el paraguas. Con esta lluvia todo se moja. ¡Quién iba a pensar que llovería tanto, qué sorpresa! (con esta lluvia, todo mojarse)
 - Ước gì mình mang sách. Đọc ở đây chắc dễ chịu lắm.
   es: Ojalá hubiéramos traído un libro. Seguro que aquí se lee muy a gusto.
 - Để làm gì?
   es: ¿Para qué?
-- Để ngồi với sách… trên biển!
-  es: ¡Para sentarnos con el libro… en la playa!
-- Giá mà mình ở nhà!
-  es: ¡Ojalá estuviéramos en casa! (si-sólo nosotros estar casa)
-- Ước gì… chồng em thích biển.
-  es: Ojalá… a mi marido le gustara el mar. (desear qué… marido yo gustar mar)
+- Để ngồi với sách… trên biển! Ngồi trên cát, đọc cả buổi chiều.
+  es: ¡Para sentarnos con el libro… en la playa! Sentados en la arena, leyendo toda la tarde.
+- Giá mà mình ở nhà! Có trà nóng, có chăn ấm, còn hơn ngồi đây.
+  es: ¡Ojalá estuviéramos en casa! Con té caliente y una manta, mejor que estar aquí. (si-sólo nosotros estar casa)
+- Ước gì… chồng em thích biển. Hôm nay anh ấy than suốt từ sáng.
+  es: Ojalá… a mi marido le gustara el mar. Hoy no ha parado de quejarse desde la mañana. (desear qué… marido yo gustar mar)
 - Anh thích biển! Anh mừng vì mình ra biển hôm nay.
   es: ¡A mí me gusta el mar! Me alegra que hoy vayamos a la playa.
 - Thích thật à?
   es: ¿De verdad?
 - Thích.
   es: Sí.
-- Sao không nói sớm?
-  es: ¿Por qué no lo dijiste antes? (¿por qué no decir antes?)
+- Sao không nói sớm? Em không tin nổi, em tưởng anh chẳng thích biển.
+  es: ¿Por qué no lo dijiste antes? No me lo puedo creer, creía que nunca te gustaba el mar. (¿por qué no decir antes?)
 - Thích biển… trong ảnh, chứ ra ngoài này thì không!
   es: ¡Te gusta el mar… en la foto, pero aquí fuera no!
 - Thế thì giá mà… mang ảnh!
@@ -1323,28 +1327,28 @@ title.es: Perfecto
 voices: f m f m f m f m f m f m
 
 dialogue:
-- Tôi thích nhạc jazz.
-  es: Me gusta el jazz.
-- Tôi cũng vậy. Tôi hay nghe nhạc đó khi đi làm.
-  es: Yo también. Suelo escucharlo cuando voy al trabajo. (yo también así)
-- Tôi không thích đám đông. Chỗ nào đông người, tôi thấy khá mệt.
-  es: No me gustan las multitudes. Donde hay mucha gente me canso bastante. (lugar donde mucha gente, yo sentir bastante cansada)
-- Tôi cũng không. Tôi cũng không thích chỗ ồn ào.
-  es: Yo tampoco. Tampoco me gustan los sitios ruidosos.
+- Tôi thích nhạc jazz. Nghe nhạc nhẹ buổi tối thì còn gì bằng.
+  es: Me gusta el jazz. Escuchar música tranquila por la noche no tiene igual.
+- Tôi cũng vậy. Tôi hay nghe nhạc đó khi đi làm, nhất là lúc đi xe máy.
+  es: Yo también. Suelo escucharlo cuando voy al trabajo, sobre todo en moto. (yo también así)
+- Tôi không thích đám đông. Chỗ nào đông người, tôi thấy khá mệt. Bởi thế cuối tuần tôi thường ở nhà.
+  es: No me gustan las multitudes. Donde hay mucha gente me canso bastante. Por eso, los fines de semana suelo quedarme en casa. (lugar donde mucha gente, yo sentir bastante cansada)
+- Tôi cũng không. Tôi cũng không thích chỗ ồn ào. Có các nhóm hát to là tôi về ngay.
+  es: Yo tampoco. Tampoco me gustan los sitios ruidosos. Si hay grupos cantando a gritos, me voy enseguida.
 - Tôi chưa bao giờ đến Paris. Tôi chỉ đến Huế và Đà Nẵng thôi.
   es: Nunca he estado en París. Solo he ido a Huế y a Da Nang. (yo aún-no jamás llegar París. yo solo llegar Huế y Đà Nẵng nada-más)
-- Tôi cũng chưa. Tôi cũng muốn đi Paris một lần.
-  es: Yo tampoco. A mí también me gustaría ir a París una vez.
+- Tôi cũng chưa. Tôi cũng muốn đi Paris một lần. Tôi nghĩ rằng phải để dành tiền đã.
+  es: Yo tampoco. A mí también me gustaría ir a París una vez. Creo que antes tengo que ahorrar.
 - Tôi không biết nấu. Mẹ tôi dạy nhiều lần mà vẫn không biết.
   es: No sé cocinar. Mi madre me enseñó muchas veces y aun así no aprendí. (madre enseñar muchas veces)
-- Tôi cũng không. Tôi tiếc quá, hồi nhỏ không học nấu.
-  es: Yo tampoco. Qué pena, de pequeño no aprendí a cocinar.
-- Hoàn hảo.
-  es: Perfecto.
+- Tôi cũng không. Tôi tiếc quá, hồi nhỏ không học nấu. Giờ tôi chỉ biết ăn ngoài thôi.
+  es: Yo tampoco. Qué pena, de pequeño no aprendí a cocinar. Ahora solo sé comer fuera.
+- Hoàn hảo. Vậy là hai đứa mình chẳng ai biết nấu ăn cả.
+  es: Perfecto. Así que ninguno de los dos sabe cocinar.
 - Mình sẽ đói cùng nhau, và luôn vui vẻ.
   es: Pasaremos hambre juntos, y siempre contentos. (nosotros futuro hambriento juntos, y siempre alegre)
-- Hay quá!
-  es: ¡Qué bien!
+- Hay quá! Tự nhiên thấy vui ghê.
+  es: ¡Qué bien! De repente me alegra mucho.
 - Đói… nhưng cùng nhau!
   es: ¡Con hambre… pero juntos!
 
@@ -1399,26 +1403,26 @@ dialogue:
   es: El Tết Nguyên Đán es el año nuevo según el calendario lunar.
 - Mỗi năm đến Tết, con cái ở xa cũng về với bố mẹ. Hiện nay nhiều người đi làm xa, nhưng Tết thì họ vẫn về.
   es: Cada año, cuando llega el Tết, los hijos que viven lejos vuelven con sus padres. (cada año llegar Tết, hijos estar lejos también volver con padre madre) Hoy muchos trabajan lejos de casa, pero en el Tết también vuelven.
-- Trước Tết, nhiều nhà gói bánh chưng.
-  es: Antes del Tết, muchas familias envuelven bánh chưng.
+- Trước Tết, nhiều nhà gói bánh chưng. Nhân dịp này, mọi người bận nhưng vui lắm.
+  es: Antes del Tết, muchas familias envuelven bánh chưng. Por esas fechas, todos andan ocupados, pero contentos.
 - Bánh chưng để cả nhà ăn trong mấy ngày Tết.
   es: El bánh chưng es para que la familia coma durante los días del Tết.
 - Ngày Tết, người ta đến nhà này nhà kia.
   es: En el Tết, la gente va de casa en casa. (día Tết, gente llegar casa esta casa aquella)
-- Con cháu đến nhà ông bà trước tiên.
-  es: Hijos y nietos van primero a casa de los abuelos. (hijo-nieto llegar casa abuelo-abuela antes todo)
-- Ông bà lì xì cho cháu.
-  es: Los abuelos dan lì xì a los nietos.
+- Con cháu đến nhà ông bà trước tiên. Ông bà yêu cháu lắm.
+  es: Hijos y nietos van primero a casa de los abuelos. Los abuelos quieren mucho a los nietos. (hijo-nieto llegar casa abuelo-abuela antes todo)
+- Ông bà lì xì cho cháu. Bao lì xì màu đỏ, nhìn đẹp lắm.
+  es: Los abuelos dan lì xì a los nietos. El sobre es rojo y queda precioso.
 - Tiền lì xì thường là tiền mới.
   es: El dinero del lì xì suele ir en billetes nuevos.
-- Còn xông đất nữa.
-  es: Y también está el xông đất. (xông đất: entrar-de-golpe tierra)
+- Còn xông đất nữa. Tên này nghe lạ, nhưng phong tục thì dễ hiểu.
+  es: Y también está el xông đất. El nombre suena raro, pero la costumbre es fácil de entender. (xông đất: entrar-de-golpe tierra)
 - Người xông đất là người đầu tiên vào nhà trong năm mới.
   es: El del xông đất es la primera persona que entra en casa en el año nuevo.
 - Nhà nào cũng muốn một người vui tính đến xông đất.
   es: Todas las casas quieren que el primero en entrar sea alguien de buen carácter. (casa cuál también querer un persona alegre-de-carácter llegar xông đất)
-- Mấy ngày Tết, cả nhà ăn bánh chưng từ sáng đến tối.
-  es: Durante los días del Tết, la familia come bánh chưng de la mañana a la noche.
+- Mấy ngày Tết, cả nhà ăn bánh chưng từ sáng đến tối, tối đến lại đánh bài.
+  es: Durante los días del Tết, la familia come bánh chưng de la mañana a la noche, y por la noche juega a las cartas.
 - Tết là về nhà, ăn bánh chưng và nhận lì xì!
   es: ¡El Tết es volver a casa, comer bánh chưng y recibir el sobre rojo!
 
