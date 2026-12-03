@@ -25,13 +25,13 @@ dialogue:
 - Wat jammer! Ik ben te laat, hè?
   it: Peccato! Sono in ritardo, eh?
 - Ja, maar een paar minuten.
-  it: Sì, ma solo di pochi minuti.
+  it: Sì, ma solo di pochi minuti (un paio di minuti soltanto).
   pron.it: … pa‣r …
 - En de trein die daarna gaat, rijdt die nog wel?
   it: E il treno che parte dopo, circola ancora? (e il treno che dopo va, guida ancora?)
   pron.it: … rèi …
 - Helaas. Die rijdt vandaag niet. Werkzaamheden.
-  it: Purtroppo. Oggi non circola. Lavori.
+  it: Purtroppo. Oggi non circola (quello non guida oggi). Lavori.
   pron.it: he*la‣s* … *wèrk*zamhedë
 - Is er een bus die naar Groningen gaat?
   it: C'è un bus che va a Groningen?
@@ -64,8 +64,8 @@ notes.it:
 ex1:
 - Ik zoek de bus die naar Utrecht gaat.
   it: Cerco il bus che va a Utrecht.
-- Die trein is net vertrokken.
-  it: Il treno è appena partito.
+- Die bus is net vertrokken.
+  it: Quel bus è appena partito.
 - Ik zoek de fiets die daar staat.
   it: Cerco la bici che sta lì.
 - Er rijdt vandaag geen bus.
@@ -74,16 +74,16 @@ ex1:
   it: L'autobus parte domani alle nove.
 
 ex2:
-- Ik zoek de trein [die] naar Groningen gaat.
-  it: Cerco il treno che va a Groningen.
-- Die trein is net [vertrokken].
-  it: Il treno è appena partito.
+- Ik zoek de trein [die] naar Utrecht gaat.
+  it: Cerco il treno che va a Utrecht.
+- De trein naar Utrecht is net [vertrokken].
+  it: Il treno per Utrecht è appena partito.
 - Is er een fiets [die] hier staat?
   it: C'è una bici che sta qui?
-- De bus [die] daar staat, gaat naar Groningen.
-  it: Il bus che è lì va a Groningen.
-- Ik zoek iets [wat] meteen gaat.
-  it: Cerco qualcosa che va subito.
+- De trein [die] daar staat, gaat naar Utrecht.
+  it: Il treno che è lì va a Utrecht.
+- Is er iets [wat] naar Utrecht gaat?
+  it: C'è qualcosa che va a Utrecht?
 
 culture.it:
 Nel weekend le ferrovie olandesi fanno spesso lavori sui binari: il treno non c'è, e al suo posto parte un bus sostitutivo, che in olandese si chiama vervangend busvervoer. Per l'ultimo tratto alla stazione si può prendere l'OV-fiets, la bici del trasporto pubblico, che si noleggia con la carta OV-chipkaart.
@@ -115,7 +115,7 @@ dialogue:
 - Twee uur met de auto.
   it: Due ore in macchina.
 - Spreken ze er Nederlands?
-  it: Parlano olandese, lì?
+  it: Parlano olandese, lì (parlano là olandese)?
   pron.it: *spre‣*kë …
 - Ja. En Fries, een eigen taal.
   it: Sì. E il frisone, una lingua tutta sua.
@@ -127,15 +127,15 @@ dialogue:
   it: Sì, una lingua vera. La capisci, o è troppo difficile? (la capisci, o è troppo difficile?)
   pron.it: … vër*sta‣* …
 - Geen woord.
-  it: Neanche una parola.
+  it: Neanche una parola (nessuna parola).
   pron.it: … wo‣rt
 - Ik ook niet, maar we gaan het proberen.
-  it: Neanch'io, ma proviamo.
+  it: Neanch'io (io anche no), ma proviamo.
 - Dan gaan we samen, dan zijn we minder alleen.
   it: Allora andiamo insieme, così siamo meno soli.
   pron.it: … *sa‣*më … *mIn*dër …
 - Goed. Dan verstaan we allebei niets.
-  it: Bene. Così non capiamo niente tutti e due.
+  it: Bene. Così non capiamo niente tutti e due (allora capiamo entrambi niente).
   pron.it: … vër*sta‣n* … alë*bèi* …
 
 notes.it:
@@ -161,12 +161,12 @@ ex1:
   it: Non sono mai stato in Italia.
 
 ex2:
-- Ben je [ooit] in Friesland geweest?
-  it: Sei mai stato in Frisia?
-- Ik ben er [nooit] geweest.
-  it: Non ci sono mai stato.
-- Wat is er [te] zien?
-  it: Cosa c'è da vedere?
+- Ben je [ooit] in Italië geweest?
+  it: Sei mai stato in Italia?
+- Zij is er [nooit] geweest.
+  it: Lei non c'è mai stata.
+- Wat is er hier [te] doen?
+  it: Cosa c'è da fare qui?
 - We gaan [samen] naar huis.
   it: Andiamo a casa insieme.
 - Ik versta [geen] woord.
@@ -185,13 +185,13 @@ voices: f m f m f m f m f m f m f m
 
 dialogue:
 - Zul je de planten water geven, als ik weg ben?
-  it: Annaffi tu le piante, quando sono via? (dai acqua alle piante, quando via sono?)
+  it: Annaffi tu le piante, quando sono via? (darai tu acqua alle piante, quando via sono?)
   pron.it: zœl … *plan*të … *χe‣*vë …
 - Dat zal ik doen, geen zorg.
   it: Lo farò, non ti preoccupare (nessuna cura).
   pron.it: … zorχ
 - Zul je de kat eten geven, elke ochtend?
-  it: Dai tu da mangiare al gatto, ogni mattina? (dai tu da mangiare al gatto, ogni mattina?)
+  it: Dai tu da mangiare al gatto, ogni mattina? (darai tu al gatto da mangiare, ogni mattina?)
 - Ik zal het doen, geen problemen.
   it: Lo farò, nessun problema (lo farò senza problemi).
   pron.it: … pro*ble‣*më
@@ -205,9 +205,9 @@ dialogue:
   it: Sei sicuro? Sono tante cose, e sono importanti.
   pron.it: … bë*lang*rèik
 - Ja, ik ben er goed in, dat weet je toch.
-  it: Sì, ci riesco bene, lo sai.
+  it: Sì, ci riesco bene, lo sai (sì, io sono buono in questo, questo sai).
 - Zul je de vuilnis buitenzetten, morgen al?
-  it: Porti fuori l'immondizia, già domani?
+  it: Porti fuori l'immondizia (metterai l'immondizia fuori), già domani?
   pron.it: … *vœil*nIs *bœi*tënzètë …
 - Zeker, dat doe ik.
   it: Certo, la porto io.
@@ -245,16 +245,16 @@ ex1:
   it: Farai il bucato domani?
 
 ex2:
-- Zul je de planten [water] geven?
-  it: Annaffi tu le piante?
-- Dat zal ik [doen].
-  it: Lo farò.
-- Ik zal alles [onthouden].
-  it: Ricorderò tutto.
-- Niet [nodig].
-  it: Non serve.
-- En zul je mij ook [missen]?
-  it: E ti mancherò?
+- Ik zal de planten [water] geven.
+  it: Darò acqua alle piante.
+- Dat zal hij [doen].
+  it: Lo farà lui.
+- Ik zal de kat nooit [vergeten].
+  it: Non dimenticherò mai il gatto.
+- Een lijstje is niet [nodig].
+  it: Una lista non serve.
+- Zul je de kat [missen]?
+  it: Ti mancherà il gatto?
 
 culture.it:
 Nei Paesi Bassi la raccolta dei rifiuti segue un calendario del comune, l'afvalkalender, che dice in quale giorno passa ogni tipo di rifiuto. Molte case hanno bidoni con le ruote, chiamati spesso kliko dal nome di una marca, che il giorno della raccolta si portano sul bordo della strada: è il de vuilnis buitenzetten del dialogo. Gli scarti di cucina e del giardino vanno nel bidone del gft (groente-, fruit- en tuinafval), la carta va a parte e il vetro nella campana, la glasbak. Sulle bottiglie di plastica e sulle lattine si paga un deposito, lo statiegeld, che si riprende riportandole al supermercato.
@@ -286,10 +286,10 @@ dialogue:
   it: Potrebbe alzare il riscaldamento, per favore? (potrebbe più alto mettere il riscaldamento?)
   pron.it: … *ho‣*χër …
 - Een moment, ik kijk. Die staat al op het hoogst.
-  it: Un momento, guardo. È già al massimo.
+  it: Un momento, guardo. È già al massimo (quella sta già sul più alto).
   pron.it: … ho‣χst
 - Zou ik dan mijn jas mogen aanhouden, het is toch koud?
-  it: Posso tenere la giacca addosso, tanto fa freddo?
+  it: Posso tenere la giacca addosso, tanto fa freddo (potrei tenere la giacca su, è comunque freddo)?
   pron.it: … yas *mo‣*χë *a‣n*haudë …
 - Natuurlijk.
   it: Certamente.
@@ -297,7 +297,7 @@ dialogue:
   it: Lei è molto gentile, lo trovo (questo trovo).
   pron.it: … *frin*dëlëk …
 - Graag gedaan.
-  it: Di niente.
+  it: Di niente (volentieri fatto).
 - Zou ik dan ook graag een kopje thee kunnen krijgen, als dat lukt?
   it: Allora potrei avere anche una tazza di tè, se è possibile (se questo riesce)?
   pron.it: … *krèi*χë … lœkt
@@ -327,16 +327,16 @@ ex1:
   it: Qui si sta molto bene.
 
 ex2:
-- Zou u de [verwarming] hoger kunnen zetten?
-  it: Potrebbe alzare il riscaldamento?
-- Er is hier [geen] raam.
-  it: Qui non c'è nessuna finestra.
-- Die staat al op het [hoogst].
-  it: È già al massimo.
-- Zou ik mijn jas mogen [aanhouden]?
-  it: Posso tenere la giacca addosso?
-- U bent erg [vriendelijk].
-  it: Lei è molto gentile.
+- Zou u mij een kopje [thee] kunnen geven?
+  it: Potrebbe darmi una tazza di tè?
+- Er is hier [geen] verwarming.
+  it: Qui non c'è nessun riscaldamento.
+- Het is hier [altijd] koud.
+  it: Qui fa sempre freddo.
+- Zou ik hier mogen [zitten]?
+  it: Potrei sedermi qui?
+- Hij is erg [vriendelijk], vind ik.
+  it: Lui è molto gentile, trovo.
 
 culture.it:
 Al primo giorno di sole gli olandesi si siedono subito sul terras, la terrazza dei bar: si mettono fuori con una coperta sulle gambe e spesso con un riscaldatore accanto, anche quando fa fresco.
@@ -364,7 +364,7 @@ dialogue:
 - Prima, dat is goed.
   it: Va bene, d'accordo (prima, questo è buono).
 - Wat eet je het liefst?
-  it: Cosa mangi volentieri?
+  it: Cosa mangi volentieri (che cosa mangi tu il più volentieri)?
 - Pasta, altijd weer.
   it: Pasta, sempre (pasta, sempre di nuovo).
 - Ook soep?
@@ -373,19 +373,19 @@ dialogue:
 - Ja, ook soep, vooral als het koud is.
   it: Sì, anche la zuppa, soprattutto con il freddo.
 - Is er iets wat je niet lust, iets vreemds?
-  it: Ci sono cibi che non ti piacciono, qualcosa di strano?
+  it: Ci sono cibi che non ti piacciono (c'è qualcosa che non gradisci), qualcosa di strano?
   pron.it: … lœst … fre‣mts
 - Niets. Ik eet echt alles, ook als het er raar uitziet.
   it: Niente. Mangio davvero di tutto, anche se sembra strano (anche se ha un aspetto strano).
   pron.it: … *œit*zit
 - Is er ergens waar je niet naartoe wilt, op een feest bijvoorbeeld?
-  it: C'è un posto dove non vuoi andare, a una festa per esempio?
+  it: C'è un posto dove non vuoi andare, a una festa per esempio (c'è da qualche parte dove non vuoi verso)?
   pron.it: … *èr*χëns … *bèi*vorbelt
 - Nergens, ik ga overal graag heen.
   it: Da nessuna parte, vado ovunque volentieri (ovunque volentieri vado).
   pron.it: *nèr*χëns … he‣n
 - Is er iemand die je niet kunt uitstaan?
-  it: C'è qualcuno che non sopporti?
+  it: C'è qualcuno che non sopporti (che non puoi sopportare)?
   pron.it: … *i*man … *œit*stan
 - Iedereen. Eh ... niemand.
   it: Tutti. Eh... nessuno.
@@ -413,8 +413,8 @@ ex1:
   it: Amo il formaggio.
 
 ex2:
-- Is er iets wat je niet [lust]?
-  it: Ci sono cibi che non ti piacciono?
+- Ik [lust] geen soep.
+  it: Non mi piace la zuppa.
 - Ik wil [niets].
   it: Non voglio niente.
 - Ik ken [iedereen] hier.
@@ -451,7 +451,7 @@ dialogue:
   it: No, mai. E lei?
   refs: 2 16 52
 - Ik ook niet. Ik ga er werken.
-  it: Neanch'io. Ci vado a lavorare.
+  it: Neanch'io. Ci vado a lavorare (io anche no. vado là a lavorare).
   refs: 5 26 52
 - Kent u daar iemand?
   it: Conosce qualcuno lì?
@@ -460,10 +460,10 @@ dialogue:
   it: Nessuno. E lei?
   refs: 12
 - Ik ook niemand. Ik begin daar morgen.
-  it: Neanch'io nessuno. Comincio domani.
+  it: Neanch'io nessuno (io anche nessuno). Comincio domani.
   refs: 12 33 36
 - Ik ook! In een winkel met kaas.
-  it: Anch'io! In un negozio di formaggi.
+  it: Anch'io! In un negozio di formaggi (in un negozio con formaggio).
   refs: 13 20
 - Met kaas? Dan ben ik uw baas.
   it: Di formaggi? Allora sono il suo capo.
@@ -558,7 +558,7 @@ dialogue:
 - Goedemorgen. Waarmee kan ik u helpen?
   it: Buongiorno. Come posso aiutarla?
 - Mijn fiets is gestolen. Ik ben meteen naar het politiebureau gelopen, want de politie moet het weten.
-  it: Mi hanno rubato la bici. Sono andato subito al commissariato a piedi, perché la polizia deve saperlo.
+  it: Mi hanno rubato la bici (la mia bici è rubata). Sono andato subito al commissariato a piedi, perché la polizia deve saperlo.
   pron.it: … po*lit*sibüro χë*lo‣*pë … po*lit*si … *we‣*të
 - Wanneer?
   it: Quando?
@@ -568,7 +568,7 @@ dialogue:
 - En toen?
   it: E poi?
 - Vanochtend was hij weg, en ik kon hem nergens vinden.
-  it: Stamattina era sparita, e non riuscivo a trovarla da nessuna parte.
+  it: Stamattina era sparita (era via), e non riuscivo a trovarla da nessuna parte.
   pron.it: va*noχ*tënt … kon …
 - Waar precies had u hem vastgezet?
   it: Dove, esattamente, l'aveva legata?
@@ -579,10 +579,10 @@ dialogue:
   it: Va bene. Andiamo a vedere, forse è ancora lì (forse lui c'è ancora).
   pron.it: … *kèi*kë …
 - Daar staat een kraan! Wat doet die daar?
-  it: Lì c'è una gru! Che cosa ci fa lì?
+  it: Lì c'è una gru (lì sta una gru)! Che cosa ci fa lì?
   pron.it: … kra‣n …
 - De kraan vist fietsen uit de gracht, dat is zijn werk.
-  it: La gru tira fuori biciclette dal canale, è il suo lavoro.
+  it: La gru tira fuori biciclette dal canale (la gru pesca biciclette dal canale), è il suo lavoro.
   pron.it: … vIst …
 - Die ziet eruit als mijn fiets!
   it: Sembra la mia bici!
@@ -611,26 +611,26 @@ notes.it:
 9. Wordt vervolgd: wordt con il participio è il passivo; è la scritta alla fine di una puntata, "continua". Lo vedremo nella lezione 64.
 
 ex1:
-- Mijn fiets is gestolen.
-  it: Mi hanno rubato la bici.
-- Ik ben naar het politiebureau gelopen.
-  it: Sono andato a piedi al commissariato.
+- Zijn fiets is gisteravond gestolen.
+  it: La sua bici è stata rubata ieri sera.
+- Zij is naar huis gelopen.
+  it: È tornata a casa a piedi.
 - Gisteravond had hij de fiets aan de brug vastgezet.
   it: Ieri sera aveva legato la bici al ponte.
-- De kraan vist fietsen uit de gracht.
-  it: La gru tira fuori biciclette dal canale.
-- Weet u dat zeker?
-  it: Lei è sicuro?
+- De kraan vist een fiets uit het water.
+  it: La gru tira fuori una bici dall'acqua.
+- Is dat uw fiets, mevrouw?
+  it: È la sua bici, signora?
 
 ex2:
-- Mijn [fiets] is gestolen.
-  it: Mi hanno rubato la bici.
-- Ik ben meteen naar het [politiebureau] gelopen.
-  it: Sono andato subito al commissariato a piedi.
-- Gisteravond had ik hem aan de [brug] vastgezet.
-  it: Ieri sera l'avevo legata al ponte.
-- Die ziet eruit als mijn [fiets]!
-  it: Sembra la mia bici!
+- Mijn [slot] is gestolen.
+  it: Mi hanno rubato il lucchetto.
+- Ik ben meteen naar [huis] gelopen.
+  it: Sono andato subito a casa a piedi.
+- Gisteravond had zij haar fiets aan de [brug] vastgezet.
+  it: Ieri sera aveva legato la sua bici al ponte.
+- Die ziet eruit als mijn [slot]!
+  it: Sembra il mio lucchetto!
 - [Wordt] vervolgd.
   it: Continua.
 
@@ -647,7 +647,7 @@ voices: f m f m f m f m f m f m
 
 dialogue:
 - Dit is uw fiets, meneer. We hebben hem uit de gracht gehaald.
-  it: Questa è la sua bici, signore. L'abbiamo tirata fuori dal canale.
+  it: Questa è la sua bici, signore. L'abbiamo tirata fuori dal canale (l'abbiamo dal canale presa).
   pron.it: … χë*ha‣lt*
 - Ja, dat is mijn fiets. Dank u wel, ik ben er erg blij mee.
   it: Sì, è la mia bici. Grazie mille, ne sono molto contento.
@@ -662,19 +662,19 @@ dialogue:
 - Een wat?
   it: Un che cosa?
 - Die gaat open als er een boot komt, en dan wacht u even.
-  it: Si apre quando arriva una barca, e allora si aspetta un po'.
+  it: Si apre quando arriva una barca (quello va aperto quando una barca viene), e allora si aspetta un po'.
   pron.it: … bo‣t … waχt …
 - En gisteravond, wat is er gebeurd?
   it: E ieri sera, che cosa è successo?
   pron.it: … χë*bø‣rt*
 - Gisteravond kwam er een boot, en de brug ging open. Het was al laat, en op dat moment liep er niemand op de brug.
-  it: Ieri sera è arrivata una barca, e il ponte si è alzato. Era tardi, e in quel momento non c'era nessuno sul ponte.
+  it: Ieri sera è arrivata una barca, e il ponte si è alzato. Era tardi, e in quel momento non c'era nessuno sul ponte (camminava nessuno sul ponte).
 - En toen?
   it: E poi?
 - Uw fiets viel in het water, en niemand heeft het gezien.
   it: La sua bici è caduta in acqua, e nessuno l'ha vista.
 - Gelukkig: het slot is nog heel.
-  it: Per fortuna il lucchetto è ancora intatto.
+  it: Per fortuna il lucchetto è ancora intatto (è ancora intero).
   pron.it: χë*lœ*këχ …
 
 notes.it:
@@ -690,26 +690,26 @@ notes.it:
 ex1:
 - Ik had de fiets aan de brug vastgezet.
   it: Avevo legato la bici al ponte.
-- Die brug gaat open als er een boot komt.
-  it: Il ponte si apre quando arriva una barca.
-- Gisteravond kwam er een boot.
-  it: Ieri sera è arrivata una barca.
-- Het slot is nog heel.
-  it: Il lucchetto è ancora intatto.
+- De brug gaat open, en dan wacht ik even.
+  it: Il ponte si alza, e allora aspetto un po'.
+- Vanochtend kwam er een kraan.
+  it: Stamattina è arrivata una gru.
+- Mijn slot is nog heel.
+  it: Il mio lucchetto è ancora intatto.
 - En toen viel de fiets in het water.
   it: E poi la bici è caduta in acqua.
 
 ex2:
-- U [had] hem aan deze brug vastgezet?
-  it: L'aveva legata a questo ponte?
-- Meneer, dit is een [ophaalbrug].
-  it: Signore, questo è un ponte levatoio.
-- Die gaat [open] als er een boot komt.
-  it: Si apre quando arriva una barca.
-- Gisteravond kwam er een [boot].
-  it: Ieri sera è arrivata una barca.
-- Gelukkig: het slot is nog [heel].
-  it: Per fortuna il lucchetto è ancora intatto.
+- Zij [had] haar fiets vastgezet.
+  it: Aveva legato la sua bici.
+- Die brug is een [ophaalbrug].
+  it: Quel ponte è un ponte levatoio.
+- De brug ging [open], want er kwam een boot.
+  it: Il ponte si è alzato, perché arrivava una barca.
+- Gisteravond was er een [boot] bij de brug.
+  it: Ieri sera c'era una barca vicino al ponte.
+- Gelukkig is de fiets nog [heel].
+  it: Per fortuna la bici è ancora intatta.
 
 culture.it:
 Nei Paesi Bassi molti ponti si alzano per far passare le barche, e in molti casi a manovrarli è un brugwachter, il guardiano del ponte, che lavora in una cabina accanto alla carreggiata.
@@ -724,14 +724,14 @@ voices: m f m f m f m f m f m f m f
 
 dialogue:
 - Waar denk je aan?
-  it: A cosa pensi?
+  it: A cosa pensi? (dove pensi a?)
 - Aan niets. Ik kijk gewoon naar buiten.
-  it: A niente. Guardo solo fuori dalla finestra (kijk gewoon naar buiten = guardo semplicemente fuori).
+  it: A niente. Guardo solo fuori dalla finestra (guardo semplicemente verso fuori).
 - Je denkt aan je werk, dat geloof ik wel.
   it: Pensi al tuo lavoro, credo proprio di sì.
   pron.it: … dènkt …
 - Daar denk ik nooit aan, zeker niet op een vrije dag.
-  it: Al lavoro non ci penso mai, tanto meno nel giorno libero.
+  it: Al lavoro non ci penso mai (là penso io mai a), tanto meno nel giorno libero.
   pron.it: … *vrèi*ë …
 - Wat dan wel?
   it: E allora a cosa?
@@ -745,13 +745,13 @@ dialogue:
   it: Del tempo. Di quello parliamo sempre, con tutti.
   pron.it: … *pra‣*të …
 - Dat is toch saai, zo'n gesprek over het weer?
-  it: Non è noioso, una chiacchierata così sul tempo (zo'n gesprek = una chiacchierata così)?
+  it: Non è noioso, una chiacchierata così sul tempo (una tale conversazione sul tempo)?
   pron.it: … sa‣i zo‣n …
 - Nee, het regent altijd, alsof het nooit stopt.
   it: No, piove sempre, come se non smettesse mai.
   pron.it: … *al*sof … stopt
 - En waar heb je nu zin in, na al dat werk?
-  it: E di che cosa hai voglia adesso, dopo tutto quel lavoro?
+  it: E di che cosa hai voglia adesso (dove hai ora voglia in), dopo tutto quel lavoro?
 - In pannenkoeken, met veel suiker.
   it: Di crêpe olandesi, con tanto zucchero.
   pron.it: … *pa*nënkukë … *sœi*kër
@@ -783,20 +783,20 @@ ex1:
   it: Ho voglia di caffè.
 - Ik denk aan mijn werk.
   it: Penso al mio lavoro.
-- Daar denk ik altijd aan.
-  it: A quello penso sempre.
+- Daar praat hij altijd over.
+  it: Di quello parla sempre lui.
 
 ex2:
-- Waar denk je [aan]?
-  it: A cosa pensi?
+- Waar praat je [over]?
+  it: Di cosa parli?
 - Daar praat ik [nooit] over.
   it: Di quello non parlo mai.
 - Ik heb [zin] in pannenkoeken.
   it: Ho voglia di crêpe olandesi.
-- Dat is [saai].
-  it: Questo è noioso.
-- [Daar] denk ik altijd aan.
-  it: A quello penso sempre.
+- Dat gesprek is [saai].
+  it: Quella conversazione è noiosa.
+- Zij denkt altijd [aan] pannenkoeken.
+  it: Lei pensa sempre alle crêpe olandesi.
 
 culture.it:
 Nei Paesi Bassi la pannenkoek è un pasto a sé e non un dolce: si mangia a pranzo o a cena, salata con spek (pancetta affumicata) o kaas (formaggio), oppure dolce con stroop, uno sciroppo denso e scuro.
@@ -811,7 +811,7 @@ voices: f m f m f m f m f m f m f m
 
 dialogue:
 - Probeer stil te zitten, en kijk recht naar mij.
-  it: Cerchi di stare fermo, e guardi dritto verso di me (e kijk recht naar mij = e mi guardi dritto).
+  it: Cerchi di stare fermo, e guardi dritto verso di me (provi a sedere fermo, e guardi dritto a me).
   pron.it: pro*bIr* stIl … rèχt …
 - Goed, ik probeer het, ik hoop dat het goed wordt.
   it: Va bene, ci provo, spero che vada bene.
@@ -820,20 +820,20 @@ dialogue:
   it: Non dimentichi di respirare, è importante anche questo.
   pron.it: … *a‣*dëmë …
 - Ik adem, en dat doe ik al de hele tijd.
-  it: Respiro, e lo faccio da tutto il tempo.
+  it: Respiro, e lo faccio da tutto il tempo (e questo faccio già tutto il tempo).
   pron.it: … *a‣*dëm …
 - Dat is goed, u doet het heel goed.
   it: Bene, lo sta facendo benissimo.
 - Het is wel moeilijk, zo stil blijven zitten.
-  it: È difficile, restare seduto così fermo (zo stil blijven zitten = restare seduto così fermo).
+  it: È difficile, restare seduto così fermo (è bene difficile, così fermo rimanere seduto).
   pron.it: … *blèi*vë …
 - En u hoeft niet te lachen, ook niet even.
-  it: E non c'è bisogno che sorrida, nemmeno per un attimo.
+  it: E non c'è bisogno che sorrida, nemmeno per un attimo (e lei non ha bisogno di ridere, neanche un attimo).
   pron.it: … huft … *la*χë …
 - Mag ik niet lachen, ook niet heel even?
   it: Non posso sorridere, nemmeno per un attimo?
 - Het mag niet. Neutraal kijken, volgens de regels.
-  it: Non si può. Guardi in modo neutro, secondo le regole (volgens de regels = secondo le regole).
+  it: Non si può. Guardi in modo neutro, secondo le regole (non può. neutro guardare, secondo le regole).
   pron.it: … nø*tra‣l* … *vol*χëns … *re‣*χëls
 - Zo?
   it: Così?
@@ -841,7 +841,7 @@ dialogue:
   it: Perfetto. Fatto. È una bella foto.
   pron.it: pèr*fèkt* kla‣r … *fo‣*to
 - Mag ik nu weer lachen, nu de foto klaar is?
-  it: Posso di nuovo sorridere, ora che la foto è pronta (nu de foto klaar is = ora che la foto è pronta)?
+  it: Posso di nuovo sorridere, ora che la foto è pronta (posso ora di nuovo ridere, ora la foto pronta)?
 - Ja, u mag nu weer lachen, met uw eigen gezicht.
   it: Sì, ora può sorridere di nuovo, con il suo stesso viso.
   pron.it: … χë*zIχt*
@@ -866,22 +866,22 @@ ex1:
   it: Non c'è bisogno che tu vada.
 - Mag ik hier niet zitten?
   it: Non posso sedermi qui?
-- Het mag niet.
-  it: Non si può.
-- Vergeet niet te ademen.
-  it: Non dimenticare di respirare.
+- Dat mag hier niet.
+  it: Qui non si può.
+- Vergeet niet te eten.
+  it: Non dimenticare di mangiare.
 
 ex2:
-- Probeer stil te [zitten].
-  it: Cerchi di stare fermo.
-- Vergeet niet te [ademen].
-  it: Non dimentichi di respirare.
-- En u [hoeft] niet te lachen.
-  it: E non c'è bisogno che sorrida.
-- Mag ik niet [lachen]?
-  it: Non posso sorridere?
-- Perfect. [Klaar].
-  it: Perfetto. Fatto.
+- Probeer stil te [blijven].
+  it: Cerca di restare fermo.
+- Vergeet niet te [gaan].
+  it: Non dimenticare di andare.
+- Je [hoeft] niet te wachten.
+  it: Non c'è bisogno che tu aspetti.
+- Mag ik hier [zitten]?
+  it: Posso sedermi qui?
+- Het eten is [klaar].
+  it: Il cibo è pronto.
 
 culture.it:
 Nella foto del passaporto e della carta d'identità olandese non si sorride: le regole chiedono un'espressione neutra, la bocca chiusa e lo sguardo dritto nell'obiettivo, ed è per questo che il fotografo del dialogo vieta di ridere. La foto, la pasfoto, si fa da un fotografo o in una cabina e non deve avere più di sei mesi. Il passaporto si chiede di persona al comune, la gemeente, dove si lasciano anche le impronte digitali, e per un adulto vale dieci anni.
@@ -896,11 +896,11 @@ voices: f m f m f m f m f m f m f m
 
 dialogue:
 - Ik ga naar mijn werk, tot vanavond.
-  it: Vado al lavoro, ci vediamo stasera (tot vanavond = ci vediamo stasera).
+  it: Vado al lavoro, ci vediamo stasera (fino a stasera).
 - Waarom ga je naar je werk?
   it: Perché vai al lavoro?
 - Om geld te verdienen, en dan kan ik dingen kopen.
-  it: Per guadagnare soldi, e poi posso comprare delle cose.
+  it: Per guadagnare soldi (per denaro a guadagnare), e poi posso comprare delle cose.
   pron.it: … vër*di*në … *ko‣*pë
 - Waarom moet je geld verdienen?
   it: Perché devi guadagnare soldi?
@@ -910,20 +910,20 @@ dialogue:
 - Waarom moet je eten kopen?
   it: Perché devi comprare da mangiare?
 - Om sterk te blijven, zoals het hoort.
-  it: Per restare forte, come si deve.
+  it: Per restare forte, come si deve (come ci si aspetta).
   pron.it: … ho‣rt
 - Waarom moet je sterk blijven?
   it: Perché devi restare forte?
 - Om naar mijn werk te kunnen gaan, met de fiets, alle dagen.
   it: Per poter andare al lavoro, in bici, ogni giorno.
 - Vind je het leuk, dat werk?
-  it: Ti piace quel lavoro?
+  it: Ti piace quel lavoro (trovi tu divertente quel lavoro)?
 - Soms wel, maar ik heb niet de kans om iets anders te doen.
   it: A volte sì, ma non ho la possibilità di fare altro.
 - Waarom ga je naar je werk?
   it: Perché vai al lavoro?
 - Om geld te verdienen! Eet je ontbijt op, want we gaan zo weg, en je vrienden wachten.
-  it: Per guadagnare soldi! Mangia la colazione, perché tra poco usciamo, e i tuoi amici aspettano.
+  it: Per guadagnare soldi! Mangia la colazione (mangia su la tua colazione), perché tra poco usciamo, e i tuoi amici aspettano.
   pron.it: … ont*bèit* …
 - Waarom?
   it: Perché?
@@ -945,20 +945,20 @@ ex1:
   it: Devi essere forte.
 - Ik ga naar huis om te eten.
   it: Vado a casa per mangiare.
-- Ik eet mijn ontbijt op.
-  it: Mangio tutta la colazione.
+- Ik eet mijn brood op.
+  it: Mangio tutto il pane.
 
 ex2:
-- Ik ga naar mijn [werk].
-  it: Vado al lavoro.
-- Waarom moet je [geld] verdienen?
-  it: Perché devi guadagnare soldi?
-- Om eten te [kopen].
-  it: Per comprare da mangiare.
-- Om sterk te [blijven].
-  it: Per restare forte.
-- Eet je [ontbijt] op.
-  it: Mangia la colazione.
+- Zij gaat met de fiets naar haar [werk].
+  it: Va al lavoro in bici.
+- Ik wil [geld] verdienen om een fiets te kopen.
+  it: Voglio guadagnare soldi per comprare una bici.
+- Ik ga naar de markt om brood te [kopen].
+  it: Vado al mercato per comprare il pane.
+- Hij eet veel om sterk te [blijven].
+  it: Mangia molto per restare forte.
+- Mijn [ontbijt] is heel lekker.
+  it: La mia colazione è buonissima.
 
 culture.it:
 A colazione molti olandesi mangiano un boterham, una fetta di pane con il burro, coperta di hagelslag, i granelli di cioccolato, oppure con una fetta di kaas. L'hagelslag non è solo per i bambini: lo mangiano anche gli adulti, e al supermercato ne trovi un intero scaffale, al latte, fondente o alla frutta. Anche a pranzo si mangia spesso pane, magari portato da casa, e il pasto caldo della giornata è la cena, verso le sei.
@@ -975,27 +975,27 @@ dialogue:
 - Wat ben je aan het doen?
   it: Che cosa stai facendo?
 - Ik ben aan het werken, het is hier erg rustig.
-  it: Sto lavorando, qui è molto tranquillo.
+  it: Sto lavorando (sono al lavorare), qui è molto tranquillo.
 - Op de bank, zeker?
   it: Sul divano, scommetto?
 - Ik zit te werken. Op de bank, met een kop koffie erbij.
-  it: Sto lavorando seduto. Sul divano, con un caffè accanto (met een kop koffie erbij = con un caffè accanto).
+  it: Sto lavorando seduto (siedo a lavorare). Sul divano, con un caffè accanto (con una tazza di caffè accanto).
   pron.it: … kop …
 - En je zus?
   it: E tua sorella?
 - Die ligt te slapen. Zij is aan het uitrusten, want ze was gisteravond erg moe.
-  it: Lei dorme distesa. Sta riposando, perché ieri sera era molto stanca.
+  it: Lei dorme distesa (quella giace a dormire). Sta riposando, perché ieri sera era molto stanca.
   pron.it: … *œi*trœstë …
 - En je vader?
   it: E tuo padre?
   pron.it: … *va‣*dër
 - Die zit in de tuin te lezen.
-  it: Lui è seduto in giardino a leggere.
+  it: Lui è seduto in giardino a leggere (quello siede in giardino a leggere).
   pron.it: … *le‣*zë
 - En je moeder?
   it: E tua madre?
 - Die staat in de keuken te koken, het eten ziet er geweldig uit.
-  it: Lei è in cucina a cucinare, e il cibo ha un aspetto fantastico.
+  it: Lei è in cucina a cucinare (quella sta in piedi in cucina a cucinare), e il cibo ha un aspetto fantastico.
   pron.it: … χë*wèl*dëχ …
 - Wie is er dan aan het afwassen?
   it: Allora chi è che lava i piatti?
@@ -1004,7 +1004,7 @@ dialogue:
   it: Nessuno. Perciò ti chiamo, perché non voglio lavare i piatti da solo.
   pron.it: … *da‣*rom …
 - Ik ben ook aan het werken, en ik heb mijn hoofd vol.
-  it: Anch'io sto lavorando, e ho la testa piena.
+  it: Anch'io sto lavorando, e ho la testa piena (ho la mia testa piena).
   pron.it: … fol
 - Dan kom je toch even langs?
   it: Allora vieni un attimo?
@@ -1029,20 +1029,20 @@ ex1:
   it: Lei sta lavorando seduta.
 - Mijn moeder staat te koken.
   it: Mia madre sta in piedi a cucinare.
-- Wie is er aan het afwassen?
-  it: Chi sta lavando i piatti?
+- Wie is er aan het slapen?
+  it: Chi sta dormendo?
 
 ex2:
-- Ik ben aan het [werken].
-  it: Sto lavorando.
+- Ik ben aan het [lezen].
+  it: Sto leggendo.
 - Ik [zit] op de bank te werken.
   it: Sto lavorando sul divano.
-- Die ligt te [slapen].
-  it: Lei dorme distesa.
-- Die staat in de keuken te [koken].
-  it: Lei è in cucina a cucinare.
-- Niemand. [Daarom] bel ik je.
-  it: Nessuno. Perciò ti chiamo.
+- Mijn zus ligt te [slapen].
+  it: Mia sorella dorme distesa.
+- Mijn vader staat in de keuken te [koken].
+  it: Mio padre sta in cucina a cucinare.
+- Ik ben moe, [daarom] ga ik slapen.
+  it: Sono stanco, perciò vado a dormire.
 
 == 63 B1
 kind: revision
@@ -1056,25 +1056,25 @@ dialogue:
   it: Buongiorno! Stai dipingendo?
   refs: 1 26 62
 - Nee, ik zit op mijn ladder te wachten.
-  it: No, sto aspettando la mia scala.
+  it: No, sto aspettando la mia scala (siedo ad aspettare la mia scala).
   refs: 13 26 62
 - Waar is die dan?
   it: E dov'è?
   refs: 4 10 13
 - Ik had hem aan de buurman gegeven.
-  it: L'avevo data al vicino.
+  it: L'avevo data al vicino (lui avevo al vicino dato).
   refs: 8 19 53 57
 - Wanneer?
   it: Quando?
   refs: 33
 - In de winter.
-  it: In inverno.
+  it: In inverno (nell'inverno).
   refs: 38
 - En nu heb je hem nodig?
   it: E adesso ti serve?
   refs: 8 12 53
 - Ja, om de keuken te schilderen.
-  it: Sì, per dipingere la cucina.
+  it: Sì, per dipingere la cucina (per la cucina a dipingere).
   refs: 26 61
 - Waarom bel je hem niet?
   it: Perché non lo chiami?
@@ -1181,13 +1181,13 @@ dialogue:
   it: Questo quadro ogni anno viene guardato da milioni di persone, da tutto il mondo.
   pron.it: … sχIldë*rèi* … èlk … mIl*yu*në … bë*ke‣*kë … *we‣*rëlt
 - Ik ben er nog nooit geweest, maar het moet prachtig zijn.
-  it: Non ci sono mai stato (ik ben er nog nooit geweest = sono mai stato lì), ma dev'essere bellissimo.
+  it: Non ci sono mai stato (ci sono ancora mai stato), ma dev'essere bellissimo.
   pron.it: … *praχ*tëχ …
 - Het schilderij waar iedereen naar kijkt?
   it: Il quadro che tutti guardano?
   pron.it: … kèikt
 - Ja. Het werd in 1642 door Rembrandt geschilderd, toen hij al heel beroemd was.
-  it: Sì. Fu dipinto da Rembrandt nel 1642, quando era già famosissimo.
+  it: Sì. Fu dipinto da Rembrandt nel 1642, quando era già famosissimo (nel 1642 da Rembrandt dipinto, quando lui già molto famoso era).
   pron.it: … wèrt … *rèm*brant χës*χIl*dërt … bë*rumt* …
 - Echt? Wordt het ook bewaakt?
   it: Davvero? Viene sorvegliato anche?
@@ -1198,18 +1198,18 @@ dialogue:
 - Door wie, als het museum dicht is?
   it: Da chi, quando il museo è chiuso?
 - Door hem daar, op die plek bij de deur.
-  it: Da quell'uomo là, in quel punto vicino alla porta (op die plek = in quel punto).
+  it: Da quell'uomo là, in quel punto vicino alla porta (da lui là, su quel posto vicino alla porta).
   pron.it: … dø‣r
 - Hij slaapt.
   it: Dorme.
   pron.it: … sla‣pt
 - Hij is moe, want hij heeft de hele nacht gewerkt.
-  it: È stanco, perché ha lavorato tutta la notte (want = perché).
+  it: È stanco, perché ha lavorato tutta la notte.
   pron.it: … χë*wèrkt*
 - Dat is op dit moment niet goed.
-  it: Non va bene (op dit moment = in questo momento).
+  it: Non va bene in questo momento (questo non è buono in questo momento).
 - En wie bewaakt het dan, als hij slaapt?
-  it: E allora chi la sorveglia, mentre lui dorme (als hij slaapt = quando dorme)?
+  it: E allora chi la sorveglia, mentre lui dorme?
 - Niemand, vandaag.
   it: Nessuno, oggi.
 - Niemand?
@@ -1243,16 +1243,16 @@ ex1:
   it: Quante persone ci sono qui al giorno?
 
 ex2:
-- Dit schilderij wordt elk jaar door miljoenen mensen [bekeken].
-  it: Questo quadro ogni anno viene guardato da milioni di persone.
-- Het werd in 1642 door Rembrandt [geschilderd].
-  it: Fu dipinto da Rembrandt nel 1642.
-- Het wordt dag en nacht [bewaakt].
-  it: Viene sorvegliato giorno e notte.
+- Het schilderij wordt elke avond [bewaakt].
+  it: Il quadro viene sorvegliato ogni sera.
+- Dit schilderij werd door een vriend [geschilderd].
+  it: Questo quadro fu dipinto da un amico.
+- Het schilderij wordt vandaag door veel mensen [bekeken].
+  it: Il quadro oggi viene guardato da molta gente.
 - [Door] wie?
   it: Da chi?
-- Dan wordt de Nachtwacht vandaag door [u] bewaakt.
-  it: Allora oggi la Ronda di notte viene sorvegliata da lei.
+- Het schilderij wordt vandaag door [hem] bewaakt.
+  it: Oggi il quadro viene sorvegliato da lui.
 
 culture.it:
 La Ronda di notte, finita da Rembrandt nel 1642, è il quadro più famoso del Rijksmuseum di Amsterdam. Il titolo non è suo: il quadro mostra, di giorno, la milizia civica del capitano Frans Banninck Cocq, e il nome Nachtwacht arrivò più tardi, quando la vernice scurita dal tempo fece sembrare la scena notturna. Nel 1715, per farlo entrare in una sala del municipio di Amsterdam, il quadro fu tagliato su tutti i lati. Nel 2019 è cominciato un grande restauro, l'Operatie Nachtwacht, fatto in una cabina di vetro davanti ai visitatori.
@@ -1276,22 +1276,22 @@ dialogue:
   it: Con i mulini a vento l'acqua dei laghi veniva pompata via, giorno e notte. Era un lavoro duro (zwaar werk = lavoro pesante).
   pron.it: … *mo‣*lëns … χë*pompt* … swa‣r …
 - Later kwamen er pompen op stoom en elektriciteit.
-  it: Più tardi arrivarono pompe a vapore e pompe elettriche (kwamen er pompen = arrivarono delle pompe).
+  it: Più tardi arrivarono pompe a vapore e pompe elettriche (più tardi vennero pompe su vapore e elettricità).
   pron.it: *la‣*tër *kwa‣*më … *pom*pë … sto‣m … elèktrissi*tèit*
 - Een polder is een stuk land dat drooggelegd is.
   it: Un polder è un terreno che è stato prosciugato.
   pron.it: … *pol*dër … *dro‣*χëlèχt …
 - Veel polders liggen lager dan het zeeniveau.
-  it: Molti polder sono più bassi del livello del mare (liggen lager = giacciono più in basso).
+  it: Molti polder sono più bassi del livello del mare (molti polder giacciono più bassi del livello del mare).
   pron.it: … *pol*dërs … *la‣*χër …
 - Een gemaal is een gebouw met grote pompen.
   it: Un gemaal è un edificio con grandi pompe (een gemaal = un impianto idrovoro).
   pron.it: … χë*ma‣l* … χë*bau* …
 - Dijken houden het water tegen, zoals een muur van aarde.
-  it: Le dighe trattengono l'acqua, come un muro di terra (houden het water tegen = tengono l'acqua contro).
+  it: Le dighe trattengono l'acqua, come un muro di terra (le dighe tengono l'acqua contro).
   pron.it: *dèi*kë *hau*dë … mü‣r … *a‣r*dë
 - Zonder dijken zou een groot deel van het land onder water staan.
-  it: Senza dighe gran parte del paese sarebbe sott'acqua.
+  it: Senza dighe gran parte del paese sarebbe sott'acqua (sotto acqua starebbe).
   pron.it: *zon*dër … de‣l …
 - De waterschappen zijn er al heel lang.
   it: I consorzi delle acque ci sono da moltissimo tempo.
@@ -1300,7 +1300,7 @@ dialogue:
   it: Si dice che Dio abbia fatto il mondo, ma che gli olandesi abbiano fatto i Paesi Bassi.
   pron.it: mèn … χot … *we‣*rëlt … *ne‣*dërlandërs …
 - Er staan nog altijd gemalen die het water wegpompen.
-  it: Ci sono ancora impianti idrovori che pompano via l'acqua.
+  it: Ci sono ancora impianti idrovori che pompano via l'acqua (stanno ancora dei gemalen che l'acqua via-pompano).
   pron.it: … χë*ma‣*lë … *wèχ*pompë
 - Nederland is dus voor een groot deel door de mensen gemaakt.
   it: I Paesi Bassi, quindi, sono in gran parte opera degli uomini.
@@ -1329,16 +1329,16 @@ ex1:
   it: Vivo in un polder.
 
 ex2:
-- Dijken [houden] het water tegen.
-  it: Le dighe trattengono l'acqua.
-- Met molens werd het water uit de meren [gepompt].
-  it: Con i mulini a vento l'acqua dei laghi veniva pompata via.
-- Later [kwamen] er pompen op stoom en elektriciteit.
-  it: Più tardi arrivarono pompe a vapore e pompe elettriche.
-- Een polder is een stuk land dat [drooggelegd] is.
-  it: Un polder è un terreno che è stato prosciugato.
-- Men zegt dat God de wereld heeft [gemaakt].
-  it: Si dice che Dio abbia fatto il mondo.
+- Zonder dijken [staat] veel land onder water.
+  it: Senza dighe molta terra è sott'acqua.
+- Het water werd door een molen [gepompt].
+  it: L'acqua veniva pompata da un mulino.
+- Later [kwam] er een gemaal.
+  it: Più tardi arrivò un impianto idrovoro.
+- Een meer is een stuk [water].
+  it: Un lago è un pezzo d'acqua.
+- Men zegt dat hij het huis heeft [gemaakt].
+  it: Si dice che abbia fatto lui la casa.
 
 == 66 B1
 numeral: Zesenzestigste les
@@ -1353,7 +1353,7 @@ dialogue:
   it: Il rapporto è già scritto?
   pron.it: … fër*slaχ* … χë*sχre‣*vë
 - Het is al geschreven, want ik heb er de hele avond aan gewerkt. Het is een lang verslag geworden, met veel informatie.
-  it: È già scritto, perché ci ho lavorato (er aan gewerkt = ci ho lavorato) tutta la sera. È diventato un rapporto lungo, con molte informazioni.
+  it: È già scritto, perché ci ho lavorato tutta la sera (perché ho lavorato a esso tutta la sera). È diventato un rapporto lungo, con molte informazioni.
 - Is het verstuurd?
   it: È stato inviato?
   pron.it: … fër*stü‣rt*
@@ -1362,23 +1362,23 @@ dialogue:
 - Het is een verslag voor het hele team.
   it: È un rapporto per tutto il team.
 - Mooi, dank u wel, dat is fijn om te horen.
-  it: Bene, grazie, è un sollievo.
+  it: Bene, grazie, è un sollievo (bello da sentire).
 - Is het al gelezen, door iemand?
   it: È già stato letto, da qualcuno?
 - Nog niet.
-  it: Non ancora (nog niet = ancora non).
+  it: Non ancora (ancora non).
 - Door wie wordt het gelezen, eigenlijk?
-  it: Da chi viene letto, in realtà? (door wie = da chi)
+  it: Da chi viene letto, in realtà?
 - Door u.
   it: Da lei.
 - Door mij?
   it: Da me?
 - Ja. Het ligt al een week op uw bureau, en het ligt er nog steeds.
-  it: Sì. È sulla sua scrivania da una settimana (het ligt op uw bureau = giace sulla sua scrivania).
+  it: Sì. È sulla sua scrivania da una settimana (giace già una settimana sulla sua scrivania, e ci giace ancora).
 - Een week? Dat geloof ik niet.
   it: Una settimana? Non ci credo.
 - Ja, een week. Er wordt hier hard gewerkt, ook op vrijdag.
-  it: Sì, una settimana. Qui si lavora sodo (er wordt hier hard gewerkt = qui si lavora sodo), anche il venerdì.
+  it: Sì, una settimana. Qui si lavora sodo (qui viene duramente lavorato), anche il venerdì.
 - Goed. Dan wordt het nu gelezen.
   it: Va bene. Allora adesso viene letto.
 
@@ -1404,16 +1404,16 @@ ex1:
   it: Il rapporto è mio.
 
 ex2:
-- Het verslag [is] al geschreven.
-  it: Il rapporto è già scritto.
-- Het is al [verstuurd].
-  it: È già stato inviato.
+- De koffie [is] al gezet.
+  it: Il caffè è già fatto.
+- Is het verslag al [verstuurd]?
+  it: Il rapporto è già stato inviato?
 - Het is [nog] niet gelezen.
   it: Non è ancora stato letto.
-- Het ligt al een week op uw [bureau].
-  it: Sta sulla sua scrivania da una settimana.
-- Er [wordt] hier hard gewerkt.
-  it: Qui si lavora sodo.
+- Mijn jas ligt al een uur op de [bank].
+  it: La mia giacca è già da un'ora sul divano.
+- Er [wordt] hier veel gelezen.
+  it: Qui si legge molto.
 
 == 67 B1
 numeral: Zevenenzestigste les
@@ -1425,25 +1425,25 @@ voices: f m f m f f m f m f m f m f
 
 dialogue:
 - Terwijl jij sliep, heb ik de keuken opgeruimd, en ik was de hele tijd bezig.
-  it: Mentre tu dormivi ho sistemato la cucina, e per tutto il tempo sono stato impegnato (ik was de hele tijd bezig = ero occupato per tutto il tempo).
+  it: Mentre tu dormivi ho sistemato la cucina, e per tutto il tempo sono stato impegnato (io ero tutto il tempo occupato).
 - Echt?
   it: Davvero?
 - Nadat ik de keuken had opgeruimd, heb ik boodschappen gedaan met de fiets, want er was helemaal niets meer in huis.
-  it: Dopo aver sistemato la cucina ho fatto la spesa in bici, perché in casa non c'era più niente (helemaal niets = proprio niente).
+  it: Dopo aver sistemato la cucina ho fatto la spesa in bici (dopo che avevo riordinato la cucina, ho fatto le spese con la bici), perché in casa non c'era più niente.
 - Knap.
   it: Bravo.
   pron.it: knap
 - Dank je wel.
   it: Grazie.
 - Voordat ik naar de markt ging, heb ik de kat eten gegeven.
-  it: Prima di andare al mercato ho dato da mangiare al gatto.
+  it: Prima di andare al mercato ho dato da mangiare al gatto (prima che andavo al mercato, ho dato al gatto da mangiare).
   pron.it: vor*dat* … markt …
 - Dus jij hebt alles gedaan, en ik sliep nog?
-  it: Quindi tu hai fatto tutto, e io dormivo ancora (ik sliep nog = dormivo ancora)?
+  it: Quindi tu hai fatto tutto, e io dormivo ancora?
 - Ja. Zodra ik wakker werd, ben ik begonnen. In ons eigen huis is altijd zoveel te doen.
-  it: Sì. Appena mi sono svegliato, ho cominciato. In casa nostra c'è sempre tanto da fare (in ons eigen huis = nella nostra stessa casa).
+  it: Sì. Appena mi sono svegliato, ho cominciato (appena diventavo sveglio, ho cominciato). In casa nostra c'è sempre tanto da fare (nella nostra propria casa è sempre tanto da fare).
 - Hoewel je nog in bed ligt?
-  it: Anche se sei ancora a letto (nog in bed liggen = essere ancora a letto)?
+  it: Anche se sei ancora a letto (benché giaci ancora a letto)?
   pron.it: hu*wèl* …
 - Eh, dan heb ik het gedroomd.
   it: Ehm, allora l'ho sognato.
@@ -1456,7 +1456,7 @@ dialogue:
 - Dan sta je nu op?
   it: Allora adesso ti alzi?
 - Nee. Ik ben doodmoe.
-  it: No. Sono stanco morto.
+  it: No. Sono stanco morto (sono morto-stanco).
   pron.it: … dot*mu*
 
 notes.it:
@@ -1482,16 +1482,16 @@ ex1:
   it: Prima di andare, devo annaffiare le piante.
 
 ex2:
-- Terwijl jij [sliep], heb ik de keuken opgeruimd.
-  it: Mentre tu dormivi, ho sistemato la cucina.
-- Nadat ik de keuken [had] opgeruimd, heb ik boodschappen gedaan.
-  it: Dopo aver sistemato la cucina, ho fatto la spesa.
-- Voordat ik naar de markt [ging], heb ik de kat eten gegeven.
-  it: Prima di andare al mercato, ho dato da mangiare al gatto.
-- Zodra ik wakker [werd], ben ik begonnen.
-  it: Appena mi sono svegliato, ho cominciato.
-- Dan heb ik het [gedroomd].
-  it: Allora l'ho sognato.
+- Terwijl hij [sliep], heb ik de kat eten gegeven.
+  it: Mentre lui dormiva, ho dato da mangiare al gatto.
+- Nadat wij de was [hadden] gedaan, gingen we weg.
+  it: Dopo aver fatto il bucato, siamo usciti.
+- Voordat ik naar huis [ging], heb ik de planten water gegeven.
+  it: Prima di andare a casa, ho dato acqua alle piante.
+- Zodra hij thuis [kwam], is hij gaan slapen.
+  it: Appena arrivò a casa, andò a dormire.
+- Ik heb gisteren niets [gedroomd].
+  it: Ieri non ho sognato niente.
 
 == 68 B1
 numeral: Achtenzestigste les
@@ -1503,16 +1503,16 @@ voices: f m f m f m f m f f m f
 
 dialogue:
 - Ik heb drie uur moeten wachten, samen met veel andere mensen.
-  it: Ho dovuto aspettare tre ore, insieme a molte altre persone.
+  it: Ho dovuto aspettare tre ore, insieme a molte altre persone (ho tre ore dovuto aspettare).
 - Had je geen afspraak?
   it: Non avevi un appuntamento?
   pron.it: … *af*sprak
 - Ik had een afspraak willen maken, maar dat kon alleen via internet. Ik heb het twee keer geprobeerd, maar het lukte niet.
-  it: Avrei voluto fissarne uno, ma si poteva solo via internet. Ci ho provato due volte, ma non è stato possibile.
+  it: Avrei voluto fissarne uno, ma si poteva solo via internet (avevo un appuntamento voluto fare). Ci ho provato due volte, ma non è stato possibile.
 - En? Hoe ging dat?
-  it: E allora? Com'è andata (hoe ging dat = com'era andata)?
+  it: E allora? Com'è andata (come andava quello)?
 - Via internet moest ik eerst een code laten sturen, naar mijn telefoon, en dat was moeilijk.
-  it: Via internet dovevo prima farmi mandare un codice sul telefono (een code laten sturen = farmi mandare un codice), e questo era difficile.
+  it: Via internet dovevo prima farmi mandare un codice sul telefono (dovevo prima un codice lasciare mandare, al mio telefono), e questo era difficile.
 - En die code? Heb je die al?
   it: E il codice? Ce l'hai già?
 - Die komt morgen.
@@ -1522,11 +1522,11 @@ dialogue:
 - Ja. Dat weet ik, helaas.
   it: Sì, lo so, purtroppo.
 - Het is een kleine zaak, maar ik hoop dat het morgen sneller gaat.
-  it: È una cosa da poco, ma spero che domani vada più in fretta (sneller gaat = vada più in fretta).
+  it: È una cosa da poco, ma spero che domani vada più in fretta (spero che domani più veloce vada).
 - Wat kwam je eigenlijk doen?
   it: Ma che cosa venivi a fare, in realtà?
 - Ik wilde vragen hoe je een afspraak maakt.
-  it: Volevo chiedere come si fissa un appuntamento.
+  it: Volevo chiedere come si fissa un appuntamento (come tu un appuntamento fai).
   pron.it: … *vra‣*χë … ma‣kt
 
 notes.it:
@@ -1551,16 +1551,16 @@ ex1:
   it: Puoi aiutarmi domani?
 
 ex2:
-- Ik heb drie uur [moeten] wachten.
-  it: Ho dovuto aspettare tre ore.
-- Ik had een afspraak [willen] maken.
-  it: Avrei voluto fissare un appuntamento.
-- Via internet moest ik eerst een code [laten] sturen.
-  it: Via internet dovevo prima farmi mandare un codice.
-- Wat kwam je [eigenlijk] doen?
-  it: Che cosa venivi a fare, in realtà?
-- Ik wilde vragen hoe je een afspraak [maakt].
-  it: Volevo chiedere come si fissa un appuntamento.
+- Ik heb een uur [moeten] wachten.
+  it: Ho dovuto aspettare un'ora.
+- Ik had koffie [willen] drinken.
+  it: Avrei voluto bere un caffè.
+- Ik moest de code [laten] sturen.
+  it: Dovevo farmi mandare il codice.
+- Wat wilde je [eigenlijk] vragen?
+  it: Cosa volevi chiedere, in realtà?
+- Ik wil weten hoe je koffie [maakt].
+  it: Voglio sapere come si fa il caffè.
 
 culture.it:
 Nei Paesi Bassi molte pratiche con lo Stato e con il comune si fanno online con DigiD, l'identità digitale del cittadino. Per attivarla si chiede un codice, che arriva per posta qualche giorno dopo, una scena simile a quella del dialogo; poi per entrare basta un'app o un codice mandato per sms. Anche l'appuntamento al comune per il passaporto o la carta d'identità si prende spesso online. Per chi non sa usare internet molte biblioteche hanno uno sportello gratuito, l'Informatiepunt Digitale Overheid, dove qualcuno aiuta con queste pratiche.
@@ -1578,7 +1578,7 @@ voices: f f f f f f f f f f f f f
 
 dialogue:
 - Op 27 april is het Koningsdag, de verjaardag van de koning, en veel mensen hebben vrij.
-  it: Il 27 aprile è il Koningsdag, il compleanno del re, e molte persone non lavorano (veel mensen hebben vrij = molte persone non lavorano).
+  it: Il 27 aprile è il Koningsdag, il compleanno del re, e molte persone non lavorano (molte persone hanno libero).
 - Als die dag op een zondag valt, is het feest de dag ervoor.
   it: Se quel giorno cade di domenica, la festa è il giorno prima.
   pron.it: … falt … ër*vo‣r*
@@ -1589,16 +1589,16 @@ dialogue:
   it: Allora tutto il paese è arancione.
   pron.it: … o*ran*yë
 - Veel mensen dragen oranje kleren.
-  it: Molte persone si vestono di arancione (oranje kleren dragen = portano vestiti arancione).
+  it: Molte persone si vestono di arancione (molte persone portano vestiti arancioni).
   pron.it: … *dra‣*χë … *kle‣*rë
 - Een hele groep kinderen schildert zelfs hun gezicht oranje.
-  it: Un intero gruppo di bambini si dipinge perfino il viso di arancione (hun gezicht = il loro viso).
+  it: Un intero gruppo di bambini si dipinge perfino il viso di arancione (un intero gruppo di bambini dipinge perfino il loro viso arancione).
 - Op straat is er een vrijmarkt, met tafels vol spullen en veel muziek.
-  it: In strada c'è un mercatino, con tavoli pieni di roba e tanta musica (tafels vol spullen = tavoli pieni di roba).
+  it: In strada c'è un mercatino (un mercato libero), con tavoli pieni di roba e tanta musica.
 - Iedereen mag daar iets verkopen.
   it: Chiunque può vendere qualcosa lì.
 - Je vindt er van alles.
-  it: Si trova di tutto.
+  it: Si trova di tutto (si trova là di tutto).
 - De koning en de koningin bezoeken op die dag een stad, elk jaar een andere.
   it: Quel giorno il re e la regina visitano una città, ogni anno una diversa (elk jaar een andere = ogni anno una diversa).
 - Ze zwaaien naar de mensen die op straat staan.
@@ -1633,16 +1633,16 @@ ex1:
   it: Se piove, la festa è finita.
 
 ex2:
-- Op 27 april is het Koningsdag, de [verjaardag] van de koning.
-  it: Il 27 aprile è il Koningsdag, il compleanno del re.
-- Tot 2013 [was] het Koninginnedag.
-  it: Fino al 2013 era il Koninginnedag.
-- Het hele land is dan [oranje].
-  it: Allora tutto il paese è arancione.
-- Iedereen mag daar iets [verkopen].
-  it: Chiunque può vendere qualcosa lì.
-- De koning en de koningin [bezoeken] op die dag een stad.
-  it: Quel giorno il re e la regina visitano una città.
+- Op 30 april is het de [verjaardag] van mijn zus.
+  it: Il 30 aprile è il compleanno di mia sorella.
+- Tot gisteren [was] het hier rustig.
+  it: Fino a ieri qui era tranquillo.
+- Mijn jas is [oranje].
+  it: La mia giacca è arancione.
+- Mag ik hier iets [verkopen]?
+  it: Posso vendere qualcosa qui?
+- De koning [bezoekt] vandaag een stad.
+  it: Il re oggi visita una città.
 
 == 70 B1
 kind: revision
@@ -1656,22 +1656,22 @@ dialogue:
   it: Scusi, aspetta qui da molto?
   refs: 1 4 13 23 25
 - Al twee uur.
-  it: Già da due ore.
+  it: Già da due ore (già due ore).
   refs: 6 10 25
 - Twee uur! Hebt u geen afspraak?
   it: Due ore! Non ha un appuntamento?
   refs: 6 10 68
 - Nee. Dat kon alleen via internet, en dat kan ik niet.
-  it: No. Si poteva solo via internet, e io non lo so fare.
+  it: No. Si poteva solo via internet, e io non lo so fare (questo poteva solo via internet, e questo posso io non).
   refs: 24 68
 - Ik ook niet. Daarom ben ik hier.
-  it: Neanch'io. Per questo sono qui.
+  it: Neanch'io (io anche no). Per questo sono qui.
   refs: 52 62
 - Dan moeten we samen wachten.
   it: Allora dobbiamo aspettare insieme.
   refs: 13 44 52
 - Staat er nog iemand voor u?
-  it: C'è ancora qualcuno davanti a lei?
+  it: C'è ancora qualcuno davanti a lei (sta ancora qualcuno davanti a lei)?
   refs: 8 15 48 55
 - Niemand. Het is vandaag heel stil.
   it: Nessuno. Oggi è molto tranquillo.
@@ -1783,13 +1783,13 @@ dialogue:
   it: Che cosa ha detto il capo stamattina?
   pron.it: … sèi …
 - Hij zei dat hij moe was.
-  it: Ha detto che era stanco.
+  it: Ha detto che era stanco (disse che lui stanco era).
 - Zei hij ook waarom?
   it: Ha detto anche perché?
 - Ja. Hij zei dat hij het hele weekend had gewerkt.
-  it: Sì. Ha detto che aveva lavorato tutto il fine settimana.
+  it: Sì. Ha detto che aveva lavorato tutto il fine settimana (disse che lui tutto il fine settimana aveva lavorato).
 - Mij vertelde hij dat hij het hele weekend had gezeild.
-  it: A me invece ha raccontato che aveva fatto vela tutto il fine settimana.
+  it: A me invece ha raccontato che aveva fatto vela tutto il fine settimana (a me raccontò lui che lui tutto il fine settimana aveva navigato).
   pron.it: … vër*tèl*dë … χë*zèilt*
 - Gezeild? Weet je dat zeker?
   it: Fatto vela? Ne sei sicuro?
@@ -1806,7 +1806,7 @@ dialogue:
   it: Questo è spettegolare, eh!
   pron.it: … *ro*dëlë …
 - Nee, het is waar. Ik vroeg hem ook of hij een leuk weekend had gehad.
-  it: No, è vero. Gli ho anche chiesto se aveva passato un bel weekend.
+  it: No, è vero. Gli ho anche chiesto se aveva passato un bel weekend (chiesi a lui anche se lui un bel weekend aveva avuto).
 - En?
   it: E?
 - Eerst zei hij niets.
@@ -1842,16 +1842,16 @@ ex1:
   it: Ho lavorato tutto il fine settimana.
 
 ex2:
-- Hij zei dat hij het hele weekend had [gewerkt].
-  it: Ha detto che aveva lavorato tutto il fine settimana.
-- Ik vroeg hem [of] hij een leuk weekend had gehad.
-  it: Gli ho chiesto se aveva passato un bel weekend.
-- Dat is [roddelen], hoor!
-  it: Questo è spettegolare, eh!
-- Hij zei dat hij [moe] was.
-  it: Ha detto che era stanco.
-- Toen zei hij dat zeilen ook [werken] is.
-  it: Poi ha detto che anche navigare a vela è lavorare.
+- Hij zei dat hij gisteren had [gewerkt].
+  it: Ha detto che aveva lavorato ieri.
+- Ik vroeg haar [of] zij koffie wilde.
+  it: Le ho chiesto se voleva un caffè.
+- Zij zijn aan het [roddelen].
+  it: Stanno spettegolando.
+- Zij zei dat zij [moe] was.
+  it: Ha detto che era stanca.
+- Hij zei dat koken ook [werken] is.
+  it: Ha detto che anche cucinare è lavorare.
 
 == 72 B1
 numeral: Tweeënzeventigste les
@@ -1863,7 +1863,7 @@ voices: f m f m f m f m f m f m f m
 
 dialogue:
 - Welkom! Komt u maar even binnen, het is koud buiten.
-  it: Benvenuto! Entri pure un momento, fuori fa freddo.
+  it: Benvenuto! Entri pure un momento (venga pure un attimo dentro), fuori fa freddo.
   pron.it: *wèl*kom …
 - Ik blijf maar even, hoor. Ik wil u niet lang storen.
   it: Mi fermo solo un attimo, eh. Non vorrei disturbarla a lungo.
@@ -1885,17 +1885,17 @@ dialogue:
   it: Ho appena mangiato (ho mangiato proprio ora), sono già pieno, quindi uno basta.
   pron.it: … χë*nuχ*
 - Neemt u er gerust twee, hoor. Die mag u ook mee naar huis nemen, en delen met de kinderen.
-  it: Ne prenda pure due, davvero. Può portarle a casa, da dividere con i bambini.
+  it: Ne prenda pure due (ne prenda tranquillamente due), davvero. Può portarle a casa (le può con sé a casa portare), da dividere con i bambini.
   pron.it: … χë*rœst* … *de‣*lë …
 - Twee?
   it: Due?
 - Ja, twee. Het zijn maar koekjes.
-  it: Sì, due. Sono solo biscotti.
+  it: Sì, due. Sono solo biscotti (sono solo biscottini).
 - Ik dacht dat Nederlanders zuinig waren, dat zegt iedereen.
   it: Pensavo che gli olandesi fossero parsimoniosi, lo dicono tutti.
   pron.it: … *sœi*nëχ …
 - Dat klopt niet. Wij zijn gewoon gastvrij.
-  it: Non è vero. Noi siamo semplicemente ospitali.
+  it: Non è vero (questo non quadra). Noi siamo semplicemente ospitali.
   pron.it: … klopt … wèi … χë*wo‣n* χast*frèi*
 - Bent u wel Nederlands?
   it: Ma lei è davvero olandese?
@@ -1914,26 +1914,26 @@ notes.it:
 ex1:
 - Kom maar even binnen.
   it: Entra pure un momento.
-- Ik blijf maar even.
-  it: Mi fermo solo un attimo.
+- Wij blijven maar even.
+  it: Ci fermiamo solo un attimo.
 - Neemt u er gerust een.
   it: Ne prenda pure uno.
-- Gaat u toch zitten.
-  it: Si accomodi, dai.
-- Het zijn maar koekjes.
-  it: Sono solo biscotti.
+- Ga maar zitten.
+  it: Siediti pure.
+- Het is maar koffie.
+  it: È solo caffè.
 
 ex2:
-- Komt u maar even [binnen].
-  it: Entri pure un momento.
-- Ik blijf maar even, [hoor].
-  it: Mi fermo solo un attimo, eh.
-- Gaat u toch [zitten].
-  it: Si accomodi, dai.
-- Neemt u er gerust [twee].
-  it: Ne prenda pure due.
-- Ik dacht dat Nederlanders [zuinig] waren.
-  it: Pensavo che gli olandesi fossero parsimoniosi.
+- Zij komen even [binnen].
+  it: Entrano un momento.
+- Het is lekker, [hoor].
+  it: È buono, eh.
+- Wilt u [zitten] of staan?
+  it: Vuole sedersi o stare in piedi?
+- Ik neem er [twee], dank u.
+  it: Ne prendo due, grazie.
+- Ik dacht dat hij [zuinig] was.
+  it: Pensavo che fosse parsimonioso.
 
 culture.it:
 Una vecchia battuta dice che in una casa olandese la scatola dei biscotti, la koektrommel, si apre una volta sola: con il caffè l'ospite prende un biscotto, e la scatola torna nell'armadio. È uno stereotipo, come quello degli olandesi zuinig, parsimoniosi, che la scena rovescia, e gli olandesi stessi ci scherzano sopra. Tra amici è normale pagare ognuno la sua parte, e il conto si divide spesso con un Tikkie, una richiesta di pagamento mandata dal telefono.
@@ -1948,14 +1948,14 @@ voices: f m f m f m f m f m f m f m
 
 dialogue:
 - Als ik de loterij won, zou ik een boerderij kopen.
-  it: Se vincessi alla lotteria, comprerei una fattoria.
+  it: Se vincessi alla lotteria, comprerei una fattoria (se io la lotteria vincevo, vorrei una fattoria comprare).
   pron.it: … lotë*rèi* won … burdë*rèi* …
 - Een boerderij? Wat zou je daar doen?
   it: Una fattoria? Che cosa ci faresti?
 - Ik zou koeien houden.
-  it: Terrei delle mucche.
+  it: Terrei delle mucche (vorrei mucche tenere).
 - Jij? Je bent bang voor koeien.
-  it: Tu? Hai paura delle mucche.
+  it: Tu? Hai paura delle mucche (sei spaventato di mucche).
   pron.it: … bang …
 - Dan zou ik de koeien verkopen en een huisje aan zee kopen.
   it: Allora venderei le mucche e comprerei una casetta al mare.
@@ -1966,7 +1966,7 @@ dialogue:
   it: Perché non ho ancora vinto alla lotteria.
   pron.it: … χë*wo*në
 - Als ik jou was, zou ik een lot kopen.
-  it: Se fossi in te, comprerei un biglietto.
+  it: Se fossi in te, comprerei un biglietto (se io te ero, vorrei un biglietto comprare).
   pron.it: … lot …
 - Dat heb ik al gedaan. Ik heb er vorige week één gekocht.
   it: L'ho già fatto. Ne ho comprato uno la settimana scorsa.
@@ -1981,7 +1981,7 @@ dialogue:
 - Ik weet het. Maar ik heb wel een lot.
   it: Lo so. Ma almeno ho un biglietto.
 - Als jij vorig jaar een lot had gekocht, had je nu een boerderij gehad.
-  it: Se l'anno scorso avessi comprato un biglietto, adesso avresti una fattoria.
+  it: Se l'anno scorso avessi comprato un biglietto, adesso avresti una fattoria (se tu l'anno scorso un biglietto avevi comprato, avevi adesso una fattoria avuto).
 
 notes.it:
 1. Als ik de loterij won, zou ik een boerderij kopen: als con il passato (won, "vincessi") e zou con l'infinito (kopen, "comprerei") dicono ciò che non è reale; zou u ... willen doen? l'hai già visto nella lezione 54.
@@ -1999,24 +1999,24 @@ ex1:
   it: Comprerei una casetta.
 - Dat klopt niet.
   it: Non è vero.
-- Ik ben bang voor koeien.
-  it: Ho paura delle mucche.
+- Zij is bang voor koeien.
+  it: Lei ha paura delle mucche.
 - Ik heb een lot gekocht.
   it: Ho comprato un biglietto.
 - Als ik jou was, zou ik een huisje kopen.
   it: Se fossi in te, comprerei una casetta.
 
 ex2:
-- Als ik de loterij [won], zou ik een boerderij kopen.
-  it: Se vincessi alla lotteria, comprerei una fattoria.
-- Ik zou koeien [houden].
-  it: Terrei delle mucche.
-- Dan zou ik de koeien [verkopen].
-  it: Allora venderei le mucche.
-- Waarom koop je dat huisje [niet] nu?
-  it: Perché non compri quella casetta adesso?
-- Als jij vorig jaar een lot had [gekocht], had je nu een boerderij gehad.
-  it: Se l'anno scorso avessi comprato un biglietto, adesso avresti una fattoria.
+- Als ik de loterij [won], zou ik een huisje kopen.
+  it: Se vincessi alla lotteria, comprerei una casetta.
+- Hij zou geen koeien [houden].
+  it: Non terrebbe mucche.
+- Dan zou ik het huisje [verkopen].
+  it: Allora venderei la casetta.
+- Waarom koop je [geen] lot?
+  it: Perché non compri un biglietto?
+- Als hij een lot had [gekocht], had hij nu een huisje gehad.
+  it: Se avesse comprato un biglietto, adesso avrebbe una casetta.
 
 culture.it:
 La Staatsloterij, la lotteria dello Stato dei Paesi Bassi, è una delle più antiche d'Europa: risale al 1726. La sua estrazione più ricca è quella della sera del 31 dicembre, l'Oudejaarstrekking, e molti comprano un biglietto proprio per Capodanno. Molto diffusa è anche la Postcode Loterij, dove si gioca con il proprio codice postale: quando esce un codice, vincono tutti i partecipanti che ci abitano, spesso i vicini di una stessa via, e una parte del ricavato va in beneficenza.
@@ -2037,12 +2037,12 @@ dialogue:
   it: No. E nessuno lo sapeva.
   pron.it: … wIst …
 - Het stond vanochtend op de radio. Had ik dat maar geweten!
-  it: Stamattina lo dicevano alla radio. Se l'avessi saputo!
+  it: Stamattina lo dicevano alla radio (stava stamattina sulla radio). Se l'avessi saputo (avessi io ciò soltanto saputo)!
   pron.it: … stont … *ra‣*dio … χë*we‣*të
 - Wat had je dan gedaan?
   it: E che cosa avresti fatto?
 - Als ik had geweten dat de trein niet reed, had ik de auto genomen.
-  it: Se avessi saputo che il treno non circolava, avrei preso la macchina.
+  it: Se avessi saputo che il treno non circolava, avrei preso la macchina (se avevo saputo che il treno non guidava, avevo io la macchina preso).
   pron.it: … χë*no‣*më
 - Als je de auto had genomen, hadden we in de file gestaan.
   it: Se avessi preso la macchina, saremmo stati in coda.
@@ -2054,7 +2054,7 @@ dialogue:
   it: Quale coppia simpatica?
   pron.it: wèlk *a‣r*dëχ …
 - Het stel dat onze tassen heeft meegenomen.
-  it: La coppia che ci ha portato via le borse.
+  it: La coppia che ci ha portato via le borse (la coppia che le nostre borse ha preso con sé).
   pron.it: … *on*zë *ta*ssë … *me‣*χënomë
 - Wat? Hebben ze onze tassen meegenomen?
   it: Cosa? Ci hanno portato via le borse?
@@ -2062,7 +2062,7 @@ dialogue:
   it: Sì. Ma anche noi abbiamo le loro.
   pron.it: … hœn …
 - Hoe kan dat nou?
-  it: Come è possibile?
+  it: Come è possibile (come può quello ora)?
 - Het zijn dezelfde tassen. Ze lijken precies op elkaar.
   it: Sono borse identiche. Si assomigliano del tutto.
   pron.it: … dë*zèlv*dë … *lèi*kë … *èl*kar
@@ -2084,26 +2084,26 @@ notes.it:
 ex1:
 - Dat wist ik niet.
   it: Non lo sapevo.
-- Had ik dat maar geweten!
-  it: Se l'avessi saputo!
+- Had ik de auto maar genomen!
+  it: Avessi preso la macchina!
 - Ik heb de auto genomen.
   it: Ho preso la macchina.
-- Het stond op de radio.
-  it: Lo dicevano alla radio.
-- Hoe kan dat nou?
-  it: Come è possibile?
+- Het stond op het lijstje.
+  it: Era sulla lista.
+- Hoe weet je dat nou?
+  it: Ma come lo sai?
 
 ex2:
-- Als ik had [geweten] dat de trein niet reed, had ik de auto genomen.
-  it: Se avessi saputo che il treno non circolava, avrei preso la macchina.
-- Als je de auto had genomen, [hadden] we in de file gestaan.
-  it: Se avessi preso la macchina, saremmo stati in coda.
-- Welk [aardig] stel?
-  it: Quale coppia simpatica?
-- Het stel dat onze tassen heeft [meegenomen].
-  it: La coppia che ci ha portato via le borse.
-- Dan hebben we toch een [aardig] stel ontmoet.
-  it: Allora abbiamo conosciuto una coppia simpatica, dopo tutto.
+- Als ik dat had [geweten], had ik de trein genomen.
+  it: Se l'avessi saputo, avrei preso il treno.
+- Als wij de trein hadden genomen, [hadden] we niet in de file gestaan.
+  it: Se avessimo preso il treno, non saremmo stati in coda.
+- Wat een [aardig] stel!
+  it: Che coppia simpatica!
+- Het stel dat onze fiets heeft [meegenomen].
+  it: La coppia che ha portato via la nostra bici.
+- Ik heb het stel [ontmoet].
+  it: Ho conosciuto la coppia.
 
 culture.it:
 Alle ore di punta le strade olandesi si riempiono di code, le file, e la radio dà notizie sul traffico durante la giornata.
@@ -2124,25 +2124,25 @@ dialogue:
   it: Non riesco proprio ad abituarmi al pranzo, purtroppo.
   pron.it: … *wè*në …
 - Waaraan?
-  it: A che cosa?
+  it: A che cosa? (a che?)
   pron.it: wa*ra‣n*
 - Aan een boterham met kaas en een glas melk, dat vind ik vreemd.
   it: A una fetta di pane imburrato con formaggio e un bicchiere di latte: la trovo strana.
   pron.it: … χlas … fre‣mt
 - Daar went u wel aan. Het is gezond, hoor, en dat is belangrijk.
-  it: Ci si abitua. È sano, eh, e questo è importante.
+  it: Ci si abitua (là si abitua lei bene a). È sano, eh, e questo è importante.
   pron.it: … wènt … χë*zont* …
 - Ik ben gewend aan een warme lunch.
   it: Io sono abituato a un pranzo caldo.
   pron.it: … χë*wènt* … *war*më …
 - Bij ons is het warme eten 's avonds, als iedereen thuis is.
-  it: Da noi il pasto caldo è la sera, quando tutti sono a casa.
+  it: Da noi il pasto caldo è la sera (da noi è il cibo caldo di sera), quando tutti sono a casa.
 - Hoe laat dan?
   it: A che ora?
 - Om zes uur ongeveer.
   it: Verso le sei.
 - Om zes uur? Dan ben ik nog aan het werk, pas om zeven uur ben ik thuis.
-  it: Alle sei? Allora sono ancora al lavoro, a casa ci arrivo solo alle sette.
+  it: Alle sei? Allora sono ancora al lavoro, a casa ci arrivo solo alle sette (solo alle sette ore sono a casa).
 - Daarom zijn wij om vijf uur weg.
   it: Per questo noi alle cinque siamo già via.
 - Vijf uur? Dat is vroeg!
@@ -2169,24 +2169,24 @@ ex1:
   it: Non riesco ad abituarmi al lavoro.
 - Daar ben ik aan gewend.
   it: Ci sono abituato.
-- Het is gezond, hoor.
-  it: È sano, eh.
-- Ik ben nog aan het werk.
-  it: Sono ancora al lavoro.
+- Brood met kaas is gezond.
+  it: Il pane con il formaggio è sano.
+- Zij is nog aan het werk.
+  it: Lei è ancora al lavoro.
 - Om vijf uur ben ik weg.
   it: Alle cinque sono via.
 
 ex2:
-- Ik kan maar niet [wennen] aan de lunch.
-  it: Non riesco proprio ad abituarmi al pranzo.
-- Daar went u wel [aan].
-  it: Ci si abitua.
-- Ik ben [gewend] aan een warme lunch.
-  it: Sono abituato a un pranzo caldo.
-- Bij ons is het warme eten 's [avonds].
-  it: Da noi il pasto caldo è la sera.
-- Daarom zijn wij om vijf uur [weg].
-  it: Per questo alle cinque siamo già via.
+- Hij kan maar niet [wennen] aan de kaas.
+  it: Non riesce proprio ad abituarsi al formaggio.
+- Daar wennen wij wel [aan].
+  it: Ci abitueremo.
+- Ik ben [gewend] aan een koud ontbijt.
+  it: Sono abituato a una colazione fredda.
+- Bij ons is de lunch om [twaalf] uur.
+  it: Da noi il pranzo è alle dodici.
+- Daarom zijn wij om zes uur [thuis].
+  it: Per questo alle sei siamo a casa.
 
 culture.it:
 A pranzo molti olandesi mangiano una fetta di pane imburrato con il formaggio, spesso con un bicchiere di latte o di karnemelk (latticello), e il pasto caldo è la sera, verso le sei.

@@ -17,7 +17,11 @@ for its speakers); Settings changes it later.
 
 Each language has three courses in a row: Foundation (first words to B2, 100
 lessons), Perfectionnement (B2 to C1, 70 lessons) and Mastery (C1 to C2, 100
-lessons). The built-in courses are original lessons written for this app
+lessons). From lesson 15 the Foundation dialogues are as long as the reference
+books' (Spanish in v1.15.3, the other finished courses in v1.15.4), with a
+literal word-for-word rendering in brackets where the language says it
+differently, and exercises built from new sentences rather than the
+dialogue's own. The built-in courses are original lessons written for this app
 (English, Spanish, French, German, Dutch, Portuguese from Portugal, Mandarin
 with pinyin, Latin with vowel lengths, and Vietnamese). They are being written
 one pair of languages at a time: English for Italian speakers first
@@ -47,8 +51,7 @@ Mastery is complete too: 100 lessons with open tasks, an introduction, and an
 appendix with style and grammar, an index and the expressions).
 Spanish (of Madrid) for English speakers is complete too (Foundation: 100
 lessons with translations and notes in English, figured pronunciation for
-English readers, dialogues from lesson 15 as long as the
-reference books' (v1.15.3), an introduction
+English readers, an introduction
 and an appendix with the grammar, a grammar index, the words and the
 expressions; Perfectionnement: 70 lessons, an introduction, and an appendix
 with the grammar, a grammar index and the expressions; Mastery: 100 lessons

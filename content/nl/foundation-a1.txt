@@ -14,7 +14,7 @@ title.it: Una tazza di caffè
 
 dialogue:
 - Goedemorgen! Een kopje koffie, alstublieft.
-  it: Buongiorno! Una tazza di caffè, per favore (una tazzina caffè, per favore).
+  it: Buongiorno (buon mattino)! Una tazza di caffè, per favore (una tazzina caffè, per favore).
   pron.it: χudë*mor*χë! ën *kop*yë *ko*fi, alstü*blift*.
 - Goedemorgen. Met melk?
   it: Buongiorno. Con latte?
@@ -23,7 +23,7 @@ dialogue:
   it: Sì, grazie (sì, volentieri).
   pron.it: ya‣, χra‣χ.
 - Alstublieft. Een kopje koffie met melk.
-  it: Ecco a lei. Una tazza di caffè con latte.
+  it: Ecco a lei (alstublieft: se Le piace). Una tazza di caffè con latte.
   pron.it: alstü*blift*. ën *kop*yë *ko*fi mèt mèlk.
 - Dank u wel.
   it: Grazie mille (ringrazio lei bene).
@@ -57,10 +57,10 @@ ex1:
 ex2:
 - [Goedemorgen]!
   it: Buongiorno!
-- Een [kopje] koffie, [alstublieft].
-  it: Una tazza di caffè, per favore.
-- Ja, [graag].
-  it: Sì, volentieri.
+- [Koffie] met melk, [alstublieft].
+  it: Caffè con latte, per favore.
+- Een kopje [melk], [graag].
+  it: Una tazza di latte, volentieri.
 - [Dank] u [wel].
   it: Grazie mille.
 
@@ -120,12 +120,12 @@ ex1:
   it: Piacere, Luca.
 
 ex2:
-- Hoi! [Ik] [ben] Luca.
-  it: Ciao! Sono Luca.
+- Ik [ben] Italiaans, en [jij]?
+  it: Sono italiano, e tu?
 - [Ben] jij Italiaans?
   it: Sei italiano?
-- Ik ben [Nederlands], [uit] Utrecht.
-  it: Sono olandese, di Utrecht.
+- Ben jij [uit] Milaan?
+  it: Sei di Milano?
 - [Aangenaam], Eva.
   it: Piacere, Eva.
 
@@ -140,7 +140,7 @@ title.it: Come va?
 
 dialogue:
 - Goedemorgen! Hoe gaat het met jou?
-  it: Buongiorno! Come stai?
+  it: Buongiorno! Come stai? (come va la cosa con te)
   pron.it: χudë*mor*χë! hu χa‣t ët mèt yau?
 - Niet zo goed. Ik heb slecht geslapen.
   it: Non tanto bene. Ho dormito male.
@@ -149,10 +149,10 @@ dialogue:
   it: Oh, che peccato. Un caffè?
   pron.it: o‣, wat *ya*mër. *ko*fi?
 - Ja, lekker. Een grote.
-  it: Sì, volentieri. Uno grande.
+  it: Sì, volentieri (sì, gustoso). Uno grande.
   pron.it: ya‣, *lè*kër. ën *χro‣*të.
 - Komt eraan.
-  it: Arriva.
+  it: Arriva (viene verso qui).
   pron.it: komt è*ra‣n*.
 
 sounds.it:
@@ -182,14 +182,14 @@ ex1:
 ex2:
 - [Hoe] gaat het?
   it: Come va?
-- Ik heb [slecht] geslapen.
-  it: Ho dormito male.
+- Ik heb [goed] geslapen.
+  it: Ho dormito bene.
 - O, [wat] jammer.
   it: Oh, che peccato.
 - [Ja], lekker.
   it: Sì, volentieri.
-- Niet [zo] goed.
-  it: Non tanto bene.
+- Niet [zo] slecht.
+  it: Non tanto male.
 
 == 4 A1
 numeral: Vierde les
@@ -211,10 +211,10 @@ dialogue:
   it: No, cinque minuti.
   pron.it: ne‣, vèif mi*nü*të.
 - Dank u wel!
-  it: Grazie mille!
+  it: Grazie mille (ringrazio lei bene)!
   pron.it: dank ü wèl!
 - Graag gedaan.
-  it: Di niente.
+  it: Di niente (volentieri fatto).
   pron.it: χra‣ χë*da‣n*.
 
 sounds.it:
@@ -243,14 +243,14 @@ ex1:
   it: Di niente.
 
 ex2:
-- [Daar], links.
-  it: Lì, a sinistra.
+- De bank is [daar], links.
+  it: La banca è lì, a sinistra.
 - Ik [zoek] het station.
   it: Cerco la stazione.
 - Het station is [naast] de bank.
   it: La stazione è accanto alla banca.
-- Is het [ver]?
-  it: È lontano?
+- Is de bank [ver]?
+  it: È lontana la banca?
 - [Graag] gedaan.
   it: Di niente.
 
@@ -271,7 +271,7 @@ dialogue:
   it: No, abito a Leida. E tu?
   pron.it: ne‣, Ik wo‣n In *lèi*dë. èn yèi?
 - In Rome. Maar ik werk hier een jaar.
-  it: A Roma. Ma lavoro qui per un anno.
+  it: A Roma. Ma lavoro qui per un anno (lavoro qui un anno).
   pron.it: In *ro‣*më. ma‣r Ik wèrk hi‣r ën ya‣r.
 - Vind je Amsterdam mooi?
   it: Trovi bella Amsterdam?
@@ -280,7 +280,7 @@ dialogue:
   it: Molto bella. Ma cara.
   pron.it: he‣l mo‣i. ma‣r dü‣r.
 - Net als Rome.
-  it: Proprio come Roma.
+  it: Proprio come Roma (appena come Roma).
   pron.it: nèt als *ro‣*më.
 
 sounds.it:
@@ -308,12 +308,12 @@ ex1:
   it: Proprio come Roma.
 
 ex2:
-- Woon [je] in Amsterdam?
-  it: Abiti ad Amsterdam?
+- Woon [je] in Rome?
+  it: Abiti a Roma?
 - Ik [werk] hier.
   it: Lavoro qui.
-- Vind je Amsterdam [mooi]?
-  it: Trovi bella Amsterdam?
+- Vind je Leiden [mooi]?
+  it: Trovi bella Leida?
 - Het is heel [duur].
   it: È molto cara.
 - [Net] als Rome.
@@ -339,13 +339,13 @@ dialogue:
   it: Grandi.
   pron.it: χro‣t.
 - Dat is zes euro.
-  it: Sono sei euro.
+  it: Sono sei euro (quello è sei euro).
   pron.it: dat I sès *ø‣*ro.
 - Zes euro? Voor twee koekjes?
   it: Sei euro? Per due biscotti?
   pron.it: zès *ø‣*ro? vo‣r twe‣ *kuk*yës?
 - Mevrouw, het zijn geen koekjes. Het zijn stroopwafels.
-  it: Signora, non sono biscotti. Sono stroopwafel.
+  it: Signora, non sono biscotti (sono nessun biscotto). Sono stroopwafel.
   pron.it: më*vrau*, ët sèin χe‣n *kuk*yës. ët sèin *stro‣p*wafëls.
 
 sounds.it:
@@ -373,14 +373,14 @@ ex1:
   it: Signora!
 
 ex2:
-- [Twee] stroopwafels, alstublieft.
-  it: Due stroopwafel, per favore.
+- [Twee] koekjes, alstublieft.
+  it: Due biscotti, per favore.
 - [Groot] of klein?
   it: Grandi o piccole?
 - Dat is [zes] euro.
   it: Sono sei euro.
-- Het zijn [geen] koekjes.
-  it: Non sono biscotti.
+- Het zijn [zes] koekjes.
+  it: Sono sei biscotti.
 - Het zijn [stroopwafels].
   it: Sono stroopwafel.
 
@@ -423,15 +423,15 @@ dialogue:
   pron.it: wo‣nt ü hi‣r?
   refs: 5
 - Nee, ik werk hier een jaar. Ik ben Italiaans.
-  it: No, lavoro qui per un anno. Sono italiano.
+  it: No, lavoro qui per un anno (lavoro qui un anno). Sono italiano.
   pron.it: ne‣, Ik wèrk hi‣r ën ya‣r. Ig bèn itali*a‣ns*.
   refs: 2 5
 - Italiaans? Uit Rome?
-  it: Italiano? Di Roma?
+  it: Italiano? Di Roma (da Roma)?
   pron.it: itali*a‣ns*? œit *ro‣*më?
   refs: 2 5
 - Nee, uit Milaan. En u? Bent u Nederlands?
-  it: No, di Milano. E lei? Lei è olandese?
+  it: No, di Milano (da Milano). E lei? Lei è olandese?
   pron.it: ne‣, œit mi*la‣n*. èn ü? bènt ü *ne‣*dërlants?
   refs: 1 2
 - Nee, ik ben Italiaans. Net als jij!
@@ -544,19 +544,19 @@ dialogue:
   it: Per una sola persona?
   pron.it: vo‣r e‣n pèr*so‣n*?
 - Ja. Is er een douche?
-  it: Sì. C'è una doccia?
+  it: Sì. C'è una doccia? (è là una doccia)
   pron.it: ya‣. Is ër ën dusc'?
 - Ja, en een mooi uitzicht.
-  it: Sì, e una bella vista.
+  it: Sì, e una bella vista (un bello sguardo-fuori).
   pron.it: ya‣, èn ën mo‣i *œit*zIχt.
 - Op de zee?
   it: Sul mare?
   pron.it: ob dë ze‣?
 - Op de parkeerplaats.
-  it: Sul parcheggio.
+  it: Sul parcheggio (sul posto-di-parcheggio).
   pron.it: ob dë par*ke‣r*plats.
 - Prima. Ik neem hem.
-  it: Va bene. La prendo.
+  it: Va bene (prima: ottimo). La prendo (prendo lui).
   pron.it: *pri*ma. Ik ne‣m hèm.
 
 sounds.it:
@@ -586,14 +586,14 @@ ex1:
 ex2:
 - [Heeft] u een kamer?
   it: Ha una stanza?
-- Is er [een] douche?
-  it: C'è una doccia?
+- Is er een [kamer] met uitzicht?
+  it: C'è una stanza con vista?
 - Voor [één] persoon.
   it: Per una sola persona.
 - Het uitzicht is [mooi].
   it: La vista è bella.
-- Ik [neem] hem.
-  it: La prendo.
+- Ik [neem] de kamer met uitzicht.
+  it: Prendo la stanza con vista.
 
 culture.it:
 Le case olandesi, soprattutto quelle antiche lungo i canali di Amsterdam, sono strette e alte, e le scale interne sono così ripide che somigliano più a una scala a pioli che alla nostra. Per questo i mobili grandi entrano ed escono spesso dalla finestra: in cima alla facciata sporge un gancio di ferro con una carrucola, e il divano sale dalla strada fino al piano di sopra. Molte case antiche lo conservano ancora, e chi lo vede capisce subito che la casa è vecchia.
@@ -606,22 +606,22 @@ title.it: Che lavoro fa tua sorella?
 
 dialogue:
 - Wat doet jouw zus?
-  it: Che lavoro fa tua sorella?
+  it: Che lavoro fa tua sorella? (che fa tua sorella)
   pron.it: wa dut yau zœs?
 - Ze werkt bij een bank.
-  it: Lavora in una banca.
+  it: Lavora in una banca (lavora presso una banca).
   pron.it: zë wèrkd bèi ën bank.
 - Vindt ze haar werk leuk?
-  it: Le piace il suo lavoro?
+  it: Le piace il suo lavoro? (trova lei il suo lavoro divertente)
   pron.it: vInt së ha‣r wèrk lø‣k?
 - Nee, niet echt.
   it: No, non proprio.
   pron.it: ne‣, nit èχt.
 - Waarom niet? Ze houdt toch van geld?
-  it: Perché no? Ama il denaro, no?
+  it: Perché no? Ama il denaro, no? (tiene pure a denaro)
   pron.it: wa*rom* nit? zë hau toχ fan χèlt?
 - Ja, ze houdt van geld.
-  it: Sì, ama il denaro.
+  it: Sì, ama il denaro (tiene a denaro).
   pron.it: ya‣, zë haut fan χèlt.
 - Maar het is altijd het geld van anderen.
   it: Ma è sempre il denaro degli altri.
@@ -653,14 +653,14 @@ ex1:
   it: È sempre caro.
 
 ex2:
-- Wat [doet] jouw zus?
-  it: Che lavoro fa tua sorella?
+- Wat [doet] ze in Leiden?
+  it: Cosa fa a Leida?
 - Ze [werkt] bij een bank.
   it: Lavora in una banca.
-- Ze [houdt] van geld.
-  it: Ama il denaro.
-- Het is [altijd] het geld van anderen.
-  it: È sempre il denaro degli altri.
+- Houdt ze [van] haar werk?
+  it: Ama il suo lavoro?
+- Ze is [altijd] bij de bank.
+  it: È sempre in banca.
 - Waarom [niet]?
   it: Perché no?
 
@@ -675,22 +675,22 @@ title.it: C'è una farmacia?
 
 dialogue:
 - Is er een apotheek in de buurt?
-  it: C'è una farmacia qui vicino?
+  it: C'è una farmacia qui vicino (nel vicinato)?
   pron.it: Is ër ën apo*te‣k* In dë bü‣rt?
 - Ja, er is er een in de Dorpsstraat.
-  it: Sì, ce n'è una in Dorpsstraat.
+  it: Sì, ce n'è una in Dorpsstraat (nella strada del villaggio).
   pron.it: ya‣, ër Is ër ën In dë *dorps*strat.
 - Is die op zondag open?
   it: È aperta la domenica?
   pron.it: Is di op *son*daχ *o‣*pë?
 - Op zondag? Hier is op zondag niets open.
-  it: La domenica? Qui di domenica non è aperto niente.
+  it: La domenica? Qui di domenica non è aperto niente (qui è di domenica niente aperto).
   pron.it: op *son*daχ? hi‣r Is op *son*daχ nits *o‣*pë.
 - Niets? Ook de supermarkt niet?
-  it: Niente? Neanche il supermercato?
+  it: Niente? Neanche il supermercato (anche il supermercato no)?
   pron.it: nits? o‣g dë *sü*përmarkt nit?
 - Alleen de kerk. Om tien uur.
-  it: Solo la chiesa. Alle dieci.
+  it: Solo la chiesa. Alle dieci (a dieci ore).
   pron.it: a*le‣n* dë kèrk. om tin ü‣r.
 - Heeft de kerk ook paracetamol?
   it: La chiesa ha anche il paracetamolo?
@@ -721,12 +721,12 @@ ex1:
   it: Alle dieci sono qui.
 
 ex2:
-- Is er een apotheek in de [buurt]?
-  it: C'è una farmacia qui vicino?
-- Is die op zondag [open]?
-  it: È aperta la domenica?
-- [Hier] is op zondag niets open.
-  it: Qui di domenica non è aperto niente.
+- Is er een supermarkt in de [buurt]?
+  it: C'è un supermercato qui vicino?
+- Is de supermarkt op [zondag] open?
+  it: Il supermercato è aperto la domenica?
+- Hier is [geen] apotheek.
+  it: Qui non c'è nessuna farmacia.
 - Alleen de [kerk].
   it: Solo la chiesa.
 - Om [tien] uur.
@@ -743,13 +743,13 @@ title.it: Sai cucinare?
 
 dialogue:
 - Kun je koken?
-  it: Sai cucinare?
+  it: Sai cucinare? (puoi tu cucinare)
   pron.it: kœn yë *ko‣*kë?
 - Ja, een beetje. Pasta.
   it: Sì, un po'. Pasta.
   pron.it: ya‣, ën *be‣*cë. *pa*sta.
 - Kun je de badkamer schoonmaken?
-  it: Puoi pulire il bagno?
+  it: Puoi pulire il bagno? (puoi il bagno pulito-fare)
   pron.it: kœn yë dë *bad*kamër *sχo‣n*makë?
 - Natuurlijk.
   it: Certo.
@@ -761,7 +761,7 @@ dialogue:
   it: No, non ho nessuna bici.
   pron.it: ne‣, Ik hèp χe‣n fits.
 - Geen fiets? Dank je wel. De volgende, alsjeblieft!
-  it: Nessuna bici? Grazie mille. Il prossimo, per favore!
+  it: Nessuna bici? Grazie mille (ringrazio te bene). Il prossimo, per favore (se ti piace)!
   pron.it: χe‣n fits? dank yë wèl. dë *vol*χëndë, alscë*blift*!
 
 sounds.it:
@@ -789,10 +789,10 @@ ex1:
   it: Ecco, una tazza di caffè.
 
 ex2:
-- [Kun] je koken?
-  it: Sai cucinare?
-- Ik [heb] geen fiets.
-  it: Non ho nessuna bici.
+- Een [beetje] pasta, alsjeblieft.
+  it: Un po' di pasta, per favore.
+- Ik [heb] een beetje pasta.
+  it: Ho un po' di pasta.
 - Kun je de badkamer [schoonmaken]?
   it: Puoi pulire il bagno?
 - Dank je [wel].
@@ -814,25 +814,25 @@ title.it: Una bici rosa
 
 dialogue:
 - Pardon, is dit van u?
-  it: Scusi, è sua questa bici?
+  it: Scusi, è sua questa bici? (è questo di lei)
   pron.it: par*don*, Is dIt fan ü?
 - Nee, die is van mijn man.
-  it: No, quella è di mio marito.
+  it: No, quella è di mio marito (del mio uomo).
   pron.it: ne‣, di Is fan mèin man.
 - Een roze fiets?
   it: Una bici rosa?
   pron.it: ën *ro‣*zë fits?
 - Ja. Een roze fiets steelt niemand, zegt hij.
-  it: Sì. Nessuno ruba una bici rosa, dice lui.
+  it: Sì. Nessuno ruba una bici rosa, dice lui (una bici rosa ruba nessuno, dice lui).
   pron.it: ya‣. ën *ro‣*zë fit ste‣lt *ni*mant, zèχt hèi.
 - Wat slim! Heeft hij maar één fiets?
   it: Che furbo! Ha una bici sola?
   pron.it: wat slIm! he‣ft hèi ma‣r e‣n fits?
 - Nu wel. De andere twee zijn gestolen.
-  it: Ora sì. Le altre due sono state rubate.
+  it: Ora sì (ora bene). Le altre due sono state rubate (sono rubate).
   pron.it: nü wèl. dë *an*dërë twe‣ zèin χë*sto‣*lë.
 - Dan koop ik ook een roze fiets!
-  it: Allora compro anch'io una bici rosa!
+  it: Allora compro anch'io una bici rosa (allora compro io anche)!
   pron.it: dan ko‣p Ik o‣k ën *ro‣*zë fits!
 
 sounds.it:
@@ -862,14 +862,14 @@ ex1:
   it: Adesso compro una bici.
 
 ex2:
-- Die is van [mijn] man.
-  it: Quella è di mio marito.
+- Die fiets is van [mijn] zus.
+  it: Quella bici è di mia sorella.
 - [Niemand] steelt mijn fiets.
   it: Nessuno ruba la mia bici.
-- [Wat] slim!
-  it: Che furbo!
-- De andere [twee] zijn gestolen.
-  it: Le altre due sono state rubate.
+- [Wat] mooi, die fiets!
+  it: Che bella, quella bici!
+- De andere [fiets] is gestolen.
+  it: L'altra bici è stata rubata.
 - Dan [koop] ik ook een fiets.
   it: Allora compro anch'io una bici.
 
@@ -884,16 +884,16 @@ title.it: Le otto e mezza
 
 dialogue:
 - Koud, hè?
-  it: Fa freddo, vero?
+  it: Fa freddo, vero (freddo, eh)?
   pron.it: kaut, hè?
 - Heel koud. Hoe laat is het?
-  it: Molto freddo. Che ore sono?
+  it: Molto freddo. Che ore sono? (come tardi è)
   pron.it: he‣l kaut. hu la‣t Is hët?
 - Half negen.
-  it: Le otto e mezza.
+  it: Le otto e mezza (mezza nove).
   pron.it: half *ne‣*χë.
 - De winkel gaat om negen uur open.
-  it: Il negozio apre alle nove.
+  it: Il negozio apre alle nove (il negozio va alle nove ore aperto).
   pron.it: dë *wIn*kël χa‣t om *ne‣*χë ü‣r *o‣*pë.
 - Dan drinken we eerst koffie.
   it: Allora prendiamo prima un caffè.
@@ -902,10 +902,10 @@ dialogue:
   it: Ottima idea. C'è un bar lì.
   pron.it: χut i*de‣*. da‣r Is ën ka*fe‣*.
 - Dat gaat om tien uur open.
-  it: Il bar apre alle dieci.
+  it: Il bar apre alle dieci (quello va alle dieci ore aperto).
   pron.it: dat χa‣t om tin ü‣r *o‣*pë.
 - Dan wachten we toch maar bij de winkel. Koud, hè?
-  it: Allora aspettiamo lo stesso davanti al negozio. Fa freddo, vero?
+  it: Allora aspettiamo lo stesso davanti al negozio (presso il negozio). Fa freddo, vero?
   pron.it: dan *waχ*të wë toχ ma‣r bèi dë *wIn*kël. kaut, hè?
 
 sounds.it:
@@ -936,14 +936,14 @@ ex1:
 ex2:
 - Hoe [laat] is het?
   it: Che ore sono?
-- [Half] negen.
-  it: Le otto e mezza.
-- De winkel gaat om negen uur [open].
-  it: Il negozio apre alle nove.
+- Het is [half] tien.
+  it: Sono le nove e mezza.
+- De bank gaat om negen uur [open].
+  it: La banca apre alle nove.
 - Dan drinken we [eerst] koffie.
   it: Allora prendiamo prima un caffè.
-- Goed [idee].
-  it: Ottima idea.
+- Dat is een goed [idee].
+  it: È una buona idea.
 
 culture.it:
 Nelle città olandesi c'è una sera alla settimana, la koopavond, in cui i negozi restano aperti più a lungo. Il giorno cambia da città a città, e in molte è il giovedì o il venerdì. Quella sera il centro si riempie di gente che fa la spesa dopo il lavoro, e la città è più viva che di giorno.
@@ -957,11 +957,11 @@ title.it: Ripasso
 
 dialogue:
 - Goedemorgen! Hoe laat is het?
-  it: Buongiorno! Che ore sono?
+  it: Buongiorno! Che ore sono? (come tardi è)
   pron.it: χudë*mor*χë! hu la‣t Is hët?
   refs: 1 3 13
 - Half tien.
-  it: Le nove e mezza.
+  it: Le nove e mezza (mezza dieci).
   pron.it: half tin.
   refs: 13
 - Half tien? O, het is laat!
@@ -981,11 +981,11 @@ dialogue:
   pron.it: om tin ü‣r? dan hèp yë ën half ü‣r.
   refs: 10 11 12 13
 - Een half uur? Het is toch half elf?
-  it: Mezz'ora? Non sono le dieci e mezza?
+  it: Mezz'ora? Non sono le dieci e mezza? (non è mezza undici)
   pron.it: ën half ü‣r? ët Is toχ half èlf?
   refs: 7 9 13
 - Nee. Half tien, niet half elf!
-  it: No. Le nove e mezza, non le dieci e mezza!
+  it: No. Le nove e mezza, non le dieci e mezza (mezza dieci, non mezza undici)!
   pron.it: ne‣. half tin, nit half èlf!
   refs: 3 7 13
 - O, dan drinken we eerst koffie!
@@ -1116,7 +1116,7 @@ dialogue:
   it: Ciao, sono io. Che fai?
   pron.it: hoi, mèt mèi. wa du yë?
 - Ik kook. Ik sta al twee uur in de keuken.
-  it: Cucino. Sono in cucina da due ore.
+  it: Cucino. Sono in cucina da due ore. (Sto già due ore in cucina.)
   pron.it: I ko‣k. Ik sta‣ al twe‣ ü‣r In dë *kø‣*kë.
 - Wat kook je?
   it: Che cucini?
@@ -1151,10 +1151,10 @@ notes.it:
 8. Het recept is in het Frans: Frans è il francese, come Italiaans è l'italiano (lezione 2). Davanti alla lingua l'olandese mette het, e l'italiano no: in het Frans è "in francese". La battuta è questa: la ricetta è in francese, e chi cucina non lo legge.
 
 ex1:
-- Ik lees het recept.
-  it: Leggo la ricetta.
-- Wat eten we vanavond?
-  it: Cosa mangiamo stasera?
+- Hij leest het recept in de keuken.
+  it: Legge la ricetta in cucina.
+- Wat eet je vanavond?
+  it: Cosa mangi stasera?
 - Dat weet ik niet.
   it: Non lo so.
 - Ik kook niet.
@@ -1163,16 +1163,16 @@ ex1:
   it: Che fai adesso?
 
 ex2:
-- [Wat] kook je?
-  it: Che cucini?
+- Ik [kook] niet, ik eet brood.
+  it: Non cucino, mangio pane.
 - Ik [lees] het recept.
   it: Leggo la ricetta.
-- Dat weet ik [nog niet].
-  it: Non lo so ancora.
+- Ik eet [nog] geen brood.
+  it: Non mangio ancora pane.
 - [Vanavond] eten we brood.
   it: Stasera mangiamo pane.
-- Het recept is in [het] Frans.
-  it: La ricetta è in francese.
+- Dat recept is [makkelijk].
+  it: Quella ricetta è facile.
 
 culture.it:
 Nei Paesi Bassi, al telefono, non si dice "pronto": si risponde con il proprio cognome, preceduto da met. Chi risponde dice "Met Jansen", e chi chiama capisce subito di avere il numero giusto. Tra parenti e amici, chi chiama può dire solo il proprio nome, come nella nostra scena: met mij, sono io. Il nome arriva prima di qualsiasi saluto: al telefono, dunque, si sente Met Jansen.
@@ -1186,16 +1186,16 @@ title.it: Ogni mattina
 voices: f m f m f m f m f
 dialogue:
 - Hoe laat sta je op?
-  it: A che ora ti alzi?
+  it: A che ora ti alzi? (Quanto tardi stai su?)
   pron.it: hu la‣t sta‣ yë op?
 - Om zes uur. Dat is vroeg, maar ik vind het helemaal prima.
-  it: Alle sei. È presto, ma per me va benissimo.
+  it: Alle sei. È presto, ma per me va benissimo. (Lo trovo del tutto ottimo.)
   pron.it: om zès ü‣r. dat Is fruχ, ma‣r Ik fInt ët helë*ma‣l* *pri*ma.
 - Elke dag, ook op zaterdag?
   it: Ogni giorno, anche il sabato?
   pron.it: *èl*kë daχ, o‣k op *sa‣*tërdaχ?
 - Meestal. Ik fiets altijd een uur naar mijn werk.
-  it: Di solito. Vado sempre in bici al lavoro, per un'ora.
+  it: Di solito. Vado sempre in bici al lavoro, per un'ora. (Pedalo sempre un'ora verso il mio lavoro.)
   pron.it: *me‣*stal. Ik fits *al*tèit ën ü‣r na‣r mèin wèrk.
 - Dan ben je 's avonds zeker moe.
   it: Allora la sera sarai sicuramente stanco.
@@ -1204,7 +1204,7 @@ dialogue:
   it: Sì, vado a letto presto. I miei amici dicono che è da matti.
   pron.it: ya‣, Ik χa‣ vruχ na‣r bèt. mèin *vrin*dë *zè*χë dat ët χèk Is.
 - Slaap je nooit uit?
-  it: Non dormi mai fino a tardi?
+  it: Non dormi mai fino a tardi? (Non dormi mai fuori?)
   pron.it: sla‣p yë no‣it œit?
 - Nooit. Mijn hond wil om zes uur naar buiten.
   it: Mai. Il mio cane vuole uscire alle sei.
@@ -1226,28 +1226,28 @@ notes.it:
 7. Dan is je hond de baas, hè?: baas è il capo, una parola di genere de. Hè, in fondo, chiede conferma (lezione 13). La battuta: è il cane a decidere a che ora ci si alza.
 
 ex1:
-- Hoe laat sta je op?
-  it: A che ora ti alzi?
-- Ik fiets altijd naar mijn werk.
-  it: Vado sempre al lavoro in bici.
+- Hoe laat ga je naar bed?
+  it: A che ora vai a letto?
+- Mijn vriend fietst altijd naar zijn werk.
+  it: Il mio amico va sempre al lavoro in bici.
 - Ik slaap nooit uit.
   it: Non dormo mai fino a tardi.
 - Elke dag, hè?
   it: Ogni giorno, eh?
-- Mijn hond wil naar buiten.
-  it: Il mio cane vuole uscire.
+- Mijn hond slaapt vroeg.
+  it: Il mio cane dorme presto.
 
 ex2:
 - [Elke] dag fiets ik naar mijn werk.
   it: Ogni giorno vado in bici al lavoro.
-- Ik fiets [altijd] een uur.
-  it: Vado sempre in bici per un'ora.
-- Slaap je [nooit] uit?
-  it: Non dormi mai fino a tardi?
-- Hoe [laat] sta je op?
-  it: A che ora ti alzi?
-- Mijn hond wil om zes uur naar [buiten].
-  it: Il mio cane vuole uscire alle sei.
+- Hij gaat [altijd] vroeg naar bed.
+  it: Va sempre a letto presto.
+- Mijn vrienden slapen [nooit] uit.
+  it: I miei amici non dormono mai fino a tardi.
+- Hoe [laat] is het?
+  it: Che ore sono?
+- De hond gaat om zeven uur naar [buiten].
+  it: Il cane esce alle sette.
 
 culture.it:
 Nei Paesi Bassi si va in bicicletta con qualsiasi tempo. Ci sono più biciclette che abitanti, e chi pedala sotto la pioggia porta un paio di pantaloni antipioggia, o un impermeabile lungo fino alle ginocchia. La bici serve per la scuola, per il lavoro e per la spesa: in una famiglia ce ne sono spesso due o tre, e ognuno ha la sua.
@@ -1264,10 +1264,10 @@ dialogue:
   it: Che cosa le succede? (che cosa c'è sulla mano?)
   pron.it: wat Is ër a‣n dë hant?
 - Mijn rug doet pijn. Al drie dagen.
-  it: Mi fa male la schiena. Da tre giorni.
+  it: Mi fa male la schiena. Da tre giorni. (La mia schiena fa dolore.)
   pron.it: mèin rœχ dut pèin. al dri *da‣*χë.
 - Gaat u maar liggen. Doet het hier pijn?
-  it: Si stenda pure. Le fa male qui?
+  it: Si stenda pure. Le fa male qui? (Vada pure a giacere. Fa dolore qui?)
   pron.it: χa‣t ü ma‣r *lI*χë. dut ët hi‣r pèin?
 - Ja.
   it: Sì.
@@ -1276,16 +1276,16 @@ dialogue:
   it: E qui?
   pron.it: èn hi‣r?
 - Heel erg.
-  it: Moltissimo.
+  it: Moltissimo. (Molto grave.)
   pron.it: he‣l èrχ.
 - Een moment, ik wil het even goed bekijken.
-  it: Un momento, la controllo bene.
+  it: Un momento, la controllo bene. (Voglio guardarla bene un attimo.)
   pron.it: ën mo*mènt*, Ik wIl ët *e‣*vë χud bë*kèi*kë.
 - Is het erg, dokter?
   it: È grave, dottore?
   pron.it: Is ët èrχ, *dok*tër?
 - U moet rust nemen. Twee weken geen tuinwerk en geen zware dingen.
-  it: Deve riposare. Due settimane niente lavoro in giardino e niente cose pesanti.
+  it: Deve riposare. (Deve prendere riposo.) Due settimane niente lavoro in giardino e niente cose pesanti.
   pron.it: ü mut rœst *ne‣*më. twe‣ *we‣*kë χe‣n *tœin*wèrk èn χe‣n *zwa‣*rë *dIng*ë.
 - Maar dokter, ik ben tuinman.
   it: Ma dottore, io sono giardiniere.
@@ -1309,22 +1309,22 @@ ex1:
   it: Ho male alla schiena.
 - Dat is niet zo erg.
   it: Non è così grave.
-- Gaat u maar liggen.
-  it: Si stenda pure.
+- U moet naar de dokter.
+  it: Deve andare dal dottore.
 - Ik moet naar mijn werk.
   it: Devo andare al lavoro.
 - Ik heb geen koffie.
   it: Non ho caffè.
 
 ex2:
-- Mijn [rug] doet pijn.
-  it: Mi fa male la schiena.
-- Gaat u maar [liggen].
-  it: Si stenda pure.
-- Twee weken [geen] tuinwerk.
-  it: Due settimane niente lavoro in giardino.
-- Ik ben [tuinman].
-  it: Sono giardiniere.
+- Haar [rug] doet pijn.
+  it: A lei fa male la schiena.
+- Ga maar [liggen], je bent moe.
+  it: Vai pure a sdraiarti, sei stanco.
+- Drie dagen [geen] werk.
+  it: Tre giorni niente lavoro.
+- Hij is [tuinman].
+  it: È giardiniere.
 - Het doet [heel erg] pijn.
   it: Mi fa molto male.
 
@@ -1343,10 +1343,10 @@ title.it: Usciamo?
 voices: f m f m f m f m
 dialogue:
 - Ik heb zin in een geweldige avond. Zullen we vanavond uitgaan?
-  it: Ho proprio voglia di una bella serata. Usciamo stasera?
+  it: Ho proprio voglia di una bella serata. Usciamo stasera? (Ho voglia in una serata fantastica. Dovremo uscire stasera?)
   pron.it: Ik hèp sIn In ën χë*wèl*dëχë *a‣*vont. *zœ*lë wë va*na‣*vont *œit*χan?
 - Het maakt mij niet uit. Waar naartoe?
-  it: A me non importa. Dove andiamo?
+  it: A me non importa. Dove andiamo? (Dove verso?)
   pron.it: ët ma‣kt mèi nit œit. wa‣r nar*tu*?
 - Zullen we Bram en Lotte uitnodigen, zoals vorige keer?
   it: Invitiamo Bram e Lotte, come l'altra volta?
@@ -1361,7 +1361,7 @@ dialogue:
   it: Anche lei parla della sua macchina.
   pron.it: zèi pra‣t o‣k *o‣*vër zèin *au*to.
 - Dan nodigen we ze maar niet uit.
-  it: Allora non li invitiamo.
+  it: Allora non li invitiamo. (Allora li invitiamo semplicemente non.)
   pron.it: da *no‣*dëχë wë zë ma‣r nit œit.
 - Goed. Dan praat jij de hele avond over jouw auto.
   it: Bene. Allora parli tu tutta la sera della tua macchina.
@@ -1385,24 +1385,24 @@ ex1:
   it: Beviamo un caffè?
 - Ik praat niet over mijn auto.
   it: Non parlo della mia macchina.
-- Hij praat over zijn auto.
-  it: Parla della sua macchina.
-- Zij praat de hele avond.
-  it: Lei parla tutta la sera.
+- Hij praat over zijn vrienden.
+  it: Parla dei suoi amici.
+- Zij praat de hele dag over haar vrienden.
+  it: Parla tutto il giorno dei suoi amici.
 - En jij? Ook?
   it: E tu? Anche tu?
 
 ex2:
-- Zullen we vanavond [uitgaan]?
-  it: Usciamo stasera?
-- [Waar] naartoe?
-  it: Dove andiamo?
-- Zullen we Bram en Lotte [uitnodigen]?
-  it: Invitiamo Bram e Lotte?
-- Hij praat de hele avond over [zijn] auto.
-  it: Parla tutta la sera della sua macchina.
-- Zij praat [ook] over zijn auto.
-  it: Anche lei parla della sua macchina.
+- Zullen we ook [uitgaan]?
+  it: Usciamo anche noi?
+- [Waar] ga je naartoe?
+  it: Dove vai?
+- Zullen we mijn vrienden [uitnodigen]?
+  it: Invitiamo i miei amici?
+- Zij praat de hele dag over [haar] hond.
+  it: Parla tutto il giorno del suo cane.
+- Ik praat [ook] over mijn werk.
+  it: Anche io parlo del mio lavoro.
 
 == 19 A1
 numeral: Negentiende les
@@ -1416,10 +1416,10 @@ dialogue:
   it: Auguri! Quanti anni compi? (quanti anni sei adesso?)
   pron.it: χëfelissi*te‣rt*! hu aud bèn yë nü?
 - Ik ben veertig. Ga zitten, in de kring. Mijn dochter brengt zo de taart.
-  it: Ne ho quaranta. Siediti, nel cerchio. Mia figlia porta subito la torta.
+  it: Ne ho quaranta. (Sono quaranta.) Siediti, nel cerchio. Mia figlia porta subito la torta.
   pron.it: Ig bèn *ve‣r*tëχ. χa‣ *zI*të, In dë krIng. mèin *doχ*tër brèngt so‣ dë ta‣rt.
 - Dat geloof ik niet, je ziet er jong uit.
-  it: Non ci credo, sembri giovane.
+  it: Non ci credo, sembri giovane. (Ti vedi giovane.)
   pron.it: dat χë*lo‣f* Ik nit, yë zit ër yong œit.
 - Dank je, dat hoor ik vaak.
   it: Grazie, lo sento spesso.
@@ -1428,16 +1428,16 @@ dialogue:
   it: Auguri!
   pron.it: χëfelissi*te‣rt*!
 - Waarmee?
-  it: Per che cosa?
+  it: Per che cosa? (Con cosa?)
   pron.it: war*me‣*?
 - Met ... uw vrouw?
-  it: Per... sua moglie?
+  it: Per... sua moglie? (Con... la sua moglie?)
   pron.it: mèt... üu vrau?
 - Mijn vrouw? Ik ben de buurman.
   it: Mia moglie? Io sono il vicino di casa.
   pron.it: mèin vrau? Ig bèn dë *bü‣r*man.
 - O, sorry. Gefeliciteerd met uw buurvrouw, dan!
-  it: Oh, scusi. Allora auguri alla sua vicina!
+  it: Oh, scusi. Allora auguri alla sua vicina! (Auguri con la sua vicina, allora!)
   pron.it: o‣, *so*ri. χëfelissi*te‣rt* mèt üu *bü‣r*vrau, dan!
 - Dank u wel! U kent de Nederlandse gewoontes goed.
   it: Grazie mille! Lei conosce bene le usanze olandesi.
@@ -1458,28 +1458,28 @@ notes.it:
 8. U kent de Nederlandse gewoontes goed: kennen vuol dire conoscere una persona, un luogo, una cosa che hai visto o provato: lo distingui da weten, sapere un fatto (lezione 15). Gewoonte è usanza, abitudine. Nederlandse, olandese, prende la -e perché è preceduto da de: de Nederlandse gewoontes.
 
 ex1:
-- Gefeliciteerd!
-  it: Auguri!
-- Hoe oud ben je?
-  it: Quanti anni hai?
-- Ik ben veertig.
-  it: Ho quarant'anni.
-- Ga zitten.
-  it: Siediti.
-- Dank je wel!
-  it: Grazie mille!
+- Gefeliciteerd met je dochter!
+  it: Auguri per tua figlia!
+- Hoe oud is jouw buurman?
+  it: Quanti anni ha il tuo vicino?
+- Mijn dochter is tien.
+  it: Mia figlia ha dieci anni.
+- Wij gaan zitten.
+  it: Ci sediamo.
+- Dank u wel, dokter.
+  it: Grazie mille, dottore.
 
 ex2:
-- [Gefeliciteerd]!
-  it: Auguri!
-- Hoe [oud] ben je nu?
-  it: Quanti anni hai adesso?
-- Ik [ben] veertig.
-  it: Ho quarant'anni.
-- [Ga] zitten, in de kring.
-  it: Siediti, nel cerchio.
-- U [kent] de Nederlandse gewoontes goed.
-  it: Lei conosce bene le usanze olandesi.
+- [Gefeliciteerd] met je buurman!
+  it: Auguri per il tuo vicino!
+- Hoe [oud] is je dochter?
+  it: Quanti anni ha tua figlia?
+- Mijn vrouw [is] veertig.
+  it: Mia moglie ha quarant'anni.
+- [Ga] zitten, dan breng ik koffie.
+  it: Siediti, ti porto un caffè.
+- Ik [ken] mijn buurman goed.
+  it: Conosco bene il mio vicino.
 
 culture.it:
 Nei Paesi Bassi il compleanno si festeggia spesso in casa, con i parenti e gli amici, e gli invitati si siedono in cerchio. Chi arriva fa il giro del cerchio e dà la mano a tutti, uno dopo l'altro, e a ciascuno fa gli auguri per il festeggiato: gefeliciteerd met je moeder, auguri per tua madre; gefeliciteerd met je buurman, auguri per il tuo vicino. Così nessuno viene dimenticato. Di solito si offre il caffè con una fetta di torta.
@@ -1496,7 +1496,7 @@ dialogue:
   it: Ho fame. Abbiamo ancora pane?
   pron.it: Ik hèp *hong*ër. *hè*bë wë noχ bro‣t?
 - Nee, er is geen brood meer.
-  it: No, non c'è più pane.
+  it: No, non c'è più pane. (No, c'è niente pane più.)
   pron.it: ne‣, ër Is χe‣n bro‣t me‣r.
 - Dat is niet goed, ik ga straks naar de winkel.
   it: Non va bene, più tardi vado al negozio.
@@ -1546,14 +1546,14 @@ ex1:
   it: Il pane è verde.
 
 ex2:
-- Er is geen brood [meer].
-  it: Non c'è più pane.
-- Is er [nog] kaas?
-  it: C'è ancora formaggio?
+- Er is geen melk [meer].
+  it: Non c'è più latte.
+- Is er [nog] melk?
+  it: C'è ancora latte?
 - [Hoeveel] kaas is er?
   it: Quanto formaggio c'è?
-- Niet [veel].
-  it: Non molto.
+- Ik heb niet [veel] brood.
+  it: Non ho molto pane.
 - Het brood is [groen].
   it: Il pane è verde.
 
@@ -1577,7 +1577,7 @@ dialogue:
   pron.it: ya‣. hu la‣t?
   refs: 1 13
 - Om half elf. Hij is tien!
-  it: Alle dieci e mezza. Compie dieci anni! (lui è dieci)
+  it: Alle dieci e mezza (a metà undici). Compie dieci anni! (lui è dieci)
   pron.it: om half èlf. hèi Is tin!
   refs: 10 12 13 14 19
 - Tien? Wat leuk! Wat koop ik?
@@ -1589,7 +1589,7 @@ dialogue:
   pron.it: nits. of ën *be‣*cë ka‣s.
   refs: 6 10 11 20
 - Kaas? Houdt hij van kaas?
-  it: Formaggio? Gli piace il formaggio?
+  it: Formaggio? Gli piace il formaggio? (Tiene al formaggio?)
   pron.it: ka‣s? haut hèi van ka‣s?
   refs: 9 20
 - Heel veel. En van brood.
@@ -1727,7 +1727,7 @@ dialogue:
   it: Quelle rosse? Due euro e cinquanta al chilo.
   pron.it: di *ro‣*dë? twe‣ *ø‣*ro *vèif*tëχ pèr *ki*lo.
 - En die groene? Die zijn ook mooi.
-  it: E quelle verdi?
+  it: E quelle verdi? Sono belle anche quelle.
   pron.it: èn di *χru*në? di zèin o‣k mo‣i.
 - Ook twee vijftig. Ik heb er veel.
   it: Anche due e cinquanta. Ne ho molte (ho molte di quelle).
@@ -1736,7 +1736,7 @@ dialogue:
   it: Che cos'è questo? Forse non lo conosco.
   pron.it: wat Is dIt? I kèn ët mIs*χin* nit.
 - Dat is rabarber. Veel mensen vinden het lekker.
-  it: È rabarbaro. Molti lo trovano buono.
+  it: È rabarbaro. Molti lo trovano buono. (Molta gente lo trova buono.)
   pron.it: dat Is ra*bar*bër.
 - Welke appels zijn het lekkerst? Die wil ik wel proberen.
   it: Quali mele sono le più buone? Quelle le voglio provare (quelle le provo volentieri).
@@ -1764,8 +1764,8 @@ notes.it:
 8. Die van de buurman: die, qui, sostituisce le mele, senza ripeterle. Van vuol dire "di", come in van mijn man (lezione 12). De buurman è il vicino di casa, la persona che hai già incontrato nella lezione 19. La battuta: il venditore dice che le mele migliori sono quelle del vicino.
 
 ex1:
-- Wat kosten deze rode appels?
-  it: Quanto costano queste mele rosse?
+- Hoeveel kosten die rode appels?
+  it: Quanto costano quelle mele rosse?
 - Die groene is van de buurman.
   it: Quella verde è del vicino.
 - Ik neem deze appels.
@@ -1776,16 +1776,16 @@ ex1:
   it: A dire il vero trovo buono il rabarbaro.
 
 ex2:
-- Wat [kosten] deze appels?
-  it: Quanto costano queste mele?
-- [Welke] appels zijn het lekkerst?
-  it: Quali mele sono le più buone?
+- Wat [kost] die rabarber?
+  it: Quanto costa quel rabarbaro?
+- [Welke] rabarber is het lekkerst?
+  it: Quale rabarbaro è il più buono?
 - Die [rode] is niet duur.
   it: Quella rossa non è cara.
-- [Dat] is rabarber.
-  it: Quello è rabarbaro.
-- [Eerlijk] gezegd?
-  it: A dire il vero?
+- [Dat] is mijn buurman.
+  it: Quello è il mio vicino.
+- [Eerlijk] gezegd vind ik die appels niet mooi.
+  it: A dire il vero non trovo belle quelle mele.
 
 culture.it:
 Nei Paesi Bassi si paga quasi sempre con la carta di debito, con il codice pin: in olandese si dice pinnen. Il contante è sempre meno usato, e molti banchi del mercato, come anche i negozietti e i bar piccoli, accettano solo la carta. Se vedi il cartello "alleen pinnen", vuol dire solo con la carta. Prima di andare al mercato, controlla che la carta funzioni, e chiedi con gentilezza: Kan ik pinnen? Posso pagare con la carta?
@@ -1811,19 +1811,19 @@ dialogue:
   it: Anche questa nera va bene. Vecchia, ma robusta.
   pron.it: *de‣*zë *zwar*të Is o‣k χut. aut, ma‣r stèrk.
 - Gaat hij lang mee?
-  it: Dura a lungo?
+  it: Dura a lungo? (Va lungo insieme?)
   pron.it: χa‣t hèi lang me‣?
 - Gaat u veel fietsen?
   it: Va molto in bici?
   pron.it: χa‣t ü ve‣l *fit*së?
 - Ik fiets naar de winkel en terug. Elke dag. Doen de remmen het?
-  it: Vado al negozio e torno in bici. Ogni giorno. I freni funzionano?
+  it: Vado al negozio e torno in bici. Ogni giorno. I freni funzionano? (I freni lo fanno?)
   pron.it: Ik fits na‣r dë *wIn*kël èn të*rœχ*. *èl*kë daχ. dun dë *rè*më hët?
 - Nee. Maar de bel doet het wel. Heel hard.
-  it: No. Ma il campanello funziona. Fortissimo.
+  it: No. Ma il campanello funziona. Fortissimo. (Il campanello lo fa, invece. Molto forte.)
   pron.it: ne‣. ma‣r dë bèl dut ët wèl. he‣l hart.
 - Hard? Dan koop ik hem.
-  it: Forte? Allora la compro.
+  it: Forte? Allora la compro. (Allora compro lui: la bici è «lui».)
   pron.it: hart? dan ko‣p Ik hèm.
 sounds.it:
 1. Goedkoop unisce due suoni che abbiamo visto: la oe di goed (lezione 3), la nostra u, e la oo di koop (lezione 12), una o chiusa e lunga. Si dice *χut*ko‣p. Non sono la stessa vocale ripetuta.
@@ -1839,26 +1839,26 @@ notes.it:
 8. Hard? Dan koop ik hem: dan apre la frase, e il verbo viene dopo: koop ik, come in dan koop ik ook (lezione 12). Hem è il pronome per una parola de, come la fiets: ik neem hem (lezione 8). La battuta: un campanello forte basta a convincere, anche senza freni.
 
 ex1:
-- Ik zoek een blauwe fiets.
-  it: Cerco una bici blu.
+- Mijn vriend zoekt een zwarte fiets.
+  it: Il mio amico cerca una bici nera.
 - Deze zwarte fiets is oud.
   it: Questa bici nera è vecchia.
-- Ik heb liever een zwarte fiets.
-  it: Preferisco una bici nera.
+- Mijn vrouw heeft liever een blauwe fiets.
+  it: Mia moglie preferisce una bici blu.
 - De remmen doen het niet.
   it: I freni non funzionano.
 - Die blauwe fiets is niet duur.
   it: Quella bici blu non è cara.
 
 ex2:
-- Ik zoek een [goedkope] fiets.
-  it: Cerco una bici economica.
+- Die blauwe fiets is [goedkoop].
+  it: Quella bici blu è economica.
 - [Deze] zwarte fiets is oud.
   it: Questa bici nera è vecchia.
-- Gaat hij lang [mee]?
-  it: Dura a lungo?
-- Doen de remmen [het]?
-  it: I freni funzionano?
+- Die fiets gaat niet lang [mee].
+  it: Quella bici non dura a lungo.
+- Mijn bel doet [het] niet meer.
+  it: Il mio campanello non funziona più.
 - Hij is [oud].
   it: È vecchio.
 
@@ -1892,7 +1892,7 @@ dialogue:
   it: Sotto la stazione. È gratis, e lì è tranquillo.
   pron.it: *on*dër ët sta*scion*. hèi Is *χra‣*tIs, èn ët Is ë *rœ*stëχ.
 - Kan ik hem daar ook terugvinden?
-  it: Posso ritrovarla anche lì?
+  it: Posso ritrovarla anche lì? (Posso ritrovare lui anche là?)
   pron.it: kan Ik hèm da‣r o‣k të*rœχ*fIndë?
 - Dat is een andere vraag.
   it: Questa è un'altra domanda.
@@ -1912,8 +1912,8 @@ notes.it:
 ex1:
 - Mag ik hier zitten?
   it: Posso sedermi qui?
-- Dat mag niet.
-  it: Non è permesso.
+- Hier mag je niet zitten.
+  it: Qui non ci si può sedere.
 - Hij moet naar buiten.
   it: Deve uscire.
 - Waar is de fietsenstalling?
@@ -1922,16 +1922,16 @@ ex1:
   it: Posso metterla anche lì?
 
 ex2:
-- Mag ik mijn fiets hier [zetten]?
-  it: Posso mettere la bici qui?
-- Nee, dat [mag] niet.
-  it: No, non è permesso.
-- U [moet] hem in de fietsenstalling zetten.
-  it: Deve metterla nel deposito bici.
-- Onder het station. Hij is [gratis].
-  it: Sotto la stazione. È gratis.
-- Dat is een [andere] vraag.
-  it: Questa è un'altra domanda.
+- Kan ik mijn fiets daar [zetten]?
+  it: Posso mettere la bici là?
+- Hier [mag] je niet fietsen.
+  it: Qui non si può andare in bici.
+- Ik [moet] naar de fietsenstalling.
+  it: Devo andare al deposito bici.
+- De koffie is [gratis].
+  it: Il caffè è gratis.
+- Ik wil een [andere] fiets.
+  it: Voglio un'altra bici.
 
 culture.it:
 Davanti alle grandi stazioni olandesi ci sono depositi per le bici, spesso sotterranei e molto grandi: quello sotto la stazione di Utrecht è tra i più grandi del mondo. Lasciare la bici alla stazione è la cosa più normale: si prende il treno, e la bici resta lì ad aspettare. Se cerchi un posto gratis, chiedi: Is dit gratis? È gratis?
@@ -1960,19 +1960,19 @@ dialogue:
   it: Sì che bevo, ma preferisco il tè.
   pron.it: ya*wèl*, ma‣r Ig drInk *li*vër te‣.
 - En wat drink je het liefst?
-  it: E cosa bevi di preferenza?
+  it: E cosa bevi di preferenza? (E che cosa bevi il più volentieri?)
   pron.it: èn wa drInk yë ët lifst?
 - Chocolademelk. Met slagroom, heel veel.
   it: Latte al cioccolato. Con panna, tantissima (con tanta panna).
   pron.it: scioko*la‣*dëmèlk. mèt *sla*χrom, he‣l ve‣l.
 - Neem een koekje, die zijn heel lekker.
-  it: Prendi un biscotto, sono buonissimi.
+  it: Prendi un biscotto, sono buonissimi. (Prendi un biscotto, quelli sono molto buoni.)
   pron.it: ne‣m ën *kuk*yë, di zèin he‣ *lè*kër.
 - Dank je wel. Mag ik er nog een?
   it: Grazie. Posso prenderne ancora uno?
   pron.it: dank yë wèl. maχ Ik ër noχ e‣n?
 - Nog een? Je hebt er al een gehad!
-  it: Ancora uno? Ne hai già preso uno!
+  it: Ancora uno? Ne hai già preso uno! (Ne hai già avuto uno!)
   pron.it: noχ e‣n? yë hèpt ër al ën χë*hat*!
 sounds.it:
 1. La ie di liefst è una i tesa, come la nostra: lifst. La th di thee non si sente: si dice t, come in tè, e la ee è lunga: te‣.
@@ -1991,26 +1991,26 @@ notes.it:
 ex1:
 - Ik drink graag koffie.
   it: Bevo volentieri il caffè.
-- Wat drink jij het liefst?
-  it: Cosa bevi di preferenza?
+- Wat drinkt hij het liefst?
+  it: Cosa beve lui di preferenza?
 - Neem nog een kopje thee.
   it: Prendi ancora una tazza di tè.
 - Chocolademelk met slagroom, alsjeblieft.
   it: Latte al cioccolato con la panna, per favore.
-- Mag ik er nog een?
-  it: Posso prenderne ancora uno?
+- Mag ik nog een kopje thee?
+  it: Posso avere ancora una tazza di tè?
 
 ex2:
-- Wil je koffie [of] thee?
-  it: Vuoi caffè o tè?
-- [Graag] thee.
-  it: Volentieri il tè.
-- Jawel, maar ik drink [liever] thee.
-  it: Sì, ma preferisco il tè.
-- En wat drink je het [liefst]?
-  it: E cosa bevi di preferenza?
-- Neem een [koekje].
-  it: Prendi un biscotto.
+- Drink je liever koffie [of] chocolademelk?
+  it: Preferisci bere caffè o latte al cioccolato?
+- Ik drink [graag] chocolademelk.
+  it: Bevo volentieri latte al cioccolato.
+- Hij drinkt [liever] koffie.
+  it: Lui preferisce bere caffè.
+- Wat eet je het [liefst]?
+  it: Cosa mangi di preferenza?
+- Neem een [boterham] met kaas.
+  it: Prendi una fetta di pane col formaggio.
 
 culture.it:
 In casa, con il caffè o il tè, quasi sempre si offre qualcosa di dolce: un koekje, un biscotto, o una fetta di torta. Chi ospita chiede: Wil je nog een koekje? Vuoi ancora un biscotto? La risposta gentile è Graag!, oppure, se sei sazio, Nee, dank je wel.
