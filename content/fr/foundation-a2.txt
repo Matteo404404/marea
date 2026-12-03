@@ -1440,55 +1440,65 @@ title: Qu'est-ce que tu as fait ?
 title.es: ¿Qué hiciste?
 title.it: Che cosa hai fatto?
 
-voices: f m f m f m f m f m f m
+voices: f m f m f m f m f m f m f m
 
 dialogue:
-- Qu'est-ce que tu as fait ce week-end ?
-  es: ¿Qué hiciste el fin de semana?
-  pron.es: … fè … ui*kènd*
-  it: Che cosa hai fatto questo fine settimana?
-  pron.it: … fè … ui*kènd*
-- Samedi, j'ai fait du vélo.
-  es: El sábado salí en bici.
-  pron.es: … ve*lo*
-  it: Sabato sono andato in bici.
-  pron.it: … ve*lo*
+- Qu'est-ce que tu as fait ce week-end avec ce beau temps ?
+  es: ¿Qué hiciste el fin de semana con este tiempo tan bueno?
+  pron.es: … fè … taⁿ
+  it: Che cosa hai fatto questo fine settimana con questo bel tempo?
+  pron.it: … fè … taⁿ
+- Samedi, j'ai fait du vélo avec un ami.
+  es: El sábado salí en bici con un amigo.
+  pron.es: … ve*lo* … a*mi*
+  it: Sabato sono andato in bici con un amico.
+  pron.it: … ve*lo* … a*mi*
 - Loin ?
   es: ¿Lejos?
   it: Lontano?
-- J'ai roulé quarante kilomètres.
-  es: Recorrí cuarenta kilómetros.
-  pron.es: … ru*le* … kilo*mètr*(ë)
-  it: Ho percorso quaranta chilometri.
-  pron.it: … ru*le* … kilo*mètr*(ë)
+- J'ai roulé quarante kilomètres sur la route, et nous avons mangé au bord de l'eau.
+  es: Recorrí cuarenta kilómetros por la carretera, y comimos junto al agua.
+  pron.es: … ru*le* … kilo*mètr*(ë) sü‣r … rut … nuz‿a*voⁿ* maⁿ*že* …
+  it: Ho percorso quaranta chilometri sulla strada, e abbiamo mangiato in riva all'acqua.
+  pron.it: … ru*le* … kilo*mètr*(ë) sü‣r … rut … nuz‿a*voⁿ* maⁿ*že* …
 - Bravo ! Et dimanche ?
   es: ¡Muy bien! ¿Y el domingo?
   pron.es: bra*vo* …
   it: Bravo! E domenica?
   pron.it: bra*vo* …
-- Dimanche, j'ai dormi.
-  es: El domingo dormí.
-  pron.es: … dOr*mi*
-  it: Domenica ho dormito.
-  pron.it: … dOr*mi*
+- Dimanche, j'ai dormi jusqu'à midi.
+  es: El domingo dormí hasta el mediodía.
+  pron.es: … dOr*mi* žüs*ka* …
+  it: Domenica ho dormito fino a mezzogiorno.
+  pron.it: … dOr*mi* žüs*ka* …
 - Toute la journée ?
   es: ¿Todo el día?
   pron.es: tut … žur*ne*
   it: Tutto il giorno?
   pron.it: tut … žur*ne*
-- Non. J'ai mangé, et j'ai regardé un film.
-  es: No. Comí y vi una película.
-  pron.es: … maⁿ*že* … rëgar*de* … film
-  it: No. Ho mangiato, e ho guardato un film.
-  pron.it: … maⁿ*že* … rëgar*de* … film
+- Non. J'ai mangé, et j'ai regardé un film à la télé.
+  es: No. Comí y vi una película en la tele.
+  pron.es: … rëgar*de* … film … te*le*
+  it: No. Ho mangiato, e ho guardato un film in tv.
+  pron.it: … rëgar*de* … film … te*le*
 - Et toi ?
   es: ¿Y tú?
   it: E tu?
-- Moi, j'ai rangé mon appartement.
-  es: Yo ordené mi piso.
-  pron.es: … raⁿ*že* … apartë*maⁿ*
-  it: Io ho riordinato il mio appartamento.
-  pron.it: … raⁿ*že* … apartë*maⁿ*
+- Moi, j'ai rangé mon appartement, et j'ai lavé la fenêtre.
+  es: Yo ordené mi piso y lavé la ventana.
+  pron.es: … raⁿ*že* … la*ve* …
+  it: Io ho riordinato il mio appartamento e ho lavato la finestra.
+  pron.it: … raⁿ*že* … la*ve* …
+- C'est long ?
+  es: ¿Te ha llevado mucho?
+  pron.es: … loⁿ
+  it: Ci hai messo tanto?
+  pron.it: … loⁿ
+- Toute la matinée, et l'après-midi aussi.
+  es: Toda la mañana, y también la tarde.
+  pron.es: … mati*ne* …
+  it: Tutta la mattina, e anche il pomeriggio.
+  pron.it: … mati*ne* …
 - Tout le week-end ?
   es: ¿Todo el fin de semana?
   it: Tutto il fine settimana?
@@ -1572,50 +1582,54 @@ title: Vous avez vu ce film ?
 title.es: ¿Ha visto usted esta película?
 title.it: Ha visto questo film?
 
-voices: f m f m f m f m f m
+voices: f m f m f m f m f m f m
 
 dialogue:
-- Vous avez vu ce film ?
-  es: ¿Ha visto usted esta película?
+- Vous avez vu ce film au cinéma cette semaine ?
+  es: ¿Ha visto usted esta película en el cine esta semana?
   pron.es: … vü …
-  it: Lei ha visto questo film?
+  it: Lei ha visto questo film al cinema questa settimana?
   pron.it: … vü …
-- Je l'ai vu trois fois.
-  es: Lo he visto tres veces.
-  pron.es: … le … trua fua
-  it: L'ho visto tre volte.
-  pron.it: … le … trua fua
+- Je l'ai vu trois fois, dans le même cinéma.
+  es: Lo he visto tres veces, en el mismo cine.
+  pron.es: … le … trua …
+  it: L'ho visto tre volte, nello stesso cinema.
+  pron.it: … le … trua …
 - Trois fois ! Il est si bon ?
   es: ¡Tres veces! ¿Es tan bueno?
   it: Tre volte! È così bello?
-- Ma femme aime l'acteur.
-  es: A mi mujer le gusta el actor.
-  pron.es: … lak*tœ‣r*
-  it: A mia moglie piace l'attore.
-  pron.it: … lak*tœ‣r*
-- Et vous, vous avez aimé ?
-  es: ¿Y usted, le ha gustado?
-  pron.es: … è*me*
-  it: E Lei, Le è piaciuto?
-  pron.it: … è*me*
-- La première fois, j'ai dormi.
-  es: La primera vez me dormí.
-  pron.es: … prë*myè‣r* …
-  it: La prima volta ho dormito.
-  pron.it: … prë*myè‣r* …
-- Et la deuxième ?
-  es: ¿Y la segunda?
-  pron.es: … dø*zyèm*
-  it: E la seconda?
-  pron.it: … dø*zyèm*
-- J'ai mangé du pop-corn.
-  es: Comí palomitas.
-  pron.es: … pOp*kOrn*
-  it: Ho mangiato popcorn.
-  pron.it: … pOp*kOrn*
-- Et la troisième ?
-  es: ¿Y la tercera?
-  it: E la terza?
+- Ma femme aime l'acteur, elle est contente de le voir.
+  es: A mi mujer le gusta el actor, y está contenta de verlo.
+  pron.es: … lak*tœ‣r* … koⁿ*taⁿt* …
+  it: A mia moglie piace l'attore, ed è contenta di vederlo.
+  pron.it: … lak*tœ‣r* … koⁿ*taⁿt* …
+- Et vous, vous avez aimé ce film ?
+  es: ¿Y usted, le ha gustado esta película?
+  pron.es: … è*me* …
+  it: E Lei, Le è piaciuto questo film?
+  pron.it: … è*me* …
+- La première fois, j'ai dormi dix minutes.
+  es: La primera vez me dormí diez minutos.
+  it: La prima volta ho dormito dieci minuti.
+- Et la deuxième fois ?
+  es: ¿Y la segunda vez?
+  pron.es: … dø*zyèm* …
+  it: E la seconda volta?
+  pron.it: … dø*zyèm* …
+- J'ai mangé du pop-corn, et j'ai bu un café.
+  es: Comí palomitas y me tomé un café.
+  pron.es: … pOp*kOrn* … bü …
+  it: Ho mangiato popcorn e ho bevuto un caffè.
+  pron.it: … pOp*kOrn* … bü …
+- Et le pop-corn, il est bon ?
+  es: ¿Y las palomitas, están buenas?
+  it: E il popcorn, è buono?
+- Très bon, mais c'est cher.
+  es: Muy buenas, pero son caras.
+  it: Buonissimo, ma è caro.
+- Et la troisième fois ?
+  es: ¿Y la tercera vez?
+  it: E la terza volta?
 - La troisième, j'ai enfin compris la fin.
   es: La tercera, por fin comprendí el final.
   pron.es: … aⁿ*fèⁿ* koⁿ*pri* … fèⁿ
@@ -1634,7 +1648,7 @@ notes.es:
 3. Il est si bon ?: si aquí es «tan»: si bon es «tan bueno». No es el si de «si quieres», que es si tu veux.
 4. Ma femme aime l'acteur: con aimer, la persona es el sujeto, como papa aime les cadeaux (lección 29): a mi mujer le gusta el actor. Aimé es el participio de aimer, en -é, y aquí va con avez: vous avez aimé es «¿le ha gustado?».
 5. La première fois, j'ai dormi: première es el femenino de premier, «primero», y fois es «vez». La première fois es «la primera vez». Lo mismo con la deuxième y la troisième.
-6. J'ai mangé du pop-corn: du es el partitivo, de + le, y en español no hay artículo: «comí palomitas». Pop-corn es palomitas, y aquí es masculino.
+6. J'ai mangé du pop-corn: du es el partitivo, de + le, y en español no hay artículo: «comí palomitas». Pop-corn es palomitas, y aquí es masculino. Boire es «beber», y su participio es bu, con -u, como vu.
 7. La troisième, j'ai enfin compris la fin: enfin es «por fin», y no «en fin», que en español es «bueno, en resumen» (en francés, bref). Compris es el participio de comprendre, «comprender», y acaba en -is; de prendre sale pris, y de mettre, mis. Otros acaban en -u, como vu: bu, de boire, y lu, de lire. La fin es «el final».
 
 notes.it:
@@ -1643,7 +1657,7 @@ notes.it:
 3. Il est si bon ?: si qui è «così»: si bon è «così bello». Non è il «si» di «se vuoi», che in francese è si tu veux.
 4. Ma femme aime l'acteur: con aimer, come con papa aime les cadeaux (lezione 29), chi prova il piacere è il soggetto: «mia moglie ama l'attore». In italiano è il contrario: a mia moglie piace l'attore. Aimé è il participio di aimer, in -é, e qui va con avez: vous avez aimé è «Le è piaciuto», perché il francese usa avere dove l'italiano usa essere.
 5. La première fois, j'ai dormi: première è il femminile di premier, «primo»; fois è «volta». La première fois è «la prima volta». Lo stesso con la deuxième (seconda) e la troisième (terza).
-6. J'ai mangé du pop-corn: du è il partitivo (de + le), e in italiano si dice ho mangiato popcorn, senza articolo. Pop-corn è maschile, come in italiano: il popcorn.
+6. J'ai mangé du pop-corn: du è il partitivo (de + le), e in italiano si dice ho mangiato popcorn, senza articolo. Pop-corn è maschile, come in italiano: il popcorn. Boire è «bere», e il suo participio è bu, in -u, come vu.
 7. La troisième, j'ai enfin compris la fin: enfin è «finalmente»; nel parlato vale anche «insomma» (enfin, c'est la vie). Compris è il participio di comprendre, «capire»: finisce in -is, come pris da prendre e mis da mettre. Altri finiscono in -u, come vu: bu (boire) e lu (lire). La fin è «il finale».
 
 ex1:
@@ -1694,54 +1708,66 @@ title: Jamais le dimanche
 title.es: Nunca los domingos
 title.it: Mai la domenica
 
-voices: f m f m f m f m f m f m
+voices: f m f m f m f m f m f m f m
 
 dialogue:
-- Vous ouvrez le dimanche ?
-  es: ¿Abre usted los domingos?
+- Vous ouvrez le dimanche matin ?
+  es: ¿Abre usted los domingos por la mañana?
   pron.es: … u*vre* …
-  it: Lei apre la domenica?
+  it: Lei apre la domenica mattina?
   pron.it: … u*vre* …
 - Jamais.
   es: Nunca.
   it: Mai.
-- Et le lundi ?
-  es: ¿Y los lunes?
-  it: E il lunedì?
-- Plus. Depuis l'année dernière.
-  es: Ya no. Desde el año pasado.
-  it: Non più. Dall'anno scorso.
-- Vous avez des journaux étrangers ?
-  es: ¿Tiene periódicos extranjeros?
-  pron.es: … žur*no* etraⁿ*že*
-  it: Lei ha giornali stranieri?
-  pron.it: … žur*no* etraⁿ*že*
-- Je n'ai plus de journaux étrangers.
-  es: Ya no tengo periódicos extranjeros.
-  it: Non ho più giornali stranieri.
-- Des cartes postales ?
-  es: ¿Postales?
-  pron.es: … pOs*tal*
-  it: Cartoline?
-  pron.it: … pOs*tal*
-- Personne n'achète de cartes postales.
-  es: Nadie compra postales.
-  pron.es: … na*shèt* …
-  it: Nessuno compra cartoline.
-  pron.it: … na*scèt* …
-- Vous vendez quelque chose ?
-  es: ¿Vende algo?
-  pron.es: … vaⁿ*de* kèlkë sho‣z
-  it: Lei vende qualcosa?
-  pron.it: … vaⁿ*de* kèlkë scio‣z
-- Rien. Je ne vends plus rien.
-  es: Nada. Ya no vendo nada.
+- Et le lundi soir ?
+  es: ¿Y los lunes por la noche?
+  it: E il lunedì sera?
+- Plus. Depuis l'année dernière, je ferme le lundi.
+  es: Ya no. Desde el año pasado cierro los lunes.
+  pron.es: … fèrm …
+  it: Non più. Dall'anno scorso chiudo il lunedì.
+  pron.it: … fèrm …
+- Vous avez des journaux étrangers aussi ?
+  es: ¿Tiene también periódicos extranjeros?
+  pron.es: … žur*no* etraⁿ*že* …
+  it: Lei ha anche giornali stranieri?
+  pron.it: … žur*no* etraⁿ*že* …
+- Je n'ai plus de journaux étrangers depuis longtemps.
+  es: Ya no tengo periódicos extranjeros desde hace mucho tiempo.
+  pron.es: … loⁿ*taⁿ*
+  it: Non ho più giornali stranieri da molto tempo.
+  pron.it: … loⁿ*taⁿ*
+- Des cartes postales pour ma fille à Lyon ?
+  es: ¿Postales para mi hija en Lyon?
+  pron.es: … pOs*tal* … fiy … lyoⁿ
+  it: Cartoline per mia figlia a Lione?
+  pron.it: … pOs*tal* … fiy … lyoⁿ
+- Personne n'achète de cartes postales, c'est triste.
+  es: Nadie compra postales, qué pena.
+  pron.es: pèr*sOn* na*shèt* … trist
+  it: Nessuno compra cartoline, che peccato.
+  pron.it: pèr*sOn* na*scèt* … trist
+- Et les magazines ?
+  es: ¿Y las revistas?
+  pron.es: … maga*zin*
+  it: E le riviste?
+  pron.it: … maga*zin*
+- Personne non plus.
+  es: Nadie tampoco.
+  it: Nessuno neanche.
+- Vous vendez quelque chose ce matin ?
+  es: ¿Vende algo esta mañana?
+  pron.es: … vaⁿ*de* kèlkë sho‣z …
+  it: Lei vende qualcosa stamattina?
+  pron.it: … vaⁿ*de* kèlkë scio‣z …
+- Rien. Je ne vends plus rien depuis un moment.
+  es: Nada. Ya no vendo nada desde hace un rato.
   pron.es: … vaⁿ …
-  it: Niente. Non vendo più niente.
+  it: Niente. Non vendo più niente da un po'.
   pron.it: … vaⁿ …
-- Alors qu'est-ce que vous faites ici ?
-  es: Entonces, ¿qué hace aquí?
-  it: Allora, che cosa fa qui?
+- Alors qu'est-ce que vous faites ici tous les jours ?
+  es: Entonces, ¿qué hace aquí todos los días?
+  it: Allora, che cosa fa qui tutti i giorni?
 - Je réponds aux questions.
   es: Contesto a las preguntas.
   pron.es: … re*poⁿ* …
@@ -1824,46 +1850,62 @@ title: Quelle heure est-il ?
 title.es: ¿Qué hora es?
 title.it: Che ore sono?
 
-voices: f m f m f m f m f m
+voices: f m f m f m f m f m f m f m
 
 dialogue:
-- Papi, quelle heure est-il ?
-  es: Abuelo, ¿qué hora es?
+- Papi, quelle heure est-il maintenant ?
+  es: Abuelo, ¿qué hora es ahora?
   pron.es: pa*pi* …
-  it: Nonno, che ore sono?
+  it: Nonno, che ore sono adesso?
   pron.it: pa*pi* …
 - Regarde l'horloge.
   es: Mira el reloj.
   pron.es: … lOr*lO‣ž*
   it: Guarda l'orologio.
   pron.it: … lOr*lO‣ž*
+- Où ça ?
+  es: ¿Dónde?
+  it: Dove?
+- Là, au-dessus de la porte de la cuisine.
+  es: Ahí, encima de la puerta de la cocina.
+  pron.es: … odë*sü* … pOrt …
+  it: Lì, sopra la porta della cucina.
+  pron.it: … odë*ssü* … pOrt …
 - La petite aiguille est sur le quatre.
   es: La aguja pequeña está en el cuatro.
   pron.es: … pë*tit* è*güiy* … katr(ë)
   it: La lancetta piccola è sul quattro.
   pron.it: … pë*tit* è*güiy* … katr(ë)
-- Et la grande ?
-  es: ¿Y la grande?
-  it: E quella grande?
-- Sur le douze.
-  es: En el doce.
-  pron.es: … du‣z
-  it: Sul dodici.
-  pron.it: … du‣z
+- Et la grande aiguille ?
+  es: ¿Y la aguja grande?
+  it: E la lancetta grande?
+- Sur le douze, tout en haut.
+  es: En el doce, arriba del todo.
+  pron.es: … du‣z … o
+  it: Sul dodici, in cima.
+  pron.it: … du‣z … o
 - Alors il est...
   es: Entonces son las...
   it: Allora sono le...
 - Quatre heures !
   es: ¡Las cuatro!
   it: Le quattro!
-- Bravo. Et à quatre heures, qu'est-ce qu'on fait ?
-  es: Muy bien. ¿Y a las cuatro, qué hacemos?
-  it: Bravo. E alle quattro, che cosa facciamo?
-- On mange le goûter !
-  es: ¡Merendamos!
-  pron.es: … gu*te*
-  it: Mangiamo la merenda!
-  pron.it: … gu*te*
+- Bravo. Et à quatre heures, qu'est-ce qu'on fait tous les jours ?
+  es: Muy bien. ¿Y a las cuatro, qué hacemos todos los días?
+  it: Bravo. E alle quattro, che cosa facciamo tutti i giorni?
+- On mange le goûter dans la cuisine !
+  es: ¡Merendamos en la cocina!
+  pron.es: … gu*te* …
+  it: Mangiamo la merenda in cucina!
+  pron.it: … gu*te* …
+- Et qu'est-ce que tu veux pour le goûter ?
+  es: ¿Y qué quieres para merendar?
+  it: E che cosa vuoi per la merenda?
+- Un pain au chocolat, comme d'habitude !
+  es: ¡Un pan con chocolate, como siempre!
+  pron.es: … shoko*la* … dabi*tüd*
+  it: Un pain au chocolat, come al solito!
+  pron.it: … scioko*la* … dabi*tüd*
 - Tu vois ? Tu sais lire l'heure.
   es: ¿Lo ves? Sabes leer la hora.
   pron.es: … li‣r …
@@ -1947,18 +1989,16 @@ title.it: Da quanto tempo?
 voices: f m f m f m f m f m f m f m f
 
 dialogue:
-- Vous attendez depuis longtemps ?
-  es: ¿Lleva mucho rato esperando?
-  pron.es: … loⁿ*taⁿ*
-  it: Lei aspetta da molto?
-  pron.it: … loⁿ*taⁿ*
-- Depuis une heure.
-  es: Desde hace una hora.
-  it: Da un'ora.
-- Une heure ! Moi, j'attends depuis vingt minutes. Vous êtes malade ?
-  es: ¡Una hora! Yo llevo veinte minutos esperando. ¿Está usted enfermo?
+- Vous attendez depuis longtemps ici ?
+  es: ¿Lleva mucho rato esperando aquí?
+  it: Lei aspetta da molto qui?
+- Depuis une heure, oui.
+  es: Desde hace una hora, sí.
+  it: Da un'ora, sì.
+- Une heure ! Vous êtes malade ?
+  es: ¡Una hora! ¿Está usted enfermo?
   pron.es: … ma*lad*
-  it: Un'ora! Io aspetto da venti minuti. Lei è malato?
+  it: Un'ora! Lei è malato?
   pron.it: … ma*lad*
 - J'ai mal à la gorge depuis trois jours.
   es: Me duele la garganta desde hace tres días.
@@ -1983,9 +2023,9 @@ dialogue:
   pron.es: … vë*ne* … sèrtifi*ka*
   it: Viene per un certificato?
   pron.it: … vë*ne* … sèrtifi*ka*
-- Non.
-  es: No.
-  it: No.
+- Non, pas pour ça.
+  es: No, no es por eso.
+  it: No, non per quello.
 - Pour un vaccin ?
   es: ¿Por una vacuna?
   pron.es: … vak*sèⁿ*
@@ -1994,17 +2034,17 @@ dialogue:
 - Non plus.
   es: Tampoco.
   it: Neanche.
-- Alors pourquoi vous attendez ?
-  es: Entonces, ¿por qué espera?
-  it: Allora perché aspetta?
-- J'attends le docteur.
-  es: Espero al médico.
-  it: Aspetto il medico.
-- Comme nous tous.
-  es: Como todos nosotros.
-  pron.es: … tus
-  it: Come tutti noi.
-  pron.it: … tus
+- Alors pourquoi vous attendez si longtemps ?
+  es: Entonces, ¿por qué espera tanto?
+  it: Allora perché aspetta così a lungo?
+- J'attends le docteur, il va arriver.
+  es: Espero al médico, ya viene.
+  pron.es: … ari*ve*
+  it: Aspetto il medico, sta per arrivare.
+  pron.it: … ari*ve*
+- Comme nous tous, ici.
+  es: Como todos nosotros, aquí.
+  it: Come tutti noi, qui.
 - Pour déjeuner. C'est mon mari.
   es: Para almorzar. Es mi marido.
   pron.es: … dežø*ne* … ma*ri*
@@ -2091,7 +2131,7 @@ title: Je n'ai rien compris
 title.es: No he entendido nada
 title.it: Non ho capito niente
 
-voices: m f m f m f m f m
+voices: m f m f m f m f m f m
 
 dialogue:
 - Oui, madame ?
@@ -2102,34 +2142,42 @@ dialogue:
   pron.es: … alerë*tu‣r* … ruaⁿ …
   it: Un biglietto di andata e ritorno per Rouen, per favore.
   pron.it: … alerë*tu‣r* … ruaⁿ …
+- Pour quand, madame ?
+  es: ¿Para cuándo, señora?
+  it: Per quando, signora?
+- Pour demain matin. Et le prix, c'est combien ?
+  es: Para mañana por la mañana. ¿Cuál es el precio?
+  pron.es: … pri … koⁿ*byèⁿ*
+  it: Per domani mattina. E il prezzo, quanto costa?
+  pron.it: … pri … koⁿ*byèⁿ*
 - Vingt-cinq euros, voie deux, dix heures.
   es: Veinticinco euros, andén dos, a las diez.
   pron.es: … ø*ro* vua …
   it: Venticinque euro, binario due, alle dieci.
   pron.it: … ø*ro* vua …
-- Pardon, je n'ai rien compris. Vous pouvez répéter plus lentement ?
-  es: Perdone, no he entendido nada. ¿Puede repetir más despacio?
-  pron.es: … repe*te* … laⁿt*maⁿ*
-  it: Scusi, non ho capito niente. Può ripetere più lentamente?
-  pron.it: … repe*te* … laⁿt*maⁿ*
+- Pardon, je n'ai rien compris. Vous pouvez répéter plus lentement s'il vous plaît ?
+  es: Perdone, no he entendido nada. ¿Puede repetir más despacio, por favor?
+  pron.es: … repe*te* … laⁿt*maⁿ* …
+  it: Scusi, non ho capito niente. Può ripetere più lentamente, per favore?
+  pron.it: … repe*te* … laⁿt*maⁿ* …
 - Vingt-cinq, voie deux, dix heures.
   es: Veinticinco, andén dos, a las diez.
   it: Venticinque, binario due, alle dieci.
-- Je suis désolée, je suis espagnole.
-  es: Lo siento, soy española.
-  pron.es: … dezo*le* …
-  it: Mi dispiace, sono spagnola.
-  pron.it: … dezo*le* …
-- Espagnole ? Moi aussi ! Je suis de Valence.
-  es: ¿Española? ¡Yo también! Soy de Valencia.
-  pron.es: … va*laⁿs*
-  it: Spagnola? Anch'io! Sono di Valencia.
-  pron.it: … va*laⁿs*
-- Alors pourquoi vous parlez si vite ?
-  es: Entonces, ¿por qué habla tan deprisa?
-  pron.es: … par*le* … vit
+- Je suis désolée, je suis espagnole, vous savez.
+  es: Lo siento, soy española, ¿sabe?
+  pron.es: … dezo*le* … èspa*ñOl* …
+  it: Mi dispiace, sono spagnola, sa?
+  pron.it: … dezo*le* … èspa*gnOl* …
+- Espagnole ? Moi aussi ! Je suis de Valence, en Espagne.
+  es: ¿Española? ¡Yo también! Soy de Valencia, en España.
+  pron.es: … va*laⁿs* … ès*pañ*
+  it: Spagnola? Anch'io! Sono di Valencia, in Spagna.
+  pron.it: … va*laⁿs* … ès*pagn*
+- Alors pourquoi vous parlez si vite comme ça ?
+  es: Entonces, ¿por qué habla tan deprisa así?
+  pron.es: … par*le* … vit …
   it: Allora perché parla così in fretta?
-  pron.it: … par*le* … vit
+  pron.it: … par*le* … vit …
 - Parce que je suis parisien depuis vingt ans.
   es: Porque soy parisino desde hace veinte años.
   pron.es: … pari*zyèⁿ* …
