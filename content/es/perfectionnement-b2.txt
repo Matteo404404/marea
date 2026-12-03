@@ -1543,9 +1543,9 @@ dialogue:
 - ¿Acogedor? Es muy pequeño, ¿no?
   en: Cosy? It's very small, isn't it?
   it: Accogliente? È molto piccolo, vero?
-- No es pequeño, sino práctico. Cada metro cuenta.
-  en: It's not small, it's practical. Every metre counts.
-  it: Non è piccolo, ma pratico. Ogni metro conta.
+- No es pequeño, sino práctico. Cada metro cuenta, y es suficiente para dos.
+  en: It's not small, it's practical. Every metre counts, and it is enough for two.
+  it: Non è piccolo, ma pratico. Ogni metro conta, ed è sufficiente per due.
 - Bueno. ¿Y hay mucha luz? Aquí está todo un poco oscuro.
   en: Well. And is there a lot of light? It's all a bit dark in here.
   it: Bene. E c'è molta luce? Qui è tutto un po' scuro.
@@ -1555,15 +1555,15 @@ dialogue:
 - Ya veo. ¿Y las paredes? Están un poco feas.
   en: I see. And the walls? They're a bit ugly.
   it: Ho capito. E le pareti? Sono un po' brutte.
-- Es un piso para reformar: no hace falta arreglar nada, sino empezar de cero.
-  en: It's a flat to renovate: there's no need to repair anything, but to start again from scratch.
-  it: È un appartamento da ristrutturare: non c'è bisogno di aggiustare niente, ma di ricominciare da zero.
+- Es un piso para reformar: no hace falta arreglar nada, sino empezar de cero. Pinten las paredes del color que quieran, y notarán un cambio enorme.
+  en: It's a flat to renovate: there's no need to repair anything, but to start again from scratch. Paint the walls whatever colour you like, and you'll notice a huge difference.
+  it: È un appartamento da ristrutturare: non c'è bisogno di aggiustare niente, ma di ricominciare da zero. Dipingete le pareti del colore che volete, e noterete una differenza enorme.
 - Nuestro presupuesto es muy justo. No podemos gastar mucho.
   en: Our budget is very tight. We can't spend much.
   it: Il nostro bilancio è molto ristretto. Non possiamo spendere molto.
-- Tranquilos. Con lo que pueden pagar, no hay muchos pisos así.
-  en: Don't worry. With what you can pay, there aren't many flats like this.
-  it: Stiano tranquilli. Con quello che possono pagare, non ce ne sono molti così.
+- Tranquilos. Con lo que pueden pagar, no hay muchos pisos así. Y no van a encontrar otro lugar igual.
+  en: Don't worry. With what you can pay, there aren't many flats like this. And you won't find another place like it.
+  it: Stiano tranquilli. Con quello che possono pagare, non ce ne sono molti così. E non troveranno un altro posto uguale.
 - ¿Y el ruido? Se oye mucho desde la calle.
   en: And the noise? You can hear a lot from the street.
   it: E il rumore? Si sente molto dalla strada.
@@ -1573,9 +1573,9 @@ dialogue:
 - ¿Y cuántas habitaciones tiene?
   en: And how many bedrooms does it have?
   it: E quante camere ha?
-- No tiene habitaciones, sino un espacio muy versátil. Aquí cabe todo lo que no usan.
-  en: It doesn't have bedrooms, but a very versatile space. Everything you don't use fits in here.
-  it: Non ha camere, ma uno spazio molto versatile. Qui ci sta tutto quello che non usano.
+- No tiene habitaciones, sino un espacio muy versátil. Aquí cabe todo lo que no usan. Con un buen armario, el rincón puede ser un cuarto.
+  en: It doesn't have bedrooms, but a very versatile space. Everything you don't use fits in here. With a good wardrobe, that corner could be a room.
+  it: Non ha camere, ma uno spazio molto versatile. Qui ci sta tutto quello che non usano. Con un buon armadio, quell'angolo può diventare una stanza.
 - ¿Y dónde dormimos?
   en: And where do we sleep?
   it: E dove dormiamo?
@@ -1588,9 +1588,9 @@ dialogue:
 - No es estrecha, sino compacta. Todo lo que necesitan está a un paso.
   en: It's not narrow, it's compact. Everything you need is one step away.
   it: Non è stretta, ma compatta. Tutto ciò di cui hanno bisogno è a un passo.
-- Bueno, la verdad es que nos encanta. Nos lo quedamos.
-  en: Well, the truth is we love it. We'll take it.
-  it: Beh, la verità è che ci piace moltissimo. La prendiamo.
+- Bueno, la verdad es que nos encanta. Nos lo quedamos. Seguro que es la decisión correcta.
+  en: Well, the truth is we love it. We'll take it. I'm sure it's the right decision.
+  it: Beh, la verità è che ci piace moltissimo. La prendiamo. Di sicuro è la decisione giusta.
 - Me alegro, porque es lo único que pueden pagar. Es un trastero.
   en: I'm glad, because it's the only thing you can afford. It's a storage room.
   it: Mi fa piacere, perché è l'unica cosa che possono pagare. È un ripostiglio.
@@ -1602,12 +1602,13 @@ notes.en:
 4. farola (line 5): a street lamp, the post with a lamp on the top. Example: La farola de la esquina se ha fundido, "the street lamp on the corner has gone out".
 5. sino empezar (line 7): no hace falta plus an infinitive is "you do not need to", and sino then gives what is needed instead. Example: No hace falta reservar, sino llegar pronto, "you do not need to book, but to arrive early".
 6. para reformar (line 7): a flat for renovating; reformar means to renovate, and para plus the infinitive says what the flat is for. Example: Una casa para reformar, "a house to be done up".
-7. no solo ... sino también (line 11): the correlative pair for "not only ... but also". Example: No solo habla bien inglés, sino también francés, "he speaks not only good English but also French".
-8. versátil (line 13): versatile, able to be used for many purposes. Example: Un mueble versátil sirve de mesa y de estantería, "a versatile piece of furniture works as a table and a shelf".
-9. Aquí cabe todo (line 13): caber means to fit, and the thing that fits is the subject. Example: En la maleta no cabe nada más, "nothing more fits in the suitcase".
-10. nos encanta (line 18): encantar works like gustar, so the thing liked is the subject and the person is the object pronoun. Example: Me encanta este barrio, "I love this neighbourhood".
-11. Me alegro, porque (line 19): alegrarse means to be glad; me alegro followed by a reason with porque, "I'm glad because". Example: Me alegro de que hayas venido, "I'm glad you came".
-12. trastero (line 19): a storage room, often a small one in a block of flats, where people keep things they do not use every day. Example: Guardo las bicis en el trastero, "I keep the bikes in the storage room".
+7. Pinten las paredes (line 7): to two or more people the command takes the plural, as in Pasen (line 1). Ustedes is the plural of usted, and to one person it would be pinte. Example: Siéntense, por favor, "sit down, please" (to two people).
+8. no solo ... sino también (line 11): the correlative pair for "not only ... but also". Example: No solo habla bien inglés, sino también francés, "he speaks not only good English but also French".
+9. versátil (line 13): versatile, able to be used for many purposes. Example: Un mueble versátil sirve de mesa y de estantería, "a versatile piece of furniture works as a table and a shelf".
+10. Aquí cabe todo (line 13): caber means to fit, and the thing that fits is the subject. Example: En la maleta no cabe nada más, "nothing more fits in the suitcase".
+11. nos encanta (line 18): encantar works like gustar, so the thing liked is the subject and the person is the object pronoun. Example: Me encanta este barrio, "I love this neighbourhood".
+12. Me alegro, porque (line 19): alegrarse means to be glad; me alegro followed by a reason with porque, "I'm glad because". Example: Me alegro de que hayas venido, "I'm glad you came".
+13. trastero (line 19): a storage room, often a small one in a block of flats, where people keep things they do not use every day. Example: Guardo las bicis en el trastero, "I keep the bikes in the storage room".
 
 notes.it:
 1. acogedor (riga 1): accogliente, caldo, ospitale. Negli annunci immobiliari spagnoli la parola è un eufemismo comune e può nascondere una casa piccola; in un annuncio italiano l'aggettivo «accogliente» può fare lo stesso effetto. Per questo nella riga 2 la coppia chiede. Esempio: Es un hotel muy acogedor, «è un albergo molto accogliente».
@@ -1616,12 +1617,13 @@ notes.it:
 4. farola (riga 5): il lampione, il palo con la lampada in cima. Esempio: La farola de la esquina se ha fundido, «il lampione all'angolo si è fulminato».
 5. sino empezar (riga 7): no hace falta più infinito vuol dire «non c'è bisogno di», e sino introduce ciò che serve al suo posto. In italiano non serve più infinito, e bensì o ma introduce il resto. Esempio: No hace falta reservar, sino llegar pronto, «non serve prenotare, ma arrivare presto».
 6. para reformar (riga 7): un appartamento da ristrutturare; reformar vuol dire ristrutturare, e para più infinito dice a che cosa serve la casa. In italiano lo stesso schema è da più infinito. Esempio: Una casa para reformar, «una casa da ristrutturare».
-7. no solo ... sino también (riga 11): la coppia correlativa per «non solo ... ma anche». In italiano la costruzione è la stessa: non solo ... ma anche. Esempio: No solo habla bien inglés, sino también francés, «non solo parla bene l'inglese, ma anche il francese».
-8. versátil (riga 13): versatile, adatto a molti usi. È la stessa parola in italiano. Esempio: Un mueble versátil sirve de mesa y de estantería, «un mobile versatile fa da tavolo e da scaffale».
-9. Aquí cabe todo (riga 13): caber vuol dire entrare, stare dentro, e la cosa che entra è il soggetto. In italiano si dice starci o entrare, con la cosa come soggetto. Esempio: En la maleta no cabe nada más, «nella valigia non ci sta più niente».
-10. nos encanta (riga 18): encantar funziona come gustar: la cosa piaciuta è il soggetto, e la persona è il pronome. In italiano piacere funziona nello stesso modo: mi piace il quartiere. Esempio: Me encanta este barrio, «mi piace moltissimo questo quartiere».
-11. Me alegro, porque (riga 19): alegrarse vuol dire rallegrarsi; me alegro seguito da un motivo con porque, «mi fa piacere, perché». In italiano «mi fa piacere» è il modo più vicino. Esempio: Me alegro de que hayas venido, «mi fa piacere che tu sia venuto».
-12. trastero (riga 19): un ripostiglio, spesso piccolo, in un condominio, dove si tengono le cose che non si usano ogni giorno. Esempio: Guardo las bicis en el trastero, «tengo le bici nel ripostiglio».
+7. Pinten las paredes (riga 7): a due o più persone il comando va al plurale, come in Pasen (riga 1). Ustedes è il plurale di usted, e con una persona sarebbe pinte. Esempio: Siéntense, por favor, «si accomodino, per favore» (a due persone).
+8. no solo ... sino también (riga 11): la coppia correlativa per «non solo ... ma anche». In italiano la costruzione è la stessa: non solo ... ma anche. Esempio: No solo habla bien inglés, sino también francés, «non solo parla bene l'inglese, ma anche il francese».
+9. versátil (riga 13): versatile, adatto a molti usi. È la stessa parola in italiano. Esempio: Un mueble versátil sirve de mesa y de estantería, «un mobile versatile fa da tavolo e da scaffale».
+10. Aquí cabe todo (riga 13): caber vuol dire entrare, stare dentro, e la cosa che entra è il soggetto. In italiano si dice starci o entrare, con la cosa come soggetto. Esempio: En la maleta no cabe nada más, «nella valigia non ci sta più niente».
+11. nos encanta (riga 18): encantar funziona come gustar: la cosa piaciuta è il soggetto, e la persona è il pronome. In italiano piacere funziona nello stesso modo: mi piace il quartiere. Esempio: Me encanta este barrio, «mi piace moltissimo questo quartiere».
+12. Me alegro, porque (riga 19): alegrarse vuol dire rallegrarsi; me alegro seguito da un motivo con porque, «mi fa piacere, perché». In italiano «mi fa piacere» è il modo più vicino. Esempio: Me alegro de que hayas venido, «mi fa piacere che tu sia venuto».
+13. trastero (riga 19): un ripostiglio, spesso piccolo, in un condominio, dove si tengono le cose che non si usano ogni giorno. Esempio: Guardo las bicis en el trastero, «tengo le bici nel ripostiglio».
 
 ex1:
 - No es un coche caro, sino uno práctico.
@@ -2619,9 +2621,9 @@ dialogue:
 - Seguimos con los deportes: el partido más emocionante de la jornada se decidió en el descuento.
   en: We move on to sport: the most exciting match of the day was decided in stoppage time.
   it: Passiamo allo sport: la partita più emozionante della giornata si è decisa nel recupero.
-- El equipo local perdía por un gol, pero en el descuento marcó dos, y el estadio estalló.
-  en: The home side were a goal down, but in stoppage time they scored twice, and the stadium erupted.
-  it: La squadra di casa perdeva per un gol, ma nel recupero ne ha segnati due, e lo stadio è esploso.
+- El equipo local perdía por un gol, pero en el descuento marcó dos, y el estadio estalló. Incluso los niños salieron a la calle a celebrarlo.
+  en: The home side were a goal down, but in stoppage time they scored twice, and the stadium erupted. Even the children ran out into the street to celebrate it.
+  it: La squadra di casa perdeva per un gol, ma nel recupero ne ha segnati due, e lo stadio è esploso. Perfino i bambini sono usciti in strada a festeggiare.
 - El entrenador visitante no tira la toalla: dice que el equipo está en la recta final de la temporada y que aún puede ganar la liga.
   en: The visiting coach does not give up: he says the team is in the final stretch of the season and can still win the league.
   it: L'allenatore ospite non si arrende: dice che la squadra è nel rettilineo finale della stagione e che può ancora vincere il campionato.
@@ -2643,12 +2645,12 @@ dialogue:
 - En un pueblo de Soria, inaugurada una exposición de cerámica hecha por los vecinos.
   en: In a village in Soria, an exhibition of pottery made by the villagers is opened.
   it: In un paese della provincia di Soria, inaugurata una mostra di ceramica realizzata dagli abitanti.
-- Y el tiempo: una borrasca del Atlántico llega esta noche al noroeste, con chubascos y viento fuerte.
-  en: And the weather: an Atlantic low reaches the north-west tonight, with showers and strong wind.
-  it: E il tempo: una perturbazione atlantica arriva stanotte al nord-ovest, con acquazzoni e vento forte.
-- La cota de nieve bajará hasta los mil doscientos metros en el norte.
-  en: The snow line will fall to 1,200 metres in the north.
-  it: La quota neve scenderà fino a milleduecento metri nel nord.
+- Y el tiempo: una borrasca del Atlántico llega esta noche al noroeste, con chubascos y viento fuerte. En la costa, el mar estará agitado.
+  en: And the weather: an Atlantic low reaches the north-west tonight, with showers and strong wind. On the coast the sea will be rough.
+  it: E il tempo: una perturbazione atlantica arriva stanotte al nord-ovest, con acquazzoni e vento forte. Sulla costa il mare sarà agitato.
+- La cota de nieve bajará hasta los mil doscientos metros en el norte. Entre el viento y la nieve, la carretera será peligrosa.
+  en: The snow line will fall to 1,200 metres in the north. Between the wind and the snow, the road will be dangerous.
+  it: La quota neve scenderà fino a milleduecento metri nel nord. Tra vento e neve, la strada sarà pericolosa.
 - En el sur, en cambio, el sol aguanta un día más.
   en: In the south, by contrast, the sunshine holds out one more day.
   it: Al sud, invece, il sole resiste ancora un giorno.
@@ -3469,33 +3471,33 @@ dialogue:
 - Bienvenido al bar español: lo primero es saber que aquí no se espera a nadie.
   en: Welcome to the Spanish bar. The first thing to know is that here nobody waits for anybody.
   it: Benvenuto al bar spagnolo: la prima cosa da sapere è che qui non si aspetta nessuno.
-- Entras, te acercas a la barra y pides, aunque haya gente delante.
-  en: You walk in, go up to the bar and order, even if there are people in front of you.
-  it: Entri, ti avvicini al banco e ordini, anche se c'è gente davanti.
-- Si hay sitio en la barra, nunca te sientes en una mesa, porque en la barra se está mucho mejor.
-  en: If there is room at the bar, never sit down at a table, because it is much better at the bar.
-  it: Se c'è posto al banco, non ti siedi mai a un tavolo, perché al banco si sta molto meglio.
+- Entras, te acercas a la barra y pides, aunque haya gente delante. Nadie hace cola, así que no hace falta pedir permiso.
+  en: You walk in, go up to the bar and order, even if there are people in front of you. Nobody makes a queue, so you don't need to ask permission.
+  it: Entri, ti avvicini al banco e ordini, anche se c'è gente davanti. Nessuno fa la fila, quindi non serve chiedere il permesso.
+- Si hay sitio en la barra, nunca te sientes en una mesa, porque en la barra se está mucho mejor. Allí se habla con el camarero y se oye todo el partido.
+  en: If there is room at the bar, never sit down at a table, because it is much better at the bar. There you can talk to the waiter and hear the whole match.
+  it: Se c'è posto al banco, non ti siedi mai a un tavolo, perché al banco si sta molto meglio. Lì si parla con il cameriere e si sente tutta la partita.
 - Llamas al camarero con un ¡Oiga! o con un ¡Perdona!, y nunca con la mano.
   en: You call the waiter with a "Oiga" or a "Perdona", and never with your hand.
   it: Chiami il cameriere con un «Oiga!» (Senta!) o con un «Perdona!» (Scusa!), e mai con la mano.
-- Pides una caña, que es una cerveza de barril en un vaso pequeño.
-  en: You order a caña, which is a draught beer in a small glass.
-  it: Ordini una caña, che è una birra alla spina in un bicchiere piccolo.
-- Comer de pie es lo normal, y sentarse, para los turistas.
-  en: Eating standing up is normal, and sitting down is for the tourists.
-  it: Mangiare in piedi è la norma, e sedersi è per i turisti.
+- Pides una caña, que es una cerveza de barril en un vaso pequeño. Sabe mejor sin prisas y sin mesa.
+  en: You order a caña, which is a draught beer in a small glass. It tastes best with no hurry and no table.
+  it: Ordini una caña, che è una birra alla spina in un bicchiere piccolo. Sa meglio senza fretta e senza tavolo.
+- Comer de pie es lo normal, y sentarse, para los turistas. A nadie le importa si apoyas el codo en la barra.
+  en: Eating standing up is normal, and sitting down is for the tourists. Nobody minds (literally: it matters to nobody) if you rest your elbow on the bar.
+  it: Mangiare in piedi è la norma, e sedersi è per i turisti. A nessuno importa se appoggi il gomito sul banco.
 - Hablas alto, lo bastante para que toda la barra se entere de tu opinión sobre el fútbol.
   en: You speak loudly enough for the whole bar to hear your opinion on football.
   it: Parli forte, abbastanza perché tutto il banco venga a sapere la tua opinione sul calcio.
 - El hablar bajo se considera cosa de extranjeros.
   en: Speaking quietly is considered a foreign habit.
   it: Parlare piano si considera una cosa da stranieri.
-- Si te toca pagar, discute la cuenta, que es un deporte nacional.
-  en: When it is your turn to pay, argue about the bill: it is a national sport.
-  it: Se tocca a te pagare, discuti il conto: è uno sport nazionale.
-- Nunca te vayas antes de la penúltima.
-  en: Never leave before the penultimate round.
-  it: Non andartene mai prima della penultima.
+- Si te toca pagar, discute la cuenta, que es un deporte nacional. Pero el que pierde la discusión paga la ronda.
+  en: When it is your turn to pay, argue about the bill: it is a national sport. But whoever loses the argument pays the round.
+  it: Se tocca a te pagare, discuti il conto: è uno sport nazionale. Ma chi perde la discussione paga il giro.
+- Nunca te vayas antes de la penúltima. Ni siquiera si tienes que madrugar.
+  en: Never leave before the penultimate round. Not even if you have to get up early.
+  it: Non andartene mai prima della penultima. Nemmeno se devi alzarti presto.
 - En la puerta pone No aparcar, y siempre hay una moto delante.
   en: The sign on the door says No parking, and there is always a motorbike in front of it.
   it: Sulla porta c'è scritto «No aparcar», e davanti c'è sempre una moto.
@@ -3872,9 +3874,9 @@ dialogue:
 - Pasa, pasa, Tom, que el cocido se enfría.
   en: Come in, come in, Tom. The stew is going cold.
   it: Entra, entra, Tom, che il cocido si raffredda.
-- Muchas gracias, señora. Qué piso tan bonito tiene usted.
-  en: Thank you very much, madam. What a lovely flat you have.
-  it: Grazie mille, signora. Che bell'appartamento ha Lei.
+- Muchas gracias, señora. Qué piso tan bonito tiene usted. Me alegro de por fin conocer su casa.
+  en: Thank you very much, madam. What a lovely flat you have. I'm so glad to finally see your home (literally: to finally get to know your house).
+  it: Grazie mille, signora. Che bell'appartamento ha Lei. Sono contento di conoscere finalmente la Sua casa.
 - Ay, no me hables de usted, que me haces sentir una abuela. Tutéame, Tom.
   en: Oh, don't use usted with me, it makes me feel like somebody's grandmother. Use tú, Tom.
   it: Ah, non darmi del Lei, che mi fai sentire una nonna. Dammi del tu, Tom.
@@ -3884,15 +3886,15 @@ dialogue:
 - Déjalo, Tom, que la mesa ya está puesta. Siéntate, que estás en tu casa.
   en: Leave it, Tom, the table is already laid. Sit down, make yourself at home.
   it: Lascia stare, Tom, che la tavola è già apparecchiata. Siediti, che sei a casa tua.
-- Gracias, señor. Soy muy contento de estar aquí con su familia.
-  en: Thank you, sir. I am very happy to be here with your family.
-  it: Grazie, signore. Sono molto contento di essere qui con la Sua famiglia.
+- Gracias, señor. Soy muy contento de estar aquí con su familia. Y huele de maravilla desde la escalera.
+  en: Thank you, sir. I am very happy to be here with your family. And it smells wonderful from the stairs.
+  it: Grazie, signore. Sono molto contento di essere qui con la Sua famiglia. E si sente un profumo meraviglioso già dalle scale.
 - Estás contento, Tom, no eres contento: con estar, que es como uno se siente hoy. Y no me digas señor, que parece que has venido a leer el contador de la luz.
   en: You're happy, Tom, not happy in the other way: estar is for how you feel today. And don't call me sir, you'd think you had come to read the electricity meter.
   it: Stai contento, Tom, non sei contento: con estar, che è come ci si sente oggi. E non mi dire signore, che sembra che tu sia venuto a leggere il contatore della luce.
-- Perdone. Estoy muy contento, y el cocido está buenísimo.
-  en: Sorry. I am very happy, and the stew is delicious.
-  it: Scusi. Sono molto contento, e il cocido è buonissimo.
+- Perdone. Estoy muy contento, y el cocido está buenísimo. No tenía ni idea de que un cocido pudiera estar tan bueno.
+  en: Sorry. I am very happy, and the stew is delicious. I had no idea a stew could be this good.
+  it: Scusi. Sono molto contento, e il cocido è buonissimo. Non avevo idea che un cocido potesse essere così buono.
 - Ya le ha salido otra vez el usted, Ramón. Llevamos media hora así.
   en: He's gone back to usted again, Ramón. We've been at it for half an hour.
   it: Ti è scappato di nuovo il Lei, Ramón. È mezz'ora che andiamo avanti così.
@@ -3911,18 +3913,18 @@ dialogue:
 - Así me gusta. No te preocupes por el tú, que a Ramón le costó dos años.
   en: That's more like it. Don't worry about the tú, it took Ramón two years.
   it: Così mi piace. Non ti preoccupare del tu, che a Ramón ci sono voluti due anni.
-- A mí me costó más. Mi suegro me trataba de usted hasta la boda.
-  en: It took me longer. My father-in-law kept to usted with me until the wedding.
-  it: A me è costato di più. Mio suocero mi dava del Lei fino al matrimonio.
+- A mí me costó más. Mi suegro me trataba de usted hasta la boda. Y después de la boda aún tardé en atreverme a tutearle.
+  en: It took me longer. My father-in-law kept to usted with me until the wedding. Even after the wedding it took me a while to dare to use tú with him (literally: to dare to tú him).
+  it: A me è costato di più. Mio suocero mi dava del Lei fino al matrimonio. Anche dopo il matrimonio ci ho messo un po' a trovare il coraggio di dargli del tu.
 - Pues lo intento, pero el usted me sale solo, de tantas clases.
   en: I'm trying, but the usted comes out on its own after all these lessons.
   it: Ci provo, ma il Lei mi esce da solo, dopo tutte queste lezioni.
 - Pues el usted se te escapa, pero lo de estar ya no. Eso es progreso.
   en: Well, the usted slips out now and then, but estar doesn't any more. That's progress.
   it: Il Lei ti scappa ogni tanto, ma con estar non sbagli più. Questo è progresso.
-- Aquí tienes el café, con leche. El azúcar lo tiene Ramón.
-  en: Here's your coffee, with milk. Ramón has the sugar.
-  it: Ecco il caffè, con il latte. Lo zucchero ce l'ha Ramón.
+- Aquí tienes el café, con leche. El azúcar lo tiene Ramón. Ten cuidado, que está muy caliente.
+  en: Here's your coffee, with milk. Ramón has the sugar. Mind, it's very hot.
+  it: Ecco il caffè, con il latte. Lo zucchero ce l'ha Ramón. Attento, è molto caldo.
 - Gracias, Carmen. Ramón, ¿me pasa... ¿me pasas el azúcar?
   en: Thanks, Carmen. Ramón, could you... can you pass me the sugar?
   it: Grazie, Carmen. Ramón, mi passa... mi passi lo zucchero?
@@ -4000,27 +4002,27 @@ title.it: Le Canarie
 
 voices: m m m m m m m m m m m m m m m m m
 dialogue:
-- Canarias es un archipiélago del océano Atlántico, frente a la costa de África.
-  en: The Canary Islands are an archipelago in the Atlantic Ocean, off the coast of Africa.
-  it: Le Canarie sono un arcipelago dell'oceano Atlantico, di fronte alla costa dell'Africa.
+- Canarias es un archipiélago del océano Atlántico, frente a la costa de África. Para muchos es el lugar ideal para pasar el invierno.
+  en: The Canary Islands are an archipelago in the Atlantic Ocean, off the coast of Africa. For many people it is the ideal place to spend the winter.
+  it: Le Canarie sono un arcipelago dell'oceano Atlantico, di fronte alla costa dell'Africa. Per molti sono il posto ideale dove passare l'inverno.
 - Las principales son Tenerife, Gran Canaria, Lanzarote, Fuerteventura, La Palma, La Gomera y El Hierro.
   en: The main ones are Tenerife, Gran Canaria, Lanzarote, Fuerteventura, La Palma, La Gomera and El Hierro.
   it: Le principali sono Tenerife, Gran Canaria, Lanzarote, Fuerteventura, La Palma, La Gomera ed El Hierro.
 - Tiene dos capitales: Santa Cruz de Tenerife y Las Palmas de Gran Canaria.
   en: It has two capitals, Santa Cruz de Tenerife and Las Palmas de Gran Canaria.
   it: Ha due capoluoghi: Santa Cruz de Tenerife e Las Palmas de Gran Canaria.
-- El paisaje es volcánico, y el Teide, en Tenerife, es la montaña más alta de España.
-  en: The landscape is volcanic, and the Teide, on Tenerife, is the highest mountain in Spain.
-  it: Il paesaggio è vulcanico, e il Teide, a Tenerife, è la montagna più alta della Spagna.
-- En 2021 el volcán de La Palma entró en erupción durante casi tres meses, y destruyó casas y cultivos.
-  en: In 2021 the volcano on La Palma erupted for almost three months, and destroyed houses and crops.
-  it: Nel 2021 il vulcano di La Palma è entrato in eruzione per quasi tre mesi, e ha distrutto case e coltivazioni.
+- El paisaje es volcánico, y el Teide, en Tenerife, es la montaña más alta de España. Desde arriba se ven las nubes bajo los pies, y el aire es fresco.
+  en: The landscape is volcanic, and the Teide, on Tenerife, is the highest mountain in Spain. From the top you can see the clouds below your feet, and the air is cool.
+  it: Il paesaggio è vulcanico, e il Teide, a Tenerife, è la montagna più alta della Spagna. Da lassù si vedono le nuvole sotto i piedi, e l'aria è fresca.
+- En 2021 el volcán de La Palma entró en erupción durante casi tres meses, y destruyó casas y cultivos. Quienes lo vivieron tienen un recuerdo muy triste.
+  en: In 2021 the volcano on La Palma erupted for almost three months, and destroyed houses and crops. Those who lived through it still have a very sad memory of it.
+  it: Nel 2021 il vulcano di La Palma è entrato in eruzione per quasi tre mesi, e ha distrutto case e coltivazioni. Chi l'ha vissuta ne conserva un ricordo molto triste.
 - Colón hizo escala en La Gomera en 1492, en su primer viaje hacia América.
   en: Columbus stopped at La Gomera in 1492, on his first voyage to America.
   it: Cristoforo Colombo fece scalo a La Gomera nel 1492, nel suo primo viaggio verso l'America.
-- En La Gomera se conserva el silbo gomero, un lenguaje silbado con el que se puede hablar a distancia.
-  en: On La Gomera the silbo gomero survives, a whistled language that can carry messages over a distance.
-  it: A La Gomera si conserva il silbo gomero, un linguaggio fischiato con cui si può parlare a distanza.
+- En La Gomera se conserva el silbo gomero, un lenguaje silbado con el que se puede hablar a distancia. Es difícil de aprender, pero los gomeros lo saben usar desde niños.
+  en: On La Gomera the silbo gomero survives, a whistled language that can carry messages over a distance. It is hard to learn, but islanders know how to use it from childhood (literally: from children).
+  it: A La Gomera si conserva il silbo gomero, un linguaggio fischiato con cui si può parlare a distanza. È difficile da imparare, ma gli abitanti lo sanno usare fin da bambini.
 - Muchos canarios emigraron a Cuba y a Venezuela a lo largo de los siglos.
   en: Many Canarians emigrated to Cuba and Venezuela over the centuries.
   it: Molti abitanti delle Canarie emigrarono a Cuba e in Venezuela nel corso dei secoli.
@@ -4039,9 +4041,9 @@ dialogue:
 - Las papas arrugadas se cuecen con poca agua y sal hasta que la piel se arruga, y se comen con mojo.
   en: Papas arrugadas are boiled in very little water with salt until the skin wrinkles, and they are eaten with mojo.
   it: Le papas arrugadas si cuociono in poca acqua salata finché la buccia si raggrinzisce, e si mangiano con il mojo.
-- El mojo es una salsa de aceite y ajo, con pimentón en el rojo y con cilantro en el verde.
-  en: Mojo is a sauce of oil and garlic, with paprika in the red one and coriander in the green.
-  it: Il mojo è una salsa di olio e aglio, con paprica nella versione rossa e coriandolo in quella verde.
+- El mojo es una salsa de aceite y ajo, con pimentón en el rojo y con cilantro en el verde. Cada casa tiene su receta, y nadie se pone de acuerdo.
+  en: Mojo is a sauce of oil and garlic, with paprika in the red one and coriander in the green. Every household has its own recipe, and nobody agrees (literally: nobody puts oneself in agreement).
+  it: Il mojo è una salsa di olio e aglio, con paprica nella versione rossa e coriandolo in quella verde. Ogni casa ha la sua ricetta, e nessuno si mette mai d'accordo.
 - El gofio es harina de cereal tostado, que se mezcla con agua, leche o caldo.
   en: Gofio is flour made from toasted cereal, which is mixed with water, milk or stock.
   it: Il gofio è farina di cereali tostati, che si mescola con acqua, latte o brodo.
@@ -4126,11 +4128,14 @@ title: La abuela de las fórmulas
 title.en: The grandmother of set phrases
 title.it: La nonna delle formule
 
-voices: m m m m m m m m m m m m m m m m m m
+voices: m m m m m m m m m m m m m m m m m m m m m m m
 dialogue:
 - La abuela tiene una frase fija para cada ocasión, y casi nunca usa sus propias palabras.
   en: Grandmother has a set phrase for every occasion, and almost never uses her own words.
   it: La nonna ha una frase fissa per ogni occasione, e quasi non usa mai parole sue.
+- Nadie en casa sabe de dónde las ha sacado, pero seguro que a ella le parecen perfectas.
+  en: Nobody at home knows where she got them from, but to her they surely seem perfect.
+  it: Nessuno in casa sa da dove le abbia prese, ma per lei di sicuro sono perfette.
 - Cuando alguien se sienta a comer, dice ¡Que aproveche!, aunque la comida todavía esté en la cocina.
   en: When someone sits down to eat, she says ¡Que aproveche!, even though the food is still in the kitchen.
   it: Quando qualcuno si siede a tavola, dice: «Buon appetito!», anche se il cibo è ancora in cucina.
@@ -4143,6 +4148,9 @@ dialogue:
 - Cuando alguien se equivoca de hora, exclama ¡Válgame Dios!
   en: When someone gets the time wrong, she exclaims ¡Válgame Dios!
   it: Quando qualcuno sbaglia l'ora, esclama: «Santo cielo!»
+- Lo dice tan fuerte que el vecino de al lado también se entera, aunque nadie le ha preguntado nada.
+  en: She says it so loudly that the neighbour next door hears too, although nobody has asked her anything.
+  it: Lo dice così forte che lo sente anche il vicino di casa, anche se nessuno le ha chiesto niente.
 - Cuando algo sale mal, suspira ¡Vaya por Dios!
   en: When something goes wrong, she sighs ¡Vaya por Dios!
   it: Quando qualcosa va storto, sospira: «Ma che sfortuna!»
@@ -4152,6 +4160,9 @@ dialogue:
 - Cuando alguien rompe un plato, dice: que en paz descanse.
   en: When someone breaks a plate, she says: que en paz descanse.
   it: Quando qualcuno rompe un piatto, dice: «riposi in pace».
+- Lo dice en voz baja, como si el plato fuera un pariente y le diera un último adiós.
+  en: She says it quietly, as if the plate were a relative, and gives it a last goodbye (lit. and says a last goodbye to it).
+  it: Lo dice a bassa voce, come se il piatto fosse un parente e gli dicesse un ultimo addio.
 - Su familia la imita a sus espaldas, y los nietos repiten sus frases con voz de abuela.
   en: Her family imitates her behind her back, and the grandchildren repeat her phrases in a grandmother's voice.
   it: La sua famiglia la imita alle sue spalle, e i nipoti ripetono le sue frasi con la voce da nonna.
@@ -4170,9 +4181,15 @@ dialogue:
 - Un día se resfría ella, y en plena comida estornuda sin parar.
   en: One day she catches a cold, and in the middle of lunch she sneezes non-stop.
   it: Un giorno lei si prende il raffreddore, e nel bel mezzo del pranzo starnutisce senza sosta.
+- Intenta aguantarse, pero el segundo llega antes de que pueda taparse la boca.
+  en: She tries to hold it in, but the second one comes before she can cover her mouth.
+  it: Cerca di trattenersi, ma il secondo arriva prima che riesca a coprirsi la bocca.
 - La familia la mira en silencio, esperando la frase de siempre.
   en: The family looks at her in silence, waiting for the usual phrase.
   it: La famiglia la guarda in silenzio, in attesa della frase di sempre.
+- Nadie se atreve a moverse ni a decir una palabra.
+  en: Nobody dares to move or to say a word.
+  it: Nessuno osa muoversi né dire una parola.
 - Pero ella no dice nada, y sigue estornudando.
   en: But she says nothing, and goes on sneezing.
   it: Ma lei non dice niente, e continua a starnutire.
@@ -4185,33 +4202,33 @@ dialogue:
 
 notes.en:
 1. frase fija (sentence 1): a set phrase, the same words each time. Example: Tiene una frase fija para despedirse, "he has a set phrase for saying goodbye".
-2. ¡Que aproveche! (sentence 2): said before a meal, and que with the subjunctive makes a wish (Foundation, lesson 90). Aproveche is the subjunctive of aprovechar. Aunque takes the subjunctive when the speaker does not state the fact as true, as with la comida todavía esté (Foundation, lesson 75). Example: ¡Que aproveche, que la sopa está buena!, "enjoy your soup, it's good!" (to a friend).
-3. ¡Que te vaya bien! (sentence 3): que with the subjunctive, for a wish to someone who is leaving. Vaya is the subjunctive of ir. Example: ¡Que te lo pases bien en Sevilla!, "enjoy yourself in Seville!" (to a friend).
-4. ¡Así sea! (sentence 4): so be it, a wish that someone answers with the subjunctive of ser. It is the same kind of wish as ojalá (Foundation, lesson 51). Example: Ojalá llegue a tiempo, "I hope he gets there on time".
-5. ¡Válgame Dios! (sentence 5): an exclamation of surprise, from the subjunctive of valer, valga, with the pronoun me joined on: válgame. Example: ¡Válgame, qué calor!, "good heavens, how hot it is!".
-6. ¡Vaya por Dios! (sentence 6): vaya comes from ir and is a frozen subjunctive. The same is true of ¡Vaya!, ¡Venga! and ¡Viva!, which each keep an old subjunctive form and no longer change. Example: ¡Vaya, qué lástima!, "oh, what a pity!".
-7. sea como sea (sentence 7): be that as it may. Sea is the subjunctive of ser, and English has the same fossils: long live the King, God save the King, be that as it may. Example: Sea como sea, lo hacemos hoy, "be that as it may, we'll do it today".
-8. que en paz descanse (sentence 8): the phrase is said for someone who has died, and in English it is may he rest in peace. Example: Que en paz descanse, "may he rest in peace".
-9. a sus espaldas (sentence 9): literally at his or her back, so behind someone's back. Example: Lo dijo a mis espaldas, "he said it behind my back".
-10. a coro (sentence 18): in chorus, all saying the same thing at once. Example: Cantaron a coro, "they sang in chorus".
-11. ¡Jesús! (sentence 18): the word the family says to someone who has just sneezed, as Foundation, lesson 90, explains.
-12. Amén (sentence 18): the word that ends a prayer, and English uses it in the same way.
-13. por una vez (sentence 18): for once, this one time. Example: Por una vez, tú tienes razón, "for once, you are right".
+2. ¡Que aproveche! (sentence 3): said before a meal, and que with the subjunctive makes a wish (Foundation, lesson 90). Aproveche is the subjunctive of aprovechar. Aunque takes the subjunctive when the speaker does not state the fact as true, as with la comida todavía esté (Foundation, lesson 75). Example: ¡Que aproveche, que la sopa está buena!, "enjoy your soup, it's good!" (to a friend).
+3. ¡Que te vaya bien! (sentence 4): que with the subjunctive, for a wish to someone who is leaving. Vaya is the subjunctive of ir. Example: ¡Que te lo pases bien en Sevilla!, "enjoy yourself in Seville!" (to a friend).
+4. ¡Así sea! (sentence 5): so be it, a wish that someone answers with the subjunctive of ser. It is the same kind of wish as ojalá (Foundation, lesson 51). Example: Ojalá llegue a tiempo, "I hope he gets there on time".
+5. ¡Válgame Dios! (sentence 6): an exclamation of surprise, from the subjunctive of valer, valga, with the pronoun me joined on: válgame. Example: ¡Válgame, qué calor!, "good heavens, how hot it is!".
+6. ¡Vaya por Dios! (sentence 8): vaya comes from ir and is a frozen subjunctive. The same is true of ¡Vaya!, ¡Venga! and ¡Viva!, which each keep an old subjunctive form and no longer change. Example: ¡Vaya, qué lástima!, "oh, what a pity!".
+7. sea como sea (sentence 9): be that as it may. Sea is the subjunctive of ser, and English has the same fossils: long live the King, God save the King, be that as it may. Example: Sea como sea, lo hacemos hoy, "be that as it may, we'll do it today".
+8. que en paz descanse (sentence 10): the phrase is said for someone who has died, and in English it is may he rest in peace. Example: Que en paz descanse, "may he rest in peace".
+9. a sus espaldas (sentence 12): literally at his or her back, so behind someone's back. Example: Lo dijo a mis espaldas, "he said it behind my back".
+10. a coro (sentence 23): in chorus, all saying the same thing at once. Example: Cantaron a coro, "they sang in chorus".
+11. ¡Jesús! (sentence 23): the word the family says to someone who has just sneezed, as Foundation, lesson 90, explains.
+12. Amén (sentence 23): the word that ends a prayer, and English uses it in the same way.
+13. por una vez (sentence 23): for once, this one time. Example: Por una vez, tú tienes razón, "for once, you are right".
 
 notes.it:
 1. frase fija (frase 1): una frase fissa, sempre le stesse parole. In italiano è frase fissa, con lo stesso senso. Esempio: Tiene una frase fija para despedirse, «ha una frase fissa per salutare».
-2. ¡Que aproveche! (frase 2): si dice prima di mangiare, e que con il congiuntivo esprime un augurio (Fondamenti, lezione 90). Aproveche è il congiuntivo di aprovechar. In italiano l'augurio è «buon appetito», senza verbo. Aunque con il congiuntivo presenta il fatto senza affermarlo come vero, come in la comida todavía esté (Fondamenti, lezione 75); in italiano anche se vuole l'indicativo per un fatto vero: «anche se il cibo è ancora in cucina». Esempio: ¡Que aproveche, que la sopa está buena!, «buon appetito, che la zuppa è buona!».
-3. ¡Que te vaya bien! (frase 3): que con il congiuntivo, per un augurio a chi parte. Vaya è il congiuntivo di ir. In italiano l'augurio ha lo stesso congiuntivo: «che ti vada bene». Esempio: ¡Que te lo pases bien en Sevilla!, «divertiti a Siviglia!».
-4. ¡Así sea! (frase 4): un augurio che si risponde con il congiuntivo di ser, sea. È dello stesso tipo di ojalá (Fondamenti, lezione 51). In italiano la formula è la stessa: «così sia». Esempio: Ojalá llegue a tiempo, «spero che arrivi in tempo».
-5. ¡Válgame Dios! (frase 5): esclamazione di sorpresa, dal congiuntivo di valer, valga, con il pronome me attaccato: válgame. In italiano si dice «santo cielo», che non ha un verbo di questo tipo. Esempio: ¡Válgame, qué calor!, «santo cielo, che caldo!».
-6. ¡Vaya por Dios! (frase 6): vaya viene da ir, ed è un congiuntivo ormai fisso. Lo stesso vale per ¡Vaya!, ¡Venga! e ¡Viva!, che conservano una vecchia forma del congiuntivo e non cambiano più. In italiano «ma che sfortuna!» è una frase intera, senza una forma del verbo da riconoscere. Esempio: ¡Vaya, qué lástima!, «ma che peccato!».
-7. sea como sea (frase 7): sia come sia. Sea è il congiuntivo di ser, e in italiano la frase è la stessa, con il congiuntivo sia. Esempio: Sea como sea, lo hacemos hoy, «sia come sia, lo facciamo oggi».
-8. que en paz descanse (frase 8): si dice per un morto. In italiano si dice «riposi in pace», e anche qui c'è il congiuntivo. Esempio: Que en paz descanse, «riposi in pace».
-9. a sus espaldas (frase 9): alla lettera «alle sue spalle», quindi dietro la schiena di qualcuno. In italiano si dice lo stesso: alle spalle. Esempio: Lo dijo a mis espaldas, «lo ha detto alle mie spalle».
-10. a coro (frase 18): in coro, tutti insieme dicono la stessa cosa. In italiano si dice in coro, con la stessa immagine. Esempio: Cantaron a coro, «cantarono in coro».
-11. ¡Jesús! (frase 18): la parola che la famiglia dice a chi ha appena starnutito, come spiega la lezione 90 dei Fondamenti. In italiano si dice «Salute!», con lo stesso uso.
-12. Amén (frase 18): la parola che chiude una preghiera. In italiano si usa nello stesso modo: amen.
-13. por una vez (frase 18): per una volta, questa volta soltanto. Esempio: Por una vez, tú tienes razón, «per una volta hai ragione tu».
+2. ¡Que aproveche! (frase 3): si dice prima di mangiare, e que con il congiuntivo esprime un augurio (Fondamenti, lezione 90). Aproveche è il congiuntivo di aprovechar. In italiano l'augurio è «buon appetito», senza verbo. Aunque con il congiuntivo presenta il fatto senza affermarlo come vero, come in la comida todavía esté (Fondamenti, lezione 75); in italiano anche se vuole l'indicativo per un fatto vero: «anche se il cibo è ancora in cucina». Esempio: ¡Que aproveche, que la sopa está buena!, «buon appetito, che la zuppa è buona!».
+3. ¡Que te vaya bien! (frase 4): que con il congiuntivo, per un augurio a chi parte. Vaya è il congiuntivo di ir. In italiano l'augurio ha lo stesso congiuntivo: «che ti vada bene». Esempio: ¡Que te lo pases bien en Sevilla!, «divertiti a Siviglia!».
+4. ¡Así sea! (frase 5): un augurio che si risponde con il congiuntivo di ser, sea. È dello stesso tipo di ojalá (Fondamenti, lezione 51). In italiano la formula è la stessa: «così sia». Esempio: Ojalá llegue a tiempo, «spero che arrivi in tempo».
+5. ¡Válgame Dios! (frase 6): esclamazione di sorpresa, dal congiuntivo di valer, valga, con il pronome me attaccato: válgame. In italiano si dice «santo cielo», che non ha un verbo di questo tipo. Esempio: ¡Válgame, qué calor!, «santo cielo, che caldo!».
+6. ¡Vaya por Dios! (frase 8): vaya viene da ir, ed è un congiuntivo ormai fisso. Lo stesso vale per ¡Vaya!, ¡Venga! e ¡Viva!, che conservano una vecchia forma del congiuntivo e non cambiano più. In italiano «ma che sfortuna!» è una frase intera, senza una forma del verbo da riconoscere. Esempio: ¡Vaya, qué lástima!, «ma che peccato!».
+7. sea como sea (frase 9): sia come sia. Sea è il congiuntivo di ser, e in italiano la frase è la stessa, con il congiuntivo sia. Esempio: Sea como sea, lo hacemos hoy, «sia come sia, lo facciamo oggi».
+8. que en paz descanse (frase 10): si dice per un morto. In italiano si dice «riposi in pace», e anche qui c'è il congiuntivo. Esempio: Que en paz descanse, «riposi in pace».
+9. a sus espaldas (frase 12): alla lettera «alle sue spalle», quindi dietro la schiena di qualcuno. In italiano si dice lo stesso: alle spalle. Esempio: Lo dijo a mis espaldas, «lo ha detto alle mie spalle».
+10. a coro (frase 23): in coro, tutti insieme dicono la stessa cosa. In italiano si dice in coro, con la stessa immagine. Esempio: Cantaron a coro, «cantarono in coro».
+11. ¡Jesús! (frase 23): la parola che la famiglia dice a chi ha appena starnutito, come spiega la lezione 90 dei Fondamenti. In italiano si dice «Salute!», con lo stesso uso.
+12. Amén (frase 23): la parola che chiude una preghiera. In italiano si usa nello stesso modo: amen.
+13. por una vez (frase 23): per una volta, questa volta soltanto. Esempio: Por una vez, tú tienes razón, «per una volta hai ragione tu».
 
 ex1:
 - Ojalá llegue el tren a tiempo.
@@ -4387,9 +4404,9 @@ dialogue:
 - Rafa, ¿llevas tú la maleta grande, o la llevo yo?
   en: Rafa, are you carrying the big case, or shall I?
   it: Rafa, porti tu la valigia grande, o la porto io?
-- La llevo yo, y tú llevas el bolso, que es más pesado.
-  en: I'll carry it, and you take the bag, which is heavier.
-  it: La porto io, e tu porti la borsa, che è più pesante.
+- La llevo yo, y tú llevas el bolso, que es más pesado. Así subimos las dos cosas al coche de una vez.
+  en: I'll carry it, and you take the bag, which is heavier. That way we get both things into the car in one go.
+  it: La porto io, e tu porti la borsa, che è più pesante. Così carichiamo tutte e due le cose in macchina in un colpo solo.
 - Siempre me llevas la contraria. El bolso no pesa nada.
   en: You always contradict me. The bag isn't heavy at all.
   it: Mi contraddici sempre. La borsa non pesa niente.
@@ -4399,12 +4416,12 @@ dialogue:
 - Sí, y me llevo bien con el recepcionista, que nos ha dado una habitación con vistas.
   en: Yes, and I get on well with the receptionist, who has given us a room with a view.
   it: Sì, e vado d'accordo con il receptionist, che ci ha dato una camera con vista.
-- Tú te llevas bien con todo el mundo. Yo, en cambio, me llevo mal con los aviones.
-  en: You get on with everybody. I, on the other hand, don't get on with planes.
-  it: Tu vai d'accordo con tutti. Io, invece, non vado d'accordo con gli aerei.
-- Tú llevas la cuenta de los días que faltan para la playa, y eso ya es una manía.
-  en: You keep count of the days until the beach, and that's becoming a habit.
-  it: Tu tieni il conto dei giorni che mancano alla spiaggia, e questa è già una fissazione.
+- Tú te llevas bien con todo el mundo. Yo, en cambio, me llevo mal con los aviones. Por eso prefiero el tren, aunque tarde el doble, para poder leer.
+  en: You get on with everybody. I, on the other hand, don't get on with planes. That's why I prefer the train, even if it takes twice as long, so that I can read.
+  it: Tu vai d'accordo con tutti. Io, invece, non vado d'accordo con gli aerei. Per questo preferisco il treno, anche se ci mette il doppio, per poter leggere.
+- Tú llevas la cuenta de los días que faltan para la playa, y eso ya es una manía. Podrías hablar de otra cosa, de vez en cuando.
+  en: You keep count of the days until the beach, and that's becoming a habit. You could talk about something else now and then (lit. from time to time).
+  it: Tu tieni il conto dei giorni che mancano alla spiaggia, e questa è già una fissazione. Potresti parlare d'altro, ogni tanto.
 - Y tú llevas siete maletas: con tanto equipaje, llevas las de perder.
   en: And you are taking seven suitcases: with so much luggage, you are bound to lose.
   it: E tu porti sette valigie: con tutto questo bagaglio, sei destinato a perdere.
@@ -4432,12 +4449,12 @@ dialogue:
 - ¿Y cuántas páginas llevas leídas del libro de la playa?
   en: And how many pages have you read of the beach book so far?
   it: E quante pagine hai letto finora del libro da spiaggia?
-- Llevo leídas cien páginas, y todavía no sé quién es el asesino.
-  en: I have read a hundred pages so far, and I still don't know who the murderer is.
-  it: Finora ne ho lette cento, e ancora non so chi è l'assassino.
-- Llevas los pantalones en esta familia, y lo sabes.
-  en: You wear the trousers in this family, and you know it.
-  it: In questa famiglia porti tu i pantaloni, e lo sai.
+- Llevo leídas cien páginas, y todavía no sé quién es el asesino. Sospecho del jardinero, pero no quiero adelantarme.
+  en: I have read a hundred pages so far, and I still don't know who the murderer is. I suspect the gardener, but I don't want to jump ahead.
+  it: Finora ne ho lette cento, e ancora non so chi è l'assassino. Sospetto il giardiniere, ma non voglio anticiparmi.
+- Llevas los pantalones en esta familia, y lo sabes. Aunque tú digas lo contrario.
+  en: You wear the trousers in this family, and you know it. Even if you say otherwise (lit. even if you say the opposite).
+  it: In questa famiglia porti tu i pantaloni, e lo sai. Anche se dici il contrario.
 - Y tú te llevas el gato al agua cada vez que me callo.
   en: And you get your way every time I keep quiet.
   it: E tu la spunti sempre, ogni volta che io taccio.
@@ -5107,7 +5124,7 @@ title: La última clase
 title.en: The last lesson
 title.it: L'ultima lezione
 
-voices: m f m f m f m m m f m f m f m f f f f f
+voices: m f m f m f m m m f m f m f m f f f f f f f
 dialogue:
 - Hoy es mi último día, Marta, así que quiero acabar con un aprobado.
   en: Today is my last day, Marta, so I want to finish with a pass.
@@ -5127,42 +5144,48 @@ dialogue:
 - Pues en el último ensayo no hacía falta que frenaras: el semáforo estaba verde.
   en: Well, on the last practice you didn't need to brake: the traffic light was green.
   it: Be', nell'ultima esercitazione non c'era bisogno che frenassi: il semaforo era verde.
-- Ese semáforo se pone en ámbar cuando menos te lo esperas.
-  en: That light goes amber when you least expect it.
-  it: Quel semaforo diventa giallo quando meno te l'aspetti.
+- Ese semáforo se pone en ámbar cuando menos te lo esperas. Debería avisar antes, pero no lo hace.
+  en: That light goes amber when you least expect it. It should give a warning, but it doesn't.
+  it: Quel semaforo diventa giallo quando meno te l'aspetti. Dovrebbe avvisare, ma non lo fa.
 - Y tú pisas el freno antes de que termine el ámbar.
   en: And you hit the brake before the amber ends.
   it: E tu premi il freno prima che finisca il giallo.
 - Tendría que habértelo dicho antes: hay que mirar el espejo antes de frenar.
   en: I should have told you before: you have to check the mirror before you brake.
   it: Avrei dovuto dirtelo prima: bisogna guardare lo specchietto prima di frenare.
-- Pues me lo dices ahora, en la última clase. Podrías haberlo dicho en febrero.
-  en: Well, you're telling me now, in the last lesson. You could have said it in February.
-  it: Be', me lo dici adesso, all'ultima lezione. Avresti potuto dirlo a febbraio.
+- Pues me lo dices ahora, en la última clase. Podrías haberlo dicho en febrero. Demasiado tarde, ¿no?
+  en: So you're telling me now, in the last lesson. You could have said it in February. Too late, isn't it?
+  it: Be', me lo dici adesso, all'ultima lezione. Avresti potuto dirlo a febbraio. Troppo tardi, no?
 - Lo dije. Y no tenías por qué mirar el velocímetro cada dos segundos.
   en: I did say it. And you didn't need to look at the speedometer every two seconds.
   it: L'ho detto. E non avevi motivo di guardare il tachimetro ogni due secondi.
-- Pues ahora no me acuerdo de nada.
-  en: Well, now I can't remember anything.
-  it: Be', adesso non mi ricordo più niente.
-- Olvida el velocímetro y mira la carretera. Debiste hacerlo desde el principio.
-  en: Forget the speedometer and look at the road. You should have done that from the start.
-  it: Dimentica il tachimetro e guarda la strada. Avresti dovuto farlo dall'inizio.
+- Pues ahora no me acuerdo de nada. Qué mala idea fue venir hoy.
+  en: Well, now I can't remember anything. What a bad idea it was to come today.
+  it: Be', adesso non mi ricordo più niente. Che brutta idea, venire oggi.
+- Olvida el velocímetro y mira la carretera. Debiste hacerlo desde el principio. Y relájate un poco, que no te juegas la vida.
+  en: Forget the speedometer and look at the road. You should have done that from the start. And relax a little: it's not a matter of life and death (lit. you are not betting your life).
+  it: Dimentica il tachimetro e guarda la strada. Avresti dovuto farlo dall'inizio. E rilassati un po', non ti stai giocando la vita.
 - Vale. ¿Y tú dónde vas a estar durante la prueba?
   en: All right. And where are you going to be during the test?
   it: Va bene. E tu dove starai durante l'esame?
-- En la acera. Lo que no puedo es estarme quieto.
-  en: On the pavement. What I can't do is keep still.
-  it: Sul marciapiede. Quello che non riesco a fare è stare fermo.
+- En la acera. Lo que no puedo es estarme quieto. Voy de un lado a otro, como si fuera yo el examinado.
+  en: On the pavement. What I can't do is keep still. I walk up and down, as if I were the one being examined.
+  it: Sul marciapiede. Quello che non riesco a fare è stare fermo. Cammino avanti e indietro, come se fossi io quello che fa l'esame.
 - Pues no me mires cuando pase por delante, que me pongo nerviosa.
   en: Then don't look at me when I drive past, it makes me nervous.
   it: Allora non guardarmi quando passerò davanti, che mi innervosisco.
 - Marta se sube al coche con el examinador, y el coche se aleja despacio.
   en: Marta gets into the car with the examiner, and the car moves off slowly.
   it: Marta sale in macchina con l'esaminatore, e la macchina si allontana piano.
+- Ella pone las manos en el volante y respira hondo, sin mirar a la acera.
+  en: She puts her hands on the wheel and takes a deep breath, without looking at the pavement.
+  it: Mette le mani sul volante e respira a fondo, senza guardare il marciapiede.
 - Durante cuarenta minutos no frenó sin motivo, miró el espejo antes de cada cambio y aparcó a la primera.
   en: For forty minutes she did not brake without reason, checked the mirror before each gear change and parked at the first attempt.
   it: Per quaranta minuti non frenò senza motivo, guardò lo specchietto prima di ogni cambio di marcia e parcheggiò al primo colpo.
+- Vicente, desde la acera, no respiró en todo ese rato.
+  en: Vicente, from the pavement, did not breathe the whole time.
+  it: Vicente, dal marciapiede, non ha respirato per tutto quel tempo.
 - Cuando el coche vuelve, el examinador se baja, se acerca a Vicente y le habla de usted. Marta ha aprobado.
   en: When the car comes back, the examiner gets out, walks over to Vicente and speaks to him in the usted form. Marta has passed.
   it: Quando la macchina torna, l'esaminatore scende, si avvicina a Vicente e gli dà del Lei. Marta ha passato l'esame.
@@ -5181,10 +5204,10 @@ notes.en:
 8. Lo dije (sentence 11): the preterite, for something said once and over, and lo stands for what was said. Example: Lo dije en la reunión, "I said it at the meeting".
 9. No tenías por qué mirar (sentence 11): no tener por qué with an infinitive means needn't have. Example: No tenías por qué pagar, "you didn't need to pay".
 10. Debiste hacerlo (sentence 13): debiste with an infinitive means you should have, and hacerlo is do it, with the pronoun joined on. Example: Debiste decírmelo, "you should have told me".
-11. ha aprobado (sentence 19): the perfect for a time not over, as today is not yet over, and the examiner speaks of the same day. Example: Hoy he comido muy bien, "I have eaten very well today".
-12. se baja, se acerca (sentence 19): a pronoun with the verb marks the movement, to get out of the car and to walk over. Example: Me bajo en la próxima parada, "I'm getting off at the next stop".
-13. le habla de usted (sentence 19): hablar de usted means to speak to someone in the usted form, as in lesson 29, note 2. Example: Mi jefe me habla de usted, "my boss speaks to me in the usted form".
-14. Su alumna (sentence 20): the usted form of the possessive is su, and the pronoun is le, so the examiner speaks to Vicente with the usted form and refers to Marta in the third person.
+11. ha aprobado (sentence 21): the perfect for a time not over, as today is not yet over, and the examiner speaks of the same day. Example: Hoy he comido muy bien, "I have eaten very well today".
+12. se baja, se acerca (sentence 21): a pronoun with the verb marks the movement, to get out of the car and to walk over. Example: Me bajo en la próxima parada, "I'm getting off at the next stop".
+13. le habla de usted (sentence 21): hablar de usted means to speak to someone in the usted form, as in lesson 29, note 2. Example: Mi jefe me habla de usted, "my boss speaks to me in the usted form".
+14. Su alumna (sentence 22): the usted form of the possessive is su, and the pronoun is le, so the examiner speaks to Vicente with the usted form and refers to Marta in the third person.
 
 notes.it:
 1. nada que yo no haya visto (frase 3): dopo «nada que» lo spagnolo usa il congiuntivo quando la cosa non è nominata o non è nota, e in italiano è lo stesso: niente che io non abbia già visto. Haya visto è il congiuntivo perfetto, per un tempo che non è ancora finito, qui oggi; l'italiano usa anche lui il congiuntivo passato, abbia visto.
@@ -5197,10 +5220,10 @@ notes.it:
 8. Lo dije (frase 11): il pretérito indefinido per una cosa detta una volta sola e conclusa; lo sta per ciò che è stato detto. In italiano scritto e nel racconto si usa il passato remoto (dissi), nel parlato di solito il passato prossimo (l'ho detto). Esempio: Lo dije en la reunión, «lo dissi alla riunione».
 9. No tenías por qué mirar (frase 11): no tener por qué con l'infinito vuol dire non avevi motivo di, e in italiano la costruzione è la stessa. Esempio: No tenías por qué pagar, «non avevi motivo di pagare».
 10. Debiste hacerlo (frase 13): debiste con l'infinito vuol dire avresti dovuto, e hacerlo è farlo, con il pronome attaccato. Esempio: Debiste decírmelo, «avresti dovuto dirmelo».
-11. ha aprobado (frase 19): il pretérito perfecto, per un fatto di oggi che non è ancora finito; in italiano è il passato prossimo, ha passato. Esempio: Hoy he comido muy bien, «oggi ho mangiato molto bene».
-12. se baja, se acerca (frase 19): il pronome con il verbo indica il movimento: scendere dalla macchina, avvicinarsi. In italiano il verbo di moto da solo basta a dire scende, si avvicina, e il si è riflessivo come in spagnolo. Esempio: Me bajo en la próxima parada, «scendo alla prossima fermata».
-13. le habla de usted (frase 19): hablar de usted vuol dire dare del Lei, come nella lezione 29, nota 2. Esempio: Mi jefe me habla de usted, «il mio capo mi dà del Lei».
-14. Su alumna (frase 20): la forma di cortesia usted ha il possessivo su, e il pronome le. In italiano il Lei si scrive con la maiuscola anche nel possessivo: La Sua allieva. Marta è nominata in terza persona, come in spagnolo.
+11. ha aprobado (frase 21): il pretérito perfecto, per un fatto di oggi che non è ancora finito; in italiano è il passato prossimo, ha passato. Esempio: Hoy he comido muy bien, «oggi ho mangiato molto bene».
+12. se baja, se acerca (frase 21): il pronome con il verbo indica il movimento: scendere dalla macchina, avvicinarsi. In italiano il verbo di moto da solo basta a dire scende, si avvicina, e il si è riflessivo come in spagnolo. Esempio: Me bajo en la próxima parada, «scendo alla prossima fermata».
+13. le habla de usted (frase 21): hablar de usted vuol dire dare del Lei, come nella lezione 29, nota 2. Esempio: Mi jefe me habla de usted, «il mio capo mi dà del Lei».
+14. Su alumna (frase 22): la forma di cortesia usted ha il possessivo su, e il pronome le. In italiano il Lei si scrive con la maiuscola anche nel possessivo: La Sua allieva. Marta è nominata in terza persona, come in spagnolo.
 
 ex1:
 - Tendría que haber llamado a mi madre ayer.
@@ -5242,17 +5265,23 @@ title: Miguel de Cervantes
 title.en: Miguel de Cervantes
 title.it: Miguel de Cervantes
 
-voices: m m m m m m m m m m m m m m m m m m
+voices: m m m m m m m m m m m m m m m m m m m m m m m
 dialogue:
 - Miguel de Cervantes nació en Alcalá de Henares en 1547, y murió en Madrid en abril de 1616.
   en: Miguel de Cervantes was born in Alcalá de Henares in 1547, and died in Madrid in April 1616.
   it: Miguel de Cervantes nacque ad Alcalá de Henares nel 1547, e morì a Madrid nell'aprile del 1616.
+- Quizá de niño ya le gustaban las historias que oía en casa.
+  en: Perhaps as a boy he already liked the stories he heard at home.
+  it: Forse da bambino gli piacevano già le storie che sentiva in casa.
 - Antes de escribir novelas, fue soldado en Italia.
   en: Before he wrote novels, he was a soldier in Italy.
   it: Prima di scrivere romanzi, fu soldato in Italia.
 - En la batalla de Lepanto, en 1571, recibió heridas de arcabuz, y una de ellas le dejó inútil la mano izquierda.
   en: At the battle of Lepanto, in 1571, he was wounded by arquebus fire, and one of the wounds left his left hand useless.
   it: Nella battaglia di Lepanto, nel 1571, ricevette ferite d'archibugio, e una di queste gli rese inutile la mano sinistra.
+- Imagino que el dolor le pareció menos grave que el miedo a no volver a casa.
+  en: I imagine the pain seemed less serious to him than the fear of never getting home again.
+  it: Immagino che il dolore gli sembrasse meno grave della paura di non tornare più a casa.
 - Desde entonces lo llamaban el manco de Lepanto.
   en: From then on people called him the one-handed man of Lepanto.
   it: Da allora lo chiamavano il monco di Lepanto.
@@ -5262,9 +5291,12 @@ dialogue:
 - Los piratas lo llevaron a Argel, donde pasó cinco años como cautivo.
   en: The pirates took him to Algiers, where he spent five years as a captive.
   it: I pirati lo portarono ad Algeri, dove trascorse cinque anni come prigioniero.
-- Una vez cautivo, intentó escapar cuatro veces.
-  en: Once a captive, he tried to escape four times.
-  it: Una volta prigioniero, tentò quattro volte di fuggire.
+- Debió de ser difícil dejar de pensar en su casa cada noche.
+  en: It must have been hard to stop thinking about home every night.
+  it: Dev'essere stato difficile smettere di pensare a casa ogni notte.
+- Una vez cautivo, intentó escapar cuatro veces. Todos fracasaron, pero él volvía a intentarlo.
+  en: Once a captive, he tried to escape four times. All of them failed, but he kept trying again.
+  it: Una volta prigioniero, tentò quattro volte di fuggire. Tutti fallirono, ma lui ci riprovava.
 - En 1580 unos frailes trinitarios pagaron su rescate, y pudo volver a España.
   en: In 1580 some Trinitarian friars paid his ransom, and he was able to return to Spain.
   it: Nel 1580 alcuni frati trinitari pagarono il suo riscatto, e poté tornare in Spagna.
@@ -5274,15 +5306,18 @@ dialogue:
 - Al cabo de los años, lo encarcelaron en Sevilla por un problema con las cuentas.
   en: After some years he was put in prison in Seville, over a problem with the accounts.
   it: Dopo alcuni anni, lo imprigionarono a Siviglia per un problema con i conti.
-- Una vez libre, en 1605 publicó la primera parte del Quijote, que tuvo un éxito enorme.
-  en: Once free, in 1605 he published the first part of Don Quijote, which was an enormous success.
-  it: Una volta libero, nel 1605 pubblicò la prima parte del Don Chisciotte, che ebbe un successo enorme.
+- Una vez libre, en 1605 publicó la primera parte del Quijote, que tuvo un éxito enorme. Seguramente le emocionaba que la gente hablara de sus personajes.
+  en: Once free, in 1605 he published the first part of Don Quijote, which was an enormous success. He was surely moved that people talked about his characters.
+  it: Una volta libero, nel 1605 pubblicò la prima parte del Don Chisciotte, che ebbe un successo enorme. Di sicuro lo commuoveva che la gente parlasse dei suoi personaggi.
 - En 1613 publicó las Novelas ejemplares, y en 1615 la segunda parte del Quijote.
   en: In 1613 he published the Exemplary Novels, and in 1615 the second part of Don Quijote.
   it: Nel 1613 pubblicò le Novelle esemplari, e nel 1615 la seconda parte del Don Chisciotte.
 - Siguió escribiendo hasta que murió.
   en: He went on writing until he died.
   it: Continuò a scrivere fino a quando morì.
+- Para quien lo lee hoy, la muerte del autor no quita nada a sus personajes.
+  en: For anyone who reads him today, the author's death takes nothing away from his characters.
+  it: Per chi lo legge oggi, la morte dell'autore non toglie nulla ai suoi personaggi.
 - Cuando murió, el Quijote ya se había traducido a varios idiomas.
   en: When he died, Don Quijote had already been translated into several languages.
   it: Quando morì, il Don Chisciotte era già stato tradotto in diverse lingue.
@@ -5292,44 +5327,47 @@ dialogue:
 - Hoy su nombre se estudia en muchos países.
   en: Today his name is studied in many countries.
   it: Oggi il suo nome si studia in molti paesi.
-- Su vida tuvo más sobresaltos que muchas de sus novelas.
-  en: His life had more upsets than many of his novels.
-  it: La sua vita ebbe più peripezie di molti dei suoi romanzi.
+- Cuando alguien termina el Quijote, no siempre se siente feliz, pero casi siempre lo recuerda.
+  en: When someone finishes Don Quijote, they do not always feel happy, but they almost always remember it.
+  it: Quando qualcuno finisce il Don Chisciotte, non sempre è felice, ma quasi sempre se lo ricorda.
+- Su vida tuvo más sobresaltos que muchas de sus novelas. Y eso ya es decir mucho.
+  en: His life had more upsets than many of his novels. And that is saying a lot (lit. and that already says a lot).
+  it: La sua vita ebbe più peripezie di molti dei suoi romanzi. E non è poco.
 - Y el español sigue llamándose la lengua de Cervantes.
   en: And Spanish is still called the language of Cervantes.
   it: E lo spagnolo continua a chiamarsi la lingua di Cervantes.
 
 notes.en:
 1. nació, murió (sentence 1): the preterite for a birth and a death, events that happened once and are over. Example: Nací en un pueblo junto al mar, "I was born in a village by the sea".
-2. Antes de escribir (sentence 2): antes de with an infinitive means before doing something. Example: Antes de salir, cerré la ventana, "before going out, I closed the window".
-3. fue soldado (sentence 2): ser with a job or role takes no article, as in Foundation, lesson 10. Example: Fue profesor durante veinte años, "he was a teacher for twenty years".
-4. recibió heridas, dejó inútil (sentence 3): dejar with an adjective means to leave someone in a state. Example: La caída le dejó el brazo dolorido, "the fall left his arm sore".
-5. lo llamaban (sentence 4): the imperfect for a name people used over a period, the background to the event. Example: Lo llamaban el profesor, "they called him the teacher".
-6. Tras la batalla (sentence 5): tras is a more formal word for después de, and it is used with a noun. Example: Tras la lluvia salió el sol, "after the rain the sun came out".
-7. camino de España (sentence 5): camino de means on the way to. Example: Iba camino de casa, "he was on his way home".
-8. Una vez cautivo (sentence 7): una vez with a participle means once something has happened, and the participle agrees with the subject. Example: Una vez terminado el trabajo, nos fuimos, "once the work was finished, we left".
-9. intentó escapar cuatro veces (sentence 7): the preterite for a number of separate attempts, each one over. Example: Lo intentó dos veces, "he tried twice".
-10. frailes trinitarios (sentence 8): friars of the Trinitarian order, who paid ransoms for Christian captives in North Africa. Example: Unos frailes visitaron el monasterio, "some friars visited the monastery".
-11. Al cabo de los años (sentence 10): al cabo de with a period of time means after that time. Example: Al cabo de una hora, llamó, "after an hour, he rang".
-12. hasta que murió (sentence 13): hasta que with the preterite gives the end point of an action in the past. Example: Esperó hasta que llegó el tren, "he waited until the train arrived".
-13. Lo enterraron (sentence 15): the third person plural, for people who are not named, is the usual way to say what was done. Example: Lo enterraron en el pueblo, "they buried him in the village".
-14. sigue llamándose (sentence 18): the present for what still holds today, and the pronoun se joins onto the gerund. Example: Este barrio sigue llamándose igual, "this district is still called the same".
+2. Antes de escribir (sentence 3): antes de with an infinitive means before doing something. Example: Antes de salir, cerré la ventana, "before going out, I closed the window".
+3. fue soldado (sentence 3): ser with a job or role takes no article, as in Foundation, lesson 10. Example: Fue profesor durante veinte años, "he was a teacher for twenty years".
+4. recibió heridas, dejó inútil (sentence 4): dejar with an adjective means to leave someone in a state. Example: La caída le dejó el brazo dolorido, "the fall left his arm sore".
+5. lo llamaban (sentence 6): the imperfect for a name people used over a period, the background to the event. Example: Lo llamaban el profesor, "they called him the teacher".
+6. Tras la batalla (sentence 7): tras is a more formal word for después de, and it is used with a noun. Example: Tras la lluvia salió el sol, "after the rain the sun came out".
+7. camino de España (sentence 7): camino de means on the way to. Example: Iba camino de casa, "he was on his way home".
+8. Una vez cautivo (sentence 10): una vez with a participle means once something has happened, and the participle agrees with the subject. Example: Una vez terminado el trabajo, nos fuimos, "once the work was finished, we left".
+9. intentó escapar cuatro veces (sentence 10): the preterite for a number of separate attempts, each one over. Example: Lo intentó dos veces, "he tried twice".
+10. frailes trinitarios (sentence 11): friars of the Trinitarian order, who paid ransoms for Christian captives in North Africa. Example: Unos frailes visitaron el monasterio, "some friars visited the monastery".
+11. Al cabo de los años (sentence 13): al cabo de with a period of time means after that time. Example: Al cabo de una hora, llamó, "after an hour, he rang".
+12. hasta que murió (sentence 16): hasta que with the preterite gives the end point of an action in the past. Example: Esperó hasta que llegó el tren, "he waited until the train arrived".
+13. Lo enterraron (sentence 19): the third person plural, for people who are not named, is the usual way to say what was done. Example: Lo enterraron en el pueblo, "they buried him in the village".
+14. sigue llamándose (sentence 23): the present for what still holds today, and the pronoun se joins onto the gerund. Example: Este barrio sigue llamándose igual, "this district is still called the same".
 
 notes.it:
 1. nació, murió (frase 1): il pretérito indefinido per una nascita e una morte, fatti avvenuti una volta sola e conclusi. In italiano è il passato remoto della storia (nacque, morì); per la propria vita nel parlato si usa il passato prossimo (sono nato). Esempio: Nací en un pueblo junto al mar, «sono nato in un paese vicino al mare».
-2. Antes de escribir (frase 2): antes de con l'infinito vuol dire prima di fare qualcosa, come in italiano. Esempio: Antes de salir, cerré la ventana, «prima di uscire, ho chiuso la finestra».
-3. fue soldado (frase 2; Fondamenti, lezione 10): ser con un mestiere o un ruolo non vuole l'articolo. In italiano è lo stesso: è medico, fu soldato. Esempio: Fue profesor durante veinte años, «fu insegnante per vent'anni».
-4. recibió heridas, dejó inútil (frase 3): dejar con un aggettivo vuol dire lasciare qualcuno in uno stato; in italiano si dice rendere inutile, con lo stesso schema. Esempio: La caída le dejó el brazo dolorido, «la caduta gli lasciò il braccio dolorante».
-5. lo llamaban (frase 4): l'imperfetto per un nome che la gente usava per un lungo periodo, cioè lo sfondo dell'avvenimento. In italiano è lo stesso: lo chiamavano. Esempio: Lo llamaban el profesor, «lo chiamavano il professore».
-6. Tras la batalla (frase 5): tras è più formale di después de e si usa con un nome. In italiano basta dopo. Esempio: Tras la lluvia salió el sol, «dopo la pioggia uscì il sole».
-7. camino de España (frase 5): camino de vuol dire in viaggio verso, di ritorno verso. Esempio: Iba camino de casa, «andava verso casa».
-8. Una vez cautivo (frase 7): una vez con il participio vuol dire una volta che, e il participio concorda con il soggetto. In italiano è la stessa costruzione, con lo stesso accordo. Esempio: Una vez terminado el trabajo, nos fuimos, «una volta finito il lavoro, ce ne andammo».
-9. intentó escapar cuatro veces (frase 7): il pretérito per più tentativi separati, ciascuno concluso. In italiano il passato remoto: tentò quattro volte. Esempio: Lo intentó dos veces, «lo tentò due volte».
-10. frailes trinitarios (frase 8): frati dell'ordine trinitario, che riscattavano i cristiani prigionieri nel Nordafrica. Esempio: Unos frailes visitaron el monasterio, «alcuni frati visitarono il monastero».
-11. Al cabo de los años (frase 10): al cabo de con un periodo di tempo vuol dire dopo quel tempo: in italiano dopo. Esempio: Al cabo de una hora, llamó, «dopo un'ora telefonò».
-12. hasta que murió (frase 13): hasta que con il pretérito indica il punto finale di un'azione passata: in italiano fino a quando, con il passato remoto. Esempio: Esperó hasta que llegó el tren, «aspettò fino a quando arrivò il treno».
-13. Lo enterraron (frase 15): la terza persona plurale, per chi non è nominato, è il modo abituale di dire che cosa è stato fatto. In italiano si dice lo stesso (lo seppellirono) oppure con il si passivante (fu seppellito). Esempio: Lo enterraron en el pueblo, «lo seppellirono nel paese».
-14. sigue llamándose (frase 18): il presente per ciò che vale ancora oggi, e il pronome se si attacca al gerundio. In italiano il pronome si mette davanti al verbo: continua a chiamarsi, con il pronome attaccato all'infinito. Esempio: Este barrio sigue llamándose igual, «questo quartiere continua a chiamarsi allo stesso modo».
+2. Antes de escribir (frase 3): antes de con l'infinito vuol dire prima di fare qualcosa, come in italiano. Esempio: Antes de salir, cerré la ventana, «prima di uscire, ho chiuso la finestra».
+3. fue soldado (frase 3; Fondamenti, lezione 10): ser con un mestiere o un ruolo non vuole l'articolo. In italiano è lo stesso: è medico, fu soldato. Esempio: Fue profesor durante veinte años, «fu insegnante per vent'anni».
+4. recibió heridas, dejó inútil (frase 4): dejar con un aggettivo vuol dire lasciare qualcuno in uno stato; in italiano si dice rendere inutile, con lo stesso schema. Esempio: La caída le dejó el brazo dolorido, «la caduta gli lasciò il braccio dolorante».
+5. lo llamaban (frase 6): l'imperfetto per un nome che la gente usava per un lungo periodo, cioè lo sfondo dell'avvenimento. In italiano è lo stesso: lo chiamavano. Esempio: Lo llamaban el profesor, «lo chiamavano il professore».
+6. Tras la batalla (frase 7): tras è più formale di después de e si usa con un nome. In italiano basta dopo. Esempio: Tras la lluvia salió el sol, «dopo la pioggia uscì il sole».
+7. camino de España (frase 7): camino de vuol dire in viaggio verso, di ritorno verso. Esempio: Iba camino de casa, «andava verso casa».
+8. Una vez cautivo (frase 10): una vez con il participio vuol dire una volta che, e il participio concorda con il soggetto. In italiano è la stessa costruzione, con lo stesso accordo. Esempio: Una vez terminado el trabajo, nos fuimos, «una volta finito il lavoro, ce ne andammo».
+9. intentó escapar cuatro veces (frase 10): il pretérito per più tentativi separati, ciascuno concluso. In italiano il passato remoto: tentò quattro volte. Esempio: Lo intentó dos veces, «lo tentò due volte».
+10. frailes trinitarios (frase 11): frati dell'ordine trinitario, che riscattavano i cristiani prigionieri nel Nordafrica. Esempio: Unos frailes visitaron el monasterio, «alcuni frati visitarono il monastero».
+11. Al cabo de los años (frase 13): al cabo de con un periodo di tempo vuol dire dopo quel tempo: in italiano dopo. Esempio: Al cabo de una hora, llamó, «dopo un'ora telefonò».
+12. hasta que murió (frase 16): hasta que con il pretérito indica il punto finale di un'azione passata: in italiano fino a quando, con il passato remoto. Esempio: Esperó hasta que llegó el tren, «aspettò fino a quando arrivò il treno».
+13. Lo enterraron (frase 19): la terza persona plurale, per chi non è nominato, è il modo abituale di dire che cosa è stato fatto. In italiano si dice lo stesso (lo seppellirono) oppure con il si passivante (fu seppellito). Esempio: Lo enterraron en el pueblo, «lo seppellirono nel paese».
+14. sigue llamándose (frase 23): il presente per ciò che vale ancora oggi, e il pronome se si attacca al gerundio. In italiano il pronome si mette davanti al verbo: continua a chiamarsi, con il pronome attaccato all'infinito. Esempio: Este barrio sigue llamándose igual, «questo quartiere continua a chiamarsi allo stesso modo».
 
 ex1:
 - Tras la guerra, mi abuelo trabajó en el campo durante años.
@@ -5371,38 +5409,38 @@ title: Pasar
 title.en: To pass, to happen, to spend
 title.it: Passare
 
-voices: m f m f m f m f m m m f m f m f m f f f m f
+voices: f m f m f m f m f m f m f f m f m f m f m f m
 dialogue:
 - ¿Qué tal el viaje de fin de curso?
   en: How was the end-of-year trip?
   it: Com'è andata la gita di fine anno?
-- Bien, la verdad. Pasamos tres días en Valencia, en un hostal con camas horribles.
-  en: Fine, really. We spent three days in Valencia, in a hostel with horrible beds.
-  it: Bene, davvero. Abbiamo passato tre giorni a Valencia, in una pensione con letti orribili.
+- Bien, la verdad. Pasamos tres días en Valencia, en un hostal con camas horribles. Pero la playa era preciosa, y el sol no falló ni un día.
+  en: Fine, really. We spent three days in Valencia, in a hostel with horrible beds. Still, the beach was lovely, and the sun did not let us down once.
+  it: Bene, davvero. Abbiamo passato tre giorni a Valencia, in una pensione con letti orribili. Però la spiaggia era bellissima, e il sole non ci ha deluso nemmeno un giorno.
 - ¿Y qué te pasa? Tienes unas ojeras enormes.
   en: What's wrong with you? You've got huge dark rings under your eyes.
   it: E che ti succede? Hai delle occhiaie enormi.
-- Nada, que pasamos la noche en blanco. Hablando, hablando, nadie quería dormir.
-  en: Nothing, we stayed up all night. Talking and talking, nobody wanted to sleep.
-  it: Niente, abbiamo passato la notte in bianco. Parla che ti riparla, nessuno voleva dormire.
+- Nada, que pasamos la noche en blanco. Hablando, hablando, nadie quería dormir. Al amanecer seguíamos despiertos, con el café en la mano.
+  en: Nothing, we stayed up all night. Talking and talking, nobody wanted to sleep. By dawn we were still awake, with coffee in our hands.
+  it: Niente, abbiamo passato la notte in bianco. Parla che ti riparla, nessuno voleva dormire. All'alba eravamo ancora svegli, con il caffè in mano.
 - ¿Y lo pasasteis bien, al menos?
   en: At least did you have a good time?
   it: E vi siete divertiti, almeno?
-- Sí, lo pasamos en grande. Bueno, mis amigos se lo pasaron en grande; yo, lo pasé bien a ratos.
-  en: Yes, we had a brilliant time. Well, my friends had a brilliant time; I had a good time now and then.
-  it: Sì, ci siamo divertiti un mondo. Be', i miei amici si sono divertiti un mondo; a me, a tratti, è andata bene.
+- Sí, lo pasamos en grande. Bueno, mis amigos se lo pasaron en grande; yo, lo pasé bien a ratos. Lo mejor fue la noche en blanco, aunque ahora estoy rendido.
+  en: Yes, we had a brilliant time. Well, my friends had a brilliant time; I had a good time now and then. The best part was the sleepless night, though now I'm worn out.
+  it: Sì, ci siamo divertiti un mondo. Be', i miei amici si sono divertiti un mondo; a me, a tratti, è andata bene. La parte migliore è stata la notte in bianco, anche se ora sono sfinito.
 - ¿Y el profesor? Dicen que se pasó con los deberes.
   en: And the teacher? People say he overdid the homework.
   it: E il professore? Dicono che ha esagerato con i compiti.
-- Se pasó de la raya, la verdad: nos hizo estudiar hasta el último día.
-  en: He really went too far, to be honest: he made us study until the last day.
-  it: A dire il vero ha passato il segno: ci ha fatto studiare fino all'ultimo giorno.
+- Se pasó de la raya, la verdad: nos hizo estudiar hasta el último día. Ni un solo fin de semana libre.
+  en: He really went too far, to be honest: he made us study until the last day. Not a single free weekend, either.
+  it: A dire il vero ha passato il segno: ci ha fatto studiare fino all'ultimo giorno. Nemmeno un fine settimana libero.
 - ¿Y el viaje de vuelta? Te llamé dos veces y no cogías.
   en: And the journey home? I rang you twice and you didn't pick up.
   it: E il viaggio di ritorno? Ti ho chiamato due volte e non rispondevi.
-- Lo siento, mamá. Pasé del móvil todo el viaje.
-  en: I'm sorry, Mum. I didn't bother with my phone the whole journey.
-  it: Scusa, mamma. Per tutto il viaggio non ho badato al cellulare.
+- Lo siento, mamá. Pasé del móvil todo el viaje. Fue un viaje larguísimo, y el tren parecía no acabar nunca.
+  en: I'm sorry, Mum. I didn't bother with my phone the whole journey. It was an endless trip, and the train seemed never to end.
+  it: Scusa, mamma. Per tutto il viaggio non ho badato al cellulare. È stato un viaggio lunghissimo, e il treno sembrava non finire mai.
 - Eso no se hace, Lucas. ¿Y Irene? ¿Ha llegado bien?
   en: That's not on, Lucas. And Irene? Did she get back all right?
   it: Non si fa così, Lucas. E Irene? È arrivata bene?
@@ -5412,6 +5450,9 @@ dialogue:
 - ¡Vaya lío! ¿Y ya lo ha encontrado?
   en: What a mess! Has she found it yet?
   it: Che casino! E l'ha già ritrovato?
+- Esa chica perdería la cabeza si no la llevara pegada al cuerpo.
+  en: That girl would lose her head if it weren't attached to her.
+  it: Quella ragazza perderebbe la testa se non fosse attaccata al collo.
 - Sí, lo encontró el conserje. Y el profesor me dijo que pasara página.
   en: Yes, the caretaker found it. And the teacher told me to move on.
   it: Sì, l'ha trovato il custode. E il professore mi ha detto di voltare pagina.
@@ -5424,15 +5465,15 @@ dialogue:
 - Pasado mañana, que ya lo ha preguntado dos veces.
   en: The day after tomorrow, since she has asked twice already.
   it: Dopodomani, perché me l'ha già chiesto due volte.
-- Pues hasta entonces me paso el día durmiendo, que llevo dos noches sin cerrar los ojos.
-  en: Well, until then I'm spending the whole day sleeping, since I haven't shut my eyes for two nights.
-  it: Be', fino ad allora passo la giornata a dormire, perché sono due notti che non chiudo occhio.
+- Pues hasta entonces me paso el día durmiendo, que llevo dos noches sin cerrar los ojos. Realmente no sé cómo sigo en pie.
+  en: Well, until then I'm spending the whole day sleeping, since I haven't shut my eyes for two nights. Honestly, I don't know how I'm still standing (lit. how I'm still on my feet).
+  it: Be', fino ad allora passo la giornata a dormire, perché sono due notti che non chiudo occhio. Davvero non so come riesco ancora a stare in piedi.
 - Pues me he pasado la noche preocupada por ti, así que no me vengas con que no pasó nada.
   en: Well, I spent the whole night worried about you, so don't tell me nothing happened.
   it: Be', ho passato la notte preoccupata per te, quindi non venirmi a dire che non è successo niente.
-- Pues no pasó nada, mamá, de verdad. Paso de dramas.
-  en: Well, nothing happened, Mum, honestly. I'm not into drama.
-  it: Be', non è successo niente, mamma, davvero. Non mi va di fare drammi.
+- Pues no pasó nada, mamá, de verdad. Paso de dramas. Gracias por preocuparte, aunque estoy bien, te lo juro.
+  en: Well, nothing happened, Mum, honestly. I'm not into drama. Thanks for worrying, but I'm fine, I promise.
+  it: Be', non è successo niente, mamma, davvero. Non mi va di fare drammi. Grazie che ti preoccupi, ma sto bene, te lo giuro.
 - Vale. Pero antes dime una cosa: ¿qué tal lo has pasado?
   en: All right. But first tell me one thing: how did you get on?
   it: Va bene. Però prima dimmi una cosa: come te la sei passata?
@@ -5451,13 +5492,13 @@ notes.en:
 8. Pasé del móvil (sentence 10): pasar de algo, in everyday speech, means not to care about something or not to bother with it. It is familiar. Example: Paso de las rebajas, "I'm not bothered about the sales".
 9. Pasó por el hostal (sentence 12): pasar por means to call in or drop by. Example: Pasa por casa cuando quieras, "drop by the house whenever you like".
 10. le pasó lo de siempre (sentence 12): pasarle a alguien means something happens to someone. Example: ¿Qué le ha pasado al coche?, "what has happened to the car?"
-11. que pasara página (sentence 14): pasar página means to move on from something, literally to turn the page. The verb after que is in the past subjunctive, because the teacher spoke in the past, as in Foundation, lesson 74. Example: Ya es hora de pasar página, "it's time to move on".
-12. lo paso por alto (sentence 15): pasar por alto means to overlook something, to let it go without comment. Example: Pasó por alto el error, "he overlooked the mistake".
-13. Pasado mañana (sentence 17): the day after tomorrow. Example: Nos vemos pasado mañana, "see you the day after tomorrow".
-14. me paso el día durmiendo (sentence 18): pasarse el día with a gerund means to spend the whole day doing something. Example: Me paso el día leyendo, "I spend the whole day reading".
-15. me he pasado la noche (sentence 19): pasarse la noche with an adjective means to spend the night in that state. Example: Me pasé la noche despierta, "I spent the night awake".
-16. no pasó nada (sentence 20): with no, pasar means that nothing happened, or that nothing matters. Example: No pasa nada si llegas tarde, "it doesn't matter if you're late".
-17. Paso de contarlo (sentence 22): pasar de with an infinitive is familiar, meaning not to be bothered to do something. Example: Paso de ir a la fiesta, "I'm not bothering to go to the party".
+11. que pasara página (sentence 15): pasar página means to move on from something, literally to turn the page. The verb after que is in the past subjunctive, because the teacher spoke in the past, as in Foundation, lesson 74. Example: Ya es hora de pasar página, "it's time to move on".
+12. lo paso por alto (sentence 16): pasar por alto means to overlook something, to let it go without comment. Example: Pasó por alto el error, "he overlooked the mistake".
+13. Pasado mañana (sentence 18): the day after tomorrow. Example: Nos vemos pasado mañana, "see you the day after tomorrow".
+14. me paso el día durmiendo (sentence 19): pasarse el día with a gerund means to spend the whole day doing something. Example: Me paso el día leyendo, "I spend the whole day reading".
+15. me he pasado la noche (sentence 20): pasarse la noche with an adjective means to spend the night in that state. Example: Me pasé la noche despierta, "I spent the night awake".
+16. no pasó nada (sentence 21): with no, pasar means that nothing happened, or that nothing matters. Example: No pasa nada si llegas tarde, "it doesn't matter if you're late".
+17. Paso de contarlo (sentence 23): pasar de with an infinitive is familiar, meaning not to be bothered to do something. Example: Paso de ir a la fiesta, "I'm not bothering to go to the party".
 18. Expressions of this lesson, with the sentence and the note:
 ¿qué te pasa? (sentence 3, note 2)
 pasar la noche en blanco (sentence 4, note 3)
@@ -5468,13 +5509,13 @@ pasarse de la raya (sentence 8, note 7)
 pasar de algo (sentence 10, note 8)
 pasar por (sentence 12, note 9)
 pasarle a alguien (sentence 12, note 10)
-pasar página (sentence 14, note 11)
-pasar por alto (sentence 15, note 12)
-pasado mañana (sentence 17, note 13)
-pasarse el día con gerundio (sentence 18, note 14)
-pasarse la noche (sentence 19, note 15)
-no pasa nada (sentence 20, note 16)
-pasar de + infinitive (sentence 22, note 17)
+pasar página (sentence 15, note 11)
+pasar por alto (sentence 16, note 12)
+pasado mañana (sentence 18, note 13)
+pasarse el día con gerundio (sentence 19, note 14)
+pasarse la noche (sentence 20, note 15)
+no pasa nada (sentence 21, note 16)
+pasar de + infinitive (sentence 23, note 17)
 
 notes.it:
 1. Pasamos tres días (frase 2): pasar con il tempo come soggetto vuol dire trascorrere un tempo in un luogo. In italiano è lo stesso: passare tre giorni. Esempio: Pasamos el verano en la costa, «abbiamo passato l'estate sulla costa».
@@ -5487,13 +5528,13 @@ notes.it:
 8. Pasé del móvil (frase 10): pasar de algo, nel parlato, vuol dire non curarsene, non badarci. È familiare. In italiano si dice non badare a, o infischiarsene. Esempio: Paso de las rebajas, «dei saldi non mi interessa».
 9. Pasó por el hostal (frase 12): pasar por vuol dire passare da un posto, fare una breve visita. In italiano è passare da. Esempio: Pasa por casa cuando quieras, «passa da casa quando vuoi».
 10. le pasó lo de siempre (frase 12): pasarle a alguien vuol dire che succede qualcosa a qualcuno: in italiano capitare, o succedere. Esempio: ¿Qué le ha pasado al coche?, «che cosa è successo alla macchina?».
-11. que pasara página (frase 14): pasar página vuol dire voltare pagina, lasciarsi qualcosa alle spalle; è la stessa immagine in italiano. Il verbo dopo que è al congiuntivo imperfetto perché il professore parlava nel passato, come nella lezione 74 dei Fondamenti. In italiano la stessa richiesta diventa di voltare pagina, con l'infinito. Esempio: Ya es hora de pasar página, «è ora di voltare pagina».
-12. lo paso por alto (frase 15): pasar por alto vuol dire far finta di niente, lasciar correre senza commento. In italiano si dice passarci sopra. Esempio: Pasó por alto el error, «passò sopra all'errore».
-13. Pasado mañana (frase 17): dopodomani. Esempio: Nos vemos pasado mañana, «ci vediamo dopodomani».
-14. me paso el día durmiendo (frase 18): pasarse il giorno con il gerundio vuol dire passare tutta la giornata a fare qualcosa. In italiano si dice passare il giorno a con l'infinito. Esempio: Me paso el día leyendo, «passo il giorno a leggere».
-15. me he pasado la noche (frase 19): pasarse la notte con un aggettivo vuol dire passare la notte in quello stato. In italiano è passare la notte più un aggettivo o un participio. Esempio: Me pasé la noche despierta, «ho passato la notte sveglia».
-16. no pasó nada (frase 20): con no, pasar vuol dire che non è successo niente, o che non importa. In italiano: non è successo niente, oppure non fa niente. Esempio: No pasa nada si llegas tarde, «non fa niente se arrivi in ritardo».
-17. Paso de contarlo (frase 22): pasar de con l'infinito è familiare, e vuol dire non avere voglia di fare qualcosa. In italiano si dice non avere voglia di. Esempio: Paso de ir a la fiesta, «non ho nessuna voglia di andare alla festa».
+11. que pasara página (frase 15): pasar página vuol dire voltare pagina, lasciarsi qualcosa alle spalle; è la stessa immagine in italiano. Il verbo dopo que è al congiuntivo imperfetto perché il professore parlava nel passato, come nella lezione 74 dei Fondamenti. In italiano la stessa richiesta diventa di voltare pagina, con l'infinito. Esempio: Ya es hora de pasar página, «è ora di voltare pagina».
+12. lo paso por alto (frase 16): pasar por alto vuol dire far finta di niente, lasciar correre senza commento. In italiano si dice passarci sopra. Esempio: Pasó por alto el error, «passò sopra all'errore».
+13. Pasado mañana (frase 18): dopodomani. Esempio: Nos vemos pasado mañana, «ci vediamo dopodomani».
+14. me paso el día durmiendo (frase 19): pasarse il giorno con il gerundio vuol dire passare tutta la giornata a fare qualcosa. In italiano si dice passare il giorno a con l'infinito. Esempio: Me paso el día leyendo, «passo il giorno a leggere».
+15. me he pasado la noche (frase 20): pasarse la notte con un aggettivo vuol dire passare la notte in quello stato. In italiano è passare la notte più un aggettivo o un participio. Esempio: Me pasé la noche despierta, «ho passato la notte sveglia».
+16. no pasó nada (frase 21): con no, pasar vuol dire che non è successo niente, o che non importa. In italiano: non è successo niente, oppure non fa niente. Esempio: No pasa nada si llegas tarde, «non fa niente se arrivi in ritardo».
+17. Paso de contarlo (frase 23): pasar de con l'infinito è familiare, e vuol dire non avere voglia di fare qualcosa. In italiano si dice non avere voglia di. Esempio: Paso de ir a la fiesta, «non ho nessuna voglia di andare alla festa».
 18. Le espressioni di questa lezione, con il numero della frase e della nota:
 ¿qué te pasa? (frase 3, nota 2)
 pasar la noche en blanco (frase 4, nota 3)
@@ -5504,13 +5545,13 @@ pasarse de la raya (frase 8, nota 7)
 pasar de algo (frase 10, nota 8)
 pasar por (frase 12, nota 9)
 pasarle a alguien (frase 12, nota 10)
-pasar página (frase 14, nota 11)
-pasar por alto (frase 15, nota 12)
-pasado mañana (frase 17, nota 13)
-pasarse el día con gerundio (frase 18, nota 14)
-pasarse la noche (frase 19, nota 15)
-no pasa nada (frase 20, nota 16)
-pasar de + infinitivo (frase 22, nota 17)
+pasar página (frase 15, nota 11)
+pasar por alto (frase 16, nota 12)
+pasado mañana (frase 18, nota 13)
+pasarse el día con gerundio (frase 19, nota 14)
+pasarse la noche (frase 20, nota 15)
+no pasa nada (frase 21, nota 16)
+pasar de + infinitivo (frase 23, nota 17)
 
 ex1:
 - Pasamos el fin de semana en la playa de Cádiz.
