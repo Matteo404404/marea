@@ -2963,52 +2963,54 @@ title.it: Gliela presto
 voices: f m f m f m f m f m f m f
 
 dialogue:
-- Bonjour ! Vous avez une perceuse ?
-  es: ¡Buenos días! ¿Tiene un taladro?
-  pron.es: … pèr*sø‣z*
-  it: Buongiorno! Lei ha un trapano?
-  pron.it: … pèr*sø‣z*
-- Oui. Je vous la prête, si vous voulez.
-  es: Sí. Se la presto, si quiere.
-  pron.es: … prè‣t …
-  it: Sì. Gliela presto, se vuole.
-  pron.it: … prè‣t …
-- Vous me la prêtez jusqu'à demain ?
-  es: ¿Me la presta hasta mañana?
-  pron.es: … prè*te* žüs*ka* …
-  it: Me la presta fino a domani?
-  pron.it: … prè*te* žüs*ka* …
+- Bonjour ! Vous avez une perceuse à me prêter, pour le mur de la cuisine ?
+  es: ¡Buenos días! ¿Tiene un taladro para prestarme, para la pared de la cocina?
+  pron.es: … pèr*sø‣z* … prè*te* … mü‣r …
+  it: Buongiorno! Ha un trapano da prestarmi, per il muro della cucina?
+  pron.it: … pèr*sø‣z* … prè*te* … mü‣r …
+- Oui. Je vous la prête, si vous voulez. Vous la trouverez au fond du garage.
+  es: Sí. Se la presto, si quiere. La encontrará al fondo del garaje.
+  pron.es: … prè‣t … tru*vre* … ga*ra‣ž*
+  it: Sì. Gliela presto, se vuole. La troverà in fondo al garage.
+  pron.it: … prè‣t … tru*vre* … ga*ra‣ž*
+- Pour finir les travaux. Vous me la prêtez jusqu'à demain ?
+  es: Para terminar las obras. ¿Me la presta hasta mañana?
+  pron.es: … fi*ni‣r* … tra*vo* … prè*te* …
+  it: Per finire i lavori. Me la presta fino a domani?
+  pron.it: … fi*ni‣r* … tra*vo* … prè*te* …
 - Bien sûr. Et les vis ? Je vous les donne aussi ?
   es: Claro. ¿Y los tornillos? ¿Se los doy también?
   pron.es: … vis …
   it: Certo. E le viti? Gliele do anche?
   pron.it: … vis …
-- Volontiers.
-  es: Con mucho gusto.
-  pron.es: voloⁿ*tye*
-  it: Volentieri.
-  pron.it: voloⁿ*tye*
-- Vous me la rendrez demain ?
-  es: ¿Me la devolverá mañana?
+- Volontiers. Il m'en faut six.
+  es: Con mucho gusto. Me hacen falta seis. (me en hace falta seis)
+  pron.es: voloⁿ*tye* … maⁿ …
+  it: Volentieri. Me ne servono sei. (mi ne fa bisogno sei)
+  pron.it: voloⁿ*tye* … maⁿ …
+- Bon. Vous me la rendrez demain ?
+  es: Vale. ¿Me la devolverá mañana?
   pron.es: … raⁿ*dre* …
-  it: Me la restituirà domani?
+  it: Va bene. Me la restituirà domani?
   pron.it: … raⁿ*dre* …
-- Je vous la rendrai ce soir.
-  es: Se la devolveré esta noche.
-  pron.es: … raⁿ*dre* …
-  it: Gliela restituirò stasera.
-  pron.it: … raⁿ*dre* …
-- Parfait.
-  es: Perfecto.
-  it: Perfetto.
-- Merci beaucoup !
-  es: ¡Muchas gracias!
-  it: Grazie mille!
-- Elle marche bien, vous savez. Je l'ai depuis des années.
-  es: Funciona bien, ¿sabe? La tengo desde hace años.
-  pron.es: … a*ne*
-  it: Funziona bene, sa. Ce l'ho da anni.
-  pron.it: … a*ne*
+- Je vous la rendrai ce soir, c'est promis.
+  es: Se la devolveré esta noche, lo prometo. [es prometido]
+  pron.es: … raⁿ*dre* … pro*mi*
+  it: Gliela restituirò stasera, promesso.
+  pron.it: … raⁿ*dre* … pro*mi*
+- Parfait. Passez quand vous voulez.
+  es: Perfecto. Pase cuando quiera. [cuando usted quiera]
+  pron.es: par*fè* pa*se* …
+  it: Perfetto. Passi quando vuole.
+  pron.it: par*fè* pa*sse* …
+- Merci beaucoup ! Vous êtes un vrai ami.
+  es: ¡Muchas gracias! Es usted un verdadero amigo.
+  it: Grazie mille! Lei è un vero amico.
+- Elle marche bien, vous savez. Je l'ai depuis des années, et elle n'a jamais eu de problème.
+  es: Funciona bien, ¿sabe? La tengo desde hace años, y nunca ha dado problemas. [nunca ha tenido problemas]
+  pron.es: … a*ne* … na …
+  it: Funziona bene, sa. Ce l'ho da anni, e non ha mai dato problemi.
+  pron.it: … a*ne* … na …
 - Je sais.
   es: Lo sé.
   it: Lo so.
@@ -3083,59 +3085,67 @@ title: Lequel ?
 title.es: ¿Cuál?
 title.it: Quale?
 
-voices: f m f m f m f m f m f m f
+voices: f m f m f m f m f m f m f m f
 
 dialogue:
-- On prend quel canapé ?
-  es: ¿Qué sofá nos llevamos?
-  it: Quale divano prendiamo?
-- Lequel tu préfères ?
-  es: ¿Cuál prefieres?
-  pron.es: lë*kèl* … pre*fè‣r*
-  it: Quale preferisci?
-  pron.it: lë*kèl* … pre*fè‣r*
-- Celui sur lequel tu es assis.
-  es: Ese en el que estás sentado.
-  pron.es: … a*si*
-  it: Quello su cui sei seduto.
-  pron.it: … a*ssi*
-- Il est confortable ?
-  es: ¿Es cómodo?
+- Pour le salon. On prend quel canapé ?
+  es: Para el salón. ¿Qué sofá nos llevamos? [tomamos]
+  it: Per il salotto. Quale divano prendiamo?
+- Allez. Lequel tu préfères ?
+  es: Venga. ¿Cuál prefieres?
+  pron.es: … lë*kèl* … pre*fè‣r*
+  it: Dai. Quale preferisci?
+  pron.it: … lë*kèl* … pre*fè‣r*
+- Celui sur lequel tu es assis en ce moment.
+  es: Ese en el que estás sentado en este momento. [el sobre el que estás sentado]
+  pron.es: … a*si* …
+  it: Quello su cui sei seduto in questo momento.
+  pron.it: … a*ssi* …
+- Celui-là, alors. Il est confortable ?
+  es: Ese, entonces. ¿Es cómodo?
   pron.es: … koⁿfOr*tabl*(ë)
-  it: È comodo?
+  it: Quello, allora. È comodo?
   pron.it: … koⁿfOr*tabl*(ë)
 - Très. C'est celui dans lequel je dors chaque samedi.
   es: Mucho. Es ese en el que duermo cada sábado.
   pron.es: … shak …
   it: Molto. È quello in cui dormo ogni sabato.
   pron.it: … sciak …
-- Chaque samedi ?
-  es: ¿Cada sábado?
-  it: Ogni sabato?
-- Quand on vient ici.
-  es: Cuando venimos aquí.
-  it: Quando veniamo qui.
-- On vient ici tous les samedis ?
-  es: ¿Venimos aquí todos los sábados?
+- Ah bon ? Chaque samedi ?
+  es: ¿Ah, sí? ¿Cada sábado?
+  it: Ah sì? Ogni sabato?
+- Quand on vient ici, le samedi matin.
+  es: Cuando venimos aquí, los sábados por la mañana.
+  it: Quando veniamo qui, il sabato mattina.
+- Et le vendeur ne dit rien ?
+  es: ¿Y el vendedor no dice nada?
+  pron.es: … vaⁿ*dœ‣r* …
+  it: E il venditore non dice niente?
+  pron.it: … vaⁿ*dœ‣r* …
+- Il nous connaît très bien, il nous revoit chaque samedi.
+  es: Nos conoce muy bien, nos vuelve a ver cada sábado.
+  pron.es: … rë*vua* …
+  it: Ci conosce molto bene, ci rivede ogni sabato.
+  pron.it: … rë*vua* …
+- Et donc ? On vient ici tous les samedis ?
+  es: ¿Y entonces? ¿Venimos aquí todos los sábados?
   pron.es: … sam*di*
-  it: Veniamo qui tutti i sabati?
+  it: E quindi? Veniamo qui tutti i sabati?
   pron.it: … sam*di*
-- Depuis trois mois.
-  es: Desde hace tres meses.
-  it: Da tre mesi.
-- Et la table dont tu as parlé ?
-  es: ¿Y la mesa de la que hablaste?
-  pron.es: … tabl(ë) …
-  it: E il tavolo di cui hai parlato?
-  pron.it: … tabl(ë) …
-- Laquelle ? On en a vu vingt.
-  es: ¿Cuál? Hemos visto veinte.
+- Depuis trois mois maintenant.
+  es: Desde hace tres meses, ya.
+  it: Da tre mesi ormai.
+- Ah. Et la table dont tu as parlé la semaine dernière ?
+  es: Ah. ¿Y la mesa de la que hablaste la semana pasada?
+  it: Ah. E il tavolo di cui hai parlato la settimana scorsa?
+- Laquelle ? On en a vu vingt, au moins.
+  es: ¿Cuál? Hemos visto veinte, por lo menos.
   pron.es: la*kèl* …
-  it: Quale? Ne abbiamo visti venti.
+  it: Quale? Ne abbiamo visti venti, almeno.
   pron.it: la*kèl* …
-- Alors on n'achète rien ?
-  es: ¿Entonces no compramos nada?
-  it: Allora non compriamo niente?
+- Bon. Alors on n'achète rien ?
+  es: Vale. ¿Entonces no compramos nada?
+  it: Bene. Allora non compriamo niente?
 - On revient samedi prochain.
   es: Volvemos el sábado que viene.
   pron.es: … rë*vyèⁿ* … pro*shèⁿ*
@@ -3207,52 +3217,56 @@ title.it: Se finisci la zuppa
 voices: f m f m f m f m f m f m f
 
 dialogue:
-- Si tu finis ta soupe, tu auras un dessert.
-  es: Si te acabas la sopa, tendrás postre.
-  pron.es: … sup … o*ra* …
-  it: Se finisci la zuppa, avrai un dolce.
-  pron.it: … sup … o*ra* …
-- Quel dessert ?
-  es: ¿Qué postre?
-  it: Quale dolce?
+- Si tu finis ta soupe, tu auras un dessert, ce soir, comme hier.
+  es: Si te acabas la sopa, tendrás postre, esta noche, como ayer.
+  pron.es: … sup … o*ra* … dè*sè‣r* …
+  it: Se finisci la zuppa, avrai un dolce, stasera, come ieri.
+  pron.it: … sup … o*ra* … dè*ssè‣r* …
+- Maman ! Quel dessert ?
+  es: ¡Mamá! ¿Qué postre?
+  it: Mamma! Quale dolce?
 - Si tu la finis, tu verras.
   es: Si te la acabas, ya verás.
   pron.es: … vè*ra*
   it: Se la finisci, vedrai.
   pron.it: … vè*ra*
-- Si je ne la finis pas ?
-  es: ¿Y si no la acabo?
-  it: E se non la finisco?
-- Si tu ne la finis pas, pas de dessert.
-  es: Si no te la acabas, no hay postre.
-  it: Se non la finisci, niente dolce.
-- Et si j'en mange la moitié ?
-  es: ¿Y si me como la mitad?
+- Mais moi ? Si je ne la finis pas ?
+  es: ¿Y yo? ¿Y si no la acabo?
+  it: Ma io? E se non la finisco?
+- Si tu ne la finis pas, pas de dessert, c'est la règle.
+  es: Si no te la acabas, no hay postre, es la norma.
+  pron.es: … règl(ë)
+  it: Se non la finisci, niente dolce, è la regola.
+  pron.it: … règl(ë)
+- Alors ? Et si j'en mange la moitié ?
+  es: ¿Y entonces? ¿Y si me como la mitad?
   pron.es: … mua*tye*
-  it: E se ne mangio la metà?
+  it: E allora? E se ne mangio la metà?
   pron.it: … mua*tye*
 - La moitié du dessert.
   es: La mitad del postre.
   it: La metà del dolce.
-- Et si je mange toute la soupe et le pain ?
-  es: ¿Y si me como toda la sopa y el pan?
-  it: E se mangio tutta la zuppa e il pane?
-- Je te lirai une histoire.
-  es: Te leeré un cuento.
-  pron.es: … li*re* … is*tua‣r*
-  it: Ti leggerò una storia.
-  pron.it: … li*re* … is*tua‣r*
+- Bon. Et si je mange toute la soupe et le pain ?
+  es: Vale. ¿Y si me como toda la sopa y el pan?
+  it: Va bene. E se mangio tutta la zuppa e il pane?
+- Je te lirai une histoire, dans ton lit, avant de dormir. Je laisse la porte ouverte.
+  es: Te leeré un cuento, en tu cama, antes de dormir. Dejo la puerta abierta.
+  pron.es: … li*re* … is*tua‣r* … dOr*mi‣r* … u*vèrt*
+  it: Ti leggerò una storia, nel tuo letto, prima di dormire. Lascio la porta aperta.
+  pron.it: … li*re* … is*tua‣r* … dOr*mi‣r* … u*vèrt*
 - Deux histoires ?
   es: ¿Dos cuentos?
   pron.es: … is*tua‣r*
   it: Due storie?
   pron.it: … is*tua‣r*
-- Deux, si tu te couches tout de suite après.
-  es: Dos, si te acuestas enseguida, después.
-  it: Due, se vai a letto subito dopo.
-- D'accord... Voilà ! Le dessert ?
-  es: Vale... ¡Ya está! ¿El postre?
-  it: D'accordo... Ecco! Il dolce?
+- Deux, si tu te couches tout de suite après le dîner, sans discuter.
+  es: Dos, si te acuestas enseguida, después de cenar, sin discutir. [después de la cena]
+  pron.es: … di*ne* … diskü*te*
+  it: Due, se vai a letto subito dopo cena, senza discutere.
+  pron.it: … di*ne* … diskü*te*
+- Bon, donc. D'accord... Voilà ! Le dessert ?
+  es: Bueno, pues. Vale... ¡Ya está! ¿El postre? [entonces]
+  it: Bene, quindi. D'accordo... Ecco! Il dolce?
 - Le dessert, c'est la soupe de demain.
   es: El postre es la sopa de mañana.
   it: Il dolce è la zuppa di domani.
@@ -3444,57 +3458,67 @@ title: Les pommes que j'ai achetées
 title.es: Las manzanas que compré
 title.it: Le mele che ho comprato
 
-voices: f m f m f m f m f m f m f
+voices: f m f m f m f m f m f m f m f
 
 dialogue:
-- Monsieur, les pommes que vous m'avez vendues hier...
-  es: Oiga, las manzanas que me vendió ayer...
+- Monsieur, les pommes que vous m'avez vendues hier... J'ai un problème avec elles.
+  es: Oiga, las manzanas que me vendió ayer... Tengo un problema con ellas.
   pron.es: … ma*ve* vaⁿ*dü* …
-  it: Signore, le mele che mi ha venduto ieri...
+  it: Signore, le mele che mi ha venduto ieri... Ho un problema con quelle.
   pron.it: … ma*ve* vaⁿ*dü* …
-- Oui ?
-  es: ¿Sí?
-  it: Sì?
-- Je les ai goûtées. Elles sont farineuses.
-  es: Las he probado. Están harinosas.
-  pron.es: … gu*te* … fari*nø‣z*
-  it: Le ho assaggiate. Sono farinose.
-  pron.it: … gu*te* … fari*nø‣z*
-- Toutes ?
-  es: ¿Todas?
-  it: Tutte?
-- Toutes celles que j'ai mangées.
-  es: Todas las que he comido.
-  pron.es: … maⁿ*že*
-  it: Tutte quelle che ho mangiato.
-  pron.it: … maⁿ*že*
-- Vous en avez mangé combien ?
-  es: ¿Cuántas ha comido?
-  it: Quante ne ha mangiate?
+- Bonjour. Oui ?
+  es: Buenos días. ¿Sí?
+  it: Buongiorno. Sì?
+- Je les ai goûtées. Elles sont farineuses, et pas sucrées du tout.
+  es: Las he probado. Están harinosas, y nada dulces. [y no dulces del todo]
+  pron.es: … gu*te* … fari*nø‣z* … sü*kre* …
+  it: Le ho assaggiate. Sono farinose, e per niente dolci.
+  pron.it: … gu*te* … fari*nø‣z* … sü*kre* …
+- Toutes, vraiment ?
+  es: ¿Todas, de verdad?
+  it: Tutte, davvero?
+- Toutes celles que j'ai mangées, une par une.
+  es: Todas las que he comido, una por una. [una a una]
+  pron.es: … maⁿ*že* …
+  it: Tutte quelle che ho mangiato, una per una.
+  pron.it: … maⁿ*že* …
+- Alors. Vous en avez mangé combien ?
+  es: Vale. ¿Cuántas ha comido?
+  it: Allora. Quante ne ha mangiate?
 - Six.
   es: Seis.
   it: Sei.
-- Six pommes farineuses ? Et vous avez continué ?
-  es: ¿Seis manzanas harinosas? ¿Y ha seguido comiendo?
+- Quoi ? Six pommes farineuses ? Et vous avez continué ?
+  es: ¿Cómo? ¿Seis manzanas harinosas? ¿Y ha seguido comiendo?
   pron.es: … koⁿtinü*e*
-  it: Sei mele farinose? E ha continuato?
+  it: Come? Sei mele farinose? E ha continuato?
   pron.it: … koⁿtinü*e*
-- Je voulais être sûre.
-  es: Quería estar segura.
-  pron.es: … sü‣r
-  it: Volevo essere sicura.
-  pron.it: … sü‣r
-- Et les autres ?
-  es: ¿Y las demás?
-  it: E le altre?
-- Les autres, je les ai rapportées.
-  es: Las demás, se las he devuelto.
-  pron.es: … rapOr*te*
-  it: Le altre le ho riportate.
-  pron.it: … rapOr*te*
-- Il y en a deux.
-  es: Hay dos.
-  it: Ce ne sono due.
+- Je voulais être sûre de mon avis.
+  es: Quería estar segura de mi opinión.
+  pron.es: … sü‣r … a*vi*
+  it: Volevo essere sicura del mio parere.
+  pron.it: … sü‣r … a*vi*
+- Et vous êtes sûre, maintenant ?
+  es: ¿Y ahora está segura? [es segura]
+  it: E ora è sicura?
+- Oui, tout à fait. Dans tous les cas, elles sont farineuses.
+  es: Sí, del todo. En cualquier caso, son harinosas.
+  pron.es: … ka …
+  it: Sì, del tutto. In ogni caso sono farinose.
+  pron.it: … ka …
+- Bon. Et les autres ?
+  es: Vale. ¿Y las demás?
+  it: Bene. E le altre?
+- Les autres, je les ai rapportées ce matin.
+  es: Las demás, se las he devuelto esta mañana.
+  pron.es: … rapOr*te* …
+  it: Le altre le ho riportate stamattina.
+  pron.it: … rapOr*te* …
+- Il y en a deux, ici, sur le comptoir.
+  es: Hay dos, aquí, en el mostrador.
+  pron.es: … koⁿ*tua‣r*
+  it: Ce ne sono due, qui, sul banco.
+  pron.it: … koⁿ*tua‣r*
 - Oui. Les deux que mon mari n'a pas mangées.
   es: Sí. Las dos que mi marido no se ha comido.
   pron.es: … na …
