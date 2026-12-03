@@ -1254,8 +1254,8 @@ title.it: Sarà il postino
 
 voices: f m f m f m f m f m f m m
 dialogue:
-- Who's ringing the doorbell? It's only seven in the morning!
-  it: Chi suona il campanello? Sono solo le sette del mattino!
+- Who's ringing the doorbell? It's only seven in the morning! I can't believe it.
+  it: Chi suona il campanello? Sono solo le sette del mattino! Non ci credo.
   pron.it: … *do‣*bel … *se*vën …
 - It must be the postman. He's always early.
   it: Sarà il postino. È sempre in anticipo.
@@ -1266,15 +1266,16 @@ dialogue:
 - Then it might be Mrs Green from next door.
   it: Allora potrebbe essere la signora Green della porta accanto.
   pron.it: … mait … *mi*ssiz gri‣n …
-- It can't be her. She's on holiday in Spain.
-  it: Non può essere lei. È in vacanza in Spagna.
-  pron.it: … spein
+- It can't be her. She's on holiday in Spain. She's not around here.
+  it: Non può essere lei. È in vacanza in Spagna. Non è da queste parti.
+  pron.it: … spein …
 - Who else could it be at this time?
   it: Chi altro potrebbe essere a quest'ora?
-- Well, I'm not going down. It's too cold.
-  it: Beh, io non scendo. Fa troppo freddo.
-- I'm not going either. Let's wait a little.
-  it: Non scendo nemmeno io. Aspettiamo un po'.
+- Well, I'm not going down. It's too cold. I'm a bit tired.
+  it: Beh, io non scendo. Fa troppo freddo. Sono un po' stanca.
+- I'm not going either. Let's wait a little. I'm pulling the blanket over my head.
+  it: Non scendo nemmeno io. Aspettiamo un po'. Mi tiro la coperta sopra la testa.
+  pron.it: … *pu*ling …
 - It's ringing again! It must be someone we know.
   it: Suona di nuovo! Dev'essere qualcuno che conosciamo.
 - Then it must be our son. He's lost his keys again.
@@ -1286,6 +1287,7 @@ dialogue:
   it: Scendo a vedere. Tu resta a letto.
 - Hi, Dad! I've lost my keys again.
   it: Ciao, papà! Ho perso di nuovo le chiavi.
+  pron.it: … ki‣z …
 
 notes.it:
 1. Who's ringing the doorbell? It's only seven in the morning!: doorbell, il campanello della porta: ring the doorbell, "suonare il campanello". Seven in the morning, "le sette del mattino", con in.
@@ -1338,7 +1340,7 @@ numeral.pron.it: *le*ssën *sik*sti-faiv
 title: The local
 title.it: Il pub di quartiere
 
-voices: f f f f f f f f f f f f
+voices: f f f f f f f f f f f f f f
 dialogue:
 - The pub near your home is called "the local".
   it: Il pub vicino a casa tua si chiama "the local" (il locale, quello di zona).
@@ -1349,6 +1351,9 @@ dialogue:
 - You order at the bar and pay there.
   it: Si ordina al banco e si paga lì.
   pron.it: … *o‣*dër … ba‣r …
+- Sometimes the bar is busy, so wait a moment.
+  it: A volte il bancone è pieno, quindi aspetta un momento.
+  pron.it: … ba‣r …
 - The landlord, who runs the pub, lives upstairs.
   it: Il gestore, che dirige il pub, abita al piano di sopra.
   pron.it: … *lènd*lo‣d … ranz …
@@ -1372,6 +1377,9 @@ dialogue:
 - The team that knows most wins, and everyone has a good evening.
   it: La squadra che ne sa di più vince, e tutti passano una bella serata.
   pron.it: … ti‣m … nouz … winz …
+- Lots of pubs welcome the whole family.
+  it: Molti pub accolgono tutta la famiglia.
+  pron.it: lots … pabz … houl …
 - A good local is where you feel at home.
   it: Un buon pub di quartiere è dove ci si sente a casa.
   pron.it: … fi‣l …
@@ -1419,14 +1427,14 @@ numeral.pron.it: *le*ssën *sik*sti-siks
 title: Mr Brown
 title.it: Il signor Brown
 
-voices: f m f m f m f m f m f m
+voices: f m f m f m f m f m m f m
 dialogue:
 - Good morning! Can I borrow your ladder, please?
   it: Buongiorno! Posso prendere in prestito la sua scala, per favore?
   pron.it: … *bo*rou …
-- Sorry, I've lent it to Mr Brown. He asked me on Monday.
-  it: Mi dispiace, l'ho prestata al signor Brown. Me l'ha chiesta lunedì.
-  pron.it: … lent … braun … a‣skt … *man*dei
+- Sorry, I've lent it to Mr Brown. He asked me on Monday. He promised to bring it back on Friday.
+  it: Mi dispiace, l'ho prestata al signor Brown. Me l'ha chiesta lunedì. Ha promesso di riportarla venerdì.
+  pron.it: … lent … braun … a‣skt … *man*dei … *pro*mist … *frai*dei
 - Mr Brown? But he borrowed mine last week.
   it: Il signor Brown? Ma ha preso in prestito la mia la settimana scorsa.
   pron.it: … *bo*roud …
@@ -1447,8 +1455,12 @@ dialogue:
 - Yes, and he always says thank you very much.
   it: Sì, e dice sempre grazie mille.
   pron.it: … sez …
-- Let's go to his house and get our things back.
-  it: Andiamo a casa sua a riprenderci le nostre cose.
+- I still don't trust him with my tools.
+  it: Non mi fido ancora di lui con i miei attrezzi.
+  pron.it: … trast … tu‣lz
+- Let's go to his house and get our things back. Let's see what happens.
+  it: Andiamo a casa sua a riprenderci le nostre cose. Vediamo che cosa succede.
+  pron.it: … *hè*pënz
 - Good idea. I'll take my ladder.
   it: Buona idea. Porto la mia scala.
 - Your ladder? He's got that too!
@@ -1523,6 +1535,7 @@ dialogue:
   pron.it: … wi‣d gon …
 - I wish we'd won the lottery. We'd be in Spain now.
   it: Vorrei che avessimo vinto alla lotteria. Adesso saremmo in Spagna.
+  pron.it: … wisc' wi‣d …
 - And I wish I'd brought a book.
   it: E vorrei aver portato un libro.
   pron.it: … buk
@@ -1534,14 +1547,15 @@ dialogue:
 - I wish you'd stop complaining.
   it: Vorrei che la smettessi di lamentarti.
   pron.it: … yu‣d … këm*plei*ning
-- I'm not complaining. I'm just saying it's cold.
-  it: Non mi lamento. Dico solo che fa freddo.
-  pron.it: … *sei*ing …
-- Shall we walk along the pier?
-  it: Facciamo una passeggiata sul molo?
-  pron.it: … ë*long* … pië
-- In this rain? If only it would stop!
-  it: Con questa pioggia? Se solo smettesse!
+- I'm not complaining. I'm just saying it's cold. It's not funny, you know.
+  it: Non mi lamento. Dico solo che fa freddo. Non è divertente, sai.
+  pron.it: … këm*plei*ning … *sei*ing …
+- Shall we walk along the pier? We can get away from the wind there.
+  it: Facciamo una passeggiata lungo il molo? Lì possiamo stare lontano dal vento.
+  pron.it: … ë*long* … pië … wind …
+- In this rain? If only it would stop! The rain is coming through my coat.
+  it: Con questa pioggia? Se solo smettesse! La pioggia mi passa attraverso il cappotto.
+  pron.it: … θru‣ …
 - All right. What do you wish for, then?
   it: Va bene. Che cosa vorresti tu, allora?
 - I wish I'd married a man who hates the seaside.
@@ -1600,26 +1614,27 @@ title.it: Un appuntamento al buio
 
 voices: m f m f m f m f m f m
 dialogue:
-- Hello, Sue? I'm Tom. This is my first blind date.
-  it: Ciao, Sue? Sono Tom. È il mio primo appuntamento al buio.
-  pron.it: … blaind deit
-- Mine too. I've been waiting for an hour.
-  it: Anche il mio. Aspetto da un'ora.
+- Hello, Sue? I'm Tom. This is my first blind date. In fact, I'm a bit nervous.
+  it: Ciao, Sue? Sono Tom. È il mio primo appuntamento al buio. In realtà sono un po' agitato.
+  pron.it: … blaind deit … fèkt … *në‣*vës
+- Mine too. I've been waiting for an hour. The coffee is cold, and this city is noisy.
+  it: Anche il mio. Aspetto da un'ora. Il caffè è freddo, e questa città è rumorosa.
+  pron.it: … *noi*zi
 - So have I! I'm always early.
   it: Anch'io! Sono sempre in anticipo.
-- So am I. And I love jazz.
-  it: Anch'io. E amo il jazz.
-  pron.it: … gèz
+- So am I. And I love jazz. I prefer the old kind.
+  it: Anch'io. E amo il jazz. Preferisco quello tradizionale.
+  pron.it: … gèz … pri*fë‣* …
 - So do I! But I don't like crowds.
   it: Anch'io! Ma non mi piace la folla.
   pron.it: … kraudz
-- Neither do I. I've never been to Paris.
-  it: Neanch'io. Non sono mai stata a Parigi.
-  pron.it: *nai*dhë … *pè*ris
+- Neither do I. I've never been to Paris. I'd love to go one day.
+  it: Neanch'io. Non sono mai stata a Parigi. Mi piacerebbe andarci un giorno.
+  pron.it: *nai*dhë … *pè*ris …
 - Neither have I! There are too many people there.
   it: Neanch'io! Lì c'è troppa gente.
-- And I can't cook. I eat out every day.
-  it: E io non so cucinare. Mangio fuori ogni giorno.
+- And I can't cook. I eat out every day. Cooking is hard for me.
+  it: E io non so cucinare. Mangio fuori ogni giorno. Cucinare è difficile per me.
 - Neither can I. I only make sandwiches.
   it: Neanch'io. Faccio solo panini.
 - Then who's going to make dinner?
@@ -1683,9 +1698,9 @@ title.it: Ricordate, ricordate
 
 voices: f f f f f f f f f f f f f
 dialogue:
-- On the fifth of November people in Britain make bonfires and watch fireworks.
-  it: Il cinque novembre in Gran Bretagna si fanno falò e si guardano i fuochi d'artificio.
-  pron.it: … fifθ … nou*vem*bë … *bri*tën … *bon*faiëz … *faië*wë‣ks
+- On the fifth of November people in Britain make bonfires and watch fireworks. Everyone joins in across the country.
+  it: Il cinque novembre in Gran Bretagna si fanno falò e si guardano i fuochi d'artificio. Tutto il paese partecipa.
+  pron.it: … fifθ … nou*vem*bë … *bri*tën … *bon*faiëz … *faië*wë‣ks … gioinz … ë*kros* …
 - The night is called Bonfire Night, or Guy Fawkes Night.
   it: La notte si chiama Bonfire Night, o Guy Fawkes Night.
   pron.it: … *bon*faië … gai fo‣ks …
@@ -1695,13 +1710,15 @@ dialogue:
 - Some men had put gunpowder in a cellar under Parliament.
   it: Alcuni uomini avevano messo della polvere da sparo in una cantina sotto il Parlamento.
   pron.it: … men … *gan*paudër … *se*lër *an*dë *pa‣*lëmënt
-- But a secret letter had warned the king's men.
-  it: Ma una lettera segreta aveva avvertito gli uomini del re.
-  pron.it: … *le*të … wo‣nd … kingz …
+- But a secret letter had warned the king's men. It was an important warning.
+  it: Ma una lettera segreta aveva avvertito gli uomini del re. Fu un avvertimento importante.
+  pron.it: … *le*të … wo‣nd … kingz men … *wo‣*ning
 - A man was found in the cellar with the gunpowder.
   it: Un uomo fu trovato nella cantina con la polvere da sparo.
+  pron.it: … *se*lë … *gan*paudë
 - His name was Guy Fawkes.
   it: Si chiamava Guy Fawkes.
+  pron.it: … gai fo‣ks
 - The plot failed, and the king was safe.
   it: Il complotto fallì, e il re fu salvo.
   pron.it: … plot feild … king … seif
