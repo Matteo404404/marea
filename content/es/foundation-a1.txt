@@ -2054,11 +2054,11 @@ dialogue:
   pron.en: boï a a*cér* la *com*pra. ¿nécé*ssi*tass *al*go?
   it: Vado a fare la spesa. Hai bisogno di qualcosa?
   pron.it: boi a a*θer* la *com*pra. ¿neθe*ssi*tas *al*go?
-- Sí. ¿Puedes traerme pan? En casa no hay pan.
-  en: Yes. Can you bring me [some] bread? There's no bread at home.
-  pron.en: si. ¿*poué*déss tra*ér*mé pan? én *ca*ssa no aï pan.
-  it: Sì. Puoi portarmi del pane? In casa non c'è pane.
-  pron.it: si. ¿*pue*des tra*er*me pan? en *ca*ssa no ai pan.
+- Sí. ¿Puedes traerme pan? En casa no hay pan. Solo queda un poco de aceite.
+  en: Yes. Can you bring me [some] bread? There's no bread at home. Only a little oil is left.
+  pron.en: si. ¿*poué*déss tra*ér*mé pan? én *ca*ssa no aï pan. *so*lo *ké*da oun *po*co dé a*céï*té.
+  it: Sì. Puoi portarmi del pane? In casa non c'è pane. Resta solo un po' d'olio.
+  pron.it: si. ¿*pue*des tra*er*me pan? en *ca*ssa no ai pan. *so*lo *che*da un *po*co de a*θei*te.
 - Claro. ¿Algo más?
   en: Of course. Anything else?
   pron.en: *cla*ro. ¿*al*go mass?
@@ -2070,25 +2070,25 @@ dialogue:
   it: Latte, uova e pomodori.
   pron.it: *le*ce, *ue*bos i to*ma*tes.
 - ¿Por qué no me escribes una lista? Así no olvidamos nada.
-  en: Why don't you write me a list? That way we won't forget anything. (That way we don't forget nothing.)
+  en: Why don't you write me a list? That way we won't forget anything.
   pron.en: ¿por ké no mé éss*cri*béss *ou*na *liss*ta? a*ssi* no olbi*da*moss *na*da.
   it: Perché non mi scrivi una lista? Così non dimentichiamo niente.
   pron.it: ¿por che no me es*cri*bes *u*na *lis*ta? a*ssi* no olbi*da*mos *na*da.
-- Porque siempre la olvidas en casa, y luego no sabes qué comprar.
-  en: Because you always forget it at home, and then you don't know what to buy.
-  pron.en: *por*ké *siém*pré la ol*bi*dass én *ca*ssa, i *loué*go no *sa*béss ké com*prar*.
-  it: Perché la dimentichi sempre a casa, e poi non sai che cosa comprare.
-  pron.it: *por*che *siem*pre la ol*bi*das en *ca*ssa, i *lue*go no *sa*bes che com*prar*.
+- Porque siempre la olvidas en casa, y luego no sabes qué comprar. Demasiadas veces.
+  en: Because you always forget it at home, and then you don't know what to buy. Far too often. (Too many times.)
+  pron.en: *por*ké *siém*pré la ol*bi*dass én *ca*ssa, i *loué*go no *sa*béss ké com*prar*. déma*ssia*dass *bé*céss.
+  it: Perché la dimentichi sempre a casa, e poi non sai che cosa comprare. Troppe volte.
+  pron.it: *por*che *siem*pre la ol*bi*das en *ca*ssa, i *lue*go no *sa*bes che com*prar*. dema*ssia*das *be*θes.
 - Bueno, pues dímelo otra vez.
   en: All right, then, tell it to me again. (Well, then, tell-me-it another time.)
   pron.en: *boué*no, pouéss *di*mélo *o*tra béç.
   it: Va bene, allora dimmelo un'altra volta.
   pron.it: *bue*no, pues *di*melo *o*tra beθ.
-- Pan, leche, huevos y tomates.
-  en: Bread, milk, eggs and tomatoes.
-  pron.en: pan, *lé*tché, *oué*boss i to*ma*téss.
-  it: Pane, latte, uova e pomodori.
-  pron.it: pan, *le*ce, *ue*bos i to*ma*tes.
+- Pan, leche, huevos y tomates. Seguro que es todo.
+  en: Bread, milk, eggs and tomatoes. I'm sure that's everything. (Sure that it is all.)
+  pron.en: pan, *lé*tché, *oué*boss i to*ma*téss. sé*gou*ro ké éss *to*do.
+  it: Pane, latte, uova e pomodori. Sicuramente è tutto.
+  pron.it: pan, *le*ce, *ue*bos i to*ma*tes. se*gu*ro che es *to*do.
 - Pan, leche, huevos... ¿y qué más?
   en: Bread, milk, eggs... and what else?
   pron.en: pan, *lé*tché, *oué*boss... ¿i ké mass?
@@ -2174,7 +2174,7 @@ title: ¡Levántate!
 title.en: Get up!
 title.it: Alzati!
 
-voices: m f m f m f m f m
+voices: f m f m f m f m f m f
 dialogue:
 - ¡Nacho! Son las siete y media. ¡Levántate! Tienes que ir al colegio.
   en: Nacho! It's half past seven. Get up! You have to go to school. (You have that to go to the school.)
@@ -2186,6 +2186,16 @@ dialogue:
   pron.en: *cin*co mi*nou*toss mass, ma*ma*... éss ké *tén*go *soué*gno.
   it: Ancora cinque minuti, mamma... È che ho sonno.
   pron.it: *θin*co mi*nu*tos mas, ma*ma*... es che *ten*go *sue*gno.
+- No hay tiempo para más. ¡Rápido, chico!
+  en: There's no more time. Quick, kid!
+  pron.en: no aï *tiém*po *pa*ra mass. ¡*ra*pido, *tchi*co!
+  it: Non c'è più tempo. Svelto, ragazzo!
+  pron.it: no ai *tiem*po *pa*ra mas. ¡*rra*pido, *ci*co!
+- Vale, vale, ya lo sé. Debo encontrar mi reloj.
+  en: Fine, fine, I know it already. I must find my watch.
+  pron.en: *ba*lé, *ba*lé, ya lo sé. *dé*bo éncon*trar* mi ré*loH*.
+  it: Va bene, va bene, lo so già. Devo trovare il mio orologio.
+  pron.it: *ba*le, *ba*le, ia lo se. *de*bo encon*trar* mi rre*loχ*.
 - ¡Ya! Vas a llegar tarde, y el autobús no espera.
   en: Now! You're going to be late, and the bus won't wait.
   pron.en: ¡ya! bass a yé*gar* *tar*dé, i él aouto*bouss* no éss*pé*ra.
@@ -2292,7 +2302,7 @@ title: Antes
 title.en: In the old days
 title.it: Una volta
 
-voices: m f m f m f m f
+voices: f m f m f m f m f m
 dialogue:
 - Abuelo, ¿cómo era Madrid antes? Yo no me lo imagino.
   en: Grandad, what was Madrid like before? I can't imagine it. (I don't imagine it to myself.)
@@ -2309,11 +2319,11 @@ dialogue:
   pron.en: ¿i ké a*ci*ass loss do*min*goss, *couan*do *é*rass *ni*gno?
   it: E che cosa facevi la domenica, quando eri bambino?
   pron.it: ¿i che a*θi*as los do*min*gos, *cuan*do *e*ras *ni*gno?
-- Iba al Retiro con mis padres. Mi madre siempre llevaba bocadillos.
-  en: I went to the Retiro with my parents. My mother always took sandwiches.
-  pron.en: *i*ba al ré*ti*ro con miss *pa*dréss. mi *ma*dré *siém*pré yé*ba*ba boca*di*yoss.
-  it: Andavo al Retiro con i miei genitori. Mia madre portava sempre dei panini.
-  pron.it: *i*ba al rre*ti*ro con mis *pa*dres. mi *ma*dre *siem*pre glie*ba*ba boca*di*glios.
+- Iba al Retiro con mis padres. Mi madre siempre llevaba bocadillos. Era un gran parque.
+  en: I went to the Retiro with my parents. My mother always took sandwiches. It was a great park.
+  pron.en: *i*ba al ré*ti*ro con miss *pa*dréss. mi *ma*dré *siém*pré yé*ba*ba boca*di*yoss. *é*ra oun gran *par*ké.
+  it: Andavo al Retiro con i miei genitori. Mia madre portava sempre dei panini. Era un gran parco.
+  pron.it: *i*ba al rre*ti*ro con mis *pa*dres. mi *ma*dre *siem*pre glie*ba*ba boca*di*glios. *e*ra un gran *par*che.
 - ¿Y tenías móvil, como yo?
   en: And did you have a mobile, like me?
   pron.en: ¿i té*ni*ass *mo*bil, *co*mo yo?
@@ -2324,6 +2334,16 @@ dialogue:
   pron.en: no, *i*Ha. no a*bi*a *mo*biléss ni ordéna*do*réss.
   it: No, cara. Non c'erano cellulari né computer.
   pron.it: no, *i*χa. no a*bi*a *mo*biles ni ordena*do*res.
+- ¿Y no te aburrías, sin nada que hacer?
+  en: And weren't you bored, with nothing to do?
+  pron.en: ¿i no té abou*rri*ass, sin *na*da ké a*cér*?
+  it: E non ti annoiavi, senza niente da fare?
+  pron.it: ¿i no te abu*rri*as, sin *na*da che a*θer*?
+- Para nada. Éramos muy felices, hija.
+  en: Not at all. We were very happy, love.
+  pron.en: *pa*ra *na*da. *é*ramoss moui fé*li*céss, *i*Ha.
+  it: Per niente. Eravamo molto felici, cara.
+  pron.it: *pa*ra *na*da. *e*ramos mui fe*li*θes, *i*χa.
 - Entonces, ¿cómo llamabas a la abuela?
   en: So how did you ring Grandma?
   pron.en: én*ton*céss, ¿*co*mo ya*ma*bass a la a*boué*la?
@@ -2409,7 +2429,7 @@ title: Se lo he dicho
 title.en: I've told her
 title.it: Gliel'ho detto
 
-voices: m f m f m f m f m f
+voices: m f m f m f m f m f m f
 dialogue:
 - ¿Has visto a Marta hoy, en la oficina?
   en: Have you seen Marta today, at the office?
@@ -2421,16 +2441,16 @@ dialogue:
   pron.en: si, la é *biss*to *éss*ta ma*gna*na.
   it: Sì, l'ho vista stamattina.
   pron.it: si, la e *bis*to *es*ta ma*gna*na.
-- ¿Le has dado el informe? Es para hoy.
-  en: Have you given her the report? It's needed today. (To her have you given the report? It is for today.)
-  pron.en: ¿lé ass *da*do él in*for*mé? éss *pa*ra oï.
-  it: Le hai dato il rapporto? È per oggi.
-  pron.it: ¿le as *da*do el in*for*me? es *pa*ra oi.
-- Sí, se lo he dado.
-  en: Yes, I've given it to her. (Yes, to-her it I have given.)
-  pron.en: si, sé lo é *da*do.
-  it: Sì, gliel'ho dato.
-  pron.it: si, se lo e *da*do.
+- ¿Le has dado el informe? Es para hoy, o hay problemas.
+  en: Have you given her the report? It's needed today, or there'll be trouble. (It is for today, or there are problems.)
+  pron.en: ¿lé ass *da*do él in*for*mé? éss *pa*ra oï, o aï pro*blé*mass.
+  it: Le hai dato il rapporto? È per oggi, o ci saranno guai.
+  pron.it: ¿le as *da*do el in*for*me? es *pa*ra oi, o ai pro*ble*mas.
+- Sí, se lo he dado. Por supuesto.
+  en: Yes, I've given it to her. Of course.
+  pron.en: si, sé lo é *da*do. por sou*pouéss*to.
+  it: Sì, gliel'ho dato. Certo.
+  pron.it: si, se lo e *da*do. por su*pues*to.
 - ¿Y le has dicho que es para el jefe?
   en: And have you told her it's for the boss?
   pron.en: ¿i lé ass *di*tcho ké éss *pa*ra él *Hé*fé?
@@ -2441,6 +2461,16 @@ dialogue:
   pron.en: si, sé lo é *di*tcho.
   it: Sì, gliel'ho detto.
   pron.it: si, se lo e *di*cio.
+- ¿Y cómo estaba? ¿Tenía prisa?
+  en: And how was she? Was she in a hurry?
+  pron.en: ¿i *co*mo éss*ta*ba? ¿té*ni*a *pri*ssa?
+  it: E com'era? Aveva fretta?
+  pron.it: ¿i *co*mo es*ta*ba? ¿te*ni*a *pri*ssa?
+- Sí, mucha. Estaba hablando por teléfono.
+  en: Yes, very much. She was talking on the phone.
+  pron.en: si, *mou*tcha. éss*ta*ba a*blan*do por té*lé*fono.
+  it: Sì, molta. Parlava al telefono.
+  pron.it: si, *mu*cia. es*ta*ba a*blan*do por te*le*fono.
 - ¿Y qué ha dicho, al final?
   en: And what did she say in the end? (And what has she said, at the end?)
   pron.en: ¿i ké a *di*tcho, al fi*nal*?
@@ -2536,18 +2566,18 @@ title: ¿Te gusta el cine?
 title.en: Do you like the cinema?
 title.it: Ti piace il cinema?
 
-voices: m f m f m f m f m f
+voices: m f m f m f m f m f m f
 dialogue:
-- ¿Te gusta el cine? Podemos ir el sábado.
-  en: Do you like the cinema? (To you pleases the cinema?) We could go on Saturday.
-  pron.en: ¿té *gouss*ta él *ci*né? po*dé*moss ir él *sa*bado.
-  it: Ti piace il cinema? Possiamo andare sabato.
-  pron.it: ¿te *gus*ta el *θi*ne? po*de*mos ir el *sa*bado.
-- Me encanta. ¿Y a ti?
-  en: I love it. And you?
-  pron.en: mé én*can*ta. ¿i a ti?
-  it: Adoro. E a te?
-  pron.it: me en*can*ta. ¿i a ti?
+- ¿Te gusta el cine? Podemos ir el sábado, si quieres.
+  en: Do you like the cinema? (To you pleases the cinema?) We could go on Saturday, if you like.
+  pron.en: ¿té *gouss*ta él *ci*né? po*dé*moss ir él *sa*bado, si *kié*réss.
+  it: Ti piace il cinema? Possiamo andare sabato, se vuoi.
+  pron.it: ¿te *gus*ta el *θi*ne? po*de*mos ir el *sa*bado, si *chie*res.
+- Me encanta. ¿Y a ti? Es un plan genial.
+  en: I love it. And you? It's a brilliant plan.
+  pron.en: mé én*can*ta. ¿i a ti? éss oun plan Hé*nial*.
+  it: Adoro. E a te? È un programma geniale.
+  pron.it: me en*can*ta. ¿i a ti? es un plan χe*nial*.
 - A mí también. ¿Te gustan las películas de miedo?
   en: Me too. Do you like horror films? (To you please the films of fear?)
   pron.en: a mi tam*bién*. ¿té *gouss*tan lass pé*li*coulass dé *mié*do?
@@ -2568,6 +2598,16 @@ dialogue:
   pron.en: tam*po*co, la bér*dad*.
   it: Neanche, a dire il vero.
   pron.it: tam*po*co, la ber*da*.
+- ¿Y las de aventuras? Esas sí que son un buen plan.
+  en: And adventure films? Now those are a good plan.
+  pron.en: ¿i lass dé abén*tou*rass? *é*ssass si ké son oun bouén plan.
+  it: E quelli d'avventura? Quelli sì che sono un buon programma.
+  pron.it: ¿i las de aben*tu*ras? *e*ssas si che son un buen plan.
+- Tampoco, me aburren mucho.
+  en: Not those either, they bore me a lot.
+  pron.en: tam*po*co, mé a*bou*rrén *mou*tcho.
+  it: Neanche quelli, mi annoiano molto.
+  pron.it: tam*po*co, me a*bu*rren *mu*cio.
 - Entonces, ¿qué te gusta ver?
   en: So what do you like to watch?
   pron.en: én*ton*céss, ¿ké té *gouss*ta bér?
@@ -2661,13 +2701,13 @@ title: Me duele la cabeza
 title.en: I've got a headache
 title.it: Ho mal di testa
 
-voices: m f m f m f m f m f
+voices: m f m f m f m f m f m f
 dialogue:
-- Buenos días, doctora. Me encuentro muy mal.
-  en: Good morning, Doctor. I feel very unwell. (Myself I find very badly.)
-  pron.en: *boué*noss *di*ass, doc*to*ra. mé én*couén*tro moui mal.
-  it: Buongiorno, dottoressa. Mi sento molto male.
-  pron.it: *bue*nos *di*as, doc*to*ra. me en*cuen*tro mui mal.
+- Buenos días, doctora. Me encuentro muy mal. Tengo el cuerpo muy cansado.
+  en: Good morning, Doctor. I feel very unwell. (Myself I find very badly.) I'm very tired all over.
+  pron.en: *boué*noss *di*ass, doc*to*ra. mé én*couén*tro moui mal. *tén*go él *couér*po moui can*ssa*do.
+  it: Buongiorno, dottoressa. Mi sento molto male. Sono stanco in tutto il corpo.
+  pron.it: *bue*nos *di*as, doc*to*ra. me en*cuen*tro mui mal. *ten*go el *cuer*po mui can*sa*do.
 - Buenos días. ¿Qué le pasa?
   en: Good morning. What's the matter? (What to-you happens?)
   pron.en: *boué*noss *di*ass. ¿ké lé *pa*ssa?
@@ -2688,21 +2728,31 @@ dialogue:
   pron.en: oun *po*co. i éss*toï* moui conssti*pa*do, con *mou*tcha toss.
   it: Un po'. E sono molto raffreddato, con tanta tosse.
   pron.it: un *po*co. i es*toi* mui consti*pa*do, con *mu*cia tos.
-- Es un resfriado. Tiene que descansar y beber mucha agua. No es grave.
-  en: It's a cold. You have to rest and drink lots of water. It's nothing serious.
-  pron.en: éss oun réss*fria*do. *tié*né ké désscan*ssar* i bé*bér* *mou*tcha *a*goua. no éss *gra*bé.
-  it: È un raffreddore. Deve riposare e bere molta acqua. Non è grave.
-  pron.it: es un rres*fria*do. *tie*ne che descan*sar* i be*ber* *mu*cia *a*gua. no es *gra*be.
-- ¿Puedo ir a trabajar mañana, con este resfriado?
-  en: Can I go to work tomorrow, with this cold?
-  pron.en: ¿*poué*do ir a traba*Har* ma*gna*na, con *éss*té réss*fria*do?
-  it: Posso andare a lavorare domani, con questo raffreddore?
-  pron.it: ¿*pue*do ir a traba*χar* ma*gna*na, con *es*te rres*fria*do?
-- ¿Quiere ir a trabajar?
-  en: Do you want to go to work?
-  pron.en: ¿*kié*ré ir a traba*Har*?
-  it: Vuole andare a lavorare?
-  pron.it: ¿*chie*re ir a traba*χar*?
+- ¿Le duele algo más?
+  en: Does anything else hurt?
+  pron.en: ¿lé *doué*lé *al*go mass?
+  it: Le fa male qualcos'altro?
+  pron.it: ¿le *due*le *al*go mas?
+- Sí, me duelen también los ojos.
+  en: Yes, my eyes hurt too.
+  pron.en: si, mé *doué*lén tam*bién* loss *o*Hoss.
+  it: Sì, mi fanno male anche gli occhi.
+  pron.it: si, me *due*len tam*bien* los *o*χos.
+- Es un resfriado. Tiene que descansar y beber mucha agua. No es grave. Con eso es suficiente.
+  en: It's a cold. You have to rest and drink lots of water. It's nothing serious. That is enough.
+  pron.en: éss oun réss*fria*do. *tié*né ké désscan*ssar* i bé*bér* *mou*tcha *a*goua. no éss *gra*bé. con *é*sso éss soufi*cién*té.
+  it: È un raffreddore. Deve riposare e bere molta acqua. Non è grave. Basta questo.
+  pron.it: es un rres*fria*do. *tie*ne che descan*sar* i be*ber* *mu*cia *a*gua. no es *gra*be. con *e*sso es sufi*θien*te.
+- ¿Puedo ir a trabajar mañana, con este resfriado? Es que tengo mucho trabajo.
+  en: Can I go to work tomorrow, with this cold? It's just that I have a lot of work. (It is that I have much work.)
+  pron.en: ¿*poué*do ir a traba*Har* ma*gna*na, con *éss*té réss*fria*do? éss ké *tén*go *mou*tcho tra*ba*Ho.
+  it: Posso andare a lavorare domani, con questo raffreddore? È che ho molto lavoro.
+  pron.it: ¿*pue*do ir a traba*χar* ma*gna*na, con *es*te rres*fria*do? es che *ten*go *mu*cio tra*ba*χo.
+- ¿Quiere ir a trabajar, con tanta tos?
+  en: Do you want to go to work, with this cough?
+  pron.en: ¿*kié*ré ir a traba*Har*, con *tan*ta toss?
+  it: Vuole andare a lavorare, con tutta questa tosse?
+  pron.it: ¿*chie*re ir a traba*χar*, con *tan*ta tos?
 - No.
   en: No.
   pron.en: no.
@@ -2976,7 +3026,7 @@ title: ¿Conoces a Pedro?
 title.en: Do you know Pedro?
 title.it: Conosci Pedro?
 
-voices: m f m f m f m f m f m
+voices: m f m f m f m f m f m f m f m
 dialogue:
 - ¿Conoces a Pedro, el nuevo del gimnasio?
   en: Do you know Pedro, the new one at the gym? (Know you to Pedro, the new of the gym?)
@@ -2988,6 +3038,16 @@ dialogue:
   pron.en: si, lo co*noç*co. éss moui sim*pa*tico, i *a*bla *mou*tcho.
   it: Sì, lo conosco. È molto simpatico, e parla molto.
   pron.it: si, lo co*noθ*co. es mui sim*pa*tico, i *a*bla *mu*cio.
+- ¿Y qué hace en el gimnasio?
+  en: And what does [he] do at the gym?
+  pron.en: ¿i ké *a*cé én él Him*na*ssio?
+  it: E che cosa fa in palestra?
+  pron.it: ¿i che *a*θe en el χim*na*ssio?
+- Da clases de tenis a los niños.
+  en: He teaches tennis to the children. (Gives tennis classes to the children.)
+  pron.en: da *cla*sséss dé *té*niss a loss *ni*gnoss.
+  it: Insegna tennis ai bambini.
+  pron.it: da *cla*sses de *te*nis a los *ni*gnos.
 - ¿Sabes dónde vive?
   en: Do you know where he lives?
   pron.en: ¿*sa*béss *don*dé *bi*bé?
@@ -2998,11 +3058,11 @@ dialogue:
   pron.en: no lo sé. ¿por ké *kié*réss sa*bér*lo?
   it: Non lo so. Perché vuoi saperlo?
   pron.it: no lo se. ¿por che *chie*res sa*ber*lo?
-- Tengo su cartera. Está en mi mesa.
-  en: I've got his wallet. It's on my desk.
-  pron.en: *tén*go sou car*té*ra. éss*ta* én mi *mé*ssa.
-  it: Ho il suo portafoglio. È sulla mia scrivania.
-  pron.it: *ten*go su car*te*ra. es*ta* en mi *me*ssa.
+- Tengo su cartera. Está en mi mesa, al lado del teléfono.
+  en: I've got his wallet. It's on my desk, next to the phone.
+  pron.en: *tén*go sou car*té*ra. éss*ta* én mi *mé*ssa, al *la*do dél té*lé*fono.
+  it: Ho il suo portafoglio. È sulla mia scrivania, accanto al telefono.
+  pron.it: *ten*go su car*te*ra. es*ta* en mi *me*ssa, al *la*do del te*le*fono.
 - ¿Y no puedes llevarla al gimnasio?
   en: Can't you take it to the gym?
   pron.en: ¿i no *poué*déss yé*bar*la al Him*na*ssio?
@@ -3013,16 +3073,26 @@ dialogue:
   pron.en: no. oï él Him*na*ssio éss*ta* cé*rra*do.
   it: No. Oggi la palestra è chiusa.
   pron.it: no. oi el χim*na*ssio es*ta* θe*rra*do.
+- ¿Y quizá mañana?
+  en: And maybe tomorrow?
+  pron.en: ¿i ki*ça* ma*gna*na?
+  it: E forse domani?
+  pron.it: ¿i chi*θa* ma*gna*na?
+- Seguro. Mañana está abierto por la mañana.
+  en: Sure. Tomorrow [it] is open in the morning.
+  pron.en: sé*gou*ro. ma*gna*na éss*ta* a*biér*to por la ma*gna*na.
+  it: Certo. Domani è aperta di mattina.
+  pron.it: se*gu*ro. ma*gna*na es*ta* a*bier*to por la ma*gna*na.
 - ¿Sabes su número de teléfono?
   en: Do you know his phone number?
   pron.en: ¿*sa*béss sou *nou*méro dé té*lé*fono?
   it: Sai il suo numero di telefono?
   pron.it: ¿*sa*bes su *nu*mero de te*le*fono?
-- No. Pero conozco a su novia.
-  en: No. But I know his girlfriend. (No. But I know to his girlfriend.)
-  pron.en: no. *pé*ro co*noç*co a sou *no*bia.
-  it: No. Ma conosco la sua ragazza.
-  pron.it: no. *pe*ro co*noθ*co a su *no*bia.
+- No. Pero conozco a su novia, la de la tienda.
+  en: No. But I know his girlfriend, the one from the shop.
+  pron.en: no. *pé*ro co*noç*co a sou *no*bia, la dé la *tién*da.
+  it: No. Ma conosco la sua ragazza, quella del negozio.
+  pron.it: no. *pe*ro co*noθ*co a su *no*bia, la de la *tien*da.
 - ¿Y sabes dónde vive ella?
   en: And do you know where she lives?
   pron.en: ¿i *sa*béss *don*dé *bi*bé *é*ya?
@@ -3101,7 +3171,7 @@ title: Las mejores naranjas
 title.en: The best oranges
 title.it: Le arance migliori
 
-voices: m f m f m f m f m f
+voices: m f m f m f m f m f m f m f
 dialogue:
 - Buenos días. ¿A cuánto están las naranjas?
   en: Good morning. How much are the oranges? (At how much are the oranges?)
@@ -3113,6 +3183,16 @@ dialogue:
   pron.en: a doss *éou*ross él *ki*lo. son dé ba*lén*cia, moui *fréss*cass.
   it: A due euro al chilo. Sono di Valencia, molto fresche.
   pron.it: a dos *eu*ros el *chi*lo. son de ba*len*θia, mui *fres*cas.
+- ¿Hay naranjas más grandes?
+  en: Are there [any] bigger oranges?
+  pron.en: ¿aï na*ran*Hass mass *gran*déss?
+  it: Ci sono arance più grandi?
+  pron.it: ¿ai na*ran*χas mas *gran*des?
+- Sí, estas de aquí son muy grandes.
+  en: Yes, these [ones] here are very big.
+  pron.en: si, *éss*tass dé a*ki* son moui *gran*déss.
+  it: Sì, queste qui sono molto grandi.
+  pron.it: si, *es*tas de a*chi* son mui *gran*des.
 - ¿Y las de Murcia? Son más baratas.
   en: And the ones from Murcia? (And those of Murcia?) They're cheaper.
   pron.en: ¿i lass dé *mour*cia? son mass ba*ra*tass.
@@ -3123,31 +3203,41 @@ dialogue:
   pron.en: si, *pé*ro son pé*o*réss. lass dé ba*lén*cia son lass mé*Ho*réss.
   it: Sì, ma sono peggiori. Quelle di Valencia sono le migliori.
   pron.it: si, *pe*ro son pe*o*res. las de ba*len*θia son las me*χo*res.
-- ¿Mejores que las de Murcia?
-  en: Better than the ones from Murcia?
-  pron.en: ¿mé*Ho*réss ké lass dé *mour*cia?
-  it: Migliori di quelle di Murcia?
-  pron.it: ¿me*χo*res che las de *mur*θia?
+- ¿Mejores que las de Murcia, de verdad?
+  en: Better than the ones from Murcia, really?
+  pron.en: ¿mé*Ho*réss ké lass dé *mour*cia, dé bér*dad*?
+  it: Migliori di quelle di Murcia, davvero?
+  pron.it: ¿me*χo*res che las de *mur*θia, de ber*da*?
 - Mucho mejores. Y más dulces, con mucho zumo.
   en: Much better. And sweeter, full of juice. (Much better. And sweeter, with much juice.)
   pron.en: *mou*tcho mé*Ho*réss. i mass *doul*céss, con *mou*tcho *çou*mo.
   it: Molto migliori. E più dolci, con molto succo.
   pron.it: *mu*cio me*χo*res. i mas *dul*θes, con *mu*cio *θu*mo.
-- Pues un kilo de las mejores.
-  en: Right, a kilo of the best ones.
-  pron.en: pouéss oun *ki*lo dé lass mé*Ho*réss.
-  it: Allora un chilo delle migliori.
-  pron.it: pues un *chi*lo de las me*χo*res.
+- Pues un kilo de las mejores, por favor.
+  en: Right, a kilo of the best ones, please.
+  pron.en: pouéss oun *ki*lo dé lass mé*Ho*réss, por fa*bor*.
+  it: Allora un chilo delle migliori, per favore.
+  pron.it: pues un *chi*lo de las me*χo*res, por fa*bor*.
+- ¿Quiere una bolsa para llevarlas?
+  en: Would you like a bag to carry them in?
+  pron.en: ¿*kié*ré *ou*na *bol*ssa *pa*ra yé*bar*lass?
+  it: Vuole una borsa per portarle?
+  pron.it: ¿*chie*re *u*na *bol*sa *pa*ra glie*bar*las?
+- Sí, claro, gracias, es muy buena idea.
+  en: Yes, thanks, that's [a] very good idea.
+  pron.en: si, *cla*ro, *gra*ciass, éss moui *boué*na i*dé*a.
+  it: Sì, grazie, è un'ottima idea.
+  pron.it: si, *cla*ro, *gra*θias, es mui *bue*na i*de*a.
 - Aquí tiene. ¿Algo más?
   en: Here you are. (Here [you] have.) Anything else?
   pron.en: a*ki* *tié*né. ¿*al*go mass?
   it: Ecco a Lei. Altro?
   pron.it: a*chi* *tie*ne. ¿*al*go mas?
-- Sí. ¿De dónde es usted?
-  en: Yes. Where are you from?
-  pron.en: si. ¿dé *don*dé éss ouss*téd*?
-  it: Sì. Di dove è Lei?
-  pron.it: si. ¿de *don*de es us*te*?
+- Sí. ¿De dónde es usted, si puedo preguntar?
+  en: Yes. Where are you from, if I may ask?
+  pron.en: si. ¿dé *don*dé éss ouss*téd*, si *poué*do prégoun*tar*?
+  it: Sì. Di dove è Lei, se posso chiedere?
+  pron.it: si. ¿de *don*de es us*te*, si *pue*do pregun*tar*?
 - De Valencia.
   en: From Valencia.
   pron.en: dé ba*lén*cia.
@@ -3226,18 +3316,18 @@ title: ¿Qué estás haciendo?
 title.en: What are you doing?
 title.it: Che cosa stai facendo?
 
-voices: m f m f m f m f m f
+voices: m f m f m f m f m f m f m f m f
 dialogue:
 - ¿Diga?
   en: Hello? (Say?)
   pron.en: ¿*di*ga?
   it: Pronto?
   pron.it: ¿*di*ga?
-- Hola, cariño. ¿Qué estás haciendo a estas horas?
-  en: Hello, darling. What are you doing at this time? (... at these hours?)
-  pron.en: *o*la, ca*ri*gno. ¿ké éss*tass* a*cién*do a *éss*tass *o*rass?
-  it: Ciao, amore. Che cosa stai facendo a quest'ora?
-  pron.it: *o*la, ca*ri*gno. ¿che es*tas* a*θien*do a *es*tas *o*ras?
+- Hola, cariño. ¿Qué estás haciendo a estas horas, en casa?
+  en: Hello, darling. What are you doing at this hour, at home? (... at these hours, at home?)
+  pron.en: *o*la, ca*ri*gno. ¿ké éss*tass* a*cién*do a *éss*tass *o*rass, én *ca*ssa?
+  it: Ciao, amore. Che cosa stai facendo a quest'ora, a casa?
+  pron.it: *o*la, ca*ri*gno. ¿che es*tas* a*θien*do a *es*tas *o*ras, en *ca*ssa?
 - Estoy trabajando. Estoy escribiendo un informe, y es para mañana.
   en: I'm working. I'm writing a report, and it's for tomorrow.
   pron.en: éss*toï* traba*Han*do. éss*toï* ésscri*bién*do oun in*for*mé, i éss *pa*ra ma*gna*na.
@@ -3253,6 +3343,16 @@ dialogue:
   pron.en: éss la *ra*dio. éss*tan* a*blan*do dé *fout*bol.
   it: È la radio. Stanno parlando di calcio.
   pron.it: es la *rra*dio. es*tan* a*blan*do de *fut*bol.
+- ¿Y por qué la tienes tan alta?
+  en: And why [do] you have it so loud?
+  pron.en: ¿i por ké la *tié*néss tan *al*ta?
+  it: E perché la tieni così alta?
+  pron.it: ¿i por che la *tie*nes tan *al*ta?
+- Porque así trabajo mejor.
+  en: Because I work better this way. (Because so I work better.)
+  pron.en: *por*ké a*ssi* tra*ba*Ho mé*Hor*.
+  it: Perché così lavoro meglio.
+  pron.it: *por*che a*ssi* tra*ba*χo me*χor*.
 - ¿De fútbol? Parece un partido.
   en: About football? It sounds like a match. (It seems a match.)
   pron.en: ¿dé *fout*bol? pa*ré*cé oun par*ti*do.
@@ -3263,6 +3363,16 @@ dialogue:
   pron.en: si, éss oun pro*gra*ma dé dé*por*téss.
   it: Sì, è un programma sportivo.
   pron.it: si, es un pro*gra*ma de de*por*tes.
+- ¿Y quién juega?
+  en: And who's playing?
+  pron.en: ¿i kién *Houé*ga?
+  it: E chi gioca?
+  pron.it: ¿i chien *χue*ga?
+- No sé, solo la escucho.
+  en: I don't know, I'm just listening to it.
+  pron.en: no sé, *so*lo la éss*cou*tcho.
+  it: Non so, la ascolto e basta.
+  pron.it: no se, *so*lo la es*cu*cio.
 - Y ahora están gritando: ¡gol!
   en: And now they're shouting: goal!
   pron.en: i a*o*ra éss*tan* gri*tan*do: ¡gol!
@@ -3273,6 +3383,16 @@ dialogue:
   pron.en: éss ké... éss oun pro*gra*ma moui *boué*no.
   it: È che... è un programma molto bello.
   pron.it: es che... es un pro*gra*ma mui *bue*no.
+- ¿Más interesante que hablar conmigo?
+  en: More interesting than talking to me? (More interesting than to talk with me?)
+  pron.en: ¿mass intéré*ssan*té ké a*blar* con*mi*go?
+  it: Più interessante che parlare con me?
+  pron.it: ¿mas intere*ssan*te che a*blar* con*mi*go?
+- No, cariño. Claro que no, me gusta escucharte.
+  en: No, darling. Of course not, I like listening to you.
+  pron.en: no, ca*ri*gno. *cla*ro ké no, mé *gouss*ta ésscou*tchar*té.
+  it: No, amore. Certo che no, mi piace ascoltarti.
+  pron.it: no, ca*ri*gno. *cla*ro che no, me *gus*ta escu*ciar*te.
 - Cariño, mira por la ventana. Estoy en el bar de enfrente.
   en: Darling, look out of the window. (Look through the window.) I'm in the bar opposite. (I am in the bar of in-front.)
   pron.en: ca*ri*gno, *mi*ra por la bén*ta*na. éss*toï* én él bar dé én*frén*té.
@@ -3359,18 +3479,18 @@ title: El veintinueve de febrero
 title.en: The twenty-ninth of February
 title.it: Il ventinove di febbraio
 
-voices: m f m f m f m f m f
+voices: m f m f m f m f m f m f m f
 dialogue:
-- ¿Cuándo es tu cumpleaños?
-  en: When is your birthday?
-  pron.en: ¿*couan*do éss tou coumplé*a*gnoss?
-  it: Quando è il tuo compleanno?
-  pron.it: ¿*cuan*do es tu cumple*a*gnos?
-- El veintinueve de febrero.
-  en: The twenty-ninth of February.
-  pron.en: él béïnti*noué*bé dé fé*bré*ro.
-  it: Il ventinove di febbraio.
-  pron.it: el beinti*nue*be de fe*bre*ro.
+- ¿Cuándo es tu cumpleaños? Quiero saberlo.
+  en: When is your birthday? I want to know.
+  pron.en: ¿*couan*do éss tou coumplé*a*gnoss? *kié*ro sa*bér*lo.
+  it: Quando è il tuo compleanno? Voglio saperlo.
+  pron.it: ¿*cuan*do es tu cumple*a*gnos? *chie*ro sa*ber*lo.
+- El veintinueve de febrero, un día muy especial.
+  en: The twenty-ninth of February, a very special day.
+  pron.en: él béïnti*noué*bé dé fé*bré*ro, oun *di*a moui ésspé*cial*.
+  it: Il ventinove di febbraio, un giorno molto speciale.
+  pron.it: el beinti*nue*be de fe*bre*ro, un *di*a mui espe*θial*.
 - ¡Qué mala suerte! Solo tienes fiesta cada cuatro años.
   en: What bad luck! You only get a party every four years. (... Only [you] have party each four years.)
   pron.en: ¡ké *ma*la *souér*té! *so*lo *tié*néss *fiéss*ta *ca*da *coua*tro *a*gnoss.
@@ -3381,31 +3501,51 @@ dialogue:
   pron.en: no, no. lo cé*lé*bro él béïn*tio*tcho dé fé*bré*ro i él *ou*no dé *mar*ço, con miss a*mi*goss.
   it: No, no. Lo festeggio il ventotto di febbraio e il primo di marzo, con i miei amici.
   pron.it: no, no. lo θe*le*bro el bein*tio*cio de fe*bre*ro i el *u*no de *mar*θo, con mis a*mi*gos.
-- ¡Dos fiestas! ¿Y cuántos años tienes?
-  en: Two parties! And how old are you? (Two parties! And how many years do [you] have?)
-  pron.en: ¡doss *fiéss*tass! ¿i *couan*toss *a*gnoss *tié*néss?
-  it: Due feste! E quanti anni hai?
-  pron.it: ¡dos *fies*tas! ¿i *cuan*tos *a*gnos *tie*nes?
+- ¿Y tus amigos no se olvidan de la fecha?
+  en: And your friends don't forget the date?
+  pron.en: ¿i touss a*mi*goss no sé ol*bi*dan dé la *fé*tcha?
+  it: E i tuoi amici non si dimenticano della data?
+  pron.it: ¿i tus a*mi*gos no se ol*bi*dan de la *fe*cia?
+- Nunca. Siempre tienen un regalo para mí.
+  en: Never. They always have a present for me.
+  pron.en: *noun*ca. *siém*pré *tié*nén oun ré*ga*lo *pa*ra mi.
+  it: Mai. Hanno sempre un regalo per me.
+  pron.it: *nun*ca. *siem*pre *tie*nen un rre*ga*lo *pa*ra mi.
+- ¡Dos fiestas! ¿Y cuántos años tienes en realidad?
+  en: Two parties! And how old are you really? (Two parties! And how many years do [you] really have?)
+  pron.en: ¡doss *fiéss*tass! ¿i *couan*toss *a*gnoss *tié*néss én réali*dad*?
+  it: Due feste! E quanti anni hai in realtà?
+  pron.it: ¡dos *fies*tas! ¿i *cuan*tos *a*gnos *tie*nes en rreali*da*?
 - Cuarenta.
   en: Forty.
   pron.en: coua*rén*ta.
   it: Quaranta.
   pron.it: cua*ren*ta.
-- ¿Cuarenta?
-  en: Forty?
-  pron.en: ¿coua*rén*ta?
-  it: Quaranta?
-  pron.it: ¿cua*ren*ta?
-- Sí, cuarenta. ¿Qué te pasa?
-  en: Yes, forty. What's the matter? (Yes, forty. What [to] you happens?)
-  pron.en: si, coua*rén*ta. ¿ké té *pa*ssa?
-  it: Sì, quaranta. Che cosa ti succede?
-  pron.it: si, cua*ren*ta. ¿che te *pa*ssa?
-- Nada, que no lo parece.
-  en: Nothing, it's just that you don't look it. (Nothing, that [you] don't it seem.)
-  pron.en: *na*da, ké no lo pa*ré*cé.
-  it: Niente, è che non lo sembra.
-  pron.it: *na*da, che no lo pa*re*θe.
+- ¿Cuarenta? ¡No puede ser!
+  en: Forty? That can't be!
+  pron.en: ¿coua*rén*ta? ¡no *poué*dé sér!
+  it: Quaranta? Non è possibile!
+  pron.it: ¿cua*ren*ta? ¡no *pue*de ser!
+- Sí, cuarenta. ¿Qué te pasa, hombre?
+  en: Yes, forty. What's up, mate? (Yes, forty. What [to] you happens?)
+  pron.en: si, coua*rén*ta. ¿ké té *pa*ssa, *om*bré?
+  it: Sì, quaranta. Che ti succede, amico?
+  pron.it: si, cua*ren*ta. ¿che te *pa*ssa, *om*bre?
+- Nada, que no lo parece, de verdad.
+  en: Nothing, it's just that you don't look it, honestly. (Nothing, that [you] don't it seem, really.)
+  pron.en: *na*da, ké no lo pa*ré*cé, dé bér*dad*.
+  it: Niente, è che non lo sembra, davvero.
+  pron.it: *na*da, che no lo pa*re*θe, de ber*da*.
+- ¿Y qué parezco, entonces?
+  en: And what do I look like, then?
+  pron.en: ¿i ké pa*réç*co, én*ton*céss?
+  it: E che aspetto ho, allora?
+  pron.it: ¿i che pa*reθ*co, en*ton*θes?
+- Pues una chica joven, la verdad.
+  en: Well, [you look like] a young woman, honestly.
+  pron.en: pouéss *ou*na *tchi*ca *Ho*bén, la bér*dad*.
+  it: Allora una ragazza giovane, davvero.
+  pron.it: pues *u*na *ci*ca *χo*ben, la ber*da*.
 - Bueno: cuarenta años... y diez cumpleaños.
   en: Well: forty years... and ten birthdays.
   pron.en: *boué*no: coua*rén*ta *a*gnoss... i diéç coumplé*a*gnoss.
