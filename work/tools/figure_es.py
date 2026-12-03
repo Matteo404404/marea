@@ -1,7 +1,7 @@
-"""Figured pronunciation of Spanish (Spain, Madrid) for English readers.
+"""Figured pronunciation of Spanish (Spain, Madrid) for English (or Italian) readers.
 
-usage: python3 -I figure_es.py <lesson file>... [--write]
-       python3 -I figure_es.py --say "<Spanish sentence>"
+usage: python3 -I figure_es.py [--base it] <lesson file>... [--write]
+       python3 -I figure_es.py [--base it] --say "<Spanish sentence>"
        python3 -I figure_es.py --test
 
 Rewrites every `pron.en:` line (and `numeral.pron.en:`) of Foundation lessons
@@ -15,6 +15,14 @@ Assimil books do. Spanish spelling is regular, so the rules below do the work;
 FIX holds the words whose spelling does not give the sound. Correct a word
 there and rerun, never by hand on a pron line: the next run rewrites it.
 Without --write it prints the file it would write.
+
+With --base it the tool writes `pron.it:` (and `numeral.pron.it:`) instead,
+following the Italian readers' section of the same key, which takes its signs
+from the Italian Spanish courses: Italian spelling (c / ch, g / gh, ci, gn,
+gli, ss between vowels), θ for c before e, i and z, χ for the jota, the final
+d not written, no accent marks, the stressed syllable in bold. The same lines
+get a figure as in the English mode; a line whose `it:` is the line itself
+gets none.
 """
 import re
 import sys
@@ -42,6 +50,23 @@ FIX = {
     "hemingway": "*Hé*minguéï",
 }
 
+# The same words for Italian readers (--base it).
+FIX_IT = {
+    "ok": "o*chei*",
+    "méxico": "*me*χico",
+    "mexicano": "meχi*ca*no",
+    "mexicana": "meχi*ca*na",
+    "texas": "*te*χas",
+    "oaxaca": "oa*χa*ca",
+    "wifi": "*ui*fi",
+    "subrayar": "subra*iar*",
+    "psicólogo": "si*co*logo",
+    "psicóloga": "si*co*loga",
+    "ninot": "ni*not*",
+    "ninots": "ni*nots*",
+    "hemingway": "*χe*minguei",
+}
+
 # Words ending in -mente that are not adverbs in -mente (two stresses).
 NOT_ADVERB = {"clemente", "implemente", "complemente", "suplemente", "demente"}
 
@@ -56,8 +81,8 @@ ONSETS = {("p", "l"), ("p", "r"), ("b", "l"), ("b", "r"), ("f", "l"), ("f", "r")
 def units(word):
     """Spanish spelling -> [(kind, sound, accented)]: kind 'v' (a e i o u) or 'c'.
 
-    Consonant sounds: b k th ch d f g gh (hard g before e, i) H l m n gn p r rr
-    s t w y, and k + xs for x between vowels; h is dropped."""
+    Consonant sounds: b k th ch d f g gh (hard g before e, i) H l ll m n gn p r
+    rr s t w y, and k + xs for x between vowels; h is dropped."""
     w = word.lower()
     at = lambda k: w[k] if 0 <= k < len(w) else ""  # noqa: E731
     out, i = [], 0
@@ -73,7 +98,7 @@ def units(word):
             continue
         two = w[i:i + 2]
         if two in ("ch", "ll", "rr"):
-            out.append(("c", {"ch": "ch", "ll": "y", "rr": "rr"}[two], False))
+            out.append(("c", two, False))  # ll: y for English readers, gli for Italian ones
             i += 2
             continue
         if ch == "q":
@@ -206,31 +231,85 @@ def spell_syllable(s, first, word_start):
             out.append("gu")
         elif snd == "ch":
             out.append("tch")
+        elif snd == "ll":
+            out.append("y")
         else:
             out.append(snd)
     return "".join(out)
 
 
+def spell_it(us, k):
+    """Unit k of a word -> its letters for an Italian reader (Italian spelling, θ, χ)."""
+    kind, snd, _ = us[k]
+    prev = us[k - 1] if k else None
+    nxt = us[k + 1] if k + 1 < len(us) else None
+    after = us[k + 2] if k + 2 < len(us) else None
+    vowel_next = nxt is not None and nxt[0] == "v"
+    front = vowel_next and nxt[1] in "ei"
+    if kind == "v":
+        return snd  # a e i o u, never an accent mark: the bold shows the stress
+    if snd == "s":
+        # one s between vowels would be read as in «rosa»: cassa, vossotros
+        return "ss" if prev is not None and prev[0] == "v" and vowel_next else "s"
+    if snd == "th":
+        return "θ"
+    if snd == "r" and (prev is None or prev[1] in ("n", "l", "s")):
+        return "rr"  # a strong r at the start and after n, l, s: rre*ti*ro, on*rra
+    if snd == "H":
+        return "χ"
+    if snd == "k":
+        if nxt is not None and nxt[1] in ("th", "xs"):
+            return "k"  # lekθion, *tak*si
+        return "ch" if front else "c"
+    if snd == "xs":
+        return "s"
+    if snd == "gh":
+        return "gh"
+    if snd == "g":
+        # ignorar, inglés: g + n, or g + l + i, would be read as in «ogni», «figli»
+        if nxt is not None and (nxt[1] == "n" or (nxt[1] == "l" and after is not None and after[1] == "i")):
+            return "gh"
+        return "g"
+    if snd == "ch":
+        return "c" if front or not vowel_next else "ci"  # leche → *le*ce, mucho → *mu*cio
+    if snd == "ll":
+        return "gl" if vowel_next and nxt[1] == "i" else "gli"  # calle → *ca*glie, allí → a*gli*
+    if snd == "y":
+        return "i"  # yo → io, ayer → a*ier*, hielo → *ie*lo
+    if snd == "d" and nxt is None:
+        return ""  # usted → us*te*: the final d is barely heard
+    if snd == "w":
+        return "u"
+    return snd  # b (also for v), d, f, gn (ñ), l, m, n, p, r, rr, t
+
+
 def figure_word(word, force=False):
     """One Spanish word -> its figured spelling, the stressed syllable in *...*."""
     lw = word.lower()
-    if lw in FIX:
-        return FIX[lw]
+    fix = FIX_IT if BASE == "it" else FIX
+    if lw in fix:
+        return fix[lw]
     if lw.endswith("mente") and len(lw) > 7 and lw[-6] not in "oiu" and lw not in NOT_ADVERB:
         # rápidamente: two stresses; the hyphen keeps the two bold syllables apart
-        return figure_word(lw[:-5], force=True) + "-*mén*té"
+        return figure_word(lw[:-5], force=True) + ("-*men*te" if BASE == "it" else "-*mén*té")
     us = units(lw)
     syls = syllables(us)
-    # The k of cc (acción) and of x (taxi) is written k: lékcion, *tak*si.
     letters = []
-    for n, s in enumerate(syls):
-        text = spell_syllable(s, n == 0, True)
-        nxt = syls[n + 1] if n + 1 < len(syls) else []
-        if text.endswith("c") and nxt and nxt[0][1] in ("th", "xs"):
-            text = text[:-1] + "k"
-        letters.append(text)
-    if letters and letters[-1].endswith("c"):
-        letters[-1] = letters[-1][:-1] + "k"  # coñac, bistec
+    if BASE == "it":
+        start = 0
+        for s in syls:
+            letters.append("".join(spell_it(us, k) for k in range(start, start + len(s))))
+            start += len(s)
+    else:
+        # The k of cc (acción) and of x (taxi) is written k: lékcion, *tak*si.
+        for n, s in enumerate(syls):
+            text = spell_syllable(s, n == 0, True)
+            nxt = syls[n + 1] if n + 1 < len(syls) else []
+            if text.endswith("c") and nxt and nxt[0][1] in ("th", "xs"):
+                text = text[:-1] + "k"
+            letters.append(text)
+        if letters and letters[-1].endswith("c"):
+            letters[-1] = letters[-1][:-1] + "k"  # coñac, bistec
     if (len(syls) > 1 or force) and any(u[0] == "v" for u in us):
         k = stressed(lw, syls)
         letters[k] = "*" + letters[k] + "*"
@@ -307,7 +386,7 @@ def in_section(lines, i, name):
 
 
 def fill(path, write):
-    """Rewrite the pron.en lines of a lesson file (all of them, so they follow the Spanish)."""
+    """Rewrite the pron.en (pron.it) lines of a lesson file (all of them, so they follow the Spanish)."""
     src = Path(path).read_text(encoding="utf-8").split("\n")
     lines = [l for l in src if not l.startswith(f"numeral.pron.{BASE}:") and not l.strip().startswith(f"pron.{BASE}:")]
     out, lesson, level, revision, met, added = [], 0, None, False, set(), 0
@@ -324,15 +403,21 @@ def fill(path, write):
         if line.strip() == "kind: revision":
             revision = True
         if foundation and line.startswith("numeral: "):
+            j = i + 1
+            while j < len(lines) and lines[j].startswith("numeral.pron."):
+                out.append(lines[j])  # another base's figure stays first
+                j += 1
             out.append(f"numeral.pron.{BASE}: {figure(line[len('numeral: '):])}")
             added += 1
+            i = j
+            continue
         if foundation and line.startswith("- ") and in_section(lines, i, "dialogue:") and not (revision and not full):
             j = i + 1
             block = []
             while j < len(lines) and lines[j].startswith("  "):
                 block.append(lines[j])
                 j += 1
-            # A line said in English (its translation is the line itself) gets no Spanish figure.
+            # A line said in the reader's language (its translation is the line itself) gets no Spanish figure.
             # (one word, such as "No.", is the same in both: it is Spanish)
             english = len(line[2:].split()) > 1 and any(b.strip() == f"{BASE}: {line[2:]}" for b in block)
             text = None if english else figure(line[2:]) if full else new_words_only(line[2:], met)
@@ -422,8 +507,79 @@ CASES = {
 }
 
 
+# The same rules for Italian readers (--base it), my own examples again.
+CASES_IT = {
+    "casa": "*ca*ssa",
+    "mesa": "*me*ssa",
+    "sí": "si",
+    "uno": "*u*no",
+    "baile": "*bai*le",
+    "hay": "ai",
+    "seis": "seis",
+    "hoy": "oi",
+    "estoy": "es*toi*",
+    "muy": "mui",
+    "bien": "bien",
+    "bueno": "*bue*no",
+    "cuatro": "*cua*tro",
+    "vives": "*bi*bes",
+    "aquí": "a*chi*",
+    "queso": "*che*sso",
+    "kilo": "*chi*lo",
+    "casas": "*ca*ssas",
+    "cena": "*θe*na",
+    "zapato": "θa*pa*to",
+    "luz": "luθ",
+    "gracias": "*gra*θias",
+    "lección": "lek*θion*",
+    "doctor": "doc*tor*",
+    "mucho": "*mu*cio",
+    "leche": "*le*ce",
+    "chico": "*ci*co",
+    "guerra": "*ghe*rra",
+    "guitarra": "ghi*ta*rra",
+    "pingüino": "pin*gui*no",
+    "gato": "*ga*to",
+    "gente": "*χen*te",
+    "jamón": "χa*mon*",
+    "hijo": "*i*χo",
+    "hola": "*o*la",
+    "hielo": "*ie*lo",
+    "huevo": "*ue*bo",
+    "llamo": "*glia*mo",
+    "calle": "*ca*glie",
+    "allí": "a*gli*",
+    "yo": "io",
+    "ayer": "a*ier*",
+    "españa": "es*pa*gna",
+    "niño": "*ni*gno",
+    "ignorar": "ighno*rar*",
+    "inglés": "in*gles*",
+    "pero": "*pe*ro",
+    "perro": "*pe*rro",
+    "taxi": "*tak*si",
+    "examen": "ek*sa*men",
+    "extranjero": "estran*χe*ro",
+    "pensar": "pen*sar*",
+    "usted": "us*te*",
+    "madrid": "ma*dri*",
+    "día": "*di*a",
+    "país": "pa*is*",
+    "rápidamente": "*rra*pida-*men*te",
+    "méxico": "*me*χico",
+    "Buenos días. Perdona, ¿vives aquí?": "*bue*nos *di*as. per*do*na, ¿*bi*bes a*chi*?",
+    "¡Un café con leche, por favor!": "¡un ca*fe* con *le*ce, por fa*bor*!",
+    "Lección primera": "lek*θion* pri*me*ra",
+    "Lección veintiuna": "lek*θion* bein*tiu*na",
+}
+
+
 def selfcheck():
-    bad = [(s, figure(s), want) for s, want in CASES.items() if figure(s) != want]
+    global BASE
+    keep, bad = BASE, []
+    for BASE, cases in (("en", CASES), ("it", CASES_IT)):
+        bad += [(s, figure(s), want) for s, want in cases.items() if figure(s) != want]
+    BASE = keep
     for s, got, want in bad:
         print(f"selfcheck: {s!r} gives {got!r}, expected {want!r}")
     return not bad
@@ -432,8 +588,13 @@ def selfcheck():
 if __name__ == "__main__":
     if not selfcheck():
         sys.exit(1)
+    if "--base" in sys.argv:
+        BASE = sys.argv[sys.argv.index("--base") + 1]
+        if BASE not in ("en", "it"):
+            sys.exit(f"figure_es.py: no key for base {BASE!r} (en, it)")
+        del sys.argv[sys.argv.index("--base"):sys.argv.index("--base") + 2]
     if "--test" in sys.argv:
-        print(f"figure_es.py: {len(CASES)} cases ok")
+        print(f"figure_es.py: {len(CASES) + len(CASES_IT)} cases ok")
         sys.exit(0)
     if "--say" in sys.argv:
         for s in sys.argv[sys.argv.index("--say") + 1:]:

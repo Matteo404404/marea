@@ -1,6 +1,6 @@
 course: es
 stage: foundation
-bases: en
+bases: en it
 name: Spanish – Foundation (A1 → B2)
 name.it: Spagnolo – Fondamenti (A1 → B2)
 name.en: Spanish – Foundation (A1 → B2)
@@ -9,37 +9,58 @@ name.es: Español – Fundamentos (A1 → B2)
 == 1 A1
 numeral: Lección primera
 numeral.pron.en: lék*cion* pri*mé*ra
+numeral.pron.it: lek*θion* pri*me*ra
 title: En el bar
 title.en: At the bar
+title.it: Al bar
 
 voices: m f m f m f m
 dialogue:
 - ¡Buenos días!
   en: Good morning! (Good days!)
   pron.en: ¡*boué*noss *di*ass!
+  it: Buongiorno! (Buoni giorni!)
+  pron.it: ¡*bue*nos *di*as!
 - Buenos días. ¿Qué le pongo?
   en: Good morning. What can I get you? (What [for] you do I put?)
   pron.en: *boué*noss *di*ass. ¿ké lé *pon*go?
+  it: Buongiorno. Cosa Le do? (Che cosa Le metto?)
+  pron.it: *bue*nos *di*as. ¿che le *pon*go?
 - Un café con leche, por favor.
   en: A white coffee, please. (A coffee with milk, for favour.)
   pron.en: oun ca*fé* con *lé*tché, por fa*bor*.
+  it: Un caffellatte, per favore. (Un caffè con latte, per favore.)
+  pron.it: un ca*fe* con *le*ce, por fa*bor*.
 - ¿Algo más?
   en: Anything else? (Something more?)
   pron.en: ¿*al*go mass?
+  it: Altro? (Qualcosa di più?)
+  pron.it: ¿*al*go mas?
 - Sí, una tostada con tomate.
   en: Yes, a [slice of] toast with tomato.
   pron.en: si, *ou*na toss*ta*da con to*ma*té.
+  it: Sì, una fetta di pane tostato con il pomodoro.
+  pron.it: si, *u*na tos*ta*da con to*ma*te.
 - Aquí tiene.
   en: Here you are. (Here [you] have.)
   pron.en: a*ki* *tié*né.
+  it: Ecco a Lei. (Qui ha.)
+  pron.it: a*chi* *tie*ne.
 - Muchas gracias.
   en: Thank you very much. (Many thanks.)
   pron.en: *mou*tchass *gra*ciass.
+  it: Molte grazie.
+  pron.it: *mu*cias *gra*θias.
 
 sounds.en:
 1. Under each sentence you find the figured pronunciation: read it as if it were English, with the conventions of the pronunciation guide. The syllable that carries the stress is in bold, in every word of two or more syllables; words of one syllable have none. Every e is written é, so that you never leave it silent, and u is written ou, as in soup: *boué*noss *di*ass.
 2. Spanish vowels are short and clear, and they never change: an unstressed vowel keeps its full sound and is never swallowed into the "uh" of English. Leche is *lé*tché and tomate is to*ma*té, with the last é sounded. An s is always the s of see, never the z of rose, so the figured line writes ss inside a word: *mou*tchass.
 3. In Madrid a c before e or i is said with the tongue between the teeth, like the th of think: gracias is *gra*ciass. The v of favor is a b (fa*bor*), and the r is a single quick tap of the tongue, like the tt of "better" said fast.
+
+sounds.it:
+1. Sotto ogni frase trovi la pronuncia figurata: leggila come se fosse italiano, con i segni della guida alla pronuncia. La sillaba in grassetto è quella su cui cade la voce, in ogni parola di due o più sillabe; le parole di una sillaba non la portano: *bue*nos *di*as. La riga 🔈 non ha accenti scritti: la voce la indica solo il grassetto.
+2. Le vocali sono le nostre cinque, sempre piene, anche in fondo alla parola: leche è *le*ce e tomate è to*ma*te, con l'ultima e ben detta. Due grafie si leggono diverse dall'italiano: ch è la nostra c dolce (leche → *le*ce, muchas → *mu*cias), e qu davanti a e, i è il nostro ch (qué → che, aquí → a*chi*).
+3. A Madrid la c davanti a e, i si dice con la punta della lingua fra i denti, come il th dell'inglese think: la riga 🔈 la scrive θ, e gracias è *gra*θias. La v di favor è una b (fa*bor*); la r è una sola vibrazione, come in «caro».
 
 notes.en:
 1. Buenos días: good morning, literally "good days", in the plural. It is said until lunch, which in Spain is at about two o'clock, so the Spanish morning is a long one. The afternoon greeting comes later in the course.
@@ -50,65 +71,108 @@ notes.en:
 6. Aquí tiene: here you are, literally "here [you] have". The barman does not say "you": the ending of the verb is enough, and Spanish usually leaves the person out. We will come back to this in the next lesson. Aquí, here, is stressed on its last syllable, as its written accent shows: a*ki*.
 7. Muchas gracias: thank you very much, literally "many thanks". Mucho, "much, many", agrees with its noun: gracias is feminine and plural, so it becomes muchas.
 
+notes.it:
+1. Buenos días: buongiorno, letteralmente «buoni giorni», al plurale. Si dice fino all'ora di pranzo, che in Spagna arriva verso le due, più tardi che in Italia: la mattina spagnola è lunga. Il saluto del pomeriggio arriva più avanti nel corso.
+2. ¿Qué le pongo?: cosa Le do?, letteralmente «che cosa Le metto?», la domanda del barista a ogni cliente. Le è il «Le» di cortesia: lo spagnolo dà del Lei, come l'italiano, con la terza persona. Nota il punto interrogativo capovolto: lo spagnolo apre ogni domanda con ¿ e ogni esclamazione con ¡, così sai dalla prima parola come suonerà la frase.
+3. Un café con leche: un caffè con latte, metà caffè e metà latte caldo, in tazza grande: è il caffellatte spagnolo. Come in italiano, ogni nome è maschile o femminile, e l'articolo è un davanti a un maschile, una davanti a un femminile: un café, una tostada. Attenzione: la leche è femminile, mentre il latte è maschile.
+4. Por favor: per favore. Come in italiano, può andare in fondo alla frase, come qui, o all'inizio.
+5. ¿Algo más?: altro?, letteralmente «qualcosa di più?». Algo vuol dire «qualcosa», e más vuol dire «più». Más porta l'accento scritto, che nelle parole di più sillabe indica anche dove cade la voce.
+6. Una tostada con tomate: una fetta di pane tostato; con tomate vuol dire con il pomodoro, di solito grattugiato, e con un filo d'olio d'oliva. Non è il nostro toast: quello, con prosciutto e formaggio, in Spagna si chiama sándwich mixto. Tomate è il pomodoro.
+7. Aquí tiene: ecco a Lei, letteralmente «qui ha». Tiene è «(Lei) ha», da tener, «avere»: il barista dà del Lei al cliente, ma non dice usted, come in italiano non serve dire Lei: basta la desinenza del verbo. Lo vedremo meglio nella prossima lezione. Aquí, qui, ha la voce sull'ultima sillaba, come mostra l'accento: a*chi*.
+8. Muchas gracias: molte grazie. Mucho, come molto, si accorda con il nome: gracias è femminile plurale, quindi muchas, come «molte grazie».
+
 ex1:
 - ¡Buenos días!
   en: Good morning!
+  it: Buongiorno!
 - Un café, por favor.
   en: A coffee, please.
+  it: Un caffè, per favore.
 - ¿Algo más?
   en: Anything else?
+  it: Altro?
 - Una tostada con tomate.
   en: Toast with tomato.
+  it: Una fetta di pane tostato con il pomodoro.
 - Aquí tiene.
   en: Here you are.
+  it: Ecco a Lei.
 
 ex2:
 - [Buenos] [días].
   en: Good morning.
+  it: Buongiorno.
 - Una tostada, [por] favor.
   en: Toast, please.
+  it: Una fetta di pane tostato, per favore.
 - Sí, un [café] con leche.
   en: Yes, a coffee with milk.
+  it: Sì, un caffè con latte.
 - [Muchas] [gracias].
   en: Thank you very much.
+  it: Molte grazie.
 
 culture.en:
 Many Spaniards have breakfast at the bar, standing at the counter on the way to work or in a break in the middle of the morning. The classic order is the one in the dialogue: a café con leche and a tostada, a slice of toasted bread with grated tomato and olive oil, or with butter and jam. A small black coffee is un café solo, and a cortado is a black coffee "cut" with a dash of milk. Nobody minds a short order: two or three words and por favor are polite enough, and you usually pay at the end, at the counter. To ask how much it is, say: ¿Cuánto es?
 
+culture.it:
+Molti spagnoli fanno colazione al bar, in piedi al banco, prima del lavoro o in una pausa a metà mattina. L'ordinazione classica è quella del dialogo: un café con leche e una tostada, il pane tostato con pomodoro grattugiato e olio d'oliva, oppure con burro e marmellata; una colazione salata, molto diversa da quella dolce di tanti italiani. Un caffè senza latte è un café solo, e un cortado è un caffè «tagliato» con un goccio di latte, parente del nostro macchiato. Basta un'ordinazione breve: due o tre parole e por favor sono abbastanza cortesi. Di solito si paga alla fine, al banco, senza fare prima lo scontrino alla cassa come in tanti bar italiani. Per chiedere quanto si spende si dice: ¿Cuánto es?
+
 == 2 A1
 numeral: Lección segunda
 numeral.pron.en: lék*cion* sé*goun*da
+numeral.pron.it: lek*θion* se*gun*da
 title: ¿Cómo te llamas?
 title.en: What's your name?
+title.it: Come ti chiami?
 
 voices: m f m f m f m
 dialogue:
 - Hola. ¿Cómo te llamas?
   en: Hello. What's your name? (How yourself do [you] call?)
   pron.en: *o*la. ¿*co*mo té *ya*mass?
+  it: Ciao. Come ti chiami?
+  pron.it: *o*la. ¿*co*mo te *glia*mas?
 - Me llamo Fiona. ¿Y tú?
   en: My name is Fiona. (Myself [I] call Fiona.) And you?
   pron.en: mé *ya*mo *fio*na. ¿i tou?
+  it: Mi chiamo Fiona. E tu?
+  pron.it: me *glia*mo *fio*na. ¿i tu?
 - Yo soy Javier. ¿Eres inglesa?
   en: I'm Javier. Are [you] English?
   pron.en: yo soï Ha*biér*. ¿*é*réss in*glé*ssa?
+  it: Io sono Javier. Sei inglese?
+  pron.it: io soi χa*bier*. ¿*e*res in*gle*ssa?
 - No, soy escocesa. De Edimburgo.
   en: No, I'm Scottish. From Edinburgh.
   pron.en: no, soï éssco*cé*ssa. dé édim*bour*go.
+  it: No, sono scozzese. Di Edimburgo.
+  pron.it: no, soi esco*θe*ssa. de edim*bur*go.
 - Yo soy de aquí, de Madrid.
   en: I'm from here, from Madrid.
   pron.en: yo soï dé a*ki*, dé ma*drid*.
+  it: Io sono di qui, di Madrid.
+  pron.it: io soi de a*chi*, de ma*dri*.
 - Encantada.
   en: Pleased to meet you. (Delighted, said by a woman.)
   pron.en: éncan*ta*da.
+  it: Piacere. (Incantata.)
+  pron.it: encan*ta*da.
 - Encantado.
   en: Pleased to meet you. (Delighted, said by a man.)
   pron.en: éncan*ta*do.
+  it: Piacere. (Incantato.)
+  pron.it: encan*ta*do.
 
 sounds.en:
 1. The j of Javier is a sound English does not have: a rough breath at the back of the throat, like the ch of Scottish loch. The figured line writes it H: Ha*biér*. Notice the v too, said b, as in lesson 1.
 2. The h of Spanish is always silent: hola is *o*la. The double l is said like the y of yes: llamas is *ya*mass, llamo *ya*mo.
 3. Remember the stress rule. Without a written accent, a word ending in a vowel, n or s is stressed on the next-to-last syllable: éssco*cé*ssa, *ya*mo. A word ending in any other consonant is stressed on the last: ma*drid*. A written accent breaks the rule and shows where the stress goes: *co*mo.
+
+sounds.it:
+1. La j di Javier è un suono che l'italiano non ha: un'aspirazione rauca in fondo alla gola, come il ch del tedesco Bach. La riga 🔈 la scrive χ: χa*bier*. Nota anche la v, che si dice b, come nella lezione 1.
+2. La h spagnola non si pronuncia mai, come in italiano: hola è *o*la. La ll si dice come il gli di «figlio»: llamas è *glia*mas, llamo *glia*mo. Molti spagnoli oggi la dicono come la i di «ieri» (*ia*mo): si capisce in tutti e due i modi.
+3. La regola dell'accento: senza accento scritto, una parola che finisce in vocale, in n o in s ha la voce sulla penultima sillaba, come quasi tutte le parole italiane: esco*θe*ssa, *glia*mo. Se finisce in un'altra consonante, la voce va sull'ultima: ma*dri*, dove la d finale quasi non si sente. L'accento scritto rompe la regola e mostra dove va la voce: *co*mo. La s di escocesa è sorda, come in «sole»: per questo la riga 🔈 la scrive ss.
 
 notes.en:
 1. ¿Cómo te llamas?: what's your name? Literally "how do you call yourself?". The answer is me llamo, "I call myself": me llamo Fiona, my name is Fiona. Cómo, how, has a written accent in a question.
@@ -119,127 +183,205 @@ notes.en:
 6. De Edimburgo, de Madrid: de means "from" (and also "of"). Soy de Madrid: I'm from Madrid.
 7. Encantada, encantado: pleased to meet you, literally "delighted". Like the words of nationality, it agrees with the person who says it: Fiona says encantada, Javier encantado.
 
+notes.it:
+1. ¿Cómo te llamas?: come ti chiami? Qui spagnolo e italiano vanno d'accordo parola per parola: llamarse è chiamarsi, e la risposta è me llamo, mi chiamo: me llamo Fiona. Spesso la ll spagnola corrisponde al nostro chi o pi: llamar, chiamare; lleno, pieno. Cómo, come, ha l'accento scritto nelle domande.
+2. ¿Y tú?: e tu? Y vuol dire «e», e tú è il nostro tu: si dà agli amici, ai giovani, ai colleghi, in famiglia, e a una serata di scambio linguistico se lo danno tutti. Agli sconosciuti in un negozio o alle persone anziane si dà di solito usted, che come il nostro Lei vuole il verbo alla terza persona: il barista della lezione 1 diceva aquí tiene. Tú ha l'accento scritto; tu senza accento vuol dire «tuo».
+3. Yo soy Javier: io sono Javier. Soy, «sono», ed eres, «sei», vengono da ser, «essere». Come in italiano, il pronome di solito non si dice: soy basta. Javier dice yo perché si contrappone a Fiona, «e io sono Javier»; lei risponde semplicemente soy escocesa. Attenzione: lo spagnolo ha due verbi per il nostro essere, ser ed estar. Ser dice chi sei e di dove sei; estar lo vedrai presto.
+4. ¿Eres inglesa?: sei inglese? Come in italiano, la domanda non cambia l'ordine delle parole: bastano i punti interrogativi e la voce che sale alla fine.
+5. Inglesa, escocesa: gli aggettivi di nazionalità si accordano con la persona: un uomo è inglés o escocés, una donna inglesa o escocesa. È qui che l'italiano inganna: inglese e scozzese valgono per tutti e due, lo spagnolo invece aggiunge la -a per una donna. Come in italiano, si scrivono con la minuscola. L'accento scritto di inglés sparisce in inglesa: la parola ora finisce in vocale, e la voce cade sulla penultima per regola, in*gle*ssa.
+6. De Edimburgo, de Madrid: de vuol dire «di», e anche «da»: soy de Madrid, sono di Madrid. Edimburgo si scrive come in italiano.
+7. Encantada, encantado: piacere, letteralmente «incantata», «incantato». Come gli aggettivi di nazionalità, si accorda con chi lo dice: Fiona dice encantada, Javier encantado. Il nostro piacere, invece, non cambia.
+
 ex1:
 - Hola, me llamo Fiona.
   en: Hello, my name is Fiona.
+  it: Ciao, mi chiamo Fiona.
 - ¿Cómo te llamas?
   en: What's your name?
+  it: Come ti chiami?
 - Soy escocesa.
   en: I'm Scottish. (a woman speaking)
+  it: Sono scozzese (lo dice una donna).
 - ¿Eres de Madrid?
   en: Are you from Madrid?
+  it: Sei di Madrid?
 - Encantado.
   en: Pleased to meet you. (a man speaking)
+  it: Piacere (lo dice un uomo).
 
 ex2:
 - ¿[Cómo] te [llamas]?
   en: What's your name?
+  it: Come ti chiami?
 - Hola, [soy] de Edimburgo.
   en: Hello, I'm from Edinburgh.
+  it: Ciao, sono di Edimburgo.
 - ¿[Eres] de aquí?
   en: Are you from here?
+  it: Sei di qui?
 - Soy [de] Madrid.
   en: I'm from Madrid.
+  it: Sono di Madrid.
 
 culture.en:
 Spaniards move to first names and to tú very quickly: two people introduced at a party or a bar say tú from the first sentence, as Fiona and Javier do. When they are introduced, women, and a man and a woman, greet each other with dos besos, two light kisses, one on each cheek, even at a first meeting; two men usually shake hands. In Madrid you will also find many intercambios, evenings in a bar where Spaniards and foreigners meet to swap languages: half an hour in English, half an hour in Spanish. They are the best place to say, for the first time and to a real person: Encantado, or Encantada.
 
+culture.it:
+Gli spagnoli passano al nome e al tú molto in fretta, anche più che in Italia: due persone presentate a una festa o al bar si danno del tú dalla prima frase, come Fiona e Javier. Nelle presentazioni, tra donne e tra un uomo e una donna, ci si saluta con dos besos, due baci leggeri, uno per guancia, anche al primo incontro, dove in Italia spesso ci si stringerebbe la mano; tra due uomini di solito ci si stringe la mano. A Madrid ci sono anche molti intercambios, serate in un bar dove spagnoli e stranieri si incontrano per scambiarsi le lingue: mezz'ora in una lingua, mezz'ora in spagnolo. Sono il posto migliore per dire, per la prima volta e a una persona vera: Encantado, o Encantada.
+
 == 3 A1
 numeral: Lección tercera
 numeral.pron.en: lék*cion* tér*cé*ra
+numeral.pron.it: lek*θion* ter*θe*ra
 title: ¿Qué tal?
 title.en: How are things?
+title.it: Come va?
 
 voices: f m f m f m
 dialogue:
 - Buenos días. ¿Qué tal?
   en: Good morning. How are things? (What so?)
   pron.en: *boué*noss *di*ass. ¿ké tal?
+  it: Buongiorno. Come va (che tale)?
+  pron.it: *bue*nos *di*as. ¿che tal?
 - Regular. He dormido muy mal.
   en: So-so. I slept very badly. (So-so. I have slept very badly.)
   pron.en: régou*lar*. é dor*mi*do moui mal.
+  it: Così così. Ho dormito molto male.
+  pron.it: rregu*lar*. e dor*mi*do mui mal.
 - ¿Estás cansado?
   en: Are you tired?
   pron.en: ¿éss*tass* can*ssa*do?
+  it: Sei stanco?
+  pron.it: ¿es*tas* can*sa*do?
 - Sí, estoy muy cansado.
   en: Yes, I'm very tired. (Yes, [I] am very tired.)
   pron.en: si, éss*toï* moui can*ssa*do.
+  it: Sì, sono molto stanco.
+  pron.it: si, es*toi* mui can*sa*do.
 - ¿Quieres un café?
   en: [Do] you want a coffee?
   pron.en: ¿*kié*réss oun ca*fé*?
+  it: Vuoi un caffè?
+  pron.it: ¿*chie*res un ca*fe*?
 - Sí, por favor. Uno grande.
   en: Yes, please. [A] big one. (Yes, please. One big.)
   pron.en: si, por fa*bor*. *ou*no *gran*dé.
+  it: Sì, per favore. Uno grande.
+  pron.it: si, por fa*bor*. *u*no *gran*de.
 
 sounds.en:
 1. The r at the start of a word is rolled, like the rr, though the figured line writes it r: regular is said with a fluttering tongue, not with the single tap of the English "better" said fast.
 2. Qu is a k before e and i, and the u is silent: quieres is *kié*réss. The ie is one syllable: the i is a quick glide, like the y of yes, and the stress falls on the e.
 3. A d between vowels is said with the th of this, soft and short, as in dormido and cansado: the tongue touches the back of the teeth and the breath never stops.
 
+sounds.it:
+1. La r che apre una parola, come in regular, è forte, come la r di «Roma»: la riga 🔈 la scrive r, ma la lingua vibra e non fa un solo tocco, come la r di «caro».
+2. Qu davanti a e si dice ch, come il ch di «chiesa», e la u non si sente: quieres è *chie*res, con ie in una sola sillaba.
+3. La d tra due vocali è più morbida della d di «dado», quasi sfiorata: dormido è dor*mi*do, cansado è can*ssa*do, e la d non si fa sentire forte.
+
 notes.en:
 1. ¿Qué tal?: how are things? Literally "what so?", and it is a set phrase, not a question about one thing. The answer is usually a short one: regular, so-so, or muy bien, very well, as we will hear in lesson 5.
 2. Regular: so-so, not the English "regular". It is a false friend: in Spanish it means "so-so" or "average", and it is never a praise of something that is steady or normal.
-3. He dormido: I slept, literally "I have slept". Spain uses this form for last night when it is still morning, because today has not finished yet; a time that is over, like yesterday, takes another form, which comes much later. We will come back to this form in lesson 18.
+3. He dormido: I slept, literally "I have slept". Spain uses this form for last night when it is still morning, because today has not finished yet; a time that is over, like yesterday, takes another form, which comes much later. We will come back to this form in lesson 29.
 4. Muy: very, as in muy cansado and muy mal. Muy never changes, and it goes before an adjective or an adverb; mucho, as in muchas gracias, is for nouns and "a lot".
 5. Estoy cansado: I'm tired. Estar is the second "to be" of Spanish. Soy, from lesson 2, says who you are; estoy says how you are today. Cansado agrees with the person: a woman says estoy cansada. The revision lesson puts ser and estar side by side.
 6. ¿Quieres un café?: do you want a coffee? Spanish has no word for the "do" of the English question: the verb quieres, "you want", is the question, and the voice rises at the end.
 7. Uno grande: "one big", with no un before it. Uno stands alone when the noun has already been named (un café, uno grande). Grande has one form for both genders: un café grande, una tostada grande.
 
+notes.it:
+1. ¿Qué tal?: come va? Letteralmente «che tal?», ed è una frase fissa, non una domanda su una cosa sola. La risposta è di solito breve: regular, così così, o muy bien, molto bene, come sentirai nella lezione 5.
+2. Regular: così così, non «regolare» come in italiano. È un falso amico: in spagnolo vuol dire «così così», o «nella media», e non è mai un complimento per qualcosa di costante o normale.
+3. He dormido: ho dormito. Qui spagnolo e italiano vanno d'accordo: il passato prossimo si usa per la notte appena passata e per oggi, finché la giornata non è finita, e anche in italiano si dice «ho dormito» al mattino per stanotte. Per un tempo finito, come ieri, lo spagnolo usa un'altra forma, che arriva nella lezione 29: molti italiani dicono «ieri ho mangiato» dove lo spagnolo dice ayer comí.
+4. Muy: molto, davanti a un aggettivo o a un avverbio, come in muy cansado e muy mal. Muy non cambia mai. Mucho si usa con il nome o con il verbo, come in muchas gracias (molte grazie). In italiano c'è una sola parola, «molto», per tutti e due: qui lo spagnolo distingue.
+5. Estoy cansado: sono stanco. Estar è il secondo «essere» dello spagnolo, e in italiano il verbo è lo stesso: sono copre sia soy sia estoy. Lo spagnolo distingue chi si è (soy, nella lezione 2) da come si sta oggi (estoy). Cansado si accorda con chi parla: una donna dice estoy cansada, «sono stanca». Nel ripasso della lezione 7 ser ed estar vanno a confronto.
+6. ¿Quieres un café?: vuoi un caffè? L'italiano non ha un «fare» da mettere davanti alla domanda: basta il verbo, quieres, vuoi, e la voce sale alla fine.
+7. Uno grande: uno grande, senza un davanti. Qui spagnolo e italiano vanno d'accordo: uno sta da solo quando il nome è già stato detto (un café, uno grande). Grande ha una forma sola per il maschile e per il femminile, come in italiano: un café grande, una tostada grande.
+
 ex1:
 - Estoy muy cansado.
   en: I'm very tired. (a man speaking)
+  it: Sono molto stanco.
 - ¿Quieres uno grande?
   en: Do you want a big one?
+  it: Ne vuoi uno grande?
 - He dormido mal.
   en: I slept badly.
+  it: Ho dormito male.
 - ¿Quieres una tostada grande?
   en: Do you want a large slice of toast?
+  it: Vuoi una fetta di pane tostato grande?
 - Estoy muy mal.
   en: I feel very bad.
+  it: Sto molto male.
 
 ex2:
 - No [estoy] cansado.
   en: I'm not tired.
+  it: Non sono stanco adesso.
 - ¿[Estás] muy mal?
   en: Are you feeling very bad?
+  it: Stai molto male?
 - ¿[Quieres] una tostada?
   en: Do you want toast?
+  it: Vuoi una fetta di pane tostato?
 - [Uno] grande, por favor.
   en: A large one, please.
+  it: Uno grande, per favore.
 - No [he] dormido.
   en: I haven't slept.
+  it: Non ho dormito.
 
 == 4 A1
 numeral: Lección cuarta
 numeral.pron.en: lék*cion* *couar*ta
+numeral.pron.it: lek*θion* *cuar*ta
 title: ¿Dónde está el metro?
 title.en: Where's the underground?
+title.it: Dov'è la metropolitana?
 
 voices: m f m f m f
 dialogue:
 - Perdone, ¿dónde está el metro?
   en: Excuse me, where's the underground? (Pardon, where is the metro?)
   pron.en: pér*do*né, ¿*don*dé éss*ta* él *mé*tro?
+  it: Scusi, dov'è la metropolitana?
+  pron.it: per*do*ne, ¿*don*de es*ta* el *me*tro?
 - ¿El metro? Está allí, a la derecha.
   en: The underground? [It's] over there, on the right. (The metro? Is there, to the right.)
   pron.en: ¿él *mé*tro? éss*ta* a*yi*, a la dé*ré*tcha.
+  it: La metropolitana? È lì, a destra.
+  pron.it: ¿el *me*tro? es*ta* a*gli*, a la de*re*cia.
 - ¿Está lejos?
   en: Is [it] far?
   pron.en: ¿éss*ta* *lé*Hoss?
+  it: È lontana?
+  pron.it: ¿es*ta* *le*χos?
 - No, no. Cinco minutos.
   en: No, no. Five minutes.
   pron.en: no, no. *cin*co mi*nou*toss.
+  it: No, no. Cinque minuti.
+  pron.it: no, no. *θin*co mi*nu*tos.
 - Muchas gracias.
   en: Thank you very much. (Many thanks.)
   pron.en: *mou*tchass *gra*ciass.
+  it: Molte grazie.
+  pron.it: *mu*cias *gra*θias.
 - De nada.
   en: You're welcome. (Of nothing.)
   pron.en: dé *na*da.
+  it: Di niente.
+  pron.it: de *na*da.
 
 sounds.en:
 1. The d of nada, between two vowels, is the th of this, soft and short: *na*da, said with the tongue touching the back of the teeth, not the d of "dog".
 2. The j of lejos is the Scottish ch of loch, the rough breath of lesson 2: *lé*Hoss. Remember it with the H of Javier, not with the English j of "jot".
 3. The r of derecha is a single tap, as in lesson 1: the tongue flicks once against the roof of the mouth. The ch that follows is the tch of church: dé*ré*tcha.
+
+sounds.it:
+1. La d tra due vocali di nada è sfiorata, come la d di dormido nella lezione 3: la riga la scrive d, ma non la fa sentire forte: *na*da, de *na*da.
+2. La j di lejos è il χ, la stessa aspirazione rauca di Javier nella lezione 2: *le*χos, non la j di «jeans».
+3. Cinco si dice *θin*co: la c davanti a e, i è θ, come in gracias, non la c dolce di «cena» né la c di «cinque». Derecha è de*re*cia: la ch è la c dolce di «ciao», e la r fra vocali è un solo tocco, come in «caro».
 
 notes.en:
 1. Perdone: excuse me, said with usted, the form for an adult you do not know, which the barman of lesson 1 used with his customer. The friendly form, to someone you talk to as a friend, is perdona. The two forms are one of the first things to keep apart in Spain.
@@ -250,67 +392,110 @@ notes.en:
 6. No, no. Cinco minutos.: no is said twice to mean "not at all". Minutos is the plural of minuto, with the -s we will look at in the revision lesson. Cinco is five.
 7. Muchas gracias, de nada: thank you very much, and you're welcome, literally "of nothing". The answer to gracias is de nada; you will hear it all over Spain.
 
+notes.it:
+1. Perdone: scusi. È la forma con usted, per un adulto che non si conosce, come il barista della lezione 1. A chi si dà del tu si dice perdona, «scusa»: qui spagnolo e italiano vanno d'accordo, scusi per il Lei, scusa per il tu.
+2. ¿Dónde está el metro?: dov'è la metropolitana? Dónde ha l'accento perché è una parola interrogativa, come cómo nella lezione 2. Está è la forma di estar per un luogo, dove si trova una cosa. In italiano anche dove si trova si dice con essere (dov'è), ma in spagnolo estar e ser sono due verbi: está en casa, «è a casa», mentre ser dice chi o che cosa è (es médica, es de Madrid).
+3. El metro: la metropolitana. Metro è l'abbreviazione di metropolitano, e il maschile si riconosce dall'articolo el. Attenzione: in italiano «metro» indica solo l'unità di misura, e la metropolitana è femminile. Non tradurre el metro con «metro».
+4. Está allí, a la derecha: è lì, a destra. Allí è «lì», più lontano di aquí, «qui». A la derecha, letteralmente «alla destra», in italiano si dice a destra senza articolo; il contrario è a la izquierda, a sinistra.
+5. ¿Está lejos?: è lontano? Lejos vuol dire «lontano», e il contrario è cerca, «vicino». Qui spagnolo e italiano vanno d'accordo: il pronome del soggetto non si dice, e la forma está basta, come in «è lontano?».
+6. No, no. Cinco minutos: no, no, ripetuto per rafforzare il no, come in italiano. Minutos è il plurale di minuto, con la -s: cinco minutos sono cinque minuti. Il plurale lo vedremo nel ripasso della lezione 7.
+7. Muchas gracias, de nada: molte grazie, e di nada, letteralmente «di niente», la risposta a gracias. In italiano si dice prego, o di niente: il de nada si sente in tutta la Spagna.
+
 ex1:
 - Perdone, ¿dónde está el café?
   en: Excuse me, where is the café?
+  it: Scusi, dov'è il caffè?
 - La tostada está aquí.
   en: The toast is here.
+  it: La fetta di pane tostato è qui.
 - El metro está lejos.
   en: The underground is far.
+  it: La metropolitana è lontana.
 - Cinco minutos, por favor.
   en: Five minutes, please.
+  it: Cinque minuti, per favore.
 - No, no. El metro está allí.
   en: No, no. The underground is over there.
+  it: No, no. La metropolitana è lì.
 
 ex2:
 - ¿[Dónde] está el café?
   en: Where is the café?
+  it: Dov'è il caffè?
 - No, [muchas] gracias.
   en: No, thank you very much.
+  it: No, molte grazie.
 - El metro [está] allí.
   en: The underground is over there.
+  it: La metropolitana si trova lì.
 - El metro está [lejos].
   en: The underground is far.
+  it: La metropolitana è lontana.
 - [De] nada.
   en: You're welcome.
+  it: Di niente.
 
 culture.en:
 Madrid opened the first underground line in Spain in 1919, between Sol and Cuatro Caminos, and el metro is still the way most people get around the city. Its sign is a red diamond with the word METRO across it, and many of its stations take their names from squares, streets and saints: Sol, Callao, Santo Domingo. Ask a stranger for the way, and you will be told a la derecha or a la izquierda, and often how many minutes it is: ¿Está lejos? Cinco minutos.
 
+culture.it:
+Nel 1919 Madrid aprì la prima linea di metropolitana della Spagna, tra Sol e Cuatro Caminos, e il metro è ancora il modo più usato per spostarsi in città. Il suo segno è un rombo rosso con la scritta METRO, e molte stazioni prendono il nome da piazze, strade e santi: Sol, Callao, Santo Domingo. Chi chiede la strada si sente rispondere a la derecha o a la izquierda, e spesso con i minuti: ¿Está lejos? Cinco minutos.
+
 == 5 A1
 numeral: Lección quinta
 numeral.pron.en: lék*cion* *kin*ta
+numeral.pron.it: lek*θion* *chin*ta
 title: ¿Hablas inglés?
 title.en: Do you speak English?
+title.it: Parli inglese?
 
 voices: m f m f m f m
 dialogue:
 - ¿Hablas inglés?
   en: [Do] you speak English?
   pron.en: ¿*a*blass in*gléss*?
+  it: Parli inglese?
+  pron.it: ¿*a*blas in*gles*?
 - Sí, un poco. ¿Eres inglés?
   en: Yes, a little. Are [you] English?
   pron.en: si, oun *po*co. ¿*é*réss in*gléss*?
+  it: Sì, un po'. Sei inglese?
+  pron.it: si, un *po*co. ¿*e*res in*gles*?
 - No, soy irlandés. Vivo en Dublín.
   en: No, I'm Irish. [I] live in Dublin.
   pron.en: no, soï irlan*déss*. *bi*bo én dou*blin*.
+  it: No, sono irlandese (lo dice un uomo). Vivo a Dublino.
+  pron.it: no, soi irlan*des*. *bi*bo en du*blin*.
 - ¿Y qué haces en España?
   en: And what do you do in Spain?
   pron.en: ¿i ké *a*céss én éss*pa*gna?
+  it: E che cosa fai in Spagna?
+  pron.it: ¿i che *a*θes en es*pa*gna?
 - Estudio español en Madrid.
   en: [I] study Spanish in Madrid.
   pron.en: éss*tou*dio ésspa*gnol* én ma*drid*.
+  it: Studio spagnolo a Madrid.
+  pron.it: es*tu*dio espa*gnol* en ma*dri*.
 - ¡Hablas muy bien!
   en: You speak very well!
   pron.en: ¡*a*blass moui bién!
+  it: Parli molto bene!
+  pron.it: ¡*a*blas mui bien!
 - Gracias. Hablo un poco.
   en: Thanks. [I] speak a little.
   pron.en: *gra*ciass. *a*blo oun *po*co.
+  it: Grazie. Parlo un po'.
+  pron.it: *gra*θias. *a*blo un *po*co.
 
 sounds.en:
 1. The ñ of España is written gn and sounds like the ni of onion: éss*pa*gna, not the n of "Espana".
 2. The -s at the end of hablas is always sounded, as the s of see and never the z of rose: *a*blass. The h of hablar is silent, and so is the h of hablo.
 3. The b of hablo, between two vowels, is made with the lips barely touching, so that the air leaks through: *a*blo. The v of vivo is said the same way, as the v of favor was in lesson 1.
+
+sounds.it:
+1. La ñ di España si scrive gn e si dice come il gn di «bagno»: es*pa*gna, non la n di «Espana».
+2. La h di hablas e di hablo non si sente mai, come in italiano; la -s finale di hablas si dice sempre, sorda, come in «sole»: *a*blas, senza sonorizzarla.
+3. La b tra due vocali di hablo è appena sfiorata, con le labbra che quasi si toccano: *a*blo. La v di vivo è una b, come nella lezione 1: *bi*bo.
 
 notes.en:
 1. ¿Hablas inglés?: do you speak English? Hablas is the form of hablar, to speak, for the person you talk to as a friend (tú). The ending -as says "you", so Spanish does not need the pronoun, as in lesson 2 with soy. A question is the same order as a statement, with the voice rising at the end.
@@ -324,64 +509,108 @@ notes.en:
 
 The pattern of the three verbs so far is simple. The -ar verbs: hablo, hablas, habla; estudio, estudias, estudia. The -ir verbs: vivo, vives, vive. Only the ending changes, and the ending tells you who is speaking. We will put them side by side in the revision lesson.
 
+notes.it:
+1. ¿Hablas inglés?: parli inglese? Hablas è la forma di hablar, parlare, per chi dai del tu. La desinenza -as dice «tu», quindi lo spagnolo non ha bisogno del pronome, come in italiano con parli. La domanda ha lo stesso ordine dell'affermazione, e la voce sale alla fine, come in italiano.
+2. Sí, un poco: sì, un po'. Un poco vale per ogni piccola quantità, come il nostro «un po'»: un poco de español, un po' di spagnolo. Attenzione a de: in spagnolo è de, in italiano di.
+3. ¿Eres inglés?: sei inglese? Inglés è la nazionalità e anche il nome della lingua, e si scrive con la minuscola, come in italiano. Qui l'italiano non fa la differenza: inglese vale per l'uomo e per la donna, mentre lo spagnolo dice inglesa per una donna, come nella lezione 2.
+4. Soy irlandés. Vivo en Dublín: sono irlandese, e vivo a Dublino. Irlandés è per l'uomo, irlandesa per la donna, come inglés. Vivo è io vivo, la stessa forma dell'italiano. Attenzione alla preposizione: lo spagnolo usa en per tutti i luoghi, in Dublín e en España, mentre l'italiano dice a per le città (a Dublino) e in per le nazioni (in Spagna). Dublín ha l'accento sull'ultima sillaba, come mostra la scrittura.
+5. ¿Y qué haces en España?: e che cosa fai in Spagna? Haces è la forma di hacer, fare, per tu. ¿Qué haces?, «che cosa fai?», è la domanda sul lavoro o sullo studio, e il verbo porta già dentro la domanda. Il verbo hacer si vede bene nella lezione 15.
+6. Estudio español: studio spagnolo. Estudiar, studiare, è un altro verbo in -ar: estudio, estudias, estudia. Come in italiano, la lingua si scrive con la minuscola.
+7. ¡Hablas muy bien!: parli molto bene! Muy bien è «molto bene», e muy è «molto», come nella lezione 3.
+8. Gracias. Hablo un poco: grazie. Parlo un po'. Qui spagnolo e italiano vanno d'accordo: anche in Italia, a un complimento sulla lingua si risponde di solito che si parla solo un po'.
+
+Lo schema dei tre verbi finora è semplice. I verbi in -ar: hablo, hablas, habla; estudio, estudias, estudia. I verbi in -ir: vivo, vives, vive. Come in italiano, cambia solo la desinenza, e la desinenza dice chi parla. Li metteremo uno accanto all'altro nel ripasso.
+
 ex1:
 - Hablo inglés y español.
   en: I speak English and Spanish.
+  it: Parlo inglese e spagnolo.
 - Vivo en España.
   en: I live in Spain.
+  it: Vivo in Spagna.
 - Hablo un poco de español.
   en: I speak a little Spanish.
+  it: Parlo un po' di spagnolo.
 - Estudio inglés en Dublín.
   en: I study English in Dublin.
+  it: Studio inglese a Dublino.
 - ¿Eres de España?
   en: Are you from Spain?
+  it: Sei di Spagna?
 
 ex2:
 - No [vivo] en España.
   en: I don't live in Spain.
+  it: Non vivo in Spagna.
 - ¿[Hablas] inglés y español?
   en: Do you speak English and Spanish?
+  it: Parli inglese e spagnolo?
 - ¿Eres [de] Madrid?
   en: Are you from Madrid?
+  it: Sei di Madrid?
 - Soy [irlandés], no inglés.
   en: I'm Irish, not English. (a man speaking)
+  it: Sono irlandese, non inglese (lo dice un uomo).
 - Un [poco] de inglés.
   en: A little English.
+  it: Un po' di inglese.
 
 culture.en:
 In Spain the language is called español, the name used everywhere in the world, and also castellano, from Castile, the old kingdom whose speech became the standard. Both names are correct, and in Madrid you will hear both. Where another language is spoken as well, as Catalan is in Barcelona and Basque in the north, people often say castellano to mark the difference, and the word español is the one used across the Spanish-speaking world. A quick "hablo un poco" will get you a warm reply.
 
+culture.it:
+In Spagna la lingua si chiama español, il nome usato in tutto il mondo, e anche castellano, da Castiglia, il vecchio regno la cui parlata è diventata la lingua comune. Sono due nomi giusti, e a Madrid li sentirai tutti e due. Dove si parla anche un'altra lingua, come il catalano a Barcellona e il basco al nord, si dice spesso castellano per distinguerla; español è la parola usata in tutto il mondo ispanico. Basta un «hablo un poco» detto con gentilezza per avere una risposta calorosa.
+
 == 6 A1
 numeral: Lección sexta
 numeral.pron.en: lék*cion* *séss*ta
+numeral.pron.it: lek*θion* *ses*ta
 title: Dos chocolates
 title.en: Two hot chocolates
+title.it: Due cioccolate calde
 
 voices: m f m f m f
 dialogue:
 - Buenas tardes. ¿Qué le pongo?
   en: Good afternoon. (Good afternoons.) What can I get you? (What [for] you do I put?)
   pron.en: *boué*nass *tar*déss. ¿ké lé *pon*go?
+  it: Buon pomeriggio. Cosa Le do? (Che cosa Le metto?)
+  pron.it: *bue*nas *tar*des. ¿che le *pon*go?
 - Dos chocolates con churros, por favor.
   en: Two hot chocolates with churros, please. (Two chocolates with churros, for favour.)
   pron.en: doss tchoco*la*téss con *tchou*rross, por fa*bor*.
+  it: Due cioccolate calde con churros, per favore.
+  pron.it: dos cioco*la*tes con *ciu*rros, por fa*bor*.
 - ¿Para dos personas?
   en: For two people?
   pron.en: ¿*pa*ra doss pér*sso*nass?
+  it: Per due persone?
+  pron.it: ¿*pa*ra dos per*so*nas?
 - No, para una.
   en: No, for one.
   pron.en: no, *pa*ra *ou*na.
+  it: No, per una.
+  pron.it: no, *pa*ra *u*na.
 - ¿Dos chocolates para una persona?
   en: Two hot chocolates for one person?
   pron.en: ¿doss tchoco*la*téss *pa*ra *ou*na pér*sso*na?
+  it: Due cioccolate per una persona?
+  pron.it: ¿dos cioco*la*tes *pa*ra *u*na per*so*na?
 - Sí: uno para hoy y otro para mañana.
   en: Yes, one for today and another for tomorrow.
   pron.en: si: *ou*no *pa*ra oï i *o*tro *pa*ra ma*gna*na.
+  it: Sì: una per oggi e un'altra per domani.
+  pron.it: si: *u*no *pa*ra oi i *o*tro *pa*ra ma*gna*na.
 
 sounds.en:
 1. The ch of chocolates and churros is the tch of church, never the sh of "ship": tchoco*la*téss, *tchou*rross.
 2. The rr of churros is rolled, the tongue fluttering behind the teeth, while the r of para is one quick tap, like the tt of American "better". The two sounds are different letters, and they are different sounds.
 3. The ñ of mañana is the ni of onion, as in España in lesson 5: ma*gna*na.
+
+sounds.it:
+1. La ch di chocolates e churros è la c dolce di «ciao», non la c dura di «casa»: cioco*la*tes, *ciu*rros.
+2. La rr di churros è forte, come in «carro»; la r di para è un solo tocco, come in «caro»: *ciu*rros, *pa*ra. Sono due suoni diversi, e due lettere diverse.
+3. La ñ di mañana si dice gn, come in «bagno», come in España della lezione 5: ma*gna*na.
 
 notes.en:
 1. Buenas tardes: good afternoon. It is said after lunch, until the evening, when buenas noches takes over. This is the afternoon greeting promised in lesson 1: buenos días for the morning, buenas tardes for the afternoon.
@@ -391,84 +620,130 @@ notes.en:
 5. No, para una: no, for one. Una stands for the feminine persona, left unsaid, so it is una and not uno.
 6. Uno para hoy y otro para mañana: one for today and another for tomorrow. Otro means "another" and it takes no un before it: otro chocolate, never un otro. Uno and otro are a pair: the one and the other. Hoy is today and mañana is tomorrow, with the ñ of the ni of onion.
 
+notes.it:
+1. Buenas tardes: buon pomeriggio. Si dice dopo pranzo e fino a sera, quando arriva buenas noches. In italiano questo tempo si divide tra buon pomeriggio e buonasera. È il saluto del pomeriggio annunciato nella lezione 1: buenos días per la mattina, buenas tardes per il pomeriggio.
+2. ¿Qué le pongo?: cosa Le do? Come nella lezione 1, e Le è il Lei: il barista dà del Lei al cliente, e il verbo porta il pronome le, «a Lei». Lo sentirai nella maggior parte dei bar e delle churrerías.
+3. Dos chocolates con churros: due cioccolate con churros. Dos è due, e il nome dopo prende il plurale -s: chocolate diventa chocolates. Attenzione al genere: el chocolate è maschile in spagnolo, mentre la cioccolata è femminile in italiano. I churros sono strisce di pasta fritta, e il nome è già plurale, come mostra la -s. Da uno a dieci: uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve, diez; il ripasso di domani le elenca fino a venti.
+4. ¿Para dos personas?: per due persone? Para è «per» nel senso di chi riceve una cosa o di ciò a cui è destinata. In italiano c'è solo per, mentre lo spagnolo ne ha due: l'altra è por, che vedremo meglio nella lezione 14. Persona è femminile in tutte e due le lingue: una persona, dos personas.
+5. No, para una: no, per una. Una sta al posto di persona, femminile e sottintesa, per questo è una e non uno, come in italiano «per una».
+6. Uno para hoy y otro para mañana: una per oggi e un'altra per domani. In italiano si dice un altro, in spagnolo otro vuole il nome senza articolo: otro chocolate, mai un otro. Uno e otro fanno una coppia, come l'uno e l'altro. Hoy è oggi e mañana è domani, con la ñ di gn.
+
 ex1:
 - Dos churros, por favor.
   en: Two churros, please.
+  it: Due churros, per favore.
 - Mañana estudio español.
   en: Tomorrow I'm studying Spanish.
+  it: Domani studio spagnolo.
 - Un café para una persona.
   en: A coffee for one person.
+  it: Un caffè per una persona.
 - Buenas tardes. ¿Qué tal?
   en: Good afternoon. How are things?
+  it: Buon pomeriggio. Come va?
 - Hoy estudio, mañana hablo.
   en: Today I study, tomorrow I speak.
+  it: Oggi studio, domani parlo.
 
 ex2:
 - [Buenas] tardes.
   en: Good afternoon.
+  it: Buon pomeriggio.
 - Dos cafés, [por] favor.
   en: Two coffees, please.
+  it: Due caffè, per favore.
 - Una tostada [para] una persona.
   en: Toast for one person.
+  it: Una fetta di pane tostato per una persona.
 - [Hoy] estoy cansado.
   en: I'm tired today.
+  it: Oggi sono stanco.
 - Uno [para] hoy.
   en: One for today.
+  it: Uno per oggi.
 
 culture.en:
 Churros con chocolate is the classic afternoon or late-night order in Madrid, and the most famous place to eat it is the San Ginés chocolatería, a few steps from the Puerta del Sol, open since 1894. The chocolate is thick, almost a pudding, and the churros are dipped in it. People go after a night out, or on Sunday morning after a walk, and they often order porras, the thicker version of the churro. Nobody will ask you to hurry.
 
+culture.it:
+Churros con chocolate è l'ordinazione classica del pomeriggio o della notte a Madrid, e il posto più famoso per mangiarli è la chocolatería San Ginés, a pochi passi dalla Puerta del Sol, aperta dal 1894. La cioccolata è densa, quasi un budino, e i churros si intingono dentro. Si va dopo una serata fuori, o la domenica mattina dopo una passeggiata, e spesso si ordinano anche le porras, la versione più spessa del churro. Nessuno ti chiederà di sbrigarti.
+
 aside.en:
 Tomorrow is a revision lesson: nothing new, everything in order.
+
+aside.it:
+Domani c'è una lezione di ripasso: niente di nuovo, tutto in ordine.
 
 == 7 A1
 kind: revision
 numeral: Lección séptima
 numeral.pron.en: lék*cion* *sép*tima
+numeral.pron.it: lek*θion* *sep*tima
 title: Revisión y notas
 title.en: Revision and notes
+title.it: Ripasso e note
 
 voices: m f m f m f m f m f
 dialogue:
 - Perdone, ¿es usted de Madrid?
   en: Excuse me, are you from Madrid?
   pron.en: pér*do*né, ¿éss ouss*téd* dé ma*drid*?
+  it: Scusi, Lei è di Madrid?
+  pron.it: per*do*ne, ¿es us*te* de ma*dri*?
   refs: 2 4
 - No, no soy de aquí. Vivo aquí y estudio español.
   en: No, I'm not from here. [I] live here and [I] study Spanish.
   pron.en: no, no soï dé a*ki*. *bi*bo a*ki* i éss*tou*dio ésspa*gnol*.
+  it: No, non sono di qui. Vivo qui e studio spagnolo.
+  pron.it: no, no soi de a*chi*. *bi*bo a*chi* i es*tu*dio espa*gnol*.
   refs: 2 5
 - ¡Yo también! ¿Qué tal el español?
   en: Me too! How's the Spanish going? (I also! What so the Spanish?)
   pron.en: ¡yo tam*bién*! ¿ké tal él ésspa*gnol*?
+  it: Anch'io! Come va lo spagnolo?
+  pron.it: ¡io tam*bien*! ¿che tal el espa*gnol*?
   refs: 3 5
 - Regular. Hablo un poco.
   en: So-so. [I] speak a little.
   pron.en: régou*lar*. *a*blo oun *po*co.
+  it: Così così. Parlo un po'.
+  pron.it: rregu*lar*. *a*blo un *po*co.
   refs: 3 5
 - Usted habla muy bien.
   en: You speak very well.
   pron.en: ouss*téd* *a*bla moui bién.
+  it: Lei parla molto bene.
+  pron.it: us*te* *a*bla mui bien.
   refs: 3 5
 - Gracias. ¿De dónde es usted?
   en: Thank you. Where are you from? (Thanks. From where are you?)
   pron.en: *gra*ciass. ¿dé *don*dé éss ouss*téd*?
+  it: Grazie. Di dove è Lei?
+  pron.it: *gra*θias. ¿de *don*de es us*te*?
   refs: 1 4
 - De Brístol. ¿Y usted?
   en: From Bristol. And you?
   pron.en: dé *briss*tol. ¿i ouss*téd*?
+  it: Di Bristol. E Lei?
+  pron.it: de *bris*tol. ¿i us*te*?
   refs: 2
 - ¡Yo también soy de Brístol!
   en: I'm from Bristol too! (I also am from Bristol!)
   pron.en: ¡yo tam*bién* soï dé *briss*tol!
+  it: Anch'io sono di Bristol!
+  pron.it: ¡io tam*bien* soi de *bris*tol!
   refs: 2
 - ¿Sí? ¿Hablamos en inglés?
   en: Really? Shall we speak English? (Yes? Do we speak in English?)
   pron.en: ¿si? ¿a*bla*moss én in*gléss*?
+  it: Davvero? Parliamo in inglese?
+  pron.it: ¿si? ¿a*bla*mos en in*gles*?
   refs: 2 5
 - No, no. Hablamos en español.
   en: No, no. [We'll] speak Spanish. (No, no. We speak in Spanish.)
   pron.en: no, no. a*bla*moss én ésspa*gnol*.
+  it: No, no. Parliamo in spagnolo.
+  pron.it: no, no. a*bla*mos en espa*gnol*.
   refs: 4 5
 
 notes.en:
@@ -580,46 +855,180 @@ Completions: Yo ___ (vivir) en Madrid: vivo. Ellos ___ (hablar) inglés: hablan.
 
 The week closes here: the words and forms of these lessons come back in every lesson that follows, and each time they come a little more easily.
 
+notes.it:
+Sei lezioni sono passate, e in esse non c'è niente da imparare a memoria. Questa lezione non è una verifica: mette in ordine quello che hai già letto, sentito e detto. Se una parte ti sembra troppa, vai avanti: tornerà nelle lezioni che seguono, un po' più chiara ogni volta. Conta farsi capire, non essere perfetti.
+
+1. Pronuncia (lezioni 1, 2, 3, 5, 6). Le cinque vocali spagnole sono pure e brevi, come in italiano, e non cambiano mai, accentate o no. La riga 🔈 le scrive così.
+
+| Vocale | Nella riga | Esempio |
+|---|---|---|
+| a | a | gracias (*gra*θias) |
+| e | e | leche (*le*ce) |
+| i | i | sí (si) |
+| o | o | hola (*o*la) |
+| u | u | uno (*u*no) |
+
+La u non si scrive ou: è la u italiana. La c davanti a e, i e la z sono il θ, il th inglese di think: gracias (*gra*θias), lección (lek*θion*); non sono mai la c di «cena» né la z di «zio». La ch è la c dolce di «ciao»: leche (*le*ce), mucho (*mu*cio). La ll è gli, come in «figlio»: llamo (*glia*mo); la y davanti a vocale è la i di «ieri»: yo (io). La h non si pronuncia mai. La j, e la g davanti a e, i, è il χ: Javier (χa*bier*), lejos (*le*χos). La ñ è gn, come in «bagno»: España (es*pa*gna). La r semplice è un solo tocco, come in «caro»: para (*pa*ra); la rr è forte, come in «carro»: churros (*ciu*rros). La s è sempre sorda, come in «sole», anche tra due vocali, dove molti italiani del Nord dicono la s di «rosa»: la riga la scrive ss, come in casa (*ca*ssa).
+
+2. Accento e accento scritto (lezioni 1, 2, 4, 5). Senza accento scritto, una parola che finisce in vocale, in n o in s ha la voce sulla penultima sillaba; ogni altra parola la ha sull'ultima. L'accento scritto mostra dove va la voce quando la regola non basta.
+
+| Parola | Accento | Regola |
+|---|---|---|
+| escocesa | esco*θe*ssa | finisce in vocale: penultima |
+| Madrid | ma*dri* | finisce in consonante: ultima |
+| cómo | *co*mo | accento scritto |
+| dónde | *don*de | accento scritto, parola interrogativa |
+| aquí | a*chi* | accento scritto, ultima sillaba |
+
+Le parole interrogative (cómo, dónde, qué) portano sempre l'accento scritto, che in italiano non c'è (come, dove). Tú, con l'accento, vuol dire «tu»; tu senza accento vuol dire «tuo». Sí, con l'accento, vuol dire «sì».
+
+3. Genere: un, una, el, la (lezioni 1, 2, 4, 5). Ogni nome è maschile o femminile, e un, una, el, la vanno d'accordo con lui. Qui spagnolo e italiano vanno d'accordo: la maggior parte dei nomi in -o è maschile e quelli in -a sono femminili. Ma café è maschile senza finire in -o: conta l'articolo, non la desinenza.
+
+| Maschile | Femminile | Significato |
+|---|---|---|
+| un café | una tostada | un caffè / una fetta di pane tostato |
+| el metro | la derecha | la metropolitana / la destra |
+| inglés | inglesa | inglese (per un uomo) / inglese (per una donna) |
+| irlandés | irlandesa | irlandese (per un uomo) / irlandese (per una donna) |
+
+Gli aggettivi di nazionalità si accordano con chi parla: un uomo dice inglés, una donna inglesa. In italiano inglese e irlandese non cambiano, quindi la -a è la differenza da ricordare. Persona è femminile anche in italiano: una persona. Grande ha una forma sola per il maschile e per il femminile, come in italiano: un café grande, una tostada grande.
+
+4. Il plurale (lezioni 3, 4, 6). Il plurale aggiunge -s dopo una vocale e -es dopo una consonante. Gli articoli el e la diventano los e las, come il e la diventano i e le.
+
+| Singolare | Plurale | Significato |
+|---|---|---|
+| chocolate | chocolates (lezione 6) | cioccolata (maschile in spagnolo, femminile in italiano) |
+| minuto | minutos (lezione 4) | minuto |
+| tostada | tostadas | fetta di pane tostato |
+| inglés | ingleses | inglesi |
+| el, la | los, las | i, le |
+
+Inglés perde l'accento scritto al plurale: ingleses finisce in -s, e la voce cade sulla penultima, come dice la regola. Dos è due, e il nome dopo è al plurale, come in italiano: dos personas, due persone.
+
+5. I pronomi soggetto (lezioni 1, 2, 5). Il pronome soggetto si omette, come in italiano, a meno che non contrasti o non si voglia mettere in rilievo: soy inglés, sono inglese, ma yo soy Javier, io sono Javier, dove io risponde a qualcun altro. Così è anche in ¡Yo también!, anch'io: yo c'è per il contrasto, e también, anche, segue il pronome.
+
+| Persona | Spagnolo | Italiano |
+|---|---|---|
+| io | yo | io |
+| tu (con un amico) | tú | tu |
+| Lei (con uno sconosciuto, formale) | usted | Lei |
+| lui, lei | él, ella | lui, lei |
+| noi | nosotros, nosotras | noi |
+| voi (in Spagna, tra amici e in famiglia) | vosotros, vosotras | voi |
+| voi (per più persone, nel resto del mondo ispanico) | ustedes | voi |
+| loro | ellos, ellas | loro |
+
+Usted prende la forma del verbo di lui e lei, come Lei in italiano: ¿es usted de Madrid? (Lei è di Madrid?), usted habla muy bien (Lei parla molto bene). Vosotros è «voi» tra amici e in famiglia in Spagna; ustedes è «voi» per più persone nel resto del mondo ispanico e, in Spagna, nelle situazioni formali.
+
+6. Ser ed estar, presente completo (lezioni 2, 3, 4, 5). Ser dice chi o che cosa si è, da dove si viene e la nazionalità; estar dice dove si trova qualcosa, come sta qualcuno oggi, ed è il verbo delle forme in -ando che vedremo più avanti. In italiano tutti e due si dicono essere, ma per come si sta si usa stare: estar corrisponde a stare.
+
+| Persona | ser | estar | Italiano (essere / stare) |
+|---|---|---|---|
+| io | soy | estoy | sono / sto |
+| tu | eres | estás | sei / stai |
+| lui, lei, Lei | es | está | è / sta |
+| noi | somos | estamos | siamo / stiamo |
+| voi (in Spagna) | sois | estáis | siete / state |
+| loro, voi (tutti) | son | están | sono / stanno |
+
+Esempi dalle lezioni: soy inglés (lezione 5), es usted de Madrid (qui per la prima volta), estoy cansado (lezione 3), está allí (lezione 4). In italiano: sono inglese, Lei è di Madrid, sono stanco, è lì. I due verbi non sono intercambiabili: soy cansado dice che sono una persona pesante, estoy cansado che sono stanco oggi.
+
+7. Il presente di hablar, vivir ed estudiar (lezioni 5, 6). Hablar ed estudiar sono verbi in -ar, vivir è in -ir, e comer, mangiare, è in -er. La desinenza dice la persona, e il pronome si omette. Le desinenze sono simili a quelle italiane: parlo, parli, parla; vivo, vivi, vive.
+
+| Persona | hablar (parlare) | vivir (vivere) | estudiar (studiare) | comer (mangiare) |
+|---|---|---|---|---|
+| io | hablo | vivo | estudio | como |
+| tu | hablas | vives | estudias | comes |
+| lui, lei, Lei | habla | vive | estudia | come |
+| noi | hablamos | vivimos | estudiamos | comemos |
+| voi (in Spagna) | habláis | vivís | estudiáis | coméis |
+| loro, voi (tutti) | hablan | viven | estudian | comen |
+
+Esercizi: Yo ___ (vivir) en Madrid: vivo. Ellos ___ (hablar) inglés: hablan. Nella battuta finale di questa scena, hablamos è la forma di noi della stessa tabella.
+
+8. I numeri da 0 a 20 (lezioni 1, 4, 5, 6). Uno diventa un davanti a un nome maschile e una davanti a un femminile, come in italiano: un café, una tostada. Gli altri numeri non cambiano.
+
+| Numero | Spagnolo | Italiano | Numero | Spagnolo | Italiano |
+|---|---|---|---|---|---|
+| 0 | cero | zero | 11 | once | undici |
+| 1 | uno | uno | 12 | doce | dodici |
+| 2 | dos | due | 13 | trece | tredici |
+| 3 | tres | tre | 14 | catorce | quattordici |
+| 4 | cuatro | quattro | 15 | quince | quindici |
+| 5 | cinco | cinque | 16 | dieciséis | sedici |
+| 6 | seis | sei | 17 | diecisiete | diciassette |
+| 7 | siete | sette | 18 | dieciocho | diciotto |
+| 8 | ocho | otto | 19 | diecinueve | diciannove |
+| 9 | nueve | nove | 20 | veinte | venti |
+| 10 | diez | dieci | | | |
+
+La settimana si chiude qui: le parole e le forme di queste lezioni tornano in ogni lezione che segue, e ogni volta vengono un po' più facili.
+
 == 8 A1
 numeral: Lección octava
 numeral.pron.en: lék*cion* oc*ta*ba
+numeral.pron.it: lek*θion* oc*ta*ba
 title: Una farmacia
 title.en: A chemist's
+title.it: Una farmacia
 
 voices: m f m f m f m f m
 dialogue:
 - Perdone, ¿hay una farmacia por aquí?
   en: Excuse me, is there a chemist's near here? (Pardon, is there a chemist's by here?)
   pron.en: pér*do*né, ¿aï *ou*na far*ma*cia por a*ki*?
+  it: Scusi, c'è una farmacia da queste parti?
+  pron.it: per*do*ne, ¿ai *u*na far*ma*θia por a*chi*?
 - Sí, hay una en la plaza. Pero hoy es domingo y está cerrada.
   en: Yes, there is one in the square. But today is Sunday and it is closed.
   pron.en: si, aï *ou*na én la *pla*ça. *pé*ro oï éss do*min*go i éss*ta* cé*rra*da.
+  it: Sì, ce n'è una in piazza. Ma oggi è domenica ed è chiusa.
+  pron.it: si, ai *u*na en la *pla*θa. *pe*ro oi es do*min*go i es*ta* θe*rra*da.
 - ¿Hay otra?
   en: Is there another one?
   pron.en: ¿aï *o*tra?
+  it: Ce n'è un'altra?
+  pron.it: ¿ai *o*tra?
 - Sí. Hay una de guardia en la calle Mayor.
   en: Yes. There is one on duty in Calle Mayor. (Yes. There is one of guard in Calle Mayor.)
   pron.en: si. aï *ou*na dé *gouar*dia én la *ca*yé ma*yor*.
+  it: Sì. Ce n'è una di turno in calle Mayor.
+  pron.it: si. ai *u*na de *guar*dia en la *ca*glie ma*ior*.
 - ¿Está lejos?
   en: Is [it] far?
   pron.en: ¿éss*ta* *lé*Hoss?
+  it: È lontana?
+  pron.it: ¿es*ta* *le*χos?
 - No. Pero hay una cola muy larga.
   en: No. But there is a very long queue. (No. But there is a queue very long.)
   pron.en: no. *pé*ro aï *ou*na *co*la moui *lar*ga.
+  it: No. Ma c'è una fila molto lunga.
+  pron.it: no. *pe*ro ai *u*na *co*la mui *lar*ga.
 - ¿Muy larga?
   en: Very long?
   pron.en: ¿moui *lar*ga?
+  it: Molto lunga?
+  pron.it: ¿mui *lar*ga?
 - Sí. Empieza aquí.
   en: Yes. [It] starts here.
   pron.en: si. ém*pié*ça a*ki*.
+  it: Sì. Comincia qui.
+  pron.it: si. em*pie*θa a*chi*.
 - ¿Aquí? ¡Entonces estoy en la cola!
   en: Here? Then I'm in the queue!
   pron.en: ¿a*ki*? ¡én*ton*céss éss*toï* én la *co*la!
+  it: Qui? Allora sono in fila!
+  pron.it: ¿a*chi*? ¡en*ton*θes es*toi* en la *co*la!
 
 sounds.en:
 1. The gu of guardia keeps its u before the a, and it is said as an ou glide: *gouar*dia, the w of "war" with the vowel after it.
 2. The ll of calle is the y of yes, as in lesson 2: *ca*yé ma*yor*. The z of plaza is the th of think, written ç: *pla*ça.
 3. Hay is said aï, with the i closing the vowel as the y of "eye": aï *ou*na. Notice the h, silent, in hay and hoy.
+
+sounds.it:
+1. La u di guardia si sente davanti alla a, come nella guardia italiana: *guar*dia. Davanti a e, i la u è muta, come in guerra (*ghe*rra), e lì la g si legge gh.
+2. La z di plaza, la c di cerrada e la c di empieza, davanti a e, sono θ, il th inglese di think: *pla*θa, θe*rra*da, em*pie*θa. Non sono la z di «zio» né la c di «cena».
+3. Hay si dice ai: la h non si sente, e la y in fine di parola è una i. Calle si legge *ca*glie: la ll è gli, come in «figlio».
 
 notes.en:
 1. Hay: there is and there are both say hay, for something that is there but not yet known to the listener: hay una farmacia, hay una cola. It never changes its form, so the number of things makes no difference.
@@ -631,67 +1040,111 @@ notes.en:
 7. Una cola muy larga: a very long queue. Larga is the feminine of largo, long, and it is a false friend: "large" is grande (lesson 3). Muy, very, goes before it, as in lesson 3.
 8. Empieza: from empezar, to start. Its e becomes ie when the stress falls on it, a change we will meet again in other verbs. For now, empieza aquí is simply "it starts here".
 
+notes.it:
+1. Hay: c'è o ci sono, a seconda del numero. Lo spagnolo usa hay in tutti e due i casi e non cambia mai: hay una farmacia, hay una cola. In italiano invece c'è e ci sono cambiano con il numero.
+2. Una in hay una en la plaza sta per farmacia, che è femminile: quindi una e non uno, come nella lezione 6. Lo spagnolo non ripete il nome e non ha la particella ne. In italiano il nome si ripete con ne: ce n'è una.
+3. Está cerrada: estar dice lo stato, aperta o chiusa, e la -a si accorda con farmacia. Hoy es domingo usa ser, come per il giorno della settimana. In italiano tutte e due le frasi usano essere, quindi qui lo spagnolo distingue ciò che l'italiano non distingue. L'ora la vedremo nella lezione 9.
+4. Otra: altra, femminile, senza un davanti, come otro nella lezione 6. ¿Hay otra? in italiano è ce n'è un'altra?, e qui l'italiano vuole l'articolo un, lo spagnolo no.
+5. De guardia: letteralmente «di guardia». In italiano si dice farmacia di turno: la stessa idea, la farmacia che resta aperta quando le altre sono chiuse.
+6. Está lejos: estar di nuovo, questa volta per la distanza. Lejos è un avverbio e non cambia; in italiano lontano è un aggettivo e si accorda con la farmacia: è lontana. Nessuna delle due lingue dice il pronome «essa».
+7. Una cola muy larga: una fila molto lunga. Largo è un falso amico: in spagnolo vuol dire «lungo», mentre in italiano «largo» significa «ampio». Larga è il femminile di largo, e la fila è lunga. Muy, molto, va davanti all'aggettivo, come nella lezione 3.
+8. Empieza: da empezar, cominciare. La e diventa ie quando la voce cade sulla radice: empiezo, empiezas, empieza, empiezan. Non cambia in empezamos ed empezáis, come querer in quieres della lezione 3. In italiano comincia non cambia la radice.
+
 ex1:
 - Hay una farmacia en la plaza.
   en: There is a chemist's in the square.
+  it: C'è una farmacia in piazza.
 - ¿Hay una cola?
   en: Is there a queue?
+  it: C'è una fila?
 - Mañana es domingo.
   en: Tomorrow is Sunday.
+  it: Domani è domenica.
 - La farmacia está cerrada.
   en: The chemist's is closed.
+  it: La farmacia è chiusa.
 - Estoy en la plaza.
   en: I'm in the square.
+  it: Sono in piazza.
 
 ex2:
 - ¿[Hay] un café en la plaza?
   en: Is there a café in the square?
+  it: C'è un caffè in piazza?
 - Hoy [es] domingo.
   en: Today is Sunday.
+  it: Oggi è domenica.
 - La cola [es] muy larga.
   en: The queue is very long.
+  it: La fila è molto lunga.
 - Hay una farmacia [de] guardia.
   en: There is a chemist's on duty.
+  it: C'è una farmacia di turno.
 - La plaza [está] lejos.
   en: The square is far.
+  it: La piazza è lontana.
 
 culture.en:
 The green cross over the door is the sign of a farmacia, the place for medicine and for advice on a cold or a cut. When the chemist's is shut, the farmacia de guardia is the one on duty instead.
 
+culture.it:
+La croce verde sopra la porta è il segno della farmacia, il posto per le medicine e per un consiglio su un raffreddore o un taglio, come in Italia. Quando la farmacia è chiusa, si va alla farmacia di turno, in spagnolo farmacia de guardia: quella che resta aperta al suo posto.
+
 == 9 A1
 numeral: Lección novena
 numeral.pron.en: lék*cion* no*bé*na
+numeral.pron.it: lek*θion* no*be*na
 title: ¿Qué hora es?
 title.en: What time is it?
+title.it: Che ore sono?
 
 voices: m f m f m f m
 dialogue:
 - Perdona, ¿qué hora es?
   en: Excuse me, what time is it? (Pardon, what hour is it?)
   pron.en: pér*do*na, ¿ké *o*ra éss?
+  it: Scusa, che ore sono?
+  pron.it: per*do*na, ¿che *o*ra es?
 - Son las nueve y cuarto.
   en: It's a quarter past nine. (They are the nine and quarter.)
   pron.en: son lass *noué*bé i *couar*to.
+  it: Sono le nove e un quarto.
+  pron.it: son las *nue*be i *cuar*to.
 - ¡Las nueve y cuarto! Tengo que estar en clase a las nueve.
   en: A quarter past nine! I have to be in class at nine. (I have that to be in class at the nine.)
   pron.en: ¡lass *noué*bé i *couar*to! *tén*go ké éss*tar* én *cla*ssé a lass *noué*bé.
+  it: Le nove e un quarto! Devo essere a lezione alle nove.
+  pron.it: ¡las *nue*be i *cuar*to! *ten*go che es*tar* en *cla*sse a las *nue*be.
 - Entonces llegas tarde.
   en: So you're late.
   pron.en: én*ton*céss *yé*gass *tar*dé.
+  it: Allora arrivi tardi.
+  pron.it: en*ton*θes *glie*gas *tar*de.
 - No, no. La clase empieza cuando llego yo.
   en: No, no. The class starts when I arrive. (No, no. The class starts when arrive I.)
   pron.en: no, no. la *cla*ssé ém*pié*ça *couan*do *yé*go yo.
+  it: No, no. La lezione comincia quando arrivo io.
+  pron.it: no, no. la *cla*sse em*pie*θa *cuan*do *glie*go io.
 - ¿Por qué?
   en: Why? (For what?)
   pron.en: ¿por ké?
+  it: Perché?
+  pron.it: ¿por che?
 - Porque el profesor soy yo.
   en: Because I'm the teacher. (Because the teacher am I.)
   pron.en: *por*ké él profé*ssor* soï yo.
+  it: Perché il professore sono io.
+  pron.it: *por*che el profe*ssor* soi io.
 
 sounds.en:
 1. The u of qué and que is silent, so the figured line writes ké; the u of cuarto is sounded before the a: ké *o*ra, *couar*to.
 2. The ll of llego is the y of yes, as in lesson 2: *yé*go. The g before o is the hard g of go, not the rough H of lesson 2.
 3. The c of cuando is the hard k of cat, not the th: *couan*do. In empieza the stress falls on the middle syllable, ém*pié*ça, as the rule for a word ending in a vowel says.
+
+sounds.it:
+1. La u di qué e di que è muta, e la riga 🔈 la scrive ch: qué → che, come il ch di «chiesa». La u di cuarto, davanti alla a, si sente: *cuar*to.
+2. La ll di llego è gli, come in «figlio», e la g davanti a o è dura, come in «gatto»: *glie*go. Non è la χ di lejos della lezione 4.
+3. La c di cuando è dura, come in «cuore»: *cuan*do. La z di empieza è θ, come in plaza: em*pie*θa.
 
 notes.en:
 1. Son las nueve y cuarto: the time is said with son and las, "they are the nine and quarter". Only one hour takes es: es la una, "it is one o'clock". From two onwards it is son las dos, son las tres, and so on.
@@ -703,70 +1156,116 @@ notes.en:
 7. Empieza is the form of empezar, to start. Its e changes to ie in the stem, a change we will come back to, as the verbs of this kind are met.
 8. ¿Por qué? and porque: the question is two words with an accent on qué, and the answer is one word with no accent, "because". El profesor soy yo: literally "the teacher am I". The yo goes last to stress who it is, and the verb agrees with yo; English says "I'm the teacher".
 
+notes.it:
+1. Son las nueve y cuarto: sono le nove e un quarto, letteralmente «sono le nove e quarto». Solo l'una vuole es, come in italiano è l'una; da due in poi si dice son las dos, come sono le due.
+2. Y cuarto è «e un quarto», y media è «e mezza». La terza forma, menos cuarto, è «meno un quarto»: vedremo tutta l'ora, con la tabella, nel ripasso della lezione 14.
+3. ¡Las nueve y cuarto!: l'ora ripetuta per stupore, come «le nove e un quarto!», con la voce che sale.
+4. Tengo que estar en clase: tener que più l'infinito vuol dire «dovere», e tengo que è «devo». Tengo è la prima persona di tener, avere: tengo, tienes, tiene. Estar all'infinito indica il luogo: essere a lezione, dove in italiano si usa lo stesso verbo.
+5. A las nueve: alle nove. Lo spagnolo non contrae la a con las: a las, mentre l'italiano dice alle, con le preposizioni unite all'articolo.
+6. Llegas e llego, da llegar, arrivare: llego, io arrivo; llegas, tu arrivi. Lo spagnolo non dice yo né tú, e in italiano il pronome si omette allo stesso modo.
+7. Empieza: da empezar, cominciare. Il cambio della radice e → ie è lo stesso della lezione 8.
+8. ¿Por qué? e porque: la domanda sono due parole, con l'accento su qué; la risposta è una parola sola, senza accento. In italiano perché vale per tutte e due, con l'accento: lo spagnolo le separa. El profesor soy yo: letteralmente «il professore sono io», come in italiano. Il verbo si accorda con yo, e yo va in fondo per dire chi è.
+
 ex1:
 - Son las dos.
   en: It's two o'clock.
+  it: Sono le due.
 - Es la una y cuarto.
   en: It's a quarter past one.
+  it: È l'una e un quarto.
 - Tengo que estar aquí.
   en: I have to be here.
+  it: Devo essere qui.
 - Porque soy de Madrid.
   en: Because I'm from Madrid.
+  it: Perché sono di Madrid.
 - ¿Qué hora es en Madrid?
   en: What time is it in Madrid?
+  it: Che ore sono a Madrid?
 
 ex2:
 - [Son] las nueve y cuarto.
   en: It's a quarter past nine.
+  it: Sono le nove e un quarto.
 - ¿A qué [hora] llegas?
   en: What time do you arrive?
+  it: A che ora arrivi?
 - Hoy [llego] tarde.
   en: I'm late today.
+  it: Oggi arrivo tardi.
 - La clase [empieza] a las nueve.
   en: The class starts at nine.
+  it: La lezione comincia alle nove.
 - Llego tarde [porque] estoy cansado.
   en: I'm late because I'm tired.
+  it: Arrivo tardi perché sono stanco.
 
 culture.en:
 Spain keeps the clock of Central Europe, one hour ahead of Britain. Lunch is late, usually from about two in the afternoon, and dinner comes later still.
 
+culture.it:
+La Spagna ha l'ora dell'Europa centrale, come l'Italia, e un'ora avanti al Regno Unito. Il pranzo è tardi, di solito verso le due del pomeriggio, e la cena arriva ancora più tardi, verso le nove o le dieci, più tardi che in Italia.
+
 == 10 A1
 numeral: Lección décima
 numeral.pron.en: lék*cion* *dé*cima
+numeral.pron.it: lek*θion* *de*θima
 title: Mi hermana
 title.en: My sister
+title.it: Mia sorella
 
 voices: m f m f m f m f
 dialogue:
 - ¿Quién es la chica de la foto?
   en: Who is the girl in the photo?
   pron.en: ¿kién éss la *tchi*ca dé la *fo*to?
+  it: Chi è la ragazza della foto?
+  pron.it: ¿chien es la *ci*ca de la *fo*to?
 - Es mi hermana Lucía. Es médica.
   en: It's my sister Lucía. She's a doctor. (Is doctor.)
   pron.en: éss mi ér*ma*na lou*ci*a. éss *mé*dica.
+  it: È mia sorella Lucía. È medico.
+  pron.it: es mi er*ma*na lu*θi*a. es *me*dica.
 - ¿Y dónde vive?
   en: And where does she live?
   pron.en: ¿i *don*dé *bi*bé?
+  it: E dove vive?
+  pron.it: ¿i *don*de *bi*be?
 - Vive en Londres. Trabaja en un hospital.
   en: She lives in London. She works in a hospital.
   pron.en: *bi*bé én *lon*dréss. tra*ba*Ha én oun osspi*tal*.
+  it: Vive a Londra. Lavora in un ospedale.
+  pron.it: *bi*be en *lon*dres. tra*ba*χa en un ospi*tal*.
 - ¿Es simpática?
   en: Is she nice?
   pron.en: ¿éss sim*pa*tica?
+  it: È simpatica?
+  pron.it: ¿es sim*pa*tica?
 - Muy simpática. Pero siempre está cansada.
   en: Very nice. But she is always tired.
   pron.en: moui sim*pa*tica. *pé*ro *siém*pré éss*ta* can*ssa*da.
+  it: Molto simpatica. Ma è sempre stanca.
+  pron.it: mui sim*pa*tica. *pe*ro *siem*pre es*ta* can*sa*da.
 - ¿Por el trabajo?
   en: Because of work? (For the work?)
   pron.en: ¿por él tra*ba*Ho?
+  it: Per il lavoro?
+  pron.it: ¿por el tra*ba*χo?
 - No. Por sus tres niños.
   en: No. Because of her three children. (No. For her three children.)
   pron.en: no. por souss tréss *ni*gnoss.
+  it: No. Per i suoi tre figli.
+  pron.it: no. por sus tres *ni*gnos.
 
 sounds.en:
 1. The j of trabaja is the rough H of Javier in lesson 2: tra*ba*Ha. The h of hospital is silent.
 2. The stress falls on the first syllable of médica and on the second of simpática: *mé*dica, sim*pa*tica. Both words carry a written accent, which shows where the voice goes.
 3. The ñ of niños is the ni of onion, as in lesson 5: *ni*gnoss.
+
+sounds.it:
+1. La j di trabaja è il χ della lezione 2, la aspirazione rauca di Javier: tra*ba*χa. La h di hospital non si sente, come la h di «hotel».
+2. Médica e simpática portano l'accento scritto, e la voce cade sulla sillaba che lo porta, come in italiano: *me*dica, sim*pa*tica.
+3. La ñ di niños è gn, come in «bagno», come in España della lezione 5: *ni*gnos.
 
 notes.en:
 1. Es médica, es simpática, está cansada: ser for what someone is, a doctor and nice; estar for how someone is today, tired. The same person takes either verb, and English says "she is" for both, so the meaning must choose.
@@ -777,67 +1276,110 @@ notes.en:
 6. Siempre está cansada: "she is always tired". Siempre, always, usually goes before the verb in Spanish, where English puts it after "is".
 7. Por el trabajo, por sus niños: por means "because of" here, a cause. The other word for "for", para, was in lesson 6: para hoy. Lesson 14 puts the two side by side.
 
+notes.it:
+1. Es médica, es simpática, está cansada: ser per ciò che una persona è, estar per come sta oggi. In italiano sono tutti essere (è medico, è simpatica, è stanca), e qui lo spagnolo distingue, mentre il senso di una stessa persona sceglie il verbo.
+2. Médica dopo ser è una professione senza articolo: es médica. Anche in italiano, con essere, la professione non vuole articolo: è medico. Dove l'inglese mette «a doctor», qui non c'è nulla.
+3. Mi hermana è «mia sorella», senza articolo come in italiano. Mi casa invece vuole l'articolo in italiano: la mia casa. Tu senza accento è «tuo», come nella lezione 7. Su vale per lui, lei, Lei e loro, e davanti a un plurale prende la -s: sus tres niños = i suoi tre figli. Su non cambia con il genere della cosa posseduta; in italiano suo e sua sì.
+4. Vive è la forma di vivir per lei: vivo era per io, nella lezione 5. Trabaja è trabajar, lavorare, con la desinenza -a delle forme in -ar, come hablar e estudiar nella lezione 7. In italiano lavora ha la stessa desinenza.
+5. Simpática: «simpatica», con lo stesso senso dell'italiano: qui non c'è nessun falso amico.
+6. Siempre está cansada: in spagnolo siempre va prima del verbo. In italiano va tra il verbo essere e l'aggettivo: è sempre stanca. Cambia il posto, non il senso.
+7. Por el trabajo, por sus niños: por indica la causa, come l'italiano per il lavoro e per i figli. Para, «per» di destinazione o di scopo, è nella lezione 6: para hoy. L'italiano dice per in tutti e due i casi; lo spagnolo li separa, e le vedremo insieme nel ripasso della lezione 14.
+
 ex1:
 - Mi hermana vive en Londres.
   en: My sister lives in London.
+  it: Mia sorella vive a Londra.
 - Mi hermana es simpática y trabaja aquí.
   en: My sister is nice and she works here.
+  it: Mia sorella è simpatica e lavora qui.
 - Mi hermana trabaja en Londres.
   en: My sister works in London.
+  it: Mia sorella lavora a Londra.
 - Mi hermana está cansada.
   en: My sister is tired.
+  it: Mia sorella è stanca.
 - ¿Quién vive aquí?
   en: Who lives here?
+  it: Chi vive qui?
 
 ex2:
 - Mi hermana es [médica].
   en: My sister is a doctor.
+  it: Mia sorella è medico.
 - Mi hermana [vive] en Londres.
   en: My sister lives in London.
+  it: Mia sorella vive a Londra.
 - Trabaja en un [hospital] de Londres.
   en: She works in a hospital in London.
+  it: Lavora in un ospedale di Londra.
 - Mi hermana [es] muy simpática.
   en: My sister is very nice.
+  it: Mia sorella è molto simpatica.
 - Hoy [está] muy cansada.
   en: Today she is very tired.
+  it: Oggi è molto stanca.
 
 culture.en:
 Spaniards have two surnames: the first from the father, the second from the mother. Married people keep their own names, and a woman does not have to take her husband's surname.
 
+culture.it:
+Gli spagnoli hanno due cognomi: il primo del padre, il secondo della madre. In Italia di solito se ne porta uno solo. Anche in Italia la donna sposata conserva il proprio cognome, e non deve prendere quello del marito.
+
 == 11 A1
 numeral: Lección once
 numeral.pron.en: lék*cion* *on*cé
+numeral.pron.it: lek*θion* *on*θe
 title: ¿Adónde vas?
 title.en: Where are you going?
+title.it: Dove vai?
 
 voices: m f m f m f m
 dialogue:
 - ¿Adónde vas?
   en: Where are you going? (To where go you?)
   pron.en: ¿a*don*dé bass?
+  it: Dove vai?
+  pron.it: ¿a*don*de bas?
 - Voy al mercado. ¿Vienes conmigo?
   en: I'm going to the market. Are you coming with me? (I go to the market. Come [you] with me?)
   pron.en: boï al mér*ca*do. ¿*bié*néss con*mi*go?
+  it: Vado al mercato. Vieni con me?
+  pron.it: boi al mer*ca*do. ¿*bie*nes con*mi*go?
 - No puedo. Voy a estudiar.
   en: I can't. I'm going to study. ([I] cannot. I go to study.)
   pron.en: no *poué*do. boï a ésstou*diar*.
+  it: Non posso. Vado a studiare.
+  pron.it: no *pue*do. boi a estu*diar*.
 - ¿Estudiar? ¡Pero hoy es sábado!
   en: Study? But today is Saturday!
   pron.en: ¿ésstou*diar*? ¡*pé*ro oï éss *sa*bado!
+  it: Studiare? Ma oggi è sabato!
+  pron.it: ¿estu*diar*? ¡*pe*ro oi es *sa*bado!
 - Mañana tengo un examen.
   en: I have an exam tomorrow. (Tomorrow I have an exam.)
   pron.en: ma*gna*na *tén*go oun ék*sa*mén.
+  it: Domani ho un esame.
+  pron.it: ma*gna*na *ten*go un ek*sa*men.
 - ¿De qué?
   en: What's it in? (Of what?)
   pron.en: ¿dé ké?
+  it: Di che cosa?
+  pron.it: ¿de che?
 - De cocina. ¡Espera! Voy contigo.
   en: Cooking. (Of cooking.) Wait! I'm coming with you. (I go with you.)
   pron.en: dé co*ci*na. ¡éss*pé*ra! boï con*ti*go.
+  it: Di cucina. Aspetta! Vengo con te.
+  pron.it: de co*θi*na. ¡es*pe*ra! boi con*ti*go.
 
 sounds.en:
 1. The x of examen, between two vowels, is a k followed by an s: ék*sa*mén. The stress is on sa, the middle syllable, because a word ending in n is stressed on the next-to-last syllable.
 2. Voy is said boï: the v is a b, as in lesson 1, and the oy closes on the i of boy: boï.
 3. The c of cocina before an i is the th of think, as the c of gracias was in lesson 1: co*ci*na.
+
+sounds.it:
+1. La x di examen, tra due vocali, si dice ks, come nella x di «taxi»: ek*sa*men. L'accento cade su sa perché la parola finisce in n e la voce va sulla penultima.
+2. Voy si legge boi: la v è una b, come nella lezione 1, e la -y finale si chiude sulla i: boi.
+3. La c di cocina davanti alla i è θ, come in gracias della lezione 1: co*θi*na, non la c dolce di «ciao».
 
 notes.en:
 1. Adónde and dónde: adónde asks "to where?", with the sense of going, and dónde asks "where?", as in lesson 4 for a place. Vas is with adónde because the question is about a journey.
@@ -849,73 +1391,121 @@ notes.en:
 7. ¿De qué?: literally "of what?", the English is "what's it in?" and it is a question about the subject of the exam. De cocina answers it.
 8. Espera, "wait", is an order, from esperar, to wait. Esperar also means "to hope", so the sense comes from the sentence. We will meet orders in full in lesson 16.
 
+notes.it:
+1. Adónde e dónde: adónde chiede «verso dove?», con l'idea del moto, e dónde chiede «dove?», per un luogo, come nella lezione 4. In italiano dove vale per tutti e due: lo spagnolo li separa. Con adónde si usa vas (vai), perché la domanda riguarda un viaggio.
+2. Voy al mercado: ir è irregolare, come andare in italiano: voy (io vado), vas (tu vai), va (lui, lei, Lei va). Le sue forme non seguono il modello in -ar della lezione 7.
+3. Al è a più el unite, come in italiano: al mercato. Lo spagnolo unisce solo a ed el, mentre a la plaza resta staccato, dove l'italiano dice alla piazza. Lo vedremo nel ripasso della lezione 14.
+4. Vienes conmigo: vienes è la forma di tú di venir, venire. Conmigo vuol dire «con me» e contigo, in Voy contigo, «con te»: lo spagnolo unisce con a mí e a ti in una parola sola, l'italiano le lascia separate: con me, con te.
+5. No puedo: poder, potere, cambia la o della radice in ue quando la voce cade su di lei: puedo, puedes, puede. Lo rivedremo più avanti.
+6. Voy a estudiar: ir a più l'infinito, qui vuol dire «vado a studiare». In spagnolo lo stesso schema dà anche il futuro vicino: voy a comer vuol dire «sto per mangiare», non «vado a mangiare». Estudiar è l'infinito del verbo della lezione 5, studiare.
+7. ¿De qué?: letteralmente «di che?»; in italiano si dice di che cosa? De cocina risponde: di cucina, come l'esame di cucina. La domanda riguarda l'argomento dell'esame.
+8. ¡Espera!: l'imperativo di esperar, aspettare. Esperar vuol dire anche «sperare», come in italiano: il senso viene dalla frase. Gli imperativi li vedremo nella lezione 16.
+
 ex1:
 - Mañana voy al café.
   en: Tomorrow I'm going to the café.
+  it: Domani vado al bar.
 - ¿Adónde vas hoy?
   en: Where are you going today?
+  it: Dove vai oggi?
 - Mañana tengo un examen de cocina.
   en: I have a cooking exam tomorrow.
+  it: Domani ho un esame di cucina.
 - No puedo: mañana trabajo.
   en: I can't: tomorrow I work.
+  it: Non posso: domani lavoro.
 - ¡Espera!
   en: Wait!
+  it: Aspetta!
 
 ex2:
 - ¿[Adónde] vas mañana?
   en: Where are you going tomorrow?
+  it: Dove vai domani?
 - Mañana voy [al] mercado.
   en: Tomorrow I'm going to the market.
+  it: Domani vado al mercato.
 - ¿Vienes [conmigo] mañana?
   en: Are you coming with me tomorrow?
+  it: Vieni con me domani?
 - Voy [contigo].
   en: I'm coming with you.
+  it: Vengo con te.
 - ¡Pero hoy [es] sábado!
   en: But today is Saturday!
+  it: Ma oggi è sabato!
 
 culture.en:
 A Spanish neighbourhood often has its own mercado, with stalls for fish, meat, fruit and vegetables. On a Saturday morning it is one of the places where people do their shopping for the week.
 
+culture.it:
+Ogni quartiere spagnolo ha spesso il suo mercado, con banchi di pesce, carne, frutta e verdura. Il sabato mattina è uno dei posti dove si fa la spesa per la settimana, come al mercato rionale in Italia.
+
 == 12 A1
 numeral: Lección doce
 numeral.pron.en: lék*cion* *do*cé
+numeral.pron.it: lek*θion* *do*θe
 title: Este es el salón
 title.en: This is the living room
+title.it: Questo è il soggiorno
 
 voices: m f m f m f m f m
 dialogue:
 - Este es el salón.
   en: This is the living room.
   pron.en: *éss*té éss él sa*lon*.
+  it: Questo è il soggiorno.
+  pron.it: *es*te es el sa*lon*.
 - ¡Qué pequeño!
   en: How small! (What small!)
   pron.en: ¡ké pé*ké*gno!
+  it: Com'è piccolo!
+  pron.it: ¡che pe*che*gno!
 - Es pequeño, pero tiene mucha luz.
   en: [It]'s small, but [it] has a lot of light.
   pron.en: éss pé*ké*gno, *pé*ro *tié*né *mou*tcha louç.
+  it: È piccolo, ma ha molta luce.
+  pron.it: es pe*che*gno, *pe*ro *tie*ne *mu*cia luθ.
 - ¿Y esta puerta?
   en: And this door?
   pron.en: ¿i *éss*ta *pouér*ta?
+  it: E questa porta?
+  pron.it: ¿i *es*ta *puer*ta?
 - Esa es la cocina.
   en: That's the kitchen.
   pron.en: *é*ssa éss la co*ci*na.
+  it: Quella è la cucina.
+  pron.it: *e*ssa es la co*θi*na.
 - ¿Y aquella ventana?
   en: And that window over there?
   pron.en: ¿i a*ké*ya bén*ta*na?
+  it: E quella finestra laggiù?
+  pron.it: ¿i a*che*glia ben*ta*na?
 - Aquella es del vecino.
   en: That one is the neighbour's. (That one is of the neighbour.)
   pron.en: a*ké*ya éss dél bé*ci*no.
+  it: Quella laggiù è del vicino.
+  pron.it: a*che*glia es del be*θi*no.
 - ¿Y el dormitorio?
   en: And the bedroom?
   pron.en: ¿i él dormi*to*rio?
+  it: E la camera da letto?
+  pron.it: ¿i el dormi*to*rio?
 - Señora, esto es todo el piso.
   en: Madam, this is the whole flat. (Madam, this is all the flat.)
   pron.en: sé*gno*ra, *éss*to éss *to*do él *pi*sso.
+  it: Signora, questo è tutto l'appartamento.
+  pron.it: se*gno*ra, *es*to es *to*do el *pi*sso.
 
 sounds.en:
 1. The ñ of pequeño is the ni of onion, as in lesson 5: pé*ké*gno.
 2. The z of luz is the th of think, written ç: louç, the same as the z of plaza in lesson 8.
 3. The v of ventana is said b, as in lesson 1: bén*ta*na, and the c of cocina before i is the th of think, as in lesson 11.
+
+sounds.it:
+1. La ñ di pequeño è gn, come in España della lezione 5, e la qu davanti a e è ch, come in qué della lezione 1: pe*che*gno.
+2. La z di luz è θ, come nella z di plaza della lezione 8, non la z di «zio»: luθ.
+3. La v di ventana è una b, come nella lezione 1: ben*ta*na. La c di cocina davanti alla i è θ, come nella lezione 11: co*θi*na.
 
 notes.en:
 1. Este es el salón, esta puerta: este, "this", goes with a masculine noun such as salón, and esta with a feminine one such as puerta. The ending follows the noun, and it is the noun that decides, not the speaker.
@@ -926,73 +1516,121 @@ notes.en:
 6. Esto is this with no noun after it, for a thing not yet named, as in the last line. Eso is the same for that.
 7. Piso is a flat in Spain, and the same word is a floor of a building: el primer piso is the first floor. The floor you walk on is suelo, which comes later.
 
+notes.it:
+1. Este es el salón, esta puerta: este si accorda con un nome maschile come salón, esta con uno femminile come puerta. La desinenza segue il nome, non chi parla. In italiano questo e questa fanno lo stesso: questo soggiorno, questa porta.
+2. Lo spagnolo ha tre parole dove l'italiano ne ha due. Este, questo, vicino a chi parla; ese, quello, vicino a chi ascolta; aquel, quello lontano da tutti e due. In italiano quello copre sia ese sia aquel, e per il lontano si aggiunge laggiù: aquella ventana è quella finestra laggiù.
+3. ¡Qué pequeño!: qué con un aggettivo vuol dire «com'è piccolo!». L'accento su qué c'è anche nell'esclamazione. Pequeño si accorda con la cosa che descrive.
+4. Mucha luz: mucho vuol dire «molto» e si accorda con il nome, quindi mucha con luz, femminile; in italiano molta luce. Mucho va con il nome, muy con l'aggettivo: muy pequeño. Tiene è la forma di tener per lui, lei o Lei: tengo per io, come nella lezione 9. In italiano ha.
+5. Del vecino: de più el diventa del, come a più el diventa al nella lezione 11. Anche in italiano di più il diventa del: del vicino. De indica anche di chi è una cosa.
+6. Esto è «questo» senza un nome dopo, per una cosa non ancora nominata, come nell'ultima battuta: esto es todo. Eso è lo stesso per quello. In italiano questo funziona allo stesso modo.
+7. Piso in Spagna è l'appartamento, non il piano; lo stesso nome vuol dire anche piano di un edificio: el primer piso è il primo piano. Il pavimento su cui si cammina è suelo, che vedremo più avanti.
+
 ex1:
 - Este salón tiene mucha luz.
   en: This living room has a lot of light.
+  it: Questo soggiorno ha molta luce.
 - ¿Y esa ventana?
   en: And that window?
+  it: E quella finestra?
 - Aquella puerta es grande.
   en: That door over there is big.
+  it: Quella porta laggiù è grande.
 - Esto es muy pequeño.
   en: This is very small.
+  it: Questo è molto piccolo.
 - ¡Qué pequeño es el piso!
   en: How small the flat is!
+  it: Com'è piccolo l'appartamento!
 
 ex2:
 - [Este] es el salón.
   en: This is the living room.
+  it: Questo è il soggiorno.
 - ¡Qué [grande] es el salón!
   en: How big the living room is!
+  it: Com'è grande il soggiorno!
 - Esa es la [puerta] del dormitorio.
   en: That is the bedroom door.
+  it: Quella è la porta della camera da letto.
 - Aquella puerta [es] del vecino.
   en: That door over there is the neighbour's.
+  it: Quella porta laggiù è del vicino.
 - El [dormitorio] es pequeño.
   en: The bedroom is small.
+  it: La camera da letto è piccola.
 
 culture.en:
 A Spanish flat is a piso, and the floors of a building are counted from the bajo, the ground floor, then primero, segundo and so on up the stairs.
 
+culture.it:
+In Spagna un appartamento è un piso, e i piani di un edificio si contano dal bajo, il pianterreno, poi primero, segundo e così via salendo le scale. Come in Italia, il primo piano è quello sopra il pianterreno.
+
 aside.en:
 There is a lot of groundwork in these first lessons; it gets easier.
+
+aside.it:
+Queste prime lezioni chiedono molto lavoro di base; poi diventa più facile.
 
 == 13 A1
 numeral: Lección trece
 numeral.pron.en: lék*cion* *tré*cé
+numeral.pron.it: lek*θion* *tre*θe
 title: De usted
 title.en: Formally
+title.it: Lei
 
 voices: m f m f m f m m
 dialogue:
 - Buenas noches, señora. ¿Qué va a tomar?
   en: Good evening, madam. (Good nights, madam.) What will you have? (What go [you] to take?)
   pron.en: *boué*nass *no*tchéss, sé*gno*ra. ¿ké ba a to*mar*?
+  it: Buonasera, signora. Cosa prende?
+  pron.it: *bue*nas *no*ces, se*gno*ra. ¿che ba a to*mar*?
 - ¿Señora? ¡Tengo treinta años!
   en: Madam? I'm thirty! (Madam? [I] have thirty years!)
   pron.en: ¿sé*gno*ra? ¡*tén*go *tréïn*ta *a*gnoss!
+  it: Signora? Ho trent'anni!
+  pron.it: ¿se*gno*ra? ¡*ten*go *trein*ta *a*gnos!
 - Perdona. ¿Qué vas a tomar?
   en: Sorry. What will you have? (Pardon. What do [you] go to take?)
   pron.en: pér*do*na. ¿ké bass a to*mar*?
+  it: Scusa. Cosa prendi?
+  pron.it: per*do*na. ¿che bas a to*mar*?
 - Una caña, por favor.
   en: A small beer, please.
   pron.en: *ou*na *ca*gna, por fa*bor*.
+  it: Una birra piccola, per favore.
+  pron.it: *u*na *ca*gna, por fa*bor*.
 - ¿Y tu amigo?
   en: And your friend?
   pron.en: ¿i tou a*mi*go?
+  it: E il tuo amico?
+  pron.it: ¿i tu a*mi*go?
 - No es mi amigo. Es mi abuelo.
   en: He isn't my friend. He's my grandfather.
   pron.en: no éss mi a*mi*go. éss mi a*boué*lo.
+  it: Non è il mio amico. È mio nonno.
+  pron.it: no es mi a*mi*go. es mi a*bue*lo.
 - Perdone, señor. ¿Usted qué va a tomar?
   en: Excuse me, sir. What will you have? (Pardon, sir. You, what go [you] to take?)
   pron.en: pér*do*né, sé*gnor*. ¿ouss*téd* ké ba a to*mar*?
+  it: Scusi, signore. Lei cosa prende?
+  pron.it: per*do*ne, se*gnor*. ¿us*te* che ba a to*mar*?
 - Un vino tinto, joven.
   en: A red wine, young man.
   pron.en: oun *bi*no *tin*to, *Ho*bén.
+  it: Un vino rosso, giovanotto.
+  pron.it: un *bi*no *tin*to, *χo*ben.
 
 sounds.en:
 1. The ñ of caña is the ni of onion, as in lesson 5: *ca*gna.
 2. The j of joven is the rough H of Javier in lesson 2: *Ho*bén. The v is said b, as in lesson 1.
 3. The ei of treinta is the ey of they, closing on an i: *tréïn*ta. The t has no puff of air after it, as the p and t of the key say.
+
+sounds.it:
+1. La ñ di caña è gn, come in España della lezione 5: *ca*gna.
+2. La j di joven è il χ della lezione 2, come in Javier: *χo*ben. La v di joven è una b, come nella lezione 1.
+3. La ei di treinta è un dittongo, come nella parola «sei»: *trein*ta. Le due vocali stanno nella stessa sillaba.
 
 notes.en:
 1. Buenas noches is said once it is dark, where buenas tardes was for the afternoon in lesson 6.
@@ -1004,85 +1642,132 @@ notes.en:
 7. Una caña is a small glass of draught beer, and vino tinto is red wine. Señor and señora are "sir" and "madam", and joven is "young"; said to a waiter or a shop assistant, it is "young man" or "young lady".
 8. ¿Y tu amigo?: tu, without an accent, is "your", as in lesson 7. With its accent, tú is the "you" of the verbs in lessons 2 and 5.
 
+notes.it:
+1. Buenas noches: buonasera, detto quando è buio. Buenas tardes, della lezione 6, è per il pomeriggio. In spagnolo buenas noches vale anche per augurare la buonanotte; in italiano buona notte è solo per il congedo.
+2. ¿Qué va a tomar?: con usted il verbo prende la forma di lui o lei, va, da ir. In italiano con Lei il verbo prende la terza persona, come in cosa prende?, e il pronome non serve in nessuna delle due lingue.
+3. Tengo treinta años: tener, avere, si usa per l'età. Soy treinta è sbagliato: in italiano si dice ho trent'anni, non sono trenta. Lo stesso tener vale per la fame e il freddo, tengo hambre, tengo frío, come in italiano ho fame, ho freddo: lo vedremo più avanti.
+4. Treinta è trenta. Da venti a cento le decine sono veinte, treinta, cuarenta, cincuenta, sesenta, setenta, ochenta, noventa, e cien per cento. I numeri fra due decine si uniscono con y, che vuol dire «e»: treinta y uno, cuarenta y cinco. In italiano si scrivono in una parola: trentuno, quarantacinque.
+5. Perdona e perdone sono la stessa parola in due forme: perdona per tu, perdone per Lei. In italiano scusa e scusi fanno la stessa differenza. È la desinenza del verbo a dire quale forma ha scelto chi parla.
+6. ¿Qué vas a tomar?: con tu il verbo ha la sua forma, vas. In italiano la differenza tra tu e Lei c'è: prendi e prende. Lo spagnolo la mostra sempre nel verbo: vas e va.
+7. Una caña è un bicchiere piccolo di birra alla spina, e vino tinto è vino rosso. Señor e señora sono «signore» e «signora», joven è «giovane»: detto a un cameriere diventa «giovanotto».
+8. ¿Y tu amigo?: tu senza accento è «tuo», come nella lezione 7. Con l'accento, tú è il «tu» dei verbi delle lezioni 2 e 5.
+
 ex1:
 - Mi amigo es joven.
   en: My friend is young.
+  it: Il mio amico è giovane.
 - Un vino tinto, por favor.
   en: A red wine, please.
+  it: Un vino rosso, per favore.
 - Una caña para mi abuelo.
   en: A small beer for my grandfather.
+  it: Una birra piccola per mio nonno.
 - ¿Qué va a tomar tu abuelo?
   en: What will your grandfather have?
+  it: Cosa prende tuo nonno?
 - Buenas noches, señor.
   en: Good evening, sir.
+  it: Buonasera, signore.
 
 ex2:
 - ¿Qué [va] a tomar tu amigo?
   en: What will your friend have?
+  it: Cosa prende il tuo amico?
 - ¿Qué [vas] a tomar?
   en: What will you have?
+  it: Cosa prendi?
 - Mi hermana [tiene] treinta años.
   en: My sister is thirty.
+  it: Mia sorella ha trent'anni.
 - Un vino [tinto] para mi abuelo.
   en: A red wine for my grandfather.
+  it: Un vino rosso per mio nonno.
 - ¿Dónde vive [tu] amigo?
   en: Where does your friend live?
+  it: Dove vive il tuo amico?
 
 culture.en:
 In Spain tú is used almost everywhere today, among friends, young people and colleagues. Usted is kept for older people, for formal settings and to show respect, and the phrase hablar de usted means to speak to someone in that way.
+
+culture.it:
+In Spagna oggi si dà del tú quasi ovunque, tra amici, giovani e colleghi. Il Lei, usted, si tiene per le persone più anziane, nelle situazioni formali e per mostrare rispetto: hablar de usted vuol dire parlare a qualcuno in questo modo. In Italia il Lei è in uso soprattutto nei rapporti formali, e il tu è ormai la regola tra giovani e colleghi.
 
 == 14 A1
 kind: revision
 numeral: Lección catorce
 numeral.pron.en: lék*cion* ca*tor*cé
+numeral.pron.it: lek*θion* ca*tor*θe
 title: Revisión y notas
 title.en: Revision and notes
+title.it: Ripasso e note
 
 voices: f m f m f m f m f m f
 dialogue:
 - Perdona, ¿qué hora es?
   en: Excuse me, what time is it? (Pardon, what hour is it?)
   pron.en: pér*do*na, ¿ké *o*ra éss?
+  it: Scusa, che ore sono?
+  pron.it: per*do*na, ¿che *o*ra es?
   refs: 9
 - Son las once y media, señora. Hay mucha cola hoy.
   en: It's half past eleven, madam. There's a long queue today. (They are the eleven and half, madam. There is much queue today.)
   pron.en: son lass *on*cé i *mé*dia, sé*gno*ra. aï *mou*tcha *co*la oï.
+  it: Sono le undici e mezza, signora. C'è molta fila oggi.
+  pron.it: son las *on*θe i *me*dia, se*gno*ra. ai *mu*cia *co*la oi.
   refs: 8 9
 - Sí, mucha. ¿Y tú dónde vives?
   en: Yes, very. And where do you live? (Yes, much. And you, where do [you] live?)
   pron.en: si, *mou*tcha. ¿i tou *don*dé *bi*béss?
+  it: Sì, molta. E tu dove vivi?
+  pron.it: si, *mu*cia. ¿i tu *don*de *bi*bes?
   refs: 4 5
 - En la plaza. ¿Y usted?
   en: In the square. And you?
   pron.en: én la *pla*ça. ¿i ouss*téd*?
+  it: In piazza. E Lei?
+  pron.it: en la *pla*θa. ¿i us*te*?
   refs: 8 13
 - Aquí, en la calle Mayor.
   en: Here, in Calle Mayor.
   pron.en: a*ki*, én la *ca*yé ma*yor*.
+  it: Qui, in calle Mayor.
+  pron.it: a*chi*, en la *ca*glie ma*ior*.
   refs: 8
 - ¿Está usted mal?
   en: Are you unwell? (Are you bad?)
   pron.en: ¿éss*ta* ouss*téd* mal?
+  it: Lei sta male?
+  pron.it: ¿es*ta* us*te* mal?
   refs: 3 13
 - No, no. Estoy muy bien.
   en: No, no. I'm very well.
   pron.en: no, no. éss*toï* moui bién.
+  it: No, no. Sto molto bene.
+  pron.it: no, no. es*toi* mui bien.
   refs: 3 5
 - ¿Y tiene familia?
   en: And do you have [any] family?
   pron.en: ¿i *tié*né fa*mi*lia?
+  it: E ha una famiglia?
+  pron.it: ¿i *tie*ne fa*mi*lia?
   refs: 10 12
 - Tengo tres hijos.
   en: I have three children.
   pron.en: *tén*go tréss *i*Hoss.
+  it: Ho tre figli.
+  pron.it: *ten*go tres *i*χos.
   refs: 9 10
 - Entonces, ¿por qué está aquí?
   en: Then why are you here?
   pron.en: én*ton*céss, ¿por ké éss*ta* a*ki*?
+  it: Allora, perché è qui?
+  pron.it: en*ton*θes, ¿por che es*ta* a*chi*?
   refs: 8 9
 - Porque aquí están mis amigas.
   en: Because my friends are here. (Because here are my friends.)
   pron.en: *por*ké a*ki* éss*tan* miss a*mi*gass.
+  it: Perché qui ci sono le mie amiche.
+  pron.it: *por*che a*chi* es*tan* mis a*mi*gas.
   refs: 9 10
 
 notes.en:
@@ -1154,48 +1839,143 @@ Tener is used for age: tengo treinta años (13), never soy treinta. Numbers from
 
 The week closes here: the words and forms of these lessons come back in every lesson that follows, and each time they come a little more easily.
 
+notes.it:
+Tredici lezioni sono passate, e in esse non c'è niente da imparare a memoria. Questa lezione non è una verifica: mette in ordine quello che hai già letto, sentito e detto. Se una parte ti sembra troppa, vai avanti: tornerà nelle lezioni che seguono, un po' più chiara ogni volta. I dubbi sono normali, e ogni tabella qui è un promemoria più che una regola da mandare a memoria.
+
+1. Vocali, sillabe e accento scritto (lezioni 1, 5, 8). Le vocali a, e, o sono forti; i, u e y sono deboli. Due vocali insieme fanno una sillaba se una delle due è debole, e la voce cade sulla forte, come nei dittonghi italiani (ieri, uomo). Un accento sulla vocale debole separa la coppia in due sillabe.
+
+| Coppia | Esempio | Sillabe | Lezione |
+|---|---|---|---|
+| ue | buenos | bue-nos | 1 |
+| ie | bien | bien | 5 |
+| ai | hay | hay | 8 |
+| í (accento sulla vocale debole) | días | dí-as | 1 |
+
+2. Hay e está (lezioni 4, 8, 12). Hay è una sola forma per «c'è» e «ci sono», per qualcosa che c'è ed è nuovo per chi ascolta; in italiano le due forme cambiano con il numero. Está è estar, per dove si trova una cosa nota, o per uno stato.
+
+| Uso | Spagnolo | Italiano |
+|---|---|---|
+| qualcosa di nuovo | hay una de guardia (8) | ce n'è una di turno |
+| dove si trova una cosa nota | ¿está lejos? (8) | è lontana? |
+| uno stato: aperta o chiusa | está cerrada (8) | è chiusa |
+
+3. Ser ed estar, secondo passo (lezioni 2, 3, 8, 9, 10). Ser dice ciò che qualcuno è: origine, professione, carattere, e l'ora e il giorno. Estar dice dove si trova una cosa e come sta oggi una persona. In italiano tutte e due sono essere, salvo che per come si sta si può dire anche stare (sto bene): lo spagnolo le distingue sempre.
+
+| Uso | ser | estar | Italiano |
+|---|---|---|---|
+| origine | soy de Madrid (2) | | sono di Madrid |
+| professione | es médica (10) | | è medico |
+| carattere | es simpática (10) | | è simpatica |
+| ora e giorno | son las nueve (9), hoy es domingo (8) | | sono le nove, oggi è domenica |
+| luogo | | está lejos (8) | è lontana |
+| come si sta oggi | | está cansada (10), estoy cansado (3) | è stanca, sono stanco |
+
+4. L'ora (lezione 9). L'ora prende es per l'una e son con las per tutte le altre, come in italiano: è l'una, sono le due. Y cuarto e y media, «e un quarto» ed «e mezza», vengono dopo l'ora; menos cuarto, «meno un quarto», conta verso l'ora successiva.
+
+| Ora | Spagnolo | Italiano |
+|---|---|---|
+| 1.00 | Es la una | È l'una |
+| 2.00 | Son las dos | Sono le due |
+| 9.15 | Son las nueve y cuarto (9) | Sono le nove e un quarto |
+| 9.30 | Son las nueve y media | Sono le nove e mezza |
+| 8.45 | Son las nueve menos cuarto | Sono le nove meno un quarto |
+| alle nove | a las nueve (9) | alle nove |
+
+5. Ir e venir, presente completo (lezioni 11, 12). Al è a più el e del è de più el, come in italiano: al mercato (11), del vecino (12), cioè del vicino. Ir a più infinito dice ciò che sta per succedere: voy a estudiar (11). Ir e venir sono irregolari, come andare e venire; vengo è uguale in tutte e due le lingue.
+
+| Persona | ir | venir | Italiano |
+|---|---|---|---|
+| io | voy | vengo | vado / vengo |
+| tu | vas | vienes (11) | vai / vieni |
+| lui, lei, Lei | va | viene | va / viene |
+| noi | vamos | venimos | andiamo / veniamo |
+| voi (in Spagna) | vais | venís | andate / venite |
+| loro, voi (tutti) | van | vienen | vanno / vengono |
+
+6. Para e por, primo sguardo (lezioni 1, 6, 10). In italiano c'è una sola preposizione, per; lo spagnolo ne ha due. Para indica la persona o lo scopo a cui una cosa è destinata: para dos personas (6), para una (6), para hoy (6). Por indica la causa, «per via di»: por el trabajo (10), por sus niños (10). Por favor (1) è una formula fissa, letteralmente «per favore», come in italiano.
+
+7. Tú e usted (lezioni 2, 9, 11, 13). Tú si dà a un amico, a un bambino o a chi è giovane; usted si dà a uno sconosciuto, a una persona anziana o in una situazione formale, e il verbo prende la forma di lui o lei, come Lei in italiano. Nel dialogo la signora dà del tu all'uomo, e lui le dà del Lei.
+
+| tú | usted | Italiano |
+|---|---|---|
+| perdona (9) | perdone (4) | scusa / scusi |
+| ¿qué vas a tomar? (13) | ¿qué va a tomar? (13) | cosa prendi? / cosa prende? |
+| ¿dónde vives? | ¿dónde vive? | dove vivi? / dove vive? |
+| ¿tienes familia? | ¿tiene familia? | hai una famiglia? / ha una famiglia? |
+| ¿estás mal? | ¿está mal? | stai male? / sta male? |
+
+Tener per l'età: tengo treinta años (13), mai soy treinta: in italiano ho trent'anni. Numeri da venti a cento, per decine: veinte (venti), treinta (trenta), cuarenta (quaranta), cincuenta (cinquanta), sesenta (sessanta), setenta (settanta), ochenta (ottanta), noventa (novanta), cien (cento).
+
+La settimana si chiude qui: le parole e le forme di queste lezioni tornano in ogni lezione che segue, e ogni volta vengono un po' più facili.
+
 == 15 A1
 numeral: Lección quince
 numeral.pron.en: lék*cion* *kin*cé
+numeral.pron.it: lek*θion* *chin*θe
 title: La lista de la compra
 title.en: The shopping list
+title.it: La lista della spesa
 
 voices: m f m f m f m f m f
 dialogue:
 - Voy a hacer la compra. ¿Necesitas algo?
   en: I'm going to do the shopping. (I go to make the shopping.) Do you need anything?
   pron.en: boï a a*cér* la *com*pra. ¿nécé*ssi*tass *al*go?
+  it: Vado a fare la spesa. Hai bisogno di qualcosa?
+  pron.it: boi a a*θer* la *com*pra. ¿neθe*ssi*tas *al*go?
 - Sí. ¿Puedes traerme pan? En casa no hay pan.
   en: Yes. Can you bring me [some] bread? There's no bread at home.
   pron.en: si. ¿*poué*déss tra*ér*mé pan? én *ca*ssa no aï pan.
+  it: Sì. Puoi portarmi del pane? In casa non c'è pane.
+  pron.it: si. ¿*pue*des tra*er*me pan? en *ca*ssa no ai pan.
 - Claro. ¿Algo más?
   en: Of course. Anything else?
   pron.en: *cla*ro. ¿*al*go mass?
+  it: Certo. Altro?
+  pron.it: *cla*ro. ¿*al*go mas?
 - Leche, huevos y tomates.
   en: Milk, eggs and tomatoes.
   pron.en: *lé*tché, *oué*boss i to*ma*téss.
+  it: Latte, uova e pomodori.
+  pron.it: *le*ce, *ue*bos i to*ma*tes.
 - ¿Por qué no me escribes una lista? Así no olvidamos nada.
   en: Why don't you write me a list? That way we won't forget anything. (That way we don't forget nothing.)
   pron.en: ¿por ké no mé éss*cri*béss *ou*na *liss*ta? a*ssi* no olbi*da*moss *na*da.
+  it: Perché non mi scrivi una lista? Così non dimentichiamo niente.
+  pron.it: ¿por che no me es*cri*bes *u*na *lis*ta? a*ssi* no olbi*da*mos *na*da.
 - Porque siempre la olvidas en casa, y luego no sabes qué comprar.
   en: Because you always forget it at home, and then you don't know what to buy.
   pron.en: *por*ké *siém*pré la ol*bi*dass én *ca*ssa, i *loué*go no *sa*béss ké com*prar*.
+  it: Perché la dimentichi sempre a casa, e poi non sai che cosa comprare.
+  pron.it: *por*che *siem*pre la ol*bi*das en *ca*ssa, i *lue*go no *sa*bes che com*prar*.
 - Bueno, pues dímelo otra vez.
   en: All right, then, tell it to me again. (Well, then, tell-me-it another time.)
   pron.en: *boué*no, pouéss *di*mélo *o*tra béç.
+  it: Va bene, allora dimmelo un'altra volta.
+  pron.it: *bue*no, pues *di*melo *o*tra beθ.
 - Pan, leche, huevos y tomates.
   en: Bread, milk, eggs and tomatoes.
   pron.en: pan, *lé*tché, *oué*boss i to*ma*téss.
+  it: Pane, latte, uova e pomodori.
+  pron.it: pan, *le*ce, *ue*bos i to*ma*tes.
 - Pan, leche, huevos... ¿y qué más?
   en: Bread, milk, eggs... and what else?
   pron.en: pan, *lé*tché, *oué*boss... ¿i ké mass?
+  it: Pane, latte, uova... e che altro?
+  pron.it: pan, *le*ce, *ue*bos... ¿i che mas?
 - Mira, mejor voy yo.
   en: Look, I'd better go myself. (Look, better I go.)
   pron.en: *mi*ra, mé*Hor* boï yo.
+  it: Guarda, è meglio che vado io.
+  pron.it: *mi*ra, me*χor* boi io.
 
 sounds.en:
 1. The h of huevo is silent, and ue is the we of wet: *oué*boss.
 2. The v of olvidas is said b, as in lesson 1: ol*bi*dass.
+
+sounds.it:
+1. La h di huevos non si sente, e ue è una sola sillaba, come in «uè», non come in «uovo»: *ue*bos, con la voce sulla prima sillaba. La v è una b, come nella lezione 1.
+2. La c di necesitas davanti a e è θ, il th inglese di think, non la c dolce di «cena»: neθe*ssi*tas. La s tra due vocali è sorda, e si scrive ss.
 
 notes.en:
 1. Voy a hacer la compra: hacer, "to do" or "to make", is used for the shopping: hacer la compra. Voy a with an infinitive is "going to", as in lesson 11. First person: hago, I do.
@@ -1206,72 +1986,118 @@ notes.en:
 6. Bueno, pues: bueno is "OK" or "well", and pues is a filler, "well then". Neither needs translating word for word.
 7. Mejor voy yo: mejor, "better", and voy yo, "I go". Yo comes last and is stressed: I, not you.
 
+notes.it:
+1. Voy a hacer la compra: hacer vuol dire «fare», e hacer la compra è «fare la spesa», come in italiano. Voy a con l'infinito è il futuro vicino, come nella lezione 11: voy a hacer è «sto per fare», e la forma vado a fare si capisce lo stesso. La prima persona di hacer è hago, come faccio.
+2. ¿Puedes traerme pan?: il pronome me si attacca alla fine dell'infinito traer, portare: traerme, portarmi. Può anche stare davanti al verbo, come in italiano: ¿me puedes traer pan?, mi puoi portare del pane, con lo stesso senso.
+3. ¿Algo más?: è la domanda della lezione 1, quando il barista chiedeva lo stesso: Altro?
+4. La lista, la olvidas: lista è femminile, e quando si parla di lei si dice di nuovo la: la dimentichi, come in italiano. Lo spagnolo sceglie la o lo secondo il genere del nome, come l'italiano; l'inglese it non ha genere. Il maschile lo arriva nella lezione 18.
+5. Dímelo: il comando tú di decir è di, a cui si attaccano me e lo: dímelo, dimmelo. L'accento scritto resta sulla í, perché la voce cade lì. In italiano il pronome raddoppia la consonante (dimmelo), lo spagnolo no. Mira, «guarda», è anch'esso un comando: i comandi arrivano nella lezione 16.
+6. Bueno, pues: bueno vuol dire «va bene», pues è un riempitivo, come «allora» in italiano: «va bene, allora». Non serve tradurle parola per parola.
+7. Mejor voy yo: mejor è «meglio», e yo va alla fine e si sente forte: «è meglio che vado io», cioè io, non tu. In italiano il soggetto si mette dopo il verbo nello stesso modo: vado io.
+
 ex1:
 - ¿Puedes traerme leche?
   en: Can you bring me milk?
+  it: Puoi portarmi del latte?
 - Necesitas una lista.
   en: You need a list.
+  it: Hai bisogno di una lista.
 - Siempre olvidas la leche.
   en: You always forget the milk.
+  it: Dimentichi sempre il latte.
 - Mira, es muy tarde.
   en: Look, it's very late.
+  it: Guarda, è molto tardi.
 - Dímelo en casa.
   en: Tell it to me at home.
+  it: Dimmelo a casa.
 
 ex2:
 - ¿Puedes [hacer] la compra mañana?
   en: Can you do the shopping tomorrow?
+  it: Puoi fare la spesa domani?
 - No necesito [nada].
   en: I don't need anything.
+  it: Non ho bisogno di niente.
 - Siempre [la] olvidas.
   en: You always forget the list.
+  it: Sempre la dimentichi.
 - Es muy tarde, [dímelo] mañana.
   en: It's very late, tell it to me tomorrow.
+  it: È molto tardi, dimmelo domani.
 - Es muy tarde, [mejor] voy mañana.
   en: It's very late, I'd better go tomorrow.
+  it: È molto tardi, meglio se vado domani.
 
 culture.en:
 Many people in Spain buy bread every day at the panadería, the baker's, and ask for a barra, a long, thin loaf.
 
+culture.it:
+Molti spagnoli comprano il pane ogni giorno nella panadería, il panificio, e chiedono una barra, un filone lungo e sottile.
+
 == 16 A1
 numeral: Lección dieciséis
 numeral.pron.en: lék*cion* diéci*sséïss*
+numeral.pron.it: lek*θion* dieθi*sseis*
 title: ¡Levántate!
 title.en: Get up!
+title.it: Alzati!
 
 voices: m f m f m f m f m
 dialogue:
 - ¡Nacho! Son las siete y media. ¡Levántate! Tienes que ir al colegio.
   en: Nacho! It's half past seven. Get up! You have to go to school. (You have that to go to the school.)
   pron.en: ¡*na*tcho! son lass *sié*té i *mé*dia. ¡lé*ban*taté! *tié*néss ké ir al co*lé*Hio.
+  it: Nacho! Sono le sette e mezza. Alzati! Devi andare a scuola.
+  pron.it: ¡*na*cio! son las *sie*te i *me*dia. ¡le*ban*tate! *tie*nes che ir al co*le*χio.
 - Cinco minutos más, mamá... Es que tengo sueño.
   en: Five more minutes, Mum... It's just that I'm sleepy. (It's that I have sleep.)
   pron.en: *cin*co mi*nou*toss mass, ma*ma*... éss ké *tén*go *soué*gno.
+  it: Ancora cinque minuti, mamma... È che ho sonno.
+  pron.it: *θin*co mi*nu*tos mas, ma*ma*... es che *ten*go *sue*gno.
 - ¡Ya! Vas a llegar tarde, y el autobús no espera.
   en: Now! You're going to be late, and the bus won't wait.
   pron.en: ¡ya! bass a yé*gar* *tar*dé, i él aouto*bouss* no éss*pé*ra.
+  it: Adesso! Stai per arrivare tardi, e l'autobus non aspetta.
+  pron.it: ¡ia! bas a glie*gar* *tar*de, i el auto*bus* no es*pe*ra.
 - Ya me levanto, ya me levanto.
   en: I'm getting up, I'm getting up. (Already myself I get up.)
   pron.en: ya mé lé*ban*to, ya mé lé*ban*to.
+  it: Mi sto alzando, mi sto alzando.
+  pron.it: ia me le*ban*to, ia me le*ban*to.
 - ¿Y la ducha?
   en: And the shower?
   pron.en: ¿i la *dou*tcha?
+  it: E la doccia?
+  pron.it: ¿i la *du*cia?
 - Me ducho y me visto en cinco minutos, de verdad.
   en: I'll shower and get dressed in five minutes, honestly. (Myself I shower and myself I dress in five minutes, of truth.)
   pron.en: mé *dou*tcho i mé *biss*to én *cin*co mi*nou*toss, dé bér*dad*.
+  it: Mi faccio la doccia e mi vesto in cinque minuti, davvero.
+  pron.it: me *du*cio i me *bis*to en *θin*co mi*nu*tos, de ber*da*.
 - ¿Y el desayuno?
   en: And breakfast?
   pron.en: ¿i él déssa*you*no?
+  it: E la colazione?
+  pron.it: ¿i el dessa*iu*no?
 - Desayuno en el autobús, como siempre.
   en: I'll have breakfast on the bus, as always.
   pron.en: déssa*you*no én él aouto*bouss*, *co*mo *siém*pré.
+  it: Faccio colazione sull'autobus, come sempre.
+  pron.it: dessa*iu*no en el auto*bus*, *co*mo *siem*pre.
 - Ay, Nacho... perdona. Hoy es sábado.
   en: Oh, Nacho... sorry. Today is Saturday.
   pron.en: aï, *na*tcho... pér*do*na. oï éss *sa*bado.
+  it: Ah, Nacho... scusa. Oggi è sabato.
+  pron.it: ai, *na*cio... per*do*na. oi es *sa*bado.
 
 sounds.en:
 1. The stress of lé*ban*taté falls on ban, and the written accent on the á keeps it there when the pronoun is added.
 2. The ch of ducha is the tch of church, and the stress falls on dou: *dou*tcha.
+
+sounds.it:
+1. La voce di levántate cade su ban: l'accento scritto sulla á la tiene lì anche con il pronome attaccato, come in dímelo della lezione 15: le*ban*tate.
+2. La ch di ducha è la c dolce di «ciao», non la c dura di «casa»: *du*cia, con la voce su du.
 
 notes.en:
 1. ¡Levántate!: the tú command of levantarse, "get up". Without the pronoun it is levanta, and te joins on the end, with an accent to keep the stress where it was. Levantarse, ducharse, vestirse: these are reflexive verbs, with a pronoun that goes back to the subject: me levanto, te levantas, se levanta. Vestirse changes its e to i in the present: me visto.
@@ -1283,66 +2109,108 @@ notes.en:
 7. Desayuno is both "breakfast" and "I have breakfast"; desayunar is the verb, "to have breakfast".
 8. Hoy es sábado: the day of the week goes with ser, as the time does in lesson 9.
 
+notes.it:
+1. ¡Levántate!: l'imperativo tú di levantarse, «alzarsi». Senza il pronome sarebbe levanta, e te si attacca alla fine, con l'accento per tenere la voce dov'era. Levantarse, ducharse, vestirse sono verbi riflessivi: il pronome torna al soggetto e va prima del verbo, come in italiano: me levanto, mi alzo; te levantas, ti alzi; se levanta, si alza. Solo in spagnolo vestirse cambia la e in i al presente: me visto, mi vesto, senza cambiare la radice.
+2. Colegio (riga 1) è la scuola per ragazzi e bambini. Non è il collegio italiano, che è un convitto o un istituto dove si vive. Chi studia dopo la scuola va all'università.
+3. Es que tengo sueño (riga 2): es que, «è che», apre una scusa o una spiegazione. Tengo sueño è «ho sonno»: come per l'età della lezione 13, si usa tener, avere. Lo stesso per la fame e il freddo: tengo hambre, ho fame; tengo frío, ho freddo.
+4. Ya: «già» o «adesso». ¡Ya! è un «adesso!» secco; ya me levanto vuol dire «mi sto già alzando», e la ripetizione dà il tono di chi vuole chiudere la discussione.
+5. Vas a llegar tarde: ir a con l'infinito, come nella lezione 11: stai per arrivare. Tarde vale «tardi» qui, ma nelle buenas tardes della lezione 6 vale «pomeriggio»: lo spagnolo usa una sola parola per tutti e due, l'italiano due.
+6. Me ducho y me visto: lo spagnolo ripete me davanti a ogni verbo, e l'italiano fa lo stesso: mi faccio la doccia e mi vesto.
+7. Desayuno è sia il nome «colazione» sia la prima persona del verbo desayunar, «faccio colazione»: in italiano il nome è colazione e il verbo fare colazione, ma la forma spagnola è una sola.
+8. Hoy es sábado: il giorno della settimana vuole essere, come l'ora nella lezione 9: oggi è sabato.
+
 ex1:
 - ¡Levántate ya!
   en: Get up now!
+  it: Alzati subito!
 - Me levanto a las siete.
   en: I get up at seven.
+  it: Mi alzo alle sette.
 - Me visto a las ocho.
   en: I get dressed at eight.
+  it: Mi vesto alle otto.
 - Desayuno en casa.
   en: I have breakfast at home.
+  it: Faccio colazione a casa.
 - Mañana es sábado.
   en: Tomorrow is Saturday.
+  it: Domani è sabato.
 
 ex2:
 - Me [levanto] a las siete.
   en: I get up at seven.
+  it: Mi alzo alle sette.
 - Ya [me] ducho.
   en: I'm showering now.
+  it: Mi faccio già la doccia.
 - [Desayuno] en casa.
   en: I have breakfast at home.
+  it: Faccio colazione a casa.
 - Vamos a [llegar] tarde.
   en: We're going to arrive late.
+  it: Stiamo per arrivare tardi.
 - Mañana no tengo [colegio].
   en: I don't have school tomorrow.
+  it: Domani non ho scuola.
 
 == 17 A1
 numeral: Lección diecisiete
 numeral.pron.en: lék*cion* diéci*ssié*té
+numeral.pron.it: lek*θion* dieθi*ssie*te
 title: Antes
 title.en: In the old days
+title.it: Una volta
 
 voices: m f m f m f m f
 dialogue:
 - Abuelo, ¿cómo era Madrid antes? Yo no me lo imagino.
   en: Grandad, what was Madrid like before? I can't imagine it. (I don't imagine it to myself.)
   pron.en: a*boué*lo, ¿*co*mo *é*ra ma*drid* *an*téss? yo no mé lo ima*Hi*no.
+  it: Nonno, com'era Madrid prima? Io non riesco a immaginarmelo.
+  pron.it: a*bue*lo, ¿*co*mo *e*ra ma*dri* *an*tes? io no me lo ima*χi*no.
 - Era más pequeño. No había tantos coches, y las calles estaban más tranquilas.
   en: It was smaller. There weren't so many cars. (There was not so many cars.) And the streets were quieter.
   pron.en: *é*ra mass pé*ké*gno. no a*bi*a *tan*toss *co*tchéss, i lass *ca*yéss éss*ta*ban mass tran*ki*lass.
+  it: Era più piccola. Non c'erano tante macchine, e le strade erano più tranquille.
+  pron.it: *e*ra mas pe*che*gno. no a*bi*a *tan*tos *co*ces, i las *ca*glies es*ta*ban mas tran*chi*las.
 - ¿Y qué hacías los domingos, cuando eras niño?
   en: And what did you do on Sundays, when you were a boy?
   pron.en: ¿i ké a*ci*ass loss do*min*goss, *couan*do *é*rass *ni*gno?
+  it: E che cosa facevi la domenica, quando eri bambino?
+  pron.it: ¿i che a*θi*as los do*min*gos, *cuan*do *e*ras *ni*gno?
 - Iba al Retiro con mis padres. Mi madre siempre llevaba bocadillos.
   en: I went to the Retiro with my parents. My mother always took sandwiches.
   pron.en: *i*ba al ré*ti*ro con miss *pa*dréss. mi *ma*dré *siém*pré yé*ba*ba boca*di*yoss.
+  it: Andavo al Retiro con i miei genitori. Mia madre portava sempre dei panini.
+  pron.it: *i*ba al rre*ti*ro con mis *pa*dres. mi *ma*dre *siem*pre glie*ba*ba boca*di*glios.
 - ¿Y tenías móvil, como yo?
   en: And did you have a mobile, like me?
   pron.en: ¿i té*ni*ass *mo*bil, *co*mo yo?
+  it: E avevi il cellulare, come me?
+  pron.it: ¿i te*ni*as *mo*bil, *co*mo io?
 - No, hija. No había móviles ni ordenadores.
   en: No, love. There weren't any mobiles or computers.
   pron.en: no, *i*Ha. no a*bi*a *mo*biléss ni ordéna*do*réss.
+  it: No, cara. Non c'erano cellulari né computer.
+  pron.it: no, *i*χa. no a*bi*a *mo*biles ni ordena*do*res.
 - Entonces, ¿cómo llamabas a la abuela?
   en: So how did you ring Grandma?
   pron.en: én*ton*céss, ¿*co*mo ya*ma*bass a la a*boué*la?
+  it: Allora, come facevi a chiamare la nonna?
+  pron.it: en*ton*θes, ¿*co*mo glia*ma*bas a la a*bue*la?
 - No la llamaba. Vivía en el piso de arriba.
   en: I didn't ring her. She lived in the flat upstairs. (She lived in the flat of above.)
   pron.en: no la ya*ma*ba. bi*bi*a én él *pi*sso dé a*rri*ba.
+  it: Non la chiamavo. Abitava nell'appartamento di sopra.
+  pron.it: no la glia*ma*ba. bi*bi*a en el *pi*sso de a*rri*ba.
 
 sounds.en:
 1. The stress of a*ci*ass, a*bi*a and té*ni*ass falls on the í, which is a syllable of its own, so the vowels do not join.
 2. The ll of ya*ma*ba is the y of yes, the same sound as the y of ya in lesson 16: the two letters say one sound.
+
+sounds.it:
+1. La í di -ía ha la voce e fa una sillaba a sé, come in «zìa»: te*ni*as, a*θi*as. Le due vocali non si legano in una sillaba.
+2. La ll di llamaba è gli, come in «figlio» della lezione 2: *glia*ma*ba. Molti spagnoli la dicono come la i di «ieri», cioè come la ya della lezione 16: le due letture vanno bene.
 
 notes.en:
 1. Era, iba, hacías, tenías: the imperfect, the past of description and habit, "was", "used to" and "was ... -ing". Era is ser and iba is ir; the others follow the regular endings.
@@ -1353,75 +2221,123 @@ notes.en:
 6. Hija is "daughter", but it is also said as a fond address to a granddaughter or a young woman, as here.
 7. The other past, the one for an event that happened once, is the preterite, and it comes in lesson 29.
 
+notes.it:
+1. Era, iba, hacías, tenías: l'imperfetto, il passato di descrizione e di abitudine, come in italiano: era, andavo, facevi, avevi. Era è ser e iba è ir; le altre forme seguono le desinenze regolari.
+2. Le desinenze: -aba per i verbi in -ar (llamaba, «chiamavo»), -ía per i verbi in -er e -ir (tenía, vivía, hacía). In italiano -avo per i verbi in -are, -evo e -ivo per gli altri: il tempo è lo stesso, cambia solo la vocale. In -ía l'accento cade sulla í, che è una sillaba a sé; in -aba la voce cade sulla prima a.
+3. Había è l'imperfetto di hay, una sola forma per «c'era» e «c'erano», come hay nella lezione 8. In italiano c'era e c'erano cambiano con il numero: lo spagnolo no.
+4. Más pequeño è «più piccolo», e tantos coches è «tante macchine»: tanto si accorda con il nome, quindi tantos con il plurale coches. In italiano tanto cambia allo stesso modo: tanti, tante.
+5. Padres vuol dire «genitori», non «padri»: è un falso amico, perché in italiano padri sono i padri. La parola per «padre» è padre.
+6. Hija vuol dire «figlia», ma è anche un appellativo affettuoso, come qui, verso una nipote o una ragazza: l'italiano dice cara, o bambina.
+7. L'altro passato, quello di un fatto successo una volta sola, è il pretérito indefinido, il passato remoto: arriva nella lezione 29. Nel parlato di tutti i giorni in Italia si usa spesso il passato prossimo.
+
 ex1:
 - Antes había muchas personas.
   en: There used to be lots of people.
+  it: Prima c'erano molte persone.
 - Iba al Retiro los domingos.
   en: I went to the Retiro on Sundays.
+  it: Andavo al Retiro la domenica.
 - Mi abuela vivía en Madrid.
   en: My grandmother lived in Madrid.
+  it: Mia nonna abitava a Madrid.
 - No tenías móvil.
   en: You didn't have a mobile.
+  it: Non avevi il cellulare.
 - Madrid era más tranquilo.
   en: Madrid was quieter.
+  it: Madrid era più tranquilla.
 
 ex2:
 - Cuando yo [era] niño, iba al Retiro.
   en: When I was a boy, I went to the Retiro.
+  it: Quando io ero bambino, andavo al Retiro.
 - Antes no [había] coches en mi calle.
   en: There weren't any cars on my street before.
+  it: Prima non c'erano macchine nella mia strada.
 - Mis abuelos [vivían] en un piso.
   en: My grandparents lived in a flat.
+  it: I miei nonni abitavano in un appartamento.
 - Mi madre [llevaba] bocadillos al Retiro.
   en: My mother took sandwiches to the Retiro.
+  it: Mia madre portava panini al Retiro.
 - Yo la [llamaba] a las nueve.
   en: I rang her at nine.
+  it: Io la chiamavo alle nove.
 
 culture.en:
 El Retiro was a royal park and was opened to the public in 1868, with a lake where you can row a boat and the Palacio de Cristal, the Crystal Palace.
 
+culture.it:
+Il Retiro era un parco reale, aperto al pubblico nel 1868, con un lago dove si può remare in barca e il Palacio de Cristal, il Palazzo di Cristallo.
+
 == 18 A1
 numeral: Lección dieciocho
 numeral.pron.en: lék*cion* dié*cio*tcho
+numeral.pron.it: lek*θion* die*θio*cio
 title: Se lo he dicho
 title.en: I've told her
+title.it: Gliel'ho detto
 
 voices: m f m f m f m f m f
 dialogue:
 - ¿Has visto a Marta hoy, en la oficina?
   en: Have you seen Marta today, at the office?
   pron.en: ¿ass *biss*to a *mar*ta oï, én la ofi*ci*na?
+  it: Hai visto Marta oggi, in ufficio?
+  pron.it: ¿as *bis*to a *mar*ta oi, en la ofi*θi*na?
 - Sí, la he visto esta mañana.
   en: Yes, I saw her this morning. (Yes, her I have seen this morning.)
   pron.en: si, la é *biss*to *éss*ta ma*gna*na.
+  it: Sì, l'ho vista stamattina.
+  pron.it: si, la e *bis*to *es*ta ma*gna*na.
 - ¿Le has dado el informe? Es para hoy.
   en: Have you given her the report? It's needed today. (To her have you given the report? It is for today.)
   pron.en: ¿lé ass *da*do él in*for*mé? éss *pa*ra oï.
+  it: Le hai dato il rapporto? È per oggi.
+  pron.it: ¿le as *da*do el in*for*me? es *pa*ra oi.
 - Sí, se lo he dado.
   en: Yes, I've given it to her. (Yes, to-her it I have given.)
   pron.en: si, sé lo é *da*do.
+  it: Sì, gliel'ho dato.
+  pron.it: si, se lo e *da*do.
 - ¿Y le has dicho que es para el jefe?
   en: And have you told her it's for the boss?
   pron.en: ¿i lé ass *di*tcho ké éss *pa*ra él *Hé*fé?
+  it: E le hai detto che è per il capo?
+  pron.it: ¿i le as *di*cio che es *pa*ra el *χe*fe?
 - Sí, se lo he dicho.
   en: Yes, I've told her so.
   pron.en: si, sé lo é *di*tcho.
+  it: Sì, gliel'ho detto.
+  pron.it: si, se lo e *di*cio.
 - ¿Y qué ha dicho, al final?
   en: And what did she say in the end? (And what has she said, at the end?)
   pron.en: ¿i ké a *di*tcho, al fi*nal*?
+  it: E alla fine che cosa ha detto?
+  pron.it: ¿i che a *di*cio, al fi*nal*?
 - Nada. Lo ha leído y se lo ha llevado.
   en: Nothing. She read it and took it away. (Nothing. It she has read and herself it she has taken.)
   pron.en: *na*da. lo a lé*i*do i sé lo a yé*ba*do.
+  it: Niente. L'ha letto e se l'è portato via.
+  pron.it: *na*da. lo a le*i*do i se lo a glie*ba*do.
 - ¿Y no se lo ha dado al jefe?
   en: And hasn't she given it to the boss?
   pron.en: ¿i no sé lo a *da*do al *Hé*fé?
+  it: E non l'ha dato al capo?
+  pron.it: ¿i no se lo a *da*do al *χe*fe?
 - No. La jefa es ella.
   en: No. She's the boss. (No. The boss is she.)
   pron.en: no. la *Hé*fa éss *é*ya.
+  it: No. Il capo è lei.
+  pron.it: no. la *χe*fa es *e*glia.
 
 sounds.en:
 1. The ch of dicho is the tch of church: *di*tcho.
 2. The h of hoy and the h of he are silent: the word starts on the vowel, as in hablo in lesson 5.
+
+sounds.it:
+1. La ch di dicho è la c dolce di «ciao», non la c dura di «casa»: *di*cio, con la voce sulla prima sillaba.
+2. La h di hoy e di he non si sente, come in hablo della lezione 5: la parola comincia sulla vocale, oi e e.
 
 notes.en:
 1. The perfect: he, has, ha, hemos, habéis, han, then the participle: he visto, he dado, he leído. Regular participles end in -ado for -ar verbs (dado, llevado) and -ido for -er verbs (leído).
@@ -1432,75 +2348,123 @@ notes.en:
 6. A before a person: ¿has visto a Marta? The a has no sense in English; it marks Marta as the person who is seen.
 7. La jefa es ella: a woman who is the boss is la jefa. The subject pronoun is usually dropped, so ella is said only to stress the person: she, and nobody else.
 
+notes.it:
+1. Il passato prossimo: he, has, ha, hemos, habéis, han, poi il participio. Lo spagnolo ha un solo ausiliare, haber: he ido è «sono andato», me he levantado è «mi sono alzato». Il participio dei verbi in -ar finisce in -ado (dado, «dato»; llevado, «portato»), quello dei verbi in -er e -ir in -ido (leído, «letto»). Il participio spagnolo non si accorda mai: la he visto, «l'ho vista», in italiano si accorda con la.
+2. Visto, da ver, «vedere», e dicho, da decir, «dire», sono irregolari. In italiano visto è uguale, e dicho corrisponde a detto.
+3. Lo spagnolo usa il passato prossimo per oggi e stamattina, mentre il tempo è ancora in corso: esta mañana è «stamattina», e mañana da sola è «domani». Per un fatto di ieri, ayer, si usa l'altro passato, il pretérito indefinido della lezione 29: ayer comí è «ieri mangiai», in italiano si dice ieri ho mangiato.
+4. La è «la», e lo è «lo»: la he visto, l'ho vista; lo ha leído, l'ha letto. Informe è maschile, quindi il pronome è lo, come in italiano: il rapporto, l'ha letto.
+5. Le è «a lei»: le + lo diventa se lo, come in italiano gliel'ho dato, dove gli e lo si fondono in glielo. Il le spagnolo cambia in se davanti a lo, perché i due suoni non si incontrino.
+6. A prima di una persona: ¿has visto a Marta? In italiano questa a non c'è: hai visto Marta.
+7. La jefa es ella: jefa è il femminile di jefe, «capo», e lo spagnolo lo dice di una donna. Il pronome soggetto spesso si omette, come in italiano: ella si dice solo per sottolineare la persona, come lei.
+
 ex1:
 - ¿Has visto a Nacho?
   en: Have you seen Nacho?
+  it: Hai visto Nacho?
 - He dado el informe.
   en: I've given the report.
+  it: Ho dato il rapporto.
 - Lo he leído.
   en: I've read it.
+  it: L'ho letto.
 - Nada, gracias.
   en: Nothing, thanks.
+  it: Niente, grazie.
 - Es para mi madre.
   en: It's for my mother.
+  it: È per mia madre.
 
 ex2:
 - Hoy he [visto] a mi madre en casa.
   en: Today I've seen my mother at home.
+  it: Oggi ho visto mia madre a casa.
 - Esta mañana [he] leído el informe.
   en: I read the report this morning.
+  it: Stamattina ho letto il rapporto.
 - He [dado] la lista a Nacho.
   en: I've given the list to Nacho.
+  it: Ho dato la lista a Nacho.
 - ¿El informe? [Se] lo he dado a la jefa.
   en: The report? I've given it to the boss.
+  it: Il rapporto? Gliel'ho dato alla responsabile.
 - Mi madre lo ha [leído] hoy.
   en: My mother has read it today.
+  it: Mia madre l'ha letto oggi.
 
 aside.en:
 When you have read a sentence, see if you can say it again without looking: that is how you begin to think in Spanish.
 
+aside.it:
+Quando hai letto una frase, prova a dirla di nuovo senza guardare: così si comincia a pensare in spagnolo.
+
 == 19 A1
 numeral: Lección diecinueve
 numeral.pron.en: lék*cion* diéci*noué*bé
+numeral.pron.it: lek*θion* dieθi*nue*be
 title: ¿Te gusta el cine?
 title.en: Do you like the cinema?
+title.it: Ti piace il cinema?
 
 voices: m f m f m f m f m f
 dialogue:
 - ¿Te gusta el cine? Podemos ir el sábado.
   en: Do you like the cinema? (To you pleases the cinema?) We could go on Saturday.
   pron.en: ¿té *gouss*ta él *ci*né? po*dé*moss ir él *sa*bado.
+  it: Ti piace il cinema? Possiamo andare sabato.
+  pron.it: ¿te *gus*ta el *θi*ne? po*de*mos ir el *sa*bado.
 - Me encanta. ¿Y a ti?
   en: I love it. And you?
   pron.en: mé én*can*ta. ¿i a ti?
+  it: Adoro. E a te?
+  pron.it: me en*can*ta. ¿i a ti?
 - A mí también. ¿Te gustan las películas de miedo?
   en: Me too. Do you like horror films? (To you please the films of fear?)
   pron.en: a mi tam*bién*. ¿té *gouss*tan lass pé*li*coulass dé *mié*do?
+  it: Anche a me. Ti piacciono i film dell'orrore?
+  pron.it: a mi tam*bien*. ¿te *gus*tan las pe*li*culas de *mie*do?
 - No, no me gustan nada. Me dan mucho miedo.
   en: No, I don't like them at all. They scare me. (No, to me they please not at all. To me they give much fear.)
   pron.en: no, no mé *gouss*tan *na*da. mé dan *mou*tcho *mié*do.
+  it: No, non mi piacciono per niente. Mi fanno molta paura.
+  pron.it: no, no me *gus*tan *na*da. me dan *mu*cio *mie*do.
 - ¿Y las comedias?
   en: And comedies?
   pron.en: ¿i lass co*mé*diass?
+  it: E le commedie?
+  pron.it: ¿i las co*me*dias?
 - Tampoco, la verdad.
   en: Not those either, to be honest.
   pron.en: tam*po*co, la bér*dad*.
+  it: Neanche, a dire il vero.
+  pron.it: tam*po*co, la ber*da*.
 - Entonces, ¿qué te gusta ver?
   en: So what do you like to watch?
   pron.en: én*ton*céss, ¿ké té *gouss*ta bér?
+  it: Allora, che cosa ti piace guardare?
+  pron.it: en*ton*θes, ¿che te *gus*ta ber?
 - Las películas largas, en blanco y negro, en sueco... y lentas.
   en: Long films, in black and white, in Swedish... and slow.
   pron.en: lass pé*li*coulass *lar*gass, én *blan*co i *né*gro, én *soué*co... i *lén*tass.
+  it: I film lunghi, in bianco e nero, in svedese... e lenti.
+  pron.it: las pe*li*culas *lar*gas, en *blan*co i *ne*gro, en *sue*co... i *len*tas.
 - ¿Con subtítulos?
   en: With subtitles?
   pron.en: ¿con soub*ti*touloss?
+  it: Con i sottotitoli?
+  pron.it: ¿con sub*ti*tulos?
 - No, sin subtítulos. Así duermo mejor.
   en: No, without subtitles. That way I sleep better.
   pron.en: no, sin soub*ti*touloss. a*ssi* *douér*mo mé*Hor*.
+  it: No, senza sottotitoli. Così dormo meglio.
+  pron.it: no, sin sub*ti*tulos. a*ssi* *duer*mo me*χor*.
 
 sounds.en:
 1. The g of gusta is hard, as the g of go, and not the H of Javier in lesson 2.
 2. The s of sueco is said s, never z, as in lesson 1, and the ue is said as in huevo in lesson 15: *soué*co.
+
+sounds.it:
+1. La g di gusta è dura, come nella g di «gusto», con la u che si sente: *gus*ta. Non è la χ di Javier della lezione 2.
+2. La s di sueco è sempre sorda, come nella lezione 1, e ue si dice in una sola sillaba, come in huevo della lezione 15: *sue*co.
 
 notes.en:
 1. Gustar turned round: me gusta el cine means "the cinema pleases me". The thing liked is the subject, so the verb agrees with it: me gusta el cine, but me gustan las películas.
@@ -1510,75 +2474,122 @@ notes.en:
 5. No ... nada: Spanish needs both no and nada round the verb, where English says "I don't like them at all".
 6. Dormir changes its o to ue: duermo, "I sleep". The o stays in nosotros and vosotros: dormimos, dormís.
 
+notes.it:
+1. Gustar al contrario: me gusta el cine vuol dire «mi piace il cinema», e la cosa che piace è il soggetto, così il verbo si accorda con lei: me gusta el cine, ma me gustan las películas. In italiano è lo stesso: mi piace il cinema, mi piacciono i film.
+2. Me encanta ha lo stesso schema, ma è più forte: letteralmente «mi incanta». In italiano si dice adoro.
+3. A mí e a ti dicono chi è, per sottolineare: ¿y a ti? è «e a te?». A mí también è «anche a me», la risposta di chi si unisce.
+4. También, «anche», segue un sì; tampoco, «neanche», segue un no: a mí también, «anche a me»; tampoco, «neanche». In italiano neanche e nemmeno fanno lo stesso.
+5. No ... nada: lo spagnolo, come l'italiano, mette no davanti al verbo e nada dopo: no me gusta nada, «non mi piace per niente».
+6. Dormir cambia la o in ue: duermo, «dormo». Il cambio è solo spagnolo: in italiano dormo non cambia. La o resta in nosotros e vosotros: dormimos, dormís, «dormiamo», «dormite».
+
 culture.en:
 In Spain most foreign films are dubbed into Spanish, dobladas, but the bigger cities also have cinemas that show the versión original, VO, with subtitles.
+
+culture.it:
+In Spagna quasi tutti i film stranieri sono doppiati in spagnolo, come in Italia, ma nelle città più grandi ci sono anche cinema che proiettano la versione originale, la VO, con i sottotitoli.
 
 ex1:
 - Me gusta el café.
   en: I like coffee.
+  it: Mi piace il caffè.
 - ¿Te gusta la tostada?
   en: Do you like toast?
+  it: Ti piace il pane tostato?
 - A mí no me gusta el tomate.
   en: I don't like tomato.
+  it: A me non piace il pomodoro.
 - Me encanta esto.
   en: I love this.
+  it: Adoro questo.
 - Duermo bien los domingos.
   en: I sleep well on Sundays.
+  it: Dormo bene la domenica.
 
 ex2:
 - Me [gusta] mucho el café.
   en: I like coffee a lot.
+  it: Mi piace molto il caffè.
 - Me [gustan] las comedias.
   en: I like comedies.
+  it: Mi piacciono le commedie.
 - A mi madre [tampoco] le gusta.
   en: My mother doesn't like it either.
+  it: A mia madre non piace neanche.
 - No me gusta el tomate [nada].
   en: I don't like tomato at all.
+  it: Non mi piace per niente il pomodoro.
 - Los domingos [duermo] mucho.
   en: On Sundays I sleep a lot.
+  it: La domenica dormo molto.
 
 == 20 A1
 numeral: Lección veinte
 numeral.pron.en: lék*cion* *béïn*té
+numeral.pron.it: lek*θion* *bein*te
 title: Me duele la cabeza
 title.en: I've got a headache
+title.it: Ho mal di testa
 
 voices: m f m f m f m f m f
 dialogue:
 - Buenos días, doctora. Me encuentro muy mal.
   en: Good morning, Doctor. I feel very unwell. (Myself I find very badly.)
   pron.en: *boué*noss *di*ass, doc*to*ra. mé én*couén*tro moui mal.
+  it: Buongiorno, dottoressa. Mi sento molto male.
+  pron.it: *bue*nos *di*as, doc*to*ra. me en*cuen*tro mui mal.
 - Buenos días. ¿Qué le pasa?
   en: Good morning. What's the matter? (What to-you happens?)
   pron.en: *boué*noss *di*ass. ¿ké lé *pa*ssa?
+  it: Buongiorno. Che cosa Le succede?
+  pron.it: *bue*nos *di*as. ¿che le *pa*ssa?
 - Me duele la cabeza y me duele la garganta desde esta mañana.
   en: My head hurts, and my throat has been sore since this morning. (To me hurts the head and to me hurts the throat since this morning.)
   pron.en: mé *doué*lé la ca*bé*ça i mé *doué*lé la gar*gan*ta *déss*dé *éss*ta ma*gna*na.
+  it: Mi fa male la testa e mi fa male la gola da stamattina.
+  pron.it: me *due*le la ca*be*θa i me *due*le la gar*gan*ta *des*de *es*ta ma*gna*na.
 - ¿Tiene fiebre?
   en: Have you got a temperature? (Have you fever?)
   pron.en: ¿*tié*né *fié*bré?
+  it: Ha la febbre?
+  pron.it: ¿*tie*ne *fie*bre?
 - Un poco. Y estoy muy constipado, con mucha tos.
   en: A little. And I've got a bad cold, with a cough.
   pron.en: oun *po*co. i éss*toï* moui conssti*pa*do, con *mou*tcha toss.
+  it: Un po'. E sono molto raffreddato, con tanta tosse.
+  pron.it: un *po*co. i es*toi* mui consti*pa*do, con *mu*cia tos.
 - Es un resfriado. Tiene que descansar y beber mucha agua. No es grave.
   en: It's a cold. You have to rest and drink lots of water. It's nothing serious.
   pron.en: éss oun réss*fria*do. *tié*né ké désscan*ssar* i bé*bér* *mou*tcha *a*goua. no éss *gra*bé.
+  it: È un raffreddore. Deve riposare e bere molta acqua. Non è grave.
+  pron.it: es un rres*fria*do. *tie*ne che descan*sar* i be*ber* *mu*cia *a*gua. no es *gra*be.
 - ¿Puedo ir a trabajar mañana, con este resfriado?
   en: Can I go to work tomorrow, with this cold?
   pron.en: ¿*poué*do ir a traba*Har* ma*gna*na, con *éss*té réss*fria*do?
+  it: Posso andare a lavorare domani, con questo raffreddore?
+  pron.it: ¿*pue*do ir a traba*χar* ma*gna*na, con *es*te rres*fria*do?
 - ¿Quiere ir a trabajar?
   en: Do you want to go to work?
   pron.en: ¿*kié*ré ir a traba*Har*?
+  it: Vuole andare a lavorare?
+  pron.it: ¿*chie*re ir a traba*χar*?
 - No.
   en: No.
   pron.en: no.
+  it: No.
+  pron.it: no.
 - Entonces no puede.
   en: Then you can't.
   pron.en: én*ton*céss no *poué*dé.
+  it: Allora non può.
+  pron.it: en*ton*θes no *pue*de.
 
 sounds.en:
 1. The g of garganta is the hard g of go: gar*gan*ta, and the stress falls on gan.
 2. The r at the start of resfriado is rolled, though it is written as one r: réss*fria*do.
+
+sounds.it:
+1. La g di garganta è dura, come nella g di «gatto»: gar*gan*ta, con la voce su gan.
+2. La r di resfriado, all'inizio della parola, è forte, come in «Roma»: non è la r leggera di «caro», anche se si scrive una sola volta.
 
 notes.en:
 1. ¿Qué le pasa?: with usted, le means "you", and pasar is "happen": "what is happening to you?", which in English is "what's the matter?".
@@ -1589,89 +2600,137 @@ notes.en:
 6. Tiene que descansar: tener que with an infinitive is "have to", as in lesson 9, where tengo que estar meant "I have to be".
 7. El agua: agua is a feminine word, but it takes el in the singular, because the a is stressed. The adjective stays feminine, so it is mucha agua.
 
+notes.it:
+1. ¿Qué le pasa?: con usted, le vuol dire «Lei», e pasar vuol dire «succedere»: «che cosa Le succede?». In italiano si dice anche «che cosa ha?».
+2. Me duele la cabeza: doler funziona come gustar. La cosa che fa male è il soggetto, e il verbo si accorda con lei: me duele la cabeza, «mi fa male la testa»; me duelen los pies, «mi fanno male i piedi». In italiano è lo stesso.
+3. Il nome di una parte del corpo vuole l'articolo, non il possessivo: me duele la cabeza, «mi fa male la testa», senza mia, come in italiano.
+4. Tener fiebre vuol dire «avere la febbre»: tener vuole avere, come per l'età della lezione 13.
+5. Constipado vuol dire «raffreddato». Non è la parola italiana costipato, che di solito significa stitico (in spagnolo estreñido).
+6. Tiene que descansar: tener que con l'infinito è «dovere», come nella lezione 9, dove tengo que estar voleva dire «devo essere».
+7. El agua: agua è femminile, ma al singolare prende el, perché la a iniziale è accentata. In italiano acqua è femminile e prende la (l'acqua). L'aggettivo resta femminile: mucha agua, «molta acqua».
+
 culture.en:
 In Spain the family doctor is the médico de cabecera, and you see them at the centro de salud, the local health centre.
+
+culture.it:
+In Spagna il medico di famiglia è il médico de cabecera, come in Italia il medico di base, e le visite di base si fanno al centro de salud, il presidio sanitario del quartiere.
 
 ex1:
 - No me duele nada.
   en: Nothing hurts.
+  it: Non mi fa male niente.
 - No tengo fiebre.
   en: I haven't got a temperature.
+  it: Non ho la febbre.
 - Tengo que descansar.
   en: I have to rest.
+  it: Devo riposare.
 - Puedo beber agua.
   en: I can drink water.
+  it: Posso bere acqua.
 - No puedo ir hoy.
   en: I can't go today.
+  it: Oggi non posso andare.
 
 ex2:
 - ¿Te [duele] la cabeza?
   en: Does your head hurt?
+  it: Ti fa male la testa?
 - ¿Qué te [pasa], Nacho?
   en: What's the matter, Nacho?
+  it: Che cosa ti succede, Nacho?
 - Tengo un [resfriado] y no puedo ir.
   en: I have a cold and I can't go.
+  it: Ho un raffreddore e non posso andare.
 - Mi madre tiene que [beber] mucha agua.
   en: My mother has to drink lots of water.
+  it: Mia madre deve bere molta acqua.
 - Nacho tiene [fiebre] y no puede ir.
   en: Nacho has a temperature and can't go.
+  it: Nacho ha la febbre e non può andare.
 
 == 21 A1
 kind: revision
 numeral: Lección veintiuna
 numeral.pron.en: lék*cion* béïn*tiou*na
+numeral.pron.it: lek*θion* bein*tiu*na
 title: Revisión y notas
 title.en: Revision and notes
+title.it: Ripasso e note
 
 voices: m f m f m f m f m f m f
 dialogue:
 - ¿Mamá? ¿Pasa algo?
   en: Mum? Is something wrong? (Happens something?)
   pron.en: ¿ma*ma*? ¿*pa*ssa *al*go?
+  it: Mamma? Succede qualcosa?
+  pron.it: ¿ma*ma*? ¿*pa*ssa *al*go?
   refs: 16 20 1
 - No. ¿Ya te has levantado?
   en: No. Have you got up yet? (No. Already yourself you have got up?)
   pron.en: no. ¿ya té ass léban*ta*do?
+  it: No. Ti sei già alzato?
+  pron.it: no. ¿ia te as leban*ta*do?
   refs: 16 2 18
 - Sí, me he levantado a las ocho.
   en: Yes, I got up at eight. (Yes, I have got up at eight.)
   pron.en: si, mé é léban*ta*do a lass *o*tcho.
+  it: Sì, mi sono alzato alle otto.
+  pron.it: si, me e leban*ta*do a las *o*cio.
   refs: 16 18 9
 - ¿Y te has duchado?
   en: And have you had a shower?
   pron.en: ¿i té ass dou*tcha*do?
+  it: E ti sei fatto la doccia?
+  pron.it: ¿i te as du*cia*do?
   refs: 18 16
 - Sí, me he duchado.
   en: Yes, I've had a shower.
   pron.en: si, mé é dou*tcha*do.
+  it: Sì, mi sono fatto la doccia.
+  pron.it: si, me e du*cia*do.
   refs: 18 16
 - ¿Has desayunado?
   en: Have you had breakfast?
   pron.en: ¿ass déssayou*na*do?
+  it: Hai fatto colazione?
+  pron.it: ¿as dessaiu*na*do?
   refs: 18 16
 - Sí, he desayunado. Dos tostadas con tomate.
   en: Yes, I've had breakfast. Two [slices of] toast with tomato.
   pron.en: si, é déssayou*na*do. doss toss*ta*dass con to*ma*té.
+  it: Sì, ho fatto colazione. Due fette di pane tostato con il pomodoro.
+  pron.it: si, e dessaiu*na*do. dos tos*ta*das con to*ma*te.
   refs: 18 16 6 1
 - ¿Y has estudiado?
   en: And have you studied?
   pron.en: ¿i ass ésstou*dia*do?
+  it: E hai studiato?
+  pron.it: ¿i as estu*dia*do?
   refs: 18 5
 - Sí, toda la mañana.
   en: Yes, all morning.
   pron.en: si, *to*da la ma*gna*na.
+  it: Sì, tutta la mattina.
+  pron.it: si, *to*da la ma*gna*na.
   refs: 12 6
 - ¿Y te duele la cabeza?
   en: And does your head hurt?
   pron.en: ¿i té *doué*lé la ca*bé*ça?
+  it: E ti fa male la testa?
+  pron.it: ¿i te *due*le la ca*be*θa?
   refs: 2 20
 - No, no me duele nada.
   en: No, nothing hurts.
   pron.en: no, no mé *doué*lé *na*da.
+  it: No, non mi fa male niente.
+  pron.it: no, no me *due*le *na*da.
   refs: 4 20
 - Estoy en tu piso. Y tú no estás.
   en: I'm in your flat. And you're not.
   pron.en: éss*toï* én tou *pi*sso. i tou no éss*tass*.
+  it: Sono nel tuo appartamento. E tu non ci sei.
+  pron.it: es*toi* en tu *pi*sso. i tu no es*tas*.
   refs: 3 4 13 12
 
 notes.en:
@@ -1726,51 +2785,132 @@ With a mí, a ti, a él, a ella, a usted, a nosotros, a vosotros and a ellos, th
 
 The week closes here: the forms of these six lessons come back in every lesson that follows, and each time they come a little more easily.
 
+notes.it:
+Sei lezioni sono passate, e in esse non c'è niente da imparare a memoria. Questa lezione non è una verifica: mette in ordine quello che hai già letto, sentito e detto. Se una parte ti sembra troppa, vai avanti: tornerà nelle lezioni che seguono, un po' più chiara ogni volta. I dubbi sono normali, e ogni tabella qui è un promemoria più che una regola da mandare a memoria.
+
+1. Pronomi oggetto (lezioni 15, 18, 19). Vanno prima del verbo coniugato, e si attaccano all'infinito e al comando, come in italiano: portarmi, dimmelo.
+
+| Pronome | Significato | Esempio |
+|---|---|---|
+| me | mi | ¿Puedes traerme pan? (15) |
+| te | ti | ¿Te gusta el cine? (19) |
+| lo | lo (maschile) | lo ha leído (18) |
+| la | la (femminile) | la he visto (18) |
+| le | gli (a lui), le (a lei), Le (a Lei) | ¿Le has dado el informe? (18) |
+| nos | ci (noi) | |
+| os | vi (voi, in Spagna) | |
+| los | li (maschile plurale) | |
+| las | le (femminile plurale) | |
+| les | gli (a loro) | |
+
+Le + lo diventa se lo: se lo he dado, «gliel'ho dato» (18). Attaccati al verbo: dímelo, «dimmelo» (15); levántate, «alzati» (16).
+
+2. Verbi riflessivi (lezione 16). Il pronome torna al soggetto e va prima del verbo, come in italiano: mi alzo, ti alzi. Levantarse al presente: me levanto, te levantas, se levanta, nos levantamos, os levantáis, se levantan. Ducharse e vestirse seguono lo stesso schema: me ducho (16), me visto (16). Vestirse cambia la e in i al presente: in italiano questo cambio non c'è.
+
+3. Il comando tú (lezioni 15, 16). Per i verbi in -ar il comando tú è la forma tu senza la s: levantas diventa levanta, e miras diventa mira (15). Il comando di decir, «dire», è di, che con i pronomi diventa dímelo (15). Con un pronome attaccato, l'accento scritto tiene la voce dove era: levanta, levántate (16).
+
+4. L'imperfetto (lezione 17). Le desinenze regolari sono -aba per i verbi in -ar e -ía per quelli in -er e -ir. L'imperfetto dice «era», «andavo», «facevo» e «stavo facendo», come in italiano: è il tempo della descrizione e dell'abitudine. Nella colonna italiana i cinque verbi sono nello stesso ordine: chiamare, avere, essere, andare, vedere.
+
+| Persona | llamar | tener | ser | ir | ver | Italiano |
+|---|---|---|---|---|---|---|
+| io | llamaba | tenía | era | iba | veía | chiamavo, avevo, ero, andavo, vedevo |
+| tu | llamabas | tenías | eras | ibas | veías | chiamavi, avevi, eri, andavi, vedevi |
+| lui, lei, Lei | llamaba | tenía | era | iba | veía | chiamava, aveva, era, andava, vedeva |
+| noi | llamábamos | teníamos | éramos | íbamos | veíamos | chiamavamo, avevamo, eravamo, andavamo, vedevamo |
+| voi (in Spagna) | llamabais | teníais | erais | ibais | veíais | chiamavate, avevate, eravate, andavate, vedevate |
+| loro, voi (tutti) | llamaban | tenían | eran | iban | veían | chiamavano, avevano, erano, andavano, vedevano |
+
+Había è l'imperfetto di hay, una sola forma per «c'era» e «c'erano» (17). Vivía (17) e tenías (17) seguono le stesse desinenze.
+
+5. Il passato prossimo (lezione 18). Haber per intero: he, has, ha, hemos, habéis, han, poi il participio: -ado per i verbi in -ar (dado, «dato»), -ido per quelli in -er e -ir (leído, «letto»). Haber è l'unico ausiliare: he ido è «sono andato». I participi irregolari visti finora sono visto (da ver, «vedere») e dicho (da decir, «dire»): he visto (18), e se lo he dicho (18), «gliel'ho detto». Il participio spagnolo non si accorda; in italiano si accorda con il pronome che viene prima: la he visto, «l'ho vista».
+
+6. Gustar, encantar e doler (lezioni 19, 20). La cosa che piace o fa male è il soggetto, e il verbo si accorda con lei.
+
+| | gustar | encantar | doler | Italiano |
+|---|---|---|---|---|
+| una cosa | me gusta | me encanta | me duele | mi piace / adoro / mi fa male |
+| più cose | me gustan | me encantan | me duelen | mi piacciono / adoro / mi fanno male |
+
+Con a mí, a ti, a él, a ella, a usted, a nosotros, a vosotros e a ellos, la persona si nomina per sottolineare: a mí también (19), «anche a me»; ¿y a ti? (19), «e a te?». Il pronome le va con a él, a ella e a usted: a lui, a lei, a Lei; les va con a ellos e a ellas: a loro.
+
+7. Tener que e hay que (lezioni 9, 20). Tener que con l'infinito è «dovere»: tengo que estar (9), tiene que descansar (20). Hay que, «bisogna», è una forma sola, senza soggetto: hay que descansar, «bisogna riposare».
+
+Qui si chiude la settimana: le forme di queste sei lezioni tornano in ogni lezione che segue, e ogni volta vengono un po' più facili.
+
 == 22 A1
 numeral: Lección veintidós
 numeral.pron.en: lék*cion* béïnti*doss*
+numeral.pron.it: lek*θion* beinti*dos*
 title: ¿Conoces a Pedro?
 title.en: Do you know Pedro?
+title.it: Conosci Pedro?
 
 voices: m f m f m f m f m f m
 dialogue:
 - ¿Conoces a Pedro, el nuevo del gimnasio?
   en: Do you know Pedro, the new one at the gym? (Know you to Pedro, the new of the gym?)
   pron.en: ¿co*no*céss a *pé*dro, él *noué*bo dél Him*na*ssio?
+  it: Conosci Pedro, il nuovo della palestra?
+  pron.it: ¿co*no*θes a *pe*dro, el *nue*bo del χim*na*ssio?
 - Sí, lo conozco. Es muy simpático, y habla mucho.
   en: Yes, I know him. He's very nice, and he talks a lot.
   pron.en: si, lo co*noç*co. éss moui sim*pa*tico, i *a*bla *mou*tcho.
+  it: Sì, lo conosco. È molto simpatico, e parla molto.
+  pron.it: si, lo co*noθ*co. es mui sim*pa*tico, i *a*bla *mu*cio.
 - ¿Sabes dónde vive?
   en: Do you know where he lives?
   pron.en: ¿*sa*béss *don*dé *bi*bé?
+  it: Sai dove abita?
+  pron.it: ¿*sa*bes *don*de *bi*be?
 - No lo sé. ¿Por qué quieres saberlo?
   en: I don't know. (Not it I know.) Why do you want to know?
   pron.en: no lo sé. ¿por ké *kié*réss sa*bér*lo?
+  it: Non lo so. Perché vuoi saperlo?
+  pron.it: no lo se. ¿por che *chie*res sa*ber*lo?
 - Tengo su cartera. Está en mi mesa.
   en: I've got his wallet. It's on my desk.
   pron.en: *tén*go sou car*té*ra. éss*ta* én mi *mé*ssa.
+  it: Ho il suo portafoglio. È sulla mia scrivania.
+  pron.it: *ten*go su car*te*ra. es*ta* en mi *me*ssa.
 - ¿Y no puedes llevarla al gimnasio?
   en: Can't you take it to the gym?
   pron.en: ¿i no *poué*déss yé*bar*la al Him*na*ssio?
+  it: E non puoi portarla in palestra?
+  pron.it: ¿i no *pue*des glie*bar*la al χim*na*ssio?
 - No. Hoy el gimnasio está cerrado.
   en: No. The gym is closed today.
   pron.en: no. oï él Him*na*ssio éss*ta* cé*rra*do.
+  it: No. Oggi la palestra è chiusa.
+  pron.it: no. oi el χim*na*ssio es*ta* θe*rra*do.
 - ¿Sabes su número de teléfono?
   en: Do you know his phone number?
   pron.en: ¿*sa*béss sou *nou*méro dé té*lé*fono?
+  it: Sai il suo numero di telefono?
+  pron.it: ¿*sa*bes su *nu*mero de te*le*fono?
 - No. Pero conozco a su novia.
   en: No. But I know his girlfriend. (No. But I know to his girlfriend.)
   pron.en: no. *pé*ro co*noç*co a sou *no*bia.
+  it: No. Ma conosco la sua ragazza.
+  pron.it: no. *pe*ro co*noθ*co a su *no*bia.
 - ¿Y sabes dónde vive ella?
   en: And do you know where she lives?
   pron.en: ¿i *sa*béss *don*dé *bi*bé *é*ya?
+  it: E sai dove abita lei?
+  pron.it: ¿i *sa*bes *don*de *bi*be *e*glia?
 - Sí. Con Pedro.
   en: Yes. With Pedro.
   pron.en: si. con *pé*dro.
+  it: Sì. Con Pedro.
+  pron.it: si. con *pe*dro.
 
 sounds.en:
 1. The c of conozco is the k of cat, and the z after it is the th of think: co*noç*co.
 2. Sé with its accent and se without it are said alike: the accent only tells the eye that the verb is saber.
+
+sounds.it:
+1. «Conozco»: la c davanti a o è dura, come in «casa»; la z è θ, il th di think: co*noθ*co. Non è la z di «zio» né la c di «cena».
+2. «Sé» e «se» si dicono allo stesso modo: l'accento scritto serve solo a dire che è il verbo saber.
+3. La v di novia è una b, come in vino: *no*bia.
 
 notes.en:
 1. Saber is for facts and for knowing how to do something: ¿sabes dónde vive?, "do you know where he lives?". Conocer is for people and places: conozco a Pedro, "I know Pedro".
@@ -1780,72 +2920,116 @@ notes.en:
 5. Cartera is a wallet, for money and cards. In some places a school bag is also a cartera, so take the meaning from the sentence.
 6. Su can mean his, her or your (usted). Here it is his, because the sentence is about Pedro.
 
+notes.it:
+1. Saber e conocer sono sapere e conoscere, e la divisione è la stessa: saber per i fatti e per il saper fare (¿sabes dónde vive?, sai dove abita), conocer per le persone e i luoghi (conozco a Pedro, conosco Pedro).
+2. Le due forme io irregolari sono sé e conozco. Sé porta l'accento per non confondersi con se, il pronome della lezione 18 (se lo he dado): anche in italiano sé, il pronome di «da sé», lo porta. In italiano è irregolare solo so; conosco è regolare.
+3. In spagnolo la a va davanti a una persona che è complemento oggetto: conozco a Pedro, come ¿has visto a Marta? della lezione 18. In italiano questa a non c'è: conosco Pedro, hai visto Marta. Madrid è un luogo, e allora conozco Madrid non ha la a, come in italiano. Lo qui vuol dire «lui», come nella lezione 18.
+4. Nuevo vuol dire «nuovo»: el nuevo è «il nuovo», la nueva «la nuova». Novio e novia sono il fidanzato e la fidanzata, o il ragazzo e la ragazza: sono le due parole per una coppia.
+5. Cartera è il portafoglio, per soldi e carte. In alcune zone vuol dire anche la cartella della scuola: il senso è nella frase.
+6. Su può voler dire suo, di lui, di lei o di Lei, come in italiano: qui è di Pedro, perché la frase parla di lui.
+
 ex1:
 - Conozco Madrid.
   en: I know Madrid.
+  it: Conosco Madrid.
 - No sé dónde vive.
   en: I don't know where he lives.
+  it: Non so dove abita.
 - Conozco a tu hermana.
   en: I know your sister.
+  it: Conosco tua sorella.
 - ¿Sabes qué hora es?
   en: Do you know what time it is?
+  it: Sai che ore sono?
 - Tengo su número de teléfono.
   en: I have his phone number.
+  it: Ho il suo numero di telefono.
 
 ex2:
 - ¿[Conoces] a Pedro?
   en: Do you know Pedro?
+  it: Conosci Pedro?
 - No [sé] dónde está mi cartera.
   en: I don't know where my wallet is.
+  it: Non so dove si trova il mio portafoglio.
 - Lo [conozco].
   en: I know him.
+  it: Lo conosco.
 - ¿[Sabes] dónde vive Marta?
   en: Do you know where Marta lives?
+  it: Sai dove abita Marta?
 - Conozco [a] su madre.
   en: I know his mother.
+  it: Conosco sua madre (con la «a» che lo spagnolo mette davanti a una persona).
 
 == 23 A1
 numeral: Lección veintitrés
 numeral.pron.en: lék*cion* béïnti*tréss*
+numeral.pron.it: lek*θion* beinti*tres*
 title: Las mejores naranjas
 title.en: The best oranges
+title.it: Le arance migliori
 
 voices: m f m f m f m f m f
 dialogue:
 - Buenos días. ¿A cuánto están las naranjas?
   en: Good morning. How much are the oranges? (At how much are the oranges?)
   pron.en: *boué*noss *di*ass. ¿a *couan*to éss*tan* lass na*ran*Hass?
+  it: Buongiorno. A quanto sono le arance?
+  pron.it: *bue*nos *di*as. ¿a *cuan*to es*tan* las na*ran*χas?
 - A dos euros el kilo. Son de Valencia, muy frescas.
   en: Two euros a kilo. (At two euros the kilo.) They're from Valencia, very fresh.
   pron.en: a doss *éou*ross él *ki*lo. son dé ba*lén*cia, moui *fréss*cass.
+  it: A due euro al chilo. Sono di Valencia, molto fresche.
+  pron.it: a dos *eu*ros el *chi*lo. son de ba*len*θia, mui *fres*cas.
 - ¿Y las de Murcia? Son más baratas.
   en: And the ones from Murcia? (And those of Murcia?) They're cheaper.
   pron.en: ¿i lass dé *mour*cia? son mass ba*ra*tass.
+  it: E quelle di Murcia? Sono più economiche.
+  pron.it: ¿i las de *mur*θia? son mas ba*ra*tas.
 - Sí, pero son peores. Las de Valencia son las mejores.
   en: Yes, but they're worse. The ones from Valencia are the best.
   pron.en: si, *pé*ro son pé*o*réss. lass dé ba*lén*cia son lass mé*Ho*réss.
+  it: Sì, ma sono peggiori. Quelle di Valencia sono le migliori.
+  pron.it: si, *pe*ro son pe*o*res. las de ba*len*θia son las me*χo*res.
 - ¿Mejores que las de Murcia?
   en: Better than the ones from Murcia?
   pron.en: ¿mé*Ho*réss ké lass dé *mour*cia?
+  it: Migliori di quelle di Murcia?
+  pron.it: ¿me*χo*res che las de *mur*θia?
 - Mucho mejores. Y más dulces, con mucho zumo.
   en: Much better. And sweeter, full of juice. (Much better. And sweeter, with much juice.)
   pron.en: *mou*tcho mé*Ho*réss. i mass *doul*céss, con *mou*tcho *çou*mo.
+  it: Molto migliori. E più dolci, con molto succo.
+  pron.it: *mu*cio me*χo*res. i mas *dul*θes, con *mu*cio *θu*mo.
 - Pues un kilo de las mejores.
   en: Right, a kilo of the best ones.
   pron.en: pouéss oun *ki*lo dé lass mé*Ho*réss.
+  it: Allora un chilo delle migliori.
+  pron.it: pues un *chi*lo de las me*χo*res.
 - Aquí tiene. ¿Algo más?
   en: Here you are. (Here [you] have.) Anything else?
   pron.en: a*ki* *tié*né. ¿*al*go mass?
+  it: Ecco a Lei. Altro?
+  pron.it: a*chi* *tie*ne. ¿*al*go mas?
 - Sí. ¿De dónde es usted?
   en: Yes. Where are you from?
   pron.en: si. ¿dé *don*dé éss ouss*téd*?
+  it: Sì. Di dove è Lei?
+  pron.it: si. ¿de *don*de es us*te*?
 - De Valencia.
   en: From Valencia.
   pron.en: dé ba*lén*cia.
+  it: Di Valencia.
+  pron.it: de ba*len*θia.
 
 sounds.en:
 1. The h of naranjas is the ch of Scottish loch, a rough breath at the back of the throat: lass na*ran*Hass.
 2. The r of Murcia is one quick tap, as in *mour*cia; the rr of churros in lesson 6 is rolled, and the two are never swapped.
+
+sounds.it:
+1. La j di naranjas è χ, il ch tedesco di Bach: un soffio rauco in fondo alla gola, mai la g di «gente».
+2. La r di Murcia è una sola vibrazione, come in «caro»; la rr di churros (lezione 6) è forte, come in «carro»: non vanno scambiate.
 
 notes.en:
 1. At a market stall people ask ¿a cuánto están las naranjas?, "at how much are the oranges?", with estar. A price is said as a dos euros el kilo: a, then the price, then el and the unit.
@@ -1855,75 +3039,122 @@ notes.en:
 5. Pues starts an answer and means "well then" or "right": pues un kilo, "right, a kilo".
 6. ¿De dónde es usted?: usted, as in lesson 7, because the customer does not know the stallholder.
 
+notes.it:
+1. Al banco del mercato si chiede ¿a cuánto están las naranjas?, con estar, il verbo del prezzo qui in spagnolo. In italiano c'è un solo verbo, essere: a quanto sono le arance? Il prezzo si dice a dos euros el kilo: a, il prezzo, poi el e l'unità, come «al chilo».
+2. Più davanti a un aggettivo dà «più»: más baratas, «più economiche»; más dulces, «più dolci». Que dopo vuol dire «di», come in italiano: mejores que las de Murcia, «migliori di quelle di Murcia».
+3. Come in italiano, non serve più davanti a mejor e peor, che sono già «migliore» e «peggiore». Il migliore è el mejor o la mejor, e al plurale las mejores, «le migliori»: l'articolo serve, come in italiano.
+4. Las de Valencia: naranjas non si ripete dopo las, e de dice da dove vengono, «quelle di Valencia», come in italiano. È il De Edimburgo della lezione 2.
+5. Pues apre una risposta e vuol dire «allora» o «bene»: pues un kilo, «allora un chilo».
+6. ¿De dónde es usted?: usted, come nella lezione 7, perché il cliente non conosce il venditore: si dà del Lei, come in italiano.
+
 culture.en:
 In a Spanish queue, the person who arrives asks ¿Quién es el último?, "who is last?", and stands behind that person.
+
+culture.it:
+In Spagna, in fila, chi arriva chiede ¿Quién es el último?, «chi è l'ultimo?», e si mette dietro a quella persona: in Italia si fa lo stesso.
 
 ex1:
 - Las naranjas son dulces.
   en: The oranges are sweet.
+  it: Le arance sono dolci.
 - Los huevos son más frescos.
   en: The eggs are fresher.
+  it: Le uova sono più fresche.
 - Mi móvil es mejor.
   en: My mobile is better.
+  it: Il mio cellulare è migliore.
 - Las de aquí son peores.
   en: The ones from here are worse.
+  it: Quelle di qui sono peggiori.
 - Un kilo de tomates, por favor.
   en: A kilo of tomatoes, please.
+  it: Un chilo di pomodori, per favore.
 
 ex2:
 - Las naranjas son [más] dulces que las de Murcia.
   en: The oranges are sweeter than the ones from Murcia.
+  it: Le arance sono più dolci di quelle di Murcia.
 - Los tomates de Valencia son los [mejores].
   en: The tomatoes from Valencia are the best.
+  it: I pomodori di Valencia sono i migliori.
 - ¿A cuánto están los [tomates]?
   en: How much are the tomatoes?
+  it: A quanto sono i pomodori?
 - Los huevos son más [baratos].
   en: The eggs are cheaper.
+  it: Le uova sono più economiche.
 - Son [peores] que las de Valencia.
   en: They are worse than the ones from Valencia.
+  it: Sono peggiori di quelle di Valencia.
 
 == 24 A1
 numeral: Lección veinticuatro
 numeral.pron.en: lék*cion* béïnti*coua*tro
+numeral.pron.it: lek*θion* beinti*cua*tro
 title: ¿Qué estás haciendo?
 title.en: What are you doing?
+title.it: Che cosa stai facendo?
 
 voices: m f m f m f m f m f
 dialogue:
 - ¿Diga?
   en: Hello? (Say?)
   pron.en: ¿*di*ga?
+  it: Pronto?
+  pron.it: ¿*di*ga?
 - Hola, cariño. ¿Qué estás haciendo a estas horas?
   en: Hello, darling. What are you doing at this time? (... at these hours?)
   pron.en: *o*la, ca*ri*gno. ¿ké éss*tass* a*cién*do a *éss*tass *o*rass?
+  it: Ciao, amore. Che cosa stai facendo a quest'ora?
+  pron.it: *o*la, ca*ri*gno. ¿che es*tas* a*θien*do a *es*tas *o*ras?
 - Estoy trabajando. Estoy escribiendo un informe, y es para mañana.
   en: I'm working. I'm writing a report, and it's for tomorrow.
   pron.en: éss*toï* traba*Han*do. éss*toï* ésscri*bién*do oun in*for*mé, i éss *pa*ra ma*gna*na.
+  it: Sto lavorando. Sto scrivendo un rapporto, ed è per domani.
+  pron.it: es*toi* traba*χan*do. es*toi* escri*bien*do un in*for*me, i es *pa*ra ma*gna*na.
 - ¿Y ese ruido tan fuerte?
   en: And what's that loud noise? (And that noise so strong?)
   pron.en: ¿i *é*ssé *roui*do tan *fouér*té?
+  it: E quel rumore così forte?
+  pron.it: ¿i *e*sse *rrui*do tan *fuer*te?
 - Es la radio. Están hablando de fútbol.
   en: It's the radio. They're talking about football.
   pron.en: éss la *ra*dio. éss*tan* a*blan*do dé *fout*bol.
+  it: È la radio. Stanno parlando di calcio.
+  pron.it: es la *rra*dio. es*tan* a*blan*do de *fut*bol.
 - ¿De fútbol? Parece un partido.
   en: About football? It sounds like a match. (It seems a match.)
   pron.en: ¿dé *fout*bol? pa*ré*cé oun par*ti*do.
+  it: Di calcio? Sembra una partita.
+  pron.it: ¿de *fut*bol? pa*re*θe un par*ti*do.
 - Sí, es un programa de deportes.
   en: Yes, it's a sports programme.
   pron.en: si, éss oun pro*gra*ma dé dé*por*téss.
+  it: Sì, è un programma sportivo.
+  pron.it: si, es un pro*gra*ma de de*por*tes.
 - Y ahora están gritando: ¡gol!
   en: And now they're shouting: goal!
   pron.en: i a*o*ra éss*tan* gri*tan*do: ¡gol!
+  it: E adesso stanno gridando: gol!
+  pron.it: i a*o*ra es*tan* gri*tan*do: ¡gol!
 - Es que... es un programa muy bueno.
   en: It's just that... it's a very good programme.
   pron.en: éss ké... éss oun pro*gra*ma moui *boué*no.
+  it: È che... è un programma molto bello.
+  pron.it: es che... es un pro*gra*ma mui *bue*no.
 - Cariño, mira por la ventana. Estoy en el bar de enfrente.
   en: Darling, look out of the window. (Look through the window.) I'm in the bar opposite. (I am in the bar of in-front.)
   pron.en: ca*ri*gno, *mi*ra por la bén*ta*na. éss*toï* én él bar dé én*frén*té.
+  it: Amore, guarda dalla finestra. Sono nel bar di fronte.
+  pron.it: ca*ri*gno, *mi*ra por la ben*ta*na. es*toi* en el bar de en*fren*te.
 
 sounds.en:
 1. The stress of fútbol falls on the first syllable, as the accent shows: *fout*bol.
 2. The g of gritando is the hard g of go, because it comes before r: gri*tan*do, not the H of Javier.
+
+sounds.it:
+1. Fútbol ha l'accento scritto sulla prima sillaba, *fut*bol, e la l finale si dice netta, senza una vocale dopo: fútbol, non «futbole».
+2. La g di gritando è dura, come nella g di «gatto», anche se è seguita da r: gri*tan*do, non la χ di Javier della lezione 2.
 
 notes.en:
 1. ¿Diga? is one way of answering the phone in Spain. It comes from decir, "to say", and it means nothing more than a hello.
@@ -1934,78 +3165,129 @@ notes.en:
 6. Programa is masculine, el programa, though it ends in -a, while la radio, the radio set, is feminine.
 7. Es que...: "it's just that", "the thing is", as in lesson 16. Listen for it: the speaker is about to explain something.
 
+notes.it:
+1. ¿Diga? è il modo spagnolo di rispondere al telefono, dal verbo decir, «dire». In italiano si dice pronto: è solo un saluto.
+2. Cariño, «amore» o «tesoro»: si dice a una persona cara, qui al compagno.
+3. Estar con la forma in -ando o -iendo indica ciò che succede adesso: stare con il gerundio, come in italiano: sto lavorando, estás haciendo, «stai facendo». I verbi in -ar prendono -ando (trabajando, hablando, gritando); quelli in -er e -ir prendono -iendo (escribiendo), come in italiano -endo.
+4. Per un'abitudine, come in italiano, basta il presente, come nella lezione 10: trabaja en un hospital, «lavora in un ospedale».
+5. Parecer vuol dire «sembrare», come in italiano: parece un partido, «sembra una partita».
+6. Programa è maschile, el programa, anche se finisce in -a, come il programma in italiano; la radio, l'apparecchio, è femminile, come in italiano.
+7. Es que...: «è che», come nella lezione 16. In italiano si dice lo stesso, e chi lo dice sta per spiegare qualcosa.
+
 culture.en:
 Football is followed closely in Madrid, where Real Madrid and Atlético both play, and many people listen to the matches on the radio.
+
+culture.it:
+Il calcio è seguito da vicino a Madrid, dove giocano sia il Real Madrid sia l'Atlético, e molti ascoltano le partite alla radio.
 
 aside.en:
 The notes may seem many; you need not learn them, only read them.
 
+aside.it:
+Le note sembrano tante: non serve impararle, basta leggerle.
+
 ex1:
 - Mi madre está trabajando en casa.
   en: My mother is working at home.
+  it: Mia madre sta lavorando a casa.
 - Estamos hablando de mi informe.
   en: We're talking about my report.
+  it: Stiamo parlando del mio rapporto.
 - ¿Qué está haciendo tu padre?
   en: What is your father doing?
+  it: Che cosa sta facendo tuo padre?
 - Es un partido muy bueno.
   en: It's a very good match.
+  it: È una partita molto bella.
 - Miramos por la ventana.
   en: We look out of the window.
+  it: Guardiamo dalla finestra.
 
 ex2:
 - Estoy [escribiendo] una lista.
   en: I'm writing a list.
+  it: Sto scrivendo una lista.
 - Nacho está [haciendo] la compra.
   en: Nacho is doing the shopping.
+  it: Nacho sta facendo la spesa.
 - Mis padres están [hablando] por teléfono.
   en: My parents are talking on the phone.
+  it: I miei genitori stanno parlando al telefono.
 - Ese ruido [parece] la radio.
   en: That noise sounds like the radio.
+  it: Quel rumore sembra la radio.
 - Mi casa está [enfrente] del bar.
   en: My house is opposite the bar.
+  it: La mia casa è di fronte al bar.
 
 == 25 A1
 numeral: Lección veinticinco
 numeral.pron.en: lék*cion* béïnti*cin*co
+numeral.pron.it: lek*θion* beinti*θin*co
 title: El veintinueve de febrero
 title.en: The twenty-ninth of February
+title.it: Il ventinove di febbraio
 
 voices: m f m f m f m f m f
 dialogue:
 - ¿Cuándo es tu cumpleaños?
   en: When is your birthday?
   pron.en: ¿*couan*do éss tou coumplé*a*gnoss?
+  it: Quando è il tuo compleanno?
+  pron.it: ¿*cuan*do es tu cumple*a*gnos?
 - El veintinueve de febrero.
   en: The twenty-ninth of February.
   pron.en: él béïnti*noué*bé dé fé*bré*ro.
+  it: Il ventinove di febbraio.
+  pron.it: el beinti*nue*be de fe*bre*ro.
 - ¡Qué mala suerte! Solo tienes fiesta cada cuatro años.
   en: What bad luck! You only get a party every four years. (... Only [you] have party each four years.)
   pron.en: ¡ké *ma*la *souér*té! *so*lo *tié*néss *fiéss*ta *ca*da *coua*tro *a*gnoss.
+  it: Che sfortuna! Festeggi solo ogni quattro anni.
+  pron.it: ¡che *ma*la *suer*te! *so*lo *tie*nes *fies*ta *ca*da *cua*tro *a*gnos.
 - No, no. Lo celebro el veintiocho de febrero y el uno de marzo, con mis amigos.
   en: No, no. I celebrate it on the twenty-eighth of February and on the first of March, with my friends.
   pron.en: no, no. lo cé*lé*bro él béïn*tio*tcho dé fé*bré*ro i él *ou*no dé *mar*ço, con miss a*mi*goss.
+  it: No, no. Lo festeggio il ventotto di febbraio e il primo di marzo, con i miei amici.
+  pron.it: no, no. lo θe*le*bro el bein*tio*cio de fe*bre*ro i el *u*no de *mar*θo, con mis a*mi*gos.
 - ¡Dos fiestas! ¿Y cuántos años tienes?
   en: Two parties! And how old are you? (Two parties! And how many years do [you] have?)
   pron.en: ¡doss *fiéss*tass! ¿i *couan*toss *a*gnoss *tié*néss?
+  it: Due feste! E quanti anni hai?
+  pron.it: ¡dos *fies*tas! ¿i *cuan*tos *a*gnos *tie*nes?
 - Cuarenta.
   en: Forty.
   pron.en: coua*rén*ta.
+  it: Quaranta.
+  pron.it: cua*ren*ta.
 - ¿Cuarenta?
   en: Forty?
   pron.en: ¿coua*rén*ta?
+  it: Quaranta?
+  pron.it: ¿cua*ren*ta?
 - Sí, cuarenta. ¿Qué te pasa?
   en: Yes, forty. What's the matter? (Yes, forty. What [to] you happens?)
   pron.en: si, coua*rén*ta. ¿ké té *pa*ssa?
+  it: Sì, quaranta. Che cosa ti succede?
+  pron.it: si, cua*ren*ta. ¿che te *pa*ssa?
 - Nada, que no lo parece.
   en: Nothing, it's just that you don't look it. (Nothing, that [you] don't it seem.)
   pron.en: *na*da, ké no lo pa*ré*cé.
+  it: Niente, è che non lo sembra.
+  pron.it: *na*da, che no lo pa*re*θe.
 - Bueno: cuarenta años... y diez cumpleaños.
   en: Well: forty years... and ten birthdays.
   pron.en: *boué*no: coua*rén*ta *a*gnoss... i diéç coumplé*a*gnoss.
+  it: Allora: quarant'anni... e dieci compleanni.
+  pron.it: *bue*no: cua*ren*ta *a*gnos... i dieθ cumple*a*gnos.
 
 sounds.en:
 1. The ua of cuarenta and the ue of veintinueve glide into one syllable each: coua*rén*ta and béïnti*noué*bé.
 2. The ñ of cumpleaños is the gn of onion, and the first syllable is cou, with the ou glide of soup: coumplé*a*gnoss.
+
+sounds.it:
+1. Cuarenta: la ua è una sola sillaba, come qua in «quadro»: cua*ren*ta. Veintinueve: la ue è una sola sillaba, come que in «questo», e la v si dice b: beinti*nue*be.
+2. La ñ di cumpleaños è gn, come in «bagno»: cumple*a*gnos, con la voce sulla a.
 
 notes.en:
 1. A date is el, the number, de and the month: el veintinueve de febrero, "the twenty-ninth of February". The first of the month is el uno in Spain, el uno de marzo; el primero de marzo is also heard.
@@ -2016,29 +3298,51 @@ notes.en:
 6. Solo means "only": solo tienes, "you only have". Fiesta is a party, and also a public holiday, un día de fiesta.
 7. ¡Qué mala suerte!: what bad luck! Mala is feminine because suerte is a feminine word.
 
+notes.it:
+1. Una data è el, il numero, de, il mese, come in italiano: el veintinueve de febrero, «il ventinove di febbraio». Il primo del mese in Spagna è el uno, «uno»: el uno de marzo; si sente anche el primero de marzo.
+2. I mesi si scrivono con la minuscola, febrero, marzo, come in italiano.
+3. Cumpleaños finisce in -s ma è singolare: el cumpleaños è un compleanno. Il verbo è cumplir años, «compiere anni».
+4. Cuándo e cuántos portano l'accento nella domanda. Cuántos si accorda con años: con un nome femminile diventa cuántas, come quanti e quante in italiano.
+5. Da 21 a 29 il numero è una parola sola, come in italiano: veintiuno, veintinueve. Da 30 in poi la y sta fra le parole, treinta y uno; in italiano è tutto attaccato: trentuno.
+6. Solo vuol dire «solo»: solo tienes, «hai solo». Fiesta è la festa, e anche il giorno festivo, come in italiano: un día de fiesta.
+7. ¡Qué mala suerte!: mala è femminile perché suerte è femminile, come in italiano: una brutta sfortuna.
+
 culture.en:
 In Spain friends may pull the ear of the birthday person, once for each year, and everyone sings Cumpleaños feliz.
+
+culture.it:
+In Spagna gli amici possono tirare l'orecchio alla persona che compie gli anni, una volta per ogni anno, e tutti cantano Cumpleaños feliz, come in Italia si canta «Tanti auguri a te».
 
 ex1:
 - Mi cumpleaños es en marzo.
   en: My birthday is in March.
+  it: Il mio compleanno è a marzo.
 - Tengo treinta años.
   en: I am thirty.
+  it: Ho trent'anni.
 - Es el uno de marzo.
   en: It's the first of March.
+  it: È il primo di marzo.
 - ¿Cuándo es la fiesta?
   en: When is the party?
+  it: Quando è la festa?
 - Celebro mi cumpleaños en casa.
   en: I celebrate my birthday at home.
+  it: Festeggio il mio compleanno a casa.
 
 ex2:
 - Mi cumpleaños es el veintiocho de [febrero].
   en: My birthday is on the twenty-eighth of February.
+  it: Il mio compleanno è il ventotto di febbraio.
 - ¿[Cuándo] es tu fiesta?
   en: When is your party?
+  it: Quando è la tua festa?
 - Solo tengo [cuatro] años.
   en: I'm only four.
+  it: Ho solo quattro anni.
 - ¿[Cuántos] años tiene tu hermana?
   en: How old is your sister?
+  it: Quanti anni ha tua sorella?
 - Es mala [suerte].
   en: That's bad luck.
+  it: È una brutta sfortuna.

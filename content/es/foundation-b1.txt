@@ -1,55 +1,82 @@
 course: es
 stage: foundation
-bases: en
+bases: en it
 
 == 51 B1
 numeral: Lección cincuenta y una
 numeral.pron.en: lék*cion* cin*couén*ta i *ou*na
+numeral.pron.it: lek*θion* θin*cuen*ta i *u*na
 title: Ojalá les toque
 title.en: Let's hope they win
+title.it: Speriamo che gli tocchi
 
 voices: m f m f m f m f m f m f m f m
 dialogue:
 - Perdone, ¿es esta la cola de la lotería?
   en: Excuse me, is this the queue for the lottery?
   pron.en: … loté*ri*a
+  it: Scusi, è questa la fila della lotteria?
+  pron.it: … lote*ri*a
 - Sí. ¿Cuánto tiempo lleva en la cola?
   en: Yes. How long have you been in the queue? (How much time do you carry in the queue?)
+  it: Sì. Da quanto tempo è in fila?
 - Dos horas. Y todavía hay muchas personas delante de nosotros.
   en: Two hours. And there are still many people in front of us.
+  it: Due ore. E ci sono ancora molte persone davanti a noi.
 - Qué paciencia tiene. Pasar dos horas aquí no es fácil.
   en: You have a lot of patience. (What patience you have.) Spending two hours here isn't easy.
   pron.en: … pa*cién*cia …
+  it: Che pazienza ha. Passare due ore qui non è facile.
+  pron.it: … pa*θien*θia …
 - Ya lo sé. Pero es Navidad y todos quieren uno.
   en: I know. But it's Christmas and everybody wants one.
   pron.en: … nabi*dad* … *kié*rén …
+  it: Lo so già. Ma è Natale e tutti ne vogliono uno.
+  pron.it: … nabi*da* … *chie*ren …
 - ¿Y para cuántos décimos?
   en: And how many décimos are you buying? (And for how many décimos?)
   pron.en: … *dé*cimoss
+  it: E per quanti décimos?
+  pron.it: … *de*θimos
 - Veinte. Para todos mis compañeros de la oficina.
   en: Twenty. For all my colleagues at the office.
   pron.en: … compa*gné*ross …
+  it: Venti. Per tutti i miei colleghi dell'ufficio.
+  pron.it: … compa*gne*ros …
 - ¡Ojalá les toque a todos!
   en: I hope they all win! (I hope it falls to all of them!)
   pron.en: oHa*la* léss *to*ké …
+  it: Speriamo che tocchi a tutti!
+  pron.it: oχa*la* les *to*che …
 - Ojalá.
   en: I hope so.
+  it: Speriamo.
 - ¿Y usted no juega? Todo el mundo juega, ¿no cree?
   en: And don't you play? Everybody plays, don't you think? (All the world plays…)
   pron.en: … *Houé*ga … *cré*é
+  it: E Lei non gioca? Giocano tutti, non crede?
+  pron.it: … *χue*ga … *cre*e
 - Yo nunca juego. Es más seguro no jugar, y mi esposa está de acuerdo.
   en: I never play. It's safer not to play (It's more safe not to play), and my wife agrees. (…is of agreement.)
   pron.en: … *Houé*go … Hou*gar* … a*couér*do
+  it: Io non gioco mai. È più sicuro non giocare, e mia moglie è d'accordo.
+  pron.it: … *χue*go … χu*gar* … a*cuer*do
 - ¿Y entonces?
   en: So?
+  it: E allora?
 - Si les toca a todos y a mí no, ¿qué hago? ¿Voy a trabajar solo?
   en: If they all win and I don't (If it falls to all of them and not to me), what do I do? Am I going to work on my own?
   pron.en: … *to*ca … *a*go …
+  it: Se tocca a tutti e a me no, che cosa faccio? Lavorerò da solo?
+  pron.it: … *to*ca … *a*go …
 - ¿Y qué va a hacer?
   en: And what are you going to do?
+  it: E che cosa farà?
 - Pues compro uno más. Para mí.
   en: Well, I'll buy one more. For myself.
   pron.en: … *com*pro …
+  it: Beh, ne compro uno in più. Per me.
+  pron.it: … *com*pro …
 
 notes.en:
 1. Ojalá means "I hope", and it is followed by the subjunctive: ¡Ojalá les toque! is "I hope it falls to them", which in English is "I hope they win".
@@ -59,74 +86,119 @@ notes.en:
 5. ¿Voy a trabajar solo? uses ir a with the infinitive, as in lesson 11, and it asks "am I going to work on my own?".
 6. Para mí, "for me", has an accent on the í, so that it is not mistaken for mi, "my".
 
+notes.it:
+1. Ojalá vuol dire «speriamo» e vuole il congiuntivo: ¡Ojalá les toque! è «speriamo che tocchi a loro». In italiano è lo stesso dopo «speriamo che».
+2. Il congiuntivo presente ha desinenze sue. I verbi in -ar prendono -e alla terza persona (toque da tocar, hable da hablar), quelli in -er e -ir prendono -a (coma da comer, viva da vivir). In italiano il congiuntivo esiste, ma le desinenze cambiano: parli per -are, creda e senta per -ere e -ire. Per ora basta la terza persona.
+3. Tocar, detto di un premio, vuol dire che il premio capita a qualcuno. Les toque è il congiuntivo dopo ojalá, perché il desiderio riguarda loro. In italiano l'uso è lo stesso: «gli tocca il premio».
+4. Si les toca a todos y a mí no è un'ipotesi reale, quindi lo spagnolo usa il presente, toca, con si, non il congiuntivo. Il congiuntivo serve per i desideri, i dubbi e ciò che si vuole, come quiero que, visto nella lezione 50. In italiano è lo stesso: se tocca, il presente dopo se.
+5. ¿Voy a trabajar solo? usa ir a con l'infinito, come nella lezione 11, e vuol dire «lavorerò da solo?». Non è il movimento dell'«andare a» italiano: è il futuro vicino, e in italiano si dice con il futuro semplice.
+6. Para mí ha l'accento sulla í, perché non si confonda con mi, «mio». L'italiano non ha questo problema: per me e mio sono parole diverse, e nessuna delle due porta accento.
+7. Todavía vuol dire «ancora», non «tuttavia», che in spagnolo è sin embargo. Oficina è l'«ufficio», non l'officina, cioè il posto dove si riparano le auto.
+
 culture.en:
 El Gordo is the Christmas lottery, drawn on 22 December, when the children of the San Ildefonso school sing the numbers. Each whole ticket is divided into ten décimos.
+
+culture.it:
+El Gordo è la lotteria di Natale, estratta il 22 dicembre, quando i bambini della scuola di San Ildefonso cantano i numeri. Ogni biglietto intero è diviso in dieci décimos, le sue frazioni.
 
 ex1:
 - ¡Ojalá te toque!
   en: I hope you win!
+  it: Speriamo che ti tocchi!
 - ¡Ojalá hable inglés!
   en: I hope he speaks English!
+  it: Speriamo che parli inglese!
 - Quiero que empiece hoy.
   en: I want him to start today.
+  it: Voglio che cominci oggi.
 - Mi esposa nunca juega.
   en: My wife never plays.
+  it: Mia moglie non gioca mai.
 - Pues yo no juego.
   en: Well, I don't play.
+  it: Beh, io non gioco.
 
 ex2:
 - ¡Ojalá [hable] inglés!
   en: I hope he speaks English!
+  it: Speriamo che parli inglese!
 - Quiero que [empiece] mañana.
   en: I want him to start tomorrow.
+  it: Voglio che cominci domani.
 - ¡Ojalá le [toque] a mi esposa!
   en: I hope my wife wins!
+  it: Speriamo che tocchi a mia moglie!
 - Si les [toca] a mis compañeros, no trabajo.
   en: If my colleagues win, I don't work.
+  it: Se tocca ai miei colleghi, non lavoro.
 - Es para [mí], no para él.
   en: It's for me, not for him.
+  it: È per me, non per lui.
 
 == 52 B1
 numeral: Lección cincuenta y dos
 numeral.pron.en: lék*cion* cin*couén*ta i doss
+numeral.pron.it: lek*θion* θin*cuen*ta i dos
 title: Cuando seas mayor
 title.en: When you're older
+title.it: Quando sarai grande
 
 voices: m f m f m f m f m f m f
 dialogue:
 - Escúchame un momento. Ahorra la mitad de tu paga, que es un buen consejo.
   en: Listen to me for a moment. Save half of your pocket money (Save the half of your pay), which is good advice.
   pron.en: éss*cou*tchamé … a*o*rra … mi*tad* … *pa*ga … bouén con*ssé*Ho
+  it: Ascoltami un momento. Risparmia la metà della tua paghetta, che è un buon consiglio.
+  pron.it: es*cu*ciame … a*o*rra … mi*ta* … *pa*ga … buen con*se*χo
 - ¿Para qué? ¿La mitad de todo?
   en: What for? Half of everything?
+  it: Per che cosa? La metà di tutto?
 - Para que tengas algo cuando seas mayor. Ahora no lo ves, pero lo verás. Lo digo con mucho amor.
   en: So that you have something when you're older (For that you have something when you're older). You can't see it now, but you will. I say it with a lot of love.
   pron.en: … *tén*gass … *sé*ass … béss … *di*go …
+  it: Perché tu abbia qualcosa quando sarai grande. Adesso non lo vedi, ma lo vedrai. Lo dico con tanto amore.
+  pron.it: … *ten*gas … *se*as … bes … *di*go …
 - Pues yo no lo entiendo, y no me importa. Quiero gastar mi paga ahora, con mis amigos.
   en: Well, I don't get it, and I don't care. I want to spend my pocket money now, with my friends.
   pron.en: … im*por*ta … gass*tar* …
+  it: Beh, io non lo capisco, e non mi importa. Voglio spendere la mia paghetta adesso, con i miei amici.
+  pron.it: … im*por*ta … gas*tar* …
 - Cuando seas mayor, lo entenderás.
   en: You'll understand it when you're older.
   pron.en: … énténdé*rass*
+  it: Quando sarai grande, lo capirai.
+  pron.it: … entende*ras*
 - ¿El qué?
   en: What, exactly?
+  it: Che cosa, esattamente?
 - Que te digo esto para que aprendas.
   en: That I'm telling you this so that you learn. (That I tell you this for you to learn.)
   pron.en: … a*prén*dass
+  it: Ti dico questo perché tu impari.
+  pron.it: … a*pren*das
 - ¿Y qué tengo que aprender? ¿Que el dinero es importante?
   en: And what am I supposed to learn? That money is important? (And what have I that to learn?)
   pron.en: … aprén*dér* … impor*tan*té
+  it: E che cosa devo imparare? Che i soldi sono importanti?
+  pron.it: … apren*der* … impor*tan*te
 - A no gastar la paga en un día. Es un error muy caro.
   en: Not to spend the pocket money in one day. It's a very costly mistake. (…a very dear mistake.)
   pron.en: … é*rror* …
+  it: A non spendere la paghetta in un giorno. È un errore molto caro.
+  pron.it: … e*rror* …
 - Vale, papá. Pero déjame, ahora no puedo pensar en eso.
   en: Okay, Dad. But leave me alone, I can't think about that now.
   pron.en: … pa*pa* … *dé*Hamé … pén*ssar* …
+  it: Va bene, papà. Ma lasciami stare, adesso non riesco a pensarci.
+  pron.it: … pa*pa* … *de*χame … pen*sar* …
 - Y ahora, ¿cómo pongo el móvil en silencio?
   en: And now, how do I put the mobile on silent? (And now, how do I put the mobile in silence?)
   pron.en: … si*lén*cio
+  it: E adesso, come metto il cellulare in silenzioso?
+  pron.it: … si*len*θio
 - Cuando seas joven, lo entenderás.
   en: You'll understand it when you're young.
+  it: Quando sarai giovane, lo capirai.
 
 notes.en:
 1. Cuando seas mayor is a time still to come, so Spanish uses the subjunctive after cuando. A habit takes the present, as in cuando llego a casa, ceno ("when I get home, I have dinner"), where nothing is still to come.
@@ -136,71 +208,113 @@ notes.en:
 5. A no gastar la paga: aprender takes a before an infinitive (aprender a ahorrar); with no in front it is "not to spend".
 6. Joven, "young", is the opposite of mayor, and it takes the same seas, because it follows the same cuando.
 
+notes.it:
+1. Cuando seas mayor è un tempo ancora da venire, quindi lo spagnolo usa il congiuntivo dopo cuando. In italiano si dice «quando sarai grande», con il futuro, ma lo spagnolo non lo mette dopo cuando. Un'abitudine prende il presente, come in cuando llego a casa, ceno («quando arrivo a casa, ceno»), dove non c'è nulla ancora da venire.
+2. Para que tengas algo: para que, «perché», vuole il congiuntivo. Tengas è la forma tú di tener al congiuntivo, irregolare, con la stessa radice di tenga; seas, la forma tú di ser, segue lo stesso modello con sea. In italiano è perché tu abbia, perché tu sia.
+3. Lo entenderás è il futuro di entender, «capirai», con lo davanti. La desinenza -ás è quella della lezione 43. In italiano è lo stesso: lo capirai.
+4. ¿El qué?: «cosa, esattamente?», un modo colloquiale per chiedere che cosa si intende. La risposta comincia con que: in italiano sarebbe «il fatto che ti dico questo».
+5. A no gastar la paga: aprender prende a davanti all'infinito (aprender a ahorrar), come imparare a risparmiare; con no davanti vuol dire «non spendere».
+6. Joven, «giovane», è il contrario di mayor, e prende lo stesso seas perché segue lo stesso cuando: cuando seas joven.
+7. Móvil è il cellulare. Il mobile italiano, in spagnolo, è el mueble: móvil non è mai l'arredo.
+
 ex1:
 - Escúchame, papá.
   en: Listen to me, Dad.
+  it: Ascoltami, papà.
 - Vale, ahorro la mitad.
   en: Okay, I'll save half.
+  it: Va bene, risparmio la metà.
 - Pues mi paga es pequeña.
   en: Well, my pocket money is small.
+  it: Beh, la mia paghetta è piccola.
 - Para que aprendas, ahorra.
   en: So that you learn, save.
+  it: Perché tu impari, risparmia.
 - ¿Para qué necesito dinero?
   en: What do I need money for?
+  it: Per che cosa mi servono i soldi?
 
 ex2:
 - Cuando [seas] mayor, ahorrarás más.
   en: When you're older, you'll save more.
+  it: Quando sarai grande, risparmierai di più.
 - Te digo esto para que [tengas] dinero.
   en: I'm telling you this so that you have money.
+  it: Ti dico questo perché tu abbia soldi.
 - Para que [aprendas], escúchame.
   en: So that you learn, listen to me.
+  it: Perché tu impari, ascoltami.
 - Gasto la [mitad] de mi paga.
   en: I spend half of my pocket money.
+  it: Spendo la metà della mia paghetta.
 - No tengo que [aprender] nada.
   en: I don't have to learn anything.
+  it: Non devo imparare niente.
 
 == 53 B1
 numeral: Lección cincuenta y tres
 numeral.pron.en: lék*cion* cin*couén*ta i tréss
+numeral.pron.it: lek*θion* θin*cuen*ta i tres
 title: El tren ya había salido
 title.en: The train had already left
+title.it: Il treno era già partito
 
 voices: m f m f m f m f m f m f
 dialogue:
 - ¿Qué tal el viaje?
   en: How was the journey? (What such the journey?)
+  it: Com'è andato il viaggio?
 - Horrible. Llegué al andén y el tren ya había salido, y era la única opción que tenía.
   en: Horrible. I got to the platform and the train had already left, and it was my only option.
   pron.en: … an*dén* … sa*li*do … *ou*nica op*cion* …
+  it: Orribile. Sono arrivata al binario e il treno era già partito, ed era l'unica possibilità che avevo.
+  pron.it: … an*den* … sa*li*do … *u*nica op*θion* …
 - ¿Y qué hiciste?
   en: And what did you do? (And what did you make?)
+  it: E che cosa hai fatto?
 - Llamé al hotel, pero ya habían dado mi habitación a otra persona.
   en: I phoned the hotel, but they had already given my room to someone else.
   pron.en: ya*mé* … a*bi*an … abita*cion* …
+  it: Ho chiamato l'hotel, ma avevano già dato la mia camera a un'altra persona.
+  pron.it: glia*me* … a*bi*an … abita*θion* …
 - ¡Qué faena! ¿Y dónde dormiste?
   en: What a nuisance! (What a task!) And where did you sleep?
   pron.en: … fa*é*na … dor*miss*té
+  it: Che seccatura! E dove hai dormito?
+  pron.it: … fa*e*na … dor*mis*te
 - En un banco de la estación. Hasta las cinco. Dormí medio sentada, y tuve frío incluso con el abrigo.
   en: On a bench in the station. Until five. I slept half sitting up, and I was cold even with my coat on. (I had cold even with the coat.)
   pron.en: … *ban*co … dor*mi* *mé*dio sén*ta*da … in*clou*sso … a*bri*go
+  it: In una panchina della stazione. Fino alle cinque. Ho dormito mezza seduta, e avevo freddo anche con il cappotto.
+  pron.it: … *ban*co … dor*mi* *me*dio sen*ta*da … in*clu*sso … a*bri*go
 - ¿Y llegaste a casa?
   en: And did you get home?
+  it: E sei arrivata a casa?
 - Por fin, a las nueve de la noche, cuando ya estaba muy cansada y tenía mucha hambre.
   en: At last (For the end), at nine in the evening, when I was already very tired and very hungry (I had a lot of hunger).
   pron.en: … *am*bré
+  it: Finalmente, alle nove di sera, quando ero già molto stanca e avevo molta fame.
+  pron.it: … *am*bre
 - ¿Y tu marido te esperaba?
   en: And was your husband waiting for you?
   pron.en: … ma*ri*do …
+  it: E tuo marito ti aspettava?
+  pron.it: … ma*ri*do …
 - Eso creía yo.
   en: That's what I thought. (That is what I believed.)
   pron.en: … cré*i*a …
+  it: Così credevo io.
+  pron.it: … cre*i*a …
 - ¿Y qué pasó cuando entraste?
   en: And what happened when you got in?
   pron.en: … én*trass*té
+  it: E che cosa è successo quando sei entrata?
+  pron.it: … en*tras*te
 - Cuando llegué, mi marido ya se había comido mi cena.
   en: When I arrived, my husband had already eaten my dinner. (…had himself already eaten up my dinner.)
   pron.en: … co*mi*do … *cé*na
+  it: Quando sono arrivata, mio marito si era già mangiato la mia cena.
+  pron.it: … co*mi*do … *θe*na
 
 notes.en:
 1. El tren ya había salido is the pluperfect, "the train had already left": había, the imperfect of haber, followed by the past participle salido. It is used for an event that came before another past event.
@@ -210,75 +324,122 @@ notes.en:
 5. Esperaba is the imperfect, "was waiting", which sets the scene. We met it in lesson 36, where the preterite was used for what happened.
 6. Se había comido: comerse is "to eat up", with the pronoun se attached to comer. The se goes before había, never between había and comido.
 
+notes.it:
+1. El tren ya había salido è il trapassato prossimo, «il treno era già partito»: había, l'imperfetto di haber, più il participio salido. Si usa per un fatto avvenuto prima di un altro fatto passato. Lo spagnolo ha sempre haber; l'italiano usa essere con i verbi come partire.
+2. Ya va prima di había, come in ya había salido e ya se había comido. In italiano già va dopo l'ausiliare: era già partito, si era già mangiato. È una differenza di posto.
+3. Dado, il participio di dar, resta uguale dopo había e habían, qualunque sia il nome, perché il participio che segue haber non cambia. In italiano partito concorda con il soggetto (partita, uscita), ma con avere il participio non concorda: ho dato, hanno dato.
+4. ¡Qué faena! Faena vuol dire lavoro o fatica, e a Madrid si usa come esclamazione per «che seccatura!».
+5. Esperaba è l'imperfetto, «aspettavo», che descrive la scena. Lo abbiamo incontrato nella lezione 36, dove il pretérito indefinido (il passato remoto) serviva per ciò che è accaduto.
+6. Se había comido: comerse è «mangiarsi», con il pronome se attaccato a comer. Il se va davanti a había, mai tra había e comido. In italiano è lo stesso: si era già mangiato.
+7. Habitación è la camera dell'hotel, non l'abitazione: in italiano abitazione è la casa, la dimora.
+8. Banco è la panchina. In italiano banco vuol dire bancone o banco di scuola, non panchina.
+
 culture.en:
 Renfe runs most of Spain's trains, and the Cercanías are the commuter trains around the big cities, Madrid among them.
+
+culture.it:
+Renfe gestisce la maggior parte dei treni della Spagna, e i Cercanías sono i treni dei pendolari intorno alle grandi città, Madrid compresa.
 
 ex1:
 - Cuando llegué a casa, ya habían comido.
   en: When I got home, they had already eaten.
+  it: Quando sono arrivato a casa, avevano già mangiato.
 - Yo ya había comido.
   en: I had already eaten.
+  it: Io avevo già mangiato.
 - Yo esperaba en el andén.
   en: I was waiting on the platform.
+  it: Io aspettavo sul binario.
 - Ya se había comido todo.
   en: He had already eaten it all.
+  it: Lui si era già mangiato tutto.
 - Ya habían llamado al hotel.
   en: They had already phoned the hotel.
+  it: Avevano già chiamato l'hotel.
 
 ex2:
 - Cuando [llegué], el tren ya había salido.
   en: When I arrived, the train had already left.
+  it: Quando sono arrivata, il treno era già partito.
 - Mi madre ya [se] había comido todo.
   en: My mother had already eaten it all.
+  it: Mia madre si era già mangiata tutto.
 - Llamé a mi madre, pero ya [había] salido.
   en: I phoned my mother, but she had already gone out.
+  it: Ho chiamato mia madre, ma era già uscita.
 - Yo [esperaba] en la estación.
   en: I was waiting at the station.
+  it: Io aspettavo in stazione.
 - Ya [habían] comido.
   en: They had already eaten.
+  it: Avevano già mangiato.
 
 == 54 B1
 numeral: Lección cincuenta y cuatro
 numeral.pron.en: lék*cion* cin*couén*ta i *coua*tro
+numeral.pron.it: lek*θion* θin*cuen*ta i *cua*tro
 title: No creo que ganen
 title.en: I don't think they'll win
+title.it: Non credo che vincano
 
 voices: m f m f m f m f m f m f
 dialogue:
 - Creo que ganará el Atleti.
   en: I think Atleti will win.
   pron.en: *cré*o … gana*ra* … at*lé*ti
+  it: Credo che vincerà l'Atleti.
+  pron.it: *cre*o … gana*ra* … at*le*ti
 - Pues yo no creo que gane. Ya perdió el primer partido.
   en: Well, I don't think they'll win. They already lost their first match.
   pron.en: … *ga*né … pér*dio* … pri*mér* …
+  it: Beh, io non credo che vinca. Ha già perso la prima partita.
+  pron.it: … *ga*ne … per*dio* … pri*mer* …
 - Es posible que llueva y el campo esté mal. Eso puede dar problemas.
   en: It may rain, and the pitch may be bad. (It is possible that it rains and the pitch is bad.) That could cause problems. (That can give problems.)
   pron.en: … po*ssi*blé … *youé*ba … *cam*po éss*té* … dar pro*blé*mass
+  it: È possibile che piova e che il campo sia in cattive condizioni. Questo può dare problemi.
+  pron.it: … po*ssi*ble … *gliue*ba … *cam*po es*te* … dar pro*ble*mas
 - Puede que llueva, pero el Madrid va a ganar.
   en: It may rain, but Madrid are going to win. (It can be that it rains…)
   pron.en: … ga*nar*
+  it: Può darsi che piova, ma il Madrid vincerà.
+  pron.it: … ga*nar*
 - Quizás. ¿Apostamos una cena? ¿Trato hecho?
   en: Maybe. Shall we bet a dinner? Deal? (Deal done?)
   pron.en: ki*çass* aposs*ta*moss … *tra*to *é*tcho
+  it: Forse. Scommettiamo una cena? Affare fatto?
+  pron.it: chi*θas* apos*ta*mos … *tra*to *e*cio
 - Vale. Si gana el Madrid, me invitas tú, y yo elijo el sitio.
   en: Okay. If Madrid win, you're buying me dinner. (You invite me.) And I choose the place.
   pron.en: … *ga*na … in*bi*tass … é*li*Ho … *si*tio
+  it: Va bene. Se vince il Madrid, mi inviti tu, e io scelgo il posto.
+  pron.it: … *ga*na … in*bi*tas … e*li*χo … *si*tio
 - Y si gana el Atleti, me invitas tú a mí.
   en: And if Atleti win, you buy me dinner. (You invite me.)
+  it: E se vince l'Atleti, mi inviti tu.
 - ¿Y si empatan?
   en: And if they draw?
   pron.en: … ém*pa*tan
+  it: E se pareggiano?
+  pron.it: … em*pa*tan
 - No creo que empaten. Siempre gana alguien.
   en: I don't think they'll draw. (I don't believe that they draw.) Somebody always wins.
   pron.en: … ém*pa*tén …
+  it: Non credo che pareggino. Vince sempre qualcuno.
+  pron.it: … em*pa*ten …
 - ¡Uno a uno! Empate.
   en: One-all! A draw.
   pron.en: … ém*pa*té
+  it: Uno a uno! Pareggio.
+  pron.it: … em*pa*te
 - Pues pagas tú, que dijiste que ganaba el Madrid.
   en: Then you pay, since you said Madrid would win.
   pron.en: … *pa*gass … ga*na*ba …
+  it: Allora paghi tu, che hai detto che vinceva il Madrid.
+  pron.it: … *pa*gas … ga*na*ba …
 - No, paga tú, que dijiste que ganaba el Atleti.
   en: No, you pay, since you said Atleti would win.
+  it: No, paghi tu, che hai detto che vinceva l'Atleti.
 
 notes.en:
 1. Creo que ganará el Atleti: creo que is followed by the indicative, the normal form after "I think", and ganará is the future from lesson 43.
@@ -288,79 +449,127 @@ notes.en:
 5. Quizás means "maybe". It can stand alone, as here, or come before a verb in the subjunctive, as in quizás ganen.
 6. Dijiste que ganaba el Madrid reports what was said earlier, with the imperfect ganaba, which we met in lesson 36.
 
+notes.it:
+1. Creo que ganará el Atleti: dopo creo que lo spagnolo usa l'indicativo, il modo normale dopo «credo», e ganará è il futuro della lezione 43. In italiano è lo stesso: credo che vincerà. L'Atleti è il nome familiare dell'Atlético de Madrid.
+2. No creo que gane: dopo no creo que lo spagnolo usa il congiuntivo, gane, come in italiano: non credo che vinca. Gane è il congiuntivo di ganar, con la stessa -e della lezione 51.
+3. Es posible que e puede que vogliono il congiuntivo, llueva, perché la pioggia non è ancora sicura. In italiano è lo stesso: è possibile che piova, può darsi che piova. Llueva è il congiuntivo di llover e ha lo stesso cambio di radice di llueve, «piove».
+4. Empatar vuol dire «pareggiare», detto di una partita; il nome è empate, il pareggio stesso. In italiano pareggio è la stessa idea.
+5. Quizás vuol dire «forse». Sta da solo, come qui, oppure davanti a un verbo al congiuntivo, come in quizás ganen. In italiano forse fa lo stesso: forse piova.
+6. Dijiste que ganaba el Madrid riporta ciò che è stato detto prima, con l'imperfetto ganaba, già visto nella lezione 36. In italiano è lo stesso: hai detto che vinceva il Madrid.
+7. Partido qui è la partita. Attenzione: in spagnolo partido vuol dire anche il partito politico, mentre in italiano partito è il partito politico o il participio di «partire».
+
 culture.en:
 The Madrid derby is the match between Real Madrid and Atlético de Madrid, the two big clubs of the city.
+
+culture.it:
+Il derby di Madrid è la partita tra il Real Madrid e l'Atlético de Madrid, i due grandi club della città.
 
 ex1:
 - Creo que llueve.
   en: I think it's raining.
+  it: Credo che piova.
 - No creo que llueva.
   en: I don't think it'll rain.
+  it: Non credo che piova.
 - Puede que empaten.
   en: They may draw.
+  it: Può darsi che pareggino.
 - Quizás llueva.
   en: Perhaps it will rain.
+  it: Forse piova.
 - Apostamos un café.
   en: We're betting a coffee.
+  it: Scommettiamo un caffè.
 
 ex2:
 - Creo que [ganará] el Madrid.
   en: I think Madrid will win.
+  it: Credo che vincerà il Madrid.
 - No creo que [pierda] el Madrid.
   en: I don't think Madrid will lose.
+  it: Non credo che perda il Madrid.
 - Es posible que [gane] el Atleti.
   en: It's possible that Atleti will win.
+  it: È possibile che vinca l'Atleti.
 - Puede que [llueva] mañana.
   en: It may rain tomorrow.
+  it: Può darsi che piova domani.
 - El partido es un [empate].
   en: The match is a draw.
+  it: La partita è un pareggio.
 
 == 55 B1
 numeral: Lección cincuenta y cinco
 numeral.pron.en: lék*cion* cin*couén*ta i *cin*co
+numeral.pron.it: lek*θion* θin*cuen*ta i *θin*co
 title: Es importante que descanses
 title.en: It's important you rest
+title.it: È importante che tu riposi
 
-voices: m f m f m f m f m f m f m f
+voices: f m f m f m f m f m f m f m
 dialogue:
 - ¿Qué tengo que hacer esta noche?
   en: What do I have to do tonight?
+  it: Che cosa devo fare stasera?
 - Como entrenador te digo que es importante que descanses. El cuerpo necesita dormir.
   en: As your coach, I'm telling you it's important that you rest (As coach, I tell you). Your body needs sleep.
   pron.en: … éntréna*dor* … déss*can*sséss … *couér*po …
+  it: Come allenatore ti dico che è importante che tu riposi. Il corpo ha bisogno di dormire.
+  pron.it: … entrena*dor* … des*can*ses … *cuer*po …
 - ¿Y cenar?
   en: And dinner?
+  it: E la cena?
 - Es mejor que comas pasta y verdura.
   en: It's better that you eat pasta and vegetables.
   pron.en: … *co*mass *pass*ta … bér*dou*ra
+  it: È meglio che tu mangi pasta e verdura.
+  pron.it: … *co*mas *pas*ta … ber*du*ra
 - ¿Y un postre? Algo dulce, por lo menos.
   en: And dessert? Something sweet, at least.
   pron.en: … *poss*tré … *doul*cé …
+  it: E un dolce? Qualcosa di dolce, almeno.
+  pron.it: … *pos*tre … *dul*θe …
 - Nada de dulces. Tienes que cuidar el cuerpo.
   en: No sweets. (Nothing of sweets.) You have to look after your body. (You have to take care of the body.)
   pron.en: … coui*dar* …
+  it: Niente dolci. Devi prenderti cura del corpo.
+  pron.it: … cui*dar* …
 - ¿Y puedo salir un rato?
   en: And can I go out for a while?
   pron.en: … *ra*to
+  it: E posso uscire un po'?
+  pron.it: … *rra*to
 - No, no salgas. Mañana tienes que estar bien, y lo sabes.
   en: No, don't go out. You need to be on form tomorrow, and you know it. (Tomorrow you have to be well.)
   pron.en: … *sal*gass …
+  it: No, non uscire. Domani devi stare bene, e lo sai.
+  pron.it: … *sal*gas …
 - ¿Ni a tomar algo?
   en: Not even for a drink? (Not even to take something?)
+  it: Nemmeno per bere qualcosa?
 - Ni a tomar algo. Hace falta que duermas lo suficiente, de verdad.
   en: Not even for a drink. You need to get enough sleep, really. (You need that you sleep enough.)
   pron.en: … *fal*ta … *douér*mass … soufi*cién*té …
+  it: Nemmeno per bere qualcosa. Bisogna che tu dorma abbastanza, davvero.
+  pron.it: … *fal*ta … *duer*mas … sufi*θien*te …
 - ¿Y tú? ¿Qué haces esta noche?
   en: And you? What are you doing tonight?
+  it: E tu? Che cosa fai stasera?
 - Pues voy a un concierto con unos amigos, que empieza muy tarde.
   en: Well, I'm going to a concert with some friends, which starts very late. (Well, I go to a concert.)
   pron.en: … con*ciér*to …
+  it: Beh, vado a un concerto con alcuni amici, che comincia molto tardi.
+  pron.it: … con*θier*to …
 - ¿Y no tienes que descansar, después de tanto trabajo?
   en: And don't you have to rest, after so much work?
   pron.en: … *tan*to …
+  it: E non devi riposare, dopo tanto lavoro?
+  pron.it: … *tan*to …
 - Yo no corro mañana.
   en: I'm not running tomorrow. (I don't run tomorrow.)
   pron.en: … *co*rro …
+  it: Domani io non corro.
+  pron.it: … *co*rro …
 
 notes.en:
 1. Es importante que descanses: after es importante que, Spanish uses the subjunctive. For tú, -ar verbs take -es, so descansar gives descanses, and the -e of the third person from lesson 51 becomes -es with tú.
@@ -370,83 +579,120 @@ notes.en:
 5. Hace falta que duermas: hace falta, "it is needed", takes que and the subjunctive. Dormir changes its o to ue, as in duermes, so the subjunctive is duermas.
 6. Yo no corro mañana is in the present indicative, because it states a plan, not a wish or an obligation. Corro is the first person of correr, "to run".
 
+notes.it:
+1. Es importante que descanses: dopo es importante que lo spagnolo usa il congiuntivo, come in italiano: è importante che tu riposi. Per tú, i verbi in -ar prendono -es, quindi descansar dà descanses; la -e della terza persona della lezione 51 diventa -es con tú, mentre in italiano è -i.
+2. Es mejor que comas: per tú, i verbi in -er prendono -as, quindi comer dà comas. Lo schema è quello della lezione 51, con la desinenza di tú. In italiano è lo stesso modo: è meglio che tu mangi.
+3. No salgas è il comando negativo, «non uscire». Con no davanti lo spagnolo usa il congiuntivo, salgas, la forma appena vista. In italiano il comando negativo di tu è l'infinito: non uscire, non parlare.
+4. Ni a tomar algo: ni vuol dire «nemmeno», come abbiamo visto nella lezione 50, e sta all'inizio della frase. In italiano nemmeno fa lo stesso: nemmeno per bere qualcosa.
+5. Hace falta que duermas: hace falta vuol dire «bisogna» e vuole che più il congiuntivo. Dormir cambia la o in ue, come in duermes, quindi il congiuntivo è duermas. In italiano la radice non cambia: bisogna che tu dorma.
+6. Yo no corro mañana è al presente indicativo, perché dice un piano, non un desiderio né un obbligo. Corro è la prima persona di correr, «correre». In italiano è lo stesso: domani non corro.
+
 aside.en:
 The subjunctive will not be learnt in a week: you are meeting it, and that is enough.
+
+aside.it:
+Il congiuntivo non si impara in una settimana: lo stai incontrando, e per ora basta.
 
 ex1:
 - Es importante que comas.
   en: It's important that you eat.
+  it: È importante che tu mangi.
 - No salgas esta noche.
   en: Don't go out tonight.
+  it: Non uscire stasera.
 - Hace falta que descanses.
   en: You need to rest.
+  it: Bisogna che tu riposi.
 - Es mejor que comas poco.
   en: It's better that you don't eat much.
+  it: È meglio che tu mangi poco.
 - Mi amigo no corre esta noche.
   en: My friend isn't running tonight.
+  it: Il mio amico non corre stasera.
 
 ex2:
 - Es importante que [descanses].
   en: It's important that you rest.
+  it: È importante che tu riposi.
 - Es mejor que [comas] pasta.
   en: It's better that you eat pasta.
+  it: È meglio che tu mangi pasta.
 - Hace falta que [duermas].
   en: You need to get some sleep.
+  it: Bisogna che tu dorma.
 - No [salgas] esta noche.
   en: Don't go out tonight.
+  it: Non uscire stasera.
 - Mi amigo no [corre] esta noche.
   en: My friend isn't running tonight.
+  it: Il mio amico non corre stasera.
 
 == 56 B1
 kind: revision
 numeral: Lección cincuenta y seis
 numeral.pron.en: lék*cion* cin*couén*ta i séïss
+numeral.pron.it: lek*θion* θin*cuen*ta i seis
 title: Revisión y notas
 title.en: Revision and notes
+title.it: Ripasso e note
 
 voices: m f m f m f m f m f m f m f
 dialogue:
 - Mamá, ¿me ayudas con esto?
   en: Mum, will you help me with this?
+  it: Mamma, mi aiuti con questo?
   refs: 45 16
 - Claro. Pero llámame cuando estés en tu piso.
   en: Of course. But call me when you're in your flat.
+  it: Certo. Ma chiamami quando sarai nel tuo appartamento.
   refs: 15 40 52
 - ¿Cada día?
   en: Every day?
+  it: Ogni giorno?
   refs: 25 28
 - Sí. Quiero que me llames todos los días.
   en: Yes. I want you to call me every day. (I want that you call me.)
+  it: Sì. Voglio che mi chiami tutti i giorni.
   refs: 50 28
 - Vale, mamá.
   en: Okay, Mum.
+  it: Va bene, mamma.
   refs: 16
 - Ojalá comas bien.
   en: I hope you eat well.
+  it: Speriamo che tu mangi bene.
   refs: 51 55
 - Como bien.
   en: I eat well.
+  it: Mangio bene.
   refs: 37
 - No. Comes siempre en el bar.
   en: No. You always eat at the bar.
+  it: No. Mangi sempre al bar.
   refs: 10 23 37
 - Bueno, a veces.
   en: Well, sometimes.
+  it: Beh, a volte.
   refs: 1
 - Y no invites a muchas amigas.
   en: And don't invite lots of friends.
+  it: E non invitare molte amiche.
   refs: 14 54
 - ¿Por qué no?
   en: Why not?
+  it: Perché no?
   refs: 9
 - Porque el piso es pequeñísimo.
   en: Because the flat is tiny.
+  it: Perché l'appartamento è piccolissimo.
   refs: 12 47
 - ¿Y cuándo vuelves a casa?
   en: And when are you going back home?
+  it: E quando torni a casa?
   refs: 44 15
 - No vuelvo. Me he quedado con el piso de al lado.
   en: I'm not going back. I've taken the flat next door. (I have stayed with the flat next door.)
+  it: No, non torno. Ho preso l'appartamento accanto.
   refs: 49 12 47
 
 notes.en:
@@ -507,57 +753,145 @@ Ya goes before the verb group: ya había salido, ya se había comido.
 | tú, -er and -ir verbs | no + -as | No, no salgas (lesson 55) |
 | usted | no + the usted form | not yet in a dialogue |
 
+notes.it:
+Non c'è niente da imparare a memoria. Il congiuntivo è la novità di questa parte, e i dubbi sono normali: torna in ogni lezione che segue, e ogni volta sembrerà più familiare. Usa le tabelle come promemoria, non come regole da mandare a memoria.
+
+1. Il congiuntivo presente (lezioni 50, 51, 52, 55). Per i verbi in -ar le desinenze sono -e e -es, per -er e -ir sono -a e -as. In italiano il modo è lo stesso, ma le desinenze cambiano: i verbi in -are prendono -i (parli), quelli in -ere e -ire prendono -a (creda, senta).
+
+| Verbo | lui, lei, Lei | tu | Dalle lezioni |
+|---|---|---|---|
+| hablar (parlare) | hable | hables | que hable inglés (lezione 50) |
+| comer (mangiare) | coma | comas | Es mejor que comas pasta (lezione 55) |
+| vivir (vivere) | viva | vivas | non ancora in un dialogo |
+| ser (essere) | sea | seas | Cuando seas mayor (lezione 52) |
+| estar (stare) | esté | estés | cuando estés en tu piso (questa lezione, riga 2) |
+| tener (avere) | tenga | tengas | Para que tengas algo (lezione 52) |
+| ir (andare) | vaya | vayas | non ancora in un dialogo |
+| haber (avere, come ausiliare) | haya | hayas | non ancora in un dialogo |
+| saber (sapere) | sepa | sepas | non ancora in un dialogo |
+| hacer (fare) | haga | hagas | non ancora in un dialogo |
+| decir (dire) | diga | digas | non ancora in un dialogo |
+| poder (potere) | pueda | puedas | non ancora in un dialogo |
+
+Alcuni verbi cambiano la radice al congiuntivo, come al presente. Empezar dà empiece (quiero que empiece mañana, lezione 50), dormir dà duerma e duermas (Hace falta que duermas, lezione 55), e llover dà llueva (Es posible que llueva, lezione 54). In italiano la radice non cambia: dormire dà dorma, cominciare dà cominci.
+
+2. Quando arriva. Il congiuntivo compare dopo una frase che esprime un desiderio, uno scopo, un dubbio o ciò che serve, e dopo cuando quando il tempo deve ancora venire. Per il desiderio, il dubbio e il bisogno l'italiano usa lo stesso modo; per lo scopo si dice perché tu abbia; dopo quando, invece, l'italiano usa il futuro: quando sarai grande.
+
+| Uso | Frase | Dalle lezioni |
+|---|---|---|
+| un desiderio | ojalá, ¡Ojalá les toque! («speriamo che tocchi a loro») | lezione 51 |
+| un desiderio, o ciò che si vuole | quiero que, Quiero que empiece mañana | lezione 50 |
+| uno scopo | para que, Para que tengas algo | lezione 52 |
+| un tempo ancora da venire | cuando, Cuando seas mayor | lezione 52 |
+| un dubbio | no creo que, No creo que gane; puede que, Puede que llueva | lezione 54 |
+| ciò che è importante o serve | es importante que, Es importante que descanses; hace falta que | lezione 55 |
+
+3. Il trapassato prossimo (lezione 53): había o habían con il participio, per un fatto avvenuto prima di un altro fatto passato. Lo spagnolo ha solo haber; l'italiano usa essere o avere, a seconda del verbo: era partito, avevano dato.
+
+| Persona | haber all'imperfetto | Dalle lezioni |
+|---|---|---|
+| io, lui, lei, Lei | había | El tren ya había salido (lezione 53) |
+| tu | habías | non ancora in un dialogo |
+| loro, voi (ustedes) | habían | ya habían dado mi habitación (lezione 53) |
+
+Ya va davanti al gruppo del verbo: ya había salido, ya se había comido. In italiano già va dopo l'ausiliare: era già partito, si era già mangiato.
+
+4. Creo que contro no creo que (lezione 54). Dopo creo que vuole l'indicativo; dopo no creo que vuole il congiuntivo. In italiano è lo stesso: credo che vincerà, non credo che vinca.
+
+| Frase | Modo | Dalle lezioni |
+|---|---|---|
+| Creo que | indicativo | Creo que ganará el Atleti (lezione 54) |
+| No creo que | congiuntivo | No creo que gane (lezione 54); No creo que empaten (lezione 54) |
+
+5. Il comando negativo (lezione 55): no con il congiuntivo, per tu e per usted. In italiano il comando negativo di tu è l'infinito (non invitare, non uscire), e per Lei è il congiuntivo (non esca).
+
+| Persona | Comando negativo | Dalle lezioni |
+|---|---|---|
+| tu, verbi in -ar | no + -es | No invites a muchas amigas (questa lezione, riga 10): non invitare molte amiche |
+| tu, verbi in -er e -ir | no + -as | No, no salgas (lezione 55): non uscire |
+| Lei (usted) | no + forma di usted | non ancora in un dialogo |
+
 == 57 B1
 numeral: Lección cincuenta y siete
 numeral.pron.en: lék*cion* cin*couén*ta i *sié*té
+numeral.pron.it: lek*θion* θin*cuen*ta i *sie*te
 title: El Camino
 title.en: The Way
+title.it: Il cammino
 
 voices: m f m f m f m f m f m f m f m
 dialogue:
 - ¿Tienes el mapa en la mochila, o lo has puesto en el bolsillo?
   en: Have you got the map in your backpack, or did you put it in your pocket? (Do you have the map in the backpack?)
   pron.en: … *ma*pa … mo*tchi*la … *pouéss*to … bol*ssi*yo
+  it: Hai la mappa nello zaino, o l'hai messa in tasca?
+  pron.it: … *ma*pa … mo*ci*la … *pues*to … bol*si*glio
 - No. Se me ha olvidado, de verdad.
   en: No. I've forgotten it, honestly. (It has forgotten itself on me.)
   pron.en: … olbi*da*do …
+  it: No. Mi è passato di mente, davvero. (Mi si è dimenticato.)
+  pron.it: … olbi*da*do …
 - ¿Y el agua? Yo solo tengo una botella pequeña.
   en: And the water? I've only got one small bottle. (I only have a bottle small.)
   pron.en: … bo*té*ya pé*ké*gna
+  it: E l'acqua? Io ho solo una bottiglia piccola.
+  pron.it: … bo*te*glia pe*che*gna
 - Tampoco. Se me ha olvidado, y la tenía en la mesa.
   en: No water either. I've forgotten that too, and I had it on the table.
+  it: Neanche. Mi è passato di mente, e l'avevo sul tavolo.
 - ¿Y la crema solar? Hoy hace demasiado sol, no puedes ir sin ella.
   en: And the sun cream? Today there is far too much sun, you can't go without it. (Today it makes too much sun.)
   pron.en: … *cré*ma so*lar* …
+  it: E la crema solare? Oggi fa troppo sole, non puoi andare senza.
+  pron.it: … *cre*ma so*lar* …
 - Esa también. Se me ha olvidado, como todo lo demás.
   en: That one too. I've forgotten it, like everything else.
   pron.en: … dé*mass*
+  it: Anche quella. Mi è passato di mente, come tutto il resto.
+  pron.it: … de*mas*
 - No te preocupes, que llegamos antes de la noche.
   en: Don't worry (Don't worry yourself), we'll be there before night.
   pron.en: … préo*cou*péss …
+  it: Non preoccuparti, arriviamo prima di notte.
+  pron.it: … preo*cu*pes …
 - ¿Y si no hay agua en el camino?
   en: And what if there's no water on the way?
   pron.en: … ca*mi*no
+  it: E se non c'è acqua lungo il cammino?
+  pron.it: … ca*mi*no
 - Pues no te pares, y no mires atrás. El pueblo está cerca.
   en: Then don't stop (don't stop yourself), and don't look back. The village is close.
   pron.en: … *pa*réss … *mi*réss a*trass* … *poué*blo …
+  it: Allora non fermarti, e non guardare indietro. Il paese è vicino.
+  pron.it: … *pa*res … *mi*res a*tras* … *pue*blo …
 - ¿Y por qué no miro atrás, si nadie nos sigue?
   en: And why mustn't I look back, if nobody is following us?
   pron.en: … *mi*ro … *si*gué
+  it: E perché non guardo indietro, se nessuno ci segue?
+  pron.it: … *mi*ro … *si*ghe
 - Porque si miras atrás, quieres volver a casa, y no llegas nunca.
   en: Because if you look back, you want to go home, and you never arrive.
   pron.en: … *mi*rass … bol*bér* …
+  it: Perché se guardi indietro, vuoi tornare a casa, e non arrivi mai.
+  pron.it: … *mi*ras … bol*ber* …
 - Mira, el albergue de los peregrinos. Está completo, no queda sitio.
   en: Look, the pilgrims' hostel. It's full, there's no room left. (Room does not remain.)
   pron.en: … al*bér*gué … péré*gri*noss … com*plé*to …
+  it: Guarda, l'ostello dei pellegrini. È pieno, non c'è più posto. (Non resta posto.)
+  pron.it: … al*ber*ghe … pere*gri*nos … com*ple*to …
 - No te preocupes. Tenemos camas, seguro.
   en: Don't worry. We've got beds, I'm sure.
   pron.en: … té*né*moss *ca*mass …
+  it: Non preoccuparti. Abbiamo i letti, di sicuro.
+  pron.it: … te*ne*mos *ca*mas …
 - ¿Sí? ¿Llamaste ayer, como dijimos?
   en: Really? Did you call yesterday, as we said?
   pron.en: … ya*mass*té … di*Hi*moss
+  it: Davvero? Hai chiamato ieri, come abbiamo detto?
+  pron.it: … glia*mas*te … di*χi*mos
 - Se me ha olvidado.
   en: I've forgotten.
+  it: Mi è passato di mente.
 
 notes.en:
 1. Se me ha olvidado is the involuntary se: the forgetting happens to me, so Spanish says the thing has forgotten itself on me. The verb agrees with the thing forgotten, not with me.
@@ -567,87 +901,141 @@ notes.en:
 5. Pararse is "to stop", and in no te pares the te comes after no, as with preocuparse. Completo means "full" here, not "complete": there are no beds left.
 6. Llamaste is the preterite of llamar, "did you call", for yesterday, a time that is over: the same tense as in lesson 29.
 
+notes.it:
+1. Se me ha olvidado è il se involontario, come in italiano «mi si è rotto il telefono»: la cosa si dimentica da sola, e capita a me. Il verbo concorda con la cosa dimenticata, non con me; la traduzione più naturale è «mi è passato di mente».
+2. Tampoco è il contrario di también, come «neanche» di «anche»: vuol dire «nemmeno quello» e risponde da solo alla domanda.
+3. No te preocupes: preocuparse vuol dire «preoccuparsi». Il verbo è al congiuntivo (preocupes), come in spagnolo; ma in italiano il comando negativo di tu è l'infinito con il pronome attaccato: non preoccuparti.
+4. No mires atrás: mirar vuol dire «guardare», non «mirare», che in italiano significa «puntare». Per tu il negativo ha -es, come salgas (uscire) nella lezione 55. Atrás vuol dire «indietro».
+5. No te pares: pararse vuol dire «fermarsi». Il te va dopo no, come in preocuparse, e in italiano il pronome si attacca all'infinito: non fermarti. Completo qui vuol dire «al completo», come in italiano «l'albergo è al completo»: non c'è più posto.
+6. Llamaste è il pretérito indefinido (passato remoto) di llamar, «hai chiamato», per ieri: un tempo finito, come nella lezione 29. Gli italiani direbbero «ieri ho chiamato»; in spagnolo, per un tempo finito, si usa l'indefinido.
+
 culture.en:
 The Camino de Santiago is the old pilgrims' way to Santiago de Compostela. Walkers follow the shell symbol and the yellow arrows painted on walls, posts and stones, and they stop at albergues, the pilgrims' hostels.
+
+culture.it:
+Il Cammino di Santiago è l'antica strada dei pellegrini verso Santiago di Compostela. Chi cammina segue il simbolo della conchiglia e le frecce gialle dipinte su muri, pali e pietre, e si ferma negli albergue, gli ostelli dei pellegrini.
 
 aside.en:
 From now on, watch for phrases with no word-for-word English: the notes give their literal sense.
 
+aside.it:
+Da ora in poi, fai caso alle frasi che non si traducono parola per parola: le note ne danno il senso letterale.
+
 ex1:
 - Se me ha olvidado el agua.
   en: I've forgotten the water.
+  it: Ho dimenticato l'acqua.
 - No te preocupes, tengo agua.
   en: Don't worry, I've got water.
+  it: Non preoccuparti, ho dell'acqua.
 - No te pares.
   en: Don't stop.
+  it: Non fermarti.
 - No mires atrás.
   en: Don't look back.
+  it: Non guardare indietro.
 - Tampoco tengo mapa.
   en: I haven't got a map either.
+  it: Neanch'io ho la mappa.
 
 ex2:
 - Se me ha [olvidado] la crema solar.
   en: I've forgotten the sun cream.
+  it: Ho dimenticato la crema solare.
 - No te [preocupes], el pueblo está cerca.
   en: Don't worry, the village is close.
+  it: Non preoccuparti, il paese è vicino.
 - No [mires] atrás.
   en: Don't look back.
+  it: Non guardare indietro (tu).
 - No te [pares] ahora.
   en: Don't stop now.
+  it: Non fermarti adesso.
 - ¿Tú [llamaste] ayer?
   en: Did you call yesterday?
+  it: Hai chiamato ieri?
 
 == 58 B1
 numeral: Lección cincuenta y ocho
 numeral.pron.en: lék*cion* cin*couén*ta i *o*tcho
+numeral.pron.it: lek*θion* θin*cuen*ta i *o*cio
 title: La compostela
 title.en: The compostela
+title.it: La compostela
 
 voices: m f m f m f m f m f m f m f m
 dialogue:
 - Buenos días. ¿Me da la credencial, por favor?
   en: Good morning. Your credential, please? (Do you give me the credential, please?)
   pron.en: … da … crédén*cial* …
+  it: Buongiorno. Mi dà la credenziale, per favore?
+  pron.it: … da … creden*θial* …
 - Aquí la tiene, con todos los sellos.
   en: Here you are, with all the stamps. (Here [you] have it.)
   pron.en: … *sé*yoss
+  it: Ecco a Lei, con tutti i timbri. (Qui l'ha.)
+  pron.it: … *se*glios
 - Muy bien. ¿Cuántos kilómetros ha hecho a pie?
   en: Very good. How many kilometres have you walked? (How many kilometres have you done on foot?)
   pron.en: … ki*lo*métross … pié
+  it: Molto bene. Quanti chilometri ha fatto a piedi?
+  pron.it: … chi*lo*metros … pie
 - Casi todos. Desde Sarria, a pie, pasando por muchos pueblos.
   en: Nearly all of them. From Sarria, on foot, passing through lots of villages.
   pron.en: … *sa*rria … pa*ssan*do … *poué*bloss
+  it: Quasi tutti. Da Sarria, a piedi, passando per molti paesi.
+  pron.it: … *sa*rria … pa*ssan*do … *pue*blos
 - ¿Y dónde ha dormido?
   en: And where have you slept?
+  it: E dove ha dormito?
 - En albergues, y una noche en un granero, con mucho frío.
   en: In hostels, and one night in a barn, very cold. (In hostels, and one night in a barn, with much cold.)
   pron.en: … al*bér*guéss … gra*né*ro …
+  it: Negli ostelli, e una notte in un granaio, con molto freddo.
+  pron.it: … al*ber*ghes … gra*ne*ro …
 - Menos mal que no llovió.
   en: It's just as well it didn't rain. (Less badly that it didn't rain.)
   pron.en: … yo*bio*
+  it: Meno male che non ha piovuto.
+  pron.it: … glio*bio*
 - Sí. Solo llovió un día.
   en: Yes. It rained only one day.
+  it: Sì. Ha piovuto solo un giorno.
 - ¿Y no ha tenido problemas?
   en: And haven't you had any problems?
   pron.en: … té*ni*do …
+  it: E non ha avuto problemi?
+  pron.it: … te*ni*do …
 - Ninguno. Me gusta caminar, y la gente del camino es muy amable.
   en: None. I like walking (it pleases me to walk), and the people along the way are very kind. (the people of the way)
   pron.en: … cami*nar* … *Hén*té …
+  it: Nessuno. Mi piace camminare, e la gente lungo il cammino è molto gentile.
+  pron.it: … cami*nar* … *χen*te …
 - ¿Y hoy ha llegado a Santiago, por fin?
   en: And did you arrive in Santiago today, at last? (And today have you arrived...)
   pron.en: … yé*ga*do …
+  it: E oggi è arrivata a Santiago, finalmente?
+  pron.it: … glie*ga*do …
 - Sí. Al llegar, lo primero fue la catedral. ¡Lo conseguí!
   en: Yes. On arriving, the first thing was the cathedral. I did it! (I achieved it.)
   pron.en: … conssé*gui*
+  it: Sì. Appena arrivata, la prima cosa è stata la cattedrale. Ce l'ho fatta!
+  pron.it: … conse*ghi*
 - Muy bien. ¿Y la última etapa la hizo a pie, como antes?
   en: Very good. And did you walk the last stage, as before?
   pron.en: … é*ta*pa … *i*ço …
+  it: Molto bene. E l'ultima tappa l'ha fatta a piedi, come prima?
+  pron.it: … e*ta*pa … *i*θo …
 - Pues la última la hice en autobús, la verdad.
   en: Well, I did the last stage by bus, to be honest. (The last one, I did it by bus.)
   pron.en: … *i*cé …
+  it: Beh, l'ultima l'ho fatta in autobus, a dire il vero.
+  pron.it: … *i*θe …
 - Entonces no le puedo dar la compostela.
   en: Then I can't give you the compostela.
   pron.en: … composs*té*la
+  it: Allora non Le posso dare la compostela.
+  pron.it: … compos*te*la
 
 notes.en:
 1. Menos mal means "just as well", literally "less badly". Menos mal que no llovió is "it's just as well it didn't rain": the nearest English is "thank goodness".
@@ -656,84 +1044,133 @@ notes.en:
 4. Al llegar: al is a + el, and a verb in the infinitive after it means "on arriving", or "when I arrived". Lo primero is "the first thing".
 5. La última la hice: la última etapa comes first, and the pronoun la repeats it before the verb. Hice is the preterite of hacer, "I did".
 
+notes.it:
+1. Menos mal vuol dire letteralmente «meno male», la stessa espressione dell'italiano: menos mal que no llovió è «meno male che non ha piovuto».
+2. Llovió è il pretérito indefinido di llover, «ha piovuto», per un tempo finito, come nella lezione 29. Solo vuol dire «soltanto», come l'italiano «solo».
+3. Ha llegado è il pretérito perfecto, «è arrivato»: hoy, «oggi», non è ancora finito, e lo spagnolo usa il perfecto come in italiano «oggi sono stato a Roma» quando la giornata non è finita. Haber è l'unico ausiliare: qui l'italiano usa essere, «è arrivato», mentre lo spagnolo ha sempre ha.
+4. Al llegar: al è a + el, come l'italiano «al». Al llegar, con il verbo all'infinito, vuol dire «all'arrivo» o «appena arrivato»; lo primero è «la prima cosa».
+5. La última la hice: la última etapa viene prima, e il pronome la la riprende davanti al verbo, come in italiano «l'ultima l'ho fatta». Hice è il pretérito di hacer, «ho fatto», per un tempo finito.
+
 culture.en:
 The compostela is the certificate given at the pilgrims' office in Santiago to those who have walked at least the last 100 kilometres, or the last 200 by bicycle.
+
+culture.it:
+La compostela è il certificato che si riceve all'ufficio dei pellegrini a Santiago da chi ha percorso almeno gli ultimi 100 chilometri a piedi, o gli ultimi 200 in bicicletta.
 
 ex1:
 - Menos mal que no llegó tarde.
   en: It's just as well he didn't arrive late.
+  it: Meno male che non è arrivato tardi.
 - Al llegar, lo primero es dormir.
   en: On arriving, the first thing is to sleep.
+  it: All'arrivo, la prima cosa è dormire.
 - Llovió solo un día.
   en: It rained only one day.
+  it: Ha piovuto solo un giorno.
 - Hoy ha llegado a Santiago.
   en: Today he has arrived in Santiago.
+  it: Oggi è arrivato a Santiago.
 - La última etapa la hice en autobús.
   en: I did the last stage by bus.
+  it: L'ultima tappa l'ho fatta in autobus.
 
 ex2:
 - Menos mal que no [llegamos] tarde.
   en: It's just as well we didn't arrive late.
+  it: Meno male che non siamo arrivati tardi.
 - Al [salir], lo primero fue comer.
   en: On leaving, the first thing was to eat.
+  it: Appena usciti, la prima cosa è stata mangiare.
 - Hoy ha [llegado] a Santiago.
   en: Today he has arrived in Santiago.
+  it: Oggi è arrivato a Santiago.
 - La última etapa la [hice] en autobús.
   en: I did the last stage by bus.
+  it: L'ultima tappa l'ho fatta in autobus.
 - ¿Cuántas etapas ha [hecho] hoy?
   en: How many stages have you done today?
+  it: Quante tappe ha fatto oggi?
 
 == 59 B1
 numeral: Lección cincuenta y nueve
 numeral.pron.en: lék*cion* cin*couén*ta i *noué*bé
+numeral.pron.it: lek*θion* θin*cuen*ta i *nue*be
 title: Se habla inglés
 title.en: English spoken
+title.it: Si parla inglese
 
 voices: m f m f m f m f m f m f m f m f
 dialogue:
 - Buenos días. ¿Se habla inglés aquí?
   en: Good morning. Is English spoken here? (Does English speak itself here?)
+  it: Buongiorno. Qui si parla inglese?
 - Sí, claro. Aquí se habla inglés, en nuestra tienda.
   en: Yes, of course. English is spoken here, in our shop. (Here English speaks itself.)
   pron.en: … *nouéss*tra *tién*da
+  it: Sì, certo. Qui si parla inglese, nel nostro negozio.
+  pron.it: … *nues*tra *tien*da
 - ¿Se venden recuerdos de Madrid, para llevar a casa?
   en: Are souvenirs of Madrid sold here, to take home? (Do souvenirs of Madrid sell themselves, to take home?)
   pron.en: … *bén*dén ré*couér*doss … yé*bar* …
+  it: Si vendono ricordi di Madrid, da portare a casa?
+  pron.it: … *ben*den rre*cuer*dos … glie*bar* …
 - Sí, aquí se vende de todo.
   en: Yes, here they sell everything. (Here one sells of everything.)
   pron.en: … *bén*dé …
+  it: Sì, qui si vende di tutto.
+  pron.it: … *ben*de …
 - ¿Y se alquilan bicicletas, para ir por la ciudad?
   en: And are bicycles rented, for riding round the city?
   pron.en: … al*ki*lan bici*clé*tass …
+  it: E si affittano biciclette, per girare in città?
+  pron.it: … al*chi*lan biθi*cle*tas …
 - Sí, y también se alquilan pisos.
   en: Yes, and flats are rented too.
   pron.en: … *pi*ssoss
+  it: Sì, e si affittano anche appartamenti.
+  pron.it: … *pi*ssos
 - ¿Y se puede pagar con tarjeta?
   en: And can you pay by card?
   pron.en: … tar*Hé*ta
+  it: E si può pagare con la carta?
+  pron.it: … tar*χe*ta
 - Sí, claro, con tarjeta, y también en efectivo.
   en: Yes, of course, by card, and in cash too. (with card, and also in cash)
   pron.en: … éféc*ti*bo
+  it: Sì, certo, con la carta, e anche in contanti.
+  pron.it: … efec*ti*bo
 - ¿Y usted habla inglés, de verdad?
   en: And do you really speak English?
+  it: E Lei parla inglese, davvero?
 - ¿Yo? No, ni una palabra.
   en: Me? No, not a word.
   pron.en: … pa*la*bra
+  it: Io? No, neanche una parola.
+  pron.it: … pa*la*bra
 - ¿Y cómo hablamos, entonces?
   en: So how shall we talk, then?
+  it: E come parliamo, allora?
 - Con las manos y con los ojos.
   en: With hands and with eyes. (With the hands and with the eyes.)
   pron.en: … *ma*noss …
+  it: Con le mani e con gli occhi.
+  pron.it: … *ma*nos …
 - Pero el cartel dice que se habla inglés, en la puerta de la tienda.
   en: But the sign says English is spoken, on the shop door. (The sign says English speaks itself.)
   pron.en: … car*tél* …
+  it: Ma il cartello dice che si parla inglese, sulla porta del negozio.
+  pron.it: … car*tel* …
 - Sí: se habla. Lo habla mi hijo, desde pequeño.
   en: Yes: it is spoken (it speaks itself). My son speaks it, since he was small (since small).
   pron.en: … *i*Ho …
+  it: Sì: si parla. Lo parla mio figlio, fin da piccolo.
+  pron.it: … *i*χo …
 - ¿Y dónde está su hijo ahora mismo?
   en: And where is your son right now?
+  it: E dov'è Suo figlio adesso?
 - En Londres.
   en: In London.
+  it: A Londra.
 
 notes.en:
 1. Se habla inglés is the passive se: inglés is the thing spoken, so it is the subject, and the verb agrees with it. One language, a singular verb: the sign says "English is spoken", literally "English speaks itself".
@@ -742,68 +1179,105 @@ notes.en:
 4. Usted, in ¿Y usted habla inglés, de verdad?, is the form for a stranger: the tourist speaks to the shopkeeper as to someone older. Lo habla mi hijo: lo stands for el inglés, the language. Ni una palabra is "not a single word".
 5. We will see the whole table of the se forms, impersonal and passive, in the revision lesson, lesson 63.
 
+notes.it:
+1. Se habla inglés è il se passivo, come il «si» italiano: «si parla inglese». Inglés è la cosa parlata, quindi il soggetto, e il verbo concorda con lui: una lingua, verbo al singolare.
+2. Se venden recuerdos e se alquilan bicicletas: lo stesso se passivo con un nome plurale, quindi il verbo è plurale, come in italiano «si vendono ricordi» e «si affittano biciclette». Alquilar vuol dire «affittare», anche per le bici; pisos sono gli appartamenti.
+3. Recuerdo ha lo stesso senso dell'italiano «ricordo», anche nel senso di souvenir, come in «un ricordo di Madrid». Recordar è «ricordare».
+4. In «¿Y usted habla inglés, de verdad?» usted è il Lei: la forma per chi non si conosce, usata dal cliente come con una persona più grande. Lo habla mi hijo: lo sta per el inglés, la lingua, come in italiano «lo parla mio figlio». Ni una palabra è «neanche una parola».
+5. Vedremo tutta la tabella dei se, impersonali e passivi, nel ripasso, la lezione 63.
+
 ex1:
 - En mi casa se habla español.
   en: Spanish is spoken in my house.
+  it: In casa mia si parla spagnolo.
 - Se venden pisos aquí.
   en: Flats are sold here.
+  it: Qui si vendono appartamenti.
 - Se alquilan bicicletas.
   en: Bicycles are rented.
+  it: Si affittano biciclette.
 - Aquí se espera mucho.
   en: One waits a lot here.
+  it: Qui si aspetta molto.
 - Aquí se habla mucho.
   en: People talk a lot here.
+  it: Qui si parla molto.
 
 ex2:
 - En la tienda se [habla] inglés.
   en: English is spoken in the shop.
+  it: Nel negozio si parla inglese.
 - Se [venden] recuerdos.
   en: Souvenirs are sold.
+  it: Si vendono ricordi.
 - Se [alquilan] bicicletas.
   en: Bicycles are rented.
+  it: Si affittano biciclette.
 - Aquí [se] espera mucho.
   en: One waits a lot here.
+  it: Qui si aspetta molto.
 - ¿Se [habla] español en tu casa?
   en: Is Spanish spoken in your house?
+  it: In casa tua si parla spagnolo?
 
 == 60 B1
 numeral: Lección sesenta
 numeral.pron.en: lék*cion* sé*ssén*ta
+numeral.pron.it: lek*θion* se*ssen*ta
 title: Estoy aburrida
 title.en: I'm bored
+title.it: Sono annoiata
 
 voices: m f m f m f m f m f m f
 dialogue:
 - ¿Qué tal la película nueva, te ha gustado?
   en: How was the new film? Did you like it? (Has it pleased you?)
   pron.en: … *noué*ba … gouss*ta*do
+  it: Com'è il film nuovo? Ti è piaciuto?
+  pron.it: … *nue*ba … gus*ta*do
 - Muy larga. Estoy aburrida, la verdad.
   en: Very long. I'm bored, to be honest.
   pron.en: … abou*rri*da …
+  it: Molto lunga. Sono annoiata, a dire il vero.
+  pron.it: … abu*rri*da …
 - ¿Soy aburrido? ¿Lo dices por mí?
   en: Am I boring? Are you saying that about me? (Are you saying it for me?)
   pron.en: … abou*rri*do … *di*céss …
+  it: Sono noioso? Lo dici per me?
+  pron.it: … abu*rri*do … *di*θes …
 - No. Tú no eres aburrido. La película es aburrida, y tú eres muy amable.
   en: No. You're not boring. The film is boring, and you're very kind.
+  it: No. Tu non sei noioso. Il film è noioso, e tu sei molto gentile.
 - Vale. ¿Cenamos? En el bar de enfrente la comida está muy rica, y no es cara.
   en: OK. Shall we have dinner? (Do we dine?) In the bar opposite the food is delicious, and it isn't expensive. (the food is very rich)
   pron.en: … cé*na*moss … co*mi*da … *ri*ca … *ca*ra
+  it: Va bene. Ceniamo? Nel bar di fronte il cibo è molto buono, e non è caro.
+  pron.it: … θe*na*mos … co*mi*da … *rri*ca … *ca*ra
 - Sí. ¿Estás listo para cenar, después de una película tan larga?
   en: Yes. Are you ready for dinner, after such a long film?
   pron.en: … *liss*to …
+  it: Sì. Sei pronto per cenare, dopo un film così lungo?
+  pron.it: … *lis*to …
 - Sí. Soy muy listo, y tengo mucha hambre.
   en: Yes. I'm very clever, and I'm very hungry. (I have much hunger.)
+  it: Sì. Sono molto intelligente, e ho molta fame.
 - No te pregunto si eres listo. Te pregunto si estás listo, ahora mismo.
   en: I'm not asking if you're clever. I'm asking if you're ready, right now.
   pron.en: … pré*goun*to …
+  it: Non ti chiedo se sei intelligente. Ti chiedo se sei pronto, adesso.
+  pron.it: … pre*gun*to …
 - Ah, perdona. Pues sí, estoy listo, y ya tengo el abrigo puesto.
   en: Oh, sorry. Well yes, I'm ready, and I've already got my coat on. (I already have the coat put.)
+  it: Ah, scusa. Beh, sì, sono pronto, e ho già il cappotto addosso.
 - Entonces, ¿nos vamos al bar de enfrente?
   en: Then shall we go to the bar opposite?
+  it: Allora, andiamo al bar di fronte?
 - Vale. ¿Y tú estás lista, de verdad?
   en: Okay. And are you really ready?
+  it: Va bene. E tu sei pronta, davvero?
 - Soy lista: me voy.
   en: I'm clever: I'm off. (I go myself.)
+  it: Sono intelligente: me ne vado.
 
 notes.en:
 1. Estoy aburrida: with estar, aburrido means "bored", a feeling that can change from one minute to the next. Eres aburrido, with ser, would say what you are like, as a person.
@@ -812,71 +1286,111 @@ notes.en:
 4. Listo changes with the verb: with ser, soy listo, it means "clever"; with estar, estoy listo, it means "ready". Notice that both sentences in the dialogue use the same word.
 5. The full table of ser and estar with adjectives, with the other adjectives that change their meaning, is in the revision lesson, lesson 63.
 
+notes.it:
+1. Con estar, aburrido vuol dire «annoiato», un sentimento che può cambiare da un minuto all'altro: «sono annoiata». Con ser, eres aburrido dice come sei, come persona: «sei noioso». In italiano sono due aggettivi diversi, annoiato e noioso, e il verbo è essere in tutti e due i casi.
+2. La película es aburrida: con ser, il film è noioso, perché è com'è, non come si sente qualcuno.
+3. La comida está muy rica: rica, detto del cibo con estar, vuol dire «buona»; in italiano si dice «buono», non «ricco». Detta di una persona con ser, rico vuol dire «ricco», come in italiano.
+4. Listo cambia con il verbo: con ser, soy listo, vuol dire «intelligente»; con estar, estoy listo, «pronto». Nel dialogo le due frasi usano la stessa parola, che in italiano diventa due parole diverse.
+5. La tabella completa di ser e estar con gli aggettivi, e gli altri aggettivi che cambiano senso, è nel ripasso, la lezione 63.
+
 ex1:
 - Mi amigo está aburrido.
   en: My friend is bored.
+  it: Il mio amico è annoiato.
 - Eres aburrida.
   en: You are boring.
+  it: Sei noiosa.
 - Estoy listo.
   en: I'm ready.
+  it: Sono pronto.
 - Soy listo.
   en: I'm clever.
+  it: Sono intelligente.
 - La pasta está muy rica.
   en: The pasta is very tasty.
+  it: La pasta è molto buona.
 
 ex2:
 - Estoy [aburrida] en casa.
   en: I'm bored at home.
+  it: Sono annoiata in casa.
 - La clase es [aburrida].
   en: The class is boring.
+  it: La lezione è noiosa.
 - ¿Estás [listo] para salir?
   en: Are you ready to go out?
+  it: Sei pronto per uscire?
 - Mis amigos no son [aburridos].
   en: My friends are not boring.
+  it: I miei amici non sono noiosi.
 - Ella es [lista].
   en: She is clever.
+  it: Lei è intelligente.
 
 == 61 B1
 numeral: Lección sesenta y una
 numeral.pron.en: lék*cion* sé*ssén*ta i *ou*na
+numeral.pron.it: lek*θion* se*ssen*ta i *u*na
 title: Me puse rojo
 title.en: I went red
+title.it: Sono arrossito
 
 voices: f m f m f m f m f m f m
 dialogue:
 - ¿Qué tal la boda, con mucha gente?
   en: How was the wedding, with so many people?
   pron.en: … *bo*da …
+  it: Com'è andato il matrimonio, con tanta gente?
+  pron.it: … *bo*da …
 - Bien. Yo era el padrino, y tenía mucha vergüenza, la verdad.
   en: Fine. I was the padrino, and I was very embarrassed, to be honest. (I had much shame.)
   pron.en: … pa*dri*no …
+  it: Bene. Io ero il padrino, e avevo molta vergogna, a dire il vero.
+  pron.it: … pa*dri*no …
 - ¿Y el discurso, cómo fue?
   en: And the speech, how was it?
   pron.en: … diss*cour*sso …
+  it: E il discorso, com'è andato?
+  pron.it: … dis*cur*so …
 - Me puse rojo nada más empezar, delante de toda la sala, y me subió la sangre a la cara.
   en: I went red as soon as I started (I put myself red, nothing more starting), in front of the whole room, and the blood rushed to my face. (The blood went up to my face.)
   pron.en: … émpé*çar* … *sa*la … sou*bio* … *san*gré …
+  it: Sono arrossito appena ho cominciato, davanti a tutta la sala, e mi è salito il sangue in faccia.
+  pron.it: … empe*θar* … *sa*la … su*bio* … *san*gre …
 - ¿Y eso?
   en: Why was that?
+  it: E perché?
 - Porque todos me miraban, las chicas también, sin parar.
   en: Because everybody was looking at me, the girls too, without stopping.
   pron.en: … mi*ra*ban … *tchi*cass …
+  it: Perché mi guardavano tutti, anche le ragazze, senza smettere.
+  pron.it: … mi*ra*ban … *ci*cas …
 - ¿Y luego?
   en: And then?
+  it: E poi?
 - Me quedé en blanco. No sabía qué decir, y me temblaba todo el cuerpo.
   en: I went blank. (I stayed in white.) I didn't know what to say, and my whole body was shaking. (My whole body trembled on me.)
   pron.en: … ké*dé* … sa*bi*a … dé*cir* … tém*bla*ba …
+  it: Mi sono bloccato. Non sapevo che cosa dire, e mi tremava tutto il corpo.
+  pron.it: … che*de* … sa*bi*a … de*θir* … tem*bla*ba …
 - ¿Y qué hiciste?
   en: And what did you do?
+  it: E che cosa hai fatto?
 - Me quedé callado, con el papel en la mano.
   en: I stood there in silence, with the paper in my hand. (I stayed silent, with the paper in the hand.)
   pron.en: … ca*ya*do … pa*pél* … *ma*no
+  it: Sono rimasto zitto, con il foglio in mano.
+  pron.it: … ca*glia*do … pa*pel* … *ma*no
 - ¿Y la gente qué dijo?
   en: And what did people say?
   pron.en: … *di*Ho
+  it: E la gente che cosa ha detto?
+  pron.it: … *di*χo
 - Nada. Fue el mejor discurso de la noche: nadie lo escuchó.
   en: Nothing. It was the best speech of the night: nobody listened to it.
   pron.en: … ésscou*tcho*
+  it: Niente. È stato il discorso migliore della serata: nessuno l'ha ascoltato.
+  pron.it: … escu*cio*
 
 notes.en:
 1. Yo era el padrino: era is the imperfect of ser, for a role the speaker had at that time. Padrino is "godfather" at a christening; at a wedding it is the man who walks with the couple, traditionally the bride's father. English has no exact word: "best man" is the nearest.
@@ -885,71 +1399,111 @@ notes.en:
 4. Me puse and me quedé are the preterite, one moment that is over. Todos me miraban is the imperfect, the background of the scene, as in lesson 36.
 5. Me quedé en blanco and me quedé callado: quedarse with an adjective is "to go" as well, and en blanco is "blank". Quedarse also means "to stay", as in nos quedamos en casa in lesson 44.
 
+notes.it:
+1. Yo era el padrino: era è l'imperfetto di ser, per un ruolo che la persona aveva in quel momento, come «ero il padrino». Padrino è «padrino» anche in italiano, ma alle nozze spagnole è chi accompagna la coppia, tradizionalmente il padre della sposa. In italiano la parola più vicina è «testimone di nozze».
+2. Me puse rojo: ponerse con un aggettivo indica un cambiamento della persona, come «diventare» in italiano: me puse nervioso è «mi sono innervosito». Qui in italiano basta un verbo solo: «sono arrossito».
+3. Nada más empezar: nada más con l'infinito vuol dire «appena», come in «nada más llegar», appena arrivato.
+4. Me puse e me quedé sono il pretérito indefinido: un momento finito, come nella lezione 36 per il passato. Todos me miraban è l'imperfetto, lo sfondo della scena. In italiano parlato si direbbe «sono arrossito» e «ho guardato», con il passato prossimo, ma in spagnolo i due tempi restano distinti.
+5. Me quedé en blanco e me quedé callado: quedarse con un aggettivo vuol dire «rimanere»: me quedé callado è «sono rimasto zitto»; me quedé en blanco vuol dire «mi sono bloccato», le parole sono sparite. Quedarse vuol dire anche «restare», come in nos quedamos en casa (lezione 44).
+
 culture.en:
 A Spanish wedding has no best man as in Britain: the padrino and the madrina, traditionally the bride's father and the groom's mother, walk with the couple to the altar.
+
+culture.it:
+A una boda spagnola non c'è un solo testimone: il padrino e la madrina, tradizionalmente il padre della sposa e la madre dello sposo, accompagnano gli sposi all'altare.
 
 ex1:
 - Me puse enfermo.
   en: I got ill.
+  it: Mi sono ammalato.
 - Me quedé callado.
   en: I went quiet.
+  it: Sono rimasto zitto.
 - Me quedé en blanco delante de la gente.
   en: I went blank in front of the people.
+  it: Mi sono bloccato davanti alla gente.
 - Todos nos miraban.
   en: Everybody was looking at us.
+  it: Tutti ci guardavano.
 - Nada más empezar.
   en: As soon as I started.
+  it: Appena ho cominciato.
 
 ex2:
 - Me [puse] rojo.
   en: I went red.
+  it: Sono arrossito.
 - Me [quedé] callado.
   en: I went quiet.
+  it: Sono rimasto zitto.
 - Nadie me [miraba].
   en: Nobody was looking at me.
+  it: Nessuno mi guardava.
 - Fue el mejor [discurso].
   en: It was the best speech.
+  it: È stato il discorso migliore.
 - Mi amigo [era] el padrino.
   en: My friend was the padrino.
+  it: Il mio amico era il padrino.
 
 == 62 B1
 numeral: Lección sesenta y dos
 numeral.pron.en: lék*cion* sé*ssén*ta i doss
+numeral.pron.it: lek*θion* se*ssen*ta i dos
 title: Llevo dos horas esperando
 title.en: I've been waiting two hours
+title.it: Sono due ore che aspetto
 
 voices: m f m f m f m f m f m f
 dialogue:
 - Buenos días. ¿Tiene número, por favor?
   en: Good morning. Do you have a number, please?
+  it: Buongiorno. Ha il numero, per favore?
 - No, pero quisiera pasar ya, perdón. Tengo cita previa en el ayuntamiento a las diez.
   en: No, but I'd like to go in now, sorry. I have an appointment at the town hall at ten. (No, but I would like to pass already, sorry.)
   pron.en: … ki*ssié*ra … pér*don* … *ci*ta *pré*bia … ayounta*mién*to …
+  it: No, ma vorrei passare subito, scusi. Ho un appuntamento prenotato in comune alle dieci.
+  pron.it: … chi*ssie*ra … per*don* … *θi*ta *pre*bia … aiunta*mien*to …
 - Son las doce y media. Siga esperando, por favor, que todavía hay muchas personas en esta oficina pequeña.
   en: It's half past twelve. (They are the twelve and half.) Keep waiting, please (Keep on waiting, please), there are still many people in this small office.
   pron.en: … *si*ga ésspé*ran*do …
+  it: Sono le dodici e mezza. Continui ad aspettare, per favore: ci sono ancora molte persone in questo ufficio piccolo.
+  pron.it: … *si*ga espe*ran*do …
 - Llevo dos horas esperando, y tengo hambre.
   en: I've been waiting for two hours (I carry two hours waiting), and I'm hungry. (I have hunger.)
+  it: Aspetto da due ore, e ho fame.
 - Ya lo sé. La cola va bajando. Siga esperando, de verdad.
   en: I know. The queue is getting shorter (The queue is going down). Keep waiting, really.
   pron.en: … ba*Han*do …
+  it: Lo so già. La fila si sta accorciando. Continui ad aspettare, davvero.
+  pron.it: … ba*χan*do …
 - ¿Y cuándo llega el jefe, más o menos?
   en: And when does the boss arrive, more or less?
+  it: E quando arriva il capo, più o meno?
 - El jefe todavía no ha llegado. Siga esperando.
   en: The boss hasn't arrived yet. Keep waiting.
+  it: Il capo non è ancora arrivato. Continui ad aspettare.
 - ¿Y a qué hora suele llegar?
   en: And what time does he usually arrive? (At what time is he accustomed to arrive?)
   pron.en: … *soué*lé …
+  it: E a che ora di solito arriva?
+  pron.it: … *sue*le …
 - Cuando llegue. Siga esperando.
   en: When he arrives. Keep waiting.
   pron.en: … *yé*gué …
+  it: Quando arriverà. Continui ad aspettare.
+  pron.it: … *glie*ghe …
 - ¿Y usted es el funcionario de esta ventanilla?
   en: And are you the civil servant at this window?
   pron.en: … founcio*na*rio … bénta*ni*ya
+  it: E Lei è il funzionario di questo sportello?
+  pron.it: … funθio*na*rio … benta*ni*glia
 - Sí. ¿Y usted quién es?
   en: Yes. And who are you?
+  it: Sì. E Lei chi è?
 - Pues siga esperando usted: el nuevo jefe soy yo.
   en: Well, you keep waiting, then: I'm the new boss. (the new boss am I)
+  it: Allora continui ad aspettare Lei: il nuovo capo sono io.
 
 notes.en:
 1. Quisiera pasar (line 2): quisiera, "I would like", is the most polite way to ask for something, as in quisiera un café; learn it as a set phrase, and its form will come later.
@@ -959,84 +1513,121 @@ notes.en:
 5. Suele llegar: soler with the infinitive means "usually", as in lesson 37 with suelo estar.
 6. Cuando llegue: cuando with the subjunctive is used for a time still to come, as in lesson 52 with cuando seas mayor. Llegue is the subjunctive of llegar.
 
+notes.it:
+1. Quisiera pasar (riga 2): quisiera, «vorrei», è il modo più cortese per chiedere, come l'italiano «vorrei passare». Impara la frase come un blocco: la sua forma verrà più avanti.
+2. Siga esperando: seguir con il gerundio vuol dire «continuare ad aspettare», come in italiano. Siga è la forma di usted, che l'impiegato usa con uno sconosciuto in ufficio: in italiano è la forma di Lei, «continui».
+3. Llevo dos horas esperando: llevar con un tempo e il gerundio dice da quanto una cosa va avanti. L'italiano dice «aspetto da due ore», con da, come in lezione 39 con llevo tres años.
+4. La cola va bajando: ir con il gerundio mostra un cambiamento a poco a poco, come l'italiano «va crescendo». Va bajando vuol dire «si sta accorciando».
+5. Suele llegar: soler con l'infinito vuol dire «di solito», come in lezione 37 con suelo estar.
+6. Cuando llegue: cuando con il congiuntivo indica un tempo ancora da venire, come in lezione 52 con cuando seas mayor. Llegue è il congiuntivo di llegar. Dopo quando l'italiano usa il futuro: quando arriverà.
+
 culture.en:
 Many Spanish offices, town halls among them, work by cita previa: you book a time in advance and go to the office at that time.
+
+culture.it:
+Molti uffici spagnoli, anche i comuni, lavorano con la cita previa: si prenota un orario in anticipo e ci si presenta all'ufficio a quell'ora.
 
 ex1:
 - Llevo dos horas trabajando.
   en: I've been working for two hours.
+  it: Lavoro da due ore.
 - Siga hablando, por favor.
   en: Keep talking, please.
+  it: Continui a parlare, per favore.
 - Va llegando la gente.
   en: People are gradually arriving.
+  it: La gente arriva a poco a poco.
 - Suele llegar tarde.
   en: He usually arrives late.
+  it: Di solito arriva in ritardo.
 - Cuando llegue el jefe.
   en: When the boss arrives.
+  it: Quando arriverà il capo.
 
 ex2:
 - Mi amigo lleva dos horas [esperando].
   en: My friend has been waiting for two hours.
+  it: Il mio amico aspetta da due ore.
 - [Siga] esperando, por favor.
   en: Keep waiting, please.
+  it: Continui ad aspettare, per favore.
 - El sol va [bajando].
   en: The sun is going down little by little.
+  it: Il sole sta calando.
 - Yo [suelo] llegar tarde.
   en: I usually arrive late.
+  it: Di solito arrivo in ritardo.
 - Cuando [llegue] el jefe.
   en: When the boss arrives.
+  it: Quando arriverà il capo.
 
 == 63 B1
 kind: revision
 numeral: Lección sesenta y tres
 numeral.pron.en: lék*cion* sé*ssén*ta i tréss
+numeral.pron.it: lek*θion* se*ssen*ta i tres
 title: Revisión y notas
 title.en: Revision and notes
+title.it: Ripasso e note
 
 voices: f m f m f m f m f m f m f m
 dialogue:
 - Perdone, ¿es usted el último de la cola?
   en: Excuse me, are you the last in the queue?
   refs: 4 7 26 49
+  it: Scusi, è Lei l'ultimo della fila?
 - Sí. Llevo dos horas esperando.
   en: Yes. I've been waiting two hours. (I carry two hours waiting.)
   refs: 39 62
+  it: Sì. Aspetto da due ore.
 - ¿Dos horas? Yo llevo tres.
   en: Two hours? I've been waiting three.
   refs: 39
+  it: Due ore? Io aspetto da tre.
 - Pues no se vaya: la cola va bajando.
   en: Then don't go (don't go yourself): the queue is getting shorter.
   refs: 55 62
+  it: Allora non se ne vada: la fila si sta accorciando.
 - No me voy. Se me ha olvidado el número.
   en: I'm not going. I've forgotten the number. (The number has forgotten itself on me.)
   refs: 57 62
+  it: Non me ne vado. Mi è passato di mente il numero.
 - No se preocupe. Aquí pone que se ruega silencio.
   en: Don't worry. It says here that silence is requested. (Here it puts that silence begs itself.)
   refs: 57 59
+  it: Non si preoccupi. Qui c'è scritto che si chiede silenzio.
 - Y allí: se prohíbe usar el móvil.
   en: And there: using mobile phones is forbidden.
   refs: 59 17
+  it: E là: è vietato usare il cellulare.
 - Pues apague el móvil, que está sonando.
   en: Then switch off the phone, it's ringing.
   refs: 34 17 24
+  it: Allora spenga il cellulare, che sta squillando.
 - Perdone, tiene razón. Me he puesto nerviosa.
   en: Sorry, you're right. I've got nervous. (I have put myself nervous.)
   refs: 4 40 61
+  it: Scusi, ha ragione. Mi sono innervosita.
 - No se ponga nerviosa. Aquí se espera mucho.
   en: Don't get nervous (don't put yourself nervous). Here one waits a lot.
   refs: 61 59
+  it: Non si innervosisca. Qui si aspetta molto.
 - Ya lo veo. ¿A qué hora cierra la oficina?
   en: I can see that. What time does the office close?
   refs: 50 9
+  it: Lo vedo già. A che ora chiude l'ufficio?
 - A las dos, creo. Mire: no hay nadie en la ventanilla.
   en: At two, I think. Look: there's nobody at the window.
   refs: 54 46 15
+  it: Alle due, credo. Guardi: non c'è nessuno allo sportello.
 - Es verdad. Y ya son las tres.
   en: That's true. And it's already three.
   refs: 9 53
+  it: È vero. E sono già le tre.
 - La oficina cerró hace una hora. Nadie nos lo ha dicho.
   en: The office closed an hour ago. (makes an hour) Nobody has told us.
   refs: 31 46 18
+  it: L'ufficio ha chiuso un'ora fa. Nessuno ce l'ha detto.
 
 notes.en:
 Nothing in this lesson needs to be learnt by heart. Commands, se and the verbs of change are the hardest part of the week, and doubts about them are normal. Each one comes back in the lessons ahead, so use the tables as reminders, not as rules to memorise.
@@ -1098,57 +1689,146 @@ The pronoun goes after an affirmative command and joins it, as in levántate. It
 
 That closes the week: these forms come back in the lessons ahead, and each time they will feel a little more familiar.
 
+notes.it:
+Non c'è niente da imparare a memoria. Comandi, se e i verbi di cambiamento sono la parte più difficile della settimana, e i dubbi sono normali. Ognuno torna nelle lezioni che seguono, quindi usa le tabelle come promemoria, non come regole da mandare a memoria.
+1. Comandi, affermativi e negativi (lezioni 34, 55, 57, 62). Il comando negativo prende il congiuntivo in spagnolo; in italiano per tu è l'infinito (non aspettare, non uscire), per Lei il congiuntivo (non aspetti). I comandi affermativi di tu sono regolari tranne alcuni, come pon (lezione 34).
+
+| Persona | Affermativo | Negativo | Dalle lezioni |
+|---|---|---|---|
+| tu | espera (aspetta) | no esperes (non aspettare) | Pon aceite (lezione 34: metti l'olio); no salgas (lezione 55: non uscire); no te pares (lezione 57: non fermarti) |
+| Lei (usted) | espere (aspetti) | no espere (non aspetti) | Siga esperando (lezione 62: continui ad aspettare); Mire (questa lezione, riga 12: guardi); No se preocupe (questa lezione, riga 6: non si preoccupi) |
+| voi (vosotros) | esperad (aspettate) | no esperéis (non aspettate) | non ancora in un dialogo |
+| voi (ustedes) | esperen (aspettate) | no esperen (non aspettate) | non ancora in un dialogo |
+
+Il pronome si attacca al comando affermativo, come in italiano: levántate (alzati). Va davanti al comando negativo: no se preocupe (non si preoccupi), no te pares (non fermarti). Vosotros e ustedes sono entrambi voi in italiano: la differenza non si sente.
+
+2. Se involontario (lezione 57). La cosa si dimentica da sola, sulla persona, come in italiano «mi si è rotto il telefono»: il verbo concorda con la cosa e non con la persona.
+
+| Pronome | Esempio | Dalle lezioni |
+|---|---|---|
+| me | Se me ha olvidado | lezione 57; Se me ha olvidado el número (questa lezione, riga 5: mi è passato di mente il numero) |
+| te | Se te ha olvidado | non ancora in un dialogo |
+| le, les | Se le ha olvidado, Se les han olvidado | non ancora in un dialogo (Le è passato di mente; gli sono passati di mente) |
+| nos | Se nos ha olvidado | non ancora in un dialogo (ci è passato di mente) |
+
+3. Se passivo e impersonale (lezione 59). Il se con un verbo e un nome è il passivo, come il «si» italiano: il nome è il soggetto, e il verbo concorda con lui, singolare o plurale. Il se con un verbo senza nome è l'impersonale, «uno» o «la gente», e il verbo è sempre al singolare, come in italiano «qui si aspetta».
+
+| Forma | Esempio | Dalle lezioni |
+|---|---|---|
+| passivo, nome al singolare | Se habla inglés; Se ruega silencio (si parla inglese; si chiede silenzio) | lezione 59; questa lezione, riga 6 |
+| passivo, nome al plurale | Se venden recuerdos; Se alquilan bicicletas (si vendono ricordi; si affittano biciclette) | lezione 59 |
+| impersonale, senza nome | Aquí se espera mucho (qui si aspetta molto) | questa lezione, riga 10 |
+| impersonale, con un infinito come soggetto | Se prohíbe usar el móvil (è vietato usare il cellulare: in italiano non serve il si) | questa lezione, riga 7 |
+
+4. Ser e estar con aggettivi che cambiano senso (lezione 60). Ser dice come qualcuno o qualcosa è; estar dice come qualcuno sta adesso. In italiano c'è solo essere, e cambia l'aggettivo: «noioso» per come si è, «annoiato» per come si sta.
+
+| Aggettivo | Con ser | Con estar | Dalle lezioni |
+|---|---|---|---|
+| aburrido | noioso: Tú no eres aburrido (tu non sei noioso) | annoiato: Estoy aburrida (sono annoiata) | lezione 60 |
+| listo | intelligente: Soy muy listo (sono molto intelligente) | pronto: ¿Estás listo para cenar? (sei pronto per cenare?) | lezione 60 |
+| rico | ricco: non ancora in un dialogo | buono, di cibo: La comida está muy rica (il cibo è molto buono) | lezione 60 |
+
+5. Verbi di cambiamento (lezioni 40, 61). Ponerse e quedarse con un aggettivo o una frase: l'inglese dice «go», «get» o «become»; in italiano spesso basta un verbo solo. Quedarse vuol dire anche «restare», come in nos quedamos en casa (lezione 44): restiamo a casa.
+
+| Verbo | Con | Significato | Dalle lezioni |
+|---|---|---|---|
+| ponerse | rojo, nervioso, enfermo | arrossire, innervosirsi, ammalarsi | Me puse rojo (lezione 61); Me puse enfermo (lezione 40); Me he puesto nerviosa (questa lezione, riga 9) |
+| quedarse | en blanco, callado | bloccarsi, restare zitto | Me quedé en blanco; Me quedé callado (lezione 61) |
+| volverse | loco | impazzire | non ancora in un dialogo |
+| hacerse | rico, famoso | diventare (ricco, famoso) | non ancora in un dialogo |
+
+6. Llevar, seguir e ir con il gerundio (lezioni 24, 39, 62). Ognuno indica un tipo diverso di azione in corso: da quanto dura, che continua, o che cambia poco alla volta.
+
+| Frase | Significato | Dalle lezioni |
+|---|---|---|
+| llevar + tempo + gerundio | da un tempo: Llevo dos horas esperando (aspetto da due ore) | lezione 39 (Llevo tres años pidiendo); lezione 62 |
+| seguir + gerundio | continuare: Siga esperando (continui ad aspettare) | lezione 62 |
+| ir + gerundio | un cambiamento poco alla volta: La cola va bajando (la fila si sta accorciando) | lezione 62 |
+| estar + gerundio | in corso adesso: Estoy trabajando (sto lavorando) | lezione 24 |
+
+Questa settimana si chiude così: queste forme tornano nelle lezioni che seguono, e ogni volta suoneranno un po' più familiari.
+
 == 64 B1
 numeral: Lección sesenta y cuatro
 numeral.pron.en: lék*cion* sé*ssén*ta i *coua*tro
+numeral.pron.it: lek*θion* se*ssen*ta i *cua*tro
 title: Las Meninas
 title.en: The Ladies-in-waiting
+title.it: Las Meninas
 
 voices: m m m m m m m m m m m m m m m
 dialogue:
 - Este cuadro fue pintado por Velázquez en mil seiscientos cincuenta y seis.
   en: This painting was painted by Velázquez in 1656.
   pron.en: … pin*ta*do … mil séïss*cién*toss cin*couén*ta …
+  it: Questo quadro fu dipinto da Velázquez nel 1656.
+  pron.it: … pin*ta*do … mil seis*θien*tos θin*cuen*ta …
 - ¿Lo conocen? Seguro.
   en: Do you know it? I'm sure you do.
   pron.en: … co*no*cén …
+  it: Lo conoscete? Di sicuro.
+  pron.it: … co*no*θen …
 - Hoy está en el Museo del Prado, en Madrid.
   en: Today it is in the Prado Museum, in Madrid. (Today it is in the Museum of the Prado, in Madrid.)
+  it: Oggi è al Museo del Prado, a Madrid.
 - La escena parece fácil, pero no lo es.
   en: The scene looks easy, but it is not. (but not it is)
   pron.en: … éss*cé*na …
+  it: La scena sembra facile, ma non lo è.
+  pron.it: … es*θe*na …
 - Es una gran obra.
   en: It is a great work of art.
   pron.en: … *o*bra
+  it: È una grande opera.
+  pron.it: … *o*bra
 - Delante está la infanta Margarita, con sus meninas.
   en: In front is the infanta Margarita, with her meninas.
   pron.en: … in*fan*ta marga*ri*ta …
+  it: Davanti c'è l'infanta Margherita, con le sue meninas.
+  pron.it: … in*fan*ta marga*ri*ta …
 - Las meninas son las damas que están con ella.
   en: The meninas are the ladies who are with her.
   pron.en: … *da*mass …
+  it: Le meninas sono le damigelle che stanno con lei.
+  pron.it: … *da*mas …
 - A la izquierda hay un pintor con un pincel: el que pinta es el propio Velázquez.
   en: On the left there is a painter with a brush: the one who paints is Velázquez himself. (the own Velázquez)
   pron.en: … iç*kiér*da … pin*tor* … pin*cél* … *pro*pio …
+  it: A sinistra c'è un pittore con un pennello: quello che dipinge è lo stesso Velázquez.
+  pron.it: … iθ*chier*da … pin*tor* … pin*θel* … *pro*pio …
 - Al fondo, en un espejo, se ven el rey y la reina.
   en: At the back, in a mirror, the king and the queen can be seen. (At the back, in a mirror, one sees the king and the queen.)
   pron.en: … éss*pé*Ho … bén … réï … *réï*na
+  it: Sullo sfondo, in uno specchio, si vedono il re e la regina.
+  pron.it: … es*pe*χo … ben … rrei … *rrei*na
 - En la puerta hay un hombre que mira la escena.
   en: In the doorway there is a man who is watching the scene. (In the door there is a man who looks at the scene.)
+  it: Sulla porta c'è un uomo che guarda la scena.
 - Hay también dos enanos.
   en: There are also two dwarfs.
   pron.en: … é*na*noss
+  it: Ci sono anche due nani.
+  pron.it: … e*na*nos
 - Y un perro grande.
   en: And a big dog.
   pron.en: … *pé*rro …
+  it: E un cane grande.
+  pron.it: … *pe*rro …
 - ¿Qué está pintando el pintor? Es una pregunta que el cuadro no contesta.
   en: What is the painter painting? (What is painting the painter?) It is a question the picture does not answer.
   pron.en: … pin*tan*do … pré*goun*ta … con*téss*ta
+  it: Che cosa sta dipingendo il pittore? È una domanda a cui il quadro non risponde.
+  pron.it: … pin*tan*do … pre*gun*ta … con*tes*ta
 - Muchos dicen que quien mira el cuadro está en el lugar del rey.
   en: Many people say that whoever looks at the picture is in the king's place. (Many say that who looks at the picture is in the place of the king.)
   pron.en: … kién … lou*gar* …
+  it: Molti dicono che chi guarda il quadro è al posto del re.
+  pron.it: … chien … lu*gar* …
 - Por eso, después de casi cuatrocientos años, la gente sigue mirándolo.
   en: That is why, after almost four hundred years, people keep on looking at it. (the people follows looking at-it)
   pron.en: … couatro*cién*toss … mi*ran*dolo
+  it: Per questo, dopo quasi quattrocento anni, la gente continua a guardarlo.
+  pron.it: … cuatro*θien*tos … mi*ran*dolo
 
 notes.en:
 1. Fue pintado por Velázquez: ser with a past participle is the passive. The participle agrees with the subject (pintado, pintada, pintados), and por names who did it, where English says "by". Fue is the preterite, because the painting was made once, in 1656.
@@ -1160,66 +1840,104 @@ notes.en:
 7. Está pintando: estar with the gerund, as in lesson 24. Mirándolo: the pronoun joins the gerund, as it joins the command levántate in lesson 16.
 8. Quien mira el cuadro: quien means "whoever" or "the one who" when it stands for a person. It takes a singular verb here (mira); the plural is quienes.
 
+notes.it:
+1. Fue pintado por Velázquez: il passivo con ser e il participio è quello italiano con essere: fu dipinto da Velázquez. Il participio concorda con il soggetto (pintado, pintada, pintados), e por, che dice chi l'ha fatto, si dice da. Fue è il pretérito indefinido, il passato remoto: il quadro è stato fatto una volta sola, nel 1656. In italiano di tutti i giorni si direbbe «è stato dipinto».
+2. ¿Lo conocen?: la guida parla a un gruppo di visitatori, e con un gruppo si usa ustedes, con il verbo alla terza persona plurale, conocen. In italiano è voi: lo conoscete? Il vosotros, con conocéis, è per gli amici e la famiglia. Per un italiano sono entrambi voi, e la differenza sta solo nel verbo spagnolo.
+3. Del Prado: de + el diventa del, come in italiano di + il diventa del (la puerta del dormitorio, lezione 12): qui spagnolo e italiano vanno d'accordo. Il ripasso della lezione 70 riprende i relativi.
+4. Las damas que están con ella: que è il relativo per persone e cose, e non si può togliere, né in spagnolo né in italiano. Contestar vuol dire «rispondere», non «contestare», che in italiano significa protestare; rispondere vuole la a, come in a cui: es una pregunta que el cuadro no contesta, è una domanda a cui il quadro non risponde.
+5. El que pinta: el que vuol dire «quello che» o «colui che», e concorda con la parola che sostituisce (el pintor, el que): in italiano quello che, quella che. Propio è come l'italiano proprio (la casa propria): qui vuol dire «stesso», lo stesso Velázquez.
+6. Se ven el rey y la reina: il passivo con se, come nella lezione 59, con un nome plurale: il verbo va al plurale, ven, non ve. In italiano, come in spagnolo, il verbo concorda con il nome: si vedono il re e la regina. Ver vuol dire «vedere», quindi se ven vuol dire «si vedono», cioè «si possono vedere».
+7. Está pintando: estar con il gerundio, come nella lezione 24: stare + gerundio, sta dipingendo. Mirándolo: il pronome si attacca al gerundio (guardandolo), come si attacca al comando levántate (lezione 16: alzati).
+8. Quien mira el cuadro: quien vuol dire «chi», e riferito a una persona. Ha il verbo al singolare: chi guarda è. Il plurale spagnolo è quienes, e in italiano si dice coloro che, perché chi non ha plurale.
+
 ex1:
 - La infanta fue pintada por Velázquez.
   en: The infanta was painted by Velázquez.
+  it: L'infanta fu dipinta da Velázquez.
 - Fue pintado en mil seiscientos cincuenta y seis.
   en: It was painted in 1656.
+  it: Fu dipinto nel 1656.
 - Las damas que están con ella son las meninas.
   en: The ladies who are with her are the meninas.
+  it: Le damigelle che stanno con lei sono le meninas.
 - Quien mira el cuadro se queda callado.
   en: Whoever looks at the picture goes quiet.
+  it: Chi guarda il quadro resta zitto.
 - La escena parece fácil.
   en: The scene looks easy.
+  it: La scena sembra facile.
 
 ex2:
 - Esta obra [fue] pintada por Velázquez.
   en: This work was painted by Velázquez.
+  it: Quest'opera fu dipinta da Velázquez.
 - El perro [está] delante.
   en: The dog is in front.
+  it: Il cane è davanti.
 - Las damas [que] están con ella.
   en: The ladies who are with her.
+  it: Le damigelle che stanno con lei.
 - [Quien] mira el cuadro está en el lugar del rey.
   en: Whoever looks at the picture is in the king's place.
+  it: Chi guarda il quadro è al posto del re.
 - Hay dos [enanos] y un perro grande.
   en: There are two dwarfs and a big dog.
+  it: Ci sono due nani e un cane grande.
 
 == 65 B1
 numeral: Lección sesenta y cinco
 numeral.pron.en: lék*cion* sé*ssén*ta i *cin*co
+numeral.pron.it: lek*θion* se*ssen*ta i *θin*co
 title: Dijo que vendría
 title.en: He said he'd come
+title.it: Ha detto che sarebbe venuto
 
 voices: m f m f m f m f m f m f
 dialogue:
 - ¿En qué le puedo ayudar?
   en: How can I help you? (In what can I help you?)
   pron.en: … ayou*dar*
+  it: Come posso aiutarLa?
+  pron.it: … aiu*dar*
 - Buenos días. Llamo por la avería del grifo. Ayer su fontanero me dijo que vendría por la mañana, y tenemos problemas con el agua de nuestra cocina.
   en: Good morning. I'm calling about the faulty tap. (I call for the fault of the tap.) Yesterday your plumber told me he would come in the morning, and we have problems with the water in our kitchen.
   pron.en: … abé*ri*a … *gri*fo … fonta*né*ro … bén*dri*a …
+  it: Buongiorno. Chiamo per il guasto del rubinetto. Ieri il Suo idraulico mi ha detto che sarebbe venuto di mattina, e abbiamo problemi con l'acqua della nostra cucina.
+  pron.it: … abe*ri*a … *gri*fo … fonta*ne*ro … ben*dri*a …
 - Un momento, por favor. Mire: aquí pone que ya ha salido.
   en: One moment, please. Look: it says here that he has already left. (here it puts that...)
+  it: Un momento, per favore. Guardi: qui c'è scritto che è già uscito.
 - ¿Cómo que ya ha salido? Pues no ha llegado.
   en: What do you mean, he has already left? (How that he has already left?) Well, he has not arrived.
+  it: Come sarebbe a dire che è già uscito? Beh, non è arrivato.
 - Está de camino, señora. Llega en media hora.
   en: He is on his way (He is of road), madam. He arrives in half an hour.
+  it: È per strada, signora. Arriva fra mezz'ora.
 - Llevo toda la mañana esperando, y tengo que trabajar.
   en: I've been waiting all morning, and I have to work. (I carry all the morning waiting.)
+  it: Aspetto da tutta la mattina, e devo lavorare.
 - Lo siento. Siga esperando, por favor, que ya viene.
   en: I'm sorry. (I feel it.) Keep waiting, please, he's coming now.
+  it: Mi dispiace. Continui ad aspettare, per favore, che sta arrivando.
 - Ha pasado media hora y no ha llegado.
   en: Half an hour has gone by and he has not arrived.
+  it: È passata mezz'ora e non è arrivato.
 - Pues le dije que llegaría en media hora. ¿Puede mirar por la ventana?
   en: Well, I told you he would arrive in half an hour. Can you look out of the window?
   pron.en: … yéga*ri*a …
+  it: Beh, Le ho detto che sarebbe arrivato fra mezz'ora. Può guardare dalla finestra?
+  pron.it: … gliega*ri*a …
 - Sí... Ya veo al fontanero.
   en: Yes... I can see the plumber now. (Already I see the plumber.)
+  it: Sì... Vedo già l'idraulico.
 - ¿Lo ve? ¿Y ya ha llegado?
   en: Can you see him? (Do you see it?) And has he arrived?
+  it: Lo vede? E è già arrivato?
 - Sí, es él, pero llama a la puerta de la vecina.
   en: Yes, it's him, but he's ringing at the neighbour's door. (Yes, it is him, but he calls at the door of the neighbour.)
   pron.en: … él … bé*ci*na
+  it: Sì, è lui, ma sta suonando alla porta della vicina.
+  pron.it: … el … be*θi*na
 
 notes.en:
 1. Avería is a fault or a breakdown, grifo is the tap, and fontanero is the plumber: the three words of this call.
@@ -1231,73 +1949,117 @@ notes.en:
 7. Le dije que llegaría en media hora: the same shift as in note 2, "I told you he would arrive in half an hour"; le is "to you", the usted form.
 8. Ya veo al fontanero: a before a person who is the object, as in conozco a su novia (lesson 22). A + el is al.
 
+notes.it:
+1. Avería è il guasto, grifo è il rubinetto e fontanero è l'idraulico: le tre parole della telefonata.
+2. Me dijo que vendría: il discorso riportato. Dopo un verbo al passato (dijo), il futuro delle parole diventa il condizionale: «verrà» diventa «sarebbe venuto».
+3. Aquí pone que ya ha salido: un cartello riporta al presente, come «dice che» per il parlato. Il perfetto resta, perché il giorno non è ancora finito: ha salido vuol dire «è già uscito».
+4. ¿Cómo que ya ha salido?: cómo que vuol dire «come sarebbe a dire che...?», un modo rapido per mostrare sorpresa. In italiano si dice «Come sarebbe a dire?».
+5. Está de camino: «è per strada», ma si dice anche en camino. Llega en media hora: en con un tempo vuol dire «fra», come in «fra mezz'ora».
+6. Siga esperando e mire: comandi di usted, come nella lezione 62 e nella tabella della lezione 63. L'impiegato parla a una sconosciuta con usted, quindi il comando è alla forma di Lei: Continui ad aspettare, Guardi.
+7. Le dije que llegaría en media hora: lo stesso spostamento della nota 2: «Le ho detto che sarebbe arrivato fra mezz'ora». Le è la forma di usted, «a Lei».
+8. Ya veo al fontanero: in spagnolo la a davanti a una persona che è complemento oggetto (conozco a su novia, lezione 22); in italiano non c'è preposizione: vedo l'idraulico. A + el diventa al, come a + il in italiano: al bar.
+
 ex1:
 - Dijo que vendría.
   en: He said he would come.
+  it: Ha detto che sarebbe venuto.
 - Dijo que llegaría a las doce.
   en: He said he would arrive at twelve.
+  it: Ha detto che sarebbe arrivato alle dodici.
 - Aquí pone que llega mañana.
   en: Here it says he arrives tomorrow.
+  it: Qui c'è scritto che arriva domani.
 - Voy a mirar por la ventana.
   en: I'm going to look out of the window.
+  it: Guardo dalla finestra tra poco.
 - Ya veo al vecino.
   en: I can see the neighbour now.
+  it: Vedo già il vicino.
 
 ex2:
 - Me dijo que [vendría] por la mañana.
   en: He told me he would come in the morning.
+  it: Mi ha detto che sarebbe venuto di mattina.
 - Le dije que [llegaría] a las doce.
   en: I told you he would arrive at twelve.
+  it: Le ho detto che sarebbe arrivato alle dodici.
 - Aquí [pone] que el fontanero llega hoy.
   en: It says here that the plumber arrives today.
+  it: Qui c'è scritto che l'idraulico arriva oggi.
 - ¿Cómo [que] no ha llegado?
   en: What do you mean, he has not arrived?
+  it: Come sarebbe a dire che non è arrivato?
 - Ya [veo] a la vecina por la ventana.
   en: I can see the neighbour out of the window now.
+  it: Vedo già la vicina dalla finestra.
 
 == 66 B1
 numeral: Lección sesenta y seis
 numeral.pron.en: lék*cion* sé*ssén*ta i séïss
+numeral.pron.it: lek*θion* se*ssen*ta i seis
 title: Busco un piso que tenga terraza
 title.en: I'm looking for a flat with a terrace
+title.it: Cerco un appartamento con terrazza
 
 voices: m f m f m f m f m f m f m
 dialogue:
 - Buenos días. ¿Qué buscan?
   en: Good morning. What are you looking for? (What do you look for?)
   pron.en: … *bouss*can
+  it: Buongiorno. Cosa cercate?
+  pron.it: … *bus*can
 - Un piso que tenga terraza, y que sea tranquilo, porque mi esposa trabaja de noche.
   en: A flat that has a terrace, and that is quiet, because my wife works at night. (works of night)
   pron.en: … *tén*ga té*rra*ça … *sé*a tran*ki*lo …
+  it: Un appartamento che abbia una terrazza, e che sia tranquillo, perché mia moglie lavora di notte.
+  pron.it: … *ten*ga te*rra*θa … *se*a tran*chi*lo …
 - ¿Y cuánto quieren pagar de alquiler al mes, más o menos?
   en: And how much do you want to pay in rent a month, more or less? (And how much do you want to pay of rent to the month, more or less?)
   pron.en: … alki*lér* …
+  it: E quanto volete pagare d'affitto al mese, più o meno?
+  pron.it: … alchi*ler* …
 - Pues que no cueste mucho. Nosotros no tenemos mucho dinero.
   en: Well, one that does not cost much. (Well, that it does not cost much.) We haven't got much money.
   pron.en: … *couéss*té …
+  it: Beh, che non costi molto. Noi non abbiamo molti soldi.
+  pron.it: … *cues*te …
 - Tengo un piso que tiene terraza, es exterior, es tranquilo y cuesta poco, y tiene la cocina nueva.
   en: I have a flat that has a terrace, it is an outside flat, it is quiet and it costs little, and it has a new kitchen.
   pron.en: … éssté*rior* … *couéss*ta …
+  it: Ho un appartamento che ha la terrazza, è esterno, è tranquillo e costa poco, e ha la cucina nuova.
+  pron.it: … este*rior* … *cues*ta …
 - ¿Y tiene ascensor? No quiero subir cuatro plantas a pie con la compra.
   en: Does it have a lift? I don't want to walk up four floors with the shopping. (to go up four floors on foot)
   pron.en: … asscén*ssor* … sou*bir* … *plan*tass …
+  it: E ha l'ascensore? Non voglio salire quattro piani a piedi con la spesa.
+  pron.it: … asθen*sor* … su*bir* … *plan*tas …
 - Sí, tiene ascensor. ¿Quieren verlo hoy?
   en: Yes, it has a lift. Do you want to see it today?
   pron.en: … *bér*lo …
+  it: Sì, ha l'ascensore. Volete vederlo oggi?
+  pron.it: … *ber*lo …
 - Claro. ¿Está en Madrid?
   en: Of course. (Clear.) Is it in Madrid?
+  it: Certo. È a Madrid?
 - Es precioso, pero está un poco lejos.
   en: It's lovely (It's precious), but it's a bit far.
+  it: È bellissimo, ma è un po' lontano.
 - ¿Lejos de dónde?
   en: Far from where?
+  it: Lontano da dove?
 - De Madrid, claro.
   en: From Madrid, of course. (Of Madrid, clear.)
+  it: Da Madrid, certo.
 - ¿Y dónde está exactamente?
   en: And where exactly is it?
   pron.en: … ék*sac*ta-*mén*té
+  it: E dov'è esattamente?
+  pron.it: … ek*sac*ta-*men*te
 - Está en Soria, a más de doscientos kilómetros de Madrid.
   en: It's in Soria, more than two hundred kilometres from Madrid.
   pron.en: … *so*ria … doss*cién*toss …
+  it: È a Soria, a più di duecento chilometri da Madrid.
+  pron.it: … *so*ria … dos*θien*tos …
 
 notes.en:
 1. ¿Qué buscan?: the agent speaks to two people, so 'you' is plural and the verb takes the plural form, buscan, quieren; in Spain vosotros is used only among friends and family.
@@ -1309,84 +2071,136 @@ notes.en:
 7. Quiero verlo: the pronoun joins the infinitive, as ayudarme did in lesson 45. Lo is the flat.
 8. Soria is a small city north-east of Madrid, in Castilla y León.
 
+notes.it:
+1. ¿Qué buscan?: l'agente parla a due persone, con ustedes: il verbo è alla terza persona plurale, buscan, quieren, e in italiano è voi (Cosa cercate?). Il vosotros, con la seconda persona plurale, si usa solo tra amici e in famiglia.
+2. Un piso que tenga terraza: i due cercano un appartamento che non conoscono ancora, quindi il verbo dopo que va al congiuntivo, tenga, e sea in que sea tranquilo. In italiano il congiuntivo è lo stesso: abbia, sia. Pues que no cueste mucho è lo stesso, con l'appartamento sottinteso: che non costi molto.
+3. Pagar de alquiler: alquiler è «affitto», e de alquiler vuol dire «d'affitto». Il piso affittato è un appartamento.
+4. Tengo un piso que tiene terraza: l'agente ha già l'appartamento, quindi il verbo è all'indicativo, tiene. In italiano la differenza si sente nel congiuntivo: ho un appartamento che ha la terrazza, cerco un appartamento che abbia la terrazza.
+5. Cuesta poco e no cueste mucho: costar, «costare», cambia la o in ue (cuesta, cueste). In italiano costare non cambia: costa, e costi al congiuntivo, come nella nota 2.
+6. Es exterior: un appartamento che si affaccia sulla strada o su uno spazio aperto, non su un cortile interno. Ascensor è «ascensore», quasi la stessa parola.
+7. Quiero verlo: il pronome si attacca all'infinito, come ayudarme nella lezione 45. Lo è l'appartamento. In italiano si può dire «lo voglio vedere» o «voglio vederlo».
+8. Soria è una piccola città a nord-est di Madrid, in Castiglia e León.
+
 culture.en:
 Terraza is also the tables set outside a bar, where people sit in the sun in good weather. Sitting at a terraza with a coffee in the sun is a common habit in Spain in spring and summer.
+
+culture.it:
+La terraza è anche l'insieme dei tavolini messi fuori dal bar, dove la gente si siede al sole quando fa bel tempo. In Italia si dice «dehors» o «tavolini all'aperto». Sedersi alla terraza con un caffè al sole è un'abitudine comune in Spagna in primavera e in estate, come in Italia.
 
 aside.en:
 Two thirds of the course are behind you. Keep going at your own pace: each lesson asks a little more, and you are ready for it.
 
+aside.it:
+Ormai i due terzi del corso sono alle tue spalle. Continua al tuo ritmo: ogni lezione chiede un po' di più, e sei pronto per affrontarla.
+
 ex1:
 - Buscan una casa que tenga cocina nueva.
   en: They are looking for a house that has a new kitchen.
+  it: Cercano una casa che abbia la cucina nuova.
 - Tengo un piso que tiene ascensor.
   en: I have a flat that has a lift.
+  it: Ho un appartamento che ha l'ascensore.
 - Quiero un piso que sea tranquilo.
   en: I want a flat that is quiet.
+  it: Voglio un appartamento che sia tranquillo.
 - El piso cuesta poco de alquiler.
   en: The flat costs little to rent.
+  it: L'appartamento costa poco in affitto.
 - Quiero verla mañana.
   en: I want to see it tomorrow.
+  it: Voglio vederla domani.
 
 ex2:
 - Buscamos una casa que [sea] tranquila.
   en: We are looking for a house that is quiet.
+  it: Cerchiamo una casa che sia tranquilla.
 - Tengo una casa que [tiene] cuatro plantas.
   en: I have a house that has four floors.
+  it: Ho una casa che ha quattro piani.
 - Quieren una casa que [tenga] ascensor.
   en: They want a house that has a lift.
+  it: Vogliono una casa che abbia l'ascensore.
 - Tengo un piso que [cuesta] poco de alquiler.
   en: I have a flat that costs little to rent.
+  it: Ho un appartamento che costa poco in affitto.
 - Quiero [llamarlo] hoy.
   en: I want to call him today.
+  it: Voglio chiamarlo oggi.
 
 == 67 B1
 numeral: Lección sesenta y siete
 numeral.pron.en: lék*cion* sé*ssén*ta i *sié*té
+numeral.pron.it: lek*θion* se*ssen*ta i *sie*te
 title: Lo bueno es que...
 title.en: The good thing is that...
+title.it: Il bello è che...
 
 voices: m f m f m f m f m f m f m f m f
 dialogue:
 - El coche se ha parado en la autopista.
   en: The car has stopped on the motorway. (The car has stopped itself on the motorway.)
   pron.en: … pa*ra*do … aouto*piss*ta
+  it: La macchina si è fermata in autostrada.
+  pron.it: … pa*ra*do … auto*pis*ta
 - ¡Qué mala suerte! ¿Y ahora qué hacemos? ¿Vamos a pasar la noche aquí?
   en: What bad luck! And now what do we do? Are we going to spend the night here? (Are we going to pass the night here?)
   pron.en: … a*cé*moss …
+  it: Che sfortuna! E adesso che cosa facciamo? Passiamo qui la notte?
+  pron.it: … a*θe*mos …
 - Yo llamo a la grúa y esperamos en el coche.
   en: I'll call the tow truck and we'll wait in the car.
   pron.en: … *grou*a … ésspé*ra*moss …
+  it: Io chiamo il carro attrezzi, e aspettiamo in macchina.
+  pron.it: … *gru*a … espe*ra*mos …
 - Lo bueno es que tenemos el móvil.
   en: The good [thing] is that we have a mobile phone.
+  it: Il bello è che abbiamo il cellulare.
 - Lo malo es que no hay ninguna gasolinera.
   en: The bad thing is that there is no petrol station.
   pron.en: … *ma*lo … gassoli*né*ra
+  it: Il brutto è che non c'è nessuna stazione di servizio.
+  pron.it: … *ma*lo … gassoli*ne*ra
 - Lo bueno es que hace sol.
   en: The good thing is that it is sunny. (it makes sun)
+  it: Il bello è che fa sole.
 - Tengo ganas de llegar a casa.
   en: I want to get home. (I have desire of getting home.)
   pron.en: … *ga*nass …
+  it: Ho voglia di arrivare a casa.
+  pron.it: … *ga*nas …
 - Y tengo las manos negras de aceite.
   en: And my hands are black with oil. (And I have the hands black of oil.)
   pron.en: … *né*grass …
+  it: E ho le mani nere d'olio.
+  pron.it: … *ne*gras …
 - Lo malo es que la grúa tarda tres horas.
   en: The bad thing is that the tow truck takes three hours.
+  it: Il brutto è che il carro attrezzi ci mette tre ore.
 - Lo bueno es que tenemos comida.
   en: The good thing is that we have some food.
+  it: Il bello è che abbiamo da mangiare.
 - Lo malo es que solo tenemos bombones.
   en: The bad thing is that we only have chocolates.
+  it: Il brutto è che abbiamo solo cioccolatini.
 - Lo bueno es que son de los buenos.
   en: The good thing is that they are the good kind. (they are of the good ones)
+  it: Il bello è che sono di quelli buoni.
 - Lo que me preocupa es la avería. Tú eres muy optimista.
   en: What worries me is the breakdown. (The thing that worries me is the breakdown.) You are very optimistic.
   pron.en: … préo*cou*pa … opti*miss*ta
+  it: Quello che mi preoccupa è il guasto. Tu sei molto ottimista.
+  pron.it: … preo*cu*pa … opti*mis*ta
 - Lo mejor es que no es nada.
   en: The best thing is that it is nothing.
+  it: Il meglio è che non è niente.
 - Y entonces, ¿qué es lo que pasa?
   en: So what is actually happening? (And then, what is it that happens?)
+  it: E allora, che cosa succede?
 - Lo peor es que se me ha olvidado poner gasolina.
   en: The worst thing is that I forgot to put petrol in. (It has forgotten itself to me to put petrol in.)
   pron.en: … pé*or* … po*nér* gasso*li*na
+  it: Il peggio è che mi è passato di mente mettere benzina.
+  pron.it: … pe*or* … po*ner* gasso*li*na
 
 notes.en:
 1. Lo bueno, lo malo, lo mejor, lo peor: lo with a masculine adjective means "the good thing", "the bad thing", "the best", "the worst". Lo is neuter, so the adjective never agrees with a noun; it always takes the masculine form.
@@ -1397,81 +2211,129 @@ notes.en:
 6. Tú eres muy optimista: optimista has one form for a man and a woman, and it is close to the English "optimist", so it costs you nothing to learn.
 7. Se me ha olvidado poner gasolina: the involuntary se of lesson 57, with a person in front (me). The verb agrees with what is forgotten, here the infinitive, so it stays singular. Poner is the verb of lesson 34.
 
+notes.it:
+1. Lo bueno, lo malo, lo mejor, lo peor: lo con un aggettivo maschile vuol dire «il bello», «il brutto», «il meglio», «il peggio». L'aggettivo non concorda mai con un nome: il bello, il brutto, sempre al maschile.
+2. Lo bueno es que tenemos el móvil: la frase è seguita da que e da una frase: «il bello è che...».
+3. Ninguna gasolinera: ninguna si usa con un nome femminile, come nella lezione 46. Gasolinera è il distributore di benzina, cioè la stazione di servizio. La avería è femminile in spagnolo e il guasto è maschile in italiano.
+4. Tengo ganas de llegar a casa: tener ganas de con l'infinito vuol dire «avere voglia di»; il senso letterale è «ho voglia di arrivare a casa». In italiano è lo stesso: avere voglia di + infinito.
+5. Lo que me preocupa: lo que vuol dire «quello che» o «ciò che», con lo davanti, come il que dei relativi della lezione 64. Lo que pasa è «quello che succede».
+6. Tú eres muy optimista: optimista ha una sola forma per l'uomo e per la donna, come ottimista in italiano.
+7. Se me ha olvidado poner gasolina: il se involontario della lezione 57, con una persona davanti (me). Il verbo concorda con la cosa dimenticata, qui l'infinito, quindi resta al singolare. In italiano si dice «mi è passato di mente», come nella lezione 57. Poner è il verbo della lezione 34.
+
 ex1:
 - Lo bueno es que el coche es nuevo.
   en: The good thing is that the car is new.
+  it: Il bello è che la macchina è nuova.
 - Lo malo es que no tenemos dinero.
   en: The bad thing is that we have no money.
+  it: Il brutto è che non abbiamo soldi.
 - Lo mejor es que el piso es tranquilo.
   en: The best thing is that the flat is quiet.
+  it: Il meglio è che l'appartamento è tranquillo.
 - Lo que me preocupa es el precio.
   en: What worries me is the price.
+  it: Quello che mi preoccupa è il prezzo.
 - Lo peor es que llueve.
   en: The worst thing is that it is raining.
+  it: Il peggio è che piove.
 
 ex2:
 - Lo [bueno] es que la cocina es nueva.
   en: The good thing is that the kitchen is new.
+  it: Il bello è che la cucina è nuova.
 - Lo [malo] es que el piso no tiene ascensor.
   en: The bad thing is that the flat has no lift.
+  it: Il brutto è che l'appartamento non ha l'ascensore.
 - [Lo] que me gusta es la terraza.
   en: What I like is the terrace.
+  it: Quello che mi piace è la terrazza.
 - Lo [peor] es que la grúa tarda mucho.
   en: The worst thing is that the tow truck takes a long time.
+  it: Il peggio è che il carro attrezzi ci mette molto.
 - Mi hermana es muy [optimista].
   en: My sister is very optimistic.
+  it: Mia sorella è molto ottimista.
 
 == 68 B1
 numeral: Lección sesenta y ocho
 numeral.pron.en: lék*cion* sé*ssén*ta i *o*tcho
+numeral.pron.it: lek*θion* se*ssen*ta i *o*cio
 title: ¿Dónde estará?
 title.en: Where can she be?
+title.it: Dove sarà?
 
 voices: f m f m f m f m f m f m f m f m
 dialogue:
 - Serán las nueve y media. ¿Dónde estará?
   en: It must be about half past nine. (They will be the nine and a half.) Where can she be? (Where will she be?)
   pron.en: sé*ran* … éssta*ra*
+  it: Saranno le nove e mezza. Dove sarà?
+  pron.it: se*ran* … esta*ra*
 - Estará en el metro. Siempre llega tarde.
   en: She'll be on the metro. She always arrives late.
+  it: Sarà in metropolitana. Arriva sempre in ritardo.
 - ¿Y ha salido de casa?
   en: And has she left the house?
+  it: E è uscita di casa?
 - No lo sé. Aún no sé nada, y no quiero preocuparme demasiado.
   en: I don't know yet (still I know nothing), and I don't want to worry too much.
   pron.en: … a*oun* … préocou*par*mé …
+  it: Non lo so. Ancora non so niente, e non voglio preoccuparmi troppo.
+  pron.it: … a*un* … preocu*par*me …
 - Se habrá olvidado de la cita.
   en: She will have forgotten the appointment. (She will have forgotten herself of the appointment.)
   pron.en: … a*bra* …
+  it: Si sarà dimenticata dell'appuntamento.
+  pron.it: … a*bra* …
 - No se olvida nunca. Estará en camino.
   en: She never forgets. (She does not forget herself ever.) She'll be on her way.
   pron.en: … ol*bi*da …
+  it: Non si dimentica mai. Sarà per strada.
+  pron.it: … ol*bi*da …
 - Estará cansada: hoy ha trabajado mucho.
   en: She'll be tired: she has worked a lot today.
+  it: Sarà stanca: oggi ha lavorato molto.
 - Puede ser. Yo también estoy cansado.
   en: Maybe. (It can be.) I'm tired too.
   pron.en: … sér …
+  it: Può darsi. Anch'io sono stanco.
+  pron.it: … ser …
 - Pues yo quiero hablar con ella cuando llegue.
   en: Well, I want to talk to her when she gets here.
+  it: Allora io voglio parlarle quando arriverà.
 - Tendrá un buen motivo.
   en: She'll have a good reason.
   pron.en: tén*dra* … mo*ti*bo
+  it: Avrà un buon motivo.
+  pron.it: ten*dra* … mo*ti*bo
 - ¿Y si se ha quedado dormida?
   en: And what if she has fallen asleep? (And if she has stayed herself asleep?)
   pron.en: … dor*mi*da
+  it: E se si è addormentata?
+  pron.it: … dor*mi*da
 - Qué va. Será un retraso, nada más.
   en: No way. (What goes.) It'll just be a delay. (It will be a delay, nothing more.)
   pron.en: … sé*ra* … ré*tra*sso …
+  it: Ma figurati. Sarà un ritardo, niente di più.
+  pron.it: … se*ra* … rre*tra*sso …
 - Pues llevamos una hora esperando.
   en: Well, we've been waiting for an hour. (Well, we carry an hour waiting.)
   pron.en: … yé*ba*moss …
+  it: Allora aspettiamo da un'ora.
+  pron.it: … glie*ba*mos …
 - Ya lo sé. Son casi las diez.
   en: I know. (Already I know it.) It's almost ten.
+  it: Lo so già. Sono quasi le dieci.
 - ¿Y si la llamamos?
   en: And what if we call her?
   pron.en: … ya*ma*moss
+  it: E se la chiamiamo?
+  pron.it: … glia*ma*mos
 - No hace falta. Ahí está: lleva una hora en la mesa de al lado.
   en: There's no need. (It does not make need.) There she is: she has been at the next table for an hour.
   pron.en: … a*i* …
+  it: Non c'è bisogno. Eccola: è da un'ora al tavolo accanto.
+  pron.it: … a*i* …
 
 notes.en:
 1. Serán las nueve y media: the future of ser makes a guess about the time, "it must be ...". The plural serán goes with las nueve y media, as son goes with the same time when it is sure.
@@ -1481,82 +2343,132 @@ notes.en:
 5. Hoy ha trabajado mucho: the perfect for today, as in lesson 50, because the day is not over.
 6. Lleva una hora en la mesa de al lado: llevar with a time, as in lesson 39 and lesson 62, here with a place. Al lado is "next to", as in lesson 47.
 
+notes.it:
+1. Serán las nueve y media: il futuro di ser fa una supposizione sull'ora: saranno le nove e mezza. Il plurale serán va con las nueve y media, come son va con la stessa ora quando si è sicuri: sono le nove e mezza.
+2. Estará en el metro: il futuro di estar fa una supposizione su adesso: sarà in metropolitana. Sono i futuri della lezione 44, usati per supporre invece che per promettere.
+3. Se habrá olvidado: habrá con il participio è il futuro anteriore: si sarà dimenticata. È un primo sguardo; ci torneremo.
+4. Estará cansada: la stessa supposizione. Il condizionale, estaría, fa lo stesso tipo di supposizione sul passato; ci torneremo.
+5. Hoy ha trabajado mucho: il perfetto per oggi, come nella lezione 58, perché la giornata non è ancora finita. In italiano è lo stesso: oggi ho lavorato molto.
+6. Lleva una hora en la mesa de al lado: llevar con un tempo, come nelle lezioni 39 e 62, qui con un luogo. Al lado è «accanto», come nella lezione 47.
+
 culture.en:
 A las nueve is "at nine o'clock". To say "about nine", Spanish says sobre las nueve.
+
+culture.it:
+A las nueve vuol dire «alle nove» in punto. Per «verso le nove» lo spagnolo dice sobre las nueve, con sobre; in italiano si dice «verso le nove» o «intorno alle nove».
 
 ex1:
 - Serán las diez.
   en: It must be ten o'clock.
+  it: Saranno le dieci.
 - Estará en casa.
   en: She'll be at home.
+  it: Sarà a casa.
 - Estará en el trabajo.
   en: He'll be at work.
+  it: Sarà al lavoro.
 - Habrá llegado ya.
   en: He will have arrived already.
+  it: Sarà già arrivato.
 - Lleva tres horas en el metro.
   en: She has been on the metro for three hours.
+  it: È da tre ore in metropolitana.
 
 ex2:
 - [Serán] las nueve.
   en: It must be nine o'clock.
+  it: Saranno le nove.
 - Estará en [casa].
   en: She'll be at home.
+  it: Sarà a casa.
 - [Estará] en el coche.
   en: She'll be in the car.
+  it: Sarà in macchina.
 - [Habrá] salido de casa.
   en: She will have left the house.
+  it: Sarà uscita di casa.
 - Lleva una hora en la [cola].
   en: She has been in the queue for an hour.
+  it: È da un'ora in fila.
 
 == 69 B1
 numeral: Lección sesenta y nueve
 numeral.pron.en: lék*cion* sé*ssén*ta i *noué*bé
+numeral.pron.it: lek*θion* se*ssen*ta i *nue*be
 title: Las Fallas
 title.en: The Fallas
+title.it: Las Fallas
 
 voices: m m m m m m m m m m m m m m
 dialogue:
 - En Valencia, del quince al diecinueve de marzo, se celebran las Fallas.
   en: In Valencia, from the fifteenth to the nineteenth of March, the Fallas are celebrated. (The Fallas celebrate themselves.)
   pron.en: … *kin*cé … diéci*noué*bé … cé*lé*bran … *fa*yass
+  it: A Valencia, dal quindici al diciannove di marzo, si celebrano le Fallas.
+  pron.it: … *chin*θe … dieθi*nue*be … θe*le*bran … *fa*glias
 - Las fallas son monumentos de madera y cartón que construyen los grupos de vecinos durante meses.
   en: The fallas are monuments of wood and cardboard that groups of neighbours build over many months. (... that groups of neighbours build during months.)
   pron.en: … monou*mén*toss … ma*dé*ra … car*ton* … conss*trou*yén … *grou*poss … dou*ran*té *mé*sséss
+  it: Le fallas sono monumenti di legno e cartone che i gruppi di vicini costruiscono per mesi.
+  pron.it: … monu*men*tos … ma*de*ra … car*ton* … cons*tru*ien … *gru*pos … du*ran*te *me*sses
 - Muchos son satíricos: se ríen de políticos y de famosos.
   en: Many are satirical: they make fun of politicians and famous people. (They laugh of politicians and of famous people.)
   pron.en: … sa*ti*ricoss … *ri*én … po*li*ticoss … fa*mo*ssoss
+  it: Molti sono satirici: si prendono in giro politici e personaggi famosi.
+  pron.it: … sa*ti*ricos … *rri*en … po*li*ticos … fa*mo*ssos
 - Cada falla tiene muchos ninots: figuras que representan a personas.
   en: Each falla has many ninots: figures that represent people.
   pron.en: … ni*nots* fi*gou*rass … répré*ssén*tan …
+  it: Ogni falla ha molti ninots: figure che rappresentano persone.
+  pron.it: … ni*nots* fi*gu*ras … rrepre*ssen*tan …
 - Todos los días, a las dos de la tarde, se oye la mascletá en la plaza del Ayuntamiento.
   en: Every day at two in the afternoon, the mascletá can be heard in the Town Hall square. (it hears itself)
   pron.en: … *o*yé … massclé*ta* …
+  it: Ogni giorno, alle due del pomeriggio, si sente la mascletà nella plaza del Ayuntamiento.
+  pron.it: … *o*ie … mascle*ta* …
 - Es una serie de petardos que suenan muy fuerte.
   en: It is a series of firecrackers that sound very loud. (... that sound very strong.)
   pron.en: … *sé*rié … pé*tar*doss … *soué*nan …
+  it: È una serie di petardi che fanno molto rumore.
+  pron.it: … *se*rie … pe*tar*dos … *sue*nan …
 - La gente que está en la plaza se tapa los oídos.
   en: The people in the square cover their ears. (The people in the square cover themselves the ears.)
   pron.en: … *ta*pa … o*i*doss
+  it: La gente che è in piazza si tappa le orecchie.
+  pron.it: … *ta*pa … o*i*dos
 - La noche del diecinueve de marzo, día de San José, se queman las fallas.
   en: On the night of 19 March, Saint Joseph's day, the fallas are burned. (the fallas burn themselves)
   pron.en: … san Ho*ssé* … *ké*man …
+  it: La notte del diciannove di marzo, festa di San Giuseppe, si bruciano le fallas.
+  pron.it: … san χo*sse* … *che*man …
 - Antes, se vota un ninot: el que la gente quiere salvar.
   en: Before that, one ninot is voted for: the one the people want to save.
   pron.en: … *bo*ta … ni*not* … sal*bar*
+  it: Prima si vota un ninot: quello che la gente vuole salvare.
+  pron.it: … *bo*ta … ni*not* … sal*bar*
 - Ese ninot se llama el ninot indultado.
   en: That ninot is called (calls itself) the ninot indultado, the pardoned ninot.
   pron.en: … indoul*ta*do
+  it: Quel ninot si chiama il ninot indultado, il ninot graziato.
+  pron.it: … indul*ta*do
 - Se queda en un museo.
   en: It stays in a museum.
+  it: Resta in un museo.
 - El resto de las fallas arde en la calle, y la gente mira.
   en: The rest of the fallas burn in the street, and the people watch.
   pron.en: … *réss*to … *ar*dé …
+  it: Il resto delle fallas brucia in strada, e la gente guarda.
+  pron.it: … *rres*to … *ar*de …
 - Al final de la noche solo queda ceniza.
   en: At the end of the night only ash is left. (only remains ash)
   pron.en: … cé*ni*ça
+  it: Alla fine della notte resta solo cenere.
+  pron.it: … θe*ni*θa
 - Y al año siguiente, se construyen las fallas otra vez.
   en: And the next year, the fallas are built again. (build themselves)
   pron.en: … si*guién*té …
+  it: E l'anno seguente si costruiscono di nuovo le fallas.
+  pron.it: … si*ghien*te …
 
 notes.en:
 1. Se celebran las Fallas: the passive se, as in lesson 59. The verb agrees with the plural noun, so it is celebran. La falla is one monument; las Fallas is the festival as a whole.
@@ -1566,80 +2478,114 @@ notes.en:
 5. Se queda en un museo: quedarse means "to stay", as in lesson 44, here for an object that stays where it is put.
 6. Se construyen las fallas otra vez: the passive se again, with a plural noun, so the verb is plural.
 
+notes.it:
+1. Se celebran las Fallas: il se passivo, come nella lezione 59. Il verbo concorda con il nome plurale, quindi celebran; in italiano è lo stesso: si celebrano le Fallas. La falla è un solo monumento; las Fallas è la festa nel suo insieme.
+2. Se oye la mascletá: il se passivo con un nome singolare, quindi il verbo resta al singolare. Oye è la forma di oír, «sentire»: si sente la mascletà.
+3. Se tapa los oídos: il se riflessivo, con una parte del corpo come oggetto, vuol dire che ognuno si tappa le proprie orecchie. In spagnolo e in italiano le parti del corpo vogliono l'articolo, non l'aggettivo possessivo: si tapa los oídos, si tappa le orecchie.
+4. El que la gente quiere salvar: el que vuol dire «quello che» e concorda con il ninot che sostituisce. Dopo la gente il verbo è al singolare, quiere: la gente vuole.
+5. Se queda en un museo: quedarse vuol dire «restare», come nella lezione 44, qui per un oggetto che resta dove è stato messo: resta in un museo.
+6. Se construyen las fallas otra vez: il se passivo ancora, con un nome plurale, quindi il verbo è plurale: si costruiscono le fallas.
+
 ex1:
 - Se construye una falla grande.
   en: A big falla is being built.
+  it: Si costruisce una falla grande.
 - Se venden recuerdos de Valencia.
   en: Souvenirs of Valencia are sold.
+  it: Si vendono souvenir di Valencia.
 - Se oye un ruido muy fuerte.
   en: A very loud noise can be heard.
+  it: Si sente un rumore molto forte.
 - Se vota en la plaza.
   en: Voting takes place in the square.
+  it: Si vota in piazza.
 - La falla que está en la plaza es muy grande.
   en: The falla that is in the square is very big.
+  it: La falla che è in piazza è molto grande.
 
 ex2:
 - Se [celebran] las fallas en marzo.
   en: The fallas are held in March.
+  it: Le fallas si celebrano a marzo.
 - Se [oyen] los petardos.
   en: The firecrackers can be heard.
+  it: Si sentono i petardi.
 - El [que] está en el museo es muy bonito.
   en: The one that is in the museum is very pretty.
+  it: Quello che è nel museo è molto bello.
 - El ninot se [queda] en la plaza.
   en: The ninot stays in the square.
+  it: Il ninot resta in piazza.
 - Se [construyen] los ninots con cartón.
   en: The ninots are built with cardboard.
+  it: I ninots si costruiscono con il cartone.
 
 == 70 B1
 kind: revision
 numeral: Lección setenta
 numeral.pron.en: lék*cion* sé*tén*ta
+numeral.pron.it: lek*θion* se*ten*ta
 title: Revisión y notas
 title.en: Revision and notes
+title.it: Ripasso e note
 
 voices: f m f m f m f m f m f m f m
 dialogue:
 - Mira este cuadro. ¿Quién lo habrá pintado?
   en: Look at this painting. Who can have painted it? (Who will have painted it?)
+  it: Guarda questo quadro. Chi l'avrà dipinto?
   refs: 64 68
 - Será de alguien muy famoso: está en el Prado.
   en: It must be by someone very famous (It will be of someone very famous): it's in the Prado.
+  it: Sarà di qualcuno molto famoso: è al Prado.
   refs: 29 64 68
 - Pues lo que yo veo son puertas y ventanas.
   en: Well, what I can see is doors and windows.
+  it: Beh, quello che vedo io sono porte e finestre.
   refs: 12 67
 - Será arte moderno. Lo bueno es que no hay cola.
   en: It must be modern art. (It will be modern art.) The good thing is that there's no queue.
+  it: Sarà arte moderna. Il bello è che non c'è fila.
   refs: 67 68
 - ¿Y qué pone el cartel?
   en: And what does the sign say? (And what puts the sign?)
+  it: E che cosa dice il cartello?
   refs: 59 65
 - Pone que está prohibido tocarlo.
   en: It says touching it is forbidden. (It puts that it is forbidden to touch it.)
+  it: Dice che è vietato toccarlo.
   refs: 51 63
 - Mi hermana me dijo que me gustaría mucho.
   en: My sister told me I would like it a lot. (it would please me a lot)
+  it: Mia sorella mi ha detto che mi piacerebbe molto.
   refs: 19 65
 - Puede que te guste, pero yo no lo entiendo.
   en: You may like it (It can be that it pleases you), but I don't understand it.
+  it: Può darsi che ti piaccia, ma io non lo capisco.
   refs: 50 54
 - Lo peor es que llevamos media hora mirándolo.
   en: The worst thing is that we've been looking at it for half an hour. (we carry half an hour looking at it)
+  it: Il peggio è che lo stiamo guardando da mezz'ora.
   refs: 62 64 67
 - Espera. Aquí abajo pone algo en rojo.
   en: Wait. Down here it says something in red.
+  it: Aspetta. Qui sotto c'è scritto qualcosa in rosso.
   refs: 36 61 65
 - Léelo tú, que yo no veo bien.
   en: You read it, I can't see well.
+  it: Leggilo tu, che io non vedo bene.
   refs: 34 57
 - Pone: usted está aquí.
   en: It says: you are here.
+  it: Dice: Lei è qui.
   refs: 63 65
 - Entonces no es un cuadro.
   en: Then it's not a painting.
+  it: Allora non è un quadro.
   refs: 64
 - No. Es el plano del museo.
   en: No. It's the floor plan of the museum.
+  it: No. È la pianta del museo.
   refs: 45 64
 
 notes.en:
@@ -1705,57 +2651,149 @@ Nothing in this lesson needs to be learnt by heart. The passive, reported speech
 
 That closes the week: the passive, the reported speech and the subjunctive come back in every lesson ahead, and each time they will feel a little more familiar.
 
+notes.it:
+Niente in questa lezione va imparato a memoria. Il passivo, il discorso riportato e il congiuntivo sono la parte più difficile della settimana, e i dubbi sono normali. Ognuno torna nelle lezioni che seguono, quindi usa le tabelle come promemoria, non come regole da mandare a memoria.
+1. Il passivo con ser e estar (lezioni 8 e 64). Ser con il participio dice l'azione: qualcosa è stato fatto da qualcuno; estar con il participio dice lo stato che ne risulta. In italiano c'è solo essere: cambia il senso, non il verbo.
+
+| Forma | Esempio | Dalle lezioni |
+|---|---|---|
+| ser + participio, l'azione | Este cuadro fue pintado por Velázquez (questo quadro fu dipinto da Velázquez) | lezione 64 |
+| estar + participio, lo stato | Pero hoy es domingo y está cerrada (ma oggi è domenica ed è chiusa) | lezione 8 |
+| passivo si, nome plurale | Se ven el rey y la reina (si vedono il re e la regina) | lezione 64 |
+
+2. Discorso riportato (lezioni 63, 65). Dopo un verbo al passato, il futuro delle parole diventa condizionale. Un cartello riferisce al presente, e il perfetto resta se il giorno non è ancora finito.
+
+| Riferire | Esempio | Dalle lezioni |
+|---|---|---|
+| dijo que + condizionale | Me dijo que vendría (mi ha detto che sarebbe venuto) | lezione 65 |
+| dije que + condizionale | Le dije que llegaría en media hora (Le ho detto che sarebbe arrivato fra mezz'ora) | lezione 65 |
+| pone que + perfetto, un cartello | Aquí pone que ya ha salido (qui c'è scritto che è già uscito) | lezioni 63 e 65 |
+| pone + presente, un cartello | Pone: usted está aquí (c'è scritto: Lei è qui) | questa lezione, riga 12 |
+
+3. Relativi (lezioni 64, 66). Que è il relativo più usato. Quien vale per una persona, e el que, «quello che», concorda con ciò che sostituisce. Dopo una cosa che si cerca e non si conosce segue il congiuntivo; dopo una cosa conosciuta, l'indicativo.
+
+| Relativo | Esempio | Dalle lezioni |
+|---|---|---|
+| que, per persone e cose | Las damas que están con ella (le damigelle che stanno con lei) | lezione 64 |
+| quien, chi | Quien mira el cuadro (chi guarda il quadro) | lezione 64 |
+| el que, quello che | El que pinta es el propio Velázquez (quello che dipinge è lo stesso Velázquez) | lezione 64 |
+| que + indicativo, cosa conosciuta | Tengo un piso que tiene terraza (ho un appartamento che ha la terrazza) | lezione 66 |
+| que + congiuntivo, cosa non conosciuta | Busco un piso que tenga terraza (cerco un appartamento che abbia la terrazza) | lezione 66 |
+
+4. Lo + aggettivo, e lo que (lezioni 47, 67). Lo con un aggettivo maschile vuol dire il bello, il brutto, il meglio, il peggio. Lo que vuol dire «quello che» o «ciò che».
+
+| Espressione | Significato | Dalle lezioni |
+|---|---|---|
+| lo bueno, lo malo | il bello, il brutto | lezione 67 |
+| lo mejor, lo peor | il meglio, il peggio | lezione 47 (lo mejor del piso); lezione 67 (lo peor) |
+| lo que + verbo | quello che | lezione 67 (lo que me preocupa, lo que pasa); questa lezione, riga 3 |
+
+5. Futuro e condizionale di probabilità (lezione 68). Una supposizione sul presente si fa con il futuro; una supposizione sul passato si fa con il condizionale.
+
+| Forma | Esempio | Significato | Dalle lezioni |
+|---|---|---|---|
+| futuro di estar | Estará en el metro | sarà in metropolitana (probabilmente è in metro) | lezione 68 |
+| futuro di ser, con l'ora | Serán las nueve y media | saranno le nove e mezza | lezione 68 |
+| futuro di estar | Estará cansada | sarà stanca | lezione 68 |
+| futuro anteriore, primo sguardo | Se habrá olvidado | si sarà dimenticato | lezione 68 |
+| condizionale, supposizione sul passato | Estaría cansada | doveva essere stanca | lezione 68, nota |
+
+6. Il congiuntivo finora (lezioni 50-57, 66). Compare dopo un desiderio, un dubbio, un bisogno o un tempo ancora da venire, e dopo un relativo per una cosa non conosciuta.
+
+| Trigger | Esempio | Dalle lezioni |
+|---|---|---|
+| quiero que | Quiero que empiece mañana (voglio che cominci domani) | lezione 50 |
+| ojalá | ¡Ojalá les toque! (speriamo che gli tocchi!) | lezione 51 |
+| para que, cuando nel futuro | Para que tengas algo cuando seas mayor (perché tu abbia qualcosa quando sarai grande) | lezione 52 |
+| no creo que, contro creo que | Pues yo no creo que gane (io non credo che vinca) | lezione 54 |
+| puede que | Puede que llueva (può darsi che piova) | lezione 54 |
+| hace falta que | Hace falta que duermas (bisogna che tu dorma) | lezione 55 |
+| comando negativo | no salgas (non uscire); no te pares (non fermarti) | lezioni 55 e 57 |
+| relativo per una cosa non conosciuta | Busco un piso que tenga terraza (cerco un appartamento che abbia la terrazza) | lezione 66 |
+
+Questa settimana si chiude così: il passivo, il discorso riportato e il congiuntivo tornano in ogni lezione che segue, e ogni volta suoneranno un po' più familiari.
+
 == 71 B1
 numeral: Lección setenta y una
 numeral.pron.en: lék*cion* sé*tén*ta i *ou*na
+numeral.pron.it: lek*θion* se*ten*ta i *u*na
 title: Si me tocara la lotería
 title.en: If I won the lottery
+title.it: Se vincessi alla lotteria
 
 voices: m f m f m f m f m f m f m f m
 dialogue:
 - Si te tocara la lotería, ¿qué harías?
   en: If you won the lottery, what would you do? (If the lottery touched you, what would you do?)
   pron.en: … to*ca*ra … a*ri*ass
+  it: Se ti toccasse la lotteria, che cosa faresti?
+  pron.it: … to*ca*ra … a*ri*as
 - Dejaría el trabajo. Sin pensarlo dos veces, porque trabajo demasiado.
   en: I would leave my job. Without thinking twice, because I work too much. (Without thinking it twice.)
   pron.en: déHa*ri*a … pén*ssar*lo …
+  it: Lascerei il lavoro. Senza pensarci due volte, perché lavoro troppo.
+  pron.it: deχa*ri*a … pen*sar*lo …
 - ¿Y con el dinero?
   en: And with the money?
+  it: E con i soldi?
 - Viajaría por todo el mundo, y después me compraría una casa en la playa.
   en: I would travel all over the world, and then I'd buy [myself] a house on the beach.
   pron.en: biaHa*ri*a … compra*ri*a … *pla*ya
+  it: Viaggerei in tutto il mondo, e poi mi comprerei una casa sulla spiaggia.
+  pron.it: biaχa*ri*a … compra*ri*a … *pla*ia
 - ¿Y tus padres qué dirían?
   en: And what would your parents say?
   pron.en: … di*ri*an
+  it: E i tuoi genitori che cosa direbbero?
+  pron.it: … di*ri*an
 - Dirían que estoy loca, pero seguro que sería feliz.
   en: They would say I'm mad, but I'd surely be happy.
   pron.en: … *lo*ca … fé*liç*
+  it: Direbbero che sono pazza, ma di sicuro sarei felice.
+  pron.it: … *lo*ca … fe*liθ*
 - Yo me compraría un barco y un piso en el centro.
   en: I'd buy [myself] a boat and a flat in the centre.
   pron.en: … *bar*co …
+  it: Io mi comprerei una barca e un appartamento in centro.
+  pron.it: … *bar*co …
 - Pues yo no volvería a la oficina nunca, ni para llevarme mis cosas.
   en: Well, I would never go back to the office, not even to fetch my things. (to carry myself my things)
   pron.en: … bolbé*ri*a … yé*bar*mé … *co*ssass
+  it: Be', io non tornerei mai in ufficio, nemmeno per portarmi via le mie cose.
+  pron.it: … bolbe*ri*a … glie*bar*me … *co*ssas
 - ¿Y si te aburrieras en casa, sin nadie con quien hablar?
   en: And what if you got bored at home, with nobody to talk to?
   pron.en: … abou*rrié*rass …
+  it: E se ti annoiassi a casa, senza nessuno con cui parlare?
+  pron.it: … abu*rrie*ras …
 - Me aburriría, pero no volvería.
   en: I would get bored (I would bore myself), but I would not go back.
   pron.en: … abourri*ri*a …
+  it: Mi annoierei, ma non ci tornerei.
+  pron.it: … aburri*ri*a …
 - Pues yo seguiría viniendo cada día.
   en: Well, I would keep coming in every day.
   pron.en: … ségui*ri*a bi*nién*do …
+  it: Be', io continuerei a venire ogni giorno.
+  pron.it: … seghi*ri*a bi*nien*do …
 - ¿Y eso por qué? Si fueras rico, no tendrías que venir.
   en: And why is that? If you were rich, you wouldn't have to come in.
   pron.en: … *foué*rass *ri*co … tén*dri*ass … bé*nir*
+  it: E questo perché? Se fossi ricco, non dovresti venire.
+  pron.it: … *fue*ras *rri*co … ten*dri*as … be*nir*
 - Porque me gusta ver caras de sorpresa.
   en: Because I like seeing surprised faces. (Seeing surprised faces pleases me.)
   pron.en: … *ca*rass … sor*pré*ssa
+  it: Perché mi piace vedere facce sorprese.
+  pron.it: … *ca*ras … sor*pre*ssa
 - ¿Y de quién?
   en: Whose? (And of whom?)
+  it: E di chi?
 - De las tuyas, por ejemplo. Soy el jefe.
   en: Yours, for one. I'm the boss.
   pron.en: … *tou*yass … é*Hém*plo …
+  it: Delle tue, per esempio. Sono il capo.
+  pron.it: … *tu*ias … e*χem*plo …
 
 notes.en:
 1. Si te tocara la lotería: the imperfect subjunctive, the -ra form, after si for "if". It comes from the third person plural of the preterite: tocaron gives tocara, tuvieron gives tuviera. The other ending, -se, comes in the revision lesson.
@@ -1766,70 +2804,112 @@ notes.en:
 6. Me gusta ver caras de sorpresa: gustar turned round. The thing liked is the subject, so the verb stays gusta with an infinitive: "seeing faces pleases me".
 7. De las tuyas: las agrees with caras, so las tuyas means "yours", your faces.
 
+notes.it:
+1. Si te tocara la lotería: il congiuntivo imperfetto, nella forma -ra, dopo «si», per «se». Viene dalla terza persona plurale del pretérito: tocaron dà tocara, tuvieron dà tuviera. In italiano il congiuntivo imperfetto dopo «se» fa lo stesso lavoro: se ti toccasse la lotteria. L'altra desinenza, in -se, arriva nella lezione di ripasso.
+2. Il «si» non prende mai il futuro: si me tocara, non si me tocará. Lo stesso vale in italiano per un caso immaginato: se ti toccasse, non se ti toccherà. Nella risposta c'è il condizionale, con le desinenze in -ía come vendría (lezione 65), che in italiano è verrebbe: lascerei, viaggerei, comprerei.
+3. ¿Y con el dinero?: una domanda lasciata a metà. Il resto, «che cosa faresti?», si capisce dalla prima battuta, e in italiano si fa lo stesso: E con i soldi?
+4. Pues yo no volvería a la oficina nunca: no ... nunca è una doppia negazione, come in italiano non ... mai: non tornerei mai. Nunca vuol dire «mai», come nella lezione 31.
+5. Soy el jefe: ser serve per un ruolo o un lavoro, come essere in italiano: sono il capo. Per le professioni la lezione 10 dà es médica, al femminile; in italiano, per una professione, si dice di solito il maschile: è medico.
+6. Me gusta ver caras de sorpresa: mi piace vedere facce sorprese. Come gustar, anche piacere concorda con la cosa che piace, non con chi la prova: qui la cosa piaciuta è un infinito, quindi il verbo resta al singolare, mentre con un nome al plurale si dice mi piacciono i churros, me gustan los churros.
+7. De las tuyas: delle tue. Las è femminile plurale perché si riferisce a caras, e in italiano si dice lo stesso: delle tue (facce).
+
+
 ex1:
 - Yo me compraría una casa grande.
   en: I would buy a big house.
+  it: Io mi comprerei una casa grande.
 - Si me tocara la lotería, compraría un piso.
   en: If I won the lottery, I would buy a flat.
+  it: Se mi toccasse la lotteria, comprerei un appartamento.
 - Yo no dejaría el trabajo nunca.
   en: I would never leave my job.
+  it: Io non lascerei mai il lavoro.
 - Me gusta la playa.
   en: I like the beach.
+  it: Mi piace la spiaggia.
 - Viajaría sin pensarlo.
   en: I would travel without thinking about it.
+  it: Viaggerei senza pensarci.
 
 ex2:
 - Si me [tocara] la lotería, dejaría el trabajo.
   en: If I won the lottery, I would leave my job.
+  it: Se mi toccasse la lotteria, lascerei il lavoro.
 - Mi hermano se [compraría] un coche.
   en: My brother would buy a car.
+  it: Mio fratello si comprerebbe una macchina.
 - Mi esposa [viajaría] con sus amigas.
   en: My wife would travel with her friends.
+  it: Mia moglie viaggerebbe con le sue amiche.
 - ¿[Qué] harías tú sin trabajo?
   en: What would you do without a job?
+  it: Che cosa faresti tu senza lavoro?
 - Mi padre se [aburriría] en casa.
   en: My father would get bored at home.
+  it: Mio padre si annoierebbe a casa.
 
 == 72 B1
 numeral: Lección setenta y dos
 numeral.pron.en: lék*cion* sé*tén*ta i doss
+numeral.pron.it: lek*θion* se*ten*ta i dos
 title: Como si nada
 title.en: As if nothing had happened
+title.it: Come se niente fosse
 
 voices: f m f m f m f m f m f m
 dialogue:
 - Buenas noches, mamá.
   en: Good evening, Mum. (Good nights, Mum.)
+  it: Buonanotte, mamma.
 - Soy papá. ¿Buenas noches? Son las cuatro de la mañana. ¿Sabes qué hora es?
   en: It's Dad. (I am Dad.) Good evening? It's four in the morning. Do you know what time it is? (Do you know what hour it is?)
+  it: Sono papà. Buonanotte? Sono le quattro del mattino. Sai che ore sono?
 - ¿Ah, sí? No me había dado cuenta de la hora.
   en: Oh, is it? I hadn't noticed the time. (I had not given myself account of the time.)
   pron.en: … *couén*ta …
+  it: Ah, sì? Non avevo fatto caso all'ora.
+  pron.it: … *cuen*ta …
 - ¿Que no te habías dado cuenta? ¿Dónde estabas, y con quién?
   en: You hadn't noticed? Where were you, and with whom?
   pron.en: … a*bi*ass … éss*ta*bass …
+  it: Come, non ci hai fatto caso? Dove eri, e con chi?
+  pron.it: … a*bi*as … es*ta*bas …
 - En casa de un amigo. Estudiando, te lo juro.
   en: At a friend's house. (At house of a friend.) Studying, I swear. (I swear it to you.)
   pron.en: … ésstou*dian*do … *Hou*ro
+  it: A casa di un amico. Studiando, te lo giuro.
+  pron.it: … estu*dian*do … *χu*ro
 - ¿Estudiando a las cuatro? Y entras como si nada, sin ni siquiera mirarme.
   en: Studying at four? And you walk in as if nothing had happened, without even looking at me.
   pron.en: … *én*trass … si*kié*ra mi*rar*mé
+  it: Studiando alle quattro? E entri come se niente fosse, senza nemmeno guardarmi.
+  pron.it: … *en*tras … si*chie*ra mi*rar*me
 - No es para tanto. Estaba un rato, nada más.
   en: It's not that much. I was there for a while, that's all. (It is not for so much.)
+  it: Non è poi così grave. Ero lì un po', niente di più.
 - Pues no me lo creo ni un poco. Nuestra casa no es un hotel, ¿entendido?
   en: Well, I don't believe it one bit. Our house is not a hotel, understood?
   pron.en: … éntén*di*do
+  it: Be', non ci credo neanche un po'. La nostra casa non è un albergo, chiaro?
+  pron.it: … enten*di*do
 - Es que mañana tengo un examen muy difícil.
   en: It's just that I've got a very hard exam tomorrow.
+  it: È che domani ho un esame molto difficile.
 - Ojalá fuera verdad, y que estudiaras así todos los días.
   en: I wish that were true, and that you studied like this every day.
   pron.en: … *foué*ra … ésstou*dia*rass …
+  it: Magari fosse vero, e che studiassi così tutti i giorni.
+  pron.it: … *fue*ra … estu*dia*ras …
 - Es verdad. Pero, papá, ¿por qué estás vestido a las cuatro?
   en: It is true. But, Dad, why are you dressed at four in the morning?
   pron.en: … béss*ti*do …
+  it: È vero. Ma, papà, perché sei vestito alle quattro?
+  pron.it: … bes*ti*do …
 - Porque yo también acabo de llegar.
   en: Because I've just got in too. (Because I also finish of arriving.)
   pron.en: … a*ca*bo …
+  it: Perché anch'io sono appena arrivato.
+  pron.it: … a*ca*bo …
 
 notes.en:
 1. Entras como si nada: "you walk in as if nothing had happened"; como si nada is the short form, literally "as if nothing". Como si is "as if", and what follows it is in the imperfect subjunctive, the -ra form of lesson 71, when the thing is not true.
@@ -1838,81 +2918,130 @@ notes.en:
 4. Estudiando: the gerund, as in esperando in lesson 65. Estudiando a las cuatro is "studying at four", the same -ando form.
 5. Acabo de llegar: acabar de with an infinitive is "to have just done": "I've just got in". Vestido, "dressed", is the participle of vestirse (lesson 16).
 
+notes.it:
+1. Entras como si nada: in italiano «come se niente fosse», con il congiuntivo imperfetto, come in spagnolo quando la cosa non è vera. Nada, da solo, vuol dire «niente».
+2. Ojalá fuera verdad: «magari fosse vero», con il congiuntivo imperfetto per un desiderio che ora non si realizza. Un desiderio che può ancora avverarsi prende il presente, come in ¡Ojalá les toque! (lezione 51), che in italiano è «speriamo che tocchi».
+3. No me había dado cuenta: il trapassato, con había più il participio, come habían dado (lezione 53). Lo spagnolo ha un solo ausiliare, haber; l'italiano ha avere ed essere, e qui basta avere: non avevo fatto caso all'ora.
+4. Estudiando: il gerundio, come esperando (lezione 62). In italiano è studiando, con la stessa desinenza in -ando.
+5. Acabo de llegar: acabar de con l'infinito vuol dire «appena»: acabo de llegar = sono appena arrivato. Vestido è il participio di vestirse, come in italiano: estás vestido = sei vestito.
+
+
 culture.en:
 In Spain a night out often starts late: dinner may be at nine or ten, and the bars fill up after midnight.
+
+culture.it:
+In Spagna la serata spesso comincia tardi: la cena è verso le nove o le dieci, più tardi che in Italia, e i bar si riempiono dopo mezzanotte.
+
 
 ex1:
 - Ojalá llegue mañana.
   en: I hope he arrives tomorrow.
+  it: Spero che arrivi domani.
 - Ojalá fuera domingo.
   en: I wish it were Sunday.
+  it: Magari fosse domenica.
 - Me voy a casa como si nada.
   en: I'm going home as if nothing had happened.
+  it: Me ne vado a casa come se niente fosse.
 - Mi hermana no se había dado cuenta de nada.
   en: My sister hadn't noticed anything.
+  it: Mia sorella non se n'era accorta di niente.
 - Estaba trabajando en casa de mi hermana.
   en: I was working at my sister's house.
+  it: Stavo lavorando a casa di mia sorella.
 
 ex2:
 - Ojalá [fuera] de día.
   en: I wish it were daytime.
+  it: Magari fosse giorno.
 - Me voy a la cama como [si] nada.
   en: I'm going to bed as if nothing had happened.
+  it: Vado a letto come se niente fosse.
 - Mis padres no se [habían] dado cuenta.
   en: My parents hadn't noticed.
+  it: I miei genitori non se ne erano accorti.
 - Estoy [estudiando] en casa.
   en: I'm studying at home.
+  it: Sto studiando a casa.
 - Ojalá no [llueva] mañana.
   en: I hope it does not rain tomorrow.
+  it: Speriamo che domani non piova.
 
 == 73 B1
 numeral: Lección setenta y tres
 numeral.pron.en: lék*cion* sé*tén*ta i tréss
+numeral.pron.it: lek*θion* se*ten*ta i tres
 title: Antes de que volvamos
 title.en: Before we come back
+title.it: Prima che torniamo
 
 voices: m f m f m f m f m f m f m f m
 dialogue:
 - Tu madre y yo nos vamos a Toledo dos días, y tú te quedas en casa.
   en: Your mum and I are going to Toledo for two days, and you're staying at home. (we go ourselves)
   pron.en: … *ké*dass …
+  it: Io e tua madre andiamo a Toledo per due giorni, e tu resti a casa.
+  pron.it: … *che*das …
 - ¿Otra vez? ¿Y cuándo volvéis?
   en: Again? And when are you back? (And when do you come back?)
   pron.en: … bol*béïss*
+  it: Di nuovo? E quando tornate?
+  pron.it: … bol*beis*
 - Antes de que volvamos, haz la cama todos los días.
   en: Before we come back, make your bed every day.
   pron.en: … bol*ba*moss aç …
+  it: Prima che torniamo, fai il letto tutti i giorni.
+  pron.it: … bol*ba*mos aθ …
 - ¿Y si me aburro yo sola?
   en: And what if I get bored on my own?
   pron.en: … a*bou*rro … *so*la
+  it: E se mi annoio da sola?
+  pron.it: … a*bu*rro … *so*la
 - Pues te aburres, pero no sales de casa, ¿vale?
   en: Then you get bored (you bore yourself), but you don't go out of the house, all right?
   pron.en: … a*bou*rréss … *sa*léss …
+  it: Be', ti annoi, ma non esci di casa, va bene?
+  pron.it: … a*bu*rres … *sa*les …
 - ¿Y las plantas?
   en: And the plants?
+  it: E le piante?
 - Riega las plantas en cuanto te levantes, que hace mucho calor.
   en: Water the plants as soon as you get up, because it is very hot. (It makes a lot of heat.)
   pron.en: *rié*ga … *couan*to … lé*ban*téss …
+  it: Annaffia le piante appena ti alzi, che fa molto caldo.
+  pron.it: *rrie*ga … *cuan*to … le*ban*tes …
 - ¿Y la basura? ¿Cuándo la saco?
   en: And the rubbish? When do I take it out?
   pron.en: … ba*ssou*ra … *sa*co
+  it: E la spazzatura? Quando la porto fuori?
+  pron.it: … ba*ssu*ra … *sa*co
 - Sácala el lunes, por la mañana.
   en: Take it out on Monday morning. (Take it out the Monday, by the morning.)
   pron.en: *sa*cala …
+  it: Portala fuori lunedì mattina.
+  pron.it: *sa*cala …
 - ¿Y si pasa algo, o si hay problemas?
   en: And if something happens, or if there are problems?
+  it: E se succede qualcosa, o se ci sono problemi?
 - No abras la puerta a nadie hasta que te llamemos. Y cierra con llave.
   en: Don't open the door to anyone until we phone you. And lock it. (And close with key.)
   pron.en: … *a*brass … ya*mé*moss … *ya*bé
+  it: Non aprire la porta a nessuno finché non ti chiamiamo. E chiudi a chiave.
+  pron.it: … *a*bras … glia*me*mos … *glia*be
 - ¿Y quién se va a quedar conmigo?
   en: And who is going to stay with me?
   pron.en: … ké*dar* …
+  it: E chi resta con me?
+  pron.it: … che*dar* …
 - Eso ya lo verás, amor.
   en: You'll see, love. (That already you will see it.)
+  it: Questo lo vedrai, amore.
 - ¿Y si quiero hacer una fiesta? ¿Una gran fiesta?
   en: And if I want to have a party? A big one? (And if I want to make a party?)
+  it: E se voglio fare una festa? Una festa grande?
 - Nada de fiestas. Pero la abuela se queda contigo, y ella sí quiere una fiesta.
   en: No parties. (Nothing of parties.) But Grandma is staying with you, and she does want a party.
+  it: Niente feste. Ma la nonna resta con te, e lei invece la festa la vuole.
 
 notes.en:
 1. ¿Y cuándo volvéis?: the girl speaks to both parents, so she says vosotros, the plural "you" of Spain; volvéis is the vosotros form of volver.
@@ -1923,76 +3052,121 @@ notes.en:
 6. Hasta que te llamemos: hasta que takes the subjunctive when the thing has not happened yet, as antes de que does. English says "until we phone you" with the present.
 7. Nada de fiestas: nada de means "no" with a noun, as in "no parties at all". It is the short way of saying no hay fiestas.
 
+notes.it:
+1. ¿Y cuándo volvéis?: la ragazza parla a tutti e due i genitori e usa vosotros, il «voi» dello spagnolo: volvéis è la forma di volver, «tornare». Il voi italiano ha la stessa funzione: quando tornate?
+2. Antes de que volvamos: antes de que vuole sempre il congiuntivo, volvamos e non volvemos, anche se l'azione deve ancora avvenire. In italiano dopo «prima che» c'è il congiuntivo allo stesso modo: prima che torniamo.
+3. ¿Y si me aburro yo sola?: in una frase con «si» la condizione prende il presente, mai il futuro: si me aburro, non si me aburriré, come «si hace sol» (lezione 44). In italiano si dice anche «se mi annoierò», ma lo spagnolo non lo usa in questo caso.
+4. En cuanto te levantes: «appena», con il congiuntivo per un momento ancora da venire. Riega è la forma tu dell'imperativo di regar, «annaffiare»: riega, annaffia.
+5. Sácala: il pronome la (la basura) segue il comando affermativo e si attacca al verbo, con l'accento per tenere la voce, come levántate (lezione 16). In italiano è lo stesso: portala fuori, alzati. Nel comando negativo lo spagnolo mette il pronome davanti al verbo, no la saques; in italiano si attacca all'infinito: non portarla fuori. Il no salgas della lezione 55 non ha pronomi.
+6. Hasta que te llamemos: hasta que, «finché non», vuole il congiuntivo quando la cosa non è ancora successa, come antes de que. In italiano il senso è lo stesso: finché non ti chiamiamo.
+7. Nada de fiestas: nada de con un nome vuol dire «niente»: niente feste. È la forma breve di no hay fiestas.
+
+
 ex1:
 - Sácalo ahora.
   en: Take it out now.
+  it: Portalo fuori adesso.
 - No abras la ventana, por favor.
   en: Don't open the window, please.
+  it: Non aprire la finestra, per favore.
 - Haz la compra hoy.
   en: Do the shopping today.
+  it: Fa' la spesa oggi.
 - Nada de móvil en la mesa.
   en: No mobile phone at the table.
+  it: Niente cellulare a tavola.
 - Riega las plantas, por favor.
   en: Water the plants, please.
+  it: Annaffia le piante, per favore.
 
 ex2:
 - [Antes] de que llegue tu madre, haz la compra.
   en: Before your mum arrives, do the shopping.
+  it: Prima che arrivi tua madre, fa' la spesa.
 - Sácalo el [sábado] por la tarde.
   en: Take it out on Saturday afternoon.
+  it: Portalo fuori sabato pomeriggio.
 - No llames a [nadie] hoy.
   en: Don't call anyone today.
+  it: Non chiamare nessuno oggi.
 - [Cierra] la ventana, que hace frío.
   en: Close the window, because it is cold.
+  it: Chiudi la finestra, che fa freddo.
 - Si te [aburres], llama a la abuela.
   en: If you get bored, call Grandma.
+  it: Se ti annoi, chiama la nonna.
 
 == 74 B1
 numeral: Lección setenta y cuatro
 numeral.pron.en: lék*cion* sé*tén*ta i *coua*tro
+numeral.pron.it: lek*θion* se*ten*ta i *cua*tro
 title: Me pidió que fuera
 title.en: She asked me to go
+title.it: Mi ha chiesto di andare
 
 voices: m f m f m f m f m f m f m f m
 dialogue:
 - Mi hermana me pidió que fuera testigo en su boda, el sábado.
   en: My sister asked me to be a witness at her wedding, on Saturday.
   pron.en: … pi*dio* … téss*ti*go …
+  it: Mia sorella mi ha chiesto di fare da testimone al suo matrimonio, sabato.
+  pron.it: … pi*dio* … tes*ti*go …
 - ¿Y qué tenías que hacer?
   en: And what did you have to do?
+  it: E che cosa dovevi fare?
 - Me pidió que me pusiera corbata, y que dijera un discurso delante de todos.
   en: She asked me to wear a tie (to put a tie on myself), and to make a speech (say a speech) in front of everyone.
   pron.en: … pou*ssié*ra cor*ba*ta … di*Hé*ra …
+  it: Mi ha chiesto di mettermi la cravatta e di fare un discorso davanti a tutti.
+  pron.it: … pu*ssie*ra cor*ba*ta … di*χe*ra …
 - ¿Y eso es todo?
   en: And that's all?
+  it: E tutto qui?
 - También me pidió que llegara a tiempo, y que no dijera nada malo del novio.
   en: She also asked me to arrive on time, and not to say anything bad about the groom.
   pron.en: … yé*ga*ra … *no*bio
+  it: Mi ha anche chiesto di arrivare in orario, e di non dire niente di male dello sposo.
+  pron.it: … glie*ga*ra … *no*bio
 - Pues no parece tan difícil.
   en: Well, that doesn't sound so hard. (Well, it does not seem so difficult.)
+  it: Be', non sembra così difficile.
 - Llegué a las once en punto, con corbata y con el discurso en el bolsillo de la chaqueta.
   en: I arrived at eleven sharp, in a tie, with the speech in my jacket pocket. (I arrived at eleven on the point.)
   pron.en: … *poun*to …
+  it: Sono arrivato alle undici in punto, con la cravatta e con il discorso nella tasca della giacca.
+  pron.it: … *pun*to …
 - ¡Muy bien! ¿Y la novia?
   en: Well done! And the bride? (Very well!)
+  it: Molto bene! E la sposa?
 - Pues no la vi, la verdad.
   en: Well, to be honest, I didn't see her. (... the truth.)
+  it: Be', non l'ho vista, a dire il vero.
 - ¿Y eso? ¿No llegaste tarde?
   en: How come? (And that?) Didn't you arrive late?
+  it: E come mai? Non sei arrivato in ritardo?
 - No, llegué con tiempo de sobra, y encontré un buen sitio.
   en: No, I arrived in plenty of time (with time left over), and I found a good spot.
   pron.en: … *so*bra … éncon*tré* …
+  it: No, sono arrivato con un bel po' di anticipo, e ho trovato un buon posto.
+  pron.it: … *so*bra … encon*tre* …
 - ¿Y dónde estabas?
   en: And where were you?
+  it: E dov'eri?
 - En la iglesia de al lado.
   en: In the church next door. (In the church of the side.)
   pron.en: … i*glé*ssia …
+  it: Nella chiesa qui accanto.
+  pron.it: … i*gle*ssia …
 - ¡Increíble! ¿Y no te diste cuenta?
   en: Incredible! And you didn't notice? (And you didn't give yourself account?)
   pron.en: incré*i*blé … *diss*té …
+  it: Incredibile! E non te ne sei accorto?
+  pron.it: incre*i*ble … *dis*te …
 - No. Lo hice todo bien: corbata, discurso, y llegué puntual. En la iglesia equivocada.
   en: No. I did everything right: tie, speech, and I arrived on time. In the wrong church.
   pron.en: … poun*toual* … ékibo*ca*da
+  it: No. Ho fatto tutto bene: cravatta, discorso, e sono arrivato puntuale. Nella chiesa sbagliata.
+  pron.it: … pun*tual* … echibo*ca*da
 
 notes.en:
 1. Me pidió que fuera: pedir is to ask someone for something, or to do something, and with que it takes the subjunctive. It is not preguntar, which asks a question.
@@ -2003,77 +3177,124 @@ notes.en:
 6. A tiempo is "on time" in general. En punto is "on the dot", so a las once en punto is "at eleven sharp".
 7. ¿Y no te diste cuenta?: the preterite of darse cuenta, which was in the pluperfect in lesson 72 (no me había dado cuenta). Here it is what happened and is over.
 
+notes.it:
+1. Me pidió que fuera: pedir vuol dire «chiedere» nel senso di chiedere un favore, e si costruisce con que e il congiuntivo. Non è preguntar, che è «chiedere» nel senso di fare una domanda. L'italiano usa un solo verbo, chiedere, per tutti e due, e dopo di si usa l'infinito: mi ha chiesto di andare.
+2. Fuera è la stessa forma per ser e per ir: qui è «essere», e la scena lo mostra. In italiano le due forme sono diverse: fosse per essere, andasse per andare.
+3. Pidió que fuera, que dijera, que llegara: dopo un verbo al passato anche il verbo dopo que va al congiuntivo imperfetto, nella forma -ra (lezione 71). In italiano basta l'infinito: ha chiesto di andare, di dire, di arrivare.
+4. Me pusiera corbata: ponerse corbata vuol dire «mettersi la cravatta». Il me sta davanti al verbo, come in no me había dado cuenta (lezione 72). In italiano, dopo di, il pronome si attacca all'infinito: di mettermi la cravatta.
+5. Testigo: il testimone che firma il registro del matrimonio. In italiano è la stessa parola, e si dice fare da testimone.
+6. A tiempo vuol dire «in tempo», in generale; en punto è «in punto»: a las once en punto, alle undici in punto. In italiano l'espressione è la stessa.
+7. ¿Y no te diste cuenta?: il pretérito di darse cuenta, per un fatto concluso. In italiano parlato si dice il passato prossimo anche per un fatto concluso: non te ne sei accorto? Nella lezione 72 lo stesso verbo era nel trapassato, no me había dado cuenta.
+
+
 ex1:
 - Me pidió que fuera a la boda.
   en: She asked me to go to the wedding.
+  it: Mi ha chiesto di andare al matrimonio.
 - Me pidió que dijera la verdad.
   en: She asked me to tell the truth.
+  it: Mi ha chiesto di dire la verità.
 - Llegué a casa a las tres en punto.
   en: I arrived home at three sharp.
+  it: Sono arrivato a casa alle tre in punto.
 - No me di cuenta de nada.
   en: I didn't notice anything.
+  it: Non ho notato niente.
 - Mi hermana llegó puntual.
   en: My sister arrived on time.
+  it: Mia sorella è arrivata puntuale.
 
 ex2:
 - Mi madre me [pidió] que fuera a la iglesia.
   en: My mother asked me to go to the church.
+  it: Mia madre mi ha chiesto di andare in chiesa.
 - Me pidió que me [pusiera] la chaqueta.
   en: She asked me to put on my jacket.
+  it: Mi ha chiesto di mettermi la giacca.
 - Llegamos a las cuatro en [punto].
   en: We arrived at four sharp.
+  it: Siamo arrivati alle quattro in punto.
 - No me [di] cuenta de la hora.
   en: I didn't notice the time.
+  it: Non mi sono accorto dell'ora.
 - Me pidió que [llegara] a las ocho.
   en: She asked me to arrive at eight.
+  it: Mi ha chiesto di arrivare alle otto.
 
 == 75 B1
 numeral: Lección setenta y cinco
 numeral.pron.en: lék*cion* sé*tén*ta i *cin*co
+numeral.pron.it: lek*θion* se*ten*ta i *θin*co
 title: Aunque llueva
 title.en: Even if it rains
+title.it: Anche se piova
 
 voices: m f m f m f m f m f m f m f
 dialogue:
 - Aunque llueva, iremos a caminar por la costa, como siempre.
   en: Even if it rains, we'll go for a walk along the coast, as always.
   pron.en: *aoun*ké … *coss*ta …
+  it: Anche se piova, andremo a fare due passi lungo la costa, come sempre.
+  pron.it: *aun*che … *cos*ta …
 - ¿Y si llueve mucho de verdad?
   en: And what if it really rains a lot? (of truth)
+  it: E se piove davvero tanto?
 - Pues llevamos los paraguas, y las botas.
   en: Then we'll take the umbrellas, and the boots.
   pron.en: … *bo*tass
+  it: Be', portiamo gli ombrelli e gli stivali.
+  pron.it: … *bo*tas
 - Yo prefiero quedarme en casa.
   en: I'd rather stay at home. (I prefer to stay myself at home.)
   pron.en: … pré*fié*ro …
+  it: Io preferisco restare a casa.
+  pron.it: … pre*fie*ro …
 - Aunque no quieras, vamos, amiga.
   en: Even if you don't want to, we're going, my friend. (Although you don't want, we go, friend.)
   pron.en: … *kié*rass … a*mi*ga
+  it: Anche se tu non abbia voglia, andiamo, amica.
+  pron.it: … *chie*ras … a*mi*ga
 - Vale, pero el paseo es muy largo.
   en: All right, but the walk is very long.
   pron.en: … pa*ssé*o … *lar*go
+  it: Va bene, ma la passeggiata è molto lunga.
+  pron.it: … pa*sse*o … *lar*go
 - Paramos a medio camino, que hay un banco.
   en: We'll stop halfway, there's a bench. (We stop at half of the way, there is a bench.)
   pron.en: pa*ra*moss …
+  it: Ci fermiamo a metà strada, c'è una panchina.
+  pron.it: pa*ra*mos …
 - Vale, así no está tan mal.
   en: All right, then it's not so bad.
+  it: Va bene, così non va poi tanto male.
 - Aunque hace frío, lo bueno es que no llueve.
   en: Although it is cold, the good thing is that it isn't raining.
+  it: Anche se fa freddo, il bello è che non piove.
 - Y ahora, ¿vamos al chigre a tomar sidra?
   en: And now, shall we go to the cider bar to have a cider? (To take cider?)
   pron.en: … *tchi*gré … *si*dra
+  it: E adesso, andiamo al chigre a bere del sidro?
+  pron.it: … *ci*gre … *si*dra
 - ¡Genial! Sí, y quiero ver cómo escancian la sidra.
   en: Great! Yes, and I want to see how they pour the cider.
   pron.en: … éss*can*cian …
+  it: Fantastico! Sì, e voglio vedere come lo versano.
+  pron.it: … es*can*θian …
 - Mira, el camarero la echa desde muy arriba.
   en: Look, the waiter pours it from very high up. (He throws it from very high up.)
   pron.en: … cama*ré*ro … *é*tcha …
+  it: Guarda, il cameriere lo versa da molto in alto.
+  pron.it: … cama*re*ro … *e*cia …
 - ¡Qué altura! ¿Y si se cae? Supongo que no pasa nada.
   en: How high! (What a height!) And what if it falls? I suppose nothing happens.
   pron.en: … al*tou*ra … *ca*é …
+  it: Che altezza! E se cade? Immagino che non succeda niente.
+  pron.it: … al*tu*ra … *ca*e …
 - Pues no llueve, pero volvemos empapados de sidra.
   en: Well, it isn't raining, but we're coming back soaked in cider. (we return soaked of cider)
   pron.en: … bol*bé*moss émpa*pa*doss …
+  it: Be', non piove, ma torniamo fradici di sidro.
+  pron.it: … bol*be*mos empa*pa*dos …
 
 notes.en:
 1. Aunque llueva: "even if it rains". Aunque with the subjunctive is something that may or may not happen. The same goes for aunque no quieras, "even if you don't want to".
@@ -2083,32 +3304,59 @@ notes.en:
 5. La echa: the la is the sidra, and the waiter pours it. Escanciar is the word for pouring cider from high up, and the verb you see here is echar, "to pour".
 6. Empapados de sidra: empapado de means soaked in something, so the de comes before the thing you are soaked in.
 
+notes.it:
+1. Aunque llueva: anche se piova. Con il congiuntivo aunque dice che una cosa può accadere o no. In italiano anche se vuole il congiuntivo per lo stesso caso: anche se piova, anche se non abbia voglia.
+2. Aunque hace frío: anche se fa freddo. Con l'indicativo aunque dà un fatto che si sa: il freddo c'è. Anche in italiano, con l'indicativo, anche se parla di un fatto.
+3. Lo bueno es que no llueve: il bello è che non piove, come in lezione 67 (lo bueno es que).
+4. Chigre: il chigre è il bar delle Asturie dove si serve il sidro. Non ha un nome italiano, quindi resta in spagnolo.
+5. La echa: la è il sidro, e il cameriere lo versa, perché il sidro in italiano è maschile. Escanciar è il verbo per versare il sidro dall'alto; qui c'è echar, «versare», più generale.
+6. Empapados de sidra: empapado de vuol dire «fradicio di», e il de viene prima della cosa in cui si è bagnati, come in italiano: fradici di sidro.
+
+
 culture.en:
 In Asturias cider is poured from high above the glass, which gives it air and a little fizz. A bar that serves it is a chigre.
+
+culture.it:
+Nelle Asturie il sidro si versa dall'alto, sopra il bicchiere, così prende aria e un po' di frizzante. Il bar che lo serve si chiama chigre.
+
 
 aside.en:
 Three quarters of the way. The last lessons ask a little more, and you are ready for them.
 
+aside.it:
+Tre quarti del cammino. Le ultime lezioni chiedono un po' di più, e tu sei pronto.
+
+
 ex1:
 - Aunque llueva, salimos.
   en: Even if it rains, we're going out.
+  it: Anche se piova, usciamo.
 - Aunque hace frío, voy a la playa.
   en: Although it is cold, I'm going to the beach.
+  it: Anche se fa freddo, vado in spiaggia.
 - Aunque no tengas ganas, vamos.
   en: Even if you don't feel like it, we're going.
+  it: Anche se tu non abbia voglia, andiamo.
 - Me gusta la sidra.
   en: I like cider.
+  it: Mi piace il sidro.
 - Volvemos empapados.
   en: We come back soaked.
+  it: Torniamo fradici.
 
 ex2:
 - Aunque no [tengas] dinero, iremos.
   en: Even if you don't have money, we'll go.
+  it: Anche se tu non abbia soldi, andremo.
 - Aunque [llueve], salimos.
   en: Although it is raining, we're going out.
+  it: Anche se piove, usciamo.
 - Lo [bueno] es que hay un chigre.
   en: The good thing is that there is a cider bar.
+  it: Il bello è che c'è un chigre.
 - Mis amigas vuelven [empapadas].
   en: My friends come back soaked.
+  it: Le mie amiche tornano fradice.
 - Mi amigo trabaja en un [chigre].
   en: My friend works in a cider bar.
+  it: Il mio amico lavora in un chigre.

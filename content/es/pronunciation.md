@@ -95,70 +95,108 @@ and in Latin America the th sound is said as an s; this course follows Madrid.
 
 ## Per chi parla italiano (Italian readers)
 
-Sotto ogni frase dei dialoghi delle lezioni 1–50 trovi la riga 🔈: la frase
-spagnola scritta come la leggerebbe un italiano. Leggila ad alta voce con le
-regole dell'italiano, più le poche convenzioni qui sotto. È la pronuncia
-standard della Spagna centrale (castigliano).
+Sotto ogni frase del dialogo c'è la riga 🔈: lo spagnolo scritto come lo
+leggerebbe un italiano. È il castigliano di Madrid, a velocità di
+conversazione. Lo spagnolo si legge quasi come si scrive e ha le stesse
+cinque vocali dell'italiano: la pronuncia figurata usa le lettere
+dell'italiano e due soli segni in più, θ e χ, come nei manuali di spagnolo
+per italiani. Nelle lezioni 1–28 è data per tutta la frase, poi solo per le
+parole nuove (… per*do*na …). Imparate queste regole, si legge qualunque
+parola, e la riga 🔈 diventa un promemoria più che un appoggio.
 
 ### L'accento
 
-- L'accento grafico segna la sillaba su cui cade la voce, su ogni parola di
-  due o più sillabe: buénos dìas, perdóna.
-- Le parole di una sillaba non hanno accento: si, tu, me, de.
-- Per e e o si scrive sempre é, ó: in spagnolo e e o sono sempre chiuse.
-  Si scrive à, ì, ù per a, i, u.
+La sillaba in grassetto è quella su cui cade la voce, in ogni parola di due
+o più sillabe: *bue*nos *di*as (buenos días), per*do*na (perdona). Le parole
+di una sillaba non lo portano: si, tu, che. La riga 🔈 non usa accenti
+scritti: la voce la indica solo il grassetto.
 
-### Le lettere
+In spagnolo l'accento scritto (aquí, lección, teléfono) segna sempre la
+sillaba su cui cade la voce, come in città o perché, ma può stare su
+qualunque sillaba: teléfono → te*le*fono, música → *mu*ssica. Senza accento
+scritto, una parola che finisce in vocale, in n o in s ha la voce sulla
+penultima, come quasi tutte le parole italiane (*ca*ssa, *a*blan); ogni altra
+parola la ha sull'ultima: a*blar* (hablar), espa*gnol* (español). Le parole
+tronche sono molte più che in italiano: tutti gli infiniti (hablar, comer,
+vivir) e le parole in -d, -l, -z. Gli avverbi in -mente hanno due accenti,
+e un trattino tiene separate le due parti: *ra*pida-*men*te (rápidamente).
 
-| Spagnolo | Pronuncia figurata | Esempio |
-|---|---|---|
-| a, e, i, o, u | a, e, i, o, u | casa → càsa |
-| b, v | b (sempre: la v spagnola è una b) | vives → bìbes |
-| c davanti ad a, o, u · qu davanti a e, i | ca, co, cu · che, chi | aquí → achì |
-| c davanti a e, i · z | th | cena → théna, zapato → thapàto |
-| cc davanti a e, i | cth | acción → acthión |
-| ch | c dolce: ce, ci, cia, cio, ciu | mucho → mùcio |
-| g davanti ad a, o, u · gu davanti a e, i | ga, go, gu · ghe, ghi | guerra → ghérra |
-| gü davanti a e, i | gu | pingüino → pinguìno |
-| g davanti a e, i · j | kh | gente → khénte, hijo → ìkho |
-| gn (le due lettere separate) | ghn | ignorar → ighnoràr |
-| h | non si scrive: è sempre muta | hola → óla |
-| ll · y davanti a vocale | j | llamo → jàmo, yo → jo |
-| y da sola · y in fine di parola | i | y tú → i tu, hoy → oi |
-| ñ | gn | España → espàgna |
-| n davanti a b, v, p (anche tra due parole) | m | un poco → um póco |
-| r tra vocali e in fine di parola | r (una sola vibrazione) | pero → péro |
-| r a inizio parola, dopo l, n, s · rr | rr (vibrazione forte) | perro → pérro, Roma → rróma |
-| s | s sempre sorda, come in sole, mai come in rosa | casa → càsa |
-| x | x; a inizio parola s | taxi → tàxi |
-| w | u | web → ueb |
+### Le vocali
 
-Lo spagnolo non ha consonanti doppie: si scrivono e si dicono semplici
-(solo rr è doppia). Nessuna r è muta.
+Sono le cinque dell'italiano, a, e, i, o, u, e si scrivono uguali. Sono
+sempre piene e chiare, anche in fondo alla parola e fuori accento: leche →
+*le*ce, tomate → to*ma*te. La e e la o stanno a metà strada tra le nostre
+chiuse (sera, nome) e aperte (bello, porta) e non cambiano mai il senso: se
+le dici all'italiana, ti capiscono lo stesso.
 
-### I tre segni speciali
+Due vocali nella stessa sillaba si legano come in italiano: bien → bien,
+bueno → *bue*no, cuatro → *cua*tro, hay → ai, seis → seis, hoy → oi, auto →
+*au*to, muy → mui. La y in fine di parola, e la y da sola (che vuol dire «e»),
+è una vocale, la i: y tú → i tu, estoy → es*toi*. L'accento scritto separa
+due vocali in due sillabe: día → *di*a, país → pa*is*.
 
-- **th**: la punta della lingua tra i denti, soffiando, senza voce: come il th
-  dell'inglese think. Thénto (ciento), thapàto (zapato).
-- **kh**: un'acca raschiata in fondo alla gola, come il ch del tedesco Bach o
-  la c aspirata del toscano "la hasa". Khénte (gente), khamón (jamón).
-- **j**: come la i di ieri, ma più tesa, con la lingua che quasi sfrega il
-  palato. Jo (yo), jàmo (llamo).
+### Le consonanti
+
+Le consonanti che non sono in tabella (f, l, m, n, p, t) si leggono come in
+italiano. Lo spagnolo non ha consonanti doppie: si dicono semplici anche
+dove l'italiano le raddoppia (botella → bo*te*glia, efecto → e*fec*to,
+aceptar → aθep*tar*); cc, ll e rr sono suoni a parte, spiegati qui sotto.
+
+| Spagnolo | Nella riga 🔈 | Come si dice | Esempio |
+|---|---|---|---|
+| b, v | b | sempre b: in spagnolo la v non ha un suono suo; tra due vocali le labbra si sfiorano appena | vives → *bi*bes, vino → *bi*no |
+| c + a, o, u o consonante | c | dura, come in «casa» | casa → *ca*ssa, doctor → doc*tor* |
+| qu + e, i · k | ch, c | come in «chiesa»: la u non si sente | queso → *che*sso, aquí → a*chi*, kilo → *chi*lo |
+| c + e, i · z | θ ★ | vedi sotto | cena → *θe*na, zapato → θa*pa*to, luz → luθ |
+| cc + e, i | kθ | k + θ | lección → lek*θion* |
+| ch | c, ci | la c dolce di «cena», «ciao» | leche → *le*ce, mucho → *mu*cio |
+| d | d | come in italiano; tra due vocali più morbida, quasi sfiorata; in fine di parola si sente appena e non si scrive | nada → *na*da, usted → us*te*, Madrid → ma*dri* |
+| g + a, o, u o consonante · gu + e, i | g, gh | dura, come in «gatto» e in «ghiro»: la u di gue, gui non si sente | gato → *ga*to, guerra → *ghe*rra |
+| gü + e, i | gu | la u si sente, come in «guida» | pingüino → pin*gui*no |
+| g + e, i · j | χ ★ | vedi sotto | gente → *χen*te, jamón → χa*mon*, hijo → *i*χo |
+| gn · gl + i | ghn, ghl | g dura seguita da n o da l, mai come in «ogni» o in «figli» | ignorar → ighno*rar*, negligente → neghli*χen*te |
+| h | — | non si pronuncia mai, come in italiano | hola → *o*la, ahora → a*o*ra |
+| hi, hu + vocale | i, u | la h non si sente: restano la i di «ieri» e la u di «uovo» | hielo → *ie*lo, huevo → *ue*bo |
+| ll | gli ★ | vedi sotto | llamo → *glia*mo, calle → *ca*glie, allí → a*gli* |
+| y + vocale | i | la i di «ieri», un poco più tesa | yo → io, ayer → a*ier* |
+| ñ | gn | come in «bagno» | España → es*pa*gna, niño → *ni*gno |
+| r | r | una sola vibrazione, come in «caro» | pero → *pe*ro |
+| rr · r a inizio di parola o dopo l, n, s | rr, r | la vibrazione forte di «carro» e di «Roma» | perro → *pe*rro, Roma → *ro*ma |
+| s | s, ss | sempre sorda, come in «sole», mai come la s di «rosa» detta al Nord; tra due vocali la riga 🔈 la scrive ss, ma non è una s lunga | casa → *ca*ssa, mesa → *me*ssa |
+| x tra vocali | ks | come in «taxi» | taxi → *tak*si, examen → ek*sa*men |
+| x davanti a consonante | s | una s semplice | extranjero → estran*χe*ro |
+| w | u | come la u di «uomo» | web → ueb |
+
+### I segni speciali (★)
+
+- **θ**: la punta della lingua fra i denti, e l'aria passa soffiando, senza
+  voce: è il th dell'inglese think. Mai la z di «zio» né la c di «cena»:
+  gracias → *gra*θias, cerveza → θer*be*θa. Nel Sud della Spagna e in
+  America latina questo suono si dice s; il corso segue Madrid.
+- **χ**: un'aspirazione rauca in fondo alla gola, come il ch del tedesco
+  Bach; più forte della c aspirata dei toscani («la hasa»). Mai la g di
+  «gente» né la j di «jeans»: gente → *χen*te, Javier → χa*bier*.
+- **gli** (la ll): come in «figlio» e in «aglio»: calle → *ca*glie, llamo →
+  *glia*mo. Oggi molti spagnoli, anche a Madrid, la dicono come la y, cioè
+  come la i tesa di «ieri» (llamo → *ia*mo), e nelle registrazioni la
+  sentirai spesso così: vanno bene tutte e due.
 
 ### Le parole che si legano
 
-- Le parole restano separate da spazi; non ci sono apostrofi né trattini.
-- Si legge ogni gruppo di parole in un solo fiato, come in italiano: la
-  consonante finale si appoggia alla vocale seguente (el otro suona e-lo-tro)
-  e due vocali che si incontrano si fondono in una sillaba (de España).
-- n davanti a b, v, p diventa m anche tra due parole: un vaso → um bàso,
-  en Barcelona → em barthelóna.
-- b, d, g tra due vocali sono morbide: le labbra o la lingua non si chiudono
-  del tutto. Si scrive comunque b, d, g. La d finale (Madrid, usted) quasi
-  non si sente, ma si scrive: madrìd, ustéd.
+- Le parole restano separate da spazi, ognuna scritta per conto suo, senza
+  apostrofi.
+- Ogni gruppo di parole si legge in un solo fiato: la consonante finale si
+  appoggia alla vocale seguente (el otro suona e-lo-tro) e due vocali che si
+  incontrano si fondono in una sillaba (de España).
+- Le consonanti finali (-l, -n, -r, -s, -z) si dicono nette, senza la vocale
+  d'appoggio che in italiano viene spontanea: hablar è a*blar*, non «ablare».
+  Anche davanti a una vocale la s resta sorda: los amigos si lega come
+  lo-sa-mi-gos, con la s di «sole».
+- n davanti a b, v, p si dice m, come in italiano («un poco» si dice come
+  «um poco»): un vaso, en Barcelona. Si scrive comunque n.
 
 ### Esempi
 
-- Buenos días. Perdona, ¿vives aquí? → buénos dìas. perdóna, bìbes achì?
-- Sí, vivo en el tercero. Me llamo Lucía. ¿Y tú? → si, bìbo en el terthéro. me jàmo luthìa. i tu?
-- Yo soy Marco. Soy italiano, de Bolonia. → jo soi màrco. soi italiàno, de bolónia.
+- Buenos días. Perdona, ¿vives aquí? → *bue*nos *di*as. per*do*na, ¿*bi*bes a*chi*?
+- Sí, vivo en el tercero. Me llamo Lucía. ¿Y tú? → si, *bi*bo en el ter*θe*ro. me *glia*mo lu*θi*a. ¿i tu?
+- Yo soy Marco. Soy italiano, de Bolonia. → io soi *mar*co. soi ita*lia*no, de bo*lo*nia.
