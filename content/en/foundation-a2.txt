@@ -991,14 +991,19 @@ numeral.pron.it: *le*ssën *θë‣*ti-siks
 title: I'll get it!
 title.it: Rispondo io!
 
-voices: f m f m f m f m f m f m
+voices: f m f m f m f m f m f m f m
 dialogue:
 - Oh no, the phone is ringing!
   it: Oh no, il telefono sta squillando!
   pron.it: … foun … *ring*ing
-- Shall I get it? I'm in the kitchen.
-  it: Rispondo io (vado io a prenderlo)? Sono in cucina.
-  pron.it: scèl …
+- Who can be calling at this time?
+  it: Chi può chiamare a quest'ora?
+  pron.it: … *ko‣*ling …
+- I don't know. Maybe it's the bank.
+  it: Non lo so. Forse è la banca.
+- Shall I get it? I'm in the kitchen, and my hands are wet.
+  it: Rispondo io (vado io a prenderlo)? Sono in cucina, e ho le mani bagnate.
+  pron.it: scèl … hèndz … wet
 - No, I'll get it. Hello? Oh, hello!
   it: No, rispondo io. Pronto? Oh, ciao!
 - Someone is at the door, too. I'll go and see.
@@ -1022,9 +1027,8 @@ dialogue:
 - A week! Then I'll go out.
   it: Una settimana! Allora io esco.
   pron.it: … wi‣k …
-- Take an umbrella. It's raining.
-  it: Prendi un ombrello. Piove.
-  pron.it: … ën …
+- Take an umbrella. It's raining hard.
+  it: Prendi un ombrello. Piove forte (lett. piove duro).
 - I'll take yours. I won't be back for a week.
   it: Prendo il tuo. Non torno per una settimana.
   pron.it: … wount …
@@ -1083,7 +1087,7 @@ numeral.pron.it: *le*ssën *θë‣*ti-*se*vën
 title: Not yet
 title.it: Non ancora
 
-voices: f m f m f m f m f m
+voices: f m f m f m f m f m f m f m
 dialogue:
 - Have you done your homework yet?
   it: Hai fatto i compiti (già)?
@@ -1091,24 +1095,37 @@ dialogue:
 - Not yet. I've only just got home.
   it: Non ancora. Sono appena rientrato.
   pron.it: … giast …
-- You got home at four, and it's nine!
-  it: Sei rientrato alle quattro, e sono le nove!
-- I know. I'm tired. I've had a very long day.
-  it: Lo so. Sono stanco. Ho avuto una giornata lunghissima.
-- Have you tidied your room yet?
-  it: Hai già messo in ordine la tua camera?
-  pron.it: … *tai*did …
-- Not yet. But I've already tidied my bed.
-  it: Non ancora. Ma il letto l'ho già rifatto (messo in ordine).
-  pron.it: … *tai*did …
+- You got home at four, and it's nine! I can't believe it.
+  it: Sei rientrato alle quattro, e sono le nove! Non ci posso credere (non posso crederci).
+- I know. I'm tired. I've had a very long day. I guess I need a nap.
+  it: Lo so. Sono stanco. Ho avuto una giornata lunghissima. Credo di aver bisogno di un pisolino.
+  pron.it: … nèp
+- Did you learn anything at school today?
+  it: Hai imparato qualcosa a scuola oggi?
+- Not much. Everything was so boring.
+  it: Non molto. Era tutto così noioso.
+  pron.it: … *bo‣*ring
+- Have you tidied your room yet, at least?
+  it: Hai già messo in ordine la tua camera, almeno?
+  pron.it: … *tai*did … li‣st
+- Not yet. But I've already tidied my bed, and I'll do the rest of my stuff later.
+  it: Non ancora. Ma il letto l'ho già rifatto, e il resto delle mie cose lo farò dopo (più tardi).
+  pron.it: … staf …
 - Good. Have you started your homework, then?
   it: Bene. Allora hai cominciato i compiti?
   pron.it: … *sta‣*tid …
+- Can I have a snack first? I'm starving.
+  it: Posso fare uno spuntino prima? Muoio di fame.
+  pron.it: … snèk … *sta‣*ving
+- Yes, but start straight away.
+  it: Va bene, ma comincia subito.
+  pron.it: … sta‣t streit …
 - Yes! Yes, I've just started.
   it: Sì! Sì, ho appena cominciato.
   pron.it: … giast *sta‣*tid
 - Started what?
   it: Cominciato che cosa?
+  pron.it: *sta‣*tid …
 - Thinking about it.
   it: A pensarci.
   pron.it: *θin*king …
@@ -1167,31 +1184,36 @@ numeral.pron.it: *le*ssën *θë‣*ti-eit
 title: The new neighbour
 title.it: Il nuovo vicino
 
-voices: f m f m f m f m f m
+voices: f m f m f m f m f m f m
 dialogue:
 - Good morning! How long have you lived here?
   it: Buongiorno! Da quanto tempo abita qui (quanto a lungo ha abitato qui)?
   pron.it: … livd …
-- For thirty years. Since nineteen ninety-six.
-  it: Da trent'anni. Dal 1996.
-  pron.it: … *θë‣*ti … sins *nain*ti‣n *nain*ti-siks
+- For thirty years. Since nineteen ninety-six. I've seen a lot of changes around here.
+  it: Da trent'anni. Dal 1996. Ho visto un sacco di cambiamenti da queste parti (qui intorno).
+  pron.it: … *θë‣*ti … sins nain*ti‣n* *nain*ti-siks … si‣n … *cein*giz …
 - Thirty years! And how long have you known Mr Jones?
   it: Trent'anni! E da quanto conosce il signor Jones?
   pron.it: … noun *mi*stë giounz
-- Since he moved in. Only last week.
-  it: Da quando si è trasferito. Solo la settimana scorsa.
-  pron.it: sins …
+- Since he moved in. Only last week, with a lot of boxes.
+  it: Da quando si è trasferito. Solo la settimana scorsa, con un sacco di scatoloni.
+  pron.it: … *bok*siz
 - Last week? Is he nice?
   it: La settimana scorsa? È simpatico?
-- I don't know yet. He's very quiet.
-  it: Non lo so ancora. È molto silenzioso.
-  pron.it: … hi‣z … kwaiët
+- I don't know yet. He's very quiet. He seems kind, though.
+  it: Non lo so ancora. È molto silenzioso. Però sembra gentile.
+  pron.it: … hi‣z … si‣mz kaind dhou
 - And do you like him?
   it: E lui le piace?
   pron.it: … him
 - I think so. He's got a lovely, big dog.
   it: Credo di sì. Ha un cane bellissimo e grosso.
   pron.it: … θink sou …
+- Is the dog friendly, then?
+  it: E il cane è socievole, allora?
+  pron.it: … *frend*li …
+- Very. It's pretty big, too.
+  it: Molto. È anche piuttosto grosso (abbastanza grande).
 - And how long have you liked him?
   it: E da quanto tempo le piace?
   pron.it: … laikt …
@@ -1249,13 +1271,20 @@ numeral.pron.it: *le*ssën *θë‣*ti-nain
 title: Always tired
 title.it: Sempre stanco
 
-voices: f m f m f m f m f m
+voices: f m f m f m f m f m f m
 dialogue:
-- I'm tired. I'm always tired.
-  it: Sono stanco. Sono sempre stanco.
+- I'm tired. I'm always tired. My eyes hurt.
+  it: Sono stanco. Sono sempre stanco. Mi fanno male gli occhi (gli occhi mi fanno male).
+  pron.it: … aiz …
 - You should go to bed earlier.
   it: Dovresti andare a letto prima (più presto).
   pron.it: … *ë‣*lië
+- I know, but I tried to go early. I still wake up tired.
+  it: Lo so, ma ci ho provato. Mi sveglio ancora stanco.
+  pron.it: … traid … *ë‣*li … weik …
+- Then switch the TV off at nine.
+  it: Allora spegni la TV alle nove.
+  pron.it: … swic' … ti‣*vi‣* of …
 - I can't. I watch TV until two.
   it: Non posso. Guardo la TV fino alle due.
   pron.it: … ti‣*vi‣* an*til* …
@@ -1339,14 +1368,15 @@ dialogue:
 - Six, please. How much are they?
   it: Sei, per favore. Quanto costano?
   pron.it: … dhei
-- Two pounds a bag. There are six in a bag.
-  it: Due sterline al sacchetto. Ce ne sono sei in un sacchetto.
+- Two pounds a bag. There are six in a bag. Pick one, it's free.
+  it: Due sterline al sacchetto. Ce ne sono sei in un sacchetto. Scegline una, è gratis.
+  pron.it: … pik … fri‣
 - Lovely. It's a good market. How much is the honey?
   it: Perfetto. È un bel mercato. Quanto costa il miele?
   pron.it: … *ma‣*kit … *ha*ni
-- Five pounds a jar.
-  it: Cinque sterline al vasetto.
-  pron.it: … gia‣
+- Five pounds a jar. It's sweet.
+  it: Cinque sterline al vasetto. È dolce.
+  pron.it: … gia‣ …
 - Five pounds! That's a lot of money.
   it: Cinque sterline! È un sacco di soldi.
 - It's a lot of work for the bees.
@@ -1358,9 +1388,9 @@ dialogue:
 - Only a few thousand.
   it: Solo qualche migliaio.
   pron.it: … fyu‣ *θau*zënd
-- Then I'll have a little.
-  it: Allora ne prendo un po'.
-  pron.it: … *li*tël
+- Then I'll have a little. I wonder what a little costs.
+  it: Allora ne prendo un po'. Mi chiedo quanto costi un po' (di miele).
+  pron.it: … *wan*dë … kosts
 - A little jar, or a little honey?
   it: Un vasetto piccolo, o un po' di miele?
   pron.it: … *li*tël … *ha*ni
@@ -1371,6 +1401,7 @@ dialogue:
   pron.it: … θri‣ …
 - Five pounds! That's a lot of money for a little honey.
   it: Cinque sterline! È un sacco di soldi per un po' di miele.
+  pron.it: … *ha*ni
 
 sounds.it:
 1. Few si dice fyu‣: è la f seguita dalla yu di you (lezione 1), con la u‣ lunga, come in "fiu". Many si dice *me*ni, con la e di bed (lezione 34) e non la a: non è "mèni". Apples si dice *è*pëlz, con la è aperta di black (lezione 12), e la -s finale è una z.
@@ -1428,7 +1459,7 @@ culture.it:
 In Gran Bretagna molte città hanno un farmers' market, il mercato dei contadini: di solito il sabato i produttori del posto mettono su un banco frutta, verdura, uova, formaggio, pane e miele, con il prezzo scritto a mano su un cartello: £2 a bag, £5 a jar. Si compra a pezzi o a sacchetti, e quello che si dice è How much is it?, o A pound of apples, please. Nelle conversazioni si usano ancora le misure antiche: il pound, la libbra, circa 454 grammi, e l'ounce, l'oncia, circa 28 grammi; sedici once fanno una libbra. Nei negozi i prezzi sono quasi sempre al chilo, ma al mercato si sente ancora a pound of. Curiosità: la sterlina, la moneta, e la libbra, il peso, si chiamano tutte e due pound, e l'abbreviazione di tutte e due, £ e lb, viene dal latino libra.
 
 aside.it:
-Le lezioni si stanno allungando, ma tu sai già molto: in questa lezione le parole nuove sono undici, e tutte le altre le conosci da settimane. Vai con calma, e domani la lezione è un po' più corta.
+Le lezioni si stanno allungando, ma tu sai già molto: le parole nuove sono poche, e tutte le altre le conosci da settimane. Vai con calma.
 
 == 41 A2
 numeral: Lesson Forty-One
@@ -1436,7 +1467,7 @@ numeral.pron.it: *le*ssën *fo‣*ti-wan
 title: Driving lesson
 title.it: Lezione di guida
 
-voices: f m f m f m f m f m f
+voices: m f m f m f m f m f m f m
 dialogue:
 - Good morning. Let's start the lesson.
   it: Buongiorno. Cominciamo la lezione.
@@ -1444,12 +1475,12 @@ dialogue:
 - I'm ready. Where do I go first? Left or right?
   it: Sono pronta. Dove vado per prima cosa? A sinistra o a destra?
   pron.it: … *re*di …
-- Drive slowly, please. Stay on the left.
-  it: Guidi piano, per favore. Resti a sinistra.
-  pron.it: draiv *slou*li …
-- I'm driving slowly!
-  it: Sto guidando piano!
-  pron.it: … *drai*ving …
+- Drive slowly, please. Stay on the left, and keep control.
+  it: Guidi piano, per favore. Resti a sinistra, e mantenga il controllo.
+  pron.it: draiv … ki‣p kën*troul*
+- I'm driving slowly! The road is clear.
+  it: Sto guidando piano! La strada è libera.
+  pron.it: … *drai*ving … roud …
 - More slowly, please. And very carefully.
   it: Più piano, per favore. E con molta attenzione.
   pron.it: … *keë*fëli
@@ -1460,6 +1491,11 @@ dialogue:
   it: Sì, ma lei è a destra, non a sinistra.
 - Oh no, sorry! Is that better?
   it: Oh no, scusi! Così va meglio?
+- Not yet. Look ahead, not at the car.
+  it: Non ancora. Guardi avanti, non la macchina.
+  pron.it: … ë*hed* …
+- Right, I'll look ahead now.
+  it: Va bene, ora guardo avanti.
 - Yes, much better. You drive well.
   it: Sì, molto meglio. Guida bene.
   pron.it: … draiv …
