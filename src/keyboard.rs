@@ -188,7 +188,19 @@ pub fn field(
         *text = head + &tail;
         ctx.memory_mut(|m| m.request_focus(id));
     }
-    let out = build(text).id(id).show(ui);
+    let out = if lang == "ar" {
+        // egui would lay the words out left to right: its own text, cursor and
+        // selection are hidden, and the line is drawn in reading order over it.
+        ui.scope(|ui| {
+            let v = ui.visuals_mut();
+            v.text_cursor.stroke.color = egui::Color32::TRANSPARENT;
+            v.selection.bg_fill = egui::Color32::TRANSPARENT;
+            build(text).id(id).text_color(egui::Color32::TRANSPARENT).show(ui)
+        })
+        .inner
+    } else {
+        build(text).id(id).show(ui)
+    };
     if out.response.changed() && matches!(lang, "ru" | "ar") {
         // Convert what is left of the cursor, so the cursor stays after it.
         let len = text.chars().count();
@@ -197,21 +209,46 @@ pub fn field(
         let new = retype(lang, &head);
         if new != head {
             let tail: String = text.chars().skip(at).collect();
-            let mut state = out.state;
+            let mut state = out.state.clone();
             state.cursor.set_char_range(Some(CCursorRange::one(CCursor::new(new.chars().count()))));
             egui::TextEdit::store_state(&ctx, id, state);
             *text = new + &tail;
         }
     }
-    // The field draws Arabic letters apart, left to right: show it joined.
-    if lang == "ar" && !text.trim().is_empty() {
-        ui.label(crate::script::rich(text.as_str()).size(20.0));
+    if lang == "ar" {
+        draw_rtl(ui, &out, text);
     }
     // The letters go to the field used last, or to the first one on screen.
     if out.response.has_focus() || ctx.data(|d| d.get_temp::<egui::Id>(last_id())).is_none() {
         ctx.data_mut(|d| d.insert_temp(last_id(), id));
     }
     out.response.response
+}
+
+/// An Arabic field's text as it reads: flush right, words right to left,
+/// broken into lines in reading order, and the cursor where the reader expects
+/// it (right of the letter it comes before).
+fn draw_rtl(ui: &egui::Ui, out: &egui::text_edit::TextEditOutput, text: &str) {
+    let rect = out.text_clip_rect;
+    let font = out.galley.job.sections.first().map_or(egui::FontId::proportional(16.0), |s| s.format.font_id.clone());
+    let color = ui.visuals().text_color();
+    let rtl = text.is_empty() || crate::script::rtl(text);
+    let len = text.chars().count();
+    let cursor = out.response.has_focus().then(|| out.cursor_range.map_or(len, |r| r.primary.index.0));
+    let row_h = ui.ctx().fonts_mut(|f| f.row_height(&font));
+    let painter = ui.painter_at(rect.expand(2.0));
+    let mut y = out.galley_pos.y;
+    for line in crate::script::lines(ui, text, font.clone(), rect.width()) {
+        let w = crate::script::width(ui, &line.text, &font);
+        let x0 = if rtl { rect.right() - w } else { out.galley_pos.x };
+        let at = cursor.and_then(|c| if len == 0 { Some(w) } else { crate::script::cursor_x(ui, &line, c, &font) });
+        if let Some(dx) = at {
+            let x = x0 + dx;
+            painter.line_segment([egui::pos2(x, y), egui::pos2(x, y + row_h)], ui.visuals().text_cursor.stroke);
+        }
+        painter.text(egui::pos2(x0, y), egui::Align2::LEFT_TOP, line.text, font.clone(), color);
+        y += row_h;
+    }
 }
 
 const BACKSPACE: &str = "\u{8}";
@@ -227,7 +264,7 @@ fn type_key(ctx: &egui::Context, key: String) {
 fn key(ui: &mut egui::Ui, label: &str, width: f32, on: bool) -> egui::Response {
     let fill = if on { crate::theme::ACCENT_SOFT() } else { crate::theme::CARD() };
     ui.add(
-        egui::Button::new(crate::script::rich(label).size(17.0).color(crate::theme::INK()))
+        egui::Button::new(egui::RichText::new(label).size(17.0).color(crate::theme::INK()))
             .fill(fill)
             .stroke(egui::Stroke::new(1.0, crate::theme::line_track()))
             .corner_radius(6)
@@ -291,7 +328,7 @@ pub fn bar(ui: &mut egui::Ui, lang: &str) {
     }
     let ctx = ui.ctx().clone();
     if system_lang() == Some(lang) {
-        ui.label(crate::theme::muted(tr("Your keyboard is set to this language: type directly.")).size(13.0));
+        crate::script::label(ui, crate::theme::muted(tr("Your keyboard is set to this language: type directly.")).size(13.0));
         return;
     }
     // Open by itself for another script; a click on its key keeps the choice.
@@ -318,7 +355,7 @@ pub fn bar(ui: &mut egui::Ui, lang: &str) {
         }
     });
     if let Some(hint) = layout_hint(lang) {
-        ui.label(crate::theme::muted(hint).size(13.0));
+        crate::script::label(ui, crate::theme::muted(hint).size(13.0));
     }
     if open {
         crate::theme::card().inner_margin(8).show(ui, |ui| {

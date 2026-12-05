@@ -7,7 +7,7 @@
 use std::collections::HashSet;
 use std::time::{SystemTime, UNIX_EPOCH};
 
-use eframe::egui;
+use eframe::egui::{self, RichText};
 
 use crate::app::{App, Screen};
 use crate::audio::Player;
@@ -679,8 +679,8 @@ impl App {
                     .show(ui, |ui| {
                         ui.set_width(ui.available_width());
                         ui.set_min_height(190.0);
-                        ui.label(theme::display(title).size(20.0));
-                        ui.label(muted(text).size(14.5));
+                        crate::script::label(ui, theme::display(title).size(20.0));
+                        crate::script::label(ui, muted(text).size(14.5));
                         ui.add_space(8.0);
                         ui.add(button).clicked()
                     })
@@ -723,7 +723,7 @@ impl App {
             .count();
         if placed > 0 {
             ui.add_space(6.0);
-            ui.label(muted(trf("Lessons skipped by your last level test: {0}. Choosing the first lesson takes them back; what you studied stays.", &[&placed])).size(13.5));
+            crate::script::label(ui, muted(trf("Lessons skipped by your last level test: {0}. Choosing the first lesson takes them back; what you studied stays.", &[&placed])).size(13.5));
         }
         if a {
             act = Act::First(None);
@@ -752,7 +752,7 @@ impl App {
         }
 
         ui.horizontal(|ui| {
-            ui.label(theme::display(tr("Find your level")).size(24.0));
+            crate::script::label(ui, theme::display(tr("Find your level")).size(24.0));
             ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
                 if ui.add(theme::ghost(tr("Stop the test"))).clicked() {
                     act = Act::Stop;
@@ -768,7 +768,7 @@ impl App {
                 };
                 theme::badge(ui, l.name(), color);
             }
-            ui.label(muted(trf("Level {0} · {1} · question {2} of {3}", &[&levels[at.0].name(), &q.skill.name(), &k, &n])));
+            crate::script::label(ui, muted(trf("Level {0} · {1} · question {2} of {3}", &[&levels[at.0].name(), &q.skill.name(), &k, &n])));
         });
         theme::bar(ui, (k - 1) as f32 / n.max(1) as f32, ui.available_width(), theme::mark(levels[at.0].color()));
         ui.add_space(10.0);
@@ -786,11 +786,11 @@ impl App {
                 _ => None,
             };
             if let Some((ask, text)) = heard {
-                ui.label(medium(ask).size(17.0));
+                crate::script::label(ui, medium(ask).size(17.0));
                 if !Player::available() {
-                    ui.label(crate::script::rich(tr("No player found: install mpv to hear audio")).color(BAD()));
+                    crate::script::label(ui, RichText::new(tr("No player found: install mpv to hear audio")).color(BAD()));
                 } else if !self.voices.ready(&lang) {
-                    ui.label(muted(tr("The listening questions need the voice of this language.")).size(14.5));
+                    crate::script::label(ui, muted(tr("The listening questions need the voice of this language.")).size(14.5));
                     self.get_voice(ui, &lang);
                 } else {
                     if st.played != Some(at) {
@@ -803,7 +803,7 @@ impl App {
                         if theme::round_button(ui, glyph, 46.0, ACCENT()).on_hover_text(tr("Listen again")).clicked() {
                             self.play_seq("level-test", &lang, vec![text.clone()], 0, true);
                         }
-                        ui.label(muted(if playing { tr("listen…") } else { tr("Listen again") }));
+                        crate::script::label(ui, muted(if playing { tr("listen…") } else { tr("Listen again") }));
                     });
                 }
                 if no_sound && ui.add(theme::secondary(tr("Skip the listening questions"))).clicked() {
@@ -813,14 +813,14 @@ impl App {
             match &q.kind {
                 Kind::Choice { text, options, answer } => {
                     if q.skill != Skill::Listening {
-                        ui.label(medium(tr("What does it mean?")).size(17.0));
-                        ui.label(crate::script::rich(text).size(22.0));
+                        crate::script::label(ui, medium(tr("What does it mean?")).size(17.0));
+                        crate::script::label(ui, RichText::new(text).size(22.0));
                     }
                     if !no_sound {
                         ui.add_space(8.0);
                         for (i, o) in options.iter().enumerate() {
                             let on = st.choice == Some(i);
-                            let b = egui::Button::new(crate::script::rich(o).size(16.0).color(INK()))
+                            let b = egui::Button::new(RichText::new(o).size(16.0).color(INK()))
                                 .wrap()
                                 .corner_radius(4)
                                 .min_size(egui::vec2(ui.available_width(), 44.0));
@@ -853,18 +853,18 @@ impl App {
                     }
                 }
                 Kind::Blank(item) => {
-                    ui.label(medium(tr("Write the missing words.")).size(17.0));
-                    ui.label(muted(clean(item.tr(&base))).size(15.5));
+                    crate::script::label(ui, medium(tr("Write the missing words.")).size(17.0));
+                    crate::script::label(ui, muted(clean(item.tr(&base))).size(15.5));
                     let blanks = item.blanks().len();
                     if st.typed.len() != blanks {
                         st.typed = vec![String::new(); blanks];
                     }
                     crate::keyboard::bar(ui, &lang);
-                    ui.horizontal_wrapped(|ui| {
+                    crate::script::wrapped(ui, crate::script::rtl(&item.plain()), |ui| {
                         let mut b = 0;
                         for (text, blank) in item.parts() {
                             if !blank {
-                                ui.label(crate::script::rich(text).size(19.0));
+                                crate::script::label(ui, RichText::new(text).size(19.0));
                                 continue;
                             }
                             // As in exercise 2: one dot for each missing letter.
@@ -885,9 +885,9 @@ impl App {
                     }
                 }
                 Kind::Say(item) => {
-                    ui.label(medium(tr("Say the sentence aloud.")).size(17.0));
-                    ui.label(crate::script::rich(item.plain()).size(22.0));
-                    ui.label(muted(clean(item.tr(&base))).size(15.0));
+                    crate::script::label(ui, medium(tr("Say the sentence aloud.")).size(17.0));
+                    crate::script::label(ui, RichText::new(item.plain()).size(22.0));
+                    crate::script::label(ui, muted(clean(item.tr(&base))).size(15.0));
                     ui.add_space(6.0);
                     // The Record button draws the heard words itself.
                     if let Some(a) = speech::check_button(ui, &lang, &item.plain()) {
@@ -926,18 +926,18 @@ impl App {
         let level = test.reached();
         let start = test.start(&self.level_bands(&st.lang)).and_then(|b| self.band_start(b));
         let mut act = Act::None;
-        ui.label(theme::display(tr("Find your level")).size(24.0));
+        crate::script::label(ui, theme::display(tr("Find your level")).size(24.0));
         ui.add_space(6.0);
         theme::card().inner_margin(22).show(ui, |ui| {
             ui.set_width(ui.available_width());
-            ui.label(caps(tr("Your level")));
+            crate::script::label(ui, caps(tr("Your level")));
             ui.horizontal(|ui| match level {
                 Some(l) => {
                     theme::badge(ui, l.name(), l.color());
-                    ui.label(theme::display(l.describe()).size(24.0));
+                    crate::script::label(ui, theme::display(l.describe()).size(24.0));
                 }
                 None => {
-                    ui.label(theme::display(tr("A fresh start: the first lesson is the right one")).size(22.0));
+                    crate::script::label(ui, theme::display(tr("A fresh start: the first lesson is the right one")).size(22.0));
                 }
             });
             ui.add_space(6.0);
@@ -945,27 +945,27 @@ impl App {
                 .iter()
                 .filter_map(|&s| Some(format!("{} {:.0}%", s.name(), test.skill_score(s)? * 100.0)))
                 .collect();
-            ui.label(medium(skills.join("   ·   ")).size(16.0));
+            crate::script::label(ui, medium(skills.join("   ·   ")).size(16.0));
             if let Some(s) = test.weakest() {
-                ui.label(muted(advice(s)).size(14.5));
+                crate::script::label(ui, muted(advice(s)).size(14.5));
             }
             if test.off.contains(&Skill::Speaking) && speech::supported(&st.lang) {
-                ui.label(muted(tr("The speaking questions were skipped: they do not count.")).size(13.5));
+                crate::script::label(ui, muted(tr("The speaking questions were skipped: they do not count.")).size(13.5));
             }
             if test.off.contains(&Skill::Listening) {
-                ui.label(muted(tr("The listening questions were skipped: they do not count.")).size(13.5));
+                crate::script::label(ui, muted(tr("The listening questions were skipped: they do not count.")).size(13.5));
             }
             ui.add_space(10.0);
             if let Some((ci, li)) = start {
                 let l = &self.courses[ci].lessons[li];
-                ui.label(caps(tr("You start at")));
+                crate::script::label(ui, caps(tr("You start at")));
                 ui.horizontal(|ui| {
                     theme::badge(ui, l.level.name(), l.level.color());
-                    ui.label(theme::display(format!("{} · {}", self.course_label(ci), trf("Lesson {0}", &[&l.number]))).size(18.0));
+                    crate::script::label(ui, theme::display(format!("{} · {}", self.course_label(ci), trf("Lesson {0}", &[&l.number]))).size(18.0));
                 });
-                ui.label(medium(format!("{} · {}", l.title, l.title_in(&base))));
+                crate::script::label(ui, medium(format!("{} · {}", l.title, l.title_in(&base))));
                 if li > 0 || self.level_courses(&st.lang).first() != Some(&ci) {
-                    ui.label(
+                    crate::script::label(ui, 
                         muted(tr("The lessons before it are marked as skipped, not as studied: they never come back in the active wave or in the reviews, and you can still open them. Taking the test again, or choosing the first lesson, takes the marks off."))
                             .size(13.5),
                     );

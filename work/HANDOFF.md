@@ -190,8 +190,10 @@ Italian→Spanish complete (Foundation, Perfectionnement, Mastery + books). Then
    v1.16.5: on-screen keyboard, the system's layout asked (Windows, macOS, Linux desktops), Arabic display
    (src/script.rs word/run reordering; egui 0.36 already joins letters via HarfBuzz), Noto Sans Arabic,
    ru/ar in LANGS with voices, speech recognition and number words; de/it second voices. Only settings:
-   no ru/ar lessons. Limits: wrapped long Arabic paragraphs read lines in the wrong order; typed Arabic
-   in a field shows LTR word order (joined preview under the field).
+   no ru/ar lessons. v1.16.6 fixed both limits: every ui.label goes through script::label (lines broken
+   by measured words in logical order, then reordered, Arabic paragraphs flush right); Arabic answer
+   fields draw their own text and cursor over a transparent TextEdit (keyboard::draw_rtl). Fill-in rows
+   wrap from the right for Arabic (script::wrapped).
 4. **English→Italian: LAST of all** (user, 2026-12-05: Italian as a target language after every other pair): same, Italian as target language with English base → patches, then the next minor.
    Italian is not yet a target language in the app: it needs a course id, a
    pronunciation key (content/it/pronunciation.md for English readers), the speech

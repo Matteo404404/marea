@@ -1,6 +1,6 @@
 //! "My lessons": add and edit lessons in the person's own courses.
 
-use eframe::egui;
+use eframe::egui::{self, RichText};
 
 use crate::app::{App, Screen, open_path};
 use crate::i18n::{in_sentence, plural, tr, trf};
@@ -95,8 +95,8 @@ impl App {
         if mine.is_empty() {
             theme::card().show(ui, |ui| {
                 ui.set_width(ui.available_width());
-                ui.label(theme::display(tr("You have no course of your own yet.")).size(18.0));
-                ui.label(muted(tr("Create one for any language in Courses (“New course”), or copy a built-in course there to expand it.")));
+                crate::script::label(ui, theme::display(tr("You have no course of your own yet.")).size(18.0));
+                crate::script::label(ui, muted(tr("Create one for any language in Courses (“New course”), or copy a built-in course there to expand it.")));
                 if ui.add(theme::primary(tr("Go to Courses"))).clicked() {
                     self.go(Screen::Courses);
                 }
@@ -110,7 +110,7 @@ impl App {
         let Some(ci) = self.course_index(&id) else { return };
 
         ui.horizontal_wrapped(|ui| {
-            ui.label(tr("Course:"));
+            crate::script::label(ui, tr("Course:"));
             let current = mine.iter().find(|(m, _)| *m == id).map(|(_, n)| n.clone()).unwrap_or_default();
             let mut pick = None;
             egui::ComboBox::from_id_salt("edcourse")
@@ -141,7 +141,7 @@ impl App {
         if !self.editor.msg.is_empty() {
             let ok = !self.editor.msg.starts_with('⚠');
             // The ⚠ only marks an error; the colour says it.
-            ui.label(crate::script::rich(self.editor.msg.trim_start_matches("⚠ ")).color(if ok { GOOD() } else { BAD() }));
+            crate::script::label(ui, RichText::new(self.editor.msg.trim_start_matches("⚠ ")).color(if ok { GOOD() } else { BAD() }));
         }
 
         if !self.editor.editing {
@@ -159,7 +159,7 @@ impl App {
             return;
         }
         if c.lessons.is_empty() {
-            ui.label(muted(tr("No lessons yet.")));
+            crate::script::label(ui, muted(tr("No lessons yet.")));
         }
         let mut edit = None;
         for (li, l) in c.lessons.iter().enumerate() {
@@ -167,8 +167,8 @@ impl App {
                 ui.set_width(ui.available_width());
                 ui.horizontal(|ui| {
                     theme::badge(ui, l.level.name(), l.level.color());
-                    ui.label(theme::medium(format!("{} · {}", l.number, l.title)));
-                    ui.label(muted(format!(
+                    crate::script::label(ui, theme::medium(format!("{} · {}", l.number, l.title)));
+                    crate::script::label(ui, muted(format!(
                         "{} · {} · {}",
                         l.title_in(&base),
                         plural(l.dialogue.len(), "{0} sentence", "{0} sentences"),
@@ -196,7 +196,7 @@ impl App {
 
         theme::card().show(ui, |ui| {
             ui.set_width(ui.available_width());
-            ui.label(
+            crate::script::label(ui, 
                 theme::bold(if self.editor.lesson.is_some() {
                     tr("Edit lesson")
                 } else {
@@ -205,10 +205,10 @@ impl App {
                 .size(19.0),
             );
             egui::Grid::new("lessonhead").num_columns(2).spacing([14.0, 8.0]).show(ui, |ui| {
-                ui.label(tr("Number"));
+                crate::script::label(ui, tr("Number"));
                 ui.add(egui::DragValue::new(&mut d.number).range(1..=9999));
                 ui.end_row();
-                ui.label(tr("Level"));
+                crate::script::label(ui, tr("Level"));
                 egui::ComboBox::from_id_salt("edlevel")
                     .selected_text(format!("{} · {}", d.level.name(), d.level.describe()))
                     .show_ui(ui, |ui| {
@@ -217,13 +217,13 @@ impl App {
                         }
                     });
                 ui.end_row();
-                ui.label(trf("Title in {0}", &[&in_sentence(&target_name)]));
+                crate::script::label(ui, trf("Title in {0}", &[&in_sentence(&target_name)]));
                 ui.add(egui::TextEdit::singleline(&mut d.title).desired_width(420.0));
                 ui.end_row();
-                ui.label(trf("Title in {0}", &[&in_sentence(&base_name)]));
+                crate::script::label(ui, trf("Title in {0}", &[&in_sentence(&base_name)]));
                 ui.add(egui::TextEdit::singleline(d.title_tr.entry(base.clone()).or_default()).desired_width(420.0));
                 ui.end_row();
-                ui.label(tr("Recording (optional)"));
+                crate::script::label(ui, tr("Recording (optional)"));
                 ui.horizontal(|ui| {
                     ui.add(
                         egui::TextEdit::singleline(&mut d.audio)
@@ -245,11 +245,11 @@ impl App {
 
         theme::card().show(ui, |ui| {
             ui.set_width(ui.available_width());
-            ui.label(theme::display(tr("Dialogue")).size(18.0));
-            ui.label(muted(trf("One sentence per row: the sentence in {0}, its translation in {1} (put the literal sense in brackets if useful) and, if you like, a pronunciation hint.", &[&in_sentence(&target_name), &in_sentence(&base_name)])));
+            crate::script::label(ui, theme::display(tr("Dialogue")).size(18.0));
+            crate::script::label(ui, muted(trf("One sentence per row: the sentence in {0}, its translation in {1} (put the literal sense in brackets if useful) and, if you like, a pronunciation hint.", &[&in_sentence(&target_name), &in_sentence(&base_name)])));
             item_rows(ui, &mut d.dialogue, &base, "dlg", &target_name, &base_name);
             ui.collapsing(tr("Paste many sentences at once"), |ui| {
-                ui.label(muted(tr("Paste the dialogue in the left box and the translation in the right box, one sentence per line, in the same order.")));
+                crate::script::label(ui, muted(tr("Paste the dialogue in the left box and the translation in the right box, one sentence per line, in the same order.")));
                 ui.columns(2, |cols| {
                     cols[0].label(trf("Sentences in {0}", &[&in_sentence(&target_name)]));
                     cols[0].add(egui::TextEdit::multiline(&mut self.editor.paste_target).desired_rows(6).desired_width(f32::INFINITY));
@@ -259,7 +259,7 @@ impl App {
                 let lines: Vec<&str> = self.editor.paste_target.lines().map(str::trim).filter(|l| !l.is_empty()).collect();
                 let trs: Vec<&str> = self.editor.paste_tr.lines().map(str::trim).filter(|l| !l.is_empty()).collect();
                 if !trs.is_empty() && trs.len() != lines.len() {
-                    ui.label(crate::script::rich(trf("Sentences: {0}, translations: {1}", &[&lines.len(), &trs.len()])).color(BAD()));
+                    crate::script::label(ui, RichText::new(trf("Sentences: {0}, translations: {1}", &[&lines.len(), &trs.len()])).color(BAD()));
                 }
                 if !lines.is_empty() && ui.add(theme::primary(plural(lines.len(), "Add {0} sentence", "Add {0} sentences"))).clicked() {
                     d.dialogue.retain(|i| !i.text.trim().is_empty());
@@ -278,8 +278,8 @@ impl App {
 
         theme::card().show(ui, |ui| {
             ui.set_width(ui.available_width());
-            ui.label(theme::display(trf("Notes (in {0})", &[&in_sentence(&base_name)])).size(18.0));
-            ui.label(muted(tr("Number each note: “1. word — explanation”.")));
+            crate::script::label(ui, theme::display(trf("Notes (in {0})", &[&in_sentence(&base_name)])).size(18.0));
+            crate::script::label(ui, muted(tr("Number each note: “1. word — explanation”.")));
             ui.add(
                 egui::TextEdit::multiline(d.notes.entry(base.clone()).or_default())
                     .desired_rows(7)
@@ -289,11 +289,11 @@ impl App {
 
         theme::card().show(ui, |ui| {
             ui.set_width(ui.available_width());
-            ui.label(theme::display(tr("Exercise 1 · sentences to translate")).size(18.0));
+            crate::script::label(ui, theme::display(tr("Exercise 1 · sentences to translate")).size(18.0));
             item_rows(ui, &mut d.ex1, &base, "ex1", &target_name, &base_name);
             ui.add_space(6.0);
-            ui.label(theme::display(tr("Exercise 2 · missing words")).size(18.0));
-            ui.label(muted(tr("Put each missing word in [square brackets], e.g. “Muy [bien], [gracias].”")));
+            crate::script::label(ui, theme::display(tr("Exercise 2 · missing words")).size(18.0));
+            crate::script::label(ui, muted(tr("Put each missing word in [square brackets], e.g. “Muy [bien], [gracias].”")));
             item_rows(ui, &mut d.ex2, &base, "ex2", &target_name, &base_name);
         });
 
@@ -307,7 +307,7 @@ impl App {
                 cancel = ui.add(theme::secondary(tr("Back to the list"))).clicked();
                 if self.editor.lesson.is_some() {
                     if self.editor.confirm_delete {
-                        ui.label(crate::script::rich(tr("Delete this lesson for good?")).color(BAD()));
+                        crate::script::label(ui, RichText::new(tr("Delete this lesson for good?")).color(BAD()));
                         delete = ui.button(tr("Yes, delete")).clicked();
                         if ui.button(tr("No")).clicked() {
                             self.editor.confirm_delete = false;

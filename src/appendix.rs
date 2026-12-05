@@ -28,7 +28,7 @@
 //! look forward to | non vedere l'ora di | 59
 //! ```
 
-use eframe::egui;
+use eframe::egui::{self, RichText};
 
 use crate::app::App;
 use crate::i18n::{tr, trf};
@@ -209,7 +209,7 @@ impl App {
                     ui.add_space(4.0);
                 }
                 ui.vertical(|ui| {
-                    ui.label(theme::caps(part));
+                    crate::script::label(ui, theme::caps(part));
                     ui.horizontal_wrapped(|ui| {
                         for &i in pages.iter().filter(|&&i| foundation || (i != 1 && i != 5)) {
                             if ui.selectable_label(self.appendix_ui.tab == i, medium(page_names()[i]).size(15.0)).clicked() {
@@ -226,7 +226,7 @@ impl App {
             theme::tinted(ACCENT_SOFT()).show(ui, |ui| {
                 ui.set_width(ui.available_width());
                 ui.horizontal_wrapped(|ui| {
-                    ui.label(medium(if foundation {
+                    crate::script::label(ui, medium(if foundation {
                         tr("Before lesson 1: read the introduction. The pronunciation key can wait: each lesson explains the sounds it uses.")
                     } else {
                         tr("Before lesson 1: read the introduction.")
@@ -266,7 +266,7 @@ impl App {
                         });
                     }
                     None => {
-                        ui.label(crate::script::rich(tr(
+                        crate::script::label(ui, RichText::new(tr(
                             "Not written yet for this course. As in the books, the introduction and the appendix come with the finished course: a grammar summary, an index of grammar topics, a word list in both directions and the expressions, each with its lessons.",
                         )).size(16.0));
                     }
@@ -294,7 +294,7 @@ impl App {
         let Some(a) = a else {
             theme::card().show(ui, |ui| {
                 ui.set_width(ui.available_width());
-                ui.label(crate::script::rich(tr("Not written yet for this course: the indexes come with the finished course.")).size(16.0));
+                crate::script::label(ui, RichText::new(tr("Not written yet for this course: the indexes come with the finished course.")).size(16.0));
             });
             return;
         };
@@ -306,7 +306,7 @@ impl App {
         if empty {
             theme::card().show(ui, |ui| {
                 ui.set_width(ui.available_width());
-                ui.label(crate::script::rich(tr("Not written yet for this course: the indexes come with the finished course.")).size(16.0));
+                crate::script::label(ui, RichText::new(tr("Not written yet for this course: the indexes come with the finished course.")).size(16.0));
             });
             return;
         }
@@ -368,9 +368,9 @@ impl App {
             5 => a.words.len(),
             _ => a.phrases.len(),
         };
-        ui.label(muted(trf("{0} of {1}", &[&rows.len(), &total])));
+        crate::script::label(ui, muted(trf("{0} of {1}", &[&rows.len(), &total])));
         if rows.is_empty() && !all {
-            ui.label(muted(tr(
+            crate::script::label(ui, muted(tr(
                 "Nothing from the lessons you have studied yet. Tick “Also lessons not studied yet” to see the whole list.",
             )));
         }
@@ -405,7 +405,7 @@ impl App {
                             if mid > 0.0 {
                                 ui.allocate_ui(egui::vec2(mid, 0.0), |ui| {
                                     ui.set_width(mid);
-                                    ui.add(egui::Label::new(crate::script::rich(r).size(15.5)).wrap());
+                                    ui.add(egui::Label::new(RichText::new(r).size(15.5)).wrap());
                                 });
                             }
                             ui.allocate_ui(egui::vec2(right - 6.0, 0.0), |ui| {
@@ -448,7 +448,7 @@ impl App {
             ui.set_width(ui.available_width());
             ui.spacing_mut().item_spacing.y = 0.0;
             if c.lessons.is_empty() {
-                ui.label(crate::script::rich(tr("No lessons written yet for this course.")).size(16.0));
+                crate::script::label(ui, RichText::new(tr("No lessons written yet for this course.")).size(16.0));
             }
             let mut level = None;
             for (li, l) in c.lessons.iter().enumerate() {
@@ -457,7 +457,7 @@ impl App {
                     ui.add_space(6.0);
                     ui.horizontal(|ui| {
                         theme::badge(ui, l.level.name(), l.level.color());
-                        ui.label(muted(l.level.describe()));
+                        crate::script::label(ui, muted(l.level.describe()));
                     });
                     ui.add_space(2.0);
                 }
@@ -480,7 +480,7 @@ impl App {
                                 egui::Layout::right_to_left(egui::Align::Center),
                                 |ui| {
                                     ui.set_min_width(28.0);
-                                    ui.label(muted(l.number.to_string()).size(14.5));
+                                    crate::script::label(ui, muted(l.number.to_string()).size(14.5));
                                 },
                             );
                             let title = if l.revision && !l.title.to_lowercase().contains("revision") {
@@ -489,10 +489,10 @@ impl App {
                                 l.title.clone()
                             };
                             let t = bold(title).size(15.5);
-                            ui.label(if reachable { t } else { t.color(MUTED()) });
+                            crate::script::label(ui, if reachable { t } else { t.color(MUTED()) });
                             let translated = l.title_in(&base);
                             if !translated.is_empty() && translated != l.title {
-                                ui.label(muted(translated).size(14.0));
+                                crate::script::label(ui, muted(translated).size(14.0));
                             }
                         });
                     })

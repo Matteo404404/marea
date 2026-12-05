@@ -3,7 +3,7 @@ use std::path::PathBuf;
 use std::time::{Duration, Instant};
 
 use chrono::{Datelike, Duration as Days};
-use eframe::egui::{self, Color32};
+use eframe::egui::{self, Color32, RichText};
 
 use crate::audio::{Player, Voices, scan_audio_dir};
 use crate::editor::EditorState;
@@ -529,7 +529,7 @@ impl App {
             }
             theme::logo(ui, 32.0);
             if !compact {
-                ui.label(theme::display("Marea").size(24.0).color(Color32::WHITE));
+                crate::script::label(ui, theme::display("Marea").size(24.0).color(Color32::WHITE));
             }
         });
         ui.add_space(20.0);
@@ -611,7 +611,7 @@ impl App {
             ui.set_width(w);
             let ready = |o: &Course| !o.lessons.is_empty();
             // This language's courses, with their levels.
-            ui.label(caps(&lang_name(&lang, &base)));
+            crate::script::label(ui, caps(&lang_name(&lang, &base)));
             let mut here: Vec<usize> = (0..self.courses.len()).filter(|&i| self.courses[i].lang == lang && ready(&self.courses[i])).collect();
             here.sort_by_key(|&i| (!self.courses[i].builtin, self.courses[i].stage.map(|s| s as u8)));
             for i in here {
@@ -637,7 +637,7 @@ impl App {
             }
             if !others.is_empty() {
                 ui.separator();
-                ui.label(caps(tr("Other languages")));
+                crate::script::label(ui, caps(tr("Other languages")));
                 for other in others {
                     if ui.add(egui::Button::selectable(false, lang_name(other, &base)).min_size(egui::vec2(w, 0.0))).clicked() {
                         let of: Vec<usize> = (0..self.courses.len()).filter(|&i| self.courses[i].lang == other && ready(&self.courses[i])).collect();
@@ -773,12 +773,12 @@ impl App {
                 match self.next_lesson(ci) {
                     Some(li) => {
                         let l = &c.lessons[li];
-                        ui.label(theme::display(&l.title).size(52.0).color(INK()));
-                        ui.label(crate::script::rich(l.title_in(&base)).size(19.0).color(light));
+                        crate::script::label(ui, theme::display(&l.title).size(52.0).color(INK()));
+                        crate::script::label(ui, RichText::new(l.title_in(&base)).size(19.0).color(light));
                         ui.add_space(12.0);
                         if studied_today {
-                            ui.label(
-                                crate::script::rich(tr(
+                            crate::script::label(ui, 
+                                RichText::new(tr(
                                     "You did today's lesson. One lesson a day is the rhythm of the method: the next one will be easier tomorrow.",
                                 ))
                                 .size(14.0)
@@ -786,8 +786,8 @@ impl App {
                             );
                         }
                         if self.saved.progress(&c.lesson_key(l.number)).is_some_and(|p| p.again) {
-                            ui.label(
-                                crate::script::rich(tr("You chose to go over this lesson again. Repeating is part of the method."))
+                            crate::script::label(ui, 
+                                RichText::new(tr("You chose to go over this lesson again. Repeating is part of the method."))
                                     .size(14.0)
                                     .color(light),
                             );
@@ -800,12 +800,12 @@ impl App {
                             // Each part of today is a station: hollow to do, ticked when done.
                             let step = |ui: &mut egui::Ui, done: bool, text: String| {
                                 let (icon, color) = if done { (theme::Icon::Check, light) } else { (theme::Icon::Station, INK()) };
-                                theme::icon_label(ui, icon, crate::script::rich(text), 14.0, color);
+                                theme::icon_label(ui, icon, RichText::new(text), 14.0, color);
                             };
-                            ui.label(medium(tr("Today")).size(14.0).color(INK()));
+                            crate::script::label(ui, medium(tr("Today")).size(14.0).color(INK()));
                             step(ui, studied_today, trf("new lesson {0}", &[&l.number]));
                             let minutes = (self.saved.days.get(&day_key(today())).map_or(0.0, |d| d.seconds) / 60.0).floor() as u32;
-                            ui.label(crate::script::rich(format!("· {}", trf("{0} / {1} min", &[&minutes, &self.saved.daily_goal_min.max(1)]))).size(14.0).color(light));
+                            crate::script::label(ui, RichText::new(format!("· {}", trf("{0} / {1} min", &[&minutes, &self.saved.daily_goal_min.max(1)]))).size(14.0).color(light));
                             match self.wave2_for(ci, li) {
                                 Some((wc, w)) if wc == ci => {
                                     step(ui, false, trf("active wave: lesson {0}", &[&c.lessons[w].number]))
@@ -818,16 +818,16 @@ impl App {
                                 None if l.number < self.saved.wave2_gap + 1 => {
                                     let carried = self.wave2_left(ci) > self.wave2_open(ci).len();
                                     let hint = if carried {
-                                        theme::icon_label(ui, theme::Icon::Check, crate::script::rich(tr("today's active wave done")), 14.0, light)
+                                        theme::icon_label(ui, theme::Icon::Check, RichText::new(tr("today's active wave done")), 14.0, light)
                                     } else {
-                                        ui.label(crate::script::rich(trf("· active wave from lesson {0}", &[&(self.saved.wave2_gap + 1)])).size(14.0).color(light))
+                                        crate::script::label(ui, RichText::new(trf("· active wave from lesson {0}", &[&(self.saved.wave2_gap + 1)])).size(14.0).color(light))
                                     };
                                     hint.on_hover_text(tr("The active wave: from that lesson on, each day you also go back to an earlier lesson and rebuild its text from your language. Review shows it."));
                                 }
                                 None => {}
                             }
                             if due > 0 {
-                                theme::icon_label(ui, theme::Icon::Station, crate::script::rich(plural(due, "review {0} sentence", "review {0} sentences")), 14.0, gold);
+                                theme::icon_label(ui, theme::Icon::Station, RichText::new(plural(due, "review {0} sentence", "review {0} sentences")), 14.0, gold);
                             }
                         });
                         ui.add_space(8.0);
@@ -895,8 +895,8 @@ impl App {
                         // As in the books, the introduction comes before lesson 1.
                         if self.needs_intro(ci) && !self.offer_placement(ci) {
                             ui.add_space(6.0);
-                            ui.label(
-                                crate::script::rich(tr("New here? The introduction comes first, as in the book: ten minutes on how the course works."))
+                            crate::script::label(ui, 
+                                RichText::new(tr("New here? The introduction comes first, as in the book: ten minutes on how the course works."))
                                     .size(14.0)
                                     .color(light),
                             );
@@ -935,9 +935,9 @@ impl App {
                         }
                     }
                     None if self.unwritten(ci) => {
-                        ui.label(theme::display(tr("Next lessons on the way")).size(30.0).color(INK()));
-                        ui.label(
-                            crate::script::rich(tr(
+                        crate::script::label(ui, theme::display(tr("Next lessons on the way")).size(30.0).color(INK()));
+                        crate::script::label(ui, 
+                            RichText::new(tr(
                                 "You have done every lesson written so far; the rest of this course is still being written. Meanwhile, review, or choose another course in Courses.",
                             ))
                             .color(light),
@@ -965,9 +965,9 @@ impl App {
                         let left = self.wave2_left(ci);
                         if let Some(&(wc, w)) = pending.first() {
                             let wl = &self.courses[wc].lessons[w];
-                            ui.label(theme::display(tr("Every lesson read")).size(30.0).color(INK()));
-                            ui.label(
-                                crate::script::rich(format!(
+                            crate::script::label(ui, theme::display(tr("Every lesson read")).size(30.0).color(INK()));
+                            crate::script::label(ui, 
+                                RichText::new(format!(
                                     "{} {then}",
                                     trf(
                                         "The active wave goes on: {0} still to rebuild, one a day, as the method asks.",
@@ -988,9 +988,9 @@ impl App {
                                 self.open_wave(wc, w);
                             }
                         } else if left > 0 {
-                            ui.label(theme::display(tr("Today's active wave is done")).size(30.0).color(INK()));
-                            ui.label(
-                                crate::script::rich(format!(
+                            crate::script::label(ui, theme::display(tr("Today's active wave is done")).size(30.0).color(INK()));
+                            crate::script::label(ui, 
+                                RichText::new(format!(
                                     "{} {then}",
                                     trf(
                                         "{0} still to rebuild: the next one comes back tomorrow.",
@@ -1001,9 +1001,9 @@ impl App {
                                 .color(light),
                             );
                         } else {
-                            ui.label(theme::display(tr("Course complete")).size(30.0).color(INK()));
-                            ui.label(
-                                crate::script::rich(match next_stage {
+                            crate::script::label(ui, theme::display(tr("Course complete")).size(30.0).color(INK()));
+                            crate::script::label(ui, 
+                                RichText::new(match next_stage {
                                     Some(si) => trf(
                                         "You finished every lesson of this course, and its active wave too. {0} is next.",
                                         &[&self.stage_name(si)],
@@ -1039,8 +1039,8 @@ impl App {
             let title = |ui: &mut egui::Ui| {
                 ui.vertical(|ui| {
                     ui.spacing_mut().item_spacing.y = 0.0;
-                    ui.label(theme::display(tr("Your path")).size(19.0));
-                    ui.label(muted(trf(
+                    crate::script::label(ui, theme::display(tr("Your path")).size(19.0));
+                    crate::script::label(ui, muted(trf(
                         "{0} · {1} of {2} lessons",
                         &[&self.course_label(ci), &self.done_count(ci), &c.lessons.len()],
                     )));
@@ -1131,7 +1131,7 @@ impl App {
                             theme::bar_on(ui, frac, ui.available_width(), theme::line_ink(), theme::TRACK());
                             ui.horizontal(|ui| {
                                 theme::badge(ui, lvl.name(), lvl.color());
-                                ui.label(medium(format!("{done} / {}", keys.len())).color(if here { INK() } else { MUTED() }));
+                                crate::script::label(ui, medium(format!("{done} / {}", keys.len())).color(if here { INK() } else { MUTED() }));
                             });
                             ui.add(egui::Label::new(muted(lvl.describe()).size(13.0)).truncate());
                         });
@@ -1146,9 +1146,9 @@ impl App {
             ui.set_width(ui.available_width());
             let weeks = (((ui.available_width() - 22.0) / 17.0).floor() as usize).clamp(8, 30);
             ui.horizontal(|ui| {
-                ui.label(theme::display(tr("Study calendar")).size(18.0));
+                crate::script::label(ui, theme::display(tr("Study calendar")).size(18.0));
                 ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
-                    ui.label(muted(format!("{} · {}", days(self.saved.streak()), trf("last {0} weeks", &[&weeks]))).size(13.0));
+                    crate::script::label(ui, muted(format!("{} · {}", days(self.saved.streak()), trf("last {0} weeks", &[&weeks]))).size(13.0));
                 });
             });
             self.heatmap(ui, weeks);
@@ -1161,7 +1161,7 @@ impl App {
         let active_lang = self.courses.get(active).map(|c| c.lang.clone()).unwrap_or_default();
         theme::card().show(ui, |ui| {
             ui.set_width(ui.available_width());
-            ui.label(theme::display(tr("Your languages")).size(18.0));
+            crate::script::label(ui, theme::display(tr("Your languages")).size(18.0));
             ui.add_space(2.0);
             let bar_w = (ui.available_width() - 290.0).clamp(40.0, 200.0);
             let mut choose = None;
@@ -1205,7 +1205,7 @@ impl App {
                         ui.response()
                     })
                     .on_hover_text(stage);
-                    ui.label(muted(format!("{done}/{}", c.lessons.len())).size(13.0));
+                    crate::script::label(ui, muted(format!("{done}/{}", c.lessons.len())).size(13.0));
                     ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
                         if lang == active_lang {
                             theme::pill(ui, tr("studying"), ACCENT(), ACCENT_SOFT());
@@ -1275,15 +1275,15 @@ impl App {
             }
         }
         ui.horizontal(|ui| {
-            ui.label(muted(plural(studied, "{0} day with study", "{0} days with study")).size(12.5));
+            crate::script::label(ui, muted(plural(studied, "{0} day with study", "{0} days with study")).size(12.5));
             ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
                 ui.spacing_mut().item_spacing.x = 3.0;
-                ui.label(muted(tr("More")).size(12.0));
+                crate::script::label(ui, muted(tr("More")).size(12.0));
                 for c in heat().iter().rev() {
                     let (r, _) = ui.allocate_exact_size(egui::vec2(11.0, 11.0), egui::Sense::hover());
                     ui.painter().rect_filled(r, 2, *c);
                 }
-                ui.label(muted(tr("Less")).size(12.0));
+                crate::script::label(ui, muted(tr("Less")).size(12.0));
             });
         });
     }
@@ -1378,7 +1378,7 @@ impl App {
         });
         let own: Vec<usize> = (0..self.courses.len()).filter(|&i| !self.courses[i].builtin).collect();
         if own.is_empty() {
-            ui.label(muted(tr("Lessons you write or paste yourself, with your own recordings if you have them.")));
+            crate::script::label(ui, muted(tr("Lessons you write or paste yourself, with your own recordings if you have them.")));
         } else {
             let per_row = if ui.available_width() >= 760.0 { 3 } else { 2 };
             for row in own.chunks(per_row) {
@@ -1405,7 +1405,7 @@ impl App {
             theme::tinted(ACCENT_SOFT()).show(ui, |ui| {
                 ui.set_width(ui.available_width());
                 ui.horizontal_wrapped(|ui| {
-                    ui.label(medium(tr("Language of the new course:")));
+                    crate::script::label(ui, medium(tr("Language of the new course:")));
                     egui::ComboBox::from_id_salt("newlang")
                         .selected_text(lang_name(&self.new_course_lang, &base))
                         .show_ui(ui, |ui| {
@@ -1419,7 +1419,7 @@ impl App {
                         self.new_course_open = false;
                     }
                 });
-                ui.label(muted(tr("Then add lessons in “My lessons”: type or paste the dialogue, notes and exercises.")).size(13.5));
+                crate::script::label(ui, muted(tr("Then add lessons in “My lessons”: type or paste the dialogue, notes and exercises.")).size(13.5));
             });
         }
 
@@ -1474,12 +1474,12 @@ impl App {
                 ui.spacing_mut().item_spacing.y = 4.0;
                 match c.stage.filter(|_| c.builtin) {
                     Some(st) => {
-                        ui.label(theme::display(st.name(&base)).size(16.0));
-                        ui.label(muted(st.span()).size(13.0));
+                        crate::script::label(ui, theme::display(st.name(&base)).size(16.0));
+                        crate::script::label(ui, muted(st.span()).size(13.0));
                     }
                     None => {
-                        ui.label(theme::display(c.name_in(&base)).size(16.0));
-                        ui.label(muted(lang_name(&c.lang, &base)).size(13.0));
+                        crate::script::label(ui, theme::display(c.name_in(&base)).size(16.0));
+                        crate::script::label(ui, muted(lang_name(&c.lang, &base)).size(13.0));
                     }
                 }
                 ui.add_space(4.0);
@@ -1491,18 +1491,18 @@ impl App {
                 } else {
                     trf("{0} of {1}", &[&done, &plural(planned, "{0} lesson", "{0} lessons")])
                 };
-                ui.label(muted(status).size(12.5));
+                crate::script::label(ui, muted(status).size(12.5));
                 let placed = c
                     .lessons
                     .iter()
                     .filter(|l| self.saved.progress(&c.lesson_key(l.number)).is_some_and(|p| p.placed.is_some() && p.completed.is_none()))
                     .count();
                 if placed > 0 {
-                    ui.label(muted(trf("{0} skipped by the level test", &[&placed])).size(12.5));
+                    crate::script::label(ui, muted(trf("{0} skipped by the level test", &[&placed])).size(12.5));
                 }
                 if !c.lessons.is_empty() && !c.speaks(&base) {
                     let names: Vec<String> = c.bases().iter().map(|b| in_sentence(&lang_name(b, &base))).collect();
-                    ui.label(crate::script::rich(trf("for now in {0}", &[&names.join(", ")])).color(WARN()).size(12.5));
+                    crate::script::label(ui, RichText::new(trf("for now in {0}", &[&names.join(", ")])).color(WARN()).size(12.5));
                 }
                 ui.add_space(6.0);
                 if c.lessons.is_empty() {
@@ -1593,7 +1593,7 @@ impl App {
                                             egui::vec2(30.0, 22.0),
                                             egui::Label::new(medium(l.number.to_string()).color(MUTED()).size(13.5)),
                                         );
-                                        ui.label(medium(&l.title));
+                                        crate::script::label(ui, medium(&l.title));
                                         ui.add(egui::Label::new(muted(l.title_in(&base)).size(14.0)).truncate());
                                         ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
                                             // A built-in course goes in order, as the book does: done
@@ -1619,7 +1619,7 @@ impl App {
                                                 theme::pill(ui, tr("revision"), MUTED(), theme::soft(MUTED()));
                                             }
                                             if p.score.1 > 0 {
-                                                ui.label(muted(trf("ex. {0}/{1}", &[&p.score.0, &p.score.1])).size(12.5));
+                                                crate::script::label(ui, muted(trf("ex. {0}/{1}", &[&p.score.0, &p.score.1])).size(12.5));
                                             }
                                         });
                                     });
@@ -1629,7 +1629,7 @@ impl App {
                 });
         }
         if c.lessons.is_empty() {
-            ui.label(muted(tr("No lessons yet. Add them in “My lessons”.")));
+            crate::script::label(ui, muted(tr("No lessons yet. Add them in “My lessons”.")));
         }
         if let Some(li) = start {
             if self.offer_placement(ci) {
@@ -1770,12 +1770,12 @@ impl App {
         theme::page(ui, 640.0, |ui| {
             ui.horizontal(|ui| {
                 theme::logo(ui, 40.0);
-                ui.label(theme::display("Marea").size(26.0));
+                crate::script::label(ui, theme::display("Marea").size(26.0));
             });
             ui.add_space(18.0);
-            ui.label(theme::display("Scegli la tua lingua").size(26.0));
-            ui.label(theme::display("Choose your language").size(26.0));
-            ui.label(theme::display("Elige tu idioma").size(26.0));
+            crate::script::label(ui, theme::display("Scegli la tua lingua").size(26.0));
+            crate::script::label(ui, theme::display("Choose your language").size(26.0));
+            crate::script::label(ui, theme::display("Elige tu idioma").size(26.0));
             ui.add_space(14.0);
             for (code, native, action, courses_title, none) in CHOICES {
                 let mut langs: Vec<String> = Vec::new();
@@ -1798,9 +1798,9 @@ impl App {
                         ui.add_space(6.0);
                         ui.vertical(|ui| {
                             ui.spacing_mut().item_spacing.y = 2.0;
-                            ui.label(theme::display(native).size(22.0));
-                            ui.label(medium(action).size(15.0));
-                            ui.label(muted(courses).size(14.0));
+                            crate::script::label(ui, theme::display(native).size(22.0));
+                            crate::script::label(ui, medium(action).size(15.0));
+                            crate::script::label(ui, muted(courses).size(14.0));
                         });
                     });
                 });
@@ -1820,7 +1820,7 @@ impl App {
                 "You can change it any time in Settings & voices.",
                 "Puedes cambiarlo cuando quieras en Ajustes y voces.",
             ] {
-                ui.label(muted(line).size(13.5));
+                crate::script::label(ui, muted(line).size(13.5));
             }
         });
         if let Some(code) = pick {
@@ -1850,9 +1850,9 @@ impl App {
                     ui.set_width(label_w);
                     ui.spacing_mut().item_spacing.y = 0.0;
                     ui.add_space(6.0);
-                    ui.label(medium(title));
+                    crate::script::label(ui, medium(title));
                     if !hint.is_empty() {
-                        ui.label(muted(hint).size(12.5));
+                        crate::script::label(ui, muted(hint).size(12.5));
                     }
                 });
                 // A vertical column lets long checkbox texts wrap instead of running off the card.
@@ -1863,8 +1863,8 @@ impl App {
 
         theme::card().show(ui, |ui| {
             ui.set_width(ui.available_width());
-            ui.label(theme::display(tr("Your language")).size(18.0));
-            ui.label(muted(tr("Translations, notes and the spelled-out pronunciation are shown in this language. The built-in courses are written for Italian, English and Spanish speakers, one pair at a time: Courses shows when a course is not yet in your language. Your own lessons can use any.")).size(14.0));
+            crate::script::label(ui, theme::display(tr("Your language")).size(18.0));
+            crate::script::label(ui, muted(tr("Translations, notes and the spelled-out pronunciation are shown in this language. The built-in courses are written for Italian, English and Spanish speakers, one pair at a time: Courses shows when a course is not yet in your language. Your own lessons can use any.")).size(14.0));
             ui.add_space(4.0);
             egui::ComboBox::from_id_salt("base").selected_text(lang_name(&self.saved.base, &base)).show_ui(ui, |ui| {
                 for code in ["it", "en", "es", "fr", "de", "pt"] {
@@ -1882,7 +1882,7 @@ impl App {
 
         theme::card().show(ui, |ui| {
             ui.set_width(ui.available_width());
-            ui.label(theme::display(tr("Appearance")).size(18.0));
+            crate::script::label(ui, theme::display(tr("Appearance")).size(18.0));
             ui.add_space(4.0);
             row(ui, tr("Theme"), "", &mut |ui| {
                 let values = ["system", "light", "dark"];
@@ -1898,7 +1898,7 @@ impl App {
 
         theme::card().show(ui, |ui| {
             ui.set_width(ui.available_width());
-            ui.label(theme::display(tr("Method")).size(18.0));
+            crate::script::label(ui, theme::display(tr("Method")).size(18.0));
             ui.add_space(4.0);
             // A slider's travelled part is the line, not the soft selection tint.
             ui.visuals_mut().selection.bg_fill = theme::FILL();
@@ -1931,7 +1931,7 @@ impl App {
 
         theme::card().show(ui, |ui| {
             ui.set_width(ui.available_width());
-            ui.label(theme::display(tr("Listening")).size(18.0));
+            crate::script::label(ui, theme::display(tr("Listening")).size(18.0));
             ui.add_space(4.0);
             ui.visuals_mut().selection.bg_fill = theme::FILL();
             row(ui, tr("Speed"), "", &mut |ui| {
@@ -1975,9 +1975,9 @@ impl App {
                     theme::pill(ui, "mpv", GOOD(), GOOD_SOFT());
                 } else if Player::available() {
                     theme::pill(ui, tr("System player"), GOOD(), GOOD_SOFT());
-                    ui.label(muted(tr("mpv adds pause and rewind, and plays your own MP3 recordings")).size(13.0));
+                    crate::script::label(ui, muted(tr("mpv adds pause and rewind, and plays your own MP3 recordings")).size(13.0));
                 } else {
-                    ui.label(crate::script::rich(tr("No player found: install mpv to hear audio")).color(BAD()));
+                    crate::script::label(ui, RichText::new(tr("No player found: install mpv to hear audio")).color(BAD()));
                 }
             });
         });
@@ -1985,15 +1985,15 @@ impl App {
 
         theme::card().show(ui, |ui| {
             ui.set_width(ui.available_width());
-            ui.label(theme::display(tr("Voices")).size(18.0));
-            ui.label(muted(tr("Free and offline after the download. A natural-sounding voice reads every sentence aloud when you have no recordings. Each voice is about 60 MB; the first one also fetches the voice engine (25 MB). Latin is read by the Italian voice with Latin pronunciation rules.")).size(14.0));
+            crate::script::label(ui, theme::display(tr("Voices")).size(18.0));
+            crate::script::label(ui, muted(tr("Free and offline after the download. A natural-sounding voice reads every sentence aloud when you have no recordings. Each voice is about 60 MB; the first one also fetches the voice engine (25 MB). Latin is read by the Italian voice with Latin pronunciation rules.")).size(14.0));
             ui.add_space(6.0);
             for l in LANGS {
                 ui.horizontal(|ui| {
                     ui.allocate_ui_with_layout(egui::vec2(label_w, 30.0), egui::Layout::left_to_right(egui::Align::Center), |ui| {
                         ui.set_width(label_w);
                         theme::dot(ui, l.color, 5.0);
-                        ui.label(medium(lang_name(l.code, &base)));
+                        crate::script::label(ui, medium(lang_name(l.code, &base)));
                     });
                     let status = self.voices.status_of(l.code);
                     if self.voices.ready(l.code) {
@@ -2001,14 +2001,14 @@ impl App {
                     } else if crate::audio::downloading(&status) {
                         let mb = self.voices.partial_mb(l.code).map(|m| format!(" {m:.0} MB")).unwrap_or_default();
                         ui.spinner();
-                        ui.label(format!("{status}{mb}"));
+                        crate::script::label(ui, format!("{status}{mb}"));
                         ui.ctx().request_repaint_after(Duration::from_millis(400));
                     } else {
                         if ui.add(theme::secondary(tr("Download"))).clicked() {
                             self.voices.download(l.code, ui.ctx().clone());
                         }
                         if !status.is_empty() {
-                            ui.label(crate::script::rich(&status).color(BAD()));
+                            crate::script::label(ui, RichText::new(&status).color(BAD()));
                         }
                     }
                 });
@@ -2020,15 +2020,15 @@ impl App {
 
         theme::card().show(ui, |ui| {
             ui.set_width(ui.available_width());
-            ui.label(theme::display(tr("Your files")).size(18.0));
+            crate::script::label(ui, theme::display(tr("Your files")).size(18.0));
             let dir = store::data_dir();
-            ui.label(muted(trf("Progress, your courses and voices are kept in {0}", &[&dir.display()])).size(14.0));
+            crate::script::label(ui, muted(trf("Progress, your courses and voices are kept in {0}", &[&dir.display()])).size(14.0));
             if ui.add(theme::secondary(tr("Open the folder"))).clicked() {
                 let _ = std::fs::create_dir_all(&dir);
                 open_path(&dir);
             }
             for p in &self.problems {
-                ui.label(crate::script::rich(format!("{p}")).color(BAD()));
+                crate::script::label(ui, RichText::new(format!("{p}")).color(BAD()));
             }
         });
 
@@ -2100,7 +2100,7 @@ impl App {
         let base = self.base();
         let mut open = self.key_open;
         // A sign-sized title: the page's own heading follows inside.
-        let title = crate::script::rich(trf("How to read the pronunciation · {0}", &[&lang_name(&lang, &base)]))
+        let title = RichText::new(trf("How to read the pronunciation · {0}", &[&lang_name(&lang, &base)]))
             .family(theme::sign_family())
             .size(17.0);
         egui::Window::new(title)
@@ -2157,7 +2157,7 @@ impl App {
             ui.set_width(ui.available_width());
             ui.horizontal_wrapped(|ui| match &state {
                 State::Available(tag) => {
-                    ui.label(medium(trf("A new version of Marea is available: {0}", &[tag])));
+                    crate::script::label(ui, medium(trf("A new version of Marea is available: {0}", &[tag])));
                     if ui.add(theme::primary(tr("Update now"))).clicked() {
                         self.updater.install(tag.clone(), ui.ctx());
                     }
@@ -2170,13 +2170,13 @@ impl App {
                 }
                 State::Installing(tag) | State::Ready(tag) => {
                     ui.spinner();
-                    ui.label(medium(trf("Updating to {0}… The app restarts by itself, and your progress stays.", &[tag])));
+                    crate::script::label(ui, medium(trf("Updating to {0}… The app restarts by itself, and your progress stays.", &[tag])));
                     if let (State::Installing(_), Some(mb)) = (&state, crate::update::downloaded_mb()) {
-                        ui.label(muted(format!("{mb:.0} MB")));
+                        crate::script::label(ui, muted(format!("{mb:.0} MB")));
                     }
                 }
                 State::Failed(e) => {
-                    ui.label(crate::script::rich(e).color(BAD()));
+                    crate::script::label(ui, RichText::new(e).color(BAD()));
                     if ui.add(theme::secondary(tr("Download page"))).clicked() {
                         ui.ctx().open_url(egui::OpenUrl::new_tab(format!("https://github.com/{}/releases/latest", crate::update::REPO)));
                     }
@@ -2195,12 +2195,12 @@ impl App {
         use crate::update::{State, current};
         theme::card().show(ui, |ui| {
             ui.set_width(ui.available_width());
-            ui.label(theme::display(tr("Updates")).size(18.0));
+            crate::script::label(ui, theme::display(tr("Updates")).size(18.0));
             let Some(version) = current() else {
-                ui.label(muted(tr("Built from source: update with git pull and cargo build.")).size(14.0));
+                crate::script::label(ui, muted(tr("Built from source: update with git pull and cargo build.")).size(14.0));
                 return;
             };
-            ui.label(muted(trf("Version {0}. The app looks for a new version each time it starts; updating keeps your progress.", &[&version])).size(14.0));
+            crate::script::label(ui, muted(trf("Version {0}. The app looks for a new version each time it starts; updating keeps your progress.", &[&version])).size(14.0));
             ui.add_space(4.0);
             ui.horizontal(|ui| {
                 if ui.add(theme::secondary(tr("Check for updates"))).clicked() {
@@ -2212,7 +2212,7 @@ impl App {
                         theme::pill(ui, tr("Up to date"), GOOD(), GOOD_SOFT());
                     }
                     State::Available(tag) => {
-                        ui.label(trf("{0} is available", &[&tag]));
+                        crate::script::label(ui, trf("{0} is available", &[&tag]));
                     }
                     _ => {}
                 }
@@ -2290,7 +2290,7 @@ impl eframe::App for App {
                             .show(ui, |ui| {
                                 ui.set_max_width(560.0);
                                 // The inverse of the page: ground-coloured text on ink, readable in both themes.
-                                ui.label(crate::script::rich(msg).color(theme::BG()));
+                                crate::script::label(ui, RichText::new(msg).color(theme::BG()));
                             });
                     });
                 ctx.request_repaint_after(Duration::from_millis(500));

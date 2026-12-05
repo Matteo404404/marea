@@ -5,7 +5,7 @@
 
 use std::collections::{HashMap, HashSet};
 
-use eframe::egui;
+use eframe::egui::{self, RichText};
 
 use crate::app::App;
 use crate::i18n::{in_sentence, tr, trf};
@@ -184,20 +184,20 @@ pub fn show_comparison(ui: &mut egui::Ui, c: &Comparison) {
                 return;
             }
             Verdict::Accents => theme::icon_label(ui, theme::Icon::Check, medium(tr("Right, check the accents:")), 15.5, WARN()),
-            Verdict::Wrong => ui.label(medium(tr("Compare:")).color(BAD())),
+            Verdict::Wrong => crate::script::label(ui, medium(tr("Compare:")).color(BAD())),
         };
         for (w, mark) in &c.words {
-            let t = crate::script::rich(w).size(16.0);
-            ui.label(match mark {
+            let t = RichText::new(w).size(16.0);
+            crate::script::label(ui, match mark {
                 Word::Right => t.color(GOOD()),
                 Word::Accent => t.color(WARN()).underline(),
                 Word::Missing => t.color(BAD()).underline(),
             });
         }
         if !c.extra.is_empty() {
-            ui.label(muted(tr("· you added:")));
+            crate::script::label(ui, muted(tr("· you added:")));
             for w in &c.extra {
-                ui.label(crate::script::rich(w).color(BAD()).strikethrough());
+                crate::script::label(ui, RichText::new(w).color(BAD()).strikethrough());
             }
         }
     })
@@ -243,7 +243,7 @@ fn ticklist(ui: &mut egui::Ui, items: &[String], ticks: &mut HashSet<(usize, usi
         }
     }
     let n = (0..items.len()).filter(|j| ticks.contains(&(row, *j))).count();
-    ui.label(muted(trf("{0} of {1} — be honest; what is missing is next time's focus.", &[&n, &items.len()])).size(13.0));
+    crate::script::label(ui, muted(trf("{0} of {1} — be honest; what is missing is next time's focus.", &[&n, &items.len()])).size(13.0));
 }
 
 fn answer_box(ui: &mut egui::Ui, lang: &str, text: &mut String, hint: &str, rows: usize, salt: usize) -> egui::Response {
@@ -270,8 +270,8 @@ impl App {
         let rec = self.recording(ci, wi);
         ui.horizontal(|ui| {
             theme::badge(ui, lesson.level.name(), lesson.level.color());
-            ui.label(theme::display(trf("Lesson {0} · {1}", &[&lesson.number, &lesson.title])).size(18.0));
-            ui.label(muted(lesson.title_in(&base)));
+            crate::script::label(ui, theme::display(trf("Lesson {0} · {1}", &[&lesson.number, &lesson.title])).size(18.0));
+            crate::script::label(ui, muted(lesson.title_in(&base)));
         });
         if lesson.revision {
             egui::CollapsingHeader::new(medium(tr("The grammar of that week — read it again")))
@@ -292,12 +292,12 @@ impl App {
         if whole {
             self.recreate_whole(ui, &lang, &lesson.dialogue, p);
         } else if !lesson.dialogue.is_empty() {
-            ui.label(caps(if lesson.revision { tr("The revision dialogue") } else { tr("The dialogue") }));
+            crate::script::label(ui, caps(if lesson.revision { tr("The revision dialogue") } else { tr("The dialogue") }));
             self.rebuild_rows(ui, "wave-dlg", &lang, &lesson.dialogue, 0, p);
         }
         if !lesson.ex1.is_empty() {
             ui.add_space(6.0);
-            ui.label(caps(tr("Exercise 1 — now from your language")));
+            crate::script::label(ui, caps(tr("Exercise 1 — now from your language")));
             self.rebuild_rows(ui, "wave-ex1", &lang, &lesson.ex1, lesson.dialogue.len(), p);
         }
         if !lesson.dialogue.is_empty() {
@@ -322,7 +322,7 @@ impl App {
                 ))
                 .on_disabled_hover_text(tr("Download this language's voice in Settings first"));
             if !target_ready {
-                ui.label(muted(tr("Download this language's voice in Settings first")).size(13.0));
+                crate::script::label(ui, muted(tr("Download this language's voice in Settings first")).size(13.0));
             }
             if b.clicked() {
                 if drilling {
@@ -334,7 +334,7 @@ impl App {
                 }
             }
             if !self.voices.ready(&base) && target_ready {
-                ui.label(
+                crate::script::label(ui, 
                     muted(trf(
                         "(get the {0} voice in Settings to hear the prompts too)",
                         &[&in_sentence(&lang_name(&base, &base))],
@@ -364,7 +364,7 @@ impl App {
                             theme::number(ui, i + 1, cur == Some(i));
                             ui.vertical(|ui| {
                                 ui.spacing_mut().item_spacing.y = 5.0;
-                                ui.label(crate::script::rich(it.tr(&base)).size(18.0));
+                                crate::script::label(ui, RichText::new(it.tr(&base)).size(18.0));
                                 let typed = p.typed.entry(k).or_default();
                                 if !p.shown.contains(&k) {
                                     ui.horizontal(|ui| {
@@ -388,7 +388,7 @@ impl App {
                                         if target_ready && theme::icon_ghost(ui, theme::Icon::Play, tr("Listen")).clicked() {
                                             play = Some(i);
                                         }
-                                        ui.label(bold(it.plain()).size(18.0).color(ACCENT()));
+                                        crate::script::label(ui, bold(it.plain()).size(18.0).color(ACCENT()));
                                     });
                                     self.pron_lines(ui, it);
                                     if !typed.trim().is_empty() {
@@ -421,11 +421,11 @@ impl App {
         let base = self.base();
         theme::card().show(ui, |ui| {
             ui.set_width(ui.available_width());
-            ui.label(caps(tr("In your language")));
+            crate::script::label(ui, caps(tr("In your language")));
             let text: Vec<&str> = items.iter().map(|i| i.tr(&base)).collect();
-            ui.label(crate::script::rich(text.join(" ")).size(16.5));
+            crate::script::label(ui, RichText::new(text.join(" ")).size(16.5));
         });
-        ui.label(muted(trf(
+        crate::script::label(ui, muted(trf(
             "Recreate it in {0}: the same meaning, tone, register and effect — not word for word. Say it aloud, or write it here.",
             &[&in_sentence(&lang_name(lang, &base))],
         )));
@@ -439,11 +439,11 @@ impl App {
         }
         theme::card().show(ui, |ui| {
             ui.set_width(ui.available_width());
-            ui.label(caps(tr("The original")));
+            crate::script::label(ui, caps(tr("The original")));
             let text: Vec<String> = items.iter().map(|i| i.plain()).collect();
-            ui.label(crate::script::rich(text.join(" ")).size(16.5).color(ACCENT()));
+            crate::script::label(ui, RichText::new(text.join(" ")).size(16.5).color(ACCENT()));
             ui.add_space(6.0);
-            ui.label(caps(tr("Check your version")));
+            crate::script::label(ui, caps(tr("Check your version")));
             let rubric: Vec<String> = mastery_rubric().iter().map(|s| s.to_string()).collect();
             ticklist(ui, &rubric, &mut p.ticks, usize::MAX);
         });
@@ -458,8 +458,8 @@ impl App {
         for (i, it) in items.iter().enumerate() {
             theme::card().show(ui, |ui| {
                 ui.set_width(ui.available_width());
-                ui.label(caps(&trf("Task {0}", &[&(i + 1)])));
-                ui.label(crate::script::rich(it.task_in(&base)).size(17.0));
+                crate::script::label(ui, caps(&trf("Task {0}", &[&(i + 1)])));
+                crate::script::label(ui, RichText::new(it.task_in(&base)).size(17.0));
                 crate::keyboard::bar(ui, lang);
                 answer_box(ui, lang, p.typed.entry(i).or_default(), tr("Your answer — or say it aloud"), 5, i);
                 if !p.shown.contains(&i) {
@@ -471,21 +471,21 @@ impl App {
                 theme::tinted(HIGHLIGHT()).show(ui, |ui| {
                     ui.set_width(ui.available_width());
                     ui.horizontal(|ui| {
-                        ui.label(caps(tr("A model answer")));
+                        crate::script::label(ui, caps(tr("A model answer")));
                         if can_play && theme::icon_ghost(ui, theme::Icon::Play, tr("Listen")).clicked() {
                             play = Some(i);
                         }
                     });
-                    ui.label(crate::script::rich(&it.text).size(16.0).color(ACCENT()));
+                    crate::script::label(ui, RichText::new(&it.text).size(16.0).color(ACCENT()));
                     if !it.tr(&base).is_empty() {
                         egui::CollapsingHeader::new(muted(tr("In your language")))
                             .id_salt(("task-tr", i))
                             .show(ui, |ui| {
-                                ui.label(it.tr(&base));
+                                crate::script::label(ui, it.tr(&base));
                             });
                     }
                 });
-                ui.label(caps(tr("Check your answer")));
+                crate::script::label(ui, caps(tr("Check your answer")));
                 ticklist(ui, &it.rubric_in(&base), &mut p.ticks, i);
             });
         }

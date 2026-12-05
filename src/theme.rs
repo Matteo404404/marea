@@ -197,7 +197,7 @@ pub fn sign_family() -> FontFamily {
 }
 
 pub fn display(text: impl Into<String>) -> RichText {
-    crate::script::rich(text.into()).family(display_family())
+    RichText::new(text.into()).family(display_family())
 }
 
 pub fn setup(ctx: &egui::Context) {
@@ -333,15 +333,15 @@ fn shadow(blur: u8, alpha: u8) -> Shadow {
 // ------------------------------------------------------------------ text
 
 pub fn bold(text: impl Into<String>) -> RichText {
-    crate::script::rich(text.into()).family(bold_family())
+    RichText::new(text.into()).family(bold_family())
 }
 
 pub fn medium(text: impl Into<String>) -> RichText {
-    crate::script::rich(text.into()).family(medium_family())
+    RichText::new(text.into()).family(medium_family())
 }
 
 pub fn muted(text: impl Into<String>) -> RichText {
-    crate::script::rich(text.into()).color(MUTED())
+    RichText::new(text.into()).color(MUTED())
 }
 
 /// A small label above a group or a value, in sentence case.
@@ -352,16 +352,16 @@ pub fn caps(text: &str) -> RichText {
 /// The title and one line of explanation at the top of a screen.
 pub fn page_title(ui: &mut Ui, title: &str, subtitle: &str) {
     ui.add_space(4.0);
-    ui.label(display(title).size(30.0));
+    crate::script::label(ui, display(title).size(30.0));
     if !subtitle.is_empty() {
-        ui.label(muted(subtitle).size(15.0));
+        crate::script::label(ui, muted(subtitle).size(15.0));
     }
     ui.add_space(10.0);
 }
 
 pub fn section(ui: &mut Ui, title: &str) {
     ui.add_space(6.0);
-    ui.label(display(title).size(19.0));
+    crate::script::label(ui, display(title).size(19.0));
 }
 
 // ---------------------------------------------------------------- frames
@@ -406,7 +406,7 @@ pub fn badge(ui: &mut Ui, text: &str, _color: Color32) {
         .fill(INK())
         .corner_radius(3)
         .inner_margin(Margin::symmetric(6, 1))
-        .show(ui, |ui| ui.label(crate::script::rich(text).family(sign_family()).color(BG()).size(12.5)));
+        .show(ui, |ui| crate::script::label(ui, RichText::new(text).family(sign_family()).color(BG()).size(12.5)));
 }
 
 /// A rounded label: `fg` text on `bg`.
@@ -415,7 +415,7 @@ pub fn pill(ui: &mut Ui, text: &str, fg: Color32, bg: Color32) -> Response {
         .fill(bg)
         .corner_radius(4)
         .inner_margin(Margin::symmetric(8, 2))
-        .show(ui, |ui| ui.label(medium(text).color(on_soft(fg)).size(13.0)))
+        .show(ui, |ui| crate::script::label(ui, medium(text).color(on_soft(fg)).size(13.0)))
         .response
 }
 
@@ -507,7 +507,7 @@ pub fn on_line(text: impl Into<String>, fg: Color32) -> Btn {
 /// surface under the pointer (painted beneath it, so the text stays sharp).
 pub fn text_link(ui: &mut Ui, text: impl Into<String>, size: f32) -> Response {
     let under = ui.painter().add(egui::Shape::Noop);
-    let r = ui.add(egui::Label::new(crate::script::rich(text.into()).size(size).color(MUTED()).underline()).sense(Sense::click()));
+    let r = ui.add(egui::Label::new(RichText::new(text.into()).size(size).color(MUTED()).underline()).sense(Sense::click()));
     if r.hovered() || r.has_focus() {
         ui.painter().set(under, egui::Shape::rect_filled(r.rect.expand2(vec2(4.0, 2.0)), 4, HOVER()));
     }
@@ -516,7 +516,7 @@ pub fn text_link(ui: &mut Ui, text: impl Into<String>, size: f32) -> Response {
 
 /// A borderless button for quiet actions; its surface shows on hover.
 pub fn ghost(text: impl Into<String>) -> Btn {
-    let button = egui::Button::new(crate::script::rich(text.into()).color(MUTED())).frame_when_inactive(false).corner_radius(4);
+    let button = egui::Button::new(RichText::new(text.into()).color(MUTED())).frame_when_inactive(false).corner_radius(4);
     Btn { button, kind: Kind::Ghost }
 }
 
@@ -570,7 +570,7 @@ pub fn icon_label(ui: &mut Ui, icon: Icon, text: RichText, size: f32, color: Col
     ui.horizontal(|ui| {
         ui.spacing_mut().item_spacing.x = (size * 0.4).round();
         let (r, _) = ui.allocate_exact_size(vec2(size * 0.8, size), Sense::hover());
-        let label = ui.label(text.size(size).color(color));
+        let label = crate::script::label(ui, text.size(size).color(color));
         let y = label.rect.top() + label.rect.height().min(size * 1.4) / 2.0;
         icon.paint(ui.painter(), egui::Rect::from_center_size(egui::pos2(r.center().x, y), vec2(size * 0.72, size * 0.72)), color);
         label
@@ -1045,7 +1045,7 @@ pub fn tone_rows(ui: &mut Ui, target: &str, figured: &str, size: f32, color: Col
                 ui.spacing_mut().item_spacing.y = 0.0;
                 for row_low in [false, true] {
                     let c = if row_low == low { color } else { Color32::TRANSPARENT };
-                    ui.label(crate::script::rich(*tok).size(size).color(c));
+                    crate::script::label(ui, RichText::new(*tok).size(size).color(c));
                 }
             });
         }
@@ -1061,7 +1061,7 @@ fn note_label(ui: &mut Ui, text: &str, header: bool) {
         job.wrap.max_width = ui.available_width();
         ui.add(egui::Label::new(job).wrap());
     } else {
-        let t = crate::script::rich(text);
+        let t = RichText::new(text);
         ui.add(egui::Label::new(if header { t.family(bold_family()) } else { t }).wrap());
     }
 }
@@ -1075,7 +1075,7 @@ fn note_label(ui: &mut Ui, text: &str, header: bool) {
 pub fn key_markdown(ui: &mut Ui, text: &str, lead: &str) {
     tinted(ACCENT_SOFT()).show(ui, |ui| {
         ui.set_width(ui.available_width());
-        ui.label(medium(lead));
+        crate::script::label(ui, medium(lead));
     });
     ui.add_space(8.0);
     let mut parts = text.split("\n### ");
@@ -1138,7 +1138,7 @@ pub fn markdown(ui: &mut Ui, text: &str) {
     for (i, block) in blocks.iter().enumerate() {
         while let Some((_, level, h)) = next_heading.next_if(|(at, _, _)| *at == i) {
             ui.add_space(if *level <= 2 { 8.0 } else { 4.0 });
-            ui.label(match level {
+            crate::script::label(ui, match level {
                 1 => display(h.as_str()).size(21.0),
                 2 => display(h.as_str()).size(18.0),
                 _ => medium(h.as_str()).size(15.5),

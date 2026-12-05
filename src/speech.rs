@@ -19,7 +19,7 @@ use std::sync::{Arc, LazyLock, Mutex};
 use std::time::{Duration, Instant};
 
 use cpal::traits::{DeviceTrait, HostTrait, StreamTrait};
-use eframe::egui;
+use eframe::egui::{self, RichText};
 
 use crate::audio::{command, curl, downloading, find_program, untar};
 use crate::i18n::{tr, trf};
@@ -579,7 +579,7 @@ pub fn offer(ui: &mut egui::Ui, lang: &str) {
         if downloading(&s) {
             ui.spinner();
             let mb = partial_mb().map(|m| format!(" {m:.0} MB")).unwrap_or_default();
-            ui.label(muted(format!("{s}{mb}")));
+            crate::script::label(ui, muted(format!("{s}{mb}")));
             return;
         }
         if ui
@@ -590,7 +590,7 @@ pub fn offer(ui: &mut egui::Ui, lang: &str) {
             prepare(ui.ctx());
         }
         if !s.is_empty() && s != tr("Ready") {
-            ui.label(crate::script::rich(s).color(BAD()));
+            crate::script::label(ui, RichText::new(s).color(BAD()));
         }
     });
 }
@@ -628,33 +628,33 @@ pub fn check_button(ui: &mut egui::Ui, lang: &str, expected: &str) -> Option<Att
                 stop.store(true, Ordering::Relaxed);
             }
             let left = max.saturating_sub(since.elapsed()).as_secs() + 1;
-            ui.label(medium(tr("Listening…")).color(BAD()));
-            ui.label(muted(trf("stops by itself in {0} s", &[&left])));
+            crate::script::label(ui, medium(tr("Listening…")).color(BAD()));
+            crate::script::label(ui, muted(trf("stops by itself in {0} s", &[&left])));
             ctx.request_repaint_after(Duration::from_millis(200));
         }
         Some(Phase::Checking) => {
             ui.spinner();
-            ui.label(muted(tr("Checking…")));
+            crate::script::label(ui, muted(tr("Checking…")));
         }
         Some(Phase::Done(result, delivered)) => {
             match &result {
                 Ok(a) => {
                     ui.spacing_mut().item_spacing.x = if lang == "zh" { 0.0 } else { 5.0 };
                     for (w, ok) in &a.words {
-                        let t = crate::script::rich(w).size(16.0);
-                        ui.label(if *ok { t.color(GOOD()) } else { t.color(BAD()).underline() });
+                        let t = RichText::new(w).size(16.0);
+                        crate::script::label(ui, if *ok { t.color(GOOD()) } else { t.color(BAD()).underline() });
                     }
                     ui.spacing_mut().item_spacing.x = 8.0;
-                    ui.label(medium(format!("{:.0}%", a.score * 100.0)));
+                    crate::script::label(ui, medium(format!("{:.0}%", a.score * 100.0)));
                     let heard = if a.heard.is_empty() { tr("nothing").to_string() } else { a.heard.clone() };
-                    ui.label(muted(trf("heard: {0}", &[&heard])));
+                    crate::script::label(ui, muted(trf("heard: {0}", &[&heard])));
                     if !delivered {
                         fresh = Some(a.clone());
                         set_phase(id, Phase::Done(result.clone(), true));
                     }
                 }
                 Err(e) => {
-                    ui.label(crate::script::rich(e).color(BAD()));
+                    crate::script::label(ui, RichText::new(e).color(BAD()));
                 }
             }
             if ui.add_enabled(!busy(), theme::ghost(tr("Try again"))).clicked() {
