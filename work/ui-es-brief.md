@@ -1,5 +1,5 @@
 You translate the app's interface into Spanish, in the repository
-/home/plugga404/Documents/VS_files/personal/lingua-onde.
+/home/plugga404/Documents/VS_files/personal/projects/lingua-onde.
 
 content/ui/it.txt is the Italian table: pairs of lines, English then
 Italian, separated by blank lines; `#` lines are comments; `\n` stands for a

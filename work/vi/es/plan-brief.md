@@ -1,6 +1,6 @@
 You write the plan of the Vietnamese Foundation course for Spanish speakers
 (100 lessons, A1 to B2), in the repository
-/home/plugga404/Documents/VS_files/personal/lingua-onde. You write only the
+/home/plugga404/Documents/VS_files/personal/projects/lingua-onde. You write only the
 plan, no lessons.
 
 Read first, in this order:

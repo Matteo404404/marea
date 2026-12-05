@@ -1,4 +1,4 @@
-You write the plan and the writer's brief of the French Perfectionnement course for Spanish speakers (70 lessons, B2 to C1; standard French of France; everything for the learner in the Spanish of Spain), in the repository /home/plugga404/Documents/VS_files/personal/marea. You write no lessons.
+You write the plan and the writer's brief of the French Perfectionnement course for Spanish speakers (70 lessons, B2 to C1; standard French of France; everything for the learner in the Spanish of Spain), in the repository /home/plugga404/Documents/VS_files/personal/projects/marea. You write no lessons.
 
 Read first, in this order:
 1. work/BRIEF.md and work/PATTERNS.md, the sections on Perfectionnement (how a Perfectionnement lesson and its revision are built, the sizes, the rotation of kinds: word-and-idiom lessons, region and city portraits next to revisions, artists, street scenes, jokes, character sketches, social customs, texts), and METHOD.md on Perfectionnement.

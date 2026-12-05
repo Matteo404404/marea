@@ -1,7 +1,7 @@
 # How the "Lo Spagnolo" recordings are built
 
 Measured on 2026-12-02 from the audio archive in
-/home/plugga404/Documents/VS_files/personal/marea-books/ (100 MP3 files, one per lesson,
+/home/plugga404/Documents/VS_files/personal/data/marea-books/ (100 MP3 files, one per lesson,
 4 CDs; nothing for exercise 2 or the notes). Sampled lessons 1, 2, 3, 5, 7, 8, 10, 12,
 15, 18, 20, 22, 25, 28, 30, 50, 51, 75, 100: silences with ffmpeg silencedetect, the order
 of what is said with whisper, the voices by pitch. Structure only; no transcript kept.

@@ -45,7 +45,7 @@ writer.md, which the other two briefs include).
 
 Fill A (first lesson), B (last), FA and FB (the same, three digits), FP and FPE (FP = A − 7
 and FPE = A − 1, three digits). REPO is
-/home/plugga404/Documents/VS_files/personal/marea. Launch one Haiku subagent with the prompt
+/home/plugga404/Documents/VS_files/personal/projects/marea. Launch one Haiku subagent with the prompt
 of its course (model haiku, per the writer rule in memory), or add an es-it branch with the
 same text to work/tools/cursor_week.sh.
 

@@ -1,4 +1,4 @@
-You write the plan and the writer's brief of the French Mastery course for Spanish speakers (100 lessons, C1 to C2; standard French of France; everything for the learner in the Spanish of Spain), in the repository /home/plugga404/Documents/VS_files/personal/marea. You write no lessons.
+You write the plan and the writer's brief of the French Mastery course for Spanish speakers (100 lessons, C1 to C2; standard French of France; everything for the learner in the Spanish of Spain), in the repository /home/plugga404/Documents/VS_files/personal/projects/marea. You write no lessons.
 
 Read first, in this order:
 1. work/BRIEF.md, work/PATTERNS.md and METHOD.md, the sections on Mastery (how a Mastery lesson and its revision are built, the sizes, the kinds of text, the open tasks with their rubric).

@@ -1,7 +1,7 @@
 # Figured pronunciation key: Portuguese (Brazil)
 
 Variety: São Paulo / Rio neutral standard as spoken in São Paulo, the course setting. Lines are
-`pron.it`, `pron.en`, `pron.es`, one per dialogue sentence of lessons 1–50 (see /home/plugga404/Documents/VS_files/personal/lingua-onde/work/PRON.md).
+`pron.it`, `pron.en`, `pron.es`, one per dialogue sentence of lessons 1–50 (see /home/plugga404/Documents/VS_files/personal/projects/lingua-onde/work/PRON.md).
 
 ## Rules for all readers
 

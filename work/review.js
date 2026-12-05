@@ -43,7 +43,7 @@ const RESULT = {
 
 function prompt(b) {
   const { lang, lvl, nums } = b
-  return `In /home/plugga404/Documents/VS_files/personal/lingua-onde, review ${NAMES[lang]} (\`${lang}\`) lessons ${nums.join(', ')} (level ${lvl}) in work/${lang}/lessons/NNN.txt. Read work/BRIEF.md first, and the plan lines for these lessons in work/${lang}/syllabus.md.
+  return `In /home/plugga404/Documents/VS_files/personal/projects/lingua-onde, review ${NAMES[lang]} (\`${lang}\`) lessons ${nums.join(', ')} (level ${lvl}) in work/${lang}/lessons/NNN.txt. Read work/BRIEF.md first, and the plan lines for these lessons in work/${lang}/syllabus.md.
 
 Read every sentence of every lesson as a strict native-speaker editor and fix real errors in place with the Edit tool:
 1. The ${NAMES[lang]} text. ${FOCUS[lang]} Fix anything a careful native writer would not write.

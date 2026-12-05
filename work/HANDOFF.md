@@ -5,8 +5,8 @@ index (MEMORY.md is loaded automatically) and only the files named below.
 
 ## Where things stand
 
-- Repo: /home/plugga404/Documents/VS_files/personal/marea (GitHub Matteo404404/marea, branch main).
-  /home/plugga404/Documents/VS_files/personal/lingua-onde is a symlink to it.
+- Repo: /home/plugga404/Documents/VS_files/personal/projects/marea (GitHub Matteo404404/marea, branch main).
+  /home/plugga404/Documents/VS_files/personal/projects/lingua-onde is a symlink to it.
 - Last release: **v1.15.0** (2026-12-01): Italian→French complete. Mastery for Italian speakers:
   Italian side of lessons 1–100 (bases: es it), book content/fr/appendix-mastery.it.txt (Opus, checked
   against the final notes), Perfezionamento book intro now points to Padronanza. Haiku wrote it week
@@ -62,7 +62,7 @@ index (MEMORY.md is loaded automatically) and only the files named below.
   Haiku weekly, my review, merge_stage.py . fr <stage> --from work/fr/it/<stage> --write; add "it"
   to the stage files' bases: line only when the whole stage is done. Books
   content/fr/appendix-<stage>.it.txt (Opus). Releases: v1.14.2 Foundation, v1.14.3
-  Perfectionnement, v1.15.0 with Mastery. NEXT (user, 2026-12-01): Italian→Spanish, the same way (add the Italian base to the 270 Spanish lessons written for English speakers; the Italian Assimil "Lo Spagnolo" books are in /home/plugga404/Documents/VS_files/personal/marea-books/ for the key's signs). Then queued on the user's OK: en→fr, en→it. Italian→Spanish setup done 2026-12-03 (Opus agent): work/es/it/PLAN.md lists the key section, figure_es.py --base it, the working copies, the three briefs, the models and the weekly prompts.
+  Perfectionnement, v1.15.0 with Mastery. NEXT (user, 2026-12-01): Italian→Spanish, the same way (add the Italian base to the 270 Spanish lessons written for English speakers; the Italian Assimil "Lo Spagnolo" books are in /home/plugga404/Documents/VS_files/personal/data/marea-books/ for the key's signs). Then queued on the user's OK: en→fr, en→it. Italian→Spanish setup done 2026-12-03 (Opus agent): work/es/it/PLAN.md lists the key section, figure_es.py --base it, the working copies, the three briefs, the models and the weekly prompts.
   User, 2026-12-01: a REAL adaptation, not a translation of the Spanish side: notes, sounds, culture
   rethought for Italians (Italian false friends, Italian-specific traps, comparisons with Italy).
   Check this in every weekly review.
@@ -97,7 +97,7 @@ index (MEMORY.md is loaded automatically) and only the files named below.
   gerunds, você), revtab.py (revision table cells vs the week's dialogue),
   renum.py (renumber notes, --drop N).
 
-Reference books: /home/plugga404/Documents/VS_files/personal/marea-books/ (moved from ~/Downloads
+Reference books: /home/plugga404/Documents/VS_files/personal/data/marea-books/ (moved from ~/Downloads
 2026-12-02). Per-book analyses in work/analysis/ (Lo Spagnolo 1–100, German with ease 1–50, Espagnol
 perfectionnement) and how the Lo Spagnolo recordings are built: work/analysis/spagnolo-audio.md.
 
@@ -262,13 +262,13 @@ table row's Esempio against the cited lessons) and read the intro and several se
    the four lingua-onde-* updater files. Never change the Inno AppId.
 5. `sh packaging/install.sh`.
 6. Showcase check (CLAUDE.md rule): portfolio facts live in
-   /home/plugga404/Documents/VS_files/personal/Matteo404404.github.io/projects.json
+   /home/plugga404/Documents/VS_files/personal/projects/Matteo404404.github.io/projects.json
    (Marea: "270 lessons per language"); run the showcase skill only if a published fact changes.
 
 ## New pair from scratch (French, then English base, then Italian target)
 
 Follow the path used for Portuguese (see memory content-one-pair-at-a-time.md and
-method-follows-assimil.md): read the reference books' structure in /home/plugga404/Documents/VS_files/personal/marea-books/ (structure only,
+method-follows-assimil.md): read the reference books' structure in /home/plugga404/Documents/VS_files/personal/data/marea-books/ (structure only,
 never copy text; writers never open the PDFs), write the plan (work/<lang>/<base>/foundation.md),
 the writer brief (writer.md; copy work/pt/it/writer.md and adapt), the pronunciation key for the
 base language's readers (content/<lang>/pronunciation.md, registered in PRONUNCIATION in src/store.rs)

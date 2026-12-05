@@ -1,5 +1,5 @@
 You revise work/vi/es/foundation.md, the plan of the Vietnamese Foundation
-course for Spanish speakers, in /home/plugga404/Documents/VS_files/personal/lingua-onde.
+course for Spanish speakers, in /home/plugga404/Documents/VS_files/personal/projects/lingua-onde.
 Read work/vi/es/plan-brief.md (the rules it was written to), work/PATTERNS.md
 (sizes) and content/vi/pronunciation.md (the key). Edit only
 work/vi/es/foundation.md. No git, no cargo.
