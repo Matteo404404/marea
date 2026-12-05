@@ -28,8 +28,9 @@ dialogue's own. The built-in courses are original lessons written for this app
 with pinyin, Latin with vowel lengths, and Vietnamese). Russian and Arabic are
 ready in the app for your own courses and future ones (names, voices, speech
 recognition, keyboard; Arabic laid out right to left, long paragraphs broken
-in reading order and set flush right, typing in an answer field shown the same
-way with its cursor), with no built-in lessons yet. They are being written
+in reading order and set flush right; every text field with Arabic, the lesson
+editor's included, shows it the same way, with the arrows, clicks and
+selection working on what is drawn), with no built-in lessons yet. They are being written
 one pair of languages at a time: English for Italian speakers first
 (Foundation is complete: 100 lessons with translations and notes in Italian,
 an introduction, and an appendix with the grammar, a grammar index, the words

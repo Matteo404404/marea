@@ -109,7 +109,7 @@ impl App {
         let id = self.editor.course.clone().unwrap_or_default();
         let Some(ci) = self.course_index(&id) else { return };
 
-        ui.horizontal_wrapped(|ui| {
+        ui.horizontal(|ui| {
             crate::script::label(ui, tr("Course:"));
             let current = mine.iter().find(|(m, _)| *m == id).map(|(_, n)| n.clone()).unwrap_or_default();
             let mut pick = None;
@@ -126,6 +126,10 @@ impl App {
             if let Some(m) = pick {
                 self.open_editor(Some((m, None)));
             }
+        });
+        // On their own row: beside the course menu they folded into a column
+        // on a narrow window.
+        ui.horizontal(|ui| {
             if ui.add(theme::secondary(tr("Open the lesson files"))).clicked() {
                 let dir = store::courses_dir();
                 let _ = std::fs::create_dir_all(&dir);
@@ -218,10 +222,10 @@ impl App {
                     });
                 ui.end_row();
                 crate::script::label(ui, trf("Title in {0}", &[&in_sentence(&target_name)]));
-                ui.add(egui::TextEdit::singleline(&mut d.title).desired_width(420.0));
+                crate::keyboard::field(ui, &lang, &mut d.title, "title", |t| egui::TextEdit::singleline(t).desired_width(420.0));
                 ui.end_row();
                 crate::script::label(ui, trf("Title in {0}", &[&in_sentence(&base_name)]));
-                ui.add(egui::TextEdit::singleline(d.title_tr.entry(base.clone()).or_default()).desired_width(420.0));
+                crate::keyboard::field(ui, &base, d.title_tr.entry(base.clone()).or_default(), "title-tr", |t| egui::TextEdit::singleline(t).desired_width(420.0));
                 ui.end_row();
                 crate::script::label(ui, tr("Recording (optional)"));
                 ui.horizontal(|ui| {
@@ -247,14 +251,14 @@ impl App {
             ui.set_width(ui.available_width());
             crate::script::label(ui, theme::display(tr("Dialogue")).size(18.0));
             crate::script::label(ui, muted(trf("One sentence per row: the sentence in {0}, its translation in {1} (put the literal sense in brackets if useful) and, if you like, a pronunciation hint.", &[&in_sentence(&target_name), &in_sentence(&base_name)])));
-            item_rows(ui, &mut d.dialogue, &base, "dlg", &target_name, &base_name);
+            item_rows(ui, &mut d.dialogue, (&lang, &base), "dlg", &target_name, &base_name);
             ui.collapsing(tr("Paste many sentences at once"), |ui| {
                 crate::script::label(ui, muted(tr("Paste the dialogue in the left box and the translation in the right box, one sentence per line, in the same order.")));
                 ui.columns(2, |cols| {
                     cols[0].label(trf("Sentences in {0}", &[&in_sentence(&target_name)]));
-                    cols[0].add(egui::TextEdit::multiline(&mut self.editor.paste_target).desired_rows(6).desired_width(f32::INFINITY));
+                    crate::keyboard::field(&mut cols[0], &lang, &mut self.editor.paste_target, "paste", |t| egui::TextEdit::multiline(t).desired_rows(6).desired_width(f32::INFINITY));
                     cols[1].label(trf("Translations in {0}", &[&in_sentence(&base_name)]));
-                    cols[1].add(egui::TextEdit::multiline(&mut self.editor.paste_tr).desired_rows(6).desired_width(f32::INFINITY));
+                    crate::keyboard::field(&mut cols[1], &base, &mut self.editor.paste_tr, "paste-tr", |t| egui::TextEdit::multiline(t).desired_rows(6).desired_width(f32::INFINITY));
                 });
                 let lines: Vec<&str> = self.editor.paste_target.lines().map(str::trim).filter(|l| !l.is_empty()).collect();
                 let trs: Vec<&str> = self.editor.paste_tr.lines().map(str::trim).filter(|l| !l.is_empty()).collect();
@@ -280,21 +284,19 @@ impl App {
             ui.set_width(ui.available_width());
             crate::script::label(ui, theme::display(trf("Notes (in {0})", &[&in_sentence(&base_name)])).size(18.0));
             crate::script::label(ui, muted(tr("Number each note: “1. word — explanation”.")));
-            ui.add(
-                egui::TextEdit::multiline(d.notes.entry(base.clone()).or_default())
-                    .desired_rows(7)
-                    .desired_width(f32::INFINITY),
-            );
+            crate::keyboard::field(ui, &base, d.notes.entry(base.clone()).or_default(), "notes", |t| {
+                egui::TextEdit::multiline(t).desired_rows(7).desired_width(f32::INFINITY)
+            });
         });
 
         theme::card().show(ui, |ui| {
             ui.set_width(ui.available_width());
             crate::script::label(ui, theme::display(tr("Exercise 1 · sentences to translate")).size(18.0));
-            item_rows(ui, &mut d.ex1, &base, "ex1", &target_name, &base_name);
+            item_rows(ui, &mut d.ex1, (&lang, &base), "ex1", &target_name, &base_name);
             ui.add_space(6.0);
             crate::script::label(ui, theme::display(tr("Exercise 2 · missing words")).size(18.0));
             crate::script::label(ui, muted(tr("Put each missing word in [square brackets], e.g. “Muy [bien], [gracias].”")));
-            item_rows(ui, &mut d.ex2, &base, "ex2", &target_name, &base_name);
+            item_rows(ui, &mut d.ex2, (&lang, &base), "ex2", &target_name, &base_name);
         });
 
         let mut save = false;
@@ -378,7 +380,7 @@ impl App {
     }
 }
 
-fn item_rows(ui: &mut egui::Ui, items: &mut Vec<Item>, base: &str, id: &str, target_name: &str, base_name: &str) {
+fn item_rows(ui: &mut egui::Ui, items: &mut Vec<Item>, (lang, base): (&str, &str), id: &str, target_name: &str, base_name: &str) {
     let mut remove = None;
     let mut up = None;
     // Fixed widths: text boxes inside a Grid stay at the first frame's column size.
@@ -394,11 +396,10 @@ fn item_rows(ui: &mut egui::Ui, items: &mut Vec<Item>, base: &str, id: &str, tar
         for (i, it) in items.iter_mut().enumerate() {
             ui.horizontal(|ui| {
                 ui.add_sized([20.0, 30.0], egui::Label::new(muted(format!("{}", i + 1))));
-                ui.add_sized([widths[0], 30.0], egui::TextEdit::singleline(&mut it.text));
-                ui.add_sized(
-                    [widths[1], 30.0],
-                    egui::TextEdit::singleline(it.tr.entry(base.to_string()).or_default()),
-                );
+                crate::keyboard::field(ui, lang, &mut it.text, ("text", i), |t| egui::TextEdit::singleline(t).desired_width(widths[0]));
+                crate::keyboard::field(ui, base, it.tr.entry(base.to_string()).or_default(), ("tr", i), |t| {
+                    egui::TextEdit::singleline(t).desired_width(widths[1])
+                });
                 ui.add_sized([widths[2], 30.0], egui::TextEdit::singleline(&mut it.pron));
                 if i > 0 && theme::icon_ghost(ui, theme::Icon::Up, tr("Move up")).clicked() {
                     up = Some(i);

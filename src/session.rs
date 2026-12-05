@@ -1888,12 +1888,11 @@ impl App {
     fn search(&mut self, ui: &mut egui::Ui) {
         let base = self.base();
         let lang = self.courses.get(self.active()).map(|c| c.lang.clone()).unwrap_or_default();
-        ui.add(
-            egui::TextEdit::singleline(&mut self.review.search)
-                .hint_text(trf("A word in {0} or in your language", &[&in_sentence(&lang_name(&lang, &base))]))
-                .desired_width(f32::INFINITY)
-                .font(egui::FontId::proportional(17.0)),
-        );
+        // A search may be in either language: no letters are converted.
+        let hint = trf("A word in {0} or in your language", &[&in_sentence(&lang_name(&lang, &base))]);
+        crate::keyboard::field(ui, "", &mut self.review.search, "review-search", |t| {
+            egui::TextEdit::singleline(t).hint_text(hint).desired_width(f32::INFINITY).font(egui::FontId::proportional(17.0))
+        });
         let q = crate::practice::fold(self.review.search.trim());
         if q.chars().count() < 2 {
             crate::script::label(ui, muted(tr(

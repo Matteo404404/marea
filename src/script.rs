@@ -64,6 +64,15 @@ pub fn wrapped<R>(ui: &mut Ui, rtl: bool, add: impl FnOnce(&mut Ui) -> R) -> R {
     }
 }
 
+/// A short text for a one-line place (a tooltip, a button) in drawing order.
+pub fn one_line(text: &str) -> String {
+    if !text.chars().any(is_arabic) {
+        return text.to_string();
+    }
+    let chars: Vec<char> = text.chars().collect();
+    line(&chars, 0..chars.len(), rtl(text)).text
+}
+
 /// One drawn line: its text in drawing order, and for each of its characters
 /// the index of that character in the logical text.
 pub struct Line {
@@ -122,21 +131,16 @@ fn line(chars: &[char], range: std::ops::Range<usize>, base_rtl: bool) -> Line {
     Line { text, from: drawn.into_iter().map(|(i, _)| i).collect() }
 }
 
-/// Where, from the left of `line` drawn in `font`, the cursor stands before
-/// logical character `c` (or after `c - 1` when `c` is not on the line);
-/// None when neither is on it.
-pub fn cursor_x(ui: &Ui, line: &Line, c: usize, font: &FontId) -> Option<f32> {
+/// The left or right edge of drawn character `p` of `line`: the edge
+/// before it in reading order, or (`after`) the one after it.
+fn edge(ui: &Ui, line: &Line, p: usize, after: bool, font: &FontId) -> f32 {
     let drawn: Vec<char> = line.text.chars().collect();
-    let (p, after) = match line.from.iter().position(|&i| i == c) {
-        Some(p) => (p, false),
-        None => (line.from.iter().position(|&i| Some(i) == c.checked_sub(1))?, true),
-    };
     let x = |k: usize| width(ui, &drawn[..k].iter().collect::<String>(), font);
     if !is_arabic(drawn[p]) {
-        return Some(x(if after { p + 1 } else { p }));
+        return x(if after { p + 1 } else { p });
     }
     // An Arabic word is drawn right to left: from its right edge, minus the
-    // letters that come before the cursor.
+    // letters read before this point.
     let mut s = p;
     while s > 0 && is_arabic(drawn[s - 1]) {
         s -= 1;
@@ -145,8 +149,141 @@ pub fn cursor_x(ui: &Ui, line: &Line, c: usize, font: &FontId) -> Option<f32> {
     while e < drawn.len() && is_arabic(drawn[e]) {
         e += 1;
     }
-    let read = &drawn[s..if after { p + 1 } else { p }];
-    Some(x(e) - width(ui, &read.iter().collect::<String>(), font))
+    let read: String = drawn[s..if after { p + 1 } else { p }].iter().collect();
+    x(e) - width(ui, &read, font)
+}
+
+/// Where, from the left of `line`, the cursor stands before logical
+/// character `c` (or after `c - 1` when `c` is not on the line); None when
+/// neither is on it.
+pub fn cursor_x(ui: &Ui, line: &Line, c: usize, font: &FontId) -> Option<f32> {
+    if let Some(p) = line.from.iter().position(|&i| i == c) {
+        return Some(edge(ui, line, p, false, font));
+    }
+    let p = line.from.iter().position(|&i| Some(i) == c.checked_sub(1))?;
+    Some(edge(ui, line, p, true, font))
+}
+
+// ------------------------------------------------------------ text fields
+
+/// Arrow keys a right-to-left field handles itself: taken before the field
+/// sees them (left moves left on screen, whatever the reading order).
+pub fn take_arrows(ui: &Ui, id: egui::Id) -> Vec<(bool, bool)> {
+    if !ui.ctx().memory(|m| m.has_focus(id)) {
+        return Vec::new();
+    }
+    let mut moves = Vec::new();
+    ui.input_mut(|i| {
+        for shift in [false, true] {
+            let m = if shift { egui::Modifiers::SHIFT } else { egui::Modifiers::NONE };
+            while i.consume_key(m, egui::Key::ArrowLeft) {
+                moves.push((true, shift));
+            }
+            while i.consume_key(m, egui::Key::ArrowRight) {
+                moves.push((false, shift));
+            }
+        }
+    });
+    moves
+}
+
+/// A field that shows Arabic right, after its (hidden) egui `TextEdit` has
+/// run: arrows and clicks move the cursor on what is drawn, the selection is
+/// painted, then the text flush right in reading order and the cursor.
+pub fn finish_field(ui: &Ui, out: &egui::text_edit::TextEditOutput, id: egui::Id, text: &str, moves: &[(bool, bool)]) {
+    let ctx = ui.ctx();
+    let rect = out.text_clip_rect;
+    let font = out.galley.job.sections.first().map_or(FontId::proportional(16.0), |s| s.format.font_id.clone());
+    let rtl_par = text.is_empty() || rtl(text);
+    let len = text.chars().count();
+    let row_h = ctx.fonts_mut(|f| f.row_height(&font));
+    // A one-line field does not wrap: its line scrolls to keep the cursor seen.
+    let one_line = !out.galley.job.wrap.max_width.is_finite();
+    let lines = lines(ui, text, font.clone(), if one_line { f32::INFINITY } else { rect.width() });
+    let widths: Vec<f32> = lines.iter().map(|l| width(ui, &l.text, &font)).collect();
+    let start = |k: usize| if rtl_par { rect.right() - widths[k] } else { out.galley_pos.x };
+    let shift_for = |c: usize| -> f32 {
+        if !one_line || widths[0] <= rect.width() {
+            return 0.0;
+        }
+        let x = start(0) + cursor_x(ui, &lines[0], c, &font).unwrap_or(0.0);
+        if x < rect.left() + 2.0 {
+            rect.left() + 2.0 - x
+        } else if x > rect.right() - 2.0 {
+            rect.right() - 2.0 - x
+        } else {
+            0.0
+        }
+    };
+    let top = |k: usize| out.galley_pos.y + row_h * k as f32;
+    let line_of = |c: usize| lines.iter().position(|l| l.from.contains(&c) || (c > 0 && l.from.contains(&(c - 1)))).unwrap_or(0);
+    // Every cursor place on a line, with its x on screen.
+    let places = |k: usize, shift: f32| -> Vec<(usize, f32)> {
+        let l = &lines[k];
+        let (lo, hi) = (l.from.iter().min().copied().unwrap_or(0), l.from.iter().max().map_or(0, |m| m + 1));
+        (lo..=hi.max(lo)).filter_map(|c| cursor_x(ui, l, c, &font).map(|x| (c, start(k) + shift + x))).collect()
+    };
+    let mut state = egui::TextEdit::load_state(ctx, id).unwrap_or_else(|| out.state.clone());
+    let range = state.cursor.char_range();
+    let (mut primary, mut secondary) = range.map_or((len, len), |r| (r.primary.index.0.min(len), r.secondary.index.0.min(len)));
+    let shift = shift_for(primary);
+    let mut moved = false;
+    if len > 0 {
+        for &(to_left, shift) in moves {
+            let k = line_of(primary);
+            let here = places(k, 0.0).into_iter().find(|(c, _)| *c == primary).map_or(0.0, |p| p.1);
+            let next = places(k, 0.0).into_iter().filter(|(_, x)| if to_left { *x < here - 0.5 } else { *x > here + 0.5 });
+            let best = if to_left { next.max_by(|a, b| a.1.total_cmp(&b.1)) } else { next.min_by(|a, b| a.1.total_cmp(&b.1)) };
+            if let Some((c, _)) = best {
+                primary = c;
+                if !shift {
+                    secondary = c;
+                }
+                moved = true;
+            }
+        }
+        // A click or a drag: the place nearest the pointer on the line under it.
+        let r = &out.response;
+        if (r.clicked() || r.drag_started() || r.dragged())
+            && let Some(p) = r.interact_pointer_pos()
+        {
+            let k = (((p.y - out.galley_pos.y) / row_h).floor().max(0.0) as usize).min(lines.len() - 1);
+            if let Some((c, _)) = places(k, shift).into_iter().min_by(|a, b| (a.1 - p.x).abs().total_cmp(&(b.1 - p.x).abs())) {
+                primary = c;
+                if !r.dragged() || r.drag_started() {
+                    secondary = c;
+                }
+                moved = true;
+            }
+        }
+    }
+    if moved {
+        let mut range = egui::text::CCursorRange::two(egui::text::CCursor::new(secondary), egui::text::CCursor::new(primary));
+        range.h_pos = None;
+        state.cursor.set_char_range(Some(range));
+        egui::TextEdit::store_state(ctx, id, state);
+    }
+    let shift = shift_for(primary);
+    let left = |k: usize| start(k) + shift;
+    let painter = ui.painter_at(rect);
+    let visuals = ui.visuals();
+    // The selection, letter by letter.
+    let (a, b) = (primary.min(secondary), primary.max(secondary));
+    for (k, l) in lines.iter().enumerate() {
+        for (p, &c) in l.from.iter().enumerate() {
+            if c >= a && c < b {
+                let (x1, x2) = (edge(ui, l, p, false, &font), edge(ui, l, p, true, &font));
+                let span = egui::Rect::from_x_y_ranges(left(k) + x1.min(x2)..=left(k) + x1.max(x2), top(k)..=top(k) + row_h);
+                painter.rect_filled(span, 0.0, visuals.selection.bg_fill);
+            }
+        }
+        painter.text(egui::pos2(left(k), top(k)), egui::Align2::LEFT_TOP, &l.text, font.clone(), visuals.text_color());
+    }
+    if out.response.has_focus() {
+        let k = line_of(primary);
+        let x = if len == 0 { left(0) + widths[0] } else { left(k) + cursor_x(ui, &lines[k], primary, &font).unwrap_or(0.0) };
+        painter.line_segment([egui::pos2(x, top(k)), egui::pos2(x, top(k) + row_h)], visuals.text_cursor.stroke);
+    }
 }
 
 fn mirror(c: char) -> char {

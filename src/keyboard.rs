@@ -157,6 +157,9 @@ fn pending_id() -> egui::Id {
 fn last_id() -> egui::Id {
     egui::Id::new("keyboard-last-field")
 }
+fn first_id() -> egui::Id {
+    egui::Id::new("keyboard-first-field")
+}
 
 /// An answer field in `lang`, made by `build`: takes a letter clicked in the
 /// row above it, and turns Latin keys into the language's script. `salt`
@@ -188,9 +191,11 @@ pub fn field(
         *text = head + &tail;
         ctx.memory_mut(|m| m.request_focus(id));
     }
-    let out = if lang == "ar" {
-        // egui would lay the words out left to right: its own text, cursor and
-        // selection are hidden, and the line is drawn in reading order over it.
+    // egui would lay Arabic words out left to right: its own text, cursor and
+    // selection are hidden, and script::finish_field draws them in reading order.
+    let rtl = lang == "ar" || text.chars().any(crate::script::is_arabic);
+    let moves = if rtl { crate::script::take_arrows(ui, id) } else { Vec::new() };
+    let out = if rtl {
         ui.scope(|ui| {
             let v = ui.visuals_mut();
             v.text_cursor.stroke.color = egui::Color32::TRANSPARENT;
@@ -215,46 +220,36 @@ pub fn field(
             *text = new + &tail;
         }
     }
-    if lang == "ar" {
-        draw_rtl(ui, &out, text);
+    if rtl {
+        crate::script::finish_field(ui, &out, id, text, &moves);
     }
-    // The letters go to the field used last, or to the first one on screen.
-    if out.response.has_focus() || ctx.data(|d| d.get_temp::<egui::Id>(last_id())).is_none() {
-        ctx.data_mut(|d| d.insert_temp(last_id(), id));
+    // The letters go to the field used last while it is on screen, else to the
+    // first field of the screen (a search box is never their target).
+    if !letters(lang).is_empty() {
+        let frame = ctx.cumulative_frame_nr();
+        let focused = out.response.has_focus();
+        ctx.data_mut(|d| {
+            d.insert_temp(id.with("drawn"), frame);
+            if d.get_temp::<(egui::Id, u64)>(first_id()).is_none_or(|(_, f)| f != frame) {
+                d.insert_temp(first_id(), (id, frame));
+            }
+            if focused {
+                d.insert_temp(last_id(), id);
+            }
+        });
     }
     out.response.response
-}
-
-/// An Arabic field's text as it reads: flush right, words right to left,
-/// broken into lines in reading order, and the cursor where the reader expects
-/// it (right of the letter it comes before).
-fn draw_rtl(ui: &egui::Ui, out: &egui::text_edit::TextEditOutput, text: &str) {
-    let rect = out.text_clip_rect;
-    let font = out.galley.job.sections.first().map_or(egui::FontId::proportional(16.0), |s| s.format.font_id.clone());
-    let color = ui.visuals().text_color();
-    let rtl = text.is_empty() || crate::script::rtl(text);
-    let len = text.chars().count();
-    let cursor = out.response.has_focus().then(|| out.cursor_range.map_or(len, |r| r.primary.index.0));
-    let row_h = ui.ctx().fonts_mut(|f| f.row_height(&font));
-    let painter = ui.painter_at(rect.expand(2.0));
-    let mut y = out.galley_pos.y;
-    for line in crate::script::lines(ui, text, font.clone(), rect.width()) {
-        let w = crate::script::width(ui, &line.text, &font);
-        let x0 = if rtl { rect.right() - w } else { out.galley_pos.x };
-        let at = cursor.and_then(|c| if len == 0 { Some(w) } else { crate::script::cursor_x(ui, &line, c, &font) });
-        if let Some(dx) = at {
-            let x = x0 + dx;
-            painter.line_segment([egui::pos2(x, y), egui::pos2(x, y + row_h)], ui.visuals().text_cursor.stroke);
-        }
-        painter.text(egui::pos2(x0, y), egui::Align2::LEFT_TOP, line.text, font.clone(), color);
-        y += row_h;
-    }
 }
 
 const BACKSPACE: &str = "\u{8}";
 
 fn type_key(ctx: &egui::Context, key: String) {
-    if let Some(target) = ctx.data(|d| d.get_temp::<egui::Id>(last_id())) {
+    let frame = ctx.cumulative_frame_nr();
+    let target = ctx.data(|d| {
+        let last = d.get_temp::<egui::Id>(last_id()).filter(|id| d.get_temp::<u64>(id.with("drawn")).is_some_and(|f| f + 1 >= frame));
+        last.or_else(|| d.get_temp::<(egui::Id, u64)>(first_id()).map(|(id, _)| id))
+    });
+    if let Some(target) = target {
         ctx.data_mut(|d| d.insert_temp(pending_id(), (target, key)));
         ctx.request_repaint();
     }
@@ -610,6 +605,25 @@ mod tests {
     fn the_system_names_its_keyboard_or_stays_silent() {
         let found = system_layout();
         println!("system keyboard: {found:?} -> {:?}", found.as_deref().and_then(lang_of));
+    }
+
+    #[test]
+    fn arrows_move_on_what_an_arabic_field_shows() {
+        let ctx = egui::Context::default();
+        let mut text = "سلام عليكم".to_string();
+        let len = text.chars().count();
+        let id = frame(&ctx, "ar", &mut text, vec![]);
+        ctx.memory_mut(|m| m.request_focus(id));
+        frame(&ctx, "ar", &mut text, vec![]);
+        let key = |k| egui::Event::Key { key: k, physical_key: None, pressed: true, repeat: false, modifiers: egui::Modifiers::NONE };
+        let at = |ctx: &egui::Context| egui::TextEdit::load_state(ctx, id).and_then(|s| s.cursor.char_range()).map(|r| r.primary.index.0);
+        // The end of an Arabic line is on its left: the right arrow goes back.
+        frame(&ctx, "ar", &mut text, vec![key(egui::Key::ArrowRight)]);
+        let back = at(&ctx).unwrap();
+        assert!(back < len, "{back}");
+        frame(&ctx, "ar", &mut text, vec![key(egui::Key::ArrowLeft)]);
+        assert_eq!(at(&ctx), Some(len));
+        assert_eq!(text, "سلام عليكم");
     }
 
     #[test]

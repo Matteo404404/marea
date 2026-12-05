@@ -1104,7 +1104,7 @@ impl App {
                 let (resp, hovered) = theme::line_rail(ui, &stops, 40.0);
                 if let Some(h) = hovered {
                     let l = &c.lessons[start + h];
-                    resp.on_hover_text(format!("{} · {}", l.title, l.title_in(&self.base())));
+                    resp.on_hover_text(crate::script::one_line(&format!("{} · {}", l.title, l.title_in(&self.base()))));
                 }
             }
             ui.add_space(16.0);

@@ -316,12 +316,10 @@ impl App {
         let st = &mut self.appendix_ui;
         // Wraps on a narrow window instead of running off the page.
         ui.horizontal_wrapped(|ui| {
-            ui.add(
-                egui::TextEdit::singleline(&mut st.query)
-                    .hint_text(tr("Search"))
-                    .desired_width(260.0)
-                    .font(egui::FontId::proportional(16.0)),
-            );
+            // A search may be in either language: no letters are converted.
+            crate::keyboard::field(ui, "", &mut st.query, "search", |t| {
+                egui::TextEdit::singleline(t).hint_text(tr("Search")).desired_width(260.0).font(egui::FontId::proportional(16.0))
+            });
             if st.tab == 5 {
                 let mine = lang_name(&base, &base);
                 let dir = if st.reverse {
@@ -422,7 +420,7 @@ impl App {
                                                 } else {
                                                     (MUTED(), egui::Color32::TRANSPARENT)
                                                 };
-                                                theme::pill(ui, &n.to_string(), fg, bg).on_hover_text(trf("Lesson {0} · {1}", &[&n, &title(n)]));
+                                                theme::pill(ui, &n.to_string(), fg, bg).on_hover_text(crate::script::one_line(&trf("Lesson {0} · {1}", &[&n, &title(n)])));
                                             }
                                         });
                                     }

@@ -193,7 +193,10 @@ Italian→Spanish complete (Foundation, Perfectionnement, Mastery + books). Then
    no ru/ar lessons. v1.16.6 fixed both limits: every ui.label goes through script::label (lines broken
    by measured words in logical order, then reordered, Arabic paragraphs flush right); Arabic answer
    fields draw their own text and cursor over a transparent TextEdit (keyboard::draw_rtl). Fill-in rows
-   wrap from the right for Arabic (script::wrapped).
+   wrap from the right for Arabic (script::wrapped). v1.16.7: Arabic fields take the arrows (left moves left),
+   clicks and drags on what is drawn, paint their selection; every field with Arabic (editor, searches)
+   uses keyboard::field; one-line fields scroll to the cursor; tooltips with titles via script::one_line.
+   Gotcha: never call Response::has_focus (or anything taking the context) inside ctx.data_mut: deadlock.
 4. **English→Italian: LAST of all** (user, 2026-12-05: Italian as a target language after every other pair): same, Italian as target language with English base → patches, then the next minor.
    Italian is not yet a target language in the app: it needs a course id, a
    pronunciation key (content/it/pronunciation.md for English readers), the speech
