@@ -1,9 +1,11 @@
 //! Typing a language the keyboard lacks. Above the answer fields, a row of the
-//! language's letters (shift for capitals); Vietnamese tone marks go on the
-//! vowel before the cursor. For another script (Russian, Arabic) the Latin keys
-//! type it phonetically, while a keyboard already set to that script is left
-//! alone: the app reads what the keys produce, so it follows whatever layout
-//! the computer has, with no setting to choose.
+//! language's letters (shift for capitals) and, on request, a whole keyboard
+//! on screen; Vietnamese tone marks go on the vowel before the cursor. For
+//! another script (Russian, Arabic) the Latin keys type it phonetically. The
+//! app asks the system which keyboard is set (Windows, macOS, and on Linux
+//! Hyprland, Sway, GNOME, KDE or X11): when it already types the language, the
+//! helpers step aside; whatever the system says, letters already in the
+//! language's script are always left as typed.
 
 use eframe::egui;
 use egui::text::{CCursor, CCursorRange};
@@ -178,6 +180,7 @@ pub fn field(
         let (head, tail): (String, String) = (text.chars().take(at).collect(), text.chars().skip(at).collect());
         let head = match TONES.iter().position(|t| !t.is_empty() && *t == key) {
             Some(t) => put_tone(&head, t),
+            None if key == BACKSPACE => head.chars().take(head.chars().count().saturating_sub(1)).collect(),
             None => head + &key,
         };
         state.cursor.set_char_range(Some(CCursorRange::one(CCursor::new(head.chars().count()))));
@@ -200,36 +203,294 @@ pub fn field(
             *text = new + &tail;
         }
     }
-    if out.response.has_focus() {
+    // The letters go to the field used last, or to the first one on screen.
+    if out.response.has_focus() || ctx.data(|d| d.get_temp::<egui::Id>(last_id())).is_none() {
         ctx.data_mut(|d| d.insert_temp(last_id(), id));
     }
     out.response.response
 }
 
-/// The row of letters for the fields below it; a click types the letter in
-/// the field used last (shift for a capital).
+const BACKSPACE: &str = "\u{8}";
+
+fn type_key(ctx: &egui::Context, key: String) {
+    if let Some(target) = ctx.data(|d| d.get_temp::<egui::Id>(last_id())) {
+        ctx.data_mut(|d| d.insert_temp(pending_id(), (target, key)));
+        ctx.request_repaint();
+    }
+}
+
+/// A key of the row or of the on-screen keyboard.
+fn key(ui: &mut egui::Ui, label: &str, width: f32, on: bool) -> egui::Response {
+    let fill = if on { crate::theme::ACCENT_SOFT() } else { crate::theme::CARD() };
+    ui.add(
+        egui::Button::new(egui::RichText::new(label).size(17.0).color(crate::theme::INK()))
+            .fill(fill)
+            .stroke(egui::Stroke::new(1.0, crate::theme::line_track()))
+            .corner_radius(6)
+            .min_size(egui::vec2(width, 36.0)),
+    )
+}
+
+/// The on-screen keyboard's letter rows, as the country's keyboard has them.
+fn rows(lang: &str) -> &'static [&'static [&'static str]] {
+    match lang {
+        "ru" => &[
+            &["ё", "й", "ц", "у", "к", "е", "н", "г", "ш", "щ", "з", "х", "ъ"],
+            &["ф", "ы", "в", "а", "п", "р", "о", "л", "д", "ж", "э"],
+            &["я", "ч", "с", "м", "и", "т", "ь", "б", "ю"],
+        ],
+        "ar" => &[
+            &["ض", "ص", "ث", "ق", "ف", "غ", "ع", "ه", "خ", "ح", "ج", "د"],
+            &["ش", "س", "ي", "ب", "ل", "ا", "ت", "ن", "م", "ك", "ط"],
+            &["ئ", "ء", "ؤ", "ر", "ى", "ة", "و", "ز", "ظ", "ذ"],
+        ],
+        "fr" => &[
+            &["a", "z", "e", "r", "t", "y", "u", "i", "o", "p"],
+            &["q", "s", "d", "f", "g", "h", "j", "k", "l", "m"],
+            &["w", "x", "c", "v", "b", "n"],
+        ],
+        "de" => &[
+            &["q", "w", "e", "r", "t", "z", "u", "i", "o", "p", "ü"],
+            &["a", "s", "d", "f", "g", "h", "j", "k", "l", "ö", "ä"],
+            &["y", "x", "c", "v", "b", "n", "m", "ß"],
+        ],
+        "es" => &[
+            &["q", "w", "e", "r", "t", "y", "u", "i", "o", "p"],
+            &["a", "s", "d", "f", "g", "h", "j", "k", "l", "ñ"],
+            &["z", "x", "c", "v", "b", "n", "m"],
+        ],
+        "pt" => &[
+            &["q", "w", "e", "r", "t", "y", "u", "i", "o", "p"],
+            &["a", "s", "d", "f", "g", "h", "j", "k", "l", "ç"],
+            &["z", "x", "c", "v", "b", "n", "m"],
+        ],
+        "it" => &[
+            &["q", "w", "e", "r", "t", "y", "u", "i", "o", "p", "è"],
+            &["a", "s", "d", "f", "g", "h", "j", "k", "l", "ò", "à", "ù"],
+            &["z", "x", "c", "v", "b", "n", "m"],
+        ],
+        _ => &[
+            &["q", "w", "e", "r", "t", "y", "u", "i", "o", "p"],
+            &["a", "s", "d", "f", "g", "h", "j", "k", "l"],
+            &["z", "x", "c", "v", "b", "n", "m"],
+        ],
+    }
+}
+
+/// Above the answer fields: the language's letters (or a word that the
+/// computer's keyboard already types it), the phonetic keys, and the
+/// on-screen keyboard when it is open. Its keys type in the field used last.
 pub fn bar(ui: &mut egui::Ui, lang: &str) {
     let keys = letters(lang);
     if keys.is_empty() {
         return;
     }
+    let ctx = ui.ctx().clone();
+    if system_lang() == Some(lang) {
+        ui.label(crate::theme::muted(tr("Your keyboard is set to this language: type directly.")).size(13.0));
+        return;
+    }
+    // Open by itself for another script; a click on its key keeps the choice.
+    let open_id = egui::Id::new(("keyboard-open", lang));
+    let mut open = ctx.data(|d| d.get_temp::<bool>(open_id)).unwrap_or(matches!(lang, "ru" | "ar"));
+    let shift_id = egui::Id::new("keyboard-shift");
+    let shift = ctx.data(|d| d.get_temp::<bool>(shift_id).unwrap_or(false)) || ui.input(|i| i.modifiers.shift);
+    let case = |s: &str| if shift { s.to_uppercase() } else { s.to_string() };
+    let mut typed = false;
     ui.horizontal_wrapped(|ui| {
         ui.spacing_mut().item_spacing.x = 4.0;
-        let shift = ui.input(|i| i.modifiers.shift);
-        for key in keys {
-            let shown = if shift { key.to_uppercase() } else { key.to_string() };
-            let b = ui.add(egui::Button::new(egui::RichText::new(&shown).size(16.0)).min_size(egui::vec2(30.0, 28.0)));
-            if b.clicked()
-                && let Some(target) = ui.ctx().data(|d| d.get_temp::<egui::Id>(last_id()))
-            {
-                ui.ctx().data_mut(|d| d.insert_temp(pending_id(), (target, shown)));
-                ui.ctx().request_repaint();
+        // With the keyboard open, only the letters it does not have.
+        for k in keys.iter().filter(|k| !open || !rows(lang).iter().any(|r| r.contains(k))) {
+            if key(ui, &case(k), 34.0, false).clicked() {
+                type_key(&ctx, case(k));
+                typed = true;
             }
+        }
+        ui.add_space(8.0);
+        let label = if open { tr("Hide the keyboard") } else { tr("Keyboard on screen") };
+        if key(ui, &format!("⌨  {label}"), 0.0, open).clicked() {
+            open = !open;
+            ctx.data_mut(|d| d.insert_temp(open_id, open));
         }
     });
     if let Some(hint) = layout_hint(lang) {
         ui.label(crate::theme::muted(hint).size(13.0));
     }
+    if open {
+        crate::theme::card().inner_margin(8).show(ui, |ui| {
+            ui.set_width(ui.available_width());
+            ui.spacing_mut().item_spacing = egui::vec2(4.0, 4.0);
+            let gap = 4.0;
+            let widest = rows(lang).iter().map(|r| r.len()).max().unwrap_or(10).max(10) as f32;
+            let w = ((ui.available_width() - gap * (widest - 1.0)) / widest).clamp(28.0, 48.0);
+            let line = |ui: &mut egui::Ui, n: f32, add: &mut dyn FnMut(&mut egui::Ui)| {
+                ui.horizontal(|ui| {
+                    ui.add_space(((ui.available_width() - n * (w + gap)) / 2.0).max(0.0));
+                    add(ui);
+                });
+            };
+            for row in rows(lang) {
+                line(ui, row.len() as f32, &mut |ui| {
+                    for k in *row {
+                        if key(ui, &case(k), w, false).clicked() {
+                            type_key(&ctx, case(k));
+                            typed = true;
+                        }
+                    }
+                });
+            }
+            line(ui, 9.0, &mut |ui| {
+                if lang != "ar" && key(ui, "⇧", w * 1.5, shift).clicked() {
+                    ctx.data_mut(|d| d.insert_temp(shift_id, !shift));
+                }
+                if key(ui, tr("space"), w * 5.0, false).clicked() {
+                    type_key(&ctx, " ".into());
+                }
+                if key(ui, "←", w * 1.5, false).on_hover_text(tr("Delete")).clicked() {
+                    type_key(&ctx, BACKSPACE.into());
+                }
+            });
+        });
+    }
+    // A capital from the on-screen shift is for one letter, as on a phone.
+    if typed {
+        ctx.data_mut(|d| d.insert_temp(shift_id, false));
+    }
+}
+
+// ------------------------------------------------------- the computer's keyboard
+
+/// The language the computer's keyboard types now, when the system tells.
+/// Asked at most every two seconds; on Linux by a helper program, off the
+/// drawing thread.
+pub fn system_lang() -> Option<&'static str> {
+    use std::sync::Mutex;
+    use std::time::{Duration, Instant};
+    static NOW: Mutex<(Option<Instant>, Option<&'static str>, bool)> = Mutex::new((None, None, false));
+    let mut now = NOW.lock().unwrap_or_else(|e| e.into_inner());
+    if now.0.is_none_or(|t| t.elapsed() > Duration::from_secs(2)) && !now.2 {
+        now.0 = Some(Instant::now());
+        if cfg!(target_os = "linux") {
+            now.2 = true;
+            std::thread::spawn(|| {
+                let found = system_layout().and_then(|s| lang_of(&s));
+                let mut now = NOW.lock().unwrap_or_else(|e| e.into_inner());
+                (now.1, now.2) = (found, false);
+            });
+        } else {
+            now.1 = system_layout().and_then(|s| lang_of(&s));
+        }
+    }
+    now.1
+}
+
+/// A layout's name or code ("Russian", "ru", "com.apple.keylayout.French")
+/// to the language it types.
+fn lang_of(layout: &str) -> Option<&'static str> {
+    const NAMES: &[(&str, &str)] = &[
+        ("russian", "ru"), ("ru", "ru"), ("arabic", "ar"), ("ara", "ar"), ("spanish", "es"), ("es", "es"),
+        ("latam", "es"), ("french", "fr"), ("fr", "fr"), ("german", "de"), ("de", "de"), ("portuguese", "pt"),
+        ("pt", "pt"), ("dutch", "nl"), ("nl", "nl"), ("italian", "it"), ("it", "it"), ("english", "en"),
+        ("us", "en"), ("gb", "en"), ("abc", "en"), ("vietnamese", "vi"), ("vn", "vi"), ("chinese", "zh"),
+        ("pinyin", "zh"), ("cn", "zh"),
+    ];
+    let low = layout.to_lowercase();
+    let words: Vec<&str> = low.split(|c: char| !c.is_ascii_alphanumeric()).filter(|w| !w.is_empty()).collect();
+    words.iter().find_map(|w| NAMES.iter().find(|(n, _)| n == w).map(|(_, code)| *code))
+}
+
+#[cfg(target_os = "windows")]
+fn system_layout() -> Option<String> {
+    #[link(name = "user32")]
+    unsafe extern "system" {
+        fn GetKeyboardLayout(thread: u32) -> isize;
+    }
+    // The low word is the language id; its low ten bits the language.
+    let hkl = unsafe { GetKeyboardLayout(0) };
+    let code = match (hkl & 0x3ff) as u16 {
+        0x01 => "ar",
+        0x04 => "zh",
+        0x07 => "de",
+        0x09 => "en",
+        0x0a => "es",
+        0x0c => "fr",
+        0x10 => "it",
+        0x13 => "nl",
+        0x16 => "pt",
+        0x19 => "ru",
+        0x2a => "vi",
+        _ => return None,
+    };
+    Some(code.to_string())
+}
+
+#[cfg(target_os = "macos")]
+fn system_layout() -> Option<String> {
+    use std::ffi::{c_char, c_void};
+    #[link(name = "Carbon", kind = "framework")]
+    unsafe extern "C" {
+        fn TISCopyCurrentKeyboardInputSource() -> *mut c_void;
+        fn TISGetInputSourceProperty(source: *mut c_void, key: *const c_void) -> *const c_void;
+        static kTISPropertyInputSourceID: *const c_void;
+    }
+    #[link(name = "CoreFoundation", kind = "framework")]
+    unsafe extern "C" {
+        fn CFStringGetCString(s: *const c_void, buf: *mut c_char, size: isize, encoding: u32) -> u8;
+        fn CFRelease(cf: *const c_void);
+    }
+    // e.g. "com.apple.keylayout.Russian"; asked on the drawing (main) thread.
+    unsafe {
+        let source = TISCopyCurrentKeyboardInputSource();
+        if source.is_null() {
+            return None;
+        }
+        let id = TISGetInputSourceProperty(source, kTISPropertyInputSourceID);
+        let mut buf = [0 as c_char; 256];
+        let ok = !id.is_null() && CFStringGetCString(id, buf.as_mut_ptr(), buf.len() as isize, 0x0800_0100) != 0;
+        CFRelease(source);
+        ok.then(|| std::ffi::CStr::from_ptr(buf.as_ptr()).to_string_lossy().into_owned())
+    }
+}
+
+#[cfg(target_os = "linux")]
+fn system_layout() -> Option<String> {
+    use std::process::Command;
+    let run = |cmd: &str, args: &[&str]| -> Option<String> {
+        let out = Command::new(cmd).args(args).output().ok()?;
+        out.status.success().then(|| String::from_utf8_lossy(&out.stdout).into_owned())
+    };
+    let env = |k: &str| std::env::var_os(k).is_some();
+    if env("HYPRLAND_INSTANCE_SIGNATURE") {
+        let v: serde_json::Value = serde_json::from_str(&run("hyprctl", &["devices", "-j"])?).ok()?;
+        let keyboards = v["keyboards"].as_array()?;
+        let main = keyboards.iter().find(|k| k["main"] == true).or(keyboards.first())?;
+        return main["active_keymap"].as_str().map(String::from);
+    }
+    if env("SWAYSOCK") {
+        let v: serde_json::Value = serde_json::from_str(&run("swaymsg", &["-t", "get_inputs", "-r"])?).ok()?;
+        return v.as_array()?.iter().find(|i| i["type"] == "keyboard")?["xkb_active_layout_name"].as_str().map(String::from);
+    }
+    // GNOME: the source in use is the first of the recently used ones.
+    if let Some(s) = run("gsettings", &["get", "org.gnome.desktop.input-sources", "mru-sources"])
+        .filter(|s| s.contains('('))
+        .or_else(|| run("gsettings", &["get", "org.gnome.desktop.input-sources", "sources"]).filter(|s| s.contains('(')))
+    {
+        return s.split("'").nth(3).map(String::from);
+    }
+    // KDE: the index in use, in the list of kxkbrc.
+    if let Some(i) = ["qdbus6", "qdbus"].iter().find_map(|q| run(q, &["org.kde.keyboard", "/Layouts", "getLayout"])) {
+        let rc = std::fs::read_to_string(std::env::var("HOME").ok()? + "/.config/kxkbrc").ok()?;
+        let list = rc.lines().find_map(|l| l.strip_prefix("LayoutList="))?;
+        return list.split(',').nth(i.trim().parse().ok()?).map(String::from);
+    }
+    // X11: the first layout (which one is active needs a helper X does not ship).
+    let q = run("setxkbmap", &["-query"])?;
+    q.lines().find_map(|l| l.strip_prefix("layout:")).and_then(|l| l.trim().split(',').next()).map(String::from)
+}
+
+#[cfg(not(any(target_os = "windows", target_os = "macos", target_os = "linux")))]
+fn system_layout() -> Option<String> {
+    None
 }
 
 #[cfg(test)]
@@ -296,6 +557,30 @@ mod tests {
             frame(&ctx, "ru", &mut ru, vec![egui::Event::Text(key.into())]);
         }
         assert_eq!(ru, "привет");
+        // The on-screen backspace takes the letter before the cursor.
+        ctx.data_mut(|d| d.insert_temp(pending_id(), (id, BACKSPACE.to_string())));
+        frame(&ctx, "ru", &mut ru, vec![]);
+        assert_eq!(ru, "приве");
+    }
+
+    // macOS answers on the main thread only; the app asks from there.
+    #[test]
+    #[cfg(not(target_os = "macos"))]
+    fn the_system_names_its_keyboard_or_stays_silent() {
+        let found = system_layout();
+        println!("system keyboard: {found:?} -> {:?}", found.as_deref().and_then(lang_of));
+    }
+
+    #[test]
+    fn layouts_name_their_language() {
+        assert_eq!(lang_of("English (US)"), Some("en"));
+        assert_eq!(lang_of("Russian"), Some("ru"));
+        assert_eq!(lang_of("com.apple.keylayout.Russian-Phonetic"), Some("ru"));
+        assert_eq!(lang_of("com.apple.keylayout.Italian-Pro"), Some("it"));
+        assert_eq!(lang_of("ara"), Some("ar"));
+        assert_eq!(lang_of("Spanish (Latin American)"), Some("es"));
+        assert_eq!(lang_of("com.apple.keylayout.ABC"), Some("en"));
+        assert_eq!(lang_of("keylayout"), None);
     }
 
     #[test]

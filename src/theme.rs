@@ -208,6 +208,9 @@ pub fn setup(ctx: &egui::Context) {
         ("noto", &include_bytes!("../assets/NotoSans-Regular.ttf")[..]),
         ("noto-bold", &include_bytes!("../assets/NotoSans-Bold.ttf")[..]),
         ("noto-medium", &include_bytes!("../assets/NotoSans-Medium.ttf")[..]),
+        // Noto Sans Arabic (OFL, as Noto Sans): Arabic letters, with the
+        // presentation forms that joining them will need.
+        ("noto-arabic", &include_bytes!("../assets/NotoSansArabic-Regular.ttf")[..]),
         // Archivo (OFL, assets/Archivo-OFL.txt): the signage voice of titles.
         ("archivo-bold", &include_bytes!("../assets/Archivo-Bold.ttf")[..]),
         ("archivo-semibold", &include_bytes!("../assets/Archivo-SemiBold.ttf")[..]),
@@ -216,6 +219,8 @@ pub fn setup(ctx: &egui::Context) {
     }
     fonts.families.entry(FontFamily::Proportional).or_default().insert(0, "noto".into());
     fonts.families.entry(FontFamily::Monospace).or_default().push("noto".into());
+    // Arabic, then egui's Hack for the arrows of the on-screen keyboard (⇧ ←).
+    fonts.families.entry(FontFamily::Proportional).or_default().extend(["noto-arabic".into(), "Hack".into()]);
     if let Some(bytes) = cjk_font() {
         fonts.font_data.insert("cjk".into(), Arc::new(egui::FontData::from_owned(bytes)));
         for fam in [FontFamily::Proportional, FontFamily::Monospace] {

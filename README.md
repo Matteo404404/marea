@@ -239,9 +239,13 @@ every lesson goes:
    letter; checked, accents forgiven with a warning). Mastery adds open tasks.
    Above every answer field a row of the language's letters (é, ñ, ß…; shift for
    capitals; Vietnamese tone marks go on the vowel before the cursor) types what
-   a plain keyboard lacks. For Russian and Arabic the Latin keys type the
-   script phonetically (privet → привет, salaam → سلام), and a keyboard already
-   set to that script is left as it is.
+   a plain keyboard lacks, and "Keyboard on screen" opens the country's whole
+   keyboard to click (AZERTY for French, QWERTZ for German, ЙЦУКЕН for Russian,
+   the Arabic layout; open by itself for another script). For Russian and
+   Arabic the Latin keys also type the script phonetically (privet → привет,
+   salaam → سلام). The app asks the system which keyboard is set (Windows,
+   macOS; on Linux Hyprland, Sway, GNOME, KDE or X11): when it already types
+   the language, the helpers step aside.
 7. Read it again with the translation hidden.
 8. Listen once more without the text; then, if you like, "Check your
    pronunciation": press Record, say each sentence, and see the words
