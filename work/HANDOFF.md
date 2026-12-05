@@ -185,8 +185,10 @@ Italian→Spanish complete (Foundation, Perfectionnement, Mastery + books). Then
 2b. **Italian→Spanish** (next, user 2026-12-01): add the Italian base to the 270 Spanish lessons;
    patches after each course, then v1.16.0.
 3. **English→French** (after the user's OK): same three courses with English as base language → patches, then the next minor.
-5. **Later (user, 2026-12-05): Arabic and Russian** as new target languages; not scheduled.
-4. **English→Italian** (after the user's OK): same, Italian as target language with English base → patches, then the next minor.
+5. **Later (user, 2026-12-05): Arabic and Russian** as new target languages; not scheduled. Typing is ready
+   (src/keyboard.rs, v1.16.4: letter row, phonetic Latin keys for ru/ar, native layouts passed through).
+   Arabic still needs a bundled font and letter joining + right-to-left display (egui 0.36 has neither).
+4. **English→Italian: LAST of all** (user, 2026-12-05: Italian as a target language after every other pair): same, Italian as target language with English base → patches, then the next minor.
    Italian is not yet a target language in the app: it needs a course id, a
    pronunciation key (content/it/pronunciation.md for English readers), the speech
    language (src/speech.rs already has "it" number words), a voice, and the

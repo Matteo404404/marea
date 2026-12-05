@@ -108,6 +108,7 @@ mod tests {
         ("editor.rs", include_str!("editor.rs")),
         ("format.rs", include_str!("format.rs")),
         ("i18n.rs", include_str!("i18n.rs")),
+        ("keyboard.rs", include_str!("keyboard.rs")),
         ("main.rs", include_str!("main.rs")),
         ("model.rs", include_str!("model.rs")),
         ("placement.rs", include_str!("placement.rs")),

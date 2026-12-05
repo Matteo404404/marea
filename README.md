@@ -237,6 +237,11 @@ every lesson goes:
    ("(sentence 3)") or the words it opens with; a click keeps it lit.
 6. Exercise 1: translate. Exercise 2: fill in the missing words (one dot per
    letter; checked, accents forgiven with a warning). Mastery adds open tasks.
+   Above every answer field a row of the language's letters (é, ñ, ß…; shift for
+   capitals; Vietnamese tone marks go on the vowel before the cursor) types what
+   a plain keyboard lacks. For Russian and Arabic the Latin keys type the
+   script phonetically (privet → привет, salaam → سلام), and a keyboard already
+   set to that script is left as it is.
 7. Read it again with the translation hidden.
 8. Listen once more without the text; then, if you like, "Check your
    pronunciation": press Record, say each sentence, and see the words

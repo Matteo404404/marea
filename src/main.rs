@@ -7,6 +7,7 @@ mod audio;
 mod editor;
 mod format;
 mod i18n;
+mod keyboard;
 mod model;
 mod placement;
 mod practice;

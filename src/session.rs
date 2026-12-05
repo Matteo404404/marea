@@ -1365,6 +1365,9 @@ impl App {
         let can_play = self.voices.ready(lang);
         let Some(mut s) = self.session.take() else { return };
         let mut play = None;
+        if !s.checked {
+            crate::keyboard::bar(ui, lang);
+        }
         theme::card().inner_margin(8).show(ui, |ui| {
             ui.set_width(ui.available_width());
             for (i, it) in lesson.ex2.iter().enumerate() {
@@ -1390,12 +1393,15 @@ impl App {
                                     let width = (text.chars().count() as f32 * 12.0 + 34.0).max(70.0);
                                     // As in the books: one dot for each missing letter.
                                     let dots = "·".repeat(text.chars().filter(|c| c.is_alphanumeric()).count());
-                                    let edit = egui::TextEdit::singleline(answer)
-                                        .hint_text(dots)
-                                        .desired_width(width)
-                                        .font(egui::FontId::proportional(18.0))
-                                        .margin(egui::Margin::symmetric(8, 4));
-                                    ui.add_enabled(!s.checked, edit);
+                                    ui.add_enabled_ui(!s.checked, |ui| {
+                                        crate::keyboard::field(ui, lang, answer, (i, k), |t| {
+                                            egui::TextEdit::singleline(t)
+                                                .hint_text(dots)
+                                                .desired_width(width)
+                                                .font(egui::FontId::proportional(18.0))
+                                                .margin(egui::Margin::symmetric(8, 4))
+                                        })
+                                    });
                                     if s.checked {
                                         match compare(answer, &text).verdict {
                                             Verdict::Right => theme::icon_label(ui, theme::Icon::Check, medium(""), 16.0, GOOD()),

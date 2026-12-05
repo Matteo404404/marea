@@ -57,6 +57,11 @@ pub fn fold(s: &str) -> String {
         ("ł", "l"),
         ("ř", "r"),
         ("ţťț", "t"),
+        ("ё", "е"),
+        ("أإآٱ", "ا"),
+        ("ؤ", "و"),
+        ("ئى", "ي"),
+        ("ة", "ه"),
     ];
     let mut out = String::new();
     for c in s.to_lowercase().chars() {
@@ -64,6 +69,8 @@ pub fn fold(s: &str) -> String {
             'ß' => out.push_str("ss"),
             'æ' => out.push_str("ae"),
             'œ' => out.push_str("oe"),
+            // Arabic short vowels and other marks written over a letter.
+            c if is_mark(c) => {}
             c => match TABLE.iter().find(|(set, _)| set.contains(c)) {
                 Some((_, plain)) => out.push_str(plain),
                 None => out.push(c),
@@ -77,12 +84,18 @@ fn is_cjk(c: char) -> bool {
     matches!(c, '\u{3400}'..='\u{9fff}' | '\u{f900}'..='\u{faff}')
 }
 
+/// A mark written over or under the letter before it (combining accents,
+/// Arabic short vowels): part of the word, not a letter of its own.
+fn is_mark(c: char) -> bool {
+    matches!(c, '\u{0300}'..='\u{036f}' | '\u{064b}'..='\u{065f}' | '\u{0670}')
+}
+
 /// Words, without punctuation; Chinese characters one by one.
 pub fn tokens(s: &str) -> Vec<String> {
     let mut out = Vec::new();
     let mut word = String::new();
     for c in s.chars() {
-        if c.is_alphanumeric() && !is_cjk(c) {
+        if (c.is_alphanumeric() || is_mark(c)) && !is_cjk(c) {
             word.push(c);
             continue;
         }
@@ -116,11 +129,13 @@ pub fn compare(answer: &str, model: &str) -> Comparison {
             };
         }
     }
+    // Arabic vowel marks are optional in writing: with or without them is right.
+    let bare = |s: &str| s.to_lowercase().chars().filter(|c| !matches!(c, '\u{064b}'..='\u{065f}' | '\u{0670}')).collect::<String>();
     let (mut i, mut j) = (0, 0);
     let (mut words, mut extra) = (Vec::new(), Vec::new());
     while i < a.len() || j < m.len() {
         if i < a.len() && j < m.len() && fa[i] == fm[j] {
-            let w = if a[i].to_lowercase() == m[j].to_lowercase() {
+            let w = if bare(&a[i]) == bare(&m[j]) {
                 Word::Right
             } else {
                 Word::Accent
@@ -231,14 +246,14 @@ fn ticklist(ui: &mut egui::Ui, items: &[String], ticks: &mut HashSet<(usize, usi
     ui.label(muted(trf("{0} of {1} — be honest; what is missing is next time's focus.", &[&n, &items.len()])).size(13.0));
 }
 
-fn answer_box(ui: &mut egui::Ui, text: &mut String, hint: &str, rows: usize) -> egui::Response {
-    ui.add(
-        egui::TextEdit::multiline(text)
+fn answer_box(ui: &mut egui::Ui, lang: &str, text: &mut String, hint: &str, rows: usize, salt: usize) -> egui::Response {
+    crate::keyboard::field(ui, lang, text, ("box", salt), |t| {
+        egui::TextEdit::multiline(t)
             .desired_rows(rows)
             .desired_width(f32::INFINITY)
             .hint_text(hint)
-            .font(egui::FontId::proportional(16.0)),
-    )
+            .font(egui::FontId::proportional(16.0))
+    })
 }
 
 impl App {
@@ -333,6 +348,7 @@ impl App {
         });
         let cur = self.heard(tag);
         let mut play = None;
+        crate::keyboard::bar(ui, lang);
         theme::card().inner_margin(8).show(ui, |ui| {
             ui.set_width(ui.available_width());
             for (i, it) in items.iter().enumerate() {
@@ -352,12 +368,13 @@ impl App {
                                 let typed = p.typed.entry(k).or_default();
                                 if !p.shown.contains(&k) {
                                     ui.horizontal(|ui| {
-                                        let field = ui.add(
-                                            egui::TextEdit::singleline(typed)
-                                                .desired_width((ui.available_width() - 120.0).max(160.0))
+                                        let w = (ui.available_width() - 120.0).max(160.0);
+                                        let field = crate::keyboard::field(ui, lang, typed, ("row", k), |t| {
+                                            egui::TextEdit::singleline(t)
+                                                .desired_width(w)
                                                 .hint_text(tr("say it aloud — and type it if you like"))
-                                                .font(egui::FontId::proportional(16.0)),
-                                        );
+                                                .font(egui::FontId::proportional(16.0))
+                                        });
                                         let enter = field.lost_focus() && ui.input(|i| i.key_pressed(egui::Key::Enter));
                                         if ui.add(theme::secondary(tr("Show"))).clicked() || enter {
                                             p.shown.insert(k);
@@ -412,7 +429,8 @@ impl App {
             "Recreate it in {0}: the same meaning, tone, register and effect — not word for word. Say it aloud, or write it here.",
             &[&in_sentence(&lang_name(lang, &base))],
         )));
-        answer_box(ui, &mut p.whole, tr("Your version…"), 8);
+        crate::keyboard::bar(ui, lang);
+        answer_box(ui, lang, &mut p.whole, tr("Your version…"), 8, usize::MAX);
         if !p.whole_shown {
             if ui.add(theme::primary(tr("Show the original and the checklist"))).clicked() {
                 p.whole_shown = true;
@@ -442,7 +460,8 @@ impl App {
                 ui.set_width(ui.available_width());
                 ui.label(caps(&trf("Task {0}", &[&(i + 1)])));
                 ui.label(RichText::new(it.task_in(&base)).size(17.0));
-                answer_box(ui, p.typed.entry(i).or_default(), tr("Your answer — or say it aloud"), 5);
+                crate::keyboard::bar(ui, lang);
+                answer_box(ui, lang, p.typed.entry(i).or_default(), tr("Your answer — or say it aloud"), 5, i);
                 if !p.shown.contains(&i) {
                     if ui.add(theme::secondary(tr("Show a model answer and the checklist"))).clicked() {
                         p.shown.insert(i);
@@ -493,6 +512,13 @@ mod tests {
         assert_eq!(compare("Strasse", "Straße").verdict, Verdict::Accents);
         assert_eq!(compare("toi la nguoi Y", "Tôi là người Ý.").verdict, Verdict::Accents);
         assert_eq!(compare("l eau", "l'eau").verdict, Verdict::Right);
+        // Other scripts: ё for е is an accent; Arabic vowel marks are optional,
+        // a hamza seat is an accent.
+        assert_eq!(compare("ещё", "Ещё.").verdict, Verdict::Right);
+        assert_eq!(compare("еще", "Ещё.").verdict, Verdict::Accents);
+        assert_eq!(compare("مرحبَ", "مرحب").verdict, Verdict::Right);
+        assert_eq!(compare("اهلا", "أهلا").verdict, Verdict::Accents);
+        assert_eq!(compare("مرحبا بك", "مرحبا").verdict, Verdict::Wrong);
     }
 
     #[test]

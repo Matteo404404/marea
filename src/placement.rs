@@ -839,12 +839,14 @@ impl App {
                             st.typed = vec![String::new()];
                         }
                         ui.add_space(8.0);
-                        ui.add(
-                            egui::TextEdit::singleline(&mut st.typed[0])
-                                .desired_width(ui.available_width())
+                        crate::keyboard::bar(ui, &lang);
+                        let w = ui.available_width();
+                        crate::keyboard::field(ui, &lang, &mut st.typed[0], "dictation", |t| {
+                            egui::TextEdit::singleline(t)
+                                .desired_width(w)
                                 .font(egui::FontId::proportional(18.0))
-                                .margin(egui::Margin::symmetric(8, 4)),
-                        );
+                                .margin(egui::Margin::symmetric(8, 4))
+                        });
                         if !st.typed[0].trim().is_empty() {
                             score = Some(dictation_score(&st.typed[0], text));
                         }
@@ -857,6 +859,7 @@ impl App {
                     if st.typed.len() != blanks {
                         st.typed = vec![String::new(); blanks];
                     }
+                    crate::keyboard::bar(ui, &lang);
                     ui.horizontal_wrapped(|ui| {
                         let mut b = 0;
                         for (text, blank) in item.parts() {
@@ -867,13 +870,13 @@ impl App {
                             // As in exercise 2: one dot for each missing letter.
                             let dots = "·".repeat(text.chars().filter(|c| c.is_alphanumeric()).count());
                             let width = (text.chars().count() as f32 * 12.0 + 34.0).max(70.0);
-                            ui.add(
-                                egui::TextEdit::singleline(&mut st.typed[b])
+                            crate::keyboard::field(ui, &lang, &mut st.typed[b], ("blank", b), |t| {
+                                egui::TextEdit::singleline(t)
                                     .hint_text(dots)
                                     .desired_width(width)
                                     .font(egui::FontId::proportional(18.0))
-                                    .margin(egui::Margin::symmetric(8, 4)),
-                            );
+                                    .margin(egui::Margin::symmetric(8, 4))
+                            });
                             b += 1;
                         }
                     });
