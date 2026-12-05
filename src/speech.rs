@@ -19,7 +19,7 @@ use std::sync::{Arc, LazyLock, Mutex};
 use std::time::{Duration, Instant};
 
 use cpal::traits::{DeviceTrait, HostTrait, StreamTrait};
-use eframe::egui::{self, RichText};
+use eframe::egui;
 
 use crate::audio::{command, curl, downloading, find_program, untar};
 use crate::i18n::{tr, trf};
@@ -81,6 +81,8 @@ fn whisper_code(lang: &str) -> Option<&'static str> {
         "vi" => "vi",
         "zh" => "zh",
         "la" => "la",
+        "ru" => "ru",
+        "ar" => "ar",
         _ => return None,
     })
 }
@@ -395,6 +397,8 @@ const NUMBERS: &[(&str, [&str; 21])] = &[
     ("nl", ["nul", "een|één", "twee", "drie", "vier", "vijf", "zes", "zeven", "acht", "negen", "tien", "elf", "twaalf", "dertien", "veertien", "vijftien", "zestien", "zeventien", "achttien", "negentien", "twintig"]),
     ("vi", ["không", "một", "hai", "ba", "bốn|tư", "năm", "sáu", "bảy", "tám", "chín", "mười", "mười một", "mười hai", "mười ba", "mười bốn", "mười lăm", "mười sáu", "mười bảy", "mười tám", "mười chín", "hai mươi"]),
     ("la", ["nihil", "unus|una|unum", "duo|duae", "tres|tria", "quattuor", "quinque", "sex", "septem", "octo", "novem", "decem", "undecim", "duodecim", "tredecim", "quattuordecim", "quindecim", "sedecim", "septendecim", "duodeviginti", "undeviginti", "viginti"]),
+    ("ru", ["ноль", "один|одна|одно", "два|две", "три", "четыре", "пять", "шесть", "семь", "восемь", "девять", "десять", "одиннадцать", "двенадцать", "тринадцать", "четырнадцать", "пятнадцать", "шестнадцать", "семнадцать", "восемнадцать", "девятнадцать", "двадцать"]),
+    ("ar", ["صفر", "واحد|واحدة", "اثنان|اثنين|اثنتان", "ثلاثة|ثلاث", "أربعة|أربع", "خمسة|خمس", "ستة|ست", "سبعة|سبع", "ثمانية|ثماني", "تسعة|تسع", "عشرة|عشر", "أحد عشر|إحدى عشرة", "اثنا عشر|اثنتا عشرة", "ثلاثة عشر", "أربعة عشر", "خمسة عشر", "ستة عشر", "سبعة عشر", "ثمانية عشر", "تسعة عشر", "عشرون|عشرين"]),
 ];
 
 /// 0 to 99 in Chinese characters ("两" too for 2).
@@ -586,7 +590,7 @@ pub fn offer(ui: &mut egui::Ui, lang: &str) {
             prepare(ui.ctx());
         }
         if !s.is_empty() && s != tr("Ready") {
-            ui.label(RichText::new(s).color(BAD()));
+            ui.label(crate::script::rich(s).color(BAD()));
         }
     });
 }
@@ -637,7 +641,7 @@ pub fn check_button(ui: &mut egui::Ui, lang: &str, expected: &str) -> Option<Att
                 Ok(a) => {
                     ui.spacing_mut().item_spacing.x = if lang == "zh" { 0.0 } else { 5.0 };
                     for (w, ok) in &a.words {
-                        let t = RichText::new(w).size(16.0);
+                        let t = crate::script::rich(w).size(16.0);
                         ui.label(if *ok { t.color(GOOD()) } else { t.color(BAD()).underline() });
                     }
                     ui.spacing_mut().item_spacing.x = 8.0;
@@ -650,7 +654,7 @@ pub fn check_button(ui: &mut egui::Ui, lang: &str, expected: &str) -> Option<Att
                     }
                 }
                 Err(e) => {
-                    ui.label(RichText::new(e).color(BAD()));
+                    ui.label(crate::script::rich(e).color(BAD()));
                 }
             }
             if ui.add_enabled(!busy(), theme::ghost(tr("Try again"))).clicked() {
@@ -828,7 +832,7 @@ mod tests {
 
     #[test]
     fn every_course_language_is_known() {
-        for code in ["it", "en", "es", "pt", "nl", "de", "fr", "vi", "zh", "la"] {
+        for code in ["it", "en", "es", "pt", "nl", "de", "fr", "vi", "zh", "la", "ru", "ar"] {
             assert!(supported(code), "{code}");
             assert!(crate::model::lang(code).is_some(), "{code} is not a course language");
         }

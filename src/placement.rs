@@ -7,7 +7,7 @@
 use std::collections::HashSet;
 use std::time::{SystemTime, UNIX_EPOCH};
 
-use eframe::egui::{self, RichText};
+use eframe::egui;
 
 use crate::app::{App, Screen};
 use crate::audio::Player;
@@ -788,7 +788,7 @@ impl App {
             if let Some((ask, text)) = heard {
                 ui.label(medium(ask).size(17.0));
                 if !Player::available() {
-                    ui.label(RichText::new(tr("No player found: install mpv to hear audio")).color(BAD()));
+                    ui.label(crate::script::rich(tr("No player found: install mpv to hear audio")).color(BAD()));
                 } else if !self.voices.ready(&lang) {
                     ui.label(muted(tr("The listening questions need the voice of this language.")).size(14.5));
                     self.get_voice(ui, &lang);
@@ -814,13 +814,13 @@ impl App {
                 Kind::Choice { text, options, answer } => {
                     if q.skill != Skill::Listening {
                         ui.label(medium(tr("What does it mean?")).size(17.0));
-                        ui.label(RichText::new(text).size(22.0));
+                        ui.label(crate::script::rich(text).size(22.0));
                     }
                     if !no_sound {
                         ui.add_space(8.0);
                         for (i, o) in options.iter().enumerate() {
                             let on = st.choice == Some(i);
-                            let b = egui::Button::new(RichText::new(o).size(16.0).color(INK()))
+                            let b = egui::Button::new(crate::script::rich(o).size(16.0).color(INK()))
                                 .wrap()
                                 .corner_radius(4)
                                 .min_size(egui::vec2(ui.available_width(), 44.0));
@@ -864,7 +864,7 @@ impl App {
                         let mut b = 0;
                         for (text, blank) in item.parts() {
                             if !blank {
-                                ui.label(RichText::new(text).size(19.0));
+                                ui.label(crate::script::rich(text).size(19.0));
                                 continue;
                             }
                             // As in exercise 2: one dot for each missing letter.
@@ -886,7 +886,7 @@ impl App {
                 }
                 Kind::Say(item) => {
                     ui.label(medium(tr("Say the sentence aloud.")).size(17.0));
-                    ui.label(RichText::new(item.plain()).size(22.0));
+                    ui.label(crate::script::rich(item.plain()).size(22.0));
                     ui.label(muted(clean(item.tr(&base))).size(15.0));
                     ui.add_space(6.0);
                     // The Record button draws the heard words itself.

@@ -6,7 +6,7 @@ use std::collections::HashSet;
 use std::path::PathBuf;
 use std::time::{Duration, Instant};
 
-use eframe::egui::{self, Color32, RichText};
+use eframe::egui::{self, Color32};
 
 use crate::app::{App, Screen};
 use crate::i18n::{in_sentence, plural, tr, trf};
@@ -769,7 +769,7 @@ impl App {
                     self.voices.download(lang, ui.ctx().clone());
                 }
                 if !status.is_empty() {
-                    ui.label(RichText::new(&status).color(BAD()));
+                    ui.label(crate::script::rich(&status).color(BAD()));
                 }
             }
         });
@@ -784,7 +784,7 @@ impl App {
             return;
         }
         if !item.pron.is_empty() {
-            ui.label(RichText::new(&item.pron).size(14.0).italics().color(ACCENT()));
+            ui.label(crate::script::rich(&item.pron).size(14.0).italics().color(ACCENT()));
         }
         if let Some(f) = item.figured(&self.base()) {
             match theme::tone_rows(ui, &item.text, f, 14.0, FIGURED()) {
@@ -828,7 +828,7 @@ impl App {
                         let size = if big { 21.0 } else { 19.0 };
                         let target = |ui: &mut egui::Ui| {
                             ui.horizontal_wrapped(|ui| {
-                                ui.label(RichText::new(item.plain()).size(size));
+                                ui.label(crate::script::rich(item.plain()).size(size));
                                 if !item.refs.is_empty() {
                                     let refs: Vec<String> = item.refs.iter().map(u32::to_string).collect();
                                     ui.label(muted(format!("({})", refs.join(", "))).size(13.0))
@@ -844,7 +844,7 @@ impl App {
                                 target(&mut cols[0]);
                                 // Columns are justified; a plain top-down layout keeps the words' spacing.
                                 cols[1].with_layout(egui::Layout::top_down(egui::Align::LEFT), |ui| {
-                                    ui.label(RichText::new(item.tr(&base)).size(size - 2.0));
+                                    ui.label(crate::script::rich(item.tr(&base)).size(size - 2.0));
                                 });
                             });
                             return;
@@ -857,7 +857,7 @@ impl App {
                             ui.label(if show_target {
                                 muted(tr).size(15.0)
                             } else {
-                                RichText::new(tr).size(size)
+                                crate::script::rich(tr).size(size)
                             });
                         }
                     });
@@ -1155,7 +1155,7 @@ impl App {
                     Step::Previous => {
                         let prev = previous_dialogues(&course, li);
                         if prev.is_empty() {
-                            ui.label(RichText::new(tr("This is the first lesson: nothing to review yet. Just listen to today's dialogue once more if you like.")).size(16.0));
+                            ui.label(crate::script::rich(tr("This is the first lesson: nothing to review yet. Just listen to today's dialogue once more if you like.")).size(16.0));
                             self.listen_panel(ui, "dlg", &lang, &lesson.dialogue, rec);
                         }
                         for j in prev {
@@ -1304,7 +1304,7 @@ impl App {
                             theme::number(ui, i + 1, on);
                             ui.vertical(|ui| {
                                 ui.spacing_mut().item_spacing.y = 1.0;
-                                ui.add(egui::Label::new(RichText::new(it.plain()).size(16.0)).wrap());
+                                ui.add(egui::Label::new(crate::script::rich(it.plain()).size(16.0)).wrap());
                                 ui.add(egui::Label::new(muted(it.tr(&base)).size(13.0)).wrap());
                             });
                         });
@@ -1340,10 +1340,10 @@ impl App {
                         }
                         ui.vertical(|ui| {
                             ui.spacing_mut().item_spacing.y = 4.0;
-                            ui.label(RichText::new(it.plain()).size(19.0));
+                            ui.label(crate::script::rich(it.plain()).size(19.0));
                             self.pron_lines(ui, it);
                             if shown.contains(&i) {
-                                ui.label(RichText::new(format!("→ {}", it.tr(&base))).color(GOOD()).size(16.0));
+                                ui.label(crate::script::rich(format!("→ {}", it.tr(&base))).color(GOOD()).size(16.0));
                             } else if ui.add(theme::secondary(tr("Check my translation"))).clicked() {
                                 shown.insert(i);
                             }
@@ -1386,7 +1386,7 @@ impl App {
                                 let mut k = 0;
                                 for (text, blank) in it.parts() {
                                     if !blank {
-                                        ui.label(RichText::new(text).size(19.0));
+                                        ui.label(crate::script::rich(text).size(19.0));
                                         continue;
                                     }
                                     let answer = &mut s.answers[i][k];
@@ -1418,7 +1418,7 @@ impl App {
                                     if can_play && theme::icon_ghost(ui, theme::Icon::Play, tr("Listen")).clicked() {
                                         play = Some(i);
                                     }
-                                    ui.label(RichText::new(it.plain()).color(ACCENT()));
+                                    ui.label(crate::script::rich(it.plain()).color(ACCENT()));
                                 });
                                 self.pron_lines(ui, it);
                             }
@@ -1604,7 +1604,7 @@ impl App {
             });
             ui.add_space(14.0);
             ui.vertical_centered(|ui| {
-                ui.label(RichText::new(item.tr(&base)).size(24.0));
+                ui.label(crate::script::rich(item.tr(&base)).size(24.0));
                 ui.add_space(16.0);
                 if !self.review.shown {
                     if ui.add(theme::big_primary(tr("Said it aloud — show me"))).clicked() || ui.input(|i| i.key_pressed(egui::Key::Space)) {
@@ -1760,7 +1760,7 @@ impl App {
         if done.is_empty() {
             theme::card().show(ui, |ui| {
                 ui.set_width(ui.available_width());
-                ui.label(RichText::new(tr("Finish a lesson first: it will be ready here for active practice.")).size(16.0));
+                ui.label(crate::script::rich(tr("Finish a lesson first: it will be ready here for active practice.")).size(16.0));
             });
             return;
         }
@@ -1823,7 +1823,7 @@ fn pronunciation_check(ui: &mut egui::Ui, lang: &str, dialogue: &[Item]) {
         }
         for (i, item) in dialogue.iter().enumerate() {
             ui.add_space(6.0);
-            ui.label(RichText::new(format!("{}. {}", i + 1, item.plain())).size(17.0));
+            ui.label(crate::script::rich(format!("{}. {}", i + 1, item.plain())).size(17.0));
             let _ = crate::speech::check_button(ui, lang, &item.plain());
         }
     });

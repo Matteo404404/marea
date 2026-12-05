@@ -203,6 +203,10 @@ pub fn field(
             *text = new + &tail;
         }
     }
+    // The field draws Arabic letters apart, left to right: show it joined.
+    if lang == "ar" && !text.trim().is_empty() {
+        ui.label(crate::script::rich(text.as_str()).size(20.0));
+    }
     // The letters go to the field used last, or to the first one on screen.
     if out.response.has_focus() || ctx.data(|d| d.get_temp::<egui::Id>(last_id())).is_none() {
         ctx.data_mut(|d| d.insert_temp(last_id(), id));
@@ -223,7 +227,7 @@ fn type_key(ctx: &egui::Context, key: String) {
 fn key(ui: &mut egui::Ui, label: &str, width: f32, on: bool) -> egui::Response {
     let fill = if on { crate::theme::ACCENT_SOFT() } else { crate::theme::CARD() };
     ui.add(
-        egui::Button::new(egui::RichText::new(label).size(17.0).color(crate::theme::INK()))
+        egui::Button::new(crate::script::rich(label).size(17.0).color(crate::theme::INK()))
             .fill(fill)
             .stroke(egui::Stroke::new(1.0, crate::theme::line_track()))
             .corner_radius(6)

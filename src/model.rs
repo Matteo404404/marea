@@ -387,7 +387,7 @@ pub const LANGS: &[LangInfo] = &[
         native: "Deutsch",
         color: Color32::from_rgb(58, 58, 68),
         voice: ("de/de_DE/thorsten/medium/de_DE-thorsten-medium", None),
-        other: None,
+        other: Some(("de/de_DE/kerstin/low/de_DE-kerstin-low", None, 'f')),
     },
     LangInfo {
         code: "nl",
@@ -440,6 +440,26 @@ pub const LANGS: &[LangInfo] = &[
         other: None,
     },
     LangInfo {
+        code: "ru",
+        english: "Russian",
+        italian: "Russo",
+        spanish: "Ruso",
+        native: "Русский",
+        color: Color32::from_rgb(70, 96, 140),
+        voice: ("ru/ru_RU/irina/medium/ru_RU-irina-medium", None),
+        other: Some(("ru/ru_RU/dmitri/medium/ru_RU-dmitri-medium", None, 'm')),
+    },
+    LangInfo {
+        code: "ar",
+        english: "Arabic",
+        italian: "Arabo",
+        spanish: "Árabe",
+        native: "العربية",
+        color: Color32::from_rgb(0, 122, 94),
+        voice: ("ar/ar_JO/kareem/medium/ar_JO-kareem-medium", None),
+        other: None,
+    },
+    LangInfo {
         code: "it",
         english: "Italian",
         italian: "Italiano",
@@ -447,7 +467,8 @@ pub const LANGS: &[LangInfo] = &[
         native: "Italiano",
         color: Color32::from_rgb(32, 128, 72),
         voice: ("it/it_IT/paola/medium/it_IT-paola-medium", None),
-        other: None,
+        // The only man's voice in Italian, of lower quality than Paola.
+        other: Some(("it/it_IT/riccardo/x_low/it_IT-riccardo-x_low", None, 'm')),
     },
     LangInfo {
         code: "en",

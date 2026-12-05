@@ -5,7 +5,7 @@
 
 use std::collections::{HashMap, HashSet};
 
-use eframe::egui::{self, RichText};
+use eframe::egui;
 
 use crate::app::App;
 use crate::i18n::{in_sentence, tr, trf};
@@ -187,7 +187,7 @@ pub fn show_comparison(ui: &mut egui::Ui, c: &Comparison) {
             Verdict::Wrong => ui.label(medium(tr("Compare:")).color(BAD())),
         };
         for (w, mark) in &c.words {
-            let t = RichText::new(w).size(16.0);
+            let t = crate::script::rich(w).size(16.0);
             ui.label(match mark {
                 Word::Right => t.color(GOOD()),
                 Word::Accent => t.color(WARN()).underline(),
@@ -197,7 +197,7 @@ pub fn show_comparison(ui: &mut egui::Ui, c: &Comparison) {
         if !c.extra.is_empty() {
             ui.label(muted(tr("· you added:")));
             for w in &c.extra {
-                ui.label(RichText::new(w).color(BAD()).strikethrough());
+                ui.label(crate::script::rich(w).color(BAD()).strikethrough());
             }
         }
     })
@@ -364,7 +364,7 @@ impl App {
                             theme::number(ui, i + 1, cur == Some(i));
                             ui.vertical(|ui| {
                                 ui.spacing_mut().item_spacing.y = 5.0;
-                                ui.label(RichText::new(it.tr(&base)).size(18.0));
+                                ui.label(crate::script::rich(it.tr(&base)).size(18.0));
                                 let typed = p.typed.entry(k).or_default();
                                 if !p.shown.contains(&k) {
                                     ui.horizontal(|ui| {
@@ -423,7 +423,7 @@ impl App {
             ui.set_width(ui.available_width());
             ui.label(caps(tr("In your language")));
             let text: Vec<&str> = items.iter().map(|i| i.tr(&base)).collect();
-            ui.label(RichText::new(text.join(" ")).size(16.5));
+            ui.label(crate::script::rich(text.join(" ")).size(16.5));
         });
         ui.label(muted(trf(
             "Recreate it in {0}: the same meaning, tone, register and effect — not word for word. Say it aloud, or write it here.",
@@ -441,7 +441,7 @@ impl App {
             ui.set_width(ui.available_width());
             ui.label(caps(tr("The original")));
             let text: Vec<String> = items.iter().map(|i| i.plain()).collect();
-            ui.label(RichText::new(text.join(" ")).size(16.5).color(ACCENT()));
+            ui.label(crate::script::rich(text.join(" ")).size(16.5).color(ACCENT()));
             ui.add_space(6.0);
             ui.label(caps(tr("Check your version")));
             let rubric: Vec<String> = mastery_rubric().iter().map(|s| s.to_string()).collect();
@@ -459,7 +459,7 @@ impl App {
             theme::card().show(ui, |ui| {
                 ui.set_width(ui.available_width());
                 ui.label(caps(&trf("Task {0}", &[&(i + 1)])));
-                ui.label(RichText::new(it.task_in(&base)).size(17.0));
+                ui.label(crate::script::rich(it.task_in(&base)).size(17.0));
                 crate::keyboard::bar(ui, lang);
                 answer_box(ui, lang, p.typed.entry(i).or_default(), tr("Your answer — or say it aloud"), 5, i);
                 if !p.shown.contains(&i) {
@@ -476,7 +476,7 @@ impl App {
                             play = Some(i);
                         }
                     });
-                    ui.label(RichText::new(&it.text).size(16.0).color(ACCENT()));
+                    ui.label(crate::script::rich(&it.text).size(16.0).color(ACCENT()));
                     if !it.tr(&base).is_empty() {
                         egui::CollapsingHeader::new(muted(tr("In your language")))
                             .id_salt(("task-tr", i))

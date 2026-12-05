@@ -25,7 +25,10 @@ literal word-for-word rendering in brackets where the language says it
 differently, and exercises built from new sentences rather than the
 dialogue's own. The built-in courses are original lessons written for this app
 (English, Spanish, French, German, Dutch, Portuguese from Portugal, Mandarin
-with pinyin, Latin with vowel lengths, and Vietnamese). They are being written
+with pinyin, Latin with vowel lengths, and Vietnamese). Russian and Arabic are
+ready in the app for your own courses and future ones (names, voices, speech
+recognition, keyboard; Arabic words shown right to left), with no built-in
+lessons yet. They are being written
 one pair of languages at a time: English for Italian speakers first
 (Foundation is complete: 100 lessons with translations and notes in Italian,
 an introduction, and an appendix with the grammar, a grammar index, the words
@@ -320,9 +323,11 @@ time, Home offers the last dialogue to listen to and repeat.
   build, made by `packaging/build-piper.sh`, because upstream's Apple silicon
   download is an Intel program that needs Rosetta) and one voice per language (about 60 MB). Latin
   is read by the Italian voice with Latin pronunciation rules. French,
-  Spanish and English dialogues are spoken by two voices, a woman's and a
-  man's, as each lesson's `voices:` line says (fr: siwis and tom; es: davefx
-  and sharvard's female speaker; en: cori and alan); the second voice (about
+  Spanish, English, German, Italian and Russian dialogues are spoken by two
+  voices, a woman's and a man's, as each lesson's `voices:` line says (fr:
+  siwis and tom; es: davefx and sharvard's female speaker; en: cori and alan;
+  de: thorsten and kerstin; it: paola and riccardo, a lower-quality voice, the
+  only Italian man's; ru: irina and dmitri; Arabic has one, kareem); the second voice (about
   65 MB) comes with the first, and where the first is already there the app
   fetches it once in the background. In the
   listening steps the voice speaks every sentence once (cached), joins them

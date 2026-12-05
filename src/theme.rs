@@ -197,7 +197,7 @@ pub fn sign_family() -> FontFamily {
 }
 
 pub fn display(text: impl Into<String>) -> RichText {
-    RichText::new(text.into()).family(display_family())
+    crate::script::rich(text.into()).family(display_family())
 }
 
 pub fn setup(ctx: &egui::Context) {
@@ -333,15 +333,15 @@ fn shadow(blur: u8, alpha: u8) -> Shadow {
 // ------------------------------------------------------------------ text
 
 pub fn bold(text: impl Into<String>) -> RichText {
-    RichText::new(text.into()).family(bold_family())
+    crate::script::rich(text.into()).family(bold_family())
 }
 
 pub fn medium(text: impl Into<String>) -> RichText {
-    RichText::new(text.into()).family(medium_family())
+    crate::script::rich(text.into()).family(medium_family())
 }
 
 pub fn muted(text: impl Into<String>) -> RichText {
-    RichText::new(text.into()).color(MUTED())
+    crate::script::rich(text.into()).color(MUTED())
 }
 
 /// A small label above a group or a value, in sentence case.
@@ -406,7 +406,7 @@ pub fn badge(ui: &mut Ui, text: &str, _color: Color32) {
         .fill(INK())
         .corner_radius(3)
         .inner_margin(Margin::symmetric(6, 1))
-        .show(ui, |ui| ui.label(RichText::new(text).family(sign_family()).color(BG()).size(12.5)));
+        .show(ui, |ui| ui.label(crate::script::rich(text).family(sign_family()).color(BG()).size(12.5)));
 }
 
 /// A rounded label: `fg` text on `bg`.
@@ -507,7 +507,7 @@ pub fn on_line(text: impl Into<String>, fg: Color32) -> Btn {
 /// surface under the pointer (painted beneath it, so the text stays sharp).
 pub fn text_link(ui: &mut Ui, text: impl Into<String>, size: f32) -> Response {
     let under = ui.painter().add(egui::Shape::Noop);
-    let r = ui.add(egui::Label::new(RichText::new(text.into()).size(size).color(MUTED()).underline()).sense(Sense::click()));
+    let r = ui.add(egui::Label::new(crate::script::rich(text.into()).size(size).color(MUTED()).underline()).sense(Sense::click()));
     if r.hovered() || r.has_focus() {
         ui.painter().set(under, egui::Shape::rect_filled(r.rect.expand2(vec2(4.0, 2.0)), 4, HOVER()));
     }
@@ -516,7 +516,7 @@ pub fn text_link(ui: &mut Ui, text: impl Into<String>, size: f32) -> Response {
 
 /// A borderless button for quiet actions; its surface shows on hover.
 pub fn ghost(text: impl Into<String>) -> Btn {
-    let button = egui::Button::new(RichText::new(text.into()).color(MUTED())).frame_when_inactive(false).corner_radius(4);
+    let button = egui::Button::new(crate::script::rich(text.into()).color(MUTED())).frame_when_inactive(false).corner_radius(4);
     Btn { button, kind: Kind::Ghost }
 }
 
@@ -1045,7 +1045,7 @@ pub fn tone_rows(ui: &mut Ui, target: &str, figured: &str, size: f32, color: Col
                 ui.spacing_mut().item_spacing.y = 0.0;
                 for row_low in [false, true] {
                     let c = if row_low == low { color } else { Color32::TRANSPARENT };
-                    ui.label(RichText::new(*tok).size(size).color(c));
+                    ui.label(crate::script::rich(*tok).size(size).color(c));
                 }
             });
         }
@@ -1061,7 +1061,7 @@ fn note_label(ui: &mut Ui, text: &str, header: bool) {
         job.wrap.max_width = ui.available_width();
         ui.add(egui::Label::new(job).wrap());
     } else {
-        let t = RichText::new(text);
+        let t = crate::script::rich(text);
         ui.add(egui::Label::new(if header { t.family(bold_family()) } else { t }).wrap());
     }
 }

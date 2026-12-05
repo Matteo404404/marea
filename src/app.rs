@@ -3,7 +3,7 @@ use std::path::PathBuf;
 use std::time::{Duration, Instant};
 
 use chrono::{Datelike, Duration as Days};
-use eframe::egui::{self, Color32, RichText};
+use eframe::egui::{self, Color32};
 
 use crate::audio::{Player, Voices, scan_audio_dir};
 use crate::editor::EditorState;
@@ -774,11 +774,11 @@ impl App {
                     Some(li) => {
                         let l = &c.lessons[li];
                         ui.label(theme::display(&l.title).size(52.0).color(INK()));
-                        ui.label(RichText::new(l.title_in(&base)).size(19.0).color(light));
+                        ui.label(crate::script::rich(l.title_in(&base)).size(19.0).color(light));
                         ui.add_space(12.0);
                         if studied_today {
                             ui.label(
-                                RichText::new(tr(
+                                crate::script::rich(tr(
                                     "You did today's lesson. One lesson a day is the rhythm of the method: the next one will be easier tomorrow.",
                                 ))
                                 .size(14.0)
@@ -787,7 +787,7 @@ impl App {
                         }
                         if self.saved.progress(&c.lesson_key(l.number)).is_some_and(|p| p.again) {
                             ui.label(
-                                RichText::new(tr("You chose to go over this lesson again. Repeating is part of the method."))
+                                crate::script::rich(tr("You chose to go over this lesson again. Repeating is part of the method."))
                                     .size(14.0)
                                     .color(light),
                             );
@@ -800,12 +800,12 @@ impl App {
                             // Each part of today is a station: hollow to do, ticked when done.
                             let step = |ui: &mut egui::Ui, done: bool, text: String| {
                                 let (icon, color) = if done { (theme::Icon::Check, light) } else { (theme::Icon::Station, INK()) };
-                                theme::icon_label(ui, icon, RichText::new(text), 14.0, color);
+                                theme::icon_label(ui, icon, crate::script::rich(text), 14.0, color);
                             };
                             ui.label(medium(tr("Today")).size(14.0).color(INK()));
                             step(ui, studied_today, trf("new lesson {0}", &[&l.number]));
                             let minutes = (self.saved.days.get(&day_key(today())).map_or(0.0, |d| d.seconds) / 60.0).floor() as u32;
-                            ui.label(RichText::new(format!("· {}", trf("{0} / {1} min", &[&minutes, &self.saved.daily_goal_min.max(1)]))).size(14.0).color(light));
+                            ui.label(crate::script::rich(format!("· {}", trf("{0} / {1} min", &[&minutes, &self.saved.daily_goal_min.max(1)]))).size(14.0).color(light));
                             match self.wave2_for(ci, li) {
                                 Some((wc, w)) if wc == ci => {
                                     step(ui, false, trf("active wave: lesson {0}", &[&c.lessons[w].number]))
@@ -818,16 +818,16 @@ impl App {
                                 None if l.number < self.saved.wave2_gap + 1 => {
                                     let carried = self.wave2_left(ci) > self.wave2_open(ci).len();
                                     let hint = if carried {
-                                        theme::icon_label(ui, theme::Icon::Check, RichText::new(tr("today's active wave done")), 14.0, light)
+                                        theme::icon_label(ui, theme::Icon::Check, crate::script::rich(tr("today's active wave done")), 14.0, light)
                                     } else {
-                                        ui.label(RichText::new(trf("· active wave from lesson {0}", &[&(self.saved.wave2_gap + 1)])).size(14.0).color(light))
+                                        ui.label(crate::script::rich(trf("· active wave from lesson {0}", &[&(self.saved.wave2_gap + 1)])).size(14.0).color(light))
                                     };
                                     hint.on_hover_text(tr("The active wave: from that lesson on, each day you also go back to an earlier lesson and rebuild its text from your language. Review shows it."));
                                 }
                                 None => {}
                             }
                             if due > 0 {
-                                theme::icon_label(ui, theme::Icon::Station, RichText::new(plural(due, "review {0} sentence", "review {0} sentences")), 14.0, gold);
+                                theme::icon_label(ui, theme::Icon::Station, crate::script::rich(plural(due, "review {0} sentence", "review {0} sentences")), 14.0, gold);
                             }
                         });
                         ui.add_space(8.0);
@@ -896,7 +896,7 @@ impl App {
                         if self.needs_intro(ci) && !self.offer_placement(ci) {
                             ui.add_space(6.0);
                             ui.label(
-                                RichText::new(tr("New here? The introduction comes first, as in the book: ten minutes on how the course works."))
+                                crate::script::rich(tr("New here? The introduction comes first, as in the book: ten minutes on how the course works."))
                                     .size(14.0)
                                     .color(light),
                             );
@@ -937,7 +937,7 @@ impl App {
                     None if self.unwritten(ci) => {
                         ui.label(theme::display(tr("Next lessons on the way")).size(30.0).color(INK()));
                         ui.label(
-                            RichText::new(tr(
+                            crate::script::rich(tr(
                                 "You have done every lesson written so far; the rest of this course is still being written. Meanwhile, review, or choose another course in Courses.",
                             ))
                             .color(light),
@@ -967,7 +967,7 @@ impl App {
                             let wl = &self.courses[wc].lessons[w];
                             ui.label(theme::display(tr("Every lesson read")).size(30.0).color(INK()));
                             ui.label(
-                                RichText::new(format!(
+                                crate::script::rich(format!(
                                     "{} {then}",
                                     trf(
                                         "The active wave goes on: {0} still to rebuild, one a day, as the method asks.",
@@ -990,7 +990,7 @@ impl App {
                         } else if left > 0 {
                             ui.label(theme::display(tr("Today's active wave is done")).size(30.0).color(INK()));
                             ui.label(
-                                RichText::new(format!(
+                                crate::script::rich(format!(
                                     "{} {then}",
                                     trf(
                                         "{0} still to rebuild: the next one comes back tomorrow.",
@@ -1003,7 +1003,7 @@ impl App {
                         } else {
                             ui.label(theme::display(tr("Course complete")).size(30.0).color(INK()));
                             ui.label(
-                                RichText::new(match next_stage {
+                                crate::script::rich(match next_stage {
                                     Some(si) => trf(
                                         "You finished every lesson of this course, and its active wave too. {0} is next.",
                                         &[&self.stage_name(si)],
@@ -1502,7 +1502,7 @@ impl App {
                 }
                 if !c.lessons.is_empty() && !c.speaks(&base) {
                     let names: Vec<String> = c.bases().iter().map(|b| in_sentence(&lang_name(b, &base))).collect();
-                    ui.label(RichText::new(trf("for now in {0}", &[&names.join(", ")])).color(WARN()).size(12.5));
+                    ui.label(crate::script::rich(trf("for now in {0}", &[&names.join(", ")])).color(WARN()).size(12.5));
                 }
                 ui.add_space(6.0);
                 if c.lessons.is_empty() {
@@ -1977,7 +1977,7 @@ impl App {
                     theme::pill(ui, tr("System player"), GOOD(), GOOD_SOFT());
                     ui.label(muted(tr("mpv adds pause and rewind, and plays your own MP3 recordings")).size(13.0));
                 } else {
-                    ui.label(RichText::new(tr("No player found: install mpv to hear audio")).color(BAD()));
+                    ui.label(crate::script::rich(tr("No player found: install mpv to hear audio")).color(BAD()));
                 }
             });
         });
@@ -2008,7 +2008,7 @@ impl App {
                             self.voices.download(l.code, ui.ctx().clone());
                         }
                         if !status.is_empty() {
-                            ui.label(RichText::new(&status).color(BAD()));
+                            ui.label(crate::script::rich(&status).color(BAD()));
                         }
                     }
                 });
@@ -2028,7 +2028,7 @@ impl App {
                 open_path(&dir);
             }
             for p in &self.problems {
-                ui.label(RichText::new(format!("{p}")).color(BAD()));
+                ui.label(crate::script::rich(format!("{p}")).color(BAD()));
             }
         });
 
@@ -2100,7 +2100,7 @@ impl App {
         let base = self.base();
         let mut open = self.key_open;
         // A sign-sized title: the page's own heading follows inside.
-        let title = RichText::new(trf("How to read the pronunciation · {0}", &[&lang_name(&lang, &base)]))
+        let title = crate::script::rich(trf("How to read the pronunciation · {0}", &[&lang_name(&lang, &base)]))
             .family(theme::sign_family())
             .size(17.0);
         egui::Window::new(title)
@@ -2176,7 +2176,7 @@ impl App {
                     }
                 }
                 State::Failed(e) => {
-                    ui.label(RichText::new(e).color(BAD()));
+                    ui.label(crate::script::rich(e).color(BAD()));
                     if ui.add(theme::secondary(tr("Download page"))).clicked() {
                         ui.ctx().open_url(egui::OpenUrl::new_tab(format!("https://github.com/{}/releases/latest", crate::update::REPO)));
                     }
@@ -2290,7 +2290,7 @@ impl eframe::App for App {
                             .show(ui, |ui| {
                                 ui.set_max_width(560.0);
                                 // The inverse of the page: ground-coloured text on ink, readable in both themes.
-                                ui.label(RichText::new(msg).color(theme::BG()));
+                                ui.label(crate::script::rich(msg).color(theme::BG()));
                             });
                     });
                 ctx.request_repaint_after(Duration::from_millis(500));

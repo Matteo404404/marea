@@ -10,6 +10,7 @@ mod i18n;
 mod keyboard;
 mod model;
 mod placement;
+mod script;
 mod practice;
 mod session;
 mod speech;

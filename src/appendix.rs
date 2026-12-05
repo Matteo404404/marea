@@ -28,7 +28,7 @@
 //! look forward to | non vedere l'ora di | 59
 //! ```
 
-use eframe::egui::{self, RichText};
+use eframe::egui;
 
 use crate::app::App;
 use crate::i18n::{tr, trf};
@@ -266,7 +266,7 @@ impl App {
                         });
                     }
                     None => {
-                        ui.label(RichText::new(tr(
+                        ui.label(crate::script::rich(tr(
                             "Not written yet for this course. As in the books, the introduction and the appendix come with the finished course: a grammar summary, an index of grammar topics, a word list in both directions and the expressions, each with its lessons.",
                         )).size(16.0));
                     }
@@ -294,7 +294,7 @@ impl App {
         let Some(a) = a else {
             theme::card().show(ui, |ui| {
                 ui.set_width(ui.available_width());
-                ui.label(RichText::new(tr("Not written yet for this course: the indexes come with the finished course.")).size(16.0));
+                ui.label(crate::script::rich(tr("Not written yet for this course: the indexes come with the finished course.")).size(16.0));
             });
             return;
         };
@@ -306,7 +306,7 @@ impl App {
         if empty {
             theme::card().show(ui, |ui| {
                 ui.set_width(ui.available_width());
-                ui.label(RichText::new(tr("Not written yet for this course: the indexes come with the finished course.")).size(16.0));
+                ui.label(crate::script::rich(tr("Not written yet for this course: the indexes come with the finished course.")).size(16.0));
             });
             return;
         }
@@ -405,7 +405,7 @@ impl App {
                             if mid > 0.0 {
                                 ui.allocate_ui(egui::vec2(mid, 0.0), |ui| {
                                     ui.set_width(mid);
-                                    ui.add(egui::Label::new(RichText::new(r).size(15.5)).wrap());
+                                    ui.add(egui::Label::new(crate::script::rich(r).size(15.5)).wrap());
                                 });
                             }
                             ui.allocate_ui(egui::vec2(right - 6.0, 0.0), |ui| {
@@ -448,7 +448,7 @@ impl App {
             ui.set_width(ui.available_width());
             ui.spacing_mut().item_spacing.y = 0.0;
             if c.lessons.is_empty() {
-                ui.label(RichText::new(tr("No lessons written yet for this course.")).size(16.0));
+                ui.label(crate::script::rich(tr("No lessons written yet for this course.")).size(16.0));
             }
             let mut level = None;
             for (li, l) in c.lessons.iter().enumerate() {
