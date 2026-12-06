@@ -112,3 +112,11 @@ its "with Ease" book.
 - Translate the verb the French has and add nothing: regarde le ciel is "looks at the sky", sans tout dire "without saying everything", craint que nous ne soyons en retard "fears we are late" (no "may"), and a passive with se stays passive ("Thank you" is said, not "You say").
 - One English word per French word through the lesson, adverts included (annonce is "advert" in every line), and an ex2 line must match the blank: au bord duquel is "beside which", never a "whose" that points to dont.
 - Check a grammar remark against the exact sentence: in n'ayons pas plus travaillé, plus follows pas and does not go round the auxiliary; vivaient says a situation lasted, not "what the hill was like".
+
+## Rules added after week 3 (lessons 15–21, 2026-12-06)
+
+- A conditional of hearsay (coûterait, aurait reçu) is "reportedly" or "apparently", never a literal "would", also inside a quoted headline; à en croire is "if X is to be believed". A headline translates the French noun it has (Ouverture de la piscine is "Opening of the ...", not "... to open").
+- One English word per French word through the lesson: port is "port" everywhere (not "harbour" in one line), bassin "pool" and étang "pond", la météo "weather report" and les prévisions "forecasts", rouler "on the road" and conduire "driving"; content is "pleased", merci "Thank you", Excusez-moi "Excuse me". Il for a union or other thing is "It", never "He".
+- Do not state an English contrast you cannot check ("English makes the time the subject, not the person": "I took an hour" exists), do not quote a French noun's source wrongly (hausse is not from augmenter), and keep inherited Spanish claims out of revision tables.
+- A note's example is a French sentence with its English, never an English-only sentence; a note talks about words of its own lesson, and "the same word as in English" needs a check (ambiance is "ambience").
+- In a revision table the English column must give the meaning of every row (the passé simple table too), and the text under the table says once where French differs from English.
