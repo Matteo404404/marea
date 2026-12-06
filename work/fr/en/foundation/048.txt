@@ -6,9 +6,11 @@ bases: es it en
 numeral: Quarante-huitième leçon
 numeral.pron.es: karaⁿtüi*syèm* lë*soⁿ*
 numeral.pron.it: karaⁿtüi*ssyèm* lë*ssoⁿ*
+numeral.pron.en: karaⁿtüee*ssyehm* lë*ssoⁿ*
 title: Ce que je veux
 title.es: Lo que quiero
 title.it: Quello che voglio
+title.en: What I want
 
 voices: f m m f m f m f m f
 
@@ -18,57 +20,80 @@ dialogue:
   pron.es: … shua*zi*
   it: Buonasera, signore. Ha già scelto?
   pron.it: … sciua*zi*
+  en: Good evening, sir. Have you chosen?
+  pron.en: … shwa*zee*
 - Pas encore. Il y a tant de choses sur la carte. Et je ne connais pas la moitié. Je prends encore un peu de temps.
   es: Todavía no. Hay tantas cosas en la carta (sobre la carta). Y no conozco la mitad. Me tomo un poco más de tiempo.
   pron.es: … taⁿ … kart … kO*nè* … mua*tye* … praⁿ … pø … taⁿ
   it: Non ancora. Ci sono tante cose nel menù (sulla carta). E non ne conosco la metà. Ci metto ancora un po'.
   pron.it: … taⁿ … kart … kO*nè* … mua*tye* … praⁿ … pø … taⁿ
+  en: Not yet. There are so many things on the menu. And I don't know half of them. I'm taking a bit more time.
+  pron.en: … taⁿ … kart … kO*neh* … mwa*tyay* … praⁿ … pø … taⁿ
 - Je ne sais pas ce que je veux. Peu importe le prix, je veux bien manger.
   es: No sé lo que quiero. No importa el precio, quiero comer bien.
   pron.es: … sè … èⁿ*pOrt* … pri … maⁿ*že*
   it: Non so cosa voglio. Non importa il prezzo, voglio mangiare bene.
   pron.it: … sè … èⁿ*pOrt* … pri … maⁿ*že*
+  en: I don't know what I want. Whatever the price, I want to eat well.
+  pron.en: … seh … ehⁿ*pOrt* … pree … maⁿ*žay*
 - Ce qui est bon ici, c'est le poisson.
   es: Lo bueno de aquí es el pescado (lo que es bueno aquí, es el pescado).
   pron.es: … pua*soⁿ*
   it: Qui la cosa buona è il pesce (ciò che è buono qui, è il pesce).
   pron.it: … pua*ssoⁿ*
+  en: What's good here is the fish.
+  pron.en: … pwa*ssoⁿ*
 - Je n'aime pas le poisson, il sent trop fort. Je préfère la viande.
   es: No me gusta el pescado, huele demasiado fuerte. Prefiero la carne.
   pron.es: … nèm … saⁿ tro … pre*fè‣r* … vyaⁿd
   it: Non mi piace il pesce, ha un odore troppo forte. Preferisco la carne.
   pron.it: … nèm … saⁿ tro … pre*fè‣r* … vyaⁿd
+  en: I don't like fish, it smells too strongly. I prefer meat.
+  pron.en: … nehm … saⁿ troh … pray*feh‣r* … vyaⁿd
 - La viande, alors ? Le bœuf est très bon, seulement il est cher.
   es: ¿Entonces, la carne? La de vaca es muy buena, solo que es cara.
   pron.es: … bœf … søl*maⁿ* … shè‣r
   it: E la carne, allora? Il manzo è molto buono, solo che è caro.
   pron.it: … bœf … søl*maⁿ* … scè‣r
+  en: Meat, then? The beef is very good, but it's expensive.
+  pron.en: … bœf … søl*maⁿ* … sheh‣r
 - Ce que je n'aime pas, c'est choisir entre l'entrée et le plat. Je veux tout manger.
   es: Lo que no me gusta es elegir entre la entrada y el plato. Quiero comer de todo.
   pron.es: … shua*zi‣r* aⁿtr(ë) laⁿ*tre* … pla …
   it: Quello che non mi piace è scegliere tra l'antipasto e il piatto principale. Voglio mangiare di tutto.
   pron.it: … sciua*zi‣r* aⁿtr(ë) laⁿ*tre* … pla …
+  en: What I don't like is choosing between the starter and the main course. I want to eat everything.
+  pron.en: … shwa*zee‣r* aⁿtr(ë) laⁿ*tray* … pla …
 - Je vous apporte le plat du jour ? Aujourd'hui, il est très bon.
   es: ¿Le traigo el plato del día? Hoy está muy rico.
   pron.es: … a*pOrt* … žu‣r ožur*düi* …
   it: Le porto il piatto del giorno? Oggi è molto buono.
   pron.it: … a*pOrt* … žu‣r ožur*düi* …
+  en: Shall I bring you the dish of the day? Today it's very good.
+  pron.en: … a*pOrt* … žoo‣r ohžoor*düee* …
 - Non. Je veux ce qu'il mange, lui.
   es: No. Quiero lo que come él.
   pron.es: … kil …
   it: No. Voglio quello che mangia lui.
   pron.it: … kil …
+  en: No. I want what he's eating.
+  pron.en: … keel …
 - Lui, monsieur, c'est le chef. Il mange toujours le plat du jour.
   es: Él, señor, es el chef. Siempre come el plato del día.
   pron.es: … shèf …
   it: Lui, signore, è lo chef. Mangia sempre il piatto del giorno.
   pron.it: … scèf …
+  en: Him, sir, he's the chef. He always eats the dish of the day.
+  pron.en: … shehf …
 
 sounds.es:
 1. Poisson se dice pua*soⁿ*: la doble s suena s, como en «sí». Poison, «veneno», se dice pua*zoⁿ*: la s entre vocales suena z, con zumbido, y cambia el sentido.
 
 sounds.it:
 1. Poisson si dice pua*ssoⁿ*: la ss è una s sorda, come in «rosso». Una s sola tra vocali suona z, come in «sbaglio»: per questo si scrive doppia. Poison, «veleno», si dice pua*zoⁿ*: la s tra vocali suona z e cambia il senso.
+
+sounds.en:
+1. Poisson is pwa*ssoⁿ*: the ss is said s, as in "sit"; a single s between two vowels is z, as in "busy", so one letter changes the word: poison, "poison", is pwa*zoⁿ*.
 
 notes.es:
 1. Vous avez choisi ?: choisir es «elegir». Avez choisi es el pasado compuesto con avoir, como en la lección 36: «¿ya ha elegido?».
@@ -79,6 +104,17 @@ notes.es:
 6. Je vous apporte le plat du jour ?: apporter es «traer» (algo a alguien), y vous es «a usted». Le plat du jour es «el plato del día».
 7. Je veux ce qu'il mange, lui: ce que con sujeto detrás es «lo que come él». Lui, con coma delante, es «él», como moi en la lección 2 (moi, c'est Pablo).
 8. Lui, monsieur, c'est le chef: en un restaurante, le chef es «el jefe de cocina», el chef; en una oficina es «el jefe», como c'est ma chef en la lección 33.
+
+notes.en:
+1. Vous avez choisi ?: choisir is "to choose". Avez choisi is the passé composé with avoir, which English says as "have you chosen?" (the present perfect), as in lesson 36 (j'ai mangé).
+2. Je ne sais pas ce que je veux: "je ne sais pas" is "I don't know", as in lesson 15. Ce que is "what" as the object of the verb: ce que je veux is "what I want", with the same order in English.
+3. Ce qui est bon ici, c'est le poisson: ce qui is "what" as the subject of the verb: ce qui est bon is "what's good". C'est le poisson puts the important word last, as English does: "What's good here is the fish". Le poisson is "fish", for the food as well as the animal. Do not read poisson as English "poison".
+4. Je n'aime pas le poisson: with aimer, French puts the article before a general noun, but English drops it: "I don't like fish". La viande, alors ?: viande is "meat", and alors is "then".
+5. Ce que je n'aime pas, c'est choisir: the thing to stress comes first: ce que je n'aime pas is "what I don't like", and c'est choisir, "is choosing", completes it. This is the same pattern as ce qui in lesson 47, and English says "What I don't like is choosing" in the same order.
+6. Je vous apporte le plat du jour ?: apporter is "to bring": vous goes before the verb, so je vous apporte is "I'll bring you". Le plat alone is the main course, after l'entrée, "the starter"; le plat du jour is "the dish of the day".
+7. Je veux ce qu'il mange, lui: ce qu'il mange is "what he's eating": ce que becomes ce qu' before il. Lui, set off by a comma, is the stressed pronoun, "him", as in "Him, sir, he's the chef"; moi, c'est Pablo (lesson 2) works the same way.
+8. Lui, monsieur, c'est le chef: le chef is "the chef", the head cook in charge of a restaurant's kitchen, and English "chef" is the word borrowed from French, with the same sense.
+9. La carte: la carte is the list of dishes, the English "menu". Le menu is a set meal at a fixed price, so the English "menu" here is la carte, not le menu.
 
 notes.it:
 1. Vous avez choisi ?: choisir è «scegliere». Avez choisi è il passato prossimo con avoir, come nella lezione 36: in italiano «ha scelto?», con avere.
@@ -94,38 +130,51 @@ ex1:
 - Je ne sais pas ce que vous voulez, madame.
   es: No sé lo que usted quiere, señora.
   it: Non so cosa vuole, signora.
+  en: I don't know what you want, madam.
 - Le poisson est bon, madame.
   es: El pescado está bueno, señora.
   it: Il pesce è buono, signora.
+  en: The fish is good, madam.
 - Je vous apporte un café, monsieur.
   es: Le traigo un café, señor.
   it: Le porto un caffè, signore.
+  en: I'll bring you a coffee, sir.
 - Ce que j'aime, c'est la viande.
   es: Lo que me gusta es la carne.
   it: Quello che mi piace è la carne.
+  en: What I like is meat.
 - Ce qui est simple, c'est bon.
   es: Lo sencillo es bueno.
   it: Ciò che è semplice è buono.
+  en: What's simple is good.
 
 ex2:
 - Ce qui est cher ici, c'est le [bœuf].
   es: Lo caro de aquí es la carne de vaca.
   it: Qui la cosa cara è il manzo.
+  en: What's expensive here is the beef.
 - Ce que je n'aime [pas], c'est le poisson.
   es: Lo que no me gusta es el pescado.
   it: Quello che non mi piace è il pesce.
+  en: What I don't like is the fish.
 - Je [veux] ce que vous mangez.
   es: Quiero lo que usted come.
   it: Voglio quello che mangia Lei.
+  en: I want what you're eating.
 - Elle a [choisi] le plat du jour.
   es: Ha elegido el plato del día.
   it: Ha scelto il piatto del giorno.
+  en: She's chosen the dish of the day.
 - [Lui], c'est mon mari.
   es: Él es mi marido.
   it: Lui è mio marito.
+  en: Him, he's my husband.
 
 culture.es:
 La brasserie viene de brasser, «elaborar cerveza»: en su origen era una cervecería con cocina. Hoy, en Francia, sirve comida a casi cualquier hora del día.
+
+culture.en:
+A brasserie takes its name from brasser, "to brew beer": it began as a beer hall with a kitchen. Today, in France, it serves food at almost any time of the day.
 
 culture.it:
 La «brasserie» viene da «brasser», «fabbricare la birra»: in origine era una birreria con cucina. Oggi, in Francia, serve pasti a quasi qualsiasi ora del giorno.

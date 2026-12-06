@@ -356,3 +356,10 @@ These were added to the Italian briefs after their weekly reviews; they hold for
 - depuis with the present is the English present perfect, usually continuous: "I've been closing on Mondays since last year", never "I have closed". Translate the verb the French has: Vous prenez quelque chose ? is "Are you having something?", not "Would you like something?".
 - A dialogue word from the false-friend table (rester) needs its note in that lesson; a false friend must be a real English word that is the same (do not invent désolé / desolate). A sound note names the letters said and silent exactly (the p and s of -temps; -ending -ment is one nasal, not two) and the figure must be from --say.
 - Cite the real lesson of the exact quoted French (papa aime les petits cadeaux, not "les cadeaux"); a si used as "yes" after a negative question gets a note when the dialogue has it; a revision note never promises ("will come by itself").
+
+## Rules added after week 7
+
+- A note that explains a French word never says it is "not" an English word it is not confused with (taper is "to type" or "to tap" as well as "to press"): say what it means in the lesson, nothing more. Do not add a false friend nobody would confuse (d'occasion / occasion).
+- Translate the French word, adding nothing: posés is "placed", not "propped"; "Celle de ma voisine" answers "My neighbour's", not "From my neighbour's"; no "so" for a French sentence that has none (il reste au lit, donc: "then", once). A whole French question stays one English question ("Has it done a lot of kilometres, and does it make a noise...?").
+- A note comments only on words the lesson uses: no détester, ceux-ci or other forms that are not in the dialogue or exercises. Never claim "English does the same" unless it is true of both words (English "the one" can stand alone); never claim "outside France" or "on British homes" for a habit you cannot check.
+- A grammar claim in a revision table must fit every example in the table (devoir + être is a guess in il doit être malade and an obligation in je dois être à Lyon); a sound note names the figure of the sound said (-ss- is ss), never "double ss".

@@ -6,9 +6,11 @@ bases: es it en
 numeral: Quarante-septième leçon
 numeral.pron.es: karaⁿtsè*tyèm* lë*soⁿ*
 numeral.pron.it: karaⁿtsè*tyèm* lë*ssoⁿ*
+numeral.pron.en: karaⁿtseh*tyehm* lë*ssoⁿ*
 title: Il vaut mieux
 title.es: Más vale
 title.it: Conviene
+title.en: It's better to
 
 voices: f m f m f m f m f m f
 
@@ -18,60 +20,84 @@ dialogue:
   pron.es: … shèr*she* … vua*tü‣r* … vo myø ash*te* … nœ‣v … dOka*zyoⁿ*
   it: Cerca un'auto, signore. Conviene (vale meglio) comprare un'auto nuova o di seconda mano?
   pron.it: … scèr*sce* … vua*tü‣r* … vo myø asc'*te* … nœ‣v … dOka*zyoⁿ*
+  en: You're looking for a car, sir. Is it better to buy a new car or a second-hand one?
+  pron.en: … shehr*shay* … vwa*tü‣r* … voh myø ash*tay* … nœ‣v … dOka*zyoⁿ*
 - Je n'ai pas beaucoup d'argent. Une neuve, ça vaut combien ?
   es: No tengo mucho dinero. ¿Uno nuevo, cuánto vale?
   pron.es: … dar*žaⁿ* … koⁿ*byèⁿ*
   it: Non ho molti soldi. Una nuova, quanto vale?
   pron.it: … dar*žaⁿ* … koⁿ*byèⁿ*
+  en: I don't have much money. How much is a new one?
+  pron.en: … dar*žaⁿ* … koⁿ*byehⁿ*
 - Celle-ci vaut vingt mille euros, elle est très propre. Vous pouvez regarder à l'intérieur, si vous voulez.
   es: Este vale veinte mil euros, y está muy limpio. Puede mirar por dentro, si quiere.
   pron.es: sèl*si* … mil ø*ro* … prOpr(ë) … pu*ve* rëgar*de* … lèⁿte*ryœ‣r* … vu*le*
   it: Questa vale ventimila euro, è molto pulita. Può guardare dentro, se vuole.
   pron.it: sèl*si* … mil ø*ro* … prOpr(ë) … pu*ve* rëgar*de* … lèⁿte*ryœ‣r* … vu*le*
+  en: This one's worth twenty thousand euros, it's very clean. You can look inside, if you like.
+  pron.en: sehl*see* … meel ø*roh* … prOpr(ë) … poo*vay* rëgar*day* … lehⁿtay*ryœ‣r* … voo*lay*
 - Elle semble en bon état. Et celle-là, d'occasion ? Je peux l'essayer, et elle vaut combien ?
   es: Parece en buen estado. ¿Y ese de allí, de segunda mano? Puedo probarlo, ¿y cuánto vale?
   pron.es: … saⁿbl(ë) … bOn‿e*ta* … lesè*ye* …
   it: Sembra in buono stato. E quella lì, di seconda mano? Posso provarla, e quanto vale?
   pron.it: … saⁿbl(ë) … bOn‿e*ta* … lessè*ye* …
+  en: It seems to be in good condition. And that one, second-hand? I can test-drive it, and how much is it?
+  pron.en: … saⁿbl(ë) … bOn‿ay*ta* … laysseh*yay* …
 - Huit mille, mais c'est un ancien modèle. Et il est encore beau.
   es: Ocho mil, pero es un modelo antiguo. Y todavía es bonito.
   pron.es: üit … aⁿ*syèⁿ* mo*dèl* … bo
   it: Ottomila, ma è un modello vecchio. Ed è ancora bello.
   pron.it: üit … aⁿ*syèⁿ* mo*dèl* … bo
+  en: Eight thousand, but it's an old model. And it's still good-looking.
+  pron.en: üeet … aⁿ*ssyehⁿ* moh*dehl* … boh
 - Elle a beaucoup de kilomètres et elle fait du bruit quand elle roule ?
   es: ¿Tiene muchos kilómetros, y hace ruido cuando circula?
   pron.es: … a … kilo*mètr*(ë) … rul
   it: Ha molti chilometri, e fa rumore quando va?
   pron.it: … a … kilo*mètr*(ë) … rul
+  en: Has it done a lot of kilometres, and does it make a noise when it drives?
+  pron.en: … a … keeloh*mehtr*(ë) … rool
 - Elle a fait deux fois le tour du monde.
   es: Ha dado dos veces la vuelta al mundo.
   pron.es: … fua … moⁿd
   it: Ha fatto due volte il giro del mondo.
   pron.it: … fua … moⁿd
+  en: It's been round the world twice.
+  pron.en: … fwa … moⁿd
 - Il vaut mieux ne pas l'acheter, donc. Je vais y réfléchir.
   es: Más vale no comprarlo, entonces. Voy a pensarlo.
   pron.es: … lash*te* … i refle*shi‣r*
   it: Conviene non comprarla, quindi. Ci penserò.
   pron.it: … lasc'*te* … i refle*sci‣r*
+  en: It's better not to buy it, then. I'm going to think about it.
+  pron.en: … lash*tay* … ee rayflay*shee‣r*
 - Ce qui est sûr, c'est qu'elle marche très bien. Ça, je l'ai vérifié moi-même.
   es: Lo que sí es seguro es que funciona muy bien. Eso lo he comprobado yo misma.
   pron.es: … sü‣r … kèl … veri*fye* …
   it: Quello che è sicuro è che funziona molto bene. Questo l'ho verificato io stessa.
   pron.it: … sü‣r … kèl … veri*fye* …
+  en: What's certain is that it works very well. I've checked that myself.
+  pron.en: … sü‣r … kehl … vayree*fyay* …
 - Et ce qui ne marche pas ?
   es: ¿Y lo que no funciona?
   it: E quello che non funziona?
+  en: And what doesn't work?
 - La radio. Elle ne joue que de l'accordéon.
   es: La radio. Solo suena (no juega sino de) el acordeón.
   pron.es: … žu … lakOrde*oⁿ*
   it: La radio. Suona solo (non suona che) la fisarmonica.
   pron.it: … žu … lakOrde*oⁿ*
+  en: The radio. It only plays the accordion.
+  pron.en: … žoo … lakOrday*oⁿ*
 
 sounds.es:
 1. Neuve se dice nœ‣v: la eu delante de v suena œ, y la -e final no suena. Neuf, «nueve», se dice nœf: sin la v.
 
 sounds.it:
 1. Neuve si dice nœ‣v: la eu davanti a v suona œ, e la -e finale non si sente. Neuf, «nove», si dice nœf: la f finale si sente, e la v compare solo nel femminile.
+
+sounds.en:
+1. Neuve is nœ‣v: eu before v is œ, a vowel English does not have, and the final e is silent. Neuf, "nine", is nœf: no v, and the f is said.
 
 notes.es:
 1. Il vaut mieux acheter: il vaut mieux es «más vale» o «es mejor», y va seguido de infinitivo: il vaut mieux acheter es «más vale comprar».
@@ -82,6 +108,16 @@ notes.es:
 6. Ce qui est sûr, c'est qu'elle marche: ce qui es «lo que» cuando es el sujeto del verbo: ce qui est sûr es «lo que es seguro». Ce que, en cambio, es «lo que» como complemento: ce que tu as fait. C'est qu'elle marche es «es que funciona».
 7. Elle ne joue que de l'accordéon: ne ... que es «solo», y va alrededor del verbo: ne joue que es «solo suena». Jouer de es «tocar» un instrumento: jouer de l'accordéon, con de + l' delante del nombre del instrumento.
 8. Le tour du monde: le tour es «la vuelta», y faire le tour du monde es «dar la vuelta al mundo». Lo viste en la lección 43 con faites un tour.
+
+notes.en:
+1. Il vaut mieux acheter: il vaut mieux is "it's better to", with the infinitive after it, as in English "it's better to buy". The two languages agree here.
+2. Une voiture neuve ou d'occasion: neuve is the feminine of neuf, "new". The masculine neuf is written and said like neuf, "nine", so the context tells them apart. D'occasion is "second-hand".
+3. Une neuve, ça vaut combien ?: valoir is "to be worth". Ça vaut combien is literally "it's worth how much?", that is "how much is it?", with ça for the thing being talked about. English puts "how much" first; French keeps combien at the end.
+4. Celle-ci, celle-là: celle-ci is "this one", and celle-là is "that one": -ci for what is near, -là for what is further away, as in ceux-là (lesson 28).
+5. Vingt mille euros: mille is "thousand", and it takes no s in the plural: huit mille, deux mille, vingt mille. English agrees: "twenty thousand", with no s.
+6. Ce qui est sûr, c'est qu'elle marche: ce qui is "what" as the subject of the verb (ce qui est sûr is "what's certain"). English says "what" for both ce qui and ce que; French uses ce qui before a verb (ce qui ne marche pas, "what doesn't work") and ce que before a subject (ce que je veux, "what I want").
+7. Elle ne joue que de l'accordéon: ne ... que is "only", and here it is not a negative: elle ne joue que de l'accordéon is "it only plays the accordion". Jouer de is "to play" an instrument: de + l' where English has "the".
+8. Le tour du monde: le tour is "the trip round" here; faire le tour du monde is "to go round the world". The same word meant "trick" in lesson 43 (faites un tour).
 
 notes.it:
 1. Il vaut mieux acheter: il vaut mieux è «conviene» o «è meglio», e va seguito dall'infinito, come in italiano: il vaut mieux acheter è «conviene comprare».
@@ -97,38 +133,51 @@ ex1:
 - Il vaut mieux téléphoner, monsieur.
   es: Más vale llamar, señor.
   it: Conviene telefonare, signore.
+  en: It's better to phone, sir.
 - Ça vaut combien, monsieur ?
   es: ¿Cuánto vale, señor?
   it: Quanto vale, signore?
+  en: How much is it, sir?
 - Celle-ci est neuve, madame.
   es: Esta es nueva, señora.
   it: Questa è nuova, signora.
+  en: This one is new, madam.
 - Ce que je veux, c'est un café.
   es: Lo que quiero es un café.
   it: Quello che voglio è un caffè.
+  en: What I want is a coffee.
 - Elle a fait mille kilomètres.
   es: Ha hecho mil kilómetros.
   it: Ha fatto mille chilometri.
+  en: It's done a thousand kilometres.
 
 ex2:
 - Il [vaut] mieux téléphoner demain.
   es: Más vale llamar mañana.
   it: Conviene telefonare domani.
+  en: It's better to phone tomorrow.
 - Ma voiture [marche] très bien.
   es: Mi coche funciona muy bien.
   it: La mia auto funziona molto bene.
+  en: My car works very well.
 - Je ne mange [que] du pain.
   es: Solo como pan.
   it: Mangio solo pane.
+  en: I only eat bread.
 - Celle-là vaut [huit] mille euros.
   es: Ese vale ocho mil euros.
   it: Quella vale ottomila euro.
+  en: That one's worth eight thousand euros.
 - Il a fait le [tour] de la ville.
   es: Ha dado la vuelta a la ciudad.
   it: Ha fatto il giro della città.
+  en: He has gone round the town.
 
 culture.es:
 El acordeón es el instrumento del bal musette, los bailes populares de París. Las guinguettes eran terrazas al aire libre a orillas del Marne, a las afueras de la ciudad, donde se bailaba con acordeón.
+
+culture.en:
+The accordion is the instrument of the bal musette, the popular dances of Paris. The guinguettes were open-air terraces on the banks of the Marne, on the edge of the city, where people danced to the accordion.
 
 culture.it:
 La fisarmonica è lo strumento del «bal musette», i balli popolari di Parigi. Le «guinguette» erano terrazze all'aperto sulle rive della Marna, alla periferia della città, dove si ballava al suono della fisarmonica.

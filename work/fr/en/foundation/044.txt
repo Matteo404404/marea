@@ -6,9 +6,11 @@ bases: es it en
 numeral: Quarante-quatrième leçon
 numeral.pron.es: karaⁿtkatri*èm* lë*soⁿ*
 numeral.pron.it: karaⁿtkatri*èm* lë*ssoⁿ*
+numeral.pron.en: karaⁿtkatree*ehm* lë*ssoⁿ*
 title: Le service client
 title.es: Atención al cliente
 title.it: Servizio clienti
+title.en: Customer service
 
 voices: f m f m f m f m f m
 
@@ -18,51 +20,71 @@ dialogue:
   pron.es: boⁿ*žu‣r* … mèr*si* … a*pèl* pu‣r sø ki oⁿ … kès*tyoⁿ* sü‣r … fak*tü‣r* ta*pe* …
   it: Buongiorno e grazie per la sua chiamata. Per quelli che hanno una domanda sulla fattura, digiti uno.
   pron.it: boⁿ*žu‣r* … mèr*si* … a*pèl* pu‣r sø ki oⁿ … kès*tyoⁿ* sü‣r … fak*tü‣r* ta*pe* …
+  en: Hello, and thank you for calling. For those who have a question about a bill, press one.
+  pron.en: boⁿ*žoo‣r* … mehr*see* … a*pehl* poo‣r sø kee oⁿ … kehs*tyoⁿ* sü‣r … fak*tü‣r* ta*pay* …
 - Pour ceux qui veulent changer d'offre, tapez deux.
   es: Para los que quieran cambiar de tarifa, marque el dos.
   pron.es: … vœl shaⁿ*že* dOfr(ë) …
   it: Per quelli che vogliono cambiare offerta, digiti due.
   pron.it: … vœl sciaⁿ*že* dOfr(ë) …
+  en: For those who want to change their plan, press two.
+  pron.en: … vœl shaⁿ*žay* dOfr(ë) …
 - Pour les autres, restez en ligne.
   es: Para los demás, permanezca en línea.
   pron.es: … o‣tr(ë) rès*te* … liñ
   it: Per gli altri, resti in linea.
   pron.it: … o‣tr(ë) rès*te* … lign
+  en: For the others, stay on the line.
+  pron.en: … oh‣tr(ë) rehs*tay* … leeñ
 - Je reste en ligne depuis vingt minutes... Toujours la même musique, et personne ne répond.
   es: Sigo en línea desde hace (desde) veinte minutos... Siempre la misma música, y nadie contesta.
   pron.es: … rèst … vèⁿ mi*nüt* tu*žu‣r* … mè‣m mü*zik* … pèr*sOn* … re*poⁿ*
   it: Resto in linea da venti minuti... Sempre la stessa musica, e nessuno risponde.
   pron.it: … rèst … vèⁿ mi*nüt* tu*žu‣r* … mè‣m mü*zik* … pèr*sOn* … re*poⁿ*
+  en: I've been on the line for twenty minutes... Still the same music, and nobody answers.
+  pron.en: … rehst … vehⁿ mee*nüt* too*žoo‣r* … meh‣m mü*zeek* … pehr*sOn* … ray*poⁿ*
 - Bonjour, je m'occupe de vous. Votre numéro de client ? Il est sur votre facture. Je vais vous aider tout de suite.
   es: Buenos días, le atiendo (me ocupo de usted). ¿Su número de cliente? Está en su factura (sobre su factura). Le ayudo enseguida.
   pron.es: … mO*küp* … nüme*ro* … kli*aⁿ* il è … vè … è*de* … süit
   it: Buongiorno, mi occupo di Lei. Il suo numero di cliente? È sulla sua fattura. La aiuto subito.
   pron.it: … mO*küp* … nüme*ro* … kli*aⁿ* il è … vè … è*de* … süit
+  en: Hello, I'll look after you. Your customer number? It's on your bill. I'll help you right away.
+  pron.en: … mO*küp* … nümay*roh* … klee*aⁿ* eel eh … veh … eh*day* … süeet
 - Le voici. Je l'ai trouvé sur ma facture. Le numéro est en bas de la page.
   es: Aquí lo tiene. Lo he encontrado en mi factura (sobre mi factura). El número está al pie de la página.
   pron.es: … vua*si* … le tru*ve* … ma … ba … pa‣ž
   it: Eccolo. L'ho trovato sulla mia fattura. Il numero è in fondo alla pagina.
   pron.it: … vua*ssi* … le tru*ve* … ma … ba … pa‣ž
+  en: Here it is. I found it on my bill. The number is at the bottom of the page.
+  pron.en: … vwa*ssee* … lay troo*vay* … ma … ba … pa‣ž
 - Quel est votre problème ? Dites-moi tout. Je vous écoute.
   es: ¿Cuál es su problema? Cuénteme todo. Le escucho.
   pron.es: kèl … prO*blèm* dit*mua* … e*kut*
   it: Qual è il suo problema? Mi dica tutto. La ascolto.
   pron.it: kèl … prO*blèm* dit*mua* … e*kut*
+  en: What's the problem? Tell me everything. I'm listening.
+  pron.en: kehl … prO*blehm* deet*mwa* … ay*koot*
 - Celui que j'ai depuis un mois : ma ligne ne marche pas quand j'appelle. Donc je ne peux pas appeler mes amis.
   es: El que tengo desde hace un mes: mi línea no funciona cuando llamo. Así que no puedo llamar a mis amigos.
   pron.es: së*lüi* … že … mua … marsh … ža*pèl* doⁿk … pø … a*ple* mez‿a*mi*
   it: Quello che ho da un mese: la mia linea non funziona quando chiamo. Quindi non posso chiamare i miei amici.
   pron.it: së*lüi* … že … mua … marsc' … ža*pèl* doⁿk … pø … a*ple* mez‿a*mi*
+  en: The one I've had for a month: my line doesn't work when I call. So I can't call my friends.
+  pron.en: së*lüee* … žay … mwa … marsh … ža*pehl* doⁿk … pø … a*play* mayz‿a*mee*
 - D'accord, je regarde ça. Mais vous m'appelez avec quelle ligne ?
   es: De acuerdo, lo miro. Pero ¿con qué línea me llama?
   pron.es: da*kO‣r* … rë*gard* … mè … ma*ple* … kèl …
   it: D'accordo, ci do un'occhiata. Ma con quale linea mi chiama?
   pron.it: da*kO‣r* … rë*gard* … mè … ma*ple* … kèl …
+  en: Right, I'll look at it. But which line are you calling from?
+  pron.en: da*kO‣r* … rë*gard* … meh … ma*play* … kehl …
 - Celle de ma voisine.
   es: Con la de mi vecina.
   pron.es: sèl … vua*zin*
   it: Quella della mia vicina.
   pron.it: sèl … vua*zin*
+  en: My neighbour's.
+  pron.en: sehl … vwa*zeen*
 
 notes.es:
 1. Pour ceux qui ont une question: ceux es «los que» o «aquellos que», y va seguido de qui. Pour ceux qui... es «para los que...». Ont es el verbo avoir en tercera persona del plural, «tienen». Taper un es «marque el uno»: en un teléfono, taper es pulsar una tecla.
@@ -72,6 +94,15 @@ notes.es:
 5. Celui que j'ai depuis un mois: celui es «el que». Celui, celle, ceux y celles se usan con qui, que y de: celui que j'ai es «el que tengo». Depuis un mois va con presente, como en la lección 40.
 6. Ma ligne ne marche pas: marcher, dicho de cosas, es «funcionar». Ne ... pas rodea al verbo: ne marche pas.
 7. Celle de ma voisine: celle de es «la de», el femenino de celui. Ma voisine es «mi vecina»: el posesivo mon pasa a ma delante de un nombre femenino, como ma femme (lección 28).
+
+notes.en:
+1. Pour ceux qui ont une question: ceux is "those", and qui is "who" here: pour ceux qui... is "for those who...". Ont is avoir, "to have", in the they form: qui ont is "who have". Taper is "to type" or "to tap" on a keyboard; in a phone menu tapez un is "press one".
+2. Restez en ligne: restez is the vous form of rester, "to stay", not "to rest" (se reposer): restez en ligne is "stay on the line". En ligne is "on the line" on the phone, and "online" on the internet.
+3. Je m'occupe de vous: s'occuper de is "to look after" a person or "to deal with" a matter. Here it is the agent who takes the call: "I'll look after you".
+4. Le voici: "here it is". Le is "it", and it goes before voici, "here is"; English puts "it" between "here" and "is". Voilà, from lesson 1, is the word English has borrowed: "there you are".
+5. Celui que j'ai depuis un mois: "the one I've had for a month". Celui (masculine) and celle (feminine) are both "the one" in English, and ceux and celles "the ones"; que, qui or de follows them. Depuis un mois with the present is the present perfect: "I've had it for a month", as in lesson 40.
+6. Ma ligne ne marche pas: marcher, said of a thing, is "to work": ma ligne ne marche pas is "my line doesn't work". ne ... pas goes round the verb (ne marche pas), where English uses "doesn't" with the plain verb.
+7. Celle de ma voisine: celle de is "the one of", the feminine of celui; in English it is "my neighbour's". Ma is the feminine of mon, as in ma femme (lesson 28), and agrees with the thing owned; English "my" never changes, so "my neighbour" does not show that the neighbour is a woman.
 
 notes.it:
 1. Pour ceux qui ont une question: ceux è «quelli» (o «coloro»), e va seguito da qui: pour ceux qui... è «per quelli che...». Ont è il verbo avoir alla terza persona plurale, «hanno». Taper un è «digiti uno»: taper vuol dire premere un tasto del telefono.
@@ -86,32 +117,42 @@ ex1:
 - Restez ici, madame.
   es: Quédese aquí, señora.
   it: Resti qui, signora.
+  en: Stay here, madam.
 - Tapez trois, s'il vous plaît.
   es: Marque el tres, por favor.
   it: Digiti tre, per favore.
+  en: Press three, please.
 - Le téléphone ne marche pas, madame.
   es: El teléfono no funciona, señora.
   it: Il telefono non funziona, signora.
+  en: The phone doesn't work, madam.
 - Vous avez une question sur la facture, monsieur ?
   es: ¿Tiene una pregunta sobre la factura, señor?
   it: Ha una domanda sulla fattura, signore?
+  en: Do you have a question about the bill, sir?
 - Celle de ma voisine est là.
   es: La de mi vecina está ahí.
   it: Quella della mia vicina è lì.
+  en: My neighbour's is over there.
 
 ex2:
 - Pour [ceux] qui veulent une facture, [tapez] trois.
   es: Para los que quieran una factura, marque el tres.
   it: Per quelli che vogliono una fattura, digiti tre.
+  en: For those who want a bill, press three (to several people)
 - Il s'[occupe] de ma ligne.
   es: Se ocupa de mi línea.
   it: Si occupa della mia linea.
+  en: He's looking after my line.
 - Celui que tu [as] est neuf.
   es: El que tienes es nuevo.
   it: Quello che hai è nuovo.
+  en: The one you have is new (to a friend)
 - Votre [numéro] est sur ma facture.
   es: Su número está en mi factura.
   it: Il suo numero è sulla mia fattura.
+  en: Your number is on my bill.
 - Ma [voisine] est en vacances.
   es: Mi vecina está de vacaciones.
   it: La mia vicina è in vacanza.
+  en: My neighbour is on holiday.
