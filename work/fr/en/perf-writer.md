@@ -120,3 +120,11 @@ its "with Ease" book.
 - Do not state an English contrast you cannot check ("English makes the time the subject, not the person": "I took an hour" exists), do not quote a French noun's source wrongly (hausse is not from augmenter), and keep inherited Spanish claims out of revision tables.
 - A note's example is a French sentence with its English, never an English-only sentence; a note talks about words of its own lesson, and "the same word as in English" needs a check (ambiance is "ambience").
 - In a revision table the English column must give the meaning of every row (the passé simple table too), and the text under the table says once where French differs from English.
+
+## Rules added after week 4 (lessons 22–28, 2026-12-06)
+
+- A lesson reference must point to where the form really appears: passé simple of prendre is not in lesson 9, and depuis with the present first appears in Foundation lesson 16, not 40. Check with first_seen.py before writing "(lesson N)".
+- Use the English word when one exists: beffrois are "belfries", terrils "spoil tips" (slag heaps), le welsh "welsh rarebit"; do not say "English has no word" without checking. Tiens as surprise is "well" or "oh", not "look".
+- Check every claim about English and about French spelling of a tense: English does have inversion ("said the fox"), and "have" does not cover "hold"; ne goes before the reflexive pronoun and pas after the auxiliary (ne me suis pas), not "around" both.
+- Do not copy a wrong claim from the Spanish or Italian notes: relou is verlan of lourd. A note's English example must not add words ("what the date was", "should state", "so distinctive").
+- Vague filler sentences ("so the pavement of Belleville", "Nicknames stay as they are", "set phrase in English too") explain nothing: cut them.
