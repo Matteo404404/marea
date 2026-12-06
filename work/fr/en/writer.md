@@ -324,3 +324,11 @@ These were added to the Italian briefs after their weekly reviews; they hold for
 - Check grammar claims before writing them: du and de la both become de l' before a vowel; do not say de l' works "as du does".
 - Translate what the French says, adding nothing (des verres is "glasses", not "glasses clinking"), and keep one English word per French word across dialogue and exercises (la cuisine = cooking in both).
 - Do not claim a false friend or a national comparison you cannot verify (English bureau, British mealtimes): cut it. Use the same British word for the same thing everywhere, with the American one once in brackets (dessert needs none).
+
+## Rules added after week 3
+
+- A "(lesson N)" for a form is the lesson of that exact form: grand is lesson 10 but grande is lesson 17, aux is lesson 18 (au is lesson 6), pourquoi is lesson 3; a word seen only in a revision or an exercise (mon amie) is cited as "the lesson 14 revision", not as a dialogue.
+- A figure quoted in a sounds point is copied from `--say`, not typed from memory (anniversaire is aneevehr*seh‣r*, profond is proh*foⁿ*).
+- Two French words never share one English word in a lesson (content = pleased, heureux = happy); an English sentence must read naturally ("The bus goes past, next to the school", "Are you having a coffee?"), not word by word.
+- A note comments only on words of its own lesson: no faire les courses in a note on aux Puces. Never write an English contrast you cannot check ("You're going when?"); say that English keeps the question word first.
+- Give the American word once in brackets when a British one is used (cinema, mobile); say what is written and what is said about a silent letter (the d of attend is written, not said).

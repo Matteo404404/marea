@@ -6,9 +6,11 @@ bases: es it en
 numeral: Dix-neuvième leçon
 numeral.pron.es: dinœ*vyèm* lë*soⁿ*
 numeral.pron.it: dinœ*vyèm* lë*ssoⁿ*
+numeral.pron.en: deenœ*vyehm* lë*ssoⁿ*
 title: Vous savez nager ?
 title.es: ¿Sabe usted nadar?
 title.it: Sa nuotare?
+title.en: Do you know how to swim?
 
 voices: f m f m f m f m f m f m
 dialogue:
@@ -17,61 +19,85 @@ dialogue:
   pron.es: O! më*syø*! vu sa*ve* na*že*?
   it: Ehi! Signore! Sa nuotare?
   pron.it: O! më*ssyø*! vu sa*ve* na*že*?
+  en: Oh! Sir! Do you know how to swim?
+  pron.en: O! më*ssyø*! voo sa*vay* na*žay*?
 - Pourquoi ?
   es: ¿Por qué?
   pron.es: pur*kua*?
   it: Perché?
   pron.it: pur*kua*?
+  en: Why?
+  pron.en: poor*kwa*?
 - Vous êtes très loin du bord, je peux vous aider. Ici, l'eau est très profonde.
   es: Está usted muy lejos de la orilla, puedo ayudarle. Aquí el agua es muy profunda.
   pron.es: vuz‿è‣t trè luèⁿ dü bO‣r, žë pø vuz‿è*de*. i*si*, lo è trè pro*foⁿd*.
   it: Lei è molto lontano dalla riva, posso aiutarla. Qui l'acqua è molto profonda.
   pron.it: vuz‿è‣t trè luèⁿ dü bO‣r, žë pø vuz‿è*de*. i*ssi*, lo è trè pro*foⁿd*.
+  en: You're very far from the edge, I can help you. Here the water is very deep.
+  pron.en: vooz‿eh‣t treh lwehⁿ dü bO‣r, žë pø vooz‿eh*day*. ee*ssee*, loh eh treh proh*foⁿd*.
 - Je sais, je fais attention.
   es: Ya lo sé, tengo cuidado.
   pron.es: žë sè, žë fè ataⁿ*syoⁿ*.
   it: Lo so, faccio attenzione.
   pron.it: žë sè, žë fè ataⁿ*syoⁿ*.
+  en: I know, I'm being careful.
+  pron.en: žë seh, žë feh ataⁿ*ssyoⁿ*.
 - Vous êtes ici pour la première fois ?
   es: ¿Está usted aquí por primera vez? (pour la première fois: por primera vez)
   pron.es: vuz‿è‣t i*si* pu‣r la prë*myè‣r* fua?
   it: Lei è qui per la prima volta? (pour la première fois: per la prima volta)
   pron.it: vuz‿è‣t i*ssi* pu‣r la prë*myè‣r* fua?
+  en: Are you here for the first time?
+  pron.en: vooz‿eh‣t ee*ssee* poo‣r la prë*myeh‣r* fwa?
 - Oui, c'est la première fois. Je suis content, ici c'est calme, et l'eau est propre. J'aime cet endroit.
   es: Sí, es la primera vez. Estoy contento, aquí hay calma (aquí es calma), y el agua está limpia. Me gusta este sitio.
   pron.es: ui, sè la prë*myè‣r* fua. žë süi koⁿ*taⁿ*, i*si* sè kalm, e lo è prOpr(ë). žèm sèt aⁿ*drua*.
   it: Sì, è la prima volta. Sono contento, qui c'è calma (qui è calma), e l'acqua è pulita. Mi piace questo posto.
   pron.it: ui, sè la prë*myè‣r* fua. žë süi koⁿ*taⁿ*, i*ssi* sè kalm, e lo è prOpr(ë). žèm sèt aⁿ*drua*.
+  en: Yes, it's my first time. I'm pleased: here it's calm, and the water is clean. I like this place.
+  pron.en: wee, seh la prë*myeh‣r* fwa. žë süee koⁿ*taⁿ*, ee*ssee* seh kalm, ay loh eh prOpr(ë). žehm seht aⁿ*drwa*.
 - Vous savez nager, alors ?
   es: Entonces, ¿sabe usted nadar?
   pron.es: vu sa*ve* na*že*, a*lO‣r*?
   it: Allora, sa nuotare?
   pron.it: vu sa*ve* na*že*, a*lO‣r*?
+  en: So you know how to swim?
+  pron.en: voo sa*vay* na*žay*, a*lO‣r*?
 - Non. Mais je sais flotter, je trouve ça facile.
   es: No. Pero sé flotar, me parece fácil.
   pron.es: noⁿ. mè žë sè flO*te*, žë tru‣v sa fa*sil*.
   it: No. Ma so galleggiare, lo trovo facile.
   pron.it: noⁿ. mè žë sè flO*te*, žë tru‣v sa fa*ssil*.
+  en: No. But I know how to float, I find it easy.
+  pron.en: noⁿ. meh žë seh flO*tay*, žë troo‣v sa fa*sseel*.
 - Vous savez plonger aussi ?
   es: ¿Sabe usted también tirarse de cabeza? (plonger: zambullirse)
   pron.es: vu sa*ve* ploⁿ*že* o*si*?
   it: Sa anche tuffarsi? (plonger: gettarsi in acqua)
   pron.it: vu sa*ve* ploⁿ*že* o*ssi*?
+  en: Do you know how to dive too?
+  pron.en: voo sa*vay* ploⁿ*žay* oh*ssee*?
 - Non, jamais. Moi, je reste toujours au bord, c'est plus sûr.
   es: No, nunca. Yo siempre me quedo en el borde, es más seguro.
   pron.es: noⁿ, ža*mè*. mua, žë rèst tu*žu‣r* o bO‣r, sè plü sü‣r.
   it: No, mai. Io resto sempre sul bordo, è più sicuro.
   pron.it: noⁿ, ža*mè*. mua, žë rèst tu*žu‣r* o bO‣r, sè plü sü‣r.
+  en: No, never. Me, I always stay at the edge. It's safer.
+  pron.en: noⁿ, ža*meh*. mwa, žë rehst too*žoo‣r* oh bO‣r, seh plü sü‣r.
 - Et vous savez sortir de l'eau ?
   es: ¿Y sabe usted salir del agua?
   pron.es: e vu sa*ve* sOr*ti‣r* dë lo?
   it: E sa uscire dall'acqua?
   pron.it: e vu sa*ve* sOr*ti‣r* dë lo?
+  en: And do you know how to get out of the water?
+  pron.en: ay voo sa*vay* sOr*tee‣r* dë loh?
 - Ça, je ne sais pas. Vous êtes là pour ça.
   es: Eso no lo sé. Para eso está usted aquí (usted está ahí para eso).
   pron.es: sa, žë në sè pa. vuz‿è‣t la pu‣r sa.
   it: Questo non lo so. Lei è qui per questo (lei è là per questo).
   pron.it: sa, žë në sè pa. vuz‿è‣t la pu‣r sa.
+  en: That, I don't know. You're here for that.
+  pron.en: sa, žë në seh pa. vooz‿eh‣t la poo‣r sa.
 
 sounds.es:
 1. Profond se dice pro*foⁿ*, sin la d; profonde, en femenino, se dice pro*foⁿd*: la d vuelve a oírse en el femenino, como en grand y grande (lección 10).
@@ -80,6 +106,10 @@ sounds.es:
 sounds.it:
 1. Profond si dice pro*foⁿ*, senza la d; profonde, al femminile, si dice pro*foⁿd*: la d torna a sentirsi al femminile, come in grand e grande (lezione 10).
 2. Nager si dice na*že*: la g davanti a e suona ž, come la j di bonjour (lezione 1), e la r finale dei verbi in -er non si sente, ma la e sì.
+
+sounds.en:
+1. Profond is proh*foⁿ*, without the d; profonde, in the feminine, is proh*foⁿd*, with the d heard again, as in grand (lesson 10) and grande (lesson 17).
+2. Nager is na*žay*: the g before e is ž, as the j of bonjour (lesson 1), and the final -er is said ay.
 
 notes.es:
 1. Monsieur ! Vous savez nager ?: «¡señor! ¿sabe usted nadar?». Savoir es «saber», y aquí habla de una habilidad: vous savez es la forma de usted, como vous êtes en la lección 2. Su tabla completa llega en la lección 21.
@@ -101,39 +131,59 @@ notes.it:
 7. Vous savez sortir de l'eau ?: «sa uscire dall'acqua?». Sortir vuol dire «uscire» da un luogo, e si dice sortir de l'eau. Attenzione: salir in francese vuol dire «sporcare», non «salire», che è monter.
 8. Ça, je ne sais pas: «questo non lo so». Ça va davanti, come «questo» in italiano, e poi viene je ne sais pas. Vous êtes là pour ça è «Lei è qui per questo» (être là, «esserci»).
 
+notes.en:
+1. Monsieur ! Vous savez nager ?: "Sir! Do you know how to swim?" Savoir is "to know"; with an infinitive it names a learned skill, "to know how to", which English often says as "can". French says pouvoir, "can", for what is possible or allowed (lesson 27). Vous savez is the formal "you", as in vous êtes (lesson 2). The full table comes in lesson 21.
+2. Pourquoi ?: "Why?" One word here. Pour quoi, two words, is "for what?".
+3. Ici, l'eau est très profonde: "Here the water is very deep." L'eau is feminine, so profonde takes the e. Très goes before the adjective, as "very" does in English.
+4. Je sais: "I know." Savoir covers facts and skills, as English "know" does; the difference with connaître, to know a person or a place, comes in lesson 33.
+5. Vous savez nager, alors ?: "So you know how to swim?" After savoir the infinitive comes with no preposition: savoir nager. English needs "how to", French goes straight to the infinitive.
+6. Non. Mais je sais flotter: "No. But I know how to float." Mais is "but", and flotter, "to float", is another infinitive after sais, with no preposition.
+7. Vous savez sortir de l'eau ?: "Do you know how to get out of the water?" Sortir means "to go out" or "to get out" of a place, and it takes de: sortir de l'eau.
+8. Ça, je ne sais pas: "That, I don't know." Ça comes first, for emphasis, as English "That" does. Vous êtes là pour ça is "You're here for that": être là means to be here or there, as in lesson 15.
+
 ex1:
 - Vous savez parler français, monsieur ?
   es: ¿Sabe usted hablar francés, señor?
   it: Sa parlare francese, signore?
+  en: Do you know how to speak French, sir?
 - Je sais pourquoi, madame.
   es: Sé por qué, señora.
   it: So perché, signora.
+  en: I know why, madam.
 - Je ne sais pas nager, monsieur.
   es: No sé nadar, señor.
   it: Non so nuotare, signore.
+  en: I don't know how to swim, sir.
 - Cette gare est très loin, madame.
   es: Esta estación está muy lejos, señora.
   it: Questa stazione è molto lontana, signora.
+  en: This train station is very far, madam.
 - Je suis là pour nager.
   es: Estoy aquí para nadar.
   it: Sono qui per nuotare.
+  en: I'm here to swim.
 
 ex2:
 - Je [sais] nager.
   es: Sé nadar.
   it: So nuotare.
+  en: I know how to swim.
 - Vous [savez] où est la gare ?
   es: ¿Sabe usted dónde está la estación?
   it: Sa dov'è la stazione?
+  en: Do you know where the train station is? (formal)
 - Cette eau est [profonde], madame ?
   es: ¿Esta agua es profunda, señora?
   it: Quest'acqua è profonda, signora?
+  en: Is this water deep, madam?
 - Vous [êtes] là pour nager ?
   es: ¿Está usted aquí para nadar?
   it: Lei è qui per nuotare?
+  en: Are you here to swim? (formal)
 - Tu [sais] pourquoi ?
   es: ¿Sabes por qué?
   it: Sai perché?
+  en: Do you know why? (to a friend)
 
 culture.es:
 En Francia, muchas piscinas municipales piden el gorro de baño (le bonnet de bain), y el bañador ajustado, sin pantalones cortos holgados. Al socorrista y al monitor de natación se les dice le maître-nageur, «maestro nadador».
@@ -141,8 +191,14 @@ En Francia, muchas piscinas municipales piden el gorro de baño (le bonnet de ba
 culture.it:
 In molte piscine comunali francesi si chiedono la cuffia (le bonnet de bain) e il costume aderente, niente pantaloncini larghi. Il bagnino e l'istruttore di nuoto si dicono le maître-nageur, «maestro nuotatore».
 
+culture.en:
+In France many municipal swimming pools ask for a swimming cap (le bonnet de bain) and a close-fitting swimsuit, not loose shorts. The lifeguard and the swimming teacher are both called le maître-nageur, literally "master swimmer".
+
 aside.es:
 Ya entiendes frases cortas sin necesidad de la traducción. Las lecciones crecerán una o dos líneas cada vez, y no hace falta retenerlo todo ahora.
 
 aside.it:
 Ormai capisci frasi brevi senza bisogno della traduzione. Le lezioni cresceranno di una o due righe alla volta, e non serve ricordare tutto adesso.
+
+aside.en:
+By now you understand short sentences without a translation. The lessons will grow a line or two at a time, and there is no need to remember everything now.

@@ -6,9 +6,11 @@ bases: es it en
 numeral: Seizième leçon
 numeral.pron.es: sè*zyèm* lë*soⁿ*
 numeral.pron.it: sè*zyèm* lë*ssoⁿ*
+numeral.pron.en: seh*zyehm* lë*ssoⁿ*
 title: J'attends le bus
 title.es: Espero el autobús
 title.it: Aspetto l'autobus
+title.en: I'm waiting for the bus
 
 voices: f m f m f m f m f m f m
 dialogue:
@@ -17,61 +19,85 @@ dialogue:
   pron.es: par*doⁿ*. vuz‿ataⁿ*de* lë traⁿ*tüit*?
   it: Scusi. Aspetta il trentotto?
   pron.it: par*doⁿ*. vuz‿ataⁿ*de* lë traⁿ*tüit*?
+  en: Excuse me. Are you waiting for the 38?
+  pron.en: par*doⁿ*. vooz‿ataⁿ*day* lë traⁿ*tüeet*?
 - Oui, j'attends depuis vingt minutes, dehors.
   es: Sí, llevo veinte minutos esperando fuera (espero desde hace veinte minutos).
   pron.es: ui, ža*taⁿ* dë*püi* vèⁿ mi*nüt*, dë*O‣r*.
   it: Sì, aspetto da venti minuti (depuis: da), fuori.
   pron.it: ui, ža*taⁿ* dë*püi* vèⁿ mi*nüt*, dë*O‣r*.
+  en: Yes, I've been waiting for twenty minutes, outside.
+  pron.en: wee, ža*taⁿ* dë*püee* vehⁿ mee*nüt*, dë*O‣r*.
 - Vous habitez près d'ici ?
   es: ¿Vive usted cerca de aquí?
   pron.es: vuz‿abi*te* prè di*si*?
   it: Lei abita qui vicino?
   pron.it: vuz‿abi*te* prè di*ssi*?
+  en: Do you live near here?
+  pron.en: vooz‿abee*tay* preh dee*ssee*?
 - Oui, j'habite dans cette rue, à côté de l'école.
   es: Sí, vivo en esta calle, al lado del colegio.
   pron.es: ui, ža*bit* daⁿ sèt rü, a ko*te* dë le*kOl*.
   it: Sì, abito in questa via, accanto alla scuola.
   pron.it: ui, ža*bit* daⁿ sèt rü, a ko*te* dë le*kOl*.
+  en: Yes, I live on this street, next to the school.
+  pron.en: wee, ža*beet* daⁿ seht rü, a koh*tay* dë lay*kOl*.
 - Il passe toutes les dix minutes, normalement.
   es: Pasa cada diez minutos, normalmente.
   pron.es: il pas tut le di mi*nüt*, nOrmal*maⁿ*.
   it: Passa ogni dieci minuti, normalmente.
   pron.it: il pas tut le di mi*nüt*, nOrmal*maⁿ*.
+  en: It goes past every ten minutes, usually.
+  pron.en: eel pass toot lay dee mee*nüt*, nOrmal*maⁿ*.
 - Normalement, oui.
   es: Normalmente, sí.
   pron.es: nOrmal*maⁿ*, ui.
   it: Normalmente, sì.
   pron.it: nOrmal*maⁿ*, ui.
+  en: Usually, yes.
+  pron.en: nOrmal*maⁿ*, wee.
 - Vous prenez le bus tous les jours pour le travail ?
   es: ¿Coge usted el autobús todos los días para ir al trabajo (pour le travail: para trabajar)?
   pron.es: vu prë*ne* lë büs tu le žu‣r pu‣r lë tra*vay*?
   it: Prende l'autobus tutti i giorni per andare al lavoro (pour le travail: per il lavoro)?
   pron.it: vu prë*ne* lë büs tu le žu‣r pu‣r lë tra*vay*?
+  en: Do you take the bus to work every day?
+  pron.en: voo prë*nay* lë büss too lay žoo‣r poo‣r lë tra*vaï*?
 - Tous les jours.
   es: Todos los días.
   pron.es: tu le žu‣r.
   it: Tutti i giorni.
   pron.it: tu le žu‣r.
+  en: Every day.
+  pron.en: too lay žoo‣r.
 - Et le bus, il est propre ?
   es: ¿Y el autobús está limpio? (et le bus, il est propre: y el autobús, él está limpio)
   pron.es: e lë büs, il è prOpr(ë)?
   it: E l'autobus è pulito? (et le bus, il est propre: e l'autobus, lui è pulito)
   pron.it: e lë büs, il è prOpr(ë)?
+  en: And the bus, is it clean?
+  pron.en: ay lë büss, eel eh prOpr(ë)?
 - Oui, très propre, et il n'est pas cher.
   es: Sí, muy limpio, y no es caro.
   pron.es: ui, trè prOpr(ë), e il nè pa shè‣r.
   it: Sì, molto pulito, e non è caro.
   pron.it: ui, trè prOpr(ë), e il nè pa scè‣r.
+  en: Yes, very clean, and it isn't expensive.
+  pron.en: wee, treh prOpr(ë), ay eel neh pa sheh‣r.
 - Et il arrive à l'heure ?
   es: ¿Y llega a tiempo (a la hora)?
   pron.es: e il a*ri‣v* a lœ‣r?
   it: E arriva in orario (all'ora)?
   pron.it: e il a*ri‣v* a lœ‣r?
+  en: And does it arrive on time?
+  pron.en: ay eel a*ree‣v* a lœ‣r?
 - Je ne sais pas : il n'arrive jamais.
   es: No lo sé: nunca llega (no llega jamás).
   pron.es: žë në sè pa: il na*ri‣v* ža*mè*.
   it: Non lo so: non arriva mai.
   pron.it: žë në sè pa: il na*ri‣v* ža*mè*.
+  en: I don't know: it never arrives.
+  pron.en: žë në seh pa: eel na*ree‣v* ža*meh*.
 
 sounds.es:
 1. Attends se dice a*taⁿ*, sin la -s final; attendent, la forma de ellos, se dice a*taⁿd*: aquí la -d sí se oye, y es lo que distingue el plural del singular, que no lleva d.
@@ -80,6 +106,10 @@ sounds.es:
 sounds.it:
 1. Attends si dice a*taⁿ*, senza la -s finale. Attendent, la forma di ils, si dice a*taⁿd*: qui la d si sente, ed è ciò che distingue il plurale dal singolare, che non la porta.
 2. Vingt minutes si dice vèⁿ: la t di vingt non si sente davanti a consonante, e si sente solo se la parola dopo comincia per vocale, come in vingt et un (lezione 20).
+
+sounds.en:
+1. The final s of attends is silent: attends → a*taⁿ*. Attendent, the they form (ils), is a*taⁿd*: here the d is heard, and it is what marks the plural, since the singular has no d.
+2. The t of vingt is not said before a consonant, so vingt minutes is vehⁿ mee*nüt*. Before a vowel it is linked: vingt et un (lesson 20) is vehⁿt‿ay œⁿ.
 
 notes.es:
 1. Vous attendez le trente-huit ?: «¿espera usted el treinta y ocho?». Attendre es «esperar»; no es atender. Le trente-huit es el autobús con ese número: el artículo le va delante del número.
@@ -101,42 +131,65 @@ notes.it:
 7. Et il arrive à l'heure ?: «e arriva in orario?». Arriver è «arrivare», e à l'heure è «in orario», letteralmente «all'ora».
 8. Je ne sais pas : il n'arrive jamais: «non lo so: non arriva mai». Ne ... jamais va attorno al verbo, come ne ... pas nella lezione 4, e in italiano il non ... mai è lo stesso schema. La forma completa di ne ... jamais arriva nella lezione 38.
 
+notes.en:
+1. Vous attendez le trente-huit ?: "Are you waiting for the 38?" Attendre means "to wait (for)": it is not "to attend", which is assister à. Le trente-huit is "the 38", the bus with that number; English also puts "the" before the number.
+2. J'attends depuis vingt minutes: "I've been waiting for twenty minutes." Depuis with the present says that something is still going on, and English uses the present perfect for it (I've been waiting). The same form comes again in lesson 40.
+3. Il passe toutes les dix minutes: "It goes past every ten minutes." Passer means "to pass", and for a bus "to go past". Tout, toute, tous, toutes change with the noun, as in tous les jours and toutes les dix minutes; English uses one word for all of them, "every".
+4. Normalement, oui: "Usually, yes." Normalement means "normally" or "usually" here, as in English. Repeating the adverb is the natural answer, as in English.
+5. Vous prenez le bus tous les jours pour le travail ?: "Do you take the bus to work every day?" Prendre means "to take", as in English; vous prenez is the formal "you", which is also the "you" for several people, and the full table comes in lesson 21.
+6. Tous les jours: "every day." Jour is masculine, so the form is tous, the masculine plural. English "every" does not change.
+7. Et il arrive à l'heure ?: "And does it arrive on time?" Arriver is "to arrive". À l'heure is "on time", literally "at the hour", a fixed phrase.
+8. Je ne sais pas : il n'arrive jamais: "I don't know: it never arrives." Ne ... jamais goes round the verb, as in lesson 4 (n'est pas); English puts "never" before the verb, with no ne. The full form comes in lesson 38.
+
 ex1:
 - Le bus arrive à quelle heure, madame ?
   es: ¿A qué hora llega el autobús, señora?
   it: A che ora arriva l'autobus, signora?
+  en: What time does the bus arrive, madam?
 - Vous prenez un café ?
   es: ¿Toma usted un café?
   it: Prende un caffè?
+  en: Are you having a coffee?
 - Le bus passe à la gare, madame ?
   es: ¿El autobús pasa por la estación, señora?
   it: L'autobus passa dalla stazione, signora?
+  en: Does the bus go past the train station, madam?
 - Je prends le bus à la gare.
   es: Cojo el autobús en la estación.
   it: Prendo l'autobus alla stazione.
+  en: I take the bus at the train station.
 - Je suis là depuis une heure.
   es: Llevo una hora aquí.
   it: Sono qui da un'ora.
+  en: I've been here for an hour.
 
 ex2:
 - Vous [attendez] le bus.
   es: Usted espera el autobús.
   it: Aspetta l'autobus.
+  en: You're waiting for the bus. (formal)
 - Le bus [passe] à côté de l'école.
   es: El autobús pasa al lado del colegio.
   it: L'autobus passa accanto alla scuola.
+  en: The bus goes past, next to the school.
 - Je ne [prends] jamais le bus.
   es: Nunca cojo el autobús.
   it: Non prendo mai l'autobus.
+  en: I never take the bus.
 - Vous [prenez] le bus ?
   es: ¿Coge usted el autobús?
   it: Prende l'autobus?
+  en: Do you take the bus? (formal)
 - Je [prends] le bus tous les jours.
   es: Cojo el autobús todos los días.
   it: Prendo l'autobus tutti i giorni.
+  en: I take the bus every day.
 
 culture.es:
 En París, los autobuses y el metro los gestiona la RATP (Régie autonome des transports parisiens), la empresa pública de transportes de la ciudad. El pase Navigo es una tarjeta recargable que sirve para el metro, el autobús y el RER dentro de la región de París.
 
 culture.it:
 A Parigi autobus e metro sono gestiti dalla RATP (Régie autonome des transports parisiens), l'azienda pubblica dei trasporti della città. Il pass Navigo è una tessera ricaricabile che vale per metro, autobus e RER nella regione di Parigi.
+
+culture.en:
+In Paris the buses and the metro are run by the RATP (Régie autonome des transports parisiens), the city's public transport company. The Navigo pass is a rechargeable card that works on the metro, the buses and the RER, the regional express train, within the Paris region.

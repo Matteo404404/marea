@@ -7,9 +7,11 @@ kind: revision
 numeral: Vingt et unième leçon
 numeral.pron.es: vèⁿt‿e ü*nyèm* lë*soⁿ*
 numeral.pron.it: vèⁿt‿e ü*nyèm* lë*ssoⁿ*
+numeral.pron.en: vehⁿt‿ay ü*nyehm* lë*ssoⁿ*
 title: Révision
 title.es: Repaso
 title.it: Ripasso
+title.en: Revision
 
 voices: m f m f m f m f m f m f
 dialogue:
@@ -19,72 +21,96 @@ dialogue:
   refs: 2 11 16
   it: Buonasera, signora. Aspetta da un'ora?
   pron.it: boⁿ*sua‣r*, ma*dam*. vuz‿ataⁿ*de* dë*püi* ün œ‣r?
+  en: Good evening, madam. Have you been waiting for an hour?
+  pron.en: boⁿ*sswa‣r*, ma*dam*. vooz‿ataⁿ*day* dë*püee* ün œ‣r?
 - Oui. Le cinéma, c'est à neuf heures.
   es: Sí. El cine es a las nueve.
   pron.es: ui. lë sine*ma*, sèt‿a nœv‿œ‣r.
   refs: 2 9 18
   it: Sì. Il cinema è alle nove.
   pron.it: ui. lë sine*ma*, sèt‿a nœv‿œ‣r.
+  en: Yes. The cinema is at nine o'clock.
+  pron.en: wee. lë seenay*ma*, seht‿a nœv‿œ‣r.
 - Vous aimez le cinéma ?
   es: ¿Le gusta el cine?
   pron.es: vuz‿è*me* lë sine*ma*?
   refs: 5 18
   it: Le piace il cinema?
   pron.it: vuz‿è*me* lë sine*ma*?
+  en: Do you like the cinema?
+  pron.en: vooz‿eh*may* lë seenay*ma*?
 - Non. C'est cher, et je n'aime pas ça.
   es: No. Es caro, y no me gusta.
   pron.es: noⁿ. sè shè‣r, e žë nèm pa sa.
   refs: 4 5 13
   it: No. È caro, e non mi piace.
   pron.it: noⁿ. sè scè‣r, e žë nèm pa sa.
+  en: No. It's expensive, and I don't like that.
+  pron.en: noⁿ. seh sheh‣r, ay žë nehm pa sa.
 - Vous n'avez pas froid ?
   es: ¿No tiene frío?
   pron.es: vu na*ve* pa frua?
   refs: 4 8 20
   it: Non ha freddo?
   pron.it: vu na*ve* pa frua?
+  en: Aren't you cold?
+  pron.en: voo na*vay* pa frwa?
 - Si, j'ai froid. Mais j'attends.
   es: Sí, tengo frío. Pero espero.
   pron.es: si, že frua. mè ža*taⁿ*.
   refs: 12 16 20
   it: Sì, ho freddo. Ma aspetto.
   pron.it: si, že frua. mè ža*taⁿ*.
+  en: Yes, I'm cold. But I'm waiting.
+  pron.en: see, žay frwa. meh ža*taⁿ*.
 - Vous avez de la chance : le café est en face.
   es: Tiene suerte (tiene de la suerte): el café está enfrente.
   pron.es: vuz‿a*ve* dë la shaⁿs: lë ka*fe* èt‿aⁿ fas.
   refs: 1 13 20
   it: Lei è fortunata (ha della fortuna): il bar è di fronte.
   pron.it: vuz‿a*ve* dë la sciaⁿs: lë ka*fe* èt‿aⁿ fas.
+  en: You're lucky: the café is opposite.
+  pron.en: vooz‿a*vay* dë la shaⁿss: lë ka*fay* eht‿aⁿ fass.
 - Non, je ne vais pas au café.
   es: No, no voy al café.
   pron.es: noⁿ, žë në vè paz‿o ka*fe*.
   refs: 1 4 6 12
   it: No, non vado al bar.
   pron.it: noⁿ, žë në vè paz‿o ka*fe*.
+  en: No, I'm not going to the café.
+  pron.en: noⁿ, žë në veh paz‿oh ka*fay*.
 - Alors, pourquoi vous attendez ?
   es: Entonces, ¿por qué espera?
   pron.es: a*lO‣r*, pur*kua* vuz‿ataⁿ*de*?
   refs: 16 19
   it: Allora, perché aspetta?
   pron.it: a*lO‣r*, pur*kua* vuz‿ataⁿ*de*?
+  en: So why are you waiting?
+  pron.en: a*lO‣r*, poor*kwa* vooz‿ataⁿ*day*?
 - J'attends.
   es: Espero.
   pron.es: ža*taⁿ*.
   refs: 16
   it: Aspetto.
   pron.it: ža*taⁿ*.
+  en: I'm waiting.
+  pron.en: ža*taⁿ*.
 - Mais qui ?
   es: ¿Pero a quién?
   pron.es: mè ki?
   refs: 5 10
   it: Ma chi?
   pron.it: mè ki?
+  en: But who?
+  pron.en: meh kee?
 - Mon frère. Il aime beaucoup le cinéma.
   es: Mi hermano. Le gusta mucho el cine.
   pron.es: moⁿ frè‣r. il èm bo*ku* lë sine*ma*.
   refs: 3 10 18
   it: Mio fratello. Gli piace molto il cinema.
   pron.it: moⁿ frè‣r. il èm bo*ku* lë sine*ma*.
+  en: My brother. He likes the cinema a lot.
+  pron.en: moⁿ freh‣r. eel ehm boh*koo* lë seenay*ma*.
 
 notes.es:
 Aquí no hay nada que aprender de memoria. Este repaso recoge las seis lecciones anteriores, de la 15 a la 20: las tablas sirven para volver a mirar, y las dudas son normales.
@@ -247,3 +273,87 @@ un, deux, trois, quatre, cinq, six, sept, huit, neuf, dix, onze, douze, treize, 
 Davanti a vocale la liaison fa sentire la consonante finale: vingt‿ans (lezione 20), neuf‿heures (lezione 9). Davanti a consonante, six e dix perdono la consonante: six minutes (lezione 7), dix minutes (lezione 16).
 
 Con questo hai ripassato la settimana: quello che manca arriverà da solo, ascoltandolo nelle lezioni successive.
+
+notes.en:
+Nothing here has to be learnt by heart. This revision covers the six lessons before it, 15 to 20: the tables are there to look back at, and doubts are normal.
+1. The -re verbs (lessons 9 and 16)
+
+| Pronoun | attendre (to wait) | entendre (to hear) |
+|---|---|---|
+| je | attends | entends |
+| tu | attends | entends |
+| il / elle / on | attend | entend |
+| nous | attendons | entendons |
+| vous | attendez | entendez |
+| ils / elles | attendent | entendent |
+
+Both verbs follow the same pattern: they drop the -re of the infinitive and add the endings, as the -er verbs of lesson 11 do. Attendez (lesson 16) and entend (lesson 9) are in the table. The d is written in every form, but it is said only in the plural: attend is a*taⁿ*, attendent is a*taⁿd*. Attendre means "to wait (for)", not "to attend", which is assister à. The past participles in -u (attendu, entendu) come later, with the passé composé.
+
+2. Prendre, savoir and aller (lessons 8, 9, 12, 16, 18 and 19)
+
+| Pronoun | prendre (to take) | savoir (to know) | aller (to go) |
+|---|---|---|---|
+| je | prends | sais | vais |
+| tu | prends | sais | vas |
+| il / elle / on | prend | sait | va |
+| nous | prenons | savons | allons |
+| vous | prenez | savez | allez |
+| ils / elles | prennent | savent | vont |
+
+Prends (lesson 8) is "I take", and prenez (lesson 16) is "you take", formal. Je sais (lesson 9) is "I know", and vous savez (lesson 19) is "you know", formal. Je vais (lesson 12) is "I go", and vont (lesson 18) is "they go". With aller, going to + infinitive is the futur proche, as in English: je vais manger is "I'm going to eat", with mange from lesson 11.
+
+3. Au, aux, à la, à l', du and des (lessons 6, 9, 12, 16 and 18)
+
+| Form | Comes from | Example |
+|---|---|---|
+| au | à + le | au régime (lesson 6); au bureau (lesson 9) |
+| aux | à + les | aux Puces (lesson 18) |
+| à la | à + la (no change) | à la piscine (lesson 18) |
+| à l' | à + word beginning with a vowel | à l'heure (lesson 16) |
+| du | de + le | du lait (lesson 12) |
+| des | de + les, or the plural of "some" | des œufs (lesson 12); des croissants (lesson 6) |
+
+Au and aux are à + the article, which English does not contract: au bureau is "at the office". À la and à l' do not contract. Du and des are de + the article: du lait is "some milk", des œufs is "some eggs".
+
+4. Avoir in set phrases (lessons 8, 11, 12, 20)
+
+| French | English | Example |
+|---|---|---|
+| avoir faim | to be hungry | j'ai faim (lesson 11) |
+| avoir froid | to be cold | j'ai froid (lesson 20) |
+| avoir sommeil | to be sleepy | j'ai sommeil (lesson 20) |
+| avoir mal aux pieds | to have sore feet | j'ai mal aux pieds (lesson 20) |
+| avoir raison | to be right | tu as raison (lesson 20) |
+| avoir de la chance | to be lucky | tu as de la chance (lesson 20) |
+| avoir vingt ans | to be twenty | j'ai vingt ans (lesson 20) |
+| il y a | there is, there are | il y a une salle de bains (lesson 8) |
+
+Avoir is "to have" in most uses, but English says "to be" for hunger, cold, sleepiness, being right and age. Luck takes de la, the partitive (lesson 6), and pain takes avoir mal: j'ai mal aux pieds, "my feet hurt". The negative of il y a is il n'y a pas de (lesson 12): il n'y a pas de lait, "there is no milk".
+
+5. The days of the week (lessons 18 and 9)
+
+| Day | English | Example |
+|---|---|---|
+| lundi | Monday | — |
+| mardi | Tuesday | — |
+| mercredi | Wednesday | — |
+| jeudi | Thursday | — |
+| vendredi | Friday | — |
+| samedi | Saturday | — |
+| dimanche | Sunday | dimanche, je vais aux Puces (lesson 18) |
+
+Days are in small letters in French; English capitalises them. With le, a day means "on" that day every week: le lundi is "on Mondays". Demain (lesson 9) is "tomorrow", and it is not a day of the week.
+
+6. The months
+
+janvier (January), février (February), mars (March), avril (April), mai (May), juin (June), juillet (July), août (August), septembre (September), octobre (October), novembre (November), décembre (December).
+
+Months are in small letters in French, as days are; English capitalises them.
+
+7. The numbers 1 to 20, with liaison
+
+un (one), deux (two), trois (three), quatre (four), cinq (five), six (six), sept (seven), huit (eight), neuf (nine), dix (ten), onze (eleven), douze (twelve), treize (thirteen), quatorze (fourteen), quinze (fifteen), seize (sixteen), dix-sept (seventeen), dix-huit (eighteen), dix-neuf (nineteen), vingt (twenty).
+
+Before a vowel, the liaison makes the final consonant heard: vingt‿ans (lesson 20), neuf‿heures (lesson 9), where the f is said v. Before a consonant, six and dix lose their final consonant: dix minutes (lesson 16).
+
+With this you have revised the week: what is still missing will come by itself as you hear it in the lessons that follow.

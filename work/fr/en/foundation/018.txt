@@ -6,9 +6,11 @@ bases: es it en
 numeral: Dix-huitième leçon
 numeral.pron.es: dizüi*syèm* lë*soⁿ*
 numeral.pron.it: dizüi*ssyèm* lë*ssoⁿ*
+numeral.pron.en: deezüee*ssyehm* lë*ssoⁿ*
 title: On va au cinéma ?
 title.es: ¿Vamos al cine?
 title.it: Andiamo al cinema?
+title.en: Shall we go to the cinema?
 
 voices: f m f m f m f m f m f m
 dialogue:
@@ -17,61 +19,85 @@ dialogue:
   pron.es: oⁿ va o sine*ma* së sua‣r si tü è libr(ë)?
   it: Andiamo (si va) al cinema stasera se sei libero?
   pron.it: oⁿ va o sine*ma* së sua‣r si tü è libr(ë)?
+  en: Shall we go to the cinema tonight, if you're free?
+  pron.en: oⁿ va oh seenay*ma* së swa‣r see tü eh leebr(ë)?
 - Désolé. Je ne peux pas. Je vais chez mes parents.
   es: Lo siento. No puedo (je ne peux pas: no puedo). Voy a casa de mis padres.
   pron.es: dezo*le*. žë në pø pa. žë vè she me pa*raⁿ*.
   it: Mi dispiace. Non posso. Vado a casa dei miei genitori.
   pron.it: dezo*le*. žë në pø pa. žë vè sce me pa*raⁿ*.
+  en: Sorry. I can't. I'm going to my parents' place.
+  pron.en: dayzoh*lay*. žë në pø pa. žë veh shay may pa*raⁿ*.
 - Dommage ! Tu vas souvent chez eux ?
   es: ¡Qué pena! ¿Vas a menudo a su casa? (chez eux: en casa de ellos)
   pron.es: dO*ma‣ž*! tü va su*vaⁿ* shez‿ø?
   it: Peccato! Vai spesso da loro? (chez eux: da loro)
   pron.it: dO*ma‣ž*! tü va su*vaⁿ* scez‿ø?
+  en: What a shame! Do you go to their place often?
+  pron.en: dO*ma‣ž*! tü va soo*vaⁿ* shayz‿ø?
 - Oui, presque tous les jours, et parfois le dimanche.
   es: Sí, casi todos los días, y a veces los domingos.
   pron.es: ui, prèsk tu le žu‣r, e par*fua* lë di*maⁿsh*.
   it: Sì, quasi tutti i giorni, e a volte la domenica.
   pron.it: ui, prèsk tu le žu‣r, e par*fua* lë di*maⁿsc'*.
+  en: Yes, almost every day, and sometimes on Sundays.
+  pron.en: wee, prehsk too lay žoo‣r, ay par*fwa* lë dee*maⁿsh*.
 - Tu aimes bien tes parents, alors ?
   es: ¿Te caen bien tus padres, entonces? (tu aimes bien: te gustan)
   pron.es: tü èm byèⁿ te pa*raⁿ*, a*lO‣r*?
   it: Ti piacciono i tuoi genitori, allora? (tu aimes bien: ti piacciono)
   pron.it: tü èm byèⁿ te pa*raⁿ*, a*lO‣r*?
+  en: So you like your parents?
+  pron.en: tü ehm byehⁿ tay pa*raⁿ*, a*lO‣r*?
 - Oui, ils sont très gentils.
   es: Sí, son muy amables.
   pron.es: ui, il soⁿ trè žaⁿ*ti*.
   it: Sì, sono molto gentili.
   pron.it: ui, il soⁿ trè žaⁿ*ti*.
+  en: Yes, they're very kind.
+  pron.en: wee, eel soⁿ treh žaⁿ*tee*.
 - Et demain ?
   es: ¿Y mañana?
   pron.es: e dë*mèⁿ*?
   it: E domani?
   pron.it: e dë*mèⁿ*?
+  en: And tomorrow?
+  pron.en: ay dë*mehⁿ*?
 - Demain je vais au marché, puis à la piscine avec ma sœur. Ensuite, je rentre.
   es: Mañana voy al mercado y luego a la piscina con mi hermana. Después, vuelvo a casa.
   pron.es: dë*mèⁿ* žë vè o mar*she*, püi a la pi*sin* a*vèk* ma sœ‣r. aⁿ*süit*, žë raⁿtr(ë).
   it: Domani vado al mercato, poi in piscina con mia sorella (à la piscine: alla piscina). Dopo torno a casa.
   pron.it: dë*mèⁿ* žë vè o mar*sce*, püi a la pi*ssin* a*vèk* ma sœ‣r. aⁿ*süit*, žë raⁿtr(ë).
+  en: Tomorrow I'm going to the market, then to the swimming pool with my sister. After that, I'll go back home.
+  pron.en: dë*mehⁿ* žë veh oh mar*shay*, püee a la pee*sseen* a*vehk* ma sœ‣r. aⁿ*ssüeet*, žë raⁿtr(ë).
 - Dimanche, alors ?
   es: ¿Y el domingo, pues?
   pron.es: di*maⁿsh*, a*lO‣r*?
   it: E domenica, allora?
   pron.it: di*maⁿsc'*, a*lO‣r*?
+  en: What about Sunday?
+  pron.en: dee*maⁿsh*, a*lO‣r*?
 - Dimanche, je vais aux Puces avec ma mère, pour chercher une lampe.
   es: El domingo voy al rastro (a las Pulgas) con mi madre, a buscar una lámpara.
   pron.es: di*maⁿsh*, žë vè o püs a*vèk* ma mè‣r, pu‣r shèr*she* ün laⁿp.
   it: Domenica vado al mercato delle pulci (alle Pulci) con mia madre, per cercare una lampada.
   pron.it: di*maⁿsc'*, žë vè o püs a*vèk* ma mè‣r, pu‣r scèr*sce* ün laⁿp.
+  en: On Sunday I'm going to the flea market with my mother, to look for a lamp.
+  pron.en: dee*maⁿsh*, žë veh oh püss a*vehk* ma meh‣r, poo‣r shehr*shay* ün laⁿp.
 - Alors, tu vas au cinéma quand ?
   es: Entonces, ¿cuándo vas tú al cine?
   pron.es: a*lO‣r*, tü va o sine*ma* kaⁿ?
   it: Allora, quando vai al cinema?
   pron.it: a*lO‣r*, tü va o sine*ma* kaⁿ?
+  en: So when are you going to the cinema?
+  pron.en: a*lO‣r*, tü va oh seenay*ma* kaⁿ?
 - Quand mes parents vont au cinéma.
   es: Cuando mis padres van al cine.
   pron.es: kaⁿ me pa*raⁿ* voⁿ o sine*ma*.
   it: Quando i miei genitori vanno al cinema.
   pron.it: kaⁿ me pa*raⁿ* voⁿ o sine*ma*.
+  en: When my parents go to the cinema.
+  pron.en: kaⁿ may pa*raⁿ* voⁿ oh seenay*ma*.
 
 sounds.es:
 1. Vont se dice voⁿ: la t final no suena, y la vocal es nasal, como en bon (lección 1). Va, en cambio, se dice va y la vocal es una a clara, como en «casa».
@@ -80,6 +106,10 @@ sounds.es:
 sounds.it:
 1. Vont si dice voⁿ: la t finale non si sente e la vocale è nasale, come in bon (lezione 1). Va, invece, si dice va, con una a chiara, come in «casa».
 2. Aux Puces si dice o püs: la x di aux non si sente davanti a consonante, e la u di Puces è la ü francese di tu (lezione 9).
+
+sounds.en:
+1. Vont is voⁿ: the final t is silent and the vowel is nasal, as in bonjour (lesson 1). Va, by contrast, is va, with a clear a, between the a of cat and the a of father.
+2. Aux Puces is oh püss: the x of aux is not said before a consonant, and the u of Puces is the French ü, as in tu → tü (lesson 9).
 
 notes.es:
 1. On va au cinéma ce soir si tu es libre ?: «¿vamos al cine esta noche si estás libre?». On es el «nosotros» de la conversación, como en la lección 11, y el verbo va en la forma de il: on va se dice «vamos».
@@ -101,42 +131,65 @@ notes.it:
 7. Alors, tu vas au cinéma quand ?: «allora, quando vai al cinema?». Quand è «quando». Nel parlato la parola interrogativa può stare alla fine, e la voce sale alla fine della frase, come in italiano «vai al cinema quando?».
 8. Quand mes parents vont au cinéma: «quando i miei genitori vanno al cinema». Vont è la forma di ils, «loro»: ils vont. Con ils la t non si sente, e la vocale resta nasale.
 
+notes.en:
+1. On va au cinéma ce soir si tu es libre ?: "Shall we go to the cinema (American: the movies) tonight, if you're free?" On is the everyday "we", as in On mange à quelle heure ? (lesson 11). The verb takes the he, she or it form: on va is "we go", and in a question "shall we go?".
+2. Je ne peux pas: "I can't." Pouvoir, "can" or "to be able", is explained in lesson 27. For now it is enough to know that ne ... pas goes round the verb, as in lesson 4 (n'est pas).
+3. Je vais chez mes parents: "I'm going to my parents' place." Chez with a person means at that person's house; chez moi is "at my place" or "at home". Les parents is "parents", the same word in English, meaning mother and father.
+4. Je vais: "I'm going." Aller, "to go", is irregular: je vais, tu vas, il va, nous allons, vous allez, ils vont. The full table comes in lesson 21.
+5. Demain je vais au marché, puis à la piscine: "Tomorrow I'm going to the market, then to the swimming pool." Au is à + le, as in au régime (lesson 6) and au bureau (lesson 9). À la does not change: à la piscine. Puis is "then" or "next".
+6. Je vais aux Puces: "I'm going to the flea market." Aux is à + les, and now you have all four forms: au, à la, à l' and aux. Puce is a flea, and les Puces is the name of a flea market; the best known is at Saint-Ouen, just north of Paris.
+7. Alors, tu vas au cinéma quand ?: "So when are you going to the cinema?" Quand is "when". In speech the question word can come at the end, with the voice rising, and the verb does not change; English keeps the question word at the start ("when are you going?").
+8. Quand mes parents vont au cinéma: "When my parents go to the cinema." Vont is the form of ils, "they": ils vont. With ils the t is not said and the vowel stays nasal, as in sound point 1.
+
 ex1:
 - Je vais au cinéma demain.
   es: Voy al cine mañana.
   it: Domani vado al cinema.
+  en: I'm going to the cinema tomorrow.
 - Tu vas chez mon frère ?
   es: ¿Vas a casa de mi hermano?
   it: Vai a casa di mio fratello?
+  en: Are you going to my brother's place?
 - Elle va au marché, madame ?
   es: ¿Va al mercado, señora?
   it: Va al mercato, signora?
+  en: Is she going to the market, madam?
 - Il va à la piscine demain.
   es: Va a la piscina mañana.
   it: Domani va in piscina.
+  en: He's going to the swimming pool tomorrow.
 - Mes parents vont chez ma sœur.
   es: Mis padres van a casa de mi hermana.
   it: I miei genitori vanno a casa di mia sorella.
+  en: My parents are going to my sister's place.
 
 ex2:
 - Je [vais] à la piscine, madame.
   es: Voy a la piscina, señora.
   it: Vado in piscina, signora.
+  en: I'm going to the swimming pool, madam.
 - Tu [vas] à la piscine ?
   es: ¿Vas a la piscina?
   it: Vai in piscina?
+  en: Are you going to the swimming pool? (to a friend)
 - Elle [va] chez sa mère.
   es: Ella va a casa de su madre.
   it: Va a casa di sua madre.
+  en: She's going to her mother's place.
 - Mes parents [vont] à la piscine.
   es: Mis padres van a la piscina.
   it: I miei genitori vanno in piscina.
+  en: My parents are going to the swimming pool.
 - On [va] au marché demain.
   es: Vamos al mercado mañana.
   it: Andiamo al mercato domani.
+  en: We're going to the market tomorrow.
 
 culture.es:
 En muchos barrios de Francia, el marché se monta algunas mañanas a la semana, con puestos de fruta, verdura, queso y pan.
 
 culture.it:
 In molti quartieri francesi il mercato si allestisce alcune mattine alla settimana, con bancarelle di frutta, verdura, formaggi e pane, come i mercati rionali italiani.
+
+culture.en:
+In many French neighbourhoods the market is set up a few mornings a week, with stalls selling fruit, vegetables, cheese and bread.

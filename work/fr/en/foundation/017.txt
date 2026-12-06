@@ -6,9 +6,11 @@ bases: es it en
 numeral: Dix-septième leçon
 numeral.pron.es: disè*tyèm* lë*soⁿ*
 numeral.pron.it: dissè*tyèm* lë*ssoⁿ*
+numeral.pron.en: deesseh*tyehm* lë*ssoⁿ*
 title: Qu'est-ce que vous prenez ?
 title.es: ¿Qué van a tomar?
 title.it: Cosa prendete?
+title.en: What will you have?
 
 voices: m f m f m f m f m f m f
 dialogue:
@@ -17,61 +19,85 @@ dialogue:
   pron.es: boⁿ*žu‣r*, byèⁿv*nü*. kès kë vu prë*ne*?
   it: Buongiorno, benvenuti. Cosa prendete (che cos'è che prendete)?
   pron.it: boⁿ*žu‣r*, byèⁿv*nü*. kès kë vu prë*ne*?
+  en: Hello, welcome. What will you have?
+  pron.en: boⁿ*žoo‣r*, byehⁿv*nü*. kehss kë voo prë*nay*?
 - Je prends le plat du jour, s'il vous plaît.
   es: Yo tomo el plato del día (le plat du jour: el menú del día), por favor.
   pron.es: žë praⁿ lë pla dü žu‣r, sil vu plè.
   it: Prendo il piatto del giorno, per favore.
   pron.it: žë praⁿ lë pla dü žu‣r, sil vu plè.
+  en: I'll have the dish of the day, please.
+  pron.en: žë praⁿ lë pla dü žoo‣r, seel voo pleh.
 - Excellent choix ! Très bien. Et comme boisson ?
   es: ¡Excelente elección! Muy bien. ¿Y de bebida? (et comme boisson: y como bebida)
   pron.es: èksè*laⁿ* shua! trè byèⁿ. e kOm bua*soⁿ*?
   it: Ottima scelta! Benissimo. E da bere? (et comme boisson: e come bevanda)
   pron.it: èksè*laⁿ* sciua! trè byèⁿ. e kOm bua*ssoⁿ*?
+  en: Excellent choice! Very good. And to drink?
+  pron.en: ehkseh*laⁿ* shwa! treh byehⁿ. ay kOm bwa*ssoⁿ*?
 - Une carafe d'eau, merci, vous êtes gentil.
   es: Una jarra de agua, gracias, es usted muy amable.
   pron.es: ün ka*raf* do, mèr*si*, vuz‿è‣t žaⁿ*ti*.
   it: Una caraffa d'acqua, grazie, è molto gentile (vous êtes gentil: lei è gentile).
   pron.it: ün ka*raf* do, mèr*si*, vuz‿è‣t žaⁿ*ti*.
+  en: A carafe of water, thank you, you're kind.
+  pron.en: ün ka*raf* doh, mehr*see*, vooz‿eh‣t žaⁿ*tee*.
 - Avec plaisir, un moment. Voilà votre carafe. Vous voulez du pain, ou une bière ?
   es: Con gusto, un momento. Aquí tiene su jarra. ¿Quiere pan o una cerveza?
   pron.es: a*vèk* plè*zi‣r*, œⁿ mo*maⁿ*. vua*la* vOtr(ë) ka*raf*. vu vu*le* dü pèⁿ, u ün byè‣r?
   it: Volentieri, un momento. Ecco la sua caraffa. Vuole del pane o una birra?
   pron.it: a*vèk* plè*zi‣r*, œⁿ mo*maⁿ*. vua*la* vOtr(ë) ka*raf*. vu vu*le* dü pèⁿ, u ün byè‣r?
+  en: With pleasure, one moment. Here you are, your carafe. Would you like some bread, or a beer?
+  pron.en: a*vehk* pleh*zee‣r*, œⁿ moh*maⁿ*. vwa*la* vOtr(ë) ka*raf*. voo voo*lay* dü pehⁿ, oo ün byeh‣r?
 - Oui, du pain, merci.
   es: Sí, pan, gracias.
   pron.es: ui, dü pèⁿ, mèr*si*.
   it: Sì, del pane, grazie.
   pron.it: ui, dü pèⁿ, mèr*si*.
+  en: Yes, some bread, thank you.
+  pron.en: wee, dü pehⁿ, mehr*see*.
 - Et avec le pain, une bouteille de vin ?
   es: ¿Y con el pan, una botella de vino?
   pron.es: e a*vèk* lë pèⁿ, ün bu*tèy* dë vèⁿ?
   it: E con il pane, una bottiglia di vino?
   pron.it: e a*vèk* lë pèⁿ, ün bu*tèy* dë vèⁿ?
+  en: And with the bread, a bottle of wine?
+  pron.en: ay a*vehk* lë pehⁿ, ün boo*tehï* dë vehⁿ?
 - Non, merci, le pain suffit.
   es: No, gracias, con el pan basta.
   pron.es: noⁿ, mèr*si*, lë pèⁿ sü*fi*.
   it: No, grazie, il pane basta.
   pron.it: noⁿ, mèr*si*, lë pèⁿ sü*fi*.
+  en: No, thank you, the bread is enough.
+  pron.en: noⁿ, mehr*see*, lë pehⁿ sü*fee*.
 - Et pour vous, madame ?
   es: ¿Y para usted, señora?
   pron.es: e pu‣r vu, ma*dam*?
   it: E per Lei, signora?
   pron.it: e pu‣r vu, ma*dam*?
+  en: And for you, madam?
+  pron.en: ay poo‣r voo, ma*dam*?
 - Non, merci. Je ne prends rien. Je regarde.
   es: No, gracias. No tomo nada. Miro (je regarde: miro).
   pron.es: noⁿ, mèr*si*. žë në praⁿ ri*èⁿ*. žë rë*gard*.
   it: No, grazie. Non prendo niente. Guardo.
   pron.it: noⁿ, mèr*si*. žë në praⁿ ri*èⁿ*. žë rë*gard*.
+  en: No, thank you. I won't have anything. I'm looking.
+  pron.en: noⁿ, mehr*see*. žë në praⁿ ree*ehⁿ*. žë rë*gard*.
 - Vous regardez ?
   es: ¿Mira usted?
   pron.es: vu rëgar*de*?
   it: Guarda?
   pron.it: vu rëgar*de*?
+  en: Are you looking?
+  pron.en: voo rëgar*day*?
 - Oui, je regarde son assiette. Elle est grande.
   es: Sí, miro su plato. Es grande.
   pron.es: ui, žë rë*gard* soⁿ‿a*syèt*. èl è graⁿd.
   it: Sì, guardo il suo piatto. È grande.
   pron.it: ui, žë rë*gard* soⁿ‿a*ssyèt*. èl è graⁿd.
+  en: Yes, I'm looking at their plate. It's big.
+  pron.en: wee, žë rë*gard* soⁿ‿a*ssyeht*. ehl eh graⁿd.
 
 sounds.es:
 1. Prends se dice praⁿ: la -s final no suena, y la vocal es nasal, como en la línea de je la prends (lección 8). Prenez, en cambio, termina en e: prë*ne*. Las dos formas se oyen distintas aunque se escriban casi igual.
@@ -80,6 +106,10 @@ sounds.es:
 sounds.it:
 1. Prends si dice praⁿ: la -s finale non si sente e la vocale è nasale, come in je la prends (lezione 8). Prenez, invece, finisce in e: prë*ne*. Le due forme si sentono diverse anche se si scrivono quasi uguali.
 2. Assiette si dice a*syèt*: la doppia ss si legge s sorda, come in «sole», e la -tte finale si pronuncia con la sua t, senza una e dietro. È una parola in cui la t si sente.
+
+sounds.en:
+1. The final -ds of prends is silent, and its vowel is nasal: prends → praⁿ, as in je la prends (lesson 8). Prenez, by contrast, ends in -ez, said ay: prë*nay*. The two forms are written almost alike but sound different.
+2. In assiette the double ss is said s, as in sit, not the z of rose, and the final -tte ends in t, its e is silent: a*ssyeht*.
 
 notes.es:
 1. Qu'est-ce que vous prenez ?: «¿qué van a tomar?». Qu'est-ce que es la forma hablada de «¿qué?», como qu'est-ce qu'on mange en la lección 11. Prendre es tomar o coger, y en la carta se usa para todo lo que se come o se bebe. Vous prenez es la forma de usted, y también la de ustedes.
@@ -101,42 +131,65 @@ notes.it:
 7. Son assiette: «il suo piatto». Assiette è femminile, ma davanti a un nome femminile che comincia per vocale il possessivo prende la forma maschile: son, come mon amie (lezione 14, nota 3). In italiano «suo» concorda con il piatto, che è maschile.
 8. Elle est grande: «è grande». Elle è «lei» e si riferisce ad assiette, femminile; grande è il femminile di grand, che nella lezione 10 abbiamo visto come «alto» per le persone. Qui è «grande» per le cose. In italiano grande non cambia tra maschile e femminile: qui il francese sì.
 
+notes.en:
+1. Qu'est-ce que vous prenez ?: "What will you have?" Qu'est-ce que is the spoken form of "what?", as in qu'est-ce qu'on mange (lesson 11). Prendre means "to take" or "to have", and on a menu it covers everything you eat or drink. Vous prenez is the formal "you", and also "you" to several people.
+2. Je prends le plat du jour: "I'll have the dish of the day." Le plat du jour is the dish that changes each day. Le plat is the dish as food; the plate you eat from is l'assiette (note 7).
+3. Et comme boisson ?: "And to drink?" Comme here means "as": comme boisson is "as a drink", and the waiter asks what you will drink.
+4. Une carafe d'eau: "a carafe of water." Carafe is an English word too, for a glass jug. De + eau becomes d'eau: the e of de drops before the vowel, as me does in je m'appelle (lesson 2).
+5. Je ne prends rien: "I won't have anything." Ne ... rien goes round the verb, as in lesson 4 (ne ... pas). English builds it the same way, with "not" before the verb and "anything" after it. The full form of ne ... rien comes in lesson 38.
+6. Je regarde: "I'm looking." Regarder means "to look at", and French does not add a word for "at": je regarde son assiette is "I'm looking at their plate". English needs the "at".
+7. Son assiette: "their plate." Assiette is feminine, but it starts with a vowel, so the possessive takes its masculine form son, as in mon amie (the lesson 14 revision). English must choose "his" or "her" for son; here the owner is not named, so the translation says "their".
+8. Elle est grande: "It's big." Elle is "she", but here it stands for assiette, which is feminine, so English says "it". Grande is the feminine of grand, and English "big" never changes: only the French shows the gender. Grand means "tall" for people, as in le grand monsieur (lesson 10).
+
 ex1:
 - Je prends un café, madame.
   es: Tomo un café, señora.
   it: Prendo un caffè, signora.
+  en: I'll have a coffee, madam.
 - Qu'est-ce que vous regardez ?
   es: ¿Qué mira usted?
   it: Che cosa guarda?
+  en: What are you looking at?
 - Je ne prends pas de café, madame.
   es: No tomo café, señora.
   it: Non prendo caffè, signora.
+  en: I won't have any coffee, madam.
 - Une bière, s'il vous plaît.
   es: Una cerveza, por favor.
   it: Una birra, per favore.
+  en: A beer, please.
 - Elle est grande, la chambre ?
   es: ¿Es grande la habitación?
   it: È grande, la camera?
+  en: Is the room big?
 
 ex2:
 - Qu'est-ce que tu [prends], Léa ?
   es: ¿Qué tomas, Léa?
   it: Cosa prendi, Léa?
+  en: What will you have, Léa? (to a friend)
 - Elle [prend] une carafe d'eau.
   es: Ella toma una jarra de agua.
   it: Prende una caraffa d'acqua.
+  en: She'll have a carafe of water.
 - Comme [boisson], je prends de l'eau.
   es: De bebida, tomo agua.
   it: Da bere, prendo dell'acqua.
+  en: As a drink, I'll have water.
 - Vous ne [prenez] rien ?
   es: ¿No toma usted nada?
   it: Non prende niente?
+  en: Won't you have anything? (formal)
 - Elle est [grande].
   es: Es grande.
   it: È grande.
+  en: It's big.
 
 culture.es:
 En Francia, la carafe d'eau es una jarra de agua del grifo, y suele ser gratuita en los restaurantes: se pide sin dudar, y no hace falta comprar agua embotellada. El pan suele venir con la comida.
 
 culture.it:
 In Francia la carafe d'eau è una caraffa d'acqua del rubinetto, di solito gratuita nei ristoranti: si chiede senza esitare, senza comprare acqua in bottiglia. Il pane di solito arriva con il pasto, e non si paga il coperto, che in Francia non esiste.
+
+culture.en:
+In France a carafe d'eau is a jug of tap water, usually free in restaurants: you can ask for one without hesitation, and there is no need to buy bottled water. Bread usually comes with the meal.

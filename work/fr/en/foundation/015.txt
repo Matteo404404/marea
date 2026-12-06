@@ -6,9 +6,11 @@ bases: es it en
 numeral: Quinzième leçon
 numeral.pron.es: kèⁿ*zyèm* lë*soⁿ*
 numeral.pron.it: kèⁿ*zyèm* lë*ssoⁿ*
+numeral.pron.en: kehⁿ*zyehm* lë*ssoⁿ*
 title: Allô ?
 title.es: ¿Diga?
 title.it: Pronto?
+title.en: Hello?
 
 voices: f m f m f m f m f
 dialogue:
@@ -17,46 +19,64 @@ dialogue:
   pron.es: a*lo*? boⁿ*žu‣r*, žë vu*drè* par*le* a më*syø* dü*raⁿ*.
   it: Pronto? Buongiorno, vorrei parlare con il signor Durand (parlare a).
   pron.it: a*lo*? boⁿ*žu‣r*, žë vu*drè* par*le* a më*ssyø* dü*raⁿ*.
+  en: Hello? Hello, I'd like to speak to Mr Durand.
+  pron.en: a*loh*? boⁿ*žoo‣r*, žë voo*dreh* par*lay* a më*ssyø* dü*raⁿ*.
 - Il n'est pas là. C'est de la part de qui ?
   es: No está (él no está ahí). ¿De parte de quién (¿es de la parte de quién?)?
   pron.es: il nè pa la. sè dë la pa‣r dë ki?
   it: Non c'è (non è là). Da parte di chi (è da parte di chi)?
   pron.it: il nè pa la. sè dë la pa‣r dë ki?
+  en: He's not in (he is not there). Who's calling?
+  pron.en: eel neh pa la. seh dë la pa‣r dë kee?
 - Ah bon. De madame Roux. Il rentre à quelle heure ?
   es: Ah, vale (ah, bueno). De la señora Roux. ¿A qué hora vuelve a casa?
   pron.es: a boⁿ. dë ma*dam* ru. il raⁿtr a kèl œ‣r?
   it: Ah, bene (ah, buono). Della signora Roux. A che ora rientra?
   pron.it: a boⁿ. dë ma*dam* ru. il raⁿtr a kèl œ‣r?
+  en: Oh, right. From Mrs Roux. What time does he get back?
+  pron.en: a boⁿ. dë ma*dam* roo. eel raⁿtr a kehl œ‣r?
 - Je ne sais pas. Il est au travail.
   es: No lo sé. Está en el trabajo (literalmente: él está al trabajo).
   pron.es: žë në sè pa. il èt‿o tra*vay*.
   it: Non lo so. È al lavoro (il est au travail: è al lavoro).
   pron.it: žë në sè pa. il èt‿o tra*vay*.
+  en: I don't know. He's at work.
+  pron.en: žë në seh pa. eel eht‿oh tra*vaï*.
 - Il travaille où ?
   es: ¿Dónde trabaja?
   pron.es: il tra*vay* u?
   it: Dove lavora?
   pron.it: il tra*vay* u?
+  en: Where does he work?
+  pron.en: eel tra*vaï* oo?
 - Au bureau, à côté de la banque.
   es: En la oficina, al lado del banco.
   pron.es: o bü*ro*, a ko*te* dë la baⁿk.
   it: In ufficio, accanto alla banca.
   pron.it: o bü*ro*, a ko*te* dë la baⁿk.
+  en: At the office, next to the bank.
+  pron.en: oh bü*roh*, a koh*tay* dë la baⁿk.
 - Pardon. Vous êtes son frère ?
   es: Perdone. ¿Es usted su hermano?
   pron.es: par*doⁿ*. vuz‿è‣t soⁿ frè‣r?
   it: Scusi. Lei è suo fratello?
   pron.it: par*doⁿ*. vuz‿è‣t soⁿ frè‣r?
+  en: Excuse me. Are you his brother?
+  pron.en: par*doⁿ*. vooz‿eh‣t soⁿ freh‣r?
 - Non, je suis le plombier. Il y a de l'eau dans la cuisine, près de la fenêtre.
   es: No, soy el fontanero. Hay agua en la cocina, cerca de la ventana (il y a: hay).
   pron.es: noⁿ, žë süi lë ploⁿ*bye*. il ya dë lo daⁿ la küi*zin*, prè dë la fë*nè‣tr*(ë).
   it: No, sono l'idraulico. C'è acqua in cucina, vicino alla finestra (il y a: c'è).
   pron.it: noⁿ, žë süi lë ploⁿ*bye*. il ya dë lo daⁿ la küi*zin*, prè dë la fë*nè‣tr*(ë).
+  en: No, I'm the plumber. There's water in the kitchen, near the window.
+  pron.en: noⁿ, žë süee lë ploⁿ*byay*. eel ya dë loh daⁿ la küee*zeen*, preh dë la fë*neh‣tr*(ë).
 - Le plombier ? Alors je rappelle demain.
   es: ¿El fontanero? Pues llamo mañana.
   pron.es: lë ploⁿ*bye*? a*lO‣r* žë ra*pèl* dë*mèⁿ*.
   it: L'idraulico? Allora richiamo domani.
   pron.it: lë ploⁿ*bye*? a*lO‣r* žë ra*pèl* dë*mèⁿ*.
+  en: The plumber? Then I'll call back tomorrow.
+  pron.en: lë ploⁿ*byay*? a*lO‣r* žë ra*pehl* dë*mehⁿ*.
 
 sounds.es:
 1. La r de rentrer se dice al fondo de la garganta, nunca con la punta de la lengua, y la -er final sí suena e: rentrer → raⁿ*tre*.
@@ -67,6 +87,11 @@ sounds.it:
 1. La r di rentrer si dice in gola, come la r moscia, mai con la punta della lingua. Nei verbi in -er la r finale non si sente, ma la e sì: rentrer si legge raⁿ*tre*.
 2. La m di plombier non si pronuncia: la o diventa nasale, come in bon (lezione 1), ma la b si sente: plombier si legge ploⁿ*bye*.
 3. Demain finisce in -ain, che si dice èⁿ come in pain (lezione 6): dë*mèⁿ*. È una vocale nasale, non una e seguita da una n.
+
+sounds.en:
+1. The r of rentrer is said at the back of the throat, never with the tip of the tongue. The ending -er is ay, and its final r is silent: rentrer → raⁿ*tray*.
+2. The m of plombier is not said: the o turns nasal, as in bonjour (lesson 1), but the b is heard, and the -ier ending is one syllable, the y of yes and then ay: plombier → ploⁿ*byay*.
+3. Demain ends in -ain, said ehⁿ as in pain (lesson 6): dë*mehⁿ*. It is a nasal vowel with no n said, not an e followed by an n, and unlike English main the n is not sounded.
 
 notes.es:
 1. Allô: ya lo viste en la lección 9, al contestar el teléfono. Es la forma de decir «¿diga?» en Francia, y solo se dice por teléfono.
@@ -88,42 +113,65 @@ notes.it:
 7. Vous êtes son frère ?: «è suo fratello?». Son è «suo»: come in italiano concorda con la cosa posseduta, son frère, «suo fratello», e sa femme, «sua moglie», nella lezione 10. Serve qui per chiedere se chi risponde è della famiglia.
 8. Le plombier: «l'idraulico». È maschile, quindi vuole le. Alors vuol dire «allora», e rappeler è «richiamare»: il prefisso re- indica che l'azione si ripete, come il ri- di «richiamare».
 
+notes.en:
+1. Allô: you met it in lesson 9. It is said only on the phone, where English says "Hello?"; face to face, French says bonjour.
+2. Je voudrais parler à monsieur Durand: "I'd like to speak to Mr Durand." Je voudrais is the polite form of vouloir, "to want", and English builds it with would too: I'd like, I would like. You will see it again in lesson 30; the conditional, the tense of would, comes in lesson 91. Parler takes à before the person, as "speak to" does in English; the topic takes de, as in "speak about".
+3. Il n'est pas là: "He's not in." Être là means to be there, and it is used for someone who is not at their place. The ne ... pas goes round the verb, as in lesson 4 (n'est pas).
+4. C'est de la part de qui ?: "Who's calling?" The literal sense is "on whose part?": la part is a share or a part, and de la part de means "on behalf of", that is "from", the person who sends the message. Qui is "who", as in c'est qui ? (lesson 10).
+5. Il rentre à quelle heure ?: "What time does he get back?" Rentrer means to get back, to go home again or back to work. It is not entrer, to go in: English "enter" is the word for that. Quelle heure, "what time", is from lesson 11.
+6. Je ne sais pas: "I don't know." Sais is the I form of savoir, "to know" a fact or how to do something. English has one "know" for savoir and connaître; the difference with connaître, to know a person or a place, comes in lesson 33, and the whole savoir table in lesson 21.
+7. Vous êtes son frère ?: "Are you his brother?" Son means "his" or "her", and it agrees with the thing owned, not with the owner, as in sa femme (lesson 10). The question asks whether the person who answers is part of the family.
+8. Le plombier: "the plumber". It is masculine, so le. Plombier is close to English "plumber": both come from the Latin plumbum, lead. Alors is "so" or "then", and rappeler is "to call back": the prefix re- means "again", as in English "rewrite".
+
 ex1:
 - Je voudrais un café, s'il vous plaît.
   es: Quisiera un café, por favor.
   it: Vorrei un caffè, per favore.
+  en: I'd like a coffee, please.
 - Il rentre demain, monsieur ?
   es: ¿Vuelve mañana, señor?
   it: Rientra domani, signore?
+  en: Does he get back tomorrow, sir?
 - Je ne sais pas où est la gare.
   es: No sé dónde está la estación.
   it: Non so dov'è la stazione.
+  en: I don't know where the train station is.
 - Vous êtes le plombier ?
   es: ¿Es usted el fontanero?
   it: Lei è l'idraulico?
+  en: Are you the plumber?
 - Je suis la femme de monsieur Durand.
   es: Soy la mujer del señor Durand.
   it: Sono la moglie del signor Durand.
+  en: I'm Mr Durand's wife.
 
 ex2:
 - Je [voudrais] parler à monsieur Durand.
   es: Quisiera hablar con el señor Durand.
   it: Vorrei parlare con il signor Durand.
+  en: I'd like to speak to Mr Durand.
 - Madame Roux n'est [pas] au bureau.
   es: La señora Roux no está en la oficina.
   it: La signora Roux non è in ufficio.
+  en: Mrs Roux isn't at the office.
 - C'est de la [part] de qui ?
   es: ¿De parte de quién?
   it: Da parte di chi?
+  en: On whose behalf is it?
 - Je [rappelle] demain.
   es: Vuelvo a llamar mañana.
   it: Richiamo domani.
+  en: I'll call back tomorrow.
 - Je ne [sais] pas où il travaille.
   es: No sé dónde trabaja.
   it: Non so dove lavora.
+  en: I don't know where he works.
 
 culture.es:
 Al teléfono, los números franceses se dicen por parejas de cifras, no una a una. Los móviles empiezan siempre por 06 o 07, y los teléfonos de casa empiezan por otras cifras.
 
 culture.it:
 In Francia i numeri di telefono hanno dieci cifre e si dicono a coppie, non una per una. I cellulari cominciano sempre per 06 o 07, mentre i telefoni fissi hanno altre cifre iniziali (per esempio 01 a Parigi). In Italia i cellulari cominciano per 3 e i fissi per 0.
+
+culture.en:
+In France phone numbers have ten digits and are said in pairs, not one digit at a time: 06 12 34 56 78 is zéro six, douze, trente-quatre, cinquante-six, soixante-dix-huit. Mobile (American: cell phone) numbers always start with 06 or 07; landlines start with other digits, and 01 is Paris and its region.
