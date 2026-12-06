@@ -6,9 +6,11 @@ bases: es it en
 numeral: Trente-neuvième leçon
 numeral.pron.es: traⁿtnœ*vyèm* lë*soⁿ*
 numeral.pron.it: traⁿtnœ*vyèm* lë*ssoⁿ*
+numeral.pron.en: traⁿtnœ*vyehm* lë*ssoⁿ*
 title: Quelle heure est-il ?
 title.es: ¿Qué hora es?
 title.it: Che ore sono?
+title.en: What time is it?
 
 voices: f m f m f m f m f m f m f m f m
 
@@ -18,65 +20,89 @@ dialogue:
   pron.es: pa*pi* …
   it: Nonno, che ore sono adesso?
   pron.it: pa*pi* …
+  en: Grandad, what time is it now?
+  pron.en: pa*pee* …
 - Regarde l'horloge.
   es: Mira el reloj.
   it: Guarda l'orologio.
+  en: Look at the clock.
 - Où ça ?
   es: ¿Dónde? (¿dónde eso?)
   it: Dove?
+  en: Where?
 - Là, au-dessus de la porte de la cuisine.
   es: Ahí, encima de la puerta de la cocina.
   pron.es: … odë*sü* … pOrt …
   it: Lì, sopra la porta della cucina.
   pron.it: … odë*ssü* … pOrt …
+  en: There, above the kitchen door.
+  pron.en: … ohdë*ssü* … pOrt …
 - Elle est très grande, cette horloge, non ?
   es: Es muy grande este reloj, ¿no?
   it: È molto grande quest'orologio, no?
+  en: It's very big, this clock, isn't it?
 - Oui, elle est là depuis toujours. Elle a vu tant de choses.
   es: Sí, está ahí desde siempre. Ha visto tantísimas cosas.
   it: Sì, è lì da sempre. Ha visto tante cose.
+  en: Yes, it's always been there. It has seen so many things.
 - La petite aiguille est sur le quatre.
   es: La aguja pequeña está en el cuatro.
   pron.es: … pë*tit* è*güiy* … katr(ë)
   it: La lancetta piccola è sul quattro.
   pron.it: … pë*tit* è*güiy* … katr(ë)
+  en: The little hand is on the four.
+  pron.en: … pë*teet* eh*güeeï* … katr(ë)
 - Et la grande aiguille ?
   es: ¿Y la aguja grande?
   it: E la lancetta grande?
+  en: And the big hand?
 - Sur le douze, tout en haut.
   es: En el doce, arriba del todo.
   pron.es: … du‣z … o
   it: Sul dodici, in cima.
   pron.it: … du‣z … o
+  en: On the twelve, right at the top.
+  pron.en: … doo‣z … oh
 - Alors il est...
   es: Entonces son las... (entonces es...)
   it: Allora sono le... (allora è...)
+  en: So it's...
 - Quatre heures !
   es: ¡Las cuatro!
   it: Le quattro!
+  en: Four o'clock!
 - Bravo. Et à quatre heures, qu'est-ce qu'on fait tous les jours ?
   es: Muy bien. ¿Y a las cuatro, qué hacemos todos los días?
   it: Bravo. E alle quattro, che cosa facciamo tutti i giorni?
+  en: Well done. And at four o'clock, what do we do every day?
 - On mange le goûter dans la cuisine ! Je mets la table, viens avec moi !
   es: ¡Merendamos (comemos la merienda) en la cocina! Pongo la mesa, ¡ven conmigo!
   it: Mangiamo la merenda in cucina! Apparecchio io, vieni con me!
+  en: We're having our snack in the kitchen! I'm laying the table, come with me!
 - Et qu'est-ce que tu veux pour le goûter ?
   es: ¿Y qué quieres para merendar?
   it: E che cosa vuoi per la merenda?
+  en: And what do you want for your snack?
 - Un pain au chocolat, comme d'habitude ! Avec un grand verre de lait, je suis heureuse.
   es: ¡Un pan con chocolate, como siempre! Con un vaso grande de leche, ¡qué feliz estoy!
   it: Un pain au chocolat, come al solito! Con un bicchiere grande di latte, sono felice.
+  en: A pain au chocolat, as usual! With a big glass of milk, I'm happy.
 - Tu vois ? Tu sais lire l'heure.
   es: ¿Lo ves? Sabes leer la hora.
   pron.es: … li‣r …
   it: Vedi? Sai leggere l'ora.
   pron.it: … li‣r …
+  en: See? You know how to tell the time.
+  pron.en: … lee‣r …
 
 sounds.es:
 1. Aiguille se dice è*güiy*: la u se pronuncia con la ü francesa, y la -ille final suena y, como la y de «hay».
 
 sounds.it:
 1. Aiguille si dice è*güiy*: la u si pronuncia con la ü francese, e la -ille finale suona y, come la i di «ieri».
+
+sounds.en:
+1. Aiguille is eh*güeeï*: the u is the French ü, and the -ille is eeï: the vowel ee, then the y of "yes".
 
 notes.es:
 1. Papi, quelle heure est-il ?: papi, aquí, es «abuelito», y no «papá». Quelle heure es «qué hora», que ya viste en la lección 11. Est-il es la pregunta con inversión, como Où allez-vous en la lección 32.
@@ -98,42 +124,64 @@ notes.it:
 7. Tu sais lire l'heure: savoir più un infinito vuol dire «saper fare»: tu sais lire è «sai leggere». L'heure è «l'ora», come in Quelle heure est-il.
 8. Midi e minuit sono «mezzogiorno» e «mezzanotte». Negli orari dei treni il francese conta le ore fino a ventiquattro: seize heures è «le sedici», come nei tabelloni dei treni in Italia.
 
+notes.en:
+1. Papi, quelle heure est-il ?: papi is "Grandad" here (American "Grandpa"), not "Dad", which is papa. Quelle heure is "what time", and you met it in lesson 11. Est-il is the question with inversion: the verb comes before the pronoun, joined with a hyphen, as in English "is it?".
+2. Regarde l'horloge: regarde is the tu form of regarder, "to look at", and English needs the "at" that French does not show. L'horloge is the clock on the wall; a wristwatch is la montre.
+3. La petite aiguille est sur le quatre: l'aiguille is the "hand" of a clock, and petite agrees with it: "the little hand". Sur is "on": sur le quatre is "on the four".
+4. Et la grande ? Sur le douze: la grande is "the big hand", and it is feminine like aiguille: la grande, not le grand. Sur le douze is "on the twelve".
+5. Alors il est... Quatre heures !: il est is "it's", as in English. French puts heures after the number, where English has "o'clock": quatre heures is "four o'clock". Il est une heure keeps the singular: "it's one o'clock". Moins dix is "ten to": neuf heures moins dix is "ten to nine".
+6. Et à quatre heures, qu'est-ce qu'on fait ? On mange le goûter: on is "we" in everyday speech, with the verb in the he or she form: on mange is "we eat". It is not the formal English "one". Le goûter is the afternoon snack, eaten at about four o'clock; English has no single word for it, so the course says "snack".
+7. Tu sais lire l'heure: savoir with an infinitive means "to know how to": tu sais lire is "you know how to read", and lire l'heure is "to tell the time", literally "to read the time".
+
 ex1:
 - Il est une heure, papa.
   es: Es la una, papá.
   it: È l'una, papà.
+  en: It's one o'clock, Dad.
 - Il est neuf heures moins dix.
   es: Son las nueve menos diez.
   it: Sono le nove meno dieci.
+  en: It's ten to nine.
 - Le goûter est à quatre heures.
   es: La merienda es a las cuatro.
   it: La merenda è alle quattro.
+  en: The snack is at four o'clock.
 - Tu sais lire, mon petit ?
   es: ¿Sabes leer, pequeño?
   it: Sai leggere, piccolo mio?
+  en: Do you know how to read, my little one?
 - Regardez l'horloge, madame.
   es: Mire el reloj, señora.
   it: Guardi l'orologio, signora.
+  en: Look at the clock, madam.
 
 ex2:
 - Il est [trois] heures.
   es: Son las tres.
   it: Sono le tre.
+  en: It's three o'clock.
 - La grande [aiguille] est sur le douze.
   es: La aguja grande está en el doce.
   it: La lancetta grande è sul dodici.
+  en: The big hand is on the twelve.
 - [Quelle] heure est-il à Séville ?
   es: ¿Qué hora es en Sevilla?
   it: Che ore sono a Siviglia?
+  en: What time is it in Seville?
 - Je [mange] un pain au chocolat.
   es: Como un pan con chocolate.
   it: Mangio un pain au chocolat.
+  en: I'm eating a pain au chocolat.
 - Papa [sait] lire l'heure sur l'horloge.
   es: Papá sabe leer la hora en el reloj.
   it: Papà sa leggere l'ora sull'orologio.
+  en: Dad knows how to tell the time on the clock.
 
 culture.es:
 El goûter es la merienda que se toma por la tarde, al salir del colegio, y puede ser pan con chocolate o un pain au chocolat.
 
 culture.it:
 Il goûter è la merenda del pomeriggio, che si fa al rientro da scuola, e può essere pane e cioccolata o un pain au chocolat.
+
+culture.en:
+The goûter is the afternoon snack, eaten when children get home from school. It can be bread and chocolate, or a pain au chocolat, a pastry with a chocolate filling.

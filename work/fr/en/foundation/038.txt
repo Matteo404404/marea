@@ -6,9 +6,11 @@ bases: es it en
 numeral: Trente-huitième leçon
 numeral.pron.es: traⁿtüi*syèm* lë*soⁿ*
 numeral.pron.it: traⁿtüi*ssyèm* lë*ssoⁿ*
+numeral.pron.en: traⁿtüee*ssyehm* lë*ssoⁿ*
 title: Jamais le dimanche
 title.es: Nunca los domingos
 title.it: Mai la domenica
+title.en: Never on Sundays
 
 voices: f m f m f m f m f m f m f m f m
 
@@ -18,67 +20,92 @@ dialogue:
   pron.es: … u*vre* …
   it: Lei apre la domenica mattina?
   pron.it: … u*vre* …
+  en: Do you open on Sunday mornings?
+  pron.en: … oo*vray* …
 - Jamais.
   es: Nunca.
   it: Mai.
+  en: Never.
 - Et le lundi soir ?
   es: ¿Y los lunes por la noche?
   it: E il lunedì sera?
+  en: And on Monday evenings?
 - Plus. Depuis l'année dernière, je ferme le lundi. Ça me laisse le temps de me reposer.
   es: Ya no (más). Desde el año pasado cierro los lunes. Así tengo tiempo para descansar (me deja el tiempo de descansar).
   it: Non più. Dall'anno scorso chiudo il lunedì. Così ho tempo per riposarmi.
+  en: Not any more. I've been closing on Mondays since last year. That gives me time to rest.
 - Vous avez des journaux étrangers aussi ?
   es: ¿Tiene también periódicos extranjeros?
   pron.es: … žur*no* etraⁿ*že* …
   it: Lei ha anche giornali stranieri?
   pron.it: … žur*no* etraⁿ*že* …
+  en: Do you have foreign newspapers as well?
+  pron.en: … žoor*noh* aytraⁿ*žay* …
 - Je n'ai plus de journaux étrangers depuis longtemps, c'est dommage.
   es: Ya no tengo periódicos extranjeros desde hace mucho tiempo, qué lástima.
   it: Non ho più giornali stranieri da molto tempo, peccato.
+  en: I haven't had any foreign newspapers for a long time, what a shame.
 - Des cartes postales pour ma fille à Lyon ?
   es: ¿Postales para mi hija en Lyon?
   pron.es: … pOs*tal* … fiy … lyoⁿ
   it: Cartoline per mia figlia a Lione?
   pron.it: … pOs*tal* … fiy … lyoⁿ
+  en: Postcards for my daughter in Lyon?
+  pron.en: … pOs*tal* … feeï … lyoⁿ
 - Personne n'achète de cartes postales, c'est triste, quand même.
   es: Nadie compra postales (nadie no compra), qué pena (es triste), de todas formas.
   it: Nessuno compra cartoline, che peccato (è triste), comunque.
+  en: Nobody buys postcards, that's sad, all the same.
 - Et les magazines ?
   es: ¿Y las revistas?
   pron.es: … maga*zin*
   it: E le riviste?
   pron.it: … maga*zin*
+  en: And magazines?
+  pron.en: … maga*zeen*
 - Personne non plus.
   es: Nadie tampoco.
   it: Nessuno neanche.
+  en: Nobody either.
 - Vous vendez quelque chose ce matin ?
   es: ¿Vende algo esta mañana?
   pron.es: … vaⁿ*de* kèlkë sho‣z …
   it: Lei vende qualcosa stamattina?
   pron.it: … vaⁿ*de* kèlkë scio‣z …
+  en: Are you selling anything this morning?
+  pron.en: … vaⁿ*day* kehlkë shoh‣z …
 - Rien. Je ne vends plus rien depuis un moment, c'est comme ça.
   es: Nada. Ya no vendo nada desde hace un rato, es así (c'est comme ça).
   it: Niente. Non vendo più niente da un po', è così.
+  en: Nothing. I haven't sold anything for a while, that's how it is.
 - Vous êtes seul toute la journée dans ce petit endroit ?
   es: ¿Está usted solo todo el día en este sitio pequeño?
   it: Lei è solo tutto il giorno in questo posticino?
+  en: Are you on your own all day in this little place?
 - Oui, je reste ici toute la journée, et je suis content.
   es: Sí, me quedo aquí todo el día, y estoy contento.
   it: Sì, resto qui tutto il giorno, e sono contento.
+  en: Yes, I stay here all day, and I'm pleased.
 - Alors qu'est-ce que vous faites ici tous les jours ?
   es: Entonces, ¿qué hace aquí todos los días?
   it: Allora, che cosa fa qui tutti i giorni?
+  en: So what do you do here every day?
 - Je réponds aux questions.
   es: Contesto a las preguntas.
   pron.es: … re*poⁿ* …
   it: Rispondo alle domande.
   pron.it: … re*poⁿ* …
+  en: I answer questions.
+  pron.en: … ray*poⁿ* …
 
 sounds.es:
 1. Journaux se dice žur*no*: el final -aux suena una o cerrada, y la -x no suena. Étrangers se dice etraⁿ*že*: la g delante de e suena ž, la misma de bonjour (lección 1).
 
 sounds.it:
 1. Journaux si dice žur*no*: la -aux finale suona una o chiusa, e la -x non si sente. Étrangers si dice etraⁿ*že*: la g davanti a e suona ž, come in bonjour (lezione 1).
+
+sounds.en:
+1. Journaux is žoor*noh*: the final -aux is a steady oh, and the -x is not said. Étrangers is aytraⁿ*žay*: the g before e is ž, the sound of the j in bonjour (lesson 1).
 
 notes.es:
 1. Vous ouvrez le dimanche ?: ouvrir es «abrir», y ouvrez es la forma de usted. Le dimanche es «los domingos» cuando se habla de lo que se hace cada semana, igual que en español.
@@ -102,42 +129,67 @@ notes.it:
 8. Je réponds aux questions: répondre è «rispondere», e à + les diventa aux, come «a + le» diventa «alle»: aux questions, «alle domande».
 9. Nel parlato il ne spesso cade: je sais pas, c'est pas loin, al posto di je ne sais pas, ce n'est pas loin. Per iscritto va sempre, e in questo corso anche. In italiano c'è solo non, quindi il «ne» è una parola in più da ricordare.
 
+notes.en:
+1. Vous ouvrez le dimanche ?: "Do you open on Sundays?". Ouvrir means "to open", and ouvrez is the vous form, for a stranger or a shopkeeper. Le dimanche means "on Sundays" for what happens every week: French keeps the article, where English has only "on".
+2. Jamais: "never". Plus, said on its own in the answer, means "not any more". Without a verb, jamais and plus mean the same as in a full sentence: Et le lundi soir ? Plus.
+3. Depuis l'année dernière: depuis takes the present, je ferme, where English uses the present perfect: "I've been closing since last year". You met depuis with vingt minutes in lesson 16. L'année dernière is "last year", and dernier means "last" here too.
+4. Je n'ai plus de journaux étrangers: ne ... plus goes round the verb, here avoir: n'ai plus is "I have no more", or "I haven't any more". After a negation des becomes de, as in pas de lait (lesson 12): de journaux. Le journal is "the newspaper", not "a journal" (a diary or a learned periodical).
+5. Des cartes postales: la carte postale is "the postcard". Carte on its own is "the card", "the map" or the menu in a restaurant. Étranger means "foreign", and it can also mean "a stranger".
+6. Personne n'achète de cartes postales: personne, "nobody", is the subject, and it goes with ne before the verb: personne ne + verb, so n'achète. In lesson 8 personne meant "person" (pour une personne); here it means "nobody".
+7. Vous vendez quelque chose ? Rien. Je ne vends plus rien: quelque chose is "something" and rien is "nothing". Ne ... plus rien is "not ... anything any more": ne goes before the verb, and plus and rien after it. English keeps one "not", and uses "anything" where French uses rien.
+8. Je reste ici toute la journée: rester means "to stay", not "to rest": to rest is se reposer, as in me reposer in the fourth line. La journée is "the day" (see lesson 36).
+9. Je réponds aux questions: répondre means "to answer", and it takes à: répondre à quelqu'un. Aux is à + les (lesson 18). English "answer" takes no "to": "I answer questions".
+10. In speech the ne is often dropped: je sais pas, c'est pas loin, for je ne sais pas, ce n'est pas loin. In writing it stays, and so it does in this course.
+
 ex1:
 - Vous ouvrez le lundi, madame ?
   es: ¿Abre usted los lunes, señora?
   it: Apre il lunedì, signora?
+  en: Do you open on Mondays, madam?
 - Je n'ai plus de pain, monsieur.
   es: Ya no tengo pan, señor.
   it: Non ho più pane, signore.
+  en: I have no more bread, sir.
 - Personne ne répond, monsieur.
   es: No contesta nadie, señor.
   it: Non risponde nessuno, signore.
+  en: Nobody answers, sir.
 - Vous ne vendez rien le lundi, madame ?
   es: ¿No vende nada los lunes, señora?
   it: Non vende niente il lunedì, signora?
+  en: You don't sell anything on Mondays, madam?
 - Vous prenez quelque chose ?
   es: ¿Toma usted algo?
   it: Prende qualcosa?
+  en: Are you having something?
 
 ex2:
 - Je n'[ouvre] jamais le lundi.
   es: No abro nunca los lunes.
   it: Non apro mai il lunedì.
+  en: I never open on Mondays.
 - Je n'ai [plus] de cartes postales.
   es: Ya no tengo postales.
   it: Non ho più cartoline.
+  en: I have no more postcards.
 - [Personne] ne répond ici, c'est triste.
   es: Nadie contesta aquí, qué pena.
   it: Nessuno risponde qui, che peccato.
+  en: Nobody answers here, it's sad.
 - Il ne ferme [plus] le lundi.
   es: Ya no cierra los lunes.
   it: Non chiude più il lunedì.
+  en: He doesn't close on Mondays any more.
 - Je réponds [aux] amis de ma fille.
   es: Contesto a los amigos de mi hija.
   it: Rispondo agli amici di mia figlia.
+  en: I answer my daughter's friends.
 
 culture.es:
 En Francia el kiosque à journaux, el quiosco de prensa, vende periódicos nacionales, revistas y postales. Entre los diarios de tirada nacional están Le Monde, Le Figaro y Libération, y entre los regionales, Ouest-France es uno de los más leídos.
 
 culture.it:
 In Francia il kiosque à journaux, l'edicola, vende quotidiani nazionali, riviste e cartoline. Tra i quotidiani nazionali ci sono Le Monde, Le Figaro e Libération, e tra quelli regionali Ouest-France è uno dei più letti.
+
+culture.en:
+In France the newsstand, the kiosque à journaux, sells national newspapers, magazines and postcards. Among the national dailies are Le Monde, Le Figaro and Libération, and among the regional ones, Ouest-France is one of the most widely read.

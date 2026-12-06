@@ -6,9 +6,11 @@ bases: es it en
 numeral: Quarantième leçon
 numeral.pron.es: karaⁿ*syèm* lë*soⁿ*
 numeral.pron.it: karaⁿ*syèm* lë*ssoⁿ*
+numeral.pron.en: karaⁿ*ssyehm* lë*ssoⁿ*
 title: Depuis combien de temps ?
 title.es: ¿Cuánto tiempo hace?
 title.it: Da quanto tempo?
+title.en: For how long?
 
 voices: f m f m f m f m f m f m f m f m f
 
@@ -16,72 +18,98 @@ dialogue:
 - Vous attendez depuis longtemps ici ?
   es: ¿Lleva mucho rato esperando aquí? (¿espera desde mucho tiempo aquí?)
   it: Lei aspetta da molto qui?
+  en: Have you been waiting here for a long time?
 - Depuis une heure, oui, et ça commence à être long.
   es: Desde hace una hora (desde una hora), sí, y ya empieza a hacerse largo.
   it: Da un'ora, sì, e comincia a essere lungo.
+  en: Yes, for an hour, and it's starting to feel long.
 - Une heure ! Moi, j'attends depuis vingt minutes. Vous êtes malade ?
   es: ¡Una hora! Yo llevo veinte minutos esperando. ¿Está usted enfermo?
   pron.es: … ma*lad*
   it: Un'ora! Io aspetto da venti minuti. Lei è malato?
   pron.it: … ma*lad*
+  en: An hour! I've been waiting for twenty minutes. Are you ill?
+  pron.en: … ma*lad*
 - J'ai mal à la gorge depuis trois jours.
   es: Me duele la garganta (tengo mal en la garganta) desde hace tres días.
   pron.es: … gOrž …
   it: Ho mal di gola da tre giorni.
   pron.it: … gOrž …
+  en: I've had a sore throat for three days.
+  pron.en: … gOrž …
 - Oh, ce n'est pas agréable. Vous avez pris quelque chose ?
   es: Vaya, qué desagradable. ¿Ha tomado algo?
   it: Oh, non è piacevole. Ha preso qualcosa?
+  en: Oh, that's not nice. Have you taken anything?
 - Oui, un médicament, mais il ne fait pas encore effet.
   es: Sí, un medicamento, pero todavía no hace efecto.
   it: Sì, una medicina, ma non fa ancora effetto.
+  en: Yes, a medicine, but it hasn't taken effect yet.
 - Ah. Moi, je suis arrivée il y a vingt minutes, et...
   es: Ah. Yo llegué hace (hay) veinte minutos, y...
   pron.es: … ari*ve* …
   it: Ah. Io sono arrivata venti minuti fa (c'è venti minuti), e...
   pron.it: … ari*ve* …
+  en: Ah. I arrived twenty minutes ago, and...
+  pron.en: … aree*vay* …
 - Et vous avez mal où ?
   es: ¿Y a usted dónde le duele? (¿y usted tiene mal dónde?)
   it: E Lei, dove le fa male? (e Lei ha male dove?)
+  en: And where are you hurting?
 - Nulle part, je vais très bien.
   es: En ninguna parte, estoy muy bien.
   it: Da nessuna parte, sto molto bene.
+  en: Nowhere, I'm fine.
 - Vous venez pour un certificat ?
   es: ¿Viene por un certificado?
   pron.es: … vë*ne* … sèrtifi*ka*
   it: Viene per un certificato?
   pron.it: … vë*ne* … sèrtifi*ka*
+  en: Are you here for a certificate?
+  pron.en: … vë*nay* … sehrteefee*ka*
 - Non, pas pour ça, je viens pour autre chose.
   es: No, no es por eso, vengo por otra cosa.
   it: No, non per quello, vengo per altro.
+  en: No, not for that, I'm here for something else.
 - Pour un vaccin ?
   es: ¿Por una vacuna?
   pron.es: … vak*sèⁿ*
   it: Per un vaccino?
   pron.it: … vak*sèⁿ*
+  en: For a vaccine?
+  pron.en: … vak*sehⁿ*
 - Non plus, rien de grave.
   es: Tampoco, nada grave.
   it: Neanche, niente di grave.
+  en: Not that either, nothing serious.
 - Alors pourquoi vous attendez si longtemps ?
   es: Entonces, ¿por qué espera tanto?
   it: Allora perché aspetta così a lungo?
+  en: So why are you waiting so long?
 - J'attends le docteur, il va arriver dans une minute, sûrement.
   es: Espero al médico, ya viene (va a llegar) dentro de un minuto, seguro.
   it: Aspetto il medico, sta per arrivare (va ad arrivare) tra un minuto, di sicuro.
+  en: I'm waiting for the doctor, he's going to arrive in a minute, I'm sure.
 - Comme nous tous, ici, dans cette salle.
   es: Como todos nosotros, aquí, en esta sala.
   it: Come tutti noi, qui, in questa sala.
+  en: Like all of us, here in this room.
 - Pour déjeuner. C'est mon mari.
   es: Para almorzar. Es mi marido.
   pron.es: … dežø*ne* … ma*ri*
   it: Per pranzare. È mio marito.
   pron.it: … dežø*ne* … ma*ri*
+  en: For lunch. It's my husband.
+  pron.en: … dayžø*nay* … ma*ree*
 
 sounds.es:
 1. Longtemps se dice loⁿ*taⁿ*: la g no suena, y la o y la a son nasales: el aire sale por la nariz y no se oyen la n ni la m.
 
 sounds.it:
 1. Longtemps si dice loⁿ*taⁿ*: la g non si sente, e la o e la a sono nasali: l'aria esce dal naso, senza che si sentano la n né la m.
+
+sounds.en:
+1. Longtemps is loⁿ*taⁿ*: the g is silent, so are the p and s of -temps, and the o and a are nasal: no n and no m, and no "ng" as in English "long".
 
 notes.es:
 1. Vous attendez depuis longtemps ?: depuis con presente sirve para lo que sigue pasando: vous attendez es «lleva usted esperando». Longtemps es «mucho tiempo». Attendre es «esperar», y nunca «atender».
@@ -103,42 +131,65 @@ notes.it:
 7. Comme nous tous: comme è «come», e nous tous è «tutti noi». Tous, da solo alla fine, si dice tus con la s; davanti a un nome, come in tous les jours (lezione 16), la s non si sente.
 8. Pour déjeuner. C'est mon mari: déjeuner è «pranzare»; la colazione è le petit-déjeuner. C'est mon mari è «è mio marito»: mon non vuole l'articolo, e nemmeno l'italiano lo mette davanti a un parente al singolare.
 
+notes.en:
+1. Vous attendez depuis longtemps ?: depuis with the present means something still going on, and English says it with the present perfect: "Have you been waiting for a long time?". Longtemps is "a long time". Attendre means "to wait (for)", not "to attend", which is assister à.
+2. Depuis une heure. Une heure ! Moi, j'attends depuis vingt minutes: depuis une heure is "for an hour", and English again uses the present perfect: "I've been waiting". You met depuis with vingt minutes in lesson 16.
+3. Vous êtes malade ? J'ai mal à la gorge: avoir mal à means "to have a pain in", and English says "a sore throat": j'ai mal à la gorge is "I've got a sore throat".
+4. Moi, je suis arrivée il y a vingt minutes: il y a with a time means "ago", so il y a vingt minutes is "twenty minutes ago". With a thing it means "there is" (lesson 8). Nulle part is "nowhere". The passé composé is the English simple past here: "I arrived".
+5. Je suis arrivée: arriver takes être, as the verbs of moving do, and the participle agrees with the speaker. Here a woman speaks, so arrivée has an -e, as in française (lesson 2). English uses "have" with "arrive" ("I have arrived"), where French uses être.
+6. Vous venez pour un certificat ? Pour un vaccin ? Non plus: un certificat is "a certificate", and un vaccin is "a vaccine". Non plus is "either", at the end, as in pas de beurre non plus (lesson 12), "no butter either".
+7. Comme nous tous: comme is "like", and nous tous is "all of us". English puts "all" before "us", where French puts tous after nous. Tous keeps its s at the end of a phrase, but before a noun the s is silent, as in tous les jours (lesson 16).
+8. Pour déjeuner. C'est mon mari: déjeuner is "to have lunch", and le déjeuner is "lunch". C'est mon mari is "it's my husband".
+
 ex1:
 - Vous travaillez ici depuis longtemps ?
   es: ¿Trabaja aquí desde hace mucho tiempo?
   it: Lavora qui da molto tempo?
+  en: Have you been working here for a long time?
 - Mon mari attend depuis deux heures.
   es: Mi marido espera desde hace dos horas.
   it: Mio marito aspetta da due ore.
+  en: My husband has been waiting for two hours.
 - Je suis là depuis dix minutes, madame.
   es: Estoy aquí desde hace diez minutos, señora.
   it: Sono qui da dieci minuti, signora.
+  en: I've been here for ten minutes, madam.
 - J'ai mal aux pieds, monsieur.
   es: Me duelen los pies, señor.
   it: Ho male ai piedi, signore.
+  en: I've got sore feet, sir.
 - Je ne suis pas malade, madame.
   es: No estoy enfermo, señora.
   it: Non sono malato, signora.
+  en: I'm not ill, madam.
 
 ex2:
 - Elle habite ici [depuis] dix ans.
   es: Vive aquí desde hace diez años.
   it: Abita qui da dieci anni.
+  en: She's lived here for ten years.
 - Mon mari est ici depuis trois [jours].
   es: Mi marido está aquí desde hace tres días.
   it: Mio marito è qui da tre giorni.
+  en: My husband has been here for three days.
 - Il est arrivé [il y a] une heure.
   es: Llegó hace una hora.
   it: È arrivato un'ora fa.
+  en: He arrived an hour ago.
 - Il a [mal] aux pieds depuis trois jours.
   es: Le duelen los pies desde hace tres días.
   it: Ha male ai piedi da tre giorni.
+  en: He's had sore feet for three days.
 - Nous sommes [tous] ici pour le docteur.
   es: Estamos todos aquí por el médico.
   it: Siamo tutti qui per il medico.
+  en: We're all here for the doctor.
 
 culture.es:
 En Francia muchos tienen un médecin traitant, el médico de cabecera que cada persona elige, y en la consulta se enseña la carte Vitale, la tarjeta sanitaria de la Seguridad Social.
 
 culture.it:
 In Francia molti hanno un médecin traitant, il medico di famiglia scelto da ciascuno, e in ambulatorio si mostra la carte Vitale, la tessera sanitaria della Sécurité sociale.
+
+culture.en:
+In France many people have a médecin traitant, the family doctor each person chooses, and at the surgery (American "doctor's office") you show your carte Vitale, the health card of the social security system.

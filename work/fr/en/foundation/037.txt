@@ -6,9 +6,11 @@ bases: es it en
 numeral: Trente-septième leçon
 numeral.pron.es: traⁿtsè*tyèm* lë*soⁿ*
 numeral.pron.it: traⁿtsè*tyèm* lë*ssoⁿ*
+numeral.pron.en: traⁿtseh*tyehm* lë*ssoⁿ*
 title: Vous avez vu ce film ?
 title.es: ¿Ha visto usted esta película?
 title.it: Ha visto questo film?
+title.en: Have you seen this film?
 
 voices: f m f m f m f m f m f m f m f m
 
@@ -18,65 +20,89 @@ dialogue:
   pron.es: … vü …
   it: Lei ha visto questo film al cinema questa settimana?
   pron.it: … vü …
+  en: Have you seen this film at the cinema this week?
+  pron.en: … vü …
 - Je l'ai vu trois fois, dans le même cinéma, près de chez moi.
   es: Lo he visto tres veces, en el mismo cine, cerca de mi casa.
   it: L'ho visto tre volte, nello stesso cinema, vicino a casa mia.
+  en: I've seen it three times, at the same cinema near where I live.
 - Trois fois ! Il est si bon ?
   es: ¡Tres veces! ¿Es tan bueno?
   it: Tre volte! È così bello?
+  en: Three times! Is it that good?
 - Ma femme aime l'acteur, elle est contente de le voir, et elle veut le revoir aussi.
   es: A mi mujer le gusta (ama) el actor, y está contenta de verlo, y quiere volver a verlo.
   it: A mia moglie piace (ama) l'attore, ed è contenta di vederlo, e vuole rivederlo.
+  en: My wife likes the actor, she's pleased to see him, and she wants to see him again too.
 - Et vous, vous avez aimé ce film ?
   es: ¿Y usted, le ha gustado (ha amado) esta película?
   pron.es: … è*me* …
   it: E Lei, Le è piaciuto (ha amato) questo film?
   pron.it: … è*me* …
+  en: And you, did you like this film?
+  pron.en: … eh*may* …
 - La première fois, j'ai dormi dix minutes.
   es: La primera vez me dormí diez minutos.
   it: La prima volta ho dormito dieci minuti.
+  en: The first time, I slept for ten minutes.
 - Dix minutes seulement ? Il n'est pas bon, ce film ?
   es: ¿Solo diez minutos? ¿No es buena, esta película?
   it: Solo dieci minuti? Non è bello, questo film?
+  en: Only ten minutes? Isn't the film any good?
 - Si, mais il commence tard, et le soir je suis très fatigué.
   es: Sí, pero empieza tarde, y por la noche estoy muy cansado.
   it: Sì, ma comincia tardi, e la sera sono molto stanco.
+  en: Yes, but it starts late, and in the evenings I'm very tired.
 - Et la deuxième fois ?
   es: ¿Y la segunda vez?
   pron.es: … dø*zyèm* …
   it: E la seconda volta?
   pron.it: … dø*zyèm* …
+  en: And the second time?
+  pron.en: … dø*zyehm* …
 - J'ai mangé du pop-corn, et j'ai bu un café.
   es: Comí palomitas (comí del pop-corn) y me tomé un café.
   pron.es: … pOp*kOrn* … bü …
   it: Ho mangiato popcorn (ho mangiato del popcorn) e ho bevuto un caffè.
   pron.it: … pOp*kOrn* … bü …
+  en: I ate some popcorn, and I had a coffee.
+  pron.en: … pOp*kOrn* … bü …
 - Et le pop-corn, il est bon ?
   es: ¿Y las palomitas, están buenas?
   it: E il popcorn, è buono?
+  en: And is the popcorn any good?
 - Très bon, mais c'est cher.
   es: Muy buenas, pero son caras.
   it: Buonissimo, ma è caro.
+  en: Very good, but it's expensive.
 - Vous n'avez pas peur de finir le paquet ?
   es: ¿No tiene miedo de acabar el paquete?
   it: Non ha paura di finire il pacchetto?
+  en: Aren't you afraid of finishing the packet?
 - Si, un peu, mais ma femme m'aide.
   es: Sí, un poco, pero mi mujer me ayuda.
   it: Sì, un po', ma mia moglie mi aiuta.
+  en: Yes, a bit, but my wife helps me.
 - Et la troisième fois ?
   es: ¿Y la tercera vez?
   it: E la terza volta?
+  en: And the third time?
 - La troisième, j'ai enfin compris la fin.
   es: La tercera, por fin comprendí el final.
   pron.es: … aⁿ*fèⁿ* koⁿ*pri* … fèⁿ
   it: La terza, ho finalmente capito il finale.
   pron.it: … aⁿ*fèⁿ* koⁿ*pri* … fèⁿ
+  en: The third time, I finally understood the ending.
+  pron.en: … aⁿ*fehⁿ* koⁿ*pree* … fehⁿ
 
 sounds.es:
 1. Vu se dice vü, con la ü francesa, y vous se dice vu, sin esa vocal: son dos palabras distintas, aunque se escriben parecido.
 
 sounds.it:
 1. Vu si dice vü, con la ü francese, e vous si dice vu, senza quella vocale: sono due parole diverse, anche se si scrivono in modo simile.
+
+sounds.en:
+1. Vu is vü, with the French ü, and vous is voo, with no ü: two different words that look alike.
 
 notes.es:
 1. Vous avez vu ce film ?: «¿ha visto usted esta película?». Voir es «ver», y vu es su participio, con -u. Avez es «ha» en usted: vous avez, como en la lección 8.
@@ -96,42 +122,64 @@ notes.it:
 6. J'ai mangé du pop-corn: du è il partitivo (de + le), e in italiano si dice ho mangiato popcorn, senza articolo. Pop-corn è maschile, come in italiano: il popcorn. Boire è «bere», e il suo participio è bu, in -u, come vu.
 7. La troisième, j'ai enfin compris la fin: enfin è «finalmente»; nel parlato vale anche «insomma» (enfin, c'est la vie). Compris è il participio di comprendre, «capire»: finisce in -is, come pris da prendre e mis da mettre. Altri finiscono in -u, come vu: bu (boire) e lu (lire). La fin è «il finale».
 
+notes.en:
+1. Vous avez vu ce film ?: "Have you seen this film?". Voir means "to see", and vu is its past participle, ending in -u. Avez is "have", with vous, as in lesson 8. Here the passé composé is the English present perfect, "have seen".
+2. Je l'ai vu trois fois: l' is the pronoun for "it", and it goes before avoir, where English puts "it" after the verb: "I've seen it". Vu does not change, because le film is masculine. For a feminine thing the participle agrees with the pronoun: je l'ai vue, "I've seen it". Fois is "time", so trois fois is "three times".
+3. Il est si bon ?: si bon is "so good" (here "that good"). Si also means "yes" when it answers a negative question: Il n'est pas bon, ce film ? Si, mais il commence tard. Oui would not be used there; English just says "yes".
+4. Ma femme aime l'acteur: with aimer, the person who likes is the subject, as in papa aime les petits cadeaux (lesson 29), and English agrees: "my wife likes the actor". Aimé is the past participle of aimer, ending in -é. With avez it means "did you like": vous avez aimé, "did you like".
+5. La première fois, j'ai dormi: première is the feminine of premier, "first", and fois is "time". La première fois is "the first time". English "first" never changes its form, but the French ending shows the gender of fois. La deuxième and la troisième work the same way: "the second time", "the third time".
+6. J'ai mangé du pop-corn: du is the partitive (de + le), and English says "some" or nothing: "I ate some popcorn". Pop-corn is the English "popcorn" with a hyphen, and it is masculine: le pop-corn. Boire means "to drink", and its past participle is bu, ending in -u, as vu does: j'ai bu un café is "I had a coffee".
+7. La troisième, j'ai enfin compris la fin: enfin means "finally" here. It also means "well" or "in short", as in enfin, c'est la vie ("well, that's life"), so check the sense. Compris is the past participle of comprendre, "to understand". La fin is "the ending".
+
 ex1:
 - Tu as vu le film, papa ?
   es: ¿Has visto la película, papá?
   it: Hai visto il film, papà?
+  en: Have you seen the film, Dad?
 - Il l'a vu deux fois au cinéma.
   es: Lo ha visto dos veces en el cine.
   it: L'ha visto due volte al cinema.
+  en: He's seen it twice at the cinema.
 - Elle a aimé l'acteur, monsieur.
   es: A ella le gustó el actor, señor.
   it: A lei è piaciuto l'attore, signore.
+  en: She liked the actor, sir.
 - Vous avez compris la fin, madame ?
   es: ¿Ha entendido el final, señora?
   it: Ha capito il finale, signora?
+  en: Did you understand the ending, madam?
 - La deuxième fois, j'ai mangé du pain.
   es: La segunda vez comí pan.
   it: La seconda volta ho mangiato pane.
+  en: The second time, I ate some bread.
 
 ex2:
 - Tu [as] vu mon parapluie ?
   es: ¿Has visto mi paraguas?
   it: Hai visto il mio ombrello?
+  en: Have you seen my umbrella? (to a friend)
 - Il l'[a] vu cette semaine.
   es: Lo ha visto esta semana.
   it: L'ha visto questa settimana.
+  en: He's seen it this week.
 - La deuxième [fois], j'ai bu un café.
   es: La segunda vez me tomé un café.
   it: La seconda volta ho bevuto un caffè.
+  en: The second time, I had a coffee.
 - Elle a [enfin] vu le film.
   es: Por fin ha visto la película.
   it: Ha finalmente visto il film.
+  en: She's finally seen the film.
 - Le pop-corn est [si] cher !
   es: ¡Las palomitas son tan caras!
   it: Il popcorn è così caro!
+  en: The popcorn is so expensive!
 
 culture.es:
 En Francia las películas se ven en versión original (VO, version originale), con subtítulos, o dobladas al francés (VF, version française). Algunos cines tienen tarifa reducida un día a la semana.
 
 culture.it:
 In Francia i film si vedono in versione originale (VO, version originale) con i sottotitoli, oppure doppiati in francese (VF, version française). In Italia i film al cinema sono quasi sempre doppiati. Alcune sale hanno un prezzo ridotto un giorno alla settimana.
+
+culture.en:
+In France films are shown in the original version (VO, version originale), with subtitles, or dubbed into French (VF, version française). Some cinemas have reduced prices one day a week.

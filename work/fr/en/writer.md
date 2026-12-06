@@ -348,3 +348,11 @@ These were added to the Italian briefs after their weekly reviews; they hold for
 - An ex2 blank that depends on tu or vous needs the hint even when the French subject shows it (Tu regardes [ton] écran: "(to a friend)"); possessives ton, ta, tes agree with the thing owned.
 - A note names only the words of its own lesson (no seasons in a lesson on August, no personne before it appears) and never makes up an English contrast (maintenant / maintain, "What do you do?"); do not add a filler "as in English" where nothing would be expected to differ.
 - A dialogue word from the false-friend table (attendre, journée) gets its note in that lesson; a borrowed word (week-end, rendez-vous) is named in one short sentence.
+
+## Rules added after week 6
+
+- Never state a contrast that does not exist ("French puts no article before mon" when English "my" has none either; "sur le never contracts"): if English and French agree, say nothing or say so once where a learner would doubt it.
+- content is "pleased" in every lesson (heureux is "happy"); boire is "to drink" and répondre "to answer"; a French sentence keeps the same English word in the dialogue and in ex1 / ex2 (répondre à: "answer", not "reply").
+- depuis with the present is the English present perfect, usually continuous: "I've been closing on Mondays since last year", never "I have closed". Translate the verb the French has: Vous prenez quelque chose ? is "Are you having something?", not "Would you like something?".
+- A dialogue word from the false-friend table (rester) needs its note in that lesson; a false friend must be a real English word that is the same (do not invent désolé / desolate). A sound note names the letters said and silent exactly (the p and s of -temps; -ending -ment is one nasal, not two) and the figure must be from --say.
+- Cite the real lesson of the exact quoted French (papa aime les petits cadeaux, not "les cadeaux"); a si used as "yes" after a negative question gets a note when the dialogue has it; a revision note never promises ("will come by itself").
