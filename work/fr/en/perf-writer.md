@@ -168,3 +168,11 @@ its "with Ease" book.
 - Do not state a claim about an English word you cannot check ("commune" as a community, "witness" in court, crèche in British and American English, "habit never a suit"): say what the French word means and stop.
 - The sentence numbers of a note list every sentence that holds the expression (danser comme un pied: 4 and 7; le narrateur: 11, 17 and 18); the Spanish number can be wrong, so count the French lines.
 - Translate what the French says and no more: "carry everything" (no "up"), pays and région get two words, "C'est une poule mouillée" has no "you", and a comment on a revision table gets a true sentence about English (say "the plain form", not "English has none of these traps").
+
+## Rules added after week 10 (lessons 64–70, 2026-12-06)
+
+- Attach each ex1 en: line to its own French sentence: in lesson 64 two neighbouring lines were swapped. Reread every ex1 and ex2 pair after writing.
+- A note names a word the lesson has (not a "dissertation" the dialogue lacks) and cites every sentence that holds it (tellement in 7 and 13, quant à in 15 and 16, plan in 7 and 11). Do not call an English word "masculine" or "the same word" without checking (critic has no gender, réalisateur is not "director" word for word).
+- en revanche is "by contrast" or "on the other hand", never forbidden as "on the other hand"; keep one English word per French word and say how it differs from d'autre part. A French present narration (a film history) stays in the English present throughout.
+- A "(Foundation, lesson N)" must hold the exact form: il y eut is in no lesson (il y a eu is lesson 81), depuis with a negative passé composé is not lesson 38. A dialogue false friend (sympathique, journée, monnaie, supporter) gets a line in its own sentence's note.
+- In a revision table the meaning column translates each row, the passé simple one included ("we decided"), and a remark under it is true of every row (conseiller de takes an infinitive, not the subjunctive).
