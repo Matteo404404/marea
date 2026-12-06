@@ -257,3 +257,11 @@ appendix-perfectionnement.en.txt): one path, as Assimil's courses follow one ano
 - A place name is written in English order: "the Acacias municipal swimming pool", not "the pool des Acacias"; piscine is "swimming pool" and bassin "pool", never both "pool".
 - Do not use "neither … nor" after a negative subject ("Nobody stops, either here or there"), and do not match a French formula to an English idiom of another sense: le cas échéant is "where applicable" or "should the case arise", not "if need be" (that is "if necessary").
 - A note states the fact and stops: no "the English translation writes…", no "English has no contraction there", no remark on the note's own wording; do not add an American-English variant you have not checked.
+
+## Rules added after week 7 (lessons 43–49, 2026-12-07)
+
+- Do not claim a French form is "the same in English" or an English word "the same word" without checking, and never write "takes the indicative, as in English": a verb like explique has the same form in the indicative and the subjunctive, so state only what the sentence shows. The passé composé of être is "a été" (avoir), not "with être".
+- One English word per French word across the notes, the exercises and the revision: donc is "therefore" (not "so" in one line), arranger "tweak", tient à "comes down to", bout "end", monnaie "currency" (and "change" for the coins given back). A French "en" is named by what it stands for ("against rabies"), not left as "it".
+- A revision lesson copies the English of the earlier lesson exactly, including after you correct that lesson: reopen it. The Meaning column translates the Form column only (no ": a concession", ": a polite request"); a conference title is translated, a headword stays French.
+- A note comments on the sentence it names and in sentence order: move a formula cited out of order to its own sentence's note; do not re-explain a point already treated (cite "lesson 43, note 15"); no remark such as "the English gives the meaning, not the syllables".
+- A rubric calque is an English-speaker's real error that the task text does not already model («la vitesse de lumière», «font de l'oxygène»); a task that asks the learner to write says "Write", not "Ask".
