@@ -128,3 +128,11 @@ its "with Ease" book.
 - Check every claim about English and about French spelling of a tense: English does have inversion ("said the fox"), and "have" does not cover "hold"; ne goes before the reflexive pronoun and pas after the auxiliary (ne me suis pas), not "around" both.
 - Do not copy a wrong claim from the Spanish or Italian notes: relou is verlan of lourd. A note's English example must not add words ("what the date was", "should state", "so distinctive").
 - Vague filler sentences ("so the pavement of Belleville", "Nicknames stay as they are", "set phrase in English too") explain nothing: cut them.
+
+## Rules added after week 5 (lessons 29–35, 2026-12-06)
+
+- Count syllables as the French sounds them, and check each listed syllable: s'ouvrent en grand is s'ou-vren-grand (the -ent is silent), never a list that skips a syllable. Do not copy a claim the line cannot show (an indicative "after l'un des plus" with no verb).
+- A note quotes the form that is in the dialogue: faute de sa signature has a possessive, so "no article" needs "usually"; en Sardaigne is not in lesson 30, en Corse is (sentence 18). Check the sentence number of every form.
+- The ex2 line follows the French tense and the note: "in case it rains" (not "were to rain") when the note says English has no conditional there; n'a pas pu venir is "couldn't come", not "hasn't been able to". A blank that depends on tu takes "(to a friend)".
+- No Spanish or Italian word in a revision paragraph ("where Spanish needs ..."): cut it. In a revision table, give the English meaning in the cells that quote French (direct and reported forms too), and one English word per French word (passer l'éponge is "overlook" in the dialogue, the note and the table).
+- Translate the French noun and add nothing: proof of address (uncountable), la remise du prix "presentation", toute blanche "completely white" (no added simile), raconte-t-elle "she relates" (no "me"); a lycée is "upper secondary school" in the translation, with the French word kept in the note.
