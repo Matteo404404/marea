@@ -6,9 +6,11 @@ bases: es it en
 numeral: Cinquante et unième leçon
 numeral.pron.es: sèⁿ*kaⁿt* e ü*nyèm* lë*soⁿ*
 numeral.pron.it: sèⁿ*kaⁿt* e ü*nyèm* lë*ssoⁿ*
+numeral.pron.en: sehⁿ*kaⁿt* ay ü*nyehm* lë*ssoⁿ*
 title: Quel temps !
 title.es: ¡Qué tiempo!
 title.it: Che tempo!
+title.en: What weather!
 
 voices: f m f m f m f m f m f m f m
 dialogue:
@@ -17,67 +19,93 @@ dialogue:
   pron.es: … žaⁿ*taⁿ* … plüi … tua
   it: Che tempo! Piove dal lunedì. Sento la pioggia sul tetto.
   pron.it: … žaⁿ*taⁿ* … plüi … tua
+  en: What weather! It's been raining since Monday. I hear the rain on the roof.
+  pron.en: … žaⁿ*taⁿ* … plüee … twa
 - Quelle pluie ! Mes chaussures sont toutes mouillées, et j'espère que le soleil revient bientôt.
   es: ¡Qué lluvia! Mis zapatos están todos mojados, y espero que vuelva pronto el sol.
   pron.es: … sho*sü‣r* … tut mu*ye* … žès*pè‣r* … rë*vyèⁿ* byèⁿ*to*
   it: Che pioggia! Le mie scarpe sono tutte bagnate, e spero che il sole torni presto.
   pron.it: … scio*ssü‣r* … tut mu*ye* … žès*pè‣r* … rë*vyèⁿ* byèⁿ*to*
+  en: What rain! My shoes are all wet, and I hope the sun comes back soon.
+  pron.en: … shoh*ssü‣r* … toot moo*yay* … žehs*peh‣r* … rë*vyehⁿ* byehⁿ*toh*
 - Hier, il faisait si beau, avec un ciel bleu sans nuages.
   es: Ayer hacía tan buen tiempo, con un cielo azul sin nubes.
   pron.es: yè‣r … fë*zè* … syèl blø saⁿ nü*a‣ž*
   it: Ieri faceva così bel tempo, con il cielo azzurro senza nuvole.
   pron.it: yè‣r … fë*zè* … syèl blø saⁿ nü*a‣ž*
+  en: Yesterday the weather was so nice, with a blue sky and no clouds.
+  pron.en: yeh‣r … fë*zeh* … syehl blø saⁿ nü*a‣ž*
 - Hier, nous étions à Paris. On a mangé dans un parc, au soleil.
   es: Ayer estábamos en París. Comimos (on a mangé: uno ha comido) en un parque, al sol.
   pron.es: … e*tyoⁿ* … park …
   it: Ieri eravamo a Parigi. Abbiamo mangiato (on a mangé: uno ha mangiato) in un parco, al sole.
   pron.it: … e*tyoⁿ* … park …
+  en: Yesterday we were in Paris. We ate in a park, in the sun.
+  pron.en: … ay*tyoⁿ* … park …
 - Et il faisait beau à Paris toute la semaine ?
   es: ¿Y en París hacía buen tiempo toda la semana?
   pron.es: … tut … së*mèn*
   it: E a Parigi faceva bel tempo tutta la settimana?
   pron.it: … tut … së*mèn*
+  en: And was the weather nice in Paris all week?
+  pron.en: … toot … së*mehn*
 - Il faisait trente-cinq degrés, même le soir.
   es: Hacía treinta y cinco grados, incluso por la noche.
   pron.es: … dë*gre* …
   it: Faceva trentacinque gradi, anche di sera.
   pron.it: … dë*gre* …
+  en: It was thirty-five degrees, even in the evening.
+  pron.en: … dë*gray* …
 - Et toi, tu as bien dormi, avec cette chaleur ?
   es: ¿Y tú has dormido bien con este calor?
   pron.es: … sha*lœ‣r*
   it: E tu hai dormito bene con questo caldo?
   pron.it: … scia*lœ‣r*
+  en: And you, did you sleep well in this heat?
+  pron.en: … sha*lœ‣r*
 - Non, je n'ai pas dormi.
   es: No, no he dormido.
   it: No, non ho dormito.
+  en: No, I didn't sleep.
 - Quelle chaleur !
   es: ¡Qué calor!
   pron.es: … sha*lœ‣r*
   it: Che caldo!
   pron.it: … scia*lœ‣r*
+  en: What heat!
+  pron.en: … sha*lœ‣r*
 - Ici, il fait frais. J'ai trouvé une veste au marché, où il n'y avait presque personne.
   es: Aquí hace fresco. Encontré una chaqueta en el mercado, donde casi no había nadie.
   pron.es: … frè … vèst … mar*she* u … a*vè* …
   it: Qui fa fresco. Ho trovato una giacca al mercato, dove non c'era quasi nessuno.
   pron.it: … frè … vèst … mar*sce* u … a*vè* …
+  en: It's cool here. I found a jacket at the market, where there was hardly anyone.
+  pron.en: … freh … vehst … mar*shay* oo … a*veh* …
 - Il fait froid, tu veux dire. Il vaut mieux mettre un pull et un manteau.
   es: Hace frío, querrás decir. Más vale (il vaut mieux: vale mejor) ponerse un jersey y un abrigo.
   pron.es: … di‣r … mètr(ë) … pül … maⁿ*to*
   it: Fa freddo, vuoi dire. Conviene (il vaut mieux: vale meglio) mettersi un maglione e un cappotto.
   pron.it: … di‣r … mètr(ë) … pül … maⁿ*to*
+  en: It's cold, you mean. It's better to put on a jumper and a coat.
+  pron.en: … dee‣r … mehtr(ë) … pül … maⁿ*toh*
 - C'est la Normandie : il pleut, puis il fait soleil, puis il pleut.
   es: Es Normandía: llueve, luego hace sol (il fait soleil: hace sol), luego llueve otra vez.
   pron.es: … nOrmaⁿ*di* … so*lèy* …
   it: È la Normandia: piove, poi c'è il sole (il fait soleil: fa sole), poi piove di nuovo.
   pron.it: … nOrmaⁿ*di* … so*lèy* …
+  en: It's Normandy: it rains, then it's sunny, then it rains.
+  pron.en: … nOrmaⁿ*dee* … soh*lehï* …
 - Quand est-ce qu'il fait soleil ?
   es: ¿Cuándo hace sol (quand est-ce qu'il fait soleil: cuándo es que hace sol)?
   it: Quando c'è il sole (quand est-ce qu'il fait soleil: quando è che fa sole)?
+  en: When is it sunny?
 - Pendant que tu achètes un parapluie.
   es: Mientras compras un paraguas.
   pron.es: paⁿ*daⁿ* … a*shèt* …
   it: Mentre compri un ombrello.
   pron.it: paⁿ*daⁿ* … a*scèt* …
+  en: While you're buying an umbrella.
+  pron.en: paⁿ*daⁿ* … a*sheht* …
 
 notes.es:
 1. Quel temps !, quelle pluie !, quelle chaleur !: quel y quelle son el «¡qué!» de las exclamaciones, como en la pregunta quelle heure (lección 11). Quel es masculino y quelle femenino, y concuerdan con el nombre: quel temps, quelle pluie.
@@ -99,42 +127,65 @@ notes.it:
 7. Il pleut, puis il fait soleil: piove, poi c'è il sole. La pioggia e la neve hanno un verbo proprio, pleuvoir (il pleut, «piove») e neiger (il neige, «nevica»). Il sole va con faire, il fait soleil, dove l'italiano dice «c'è il sole». Il y a du soleil, «c'è del sole», lo vedrai nella lezione 56.
 8. Pendant que tu achètes un parapluie: pendant que è «mentre», e vuole il presente, come in italiano: pendant que tu achètes è «mentre compri». Il parapluie, «l'ombrello», l'hai visto nella lezione 35.
 
+notes.en:
+1. Quel temps !, quelle pluie !, quelle chaleur !: quel and quelle mean "what" in exclamations, as in quelle heure (lesson 11), "what time". Quel is masculine and quelle feminine, and they agree with the noun: quel temps, quelle pluie, quelle chaleur. English "what" never changes, so learn each noun with its quel or quelle.
+2. Il faisait si beau: "the weather was so nice". For the weather French uses faire: il fait beau, "the weather's nice"; il fait froid, "it's cold"; il fait chaud, "it's hot". Faire has no English word in these phrases.
+3. Ici, il fait frais: frais is "cool", not "cold": il fait frais is "it's cool". Froid is "cold": il fait froid, and j'ai froid, "I'm cold", as in lesson 20, where avoir stands for English "to be".
+4. Hier, nous étions à Paris: hier is "yesterday". Il faisait and nous étions are the imparfait, "it was" and "we were": the way things were, not one completed event.
+5. Trente-cinq degrés: "thirty-five degrees". Degré is "degree", as in English, and French temperatures are in Celsius, so thirty-five degrees is very hot.
+6. Il fait froid, tu veux dire: vouloir dire is "to mean", literally "to want to say". Tu veux dire, "you mean", corrects what the other person has just said. Vouloir, "to want", is seen in vous voulez (lesson 17).
+7. Il pleut, puis il fait soleil: "it rains, then it's sunny". Rain and snow each have their own verb, pleuvoir (il pleut, "it rains") and neiger (il neige, "it snows"), but the sun goes with faire: il fait soleil, "it's sunny". Il y a du soleil, "there's some sun", says the same thing without faire.
+8. Pendant que tu achètes un parapluie: pendant que is "while", and it takes the present, which English says as "while you're buying". Un parapluie is "an umbrella", the word from lesson 35.
+
 ex1:
 - Il faisait froid hier.
   es: Ayer hacía frío.
   it: Ieri faceva freddo.
+  en: It was cold yesterday.
 - Quel beau temps ce matin !
   es: ¡Qué buen tiempo hace esta mañana!
   it: Che bel tempo stamattina!
+  en: What lovely weather this morning!
 - Il pleut toute la semaine et il fait froid.
   es: Llueve toda la semana y hace frío.
   it: Piove tutta la settimana e fa freddo.
+  en: It rains all week, and it's cold.
 - Pendant que tu achètes le pain, je travaille.
   es: Mientras tú compras el pan, yo trabajo.
   it: Mentre tu compri il pane, io lavoro.
+  en: While you're buying the bread, I'm working.
 - Quelle chaleur dans cette ville !
   es: ¡Qué calor hace en esta ciudad!
   it: Che caldo in questa città!
+  en: What heat in this city!
 
 ex2:
 - Hier soir, il [faisait] chaud.
   es: Ayer por la noche hacía calor.
   it: Ieri sera faceva caldo.
+  en: Last night it was hot.
 - [Quel] froid !
   es: ¡Qué frío!
   it: Che freddo!
+  en: What cold!
 - À Paris, il [fait] chaud.
   es: En París hace calor.
   it: A Parigi fa caldo.
+  en: In Paris it's hot.
 - Il fait chaud, [puis] il pleut.
   es: Hace calor, luego llueve.
   it: Fa caldo, poi piove.
+  en: It's hot, then it rains.
 - [Pendant] que tu achètes un parapluie.
   es: Mientras compras un paraguas.
   it: Mentre compri un ombrello.
+  en: While you're buying an umbrella.
 
 culture.es:
 Normandía tiene acantilados famosos, como los de Étretat, y playas donde desembarcaron las tropas aliadas el 6 de junio de 1944, el Día D. La sidra y el camembert son típicos de la región: el camembert toma su nombre de un pueblo normando.
 
 culture.it:
 La Normandia ha scogliere famose, come quelle di Étretat, e spiagge dove sbarcarono le truppe alleate il 6 giugno 1944, il D-Day. Il sidro e il camembert sono tipici della regione: il camembert prende il nome da un paese normanno.
+
+culture.en:
+Normandy has famous cliffs, such as those at Étretat, and beaches where Allied troops landed on 6 June 1944, D-Day. Cider and camembert are typical of the region: camembert takes its name from a village in Normandy.

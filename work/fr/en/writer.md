@@ -363,3 +363,11 @@ These were added to the Italian briefs after their weekly reviews; they hold for
 - Translate the French word, adding nothing: posés is "placed", not "propped"; "Celle de ma voisine" answers "My neighbour's", not "From my neighbour's"; no "so" for a French sentence that has none (il reste au lit, donc: "then", once). A whole French question stays one English question ("Has it done a lot of kilometres, and does it make a noise...?").
 - A note comments only on words the lesson uses: no détester, ceux-ci or other forms that are not in the dialogue or exercises. Never claim "English does the same" unless it is true of both words (English "the one" can stand alone); never claim "outside France" or "on British homes" for a habit you cannot check.
 - A grammar claim in a revision table must fit every example in the table (devoir + être is a guess in il doit être malade and an obligation in je dois être à Lyon); a sound note names the figure of the sound said (-ss- is ss), never "double ss".
+
+## Rules added after week 8
+
+- A dialogue word from the false-friend table (gentil, rester) gets its short note in that lesson, referring back to the lesson where it was first explained; a new British word (maths, hob) gets its American word once, unless an earlier lesson already gave it.
+- Never put a participle gloss like "could" or "managed" on a participle: pu is "been able to", fallu is "to be necessary" (il a fallu is impersonal, so the ex2 line is "It was necessary to ...", not "He had to").
+- Translate quand même as "all the same" once, never with an extra "still"; keep a question's own subject (qu'est-ce que tu prépares ?, not tu prépares), and add no "up", "there" or "so" the French does not have.
+- Check a savoir, devoir or similar lesson number with first_seen.py on the exact form (je sais is lesson 9), not the Spanish number; do not add a comment on forms the lesson lacks (dû).
+- A revision table that has no English contrast needs one true sentence on how French differs (quel / what never changes; faire for the weather).

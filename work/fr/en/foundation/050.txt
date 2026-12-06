@@ -6,9 +6,11 @@ bases: es it en
 numeral: Cinquantième leçon
 numeral.pron.es: sèⁿkaⁿ*syèm* lë*soⁿ*
 numeral.pron.it: sèⁿkaⁿ*syèm* lë*ssoⁿ*
+numeral.pron.en: sehⁿkaⁿ*ssyehm* lë*ssoⁿ*
 title: Une carte postale
 title.es: Una postal
 title.it: Una cartolina
+title.en: A postcard
 
 voices: f f f f f f f f f f f f f f f f f
 dialogue:
@@ -17,84 +19,117 @@ dialogue:
   pron.es: shè‣r pa*raⁿ*
   it: Cari genitori,
   pron.it: scè‣r pa*raⁿ*
+  en: Dear parents,
+  pron.en: sheh‣r pa*raⁿ*
 - Je vous écris de Bretagne ! Je suis très contente, et le paysage est magnifique.
   es: ¡Os escribo desde Bretaña! Estoy muy contenta, y el paisaje es precioso.
   pron.es: … e*kri* … brë*tañ* … koⁿ*taⁿt* … pèi*za‣ž* … mañi*fik*
   it: Vi scrivo dalla Bretagna! Sono molto contenta, e il paesaggio è magnifico.
   pron.it: … e*kri* … brë*tagn* … koⁿ*taⁿt* … pèi*za‣ž* … magni*fik*
+  en: I'm writing to you from Brittany! I'm very pleased, and the scenery is magnificent.
+  pron.en: … ay*kree* … brë*tañ* … koⁿ*taⁿt* … pehee*za‣ž* … mañee*feek*
 - Il pleuvait tous les jours, mais c'était très beau. Parfois, le soleil sortait.
   es: Llovía todos los días, pero era precioso. A veces salía el sol.
   pron.es: … plø*vè* … so*lèy* sOr*tè*
   it: Pioveva tutti i giorni, ma era bellissimo. A volte usciva il sole.
   pron.it: … plø*vè* … so*lèy* sOr*tè*
+  en: It was raining every day, but it was lovely. Sometimes the sun came out.
+  pron.en: … plø*veh* … soh*lehï* sOr*teh*
 - Quand il faisait beau, on mangeait dehors.
   es: Cuando hacía buen tiempo, comíamos fuera (on mangeait: uno comía).
   pron.es: … fë*zè* … maⁿ*žè* dë*O‣r*
   it: Quando faceva bel tempo, si mangiava fuori.
   pron.it: … fë*zè* … maⁿ*žè* dë*O‣r*
+  en: When the weather was nice, we used to eat outside.
+  pron.en: … fë*zeh* … maⁿ*žeh* dë*O‣r*
 - J'ai loué un vélo le premier jour. Ensuite, j'ai pris le bus pour la côte.
   es: El primer día alquilé una bici. Luego cogí el autobús para ir a la costa.
   pron.es: … lue … prë*mye* … pri … ko‣t
   it: Il primo giorno ho noleggiato una bici. Poi ho preso l'autobus per la costa.
   pron.it: … lue … prë*mye* … pri … ko‣t
+  en: On the first day I hired a bike. Then I took the bus to the coast.
+  pron.en: … lway … prë*myay* … pree … koh‣t
 - J'ai visité le phare, à côté de la mer.
   es: Visité el faro, junto al mar.
   pron.es: … vizi*te* … fa‣r … mè‣r
   it: Ho visitato il faro, vicino al mare.
   pron.it: … vizi*te* … fa‣r … mè‣r
+  en: I visited the lighthouse, next to the sea.
+  pron.en: … veezee*tay* … fa‣r … meh‣r
 - Du haut du phare, on voyait beaucoup de choses.
   es: Desde lo alto del faro se veían muchas cosas.
   pron.es: … o … vua*yè* …
   it: Dall'alto del faro si vedevano molte cose.
   pron.it: … o … vua*yè* …
+  en: From the top of the lighthouse we could see lots of things.
+  pron.en: … oh … vwa*yeh* …
 - Le soir, j'ai mangé des crêpes avec du cidre.
   es: Por la noche comí crepes con sidra.
   pron.es: … sidr(ë)
   it: La sera ho mangiato delle crêpe con del sidro.
   pron.it: … sidr(ë)
+  en: In the evening I ate pancakes with cider.
+  pron.en: … seedr(ë)
 - Les crêpes sont très bonnes.
   es: Las crepes están muy buenas.
   pron.es: … bOn
   it: Le crêpe sono buonissime.
   pron.it: … bOn
+  en: The pancakes are very good.
+  pron.en: … bOn
 - Au camping, j'ai rencontré des amis. On a parlé un moment, près du feu.
   es: En el camping conocí a unos amigos. Hablamos un rato (literal: un momento) junto al fuego.
   pron.es: … kaⁿ*ping* … raⁿkoⁿ*tre* … par*le* … fø
   it: Al campeggio ho incontrato degli amici. Abbiamo parlato per un po', vicino al fuoco.
   pron.it: … kaⁿ*ping* … raⁿkoⁿ*tre* … par*le* … fø
+  en: At the campsite I met some friends. We talked for a while, near the fire.
+  pron.en: … kaⁿ*peeng* … raⁿkoⁿ*tray* … par*lay* … fø
 - Ils sont très gentils.
   es: Son muy amables.
   pron.es: … žaⁿ*ti*
   it: Sono molto gentili.
   pron.it: … žaⁿ*ti*
+  en: They're very kind.
+  pron.en: … žaⁿ*tee*
 - Mais j'ai dépensé tout mon argent.
   es: Pero me he gastado todo el dinero.
   pron.es: … depaⁿ*se* … ar*žaⁿ*
   it: Ma ho speso tutti i miei soldi.
   pron.it: … depaⁿ*se* … ar*žaⁿ*
+  en: But I've spent all my money.
+  pron.en: … daypaⁿ*ssay* … ar*žaⁿ*
 - Je vous embrasse.
   es: Os doy un beso (os beso).
   pron.es: … aⁿ*bras*
   it: Vi abbraccio (vi bacio).
   pron.it: … aⁿ*bras*
+  en: I hug you.
+  pron.en: … aⁿ*brass*
 - Grosses bises,
   es: Besotes (besos gordos),
   pron.es: gro‣s bi‣z
   it: Un bacione (grossi baci),
   pron.it: gro‣s bi‣z
+  en: Big kisses,
+  pron.en: groh‣ss bee‣z
 - Votre fille.
   es: Vuestra hija.
   it: Vostra figlia.
+  en: Your daughter.
 - P.S. : Pouvez-vous m'envoyer un peu d'argent ?
   es: P. D.: ¿Podéis enviarme un poco de dinero?
   pron.es: pe ès … maⁿvua*ye* … dar*žaⁿ*
   it: P.S.: potete mandarmi un po' di soldi?
   pron.it: pe ès … maⁿvua*ye* … dar*žaⁿ*
+  en: P.S.: Could you send me some money?
+  pron.en: pay ehss … maⁿvwa*yay* … dar*žaⁿ*
 - Il pleut encore, et les crêpes ne sont pas gratuites.
   es: Todavía llueve, y las crepes no son gratis.
   pron.es: … plø … gra*tüit*
   it: Piove ancora, e le crêpe non sono gratis.
   pron.it: … plø … gra*tüit*
+  en: It's still raining, and the pancakes aren't free.
+  pron.en: … plø … gra*tüeet*
 
 notes.es:
 1. Chers parents: cher delante de un nombre significa «querido»: chers parents es «queridos padres». Detrás del nombre significa «caro», como en des cadeaux pas chers (lección 29), «regalos que no son caros».
@@ -116,42 +151,66 @@ notes.it:
 7. Dépenser: spendere. Dépenser tout mon argent è «ho speso tutti i miei soldi»: argent è il denaro, ma in conversazione si dice soldi, come in italiano.
 8. Je vous embrasse, grosses bises: sono le formule per chiudere una lettera. Embrasser vuol dire sia «baciare» sia «abbracciare»; in italiano sono due verbi, e qui si chiude con «vi abbraccio». Grosses bises è «un bacione», informale, tipico in famiglia.
 
+notes.en:
+1. Chers parents: cher before a noun means "dear", as in "Dear parents". After the noun it means "expensive": c'est cher (lesson 5), des cadeaux pas chers (lesson 29), "presents that are not expensive".
+2. Je vous écris: "I'm writing to you". Vous is plural here, because the letter is to two parents, but English has one "you" for one person or several, so the word does not show the number. Vous is also the polite "you" for one person, as in lesson 2.
+3. J'ai visité, j'ai loué, j'ai rencontré, j'ai dépensé: the passé composé with avoir, as in j'ai mangé (lesson 36), "I ate". The passé composé covers the English simple past and present perfect: "I visited", "I've spent". All four verbs take avoir, and the past participle does not change, because each object comes after the verb.
+4. Il pleuvait tous les jours, c'était très beau: the imparfait, "was raining" and "was lovely". It describes how the days were, not one single event, and English says it the same way: "It was raining every day".
+5. Louer: "to hire" a bike or a car (in American English, "to rent"). Louer also means "to praise", but that is much less common.
+6. Rencontrer: "to meet", as in "I met some friends". English "meet" also covers meeting someone for the first time, as rencontrer does, so the two agree here.
+7. Dépenser: "to spend" money. Dépenser tout mon argent is "I've spent all my money".
+8. Je vous embrasse, grosses bises: the closings of a letter. Embrasser means "to kiss" and "to hug": the word-for-word closing is "I hug you", and "Big kisses" is the informal sign-off in French, common within a family.
+9. Ils sont très gentils: gentil is "kind", as in lesson 1 (c'est vraiment gentil).
+
 ex1:
 - Le phare est près de la mer.
   es: El faro está cerca del mar.
   it: Il faro è vicino al mare.
+  en: The lighthouse is near the sea.
 - J'ai loué une voiture pour la journée.
   es: Alquilé un coche para el día.
   it: Ho noleggiato una macchina per tutta la giornata.
+  en: I hired a car for the day.
 - Il pleut en Bretagne.
   es: Llueve en Bretaña.
   it: In Bretagna piove.
+  en: It's raining in Brittany.
 - Le cidre est bon.
   es: La sidra está buena.
   it: Il sidro è buono.
+  en: The cider is good.
 - Pouvez-vous me téléphoner demain ?
   es: ¿Podéis llamarme mañana?
   it: Potete telefonarmi domani?
+  en: Could you phone me tomorrow?
 
 ex2:
 - [Chers] amis, je [vous] écris de Lyon.
   es: Queridos amigos, os escribo desde Lyon.
   it: Cari amici, vi scrivo da Lione.
+  en: Dear friends, I'm writing to you from Lyon (to several people).
 - Il [pleuvait] tout le week-end.
   es: Llovía todo el fin de semana.
   it: Pioveva tutto il fine settimana.
+  en: It was raining all weekend.
 - J'ai [visité] la ville avec mes amis.
   es: Visité la ciudad con mis amigos.
   it: Ho visitato la città con i miei amici.
+  en: I visited the city with my friends.
 - Je vous [embrasse].
   es: Os doy un beso.
   it: Vi abbraccio.
+  en: I hug you.
 - Le cidre n'[est] pas gratuit.
   es: La sidra no es gratis.
   it: Il sidro non è gratis.
+  en: The cider isn't free.
 
 aside.es:
 La segunda oleada empieza hoy. Después de esta lección, toma la lección 1, tapa el francés, dilo en voz alta a partir del español y luego compruébalo.
 
 aside.it:
 Oggi comincia la seconda ondata. Dopo questa lezione, riprendi la lezione 1, copri il francese, dillo ad alta voce partendo dall'italiano e poi controllalo.
+
+aside.en:
+The second wave starts today. After this lesson, go back to lesson 1, cover the French, say it aloud starting from the English, then check it.

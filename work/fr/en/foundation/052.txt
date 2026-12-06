@@ -6,9 +6,11 @@ bases: es it en
 numeral: Cinquante-deuxième leçon
 numeral.pron.es: sèⁿkaⁿtdø*zyèm* lë*soⁿ*
 numeral.pron.it: sèⁿkaⁿtdø*zyèm* lë*ssoⁿ*
+numeral.pron.en: sehⁿkaⁿtdø*zyehm* lë*ssoⁿ*
 title: Pas encore
 title.es: Todavía no
 title.it: Non ancora
+title.en: Not yet
 
 voices: f m f m f m f m f m f m f m f
 dialogue:
@@ -17,74 +19,103 @@ dialogue:
   pron.es: … fi*ni* te dë*vua‣r* … pè‣r … siz‿…
   it: Hai già finito i compiti? Papà torna a casa alle sei.
   pron.it: … fi*ni* te dë*vua‣r* … pè‣r … siz‿…
+  en: Have you already finished your homework? Your father gets home at six.
+  pron.en: … fee*nee* tay dë*vwa‣r* … peh‣r … seez‿…
 - Pas encore. Je ne comprends pas le dernier exercice, et le livre n'explique rien.
   es: Todavía no. No entiendo el último ejercicio, y el libro no explica nada.
   pron.es: … koⁿ*praⁿ* … dèr*nye*r‿ègzèr*sis* … li‣vr(ë) nèks*plik* …
   it: Non ancora. Non capisco l'ultimo esercizio, e il libro non spiega niente.
   pron.it: … koⁿ*praⁿ* … dèr*nye*r‿ègzèr*sis* … li‣vr(ë) nèks*plik* …
+  en: Not yet. I don't understand the last exercise, and the book doesn't explain anything.
+  pron.en: … koⁿ*praⁿ* … dehr*nyay*r‿ehgzehr*seess* … lee‣vr(ë) nehks*pleek* …
 - Tu as encore des exercices ? Tu travailles depuis une heure.
   es: ¿Todavía te quedan ejercicios? Llevas una hora trabajando.
   pron.es: … ègzèr*sis* … tra*vay* …
   it: Hai ancora degli esercizi? Lavori da un'ora.
   pron.it: … ègzèr*sis* … tra*vay* …
+  en: Do you still have exercises? You've been working for an hour.
+  pron.en: … ehgzehr*seess* … tra*vaï* …
 - Encore trois. Je suis fatigué, et j'ai faim.
   es: Tres más. Estoy cansado, y tengo hambre.
   pron.es: … fati*gue* … fèⁿ
   it: Altri tre. Sono stanco, e ho fame.
   pron.it: … fati*ghe* … fèⁿ
+  en: Three more. I'm tired, and I'm hungry.
+  pron.en: … fatee*gay* … fehⁿ
 - Tu es toujours sur les maths ?
   es: ¿Sigues con mates (¿eres siempre sobre las mates?)?
   pron.es: … mat
   it: Sei ancora su matematica?
   pron.it: … mat
+  en: Are you still on maths?
+  pron.en: … mat
 - Toujours. C'est difficile. Ça prend du temps, mais je veux bien finir.
   es: Todavía. Es difícil, y lleva tiempo, pero quiero acabarlo.
   pron.es: … difi*sil* … fi*ni‣r*
   it: Sì, ancora. È difficile, e ci vuole tempo, ma voglio finirlo.
   pron.it: … difi*ssil* … fi*ni‣r*
+  en: Still. It's difficult. It takes time, but I do want to finish.
+  pron.en: … deefee*sseel* … fee*nee‣r*
 - Tu ne fais plus d'anglais ?
   es: ¿Ya no haces inglés?
   pron.es: … fè … daⁿ*glè*
   it: Non fai più inglese?
   pron.it: … fè … daⁿ*glè*
+  en: You're not doing English any more?
+  pron.en: … feh … daⁿ*gleh*
 - J'ai déjà fini l'anglais, c'était facile.
   es: Ya he terminado inglés, era fácil.
   pron.es: … laⁿ*glè* …
   it: Ho già finito inglese, era facile.
   pron.it: … laⁿ*glè* …
+  en: I've already finished English, it was easy.
+  pron.en: … laⁿ*gleh* …
 - Bravo. Et l'histoire ? Reste calme, ça va aller, tu as le temps.
   es: ¡Muy bien! ¿Y la historia? Tranquilo, va a salir bien, tienes tiempo.
   pron.es: bra*vo* … lis*tua‣r* … a*le* …
   it: Bravo. E la storia? Stai calmo, andrà bene, hai tempo.
   pron.it: bra*vo* … lis*tua‣r* … a*le* …
+  en: Well done. And history? Stay calm, it'll be fine, you've got time.
+  pron.en: bra*voh* … lees*twa‣r* … a*lay* …
 - Je la fais toujours à la fin, c'est moins important pour moi.
   es: La hago siempre al final, es menos importante para mí.
   pron.es: … fèⁿ … muèⁿ èⁿpOr*taⁿ* …
   it: La faccio sempre alla fine, è meno importante per me.
   pron.it: … fèⁿ … muèⁿ èⁿpOr*taⁿ* …
+  en: I always do it at the end, it's less important to me.
+  pron.en: … fehⁿ … mwehⁿ ehⁿpOr*taⁿ* …
 - Tu vas finir tout ça avant demain ?
   es: ¿Vas a terminar todo esto antes de mañana?
   pron.es: … va … a*vaⁿ* …
   it: Finirai tutto questo prima di domani?
   pron.it: … va … a*vaⁿ* …
+  en: Are you going to finish all that before tomorrow?
+  pron.en: … va … a*vaⁿ* …
 - Demain, il n'y a pas école, donc je finis ce soir.
   es: Mañana no hay colegio, así que termino esta noche.
   pron.es: … fi*ni* …
   it: Domani non c'è scuola, quindi finisco stasera.
   pron.it: … fi*ni* …
+  en: There's no school tomorrow, so I'm finishing tonight.
+  pron.en: … fee*nee* …
 - Tu as besoin d'aide ?
   es: ¿Necesitas ayuda (¿tienes necesidad de ayuda?)?
   pron.es: … bë*zuèⁿ* dèd
   it: Hai bisogno di aiuto?
   pron.it: … bë*zuèⁿ* dèd
+  en: Do you need help?
+  pron.en: … bë*zwehⁿ* dehd
 - Oui. Tu peux faire les maths ? C'est vraiment dur.
   es: Sí. ¿Puedes hacer mates? Es muy difícil.
   pron.es: … dü‣r
   it: Sì. Puoi fare matematica? È davvero difficile.
   pron.it: … dü‣r
+  en: Yes. Can you do maths? It's really hard.
+  pron.en: … dü‣r
 - Je ne sais plus faire les maths.
   es: Ya no sé hacer mates (no sé más hacer las mates).
   it: Non so più fare matematica.
+  en: I don't know how to do maths any more.
 
 notes.es:
 1. Déjà: ya, en una pregunta o en una respuesta: tu as déjà fini es «¿ya has terminado?». Ya lo viste en la lección 29 (il a déjà trente cravates).
@@ -106,42 +137,67 @@ notes.it:
 7. Avoir besoin de: avere bisogno di, come in italiano. Tu as besoin d'aide è «hai bisogno di aiuto?»: dopo besoin va de, e il nome che segue va senza articolo, come in italiano: d'aide, «di aiuto».
 8. Tu peux faire: puoi fare. Peux è di pouvoir, e lo hai visto nella lezione 18 (je ne peux pas).
 
+notes.en:
+1. Déjà: "already", in a question or an answer: tu as déjà fini is "have you already finished?". Seen in lesson 29 (il a déjà trente cravates).
+2. Les devoirs: "homework", the work set to do at home. Le devoir in the singular means "duty", a different word, and the verb devoir, "to have to", is in lesson 45.
+3. Pas encore: "not yet". Encore without a negative means "still", "more" or "again": encore trois is "three more", and vous avez encore votre montre ? (lesson 43) is "do you still have your watch?".
+4. Toujours: "always", and also "still". As an answer it means "still"; je la fais toujours is "I always do it". Seen in lesson 11 (tu as toujours faim, "you're always hungry").
+5. Ne ... plus: "not any more". Ne goes around the verb, as ne ... pas does: tu ne fais plus is "you're not doing ... any more", and je ne sais plus is "I don't know how ... any more".
+6. Je la fais: la stands for l'histoire, which is feminine. French puts la before the verb; English puts "it" after it: "I do it". The same pronoun order is in lesson 31 (je ne le vois pas).
+7. Avoir besoin de: "to need". Tu as besoin d'aide is "do you need help?". The English needs no "of", but French needs de after besoin, and the noun after it has no article: d'aide, "help".
+8. Tu peux faire: "you can do". Peux is from pouvoir, "can", as in lesson 18 (je ne peux pas, "I can't").
+9. Reste calme: rester is "to stay", as in lesson 19 (je reste toujours au bord): reste calme is "stay calm".
+10. Les maths: "maths" (American "math"). French uses the plural, les maths, as British English does.
+
 ex1:
 - Tu as déjà mangé ?
   es: ¿Ya has comido?
   it: Hai già mangiato?
+  en: Have you eaten already?
 - Je n'ai plus faim.
   es: Ya no tengo hambre.
   it: Non ho più fame.
+  en: I'm not hungry any more.
 - Il a besoin de vacances.
   es: Necesita vacaciones.
   it: Ha bisogno di vacanze.
+  en: He needs a holiday.
 - Je n'ai pas encore fini.
   es: Todavía no he terminado.
   it: Non ho ancora finito.
+  en: I haven't finished yet.
 - Mes devoirs sont toujours là.
   es: Mis deberes siguen ahí.
   it: I miei compiti sono ancora lì.
+  en: My homework is still there.
 
 ex2:
 - Il a [déjà] fini ses maths.
   es: Ya ha terminado sus mates.
   it: Ha già finito la sua matematica.
+  en: He's already finished his maths.
 - Elle n'a pas [encore] mangé.
   es: Ella todavía no ha comido.
   it: Non ha ancora mangiato.
+  en: She hasn't eaten yet.
 - Mon père ne travaille [plus] ici.
   es: Mi padre ya no trabaja aquí.
   it: Mio padre non lavora più qui.
+  en: My father doesn't work here any more.
 - Nous avons [besoin] de temps.
   es: Necesitamos tiempo.
   it: Abbiamo bisogno di tempo.
+  en: We need time.
 - Elle [fait] toujours ses devoirs.
   es: Ella hace siempre los deberes.
   it: Lei fa sempre i compiti.
+  en: She always does her homework.
 
 culture.es:
 En Francia, la primaria se llama l'école primaire y la secundaria obligatoria es le collège, para alumnos de once a quince años. Después viene le lycée. Hacer los deberes se dice faire ses devoirs.
 
 culture.it:
 In Francia la scuola elementare si chiama école primaire e le medie sono il collège, per i ragazzi dagli undici ai quindici anni: le nostre medie finiscono a quattordici. Poi viene il lycée, il liceo. Fare i compiti si dice faire ses devoirs.
+
+culture.en:
+In France primary school is l'école primaire, and lower secondary school, for pupils from eleven to fifteen, is le collège, which is not a college or university (that is l'université). Then comes le lycée, the upper secondary school. To do your homework is faire ses devoirs.

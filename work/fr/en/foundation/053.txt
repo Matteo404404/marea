@@ -6,9 +6,11 @@ bases: es it en
 numeral: Cinquante-troisième leçon
 numeral.pron.es: sèⁿkaⁿttrua*zyèm* lë*soⁿ*
 numeral.pron.it: sèⁿkaⁿttrua*zyèm* lë*ssoⁿ*
+numeral.pron.en: sehⁿkaⁿttrwa*zyehm* lë*ssoⁿ*
 title: Je suis en train de cuisiner
 title.es: Estoy cocinando
 title.it: Sto cucinando
+title.en: I'm cooking
 
 voices: f m f m f m f m f m f m f m f m
 dialogue:
@@ -17,85 +19,119 @@ dialogue:
   pron.es: a*lo* … kua …
   it: Pronto? Che cosa stai facendo a quest'ora?
   pron.it: a*lo* … kua …
+  en: Hello? What are you doing at this hour?
+  pron.en: a*loh* … kwa …
 - Je suis en train de cuisiner, pour une fois, pour toi, ce soir.
   es: Estoy cocinando (estoy en tren de cocinar), por una vez, para ti, esta noche.
   pron.es: … küizi*ne* …
   it: Sto cucinando (sono in treno di cucinare), per una volta, per te, stasera.
   pron.it: … küizi*ne* …
+  en: I'm cooking, for once, for you, tonight.
+  pron.en: … küeezee*nay* …
 - Toi ? Cuisiner ? Qu'est-ce que tu prépares ? Tu n'as jamais cuisiné ! Ça m'étonne beaucoup !
   es: ¿Tú? ¿Cocinar? ¿Qué preparas? ¡Nunca has cocinado! Me sorprende mucho.
   pron.es: … pre*pa‣r* … na … küizi*ne* … me*tOn* …
   it: Tu? Cucinare? Che cosa prepari? Non hai mai cucinato! Mi stupisce molto.
   pron.it: … pre*pa‣r* … na … küizi*ne* … me*tOn* …
+  en: You? Cooking? What are you preparing? You've never cooked! That really surprises me!
+  pron.en: … pray*pa‣r* … na … küeezee*nay* … may*tOn* …
 - Un gratin dauphinois, comme chez ma mère, quand j'étais petit.
   es: Un gratin dauphinois, como el que hacía mi madre cuando yo era pequeño (un gratinado de patatas).
   pron.es: … gra*tèⁿ* dofi*nua* kOm … mè‣r … že*tè* pë*ti*
   it: Un gratin dauphinois, come quello di mia madre, quando ero piccolo (un gratinato di patate).
   pron.it: … gra*tèⁿ* dofi*nua* kOm … mè‣r … že*tè* pë*ti*
+  en: A gratin dauphinois, like at my mother's, when I was little.
+  pron.en: … gra*tehⁿ* dohfee*nwa* kOm … meh‣r … žay*teh* pë*tee*
 - Avec quoi ?
   es: ¿Con qué?
   it: Con che cosa?
+  en: With what?
 - Des pommes de terre, de la crème, du fromage râpé. Et un peu de sel, bien sûr.
   es: Patatas, nata y queso rallado. Y un poco de sal, claro.
   pron.es: … pOm … tè‣r … krèm … fro*ma‣ž* ra*pe* … sèl …
   it: Patate, panna e formaggio grattugiato. E un po' di sale, certo.
   pron.it: … pOm … tè‣r … krèm … fro*ma‣ž* ra*pe* … sèl …
+  en: Potatoes, cream, grated cheese. And a little salt, of course.
+  pron.en: … pOm … teh‣r … krehm … froh*ma‣ž* ra*pay* … sehl …
 - Et ça sent bon ?
   es: ¿Y huele bien (¿y eso huele bueno?)?
   pron.es: … saⁿ …
   it: E profuma bene (ça sent bon: sente buono)?
   pron.it: … saⁿ …
+  en: And does it smell nice?
+  pron.en: … saⁿ …
 - Ça sent... fort, il y a une odeur brûlée.
   es: Huele... fuerte, hay un olor a quemado.
   pron.es: … o*dœ‣r* brü*le*
   it: Ha un odore forte, c'è un odore di bruciato.
   pron.it: … o*dœ‣r* brü*le*
+  en: It smells... strong, there's a burnt smell.
+  pron.en: … oh*dœ‣r* brü*lay*
 - Arrête le four, alors ! Tout va brûler.
   es: ¡Apaga el horno (para el horno), entonces! ¡Todo se va a quemar!
   pron.es: a*rè‣t* … fu‣r … brü*le*
   it: Spegni il forno (arrête: ferma), allora! Tutto brucerà!
   pron.it: a*rè‣t* … fu‣r … brü*le*
+  en: Turn the oven off, then! Everything's going to burn.
+  pron.en: a*reh‣t* … foo‣r … brü*lay*
 - Je ne peux pas, la crème est sur le feu, et je ne veux pas tout rater.
   es: No puedo, la nata está al fuego, y no quiero estropearlo todo.
   pron.es: … ra*te*
   it: Non posso, la panna è sul fuoco, e non voglio rovinare tutto.
   pron.it: … ra*te*
+  en: I can't, the cream is on the hob, and I don't want to mess everything up.
+  pron.en: … ra*tay*
 - Donc, il y a de la fumée ? Tu n'as pas peur au moins ?
   es: Entonces, ¿hay humo (hay del humo)? ¿No tienes miedo, al menos?
   pron.es: … fü*me* …
   it: Allora c'è del fumo? Non hai paura, almeno?
   pron.it: … fü*me* …
+  en: So there's smoke? You're not scared, at least?
+  pron.en: … fü*may* …
 - Un peu. Tu peux m'aider vite, s'il te plaît ?
   es: Un poco. ¿Me puedes ayudar rápido, por favor?
   pron.es: … mè*de* vit sil të …
   it: Un po'. Mi puoi aiutare in fretta, per favore?
   pron.it: … mè*de* vit sil të …
+  en: A bit. Can you help me quickly, please?
+  pron.en: … meh*day* veet seel të …
 - Et ce bruit ?
   es: ¿Y ese ruido?
   pron.es: … brüi
   it: E questo rumore?
   pron.it: … brüi
+  en: And that noise?
+  pron.en: … brüee
 - C'est l'alarme, dans la cuisine.
   es: Es la alarma, en la cocina.
   pron.es: … küi*zin*
   it: È l'allarme, in cucina.
   pron.it: … küi*zin*
+  en: It's the alarm, in the kitchen.
+  pron.en: … küee*zeen*
 - Quelle alarme ?
   es: ¿Qué alarma?
   pron.es: … a*larm*
   it: Quale allarme?
   pron.it: … a*larm*
+  en: What alarm?
+  pron.en: … a*larm*
 - L'alarme incendie. Elle est en train de sonner.
   es: La de incendios. Está sonando (está en tren de sonar).
   pron.es: … sO*ne*
   it: L'allarme antincendio. Sta suonando (è in treno di suonare).
   pron.it: … sO*ne*
+  en: The fire alarm. It's ringing.
+  pron.en: … sO*nay*
 
 sounds.es:
 1. Gratin se dice gra*tèⁿ*: la -in final es la nasal èⁿ de vin (lección 26). Dauphinois se dice dofi*nua*: la -oi suena ua, como en trois.
 
 sounds.it:
 1. Gratin si dice gra*tèⁿ*: la -in finale è la nasale èⁿ, senza sentire la n, come in vin (lezione 16). Dauphinois si dice dofi*nua*: la -oi suona ua, come in «quando».
+
+sounds.en:
+1. Gratin is said gra*tehⁿ*: the final -in is the nasal ehⁿ, with no n said, as in vin, and not "gra-tin" with a clear n. Dauphinois is dohfee*nwa*: the -oi is wa, as in trois.
 
 notes.es:
 1. En train de: estar más gerundio. Je suis en train de cuisiner es «estoy cocinando», y se dice con être y un infinitivo, nunca «je suis cuisinant». Tu es en train de faire quoi es «¿qué estás haciendo?».
@@ -115,42 +151,65 @@ notes.it:
 6. L'alarme incendie: «l'allarme antincendio». Il francese mette il tipo dopo il nome, senza preposizione; in italiano il tipo diventa un aggettivo: allarme antincendio. C'est l'alarme è «è l'allarme», con c'est e l'articolo.
 7. Elle est en train de sonner: sonner è «suonare», e si dice dei campanelli e delle sveglie. Elle riprende l'alarme, che in francese è femminile, mentre in italiano «allarme» è maschile.
 
+notes.en:
+1. En train de: "in the middle of", which English usually says with the -ing form: je suis en train de cuisiner is "I'm cooking", and tu es en train de faire quoi is "what are you doing?". French builds it with être, en train de and an infinitive.
+2. Qu'est-ce que tu prépares ?: the present covers the English simple and continuous forms, so qu'est-ce que tu prépares ? is "what are you preparing?". En train de is stronger, but it is not required.
+3. Toi ?: "you?", stressed, as moi in lesson 2 (moi, c'est Pablo). It stands alone or after a comma, and here it answers what has just been said.
+4. De la crème, du fromage: the partitive (lesson 6). English has no word for it: "cream" and "cheese" stand alone, or take "some". Des pommes de terre is the plural, "potatoes". La pomme alone is "the apple"; la pomme de terre, literally "apple of the earth", is the potato.
+5. Ça sent bon, ça sent fort: sentir means "to smell" when it is a smell: ça sent bon is "it smells nice", and ça sent fort is "it smells strong". Sentir also means "to feel" (je sens, "I feel"): the context decides.
+6. L'alarme incendie: "the fire alarm", as in lesson 46 (c'est l'alarme incendie). French puts the type after the noun; English puts it first: "fire alarm".
+7. Elle est en train de sonner: sonner means "to ring", for a bell or an alarm: "it's ringing". Je vais sonner, in exercise 1, is "I'm going to ring", as at a door.
+8. Arrête le four: arrêter is "to stop" (lesson 34), and for an oven or a machine "to turn off": arrête le four is "turn the oven off".
+
 ex1:
 - Je suis en train de lire.
   es: Estoy leyendo.
   it: Sto leggendo.
+  en: I'm reading.
 - Qu'est-ce que tu fais dans la cuisine ?
   es: ¿Qué haces en la cocina?
   it: Che cosa fai in cucina?
+  en: What are you doing in the kitchen?
 - Ça sent bon dans la cuisine.
   es: Huele bien en la cocina.
   it: In cucina profuma bene.
+  en: It smells nice in the kitchen.
 - Il y a un café sur le bureau.
   es: Hay un café en el escritorio.
   it: C'è un caffè sulla scrivania.
+  en: There's a coffee on the desk.
 - Je vais sonner à dix heures.
   es: Voy a llamar al timbre a las diez.
   it: Suonerò alle dieci.
+  en: I'm going to ring at ten.
 
 ex2:
 - Nous sommes en [train] de manger.
   es: Estamos comiendo.
   it: Stiamo mangiando.
+  en: We're in the middle of eating.
 - Tu [prépares] le déjeuner ?
   es: ¿Preparas el almuerzo?
   it: Prepari il pranzo?
+  en: Are you preparing lunch? (to a friend)
 - La cuisine [sent] bon.
   es: La cocina huele bien.
   it: La cucina profuma bene.
+  en: The kitchen smells nice.
 - Ce soir, je mange des pommes de [terre].
   es: Esta noche como patatas.
   it: Stasera mangio patate.
+  en: Tonight I'm eating potatoes.
 - Le téléphone est en train de [sonner].
   es: El teléfono está sonando.
   it: Il telefono sta suonando.
+  en: The phone is ringing.
 
 culture.es:
 El gratin dauphinois viene del Delfinado (le Dauphiné), la antigua región de Grenoble. La receta tradicional lleva patatas en láminas, nata o leche y un poco de ajo, y no lleva queso: muchos cocineros caseros se lo ponen igualmente.
 
 culture.it:
 Il gratin dauphinois viene dal Delfinato (le Dauphiné), l'antica regione di Grenoble. La ricetta tradizionale prevede patate a fette, panna o latte e un po' d'aglio, e non prevede formaggio: molti cuochi casalinghi ce lo mettono lo stesso.
+
+culture.en:
+Gratin dauphinois comes from the Dauphiné, the old region around Grenoble. The traditional recipe has potatoes in thin slices, cream or milk and a little garlic, and no cheese, though many home cooks add it anyway.
