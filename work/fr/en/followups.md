@@ -1,0 +1,2 @@
+- fr Foundation 49: notes.es and notes.it say devoir + être always means probability (false: je dois être à Lyon = obligation). Found by the en→fr review, 2026-12-06; FIXED in the working copy before the merge.
+- fr Foundation 98 (revision, notes.es/it table 1): says ils font has stem fass-; false, fass- is an irregular subjunctive stem. Found by the en→fr week 14 review, 2026-12-06; FIXED in the working copy before the merge.
