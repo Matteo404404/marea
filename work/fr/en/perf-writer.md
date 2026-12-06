@@ -104,3 +104,11 @@ its "with Ease" book.
 - Cite the sentence that really holds the word (embrasser is only in sentence 16 of lesson 6), keep a Spanish title out of the English notes (never "La segunda oleada"), and make no promise ("lesson 3 comes back to it").
 - An ex2 blank that depends on the gender of a plural subject (Elles se sont [rencontrées]) needs "(women)" after the English; a quoted "tu" goes in quotation marks.
 - A false-friend word in the dialogue (demander) and a si answering a negative question get a line in the note of their sentence, with the Foundation lesson (21 for si); do not contradict the Foundation (embrasser is "kiss" and "hug" in lesson 50).
+
+## Rules added after week 2 (lessons 8–14, 2026-12-06)
+
+- A "(Foundation, lesson N)" must hold the exact form named: prendre le train is in no Foundation dialogue (lesson 16 has prendre le bus, 17 prendre un café), and the rester note is in lesson 38, not 19, where it first appears without a note.
+- No leftover from the Spanish or Italian notes: "nothing to do with drinking", "the Spanish idiom is different", "not a place to study", "English takes no of either" explain nothing to an English reader; cut them, and add no "English does the same" where English has nothing to compare (c'est pour, craindre que).
+- Translate the verb the French has and add nothing: regarde le ciel is "looks at the sky", sans tout dire "without saying everything", craint que nous ne soyons en retard "fears we are late" (no "may"), and a passive with se stays passive ("Thank you" is said, not "You say").
+- One English word per French word through the lesson, adverts included (annonce is "advert" in every line), and an ex2 line must match the blank: au bord duquel is "beside which", never a "whose" that points to dont.
+- Check a grammar remark against the exact sentence: in n'ayons pas plus travaillé, plus follows pas and does not go round the auxiliary; vivaient says a situation lasted, not "what the hill was like".
