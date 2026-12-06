@@ -96,3 +96,11 @@ its "with Ease" book.
 - Grow gradually: the first ten lessons bridge from the end of Foundation (B2), with short
   reminders of what is known; from there notes get denser and finer (register, style, idiom,
   word choice) up to C1. The English of translations and notes follows the French in register.
+
+## Rules added after week 1 (lessons 2–7, 2026-12-06)
+
+- Translate a bare merci as "Thank you", never "No, thank you": the refusal is the French meaning, and the note explains it. Use the English phrase that exists: garder de la place is "save room", not "keep room"; do not claim an English idiom is the same without checking.
+- Never use an English idiom with another sense ("round the bend" is "mad"); au tournant is "round the corner". Keep relative clauses in place ("Jacques Cartier, who went as far as Canada, was born"), and one verb per French verb (répondre "answered", répliquer "replied").
+- Cite the sentence that really holds the word (embrasser is only in sentence 16 of lesson 6), keep a Spanish title out of the English notes (never "La segunda oleada"), and make no promise ("lesson 3 comes back to it").
+- An ex2 blank that depends on the gender of a plural subject (Elles se sont [rencontrées]) needs "(women)" after the English; a quoted "tu" goes in quotation marks.
+- A false-friend word in the dialogue (demander) and a si answering a negative question get a line in the note of their sentence, with the Foundation lesson (21 for si); do not contradict the Foundation (embrasser is "kiss" and "hug" in lesson 50).
