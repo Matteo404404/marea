@@ -6,9 +6,11 @@ bases: es it en
 numeral: Onzième leçon
 numeral.pron.es: oⁿ*zyèm* lë*soⁿ*
 numeral.pron.it: oⁿ*zyèm* lë*ssoⁿ*
+numeral.pron.en: oⁿ*zyehm* lë*ssoⁿ*
 title: On mange à quelle heure ?
 title.es: ¿A qué hora comemos?
 title.it: A che ora mangiamo?
+title.en: What time shall we eat?
 
 voices: f m f m f m f m f m
 dialogue:
@@ -17,51 +19,71 @@ dialogue:
   pron.es: boⁿ. oⁿ maⁿž a kèl œ‣r?
   it: Allora, a che ora mangiamo (si mangia a che ora)?
   pron.it: boⁿ. oⁿ maⁿž a kèl œ‣r?
+  en: Right. What time shall we eat?
+  pron.en: boⁿ. oⁿ maⁿž a kehl œ‣r?
 - À une heure, à la maison.
   es: A la una, en casa.
   pron.es: a ün œ‣r, a la mè*zoⁿ*.
   it: All'una, a casa.
   pron.it: a ün œ‣r, a la mè*zoⁿ*.
+  en: At one o'clock, at home.
+  pron.en: a ün œ‣r, a la meh*zoⁿ*.
 - Une heure ? J'ai faim !
   es: ¿A la una? ¡Tengo hambre!
   pron.es: ün œ‣r? že fèⁿ!
   it: All'una? Ho fame!
   pron.it: ün œ‣r? že fèⁿ!
+  en: One o'clock? I'm hungry!
+  pron.en: ün œ‣r? žay fehⁿ!
 - Tu as toujours faim.
   es: Siempre tienes hambre.
   pron.es: tü a tu*žu‣r* fèⁿ.
   it: Hai sempre fame.
   pron.it: tü a tu*žu‣r* fèⁿ.
+  en: You're always hungry.
+  pron.en: tü a too*žoo‣r* fehⁿ.
 - Non, j'ai très faim, en ce moment.
   es: No, ahora mismo tengo mucha hambre.
   pron.es: noⁿ, že trè fèⁿ, aⁿ së mo*maⁿ*.
   it: No, adesso ho molta fame.
   pron.it: noⁿ, že trè fèⁿ, aⁿ së mo*maⁿ*.
+  en: No, I'm very hungry at the moment.
+  pron.en: noⁿ, žay treh fehⁿ, aⁿ së moh*maⁿ*.
 - Bon. Alors, prends un fruit et attends un peu.
   es: Bueno. Entonces, toma una fruta y espera un poco.
   pron.es: boⁿ. a*lO‣r*, praⁿ œⁿ früi e a*taⁿ* œⁿ pø.
   it: Va bene. Allora, prendi un frutto e aspetta un po'.
   pron.it: boⁿ. a*lO‣r*, praⁿ œⁿ früi e a*taⁿ* œⁿ pø.
+  en: Right, then. Have a piece of fruit and wait a bit.
+  pron.en: boⁿ. a*lO‣r*, praⁿ œⁿ früee ay a*taⁿ* œⁿ pø.
 - Un fruit ? Je veux un vrai repas, avec toi !
   es: ¿Una fruta? ¡Quiero una comida de verdad, contigo!
   pron.es: œⁿ früi? žë vø œⁿ vrè rë*pa*, a*vèk* tua!
   it: Un frutto? Voglio un vero pasto, con te!
   pron.it: œⁿ früi? žë vø œⁿ vrè rë*pa*, a*vèk* tua!
+  en: A piece of fruit? I want a proper meal, with you!
+  pron.en: œⁿ früee? žë vø œⁿ vreh rë*pa*, a*vehk* twa!
 - Moi aussi, mais ce n'est pas encore l'heure.
   es: Yo también, pero todavía no es la hora.
   pron.es: mua o*si*, mè së nè paz‿aⁿ*kO‣r* lœ‣r.
   it: Anch'io, ma non è ancora l'ora.
   pron.it: mua o*ssi*, mè së nè paz‿aⁿ*kO‣r* lœ‣r.
+  en: Me too, but it isn't time yet.
+  pron.en: mwa oh*ssee*, meh së neh paz‿aⁿ*kO‣r* lœ‣r.
 - Qu'est-ce qu'on mange ?
   es: ¿Qué comemos (¿qué es lo que uno come?)?
   pron.es: kès koⁿ maⁿž?
   it: Che mangiamo (che cos'è che si mangia)?
   pron.it: kès koⁿ maⁿž?
+  en: What shall we eat?
+  pron.en: kehss koⁿ maⁿž?
 - Du poulet et des frites. Et pour le dessert, tu laves la vaisselle.
   es: Pollo y patatas fritas. Y de postre, lavas los platos.
   pron.es: dü pu*lè* e de frit. e pu‣r lë dè*sè‣r*, tü la‣v la vè*sèl*.
   it: Pollo e patatine fritte. E per il dolce, lavi i piatti.
   pron.it: dü pu*lè* e de frit. e pu‣r lë dè*ssè‣r*, tü la‣v la vè*ssèl*.
+  en: Chicken and chips. And for dessert, you do the washing-up.
+  pron.en: dü poo*leh* ay day freet. ay poo‣r lë deh*sseh‣r*, tü la‣v la veh*ssehl*.
 
 sounds.es:
 1. La ss de dessert suena s sorda, como en «sol»: dessert se dice dè*sè‣r*.
@@ -72,6 +94,11 @@ sounds.it:
 1. La ss di dessert è s sorda, come nel «sole»: dessert si dice dè*ssè‣r*.
 2. Mange, manges, mangent si dicono uguali, maⁿž: la -e, la -es e la -ent finali non si sentono. Nella riga 🔈 della prima frase, on mange si legge oⁿ maⁿž.
 3. Frites si dice frit: la s e la e finali non si sentono, come in croissants (lezione 6).
+
+sounds.en:
+1. The double ss of dessert is the s of "sun", written double so that it is not read as the z of "rose": dessert is deh*sseh‣r*, with the voice on the last syllable.
+2. Mange, manges and mangent are said the same, maⁿž: the -e, the -es and the -ent endings are silent. On the 🔈 line of the first sentence, on mange is oⁿ maⁿž.
+3. Frites is freet: the final s and the e are silent, as in croissants (lesson 6), but the t is said.
 
 notes.es:
 1. On mange: on es el «nosotros» de la conversación; on mange significa «comemos». Como en la lección 9 con on entend, el verbo va en la forma de il.
@@ -91,39 +118,58 @@ notes.it:
 6. Qu'est-ce qu'on mange ?: «che mangiamo?». Qu'est-ce que è la forma parlata di «che cosa?». La domanda con inversione si spiega nella lezione 32.
 7. I verbi in -er: manger si coniuga je mange, tu manges, il mange, nous mangeons, vous mangez, ils mangent. Je, tu, il e ils si dicono allo stesso modo, maⁿž; nous mangeons (maⁿ*žoⁿ*) e vous mangez (maⁿ*že*) suonano diversi. Laver segue lo stesso modello: tu laves, «tu lavi».
 
+notes.en:
+1. On mange: on is the everyday "we", so on mange is "we eat", or "shall we eat?" in a question. As in lesson 9 with on entend, the verb takes the il form: on mange, as il mange.
+2. À quelle heure: "at what time?" Quel agrees with the noun: quelle is feminine because heure is feminine. English "what" never changes, so learn quelle heure as one phrase.
+3. Une heure: "one o'clock". For one o'clock French uses une, the feminine "one", because heure is feminine; deux heures, trois heures... take the plain number. The full explanation comes in lesson 39.
+4. J'ai faim: "I'm hungry". French says "I have hunger", avoir faim, where English uses "be". Avoir is used for several states this way: faim, soif, froid, chaud, peur. Tu as toujours faim is "you're always hungry". Avoir is seen in full in lesson 14.
+5. Toujours: "always". It comes after the verb: tu as toujours faim. Its other sense, "still", comes in lesson 54.
+6. Qu'est-ce qu'on mange ?: "what shall we eat?" Qu'est-ce que is a common way to ask "what?"; the question with the verb moved comes in lesson 32.
+7. Les verbes en -er: manger is je mange, tu manges, il mange, nous mangeons, vous mangez, ils mangent. Je, tu, il and ils sound the same, maⁿž; nous mangeons (maⁿ*žoⁿ*) and vous mangez (maⁿ*žay*) sound different. English changes the verb only for he or she (he eats), but French changes the ending for each person. Laver follows the same pattern: tu laves, "you wash", as in the washing-up in the dialogue. The dialogue uses British words: chips (American "fries") and washing-up (American "the dishes").
+
 ex1:
 - Il est quelle heure ?
   es: ¿Qué hora es?
   it: Che ore sono?
+  en: What time is it?
 - On mange du poulet.
   es: Comemos pollo.
   it: Mangiamo del pollo.
+  en: We're having chicken.
 - Pas de frites, ce soir.
   es: Nada de patatas fritas esta noche.
   it: Niente patatine fritte, stasera.
+  en: No chips tonight.
 - Ce soir, on mange.
   es: Esta noche comemos.
   it: Stasera mangiamo.
+  en: We're eating tonight.
 - Il y a du poulet ?
   es: ¿Hay pollo?
   it: C'è del pollo?
+  en: Is there any chicken?
 
 ex2:
 - Je [mange] du poulet à une heure.
   es: Como pollo a la una.
   it: Mangio del pollo all'una.
+  en: I'm having chicken at one.
 - Ce soir, on [mange] des frites.
   es: Esta noche comemos patatas fritas.
   it: Stasera mangiamo delle patatine fritte.
+  en: Tonight we're having chips.
 - Tu [as] faim ?
   es: ¿Tienes hambre?
   it: Hai fame?
+  en: Are you hungry? (to a friend)
 - Du [poulet] pour ce soir.
   es: Pollo para esta noche.
   it: Pollo per stasera.
+  en: Chicken for tonight.
 - À [quelle] heure ?
   es: ¿A qué hora?
   it: A che ora?
+  en: At what time?
 
 culture.es:
 Los franceses tienen tres comidas con nombre propio: le petit-déjeuner por la mañana, le déjeuner a mediodía y le dîner por la noche. El déjeuner del domingo suele ser una comida familiar larga. Los horarios son algo más tempranos que en España: el almuerzo suele ser hacia las doce y media o la una, y la cena, hacia las ocho.
@@ -131,8 +177,14 @@ Los franceses tienen tres comidas con nombre propio: le petit-déjeuner por la m
 culture.it:
 I francesi hanno tre pasti con un nome proprio: le petit-déjeuner la mattina, le déjeuner a mezzogiorno e le dîner la sera. Il déjeuner della domenica è spesso un pranzo lungo, in famiglia. Gli orari sono simili ai nostri, a volte appena più anticipati: il pranzo verso le dodici e mezza o l'una, la cena verso le otto.
 
+culture.en:
+The French have three meals with names of their own: le petit-déjeuner (breakfast) in the morning, le déjeuner (lunch) at midday and le dîner (the evening meal) in the evening. Sunday's déjeuner is often a long meal with the family. Lunch is usually at half past twelve or one, and dinner at about eight.
+
 aside.es:
 Ya llevas dos semanas. No intentes recordarlo todo: lo que hoy no recuerdes volverá en las lecciones que vienen.
 
 aside.it:
 Ormai sono due settimane che studi. Non cercare di ricordare tutto: quello che oggi non ricordi tornerà nelle lezioni che seguono.
+
+aside.en:
+You are two weeks in now. Do not try to remember everything: what you cannot recall today will come back in the lessons ahead.

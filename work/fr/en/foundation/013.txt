@@ -6,9 +6,11 @@ bases: es it en
 numeral: Treizième leçon
 numeral.pron.es: trè*zyèm* lë*soⁿ*
 numeral.pron.it: trè*zyèm* lë*ssoⁿ*
+numeral.pron.en: treh*zyehm* lë*ssoⁿ*
 title: C'est un bon restaurant
 title.es: Es un buen restaurante
 title.it: È un buon ristorante
+title.en: It's a good restaurant
 
 voices: f m f m f m f m f m f m
 dialogue:
@@ -17,61 +19,85 @@ dialogue:
   pron.es: a*lO‣r*. tü kO*nè* lë rèsto*raⁿ* aⁿ fas?
   it: Allora. Conosci il ristorante di fronte (in faccia)?
   pron.it: a*lO‣r*. tü kO*nè* lë rèsto*raⁿ* aⁿ fas?
+  en: So. Do you know the restaurant opposite?
+  pron.en: a*lO‣r*. tü kO*neh* lë rehstoh*raⁿ* aⁿ fass?
 - Oui, c'est un bon restaurant.
   es: Sí, es un buen restaurante.
   pron.es: ui, sèt‿œⁿ boⁿ rèsto*raⁿ*.
   it: Sì, è un buon ristorante.
   pron.it: ui, sèt‿œⁿ boⁿ rèsto*raⁿ*.
+  en: Yes, it's a good restaurant.
+  pron.en: wee, seht‿œⁿ boⁿ rehstoh*raⁿ*.
 - Il y a un coin tranquille dehors ?
   es: ¿Hay un rincón tranquilo fuera?
   pron.es: il ya œⁿ kuèⁿ traⁿ*kil* dë*O‣r*?
   it: C'è un angolo tranquillo fuori?
   pron.it: il ya œⁿ kuèⁿ traⁿ*kil* dë*O‣r*?
+  en: Is there a quiet corner outside?
+  pron.en: eel ya œⁿ kwehⁿ traⁿ*keel* dë*O‣r*?
 - Oui, devant la porte, au soleil.
   es: Sí, delante de la puerta, al sol.
   pron.es: ui, dë*vaⁿ* la pOrt, o so*lèy*.
   it: Sì, davanti alla porta, al sole.
   pron.it: ui, dë*vaⁿ* la pOrt, o so*lèy*.
+  en: Yes, in front of the door, in the sun.
+  pron.en: wee, dë*vaⁿ* la pOrt, oh soh*lehï*.
 - Et on mange là-bas à midi ?
   es: ¿Y se come allí a mediodía (uno come allí a mediodía)?
   pron.es: e oⁿ maⁿž la*ba* a mi*di*?
   it: E si mangia lì a mezzogiorno?
   pron.it: e oⁿ maⁿž la*ba* a mi*di*?
+  en: And do we eat there at midday?
+  pron.en: ay oⁿ maⁿž la*ba* a mee*dee*?
 - Oui, il y a un menu, et le service est bon.
   es: Sí, hay un menú, y el servicio es bueno.
   pron.es: ui, il ya œⁿ më*nü*, e lë sèr*vis* è boⁿ.
   it: Sì, c'è un menù, e il servizio è buono.
   pron.it: ui, il ya œⁿ më*nü*, e lë sèr*vis* è boⁿ.
+  en: Yes, there's a set menu, and the service is good.
+  pron.en: wee, eel ya œⁿ më*nü*, ay lë sehr*veess* eh boⁿ.
 - Ah. Il est cher ?
   es: Ah. ¿Es caro?
   pron.es: a. il è shè‣r?
   it: Ah. È caro?
   pron.it: a. il è scè‣r?
+  en: Ah. Is it expensive?
+  pron.en: a. eel eh sheh‣r?
 - Il est assez cher. Mais le chef est très bon.
   es: Es bastante caro. Pero el jefe de cocina es muy bueno.
   pron.es: il èt‿a*se* shè‣r. mè lë shèf è trè boⁿ.
   it: È abbastanza caro. Ma lo chef è molto buono.
   pron.it: il èt‿a*sse* scè‣r. mè lë scèf è trè boⁿ.
+  en: It's quite expensive. But the chef is very good.
+  pron.en: eel eht‿a*ssay* sheh‣r. meh lë shehf eh treh boⁿ.
 - Il est français ?
   es: ¿Es francés?
   pron.es: il è fraⁿ*sè*?
   it: È francese?
   pron.it: il è fraⁿ*sè*?
+  en: Is he French?
+  pron.en: eel eh fraⁿ*sseh*?
 - Non, il est italien.
   es: No, es italiano.
   pron.es: noⁿ, il èt‿ita*lyèⁿ*.
   it: No, è italiano.
   pron.it: noⁿ, il èt‿ita*lyèⁿ*.
+  en: No, he's Italian.
+  pron.en: noⁿ, eel eht‿eeta*lyehⁿ*.
 - Ah. Et la cuisine ?
   es: Ah. ¿Y la cocina?
   pron.es: a. e la küi*zin*?
   it: Ah. E la cucina?
   pron.it: a. e la küi*zin*?
+  en: Ah. And the cooking?
+  pron.en: a. ay la küee*zeen*?
 - La cuisine est japonaise.
   es: La cocina es japonesa.
   pron.es: la küi*zin* è žapo*nè‣z*.
   it: La cucina è giapponese.
   pron.it: la küi*zin* è žapo*nè‣z*.
+  en: The cooking is Japanese.
+  pron.en: la küee*zeen* eh žapoh*neh‣z*.
 
 sounds.es:
 1. Italien se dice ita*lyèⁿ*: la vocal es nasal y la n no suena, como en bien (lección 3).
@@ -82,6 +108,11 @@ sounds.it:
 1. Italien si dice ita*lyèⁿ*: la vocale è nasale e la n non si sente, come in bien (lezione 3).
 2. Italienne si dice ita*lyèn*: davanti alla -ne la vocale non è più nasale, e la n si sente.
 3. Japonaise si dice žapo*nè‣z*: la j suona ž e la s tra due vocali suona z, come in française (lezione 2).
+
+sounds.en:
+1. Italien is eeta*lyehⁿ*: the vowel is nasal and the n is not said, as in bien (lesson 1).
+2. Italienne is eeta*lyehn*: before the -ne the vowel is no longer nasal, and the n is said.
+3. Japonaise is žapoh*neh‣z*: the j is ž, and the s between two vowels is z, as in française (lesson 2).
 
 notes.es:
 1. Tu connais: «tú conoces». Connaître es conocer a una persona o a un lugar; lo verás a fondo en la lección 33.
@@ -103,42 +134,65 @@ notes.it:
 7. Le chef: lo chef, chi dirige la cucina di un ristorante. In francese la parola ha anche il senso generale di «capo».
 8. La cuisine: «la cucina», sia il luogo dove si cucina sia il cibo servito. In francese è la stessa parola: il contesto dice quale dei due, come in italiano.
 
+notes.en:
+1. Tu connais: "you know". Connaître is "to know" a person or a place, and you will see the whole verb in lesson 33. English has one "know" for all of these; French splits it: connaître for people and places, savoir for facts and how to do something.
+2. Le restaurant en face: "the restaurant opposite". En face on its own takes no de. With a noun it is en face de, but English "opposite" needs no "of": "opposite the station", as in exercise 1.
+3. C'est un bon restaurant: "it's a good restaurant". C'est takes a noun with its article, and bon goes before the noun, as English "good" does. Un menu is a set menu at a fixed price, not the list of dishes, which is la carte.
+4. Il est cher: "it's expensive". Il est takes an adjective, which comes after the verb, as in English. Il est français: a nationality has a small letter in French, where English writes "French" with a capital.
+5. Il est assez cher. Le chef est très bon: "quite expensive" and "very good". Assez and très go before the adjective, as in English. Beaucoup is different: it goes with a verb, or with de, as in beaucoup de travail (lesson 3).
+6. Italien, japonaise: nationality words change for a woman in French: italien and italienne, japonais and japonaise. English never changes its adjectives, so "Italian" and "Japanese" serve for both.
+7. Le chef: "the chef", who runs the kitchen of a restaurant. English has borrowed "chef" with the same sense. In French le chef also means "the boss" in general.
+8. La cuisine: "the kitchen", the room, or "the cooking", the food. French has one word for both and the context decides. English has two words, so la cuisine est japonaise is "the cooking is Japanese".
+
 ex1:
 - Le restaurant est en face de la gare.
   es: El restaurante está enfrente de la estación.
   it: Il ristorante è di fronte alla stazione.
+  en: The restaurant is opposite the station.
 - C'est une cuisine japonaise.
   es: Es una cocina japonesa.
   it: È una cucina giapponese.
+  en: It's Japanese cooking.
 - Il est très cher, ce restaurant ?
   es: ¿Es muy caro este restaurante?
   it: È molto caro, questo ristorante?
+  en: Is this restaurant very expensive?
 - Le chef est assez bon.
   es: El jefe de cocina es bastante bueno.
   it: Lo chef è abbastanza buono.
+  en: The chef is quite good.
 - Le chef est italien.
   es: El jefe de cocina es italiano.
   it: Lo chef è italiano.
+  en: The chef is Italian.
 
 ex2:
 - C'est [un] bon chef.
   es: Es un buen jefe de cocina.
   it: È un buon chef.
+  en: He's a good chef.
 - Il est [très] bon.
   es: Es muy bueno.
   it: È molto buono.
+  en: He's very good.
 - Tu [connais] la gare ?
   es: ¿Conoces la estación?
   it: Conosci la stazione?
+  en: Do you know the station? (to a friend)
 - Le restaurant est [assez] cher.
   es: El restaurante es bastante caro.
   it: Il ristorante è abbastanza caro.
+  en: The restaurant is quite expensive.
 - Le chef est [japonais].
   es: El jefe de cocina es japonés.
   it: Lo chef è giapponese.
+  en: The chef is Japanese.
 
 culture.es:
 A mediodía, muchos restaurantes franceses ofrecen una formule o un menu du jour: un menú fijo a precio fijo, con entrée y plat, o con plat y dessert. Suele ser una manera sencilla de comer bien a buen precio.
 
 culture.it:
 A mezzogiorno molti ristoranti francesi offrono una formule o un menu du jour: un menù fisso a prezzo fisso, con antipasto e piatto principale, oppure piatto principale e dolce. Anche in Italia a pranzo si trova spesso il menù del giorno, ma in Francia è molto diffuso. Di solito è un modo semplice di mangiare bene e a buon prezzo.
+
+culture.en:
+At midday many French restaurants offer a formule or a menu du jour: a fixed menu at a fixed price, with a starter (entrée; in American English an entrée is the main course) and a main course (plat), or a main course and a dessert. It is usually a simple way to eat well at a good price.

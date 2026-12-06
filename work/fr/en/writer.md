@@ -316,3 +316,11 @@ These were added to the Italian briefs after their weekly reviews; they hold for
 - Do not copy the Spanish "(lesson N)" for two things at once: check each quoted form with first_seen.py (c'est is lesson 1, je m'appelle lesson 2).
 - When a word English has borrowed comes up (croissant, baguette), say so in one short sentence, as the brief asks.
 - A French form quoted in a note agrees like the French would: Chère Claire, Cher Pierre (checked by the coordinator after week 1).
+
+## Rules added after week 2
+
+- Check every "(lesson N)" with first_seen.py, also for words like aussi (lesson 1, not 6) and beaucoup de (lesson 3, not 9): the Spanish numbers are not reliable, and an exercise sentence is not a dialogue line.
+- A note comments on the real dialogue line: un peu stands alone in lesson 12, so un peu de farine is introduced as the exercise form, not as a dialogue quote.
+- Check grammar claims before writing them: du and de la both become de l' before a vowel; do not say de l' works "as du does".
+- Translate what the French says, adding nothing (des verres is "glasses", not "glasses clinking"), and keep one English word per French word across dialogue and exercises (la cuisine = cooking in both).
+- Do not claim a false friend or a national comparison you cannot verify (English bureau, British mealtimes): cut it. Use the same British word for the same thing everywhere, with the American one once in brackets (dessert needs none).

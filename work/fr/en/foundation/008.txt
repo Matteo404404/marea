@@ -6,9 +6,11 @@ bases: es it en
 numeral: Huitième leçon
 numeral.pron.es: üi*tyèm* lë*soⁿ*
 numeral.pron.it: üi*tyèm* lë*ssoⁿ*
+numeral.pron.en: üee*tyehm* lë*ssoⁿ*
 title: Une chambre pour ce soir
 title.es: Una habitación para esta noche
 title.it: Una camera per stasera
+title.en: A room for tonight
 
 voices: f m f m f m f m f m f
 dialogue:
@@ -17,56 +19,78 @@ dialogue:
   pron.es: boⁿ*sua‣r*. vuz‿a*ve* ün shaⁿbr(ë) pu‣r së sua‣r?
   it: Buonasera. Ha una camera per stasera?
   pron.it: boⁿ*sua‣r*. vuz‿a*ve* ün sciaⁿbr(ë) pu‣r së sua‣r?
+  en: Good evening. Do you have a room for tonight?
+  pron.en: boⁿ*sswa‣r*. vooz‿a*vay* ün shaⁿbr(ë) poo‣r së swa‣r?
 - Pour une personne ?
   es: ¿Para una persona?
   pron.es: pu‣r ün pèr*sOn*?
   it: Per una persona?
   pron.it: pu‣r ün pèr*sOn*?
+  en: For one person?
+  pron.en: poo‣r ün pehr*sOn*?
 - Oui. Il y a une salle de bains ?
   es: Sí. ¿Hay cuarto de baño (¿ahí tiene un cuarto de baño?)?
   pron.es: ui. il ya ün sal dë bèⁿ?
   it: Sì. C'è un bagno?
   pron.it: ui. il ya ün sal dë bèⁿ?
+  en: Yes. Is there a bathroom?
+  pron.en: wee. eel ya ün sal dë behⁿ?
 - Oui, et une belle vue.
   es: Sí, y una vista preciosa.
   pron.es: ui, e ün bèl vü.
   it: Sì, e una bella vista.
   pron.it: ui, e ün bèl vü.
+  en: Yes, and a lovely view.
+  pron.en: wee, ay ün behl vü.
 - Très bien. C'est calme ?
   es: Muy bien. ¿Es tranquila?
   pron.es: trè byèⁿ. sè kalm?
   it: Molto bene. È tranquilla?
   pron.it: trè byèⁿ. sè kalm?
+  en: Very good. Is it quiet?
+  pron.en: treh byehⁿ. seh kalm?
 - Oui, très calme.
   es: Sí, muy tranquila.
   pron.es: ui, trè kalm.
   it: Sì, molto tranquilla.
   pron.it: ui, trè kalm.
+  en: Yes, very quiet.
+  pron.en: wee, treh kalm.
 - Ah, bon. Sur Paris ?
   es: Ah, bien. ¿Con vistas a París?
   pron.es: a, boⁿ. sü‣r pa*ri*?
   it: Ah, bene. Con vista su Parigi?
   pron.it: a, boⁿ. sü‣r pa*ri*?
+  en: Ah, good. A view over Paris?
+  pron.en: a, boⁿ. sü‣r pa*ree*?
 - Sur le toit, avec des fleurs.
   es: Con vistas al tejado (sobre el tejado), con flores.
   pron.es: sü‣r lë tua, a*vèk* de flœ‣r.
   it: Con vista sul tetto, con fiori.
   pron.it: sü‣r lë tua, a*vèk* de flœ‣r.
+  en: Over the rooftops, with flowers.
+  pron.en: sü‣r lë twa, a*vehk* day flœ‣r.
 - Et le prix, c'est cher ?
   es: ¿Y el precio, es caro?
   pron.es: e lë pri, sè shè‣r?
   it: E il prezzo, è caro?
   pron.it: e lë pri, sè scè‣r?
+  en: And the price, is it expensive?
+  pron.en: ay lë pree, seh sheh‣r?
 - Non, pas trop. Voici la clé.
   es: No, no mucho. Aquí tiene la llave.
   pron.es: noⁿ, pa tro. vua*si* la kle.
   it: No, non troppo. Ecco la chiave.
   pron.it: noⁿ, pa tro. vua*ssi* la kle.
+  en: No, not too much. Here's the key.
+  pron.en: noⁿ, pa troh. vwa*ssee* la klay.
 - Parfait. Je la prends.
   es: Perfecto. La tomo.
   pron.es: par*fè*. žë la praⁿ.
   it: Perfetto. La prendo.
   pron.it: par*fè*. žë la praⁿ.
+  en: Perfect. I'll take it.
+  pron.en: par*feh*. žë la praⁿ.
 
 sounds.es:
 1. La ch de chambre suena sh, el sonido de «¡sh!» para pedir silencio: chambre se dice shaⁿbr(ë), con un soplo final de ë apenas oído.
@@ -77,6 +101,11 @@ sounds.it:
 1. La ch di chambre si legge sc, come in «sciarpa»: chambre si dice sciaⁿbr(ë), con un soffio finale di ë appena sentito.
 2. Bains si dice bèⁿ, come pain (lezione 6): la n non si sente, ma la vocale è nasale. Guarda sal dë bèⁿ nella riga 🔈.
 3. In personne la o è aperta, come in «porta»: pèr*sOn*. La -ne finale non si sente.
+
+sounds.en:
+1. The ch of chambre is said sh, the sound of "shh!" asking for silence: chambre is shaⁿbr(ë), with a breath of ë at the end that you can barely hear.
+2. Bains is behⁿ, like pain (lesson 6): the n is not said, but the vowel is nasal. Look at sal dë behⁿ on the 🔈 line.
+3. In personne the o is open, the O of British hot: pehr*sOn*. The final -ne is not said.
 
 notes.es:
 1. Bonsoir: buenas noches. Ya lo viste en la lección 2, al llegar por la tarde; por la mañana se dice bonjour (lección 1).
@@ -96,42 +125,64 @@ notes.it:
 6. Sur: «su», e anche «con vista su». Une vue sur è «una vista su»; sur le toit è «con vista sul tetto», sur Paris è «con vista su Parigi». Attenzione: la chambre è la camera da letto, non una stanza qualunque; per quella si dice la pièce.
 7. Je la prends: «la prendo». La è «la», cioè la camera, femminile, e va davanti al verbo, come in italiano. Prendre, «prendere», lo vedrai a fondo nella lezione 17, e la forma la nella lezione 31.
 
+notes.en:
+1. Bonsoir: good evening. You met it in lesson 2, for arriving from the late afternoon on; in the morning you say bonjour (lesson 1).
+2. Vous avez: "you have". It is avoir, "to have", in its vous form, avez. English has only "have" and "has", so each French form is new: ai with je, as with tu, a with il, avez with vous. You will see the whole verb in lesson 14.
+3. Pour une personne: "for one person". Pour is "for", as in English, and it never changes for number or gender.
+4. Il y a: "there is" or "there are", with one thing or with several: il y a une salle de bains, il y a une chambre. English changes its verb (there is, there are); French il y a stays the same. Its negative, il n'y a pas de, comes in lesson 12.
+5. Une belle vue: "a lovely view". Most French adjectives come after the noun, as in une voiture rouge (a red car); a few short ones come before it, and beau is one of them, as in English. Its feminine is belle. After être it moves after the verb, as usual: la vue est belle, "the view is lovely".
+6. Sur: "on" or "over". Une vue sur is "a view over": sur le toit is "over the rooftops", sur Paris is "over Paris". Careful: une chambre is a bedroom or a hotel room, not an English "chamber"; for the other rooms of a flat French says la pièce.
+7. Je la prends: "I'll take it". La stands for la chambre, feminine, and goes before the verb: je la prends. The present often covers the English "I'll", as here. Prendre, "to take", is seen in full in lesson 17.
+
 ex1:
 - Bonsoir, monsieur !
   es: ¡Buenas noches, señor!
   it: Buonasera, signore!
+  en: Good evening, sir!
 - Vous avez un café ?
   es: ¿Tiene usted un café?
   it: Ha un caffè?
+  en: Do you have a coffee?
 - Il y a une belle chambre.
   es: Hay una habitación bonita.
   it: C'è una bella camera.
+  en: There is a lovely room.
 - La vue est belle.
   es: La vista es bonita.
   it: La vista è bella.
+  en: The view is lovely.
 - Ce soir, je travaille.
   es: Esta noche trabajo.
   it: Stasera lavoro.
+  en: I'm working tonight.
 
 ex2:
 - Vous [avez] une belle vue ?
   es: ¿Tiene usted una vista bonita?
   it: Ha una bella vista?
+  en: Do you have a lovely view? (formal)
 - Il [y] a une chambre.
   es: Hay una habitación.
   it: C'è una camera.
+  en: There is a room.
 - Pour [une] personne, ce soir.
   es: Para una persona, esta noche.
   it: Per una persona, stasera.
+  en: For one person, tonight.
 - La chambre est [belle].
   es: La habitación es bonita.
   it: La camera è bella.
+  en: The room is lovely.
 - Une chambre ? Je [la] prends pour ce soir.
   es: ¿Una habitación? La tomo para esta noche.
   it: Una camera? La prendo per stasera.
+  en: A room? I'll take it for tonight.
 
 culture.es:
 Montmartre es un barrio alto del norte de París, con una colina y calles empinadas. En lo alto está la basílica del Sacré-Cœur, y en la plaza du Tertre pintan desde hace mucho tiempo artistas que venden sus cuadros a los turistas.
 
 culture.it:
 Montmartre è un quartiere alto a nord di Parigi, su una collina con strade ripide. In cima c'è la basilica del Sacro Cuore, e in place du Tertre da molto tempo i pittori dipingono e vendono i loro quadri ai turisti.
+
+culture.en:
+Montmartre is a hill district in the north of Paris, with steep, narrow streets. At the top stands the basilica of the Sacré-Cœur (the Sacred Heart), and on the place du Tertre painters have been selling their pictures to tourists for a long time.

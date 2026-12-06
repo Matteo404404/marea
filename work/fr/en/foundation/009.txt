@@ -6,9 +6,11 @@ bases: es it en
 numeral: Neuvième leçon
 numeral.pron.es: nœ*vyèm* lë*soⁿ*
 numeral.pron.it: nœ*vyèm* lë*ssoⁿ*
+numeral.pron.en: nœ*vyehm* lë*ssoⁿ*
 title: Tu es où ?
 title.es: ¿Dónde estás?
 title.it: Dove sei?
+title.en: Where are you?
 
 voices: m f m f m f m f m f m
 dialogue:
@@ -17,56 +19,78 @@ dialogue:
   pron.es: a*lo*, le*a*? tü è u?
   it: Pronto, Léa? Dove sei?
   pron.it: a*lo*, le*a*? tü è u?
+  en: Hello, Léa? Where are you?
+  pron.en: a*loh*, lay*a*? tü eh oo?
 - Je suis au bureau. Je travaille, ce soir.
   es: Estoy en la oficina. Trabajo esta noche.
   pron.es: žë süi o bü*ro*. žë tra*vay*, së sua‣r.
   it: Sono in ufficio. Lavoro stasera.
   pron.it: žë süi o bü*ro*. žë tra*vay*, së sua‣r.
+  en: I'm at the office. I'm working tonight.
+  pron.en: žë süee oh bü*roh*. žë tra*vaï*, së swa‣r.
 - Tu travailles ? Il est neuf heures du soir !
   es: ¿Trabajas? ¡Son las nueve de la noche (es nueve horas de la noche)!
   pron.es: tü tra*vay*? il è nœv‿œ‣r dü sua‣r!
   it: Lavori? Sono le nove di sera (è nove ore di sera)!
   pron.it: tü tra*vay*? il è nœv‿œ‣r dü sua‣r!
+  en: You're working? It's nine o'clock in the evening!
+  pron.en: tü tra*vaï*? eel eh nœv‿œ‣r dü swa‣r!
 - Je sais, le patron est là.
   es: Lo sé, el jefe está aquí.
   pron.es: žë sè, lë pa*troⁿ* è la.
   it: Lo so, il capo è qui.
   pron.it: žë sè, lë pa*troⁿ* è la.
+  en: I know, the boss is there.
+  pron.en: žë seh, lë pa*troⁿ* eh la.
 - Courage, c'est dur.
   es: Ánimo, es duro.
   pron.es: ku*ra‣ž*, sè dü‣r.
   it: Coraggio, è dura.
   pron.it: ku*ra‣ž*, sè dü‣r.
+  en: Hang in there, it's tough.
+  pron.en: koo*ra‣ž*, seh dü‣r.
 - J'ai beaucoup de travail pour demain.
   es: Tengo mucho trabajo para mañana.
   pron.es: že bo*ku* dë tra*vay* pu‣r dë*mèⁿ*.
   it: Ho molto lavoro per domani.
   pron.it: že bo*ku* dë tra*vay* pu‣r dë*mèⁿ*.
+  en: I've got a lot of work for tomorrow.
+  pron.en: žay boh*koo* dë tra*vaï* poo‣r dë*mehⁿ*.
 - Et ce bruit ?
   es: ¿Y ese ruido?
   pron.es: e së brüi?
   it: E questo rumore?
   pron.it: e së brüi?
+  en: And that noise?
+  pron.en: ay së brüee?
 - C'est la radio.
   es: Es la radio.
   pron.es: sè la ra*dyo*.
   it: È la radio.
   pron.it: sè la ra*dyo*.
+  en: It's the radio.
+  pron.en: seh la ra*dyoh*.
 - Tu es vraiment au bureau ?
   es: ¿De verdad estás en la oficina?
   pron.es: tü è vrè*maⁿ* o bü*ro*?
   it: Sei davvero in ufficio?
   pron.it: tü è vrè*maⁿ* o bü*ro*?
+  en: Are you really at the office?
+  pron.en: tü eh vreh*maⁿ* oh bü*roh*?
 - Mais oui, je travaille sur un dossier !
   es: ¡Pues claro, estoy con un expediente!
   pron.es: mè ui, žë tra*vay* sü‣r œⁿ dO*sye*!
   it: Ma sì, sto lavorando a una pratica!
   pron.it: mè ui, žë tra*vay* sü‣r œⁿ dO*ssye*!
+  en: Of course I am! I'm working on a file!
+  pron.en: meh wee, žë tra*vaï* sü‣r œⁿ dO*ssyay*!
 - La radio ? On entend des verres et de la musique...
   es: ¿La radio? Se oyen (uno oye) vasos y música...
   pron.es: la ra*dyo*? oⁿ‿aⁿ*taⁿ* de vè‣r e dë la mü*zik*...
   it: La radio? Si sentono (uno sente) dei bicchieri e della musica...
   pron.it: la ra*dyo*? oⁿ‿aⁿ*taⁿ* de vè‣r e dë la mü*zik*...
+  en: The radio? You can hear glasses and music...
+  pron.en: la ra*dyoh*? oⁿ‿aⁿ*taⁿ* day veh‣r ay dë la mü*zeek*...
 
 sounds.es:
 1. Tu se dice tü, con la u francesa de los labios redondos, y où se dice u, como la u de «luna»: tu es où se lee tü è u.
@@ -77,6 +101,11 @@ sounds.it:
 1. Tu si dice tü, con la ü francese e le labbra arrotondate, e où si dice u, come la u di «luna»: tu es où si legge tü è u.
 2. Neuf heures si dice nœv‿œ‣r: la f di neuf suona v quando la parola dopo comincia con una vocale, come la s della liaison nella lezione 2 (vous êtes).
 3. Bruit si dice brüi, in una sola sillaba, come «guida» o «quando»: la ü e la i si sentono insieme, senza pausa.
+
+sounds.en:
+1. Tu is said tü, the French ü: say ee with the lips rounded as for oo, not "too". Où is oo, as in food, so tu es où is tü eh oo.
+2. The f of neuf is said v when the next word begins with a vowel, a liaison like the s of vous êtes in lesson 2: neuf heures is nœv‿œ‣r.
+3. Bruit is brüee, in one syllable: the ü glides straight into the ee, with no pause between them.
 
 notes.es:
 1. Allô: así se contesta el teléfono en Francia. Solo se dice por teléfono, como «¿diga?» en España.
@@ -96,42 +125,64 @@ notes.it:
 6. J'ai beaucoup de travail: «ho molto lavoro». J'ai è avoir alla forma io; lo vedrai intero nella lezione 14. Beaucoup de lo hai già visto nella lezione 3: in italiano molto lavoro non ha preposizione, mentre il francese vuole de. La ragione si spiega nella lezione 14.
 7. On entend: «si sente». On vale «noi» nel parlato, e in italiano si rende spesso con si; lo vedrai a fondo nella lezione 11. Con on il verbo ha la forma di il: on entend, come il entend. In italiano il verbo concorda con il plurale (si sentono dei bicchieri); in francese on entend resta uguale.
 
+notes.en:
+1. Allô: hello, said when you answer the phone in France. It is used only on the phone, where English says "hello?"; face to face the greeting is bonjour (lesson 1).
+2. Tu es où ?: "where are you?" Tu es is "you are", from être, "to be", as je suis in lesson 2. The question keeps the statement word order and the voice rises; the inverted form où es-tu ? comes in lesson 32.
+3. Tu travailles: "you work", said to a friend. Tu is for friends, family and young people. The ending -es of travailles is not said: it is tra*vaï*, the same as je travaille.
+4. Au bureau: "at the office". Au is à + le in one word, as in au régime (lesson 6). Le bureau is the office and also the desk. The contraction is explained in lesson 18.
+5. Il est neuf heures du soir: "it's nine o'clock in the evening". The time starts with il est, then the number and heures. Du soir is "in the evening", for the late hours. Telling the time in full comes in lesson 39.
+6. J'ai beaucoup de travail: "I've got a lot of work". J'ai is avoir, "to have", in its je form; the whole verb is in lesson 14. Beaucoup de first came, with its de, in lesson 3, and English agrees: "a lot of work", with "of". The reason for the de is explained in lesson 14.
+7. On entend: "we can hear". Here on is "you" or "people": on entend is "you can hear". Its everyday sense is "we" (on mange is "we eat", lesson 11). It is not the formal English "one". With on the verb takes the il form: on entend, as il entend.
+
 ex1:
 - Allô, bonsoir !
   es: ¡Diga, buenas noches!
   it: Pronto, buonasera!
+  en: Hello, good evening!
 - Tu es au bureau ?
   es: ¿Estás en la oficina?
   it: Sei in ufficio?
+  en: Are you at the office?
 - Tu travailles beaucoup.
   es: Trabajas mucho.
   it: Lavori molto.
+  en: You work a lot.
 - Il est neuf heures.
   es: Son las nueve.
   it: Sono le nove.
+  en: It's nine o'clock.
 - Il y a du bruit.
   es: Hay ruido.
   it: C'è del rumore.
+  en: There's some noise.
 
 ex2:
 - Tu [es] où, ce soir ?
   es: ¿Dónde estás esta noche?
   it: Dove sei stasera?
+  en: Where are you tonight? (to a friend)
 - Je [suis] au bureau, ce soir.
   es: Estoy en la oficina esta noche.
   it: Sono in ufficio stasera.
+  en: I'm at the office tonight.
 - Tu [travailles] beaucoup.
   es: Trabajas mucho.
   it: Lavori molto.
+  en: You work a lot. (to a friend)
 - Il est [neuf] heures.
   es: Son las nueve.
   it: Sono le nove.
+  en: It's nine o'clock.
 - Il y a beaucoup [de] bruit.
   es: Hay mucho ruido.
   it: C'è molto rumore.
+  en: There's a lot of noise.
 
 culture.es:
 En Francia, tú se usa con amigos y familia; vous, con desconocidos, dependientes, personas mayores y, a menudo, compañeros de trabajo. El paso al tú lo propone uno de los dos, y a veces se oye: on se tutoie ? (¿nos tuteamos?).
 
 culture.it:
 In Francia il tu si usa con amici e famiglia; il vous con sconosciuti, commessi, persone anziane e spesso anche tra colleghi. Il passaggio al tu lo propone una delle due persone, e a volte si sente la domanda: on se tutoie ? (ci diamo del tu?).
+
+culture.en:
+In France tu is used with friends and family; vous with strangers, shop assistants, older people and often colleagues. One of the two proposes the switch to tu, and sometimes you hear on se tutoie ? (shall we use tu with each other?). English has only one "you", so it has no such switch.

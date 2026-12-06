@@ -6,9 +6,11 @@ bases: es it en
 numeral: Dixième leçon
 numeral.pron.es: di*zyèm* lë*soⁿ*
 numeral.pron.it: di*zyèm* lë*ssoⁿ*
+numeral.pron.en: dee*zyehm* lë*ssoⁿ*
 title: C'est mon frère
 title.es: Es mi hermano
 title.it: È mio fratello
+title.en: He's my brother
 
 voices: f m f m f m f m f m
 dialogue:
@@ -17,51 +19,71 @@ dialogue:
   pron.es: la*ba*. sè ki, lë graⁿ më*syø*?
   it: Laggiù. Chi è il signore alto?
   pron.it: la*ba*. sè ki, lë graⁿ më*ssyø*?
+  en: Over there. Who's that tall gentleman?
+  pron.en: la*ba*. seh kee, lë graⁿ më*ssyø*?
 - C'est mon frère.
   es: Es mi hermano.
   pron.es: sè moⁿ frè‣r.
   it: È mio fratello.
   pron.it: sè moⁿ frè‣r.
+  en: He's my brother.
+  pron.en: seh moⁿ freh‣r.
 - Il est sympa, ce monsieur ?
   es: ¿Es simpático, ese señor?
   pron.es: il è sèⁿ*pa*, së më*syø*?
   it: È simpatico, quel signore?
   pron.it: il è sèⁿ*pa*, së më*ssyø*?
+  en: Is he nice, that gentleman?
+  pron.en: eel eh sehⁿ*pa*, së më*ssyø*?
 - Oui, il est très gentil et drôle.
   es: Sí, es muy amable y muy divertido.
   pron.es: ui, il è trè žaⁿ*ti* e dro‣l.
   it: Sì, è molto gentile e molto divertente.
   pron.it: ui, il è trè žaⁿ*ti* e dro‣l.
+  en: Yes, he's very kind and funny.
+  pron.en: wee, eel eh treh žaⁿ*tee* ay droh‣l.
 - Ah, bon. Et la dame à côté ?
   es: Ah, bueno. ¿Y la señora de al lado?
   pron.es: a, boⁿ. e la dam a ko*te*?
   it: Ah, bene. E la signora accanto?
   pron.it: a, boⁿ. e la dam a ko*te*?
+  en: Ah, right. And the lady next to him?
+  pron.en: a, boⁿ. ay la dam a koh*tay*?
 - C'est sa femme. Ce sont ses enfants. Mes neveux.
   es: Es su mujer. Son sus hijos. Son mis sobrinos.
   pron.es: sè sa fam. së soⁿ sez‿aⁿ*faⁿ*. me në*vø*.
   it: È sua moglie. Sono i suoi figli. Sono i miei nipoti.
   pron.it: sè sa fam. së soⁿ sez‿aⁿ*faⁿ*. me në*vø*.
+  en: She's his wife. They're his children. My nephews.
+  pron.en: seh sa fam. së soⁿ sayz‿aⁿ*faⁿ*. may në*vø*.
 - Ils sont grands, les enfants ?
   es: ¿Son mayores, los niños?
   pron.es: il soⁿ graⁿ, lez‿aⁿ*faⁿ*?
   it: Sono grandi, i bambini?
   pron.it: il soⁿ graⁿ, lez‿aⁿ*faⁿ*?
+  en: Are they tall, the children?
+  pron.en: eel soⁿ graⁿ, layz‿aⁿ*faⁿ*?
 - Non, ils sont petits. Ils aiment le jardin.
   es: No, son pequeños. Les gusta el jardín.
   pron.es: noⁿ, il soⁿ pë*ti*. ilz‿èm lë žar*dèⁿ*.
   it: No, sono piccoli. Amano il giardino.
   pron.it: noⁿ, il soⁿ pë*ti*. ilz‿èm lë žar*dèⁿ*.
+  en: No, they're little. They like the garden.
+  pron.en: noⁿ, eel soⁿ pë*tee*. eelz‿ehm lë žar*dehⁿ*.
 - Et le petit chien ?
   es: ¿Y el perrito?
   pron.es: e lë pë*ti* shyèⁿ?
   it: E il cagnolino?
   pron.it: e lë pë*ti* sciyèⁿ?
+  en: And the little dog?
+  pron.en: ay lë pë*tee* shyehⁿ?
 - Le chien ? Il n'est pas à nous... Il aime le gâteau.
   es: ¿El perro? No es nuestro (no es a nosotros)... Le gusta el pastel (él ama el pastel).
   pron.es: lë shyèⁿ? il nè paz‿a nu... il èm lë ga*to*.
   it: Il cane? Non è nostro (non è a noi)... Gli piace la torta (ama la torta).
   pron.it: lë sciyèⁿ? il nè paz‿a nu... il èm lë ga*to*.
+  en: The dog? He isn't ours... He likes cake.
+  pron.en: lë shyehⁿ? eel neh paz‿a noo... eel ehm lë ga*toh*.
 
 sounds.es:
 1. Femme se dice fam: la e final no suena, y la doble m se dice como una sola m.
@@ -72,6 +94,11 @@ sounds.it:
 1. Femme si dice fam: la e finale non si sente, e la doppia m si dice come una m sola.
 2. Chien si dice sciyèⁿ: la ch suona sc, come in «sciarpa», e ien si legge yèⁿ, con la vocale nasale.
 3. Ses enfants si dice sez‿aⁿ*faⁿ*: la s di ses suona z davanti a vocale, come nella liaison della lezione 2.
+
+sounds.en:
+1. Femme is fam: the final e is not said, and the double m is said as one m, as all double letters are in French (pomme → pOm).
+2. Chien is shyehⁿ: the ch is sh, as in chef, and ien is yehⁿ, with the vowel nasal, as in bien (byehⁿ).
+3. Ses enfants is sayz‿aⁿ*faⁿ*: the s of ses is said z before a vowel, as the s of vous was in lesson 2 (vooz‿eh‣t).
 
 notes.es:
 1. Grand: «alto», referido a una persona. Va delante del nombre: le grand monsieur. Su femenino es grande, y ahí la d sí suena: grand se dice graⁿ, grande se dice graⁿd.
@@ -91,42 +118,64 @@ notes.it:
 6. Il n'est pas à nous: «non è nostro». Ne ... pas: due parole intorno al verbo, dove l'italiano ha solo non. À nous dice di chi è qualcosa: il francese dice «è a noi», e in italiano basta il possessivo: è nostro.
 7. Il aime le gâteau: «gli piace la torta». Aimer vuole l'articolo, come nella lezione 5 (Vous aimez la France ?). In francese chi prova il piacere è il soggetto: il aime, «lui ama». In italiano è la cosa piaciuta a fare da soggetto: gli piace la torta.
 
+notes.en:
+1. Grand: "tall", said of a person. It goes before the noun, as in le grand monsieur, "the tall gentleman". Its feminine is grande, and there the d is said: grand is graⁿ, grande is graⁿd.
+2. Mon frère: "my brother". Mon, ma and mes are "my". They agree with the thing owned, not with the owner: son frère is "his brother" or "her brother", and ses enfants is "his children" or "her children". English follows the owner, French follows the thing. The full table comes in lesson 14.
+3. C'est qui ?: "who's that?", the spoken form. The answer begins with c'est: c'est mon frère, "he's my brother". For a person, French says c'est where English says "he" or "she".
+4. Ce sont ses enfants: "they're his children". Ce sont is the plural of c'est: c'est for one person or thing, ce sont for several.
+5. La femme: "the woman" and also "the wife". English has two words for them and French has one, so the context decides: in c'est sa femme it is "she's his wife".
+6. Il n'est pas à nous: "he isn't ours". Ne ... pas go around the verb, as in ce n'est pas (lesson 4). À nous means "ours", and à with a pronoun says whose something is: à moi is "mine", as in exercise 1, Il est à moi, "It's mine".
+7. Il aime le gâteau: "he likes cake". Aimer takes the article, as with la France in lesson 5. Here le gâteau is cake in general, and English gives no article to food in a general statement.
+
 ex1:
 - Le grand monsieur, là-bas ?
   es: ¿El señor alto, allí?
   it: Il signore alto, laggiù?
+  en: The tall gentleman, over there?
 - Il est à moi.
   es: Es mío.
   it: È mio.
+  en: It's mine.
 - Le petit chien est à nous.
   es: El perrito es nuestro.
   it: Il cagnolino è nostro.
+  en: The little dog is ours.
 - Mes neveux sont là-bas.
   es: Mis sobrinos están allí.
   it: I miei nipoti sono laggiù.
+  en: My nephews are over there.
 - Il aime le café.
   es: Le gusta el café.
   it: Gli piace il caffè.
+  en: He likes coffee.
 
 ex2:
 - Ce sont [mes] chiens, là-bas.
   es: Son mis perros, allí.
   it: Sono i miei cani, laggiù.
+  en: They're my dogs, over there.
 - C'est [mon] chien ?
   es: ¿Es mi perro?
   it: È il mio cane?
+  en: Is it my dog?
 - Ce n'est pas [à] moi.
   es: No es mío.
   it: Non è mio.
+  en: It isn't mine.
 - Il [aime] le pain.
   es: Le gusta el pan.
   it: Gli piace il pane.
+  en: He likes bread.
 - Le chien est [à] côté.
   es: El perro está al lado.
   it: Il cane è accanto.
+  en: The dog is next door.
 
 culture.es:
 En Francia, una boda empieza casi siempre en la mairie, el ayuntamiento, ante el alcalde o su representante: es la única ceremonia que tiene efecto legal. La celebración religiosa, si la hay, puede venir después.
 
 culture.it:
 In Francia il matrimonio inizia quasi sempre alla mairie, il municipio, davanti al sindaco o a un suo rappresentante: è l'unica cerimonia con valore legale. La cerimonia religiosa, se c'è, può venire dopo. Da noi il matrimonio in chiesa può avere effetti civili, se viene trascritto.
+
+culture.en:
+In France a wedding nearly always begins at the mairie (town hall), before the mayor or a deputy: the civil ceremony is the only one with legal effect. A religious ceremony, if there is one, can come afterwards. In Britain a church wedding can itself have legal effect.
