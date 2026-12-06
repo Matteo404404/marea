@@ -32,7 +32,7 @@ def sh(cmd):
 TOKEN = Path.home() / ".config/claude-runner-token"
 ENV = dict(__import__("os").environ)
 if TOKEN.exists():
-    ENV["CLAUDE_CODE_OAUTH_TOKEN"] = TOKEN.read_text().strip()
+    ENV["CLAUDE_CODE_OAUTH_TOKEN"] = "".join(TOKEN.read_text().split())  # a pasted token can wrap
 
 
 def agent(prompt, model, log):
