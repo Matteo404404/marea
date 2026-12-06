@@ -1,0 +1,309 @@
+# French for English speakers, Foundation: adding the English side
+
+The French Foundation course (100 lessons) was written for Spanish speakers and already has an
+Italian side. Your job is to ADD the English side to existing lessons, so that an English
+speaker gets a course made for them. It is an adaptation, not a translation of the Spanish or
+the Italian: every note, sound point and culture paragraph is rethought for an English reader,
+made from the French. The French, the Spanish and the Italian stay exactly as they are.
+
+## Read first, in this order
+
+1. content/FORMAT.md (the lesson format).
+2. The key content/fr/pronunciation.md, section "## For English speakers (English readers)".
+   Learn its signs: sounds lines and notes quote sounds with exactly these (*stress*, a, ay,
+   eh, ë, ee, oh, O, oo, ü, ø, œ, aⁿ, ehⁿ, oⁿ, œⁿ, ‣, y, ï, w, ss, z, sh, ž, g, ñ, k, ‿, (ë)).
+3. The models: work/fr/en/foundation/001.txt and 002.txt. Same layout, same kind of notes,
+   same English.
+4. Every lesson already finished in work/fr/en/foundation/ (at least the two weeks before
+   yours): reuse their English for the same French words, point back to their notes, match
+   their voice.
+5. work/fr/en/shared.md: the shared lines already made neutral for every reader.
+
+Each file work/fr/en/foundation/NNN.txt already holds the whole lesson with `bases: es it en`;
+`target/release/marea --check FILE` lists what the English side still lacks.
+
+## What you add, and where
+
+- `title.en:` right after `title.it:`. Revision lessons: "Revision".
+- `en:` under every item of `dialogue:`, `ex1:` and `ex2:`, after the `it:` line and its
+  `pron.it:` (before `refs:` where an item has one).
+- `sounds.en:` right after the `sounds.it:` block, `notes.en:` after `notes.it:`, `culture.en:`
+  after `culture.it:`, `aside.en:` after `aside.it:`, each with a blank line before it. Add each
+  one exactly when the Spanish has it.
+- `pron.en:` and `numeral.pron.en:`: never by hand; the tool adds them (see "Figured
+  pronunciation").
+- Never touch `voices:`, `refs:`, `kind:`, the French lines, the `[blanks]` or any `es` or `it`
+  line. Free text is never hard-wrapped: each note, sounds point, culture paragraph and aside
+  is one line.
+
+## Translations (`en:`)
+
+- Made from the French, not from the Spanish or the Italian. Natural, contemporary English in
+  the register of the French. Spelling is British (colour, realise, neighbour, programme), as
+  in all of Marea's English; words are ones British and American readers both understand.
+  Where the two differ (a lie-in / sleeping in, to queue / to stand in line, a flat / an
+  apartment, a mobile / a cell phone, the underground / the subway), the translation takes the
+  British word and the note gives the American one once, in brackets.
+- tu and vous are both "you": English cannot show which. In the dialogue add nothing. In `ex2`,
+  where the blank depends on tu or vous (tu es / vous êtes, ton / votre, te / vous, an
+  imperative), end the line with "(to a friend)", "(formal)" or "(to several people)"; where
+  the speaker's gender decides the blank (française, allée), "(a woman speaking)" or "(a man
+  speaking)". Nothing else goes in brackets after an `ex1` or `ex2` translation.
+- The word-for-word sense goes in round brackets at most where the `es:` or `it:` line has
+  one, and only if English differs from the French: "My name is Claire (I call myself
+  Claire)", "Pleased to meet you (enchanted)". Brackets hold only that literal sense, in
+  English: never a note, a grammar label or a French word. Never use square brackets in an
+  `en:` line.
+- Place names in their English form: Paris, Lyon, Marseille, Bordeaux, Nice, Strasbourg,
+  Toulouse, Normandy, Brittany, Burgundy, Corsica, Brussels, Geneva; Seville, London (Londres),
+  Valencia (Valence said by a Spaniard). French street and square names stay French (place du
+  Tertre); a place name that is a common noun gets its meaning (aux Puces = at the flea market).
+  Personal names stay as they are.
+- A word keeps one translation in the dialogue, notes and exercises of a lesson.
+- `ex2` `en:` is the full English sentence, a plain translation. It must settle the one answer
+  of each blank: English hides gender, number and tu / vous, so add the hint above where the
+  blank needs it.
+- No French words used as English words in English prose, beyond those English has adopted
+  with the same sense (café, croissant, baguette; not menu, see the false friends). Quoted
+  French words are examples and keep their accents.
+- English quotation marks are "…", without the French inner spaces; the French spacing stays
+  only in French lines and in French quoted inside a note («Bonjour», « Vous venez ? »).
+
+## `sounds.en`
+
+One to three points, the same French sounds as `sounds.es` and in the same order, written for
+English ears and quoting figures with the key's English signs (copy a word's figure from its
+`pron.en` line, or run `python3 -I work/tools/figure_fr.py --base en --say "word"`). Compare
+with English words, never Spanish or Italian ones. What English speakers need:
+
+- the stress on the last syllable, light and even, against the English habit of stressing the
+  first syllable (Paris pa*ree*, not "PA-ris"; restaurant rehstoh*raⁿ*); unstressed vowels keep
+  their full sound: only ë is weak (English madam swallows its second a, French ma*dam* does
+  not); written accents (é, è, à) never mark the stress;
+- pure vowels: ay and oh stay still, never "ay-ee", "oh-oo" (café ka*fay*, beau boh);
+- the letters not said, the h never said (hôtel oh*tehl*), no th (thé tay);
+- ü against oo (vu vü / vous voo, rue rü / roue roo), eu (ø, œ), the mute e (ë), the nasal
+  vowels (no n, no ng: bon is boⁿ, not "bong");
+- ay against eh (les lay, lait leh); O for the open o;
+- the r in the throat, and always said after a vowel, where many English speakers drop it (mère
+  meh‣r); j and ge as ž, the s of pleasure, never the j of jam; ch as sh; qu as k, never kw;
+  gn as ñ; p, t, k with no puff of air; the clear l of leaf, never the dark l of milk;
+- s against z between vowels (poisson pwa*ssoⁿ*, poison pwa*zoⁿ*) and the ss sign; liaison (‿),
+  a little like the n of "an apple"; elision, required, like I'm and don't.
+
+## `notes.en`
+
+Keep the French points of `notes.es`, in the same order and with the same numbering where
+that makes sense, but rethink each note for an English speaker:
+
+- Drop or replace what is only about Spanish or Italian: ser / estar, the personal a, usted and
+  Lei, Spanish or Italian false friends (embarazada, salir / salire, gara...), "como en
+  español", Italian double consonants, comparisons with Spanish or Italian words. Do not
+  translate them.
+- Spain or Italy in a note become Britain, Ireland, the United States... only when the point
+  still holds and you are sure of it; otherwise rewrite the note without the comparison. A
+  dropped note leaves no gap: renumber 1, 2, 3...
+- Where French and English agree, say so in a few words, so the learner trusts the likeness
+  (the subject is always said, as in English; "turn a deaf ear" has the same image). Only where
+  a learner would expect a difference: never as a filler after every note. Never invent a
+  contrast; never state an English fact you are not sure of.
+- Add what English speakers really get wrong, when the lesson's French shows it (list below).
+  A note comments only on words of its own lesson.
+- "(lesson N)" names the lesson where the quoted French first appears in a dialogue line:
+  check it with `python3 -I work/tools/first_seen.py work/fr/en/foundation 'words'` before
+  writing it. Keep the Spanish note's lesson numbers when the reference is the same.
+- Grammar terms in English: the partitive, the auxiliary, the subjunctive, the past
+  participle, liaison, elision. French tenses by their French names, the English tense beside
+  them: the passé composé, the imparfait, the plus-que-parfait (past perfect), the futur
+  proche, the passé simple.
+- Notes never speak in the first person and never comment on the brief, the plan or your
+  choices.
+
+### English contrasts to use (when the lesson reaches them)
+
+- Gender: every noun is masculine or feminine, things too (un café, une eau); "it" is il or
+  elle. Learn each noun with its article. Adjectives agree in gender and number (une voiture
+  verte, des livres verts), where English adjectives never change; the plural is often only
+  heard in the article (le livre / les livres).
+- Articles where English has none: general statements (j'aime le café = I like coffee, les
+  chats = cats), abstract nouns (la vie), languages (le français), days for a habit (le lundi =
+  on Mondays). No article for a job after être: il est médecin = he is a doctor.
+- Partitive: du, de la, des = "some", "any" or nothing in English, but never left out: je bois
+  du café = I drink coffee; de after a negation (pas de lait = no milk) and after a quantity
+  (beaucoup de pain = a lot of bread).
+- tu and vous for one "you": tu for a friend, a child, a relative; vous for a stranger, at work,
+  in a shop, and for any group; the verb and the possessive change (tu es / vous êtes, ton /
+  votre). When in doubt, vous.
+- Subject pronouns always said, as in English (agree). But on is the everyday "we" (on y va =
+  shall we go?), and also "people", "you", "they"; it is not the formal English "one".
+- ne ... pas around the verb, around the auxiliary in the passé composé (je n'ai pas vu); ne pas
+  together before an infinitive; speech drops the ne. No "do" in French: je ne parle pas = I
+  don't speak; est-ce que tu parles ? = do you speak?
+- The present covers the English simple and continuous forms: je mange = I eat, I'm eating.
+- depuis and ça fait ... que with the present, where English uses the present perfect: j'habite
+  ici depuis deux ans = I have lived here for two years. Never the passé composé there.
+- The passé composé covers the English simple past and present perfect (hier, j'ai mangé =
+  yesterday I ate). Auxiliary être with the verbs of moving and becoming (aller, venir,
+  arriver, partir, entrer, sortir, monter, descendre, rester, tomber, naître, mourir, devenir,
+  revenir, retourner) and all reflexive verbs, with the participle agreeing with the subject
+  (elle est partie); avoir otherwise, with the participle agreeing with a direct object placed
+  before (les photos que j'ai prises). The imparfait for "was ...ing" and "used to".
+- Object pronouns before the verb: je le vois = I see him; me, te, nous, vous before le, la,
+  les, but le, la, les before lui, leur (je la lui prête). en and y have no English word: j'en
+  veux deux = I want two (of them), j'y vais = I'm going (there).
+- avoir where English says "to be": j'ai vingt ans (I'm twenty), avoir faim, soif, froid,
+  chaud, peur, raison, tort. Weather with faire: il fait froid = it is cold.
+- Subjunctive after il faut que, je veux que, pour que, bien que, avant que, where English
+  often has an infinitive: je veux que tu viennes = I want you to come (never «je veux toi
+  venir»). si takes the present or the imparfait, never the future or the conditional (si
+  j'avais = if I had), as in English.
+- Possessives agree with the thing owned, not the owner: sa mère = his mother or her mother;
+  son livre = his book or her book.
+- Prepositions never at the end: avec qui tu parles ? (who are you talking to?), never «qui tu
+  parles avec ?». à / en / au with places: à Paris, en France, au Canada.
+- No capitals for days, months, languages and nationality adjectives: lundi, janvier, le
+  français, un livre français (but un Français, a Frenchman).
+- Most adjectives after the noun (une voiture rouge); a few short ones before (beau, bon,
+  grand, petit, jeune, vieux, nouveau, joli).
+- savoir (a fact, how to) and connaître (a person, a place) for one "know"; jouer à (a game)
+  and jouer de (an instrument) for one "play".
+
+### False friends for English speakers (checked; use them when the word comes)
+
+| French | means | not |
+|---|---|---|
+| actuellement | currently, at the moment | actually (en fait) |
+| la librairie | the bookshop | the library (la bibliothèque) |
+| assister à | to attend | to assist (aider) |
+| attendre | to wait (for) | to attend (assister à) |
+| rester | to stay | to rest (se reposer) |
+| sensible | sensitive | sensible (raisonnable) |
+| la location | renting, hire | a location (un endroit) |
+| éventuellement | possibly, if need be | eventually (finalement) |
+| blesser | to injure, to hurt | to bless (bénir) |
+| la journée | the day, its length | a journey (un voyage, un trajet) |
+| le coin | the corner | a coin (une pièce) |
+| le crayon | the pencil | a wax crayon (un crayon de cire) |
+| le préservatif | the condom | a preservative (un conservateur) |
+| la monnaie | change, a currency | money (l'argent) |
+| gentil | kind, nice | gentle (doux) |
+| prétendre | to claim | to pretend (faire semblant) |
+| demander | to ask | to demand (exiger) |
+| la lecture | reading | a lecture (un cours, une conférence) |
+| large | wide | large (grand) |
+| la cave | the cellar | a cave (une grotte) |
+| le car | the coach | a car (une voiture) |
+| la phrase | the sentence | a phrase (une expression) |
+| le raisin | grapes | raisins (les raisins secs) |
+| la prune | the plum | a prune (un pruneau) |
+| la déception, déçu | disappointment, disappointed | deception, deceived (tromper) |
+| passer un examen | to sit, to take an exam | to pass it (réussir un examen) |
+| supporter | to put up with, to bear | to support (soutenir) |
+| le stage | the internship, the training course | a stage (une scène, une étape) |
+| le collège | lower secondary school | college, university (l'université) |
+| le menu | the set menu, a fixed-price meal | the list of dishes (la carte) |
+
+Words English took from French with the same sense (rendez-vous for a meeting, déjà vu,
+voilà, café, croissant) agree: say so briefly when they come. Any other false friend you cite:
+be sure of both meanings, or leave it out.
+
+## `culture.en` and `aside.en`
+
+Adapted for an English-speaking reader, not word for word: the same facts about France,
+compared with Britain, Ireland or North America only where the comparison is true and useful
+(service is included in French prices; Ascension Day is not a holiday in Britain or the United
+States). English speakers live in many countries: never generalise about "the English" or
+"Americans" beyond what you are sure of. Drop remarks centred on Spain or Italy. Never invent a
+fact, a habit or a figure; when unsure, leave the comparison out.
+
+## Revision lessons (7, 14, 21 ...)
+
+`notes.en` is the English version of the Spanish recap: same sections, same tables with the
+same French examples, English headings and an English meaning column; figures in the tables
+with the key's English signs, copied from `pron.en` lines or from `--say`. Spanish-only remarks
+(ser / estar...) become the English point or go. A table always states where French differs
+from English (mes neveux = my nephews: no capital, plural heard only in the article).
+
+## Figured pronunciation (`pron.en`)
+
+Run `python3 -I work/tools/figure_fr.py --base en work/fr/en/foundation/NNN.txt --write` after
+the English side is in. It adds `numeral.pron.en` and a `pron.en` under every item that has a
+`pron.es`, and nowhere else: each is the `pron.es` line converted to the English signs, so it
+shows the same words and keeps every hand correction of the Spanish line (tous said tu or tus,
+plus said plü or plüs). Never write or edit a `pron.en` line by hand. If a `pron.es` line looks
+wrong to you (a word figured against the key), leave both lines and name the word in your
+report. Reading a Spanish figure quoted in `notes.es`: e = ay, è = eh, i = ee, o = oh, u = oo
+(w before a vowel), y = y (ï after a vowel with none following), èⁿ = ehⁿ, s after a vowel = ss,
+gu before e or i = g; the other signs are the same.
+
+## Commands you may run
+
+- `target/release/marea --check work/fr/en/foundation/NNN.txt`: it must print only
+  "ok, 1 lessons" (no problem, no `gap:` line).
+- `python3 -I work/tools/figure_fr.py --base en work/fr/en/foundation/NNN.txt --write`
+- `python3 -I work/tools/figure_fr.py --base en --say "French words"`
+- `python3 -I work/tools/first_seen.py work/fr/en/foundation 'words'`
+- grep and reading files.
+
+Strict limits: edit only your own lesson files, and in them only the English lines. Never
+touch src/, content/, work/tools/, this brief or any other file. Never run git or cargo. Never
+open any PDF or reference course book.
+
+## Review checklist (writer before finishing; reviewer after)
+
+1. The French, `voices:`, `refs:` and every `es` and `it` line are unchanged.
+2. No Spanish or Italian left in any English line (no ¿ ¡, usted, Lei, "as in Spanish",
+   Spanish or Italian words, Spanish or Italian city names).
+3. Every note was rethought for an English speaker: no Spanish-only or Italian-only contrast
+   left.
+4. Every false-friend claim is true in both languages; every "agree" claim too.
+5. Every "(lesson N)" is true: the quoted French is in a dialogue line of lesson N, and not
+   earlier (first_seen.py).
+6. Every figure quoted in sounds.en, notes.en and tables is in the English signs (no plain e,
+   è, i, u or o of the Spanish figure) and matches the `pron.en` lines or `--say`.
+7. tu / vous hints and gender hints in ex2 wherever the blank needs them, nowhere else; ex2
+   English settles each blank.
+8. English natural and correct, British spelling, no calques from the Spanish or Italian.
+9. Culture and aside: no invented facts; comparisons true.
+10. `--check` prints only "ok, 1 lessons".
+
+## Report
+
+Briefly, per lesson: the checker output; the notes you dropped, replaced or added against
+`notes.es` (one line each, with the reason); the false friends and English contrasts you used;
+any `pron.es` word that looked wrong; anything you were unsure of (a fact, a translation, a
+figure). Mismatches between `voices:` and the speaker's French gender go on the first line.
+
+## Rules carried over from the Italian weeks (fr/it, 2026-12-01)
+
+These were added to the Italian briefs after their weekly reviews; they hold for English too.
+
+- If the Spanish side states something false about the French (a sound, a gender, a form),
+  write the English side correctly and say so in your report. Every grammar claim is checked
+  against the French: no impossible forms ("ne est pas"); cette is the feminine of ce.
+- French forms quoted in notes are copied exactly from the dialogue (jouait, not joueait).
+- If a Spanish note comments on a form that is not in the dialogue, write the English note on
+  the real line and say so in your report.
+- Comparisons with English-speaking countries must be true, not inherited from the Spanish
+  side's comparison with Spain.
+- le café as a place is "the café" (aller au café = to go to the café); un café as a drink is
+  "a coffee", an espresso.
+- aller + infinitive is the futur proche, like "going to" (je vais manger = I'm going to eat):
+  here French and English agree.
+- French contractions are only au, aux, du, des: sur le, dans le, pour le never contract.
+- Before saying a French word does NOT mean something, check it (enfin is also "in short",
+  "well").
+- Translate the place the speaker means: Valence said by a Spaniard is Valencia, Londres is
+  London.
+- Drop sound points that are no problem for English speakers (the b / v of Spanish, the
+  Italian double consonants): do not keep them as filler. English has v, z, sh and the sound
+  of ž inside words.
+- Professions: write the job as English says it (she is a doctor), and explain the French
+  feminine (la médecin, l'avocate) only where the dialogue has it.
+- Do not invent false friends nobody would confuse: a false-friend note needs a real English
+  word that looks the same and means something else.
+- If the voices: line says a speaker is a woman but the French uses masculine forms for her
+  (Tout seul, je suis allé), keep the English consistent with the French and report it on the
+  first line.
+- Spanish or Italian false-friend warnings (verre / vaso, gara / gare) have no place in English
+  notes: keep only traps English speakers have.

@@ -184,7 +184,10 @@ Italian→Spanish complete (Foundation, Perfectionnement, Mastery + books). Then
 2. ~~Italian→French~~: done, v1.14.2, v1.14.3, v1.15.0 (2026-12-01).
 2b. **Italian→Spanish** (next, user 2026-12-01): add the Italian base to the 270 Spanish lessons;
    patches after each course, then v1.16.0.
-3. **English→French** (after the user's OK): same three courses with English as base language → patches, then the next minor.
+3. **English→French** (user, 2026-12-06: go, full auto until the complete release): same three courses with English as base language → patches v1.16.8 / v1.16.9, then v1.17.0. Plan: work/fr/en/PLAN.md. Setup done 2026-12-06 (not committed): key section "For English speakers",
+   figure_fr.py --base en (pron.en converted from pron.es), 270 working copies in work/fr/en/, briefs, shared.md,
+   models Foundation 1–2, Perfectionnement 1, Mastery 1–2. Next: Foundation week 1 (lessons 3–7) with Haiku.
+3b. **English→Dutch** (user, 2026-12-06: the pair after en→fr): the English base added to the Dutch lessons, the same way.
 5. **Later (user, 2026-12-05): Arabic and Russian** as new target languages; not scheduled. Typing is ready
    (src/keyboard.rs, v1.16.4: letter row, phonetic Latin keys for ru/ar, native layouts passed through).
    v1.16.5: on-screen keyboard, the system's layout asked (Windows, macOS, Linux desktops), Arabic display

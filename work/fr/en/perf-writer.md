@@ -1,0 +1,85 @@
+# French for English speakers, Perfectionnement: adding the English side
+
+The Perfectionnement (70 lessons, B2 → C1) was written for Spanish speakers and has an Italian
+side. You add the English side to existing lessons, exactly as the Foundation writers do.
+
+## Read first
+
+1. work/fr/en/writer.md, the Foundation brief: ALL of it applies (translations, notes rethought
+   for English speakers, English contrasts and false friends, culture, the review checklist,
+   the carried-over rules and every section "Rules added after week N"), except what it says
+   about pron.en, sounds and the figure tool.
+2. content/FORMAT.md, the lesson format.
+3. The model: work/fr/en/perfectionnement/001.txt (the English side complete), and the
+   finished English weeks before yours.
+4. work/fr/en/shared.md: the shared lines already made neutral (lessons 13 and 69 here).
+
+## What is different in Perfectionnement
+
+- No figured pronunciation: never add pron.en lines, never run figure_fr.py with --write. Add
+  sounds.en only where the lesson has sounds.es.
+- Lessons are long (often 20+ lines) and notes are many (often 15–25). notes.en keeps the
+  numbering of notes.es one to one, because notes cite each other ("as in note 7") and the
+  expression list cites them. Each note starts with the same French words and "(sentence N)",
+  "(sentences 11 and 17)", "(title)", and is rethought for an English reader, never translated
+  from the Spanish or the Italian.
+- References: "(Fundamentos, lección 86: faire réparer)" becomes "(Foundation, lesson 86: faire
+  réparer)"; "(lección N, nota M)" becomes "(lesson N, note M)". The course names in English
+  are Foundation, Perfectionnement, Mastery. Check that every cited lesson really has the cited
+  words (`python3 -I work/tools/first_seen.py work/fr/en/foundation 'words'`, or grep the
+  lesson).
+- Word lessons end their notes with the expression list. In English its heading line is
+  "Expressions of this lesson, with the sentence and the note:" and each list line keeps the
+  French expression with "(sentence N, note M)".
+- Idioms: where the Spanish or Italian note says the image is the same, check English: some
+  are the same in English too (faire la sourde oreille = to turn a deaf ear; tirer les ficelles
+  = to pull the strings), others are not (faire la grasse matinée = to have a lie-in; faire la
+  tête = to sulk; faire le pont has no set English phrase). Give the real English equivalent
+  and say whether the image matches. Never invent an English idiom.
+- Faire + infinitive is English "have / get something done", with the object in another place
+  (elle fait réparer son vélo = she has her bike repaired): say so where it comes.
+- Registers: the B2–C1 texts include letters, articles, speeches, poems. Translate in the same
+  register (a formal letter is formal English), and keep verse lines as lines.
+
+## Commands you may run
+
+target/release/marea --check work/fr/en/perfectionnement/NNN.txt (must print only "ok, 1
+lessons"); python3 -I work/tools/first_seen.py DIR 'words'; grep and reading files. Nothing
+else.
+
+## Report
+
+Per lesson: notes rethought or replaced (and why), English idiom equivalents chosen, anything
+wrong you found on the Spanish or Italian side (do not edit it), anything you were unsure of.
+
+## Rules carried over from the Italian weeks (fr/it Perfectionnement, 2026-12-01)
+
+- Translate every part of the line: Bienvenue ! is "Welcome!", never dropped. Translations add
+  nothing: no proverb after "It's the same here", no explanation, no stage hint such as "(to a
+  friend)" in the dialogue (English cannot show tu or vous; ex2 hints follow writer.md).
+- Keep one English equivalent per expression across a lesson and its exercises.
+- After writing ex1 and ex2, read each French sentence next to its en: line: in one Italian
+  week every exercise translation was attached to the wrong sentence.
+- A lesson reference must point to the note that really treats the word (open it); never
+  attach a reference to a different word, and never add facts the cited note does not contain.
+- A proverb is translated by its English proverb alone, if one exists; explain the French
+  wording in the note. Check film and book titles in English; if unsure, keep the French title.
+- Never invent an English word for a French official term: say what English speakers use and
+  translate the line by its sense.
+- Before saying the English image differs, check English: avoir les yeux plus gros que le
+  ventre is "your eyes are bigger than your stomach", the same image; passer l'éponge has
+  another image, "to wipe the slate clean". Prefer the real English idiom when one exists.
+- When a joke or an error in the dialogue comes from Spanish (a Spanish character's false
+  friends: carrera, contestar, subir), the English note says so: the reader must understand
+  why the line is corrected. The characters stay who they are: a Spanish student's «chez nous»
+  is Spain.
+- Lines that quote a French error and its correction keep both in French in the translation
+  (Raymond corrects «qui» to «que»).
+- ancien before a noun is "former" (mon ancien professeur = my former teacher).
+- Name French tenses by their French names in notes (passé simple, passé antérieur), with the
+  English tense beside them.
+- One tense for a historical narration: English simple past throughout.
+- In a story, «le vendredi» is that Friday, "on Friday"; out of a story, "on Fridays".
+- Every note has a real example or none: never a placeholder sentence.
+- If voices: contradicts the French speaker's gender (Je suis allé said by an f voice), report
+  it on the first line.

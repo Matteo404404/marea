@@ -1,4 +1,4 @@
-# Pronunciación figurada del francés · Pronuncia figurata del francese
+# Pronunciación figurada del francés · Pronuncia figurata del francese · French figured pronunciation
 
 ## Para hispanohablantes (Spanish readers)
 
@@ -349,3 +349,181 @@ italiano: pomme → pOm, belle → bèl. **k** è sempre il suono di «casa».
   che segue (j'habite → ža*bit*).
 - Ogni gruppo di parole si dice tutto d'un fiato, come una sola parola
   lunga: il y a → il ya.
+
+## For English speakers (English readers)
+
+Under each sentence of the dialogue you find the 🔈 line: the French spelled
+as an English speaker would read it aloud. It is the standard French of
+France, as Paris speaks it, at conversation speed. French is not said as it
+is written: many final letters are silent, two or three letters together
+make one sound, and some vowels do not exist in English. The figured line
+writes each sound always the same way, with English letter groups (ay, eh,
+ee, oh, oo, sh) and a few signs (ë, ü, ø, œ, O, ⁿ, ‣, ‿, ï, ñ, ž), all
+explained here. In lessons 1–28 the whole sentence is figured; from lesson
+29 only the words new in the lesson (… ga‣r …).
+
+### Stress: on the last syllable
+
+The syllable in bold carries the voice, in every word of two or more
+syllables: ma*dam* (madame), ka*fay* (café), par*doⁿ* (pardon). In French it
+is always the last syllable that is said, never the first as so often in
+English: Paris is pa*ree*, not "PA-ris", and restaurant is rehstoh*raⁿ*, not
+"RES-taurant". The stress is light: within a sentence the voice leans mainly
+on the last word of each group, and the other syllables stay even, with no
+beat. Unstressed vowels keep their full sound: English reduces them to "uh"
+(the second a of madam), French does not, so madame is ma*dam* with two
+clear a's. Written accents (é, è, ê, à, ù) never mark the stress: they
+change the sound of a vowel or tell words apart (a / à, ou / où). In été →
+ay*tay* the first é does not carry the voice.
+
+### The letters you do not say
+
+- Most final consonants are silent: vous → voo, plaît → pleh, trois → trwa,
+  croissant → krwa*ssaⁿ*. The final c, r, f and l are usually said (avec →
+  a*vehk*, bonjour → boⁿ*žoo‣r*, neuf → nœf, hôtel → oh*tehl*), but not the r
+  of verbs in -er (manger → maⁿ*žay*).
+- A final e is silent, as in English "made": madame → ma*dam*, rouge →
+  roo‣ž. So are the endings -es and the -ent of verbs: ils parlent → eel
+  parl.
+- The plural s is silent: croissant and croissants sound the same
+  (krwa*ssaⁿ*); you hear the plural in the article: le → lë, les → lay.
+- h is never said, even where English says it: hôtel → oh*tehl*, homme →
+  Om, hôpital → ohpee*tal*. French has no th sound either: thé → tay.
+- Read the 🔈 line, not the spelling: the figure only writes what you say.
+
+### The vowels
+
+| Letters | In the 🔈 line | Say it like | Example |
+|---|---|---|---|
+| a, à, â | a | short, between the a of cat and the a of father | madame → ma*dam* |
+| é, -er, -ez, et | ay | the ay of day, but steady: no slide towards ee | café → ka*fay*, été → ay*tay* |
+| è, ê, ai, ei, e before a consonant | eh | the e of bed | mère → meh‣r, lait → leh, merci → mehr*see* |
+| e in an open syllable (je, le, petit) | ë | the mute e: see below | le → lë, petit → pë*tee* |
+| i, y | ee | the ee of see, short and steady | si → see, taxi → tak*see* |
+| final o, au, eau, ô | oh | the o of go, but steady: no slide towards oo, lips round | chaud → shoh, beau → boh, rose → roh‣z |
+| o before a consonant | O | an open o, between the o of British hot and the aw of law, short | pomme → pOm, homme → Om |
+| ou | oo | the oo of food, lips round | vous → voo, jour → žoo‣r |
+| u, û | ü ★ | see below | rue → rü, une → ün |
+| eu, œu at the end of a syllable | ø ★ | see below | deux → dø |
+| eu, œu before a consonant | œ ★ | see below | heure → œ‣r, peur → pœ‣r |
+| oi | wa | w + the French a | trois → trwa, voilà → vwa*la* |
+
+French vowels are pure: English slides its ay and oh into ee and oo (day,
+go), French holds them still. The difference between ay and eh changes the
+meaning: les → lay (the) but lait → leh (milk). The capital O only marks an
+open o: the 🔈 line is always in small letters, and O never starts anything.
+An h in the 🔈 line is never said by itself: it belongs to eh, oh or sh.
+
+### The mute e (ë)
+
+- **ë** is a short, neutral vowel with the lips slightly rounded: the "uh"
+  of about, or of the in "the book": le → lë, de → dë, je → žë, monsieur →
+  më*ssyø*. It is not the e of bed: do not open it, stress it or lengthen it.
+- It often drops out in speech, and then it is not written: samedi →
+  sam*dee*, appeler → a*play*.
+- **(ë)** at the end: after a consonant followed by r or l, the voice leaves
+  a breath of ë you can barely hear: quatre → katr(ë), table → tabl(ë).
+  Before a vowel it goes completely.
+
+### The vowels English does not have (★)
+
+- **ü**: say ee and, without moving your tongue, round your lips as for oo:
+  rue → rü, tu → tü. It is the ü of German über. Keep vu (seen) → vü apart
+  from vous (you) → voo, and rue (street) → rü from roue (wheel) → roo.
+- **ø**: lips rounded as for oh, tongue as for ay: deux → dø, peu → pø.
+- **œ**: the same with the mouth more open (lips of O, tongue of eh): heure
+  → œ‣r, sœur → sœ‣r. It is close to the vowel of British bird or her said
+  with rounded lips, and with no r.
+
+### The nasal vowels
+
+The sign **ⁿ** after a vowel means that the air comes out through the mouth
+and the nose at once: the n is not said and the tongue does not touch the
+roof of the mouth. It is not an English vowel followed by n or ng as in song
+or bang: bon is boⁿ, never "bong". There are four:
+
+| Letters | In the 🔈 line | Say it like | Example |
+|---|---|---|---|
+| an, am, en, em | aⁿ | nasal a | temps → taⁿ, enfant → aⁿ*faⁿ* |
+| in, im, ain, ein, (i)en | ehⁿ | nasal eh | pain → pehⁿ, vin → vehⁿ, bien → byehⁿ |
+| on, om | oⁿ | nasal o | bon → boⁿ, pardon → par*doⁿ* |
+| un, um | œⁿ | nasal œ; in Paris many say it as ehⁿ | un → œⁿ, lundi → lœⁿ*dee* |
+
+Before a vowel, or with a double n or m, there is no nasal and the n is
+said: bon → boⁿ but bonne → bOn; un → œⁿ but une → ün.
+
+### The long vowels (‣)
+
+The sign **‣** after a vowel means it is held a little longer. It is only
+written in the last syllable: before a final r, z, ž or v (mère → meh‣r,
+chose → shoh‣z, rouge → roo‣ž), on oh and ø before a final consonant (rose →
+roh‣z), and on vowels with a circumflex (fenêtre → fë*neh‣tr*(ë)). It
+lengthens the vowel without changing it.
+
+### The semivowels
+
+| Letters | In the 🔈 line | Say it like | Example |
+|---|---|---|---|
+| i, y before a vowel; il, ill | y, ï | y before a vowel: the y of yes; ï after a vowel: a quick y closing it, as in boy | monsieur → më*ssyø*, bien → byehⁿ, travail → tra*vaï*, fille → feeï |
+| ou before a vowel | w | the w of we | oui → wee, jouer → žway |
+| u before a vowel | ü | the French ü, gliding into the next vowel | huit → üeet, suis → süee |
+
+aï sounds like the eye of "tra-vye", ehï like the ay of say: soleil →
+soh*lehï*. üee is one syllable: the ü glides into the ee.
+
+### The consonants
+
+The consonants not listed here are read as in English (b, d, f, l, m, n, p,
+t, v), with three differences: p, t and k have no puff of air after them,
+as in spin, stop and skip; t and d are said with the tongue against the
+upper teeth; l is always the clear l of leaf, never the dark l of milk or
+full (hôtel → oh*tehl*). Double letters are said single: pomme → pOm, belle
+→ behl.
+
+| Letters | In the 🔈 line | Say it like | Example |
+|---|---|---|---|
+| c, qu, k; c + a, o, u | k | the k of skip; qu is never kw as in quick | quatre → katr(ë), qui → kee |
+| c + e, i; ç; s at the start, ss | s | the s of see | merci → mehr*see*, garçon → gar*soⁿ* |
+| the same s after a vowel | ss | the same s, written double because one s after a vowel could be read as in rose; it is not longer | aussi → oh*ssee*, dessert → deh*sseh‣r*, France → fraⁿss |
+| s between vowels; z | z | the z of zoo | maison → meh*zoⁿ*, zéro → zay*roh* |
+| ch | sh | the sh of shop, as in chef and chic | chose → shoh‣z, douche → doosh |
+| j; g + e, i | ž ★ | see below | bonjour → boⁿ*žoo‣r*, gentil → žaⁿ*tee* |
+| g + a, o, u; gu + e, i | g | always the hard g of go; the u of gu is not said | garçon → gar*soⁿ*, guide → geed, baguette → ba*geht* |
+| gn | ñ | the ny of canyon, the ñ of piñata | montagne → moⁿ*tañ*, gagner → ga*ñay* |
+| r, rr | r ★ | see below | Paris → pa*ree*, rouge → roo‣ž |
+| x | ks, gz | as in taxi, or voiced as in exam | taxi → tak*see*, examen → ehgza*mehⁿ* |
+| h | — | never said | hôtel → oh*tehl* |
+
+### The consonant sounds (★)
+
+- **ž**: the s of pleasure and vision, the g of beige. English has it only
+  inside or at the end of a word; French also at the start: jour → žoo‣r,
+  Jacques → žak. Never the j of jam: jour is not "joor".
+- **r**: said at the back of the mouth, in the throat, like a light gargle
+  with the voice on, close to the ch of Scottish loch; never the English r
+  with the tip of the tongue. It is always said, also after a vowel at the
+  end of a word, where many English speakers drop theirs (car, more): mère →
+  meh‣r, pour → poo‣r.
+- **ss / z**: the difference changes the meaning: poisson → pwa*ssoⁿ* (fish),
+  poison → pwa*zoⁿ* (poison); dessert → deh*sseh‣r* (dessert), désert →
+  day*zeh‣r* (desert).
+
+### Liaison and elision
+
+- **‿** (liaison): a silent final consonant comes back when the next word
+  starts with a vowel or a mute h, and joins it, a little like the n of "an
+  apple": nous avons → nooz‿a*voⁿ*, les enfants → layz‿aⁿ*faⁿ*, c'est à
+  droite → seht‿a drwat.
+- The s, x and z of a liaison sound z: deux heures → døz‿œ‣r, six euros →
+  seez‿ø*roh*. A d sounds t (grand homme → graⁿt‿Om), the f of neuf sounds v
+  (neuf heures → nœv‿œ‣r).
+- After a nasal vowel, ‿ means that the n is heard and joins on: un ami →
+  œⁿ‿a*mee*. With bon, the vowel stops being nasal: bon ami → bOn‿a*mee*.
+- There is no liaison after et (et elle → ay ehl), nor before an aspirate h,
+  which is not said either but blocks the link: les héros → lay ay*roh*.
+- Elision is like the English I'm or don't, but required: le, la, je, ne,
+  de, que, ce lose their vowel before another vowel or a mute h and take an
+  apostrophe (l'hôtel, j'habite, c'est, d'accord → da*kO‣r*); the 🔈 line
+  joins them to the next word (j'habite → ža*beet*).
+- Each group of words is said in one breath, like one long word: il y a →
+  eel ya.

@@ -1,0 +1,200 @@
+# French for English speakers, Mastery: adding the English side
+
+The Mastery course (100 lessons, C1 → C2) was written for Spanish speakers and has an Italian
+side. You add the English side to the existing lessons, as the Foundation and Perfectionnement
+writers do: an adaptation for an English-speaking reader, not a translation of the Spanish or
+Italian side. The texts stay; notes, false friends, contrasts, tasks and rubrics are rethought
+for English speakers.
+
+## Read first
+
+1. work/fr/en/perf-writer.md, and through it work/fr/en/writer.md: everything in them applies
+   (translations, notes rethought for English speakers, English contrasts and false friends,
+   the review checklist, the carried-over rules, every section "Rules added after week N"),
+   except pron.en, sounds and the figure tool.
+2. content/FORMAT.md: `tasks:`, `task.X`, `rubric.X`, `refs:`.
+3. work/fr/es/mastery-writer.md, sections "Shape" and "Rules": what a Mastery lesson is (the
+   text, the notes headed "(frase N)", ex1, ex2, the tasks, the revision lessons). You write no
+   French, but its rules on notes, tasks and references apply to your English.
+4. The models: work/fr/en/mastery/001.txt and 002.txt (the English side complete), and the
+   finished English weeks before yours (at least the previous week).
+5. work/fr/en/shared.md and work/fr/it/mastery-shared.md: the shared lines already made neutral
+   for every reader. Do not report them again.
+
+## What you add, and where
+
+- `title.en:` right after `title.it:`. Revision lessons: "Revision".
+- `en:` under every item of `dialogue:`, `ex1:` and `ex2:`, right after `it:` (before `refs:`).
+- `notes.en:` after the `notes.it:` block, with a blank line before it.
+- `task.en:` right after `task.it:` and `rubric.en:` right after `rubric.it:`, for every task.
+  Where a task's model answer has `es:` and `it:` lines (lessons 8, 63, 79, 80, 96, 98: the
+  explanation in the learner's language), add `en:` after `it:`: the same answer written for an
+  English speaker, with English comparisons where the Spanish has Spanish ones.
+- `aside.en:` only where `aside.es:` exists (34, 49, 76). Lesson 49 announces the Mastery wave,
+  as the English Spanish course words it: "Tomorrow the Mastery wave begins: from lesson 50
+  each lesson brings back the lesson 49 places earlier, and you rebuild its French from the
+  English, with the same meaning, tone and effect, before you compare it with the original."
+  Say also what the Italian aside says about the Perfectionnement wave.
+- No `pron.en`, `numeral.pron.en`, `sounds.en` or `culture.en` lines.
+- Never touch the French lines (the text, the exercise sentences, the task's model answer),
+  `voices:`, `refs:`, `kind:` or any `es` or `it` line. Free text is never hard-wrapped.
+
+## Translations (`en:`)
+
+- Made from the French, in natural English and in the register of the French: an essay, a
+  formal letter, a debate, a poem, a slangy dialogue each stay what they are. British spelling;
+  words both British and American readers understand.
+- tu and vous are both "you". ex1: from lesson 50 the learner rebuilds the French from your
+  English. Where the French sentence has tu or vous (a verb, a pronoun or a possessive of
+  address, an imperative), end the line with "(to a friend)", "(formal)" or "(to several
+  people)", because English never shows it; where the French has no tu or vous, add nothing.
+  Before lesson 50 add nothing in ex1. ex2: the plain English sentence; it settles each blank,
+  with the same hints where the blank depends on tu or vous.
+- An idiom gets its real English idiom when English has one (parler comme un livre: "talk like
+  a book", "sound like a textbook"); never an invented one. A literal sense in round brackets
+  only where the `es:` or `it:` line has one: "(literally: …)".
+- Quoted French formulas the line is about stay French in quotes ("Cordialement" is correct;
+  "Viens-tu?" when the line is about the inversion); other quoted French is translated.
+  Headlines, signs and email subject lines are translated.
+- Places in their English form (Paris, Lyon, Marseille, Brussels, Geneva, Lausanne, Liège,
+  Quebec, Montreal, Ivory Coast); people of history by the name English uses (Louis XIV, Joan of
+  Arc); works by their English title only where you are sure of it (The Flowers of Evil),
+  otherwise the French title.
+- Verse and songs (lessons 64–70, any poem): one English line per French line, meaning first;
+  no rhyme hunting.
+- Quotation marks "…" with no inner spaces; speaker tags as in the es: line ("Hortense:", "A
+  reader:", a common noun translated).
+
+## Notes (`notes.en`)
+
+- Numbered one to one with `notes.es` (notes and tasks cite "note N"). Each starts with the
+  same French words and "(sentence N)", "(sentences 11 and 15)", "(title)", "(last line)".
+- Rethink each note for an English speaker; never translate the Spanish or Italian one.
+  Spanish or Italian equivalents become English ones (quisiera, vorrei → "I would like");
+  Spanish or Italian false friends become English ones (only real ones, checked in both
+  directions) or go; "en España", "in Italia" become an English-speaking country only where
+  the point holds and you are sure of it.
+- Many contrasts are agreements for English speakers: say so briefly where a learner would
+  expect a difference (quand + futur where English has the present: quand il viendra = when he
+  comes, a real difference; après que + indicatif; si + imparfait = if + past, an agreement).
+- English traps to use when the text has them: the subjunctive after il faut que, vouloir que,
+  bien que, pour que, where English has an infinitive or nothing (je veux qu'il vienne = I want
+  him to come); quand and dès que + futur where English has the present; depuis and il y a ...
+  que + present where English has the present perfect; the passé simple of writing against the
+  passé composé of speech, both "did" in English; the ne explétif (avant qu'il ne parte, à moins
+  qu'il ne vienne), never translated as a negation; on, which is "we", "people", "they", never
+  the formal "one"; vous of courtesy, which English "you" hides; letter formulas with no English
+  twin (Je vous prie d'agréer..., Veuillez agréer..., Madame, Monsieur), and English ones with
+  no French twin (Dear Sir or Madam, Yours sincerely, Kind regards); Cher / Chère only to someone
+  you know, where English writes "Dear" to anyone; prepositions never at the end (la personne à
+  qui je parle = the person I'm talking to); actuellement (currently), éventuellement
+  (possibly), prétendre (to claim), demander (to ask), assister à (to attend), sensible
+  (sensitive), la librairie (bookshop).
+- References: "(Fundamentos, lección N)" → "(Foundation, lesson N)", "(Perfeccionamiento,
+  lección N, nota M)" → "(Perfectionnement, lesson N, note M)", "(lección N, nota M)" →
+  "(lesson N, note M)". Course names in English: Foundation, Perfectionnement, Mastery ("this
+  course"). Open every cited lesson in work/fr/en/foundation/, work/fr/en/perfectionnement/ or
+  work/fr/en/mastery/ and check that its text has the words and that note M treats them (its
+  notes.es, until the English is written); a new reference you add follows the same check.
+- Notes are English: French only in quoted examples and the French tense names (passé simple,
+  passé antérieur, futur antérieur, plus-que-parfait, ne explétif, subjonctif); "Watch out:",
+  never "F:"; no first person; no remark on the plan, the brief or the lesson itself.
+- Revision lessons (7, 14 … 98): `notes.en` is the English version of the recap: same
+  sections, same tables with the same French examples, English headings and meaning column; a
+  table "Form" column holds French forms only. A review lesson quoting an earlier line copies
+  that lesson's English exactly (open it).
+
+## Tasks (`task.en`, `rubric.en`)
+
+- `task.en`: the same task, instructed for an English speaker. "en español" → "in English", "a
+  un amigo español" → "to an English-speaking friend", "una canción española" → "a song in
+  English". Where `task.es` gives a Spanish text to translate or correct (31, 96, 98), `task.en`
+  gives the same text in natural English, with the same facts and tenses, so the French model
+  answer still fits it. Where the task belongs to the story (33: a Spanish colleague of the
+  interpreter; 34: the translator's note on a Spanish word), keep the story's Spanish.
+- `rubric.en`: four or five checks separated by ";", the same ones rethought: where the Spanish
+  warns against calques from Spanish, the English warns against calques from English, with a
+  real example where it helps («Qui tu parles avec ?» for "who are you talking with?", «je suis
+  vingt» for "I'm twenty", «Cher Monsieur» to a stranger for "Dear Sir", «Sincèrement» as a
+  sign-off, «je veux toi venir» for "I want you to come", «il est un médecin» for "he is a
+  doctor", «actuellement» for "actually"); "el español es de España" → "the English is natural";
+  word counts and forms unchanged. A calque example must be a real error an English speaker
+  makes, wrong in French: never a pair that is the same in both languages.
+- The model answer is shared: never change it. If it no longer fits the English task (lesson
+  67 compares Trenet with Serrat's «Mediterráneo»), word `task.en` so it still fits ("a song in
+  English or from another country") and report it.
+
+## Characters and stories
+
+Lucía (37), Íñigo (56), Tomás (31), the interpreter (33), Constance and her Spanish novel
+(34–35), the translator's diary (96), the Retirada (97), Julián (98), the siesta debate (17):
+their Spanish stays. When a line, an error or a joke comes from Spanish (Chers messieurs =
+Estimados señores), the English note names the Spanish source, then says whether an English
+speaker would fall into the same trap. Lessons that mention English (31: English quotation
+marks and the decimal point; 52: STOP signs) speak straight to an English reader: the note can
+say so. If you find another French line written for the Spanish or Italian reader, do not
+translate it as it stands: report it.
+
+## Commands you may run
+
+target/release/marea --check work/fr/en/mastery/NNN.txt (must print only "ok, 1 lessons");
+python3 -I work/tools/first_seen.py DIR 'words'; grep and reading files. Nothing else.
+
+## Review checklist (each lesson)
+
+1. French, `voices:`, `refs:` and every `es` and `it` line unchanged.
+2. Every en: line next to its French: right sentence, every part translated, every negation
+   kept, nothing added; tu / vous hints in ex1 from lesson 50 and in ex2 where needed.
+3. notes.en numbered like notes.es, each rethought; no Spanish or Italian word left.
+4. Every English claim and every false friend true; every "(lesson N)" and "note M" opened.
+5. task.en and rubric.en for every task, English-specific; en: under every task model with es:.
+6. `--check` prints only "ok, 1 lessons".
+
+## Report
+
+Per lesson: notes replaced or rethought (one line each, why), English idioms chosen, task.en /
+rubric.en changes against the Spanish, anything wrong on the Spanish, Italian or French side
+(do not edit it), anything unsure. A voices: line that contradicts the speaker's gender goes on
+the first line.
+
+## Rules carried over from the Italian weeks (fr/it Mastery, 2026-12-01)
+
+Translations
+- Translate every part of the line, every negation (il n'y avait guère = there was hardly
+  any); add nothing: no explanation, no French word, no stage hint in the dialogue.
+- One English equivalent per expression across the text, notes and exercises; reuse the
+  English of earlier lessons for the same French.
+- Translate the French verb and tense, not a paraphrase: «il a toujours trouvé» is "he has
+  always found"; «il faudrait» is "we / you would have to"; «sa voiture» is "his car" or "her
+  car" as the French says, even when the dialogue was about a van.
+- One past tense through a narration; a narration in the past keeps its tense in the main
+  clause.
+- Translate the thing, not the word: titre (d'accès) = ticket, formellement interdit =
+  strictly forbidden; le rédacteur en chef = the editor (of a newspaper).
+- Metalinguistic lines («Éluder» veut dire «esquiver») keep the French words: never put the
+  English gloss in brackets.
+- Connectors by their sense in context: dès lors is often "consequently"; du moment que is
+  "as long as"; sans doute is "probably", sans aucun doute "without a doubt".
+- Radio, phone and journalism formulas get the English formula: «je vous passe X» = "over to
+  X"; after a quote, "…," she explained.
+- French «X, lui, …» (dislocation) is not English "X, him, …": write "X, for his part," or
+  drop the pronoun.
+- Impersonal il reste, il y a, il manque stay singular in French; English agrees with the
+  plural: «il m'en reste deux» = "I have two left". Say so in a note when it occurs.
+
+Notes
+- No invented contrast, no invented false friend; drop Spanish-only and Italian-only ones.
+- Before saying an image differs, check English; before using an English idiom, check that it
+  means the same; where an English idiom matches the French almost word for word, say so.
+- Use the English technical name when one exists (the slippery slope, the straw man, the false
+  dilemma; Frankish for le francique).
+- Notes follow sentence order, one note per sentence group; a note comments only on words of
+  its own text, and a reference points to the note that really treats the word.
+- French forms quoted in notes are copied exactly from the text; French tenses by their French
+  names, the English tense beside them.
+- French keeps the present subjunctive after a past main verb (je voulais qu'il vienne), where
+  English has "I wanted him to come": say so in the note.
+- «Si» answering a negative question is the French "yes, it is" / "yes, I do": English has no
+  single word for it; say so when it occurs.
+- Do not explain your own choices in a note; state the fact only.
+- If the Spanish side states something false, write the English correctly and report it.

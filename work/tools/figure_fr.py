@@ -1,16 +1,20 @@
-"""Figured pronunciation of French (standard Parisian) for Spanish or Italian readers.
+"""Figured pronunciation of French (standard Parisian) for Spanish, Italian or English readers.
 
-usage: python3 -I figure_fr.py [--base it] <lesson file>... [--write]
-       python3 -I figure_fr.py [--base it] --say "<French sentence>"
+usage: python3 -I figure_fr.py [--base it|en] <lesson file>... [--write]
+       python3 -I figure_fr.py [--base it|en] --say "<French sentence>"
        python3 -I figure_fr.py --test
 
-Fills the missing `pron.es:` lines (with --base it, `pron.it:`) of
+Fills the missing `pron.es:` lines (with --base it, `pron.it:`; --base en, `pron.en:`) of
 Foundation lessons, following content/fr/pronunciation.md and its section
 for those readers: in lessons 1–28 the whole line (and the
 numeral, in every lesson), from lesson 29 only the words new in that lesson,
 the rest left out ("…"), as the Assimil books do. Existing lines are kept,
 so a hand correction survives; a line whose `es:` (`it:`) is the line
 itself gets no figure. Without --write it prints what it would add.
+
+With --base en, a lesson already figured for Spanish readers gets each
+`pron.es:` line converted to the English signs (es_to_en): the same words,
+hand corrections included; only a lesson with no `pron.es:` is figured anew.
 
 The sounds come from espeak-ng (its French voice), the copy bundled with the
 app's voices in ~/.local/share/marea/voices/piper. Each word is read on its
@@ -30,7 +34,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import progression  # noqa: E402
 
 FULL = 28  # full_figured() in src/format.rs
-BASE = "es"  # --base it: the Italian spelling (sc, gn, gh, ss; see letters())
+BASE = "es"  # --base it: the Italian spelling (sc, gn, gh, ss); --base en: the English one (see letters())
 
 # the app's data folder, by its name since the rename to Marea or the old one
 PIPER = next((d for d in (Path.home() / ".local/share/marea/voices/piper", Path.home() / ".local/share/lingua-onde/voices/piper") if d.exists()), Path.home() / ".local/share/marea/voices/piper")
@@ -62,7 +66,7 @@ FIX = {
     "neuvième": "nœvjɛm",
     "parking": "paʁkiŋ",
     "dos": "do",
-    "pull": "pyl",
+    "pull": "pyl", "pulls": "pyl",
     "rouen": "ʁwɑ̃",
     "presque": "pʁɛsk",
     "camping": "kɑ̃piŋ",
@@ -185,6 +189,9 @@ def tokens(s):
 
 
 VKEY = dict(VOWELS)
+# English readers (--base en): the vowels an English reader would misread are
+# spelt as in English (café ka*fay*, lait leh, si see, beau boh, vous voo).
+EN_VOWELS = {"e": "ay", "è": "eh", "i": "ee", "o": "oh", "u": "oo", "èⁿ": "ehⁿ"}
 
 
 def letters(toks):
@@ -194,9 +201,19 @@ def letters(toks):
         nxt = next((toks[m] for m in range(n + 1, len(toks))), None)
         front = nxt and nxt[0] == "v" and VKEY[nxt[1]].startswith(FRONT)
         if kind == "v":
-            out.append(VKEY[p])
+            out.append(EN_VOWELS.get(VKEY[p], VKEY[p]) if BASE == "en" else VKEY[p])
+        elif kind == "g" and BASE == "en":
+            # y before a vowel (yes); after a vowel with none following, ï closes
+            # it (travail tra*vaï*), so that "ay" is never read as in "say"
+            after_vowel = n and toks[n - 1][0] == "v" and not (nxt and nxt[0] == "v")
+            before_vowel = bool(nxt) and nxt[0] == "v"
+            out.append({"w": "w" if before_vowel else "oo", "ɥ": "ü"}.get(p) or ("ï" if after_vowel else "y"))
         elif kind == "g":
             out.append(GLIDES[p])
+        elif BASE == "en" and p == "g":
+            out.append("g")  # always hard, as in go: soft g is ž
+        elif BASE == "en" and p == "s" and n and toks[n - 1][0] in "vg" and not (nxt and nxt[0] == "c"):
+            out.append("ss")  # after a vowel one s would be read as in rose, as in poison
         elif p == "g" and (front or nxt == ("g", "j")):
             out.append("gh" if BASE == "it" else "gu")
         elif BASE == "it" and p == "g" and nxt == ("c", "l") and n + 2 < len(toks) and VKEY.get(toks[n + 2][1], "").startswith("i"):
@@ -211,6 +228,40 @@ def letters(toks):
         else:
             out.append(CONS[p])
     return out
+
+
+ES_VOWEL = set("aeèëioOuüøœ")
+
+
+def es_to_en(fig):
+    """A figure in the Spanish signs -> the same figure in the English ones, so
+    pron.en shows the words pron.es shows, its hand corrections included."""
+    out, i, n = [], 0, len(fig)
+
+    def near(k, step):  # the next letter that is not a stress or length sign
+        while 0 <= k < n and fig[k] in "*‣":
+            k += step
+        return fig[k] if 0 <= k < n else ""
+
+    while i < n:
+        c, nx = fig[i], fig[i + 1] if i + 1 < n else ""
+        if fig.startswith("sh", i):
+            out.append("sh"); i += 2; continue
+        if c == "g" and nx == "u" and fig[i + 2: i + 3] in ("e", "è", "ë", "i", "y"):
+            out.append("g"); i += 2; continue
+        if nx == "ⁿ":
+            out.append({"è": "ehⁿ"}.get(c, c + "ⁿ")); i += 2; continue
+        prev, after = near(i - 1, -1), near(i + 1, 1)
+        if c == "u":
+            out.append("w" if nx in ES_VOWEL else "oo")
+        elif c == "y":
+            out.append("ï" if prev and prev in ES_VOWEL | {"ⁿ"} and after not in ES_VOWEL else "y")
+        elif c == "s" and prev and prev in ES_VOWEL | {"ⁿ", "y"} and (after in ES_VOWEL or after == "y" or not after.isalpha()):
+            out.append("ss")
+        else:
+            out.append(EN_VOWELS.get(c, c))
+        i += 1
+    return "".join(out)
 
 
 def onset(cons):
@@ -286,11 +337,11 @@ def figure_items(sentence):
         if w.lower() == "comment" and nxt and nxt.lower().startswith("allez"):
             link = "t"
         if link == "N":
-            f = re.sub(r"([aèoœ])ⁿ(\*?)$", lambda m: {"o": "O"}.get(m.group(1), m.group(1)) + m.group(2), f) + "n"
+            f = re.sub(r"(eh|[aèoœ])ⁿ(\*?)$", lambda m: {"o": "O"}.get(m.group(1), m.group(1)) + m.group(2), f) + "n"
         elif link == "n":
             pass  # the nasal stays and its n is heard: un‿ami, on‿a
         elif link == "z" and f.endswith("s"):
-            f = f[:-1] + "z"  # six euros: the s of six is heard as z
+            f = f.rstrip("s") + "z"  # six euros: the s of six is heard as z
         elif link:
             f += link
         if link:
@@ -301,7 +352,7 @@ def figure_items(sentence):
             f = "y" + GLUE  # il y a -> il ya: the y glides into the vowel
         # six, dix, huit lose their final consonant before a consonant
         if w.lower() in ("six", "dix", "huit") and nxt and not vnext:
-            f = f[:-1]
+            f = re.sub(r"(ss|.)$", "", f)
         out.append([w, f, own])
     del words
     return out
@@ -382,6 +433,9 @@ def fill(path, write):
                 i += 1  # the other bases' figure stays first
                 out.append(lines[i])
             text, _ = figure(line[len("numeral: "):])
+            es_num = next((l[len("numeral.pron.es: "):] for l in lines[i - 2: i + 4] if l.startswith("numeral.pron.es: ")), None)
+            if BASE == "en" and es_num:
+                text = es_to_en(es_num)
             out.append(f"numeral.pron.{BASE}: {text}")
             added += 1
         if early and line.startswith("- ") and in_section(lines, i, "dialogue:") and not (revision and not full):
@@ -390,11 +444,20 @@ def fill(path, write):
             while j < len(lines) and lines[j].startswith("  "):
                 block.append(lines[j])
                 j += 1
+            es_pron = next((b.strip()[len("pron.es: "):] for b in block if b.strip().startswith("pron.es: ")), None)
             if any(b.strip().startswith(f"pron.{BASE}:") for b in block):
                 # a line figured on an earlier run still counts as met
                 met.update(w.lower() for w in WORD.findall(line[2:]) if w[0].isalpha())
+            elif BASE == "en" and es_pron:
+                # the English figure shows the words of the Spanish one, its hand corrections too
+                met.update(w.lower() for w in WORD.findall(line[2:]) if w[0].isalpha())
+                at = next((k for k, b in enumerate(block) if b.strip().startswith("en:")), len(block) - 1)
+                block.insert(at + 1, f"  pron.en: {es_to_en(es_pron)}")
+                added += 1
             elif any(b.strip() == f"{BASE}: {line[2:]}" for b in block):
                 pass  # a line said in Spanish (its translation is the line itself) gets no figure
+            elif BASE == "en" and any(l.strip().startswith("pron.es:") for l in lines):
+                pass  # the Spanish figures chose this line's words: none here, so none in English
             else:
                 text, _ = figure(line[2:])
                 if not full:
@@ -495,14 +558,53 @@ CASES_IT = {
 }
 
 
+# The same for English readers (--base en), by the key's English section:
+# every sign of the table, then sentences.
+CASES_EN = {
+    # vowels: a, ay, eh, ë, ee, oh, O, oo, ü, ø, œ
+    "madame": "ma*dam*", "café": "ka*fay*", "été": "ay*tay*", "mère": "meh‣r", "lait": "leh",
+    "merci": "mehr*see*", "le": "lë", "petit": "pë*tee*", "Paris": "pa*ree*", "chaud": "shoh",
+    "beau": "boh", "rose": "roh‣z", "pomme": "pOm", "d'accord": "da*kO‣r*", "vous": "voo",
+    "jour": "žoo‣r", "rue": "rü", "deux": "dø", "heure": "œ‣r", "sœur": "sœ‣r", "fenêtre": "fë*neh‣tr*(ë)",
+    # nasals
+    "enfant": "aⁿ*faⁿ*", "pain": "pehⁿ", "bien": "byehⁿ", "bon": "boⁿ", "lundi": "lœⁿ*dee*",
+    # semivowels: y before a vowel, ï after one, w, ü
+    "monsieur": "më*ssyø*", "fille": "feeï", "travail": "tra*vaï*", "soleil": "soh*lehï*",
+    "travailler": "trava*yay*", "oui": "wee", "trois": "trwa", "voilà": "vwa*la*", "huit": "üeet",
+    # consonants: k, s / ss, z, sh, ž, g, ñ, ks, gz
+    "quatre": "katr(ë)", "qui": "kee", "garçon": "gar*soⁿ*", "aussi": "oh*ssee*", "France": "fraⁿss",
+    "dessert": "deh*sseh‣r*", "désert": "day*zeh‣r*", "poisson": "pwa*ssoⁿ*", "poison": "pwa*zoⁿ*",
+    "maison": "meh*zoⁿ*", "chose": "shoh‣z", "rouge": "roo‣ž", "bonjour": "boⁿ*žoo‣r*", "gentil": "žaⁿ*tee*",
+    "guide": "geed", "baguette": "ba*geht*", "montagne": "moⁿ*tañ*", "gagner": "ga*ñay*",
+    "taxi": "tak*see*", "examen": "ehgza*mehⁿ*", "hôtel": "oh*tehl*", "thé": "tay", "table": "tabl(ë)",
+    # liaison
+    "nous avons": "nooz‿a*voⁿ*", "les enfants": "layz‿aⁿ*faⁿ*", "un ami": "œⁿ‿a*mee*",
+    "bon ami": "bOn‿a*mee*", "six euros": "seez‿ø*roh*", "six livres": "see lee‣vr(ë)",
+    "neuf heures": "nœv‿œ‣r", "les héros": "lay ay*roh*", "et elle": "ay ehl", "il y a": "eel ya",
+    # sentences
+    "Pardon, monsieur. Où est le métro ?": "par*doⁿ*, më*ssyø*. oo eh lë may*troh*?",
+    "Un café, s'il vous plaît.": "œⁿ ka*fay*, seel voo pleh.",
+    "C'est à droite.": "seht‿a drwat.",
+    "Quatre baguettes et un croissant.": "katr(ë) ba*geht* ay œⁿ krwa*ssaⁿ*.",
+    "Première leçon": "prë*myeh‣r* lë*ssoⁿ*",
+}
+
+
 def selfcheck():
     global BASE
     keep, bad = BASE, []
-    for BASE, cases in (("es", CASES), ("it", CASES_IT)):
+    for BASE, cases in (("es", CASES), ("it", CASES_IT), ("en", CASES_EN)):
         for s, want in cases.items():
             if figure(s)[0] != want:
                 bad.append(s)
                 print(f"selfcheck ({BASE}): {s!r} gives {figure(s)[0]!r}, expected {want!r}")
+    for s in list(CASES_EN) + ["Tu joues aux cartes ?", "Je travaille ici depuis six ans."]:
+        BASE = "es"
+        es = figure(s)[0]
+        BASE = "en"
+        if es_to_en(es) != figure(s)[0]:
+            bad.append(s)
+            print(f"selfcheck es_to_en: {s!r} gives {es_to_en(es)!r}, expected {figure(s)[0]!r}")
     BASE = "es"
     for line, met, want in [
         ("Nous avons des amis.", {"nous", "des"}, "… a*voⁿ* … a*mi*"),
@@ -522,11 +624,11 @@ if __name__ == "__main__":
         k = sys.argv.index("--base")
         BASE = sys.argv[k + 1] if k + 1 < len(sys.argv) else ""
         del sys.argv[k:k + 2]
-        if BASE not in ("es", "it"):
-            sys.exit("--base takes es or it")
+        if BASE not in ("es", "it", "en"):
+            sys.exit("--base takes es, it or en")
     ok = selfcheck()
     if "--test" in sys.argv:
-        print(f"figure_fr.py: {len(CASES) + len(CASES_IT)} cases {'ok' if ok else 'FAILED'}")
+        print(f"figure_fr.py: {len(CASES) + len(CASES_IT) + len(CASES_EN)} cases {'ok' if ok else 'FAILED'}")
         sys.exit(0 if ok else 1)
     if not ok:
         sys.exit(1)

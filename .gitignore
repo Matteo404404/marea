@@ -11,5 +11,7 @@
 /work/**/passes-orig/
 # third-party subtitle frequency lists (the derived *-missing.txt are ours)
 /work/freq/??.txt
+/work/tools/addbase/state-*.json
+/work/tools/addbase/.git-lock
 __pycache__/
 *.log

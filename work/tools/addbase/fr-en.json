@@ -1,0 +1,196 @@
+{
+ "name": "fr-en",
+ "title": "English→French",
+ "stages": {
+  "foundation": {
+   "dir": "work/fr/en/foundation",
+   "brief": "work/fr/en/writer.md",
+   "weeks": [
+    [
+     3,
+     7
+    ],
+    [
+     8,
+     14
+    ],
+    [
+     15,
+     21
+    ],
+    [
+     22,
+     28
+    ],
+    [
+     29,
+     35
+    ],
+    [
+     36,
+     42
+    ],
+    [
+     43,
+     49
+    ],
+    [
+     50,
+     56
+    ],
+    [
+     57,
+     63
+    ],
+    [
+     64,
+     70
+    ],
+    [
+     71,
+     77
+    ],
+    [
+     78,
+     84
+    ],
+    [
+     85,
+     91
+    ],
+    [
+     92,
+     98
+    ],
+    [
+     99,
+     100
+    ]
+   ],
+   "writer": "You add the English side to lessons A–B of the French Foundation course (French of France), first written for Spanish speakers and already given an Italian side, in the repository REPO. The English side is an adaptation for English speakers, made from the French, not a translation of the Spanish or the Italian.\n\nYour full instructions are in work/fr/en/writer.md: read it first and follow every rule, including everything it tells you to read (content/FORMAT.md, the English section of the key content/fr/pronunciation.md, work/fr/en/shared.md) and every section \"Rules added after week N\" at its end. Lessons already completed in work/fr/en/foundation/ are the model: 001.txt and 002.txt, and all the finished weeks before yours (at least FP.txt to FPE.txt); reuse their English and match their voice, length and format exactly.\n\nEdit only work/fr/en/foundation/FA.txt to FB.txt, and in them only add the English lines (title.en, en:, sounds.en, notes.en, culture.en, aside.en). The French lines, voices:, refs: and every es and it line stay exactly as they are. Never write pron.en lines by hand: the figure tool adds them. English text stays English: no French words used as English words, no Spanish or Italian left.\n\nStrict limits: never touch src/, content/, work/tools/, the brief or any other file. Never run git or cargo. Never open any PDF or reference course book. The only commands you may run besides reading files and grep are: target/release/marea --check work/fr/en/foundation/NNN.txt ; python3 -I work/tools/figure_fr.py --base en work/fr/en/foundation/NNN.txt --write ; python3 -I work/tools/figure_fr.py --base en --say \"French words\" ; python3 -I work/tools/first_seen.py work/fr/en/foundation 'words'\n\nWork strictly in order, one lesson at a time. Run the figure tool and the checker on each file and fix everything the checker reports; go through the brief's review checklist for each lesson. At the end report briefly as writer.md says.",
+   "figure": "python3 -I work/tools/figure_fr.py --base en FILES --write",
+   "review": "You review week WEEK (lessons A–B, files work/fr/en/foundation/FA.txt to FB.txt) of the French Foundation course in the repository REPO, where a Haiku writer has just added the English side (new base: English, for English speakers). The course brief is work/fr/en/writer.md. Follow work/tools/addbase/REVIEW.md exactly. After any fix to an English line of a dialogue or exercise, rerun: python3 -I work/tools/figure_fr.py --base en FILE --write",
+   "fix": "In the repository REPO, the automatic gate failed for lessons A–B (files work/fr/en/foundation/FA.txt to FB.txt) of the French Foundation course, whose English side was just added (brief work/fr/en/writer.md, rules in work/tools/addbase/REVIEW.md). Fix exactly what it reports, editing only those files; never change the French or another base's lines (restore them from `git show HEAD:FILE` if they were changed). Then run target/release/marea --check on each file until it prints only \"ok, 1 lessons\". No git commands other than git show and git diff, no cargo. The gate said:\nWHY"
+  },
+  "perfectionnement": {
+   "dir": "work/fr/en/perfectionnement",
+   "brief": "work/fr/en/perf-writer.md",
+   "weeks": [
+    [
+     2,
+     7
+    ],
+    [
+     8,
+     14
+    ],
+    [
+     15,
+     21
+    ],
+    [
+     22,
+     28
+    ],
+    [
+     29,
+     35
+    ],
+    [
+     36,
+     42
+    ],
+    [
+     43,
+     49
+    ],
+    [
+     50,
+     56
+    ],
+    [
+     57,
+     63
+    ],
+    [
+     64,
+     70
+    ]
+   ],
+   "writer": "You add the English side to lessons A–B of the French Perfectionnement course (French of France, B2 to C1), first written for Spanish speakers and already given an Italian side, in the repository REPO. The English side is an adaptation for English speakers, made from the French, not a translation of the Spanish or the Italian.\n\nYour full instructions are in work/fr/en/perf-writer.md: read it first, and through it work/fr/en/writer.md with every section \"Rules added after week N\" at the end of both. Lessons already completed in work/fr/en/perfectionnement/ are the model (001.txt, and at least FP.txt to FPE.txt, if they exist).\n\nEdit only work/fr/en/perfectionnement/FA.txt to FB.txt, and in them only add the English lines (title.en, en:, notes.en, aside.en). The French lines, voices:, refs: and every es and it line stay exactly as they are. No pron lines. English text stays English: no French words used as English words, no Spanish or Italian left.\n\nStrict limits: never touch src/, content/, work/tools/, the briefs or any other file. Never run git or cargo. Never open any PDF or reference course book. The only commands you may run besides reading files and grep are: target/release/marea --check work/fr/en/perfectionnement/NNN.txt ; python3 -I work/tools/first_seen.py DIR 'words'\n\nWork strictly in order, one lesson at a time. Run the checker on each file and fix everything it reports; go through the review checklist for each lesson. At the end report briefly as perf-writer.md says.",
+   "figure": "",
+   "review": "You review week WEEK (lessons A–B, files work/fr/en/perfectionnement/FA.txt to FB.txt) of the French Perfectionnement course in the repository REPO, where a Haiku writer has just added the English side (new base: English, for English speakers). The course brief is work/fr/en/perf-writer.md. Follow work/tools/addbase/REVIEW.md exactly.",
+   "fix": "In the repository REPO, the automatic gate failed for lessons A–B (files work/fr/en/perfectionnement/FA.txt to FB.txt) of the French Perfectionnement course, whose English side was just added (brief work/fr/en/perf-writer.md, rules in work/tools/addbase/REVIEW.md). Fix exactly what it reports, editing only those files; never change the French or another base's lines (restore them from `git show HEAD:FILE` if they were changed). Then run target/release/marea --check on each file until it prints only \"ok, 1 lessons\". No git commands other than git show and git diff, no cargo. The gate said:\nWHY"
+  },
+  "mastery": {
+   "dir": "work/fr/en/mastery",
+   "brief": "work/fr/en/mastery-writer.md",
+   "weeks": [
+    [
+     3,
+     7
+    ],
+    [
+     8,
+     14
+    ],
+    [
+     15,
+     21
+    ],
+    [
+     22,
+     28
+    ],
+    [
+     29,
+     35
+    ],
+    [
+     36,
+     42
+    ],
+    [
+     43,
+     49
+    ],
+    [
+     50,
+     56
+    ],
+    [
+     57,
+     63
+    ],
+    [
+     64,
+     70
+    ],
+    [
+     71,
+     77
+    ],
+    [
+     78,
+     84
+    ],
+    [
+     85,
+     91
+    ],
+    [
+     92,
+     98
+    ],
+    [
+     99,
+     100
+    ]
+   ],
+   "writer": "You add the English side to lessons A–B of the French Mastery course (French of France, C1 to C2), first written for Spanish speakers and already given an Italian side, in the repository REPO. The English side is an adaptation for English speakers, made from the French, not a translation of the Spanish or the Italian.\n\nYour full instructions are in work/fr/en/mastery-writer.md: read it first, and through it work/fr/en/perf-writer.md and work/fr/en/writer.md with every section \"Rules added after week N\" at the end of all three. Lessons already completed in work/fr/en/mastery/ are the model (001.txt and 002.txt, and at least FP.txt to FPE.txt, if they exist).\n\nEdit only work/fr/en/mastery/FA.txt to FB.txt, and in them only add the English lines (title.en, en:, notes.en, task.en, rubric.en, aside.en, and en: under the task models that have es: and it:). The French lines, voices:, refs: and every es and it line stay exactly as they are. No pron lines. English text stays English: no French words used as English words, no Spanish or Italian left.\n\nStrict limits: never touch src/, content/, work/tools/, the briefs or any other file. Never run git or cargo. Never open any PDF or reference course book. The only commands you may run besides reading files and grep are: target/release/marea --check work/fr/en/mastery/NNN.txt ; python3 -I work/tools/first_seen.py DIR 'words'\n\nWork strictly in order, one lesson at a time. Run the checker on each file and fix everything it reports; go through the review checklist for each lesson. At the end report briefly as mastery-writer.md says.",
+   "figure": "",
+   "review": "You review week WEEK (lessons A–B, files work/fr/en/mastery/FA.txt to FB.txt) of the French Mastery course in the repository REPO, where a Haiku writer has just added the English side (new base: English, for English speakers). The course brief is work/fr/en/mastery-writer.md. Follow work/tools/addbase/REVIEW.md exactly.",
+   "fix": "In the repository REPO, the automatic gate failed for lessons A–B (files work/fr/en/mastery/FA.txt to FB.txt) of the French Mastery course, whose English side was just added (brief work/fr/en/mastery-writer.md, rules in work/tools/addbase/REVIEW.md). Fix exactly what it reports, editing only those files; never change the French or another base's lines (restore them from `git show HEAD:FILE` if they were changed). Then run target/release/marea --check on each file until it prints only \"ok, 1 lessons\". No git commands other than git show and git diff, no cargo. The gate said:\nWHY"
+  }
+ }
+}
