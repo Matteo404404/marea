@@ -251,3 +251,9 @@ appendix-perfectionnement.en.txt): one path, as Assimil's courses follow one ano
 - One English word per French word across the week's lessons and the revision: Justement is "Precisely" and Exactement "Exactly"; juste is "right" (not "correct" in one line and "right" in the next); a passé composé of an event is "arrived", not "have arrived"; plutôt is "instead"; a Spanish-side remark ("English has no gender", "the English reader makes this mistake") needs the English fact behind it or goes.
 - In a revision lesson the Meaning column translates the Form column ("say", "thanks to", "the latter", "19th"), never a gloss of the grammar, and the sentence under the table is true of every row and names where English differs or agrees. A French line quoted in the dialogue copies the English of its lesson, including a term kept French there (an espace, as printers say).
 - A rubric's calque is an error English speakers make in that task («la Cité de la Lumière», «Mme.» with a full stop, «la réunion est postposée»), never the error the task text already contains; a task that asks for French writing says "in French".
+
+## Rules added after week 6 (lesson 36 only, 2026-12-06)
+
+- A place name is written in English order: "the Acacias municipal swimming pool", not "the pool des Acacias"; piscine is "swimming pool" and bassin "pool", never both "pool".
+- Do not use "neither … nor" after a negative subject ("Nobody stops, either here or there"), and do not match a French formula to an English idiom of another sense: le cas échéant is "where applicable" or "should the case arise", not "if need be" (that is "if necessary").
+- A note states the fact and stops: no "the English translation writes…", no "English has no contraction there", no remark on the note's own wording; do not add an American-English variant you have not checked.
