@@ -6,9 +6,11 @@ bases: es it en
 numeral: Sixième leçon
 numeral.pron.es: si*zyèm* lë*soⁿ*
 numeral.pron.it: si*zyèm* lë*ssoⁿ*
+numeral.pron.en: see*zyehm* lë*ssoⁿ*
 title: À la boulangerie
 title.es: En la panadería
 title.it: In panetteria
+title.en: At the bakery
 
 voices: f m f m f m f
 dialogue:
@@ -17,36 +19,50 @@ dialogue:
   pron.es: boⁿ*žu‣r*! ün ba*guèt*, sil vu plè. byèⁿ küit.
   it: Buongiorno! Una baguette, per favore (se Le piace). Ben cotta.
   pron.it: boⁿ*žu‣r*! ün ba*ghèt*, sil vu plè. byèⁿ küit.
+  en: Hello! A baguette, please (if it pleases you). Well baked.
+  pron.en: boⁿ*žoo‣r*! ün ba*geht*, seel voo pleh. byehⁿ küeet.
 - Voilà. Et avec ça ?
   es: Aquí tiene. ¿Algo más (¿y con eso?)?
   pron.es: vua*la*. e a*vèk* sa?
   it: Ecco. Altro (e con questo)?
   pron.it: vua*la*. e a*vèk* sa?
+  en: Here you are. Anything else (and with that)?
+  pron.en: vwa*la*. ay a*vehk* sa?
 - Des croissants. Et du pain de campagne, frais.
   es: Cruasanes. Y pan de campo (pan de pueblo), fresco.
   pron.es: de krua*saⁿ*. e dü pèⁿ dë kaⁿ*pañ*, frè.
   it: Dei croissant. E del pane di campagna, fresco.
   pron.it: de krua*ssaⁿ*. e dü pèⁿ dë kaⁿ*pagn*, frè.
+  en: Some croissants. And some country bread, fresh.
+  pron.en: day krwa*ssaⁿ*. ay dü pehⁿ dë kaⁿ*pañ*, freh.
 - Alors. Et de la confiture ?
   es: Bueno. ¿Y mermelada?
   pron.es: a*lO‣r*. e dë la koⁿfi*tü‣r*?
   it: Allora. E della marmellata?
   pron.it: a*lO‣r*. e dë la koⁿfi*tü‣r*?
+  en: Right. And some jam?
+  pron.en: a*lO‣r*. ay dë la koⁿfee*tü‣r*?
 - Oui, de la confiture de fraises. C'est bon.
   es: Sí, mermelada de fresa. Está buena (eso es bueno).
   pron.es: ui, dë la koⁿfi*tü‣r* dë frè‣z. sè boⁿ.
   it: Sì, della marmellata di fragole. È buona.
   pron.it: ui, dë la koⁿfi*tü‣r* dë frè‣z. sè boⁿ.
+  en: Yes, strawberry jam. It's good.
+  pron.en: wee, dë la koⁿfee*tü‣r* dë freh‣z. seh boⁿ.
 - Bon. Des gâteaux, aussi ?
   es: Bueno, ¿pasteles también?
   pron.es: boⁿ. de ga*to*, o*si*?
   it: Bene. Anche dei dolci?
   pron.it: boⁿ. de ga*to*, o*ssi*?
+  en: Good. Some cakes too?
+  pron.en: boⁿ. day ga*toh*, oh*ssee*?
 - Ah non, pas de gâteaux : je suis au régime.
   es: Ay, no, nada de pasteles: estoy a dieta (estoy al régimen).
   pron.es: a noⁿ, pa dë ga*to*: žë süi o re*žim*.
   it: Ah no, niente dolci: sono a dieta (sono al regime).
   pron.it: a noⁿ, pa dë ga*to*: žë süi o re*žim*.
+  en: Ah, no cakes: I'm on a diet (I am at the diet).
+  pron.en: a noⁿ, pa dë ga*toh*: žë süee oh ray*žeem*.
 
 sounds.es:
 1. La s final del plural no suena: croissants se dice krua*saⁿ*, igual que croissant, y el plural se oye en el artículo, no en el sustantivo.
@@ -57,6 +73,11 @@ sounds.it:
 1. La s finale del plurale non si sente: croissants si dice krua*ssaⁿ*, come croissant; il plurale si sente nell'articolo (des, dei), non nella parola.
 2. Pain e campagne hanno la nasale: pain si dice pèⁿ, e in campagne la an è nasale mentre la gn si legge come in «bagno»: kaⁿ*pagn*.
 3. Tra due vocali la s suona z, come in «sbaglio»: fraises si dice frè‣z. È la regola della lezione 2, ora con un plurale.
+
+sounds.en:
+1. The plural s is not said: croissants is krwa*ssaⁿ*, the same as croissant; you hear the plural in the article, not the noun.
+2. Pain and campagne have the nasal: pain is pehⁿ, and in campagne the an is nasal and the gn is ñ: kaⁿ*pañ*.
+3. Between vowels the s is said z, as in "rose": fraises is freh‣z.
 
 notes.es:
 1. Une baguette: «una barra de pan». Une es la forma femenina de un (un café, lección 1). La baguette es femenina, y lo verás en el cuadro de artículos de la lección 7.
@@ -76,45 +97,70 @@ notes.it:
 6. Je suis au régime: «sono a dieta». Au è la contrazione di à + le, come in italiano al è a + il; la vedrai nella lezione 18. Je suis lo conosci dalla lezione 2, e qui il verbo esprime uno stato, come «sono» in italiano.
 7. Aussi: «anche». In italiano «anche» di solito va prima del nome, come in «anche dei dolci»; il francese lo mette alla fine: des gâteaux, aussi ?
 
+notes.en:
+1. Une baguette: "a baguette". Une is the feminine of un, as in un café (lesson 1). Baguette is feminine, and you will see it in the table of articles in lesson 7. English "a" does not show the gender, so learn baguette as une baguette. Baguette is an English word too, with the same sense.
+2. Voilà, et avec ça ?: "here you are, anything else?" Avec ça is "with that"; you know ça from lesson 3, in ça va. It is the baker's usual question at the end of an order.
+3. Des croissants: "some croissants". Des is the plural of both un and une, so the plural article does not show the gender: des croissants, des baguettes. English has no plural article to match, and says "some croissants" or nothing. Croissant is an English word too, with the same sense.
+4. Du pain and de la confiture: the partitive, "some bread" and "some jam". English can drop "some", but French never does: je bois du café = I drink coffee. It is explained in lesson 14.
+5. Pas de gâteaux: "no cakes". After a negation the article becomes de: pas de gâteaux. English says the same with one word, "no", and you will see it with the partitive in lesson 14.
+6. Je suis au régime: "I'm on a diet". Au is the contraction of à + le, which comes in lesson 18. You know je suis from lesson 2, and here the verb gives a state, as in English.
+7. Aussi: "too". It goes at the end of the sentence, after the noun, as in English: des gâteaux, aussi ? = some cakes too?
+
 ex1:
 - Une baguette, s'il vous plaît.
   es: Una barra de pan, por favor.
   it: Una baguette, per favore.
+  en: A baguette, please.
 - Des croissants, monsieur ?
   es: ¿Cruasanes, señor?
   it: Dei croissant, signore?
+  en: Some croissants, sir?
 - Du pain de campagne.
   es: Pan de campo.
   it: Del pane di campagna.
+  en: Some country bread.
 - Et avec ça ?
   es: ¿Algo más?
   it: Altro?
+  en: Anything else?
 - Je suis au régime.
   es: Estoy a dieta.
   it: Sono a dieta.
+  en: I'm on a diet.
 
 ex2:
 - [Bonjour] !
   es: ¡Buenos días!
   it: Buongiorno!
+  en: Hello!
 - Des [croissants] et du pain.
   es: Cruasanes y pan.
   it: Dei croissant e del pane.
+  en: Some croissants and some bread.
 - Du pain et de la [confiture], s'il vous plaît.
   es: Pan y mermelada, por favor.
   it: Del pane e della marmellata, per favore.
+  en: Some bread and some jam, please.
 - Du pain, [aussi] ?
   es: ¿Pan también?
   it: Anche del pane?
+  en: Some bread too?
 - Ah non, pas de [croissants] !
   es: ¡Ay, no, nada de cruasanes!
   it: Ah no, niente croissant!
+  en: Ah no, no croissants!
 
 culture.es:
 La baguette es un pan largo y fino, de corteza crujiente y miga blanda. El oficio de hacerla a mano figura en la lista del patrimonio cultural inmaterial de la UNESCO.
 
 culture.it:
 La baguette è un pane lungo e sottile, con la crosta croccante e la mollica morbida. L'arte di farla a mano è nella lista del patrimonio culturale immateriale dell'UNESCO.
+
+culture.en:
+The baguette is a long, thin loaf with a crisp crust and a soft crumb. The craft of making it by hand is on UNESCO's list of intangible cultural heritage.
+
+aside.en:
+Tomorrow brings a revision lesson: nothing new, only what you already know, put in order.
 
 aside.es:
 Mañana llega una lección de repaso: nada nuevo, solo lo que ya sabes, puesto en orden.

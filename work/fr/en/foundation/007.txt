@@ -7,9 +7,11 @@ kind: revision
 numeral: Septième leçon
 numeral.pron.es: sè*tyèm* lë*soⁿ*
 numeral.pron.it: sè*tyèm* lë*ssoⁿ*
+numeral.pron.en: seh*tyehm* lë*ssoⁿ*
 title: Révision
 title.es: Repaso
 title.it: Ripasso
+title.en: Revision
 
 voices: f m f m f m f m f m
 dialogue:
@@ -19,60 +21,80 @@ dialogue:
   refs: 1 4
   it: Scusi, signore. Dov'è la stazione di Lione?
   pron.it: par*doⁿ*, më*ssyø*. u è la ga‣r dë lyoⁿ?
+  en: Excuse me, sir. Where is the Gare de Lyon?
+  pron.en: par*doⁿ*, më*ssyø*. oo eh la ga‣r dë lyoⁿ?
 - Là-bas, à droite. Cinq minutes.
   es: Allí, a la derecha. Cinco minutos.
   pron.es: la*ba*, a druat. sèⁿk mi*nüt*.
   refs: 4
   it: Laggiù, a destra. Cinque minuti.
   pron.it: la*ba*, a druat. sèⁿk mi*nüt*.
+  en: Over there, on the right. Five minutes.
+  pron.en: la*ba*, a drwat. sehⁿk mee*nüt*.
 - Merci beaucoup ! Vous habitez à Paris ?
   es: ¡Muchas gracias! ¿Vive usted en París?
   pron.es: mèr*si* bo*ku*! vuz‿abi*te* a pa*ri*?
   refs: 4 5
   it: Grazie tante! Lei abita a Parigi?
   pron.it: mèr*si* bo*ku*! vuz‿abi*te* a pa*ri*?
+  en: Thank you very much! Do you live in Paris?
+  pron.en: mehr*see* boh*koo*! vooz‿abee*tay* a pa*ree*?
 - Non, j'habite à Lyon. Et vous ?
   es: No, vivo en Lyon. ¿Y usted?
   pron.es: noⁿ, ža*bit* a lyoⁿ. e vu?
   refs: 5 2
   it: No, abito a Lione. E Lei?
   pron.it: noⁿ, ža*bit* a lyoⁿ. e vu?
+  en: No, I live in Lyon. And you?
+  pron.en: noⁿ, ža*beet* a lyoⁿ. ay voo?
 - Moi, j'habite à Madrid. Je suis espagnole.
   es: Yo vivo en Madrid. Soy española.
   pron.es: mua, ža*bit* a ma*drid*. žë süi èspa*ñOl*.
   refs: 5 2
   it: Io abito a Madrid. Sono spagnola.
   pron.it: mua, ža*bit* a ma*drid*. žë süi èspa*gnOl*.
+  en: I live in Madrid. I'm Spanish.
+  pron.en: mwa, ža*beet* a ma*dreed*. žë süee ehspa*ñOl*.
 - Ah ! Vous aimez Paris ?
   es: ¡Ah! ¿Le gusta París?
   pron.es: a! vuz‿è*me* pa*ri*?
   refs: 6 5
   it: Ah! Le piace Parigi?
   pron.it: a! vuz‿è*me* pa*ri*?
+  en: Ah! Do you like Paris?
+  pron.en: a! vooz‿eh*may* pa*ree*?
 - Oui, beaucoup. Mais c'est cher.
   es: Sí, mucho. Pero es caro.
   pron.es: ui, bo*ku*. mè sè shè‣r.
   refs: 3 5
   it: Sì, molto. Ma è caro.
   pron.it: ui, bo*ku*. mè sè scè‣r.
+  en: Yes, very much. But it's expensive.
+  pron.en: wee, boh*koo*. meh seh sheh‣r.
 - Comme Lyon.
   es: Como Lyon.
   pron.es: kOm lyoⁿ.
   refs: 5
   it: Come Lione.
   pron.it: kOm lyoⁿ.
+  en: Like Lyon.
+  pron.en: kOm lyoⁿ.
 - Et la gare de Lyon, c'est à droite ?
   es: ¿Y la estación de Lyon, está a la derecha?
   pron.es: e la ga‣r dë lyoⁿ, sèt‿a druat?
   refs: 2 4
   it: E la stazione di Lione è a destra?
   pron.it: e la ga‣r dë lyoⁿ, sèt‿a druat?
+  en: And the Gare de Lyon, is it on the right?
+  pron.en: ay la ga‣r dë lyoⁿ, seht‿a drwat?
 - Ah, à droite ? Moi, je ne suis pas de Paris !
   es: ¿Ah, a la derecha? ¡Yo no soy de París!
   pron.es: a, a druat? mua, žë në süi pa dë pa*ri*!
   refs: 4 2
   it: Ah, a destra? Io non sono di Parigi!
   pron.it: a, a druat? mua, žë në süi pa dë pa*ri*!
+  en: Ah, on the right? I'm not from Paris!
+  pron.en: a, a drwat? mwa, žë në süee pa dë pa*ree*!
 
 notes.es:
 Aquí no hay nada que aprender de memoria. Las dudas son normales, y cada punto vuelve en las lecciones que vienen: estas tablas sirven para volver a mirar, no como reglas que memorizar.
@@ -262,3 +284,104 @@ un, deux, trois, quatre, cinq, six, sept, huit, neuf, dix
 Davanti a consonante, six, huit e dix perdono la consonante finale: six minutes si dice si mi*nüt*, huit minutes üi mi*nüt* e dix minutes di mi*nüt*. Senza nulla dopo si dicono sis, üit e dis.
 
 Con questo hai ripassato la settimana: quello che manca arriverà da solo, ascoltandolo nelle lezioni successive.
+
+notes.en:
+Nothing here has to be learnt by heart. Doubts are normal, and each point comes back in the lessons that follow: these tables are there to look back at, not rules to memorise.
+
+1. The letters that are not said (lessons 1, 2, 4, 5 and 6)
+
+| Case | Example | Said | Lesson |
+|---|---|---|---|
+| final s | vous | voo | 1 |
+| final t | plaît | pleh | 1 |
+| plural s | croissants | krwa*ssaⁿ* | 6 |
+| final e | madame | ma*dam* | 1 |
+| h | habiter | abee*tay* | 5 |
+| -ez of a verb | vous habitez | ay | 5 |
+
+Unlike English, French does not say many final consonants: vous is voo, plaît is pleh.
+
+2. The vowels (lessons 1 to 6)
+
+| Letter | Example | Said | Lesson |
+|---|---|---|---|
+| a | madame | ma*dam* | 1 |
+| é | café | ka*fay* | 1 |
+| è, ê, e before a consonant | est | eh | 4 |
+| mute e | je | žë | 2 |
+| o, au | aussi | oh*ssee* | 6 |
+| O (open o) | comme | kOm | 5 |
+| u (ü) | minute | mee*nüt* | 4 |
+| ou | où | oo | 4 |
+| oi | voilà | vwa*la* | 1 |
+| ai | aimez | eh*may* | 5 |
+| eu (ø) | monsieur | më*ssyø* | 1 |
+
+English slides its vowels (day is "day-ee", go is "go-oo"); French holds them still: café is ka*fay*, aussi is oh*ssee*.
+
+3. The nasal vowels (lessons 1 to 4)
+
+| Letters | Symbol | Example | Said | Lesson |
+|---|---|---|---|---|
+| an, en | aⁿ | enchanté | aⁿshaⁿ*tay* | 2 |
+| in, ain, ien | ehⁿ | bien | byehⁿ | 3 |
+| on | oⁿ | bonjour | boⁿ*žoo‣r* | 1 |
+| un | œⁿ | un | œⁿ | 1 |
+
+The nasal disappears before a vowel: un is œⁿ, but une (lesson 6) is ün. English has no nasal vowels: the n is not said, and the air goes through the nose; bon is boⁿ, never "bong".
+
+4. Liaison and elision (lessons 2, 4 and 5)
+
+| Case | Example | Said | Lesson |
+|---|---|---|---|
+| liaison with s | vous êtes | vooz‿eh‣t | 2 |
+| liaison with s | vous habitez | vooz‿abee*tay* | 5 |
+| elision of ce | c'est | seh | 2 |
+| elision of je | j'habite | ža*beet* | 5 |
+| ce n'est pas | ce n'est pas | së neh pa | 4 |
+
+English links words too (an apple) and elides in I'm and don't, but French always elides je before a vowel: j'habite.
+
+5. Être, the full present (lessons 2, 3 and 4)
+
+| Pronoun | Form | English |
+|---|---|---|
+| je | suis | I am |
+| tu | es | you are (to a friend; lesson 9) |
+| il / elle / on | est | he, she or it is; on: we are |
+| nous | sommes | we are |
+| vous | êtes | you are (to one person, formal, or to several people) |
+| ils / elles | sont | they are |
+
+Je suis espagnole (in the dialogue above) is "I'm Spanish", and je suis fatigué (lesson 3) is "I'm tired": French uses one verb, être, for both, as English uses be. The subject pronoun is always said, as in English.
+
+6. The articles (lessons 1, 4 and 6)
+
+| Form | Use | Example | English |
+|---|---|---|---|
+| un | masculine, indefinite | un café (lesson 1) | a |
+| une | feminine, indefinite | une baguette (lesson 6) | a |
+| des | plural, indefinite | des croissants (lesson 6) | some, or no article |
+| le | masculine, definite | le pain (see later) | the |
+| la | feminine, definite | la gare (lesson 4) | the |
+| l' | before a vowel | l'eau (see later) | the |
+| les | plural, definite | les croissants (see later) | the |
+
+English uses "a" for every noun, so French un and une show a gender that English does not show. Gender is not always guessable: le lait (milk), le nez (nose) and le sang (blood) are masculine, while la dent (tooth), la couleur (colour) and l'équipe (team) are feminine. Learn each noun with its article.
+
+7. -er verbs: je and vous (lesson 5)
+
+| Person | habiter | travailler | aimer | English |
+|---|---|---|---|---|
+| je | j'habite | je travaille | j'aime | I live, I work, I like |
+| vous | vous habitez | vous travaillez | vous aimez | you live, you work, you like (formal, or to several people) |
+
+With je the final e is not said; with vous the -ez is said ay. English uses the same form for I and you (I live, you live); French changes the ending. Regular -er verbs work like this; the full conjugation comes in lesson 11.
+
+8. The numbers one to ten (lessons 4 and 7)
+
+un, deux, trois, quatre, cinq, six, sept, huit, neuf, dix
+
+Before a consonant, six, huit and dix lose their final consonant: six minutes is see mee*nüt*, huit minutes is üee mee*nüt* and dix minutes is dee mee*nüt*. On their own they are seess, üeet and deess. Unlike English, where the x of six is always said, French drops it before a consonant.
+
+With this you have revised the week: what is still missing will come by itself as you hear it in the lessons that follow.

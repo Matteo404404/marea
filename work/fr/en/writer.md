@@ -307,3 +307,12 @@ These were added to the Italian briefs after their weekly reviews; they hold for
   first line.
 - Spanish or Italian false-friend warnings (verre / vaso, gara / gare) have no place in English
   notes: keep only traps English speakers have.
+
+## Rules added after week 1
+
+- A literal bracket goes inside the question, before its mark: "How are you (that goes)?", "Anything else (and with that)?", never after the "?".
+- An `ex2` translation uses the same structure as the French blank: c'est is "it's", never "there is"; the dialogue line and the ex2 line of the same French use the same English.
+- Name the exact letter or word in a sound note ("the final e of j'habite is not said", not "the e of je"), and say what a form does only if it is true of it (des does not show gender).
+- Do not copy the Spanish "(lesson N)" for two things at once: check each quoted form with first_seen.py (c'est is lesson 1, je m'appelle lesson 2).
+- When a word English has borrowed comes up (croissant, baguette), say so in one short sentence, as the brief asks.
+- A French form quoted in a note agrees like the French would: Chère Claire, Cher Pierre (checked by the coordinator after week 1).

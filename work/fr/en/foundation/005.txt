@@ -6,9 +6,11 @@ bases: es it en
 numeral: Cinquième leçon
 numeral.pron.es: sèⁿ*kyèm* lë*soⁿ*
 numeral.pron.it: sèⁿ*kyèm* lë*ssoⁿ*
+numeral.pron.en: sehⁿ*kyehm* lë*ssoⁿ*
 title: Vous habitez à Paris ?
 title.es: ¿Vive usted en París?
 title.it: Lei abita a Parigi?
+title.en: Do you live in Paris?
 
 voices: f m f m f m f m
 dialogue:
@@ -17,41 +19,57 @@ dialogue:
   pron.es: vuz‿abi*te* a pa*ri*?
   it: Lei abita a Parigi?
   pron.it: vuz‿abi*te* a pa*ri*?
+  en: Do you live in Paris?
+  pron.en: vooz‿abee*tay* a pa*ree*?
 - Non, j'habite à Lyon. Et vous ?
   es: No, vivo en Lyon. ¿Y usted?
   pron.es: noⁿ, ža*bit* a lyoⁿ. e vu?
   it: No, abito a Lione. E Lei?
   pron.it: noⁿ, ža*bit* a lyoⁿ. e vu?
+  en: No, I live in Lyon. And you?
+  pron.en: noⁿ, ža*beet* a lyoⁿ. ay voo?
 - J'habite à Madrid. Mais cette année, je travaille ici.
   es: Vivo en Madrid. Pero este año trabajo aquí.
   pron.es: ža*bit* a ma*drid*. mè sèt a*ne*, žë tra*vay* i*si*.
   it: Abito a Madrid. Ma quest'anno lavoro qui.
   pron.it: ža*bit* a ma*drid*. mè sèt a*ne*, žë tra*vay* i*ssi*.
+  en: I live in Madrid. But this year I work here.
+  pron.en: ža*beet* a ma*dreed*. meh seht a*nay*, žë tra*vaï* ee*ssee*.
 - Et le travail, ici, ça va ?
   es: ¿Y el trabajo aquí, va bien?
   pron.es: e lë tra*vay*, i*si*, sa va?
   it: E il lavoro qui, va bene?
   pron.it: e lë tra*vay*, i*ssi*, sa va?
+  en: And how is work going here?
+  pron.en: ay lë tra*vaï*, ee*ssee*, sa va?
 - Oui, j'aime bien mon travail et mes amis.
   es: Sí, me gusta bastante mi trabajo y mis amigos (me gusta bien).
   pron.es: ui, žèm byèⁿ moⁿ tra*vay* e mez‿a*mi*.
   it: Sì, il mio lavoro mi piace, e anche i miei amici.
   pron.it: ui, žèm byèⁿ moⁿ tra*vay* e mez‿a*mi*.
+  en: Yes, I quite like my work and my friends.
+  pron.en: wee, žehm byehⁿ moⁿ tra*vaï* ay mayz‿a*mee*.
 - Vous aimez la France ?
   es: ¿Le gusta Francia (¿ama usted Francia?)?
   pron.es: vuz‿è*me* la fraⁿs?
   it: Le piace la Francia (amate la Francia)?
   pron.it: vuz‿è*me* la fraⁿs?
+  en: Do you like France?
+  pron.en: vooz‿eh*may* la fraⁿss?
 - Oui, beaucoup. Mais c'est cher.
   es: Sí, mucho. Pero es caro.
   pron.es: ui, bo*ku*. mè sè shè‣r.
   it: Sì, molto. Ma è caro.
   pron.it: ui, bo*ku*. mè sè scè‣r.
+  en: Yes, very much. But it's expensive.
+  pron.en: wee, boh*koo*. meh seh sheh‣r.
 - Comme Madrid.
   es: Como Madrid.
   pron.es: kOm ma*drid*.
   it: Come Madrid.
   pron.it: kOm ma*drid*.
+  en: Like Madrid.
+  pron.en: kOm ma*dreed*.
 
 sounds.es:
 1. La h de habiter no suena nunca: j'habite se dice žabi*te*, como si empezara por a.
@@ -62,6 +80,11 @@ sounds.it:
 1. La h di habiter non si pronuncia, come in italiano (hotel): j'habite si legge žabi*te*, come se cominciasse per a.
 2. Davanti a vocale la s di vous suona z e si lega alla parola che segue: vous habitez → vuz‿abi*te*. È la liaison della lezione 2, ora con un verbo.
 3. In aimez, ai si legge è e la -ez finale si sente solo come e: vous aimez → vuz‿è*me*. La -ez dei verbi in -er si legge sempre e.
+
+sounds.en:
+1. The h of habiter is never said: j'habite is ža*beet*, as if it began with a vowel.
+2. Before a vowel the s of vous is said z and joins the next word, as a becomes an in "an apple": vous habitez is vooz‿abee*tay*.
+3. In aimez, ai is said eh and the final -ez is said only as ay, never as "ez": vous aimez is vooz‿eh*may*.
 
 notes.es:
 1. Vous habitez: «¿vive usted?». Los verbos en -er se leen por la persona: habiter para je (j'habite, «yo vivo») y para vous (vous habitez, «usted vive»). La -e de j'habite no suena; la -ez de vous habitez suena e. Los verbos en -er de la lección 7 los repasaremos en una tabla.
@@ -81,42 +104,64 @@ notes.it:
 6. Mais c'est cher: «ma è caro». Cher è «caro». In una lettera, Cher Pablo è «caro Pablo», come in italiano.
 7. Comme Madrid: «come Madrid». Comme è «come» nel confronto, con lo stesso ordine dell'italiano.
 
+notes.en:
+1. Vous habitez: "do you live?" Verbs ending in -er change with the person: habiter for je (j'habite, "I live") and for vous (vous habitez, "you live", formal). The final e of j'habite is not said, and the -ez of vous habitez is said ay. English changes its verb only in he, she and it (he lives), so each French ending is a new form. The -er verbs of lesson 7 are reviewed in a table.
+2. J'habite: "I live". Before a mute h the e of je becomes j' and the h is not said. You have already met elision (c'est in lesson 1, je m'appelle in lesson 2). English does the same in I'm and don't, but French always does it before a vowel.
+3. À Paris, à Lyon, à Madrid: "in Paris", "in Lyon", "in Madrid". "In" with a city is à, with no article: à Paris, not "à la Paris".
+4. Mais cette année, je travaille ici: "but this year I work here". Cette is the feminine of ce, "this", as in cette année, "this year"; ce and cette come in lesson 22. Ici is "here", and in French it goes after the verb, as in English: I work here.
+5. Vous aimez la France ?: "do you like France?" French puts the article before most country names (la France), where English has none: j'aime la France, "I like France". J'aime bien mon travail (sentence 5) is "I quite like my work". You will see aimer again in lesson 7.
+6. Mais c'est cher: "but it's expensive". Cher means expensive, as British "dear" does ("that's dear"); in a letter, Cher Pierre, Chère Claire is "Dear Pierre", "Dear Claire", as in English (chère with a woman's name).
+7. Comme Madrid: "like Madrid". Comme is "like" in a comparison, and the word order is the same as in English.
+
 ex1:
 - J'habite à Madrid.
   es: Vivo en Madrid.
   it: Abito a Madrid.
+  en: I live in Madrid.
 - Vous habitez à Lyon ?
   es: ¿Vive usted en Lyon?
   it: Lei abita a Lione?
+  en: Do you live in Lyon?
 - Je travaille ici.
   es: Trabajo aquí.
   it: Lavoro qui.
+  en: I work here.
 - Vous aimez Paris ?
   es: ¿Le gusta París?
   it: Le piace Parigi?
+  en: Do you like Paris?
 - C'est cher, Paris.
   es: París es caro.
   it: Parigi è cara.
+  en: Paris is expensive.
 
 ex2:
 - Claire [habite] à Lyon.
   es: Claire vive en Lyon.
   it: Claire abita a Lione.
+  en: Claire lives in Lyon.
 - Vous [habitez] à Madrid ?
   es: ¿Vive usted en Madrid?
   it: Lei abita a Madrid?
+  en: Do you live in Madrid? (formal)
 - Je [travaille] à Paris.
   es: Trabajo en París.
   it: Lavoro a Parigi.
+  en: I work in Paris.
 - Vous [aimez] la France ?
   es: ¿Le gusta Francia?
   it: Le piace la Francia?
+  en: Do you like France? (formal)
 - Oui, [beaucoup].
   es: Sí, mucho.
   it: Sì, molto.
+  en: Yes, very much.
 
 culture.es:
 El TGV (train à grande vitesse, «tren de gran velocidad») une París y Lyon desde 1981, en unas dos horas. Es el tren de alta velocidad más conocido de Francia.
 
 culture.it:
 Il TGV (train à grande vitesse, «treno ad alta velocità») collega Parigi e Lione dal 1981, in circa due ore. È il treno ad alta velocità più noto di Francia.
+
+culture.en:
+The TGV (train à grande vitesse, "high-speed train") has linked Paris and Lyon since 1981, in about two hours. It is the best-known high-speed train in France.

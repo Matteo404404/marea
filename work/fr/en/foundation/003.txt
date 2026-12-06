@@ -6,9 +6,11 @@ bases: es it en
 numeral: Troisième leçon
 numeral.pron.es: trua*zyèm* lë*soⁿ*
 numeral.pron.it: trua*zyèm* lë*ssoⁿ*
+numeral.pron.en: trwa*zyehm* lë*ssoⁿ*
 title: Ça va ?
 title.es: ¿Qué tal?
 title.it: Come va?
+title.en: How are you?
 
 voices: m f m f m f m
 dialogue:
@@ -17,36 +19,50 @@ dialogue:
   pron.es: boⁿ*žu‣r*, ma*dam* mo*rèl*! sa va?
   it: Buongiorno, signora Morel! Come va?
   pron.it: boⁿ*žu‣r*, ma*dam* mo*rèl*! sa va?
+  en: Hello, Mrs Morel! How are you (that goes)?
+  pron.en: boⁿ*žoo‣r*, ma*dam* moh*rehl*! sa va?
 - Ça va bien, merci. Et vous ?
   es: Bien, gracias. ¿Y usted?
   pron.es: sa va byèⁿ, mèr*si*. e vu?
   it: Va bene, grazie. E Lei?
   pron.it: sa va byèⁿ, mèr*si*. e vu?
+  en: Fine, thank you. And you?
+  pron.en: sa va byehⁿ, mehr*see*. ay voo?
 - Pas mal. Je suis un peu fatigué, aujourd'hui.
   es: No me quejo (no mal). Estoy un poco cansado, hoy.
   pron.es: pa mal. žë süi œⁿ pø fati*gue*, ožur*düi*.
   it: Non c'è male. Sono un po' stanco, oggi.
   pron.it: pa mal. žë süi œⁿ pø fati*ghe*, ožur*düi*.
+  en: Not bad. I'm a bit tired today.
+  pron.en: pa mal. žë süee œⁿ pø fatee*gay*, ohžoor*düee*.
 - Ah, pourquoi ?
   es: Ah, ¿por qué?
   pron.es: a, pur*kua*?
   it: Ah, perché?
   pron.it: a, pur*kua*?
+  en: Ah, why?
+  pron.en: a, poor*kwa*?
 - Je me lève très tôt, madame, chaque jour.
   es: Me levanto muy temprano, señora, cada día.
   pron.es: žë më lè‣v trè to, ma*dam*, shak žu‣r.
   it: Mi alzo molto presto, signora, ogni giorno.
   pron.it: žë më lè‣v trè to, ma*dam*, sciak žu‣r.
+  en: I get up very early, madam, every day.
+  pron.en: žë më leh‣v treh toh, ma*dam*, shak žoo‣r.
 - C'est beaucoup de travail en ce moment ?
   es: ¿Es mucho trabajo en este momento (es mucho de trabajo)?
   pron.es: sè bo*ku* dë tra*vay* aⁿ së mo*maⁿ*?
   it: C'è molto lavoro in questo momento (è molto di lavoro)?
   pron.it: sè bo*ku* dë tra*vay* aⁿ së mo*maⁿ*?
+  en: Is it a lot of work at the moment?
+  pron.en: seh boh*koo* dë tra*vaï* aⁿ së moh*maⁿ*?
 - Oui, beaucoup.
   es: Sí, mucho.
   pron.es: ui, bo*ku*.
   it: Sì, molto.
   pron.it: ui, bo*ku*.
+  en: Yes, a lot.
+  pron.en: wee, boh*koo*.
 
 sounds.es:
 1. La ç suena siempre como una s sorda, nunca como una z: ça se dice sa, sin zumbido.
@@ -57,6 +73,11 @@ sounds.it:
 1. La ç si legge sempre come la s sorda di «sole», mai come la z di «zio»: ça si dice sa, senza nessuna vibrazione.
 2. In beaucoup, eau si legge o chiusa, come in «nome», e ou si legge u, come in «luna»: beaucoup si dice bo*ku*, con la voce sull'ultima sillaba e non sulla penultima come in italiano.
 3. La -il finale di travail suona y, come la i di «ieri», e la l non si pronuncia: travail si dice tra*vay*.
+
+sounds.en:
+1. The ç is always the s of "sun" (ça → sa), never the z of "zoo", with no buzz in it.
+2. In beaucoup, eau is the steady oh of go and ou the oo of food: beaucoup is boh*koo*, with the voice on the last syllable.
+3. The -il of travail is a quick y closing the a, as in buy, and the l is not said: travail is tra*vaï*.
 
 notes.es:
 1. Ça va: «¿qué tal?» y «va bien», literalmente «eso va». Es la pregunta de cada día y la respuesta, igual que el «¿qué tal?» español. La verás en muchas lecciones.
@@ -76,42 +97,64 @@ notes.it:
 6. C'est beaucoup de travail ?: «c'è molto lavoro?». Beaucoup, da solo, vuol dire «molto» nella risposta: Oui, beaucoup. Davanti a un nome vuole de: beaucoup de travail. In italiano «molto lavoro» non ha nessuna preposizione: il «de» è quello che il francese aggiunge.
 7. Beaucoup de: la regola di de dopo una quantità si spiega nella lezione 14, insieme al partitivo. Per ora ripeti la forma così com'è.
 
+notes.en:
+1. Ça va: "how are you?" and "fine" (ça va bien), literally "that goes". It is the everyday question and its answer, as in English. You will see it in many lessons.
+2. Madame Morel: Mrs Morel. Madame alone is "madam" (lesson 1); with a surname it is the title for any adult woman, and in France people use it, with monsieur for a man, even for a neighbour they have known for years.
+3. Et vous ?: "and you?" Vous is the polite "you" for a neighbour, as in lesson 2 (et vous ?). Tu, for friends, comes in lesson 9.
+4. Pas mal: literally "not bad". It is a common answer with a positive sense, "fairly good", and it is not a complaint. English says "not bad" with the same sense.
+5. Je suis un peu fatigué: "I'm a bit tired". Un peu is "a bit" or "a little". The adjective changes for a woman, fatiguée, with the same sound; English "tired" never changes. Je suis means "I am" for a state as well as for who you are, as in lesson 2: English uses one verb, be, for both.
+6. C'est beaucoup de travail ?: "Is it a lot of work?", literally "it is a lot of work", asked just by raising the voice. Beaucoup alone means "a lot" in the answer: Oui, beaucoup. Before a noun it takes de: beaucoup de travail, never "beaucoup travail"; English agrees: "a lot of work", with "of".
+7. Beaucoup de: the rule for de after a quantity comes in lesson 14, with the partitive. For now, repeat the form as it is.
+
 ex1:
 - Ça va bien, merci.
   es: Bien, gracias.
   it: Va bene, grazie.
+  en: Fine, thank you.
 - Pas mal, madame.
   es: No me quejo, señora.
   it: Non c'è male, signora.
+  en: Not bad, madam.
 - Je suis un peu fatigué.
   es: Estoy un poco cansado.
   it: Sono un po' stanco.
+  en: I'm a bit tired.
 - Beaucoup de travail.
   es: Mucho trabajo.
   it: Molto lavoro.
+  en: A lot of work.
 - Et vous, madame ?
   es: ¿Y usted, señora?
   it: E Lei, signora?
+  en: And you, madam?
 
 ex2:
 - Je [suis] un peu fatigué.
   es: Estoy un poco cansado.
   it: Sono un po' stanco (lo dice un uomo).
+  en: I'm a bit tired.
 - Oui, [c'est] beaucoup de travail.
   es: Sí, es mucho trabajo.
   it: Sì, c'è molto lavoro.
+  en: Yes, it's a lot of work.
 - Oui, [beaucoup].
   es: Sí, mucho.
   it: Sì, molto.
+  en: Yes, a lot.
 - Et [vous] ?
   es: ¿Y usted?
   it: E Lei?
+  en: And you? (formal)
 - Je suis [fatigué], madame.
   es: Estoy cansado, señora.
   it: Sono stanco, signora (lo dice un uomo).
+  en: I'm tired, madam (a man speaking).
 
 culture.es:
 En Francia, entre vecinos que se cruzan cada día en la escalera, se suele usar vous con madame o monsieur y el apellido. El tuteo llega cuando uno de los dos lo propone, y hasta entonces el usted no es una señal de distancia.
 
 culture.it:
 In Francia, tra vicini che si incontrano ogni giorno sulle scale, si usa vous con madame o monsieur e il cognome. Come in Italia, il tu arriva quando uno dei due lo propone, e fino ad allora il Lei non è un segno di distanza.
+
+culture.en:
+In France, neighbours who pass each other on the stairs every day usually use vous, with madame or monsieur and the surname. The tu comes when one of them suggests it, and until then vous is not a sign of distance. English has only one "you", so the choice is one to learn.

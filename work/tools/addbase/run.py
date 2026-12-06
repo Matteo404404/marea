@@ -71,7 +71,7 @@ def gate(a, b):
     bad = []
     for f in files(a, b):
         out = sh(f"target/release/marea --check {f} 2>&1").stdout.strip()
-        if out != "ok, 1 lessons":
+        if out != f"{f}: ok, 1 lessons":
             bad.append(f"{f}: {out[:600]}")
     leak = sh(f"grep -nE '^ *(en|[a-z.]+\\.en): .*[¿¡]' {fs}").stdout.strip()
     if leak:

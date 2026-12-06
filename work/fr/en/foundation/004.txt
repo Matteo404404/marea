@@ -6,9 +6,11 @@ bases: es it en
 numeral: Quatrième leçon
 numeral.pron.es: katri*èm* lë*soⁿ*
 numeral.pron.it: katri*èm* lë*ssoⁿ*
+numeral.pron.en: katree*ehm* lë*ssoⁿ*
 title: Où est la gare ?
 title.es: ¿Dónde está la estación?
 title.it: Dov'è la stazione?
+title.en: Where is the train station?
 
 voices: m f m f m f m f
 dialogue:
@@ -17,41 +19,57 @@ dialogue:
   pron.es: par*doⁿ*, ma*dam*, u è la ga‣r?
   it: Scusi, signora, dov'è la stazione?
   pron.it: par*doⁿ*, ma*dam*, u è la ga‣r?
+  en: Excuse me, madam, where is the train station?
+  pron.en: par*doⁿ*, ma*dam*, oo eh la ga‣r?
 - La gare de Lyon ? C'est là-bas, à droite.
   es: ¿La estación de Lyon? Está allí, a la derecha (es allí, a la derecha).
   pron.es: la ga‣r dë lyoⁿ? sè la*ba*, a druat.
   it: La stazione di Lione? È laggiù, a destra.
   pron.it: la ga‣r dë lyoⁿ? sè la*ba*, a druat.
+  en: The Gare de Lyon? It's over there, on the right (it is there, to the right).
+  pron.en: la ga‣r dë lyoⁿ? seh la*ba*, a drwat.
 - Je suis un peu perdu, madame.
   es: Estoy un poco perdido, señora.
   pron.es: žë süi œⁿ pø pèr*dü*, ma*dam*.
   it: Sono un po' perso, signora.
   pron.it: žë süi œⁿ pø pèr*dü*, ma*dam*.
+  en: I'm a bit lost, madam.
+  pron.en: žë süee œⁿ pø pehr*dü*, ma*dam*.
 - Pas de problème, monsieur.
   es: No hay problema (no pasa nada), señor.
   pron.es: pa dë prO*blèm*, më*syø*.
   it: Nessun problema, signore.
   pron.it: pa dë prO*blèm*, më*ssyø*.
+  en: No problem, sir.
+  pron.en: pa dë prO*blehm*, më*ssyø*.
 - C'est loin à pied ?
   es: ¿Está lejos a pie (andando)?
   pron.es: sè luèⁿ a pye?
   it: È lontano a piedi?
   pron.it: sè luèⁿ a pye?
+  en: Is it far on foot?
+  pron.en: seh lwehⁿ a pyay?
 - Non, ce n'est pas loin. Cinq minutes à pied.
   es: No, no está lejos. Cinco minutos a pie.
   pron.es: noⁿ, së nè pa luèⁿ. sèⁿk mi*nüt* a pye.
   it: No, non è lontano. Cinque minuti a piedi.
   pron.it: noⁿ, së nè pa luèⁿ. sèⁿk mi*nüt* a pye.
+  en: No, it's not far. Five minutes on foot.
+  pron.en: noⁿ, së neh pa lwehⁿ. sehⁿk mee*nüt* a pyay.
 - Merci beaucoup ! Bonne route.
   es: ¡Muchas gracias! Buen camino (buena ruta).
   pron.es: mèr*si* bo*ku*! bOn rut.
   it: Grazie tante! Buon cammino.
   pron.it: mèr*si* bo*ku*! bOn rut.
+  en: Thank you very much! Have a good journey (good road).
+  pron.en: mehr*see* boh*koo*! bOn root.
 - De rien.
   es: De nada.
   pron.es: dë ri*èⁿ*.
   it: Prego (di niente).
   pron.it: dë ri*èⁿ*.
+  en: You're welcome.
+  pron.en: dë ree*ehⁿ*.
 
 sounds.es:
 1. Où se dice u, como la u de «luna», con los labios redondos: où → u. Y est suena è, sin la t: où est → u è.
@@ -62,6 +80,11 @@ sounds.it:
 1. Où si legge u, come la u di «luna», con le labbra tonde: où → u. Est si legge è, senza la t: où est → u è.
 2. In à droite, oi si legge ua, come in «quando»: droite → druat. La t finale non si sente.
 3. In cinq minutes, la q di cinq si legge k, come la c di «casa»; la s di minutes non si pronuncia: cinq minutes → sèⁿk mi*nüt*.
+
+sounds.en:
+1. Où is said oo, as in food, with the lips rounded: où → oo. Est is said eh, with no t: où est is oo eh.
+2. In à droite, oi is said wa, as in voilà: droite is drwat, and the final t is not said.
+3. In cinq minutes, the q of cinq is said k and the s of minutes is not said: cinq minutes is sehⁿk mee*nüt*.
 
 notes.es:
 1. Pardon: perdone, disculpe. Es la forma de llamar la atención de alguien a quien no conoces, antes de preguntar.
@@ -83,42 +106,65 @@ notes.it:
 7. Cinq minutes: «cinque minuti». I numeri da uno a cinque sono un, deux, trois, quatre, cinq. Cinq si dice sèⁿk, e la s di minutes non si sente: lo vedrai di nuovo nella lezione 7.
 8. Merci beaucoup e de rien: «grazie tante» e «prego». Beaucoup dopo merci diventa «tante», come in «grazie tante». La risposta a merci è de rien, letteralmente «di niente», che si dice a una persona come a più persone.
 
+notes.en:
+1. Pardon: "excuse me", said to catch the attention of someone you do not know, before you ask something. It also means "sorry" when you bump into someone. English "pardon?" means "what did you say?", which is another use.
+2. Où est la gare ?: "where is the train station?" Est is the form of être for a place, the same verb as je suis (lesson 2), and English "is" does the same job. La gare is feminine, so it takes la; English "the station" has no gender, so learn gare with its article.
+3. La gare: the train station, the place trains leave from. The Gare de Lyon is the station for trains to Lyon and the south.
+4. C'est là-bas, à droite: "it's over there, on the right". Là-bas is "over there, far off", and à droite is "on the right"; à gauche is "on the left", and "straight on" is tout droit.
+5. C'est loin ?: "is it far?" For a question French can keep the order of the words and raise the voice. Loin is said lwehⁿ. English moves the verb to ask "is it far?"; the question with the verb moved comes in lesson 32.
+6. Ce n'est pas loin: "it's not far". Ne goes before the verb and pas after it, so the negation wraps around the verb. Before a vowel ce becomes c' and ne becomes n': ce n'est, never "ce ne est".
+7. Cinq minutes: "five minutes". The numbers one to five are un, deux, trois, quatre, cinq. Cinq is said sehⁿk, and the s of minutes is not said: you will see it again in lesson 7.
+8. Merci beaucoup and de rien: "thank you very much" and "you're welcome". Beaucoup after merci means "very much", as in English. The answer to merci is de rien, literally "of nothing", said to one person as to several.
+
 ex1:
 - Pardon, monsieur.
   es: Perdone, señor.
   it: Scusi, signore.
+  en: Excuse me, sir.
 - Où est la gare ?
   es: ¿Dónde está la estación?
   it: Dov'è la stazione?
+  en: Where is the train station?
 - C'est à droite.
   es: Está a la derecha.
   it: È a destra.
+  en: It's on the right.
 - Ce n'est pas loin.
   es: No está lejos.
   it: Non è lontano.
+  en: It's not far.
 - Cinq minutes, madame.
   es: Cinco minutos, señora.
   it: Cinque minuti, signora.
+  en: Five minutes, madam.
 
 ex2:
 - [Pardon], monsieur.
   es: Perdone, señor.
   it: Scusi, signore.
+  en: Excuse me, sir.
 - La gare [est] à Lyon.
   es: La estación está en Lyon.
   it: La stazione è a Lione.
+  en: The train station is in Lyon.
 - C'est [là-bas].
   es: Está allí.
   it: È laggiù.
+  en: It's over there.
 - Ce n'est [pas] à droite.
   es: No está a la derecha.
   it: Non è a destra.
+  en: It's not on the right.
 - [Merci] beaucoup !
   es: ¡Muchas gracias!
   it: Grazie tante!
+  en: Thank you very much!
 
 culture.es:
 París tiene seis grandes estaciones de tren: Nord, Est, Lyon, Austerlitz, Montparnasse y Saint-Lazare. Algunas toman el nombre de la dirección de sus trenes: la gare du Nord va al norte, la gare de l'Est al este, y la gare de Lyon, a Lyon y al sur, hacia Marsella o Niza. Saint-Lazare toma el nombre de un antiguo priorato del lugar.
 
 culture.it:
 Parigi ha sei grandi stazioni ferroviarie: Nord, Est, Lyon, Austerlitz, Montparnasse e Saint-Lazare. Alcune prendono il nome dalla direzione dei loro treni: la gare du Nord va verso il nord, la gare de l'Est verso l'est, e la gare de Lyon verso Lione e il sud, cioè verso Marsiglia o Nizza. Saint-Lazare prende il nome da un antico priorato del luogo.
+
+culture.en:
+Paris has six main train stations: Nord, Est, Lyon, Austerlitz, Montparnasse and Saint-Lazare. Some take their name from the direction of their trains: the Gare du Nord goes north, the Gare de l'Est east, and the Gare de Lyon to Lyon and the south, towards Marseille or Nice. Saint-Lazare takes its name from an old priory on the site.
