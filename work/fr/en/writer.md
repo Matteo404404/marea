@@ -411,3 +411,11 @@ These were added to the Italian briefs after their weekly reviews; they hold for
 - Two French words never share one English word (émouvants and bouleversante: "moving" and "overwhelming"); keep one singular or plural (une réplique: "my line").
 - Do not call a word a false friend when no English reader would confuse it (l'essence); a note on si after a negative question says French needs si, never oui, and does not claim English does the same.
 - In a sound note, quote the letters said (sc before e is one ss sound) and not a comparison the word cannot support; a note on avoir l'air, avoir peur and depuis + present is due when the dialogue has them.
+
+## Rules added after week 14
+
+- Every French word keeps its own English word: la carte is "the list of dishes" and le menu "the set menu" (never both "menu"); faire plaisir is "make happy" in the dialogue and in the notes ("that makes me very happy", not "pleases me"); sans doute is "probably", never "no doubt".
+- Translate the whole French line: Et vous payez comment ? needs "And how are you paying?" before the answer; add no "in" or "so" (dormir is "sleep", not "sleep in"; Tu tricherais, alors ? is "You'd cheat, then?"); aimer courir is "like running" as in the earlier lessons.
+- A note never claims a French form comes from the ils stem when it does not (fass-, veuill- are irregular), and never says what English "just", "after" or "addition" cannot do without checking ("English often uses the present perfect after after").
+- A Spanish-centred lesson (false friends, words passed into Spanish) gets an English note on what the English reader sees: say only what is true of English (constipé and embarrassé are the same words), and cite no etymology you cannot check.
+- A dialogue line whose French is in Spanish still needs its en: line (098, Burgos); run --check before finishing.

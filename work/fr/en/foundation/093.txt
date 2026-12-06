@@ -6,9 +6,11 @@ bases: es it en
 numeral: Quatre-vingt-treizième leçon
 numeral.pron.es: katrvèⁿrè*zyèm* lë*soⁿ*
 numeral.pron.it: katrvèⁿrè*zyèm* lë*ssoⁿ*
+numeral.pron.en: katrvehⁿreh*zyehm* lë*ssoⁿ*
 title: Bien qu'il pleuve
 title.es: Aunque llueva
 title.it: Anche se piove
+title.en: Even though it's raining
 
 voices: f m f m f m f m f m m f m f m
 
@@ -18,82 +20,115 @@ dialogue:
   pron.es: … plœ‣v
   it: Corri anche se piove?
   pron.it: … plœ‣v
+  en: You're running, even though it's raining?
+  pron.en: … plœ‣v
 - Bien qu'il pleuve. Je me suis entraîné six mois, tous les matins.
   es: Aunque llueva. Me he entrenado seis meses, todas las mañanas.
   pron.es: … aⁿtrè*ne* sis … ma*tèⁿ*
   it: Anche se piove. Mi sono allenato per sei mesi, ogni mattina.
   pron.it: … aⁿtrè*ne* sis … ma*tèⁿ*
+  en: Even though it's raining. I've trained every morning for six months.
+  pron.en: … aⁿtreh*nay* seess … ma*tehⁿ*
 - Tu es fou, tu sais, avec ce vent, cette pluie et ce froid.
   es: Estás loco, ¿sabes?, con este viento, esta lluvia y este frío.
   pron.es: … è fu … vaⁿ … plüi … frua
   it: Sei matto, lo sai, con questo vento, questa pioggia e questo freddo.
   pron.it: … è fu … vaⁿ … plüi … frua
+  en: You're mad, you know, with this wind, this rain and this cold.
+  pron.en: … eh foo … vaⁿ … plüee … frwa
 - Je sais, mais j'aime courir quand il pleut dehors.
   es: Lo sé, pero me gusta correr cuando llueve afuera.
   pron.es: … žèm ku*ri‣r* … plø dë*O‣r*
   it: Lo so, ma mi piace correre quando piove fuori.
   pron.it: … žèm ku*ri‣r* … plø dë*O‣r*
+  en: I know, but I like running when it rains outside.
+  pron.en: … žehm koo*ree‣r* … plø dë*O‣r*
 - Avant que tu partes, mange quelque chose, il y a du pain.
   es: Antes de que salgas, come algo, hay pan.
   pron.es: … part maⁿž kèlkë … a … pèⁿ
   it: Prima che tu parta, mangia qualcosa, c'è del pane.
   pron.it: … part maⁿž kèlkë … a … pèⁿ
+  en: Before you go, eat something, there's some bread.
+  pron.en: … part maⁿž kehlkë … a … pehⁿ
 - J'ai mangé. J'espère que je finirai, malgré la fatigue.
   es: He comido. Espero acabar, a pesar del cansancio.
   pron.es: … maⁿ*že* žès*pè‣r* … fini*re* mal*gre* … fa*tig*
   it: Ho mangiato. Spero di finire, nonostante la stanchezza.
   pron.it: … maⁿ*že* žès*pè‣r* … fini*re* mal*gre* … fa*tig*
+  en: I've eaten. I hope I'll finish, despite the tiredness.
+  pron.en: … maⁿ*žay* žehs*peh‣r* … feenee*ray* mal*gray* … fa*teeg*
 - Tu finiras, à condition que tu ne partes pas trop vite.
   es: Acabarás, siempre que (a condición de que) no salgas demasiado deprisa.
   pron.es: … fini*ra* … koⁿdi*syoⁿ* …
   it: Finirai, a condizione che tu non parta troppo in fretta.
   pron.it: … fini*ra* … koⁿdi*ssyoⁿ* …
+  en: You'll finish, on condition that you don't go too fast.
+  pron.en: … feenee*ra* … koⁿdee*ssyoⁿ* …
 - Je partirai lentement, sans me presser, et ensuite je boirai de l'eau.
   es: Saldré despacio, sin darme prisa, y luego beberé agua.
   pron.es: … parti*re* laⁿt*maⁿ* … prè*se* … aⁿ*süit* … bua*re* … lo
   it: Partirò piano, senza fretta, e poi berrò un po' d'acqua.
   pron.it: … parti*re* laⁿt*maⁿ* … prè*sse* … aⁿ*süit* … bua*re* … lo
+  en: I'll go slowly, without rushing, and then I'll drink some water.
+  pron.en: … partee*ray* laⁿt*maⁿ* … preh*ssay* … aⁿ*ssüeet* … bwa*ray* … loh
 - Et après que tu auras fini ?
   es: ¿Y después de que hayas terminado (habrás terminado)?
   pron.es: … a*prè* … o*ra* fi*ni*
   it: E dopo che avrai finito?
   pron.it: … a*prè* … o*ra* fi*ni*
+  en: And after you've finished?
+  pron.en: … a*preh* … oh*ra* fee*nee*
 - Je t'enverrai un message dès que j'aurai repris mon souffle, promis.
   es: Te mandaré un mensaje en cuanto recupere el aliento, lo prometo.
   pron.es: … taⁿvè*re* … mè*sa‣ž* dè … žo*re* rë*pri* … sufl(ë) …
   it: Ti manderò un messaggio appena avrò ripreso fiato, promesso.
   pron.it: … taⁿvè*re* … mè*ssa‣ž* dè … žo*re* rë*pri* … sufl(ë) …
+  en: I'll send you a message as soon as I've got my breath back, I promise.
+  pron.en: … taⁿveh*ray* … meh*ssa‣ž* deh … žoh*ray* rë*pree* … soofl(ë) …
 - Je dormirai deux jours, sans rien faire, et je ne répondrai à personne.
   es: Dormiré dos días, sin hacer nada, y no le responderé a nadie.
   pron.es: … dOrmi*re* … repoⁿ*dre* …
   it: Dormirò due giorni, senza fare niente, e non risponderò a nessuno.
   pron.it: … dOrmi*re* … repoⁿ*dre* …
+  en: I'll sleep for two days, doing nothing, and I won't answer anybody.
+  pron.en: … dOrmee*ray* … raypoⁿ*dray* …
 - Et si tu ne finis pas ?
   es: ¿Y si no terminas?
   pron.es: … fi*ni* …
   it: E se non finisci?
   pron.it: … fi*ni* …
+  en: And if you don't finish?
+  pron.en: … fee*nee* …
 - Je ferai comme si j'avais fini, avec un grand sourire.
   es: Haré como si hubiera terminado, con una gran sonrisa.
   pron.es: … kOm … su*ri‣r*
   it: Farò come se avessi finito, con un gran sorriso.
   pron.it: … kOm … su*ri‣r*
+  en: I'll act as if I'd finished, with a big smile.
+  pron.en: … kOm … soo*ree‣r*
 - Tu tricherais, alors ? Sans que personne le voie ?
   es: ¿Harías trampa, entonces? ¿Sin que nadie lo vea?
   pron.es: … trish*rè* … vua
   it: Allora bareresti? Senza che nessuno lo veda?
   pron.it: … trisc'*rè* … vua
+  en: You'd cheat, then? Without anybody seeing it?
+  pron.en: … treesh*reh* … vwa
 - Personne ne regarde la fin. Tout le monde regarde le début.
   es: Nadie mira el final. Todo el mundo mira el principio.
   pron.es: … de*bü*
   it: Nessuno guarda la fine. Tutti guardano l'inizio.
   pron.it: … de*bü*
+  en: Nobody watches the end. Everyone watches the beginning.
+  pron.en: … day*bü*
 
 sounds.es:
 1. Marathon se dice mara*toⁿ*: la th no se pronuncia como en inglés, es una t, y la -on final es una o nasal, oⁿ, sin n.
 
 sounds.it:
 1. Marathon si dice mara*toⁿ*: la th si legge semplicemente t, e la -on finale è una o nasale, oⁿ, senza n.
+
+sounds.en:
+1. Marathon is said mara*toⁿ*: the th of English marathon is a plain t in French, and the final -on is a nasal vowel, oⁿ, with no n, as in bon.
 
 notes.es:
 1. Bien qu'il pleuve: bien que va con subjuntivo, como «aunque» con subjuntivo en español (aunque llueva). Pleuve es el subjuntivo de pleuvoir, el verbo de la lluvia, que se usa solo con il: il pleut, «llueve».
@@ -115,36 +150,56 @@ notes.it:
 7. Sans que personne le voie: sans que vuole il congiuntivo, come «senza che» in italiano: «senza che nessuno lo veda». Le è «lo» e va davanti al verbo voie, di voir.
 8. Personne ne regarde la fin: personne, «nessuno», come soggetto va davanti a ne e al verbo; in italiano basta «nessuno guarda», senza «non». Tout le monde, «tutti» (lezione 64), in francese vuole il verbo al singolare, tout le monde regarde; in italiano «tutti» è plurale: guardano.
 
+notes.en:
+1. Bien qu'il pleuve: bien que takes the subjunctive, and pleuve is the subjunctive of pleuvoir, a verb used only with il (il pleut, "it's raining"). English "even though" takes an ordinary verb: "even though it's raining".
+2. Avant que tu partes: avant que takes the subjunctive: "before you go". With the same subject French uses avant de with the infinitive, as in avant de partir, "before leaving"; English says "before leaving" too.
+3. J'espère que je finirai: espérer que takes the indicative, here the futur simple, "I hope I'll finish". English also puts "will" after "hope" in this sentence, so the future is the same.
+4. À condition que: "on condition that" takes the subjunctive, here partes (from partir). English shows no change in the verb ("on condition that you don't go too fast"), so the French form has to be learnt.
+5. Après que tu auras fini: après que takes the indicative, here the futur antérieur (auras fini, "you will have finished"). English often uses the present perfect after "after": "after you've finished".
+6. Je ferai comme si j'avais fini: comme si takes the imparfait or the plus-que-parfait, never the future or the conditional, as with si. English "as if I'd finished" uses the past perfect, "had finished".
+7. Sans que personne le voie: sans que takes the subjunctive, and English uses the -ing form after "without": "without anybody seeing it". Le is "it" (the cheating), placed before the verb voie, from voir.
+8. Personne ne regarde la fin: personne, "nobody", is the subject and goes before ne and the verb; English needs no "not": "Nobody watches the end." Tout le monde (lesson 30) takes a singular verb, as "everyone" does in English: everyone watches.
+
 ex1:
 - Tu dormiras demain ?
   es: ¿Dormirás mañana?
   it: Dormirai domani?
+  en: Will you sleep tomorrow?
 - Il faut que tu partes.
   es: Tienes que irte.
   it: Bisogna che tu parta.
+  en: You have to go.
 - Bien qu'il pleuve, je cours.
   es: Aunque llueva, corro.
   it: Anche se piove, corro.
+  en: Even though it's raining, I'm running.
 - J'espère que tu finiras demain.
   es: Espero que acabes mañana.
   it: Spero che tu finisca domani.
+  en: I hope you'll finish tomorrow.
 - Je ferai comme si je ne savais rien.
   es: Haré como si no supiera nada.
   it: Farò come se non sapessi niente.
+  en: I'll act as if I didn't know anything.
 
 ex2:
 - Avant que je [parte], mange quelque chose.
   es: Antes de que me vaya, come algo.
   it: Prima che io parta, mangia qualcosa.
+  en: Before I go, eat something.
 - Je viendrai, à [condition] que tu ne partes pas.
   es: Vendré, siempre que no te vayas.
   it: Verrò, a condizione che tu non parta.
+  en: I'll come, on condition that you don't go.
 - Et après que tu [auras] mangé ?
   es: ¿Y después de que hayas comido?
   it: E dopo che avrai mangiato?
+  en: And after you've eaten? (to a friend)
 - Tu feras comme [si] tu avais fini.
   es: Harás como si hubieras terminado.
   it: Farai come se avessi finito.
+  en: You'll act as if you'd finished.
 - Sans que personne [parte] ?
   es: ¿Sin que nadie se vaya?
   it: Senza che nessuno parta?
+  en: Without anyone going?
