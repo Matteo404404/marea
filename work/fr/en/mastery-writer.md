@@ -211,3 +211,11 @@ appendix-perfectionnement.en.txt): one path, as Assimil's courses follow one ano
   historical colour, fine distinctions between near-synonyms).
 - The first lessons bridge from the end of Perfectionnement (C1); the tasks and rubrics then
   rise towards C2.
+
+## Rules added after week 1 (lessons 3–7, 2026-12-06)
+
+- Translate the French word and add nothing: plutôt is "instead" (we eat a brioche instead), coupez is "cut" (no "go ahead and"), the sentence that has no "in it" or "so" gets none; depuis with the present in a subjunctive clause is still "have remained for three days". Never "the queen" for a role the French gives no article (je suis reine: "I'm queen").
+- One English word per French word, and two French words never share one: mot d'excuse is "excuse note" everywhere, rapporter "bring back" and rendre "return", justifier "justify" (not "explain"), la loge "the porter's lodge". Il faudrait que nous écrivions is "we would have to write", not "we should".
+- Do not copy a Spanish remark into English: "hall is not a hotel lobby", "carnet is not a card", "du in jouer du piano is a partitive" (it is de + le; cite Foundation, lesson 47, note 7), "English has no name for X" without checking (ancienne is "longest-standing", not "oldest" or "ancient"). Say what the French means and stop.
+- A revision table's Meaning column holds the English translation of the row ("Are you coming?", "Yours faithfully", "may ... , a wish"), never a grammar remark; put the remark in one true sentence under the table, saying where English differs. A table with no meaning column gets that sentence too.
+- A note must agree with the revision table and the task that use the same line (Nadia's refusal in lesson 3 hides that she dislikes the galette), and a note on a line cites every sentence that holds the form (tu n'en reprends pas and je n'en reprendrai pas: 12 and 13). A depuis or cela fait ... que with the present or the imparfait gets its English tense ("have been living", "had been") in the note of its sentence.
