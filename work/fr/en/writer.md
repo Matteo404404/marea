@@ -419,3 +419,10 @@ These were added to the Italian briefs after their weekly reviews; they hold for
 - A note never claims a French form comes from the ils stem when it does not (fass-, veuill- are irregular), and never says what English "just", "after" or "addition" cannot do without checking ("English often uses the present perfect after after").
 - A Spanish-centred lesson (false friends, words passed into Spanish) gets an English note on what the English reader sees: say only what is true of English (constipé and embarrassé are the same words), and cite no etymology you cannot check.
 - A dialogue line whose French is in Spanish still needs its en: line (098, Burgos); run --check before finishing.
+
+## Rules added after week 15
+
+- Translate the French verb, not what the situation suggests: parlent is "talk" (not "broadcast"); a set phrase gets a natural English equivalent, never a word-by-word calque (Bonne continuation is "All the best for what comes next", not "Good luck with carrying on"), the same in the dialogue and in ex2.
+- A note names only words of its own lesson (no commissaire in a note on Maigret) and never claims what English "information" or another English word cannot do; say what the French word means here and stop.
+- A false friend (ancienne / ancient) is stated as what each word means ("earlier" against "very old"), never as "a different word in English".
+- Quote the dialogue form in a grammar note (le français ne s'arrête pas, not the exercise sentence), and cite a pronoun by the lesson where it first appears in a dialogue (en: 59).
