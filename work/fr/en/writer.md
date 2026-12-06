@@ -332,3 +332,11 @@ These were added to the Italian briefs after their weekly reviews; they hold for
 - Two French words never share one English word in a lesson (content = pleased, heureux = happy); an English sentence must read naturally ("The bus goes past, next to the school", "Are you having a coffee?"), not word by word.
 - A note comments only on words of its own lesson: no faire les courses in a note on aux Puces. Never write an English contrast you cannot check ("You're going when?"); say that English keeps the question word first.
 - Give the American word once in brackets when a British one is used (cinema, mobile); say what is written and what is said about a silent letter (the d of attend is written, not said).
+
+## Rules added after week 4
+
+- A sound note names what is said as well as what is silent: the -es of chaussures is silent but its r is said (shoh*ssü‣r*); never "the final s is not said" for a word that ends in r.
+- Cite the lesson of the exact form quoted (prends is lesson 8, prenez lesson 16; je ne peux pas is lesson 18, not 27), and never say a form "is as in lesson N" without checking it in first_seen.py.
+- A note never promises ("we will come back to it") and never adds a fact that is not in the lesson (a letter is une lettre, la livre is a pound): comment on the lesson's own words.
+- Translate the tense the French uses (on arrive fatigués is "we arrive tired", not "we'd arrive"), and use a plain British phrase for the weather ("The weather's nice", not "It's nice out").
+- When a dialogue verb is a false friend from the table (rester, attendre), write a note for it; a sound point must be a real English difficulty (toujours: the final r), not a spelling remark such as a double letter.

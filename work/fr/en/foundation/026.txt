@@ -6,9 +6,11 @@ bases: es it en
 numeral: Vingt-sixième leçon
 numeral.pron.es: vèⁿtsi*zyèm* lë*soⁿ*
 numeral.pron.it: vèⁿtsi*zyèm* lë*ssoⁿ*
+numeral.pron.en: vehⁿtsee*zyehm* lë*ssoⁿ*
 title: L'homme qui parle trop
 title.es: El hombre que habla demasiado
 title.it: L'uomo che parla troppo
+title.en: The man who talks too much
 
 voices: f m f m f m f m f m f m f m
 dialogue:
@@ -17,71 +19,99 @@ dialogue:
   pron.es: vuz‿a*le* a bOr*do*?
   it: Va a Bordeaux?
   pron.it: vuz‿a*le* a bOr*do*?
+  en: Are you going to Bordeaux?
+  pron.en: vooz‿a*lay* a bOr*doh*?
 - Oui.
   es: Sí.
   pron.es: ui.
   it: Sì.
   pron.it: ui.
+  en: Yes.
+  pron.en: wee.
 - Moi aussi. C'est la ville que je préfère. Vous connaissez ?
   es: Yo también. Es la ciudad que prefiero. ¿La conoce? (¿usted conoce?)
   pron.es: mua o*si*. sè la vil kë žë pre*fè‣r*. vu kOnè*se*?
   it: Anch'io. È la città che preferisco. La conosce? (Lei conosce?)
   pron.it: mua o*ssi*. sè la vil kë žë pre*fè‣r*. vu kOnè*sse*?
+  en: Me too. It's the city I prefer. Do you know it?
+  pron.en: mwa oh*ssee*. seh la veel kë žë pray*feh‣r*. voo kOneh*ssay*?
 - Un peu. Je connais le centre.
   es: Un poco. Conozco el centro.
   pron.es: œⁿ pø. žë kO*nè* lë saⁿtr(ë).
   it: Un po'. Conosco il centro.
   pron.it: œⁿ pø. žë kO*nè* lë saⁿtr(ë).
+  en: A little. I know the centre.
+  pron.en: œⁿ pø. žë kO*neh* lë saⁿtr(ë).
 - Le vin qu'on boit là-bas, les gens qui sont gentils... La ville est très belle, non ?
   es: El vino que se bebe allí, la gente que es amable... (qu'on: que se). ¿La ciudad es muy bonita, verdad? (¿no?)
   pron.es: lë vèⁿ koⁿ bua la*ba*, le žaⁿ ki soⁿ žaⁿ*ti*... la vil è trè bèl, noⁿ?
   it: Il vino che si beve laggiù, la gente che è gentile... La città è molto bella, vero? (no?)
   pron.it: lë vèⁿ koⁿ bua la*ba*, le žaⁿ ki soⁿ žaⁿ*ti*... la vil è trè bèl, noⁿ?
+  en: The wine people drink over there, the people who are nice... The city is very beautiful, isn't it?
+  pron.en: lë vehⁿ koⁿ bwa la*ba*, lay žaⁿ kee soⁿ žaⁿ*tee*... la veel eh treh behl, noⁿ?
 - Oui, on s'y sent bien.
   es: Sí, uno se siente bien allí.
   pron.es: ui, oⁿ si saⁿ byèⁿ.
   it: Sì, ci si sta bene.
   pron.it: ui, oⁿ si saⁿ byèⁿ.
+  en: Yes, you feel good there.
+  pron.en: wee, oⁿ see saⁿ byehⁿ.
 - Et les restaurants, ils sont bons ?
   es: ¿Y los restaurantes, son buenos? (y los restaurantes, ¿ellos son buenos?)
   pron.es: e le rèsto*raⁿ*, il soⁿ boⁿ?
   it: E i ristoranti, sono buoni? (e i ristoranti, loro sono buoni?)
   pron.it: e le rèsto*raⁿ*, il soⁿ boⁿ?
+  en: And the restaurants, are they good?
+  pron.en: ay lay rehstoh*raⁿ*, eel soⁿ boⁿ?
 - Très bons, oui. Et les gâteaux aussi.
   es: Muy buenos, sí. Y los pasteles también.
   pron.es: trè boⁿ, ui. e le ga*to* o*si*.
   it: Molto buoni, sì. E anche i dolci.
   pron.it: trè boⁿ, ui. e le ga*to* o*ssi*.
+  en: Very good, yes. And the cakes too.
+  pron.en: treh boⁿ, wee. ay lay ga*toh* oh*ssee*.
 - Et vous, qu'est-ce que vous faites à Bordeaux ?
   es: ¿Y usted, qué hace en Burdeos? (y usted, ¿qué es lo que hace en Burdeos?)
   pron.es: e vu, kès kë vu fèt a bOr*do*?
   it: E Lei, che cosa fa a Bordeaux? (e Lei, che cos'è che fa a Bordeaux?)
   pron.it: e vu, kès kë vu fèt a bOr*do*?
+  en: And you, what do you do in Bordeaux?
+  pron.en: ay voo, kehss kë voo feht a bOr*doh*?
 - J'habite à Bordeaux depuis dix ans.
   es: Vivo en Burdeos desde hace diez años. (vivo en Burdeos desde diez años)
   pron.es: ža*bit* a bOr*do* dë*püi* diz‿aⁿ.
   it: Abito a Bordeaux da dieci anni.
   pron.it: ža*bit* a bOr*do* dë*püi* diz‿aⁿ.
+  en: I've lived in Bordeaux for ten years.
+  pron.en: ža*beet* a bOr*doh* dë*püee* deez‿aⁿ.
 - Dix ans ! Alors vous connaissez bien la ville.
   es: ¡Diez años! Entonces conoce bien la ciudad.
   pron.es: diz‿aⁿ! a*lO‣r* vu kOnè*se* byèⁿ la vil.
   it: Dieci anni! Allora conosce bene la città.
   pron.it: diz‿aⁿ! a*lO‣r* vu kOnè*sse* byèⁿ la vil.
+  en: Ten years! So you know the city well.
+  pron.en: deez‿aⁿ! a*lO‣r* voo kOneh*ssay* byehⁿ la veel.
 - Oui, je dis « un peu » par politesse.
   es: Sí, digo «un poco» por cortesía.
   pron.es: ui, žë di œⁿ pø pa‣r poli*tès*.
   it: Sì, dico «un po'» per cortesia.
   pron.it: ui, žë di œⁿ pø pa‣r poli*tès*.
+  en: Yes, I say "a little" to be polite.
+  pron.en: wee, žë dee œⁿ pø pa‣r pohlee*tehss*.
 - Ah ! Et vous aimez ?
   es: ¡Ah! ¿Y le gusta? (¿y usted ama?)
   pron.es: a! e vuz‿è*me*?
   it: Ah! E Le piace? (e Lei ama?)
   pron.it: a! e vuz‿è*me*?
+  en: Ah! And do you like it?
+  pron.en: a! ay vooz‿eh*may*?
 - J'aime beaucoup. Surtout le silence.
   es: Me gusta mucho (amo mucho). Sobre todo, el silencio.
   pron.es: žèm bo*ku*. sür*tu* lë si*laⁿs*.
   it: Mi piace molto (amo molto). Soprattutto il silenzio.
   pron.it: žèm bo*ku*. sür*tu* lë si*laⁿs*.
+  en: I like it a lot. Especially the silence.
+  pron.en: žehm boh*koo*. sür*too* lë see*laⁿss*.
 
 sounds.es:
 1. Gentil se dice žaⁿ*ti*: la g delante de e suena ž, como la j de bonjour (lección 1), y la nasal aⁿ suena con la nariz, sin n.
@@ -90,6 +120,10 @@ sounds.es:
 sounds.it:
 1. Gentil si dice žaⁿ*ti*: la g davanti a e si legge ž, come la j di bonjour (lezione 1), mai come la g di «giorno»; la nasale aⁿ si fa con il naso, senza la n.
 2. Boit si dice bua: la oi si legge ua, come in «quando», e la t finale non si sente.
+
+sounds.en:
+1. Gentil is žaⁿ*tee*: the g before e is the ž of pleasure, not the j of jam, and the nasal aⁿ comes out through the nose, with no n.
+2. Boit is bwa: the oi is wa, the w of we before the French a, and the final t is not said.
 
 notes.es:
 1. Vous allez à Bordeaux ?: «¿va usted a Burdeos?». Aller es «ir», y vous allez es la forma de usted; la tabla de aller está en la lección 21. Los nombres de ciudad llevan à sin artículo: à Bordeaux.
@@ -111,42 +145,65 @@ notes.it:
 7. J'habite à Bordeaux: «abito a Bordeaux». Habiter è «abitare», nel senso di risiedere, come nella lezione 5.
 8. Surtout le silence: «soprattutto il silenzio». Surtout è «soprattutto», in una parola. Il titolo è L'homme qui parle trop, «l'uomo che parla troppo»: trop è «troppo», e qui il relativo è qui soggetto, come nella nota 5.
 
+notes.en:
+1. Vous allez à Bordeaux ?: "Are you going to Bordeaux?" Aller is "to go"; vous allez is the vous form, "you go", and the full table of aller is in the lesson 21 revision.
+2. Moi aussi: "Me too." Aussi is "too", in the same place as in English. Vous connaissez ?: "Do you know it?" French does not say "it" here, but English must. Connaître is "to know" a person or a place; savoir is "to know" a fact.
+3. La ville que je préfère: "the city I prefer". Que is the object: the city is what I prefer. English can drop "that" here, but French never drops que. Préférer is "to prefer": je préfère, nous préférons.
+4. Le vin qu'on boit là-bas: "the wine people drink over there". Qu'on is que + on, and on boit is the he, she, it form, as in on mange (lesson 11). Boire is "to drink": je bois, nous buvons. Là-bas is "over there".
+5. Les gens qui sont gentils: "the people who are nice". Qui is the relative when it is the subject of the verb that follows, as in qui sont; que is the relative when it is the object, as in que je préfère. English uses "who" or "that" here, and can drop "that" before an object: "the city I prefer". Les gens is "people", plural in French and in English: les gens sont, "people are". Gentil is "kind" or "nice", not "gentle" (doux).
+6. Qu'est-ce que vous faites à Bordeaux ?: "What do you do in Bordeaux?" Faites is the vous form of faire (lesson 25), and à Bordeaux has no article. Qu'est-ce que opens a question with "what", and the subject follows it: qu'est-ce que vous faites. Here à is "in": French says à with a town and no article, and en or au with a country (en France, au Canada), where English says "in" for all of them.
+7. J'habite à Bordeaux: "I live in Bordeaux." Habiter is "to live", in the sense of "to reside", as in lesson 5. With depuis, English uses the present perfect: j'habite à Bordeaux depuis dix ans is "I've lived in Bordeaux for ten years".
+8. Surtout le silence: "Especially the silence." Surtout is "especially" or "above all". The title, L'homme qui parle trop, is "The man who talks too much": trop is "too much", and qui is the subject relative, as in note 5.
+
 ex1:
 - Tu habites ici depuis dix ans ?
   es: ¿Vives aquí desde hace diez años?
   it: Abiti qui da dieci anni?
+  en: Have you lived here for ten years?
 - Le restaurant que je préfère est là-bas.
   es: El restaurante que prefiero está allí.
   it: Il ristorante che preferisco è laggiù.
+  en: The restaurant I prefer is over there.
 - Les gens de la ville sont très gentils.
   es: La gente de la ciudad es muy amable.
   it: La gente della città è molto gentile.
+  en: The people of the city are very nice.
 - Le vin est très bon ici.
   es: El vino es muy bueno aquí.
   it: Il vino è molto buono qui.
+  en: The wine is very good here.
 - J'aime beaucoup la ville.
   es: Me gusta mucho la ciudad.
   it: Mi piace molto la città.
+  en: I like the city a lot.
 
 ex2:
 - Tu [vas] à Bordeaux ?
   es: ¿Vas a Burdeos?
   it: Vai a Bordeaux?
+  en: Are you going to Bordeaux? (to a friend)
 - Le restaurant que je [préfère] est ici.
   es: El restaurante que prefiero está aquí.
   it: Il ristorante che preferisco è qui.
+  en: The restaurant I prefer is here.
 - Le vin qu'on [boit] ici est très bon.
   es: El vino que se bebe aquí es muy bueno.
   it: Il vino che si beve qui è molto buono.
+  en: The wine people drink here is very good.
 - Les restaurants [qui] sont là-bas sont bons.
   es: Los restaurantes que están allí son buenos.
   it: I ristoranti che sono laggiù sono buoni.
+  en: The restaurants that are over there are good.
 - J'[habite] à Bordeaux.
   es: Vivo en Burdeos.
   it: Abito a Bordeaux.
+  en: I live in Bordeaux.
 
 culture.es:
 Burdeos está a orillas del Garona, y en la Place de la Bourse, frente al río, una lámina de agua poco profunda refleja los edificios de piedra de la plaza. Alrededor de la ciudad hay viñedos, de donde viene el vino que lleva su nombre.
 
 culture.it:
 Bordeaux sorge sulle rive della Garonna. In place de la Bourse, di fronte al fiume, una lama d'acqua poco profonda riflette gli edifici di pietra della piazza. Intorno alla città ci sono vigneti, da cui viene il vino che porta il suo nome.
+
+culture.en:
+Bordeaux stands on the banks of the Garonne. In the Place de la Bourse, facing the river, a shallow sheet of water reflects the stone buildings of the square. Around the city there are vineyards, which produce the wine that bears its name.

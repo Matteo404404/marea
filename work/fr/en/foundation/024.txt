@@ -6,9 +6,11 @@ bases: es it en
 numeral: Vingt-quatrième leçon
 numeral.pron.es: vèⁿtkatri*èm* lë*soⁿ*
 numeral.pron.it: vèⁿtkatri*èm* lë*ssoⁿ*
+numeral.pron.en: vehⁿtkatree*ehm* lë*ssoⁿ*
 title: On y va ?
 title.es: ¿Vamos?
 title.it: Andiamo?
+title.en: Shall we go?
 
 voices: f m f m f m f m f m f m f
 dialogue:
@@ -17,66 +19,92 @@ dialogue:
   pron.es: oⁿ vi*zit* lë lu‣vr(ë), di*maⁿsh*?
   it: Visitiamo il Louvre domenica?
   pron.it: oⁿ vi*zit* lë lu‣vr(ë), di*maⁿsc'*?
+  en: Shall we visit the Louvre on Sunday?
+  pron.en: oⁿ vee*zeet* lë loo‣vr(ë), dee*maⁿsh*?
 - Pourquoi pas ? On y va à pied ? Il fait beau.
   es: ¿Por qué no? ¿Vamos a pie (¿se va allí a pie?)? Hace buen tiempo.
   pron.es: pur*kua* pa? oⁿ‿i va a pye? il fè bo.
   it: Perché no? Ci andiamo a piedi? Fa bel tempo.
   pron.it: pur*kua* pa? oⁿ‿i va a pye? il fè bo.
+  en: Why not? Shall we walk there (we go there on foot)? The weather's nice.
+  pron.en: poor*kwa* pa? oⁿ‿ee va a pyay? eel feh boh.
 - Non, on prend le métro. À pied, c'est loin. On arrive fatigués.
   es: No, cogemos el metro. A pie está lejos. Llegamos cansados.
   pron.es: noⁿ, oⁿ praⁿ lë me*tro*. a pye, sè luèⁿ. oⁿ‿a*ri‣v* fati*gue*.
   it: No, prendiamo la metropolitana. A piedi è lontano. Arriviamo stanchi.
   pron.it: noⁿ, oⁿ praⁿ lë me*tro*. a pye, sè luèⁿ. oⁿ‿a*ri‣v* fati*ghe*.
+  en: No, we'll take the metro. On foot it's a long way. We arrive tired.
+  pron.en: noⁿ, oⁿ praⁿ lë may*troh*. a pyay, seh lwehⁿ. oⁿ‿a*ree‣v* fatee*gay*.
 - Il y a beaucoup de monde, le dimanche.
   es: Hay mucha gente los domingos (hay mucho de mundo).
   pron.es: il ya bo*ku* dë moⁿd, lë di*maⁿsh*.
   it: La domenica c'è molta gente (c'è molto mondo).
   pron.it: il ya bo*ku* dë moⁿd, lë di*maⁿsc'*.
+  en: There are a lot of people on Sundays.
+  pron.en: eel ya boh*koo* dë moⁿd, lë dee*maⁿsh*.
 - Et le matin ? C'est mieux ?
   es: ¿Y por la mañana? ¿Es mejor?
   pron.es: e lë ma*tèⁿ*? sè myø?
   it: E la mattina? È meglio?
   pron.it: e lë ma*tèⁿ*? sè myø?
+  en: And in the morning? Is it better?
+  pron.en: ay lë ma*tehⁿ*? seh myø?
 - Le matin, il n'y a pas beaucoup de monde.
   es: Por la mañana no hay mucha gente.
   pron.es: lë ma*tèⁿ*, il ni a pa bo*ku* dë moⁿd.
   it: La mattina non c'è molta gente.
   pron.it: lë ma*tèⁿ*, il ni a pa bo*ku* dë moⁿd.
+  en: In the morning there aren't a lot of people.
+  pron.en: lë ma*tehⁿ*, eel nee a pa boh*koo* dë moⁿd.
 - On y va tôt, alors.
   es: Entonces vamos temprano (se va allí temprano).
   pron.es: oⁿ‿i va to, a*lO‣r*.
   it: Allora ci andiamo presto.
   pron.it: oⁿ‿i va to, a*lO‣r*.
+  en: So we'll go early, then.
+  pron.en: oⁿ‿ee va toh, a*lO‣r*.
 - À neuf heures ? Moi, le dimanche, je dors !
   es: ¿A las nueve? ¡Yo los domingos duermo!
   pron.es: a nœv‿œ‣r? mua, lë di*maⁿsh*, žë dO‣r!
   it: Alle nove? Io la domenica dormo!
   pron.it: a nœv‿œ‣r? mua, lë di*maⁿsc'*, žë dO‣r!
+  en: At nine? I sleep on Sundays!
+  pron.en: a nœv‿œ‣r? mwa, lë dee*maⁿsh*, žë dO‣r!
 - Et tu dors toujours le dimanche ?
   es: ¿Y duermes siempre los domingos?
   pron.es: e tü dO‣r tu*žu‣r* lë di*maⁿsh*?
   it: E dormi sempre la domenica?
   pron.it: e tü dO‣r tu*žu‣r* lë di*maⁿsc'*?
+  en: And do you always sleep on Sundays?
+  pron.en: ay tü dO‣r too*žoo‣r* lë dee*maⁿsh*?
 - Oui, toujours !
   es: ¡Sí, siempre!
   pron.es: ui, tu*žu‣r*!
   it: Sì, sempre!
   pron.it: ui, tu*žu‣r*!
+  en: Yes, always!
+  pron.en: wee, too*žoo‣r*!
 - Et le samedi, tu dors aussi ?
   es: ¿Y los sábados también duermes?
   pron.es: e lë sam*di*, tü dO‣r o*si*?
   it: E il sabato dormi anche tu?
   pron.it: e lë sam*di*, tü dO‣r o*ssi*?
+  en: And on Saturdays, do you sleep too?
+  pron.en: ay lë sam*dee*, tü dO‣r oh*ssee*?
 - Non, le samedi, je travaille, et je rentre tard.
   es: No, los sábados trabajo, y vuelvo tarde.
   pron.es: noⁿ, lë sam*di*, žë tra*vay*, e žë raⁿtr(ë) ta‣r.
   it: No, il sabato lavoro, e torno tardi.
   pron.it: noⁿ, lë sam*di*, žë tra*vay*, e žë raⁿtr(ë) ta‣r.
+  en: No, on Saturdays I work, and I get home late.
+  pron.en: noⁿ, lë sam*dee*, žë tra*vaï*, ay žë raⁿtr(ë) ta‣r.
 - Bon. On y va l'après-midi, alors.
   es: Bueno. Entonces vamos por la tarde.
   pron.es: boⁿ. oⁿ‿i va laprèmi*di*, a*lO‣r*.
   it: Va bene. Allora ci andiamo di pomeriggio.
   pron.it: boⁿ. oⁿ‿i va laprèmi*di*, a*lO‣r*.
+  en: Good. So we'll go in the afternoon, then.
+  pron.en: boⁿ. oⁿ‿ee va laprehmee*dee*, a*lO‣r*.
 
 sounds.es:
 1. On y va se dice oⁿ‿i va: la n de on se une a la y, como una liaison.
@@ -87,6 +115,11 @@ sounds.it:
 1. On y va si dice oⁿ‿i va: la o è nasale, ma qui la n di on si sente e si lega alla y, che si dice i (la liaison, con il segno ‿).
 2. Après-midi si dice aprèmi*di*: la è di après è aperta, la -s non si sente, e le due parti si dicono di seguito, senza pausa, come un'unica parola.
 3. Tôt si dice to: la t finale non si sente, e la ô è la o chiusa di «nome».
+
+sounds.en:
+1. On y va is oⁿ‿ee va: the n of on is heard and runs on into the y, a little like the n of "an apple"; the y is said ee.
+2. Après-midi is aprehmee*dee*: the è of après is open, as the eh of bed; the s of après is not said, and the two halves are said one after the other, with no pause, as one word.
+3. Tôt is toh: the final t is not said, and the ô is the oh of go, held still with the lips round, with no slide towards oo.
 
 notes.es:
 1. On visite le Louvre, dimanche ?: «¿visitamos el Louvre el domingo?». On es «nosotros» en la conversación, pero el verbo va en la forma de il: on visite, como on va en la lección 18. Visiter es «visitar» un lugar; con personas se dice rendre visite à.
@@ -106,42 +139,64 @@ notes.it:
 6. Moi, le dimanche, je dors !: «io, la domenica, dormo!». Dormir è «dormire»: je dors, tu dors, il dort. Moi in testa mette in rilievo la persona, come in «Moi, c'est Pablo» (lezione 2).
 7. L'après-midi: «il pomeriggio», il tempo dopo pranzo. In italiano si dice «di pomeriggio» o «nel pomeriggio»; in francese non c'è preposizione: je dors l'après-midi, «dormo di pomeriggio».
 
+notes.en:
+1. On visite le Louvre, dimanche ?: "Shall we visit the Louvre on Sunday?" On is the everyday "we" (see on va in lesson 18), and the verb takes the he, she, it form: on visite. Visiter is "to visit" a place; with a person, French says rendre visite à, "to pay a visit to".
+2. On y va à pied ?: "Shall we walk there?" Y is a pronoun for a place, "there", which English can leave out or say, as here; its full use comes later. À pied is "on foot", or "walking".
+3. On prend le métro: "We take the metro." Prendre is "to take", as in je la prends (lesson 8). Le métro is the Paris underground (American: the subway).
+4. Il y a beaucoup de monde, le dimanche: "There are a lot of people on Sundays." Il y a is "there is" or "there are" (lesson 8), and beaucoup de is "a lot of" with a noun (lesson 3). Monde means "world", but with beaucoup de it means "people", a crowd. Le dimanche, with the article, is "on Sundays", every Sunday; without it, dimanche is "on Sunday", the coming one, as in the first line.
+5. On y va tôt, alors: "So we'll go early, then." Tôt is "early". Alors is "so" or "then": it can open a sentence (alors, je joue avec toi ?, lesson 23) or close it, as here.
+6. Moi, le dimanche, je dors !: "I sleep on Sundays!" Dormir is "to sleep": je dors, tu dors, il dort. Moi at the front puts the person in focus, as in lesson 2 (moi, c'est Pablo).
+7. L'après-midi: "in the afternoon". French has no preposition before it: on y va l'après-midi is "we're going in the afternoon", and je dors l'après-midi is "I sleep in the afternoon". English needs "in", French does not.
+
 ex1:
 - On prend le bus, madame ?
   es: ¿Cogemos el autobús, señora?
   it: Prendiamo l'autobus, signora?
+  en: Shall we take the bus, madam?
 - Il y a beaucoup de monde ici.
   es: Aquí hay mucha gente.
   it: Qui c'è molta gente.
+  en: There are a lot of people here.
 - On y va à neuf heures.
   es: Vamos a las nueve.
   it: Ci andiamo alle nove.
+  en: We're going at nine.
 - Je dors l'après-midi, monsieur.
   es: Duermo por la tarde, señor.
   it: Dormo di pomeriggio, signore.
+  en: I sleep in the afternoon, sir.
 - On visite Paris, madame ?
   es: ¿Visitamos París, señora?
   it: Visitiamo Parigi, signora?
+  en: Shall we visit Paris, madam?
 
 ex2:
 - On [visite] Paris dimanche.
   es: Visitamos París el domingo.
   it: Visitiamo Parigi domenica.
+  en: We're visiting Paris on Sunday.
 - On [prend] le bus.
   es: Cogemos el autobús.
   it: Prendiamo l'autobus.
+  en: We take the bus.
 - Il y a [beaucoup] de monde à la gare.
   es: Hay mucha gente en la estación.
   it: C'è molta gente alla stazione.
+  en: There are a lot of people at the station.
 - Tu [dors] l'après-midi ?
   es: ¿Duermes por la tarde?
   it: Dormi di pomeriggio?
+  en: Do you sleep in the afternoon? (to a friend)
 - On [va] à pied à la gare.
   es: Vamos a pie a la estación.
   it: Andiamo a piedi alla stazione.
+  en: We're going to the station on foot.
 
 culture.es:
 El Louvre fue palacio real antes de ser museo, y abrió como museo en 1793. Su pirámide de cristal, de 1989, es hoy la entrada principal para muchos visitantes.
 
 culture.it:
 Il Louvre fu reggia prima di diventare museo, e aprì come museo nel 1793. La sua piramide di vetro, del 1989, è oggi l'ingresso principale per molti visitatori.
+
+culture.en:
+The Louvre was a royal palace before it became a museum, and it opened as a museum in 1793. Its glass pyramid, from 1989, is now the main entrance for many visitors.

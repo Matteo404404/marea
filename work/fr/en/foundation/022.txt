@@ -6,9 +6,11 @@ bases: es it en
 numeral: Vingt-deuxième leçon
 numeral.pron.es: vèⁿtdø*zyèm* lë*soⁿ*
 numeral.pron.it: vèⁿtdø*zyèm* lë*ssoⁿ*
+numeral.pron.en: vehⁿtdø*zyehm* lë*ssoⁿ*
 title: Celui-ci ou celui-là ?
 title.es: ¿Este o ese?
 title.it: Questo o quello?
+title.en: This one or that one?
 
 voices: f m f m f m f m f m f m f
 dialogue:
@@ -17,66 +19,92 @@ dialogue:
   pron.es: boⁿ*žu‣r*, më*syø*.
   it: Buongiorno, signore.
   pron.it: boⁿ*žu‣r*, më*ssyø*.
+  en: Hello, sir.
+  pron.en: boⁿ*žoo‣r*, më*ssyø*.
 - Bonjour, madame. Vous cherchez quelque chose ?
   es: Buenos días, señora. ¿Busca algo?
   pron.es: boⁿ*žu‣r*, ma*dam*. vu shèr*she* kèlkë sho‣z?
   it: Buongiorno, signora. Cerca qualcosa?
   pron.it: boⁿ*žu‣r*, ma*dam*. vu scèr*sce* kèlkë scio‣z?
+  en: Hello, madam. Are you looking for something?
+  pron.en: boⁿ*žoo‣r*, ma*dam*. voo shehr*shay* kehlkë shoh‣z?
 - Je voudrais ces chaussures, s'il vous plaît.
   es: Quisiera estos zapatos, por favor.
   pron.es: žë vu*drè* se sho*sü‣r*, sil vu plè.
   it: Vorrei queste scarpe, per favore.
   pron.it: žë vu*drè* se scio*ssü‣r*, sil vu plè.
+  en: I'd like these shoes, please.
+  pron.en: žë voo*dreh* say shoh*ssü‣r*, seel voo pleh.
 - Lesquelles ? Celles-ci ?
   es: ¿Cuáles? ¿Estos?
   pron.es: le*kèl*? sèl*si*?
   it: Quali? Queste?
   pron.it: le*kèl*? sèl*si*?
+  en: Which ones? These ones?
+  pron.en: lay*kehl*? sehl*see*?
 - Non, celles-là, les noires. Je ne trouve pas les autres jolies. Je voudrais les essayer.
   es: No, esos, los negros (celles: femenino, como chaussures). No me parecen bonitos los otros (no encuentro bonitos los otros). Quisiera probármelas.
   pron.es: noⁿ, sèl*la*, le nua‣r. žë në tru‣v pa lez‿o‣tr(ë) žo*li*. žë vu*drè* lez‿esè*ye*.
   it: No, quelle là, le nere (celles: femminile, come chaussures). Le altre non mi sembrano belle (non trovo belle le altre). Vorrei provarle.
   pron.it: noⁿ, sèl*la*, le nua‣r. žë në tru‣v pa lez‿o‣tr(ë) žo*li*. žë vu*drè* lez‿essè*ye*.
+  en: No, those ones, the black ones. I don't think the others are pretty. I'd like to try them on.
+  pron.en: noⁿ, sehl*la*, lay nwa‣r. žë në troo‣v pa layz‿oh‣tr(ë) žoh*lee*. žë voo*dreh* layz‿aysseh*yay*.
 - Très bien. Quelle pointure ?
   es: Muy bien. ¿Qué número calza (¿qué punta?)?
   pron.es: trè byèⁿ. kèl puèⁿ*tü‣r*?
   it: Perfetto. Che numero porta?
   pron.it: trè byèⁿ. kèl puèⁿ*tü‣r*?
+  en: Very well. What shoe size?
+  pron.en: treh byehⁿ. kehl pwehⁿ*tü‣r*?
 - Trente-neuf. En noir, s'il vous plaît.
   es: Treinta y nueve. En negro, por favor.
   pron.es: traⁿt*nœf*. aⁿ nua‣r, sil vu plè.
   it: Trentanove. In nero, per favore.
   pron.it: traⁿt*nœf*. aⁿ nua‣r, sil vu plè.
+  en: Thirty-nine. In black, please.
+  pron.en: traⁿt*nœf*. aⁿ nwa‣r, seel voo pleh.
 - Un moment, je vais chercher le trente-neuf. Voilà. Elles vous plaisent ?
   es: Un momento, voy a buscar el treinta y nueve. Aquí tiene. ¿Le gustan? (ellos le placen)
   pron.es: œⁿ mo*maⁿ*, žë vè shèr*she* lë traⁿt*nœf*. vua*la*. èl vu plè‣z?
   it: Un momento, vado a cercare il trentanove. Ecco. Le piacciono?
   pron.it: œⁿ mo*maⁿ*, žë vè scèr*sce* lë traⁿt*nœf*. vua*la*. èl vu plè‣z?
+  en: Just a moment, I'll go and get the thirty-nine. Here you are. Do you like them (do they please you)?
+  pron.en: œⁿ moh*maⁿ*, žë veh shehr*shay* lë traⁿt*nœf*. vwa*la*. ehl voo pleh‣z?
 - Elles sont jolies, mais petites.
   es: Son bonitas, pero pequeñas.
   pron.es: èl soⁿ žo*li*, mè pë*tit*.
   it: Sono belle, ma piccole.
   pron.it: èl soⁿ žo*li*, mè pë*tit*.
+  en: They're pretty, but small.
+  pron.en: ehl soⁿ žoh*lee*, meh pë*teet*.
 - Et celles-ci, en quarante ?
   es: ¿Y estos, en cuarenta?
   pron.es: e sèl*si*, aⁿ ka*raⁿt*?
   it: E queste, in quaranta?
   pron.it: e sèl*si*, aⁿ ka*raⁿt*?
+  en: And these ones, in forty?
+  pron.en: ay sehl*see*, aⁿ ka*raⁿt*?
 - Je les essaie un moment, c'est possible ?
   es: Me las pruebo un momento, ¿se puede?
   pron.es: žë lez‿e*sè* œⁿ mo*maⁿ*, sè pO*sibl*(ë)?
   it: Le provo un momento, si può?
   pron.it: žë lez‿e*ssè* œⁿ mo*maⁿ*, sè pO*ssibl*(ë)?
+  en: Can I try them on for a moment?
+  pron.en: žë layz‿ay*sseh* œⁿ moh*maⁿ*, seh pO*sseebl*(ë)?
 - Bien sûr. Prenez votre temps, madame. Le miroir est là.
   es: Claro. Tómese su tiempo, señora. El espejo está ahí.
   pron.es: byèⁿ sü‣r. prë*ne* vOtr(ë) taⁿ, ma*dam*. lë mi*rua‣r* è la.
   it: Certo. Si prenda il suo tempo, signora. Lo specchio è lì.
   pron.it: byèⁿ sü‣r. prë*ne* vOtr(ë) taⁿ, ma*dam*. lë mi*rua‣r* è la.
+  en: Of course. Take your time, madam. The mirror is over there.
+  pron.en: byehⁿ sü‣r. prë*nay* vOtr(ë) taⁿ, ma*dam*. lë mee*rwa‣r* eh la.
 - Celles-ci sont grandes... Je prends les deux.
   es: Estos son grandes... Me llevo los dos (tomo los dos).
   pron.es: sèl*si* soⁿ graⁿd... žë praⁿ le dø.
   it: Queste sono grandi... Le prendo tutte e due.
   pron.it: sèl*si* soⁿ graⁿd... žë praⁿ le dø.
+  en: These ones are big... I'll take both.
+  pron.en: sehl*see* soⁿ graⁿd... žë praⁿ lay dø.
 
 sounds.es:
 1. Chaussures se dice sho*sü‣r*: la -s final no suena, y la ü es la misma de tu (lección 9): labios redondos como para una u, y lengua como para una i.
@@ -87,6 +115,11 @@ sounds.it:
 1. Chaussures si legge scio*ssü‣r*: la -s finale non si sente, e la ü è quella di tu (lezione 9), con le labbra tonde come per una u e la lingua come per una i. La ch qui è sc, come in «scena», e la s tra due vocali è sorda: si scrive ss, come in «sasso».
 2. Celles-ci si legge sèl*si*: la -es di celles non si sente, e il -ci finale si dice si, come la sì. Celles-là finisce in la, sèl*la*, con la a chiara.
 3. Quarante si legge ka*raⁿt*: la -e finale non si sente, e la nasale aⁿ è quella di grand (lezione 10): una a che esce anche dal naso, senza la n.
+
+sounds.en:
+1. The final -es of chaussures is not said, but the r before it is: shoh*ssü‣r*. The ss is the s after a vowel, which the figure writes double so that it is not read as the z of rose; the ü is the vowel of tu (lesson 9): say ee with your lips rounded as for oo.
+2. Celles-ci is sehl*see*: the -es of celles is not said, and the -ci at the end is said as see. Celles-là ends in la, sehl*la*, with a clear a, between the a of cat and the a of father.
+3. Quarante is ka*raⁿt*: the final e is not said, and the nasal aⁿ is the one of grand (lesson 10): an a that also comes out through the nose, with no n.
 
 notes.es:
 1. Je voudrais ces chaussures: «quisiera estos zapatos». Ces es el demostrativo de plural, como estos y estas. Para el singular hay tres formas: ce delante de consonante (ce bus), cet delante de vocal o h muda (cet hôtel), y cette en femenino (cette année, lección 5).
@@ -108,42 +141,65 @@ notes.it:
 7. Trente-neuf, quarante: «trentanove, quaranta». I numeri composti hanno il trattino in francese (trente-neuf), mentre in italiano trentanove si scrive tutto attaccato. Le taglie di scarpa sono le stesse in Francia e in Italia (vedi la nota di cultura).
 8. Je prends les deux: «le prendo tutte e due». Prendre vuol dire anche comprare, come in italiano «prendo questo». Les è l'articolo plurale e deux il numero: les deux è «tutte e due».
 
+notes.en:
+1. Je voudrais ces chaussures: "I'd like these shoes." Je voudrais is the conditional of vouloir, the polite form that English also has in "I would like". Ces means "these" and "those" alike, for both genders: ces chaussures (feminine), ces croissants (masculine). The singular has three forms: ce before a consonant (ce bus), cet before a vowel or a mute h (cet hôtel), and cette for the feminine (cette année, lesson 5).
+2. Lesquelles ? Celles-ci ?: "Which ones? These ones?" Lesquelles is "which ones" in the feminine plural; for now it is enough to recognise it. French has celui, celle, ceux and celles for "the one" and "the ones", completed by -ci ("this", "these") or -là ("that", "those"). Celles is feminine plural because chaussures is feminine: that is why it is not ceux, the masculine.
+3. Non, celles-là, les noires: "No, those ones, the black ones." Noire is the feminine of noir, "black", and in the plural it takes -s, as jolies and petites do in note 6. Les is the plural article: les noires are "the black ones". French adjectives agree with the noun, where English "black" never changes.
+4. Quelle pointure ?: "What shoe size?" La pointure is the size of a shoe; for clothes it is la taille. Quelle is "what" or "which" with a feminine noun, as in quelle heure (lesson 11), "what time".
+5. Elles vous plaisent ?: "Do you like them?", literally "do they please you?". It is the verb of s'il vous plaît (lesson 1), "if it pleases you". In English "I like" puts the person first; here the thing is the subject, as in "they please you". For now, it is enough to recognise elles vous plaisent.
+6. Elles sont jolies, mais petites: "They're pretty, but small." Adjectives agree with the noun: joli, jolie, jolies; petit, petite, petites. The feminine is heard only when its final consonant is said: joli and jolie are both žoh*lee*, but petit is pë*tee* and petite is pë*teet*, with the t said. Mais is "but".
+7. Trente-neuf, quarante: "Thirty-nine, forty." Compound numbers take a hyphen in French, as in English "thirty-nine". French shoe sizes use the European numbering, which is not the British or American one, so give the number, not the size you know.
+8. Je prends les deux: "I'll take both." Prendre, "to take", is also used for buying: je prends is "I'll take it". Les deux is "both", literally "the two": les is the plural article and deux the number.
+
 ex1:
 - Je voudrais ce café, monsieur.
   es: Quisiera este café, señor.
   it: Vorrei questo caffè, signore.
+  en: I'd like this coffee, sir.
 - Ce café est très bon.
   es: Este café es muy bueno.
   it: Questo caffè è molto buono.
+  en: This coffee is very good.
 - Je prends ces croissants.
   es: Me llevo estos cruasanes.
   it: Prendo questi croissant.
+  en: I'll take these croissants.
 - Ces chaussures sont très jolies.
   es: Estos zapatos son muy bonitos.
   it: Queste scarpe sono molto belle.
+  en: These shoes are very pretty.
 - Ce croissant vous plaît, madame ?
   es: ¿Le gusta este cruasán, señora?
   it: Le piace questo croissant, signora?
+  en: Do you like this croissant, madam?
 
 ex2:
 - [Ces] chaussures sont très jolies.
   es: Estos zapatos son muy bonitos.
   it: Queste scarpe sono molto belle.
+  en: These shoes are very pretty.
 - Vous prenez [ce] café, madame ?
   es: ¿Toma este café, señora?
   it: Prende questo caffè, signora?
+  en: Are you having this coffee, madam?
 - [Quelle] chambre, madame ?
   es: ¿Qué habitación, señora?
   it: Quale camera, signora?
+  en: Which room, madam?
 - Je prends ces [deux] croissants.
   es: Me llevo estos dos cruasanes.
   it: Prendo questi due croissant.
+  en: I'll take these two croissants.
 - Ces chaussures sont [grandes], mais jolies.
   es: Estos zapatos son grandes, pero bonitos.
   it: Queste scarpe sono grandi, ma belle.
+  en: These shoes are big, but pretty.
 
 culture.es:
 En Francia las tallas de zapato siguen la numeración europea, la misma que en España: un 39 es un 39 en París y en Madrid. Por eso, en una zapatería, basta con decir el número y probarse el par.
 
 culture.it:
 In Francia le misure delle scarpe seguono la numerazione europea, la stessa dell'Italia: un 39 è un 39 a Parigi come a Roma. Perciò, in un negozio di scarpe, basta dire il numero e provare il paio.
+
+culture.en:
+In France shoe sizes use the European numbering, which is not the British or American one. A 39 is a 39 in Paris, so in a shoe shop it is enough to say the number and try the pair on.

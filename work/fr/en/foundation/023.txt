@@ -6,9 +6,11 @@ bases: es it en
 numeral: Vingt-troisième leçon
 numeral.pron.es: vèⁿttrua*zyèm* lë*soⁿ*
 numeral.pron.it: vèⁿttrua*zyèm* lë*ssoⁿ*
+numeral.pron.en: vehⁿttrwa*zyehm* lë*ssoⁿ*
 title: Les jeux
 title.es: Los juegos
 title.it: I giochi
+title.en: Games
 
 voices: f m f m f m f m f m f m
 dialogue:
@@ -17,61 +19,85 @@ dialogue:
   pron.es: tü žu a kua?
   it: A cosa giochi?
   pron.it: tü žu a kua?
+  en: What do you play?
+  pron.en: tü žoo a kwa?
 - Aux cartes. À la belote. Je joue depuis dix ans, tous les dimanches après-midi. Avec mes amis, au café.
   es: A las cartas. Al belote. Juego desde hace diez años, todos los domingos por la tarde. Con mis amigos, en el café.
   pron.es: o kart. a la bë*lOt*. žë žu dë*püi* diz‿aⁿ, tu le di*maⁿsh* aprèmi*di*. a*vèk* mez‿a*mi*, o ka*fe*.
   it: A carte. Alla belote. Gioco da dieci anni, tutte le domeniche pomeriggio. Con i miei amici, al bar.
   pron.it: o kart. a la bë*lOt*. žë žu dë*püi* diz‿aⁿ, tu le di*maⁿsc'* aprèmi*di*. a*vèk* mez‿a*mi*, o ka*fe*.
+  en: Cards. Belote. I've been playing for ten years, every Sunday afternoon. With my friends, at the café.
+  pron.en: oh kart. a la bë*lOt*. žë žoo dë*püee* deez‿aⁿ, too lay dee*maⁿsh* aprehmee*dee*. a*vehk* mayz‿a*mee*, oh ka*fay*.
 - C'est difficile ?
   es: ¿Es difícil?
   pron.es: sè difi*sil*?
   it: È difficile?
   pron.it: sè difi*ssil*?
+  en: Is it difficult?
+  pron.en: seh deefee*sseel*?
 - Non, c'est facile, même pour un enfant de cinq ans. Il faut juste savoir compter.
   es: No, es fácil, incluso para un niño de cinco años. Hay que saber contar (hace falta solo saber contar).
   pron.es: noⁿ, sè fa*sil*, mè‣m pu‣r œⁿ‿aⁿ*faⁿ* dë sèⁿk aⁿ. il fo žüst sa*vua‣r* koⁿ*te*.
   it: No, è facile, anche per un bambino di cinque anni. Basta saper contare (bisogna solo saper contare).
   pron.it: noⁿ, sè fa*ssil*, mè‣m pu‣r œⁿ‿aⁿ*faⁿ* dë sèⁿk aⁿ. il fo žüst sa*vua‣r* koⁿ*te*.
+  en: No, it's easy, even for a five-year-old. You just need to know how to count.
+  pron.en: noⁿ, seh fa*sseel*, meh‣m poo‣r œⁿ‿aⁿ*faⁿ* dë sehⁿk aⁿ. eel foh žüst sa*vwa‣r* koⁿ*tay*.
 - Alors, je joue avec toi, dimanche ?
   es: ¿Entonces, juego contigo el domingo?
   pron.es: a*lO‣r*, žë žu a*vèk* tua, di*maⁿsh*?
   it: Allora, gioco con te domenica?
   pron.it: a*lO‣r*, žë žu a*vèk* tua, di*maⁿsc'*?
+  en: So I'll play with you on Sunday?
+  pron.en: a*lO‣r*, žë žoo a*vehk* twa, dee*maⁿsh*?
 - Bien sûr. Avec plaisir. Tu vas aimer.
   es: ¡Claro! Con mucho gusto. Te va a gustar.
   pron.es: byèⁿ sü‣r. a*vèk* plè*zi‣r*. tü va è*me*.
   it: Certo! Con piacere. Ti piacerà.
   pron.it: byèⁿ sü‣r. a*vèk* plè*zi‣r*. tü va è*me*.
+  en: Of course. With pleasure. You're going to like it.
+  pron.en: byehⁿ sü‣r. a*vehk* pleh*zee‣r*. tü va eh*may*.
 - Qui gagne ?
   es: ¿Quién gana?
   pron.es: ki gañ?
   it: Chi vince?
   pron.it: ki gagn?
+  en: Who wins?
+  pron.en: kee gañ?
 - Lui. Toujours. Moi, je ne gagne pas du tout. Il est très bon, et il rit beaucoup.
   es: Él. Siempre. Yo no gano nunca (no gano en absoluto). Es muy bueno, y se ríe mucho.
   pron.es: lüi. tu*žu‣r*. mua, žë në gañ pa dü tu. il è trè boⁿ, e il ri bo*ku*.
   it: Lui. Sempre. Io non vinco mai (non vinco per niente). È molto bravo, e ride molto.
   pron.it: lüi. tu*žu‣r*. mua, žë në gagn pa dü tu. il è trè boⁿ, e il ri bo*ku*.
+  en: Him. Always. Me, I don't win at all. He's very good, and he laughs a lot.
+  pron.en: lüee. too*žoo‣r*. mwa, žë në gañ pa dü too. eel eh treh boⁿ, ay eel ree boh*koo*.
 - C'est vrai ? Tu perds toujours ?
   es: ¿Es verdad? ¿Pierdes siempre?
   pron.es: sè vrè? tü pè‣r tu*žu‣r*?
   it: È vero? Perdi sempre?
   pron.it: sè vrè? tü pè‣r tu*žu‣r*?
+  en: Is that true? Do you always lose?
+  pron.en: seh vreh? tü peh‣r too*žoo‣r*?
 - Oui, toujours.
   es: Sí, siempre.
   pron.es: ui, tu*žu‣r*.
   it: Sì, sempre.
   pron.it: ui, tu*žu‣r*.
+  en: Yes, always.
+  pron.en: wee, too*žoo‣r*.
 - Pourquoi ?
   es: ¿Por qué?
   pron.es: pur*kua*?
   it: Perché?
   pron.it: pur*kua*?
+  en: Why?
+  pron.en: poor*kwa*?
 - Parce que c'est lui qui compte les points.
   es: Porque es él quien cuenta los puntos (c'est lui qui: es él quien).
   pron.es: pars kë sè lüi ki koⁿt le puèⁿ.
   it: Perché è lui che conta i punti.
   pron.it: pars kë sè lüi ki koⁿt le puèⁿ.
+  en: Because he's the one who counts the points.
+  pron.en: pars kë seh lüee kee koⁿt lay pwehⁿ.
 
 sounds.es:
 1. Gagne se dice gañ: la -e final no suena, y gn suena ñ, como en «año»: gañ, con la ñ de «año».
@@ -82,6 +108,11 @@ sounds.it:
 1. Gagne si dice gagn: la -e finale non si sente, e gn si legge come in «bagno».
 2. Jeux si dice žø: la x finale non si sente, la j è la g di «garage», non quella di «giorno», e eu è la ø di deux (lezione 12).
 3. Difficile si dice difi*ssil*: la doppia ff si dice f semplice, senza allungarla come in italiano; la c davanti a i si legge s sorda, scritta ss tra due vocali; la -ile finale suona il, con la l chiara, come in «sale».
+
+sounds.en:
+1. Gagne is gañ: the final e is not said, and gn is ñ, the ny of canyon.
+2. Jeux is žø: the final x is not said, the j is the ž of pleasure, never the j of jam, and eu is the ø of deux (lesson 12), with the lips rounded as for oh and the tongue as for ay.
+3. Toujours is too*žoo‣r*: the stress falls on the last syllable, and the final r is said, in the throat, where many English speakers drop it.
 
 notes.es:
 1. Tu joues à quoi ?: «¿a qué juegas?». Jouer es «jugar». Jouer à se usa con los juegos y los deportes: jouer à la belote, jouer au football. A quoi es «a qué», y va al final de la pregunta.
@@ -103,42 +134,65 @@ notes.it:
 7. Les jeux: «i giochi», il titolo. I nomi in -eu e in -au fanno il plurale in -x: le jeu, les jeux; le bureau, les bureaux. I nomi in -al fanno -aux: le cheval, les chevaux. In italiano il plurale è in -i: il gioco, i giochi. In francese la x non si sente, e il plurale si sente solo in les.
 8. Parce que c'est lui qui compte les points: «perché è lui che conta i punti». Parce que sono due parole, mentre in italiano perché è una sola; risponde a pourquoi. Compter è «contare», e les points sono «i punti» del gioco. C'est lui qui è «è lui che»: il «qui» di questa frase torna nella lezione 26, come relativo di soggetto.
 
+notes.en:
+1. Tu joues à quoi ?: "What do you play?" Jouer is "to play". Jouer à is used for games and sports, and English drops the preposition: jouer à la belote is "play belote", jouer au football is "play football". À quoi comes at the end of the French question; English puts "what" first.
+2. Aux cartes. À la belote.: "Cards. Belote." Aux is à + les, as in aux Puces (lesson 18); à la does not change, as in à la piscine (lesson 18). English says "play cards" with no article or preposition. Belote is a card game, often played in French cafés.
+3. Les cartes: "the cards" of a pack. La carte is also "the map", and in a restaurant "the menu", the list of dishes; le menu is a set meal at a fixed price.
+4. Difficile, facile: "difficult, easy". Both end in -e, so they have one form for the masculine and the feminine, like English adjectives.
+5. Qui gagne ?: "Who wins?" Qui is "who", and gagner is "to win", a game or a match. To earn money is gagner de l'argent, with the argent of lesson 12.
+6. Lui. Toujours.: "Him. Always." Lui is a stressed pronoun and stands alone here, with no verb, as moi does in lesson 2 (moi, c'est Pablo). Toujours is "always".
+7. Les jeux: "the games", the title. Most nouns in -eu and -au take -x in the plural: le jeu, les jeux; le bureau, les bureaux. English adds an -s, but the French x is not said: the plural is heard only in les.
+8. Parce que c'est lui qui compte les points: "Because he's the one who counts the points." Parce que is "because", written as two words, and it answers pourquoi (lesson 3). Compter is "to count", and les points are "the points" of the game. C'est lui qui is "he's the one who": the qui of this sentence, as subject of its verb, comes back in lesson 26.
+
 ex1:
 - Tu joues aux cartes avec moi ?
   es: ¿Juegas a las cartas conmigo?
   it: Giochi a carte con me?
+  en: Do you play cards with me?
 - C'est facile, madame.
   es: Es fácil, señora.
   it: È facile, signora.
+  en: It's easy, madam.
 - Qui compte les points, monsieur ?
   es: ¿Quién cuenta los puntos, señor?
   it: Chi conta i punti, signore?
+  en: Who counts the points, sir?
 - Pourquoi ? Parce que c'est facile.
   es: ¿Por qué? Porque es fácil.
   it: Perché? Perché è facile.
+  en: Why? Because it's easy.
 - Moi, je compte les points.
   es: Yo cuento los puntos.
   it: Io conto i punti.
+  en: Me, I count the points.
 
 ex2:
 - Vous [jouez] aux cartes, madame ?
   es: ¿Juega usted a las cartas, señora?
   it: Gioca a carte, signora?
+  en: Do you play cards, madam? (formal)
 - Mon frère joue [aux] cartes le dimanche.
   es: Mi hermano juega a las cartas los domingos.
   it: Mio fratello gioca a carte la domenica.
+  en: My brother plays cards on Sundays.
 - C'est [facile] !
   es: ¡Es fácil!
   it: È facile!
+  en: It's easy!
 - [Parce que] c'est moi.
   es: Porque soy yo.
   it: Perché sono io.
+  en: Because it's me.
 - Je ne [gagne] jamais, madame.
   es: Nunca gano, señora.
   it: Non vinco mai, signora.
+  en: I never win, madam.
 
 culture.es:
 La belote se juega con una baraja de 32 cartas, en las mesas de los cafés y en casa. La pétanque, con bolas de metal, se juega al aire libre, en las plazas y bajo los plátanos de los pueblos del sur. Las dos son juegos para pasar la tarde con los amigos, y para discutir los puntos.
 
 culture.it:
 La belote si gioca con un mazzo di 32 carte, ai tavolini dei bar e in casa. La pétanque, con le bocce di metallo, si gioca all'aperto, nelle piazze e sotto i platani dei paesi del sud. Sono due giochi per passare il pomeriggio con gli amici, e per discutere sui punti.
+
+culture.en:
+In France belote is played with a 32-card pack, at café tables and at home. Pétanque, with metal balls, is played outdoors, in squares and under the plane trees of southern villages. Both are games for an afternoon with friends, and for arguing over the points.

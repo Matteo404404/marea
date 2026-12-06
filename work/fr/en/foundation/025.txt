@@ -6,9 +6,11 @@ bases: es it en
 numeral: Vingt-cinquième leçon
 numeral.pron.es: vèⁿtsèⁿ*kyèm* lë*soⁿ*
 numeral.pron.it: vèⁿtsèⁿ*kyèm* lë*ssoⁿ*
+numeral.pron.en: vehⁿtsehⁿ*kyehm* lë*ssoⁿ*
 title: Vous finissez à quelle heure ?
 title.es: ¿A qué hora termina?
 title.it: A che ora finisce?
+title.en: What time do you finish?
 
 voices: f m f m f m f m f m f m f m
 dialogue:
@@ -17,71 +19,99 @@ dialogue:
   pron.es: vu fini*se* a kèl œ‣r?
   it: A che ora finisce?
   pron.it: vu fini*sse* a kèl œ‣r?
+  en: What time do you finish?
+  pron.en: voo feenee*ssay* a kehl œ‣r?
 - À vingt heures. Je suis là depuis le matin. C'est long, mais c'est bien.
   es: A las veinte horas (las ocho de la noche). Estoy aquí desde la mañana. Es largo, pero está bien.
   pron.es: a vèⁿt‿œ‣r. žë süi la dë*püi* lë ma*tèⁿ*. sè loⁿ, mè sè byèⁿ.
   it: Alle venti (le otto di sera). Sono qui dal mattino. È lungo, ma va bene.
   pron.it: a vèⁿt‿œ‣r. žë süi la dë*püi* lë ma*tèⁿ*. sè loⁿ, mè sè byèⁿ.
+  en: At eight in the evening. I've been here since the morning. It's long, but it's fine.
+  pron.en: a vehⁿt‿œ‣r. žë süee la dë*püee* lë ma*tehⁿ*. seh loⁿ, meh seh byehⁿ.
 - Et après, vous faites les courses ?
   es: ¿Y después hace la compra?
   pron.es: e a*prè*, vu fèt le kurs?
   it: E dopo, fa la spesa?
   pron.it: e a*prè*, vu fèt le kurs?
+  en: And afterwards, do you do the shopping?
+  pron.en: ay a*preh*, voo feht lay koors?
 - Non, après je choisis un bon livre et je dors.
   es: No, después elijo un buen libro y duermo.
   pron.es: noⁿ, a*prè* žë shua*zi* œⁿ boⁿ li‣vr e žë dO‣r.
   it: No, dopo scelgo un buon libro e dormo.
   pron.it: noⁿ, a*prè* žë sciua*zi* œⁿ boⁿ li‣vr e žë dO‣r.
+  en: No, afterwards I choose a good book and I sleep.
+  pron.en: noⁿ, a*preh* žë shwa*zee* œⁿ boⁿ lee‣vr ay žë dO‣r.
 - Vous ne faites jamais les courses ?
   es: ¿No hace nunca la compra?
   pron.es: vu në fèt ža*mè* le kurs?
   it: Non fa mai la spesa?
   pron.it: vu në fèt ža*mè* le kurs?
+  en: Don't you ever do the shopping?
+  pron.en: voo në feht ža*meh* lay koors?
 - Jamais. Je travaille ici.
   es: Nunca. Yo trabajo aquí.
   pron.es: ža*mè*. žë tra*vay* i*si*.
   it: Mai. Lavoro qui.
   pron.it: ža*mè*. žë tra*vay* i*ssi*.
+  en: Never. I work here.
+  pron.en: ža*meh*. žë tra*vaï* ee*ssee*.
 - Vous êtes ici tous les jours ?
   es: ¿Está aquí todos los días?
   pron.es: vuz‿è‣t i*si* tu le žu‣r?
   it: Lei è qui tutti i giorni?
   pron.it: vuz‿è‣t i*ssi* tu le žu‣r?
+  en: Are you here every day?
+  pron.en: vooz‿eh‣t ee*ssee* too lay žoo‣r?
 - Oui, du matin au soir.
   es: Sí, de la mañana a la noche.
   pron.es: ui, dü ma*tèⁿ* o sua‣r.
   it: Sì, dalla mattina alla sera.
   pron.it: ui, dü ma*tèⁿ* o sua‣r.
+  en: Yes, from morning till night.
+  pron.en: wee, dü ma*tehⁿ* oh swa‣r.
 - Et le dimanche, vous travaillez aussi ?
   es: ¿Y los domingos también trabaja? (y el domingo, ¿usted trabaja también?)
   pron.es: e lë di*maⁿsh*, vu trava*ye* o*si*?
   it: E la domenica lavora anche Lei?
   pron.it: e lë di*maⁿsc'*, vu trava*ye* o*ssi*?
+  en: And on Sundays, do you work too?
+  pron.en: ay lë dee*maⁿsh*, voo trava*yay* oh*ssee*?
 - Non, le dimanche, je ne travaille pas. Je rentre chez moi.
   es: No, los domingos no trabajo. Vuelvo a casa (vuelvo en casa de mí).
   pron.es: noⁿ, lë di*maⁿsh*, žë në tra*vay* pa. žë raⁿtr(ë) she mua.
   it: No, la domenica non lavoro. Torno a casa (rientro da me).
   pron.it: noⁿ, lë di*maⁿsc'*, žë në tra*vay* pa. žë raⁿtr(ë) sce mua.
+  en: No, on Sundays I don't work. I get home.
+  pron.en: noⁿ, lë dee*maⁿsh*, žë në tra*vaï* pa. žë raⁿtr(ë) shay mwa.
 - Vous rentrez en métro ?
   es: ¿Vuelve a casa en metro?
   pron.es: vu raⁿ*tre* aⁿ me*tro*?
   it: Torna a casa in metro?
   pron.it: vu raⁿ*tre* aⁿ me*tro*?
+  en: Do you get home by metro?
+  pron.en: voo raⁿ*tray* aⁿ may*troh*?
 - Non, à pied. C'est près.
   es: No, a pie. Está cerca.
   pron.es: noⁿ, a pye. sè prè.
   it: No, a piedi. È vicino.
   pron.it: noⁿ, a pye. sè prè.
+  en: No, on foot. It's close.
+  pron.en: noⁿ, a pyay. seh preh.
 - Alors vous choisissez quoi ce soir ?
   es: Entonces, ¿qué elige esta noche? (usted elige qué esta noche)
   pron.es: a*lO‣r* vu shuazi*se* kua së sua‣r?
   it: Allora, cosa sceglie stasera?
   pron.it: a*lO‣r* vu sciuazi*sse* kua së sua‣r?
+  en: So what are you choosing tonight?
+  pron.en: a*lO‣r* voo shwazee*ssay* kwa së swa‣r?
 - Un livre de cuisine.
   es: Un libro de cocina.
   pron.es: œⁿ li‣vr(ë) dë küi*zin*.
   it: Un libro di cucina.
   pron.it: œⁿ li‣vr(ë) dë küi*zin*.
+  en: A cookery book.
+  pron.en: œⁿ lee‣vr(ë) dë küee*zeen*.
 
 sounds.es:
 1. Finissez se dice fini*se*: la -ss- suena s, y la -ez final suena e, sin r.
@@ -90,6 +120,10 @@ sounds.es:
 sounds.it:
 1. Finissez si dice fini*sse*: la doppia ss è una s sorda tra due vocali, come in «sasso»; la -ez finale si dice e chiusa, come in «sera», senza la r.
 2. Faites si dice fèt: la ai si legge è aperta, come in «bello», e la -es finale non si sente, anche se si scrive.
+
+sounds.en:
+1. Finissez is feenee*ssay*: the ss is the s of see, never the z of rose, and the final -ez is said ay, as in café, with no r.
+2. Faites is feht: the ai is said eh, open as in bed, and the final -es is not said, though it is written.
 
 notes.es:
 1. Vous finissez à quelle heure ?: «¿a qué hora termina usted?». Finir es «terminar». Es un verbo en -ir que añade -iss- en nous, vous e ils: finis, finit, finissons, finissez, finissent. La tabla completa está en el repaso de la lección 28.
@@ -111,39 +145,59 @@ notes.it:
 7. Alors vous choisissez quoi ce soir ?: «allora cosa sceglie stasera?». Quoi è «cosa», e in francese va alla fine della domanda, come in tu joues à quoi ? (lezione 23). Ce soir è «stasera», come nella lezione 8.
 8. Un livre de cuisine: «un libro di cucina». Cuisine è «cucina», sia la stanza sia l'arte di cucinare, come nella lezione 13.
 
+notes.en:
+1. Vous finissez à quelle heure ?: "What time do you finish?" Finir is "to finish". It is a verb in -ir that adds -iss- in nous, vous and ils: finis, finit, finissons, finissez, finissent. English puts "what time" at the front; French keeps à quelle heure at the end. The full table is in the lesson 28 revision.
+2. À vingt heures: "At eight in the evening." It is literally "at twenty hours". French timetables and opening hours use the 24-hour clock, so vingt heures is eight in the evening.
+3. Vous faites les courses ?: "Do you do the shopping?" Faire is "to do" or "to make", and faire les courses is "to do the shopping". Vous faites is the vous form, "you do", as in English. The rest of faire's table is in the lesson 28 revision.
+4. Après je choisis un bon livre et je dors: "Afterwards I choose a good book and I sleep." Choisir is "to choose", and it belongs to the same group as finir: nous choisissons, vous choisissez. Bon goes before the noun, as "good" does in English: un bon livre, "a good book", as in un bon restaurant (lesson 13).
+5. Vous ne faites jamais les courses ?: "Don't you ever do the shopping?" Ne ... jamais goes around the verb, as ne ... pas does in lesson 4, and jamais is "never".
+6. Je travaille ici: "I work here." Travailler is "to work", and ici is "here", as in lesson 5.
+7. Alors vous choisissez quoi ce soir ?: "So what are you choosing tonight?" Quoi is "what", at the end of the French question, as in tu joues à quoi ? (lesson 23). English puts "what" first. Ce soir is "tonight", as in lesson 8.
+8. Un livre de cuisine: "A cookery book" (American: cookbook). Cuisine is "cooking", as in lesson 13 (et la cuisine, "and the cooking?"), and it is also the kitchen, the room.
+
 ex1:
 - Tu finis à neuf heures ce soir ?
   es: ¿Terminas a las nueve esta noche?
   it: Finisci alle nove stasera?
+  en: Do you finish at nine tonight?
 - Je choisis un livre de cuisine.
   es: Elijo un libro de cocina.
   it: Scelgo un libro di cucina.
+  en: I'm choosing a cookery book.
 - Je ne travaille jamais le dimanche.
   es: No trabajo nunca los domingos.
   it: Non lavoro mai la domenica.
+  en: I never work on Sundays.
 - Ce soir, je dors chez moi.
   es: Esta noche duermo en casa.
   it: Stasera dormo a casa mia.
+  en: Tonight I sleep at home.
 - Vous choisissez un bon livre de cuisine ?
   es: ¿Elige un buen libro de cocina?
   it: Sceglie un buon libro di cucina?
+  en: Are you choosing a good cookery book?
 
 ex2:
 - Tu [finis] à quelle heure ?
   es: ¿A qué hora terminas?
   it: A che ora finisci?
+  en: What time do you finish? (to a friend)
 - Je finis à dix [heures].
   es: Termino a las diez.
   it: Finisco alle dieci.
+  en: I finish at ten o'clock.
 - Je ne [travaille] jamais ici.
   es: No trabajo nunca aquí.
   it: Non lavoro mai qui.
+  en: I never work here.
 - Vous [choisissez] un bon livre ?
   es: ¿Elige un buen libro?
   it: Sceglie un buon libro?
+  en: Are you choosing a good book? (formal)
 - Vous [faites] les courses le dimanche ?
   es: ¿Hace la compra los domingos?
   it: Fa la spesa la domenica?
+  en: Do you do the shopping on Sundays? (formal)
 
 culture.es:
 Muchas tiendas de Francia cierran los domingos, sobre todo fuera de las grandes ciudades, pero la boulangerie suele abrir por la mañana.
@@ -151,8 +205,14 @@ Muchas tiendas de Francia cierran los domingos, sobre todo fuera de las grandes 
 culture.it:
 In Francia molti negozi chiudono la domenica, soprattutto fuori dalle grandi città, ma il panificio (la boulangerie) di solito apre la mattina.
 
+culture.en:
+Many shops in France close on Sundays, especially outside the big cities, but the bakery (boulangerie) usually opens in the morning.
+
 aside.es:
 Ya llevas una cuarta parte del curso de base. Las lecciones serán un poco más largas a partir de ahora, así que tómatelas con calma.
 
 aside.it:
 Hai già fatto un quarto del corso di base. Da qui in poi le lezioni saranno un po' più lunghe, quindi prendile con calma.
+
+aside.en:
+You have already done a quarter of the foundation course. From now on the lessons will be a little longer, so take your time with them.

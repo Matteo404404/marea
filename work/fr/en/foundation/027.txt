@@ -6,9 +6,11 @@ bases: es it en
 numeral: Vingt-septième leçon
 numeral.pron.es: vèⁿtsè*tyèm* lë*soⁿ*
 numeral.pron.it: vèⁿtsè*tyèm* lë*ssoⁿ*
+numeral.pron.en: vehⁿtseh*tyehm* lë*ssoⁿ*
 title: Tu veux venir ?
 title.es: ¿Quieres venir?
 title.it: Vuoi venire?
+title.en: Do you want to come?
 
 voices: f m f m f m f m f m f m f m f
 dialogue:
@@ -17,76 +19,106 @@ dialogue:
   pron.es: tü vø vë*ni‣r* sam*di*?
   it: Vuoi venire sabato?
   pron.it: tü vø vë*ni‣r* sam*di*?
+  en: Do you want to come on Saturday?
+  pron.en: tü vø vë*nee‣r* sam*dee*?
 - Pour quoi faire ?
   es: ¿Para qué? (¿para qué hacer?)
   pron.es: pu‣r kua fè‣r?
   it: Per fare cosa?
   pron.it: pu‣r kua fè‣r?
+  en: What for?
+  pron.en: poo‣r kwa feh‣r?
 - Je déménage dans un appartement plus grand et plus clair. Il y a un grand balcon.
   es: Me mudo a un piso más grande y más luminoso (más claro). Hay un balcón grande.
   pron.es: žë deme*na‣ž* daⁿz‿œⁿ‿apartë*maⁿ* plü graⁿt‿e plü klè‣r. il ya œⁿ graⁿ bal*koⁿ*.
   it: Trasloco in un appartamento più grande e più luminoso (più chiaro). C'è un grande balcone.
   pron.it: žë deme*na‣ž* daⁿz‿œⁿ‿apartë*maⁿ* plü graⁿt‿e plü klè‣r. il ya œⁿ graⁿ bal*koⁿ*.
+  en: I'm moving to a bigger, brighter flat. There's a big balcony.
+  pron.en: žë daymay*na‣ž* daⁿz‿œⁿ‿apartë*maⁿ* plü graⁿt‿ay plü kleh‣r. eel ya œⁿ graⁿ bal*koⁿ*.
 - Ah. Je ne peux pas, samedi. Je travaille le matin.
   es: Ah. No puedo el sábado. Trabajo por la mañana.
   pron.es: a. žë në pø pa, sam*di*. žë tra*vay* lë ma*tèⁿ*.
   it: Ah. Non posso, sabato. Lavoro la mattina.
   pron.it: a. žë në pø pa, sam*di*. žë tra*vay* lë ma*tèⁿ*.
+  en: Ah. I can't on Saturday. I work in the morning.
+  pron.en: a. žë në pø pa, sam*dee*. žë tra*vaï* lë ma*tehⁿ*.
 - Et l'après-midi ?
   es: ¿Y por la tarde?
   pron.es: e laprèmi*di*?
   it: E il pomeriggio?
   pron.it: e laprèmi*di*?
+  en: And in the afternoon?
+  pron.en: ay laprehmee*dee*?
 - Non, l'après-midi aussi, je suis fatigué.
   es: No, por la tarde tampoco, estoy cansado.
   pron.es: noⁿ, laprèmi*di* o*si*, žë süi fati*gue*.
   it: No, nemmeno il pomeriggio, sono stanco.
   pron.it: noⁿ, laprèmi*di* o*ssi*, žë süi fati*ghe*.
+  en: No, in the afternoon too, I'm tired.
+  pron.en: noⁿ, laprehmee*dee* oh*ssee*, žë süee fatee*gay*.
 - Et dimanche ?
   es: ¿Y el domingo?
   pron.es: e di*maⁿsh*?
   it: E domenica?
   pron.it: e di*maⁿsc'*?
+  en: And Sunday?
+  pron.en: ay dee*maⁿsh*?
 - Dimanche, je vais voir ma grand-mère. Je reste chez elle.
   es: El domingo voy a ver a mi abuela. Me quedo en su casa.
   pron.es: di*maⁿsh*, žë vè vua‣r ma graⁿ*mè‣r*. žë rèst shez‿èl.
   it: Domenica vado a trovare mia nonna (vado a vedere mia nonna). Resto da lei.
   pron.it: di*maⁿsc'*, žë vè vua‣r ma graⁿ*mè‣r*. žë rèst scez‿èl.
+  en: On Sunday I'm going to see my grandmother. I'm staying at her place.
+  pron.en: dee*maⁿsh*, žë veh vwa‣r ma graⁿ*meh‣r*. žë rehst shayz‿ehl.
 - Ah, c'est gentil.
   es: Ah, qué amable.
   pron.es: a, sè žaⁿ*ti*.
   it: Ah, che gentile.
   pron.it: a, sè žaⁿ*ti*.
+  en: Ah, that's nice.
+  pron.en: a, seh žaⁿ*tee*.
 - Oui, et elle fait de très bons gâteaux.
   es: Sí, y hace unos pasteles buenísimos.
   pron.es: ui, e èl fè dë trè boⁿ ga*to*.
   it: Sì, e fa dei dolci buonissimi.
   pron.it: ui, e èl fè dë trè boⁿ ga*to*.
+  en: Yes, and she makes very good cakes.
+  pron.en: wee, ay ehl feh dë treh boⁿ ga*toh*.
 - Tu vois souvent ta grand-mère ?
   es: ¿Ves a menudo a tu abuela?
   pron.es: tü vua su*vaⁿ* ta graⁿ*mè‣r*?
   it: Vedi spesso tua nonna?
   pron.it: tü vua su*vaⁿ* ta graⁿ*mè‣r*?
+  en: Do you often see your grandmother?
+  pron.en: tü vwa soo*vaⁿ* ta graⁿ*meh‣r*?
 - Oui, tous les dimanches, à midi. Elle m'attend toujours.
   es: Sí, todos los domingos, a mediodía. Me espera siempre.
   pron.es: ui, tu le di*maⁿsh*, a mi*di*. èl ma*taⁿ* tu*žu‣r*.
   it: Sì, tutte le domeniche, a mezzogiorno. Mi aspetta sempre.
   pron.it: ui, tu le di*maⁿsc'*, a mi*di*. èl ma*taⁿ* tu*žu‣r*.
+  en: Yes, every Sunday, at noon. She always waits for me.
+  pron.en: wee, too lay dee*maⁿsh*, a mee*dee*. ehl ma*taⁿ* too*žoo‣r*.
 - Tu peux venir lundi, alors ?
   es: ¿Puedes venir el lunes, entonces?
   pron.es: tü pø vë*ni‣r* lœⁿ*di*, a*lO‣r*?
   it: Puoi venire lunedì, allora?
   pron.it: tü pø vë*ni‣r* lœⁿ*di*, a*lO‣r*?
+  en: Can you come on Monday, then?
+  pron.en: tü pø vë*nee‣r* lœⁿ*dee*, a*lO‣r*?
 - Lundi ? Mais tu déménages samedi !
   es: ¿El lunes? ¡Pero si te mudas el sábado!
   pron.es: lœⁿ*di*? mè tü deme*na‣ž* sam*di*!
   it: Lunedì? Ma sabato traslochi!
   pron.it: lœⁿ*di*? mè tü deme*na‣ž* sam*di*!
+  en: Monday? But you're moving on Saturday!
+  pron.en: lœⁿ*dee*? meh tü daymay*na‣ž* sam*dee*!
 - Oui, mais lundi il y a les cartons à vider.
   es: Sí, pero el lunes hay que vaciar las cajas (hay las cajas a vaciar).
   pron.es: ui, mè lœⁿ*di* il ya le kar*toⁿ* a vi*de*.
   it: Sì, ma lunedì ci sono gli scatoloni da svuotare.
   pron.it: ui, mè lœⁿ*di* il ya le kar*toⁿ* a vi*de*.
+  en: Yes, but on Monday there are the boxes to empty.
+  pron.en: wee, meh lœⁿ*dee* eel ya lay kar*toⁿ* a vee*day*.
 
 sounds.es:
 1. Veux se dice vø: la x no suena, y la eu se dice ø, como en deux (lección 12): labios de o y lengua de e.
@@ -95,6 +127,10 @@ sounds.es:
 sounds.it:
 1. Veux si dice vø: la x non si sente, e eu si legge ø, come in deux (lezione 12): labbra come per la o, lingua come per la e.
 2. Peux si dice pø: la x finale non si sente, e la vocale è la stessa ø di veux.
+
+sounds.en:
+1. Veux is vø: the x is not said, and eu is the ø of deux (lesson 12), with the lips rounded as for oh and the tongue as for ay.
+2. Peux is pø: the final x is not said, and the vowel is the same ø as in veux.
 
 notes.es:
 1. Tu veux venir samedi ?: «¿quieres venir el sábado?». Vouloir es «querer»: je veux, tu veux, il veut, nous voulons, vous voulez, ils veulent. Venir, «venir», va después sin preposición, como en español: veux venir.
@@ -116,42 +152,67 @@ notes.it:
 7. Mais tu déménages samedi !: «ma sabato traslochi!». Mais in italiano è «ma», e qui serve per sorprendersi, come nel nostro «ma sabato traslochi!». Tu déménages è la forma di tu di déménager.
 8. Il y a les cartons à vider: «ci sono gli scatoloni da svuotare». Le carton è lo scatolone di cartone; carton, senza articolo, è il materiale, «il cartone». Vider è «svuotare», e à vider va dopo il nome, come in italiano «da svuotare».
 
+notes.en:
+1. Tu veux venir samedi ?: "Do you want to come on Saturday?" Vouloir is "to want": je veux, tu veux, il veut, nous voulons, vous voulez, ils veulent. English puts "to" before the infinitive, "to come", where French puts nothing: veux venir.
+2. Pour quoi faire ?: "What for?" It is literally "for what to do". Pourquoi, in one word, is "why" (lesson 3); pour quoi, in two, asks for the purpose, and faire, "to do", comes after.
+3. Je déménage: "I'm moving house." Déménager is "to move house", and it is conjugated like manger (lesson 11): nous déménageons, where the e keeps the ž sound. Un appartement is "a flat" (American: "an apartment").
+4. Je ne peux pas, samedi: "I can't, on Saturday." Pouvoir is "can" or "to be able": je peux, tu peux, il peut, nous pouvons, vous pouvez, ils peuvent. Like vouloir, it takes the infinitive with no preposition. English "can" does the same, but "want" takes "to": "I can come", "I want to come". Je ne peux pas venir is "I can't come".
+5. Dimanche, je vais voir ma grand-mère: "On Sunday I'm going to see my grandmother." Voir is "to see": tu vois ta grand-mère, "you see your grandmother", with no preposition in either language. Je vais voir is "I'm going to see", the futur proche. Ma grand-mère is "my grandmother": ma goes with a feminine noun, as mon does with a masculine one, whoever the owner is.
+6. Je reste chez elle: "I'm staying at her place." Rester is "to stay", not "to rest" (se reposer). Chez elle is "at her place"; chez goes with a person.
+7. Elle m'attend toujours: "She always waits for me." Attendre is "to wait for", with no preposition in French: elle m'attend. It does not mean "to attend" (assister à).
+8. Tu peux venir lundi, alors ?: "Can you come on Monday, then?" Lundi is "Monday". Days are in small letters in French, and English capitalises them; with no article, a day means the coming one, as "on Saturday" does here. Alors, "then", closes the question.
+9. Mais tu déménages samedi !: "But you're moving on Saturday!" Here mais, "but", shows surprise. Tu déménages is the tu form of déménager.
+10. Il y a les cartons à vider: "There are the boxes to empty." Le carton is "the cardboard box"; carton, with no article, is "cardboard". Vider is "to empty", and à vider comes after the noun, as "to empty" does in English.
+
 ex1:
 - Je ne peux pas venir, madame.
   es: No puedo venir, señora.
   it: Non posso venire, signora.
+  en: I can't come, madam.
 - Tu veux venir demain ?
   es: ¿Quieres venir mañana?
   it: Vuoi venire domani?
+  en: Do you want to come tomorrow?
 - Tu vas voir ton frère samedi ?
   es: ¿Vas a ver a tu hermano el sábado?
   it: Vai a trovare tuo fratello sabato?
+  en: Are you going to see your brother on Saturday?
 - Tu peux voir ma grand-mère dimanche ?
   es: ¿Puedes ver a mi abuela el domingo?
   it: Puoi vedere mia nonna domenica?
+  en: Can you see my grandmother on Sunday?
 - Je déménage lundi, madame.
   es: Me mudo el lunes, señora.
   it: Trasloco lunedì, signora.
+  en: I'm moving on Monday, madam.
 
 ex2:
 - Tu [veux] venir dimanche ?
   es: ¿Quieres venir el domingo?
   it: Vuoi venire domenica?
+  en: Do you want to come on Sunday? (to a friend)
 - Je [peux] venir lundi.
   es: Puedo venir el lunes.
   it: Posso venire lunedì.
+  en: I can come on Monday.
 - Je vais [voir] mon frère lundi.
   es: Voy a ver a mi hermano el lunes.
   it: Vado a trovare mio fratello lunedì.
+  en: I'm going to see my brother on Monday.
 - Je [déménage] demain.
   es: Me mudo mañana.
   it: Trasloco domani.
+  en: I'm moving tomorrow.
 - Il y a un [appartement] plus grand.
   es: Hay un piso más grande.
   it: C'è un appartamento più grande.
+  en: There's a bigger flat.
 
 culture.es:
 En París muchos pisos son pequeños, y algunos están en las últimas plantas sin ascensor: mudarse allí significa subir muchas escaleras, con cajas en los brazos. Por eso se llama a los amigos, y se les paga con pizza y cerveza.
 
 culture.it:
 A Parigi molti appartamenti sono piccoli, e alcuni stanno all'ultimo piano senza ascensore: traslocare lì vuol dire salire molte scale, con le scatole in braccio. Per questo si chiamano gli amici, e li si ripaga con pizza e birra.
+
+culture.en:
+In Paris many flats are small, and some are on the top floors with no lift (American: elevator): moving there means climbing many stairs, with boxes in your arms. So friends are called, and they are thanked with pizza and beer.
