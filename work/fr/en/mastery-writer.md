@@ -198,3 +198,16 @@ Notes
   single word for it; say so when it occurs.
 - Do not explain your own choices in a note; state the fact only.
 - If the Spanish side states something false, write the English correctly and report it.
+
+## Continuity with the English Foundation and Perfectionnement (user, 2026-12-06)
+
+The learner arrives from the English Foundation and Perfectionnement (work/fr/en/foundation/,
+work/fr/en/perfectionnement/, books content/fr/appendix-foundation.en.txt and
+appendix-perfectionnement.en.txt): one path, as Assimil's courses follow one another.
+- Use the same English names for grammar points and the same translations of recurring words,
+  formulas and idioms as the earlier English sides (grep them before naming a point).
+- Never re-explain what the earlier courses taught: refer to them ("(Perfectionnement, lesson N,
+  note M)") and add the C1–C2 layer (literary and formal registers, rhetoric, regional and
+  historical colour, fine distinctions between near-synonyms).
+- The first lessons bridge from the end of Perfectionnement (C1); the tasks and rubrics then
+  rise towards C2.

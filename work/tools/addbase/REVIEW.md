@@ -17,6 +17,9 @@ place, to the standard of the brief's models.
      (check with grep on the working folder);
    - no words of other bases left (Spanish, Italian) and no French used as English words in prose;
    - figures quoted in prose use the key's new-base signs and match the pron lines;
+   - continuity: in a later course (Perfectionnement, Mastery), the new base uses the same terms
+     and translations as its earlier courses, refers back to them instead of re-explaining, and
+     steps up gradually as the brief's continuity section says;
    - the gender of each speaker in the translation matches the French and the voices line.
 3. Never change the French, another base's lines, refs: or kind:. If the voices line contradicts
    the text (a woman speaking in the masculine), fix the voices letter and say so in the report.

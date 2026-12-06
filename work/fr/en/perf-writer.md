@@ -83,3 +83,16 @@ wrong you found on the Spanish or Italian side (do not edit it), anything you we
 - Every note has a real example or none: never a placeholder sentence.
 - If voices: contradicts the French speaker's gender (Je suis allé said by an f voice), report
   it on the first line.
+
+## Continuity with the English Foundation (user, 2026-12-06)
+
+The learner arrives here from the English Foundation just finished (work/fr/en/foundation/, book
+content/fr/appendix-foundation.en.txt): one course, not two, as Assimil's Perfectionnement follows
+its "with Ease" book.
+- Use the same English names for grammar points and the same translations of recurring words and
+  formulas as the Foundation English side (grep work/fr/en/foundation/ before naming a point).
+- Do not explain again what Foundation taught: point back to it, "(Foundation, lesson N)", and go
+  one step further (the nuance, the register, the exception, the written form).
+- Grow gradually: the first ten lessons bridge from the end of Foundation (B2), with short
+  reminders of what is known; from there notes get denser and finer (register, style, idiom,
+  word choice) up to C1. The English of translations and notes follows the French in register.

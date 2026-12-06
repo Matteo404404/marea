@@ -29,6 +29,12 @@ not a translation of the Spanish or Italian. Set up on 2026-12-06:
 - Models (English side complete, --check "ok, 1 lessons"): foundation/001–002,
   perfectionnement/001, mastery/001–002.
 
+## Order (user, 2026-12-06)
+
+Strictly one course after the other, for continuity: Foundation (weeks, merge, English book,
+v1.16.8), then Perfectionnement (its writers read the finished English Foundation; v1.16.9), then
+Mastery (v1.17.0). Runner: `python3 -I work/tools/addbase/run.py . work/tools/addbase/fr-en.json <stage>`.
+
 ## Weeks (one Haiku writer per week, strictly in order; the review of a week ends before the next starts)
 
 | Course | Weeks (lessons) |
