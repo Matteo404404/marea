@@ -371,3 +371,11 @@ These were added to the Italian briefs after their weekly reviews; they hold for
 - Translate quand même as "all the same" once, never with an extra "still"; keep a question's own subject (qu'est-ce que tu prépares ?, not tu prépares), and add no "up", "there" or "so" the French does not have.
 - Check a savoir, devoir or similar lesson number with first_seen.py on the exact form (je sais is lesson 9), not the Spanish number; do not add a comment on forms the lesson lacks (dû).
 - A revision table that has no English contrast needs one true sentence on how French differs (quel / what never changes; faire for the weather).
+
+## Rules added after week 9
+
+- Never claim a word is unrelated to an English one without checking (couch comes from coucher): say what the French word means and stop. Never write "as English does" for a French feature English lacks (si for "yes" after a negative question).
+- tout à l'heure is "earlier" or "a little while ago", never "just now" (that is venir de). Cite the lesson of the exact quoted form (je me lève is lesson 3, toute la journée lesson 30, "pense à moi" is not in any dialogue), and never say a stress pronoun means more than it does (lui after a preposition is "him" only).
+- A dialogue word from the false-friend table (journée, demander, rester) gets its short note in that lesson, pointing back to the first lesson; a borrowed word (week-end) is named in one sentence, with the American form of a British word once (jumper / sweater, at weekends / on weekends).
+- Explain avoir for age and fear (j'avais six ans, j'ai peur) and verbs where the English subject differs (ça me plaît) in a note when the dialogue has them; a sound note names the letters said and silent exactly (vient: -en is the nasal, t silent).
+- A revision table never repeats an example row; a note about la carte says "list of dishes" (menu is the set meal), and "ne ... pas goes round the auxiliary" needs no "as in English".

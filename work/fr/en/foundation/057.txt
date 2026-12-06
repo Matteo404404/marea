@@ -6,9 +6,11 @@ bases: es it en
 numeral: Cinquante-septième leçon
 numeral.pron.es: sèⁿkaⁿtsè*tyèm* lë*soⁿ*
 numeral.pron.it: sèⁿkaⁿtsè*tyèm* lë*ssoⁿ*
+numeral.pron.en: sehⁿkaⁿtseh*tyehm* lë*ssoⁿ*
 title: Je me lève à six heures
 title.es: Me levanto a las seis
 title.it: Mi alzo alle sei
+title.en: I get up at six o'clock
 
 voices: f m f m f m f m f m f m f m f
 
@@ -18,76 +20,106 @@ dialogue:
   pron.es: tü të lè‣v a kèl œ‣r dabi*tüd*
   it: A che ora ti alzi di solito?
   pron.it: tü të lè‣v a kèl œ‣r dabi*tüd*
+  en: What time do you usually get up?
+  pron.en: tü të leh‣v a kehl œ‣r dabee*tüd*
 - Je me lève à six heures, tous les jours, même le week-end.
   es: Me levanto a las seis, todos los días, incluso los fines de semana.
   pron.es: žë më lè‣v … siz‿œ‣r tu le žu‣r mè‣m lë ui*kènd*
   it: Mi alzo alle sei, tutti i giorni, anche il fine settimana.
   pron.it: žë më lè‣v … siz‿œ‣r tu le žu‣r mè‣m lë ui*kènd*
+  en: I get up at six o'clock every day, even at weekends.
+  pron.en: žë më leh‣v … seez‿œ‣r too lay žoo‣r meh‣m lë wee*kehnd*
 - Et tu te laves tout de suite après le café ?
   es: ¿Y te lavas enseguida (todo de seguida), después del café?
   pron.es: e … la‣v tu dë süit a*prè* … ka*fe*
   it: E ti lavi subito (tout de suite: tutto di seguito), dopo il caffè?
   pron.it: e … la‣v tu dë süit a*prè* … ka*fe*
+  en: And do you wash straight after coffee?
+  pron.en: ay … la‣v too dë süeet a*preh* … ka*fay*
 - Je me douche à six heures cinq, et je m'habille à six heures et quart, sans faire de bruit.
   es: Me ducho a las seis y cinco, y me visto a las seis y cuarto, sin hacer ruido.
   pron.es: … dush … sèⁿk … ma*biy* … ka‣r saⁿ fè‣r … brüi
   it: Mi faccio la doccia (je me douche: mi doccio) alle sei e cinque, e mi vesto alle sei e un quarto, senza fare rumore.
   pron.it: … dusc' … sèⁿk … ma*biy* … ka‣r saⁿ fè‣r … brüi
+  en: I have a shower at five past six, and I get dressed at quarter past six, without making any noise.
+  pron.en: … doosh … sehⁿk … ma*beeï* … ka‣r saⁿ feh‣r … brüee
 - Moi aussi, je me douche à six heures cinq, au même moment, dans la salle de bains.
   es: Yo también me ducho a las seis y cinco, al mismo tiempo (literalmente «en el mismo momento»), en el baño.
   pron.es: mua o*si* … o … mo*maⁿ* daⁿ la sal … bèⁿ
   it: Anch'io mi faccio la doccia alle sei e cinque, nello stesso momento, in bagno.
   pron.it: mua o*ssi* … o … mo*maⁿ* daⁿ la sal … bèⁿ
+  en: Me too, I have a shower at five past six, at the same moment, in the bathroom.
+  pron.en: mwa oh*ssee* … oh … moh*maⁿ* daⁿ la sal … behⁿ
 - Ça ne va pas marcher. Tu te lèves plus tôt, alors ?
   es: Esto no va a funcionar (esto no va a marchar). ¿Te levantas más temprano (más pronto), entonces?
   pron.es: sa në va pa mar*she* … plü to a*lO‣r*
   it: Non funzionerà (ça ne va pas marcher: non va a camminare). Allora ti alzi prima (plus tôt: più presto)?
   pron.it: sa në va pa mar*sce* … plü to a*lO‣r*
+  en: That's not going to work. Do you get up earlier, then?
+  pron.en: sa në va pa mar*shay* … plü toh a*lO‣r*
 - Non. Moi, je me lève plus tard. Je trouve ça mieux.
   es: No. Yo me levanto más tarde. Me parece mejor.
   pron.es: noⁿ … ta‣r … tru‣v … myø
   it: No. Io mi alzo più tardi. Mi sembra meglio.
   pron.it: noⁿ … ta‣r … tru‣v … myø
+  en: No. Me, I get up later. I think that's better.
+  pron.en: noⁿ … ta‣r … troo‣v … myø
 - Plus tard ? À quelle heure ?
   es: ¿Más tarde? ¿A qué hora?
   it: Più tardi? A che ora?
+  en: Later? What time?
 - À deux heures de l'après-midi, en général.
   es: A las dos de la tarde, en general.
   pron.es: … døz‿… laprèmi*di* aⁿ žene*ral*
   it: Alle due del pomeriggio, in genere.
   pron.it: … døz‿… laprèmi*di* aⁿ žene*ral*
+  en: At two in the afternoon, usually.
+  pron.en: … døz‿… laprehmee*dee* aⁿ žaynay*ral*
 - Et tu te couches à quelle heure ?
   es: ¿Y a qué hora te acuestas?
   pron.es: … kush …
   it: E a che ora ti corichi?
   pron.it: … kusc' …
+  en: And what time do you go to bed?
+  pron.en: … koosh …
 - Après la douche.
   es: Después de la ducha.
   it: Dopo la doccia.
+  en: After the shower.
 - Le matin ? Pourquoi si tard ?
   es: ¿Por la mañana? ¿Por qué tan tarde?
   pron.es: … ma*tèⁿ* pur*kua* si …
   it: La mattina? Perché così tardi?
   pron.it: … ma*tèⁿ* pur*kua* si …
+  en: In the morning? Why so late?
+  pron.en: … ma*tehⁿ* poor*kwa* see …
 - Je travaille la nuit. Je rentre à six heures du matin, en voiture.
   es: Trabajo de noche. Vuelvo a casa (je rentre: vuelvo a entrar) a las seis de la mañana, en coche.
   pron.es: … tra*vay* … nüi … raⁿtr(ë) … dü … vua*tü‣r*
   it: Lavoro di notte. Rientro alle sei di mattina, in macchina.
   pron.it: … tra*vay* … nüi … raⁿtr(ë) … dü … vua*tü‣r*
+  en: I work nights. I get home at six in the morning, by car.
+  pron.en: … tra*vaï* … nüee … raⁿtr(ë) … dü … vwa*tü‣r*
 - Alors, tu te couches...
   es: Entonces, te acuestas...
   it: Allora, ti corichi...
+  en: So you go to bed...
 - Je me couche quand tu te lèves.
   es: Me acuesto cuando tú te levantas.
   pron.es: … kush …
   it: Io mi corico quando tu ti alzi.
   pron.it: … kusc' …
+  en: I go to bed when you get up.
+  pron.en: … koosh …
 
 sounds.es:
 1. Lève se dice lè‣v: la è es abierta y la v final se alarga un poco, como en grève. Levons se dice lë*voⁿ*: la primera e es la muda ë, y la -ons final suena como una o nasal, sin la n.
 
 sounds.it:
 1. Lève si dice lè‣v: la e è aperta, come in «bello», e la v finale si allunga un poco. Levons si dice lë*voⁿ*: la prima e è la muta ë, e la -ons finale suona come una o nasale, senza la n.
+
+sounds.en:
+1. Lève is said leh‣v: the è is open, as in bed, and the final v is held a little longer. The e of me in je me lève is the mute ë, quick and weak and not stressed, not the e of bed: žë më leh‣v.
 
 notes.es:
 1. Se lever es «levantarse», un verbo reflexivo: el pronombre va siempre delante del verbo, como en español (me levanto, te levantas). Je me lève, tu te lèves, il se lève, nous nous levons, vous vous levez, ils se lèvent. Ya viste este tipo de verbo en la lección 2 con je m'appelle. La tabla completa la verás en la lección de repaso.
@@ -109,36 +141,57 @@ notes.it:
 7. Je me couche quand tu te lèves: «io mi corico quando ti alzi». Quand, con il presente, dice ciò che si ripete ogni giorno e vuole l'indicativo, come in italiano.
 8. Negli esercizi trovi lève-toi, «alzati», e ne te lève pas, «non ti alzare». In francese il pronome dopo il verbo si unisce con il trattino; in italiano si attacca senza trattino, alzati. Nella negativa il pronome torna davanti al verbo, come in italiano.
 
+notes.en:
+1. Se lever is "to get up", a reflexive verb: the pronoun comes before the verb and changes with the person: je me lève, tu te lèves, il se lève, nous nous levons, vous vous levez, ils se lèvent. English often leaves out the "self" (I get up, he washes), but French always keeps the pronoun. You met this kind of verb in lesson 2, with je m'appelle, and je me lève in lesson 3.
+2. Tout de suite: "straight away", "at once". It is very common in everyday speech: tout de suite après le café is "straight after coffee".
+3. Se laver is "to wash", se doucher is "to have a shower", s'habiller is "to get dressed" and se coucher is "to go to bed". All are reflexive, with the pronoun before the verb, but English says them without a pronoun.
+4. Marcher is "to walk", as in lesson 54 (je préfère marcher), but here it means "to work". Ça ne va pas marcher is "that's not going to work", and the exercise has ça va marcher, "it's going to work", the futur proche, like "going to".
+5. Tu te lèves plus tôt ?: "do you get up earlier?". Tôt is "early", as in lesson 24 (on y va tôt, "we'll go early"). Plus tôt is "earlier", and its opposite is plus tard, "later".
+6. Rentrer looks like "re-enter", but it means "to get home": je rentre à six heures, "I get home at six". You saw il rentre à quelle heure ? in lesson 15.
+7. Je me couche quand tu te lèves: "I go to bed when you get up". Quand with the present says what happens every day, and English uses the present in the same way.
+8. In the exercises you will find lève-toi, "get up!", where the pronoun comes after the verb and is joined to it with a hyphen, and je ne me lève pas, "I don't get up", where the pronoun goes back before the verb.
+9. Le week-end: French borrowed "weekend" from English and keeps the hyphen; British English says "at weekends" (American "on weekends"). Six heures et quart is "quarter past six" (American "a quarter after six"), and six heures cinq is "five past six".
+
 ex1:
 - Je me lève tôt le dimanche.
   es: Me levanto temprano los domingos.
   it: Mi alzo presto la domenica.
+  en: I get up early on Sundays.
 - Tu te couches tard ?
   es: ¿Te acuestas tarde?
   it: Ti corichi tardi?
+  en: Do you go to bed late?
 - Je ne me lève pas à six heures.
   es: No me levanto a las seis.
   it: Non mi alzo alle sei.
+  en: I don't get up at six o'clock.
 - Lève-toi, c'est l'heure !
   es: ¡Levántate, es la hora!
   it: Alzati, è l'ora!
+  en: Get up, it's time!
 - Il travaille le dimanche.
   es: Él trabaja los domingos.
   it: Lui lavora la domenica.
+  en: He works on Sundays.
 
 ex2:
 - Je [me] lève tôt.
   es: Me levanto temprano.
   it: Mi alzo presto.
+  en: I get up early.
 - Tu [te] couches tôt ?
   es: ¿Te acuestas temprano?
   it: Ti corichi presto?
+  en: Do you go to bed early? (to a friend)
 - Je [me] couche à minuit.
   es: Me acuesto a medianoche.
   it: Mi corico a mezzanotte.
+  en: I go to bed at midnight.
 - Ça va [marcher] ce soir.
   es: Esto va a funcionar esta noche.
   it: Funzionerà stasera.
+  en: It's going to work tonight.
 - Lève-[toi], il est tard !
   es: ¡Levántate, es tarde!
   it: Alzati, è tardi!
+  en: Get up, it's late! (to a friend)

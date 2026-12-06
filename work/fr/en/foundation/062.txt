@@ -6,9 +6,11 @@ bases: es it en
 numeral: Soixante-deuxième leçon
 numeral.pron.es: suasaⁿtdø*zyèm* lë*soⁿ*
 numeral.pron.it: suassaⁿtdø*zyèm* lë*ssoⁿ*
+numeral.pron.en: swassaⁿtdø*zyehm* lë*ssoⁿ*
 title: La photo de famille
 title.es: La foto de familia
 title.it: La foto di famiglia
+title.en: The family photo
 
 voices: f m f m f m f m f m f m f m f
 
@@ -18,74 +20,103 @@ dialogue:
   pron.es: … bo*pè‣r* … shyèⁿ
   it: Lì c'è mio suocero (mon beau-père: mio bel padre), con il suo cane.
   pron.it: … bo*pè‣r* … sciyèⁿ
+  en: There, that's my father-in-law, with his dog.
+  pron.en: … boh*peh‣r* … shyehⁿ
 - Le père de votre mari ?
   es: ¿El padre de su marido?
   pron.es: … pè‣r …
   it: Il padre di Suo marito?
   pron.it: … pè‣r …
+  en: Your husband's father?
+  pron.en: … peh‣r …
 - Oui. Et à côté, ma belle-sœur, qui jouait du piano. Elle joue encore, de temps en temps. Elle a aussi une très belle voix.
   es: Sí. Y al lado, mi cuñada, que tocaba el piano (que jugaba del piano). Ahora sigue tocando de vez en cuando. También tiene una voz muy bonita.
   pron.es: … ko*te* … bèl*sœ‣r* … žuè … pya*no* … žu … ün … bèl vua
   it: Sì. E accanto, mia cognata, che suonava il pianoforte (che giocava del piano). Suona ancora, ogni tanto. Ha anche una voce bellissima.
   pron.it: … ko*te* … bèl*sœ‣r* … žuè … pya*no* … žu … ün … bèl vua
+  en: Yes. And next to him, my sister-in-law, who used to play the piano. She still plays, from time to time. She also has a really lovely voice.
+  pron.en: … koh*tay* … behl*sœ‣r* … žweh … pya*noh* … žoo … ün … behl vwa
 - Et votre mari, il est où maintenant ?
   es: ¿Y su marido, dónde está ahora?
   it: E Suo marito, dov'è adesso?
+  en: And your husband, where is he now?
 - Derrière, le plus grand, à gauche. Il sourit, comme toujours.
   es: Detrás, el más alto (literalmente «el más grande»), a la izquierda. Sonríe, como siempre.
   pron.es: dè*ryè‣r* … graⁿ … go‣sh … su*ri* kOm …
   it: Dietro, il più alto, a sinistra. Sorride, come sempre.
   pron.it: dè*ryè‣r* … graⁿ … go‣sc' … su*ri* kOm …
+  en: Behind, the tallest, on the left. He's smiling, as always.
+  pron.en: deh*ryeh‣r* … graⁿ … goh‣sh … soo*ree* kOm …
 - Et l'enfant ?
   es: ¿Y el niño?
   pron.es: … laⁿ*faⁿ*
   it: E il bambino?
   pron.it: … laⁿ*faⁿ*
+  en: And the child?
+  pron.en: … laⁿ*faⁿ*
 - C'est moi, au premier rang, entre deux personnes. J'avais les cheveux courts.
   es: Soy yo, en primera fila, entre dos personas. Llevaba el pelo corto.
   pron.es: … prë*mye* raⁿ aⁿtr(ë) … pèr*sOn* ža*vè* … shë*vø* ku‣r
   it: Sono io, in prima fila, tra due persone. Avevo i capelli corti.
   pron.it: … prë*mye* raⁿ aⁿtr(ë) … pèr*sOn* ža*vè* … scë*vø* ku‣r
+  en: That's me, in the front row, between two people. I had short hair.
+  pron.en: … prë*myay* raⁿ aⁿtr(ë) … pehr*sOn* ža*veh* … shë*vø* koo‣r
 - Vous ? Sur une photo si vieille ?
   es: ¿Usted? ¿En una foto tan antigua?
   pron.es: … fo*to* … vyèy
   it: Lei? Su una foto così vecchia?
   pron.it: … fo*to* … vyèy
+  en: You? In a photo as old as that?
+  pron.en: … foh*toh* … vyehï
 - Oui. J'avais six ans ce jour-là, et j'ai pleuré toute la journée. Je n'ai pas voulu sourire.
   es: Sí. Tenía seis años aquel día, y lloré todo el día. No quise sonreír.
   pron.es: … žur*la* … plø*re* … vu*lü* su*ri‣r*
   it: Sì. Avevo sei anni quel giorno, e ho pianto tutto il giorno. Non ho voluto sorridere.
   pron.it: … žur*la* … plø*re* … vu*lü* su*ri‣r*
+  en: Yes. I was six that day, and I cried all day. I didn't want to smile.
+  pron.en: … žoor*la* … plø*ray* … voo*lü* soo*ree‣r*
 - Et la dame avec le chapeau là-bas ?
   es: ¿Y la señora del sombrero, allí?
   pron.es: … dam … sha*po* …
   it: E la signora con il cappello, laggiù?
   pron.it: … dam … scia*po* …
+  en: And the lady with the hat over there?
+  pron.en: … dam … sha*poh* …
 - Je ne sais pas qui c'est, franchement.
   es: No sé quién es, la verdad.
   pron.es: … fraⁿsh*maⁿ*
   it: Non so chi sia (je ne sais pas qui c'est: non so chi è), davvero.
   pron.it: … fraⁿsc'*maⁿ*
+  en: I don't know who she is, honestly.
+  pron.en: … fraⁿsh*maⁿ*
 - Vous n'avez jamais demandé qui elle est au moins ?
   es: ¿Nunca le ha preguntado quién es, al menos?
   pron.es: … dëmaⁿ*de* …
   it: Non ha mai chiesto chi sia, almeno?
   pron.it: … dëmaⁿ*de* …
+  en: You've never asked who she is, at least?
+  pron.en: … dëmaⁿ*day* …
 - Si, à ma belle-sœur. Elle ne sait pas non plus, je crois.
   es: Sí, a mi cuñada. Ella tampoco lo sabe (literalmente «ella no sabe tampoco»), creo.
   pron.es: … sè …
   it: Sì, a mia cognata. Neanche lei lo sa, credo.
   pron.it: … sè …
+  en: Yes, to my sister-in-law. She doesn't know either, I think.
+  pron.en: … seh …
 - Elle n'est pas de la famille alors ?
   es: ¿No es de la familia, entonces?
   pron.es: … fa*miy* …
   it: Non è della famiglia, allora?
   pron.it: … fa*miy* …
+  en: So she's not part of the family?
+  pron.en: … fa*meeï* …
 - Elle est sur toutes nos photos. Personne ne la connaît.
   es: Sale en todas nuestras fotos (está sobre todas nuestras fotos). Nadie la conoce.
   pron.es: … no fo*to* … kO*nè*
   it: È in tutte le nostre foto (elle est sur toutes: è su tutte). Nessuno la conosce.
   pron.it: … no fo*to* … kO*nè*
+  en: She's in all our photos. Nobody knows her.
+  pron.en: … noh foh*toh* … kO*neh*
 
 notes.es:
 1. Beau-père es «suegro» o «padrastro», según la familia. Los parientes políticos se forman con beau- o belle-: beau-père, belle-sœur. Le père de votre mari es «el padre de su marido»: votre, «su», va con vous.
@@ -107,42 +138,68 @@ notes.it:
 7. Je ne sais pas qui c'est: savoir è «sapere», come in italiano, e qui è «chi». Je ne sais pas qui c'est è «non so chi sia». Lo hai visto nella lezione 15, con je ne sais pas.
 8. Personne ne la connaît: personne è «nessuno». Con ne davanti al verbo va al soggetto: personne ne la connaît è «nessuno la conosce». In italiano, con nessuno prima del verbo, non si mette il non: nessuno la conosce. La è «la», pronome che va davanti al verbo, come in je ne la connais pas (lezione 61).
 
+notes.en:
+1. Beau-père is "father-in-law", and the family words with beau- or belle- follow the same pattern, such as belle-sœur, "sister-in-law". Le père de votre mari is "your husband's father": votre is "your", the form that goes with vous, as in votre mari, "your husband".
+2. Belle-sœur is "sister-in-law": your husband's or your wife's sister, or your brother's wife, and English covers the same people.
+3. Qui jouait du piano: jouer de is "to play" an instrument, and de + le becomes du: jouer du piano, "to play the piano". Mon frère joue de l'accordéon uses de l' before a vowel. Jouer à is "to play" a game, as in aux cartes (lesson 23). Jouait is the imperfect, "used to play", where English says the same.
+4. C'est moi is "it's me", as in English, with the stress form moi after c'est, as in je pense à elle (lesson 61).
+5. Sur une photo si vieille: si with an adjective is "so", as in si vieille, "so old". In the dialogue it is "as old as that".
+6. J'avais six ans ce jour-là: ce jour-là is "that day", and the -là is joined to jour with a hyphen. French uses avoir for age: j'avais six ans is "I was six", literally "I had six years", in the imperfect.
+7. Je ne sais pas qui c'est: savoir is "to know" a fact, and qui is "who": je ne sais pas qui c'est is "I don't know who she is". You saw je ne sais pas in lesson 15.
+8. Personne ne la connaît: personne is "nobody", and with ne before the verb it is the subject. La is "her", placed before the verb, where English puts "her" after it: personne ne la connaît, "nobody knows her".
+9. Si is "yes" after a negative question, where oui would be wrong: vous n'avez jamais demandé… ? Si, à ma belle-sœur is "yes, to my sister-in-law". English says "yes" in both cases.
+10. J'ai pleuré toute la journée: "all day", as in lesson 30; la journée is never "a journey".
+11. Demandé is the participle of demander, "to ask", not "to demand" (exiger), as in lesson 33.
+
 ex1:
 - Ma belle-sœur est à Lyon.
   es: Mi cuñada está en Lyon.
   it: Mia cognata è a Lione.
+  en: My sister-in-law is in Lyon.
 - Mon frère joue de l'accordéon.
   es: Mi hermano toca el acordeón.
   it: Mio fratello suona la fisarmonica.
+  en: My brother plays the accordion.
 - Cette photo est très belle.
   es: Esta foto es muy bonita.
   it: Questa foto è molto bella.
+  en: This photo is really lovely.
 - Tu connais ma sœur ?
   es: ¿Conoces a mi hermana?
   it: Conosci mia sorella?
+  en: Do you know my sister?
 - Il faut un chapeau.
   es: Hace falta un sombrero.
   it: Ci vuole un cappello.
+  en: You need a hat.
 
 ex2:
 - Elle [joue] du piano.
   es: Ella toca el piano.
   it: Suona il pianoforte.
+  en: She plays the piano.
 - Mon frère avait cinq [ans].
   es: Mi hermano tenía cinco años.
   it: Mio fratello aveva cinque anni.
+  en: My brother was five years old.
 - Tu ne [sais] pas où elle est ?
   es: ¿No sabes dónde está?
   it: Non sai dov'è?
+  en: Don't you know where she is? (to a friend)
 - Je [la] connais depuis un mois.
   es: La conozco desde hace un mes.
   it: La conosco da un mese.
+  en: I've known her for a month.
 - Ce [jour]-là, il faisait beau.
   es: Aquel día hacía buen tiempo.
   it: Quel giorno faceva bel tempo.
+  en: That day the weather was nice.
 
 aside.es:
 Ya has dejado atrás más de la mitad del curso. La segunda oleada sigue haciendo su trabajo en silencio: no lo notas, pero cada lección que repites se queda un poco más.
 
 aside.it:
 Hai già superato più della metà del corso. La seconda ondata continua a fare il suo lavoro in silenzio: non te ne accorgi, ma ogni lezione che ripeti resta un po' di più.
+
+aside.en:
+You're already more than halfway through the course. The second wave keeps doing its work quietly: you don't notice it, but each lesson you repeat stays with you a little more.

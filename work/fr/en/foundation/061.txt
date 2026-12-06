@@ -6,9 +6,11 @@ bases: es it en
 numeral: Soixante et unième leçon
 numeral.pron.es: sua*saⁿt* e ü*nyèm* lë*soⁿ*
 numeral.pron.it: sua*ssaⁿt* e ü*nyèm* lë*ssoⁿ*
+numeral.pron.en: swa*ssaⁿt* ay ü*nyehm* lë*ssoⁿ*
 title: Il pense à elle
 title.es: Piensa en ella
 title.it: Pensa a lei
+title.en: He's thinking about her
 
 voices: f m f m f m f m f m f m f m f m
 
@@ -18,79 +20,110 @@ dialogue:
   pron.es: … paⁿs …
   it: A chi pensi in questo momento?
   pron.it: … paⁿs …
+  en: Who are you thinking about at the moment?
+  pron.en: … paⁿss …
 - À Julie. Je pense à elle tout le temps, même au travail, et chez moi.
   es: En Julie. Pienso en ella todo el tiempo, incluso en el trabajo, y en casa.
   pron.es: … žü*li* … paⁿs … tra*vay* …
   it: A Julie. Penso sempre a lei, anche al lavoro, e a casa.
   pron.it: … žü*li* … paⁿs … tra*vay* …
+  en: About Julie. I think about her all the time, even at work, and at home.
+  pron.en: … žü*lee* … paⁿss … tra*vaï* …
 - Tu rêves d'elle ?
   es: ¿Sueñas con ella (¿sueñas de ella?)?
   pron.es: … rè‣v dèl
   it: Sogni di lei?
   pron.it: … rè‣v dèl
+  en: Do you dream about her?
+  pron.en: … reh‣v dehl
 - Toutes les nuits, et souvent le matin aussi.
   es: Todas las noches, y a menudo por la mañana también.
   pron.es: tut … nüi … su*vaⁿ* …
   it: Tutte le notti, e spesso anche la mattina.
   pron.it: tut … nüi … su*vaⁿ* …
+  en: Every night, and often in the morning too.
+  pron.en: toot … nüee … soo*vaⁿ* …
 - Tu lui as parlé ?
   es: ¿Has hablado con ella (¿le has hablado?)?
   pron.es: … par*le*
   it: Le hai parlato?
   pron.it: … par*le*
+  en: Have you spoken to her?
+  pron.en: … par*lay*
 - Pas encore. J'ai trop peur de lui parler. Je ne sais pas quoi dire.
   es: Todavía no. Tengo demasiado miedo de hablarle. No sé qué decirle.
   pron.es: … aⁿ*kO‣r* … pœ‣r … par*le* … kua di‣r
   it: Non ancora. Ho troppa paura di parlarle. Non so cosa dirle.
   pron.it: … aⁿ*kO‣r* … pœ‣r … par*le* … kua di‣r
+  en: Not yet. I'm too scared to talk to her. I don't know what to say.
+  pron.en: … aⁿ*kO‣r* … pœ‣r … par*lay* … kwa dee‣r
 - Tu es tombé amoureux d'elle quand ?
   es: ¿Cuándo te enamoraste de ella (¿cuándo has caído enamorado de ella?)?
   pron.es: … amu*rø* …
   it: Quando ti sei innamorato di lei (tu es tombé amoureux d'elle: sei caduto innamorato di lei)?
   pron.it: … amu*rø* …
+  en: When did you fall in love with her?
+  pron.en: … amoo*rø* …
 - Mardi, dans le bus, après le travail. Il y a beaucoup de monde.
   es: El martes, en el autobús, después del trabajo. Hay mucha gente.
   pron.es: mar*di* … büs …
   it: Martedì, nell'autobus, dopo il lavoro. C'è molta gente.
   pron.it: mar*di* … büs …
+  en: Tuesday, on the bus, after work. There are a lot of people.
+  pron.en: mar*dee* … büss …
 - Tu prends toujours ce bus ?
   es: ¿Siempre coges este autobús (literalmente «tomas este autobús»)?
   pron.es: … praⁿ …
   it: Prendi sempre questo autobus?
   pron.it: … praⁿ …
+  en: Do you always take this bus?
+  pron.en: … praⁿ …
 - Non, c'est la première fois que je le prends, et ça me plaît beaucoup, le trajet est agréable.
   es: No, es la primera vez que lo cojo, y me gusta mucho (literalmente «lo tomo»), el trayecto es agradable.
   pron.es: … prë*myè‣r* … plè … tra*žè* … agre*abl*(ë)
   it: No, è la prima volta che lo prendo, e mi piace molto, il tragitto è piacevole.
   pron.it: … prë*myè‣r* … plè … tra*žè* … agre*abl*(ë)
+  en: No, it's the first time I've taken it, and I like it a lot, the journey is pleasant.
+  pron.en: … prë*myeh‣r* … pleh … tra*žeh* … agray*abl*(ë)
 - Tu la connais depuis mardi ?
   es: ¿La conoces desde el martes?
   pron.es: … kO*nè* dë*püi* …
   it: La conosci da martedì?
   pron.it: … kO*nè* dë*püi* …
+  en: Have you known her since Tuesday?
+  pron.en: … kO*neh* dë*püee* …
 - Je ne la connais pas vraiment, pas encore, je la vois seulement dans le bus.
   es: No la conozco de verdad, todavía (literalmente «no la conozco realmente»). Solo la veo en el autobús.
   pron.es: … vrè*maⁿ* … søl*maⁿ* …
   it: Non la conosco davvero, non ancora. La vedo solo sull'autobus.
   pron.it: … vrè*maⁿ* … søl*maⁿ* …
+  en: I don't really know her, not yet, I only see her on the bus.
+  pron.en: … vreh*maⁿ* … søl*maⁿ* …
 - Et elle, elle pense à toi parfois ?
   es: ¿Y ella piensa en ti, a veces?
   pron.es: … par*fua*
   it: E lei, pensa a te, a volte?
   pron.it: … par*fua*
+  en: And her, does she think about you sometimes?
+  pron.en: … par*fwa*
 - Je ne sais pas. Elle ne m'a pas vu, je crois, à cause du soleil.
   es: No lo sé. No me ha visto, creo, por culpa del sol.
   pron.es: … ma … ko‣z …
   it: Non lo so. Non mi ha visto, credo, per colpa del sole.
   pron.it: … ma … ko‣z …
+  en: I don't know. She didn't see me, I think, because of the sun.
+  pron.en: … ma … koh‣z …
 - Pourquoi ?
   es: ¿Por qué?
   it: Perché?
+  en: Why?
 - C'est la conductrice du bus.
   es: Es la conductora del autobús.
   pron.es: … koⁿdük*tris* …
   it: È la conducente dell'autobus.
   pron.it: … koⁿdük*tris* …
+  en: She's the bus driver.
+  pron.en: … koⁿdük*treess* …
 
 notes.es:
 1. Penser à: «pensar en». La preposición es à, no en: Tu penses à qui ?, «¿en quién piensas?», con qui detrás de la preposición.
@@ -112,36 +145,59 @@ notes.it:
 7. Je ne la connais pas: connaître è «conoscere», come in italiano, e si usa per le persone e i luoghi. Per sapere un fatto il francese dice savoir, come in italiano sapere. Ne ... pas circonda il verbo: je ne la connais pas. Lo hai visto nella lezione 13, con tu connais le restaurant.
 8. C'est la conductrice du bus: conductrice è il femminile di conducteur, «conducente». Il francese cambia la parola: il maschile finisce in -eur e il femminile in -trice. In italiano «conducente» è uguale per il maschile e il femminile: il conducente, la conducente.
 
+notes.en:
+1. Penser à is "to think about", and the à stays before qui, while English puts the preposition at the end: tu penses à qui ?, "who are you thinking about?"
+2. Je pense à elle: after a preposition French uses the stress forms, à elle, à toi, à moi, not à il. English does the same: "about her", "about you", "about me", never "about she".
+3. Tu rêves d'elle ?: rêver de is "to dream about", with de, as in d'elle, "about her".
+4. Tu lui as parlé ?: parler à someone is "to talk to" someone (je voudrais parler à monsieur Durand, lesson 15). Lui stands for à plus a person, and it means "to him" or "to her": the French does not show which. It goes before the auxiliary, where English puts "to her" after the verb: "have you spoken to her?".
+5. Tu es tombé amoureux d'elle quand ?: tomber amoureux de is "to fall in love with", and tomber takes être, as in lesson 58. Amoureux agrees with the subject: amoureux for a man, amoureuse for a woman. English "in love" never changes.
+6. Tu la connais depuis mardi ?: depuis is "since", and with the present it says what is still going on, as in lesson 16 (j'attends depuis vingt minutes, "I've been waiting for twenty minutes"). English uses the present perfect here too. Mardi is "Tuesday", as in lesson 30.
+7. Je ne la connais pas: connaître is "to know" a person or a place, and savoir, as in je ne sais pas, is "to know" a fact. English uses one word, "know", for both. Ne ... pas goes round the verb, and English needs "don't": "I don't know her". You saw tu connais le restaurant in lesson 13.
+8. J'ai trop peur de lui parler: avoir peur is "to be afraid", literally "to have fear", as in lesson 37 (vous n'avez pas peur de finir le paquet ?). Here it is "I'm too scared to talk to her".
+9. Ça me plaît beaucoup: "I like it a lot", literally "it pleases me a lot": the thing is the subject and the person is me.
+10. Il y a beaucoup de monde: "there are a lot of people". Beaucoup de monde is "many people", and monde here is not "the world".
+11. C'est la conductrice du bus: conductrice is the feminine of conducteur, "driver". The masculine ends in -eur and the feminine in -trice: le conducteur, la conductrice. English "driver" is the same for a man and a woman.
+
 ex1:
 - Elle pense à moi le matin.
   es: Ella piensa en mí por la mañana.
   it: Lei pensa a me la mattina.
+  en: She thinks about me in the morning.
 - Tu rêves de la mer ?
   es: ¿Sueñas con el mar?
   it: Sogni il mare?
+  en: Do you dream about the sea?
 - Je parle à ma sœur.
   es: Hablo con mi hermana.
   it: Parlo con mia sorella.
+  en: I talk to my sister.
 - Je suis tombé amoureux de ma voisine.
   es: Me enamoré de mi vecina.
   it: Mi sono innamorato della mia vicina.
+  en: I've fallen in love with my neighbour.
 - Je ne connais pas cette ville.
   es: No conozco esta ciudad.
   it: Non conosco questa città.
+  en: I don't know this city.
 
 ex2:
 - Je pense [à] toi.
   es: Pienso en ti.
   it: Penso a te.
+  en: I think about you.
 - Tu rêves [de] la mer ?
   es: ¿Sueñas con el mar?
   it: Sogni il mare?
+  en: Do you dream about the sea?
 - Paul est tombé [amoureux] de ma sœur.
   es: Paul se ha enamorado de mi hermana.
   it: Paul si è innamorato di mia sorella.
+  en: Paul has fallen in love with my sister.
 - Je [connais] Julie.
   es: Conozco a Julie.
   it: Conosco Julie.
+  en: I know Julie.
 - Elle [lui] a parlé hier.
   es: Ayer habló con él.
   it: Ieri le ha parlato.
+  en: She spoke to him yesterday.
