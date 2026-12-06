@@ -6,9 +6,11 @@ bases: es it en
 numeral: Quatre-vingt-dixième leçon
 numeral.pron.es: katrvèⁿdi*zyèm* lë*soⁿ*
 numeral.pron.it: katrvèⁿdi*zyèm* lë*ssoⁿ*
+numeral.pron.en: katrvehⁿdee*zyehm* lë*ssoⁿ*
 title: Merde !
 title.es: ¡Mucha mierda!
 title.it: In bocca al lupo!
+title.en: Break a leg!
 
 voices: m f m f m f m f m f m f m f m
 
@@ -18,76 +20,106 @@ dialogue:
   pron.es: … va … lè‣r … pø pa‣l …
   it: Come va? Hai l'aria un po' pallida, no?
   pron.it: … va … lè‣r … pø pa‣l …
+  en: Are you all right? You look a bit pale, don't you think?
+  pron.en: … va … leh‣r … pø pa‣l …
 - Oui, un peu. Je n'ai pas beaucoup dormi cette nuit.
   es: Sí, un poco. No he dormido mucho esta noche.
   pron.es: … ne … dOr*mi* …
   it: Sì, un po'. Non ho dormito molto stanotte.
   pron.it: … ne … dOr*mi* …
+  en: Yes, a bit. I didn't sleep much last night.
+  pron.en: … nay … dOr*mee* …
 - Ça ne m'étonne pas du tout.
   es: No me extraña nada.
   pron.es: … me*tOn* …
   it: Non mi stupisce affatto.
   pron.it: … me*tOn* …
+  en: That doesn't surprise me at all.
+  pron.en: … may*tOn* …
 - J'ai le trac depuis ce matin, et je n'arrive pas à me calmer.
   es: Tengo miedo escénico desde esta mañana, y no consigo calmarme.
   pron.es: … trak … na*ri‣v* … kal*me*
   it: Ho la tremarella da stamattina, e non riesco a calmarmi.
   pron.it: … trak … na*ri‣v* … kal*me*
+  en: I've had stage fright since this morning, and I can't calm down.
+  pron.en: … trak … na*ree‣v* … kal*may*
 - Tu n'es pas la seule à avoir peur, tu sais.
   es: No eres la única que tiene miedo, ¿sabes?
   pron.es: … nè … a*vua‣r* pœ‣r …
   it: Non sei l'unica ad avere paura, lo sai?
   pron.it: … nè … a*vua‣r* pœ‣r …
+  en: You're not the only one who's scared, you know.
+  pron.en: … neh … a*vwa‣r* pœ‣r …
 - Ah bon ? Même les acteurs qui jouent depuis des années ?
   es: ¿Ah, sí? ¿Hasta los actores que llevan años actuando?
   pron.es: … boⁿ … ak*tœ‣r* … žu … a*ne*
   it: Davvero? Anche gli attori che recitano da anni?
   pron.it: … boⁿ … ak*tœ‣r* … žu … a*ne*
+  en: Really? Even actors who've been acting for years?
+  pron.en: … boⁿ … ak*tœ‣r* … žoo … a*nay*
 - C'est normal. Respire.
   es: Es normal. Respira.
   pron.es: … rès*pi‣r*
   it: È normale. Respira.
   pron.it: … rès*pi‣r*
+  en: It's normal. Breathe.
+  pron.en: … rehs*pee‣r*
 - Je sais, mais j'ai les mains qui tremblent et le cœur qui bat trop vite.
   es: Ya lo sé, pero me tiemblan las manos y el corazón me late demasiado deprisa.
   pron.es: … mèⁿ … traⁿbl(ë) … kœ‣r … ba tro …
   it: Lo so, ma mi tremano le mani e il cuore batte troppo forte.
   pron.it: … mèⁿ … traⁿbl(ë) … kœ‣r … ba tro …
+  en: I know, but my hands are shaking and my heart is beating too fast.
+  pron.en: … mehⁿ … traⁿbl(ë) … kœ‣r … ba troh …
 - Regarde-moi. Tout ira bien, tu verras, je suis là.
   es: Mírame. Todo saldrá bien, ya verás, estoy aquí.
   pron.es: rëgard*mua* … i*ra* … vè*ra* …
   it: Guardami. Andrà tutto bene, vedrai, sono qui.
   pron.it: rëgard*mua* … i*ra* … vè*ra* …
+  en: Look at me. Everything will be fine, you'll see, I'm here.
+  pron.en: rëgard*mwa* … ee*ra* … veh*ra* …
 - Et si je me trompe de réplique ?
   es: ¿Y si me equivoco de réplica?
   pron.es: … troⁿp … re*plik*
   it: E se sbaglio la battuta?
   pron.it: … troⁿp … re*plik*
+  en: And what if I get my line wrong?
+  pron.en: … troⁿp … ray*pleek*
 - Tu ne te trompes pas, tu l'as répétée tous les jours.
   es: No te vas a equivocar, la has ensayado todos los días.
   pron.es: … të troⁿp … las repe*te* … žu‣r
   it: Non sbagli, l'hai ripetuta ogni giorno.
   pron.it: … të troⁿp … las repe*te* … žu‣r
+  en: You don't get it wrong, you've rehearsed it every day.
+  pron.en: … të troⁿp … lass raypay*tay* … žoo‣r
 - Dis-moi bonne chance, s'il te plaît.
   es: Deséame buena suerte, por favor (dime buena suerte).
   pron.es: di*mua* … sil … plè
   it: Augurami buona fortuna, ti prego (dimmi buona fortuna).
   pron.it: di*mua* … sil … plè
+  en: Tell me good luck, please.
+  pron.en: dee*mwa* … seel … pleh
 - Au théâtre, on ne dit pas bonne chance. On dit merde. Alors, merde ! Ça porte bonheur, je t'assure.
   es: En el teatro no se dice buena suerte. Se dice mucha mierda. Pues eso, ¡mucha mierda! Da suerte, te lo aseguro.
   pron.es: … te*a‣tr*(ë) … mèrd a*lO‣r* … pOrt bO*nœ‣r* … ta*sü‣r*
   it: A teatro non si dice buona fortuna. Si dice merda. Allora, merda! Porta fortuna, te lo assicuro.
   pron.it: … te*a‣tr*(ë) … mèrd a*lO‣r* … pOrt bO*nœ‣r* … ta*ssü‣r*
+  en: In the theatre you don't say good luck. You say merde. So, merde! It brings luck, I assure you.
+  pron.en: … tay*a‣tr*(ë) … mehrd a*lO‣r* … pOrt bO*nœ‣r* … ta*ssü‣r*
 - Merci. C'est ma première fois sur scène, devant tout ce public.
   es: Gracias. Es mi primera vez en el escenario, delante de todo este público.
   pron.es: … prë*myè‣r* … sü‣r … dë*vaⁿ* … pü*blik*
   it: Grazie. È la mia prima volta sul palco, davanti a tutto questo pubblico.
   pron.it: … prë*myè‣r* … sü‣r … dë*vaⁿ* … pü*blik*
+  en: Thanks. It's my first time on stage, in front of this whole audience.
+  pron.en: … prë*myeh‣r* … sü‣r … dë*vaⁿ* … pü*bleek*
 - Moi aussi. Je suis le metteur en scène.
   es: Yo también. Soy el director de escena.
   pron.es: … mè*tœ‣r* …
   it: Anch'io. Sono il regista.
   pron.it: … mè*tœ‣r* …
+  en: Me too. I'm the director.
+  pron.en: … meh*tœ‣r* …
 
 notes.es:
 1. Avoir le trac: tener miedo escénico, los nervios antes de salir a escena.
@@ -107,36 +139,57 @@ notes.it:
 6. C'est ma première fois sur scène: sur scène è «sul palco», la scena in cui si sale a recitare; la scène è anche «la scena» di un'opera, come in italiano.
 7. Moi aussi. Je suis le metteur en scène: in francese il pronome viene prima di aussi, «moi aussi»; in italiano anche sta prima, «anch'io», come nella lezione 26. Il metteur en scène è «il regista», chi mette in scena lo spettacolo.
 
+notes.en:
+1. Tu as l'air un peu pâle: avoir l'air is "to look" or "to seem" (lesson 43, vous avez l'air sérieux): French uses avoir, "to have the air of", where English uses "look".
+2. Avoir le trac: "to have stage fright", the nerves before going on stage. Avoir peur, "to be scared", also uses avoir, where English uses "be".
+3. J'ai le trac depuis ce matin, des acteurs qui jouent depuis des années: depuis with the present is the English present perfect, "I've had stage fright since this morning", "who've been acting for years", as in lesson 16.
+4. Respire, regarde-moi, dis-moi: respire is the tu imperative of respirer, and an -er verb loses the -s of tu respires. After the imperative, moi follows the verb, joined by a hyphen: regarde-moi, "look at me"; dis-moi, "tell me".
+5. Au théâtre, on ne dit pas bonne chance. On dit merde: in the theatre people do not wish good luck; they say merde. In English the same kind of wish is "break a leg", the title of this lesson.
+6. Alors, merde !: here alors means "so" or "well", not "then": "So, merde!"
+7. Merci: the answer to merde is merci, "thank you", for the wish.
+8. C'est ma première fois sur scène: sur scène is "on stage". La scène is also "the scene" of a play.
+9. Moi aussi. Je suis le metteur en scène: le metteur en scène is "the director", the person who stages a play. Moi aussi is "me too", as in lesson 11.
+
 ex1:
 - Tu as le trac ?
   es: ¿Tienes miedo escénico?
   it: Hai la tremarella?
+  en: Do you have stage fright?
 - Tu es le metteur en scène ?
   es: ¿Eres el director de escena?
   it: Sei il regista?
+  en: Are you the director?
 - C'est ta première fois ?
   es: ¿Es tu primera vez?
   it: È la tua prima volta?
+  en: Is it your first time?
 - Merci, c'est normal.
   es: Gracias, es normal.
   it: Grazie, è normale.
+  en: Thanks, it's normal.
 - Merde, alors !
   es: ¡Mierda, pues!
   it: Merda, allora!
+  en: Well, merde!
 
 ex2:
 - Elle a le [trac].
   es: Tiene miedo escénico.
   it: Ha la tremarella.
+  en: She has stage fright.
 - [Respire], c'est ta première fois.
   es: Respira, es tu primera vez.
   it: Respira, è la tua prima volta.
+  en: Breathe, it's your first time. (to a friend)
 - Au théâtre, on ne dit pas bonne chance, on dit [merde].
   es: En el teatro no se dice buena suerte, se dice mierda.
   it: A teatro non si dice buona fortuna, si dice merda.
+  en: In the theatre you don't say good luck, you say merde.
 - C'est ma [première] fois au théâtre.
   es: Es mi primera vez en el teatro.
   it: È la mia prima volta a teatro.
+  en: It's my first time at the theatre.
 - Il est le [metteur] en scène aussi.
   es: Él también es el director de escena.
   it: Anche lui è il regista.
+  en: He's the director too.

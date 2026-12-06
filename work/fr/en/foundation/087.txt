@@ -6,9 +6,11 @@ bases: es it en
 numeral: Quatre-vingt-septième leçon
 numeral.pron.es: katrvèⁿsè*tyèm* lë*soⁿ*
 numeral.pron.it: katrvèⁿsè*tyèm* lë*ssoⁿ*
+numeral.pron.en: katrvehⁿsseh*tyehm* lë*ssoⁿ*
 title: De quoi s'agit-il ?
 title.es: ¿De qué se trata?
 title.it: Di che si tratta?
+title.en: What's it about?
 
 voices: m f m f m f m f m f m f m f m f m
 
@@ -18,90 +20,126 @@ dialogue:
   pron.es: boⁿ*sua‣r* ma*dam* po*lis* … sa*ži* … vOtr(ë) vua*zèⁿ* … süi dezo*le* … deraⁿ*že*
   it: Buonasera, signora. Polizia. Si tratta del suo vicino. Mi dispiace disturbarla.
   pron.it: boⁿ*sua‣r* ma*dam* po*lis* … sa*ži* … vOtr(ë) vua*zèⁿ* … süi dezo*le* … deraⁿ*že*
+  en: Good evening, madam. Police. It's about your neighbour. I'm sorry to disturb you.
+  pron.en: boⁿ*sswa‣r* ma*dam* poh*leess* … sa*žee* … vOtr(ë) vwa*zehⁿ* … süee dayzoh*lay* … dayraⁿ*žay*
 - De quoi s'agit-il ?
   es: ¿De qué se trata?
   it: Di che si tratta?
+  en: What's it about?
 - Il s'est plaint du bruit, la nuit, plusieurs fois.
   es: Se ha quejado del ruido, de noche, varias veces.
   pron.es: … sè plèⁿ … brüi … plü*zyœ‣r* fua
   it: Si è lamentato del rumore, di notte, più volte.
   pron.it: … sè plèⁿ … brüi … plü*zyœ‣r* fua
+  en: He's complained about the noise, at night, several times.
+  pron.en: … seh plehⁿ … brüee … plü*zyœ‣r* fwa
 - Du bruit ? Quel bruit ? Je ne fais rien d'anormal, je vous assure.
   es: ¿Ruido? ¿Qué ruido? No hago nada raro, se lo aseguro.
   pron.es: … kèl … fè … danOr*mal* … a*sü‣r*
   it: Rumore? Quale rumore? Non faccio niente di strano, glielo assicuro.
   pron.it: … kèl … fè … danOr*mal* … a*ssü‣r*
+  en: The noise? What noise? I'm not doing anything unusual, I assure you.
+  pron.en: … kehl … feh … danOr*mal* … a*ssü‣r*
 - Il s'agirait d'un piano, d'après lui.
   es: Al parecer, se trata (se trataría) de un piano, según él.
   pron.es: … saži*rè* dœⁿ pya*no* da*prè* …
   it: Si tratterebbe di un pianoforte, a quanto dice lui.
   pron.it: … saži*rè* dœⁿ pya*no* da*prè* …
+  en: According to him, it seems to be a piano.
+  pron.en: … sažee*reh* dœⁿ pya*noh* da*preh* …
 - Je joue du piano, c'est vrai, je m'entraîne tous les soirs, et c'est ma passion.
   es: Sí, toco el piano (juego del piano), es verdad, practico todas las noches, y es mi pasión.
   pron.es: … žu … maⁿ*trèn* tu le sua‣r … ma pa*syoⁿ*
   it: Sì, suono il pianoforte (gioco del piano), è vero, mi esercito tutte le sere, ed è la mia passione.
   pron.it: … žu … maⁿ*trèn* tu le sua‣r … ma pa*ssyoⁿ*
+  en: I play the piano, it's true, I practise every evening, and it's my passion.
+  pron.en: … žoo … maⁿ*trehn* too lay swa‣r … ma pa*ssyoⁿ*
 - Vous jouez longtemps ?
   es: ¿Toca usted mucho rato?
   pron.es: … žue loⁿ*taⁿ*
   it: Suona a lungo?
   pron.it: … žue loⁿ*taⁿ*
+  en: Do you play for long?
+  pron.en: … žway loⁿ*taⁿ*
 - Jusqu'à minuit, d'habitude, mais hier j'ai oublié l'heure.
   es: Hasta medianoche, normalmente, pero ayer se me olvidó la hora.
   pron.es: žüs*ka* mi*nüi* dabi*tüd* … yè‣r že ubli*e* lœ‣r
   it: Fino a mezzanotte, di solito, ma ieri ho dimenticato l'ora.
   pron.it: žüs*ka* mi*nüi* dabi*tüd* … yè‣r že ubli*e* lœ‣r
+  en: Until midnight, usually, but yesterday I forgot the time.
+  pron.en: žüs*ka* mee*nüee* dabee*tüd* … yeh‣r žay ooblee*ay* lœ‣r
 - À une heure du matin ?
   es: ¿A la una de la madrugada (de la mañana)?
   pron.es: … œ‣r …
   it: All'una di notte (del mattino)?
   pron.it: … œ‣r …
+  en: At one in the morning?
+  pron.en: … œ‣r …
 - Il s'agit d'un concours. Il est demain, et c'est très important pour moi.
   es: Es por un concurso. Es mañana, y es muy importante para mí.
   pron.es: … koⁿ*ku‣r* … èⁿpOr*taⁿ* …
   it: Si tratta di un concorso. È domani, ed è molto importante per me.
   pron.it: … koⁿ*ku‣r* … èⁿpOr*taⁿ* …
+  en: It's about a competition. It's tomorrow, and it's very important to me.
+  pron.en: … koⁿ*koo‣r* … ehⁿpOr*taⁿ* …
 - Vous jouez seule, ou avec quelqu'un ?
   es: ¿Toca usted sola, o con alguien?
   pron.es: … sœl …
   it: Suona da sola, o con qualcuno?
   pron.it: … sœl …
+  en: Do you play on your own, or with someone?
+  pron.en: … sœl …
 - Seule, mais je joue très fort, je le reconnais.
   es: Sola, pero toco muy fuerte, lo reconozco.
   pron.es: … fO‣r … rëkO*nè*
   it: Da sola, ma suono molto forte, lo riconosco.
   pron.it: … fO‣r … rëkO*nè*
+  en: On my own, but I play very loudly, I admit it.
+  pron.en: … fO‣r … rëkO*neh*
 - Je comprends. Mais il faut jouer moins fort, surtout la nuit.
   es: Lo entiendo. Pero hay que tocar (hace falta jugar) menos fuerte, sobre todo de noche.
   pron.es: … koⁿ*praⁿ* … fo … muèⁿ … sür*tu* …
   it: Capisco. Ma bisogna suonare meno forte, soprattutto di notte.
   pron.it: … koⁿ*praⁿ* … fo … muèⁿ … sür*tu* …
+  en: I understand. But you have to play less loudly, especially at night.
+  pron.en: … koⁿ*praⁿ* … foh … mwehⁿ … sür*too* …
 - Je jouerai plus doucement, promis.
   es: Tocaré más suavemente, lo prometo.
   pron.es: … žure … dus*maⁿ* pro*mi*
   it: Suonerò più dolcemente, lo prometto.
   pron.it: … žure … dus*maⁿ* pro*mi*
+  en: I'll play more softly, I promise.
+  pron.en: … žooray … doos*maⁿ* proh*mee*
 - Merci. Bonne chance pour le concours, et bonne soirée, madame.
   es: Gracias. Buena suerte en el concurso, y buenas noches, señora.
   pron.es: … shaⁿs … sua*re* …
   it: Grazie. Buona fortuna per il concorso, e buona serata, signora.
   pron.it: … sciaⁿs … sua*re* …
+  en: Thank you. Good luck with the competition, and good evening, madam.
+  pron.en: … shaⁿss … swa*ray* …
 - Merci. Le voisin aussi y participe.
   es: Gracias. El vecino también participa en él (participa allí).
   pron.es: … parti*sip*
   it: Grazie. Anche il vicino ci partecipa.
   pron.it: … parti*ssip*
+  en: Thank you. The neighbour takes part in it too.
+  pron.en: … partee*sseep*
 - Ah. Je comprends mieux sa plainte.
   es: Ah. Ahora entiendo mejor su queja.
   pron.es: … plèⁿt
   it: Ah. Capisco meglio la sua lamentela.
   pron.it: … plèⁿt
+  en: Ah. I understand his complaint better.
+  pron.en: … plehⁿt
 
 sounds.es:
 1. Plaint se dice plèⁿ: la ain es la nasal èⁿ, y la -t final no suena. Plainte, el nombre, se dice plèⁿt: ahí la t sí suena.
 
 sounds.it:
 1. Plaint si dice plèⁿ: la ain è la nasale èⁿ, e la -t finale non si sente. Plainte, il nome, si dice plèⁿt: qui la t si sente.
+
+sounds.en:
+1. Plaint is plehⁿ: the ain is the nasal ehⁿ, and the final -t is silent. Plainte, the noun, is plehⁿt: here the t is said.
 
 notes.es:
 1. Il s'agit de votre voisin: il s'agit de es «se trata de». Solo se usa con il: il s'agit de. En la pregunta De quoi s'agit-il ?, el pronombre il va detrás del verbo (inversión), y el verbo queda entre s' y -il.
@@ -123,42 +161,65 @@ notes.it:
 7. Le voisin aussi y participe: participer à è «partecipare a»; y sostituisce à più una cosa, come nella lezione 78, e non si usa con una persona. Va davanti al verbo: y participe, «ci partecipa».
 8. Je comprends mieux sa plainte: mieux è «meglio»; sa è «sua», del vicino, e concorda con plainte, femminile, come in italiano suo e sua concordano con ciò che è posseduto: sa plainte, «la sua lamentela».
 
+notes.en:
+1. Il s'agit de votre voisin: il s'agit de means "it's about", and it is used only with il. In De quoi s'agit-il ?, il goes after the verb (inversion), as English does in "What is it about?"
+2. Il s'est plaint du bruit: se plaindre de means "to complain about". It is a reflexive verb, in the passé composé with être: il s'est plaint, "he has complained". Du is de + le, so se plaint du bruit is "complains about the noise".
+3. Du bruit ? Quel bruit ?: in the question, du bruit repeats the noun, and English says "The noise?" Quel, "what", goes before the noun and agrees with it: quel bruit, masculine, "What noise?"
+4. Il s'agirait d'un piano: the conditional reports something without confirming it: "according to him, it seems to be a piano". English says "it seems" or "apparently" instead.
+5. Je joue du piano: jouer de means "to play" an instrument. Du is de + le, as in note 2, and it is not the partitive here: "I play the piano".
+6. Il faut jouer moins fort, je jouerai plus doucement: moins means "less" and plus means "more", and both go before the adverb: moins fort, "less loudly"; plus doucement, "more softly". Plus is said plü before a consonant: plü doucement.
+7. Le voisin aussi y participe: participer à means "to take part in". Y replaces à plus a thing, as in lesson 78, and is not used with a person. It goes before the verb: y participe, "takes part in it".
+8. Je comprends mieux sa plainte: mieux means "better". Sa means "his" here, because the neighbour is a man, but in French it agrees with plainte, feminine: sa plainte, "his complaint".
+
 ex1:
 - Il s'agit de ma voiture.
   es: Se trata de mi coche.
   it: Si tratta della mia macchina.
+  en: It's about my car.
 - Elle s'est plainte du voisin.
   es: Ella se quejó del vecino.
   it: Si è lamentata del vicino.
+  en: She complained about the neighbour.
 - Il faut jouer plus doucement.
   es: Hay que tocar más suavemente.
   it: Bisogna suonare più dolcemente.
+  en: You have to play more softly.
 - Je comprends mieux maintenant.
   es: Ahora lo entiendo mejor.
   it: Adesso capisco meglio.
+  en: I understand better now.
 - Le concours est demain.
   es: El concurso es mañana.
   it: Il concorso è domani.
+  en: The competition is tomorrow.
 
 ex2:
 - Il [s'agit] de mon voisin.
   es: Se trata de mi vecino.
   it: Si tratta del mio vicino.
+  en: It's about my neighbour.
 - Le chef [s'est] plaint du concours.
   es: El jefe se quejó del concurso.
   it: Il capo si è lamentato del concorso.
+  en: The boss has complained about the competition.
 - Tu joues [du] piano ?
   es: ¿Tocas el piano?
   it: Suoni il pianoforte?
+  en: Do you play the piano?
 - Il joue [plus] fort.
   es: Toca más fuerte.
   it: Suona più forte.
+  en: He plays more loudly.
 - Le chef aussi y [participe].
   es: El jefe también participa en él.
   it: Anche il capo ci partecipa.
+  en: The boss takes part in it too.
 
 culture.es:
 En Francia, el ruido que molesta por la noche es una infracción, el tapage nocturne, y la policía puede intervenir, como en esta escena. Muchos edificios tienen además su propio reglamento de convivencia, que fija horas de silencio y se llama règlement de copropriété.
 
 culture.it:
 In Francia il rumore che disturba di notte è un'infrazione, il tapage nocturne, e la polizia può intervenire, come in questa scena. Molti condomini hanno anche un regolamento proprio, che può fissare le ore di silenzio e si chiama règlement de copropriété, come il regolamento di condominio in Italia.
+
+culture.en:
+In France noise that disturbs people at night is an offence, called the tapage nocturne, and the police can step in, as in this scene. Many buildings also have their own rules, which set quiet hours; these are the règlement de copropriété, the co-ownership rules.

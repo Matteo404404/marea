@@ -403,3 +403,11 @@ These were added to the Italian briefs after their weekly reviews; they hold for
 - Translate what the French says: tant mieux pour vous is "so much the better for you" (not "lucky"); le bleu is "the blue cheese"; une odeur particulière is "a distinctive smell".
 - Never state an English habit you cannot check ("a company is it", "beddy-byes"); cut it. In a revision table the English column translates the row's own sentence (sont fermés depuis trois jours: "are closed"), and a rule about on or the passive quotes an example that is in the table.
 - A new British word (le linge = the washing) gets its American word once in a note.
+
+## Rules added after week 13
+
+- Cite the lesson of the exact quoted form with first_seen.py, never the Spanish number (Vous êtes seul is lesson 38; depuis with the present is lesson 16).
+- A French sentence with no "now", "still" or "do" gets none in English (Je comprends mieux sa plainte: "I understand his complaint better"); a conditional of hearsay (il s'agirait) is "it seems to be" or "apparently it's", never a literal "it would be".
+- Two French words never share one English word (émouvants and bouleversante: "moving" and "overwhelming"); keep one singular or plural (une réplique: "my line").
+- Do not call a word a false friend when no English reader would confuse it (l'essence); a note on si after a negative question says French needs si, never oui, and does not claim English does the same.
+- In a sound note, quote the letters said (sc before e is one ss sound) and not a comparison the word cannot support; a note on avoir l'air, avoir peur and depuis + present is due when the dialogue has them.
