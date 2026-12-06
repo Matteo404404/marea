@@ -1,2 +1,5 @@
 - fr Foundation 49: notes.es and notes.it say devoir + être always means probability (false: je dois être à Lyon = obligation). Found by the en→fr review, 2026-12-06; FIXED in the working copy before the merge.
 - fr Foundation 98 (revision, notes.es/it table 1): says ils font has stem fass-; false, fass- is an irregular subjunctive stem. Found by the en→fr week 14 review, 2026-12-06; FIXED in the working copy before the merge.
+- fr Perfectionnement 26: es/it note 3 said relou is not verlan (it is, of lourd). FIXED in the working copy, 2026-12-06.
+- fr Perfectionnement 49 (revision tables, es side, maybe it): sentence numbers off (e.g. lesson 44 sentence 13). FIXED in the working copy (Sonnet, checked by count), 2026-12-06.
+- fr Perfectionnement 43, es note on sentence 13: «chocolatina» used wrongly: checked, the note is right (a small chocolate bar in Spain); nothing to do.
