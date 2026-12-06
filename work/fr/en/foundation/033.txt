@@ -6,50 +6,65 @@ bases: es it en
 numeral: Trente-troisième leçon
 numeral.pron.es: traⁿttrua*zyèm* lë*soⁿ*
 numeral.pron.it: traⁿttrua*zyèm* lë*ssoⁿ*
+numeral.pron.en: traⁿttrwa*zyehm* lë*ssoⁿ*
 title: Vous connaissez quelqu'un ?
 title.es: ¿Conoce a alguien?
 title.it: Conosce qualcuno?
+title.en: Do you know anyone?
 
 voices: f m f m f m f m f m f m
 dialogue:
 - Vous connaissez quelqu'un qui parle espagnol ? J'ai un document à traduire.
   es: ¿Conoce a alguien que hable español? (que habla) Tengo un documento que traducir.
   it: Conosce qualcuno che parla spagnolo? Ho un documento da tradurre.
+  en: Do you know anyone who speaks Spanish? I have a document to translate.
 - Oui, je connais madame Leroy, je la vois tous les jours au bureau.
   es: Sí, conozco a la señora Leroy, la veo todos los días en la oficina.
   it: Sì, conosco la signora Leroy, la vedo tutti i giorni in ufficio.
+  en: Yes, I know Mrs Leroy, I see her every day at the office.
 - Elle sait traduire un texte, en espagnol aussi ?
   es: ¿Sabe traducir un texto, también en español?
   it: Sa tradurre un testo, anche in spagnolo?
+  en: Does she know how to translate a text, in Spanish too?
 - Elle sait tout faire, elle connaît tellement de choses.
   es: Sabe hacer de todo, conoce muchísimas cosas.
   it: Sa fare di tutto, conosce tantissime cose (conosce tante cose).
+  en: She knows how to do everything, and she knows so many things.
 - Elle est où maintenant ? Je vais la voir aujourd'hui.
   es: ¿Dónde está ahora? La voy a ver hoy.
   it: Dov'è adesso? La vedrò oggi.
+  en: Where is she now? I'm going to see her today.
 - Au troisième étage, à côté de l'ascenseur, dans la salle de réunion.
   es: En la tercera planta, al lado del ascensor, en la sala de reuniones.
   it: Al terzo piano, accanto all'ascensore, nella sala riunioni.
+  en: On the third floor, next to the lift, in the meeting room.
 - Ah, bon, et elle est libre cet après-midi ?
   es: Ah, ¿y está libre esta tarde?
   it: Ah, bene, ed è libera questo pomeriggio?
+  en: Oh, right, and is she free this afternoon?
 - Je ne sais pas. Elle a une réunion importante, avec des clients.
   es: No lo sé. Tiene una reunión importante, con unos clientes.
   it: Non lo so. Ha una riunione importante, con dei clienti.
+  en: I don't know. She has an important meeting, with clients.
 - Vous pouvez lui demander ? C'est important, pour le document.
   es: ¿Puede preguntarle? Es importante, para el documento.
   it: Può chiederle? È importante, per il documento.
+  en: Can you ask her? It's important, for the document.
 - Je ne peux pas, c'est sûrement impossible.
   es: No puedo, seguramente es imposible.
   it: Non posso, è sicuramente impossibile.
+  en: I can't, it's probably impossible.
 - Pourquoi ?
   es: ¿Por qué?
   it: Perché?
+  en: Why?
 - C'est ma chef. On ne lui demande rien, on attend.
   es: Es mi jefa. A ella no se le pregunta nada: se espera.
   pron.es: … dë*maⁿd* … a*taⁿ*
   it: È il mio capo. A lei non si chiede niente, si aspetta.
   pron.it: … dë*maⁿd* … a*taⁿ*
+  en: She's my boss. You don't ask her anything, you wait.
+  pron.en: … dë*maⁿd* … a*taⁿ*
 
 sounds.es:
 1. Connaissez se dice kOnè*se*: la -ss- suena s, y la -ez final suena e, como en finissez de la lección 25.
@@ -60,6 +75,11 @@ sounds.it:
 1. Connaissez si dice kOnè*sse*: la -ss- si dice s semplice, senza allungarla come in «sasso», e la -ez finale suona e chiusa, come in «sera», come in finissez (lezione 25).
 2. Quelqu'un si dice kèl*kœⁿ*: la qu suona k, come in «casa», e la -un finale è la nasale œⁿ, senza la n.
 3. Troisième si dice trua*zyèm*: la oi suona ua, come in «quando», e la s tra due vocali è sonora, come in «sbaglio», non la z di «zio».
+
+sounds.en:
+1. Connaissez is kOneh*ssay*: the -ss- is ss, never z, and the final -ez is ay, as in finissez (lesson 25).
+2. Quelqu'un is kehl*kœⁿ*: the qu is k, never kw, and the final -un is the nasal œⁿ, with no n said.
+3. Troisième is trwa*zyehm*: the oi is wa, and the s between two vowels is z, the z of zoo, as in française (lesson 2).
 
 notes.es:
 1. Vous connaissez quelqu'un qui parle espagnol ?: connaître es «conocer», con personas y lugares, y savoir es «saber», con hechos y con saber hacer algo. Es la misma división que en español: conocer y saber.
@@ -81,42 +101,64 @@ notes.it:
 7. C'est ma chef. On ne lui demande rien, on attend: chef al femminile è la chef, con l'articolo che cambia; in italiano si dice di solito «il mio capo» anche per una donna. Rien è «niente», con ne intorno al verbo, come pas. On è «si» in questa frase, come in italiano: on attend è «si aspetta».
 8. Quelqu'un e rien compaiono qui, come «qualcuno» e «niente». Personne («nessuno») e quelque chose («qualcosa») sono della stessa famiglia: ne ... personne lo vedremo più avanti.
 
+notes.en:
+1. Vous connaissez quelqu'un qui parle espagnol ?: connaître is "to know" people and places, and savoir is "to know" facts and how to do something. English uses one word, "know", for both, so the French split is the one to learn.
+2. Quelqu'un is "someone" or "somebody", and qui is the subject relative of parle, "who", as in les gens qui sont gentils (lesson 26): "someone who speaks Spanish". French never drops qui.
+3. Je connais madame Leroy: "I know Mrs Leroy", with connaître for a person and no preposition before her name.
+4. Elle sait traduire ? Elle sait tout faire: savoir with a verb is "to know how to": elle sait traduire is "she knows how to translate". Tout is "everything", so tout faire is "to do everything".
+5. Au troisième étage, à côté de l'ascenseur: étage is "floor", and troisième is "third". Au is à + le, "on the third floor". The ascenseur is the "lift" (American "elevator").
+6. Vous pouvez lui demander ? Je ne peux pas: demander is "to ask", not "to demand", which is exiger. Lui is "her" here and comes before the verb, as in tu lui envoies (lesson 31); English puts "her" after "ask".
+7. C'est ma chef. On ne lui demande rien, on attend: chef is written the same for both genders, so it is ma chef for a woman and mon chef for a man, "my boss". On is "you" or "people" here: on attend is "you wait". Attendre is "to wait", never "to attend" (assister à). Ne ... rien is "nothing", or "not ... anything" after an English negative verb: on ne lui demande rien is "you don't ask her anything".
+
 ex1:
 - Je connais quelqu'un à Lyon.
   es: Conozco a alguien en Lyon.
   it: Conosco qualcuno a Lione.
+  en: I know someone in Lyon.
 - Elle sait faire la cuisine, madame ?
   es: ¿Sabe cocinar, señora?
   it: Sa cucinare, signora?
+  en: Does she know how to cook, madam?
 - Il est au troisième étage, monsieur.
   es: Está en la tercera planta, señor.
   it: È al terzo piano, signore.
+  en: He's on the third floor, sir.
 - Je ne sais pas traduire, monsieur.
   es: No sé traducir, señor.
   it: Non so tradurre, signore.
+  en: I don't know how to translate, sir.
 - Vous pouvez traduire, madame ?
   es: ¿Puede traducir, señora?
   it: Può tradurre, signora?
+  en: Can you translate, madam?
 
 ex2:
 - Tu [connais] monsieur Leroy ?
   es: ¿Conoces al señor Leroy?
   it: Conosci il signor Leroy?
+  en: Do you know Mr Leroy? (to a friend)
 - Je [sais] faire la cuisine.
   es: Sé cocinar.
   it: So cucinare.
+  en: I know how to cook.
 - Mon chef sait [tout].
   es: Mi jefe lo sabe todo.
   it: Il mio capo sa tutto.
+  en: My boss knows everything.
 - Je ne peux pas [lui] demander.
   es: No puedo preguntarle.
   it: Non posso chiederle.
+  en: I can't ask her.
 - Je ne sais [rien].
   es: No sé nada.
   it: Non so niente.
+  en: I know nothing.
 
 culture.es:
 En Francia la planta baja se llama le rez-de-chaussée, y los pisos se cuentan desde el primero que está encima, como en España: le premier étage es el primer piso.
 
 culture.it:
 In Francia il pianterreno si chiama rez-de-chaussée, e i piani si contano a partire dal primo sopra, come in Italia: le premier étage è il primo piano.
+
+culture.en:
+In France the ground floor is le rez-de-chaussée, and the floors are counted from the first one above it, as in Britain: le premier étage is the first floor.

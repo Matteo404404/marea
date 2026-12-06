@@ -340,3 +340,11 @@ These were added to the Italian briefs after their weekly reviews; they hold for
 - A note never promises ("we will come back to it") and never adds a fact that is not in the lesson (a letter is une lettre, la livre is a pound): comment on the lesson's own words.
 - Translate the tense the French uses (on arrive fatigués is "we arrive tired", not "we'd arrive"), and use a plain British phrase for the weather ("The weather's nice", not "It's nice out").
 - When a dialogue verb is a false friend from the table (rester, attendre), write a note for it; a sound point must be a real English difficulty (toujours: the final r), not a spelling remark such as a double letter.
+
+## Rules added after week 5
+
+- A sound note quotes the figure of the sound said, not the spelling (the -ille of Séville is eel, not "il"), and names the real letters (the oû of août); never a double-letter remark, and never a point already made in the same lesson.
+- Translate the verb the French has: je cherche dans mon agenda is "I'm looking in my diary"; il a son téléphone is "he has his phone", with nothing added ("on him").
+- An ex2 blank that depends on tu or vous needs the hint even when the French subject shows it (Tu regardes [ton] écran: "(to a friend)"); possessives ton, ta, tes agree with the thing owned.
+- A note names only the words of its own lesson (no seasons in a lesson on August, no personne before it appears) and never makes up an English contrast (maintenant / maintain, "What do you do?"); do not add a filler "as in English" where nothing would be expected to differ.
+- A dialogue word from the false-friend table (attendre, journée) gets its note in that lesson; a borrowed word (week-end, rendez-vous) is named in one short sentence.

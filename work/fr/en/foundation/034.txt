@@ -6,50 +6,65 @@ bases: es it en
 numeral: Trente-quatrième leçon
 numeral.pron.es: traⁿtkatri*èm* lë*soⁿ*
 numeral.pron.it: traⁿtkatri*èm* lë*ssoⁿ*
+numeral.pron.en: traⁿtkatree*ehm* lë*ssoⁿ*
 title: Donnez-moi ça !
 title.es: ¡Deme eso!
 title.it: Mi dia quello!
+title.en: Give me that!
 
 voices: f m f m f m f m f m f m
 dialogue:
 - Donne-moi ton téléphone, s'il te plaît, à table, pendant tout le repas.
   es: Dame tu móvil, por favor, en la mesa, durante toda la comida.
   it: Dammi il tuo telefono, per favore, a tavola, durante tutto il pranzo.
+  en: Give me your phone, please, at the table, during the whole meal.
 - Pourquoi ? Mes amis veulent une réponse, laisse-moi répondre tout de suite.
   es: ¿Por qué? Mis amigos quieren una respuesta, déjame contestar enseguida.
   it: Perché? I miei amici vogliono una risposta, lasciami rispondere subito.
+  en: Why? My friends want an answer, let me answer straight away.
 - Parce que tu ne manges pas, et tu vas perdre des forces.
   es: Porque no comes, y vas a perder fuerzas.
   pron.es: … maⁿž … pèrdr(ë) … fOrs
   it: Perché non mangi, e perdi le forze.
   pron.it: … maⁿž … pèrdr(ë) … fOrs
+  en: Because you're not eating, and you're going to lose your strength.
+  pron.en: … maⁿž … pehrdr(ë) … fOrs
 - Je mange ! Arrête, je mange, tu vois bien, ma soupe est presque finie.
   es: ¡Como! Para, que como, ya lo ves (ves bien), mi sopa está casi terminada.
   it: Mangio! Smettila, mangio, lo vedi (vedi bene), la mia minestra è quasi finita.
+  en: I'm eating! Stop it, I'm eating, you can see that, my soup is nearly finished.
 - Alors mange, le repas va être froid, c'est dommage.
   es: Pues come, que la comida se va a enfriar (la comida va a ser fría), qué pena.
   it: Allora mangia, il pranzo si raffredda, peccato.
+  en: Then eat, the meal's going to be cold, it's a shame.
 - Il est très bon, maman, c'est le meilleur repas de la semaine.
   es: Está muy buena, mamá, es la mejor comida de la semana.
   it: È molto buono, mamma, è il pranzo migliore della settimana.
+  en: It's very good, Mum, it's the best meal of the week.
 - Tu regardes ton écran. Mange ! Comme ça, tu ne manges rien.
   es: Miras la pantalla. ¡Come! Así no comes nada.
   it: Guardi lo schermo. Mangia! Così non mangi niente.
+  en: You're looking at your screen. Eat! Like this, you're not eating anything.
 - Je parle à mes amis, maman, je ne fais rien de mal.
   es: Hablo con mis amigos, mamá, no hago nada malo.
   it: Parlo con i miei amici, mamma, non faccio niente di male.
+  en: I'm talking to my friends, Mum, I'm not doing anything wrong.
 - Je te laisse parler après le repas, mon grand.
   es: Te dejo hablar después de comer, cariño.
   it: Ti lascio parlare dopo il pranzo, tesoro.
+  en: I'll let you talk after the meal, my boy.
 - Bon, prends-le. Tiens, pour un petit moment.
   es: Bueno, cógelo. Toma, por un ratito.
   it: Va bene, prendilo. Tieni, per un momento.
+  en: All right, take it. Here, for a little while.
 - Merci. Maintenant, mange, et mets ta serviette sur tes genoux.
   es: Gracias. Ahora, come, y ponte la servilleta en las rodillas.
   it: Grazie. Adesso, mangia, e mettiti il tovagliolo sulle ginocchia.
+  en: Thanks. Now eat, and put your napkin on your knees.
 - Mais toi, tu regardes mon téléphone !
   es: ¡Pero tú miras mi móvil!
   it: Ma tu guardi il mio telefono!
+  en: But you, you're looking at my phone!
 
 sounds.es:
 1. Écran se dice e*kraⁿ*: la é es una e cerrada, y la -an final es la nasal aⁿ, sin n.
@@ -58,6 +73,10 @@ sounds.es:
 sounds.it:
 1. Écran si dice e*kraⁿ*: la é è una e chiusa, come in «sera», e la -an finale è la nasale aⁿ, senza la n.
 2. Donne-moi si dice dOn*mua*: la -e di donne non si sente, la o è aperta, come in «porta», e moi si dice mua.
+
+sounds.en:
+1. Écran is ay*kraⁿ*: the é is ay, held steady, and the final -an is the nasal aⁿ, with no n said.
+2. Donne-moi is dOn*mwa*: the -e of donne is not said, and the o is an open O, close to the o of British hot; moi is mwa, the w of "we" and then a.
 
 notes.es:
 1. Donnez-moi ça !, el título, es la forma de usted (vous): donnez. Donne-moi ton téléphone es la de tú: donne, con la forma del imperativo de donner, «dar». El imperativo se forma con el verbo sin pronombre: donne, mange, prends.
@@ -77,42 +96,65 @@ notes.it:
 6. Bon, prends-le.: prends è l'imperativo di prendre, «prendere»; le è «lo», e va dietro con trattino. Maintenant è «adesso»: non ha nulla a che fare con «mantenere», che è maintenir.
 7. Mais toi, tu regardes mon téléphone !: toi è «tu» messo in risalto, e in italiano si dice «ma tu». Mon è «il mio»: l'italiano aggiunge l'articolo, il francese no, come ton nella nota 5.
 
+notes.en:
+1. Donnez-moi ça ! (the title): donnez is the vous form of the imperative, and donne-moi ton téléphone is the tu form, donne. English "give" has no ending, so "Give me" fits both, and the French ending shows whom you are speaking to.
+2. Donne-moi: the pronoun comes after the imperative, joined to it with a hyphen: donne-moi, prends-le ("take it"). English also puts "me" and "it" after the verb. In the negative French moves the pronoun back in front of the verb, without the hyphen: ne le prends pas, "don't take it".
+3. Parce que tu ne manges pas: parce que is "because". Ne ... pas goes around manges, "you're not eating", where English puts "not" after the auxiliary.
+4. Je mange !: manger is "to eat". The tu imperative drops its -s: mange, "eat". English has no ending here, so "eat" is the same for everyone; with vous French says mangez.
+5. Tu regardes ton écran: ton, ta and tes all mean "your" (to someone you call tu) and agree with the thing owned: ton écran (masculine), ta serviette (feminine), tes genoux (plural). English "your" never changes. Mon, ma and mes work the same way for "my".
+6. Bon, prends-le.: prends is the tu imperative of prendre, "to take". Le is "it" for a masculine thing, or "him" for a man, and it follows the verb with a hyphen.
+7. Mais toi, tu regardes mon téléphone !: toi is the stressed "you", as moi is the stressed "me" in lesson 2 (Moi, c'est Pablo): "But you, you're looking at my phone!"
+8. Maman is "Mum" (American "Mom"), and papa is "Dad".
+
 ex1:
 - Donne-moi ça, papa.
   es: Dame eso, papá.
   it: Dammi quello, papà.
+  en: Give me that, Dad.
 - Mange, mon petit !
   es: ¡Come, pequeño!
   it: Mangia, piccolo mio!
+  en: Eat, my little one!
 - Ne prends pas ça, papa.
   es: No cojas eso, papá.
   it: Non prendere quello, papà.
+  en: Don't take that, Dad.
 - Ton écran est grand, papa.
   es: Tu pantalla es grande, papá.
   it: Il tuo schermo è grande, papà.
+  en: Your screen is big, Dad.
 - Prenez-le, madame.
   es: Cójalo, señora.
   it: Lo prenda, signora.
+  en: Take it, madam.
 
 ex2:
 - [Donne]-moi ta serviette, s'il te plaît.
   es: Dame tu servilleta, por favor.
   it: Dammi il tuo tovagliolo, per favore.
+  en: Give me your napkin, please (to a friend)
 - [Mange] ton repas, il est chaud.
   es: Come tu comida, está caliente.
   it: Mangia il tuo pranzo, è caldo.
+  en: Eat your meal, it's hot (to a friend)
 - Il ne [mange] pas son repas.
   es: No come su comida.
   it: Non mangia il suo pranzo.
+  en: He isn't eating his meal.
 - [Prends] ma serviette, s'il te plaît.
   es: Coge mi servilleta, por favor.
   it: Prendi il mio tovagliolo, per favore.
+  en: Take my napkin, please (to a friend)
 - Tu regardes [ton] écran, pas ton repas.
   es: Miras tu pantalla, no tu comida.
   it: Guardi il tuo schermo, non il tuo pranzo.
+  en: You're looking at your screen, not your meal (to a friend)
 
 aside.es:
 Mañana llega una lección de repaso, y después el curso empieza a usar el pasado.
 
 aside.it:
 Domani arriva una lezione di ripasso, e dopo il corso comincia a usare il passato.
+
+aside.en:
+Tomorrow there is a revision lesson, and after it the course starts to use the past.

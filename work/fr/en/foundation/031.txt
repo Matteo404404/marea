@@ -6,56 +6,74 @@ bases: es it en
 numeral: Trente et unième leçon
 numeral.pron.es: traⁿt e ü*nyèm* lë*soⁿ*
 numeral.pron.it: traⁿt e ü*nyèm* lë*ssoⁿ*
+numeral.pron.en: traⁿt ay ü*nyehm* lë*ssoⁿ*
 title: Tu le vois ?
 title.es: ¿Lo ves?
 title.it: Lo vedi?
+title.en: Can you see him?
 
 voices: f m f m f m f m f m f m
 dialogue:
 - Tu vois Marc ? Il doit arriver, c'est l'heure.
   es: ¿Ves a Marc? Debe de estar llegando, ya es la hora.
   it: Vedi Marc? Dovrebbe arrivare, è l'ora.
+  en: Can you see Marc? He should be arriving, it's time.
 - Non, je ne le vois pas, il y a trop de monde.
   es: No, no lo veo, hay demasiada gente.
   it: No, non lo vedo, c'è troppa gente.
+  en: No, I don't see him, there are too many people.
 - Tu l'appelles ? Il a son téléphone, normalement.
   es: ¿Lo llamas? Normalmente tiene el móvil encima.
   it: Lo chiami? Di solito ha il telefono con sé.
+  en: Are you calling him? He has his phone, normally.
 - Je l'appelle... Il ne répond pas. Il est sûrement encore dans le train.
   es: Lo llamo... No contesta. Seguro que todavía está en el tren.
   pron.es: … la*pèl* … re*poⁿ* … sür*maⁿ* aⁿ*kO‣r* … trèⁿ
   it: Lo chiamo... Non risponde. Sarà ancora sul treno (è sicuramente ancora nel treno).
   pron.it: … la*pèl* … re*poⁿ* … sür*maⁿ* aⁿ*kO‣r* … trèⁿ
+  en: I'm calling him... He isn't answering. He's probably still on the train.
+  pron.en: … la*pehl* … ray*poⁿ* … sür*maⁿ* aⁿ*kO‣r* … trehⁿ
 - Tu crois qu'il a oublié, ou qu'il ne veut plus nous voir ?
   es: ¿Crees que se ha olvidado, o que ya no quiere vernos?
   it: Credi che si sia dimenticato, o che non voglia più vederci?
+  en: Do you think he's forgotten, or that he doesn't want to see us any more?
 - Non, il est seulement fatigué, après un long voyage.
   es: No, solo está cansado, después de un viaje largo.
   it: No, è solo stanco, dopo un lungo viaggio.
+  en: No, he's just tired, after a long journey.
 - Tu lui envoies un message ? Dis-lui où on est.
   es: ¿Le mandas un mensaje? Dile dónde estamos.
   it: Gli mandi un messaggio? Digli dove siamo.
+  en: Are you sending him a message? Tell him where we are.
 - Je lui envoie un message tout de suite.
   es: Le mando un mensaje ahora mismo.
   pron.es: … aⁿ*vua* …
   it: Gli mando un messaggio subito.
   pron.it: … aⁿ*vua* …
+  en: I'm sending him a message straight away.
+  pron.en: … aⁿ*vwa* …
 - Et sa sœur ? Tu la connais ?
   es: ¿Y su hermana? ¿La conoces?
   it: E sua sorella? La conosci?
+  en: And his sister? Do you know her?
 - Je la connais, mais je n'ai pas son numéro, je le cherche dans mon téléphone.
   es: La conozco, pero no tengo su número, lo busco en mi móvil.
   it: La conosco, ma non ho il suo numero, lo cerco nel telefono.
+  en: I know her, but I don't have her number, I'm looking for it in my phone.
 - Regarde ! Là-bas, le monsieur avec la valise rouge ! Il est près du café.
   es: ¡Mira! Allí, el señor con la maleta roja. Está junto a la cafetería (está cerca del café).
   pron.es: … va*li‣z* ru‣ž …
   it: Guarda! Laggiù, il signore con la valigia rossa. È vicino al bar.
   pron.it: … va*li‣z* ru‣ž …
+  en: Look! Over there, the man with the red suitcase! He's near the café.
+  pron.en: … va*lee‣z* roo‣ž …
 - C'est lui ? Il a changé de cheveux.
   es: ¿Es él? Ha cambiado de peinado (ha cambiado de pelo).
   pron.es: … shaⁿ*že* … shë*vø*
   it: È lui? Ha cambiato pettinatura (ha cambiato di capelli).
   pron.it: … sciaⁿ*že* … scë*vø*
+  en: Is that him? He's changed his hair.
+  pron.en: … shaⁿ*žay* … shë*vø*
 
 sounds.es:
 1. Sœur se dice sœ‣r: la œu suena œ, con los labios redondos como para una o y la lengua como para una è; la r va al fondo de la garganta.
@@ -66,6 +84,11 @@ sounds.it:
 1. Sœur si dice sœ‣r: la œu suona œ, con le labbra tonde come per una o e la lingua come per una è; la r va in gola, come la «r moscia».
 2. Cheveux si dice scë*vø*: la ch suona sc, come in «scena», e la -x finale non si sente.
 3. Appelle si dice a*pèl*: le doppie pp e ll si dicono semplici, senza allungarle, e la è è aperta, come in «bello».
+
+sounds.en:
+1. Sœur is sœ‣r: the œu is œ, with the lips round as for oh and the tongue as for eh, close to the vowel of British bird said with rounded lips; the r is said at the back of the throat.
+2. Cheveux is shë*vø*: the ch is sh, and the final -x is not said; the eux is ø, with the lips round as for oh and the tongue as for ay.
+3. Appelle is a*pehl*: the e before ll is eh, the vowel of bed, not the ay of café; the l is the clear l of leaf, and the final e is not said.
 
 notes.es:
 1. Tu vois Marc ?: «¿ves a Marc?». Voir es «ver»: je vois, tu vois. En francés no hay «a» personal: la persona va detrás del verbo sin preposición, tu vois Marc.
@@ -87,42 +110,65 @@ notes.it:
 7. Regarde ! Là-bas, le monsieur avec la valise rouge !: regarder è «guardare»; là-bas è «laggiù». La valise è «la valigia», e rouge non cambia al femminile, mentre in italiano rosso fa rossa: la valigia rossa.
 8. C'est lui ? Il a changé de cheveux: lui vale «lui» quando sta da solo, come nella lezione 23. Changer de è «cambiare», e cheveux è «capelli», sempre al plurale: il francese dice «cambiare di capelli», l'italiano «cambiare pettinatura». Il a changé è il passato prossimo con avoir, come in italiano: ha cambiato.
 
+notes.en:
+1. Tu vois Marc ?: voir is "to see": je vois, tu vois. As in English, the person seen takes no preposition: tu vois Marc is "you see Marc".
+2. Je ne le vois pas: le is "him", or "it" for a masculine thing, and it is the direct object. It goes between ne and the verb, where English puts "him" after "see": "I don't see him". La is "her" or "it" for a feminine thing; les is "them" for either gender.
+3. Tu l'appelles ? Je l'appelle: appeler is "to call", and l' stands for le or la before a vowel: l'appelles is "you call him or her". Il ne répond pas is "he isn't answering": répondre is "to answer".
+4. Tu lui envoies un message ?: envoyer is "to send" and le message is "the message". Lui is "to him" or "to her", and it comes before the verb, where English puts "him" after "send". Leur, "to them", works the same way.
+5. Et sa sœur ? Tu la connais ?: sœur is "sister". La is the direct object of connaître, "to know", and it comes before the verb as in tu connais le restaurant (lesson 13), where English puts "her" after it: "Do you know her?" French keeps connaître for a person, where English "know" also covers facts (savoir).
+6. Je la connais, mais je n'ai pas son numéro: son is "her" here, for the sister, but it agrees with numéro, which is masculine. French changes the possessive for the thing owned; English changes it for the owner.
+7. Regarde ! Là-bas, le monsieur avec la valise rouge !: regarder is "to look", and regarde is "look!"; là-bas is "over there" (lesson 4). Rouge has one form for masculine and feminine (la valise rouge); a plural noun adds -s (les valises rouges).
+8. C'est lui ? Il a changé de cheveux: lui stands alone after c'est, "Is that him?" (lesson 23). Cheveux is plural in French, where English "hair" is singular: il a changé de cheveux is "he has changed his hair". Il a changé is the passé composé, which covers English "has changed".
+
 ex1:
 - Je ne peux pas venir, monsieur.
   es: No puedo venir, señor.
   it: Non posso venire, signore.
+  en: I can't come, sir.
 - Il lui envoie un message ce soir.
   es: Le manda un mensaje esta noche.
   it: Le manda un messaggio stasera.
+  en: He's sending him a message tonight.
 - Vous la connaissez, monsieur ?
   es: ¿La conoce, señor?
   it: La conosce, signore?
+  en: Do you know her, sir?
 - Je ne la vois pas, madame.
   es: No la veo, señora.
   it: Non la vedo, signora.
+  en: I don't see her, madam.
 - Elle ne répond pas, mais je l'appelle.
   es: Ella no contesta, pero la llamo.
   it: Lei non risponde, ma la chiamo.
+  en: She isn't answering, but I'm calling her.
 
 ex2:
 - Tu [vois] la valise rouge ?
   es: ¿Ves la maleta roja?
   it: Vedi la valigia rossa?
+  en: Can you see the red suitcase? (to a friend)
 - Marc ? Je ne [le] vois pas dans le train.
   es: ¿Marc? No lo veo en el tren.
   it: Marc? Non lo vedo sul treno.
+  en: Marc? I don't see him on the train.
 - Elle ne répond pas, je [lui] envoie un message.
   es: No contesta, le mando un mensaje.
   it: Non risponde, le mando un messaggio.
+  en: She isn't answering, I'm sending her a message.
 - Sa sœur ? Je ne [la] connais pas.
   es: ¿Su hermana? No la conozco.
   it: Sua sorella? Non la conosco.
+  en: His sister? I don't know her.
 - Marc ? Oui, c'est [lui] !
   es: ¿Marc? ¡Sí, es él!
   it: Marc? Sì, è lui!
+  en: Marc? Yes, it's him!
 
 culture.es:
 En los mensajes, los franceses escriben muchas abreviaturas: mdr (mort de rire, «muerto de risa»), stp (s'il te plaît, por favor), bjr (bonjour, buenos días) y slt (salut, hola). Son habituales entre amigos y en mensajes cortos.
 
 culture.it:
 Nei messaggi i francesi usano molte abbreviazioni: mdr (mort de rire, «morto dalle risate»), stp (s'il te plaît, per favore), bjr (bonjour, buongiorno) e slt (salut, ciao). Sono comuni tra amici e nei messaggi brevi. Anche in italiano si abbrevia: «tvb» vuol dire «ti voglio bene».
+
+culture.en:
+In messages French people write many abbreviations: mdr (mort de rire, "dying of laughter"), stp (s'il te plaît, "please"), bjr (bonjour, "hello") and slt (salut, "hi"). They are common between friends and in short messages.

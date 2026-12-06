@@ -6,74 +6,100 @@ bases: es it en
 numeral: Vingt-neuvième leçon
 numeral.pron.es: vèⁿtnœ*vyèm* lë*soⁿ*
 numeral.pron.it: vèⁿtnœ*vyèm* lë*ssoⁿ*
+numeral.pron.en: vehⁿtnœ*vyehm* lë*ssoⁿ*
 title: Le grand magasin
 title.es: Los grandes almacenes
 title.it: I grandi magazzini
+title.en: The department store
 
 voices: f m f m f m f m f m f m f m
 dialogue:
 - Une cravate pour papa ? C'est pour son anniversaire.
   es: ¿Una corbata para papá? Es para su cumpleaños.
   it: Una cravatta per papà? È per il suo compleanno.
+  en: A tie for Dad? It's for his birthday.
 - Il a déjà trente cravates.
   es: Ya tiene treinta corbatas.
   pron.es: … de*ža* … kra*vat*
   it: Ha già trenta cravatte.
   pron.it: … de*ža* … kra*vat*
+  en: He already has thirty ties.
+  pron.en: … day*ža* … kra*vat*
 - Alors, qu'est-ce qu'il aime, à part les cravates ?
   es: Entonces, ¿qué le gusta, aparte de las corbatas?
   it: Allora, che cosa gli piace, oltre alle cravatte?
+  en: So what does he like, apart from ties?
 - Il aime les pulls chauds, en hiver, et les choses simples.
   es: Le gustan los jerséis abrigados en invierno, y las cosas sencillas.
   it: Gli piacciono i maglioni caldi d'inverno, e le cose semplici.
+  en: He likes warm jumpers in winter, and simple things.
 - Un pull ? Tu peux l'essayer.
   es: ¿Un jersey? Puedes probártelo (puedes probarlo).
   pron.es: … pül … lesè*ye*
   it: Un maglione? Puoi provarlo.
   pron.it: … pül … lessè*ye*
+  en: A jumper? You can try it on.
+  pron.en: … pül … laysseh*yay*
 - Plus chaud que le sien ? Impossible.
   es: ¿Más abrigado que el suyo? Imposible.
   pron.es: … sho … syèⁿ èⁿpO*sibl*(ë)
   it: Più caldo del suo? Impossibile.
   pron.it: … scio … syèⁿ èⁿpO*ssibl*(ë)
+  en: Warmer than his? Impossible.
+  pron.en: … shoh … syehⁿ ehⁿpO*sseebl*(ë)
 - Un parfum, alors. Je vais trouver le meilleur pour lui, il va être content.
   es: Un perfume, entonces. Voy a encontrar el mejor para él, va a estar contento.
   it: Un profumo, allora. Troverò il migliore per lui, sarà contento.
+  en: A perfume, then. I'm going to find the best one for him, he's going to be pleased.
 - Moins cher que le parfum de l'année dernière, s'il te plaît.
   es: Más barato que el perfume del año pasado, por favor.
   pron.es: muèⁿ … la*ne* dèr*nyè‣r* … të …
   it: Meno caro del profumo dell'anno scorso, per favore.
   pron.it: muèⁿ … la*ne* dèr*nyè‣r* … të …
+  en: Cheaper than last year's perfume, please.
+  pron.en: mwehⁿ … la*nay* dehr*nyeh‣r* … të …
 - Celui-ci est le moins cher.
   es: Este es el más barato.
   pron.es: sëlüi*si* …
   it: Questo è il meno caro.
+  en: This one is the cheapest.
+  pron.en: sëlüee*ssee* …
   pron.it: sëlüi*ssi* …
 - Et le plus petit, c'est un bon choix.
   es: Y el más pequeño, es una buena elección.
   pron.es: … pë*ti* … shua
   it: E il più piccolo, è una buona scelta.
   pron.it: … pë*ti* … sciua
+  en: And the smallest one is a good choice.
+  pron.en: … pë*tee* … shwa
 - Il est plus petit que ma main !
   es: ¡Es más pequeño que mi mano!
   pron.es: … mèⁿ
   it: È più piccolo della mia mano!
   pron.it: … mèⁿ
+  en: It's smaller than my hand!
+  pron.en: … mehⁿ
 - Papa aime les petits cadeaux.
   es: A papá le gustan los regalitos (papá ama los pequeños regalos).
   pron.es: pa*pa* … pë*ti* ka*do*
   it: A papà piacciono i regalini (papà ama i piccoli regali).
   pron.it: pa*pa* … pë*ti* ka*do*
+  en: Dad likes small presents.
+  pron.en: pa*pa* … pë*tee* ka*doh*
 - Papa aime surtout les cadeaux qui ne sont pas chers.
   es: A papá le gustan sobre todo los regalos que no son caros.
   pron.es: … shè‣r
   it: A papà piacciono soprattutto i regali che non sono cari.
   pron.it: … scè‣r
+  en: Above all, Dad likes presents that aren't expensive.
+  pron.en: … sheh‣r
 - C'est vrai. On lui achète des chaussettes ?
   es: Es verdad. ¿Le compramos calcetines? (¿se le compra calcetines?)
   pron.es: … vrè … a*shèt* … sho*sèt*
   it: È vero. Gli compriamo dei calzini? (si gli compra dei calzini?)
   pron.it: … vrè … a*scèt* … scio*ssèt*
+  en: That's true. Shall we buy him some socks?
+  pron.en: … vreh … a*sheht* … shoh*sseht*
 
 sounds.es:
 1. Parfum se dice par*fœⁿ*: la -um final no suena como m, sino como la nasal œⁿ de un; la m no se oye, igual que la n de bon.
@@ -84,6 +110,11 @@ sounds.it:
 1. Parfum si dice par*fœⁿ*: la voce cade sull'ultima sillaba, non su par come in «pàrfum»; la -um finale non suona come m ma come la nasale œⁿ di un, e la m non si sente, come la n di bon.
 2. Cadeau si dice ka*do*: la -eau suona o chiusa, come in «nome», senza scivolare verso la u; la -x di cadeaux non si sente.
 3. Chaud si dice scio: la ch non è quella di «chiaro», ma suona sc come in «sciarpa», il suono di «sciò!» detto per mandare via qualcuno.
+
+sounds.en:
+1. Parfum is par*fœⁿ*, not "PAR-fyoom": the voice is on the last syllable, and the -um is not said as m but as the nasal œⁿ of un, so the m is silent, as the n of bon is.
+2. Cadeau is ka*doh*: the -eau is a pure oh that stays still, without the oo that ends English "go"; the -x of cadeaux is not said either.
+3. Chaud is shoh: the ch is sh, as in English shop, and the final -d is silent.
 
 notes.es:
 1. Le grand magasin es el título: los grandes almacenes. Le magasin, sin grand, es la tienda, y un almacén en francés es un entrepôt, no un magasin.
@@ -105,42 +136,65 @@ notes.it:
 7. Papa aime les petits cadeaux: con aimer papà è il soggetto, mentre in italiano è la cosa piaciuta a farsi soggetto: «a papà piacciono i regalini», come mi piace la Francia contro j'aime la France. Surtout è «soprattutto». In les cadeaux qui ne sont pas chers, qui è il relativo di soggetto, come nella lezione 26 (les gens qui sont gentils); ne ... pas circonda il verbo sont, perché in italiano c'è solo non.
 8. On lui achète des chaussettes: on è «noi», con il verbo alla forma di lui: on achète è «compriamo». Acheter è «comprare». Lui vale sia «gli» (a lui) sia «le» (a lei) e sta davanti al verbo: gli compriamo. Qui francese e italiano vanno d'accordo.
 
+notes.en:
+1. Le grand magasin is the title: a department store, a shop that sells almost everything over several floors. On its own, le magasin is "the shop"; a warehouse is un entrepôt, not un magasin.
+2. Une cravate is "a tie". Il a déjà trente cravates: déjà means "already" and comes right after a, as "already" follows "he" in "he already has". Un pull is "a jumper" (American "sweater"); pull is masculine, so un, not une.
+3. Plus chaud que le sien: plus ... que is "more ... than", and French puts plus before every adjective, where English adds -er to a short one: plus chaud que is "warmer than". Chaud said of clothes means "warm". Le sien means "his" here, and it agrees with the thing owned (le pull, masculine), not with the owner: English changes its word for the owner, French for the thing. Aussi ... que is "as ... as", as in English: aussi chaud que is "as warm as".
+4. Moins cher que le parfum de l'année dernière: moins ... que is "less ... than", and cher means "expensive", so moins cher is "less expensive", or "cheaper" in everyday English. L'année dernière is "last year", as in English. S'il te plaît is the form for someone you call tu, and s'il vous plaît (lesson 1) for someone you call vous; "please" serves both.
+5. Celui-ci est le moins cher. Et le plus petit: le plus and le moins make the superlative, the -est or "the least". English makes one word of it (the smallest, the cheapest) or two (the least expensive). The article agrees with the noun: le plus petit (masculine), la plus petite (feminine), les moins chers (plural).
+6. Il est plus petit que ma main: il is "it", because the thing it stands for is masculine (parfum); English says "it" for any thing, French says il or elle by gender. Main is feminine, so ma, not mon; English "my" never changes.
+7. Papa aime les petits cadeaux: aimer means "like" and "love", and papa is the subject, as in English "Dad likes small presents", so the word order matches. Surtout is "above all". In les cadeaux qui ne sont pas chers, qui is the subject relative, "that", and French never drops it. Ne ... pas surrounds sont, "are not".
+8. On lui achète des chaussettes: on is "we" in speech, and the verb takes the he or she form: on achète, "we buy", as in on mange (lesson 11). Lui is "him" or "her" and comes before the verb (lui achète is "buy him"), where English puts "him" after it. Des chaussettes is "some socks": English can drop "some", French cannot.
+
 ex1:
 - Le pull est plus chaud que la cravate.
   es: El jersey es más abrigado que la corbata.
   it: Il maglione è più caldo della cravatta.
+  en: The jumper is warmer than the tie.
 - Ce parfum est moins cher que celui-là.
   es: Este perfume es menos caro que aquel.
   it: Questo profumo è meno caro di quello là.
+  en: This perfume is cheaper than that one.
 - Je voudrais le plus petit, s'il te plaît.
   es: Quisiera el más pequeño, por favor.
   it: Vorrei il più piccolo, per favore.
+  en: I'd like the smallest one, please.
 - Vous prenez quoi, madame ?
   es: ¿Qué lleva usted, señora?
   it: Cosa prende, signora?
+  en: What are you having, madam?
 - Mon frère est aussi grand que moi.
   es: Mi hermano es tan alto como yo.
   it: Mio fratello è alto quanto me.
+  en: My brother is as tall as me.
 
 ex2:
 - Ce pull est [plus] chaud que la cravate.
   es: Este jersey es más abrigado que la corbata.
   it: Questo maglione è più caldo della cravatta.
+  en: This jumper is warmer than the tie.
 - Ce parfum est le [moins] cher.
   es: Este perfume es el menos caro.
   it: Questo profumo è il meno caro.
+  en: This perfume is the cheapest.
 - Je n'[aime] pas la cravate.
   es: No me gusta la corbata.
   it: Non mi piace la cravatta.
+  en: I don't like the tie.
 - Je [lui] achète un pull.
   es: Le compro un jersey.
   it: Gli compro un maglione.
+  en: I'm buying him a jumper.
 - Ma [main] est plus petite que la main de papa.
   es: Mi mano es más pequeña que la mano de papá.
   it: La mia mano è più piccola della mano di papà.
+  en: My hand is smaller than Dad's hand.
 
 culture.es:
 En París están los grandes almacenes Galeries Lafayette, Printemps y Le Bon Marché. Se dice que el Bon Marché, abierto en 1852, fue el primero de este tipo, y sus escaparates de Navidad, con escenas animadas, son una visita clásica en diciembre.
 
 culture.it:
 A Parigi ci sono i grandi magazzini Galeries Lafayette, Printemps e Le Bon Marché. Si dice che Le Bon Marché, aperto nel 1852, sia stato il primo del genere, e le sue vetrine di Natale, con scene animate, sono una visita classica a dicembre.
+
+culture.en:
+Paris has several department stores: Galeries Lafayette, Printemps and Le Bon Marché. Le Bon Marché, which opened as a department store in 1852, is often called the first of its kind, and its Christmas windows, with moving scenes, are a classic visit in December.

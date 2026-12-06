@@ -6,9 +6,11 @@ bases: es it en
 numeral: Trentième leçon
 numeral.pron.es: traⁿ*syèm* lë*soⁿ*
 numeral.pron.it: traⁿ*syèm* lë*ssoⁿ*
+numeral.pron.en: traⁿ*ssyehm* lë*ssoⁿ*
 title: Je voudrais un rendez-vous
 title.es: Quería una cita
 title.it: Vorrei un appuntamento
+title.en: I'd like an appointment
 
 voices: f m f m f m f m f m f
 dialogue:
@@ -17,40 +19,54 @@ dialogue:
   pron.es: … raⁿde*vu* … paⁿs … ür*žaⁿ*
   it: Vorrei un appuntamento, per favore. Penso che sia urgente.
   pron.it: … raⁿde*vu* … paⁿs … ür*žaⁿ*
+  en: I'd like an appointment, please. I think it's urgent.
+  pron.en: … raⁿday*voo* … paⁿss … ür*žaⁿ*
 - Le docteur est là toute la matinée. Mardi à neuf heures ? C'est possible pour vous ?
   es: El doctor está toda la mañana. ¿El martes a las nueve? ¿Le viene bien?
   it: Il dottore c'è tutta la mattina. Martedì alle nove? Le va bene?
+  en: The doctor is here all morning. Tuesday at nine? Is that possible for you?
 - Mardi, je ne peux pas, je travaille toute la journée.
   es: El martes no puedo, trabajo todo el día.
   it: Martedì non posso, lavoro tutto il giorno.
+  en: Tuesday, I can't, I'm working all day.
 - Jeudi à quinze heures ? Un moment, je cherche dans mon agenda.
   es: ¿El jueves a las tres (a las quince horas)? Un momento, busco en mi agenda.
   it: Giovedì alle quindici? Un momento, cerco nella mia agenda.
+  en: Thursday at three? Just a moment, I'm looking in my diary.
 - Je préfère le matin, avant le travail, si c'est possible.
   es: Prefiero por la mañana (prefiero la mañana), antes del trabajo, si es posible.
   pron.es: … a*vaⁿ* …
   it: Preferisco la mattina, prima del lavoro, se è possibile.
   pron.it: … a*vaⁿ* …
+  en: I prefer the morning, before work, if that's possible.
+  pron.en: … a*vaⁿ* …
 - Le matin, c'est plus calme pour tout le monde.
   es: Por la mañana está más tranquilo para todo el mundo.
   it: La mattina è più calma per tutti.
+  en: The morning is quieter for everyone.
 - Oui, et le matin, je suis toujours à l'heure, je vous le promets.
   es: Sí, y por la mañana siempre llego a la hora, se lo prometo.
   it: Sì, e la mattina sono sempre in orario, gliel'assicuro (glielo prometto).
+  en: Yes, and in the morning I'm always on time, I promise you.
 - Vendredi matin, alors ? Il y a une place, à neuf heures et demie.
   es: ¿Entonces, el viernes por la mañana? Hay un hueco a las nueve y media.
   it: Venerdì mattina, allora? C'è un posto alle nove e mezza.
+  en: Friday morning, then? There's a slot at half past nine.
 - Vendredi... Vous n'avez rien en août ?
   es: El viernes... ¿No tiene nada en agosto?
   pron.es: … ut
   it: Venerdì... Lei non ha niente in agosto?
   pron.it: … ut
+  en: Friday... You've got nothing in August?
+  pron.en: … oot
 - En août, le docteur est en vacances, comme chaque année, mais il revient en septembre.
   es: En agosto, el doctor está de vacaciones, como cada año, pero vuelve en septiembre.
   it: In agosto il dottore è in vacanza, come ogni anno, ma torna a settembre.
+  en: In August the doctor is on holiday, as every year, but he comes back in September.
 - Moi aussi. Bon, vendredi.
   es: Yo también. Bueno, el viernes.
   it: Anch'io. Va bene, venerdì.
+  en: Me too. Right, Friday then.
 
 sounds.es:
 1. Août se dice ut: la a no suena, y oû da una sola u, como la u de «tú» sin la t que la sigue.
@@ -59,6 +75,10 @@ sounds.es:
 sounds.it:
 1. Août si dice ut: la a non si sente, oû dà una sola u, come in «luna», e la t finale si pronuncia netta, senza la vocale d'appoggio.
 2. Vacances si dice va*kaⁿs*: la -ces finale suona s, come la s sorda di «sole», e la nasale aⁿ è quella di grand (lezione 10): una a che esce anche dal naso, senza la n.
+
+sounds.en:
+1. Août is oot: the a is not said, the oû is one oo, with the lips round and the sound held still, and the final t is said, with no puff of air.
+2. Vacances is va*kaⁿss*: the aⁿ is a nasal vowel with no n or ng, as in grand (lesson 10), and the -ces is a plain ss, never z.
 
 notes.es:
 1. Je voudrais un rendez-vous: «quisiera una cita». Je voudrais es el condicional de cortesía de vouloir, como quería en español; lo veremos más adelante. Un rendez-vous es «una cita», también con el médico: el francés usa la misma palabra para cualquier cita.
@@ -78,42 +98,66 @@ notes.it:
 6. En août, le docteur est en vacances: le docteur è «il medico». Con i mesi si usa en, come in italiano: en août, «in agosto»; con le stagioni si dice en été (l'été è maschile, l'estate femminile) e au printemps, mentre l'italiano dice in primavera. Les vacances è sempre al plurale in francese: être en vacances è «essere in vacanza», dove l'italiano usa anche il singolare.
 7. Moi aussi: «anch'io». Aussi va dopo il pronome, come nella lezione 26 (moi aussi), mentre in italiano anche sta davanti: anch'io.
 
+notes.en:
+1. Je voudrais un rendez-vous: je voudrais is the polite form of vouloir, "I'd like" (lesson 15). Rendez-vous is a word English has borrowed, with the same sense of a meeting; for a doctor's appointment English says "appointment", and French uses this one word for every appointment.
+2. Mardi, jeudi, vendredi: "Tuesday", "Thursday", "Friday". French writes the days with a small letter and no preposition, where English says "on Tuesday" for one day.
+3. Mardi, je ne peux pas: je ne peux pas is "I can't". Ne goes before peux and pas after it, around the verb (lesson 18); English has one word, can't, but French keeps both parts.
+4. Je préfère le matin: préférer is "to prefer". Le matin is "the morning", and le soir is "the evening"; French has no preposition with them, while English says "in the morning" for a time of day.
+5. Vous n'avez rien en août ?: rien is "nothing", and it goes around the verb with ne, as pas does: vous n'avez rien is "you have nothing". English needs no second negative with "nothing", and French keeps the ne.
+6. En août, le docteur est en vacances: months take en, as English takes "in": en août is "in August". Les vacances is always plural, and être en vacances is "to be on holiday" (American "on vacation").
+7. Moi aussi: "me too". Aussi comes after the pronoun, as "too" comes after "me" in English.
+8. Mon agenda: in French an agenda is a diary, the book where you note appointments. English "agenda" is the list of items for a meeting: a false friend.
+9. Toute la journée: la journée is "the day" seen as a stretch of time, so toute la journée is "all day"; it is never a journey, which is un voyage or un trajet.
+
 ex1:
 - Mardi, je ne peux pas travailler.
   es: El martes no puedo trabajar.
   it: Martedì non posso lavorare.
+  en: I can't work on Tuesday.
 - Je préfère le soir.
   es: Prefiero por la noche.
   it: Preferisco la sera.
+  en: I prefer the evening.
 - Vous êtes en vacances, madame ?
   es: ¿Está usted de vacaciones, señora?
   it: È in vacanza, signora?
+  en: Are you on holiday, madam?
 - Je n'ai rien jeudi matin.
   es: No tengo nada el jueves por la mañana.
   it: Non ho niente giovedì mattina.
+  en: I have nothing on Thursday morning.
 - Jeudi, je travaille le matin.
   es: El jueves trabajo por la mañana.
   it: Giovedì lavoro la mattina.
+  en: On Thursday I work in the morning.
 
 ex2:
 - Je [préfère] le soir, après le travail.
   es: Prefiero la noche, después del trabajo.
   it: Preferisco la sera, dopo il lavoro.
+  en: I prefer the evening, after work.
 - Vendredi, je ne [peux] pas.
   es: El viernes no puedo.
   it: Venerdì non posso.
+  en: Friday, I can't.
 - En [août], je suis en vacances.
   es: En agosto estoy de vacaciones.
   it: In agosto sono in vacanza.
+  en: I'm on holiday in August.
 - Il n'y a [rien] jeudi.
   es: No hay nada el jueves.
   it: Non c'è niente giovedì.
+  en: There's nothing on Thursday.
 - Moi [aussi].
   es: Yo también.
   it: Anch'io.
+  en: Me too.
 
 culture.es:
 En agosto muchas tiendas, consultas y panaderías cierran durante dos o tres semanas, así que conviene pedir la cita antes o después de las vacaciones de verano.
 
 culture.it:
 In agosto molti negozi, studi medici e panetterie chiudono per due o tre settimane, così conviene fissare l'appuntamento prima o dopo le ferie d'estate. In Italia succede lo stesso ad agosto, quando molte attività abbassano la saracinesca.
+
+culture.en:
+In August many shops, doctors' surgeries and bakeries close for two or three weeks, so it is best to book before or after the summer holidays.

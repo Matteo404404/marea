@@ -6,48 +6,63 @@ bases: es it en
 numeral: Trente-deuxième leçon
 numeral.pron.es: traⁿtdø*zyèm* lë*soⁿ*
 numeral.pron.it: traⁿtdø*zyèm* lë*ssoⁿ*
+numeral.pron.en: traⁿtdø*zyehm* lë*ssoⁿ*
 title: Où allez-vous ?
 title.es: ¿Adónde va usted?
 title.it: Dove va?
+title.en: Where are you going?
 
 voices: m f m f m f m f m f
 dialogue:
 - Où allez-vous, madame ?
   es: ¿Adónde va, señora?
   it: Dove va, signora?
+  en: Where are you going, madam?
 - À l'aéroport, s'il vous plaît, je suis un peu en retard pour mon vol.
   es: Al aeropuerto, por favor, llego un poco tarde para mi vuelo.
   it: All'aeroporto, per favore, sono un po' in ritardo per il mio volo.
+  en: To the airport, please, I'm a bit late for my flight.
 - Vous partez en vacances ? Ou seulement pour un week-end ?
   es: ¿Se va de vacaciones (parte en vacaciones)? ¿O solo por un fin de semana?
   pron.es: … par*te* … søl*maⁿ* … ui*kènd*
   it: Parte per le vacanze? O solo per un fine settimana (per un week-end)?
   pron.it: … par*te* … søl*maⁿ* … ui*kènd*
+  en: Are you leaving on holiday? Or just for a weekend?
+  pron.en: … par*tay* … søl*maⁿ* … wee*kehnd*
 - Non, je rentre chez moi, après une semaine à Paris, avec beaucoup de bagages.
   es: No, vuelvo a casa (vuelvo en casa de mí), después de una semana en París, con mucho equipaje.
   it: No, torno a casa (rientro da me), dopo una settimana a Parigi, con molti bagagli.
+  en: No, I'm going back home, after a week in Paris, with a lot of luggage.
 - Où habitez-vous ?
   es: ¿Dónde vive usted?
   it: Dove abita?
+  en: Where do you live?
 - À Séville, dans un endroit calme, avec un petit balcon et un grand jardin.
   es: En Sevilla, en un lugar tranquilo, con un pequeño balcón y un gran jardín.
   it: A Siviglia, in un posto tranquillo, con un piccolo balcone e un grande giardino.
+  en: In Seville, in a quiet place, with a small balcony and a big garden.
 - Et que faites-vous à Paris ? Vous êtes là pour le travail ?
   es: ¿Y qué hace en París? ¿Está aquí por trabajo?
   it: E cosa fa a Parigi? È qui per lavoro (per il lavoro)?
+  en: And what are you doing in Paris? Are you here for work?
 - Je travaille ici une semaine par mois, pour mon patron. Ensuite, je rentre à Séville, où j'ai ma famille.
   es: Trabajo aquí una semana al mes (por mes), para mi jefe. Luego vuelvo a Sevilla, donde tengo a mi familia.
   it: Lavoro qui una settimana al mese (per mese), per il mio capo. Poi torno a Siviglia, dove ho la mia famiglia.
+  en: I work here one week a month, for my boss. Then I go back to Seville, where my family is.
 - Et vous préférez Paris ou Séville ?
   es: ¿Y usted prefiere París o Sevilla?
   pron.es: … prefe*re* …
   it: E Lei preferisce Parigi o Siviglia?
   pron.it: … prefe*re* …
+  en: And do you prefer Paris or Seville?
+  pron.en: … prayfay*ray* …
 - Je préfère le taxi de Séville. Le chauffeur ne pose pas de questions.
   es: Prefiero el taxi de Sevilla. El conductor no hace preguntas (no pone preguntas).
   pron.es: … tak*si* … sho*fœ‣r* … po‣z … kès*tyoⁿ*
   it: Preferisco il taxi di Siviglia. Il tassista non fa domande (non pone domande).
   pron.it: … tak*si* … scio*fœ‣r* … po‣z … kès*tyoⁿ*
+  en: I prefer the Seville taxi. The driver doesn't ask questions.
+  pron.en: … tak*see* … shoh*fœ‣r* … poh‣z … kehs*tyoⁿ*
 
 sounds.es:
 1. Allez-vous se dice ale*vu*: la -ez de allez suena e, y la -s de vous no suena.
@@ -58,6 +73,11 @@ sounds.it:
 1. Allez-vous si dice ale*vu*: la -ez di allez suona e chiusa, come in «sera», e la -s di vous non si sente.
 2. La -ille di Séville suona il, con la l chiara, come in «vile»: non il «gli» di «figlio».
 3. Aéroport si dice aero*pO‣r*: la o di -port è aperta, come in «porta», e si allunga davanti alla r finale.
+
+sounds.en:
+1. Allez-vous is alay*voo*: the -ez of allez is ay, held steady, and the s of vous is not said.
+2. Séville is say*veel*: the -ille is eel, with the clear l of leaf, as in facile (lesson 19), and never the y of English "million".
+3. Aéroport is aayroh*pO‣r*: the o of -port is an open O, and it is lengthened before the final r.
 
 notes.es:
 1. Où allez-vous, madame ?: «¿adónde va, señora?». Hay tres formas de preguntarlo: Vous allez où ? (la hablada), Où est-ce que vous allez ? (la de todos los días) y Où allez-vous ? (la de inversión, más cuidada, con guion). Aller es «ir»: vous allez es «usted va».
@@ -79,42 +99,65 @@ notes.it:
 7. Je travaille ici une semaine par mois: une semaine è «una settimana», e par mois è «al mese»: par vuol dire «per», ma con i periodi si traduce con «al». Ici è «qui».
 8. Le chauffeur ne pose pas de questions: le chauffeur è «il tassista», qui. Dopo ne ... pas, il «des» diventa de: pas de questions è «non fa domande», come pas de lait nella lezione 12.
 
+notes.en:
+1. Où allez-vous, madame ?: English puts the verb before "you" ("Where are you going?"), as the inverted form Où allez-vous ? does, the more careful French. The other two forms keep the order of a statement: Vous allez où ? (spoken) and Où est-ce que vous allez ? (everyday).
+2. À l'aéroport: l'aéroport is "the airport", and à is "to" here (à Séville below is "in"). Before l' it stays à; before le it joins into au: au cinéma is "to the cinema" (lesson 18).
+3. Vous partez en vacances ?: partir is "to leave", as in je pars, il part, vous partez, "you're leaving". Vacances is always plural, as in en vacances (lesson 30). Un week-end is the English word, written with a hyphen.
+4. Je rentre chez moi: rentrer is "to go back home", not "to enter", which is entrer. Chez moi is "at my place", or "home".
+5. Où habitez-vous ?: habiter is "to live": vous habitez (lesson 5). Séville, with à and no article, is "in Seville", as Bordeaux (lesson 26) is "in Bordeaux". English uses "in" for cities, and French uses à.
+6. Et que faites-vous à Paris ?: faites is the vous form of faire, as in vous faites les courses (lesson 25). Que faites-vous à Paris is "What are you doing in Paris?": French has no "do" to add, and the present covers "are doing".
+7. Je travaille ici une semaine par mois: une semaine is "a week", and par mois is "a month": French uses par where English uses "a" with a unit of time, as in "one week a month" or "once a year".
+8. Le chauffeur ne pose pas de questions: le chauffeur is "the driver", and after ne ... pas the des of des questions becomes de: pas de questions is "no questions", as pas de lait (lesson 12) is "no milk".
+
 ex1:
 - Vous allez où, monsieur ?
   es: ¿Adónde va, señor?
   it: Dove va, signore?
+  en: Where are you going, sir?
 - Tu rentres chez toi ce soir ?
   es: ¿Vuelves a casa esta noche?
   it: Torni a casa stasera?
+  en: Are you going back home tonight?
 - Je travaille ici le lundi, monsieur.
   es: Trabajo aquí los lunes, señor.
   it: Lavoro qui il lunedì, signore.
+  en: I work here on Mondays, sir.
 - Vous partez à Paris, madame ?
   es: ¿Se va a París, señora?
   it: Parte per Parigi, signora?
+  en: Are you leaving for Paris, madam?
 - Je préfère le taxi, monsieur.
   es: Prefiero el taxi, señor.
   it: Preferisco il taxi, signore.
+  en: I prefer the taxi, sir.
 
 ex2:
 - [Où] est le taxi, s'il vous plaît ?
   es: ¿Dónde está el taxi, por favor?
   it: Dov'è il taxi, per favore?
+  en: Where is the taxi, please?
 - Je vais à l'[aéroport] en taxi.
   es: Voy al aeropuerto en taxi.
   it: Vado all'aeroporto in taxi.
+  en: I'm going to the airport by taxi.
 - Il [rentre] chez lui après le travail.
   es: Vuelve a casa después del trabajo.
   it: Rientra a casa dopo il lavoro.
+  en: He goes back home after work.
 - Je suis en vacances une semaine [par] an.
   es: Estoy de vacaciones una semana al año.
   it: Sono in vacanza una settimana all'anno.
+  en: I'm on holiday one week a year.
 - Vous [habitez] à Séville ?
   es: ¿Vive usted en Sevilla?
   it: Abita a Siviglia?
+  en: Do you live in Seville? (formal)
 
 culture.es:
 París tiene dos grandes aeropuertos: Roissy-Charles-de-Gaulle, al norte de la ciudad, y Orly, al sur. Desde los dos se llega al centro en el RER, la red de trenes que cruza la ciudad, más rápida que el metro para las distancias largas.
 
 culture.it:
 Parigi ha due grandi aeroporti: Roissy-Charles-de-Gaulle, a nord della città, e Orly, a sud. Da entrambi si arriva in centro con il RER, la rete di treni che attraversa la città, più veloce della metropolitana sulle distanze lunghe.
+
+culture.en:
+Paris has two large airports: Roissy-Charles-de-Gaulle, to the north of the city, and Orly, to the south. From both you can reach the centre by the RER, the rail network that crosses the city, which is faster than the metro over long distances.
