@@ -6,9 +6,11 @@ bases: es it en
 numeral: Soixante-douzième leçon
 numeral.pron.es: suasaⁿtdu*zyèm* lë*soⁿ*
 numeral.pron.it: suassaⁿtdu*zyèm* lë*ssoⁿ*
+numeral.pron.en: swassaⁿtdoo*zyehm* lë*ssoⁿ*
 title: Lequel ?
 title.es: ¿Cuál?
 title.it: Quale?
+title.en: Which one?
 
 voices: f m f m f m f m f m f m f m f
 
@@ -18,76 +20,106 @@ dialogue:
   pron.es: … sa*loⁿ* oⁿ praⁿ … kana*pe* … no‣tr(ë) è tro pë*ti* … tut fa*soⁿ*
   it: Per il salotto. Quale divano prendiamo? Il nostro è troppo piccolo, comunque.
   pron.it: … sa*loⁿ* oⁿ praⁿ … kana*pe* … no‣tr(ë) è tro pë*ti* … tut fa*ssoⁿ*
+  en: For the living room. Which sofa are we taking? Ours is too small, anyway.
+  pron.en: … sa*loⁿ* oⁿ praⁿ … kana*pay* … noh‣tr(ë) eh troh pë*tee* … toot fa*ssoⁿ*
 - Allez. Lequel tu préfères ?
   es: Venga. ¿Cuál prefieres?
   pron.es: … lë*kèl* … pre*fè‣r*
   it: Dai. Quale preferisci?
   pron.it: … lë*kèl* … pre*fè‣r*
+  en: Come on. Which one do you prefer?
+  pron.en: … lë*kehl* … pray*feh‣r*
 - Celui sur lequel tu es assis en ce moment.
   es: Ese en el que estás sentado en este momento. [el sobre el que estás sentado]
   pron.es: … a*si* …
   it: Quello su cui sei seduto (celui sur lequel: quello sopra il quale) in questo momento.
   pron.it: … a*ssi* …
+  en: The one you're sitting on at the moment (the one on which you are seated).
+  pron.en: … a*ssee* …
 - Celui-là, alors. Il est confortable ? Il a l'air plus grand que le nôtre.
   es: Ese, entonces. ¿Es cómodo? Parece más grande que el nuestro.
   pron.es: sëlüi*la* a*lO‣r* … koⁿfOr*tabl*(ë) … a lè‣r plü graⁿ kë …
   it: Quello, allora. È comodo? Sembra più grande del nostro. [il a l'air: ha l'aria]
   pron.it: sëlüi*la* a*lO‣r* … koⁿfOr*tabl*(ë) … a lè‣r plü graⁿ kë …
+  en: That one, then. Is it comfortable? It looks bigger than ours.
+  pron.en: sëlüee*la* a*lO‣r* … koⁿfOr*tabl*(ë) … a leh‣r plü graⁿ kë …
 - Très. C'est celui dans lequel je dors chaque samedi. C'est le plus confortable.
   es: Mucho. Es ese en el que duermo cada sábado. Es el más cómodo.
   pron.es: trè … dO‣r shak sam*di* …
   it: Molto. È quello in cui dormo (celui dans lequel: quello nel quale) ogni sabato. È il più comodo.
   pron.it: trè … dO‣r sciak sam*di* …
+  en: Very. It's the one I sleep on every Saturday. It's the most comfortable.
+  pron.en: treh … dO‣r shak sam*dee* …
 - Ah bon ? Chaque samedi ?
   es: ¿Ah, sí? ¿Cada sábado?
   pron.es: a …
   it: Ah sì? Ogni sabato?
   pron.it: a …
+  en: Really? Every Saturday?
+  pron.en: a …
 - Quand on vient ici, le samedi matin. On reste deux heures, à lire.
   es: Cuando venimos aquí, los sábados por la mañana. Nos quedamos dos horas, leyendo.
   pron.es: … vyèⁿ i*si* … ma*tèⁿ* … rèst døz‿œ‣r … li‣r
   it: Quando veniamo qui, il sabato mattina. Restiamo due ore, a leggere.
   pron.it: … vyèⁿ i*ssi* … ma*tèⁿ* … rèst døz‿œ‣r … li‣r
+  en: When we come here, on Saturday mornings. We stay for two hours, reading.
+  pron.en: … vyehⁿ ee*ssee* … ma*tehⁿ* … rehst døz‿œ‣r … lee‣r
 - Et le vendeur ne dit rien ?
   es: ¿Y el vendedor no dice nada?
   pron.es: … vaⁿ*dœ‣r* …
   it: E il venditore non dice niente?
   pron.it: … vaⁿ*dœ‣r* …
+  en: And the salesman doesn't say anything?
+  pron.en: … vaⁿ*dœ‣r* …
 - Il nous connaît très bien, il nous revoit chaque samedi. Il sait que nous aimons ce genre de choses.
   es: Nos conoce muy bien, nos vuelve a ver cada sábado. Sabe que nos gustan este tipo de cosas.
   pron.es: … nu kO*nè* … rë*vua* … sè … è*moⁿ* … žaⁿr … sho‣z
   it: Ci conosce molto bene, ci rivede ogni sabato. Sa che ci piace questo genere di cose.
   pron.it: … nu kO*nè* … rë*vua* … sè … è*moⁿ* … žaⁿr … scio‣z
+  en: He knows us very well, he sees us again every Saturday. He knows we like this sort of thing.
+  pron.en: … noo kO*neh* … rë*vwa* … seh … eh*moⁿ* … žaⁿr … shoh‣z
 - Et donc ? On vient ici tous les samedis ?
   es: ¿Y entonces? ¿Venimos aquí todos los sábados?
   pron.es: … sam*di*
   it: E quindi? Veniamo qui tutti i sabati?
   pron.it: … sam*di*
+  en: So? We come here every Saturday?
+  pron.en: … sam*dee*
 - Depuis trois mois maintenant.
   es: Desde hace tres meses, ya.
   pron.es: … trua mua mèⁿt*naⁿ*
   it: Da tre mesi ormai.
   pron.it: … trua mua mèⁿt*naⁿ*
+  en: For three months now.
+  pron.en: … trwa mwa mehⁿt*naⁿ*
 - Ah. Et la table dont tu as parlé la semaine dernière ?
   es: Ah. ¿Y la mesa de la que hablaste la semana pasada?
   pron.es: … tabl(ë) doⁿ … a par*le* … së*mèn* dèr*nyè‣r*
   it: Ah. E il tavolo di cui hai parlato la settimana scorsa?
   pron.it: … tabl(ë) doⁿ … a par*le* … së*mèn* dèr*nyè‣r*
+  en: Ah. And the table you talked about last week?
+  pron.en: … tabl(ë) doⁿ … a par*lay* … së*mehn* dehr*nyeh‣r*
 - Laquelle ? On en a vu vingt, au moins. Il y en avait trop.
   es: ¿Cuál? Hemos visto veinte (hemos visto de ellas veinte), por lo menos. Había demasiadas.
   pron.es: la*kèl* … vü vèⁿ … muèⁿ … i … a*vè* …
   it: Quale? Ne abbiamo visti venti, almeno. Erano troppe.
   pron.it: la*kèl* … vü vèⁿ … muèⁿ … i … a*vè* …
+  en: Which one? We've seen twenty of them, at least. There were too many of them.
+  pron.en: la*kehl* … vü vehⁿ … mwehⁿ … ee … a*veh* …
 - Bon. Alors on n'achète rien ? Dans ce cas, on va prendre un café.
   es: Vale. ¿Entonces no compramos nada? En ese caso, vamos a tomar un café.
   pron.es: … na*shèt* … ka … va praⁿdr(ë) … ka*fe*
   it: Bene. Allora non compriamo niente? In questo caso, prendiamo un caffè.
   pron.it: … na*scèt* … ka … va praⁿdr(ë) … ka*fe*
+  en: Right. So we're not buying anything? In that case, we're going to have a coffee.
+  pron.en: … na*sheht* … ka … va praⁿdr(ë) … ka*fay*
 - On revient samedi prochain.
   es: Volvemos el sábado que viene.
   pron.es: … rë*vyèⁿ* … pro*shèⁿ*
   it: Torniamo sabato prossimo.
   pron.it: … rë*vyèⁿ* … pro*scèⁿ*
+  en: We're coming back next Saturday.
+  pron.en: … rë*vyehⁿ* … proh*shehⁿ*
 
 notes.es:
 1. Lequel tu préfères ?: «¿cuál?», para elegir entre varias cosas. Lequel concuerda con el nombre: con canapé, masculino, es lequel. Ante un nombre femenino es laquelle, y en plural, lesquels o lesquelles.
@@ -109,36 +141,55 @@ notes.it:
 7. On en a vu vingt: en sostituisce un nome preceduto da de, qui «di tavoli»; in italiano fa lo stesso lavoro ne: ne abbiamo visti venti. Lo hai visto nella lezione 59: j'en ai un litre, «ne ho un litro».
 8. Auquel e duquel: à + lequel diventa auquel, e de + lequel diventa duquel. Con laquelle non c'è contrazione: à laquelle, de laquelle. Al plurale sono auxquels, auxquelles, desquels e desquelles. Li vedrai nella lezione di ripasso.
 
+notes.en:
+1. Lequel tu préfères ?: "which one?", for choosing between several things. Lequel agrees with its noun: canapé is masculine (un canapé), so it is lequel. Before a feminine noun it is laquelle, as in Laquelle ? below.
+2. Celui sur lequel tu es assis: lequel comes after a preposition (sur, "on", or dans, "in") and agrees with the noun it stands for: sur lequel, "on which", because canapé is masculine. Celui is "the one". Assis, "seated", goes with être: tu es assis, "you're sitting".
+3. Il est confortable ?: il is "it" here, because canapé is masculine. Confortable is the English "comfortable" for a thing: un canapé confortable, "a comfortable sofa".
+4. Chaque samedi, tous les samedis: chaque takes a singular noun that never changes: chaque samedi, "every Saturday". Tous les takes the plural, with les: tous les samedis, also "every Saturday". English "every" goes with a singular noun in both.
+5. Depuis trois mois: depuis with the present, as in j'attends depuis vingt minutes (lesson 16), "I've been waiting for twenty minutes", takes the English present perfect, usually continuous: On vient ici depuis trois mois is "We've been coming here for three months".
+6. La table dont tu as parlé: dont replaces de + noun. Parler de is "to talk about", so la table dont tu as parlé is "the table you talked about", as in le canal dont on parle (lesson 65).
+7. On en a vu vingt: en stands for a noun with de, here the tables, and English can say "of them": "We've seen twenty of them". The same en is in j'en ai un litre (lesson 59), "I've got a litre of it". Il y en avait trop is "There were too many of them".
+
 ex1:
 - Lequel tu veux ?
   es: ¿Cuál quieres?
   it: Quale vuoi?
+  en: Which one do you want?
 - C'est la table dont je parle.
   es: Es la mesa de la que hablo.
   it: È il tavolo di cui parlo.
+  en: It's the table I'm talking about.
 - Le canapé est très confortable.
   es: El sofá es muy cómodo.
   it: Il divano è molto comodo.
+  en: The sofa is very comfortable.
 - Je dors tous les samedis.
   es: Duermo todos los sábados.
   it: Dormo tutti i sabati.
+  en: I sleep every Saturday.
 - On revient demain.
   es: Volvemos mañana.
   it: Torniamo domani.
+  en: We're coming back tomorrow.
 
 ex2:
 - La table [dont] on parle est là-bas.
   es: La mesa de la que se habla está allí.
   it: Il tavolo di cui si parla è laggiù.
+  en: The table we're talking about is over there.
 - C'est le canapé dans [lequel] je dors.
   es: Es el sofá en el que duermo.
   it: È il divano in cui dormo.
+  en: It's the sofa in which I sleep.
 - Je viens [chaque] samedi.
   es: Vengo cada sábado.
   it: Vengo ogni sabato.
+  en: I come every Saturday.
 - Il pleut [depuis] ce matin.
   es: Llueve desde esta mañana.
   it: Piove da stamattina.
+  en: It's been raining since this morning.
 - Je viens ici le mois [prochain].
   es: Vengo aquí el mes que viene.
   it: Vengo qui il mese prossimo.
+  en: I'm coming here next month.

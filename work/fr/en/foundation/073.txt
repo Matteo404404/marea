@@ -6,9 +6,11 @@ bases: es it en
 numeral: Soixante-treizième leçon
 numeral.pron.es: suasaⁿttrè*zyèm* lë*soⁿ*
 numeral.pron.it: suassaⁿttrè*zyèm* lë*ssoⁿ*
+numeral.pron.en: swassaⁿttreh*zyehm* lë*ssoⁿ*
 title: Si tu finis ta soupe
 title.es: Si te acabas la sopa
 title.it: Se finisci la zuppa
+title.en: If you finish your soup
 
 voices: f m f m f m f m f m f m f
 
@@ -18,62 +20,86 @@ dialogue:
   pron.es: … sup … o*ra* … dè*sè‣r* …
   it: Se finisci la zuppa, avrai un dolce, stasera, come ieri. Fa freddo fuori, ti farà bene.
   pron.it: … sup … o*ra* … dè*ssè‣r* …
+  en: If you finish your soup, you'll have a dessert tonight, like yesterday. It's cold outside, it'll do you good.
+  pron.en: … soop … oh*ra* … deh*sseh‣r* …
 - Maman ! Quel dessert ?
   es: ¡Mamá! ¿Qué postre?
   pron.es: ma*maⁿ* …
   it: Mamma! Quale dolce?
   pron.it: ma*maⁿ* …
+  en: Mum! What dessert?
+  pron.en: ma*maⁿ* …
 - Si tu la finis, tu verras. Mange doucement, elle est encore chaude.
   es: Si te la acabas, ya verás. Come despacio, todavía está caliente.
   pron.es: … vè*ra* maⁿž dus*maⁿ* … aⁿ*kO‣r* sho‣d
   it: Se la finisci, vedrai. Mangia piano, è ancora calda.
   pron.it: … vè*ra* maⁿž dus*maⁿ* … aⁿ*kO‣r* scio‣d
+  en: If you finish it, you'll see. Eat slowly, it's still hot.
+  pron.en: … veh*ra* maⁿž doos*maⁿ* … aⁿ*kO‣r* shoh‣d
 - Mais moi ? Si je ne la finis pas ?
   es: ¿Y yo? ¿Y si no la acabo?
   pron.es: mè mua … pa
   it: Ma io? E se non la finisco?
   pron.it: mè mua … pa
+  en: But what about me? If I don't finish it?
+  pron.en: meh mwa … pa
 - Si tu ne la finis pas, pas de dessert, c'est la règle. Tu le sais depuis longtemps.
   es: Si no te la acabas, no hay postre, es la norma. Lo sabes desde hace mucho.
   pron.es: … règl(ë) … loⁿ*taⁿ*
   it: Se non la finisci, niente dolce, è la regola. Lo sai da tanto tempo.
   pron.it: … règl(ë) … loⁿ*taⁿ*
+  en: If you don't finish it, no dessert, that's the rule. You've known that for a long time.
+  pron.en: … rehgl(ë) … loⁿ*taⁿ*
 - Alors ? Et si j'en mange la moitié ? Juste un petit morceau, pour goûter.
   es: ¿Y entonces? ¿Y si me como la mitad (¿y si de ella como la mitad?)? Solo un trocito, para probar.
   pron.es: … žaⁿ … mua*tye* žüst … mOr*so* … gu*te*
   it: E allora? E se ne mangio la metà? Solo un pezzetto, per assaggiare.
   pron.it: … žaⁿ … mua*tye* žüst … mOr*so* … gu*te*
+  en: Well? What if I eat half of it? Just a small piece, to taste.
+  pron.en: … žaⁿ … mwa*tyay* žüst … mOr*soh* … goo*tay*
 - La moitié du dessert.
   es: La mitad del postre.
   it: La metà del dolce.
+  en: Half of the dessert.
 - Bon. Et si je mange toute la soupe et le pain ? Je mets mon assiette dans l'évier, promis.
   es: Vale. ¿Y si me como toda la sopa y el pan? Pongo mi plato en el fregadero, lo prometo.
   pron.es: … pèⁿ … mè moⁿ‿a*syèt* … le*vye* …
   it: Va bene. E se mangio tutta la zuppa e il pane? Metto il mio piatto nel lavandino, promesso.
   pron.it: … pèⁿ … mè moⁿ‿a*ssyèt* … le*vye* …
+  en: Right. And what if I eat all the soup and the bread? I'll put my plate in the sink, I promise.
+  pron.en: … pehⁿ … meh moⁿ‿a*ssyeht* … lay*vyay* …
 - Je te lirai une histoire, dans ton lit, avant de dormir. Je laisse la porte ouverte.
   es: Te leeré un cuento, en tu cama, antes de dormir. Dejo la puerta abierta.
   pron.es: … li*re* … is*tua‣r* … toⁿ li a*vaⁿ* … dOr*mi‣r* … lès … pOrt u*vèrt*
   it: Ti leggerò una storia, nel tuo letto, prima di dormire. Lascio la porta aperta.
   pron.it: … li*re* … is*tua‣r* … toⁿ li a*vaⁿ* … dOr*mi‣r* … lès … pOrt u*vèrt*
+  en: I'll read you a story, in your bed, before you go to sleep. I'll leave the door open.
+  pron.en: … lee*ray* … ees*twa‣r* … toⁿ lee a*vaⁿ* … dOr*mee‣r* … lehss … pOrt oo*vehrt*
 - Deux histoires ?
   es: ¿Dos cuentos?
   pron.es: … is*tua‣r*
   it: Due storie?
   pron.it: … is*tua‣r*
+  en: Two stories?
+  pron.en: … ees*twa‣r*
 - Deux, si tu te couches tout de suite après le dîner, sans discuter. Et tu te laves les dents.
   es: Dos, si te acuestas enseguida, después de cenar, sin discutir. [después de la cena] Y te lavas los dientes.
   pron.es: … kush tu … süit a*prè* … di*ne* saⁿ diskü*te* … la‣v … daⁿ
   it: Due, se vai a letto subito dopo cena, senza discutere. E ti lavi i denti.
   pron.it: … kusc' tu … süit a*prè* … di*ne* saⁿ diskü*te* … la‣v … daⁿ
+  en: Two, if you go to bed straight after dinner, without arguing. And you brush your teeth.
+  pron.en: … koosh too … süeet a*preh* … dee*nay* saⁿ deeskü*tay* … la‣v … daⁿ
 - Bon, donc. D'accord... Voilà ! Le dessert ?
   es: Bueno, pues. Vale... ¡Ya está (ve ahí)! ¿El postre? [entonces]
   pron.es: … da*kO‣r* vua*la* …
   it: Bene, quindi. D'accordo... Ecco (vedi là)! Il dolce?
   pron.it: … da*kO‣r* vua*la* …
+  en: Right, then. All right... There! The dessert?
+  pron.en: … da*kO‣r* vwa*la* …
 - Le dessert, c'est la soupe de demain.
   es: El postre es la sopa de mañana.
   it: Il dolce è la zuppa di domani.
+  en: The dessert is tomorrow's soup.
 
 notes.es:
 1. Si tu finis ta soupe, tu auras un dessert: si con presente, y en la otra parte futuro, como en español: si acabas la sopa, tendrás postre. Si + il se escribe s'il, como en s'il vous plaît (lección 1). Detrás de si nunca va futuro ni condicional: no se dice si tu finiras.
@@ -93,36 +119,56 @@ notes.it:
 6. Je te lirai une histoire: lire è «leggere», e lirai è il futuro. Une histoire è «una storia», anche nel senso di racconto; il contesto dice quale.
 7. Si tu te couches tout de suite après: se coucher è «andare a letto», è un verbo riflessivo e il pronome te sta davanti: tu te couches, «vai a letto». Tout de suite è «subito».
 
+notes.en:
+1. Si tu finis ta soupe, tu auras un dessert: si takes the present, and the other part takes the future, as in English: "If you finish your soup, you'll have a dessert." Si + il becomes s'il, as in s'il vous plaît (lesson 1). After si, French never uses the future or the conditional: you cannot say si tu finiras. English does the same: "If you finish your soup, you'll have a dessert."
+2. Si tu la finis, tu verras: "you'll see". Tu verras is the futur simple of voir, as in on verra (lesson 67), "we'll see".
+3. Si je ne la finis pas ?: the child's question also has si with the present, as in note 1: "If I don't finish it?"
+4. Et si j'en mange la moitié ?: en stands for a noun with de, here "of it" (the soup): j'en mange, "I eat some of it". English can say "of it" or leave it out. The same en is in j'en ai un litre (lesson 59), "I've got a litre of it".
+5. La moitié du dessert: du is de + le, joined into one word in French, "of the": moitié du dessert, "half of the dessert".
+6. Je te lirai une histoire: lire is "to read", and lirai is its future. Une histoire is "a story" here; the same word also means "history", and the context says which.
+7. Si tu te couches tout de suite après: se coucher is "to go to bed", with the pronoun te before the verb: tu te couches, "you go to bed". Tout de suite is "straight away", and here "straight after dinner".
+8. Tu le sais depuis longtemps: depuis with the present, as in lesson 16, is "you've known that for a long time". Voilà ! is also used in English, with much the same sense.
+
 ex1:
 - Si je finis la soupe, j'aurai un dessert.
   es: Si acabo la sopa, tendré postre.
   it: Se finisco la zuppa, avrò un dolce.
+  en: If I finish the soup, I'll have a dessert.
 - Je te lirai un livre demain.
   es: Te leeré un libro mañana.
   it: Ti leggerò un libro domani.
+  en: I'll read you a book tomorrow.
 - Tu te couches à neuf heures ?
   es: ¿Te acuestas a las nueve?
   it: Vai a letto alle nove?
+  en: Do you go to bed at nine o'clock?
 - La moitié du pain est pour toi.
   es: La mitad del pan es para ti.
   it: La metà del pane è per te.
+  en: Half of the bread is for you.
 - Si tu viens demain, tu verras.
   es: Si vienes mañana, ya verás.
   it: Se vieni domani, vedrai.
+  en: If you come tomorrow, you'll see.
 
 ex2:
 - Si tu [finis] ton pain, tu auras du fromage.
   es: Si te acabas el pan, tendrás queso.
   it: Se finisci il pane, avrai del formaggio.
+  en: If you finish your bread, you'll have some cheese. (to a friend)
 - Elle [lira] une histoire à Paul.
   es: Ella leerá un cuento a Paul.
   it: Leggerà una storia a Paul.
+  en: She'll read a story to Paul.
 - Si tu viens, je [serai] là.
   es: Si vienes, estaré allí.
   it: Se vieni, sarò lì.
+  en: If you come, I'll be there.
 - Tu [te] couches tôt ?
   es: ¿Te acuestas temprano?
   it: Vai a letto presto?
+  en: Do you go to bed early? (to a friend)
 - C'est la [moitié] du pain.
   es: Es la mitad del pan.
   it: È la metà del pane.
+  en: It's half of the bread.

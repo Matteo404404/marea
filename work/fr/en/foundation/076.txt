@@ -6,9 +6,11 @@ bases: es it en
 numeral: Soixante-seizième leçon
 numeral.pron.es: suasaⁿtsè*zyèm* lë*soⁿ*
 numeral.pron.it: suassaⁿtsè*zyèm* lë*ssoⁿ*
+numeral.pron.en: swassaⁿtseh*zyehm* lë*ssoⁿ*
 title: J'avais tout prévu
 title.es: Lo tenía todo previsto
 title.it: Avevo previsto tutto
+title.en: I'd planned everything
 
 voices: f m f m f m f m f m f m f
 
@@ -18,66 +20,92 @@ dialogue:
   pron.es: … pas*pO‣r* sil … plè … bi*yè* …
   it: Il Suo passaporto, per favore. E il Suo biglietto, anche.
   pron.it: … pas*pO‣r* sil … plè … bi*yè* …
+  en: Your passport, please. And your ticket, too.
+  pron.en: … pas*pO‣r* seel … pleh … bee*yeh* …
 - Le voici. J'avais tout prévu : le taxi, l'heure, les valises. J'ai même vérifié deux fois.
   es: Aquí lo tiene (lo aquí). Lo tenía todo previsto (había todo previsto): el taxi, la hora, las maletas. Lo comprobé dos veces.
   pron.es: … vua*si* ža*vè* … pre*vü* … tak*si* lœ‣r … va*li‣z* … mè‣m veri*fye* …
   it: Eccolo. Avevo previsto tutto: il taxi, l'ora, le valigie. Ho controllato due volte.
   pron.it: … vua*ssi* ža*vè* … pre*vü* … tak*si* lœ‣r … va*li‣z* … mè‣m veri*fye* …
+  en: Here it is. I'd planned everything: the taxi, the time, the suitcases. I even checked twice.
+  pron.en: … vwa*ssee* ža*veh* … pray*vü* … tak*see* lœ‣r … va*lee‣z* … meh‣m vayree*fyay* …
 - Votre vol est parti hier, monsieur. Je suis vraiment désolée.
   es: Su vuelo salió ayer, señor. Lo siento mucho.
   pron.es: … vOl … par*ti* … süi … dezo*le*
   it: Il Suo volo è partito ieri, signore. Mi dispiace molto.
   pron.it: … vOl … par*ti* … süi … dezo*le*
+  en: Your flight left yesterday, sir. I'm really sorry.
+  pron.en: … vOl … par*tee* … süee … dayzoh*lay*
 - Hier ? J'avais réservé pour le douze, je l'ai même payé.
   es: ¿Ayer? Había reservado para el doce, e incluso lo pagué.
   pron.es: … rezèr*ve* … du‣z … pè*ye*
   it: Ieri? Avevo prenotato per il dodici, e l'ho anche pagato.
   pron.it: … rezèr*ve* … du‣z … pè*ye*
+  en: Yesterday? I'd booked for the twelfth, I even paid for it.
+  pron.en: … rayzehr*vay* … doo‣z … peh*yay*
 - Nous sommes le treize, monsieur, depuis minuit.
   es: Estamos a trece (somos el trece), señor, desde medianoche.
   pron.es: … sOm … trè‣z … mi*nüi*
   it: Siamo al tredici (siamo il tredici), signore, da mezzanotte.
   pron.it: … sOm … trè‣z … mi*nüi*
+  en: It's been the thirteenth since midnight, sir.
+  pron.en: … sOm … treh‣z … mee*nüee*
 - Mais j'avais noté le douze dans mon agenda ! Je l'ai même écrit en rouge.
   es: ¡Pero había anotado el doce en mi agenda! Lo escribí incluso en rojo.
   pron.es: … no*te* … ažèⁿ*da* … e*kri* … ru‣ž
   it: Ma avevo annotato il dodici nella mia agenda! L'ho scritto anche in rosso.
   pron.it: … no*te* … ažèⁿ*da* … e*kri* … ru‣ž
+  en: But I'd noted the twelfth in my diary! I even wrote it in red.
+  pron.en: … noh*tay* … ažehⁿ*da* … ay*kree* … roo‣ž
 - Vous aviez noté l'heure aussi ?
   es: ¿Había anotado también la hora?
   pron.es: … a*vye* …
   it: Aveva annotato anche l'ora?
   pron.it: … a*vye* …
+  en: Had you noted the time as well?
+  pron.en: … a*vyay* …
 - Bien sûr. Six heures, je n'ai pas oublié.
   es: Claro (bien seguro). Las seis, no lo olvidé.
   pron.es: … ubli*e*
   it: Certo (bene sicuro). Le sei, non l'ho dimenticato.
   pron.it: … ubli*e*
+  en: Of course. Six o'clock, I didn't forget.
+  pron.en: … ooblee*ay*
 - Le vol était à six heures du matin. Vous deviez être à l'aéroport une heure avant.
   es: El vuelo era a las seis de la mañana. Tenía que estar en el aeropuerto una hora antes.
   pron.es: … e*tè* … dë*vye* … laero*pO‣r* … œ‣r …
   it: Il volo era alle sei del mattino. Doveva essere in aeroporto un'ora prima.
   pron.it: … e*tè* … dë*vye* … laero*pO‣r* … œ‣r …
+  en: The flight was at six in the morning. You had to be at the airport an hour before.
+  pron.en: … ay*teh* … dë*vyay* … laayroh*pO‣r* … œ‣r …
 - Et j'étais arrivé à six heures du soir. Douze heures d'avance. J'étais fier de moi, comme un enfant.
   es: Y yo había llegado a las seis de la tarde. ¡Doce horas de adelanto! Estaba orgulloso de mí, como un niño.
   pron.es: … že*tè* ari*ve* … da*vaⁿs* … fyè‣r … aⁿ*faⁿ*
   it: E io ero arrivato alle sei di sera. Dodici ore di anticipo. Ero fiero di me, come un bambino.
   pron.it: … že*tè* ari*ve* … da*vaⁿs* … fyè‣r … aⁿ*faⁿ*
+  en: And I had arrived at six in the evening. Twelve hours early. I was proud of myself, like a child.
+  pron.en: … žay*teh* aree*vay* … da*vaⁿss* … fyeh‣r … aⁿ*faⁿ*
 - Douze heures de retard, monsieur. Ensuite, il faudra acheter un nouveau billet.
   es: Doce horas de retraso, señor. Después, tendrá que comprar un billete nuevo.
   pron.es: … rë*ta‣r* … aⁿ*süit* … fo*dra* ash*te* … nu*vo* …
   it: Dodici ore di ritardo, signore. Poi dovrà comprare un biglietto nuovo.
   pron.it: … rë*ta‣r* … aⁿ*süit* … fo*dra* asc'*te* … nu*vo* …
+  en: Twelve hours late, sir. Then you'll have to buy a new ticket.
+  pron.en: … rë*ta‣r* … aⁿ*ssüeet* … foh*dra* ash*tay* … noo*voh* …
 - Il y a un vol ce soir ? Je ne peux pas attendre demain.
   es: ¿Hay algún vuelo esta noche? No puedo esperar hasta mañana.
   pron.es: … pø … a*taⁿdr*(ë) …
   it: C'è un volo stasera? Non posso aspettare fino a domani.
   pron.it: … pø … a*taⁿdr*(ë) …
+  en: Is there a flight tonight? I can't wait until tomorrow.
+  pron.en: … pø … a*taⁿdr*(ë) …
 - Oui. Ne le notez pas : restez ici.
   es: Sí. No lo apunte: quédese aquí.
   pron.es: … no*te* …
   it: Sì. Non lo annoti: resti qui.
   pron.it: … no*te* …
+  en: Yes. Don't note it down: stay here.
+  pron.en: … noh*tay* …
 
 notes.es:
 1. Le voici: «aquí lo tiene». El le de voici se refiere al pasaporte, que es masculino.
@@ -99,36 +127,57 @@ notes.it:
 7. Douze heures d'avance, douze heures de retard: d'avance è «di anticipo», e de retard è «di ritardo». Être en retard è «essere in ritardo», come in italiano.
 8. Ne le notez pas : restez ici: nell'imperativo negativo il pronome va prima del verbo: ne le notez pas, «non lo annoti». Nell'affermativo il francese lo mette dopo, con il trattino: notez-le, «lo annoti». In italiano, con Lei, il pronome sta sempre prima del verbo: lo annoti.
 
+notes.en:
+1. Le voici: "here it is". Le refers to the passport, which is masculine. French puts the pronoun before voici, but English puts "it" after "here".
+2. J'avais tout prévu: the plus-que-parfait again, as in lesson 74 (la ville avait été allemande): j'avais prévu, "I'd planned". English has the same tense, "had planned".
+3. J'avais réservé pour le douze: réserver is "to book", and j'avais réservé is "I'd booked", a booking made earlier.
+4. Nous sommes le treize: French says "we are" for the date, with le and a plain number: "It's the thirteenth". Nous sommes le treize, depuis minuit is "It's been the thirteenth since midnight".
+5. L'agenda is a diary, as in lesson 30. Noter is "to note" or "to write down". Vous aviez noté l'heure ? is the plus-que-parfait in a question, "Had you noted the time?", as in note 2.
+6. Le vol is "flight", as in a plane. The same word also means "theft", and the context says which.
+7. Douze heures d'avance, douze heures de retard: douze heures d'avance is "twelve hours early", and douze heures de retard is "twelve hours late". Être en retard is "to be late".
+8. Ne le notez pas : restez ici: in the negative imperative the pronoun comes before the verb: ne le notez pas, "don't note it". In the affirmative it comes after, with a hyphen: notez-le. English puts "it" after the verb in both: "don't note it", "note it".
+9. Je ne peux pas attendre demain: attendre is "to wait (for)", not "to attend", as in lesson 16. Restez ici: restez is "stay", from rester, as in lesson 44.
+
 ex1:
 - Le vol est à huit heures.
   es: El vuelo es a las ocho.
   it: Il volo è alle otto.
+  en: The flight is at eight o'clock.
 - J'avais réservé une chambre.
   es: Había reservado una habitación.
   it: Avevo prenotato una camera.
+  en: I'd booked a room.
 - Nous sommes le quinze.
   es: Estamos a quince.
   it: Siamo al quindici.
+  en: It's the fifteenth.
 - Ne le réservez pas, madame.
   es: No lo reserve, señora.
   it: Non lo prenoti, signora.
+  en: Don't book it, madam.
 - Il avait pris le train de midi.
   es: Había cogido el tren de mediodía.
   it: Aveva preso il treno di mezzogiorno.
+  en: He had taken the midday train.
 
 ex2:
 - J'[avais] réservé le taxi.
   es: Había reservado el taxi.
   it: Avevo prenotato il taxi.
+  en: I'd booked the taxi.
 - Le train était à huit heures du [soir].
   es: El tren era a las ocho de la tarde.
   it: Il treno era alle otto di sera.
+  en: The train was at eight in the evening.
 - Le train a deux heures de [retard].
   es: El tren lleva dos horas de retraso.
   it: Il treno ha due ore di ritardo.
+  en: The train is two hours late.
 - Ne le [réservez] pas.
   es: No lo reserve.
   it: Non lo prenoti.
+  en: Don't book it. (formal)
 - Mon père [était] arrivé.
   es: Mi padre había llegado.
   it: Mio padre era arrivato.
+  en: My father had arrived.

@@ -387,3 +387,11 @@ These were added to the Italian briefs after their weekly reviews; they hold for
 - A French word keeps its own English word: voulais is "wanted" (never "was after"), le pain is "the bread", chantier and travail get two different words; use "straight away" for tout de suite, as lesson 57 does.
 - Cite the lesson where a grammar point was first met (dont is lesson 65, not 68), a form seen only in exercises as "the exercises of lesson N", and add a short note when the dialogue has plaire (ça me plaît, ça nous plaisait) or an impersonal il (il fallait).
 - In a revision table, translate the French subject of the row (il était en colère is "he was angry") and say in the text where French and English differ, without false claims.
+
+## Rules added after week 11
+
+- A revision table's English column holds the English meaning of the row (the apples you sold me), never a grammar remark; put the rule in the text under the table. Translate the row's own subject (la ville avait été allemande: the city had been German).
+- Never carry over a Spanish remark into English ("never le la", "il is it" claims): if a point only concerns Spanish, drop it. A note about the negative imperative quotes a real imperative (ne le notez pas), not ne le vois pas.
+- Never write "never" for an English pattern that has exceptions ("If you will finish"): say what English does ("If you finish, you'll have...").
+- A dialogue word from the false-friend table (attendre, rester) or a word already explained (agenda, lesson 30) gets a short note pointing back; une histoire is "a story" in one lesson and "history" in another, say which.
+- Do not add a literal bracket that the es or it line does not have as a round bracket; keep tous les samedis and chaque samedi both "every Saturday" and ex1, ex2 and the dialogue on one English phrase.

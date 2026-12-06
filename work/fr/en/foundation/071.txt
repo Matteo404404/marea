@@ -6,9 +6,11 @@ bases: es it en
 numeral: Soixante et onzième leçon
 numeral.pron.es: sua*saⁿt* e oⁿ*zyèm* lë*soⁿ*
 numeral.pron.it: sua*ssaⁿt* e oⁿ*zyèm* lë*ssoⁿ*
+numeral.pron.en: swa*ssaⁿt* ay oⁿ*zyehm* lë*ssoⁿ*
 title: Je vous la prête
 title.es: Se la presto
 title.it: Gliela presto
+title.en: I'm lending it to you
 
 voices: f m f m f m f m f m f m f
 
@@ -18,66 +20,92 @@ dialogue:
   pron.es: … pèr*sø‣z* … prè*te* … mü‣r …
   it: Buongiorno! Ha un trapano da prestarmi, per il muro della cucina?
   pron.it: … pèr*sø‣z* … prè*te* … mü‣r …
+  en: Hello! Have you got a drill to lend me, for the kitchen wall?
+  pron.en: … pehr*sø‣z* … preh*tay* … mü‣r …
 - Oui. Je vous la prête, si vous voulez. Vous la trouverez au fond du garage, à l'endroit habituel.
   es: Sí. Se la presto, si quiere. La encontrará al fondo del garaje, en el sitio de siempre.
   pron.es: ui žë … prè‣t si … vu*le* … tru*vre* o foⁿ dü ga*ra‣ž* … laⁿ*drua* abitü*èl*
   it: Sì. Gliela presto, se vuole. La troverà in fondo al garage, nel solito posto.
   pron.it: ui žë … prè‣t si … vu*le* … tru*vre* o foⁿ dü ga*ra‣ž* … laⁿ*drua* abitü*èl*
+  en: Yes. I'm lending it to you, if you like. You'll find it at the back of the garage, in the usual place.
+  pron.en: wee žë … preh‣t see … voo*lay* … troo*vray* oh foⁿ dü ga*ra‣ž* … laⁿ*drwa* abeetü*ehl*
 - Merci. C'est pour accrocher une étagère. Pour finir les travaux. Vous me la prêtez jusqu'à demain ?
   es: Gracias. Es para colgar una estantería. Para terminar las obras. ¿Me la presta hasta mañana?
   pron.es: mèr*si* sè … akro*she* … eta*žè‣r* … fi*ni‣r* le tra*vo* … prè*te* žüs*ka* dë*mèⁿ*
   it: Grazie. È per appendere una mensola. Per finire i lavori. Me la presta fino a domani?
   pron.it: mèr*si* sè … akro*sce* … eta*žè‣r* … fi*ni‣r* le tra*vo* … prè*te* žüs*ka* dë*mèⁿ*
+  en: Thank you. It's for hanging a shelf. To finish the building work. Are you lending it to me until tomorrow?
+  pron.en: mehr*see* seh … akroh*shay* … ayta*žeh‣r* … fee*nee‣r* lay tra*voh* … preh*tay* žüs*ka* dë*mehⁿ*
 - Bien sûr. Et les vis ? Je vous les donne aussi ? Elles sont dans le tiroir du garage, à gauche. Mettez-les dans votre sac.
   es: Claro. ¿Y los tornillos? ¿Se los doy también? Están en el cajón del garaje, a la izquierda. Póngalos en su bolsa.
   pron.es: byèⁿ sü‣r e … vis … dOn o*si* èl soⁿ daⁿ … ti*rua‣r* … go‣sh mète*le* … vOtr(ë) sak
   it: Certo. E le viti? Gliele do anche? Sono nel cassetto del garage, a sinistra. Le metta nella borsa.
   pron.it: byèⁿ sü‣r e … vis … dOn o*ssi* èl soⁿ daⁿ … ti*rua‣r* … go‣sc' mète*le* … vOtr(ë) sak
+  en: Of course. And the screws? Shall I give them to you too? They're in the drawer in the garage, on the left. Put them in your bag.
+  pron.en: byehⁿ sü‣r ay … veess … dOn oh*ssee* ehl soⁿ daⁿ … tee*rwa‣r* … goh‣sh mehtay*lay* … vOtr(ë) sak
 - Volontiers. Il m'en faut six, ce sera parfait pour le mur.
   es: Con mucho gusto. Me hacen falta seis, será perfecto para la pared. (me en hace falta seis)
   pron.es: voloⁿ*tye* il maⁿ fo sis së së*ra* par*fè* …
   it: Volentieri. Me ne servono sei, andrà benissimo per il muro. (mi ne fa bisogno sei)
   pron.it: voloⁿ*tye* il maⁿ fo sis së së*ra* par*fè* …
+  en: With pleasure. I need six of them (it is necessary to me, of them, six), that'll be perfect for the wall.
+  pron.en: vohloⁿ*tyay* eel maⁿ foh seess së së*ra* par*feh* …
 - Bon. Vous me la rendrez demain ?
   es: Vale. ¿Me la devolverá mañana?
   pron.es: boⁿ … raⁿ*dre* …
   it: Va bene. Me la restituirà domani?
   pron.it: boⁿ … raⁿ*dre* …
+  en: Right. Will you give it back to me tomorrow?
+  pron.en: boⁿ … raⁿ*dray* …
 - Je vous la rendrai ce soir, c'est promis. Je la nettoierai aussi.
   es: Se la devolveré esta noche, lo prometo. [es prometido] La limpiaré también.
   pron.es: … raⁿ*dre* … sua‣r … pro*mi* … nètua*re* …
   it: Gliela restituirò stasera, promesso. La pulirò anche.
   pron.it: … raⁿ*dre* … sua‣r … pro*mi* … nètua*re* …
+  en: I'll give it back to you tonight, I promise. I'll clean it too.
+  pron.en: … raⁿ*dray* … swa‣r … proh*mee* … nehtwa*ray* …
 - Parfait. Passez quand vous voulez, à n'importe quel moment.
   es: Perfecto. Pase cuando quiera, a cualquier hora. [cuando usted quiera]
   pron.es: … pa*se* kaⁿ … nèⁿ*pOrt* kèl mo*maⁿ*
   it: Perfetto. Passi quando vuole, in qualsiasi momento.
   pron.it: … pa*sse* kaⁿ … nèⁿ*pOrt* kèl mo*maⁿ*
+  en: Perfect. Come round whenever you like, at any time.
+  pron.en: … pa*ssay* kaⁿ … nehⁿ*pOrt* kehl moh*maⁿ*
 - Merci beaucoup ! Vous êtes un vrai ami. Vous m'aidez toujours, vraiment.
   es: ¡Muchas gracias! Es usted un verdadero amigo. Siempre me ayuda, de verdad.
   pron.es: … bo*ku* … è‣t œⁿ vrè a*mi* … mè*de* tu*žu‣r* vrè*maⁿ*
   it: Grazie mille! Lei è un vero amico. Mi aiuta sempre, davvero.
   pron.it: … bo*ku* … è‣t œⁿ vrè a*mi* … mè*de* tu*žu‣r* vrè*maⁿ*
+  en: Thank you so much! You're a real friend. You always help me, really.
+  pron.en: … boh*koo* … eh‣t œⁿ vreh a*mee* … meh*day* too*žoo‣r* vreh*maⁿ*
 - Elle marche bien, vous savez. Je l'ai depuis des années, et elle n'a jamais eu de problème.
   es: Funciona bien (camina bien), ¿sabe? La tengo desde hace años, y nunca ha dado problemas. [nunca ha tenido problemas]
   pron.es: … a*ne* … na …
   it: Funziona bene (cammina bene), sa. Ce l'ho da anni, e non ha mai dato problemi.
   pron.it: … a*ne* … na …
+  en: It works well (it walks well), you know. I've had it for years, and it has never had a problem.
+  pron.en: … a*nay* … na …
 - Je sais.
   es: Lo sé.
   pron.es: … sè
   it: Lo so.
   pron.it: … sè
+  en: I know.
+  pron.en: … seh
 - Comment ça, vous savez ?
   es: ¿Cómo que lo sabe (¿cómo eso, usted sabe?)?
   pron.es: kO*maⁿ* sa …
   it: Come sarebbe a dire che lo sa (comment ça: come questo)?
   pron.it: kO*maⁿ* sa …
+  en: What do you mean, you know?
+  pron.en: kO*maⁿ* sa …
 - C'est la mienne. Je vous l'ai prêtée en mars.
   es: Es la mía. Se la presté en marzo.
   pron.es: … prè*te* …
   it: È la mia. Gliel'ho prestata a marzo.
   pron.it: … prè*te* …
+  en: It's mine. I lent it to you in March.
+  pron.en: … preh*tay* …
 
 notes.es:
 1. Je vous la prête: dos pronombres juntos. El de persona va primero (vous) y el de cosa después (la). En español se dice «se la presto», porque se sustituye a le y les cuando van delante de lo o la. Lo mismo con les: je vous les donne, «se los doy». Con tú sería je te la prête, «te la presto»; con me, vous me la prêtez, «me la presta». Con lui o leur en lugar de vous, el orden es el mismo: je la lui prête, «se la presto» (a él o a ella), nunca «le la».
@@ -99,36 +127,56 @@ notes.it:
 7. Je sais: savoir è «sapere», come in vous savez nager ?, «sa nuotare?», vista nella lezione 19. Comment ça ? è «come sarebbe?», e chiede all'altro di spiegare ciò che ha appena detto.
 8. C'est la mienne: la mienne, «la mia», lo hai visto nella lezione 64. Je vous l'ai prêtée en mars: il participio prêtée prende la -e perché il complemento diretto (l', cioè la) viene prima del verbo, come in italiano: gliel'ho prestata. Lo vedremo più avanti.
 
+notes.en:
+1. Je vous la prête: two object pronouns together. French puts the person first (vous) and then the thing (la). English turns the order round and uses "to": "I'm lending it to you", "Are you lending it to me?". With lui or leur the thing comes first: je la lui prête, "I'm lending it to him".
+2. Jusqu'à demain: jusqu'à means "until" when it marks a time, as in lesson 36 (j'ai dormi jusqu'à midi, "I slept until noon"). Here it is "until tomorrow".
+3. Volontiers: "gladly" or "with pleasure". It answers an offer, like Je vous les donne aussi ? earlier in this lesson.
+4. Vous me la rendrez demain ? Rendre means "to give back", so the sentence is "Will you give it back to me tomorrow?". The future of -re verbs drops the e before the ending: rendrez is rendr- + -ez. English keeps the verb and adds "will".
+5. Elle marche bien: marcher works two ways. With a thing as the subject it means "to work", as in ma ligne ne marche pas, "my line doesn't work" (lesson 44). With a person it means "to walk", as in je préfère marcher lentement (lesson 54), "I prefer to walk slowly".
+6. Je l'ai depuis des années: depuis with the present, as in j'attends depuis vingt minutes (lesson 16), "I've been waiting for twenty minutes", is English's present perfect: "I've had it for years". The l' is la, the drill, shortened before ai.
+7. Je sais: savoir means "to know" a fact or how to do something, as in Vous savez nager ? (lesson 19), "Do you know how to swim?". Comment ça ? means "What do you mean?" and asks the other person to explain what they have just said.
+8. C'est la mienne: la mienne means "mine" (lesson 64). English has one word, "mine", for either gender, so the gender is hidden. Je vous l'ai prêtée en mars: the participle prêtée takes an -e because the object la (the drill) comes before the verb. English has no such agreement: "I lent it to you in March".
+
 ex1:
 - Je vous la prête demain.
   es: Se la presto mañana.
   it: Gliela presto domani.
+  en: I'm lending it to you tomorrow.
 - Vous me la rendrez ce soir ?
   es: ¿Me la devolverá esta noche?
   it: Me la restituirà stasera?
+  en: Will you give it back to me tonight?
 - Ma voiture marche bien.
   es: Mi coche funciona bien.
   it: La mia macchina funziona bene.
+  en: My car works well.
 - Je la connais depuis des années.
   es: La conozco desde hace años.
   it: La conosco da anni.
+  en: I've known her for years.
 - C'est la mienne, monsieur !
   es: ¡Es la mía, señor!
   it: È la mia, signore!
+  en: It's mine, sir!
 
 ex2:
 - Il me [la] prête ce soir.
   es: Me la presta esta noche.
   it: Me la presta stasera.
+  en: He's lending it to me tonight.
 - [Savez]-vous où est la perceuse ?
   es: ¿Sabe dónde está el taladro?
   it: Sa dov'è il trapano?
+  en: Do you know where the drill is? (formal)
 - Elle me la [rendra] demain.
   es: Ella me la devolverá mañana.
   it: Me la restituirà domani.
+  en: She'll give it back to me tomorrow.
 - Je l'ai [depuis] mars.
   es: La tengo desde marzo.
   it: Ce l'ho da marzo.
+  en: I've had it since March.
 - Je travaille [jusqu'à] six heures.
   es: Trabajo hasta las seis.
   it: Lavoro fino alle sei.
+  en: I work until six o'clock.
