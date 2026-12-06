@@ -6,9 +6,11 @@ bases: es it en
 numeral: Soixante-quatrième leçon
 numeral.pron.es: suasaⁿtkatri*èm* lë*soⁿ*
 numeral.pron.it: suassaⁿtkatri*èm* lë*ssoⁿ*
+numeral.pron.en: swassaⁿtkatree*ehm* lë*ssoⁿ*
 title: C'est la mienne !
 title.es: ¡Es la mía!
 title.it: È la mia!
+title.en: It's mine!
 
 voices: f m f m f m f m f m f m f
 
@@ -18,68 +20,95 @@ dialogue:
   pron.es: par*doⁿ* … va*li‣z* … po*ze* … ubli*e* … dezo*le* … deraⁿ*že* …
   it: Scusi, è la mia valigia. L'ho lasciata lì poco fa (letteralmente «l'ho messa lì»), e non l'ho dimenticata. Mi dispiace disturbarla, ma è mia.
   pron.it: par*doⁿ* … va*li‣z* … po*ze* … ubli*e* … dezo*le* … deraⁿ*že* …
+  en: Excuse me, that's my suitcase. I put it there a little while ago, and I haven't forgotten it. I'm sorry to bother you, but it's mine.
+  pron.en: par*doⁿ* … va*lee‣z* … poh*zay* … ooblee*ay* … dayzoh*lay* … dayraⁿ*žay* …
 - Non, c'est la mienne, je vous assure.
   es: No, es la mía, se lo aseguro.
   pron.es: … myèn … a*sü‣r*
   it: No, è la mia, glielo assicuro.
   pron.it: … myèn … a*ssü‣r*
+  en: No, it's mine, I assure you.
+  pron.en: … myehn … a*ssü‣r*
 - La vôtre ? Elle est noire, comme la mienne, et de la même taille.
   es: ¿La suya? Es negra, como la mía, y del mismo tamaño.
   pron.es: … nua‣r … tay
   it: La Sua? È nera, come la mia, e della stessa misura.
   pron.it: … nua‣r … tay
+  en: Yours? It's black, like mine, and the same size.
+  pron.en: … nwa‣r … taï
 - Toutes les valises sont noires en ce moment. C'est la mode.
   es: Todas las maletas son negras estos días (literalmente «en este momento»). Es la moda.
   pron.es: … va*li‣z* … mOd
   it: Tutte le valigie sono nere in questo periodo (letteralmente «in questo momento»). È di moda.
   pron.it: … va*li‣z* … mOd
+  en: All suitcases are black at the moment. It's in fashion.
+  pron.en: … va*lee‣z* … mOd
 - La mienne a un ruban rouge, pour la trouver vite. Je l'ai noué moi-même.
   es: La mía tiene una cinta roja, para encontrarla rápido. La até yo misma.
   pron.es: … rü*baⁿ* … tru*ve* … nue …
   it: La mia ha un nastro rosso, per trovarla in fretta. L'ho legato io stessa.
   pron.it: … rü*baⁿ* … tru*ve* … nue …
+  en: Mine has a red ribbon, so I can find it quickly. I tied it myself.
+  pron.en: … rü*baⁿ* … troo*vay* … nway …
 - La mienne aussi, mais le ruban est bleu.
   es: La mía también, pero la cinta es azul.
   it: Anche la mia, ma il nastro è blu.
+  en: Mine too, but the ribbon is blue.
 - Ouvrons-la, on va vérifier. Il y a une étiquette à l'intérieur.
   es: Abrámosla y lo comprobamos (literalmente «vamos a comprobarlo»). Hay una etiqueta dentro.
   pron.es: uvroⁿ*la* … veri*fye* … eti*kèt* … lèⁿte*ryœ‣r*
   it: Apriamola e controlliamo. C'è un'etichetta dentro.
   pron.it: uvroⁿ*la* … veri*fye* … eti*kèt* … lèⁿte*ryœ‣r*
+  en: Let's open it, we're going to check. There's a label inside.
+  pron.en: oovroⁿ*la* … vayree*fyay* … aytee*keht* … lehⁿtay*ryœ‣r*
 - Ici ? Devant tout le monde ? Ce n'est pas une bonne idée.
   es: ¿Aquí? ¿Delante de todo el mundo? No es buena idea.
   pron.es: … i*de*
   it: Qui? Davanti a tutti? Non è una buona idea.
   pron.it: … i*de*
+  en: Here? In front of everyone? It's not a good idea.
+  pron.en: … ee*day*
 - Si c'est la vôtre, il y a vos affaires.
   es: Si es la suya, tiene sus cosas dentro (hay sus cosas).
   pron.es: … voz‿a*fè‣r*
   it: Se è la Sua, dentro ci sono le Sue cose.
   pron.it: … voz‿a*fè‣r*
+  en: If it's yours, your things are in it.
+  pron.en: … vohz‿a*feh‣r*
 - Des livres. Ce ne sont pas les miens, ni mes chaussettes. Il y a aussi des choses que je ne connais pas.
   es: Libros. No son míos (no son los míos), ni mis calcetines. Hay también cosas que no conozco.
   pron.es: … li‣vr(ë) … myèⁿ ni … sho*sèt* … sho‣z …
   it: Libri. Non sono i miei, né i miei calzini. Ci sono anche cose che non conosco.
   pron.it: … li‣vr(ë) … myèⁿ ni … scio*ssèt* … scio‣z …
+  en: Books. They're not mine, nor are my socks. There are also some things I don't recognise.
+  pron.en: … lee‣vr(ë) … myehⁿ nee … shoh*sseht* … shoh‣z …
 - Ni les miens.
   es: Ni los míos.
   pron.es: ni …
   it: Neanche i miei.
   pron.it: ni …
+  en: Not mine either.
+  pron.en: nee …
 - Alors à qui est-elle maintenant ?
   es: Entonces, ¿de quién es (¿a quién es?) ahora?
   it: Allora, di chi è (à qui est-elle: a chi è) adesso?
+  en: So who does it belong to now?
 - À ce monsieur, là-bas : il est en train d'ouvrir la vôtre.
   es: A ese señor, el de allí: está abriendo la suya.
   pron.es: … më*syø* …
   it: A quel signore, laggiù: sta aprendo la Sua.
   pron.it: … më*ssyø* …
+  en: That gentleman over there: he's opening yours.
+  pron.en: … më*ssyø* …
 
 sounds.es:
 1. Mienne se dice myèn: la i suena y ante la e, y la doble n no hace nasal, así que la n se oye y la vocal es una è abierta, sin el sonido nasal de bien.
 
 sounds.it:
 1. Mienne si dice myèn: la n si sente, e la vocale è una è aperta, come in «bello». La doppia n non rende nasale la vocale: non è la vocale di bien (byèⁿ).
+
+sounds.en:
+1. Mienne is said myehn: the i before the e is a y, the vowel is the eh of bed, and the n is said, so the vowel is not nasal and is not the vowel of bien (byehⁿ). The final e is silent, as in English "made".
 
 notes.es:
 1. Non, c'est la mienne: la mienne es «la mía». Es un pronombre posesivo que concuerda con lo poseído, no con quien lo posee: valise es femenino, así que la mienne. Le mien, la mienne, les miens, les miennes. En francés el artículo no se omite nunca: c'est la mienne, no «c'est mienne», como en «es mía».
@@ -101,42 +130,65 @@ notes.it:
 7. Alors à qui est-elle maintenant ?: «di chi è?». Per chiedere il proprietario il francese usa à + qui, e in italiano di + chi. La domanda inverte il verbo: est-elle, «è lei», dove elle è la valigia. In italiano basta «di chi è?», senza inversione.
 8. Il est en train d'ouvrir la vôtre: être en train de più infinito è «stare + gerundio», come in italiano: sta aprendo. In francese sono tre parole, in italiano un solo verbo. Lo hai visto nella lezione 53 (tu es en train de faire quoi ?). La vôtre è qui «la Sua», cioè la valigia di Lei.
 
+notes.en:
+1. Non, c'est la mienne: la mienne is "mine". It agrees with the thing owned, not with the owner: valise is feminine, so la mienne (le mien for a masculine word). English "mine" never changes, so the gender is hidden. French keeps the article in c'est la mienne; English says only "it's mine".
+2. La vôtre ?: la vôtre is "yours", the one that belongs to the person you call vous. Le tien (yours, to a friend), le sien (his or hers), le nôtre (ours), le vôtre (yours) and le leur (theirs) follow the same pattern; the full table is in the revision lesson 70.
+3. Ouvrons-la: let's open it. In the positive imperative the pronoun comes after the verb, joined with a hyphen, as in lève-toi in the exercises of lesson 57. English also puts "it" after the verb, but without a hyphen. The la is the one for la valise.
+4. Devant tout le monde: devant is "in front of", and tout le monde is "everyone" (lesson 30). It is not "the whole world", which French calls le monde entier.
+5. Si c'est la vôtre, il y a vos affaires: vos is the plural of votre, so vos affaires are "your things", your belongings (here, the luggage). Les affaires also means "business", and the context shows which.
+6. Ni les miens: ni is "nor" and answers a negative sentence. Ce ne sont pas les miens is "they're not mine"; Ni les miens is "Nor mine", that is, "Not mine either". Les miens non plus says the same.
+7. Alors à qui est-elle maintenant ?: à qui is literally "to whom"; English puts the preposition last: "who does it belong to?" The question inverts the verb: est-elle is "is it", with elle for la valise.
+8. Il est en train d'ouvrir la vôtre: être en train de with an infinitive is the English present continuous: il est en train d'ouvrir is "he's opening", as in lesson 53 (Tu es en train de faire quoi à cette heure-ci ? is "What are you doing at this hour?"). La vôtre is "yours" (note 2).
+
 ex1:
 - Ta valise est là-bas.
   es: Tu maleta está allí.
   it: La tua valigia è laggiù.
+  en: Your suitcase is over there.
 - La mienne est ici.
   es: La mía está aquí.
   it: La mia è qui.
+  en: Mine is here.
 - Il y a des livres dans ma valise.
   es: Hay libros en mi maleta.
   it: Nella mia valigia ci sono dei libri.
+  en: There are some books in my suitcase.
 - Tout le monde attend le train.
   es: Todo el mundo espera el tren.
   it: Tutti aspettano il treno.
+  en: Everyone is waiting for the train.
 - À qui est ce chapeau ?
   es: ¿De quién es este sombrero?
   it: Di chi è questo cappello?
+  en: Who does this hat belong to?
 
 ex2:
 - C'est [la] mienne, pas la vôtre.
   es: Es la mía, no la suya.
   it: È la mia, non la Sua.
+  en: It's mine, not yours.
 - Ouvrons-[la] ici ?
   es: ¿La abrimos aquí?
   it: La apriamo qui?
+  en: Shall we open it here?
 - [Tout] le monde est là.
   es: Todo el mundo está aquí.
   it: Tutti sono qui.
+  en: Everyone is here.
 - Elle est à [qui] ?
   es: ¿De quién es?
   it: Di chi è?
+  en: Who does it belong to?
 - Ce [sont] les miens.
   es: Estos son los míos.
   it: Questi sono i miei.
+  en: These are mine.
 
 culture.es:
 Niza es la ciudad más grande de la Côte d'Azur, la costa mediterránea del sureste de Francia. Su paseo marítimo, la Promenade des Anglais, bordea la Baie des Anges, la bahía de los Ángeles, y sus playas son de guijarros, no de arena. El nombre del paseo se explica, según se dice, por la colonia inglesa que pasaba allí los inviernos en el siglo XIX.
 
 culture.it:
 Nizza è la città più grande della Costa Azzurra, la costa mediterranea del sud-est della Francia. La sua Promenade des Anglais, il lungomare, costeggia la Baie des Anges, e le sue spiagge sono di ciottoli, non di sabbia. Il nome del lungomare viene, si dice, dalla colonia inglese che nell'Ottocento passava lì gli inverni.
+
+culture.en:
+Nice is the largest city on the Côte d'Azur, the Mediterranean coast of south-east France. Its seafront, the Promenade des Anglais, runs along the Baie des Anges (the Bay of Angels), and its beaches are made of pebbles, not sand. The name of the promenade comes, so the story goes, from the English colony that spent its winters there in the nineteenth century.

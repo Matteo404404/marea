@@ -6,9 +6,11 @@ bases: es it en
 numeral: Soixante-sixième leçon
 numeral.pron.es: suasaⁿtsi*zyèm* lë*soⁿ*
 numeral.pron.it: suassaⁿtsi*zyèm* lë*ssoⁿ*
+numeral.pron.en: swassaⁿtsee*zyehm* lë*ssoⁿ*
 title: Quand j'étais petit
 title.es: Cuando era pequeño
 title.it: Da piccolo
+title.en: When I was little
 
 voices: m f m f m f m f m f m f m
 
@@ -18,64 +20,89 @@ dialogue:
   pron.es: … že*tè* … na*vè* … te*le* … žar*dèⁿ* … ni …
   it: Da piccolo, non avevamo la tele, ma avevamo un giardino. Non c'era neanche la macchina.
   pron.it: … že*tè* … na*vè* … te*le* … žar*dèⁿ* … ni …
+  en: When I was little, we didn't have a TV, but we had a garden. There wasn't a car either.
+  pron.en: … žay*teh* … na*veh* … tay*lay* … žar*dehⁿ* … nee …
 - Et qu'est-ce que tu faisais le soir d'habitude ?
   es: ¿Y qué hacías por la noche, normalmente?
   pron.es: … fë*zè* …
   it: E tu, che cosa facevi la sera di solito?
   pron.it: … fë*zè* …
+  en: And what did you usually do in the evening?
+  pron.en: … fë*zeh* …
 - On lisait, on jouait aux cartes, et on dormait tôt. Mon père fumait sa pipe près du poêle.
   es: Leíamos, jugábamos a las cartas, y nos acostábamos (dormíamos) temprano. Mi padre fumaba su pipa junto a la estufa.
   pron.es: … li*zè* … kart … dOr*mè* … fü*mè* … pip … pua‣l
   it: Leggevamo, giocavamo a carte, e andavamo a letto (on dormait tôt: dormivamo presto) presto. Mio padre fumava la pipa vicino alla stufa.
   pron.it: … li*zè* … kart … dOr*mè* … fü*mè* … pip … pua‣l
+  en: We read, we played cards, and we went to sleep early. My father smoked his pipe near the stove.
+  pron.en: … lee*zeh* … kart … dOr*meh* … fü*meh* … peep … pwa‣l
 - Et pour aller à l'école le matin ?
   es: ¿Y para ir al colegio por la mañana?
   pron.es: … a*le* … le*kOl* …
   it: E per andare a scuola, la mattina?
   pron.it: … a*le* … le*kOl* …
+  en: And getting to school in the morning?
+  pron.en: … a*lay* … lay*kOl* …
 - On allait à pied. Il fallait marcher une heure, tous les jours et par tous les temps. Maman nous aidait à mettre nos bottes.
   es: Íbamos a pie. Había que caminar una hora, todos los días y con cualquier tiempo (por todos los tiempos). Mamá nos ayudaba a ponernos las botas.
   pron.es: … a*lè* … fa*lè* … ma*maⁿ* nuz‿è*dè* … mètr(ë) … bOt
   it: Andavamo a piedi. Bisognava camminare un'ora, tutti i giorni e con qualsiasi tempo (par tous les temps: per tutti i tempi). Mamma ci aiutava a mettere gli stivali.
   pron.it: … a*lè* … fa*lè* … ma*maⁿ* nuz‿è*dè* … mètr(ë) … bOt
+  en: We walked. You had to walk for an hour, every day and in all weathers. Mum helped us put on our boots.
+  pron.en: … a*leh* … fa*leh* … ma*maⁿ* nooz‿eh*deh* … mehtr(ë) … bOt
 - Une heure ! Dans la neige ?
   es: ¡Una hora! ¿Con nieve?
   pron.es: … nè‣ž
   it: Un'ora! Con la neve?
   pron.it: … nè‣ž
+  en: An hour! In the snow?
+  pron.en: … neh‣ž
 - Quelquefois. Surtout l'hiver.
   es: A veces. Sobre todo en invierno.
   pron.es: kèlkë*fua* … li*vè‣r*
   it: Qualche volta. Soprattutto d'inverno.
   pron.it: kèlkë*fua* … li*vè‣r*
+  en: Sometimes. Especially in winter.
+  pron.en: kehlkë*fwa* … lee*veh‣r*
 - C'était loin ?
   es: ¿Estaba lejos?
   pron.es: se*tè* luèⁿ
   it: Era lontano?
   pron.it: se*tè* luèⁿ
+  en: Was it far?
+  pron.en: say*teh* lwehⁿ
 - Non, c'était à côté, à dix minutes à pied. Juste derrière la place.
   es: No, estaba al lado, a diez minutos a pie. Justo detrás de la plaza.
   pron.es: … plas
   it: No, era lì accanto, a dieci minuti a piedi. Proprio dietro la piazza.
   pron.it: … plas
+  en: No, it was close by, ten minutes on foot. Just behind the square.
+  pron.en: … plass
 - Alors pourquoi une heure si c'était si près ?
   es: Entonces, ¿por qué una hora, si estaba tan cerca?
   it: Allora perché un'ora, se era così vicino?
+  en: So why an hour if it was so close?
 - Parce qu'on s'arrêtait chez le boulanger, chez le cordonnier, chez le... et on discutait avec tout le monde. Ça prenait du temps, mais ça nous plaisait.
   es: Porque nos parábamos en la panadería (en casa del panadero), en el zapatero, en el... y charlábamos con todo el mundo. Eso llevaba su tiempo, pero nos gustaba.
   pron.es: … koⁿ sarè*tè* … bulaⁿ*že* … kOrdO*nye* … diskü*tè* … prë*nè* … plè*zè*
   it: Perché ci fermavamo dal panettiere, dal calzolaio, dal... e chiacchieravamo con tutti. Ci voleva tempo, ma ci piaceva.
   pron.it: … koⁿ sarè*tè* … bulaⁿ*že* … kOrdO*nye* … diskü*tè* … prë*nè* … plè*zè*
+  en: Because we stopped at the baker's, at the cobbler's, at the... and we chatted with everyone. It took time, but we liked it.
+  pron.en: … koⁿ sareh*teh* … boolaⁿ*žay* … kOrdO*nyay* … deeskü*teh* … prë*neh* … pleh*zeh*
 - Papi, tu faisais le tour du village ! Tout le monde te disait bonjour !
   es: ¡Abuelo, dabas la vuelta al pueblo! Todo el mundo te saludaba.
   pron.es: pa*pi* … tu‣r … vi*la‣ž* … di*zè* boⁿ*žu‣r*
   it: Nonno, facevi il giro del paese! Tutti ti salutavano.
   pron.it: pa*pi* … tu‣r … vi*la‣ž* … di*zè* boⁿ*žu‣r*
+  en: Grandad, you used to go round the village! Everyone used to say hello to you!
+  pron.en: pa*pee* … too‣r … vee*la‣ž* … dee*zeh* boⁿ*žoo‣r*
 - Exactement.
   es: Exacto.
   pron.es: ègzaktë*maⁿ*
   it: Esatto.
   pron.it: ègzaktë*maⁿ*
+  en: Exactly.
+  pron.en: ehgzaktë*maⁿ*
 
 notes.es:
 1. Quand j'étais petit: étais es el imperfecto de être, «era» o «estaba». La mayoría de verbos lo forman con la raíz de nous: nous faisons, je faisais; être es la excepción, con ét-. Las terminaciones son -ais, -ais, -ait, -ions, -iez, -aient. Quand con el imperfecto cuenta lo que pasaba entonces.
@@ -95,42 +122,65 @@ notes.it:
 6. Tu faisais le tour du village: faisais è l'imperfetto di faire, «facevi». L'abitudine di ogni giorno va all'imperfetto, come in italiano. Ciò che è successo una volta si racconta con il passato prossimo, come in italiano: je suis allé («sono andato»), j'ai fait («ho fatto»).
 7. Exactement: «esatto». Si usa molto nella conversazione, come oui, c'est ça («sì, è così»).
 
+notes.en:
+1. Quand j'étais petit: étais is the imparfait of être, "was". The imparfait covers "was ...ing" and "used to". Most verbs build it on the nous stem: nous faisons, je faisais; nous lisons, il lisait. Être is the exception, with ét-. The endings are -ais, -ais, -ait, -ions, -iez, -aient. Quand with the imparfait says what was going on at the time: "when I was little".
+2. On n'avait pas de télé: avoir in the imparfait, "we had", with on meaning "we", as in everyday speech. Ne ... pas goes round avoir, so it is n'avait pas. After a negative, un, une and des become de: pas de télé is "no TV", "not a TV".
+3. On lisait, on jouait aux cartes: lire (nous lisons) gives lisait, "read". Jouer à becomes aux before les, so jouer aux cartes is "play cards": English uses no preposition there. Jouer à is "to play (a game)", as in Tu joues à quoi ? in lesson 23.
+4. On allait à pied. Il fallait marcher une heure: allait is the imparfait of aller, "went" or "used to go"; à pied is "on foot". Il fallait is impersonal (il is not a person): English says "you had to". Il a fallu, seen in lesson 55, is "it was necessary to".
+5. Chez le boulanger: chez is "at the place of", and with a trade it is the shop: chez le boulanger is "at the baker's", chez le cordonnier is "at the cobbler's" (a shoe repairer). English has the same idea with 's.
+6. Ça nous plaisait: plaire is "to please", so the thing is the subject and the person is nous: ça nous plaisait is "we liked it", literally "it pleased us".
+7. Tu faisais le tour du village: faisais is the imparfait of faire; faire le tour is "to go round". A habit that repeats each day goes in the imparfait, as English "used to" does. Papi is "Grandad", a child's word for grandfather.
+8. Exactement: "exactly". In conversation it is said a lot, like oui, c'est ça ("yes, that's right").
+
 ex1:
 - On n'avait pas d'argent.
   es: No teníamos dinero.
   it: Non avevamo soldi.
+  en: We didn't have any money.
 - Il fallait partir tôt.
   es: Había que salir temprano.
   it: Bisognava partire presto.
+  en: You had to leave early.
 - Ce n'est pas loin.
   es: No está lejos.
   it: Non è lontano.
+  en: It isn't far.
 - Tu faisais quoi le dimanche ?
   es: ¿Qué hacías los domingos?
   it: Cosa facevi la domenica?
+  en: What did you usually do on Sundays?
 - On lisait beaucoup le soir.
   es: Leíamos mucho por la noche.
   it: Leggevamo molto la sera.
+  en: We used to read a lot in the evening.
 
 ex2:
 - Quand elle [était] petite, elle jouait au parc.
   es: Cuando era pequeña, jugaba en el parque.
   it: Da piccola giocava al parco.
+  en: When she was little, she used to play in the park.
 - Nous [allions] au parc à pied.
   es: Íbamos al parque a pie.
   it: Andavamo al parco a piedi.
+  en: We used to go to the park on foot.
 - Il [fallait] attendre le train.
   es: Había que esperar el tren.
   it: Bisognava aspettare il treno.
+  en: You had to wait for the train.
 - Mon père [faisait] du pain.
   es: Mi padre hacía pan.
   it: Mio padre faceva il pane.
+  en: My father used to make bread.
 - Nous [étions] petits.
   es: Éramos pequeños.
   it: Eravamo piccoli.
+  en: We were little.
 
 culture.es:
 En Francia, la escuela primaria se hizo gratuita, laica y obligatoria en los años 1880, durante la Tercera República. El maestro de cada pueblo, el instituteur, era una figura muy respetada, y muchas escuelas rurales tenían una sola aula para todos los niños.
 
 culture.it:
 In Francia la scuola primaria divenne gratuita, laica e obbligatoria negli anni 1880, durante la Terza Repubblica. Il maestro di ogni paese (l'instituteur) era una figura molto rispettata, e molte scuole di campagna avevano una sola aula per tutti i bambini.
+
+culture.en:
+In France primary school became free, secular and compulsory in the 1880s, under the Third Republic. The village schoolteacher, the instituteur, was a respected figure, and many country schools had one classroom for all the children.

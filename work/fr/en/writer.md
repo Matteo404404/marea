@@ -379,3 +379,11 @@ These were added to the Italian briefs after their weekly reviews; they hold for
 - A dialogue word from the false-friend table (journée, demander, rester) gets its short note in that lesson, pointing back to the first lesson; a borrowed word (week-end) is named in one sentence, with the American form of a British word once (jumper / sweater, at weekends / on weekends).
 - Explain avoir for age and fear (j'avais six ans, j'ai peur) and verbs where the English subject differs (ça me plaît) in a note when the dialogue has them; a sound note names the letters said and silent exactly (vient: -en is the nasal, t silent).
 - A revision table never repeats an example row; a note about la carte says "list of dishes" (menu is the set meal), and "ne ... pas goes round the auxiliary" needs no "as in English".
+
+## Rules added after week 10
+
+- Name tenses by their French name (the imparfait, the futur simple), and call a form by its true stem: viendrai is the stem viendr- + -ai, not "venir + -ai".
+- Do not invent a note that adds a false friend nobody would confuse (envie / envy) or an English claim you cannot check ("English says 14 July with no article": spoken English says "the fourteenth of July").
+- A French word keeps its own English word: voulais is "wanted" (never "was after"), le pain is "the bread", chantier and travail get two different words; use "straight away" for tout de suite, as lesson 57 does.
+- Cite the lesson where a grammar point was first met (dont is lesson 65, not 68), a form seen only in exercises as "the exercises of lesson N", and add a short note when the dialogue has plaire (ça me plaît, ça nous plaisait) or an impersonal il (il fallait).
+- In a revision table, translate the French subject of the row (il était en colère is "he was angry") and say in the text where French and English differ, without false claims.

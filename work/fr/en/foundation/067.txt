@@ -6,9 +6,11 @@ bases: es it en
 numeral: Soixante-septième leçon
 numeral.pron.es: suasaⁿtsè*tyèm* lë*soⁿ*
 numeral.pron.it: suassaⁿtsè*tyèm* lë*ssoⁿ*
+numeral.pron.en: swassaⁿtseh*tyehm* lë*ssoⁿ*
 title: Je viendrai demain
 title.es: Vendré mañana
 title.it: Verrò domani
+title.en: I'll come tomorrow
 
 voices: f m f m f m f m f m f m f m f m
 
@@ -18,81 +20,113 @@ dialogue:
   pron.es: … pu*ve* vë*ni‣r* … ür*žaⁿs* … a*voⁿ* … füit … küi*zin*
   it: Può venire oggi, con urgenza? Abbiamo una perdita in cucina.
   pron.it: … pu*ve* vë*ni‣r* … ür*žaⁿs* … a*voⁿ* … füit … küi*zin*
+  en: Can you come today, urgently? We have a leak in the kitchen.
+  pron.en: … poo*vay* vë*nee‣r* … ür*žaⁿss* … a*voⁿ* … füeet … küee*zeen*
 - Aujourd'hui, non. Je viendrai demain, car je suis occupé. Je finis un chantier ce soir.
   es: Hoy, no. Vendré mañana, porque estoy ocupado. Termino una obra esta noche.
   pron.es: … vyèⁿ*dre* … ka‣r … Okü*pe* … fi*ni* … shaⁿ*tye* …
   it: Oggi no. Verrò domani, perché sono occupato. Stasera chiudo un cantiere.
   pron.it: … vyèⁿ*dre* … ka‣r … Okü*pe* … fi*ni* … sciaⁿ*tye* …
+  en: No, not today. I'll come tomorrow, because I'm busy. I'm finishing a job this evening.
+  pron.en: … vyehⁿ*dray* … ka‣r … Okü*pay* … fee*nee* … shaⁿ*tyay* …
 - À quelle heure ?
   es: ¿A qué hora?
   it: A che ora?
+  en: What time?
 - Je serai chez vous à neuf heures, avec mes outils. Je commencerai par regarder la fuite.
   es: Estaré en su casa a las nueve, con mis herramientas. Empezaré por mirar la fuga.
   pron.es: … së*re* … nœv‿… u*ti* … kOmaⁿs*re* … rëgar*de* …
   it: Sarò da Lei alle nove, con i miei attrezzi. Comincerò guardando la perdita.
   pron.it: … së*re* … nœv‿… u*ti* … kOmaⁿs*re* … rëgar*de* …
+  en: I'll be at your place at nine, with my tools. I'll start by looking at the leak.
+  pron.en: … së*ray* … nœv‿… oo*tee* … kOmaⁿs*ray* … rëgar*day* …
 - Vous venez seul, ou avec quelqu'un ?
   es: ¿Viene solo, o con alguien?
   it: Viene solo, o con qualcuno?
+  en: Are you coming alone, or with someone?
 - Je viens seul, ce n'est pas un gros travail. Ce sera une heure, peut-être deux.
   es: Vengo solo, no es un trabajo grande. Será una hora, quizá dos.
   pron.es: … gro … së*ra* … pø*tè‣tr*(ë) …
   it: Vengo solo, non è un lavoro grande. Basterà un'ora, forse due.
   pron.it: … gro … së*ra* … pø*tè‣tr*(ë) …
+  en: I'm coming alone, it's not a big piece of work. It'll be an hour, maybe two.
+  pron.en: … groh … së*ra* … pø*teh‣tr*(ë) …
 - Vous serez à l'heure ?
   es: ¿Llegará puntual (¿estará a la hora?)?
   pron.es: … së*re* …
   it: Sarà puntuale (vous serez à l'heure: sarà all'ora)?
   pron.it: … së*re* …
+  en: Will you be on time?
+  pron.en: … së*ray* …
 - Je ferai mon possible, je vous le garantis. Vous pouvez compter sur moi.
   es: Haré lo posible (haré mi posible), se lo garantizo. Puede contar conmigo.
   pron.es: … fë*re* … pO*sibl*(ë) … garaⁿ*ti* … koⁿ*te* …
   it: Farò il possibile (je ferai mon possible: farò il mio possibile), glielo garantisco. Può contare su di me.
   pron.it: … fë*re* … pO*ssibl*(ë) … garaⁿ*ti* … koⁿ*te* …
+  en: I'll do my best, I guarantee it. You can count on me.
+  pron.en: … fë*ray* … pO*sseebl*(ë) … garaⁿ*tee* … koⁿ*tay* …
 - Et quand vous viendrez, vous apporterez le joint dont j'ai besoin ?
   es: ¿Y cuando venga, traerá la junta que necesito?
   pron.es: … vyèⁿ*dre* … apOrtë*re* … žuèⁿ …
   it: E quando verrà, porterà la guarnizione di cui ho bisogno?
   pron.it: … vyèⁿ*dre* … apOrtë*re* … žuèⁿ …
+  en: And when you come, will you bring the gasket I need?
+  pron.en: … vyehⁿ*dray* … apOrtë*ray* … žwehⁿ …
 - J'aurai tout. Ne vous inquiétez pas. Je viendrai avec la pièce de rechange.
   es: Lo tendré todo. No se preocupe. Traeré la pieza de recambio.
   pron.es: žo*re* … èⁿkye*te* … pyès … rë*shaⁿž*
   it: Avrò tutto. Non si preoccupi. Porterò il pezzo di ricambio.
   pron.it: žo*re* … èⁿkye*te* … pyès … rë*sciaⁿž*
+  en: I'll have everything. Don't worry. I'll come with the spare part.
+  pron.en: žoh*ray* … ehⁿkyay*tay* … pyehss … rë*shaⁿž*
 - Et ça coûtera combien à peu près ?
   es: ¿Y cuánto costará, más o menos (a poco cerca)?
   pron.es: … ku*tra* …
   it: E quanto costerà, più o meno?
   pron.it: … ku*tra* …
+  en: And roughly how much will that cost?
+  pron.en: … koo*tra* …
 - On verra demain. Je vous dirai le prix sur place.
   es: Ya veremos mañana. Le diré el precio en el sitio.
   pron.es: … vè*ra* … di*re* … pri …
   it: Vedremo domani. Le dirò il prezzo sul posto.
   pron.it: … vè*ra* … di*re* … pri …
+  en: We'll see tomorrow. I'll tell you the price on site.
+  pron.en: … veh*ra* … dee*ray* … pree …
 - Et si demain l'eau arrive au salon pendant la nuit ?
   es: ¿Y si mañana el agua llega al salón durante la noche?
   pron.es: … sa*loⁿ* …
   it: E se domani l'acqua arriva in salotto di notte?
   pron.it: … sa*loⁿ* …
+  en: And if the water reaches the living room during the night?
+  pron.en: … sa*loⁿ* …
 - Alors vous m'appellerez tout de suite.
   es: Entonces me llamará enseguida (todo de seguida).
   pron.es: … mapèl*re* …
   it: Allora mi chiamerà subito.
   pron.it: … mapèl*re* …
+  en: Then you'll call me straight away.
+  pron.en: … mapehl*ray* …
 - Et vous viendrez ?
   es: ¿Y vendrá usted?
   it: E Lei verrà?
+  en: And will you come?
 - Non. Les pompiers viendront.
   es: No. Vendrán los bomberos.
   pron.es: … poⁿ*pye* vyèⁿ*droⁿ*
   it: No. Verranno i vigili del fuoco.
   pron.it: … poⁿ*pye* vyèⁿ*droⁿ*
+  en: No. The firefighters will come.
+  pron.en: … poⁿ*pyay* vyehⁿ*droⁿ*
 
 sounds.es:
 1. Coûtera se dice ku*tra*: la oû suena u, y la -era final del futuro se dice ra, sin la e. Pompiers se dice poⁿ*pye*: la -ier final suena ye.
 
 sounds.it:
 1. Coûtera si dice ku*tra*: la oû suona u, e la -era finale del futuro si dice ra, senza la e. Pompiers si dice poⁿ*pye*: la -ier finale suona ye, senza la r.
+
+sounds.en:
+1. Coûtera is said koo*tra*: the oû is oo, with the lips round, and the -era of the future ends in ra, the e not said. Pompiers is poⁿ*pyay*: the -iers ending is yay, and both the r and the s are silent.
 
 notes.es:
 1. Je viendrai demain: el futuro se forma con el infinitivo más -ai, -as, -a, -ons, -ez, -ont: je parlerai, «hablaré». En los verbos en -re se pierde la e: je prendrai, «tomaré». Viendrai, «vendré», sale de venir.
@@ -114,42 +148,65 @@ notes.it:
 7. J'aurai tout. On verra demain: on verra è il futuro di voir alla terza persona (je verrai, «vedrò»), e in italiano diventa «vedremo», con noi. Tout è «tutto», e qui va senza articolo, come in italiano.
 8. Les pompiers viendront: les pompiers sono «i vigili del fuoco», non la polizia, che in francese è la police. Viendront è il futuro di venir, con -ont alla terza persona plurale. Nel parlato si dice anche «i pompieri».
 
+notes.en:
+1. Je viendrai demain: the futur simple is one word in French: the infinitive plus -ai, -as, -a, -ons, -ez, -ont (je parlerai). English builds its future with "will" and the verb.
+2. Je serai chez vous, j'aurai tout, je ferai: serai, aurai and ferai, the verra of On verra demain and the viendr- of venir (je viendrai) have irregular stems. The -r- before the ending is always there. English only adds "will" to the verb ("will be", "will have", "will make").
+3. Vous serez à l'heure ?: être à l'heure is "to be on time". The future is serez, with vous. English puts "will" before the subject: "Will you be on time?"
+4. Je ferai mon possible: faire son possible is "to do one's best". The possessive follows the person: mon for je, son for il. English does the same: "my best", "his best".
+5. Et quand vous viendrez: quand with the future says when something will happen. English uses the present after "when" for the same idea: "when you come", not "when you will come".
+6. Le joint: here it is the gasket, the ring that seals a tap or a pipe. In slang, le joint is also a cannabis cigarette; the context shows which.
+7. J'aurai tout. On verra demain: on verra is "we'll see", the future of voir with on meaning "we". Tout is "everything".
+8. Les pompiers viendront: les pompiers are the firefighters. Viendront is the stem viendr- + -ont, "they will come".
+
 ex1:
 - Je viendrai demain matin.
   es: Vendré mañana por la mañana.
   it: Verrò domani mattina.
+  en: I'll come tomorrow morning.
 - Vous serez là ce soir ?
   es: ¿Estará usted aquí esta noche?
   it: Sarà qui stasera?
+  en: Will you be there this evening?
 - Le pain coûtera deux euros.
   es: El pan costará dos euros.
   it: Il pane costerà due euro.
+  en: The bread will cost two euros.
 - Je ferai du café.
   es: Haré café.
   it: Farò il caffè.
+  en: I'll make some coffee.
 - On verra ce soir.
   es: Ya veremos esta noche.
   it: Vedremo stasera.
+  en: We'll see this evening.
 
 ex2:
 - Elle [sera] là à dix heures.
   es: Ella estará allí a las diez.
   it: Sarà lì alle dieci.
+  en: She'll be there at ten.
 - J'[aurai] le temps.
   es: Tendré tiempo.
   it: Avrò tempo.
+  en: I'll have time.
 - Mes amis [viendront] demain.
   es: Mis amigos vendrán mañana.
   it: I miei amici verranno domani.
+  en: My friends will come tomorrow.
 - Je [ferai] du café pour vous.
   es: Haré café para usted.
   it: Farò il caffè per Lei.
+  en: I'll make some coffee for you.
 - Vous [viendrez] demain ?
   es: ¿Vendrá usted mañana?
   it: Verrà domani?
+  en: Will you come tomorrow? (formal)
 
 culture.es:
 En Francia, los pompiers, los bomberos, atienden mucho más que los incendios: inundaciones, caídas y accidentes de tráfico. Se les llama al 18, y el número de emergencias de toda la Unión Europea es el 112.
 
 culture.it:
 In Francia si chiamano i pompiers, cioè i vigili del fuoco, al 18: intervengono molto più che per gli incendi, anche per alluvioni, cadute e incidenti stradali. In Italia i vigili del fuoco rispondono al 115, mentre il 112 è il numero unico di emergenza di tutta l'Unione Europea.
+
+culture.en:
+In France the pompiers, the firefighters, do much more than fight fires: floods, falls and road accidents. You call them on 18, and the emergency number for the whole European Union is 112. In Britain the emergency number is 999.
