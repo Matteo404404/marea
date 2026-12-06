@@ -160,3 +160,11 @@ its "with Ease" book.
 - One English word per French word and no added words: défaut is "flaw" in every line, "answer" for réponse, no "so" before a French sentence that has none, no "a stern look, and she..." for a relative clause (qui). Do not turn la phrase into "quotation" (it is "sentence"), nor délicat said of a person into "delicate" (it is "sensitive").
 - A note on a false friend from the table (attendre) goes into the note of its own sentence, with its Foundation lesson. A revision table gets one true line under it saying where English differs (regional words, -er verbs, shared eye images), and its meaning column translates the row ("feedback", not "a reply").
 - Give the American word once in brackets for a British one in a note (number plates, covering letter), and drop a claim you cannot check (English "device" has a heraldic sense).
+
+## Rules added after week 9 (lessons 57–63, 2026-12-06)
+
+- A proverb has one English form through the lesson, its exercises and the revision table, and the proverb must carry the same sense: "Birds of a feather flock together" for qui se ressemble s'assemble, "After a storm comes a calm" (not "Every cloud has a silver lining") for après la pluie, le beau temps. The text under a table must agree with its rows.
+- Check an English remark about an idiom before writing "no foot / no image / the same image": English has "two left feet", "to the letter" is said after "follow", "firmly planted" is no set phrase for de pied ferme, and "like a fish out of water" is the opposite of comme un poisson dans l'eau. Say what English says and stop.
+- Do not state a claim about an English word you cannot check ("commune" as a community, "witness" in court, crèche in British and American English, "habit never a suit"): say what the French word means and stop.
+- The sentence numbers of a note list every sentence that holds the expression (danser comme un pied: 4 and 7; le narrateur: 11, 17 and 18); the Spanish number can be wrong, so count the French lines.
+- Translate what the French says and no more: "carry everything" (no "up"), pays and région get two words, "C'est une poule mouillée" has no "you", and a comment on a revision table gets a true sentence about English (say "the plain form", not "English has none of these traps").
