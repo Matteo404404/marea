@@ -6,9 +6,11 @@ bases: es it en
 numeral: Quatre-vingtième leçon
 numeral.pron.es: katrvèⁿ*tyèm* lë*soⁿ*
 numeral.pron.it: katrvèⁿ*tyèm* lë*ssoⁿ*
+numeral.pron.en: katrvehⁿ*tyehm* lë*ssoⁿ*
 title: Molière
 title.es: Molière
 title.it: Molière
+title.en: Molière
 
 voices: f f f f f f f f f f f f
 
@@ -18,67 +20,94 @@ dialogue:
   pron.es: mo*lyè‣r* … ne … su … noⁿ … žaⁿba*tist* po*klèⁿ*
   it: Molière è nato a Parigi nel 1622, con il nome (sotto il nome) di Jean-Baptiste Poquelin.
   pron.it: mo*lyè‣r* … ne … su … noⁿ … žaⁿba*tist* po*klèⁿ*
+  en: Molière was born in Paris in 1622, under the name of Jean-Baptiste Poquelin.
+  pron.en: moh*lyeh‣r* … nay … soo … noⁿ … žaⁿba*teest* poh*klehⁿ*
 - Son père était tapissier du roi.
   es: Su padre era tapicero del rey.
   pron.es: soⁿ pè‣r … tapi*sye* … rua
   it: Suo padre era tappezziere del re.
   pron.it: soⁿ pè‣r … tapi*ssye* … rua
+  en: His father was the king's upholsterer.
+  pron.en: soⁿ peh‣r … tapee*ssyay* … rwa
 - À vingt et un ans, il a fondé une troupe, l'Illustre Théâtre.
   es: A los veintiún años fundó una compañía de teatro, el Illustre Théâtre.
   pron.es: … foⁿ*de* … trup li*lüstr*(ë) te*a‣tr*(ë)
   it: A ventun anni ha fondato una compagnia teatrale, l'Illustre Théâtre.
   pron.it: … foⁿ*de* … trup li*lüstr*(ë) te*a‣tr*(ë)
+  en: At twenty-one he founded a company, the Illustre Théâtre.
+  pron.en: … foⁿ*day* … troop lee*lüstr*(ë) tay*a‣tr*(ë)
 - Elle a vite fait faillite.
   es: La compañía quebró enseguida (ha pronto hecho quiebra), y fue una gran decepción.
   pron.es: … vit … fa*yit*
   it: È fallita subito (ha presto fatto fallimento).
   pron.it: … vit … fa*yit*
+  en: It quickly went bankrupt.
+  pron.en: … veet … fa*yeet*
 - Pendant des années, il a joué sur les routes de province, de ville en ville.
   es: Durante años actuó por los caminos de provincias, de ciudad en ciudad.
   pron.es: … žue … rut … pro*vèⁿs*
   it: Per anni ha recitato sulle strade di provincia, di città in città.
   pron.it: … žue … rut … pro*vèⁿs*
+  en: For years he performed on the roads of the provinces, from town to town.
+  pron.en: … žway … root … proh*vehⁿss*
 - Ce n'était pas toujours facile de trouver un public.
   es: No siempre era fácil encontrar público.
   pron.es: … ne*tè* … fa*sil* … tru*ve* … pü*blik*
   it: Non era sempre facile trovare un pubblico.
   pron.it: … ne*tè* … fa*ssil* … tru*ve* … pü*blik*
+  en: It was not always easy to find an audience.
+  pron.en: … nay*teh* … fa*sseel* … troo*vay* … pü*bleek*
 - Quand il est revenu à Paris, il avait appris le métier.
   es: Cuando volvió a París, había aprendido el oficio.
   pron.es: … rëv*nü* … a*pri* … me*tye*
   it: Quando è tornato a Parigi, aveva imparato il mestiere.
   pron.it: … rëv*nü* … a*pri* … me*tye*
+  en: When he came back to Paris, he had learnt his trade.
+  pron.en: … rëv*nü* … a*pree* … may*tyay*
 - Ses comédies faisaient rire la cour, mais elles lui faisaient aussi des ennemis.
   es: Sus comedias hacían reír a la corte, pero también le creaban enemigos.
   pron.es: … kome*di* fë*zè* ri‣r … ku‣r … èn*mi*
   it: Le sue commedie facevano ridere la corte, ma gli creavano anche dei nemici.
   pron.it: … kome*di* fë*zè* ri‣r … ku‣r … èn*mi*
+  en: His comedies made the court laugh, but they also made him enemies.
+  pron.en: … kohmay*dee* fë*zeh* ree‣r … koo‣r … ehn*mee*
 - Le Tartuffe, dont le héros est un faux dévot, a été interdit pendant plusieurs années.
   es: El Tartufo, cuyo protagonista es un falso devoto, fue prohibido durante varios años.
   pron.es: … tar*tüf* … e*ro* … fo de*vo* … èⁿtèr*di* … plü*zyœ‣r*z‿…
   it: Il Tartufo, il cui protagonista è un falso devoto, è stato vietato per diversi anni.
   pron.it: … tar*tüf* … e*ro* … fo de*vo* … èⁿtèr*di* … plü*zyœ‣r*z‿…
+  en: Tartuffe, whose hero is a sham devout man, was banned for several years.
+  pron.en: … tar*tüf* … ay*roh* … foh day*voh* … ehⁿtehr*dee* … plü*zyœ‣r*z‿…
 - Il a aussi écrit L'Avare, Le Misanthrope et Le Bourgeois gentilhomme.
   es: Escribió también El avaro, El misántropo y El burgués gentilhombre.
   pron.es: … e*kri* la*va‣r* … mizaⁿ*trOp* … bur*žua* žaⁿti*yOm*
   it: Ha scritto anche L'Avaro, Il misantropo e Il borghese gentiluomo.
   pron.it: … e*kri* la*va‣r* … mizaⁿ*trOp* … bur*žua* žaⁿti*yOm*
+  en: He also wrote The Miser, The Misanthrope and The Bourgeois Gentleman.
+  pron.en: … ay*kree* la*va‣r* … meezaⁿ*trOp* … boor*žwa* žaⁿtee*yOm*
 - En 1673, il s'est senti mal sur scène, en jouant le rôle principal du Malade imaginaire, et il est mort quelques heures plus tard.
   es: En 1673 se sintió mal (se ha sentido mal) en el escenario mientras interpretaba el papel principal de El enfermo imaginario, y murió unas horas después.
   pron.es: … sè saⁿ*ti* … sèn … žuaⁿ … ro‣l prèⁿsi*pal* … imaži*nè‣r* …
   it: Nel 1673 si è sentito male in scena, mentre recitava la parte principale del Malato immaginario, ed è morto qualche ora dopo.
   pron.it: … sè saⁿ*ti* … sèn … žuaⁿ … ro‣l prèⁿsi*pal* … imaži*nè‣r* …
+  en: In 1673 he felt ill on stage, while playing the main role in The Imaginary Invalid, and he died a few hours later.
+  pron.en: … seh saⁿ*tee* … sehn … žwaⁿ … roh‣l prehⁿssee*pal* … eemažee*neh‣r* …
 - Les Français appellent leur langue « la langue de Molière ».
   es: Los franceses llaman a su lengua «la lengua de Molière».
   pron.es: … a*pèl* lœ‣r laⁿg …
   it: I francesi chiamano la loro lingua «la lingua di Molière».
   pron.it: … a*pèl* lœ‣r laⁿg …
+  en: The French call their language "the language of Molière".
+  pron.en: … a*pehl* lœ‣r laⁿg …
 
 sounds.es:
 1. Molière se dice mo*lyè‣r*: la -ière final suena yè‣r, y la e final no se oye.
 
 sounds.it:
 1. Molière si dice mo*lyè‣r*: la -ière finale suona yè‣r, con la y di «ieri», e la e finale non si sente.
+
+sounds.en:
+1. Molière is moh*lyeh‣r*: the -ière is said yeh‣r, with the i as the y of yes and the r said, and the final e is not said.
 
 notes.es:
 1. Il est né à Paris: naître va con être en el pasado compuesto, est né, y dice un hecho ya cerrado, «nació». Con être van también los verbos de movimiento y de llegada, como je suis arrivée, que viste en la lección 40.
@@ -98,42 +127,64 @@ notes.it:
 6. Ses comédies faisaient rire la cour: l'imperfetto descrive ciò che accadeva di continuo, «facevano ridere». Faire rire è «far ridere», come in italiano.
 7. Il s'est senti mal sur scène: se sentir è un verbo riflessivo e nel passato prossimo vuole être, come in italiano: s'est senti, «si è sentito».
 
+notes.en:
+1. Molière est né à Paris: naître takes être in the passé composé, est né, and states a finished event, which English says as "was born". Verbs of movement and arrival take être too, as in je suis arrivée (lesson 40).
+2. Son père était tapissier du roi: the imparfait describes what was the case: était, "was". Tapissier is "upholsterer", the person who covers chairs and sofas. After être a job has no article: était tapissier, where English says "was the king's upholsterer". You saw était in lesson 50, in c'était très beau.
+3. Elle a vite fait faillite: faire faillite is "to go bankrupt", and faillite is "bankruptcy". Elle refers to la troupe, the company, which is feminine in French; English says "it".
+4. Quand il est revenu à Paris, il avait appris le métier: the plus-que-parfait (past perfect), avait appris, covers what happened before another moment in the past: "had learnt". Revenu agrees with its subject when être is the auxiliary, as in il est revenu and elle est revenue; English has no agreement.
+5. Le Tartuffe, dont le héros est un faux dévot, a été interdit: dont stands for de + noun, "whose hero"; you saw it in lesson 65, in le canal dont on parle. The passive is être + past participle, "was banned": here the participle is masculine because the subject is, while in Cette comédie a été interdite (exercise 2) it agrees with the feminine comédie.
+6. Ses comédies faisaient rire la cour: the imparfait describes what went on again and again, so faisaient rire is "made ... laugh" or "used to make ... laugh". French puts the person after rire (faire rire la cour), where English puts "the court" between: "make the court laugh".
+7. Il s'est senti mal sur scène: se sentir is a reflexive verb, and in the passé composé it takes être: s'est senti, "felt". English has no reflexive pronoun here: he felt ill.
+
 ex1:
 - Ma mère est née à Paris.
   es: Mi madre nació en París.
   it: Mia madre è nata a Parigi.
+  en: My mother was born in Paris.
 - Son père était à Lyon hier.
   es: Su padre estaba en Lyon ayer.
   it: Suo padre era a Lione ieri.
+  en: His father was in Lyon yesterday.
 - Il a joué à Lyon pendant des années.
   es: Actuó en Lyon durante años.
   it: Ha recitato a Lione per anni.
+  en: He performed in Lyon for years.
 - Ses comédies faisaient rire tout le monde.
   es: Sus comedias hacían reír a todo el mundo.
   it: Le sue commedie facevano ridere tutti.
+  en: His comedies made everyone laugh.
 - Il s'est senti mal ce matin.
   es: Se sintió mal esta mañana.
   it: Si è sentito male stamattina.
+  en: He felt ill this morning.
 
 ex2:
 - Mon père [est] né à Lyon.
   es: Mi padre nació en Lyon.
   it: Mio padre è nato a Lione.
+  en: My father was born in Lyon.
 - Son père [était] à Paris.
   es: Su padre estaba en París.
   it: Suo padre era a Parigi.
+  en: His father was in Paris.
 - Cette comédie a [été] interdite.
   es: Esta comedia fue prohibida.
   it: Questa commedia è stata vietata.
+  en: This comedy was banned.
 - Il [faisait] rire tout le monde.
   es: Hacía reír a todo el mundo.
   it: Faceva ridere tutti.
+  en: He used to make everyone laugh.
 - Il [s'est] senti mal.
   es: Se sintió mal.
   it: Si è sentito male.
+  en: He felt ill.
 
 culture.es:
 La Comédie-Française, fundada en 1680, siete años después de la muerte de Molière, sigue en activo como compañía de teatro, y a menudo se la llama «la maison de Molière».
 
 culture.it:
 La Comédie-Française, fondata nel 1680, sette anni dopo la morte di Molière, è ancora in attività come compagnia teatrale, e spesso la si chiama «la maison de Molière».
+
+culture.en:
+The Comédie-Française, founded in 1680, seven years after Molière's death, is still a working theatre company, and it is often called "la maison de Molière" (the house of Molière).

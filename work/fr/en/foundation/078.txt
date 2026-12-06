@@ -6,9 +6,11 @@ bases: es it en
 numeral: Soixante-dix-huitième leçon
 numeral.pron.es: suasaⁿtdizüi*syèm* lë*soⁿ*
 numeral.pron.it: suassaⁿtdizüi*ssyèm* lë*ssoⁿ*
+numeral.pron.en: swassaⁿtdeezüee*ssyehm* lë*ssoⁿ*
 title: Tu y es déjà allé ?
 title.es: ¿Has estado allí?
 title.it: Ci sei già stato?
+title.en: Have you already been there?
 
 voices: f m f m f m f m f m f m f m f m f m
 
@@ -18,91 +20,127 @@ dialogue:
   pron.es: di … kO*nè* … pro*vaⁿs*
   it: Dimmi, conosci la Provenza?
   pron.it: di … kO*nè* … pro*vaⁿs*
+  en: Tell me. Do you know Provence?
+  pron.en: dee … kO*neh* … proh*vaⁿss*
 - J'y suis allé il y a deux ans, avec un ami, pendant une semaine, en voiture.
   es: Estuve allí (allí he ido) hace dos años, con un amigo, durante una semana, en coche.
   pron.es: ži … a*le* …
   it: Ci sono andato due anni fa (ci sono due anni), con un amico, per una settimana, in macchina.
   pron.it: ži … a*le* …
+  en: I went there two years ago, with a friend, for a week, by car.
+  pron.en: žee … a*lay* …
 - Et tu veux y retourner ? Un jour, peut-être, avec des amis.
   es: ¿Y quieres volver allí? Algún día, quizá, con amigos.
   pron.es: … vø … rëtur*ne* … žu‣r … a*mi*
   it: E ci vuoi tornare? Un giorno, forse, con degli amici.
   pron.it: … vø … rëtur*ne* … žu‣r … a*mi*
+  en: And do you want to go back there? One day, maybe, with friends.
+  pron.en: … vø … rëtoor*nay* … žoo‣r … a*mee*
 - J'y pense souvent, surtout en ce moment.
   es: Pienso en ello a menudo, sobre todo en este momento.
   pron.es: … paⁿs su*vaⁿ* sür*tu* …
   it: Ci penso spesso, soprattutto in questo momento.
   pron.it: … paⁿs su*vaⁿ* sür*tu* …
+  en: I think about it often, especially at the moment.
+  pron.en: … paⁿss soo*vaⁿ* sür*too* …
 - On y va en juillet ?
   es: ¿Vamos allí en julio?
   pron.es: … žüi*yè*
   it: Ci andiamo a luglio?
   pron.it: … žüi*yè*
+  en: Shall we go in July?
+  pron.en: … žüee*yeh*
 - En juillet, il y a trop de monde sur les routes, et il fait très chaud.
   es: En julio hay demasiada gente (demasiado mundo) en las carreteras, y hace muchísimo calor.
   pron.es: … rut … sho
   it: A luglio c'è troppa gente (troppo mondo) sulle strade, e fa caldissimo.
   pron.it: … rut … scio
+  en: In July there are too many people on the roads, and it's very hot.
+  pron.en: … root … shoh
 - En juin, alors ?
   es: ¿Y en junio, entonces?
   pron.es: … žü*èⁿ* …
   it: E a giugno, allora?
   pron.it: … žü*èⁿ* …
+  en: And June, then?
+  pron.en: … žü*ehⁿ* …
 - En juin, j'y travaille sauf le dimanche, mon jour de repos.
   es: En junio trabajo allí excepto los domingos, mi día de descanso.
   pron.es: … tra*vay* so‣f … di*maⁿsh* … rë*po*
   it: A giugno ci lavoro tranne la domenica, il mio giorno di riposo.
   pron.it: … tra*vay* so‣f … di*maⁿsc'* … rë*po*
+  en: In June I work there, except on Sundays, my day off.
+  pron.en: … tra*vaï* soh‣f … dee*maⁿsh* … rë*poh*
 - Tu travailles en Provence ?
   es: ¿Trabajas en la Provenza?
   pron.es: … tra*vay* …
   it: Lavori in Provenza?
   pron.it: … tra*vay* …
+  en: Do you work in Provence?
+  pron.en: … tra*vaï* …
 - Je donne des cours de cuisine à Arles, pour les touristes.
   es: Doy clases de cocina en Arlés, para turistas.
   pron.es: … ku‣r … arl … tu*rist*
   it: Tengo corsi di cucina ad Arles, per i turisti (do corsi).
   pron.it: … ku‣r … arl … tu*rist*
+  en: I give cooking classes in Arles, for tourists.
+  pron.en: … koo‣r … arl … too*reest*
 - C'est un bon métier, et c'est utile, non ?
   es: Es un buen oficio, y es útil, ¿no?
   pron.es: … me*tye* … ü*til* …
   it: È un bel mestiere, ed è utile, no?
   pron.it: … me*tye* … ü*til* …
+  en: It's a good job, and it's useful, isn't it?
+  pron.en: … may*tyay* … ü*teel* …
 - Oui, j'aime ça, et j'aime aider les gens à faire de belles choses.
   es: Sí, me encanta, y me gusta ayudar a la gente a hacer cosas bonitas.
   pron.es: … žèm … è*de* … žaⁿ … fè‣r … bèl …
   it: Sì, mi piace, e mi piace aiutare la gente a fare cose belle.
   pron.it: … žèm … è*de* … žaⁿ … fè‣r … bèl …
+  en: Yes, I like it, and I like helping people to make beautiful things.
+  pron.en: … žehm … eh*day* … žaⁿ … feh‣r … behl …
 - Et tu n'y as pas pensé plus tôt ?
   es: ¿Y no lo has pensado antes?
   pron.es: … paⁿ*se* plü …
   it: E non ci hai pensato prima?
   pron.it: … paⁿ*se* plü …
+  en: And you didn't think about it sooner?
+  pron.en: … paⁿ*ssay* plü …
 - À quoi ?
   es: ¿En qué?
   it: A cosa?
+  en: About what?
 - À m'inviter !
   es: ¡En invitarme!
   pron.es: … mèⁿvi*te*
   it: A invitarmi!
   pron.it: … mèⁿvi*te*
+  en: About inviting me!
+  pron.en: … mehⁿvee*tay*
 - Je n'y crois pas.
   es: No me lo creo (no creo en ello).
   it: Non ci credo.
+  en: I don't believe it.
 - À quoi tu ne crois pas ?
   es: ¿En qué no crees?
   it: A cosa non credi?
+  en: What don't you believe in?
 - Tu as détesté ma cuisine, l'année dernière.
   es: Detestaste mi cocina el año pasado.
   pron.es: … detès*te* …
   it: Hai detestato la mia cucina, l'anno scorso.
   pron.it: … detès*te* …
+  en: You hated my cooking last year.
+  pron.en: … daytehs*tay* …
 
 sounds.es:
 1. Arles se dice arl: la -es final no suena, y la r se dice al fondo de la garganta, no con la punta de la lengua.
 
 sounds.it:
 1. Arles si dice arl: la -es finale non si sente, e la r si dice in fondo alla gola, mai con la punta della lingua.
+
+sounds.en:
+1. Arles is arl: the final -es is not said, and the r is said, at the back of the throat, not with the tip of the tongue as in English.
 
 notes.es:
 1. J'y suis allé il y a deux ans: y sustituye al lugar ya nombrado, la Provence, y va delante del auxiliar: j'y suis allé, «he ido allí», que en español suele decirse «estuve allí». El auxiliar es être, como en je suis arrivée (lección 40). Il y a deux ans es «hace dos años»: il y a con tiempo quiere decir «hace», y con cosas, «hay», como en il y a trop de monde.
@@ -124,42 +162,65 @@ notes.it:
 7. Tu n'y as pas pensé plus tôt ?: y va davanti all'ausiliare avoir, e ne ... pas li circonda entrambi: n'y as pas pensé, «non ci hai pensato». Plus tôt è «prima», con tôt, che hai visto nella lezione 24. À quoi ? è «a cosa?», la domanda di penser à. Con À m'inviter ! lo schema è lo stesso: penser à seguito da un infinito, «a invitarmi».
 8. Je n'y crois pas: croire à è «credere a». Con una cosa, je n'y crois pas è «non ci credo»: y va davanti al verbo e ne ... pas lo circonda, come in n'y as pas pensé. À quoi tu ne crois pas ? è «a cosa non credi?», con la stessa costruzione della nota 4.
 
+notes.en:
+1. J'y suis allé il y a deux ans: y stands for the place already named, la Provence, and goes before the auxiliary: j'y suis allé. English usually says "there" for it: "I went there". The auxiliary is être, as in je suis arrivée (lesson 40). Il y a deux ans is "two years ago": with a time, il y a means "ago", as in il y a vingt minutes (lesson 40); with things it means "there is" or "there are", as in il y a trop de monde, "there are too many people" (lesson 31).
+2. On y va en juillet ?: on y va is "shall we go?": on is the everyday "we", and y is "there", as in On y va à pied ? (lesson 24: "Shall we walk there?") and On y va tôt, alors (lesson 24: "So we'll go early, then").
+3. Et tu veux y retourner ?: with vouloir and an infinitive, y goes before the infinitive: veux y retourner. English puts "there" after the verb: "want to go back there". Veux, from vouloir, you saw in lesson 27. Retourner means "go back" to a place; retourner une crêpe means "flip a crêpe", another sense of the same verb.
+4. J'y pense souvent: penser à is "think about". When what follows à is a thing, y replaces it: j'y pense is "I think about it". With a person, y is not used: je pense à elle is "I think about her".
+5. En juin, j'y travaille: travailler is "to work", and you saw it in lesson 5, in je travaille ici ("I work here"). The place already named is replaced by y: j'y travaille is "I work there".
+6. Je donne des cours de cuisine: cours means "class", so des cours de cuisine are "cooking classes". Donner is "to give", so je donne des cours is "I give classes". You saw donner in lesson 34, in Donne-moi ton téléphone ("give me your phone").
+7. Tu n'y as pas pensé plus tôt ?: y goes before the auxiliary avoir, and ne ... pas goes around both: n'y as pas pensé is "you didn't think about it". Plus tôt is "sooner": tôt, which you met in lesson 3 in je me lève très tôt, means "early". À quoi ? is "about what?", the question with penser à. With À m'inviter ! it is the same: penser à followed by an infinitive, "about inviting me".
+8. Je n'y crois pas: croire à is "believe in", but with a thing English says "I don't believe it", with no preposition; y goes before the verb, and ne ... pas goes around both. À quoi tu ne crois pas ? is "What don't you believe in?": French keeps à before the question word, where English usually puts "in" at the end.
+
 ex1:
 - J'y suis allé avec mon père.
   es: Estuve allí con mi padre.
   it: Ci sono andato con mio padre.
+  en: I went there with my father.
 - Tu y penses souvent ?
   es: ¿Piensas en ello a menudo?
   it: Ci pensi spesso?
+  en: Do you think about it often?
 - Je n'y travaille pas.
   es: No trabajo allí.
   it: Non ci lavoro.
+  en: I don't work there.
 - Il donne des cours en Provence.
   es: Él da clases en la Provenza.
   it: Tiene corsi in Provenza.
+  en: He gives classes in Provence.
 - Je pense souvent à elle.
   es: Pienso en ella a menudo.
   it: Penso spesso a lei.
+  en: I think about her often.
 
 ex2:
 - Tu [y] vas en juin ?
   es: ¿Vas allí en junio?
   it: Ci vai a giugno?
+  en: Are you going there in June?
 - Elle [y] retourne en juin.
   es: Ella vuelve allí en junio.
   it: Ci torna a giugno.
+  en: She's going back there in June.
 - Il [y] pense souvent.
   es: Él piensa en ello a menudo.
   it: Ci pensa spesso.
+  en: He thinks about it often.
 - Je n'[y] travaille pas.
   es: No trabajo allí.
   it: Non ci lavoro.
+  en: I don't work there.
 - Je [y] suis allé avec mon père.
   es: Estuve allí con mi padre.
   it: Ci sono andato con mio padre.
+  en: I went there with my father.
 
 culture.es:
 La Provenza es famosa por sus campos de lavanda, que florecen sobre todo en junio y julio. En Arlés hay un anfiteatro romano, y en Orange, un teatro romano de gran tamaño. Van Gogh vivió y pintó en Arlés.
 
 culture.it:
 La Provenza è famosa per i campi di lavanda, che fioriscono soprattutto a giugno e luglio. Ad Arles c'è un anfiteatro romano, e a Orange un teatro romano di grandi dimensioni. Van Gogh visse e dipinse ad Arles.
+
+culture.en:
+Provence is famous for its lavender fields, which bloom mostly in June and July. Arles has a Roman amphitheatre, and Orange a very large Roman theatre. Van Gogh lived and painted in Arles.

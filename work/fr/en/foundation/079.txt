@@ -6,9 +6,11 @@ bases: es it en
 numeral: Soixante-dix-neuvième leçon
 numeral.pron.es: suasaⁿtdinœ*vyèm* lë*soⁿ*
 numeral.pron.it: suassaⁿtdinœ*vyèm* lë*ssoⁿ*
+numeral.pron.en: swassaⁿtdeenœ*vyehm* lë*ssoⁿ*
 title: J'en voudrais un peu
 title.es: Querría un poco
 title.it: Ne vorrei un po'
+title.en: I'd like a little of it
 
 voices: f m f m f m f m f m f m f m f m f m
 
@@ -18,93 +20,130 @@ dialogue:
   pron.es: … koⁿ*te*
   it: Buongiorno. Ha del comté?
   pron.it: … koⁿ*te*
+  en: Hello. Do you have any comté?
+  pron.en: … koⁿ*tay*
 - J'en ai trois : douze, dix-huit et vingt-quatre mois, donc vous avez le choix.
   es: Tengo tres (tengo de ellos tres): de doce, de dieciocho y de veinticuatro meses, así que puede elegir.
   pron.es: … di*züit* … vèⁿt*katr*(ë) … shua
   it: Ne ho tre: dodici, diciotto e ventiquattro mesi, quindi può scegliere.
   pron.it: … di*züit* … vèⁿt*katr*(ë) … sciua
+  en: I have three: twelve, eighteen and twenty-four months, so you have a choice.
+  pron.en: … dee*züeet* … vehⁿt*katr*(ë) … shwa
 - J'en voudrais un peu, du plus vieux, c'est pour ma maman. Elle adore ça.
   es: Querría un poco, del más viejo, es para mi mamá. Le encanta.
   pron.es: … vu*drè* … pø … vyø … a*dO‣r* …
   it: Ne vorrei un po', del più stagionato, è per mia mamma. Le piace moltissimo.
   pron.it: … vu*drè* … pø … vyø … a*dO‣r* …
+  en: I'd like a little of the oldest, it's for my mum. She loves it.
+  pron.en: … voo*dreh* … pø … vyø … a*dO‣r* …
 - Combien vous en voulez ?
   es: ¿Cuánto quiere?
   it: Quanto ne vuole?
+  en: How much do you want?
 - Deux cents grammes, ça me suffit pour ce soir.
   es: Doscientos gramos, me basta para esta noche.
   pron.es: … saⁿ gram … sü*fi* …
   it: Duecento grammi, mi bastano per stasera.
   pron.it: … saⁿ gram … sü*fi* …
+  en: Two hundred grams, that's enough for tonight.
+  pron.en: … saⁿ gram … sü*fee* …
 - Très bien, je vous coupe ça tout de suite.
   es: Muy bien, se lo corto ahora mismo.
   pron.es: … kup …
   it: Molto bene, glielo taglio subito.
   pron.it: … kup …
+  en: Very well, I'll cut it for you straight away.
+  pron.en: … koop …
 - Merci, vous êtes très gentil, vraiment.
   es: Gracias, es usted muy amable, de verdad.
   pron.es: … žaⁿ*ti* …
   it: Grazie, è molto gentile, davvero.
   pron.it: … žaⁿ*ti* …
+  en: Thank you, you're very kind, really.
+  pron.en: … žaⁿ*tee* …
 - De rien, c'est un plaisir.
   es: De nada, es un placer.
   pron.es: … plè*zi‣r*
   it: Di niente, è un piacere.
   pron.it: … plè*zi‣r*
+  en: You're welcome, it's a pleasure.
+  pron.en: … pleh*zee‣r*
 - Bon. Et du chèvre ?
   es: Bueno. ¿Y de cabra?
   pron.es: … shè‣vr(ë)
   it: Bene. E del caprino?
   pron.it: … scè‣vr(ë)
+  en: Right. And goat's cheese?
+  pron.en: … sheh‣vr(ë)
 - J'en ai beaucoup. Vous en voulez un frais ou un sec ?
   es: Tengo muchos. ¿Quiere uno fresco o uno seco?
   pron.es: … sèk
   it: Ne ho molti. Ne vuole uno fresco o uno secco?
   pron.it: … sèk
+  en: I have a lot. Do you want a fresh one or a dry one?
+  pron.en: … sehk
 - Un sec. Et le bleu, là ?
   es: Uno seco. ¿Y el azul, ahí?
   pron.es: … blø …
   it: Uno secco. E quello erborinato, lì?
   pron.it: … blø …
+  en: A dry one. And the blue cheese, there?
+  pron.en: … blø …
 - Il en reste un morceau, c'est le dernier. Tant mieux pour vous.
   es: Queda un trozo, es el último. Mejor para usted.
   pron.es: … dèr*nye* taⁿ myø …
   it: Ne resta un pezzo, è l'ultimo. Tanto meglio per lei.
   pron.it: … dèr*nye* taⁿ myø …
+  en: There's one piece left, it's the last one. So much the better for you.
+  pron.en: … dehr*nyay* taⁿ myø …
 - Je le prends, c'est parfait.
   es: Me lo llevo, es perfecto.
   pron.es: … praⁿ …
   it: Lo prendo, è perfetto.
   pron.it: … praⁿ …
+  en: I'll take it, it's perfect.
+  pron.en: … praⁿ …
 - Autre chose ?
   es: ¿Algo más?
   pron.es: o‣tr(ë) …
   it: Altro?
   pron.it: o‣tr(ë) …
+  en: Anything else?
+  pron.en: oh‣tr(ë) …
 - Du camembert. Vous en avez un bien fait ? Il est pour ce soir.
   es: Camembert. ¿Tiene uno en su punto (bien hecho)? Es para esta noche.
   pron.es: … kamaⁿ*bè‣r* …
   it: Del camembert. Ne ha uno ben stagionato (ben fatto)? È per stasera.
   pron.it: … kamaⁿ*bè‣r* …
+  en: Some camembert. Do you have one that's well matured? It's for tonight.
+  pron.en: … kamaⁿ*beh‣r* …
 - J'en ai un. Il est très fait, je vous assure.
   es: Tengo uno. Está muy maduro, se lo aseguro (muy hecho).
   pron.es: … a*sü‣r*
   it: Ne ho uno. È molto stagionato, glielo assicuro (molto fatto).
   pron.it: … a*ssü‣r*
+  en: I have one. It's very mature, I assure you.
+  pron.en: … a*ssü‣r*
 - Ah bon. Comment vous le savez ?
   es: Ah, ¿sí? ¿Cómo lo sabe?
   it: Ah sì? Come fa a saperlo?
+  en: Oh really? How do you know?
 - Il est en train de sortir tout seul.
   es: Se está saliendo solo.
   pron.es: … trèⁿ … sOr*ti‣r* … sœl
   it: Sta uscendo da solo.
   pron.it: … trèⁿ … sOr*ti‣r* … sœl
+  en: It's coming out on its own.
+  pron.en: … trehⁿ … sOr*tee‣r* … sœl
 
 sounds.es:
 1. Camembert se dice kamaⁿ*bè‣r*: la am ante b es una a nasal, aⁿ, y la m no se oye; la -ert final suena è‣r, sin la t.
 
 sounds.it:
 1. Camembert si dice kamaⁿ*bè‣r*: la -em- davanti alla b suona come una a nasale, aⁿ, e la m non si sente; la -ert finale suona è‣r, senza la t.
+
+sounds.en:
+1. Camembert is kamaⁿ*beh‣r*: the -em- before the b is the nasal aⁿ, and the m is not said; the final -ert is eh‣r, with the r said and the t silent.
 
 notes.es:
 1. Vous avez du comté ?: du es partitivo, «de + le»: aquí «un poco de», que el español no dice: «¿tiene comté?». Lo viste en la lección 6, con Et du pain de campagne.
@@ -126,42 +165,66 @@ notes.it:
 7. Vous en avez un bien fait ? Il est très fait: fait è il participio di faire, «fatto». Un formaggio bien fait è ben stagionato, al punto giusto per essere mangiato; très fait è «molto stagionato». In italiano si dice stagionato o maturo.
 8. Il est en train de sortir tout seul: être en train de più infinito è «stare + gerundio», come in italiano: sta uscendo. Lo hai visto nella lezione 53, con Tu es en train de faire quoi ?. Tout seul è «da solo», e seul lo hai visto nella lezione 63.
 
+notes.en:
+1. Vous avez du comté ?: du is the partitive, "some" or "any": vous avez du comté is "do you have any comté?". English can say "any" or nothing, but French never leaves du out. You saw du in lesson 6, in Et du pain de campagne.
+2. J'en ai trois: en stands for "of it" (here "of that cheese"). English has no word for it, but with a number French keeps en: j'en ai trois is "I have three". You saw it in lesson 59, in j'en ai un litre ("I've got a litre").
+3. J'en voudrais un peu, du plus vieux: j'en voudrais is the conditional of vouloir, "I would like", which is more polite than "I want". Du plus vieux is "of the oldest": le plus with an adjective is the superlative, and du is de + le because fromage is masculine, as in le plus petit (lesson 29).
+4. Et du chèvre ?: le chèvre is goat's cheese, masculine; la chèvre, with la, is the goat. In the answer, j'en ai beaucoup puts en before ai and beaucoup after it: "I have a lot".
+5. Vous en voulez un frais ou un sec ?: en stands for the cheese of the question, and English needs "one" where French has un: "a fresh one or a dry one". Frais is "fresh" and sec is "dry"; both agree with the noun they replace, here masculine, and English adjectives never change.
+6. Il en reste un morceau: rester is "to stay", not "to rest"; il reste, with il, means "there is ... left". You saw rester in lesson 44, in restez en ligne ("stay on the line"). The en of il en reste is the en of note 2: "of it".
+7. Vous en avez un bien fait ?: fait is the past participle of faire, "made"; a cheese bien fait is "well matured", and très fait is "very mature". English says "mature" for cheese too.
+8. Il est en train de sortir tout seul: être en train de plus infinitive is the English -ing form, "it's coming out"; its literal sense is "in the middle of". You saw it in lesson 53, in Tu es en train de faire quoi ? ("What are you doing at this hour?"). Tout seul is "on its own", as in lesson 60 ("He was on his own").
+9. Gentil is "kind", not "gentle" (doux), as you saw in lesson 1 (C'est vraiment gentil).
+
 ex1:
 - J'en ai deux.
   es: Tengo dos.
   it: Ne ho due.
+  en: I have two.
 - Vous en voulez combien ?
   es: ¿Cuánto quiere?
   it: Quanto ne vuole?
+  en: How much do you want?
 - Il en reste beaucoup.
   es: Queda mucho.
   it: Ne resta molto.
+  en: There's a lot left.
 - Je prends un peu de fromage.
   es: Me llevo un poco de queso.
   it: Prendo un po' di formaggio.
+  en: I'll take a little cheese.
 - C'est un fromage bien fait.
   es: Es un queso en su punto.
   it: È un formaggio ben stagionato.
+  en: It's a well-matured cheese.
 
 ex2:
 - Il [en] a trois.
   es: Tiene tres.
   it: Ne ha tre.
+  en: He has three of them.
 - C'est un fromage [bien] fait.
   es: Es un queso en su punto.
   it: È un formaggio ben stagionato.
+  en: It's a well-matured cheese.
 - Elle est [en] train de sortir.
   es: Ella está saliendo.
   it: Sta uscendo.
+  en: She's in the middle of coming out.
 - Vous [en] voulez un ?
   es: ¿Quiere uno?
   it: Ne vuole uno?
+  en: Do you want one of them?
 - Il [en] reste deux.
   es: Quedan dos.
   it: Ne restano due.
+  en: Two of them are left.
 
 culture.es:
 Muchos quesos franceses tienen una AOP, «appellation d'origine protégée»: el comté, el roquefort y el camembert de Normandía son ejemplos. En una comida, el queso suele servirse después del plato fuerte y antes del postre, en un «plateau de fromages» o en una tabla con varias variedades.
 
 culture.it:
 Molti formaggi francesi hanno una AOP, «appellation d'origine protégée» (in italiano DOP, denominazione di origine protetta): il comté, il roquefort e il camembert di Normandia sono esempi. A tavola il formaggio di solito viene servito dopo il piatto forte e prima del dolce, su un «plateau de fromages» o su un tagliere con più varietà.
+
+culture.en:
+In France many cheeses have an AOP, "appellation d'origine protégée" (protected designation of origin, PDO): comté, Roquefort and Camembert de Normandie are examples. In a French meal the cheese is usually served after the main course and before dessert, on a plateau de fromages or a board with several kinds.

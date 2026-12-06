@@ -395,3 +395,11 @@ These were added to the Italian briefs after their weekly reviews; they hold for
 - Never write "never" for an English pattern that has exceptions ("If you will finish"): say what English does ("If you finish, you'll have...").
 - A dialogue word from the false-friend table (attendre, rester) or a word already explained (agenda, lesson 30) gets a short note pointing back; une histoire is "a story" in one lesson and "history" in another, say which.
 - Do not add a literal bracket that the es or it line does not have as a round bracket; keep tous les samedis and chaque samedi both "every Saturday" and ex1, ex2 and the dialogue on one English phrase.
+
+## Rules added after week 12
+
+- Quote in a note the exact dialogue form (Molière est né à Paris, not Il est né), and give a job after être its article rule where the dialogue has it (était tapissier = "was the king's upholsterer").
+- An imparfait of repeated action is "made" or "used to make" in English, not "were making"; the passé composé of a question is "you didn't think about it", not "you haven't thought".
+- Translate what the French says: tant mieux pour vous is "so much the better for you" (not "lucky"); le bleu is "the blue cheese"; une odeur particulière is "a distinctive smell".
+- Never state an English habit you cannot check ("a company is it", "beddy-byes"); cut it. In a revision table the English column translates the row's own sentence (sont fermés depuis trois jours: "are closed"), and a rule about on or the passive quotes an example that is in the table.
+- A new British word (le linge = the washing) gets its American word once in a note.
