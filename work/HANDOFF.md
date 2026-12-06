@@ -82,7 +82,8 @@ index (MEMORY.md is loaded automatically) and only the files named below.
 
 ## Progress (update each week)
 
-- en→fr Foundation (2026-12-06): English side of the 100 lessons (Haiku per week, Sonnet review per week, coordinator check of every week; runner work/tools/addbase/run.py with work/tools/addbase/fr-en.json), merged (bases: es it en), English book content/fr/appendix-foundation.en.txt by Opus, released as v1.16.8. Next: Perfectionnement (its brief builds on the English Foundation), v1.16.9; Mastery, v1.17.0. Follow-ups in work/fr/en/followups.md.
+- en→fr Foundation (2026-12-06): English side of the 100 lessons (Haiku per week, Sonnet review per week, coordinator check of every week; runner work/tools/addbase/run.py with work/tools/addbase/fr-en.json), merged (bases: es it en), English book content/fr/appendix-foundation.en.txt by Opus, released as v1.16.8.
+- en→fr Perfectionnement (2026-12-06): English side of the 70 lessons (same flow; brief builds on the English Foundation), merged, English book content/fr/appendix-perfectionnement.en.txt by Opus (221 rows checked), released as v1.16.9. Next: Mastery, v1.17.0; then name the English Mastery in the Foundation and Perfectionnement English book intros. Follow-ups in work/fr/en/followups.md.
 
 - pt Mastery: done (100 lessons + book, released in v1.13.0, 2026-11-29).
 - fr/es Foundation: all 100 lessons + book, released in v1.13.1.

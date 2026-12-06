@@ -146,6 +146,7 @@ const BUILTIN: &[&str] = &[
     include_str!("../content/fr/appendix-foundation.en.txt"),
     include_str!("../content/fr/appendix-perfectionnement.es.txt"),
     include_str!("../content/fr/appendix-perfectionnement.it.txt"),
+    include_str!("../content/fr/appendix-perfectionnement.en.txt"),
     include_str!("../content/fr/appendix-mastery.es.txt"),
     include_str!("../content/fr/appendix-mastery.it.txt"),
 ];
