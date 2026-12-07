@@ -166,3 +166,11 @@ course, not two, as a Perfectionnement follows its Foundation book.
 - Two Dutch words never share one English word: handhavingsambtenaar is "enforcement officer" and handhaver "the officer"; begrip hebben voor is "appreciate" when begrijpen is "understand"; keurmerk is "label" everywhere. Use the English name of a historic figure (Charles V) and keep one verb for ergens achter staan ("stand behind") in the lines, notes and exercises.
 - Natural English for an idiom line: "Dan maar zonder pak" is "Then it'll have to be without a suit"; "keken ook al vreemd" is "were already giving odd looks too"; "een maat groter" is "a size bigger". Never "looking strange".
 - A revision table's paragraph must be true of every row and say where English differs (verb after a signal word, plain against official word, the one idiom with the same image); never "English letters keep this order" or "English keeps the stand" without a check.
+
+## Rules added after week 8
+
+- A note heading keeps the Dutch words only: "Of en als", "Updaten en geüpdatet", "Wiens en wier", never the Italian "e" or a headword in English ("Of and als"); a revision table's first column and its paragraph have no Italian word left (afrikaans, grazie / negazione become "Afrikaans, thank you / negation").
+- A claim that English has or lacks an image or sense is checked: "to spar" means arguing (not a light exchange), English does say "raise / sound the alarm", and "English took the word from Dutch" only where true (trek, veld, landscape). Cut "English has no bell / no shoes here" and "not a rope".
+- Natural English for a craving or a wish: trek in een stoel is "what I feel like most of all is a chair", never "I feel like a chair"; zich weinig aantrekken van is "care little about", not "take to heart very little"; lekker is "nice" or "tasty", never "lovely" for wine.
+- A revision table's English column repeats the lesson's English word for word (Western Scheldt, "a coffee", "in later times"), and its paragraph is true of every row (not "which" for waarbij, not "a matter for Dutch alone" when the rows are different words).
+- A false friend in a dialogue line (slim = clever) goes into the note of that sentence, and a note sentence list counts every line with the word (slijpen is in sentences 4 and 16).
