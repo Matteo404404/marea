@@ -422,3 +422,9 @@ Notes
 - A passive exercise line must show the passive: Er wordt veel gewerkt is "A lot of work is being done", never "There's a lot of work"; als is "if" or "when" in every line of one lesson.
 - Translate a Dutch festival word the line explains (pakjesavond is "parcel evening"), and use "cookie" for koekje as the course does (kruidenkoekjes "spiced cookies").
 - A "(lesson N)" in a revision table is the lesson of the exact form (Gaat u zitten is 50, not 78); a note never invents a false friend (veilig / sure) or says English "does the same" without checking, and a table paragraph states the real contrast.
+
+## Rules added after week 12 (coordinator: overrides the tense rules of weeks 11 and 12)
+
+- The English is natural English first, as in lessons 1–2. A Dutch present with a future sense ("Dan koop ik een grotere taart", "Het wordt gezellig") is the English future: "Then I'll buy a bigger cake", "It'll be cosy"; "Then I buy", "it becomes", "we hold the party" are not what an English speaker says. Keep the Dutch present only where English also uses the present (timetables, "I leave tomorrow" with a fixed plan).
+- Where the natural English hides the Dutch construction the lesson teaches, add the literal rendering in brackets once: "Then it'll be a borrel (then it becomes a borrel)". Never make the main line literal to show a grammar point.
+- "One English word per Dutch word" is a preference, never a reason for unidiomatic English (vieren een feest is "have a party", komen er nooit is "never go there").
