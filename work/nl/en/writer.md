@@ -315,3 +315,17 @@ Notes
   side's comparison with Italy.
 - If voices: says a speaker is a woman but the Dutch makes her a man (or the reverse), keep the
   English consistent with the Dutch and report it on the first line.
+
+## Rules added after week 1
+
+- Copy every figure quoted in sounds.en and notes.en letter for letter from the `pron.en` line
+  (`*stroh‣p*wafëls`, not `*wa‣*fëls`); never add a length sign or stress that line lacks.
+- A revision table's "(N)" is the lesson where the quoted word first stands in a dialogue line
+  (groot is 6, grote 3; ver is 2): run first_seen.py on every word of the table.
+- Drop a remark that only fits Italian (a subject pronoun is never dropped, a vowel "short",
+  "a third of nouns"): English drops it too, or the claim is not checked. When unsure, cut it.
+- A note explains an adjective ending, a plural or a gender only from words of its own lesson
+  (een grote: the coffee, de koffie), and geen means "no" or "not any", never "takes the place
+  of een" (it also stands before plurals).
+- Dutch words that English took (koekje, cookie) get a one-clause note; the American word in
+  brackets only for words English did not take from Dutch.

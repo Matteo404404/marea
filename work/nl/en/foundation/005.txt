@@ -5,39 +5,61 @@ bases: it en
 == 5 A1
 numeral: Vijfde les
 numeral.pron.it: *vèiv*dë lès
+numeral.pron.en: *vehïv*dë lehss
 title: Woon je in Amsterdam?
 title.it: Abiti ad Amsterdam?
+title.en: Do you live in Amsterdam?
 
 voices: f m f m f m f m
 dialogue:
 - Woon je in Amsterdam?
   it: Abiti ad Amsterdam?
   pron.it: wo‣n yë In amstër*dam*?
+  en: Do you live in Amsterdam?
+  pron.en: woh‣n yë in amstër*dam*?
 - Nee, ik woon in Leiden. En jij?
   it: No, abito a Leida. E tu?
   pron.it: ne‣, Ik wo‣n In *lèi*dë. èn yèi?
+  en: No, I live in Leiden. And you?
+  pron.en: nay‣, ik woh‣n in *lehï*dë. ehn yehï?
 - In Rome. Maar ik werk hier een jaar.
   it: A Roma. Ma lavoro qui per un anno (lavoro qui un anno).
   pron.it: In *ro‣*më. ma‣r Ik wèrk hi‣r ën ya‣r.
+  en: In Rome. But I'm working here for a year.
+  pron.en: in *roh‣*më. ma‣r ik wehrk hee‣r ën ya‣r.
 - Vind je Amsterdam mooi?
   it: Trovi bella Amsterdam?
   pron.it: vInt yë amstër*dam* mo‣i?
+  en: Do you find Amsterdam beautiful?
+  pron.en: vint yë amstër*dam* moh‣ï?
 - Ja, ik vind het hier wel mooi.
   it: Sì, qui la trovo proprio bella.
   pron.it: ya‣, Ik fInt ët hi‣r wèl mo‣i.
+  en: Yes, I do find it beautiful here.
+  pron.en: ya‣, ik fint ët hee‣r wehl moh‣ï.
 - Geweldig! Fijn om te horen.
   it: Fantastico! Che bello sentirlo.
   pron.it: χë*wèl*dëχ! fèin om të *ho‣*rë.
+  en: Wonderful! Good to hear.
+  pron.en: χë*wehl*dëχ! fehïn Om të *hoh‣*rë.
 - Heel mooi. Maar duur.
   it: Molto bella. Ma cara.
   pron.it: he‣l mo‣i. ma‣r dü‣r.
+  en: Very beautiful. But expensive.
+  pron.en: hay‣l moh‣ï. ma‣r dü‣r.
 - Net als Rome.
   it: Proprio come Roma.
   pron.it: nèt als *ro‣*më.
+  en: Just like Rome.
+  pron.en: neht als *roh‣*më.
 
 sounds.it:
 1. La oo di woon e di mooi è lunga e chiusa: si dice wo‣n e mo‣i, con la bocca quasi tonda. Non è la o breve di koffie: la differenza tra le due la senti a ogni parola.
 2. La w di woon e di werk non è la nostra v né la w inglese: il labbro di sotto sfiora appena i denti, senza strisciare. Il suono è più dolce della v italiana.
+
+sounds.en:
+1. The oo of woon and mooi is long: woh‣n and moh‣ï, with the lips almost round. It is not the short O of koffie (*kO*fee): you hear the difference in every word.
+2. The w of woon and werk is not the English w, and not the v of very: the lower lip touches the upper teeth lightly, softer than v, and the lips do not round as for the w of we.
 
 notes.it:
 1. Woon je in Amsterdam?: wonen vuol dire abitare. Ik woon è "io abito", e jij woont è "tu abiti": la -t cade quando je viene dopo il verbo, come in ben jij (lezione 2). Per questo la domanda dice woon je?, con la -t caduta.
@@ -47,29 +69,50 @@ notes.it:
 5. Heel mooi. Maar duur: heel davanti a un aggettivo vuol dire "molto", come in heel mooi. Duur è "caro" (il prezzo): non va confuso con l'italiano duro, che in olandese è hard. Maar qui è il nostro "ma"; più avanti vedrai che può voler dire anche "solo".
 6. Net als Rome: net als vuol dire "proprio come", "come": net als Rome è "come Roma". Lo puoi usare per paragonare due cose: net als jij, come te.
 
+notes.en:
+1. Woon je in Amsterdam?: wonen means "to live", and ik woon is "I live". Jij woont, "you live", loses its -t when je comes after the verb, as in ben jij (lesson 2): so the question is woon je?
+2. Nee, ik woon in Leiden: in before a city means "in", as in English: woon in Leiden is "I live in Leiden". The verb changes with the person: ik woon, jij woont, hij woont.
+3. In Rome. Maar ik werk hier een jaar: maar is "but", and after it the verb comes straight after the subject ik. Hier is "here". Een jaar is "a year": Dutch puts no preposition before a period of time, where English says "for a year".
+4. Vind je Amsterdam mooi?: vind je is "do you find". Jij vindt, "you find", loses its -t when je comes after the verb, as in woon je. Vinden is "to find", and with an adjective such as mooi it means "to find something beautiful".
+5. Heel mooi. Maar duur: heel before an adjective means "very", as in heel mooi, "very beautiful". Duur means "expensive", said of a price.
+6. Net als Rome: net als means "just like" or "like". Net als Rome is "just like Rome". You can use it to compare two things: net als jij, "like you".
+
 ex1:
 - Ik woon in Leiden.
   it: Abito a Leida.
+  en: I live in Leiden.
 - Ik werk hier een jaar.
   it: Lavoro qui per un anno.
+  en: I'm working here for a year.
 - Vind je Amsterdam mooi?
   it: Trovi bella Amsterdam?
+  en: Do you find Amsterdam beautiful?
 - Heel mooi, maar duur.
   it: Molto bella, ma cara.
+  en: Very beautiful, but expensive.
 - Net als Rome.
   it: Proprio come Roma.
+  en: Just like Rome.
 
 ex2:
 - Woon [je] in Rome?
   it: Abiti a Roma?
+  en: Do you live in Rome? (to a friend)
 - Ik [werk] hier.
   it: Lavoro qui.
+  en: I'm working here.
 - Vind je Leiden [mooi]?
   it: Trovi bella Leida?
+  en: Do you find Leiden beautiful?
 - Het is heel [duur].
   it: È molto cara.
+  en: It's very expensive.
 - [Net] als Rome.
   it: Proprio come Roma.
+  en: Just like Rome.
 
 culture.it:
 Amsterdam, Rotterdam, L'Aia e Utrecht formano la Randstad, l'area urbana dell'ovest dei Paesi Bassi: le città sono vicine l'una all'altra, e in treno si va da una all'altra in meno di un'ora. Per questo molti olandesi abitano in una città e lavorano in un'altra. I treni sono frequenti, e il pendolare è una figura comune, non un'eccezione.
+
+culture.en:
+Amsterdam, Rotterdam, The Hague and Utrecht make up the Randstad, the urban area of the west of the Netherlands: the cities are close to one another, and by train you can get from one to another in less than an hour. That is why many Dutch people live in one city and work in another. Trains are frequent, and the commuter is a common figure, not an exception.

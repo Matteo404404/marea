@@ -5,36 +5,56 @@ bases: it en
 == 3 A1
 numeral: Derde les
 numeral.pron.it: *dèr*dë lès
+numeral.pron.en: *dehr*dë lehss
 title: Hoe gaat het?
 title.it: Come va?
+title.en: How are you?
 
 voices: f m f m f m f
 dialogue:
 - Goedemorgen! Hoe gaat het met jou?
   it: Buongiorno! Come stai? (come va la cosa con te)
   pron.it: χudë*mor*χë! hu χa‣t ët mèt yau?
+  en: Good morning! How are you (how goes it with you)?
+  pron.en: χoodë*mOr*χë! hoo χa‣t ët meht yow?
 - Niet zo goed. Ik heb slecht geslapen.
   it: Non tanto bene. Ho dormito male.
   pron.it: nit so‣ χut. Ik hèp slèχt χë*sla‣*pë.
+  en: Not so good. I slept badly.
+  pron.en: neet soh‣ χoot. ik hehp slehχt χë*sla‣*pë.
 - Dat is helemaal niet goed.
   it: Non va per niente bene.
   pron.it: dat Is helë*ma‣l* nit χut.
+  en: That's not good at all.
+  pron.en: dat iss haylë*ma‣l* neet χoot.
 - Nee, ik ben erg moe.
   it: No, sono molto stanco.
   pron.it: ne‣, Ig bèn èrχ mu.
+  en: No, I'm very tired.
+  pron.en: nay‣, ig behn ehrχ moo.
 - O, wat jammer. Koffie? Met melk?
   it: Oh, che peccato. Un caffè? Con latte?
   pron.it: o‣, wat *ya*mër. *ko*fi? mèt mèlk?
+  en: Oh, what a shame. Coffee? With milk?
+  pron.en: oh‣, wat *ya*mër. *kO*fee? meht mehlk?
 - Ja, lekker. Een grote, met melk, graag.
   it: Sì, volentieri. Uno grande, con latte, per favore (uno grande con latte).
   pron.it: ya‣, *lè*kër. ën *χro‣*të, mèt mèlk, χra‣χ.
+  en: Yes, lovely. A large one, with milk, please.
+  pron.en: ya‣, *leh*kër. ën *χroh‣*të, meht mehlk, χra‣χ.
 - Komt eraan.
   it: Arriva (viene verso qui).
   pron.it: komt è*ra‣n*.
+  en: It's coming.
+  pron.en: kOmt eh*ra‣n*.
 
 sounds.it:
 1. La o di grote è lunga, come in groot: si tiene più a lungo della o breve di koffie. In grote la sillaba finisce con la vocale, e la vocale resta lunga: la regola la vedremo nella lezione di ripasso.
 2. La ch di slecht è la stessa χ della lezione 1: si soffia raschiando in fondo alla gola, e non si addolcisce mai in fine di parola. Non dirla come la c di ciao.
+
+sounds.en:
+1. The o of groot and grote is long: χroh‣t and *χroh‣*të are held longer than the short O of koffie (*kO*fee). In grote the syllable ends in its vowel, and the vowel stays long.
+2. The ch of slecht (slehχt) is the same χ as in lesson 1: breathe out hard at the back of the throat, and never soften it at the end of a word. Do not say it as the ch of church.
 
 notes.it:
 1. Hoe gaat het met jou?: gaan vuol dire andare, e hoe gaat het? è "come va?", alla lettera "come va la cosa". Met vuol dire con, come in met melk (lezione 1), e dopo met la parola per tu non è jij ma jou: met jou, con te.
@@ -44,26 +64,44 @@ notes.it:
 5. Koffie?: una domanda di una parola sola, con la voce che sale, come Met melk? nella lezione 1. In olandese basta una parola per fare un'offerta.
 6. Ja, lekker. Een grote: lekker vuol dire buono, gustoso, ma qui è "volentieri". L'aggettivo grote prende il posto del nome: uno grande, cioè un caffè grande (in olandese si pensa a un kopje, una tazza). La -e finale dell'aggettivo la vedremo più avanti.
 
+notes.en:
+1. Hoe gaat het met jou?: gaan means "to go", and hoe gaat het? is "how are you?", word for word "how goes it?", close to English "how's it going?". Met means "with", as in met melk (lesson 1), and after met the word for "you" is not jij but jou: met jou, "with you".
+2. Niet zo goed: "not so good", the same words in the same order as English. The answer is often shortened to goed, "good" or "fine", as in lesson 1.
+3. Ik heb slecht geslapen: "I slept badly". The Dutch perfect (heb ... geslapen, "have slept") is the everyday past for a finished event, where English uses the simple past. Heb stands second in the sentence, and the past participle geslapen goes to the end.
+4. Wat jammer: wat is "what" and jammer is "a shame". Together they are one set phrase, "what a shame", said as one unit.
+5. Koffie?: one word, said with a rising voice, is already an offer, as in English: "Coffee?" It works like Met melk? in lesson 1.
+6. Ja, lekker. Een grote: lekker means "tasty" of food, but as an answer it means "lovely". Een grote is "a large one": the noun is left out, as in English, and the adjective takes an -e because the coffee, de koffie, is a de-word. English adjectives never change.
+
 ex1:
 - Hoe gaat het?
   it: Come va?
+  en: How are you?
 - Niet zo goed.
   it: Non tanto bene.
+  en: Not so good.
 - Ik heb slecht geslapen.
   it: Ho dormito male.
+  en: I slept badly.
 - Wat jammer!
   it: Che peccato!
+  en: What a shame!
 - Ja, lekker. Een grote.
   it: Sì, volentieri. Uno grande.
+  en: Yes, lovely. A large one.
 
 ex2:
 - [Hoe] gaat het?
   it: Come va?
+  en: How are you?
 - Ik heb [goed] geslapen.
   it: Ho dormito bene.
+  en: I slept well.
 - O, [wat] jammer.
   it: Oh, che peccato.
+  en: Oh, what a shame.
 - [Ja], lekker.
   it: Sì, volentieri.
+  en: Yes, lovely.
 - Niet [zo] slecht.
   it: Non tanto male.
+  en: Not so bad.

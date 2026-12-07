@@ -6,49 +6,71 @@ bases: it en
 kind: revision
 numeral: Zevende les
 numeral.pron.it: *ze‣*vëndë lès
+numeral.pron.en: *zay‣*vëndë lehss
 title: Herhaling
 title.it: Ripasso
+title.en: Revision
 
 dialogue:
 - Pardon, is de koffie hier lekker?
   it: Scusi, il caffè qui è buono?
   pron.it: par*don*, Is dë *ko*fi hi‣r *lè*kër?
+  en: Excuse me, is the coffee here lovely?
+  pron.en: par*dOn*, iss dë *kO*fee hee‣r *leh*kër?
   refs: 1 3 4 5
 - Heel lekker. Maar duur.
   it: Buonissimo. Ma caro.
   pron.it: he‣ *lè*kër. ma‣r dü‣r.
+  en: Very lovely. But expensive.
+  pron.en: hay‣ *leh*kër. ma‣r dü‣r.
   refs: 3 5
 - Duur? Hoe duur?
   it: Caro? Quanto caro?
   pron.it: dü‣r? hu dü‣r?
+  en: Expensive? How expensive?
+  pron.en: dü‣r? hoo dü‣r?
   refs: 3 5
 - Twee euro. Voor een kopje!
   it: Due euro. Per una tazzina!
   pron.it: twe‣ *ø‣*ro. vo‣r ën *kop*yë!
+  en: Two euros. For a cup!
+  pron.en: tway‣ *ø‣*roh. voh‣r ën *kOp*yë!
   refs: 1 6
 - O, dat is niet zo duur.
   it: Oh, non è tanto caro.
   pron.it: o‣, dat Is nit so‣ dü‣r.
+  en: Oh, that's not so expensive.
+  pron.en: oh‣, dat iss neet soh‣ dü‣r.
   refs: 3 5 6
 - Woont u hier?
   it: Lei abita qui?
   pron.it: wo‣nt ü hi‣r?
+  en: Do you live here?
+  pron.en: woh‣nt ü hee‣r?
   refs: 5
 - Nee, ik werk hier een jaar. Ik ben Italiaans.
   it: No, lavoro qui per un anno (lavoro qui un anno). Sono italiano.
   pron.it: ne‣, Ik wèrk hi‣r ën ya‣r. Ig bèn itali*a‣ns*.
+  en: No, I'm working here for a year. I'm Italian.
+  pron.en: nay‣, ik wehrk hee‣r ën ya‣r. ig behn eetalee*a‣ns*.
   refs: 2 5
 - Italiaans? Uit Rome?
   it: Italiano? Di Roma (da Roma)?
   pron.it: itali*a‣ns*? œit *ro‣*më?
+  en: Italian? From Rome?
+  pron.en: eetalee*a‣ns*? œït *roh‣*më?
   refs: 2 5
 - Nee, uit Milaan. En u? Bent u Nederlands?
   it: No, di Milano (da Milano). E lei? Lei è olandese?
   pron.it: ne‣, œit mi*la‣n*. èn ü? bènt ü *ne‣*dërlants?
+  en: No, from Milan. And you? Are you Dutch?
+  pron.en: nay‣, œït mee*la‣n*. ehn ü? behnt ü *nay‣*dërlants?
   refs: 1 2
 - Nee, ik ben Italiaans. Net als jij!
   it: No, sono italiano. Proprio come te! (qui si passa dal lei al tu)
   pron.it: ne‣, Ig bèn itali*a‣ns*. nèt als yèi!
+  en: No, I'm Italian. Just like you!
+  pron.en: nay‣, ig behn eetalee*a‣ns*. neht als yehï!
   refs: 2 5
 
 notes.it:
@@ -141,3 +163,94 @@ Plurali: in -en per minuut, che diventa minuten (4); in -s per le parole che fin
 Un'ultima cosa: il numero uno si scrive één, con gli accenti, e si dice e‣n; l'articolo een si dice ën. Lo riprenderemo nella lezione 8.
 
 Chiudiamo la settimana con le parole che hai già in mano: goedemorgen, alstublieft, dank u wel, graag gedaan. Ci vediamo nella lezione 8.
+
+notes.en:
+You have done six lessons, and you already have the words to order a coffee, ask a price and make small talk. You do not need to learn these tables by heart: doubts are normal, and Dutch is learned by listening and speaking, not only from books. Everything is in order here, to come back to when you need it.
+
+1. Long and short vowels (lessons 1, 3, 4, 5, 6)
+
+| Sound | Long (double letter, or one letter at the end of a syllable) | Short (syllable closed by a consonant) |
+|---|---|---|
+| a | graag (1, long a) | dank (1, short, dark a) |
+| e | heel (5) | melk (1), ver (2) |
+| o | groot (6), mooi (5), stroop (6) | koffie (1), kopje (1) |
+| u | duur (5) | (no example yet) |
+
+Rule: a vowel is long when it is written double (aa, ee, oo, uu), or when its syllable ends in the vowel, as the o of grote (lesson 3). A vowel followed by a double consonant (koffie) is short, and so is one whose syllable ends in a consonant (kopje). Length changes the word, as in English bit and beat.
+
+2. Vowels and diphthongs met so far (lessons 1 to 6)
+
+| Spelling | Sound | Example |
+|---|---|---|
+| oe | oo, as in food | goedemorgen (1) |
+| ij, ei | ehï, the e of bed gliding into a quick y | jij (2), vijf (4), Leiden (5), klein (6) |
+| ui | œï, a sound English does not have | uit (2) |
+| ie | ee, short; ee‣, long before r | hier (5): hee‣r |
+| ou, au | ow, as in now | jou (3) |
+| eu | ø‣, lips rounded as for oh, tongue as for ay | euro (6): *ø‣*roh |
+
+3. Consonants and stress (lessons 1 to 6)
+
+- g and ch: one sound made in the throat, χ: goedemorgen (1), graag (1), slecht (3). Never the g of go.
+- w: a soft sound, the lower lip lightly on the upper teeth: wat (3), woon (5). Not the w of we.
+- v: almost an f, often half an f: vijf (4), ver (2).
+- z: the z of zoo, not the s of see: zes (6).
+- sch: an s followed by χ, never sk or sh (no example yet).
+- -en at the end of a word is said ë, and the n is not said: minuten (4).
+- The stress usually falls on the first syllable: koffie (1), Leiden (5), Nederlands (2). Station (4) is stressed on its last syllable, unlike English: sta*shOn*.
+
+4. zijn, to be, in the present (lessons 2, 4, 6, 7)
+
+| Person | Form | Example |
+|---|---|---|
+| I | ben | Ik ben Eva (2) |
+| you, to a friend | bent | Ben jij Italiaans? (2: the -t drops in the question: ben jij) |
+| you, formal | bent | Bent u Nederlands? (7: the -t stays) |
+| he, she, it | is | Is het ver? (4) |
+| we, you (plural), they | zijn | Het zijn stroopwafels (6): the plural form |
+
+Remember: in the present the -t of the jij form drops when je or jij comes after the verb (ben jij, woon je), and stays with u (bent u, woont u).
+
+5. Subject pronouns, full and weak (lessons 1, 5, 7)
+
+| Person | Full form | Weak form | Example |
+|---|---|---|---|
+| I | ik | ik | Ik woon in Leiden (5) |
+| you, to a friend | jij | je | Woon je in Amsterdam? (5) |
+| you, formal | u | u | Dank u wel (1), Woont u hier? (7) |
+| he | hij | hij | (no example yet) |
+| she | zij | ze | (no example yet) |
+| we | wij | we | (no example yet) |
+| you, plural | jullie | jullie | (no example yet) |
+| they | zij | ze | (no example yet) |
+
+When je or jij comes after the verb, the verb loses its -t (woon je); with u it keeps it (woont u). English has one "you" where Dutch has jij or je, u and jullie.
+
+6. een, de, het, and the plurals (lessons 1, 4, 6)
+
+| Article | Use | Example |
+|---|---|---|
+| een | a, an (for every noun) | een kopje koffie (1) |
+| de | most nouns, and all plurals | de bank (4) |
+| het | the other nouns; learn each one with its article | het station (4) |
+
+English has one "the", Dutch has de and het. Plurals: in -en, as minuut becomes minuten (4); in -s for words ending in -je, as koekjes (6), and in -el, as stroopwafels (6). After a number, euro stays singular: zes euro (6), "six euros".
+
+7. The numbers 1 to 20 (lessons 1, 4, 6)
+
+| Number | Dutch | Number | Dutch |
+|---|---|---|---|
+| 1 | één | 11 | elf |
+| 2 | twee | 12 | twaalf |
+| 3 | drie | 13 | dertien |
+| 4 | vier | 14 | veertien |
+| 5 | vijf | 15 | vijftien |
+| 6 | zes | 16 | zestien |
+| 7 | zeven | 17 | zeventien |
+| 8 | acht | 18 | achttien |
+| 9 | negen | 19 | negentien |
+| 10 | tien | 20 | twintig |
+
+One last thing: the number one is written één, with the accents, and said ay‣n; the article een is said ën (lesson 1).
+
+The week closes with the words you already have: goedemorgen, alstublieft, dank u wel, graag gedaan.

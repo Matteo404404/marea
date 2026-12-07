@@ -5,45 +5,71 @@ bases: it en
 == 6 A1
 numeral: Zesde les
 numeral.pron.it: *zèz*dë lès
+numeral.pron.en: *zehz*dë lehss
 title: Twee stroopwafels
 title.it: Due stroopwafel
+title.en: Two stroopwafels
 
 voices: f m f m f m f m f m
 dialogue:
 - Goedemorgen! Twee stroopwafels, alstublieft.
   it: Buongiorno! Due stroopwafel, per favore.
   pron.it: χudë*mor*χë! twe‣ *stro‣p*wafëls, alstü*blift*.
+  en: Good morning! Two stroopwafels, please.
+  pron.en: χoodë*mOr*χë! tway‣ *stroh‣p*wafëls, alstü*bleeft*.
 - Ja, twee stroopwafels, mevrouw.
   it: Sì, due stroopwafel, signora.
   pron.it: ya‣, twe‣ *stro‣p*wafëls, më*vrau*.
+  en: Yes, two stroopwafels, madam.
+  pron.en: ya‣, tway‣ *stroh‣p*wafëls, më*vrow*.
 - Ja, dat is goed, dank u wel.
   it: Sì, va bene, grazie mille.
   pron.it: ya‣, dat Is χut, dank ü wèl.
+  en: Yes, that's fine, thank you very much.
+  pron.en: ya‣, dat iss χoot, dank ü wehl.
 - Groot of klein?
   it: Grandi o piccole?
   pron.it: χro‣t of klèin?
+  en: Large or small?
+  pron.en: χroh‣t Of klehïn?
 - Groot, alstublieft.
   it: Grandi, per favore.
   pron.it: χro‣t, alstü*blift*.
+  en: Large, please.
+  pron.en: χroh‣t, alstü*bleeft*.
 - Dat is zes euro.
   it: Sono sei euro.
   pron.it: dat I sès *ø‣*ro.
+  en: That's six euros.
+  pron.en: dat i sehss *ø‣*roh.
 - Zes euro? Voor twee koekjes?
   it: Sei euro? Per due biscotti?
   pron.it: zès *ø‣*ro? vo‣r twe‣ *kuk*yës?
+  en: Six euros? For two biscuits?
+  pron.en: zehss *ø‣*roh? voh‣r tway‣ *kook*yëss?
 - Ja, voor twee, mevrouw.
   it: Sì, per due, signora.
   pron.it: ya‣, vo‣r twe‣, më*vrau*.
+  en: Yes, for two, madam.
+  pron.en: ya‣, voh‣r tway‣, më*vrow*.
 - Dat is gek.
   it: Ma dai, è assurdo.
   pron.it: dat Is χèk.
+  en: That's mad.
+  pron.en: dat iss χehk.
 - Mevrouw, het zijn geen koekjes. Het zijn stroopwafels.
   it: Signora, non sono biscotti (sono nessun biscotto). Sono stroopwafel.
   pron.it: më*vrau*, ët sèin χe‣n *kuk*yës. ët sèin *stro‣p*wafëls.
+  en: Madam, they're not biscuits. They're stroopwafels.
+  pron.en: më*vrow*, ët sehïn χay‣n *kook*yëss. ët sehïn *stroh‣p*wafëls.
 
 sounds.it:
 1. La oo di stroop è lunga e chiusa, come in woon: stro‣p, con la bocca quasi tonda. Non è la o breve di koffie (lezione 1).
 2. Nei plurali stroopwafels e koekjes la e delle sillabe finali è debole, ë: si dice appena, come la -en di minuten (lezione 4), e la parola si chiude in fretta.
+
+sounds.en:
+1. The oo of stroop is long, as in woon (lesson 5): stroh‣p, with the lips almost round. It is not the short O of koffie (*kO*fee, lesson 1).
+2. In the plurals stroopwafels and koekjes the e of -fels and -jes is a weak ë, said barely, like the -en of minuten (lesson 4): *stroh‣p*wafëls, *kook*yëss. The word closes quickly.
 
 notes.it:
 1. Twee stroopwafels: le parole in -je fanno il plurale in -s, come koekjes. Il plurale in -en lo hai visto con minuten nella lezione 4. Stroopwafel è il nome di un dolce: la cialda allo sciroppo, che si mangia in tutti i Paesi Bassi.
@@ -53,32 +79,56 @@ notes.it:
 5. Mevrouw: il titolo di signora. Lo usi con una donna che non conosci, come nei negozi. Per un uomo si dice meneer.
 6. Het zijn geen koekjes: het zijn è "sono" al plurale, con het anche per le cose plurali. Geen sostituisce een: "non un biscotto" diventa geen koekje, e geen koekjes è "non biscotti". Lo vedremo nella lezione 17, con niet.
 
+notes.en:
+1. Twee stroopwafels: stroopwafel takes -s in the plural, and so do words ending in -je (koekjes). The plural in -en you saw with minuten (lesson 4). A stroopwafel is a syrup waffle, eaten all over the Netherlands.
+2. Groot of klein?: groot is "large" and klein is "small". Both are adjectives. Standing alone, after is or as an answer, they take no ending: Groot., with no -e.
+3. Dat is zes euro: the numbers from 6 to 20 are zes, zeven, acht, negen, tien, elf, twaalf, dertien, veertien, vijftien, zestien, zeventien, achttien, negentien, twintig. After a number Dutch keeps euro in the singular, zes euro, where English adds an s: "six euros".
+4. Voor twee koekjes?: koekje is "biscuit", and the English word cookie comes from it. Voor is "for". Dutch uses the ending -je all the time, as English -let does in piglet, also where nothing is small: koekjes are ordinary biscuits.
+5. Mevrouw: "madam", said to a woman you do not know, as in a shop.
+6. Het zijn geen koekjes: het zijn is "they are", and Dutch uses het for things in the plural too. Geen means "no" or "not any": geen koekjes is "no biscuits", and het zijn geen koekjes is "they are not biscuits".
+
 ex1:
 - Twee stroopwafels, alstublieft.
   it: Due stroopwafel, per favore.
+  en: Two stroopwafels, please.
 - Groot of klein?
   it: Grandi o piccole?
+  en: Large or small?
 - Dat is zes euro.
   it: Sono sei euro.
+  en: That's six euros.
 - Voor twee koekjes?
   it: Per due biscotti?
+  en: For two biscuits?
 - Mevrouw!
   it: Signora!
+  en: Madam!
 
 ex2:
 - [Twee] koekjes, alstublieft.
   it: Due biscotti, per favore.
+  en: Two biscuits, please.
 - [Groot] of klein?
   it: Grandi o piccole?
+  en: Large or small?
 - Dat is [zes] euro.
   it: Sono sei euro.
+  en: That's six euros.
 - Het zijn [zes] koekjes.
   it: Sono sei biscotti.
+  en: They're six biscuits.
 - Het zijn [stroopwafels].
   it: Sono stroopwafel.
+  en: They're stroopwafels.
 
 culture.it:
 La stroopwafel viene da Gouda, una città della provincia di Zuid-Holland. Sono due cialde sottili unite da uno strato di sciroppo, e si mangiano così, oppure si appoggiano sopra una tazza di caffè: il calore del caffè le ammorbidisce e lo sciroppo si scioglie un poco. Si trovano nei mercati e nelle stazioni, e il caffè e la stroopwafel si mangiano spesso insieme.
 
+culture.en:
+The stroopwafel comes from Gouda, a town in the province of South Holland. It is two thin wafers joined by a layer of syrup, and you eat it as it is, or set it on top of a cup of coffee: the heat of the coffee softens it and the syrup melts a little. You find them at markets and at stations, and coffee and a stroopwafel are often eaten together.
+
 aside.it:
 Domani c'è la lezione di ripasso: niente di nuovo, solo tutto messo in ordine. Prenditi il tempo che serve.
+
+aside.en:
+The next lesson is the revision: nothing new, just everything in order. Take the time you need.

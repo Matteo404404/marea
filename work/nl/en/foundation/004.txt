@@ -5,33 +5,51 @@ bases: it en
 == 4 A1
 numeral: Vierde les
 numeral.pron.it: *vi‣r*dë lès
+numeral.pron.en: *vee‣r*dë lehss
 title: Waar is het station?
 title.it: Dov'è la stazione?
+title.en: Where is the station?
 
 voices: m f m f m f
 dialogue:
 - Pardon, ik zoek het station in Utrecht.
   it: Scusi, cerco la stazione di Utrecht.
   pron.it: par*don*, Ik suk ët sta*scion* In *œ*trèχt.
+  en: Excuse me, I'm looking for the station in Utrecht.
+  pron.en: par*dOn*, ik sook ët sta*shOn* in *œ*trehχt.
 - Het station? Daar, links. Naast de bank.
   it: La stazione? Lì, a sinistra. Accanto alla banca.
   pron.it: ët sta*scion*? da‣r, lInks. na‣s dë bank.
+  en: The station? There, on the left. Next to the bank.
+  pron.en: ët sta*shOn*? da‣r, links. na‣s dë bank.
 - Is het ver? Volgens mij wel.
   it: È lontano? Secondo me sì.
   pron.it: Is ët fèr? *vol*χëns mèi wèl.
+  en: Is it far? I think so.
+  pron.en: iss ët fehr? *vOl*χëns mehï wehl.
 - Nee, vijf minuten, zo ver is het niet.
   it: No, cinque minuti, non è così lontano (no, cinque minuti, non è tanto lontano).
   pron.it: ne‣, vèif *mi*nütë, zo‣ vèr Is ët nit.
+  en: No, five minutes, it's not that far.
+  pron.en: nay‣, vehïf *mee*nütë, zoh‣ vehr iss ët neet.
 - Ah, goed. Dank u wel voor de hulp!
   it: Ah, bene. Grazie mille per l'aiuto!
   pron.it: ah, χut. dank ü wèl vo‣r dë hœlp!
+  en: Ah, good. Thank you very much for the help!
+  pron.en: ah, χoot. dank ü wehl voh‣r dë hœlp!
 - Graag gedaan.
   it: Di niente (volentieri fatto).
   pron.it: χra‣ χë*da‣n*.
+  en: You're welcome (gladly done).
+  pron.en: χra‣ χë*da‣n*.
 
 sounds.it:
 1. La ij di vijf è il dittongo di jij (lezione 2): èi, come in "vèif". La v di vijf e di ver è quasi una f, un po' sorda: non la dire come la v dolce di "vino".
 2. Alla fine di minuten la n non si sente: la -en finale si dice ë, una vocale debole. La parola si ferma sulla e debole, senza una n.
+
+sounds.en:
+1. The ij of vijf is the diphthong of jij (lesson 2): vehïf, the e of bed gliding into a quick y. The v of vijf and ver is almost an f, often half an f: do not say it as the v of very.
+2. At the end of minuten the n is not said: the final -en is said ë, a weak vowel, and the word stops on that weak ë without an n.
 
 notes.it:
 1. Pardon, ik zoek: pardon serve per attirare l'attenzione, come il nostro "scusi". Ik zoek è "cerco": zoeken è il verbo, e zoek è la forma che si usa con ik. Il presente si spiega nella lezione 5.
@@ -42,29 +60,51 @@ notes.it:
 6. Vijf minuten: minuten è il plurale di minuut con la fine -en, e anche qui la n non si dice. Lo riprenderemo nella lezione 6, con gli altri plurali.
 7. Dank u wel, graag gedaan: u è il lei di cortesia, e dank u wel è il nostro "grazie mille", come nella lezione 1. Graag gedaan è la risposta dopo il grazie, il nostro "prego" (di niente): non si dice alstublieft, che è per offrire qualcosa.
 
+notes.en:
+1. Pardon, ik zoek: pardon means "excuse me" and is said to get someone's attention. Ik zoek is "I'm looking for" or "I look for": the verb is zoeken, and zoek is the form used with ik.
+2. Het station: Dutch has two words for "the": het for station and de for bank. English has one, so learn each noun with its article: het station, de bank.
+3. Daar, links: daar is "there", links is "on the left", and rechts is "on the right". It is a short answer with no verb, and English gives directions the same way: "There, on the left."
+4. Naast de bank: naast is "next to", and bank is "bank", the place that holds money. The word de bank also means a bench in a park and a sofa at home.
+5. Is het ver?: as in English "Is it far?", a yes or no question puts the verb first: is comes before het. Ver means "far".
+6. Vijf minuten: minuten is the plural of minuut, "minute", with the ending -en. The n is not said (see the sounds).
+7. Dank u wel, graag gedaan: u is the polite "you", and dank u wel is "thank you very much", as in lesson 1. Graag gedaan is the answer to thanks, "you're welcome", literally "gladly done". It is not alstublieft, which is for offering something.
+
 ex1:
 - Pardon!
   it: Scusi!
+  en: Excuse me!
 - Daar, links.
   it: Lì, a sinistra.
+  en: There, on the left.
 - Naast de bank.
   it: Accanto alla banca.
+  en: Next to the bank.
 - Is het ver?
   it: È lontano?
+  en: Is it far?
 - Graag gedaan.
   it: Di niente.
+  en: You're welcome.
 
 ex2:
 - De bank is [daar], links.
   it: La banca è lì, a sinistra.
+  en: The bank is there, on the left.
 - Ik [zoek] het station.
   it: Cerco la stazione.
+  en: I'm looking for the station.
 - Het station is [naast] de bank.
   it: La stazione è accanto alla banca.
+  en: The station is next to the bank.
 - Is de bank [ver]?
   it: È lontana la banca?
+  en: Is the bank far?
 - [Graag] gedaan.
   it: Di niente.
+  en: Gladly done.
 
 culture.it:
 Nei Paesi Bassi le biciclette hanno una corsia tutta loro, il fietspad, spesso di asfalto rosso e separata da quella delle auto. Il fietspad non è un marciapiede: è la pista dei ciclisti, e a piedi non ci si cammina. Per chiedere la strada basta dire pardon, e la risposta è spesso una sola parola con il dito puntato: daar, là.
+
+culture.en:
+In the Netherlands bicycles have a lane of their own, the fietspad, often of red asphalt and separate from the car lanes. A fietspad is not a pavement (American: sidewalk): it is the cyclists' track, and you do not walk on it. To ask the way it is enough to say pardon, and the answer is often a single word with a pointing finger: daar, "there".
