@@ -5,8 +5,10 @@ bases: it en
 == 60 B1
 numeral: Zestigste les
 numeral.pron.it: *zè*stëχstë lès
+numeral.pron.en: *zeh*stëχstë lehss
 title: Niet lachen!
 title.it: Non ridere!
+title.en: Don't smile!
 
 voices: f m f m f m f m f m f m f m f m
 
@@ -14,46 +16,73 @@ dialogue:
 - Probeer stil te zitten, en kijk recht naar mij.
   it: Cerchi di stare fermo, e guardi dritto verso di me (provi a sedere fermo, e guardi dritto a me).
   pron.it: pro*bIr* stIl … rèχt …
+  en: Try to sit still, and look straight at me.
+  pron.en: proh*bir* stil … rehχt …
 - Goed, ik probeer het, ik hoop dat het goed wordt. Ik vind het wel spannend, eerlijk gezegd.
   it: Va bene, ci provo, spero che vada bene. A dire la verità mi agita un po'.
   pron.it: … *spa*nënt …
+  en: Good, I'm trying, I hope it comes out well. I do find it nerve-racking, to be honest.
+  pron.en: … *spa*nënt …
 - Vergeet niet te ademen, dat is ook belangrijk.
   it: Non dimentichi di respirare, è importante anche questo.
   pron.it: … *a‣*dëmë …
+  en: Don't forget to breathe, that's important too.
+  pron.en: … *a‣*dëmë …
 - Ik adem, en dat doe ik al de hele tijd.
   it: Respiro, e lo faccio da tutto il tempo (e questo faccio già tutto il tempo).
   pron.it: … *a‣*dëm …
+  en: I'm breathing, and I've been doing that the whole time.
+  pron.en: … *a‣*dëm …
 - Dat is goed, u doet het heel goed, en het is bijna klaar.
   it: Bene, lo sta facendo benissimo, e siamo quasi alla fine.
+  en: That's good, you're doing very well, and it's nearly done.
 - Het is wel moeilijk, zo stil blijven zitten. Mijn benen worden al stijf.
   it: È difficile, restare seduto così fermo (è bene difficile, così fermo rimanere seduto). Mi si stanno già irrigidendo le gambe.
   pron.it: … *blèi*vë … *be‣*në *wor*dë … stèif
+  en: It is hard, staying seated so still. My legs are already getting stiff.
+  pron.en: … *blehï*vë … *bay‣*në *wOr*dë … stehïf
 - En u hoeft niet te lachen, ook niet even.
   it: E non c'è bisogno che sorrida, nemmeno per un attimo (e lei non ha bisogno di ridere, neanche un attimo).
   pron.it: … huft … *la*χë …
+  en: And you don't have to smile, not even for a moment.
+  pron.en: … hooft … *la*χë …
 - Mag ik niet lachen, ook niet heel even?
   it: Non posso sorridere, nemmeno per un attimo?
+  en: Am I not allowed to smile, not even for just a moment?
 - Het mag niet. Neutraal kijken, volgens de regels.
   it: Non si può. Guardi in modo neutro, secondo le regole (non può. neutro guardare, secondo le regole).
   pron.it: … nø*tra‣l* … *vol*χëns … *re‣*χëls
+  en: It's not allowed. Look neutral, according to the rules.
+  pron.en: … nø*tra‣l* … *vOl*χëns … *ray‣*χëls
 - Mag ik dan wel met mijn ogen knipperen?
   it: Posso almeno sbattere le palpebre? (posso con gli occhi sbattere?)
   pron.it: … *o‣*χë *knI*përë
+  en: Then am I allowed to blink?
+  pron.en: … *oh‣*χë *kni*përë
 - Ja, knipperen mag. Alleen niet lachen.
   it: Sì, sbattere le palpebre si può. Solo non ridere.
+  en: Yes, blinking is allowed. Just don't smile.
 - Zo?
   it: Così?
+  en: Like this?
 - Perfect. Klaar. Het is een goede foto, u ziet er ontspannen uit.
   it: Perfetto. Fatto. È una bella foto, lei sembra ben rilassato.
   pron.it: pèr*fèkt* … *fo‣*to … ont*spa*në …
+  en: Perfect. Done. It's a good photo, you look relaxed.
+  pron.en: pehr*fehkt* … *foh‣*toh … Ont*spa*në …
 - Mag ik nu weer lachen, nu de foto klaar is?
   it: Posso di nuovo sorridere, ora che la foto è pronta (posso ora di nuovo ridere, ora la foto pronta)?
+  en: Am I allowed to smile again now that the photo is done?
 - Ja, u mag nu weer lachen, met uw eigen gezicht.
   it: Sì, ora può sorridere di nuovo, con il suo stesso viso.
   pron.it: … χë*zIχt*
+  en: Yes, you're allowed to smile again now, with your own face.
+  pron.en: … χë*ziχt*
 - Hoe kan ik lachen, met deze foto?
   it: Come faccio a sorridere con questa foto?
   pron.it: … *fo‣*to
+  en: How can I smile with this photo?
+  pron.en: … *foh‣*toh
 
 notes.it:
 1. Probeer stil te zitten: proberen vuol dire "provare"; te va subito prima del verbo, come in Wat is er te zien? (lezione 52), e stilzitten è "stare fermi".
@@ -65,29 +94,52 @@ notes.it:
 7. Perfect. Klaar.: klaar, "pronto, fatto", è la parola che il fotografo dice quando ha finito.
 8. Mag ik nu weer lachen?: weer vuol dire "di nuovo" (lezione 29); la stessa parola è anche il tempo che fa, mooi weer (lezione 44).
 
+notes.en:
+1. Probeer stil te zitten: proberen, "to try", is followed by te and the infinitive, with te straight before the verb: stil te zitten, "to sit still". English says "to" too: try to sit still.
+2. Vergeet niet te ademen: vergeten with te and an infinitive means "to forget to"; with niet it is "don't forget to", and the infinitive ademen goes last, after te.
+3. En u hoeft niet te lachen: hoeven, "to need", with niet is "don't have to": u hoeft niet te lachen is "you don't have to smile". Do not mix it with Het mag niet, "it's not allowed", which is a ban. Lachen, "to laugh", is "to smile" in this lesson.
+4. Mag ik niet lachen?: mogen, "to be allowed", takes the infinitive with no te: mag ik lachen. English "allowed to smile" has "to", where "may I smile?" has none.
+5. Het mag niet. Neutraal kijken: niet mogen is the ban, "it's not allowed"; neutraal, "neutral", is new. Neutraal kijken is an infinitive used as an order, the way the rules are written; English would use the imperative: "Look neutral".
+6. Zo?: zo, "like this", on its own is a question asking if it is right.
+7. Perfect. Klaar.: klaar, "done", is the word the photographer says when the photo is taken.
+8. Mag ik nu weer lachen?: weer is "again" (lesson 29); het weer, spelled the same, is "the weather" (lesson 44).
+
 ex1:
 - Probeer niet te lachen.
   it: Cerca di non ridere.
+  en: Try not to smile.
 - Je hoeft niet te gaan.
   it: Non c'è bisogno che tu vada.
+  en: You don't have to go.
 - Mag ik hier niet zitten?
   it: Non posso sedermi qui?
+  en: Am I not allowed to sit here?
 - Dat mag hier niet.
   it: Qui non si può.
+  en: That's not allowed here.
 - Vergeet niet te eten.
   it: Non dimenticare di mangiare.
+  en: Don't forget to eat.
 
 ex2:
 - Probeer stil te [blijven].
   it: Cerca di restare fermo.
+  en: Try to stay still.
 - Vergeet niet te [gaan].
   it: Non dimenticare di andare.
+  en: Don't forget to go.
 - Je [hoeft] niet te wachten.
   it: Non c'è bisogno che tu aspetti.
+  en: You don't have to wait.
 - Mag ik hier [zitten]?
   it: Posso sedermi qui?
+  en: Am I allowed to sit here?
 - Het eten is [klaar].
   it: Il cibo è pronto.
+  en: The food is done.
 
 culture.it:
 Nella foto del passaporto e della carta d'identità olandese non si sorride: le regole chiedono un'espressione neutra, la bocca chiusa e lo sguardo dritto nell'obiettivo, ed è per questo che il fotografo del dialogo vieta di ridere. La foto, la pasfoto, si fa da un fotografo o in una cabina e non deve avere più di sei mesi. Il passaporto si chiede di persona al comune, la gemeente, dove si lasciano anche le impronte digitali, e per un adulto vale dieci anni.
+
+culture.en:
+In the Netherlands passport and ID photos show no smile: the rules ask for a neutral expression, mouth closed and eyes straight into the lens, which is why the photographer in the dialogue forbids a smile. The photo, the pasfoto, is taken by a photographer or in a booth, and must be no more than six months old. You apply for the passport in person at the gemeente, the municipality, where your fingerprints are also taken, and for an adult it is valid for ten years.

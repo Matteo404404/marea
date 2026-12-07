@@ -5,52 +5,78 @@ bases: it en
 == 62 B1
 numeral: Tweeënzestigste les
 numeral.pron.it: tweën*zè*stëχstë lès
+numeral.pron.en: twayën*zeh*stëχstë lehss
 title: Ik ben aan het werken
 title.it: Sto lavorando
+title.en: I'm working
 
 voices: f m f m f m f m f m f m f m f m
 
 dialogue:
 - Wat ben je aan het doen?
   it: Che cosa stai facendo?
+  en: What are you doing?
 - Ik ben aan het werken, het is hier erg rustig.
   it: Sto lavorando (sono al lavorare), qui è molto tranquillo.
+  en: I'm working, it's very quiet here.
 - Op de bank, zeker?
   it: Sul divano, scommetto?
+  en: On the sofa, surely?
 - Ik zit te werken. Op de bank, met een kop koffie erbij.
   it: Sto lavorando seduto (siedo a lavorare). Sul divano, con un caffè accanto (con una tazza di caffè accanto).
   pron.it: … kop …
+  en: I'm sitting working. On the sofa, with a cup of coffee as well.
+  pron.en: … kOp …
 - En je zus?
   it: E tua sorella?
+  en: And your sister?
 - Die ligt te slapen. Zij is aan het uitrusten, want ze was gisteravond erg moe. Ze heeft waarschijnlijk een zware week gehad.
   it: Lei dorme distesa (quella giace a dormire). Sta riposando, perché ieri sera era molto stanca. Probabilmente ha avuto una settimana pesante.
   pron.it: … *œi*trœstë … wars*χèin*lëk …
+  en: She's lying down, sleeping. She's resting, because she was very tired last night. She's probably had a hard week.
+  pron.en: … *œï*trœstë … wars*χehïn*lëk …
 - En je vader?
   it: E tuo padre?
   pron.it: … *va‣*dër
+  en: And your father?
+  pron.en: … *va‣*dër
 - Die zit in de tuin te lezen. Het is lekker weer, dus daar blijft hij graag.
   it: Lui è seduto in giardino a leggere (quello siede in giardino a leggere). È bel tempo, quindi lì ci sta volentieri.
+  en: He's sitting in the garden, reading. The weather is lovely, so he's happy to stay there.
 - En je moeder?
   it: E tua madre?
+  en: And your mother?
 - Die staat in de keuken te koken, het eten ziet er geweldig uit. Het ruikt ook al heerlijk.
   it: Lei è in cucina a cucinare (quella sta in piedi in cucina a cucinare), e il cibo ha un aspetto fantastico. Ha già un profumo buonissimo.
+  en: She's standing in the kitchen, cooking, the food looks amazing. It also already smells delicious.
 - Wie is er dan aan het afwassen?
   it: Allora chi è che lava i piatti?
   pron.it: … *af*wassë
+  en: Then who's washing up?
+  pron.en: … *af*wassë
 - Niemand. Daarom bel ik je, want ik wil niet alleen afwassen. Dat is niet eerlijk, ik kan wel hulp gebruiken.
   it: Nessuno. Perciò ti chiamo, perché non voglio lavare i piatti da solo. Non è giusto, potrei proprio usare una mano (potrei davvero usare aiuto).
   pron.it: … χë*brœi*kë
+  en: Nobody. That's why I'm calling you, because I don't want to wash up on my own. That's not fair, I could really use some help.
+  pron.en: … χë*brœï*kë
 - Ik ben ook aan het werken, en ik heb mijn hoofd vol.
   it: Anch'io sto lavorando, e ho la testa piena (ho la mia testa piena).
   pron.it: … fol
+  en: I'm working too, and I've got a lot on my mind (I have my head full).
+  pron.en: … fOl
 - Hoe lang moet je nog werken?
   it: Quanto ti manca ancora da lavorare?
+  en: How much longer do you have to work?
 - Nog ongeveer een uur, dan ben ik klaar.
   it: Ancora circa un'ora, poi ho finito.
   pron.it: … onχë*ve‣r* …
+  en: About another hour, then I'm done.
+  pron.en: … Onχë*vay‣r* …
 - Dan kom je toch even langs?
   it: Allora vieni un attimo?
   pron.it: … langs
+  en: Then you're coming round for a bit, aren't you?
+  pron.en: … langs
 
 notes.it:
 1. Wat ben je aan het doen?: aan het con l'infinito è "stare facendo", per un'azione in corso, come aan het koken (lezione 43); la forma semplice Ik werk resta la più usata.
@@ -62,26 +88,46 @@ notes.it:
 7. Niemand. Daarom bel ik je: daarom, "perciò", apre la frase, e il verbo bel viene subito dopo, al secondo posto.
 8. Dan kom je toch even langs?: langskomen, "passare (da qualcuno)", è un verbo che si spezza, e langs va in fondo; even, "un attimo" (lezione 57), e toch, qui "dai" (lezione 9), rendono l'invito difficile da rifiutare; la battuta: in casa tutti "lavorano" in qualche posizione, e chi ha telefonato vuole solo che l'amico venga a lavare i piatti.
 
+notes.en:
+1. Ik ben aan het werken: aan het with the infinitive stresses the action, "I'm (busy) working"; the plain present, Ik werk, covers the same ground and is the more usual form.
+2. Op de bank, zeker?: zeker, "surely", closes the question with teasing: the speaker already knows the answer. De bank is "the sofa" here, and also "the bank" (lesson 4). Ik zit te werken: zitten te with an infinitive means "to be sitting doing something", as in "I'm sitting here working". Liggen te and staan te work the same way (notes 3 and 5).
+3. Die ligt te slapen. Zij is aan het uitrusten: liggen te with an infinitive is "lying down, doing something": die ligt te slapen, "she's lying down, sleeping". Uitrusten, "to rest", is used with aan het to show it is going on now.
+4. En je zus? Die ligt: die points back to je zus, a de-word, and English says "she". Zij, "she", is the subject form.
+5. Die staat in de keuken te koken: staan te with an infinitive is "standing, doing something". De keuken, "the kitchen", is the word of lesson 15 (in de keuken).
+6. Wie is er dan aan het afwassen? Niemand.: afwassen, "to wash up", is new here, and dan is "then", as in "Then who's washing up?". Niemand, "nobody", is the word of lesson 12 (steelt niemand).
+7. Niemand. Daarom bel ik je: after daarom, "that's why", which opens the clause, the verb bel comes second and ik follows it: Daarom bel ik je. English keeps the subject first: "That's why I'm calling you."
+8. Dan kom je toch even langs?: langskomen, "to drop by", splits, and langs goes to the end of the clause. Toch asks for agreement, like the English "aren't you?"; even, "for a bit", is as in Dan gaan we even kijken (lesson 57).
+
 ex1:
 - Ik ben aan het koken.
   it: Sto cucinando.
+  en: I'm cooking.
 - Hij is aan het slapen.
   it: Lui sta dormendo.
+  en: He's sleeping.
 - Zij zit te werken.
   it: Lei sta lavorando seduta.
+  en: She's sitting and working.
 - Mijn moeder staat te koken.
   it: Mia madre sta in piedi a cucinare.
+  en: My mother is standing and cooking.
 - Wie is er aan het slapen?
   it: Chi sta dormendo?
+  en: Who's sleeping?
 
 ex2:
 - Ik ben aan het [lezen].
   it: Sto leggendo.
+  en: I'm reading.
 - Ik [zit] op de bank te werken.
   it: Sto lavorando sul divano.
+  en: I'm sitting on the sofa working.
 - Mijn zus ligt te [slapen].
   it: Mia sorella dorme distesa.
+  en: My sister's lying down, sleeping.
 - Mijn vader staat in de keuken te [koken].
   it: Mio padre sta in cucina a cucinare.
+  en: My father is standing in the kitchen cooking.
 - Ik ben moe, [daarom] ga ik slapen.
   it: Sono stanco, perciò vado a dormire.
+  en: I'm tired, that's why I'm going to sleep.

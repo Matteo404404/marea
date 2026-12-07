@@ -6,48 +6,63 @@ bases: it en
 kind: revision
 numeral: Drieënzestigste les
 numeral.pron.it: driën*zè*stëχstë lès
+numeral.pron.en: dreeën*zeh*stëχstë lehss
 title: Herhaling
 title.it: Ripasso
+title.en: Revision
 
 dialogue:
 - Goedemorgen! Ben je aan het schilderen?
   it: Buongiorno! Stai dipingendo?
+  en: Good morning! Are you painting?
   refs: 1 26 62
 - Nee, ik zit op mijn ladder te wachten.
   it: No, sto aspettando la mia scala (siedo ad aspettare la mia scala).
+  en: No, I'm sitting on my ladder, waiting.
   refs: 13 26 62
 - Waar is die dan?
   it: E dov'è?
+  en: Then where is it?
   refs: 4 10 13
 - Ik had hem aan de buurman gegeven.
   it: L'avevo data al vicino (lui avevo al vicino dato).
+  en: I had given it to the neighbour.
   refs: 8 19 53 57
 - Wanneer?
   it: Quando?
+  en: When?
   refs: 33
 - In de winter.
   it: In inverno (nell'inverno).
+  en: In the winter.
   refs: 38
 - En nu heb je hem nodig?
   it: E adesso ti serve?
+  en: And now you need it?
   refs: 8 12 53
 - Ja, om de keuken te schilderen.
   it: Sì, per dipingere la cucina (per la cucina a dipingere).
+  en: Yes, to paint the kitchen.
   refs: 26 61
 - Waarom bel je hem niet?
   it: Perché non lo chiami?
+  en: Why don't you call him?
   refs: 9 36
 - Dat heb ik al gedaan. Hij was niet thuis.
   it: L'ho già fatto. Non era a casa.
+  en: I've already done that. He wasn't at home.
   refs: 25 31 38
 - Een ladder? Die staat bij mij.
   it: Una scala? Ce l'ho io (sta da me).
+  en: A ladder? It's at my place.
   refs: 15 26 48
 - Bij jou?
   it: Da te?
+  en: At yours?
   refs: 3 9
 - Ja. De buurman had hem aan mij gegeven. Om te schilderen.
   it: Sì. Il vicino me l'aveva data. Per dipingere.
+  en: Yes. The neighbour had given it to me. To paint.
   refs: 19 26 57 61
 
 notes.it:
@@ -125,3 +140,77 @@ Nella frase secondaria il verbo finito va alla fine; nella frase principale rest
 Niet hoeven te e moet niet non si confondono: il primo dice che non serve, il secondo che è vietato.
 
 Hai chiuso la settimana: le tabelle restano qui per quando hai un dubbio, e il resto lo ritrovi parlando.
+
+notes.en:
+You have done sixty-two lessons, and this week brought the past before the past, the position of the verb, and the verbs with te. You do not need to learn the tables by heart: you need them when you have a doubt, and doubt is normal. Say the sentences aloud, even alone: that is how the language sticks.
+
+1. The past perfect, one past before another (lessons 31, 32, 38, 43, 57, 58)
+
+| Tense | Form | Example | Lesson |
+|---|---|---|---|
+| perfect | hebben or zijn plus the participle | Ik heb gekookt; ik ben gegaan | 31, 32 |
+| simple past | was, had, viel, kwam (irregular forms) | Toen had ik lang haar; ik was aan het koken | 38, 43 |
+| past perfect | had or was plus the participle | Gisteravond had ik hem aan de brug vastgezet; u had hem aan deze brug vastgezet? | 57, 58 |
+
+The perfect is the everyday past for a finished event, where English uses the simple past: ik heb gekookt is "I cooked", and ik ben gegaan, "I went", takes zijn for a change of place. The past perfect says that one event had already happened when another happened: it is made like the perfect, with had or was in place of heb or ben, as in English "had locked".
+
+2. Waar, daar, er with a preposition; met becomes mee (lessons 47, 52, 57, 59)
+
+| Form | Example | Lesson |
+|---|---|---|
+| waar + preposition | Waar praat je dan over met je collega's? | 59 |
+| daar + preposition | Daar denk ik nooit aan | 59 |
+| er + preposition | Iets erbij? | 47 |
+| er + naartoe | Ik ga er morgen naartoe | 52 |
+| met becomes mee | Ga je mee? | 52 |
+| waarmee | Waarmee kan ik u helpen? | 57 |
+
+With a thing, not a person, the preposition joins waar, daar or er. In a sentence with daar the preposition stays last: Daar denk ik nooit aan, where English puts "about" before "that". Met becomes mee when its object is left out: Ga je mee?, "Are you coming along?"
+
+3. Te + infinitive; hoeven; om ... te (lessons 52, 60, 61)
+
+| Construction | Example | Lesson |
+|---|---|---|
+| te + infinitive, after proberen | Probeer stil te zitten | 60 |
+| te + infinitive, after vergeten | Vergeet niet te ademen | 60 |
+| niet hoeven te | En u hoeft niet te lachen | 60 |
+| om ... te, the purpose | Om geld te verdienen | 61 |
+| om ... te kunnen | Om naar mijn werk te kunnen gaan | 61 |
+| te zien, "to be seen" | Wat is er te zien? | 52 |
+
+Te stands straight before the infinitive, like English "to", but the Dutch infinitive goes to the end of the clause: try to sit still, to earn money, what is there to see?
+
+4. Aan het + infinitive; zitten, liggen, staan te (lessons 43, 62)
+
+| Form | Example | Lesson |
+|---|---|---|
+| aan het + infinitive, an action in progress | Ik was aan het koken; ik ben aan het werken | 43, 62 |
+| zitten te + infinitive | Ik zit te werken | 62 |
+| liggen te + infinitive | Die ligt te slapen | 62 |
+| staan te + infinitive | Die staat in de keuken te koken | 62 |
+
+Aan het stresses the action as it happens, "I was (busy) cooking". With zitten, liggen and staan the sentence also says how someone is positioned while doing it: "she's lying down, sleeping". The plain present, ik werk, still covers most of these: "I work" and "I'm working".
+
+5. The verb at the end so far (lessons 41, 44, 51, 53, 55)
+
+| Type of clause | Example | Lesson |
+|---|---|---|
+| clause with omdat | Omdat ik niets heb om aan te trekken | 41 |
+| clause with als | Als het mooi weer is, gaan we naar het strand | 44 |
+| relative clause with die | De trein die naar Groningen gaat | 51 |
+| clause with wat after iets | Is er iets wat je niet lust? | 55 |
+| infinitive after zal | Ik zal het doen | 53 |
+
+In a subordinate clause the finite verb goes last: omdat ik niets heb ... is "because I have nothing ...", where English keeps "have" next to "I". In a main clause the finite verb stays second and an infinitive goes last: Ik zal het doen.
+
+6. Moeten, niet hoeven, niet mogen (lessons 60, 61)
+
+| Dutch | English | Example | Lesson |
+|---|---|---|---|
+| moeten | have to, must | Waarom moet je geld verdienen? | 61 |
+| niet hoeven te | don't have to | En u hoeft niet te lachen | 60 |
+| niet mogen | not allowed to | Het mag niet | 60 |
+
+Niet hoeven te says that something is not needed; niet mogen says that it is forbidden. Do not mix them.
+
+The week is done: you will find the rest by speaking, and these tables stay for when you have a doubt.

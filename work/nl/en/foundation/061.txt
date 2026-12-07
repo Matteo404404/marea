@@ -5,50 +5,74 @@ bases: it en
 == 61 B1
 numeral: Eenenzestigste les
 numeral.pron.it: enën*zè*stëχstë lès
+numeral.pron.en: aynën*zeh*stëχstë lehss
 title: Om geld te verdienen
 title.it: Per guadagnare soldi
+title.en: To earn money
 
 voices: f m f m f m f m f m f m f m f m
 
 dialogue:
 - Ik ga naar mijn werk, tot vanavond.
   it: Vado al lavoro, ci vediamo stasera (fino a stasera).
+  en: I'm going to work, see you tonight.
 - Wanneer ben je thuis?
   it: Quando torni a casa?
+  en: When are you home?
 - Om een uur of zes, misschien iets later.
   it: Verso le sei, forse un po' più tardi.
   pron.it: … *la‣*tër
+  en: Around six o'clock, maybe a bit later.
+  pron.en: … *la‣*tër
 - Waarom ga je naar je werk?
   it: Perché vai al lavoro?
+  en: Why do you go to work?
 - Om geld te verdienen, en dan kan ik dingen kopen. Ik wil graag een nieuwe fiets.
   it: Per guadagnare soldi (per denaro a guadagnare), e poi posso comprare delle cose. Vorrei proprio una bici nuova.
   pron.it: … vër*di*në … *ko‣*pë …
+  en: To earn money, and then I can buy things. I'd like a new bike.
+  pron.en: … vër*dee*në … *koh‣*pë …
 - Waarom moet je geld verdienen?
   it: Perché devi guadagnare soldi?
+  en: Why do you have to earn money?
 - Om eten te kopen, voor ons allemaal.
   it: Per comprare da mangiare, per tutti noi.
   pron.it: … ons alë*ma‣l*
+  en: To buy food, for all of us.
+  pron.en: … Ons alë*ma‣l*
 - Waarom moet je eten kopen?
   it: Perché devi comprare da mangiare?
+  en: Why do you have to buy food?
 - Om sterk te blijven, zoals het hoort. Ik loop elke ochtend een rondje, dat helpt echt.
   it: Per restare forte, come si deve (come ci si aspetta). Cammino un giro ogni mattina, e aiuta davvero.
   pron.it: … *ron*cë … hèlpt …
+  en: To stay strong, as it should be. I go for a little walk every morning, that really helps.
+  pron.en: … *rOn*chë … hehlpt …
 - Waarom moet je sterk blijven?
   it: Perché devi restare forte?
+  en: Why do you have to stay strong?
 - Om naar mijn werk te kunnen gaan, met de fiets, alle dagen. Dat is gezond, en het is sneller dan lopen.
   it: Per poter andare al lavoro, in bici, ogni giorno. È sano, ed è più veloce che camminare.
   pron.it: … χë*zont* … *snè*lër …
+  en: To be able to go to work, by bike, every day. That's healthy, and it's quicker than walking.
+  pron.en: … χë*zOnt* … *sneh*lër …
 - Vind je het leuk, dat werk?
   it: Ti piace quel lavoro (trovi tu divertente quel lavoro)?
+  en: Do you find that work nice?
 - Soms wel, maar ik heb niet de kans om iets anders te doen. Dat is toch wel jammer.
   it: A volte sì, ma non ho la possibilità di fare altro. Questo è davvero un peccato.
+  en: Sometimes, yes, but I don't have the chance to do something else. That's a pity, though.
 - Waarom ga je naar je werk?
   it: Perché vai al lavoro?
+  en: Why do you go to work?
 - Om geld te verdienen! Eet je ontbijt op, want we gaan zo weg, en je vrienden wachten.
   it: Per guadagnare soldi! Mangia la colazione (mangia su la tua colazione), perché tra poco usciamo, e i tuoi amici aspettano.
   pron.it: … ont*bèit* …
+  en: To earn money! Eat up your breakfast, because we're leaving in a minute, and your friends are waiting.
+  pron.en: … Ont*behït* …
 - Waarom?
   it: Perché?
+  en: Why?
 
 notes.it:
 1. Om geld te verdienen: om + te + infinito indica lo scopo, come "per guadagnare"; te va subito prima del verbo, e con un verbo separabile sta tra la particella e il verbo, come in om aan te trekken (lezione 41). Geld verdienen è "guadagnare soldi", ma verdienen vuol dire anche "meritare": dat heb je verdiend, "te lo sei meritato". Il nome è de verdienste, "il guadagno", e anche "il merito".
@@ -58,29 +82,50 @@ notes.it:
 5. Waarom ga je naar je werk? Om geld te verdienen!: la battuta sta nel cerchio: il genitore torna al primo motivo, e il bambino ricomincia la domanda.
 6. Eet je ontbijt op: opeten, "mangiare tutto, finire di mangiare", è un verbo che si spezza: op va in fondo alla frase, come aanhouden (lezione 54). Op- dice spesso che si finisce qualcosa: opdrinken, "bere tutto", opmaken, "finire, consumare": de melk is op, "il latte è finito". Het ontbijt è la colazione, e ontbijten il verbo, "fare colazione".
 
+notes.en:
+1. Om geld te verdienen: om with te and the infinitive gives the purpose, "to earn money", and English uses the same "to". Te goes straight before the verb. Verdienen, "to earn", can also mean "to deserve", as English "earn" does in "he earned it".
+2. Om eten te kopen: here eten means "food": it is the noun het eten, from the verb eten, "to eat". Learn this meaning with the noun.
+3. Om sterk te blijven: blijven with an adjective means "to stay": sterk blijven, "to stay strong", as in Waarom moet je sterk blijven?
+4. Om naar mijn werk te kunnen gaan: after om, the modal kunnen takes te, as in English "to be able to", and gaan goes last.
+5. Waarom ga je naar je werk? Om geld te verdienen!: the joke is a circle: the answers come back to the first question, "Why do you go to work?", and the child starts again with "Why?".
+6. Eet je ontbijt op: opeten, "to eat up", splits: op goes to the end of the main clause, after ontbijt. English can say "eat up your breakfast" or "eat your breakfast up".
+
 ex1:
 - Ik werk om geld te verdienen.
   it: Lavoro per guadagnare soldi.
+  en: I work to earn money.
 - Ik koop brood om te eten.
   it: Compro il pane per mangiare.
+  en: I buy bread to eat.
 - Je moet sterk zijn.
   it: Devi essere forte.
+  en: You have to be strong.
 - Ik ga naar huis om te eten.
   it: Vado a casa per mangiare.
+  en: I'm going home to eat.
 - Ik eet mijn brood op.
   it: Mangio tutto il pane.
+  en: I eat up my bread.
 
 ex2:
 - Zij gaat met de fiets naar haar [werk].
   it: Va al lavoro in bici.
+  en: She goes to her work by bike.
 - Ik wil [geld] verdienen om een fiets te kopen.
   it: Voglio guadagnare soldi per comprare una bici.
+  en: I want to earn money to buy a bike.
 - Ik ga naar de markt om brood te [kopen].
   it: Vado al mercato per comprare il pane.
+  en: I'm going to the market to buy bread.
 - Hij eet veel om sterk te [blijven].
   it: Mangia molto per restare forte.
+  en: He eats a lot to stay strong.
 - Mijn [ontbijt] is heel lekker.
   it: La mia colazione è buonissima.
+  en: My breakfast is really lovely.
 
 culture.it:
 A colazione molti olandesi mangiano un boterham, una fetta di pane con il burro, coperta di hagelslag, i granelli di cioccolato, oppure con una fetta di kaas. L'hagelslag non è solo per i bambini: lo mangiano anche gli adulti, e al supermercato ne trovi un intero scaffale, al latte, fondente o alla frutta. Anche a pranzo si mangia spesso pane, magari portato da casa, e il pasto caldo della giornata è la cena, verso le sei.
+
+culture.en:
+For breakfast many Dutch people eat a boterham, a slice of bread with butter, covered with hagelslag, chocolate sprinkles, or with a slice of cheese. Hagelslag is not only for children: adults eat it too, and the supermarket has a whole shelf of it, in milk chocolate, plain chocolate or fruit. At lunch people often eat bread too, sometimes brought from home, and the hot meal of the day is the evening meal, around six.

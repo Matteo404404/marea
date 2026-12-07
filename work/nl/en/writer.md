@@ -390,3 +390,11 @@ Notes
 - Never put the Dutch order backwards: in "zul je mij ook missen" mij stands before the final missen; never write "zijn takes zijn", "it never stands for een", or "English says 'that' for all relatives" (who, which, or no pronoun).
 - Two Dutch words never share one English word inside a lesson's exercises: zetten (put on) is not maken (make); lusten is "like", so graag takes "happy to" or "would like", never a second "like".
 - A sound figure quoted for a long word comes from --say; if --say splits a syllable oddly (sollicitatie), quote the stressed syllable with its -tie from the word's own figure (*ta‣*tsee) and say so; an unstressed aa is a, not a short "a of cat".
+
+## Rules added after week 9
+
+- A preposition at the end is not "as in English" when the pronoun comes first: "Daar denk ik nooit aan" is "about that" split in two, English keeps "about that" together; "Waar denk je aan?" is the case that matches.
+- Translate only what the Dutch has: "Er loopt een man" has no "past", "op een vrije dag ... rustig zijn" is "calm", not "take it easy", "ook al" keeps its "also", "met een kop koffie erbij" adds no "me", and "wel" is "I do believe", never "I'm sure".
+- One English phrase per Dutch verb across dialogue, notes and exercises: afwassen is "wash up" everywhere (never "do the washing up"), zitten te is "sitting working" (no added "here"); "A crane came" for kwam, never "arrived".
+- A fixed phrase for a sound or a place is checked: quote vastgezet from `--say` and name the right letter (the g of gezet, not a ch); gemeente is the municipality, the town hall is the gemeentehuis; a drop-in "te zien" row is "to be seen".
+- A grammar note may not say English "puts to" or "does the same" unless it holds for the exact example ("allowed to smile" has to, "may I smile?" none); revision paragraphs avoid "densest" or other opinions the Dutch does not support.

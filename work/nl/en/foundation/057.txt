@@ -5,61 +5,95 @@ bases: it en
 == 57 B1
 numeral: Zevenenvijftigste les
 numeral.pron.it: zevënën*vèif*tëχstë lès
+numeral.pron.en: zayvënën*vehïf*tëχstë lehss
 title: De fiets in de gracht (1)
 title.it: La bici nel canale (1)
+title.en: The bike in the canal (1)
 
 voices: f m f m f m f m f m f m f m f m f
 
 dialogue:
 - Goedemorgen. Waarmee kan ik u helpen?
   it: Buongiorno. Come posso aiutarla?
+  en: Good morning. How can I help you?
 - Mijn fiets is gestolen. Ik ben meteen naar het politiebureau gelopen, want de politie moet het weten.
   it: Mi hanno rubato la bici (la mia bici è rubata). Sono andato subito al commissariato a piedi, perché la polizia deve saperlo.
   pron.it: … po*lit*sibüro χë*lo‣*pë … po*lit*si … *we‣*të
+  en: My bike has been stolen. I walked straight to the police station, because the police have to know.
+  pron.en: … poh*leet*seebüroh χë*loh‣*pë … poh*leet*see … *way‣*të
 - Wanneer?
   it: Quando?
+  en: When?
 - Gisteravond had ik hem aan de brug bij mijn huis vastgezet, zoals ik altijd doe.
   it: Ieri sera l'avevo legata al ponte vicino a casa mia, come faccio sempre (come io faccio sempre).
   pron.it: … brœχ … *fast*χëzèt …
+  en: Last night I had locked it to the bridge near my house, the way I always do.
+  pron.en: … brœχ … *fast*χëzeht …
 - En toen?
   it: E poi?
+  en: And at that point?
 - Vanochtend was hij weg, en ik kon hem nergens vinden. Ik heb ook in de buurt gezocht, maar helemaal niets gevonden.
   it: Stamattina era sparita (era via), e non riuscivo a trovarla da nessuna parte. Ho cercato anche nei dintorni, ma non ho trovato proprio niente.
   pron.it: va*noχ*tënt …
+  en: This morning it was gone, and I couldn't find it anywhere. I also looked round the neighbourhood, but found nothing at all.
+  pron.en: va*nOχ*tënt …
 - Hoe ziet uw fiets eruit?
   it: Che aspetto ha la sua bici?
   pron.it: … è*rœit*
+  en: What does your bike look like?
+  pron.en: … eh*rœït*
 - Een zwarte fiets, met een mand voor en een oude bel.
   it: Una bici nera, con una cesta davanti e un vecchio campanello.
   pron.it: … mant …
+  en: A black bike, with a basket at the front and an old bell.
+  pron.en: … mant …
 - Waar precies had u hem vastgezet?
   it: Dove, esattamente, l'aveva legata?
+  en: Where exactly had you locked it?
 - Bij de brug, aan de gracht, waar ik hem altijd vastzet.
   it: Vicino al ponte, sul canale, dove la lego sempre.
   pron.it: … χraχt … *fast*zèt
+  en: By the bridge, on the canal, where I always lock it.
+  pron.en: … χraχt … *fast*zeht
 - Goed. Dan gaan we even kijken, misschien is hij er nog.
   it: Va bene. Andiamo a vedere, forse è ancora lì (forse lui c'è ancora).
   pron.it: … *kèi*kë …
+  en: Good. Then we're going to have a quick look, maybe it's still there.
+  pron.en: … *kehï*kë …
 - Daar staat een kraan! Wat doet die daar?
   it: Lì c'è una gru (lì sta una gru)! Che cosa ci fa lì?
   pron.it: … kra‣n …
+  en: There's a crane! What's it doing there?
+  pron.en: … kra‣n …
 - De kraan vist fietsen uit de gracht, dat is zijn werk.
   it: La gru tira fuori biciclette dal canale (la gru pesca biciclette dal canale), è il suo lavoro.
   pron.it: … vIst …
+  en: The crane fishes bikes out of the canal, that's its job.
+  pron.en: … vist …
 - Die ziet eruit als mijn fiets!
   it: Sembra la mia bici!
   pron.it: ër*œit*
+  en: That looks like my bike!
+  pron.en: eh*rœït*
 - Weet u dat zeker?
   it: Lei è sicuro?
+  en: Are you sure about that?
 - Zeker! Met mijn slot er nog aan. Dat slot heb ik zelf gekocht.
   it: Certo! Con il lucchetto ancora attaccato. Quel lucchetto l'ho comprato io (l'ho comprato io stesso).
   pron.it: … slot … χë*koχt*
+  en: Sure! With my lock still on it. I bought that lock myself.
+  pron.en: … slOt … χë*kOχt*
 - Wordt vervolgd.
   it: Continua.
   pron.it: wort fër*volχt*
+  en: To be continued.
+  pron.en: wOrt fër*vOlχt*
 
 sounds.it:
 1. La g di gracht e la ch di vastgezet sono il suono di gola χ, non la g di gatto: gracht si dice χraχt, come goed si dice χut (lezione 3).
+
+sounds.en:
+1. The g and ch of gracht, and the g of gezet in vastgezet, are the throat sound χ, not the g of go: gracht is said χraχt, vastgezet *fast*χëzeht, as goed is said χoot (lesson 1).
 
 notes.it:
 1. Mijn fiets is gestolen: gestolen è il participio di stelen, rubare (steelt, lezione 12); lo stesso verbo, al passato, lo rivedremo spesso. Ik ben meteen naar het politiebureau gelopen: lopen, camminare, con una meta come naar het politiebureau fa il perfetto con zijn, come ik ben gegaan (lezione 32); la regola completa è nella lezione 76.
@@ -72,29 +106,53 @@ notes.it:
 8. Weet u dat zeker?: zeker, "sicuro", l'hai visto nella lezione 53; weten è "sapere", e dat riprende ciò che l'altro ha appena detto.
 9. Wordt vervolgd: wordt con il participio è il passivo; è la scritta alla fine di una puntata, "continua". Lo vedremo nella lezione 64.
 
+notes.en:
+1. Mijn fiets is gestolen: gestolen is the participle of stelen, "to steal" (steelt, lesson 12), a cousin of English "steal". Ik ben meteen naar het politiebureau gelopen: lopen, "to walk", takes zijn when it goes to a place, as gegaan does (lesson 32); English just says the simple past, "I walked".
+2. Wanneer?: wanneer is "when" in a question, as in Wanneer beginnen we dan? (lesson 26).
+3. Gisteravond had ik hem aan de brug bij mijn huis vastgezet: had ... vastgezet is the past perfect, one past before another, as in English "had locked". Hem, "it", is the object form for a de-word such as de fiets. Vastzetten, "to lock", comes from vast, "fixed", as vasthouden, "to hold" (lesson 26): waar ik hem altijd vastzet.
+4. En toen? Vanochtend was hij weg: toen is "at that point" in a story, not dan, "then". Here weg means "gone", where de weg in lesson 29 is "the road".
+5. Waar precies had u hem vastgezet?: after the question word waar, had comes second and the subject u follows it, as in English "Where had you locked it?" Precies, "exactly", is as in precies ertussenin (lesson 37): "exactly in between".
+6. Dan gaan we even kijken. Daar staat een kraan!: even, "quickly", makes the sentence lighter: we gaan even kijken is "we're going to have a quick look". Staan, "to stand", is used for something upright or placed: Staat die in de koelkast? (lesson 48). Kraan is the crane here, and also a tap (American faucet) in the kitchen.
+7. De kraan vist fietsen uit de gracht. Die ziet eruit als mijn fiets!: vissen, "to fish" (de vis, "the fish"), is a joke here: the crane fishes bikes out. Eruitzien, "to look like", comes apart in a main clause: ziet eruit, with als mijn fiets, "like my bike", after it. Die, "that one", is the bike just pulled out.
+8. Weet u dat zeker?: zeker, "sure", is the word of lesson 8 (Ja, zeker.); weten, "to know", and dat, "that", pick up what the other person has just said.
+9. Wordt vervolgd: worden, "to become", with a participle makes the passive: wordt vervolgd is "to be continued", the line at the end of an episode.
+
 ex1:
 - Zijn fiets is gisteravond gestolen.
   it: La sua bici è stata rubata ieri sera.
+  en: His bike was stolen last night.
 - Zij is naar huis gelopen.
   it: È tornata a casa a piedi.
+  en: She walked home.
 - Gisteravond had hij de fiets aan de brug vastgezet.
   it: Ieri sera aveva legato la bici al ponte.
+  en: Last night he had locked the bike to the bridge.
 - De kraan vist een fiets uit het water.
   it: La gru tira fuori una bici dall'acqua.
+  en: The crane fishes a bike out of the water.
 - Is dat uw fiets, mevrouw?
   it: È la sua bici, signora?
+  en: Is that your bike, madam?
 
 ex2:
 - Mijn [slot] is gestolen.
   it: Mi hanno rubato il lucchetto.
+  en: My lock has been stolen.
 - Ik ben meteen naar [huis] gelopen.
   it: Sono andato subito a casa a piedi.
+  en: I walked straight home.
 - Gisteravond had zij haar fiets aan de [brug] vastgezet.
   it: Ieri sera aveva legato la sua bici al ponte.
+  en: Last night she had locked her bike to the bridge.
 - Die ziet eruit als mijn [slot]!
   it: Sembra il mio lucchetto!
+  en: That looks like my lock!
 - [Wordt] vervolgd.
   it: Continua.
+  en: To be continued.
 
 culture.it:
 Ad Amsterdam ogni anno dai canali vengono ripescate migliaia di biciclette: le tira su una barca con una gru e una pinza, proprio come nel dialogo. Spesso sono bici rubate e poi buttate in acqua, altre ci finiscono per uno scherzo. Quasi ogni bici olandese ha un lucchetto ad anello fissato sulla ruota posteriore, il ringslot, e molti aggiungono una catena per legarla a un palo o a un ponte. Chi non trova più la bici dove l'aveva lasciata deve cercarla anche nel deposito del comune, il fietsdepot, dove finiscono quelle parcheggiate in un posto vietato.
+
+culture.en:
+In Amsterdam thousands of bikes are fished out of the canals every year: a boat with a crane and a grab lifts them out, just as in the dialogue. Often they are bikes that were stolen and then thrown into the water; others end up there as a prank. Almost every Dutch bike has a ring lock, the ringslot, fixed to the back wheel, and many people add a chain to tie the bike to a post or a bridge. Anyone who cannot find their bike where they left it must also search the city's bike depot, the fietsdepot, where bikes parked in a forbidden place end up.

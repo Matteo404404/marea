@@ -5,59 +5,92 @@ bases: it en
 == 59 B1
 numeral: Negenenvijftigste les
 numeral.pron.it: neχënën*vèif*tëχstë lès
+numeral.pron.en: nayχënën*vehïf*tëχstë lehss
 title: Waar denk je aan?
 title.it: A cosa pensi?
+title.en: What are you thinking about?
 
 voices: m f m f m f m f m f m f m f m f
 
 dialogue:
 - Waar denk je aan?
   it: A cosa pensi? (dove pensi a?)
+  en: What are you thinking about?
 - Aan niets. Ik kijk gewoon naar buiten. Er loopt een man met een hond, en een meisje fietst voorbij.
   it: A niente. Guardo solo fuori dalla finestra (guardo semplicemente verso fuori). Passa un uomo con un cane, e una ragazza va in bici lì davanti.
   pron.it: … lo‣pt … *mèi*scë fitst for*bèi*
+  en: Nothing. I'm just looking outside. A man is walking with a dog, and a girl cycles past.
+  pron.en: … loh‣pt … *mehï*shë feetst fohr*behï*
 - Je denkt aan je werk, dat geloof ik wel.
   it: Pensi al tuo lavoro, credo proprio di sì.
   pron.it: … dènkt …
+  en: You're thinking about your work, I do believe.
+  pron.en: … dehnkt …
 - Daar denk ik nooit aan, zeker niet op een vrije dag. Op zo'n dag wil ik gewoon rustig zijn.
   it: Al lavoro non ci penso mai (là penso io mai a), tanto meno nel giorno libero. In un giorno così voglio solo stare tranquilla.
   pron.it: … *vrèi*ë …
+  en: I never think about that, certainly not on a day off. On a day like that I just want to be calm.
+  pron.en: … *vrehï*ë …
 - Wat dan wel?
   it: E allora a cosa?
+  en: What, then?
 - Dat wil ik je niet vertellen.
   it: Non voglio dirtelo.
   pron.it: … fër*tè*lë
+  en: I don't want to tell you that.
+  pron.en: … fër*teh*lë
 - Waar praat je dan over met je collega's?
   it: Di che cosa parli allora con i colleghi?
   pron.it: … ko*le‣*χa‣s
+  en: Then what do you talk about with your colleagues?
+  pron.en: … kO*lay‣*χass
 - Over het weer. Daar praten we altijd over, met iedereen.
   it: Del tempo. Di quello parliamo sempre, con tutti.
   pron.it: … *pra‣*të …
+  en: About the weather. We always talk about that, with everyone.
+  pron.en: … *pra‣*të …
 - Dat is toch saai, zo'n gesprek over het weer?
   it: Non è noioso, una chiacchierata così sul tempo (una tale conversazione sul tempo)?
   pron.it: … sa‣i zo‣n …
+  en: Isn't that boring, a conversation like that about the weather?
+  pron.en: … sa‣ï zoh‣n …
 - Nee, het regent altijd, alsof het nooit stopt.
   it: No, piove sempre, come se non smettesse mai.
   pron.it: … *al*sof … stopt
+  en: No, it's always raining, as if it never stops.
+  pron.en: … *al*sOf … stOpt
 - En waar heb je nu zin in, na al dat werk?
   it: E di che cosa hai voglia adesso (dove hai ora voglia in), dopo tutto quel lavoro?
+  en: And what are you in the mood for now, after all that work?
 - In pannenkoeken, met veel suiker.
   it: Di crêpe olandesi, con tanto zucchero.
   pron.it: … *pa*nënkukë …
+  en: Pancakes, with lots of sugar.
+  pron.en: … *pa*nënkookë …
 - Lekker! Eet je ze met spek, of zoet?
   it: Buono! Le mangi con la pancetta, o dolci?
   pron.it: … spèk …
+  en: Lovely! Do you eat them with bacon, or sweet?
+  pron.en: … spehk …
 - Zoet, altijd. Ik eet ze nooit met spek.
   it: Dolci, sempre. Non le mangio mai con la pancetta.
   pron.it: … *pa*nënkukë … *sœi*kër
+  en: Sweet, always. I never eat them with bacon.
+  pron.en: … spehk
 - Dus daar dacht je aan, helemaal al die tijd?
   it: Quindi a quelle pensavi, per tutto questo tempo?
   pron.it: dœs … daχt …
+  en: So you were thinking about that the whole time?
+  pron.en: dœss … daχt …
 - Ja. Daar denk ik altijd aan.
   it: Sì. A quelle penso sempre.
+  en: Yes. I always think about that.
 
 sounds.it:
 1. Daar, quando apre la frase, porta tutta la forza della frase, con la sua aa lunga: da‣r denk ik nooit aan.
+
+sounds.en:
+1. Daar, when it opens the sentence, is the word the voice leans on, with a long aa: da‣r dehnk ik noh‣ït a‣n.
 
 notes.it:
 1. Waar denk je aan?: waar, "che cosa", si unisce alla preposizione aan, "a", e diventa waaraan; lo stesso vale per waarmee (lezione 19), "con che cosa".
@@ -69,29 +102,52 @@ notes.it:
 7. En waar heb je nu zin in?: zin hebben in vuol dire "avere voglia di"; zin da solo può voler dire anche "frase", ma qui è il desiderio.
 8. Dus daar dacht je aan. Ja. Daar denk ik altijd aan.: dacht è l'imperfetto di denken; la battuta finale ribalta "niets": il pensiero era lì fin dall'inizio.
 
+notes.en:
+1. Waar denk je aan?: aan, "about", goes to the end of the question, as in English "What are you thinking about?".
+2. Aan niets: niets, "nothing", is the word of lesson 10 (Hier is op zondag niets open). Denken aan keeps aan with the verb, as English "think about" does; the answer is simply "Nothing."
+3. Daar denk ik nooit aan: daar, "that", stands for something already named (je werk) and comes first; aan stays with the verb at the end, so "about that" is split in two.
+4. Waar praat je dan over met je collega's?: praten over is "to talk about", and collega, "colleague", is new. Over stands after praat je dan, but it can also go last: waar praat je met je collega's over?
+5. Over het weer. Daar praten we altijd over.: daar, "that", and over, "about", belong together, and over goes last again; het weer, "the weather", is the classic topic of small talk.
+6. Dat is toch saai?: saai, "boring"; toch asks for agreement, like the English "Isn't that boring?".
+7. En waar heb je nu zin in?: zin hebben in, "to be in the mood for", is one phrase, and here it is waar heb je nu zin in?, "what are you in the mood for now?".
+8. Dus daar dacht je aan. Ja. Daar denk ik altijd aan.: dacht is the simple past of denken, "to think", as English "thought" is. The last lines turn round the first answer, "Aan niets": the thought was there from the start.
+
 ex1:
 - Daar praat ik nooit over.
   it: Di quello non parlo mai.
+  en: I never talk about that.
 - Waar praten jullie over?
   it: Di che cosa parlate?
+  en: What are you talking about?
 - Ik heb zin in koffie.
   it: Ho voglia di caffè.
+  en: I'm in the mood for coffee.
 - Ik denk aan mijn werk.
   it: Penso al mio lavoro.
+  en: I'm thinking about my work.
 - Daar praat hij altijd over.
   it: Di quello parla sempre lui.
+  en: He always talks about that.
 
 ex2:
 - Waar praat je [over]?
   it: Di cosa parli?
+  en: What are you talking about?
 - Daar praat ik [nooit] over.
   it: Di quello non parlo mai.
+  en: I never talk about that.
 - Ik heb [zin] in pannenkoeken.
   it: Ho voglia di crêpe olandesi.
+  en: I'm in the mood for pancakes.
 - Dat gesprek is [saai].
   it: Quella conversazione è noiosa.
+  en: That conversation is boring.
 - Zij denkt altijd [aan] pannenkoeken.
   it: Lei pensa sempre alle crêpe olandesi.
+  en: She always thinks about pancakes.
 
 culture.it:
 Nei Paesi Bassi la pannenkoek è un pasto a sé e non un dolce: si mangia a pranzo o a cena, salata con spek (pancetta affumicata) o kaas (formaggio), oppure dolce con stroop, uno sciroppo denso e scuro.
+
+culture.en:
+In the Netherlands the pannenkoek is a meal in itself, not a dessert: it is eaten at lunch or dinner, savoury with spek (smoked bacon) or kaas (cheese), or sweet with stroop, a thick dark syrup.

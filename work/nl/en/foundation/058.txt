@@ -5,8 +5,10 @@ bases: it en
 == 58 B1
 numeral: Achtenvijftigste les
 numeral.pron.it: aχtën*vèif*tëχstë lès
+numeral.pron.en: aχtën*vehïf*tëχstë lehss
 title: De fiets in de gracht (2)
 title.it: La bici nel canale (2)
+title.en: The bike in the canal (2)
 
 voices: f m f m f m f m f m f m f m
 
@@ -14,40 +16,63 @@ dialogue:
 - Dit is uw fiets, meneer. We hebben hem uit de gracht gehaald.
   it: Questa è la sua bici, signore. L'abbiamo tirata fuori dal canale (l'abbiamo dal canale presa).
   pron.it: … χë*ha‣lt*
+  en: This is your bike, sir. We pulled it out of the canal.
+  pron.en: … χë*ha‣lt*
 - Ja, dat is mijn fiets. Dank u wel, ik ben er erg blij mee. Ik kon het bijna niet geloven.
   it: Sì, è la mia bici. Grazie mille, ne sono molto contento. Non ci credevo quasi.
   pron.it: … χë*lo‣*vë
+  en: Yes, that's my bike. Thank you very much, I'm very happy with it. I could hardly believe it.
+  pron.en: … χë*loh‣*vë
 - U had hem aan deze brug vastgezet, toch?
   it: L'aveva legata a questo ponte, vero?
+  en: You had locked it to this bridge, hadn't you?
 - Ja, ik had hem daar stevig vastgezet met een dik slot.
   it: Sì, l'avevo legata saldamente con un lucchetto grosso (con un lucchetto spesso).
   pron.it: … *ste‣*vëχ …
+  en: Yes, I had locked it there securely with a thick lock.
+  pron.en: … *stay‣*vëχ …
 - Meneer, dit is een ophaalbrug.
   it: Signore, questo è un ponte levatoio.
   pron.it: … *op*ha‣lbrœχ
+  en: Sir, this is a drawbridge.
+  pron.en: … *Op*halbrœχ
 - Een wat?
   it: Un che cosa?
+  en: A what?
 - Een brug die omhoog gaat, zodat de boten erdoor kunnen.
   it: Un ponte che si alza, così che le barche possano passare.
   pron.it: … om*ho‣χ* … *bo‣*të èr*do‣r* …
+  en: A bridge that goes up, so the boats can get through.
+  pron.en: … Om*hoh‣χ* … *boh‣*të ehr*doh‣r* …
 - Ah, zo'n brug. Dat wist ik niet.
   it: Ah, un ponte così. Non lo sapevo.
   pron.it: … zo‣n … wIst …
+  en: Ah, that kind of bridge. I didn't know that.
+  pron.en: … zoh‣n … wist …
 - Die gaat open als er een boot komt, en dan wacht u even.
   it: Si apre quando arriva una barca (quello va aperto quando una barca viene), e allora si aspetta un po'.
   pron.it: … bo‣t … waχt …
+  en: It opens when a boat comes, and then you wait a moment.
+  pron.en: … boh‣t … waχt …
 - En gisteravond, wat is er gebeurd?
   it: E ieri sera, che cosa è successo?
   pron.it: … χë*bø‣rt*
+  en: And last night, what happened?
+  pron.en: … χë*bø‣rt*
 - Gisteravond kwam er een boot, en de brug ging open. Het was al laat, en op dat moment liep er niemand op de brug. Alleen de wind was nog te horen.
   it: Ieri sera è arrivata una barca, e il ponte si è alzato. Era tardi, e in quel momento non c'era nessuno sul ponte (camminava nessuno sul ponte). Si sentiva solo il vento.
+  en: Last night a boat came, and the bridge opened. It was already late, and at that moment nobody was walking on the bridge. Only the wind could still be heard.
 - En toen?
   it: E poi?
+  en: And at that point?
 - Uw fiets viel in het water, en niemand heeft het gezien.
   it: La sua bici è caduta in acqua, e nessuno l'ha vista.
+  en: Your bike fell into the water, and nobody saw it.
 - Gelukkig: het slot is nog heel.
   it: Per fortuna il lucchetto è ancora intatto (è ancora intero).
   pron.it: χë*lœ*këχ …
+  en: Luckily, the lock is still intact.
+  pron.en: χë*lœ*këχ …
 
 notes.it:
 1. Dit is uw fiets, meneer: uw è il possessivo di u, "Sua" (lezione 19); l'agente dà del lei all'uomo, e l'uomo risponde con dat is mijn fiets.
@@ -59,29 +84,52 @@ notes.it:
 7. En toen? Uw fiets viel in het water: vallen, "cadere", all'imperfetto fa viel, come zag e sliep (lezione 43); water è "acqua" (lezione 48).
 8. Gelukkig: het slot is nog heel: gelukkig, "per fortuna", è una parola nuova, e vuol dire anche "felice" (een gelukkig leven), da het geluk, "fortuna, felicità"; heel qui vuol dire "intatto", non "molto" come in heel mooi (lezione 5).
 
+notes.en:
+1. Dit is uw fiets, meneer: uw, "your", is the possessive of u, the polite "you": the officer speaks to the man with u, and he answers with dat is mijn fiets.
+2. U had hem aan deze brug vastgezet?: the past perfect, had and the participle, as in English "had locked" (lesson 57): one past before another. Toch at the end of a question asks for agreement, as the English tag "hadn't you?" does.
+3. Meneer, dit is een ophaalbrug: ophaalbrug, "drawbridge", comes from ophalen, "to haul up", and brug, "bridge" (lesson 57): a bridge that lifts to let the boats through.
+4. Een wat?: the man does not know the word ophaalbrug and asks with wat, "what"; the answer comes straight after, in the next line.
+5. Die gaat open als er een boot komt: opengaan, "to open", splits in a main clause: gaat ... open, with open at the end. In the als-clause the verb goes last: als er een boot komt. Die is the bridge, the de-word of the line before, so it is the bridge that opens, not the boat.
+6. Gisteravond kwam er een boot, en de brug ging open: kwam is the simple past of komen, "to come", and ging of gaan, "to go"; ging open means "opened". The story of that evening is told in the simple past, as in English: "a boat came".
+7. En toen? Uw fiets viel in het water: viel is the simple past of vallen, "to fall", a cousin of English "fell".
+8. Gelukkig: het slot is nog heel: gelukkig, "luckily", is new and comes from geluk, "luck". Heel here means "intact", not "very".
+
 ex1:
 - Ik had de fiets aan de brug vastgezet.
   it: Avevo legato la bici al ponte.
+  en: I had locked the bike to the bridge.
 - De brug gaat open, en dan wacht ik even.
   it: Il ponte si alza, e allora aspetto un po'.
+  en: The bridge opens, and then I wait a moment.
 - Vanochtend kwam er een kraan.
   it: Stamattina è arrivata una gru.
+  en: This morning a crane came.
 - Mijn slot is nog heel.
   it: Il mio lucchetto è ancora intatto.
+  en: My lock is still intact.
 - En toen viel de fiets in het water.
   it: E poi la bici è caduta in acqua.
+  en: And at that point the bike fell into the water.
 
 ex2:
 - Zij [had] haar fiets vastgezet.
   it: Aveva legato la sua bici.
+  en: She had locked her bike.
 - Die brug is een [ophaalbrug].
   it: Quel ponte è un ponte levatoio.
+  en: That bridge is a drawbridge.
 - De brug ging [open], want er kwam een boot.
   it: Il ponte si è alzato, perché arrivava una barca.
+  en: The bridge opened, because a boat came.
 - Gisteravond was er een [boot] bij de brug.
   it: Ieri sera c'era una barca vicino al ponte.
+  en: Last night there was a boat by the bridge.
 - Gelukkig is de fiets nog [heel].
   it: Per fortuna la bici è ancora intatta.
+  en: Luckily the bike is still intact.
 
 culture.it:
 Nei Paesi Bassi molti ponti si alzano per far passare le barche, e in molti casi a manovrarli è un brugwachter, il guardiano del ponte, che lavora in una cabina accanto alla carreggiata.
+
+culture.en:
+In the Netherlands many bridges lift up to let boats through, and in many cases a brugwachter, the bridge keeper, works them from a cabin beside the road.
