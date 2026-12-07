@@ -444,3 +444,10 @@ Notes
 - A revision list keeps every row of the Italian list that holds for English (afsluiten), and drops only the Italian-only ones (prima, duur).
 - Never claim two spellings "share a sound" (yacht is not yaχt in English) or that a landmark is a cathedral without checking (the Dom is a tower; its church is no longer the cathedral).
 - A false-friend or table note for a dialogue word English also has (folder: leaflet, the computer kind is a map) is added where the word first stands.
+
+## Rules added after week 15
+
+- als and ook als keep one word through a lesson ("if" in Als je ... mist, Ook als Nederlanders ..., the exercises); never "when" in one line and "if" in another.
+- A Dutch present with a future sense is the English future in the dialogue, the exercises and the aside alike (morgen neem je les 52 is "tomorrow you'll take"); a present with nu is "you're reading", not "you read".
+- nog before a number is "more" or "another" (nog negenenveertig dagen is "forty-nine more days"), never "still"; British English says "last but one" or "penultimate", never "second-to-last".
+- A split-phrase note says exactly where the particle or preposition stands: in "als je er ... tijd voor maakt" voor stays before the final verb, it is not at the end of the clause.

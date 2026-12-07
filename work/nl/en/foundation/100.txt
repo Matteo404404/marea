@@ -5,53 +5,83 @@ bases: it en
 == 100 B2
 numeral: Honderdste les
 numeral.pron.it: *hon*dërtstë lès
+numeral.pron.en: *hOn*dërtstë lehss
 title: Tot ziens
 title.it: Arrivederci
+title.en: Goodbye
 
 dialogue:
 - Dit is de laatste les, maar het is niet het einde van je Nederlands.
   it: Questa è l'ultima lezione, ma non è la fine del tuo olandese.
   pron.it: … lès … *èin*dë …
+  en: This is the last lesson, but it is not the end of your Dutch.
+  pron.en: … lehss … *ehïn*dë …
 - De tweede golf gaat verder: morgen neem je les tweeënvijftig.
   it: La seconda onda continua: domani prendi la lezione cinquantadue (neem je les 52).
   pron.it: … χolf … *fèr*dër … tweën*vèif*tëχ
+  en: The second wave goes on: tomorrow you'll take lesson fifty-two.
+  pron.en: … χOlf … *fehr*dër … twayën*vehïf*tëχ
 - Daarna drieënvijftig, en zo verder, tot honderd.
   it: Poi la cinquantatré, e così via, fino a cento.
   pron.it: … driën*vèif*tëχ … *hon*dërt
+  en: After that fifty-three, and so on, up to a hundred.
+  pron.en: … dreeën*vehïf*tëχ … *hOn*dërt
 - Dat zijn nog negenenveertig dagen, één les per dag.
   it: Sono ancora quarantanove giorni, una lezione al giorno.
   pron.it: … neχënën*ve‣r*tëχ …
+  en: That's forty-nine more days, one lesson a day.
+  pron.en: … nayχënën*vay‣r*tëχ …
 - Dek het Nederlands af, lees de vertaling, en zeg elke zin hardop.
   it: Copri l'olandese, leggi la traduzione, e di' ogni frase ad alta voce.
   pron.it: dèk … vër*ta‣*lIng … zèχ …
+  en: Cover the Dutch, read the translation, and say each sentence aloud.
+  pron.en: dehk … vër*ta‣*ling … zehχ …
 - De volgende cursus kan meteen beginnen: je hoeft niet te wachten.
   it: Il corso successivo può cominciare subito: non devi aspettare (non hai bisogno di aspettare).
   pron.it: … *kœr*sœs …
+  en: The next course can start straight away: you don't need to wait.
+  pron.en: … *kœr*sœss …
 - Elk van de eerste lessen brengt er een van deze terug.
   it: Ognuna delle prime lezioni ne riporta una di queste.
   pron.it: … *e‣r*stë *lè*ssë brèngt …
+  en: Each of the first lessons brings one of these back.
+  pron.en: … *ay‣r*stë *leh*ssë brehngt …
 - Zo stapelen de twee cursussen zich nooit op.
   it: Così i due corsi non si accumulano mai (non si impilano mai l'uno sull'altro).
   pron.it: … *sta‣*pëlë … *kœr*sœssë …
+  en: That way the two courses never pile up.
+  pron.en: … *sta‣*pëlë … *kœr*sœssë …
 - Het boek heeft een bijlage die je helpt: grammatica, woorden en uitdrukkingen.
   it: Il libro ha un'appendice che ti aiuta: grammatica, parole ed espressioni.
   pron.it: … *bèi*laχë … χra*ma‣*tika …
+  en: The book has an appendix that helps you: grammar, words and expressions.
+  pron.en: … *behï*laχë … χra*ma‣*teeka …
 - Oefen elke dag een beetje, ook maar tien minuten.
   it: Esercitati ogni giorno un po', anche solo dieci minuti.
   pron.it: *u*fë …
+  en: Practise a little every day, even if only ten minutes.
+  pron.en: *oo*fë …
 - Je hoeft niet meer bang te zijn voor fouten.
   it: Non devi più avere paura degli errori (non hai più bisogno di avere paura).
+  en: You don't need to be afraid of mistakes any more.
 - Je begon met een kopje koffie, en nu lees je over de Afsluitdijk.
   it: Hai cominciato con una tazzina di caffè, e ora leggi dell'Afsluitdijk.
   pron.it: … bë*χon* …
+  en: You began with a cup of coffee, and now you're reading about the Afsluitdijk.
+  pron.en: … bë*χOn* …
 - Bedankt voor je werk en je geduld.
   it: Grazie per il tuo lavoro e la tua pazienza.
   pron.it: bë*dankt* … χë*dœlt*
+  en: Thank you for your work and your patience.
+  pron.en: bë*dankt* … χë*dœlt*
 - Ik wens je veel goede boeken en liedjes.
   it: Ti auguro tanti bei libri e belle canzoni.
   pron.it: … wèns … *χu*dë …
+  en: I wish you lots of good books and songs.
+  pron.en: … wehns … *χoo*dë …
 - Tot ziens, en succes!
   it: Arrivederci (fino a rivederci), e buona fortuna (successo)!
+  en: Goodbye (until seeing), and good luck!
 
 notes.it:
 1. Dit is de laatste les: laatste, "ultimo", e het einde, "la fine".
@@ -63,29 +93,52 @@ notes.it:
 7. Je hoeft niet meer bang te zijn voor fouten: bang zijn voor, "avere paura di", come in Je bent bang voor koeien (lezione 73).
 8. Je begon met een kopje koffie, en nu lees je over de Afsluitdijk: begon è l'imperfetto di beginnen; dal primo caffè della lezione 1 alla grande diga della lezione 88.
 
+notes.en:
+1. Dit is de laatste les: laatste is "last", and het einde is "the end".
+2. De tweede golf gaat verder: gaat verder is "goes on", and de golf is "the wave". Tweeënvijftig is "fifty-two", with the units first: "two-and-fifty".
+3. Dek het Nederlands af: afdekken, "to cover", is a separable verb, and in the command af goes to the end.
+4. Elk van de eerste lessen brengt er een van deze terug: terugbrengen is "to bring back", and terug goes to the end. Er een van deze is "one of these"; er has no English word here.
+5. Zo stapelen de twee cursussen zich nooit op: zich opstapelen is "to pile up", and op goes to the end.
+6. Het boek heeft een bijlage die je helpt: de bijlage is the appendix, at the back of the book, with the grammar, the words and the expressions.
+7. Je hoeft niet meer bang te zijn voor fouten: bang zijn voor is "to be afraid of", as in Je bent bang voor koeien (lesson 73), "You're afraid of cows."
+8. Je begon met een kopje koffie, en nu lees je over de Afsluitdijk: begon is the simple past of beginnen, "to begin"; from the first cup of coffee in lesson 1 to the Afsluitdijk of lesson 88.
+
 ex1:
 - Dit is mijn laatste kopje koffie.
   it: Questa è la mia ultima tazzina di caffè.
+  en: This is my last cup of coffee.
 - Morgen neem je les drieënvijftig.
   it: Domani prendi la lezione cinquantatré.
+  en: Tomorrow you'll take lesson fifty-three.
 - Oefen elke avond een beetje.
   it: Esercitati ogni sera un po'.
+  en: Practise a little every evening.
 - Het boek heeft een bijlage met woorden.
   it: Il libro ha un'appendice con le parole.
+  en: The book has an appendix with words.
 - Ik wens je veel succes.
   it: Ti auguro tanta fortuna.
+  en: I wish you lots of good luck.
 
 ex2:
 - Dit is de [laatste] dag.
   it: Questo è l'ultimo giorno.
+  en: This is the last day.
 - De tweede cursus gaat [verder].
   it: Il secondo corso continua.
+  en: The second course goes on.
 - Je hoeft niet [bang] te zijn voor mij.
   it: Non devi avere paura di me.
+  en: You don't need to be afraid of me.
 - Wil je een [kopje] koffie?
   it: Vuoi una tazzina di caffè?
+  en: Do you want a cup of coffee?
 - Bedankt voor je [tijd] en je geduld.
   it: Grazie per il tuo tempo e la tua pazienza.
+  en: Thank you for your time and your patience.
 
 aside.it:
 Eccoci alla fine. Hai cominciato con una tazzina di caffè e sei arrivato fin qui, una lezione dopo l'altra: è merito della tua costanza. Domani prendi la lezione cinquantadue, e se vuoi apri anche il corso successivo. Grazie di avermi ascoltato, e a presto!
+
+aside.en:
+Here we are at the end. You began with a cup of coffee and have come this far, one lesson after another: that is down to your perseverance. Tomorrow you'll take lesson fifty-two, and if you like, open the next course too. Thank you for listening to me, and see you soon!
