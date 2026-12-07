@@ -361,3 +361,7 @@ Notes
 - A claim about when a verb takes zijn or hebben must be one you know: vergeten takes hebben and zijn both, so say so instead of inheriting a split from the Italian side. Never write that English "drops it" or "says" something about a Dutch pattern without checking (morgen is het zaterdag: state only the verb-second order).
 - A note comments only on words of its own lesson, with the real sense of the line (iets is "anything" in a question); no remark that has no content for English (prepositions "take de or het"), no "as on the British sign", and no American word where British and American agree (fridge).
 - A revision table keeps the Italian table's columns and rows (infinitive, jij, u), with English meanings; where a row's word is not in a dialogue, say nothing false about its lesson.
+
+## Rules added after week 5 (coordinator)
+
+- Rule "The perfect is the everyday past" applies to every dialogue line: a finished weekend, evening or trip is the English simple past (What did you do this weekend? I stayed at home. I tidied the kitchen), never "What have you done this weekend? I've stayed at home". Reviewers: check every en: line with a Dutch perfect against this.
