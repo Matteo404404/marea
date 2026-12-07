@@ -42,6 +42,7 @@ FIX = {
     "mevrouw": "məvrˈʌʊ",
     "meneer": "mənˈeːr",
     "koffie": "kˈɔfi",
+    "team": "tˈim",  # espeak gives a long iː the key has no sign for
     "goedemorgen": "ɣudəmˈɔrɣən",
     "goedemiddag": "ɣudəmˈɪdɑx",
     "goedenavond": "ɣudənˈaːvɔnt",
