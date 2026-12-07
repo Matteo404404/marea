@@ -196,8 +196,11 @@ Italian→Spanish complete (Foundation, Perfectionnement, Mastery + books). Then
    content/nl/pronunciation.md (Italian intro moved under its heading), figure_nl.py --base en (from the IPA,
    same words as pron.it; it output byte-identical), 270 working copies in work/nl/en/, briefs, shared.md
    (Foundation 100, Mastery 33, 65, 89 made neutral), models Foundation 1–2, Perfectionnement 1, Mastery 1–2,
-   runner config work/tools/addbase/nl-en.json (with "leak"). Next: Foundation week 1 (lessons 3–7), on the
-   user's go. Italian-side faults: work/nl/en/followups.md.
+   runner config work/tools/addbase/nl-en.json (with "leak"). Foundation: English side of the 100 lessons merged
+   (b658b27); English book content/nl/appendix-foundation.en.txt by Opus, 2026-12-07 (226 grammar rows checked
+   against the Dutch lines, 112 index topics, 898 words, 151 phrases; registered in src/appendix.rs; cargo test
+   passes); lesson 96's Dutch lines made neutral (no Italian words); released as v1.17.1. Next: Perfectionnement
+   (user, 2026-12-07: full auto, same flow), then v1.17.2, Mastery, v1.18.0. Italian-side faults: work/nl/en/followups.md.
 5. **Later (user, 2026-12-05): Arabic and Russian** as new target languages; not scheduled. Typing is ready
    (src/keyboard.rs, v1.16.4: letter row, phonetic Latin keys for ru/ar, native layouts passed through).
    v1.16.5: on-screen keyboard, the system's layout asked (Windows, macOS, Linux desktops), Arabic display

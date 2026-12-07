@@ -55,7 +55,10 @@ and an appendix with the grammar, a grammar index, the words and the
 expressions; Perfectionnement is complete too: 70 lessons, an introduction,
 and an appendix with the grammar, a grammar index and the expressions;
 Mastery is complete too: 100 lessons with open tasks, an introduction, and an
-appendix with style and grammar, an index and the expressions).
+appendix with style and grammar, an index and the expressions). Since v1.17.1
+Dutch speaks to English speakers too: Foundation is complete for them
+(translations and notes rethought for English readers, figured pronunciation
+respelled for English readers, and its own book in English).
 Spanish (of Madrid) for English speakers is complete too (Foundation: 100
 lessons with translations and notes in English, figured pronunciation for
 English readers, an introduction
