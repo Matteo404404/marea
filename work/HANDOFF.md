@@ -199,8 +199,12 @@ Italian→Spanish complete (Foundation, Perfectionnement, Mastery + books). Then
    runner config work/tools/addbase/nl-en.json (with "leak"). Foundation: English side of the 100 lessons merged
    (b658b27); English book content/nl/appendix-foundation.en.txt by Opus, 2026-12-07 (226 grammar rows checked
    against the Dutch lines, 112 index topics, 898 words, 151 phrases; registered in src/appendix.rs; cargo test
-   passes); lesson 96's Dutch lines made neutral (no Italian words); released as v1.17.1. Next: Perfectionnement
-   (user, 2026-12-07: full auto, same flow), then v1.17.2, Mastery, v1.18.0. Italian-side faults: work/nl/en/followups.md.
+   passes); lesson 96's Dutch lines made neutral (no Italian words); released as v1.17.1. Perfectionnement (full auto, same flow): English side of the 70 lessons merged
+   (ac34b59, every week checked; Italian revision refs in 42, 49, 63, 70 fixed by script against the Dutch); English book
+   content/nl/appendix-perfectionnement.en.txt by Opus (218 grammar rows checked, 92 index topics, 255 phrases; 4 wrong
+   lesson refs fixed in the Italian book); released as v1.17.2. Next: Mastery (resume.sh nl-en mastery), then its book,
+   a cohesion audit of the three English Dutch courses, v1.18.0. Timed runs: work/tools/addbase/resume.sh (systemd-run
+   timer), books: work/tools/addbase/book.sh PROMPTFILE LOG MODEL. Italian-side faults: work/nl/en/followups.md.
 5. **Later (user, 2026-12-05): Arabic and Russian** as new target languages; not scheduled. Typing is ready
    (src/keyboard.rs, v1.16.4: letter row, phonetic Latin keys for ru/ar, native layouts passed through).
    v1.16.5: on-screen keyboard, the system's layout asked (Windows, macOS, Linux desktops), Arabic display
