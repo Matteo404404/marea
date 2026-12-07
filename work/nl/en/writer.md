@@ -337,3 +337,11 @@ Notes
 - Explain a word order from the real Dutch: in "Een roze fiets steelt niemand" niemand is the subject, the object is fronted. A note that says "toch asks for agreement" must fit the line it comments on (toch maar is "anyway").
 - A translation of "op" with a view is "over", not "a sea view" / "in" (it must still answer the question before it); an Italian remark on a Dutch word English shares (café) is rewritten for English, not translated.
 - Revision tables: one English word per Dutch word even across a table (wonen "to live", leven "to be alive"), no "one" for een, and never a sentence like "de fiets is hij".
+
+## Rules added after week 3
+
+- A note never points forward ("lesson 19", "lesson 20 has more") or comments on a word or line that is not in its own lesson (jarig, weer, kennen); cut it.
+- "(lesson N)" for a sound letter pair (ij, ei, ou) is the lesson of the first dialogue word with it (ij is 1, fijn); check with grep -w, not first_seen on a short string (uur, uw, nu match inside other words).
+- Never say a rule is "as in English" unless it is true word for word (English keeps the verb next to "must", Dutch sends the second verb to the end; "hele" is not only before a noun that has no adjective); state the one real contrast.
+- Never calque an Italian word into English prose (pasta gialla "yellow paste", barella "stretcher"); never keep a mass-noun or statistic claim the Italian gave (milk and bread take no "a", "more advice than prescriptions") unchecked.
+- A revision table states, once under it, where Dutch differs from English (word order, one "you", "know", -de / -ste), and a position column fits its own example (ook after the verb, nog before the noun).

@@ -6,53 +6,77 @@ bases: it en
 kind: revision
 numeral: Eenentwintigste les
 numeral.pron.it: enën*twIn*tëχstë lès
+numeral.pron.en: aynën*twin*tëχstë lehss
 title: Herhaling
 title.it: Ripasso
+title.en: Revision
 
 dialogue:
 - Hoi, met mij. Kun je zondag?
   it: Ciao, sono io. Ce la fai domenica? (puoi domenica?)
   pron.it: hoi, mèt mèi. kœn yë *zon*daχ?
+  en: Hi, it's me. Can you make Sunday?
+  pron.en: hOï, meht mehï. kœn yë *zOn*daχ?
   refs: 10 11 15
 - Ja. Hoe laat?
   it: Sì. A che ora?
   pron.it: ya‣. hu la‣t?
+  en: Yes. What time?
+  pron.en: ya‣. hoo la‣t?
   refs: 1 13
 - Om half elf. Hij is tien!
   it: Alle dieci e mezza (a metà undici). Compie dieci anni! (lui è dieci)
   pron.it: om half èlf. hèi Is tin!
+  en: At half past ten. He's ten!
+  pron.en: Om half ehlf. hehï iss teen!
   refs: 10 12 13 14 19
 - Tien? Wat leuk! Wat koop ik?
   it: Dieci? Che bello! Cosa compro?
   pron.it: tin? wat lø‣k! wat ko‣p Ik?
+  en: Ten? How nice! What do I buy?
+  pron.en: teen? wat lø‣k! wat koh‣p ik?
   refs: 3 9 12
 - Niets. Of een beetje kaas.
   it: Niente. O un po' di formaggio.
   pron.it: nits. of ën *be‣*cë ka‣s.
+  en: Nothing. Or a bit of cheese.
+  pron.en: neets. Of ën *bay‣*chë ka‣ss.
   refs: 6 10 11 20
 - Kaas? Houdt hij van kaas?
   it: Formaggio? Gli piace il formaggio? (Tiene al formaggio?)
   pron.it: ka‣s? haut hèi van ka‣s?
+  en: Cheese? Does he love cheese?
+  pron.en: ka‣ss? howt hehï van ka‣ss?
   refs: 9 20
 - Heel veel. En van brood.
   it: Tantissimo. E il pane.
   pron.it: he‣l ve‣l. èn van bro‣t.
+  en: A lot. And bread.
+  pron.en: hay‣l vay‣l. ehn van broh‣t.
   refs: 5 9 15 20
 - En melk?
   it: E il latte?
   pron.it: èn mèlk?
+  en: And milk?
+  pron.en: ehn mehlk?
   refs: 1 20
 - Nee, hij drinkt geen melk.
   it: No, non beve latte.
   pron.it: ne‣, hèi drInkt χe‣n mèlk.
+  en: No, he doesn't drink any milk.
+  pron.en: nay‣, hehï drinkt χay‣n mehlk.
   refs: 6 11 12 13
 - Goed, zondag om half elf. Gefeliciteerd!
   it: Bene, domenica alle dieci e mezza. Auguri!
   pron.it: χut, *zon*daχ om half èlf. χëfelissi*te‣rt*!
+  en: Good, Sunday at half past ten. Congratulations!
+  pron.en: χoot, *zOn*daχ Om half ehlf. χëfayleessee*tay‣rt*!
   refs: 3 10 13 14 19
 - Dank je wel. Maar ik ben het niet: het is mijn hond!
   it: Grazie. Ma il compleanno non è mio: è del mio cane! (ma non sono io, è il mio cane)
   pron.it: dank yë wèl. ma‣r Ig bèn ët nit: ët Is mèin hont!
+  en: Thank you very much. But it's not me: it's my dog!
+  pron.en: dank yë wehl. ma‣r ig behn ët neet: ët iss mehïn hOnt!
   refs: 2 3 11 12 16
 
 notes.it:
@@ -153,3 +177,103 @@ Esempi: Dat weet ik nog niet (15); U kent de Nederlandse gewoontes goed (19). Tr
 Per la data si usa op più il giorno e il mese: op drie mei, op de eerste mei (completamento). I giorni della settimana si dicono con op: op zondag (10).
 
 Chiudiamo la settimana con l'augurio che sentirai più spesso, a ogni compleanno: Gefeliciteerd!
+
+notes.en:
+You have done six lessons, from 15 to 20: the present, the question, the object pronouns, negation, time and food. You do not need to learn them by heart. The tables below are there for when you have a doubt, and doubts are normal: the language sticks when you speak it.
+
+1. Word order I: the verb second (lessons 4, 10, 12, 13, 15, 16)
+
+| Opening | Verb | Rest of the sentence | Lesson |
+|---|---|---|---|
+| Ik woon in Leiden. (subject) | woon | in Leiden | 5 |
+| Vanavond eten we brood. (time) | eten | we brood | 15 |
+| Dan drinken we eerst koffie. (then) | drinken | we eerst koffie | 13 |
+| Hier is op zondag niets open. (place) | is | op zondag niets open | 10 |
+| Dan koop ik ook een fiets. (then) | koop | ik ook een fiets | 12 |
+
+When the sentence opens with something other than the subject, the subject comes after the verb; English keeps the subject first ("Tonight we eat bread"). In a yes/no question the verb comes first: Is het ver? (4), Kun je koken? (11). After the verb, je and jij drop the -t: woon je (5), ben jij (2), kun je (11). With u the -t stays: woont u (7). When je comes before the verb, the -t stays: Maar je kookt toch? (15).
+
+2. niet and geen (lessons 3, 6, 7, 9, 11, 15, 20)
+
+| Example | Lesson | Rule |
+|---|---|---|
+| Ik heb geen fiets. | 11 | geen before a noun with no article |
+| Het zijn geen koekjes. | 6 | geen before a plural noun |
+| Er is geen brood meer. | 20 | geen before a noun with no article; meer after it |
+| Niet zo goed. | 3 | niet before zo and an adjective |
+| Dat is niet zo duur. | 7 | niet before zo |
+| Niet echt. | 9 | niet before an adverb |
+| Dat weet ik niet. | 15 | niet at the end of the sentence |
+
+Rule: geen means "no" or "not any" (English "not a" too), and comes before a noun with no article, singular or plural. Niet negates the rest (verbs, adjectives and adverbs) and goes at the end of the sentence or before the word it negates.
+
+3. Personal pronouns, subject and object (lessons 1, 2, 5, 6, 8, 15, 18)
+
+| Person | Subject (full / weak) | Object (full / weak) | Example |
+|---|---|---|---|
+| I | ik / ik | mij / me | Met mij (15); me is completion |
+| you (to a friend) | jij / je | jou / je | Ben jij Italiaans? (2) |
+| you (formal) | u / u | u / u | Dank u wel (1) |
+| he | hij / hij | hem / hem | Ik neem hem (8); Hem? (18) |
+| she | zij / ze | haar / haar | En haar? (18); Zij praat (18) |
+| it | het / het | het / het | Is het ver? (4) |
+| we | wij / we | ons / ons | completion |
+| you (plural) | jullie / jullie | jullie / jullie | completion |
+| they | zij / ze | hen / ze | Dan nodigen we ze (18) |
+
+English has one "you" for u, jij and jullie, and one "they" for zij and hen; Dutch keeps them apart. The full form stands alone, in an answer, or after a preposition (met mij, 15; naar mij, completion). The weak form is used inside the sentence, without emphasis: dan nodigen we ze maar niet uit (18).
+
+4. Frequency words and where they go: altijd, meestal, nooit, ook, nog (lessons 10, 16, 18, 20)
+
+| Word | Meaning | Example | Position | Lesson |
+|---|---|---|---|---|
+| altijd | always | Ik fiets altijd een uur. | after the verb | 16 |
+| meestal | mostly | Meestal. | alone, as an answer | 16 |
+| nooit | never | Slaap je nooit uit? | before the split part of the verb | 16 |
+| ook | also | Zij praat ook over zijn auto. | after the verb | 18 |
+| ook geen / ook niet | neither, not ... either | Ook geen melk. | with geen or niet | 10, 20 |
+| nog | still | Is er nog kaas? | before the noun | 20 |
+
+English puts "always", "never" and "also" before the main verb ("I always cycle"); Dutch puts altijd, nooit and ook after the verb (ik fiets altijd).
+
+5. Question words (lessons 3, 9, 13, 18, 19, 20)
+
+| Word | Meaning | Example | Lesson |
+|---|---|---|---|
+| wat | what | Wat doet jouw zus? | 9 |
+| waar naartoe | where to | Waar naartoe? | 18 |
+| waarmee | with what | Waarmee? | 19 |
+| waarom | why | Waarom niet? | 9 |
+| hoe | how | Hoe gaat het? | 3 |
+| hoe laat | what time | Hoe laat is het? | 13 |
+| hoe oud | how old | Hoe oud ben je nu? | 19 |
+| hoeveel | how much | Hoeveel? | 20 |
+| wie | who | completion: Wie is dat? | completion |
+| wanneer | when | completion: Wanneer? | completion |
+
+Question words open the sentence, and the verb comes second: Wat kook je? (15), Hoe laat sta je op? (16). Waarmee is one word for "with what".
+
+6. kennen and weten (lessons 15, 19)
+
+| Person | weten (to know a fact) | kennen (to know a person, a place) |
+|---|---|---|
+| I | weet | ken (completion) |
+| you (to a friend) | weet | kent (completion) |
+| you (formal) | weet | kent |
+| he, she, it | weet | kent (completion) |
+| we, you (plural), they | weten | kennen (completion) |
+
+Examples: Dat weet ik nog niet (15); U kent de Nederlandse gewoontes goed (19). English has one verb, "know", for both. The difference between the two verbs: weten for a fact, kennen for a person, a place, or a thing you know from experience.
+
+7. Ordinal numbers and dates (lessons 15 and 21 in the titles; completion for the rest)
+
+| Ordinal | Dutch | Use |
+|---|---|---|
+| first | de eerste | completion: de eerste mei |
+| second | de tweede | completion: de tweede les |
+| fifteenth | vijftiende | Vijftiende les (title of lesson 15) |
+| twenty-first | eenentwintigste | Eenentwintigste les (title of this lesson) |
+
+After eerste and tweede, Dutch adds -de up to nineteen and -ste from twenty: vijftiende, eenentwintigste. For a date Dutch uses op with the day and the month: op drie mei ("on the third of May"), op de eerste mei (completion). The days of the week take op: op zondag (10).
+
+The week ends with the wish you will hear most often at a birthday: Gefeliciteerd!

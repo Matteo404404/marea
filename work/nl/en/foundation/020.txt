@@ -5,45 +5,71 @@ bases: it en
 == 20 A1
 numeral: Twintigste les
 numeral.pron.it: *twIn*tëχstë lès
+numeral.pron.en: *twin*tëχstë lehss
 title: Hebben we nog brood?
 title.it: Abbiamo ancora pane?
+title.en: Have we still got bread?
 
 voices: m f m f m f m f m f
 dialogue:
 - Het is al laat. Ik heb honger. Hebben we nog brood?
   it: È già tardi. Ho fame. Abbiamo ancora pane?
   pron.it: ët Is a la‣t. Ik hèp *hong*ër. *hè*bë wë noχ bro‣t?
+  en: It's already late. I'm hungry. Have we still got any bread?
+  pron.en: ët iss a la‣t. ik hehp *hOng*ër. *heh*bë wë nOχ broh‣t?
 - Nee, er is geen brood meer, het is al op.
   it: No, non c'è più pane, è già finito.
   pron.it: ne‣, ër Is χe‣n bro‣t me‣r, ët Is al op.
+  en: No, there's no bread any more, it's already finished.
+  pron.en: nay‣, ër iss χay‣n broh‣t may‣r, ët iss al Op.
 - Dat is niet goed, ik ga straks naar de winkel om brood te halen.
   it: Non va bene, più tardi vado al negozio a prendere il pane.
   pron.it: dat Is nit χut, Ik χa‣ straks na‣r dë *wIn*kël om bro‣ të *ha‣*lë.
+  en: That's not good, I'm going to the shop later to get some bread.
+  pron.en: dat iss neet χoot, ik χa‣ straks na‣r dë *win*kël Om broh‣ të *ha‣*lë.
 - Neem dan ook geld mee, en een grote tas.
   it: Allora porta anche i soldi, e una borsa grande.
   pron.it: ne‣m dan o‣k χèlt me‣, èn ën *χro‣*të tas.
+  en: Then also take money with you, and a big bag.
+  pron.en: nay‣m dan oh‣k χehlt may‣, ehn ën *χroh‣*të tass.
 - En melk? Hebben we nog melk, of is alles op?
   it: E il latte? Abbiamo ancora latte, o è finito tutto?
   pron.it: èn mèlk? *hè*bë wë noχ mèlk, of Is *a*lës op?
+  en: And milk? Have we still got any milk, or is everything finished?
+  pron.en: ehn mehlk? *heh*bë wë nOχ mehlk, Of iss *a*lëss Op?
 - Ook geen melk, niet eens voor de koffie.
   it: Neanche il latte, nemmeno per il caffè.
   pron.it: o‣k χe‣n mèlk, nit e‣ns fo‣r dë *ko*fi.
+  en: No milk either, not even for the coffee.
+  pron.en: oh‣k χay‣n mehlk, neet ay‣ns foh‣r dë *kO*fee.
 - Is er nog kaas in huis? Ik wil een boterham met kaas, met veel boter.
   it: C'è ancora formaggio in casa? Voglio una fetta di pane col formaggio, con tanto burro.
   pron.it: Is ër noχ ka‣s In hœis? Ik wIl ën *bo‣*tërha mèt ka‣s, mèt fe‣l *bo‣*tër.
+  en: Is there still any cheese in the house? I want a cheese sandwich, with a lot of butter.
+  pron.en: iss ër nOχ ka‣ss in hœïss? ik wil ën *boh‣*tërha meht ka‣ss, meht fay‣l *boh‣*tër.
 - Een beetje, een klein stukje.
   it: Un po', un pezzettino.
   pron.it: ën *be‣*cë, ën klèin *stœk*yë.
+  en: A bit, a small piece.
+  pron.en: ën *bay‣*chë, ën klehïn *stœk*yë.
 - Hoeveel?
   it: Quanto?
   pron.it: hu*ve‣l*?
+  en: How much?
+  pron.en: hoo*vay‣l*?
 - Niet veel. En hij is groen.
   it: Non molto. Ed è verde.
   pron.it: nit fe‣l. èn hèi Is χrun.
+  en: Not much. And it's green.
+  pron.en: neet fay‣l. ehn hehï iss χroon.
 
 sounds.it:
 1. La g di groen è la χ di gola della lezione 1, e la oe si dice u: χrun. Non è la g di "gatto".
 2. In kaas la aa è lunga e chiara, ka‣s, e si distingue dalla a breve di dank (lezione 1): la voce resta sulla a più a lungo.
+
+sounds.en:
+1. The g of groen is the throat sound χ of lesson 1, not the g of go, and oe is said oo, as in food: χroon.
+2. In kaas the aa is long and bright, ka‣ss, and it is kept apart from the short a of dank (lesson 1): hold the vowel longer.
 
 notes.it:
 1. Hebben we nog brood?: hebben vuol dire avere, e we è "noi": "abbiamo". Nog vuol dire "ancora", e si mette prima del nome: nog brood, "ancora pane". Lo stesso nog torna nella domanda sul formaggio.
@@ -54,29 +80,50 @@ notes.it:
 6. En hij is groen: hij sostituisce kaas, perché è una parola di genere de (lezione 14), e groen vuol dire verde. La battuta: il formaggio è diventato verde, cioè ammuffito. "Niet veel" suona tranquillo, ma il formaggio no.
 7. Nog e weer: il nostro "ancora" ha due parole in olandese. Nog è "ancora" nel senso di "ancora un po'" o "ancora in corso"; weer è "di nuovo", come in "ci risiamo", e lo vedremo nella lezione 27.
 
+notes.en:
+1. Hebben we nog brood?: hebben means "to have", and we is "we", so hebben we is "have we". Nog means "still", and it goes before the noun: nog brood is "still any bread".
+2. Er is geen brood meer: geen, as in geen koekjes (lesson 6), stands before a noun with no article. Meer comes after the noun and means "any more": er is geen brood meer is "there's no bread any more". With a verb Dutch uses niet meer instead: ik woon hier niet meer, "I don't live here any more".
+3. En melk? Ook geen melk: ook, "also" (lesson 10), here means "either" with geen: "no milk either". Melk is not counted, so it takes no een and no plural.
+4. Is er nog kaas? Een beetje: er is, "there is", as in Is er een apotheek? (lesson 10). Een beetje, "a bit", you met in lesson 11 (ja, een beetje). Kaas is a de-word, and for things it is taken up as hij (note 6).
+5. Hoeveel?: "how much?". The answer niet veel is "not much": veel means "much" or "a lot", and its opposite is weinig, "little".
+6. En hij is groen: hij takes the place of kaas, as a de-word used for a thing, so English says "it". The joke: little cheese is left, and it has gone green, which means mouldy.
+
 ex1:
 - Ik heb geen melk meer.
   it: Non ho più latte.
+  en: I haven't got any more milk.
 - Is er nog brood?
   it: C'è ancora pane?
+  en: Is there still any bread?
 - Hoeveel kaas is er?
   it: Quanto formaggio c'è?
+  en: How much cheese is there?
 - Dat is niet veel.
   it: Non è molto.
+  en: That's not much.
 - Het brood is groen.
   it: Il pane è verde.
+  en: The bread is green.
 
 ex2:
 - Er is geen melk [meer].
   it: Non c'è più latte.
+  en: There's no milk any more.
 - Is er [nog] melk?
   it: C'è ancora latte?
+  en: Is there still any milk?
 - [Hoeveel] kaas is er?
   it: Quanto formaggio c'è?
+  en: How much cheese is there?
 - Ik heb niet [veel] brood.
   it: Non ho molto pane.
+  en: I haven't got much bread.
 - Het brood is [groen].
   it: Il pane è verde.
+  en: The bread is green.
 
 culture.it:
 Il formaggio olandese si vende secondo la stagionatura: jong (giovane), belegen (stagionato) e oud (vecchio). Il gouda, il più noto, è spesso una forma tonda o un blocco di pasta gialla, e lo si compra a fette sottili al banco. Ad Alkmaar, in estate, c'è ancora il mercato del formaggio, con i portatori che trasportano le forme su una barella di legno: una tradizione che si vede ancora, anche se il mercato è soprattutto per i turisti.
+
+culture.en:
+Dutch cheese is sold by its age: jong (young), belegen (matured) and oud (old). Gouda, the best known, is often a round wheel or a block of yellow cheese, and it is bought in thin slices at the counter. In Alkmaar, in summer, there is still a cheese market, with porters who carry the cheeses on wooden barrows: a tradition you can still see, although the market is mostly for tourists.

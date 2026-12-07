@@ -5,45 +5,71 @@ bases: it en
 == 19 A1
 numeral: Negentiende les
 numeral.pron.it: *ne‣*χëntindë lès
+numeral.pron.en: *nay‣*χënteendë lehss
 title: Gefeliciteerd!
 title.it: Auguri!
+title.en: Congratulations!
 
 voices: f m f m f m f m f m
 dialogue:
 - Wat een mooi feest! Gefeliciteerd! Hoe oud ben je nu?
   it: Che bella festa! Auguri! Quanti anni compi?
   pron.it: wat ën mo‣i fe‣st! χëfelissi*te‣rt*! hu aud bèn yë nü?
+  en: What a beautiful party! Congratulations! How old are you now?
+  pron.en: wat ën moh‣ï fay‣st! χëfayleessee*tay‣rt*! hoo owd behn yë nü?
 - Ik ben veertig. Ga zitten, in de kring. Mijn dochter brengt zo de taart, en mijn vader de koffie.
   it: Ne ho quaranta. (Sono quaranta.) Siediti, nel cerchio. Mia figlia porta subito la torta, e mio padre il caffè.
   pron.it: Ig bèn *ve‣r*tëχ. χa‣ *zI*të, In dë krIng. mèin *doχ*tër brèngt so‣ dë ta‣rt, èn mèin *va‣*dër dë *ko*fi.
+  en: I'm forty. Sit down, in the circle. My daughter's bringing the cake in a moment, and my father the coffee.
+  pron.en: ig behn *vay‣r*tëχ. χa‣ *zi*të, in dë kring. mehïn *dOχ*tër brehngt soh‣ dë ta‣rt, ehn mehïn *va‣*dër dë *kO*fee.
 - Dat geloof ik niet, je ziet er jong uit, veel jonger dan veertig.
   it: Non ci credo, sembri giovane, molto più giovane dei tuoi quarant'anni.
   pron.it: dat χë*lo‣f* Ik nit, yë zit ër yong œit, ve‣l *yong*ër dan *ve‣r*tëχ.
+  en: I don't believe that, you look young, much younger than forty.
+  pron.en: dat χë*loh‣f* ik neet, yë zeet ër yOng œït, vay‣l *yOng*ër dan *vay‣r*tëχ.
 - Dank je, dat hoor ik vaak van mijn vrienden.
   it: Grazie, lo sento spesso dai miei amici.
   pron.it: dank yë, dat ho‣r Ik fa‣k fan mèin *vrin*dë.
+  en: Thanks, I often hear that from my friends.
+  pron.en: dank yë, dat hoh‣r ik fa‣k fan mehïn *vreen*dë.
 - Gefeliciteerd!
   it: Auguri!
   pron.it: χëfelissi*te‣rt*!
+  en: Congratulations!
+  pron.en: χëfayleessee*tay‣rt*!
 - Waarmee?
   it: Per che cosa? (Con cosa?)
   pron.it: war*me‣*?
+  en: With what?
+  pron.en: war*may‣*?
 - Met ... uw vrouw?
   it: Per... sua moglie? (Con... la sua moglie?)
   pron.it: mèt... üu vrau?
+  en: With ... your wife?
+  pron.en: meht... üw vrow?
 - Mijn vrouw? Ik ben de buurman, en ik woon hier al lang.
   it: Mia moglie? Io sono il vicino di casa, e abito qui da tanto tempo.
   pron.it: mèin vrau? Ig bèn dë *bü‣r*man, èn Ik wo‣n hi‣r a lang.
+  en: My wife? I'm the neighbour, and I've been living here for a long time.
+  pron.en: mehïn vrow? ig behn dë *bü‣r*man, ehn ik woh‣n hee‣r a lang.
 - O, sorry. Gefeliciteerd met uw buurvrouw, dan! Ik wens haar veel geluk.
   it: Oh, scusi. Allora auguri alla sua vicina! Le auguro tanta felicità.
   pron.it: o‣, *so*ri. χëfelissi*te‣rt* mèt üu *bü‣r*vrau, dan! Ik wèns ha‣r ve‣l χë*lœk*.
+  en: Oh, sorry. Congratulations to your neighbour, then! I wish her lots of luck.
+  pron.en: oh‣, *sO*ree. χëfayleessee*tay‣rt* meht üw *bü‣r*vrow, dan! ik wehns ha‣r vay‣l χë*lœk*.
 - Dank u wel! U kent de Nederlandse gewoontes goed.
   it: Grazie mille! Lei conosce bene le usanze olandesi.
   pron.it: dank ü wèl! ü kèn dë *ne‣*dërlandsë χë*wo‣n*tës χut.
+  en: Thank you very much! You know the Dutch customs well.
+  pron.en: dank ü wehl! ü kehn dë *nay‣*dërlandsë χë*woh‣n*tëss χoot.
 
 sounds.it:
 1. La uu di buurman non è la u di "uva": è la ü di uur (lezione 13), tra la i e la u, con le labbra in avanti. Buurman si legge *bü‣r*man.
 2. L'accento di gefeliciteerd cade sull'ultima sillaba piena, teerd: χëfelissi*te‣rt*, con la t finale che si dice t, come in goed (lezione 3).
+
+sounds.en:
+1. The uu of buurman is ü, as in uur (lesson 10): say ee with your lips rounded as for oo, not the oo of food. Buurman is figured *bü‣r*man.
+2. The stress of gefeliciteerd falls on its last full syllable, -teerd, and the final d is said t, as in goed (lesson 1).
 
 notes.it:
 1. Gefeliciteerd!: vuol dire "auguri!" e "complimenti!", per un compleanno o per ogni occasione lieta. Chi compie gli anni è jarig: wie is er jarig?, chi festeggia? Gefeliciteerd met più una persona vuol dire "auguri per" quella persona, e si dice ai suoi familiari e amici: gefeliciteerd met uw buurvrouw.
@@ -55,29 +81,52 @@ notes.it:
 7. Gefeliciteerd met uw buurvrouw: uw è la forma di u (lezione 12): "suo", "di lei", come nel dare del lei. Met, con, qui indica la persona che festeggia: gli auguri si fanno a chi ti sta davanti, per il compleanno di lei.
 8. U kent de Nederlandse gewoontes goed: kennen vuol dire conoscere una persona, un luogo, una cosa che hai visto o provato: lo distingui da weten, sapere un fatto (lezione 15). Gewoonte è usanza, abitudine. Nederlandse, olandese, prende la -e perché è preceduto da de: de Nederlandse gewoontes.
 
+notes.en:
+1. Gefeliciteerd!: means "congratulations!", for a birthday or any happy occasion. Gefeliciteerd met plus a person means "congratulations to" that person, said to their family and friends, as in gefeliciteerd met uw buurvrouw (note 7).
+2. Hoe oud ben je nu?: oud means "old", and hoe oud is the question for age, "how old", asked of anyone. Nu, "now", you met in lesson 12 (nu wel).
+3. Ik ben veertig: age takes zijn, "to be", not hebben, "to have", as in English "I'm forty". So ik ben veertig is never "ik heb veertig".
+4. Ga zitten, in de kring: zitten means "to sit", and ga zitten, "go sit", is "sit down". Kring is "circle", a de-word, so in de kring is "in the circle".
+5. Waarmee?: "with what?", waar, "what", joined to mee, a form of met, "with". Here it asks what the congratulations are for.
+6. Ik ben de buurman: buurman is "the neighbour", one particular person, so it takes de, as English takes "the". Compare ik ben tuinman in lesson 17, a job: Dutch has no article there, and English needs "a".
+7. Gefeliciteerd met uw buurvrouw: uw is "your", the form of u (lesson 1): uw buurvrouw, "your neighbour", for a formal "you". Met here means "to", and names the person celebrated.
+8. U kent de Nederlandse gewoontes goed: kennen means "to know" a person, a place or a thing you have experienced, while weten means "to know" a fact (lesson 15). Gewoonte is "custom" or "habit". Nederlandse takes -e because de comes before it: de Nederlandse gewoontes.
+
 ex1:
 - Gefeliciteerd met je dochter!
   it: Auguri per tua figlia!
+  en: Congratulations to your daughter!
 - Hoe oud is jouw buurman?
   it: Quanti anni ha il tuo vicino?
+  en: How old is your neighbour?
 - Mijn dochter is tien.
   it: Mia figlia ha dieci anni.
+  en: My daughter is ten.
 - Wij gaan zitten.
   it: Ci sediamo.
+  en: We're going to sit down.
 - Dank u wel, dokter.
   it: Grazie mille, dottore.
+  en: Thank you very much, doctor.
 
 ex2:
 - [Gefeliciteerd] met je buurman!
   it: Auguri per il tuo vicino!
+  en: Congratulations to your neighbour!
 - Hoe [oud] is je dochter?
   it: Quanti anni ha tua figlia?
+  en: How old is your daughter?
 - Mijn vrouw [is] veertig.
   it: Mia moglie ha quarant'anni.
+  en: My wife is forty.
 - [Ga] zitten, dan breng ik koffie.
   it: Siediti, ti porto un caffè.
+  en: Sit down, then I'll bring coffee (to a friend).
 - Ik [ken] mijn buurman goed.
   it: Conosco bene il mio vicino.
+  en: I know my neighbour well.
 
 culture.it:
 Nei Paesi Bassi il compleanno si festeggia spesso in casa, con i parenti e gli amici, e gli invitati si siedono in cerchio. Chi arriva fa il giro del cerchio e dà la mano a tutti, uno dopo l'altro, e a ciascuno fa gli auguri per il festeggiato: gefeliciteerd met je moeder, auguri per tua madre; gefeliciteerd met je buurman, auguri per il tuo vicino. Così nessuno viene dimenticato. Di solito si offre il caffè con una fetta di torta.
+
+culture.en:
+In the Netherlands a birthday is often celebrated at home, with relatives and friends, and the guests sit in a circle. Whoever arrives goes round the circle, shakes hands with everyone, one after another, and offers each of them congratulations for the birthday person: gefeliciteerd met je moeder, "congratulations to your mother"; gefeliciteerd met je buurman, "congratulations to your neighbour". That way nobody is forgotten. Usually coffee is served with a slice of cake.

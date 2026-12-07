@@ -5,41 +5,64 @@ bases: it en
 == 16 A1
 numeral: Zestiende les
 numeral.pron.it: *zè*stindë lès
+numeral.pron.en: *zeh*steendë lehss
 title: Elke ochtend
 title.it: Ogni mattina
+title.en: Every morning
 
 voices: f m f m f m f m f
 dialogue:
 - Hoe laat sta je op?
   it: A che ora ti alzi? (Quanto tardi stai su?)
   pron.it: hu la‣t sta‣ yë op?
+  en: What time do you get up (how late do you stand up)?
+  pron.en: hoo la‣t sta‣ yë Op?
 - Om zes uur. Dat is vroeg, maar ik vind het helemaal prima.
   it: Alle sei. È presto, ma per me va benissimo. (Lo trovo del tutto ottimo.)
   pron.it: om zès ü‣r. dat Is fruχ, ma‣r Ik fInt ët helë*ma‣l* *pri*ma.
+  en: At six o'clock. That's early, but I'm perfectly happy with it.
+  pron.en: Om zehss ü‣r. dat iss frooχ, ma‣r ik fint ët haylë*ma‣l* *pree*ma.
 - Elke dag, ook op zaterdag?
   it: Ogni giorno, anche il sabato?
   pron.it: *èl*kë daχ, o‣k op *sa‣*tërdaχ?
+  en: Every day, also on Saturday?
+  pron.en: *ehl*kë daχ, oh‣k Op *sa‣*tërdaχ?
 - Meestal. Ik fiets altijd een uur naar mijn werk, door de regen en de wind.
   it: Di solito. Vado sempre in bici al lavoro per un'ora, con la pioggia e il vento. (Pedalo sempre un'ora verso il mio lavoro.)
   pron.it: *me‣*stal. Ik fits *al*tèit ën ü‣r na‣r mèin wèrk, do‣r dë *re‣*χë èn dë wInt.
+  en: Mostly. I always cycle for an hour to work, through the rain and the wind.
+  pron.en: *may‣*stal. ik feets *al*tehït ën ü‣r na‣r mehïn wehrk, doh‣r dë *ray‣*χë ehn dë wint.
 - Dan ben je 's avonds zeker moe.
   it: Allora la sera sarai sicuramente stanco.
   pron.it: dan bèn yë ès *a‣*vont *se‣*kër mu.
+  en: Then you're definitely tired in the evenings.
+  pron.en: dan behn yë ehss *a‣*vOnt *say‣*kër moo.
 - Ja, ik ga vroeg naar bed. Mijn vrienden zeggen dat het gek is, maar ik slaap er goed van.
   it: Sì, vado a letto presto. I miei amici dicono che è da matti, ma io dormo benissimo.
   pron.it: ya‣, Ik χa‣ vruχ na‣r bèt. mèin *vrin*dë *zè*χë dat ët χèk Is, ma‣r Ik sla‣p ër χut fan.
+  en: Yes, I go to bed early. My friends say it's mad, but I sleep well because of it.
+  pron.en: ya‣, ik χa‣ vrooχ na‣r beht. mehïn *vreen*dë *zeh*χë dat ët χehk iss, ma‣r ik sla‣p ër χoot fan.
 - Slaap je nooit uit?
   it: Non dormi mai fino a tardi? (Non dormi mai fuori?)
   pron.it: sla‣p yë no‣it œit?
+  en: Do you never sleep in (sleep out)?
+  pron.en: sla‣p yë noh‣ït œït?
 - Nooit. Mijn hond wil om zes uur naar buiten.
   it: Mai. Il mio cane vuole uscire alle sei.
   pron.it: no‣it. mèin hont wIl om zès ü‣r na‣r *bœi*të.
+  en: Never. My dog wants to go outside at six o'clock.
+  pron.en: noh‣ït. mehïn hOnt wil Om zehss ü‣r na‣r *bœï*të.
 - Dan is je hond de baas, hè?
   it: Allora il cane comanda, no?
   pron.it: dan Is yë hon dë ba‣s, hè?
+  en: Then your dog is the boss, isn't it?
+  pron.en: dan iss yë hOn dë ba‣ss, heh?
 
 sounds.it:
 1. La ui di buiten è il dittongo œi, lo stesso di uit (lezione 2) e di uitzicht (lezione 8): la u si arrotonda e la voce scivola verso la i. Non dirla come "ui" italiano.
+
+sounds.en:
+1. The ui of buiten is œï again, as in uit (lesson 2): the œ gliding into a quick y, a sound English does not have, figured *bœï*të.
 
 notes.it:
 1. Hoe laat sta je op?: opstaan vuol dire alzarsi. Il verbo si spezza in due parti: sta è al secondo posto, e op va in fondo alla frase; intero, il verbo si scrive opstaan. Con je dopo il verbo la -t cade: staat diventa sta je, come woon je (lezione 5). Lo vedremo per intero nella lezione 27.
@@ -50,29 +73,51 @@ notes.it:
 6. Mijn hond wil ... naar buiten: wil è "vuole", dal verbo willen, che vedremo nella lezione 25. Buiten da solo vuol dire fuori, e con naar diventa "verso fuori". Nota che manca il verbo di movimento: dopo wil, moet o mag, l'olandese spesso dice solo dove si va, ik wil naar huis, "voglio andare a casa", mentre l'italiano non può togliere "andare" o "uscire".
 7. Dan is je hond de baas, hè?: baas è il capo, una parola di genere de. Hè, in fondo, chiede conferma (lezione 13). La battuta: è il cane a decidere a che ora ci si alza.
 
+notes.en:
+1. Hoe laat sta je op?: opstaan means "to get up", and it splits like the English phrasal verb: sta goes second and op goes to the end. After je the -t drops, as in woon je (lesson 5).
+2. Om zes uur: om with an hour means "at", as in om tien uur (lesson 10). Hoe laat (lesson 13) asks the time, here when you get up.
+3. Elke dag: "every day". Elke goes with de-words, like dag; with het-words it is elk: elk kopje, "every cup" (kopje, lesson 1, is a het-word).
+4. Meestal, altijd, nooit: "mostly", "always", "never". English puts "always" before the verb, "I always cycle", while Dutch puts altijd after it: ik fiets altijd. Nooit in a question goes before the split part of the verb: slaap je nooit uit?
+5. Ik fiets altijd een uur naar mijn werk: fietsen means "to cycle", from fiets, "bike" (lesson 11). A length of time takes no preposition in Dutch, as in een jaar (lesson 5), where English needs "for": "for an hour".
+6. Mijn hond wil ... naar buiten: wil means "wants" (willen is "want", never "will"). Dutch often leaves out the verb of movement after wil: wil naar buiten is "wants to go outside", and English usually adds "go".
+7. Dan is je hond de baas, hè?: baas is "boss", a de-word; English boss comes from the Dutch word. Hè, at the end, asks for agreement, as in lesson 13. The joke: the dog decides when you get up.
+
 ex1:
 - Hoe laat ga je naar bed?
   it: A che ora vai a letto?
+  en: What time do you go to bed?
 - Mijn vriend fietst altijd naar zijn werk.
   it: Il mio amico va sempre al lavoro in bici.
+  en: My friend always cycles to work.
 - Ik slaap nooit uit.
   it: Non dormo mai fino a tardi.
+  en: I never sleep in.
 - Elke dag, hè?
   it: Ogni giorno, eh?
+  en: Every day, isn't it?
 - Mijn hond slaapt vroeg.
   it: Il mio cane dorme presto.
+  en: My dog sleeps early.
 
 ex2:
 - [Elke] dag fiets ik naar mijn werk.
   it: Ogni giorno vado in bici al lavoro.
+  en: Every day I cycle to work.
 - Hij gaat [altijd] vroeg naar bed.
   it: Va sempre a letto presto.
+  en: He always goes to bed early.
 - Mijn vrienden slapen [nooit] uit.
   it: I miei amici non dormono mai fino a tardi.
+  en: My friends never sleep in.
 - Hoe [laat] is het?
   it: Che ore sono?
+  en: What time is it?
 - De hond gaat om zeven uur naar [buiten].
   it: Il cane esce alle sette.
+  en: The dog goes outside at seven o'clock.
 
 culture.it:
 Nei Paesi Bassi si va in bicicletta con qualsiasi tempo. Ci sono più biciclette che abitanti, e chi pedala sotto la pioggia porta un paio di pantaloni antipioggia, o un impermeabile lungo fino alle ginocchia. La bici serve per la scuola, per il lavoro e per la spesa: in una famiglia ce ne sono spesso due o tre, e ognuno ha la sua.
+
+culture.en:
+In the Netherlands people cycle in any weather. There are more bicycles than people, and whoever pedals in the rain wears waterproof trousers, or a raincoat down to the knees. The bike is used for school, for work and for shopping: a family often has two or three, and each person has their own.

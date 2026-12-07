@@ -5,38 +5,59 @@ bases: it en
 == 15 A1
 numeral: Vijftiende les
 numeral.pron.it: *vèif*tindë lès
+numeral.pron.en: *vehïf*teendë lehss
 title: Met mij
 title.it: Sono io
+title.en: It's me
 
 voices: f m f m f m f m
 dialogue:
 - Hoi, met mij. Wat doe je?
   it: Ciao, sono io. Che fai?
   pron.it: hoi, mèt mèi. wa du yë?
+  en: Hi, it's me. What are you doing?
+  pron.en: hOï, meht mehï. wa doo yë?
 - Ik kook. Ik sta al twee uur in de keuken, en het is nog lang niet klaar.
   it: Cucino. Sono in cucina da due ore, e è ancora ben lontano dall'essere pronto. (Sto già due ore in cucina.)
   pron.it: I ko‣k. Ik sta‣ al twe‣ ü‣r In dë *kø‣*kë, èn ët Is noχ lang nit kla‣r.
+  en: I'm cooking. I've been in the kitchen for two hours (I stand in the kitchen already two hours), and it's still a long way from ready.
+  pron.en: i koh‣k. ik sta‣ al tway‣ ü‣r in dë *kø‣*kë, ehn ët iss nOχ lang neet kla‣r.
 - Wat kook je dan?
   it: Che cucini, allora?
   pron.it: wat ko‣k yë dan?
+  en: What are you cooking, then?
+  pron.en: wat koh‣k yë dan?
 - Dat weet ik nog niet. Ik lees het recept en zoek de juiste pan, want de andere is te klein.
   it: Non lo so ancora. Leggo la ricetta e cerco la padella giusta, perché l'altra è troppo piccola.
   pron.it: dat we‣t Ik noχ nit. Ik le‣s ët rë*ssèpt* èn zug dë *yœi*stë pan, wan dë *an*dërë Is të klèin.
+  en: I don't know that yet. I'm reading the recipe and looking for the right pan, because the other one is too small.
+  pron.en: dat way‣t ik nOχ neet. ik lay‣ss ët rë*ssehpt* ehn zoog dë *yœï*stë pan, wan dë *an*dërë iss të klehïn.
 - Wat eten we dan vanavond, misschien?
   it: Allora, cosa mangiamo stasera, forse?
   pron.it: wat *e‣*të wë dan va*na‣*vont, mIs*χin*?
+  en: What are we eating tonight, then, maybe?
+  pron.en: wat *ay‣*të wë dan va*na‣*vOnt, mis*χeen*?
 - Vanavond eten we brood, denk ik. Dat is makkelijk en snel.
   it: Stasera mangiamo pane, credo. È facile e veloce.
   pron.it: va*na‣*vont *e‣*të wë bro‣t, dènk Ik. dat Is *ma*këlëk èn snèl.
+  en: Tonight we're eating bread, I think. That's easy and quick.
+  pron.en: va*na‣*vOnt *ay‣*të wë broh‣t, dehnk ik. dat iss *ma*këlëk ehn snehl.
 - Brood? Maar je kookt toch?
   it: Pane? Ma non stai cucinando?
   pron.it: bro‣t? ma‣r yë ko‣k toχ?
+  en: Bread? But you're cooking, aren't you?
+  pron.en: broh‣t? ma‣r yë koh‣k tOχ?
 - Ja. Het recept is in het Frans.
   it: Sì. La ricetta è in francese.
   pron.it: ya‣. ët rë*ssèpt* Is In ët frans.
+  en: Yes. The recipe is in French.
+  pron.en: ya‣. ët rë*ssehpt* iss in ët frans.
 
 sounds.it:
 1. La r si scrive r anche nella pronuncia figurata, e in olandese si sente sempre, anche in fondo alla parola: recept, Frans. Non saltarla, come fa chi è abituato alle parole italiane che finiscono in vocale.
+
+sounds.en:
+1. The r is always said in Dutch, also after a vowel and at the end of a word, where many English speakers drop it, as in car or more. Hear it in recept (rë*ssehpt*) and Frans (frans): a light tap of the tongue, or an r in the throat, but never dropped.
 
 notes.it:
 1. Hoi, met mij: hoi è il ciao della lezione 2. Al telefono met mij, alla lettera "con me", vuol dire "sono io". Chi risponde dice il proprio nome, come vedrai nella cultura.
@@ -48,29 +69,52 @@ notes.it:
 7. Brood? Maar je kookt toch?: maar qui vuol dire "ma", e toch chiede conferma, come in ze houdt toch van geld (lezione 9). Qui je viene prima del verbo, per questo la -t resta: je kookt. Il troncamento della -t vale solo quando je o jij vengono dopo.
 8. Het recept is in het Frans: Frans è il francese, come Italiaans è l'italiano (lezione 2). Davanti alla lingua l'olandese mette het, e l'italiano no: in het Frans è "in francese". La battuta è questa: la ricetta è in francese, e chi cucina non lo legge.
 
+notes.en:
+1. Hoi, met mij: hoi is "hi", the friendly greeting of lesson 2 (Hoi! Ik ben Luca). On the phone, met mij, literally "with me", means "it's me". Whoever answers gives their name, as the culture note shows.
+2. Wat doe je?: doen means "to do", and wat doe je? is "what are you doing?". The form for jij would be doet, but after the verb je drops the -t, as in woon je (lesson 5).
+3. Ik kook, wat kook je: koken means "to cook", and kook is the form for ik. Ik kook is "I cook" and "I'm cooking": Dutch uses one present for both, as ik werk is "I work" and "I'm working". After the verb je drops the -t again, as in kun je koken (lesson 11).
+4. Dat weet ik nog niet: weten means "to know" a fact, and the form for ik is weet. Nog niet is "not yet": nog is "still" or "yet".
+5. Ik lees het recept: lezen means "to read". Recept, "recipe", is a het-word, like het station (lesson 4): learn it with its article.
+6. Vanavond eten we brood, denk ik: vanavond, "tonight", opens the sentence, so the verb eten comes second, before we, as in dan drinken we (lesson 13). English keeps the subject first: "Tonight we're eating bread". Denk ik, "I think", is tacked on at the end, and there too the verb comes first: denk ik.
+7. Brood? Maar je kookt toch?: maar means "but" here, and toch asks for agreement, like "aren't you?", as in ze houdt toch van geld (lesson 9). Je comes before the verb, so the -t stays: je kookt. The -t drops only when je or jij comes after the verb.
+8. Het recept is in het Frans: Frans means "French", as Italiaans means "Italian" (lesson 2). English puts no article before a language, but Dutch puts het: in het Frans is "in French". The joke: the recipe is in French, and the cook does not read French.
+
 ex1:
 - Hij leest het recept in de keuken.
   it: Legge la ricetta in cucina.
+  en: He reads the recipe in the kitchen.
 - Wat eet je vanavond?
   it: Cosa mangi stasera?
+  en: What are you eating tonight?
 - Dat weet ik niet.
   it: Non lo so.
+  en: I don't know that.
 - Ik kook niet.
   it: Non cucino.
+  en: I'm not cooking.
 - Wat doe je nu?
   it: Che fai adesso?
+  en: What are you doing now?
 
 ex2:
 - Ik [kook] niet, ik eet brood.
   it: Non cucino, mangio pane.
+  en: I'm not cooking, I'm eating bread.
 - Ik [lees] het recept.
   it: Leggo la ricetta.
+  en: I'm reading the recipe.
 - Ik eet [nog] geen brood.
   it: Non mangio ancora pane.
+  en: I'm not eating any bread yet.
 - [Vanavond] eten we brood.
   it: Stasera mangiamo pane.
+  en: Tonight we're eating bread.
 - Dat recept is [makkelijk].
   it: Quella ricetta è facile.
+  en: That recipe is easy.
 
 culture.it:
 Nei Paesi Bassi, al telefono, non si dice "pronto": si risponde con il proprio cognome, preceduto da met. Chi risponde dice "Met Jansen", e chi chiama capisce subito di avere il numero giusto. Tra parenti e amici, chi chiama può dire solo il proprio nome, come nella nostra scena: met mij, sono io. Il nome arriva prima di qualsiasi saluto: al telefono, dunque, si sente Met Jansen.
+
+culture.en:
+In the Netherlands, on the phone, people answer with their own surname, preceded by met: whoever answers says "Met Jansen", and the caller knows at once that they have the right number. Among relatives and friends the caller can simply say met mij, as in this lesson's scene: "it's me". The name comes before any greeting, so on the phone the first words you hear are "Met Jansen".

@@ -5,38 +5,59 @@ bases: it en
 == 18 A1
 numeral: Achttiende les
 numeral.pron.it: *aχ*tindë lès
+numeral.pron.en: *aχ*teendë lehss
 title: Zullen we uitgaan?
 title.it: Usciamo?
+title.en: Shall we go out?
 
 voices: f m f m f m f m
 dialogue:
 - Het is een hele lange week. Ik heb zin in een geweldige avond. Zullen we vanavond uitgaan?
   it: È una settimana lunghissima. Ho proprio voglia di una bella serata. Usciamo stasera?
   pron.it: ët Is ën *he‣*lë *lang*ë we‣k. Ik hèp sIn In ën χë*wèl*dëχë *a‣*vont. *zœ*lë wë va*na‣*vont *œit*χan?
+  en: It's been a whole long week. I fancy a wonderful evening. Shall we go out tonight?
+  pron.en: ët iss ën *hay‣*lë *lang*ë way‣k. ik hehp sin in ën χë*wehl*dëχë *a‣*vOnt. *zœ*lë wë va*na‣*vOnt *œït*χan?
 - Ik ben er blij mee. Het maakt mij niet uit. Waar naartoe?
   it: Ne sono contento. A me non importa. Dove andiamo?
   pron.it: Ig bèn ër blèi me‣. ët ma‣kt mèi nit œit. wa‣r nar*tu*?
+  en: I'm happy with that. It doesn't matter to me. Where to?
+  pron.en: ig behn ër blehï may‣. ët ma‣kt mehï neet œït. wa‣r nar*too*?
 - Zullen we Bram en Lotte uitnodigen, zoals vorige keer?
   it: Invitiamo Bram e Lotte, come l'altra volta?
   pron.it: *zœ*lë wë bram èn *lo*të *œit*nodëχë, zo*als* *fo‣*rëχë ke‣r?
+  en: Shall we invite Bram and Lotte, like last time?
+  pron.en: *zœ*lë wë bram ehn *lO*të *œït*nohdëχë, zoh*als* *foh‣*rëχë kay‣r?
 - Hem? Hij praat de hele avond over zijn auto, en over zijn werk.
   it: Lui? Parla tutta la sera della sua macchina e del suo lavoro.
   pron.it: hèm? hèi pra‣ dë *he‣*lë *a‣*vont *o‣*vër zèin *au*to, èn *o‣*vër zèin wèrk.
+  en: Him? He talks the whole evening about his car, and about his work.
+  pron.en: hehm? hehï pra‣ dë *hay‣*lë *a‣*vOnt *oh‣*vër zehïn *ow*toh, ehn *oh‣*vër zehïn wehrk.
 - En haar?
   it: E lei?
   pron.it: èn ha‣r?
+  en: And her?
+  pron.en: ehn ha‣r?
 - Zij praat ook over zijn auto, net als hij.
   it: Anche lei parla della sua macchina, proprio come lui.
   pron.it: zèi pra‣t o‣k *o‣*vër zèin *au*to, nèt als hèi.
+  en: She also talks about his car, just like him.
+  pron.en: zehï pra‣t oh‣k *oh‣*vër zehïn *ow*toh, neht als hehï.
 - Dan nodigen we ze maar niet uit, dat is beter voor iedereen.
   it: Allora non li invitiamo, è meglio per tutti.
   pron.it: da *no‣*dëχë wë zë ma‣r nit œit, dat Is *be‣*tër vo‣r ide*re‣n*.
+  en: Then we just don't invite them, that's better for everyone.
+  pron.en: da *noh‣*dëχë wë zë ma‣r neet œït, dat iss *bay‣*tër voh‣r eeday*ray‣n*.
 - Goed. Dan praat jij de hele avond over jouw auto.
   it: Bene. Allora parli tu tutta la sera della tua macchina.
   pron.it: χut. dan pra‣t yèi dë *he‣*lë *a‣*vont *o‣*vër yau *au*to.
+  en: Good. Then you talk the whole evening about your car.
+  pron.en: χoot. dan pra‣t yehï dë *hay‣*lë *a‣*vOnt *oh‣*vër yow *ow*toh.
 
 sounds.it:
 1. La au di auto è lo stesso dittongo della ou di houdt (lezione 9): un suono solo, scritto in due modi, come ij (lezione 2) ed ei (lezione 5). Si dice au, come nella parola italiana "auto".
+
+sounds.en:
+1. The au of auto is ow, figured *ow*toh: the ow of now, never the ow of show. It is the same sound as the ou of houdt (lesson 9), one sound written in two ways, like ij (lesson 1) and ei (lesson 5).
 
 notes.it:
 1. Zullen we vanavond uitgaan?: zullen we è una formula fissa per proporre: "usciamo?", "che ne dici se...?". Uitgaan vuol dire uscire. Qui il verbo coniugato è zullen, e uitgaan, all'infinito, resta intero in fondo alla frase. Quando invece è uitgaan a essere coniugato, si spezza in due parti e uit va in fondo: ga je vanavond uit?, "esci stasera?". Lo vedremo nella lezione 27.
@@ -48,26 +69,46 @@ notes.it:
 7. Dan nodigen we ze maar niet uit: ze è la forma debole di hen, "li, loro", per più persone: si dice ze, senza enfasi. Hen, la forma piena, si dice quando si mette in risalto. Uit va in fondo, come in uitgaan.
 8. Dan praat jij de hele avond over jouw auto: jouw è il tuo (lezione 9), e jij è il soggetto. La battuta: non invitano Bram e Lotte perché lui parla sempre della sua auto; ma la serata, a sentire l'amico, sarà uguale, perché anche chi propone di uscire parla solo della sua.
 
+notes.en:
+1. Zullen we vanavond uitgaan?: zullen we is a fixed phrase for a suggestion: "shall we ...?". Uitgaan, "to go out", is the infinitive, so it stays whole at the end of the sentence. Conjugated, it splits, with uit at the end, as in nodigen we ... uit (note 7).
+2. Waar naartoe?: naartoe means "to" or "towards", and waar is "where", so waar naartoe is "where to?". Naar, "to", you met in lesson 16 (naar mijn werk).
+3. Zullen we Bram en Lotte uitnodigen?: uitnodigen means "to invite". As with uitgaan, a conjugated uitnodigen splits, and uit goes to the end (see note 7).
+4. Hem? / En haar?: hem and haar are the object forms, "him" and "her", when they stand alone; you met hem in lesson 8 (ik neem hem). Hij and zij are the subjects, "he" and "she": hij praat, zij praat.
+5. Hij praat de hele avond over zijn auto: praten over means "to talk about". Hele is heel with the ending -e before a noun: de hele avond, "the whole evening". Heel without the -e is "very" before an adjective: heel mooi (lesson 5).
+6. Zij praat ook over zijn auto: zijn is "his" here, and haar is "her" (lesson 9): the joke is that she, too, talks about his car. Ook comes after the verb, praat ook, where English puts "also" before it: "she also talks".
+7. Dan nodigen we ze maar niet uit: ze is the weak form of hen, "them" for several people. It is said ze, without stress; hen, the full form, is used for emphasis. Uit goes to the end, as in uitnodigen (note 3).
+8. Dan praat jij de hele avond over jouw auto: jouw is "your", said to a friend (lesson 9), and jij is the subject. The joke: without Bram and Lotte, he says, she will be the one talking about her car all evening.
+
 ex1:
 - Zullen we koffie drinken?
   it: Beviamo un caffè?
+  en: Shall we have a coffee?
 - Ik praat niet over mijn auto.
   it: Non parlo della mia macchina.
+  en: I don't talk about my car.
 - Hij praat over zijn vrienden.
   it: Parla dei suoi amici.
+  en: He talks about his friends.
 - Zij praat de hele dag over haar vrienden.
   it: Parla tutto il giorno dei suoi amici.
+  en: She talks the whole day about her friends.
 - En jij? Ook?
   it: E tu? Anche tu?
+  en: And you, also?
 
 ex2:
 - Zullen we ook [uitgaan]?
   it: Usciamo anche noi?
+  en: Shall we also go out?
 - [Waar] ga je naartoe?
   it: Dove vai?
+  en: Where are you going?
 - Zullen we mijn vrienden [uitnodigen]?
   it: Invitiamo i miei amici?
+  en: Shall we invite my friends?
 - Zij praat de hele dag over [haar] hond.
   it: Parla tutto il giorno del suo cane.
+  en: She talks the whole day about her dog.
 - Ik praat [ook] over mijn werk.
   it: Anche io parlo del mio lavoro.
+  en: I also talk about my work.
