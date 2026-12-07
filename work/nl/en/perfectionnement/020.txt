@@ -6,49 +6,70 @@ bases: it en
 numeral: Twintigste les
 title: Het journaal (2)
 title.it: Il telegiornale (2)
+title.en: The news bulletin (2)
 voices: m m m m m m m m m m m m m m m m m m m m
 
 dialogue:
 - Sport: het amateurteam van het dorp heeft vanavond op de valreep gewonnen.
   it: Sport: la squadra amatoriale del paese ha vinto stasera all'ultimo momento.
+  en: Sport: the village's amateur team won at the last minute this evening.
 - Er kwamen zoveel toeschouwers dat er geen zitplaats meer was.
   it: Erano venuti tanti spettatori che non c'era più un posto a sedere.
+  en: So many spectators came that there was no seat left.
 - In de tachtigste minuut stond de spits buitenspel, maar de scheidsrechter zag het niet.
   it: All'ottantesimo minuto la punta era in fuorigioco, ma l'arbitro non se ne accorse.
+  en: In the eightieth minute the striker was offside, but the referee did not see it.
 - Het was duidelijk voor iedereen op de tribune, behalve voor de scheidsrechter.
   it: Era chiaro a tutti sulla tribuna, tranne che all'arbitro.
+  en: It was clear to everyone in the stand, except for the referee.
 - De verdediger van de tegenstander maakte per ongeluk een eigen doelpunt, en het dorp won met 2-1.
   it: Il difensore avversario segnò per errore un'autorete, e il paese vinse 2-1.
+  en: The opponents' defender scored an own goal by accident, and the village won 2-1.
 - De supporters juichten, en de spelers vielen elkaar in de armen, met tranen in de ogen.
   it: I tifosi esultavano, e i giocatori si abbracciarono, con le lacrime agli occhi.
+  en: The supporters cheered, and the players fell into each other's arms, with tears in their eyes.
 - Na afloop zei de trainer dat hij vooral blij was dat de wedstrijd niet in de verlenging was gegaan.
   it: Dopo la partita l'allenatore disse che era soprattutto contento che non si fosse andati ai supplementari.
+  en: After the match the coach said that he was mainly pleased that the match had not gone into extra time.
 - Hij was de hele week zenuwachtig en nergens anders mee bezig, zei hij.
   it: Per tutta la settimana era nervoso e non pensava ad altro, disse.
+  en: He was nervous all week and occupied with nothing else, he said.
 - Cultuur: morgen opent in het havenmuseum een kleine tentoonstelling over oude zeilschepen.
   it: Cultura: domani nel museo del porto si apre una piccola mostra sulle vecchie navi a vela.
+  en: Culture: tomorrow a small exhibition about old sailing ships will open in the harbour museum.
 - De kaarten kosten vijf euro, en wie een schip herkent, krijgt een gratis koffie.
   it: I biglietti costano cinque euro, e chi riconosce una nave riceve un caffè gratis.
+  en: The tickets cost five euros, and whoever recognises a ship gets a free coffee.
 - De tentoonstelling blijft het hele seizoen open, en er zijn rondleidingen voor kinderen.
   it: La mostra resta aperta per tutta la stagione, e ci sono visite guidate per i bambini.
+  en: The exhibition stays open for the whole season, and there are guided tours for children.
 - Het weer: de wind komt uit het westen en wordt vanavond krachtiger.
   it: Il tempo: il vento soffia da ovest e stasera diventa più forte.
+  en: Weather: the wind is coming from the west and will become stronger this evening.
 - Overdag blijft het droog, en tegen de avond vallen er enkele buien.
   it: Di giorno resta asciutto, e verso sera cadono alcuni rovesci.
+  en: During the day it will stay dry, and towards evening there will be a few showers.
 - Morgen: wisselend bewolkt, met kans op een bui in de middag.
   it: Domani: nuvole variabili, con possibilità di un rovescio nel pomeriggio.
+  en: Tomorrow: variable cloud, with a chance of a shower in the afternoon.
 - Nieuwsflits: brand in loods aan de rand van het dorp, niemand gewond.
   it: Notizia flash: incendio in un capannone ai margini del paese, nessun ferito.
+  en: News flash: fire in a warehouse on the edge of the village, nobody injured.
 - Gemeenteraad akkoord over nieuwe fietsenstalling.
   it: Consiglio comunale d'accordo sul nuovo deposito per le bici.
+  en: Municipal council agrees on new bicycle parking.
 - Verkeer: file op de snelweg weer opgelost.
   it: Traffico: coda in autostrada di nuovo risolta.
+  en: Traffic: traffic jam on the motorway cleared again.
 - Tot slot een lichte noot: een koe uit het polderdorp heeft een prijs gewonnen voor haar stiptheid bij het melken.
   it: Per finire una notizia leggera: una mucca di un paese del polder ha vinto un premio per la puntualità alla mungitura.
+  en: Finally, a light note: a cow from the polder village won a prize for her punctuality at milking.
 - Ze kreeg een rode strik en een applaus van de jury.
   it: Ha ricevuto un fiocco rosso e un applauso dalla giuria.
+  en: She received a red bow and applause from the jury.
 - De boer zegt dat ze elke ochtend om half zes klaarstaat in de stal, en dat hij nog nooit hoefde te wachten.
   it: Il contadino dice che ogni mattina alle cinque e mezza lei è già pronta nella stalla, e che non ha mai dovuto aspettare.
+  en: The farmer says that every morning at half past five she stands ready in the cowshed, and that he has never had to wait.
 
 notes.it:
 1. Op de valreep (frase 1): vuol dire "all'ultimo momento", alla lettera "sulla passerella", il gradino più basso di una nave. Esempio: Hij kwam op de valreep, "arrivò all'ultimo momento".
@@ -66,26 +87,52 @@ notes.it:
 13. Tot slot een lichte noot (frase 18): tot slot è "per finire", e lichte noot, "notizia leggera", è un'espressione dei telegiornali. Stiptheid è "puntualità", da stipt, "puntuale".
 14. Hoefde te wachten (frase 20): hoeven più te e l'infinito vuol dire "dover" in senso di necessità, e di solito si usa nella forma negativa: niet hoeven, "non dover". Nella frase, nog nooit hoefde te wachten, è "non ha mai dovuto aspettare". Ricorda: u hoeft niet te lachen, "non c'è bisogno che rida" (Fondamenti, lezione 60).
 
+notes.en:
+1. Op de valreep (sentence 1): means "at the last minute", "just in time"; literally "on the ship's gangway", the last way on board before the ship leaves. English has the sense without the image: "at the last minute", "at the eleventh hour". Example: Hij haalde de trein op de valreep, "He caught the train at the last minute."
+2. Buitenspel staan (sentence 3): in football it means "to be offside"; figuratively it means "to be left out". Example: Zij stond buitenspel bij het overleg, "She was left out of the meeting."
+3. Een eigen doelpunt (sentence 5): een eigen doelpunt is "an own goal"; figuratively it is a mistake that harms the one who makes it, and English uses "to score an own goal" in the same way. Example: Met die opmerking heeft hij een eigen doelpunt gemaakt, "With that remark he scored an own goal."
+4. In de verlenging gaan (sentence 7): means "to go into extra time". Was gegaan is the past perfect, with zijn, because gaan names a movement: "had gone". Example: Het veer was al vertrokken, "The ferry had already left."
+5. Cultuur: morgen opent (sentence 9): headings such as Cultuur, Weer, Sport and Verkeer end in a colon and introduce each item. Morgen opent is the Dutch present with a future sense, so English says "will open". In het havenmuseum is "in the harbour museum".
+6. De kaarten (sentence 10): kaarten, the plural, are tickets for a show. Kaart is "card" or "map", and kaartje is "ticket" (lesson 13, note 9). Example: Ik heb twee kaarten voor het concert, "I have two tickets for the concert."
+7. Het weer: de wind komt uit het westen (sentence 12): uit het westen is "from the west", said of the direction of the wind. Krachtiger is the comparative of krachtig, "stronger". Wordt krachtiger is "will become stronger", as werden with a comparative is "became" or "will become".
+8. Overdag, tegen de avond (sentence 13): overdag is "during the day", tegen de avond is "towards evening". Een bui is "a shower", and its plural is buien. Example: Vanochtend vielen er buien, "This morning there were showers."
+9. Wisselend bewolkt (sentence 14): wisselend, "variable", describes a sky that changes between cloud and sun. Kans op is "a chance of". Example: Er is kans op sneeuw, "There is a chance of snow."
+10. Brand in loods (sentence 15): in Dutch headlines the article and the verb are dropped, and English headlines do the same: Brand in loods is "fire in a warehouse". Example: Storm in de nacht, school gesloten, "Storm in the night, school closed."
+11. Gemeenteraad akkoord over (sentence 16): akkoord, "agreed", takes over with the subject of the agreement: akkoord over nieuwe fietsenstalling is "agreed on new bicycle parking". The headline has no article. Gemeenteraad is "municipal council", and fietsenstalling is "bicycle parking", from fiets, "bicycle", and stalling, "storage".
+12. File ... opgelost (sentence 17): in the headline the participle opgelost stands for the verb: "cleared". Verkeer is a heading like Sport and Cultuur. File is "traffic jam" everywhere in this lesson.
+13. Tot slot een lichte noot (sentence 18): tot slot is "finally", as in lesson 19, note 11. A lichte noot, "a light note", introduces a cheerful item; English says "on a lighter note". Stiptheid is "punctuality", from stipt, "punctual". Example: Hij is altijd stipt, "He is always punctual."
+14. Hoefde te wachten (sentence 20): hoeven with te and an infinitive means "to need to", and is almost always negative: niet hoeven, "not to have to". In the sentence, nog nooit hoefde te wachten is "has never had to wait". Remember u hoeft niet te lachen, "you don't have to smile" (Foundation, lesson 60).
+
 ex1:
 - Het dorp won op de valreep, na een wedstrijd van negentig minuten.
   it: Il paese ha vinto all'ultimo momento, dopo una partita di novanta minuti.
+  en: The village won at the last minute, after a ninety-minute match.
 - Hij staat buitenspel bij elke beslissing van de club.
   it: È tagliato fuori da ogni decisione del club.
+  en: He is left out of every decision of the club.
 - Het weer: de wind komt uit het zuiden en wordt morgen krachtiger.
   it: Il tempo: il vento soffia da sud e domani diventa più forte.
+  en: Weather: the wind is coming from the south and will become stronger tomorrow.
 - Gemeente akkoord over de nieuwe bushalte.
   it: Il comune è d'accordo sulla nuova fermata dell'autobus.
+  en: Municipality agrees on the new bus stop.
 - Morgen opent in het museum een tentoonstelling over vogels.
   it: Domani nel museo si apre una mostra sugli uccelli.
+  en: Tomorrow an exhibition about birds will open in the museum.
 
 ex2:
 - Hij kwam [op] de valreep naar de vergadering.
   it: Arrivò all'ultimo momento alla riunione.
+  en: He came to the meeting at the last minute.
 - De wedstrijd ging in de [verlenging].
   it: La partita andò ai supplementari.
+  en: The match went into extra time.
 - Er is kans op een [bui] in de middag.
   it: Nel pomeriggio c'è la possibilità di un rovescio.
+  en: There is a chance of a shower in the afternoon.
 - Verkeer: file weer [opgelost].
   it: Traffico: coda di nuovo risolta.
+  en: Traffic: traffic jam cleared again.
 - De koe heeft een prijs [gewonnen].
   it: La mucca ha vinto un premio.
+  en: The cow won a prize.

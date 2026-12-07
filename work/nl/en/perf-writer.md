@@ -126,3 +126,11 @@ course, not two, as a Perfectionnement follows its Foundation book.
 - A "(lesson N, note M)" reference must point to a note that treats the very point cited: zit te wachten does not explain te between a separable prefix and the verb (vol te houden). Do not copy agreement or register claims from the Italian note (noch ... noch "agrees with the nearer item") unless you can check them.
 - In a revision lesson the expression list repeats the lesson's own form "(lesson N, note M)", and the English column of a table translates the row as a phrase (naar verwachting = "according to the forecast", not "is expected to").
 - A note's sentence numbers list every sentence that holds the expression (volhouden is in sentences 3 and 16), and a dialogue line that glosses a word for Italian readers (kaartje, kaart) glosses it for English readers too.
+
+## Rules added after week 3
+
+- Never leave a word of another base in an English note ("an own goal is an autorete"), and never claim "the English image is different" without checking: English also says "to score an own goal", "empty-handed", "to jump the gun".
+- Two Dutch words never share one English word and none stays Dutch in a line: veer is "ferry service" and pont "ferry" (never "the crew of the pont"); a source phrase like "Sanne is always a step behind the facts" is put in real English ("one step behind").
+- Keep a quote's structure as in the Dutch: Wanneer de politie weg is, zegt Sanne ...: "Alles liep op rolletjes." has the quotation after the colon, not around the whole sentence.
+- A headline in a lesson or table keeps the Dutch headline form in English (no article the Dutch lacks: "Traffic: traffic jam cleared again"), and a Dutch present with a future sense in a weather or news line is "is coming ... will become", never mixed.
+- A note's explanation of a Dutch word is checked, not inherited: no "palace" for the Mauritshuis, no "set phrase in bulletins", no "takes over with its subject"; give the plain sense or cut it.
