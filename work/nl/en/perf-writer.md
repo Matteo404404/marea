@@ -150,3 +150,11 @@ course, not two, as a Perfectionnement follows its Foundation book.
 - Check every claim that English "has the same image / the same beat / the same song" (voor de neus, "For he's a jolly good fellow" as the birthday song) or "no particle" (English has phrasal verbs); cut it when unsure. Do not call a verse form "subjunctive" or "not subjunctive" without a source: say what English says.
 - A "(lesson N)" quotation must be the quoted words, not another line of the lesson: Zeeland is first in lesson 4, not 2; and a revision table has no Italian ("Italian uses the subjunctive every day") left in its intro.
 - Idiomatic English for a reflexive or poetic phrase: zich iets in het hoofd halen is "put it into one's head", wind in mijn rug "at my back", haal je die trein nog? "will you still catch that train?"; never "taken into his head now".
+
+## Rules added after week 6
+
+- An English idiom is never carried over from the Italian note's "same image": "two left hands" is not English (it is "all thumbs"), "to stand to reason" fits only a that-clause (otherwise "obvious"), and van de hand doen has a hand in English ("get it off one's hands"). Put the literal sense in brackets once where the lesson's joke needs it.
+- had niet hoeven is "needn't have" (done and unneeded), hoefde niet te "didn't need to" (plain fact); say they are kept apart in English, never that "didn't have to" serves for both. A modal gives "needn't have braked", not "didn't need to brake".
+- A note's example must be true English for its Dutch ("Ik begrijp het pas nu" is "I understand it only now", not "until now"; "Het lezen is leuk" is not "fun": leuk is "nice"), and a grammar claim (ordinals "take -e before a noun") is checked against the Dutch word before it is copied.
+- A heading's sentence numbers list every sentence with the word (dagboek 7, 16, 19; achterhuis 10, 17, 19; dan 3, 5, 10, 20; rechts and links 20 to 23), and the expression list repeats them; one English word per Dutch noun (back annex everywhere).
+- Do not add words the Dutch lacks ("UNESCO's" in ex2, "you hear" for klinken, "I'm sure"), and check the voices letters against the speakers (lesson 38 had Lotte's and Rik's lines 20 and 21 swapped).
