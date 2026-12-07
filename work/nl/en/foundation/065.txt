@@ -5,54 +5,84 @@ bases: it en
 == 65 B1
 numeral: Vijfenzestigste les
 numeral.pron.it: vèifën*zè*stëχstë lès
+numeral.pron.en: vehïfën*zeh*stëχstë lehss
 title: De polder
 title.it: Il polder
+title.en: The polder
 
 voices: f f f f f f f f f f f f f f f
 dialogue:
 - Ongeveer een kwart van Nederland ligt onder het zeeniveau.
   it: Circa un quarto dei Paesi Bassi si trova sotto il livello del mare.
   pron.it: onχë*ve‣r* … kwart … *se‣*nivo
+  en: About a quarter of the Netherlands lies below sea level.
+  pron.en: Onχë*vay‣r* … kwart … *say‣*neevoh
 - Dat klinkt vreemd, maar het is waar.
   it: Sembra strano, ma è vero.
   pron.it: … fre‣mt …
+  en: That sounds strange, but it's true.
+  pron.en: … fray‣mt …
 - Veel stukken van het land waren vroeger meren, met hun eigen vissers.
   it: Molte parti del paese erano un tempo laghi, con i loro pescatori (con i loro propri pescatori).
   pron.it: … *stœ*kë … hœn … *vI*ssërs
+  en: Many parts of the land were lakes in the old days, with their own fishermen.
+  pron.en: … *stœ*kë … hœn … *vi*ssërs
 - Met molens werd het water uit de meren gepompt, dag en nacht. Dat was zwaar werk, en het was nooit rustig.
   it: Con i mulini a vento l'acqua dei laghi veniva pompata via, giorno e notte. Era un lavoro duro (zwaar werk = lavoro pesante), e non era mai tranquillo.
   pron.it: … *mo‣*lëns … χë*pompt* …
+  en: With windmills the water was pumped out of the lakes, day and night. That was hard work, and it was never quiet.
+  pron.en: … *moh‣*lëns … χë*pOmpt* …
 - Later kwamen er pompen op stoom en elektriciteit.
   it: Più tardi arrivarono pompe a vapore e pompe elettriche (più tardi vennero pompe su vapore e elettricità).
   pron.it: *la‣*tër *kwa‣*më … *pom*pë … sto‣m … elèktrissi*tèit*
+  en: Later there came pumps running on steam and electricity.
+  pron.en: *la‣*tër *kwa‣*më … *pOm*pë … stoh‣m … aylehktreessee*tehït*
 - Een polder is een stuk land dat drooggelegd is.
   it: Un polder è un terreno che è stato prosciugato.
   pron.it: … *pol*dër … *dro‣*χëlèχt …
+  en: A polder is a piece of land that has been drained.
+  pron.en: … *pOl*dër … *droh‣*χëlehχt …
 - Veel polders liggen lager dan het zeeniveau.
   it: Molti polder sono più bassi del livello del mare (molti polder giacciono più bassi del livello del mare).
   pron.it: … *pol*dërs … *la‣*χër …
+  en: Many polders lie lower than sea level.
+  pron.en: … *pOl*dërs … *la‣*χër …
 - Een gemaal is een gebouw met grote pompen.
   it: Un gemaal è un edificio con grandi pompe (een gemaal = un impianto idrovoro).
   pron.it: … χë*ma‣l* … χë*bau* …
+  en: A pumping station is a building with large pumps.
+  pron.en: … χë*ma‣l* … χë*bow* …
 - Dijken houden het water tegen, zoals een muur van aarde.
   it: Le dighe trattengono l'acqua, come un muro di terra (le dighe tengono l'acqua contro).
   pron.it: *dèi*kë *hau*dë … mü‣r … *a‣r*dë
+  en: Dikes hold the water back, like a wall of earth.
+  pron.en: *dehï*kë *how*dë … mü‣r … *a‣r*dë
 - Zonder dijken zou een groot deel van het land onder water staan.
   it: Senza dighe gran parte del paese sarebbe sott'acqua (sotto acqua starebbe).
   pron.it: *zon*dër … de‣l …
+  en: Without dikes a large part of the land would be under water.
+  pron.en: *zOn*dër … day‣l …
 - Daarom is er altijd de hulp van iedereen nodig.
   it: Perciò serve sempre l'aiuto di tutti (serve sempre aiuto da tutti).
+  en: That is why everyone's help is always needed.
 - De waterschappen zijn er al heel lang.
   it: I consorzi delle acque ci sono da moltissimo tempo.
   pron.it: … *wa‣*tërsχapë …
+  en: The water boards have been there for a very long time.
+  pron.en: … *wa‣*tërsχapë …
 - Men zegt dat God de wereld heeft gemaakt, maar dat de Nederlanders Nederland hebben gemaakt.
   it: Si dice che Dio abbia fatto il mondo, ma che gli olandesi abbiano fatto i Paesi Bassi.
   pron.it: mèn … χot … *we‣*rëlt … *ne‣*dërlandërs …
+  en: People say that God made the world, but that the Dutch made the Netherlands.
+  pron.en: mehn … χO … *way‣*rëlt … *nay‣*dërlandërs …
 - Er staan nog altijd gemalen die het water wegpompen.
   it: Ci sono ancora impianti idrovori che pompano via l'acqua (stanno ancora dei gemalen che l'acqua via-pompano).
   pron.it: … χë*ma‣*lë … *wèχ*pompë
+  en: There are still pumping stations that pump the water away.
+  pron.en: … χë*ma‣*lë … *wehχ*pOmpë
 - Nederland is dus voor een groot deel door de mensen gemaakt.
   it: I Paesi Bassi, quindi, sono in gran parte opera degli uomini.
+  en: So the Netherlands has been made, for a large part, by the people.
 
 notes.it:
 1. ligt onder het zeeniveau: liggen, "giacere, trovarsi" (lezione 17); zeeniveau è il livello del mare, da zee, mare, e niveau, livello.
@@ -65,26 +95,47 @@ notes.it:
 8. Men zegt dat God ... heeft gemaakt: men zegt, "si dice", è una forma che ritroverai nella lezione 81; gemaakt, "fatto", l'hai visto nella lezione 36.
 9. Er staan nog altijd gemalen die het water wegpompen: gemaal, al plurale gemalen, è l'impianto che pompa l'acqua; die si usa per il plurale e il verbo va in fondo.
 
+notes.en:
+1. ligt onder het zeeniveau: liggen, "to lie" (lesson 17), says where a place is, so ligt is "lies"; zeeniveau is "sea level", from zee, "sea".
+2. vroeger and waren: vroeger is "in the old days" (lesson 38); waren, "were", is the simple past of zijn, "to be"; meren is the plural of meer, "lake".
+3. Met molens werd het water uit de meren gepompt: werd gepompt is the past passive, "was pumped", as in Het werd in 1642 door Rembrandt geschilderd (lesson 64); molen, "windmill", is a cousin of English "mill".
+4. Later kwamen er pompen: kwamen is the plural simple past of komen, "to come", whose singular is kwam (lesson 41), and it stands second after later; er has no place meaning here and sits in front of the new subject pompen.
+5. Een polder is een stuk land dat drooggelegd is: dat opens a relative clause, so the verb goes last: drooggelegd is, the participle of droogleggen, "to drain", and is comes at the very end.
+6. Dijken houden het water tegen: tegenhouden is a separable verb, "to hold back": houden stays second and tegen goes to the end, as English phrasal verbs do in "hold the water back"; de dijk, "dike", is the bank along the sea and the rivers, and English has the same word.
+7. Zonder dijken zou een groot deel van het land onder water staan: zou with the infinitive is "would", here "would be under water"; onder water staan, literally "to stand under water", means "to be under water".
+8. Men zegt dat God ... heeft gemaakt: men zegt is "people say", where men is a general word, not a person; heeft gemaakt is the perfect of a finished event, which English gives as the simple past, "made"; gemaakt is the participle of maken, "to make".
+9. Er staan nog altijd gemalen die het water wegpompen: gemalen is the plural of gemaal, "pumping station"; die opens the relative clause, so wegpompen, "pump away", goes to the end as one verb, with weg joining it.
+
 ex1:
 - Ongeveer een kwart van het land ligt lager dan de zee.
   it: Circa un quarto del paese è più basso del mare.
+  en: About a quarter of the land lies lower than the sea.
 - Vroeger was er hier een meer.
   it: Una volta qui c'era un lago.
+  en: In the old days there was a lake here.
 - Dat land is drooggelegd.
   it: Quella terra è stata prosciugata.
+  en: That land has been drained.
 - Het water wordt hier uit de polder gepompt.
   it: Qui l'acqua viene pompata fuori dal polder.
+  en: The water is pumped out of the polder here.
 - Ik woon in een polder.
   it: Vivo in un polder.
+  en: I live in a polder.
 
 ex2:
 - Zonder dijken [staat] veel land onder water.
   it: Senza dighe molta terra è sott'acqua.
+  en: Without dikes a lot of land is under water.
 - Het water werd door een molen [gepompt].
   it: L'acqua veniva pompata da un mulino.
+  en: The water was pumped by a windmill.
 - Later [kwam] er een gemaal.
   it: Più tardi arrivò un impianto idrovoro.
+  en: Later there came a pumping station.
 - Een meer is een stuk [water].
   it: Un lago è un pezzo d'acqua.
+  en: A lake is a piece of water.
 - Men zegt dat hij het huis heeft [gemaakt].
   it: Si dice che abbia fatto lui la casa.
+  en: People say that he made the house.

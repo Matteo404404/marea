@@ -5,54 +5,84 @@ bases: it en
 == 64 B1
 numeral: Vierenzestigste les
 numeral.pron.it: virën*zè*stëχstë lès
+numeral.pron.en: veerën*zeh*stëχstë lehss
 title: De Nachtwacht
 title.it: La Ronda di notte
+title.en: The Night Watch
 
 voices: f m m f m f m f m f m m f m f
 dialogue:
 - Dit schilderij wordt elk jaar door miljoenen mensen bekeken, uit de hele wereld.
   it: Questo quadro ogni anno viene guardato da milioni di persone, da tutto il mondo.
   pron.it: … sχIldë*rèi* … èlk … mIl*yu*në … bë*ke‣*kë … *we‣*rëlt
+  en: This painting is looked at every year by millions of people from all over the world.
+  pron.en: … sχildë*rehï* … ehlk … mil*yoo*në … bë*kay‣*kë … *way‣*rëlt
 - Ik ben er nog nooit geweest, maar het moet prachtig zijn, zoals iedereen zegt.
   it: Non ci sono mai stato (ci sono ancora mai stato), ma dev'essere bellissimo, come dicono tutti.
   pron.it: … *praχ*tëχ …
+  en: I've never been there, but it must be magnificent, as everyone says.
+  pron.en: … *praχ*tëχ …
 - Het schilderij waar iedereen naar kijkt?
   it: Il quadro che tutti guardano?
   pron.it: … kèikt
+  en: The painting that everyone looks at?
+  pron.en: … kehïkt
 - Ja. Het werd in 1642 door Rembrandt geschilderd, toen hij al heel beroemd was, en het is ontzettend groot.
   it: Sì. Fu dipinto da Rembrandt nel 1642, quando era già famosissimo, ed è enorme.
   pron.it: … *rèm*brant χës*χIl*dërt … bë*rumt* … ont*zè*tënt …
+  en: Yes. It was painted by Rembrandt in 1642, when he was already very famous, and it is enormous.
+  pron.en: … *rehm*brant χës*χil*dërt … bë*roomt* … Ont*zeh*tënt …
 - Echt? Wordt het ook bewaakt?
   it: Davvero? Viene sorvegliato anche?
   pron.it: … bë*wa‣kt*
+  en: Really? Is it guarded too?
+  pron.en: … bë*wa‣kt*
 - Het wordt dag en nacht bewaakt, ook als het museum dicht is, want het is erg belangrijk voor de stad.
   it: Viene sorvegliato giorno e notte, anche quando il museo è chiuso, perché è molto importante per la città.
   pron.it: … naχd … *mü*zeœm …
+  en: It is guarded day and night, also when the museum is closed, because it is very important to the city.
+  pron.en: … naχd … *mü*zayœm …
 - Door wie, als het museum dicht is?
   it: Da chi, quando il museo è chiuso?
+  en: By whom, when the museum is closed?
 - Door hem daar, op die plek bij de deur, die daar al een tijdje zit.
   it: Da quell'uomo lì, in quel punto vicino alla porta, che sta seduto lì da un po' (da lui lì, su quel posto vicino alla porta).
   pron.it: … dø‣r …
+  en: By him there, at that spot by the door, who has been sitting there for a while.
+  pron.en: … dø‣r …
 - Hij slaapt.
   it: Dorme.
   pron.it: … sla‣pt
+  en: He's sleeping.
+  pron.en: … sla‣pt
 - Hij is moe, want hij heeft de hele nacht gewerkt.
   it: È stanco, perché ha lavorato tutta la notte.
   pron.it: … χë*wèrkt*
+  en: He's tired, because he worked all night.
+  pron.en: … χë*wehrkt*
 - Dat is op dit moment niet goed, echt niet.
   it: Non va bene in questo momento, per niente (questo non è buono in questo momento).
+  en: That's not good at the moment, really not.
 - En wie bewaakt het dan, als hij slaapt?
   it: E allora chi la sorveglia, mentre lui dorme?
+  en: And who guards it then, when he's sleeping?
 - Niemand, vandaag.
   it: Nessuno, oggi.
+  en: Nobody, today.
 - Niemand?
   it: Nessuno?
+  en: Nobody?
 - Ja. Dan wordt de Nachtwacht vandaag door u bewaakt.
   it: Sì. Allora oggi la Ronda di notte viene sorvegliata da lei.
   pron.it: … *naχ*twaχt …
+  en: Yes. Then the Night Watch is guarded by you today.
+  pron.en: … *naχ*twaχt …
 
 sounds.it:
 1. Schilderij: sch si dice sχ, la s seguita dalla χ di gola; l'accento cade sull'ultima sillaba, come in tutte le parole in -erij, e ij si legge èi: sχIldë*rèi*.
+
+sounds.en:
+1. The sch of schilderij is sχ, the s followed by the throat χ, never sk or sh; the -erij ending takes the stress on its last syllable, and ij is ehï: sχildë*rehï*.
 
 notes.it:
 1. wordt ... bekeken: è il passivo, con worden e il participio in fondo alla frase; come wordt vervolgd (lezione 57), vuol dire "viene guardato", e il participio bekeken resta alla fine.
@@ -63,29 +93,51 @@ notes.it:
 6. Door hem daar: dopo door si usa hem, la forma di hij dopo una preposizione; daar, "lì" (lezione 4).
 7. Dan wordt de Nachtwacht vandaag door u bewaakt: dopo dan il verbo wordt viene subito, al secondo posto, e bewaakt va in fondo; la battuta sta nel fatto che il custode dorme, quindi la sorveglianza passa al visitatore.
 
+notes.en:
+1. Dit schilderij wordt ... bekeken: worden with the participle makes the passive, "is looked at"; the participle bekeken, from bekijken, "to look at" (lesson 17), goes to the end, as in wordt vervolgd (lesson 57), "to be continued".
+2. door miljoenen mensen: door means "by" and introduces who does the action, as in "is looked at by millions of people"; miljoenen is the plural of miljoen, close to English "million".
+3. Het schilderij waar iedereen naar kijkt: waar ... naar points back to the painting, "the painting that everyone looks at"; naar stands just before kijkt, which stays at the end, and English leaves "at" last in this phrase too. Waar with a preposition was in Waar denk je aan? (lesson 59).
+4. Het werd in 1642 door Rembrandt geschilderd: worden, "to become", also makes the passive: werd is its simple past, so werd geschilderd is "was painted"; geschilderd is the participle of schilderen, "to paint" (lesson 26).
+5. Het wordt dag en nacht bewaakt: bewaken, "to guard", shares its root with wacht, the English "watch", as in Nachtwacht, "the Night Watch".
+6. Door hem daar: after door, hij becomes hem, as English "him" does after "by": door hem is "by him". Daar, "there", is as in Daar, links (lesson 4).
+7. Dan wordt de Nachtwacht vandaag door u bewaakt: after dan the verb wordt comes second, before its subject de Nachtwacht, and bewaakt goes last; English keeps the subject before the verb after "then": "Then the Night Watch is guarded by you today". The joke is that the guard is asleep, so the watch passes to the visitor.
+
 ex1:
 - Dit schilderij wordt door veel mensen bekeken.
   it: Questo quadro viene guardato da molta gente.
+  en: This painting is looked at by many people.
 - Wie heeft dit schilderij gemaakt?
   it: Chi ha fatto questo quadro?
+  en: Who made this painting?
 - Het wordt elke dag bewaakt.
   it: Viene sorvegliato ogni giorno.
+  en: It is guarded every day.
 - Van wie is dit schilderij?
   it: Di chi è questo quadro?
+  en: Whose is this painting?
 - Hoeveel mensen zijn hier per dag?
   it: Quante persone ci sono qui al giorno?
+  en: How many people are here per day?
 
 ex2:
 - Het schilderij wordt elke avond [bewaakt].
   it: Il quadro viene sorvegliato ogni sera.
+  en: The painting is guarded every evening.
 - Dit schilderij werd door een vriend [geschilderd].
   it: Questo quadro fu dipinto da un amico.
+  en: This painting was painted by a friend.
 - Het schilderij wordt vandaag door veel mensen [bekeken].
   it: Il quadro oggi viene guardato da molta gente.
+  en: The painting is looked at by many people today.
 - [Door] wie?
   it: Da chi?
+  en: By whom?
 - Het schilderij wordt vandaag door [hem] bewaakt.
   it: Oggi il quadro viene sorvegliato da lui.
+  en: The painting is guarded by him today.
 
 culture.it:
 La Ronda di notte, finita da Rembrandt nel 1642, è il quadro più famoso del Rijksmuseum di Amsterdam. Il titolo non è suo: il quadro mostra, di giorno, la milizia civica del capitano Frans Banninck Cocq, e il nome Nachtwacht arrivò più tardi, quando la vernice scurita dal tempo fece sembrare la scena notturna. Nel 1715, per farlo entrare in una sala del municipio di Amsterdam, il quadro fu tagliato su tutti i lati. Nel 2019 è cominciato un grande restauro, l'Operatie Nachtwacht, fatto in una cabina di vetro davanti ai visitatori.
+
+culture.en:
+The Night Watch, finished by Rembrandt in 1642, is the most famous painting in the Rijksmuseum in Amsterdam. The title is not his: the painting shows the civic guard of captain Frans Banninck Cocq in daylight, and the name Night Watch came later, when the varnish, darkened by time, made the scene look like night. In 1715, to fit it into a room in Amsterdam's town hall, the painting was cut on all sides. In 2019 a great restoration began, Operatie Nachtwacht, carried out in a glass cabin in front of visitors.

@@ -6,48 +6,63 @@ bases: it en
 kind: revision
 numeral: Zeventigste les
 numeral.pron.it: *ze‣*vëntëχstë lès
+numeral.pron.en: *zay‣*vëntëχstë lehss
 title: Herhaling
 title.it: Ripasso
+title.en: Revision
 
 dialogue:
 - Pardon, wacht u hier al lang?
   it: Scusi, aspetta qui da molto?
+  en: Excuse me, have you been waiting here long?
   refs: 1 4 13 23 25
 - Al twee uur.
   it: Già da due ore (già due ore).
+  en: For two hours already.
   refs: 6 10 25
 - Twee uur! Hebt u geen afspraak?
   it: Due ore! Non ha un appuntamento?
+  en: Two hours! Don't you have an appointment?
   refs: 6 10 68
 - Nee. Dat kon alleen via internet, en dat kan ik niet.
   it: No. Si poteva solo via internet, e io non lo so fare (questo poteva solo via internet, e questo posso io non).
+  en: No. That was only possible online, and I can't do that.
   refs: 24 68
 - Ik ook niet. Daarom ben ik hier.
   it: Neanch'io (io anche no). Per questo sono qui.
+  en: Me neither. That is why I'm here.
   refs: 52 62
 - Dan moeten we samen wachten.
   it: Allora dobbiamo aspettare insieme.
+  en: Then we have to wait together.
   refs: 13 44 52
 - Staat er nog iemand voor u?
   it: C'è ancora qualcuno davanti a lei (sta ancora qualcuno davanti a lei)?
+  en: Is there still anyone in front of you?
   refs: 8 15 48 55
 - Niemand. Het is vandaag heel stil.
   it: Nessuno. Oggi è molto tranquillo.
+  en: Nobody. It's very quiet today.
   refs: 12 51 60
 - En waarom is alles dicht?
   it: E perché è tutto chiuso?
+  en: And why is everything closed?
   refs: 9 54
 - Dat weet ik niet. Ik heb al gebeld.
   it: Non lo so. Ho già suonato.
+  en: I don't know that. I've already rung.
   refs: 15 25 36
 - Wacht. Welke dag is het vandaag?
   it: Aspetti. Che giorno è oggi?
+  en: Wait. What day is it today?
   refs: 13 16 22
 - 27 april.
   it: Il 27 aprile.
+  en: 27 April.
   refs: 69
 - Dan wachten we voor niets. Het is Koningsdag.
   it: Allora aspettiamo per niente. È il Koningsdag.
+  en: Then we're waiting for nothing. It's King's Day.
   refs: 10 13 69
 
 notes.it:
@@ -127,3 +142,83 @@ Il verbo finito è secondo nella frase principale e ultimo nella secondaria; par
 | 30 april | dertig april | 69 |
 
 Hai chiuso la decima settimana: le tabelle restano qui per quando hai un dubbio, e il resto lo ritrovi parlando.
+
+notes.en:
+You have done seventy lessons, and this week brought the passive, the conjunctions and the modal verbs. You do not need to learn them by heart: you need the tables when you have a doubt, and doubt is normal. Say the sentences aloud, even alone: that is how the language sticks.
+
+1. The passive: worden, zijn and door (lessons 57, 64, 66)
+
+| Form | English | Example | Lesson |
+|---|---|---|---|
+| wordt + participle | is (action in progress) | Het wordt dag en nacht bewaakt | 64 |
+| werd + participle | was (past) | Het werd in 1642 door Rembrandt geschilderd | 64 |
+| wordt vervolgd | to be continued | Wordt vervolgd | 57 |
+| is + participle | is (result, finished) | Het is al geschreven | 66 |
+| is verstuurd | has been sent | Het is verstuurd | 66 |
+| door + the one who acts | by | door miljoenen mensen; door hem; door u | 64 |
+
+In a main clause the participle goes to the end: wordt bekeken, werd geschilderd, is geschreven; in a subordinate clause it can stand before the finite verb, as in dat drooggelegd is (lesson 65). Dutch keeps wordt (an action) and is (a result) apart, where English often says "is" for both.
+
+2. The conjunctions: the verb goes last (lesson 67)
+
+| Word | English | Example | Lesson |
+|---|---|---|---|
+| terwijl | while | Terwijl jij sliep, heb ik de keuken opgeruimd | 67 |
+| nadat | after | Nadat ik de keuken had opgeruimd, heb ik boodschappen gedaan | 67 |
+| voordat | before | Voordat ik naar de markt ging, heb ik de kat eten gegeven | 67 |
+| zodra | as soon as | Zodra ik wakker werd, ben ik begonnen | 67 |
+| hoewel | although | Hoewel je nog in bed ligt? | 67 |
+| totdat | until | Ik wacht totdat je klaar bent | new example |
+
+In a subordinate clause the finite verb goes last; in the main clause it comes back second: heb ik. After nadat the verb is often in the past perfect: had opgeruimd. English keeps the verbs next to the subject: "after I had tidied the kitchen", where Dutch has nadat ik de keuken had opgeruimd.
+
+3. Modal verbs and the double infinitive (lessons 17, 54, 68)
+
+| Tense | Example | Lesson |
+|---|---|---|
+| present | U moet rust nemen | 17 |
+| perfect | Ik heb drie uur moeten wachten | 68 |
+| past perfect | Ik had een afspraak willen maken | 68 |
+| polite request | Zou u het raam dicht willen doen? | 54 |
+| laten + infinitive | Via internet moest ik eerst een code laten sturen | 68 |
+
+In the perfect the modal takes no participle: heb moeten, never gemoeten. The infinitives stay at the end of the clause. English says "I had to wait" with one simple past, where Dutch has heb and two infinitives.
+
+4. Er: there is, there, of them, and the passive with no subject (lessons 8, 25, 47, 52, 65, 66)
+
+| Use | Example | Lesson |
+|---|---|---|
+| there is | Is er een douche? | 8 |
+| there (a place already named) | Ik ben er nooit geweest | 52 |
+| of them (a quantity) | Mag ik er nog een? | 25 |
+| with a preposition | Iets erbij? | 47 |
+| there are (plural) | Er staan nog altijd gemalen die het water wegpompen | 65 |
+| passive with no subject | Er wordt hier hard gewerkt | 66 |
+
+Er has no single English word: it is "there" in is er and in ik ben er nooit geweest, "of them" for a quantity, and "about it" or "with it" after a preposition. Where the Dutch passive has no subject, as in Er wordt hier hard gewerkt, English says "people work hard here".
+
+5. Word order: the beginning, the verb, the middle, the end (lessons 51, 64, 67, 68)
+
+| Position | Example | Lesson |
+|---|---|---|
+| before the verb | Dan wordt de Nachtwacht vandaag door u bewaakt | 64 |
+| verb second | Ik heb drie uur moeten wachten | 68 |
+| subordinate clause, verb last | Terwijl jij sliep, heb ik de keuken opgeruimd | 67 |
+| relative clause with die | De trein die naar Groningen gaat | 51 |
+| participle or infinitive last | Het is al geschreven | 66 |
+
+The finite verb is second in a main clause and last in a subordinate one; participles and infinitives go to the end. English differs after something other than the subject: Dutch puts the verb before the subject (dan wordt de Nachtwacht), while English keeps the subject first: "Then the Night Watch is guarded" (lesson 64).
+
+6. Years and dates said aloud (new)
+
+| Date | Dutch | Lesson |
+|---|---|---|
+| 1642 | zestienhonderdtweeënveertig | 64 |
+| 1932 | negentienhonderdtweeëndertig | new example |
+| 2013 | tweeduizenddertien | 69 |
+| 27 April | zevenentwintig april | 69 |
+| 30 April | dertig april | 69 |
+
+Dutch counts years in hundreds with the units first: zestienhonderdtweeënveertig is "sixteen hundred two-and-forty", where English says "sixteen forty-two".
+
+You have finished the tenth week: the tables stay here for when you have a doubt, and the rest comes back to you by speaking.

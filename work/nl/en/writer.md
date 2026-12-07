@@ -398,3 +398,11 @@ Notes
 - One English phrase per Dutch verb across dialogue, notes and exercises: afwassen is "wash up" everywhere (never "do the washing up"), zitten te is "sitting working" (no added "here"); "A crane came" for kwam, never "arrived".
 - A fixed phrase for a sound or a place is checked: quote vastgezet from `--say` and name the right letter (the g of gezet, not a ch); gemeente is the municipality, the town hall is the gemeentehuis; a drop-in "te zien" row is "to be seen".
 - A grammar note may not say English "puts to" or "does the same" unless it holds for the exact example ("allowed to smile" has to, "may I smile?" none); revision paragraphs avoid "densest" or other opinions the Dutch does not support.
+
+## Rules added after week 10
+
+- One English word per Dutch word, also for small words: als is "when" in all three of Door wie, als het museum dicht is / ook als / als hij slaapt, or "if" in all; echt is "really" (never "not at all"); mooi and goed as interjections keep "Good" and "All right" apart in a lesson.
+- A result passive with zijn is "has been" in English (has been drained, has already been made); an ex2 line for a blank that needs wordt or is must not read as the other (A lot of reading is done here).
+- Add nothing the Dutch lacks: "powered by", "and" between two Dutch clauses, "when" for als in a note that says "if"; an er-clause keeps "there came" in the dialogue and the exercise.
+- "(lesson N)" of al "already" is the lesson of the first al of that sense (Het is al laat, 20), never the Italian number; a note never explains bureau, kantoor or dragen with a claim you have not checked ("only in compounds", "heavy").
+- A revision table's rule paragraph states where Dutch differs from English once per table (wordt / is, the verbs after nadat, heb + two infinitives, years in hundreds), and its extra row is "new example", never a calque such as "completion".
