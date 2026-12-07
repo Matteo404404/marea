@@ -5,8 +5,10 @@ bases: it en
 == 83 B2
 numeral: Drieëntachtigste les
 numeral.pron.it: driën*taχ*tëχstë lès
+numeral.pron.en: dreeën*taχ*tëχstë lehss
 title: Fietsland
 title.it: Il paese delle biciclette
+title.en: Cycling country
 
 voices: f f f f f f f f f f f f f f
 
@@ -14,45 +16,83 @@ dialogue:
 - In Nederland zijn er meer fietsen dan inwoners.
   it: Nei Paesi Bassi ci sono più biciclette che abitanti.
   pron.it: … *In*wonërs
+  en: In the Netherlands there are more bikes than inhabitants.
+  pron.en: … *in*wohnërs
 - Er zijn ongeveer drieëntwintig miljoen fietsen en achttien miljoen mensen.
   it: Ci sono circa ventitré milioni di bici e diciotto milioni di persone.
   pron.it: … driën*twIn*tëχ mIl*yun* … aχ*tin* …
+  en: There are about twenty-three million bikes and eighteen million people.
+  pron.en: … dreeën*twin*tëχ mil*yoon* … aχ*teen* …
 - Er zijn meer dan vijfendertigduizend kilometer fietspad.
   it: Ci sono più di 35.000 chilometri di percorsi ciclabili.
   pron.it: … *vèi*fëndèrtIχdœizënt … *fit*spat
+  en: There are more than thirty-five thousand kilometres of cycle path.
+  pron.en: … *vehï*fëndehrtiχdœïzënt … *feet*spat
 - Kinderen fietsen vaak zelf naar school. Ze hebben al vroeg een eigen fiets, met een soort mandje voor de boodschappen.
   it: I bambini spesso vanno a scuola in bici da soli (i bambini vanno spesso in bici da soli a scuola). Hanno presto una bici tutta loro, con una specie di cestino per la spesa.
   pron.it: … so‣rt *man*cë …
+  en: Children often cycle to school themselves. They have their own bike from an early age, with a kind of basket for the shopping.
+  pron.en: … soh‣rt *man*chë …
 - Het was niet altijd zo veilig.
   it: Non è sempre stato così sicuro.
   pron.it: … *vèi*lëχ
+  en: It wasn't always so safe.
+  pron.en: … *vehï*lëχ
 - Lang geleden reed er zoveel verkeer over de smalle wegen in de stad.
   it: Tanto tempo fa c'era un gran traffico sulle strade strette della città.
   pron.it: … vër*ke‣r* … *sma*lë *we‣*χë …
+  en: Long ago there was so much traffic driving on the narrow roads in the city.
+  pron.en: … vër*kay‣r* … *sma*lë *way‣*χë …
 - Begin jaren zeventig kwamen ouders in opstand tegen de verkeersdoden, in een beweging die Stop de Kindermoord heette.
   it: All'inizio degli anni settanta i genitori si ribellarono (vennero in rivolta) contro le morti sulla strada, con un movimento chiamato «Stop de Kindermoord».
   pron.it: … *ze‣*vëntëχ … *au*dërs … *op*stan … vër*ke‣rs*dodë … bë*we‣*χIng … stob … *kIn*dërmort *he‣*të
+  en: In the early seventies parents rose up against road deaths, in a movement called Stop de Kindermoord.
+  pron.en: … *zay‣*vëntëχ … *ow*dërs … *Op*stan … vër*kay‣rs*dohdë … bë*way‣*χing … stOb … *kin*dërmohrt *hay‣*të
 - Veel steden volgden dat voorbeeld.
   it: Molte città seguirono quell'esempio.
   pron.it: … *ste‣*dë *volχ*dë … *fo‣r*belt
+  en: Many cities followed that example.
+  pron.en: … *stay‣*dë *vOlχ*dë … *foh‣r*baylt
 - Sindsdien zijn er steeds meer fietspaden aangelegd.
   it: Da allora sono stati costruiti sempre più percorsi ciclabili.
   pron.it: sIndz*din* … *fit*spadë *a‣n*χëlèχt
+  en: Since then, more and more cycle paths have been built.
+  pron.en: sindz*deen* … *feet*spadë *a‣n*χëlehχt
 - Op een fietsstraat is de auto te gast. Fietsers rijden er midden op de weg.
   it: In una fietsstraat l'auto è ospite. I ciclisti pedalano in mezzo alla strada.
   pron.it: … *fits*strat … χast *fit*sërs *rèi*dë … *mI*dë …
+  en: On a cycle street the car is a guest. Cyclists go in the middle of the road there.
+  pron.en: … *feets*strat … χast *feet*sërs *rehï*dë … *mi*dë …
 - Hij rijdt achter de fietsers.
   it: Va dietro ai ciclisti (guida dietro i ciclisti).
   pron.it: … *fit*sërs
+  en: It goes behind the cyclists.
+  pron.en: … *feet*sërs
 - Ook ouderen fietsen hier gewoon door de stad, met tassen aan het stuur.
   it: Anche gli anziani vanno in bici per la città, senza problemi (pedalano semplicemente per la città), con le borse appese al manubrio.
   pron.it: … *au*dërë … stü‣r
+  en: Older people also just cycle here through the city, with bags on the handlebars.
+  pron.en: … *ow*dërë … stü‣r
 - Dat is niet vanzelf gegaan, en het is nog steeds een onderwerp van discussie.
   it: Ma non è successo da sé (non è andato da sé), e se ne discute ancora.
   pron.it: … fan*sèlf* … *on*dërwèrp … dI*skœ*ssi
+  en: That didn't happen by itself, and it is still a subject of discussion.
+  pron.en: … fan*sehlf* … *On*dërwehrp … di*skœ*ssee
 - Het is het resultaat van jaren van keuzes.
   it: È il risultato di anni di scelte.
   pron.it: … rezœl*ta‣t* … *kø‣*zës
+  en: It is the result of years of choices.
+  pron.en: … rayzœl*ta‣t* … *kø‣*zëss
+
+notes.en:
+1. Er zijn meer fietsen dan inwoners: inwoner, "inhabitant", comes from the same root as wonen, "to live".
+2. Er zijn ongeveer drieëntwintig miljoen fietsen: ongeveer is "about", and miljoen stays singular after a number, as in English "twenty-three million bikes".
+3. Het was niet altijd zo veilig: veilig is "safe", and zo before the adjective is "so": zo veilig, "so safe".
+4. Begin jaren zeventig kwamen ouders in opstand tegen de verkeersdoden: Dutch has no preposition before begin jaren zeventig, but English needs "in": "in the early seventies". In opstand komen tegen is "rise up against".
+5. Sindsdien zijn er steeds meer fietspaden aangelegd: aanleggen is "to build" a path or road; sindsdien is "since then"; steeds meer is "more and more", as in lesson 79.
+6. Op een fietsstraat is de auto te gast: te gast is "a guest". De auto is a de-word, so in English it is "it", as in Hij rijdt achter de fietsers, "It goes behind the cyclists".
+7. Ook ouderen fietsen hier gewoon door de stad: gewoon as an adverb means "just", not "normal", as in Wij zijn gewoon gastvrij, "We're just hospitable" (lesson 72).
+8. Dat is niet vanzelf gegaan: vanzelf is "by itself", and gaan takes zijn in the perfect (is gegaan). English uses the simple past here: "didn't happen".
 
 notes.it:
 1. Er zijn meer fietsen dan inwoners: de inwoner, "l'abitante", viene da wonen, "abitare", come de bewoner, "chi abita in una casa", e de woning, "l'abitazione".
@@ -67,23 +107,33 @@ notes.it:
 ex1:
 - Er zijn veel fietsen in de stad.
   it: Ci sono molte bici in città.
+  en: There are many bikes in the city.
 - Het fietspad is veilig.
   it: La pista ciclabile è sicura.
+  en: The cycle path is safe.
 - Hij rijdt achter de auto.
   it: Va dietro alla macchina.
+  en: He goes behind the car.
 - Kinderen fietsen vaak met hun moeder naar school.
   it: I bambini spesso vanno a scuola in bici con la mamma.
+  en: Children often cycle to school with their mother.
 - Dat gaat niet vanzelf.
   it: Non succede da sé.
+  en: That doesn't happen by itself.
 
 ex2:
 - In de stad zijn er meer fietsen dan [auto's].
   it: In città ci sono più bici che macchine.
+  en: In the city there are more bikes than cars.
 - Er zijn ongeveer achttien [miljoen] mensen.
   it: Ci sono circa diciotto milioni di persone.
+  en: There are about eighteen million people.
 - De stad was niet altijd zo [veilig].
   it: La città non è sempre stata così sicura.
+  en: The city was not always so safe.
 - Hij is hier te [gast].
   it: Qui è ospite.
+  en: He's a guest here.
 - Zij rijdt [achter] mij.
   it: Lei va dietro di me.
+  en: She goes behind me.

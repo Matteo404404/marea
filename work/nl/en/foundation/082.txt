@@ -5,8 +5,10 @@ bases: it en
 == 82 B2
 numeral: Tweeëntachtigste les
 numeral.pron.it: tweën*taχ*tëχstë lès
+numeral.pron.en: twayën*taχ*tëχstë lehss
 title: Het schijnt te werken
 title.it: Sembra che funzioni
+title.en: It seems to work
 
 voices: f m f m f m f m f m f m f m f m f m
 
@@ -14,48 +16,85 @@ dialogue:
 - Het nieuwe systeem schijnt beter te werken. Dat heeft de directeur gezegd, in de vergadering.
   it: Pare che il nuovo sistema funzioni meglio (il nuovo sistema sembra funzionare meglio). Lo ha detto il direttore, durante la riunione.
   pron.it: … sI*ste‣m* sχèind … dirèk*tø‣r* … vër*χa‣*dërIng
+  en: The new system seems to work better. The director said so at the meeting.
+  pron.en: … si*stay‣m* sχehïnd … deerehk*tø‣r* … vër*χa‣*dëring
 - Het blijkt niet te werken. Het lijkt me een ramp.
   it: Risulta che non funziona (si rivela non funzionare). Mi sembra un disastro.
   pron.it: … blèikt … ramp
+  en: It turns out not to work. It seems a disaster to me.
+  pron.en: … blehïkt … ramp
 - Je hoeft het niet te gebruiken, hoor. Het wordt nog getest.
   it: Non devi usarlo, eh (non hai bisogno di usarlo). Lo stanno ancora provando.
   pron.it: … χë*brœi*kë … χë*tèst*
+  en: You don't have to use it, you know. It's still being tested.
+  pron.en: … χë*brœï*kë … χë*tehst*
 - Door wie dan, en wanneer?
   it: Da chi, e quando?
+  en: By whom, then, and when?
 - Door een paar collega's, pas sinds vorige week, want er waren problemen.
   it: Da alcuni colleghi, solo dalla settimana scorsa, perché c'erano problemi.
   pron.it: … sInts …
+  en: By a few colleagues, only since last week, because there were problems.
+  pron.en: … sints …
 - Ik schijn het wel te moeten gebruiken.
   it: Pare che debba usarlo, invece (io sembro doverlo usare).
   pron.it: … sχèin …
+  en: I do seem to have to use it.
+  pron.en: … sχehïn …
 - Dan vraag je het maar aan de IT-afdeling, die weet er alles van.
   it: Allora chiedilo al reparto informatico, loro ne sanno tutto.
   pron.it: … It-*af*delIng …
+  en: Then just ask the IT department, they know everything about it.
+  pron.en: … it-*af*dayling …
 - Dat doe ik al, en het werkt nog steeds niet goed.
   it: Lo faccio già, e continua a non funzionare bene (e ancora non va bene).
+  en: I'm already doing that, and it still doesn't work well.
 - Wie heeft het eigenlijk gekocht?
   it: Chi l'ha comprato, in realtà?
+  en: Who actually bought it?
 - Dat zal wel de baas zijn.
   it: Sarà stato il capo (sarà il capo, immagino).
+  en: That'll probably be the boss.
 - Waarom denk je dat?
   it: Perché lo pensi?
+  en: Why do you think that?
 - Hij zei gisteren dat het het beste systeem ooit was.
   it: Ieri ha detto che era il miglior sistema di sempre.
+  en: He said yesterday that it was the best system ever.
 - Dat zegt hij altijd, over alles wat hij zelf heeft gekozen.
   it: Lo dice sempre, su tutto quello che ha scelto lui.
   pron.it: … χë*ko‣*zë
+  en: He always says that, about everything he chose himself.
+  pron.en: … χë*koh‣*zë
 - Ja, maar hij was er wel trots op.
   it: Sì, ma ne era comunque orgoglioso.
+  en: Yes, but he was proud of it, I do believe.
 - Dan kan hij er vast goed mee werken.
   it: Allora di sicuro lo sa usare bene (allora può di sicuro lavorarci bene).
   pron.it: … vast …
+  en: Then he can surely work with it well.
+  pron.en: … vast …
 - Dat schijnt niet zo te zijn.
   it: Pare proprio di no (sembra non essere così).
+  en: That doesn't seem to be so.
 - Hoe weet je dat?
   it: Come lo sai?
+  en: How do you know that?
 - Hij vraagt mij elke dag hoe het werkt.
   it: Ogni giorno mi chiede come funziona.
   pron.it: … vra‣χt …
+  en: He asks me every day how it works.
+  pron.en: … vra‣χt …
+
+notes.en:
+1. Het nieuwe systeem schijnt beter te werken: schijnen with te means "seems to"; the infinitive werken goes last, after beter te. English says "seems to work better", with "better" after the infinitive.
+2. Het blijkt niet te werken: blijken with te means "turns out to", and the sentence has the same shape as schijnen in note 1: "It turns out not to work".
+3. Het lijkt me een ramp: lijken with me means "seems to me", as in lijkt me sterk in lesson 81. Een ramp is "a disaster"; the English word "ramp" means a slope, so do not read it as one.
+4. Je hoeft het niet te gebruiken, hoor: niet hoeven te (lesson 60) is the opposite of moeten, "have to" (note 5): "you don't have to use it".
+5. Ik schijn het wel te moeten gebruiken: moeten, "have to", comes before gebruiken, which goes last: "I do seem to have to use it".
+6. Dat zal wel de baas zijn: zal wel means "will probably be", a guess. In a main clause the finite verb zal stays in second place: "That'll probably be the boss".
+7. Het beste systeem ooit: after a superlative, ooit means "ever", as in "the best system ever".
+8. Dan kan hij er vast goed mee werken: er ... mee means "with it", vast means "surely", and goed here means "well", as in Het werkt nog steeds niet goed, "it still doesn't work well".
 
 notes.it:
 1. Het nieuwe systeem schijnt beter te werken: schijnen con te vuol dire "sembrare, a quanto pare", e l'infinito, werken, va alla fine dopo te.
@@ -70,26 +109,39 @@ notes.it:
 ex1:
 - Het nieuwe systeem werkt niet.
   it: Il nuovo sistema non funziona.
+  en: The new system doesn't work.
 - Je hoeft het niet te doen.
   it: Non devi farlo.
+  en: You don't have to do it.
 - Dat zal wel waar zijn.
   it: Sarà vero.
+  en: That'll probably be true.
 - Hij schijnt het te moeten kopen.
   it: Pare che debba comprarlo.
+  en: He seems to have to buy it.
 - Hij kan er zelf ook niet mee werken.
   it: Neanche lui riesce a usarlo.
+  en: He can't work with it himself either.
 
 ex2:
 - Het nieuwe boek [schijnt] beter te zijn.
   it: Pare che il nuovo libro sia migliore.
+  en: The new book seems to be better.
 - Het [blijkt] waar te zijn.
   it: Risulta che è vero.
+  en: It turns out to be true.
 - Je [hoeft] niet te komen.
   it: Non devi venire.
+  en: You don't have to come.
 - Ik kan er niet [mee] werken.
   it: Non riesco a usarlo.
+  en: I can't work with it.
 - Mijn [baas] heeft het systeem gekocht.
   it: Il mio capo ha comprato il sistema.
+  en: My boss bought the system.
 
 culture.it:
 Negli uffici olandesi la gerarchia è poco marcata: quasi tutti chiamano il capo per nome e gli danno del je. Si può dire apertamente che una scelta del capo non funziona, e il capo può chiedere aiuto ai collaboratori, come nella scena, senza perdere la faccia. Le decisioni si prendono spesso dopo una discussione in cui ognuno dice la sua.
+
+culture.en:
+In Dutch offices the hierarchy is often flat: people frequently call the boss by first name and use je with them. Someone can say openly that a choice made by the boss does not work, and the boss can ask colleagues for help, as in the scene, without losing face. Decisions are often taken after a discussion in which everyone gives their view.

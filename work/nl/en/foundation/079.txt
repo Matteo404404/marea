@@ -5,8 +5,10 @@ bases: it en
 == 79 B2
 numeral: Negenenzeventigste les
 numeral.pron.it: neχënën*ze‣*vëntëχstë lès
+numeral.pron.en: nayχënën*zay‣*vëntëχstë lehss
 title: Hoe meer zielen, hoe meer vreugd
 title.it: Più siamo, meglio è
+title.en: The more souls, the more joy
 
 voices: f f m f m f m f m f m f m
 
@@ -14,43 +16,70 @@ dialogue:
 - Hoe meer zielen, hoe meer vreugd, zegt mijn moeder altijd.
   it: Più siamo, meglio è (quante più anime, tanta più gioia), dice sempre mia madre.
   pron.it: … *zi*lë … vrø‣χt …
+  en: The more souls, the more joy, my mother always says.
+  pron.en: … *zee*lë … vrø‣χt …
 - Dan koop ik een grotere taart. Hoe groter de taart, hoe blijer de gasten.
   it: Allora compro una torta più grande. Più grande è la torta, più contenti sono gli ospiti (quanto più grande la torta, tanto più lieti gli ospiti).
   pron.it: … *χro‣*tërë ta‣rt … *blèi*ër … *χa*stë
+  en: Then I buy a bigger cake. The bigger the cake, the happier the guests.
+  pron.en: … *χroh‣*tërë ta‣rt … *blehï*ër … *χa*stë
 - Ja, maar hoe langer ze blijven, hoe minder we slapen, en dat is best vervelend.
   it: Sì, ma più restano a lungo, meno dormiamo, e non è una cosa bella.
+  en: Yes, but the longer they stay, the less we sleep, and that's pretty annoying.
 - Dan wordt het een borrel. Op de uitnodiging zetten we dat het om zeven uur eindigt.
   it: Allora facciamo una borrel (allora diventa una borrel). Sull'invito scriviamo che finisce alle sette.
   pron.it: … *bo*rël … *œit*nodëχIng … *èin*dëχt
+  en: Then it becomes a borrel. On the invitation we put that it ends at seven o'clock.
+  pron.en: … *bO*rël … *œït*nohdëχing … *ehïn*dëχt
 - Goed idee. Het wordt gezellig. Steeds meer mensen zeggen ja.
   it: Buona idea. Sarà divertente (diventa accogliente). Sempre più persone dicono di sì.
   pron.it: … χë*zè*lëχ ste‣ts … *zè*χë …
+  en: Good idea. It gets cosy. More and more people say yes.
+  pron.en: … χë*zeh*lëχ stay‣ts … *zeh*χë …
 - Hoeveel denk je dat er komen?
   it: Quanti pensi che verranno?
+  en: How many do you think are coming?
 - Allemaal. Ook de buren en hun kinderen.
   it: Tutti. Anche i vicini con i loro figli.
   pron.it: … *bü‣*rë …
+  en: All of them. The neighbours too, and their children.
+  pron.en: … *bü‣*rë …
 - Maar in ons huis passen niet eens tien mensen, en de gang staat al vol fietsen.
   it: Ma in casa nostra non ci stanno nemmeno dieci persone, e il corridoio è già pieno di bici (la gang staat al vol fietsen).
   pron.it: … *pa*ssë … χang …
+  en: But in our house not even ten people fit, and the hallway is already full of bikes.
+  pron.en: … *pa*ssë … χang …
 - Dan huren we een zaal, ergens in de buurt.
   it: Allora affittiamo una sala, da qualche parte qui vicino.
   pron.it: … *hü‣*rë … za‣l …
+  en: Then we rent a hall, somewhere in the area.
+  pron.en: … *hü‣*rë … za‣l …
 - Die is duur. En de buren hebben een grote tuin, dat kost niets.
   it: È cara. E i vicini hanno un giardino grande, e non costa niente.
+  en: That one's expensive. The neighbours have a big garden, that costs nothing.
 - Dan vieren we het feest bij de buren.
   it: Allora facciamo la festa dai vicini (allora festeggiamo la festa presso i vicini).
   pron.it: … *vi‣*rë …
+  en: Then we hold the party at the neighbours'.
+  pron.en: … *vee‣*rë …
 - Mooi plan, dan hoef ik niet alle dingen alleen te doen.
   it: Bel piano, così non devo occuparmi di tutto da sola.
   pron.it: … huf …
+  en: Beautiful plan, then I don't have to do all the things alone.
+  pron.en: … hoof …
 - Ze weten het alleen nog niet.
   it: Loro però non lo sanno ancora (lo sanno solo non ancora).
   pron.it: … *we‣*të …
+  en: Only, they don't know it yet.
+  pron.en: … *way‣*të …
 
 sounds.it:
 1. La eu di vreugd è la stessa di neus (lezione 48): una e chiusa detta con le labbra arrotondate: vreugd si legge vrø‣χt.
 2. La ie di zielen è una i, e non si allunga: *zi*lë.
+
+sounds.en:
+1. The eu of vreugd is the ø of neus (lesson 48), said with the lips rounded as for oh and the tongue as for ay; the final -gd is said χt: vreugd is vrø‣χt.
+2. The ie of zielen is a short ee, not held long: *zee*lë.
 
 notes.it:
 1. Hoe meer zielen, hoe meer vreugd: è un proverbio, "più siamo, meglio è"; ziel, "anima", qui vuol dire persona, come nell'italiano "un paese di mille anime", e vreugd è una forma antica di vreugde, "gioia".
@@ -64,29 +93,54 @@ notes.it:
 9. Dan vieren we het feest bij de buren: een feest vieren è "fare una festa, festeggiare"; vieren vale per ogni ricorrenza: je verjaardag vieren, "festeggiare il compleanno". Bij de buren è "a casa dei vicini", come bij Thijs (lezione 33).
 10. Ze weten het alleen nog niet: alleen qui non è "solo, da solo", ma "solo che, però", e corregge quello che è stato detto: het is een mooi huis, alleen een beetje klein, "è una bella casa, solo un po' piccola".
 
+notes.en:
+1. Hoe meer zielen, hoe meer vreugd: a proverb, and English has the same saying, "the more the merrier". Ziel, "soul", means person here, as in "a village of a thousand souls"; vreugd, "joy", is the older form of vreugde.
+2. Hoe groter de taart, hoe blijer de gasten: hoe with two comparatives is "the ... the ...": "the bigger the cake, the happier the guests". Blij, "happy", becomes blijer, "happier"; de gast is the guest, the person invited.
+3. Hoe langer ze blijven, hoe minder we slapen: when both clauses have a verb, the verb goes last in both, as in a subordinate clause: blijven, slapen. English puts both verbs where they usually go: "the longer they stay, the less we sleep". Minder, "less", is the opposite of meer, "more".
+4. Dan wordt het een borrel: wordt with a noun means "becomes": "then it becomes a borrel". A borrel is an informal gathering with something to drink (see the culture note).
+5. Op de uitnodiging zetten we dat het om zeven uur eindigt: zetten is "put", here "put on" the invitation; uitnodiging comes from uitnodigen, "to invite" (lesson 18). Eindigen, "to end", goes last in the clause with dat: "that it ends at seven o'clock".
+6. Het wordt gezellig. Steeds meer mensen zeggen ja: as in note 4, het wordt gezellig is "it gets cosy". Steeds with a comparative is "more and more": steeds meer mensen, "more and more people". Zeggen ja is "say yes".
+7. Maar in ons huis passen niet eens tien mensen: passen means "to fit"; niet eens is "not even", so niet eens tien mensen is "not even ten people". De gang is the hallway, and staat al vol is "is already full of".
+8. Dan huren we een zaal: huren is "to rent", and a zaal is a hall for events. Die is duur: die refers to the de-word zaal, and English says "that one".
+9. Dan vieren we het feest bij de buren: een feest vieren is "to hold a party" here; bij de buren is "at the neighbours'", as in bij Thijs (lesson 33), "at Thijs's".
+10. Ze weten het alleen nog niet: alleen here does not mean "alone" but "but", and it corrects what was said before. English "only" can do the same, as in "It's lovely, only a bit small".
+
 ex1:
 - Hoe langer de borrel, hoe blijer de buren.
   it: Più lunga è la borrel, più contenti sono i vicini.
+  en: The longer the borrel, the happier the neighbours.
 - Hoe meer koffie ik drink, hoe blijer ik ben.
   it: Più caffè bevo, più sono contento.
+  en: The more coffee I drink, the happier I am.
 - Steeds meer mensen komen.
   it: Sempre più persone vengono.
+  en: More and more people are coming.
 - Dan vieren we het feest in de tuin.
   it: Allora facciamo la festa in giardino.
+  en: Then we hold the party in the garden.
 - Hij is blijer dan ik.
   it: Lui è più contento di me.
+  en: He's happier than I am.
 
 ex2:
 - Hoe groter de tuin, hoe [blijer] de buren.
   it: Più grande è il giardino, più contenti sono i vicini.
+  en: The bigger the garden, the happier the neighbours.
 - Hoe langer de borrel, hoe [minder] ik slaap.
   it: Più dura la borrel, meno dormo.
+  en: The longer the borrel, the less I sleep.
 - [Steeds] meer buren komen.
   it: Sempre più vicini vengono.
+  en: More and more neighbours are coming.
 - Dan wordt het een [borrel].
   it: Allora facciamo una borrel.
+  en: Then it becomes a borrel.
 - Mijn moeder weet het [nog] niet.
   it: Mia madre non lo sa ancora.
+  en: My mother doesn't know it yet.
 
 culture.it:
 La borrel è un ritrovo informale con qualcosa da bere: una birra o un bicchiere di vino, e da mangiare solo stuzzichini, come le bitterballen, piccole crocchette rotonde intinte nella senape, o cubetti di formaggio. In molti uffici si fa la vrijdagmiddagborrel, la borrel del venerdì pomeriggio, verso le cinque, prima del fine settimana. Una borrel ha spesso un'ora d'inizio e una di fine scritte sull'invito: chi invita a una borrel non offre la cena, e gli ospiti lo sanno.
+
+culture.en:
+A borrel is an informal gathering with something to drink: a beer or a glass of wine, and only snacks to eat, such as bitterballen, small round croquettes dipped in mustard, or cubes of cheese. Many offices have a vrijdagmiddagborrel, a Friday afternoon borrel around five o'clock, before the weekend. A borrel often has a start and an end time on the invitation, and whoever invites people to one does not offer dinner, which the guests know.

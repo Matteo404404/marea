@@ -5,8 +5,10 @@ bases: it en
 == 81 B2
 numeral: Eenentachtigste les
 numeral.pron.it: enën*taχ*tëχstë lès
+numeral.pron.en: aynën*taχ*tëχstë lehss
 title: Men zegt dat ...
 title.it: Si dice che ...
+title.en: People say ...
 
 voices: f m f m f m f m f m f m f m f m
 
@@ -14,42 +16,74 @@ dialogue:
 - Men zegt dat er op nummer twaalf elke avond wordt gedanst, tot laat in de nacht.
   it: Si dice che al numero dodici si balla ogni sera fino a tardi (si dice che sul numero dodici ogni sera venga ballato fino a tardi).
   pron.it: … *nœ*mër … χë*danst* …
+  en: People say that at number twelve there's dancing every evening, until late at night.
+  pron.en: … *nœ*mër … χë*danst* …
 - Wie zegt dat?
   it: Chi lo dice?
+  en: Who says that?
 - De buurvrouw. Er wordt ook gezongen.
   it: La vicina. E si canta pure (viene anche cantato).
   pron.it: … χë*zong*ë
+  en: The woman next door. There's singing too.
+  pron.en: … χë*zOng*ë
 - Hoe weet zij dat eigenlijk, als ze er nooit komt?
   it: Come fa a saperlo, lei, se non ci va mai?
+  en: How does she know that, actually, if she never comes there?
 - Ze kijkt er elke avond vanaf haar balkon naar, met een kopje thee in haar hand.
   it: Guarda ogni sera dal suo balcone, con una tazza di tè in mano.
   pron.it: … bal*kon* …
+  en: She watches it every evening from her balcony, with a cup of tea in her hand.
+  pron.en: … bal*kOn* …
 - Dat lijkt me sterk. Het is daar meestal stil, en ik hoor er nooit iets.
   it: Mi sembra strano (questo mi sembra forte). Di solito lì è tranquillo, e non sento mai niente.
   pron.it: … lèikt …
+  en: That seems unlikely to me. It's usually quiet there, and I never hear anything there.
+  pron.en: … lehïkt …
 - Zij zegt dat de muziek soms nog doorgaat als iedereen al slaapt.
   it: Lei dice che la musica a volte continua quando tutti dormono già.
   pron.it: … dor*χa‣t* …
+  en: She says the music sometimes still goes on if everyone is already asleep.
+  pron.en: … dohr*χa‣t* …
 - Dan slaapt zij zelf zeker ook niet, dus ze zal wel moe zijn.
   it: Allora nemmeno lei dorme di sicuro, quindi sarà stanca.
+  en: Then she certainly isn't sleeping herself either, so she'll probably be tired.
 - En er wordt nooit opgeruimd, zegt men.
   it: E non si mette mai in ordine (non viene mai riordinato), dicono.
+  en: There's never any tidying up, people say.
 - Dat klopt niet, want er staat al een week een oude bank op de stoep.
   it: Non è vero (non quadra): da una settimana c'è un vecchio divano sul marciapiede.
   pron.it: … stup
+  en: That doesn't add up, because there's been an old sofa on the pavement for a week.
+  pron.en: … stoop
 - Er wordt ook nooit geslapen.
   it: E non si dorme mai.
+  en: There's never any sleeping either.
 - Wat een verhaal, ik vind het echt gek.
   it: Che storia, la trovo davvero assurda.
   pron.it: … vër*ha‣l* …
+  en: What a story, I think it's really crazy.
+  pron.en: … vër*ha‣l* …
 - Hoe weet jij dat zo zeker?
   it: Come fai a esserne così sicuro?
+  en: How do you know that for certain?
 - Weet je wie er op nummer twaalf woont?
   it: Sai chi abita al numero dodici?
+  en: Do you know who lives at number twelve?
 - Nee. Wie dan?
   it: No. Chi?
+  en: No. Who, then?
 - Wij.
   it: Noi.
+  en: Us.
+
+notes.en:
+1. Men zegt dat er op nummer twaalf ...: men is "people", as in lesson 65, where Men zegt dat ... is "People say that ...". Dat opens a subordinate clause, so the verb goes last: wordt gedanst.
+2. Elke avond wordt gedanst: a verb with no object becomes a passive with no subject, wordt plus the participle, and English says "there's dancing". With er in front, as in Er wordt ook gezongen, it is the same sentence pattern.
+3. Er wordt ook gezongen: gezongen is the participle of zingen, "to sing", and its vowel changes, as in English sing, sung.
+4. Dat lijkt me sterk: lijken with me is "seems to me"; dat lijkt me sterk is an idiom for "that seems unlikely to me", said of something hard to believe.
+5. En er wordt nooit opgeruimd, zegt men: men comes last, "people say"; English can also put "people say" at the end: "There's never any tidying up, people say."
+6. Wat een verhaal, ik vind het echt gek: verhaal is "story", and wat een verhaal! is "what a story!", said of a story that is hard to believe. Echt is "really", and gek is "crazy" here.
+7. Weet je wie er op nummer twaalf woont?: wie opens an indirect question, and the verb woont goes last, as after of in lesson 71 (Ik vroeg hem of hij moe was). English keeps the verb in its place: "who lives at number twelve".
 
 notes.it:
 1. Men zegt dat er op nummer twaalf ...: men vuol dire "si", "la gente dice", e dat apre la frase secondaria, con il verbo in fondo; il modello è già nella lezione 65.
@@ -63,26 +97,39 @@ notes.it:
 ex1:
 - Er wordt vandaag veel gewerkt.
   it: Oggi si lavora molto.
+  en: A lot of work is being done today.
 - Er wordt ook gedanst.
   it: Si balla anche.
+  en: There's dancing too.
 - Men zegt dat het morgen regent.
   it: Si dice che domani piova.
+  en: People say it's raining tomorrow.
 - Wie woont er in dat huis?
   it: Chi abita in quella casa?
+  en: Who lives in that house?
 - Dat lijkt me gezellig.
   it: Mi sembra carino.
+  en: That seems cosy to me.
 
 ex2:
 - Er wordt nooit [gedanst].
   it: Non si balla mai.
+  en: There's never any dancing.
 - [Men] zegt dat de buurvrouw elke avond zingt.
   it: Si dice che la vicina canti ogni sera.
+  en: People say the woman next door sings every evening.
 - Het is daar meestal [stil].
   it: Di solito lì è tranquillo.
+  en: It's usually quiet there.
 - Het verhaal [klopt] niet.
   it: La storia non torna.
+  en: The story doesn't add up.
 - Wie [woont] er op nummer vijf?
   it: Chi abita al numero cinque?
+  en: Who lives at number five?
 
 culture.it:
 Il tipo di casa più diffuso nei Paesi Bassi è il rijtjeshuis, la casa a schiera: una fila di case uguali, attaccate l'una all'altra, ciascuna con il suo giardinetto. I vicini si sentono e si vedono, e le voci, vere o no, girano in fretta. Ogni anno a settembre c'è Burendag, la giornata dei vicini, in cui le strade organizzano feste e lavori fatti insieme. In molti quartieri i vicini hanno anche un gruppo WhatsApp per segnalarsi le cose sospette.
+
+culture.en:
+A common type of house in the Netherlands is the rijtjeshuis, the terraced house: a row of identical houses joined to each other, each with its small garden. Neighbours can hear and see each other, and gossip, true or not, spreads fast. Every year in September there is Burendag, Neighbours' Day, when streets organise parties and shared jobs. Some neighbourhoods also have a WhatsApp group to report suspicious things.

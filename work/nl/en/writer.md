@@ -414,3 +414,11 @@ Notes
 - toch in a question is "surely", not "after all"; tegenwind is "headwind" in the dialogue, notes and table; an ex2 blank settles the number (geen lot is "a lottery ticket", not "any lottery tickets").
 - A revision paragraph's grammar claim fits its example sentence: "the same last word" and "English puts would and if in the same places" were false (Dutch inverts: zou ik, had ik; English does not); state the real contrast in one sentence.
 - Never state an unchecked fact in culture.en (the bikes of the NK "are all the same"); no claim that English "says" or "needs" a form unless the exact sentence shows it ("Had I known that!" is not everyday English).
+
+## Rules added after week 12
+
+- A Dutch present stays present, also for hij zal / wordt / vieren-type future sense: "Then I buy a bigger cake", "Then we rent a hall", "it becomes a borrel", "it gets cosy"; no "I'll" or "we'll" unless the Dutch has zullen.
+- Add nothing the Dutch lacks ("a bit" in "That seems a bit strong", "right" in "right in the middle", "and" between two clauses); translate er ("there") and lang geleden faithfully, and render an idiom like dat lijkt me sterk by its sense ("seems unlikely to me").
+- A passive exercise line must show the passive: Er wordt veel gewerkt is "A lot of work is being done", never "There's a lot of work"; als is "if" or "when" in every line of one lesson.
+- Translate a Dutch festival word the line explains (pakjesavond is "parcel evening"), and use "cookie" for koekje as the course does (kruidenkoekjes "spiced cookies").
+- A "(lesson N)" in a revision table is the lesson of the exact form (Gaat u zitten is 50, not 78); a note never invents a false friend (veilig / sure) or says English "does the same" without checking, and a table paragraph states the real contrast.
