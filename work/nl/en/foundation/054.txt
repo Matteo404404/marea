@@ -5,8 +5,10 @@ bases: it en
 == 54 B1
 numeral: Vierenvijftigste les
 numeral.pron.it: virën*vèif*tëχstë lès
+numeral.pron.en: veerën*vehïf*tëχstë lehss
 title: Zou u ...?
 title.it: Potrebbe ...?
+title.en: Would you ...?
 
 voices: m f m f m f m f m f m f m f m f
 
@@ -14,43 +16,67 @@ dialogue:
 - Zou u het raam dicht willen doen, want het is hier zo koud, al de hele middag?
   it: Potrebbe chiudere la finestra, visto che qui fa così freddo da tutto il pomeriggio?
   pron.it: … dIχt …
+  en: Would you be willing to close the window, because it's been so cold here all afternoon?
+  pron.en: … diχt …
 - Het raam?
   it: La finestra?
+  en: The window?
 - Ja, als het niet te veel moeite is, mevrouw.
   it: Sì, se non è troppo disturbo, signora (se non è troppo fatica, signora).
   pron.it: … *mui*të …
+  en: Yes, if it's not too much trouble, madam.
+  pron.en: … *mooï*të …
 - Er is hier geen raam, meneer. Het spijt me.
   it: Qui non c'è nessuna finestra, signore. Mi dispiace.
+  en: There's no window here, sir. I'm sorry.
 - Dat is jammer, want het is echt koud hier, en mijn handen zijn al blauw.
   it: Peccato, qui fa davvero freddo, e ho già le mani blu.
+  en: That's a shame, because it really is cold here, and my hands are already blue.
 - Ik weet het, meneer. Het is hier altijd wat koud, al jaren.
   it: Lo so, signore. Qui è sempre un po' freddo, da anni.
   pron.it: … *ya‣*rë
+  en: I know, sir. It's always been a bit cold here, for years.
+  pron.en: … *ya‣*rë
 - Zou u dan de verwarming hoger kunnen zetten, alstublieft?
   it: Potrebbe alzare il riscaldamento, per favore? (potrebbe più alto mettere il riscaldamento?)
   pron.it: … *ho‣*χër …
+  en: Could you turn the heating up, then, please?
+  pron.en: … *hoh‣*χër …
 - Een moment, ik kijk. Die staat al op het hoogst.
   it: Un momento, guardo. È già al massimo (quella sta già sul più alto).
   pron.it: … ho‣χst
+  en: One moment, I'll check. It's already on the highest.
+  pron.en: … hoh‣χst
 - Zou ik dan mijn jas mogen aanhouden, het is toch koud?
   it: Posso tenere la giacca addosso, tanto fa freddo (potrei tenere la giacca su, è comunque freddo)?
   pron.it: … yas *mo‣*χë *a‣n*haudë …
+  en: Would I be allowed to keep my coat on, then? It's cold, isn't it?
+  pron.en: … yass *moh‣*χë *a‣n*howdë …
 - Natuurlijk.
   it: Certamente.
+  en: Of course.
 - U bent erg vriendelijk, dat vind ik.
   it: Lei è molto gentile, lo trovo (questo trovo).
   pron.it: … *frin*dëlëk …
+  en: You're very kind, I think.
+  pron.en: … *freen*dëlëk …
 - Graag gedaan.
   it: Di niente (volentieri fatto).
+  en: You're welcome (gladly done).
 - Ik zit hier voor het eerst, maar het is een mooi café.
   it: È la prima volta che vengo qui, ma è un bel bar.
+  en: I'm sitting here for the first time, but it's a beautiful café.
 - Dat horen we graag, meneer.
   it: Ci fa piacere sentirlo, signore.
+  en: We like hearing that, sir.
 - Zou ik dan ook graag een kopje thee kunnen krijgen, als dat lukt?
   it: Allora potrei avere anche una tazza di tè, se è possibile (se questo riesce)?
   pron.it: … *krèi*χë … lœkt
+  en: Could I then also get a cup of tea, please, if that works?
+  pron.en: … *krehï*χë … lœkt
 - Zeker, meneer. Maar u zit buiten.
   it: Certo, signore. Ma lei è seduto all'aperto.
+  en: Sure, sir. But you're sitting outside.
 
 notes.it:
 1. Zou u het raam dicht willen doen?: zou con willen e kunnen è la forma gentile della richiesta, come il condizionale di cortesia in italiano; in fondo ci sono due verbi, willen e doen, e la regola completa arriva nella lezione 68.
@@ -62,32 +88,58 @@ notes.it:
 7. Zou ik dan mijn jas mogen aanhouden?: mogen, come mag in Mag ik ... ? (lezione 24), vuol dire "avere il permesso"; aanhouden, "tenere addosso", è un verbo che si spezza (ik hou mijn jas aan), ma qui, dopo mogen, resta intero alla fine.
 8. Maar u zit buiten: zitten (lezione 19) con buiten, "fuori", è la battuta: il cliente è seduto fuori, quindi la finestra non c'è.
 
+notes.en:
+1. Zou u het raam dicht willen doen?: zou with willen or kunnen is the polite request, "would you be willing to" or "could you". Zou stays second, and the infinitives go to the end: dicht willen doen, where English has "be willing to close" in order.
+2. dicht willen doen: dichtdoen, "close", is a split verb in a main clause: ik doe het raam dicht, "I close the window". After willen, dicht stands before it and doen goes to the end.
+3. Als het niet te veel moeite is: als is "if", as in lesson 44 (Als het mooi weer is). Te veel is "too much", as te koud is "too cold" (lesson 32). Moeite, "trouble", is new in this lesson.
+4. Er is hier geen raam: geen means "no", so geen raam is "no window", as in lesson 6 (het zijn geen koekjes).
+5. Zou u dan de verwarming hoger kunnen zetten?: hoger is the comparative of hoog, "high", as groter, "bigger", is of groot (lesson 37: De haven van Rotterdam is groter). Hoger zetten is "turn up", literally "set higher".
+6. Die staat al op het hoogst: staan here means "be set to", and het hoogst is "the highest": het with -st after the verb, as in het lekkerst (lesson 22). English also puts "the" before the superlative.
+7. Zou ik dan mijn jas mogen aanhouden?: mogen is "be allowed to", as in Mag ik ... ? (lesson 24). Aanhouden, "keep on", is split in a main clause (ik hou mijn jas aan), but after mogen it stays whole at the end. English also puts "on" after the object: "keep my coat on".
+8. Maar u zit buiten: zitten (lesson 19) with buiten, "outside", is the joke: the customer is sitting outside, so there is no window.
+
 ex1:
 - Zou u mij de rekening willen geven?
   it: Potrebbe darmi il conto?
+  en: Would you be willing to give me the bill?
 - Zou ik een kopje koffie kunnen krijgen?
   it: Potrei avere una tazza di caffè?
+  en: Could I get a cup of coffee?
 - Het is hier te koud, meneer.
   it: Qui fa troppo freddo, signore.
+  en: It's too cold here, sir.
 - Dat is niet te veel moeite.
   it: Non è un disturbo.
+  en: That's not too much trouble.
 - Hier zit je erg lekker.
   it: Qui si sta molto bene.
+  en: You're very comfortable here.
 
 ex2:
 - Zou u mij een kopje [thee] kunnen geven?
   it: Potrebbe darmi una tazza di tè?
+  en: Could you give me a cup of tea?
 - Er is hier [geen] verwarming.
   it: Qui non c'è nessun riscaldamento.
+  en: There's no heating here.
 - Het is hier [altijd] koud.
   it: Qui fa sempre freddo.
+  en: It's always cold here.
 - Zou ik hier mogen [zitten]?
   it: Potrei sedermi qui?
+  en: Would I be allowed to sit here?
 - Hij is erg [vriendelijk], vind ik.
   it: Lui è molto gentile, trovo.
+  en: He's very kind, I think.
 
 culture.it:
 Al primo giorno di sole gli olandesi si siedono subito sul terras, la terrazza dei bar: si mettono fuori con una coperta sulle gambe e spesso con un riscaldatore accanto, anche quando fa fresco.
 
+culture.en:
+On the first sunny day many people in the Netherlands head for the terras, the café terrace: they sit outside with a blanket over their legs, and often with a heater beside them, even when it's cool.
+
 aside.it:
 Con questa lezione sei oltre la metà del corso: da qui in poi la strada è la stessa, un passo alla volta, e ogni giorno l'onda attiva ti riporta una lezione già fatta.
+
+aside.en:
+With this lesson you are past the halfway point of the course: from here on the road is the same, one step at a time, and each day the active wave brings back a lesson you have already done.

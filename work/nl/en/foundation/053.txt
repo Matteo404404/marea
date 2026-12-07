@@ -5,8 +5,10 @@ bases: it en
 == 53 B1
 numeral: Drieënvijftigste les
 numeral.pron.it: driën*vèif*tëχstë lès
+numeral.pron.en: dreeën*vehïf*tëχstë lehss
 title: Ik zal het doen
 title.it: Lo farò
+title.en: I'll do it
 
 voices: f m f m f m f m f m f m f m f m
 
@@ -14,42 +16,65 @@ dialogue:
 - Zul je de planten water geven, als ik weg ben, een week lang?
   it: Annaffi tu le piante, quando sono via per una settimana? (darai tu acqua alle piante, quando via sono?)
   pron.it: zœl … *plan*të … *χe‣*vë …
+  en: Will you water the plants when I'm away, for a week?
+  pron.en: zœl … *plan*të … *χay‣*vë …
 - Dat zal ik doen, geen zorg, je kunt gerust weg.
   it: Lo farò, non ti preoccupare, puoi partire tranquillo.
   pron.it: … zorχ …
+  en: I'll do that, no worries, you can go with an easy mind.
+  pron.en: … zOrχ …
 - Zul je de kat eten geven, elke ochtend?
   it: Dai tu da mangiare al gatto, ogni mattina? (darai tu al gatto da mangiare, ogni mattina?)
+  en: Will you feed the cat, every morning?
 - Ik zal het doen, geen problemen. De kat kent me al heel goed.
   it: Lo farò, nessun problema. Il gatto mi conosce già benissimo.
+  en: I'll do it, no problem. The cat already knows me very well.
 - Zal ik een lijstje maken, zodat je niets vergeet?
   it: Ti preparo una listina (una lista piccola), così non dimentichi niente?
   pron.it: … *lèis*cë … zo*dat* …
+  en: Shall I make a list, so that you forget nothing?
+  pron.en: … *lehïs*chë … zoh*dat* …
 - Niet nodig. Ik zal alles onthouden, en anders zoek ik het op.
   it: Non serve. Ricorderò tutto, e altrimenti lo cerco.
   pron.it: … ont*hau*dë …
+  en: Not necessary. I'll remember everything, and otherwise I'll look it up.
+  pron.en: … Ont*how*dë …
 - Weet je het zeker? Het is wel veel, en belangrijk, denk ik.
   it: Sei sicuro? Sono tante cose, e sono importanti, credo.
+  en: Are you sure? It's quite a lot, and important, I think.
 - Ja, ik ben er goed in, dat weet je toch.
   it: Sì, ci riesco bene, lo sai (sì, io sono buono in questo, questo sai).
+  en: Yes, I'm good at it, you know that.
 - Zul je de vuilnis buitenzetten, morgen al?
   it: Porti fuori l'immondizia (metterai l'immondizia fuori), già domani?
   pron.it: … *vœil*nIs *bœi*tënzètë …
+  en: Will you put the rubbish out, as early as tomorrow?
+  pron.en: … *vœïl*niss *bœï*tënzehtë …
 - Zeker, dat doe ik.
   it: Certo, la porto io.
+  en: Sure, I'll do that.
 - En zul je de was doen, in het weekend?
   it: E farai il bucato, nel fine settimana?
+  en: And will you do the washing, at the weekend?
 - Ja, ik zal de was doen.
   it: Sì, farò il bucato.
+  en: Yes, I'll do the washing.
 - En de post? Haal je die ook uit de brievenbus?
   it: E la posta? La ritiri anche tu dalla buca delle lettere?
   pron.it: … post … *bri*vënbœs
+  en: And the post? Do you take it out of the letterbox too?
+  pron.en: … pOst … *bree*vënbœss
 - Ja, dat doe ik elke dag, ook als het regent.
   it: Sì, lo faccio ogni giorno, anche quando piove.
+  en: Yes, I do that every day, even when it rains.
 - En zul je mij ook missen, de hele tijd?
   it: E ti mancherò (e mi mancherai), per tutto il tempo?
   pron.it: … *mI*ssë …
+  en: And will you miss me too, the whole time?
+  pron.en: … *mi*ssë …
 - Dat staat niet op het lijstje.
   it: Questo non sta nella lista.
+  en: That's not on the list.
 
 notes.it:
 1. Zul je de planten water geven?: zullen con je si scrive zul je, senza la t, come woon je (lezione 5); è il futuro della domanda, e lo spieghiamo nella lezione 56. Water geven, "annaffiare" (lett. dare acqua), si costruisce come eten geven, "dare da mangiare", della battuta dopo: de kat eten geven.
@@ -62,29 +87,53 @@ notes.it:
 8. Dat staat niet op het lijstje: staan qui vuol dire "essere scritto", come staat op de lijst; la battuta sta nel fatto che il sentimento non è scritto da nessuna parte.
 9. Zal e il presente: per il futuro di ogni giorno (ik ga morgen naar huis) si usa il presente con un avverbio di tempo, come in italiano "domani vado"; zal, invece, è la promessa e la decisione, e la vedremo meglio nella lezione 56.
 
+notes.en:
+1. Zul je de planten water geven?: zul je is "will you": zullen turns round with je in a question, as English "will" comes before "you". Water geven is one English verb, "water"; eten geven, in the next line, is "feed".
+2. Dat zal ik doen: zal ik is "I'll", and doen, "do", goes to the end, where English has "do that". Zal stays second, after dat.
+3. Zal ik een lijstje maken?: zal ik is "shall I" for an offer. Lijstje, "a small list", takes the diminutive -je, as in een kopje koffie (lesson 1).
+4. Niet nodig. Ik zal alles onthouden: nodig, "necessary", with niet is "not necessary". Alles, "everything", is in lesson 20 (of is alles op?), and onthouden is "remember".
+5. Zul je de vuilnis buitenzetten?: buitenzetten, "put out", is a split verb, and English also puts "out" after the object: ik zet de vuilnis buiten is "I put the rubbish (American "trash") out". After zul je the verb stays whole, at the end.
+6. En zul je de was doen?: de was doen is "do the washing", a fixed phrase. De was is "the washing" (American "laundry"), not to be confused with was, "was", as in lesson 31 (Vertel eens hoe het was).
+7. En zul je mij ook missen?: missen is "miss". Mij, "me", stands before missen, which goes to the end, where English has "miss me".
+8. Dat staat niet op het lijstje: staan, "stand", here means "be written", and English says "is on the list".
+9. Zal is a promise or a decision, "I'll". For a plan, Dutch uses the present with a time word or gaan: Ik ga er morgen naartoe (lesson 52) is "I'm going there tomorrow".
+
 ex1:
 - Ik zal de kat niet vergeten.
   it: Non dimenticherò il gatto.
+  en: I won't forget the cat.
 - Zal ik de koffie zetten?
   it: Preparo io il caffè?
+  en: Shall I put the coffee on?
 - Dat is niet nodig.
   it: Non è necessario.
+  en: That's not necessary.
 - Ik zal je missen.
   it: Mi mancherai.
+  en: I'll miss you.
 - Zul je morgen de was doen?
   it: Farai il bucato domani?
+  en: Will you do the washing tomorrow?
 
 ex2:
 - Ik zal de planten [water] geven.
   it: Darò acqua alle piante.
+  en: I'll water the plants.
 - Dat zal hij [doen].
   it: Lo farà lui.
+  en: He'll do that.
 - Ik zal de kat nooit [vergeten].
   it: Non dimenticherò mai il gatto.
+  en: I'll never forget the cat.
 - Een lijstje is niet [nodig].
   it: Una lista non serve.
+  en: A list isn't necessary.
 - Zul je de kat [missen]?
   it: Ti mancherà il gatto?
+  en: Will you miss the cat?
 
 culture.it:
 Nei Paesi Bassi la raccolta dei rifiuti segue un calendario del comune, l'afvalkalender, che dice in quale giorno passa ogni tipo di rifiuto. Molte case hanno bidoni con le ruote, chiamati spesso kliko dal nome di una marca, che il giorno della raccolta si portano sul bordo della strada: è il de vuilnis buitenzetten del dialogo. Gli scarti di cucina e del giardino vanno nel bidone del gft (groente-, fruit- en tuinafval), la carta va a parte e il vetro nella campana, la glasbak. Sulle bottiglie di plastica e sulle lattine si paga un deposito, lo statiegeld, che si riprende riportandole al supermercato.
+
+culture.en:
+In the Netherlands rubbish is collected according to a calendar set by the municipality, the afvalkalender, which says on which day each kind of waste goes. Many homes have wheeled bins, often called kliko after a make, and on collection day they are put at the edge of the road: that is the de vuilnis buitenzetten of the dialogue. Kitchen and garden waste goes into the GFT bin (groente-, fruit- en tuinafval), paper goes separately, and glass goes into the bottle bank, the glasbak. Plastic bottles and cans carry a deposit, the statiegeld, which you get back by taking them to the supermarket.

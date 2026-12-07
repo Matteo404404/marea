@@ -5,8 +5,10 @@ bases: it en
 == 52 B1
 numeral: Tweeënvijftigste les
 numeral.pron.it: tweën*vèif*tëχstë lès
+numeral.pron.en: twayën*vehïf*tëχstë lehss
 title: Ik ben er nooit geweest
 title.it: Non ci sono mai stato
+title.en: I've never been there
 
 voices: f m m f m f m f m f m f m f m f m
 
@@ -14,49 +16,78 @@ dialogue:
 - Ben je ooit in Friesland geweest, in het noorden van het land?
   it: Sei mai stato in Frisia, nel nord del paese? (sei stato mai in Frisia, nel nord?)
   pron.it: … o‣it … *fri*slant … *no‣r*dë …
+  en: Have you ever been to Friesland, in the north of the country?
+  pron.en: … oh‣ït … *free*slant … *noh‣r*dë …
 - Nee, ik ben er nooit geweest, maar ik wil er wel naartoe, al heel lang.
   it: No, non ci sono mai stato, ma ci voglio andare da tanto tempo.
+  en: No, I've never been there, but I do want to go there, and have for ages.
 - Ik ga er morgen naartoe. Ga je mee?
   it: Ci vado domani. Vieni? (ci vado domani. Vai tu con?)
+  en: I'm going there tomorrow. Are you coming along?
 - Wat is er te zien, zoals dingen in de natuur?
   it: Cosa c'è da vedere, tipo cose della natura? (cosa è da vedere, come cose della natura?)
   pron.it: … zin … na*tü‣r*
+  en: What is there to see, such as things in nature?
+  pron.en: … zeen … na*tü‣r*
 - Meren, koeien, kerkjes, en heel veel rust.
   it: Laghi, mucche, chiesette, e tanta pace.
   pron.it: *me‣*rë *ku*yë *kèrk*yës …
+  en: Lakes, cows, little churches, and a lot of peace and quiet.
+  pron.en: *may‣*rë *koo*yë *kehrk*yëss …
 - Dat klinkt rustig, dat hoor ik graag. Ik hou van rust.
   it: Suona tranquillo, mi fa piacere sentirlo. Mi piace la calma (amo la quiete).
   pron.it: … klInkt …
+  en: That sounds peaceful, I like hearing that. I love peace and quiet.
+  pron.en: … klinkt …
 - Ja, en er zijn heel veel schapen, ik wil ze graag zien.
   it: Sì, e ci sono moltissime pecore, le voglio proprio vedere.
   pron.it: … *sχa‣*pë …
+  en: Yes, and there are a lot of sheep, I'd like to see them.
+  pron.en: … *sχa‣*pë …
 - Dat is mooi. Hoe ver is dat?
   it: Bello. Quanto è lontano?
+  en: That's beautiful. How far is that?
 - Twee uur met de auto.
   it: Due ore in macchina.
+  en: Two hours by car.
 - Spreken ze er Nederlands?
   it: Parlano olandese, lì (parlano là olandese)?
   pron.it: *spre‣*kë …
+  en: Do they speak Dutch there?
+  pron.en: *spray‣*kë …
 - Ja. En Fries, een eigen taal.
   it: Sì. E il frisone, una lingua tutta sua.
   pron.it: … fris … ta‣l
+  en: Yes. And Frisian, a language of its own.
+  pron.en: … freess … ta‣l
 - Fries? Is dat een echte taal?
   it: Il frisone? È una lingua vera?
   pron.it: … *èχ*të ta‣l
+  en: Frisian? Is that a real language?
+  pron.en: … *ehχ*të ta‣l
 - Ja, een echte taal. Versta jij het, of is het te moeilijk?
   it: Sì, una lingua vera. La capisci, o è troppo difficile? (la capisci, o è troppo difficile?)
   pron.it: … vër*sta‣* …
+  en: Yes, a real language. Do you understand it, or is it too difficult?
+  pron.en: … vër*sta‣* …
 - Geen woord.
   it: Neanche una parola (nessuna parola).
   pron.it: … wo‣rt
+  en: Not a word.
+  pron.en: … woh‣rt
 - Ik ook niet, maar we gaan het proberen.
   it: Neanch'io (io anche no), ma proviamo.
+  en: Me neither, but we're going to try it.
 - Dan gaan we samen, dan zijn we minder alleen.
   it: Allora andiamo insieme, così siamo meno soli.
   pron.it: … *sa‣*më … *mIn*dër …
+  en: Then we're going together, then we're less alone.
+  pron.en: … *sa‣*më … *min*dër …
 - Goed. Dan verstaan we allebei niets.
   it: Bene. Così non capiamo niente tutti e due (allora capiamo entrambi niente).
   pron.it: … vër*sta‣n* … alë*bèi* …
+  en: Good. Then we both understand nothing.
+  pron.en: … vër*sta‣n* … alë*behï* …
 
 notes.it:
 1. Ben je ooit in Friesland geweest?: ooit, "mai", nel senso di "qualche volta, in un momento qualsiasi", e il perfetto con zijn, ben ... geweest, come in ik ben gegaan (lezione 32); Friesland è la provincia dove si parla il frisone.
@@ -68,29 +99,52 @@ notes.it:
 7. Geen woord: geen sostituisce un een, "nessun", quindi "geen woord" vuol dire "nessuna parola", "non una parola" (geen è già visto nella lezione 6).
 8. Dan verstaan we allebei niets: verstaan è capire ciò che si sente, le parole di una lingua o di una voce: ik versta je niet, "non sento bene quello che dici". Begrijpen è capire il senso, il perché: ik begrijp het niet, "non capisco"; chi verstaat il frisone sa che cosa vogliono dire le parole; allebei, "tutti e due", e niets, "niente" (lezione 10).
 
+notes.en:
+1. Ben je ooit in Friesland geweest?: ooit, "ever", is the word for "have you ever been?". The perfect of zijn is made with zijn: ben je geweest, as gaan does in ben gegaan (lesson 32), where English has "have" for both. Friesland is the province where Frisian is spoken.
+2. Nee, ik ben er nooit geweest: er means "there" for a place already named, and English keeps "there" too: "I've never been there". Nooit goes before geweest, as "never" does in English. Ooit is "ever", as in a question; nooit is "never" (lesson 11).
+3. Ik ga er morgen naartoe. Ga je mee?: er naartoe is "there", with a verb of going: ik ga er naartoe is "I'm going there". Mee, "along", goes to the end of its clause, as English "along" does in "Are you coming along?".
+4. Wat is er te zien?: te with the infinitive is "to" in the sense of "to be done": te zien is "to see", and wat is er te zien is "what is there to see?", in the same order as English.
+5. Spreken ze er Nederlands?: spreken, "speak", is the verb, and ze, "they", comes after it, as in a question. English adds "do": "Do they speak Dutch there?". Er is "there", again for Friesland.
+6. Fries? Is dat een echte taal?: Frisian is a language of its own, not a dialect of Dutch, and one of the languages closest to English. Echte takes -e after een before taal, a de-word: een echte taal. "A real language" never changes in English.
+7. Geen woord: geen means "not a" or "no", so geen woord is "not a word", as in het zijn geen koekjes (lesson 6).
+8. Dan verstaan we allebei niets: Verstaan is "understand" in the sense of making out what is said, as in Versta jij het? ("Do you understand it?"). Allebei, "both", is in lesson 25, and niets, "nothing", is in lesson 10.
+
 ex1:
 - Ik ga morgen naar Friesland.
   it: Domani vado in Frisia.
+  en: I'm going to Friesland tomorrow.
 - Zij is er gisteren geweest.
   it: Lei ci è stata ieri.
+  en: She was there yesterday.
 - Wat is er te eten?
   it: Cosa c'è da mangiare?
+  en: What is there to eat?
 - Ik heb geen tijd.
   it: Non ho tempo.
+  en: I have no time.
 - Ik ben nooit in Italië geweest.
   it: Non sono mai stato in Italia.
+  en: I've never been to Italy.
 
 ex2:
 - Ben je [ooit] in Italië geweest?
   it: Sei mai stato in Italia?
+  en: Have you ever been to Italy?
 - Zij is er [nooit] geweest.
   it: Lei non c'è mai stata.
+  en: She's never been there.
 - Wat is er hier [te] doen?
   it: Cosa c'è da fare qui?
+  en: What is there to do here?
 - We gaan [samen] naar huis.
   it: Andiamo a casa insieme.
+  en: We're going home together.
 - Ik versta [geen] woord.
   it: Non capisco una parola.
+  en: I don't understand a word.
 
 culture.it:
 In Friesland il frisone è lingua ufficiale accanto all'olandese, e molti cartelli stradali riportano i nomi dei paesi anche in frisone. Il frisone è tra le lingue più vicine all'inglese, e a Leeuwarden, il capoluogo della provincia, lo si sente ancora ogni giorno.
+
+culture.en:
+In Friesland Frisian is an official language alongside Dutch, and many road signs give the names of towns and villages in Frisian too. Frisian is among the languages closest to English, and in Leeuwarden, the provincial capital, you still hear it every day.

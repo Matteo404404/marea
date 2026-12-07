@@ -5,8 +5,10 @@ bases: it en
 == 55 B1
 numeral: Vijfenvijftigste les
 numeral.pron.it: vèifën*vèif*tëχstë lès
+numeral.pron.en: vehïfën*vehïf*tëχstë lehss
 title: Niemand is perfect
 title.it: Nessuno è perfetto
+title.en: Nobody is perfect
 
 voices: f m f m f m f m f m f m f m f m
 
@@ -14,46 +16,73 @@ dialogue:
 - Hé, we moeten je profiel nog invullen, vandaag nog, anders is het te laat.
   it: Ehi, dobbiamo ancora compilare il tuo profilo, oggi stesso, altrimenti è troppo tardi (riempire dentro il tuo profilo).
   pron.it: … pro*fil* … *In*vœlë …
+  en: Hey, we still have to fill in your profile, today, otherwise it's too late.
+  pron.en: … proh*feel* … *in*vœlë …
 - Ja, dat weet ik. Vraag maar, ik heb tijd en zin, en ik ben niet moe.
   it: Sì, lo so. Chiedi pure (chiedi soltanto), ho tempo e voglia, e non sono stanco.
+  en: Yes, I know that. Just ask, I've got time and I'm up for it, and I'm not tired.
 - Eerst iets over je eten, daarna over je leven, en dan vertel je over je werk.
   it: Prima qualcosa sul cibo, poi sulla vita, e dopo racconti del lavoro.
   pron.it: … *le‣*vë … vër*tèl* …
+  en: First something about your food, after that about your life, and then you tell about your work.
+  pron.en: … *lay‣*vë … vër*tehl* …
 - Prima, dat is goed, geweldig.
   it: Va bene, d'accordo (prima, questo è buono), fantastico.
+  en: Fine, that's good, brilliant.
 - Wat eet je het liefst?
   it: Cosa mangi volentieri (che cosa mangi tu il più volentieri)?
+  en: What do you prefer to eat?
 - Pasta, altijd weer, het liefst met kaas.
   it: Pasta, sempre (pasta, sempre di nuovo), possibilmente con il formaggio.
+  en: Pasta, over and over, preferably with cheese.
 - Ook soep?
   it: Anche la zuppa?
   pron.it: … sup
+  en: Soup too?
+  pron.en: … soop
 - Ja, ook soep, vooral als het koud is.
   it: Sì, anche la zuppa, soprattutto con il freddo.
+  en: Yes, soup too, especially when it's cold.
 - Is er iets wat je niet lust, iets vreemds?
   it: Ci sono cibi che non ti piacciono (c'è qualcosa che non gradisci), qualcosa di strano?
   pron.it: … lœst … fre‣mts
+  en: Is there anything you don't like, anything odd?
+  pron.en: … lœst … fray‣mts
 - Niets. Ik eet echt alles, ook als het er raar uitziet.
   it: Niente. Mangio davvero di tutto, anche se sembra strano (anche se ha un aspetto strano).
   pron.it: … *œit*zit
+  en: Nothing. I really eat everything, even when it looks strange.
+  pron.en: … *œït*zeet
 - Is er ergens waar je niet naartoe wilt, op een feest bijvoorbeeld?
   it: C'è un posto dove non vuoi andare, a una festa per esempio (c'è da qualche parte dove non vuoi verso)?
   pron.it: … *èr*χëns … *bèi*vorbelt
+  en: Is there somewhere you don't want to go, at a party for example?
+  pron.en: … *ehr*χëns … *behï*vohrbaylt
 - Nergens, ik ga overal graag heen.
   it: Da nessuna parte, vado ovunque volentieri (ovunque volentieri vado).
   pron.it: *nèr*χëns … he‣n
+  en: Nowhere. I'm happy to go everywhere.
+  pron.en: *nehr*χëns … hay‣n
 - Hou je van dieren?
   it: Ti piacciono gli animali?
   pron.it: … *di‣*rë
+  en: Do you love animals?
+  pron.en: … *dee‣*rë
 - Ja, vooral van honden. Katten hou ik minder van.
   it: Sì, soprattutto i cani. I gatti mi piacciono meno.
   pron.it: … *hon*dë *ka*të …
+  en: Yes, especially dogs. Cats I love less.
+  pron.en: … *hOn*dë *ka*të …
 - Is er iemand die je niet kunt uitstaan?
   it: C'è qualcuno che non sopporti (che non puoi sopportare)?
   pron.it: … *i*man … *œit*stan
+  en: Is there someone you can't stand?
+  pron.en: … *ee*man … *œït*stan
 - Iedereen. Eh ... niemand.
   it: Tutti. Eh... nessuno.
   pron.it: ide*re‣n* èh …
+  en: Everyone. Er... nobody.
+  pron.en: eeday*ray‣n* ehh …
 
 notes.it:
 1. Hé, we moeten je profiel nog invullen: invullen, "compilare" (un modulo, un profilo), è un verbo che si spezza: ik vul het in; qui, dopo moeten, resta intero in fondo. Nog vuol dire "ancora": il profilo è ancora da fare.
@@ -64,26 +93,45 @@ notes.it:
 6. Is er iemand die je niet kunt uitstaan?: iemand, "qualcuno", e niemand, "nessuno", vogliono il relativo die; uitstaan, "sopportare", con niet kunnen vuol dire "non poter sopportare".
 7. Iedereen. Eh ... niemand: iedereen, "tutti", e niemand, "nessuno", sono le due parole della stessa famiglia; la battuta sta nel cambiare idea a metà frase.
 
+notes.en:
+1. Hé, we moeten je profiel nog invullen: invullen, "fill in", splits in a main clause: ik vul het in, "I fill it in". After moeten it stays whole at the end: je profiel nog invullen, where English has "fill in your profile". Nog is "still": we still have to.
+2. Eerst iets over je eten, daarna over je leven: eerst, "first", and daarna, "after that", put the questions in order, and dan is "then".
+3. Is er iets wat je niet lust?: lusten, "like" (food and drink), has the stem lust, which already ends in t, so jij adds no second t: je lust.
+4. Niets: niets, "nothing", is the only negative in the sentence. Dutch never says niet niets, and Standard English keeps one negative too: "I see nothing", not "I don't see nothing".
+5. Is er ergens waar je niet naartoe wilt?: ergens is "somewhere" and nergens is "nowhere", like English "some-" and "no-" words. Waar ... naartoe is "where ... to": Dutch puts naartoe before wilt, where English puts "to go" after "want". In a main clause naartoe goes to the end, as in ik ga er morgen naartoe (lesson 52).
+6. Is er iemand die je niet kunt uitstaan?: iemand, "someone", and niemand, "nobody" (lesson 12), need die before the verb where English leaves the pronoun out: "someone you can't stand". Uitstaan, "stand", with niet kunnen is "can't stand".
+7. Iedereen. Eh ... niemand: iedereen, "everyone", and niemand, "nobody", belong together; the joke is that the speaker changes answer in the middle of the sentence.
+
 ex1:
 - Ik heb niets.
   it: Non ho niente.
+  en: I have nothing.
 - Dat weet niemand.
   it: Nessuno lo sa.
+  en: Nobody knows that.
 - Ik wil nergens naartoe.
   it: Non voglio andare da nessuna parte.
+  en: I don't want to go anywhere.
 - Er is niemand thuis.
   it: Non c'è nessuno in casa.
+  en: There's nobody at home.
 - Ik hou van kaas.
   it: Amo il formaggio.
+  en: I love cheese.
 
 ex2:
 - Ik [lust] geen soep.
   it: Non mi piace la zuppa.
+  en: I don't like soup.
 - Ik wil [niets].
   it: Non voglio niente.
+  en: I want nothing.
 - Ik ken [iedereen] hier.
   it: Conosco tutti qui.
+  en: I know everyone here.
 - Heb je [iets] gegeten?
   it: Hai mangiato qualcosa?
+  en: Have you eaten anything?
 - [Iedereen] houdt van kaas.
   it: Tutti amano il formaggio.
+  en: Everyone loves cheese.

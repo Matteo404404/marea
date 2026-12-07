@@ -6,45 +6,59 @@ bases: it en
 kind: revision
 numeral: Zesenvijftigste les
 numeral.pron.it: zezën*vèif*tëχstë lès
+numeral.pron.en: zayzën*vehïf*tëχstë lehss
 title: Herhaling
 title.it: Ripasso
+title.en: Revision
 
 dialogue:
 - Pardon, is dit de bus die naar Groningen gaat?
   it: Scusi, è questo l'autobus che va a Groningen?
+  en: Excuse me, is this the bus that goes to Groningen?
   refs: 4 12 51
 - Ja. De trein rijdt vandaag niet.
   it: Sì. Oggi il treno non circola.
+  en: Yes. The train isn't running today.
   refs: 51
 - Werkzaamheden, hè?
   it: Lavori, eh?
+  en: Engineering works, isn't it?
   refs: 13 51
 - Ja. Zou u het raam dicht willen doen? Het is koud.
   it: Sì. Potrebbe chiudere il finestrino? Fa freddo.
+  en: Yes. Would you be willing to close the window? It's cold.
   refs: 13 47 54
 - Natuurlijk. Bent u ooit in Groningen geweest?
   it: Certo. Lei è mai stato a Groningen?
+  en: Of course. Have you ever been to Groningen?
   refs: 11 32 52
 - Nee, nooit. En u?
   it: No, mai. E lei?
+  en: No, never. And you?
   refs: 2 16 52
 - Ik ook niet. Ik ga er werken.
   it: Neanch'io. Ci vado a lavorare (io anche no. vado là a lavorare).
+  en: Me neither. I'm going there to work.
   refs: 5 26 52
 - Kent u daar iemand?
   it: Conosce qualcuno lì?
+  en: Do you know anyone there?
   refs: 4 19 55
 - Niemand. En u?
   it: Nessuno. E lei?
+  en: Nobody. And you?
   refs: 12
 - Ik ook niemand. Ik begin daar morgen.
   it: Neanch'io nessuno (io anche nessuno). Comincio domani.
+  en: I know nobody either. I start there tomorrow.
   refs: 12 33 36
 - Ik ook! In een winkel met kaas.
   it: Anch'io! In un negozio di formaggi (in un negozio con formaggio).
+  en: Me too! In a shop with cheese.
   refs: 13 20
 - Met kaas? Dan ben ik uw baas.
   it: Di formaggi? Allora sono il suo capo.
+  en: With cheese? Then I'm your boss.
   refs: 16 19 20
 
 notes.it:
@@ -123,3 +137,80 @@ In olandese si usa una sola negazione: ik heb niets, "non ho niente", mai niet n
 Ooit è il "mai" che vuol dire "qualche volta" (sei mai stato...?); nooit è "non ... mai" e nega anche in una domanda: Ben je nooit in Friesland geweest? vuol dire "non sei mai stato in Frisia?". Il perfetto vuole zijn con geweest: ben je ooit geweest, ik ben nooit geweest (52). Con al e il presente la durata arriva fino a oggi: mangio formaggio da trent'anni.
 
 Hai chiuso la settimana: il resto lo ritrovi parlando, e queste tabelle restano qui per quando hai un dubbio.
+
+notes.en:
+You have done fifty-five lessons, and this revision picks up the week's lessons, 50 to 55. Most of the newest grammar is here, but you do not need to learn it by heart: the tables are there for when you have a doubt, and doubt is normal. A language sticks when you speak it, even to yourself, out loud.
+
+1. Die and dat as relative pronouns; wat after iets (lessons 51, 55)
+
+| Word | Used with | Example | Lesson |
+|---|---|---|---|
+| die | de-words and all plurals | de trein die naar Groningen gaat | 51 |
+| dat | het-words | het boek dat je zoekt | — |
+| wat | after iets, niets, alles | Is er iets wat je niet lust? | 51, 55 |
+
+The verb goes to the end of the relative clause: die naar Groningen gaat, die daar staat, die u daar ziet (lesson 51). English has "that" (or "who", "which") and keeps the verb straight after it: the train that goes to Groningen. Where English can leave the pronoun out (the bike you see there), Dutch always has die, dat or wat.
+
+2. Zullen: promise, offer, suggestion, future (lessons 18, 53)
+
+| Person | Form | Example | Lesson |
+|---|---|---|---|
+| I | zal | Ik zal het doen | 53 |
+| you (jij) | zult; zul je in questions | Zul je de planten water geven? | 53 |
+| you (u, formal) | zult | Zult u morgen komen? | — |
+| he, she, it | zal | Hij zal het doen | — |
+| we, you (jullie), they | zullen | Zullen we vanavond uitgaan? | 18 |
+
+Ik zal het doen is a promise, "I'll do it"; zal ik een lijstje maken? is an offer, "shall I make a list?"; zullen we ...? is a suggestion, "shall we ...?". The everyday future, though, uses the present: ik ga er morgen naartoe (lesson 52), "I'm going there tomorrow".
+
+3. Zou and zouden in polite requests (lessons 50, 54)
+
+| Person | Form | Example | Lesson |
+|---|---|---|---|
+| I | zou | Ik zou hier graag willen werken | 50 |
+| you (jij) | zou | Zou jij het doen? | — |
+| you (u, formal) | zou | Zou u het raam dicht willen doen? | 54 |
+| he, she, it | zou | Zou hij het doen? | — |
+| we, you (jullie), they | zouden | Zouden jullie morgen kunnen komen? | — |
+
+Zou u dan de verwarming hoger kunnen zetten? (54) is "could you turn the heating up?", and Zou ik dan mijn jas mogen aanhouden? (54) is "would I be allowed to keep my coat on?". Zou is the polite "would" and "could". Zou stays second, and the infinitives go to the end (willen doen, kunnen zetten, mogen aanhouden), where English puts the verb straight after "would" or "could".
+
+4. Er: there is, a place already named, a number (lessons 8, 25, 40, 52)
+
+| Use | Dutch | English | Lesson |
+|---|---|---|---|
+| there is | Is er een douche? | Is there a shower? | 8 |
+| a place already named | Ik ben er nooit geweest | I've never been there | 52 |
+| a place, with naartoe | Ik ga er morgen naartoe | I'm going there tomorrow | 52 |
+| a number | Mag ik er nog een? | May I have another one? | 25 |
+| a number | Dan neemt u er twee | Then you take two of them | 40 |
+| with geen | Mijn vrouw eet er geen | My wife doesn't eat any | 40 |
+
+Er has no single English word. For a place it is "there"; with a number or a quantity English often leaves it out, or says "of them": "Then you take two of them".
+
+5. Iets, niets, iemand, niemand, ergens, nergens, alles, iedereen (lessons 35, 42, 55)
+
+| Word | Means | Example | Lesson |
+|---|---|---|---|
+| iets | something; anything in a question | Is er iets wat je niet lust? | 55 |
+| niets | nothing | Niets. | 55 |
+| iemand | someone; anyone in a question | Is er iemand die je niet kunt uitstaan? | 55 |
+| niemand | nobody | Niemand, denk ik. | 42 |
+| ergens | somewhere | Is er ergens waar je niet naartoe wilt? | 55 |
+| nergens | nowhere | Nergens. | 55 |
+| alles | everything | Hij weet alles | 35 |
+| iedereen | everyone | Iedereen. Eh ... niemand. | 55 |
+
+Dutch uses one negative: ik heb niets, "I have nothing", never niet niets. Standard English keeps one negative too: "I have nothing" or "I don't have anything".
+
+6. Ooit, nooit, and al with the present (lessons 50, 52)
+
+| Word or form | Means | Example | Lesson |
+|---|---|---|---|
+| ooit | ever, in a question; also "one day" | Ben je ooit in Friesland geweest? | 52 |
+| nooit | never, the negation (also in a question) | Ik ben er nooit geweest | 52 |
+| al + present | "for", with the English present perfect (a period still going on) | Ik eet al dertig jaar kaas | 50 |
+
+Ooit is the "ever" of a question: "Have you ever been ...?". Nooit is "never", and it stays a negative even in a question: Ben je nooit in Friesland geweest? means "Have you never been to Friesland?". Geweest takes zijn, where English has "have": ben je ooit geweest, ik ben nooit geweest (lesson 52). With al and the present, the time runs up to now: Ik eet al dertig jaar kaas is "I've been eating cheese for thirty years" (lesson 50).
+
+The week is done. You will find the rest by speaking, and these tables stay for when you have a doubt.

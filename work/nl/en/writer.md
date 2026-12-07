@@ -382,3 +382,11 @@ Notes
 - A note quotes only a dialogue form of its lesson: gaan is last in "als we naar het strand gaan", but "dat het gaat regenen" ends in regenen, so it is no example; "Weet jij waar mijn tas is?" is not a dialogue line (waar: "Waar is die?", lesson 24).
 - A revision table row carries no remark about itself ("filmpje is not in these lessons"); its heading lists only the lessons whose forms it quotes; claims such as "not 'I have cooked'" or "English drops the pronoun" are softened or cut unless checked.
 - Add culture.en and aside.en wherever the Italian has them; the checker does not flag a missing culture.en.
+
+## Rules added after week 8
+
+- zou + willen is "would you be willing to", never "would you like to"; a Dutch present with al (al de hele middag, al jaren) is the English present perfect ("it's been cold all afternoon, for years"), and graag gedaan is "You're welcome (gladly done)".
+- A note on a split verb says only what the Dutch line shows: in "het raam dicht willen doen" dicht stands before willen and doen is last, so it is not "whole"; quote an illustration from a dialogue line of the lesson (net: Die heb ik net uitgelaten, not an ex1 line; er is: Is er een douche?).
+- Never put the Dutch order backwards: in "zul je mij ook missen" mij stands before the final missen; never write "zijn takes zijn", "it never stands for een", or "English says 'that' for all relatives" (who, which, or no pronoun).
+- Two Dutch words never share one English word inside a lesson's exercises: zetten (put on) is not maken (make); lusten is "like", so graag takes "happy to" or "would like", never a second "like".
+- A sound figure quoted for a long word comes from --say; if --say splits a syllable oddly (sollicitatie), quote the stressed syllable with its -tie from the word's own figure (*ta‣*tsee) and say so; an unstressed aa is a, not a short "a of cat".

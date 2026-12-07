@@ -5,62 +5,97 @@ bases: it en
 == 50 A2
 numeral: Vijftigste les
 numeral.pron.it: *vèif*tëχstë lès
+numeral.pron.en: *vehïf*tëχstë lehss
 title: Het sollicitatiegesprek
 title.it: Il colloquio
+title.en: The job interview
 
 voices: f f m f m f m f m f m f m f m f m
 
 dialogue:
 - Goedemorgen. Gaat u zitten. Fijn dat u er bent.
   it: Buongiorno. Si accomodi. Sono contenta che sia qui (bello che lei ci sia).
+  en: Good morning. Take a seat. I'm glad you're here.
 - Waarom wilt u hier werken, en waarom juist bij ons?
   it: Perché vuole lavorare qui, e perché proprio da noi?
   pron.it: … *wèr*kë … yœisd … ons
+  en: Why do you want to work here, and why with us in particular?
+  pron.en: … *wehr*kë … yœïsd … Ons
 - Ik hou van kaas, misschien wel te veel. Dit is een mooie kans.
   it: Amo il formaggio, forse anche troppo (tengo di formaggio, forse anche troppo). È una bella occasione.
   pron.it: … hau … kans
+  en: I love cheese, maybe even too much. This is a great chance.
+  pron.en: … how … kans
 - Heeft u ervaring?
   it: Ha esperienza?
   pron.it: … èr*va‣*rIng
+  en: Do you have experience?
+  pron.en: … ehr*va‣*ring
 - Ja, mijn vader heeft een kaaswinkel.
   it: Sì, mio padre ha un negozio di formaggi.
   pron.it: … kaswIn*kèl*
+  en: Yes, my father has a cheese shop.
+  pron.en: … kaswin*kehl*
 - Dat is toch iets anders dan werken, vind ik.
   it: Quella è tutt'altra cosa che lavorare, secondo me.
+  en: That's surely something different from working, I think.
 - Ik eet al dertig jaar kaas, elke dag.
   it: Mangio formaggio da trent'anni, ogni giorno (mangio già trent'anni formaggio).
   pron.it: … *dèr*tëχ …
+  en: I've been eating cheese for thirty years, every day.
+  pron.en: … *dehr*tëχ …
 - Ik bedoel: in een winkel.
   it: Intendo: in un negozio.
   pron.it: … bë*dul* …
+  en: I mean: in a shop.
+  pron.en: … bë*dool* …
 - Ik zou hier graag willen werken, mevrouw.
   it: Vorrei molto lavorare qui, signora (vorrei volentieri qui lavorare).
   pron.it: … sau … *wI*lë …
+  en: I'd like to work here, madam.
+  pron.en: … sow … *wi*lë …
 - Welke kaas vindt u het lekkerst?
   it: Quale formaggio trova il più buono?
+  en: Which cheese do you find the tastiest?
 - De kaas die u daar heeft. De oude, die is helemaal goed, daar ben ik zeker van.
   it: Quello che ha lì. Quello stagionato, è proprio buono (è tutto buono), di questo sono sicuro.
+  en: The cheese you have there. The mature one, that one is perfectly good, I'm sure of that.
 - Kunt u kaas snijden, ook als het druk is?
   it: Sa tagliare il formaggio anche quando c'è molto da fare?
   pron.it: kœnt … *snèi*dë …
+  en: Can you cut cheese, even when it's busy?
+  pron.en: kœnt … *snehï*dë …
 - Ja, dat kan ik goed, zonder hulp.
   it: Sì, lo so fare bene, senza aiuto (questo posso fare bene).
   pron.it: … hœlp
+  en: Yes, I can do that well, without help.
+  pron.en: … hœlp
 - En kunt u kaas verkopen? Dat is ook werk.
   it: E sa vendere il formaggio? Anche questo è lavoro (questo è anche lavoro).
   pron.it: … fër*ko‣*pë …
+  en: And can you sell cheese? That's work too.
+  pron.en: … fër*koh‣*pë …
 - Dat weet ik niet. Ik eet hem liever zelf op, eerlijk gezegd.
   it: Non lo so (questo non so). Preferisco mangiarmelo io, sinceramente (lo mangio più volentieri da me su, onestamente detto).
+  en: I don't know that. I'd rather eat it myself, to be honest.
 - Wanneer kunt u beginnen?
   it: Quando può cominciare?
   pron.it: … bë*χI*në
+  en: When can you start?
+  pron.en: … bë*χi*në
 - Morgen. Ik zal mijn best doen.
   it: Domani. Farò del mio meglio (il mio meglio farò).
   pron.it: … sal … bès …
+  en: Tomorrow. I'll do my best.
+  pron.en: … sal … behs …
 
 sounds.it:
 1. La parola lunga sollicitatiegesprek, il colloquio di lavoro, ha l'accento su ta: solisi*ta‣*tsi; le sillabe deboli prima e dopo sono veloci, e la ge- di gesprek non si accentua mai.
 2. La -tie finale non è una t seguita da ie: si dice tsi, come la zi di zio, e la voce non si ferma sulla t.
+
+sounds.en:
+1. The long word sollicitatiegesprek has its voice on ta: sollicitatie is sOleessee*ta‣*tsee, and the weak syllables around it are quick.
+2. The ending -tie is not a t followed by ee: it is said tsee, the ts of cats with ee after it, and the voice does not stop on the t.
 
 notes.it:
 1. Gaat u zitten: gaat u zitten è l'imperativo di gaan zitten con u, come ga zitten con jij (lezione 19); con u il verbo va prima di u.
@@ -72,29 +107,52 @@ notes.it:
 7. Welke kaas vindt u het lekkerst?: il superlativo dopo il verbo prende het e -st, come het lekkerst (lezione 22); lo ritrovi nel ripasso (lezione 42).
 8. De kaas die u daar heeft. De oude.: die è un pronome relativo, "che", e il verbo heeft va in fondo alla frase; la spiegazione completa è nella lezione 51.
 
+notes.en:
+1. Gaat u zitten: this is gaan zitten, "sit down" (lesson 19), said to u: the verb comes before u, gaat u. "Take a seat" is the usual English way to say it.
+2. Waarom wilt u hier werken?: waarom, "why", is from lesson 9. Wilt is willen with u, "want", never "will". Werken, "to work", goes to the end: hier werken, where English has "work here". English needs "do" in the question, where Dutch only turns the verb and u round: wilt u is "do you want".
+3. Ik hou van kaas: houden van is "to love" (lesson 9: Ze houdt toch van geld, "She loves money, doesn't she?"). Hou is the form for ik.
+4. Heeft u ervaring?: ervaring, "experience", has no article here, as in English "Do you have experience?". The same word is in ex1: Ik heb geen ervaring met kaas.
+5. Ik eet al dertig jaar kaas: al with the present is the English present perfect, "I've been eating cheese for thirty years". Dutch puts no word before a period of time, where English needs "for": ik werk hier een jaar is "I'm working here for a year" (lesson 5).
+6. Ik bedoel: in een winkel: bedoelen is "to mean", and ik bedoel is "I mean", as in English, to say more exactly what you meant.
+7. Welke kaas vindt u het lekkerst?: the superlative takes het and -st, as in het lekkerst (lesson 22, Welke appels zijn het lekkerst?, "Which apples are the tastiest?"). It comes after the verb, as English "find the tastiest".
+8. De kaas die u daar heeft. De oude.: die, "that", refers back to de kaas, a de-word. The verb heeft goes to the end of the clause, after daar, where English keeps "you have there". De oude is "the mature one": for cheese, oud means mature.
+
 ex1:
 - Ik zou graag in een winkel willen werken.
   it: Vorrei lavorare in un negozio.
+  en: I'd like to work in a shop.
 - Ik heb geen ervaring met kaas.
   it: Non ho esperienza di formaggio.
+  en: I have no experience with cheese.
 - Ik kan kaas snijden en verkopen.
   it: So tagliare e vendere il formaggio.
+  en: I can cut and sell cheese.
 - Kunt u morgen beginnen?
   it: Può cominciare domani?
+  en: Can you start tomorrow?
 - Ik eet de appeltaart liever zelf op.
   it: Preferisco mangiarmi io la torta di mele.
+  en: I'd rather eat the apple tart myself.
 
 ex2:
 - Ik wil in een winkel [werken].
   it: Voglio lavorare in un negozio.
+  en: I want to work in a shop.
 - Ik [hou] van appeltaart.
   it: Amo la torta di mele.
+  en: I love apple tart.
 - Ik werk al vijf [jaar] hier.
   it: Lavoro qui da cinque anni.
+  en: I've been working here for five years.
 - Hij zal zijn [best] doen.
   it: Farà del suo meglio.
+  en: He'll do his best.
 - Ik kan morgen [beginnen].
   it: Posso cominciare domani.
+  en: I can start tomorrow.
 
 aside.it:
 Da oggi il corso ti dà un lavoro in più: la seconda onda. Dopo ogni lezione nuova l'app aggiunge un passo, l'onda attiva, che ti riporta una lezione già fatta: oggi la lezione 1, domani la 2, e così via, sempre 49 lezioni indietro: la lezione 100 riporta la 51, e quando il libro è finito l'onda continua, una lezione al giorno, finché non hai ripreso anche la 100. Il dialogo e l'esercizio 1 ti vengono mostrati solo in italiano: dici ogni frase ad alta voce in olandese, poi fai comparire l'olandese e confronti. Gli errori fanno parte del lavoro: vuol dire che stai cercando la frase invece di riconoscerla.
+
+aside.en:
+From today the course gives you one more task: the second wave. After each new lesson the app adds a step, the active wave, that brings back a lesson you have already done: today lesson 1, tomorrow lesson 2, and so on, always 49 lessons back. Lesson 100 brings back 51, and when the book is finished the wave goes on, one lesson a day, until you have also taken lesson 100 again. The dialogue and exercise 1 are shown to you only in English: say each sentence aloud in Dutch, then bring up the Dutch and compare. Mistakes are part of the work: they mean you are looking for the sentence instead of recognising it.
