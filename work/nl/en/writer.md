@@ -345,3 +345,11 @@ Notes
 - Never say a rule is "as in English" unless it is true word for word (English keeps the verb next to "must", Dutch sends the second verb to the end; "hele" is not only before a noun that has no adjective); state the one real contrast.
 - Never calque an Italian word into English prose (pasta gialla "yellow paste", barella "stretcher"); never keep a mass-noun or statistic claim the Italian gave (milk and bread take no "a", "more advice than prescriptions") unchecked.
 - A revision table states, once under it, where Dutch differs from English (word order, one "you", "know", -de / -ste), and a position column fits its own example (ook after the verb, nog before the noun).
+
+## Rules added after week 4
+
+- Two Dutch verbs never share one English phrase: uitdoen is "turn off", uitzetten "switch off"; wat kosten is "what do ... cost" when hoeveel kosten is "how much"; dan is "then" (never "so"); vasthouden is "hold" in the dialogue, the notes and the exercises.
+- Translate the Dutch tense and mood as it stands, adding no modal: "Nemen we de kat mee?" is "Are we taking the cat with us?", not "Shall we"; "en niet loslaten" is "and not let go"; naar buiten is "outside" (going out is uitgaan).
+- A -t-drop example must show a verb that loses it (woon je, wil je, drink je); kun je does not. A "(lesson N)" never points at a later lesson, and a note quotes the exact dialogue form (want ik wil niet betalen, not "Ik wil niet betalen").
+- Never write "English says the same", "has no X" or "does not change with the person" unchecked: English verbs do change (he wants), "going to" is not the same place as Dutch's final infinitive, and "can" is only informally permission.
+- A sound note about split verbs or sounds not in the lesson's `pron.en` takes its figure from `--say` (*œït*doon, *may‣*naymë), and a revision paragraph is true sentence by sentence, with no calques ("the heart of this scene").

@@ -5,55 +5,88 @@ bases: it en
 == 26 A2
 numeral: Zesentwintigste les
 numeral.pron.it: zezën*twIn*tëχstë lès
+numeral.pron.en: zayzën*twin*tëχstë lehss
 title: Wat ga je doen?
 title.it: Che cosa fai?
+title.en: What are you going to do?
 
 voices: m f m f m f m f m f m f m f
 dialogue:
 - Wat ga je zaterdag doen?
   it: Che cosa farai sabato? (Che cosa vai a fare sabato?)
   pron.it: wat χa‣ yë *za‣*tërdaχ dun?
+  en: What are you going to do on Saturday?
+  pron.en: wat χa‣ yë *za‣*tërdaχ doon?
 - Ik ga de keuken schilderen. Ik wil een andere kleur, de muren zijn saai.
   it: Dipingerò la cucina. Voglio un altro colore: le pareti sono noiose.
   pron.it: Ik χa‣ dë *kø‣*kë *sχIl*dërë. Ik wIl ën *an*dërë klø‣r, dë *mü‣*rë zèin sa‣i.
+  en: I'm going to paint the kitchen. I want a different colour, the walls are dull.
+  pron.en: ik χa‣ dë *kø‣*kë *sχil*dërë. ik wil ën *an*dërë klø‣r, dë *mü‣*rë zehïn sa‣ï.
 - Welke kleur dan?
   it: Quale colore, allora?
   pron.it: *wèl*kë klø‣r dan?
+  en: Which colour, then?
+  pron.en: *wehl*kë klø‣r dan?
 - Misschien groen, of blauw.
   it: Forse verde, o blu.
   pron.it: mIs*χin* χrun, of blau.
+  en: Maybe green, or blue.
+  pron.en: mis*χeen* χroon, Of blow.
 - Alleen? Dat is veel werk voor één hele dag.
   it: Da solo? È tanto lavoro per un giorno intero (per un'intera giornata).
   pron.it: a*le‣n*? dat Is fe‣l wèrk fo‣r e‣n *he‣*lë daχ.
+  en: Alone? That's a lot of work for one whole day.
+  pron.en: a*lay‣n*? dat iss fay‣l wehrk foh‣r ay‣n *hay‣*lë daχ.
 - Nee. Jij gaat me helpen. Dat doe je altijd.
   it: No. Mi aiuterai tu. (Tu vai ad aiutarmi.) Lo fai sempre.
   pron.it: ne‣. yèi χa‣t më *hèl*pë. da du yë *al*tèit.
+  en: No. You're going to help me. You always do that.
+  pron.en: nay‣. yehï χa‣t më *hehl*pë. da doo yë *al*tehït.
 - Altijd? Dat is niet waar, ik help je alleen soms.
   it: Sempre? Non è vero, ti aiuto solo qualche volta.
   pron.it: *al*tèit? dat Is nit wa‣r, Ik hèlp yë a*le‣n* soms.
+  en: Always? That's not true, I only help you sometimes.
+  pron.en: *al*tehït? dat iss neet wa‣r, ik hehlp yë a*lay‣n* sOms.
 - Dan help je me nu, ik heb je nodig.
   it: Allora aiutami adesso, ho bisogno di te.
   pron.it: dan hèlp yë më nü, Ik hèp yë *no‣*dëχ.
+  en: Then you help me now. I need you.
+  pron.en: dan hehlp yë më nü, ik hehp yë *noh‣*dëχ.
 - Ik? Ik ben daar helemaal niet goed in.
   it: Io? Non sono affatto bravo a farlo (non sono bravo in quello).
   pron.it: Ik? Ig bèn da‣r helë*ma‣l* nit χut In.
+  en: Me? I'm not good at that at all.
+  pron.en: ik? ig behn da‣r haylë*ma‣l* neet χoot in.
 - Ja. Jij gaat de ladder vasthouden, en niet loslaten.
   it: Sì. Tu reggerai la scala, e non la lasci andare.
   pron.it: ya‣. yèi χa‣ dë *la*dër *va*staudë, è nit lo*sla‣*të.
+  en: Yes. You're going to hold the ladder, and not let go.
+  pron.en: ya‣. yehï χa‣ dë *la*dër *va*stowdë, eh neet lO*sla‣*të.
 - Wanneer beginnen we dan?
   it: Quando cominciamo, allora?
   pron.it: wa*ne‣r* bë*χI*në wë dan?
+  en: When do we start, then?
+  pron.en: wa*nay‣r* bë*χi*në wë dan?
 - Vroeg, meteen na het ontbijt.
   it: Presto, subito dopo colazione.
   pron.it: vruχ, mè*te‣n* na‣ ët ont*bèit*.
+  en: Early, right after breakfast.
+  pron.en: vrooχ, meh*tay‣n* na‣ ët Ont*behït*.
 - En wat ga jij doen? Ga jij ook schilderen?
   it: E tu cosa farai? Dipingi anche tu?
   pron.it: èn wat χa‣ yèi dun? χa‣ yèi o‣k *sχIl*dërë?
+  en: And what are you going to do? Are you going to paint too?
+  pron.en: ehn wat χa‣ yehï doon? χa‣ yehï oh‣k *sχil*dërë?
 - Ik ga koffie zetten.
   it: Io farò il caffè. (Vado a fare il caffè.)
   pron.it: Ik χa‣ *ko*fi *zè*të.
+  en: I'm going to make coffee.
+  pron.en: ik χa‣ *kO*fee *zeh*të.
 sounds.it:
 1. La sch di schilderen è la s seguita dalla χ di gola, come nella lezione 11: *sχIl*dërë. La n dell'infinito, alla fine della frase, si dice appena: la -en diventa ë, come in zetten e nemen.
+
+sounds.en:
+1. The sch of schilderen is the s followed by the χ of the throat, as in schoonmaken (lesson 11): *sχil*dërë. The -en of the infinitive is said only as ë, as in zetten and helpen.
 
 notes.it:
 1. Wat ga je zaterdag doen?: gaan, con un altro verbo all'infinito in fondo, dice un piano o un futuro: ga je doen, "farai". È la costruzione dei programmi, come in Gaat u veel fietsen? (lezione 23). Ga je, con je dopo il verbo, perde la -t: gaat diventa ga je.
@@ -64,29 +97,52 @@ notes.it:
 6. En wat ga jij doen?: jij, dopo il verbo, non prende la -t: ga jij, come in ben jij (lezione 2). L'ordine è lo stesso della domanda della prima battuta: wat, poi il verbo, poi il soggetto.
 7. Ik ga koffie zetten: zetten vuol dire mettere, ma con koffie vuol dire preparare il caffè. Il verbo va in fondo, dopo koffie: ga koffie zetten. Ricorda che zetten l'hai già visto nella lezione 24, con la bici.
 
+notes.en:
+1. Wat ga je zaterdag doen?: gaan with a second verb at the end says a plan or what is going to happen: ga je doen, "are you going to do". It is the construction of Gaat u veel fietsen? (lesson 23), and English has "going to" too, but Dutch puts the infinitive at the end. With je after the verb the -t drops, as gaat becomes ga je, as with woon je (lesson 5).
+2. Zaterdag, without op: Dutch can leave op out before a day in a plan, as here: zaterdag, where English says "on Saturday". With op zondag (lesson 10) the sense is "on Sundays", in general.
+3. Ik ga de keuken schilderen: keuken, "kitchen", is a de-word; schilderen, "to paint", goes to the end. Naar means going to a place, so it has no place before a plan: ik ga schilderen, not ik ga naar schilderen.
+4. Jij gaat me helpen: me is the weak form of mij, as in met mij (lesson 15). After gaan Dutch has no te: ik ga helpen, not ik ga te helpen, and the infinitive goes to the end.
+5. Jij gaat de ladder vasthouden: ladder, "ladder", is a de-word. Vasthouden means "to hold", "to hold steady". In the main clause the verb splits: ik houd de ladder vast, "I hold the ladder". With gaan the two parts join again at the end: vasthouden.
+6. En wat ga jij doen?: ga jij puts the verb before the subject, as in ben jij (lesson 2), and the -t drops after jij as after je; English "are you going to ...?" turns the order round in the same way.
+7. Ik ga koffie zetten: zetten is "to put" (mag ik mijn fiets hier zetten, lesson 24), and with koffie it means "to make" coffee. English says "make" coffee; Dutch says zetten, and the verb goes to the end.
+8. Ik wil een andere kleur: wil is "want", never "will", as in wil je koffie? (lesson 25). Here it means "I want a different colour".
+
 ex1:
 - Wat ga je zondag doen?
   it: Che cosa farai domenica?
+  en: What are you going to do on Sunday?
 - Ik ga de keuken schoonmaken.
   it: Pulirò la cucina.
+  en: I'm going to clean the kitchen.
 - Ik ga alleen koffie drinken.
   it: Berrò solo un caffè.
+  en: I'm only going to drink coffee.
 - Ga jij de ladder vasthouden?
   it: Reggerai tu la scala?
+  en: Are you going to hold the ladder?
 - Ik ga naar mijn werk.
   it: Vado al lavoro.
+  en: I'm going to work.
 
 ex2:
 - Wat gaat hij zondag [doen]?
   it: Che cosa farà lui domenica?
+  en: What is he going to do on Sunday?
 - Hij gaat zijn fiets [schilderen].
   it: Dipingerà la sua bici.
+  en: He's going to paint his bike.
 - Mijn vriend gaat me [helpen].
   it: Il mio amico mi aiuterà.
+  en: My friend is going to help me.
 - Ik ga de hond [vasthouden].
   it: Terrò il cane.
+  en: I'm going to hold the dog.
 - Ik ga naar mijn [werk].
   it: Vado al lavoro.
+  en: I'm going to work.
 
 culture.it:
 In molte case olandesi il fine settimana è il momento del klussen: piccoli lavori di casa, come dipingere una stanza, cambiare una lampada, sistemare una mensola. Chi ha un po' di manualità lo fa da sé, e chi non ce l'ha chiede aiuto a un amico. Il verbo klussen è di uso comune, nel parlato di tutti i giorni.
+
+culture.en:
+In many Dutch homes the weekend is the time for klussen: small jobs around the house, such as painting a room, changing a lamp or fixing a shelf. People who are handy do it themselves, and those who are not ask a friend for help. The verb klussen is common in everyday speech.

@@ -5,49 +5,78 @@ bases: it en
 == 22 A1
 numeral: Tweeëntwintigste les
 numeral.pron.it: tweën*twIn*tëχstë lès
+numeral.pron.en: twayën*twin*tëχstë lehss
 title: Deze of die?
 title.it: Queste o quelle?
+title.en: This one or that one?
 
 voices: f m f m f m f m f m f m
 dialogue:
 - Wat kosten deze appels? Ze zijn heel mooi en heel vers.
   it: Quanto costano queste mele? Sono davvero belle e fresche.
   pron.it: wat *ko*stë *de‣*zë *a*pëls? zë zèin he‣l mo‣i èn he‣l vèrs.
+  en: What do these apples cost? They're lovely and very fresh.
+  pron.en: wat *kO*stë *day‣*zë *a*pëls? zë zehïn hay‣l moh‣ï ehn hay‣l vehrs.
 - Die rode? Twee euro vijftig per kilo.
   it: Quelle rosse? Due euro e cinquanta al chilo.
   pron.it: di *ro‣*dë? twe‣ *ø‣*ro *vèif*tëχ pèr *ki*lo.
+  en: Those red ones? Two euros fifty per kilo.
+  pron.en: dee *roh‣*dë? tway‣ *ø‣*roh *vehïf*tëχ pehr *kee*loh.
 - En die groene? Die zijn ook mooi.
   it: E quelle verdi? Sono belle anche quelle.
   pron.it: èn di *χru*në? di zèin o‣k mo‣i.
+  en: And those green ones? They're lovely too.
+  pron.en: ehn dee *χroo*në? dee zehïn oh‣k moh‣ï.
 - Ook twee vijftig. Ik heb er veel, neem er gerust een paar.
   it: Anche due e cinquanta. Ne ho molte: prendine pure un paio.
   pron.it: o‣k twe‣ *vèif*tëχ. Ik hèp ër ve‣l, ne‣m ër χë*rœst* ën pa‣r.
+  en: Two fifty as well. I've got plenty, feel free to take a few.
+  pron.en: oh‣k tway‣ *vehïf*tëχ. ik hehp ër vay‣l, nay‣m ër χë*rœst* ën pa‣r.
 - Zijn de groene ook zuur?
   it: Anche le verdi sono acide?
   pron.it: zèin dë *χru*në o‣k sü‣r?
+  en: Are the green ones sour too?
+  pron.en: zehïn dë *χroo*në oh‣k sü‣r?
 - Een beetje. Voor de taart zijn ze precies goed.
   it: Un po'. Per la torta sono perfette.
   pron.it: ën *be‣*cë. vo‣r dë ta‣rt sèin zë prë*ssis* χut.
+  en: A bit. For the tart they're just right.
+  pron.en: ën *bay‣*chë. voh‣r dë ta‣rt sehïn zë prë*sseess* χoot.
 - Wat is dit? Ik ken het misschien niet, het is nieuw voor mij.
   it: Che cos'è questo? Forse non lo conosco, per me è nuovo.
   pron.it: wat Is dIt? I kèn ët mIs*χin* nit, ët Is niu vo‣r mèi.
+  en: What's this? I might not know it, it's new to me.
+  pron.en: wat iss dit? i kehn ët mis*χeen* neet, ët iss neew voh‣r mehï.
 - Dat is rabarber. Veel mensen vinden het lekker.
   it: È rabarbaro. Molti lo trovano buono. (Molta gente lo trova buono.)
   pron.it: dat Is ra*bar*bër.
+  en: That's rhubarb. A lot of people think it's tasty.
+  pron.en: dat iss ra*bar*bër. vay‣l *mehn*së *vin*dë ët *leh*kër.
 - Welke appels zijn het lekkerst? Die wil ik wel proberen, dan weet ik het zeker.
   it: Quali mele sono le più buone? Quelle le voglio provare, così so di sicuro.
   pron.it: *wèl*kë *a*pël sèin ët *lè*kërst? di wIl Ik wèl pro*be‣*rë, dan we‣t Ik ët *se‣*kër.
+  en: Which apples are the tastiest? I'd like to try those, then I'll know for sure.
+  pron.en: *wehl*kë *a*pël sehïn ët *leh*kërst? dee wil ik wehl proh*bay‣*rë, dan way‣t ik ët *say‣*kër.
 - Eerlijk gezegd?
   it: A dire il vero? (detto con onestà?)
   pron.it: *e‣r*lëk χë*zèχt*?
+  en: To be honest (said honestly)?
+  pron.en: *ay‣r*lëk χë*zehχt*?
 - Ja, graag. Maar niet te duur, ik let op mijn geld.
   it: Sì, volentieri. Ma non troppo caro, faccio attenzione ai soldi.
   pron.it: ya‣, χra‣χ. ma‣r ni të dü‣r, Ik lèt op mèin χèlt.
+  en: Yes, please. But not too expensive, I'm watching my money.
+  pron.en: ya‣, χra‣χ. ma‣r nee të dü‣r, ik leht Op mehïn χehlt.
 - Die van de buurman.
   it: Quelle del vicino.
   pron.it: di van dë *bü‣r*man.
+  en: The ones from the neighbour.
+  pron.en: dee van dë *bü‣r*man.
 sounds.it:
 1. La e di deze è lunga e chiusa, come la ee di zee (lezione 8): de‣zë. La z è dolce, come la s di rosa, e la e finale si dice appena. Dit e dat, invece, hanno una i e una a brevi: non allungarle.
+
+sounds.en:
+1. The e of deze is long and closed, the ay of day held, as in zee (lesson 8): *day‣*zë. The z is the z of zoo, and the final e is barely said. Dit and dat, by contrast, have a short i and a short a: say them short, do not hold them.
 
 notes.it:
 1. Wat kosten deze appels?: kosten è il verbo costare, e qui è al plurale perché le mele sono più di una. Per una sola cosa si direbbe wat kost. Wat kosten è "quanto costano".
@@ -59,29 +88,52 @@ notes.it:
 7. Eerlijk gezegd?: eerlijk vuol dire onesto, sincero. Eerlijk gezegd è il nostro "a dire il vero", e non va tradotto alla lettera. Lekker, che hai visto nella lezione 3, è buono, gustoso.
 8. Die van de buurman: die, qui, sostituisce le mele, senza ripeterle. Van vuol dire "di", come in van mijn man (lezione 12). De buurman è il vicino di casa, la persona che hai già incontrato nella lezione 19. La battuta: il venditore dice che le mele migliori sono quelle del vicino.
 
+notes.en:
+1. Wat kosten deze appels?: kosten is "to cost", in the plural because the apples are more than one, as in English: "these apples cost", "this apple costs". For a single thing Dutch says wat kost. Dutch asks without a "do": wat kosten deze appels is "what cost these apples", where English needs "what do these apples cost?".
+2. Deze appels: deze means "this" or "these", for something near the speaker. It goes with a de-word and with every plural: deze appel, deze appels. With a het-word Dutch says dit: dit uitzicht, "this view" (lesson 8).
+3. Die rode?: die means "that" or "those", for something further away, with de-words and plurals: die appels, "those apples". Here die stands alone, "those ones", and the adjective after it takes -e: die rode, "those red ones". English never adds an ending to "red".
+4. Per kilo, twee euro vijftig: per is "a" in prices, as in "a kilo". Dutch says the euros first, then the cents, with no word for the point: twee euro vijftig is "two euros fifty", and English says it the same way. Ook twee vijftig is "two fifty as well": ook means "also", as in lesson 10.
+5. Wat is dit? Dat is rabarber: when dit and dat stand alone with is, they name a thing without showing its gender: dat is rabarber, "that's rhubarb", although rabarber is a de-word.
+6. Welke appels zijn het lekkerst?: welke means "which" and asks for a choice between several things. Het lekkerst, "the tastiest", is the superlative: Dutch puts het in front and adds -st, where English adds -est.
+7. Eerlijk gezegd?: eerlijk means "honest". Eerlijk gezegd is the phrase "to be honest", and it is not translated word for word: it is "honestly said". Lekker, from lesson 3, means "tasty".
+8. Die van de buurman: die stands for the apples, so they are not repeated: "the ones". Van means "of", as in van mijn man (lesson 12). De buurman is "the neighbour", the word you first saw in lesson 19. The joke: the seller says the best apples are the neighbour's.
+
 ex1:
 - Hoeveel kosten die rode appels?
   it: Quanto costano quelle mele rosse?
+  en: How much do those red apples cost?
 - Die groene is van de buurman.
   it: Quella verde è del vicino.
+  en: The green one is the neighbour's.
 - Ik neem deze appels.
   it: Prendo queste mele.
+  en: I'll take these apples.
 - Dat is niet duur.
   it: Non è caro.
+  en: That's not expensive.
 - Eerlijk gezegd vind ik de rabarber lekker.
   it: A dire il vero trovo buono il rabarbaro.
+  en: To be honest, I find the rhubarb tasty.
 
 ex2:
 - Wat [kost] die rabarber?
   it: Quanto costa quel rabarbaro?
+  en: What does that rhubarb cost?
 - [Welke] rabarber is het lekkerst?
   it: Quale rabarbaro è il più buono?
+  en: Which rhubarb is the tastiest?
 - Die [rode] is niet duur.
   it: Quella rossa non è cara.
+  en: That red one is not expensive.
 - [Dat] is mijn buurman.
   it: Quello è il mio vicino.
+  en: That is my neighbour.
 - [Eerlijk] gezegd vind ik die appels niet mooi.
   it: A dire il vero non trovo belle quelle mele.
+  en: To be honest, I don't find those apples lovely.
 
 culture.it:
 Nei Paesi Bassi si paga quasi sempre con la carta di debito, con il codice pin: in olandese si dice pinnen. Il contante è sempre meno usato, e molti banchi del mercato, come anche i negozietti e i bar piccoli, accettano solo la carta. Se vedi il cartello "alleen pinnen", vuol dire solo con la carta. Prima di andare al mercato, controlla che la carta funzioni, e chiedi con gentilezza: Kan ik pinnen? Posso pagare con la carta?
+
+culture.en:
+In the Netherlands people very often pay by debit card, with a PIN: in Dutch it is called pinnen. Cash is used less and less, and some market stalls, small shops and small cafés take only cards. If you see the sign "alleen pinnen", it means card only. Before you go to the market, check that your card works, and ask politely: Kan ik pinnen? Can I pay by card?

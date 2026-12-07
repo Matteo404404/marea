@@ -5,46 +5,73 @@ bases: it en
 == 23 A1
 numeral: Drieëntwintigste les
 numeral.pron.it: driën*twIn*tëχstë lès
+numeral.pron.en: dreeën*twin*tëχstë lehss
 title: Een oude fiets
 title.it: Una bici vecchia
+title.en: An old bike
 
 voices: f m f m f m f m f m f
 dialogue:
 - Ik zoek een goedkope fiets. Mijn oude fiets doet het niet meer.
   it: Cerco una bici economica. La mia vecchia non va più (non fa più il suo lavoro).
   pron.it: Ik suk ën *χut*kopë fits. mèin *au*dë fits dut ët nit me‣r.
+  en: I'm looking for a cheap bike. My old bike doesn't work any more.
+  pron.en: ik sook ën *χoot*kohpë feets. mehïn *ow*dë feets doot ët neet may‣r.
 - Deze blauwe? Vijftig euro, dat is een goede prijs, geloof me.
   it: Questa blu? Cinquanta euro, è un buon prezzo, credimi.
   pron.it: *de‣*zë *blau*ë? *vèif*tëχ *ø‣*ro, dat Is ën *χu*dë prèis, χë*lo‣f* më.
+  en: This blue one? Fifty euros, that's a good price, believe me.
+  pron.en: *day‣*zë *blow*ë? *vehïf*tëχ *ø‣*roh, dat iss ën *χoo*dë prehïss, χë*loh‣f* më.
 - Ik heb liever een zwarte. Blauw vind ik helemaal niet mooi.
   it: Preferisco una nera. Il blu non mi piace (non lo trovo bello).
   pron.it: Ik hèp *li*vër ën *zwar*të. blau vInt Ik helë*ma‣l* nit mo‣i.
+  en: I'd rather have a black one. I don't find blue lovely at all.
+  pron.en: ik hehp *lee*vër ën *zwar*të. blow vint ik haylë*ma‣l* neet moh‣ï.
 - Deze zwarte is ook goed. Oud, maar sterk, en niet zwaar.
   it: Anche questa nera va bene. Vecchia, ma robusta, e non pesa molto.
   pron.it: *de‣*zë *zwar*të Is o‣k χut. aut, ma‣r stèrk, è nit swa‣r.
+  en: This black one is good too. Old, but strong, and not heavy.
+  pron.en: *day‣*zë *zwar*të iss oh‣k χoot. owt, ma‣r stehrk, eh neet swa‣r.
 - Gaat hij lang mee?
   it: Dura a lungo? (Va lungo insieme?)
   pron.it: χa‣t hèi lang me‣?
+  en: Does it last long?
+  pron.en: χa‣t hehï lang may‣?
 - Gaat u veel fietsen?
   it: Va molto in bici?
   pron.it: χa‣t ü ve‣l *fit*së?
+  en: Are you going to cycle a lot?
+  pron.en: χa‣t ü vay‣l *feet*së?
 - Ik fiets naar de winkel en terug. Elke dag. Doen de remmen het?
   it: Vado al negozio e torno in bici. Ogni giorno. I freni funzionano? (I freni lo fanno?)
   pron.it: Ik fits na‣r dë *wIn*kël èn të*rœχ*. *èl*kë daχ. dun dë *rè*më hët?
+  en: I cycle to the shop and back. Every day. Do the brakes work?
+  pron.en: ik feets na‣r dë *win*kël ehn të*rœχ*. *ehl*kë daχ. doon dë *reh*më hët?
 - Nee. Maar de bel doet het wel. Heel hard.
   it: No. Ma il campanello funziona. Fortissimo. (Il campanello lo fa, invece. Molto forte.)
   pron.it: ne‣. ma‣r dë bèl dut ët wèl. he‣l hart.
+  en: No. But the bell does work. Very loud.
+  pron.en: nay‣. ma‣r dë behl doot ët wehl. hay‣l hart.
 - Een bel is belangrijk, want ik fiets vaak in de drukte.
   it: Il campanello è importante, perché in mezzo alla gente vado spesso in bici.
   pron.it: ën bèl Is bë*lang*rèik, want Ik fits fa‣k In dë *drœk*të.
+  en: A bell is important, because I often cycle in the crowds.
+  pron.en: ën behl iss bë*lang*rehïk, want ik feets fa‣k in dë *drœk*të.
 - Dat klopt. In de drukte hoort iedereen hem, zo hard is hij.
   it: È vero. Nella folla lo sentono tutti, tanto è forte.
   pron.it: dat klopt. In dë *drœk*të ho‣rt ide*re‣n* hèm, zo‣ hart Is hèi.
+  en: That's right. In the crowds everyone hears it, it's so loud.
+  pron.en: dat klOpt. in dë *drœk*të hoh‣rt eeday*ray‣n* hehm, zoh‣ hart iss hehï.
 - Hard? Dan koop ik hem.
   it: Forte? Allora la compro. (Allora compro lui: la bici è «lui».)
   pron.it: hart? dan ko‣p Ik hèm.
+  en: Loud? Then I'll buy it.
+  pron.en: hart? dan koh‣p ik hehm.
 sounds.it:
 1. Goedkoop unisce due suoni che abbiamo visto: la oe di goed (lezione 3), la nostra u, e la oo di koop (lezione 12), una o chiusa e lunga. Si dice *χut*ko‣p. Non sono la stessa vocale ripetuta.
+
+sounds.en:
+1. Goedkoop joins two Dutch vowel spellings: the oe of goed (lesson 1), said oo, and the oo of koop (lesson 12), said oh: *χoot*kohpë. They are two different vowels, not one vowel said twice.
 
 notes.it:
 1. Ik zoek een goedkope fiets: zoeken vuol dire cercare. Goedkoop, "economico", prende la -e davanti a fiets: una parola de, con een. Deze blauwe?: la stessa regola con deze, "questa": deze blauwe fiets, con fiets sottinteso. Davanti a una parola de, l'aggettivo prende -e.
@@ -56,29 +83,52 @@ notes.it:
 7. Maar de bel doet het wel. Heel hard: bel è il campanello, non il verbo bellen (suonare, telefonare). Maar vuol dire "ma", e wel, qui, dice "invece sì". Heel hard vuol dire "fortissimo", detto di un suono: hard, da solo, è anche "duro".
 8. Hard? Dan koop ik hem: dan apre la frase, e il verbo viene dopo: koop ik, come in dan koop ik ook (lezione 12). Hem è il pronome per una parola de, come la fiets: ik neem hem (lezione 8). La battuta: un campanello forte basta a convincere, anche senza freni.
 
+notes.en:
+1. Ik zoek een goedkope fiets: zoeken means "to look for". Goedkoop, "cheap", takes -e before fiets: a de-word, with een, "a cheap bike". Deze blauwe?: the same rule with deze, "this": deze blauwe fiets, with fiets left out. Before a de-word the adjective takes -e, where English "cheap" never changes.
+2. Ik heb liever een zwarte: liever means "rather", so ik heb liever is "I'd rather have". Zwarte stands for fiets: een zwarte is "a black one", with the -e as above.
+3. Deze zwarte is ook goed: the same word as before, now with deze. Oud, maar sterk: oud means "old", sterk "strong". After is, the adjective takes no -e: hij is oud, "it is old". Oud, alone, is the base form.
+4. Gaat hij lang mee?: meegaan means "to last", literally "to go along". The verb splits like uitgaan (lesson 18): gaat goes second, and mee goes to the end.
+5. Gaat u veel fietsen?: gaan with a second verb at the end says what is going to happen: gaat u ... fietsen, "are you going to cycle". The infinitive goes to the end, as in kun je koken (lesson 11). Like English "going to", gaan + infinitive points to what comes next, but the infinitive goes to the end of the clause.
+6. Doen de remmen het?: doen het means "work", "function": de remmen doen het, "the brakes work". Het is a vague word here, like the "it" of "it hurts", and the subject de remmen stays where it is. Mijn rug doet pijn (lesson 17) has the same doen, with pijn, "pain".
+7. Maar de bel doet het wel. Heel hard: bel is "bell", een bel. Maar is "but", and wel stresses the point: "but the bell does work". Heel hard means "very loud", said of a sound; hard alone also means "hard".
+8. Hard? Dan koop ik hem: after dan the verb comes next, koop ik, as in dan koop ik ook een roze fiets (lesson 12). English keeps the subject first: "then I buy it". Hem stands for the bike, a de-word, as in ik neem hem (lesson 8). The joke: a loud bell is enough to sell the bike, even without brakes.
+
 ex1:
 - Mijn vriend zoekt een zwarte fiets.
   it: Il mio amico cerca una bici nera.
+  en: My friend is looking for a black bike.
 - Deze zwarte fiets is oud.
   it: Questa bici nera è vecchia.
+  en: This black bike is old.
 - Mijn vrouw heeft liever een blauwe fiets.
   it: Mia moglie preferisce una bici blu.
+  en: My wife would rather have a blue bike.
 - De remmen doen het niet.
   it: I freni non funzionano.
+  en: The brakes don't work.
 - Die blauwe fiets is niet duur.
   it: Quella bici blu non è cara.
+  en: That blue bike is not expensive.
 
 ex2:
 - Die blauwe fiets is [goedkoop].
   it: Quella bici blu è economica.
+  en: That blue bike is cheap.
 - [Deze] zwarte fiets is oud.
   it: Questa bici nera è vecchia.
+  en: This black bike is old.
 - Die fiets gaat niet lang [mee].
   it: Quella bici non dura a lungo.
+  en: That bike doesn't last long.
 - Mijn bel doet [het] niet meer.
   it: Il mio campanello non funziona più.
+  en: My bell doesn't work any more.
 - Hij is [oud].
   it: È vecchio.
+  en: It's old.
 
 culture.it:
 Molte biciclette olandesi, soprattutto le omafiets, le "bici della nonna", hanno il freno a contropedale: per frenare basta pedalare all'indietro. In olandese si chiama terugtraprem. Chi arriva da fuori spesso non lo conosce, e la prima volta sorprende. Se provi una bici usata, chiedi: Doen de remmen het? Funzionano i freni?
+
+culture.en:
+Many Dutch bikes, above all the omafiets, the "grandma's bike", have a back-pedal brake: to brake you simply pedal backwards. In Dutch it is called a terugtraprem. People from abroad often do not know it, and it surprises them the first time. If you try a second-hand bike, ask: Doen de remmen het? Do the brakes work?

@@ -5,46 +5,73 @@ bases: it en
 == 27 A2
 numeral: Zevenentwintigste les
 numeral.pron.it: zevënën*twIn*tëχstë lès
+numeral.pron.en: zayvënën*twin*tëχstë lehss
 title: Doe het licht uit!
 title.it: Spegni la luce!
+title.en: Turn the light off!
 
 voices: m f m f m f m f m f m
 dialogue:
 - Doe je het licht uit? We gaan zo naar buiten, het is al laat.
   it: Spegni la luce? (Fai la luce fuori?) Usciamo tra poco, è già tardi.
   pron.it: du yë ët lIχt œit? wë χa‣n zo‣ na‣r *bœi*të, ët Is a la‣t.
+  en: Are you turning the light off? We're going outside soon, it's already late.
+  pron.en: doo yë ët liχt œït? wë χa‣n zoh‣ na‣r *bœï*të, ët iss a la‣t.
 - Ik doe het uit. En in de keuken ook, daar zit niemand meer.
   it: La spengo. E anche quella in cucina: lì non c'è più nessuno.
   pron.it: Ig du ët œit. èn In dë *kø‣*kë o‣k, da‣r zIt *ni*mant me‣r.
+  en: I'm turning it off. And in the kitchen too, there's nobody there any more.
+  pron.en: ig doo ët œït. ehn in dë *kø‣*kë oh‣k, da‣r zit *nee*mant may‣r.
 - Zet je de verwarming uit? Dat is duur, toch?
   it: Spegni il riscaldamento? (Metti il riscaldamento fuori?) È caro, no?
   pron.it: zèt yë dë vër*war*mIng œit? dat Is dü‣r, toχ?
+  en: Are you switching off the heating? That's expensive, isn't it?
+  pron.en: zeht yë dë vër*war*ming œït? dat iss dü‣r, tOχ?
 - Ik zet hem uit. Dat is goedkoper.
   it: Lo spengo. Così si spende meno (questo costa meno).
   pron.it: Ik sèt hèm œit. dat Is *χud*kopër.
+  en: I'm switching it off. That's cheaper.
+  pron.en: ik seht hehm œït. dat iss *χood*kohpër.
 - Goed, dan betalen we minder.
   it: Bene, paghiamo meno.
   pron.it: χut, dan bë*ta‣*lë wë *mIn*dër.
+  en: Good, then we pay less.
+  pron.en: χoot, dan bë*ta‣*lë wë *min*dër.
 - Precies, dat is slim.
   it: Esatto, è furbo (slim, letteralmente: intelligente).
   pron.it: prë*ssis*, dat I slIm.
+  en: Exactly, that's clever.
+  pron.en: prë*sseess*, dat i slim.
 - Neem je de paspoorten mee? Die liggen in de keuken, in de kast.
   it: Porti i passaporti? (Prendi i passaporti con te?) Sono in cucina, nella credenza.
   pron.it: ne‣m yë dë *pa*sportë me‣? di *lI*χë In dë *kø‣*kë, In dë kast.
+  en: Are you taking the passports with you? They're in the kitchen, in the cupboard.
+  pron.en: nay‣m yë dë *pa*spohrtë may‣? dee *li*χë in dë *kø‣*kë, in dë kast.
 - Ik neem ze mee. Dat is makkelijk.
   it: Li porto. È più facile (è facile così).
   pron.it: Ik ne‣m zë me‣. dat Is *ma*këlëk.
+  en: I'm taking them with me. That's easier.
+  pron.en: ik nay‣m zë may‣. dat iss *ma*këlëk.
 - Nemen we de kat mee? Hij kan niet alleen zijn, dat vindt hij moeilijk.
   it: Portiamo il gatto? Non può stare solo, e per lui è difficile.
   pron.it: *ne‣*më wë dë kat me‣? hèi ka nit a*le‣n* zèin, dat fInt hèi *mui*lëk.
+  en: Are we taking the cat with us? He can't be alone, he finds that difficult.
+  pron.en: *nay‣*më wë dë kat may‣? hehï ka neet a*lay‣n* zehïn, dat fint hehï *mooï*lëk.
 - Welke kat? We hebben geen kat.
   it: Quale gatto? Non abbiamo nessun gatto.
   pron.it: *wèl*kë kat? wë *hè*bë χe‣n kat.
+  en: Which cat? We haven't got a cat.
+  pron.en: *wehl*kë kat? wë *heh*bë χay‣n kat.
 - Van wie is die kat in de koffer dan?
   it: Allora di chi è quel gatto nella valigia?
   pron.it: van wi Is di kat In dë *ko*fër dan?
+  en: Whose cat is that in the suitcase, then?
+  pron.en: van wee iss dee kat in dë *kO*fër dan?
 sounds.it:
 1. Nei verbi che si spezzano l'accento cade sulla parte piccola, non sul verbo: *uit*doen, *mee*nemen. Anche quando la parte piccola va in fondo alla frase, la voce si ferma su di lei.
+
+sounds.en:
+1. In verbs that split, the stress falls on the small word, not on the verb: *œït*doon, *may‣*naymë. Even when the small word goes to the end of the sentence, the voice stops on it.
 
 notes.it:
 1. Doe je het licht uit?: uitdoen vuol dire spegnere, e il verbo si spezza in due parti: doe va al secondo posto, e uit va in fondo alla frase. Con je dopo il verbo, la -t non c'è, come in woon je (lezione 5). Lo stesso schema di uitgaan (lezione 18) e di opstaan (lezione 16).
@@ -57,26 +84,48 @@ notes.it:
 8. Van wie is die kat in de koffer dan?: van wie è "di chi", con wie, "chi". Dan, in fondo alla domanda, è la conclusione: "allora". Qui la battuta: se non avete un gatto, chi è quello nella valigia?
 9. Il verbo che si spezza, con un modale o con gaan, torna unito: ik wil hem meenemen. Lo vedrai nel ripasso della lezione 28. Weer, "di nuovo", è diverso da nog, "ancora" (lezione 20): weer een kat è "un altro gatto", nog een kat è "ancora un gatto".
 
+notes.en:
+1. Doe je het licht uit?: uitdoen means "to turn off", and the verb splits in two: doe goes second, and uit goes to the end of the sentence. English splits its phrasal verbs too ("turn the light off"), but in a main clause Dutch always sends the small word to the end. With je after the verb the -t drops, as in woon je (lesson 5). The same split as uitgaan (lesson 18) and sta je op (lesson 16).
+2. Ik doe het uit: het stands for het licht, a het-word. In the main clause uit goes to the end, and the subject stays before the verb.
+3. Zet je de verwarming uit?: uitzetten means "to switch off" a machine or a system, and it splits in the same way: zet ... uit. Verwarming, "heating", is a de-word.
+4. Ik zet hem uit: hem stands for the heating, a de-word, as in ik neem hem (lesson 8). It comes before the small word: zet hem uit. English does the same: "switch it off".
+5. Neem je de paspoorten mee?: meenemen means "to take along", and mee goes to the end, as uit does. De paspoorten is a plural, and a plural is replaced by ze, "them": ik neem ze mee.
+6. Nemen we de kat mee?: nemen is the form for "we" here, the same as the infinitive, and we comes after the verb, as in hebben we nog brood? (lesson 20). English turns the order round too: "are we taking". Kat is "cat".
+7. Welke kat? We hebben geen kat: welke (lesson 22) asks "which". Geen means "no" or "not any", and it stands before plurals too; we hebben geen kat is "we haven't got a cat", as in ik heb geen fiets (lesson 11).
+8. Van wie is die kat in de koffer dan?: van wie is "whose", word for word "of who". Dan at the end is "then", the conclusion. The joke: if there is no cat, whose is the one in the suitcase?
+9. A split verb is whole again with a modal or with gaan: jij gaat de ladder vasthouden (lesson 26), where the verb stays together at the end.
+10. Precies, dat is slim: slim means "clever", as in wat slim! (lesson 12), not "slim": slank is the word for slim.
+
 ex1:
 - Ik doe de verwarming uit.
   it: Spengo il riscaldamento.
+  en: I'm turning off the heating.
 - Neem je de kat mee?
   it: Porti il gatto?
+  en: Are you taking the cat with you?
 - Ik neem de koffer mee.
   it: Porto la valigia.
+  en: I'm taking the suitcase with me.
 - Ik neem de paspoorten mee.
   it: Porto i passaporti.
+  en: I'm taking the passports with me.
 - Wat zet jij uit?
   it: Cosa spegni?
+  en: What are you switching off?
 
 ex2:
 - Hij doet het licht in de keuken [uit].
   it: Spegne la luce in cucina.
+  en: He turns off the light in the kitchen.
 - Wij [nemen] de koffer mee.
   it: Portiamo la valigia.
+  en: We're taking the suitcase with us.
 - Zij zet de verwarming [uit].
   it: Lei spegne il riscaldamento.
+  en: She switches the heating off.
 - Ik neem de kat niet [mee].
   it: Non porto il gatto.
+  en: I'm not taking the cat with me.
 - Welke [koffer] neem je mee?
   it: Quale valigia porti?
+  en: Which suitcase are you taking?

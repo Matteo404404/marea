@@ -5,43 +5,68 @@ bases: it en
 == 24 A1
 numeral: Vierentwintigste les
 numeral.pron.it: virën*twIn*tëχstë lès
+numeral.pron.en: veerën*twin*tëχstë lehss
 title: Mag ik hier parkeren?
 title.it: Posso parcheggiare qui?
+title.en: May I park here?
 
 voices: f m f m f m f m f m
 dialogue:
 - Mag ik mijn fiets hier zetten? Het is maar voor een moment, ik ben zo terug.
   it: Posso mettere la bici qui? È solo per un momento, torno subito.
   pron.it: maχ Ik mèin fits hi‣r *zè*të? ët Is ma‣r vo‣r ën mo*mènt*, Ig bèn zo‣ të*rœχ*.
+  en: May I put my bike here? It's only for a moment, I'll be right back.
+  pron.en: maχ ik mehïn feets hee‣r *zeh*të? ët iss ma‣r voh‣r ën moh*mehnt*, ig behn zoh‣ të*rœχ*.
 - Nee, dat mag niet.
   it: No, non è permesso.
   pron.it: ne‣, dat maχ nit.
+  en: No, that's not allowed.
+  pron.en: nay‣, dat maχ neet.
 - Waarom niet? Dat begrijp ik niet, er staan hier al veel fietsen.
   it: Perché no? Non lo capisco: qui ci sono già molte bici.
   pron.it: wa*rom* nit? dad bë*χrèip* Ik nit, ër sta‣n hi‣r al ve‣l *fit*së.
+  en: Why not? I don't understand that, there are already lots of bikes here.
+  pron.en: wa*rOm* neet? dad bë*χrehïp* ik neet, ër sta‣n hee‣r al vay‣l *feet*së.
 - U moet hem in de fietsenstalling zetten, dat is de regel, en dat staat op het bord.
   it: Deve metterla nel deposito bici: è la regola, e c'è scritto sul cartello.
   pron.it: ü mut hèm In dë *fit*sënstalIng *zè*të, dat Is dë *re‣*χël, èn dat sta‣t op ëd bort.
+  en: You have to put it in the bike park, that's the rule, and it says so on the sign.
+  pron.en: ü moot hehm in dë *feet*sënstaling *zeh*të, dat iss dë *ray‣*χël, ehn dat sta‣t Op ëd bOrt.
 - Waar is die? Ik ben hier niet vaak.
   it: Dov'è? Non sono qui spesso (ci vengo di rado).
   pron.it: wa‣r Is di? Ig bèn hi‣r nit fa‣k.
+  en: Where is that? I'm not here often.
+  pron.en: wa‣r iss dee? ig behn hee‣r neet fa‣k.
 - Onder het station. Hij is gratis, en het is er rustig, dichtbij de ingang.
   it: Sotto la stazione. È gratis, e lì è tranquillo, vicino all'ingresso.
   pron.it: *on*dër ët sta*scion*. hèi Is *χra‣*tIs, èn ët Is ë *rœ*stëχ, dIχt*bèi* dë *In*χang.
+  en: Under the station. It's free, and it's quiet there, close to the entrance.
+  pron.en: *On*dër ët sta*shOn*. hehï iss *χra‣*tiss, ehn ët iss ë *rœ*stëχ, diχt*behï* dë *in*χang.
 - Gratis? Dat is mooi, want ik wil niet betalen.
   it: Gratis? Bene, non voglio pagare.
   pron.it: *χra‣*tIs? dat Is mo‣i, want Ik wIl nid bë*ta‣*lë.
+  en: Free? That's lovely, because I don't want to pay.
+  pron.en: *χra‣*tiss? dat iss moh‣ï, want ik wil need bë*ta‣*lë.
 - Ja, en er is genoeg ruimte voor alle fietsen.
   it: Sì, e c'è posto per tutte le bici. (genoeg ruimte: abbastanza spazio)
   pron.it: ya‣, èn ër Is χë*nuχ* *rœim*të vo‣r *a*lë *fit*së.
+  en: Yes, and there is enough space for all the bikes.
+  pron.en: ya‣, ehn ër iss χë*nooχ* *rœïm*të voh‣r *a*lë *feet*së.
 - Kan ik hem daar ook terugvinden?
   it: Posso ritrovarla anche lì? (Posso ritrovare lui anche là?)
   pron.it: kan Ik hèm da‣r o‣k të*rœχ*fIndë?
+  en: Can I find it there again as well?
+  pron.en: kan ik hehm da‣r oh‣k të*rœχ*findë?
 - Dat is een andere vraag.
   it: Questa è un'altra domanda.
   pron.it: dat Is ën *an*dërë vra‣χ.
+  en: That's a different question.
+  pron.en: dat iss ën *an*dërë vra‣χ.
 sounds.it:
 1. La g finale di mag e di vraag si dice χ, la stessa di gola della lezione 1: maχ, vra‣χ. Non è la g di "gatto": la si raschia in fondo alla bocca, come in goed (lezione 3), e la vocale prima resta quella che è: a breve in mag, a lunga in vraag.
+
+sounds.en:
+1. The g at the end of maχ and vra‣χ is said χ, the same throat sound as in lesson 1 (goed, graag): scrape it at the back of the throat, never the g of go. The vowel before it stays what it is: short in maχ, long in vra‣χ.
 
 notes.it:
 1. Mag ik mijn fiets hier zetten?: mogen vuol dire "è permesso", "posso" nel senso del permesso. Mag è la forma per ik, e mag ik ...? è la richiesta gentile: "posso...?". Zetten, "mettere", va in fondo alla frase, come schoonmaken nella lezione 11. Lo vedremo bene nella lezione di ripasso.
@@ -52,32 +77,58 @@ notes.it:
 6. Kan ik hem daar ook terugvinden?: kunnen dice la possibilità: kan ik è "posso (riuscire a)". Mag, invece, dice il permesso. La differenza è il centro di questa scena: mag, il permesso; kan, la possibilità. Terugvinden, "ritrovare", va in fondo, come zetten.
 7. Dat is een andere vraag: andere vuol dire "altra", come de andere twee (lezione 12). Vraag è la domanda, e il verbo essere, is, sta al secondo posto. La risposta è ironica: lasciarla lì è permesso, ritrovarla tra migliaia di bici è un altro discorso.
 
+notes.en:
+1. Mag ik mijn fiets hier zetten?: mogen means "to be allowed", the "may" of permission. Mag is the form for ik, and mag ik ...? is the polite request, "may I ...?", the same in English. Zetten, "to put", goes to the end of the sentence, as schoonmaken does in kun je de badkamer schoonmaken? (lesson 11).
+2. Nee, dat mag niet: niet goes at the end of the sentence, as in dat weet ik nog niet (lesson 15). Mag niet means "it is not allowed", "you may not".
+3. Waarom niet?: waarom means "why", as in lesson 9. Niet on its own is "not", and "why not?" works in English too.
+4. U moet hem in de fietsenstalling zetten: moeten means "must" or "have to", and moet stands second, as in u moet rust nemen (lesson 17). English keeps the verb next to "must" ("you must put it"); Dutch sends the second verb, zetten, to the end. Hem is the bike, a de-word (lesson 8). Fietsenstalling, "bike park", is one word made of fietsen and stalling.
+5. Onder het station. Hij is gratis: onder means "under", and gratis means "free of charge", without any change. Hij stands for the bike park, a de-word: Dutch says hij for it, where English says "it".
+6. Kan ik hem daar ook terugvinden?: kunnen is "can" for ability or possibility, so kan ik is "I can". Mag, by contrast, is permission. English "can" covers both, while "may" is the permission word. Terugvinden, "to find again", goes to the end, as zetten does in note 1.
+7. Dat is een andere vraag: andere means "other" or "different", as in de andere twee (lesson 12). Vraag is "question", and is is the second word. The answer is a joke: leaving the bike there is allowed, but finding it again is another question.
+8. Want ik wil niet betalen: wil is "want", never "will", as in ik wil het even goed bekijken (lesson 17). Dutch makes the future with gaan or zullen, not with willen.
+
 ex1:
 - Mag ik hier zitten?
   it: Posso sedermi qui?
+  en: May I sit here?
 - Hier mag je niet zitten.
   it: Qui non ci si può sedere.
+  en: You're not allowed to sit here.
 - Hij moet naar buiten.
   it: Deve uscire.
+  en: He has to go outside.
 - Waar is de fietsenstalling?
   it: Dov'è il deposito bici?
+  en: Where is the bike park?
 - Kan ik hem daar ook zetten?
   it: Posso metterla anche lì?
+  en: Can I put it there too?
 
 ex2:
 - Kan ik mijn fiets daar [zetten]?
   it: Posso mettere la bici là?
+  en: Can I put my bike there?
 - Hier [mag] je niet fietsen.
   it: Qui non si può andare in bici.
+  en: You're not allowed to cycle here.
 - Ik [moet] naar de fietsenstalling.
   it: Devo andare al deposito bici.
+  en: I have to go to the bike park.
 - De koffie is [gratis].
   it: Il caffè è gratis.
+  en: The coffee is free.
 - Ik wil een [andere] fiets.
   it: Voglio un'altra bici.
+  en: I want a different bike.
 
 culture.it:
 Davanti alle grandi stazioni olandesi ci sono depositi per le bici, spesso sotterranei e molto grandi: quello sotto la stazione di Utrecht è tra i più grandi del mondo. Lasciare la bici alla stazione è la cosa più normale: si prende il treno, e la bici resta lì ad aspettare. Se cerchi un posto gratis, chiedi: Is dit gratis? È gratis?
+
+culture.en:
+In front of the big Dutch stations there are bike parks, often underground and very large: the one under Utrecht station is among the biggest in the world. Leaving your bike at the station is the most normal thing: you take the train, and the bike waits there. If you are looking for a free place, ask: Is dit gratis? Is this free?
+
+aside.en:
+A month of Dutch is almost done. Read aloud the numbers you see in the street, prices, times and number plates: that is how the pronunciation sticks, without effort.
 
 aside.it:
 Un mese di olandese è quasi fatto. Leggi ad alta voce i numeri che vedi per strada, prezzi, orari e targhe: la pronuncia si fissa così, senza fatica.

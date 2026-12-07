@@ -6,53 +6,77 @@ bases: it en
 kind: revision
 numeral: Achtentwintigste les
 numeral.pron.it: aχtën*twIn*tëχstë lès
+numeral.pron.en: aχtën*twin*tëχstë lehss
 title: Herhaling
 title.it: Ripasso
+title.en: Revision
 
 dialogue:
 - Pardon, is deze blauwe fiets van u?
   it: Scusi, questa bici blu è sua?
   pron.it: par*don*, Is *de‣*zë *blau*ë fits fan ü?
+  en: Excuse me, is this blue bike yours?
+  pron.en: par*dOn*, iss *day‣*zë *blow*ë feets fan ü?
   refs: 1 4 11 12 22 23
 - Ja. Vijftig euro.
   it: Sì. Cinquanta euro.
   pron.it: ya‣. *vèif*tëχ *ø‣*ro.
+  en: Yes. Fifty euros.
+  pron.en: ya‣. *vehïf*tëχ *ø‣*roh.
   refs: 6 22
 - Mag ik erop fietsen?
   it: Posso andarci in bici? (Posso pedalare su di essa?)
   pron.it: maχ Ik è*rop* *fit*së?
+  en: May I cycle on it?
+  pron.en: maχ ik eh*rOp* *feet*së?
   refs: 8 23 24
 - Natuurlijk. Doe maar.
   it: Certo. Faccia pure. (Certo. Faccia solo.)
   pron.it: na*tü‣r*lëk. du ma‣r.
+  en: Of course. Go on, then.
+  pron.en: na*tü‣r*lëk. doo ma‣r.
   refs: 9 11 17
 - Dat is mijn fiets! Hij is gestolen!
   it: Ma questa è la mia bici! È stata rubata!
   pron.it: dat Is mèin fits! hèi Is χë*sto‣*lë!
+  en: That's my bike! It's been stolen!
+  pron.en: dat iss mehïn feets! hehï iss χë*stoh‣*lë!
   refs: 6 9 11 12
 - Gestolen? Waar?
   it: Rubata? Dove?
   pron.it: χë*sto‣*lë? wa‣r?
+  en: Stolen? Where?
+  pron.en: χë*stoh‣*lë? wa‣r?
   refs: 4 12
 - Bij het station.
   it: Alla stazione.
   pron.it: bèi ët sta*scion*.
+  en: By the station.
+  pron.en: behï ët sta*shOn*.
   refs: 4 9
 - Dan is hij van u. Vijftig euro, hè?
   it: Allora è sua. Cinquanta euro, no?
   pron.it: dan Is hèi van ü. *vèif*tëχ *ø‣*ro, hè?
+  en: Then it's yours. Fifty euros, right?
+  pron.en: dan iss hehï van ü. *vehïf*tëχ *ø‣*roh, heh?
   refs: 1 6 12 13 22
 - Vijftig euro? Voor mijn fiets?
   it: Cinquanta euro? Per la mia bici?
   pron.it: *vèif*tëχ *ø‣*ro? vo‣r mèin fits?
+  en: Fifty euros? For my bike?
+  pron.en: *vehïf*tëχ *ø‣*roh? voh‣r mehïn feets?
   refs: 8 11 12 22
 - Ja. Het is een goede fiets, hè?
   it: Sì. È una buona bici, no?
   pron.it: ya‣. ët Is ën *χu*dë fits, hè?
+  en: Yes. It's a good bike, isn't it?
+  pron.en: ya‣. ët iss ën *χoo*dë feets, heh?
   refs: 1 3 11 13
 - Dat weet ik! Dan neem ik hem gratis mee.
   it: Lo so! Allora me la prendo gratis. (Allora prendo lui con me, gratis.)
   pron.it: dat we‣t Ik! da ne‣m Ik hèm *χra‣*tIs me‣.
+  en: I know that! Then I'll take it with me, for free.
+  pron.en: dat way‣t ik! da nay‣m ik hehm *χra‣*tiss may‣.
   refs: 8 12 15 23 24
 
 notes.it:
@@ -138,3 +162,88 @@ Nella frase principale la parte piccola va in fondo: doe ... uit, neem ... mee. 
 | Een pond (completamento) | 500 grammi, mezzo chilo |
 
 I centesimi si dicono dopo gli euro, senza una parola per la virgola. Chiudiamo la settimana: quattro settimane di olandese sono fatte, e da ora in poi la lingua la usi parlando.
+
+notes.en:
+You have done twenty-seven lessons, and in these four weeks you have met almost all the everyday grammar. You do not need to learn it by heart. The tables below are there for when you have a doubt, and doubts are normal: the language sticks when you speak it.
+
+1. This and that: deze, die, dit, dat (lessons 10, 12, 22, 23)
+
+| | de-word, singular | het-word, singular | plural |
+|---|---|---|---|
+| near: this, these | deze blauwe, "this blue one" (lesson 23) | dit uitzicht, "this view" (uitzicht: lesson 8) | deze appels, "these apples" (lesson 22) |
+| far: that, those | die fiets, "that bike" (the exercises of lesson 12) | dat station, "that station" (completion) | die rode, "those red ones" (lesson 22) |
+
+Alone, as pronouns, dit and dat mean "this" and "that" for any thing: Wat is dit? Dat is rabarber (lesson 22). Die stands for a de-word: Is die op zondag open? (lesson 10). English says "this" for both deze and dit; Dutch chooses deze for de-words and for plurals ("these"), and dit for het-words.
+
+2. The adjective: with or without -e (lessons 8, 19, 22, 23)
+
+| Where it stands | Example | Adjective |
+|---|---|---|
+| de-word, with een | een goedkope fiets, "a cheap bike" (lesson 23) | -e |
+| de-word, with deze, die, de | deze zwarte, "this black one" (lesson 23); die rode, "those red ones" (lesson 22) | -e |
+| het-word, with een | een mooi uitzicht, "a lovely view" (lesson 8) | no -e |
+| het-word, with het, dit, dat | het grote huis, "the big house" (completion) | -e |
+| plural | de Nederlandse gewoontes, "the Dutch habits" (lesson 19) | -e |
+| after is or zijn | hij is oud, "it is old" (the exercises of lesson 23) | no -e |
+
+The adjective takes -e except before a het-word with een, and after is or zijn. English adjectives never change, so the -e is the point to learn.
+
+3. Willen, kunnen, moeten, mogen, in full (lessons 11, 16, 17, 24, 25)
+
+| Person | willen (want) | kunnen (can) | moeten (must, have to) | mogen (may, be allowed) |
+|---|---|---|---|---|
+| ik (I) | wil | kan | moet | mag |
+| jij (you, a friend) | jij wilt, wil je | jij kunt, kun je | jij moet, moet je | jij mag, mag je |
+| u (you, formal) | wilt u | kunt u | moet u | mag u |
+| hij, zij, het | wil | kan | moet | mag |
+| wij, jullie, zij | willen | kunnen | moeten | mogen |
+
+After je the -t drops: wil je, kun je. After u it stays: wilt u. The infinitive goes to the end of the sentence: Kun je de badkamer schoonmaken? (lesson 11); U moet hem in de fietsenstalling zetten (lesson 24). English "can" is often used for permission too; Dutch keeps them apart: kunnen is for ability or possibility, mogen for permission: Mag ik mijn fiets hier zetten? (lesson 24). English has one "you" for jij and u; Dutch shows the difference in the verb (wil je, wilt u).
+
+4. Graag, liever, het liefst (lessons 1, 23, 25)
+
+| Dutch | English meaning |
+|---|---|
+| Ik drink graag thee (completion) | I like drinking tea (I drink tea gladly) |
+| Drink je niet graag koffie? (lesson 25) | don't you like drinking coffee? |
+| Ik drink liever thee (lesson 25) | I'd rather drink tea |
+| En wat drink je het liefst? (lesson 25) | and what do you like drinking best? |
+| Ik heb liever een zwarte (lesson 23) | I'd rather have a black one |
+
+Graag is "gladly", with no single English word: English says "like" or "please". Liever is "rather", het liefst is "best of all". Jawel answers a negative question and contradicts it, where English says "Yes, I do": Drink je niet graag koffie? Jawel (lesson 25).
+
+5. Gaan with the infinitive (lessons 23, 26)
+
+| Dutch | English meaning |
+|---|---|
+| Ik ga koffie zetten (lesson 26) | I'm going to make coffee |
+| Jij gaat me helpen (lesson 26) | you're going to help me |
+| Gaat u veel fietsen? (lesson 23) | are you going to cycle a lot? |
+| Wij gaan eten (completion) | we're going to eat |
+
+Gaan with an infinitive says a plan or the future, as English "going to" does, but the infinitive stands at the end of the clause, and gaan takes it without te: ik ga helpen, not ik ga te helpen.
+
+6. Split verbs, whole with a modal, zullen or gaan (lessons 16, 18, 24, 26, 27)
+
+| Verb | In the main clause | With a modal, zullen or gaan |
+|---|---|---|
+| uitdoen, to turn off | Doe je het licht uit? (lesson 27) | Ik ga het licht uitdoen (completion) |
+| uitgaan, to go out | Ga je vanavond uit? (completion) | Zullen we vanavond uitgaan? (lesson 18) |
+| opstaan, to get up | Hoe laat sta je op? (lesson 16) | — |
+| meenemen, to take along | Neem je de paspoorten mee? (lesson 27) | Ik wil hem meenemen (completion) |
+| vasthouden, to hold | Ik houd de ladder vast (completion) | Jij gaat de ladder vasthouden (lesson 26) |
+| terugvinden, to find again | Ik vind hem niet terug (completion) | Kan ik hem daar ook terugvinden? (lesson 24) |
+
+In the main clause the small word goes to the end: doe ... uit, neem ... mee. With a modal, zullen or gaan, that verb is the conjugated one and the infinitive stays whole at the end. The voice falls on the small word: *œït*doon, *may‣*naymë. English can move the object between the verb and its small word ("turn off the light", "turn the light off"); Dutch always puts the small word at the end of the main clause.
+
+7. Prices and weights (lessons 6, 22)
+
+| Dutch | English meaning |
+|---|---|
+| Dat is zes euro (lesson 6) | that's six euros |
+| Twee euro vijftig (lesson 22) | two euros fifty |
+| Twee euro vijftig per kilo (lesson 22) | two euros fifty per kilo |
+| Een ons (completion) | 100 grams |
+| Een pond (completion) | 500 grams, half a kilo |
+
+Cents come after the euros, with no word for the point, as in English: twee euro vijftig is "two euros fifty". Four weeks of Dutch are done, and from now on the language sticks by being used.
