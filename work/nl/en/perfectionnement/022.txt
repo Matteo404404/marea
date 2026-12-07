@@ -6,57 +6,82 @@ bases: it en
 numeral: Tweeëntwintigste les
 title: Mag het ietsje meer zijn?
 title.it: Un pochino di più?
+title.en: Could it be a bit more?
 voices: f m f m f m f m f m f m f m f m f m f m f m f m
 
 dialogue:
 - Goedemorgen, meneer Hendriks. Fijn dat u er bent. Ik ben mevrouw Dijkstra, de personeelsmanager.
   it: Buongiorno, signor Hendriks. Mi fa piacere che sia qui. Sono la signora Dijkstra, la responsabile del personale.
+  en: Good morning, Mr Hendriks. Nice that you're here. I'm Mrs Dijkstra, the personnel manager.
 - Goedemorgen, mevrouw Dijkstra. Dank u wel voor de uitnodiging.
   it: Buongiorno, signora Dijkstra. Grazie per l'invito.
+  en: Good morning, Mrs Dijkstra. Thank you for the invitation.
 - Dan ga ik meteen naar het aanbod. Het salaris is 3.200 euro bruto per maand.
   it: Allora passo subito all'offerta. Lo stipendio è di 3.200 euro lordi al mese.
+  en: Then I'll go straight to the offer. The salary is 3,200 euros gross a month.
 - Dat is een goed begin. Mag het ietsje meer zijn?
   it: È un buon inizio. Potrebbe essere un pochino di più?
+  en: That's a good start. Could it be a bit more?
 - Nou, goed. 3.300 euro. Maar daar blijft het bij.
   it: Va bene, 3.300 euro. Ma non si va oltre.
+  en: Well, all right. 3,300 euros. But that's as far as it goes.
 - Akkoord. En hoeveel vakantiedagen krijg ik?
   it: D'accordo. E quanti giorni di ferie avrò?
+  en: Agreed. And how many days of holiday do I get?
 - Vierentwintig dagen per jaar. De feestdagen komen daar nog bij.
   it: Ventiquattro giorni all'anno. Ci si aggiungono le festività.
+  en: Twenty-four days a year. The public holidays come on top of that.
 - Mag het ietsje meer zijn?
   it: Potrebbe essere un pochino di più?
+  en: Could it be a bit more?
 - Vijfentwintig dagen dan. Had ik meer ruimte, dan zou ik u er dertig geven, maar meer kan echt niet.
   it: Venticinque giorni, allora. Se avessi più margine, gliene darei trenta, ma di più proprio non si può.
+  en: Twenty-five days, then. If I had more leeway, I would give you thirty of them, but I really can't go any higher.
 - Prima. En de leasefiets?
   it: Perfetto. E la bici in leasing?
+  en: Perfect. And the leased bike?
 - U krijgt een leasefiets voor het woon-werkverkeer.
   it: Lei avrà una bici in leasing per il tragitto casa-lavoro.
+  en: You'll get a leased bike for commuting.
 - Mag het ietsje meer zijn?
   it: Potrebbe essere un pochino di più?
+  en: Could it be a bit more?
 - Goed, dan ook een kluisje bij het station. Ik zie dat u met de fiets bent gekomen.
   it: Va bene, allora anche un armadietto alla stazione. Vedo che è venuto in bici.
+  en: All right, then a locker at the station as well. I see you came by bike.
 - Dan de vrijdagen. Ik werk graag thuis, mits de verbinding goed is.
   it: Poi i venerdì. Mi piace lavorare da casa, purché la connessione sia buona.
+  en: Then, Fridays. I like working at home, provided the connection is good.
 - Op vrijdag zijn we hier meestal op kantoor. Stel dat ik dat op vrijdag toesta, dan willen alle collega's dat ook.
   it: Il venerdì di solito siamo tutti in ufficio. Supponiamo che lo permetta: allora lo vorranno anche tutti i colleghi.
+  en: On Fridays we're usually in the office here. Suppose I allow that on Fridays, then all the colleagues will want that too.
 - Als ik dat had geweten, zat ik nu niet hier, maar bij uw concurrent.
   it: Se l'avessi saputo, ora non sarei qui, ma presso la sua concorrenza.
+  en: If I had known that, I wouldn't be here now, but at your competitor's.
 - Dat zou jammer zijn. Ik kijk wat er kan.
   it: Sarebbe un peccato. Vedo cosa si può fare.
+  en: That would be a pity. I'll see what's possible.
 - Mag het ietsje meer zijn?
   it: Potrebbe essere un pochino di più?
+  en: Could it be a bit more?
 - Goed, elke vrijdag thuis, mits u op maandag gewoon op kantoor bent.
   it: Va bene, ogni venerdì da casa, purché lei il lunedì sia in ufficio come sempre.
+  en: All right, every Friday at home, provided you're in the office on Mondays as usual.
 - Tenzij u een andere datum voorstelt, begin ik op de eerste van de maand.
   it: A meno che lei non proponga un'altra data, inizio il primo del mese.
+  en: Unless you suggest another date, I'll start on the first of the month.
 - Dat kan. Mocht u na een jaar nog vragen hebben over de vrijdagen, dan praten we erover. Ik stuur het contract vandaag nog.
   it: Si può fare. Se dovesse avere ancora domande sui venerdì dopo un anno, ne parliamo. Le mando il contratto ancora oggi.
+  en: That can be done. Should you still have questions about Fridays after a year, then we'll talk about it. I'll send the contract later today.
 - Mooi. Mag ik nu nog één ding vragen?
   it: Bene. Posso chiederle ancora una cosa?
+  en: Good. May I ask one more thing now?
 - Natuurlijk.
   it: Certo.
+  en: Of course.
 - Wat ga ik hier eigenlijk precies doen?
   it: Scusi, ma in realtà che cosa dovrei fare qui, esattamente?
+  en: What am I actually going to do here, exactly?
 
 notes.it:
 1. Mag het ietsje meer zijn? (frase 4): è la frase del banco della macelleria: il banconiere la dice quando aggiunge un po' di merce oltre il peso chiesto. Qui il candidato la usa per chiedere di più, "può essere un pochino di più?". Ietsje è iets con il diminutivo -je. Esempio: Mag het een beetje minder zijn?, "può essere un po' meno?".
@@ -72,26 +97,50 @@ notes.it:
 11. Mocht u na een jaar nog vragen hebben (frase 21): mocht è il passato di mogen, qui ha il senso di un'ipotesi cortese: "qualora lei avesse ancora domande". Il verbo va in prima posizione, senza als, come nella nota 4. Esempio: Mocht het regenen, dan blijven we thuis, "se dovesse piovere, restiamo a casa".
 12. Wat ga ik hier eigenlijk precies doen? (frase 24): eigenlijk, in una domanda, vuol dire "in realtà, esattamente"; non ha il senso di "proprio". Esempio: Wat bedoel je eigenlijk?, "che cosa intendi in realtà?".
 
+notes.en:
+1. Mag het ietsje meer zijn? (sentences 4, 8, 12 and 18): the phrase comes from the butcher's counter, where the butcher asks it when the weight comes out a little over what you asked for; here the candidate uses it to ask for more. Ietsje is iets, "something", with the diminutive -je, "a little bit". Example: Mag het een beetje minder zijn?, "Could it be a bit less?"
+2. Maar daar blijft het bij (sentence 5): "that's as far as it goes", no further. Daar ... bij is daarbij, "to that", split in two: het blijft daarbij, "it stays at that", with bij at the end of the clause. Example: Hij belde één keer, maar daar bleef het bij, "He phoned once, but that was as far as it went."
+3. De feestdagen komen daar nog bij (sentence 7): "on top of that". Bijkomen is a separable verb: komen stands second and bij goes to the end of the clause. Example: Daar komt nog de reistijd bij, "On top of that comes the travel time."
+4. Had ik meer ruimte, dan zou ik u er dertig geven (sentence 9): without als, the verb comes first, had ik, and the main clause keeps its verb second: dan zou ik. English needs "if" here: "If I had more leeway, I would give you thirty of them." Er means "of them", as in Dan neemt u er twee, "then you take two of them" (Foundation, lesson 40). The same verb-first form is in Had ik dat maar geweten!, "If only I had known that!" (Foundation, lesson 74).
+5. Mits de verbinding goed is (sentences 14 and 19): mits means "provided", and like dat, omdat and als it sends the verb to the end of its clause: is. Example: Ik kom mee, mits je me op tijd belt, "I'll come, provided you call me in time."
+6. Stel dat ... dan (sentence 15): stel dat means "suppose that", and the main clause after dan keeps the verb second: dan willen alle collega's dat ook. Example: Stel dat het regent, dan blijven we binnen, "Suppose it rains, then we'll stay in."
+7. Als ik dat had geweten, zat ik nu niet hier (sentence 16): a mixed conditional. The if-part is about the past (had geweten), the result about now (zat ... niet hier). English makes the same mix with "would": "If I had known that, I wouldn't be here now." Foundation, lesson 74 has the pure form, with the past in both clauses (Als ik had geweten ..., had ik ... genomen).
+8. Hier zitten, bij uw concurrent (sentence 16): in speech zitten can mean "be" with a place: ik zit hier, "I'm here"; Waar zit je?, "Where are you?". Bij with a person means "at the place of": ik ben bij de bakker, "I'm at the baker's". So bij uw concurrent is "at your competitor's".
+9. Dat zou jammer zijn (sentence 17): zou with zijn is "would be". Example: Dat zou echt jammer zijn, "That would really be a pity."
+10. Tenzij u een andere datum voorstelt (sentence 20): tenzij means "unless". Its verb, voorstelt, goes to the end; the main clause then starts again with begin ik, the verb in second place. Example: Ik ga niet, tenzij je meegaat, "I'm not going, unless you come along."
+11. Mocht u na een jaar nog vragen hebben (sentence 21): mocht, the past of mogen, with the verb first and no als, means "should": "should you still have questions after a year". Example: Mocht het regenen, dan blijven we thuis, "Should it rain, we'll stay at home."
+12. Wat ga ik hier eigenlijk precies doen? (sentence 24): in a question eigenlijk means "actually", "in fact", and precies is "exactly". Example: Hoe weet jij dat eigenlijk?, "How do you actually know that?" (Foundation, lesson 29).
+
 ex1:
 - Als ik die trein had gehaald, zat ik nu niet op het perron.
   it: Se avessi preso quel treno, ora non sarei sul binario.
+  en: If I had caught that train, I wouldn't be on the platform now.
 - Had ik meer tijd, dan zou ik die cursus volgen.
   it: Se avessi più tempo, seguirei quel corso.
+  en: If I had more time, I would take that course.
 - Stel dat het morgen regent, dan nemen we de bus.
   it: Supponiamo che domani piova: prendiamo l'autobus.
+  en: Suppose it rains tomorrow, then we'll take the bus.
 - Mocht je nog vragen hebben, dan hoor ik het wel.
   it: Se mai avessi altre domande, fammi sapere.
+  en: Should you have any more questions, then I'll hear about it.
 - Ik blijf thuis, tenzij het morgen mooi weer wordt.
   it: Resto a casa, a meno che domani non faccia bel tempo.
+  en: I'm staying at home unless the weather turns beautiful tomorrow.
 
 ex2:
 - Mits de [verbinding] goed is, werk ik thuis.
   it: Purché la connessione sia buona, lavoro da casa.
+  en: Provided the connection is good, I'll work at home.
 - Tenzij het [sneeuwt], fietsen we naar het strand.
   it: A meno che non nevichi, andiamo in bici alla spiaggia.
+  en: Unless it snows, we'll cycle to the beach.
 - Had ik meer geld, dan [zou] ik een huis kopen.
   it: Se avessi più soldi, comprerei una casa.
+  en: If I had more money, I would buy a house.
 - Als ik dat had [geweten], zat ik nu thuis.
   it: Se l'avessi saputo, ora sarei a casa.
+  en: If I had known that, I would be at home now.
 - Ik kom mee, [mits] je de auto neemt.
   it: Vengo, purché tu prenda la macchina.
+  en: I'll come, provided you take the car.

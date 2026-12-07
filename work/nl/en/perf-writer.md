@@ -134,3 +134,11 @@ course, not two, as a Perfectionnement follows its Foundation book.
 - Keep a quote's structure as in the Dutch: Wanneer de politie weg is, zegt Sanne ...: "Alles liep op rolletjes." has the quotation after the colon, not around the whole sentence.
 - A headline in a lesson or table keeps the Dutch headline form in English (no article the Dutch lacks: "Traffic: traffic jam cleared again"), and a Dutch present with a future sense in a weather or news line is "is coming ... will become", never mixed.
 - A note's explanation of a Dutch word is checked, not inherited: no "palace" for the Mauritshuis, no "set phrase in bulletins", no "takes over with its subject"; give the plain sense or cut it.
+
+## Rules added after week 4
+
+- Translate zal wel as "probably" or "I suppose", never "may well" (Foundation, lesson 82: "That'll probably be the boss"); an ex or note example must show the very form it names (waar komt die geur vandaan? for ergens vandaan, not a line without vandaan).
+- Say where Dutch differs from English only when it is true for every row: mocht has no "if" in English either ("should"), and the real contrast is the verb before the subject after dan (dan zou ik, dan praten we), not "English needs an extra word".
+- Do not say a de-word "takes" a pronoun, that a subject "comes between" a separable verb's parts when the line has it first (de feestdagen komen daar nog bij), or that a compound is "a name that stays Dutch"; give the plain sense of the Dutch.
+- A Foundation reference is checked for the exact form: men zegt is lesson 65 (not 81), and "Wat bedoel je eigenlijk?" is not in Foundation (eigenlijk: lesson 29); cut a reference you cannot find.
+- Natural English for the Dutch construction: "had been cut through" for waren doorgestoken, "as though a storm had swept" after alsof, zelf is "themselves" (not "too"), sinds 2019 mag niet is "haven't been allowed since 2019", and a perfect in an exercise ("heeft verdreven") is the simple past.

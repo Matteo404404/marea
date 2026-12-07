@@ -6,43 +6,61 @@ bases: it en
 numeral: Zesentwintigste les
 title: Handleiding voor de Nederlandse fietser
 title.it: Manuale del ciclista olandese
+title.en: A manual for the Dutch cyclist
 voices: m m m m m m m m m m m m m m m m m
 
 dialogue:
 - Dit is de handleiding voor de Nederlandse fietser. Lees haar goed door, want de regels staan nergens geschreven.
   it: Questo è il manuale del ciclista olandese. Leggilo bene, perché le regole non sono scritte da nessuna parte.
+  en: This is the manual for the Dutch cyclist. Read it through carefully, because the rules aren't written down anywhere.
 - Ten eerste: fiets altijd met z'n tweeën naast elkaar, en praat zo druk dat de rest niet kan passeren.
   it: Primo: pedala sempre in due, affiancati, e parla così tanto che gli altri non riescono a sorpassare.
+  en: First: always cycle in twos, side by side, and talk so animatedly that the rest cannot pass.
 - Zo hoort iedereen van ver dat er twee fietsers aankomen, en zelfs in de polder hoort men ze nog.
   it: Così tutti sentono da lontano che arrivano due ciclisti, e li sentono perfino in mezzo ai campi.
+  en: That way everyone hears from far off that two cyclists are coming, and even in the polder people can still hear them.
 - Ten tweede: houd altijd een paraplu boven je hoofd, ook als de zon schijnt, want het weer verandert altijd.
   it: Secondo: tieni sempre un ombrello sopra la testa, anche quando c'è il sole, perché il tempo cambia sempre.
+  en: Second: always hold an umbrella over your head, even if the sun is shining, because the weather always changes.
 - Nederlanders stoppen nooit voor een rood licht, maar altijd voor een kop koffie.
   it: Gli olandesi non si fermano mai al semaforo rosso, ma sempre davanti a una tazza di caffè.
+  en: The Dutch never stop for a red light, but always for a cup of coffee.
 - Ten derde: vervoer de kinderen in de bakfiets, en laat ze onderweg zingen.
   it: Terzo: porta i bambini nella bakfiets, la bici da carico con il cassone davanti, e falli cantare per strada.
+  en: Third: transport the children in the cargo bike, and let them sing along the way.
 - Ten vierde: de bel gebruik je alleen uit woede, nooit om iemand te waarschuwen.
   it: Quarto: il campanello si usa solo per rabbia, mai per avvisare qualcuno.
+  en: Fourth: you use the bell only out of anger, never to warn anyone.
 - Ten vijfde: zet je fiets vast aan alles wat niet beweegt: het hek, de lantaarnpaal, de vuilnisbak op de hoek.
   it: Quinto: lega la bici a tutto ciò che non si muove: il cancello, il lampione, il cassonetto all'angolo.
+  en: Fifth: lock your bike to everything that doesn't move: the fence, the lamp post, the bin on the corner.
 - Een goed slot hoort bij elke fiets, want een fiets zonder slot is snel van een ander.
   it: Un buon lucchetto fa parte di ogni bici, perché una bici senza lucchetto diventa presto di qualcun altro.
+  en: A good lock goes with every bike, because a bike without a lock quickly belongs to someone else.
 - Ten zesde: het fietsen gaat voor het bellen, en het bellen gaat voor het kijken.
   it: Sesto: pedalare viene prima di telefonare, e telefonare viene prima di guardare.
+  en: Sixth: cycling comes before phoning, and phoning comes before looking.
 - Ten zevende: sinds 2019 mag je de telefoon niet in de hand houden op de fiets. De Nederlander houdt zich er strikt aan: hij houdt hem in de andere hand.
   it: Settimo: dal 2019 non si può tenere il telefono in mano in bici. L'olandese rispetta la legge alla lettera: lo tiene nell'altra mano.
+  en: Seventh: since 2019 you haven't been allowed to hold your phone in your hand on the bike. The Dutchman abides by it strictly: he holds it in the other hand.
 - Men zegt dat de wind altijd van voren komt, en wie dat niet gelooft, heeft nog nooit gefietst.
   it: Si dice che il vento venga sempre di fronte, e chi non ci crede non ha mai pedalato.
+  en: People say the wind always comes from the front, and whoever does not believe it has never cycled.
 - Ten achtste: je fietst nooit zonder doel, ook als het doel alleen het volgende café is.
   it: Ottavo: non si pedala mai senza una meta, anche se la meta è solo il bar successivo.
+  en: Eighth: you never cycle without a destination, even if the destination is only the next café.
 - Ten negende: bij regen fiets je gewoon door, want wie zich door de regen laat tegenhouden, heeft nooit echt gefietst.
   it: Nono: con la pioggia si continua a pedalare, perché chi si lascia fermare dalla pioggia non ha mai davvero pedalato.
+  en: Ninth: in the rain you simply keep cycling, because whoever lets the rain hold them back has never really cycled.
 - Zo blijft het hele land in beweging, en niemand klaagt over een natte jas.
   it: Così tutto il paese resta in movimento, e nessuno si lamenta di un cappotto bagnato.
+  en: That way the whole country keeps moving, and nobody complains about a wet coat.
 - Ten tiende: draai altijd naar links zonder te kijken, want de rest moet maar op jou letten.
   it: Decimo: svolta sempre a sinistra senza guardare, perché gli altri devono stare attenti a te.
+  en: Tenth: always turn left without looking, because the rest just have to watch out for you.
 - Regel één, de allerbelangrijkste: de fietser heeft altijd gelijk, ook als hij ongelijk heeft.
   it: Regola numero uno, la più importante: il ciclista ha sempre ragione, anche quando ha torto.
+  en: Rule one, the most important of all: the cyclist is always right, even if he is wrong.
 
 notes.it:
 1. Handleiding (frase 1): è il manuale d'uso, una parola de; in italiano manuale è maschile, quindi nella traduzione è "leggilo", e il genere segue sempre la parola italiana.
@@ -60,26 +78,52 @@ notes.it:
 13. Je fietst (frase 13): je, senza un soggetto preciso, vuol dire "si" o "uno"; non è jij. Fondamenti, lezione 81 lo ha già mostrato con men.
 14. Gelijk hebben, ongelijk hebben (frase 17): gelijk hebben vuol dire "avere ragione", ongelijk hebben "avere torto". Esempio: Jij hebt gelijk, "hai ragione".
 
+notes.en:
+1. Handleiding (sentence 1): a de-word, "manual". Haar in the next sentence refers back to it, and English says "it": Lees haar goed door, "Read it through carefully".
+2. Ten eerste, ten tweede (sentences 2, 4, 6, 7, 8, 10, 11, 13, 14 and 16): ten with an ordinal sets out the rules in order, "First", "Second", and so on up to "Tenth". Rule one is given at the end (sentence 17).
+3. Met z'n tweeën (sentence 2): z'n is the spoken form of zijn. In writing it is met zijn tweeën. Example: Met z'n tweeën is het makkelijker, "It's easier in twos."
+4. Het weer (sentence 4): weer is a het-word: het weer, "the weather". The same word also means "again", and the article shows which. Example: Het weer is vandaag mooi, "The weather is beautiful today."
+5. Nederlanders (sentence 5): a plural with no article means "the Dutch" in general, as in Nederlanders fietsen veel, "The Dutch cycle a lot" (Foundation, lesson 65).
+6. Stoppen voor (sentence 5): "to stop for", used here for a red light and for a cup of coffee. Example: Hij stopt voor een kop koffie, "He stops for a cup of coffee."
+7. Bakfiets (sentence 6): fiets is a de-word, so the compound is de bakfiets. Bak is "box": English calls a bike with a large box at the front a cargo bike.
+8. Bel and bellen (sentences 7 and 10): de bel is "the bell", and bellen is "to phone"; with aan, aanbellen is "to ring the bell" at a door. Example: Ik bel je straks, "I'll phone you later."
+9. Het fietsen, het bellen, het kijken (sentence 10): an infinitive with het becomes a neuter noun. English uses the -ing form for the same thing. Example: Het zwemmen is gezond, "Swimming is healthy."
+10. Gaat voor (sentence 10): voorgaan, a separable verb (gaat ... voor), means "to come first". Example: Gezondheid gaat voor, "Health comes first."
+11. Hij houdt zich er strikt aan (sentence 11): zich aan iets houden means "to abide by" something, and er ... aan is "by it", the rule, split in two with strikt between. Example: Hij houdt zich aan de afspraak, "He abides by the agreement."
+12. Men zegt dat (sentence 12): men is "people" in general, "People say that" (Foundation, lesson 65).
+13. Je fietst (sentence 13): je with no particular listener means "you" in general, as English "you" does: je fietst nooit zonder doel, "you never cycle without a destination".
+14. Gelijk hebben, ongelijk hebben (sentence 17): gelijk hebben is "to be right", and ongelijk hebben is "to be wrong". Example: Jij hebt gelijk, "You're right."
+
 ex1:
 - Nederlanders fietsen veel, vooral in de stad.
   it: Gli olandesi vanno molto in bici, soprattutto in città.
+  en: The Dutch cycle a lot, especially in the city.
 - Het zwemmen in het kanaal is verboden.
   it: Nuotare nel canale è vietato.
+  en: Swimming in the canal is forbidden.
 - Men zegt dat de fiets de beste uitvinding van de stad is.
   it: Si dice che la bici sia la migliore invenzione della città.
+  en: People say the bike is the city's best invention.
 - Je belt eerst aan, voordat je naar binnen gaat.
   it: Si suona il campanello prima di entrare.
+  en: You ring the bell first, before you go inside.
 - Hij heeft ongelijk, maar hij geeft het niet toe.
   it: Ha torto, ma non lo ammette.
+  en: He is wrong, but he does not admit it.
 
 ex2:
 - [Men] zegt dat het morgen gaat regenen.
   it: Si dice che domani piova.
+  en: People say it is going to rain tomorrow.
 - Het [fietsen] is goed voor je gezondheid.
   it: Pedalare fa bene alla salute.
+  en: Cycling is good for your health.
 - Het [weer] verandert altijd.
   it: Il tempo cambia sempre.
+  en: The weather always changes.
 - Nederlanders [fietsen] veel, ook in de regen.
   it: Gli olandesi vanno molto in bici, anche sotto la pioggia.
+  en: The Dutch cycle a lot, even in the rain.
 - Ik [bel] je straks.
   it: Ti chiamo più tardi.
+  en: I'll phone you later.
