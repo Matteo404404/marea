@@ -5,8 +5,10 @@ bases: it en
 == 71 B1
 numeral: Eenenzeventigste les
 numeral.pron.it: enën*ze‣*vëntëχstë lès
+numeral.pron.en: aynën*zay‣*vëntëχstë lehss
 title: Hij zei dat ...
 title.it: Ha detto che ...
+title.en: He said that ...
 
 voices: f m f m f m f m f m f m f m f m f
 
@@ -14,46 +16,72 @@ dialogue:
 - Wat zei de baas vanochtend, toen hij binnenkwam?
   it: Che cosa ha detto il capo stamattina, quando è entrato?
   pron.it: … *bI*nënkwam
+  en: What did the boss say this morning, when he came in?
+  pron.en: … *bi*nënkwam
 - Hij zei dat hij moe was en dat hij waarschijnlijk slecht had geslapen.
   it: Ha detto che era stanco e che probabilmente aveva dormito male (disse che lui stanco era e che male aveva dormito).
+  en: He said that he was tired and that he had probably slept badly.
 - Zei hij ook waarom hij zo moe was?
   it: Ha detto anche perché era così stanco?
+  en: Did he also say why he was so tired?
 - Ja. Hij zei dat hij het hele weekend had gewerkt, ook op zondag.
   it: Sì. Ha detto che aveva lavorato tutto il fine settimana, anche la domenica.
+  en: Yes. He said he had worked the whole weekend, also on Sunday.
 - Mij vertelde hij dat hij het hele weekend had gezeild.
   it: A me invece ha raccontato che aveva fatto vela tutto il fine settimana (a me raccontò lui che lui tutto il fine settimana aveva navigato).
   pron.it: … vër*tèl*dë … χë*zèilt*
+  en: He told me that he had sailed the whole weekend.
+  pron.en: … vër*tehl*dë … χë*zehïlt*
 - Gezeild? Weet je dat zeker?
   it: Fatto vela? Ne sei sicuro?
+  en: Sailed? Are you sure about that?
 - Ja, dat weet ik zeker, ik heb het zelf gehoord.
   it: Sì, ne sono sicura, l'ho sentito io stessa.
   pron.it: … χë*ho‣rt*
+  en: Yes, I'm sure of that, I heard it myself.
+  pron.en: … χë*hoh‣rt*
 - Ik geloof het helemaal niet. Misschien is het gewoon een grap, ik had al zo'n gevoel.
   it: Non ci credo affatto. Forse è solo uno scherzo, lo sospettavo già.
   pron.it: … χrap … χë*vul*
+  en: I don't believe it at all. Maybe it's just a joke, I already had a feeling like that.
+  pron.en: … χrap … χë*vool*
 - Ik zag zijn boot op het meer. Hij zat erin, met een kopje koffie.
   it: Ho visto la sua barca sul lago. Era seduto dentro, con una tazza di caffè.
   pron.it: … zat è*rIn* …
+  en: I saw his boat on the lake. He was sitting in it, with a cup of coffee.
+  pron.en: … zat eh*rin* …
 - Misschien zag je iemand anders, met een boot die er net zo uitziet.
   it: Forse hai visto qualcun altro, con una barca che sembra uguale (che ha lo stesso aspetto).
+  en: Maybe you saw someone else, with a boat that looks just the same.
 - Nee, het was zeker zijn boot, met die blauwe streep.
   it: No, era sicuramente la sua barca, con quella striscia blu.
   pron.it: … stre‣p
+  en: No, it was his boat for sure, with that blue stripe.
+  pron.en: … stray‣p
 - Dat is roddelen, hoor!
   it: Questo è spettegolare, eh!
   pron.it: … *ro*dëlë …
+  en: That's gossiping, you know!
+  pron.en: … *rO*dëlë …
 - Nee, het is waar. Ik vroeg hem ook of hij een leuk weekend had gehad.
   it: No, è vero. Gli ho anche chiesto se aveva passato un bel weekend (chiesi a lui anche se lui un bel weekend aveva avuto).
+  en: No, it's true. I also asked him if he had had a nice weekend.
 - En?
   it: E?
+  en: And?
 - Eerst zei hij niets, maar hij keek wel op van zijn koffie.
   it: All'inizio non ha detto niente, ma ha alzato lo sguardo dal caffè.
   pron.it: … ke‣k …
+  en: At first he said nothing, but he did look up from his coffee.
+  pron.en: … kay‣k …
 - En toen? Wat zei hij dan?
   it: E poi? Che cosa ha detto allora?
+  en: And at that point? What did he say then?
 - Toen zei hij dat zeilen ook werken is.
   it: Poi ha detto che anche navigare a vela è lavorare.
   pron.it: … *sèi*lë …
+  en: At that point he said that sailing is also work.
+  pron.en: … *sehï*lë …
 
 notes.it:
 1. zei dat: "ha detto che"; dat apre la frase secondaria e il verbo finito va in fondo, come in dat hij moe was, dat hij het hele weekend had gewerkt; il modello è già nella lezione 39 (mijn knie zegt dat het gaat regenen).
@@ -67,26 +95,48 @@ notes.it:
 9. Eerst zei hij niets, "all'inizio non ha detto niente": eerst (prima, all'inizio) e toen (poi) danno il ritmo del racconto, come in italiano.
 10. Toen zei hij dat zeilen ook werken is: qui is resta al presente, perché per il capo è una cosa sempre vera; zeilen e werken sono infiniti usati come nomi, "andare a vela" e "lavorare", come in italiano.
 
+notes.en:
+1. zei dat: "said that"; dat opens the subordinate clause and the finite verb goes to the end, as in dat hij moe was, dat hij het hele weekend had gewerkt; the model is already in lesson 39 (mijn knie zegt dat het gaat regenen). English can drop "that" ("he said he was tired"); Dutch keeps dat.
+2. Dutch moves the tense back after zei, as English usually does: he said he had worked (had gewerkt), he said he was tired (was moe).
+3. Zei hij ook waarom ...?: a question puts the verb before the subject, so the word order is zei hij; English needs "did" for it: "Did he also say why?". The answer goes back to zei dat.
+4. zeggen dat is "to say that", but vertellen is "to tell", and it takes the person told: Mij vertelde hij dat ... is "He told me that ...". English also says "told me".
+5. zeilen, "to sail", makes its perfect with hebben here: hij had gezeild, "he had sailed".
+6. Ik zag zijn boot op het meer. Hij zat erin: erin, "in it", is er + in, and er stands for de boot, as in Iets erbij? (lesson 47); zag is the simple past of zien, "to see" (lesson 43).
+7. Dat is roddelen, hoor!: roddelen is "to gossip", and dat is roddelen is "that's gossiping", with the verb used as a noun. Hoor at the end is not the verb horen, "to hear", as in Hoor je de piep? (lesson 29); it adds weight to what is said, scolding or reassuring, a bit like English "you know".
+8. Ik vroeg hem of hij een leuk weekend had gehad: of, "if", introduces an indirect question, and the verb goes to the end, as after dat. English uses "if" both for this and for a condition, but Dutch splits them: of here, als for a condition, as in Als het mooi weer is (lesson 44). Of also means "or", as in Groot of klein? (lesson 6).
+9. Eerst zei hij niets, "at first he said nothing": eerst opens the story, and toen moves it on, "at that point".
+10. Toen zei hij dat zeilen ook werken is: is stays in the present, because for the boss it is always true, and English can keep the present in the same way: "he said sailing is also work". Zeilen and werken are infinitives used as nouns, like English "sailing" and "working".
+
 ex1:
 - Hij zei dat het koud was.
   it: Ha detto che faceva freddo.
+  en: He said it was cold.
 - Hij vertelde mij dat het regende.
   it: Mi ha detto che pioveva.
+  en: He told me it was raining.
 - Wat zei je?
   it: Che cosa hai detto?
+  en: What did you say?
 - Ik vroeg hem of hij moe was.
   it: Gli ho chiesto se era stanco.
+  en: I asked him if he was tired.
 - Ik heb het hele weekend gewerkt.
   it: Ho lavorato tutto il fine settimana.
+  en: I worked the whole weekend.
 
 ex2:
 - Hij zei dat hij gisteren had [gewerkt].
   it: Ha detto che aveva lavorato ieri.
+  en: He said he had worked yesterday.
 - Ik vroeg haar [of] zij koffie wilde.
   it: Le ho chiesto se voleva un caffè.
+  en: I asked her if she wanted coffee.
 - Zij zijn aan het [roddelen].
   it: Stanno spettegolando.
+  en: They are gossiping.
 - Zij zei dat zij [moe] was.
   it: Ha detto che era stanca.
+  en: She said she was tired.
 - Hij zei dat koken ook [werken] is.
   it: Ha detto che anche cucinare è lavorare.
+  en: He said cooking is also work.

@@ -406,3 +406,11 @@ Notes
 - Add nothing the Dutch lacks: "powered by", "and" between two Dutch clauses, "when" for als in a note that says "if"; an er-clause keeps "there came" in the dialogue and the exercise.
 - "(lesson N)" of al "already" is the lesson of the first al of that sense (Het is al laat, 20), never the Italian number; a note never explains bureau, kantoor or dragen with a claim you have not checked ("only in compounds", "heavy").
 - A revision table's rule paragraph states where Dutch differs from English once per table (wordt / is, the verbs after nadat, heb + two infinitives, years in hundreds), and its extra row is "new example", never a calque such as "completion".
+
+## Rules added after week 11
+
+- A present tense stays present: "then I see the sea", "Then I also leave at five", "I'm taking two of them"; no "I'll" for the Dutch present, and no "I do think", "and" or "for a moment" the Dutch lacks (wel with is is "indeed", not an added clause).
+- One English word per Dutch word across the lesson, also small ones: bij ons "with us" and voor ons "for us"; a verb never swaps (staan, pakken, meenemen each keep their own English), and the same Dutch thing keeps one word (the file is a "traffic jam" everywhere).
+- toch in a question is "surely", not "after all"; tegenwind is "headwind" in the dialogue, notes and table; an ex2 blank settles the number (geen lot is "a lottery ticket", not "any lottery tickets").
+- A revision paragraph's grammar claim fits its example sentence: "the same last word" and "English puts would and if in the same places" were false (Dutch inverts: zou ik, had ik; English does not); state the real contrast in one sentence.
+- Never state an unchecked fact in culture.en (the bikes of the NK "are all the same"); no claim that English "says" or "needs" a form unless the exact sentence shows it ("Had I known that!" is not everyday English).

@@ -5,8 +5,10 @@ bases: it en
 == 73 B1
 numeral: Drieënzeventigste les
 numeral.pron.it: driën*ze‣*vëntëχstë lès
+numeral.pron.en: dreeën*zay‣*vëntëχstë lehss
 title: Als ik de loterij won
 title.it: Se vincessi la lotteria
+title.en: If I won the lottery
 
 voices: f m f m f m f m f m f m f m f m
 
@@ -14,46 +16,73 @@ dialogue:
 - Als ik de loterij won, zou ik een boerderij kopen met een grote tuin voor mijn vrienden.
   it: Se vincessi alla lotteria, comprerei una fattoria con un grande giardino per i miei amici (se io la lotteria vincevo, vorrei una fattoria comprare con un grande giardino per i miei amici).
   pron.it: … lotë*rèi* won … burdë*rèi* …
+  en: If I won the lottery, I would buy a farm with a big garden for my friends.
+  pron.en: … lohtë*rehï* wOn … boordë*rehï* …
 - Een boerderij? Wat zou je daar doen?
   it: Una fattoria? Che cosa ci faresti?
+  en: A farm? What would you do there?
 - Ik zou koeien houden en elke ochtend verse melk drinken.
   it: Terrei delle mucche e ogni mattina berrei latte fresco (terrei mucche e ogni mattina latte fresco berrei).
   pron.it: … fër*se‣* …
+  en: I would keep cows and drink fresh milk every morning.
+  pron.en: … fër*say‣* …
 - Jij? Je bent bang voor koeien. Dat is best gek.
   it: Tu? Hai paura delle mucche (sei spaventato di mucche). È davvero strano.
   pron.it: … bang …
+  en: You? You're afraid of cows. That's pretty odd.
+  pron.en: … bang …
 - Dan zou ik de koeien verkopen en een huisje aan zee kopen.
   it: Allora venderei le mucche e comprerei una casetta al mare.
   pron.it: … *hœi*scë …
+  en: Then I would sell the cows and buy a little house by the sea.
+  pron.en: … *hœï*shë …
 - Een huisje aan zee is wel een mooi plan, ik kom je graag opzoeken.
   it: Una casetta al mare è proprio un bel progetto, verrò volentieri a trovarti.
   pron.it: … plan … *op*zukë
+  en: A little house by the sea is indeed a beautiful plan, I'm happy to come and visit you.
+  pron.en: … plan … *Op*zookë
 - Ja, dan zie ik de zee elke ochtend vanaf mijn terras.
   it: Sì, così vedo il mare ogni mattina dalla mia terrazza.
   pron.it: … fa*naf* …
+  en: Yes, then I see the sea every morning from my terrace.
+  pron.en: … fa*naf* …
 - Waarom koop je dat huisje niet nu?
   it: Perché non compri quella casetta adesso?
+  en: Why don't you buy that little house now?
 - Omdat ik de loterij nog niet heb gewonnen.
   it: Perché non ho ancora vinto alla lotteria.
   pron.it: … χë*wo*në
+  en: Because I haven't won the lottery yet.
+  pron.en: … χë*wO*në
 - Als ik jou was, zou ik een lot kopen.
   it: Se fossi in te, comprerei un biglietto (se io te ero, vorrei un biglietto comprare).
   pron.it: … lot …
+  en: If I were you, I would buy a lottery ticket.
+  pron.en: … lOt …
 - Dat heb ik al gedaan. Ik heb er vorige week één gekocht.
   it: L'ho già fatto. Ne ho comprato uno la settimana scorsa.
   pron.it: … *vo‣*rëχë … χë*koχt*
+  en: I've already done that. I bought one last week.
+  pron.en: … *voh‣*rëχë … χë*kOχt*
 - Vorig jaar heb je er geen gekocht, hè?
   it: L'anno scorso non ne hai comprato nessuno, vero?
   pron.it: *vo‣*rëχ …
+  en: You didn't buy any last year, did you?
+  pron.en: *voh‣*rëχ …
 - Nee, dat klopt, en de kans op winst is klein.
   it: No, è vero, e la possibilità di vincere è piccola.
   pron.it: … wInst …
+  en: No, that's right, and the chance of winning is small.
+  pron.en: … winst …
 - Dan heb je nu nog geen boerderij.
   it: Allora adesso non hai ancora una fattoria.
+  en: Then you still have no farm now.
 - Ik weet het. Maar ik heb wel een lot, en dat is toch al iets.
   it: Lo so. Ma almeno ho un biglietto, e questo è già qualcosa.
+  en: I know. But I do have a lottery ticket, and that's something after all.
 - Als jij vorig jaar een lot had gekocht, had je nu een boerderij gehad.
   it: Se l'anno scorso avessi comprato un biglietto, adesso avresti una fattoria (se tu l'anno scorso un biglietto avevi comprato, avevi adesso una fattoria avuto).
+  en: If you had bought a lottery ticket last year, you would have a farm now.
 
 notes.it:
 1. Als ik de loterij won, zou ik een boerderij kopen: als con il passato (won, "vincessi") e zou con l'infinito (kopen, "comprerei") dicono ciò che non è reale; zou u ... willen doen? l'hai già visto nella lezione 54.
@@ -66,29 +95,53 @@ notes.it:
 8. Maar ik heb wel een lot: wel, contro la frase negativa di prima, vuol dire "però, almeno"; het lot è il biglietto della lotteria, e anche "la sorte".
 9. Had je nu een boerderij gehad: il passato dell'irreale si forma con had più il participio in fondo, gehad; la spiegazione completa è nella lezione 74.
 
+notes.en:
+1. Als ik de loterij won, zou ik een boerderij kopen: als with the simple past (won) and zou with the infinitive (kopen) say what is not real, as English does in "If I won the lottery, I would buy".
+2. Ik zou koeien houden: houden means "to keep" animals here, not "to love", as in houden van.
+3. Je bent bang voor koeien: bang zijn voor is "to be afraid of", with voor where English has "of".
+4. Dan zou ik de koeien verkopen: dan, "then", opens the consequence, and verkopen, "to sell", goes to the end with zou, as kopen does in the first sentence.
+5. Waarom koop je dat huisje niet nu?: niet comes before nu to stress nu, "why not now?"; koop stays second after waarom. English needs "don't" for this: "Why don't you buy that little house now?"
+6. Als ik jou was, zou ik een lot kopen: jou, "you", is the form used after was in this fixed phrase, and the past of zijn, was, marks the unreal, as in English "if I were you".
+7. Ik heb er vorige week één gekocht: er ... één is "one of them", as in Mag ik er nog een? (lesson 25). Vorige week is "last week" and vorig jaar is "last year": before a de-word the adjective takes -e (de week), before a het-word with no article it does not (het jaar). English "last" never changes.
+8. Maar ik heb wel een lot: wel here is "I do have", against the "no farm" just said; een lot is "a lottery ticket", and het lot also means "fate".
+9. Had je nu een boerderij gehad: the unreal past takes had and the participle at the end, gehad; English uses "would have" for the same idea: "you would have a farm now".
+
 ex1:
 - Ik zou een huisje kopen.
   it: Comprerei una casetta.
+  en: I would buy a little house.
 - Dat klopt niet.
   it: Non è vero.
+  en: That's not true.
 - Zij is bang voor koeien.
   it: Lei ha paura delle mucche.
+  en: She is afraid of cows.
 - Ik heb een lot gekocht.
   it: Ho comprato un biglietto.
+  en: I bought a lottery ticket.
 - Als ik jou was, zou ik een huisje kopen.
   it: Se fossi in te, comprerei una casetta.
+  en: If I were you, I would buy a little house.
 
 ex2:
 - Als ik de loterij [won], zou ik een huisje kopen.
   it: Se vincessi alla lotteria, comprerei una casetta.
+  en: If I won the lottery, I would buy a little house.
 - Hij zou geen koeien [houden].
   it: Non terrebbe mucche.
+  en: He wouldn't keep any cows.
 - Dan zou ik het huisje [verkopen].
   it: Allora venderei la casetta.
+  en: Then I would sell the little house.
 - Waarom koop je [geen] lot?
   it: Perché non compri un biglietto?
+  en: Why don't you buy a lottery ticket?
 - Als hij een lot had [gekocht], had hij nu een huisje gehad.
   it: Se avesse comprato un biglietto, adesso avrebbe una casetta.
+  en: If he had bought a lottery ticket, he would have a little house now.
 
 culture.it:
 La Staatsloterij, la lotteria dello Stato dei Paesi Bassi, è una delle più antiche d'Europa: risale al 1726. La sua estrazione più ricca è quella della sera del 31 dicembre, l'Oudejaarstrekking, e molti comprano un biglietto proprio per Capodanno. Molto diffusa è anche la Postcode Loterij, dove si gioca con il proprio codice postale: quando esce un codice, vincono tutti i partecipanti che ci abitano, spesso i vicini di una stessa via, e una parte del ricavato va in beneficenza.
+
+culture.en:
+The Staatsloterij, the State Lottery of the Netherlands, is one of the oldest in Europe: it dates from 1726. Its richest draw is the one on the evening of 31 December, the Oudejaarstrekking, and many people buy a ticket just for New Year's Eve. Also very popular is the Postcode Loterij, where you play with your own postcode: when a code comes up, everyone who lives at that postcode wins, often the neighbours in the same street, and part of the takings goes to charity.

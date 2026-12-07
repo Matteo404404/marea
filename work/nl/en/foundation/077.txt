@@ -6,52 +6,68 @@ bases: it en
 kind: revision
 numeral: Zevenenzeventigste les
 numeral.pron.it: zevënën*ze‣*vëntëχstë lès
+numeral.pron.en: zayvënën*zay‣*vëntëχstë lehss
 
 title: Herhaling
 title.it: Ripasso
+title.en: Revision
 
 dialogue:
 - Wacht u ook op de trein naar Groningen?
   it: Aspetta anche lei il treno per Groninga?
+  en: Are you also waiting for the train to Groningen?
   refs: 16 51 70
 - Ja. Het regent al een uur.
   it: Sì. Piove già da un'ora (piove già un'ora).
+  en: Yes. It's been raining for an hour.
   refs: 25 41
 - Had ik dat maar geweten! Ik heb mijn jas niet meegenomen.
   it: Se l'avessi saputo! (avessi io quello solo saputo!) Non ho portato la giacca.
+  en: If only I had known that! I didn't take my coat with me.
   refs: 31 54 74
 - Ik ook niet. Als ik de loterij won, zou ik een auto kopen.
   it: Neanch'io (io anche no). Se vincessi alla lotteria, comprerei una macchina (se io la lotteria vincessi, vorrei una macchina comprare).
+  en: Me neither. If I won the lottery, I would buy a car.
   refs: 50 61 73
 - Een auto? Ik zou een huisje aan zee kopen.
   it: Una macchina? Io comprerei una casetta al mare.
+  en: A car? I would buy a little house by the sea.
   refs: 17 50 61 73
 - Waarom hebt u dat huisje nog niet gekocht?
   it: Perché non ha ancora comprato quella casetta?
+  en: Why haven't you bought that little house yet?
   refs: 9 15 73
 - Omdat ik de loterij nog niet heb gewonnen.
   it: Perché non ho ancora vinto alla lotteria.
+  en: Because I haven't won the lottery yet.
   refs: 15 39 73
 - Ik ook niet. Hoe laat gaat de trein eigenlijk?
   it: Neanch'io (io anche no). Ma a che ora parte il treno (a che ora va il treno)?
+  en: Me neither. What time does the train actually go?
   refs: 10 13 37 51
 - Om tien uur. Ik wacht hier al een uur.
   it: Alle dieci. Aspetto qui da un'ora (aspetto qui già un'ora).
+  en: At ten o'clock. I've been waiting here for an hour.
   refs: 10 25 70
 - Een uur? En hebt u de trein al gezien?
   it: Un'ora? E ha già visto il treno?
+  en: An hour? And have you already seen the train?
   refs: 25 32 51
 - Nee. Alleen een trein naar Amsterdam.
   it: No. Solo un treno per Amsterdam.
+  en: No. Only a train to Amsterdam.
   refs: 16 51
 - Dan vraag ik het even aan die man daar.
   it: Allora lo chiedo un attimo a quell'uomo lì.
+  en: Then I'll just ask that man over there.
   refs: 17 24 57
 - En?
   it: E allora?
+  en: And?
   refs: 2
 - De trein naar Groningen rijdt vandaag niet. Werkzaamheden.
   it: Il treno per Groninga oggi non circola (guida). Lavori.
+  en: The train to Groningen isn't running today. Engineering works.
   refs: 51 56
 
 notes.it:
@@ -125,3 +141,88 @@ Leggi le frasi ad alta voce, anche da solo: la lingua si fissa così.
 | dacht dat + imperfetto (waren) | Ik dacht dat Nederlanders zuinig waren | pensavo che gli olandesi fossero parsimoniosi | 72 |
 
 Hai chiuso l'undicesima settimana: le tabelle restano qui per quando hai un dubbio, e il resto lo ritrovi parlando.
+
+notes.en:
+You have done the eleventh week, and these rules are the ones you will need most often. You do not need to learn them by heart: the tables are there for when you have a doubt, and doubt is normal. Read the sentences aloud, even alone: that is how the language sticks.
+
+1. The conditional: zou with the infinitive, and als with the simple past (lessons 54, 73)
+
+| Form | English | Example | Lesson |
+|---|---|---|---|
+| zou ik + infinitive | I would buy, I would keep | Ik zou koeien houden | 73 |
+| als + simple past (won, was) | if I won, if I were | Als ik de loterij won, zou ik een boerderij kopen | 73 |
+| zou u + infinitive, polite request | would you be willing to | Zou u het raam dicht willen doen? | 54 |
+
+After the als-clause the main clause starts with zou and the subject follows it (zou ik kopen), with the infinitive last; English keeps "I would buy": "If I won the lottery, I would buy a farm".
+
+2. The unreal past: had with the participle (lessons 73, 74)
+
+| Form | English | Example | Lesson |
+|---|---|---|---|
+| als + had + participle | if I had known | Als ik had geweten dat de trein niet reed | 74 |
+| had ik + participle, at the end | I would have taken | had ik de auto genomen | 74 |
+| had je nu + participle | you would have ... now | had je nu een boerderij gehad | 73 |
+| als + we ... hadden + participle, verbs last | if we had been | Als we in de file hadden gestaan | 74 |
+
+In the main clause Dutch puts had before the subject and the participle last (had ik de auto genomen); English has "would have taken": "I would have taken the car".
+
+3. Hoewel, ondanks, toch, desondanks (lessons 67, 76)
+
+| Word | English | Example | Lesson |
+|---|---|---|---|
+| hoewel + clause, verb last | although | Hoewel je nog in bed ligt? | 67 |
+| ondanks + noun | despite | Ondanks de wind | 76 |
+| toch in a question | surely | Maar je werkt toch thuis? | 76 |
+| desondanks + verb | even so | Desondanks ben je op tijd | 76 |
+
+Hoewel takes a clause and ondanks a noun, as "although" and "despite" do. After desondanks the Dutch verb is second, ben je; English keeps the subject right after the adverb: "Even so, you're on time".
+
+4. Hebben or zijn with verbs of movement (lessons 32, 57, 71, 76)
+
+| Form | English | Example | Lesson |
+|---|---|---|---|
+| zijn: ben ... gegaan | went | Ben je niet naar binnen gegaan? | 32 |
+| zijn: ben ... gelopen | walked | Ik ben meteen naar het politiebureau gelopen | 57 |
+| zijn: ben gaan fietsen | went cycling | Hoewel het stormde, ben ik gaan fietsen | 76 |
+| hebben: heb gezeild | sailed | Mij vertelde hij dat hij het hele weekend had gezeild | 71 |
+| hebben: heb gefietst | cycled | Daarom heb ik een rondje gefietst | 76 |
+
+Going and walking take zijn when they go somewhere; sailing and cycling without a destination take hebben (heb gezeild, heb gefietst). English uses the simple past for all five: went, walked, cycled, sailed.
+
+5. Relative clauses: die, dat and waar with a preposition (lessons 51, 64, 74)
+
+| Form | English | Example | Lesson |
+|---|---|---|---|
+| die + verb | who, which, that (subject) | De trein die naar Groningen gaat | 51 |
+| waar + preposition | which ... at | Het schilderij waar iedereen naar kijkt | 64 |
+| dat with a het-noun, verb last | that, who | Het stel dat onze tassen heeft meegenomen | 74 |
+
+Dutch never drops die, dat or waar in a relative clause, and it puts the verb last there. English can drop "that" ("the painting everyone looks at") and keeps the preposition at the end.
+
+6. The particles: maar, even, wel, hoor, eens, gerust, daarom, anders (lessons 72, 75, 76)
+
+| Particle | English | Example | Lesson |
+|---|---|---|---|
+| maar | do, only | Komt u maar even binnen | 72 |
+| even | for a moment | Ik blijf maar even, hoor | 72 |
+| wel | really (in a question) | Bent u wel Nederlands? | 72 |
+| hoor | you know | Het is gezond, hoor | 75 |
+| eens | why not | Neemt u eens een koekje | 72 |
+| gerust | feel free | Neemt u er gerust twee | 72 |
+| daarom | that's why | Daarom zijn wij om vijf uur weg | 75 |
+| anders | otherwise | Anders voelt het niet als werk | 76 |
+
+These words have no word-for-word English: the meaning column gives the sense. In an invitation maar is "do", not "but".
+
+7. Indirect speech: the tenses (lessons 71, 72)
+
+| Form | English | Example | Lesson |
+|---|---|---|---|
+| dat + simple past (was) | he said he was tired | Hij zei dat hij moe was | 71 |
+| dat + had + participle | he said he had worked | Hij zei dat hij het hele weekend had gewerkt | 71 |
+| of + verb last | I asked him if he had had | Ik vroeg hem ook of hij een leuk weekend had gehad | 71 |
+| dacht dat + simple past (waren) | I thought the Dutch were thrifty | Ik dacht dat Nederlanders zuinig waren | 72 |
+
+English moves the tense back here too: "he has worked" becomes "he had worked". Of is "if" in an indirect question.
+
+You have finished the eleventh week: the tables stay here for when you have a doubt, and the rest comes back to you by speaking.

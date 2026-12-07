@@ -5,8 +5,10 @@ bases: it en
 == 76 B2
 numeral: Zesenzeventigste les
 numeral.pron.it: zezën*ze‣*vëntëχstë lès
+numeral.pron.en: zayzën*zay‣*vëntëχstë lehss
 title: Ondanks de wind
 title.it: Nonostante il vento
+title.en: Despite the wind
 
 voices: f m f m f m f m f m f m f m f m
 
@@ -14,46 +16,73 @@ dialogue:
 - Hoewel het stormde, ben ik gaan fietsen, want ik had er zin in.
   it: Anche se c'era tempesta, sono andata in bici, perché ne avevo voglia (avevo voglia di pedalare).
   pron.it: … *storm*dë …
+  en: Although it was storming, I went cycling, because I fancied it.
+  pron.en: … *stOrm*dë …
 - Ondanks de wind?
   it: Nonostante il vento?
   pron.it: on*danks* … wInt
+  en: Despite the wind?
+  pron.en: On*danks* … wint
 - Ondanks de wind. Ik heb er twee uur over gedaan, en mijn jas was helemaal nat.
   it: Nonostante il vento. Ci ho messo due ore, e la giacca era tutta bagnata.
   pron.it: … nat
+  en: Despite the wind. It took me two hours, and my coat was completely wet.
+  pron.en: … nat
 - Desondanks ben je op tijd.
   it: Eppure sei in orario.
   pron.it: dèsson*danks* …
+  en: Even so, you're on time.
+  pron.en: dehssOn*danks* …
 - Ik ben best trots op mezelf, want het was echt zwaar.
   it: Sono piuttosto fiera di me, perché è stata davvero dura.
   pron.it: … trots … më*ssèlf* …
+  en: I'm pretty proud of myself, because it was really hard.
+  pron.en: … trOts … më*ssehlf* …
 - Maar je werkt toch thuis?
   it: Ma lavori da casa, no?
+  en: But surely you work at home?
 - Ja. Daarom heb ik een rondje gefietst. Anders voelt het niet als werk.
   it: Sì. Per questo ho fatto un giro in bici. Altrimenti non sembra lavoro.
   pron.it: … *ron*cë χë*fitst* *an*dërs fult …
+  en: Yes. That's why I went for a short bike ride. Otherwise it doesn't feel like work.
+  pron.en: … *rOn*chë χë*feetst* *an*dërs foolt …
 - Een rondje? Met deze wind?
   it: Un giro? Con questo vento?
+  en: A short bike ride? In this wind?
 - Ja. Ik heb de hele weg tegenwind gehad, zowel heen als terug.
   it: Sì. Ho avuto il vento contro per tutta la strada, all'andata e al ritorno.
   pron.it: … *te‣*χënwInt … zo*wèl* …
+  en: Yes. I had a headwind the whole way, both there and back.
+  pron.en: … *tay‣*χënwint … zoh*wehl* …
 - Op welke fiets?
   it: Con che bici? (su quale bici?)
+  en: On which bike?
 - Op een oude fiets zonder versnellingen, die ik van mijn vader heb gekregen.
   it: Su una vecchia bici senza marce, che ho avuto da mio padre.
   pron.it: … vër*snè*lIngë … χè*kre‣*χë
+  en: On an old bike without gears, which I got from my father.
+  pron.en: … vër*sneh*lingë … χeh*kray‣*χë
 - Dan heb je meegedaan aan het NK tegenwindfietsen!
   it: Allora hai partecipato al campionato di ciclismo controvento!
   pron.it: … *me‣*χëdan … èn*ka‣* *te‣*χënwIntfitsë
+  en: Then you took part in the national headwind cycling championship!
+  pron.en: … *may‣*χëdan … ehn*ka‣* *tay‣*χënwintfeetsë
 - Nee, maar ik ben er wel trots op.
   it: No, ma ne sono comunque fiera.
+  en: No, but I am proud of it.
 - Je zou er volgend jaar echt aan kunnen meedoen.
   it: L'anno prossimo potresti davvero partecipare.
   pron.it: … *vol*χënt … *me‣*dun
+  en: You could really take part in it next year.
+  pron.en: … *vOl*χënt … *may‣*doon
 - Ik doe het zeker, volgend jaar fiets ik weer tegen de wind in.
   it: Lo faccio di sicuro, l'anno prossimo pedalo di nuovo controvento.
+  en: I'm definitely doing it, next year I'm cycling into the wind again.
 - Dan ben je bijna kampioen.
   it: Allora sei quasi campione!
   pron.it: … *bèi*na kampi*un*
+  en: Then you're almost a champion.
+  pron.en: … *behï*na kampee*oon*
 
 notes.it:
 1. Hoewel het stormde, ben ik gaan fietsen: hoewel, "anche se", apre la frase secondaria, come nella lezione 67, e il verbo finito va in fondo; nella principale ben ik torna al secondo posto.
@@ -66,29 +95,53 @@ notes.it:
 8. Ik heb de hele weg tegenwind gehad: tegenwind hebben, "avere il vento contro"; il contrario è de wind mee hebben, che vuol dire anche "avere la fortuna dalla propria parte".
 9. Dan heb je meegedaan aan het NK tegenwindfietsen: meedoen aan vuol dire "partecipare a": ik doe mee aan de wedstrijd; het NK è het Nederlands kampioenschap, il campionato nazionale.
 
+notes.en:
+1. Hoewel het stormde, ben ik gaan fietsen: hoewel, "although", opens the subordinate clause, as in lesson 67, and the verb goes last there; in the main clause ben ik comes back second.
+2. Ondanks de wind: ondanks, "despite", takes a noun, not a clause; for a clause Dutch uses hoewel, as English uses "although".
+3. Ik heb er twee uur over gedaan: er ... over doen means "it took", with er standing for the thing done (here the ride), and the time, twee uur, in the middle, as in "It took me two hours".
+4. Desondanks ben je op tijd: desondanks, "even so", is an adverb: it takes the first place and the verb comes second, as in Daarom heb ik een rondje gefietst. English keeps the subject right after it: "Even so, you're on time".
+5. Ik ben best trots op mezelf: trots op is "proud of"; best, here, means "pretty".
+6. ben ik gaan fietsen and heb ik een rondje gefietst: gaan takes zijn here, and fietsen, "to cycle", takes hebben here, as in heb ik een rondje gefietst. English has "went cycling" and "went for a short bike ride" for the two.
+7. Anders voelt het niet als werk: anders, "otherwise", opens the clause, and the verb comes straight after it. Voelen als means "to feel like", so the sentence is "it doesn't feel like work".
+8. Ik heb de hele weg tegenwind gehad: tegenwind hebben is "to have a headwind"; the opposite is de wind mee hebben, "to have the wind behind you".
+9. Dan heb je meegedaan aan het NK tegenwindfietsen: meedoen aan is "to take part in"; NK is het Nederlands kampioenschap, the national championship.
+
 ex1:
 - Hoewel het regent, ga ik fietsen.
   it: Anche se piove, vado in bici.
+  en: Although it's raining, I'm going cycling.
 - Ondanks de regen ga ik fietsen.
   it: Nonostante la pioggia vado in bici.
+  en: Despite the rain I'm going cycling.
 - Ik heb er een uur over gedaan.
   it: Ci ho messo un'ora.
+  en: It took me an hour.
 - Ik ben best moe.
   it: Sono piuttosto stanco.
+  en: I'm pretty tired.
 - Anders voelt het als vakantie.
   it: Altrimenti sembra una vacanza.
+  en: Otherwise it feels like a holiday.
 
 ex2:
 - Hoewel het regende, ben ik [gaan] fietsen.
   it: Anche se pioveva, sono andato in bici.
+  en: Although it was raining, I went cycling.
 - [Ondanks] de regen ga ik fietsen.
   it: Nonostante la pioggia vado in bici.
+  en: Despite the rain I'm going cycling.
 - Hij heeft er drie uur [over] gedaan.
   it: Lui ci ha messo tre ore.
+  en: It took him three hours.
 - Ik ben best [trots] op mezelf.
   it: Sono piuttosto fiero di me.
+  en: I'm pretty proud of myself.
 - Daarom heb ik een rondje [gefietst] met mijn moeder.
   it: Per questo ho fatto un giro in bici con mia madre.
+  en: That's why I went for a short bike ride with my mother.
 
 culture.it:
 Il NK Tegenwindfietsen, il campionato olandese di ciclismo controvento, esiste dal 2013 e si corre sulla Oosterscheldekering, la barriera anti-tempesta della Zelanda che fa parte dei Deltawerken. Non ha una data fissa: si corre solo quando arriva una tempesta con il vento nella direzione giusta, e gli organizzatori lo annunciano pochi giorni prima. Tutti pedalano su bici olandesi pesanti e senza marce, uguali per tutti, così conta la forza e non la bici. Per chi va al lavoro in bici nei Paesi Bassi, il vento contro è un'esperienza di tutti i giorni.
+
+culture.en:
+The NK Tegenwindfietsen, the Dutch national headwind cycling championship, has existed since 2013 and is raced on the Oosterscheldekering, the Zeeland storm barrier that is part of the Delta Works. It has no fixed date: it is raced only when a storm brings wind from the right direction, and the organisers announce it a few days before. For people who cycle to work in the Netherlands, a headwind is a common experience.

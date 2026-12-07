@@ -5,8 +5,10 @@ bases: it en
 == 75 B1
 numeral: Vijfenzeventigste les
 numeral.pron.it: vèifën*ze‣*vëntëχstë lès
+numeral.pron.en: vehïfën*zay‣*vëntëχstë lehss
 title: Daar went u wel aan
 title.it: Ci si abitua
+title.en: You do get used to that
 
 voices: f m f m f m f m f m f m f m f
 
@@ -14,40 +16,62 @@ dialogue:
 - Ik kan maar niet wennen aan de lunch, helaas, want ik heb al snel honger.
   it: Non riesco proprio ad abituarmi al pranzo, purtroppo, perché ho fame presto.
   pron.it: … *wè*në …
+  en: I just can't get used to lunch, unfortunately, because I soon get hungry.
+  pron.en: … *weh*në …
 - Waaraan?
   it: A che cosa? (a che?)
   pron.it: wa*ra‣n*
+  en: To what?
+  pron.en: wa*ra‣n*
 - Aan een boterham met kaas en een glas melk, dat vind ik vreemd, eerlijk gezegd.
   it: A una fetta di pane con formaggio e un bicchiere di latte: la trovo strana, a dire il vero.
   pron.it: … χlas …
+  en: To a sandwich with cheese and a glass of milk, I find that strange, to be honest.
+  pron.en: … χlass …
 - Daar went u wel aan. Het is gezond, hoor, en dat is belangrijk, vooral voor kinderen.
   it: Ci si abitua (là si abitua lei bene a). È sano, eh, e questo è importante, soprattutto per i bambini.
   pron.it: … wènt …
+  en: You do get used to that. It's healthy, you know, and that's important, especially for children.
+  pron.en: … wehnt …
 - Het is best moeilijk voor mij, ik ben daar nog niet aan gewend.
   it: Per me è piuttosto difficile, non ci sono ancora abituata.
   pron.it: … χë*wènt*
+  en: It's pretty difficult for me, I'm not used to that yet.
+  pron.en: … χë*wehnt*
 - Probeer het gewoon eens, het is echt lekker.
   it: Provi e basta, è davvero buono.
+  en: Just try it, it's really tasty.
 - Ik ben gewend aan een warme lunch, met soep en aardappelen.
   it: Sono abituata a un pranzo caldo, con zuppa e patate.
   pron.it: … *war*më … arda*pe‣*lë
+  en: I'm used to a hot lunch, with soup and potatoes.
+  pron.en: … *war*më … arda*pay‣*lë
 - Bij ons is het warme eten 's avonds, als iedereen thuis is en samen aan tafel zit.
   it: Da noi il pasto caldo è la sera, quando tutti sono a casa e siedono insieme a tavola.
+  en: With us the hot meal is in the evening, when everyone is home and sits together at the table.
 - Hoe laat dan?
   it: A che ora?
+  en: What time, then?
 - Om zes uur ongeveer.
   it: Verso le sei.
+  en: At about six o'clock.
 - Om zes uur? Dan ben ik nog aan het werk, pas om zeven uur ben ik thuis.
   it: Alle sei? Allora sono ancora al lavoro, a casa ci arrivo solo alle sette (solo alle sette ore sono a casa).
+  en: At six? Then I'm still at work, I'm not home until seven.
 - Daarom zijn wij om vijf uur weg, dan lopen we nog even in de tuin.
   it: Per questo alle cinque siamo già via, poi facciamo due passi in giardino.
+  en: That's why we're off at five, then we still walk in the garden for a moment.
 - Vijf uur? Dat is vroeg!
   it: Alle cinque? È presto!
+  en: Five o'clock? That's early!
 - Voor ons is dat normaal.
   it: Per noi è normale.
   pron.it: … nor*ma‣l*
+  en: For us that's normal.
+  pron.en: … nOr*ma‣l*
 - Dan ga ik ook om vijf uur weg.
   it: Allora anch'io vado via alle cinque.
+  en: Then I also leave at five.
 
 notes.it:
 1. Ik kan maar niet wennen aan de lunch: wennen aan vuol dire "abituarsi a", con aan che introduce la cosa a cui ci si abitua, come in italiano; maar niet rafforza la negazione: ik kan maar niet wennen, "proprio non riesco ad abituarmi".
@@ -60,29 +84,53 @@ notes.it:
 8. Om zes uur? Dan ben ik nog aan het werk: aan het werk zijn, "essere al lavoro", con het werk, il nome, è diverso da aan het werken, "stare lavorando" (lezione 62).
 9. Daarom zijn wij om vijf uur weg: daarom, "per questo", è seguito dal verbo al secondo posto; weg, "via", vuol dire che sono già andati via; nell'ultima battuta torna in weggaan, "andare via", un verbo che si spezza: dan ga ik ook om vijf uur weg.
 
+notes.en:
+1. Ik kan maar niet wennen aan de lunch: wennen aan is "to get used to", and aan brings in the thing one gets used to; maar niet strengthens the no: ik kan maar niet wennen, "I just can't get used to it".
+2. Waaraan?: with a thing, waar- joins the preposition into one word, "to what"; compare Waar praat je dan over? (lesson 59), which keeps its preposition at the end, as "What are you talking about?" does.
+3. een boterham met kaas: a boterham is a sandwich, often a slice of bread with a topping, and a de-word; it is a very common lunch.
+4. Daar went u wel aan: daar comes first and aan goes last, but English keeps "get used to that" together; wel is "do", so it is "you do get used to that".
+5. Het is gezond, hoor: gezond, "healthy"; hoor, at the end, reassures the listener, as in Graag gedaan, hoor (lesson 29).
+6. Ik ben gewend aan een warme lunch: gewend zijn aan is "to be used to", a state, while wennen aan, "to get used to", is the process of getting there, as in the first line.
+7. Bij ons is het warme eten 's avonds: bij ons is "with us", where we live, and voor ons is "for us"; warm eten is the hot meal, and 's avonds is "in the evening".
+8. Om zes uur? Dan ben ik nog aan het werk: aan het werk means "at work", with the noun het werk; aan het werken, "busy working", is a different phrase, the action itself.
+9. Daarom zijn wij om vijf uur weg: daarom is "that's why", and the verb comes second: zijn wij. Weg, "off", says they have already left. In the last line weggaan, "to leave", splits: ga ... weg, with weg at the end.
+
 ex1:
 - Ik kan niet wennen aan het werk.
   it: Non riesco ad abituarmi al lavoro.
+  en: I can't get used to the work.
 - Daar ben ik aan gewend.
   it: Ci sono abituato.
+  en: I'm used to that.
 - Brood met kaas is gezond.
   it: Il pane con il formaggio è sano.
+  en: Bread with cheese is healthy.
 - Zij is nog aan het werk.
   it: Lei è ancora al lavoro.
+  en: She is still at work.
 - Om vijf uur ben ik weg.
   it: Alle cinque sono via.
+  en: I'm off at five.
 
 ex2:
 - Hij kan maar niet [wennen] aan de kaas.
   it: Non riesce proprio ad abituarsi al formaggio.
+  en: He just can't get used to the cheese.
 - Daar wennen wij wel [aan].
   it: Ci abitueremo.
+  en: We do get used to that.
 - Ik ben [gewend] aan een koud ontbijt.
   it: Sono abituato a una colazione fredda.
+  en: I'm used to a cold breakfast.
 - Bij ons is de lunch om [twaalf] uur.
   it: Da noi il pranzo è alle dodici.
+  en: With us lunch is at twelve o'clock.
 - Daarom zijn wij om zes uur [thuis].
   it: Per questo alle sei siamo a casa.
+  en: That's why we're home at six.
 
 culture.it:
 A pranzo molti olandesi mangiano una fetta di pane imburrato con il formaggio, spesso con un bicchiere di latte o di karnemelk (latticello), e il pasto caldo è la sera, verso le sei.
+
+culture.en:
+At lunch many Dutch people eat a slice of buttered bread with cheese, often with a glass of milk or karnemelk, buttermilk, and the hot meal comes in the evening, at about six.

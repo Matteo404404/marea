@@ -5,8 +5,10 @@ bases: it en
 == 74 B1
 numeral: Vierenzeventigste les
 numeral.pron.it: virën*ze‣*vëntëχstë lès
+numeral.pron.en: veerën*zay‣*vëntëχstë lehss
 title: Als ik dat had geweten
 title.it: Se l'avessi saputo
+title.en: If I had known that
 
 voices: f m f m f m f m f m f m f m f m
 
@@ -14,47 +16,75 @@ dialogue:
 - Wat een dag. De trein reed niet.
   it: Che giornata. Il treno non circolava.
   pron.it: … re‣t …
+  en: What a day. The train didn't run.
+  pron.en: … ray‣t …
 - Nee. En niemand wist het van tevoren.
   it: No. E nessuno lo sapeva in anticipo.
   pron.it: … te*vo‣*rë
+  en: No. And nobody knew it beforehand.
+  pron.en: … tay*voh‣*rë
 - Het stond vanochtend op de radio. Had ik dat maar geweten!
   it: Stamattina lo dicevano alla radio (stava stamattina sulla radio). Se l'avessi saputo (avessi io ciò soltanto saputo)!
   pron.it: … stont … *ra‣*dio … χë*we‣*të
+  en: It was on the radio this morning. If only I had known that!
+  pron.en: … stOnt … *ra‣*deeoh … χë*way‣*të
 - Wat had je dan gedaan?
   it: E che cosa avresti fatto?
+  en: What would you have done then?
 - Als ik had geweten dat de trein niet reed, had ik de auto genomen.
   it: Se avessi saputo che il treno non circolava, avrei preso la macchina (se avevo saputo che il treno non guidava, avevo io la macchina preso).
   pron.it: … χë*no‣*më
+  en: If I had known the train didn't run, I would have taken the car.
+  pron.en: … χë*noh‣*më
 - Als je de auto had genomen, hadden we in de file gestaan, zeker op de snelweg.
   it: Se avessi preso la macchina, saremmo stati in coda, di sicuro in autostrada.
   pron.it: … *fi*lë χë*sta‣n* … *snèl*wèχ
+  en: If you had taken the car, we would have been stuck in a traffic jam, certainly on the motorway.
+  pron.en: … *fee*lë χë*sta‣n* … *snehl*wehχ
 - Als we in de file hadden gestaan, hadden we dat aardige stel niet ontmoet.
   it: Se fossimo stati in coda, non avremmo conosciuto quella coppia simpatica.
   pron.it: … *a‣r*dëχë stèl … ont*mut*
+  en: If we had been stuck in a traffic jam, we would not have met that nice couple.
+  pron.en: … *a‣r*dëχë stehl … Ont*moot*
 - Welk aardig stel?
   it: Quale coppia simpatica?
   pron.it: wèlk *a‣r*dëχ …
+  en: Which nice couple?
+  pron.en: wehlk *a‣r*dëχ …
 - Het stel dat onze tassen heeft meegenomen.
   it: La coppia che ci ha portato via le borse (la coppia che le nostre borse ha preso con sé).
   pron.it: … *on*zë *ta*ssë … *me‣*χënomë
+  en: The couple who took our bags with them.
+  pron.en: … *On*zë *ta*ssë … *may‣*χënohmë
 - Wat? Hebben ze onze tassen meegenomen?
   it: Cosa? Ci hanno portato via le borse?
+  en: What? Did they take our bags with them?
 - Ja. Maar wij hebben hun tassen ook, we hebben ze per ongeluk gepakt.
   it: Sì. Ma anche noi abbiamo le loro, le abbiamo prese per sbaglio.
   pron.it: … *on*χëlœk χë*pakt*
+  en: Yes. But we also have their bags, we picked them up by mistake.
+  pron.en: … *On*χëlœk χë*pakt*
 - Hoe kan dat nou?
   it: Come è possibile (come può quello ora)?
+  en: How can that be?
 - Het zijn dezelfde tassen. Ze lijken precies op elkaar, met dezelfde rits en dezelfde kleur.
   it: Sono borse identiche. Si assomigliano del tutto, stessa cerniera e stesso colore.
   pron.it: … dë*zèlv*dë … *lèi*kë … rIts …
+  en: They're the same bags. They look exactly like each other, with the same zip and the same colour.
+  pron.en: … dë*zehlv*dë … *lehï*kë … rits …
 - Wat een vreemd toeval, zoiets is nog nooit gebeurd.
   it: Che strana coincidenza, una cosa così non è mai successa.
   pron.it: … *tu*val …
+  en: What a strange coincidence, something like that has never happened.
+  pron.en: … *too*val …
 - Ja, straks moeten we ze bellen.
   it: Sì, più tardi dobbiamo chiamarli.
   pron.it: … *bè*lë
+  en: Yes, we have to ring them later.
+  pron.en: … *beh*lë
 - Dan hebben we toch een aardig stel ontmoet.
   it: Allora abbiamo conosciuto una coppia simpatica, dopo tutto.
+  en: Then we met a nice couple after all.
 
 notes.it:
 1. De trein reed niet. Nee. En niemand wist het: reed è l'imperfetto di rijden (lezione 51) e wist quello di weten, "sapere", che ha il participio geweten: niemand wist het, "nessuno lo sapeva".
@@ -68,32 +98,60 @@ notes.it:
 9. Welk aardig stel?: con welk, l'aggettivo non prende la -e davanti a una parola het come stel; dopo dat invece la prende: dat aardige stel.
 10. Het zijn dezelfde tassen. Ze lijken precies op elkaar: dezelfde, "gli stessi, le stesse", con una parola het hetzelfde; lijken op, "assomigliare a", e elkaar, "l'un l'altro": ze lijken op elkaar, "si assomigliano".
 
+notes.en:
+1. Wat een dag. De trein reed niet. Nee. En niemand wist het: reed is the simple past of rijden, "to drive", said of a train "to run", and wist is the past of weten, "to know", whose participle is geweten, a pattern close to English know, knew, known.
+2. Het stond vanochtend op de radio: stond is the simple past of staan, "to stand"; here staan means "to be said or written", so English says "it was on the radio".
+3. Had ik dat maar geweten!: maar gives the regret, "if only", and had stands before ik, as in a question.
+4. Als ik had geweten dat de trein niet reed, had ik de auto genomen: after als the unreal past has had and the participle at the end, geweten; in the main clause had ik ... genomen has the participle last too, and English uses "would have" for it: "I would have taken the car".
+5. Als je de auto had genomen, hadden we in de file gestaan: staan takes hebben in the past, so the main clause has hadden we gestaan, "we would have been stuck", with gestaan at the end.
+6. de file: a traffic jam, a de-word; in de file staan is "to be stuck in a traffic jam", where staan keeps the sense of standing still. The snelweg is the motorway (American: the highway).
+7. aardig: "nice", said of a person, as in dat aardige stel, "that nice couple".
+8. ontmoeten, "to meet", takes hebben: hadden ... ontmoet, "would not have met", has its participle at the end.
+9. Welk aardig stel?: after welk a het-word takes no -e on the adjective, but after dat it does: dat aardige stel. English "nice" never changes.
+10. Het zijn dezelfde tassen. Ze lijken precies op elkaar: dezelfde, "the same", is used for a plural and for a de-word; a het-word takes hetzelfde. Lijken op is "to look like", and elkaar is "each other", so ze lijken op elkaar is "they look like each other".
+
 ex1:
 - Dat wist ik niet.
   it: Non lo sapevo.
+  en: I didn't know that.
 - Had ik de auto maar genomen!
   it: Avessi preso la macchina!
+  en: If only I had taken the car!
 - Ik heb de auto genomen.
   it: Ho preso la macchina.
+  en: I took the car.
 - Het stond op het lijstje.
   it: Era sulla lista.
+  en: It was on the list.
 - Hoe weet je dat nou?
   it: Ma come lo sai?
+  en: How do you know that?
 
 ex2:
 - Als ik dat had [geweten], had ik de trein genomen.
   it: Se l'avessi saputo, avrei preso il treno.
+  en: If I had known that, I would have taken the train.
 - Als wij de trein hadden genomen, [hadden] we niet in de file gestaan.
   it: Se avessimo preso il treno, non saremmo stati in coda.
+  en: If we had taken the train, we wouldn't have been stuck in a traffic jam.
 - Wat een [aardig] stel!
   it: Che coppia simpatica!
+  en: What a nice couple!
 - Het stel dat onze fiets heeft [meegenomen].
   it: La coppia che ha portato via la nostra bici.
+  en: The couple who took our bike with them.
 - Ik heb het stel [ontmoet].
   it: Ho conosciuto la coppia.
+  en: I met the couple.
 
 culture.it:
 Alle ore di punta le strade olandesi si riempiono di code, le file, e la radio dà notizie sul traffico durante la giornata.
 
+culture.en:
+In the rush hour Dutch roads fill with traffic jams, in Dutch files, and the radio gives traffic news through the day.
+
 aside.it:
 Con questa lezione sei quasi a tre quarti del corso: ti restano ventisei lezioni, e ogni giorno l'onda attiva ti riporta una lezione già fatta.
+
+aside.en:
+With this lesson you are almost three quarters of the way through the course: twenty-six lessons are left, and every day the wave brings you back a lesson you have already done.
