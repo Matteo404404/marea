@@ -3,3 +3,4 @@
 - work/tools/figure_nl.py stops with "unknown sound 'ː'" on «Het is een verslag voor het hele team.» (Foundation 66, a line with no pron.it) and on Perfectionnement B2 lessons, which it figures because their level is B2. Pre-existing; the it output was kept identical, so not fixed. Open.
 - nl Foundation 1: two it brackets repeat the line instead of a literal sense («(una tazzina caffè, per favore)», «(una tazza di caffè con latte, per lei)»). Italian side; open.
 - nl Mastery 2, ex1 2: it: «Lisa disse che ci stava» where the Dutch has «Ze zei»; Italian side; open.
+- Foundation 007 notes.it: section headers list the wrong lessons (2 omits 3 and 6, 3 omits 5, 4 omits 7, 5 lists 2 and 6 but uses 1, 5, 7); section 6 says every -el noun takes -s (engel → engelen, stoel → stoelen are not). Fix before the Foundation merge.

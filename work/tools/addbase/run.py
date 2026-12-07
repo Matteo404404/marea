@@ -74,7 +74,8 @@ def gate(a, b):
         if out != f"{f}: ok, 1 lessons":
             bad.append(f"{f}: {out[:600]}")
     for rx in ("[¿¡]", CFG.get("leak")):  # Spanish punctuation, the config's words of the other base
-        leak = rx and sh(f"grep -nE {json.dumps('^ *(en|[a-z.]+[.]en): .*(' + rx + ')')} {fs}").stdout.strip()
+        leak = rx and subprocess.run(["grep", "-nE", f"^ *(en|[a-z.]+[.]en): .*({rx})", *files(a, b)], cwd=REPO,
+                                     capture_output=True, text=True).stdout.strip()
         if leak:
             bad.append("another language left in English lines:\n" + leak[:600])
     return "\n".join(bad)
