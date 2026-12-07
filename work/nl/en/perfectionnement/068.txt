@@ -6,48 +6,68 @@ bases: it en
 numeral: Achtenzestigste les
 title: Het mondeling
 title.it: L'esame orale
+title.en: The oral exam
 
 voices: f m f m f m f m f m f m f m f m f m f
 
 dialogue:
 - Goedemiddag, meneer. Gaat u zitten. Mijn eerste vraag is kort: hoe laat is het?
   it: Buongiorno, signore. Si accomodi. La mia prima domanda è breve: che ore sono?
+  en: Good afternoon, sir. Please sit down. My first question is short: what time is it?
 - Dat is een goede vraag, en het antwoord hangt af van een paar dingen. Ten eerste heb ik geen horloge bij me. Ik wil niet gokken, want een gok is geen antwoord.
   it: È una buona domanda, e la risposta dipende da alcune cose. Prima di tutto non ho l'orologio con me. Non voglio tirare a indovinare, perché un'ipotesi non è una risposta.
+  en: That's a good question, and the answer depends on a few things. First of all, I don't have a watch on me. I don't want to guess, because a guess is not an answer.
 - Ga door.
   it: Vada avanti.
+  en: Go on.
 - Stel dat er in dit lokaal een klok hangt, dan kan ik de tijd aflezen. Gesteld dat die klok goed loopt, dan heb ik het juiste antwoord. Dan hoeft u mijn woord niet te geloven.
   it: Supponiamo che in quest'aula ci sia un orologio: allora posso leggere l'ora. Ammesso che l'orologio vada bene, ho la risposta giusta. Così lei non deve credere alla mia parola.
+  en: Suppose there is a clock hanging in this room, then I can read the time. Supposing that clock keeps good time, then I have the right answer. Then you don't have to take my word for it.
 - Er hangt een klok, meneer. Die staat achter u.
   it: C'è un orologio, signore. È alle sue spalle.
+  en: There's a clock hanging up, sir. It's behind you.
 - Aangenomen dat hij achter mij hangt, moet ik me omdraaien. In het geval dat ik me omdraai, verlies ik u uit het oog. Ik keer niemand graag de rug toe.
   it: Ammesso che sia dietro di me, devo girarmi. Nel caso in cui mi giri, perdo di vista lei. Non mi piace voltare le spalle a nessuno.
+  en: Assuming it's hanging behind me, I have to turn round. In the event that I turn round, I lose sight of you. I don't like turning my back on anyone.
 - Draait u zich dan maar om, en zeg het.
   it: Allora si giri pure, e lo dica.
+  en: Then just turn round, and say it.
 - Ik draai me om. Ervan uitgaande dat de klok niet stilstaat, zie ik kwart over elf. Ik zie de wijzers duidelijk, ook van hieruit.
   it: Mi giro. Partendo dal presupposto che l'orologio non sia fermo, vedo le undici e un quarto. Vedo bene le lancette, anche da qui.
+  en: I'm turning round. Going on the assumption that the clock isn't stopped, I see a quarter past eleven. I see the hands clearly, even from here.
 - En verder?
   it: E poi?
+  en: And what else?
 - Ten tweede is het licht buiten, dus het is overdag, en dat helpt niet veel. Het is een zwakke aanwijzing, want het licht verandert in een uur nauwelijks.
   it: In secondo luogo fuori c'è luce, quindi è giorno, ma questo non aiuta molto. È un indizio debole, perché in un'ora la luce cambia appena.
+  en: Secondly, it's light outside, so it's daytime, and that doesn't help much. It's a weak clue, because the light hardly changes in an hour.
 - Ja, dat zie ik.
   it: Sì, questo lo vedo.
+  en: Yes, I see that.
 - Ik ben er nog niet helemaal uit, want volgens mij speelt er meer mee.
   it: Non ho ancora le idee del tutto chiare, perché secondo me c'è dell'altro.
+  en: I haven't quite made up my mind yet, because I think there's more to it.
 - Dan hoor ik de rest graag.
   it: Allora sentirò volentieri il resto.
+  en: Then I'd like to hear the rest.
 - Daarnaast ben ik er niet zeker van dat de klok de juiste tijd aangeeft, tenzij iemand hem onlangs heeft nagekeken. Al met al weet ik het dus niet zeker.
   it: Inoltre non sono sicuro che l'orologio segni l'ora giusta, a meno che qualcuno non l'abbia controllato di recente. Tutto sommato, quindi, non ne sono certo.
+  en: In addition, I'm not sure that the clock shows the right time, unless someone has checked it recently. All in all, then, I don't know for certain.
 - Ik luister.
   it: Ascolto.
+  en: I'm listening.
 - Kortom: het is kwart over elf, tenzij de klok stilstaat, en dan weet ik het niet. Dan zou ik eerst controleren of hij nog loopt, zodat ik niet op een stilstaande klok vertrouw.
   it: Insomma: sono le undici e un quarto, a meno che l'orologio non sia fermo, e in quel caso non lo so. In quel caso controllerei prima se va ancora, così non mi fido di un orologio fermo.
+  en: In short: it's a quarter past eleven, unless the clock has stopped, and then I don't know. Then I'd first check whether it's still running, so that I don't rely on a stopped clock.
 - Dat was een lang antwoord op een korte vraag.
   it: Era una risposta lunga a una domanda breve.
+  en: That was a long answer to a short question.
 - Dat klopt, maar ik heb geprobeerd niets weg te laten, want een goed antwoord heeft alle redenen nodig.
   it: È vero, ma ho cercato di non tralasciare nulla, perché una buona risposta ha bisogno di tutte le ragioni.
+  en: That's right, but I tried not to leave anything out, because a good answer needs all the reasons.
 - Prima. Maar ik vroeg alleen hoe laat het is.
   it: Bene, bravo. Ma le ho chiesto soltanto che ore sono.
+  en: Fine. But I only asked what time it is.
 
 notes.it:
 1. Ten eerste (frase 2): è il modo di elencare, "in primo luogo"; lo stesso vale per ten tweede (frase 10) (lezione 26, nota 2).
@@ -65,26 +85,52 @@ notes.it:
 13. Prima (frase 19): detto con ironia, prima vuol dire "bene, bravo" e segnala che la risposta non basta; è la battuta finale.
 14. Alleen (frase 19): vuol dire "soltanto"; ik vroeg alleen hoe laat het is, "le ho chiesto soltanto che ore sono".
 
+notes.en:
+1. Ten eerste (sentence 2): "first of all", the way of listing points, as in lesson 26 (note 2). Ten tweede (sentence 10) works the same way: "secondly".
+2. Ga door and Ik luister (sentences 3 and 15): the examiner's words inviting the candidate to continue, "go on" and "I'm listening". The scene is a mondeling, the oral exam of the title, from mond, "mouth".
+3. Stel dat (sentence 4): "suppose that", as in lesson 22 (note 6). The verb of the clause goes to the end, and the main clause starts again with dan. Example: Stel dat het regent, dan blijven we thuis, "suppose it rains, then we'll stay at home".
+4. Gesteld dat (sentence 4): the same as stel dat, but more formal.
+5. Aangenomen dat (sentence 6): "assuming that", presenting a hypothesis as the starting point. The verb goes to the end: Aangenomen dat hij achter mij hangt.
+6. In het geval dat (sentence 6): "in the event that". Example: In het geval dat het regent, blijven we binnen, "in the event that it rains, we'll stay indoors".
+7. Uit het oog verliezen (sentence 6): "to lose sight of". Example: Ik verlies mijn sleutels nooit uit het oog, "I never lose sight of my keys".
+8. Ervan uitgaande dat (sentence 8): "going on the assumption that". After this clause the main clause starts with the verb: ..., zie ik kwart over elf. English keeps the subject before the verb: "..., I see a quarter past eleven".
+9. Kwart over elf (sentences 8 and 16): kwart over elf is "a quarter past eleven", 11.15; kwart voor elf would be "a quarter to eleven", 10.45.
+10. Tenzij (sentences 14 and 16): "unless", as in lesson 22 (note 10). The verb goes to the end: tenzij iemand hem onlangs heeft nagekeken, "unless someone has checked it recently".
+11. Er niet zeker van zijn dat (sentence 14): "not to be sure that". Er points forward to van, and the dat-clause comes after it. English drops both er and van: "I'm not sure that the clock shows the right time".
+12. Al met al (sentence 14): "all in all", a judgement that closes a line of reasoning, as in lesson 46. Example: Al met al was het een goede avond, "all in all it was a good evening".
+13. Prima (sentence 19): said with irony, prima means "fine", and signals that the answer is not enough. It is the closing joke.
+14. Alleen (sentence 19): "only". Example from the dialogue: Ik vroeg alleen hoe laat het is, "I only asked what time it is".
+
 ex1:
 - Stel dat het morgen regent, dan blijven we thuis.
   it: Supponiamo che domani piova: allora restiamo a casa.
+  en: Suppose it rains tomorrow, then we'll stay at home.
 - Ervan uitgaande dat de bus op tijd is, zijn we om negen uur in de stad.
   it: Partendo dal presupposto che l'autobus sia puntuale, saremo in città alle nove.
+  en: Going on the assumption that the bus is on time, we'll be in town at nine.
 - Tenzij je haast hebt, lopen we even langs de markt.
   it: A meno che tu non abbia fretta, passiamo un attimo dal mercato.
+  en: Unless you're in a hurry, we'll pop past the market for a moment.
 - Ten eerste hebben we geen tijd, en ten tweede hebben we geen geld.
   it: In primo luogo non abbiamo tempo, e in secondo luogo non abbiamo soldi.
+  en: First of all we have no time, and secondly we have no money.
 - Kortom: we gaan niet mee.
   it: Insomma: non veniamo.
+  en: In short: we're not coming.
 
 ex2:
 - Stel dat je [morgen] vrij bent, dan gaan we zwemmen.
   it: Supponiamo che tu sia libero domani: allora andiamo a nuotare.
+  en: Suppose you're free tomorrow, then we'll go swimming.
 - In het [geval] dat je ziek bent, bel je me.
   it: Nel caso in cui tu stia male, mi chiami.
+  en: In the event that you're ill, you'll call me.
 - Ik ben er niet zeker [van] dat de bus komt.
   it: Non sono sicuro che arrivi l'autobus.
+  en: I'm not sure that the bus is coming.
 - [Tenzij] je haast hebt, blijven we even.
   it: A meno che tu non abbia fretta, restiamo un momento.
+  en: Unless you're in a hurry, we'll stay a moment.
 - Ik verlies de sleutel niet uit het [oog].
   it: Non perdo di vista le chiavi.
+  en: I don't lose sight of the key.

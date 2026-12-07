@@ -6,55 +6,79 @@ bases: it en
 numeral: Negenenzestigste les
 title: Beste lezer
 title.it: Caro lettore
+title.en: Dear reader
 
 voices: m m m m m m m m m m m m m m m m m m m m m m m
 dialogue:
 - Beste lezer,
   it: Caro lettore,
+  en: Dear reader,
 - Als je dit leest, ben je bij de laatste lessen van deze cursus.
   it: Se stai leggendo questo, sei arrivato alle ultime lezioni di questo corso.
+  en: If you are reading this, you've reached the last lessons of this course.
 - Ik heb deze brief meerdere keren herschreven, omdat ik wilde dat hij rustig klonk.
   it: Ho riscritto questa lettera più volte, perché volevo che suonasse tranquilla.
+  en: I rewrote this letter several times, because I wanted it to sound calm.
 - Na deze brief komt er nog één les, en dat is een herhaling.
   it: Dopo questa lettera resta ancora una lezione, ed è un ripasso.
+  en: After this letter there is one more lesson, and it's a revision.
 - Ik hoop dat je na die herhaling niet stopt, want de taal wordt pas echt van jou als je verder leest.
   it: Spero che dopo quel ripasso tu non ti fermi, perché la lingua diventa davvero tua solo quando continui a leggere.
+  en: I hope that after that revision you won't stop, because the language only really becomes yours when you keep reading.
 - Dat zou ik jammer vinden, want je hebt er al veel tijd in gestopt.
   it: Mi dispiacerebbe molto, perché ci hai già messo tanto tempo.
+  en: I'd be sorry about that, because you've already put a lot of time into it.
 - Ga nu naar echte teksten: een krant, zoals de NRC of de Volkskrant.
   it: Passa ora a testi veri: un giornale, come il NRC o la Volkskrant.
+  en: Now move on to real texts: a newspaper, such as the NRC or the Volkskrant.
 - Lees één artikel per dag, niet de hele krant; dat houdt de taal levend.
   it: Leggi un articolo al giorno, non tutto il giornale: così la lingua resta viva.
+  en: Read one article a day, not the whole paper; that keeps the language alive.
 - Luister ook naar de radio, bijvoorbeeld naar het NOS-journaal of naar een podcast.
   it: Ascolta anche la radio, per esempio il notiziario della NOS o un podcast.
+  en: Listen to the radio too, for example to the NOS news or to a podcast.
 - Kijk series, ook uit Vlaanderen, met Nederlandse ondertiteling, als die er is.
   it: Guarda serie tv, anche quelle fiamminghe, con i sottotitoli in olandese, se ci sono.
+  en: Watch series too, including ones from Flanders, with Dutch subtitles if there are any.
 - Ik raad je aan om een goed woordenboek te gebruiken, en zoek een woord pas op als je de hele zin hebt gelezen.
   it: Ti consiglio di usare un buon dizionario, e cerca una parola solo quando hai letto tutta la frase.
+  en: I advise you to use a good dictionary, and look a word up only when you have read the whole sentence.
 - Lees af en toe een paar zinnen hardop, want anders blijft de uitspraak niet in je hoofd.
   it: Leggi ogni tanto qualche frase ad alta voce, perché altrimenti la pronuncia non resta in testa.
+  en: Read a few sentences aloud now and then, because otherwise the pronunciation doesn't stay in your head.
 - Het is een geweldige oefening, en niemand hoort je als je het doet.
   it: È un esercizio fantastico, e nessuno ti sente mentre lo fai.
+  en: It's a wonderful exercise, and nobody hears you when you do it.
 - De actieve golf van deze cursus gaat door, één les per dag, tot ook les zeventig is teruggehaald.
   it: L'onda attiva di questo corso continua, una lezione al giorno, finché anche la lezione settanta non sarà tornata.
+  en: The active wave of this course carries on, one lesson a day, until lesson seventy too has been recalled.
 - Wil je daarna verder, dan volgt het volgende deel: langere teksten, en aan het eind van elke les een opdracht waarin je zelf schrijft.
   it: Se vuoi andare avanti, viene il corso successivo: testi più lunghi e, alla fine di ogni lezione, un compito in cui scrivi.
+  en: If you want to go on afterwards, the next part follows: longer texts, and at the end of each lesson an assignment in which you do the writing yourself.
 - Niets hoeft perfect te zijn; het is genoeg om door te gaan, ook op de dagen dat het zwaar is.
   it: Niente deve essere perfetto: basta andare avanti, anche nei giorni in cui è dura.
+  en: Nothing has to be perfect; it is enough to keep going, even on the days when it is hard.
 - Soms is een zin moeilijk, en dan lees je hem gewoon nog eens.
   it: A volte una frase è difficile, e allora la rileggi e basta.
+  en: Sometimes a sentence is difficult, and then you simply read it once more.
 - Als je een krantenkop begrijpt en een grap je laat lachen voordat je hem hebt vertaald, dan heeft deze cursus zijn werk gedaan.
   it: Se capisci un titolo di giornale e una battuta ti fa ridere prima che tu l'abbia tradotta, il corso ha fatto il suo lavoro.
+  en: If you understand a newspaper headline, and a joke makes you laugh before you've translated it, then this course has done its job.
 - Dat moment komt misschien sneller dan je denkt.
   it: Quel momento forse arriva prima di quanto pensi.
+  en: That moment may come sooner than you think.
 - Ik wens je veel plezier met de krant, de series en de radio.
   it: Ti auguro buon divertimento con il giornale, le serie e la radio.
+  en: I wish you lots of fun with the newspaper, the series and the radio.
 - Het ga je goed, ook als de grammatica tegenvalt.
   it: Stammi bene, anche quando la grammatica ti delude.
+  en: Take care, even when the grammar disappoints you.
 - Tot ziens, in de volgende les of op de fiets.
   it: Arrivederci, alla prossima lezione o in bicicletta.
+  en: See you in the next lesson, or on the bike.
 - Met hartelijke groet, de schrijver van deze cursus.
   it: Un caro saluto, l'autore di questo corso.
+  en: Warm regards, the author of this course.
 
 notes.it:
 1. Beste lezer (frase 1): beste è l'aggettivo che apre una lettera, "caro", come in Beste vriend, "caro amico"; lezer vuol dire "lettore".
@@ -70,26 +94,50 @@ notes.it:
 11. Op de fiets (frase 22): in olandese si dice op de fiets, "in bicicletta", non in de fiets; la lettera finisce con l'immagine più olandese che c'è.
 12. Met hartelijke groet (frase 23): è la chiusura cordiale di una lettera, "un caro saluto"; per una lettera formale si usa Met vriendelijke groet, "cordiali saluti".
 
+notes.en:
+1. Beste lezer (sentence 1): beste is the adjective that opens a letter, "dear", as in Beste vriend, "dear friend". Lezer is "reader".
+2. Ik hoop dat (sentence 5): hopen dat means "to hope that". The clause puts the verb at the end: Ik hoop dat het mooi weer wordt, "I hope the weather will be nice".
+3. De NRC en de Volkskrant (sentence 7): the NRC and the Volkskrant are national daily newspapers of the Netherlands; both names stay in Dutch.
+4. Het NOS-journaal (sentence 9): the news of the NOS, the Dutch public broadcaster. Journaal is the everyday word for the news on television or radio, as in het journaal, "the news".
+5. Ik raad je aan om (sentence 11): aanraden means "to advise" or "to recommend". It is followed by om and te with the infinitive: Ik raad je aan om vroeg te komen, "I advise you to come early".
+6. Pas als (sentence 11): pas with als means "only when", as in lesson 67 (note 6). Example: Pas als je klaar bent, mag je weg, "you may go only when you've finished".
+7. Ik wens je (sentence 20): wensen means "to wish". Example: Ik wens je een fijne dag, "I wish you a nice day".
+8. Tegenvallen (sentence 21): "to disappoint", or "to turn out worse than expected". Example: Het weer viel tegen, "the weather was disappointing".
+9. Het ga je goed (sentence 21): a farewell, "take care", as in lesson 31 (note 8). Word for word it is "may it go well for you".
+10. Tot ziens (sentence 22): "see you", from zien, "to see". It promises a meeting again.
+11. Op de fiets (sentence 22): "on the bike", with op as in English.
+12. Met hartelijke groet (sentence 23): "warm regards", the warm closing of a letter. A formal letter closes with Met vriendelijke groet, "kind regards" (Foundation, lesson 89).
+
 ex1:
 - Ik kijk elke avond naar het journaal, om het Nederlands te horen.
   it: Ogni sera guardo il telegiornale, per sentire l'olandese.
+  en: Every evening I watch the news, to hear Dutch.
 - Wie zijn huiswerk niet maakt, leert weinig.
   it: Chi non fa i compiti impara poco.
+  en: Whoever doesn't do their homework learns little.
 - Ik hoop dat we elkaar ooit weer zien.
   it: Spero che ci rivedremo un giorno.
+  en: I hope we see each other again one day.
 - Ze raadt me aan om het boek twee keer te lezen.
   it: Mi consiglia di leggere il libro due volte.
+  en: She advises me to read the book twice.
 - Het valt tegen, maar het weer is ook niet slecht.
   it: È una delusione, ma anche il tempo non è male.
+  en: It's disappointing, but the weather isn't bad either.
 
 ex2:
 - Ik wens je [veel] plezier.
   it: Ti auguro molto divertimento.
+  en: I wish you lots of fun.
 - Ik raad je aan om vroeg [te] komen.
   it: Ti consiglio di arrivare presto.
+  en: I advise you to come early.
 - [Pas] als je klaar bent, mag je weg.
   it: Solo quando hai finito puoi andare.
+  en: Only when you've finished may you go.
 - Ik [hoop] dat het goed met je gaat.
   it: Spero che tu stia bene.
+  en: I hope you're doing well.
 - Tot [ziens].
   it: Arrivederci.
+  en: See you.

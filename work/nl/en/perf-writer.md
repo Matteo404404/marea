@@ -182,3 +182,10 @@ course, not two, as a Perfectionnement follows its Foundation book.
 - Two Dutch idioms never share one English phrase: een slag in het water is "a washout", in het water vallen is "fall through" (never "washed out"); keep the same English in the lines, notes, exercises and the revision table.
 - A Dutch present with future sense is English future ("Otherwise we'll saw it in two"); "try with an iron bar whether" becomes "try an iron bar to see if"; "tired of" and "tired from" are not the same (moe van zijn werk is "tired from his work").
 - Revision paragraphs claim only what is true of every row: no "its verbs have no t or d", no "afloat or at the bottom", no repeated intro ("most are figurative" twice); a table's sense column repeats the English of the lessons.
+
+## Rules added after week 10
+
+- A revision table's English column repeats the lesson's English word for word (Unlike in Amsterdam, there are few old houses), and each table gets one true sentence under it; never "English says only for all four rows" when pas is "not until".
+- A "Where" reference is the lesson that holds the note (op zwart zaad zitten is lesson 1, note 7, not 7), and a "(lesson N, note M)" in a note reads "as in lesson 22 (note 6)"; check each with grep on the working folder.
+- Translate a quote's closing marks once (trump card."), and use one English verb per Dutch verb across lines and exercises (bellen is "phone" in every line; hartelijke groet "warm regards" against vriendelijke groet "kind regards").
+- A passive in ex2 reads as a passive ("It gets closed at ten o'clock", not "is closed"); never a note claim that English "has no word" or "says by bike" for op de fiets without checking: it is "on the bike".
