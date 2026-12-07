@@ -5,8 +5,10 @@ bases: it en
 == 85 B2
 numeral: Vijfentachtigste les
 numeral.pron.it: vèifën*taχ*tëχstë lès
+numeral.pron.en: vehïfën*taχ*tëχstë lehss
 title: Ik erger me eraan
 title.it: Mi dà fastidio
+title.en: I'm annoyed by it
 
 voices: m f m f m f m f m f m f m f m
 
@@ -14,43 +16,68 @@ dialogue:
 - Goedenavond. Ik erger me aan het lawaai, dat al weken duurt.
   it: Buonasera. Mi dà fastidio il rumore, che va avanti da settimane (mi irrito al rumore).
   pron.it: χudë*na‣*vont … *èr*χër … la*wa‣i* …
+  en: Good evening. I'm annoyed by the noise, which has been going on for weeks.
+  pron.en: χoodë*na‣*vOnt … *ehr*χër … la*wa‣ï* …
 - Aan welk lawaai precies? Ik hoor niks bijzonders.
   it: Quale rumore, di preciso? Non sento niente di strano.
   pron.it: … nIks bi*zon*dërs
+  en: Which noise, exactly? I don't hear anything unusual.
+  pron.en: … niks bee*zOn*dërs
 - Aan uw drumstel. Ik ben het zat, helemaal zat.
   it: Alla sua batteria. Ne ho proprio abbastanza (ne sono sazio).
   pron.it: … *drœm*stèl …
+  en: Your drum kit. I'm fed up with it, completely fed up.
+  pron.en: … *drœm*stehl …
 - Daar heb ik nooit aan gedacht. Ik speel alleen op zaterdag, want ik werk door de week.
   it: Non ci avevo mai pensato (a ciò non ho mai pensato). Suono solo il sabato, perché lavoro durante la settimana.
   pron.it: … χë*daχt* … spe‣l …
+  en: I never thought about that. I only play on Saturdays, because I work during the week.
+  pron.en: … χë*daχt* … spay‣l …
 - Het is elke avond, tot laat. Ik reken op uw begrip, dat is toch niet te veel gevraagd.
   it: Ogni sera, fino a tardi. Conto sulla sua comprensione, non è chiedere troppo, no?
   pron.it: … *re‣*kë … bë*χrIp* … χë*vra‣χt*
+  en: It's every evening, until late. I'm counting on your understanding. Surely that's not too much to ask?
+  pron.en: … *ray‣*kë … bë*χrip* … χë*vra‣χt*
 - Dat begrijp ik. Ik zal ervoor zorgen dat het minder wordt, misschien al vanavond.
   it: Lo capisco. Farò in modo che diminuisca, forse già stasera (avrò cura che diventi meno).
+  en: I understand. I'll make sure there's less of it, maybe as early as this evening.
 - Hoe wilt u dat doen? Gaat u dan niet meer spelen?
   it: E come pensa di farlo? Smetterà di suonare?
   pron.it: … *spe‣*lë
+  en: How do you want to do that? Then you're not going to play any more?
+  pron.en: … *spay‣*lë
 - Ik speel met borstels, niet met stokken, dat is veel zachter.
   it: Suono con le spazzole, non con le bacchette: sono molto più morbide.
   pron.it: … *bor*stëls … *sto*kë … *zaχ*tër
+  en: I play with brushes, not with sticks, that's much softer.
+  pron.en: … *bOr*stëls … *stO*kë … *zaχ*tër
 - Dank u wel. Dan is het goed.
   it: Grazie. Allora va bene.
+  en: Thank you very much. Then it's fine.
 - Graag gedaan. Tot ziens, en u mag het me vertellen als het beter gaat.
   it: Di niente (volentieri fatto). Arrivederci, e può dirmelo se va meglio (fino a rivederci).
   pron.it: … sins …
+  en: You're welcome (gladly done). Goodbye, and you may tell me if it gets better.
+  pron.en: … seens …
 - Tot ziens.
   it: Arrivederci.
+  en: Goodbye.
 - Goedenavond. Nu komt het lawaai uit uw huis!
   it: Buonasera. Adesso il rumore viene da casa sua!
+  en: Good evening. Now the noise comes from your house!
 - Dat klopt. Ik heb ook een drumstel gekocht.
   it: È vero. Anch'io ho comprato una batteria.
+  en: That's right. I bought a drum kit too.
 - U zei dat u er genoeg van had!
   it: Ma lei ha detto che ne aveva abbastanza (ne aveva abbastanza di ciò)!
   pron.it: … χë*nuχ* …
+  en: You said you had enough of it!
+  pron.en: … χë*nooχ* …
 - Van luisteren, ja. Niet van spelen.
   it: Di ascoltarlo, sì. Non di suonarlo.
   pron.it: … *lœi*stërë … *spe‣*lë
+  en: Of listening, yes. Not of playing.
+  pron.en: … *lœï*stërë … *spay‣*lë
 
 notes.it:
 1. Ik erger me aan het lawaai: zich ergeren aan vuol dire "infastidirsi per", e aan è una preposizione fissa, che il verbo vuole sempre.
@@ -61,29 +88,51 @@ notes.it:
 6. Ik zal ervoor zorgen dat het minder wordt: ervoor zorgen dat vuol dire "fare in modo che"; er + voor, come in de dag ervoor (lezione 69).
 7. U zei dat u er genoeg van had: genoeg hebben van vuol dire "averne abbastanza di"; er anticipa van, e nella frase con dat il verbo hebben va alla fine.
 
+notes.en:
+1. Ik erger me aan het lawaai: zich ergeren aan means "to be annoyed by". The preposition is fixed: it is always aan.
+2. Aan welk lawaai precies?: welk, "which", goes with its noun, and aan stays in front of it. English usually moves the preposition to the end: "What noise are you annoyed by?"
+3. Ik ben het zat: het zat zijn is an informal way to say "to be fed up with it", like genoeg hebben van, "to have enough of".
+4. Daar heb ik nooit aan gedacht: as in Daar denk ik nooit aan (lesson 59), daar comes first and aan goes to the end, next to the participle. Dutch splits "about that" here; English keeps it together: "I never thought about that."
+5. Ik reken op uw begrip: rekenen op means "to count on". The noun comes after op: op uw begrip, "on your understanding".
+6. Ik zal ervoor zorgen dat het minder wordt: ervoor zorgen dat means "to make sure that". Er and voor stand together, as in de dag ervoor (lesson 69), "the day before".
+7. U zei dat u er genoeg van had: genoeg hebben van means "to have enough of". Er stands before van, where English puts "of it" at the end ("had enough of it"); after dat, the verb had goes last.
+
 ex1:
 - Ik reken op jou.
   it: Conto su di te.
+  en: I'm counting on you.
 - Wij wachten op de bus.
   it: Aspettiamo l'autobus.
+  en: We're waiting for the bus.
 - Ik heb genoeg van het lawaai.
   it: Ne ho abbastanza del rumore.
+  en: I've had enough of the noise.
 - Het is niet zo erg.
   it: Non è così grave.
+  en: It's not that bad.
 - Ik erger me aan de buren.
   it: I vicini mi danno fastidio.
+  en: I'm annoyed by the neighbours.
 
 ex2:
 - Ik erger me [aan] jouw drumstel.
   it: Mi dà fastidio la tua batteria.
+  en: I'm annoyed by your drum kit.
 - Ik reken [op] jouw begrip.
   it: Conto sulla tua comprensione.
+  en: I'm counting on your understanding.
 - Aan het drumstel heb ik nooit [gedacht].
   it: Alla batteria non ho mai pensato.
+  en: I never thought about the drum kit.
 - Ik zei dat ik er [genoeg] van had.
   it: Ho detto che ne avevo abbastanza.
+  en: I said I had enough of it.
 - Wij zijn het [zat].
   it: Ne abbiamo abbastanza.
+  en: We're fed up with it.
 
 culture.it:
 Nei Paesi Bassi molti vivono in case a schiera o in appartamenti, e il rumore, la geluidsoverlast, è una causa frequente di liti tra vicini. Il primo passo, come nella scena, è suonare il campanello e parlarne di persona. Se non basta, molti comuni offrono la buurtbemiddeling: volontari preparati aiutano i vicini a parlarsi e a trovare un accordo, senza avvocati né polizia.
+
+culture.en:
+Many people in the Netherlands live in terraced houses or in flats, and noise is a frequent cause of quarrels between neighbours: geluidsoverlast, "noise nuisance". The first step, as in the scene, is to ring the bell and talk in person. If that is not enough, many municipalities offer "buurtbemiddeling": trained volunteers help neighbours talk to each other and reach an agreement, without lawyers or the police.

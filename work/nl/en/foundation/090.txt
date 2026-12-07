@@ -5,8 +5,10 @@ bases: it en
 == 90 B2
 numeral: Negentigste les
 numeral.pron.it: *ne‣*χëntëχstë lès
+numeral.pron.en: *nay‣*χëntëχstë lehss
 title: Ik duim voor je
 title.it: Incrocio le dita
+title.en: I'm keeping my fingers crossed
 
 voices: m f m f m f m f m f m f m f m
 
@@ -14,45 +16,72 @@ dialogue:
 - Daar ben je! Ik zag je al van een afstand staan.
   it: Eccoti! Ti ho visto già da lontano, in piedi.
   pron.it: … *af*stant …
+  en: There you are! I already saw you standing from a distance.
+  pron.en: … *af*stant …
 - Ik sta hier al een kwartier te wachten, en mijn handen zijn nat.
   it: Aspetto qui da un quarto d'ora, e ho le mani sudate.
+  en: I've been standing here for a quarter of an hour waiting, and my hands are wet.
 - Succes! Veel geluk vandaag, en blijf rustig ademhalen.
   it: In bocca al lupo! Tanta fortuna oggi, e respira con calma (successo!).
   pron.it: sœk*sès* … adèm*ha‣*lë
+  en: Good luck! Lots of luck today, and keep breathing calmly.
+  pron.en: sœk*sehss* … adehm*ha‣*lë
 - Dank je wel, dat is lief van je.
   it: Grazie, è gentile da parte tua.
+  en: Thank you very much, that's kind of you.
 - Heb je veel geoefend de afgelopen weken?
   it: Hai esercitato molto nelle ultime settimane?
   pron.it: … χë*u*fën … *af*χëlopë …
+  en: Have you practised a lot these last few weeks?
+  pron.en: … χë*oo*fën … *af*χëlohpë …
 - Ja, elke avond een uur, ook met regen en in het donker.
   it: Sì, ogni sera un'ora, anche con la pioggia e al buio.
+  en: Yes, every evening for an hour, even in the rain and in the dark.
 - Dat hoor ik graag. Goed geoefend is half gewonnen.
   it: Mi fa piacere sentirlo. Chi si è esercitato bene ha già mezza vittoria.
+  en: I'm happy to hear that. Well practised is half won.
 - Ik heb de route ook geleerd, straat voor straat en de rotondes.
   it: Ho imparato anche il percorso, strada per strada, comprese le rotonde.
   pron.it: … *ru*të … *ro‣*tondës
+  en: I also learned the route, street by street and the roundabouts.
+  pron.en: … *roo*të … *roh‣*tOndëss
 - Ik duim voor je, heel hard, zodat je het haalt, geloof me.
   it: Incrocio le dita per te, con tutta la forza, così ce la fai, credimi (tengo il pollice per te).
   pron.it: … dœim … ha‣lt …
+  en: I'm keeping my fingers crossed for you, really hard, so that you make it, believe me.
+  pron.en: … dœïm … ha‣lt …
 - Mijn zus heeft gisteren nog even met me geoefend.
   it: Ieri anche mia sorella ha fatto un po' di pratica con me.
+  en: My sister practised with me for a little while yesterday.
 - Dat is lief van haar. Zo'n zus is goud waard.
   it: È gentile da parte sua. Una sorella così vale oro.
   pron.it: … χaut wa‣rt
+  en: That's kind of her. A sister like that is worth her weight in gold.
+  pron.en: … χowt wa‣rt
 - Ik ben wel zenuwachtig. Mijn benen trillen al een beetje.
   it: Però sono nervosa (sono ben nervosa). Mi tremano già un po' le gambe.
   pron.it: … *trI*lë …
+  en: I'm nervous, though. My legs are already trembling a little.
+  pron.en: … *tri*lë …
 - Dat hoeft niet. Het is een makkie. Je hebt het al zo vaak geoefend, dus maak je maar geen zorgen.
   it: Non serve. È una passeggiata. Hai già esercitato tante volte, quindi non preoccuparti.
   pron.it: … *ma*ki …
+  en: There's no need. It's a piece of cake. You've practised it so often already, so just don't worry.
+  pron.en: … *ma*kee …
 - Hoe weet jij dat zo zeker?
   it: E tu come lo sai, con tanta sicurezza?
+  en: How do you know that for sure?
 - Ik ben de examinator.
   it: Sono l'esaminatore.
   pron.it: … èksami*na‣*tor
+  en: I'm the examiner.
+  pron.en: … ehksamee*na‣*tOr
 
 sounds.it:
 1. Uw in zenuwachtig: una ü seguita da una u leggera, che scivola via: *ze‣*nüuaχtëχ.
+
+sounds.en:
+1. The uw of zenuwachtig is ü closed by a light w, the lips rounding at the end, and it slips away: *zay‣*nüwaχtëχ.
 
 notes.it:
 1. Succes!: qui è un augurio prima della prova, come "in bocca al lupo"; la parola è la stessa dell'italiano "successo", ma detta così significa "buona fortuna".
@@ -61,26 +90,43 @@ notes.it:
 4. Het is een makkie: makkie è una parola familiare, "una passeggiata"; dice che la prova è facile.
 6. Ik ben de examinator: l'esaminatore è chi fa l'esame agli altri; la battuta: chi lo incoraggia è proprio chi lo esaminerà.
 
+notes.en:
+1. Succes!: succes means "success", and it is what Dutch speakers say to wish someone "good luck", here before the test.
+2. Ik duim voor je: duimen, from de duim, "the thumb", means "to keep one's fingers crossed". The Dutch gesture is to hold the thumb inside the closed fist, where English crosses the fingers.
+3. Ik ben wel zenuwachtig. Dat hoeft niet.: zenuwachtig, "nervous", comes from de zenuw, "the nerve"; wel here means "though", and dat hoeft niet, "there's no need", is like Je hoeft het niet te gebruiken, hoor (lesson 82).
+4. Het is een makkie: makkie is a familiar word, "a piece of cake"; it says the test is easy.
+5. Ik ben de examinator: de examinator is "the examiner", the person who sets the test. The joke is that the one encouraging you is the one who will examine you.
+
 ex1:
 - Ik ben zenuwachtig voor de trein.
   it: Sono nervoso per il treno.
+  en: I'm nervous about the train.
 - Dank je wel.
   it: Grazie mille.
+  en: Thank you very much.
 - Het werk is een makkie.
   it: Il lavoro è una passeggiata.
+  en: The work is a piece of cake.
 - Ik duim voor mijn moeder.
   it: Incrocio le dita per mia madre.
+  en: I'm keeping my fingers crossed for my mother.
 - Waarom ben je zo moe?
   it: Perché sei così stanco?
+  en: Why are you so tired?
 
 ex2:
 - [Succes] morgen!
   it: In bocca al lupo per domani!
+  en: Good luck tomorrow!
 - Wij [duimen] voor je.
   it: Incrociamo le dita per te.
+  en: We're keeping our fingers crossed for you.
 - Dat is een [makkie] voor mij.
   it: Per me è una passeggiata.
+  en: That's a piece of cake for me.
 - Ik ben niet [zenuwachtig].
   it: Non sono nervoso.
+  en: I'm not nervous.
 - Mijn vader is de [examinator].
   it: Mio padre è l'esaminatore.
+  en: My father is the examiner.

@@ -428,3 +428,11 @@ Notes
 - The English is natural English first, as in lessons 1–2. A Dutch present with a future sense ("Dan koop ik een grotere taart", "Het wordt gezellig") is the English future: "Then I'll buy a bigger cake", "It'll be cosy"; "Then I buy", "it becomes", "we hold the party" are not what an English speaker says. Keep the Dutch present only where English also uses the present (timetables, "I leave tomorrow" with a fixed plan).
 - Where the natural English hides the Dutch construction the lesson teaches, add the literal rendering in brackets once: "Then it'll be a borrel (then it becomes a borrel)". Never make the main line literal to show a grammar point.
 - "One English word per Dutch word" is a preference, never a reason for unidiomatic English (vieren een feest is "have a party", komen er nooit is "never go there").
+
+## Rules added after week 13
+
+- Write idiom, not a calque of the Dutch frame: "Dat kan zo niet" is "That won't do", "Het overleg staat op het punt te beginnen" is "about to start (is on the point of starting)", "goud waard" is "worth her weight in gold", "de meneer" is "the man", "de bedoeling van het overleg" is "the idea behind the meeting".
+- Use words British and American readers both know: "a piece of cake", never "a doddle". "Hereby" for hierbij and "kind regards" for the letter closing, in the dialogue, exercises and tables alike.
+- zoet of water is "fresh" (zoet water is "fresh water"); a Dutch indicative after alsof is the English subjunctive ("as if the dike were a park").
+- An ex2 line never gives the answer in the Dutch word: "say "je" to everyone" for a [je] blank becomes "address everyone informally".
+- A revision table keeps no Italian words ("in fondo", "vicino al participio"); a note never explains a word the lesson does not have (zich vervelen).

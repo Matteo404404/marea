@@ -5,8 +5,10 @@ bases: it en
 == 89 B2
 numeral: Negenentachtigste les
 numeral.pron.it: neχënën*taχ*tëχstë lès
+numeral.pron.en: nayχënën*taχ*tëχstë lehss
 title: Een klachtenbrief
 title.it: Una lettera di reclamo
+title.en: A letter of complaint
 
 voices: m f m f m f m f m f m f m f m f m f
 
@@ -14,53 +16,85 @@ dialogue:
 - Schrijf maar op: ik ben woedend.
   it: Scrivi pure: sono furioso.
   pron.it: sχrèif … *wu*dënt
+  en: Just write it down: I'm furious.
+  pron.en: sχrehïf … *woo*dënt
 - Dat kan zo niet, pap. Dan wordt het: hierbij wil ik mijn ongenoegen uiten.
   it: Così non va, papà. Diventa: con la presente desidero esprimere il mio malcontento (con ciò voglio esprimere il mio malcontento).
   pron.it: … pap … hir*bèi* … onχë*nu*χë *œi*të
+  en: That won't do, Dad. Then it becomes: I hereby wish to express my dissatisfaction.
+  pron.en: … pap … heer*behï* … Onχë*noo*χë *œï*të
 - Ik wil mijn geld terug.
   it: Voglio i miei soldi indietro.
+  en: I want my money back.
 - Dan wordt het: graag ontvang ik een terugbetaling.
   it: Diventa: gradirei ricevere un rimborso (volentieri ricevo un rimborso).
   pron.it: … ont*vang* … të*rœχ*bëtalIng
+  en: Then it becomes: I would like to receive a refund.
+  pron.en: … Ont*vang* … të*rœχ*bëtaling
 - Het ding is kapot, na één dag.
   it: L'apparecchio è rotto, dopo un giorno.
   pron.it: … dIng … ka*pot* na‣ …
+  en: The thing is broken after one day.
+  pron.en: … ding … ka*pOt* na‣ …
 - Dan schrijf ik: het product functioneert niet naar behoren.
   it: Allora scrivo: il prodotto non funziona come dovrebbe (come conviene).
   pron.it: … pro*dœkt* fœnkscio*ne‣rt* … bë*ho‣*rë
+  en: Then I'll write: the product does not function properly.
+  pron.en: … proh*dœkt* fœnkshoh*nay‣rt* … bë*hoh‣*rë
 - Ze hebben me drie keer laten wachten.
   it: Mi hanno fatto aspettare tre volte.
+  en: They made me wait three times.
 - Dat wordt: ik heb drie keer gebeld, zonder resultaat.
   it: Diventa: ho chiamato tre volte, senza risultato.
+  en: That becomes: I rang three times, without result.
 - En de meneer aan de telefoon was echt onbeleefd.
   it: E il signore al telefono è stato davvero maleducato.
   pron.it: … telë*fo‣n* … *om*bëleft
+  en: And the man on the phone was really rude.
+  pron.en: … taylë*foh‣n* … *Om*bëlayft
 - Dat schrijf ik niet. Ik schrijf: de medewerker was niet erg vriendelijk.
   it: Questo non lo scrivo. Scrivo: il collaboratore non è stato molto gentile.
   pron.it: … *me‣*dëwèrkër …
+  en: I'm not writing that. I'm writing: the member of staff was not very friendly.
+  pron.en: … *may‣*dëwehrkër …
 - En ik wil dat ze me vandaag nog terugbellen.
   it: E voglio che mi richiamino oggi stesso.
   pron.it: … të*rœχ*bèlë
+  en: And I want them to ring me back today.
+  pron.en: … të*rœχ*behlë
 - Dan schrijf ik: graag hoor ik vandaag nog van u.
   it: Scrivo: spero di ricevere vostre notizie oggi stesso (volentieri sento oggi ancora di voi).
+  en: Then I'll write: I would like to hear from you today.
 - Zet er ook maar bij dat ik heel boos ben.
   it: Aggiungi pure che sono molto arrabbiato.
   pron.it: … bo‣s …
+  en: Just add that I'm very angry as well.
+  pron.en: … boh‣ss …
 - Dat is niet nodig. Het ongenoegen staat er al in, en ik sluit af met: met vriendelijke groet.
   it: Non serve. Il malcontento c'è già (ci sta già dentro), e chiudo con: distinti saluti (con cordiale saluto).
   pron.it: … slœit af … *frin*dëlëkë χrut
+  en: That isn't necessary. The dissatisfaction is already in it, and I'll close with "kind regards".
+  pron.en: … slœït af … *freen*dëlëkë χroot
 - Oké. Stuur maar.
   it: Va bene. Mandala pure.
   pron.it: o*ke‣* stü‣r …
+  en: Okay. Just send it.
+  pron.en: oh*kay‣* stü‣r …
 - Er is al antwoord. Het begint met: Hoi! Wat vervelend voor je!
   it: C'è già una risposta. Comincia con: Ciao! Che seccatura per te!
   pron.it: … *an*twort … fër*ve‣*lënt …
+  en: There's already an answer. It starts with: Hi! How annoying for you!
+  pron.en: … *an*twohrt … fër*vay‣*lënt …
 - Hoi? Ik ben toch geen vriend van ze?
   it: Ciao? Non sono mica loro amico, io.
   pron.it: … vrint …
+  en: Hi? I'm not a friend of theirs, surely?
+  pron.en: … vreent …
 - Nee, maar ze zeggen je tegen iedereen, pap. Dat doen veel bedrijven nu.
   it: No, ma danno del tu a tutti (dicono «je» a tutti), papà. Lo fanno molte aziende, ormai.
   pron.it: … bë*drèi*vë …
+  en: No, but they say "je" to everyone, Dad. Many companies do that now.
+  pron.en: … bë*drehï*vë …
 
 notes.it:
 1. Schrijf maar op: maar con l'imperativo, come in Zet er ook maar bij, vuol dire "pure", un invito leggero.
@@ -74,32 +108,60 @@ notes.it:
 9. Met vriendelijke groet: la chiusura standard della lettera formale, "distinti saluti", che va bene per tutti.
 10. Wat vervelend voor je!: vervelend vuol dire "seccante, fastidioso", e wat vervelend! è "che seccatura!"; zich vervelen invece è "annoiarsi".
 
+notes.en:
+1. Schrijf maar op: maar after an imperative, as in Zet er ook maar bij, means "just", a light invitation.
+2. Dat kan zo niet, pap: pap is "Dad" in an informal tone. Father and daughter say je to each other, but a letter needs a more formal register.
+3. Hierbij wil ik mijn ongenoegen uiten: hierbij, "hereby", is the usual phrase of a formal letter; uiten means "to express" and ongenoegen "dissatisfaction".
+4. Graag ontvang ik een terugbetaling: graag at the start is the polite opening of a letter, "I would like to"; de terugbetaling, "the refund", comes from terugbetalen, "to pay back".
+5. Het product functioneert niet naar behoren: naar behoren means "properly", a formal phrase; here it keeps the complaint formal rather than angry.
+6. Ze hebben me drie keer laten wachten: laten + infinitive, as in Ik wil mijn haar laten knippen (lesson 78), here means "made me wait".
+7. En ik wil dat ze me vandaag nog terugbellen: vandaag nog stresses that it is today and not later. Terugbellen, "to ring back", stays together at the end of the dat clause; in a main clause it splits: ik bel terug.
+8. Het ongenoegen staat er al in: er stands for the letter, and in comes last: staat er al in, "is already in it".
+9. Met vriendelijke groet: the standard closing of a letter, "kind regards", and it suits any reader.
+10. Wat vervelend voor je!: vervelend means "annoying" or "unpleasant"; wat vervelend! is "how annoying!".
+
 ex1:
 - Ik ben woedend over de trein.
   it: Sono furioso per il treno.
+  en: I'm furious about the train.
 - Graag ontvang ik een antwoord.
   it: Gradirei ricevere una risposta.
+  en: I would like to receive an answer.
 - Stuur het maar naar mij.
   it: Mandalo pure a me.
+  en: Just send it to me.
 - Hoi! Wat leuk voor je!
   it: Ciao! Che bello per te!
+  en: Hi! How nice for you!
 - Zo kan het niet, hoor.
   it: Così non si può, eh.
+  en: It won't do like this, you know.
 
 ex2:
 - Hierbij wil ik mijn dank [uiten].
   it: Con la presente desidero esprimere il mio ringraziamento.
+  en: I hereby wish to express my thanks.
 - Graag [ontvang] ik mijn geld.
   it: Gradirei ricevere i miei soldi.
+  en: I would like to receive my money.
 - Mijn vader zegt: dat kan zo [niet].
   it: Mio padre dice: così non va.
+  en: My father says: that won't do.
 - Veel bedrijven zeggen [je] tegen iedereen.
   it: Molte aziende danno del tu a tutti.
+  en: Many companies address everyone informally.
 - Het is niet [nodig] dat je belt.
   it: Non serve che tu chiami.
+  en: It isn't necessary for you to ring.
 
 culture.it:
 Molte aziende olandesi, soprattutto negozi online, banche e compagnie telefoniche, scrivono oggi ai clienti con je, anche a persone che non conoscono, per sembrare più vicine. Gli enti pubblici, come il comune o il fisco, usano invece quasi sempre u. Nelle lettere formali si apre con Geachte heer, Geachte mevrouw o, sempre più spesso, con Beste, e si chiude con Met vriendelijke groet. Non tutti amano il je delle aziende: molte persone anziane lo trovano troppo confidenziale, come il padre della scena.
 
+culture.en:
+Many Dutch companies, for example online shops, banks and telephone companies, now write to customers with "je", even to people they do not know, to seem closer. Public bodies, such as the municipality or the tax office, usually use "u" instead. Formal letters open with "Geachte heer" ("Dear Sir") or "Geachte mevrouw" ("Dear Madam") or, more and more often, "Beste", and close with "Met vriendelijke groet". Not everyone likes the "je" of companies: many older people find it too familiar, like the father in the scene.
+
 aside.it:
 Una lezione lunga oggi: domani ne avrai una più leggera.
+
+aside.en:
+A long lesson today: tomorrow's is a lighter one.

@@ -5,8 +5,10 @@ bases: it en
 == 87 B2
 numeral: Zevenentachtigste les
 numeral.pron.it: zevënën*taχ*tëχstë lès
+numeral.pron.en: zayvënën*taχ*tëχstë lehss
 title: Het is de bedoeling
 title.it: Si dovrebbe
+title.en: That's the idea
 
 voices: m f m f m f m f m f m f
 
@@ -14,34 +16,53 @@ dialogue:
 - Welkom. Het is de bedoeling dat je om negen uur begint. Fijn dat je er bent.
   it: Benvenuto. L'idea è che tu cominci alle nove (è l'intenzione che tu cominci alle nove). Che bello che tu sia qui.
   pron.it: … bë*du*lIng … bë*χInt* …
+  en: Welcome. The idea is that you start at nine o'clock. It's good that you're here.
+  pron.en: … bë*doo*ling … bë*χint* …
 - Ik ben er al om half negen. Waar is mijn bureau? Ik heb de papieren al bij me.
   it: Sono già qui dalle otto e mezza (sono già qui alle mezza nove). Dov'è la mia scrivania? Ho già con me i documenti.
   pron.it: … pa*pi‣*rë …
+  en: I'm already here at half past eight. Where's my desk? I've already got the papers with me.
+  pron.en: … pa*pee‣*rë …
 - Daar. Je hoort een badge te dragen. Heb je die al?
   it: Lì. Si dovrebbe portare il badge (ti si addice portare un badge). Ce l'hai già?
   pron.it: … ho‣rt … bèc' …
+  en: There. You should wear a badge. Have you got one already?
+  pron.en: … hoh‣rt … behch …
 - Een badge? Waar krijg ik die? Dat heeft niemand me gezegd, ook niet in de mail.
   it: Un badge? Dove lo prendo? Nessuno me l'ha detto, nemmeno nella mail.
   pron.it: … krèiχ … *me‣*Il
+  en: A badge? Where do I get one? Nobody told me that, not even in the email.
+  pron.en: … krehïχ … *may‣*il
 - Bij de receptie. Het overleg staat op het punt te beginnen.
   it: Alla reception. La riunione sta per cominciare (sta sul punto di cominciare).
   pron.it: … rë*ssèp*si … *o‣*vërlèχ … pœn …
+  en: At reception. The meeting is about to start (is on the point of starting).
+  pron.en: … rë*ssehp*see … *oh‣*vërlehχ … pœn …
 - Dat zal wel lang duren.
   it: Sarà una riunione lunga (quella durerà a lungo, immagino).
   pron.it: … *dü‣*rë
+  en: That'll probably take a long time.
+  pron.en: … *dü‣*rë
 - Ja, hier duurt alles lang. Het spijt me, maar zo werkt het hier.
   it: Sì, qui tutto dura a lungo. Mi dispiace, ma qui funziona così.
+  en: Yes, everything takes a long time here. I'm sorry, but that's how it works here.
 - Wat is de bedoeling van het overleg? Ik heb er niets over gehoord.
   it: Qual è lo scopo della riunione (qual è l'intenzione della riunione)? Non ne ho sentito niente.
+  en: What's the idea behind the meeting? I haven't heard anything about it.
 - Een datum kiezen voor het volgende overleg. Dat is dus de hele agenda.
   it: Scegliere una data per la riunione successiva. È tutto l'ordine del giorno.
   pron.it: … *da‣*tœm … a*χèn*da
+  en: Choosing a date for the next meeting. So that's the whole agenda.
+  pron.en: … *da‣*tœm … a*χehn*da
 - En wat is de bedoeling van het volgende overleg?
   it: E qual è lo scopo della riunione successiva?
+  en: And what's the idea behind the next meeting?
 - Dat weten we nog niet. Daar hebben we een overleg voor nodig.
   it: Non lo sappiamo ancora. Per quello ci serve una riunione (per quello abbiamo bisogno di una riunione).
+  en: We don't know that yet. For that we need a meeting.
 - Dan begrijp ik waarom hier alles lang duurt.
   it: Allora capisco perché qui tutto dura tanto.
+  en: Then I understand why everything takes a long time here.
 
 notes.it:
 1. Het is de bedoeling dat je om negen uur begint: het is de bedoeling dat vuol dire "il piano è che", e il verbo begint va in fondo, dopo dat.
@@ -51,29 +72,50 @@ notes.it:
 5. Wat is de bedoeling van het overleg?: bedoeling, "intenzione" o "scopo", è la parola della prima frase, e qui chiede a cosa serve la riunione.
 6. Daar hebben we een overleg voor nodig: daar ... voor, "per quello", si divide come daar ... aan (lezione 59), e nodig hebben vuol dire "avere bisogno".
 
+notes.en:
+1. Het is de bedoeling dat je om negen uur begint: het is de bedoeling dat means "the idea is that"; the verb begint goes last, after dat.
+2. Je hoort een badge te dragen: horen te means "should" (horen alone is "to hear"); te stands before the infinitive, which goes last: te dragen, "to wear".
+3. Het overleg staat op het punt te beginnen: op het punt staan te means "to be on the point of", the same te structure as horen te; the usual English is "about to start".
+4. Dat zal wel lang duren: zal wel means "will probably", a guess, as in Dat zal wel de baas zijn (lesson 82).
+5. Wat is de bedoeling van het overleg?: bedoeling, the word of the first line, here asks what the meeting is for: "the idea behind it".
+6. Daar hebben we een overleg voor nodig: nodig hebben means "to need". Dutch splits daar and voor around the rest of the clause; English keeps "for that" together: "For that we need a meeting."
+
 ex1:
 - Het is de bedoeling dat je thuis blijft.
   it: Il piano è che tu resti a casa.
+  en: The idea is that you stay at home.
 - Je hoort op tijd te komen.
   it: Dovresti arrivare in tempo.
+  en: You should come on time.
 - De trein staat op het punt te vertrekken.
   it: Il treno sta per partire.
+  en: The train is on the point of leaving.
 - Dat zal wel regenen.
   it: Pioverà, immagino.
+  en: It'll probably rain.
 - Wat is de bedoeling van het feest?
   it: Qual è lo scopo della festa?
+  en: What's the idea behind the party?
 
 ex2:
 - Het is de [bedoeling] dat je om tien uur komt.
   it: L'idea è che tu venga alle dieci.
+  en: The idea is that you come at ten o'clock.
 - Je hoort hier een jas te [dragen].
   it: Qui si dovrebbe portare la giacca.
+  en: You should wear a coat here.
 - Het feest staat op het [punt] te beginnen.
   it: La festa sta per cominciare.
+  en: The party is on the point of starting.
 - Het gesprek zal wel [lang] duren.
   it: Il colloquio durerà a lungo, immagino.
+  en: The conversation will probably take a long time.
 - Daar hebben we een auto voor [nodig].
   it: Per quello ci serve una macchina.
+  en: For that we need a car.
 
 culture.it:
 Il poldermodel è l'abitudine olandese di decidere cercando l'accordo di tutti: governo, imprese e sindacati discutono finché non trovano un compromesso. In ufficio questo vuol dire molti overleg, le riunioni in cui ognuno dice la sua prima di decidere.
+
+culture.en:
+The poldermodel is the Dutch habit of deciding by looking for agreement among everyone: government, employers and unions discuss until they reach a compromise. At work this can mean many meetings, called "overleg", where everyone gives their view before a decision is taken.
