@@ -142,3 +142,11 @@ course, not two, as a Perfectionnement follows its Foundation book.
 - Do not say a de-word "takes" a pronoun, that a subject "comes between" a separable verb's parts when the line has it first (de feestdagen komen daar nog bij), or that a compound is "a name that stays Dutch"; give the plain sense of the Dutch.
 - A Foundation reference is checked for the exact form: men zegt is lesson 65 (not 81), and "Wat bedoel je eigenlijk?" is not in Foundation (eigenlijk: lesson 29); cut a reference you cannot find.
 - Natural English for the Dutch construction: "had been cut through" for waren doorgestoken, "as though a storm had swept" after alsof, zelf is "themselves" (not "too"), sinds 2019 mag niet is "haven't been allowed since 2019", and a perfect in an exercise ("heeft verdreven") is the simple past.
+
+## Rules added after week 5
+
+- Use the Foundation English for the same Dutch: koekje is "biscuit" (cookie only in a bracket for American readers); keep one verb for a Dutch phrase (het toch halen = "make it after all" in the line, notes and exercises).
+- A Dutch word quoted inside an English line stays out of it ("just say bye", never "just say dag"), and a title like Ja zuster, nee zuster is not described as a name that "stays Dutch".
+- Check every claim that English "has the same image / the same beat / the same song" (voor de neus, "For he's a jolly good fellow" as the birthday song) or "no particle" (English has phrasal verbs); cut it when unsure. Do not call a verse form "subjunctive" or "not subjunctive" without a source: say what English says.
+- A "(lesson N)" quotation must be the quoted words, not another line of the lesson: Zeeland is first in lesson 4, not 2; and a revision table has no Italian ("Italian uses the subjunctive every day") left in its intro.
+- Idiomatic English for a reflexive or poetic phrase: zich iets in het hoofd halen is "put it into one's head", wind in mijn rug "at my back", haal je die trein nog? "will you still catch that train?"; never "taken into his head now".

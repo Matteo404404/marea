@@ -6,65 +6,94 @@ bases: it en
 numeral: Vierendertigste les
 title: Tegenwind
 title.it: Vento contrario
+title.en: Headwind
 
 voices: f f f f f f f f f f f f f f f f f f f f f f f f f f f f
 dialogue:
 - De wind waait altijd tegen mij,
   it: Il vento soffia sempre contro di me,
+  en: The wind always blows against me,
 - ik trap en trap, de dijk is vrij,
   it: pedalo e pedalo, la diga è libera,
+  en: I pedal and pedal, the dyke is clear,
 - de lucht is hoog, de hemel blauw,
   it: il cielo è alto, il firmamento azzurro,
+  en: the sky is high, the heavens blue,
 - en ergens lacht een oude vrouw.
   it: e da qualche parte ride una vecchia signora.
+  en: and somewhere an old woman laughs.
 - Bij de zee draai 'k om en fiets terug,
   it: Vicino al mare giro e torno indietro,
+  en: By the sea I turn round and cycle back,
 - en nu waait de wind eindelijk in mijn rug.
   it: e ora il vento finalmente mi spinge da dietro.
+  en: and now at last the wind is at my back.
 - Maar voor ik twee meter ben gegaan,
   it: Ma prima che abbia fatto due metri,
+  en: But before I've gone two metres,
 - komt hij alweer van voren aan.
   it: mi arriva di nuovo dritto di fronte.
+  en: it's coming at me from the front again.
 - Een meeuw hangt stil in de lucht,
   it: Un gabbiano sta fermo nell'aria,
+  en: A gull hangs still in the air,
 - ik slaak een diepe, zware zucht.
   it: e tiro un sospiro profondo e pesante.
+  en: I let out a deep, heavy sigh.
 - Hij zweeft, ik trap, mijn benen zwaar,
   it: Lui plana, io pedalo, con le gambe pesanti,
+  en: He glides, I pedal, my legs heavy,
 - de wind blaast recht door m'n haar.
   it: il vento mi soffia dritto tra i capelli.
+  en: the wind blows straight through my hair.
 - Ik zie het café, het raam is licht,
   it: Vedo il caffè, la finestra è illuminata,
+  en: I see the café, the window is lit,
 - de eigenaar kijkt naar mijn gezicht.
   it: il padrone guarda il mio viso.
+  en: the owner looks at my face.
 - "De wind," zegt hij, "staat altijd tegen,"
   it: "Il vento," dice, "è sempre contrario,"
+  en: "The wind," he says, "is always against,"
 - en buiten begint 't zachtjes te regenen.
   it: e fuori comincia piano a piovere.
+  en: and outside it starts to rain softly.
 - Wie hier woont, kent de regel en klaagt niet meer;
   it: Chi vive qui conosce la regola e non si lamenta più;
+  en: Whoever lives here knows the rule and no longer complains;
 - hij trapt gewoon verder, de wind is er weer.
   it: pedala e basta, il vento è di nuovo lì.
+  en: he simply pedals on, the wind is back.
 - Ik kijk naar de zee, zo grijs en zo wijd,
   it: Guardo il mare, così grigio e così vasto,
+  en: I look at the sea, so grey and so wide,
 - en vecht weer m'n dagelijkse strijd.
   it: e combatto la mia battaglia di ogni giorno.
+  en: and fight my daily battle again.
 - Een boer die op het erf staat, ziet mij zwoegen op de weg,
   it: Un contadino che sta nell'aia mi vede faticare sulla strada,
+  en: A farmer standing in his yard sees me toiling on the road,
 - hij glimlacht even vriendelijk en weet precies wat ik niet zeg.
   it: sorride un momento con gentilezza e sa esattamente quello che non dico.
+  en: he smiles kindly for a moment, and knows exactly what I don't say.
 - Thuis wacht een kop thee, die is warm en sterk en lekker en goed,
   it: A casa mi aspetta una tazza di tè, calda e forte e buona e ottima,
+  en: At home a cup of tea awaits, warm and strong and lovely and good,
 - en ik denk: morgen fiets ik weer, met nieuwe moed.
   it: e penso: domani pedalo di nuovo, con nuovo coraggio.
+  en: and I think: tomorrow I'll cycle again, with new courage.
 - Ik weet nu al dat ik morgen weer precies dezelfde weg neem, want een andere weg is er niet.
   it: Già so che domani prenderò di nuovo proprio la stessa strada, perché un'altra non c'è.
+  en: I already know that tomorrow I'll take exactly the same road again, because there is no other one.
 - Mijn buurman lacht erom en zegt dat tegenwind goed is voor de benen en voor het karakter.
   it: Il mio vicino ci ride sopra e dice che il vento contrario fa bene alle gambe e al carattere.
+  en: My neighbour laughs about it and says headwind is good for the legs and for the character.
 - Ik antwoord dat ik liever één keer een rustige dag zonder dat gevecht heb, maar hij gelooft er niets van.
   it: Rispondo che preferirei per una volta una giornata tranquilla senza questa battaglia, ma lui non ci crede affatto.
+  en: I answer that I'd rather have one quiet day, for once, without that fight, but he doesn't believe a word of it.
 - Wie in Nederland fietst, weet het: de wind staat altijd tegen, ook als hij net nog in je rug blies.
   it: Chi pedala nei Paesi Bassi lo sa: il vento è sempre contrario, anche quando poco prima ti spingeva alle spalle.
+  en: Whoever cycles in the Netherlands knows it: the wind is always against, even when it blew at your back just a moment ago.
 
 notes.it:
 1. La poesia (het gedicht) ha sei strofe di quattro versi, poi tre righe in prosa, e l'ultima riga è in prosa: leggila ad alta voce, perché il ritmo conta più della grammatica.
@@ -81,26 +110,51 @@ notes.it:
 12. Gewoon verder (frase 18): gewoon, qui, vuol dire "semplicemente", e verder "avanti"; la frase è pedalare e basta. Esempio: Hij praat gewoon verder, "continua a parlare e basta".
 13. De wind staat altijd tegen (frase 28): è il luogo comune olandese: il vento è sempre contrario, anche quando ti spingeva un minuto fa. Blies è il passato di blazen, "soffiare": il vento ti spingeva poco prima, e la battuta sta proprio in questo cambio. Esempio: Het waaide hard, "soffiava forte".
 
+notes.en:
+1. The poem has six stanzas of four lines that rhyme (sentences 1 to 24), then four sentences of prose (sentences 25 to 28). Read it aloud, because the rhythm matters more than the grammar.
+2. Mij, vrij, blauw, vrouw (sentences 1 to 4): the Dutch lines rhyme in pairs, mij with vrij and blauw with vrouw, a common scheme in poems for children. The English keeps the order of the lines but not the rhyme.
+3. De wind waait altijd tegen mij (sentence 1): read aloud, the beat falls on wind, tegen and mij, the words that carry the sense.
+4. 'k (sentence 5): 'k is ik with the i dropped. In the verse it keeps the beat, and in speech it is said the same. Example: 'K weet het niet, "I don't know."
+5. Terug, rug (sentences 5 and 6): terug and rug rhyme. In mijn rug means "at my back", so the wind pushes you from behind. English repeats the word "back", as in "cycle back" and "at my back". Example: De wind is in mijn rug, "The wind is at my back."
+6. Gegaan, aan (sentences 7 and 8): gegaan and aan rhyme. Komt ... aan is aankomen, here "to come at", with aan at the end of the line. Slaken (sentence 10) is used only with zucht or kreet: een zucht slaken, "to let out a sigh".
+7. Mijn benen zwaar (sentence 11): the poem drops the verb: mijn benen zijn zwaar becomes mijn benen zwaar, keeping only the subject and the adjective. That is a style choice, not a grammar rule. Example: Mijn hoofd is zwaar, "My head is heavy."
+8. M'n haar (sentence 12): m'n is mijn with the -ij- dropped, in verse and in speech. Example: Dat is m'n fiets, "That's my bike."
+9. "De wind," zegt hij (sentence 15): the quotation fills the first place, so the verb comes second and the subject follows: zegt hij. English says "he says". Example: "Het is koud," zegt hij, "It's cold," he says.
+10. 't zachtjes (sentence 16): 't is het, unstressed and written as it is said. In verse and speech it can stand anywhere in the sentence, here as the subject: begint 't zachtjes te regenen. Example: 't Regent, "It's raining."
+11. Wie hier woont (sentence 17): wie means "whoever". After the clause it starts, the main clause begins again with the verb: kent. Example: Wie fietst, kent de wind, "Whoever cycles knows the wind."
+12. Gewoon verder (sentence 18): gewoon here means "simply", and verder means "on". Example: Hij praat gewoon verder, "He simply keeps talking."
+13. De wind staat altijd tegen (sentences 15 and 28): the poem presents it as a rule of cycling in the Netherlands: the wind is always against you, even when it was pushing you a minute before. Blies is the simple past of blazen, "to blow": the wind was at your back just before, and the joke lies in that change. Example: Het waaide hard, "It was blowing hard."
+
 ex1:
 - Hij fietst met de wind in zijn rug en lacht, want hij weet dat het niet lang duurt.
   it: Pedala con il vento alle spalle e ride, perché sa che non durerà a lungo.
+  en: He cycles with the wind at his back and laughs, because he knows it doesn't last long.
 - 'K heb geen zin om te fietsen als het regent.
   it: Non ho voglia di pedalare quando piove.
+  en: I don't feel like cycling when it rains.
 - Wat is 't koud vandaag in de wind!
   it: Che freddo fa oggi con questo vento!
+  en: How cold it is today in the wind!
 - Mijn vader fietst elke dag naar zijn werk, ook in de regen.
   it: Mio padre va in bici al lavoro ogni giorno, anche sotto la pioggia.
+  en: My father cycles to work every day, even in the rain.
 - Geef me m'n jas, ik heb het koud.
   it: Passami la mia giacca, ho freddo.
+  en: Give me my coat, I'm cold.
 
 ex2:
 - 'K [ben] vandaag te laat, want de wind was tegen.
   it: Oggi sono in ritardo, perché il vento era contrario.
+  en: I'm late today, because the wind was against.
 - Ik zoek m'n [sleutels].
   it: Cerco le mie chiavi.
+  en: I'm looking for my keys.
 - 't [Regent] zachtjes in het park.
   it: Piove piano nel parco.
+  en: It's raining softly in the park.
 - Ik draai de fiets [om] en fiets terug.
   it: Giro la bici e torno indietro.
+  en: I turn the bike round and cycle back.
 - Ik fiets nog [twee] meter, dan ben ik thuis.
   it: Pedalo ancora due metri, poi sono a casa.
+  en: I cycle another two metres, then I'm home.

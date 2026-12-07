@@ -6,53 +6,76 @@ bases: it en
 numeral: Drieëndertigste les
 title: Halen
 title.it: Prendere, ottenere, andare a prendere
+title.en: Halen: catch, get, fetch
 
 voices: f f m f m f f f f m f f f m f f m m m f m f
 dialogue:
 - Koen moet om half acht de trein halen, want om negen uur begint zijn tentamen.
   it: Koen deve prendere il treno delle sette e mezza, perché alle nove comincia il suo esame.
+  en: Koen has to catch the 7.30 train, because his exam starts at nine.
 - Zijn moeder roept uit de keuken: "Haal je die trein nog? Je bent al laat!"
   it: Sua madre gli grida dalla cucina: "Ce la fai ancora a prendere il treno? Sei già in ritardo!"
+  en: His mother calls out from the kitchen: "Will you still catch that train? You're already late!"
 - "Ik moet eerst nog even brood halen bij de bakker," zegt Koen.
   it: "Devo prima passare dal fornaio a prendere il pane," dice Koen.
+  en: "I have to fetch some bread from the baker's first," says Koen.
 - "Heb je alles? Je kaart, je pen en je rekenmachine?"
   it: "Hai tutto? Il tesserino, la penna e la calcolatrice?"
+  en: "Have you got everything? Your card, your pen and your calculator?"
 - "Ja, mam, ik heb alles. Ik red het wel."
   it: "Sì, mamma, ho tutto. Ce la faccio, stai tranquilla."
+  en: "Yes, Mum, I've got everything. I'll manage."
 - Hij rent naar het perron, maar de trein rijdt net weg.
   it: Corre verso il binario, ma il treno sta proprio partendo.
+  en: He runs to the platform, but the train is just pulling out.
 - Hij ziet de trein wegrijden en moet even adem halen.
   it: Lo vede allontanarsi e deve riprendere fiato.
+  en: He watches the train pull away and has to catch his breath for a moment.
 - Op het perron staat Sophie, een klasgenote, met de autosleutels in haar hand.
   it: Sul binario c'è Sophie, una compagna di corso, con le chiavi della macchina in mano.
+  en: Sophie, a classmate, is standing on the platform with the car keys in her hand.
 - "Spring maar in de auto. Ik haal die trein wel in."
   it: "Sali in macchina. Quel treno lo raggiungo io."
+  en: "Just hop in the car. I'll catch up with that train."
 - "Met jouw rijstijl haal ik het niet. Ik wacht liever op de volgende trein."
   it: "Con il tuo modo di guidare non ce la faccio. Aspetto il prossimo treno."
+  en: "With your driving style I won't make it. I'd rather wait for the next train."
 - Sophie haalt hem over: "Je haalt het wel. Stap in, ik rijd rustig."
   it: Sophie lo convince: "Ce la fai, dai. Sali, guido piano."
+  en: Sophie persuades him: "You'll make it. Get in, I'll drive gently."
 - Koen haalt zijn schouders op. "Goed dan."
   it: Koen alza le spalle. "E va bene, allora."
+  en: Koen shrugs his shoulders. "All right, then."
 - Onderweg vraagt Sophie: "Wat heb jij gisteravond uitgehaald? En wat haalde je je in je hoofd om zo laat op te blijven?"
   it: Per strada Sophie chiede: "Che cosa hai combinato ieri sera? E che cosa ti è saltato in testa di restare sveglio così a lungo?"
+  en: On the way Sophie asks: "What did you get up to last night? And what put it into your head to stay up so late?"
 - "Niets bijzonders. Ik heb tot twee uur gestudeerd, want ik dacht dat het tentamen pas om elf uur begon."
   it: "Niente di speciale. Ho studiato fino alle due, perché pensavo che l'esame cominciasse alle undici."
+  en: "Nothing special. I studied until two, because I thought the exam only started at eleven."
 - "Je haalt de tijden ook altijd door elkaar, dat is je probleem."
   it: "Tu confondi sempre gli orari, ecco il tuo problema."
+  en: "You always mix up the times, that's your problem."
 - Bij de universiteit staat de docent bij de deur en kijkt op zijn horloge. "Je bent te laat, Koen."
   it: All'università il docente è davanti alla porta e guarda l'orologio. "Sei in ritardo, Koen."
+  en: At the university the lecturer is standing by the door and looks at his watch. "You're late, Koen."
 - "De trein is me voor de neus weggereden. Ik heb hem niet gehaald."
   it: "Il treno mi è partito davanti al naso. Non l'ho preso."
+  en: "The train pulled away right in front of me. I didn't catch it."
 - "Ik laat je toch binnen. Je mag er dertig minuten langer over doen."
   it: "Ti faccio entrare lo stesso. Puoi metterci mezz'ora in più."
+  en: "I'll let you in anyway. You may take thirty minutes longer over it."
 - "Dank u wel. Ik zal mijn best doen om een voldoende te halen."
   it: "Grazie. Farò del mio meglio per ottenere la sufficienza."
+  en: "Thank you. I'll do my best to get a pass."
 - Een week later haalt hij zijn uitslag op bij de balie. Op het papier staat een zes.
   it: Una settimana dopo ritira l'esito allo sportello. Sul foglio c'è un sei.
+  en: A week later he picks up his result at the desk. There is a six on the paper.
 - "Ik heb het toch gehaald!" zegt hij, en hij belt zijn moeder.
   it: "Ce l'ho fatta, alla fine!" dice, e chiama la madre.
+  en: "I made it after all!" he says, and rings his mother.
 - Zijn moeder lacht aan de telefoon: "Zie je wel? De trein haal je nooit, maar een zes haal je wel."
   it: Sua madre ride al telefono: "Visto? Il treno non lo prendi mai, ma il sei sì."
+  en: On the phone his mother laughs: "See? You never catch the train, but you do get a six."
 
 notes.it:
 1. De trein halen (frase 1): halen vuol dire "prendere in tempo", il contrario di de trein missen, "perdere il treno". Esempio: Ik haal de bus net, "prendo l'autobus per un pelo".
@@ -86,26 +109,68 @@ een voldoende halen (frase 19, nota 14)
 ophalen (frase 20, nota 15)
 het toch halen (frase 21, nota 16)
 
+notes.en:
+1. De trein halen (sentence 1): halen means "to catch" a train in time, the opposite of de trein missen, "to miss the train". Example: Ik haal de bus net, "I only just catch the bus."
+2. Haal je die trein nog? (sentence 2): nog means "still", and the question asks whether there is still time. Example: Ik haal de trein nog, "I can still catch the train."
+3. Brood halen (sentence 3): halen with no other object means "fetch" or "go and get", here "buy and bring home". Example: Ik haal even melk, "I'll just fetch some milk."
+4. Het perron (sentence 6): perron is "platform", the part of the station where the train stops, and one says op het perron, "on the platform". Example: De trein vertrekt van perron twee, "The train leaves from platform two."
+5. Adem halen (sentence 7): adem halen means "to breathe", and when one is out of breath, "to catch one's breath". Example: Haal even diep adem, "Take a deep breath."
+6. Inhalen (sentence 9): inhalen means "to catch up with" and "to overtake", and also "to make up lost time". Example: Hij haalt de rest van de groep in, "He catches up with the rest of the group."
+7. Het niet halen (sentence 10): het niet halen means "not to make it" or "not to manage", where het stands for the thing to be done. Example: Hij haalt het niet, "He won't make it."
+8. Overhalen (sentence 11): overhalen, separable, means "to persuade". Example: Ik heb hem overgehaald om mee te gaan, "I persuaded him to come along."
+9. De schouders ophalen (sentence 12): "to shrug one's shoulders", a gesture of indifference or giving up. Dutch splits the verb: haalt ... op. English has one word, "shrugs". Example: Zij haalt de schouders op, "She shrugs her shoulders."
+10. Zich iets in het hoofd halen (sentence 13): zich is a reflexive pronoun, and the phrase means "to get an idea into one's head". Example: Wat haalt hij zich nu weer in zijn hoofd?, "What has he got into his head this time?"
+11. Uithalen (sentence 13): uithalen means "to get up to", usually mischief. In the dialogue uitgehaald is its past participle. Example: Die kinderen halen altijd iets uit, "Those children always get up to something."
+12. Door elkaar halen (sentence 15): "to mix up", said of things, names or times. Example: Hij haalt de namen door elkaar, "He mixes up the names."
+13. Voor de neus wegrijden (sentence 17): a vehicle drives off right in front of you, before you can get on. Example: De bus reed voor mijn neus weg, "The bus pulled away right in front of me."
+14. Een voldoende halen (sentence 19): een voldoende is "a pass", the lowest mark that passes an exam. In the Netherlands, a pass is a six out of ten. Example: Ik haal een voldoende met een zes, "I pass with a six."
+15. Ophalen (sentence 20): ophalen means "to pick up", to go and get someone or something and take it with you. Example: Ik haal de kinderen op van school, "I pick the children up from school."
+16. Het toch halen (sentence 21): "to get there in the end", against expectation. Example: Hij haalt het toch, "He makes it after all."
+17. Expressions of this lesson, with the sentence and the note:
+de trein halen (sentence 1, note 1)
+adem halen (sentence 7, note 5)
+inhalen (sentence 9, note 6)
+het niet halen (sentence 10, note 7)
+overhalen (sentence 11, note 8)
+de schouders ophalen (sentence 12, note 9)
+zich iets in het hoofd halen (sentence 13, note 10)
+uithalen (sentence 13, note 11)
+door elkaar halen (sentence 15, note 12)
+voor de neus wegrijden (sentence 17, note 13)
+een voldoende halen (sentence 19, note 14)
+ophalen (sentence 20, note 15)
+het toch halen (sentence 21, note 16)
+
 ex1:
 - Ik haal het brood even bij de bakker, dan ben ik zo terug.
   it: Passo io dal fornaio a prendere il pane, poi torno subito.
+  en: I'll just fetch the bread from the baker's, then I'll be right back.
 - Hij haalt zijn schouders op en loopt zonder iets te zeggen weg.
   it: Alza le spalle e se ne va senza dire niente.
+  en: He shrugs his shoulders and walks off without saying anything.
 - Zij heeft de toets toch gehaald, ook al was de week slecht.
   it: Ha superato la verifica lo stesso, anche se la settimana era andata male.
+  en: She passed the test after all, even though the week had been bad.
 - Wij halen de kinderen om vijf uur op van school.
   it: Andiamo a prendere i bambini a scuola alle cinque.
+  en: We pick the children up from school at five.
 - Die trein haal je niet meer, want hij is al vertrokken.
   it: Non fai più in tempo per quel treno, perché è già partito.
+  en: You won't catch that train any more, because it has already left.
 
 ex2:
 - Hij [haalt] altijd alles door elkaar.
   it: Confonde sempre tutto.
+  en: He always mixes everything up.
 - Hij [haalt] zijn schouders op en zegt niets.
   it: Alza le spalle e non dice niente.
+  en: He shrugs his shoulders and says nothing.
 - Ze heeft haar uitslag [opgehaald] bij de balie.
   it: Ha ritirato il suo esito allo sportello.
+  en: She picked up her result at the desk.
 - Jij moet de groep [inhalen], want ze zijn al ver weg.
   it: Devi raggiungere il gruppo, perché è già lontano.
+  en: You have to catch up with the group, because they are already far away.
 - Zijn moeder [haalt] hem altijd op van school.
   it: La madre va sempre a prenderlo a scuola.
+  en: His mother always picks him up from school.
