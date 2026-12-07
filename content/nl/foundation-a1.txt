@@ -1,6 +1,6 @@
 course: nl
 stage: foundation
-bases: it
+bases: it en
 name: Dutch – Foundation (A1 → B2)
 name.it: Olandese – Fondamenti (A1 → B2)
 name.en: Dutch – Foundation (A1 → B2)
@@ -9,37 +9,58 @@ name.es: Neerlandés – Fundamentos (A1 → B2)
 == 1 A1
 numeral: Eerste les
 numeral.pron.it: *e‣r*stë lès
+numeral.pron.en: *ay‣r*stë lehss
 title: Een kopje koffie
 title.it: Una tazza di caffè
+title.en: A cup of coffee
 
 voices: f m f m f m f
 dialogue:
 - Goedemorgen! Een kopje koffie, alstublieft.
   it: Buongiorno (buon mattino)! Una tazza di caffè, per favore (una tazzina caffè, per favore).
   pron.it: χudë*mor*χë! ën *kop*yë *ko*fi, alstü*blift*.
+  en: Good morning! A cup of coffee, please.
+  pron.en: χoodë*mOr*χë! ën *kOp*yë *kO*fee, alstü*bleeft*.
 - Goedemorgen. Met melk?
   it: Buongiorno. Con latte?
   pron.it: χudë*mor*χë. mèt mèlk?
+  en: Good morning. With milk?
+  pron.en: χoodë*mOr*χë. meht mehlk?
 - Ja, graag. Dat is fijn, dank u.
   it: Sì, volentieri. Va benissimo, grazie.
   pron.it: ya‣, χra‣χ. dat Is fèin, dank ü.
+  en: Yes, please. That's lovely, thank you.
+  pron.en: ya‣, χra‣χ. dat iss fehïn, dank ü.
 - Een moment, alstublieft.
   it: Un momento, per favore.
   pron.it: ën mo*mènt*, alstü*blift*.
+  en: One moment, please.
+  pron.en: ën moh*mehnt*, alstü*bleeft*.
 - Ja, goed, dank u.
   it: Va bene, grazie.
   pron.it: ya‣, χut, dank ü.
+  en: Yes, fine, thank you.
+  pron.en: ya‣, χoot, dank ü.
 - Alstublieft. Een kopje koffie met melk voor u.
   it: Ecco a lei. Una tazza di caffè con latte, per lei (una tazza di caffè con latte, per lei).
   pron.it: alstü*blift*. ën *kop*yë *ko*fi mèt mèlk fo‣r ü.
+  en: Here you are. A cup of coffee with milk for you.
+  pron.en: alstü*bleeft*. ën *kOp*yë *kO*fee meht mehlk foh‣r ü.
 - Dank u wel.
   it: Grazie mille (ringrazio lei bene).
   pron.it: dank ü wèl.
+  en: Thank you very much (thank you well).
+  pron.en: dank ü wehl.
 
 sounds.it:
 1. Sotto ogni frase trovi la pronuncia figurata: leggila come se fosse italiano, con le convenzioni della guida alla pronuncia. La sillaba su cui cade la voce è in grassetto, in ogni parola di due o più sillabe; le parole di una sillaba non lo portano. Il segno ‣ dopo una vocale vuol dire che è lunga: in graag, χra‣χ, la a è tenuta più a lungo. La ë è la vocale debole, brevissima e indistinta: ën *kop*yë.
 2. La g e la ch dell'olandese, che la pronuncia figurata scrive χ, sono un solo suono di gola, ruvido, come la jota spagnola o la c aspirata dei toscani: si soffia raschiando in fondo alla bocca. Non è mai la nostra g di gatto né quella di gelato: goedemorgen, graag (χra‣χ), con la χ anche in fondo alla parola.
 3. Le lettere oe si leggono u, come la nostra u: goedemorgen si dice χudë*mor*χë. La u di dank u wel, invece, è un altro suono, tra la i e la u, a labbra in avanti: ü. E la a lunga di graag (χra‣χ) non è la a breve di dank: questa è breve e scura, quasi una o, dank.
+
+sounds.en:
+1. Under each sentence you find the figured pronunciation: read it as if it were English, with the signs of the pronunciation guide. The syllable in bold carries the voice, in every word of two or more syllables; words of one syllable have none. The sign ‣ after a vowel means it is long: in graag, χra‣χ, the a is held longer. ë is the weak vowel, very short, like the a of about: ën *kOp*yë.
+2. The Dutch g and ch, which the figured line writes χ, are one rough sound made in the throat, as in Scottish loch or German Bach: breathe out hard, with friction at the back of the mouth. It is never the g of go: goedemorgen is χoodë*mOr*χë and graag is χra‣χ, with the χ at the end of the word too.
+3. The letters oe are read oo, as in food: goedemorgen, χoodë*mOr*χë. The u of dank u wel is another sound, ü: say ee with your lips rounded as for oo. And the long a of graag (χra‣χ) is not the short a of dank: that one is short and dark, never the a of cat.
 
 notes.it:
 1. Goedemorgen: buongiorno, letteralmente "buon mattino" (goede, buona, e morgen, mattina). Si usa fino a mezzogiorno circa, e lo dicono tutti, il cliente e il cameriere.
@@ -49,68 +70,111 @@ notes.it:
 5. Ja, graag: ja è sì. Attenzione: graag somiglia a "grazie", ma vuol dire volentieri. Ja, graag (sì, volentieri) è il modo normale per accettare quello che ti offrono, dove noi diciamo "sì, grazie". Graag tornerà spesso, in molte frasi: lo vedremo più avanti.
 6. Dank u wel: grazie mille, letteralmente "ringrazio lei bene". U è il lei di cortesia: si dice a chi non si conosce, al bar, nei negozi. Tra amici si dice dank je wel; vedremo le due forme nella lezione 11.
 
+notes.en:
+1. Goedemorgen: good morning, made the same way: goede (good) + morgen (morning). It is said until about midday, and everybody says it, the customer and the waiter alike.
+2. Een kopje koffie: een is "a" or "an", one form for every noun, as in English. Kopje comes from kop, a cup: the ending -je makes things small, and Dutch uses it all the time, also where English would see nothing small, so een kopje koffie is simply "a cup of coffee". Notice that Dutch puts no word between cup and coffee: een kopje koffie, "a cup coffee".
+3. Alstublieft: please. It usually comes at the end of the sentence. In sentence 6 the waiter says the same word while handing over the coffee: there it means "here you are". In Dutch, whenever you hand something to someone, you say alstublieft.
+4. Met melk?: met means "with". A word or two said with a rising voice is already an offer, as in English: "With milk?". Melk takes no een, just as milk takes no "a".
+5. Ja, graag: ja is "yes". Graag has no single English word: it means "gladly", "with pleasure". Ja, graag is the normal way to accept what you are offered, where English says "yes, please".
+6. Dank u wel: thank you very much, literally "thank you well". U is the polite "you", said to people you do not know, in a café or a shop. Among friends Dutch says dank je wel, with je, the familiar "you". English has one "you" for everybody; Dutch has two, u and je, and choosing the right one is part of good manners.
+
 ex1:
 - Goedemorgen!
   it: Buongiorno!
+  en: Good morning!
 - Een kopje koffie.
   it: Una tazza di caffè.
+  en: A cup of coffee.
 - Met melk?
   it: Con latte?
+  en: With milk?
 - Ja, graag.
   it: Sì, grazie.
+  en: Yes, please.
 - Dank u wel.
   it: Grazie mille.
+  en: Thank you very much.
 
 ex2:
 - [Goedemorgen]!
   it: Buongiorno!
+  en: Good morning!
 - [Koffie] met melk, [alstublieft].
   it: Caffè con latte, per favore.
+  en: Coffee with milk, please (formal).
 - Een kopje [melk], [graag].
   it: Una tazza di latte, volentieri.
+  en: A cup of milk, gladly.
 - [Dank] u [wel].
   it: Grazie mille.
+  en: Thank you very much.
 
 culture.it:
 Nei Paesi Bassi il caffè si beve a tutte le ore: a colazione, a metà mattina, dopo pranzo, e in ufficio la macchinetta del caffè è il punto d'incontro di tutti. Al bar il caffè arriva in una tazza più grande della nostra tazzina, e quasi sempre con un solo biscotto sul piattino. Anche a casa, quando arriva un ospite, la prima domanda è se vuole un caffè, e la scatola dei biscotti gira una volta sola: se ne prende uno, e la scatola si richiude. Chi vuole tanto latte chiede un koffie verkeerd, il "caffè sbagliato": più latte che caffè, il nostro caffellatte. Al bar basta poco: Een koffie, alstublieft.
 
+culture.en:
+In the Netherlands coffee is drunk at all hours: at breakfast, mid-morning, after lunch, and at the office the coffee machine is where everyone meets. In a café it comes in a cup, nearly always with a single biscuit (cookie) on the saucer. At home too, when a guest arrives, the first question is whether they would like a coffee, and the biscuit tin goes round once: you take one, and the tin is closed again. If you want a lot of milk, ask for a koffie verkeerd, a "wrong coffee": more milk than coffee. In a café a few words are enough: Een koffie, alstublieft.
+
 == 2 A1
 numeral: Tweede les
 numeral.pron.it: *twe‣*dë lès
+numeral.pron.en: *tway‣*dë lehss
 title: Aangenaam
 title.it: Piacere
+title.en: Pleased to meet you
 
 voices: f m f m f m f m
 dialogue:
 - Hallo, ik ben Eva. En jij?
   it: Ciao, sono Eva (io sono Eva). E tu?
   pron.it: ha*lo‣*, Ig bèn *e‣*va. èn yèi?
+  en: Hello, I'm Eva. And you?
+  pron.en: ha*loh‣*, ig behn *ay‣*va. ehn yehï?
 - Hoi! Ik ben Luca.
   it: Ciao! Sono Luca.
   pron.it: hoi! Ig bèn *lü*ka.
+  en: Hi! I'm Luca.
+  pron.en: hOï! ig behn *lü*ka.
 - Ben jij Italiaans?
   it: Sei italiano? (sei tu italiano)
   pron.it: bèn yèi itali*a‣ns*?
+  en: Are you Italian?
+  pron.en: behn yehï eetalee*a‣ns*?
 - Ja, uit Milaan. En jij?
   it: Sì, di Milano (da Milano). E tu?
   pron.it: ya‣, œit mi*la‣n*. èn yèi?
+  en: Yes, from Milan. And you?
+  pron.en: ya‣, œït mee*la‣n*. ehn yehï?
 - Ik ben Nederlands. Uit Utrecht.
   it: Io sono olandese. Di Utrecht.
   pron.it: Ig bè *ne‣*dërlants. œit *œ*trèχt.
+  en: I'm Dutch. From Utrecht.
+  pron.en: ig beh *nay‣*dërlants. œït *œ*trehχt.
 - Utrecht? Dat is wel ver.
   it: Utrecht? È lontano (quello è lontano).
   pron.it: *œ*trèχt? dat Is wèl vèr.
+  en: Utrecht? That's quite far.
+  pron.en: *œ*trehχt? dat iss wehl vehr.
 - Ja, het is ver, maar ik ben blij.
   it: Sì, è lontano, ma sono contenta.
   pron.it: ya‣, ët Is fèr, ma‣r Ig bèn blèi.
+  en: Yes, it's far, but I'm happy.
+  pron.en: ya‣, ët iss fehr, ma‣r ig behn blehï.
 - Aangenaam, Eva.
   it: Piacere, Eva (gradevole, Eva).
   pron.it: anχë*na‣m*, *e‣*va.
+  en: Pleased to meet you, Eva (pleasant, Eva).
+  pron.en: anχë*na‣m*, *ay‣*va.
 
 sounds.it:
 1. Le lettere ij, come in jij, sono un dittongo: una e aperta che scivola verso la i, a metà strada tra il nostro "ei" e il nostro "ai". La pronuncia figurata lo scrive èi: jij si dice yèi.
 2. La j olandese si legge come la i di ieri, e la pronuncia figurata la scrive y: ja (ya‣), jij (yèi). Non è mai la g di gelato. La I maiuscola di Ik (ik) non è una maiuscola: segna la i breve e rilassata dell'olandese, a metà tra la nostra i e la è.
 3. In Italiaans e aangenaam le due a si leggono come una a sola: lunga nella sillaba con l'accento, itali*a‣ns*, e più breve fuori dall'accento, anχë*na‣m*. Ritrovi la χ di gola della lezione 1 dentro la parola, e la ë debole nella sillaba senza voce.
+
+sounds.en:
+1. The letters ij, as in jij, are a diphthong: the e of bed gliding into a quick y, wider than the ay of day. The figured line writes it ehï: jij is yehï. Keep it apart from the steady ay‣ of Eva, *ay‣*va.
+2. The Dutch j is read like the y of yes, and the figured line writes it y: ja (ya‣), jij (yehï). It is never the j of jam.
+3. In Italiaans and aangenaam the two a's are one long a, held in the stressed syllable: eetalee*a‣ns*, anχë*na‣m*; out of the stress it is short. The χ of lesson 1 comes back inside aangenaam, and the weak ë in the syllable without stress.
 
 notes.it:
 1. Hallo, hoi: hallo è il saluto per tutti, a ogni ora; hoi è più amichevole, il nostro "ciao" quando si arriva. Per salutare chi conosci poco, o al mattino, va bene anche goedemorgen (lezione 1).
@@ -121,64 +185,105 @@ notes.it:
 6. En jij?: en vuol dire e, e en jij? è "e tu?". Jij qui è in fondo alla frase e porta la voce: si dice pieno, yèi.
 7. Aangenaam: piacere, letteralmente "gradevole". Si dice quando ci si presenta, di solito stringendo la mano, una volta sola: la volta dopo si dice hoi o hallo.
 
+notes.en:
+1. Hallo, hoi: hallo is "hello", for everyone at any time of day; hoi is friendlier, like "hi". With people you hardly know, or in the morning, goedemorgen (lesson 1) works too.
+2. Ik ben: I am. Ik is "I", but unlike English I it has a small letter, except at the start of a sentence. Ben comes from the verb zijn, "to be".
+3. Ben jij Italiaans?: jij is "you" for a friend, someone your age, a child. To ask a question Dutch puts the verb first, as English does with "are you?": jij bent (you are) becomes ben jij? (are you?). Notice that bent loses its t when jij comes after it: this is a rule for every verb, not a whim.
+4. Italiaans, Nederlands: nationalities and languages have a capital letter, as in English. Italiaans is Italian, the person and the language; Nederlands is Dutch, the person and the language. The word does not change: Eva is Nederlands, Luca is Italiaans. Watch out: Dutch is Nederlands; Duits means German.
+5. Uit Milaan, uit Utrecht: uit means "from" when you say where you come from: ik ben uit Utrecht, I'm from Utrecht. It is also the word for "out". Many cities have a Dutch name: Milaan is Milan. The sound of uit, œït, is new to English ears: œ (the vowel of British hurt with rounded lips) gliding into a quick y.
+6. En jij?: en is "and", and en jij? is "and you?". Jij comes at the end here and carries the voice, so it is said in full: yehï.
+7. Aangenaam: pleased to meet you, literally "pleasant". It is said when you are introduced, usually with a handshake, and only once: the next time you meet, you say hoi or hallo.
+
 ex1:
 - Hallo, ik ben Eva.
   it: Ciao, sono Eva.
+  en: Hello, I'm Eva.
 - Ben jij Nederlands?
   it: Sei olandese?
+  en: Are you Dutch?
 - Ja. En jij?
   it: Sì. E tu?
+  en: Yes. And you?
 - Ik ben Italiaans, uit Milaan.
   it: Sono italiano, di Milano.
+  en: I'm Italian, from Milan.
 - Aangenaam, Luca.
   it: Piacere, Luca.
+  en: Pleased to meet you, Luca.
 
 ex2:
 - Ik [ben] Italiaans, en [jij]?
   it: Sono italiano, e tu?
+  en: I'm Italian, and you? (to a friend)
 - [Ben] jij Italiaans?
   it: Sei italiano?
+  en: Are you Italian? (to a friend)
 - Ben jij [uit] Milaan?
   it: Sei di Milano?
+  en: Are you from Milan?
 - [Aangenaam], Eva.
   it: Piacere, Eva.
+  en: Pleased to meet you, Eva.
 
 culture.it:
 Noi diciamo spesso Olanda, ma il paese si chiama Nederland, i Paesi Bassi: Holland è solo una parte, le due province di Noord-Holland e Zuid-Holland, con Amsterdam, Rotterdam e L'Aia. Gli abitanti di Utrecht o di Groninga, che non sono in Holland, preferiscono sentirsi dire Nederland, e anche il governo usa questo nome. Quando ci si presenta, ci si stringe la mano e si dice il proprio nome, anche solo quello, senza nient'altro: "Eva." "Luca." Tra amici e in famiglia, invece, ci si saluta con tre baci sulle guance, non due come da noi: destra, sinistra, destra. Ma tra persone appena presentate, la mano basta: Aangenaam.
 
+culture.en:
+English speakers often say Holland, but the country is called Nederland, the Netherlands: Holland is only part of it, the two provinces of North Holland and South Holland, with Amsterdam, Rotterdam and The Hague. People from Utrecht or Groningen, which are not in Holland, prefer to hear the Netherlands, and the government uses that name too. When people are introduced, they shake hands and say their name, sometimes nothing more: "Eva." "Luca." Among friends and family, people greet each other with three kisses on alternate cheeks. Between people who have just met, a handshake is enough: Aangenaam.
+
 == 3 A1
 numeral: Derde les
 numeral.pron.it: *dèr*dë lès
+numeral.pron.en: *dehr*dë lehss
 title: Hoe gaat het?
 title.it: Come va?
+title.en: How are you?
 
 voices: f m f m f m f
 dialogue:
 - Goedemorgen! Hoe gaat het met jou?
   it: Buongiorno! Come stai? (come va la cosa con te)
   pron.it: χudë*mor*χë! hu χa‣t ët mèt yau?
+  en: Good morning! How are you (how goes it with you)?
+  pron.en: χoodë*mOr*χë! hoo χa‣t ët meht yow?
 - Niet zo goed. Ik heb slecht geslapen.
   it: Non tanto bene. Ho dormito male.
   pron.it: nit so‣ χut. Ik hèp slèχt χë*sla‣*pë.
+  en: Not so good. I slept badly.
+  pron.en: neet soh‣ χoot. ik hehp slehχt χë*sla‣*pë.
 - Dat is helemaal niet goed.
   it: Non va per niente bene.
   pron.it: dat Is helë*ma‣l* nit χut.
+  en: That's not good at all.
+  pron.en: dat iss haylë*ma‣l* neet χoot.
 - Nee, ik ben erg moe.
   it: No, sono molto stanco.
   pron.it: ne‣, Ig bèn èrχ mu.
+  en: No, I'm very tired.
+  pron.en: nay‣, ig behn ehrχ moo.
 - O, wat jammer. Koffie? Met melk?
   it: Oh, che peccato. Un caffè? Con latte?
   pron.it: o‣, wat *ya*mër. *ko*fi? mèt mèlk?
+  en: Oh, what a shame. Coffee? With milk?
+  pron.en: oh‣, wat *ya*mër. *kO*fee? meht mehlk?
 - Ja, lekker. Een grote, met melk, graag.
   it: Sì, volentieri. Uno grande, con latte, per favore (uno grande con latte).
   pron.it: ya‣, *lè*kër. ën *χro‣*të, mèt mèlk, χra‣χ.
+  en: Yes, lovely. A large one, with milk, please.
+  pron.en: ya‣, *leh*kër. ën *χroh‣*të, meht mehlk, χra‣χ.
 - Komt eraan.
   it: Arriva (viene verso qui).
   pron.it: komt è*ra‣n*.
+  en: It's coming.
+  pron.en: kOmt eh*ra‣n*.
 
 sounds.it:
 1. La o di grote è lunga, come in groot: si tiene più a lungo della o breve di koffie. In grote la sillaba finisce con la vocale, e la vocale resta lunga: la regola la vedremo nella lezione di ripasso.
 2. La ch di slecht è la stessa χ della lezione 1: si soffia raschiando in fondo alla gola, e non si addolcisce mai in fine di parola. Non dirla come la c di ciao.
+
+sounds.en:
+1. The o of groot and grote is long: χroh‣t and *χroh‣*të are held longer than the short O of koffie (*kO*fee). In grote the syllable ends in its vowel, and the vowel stays long.
+2. The ch of slecht (slehχt) is the same χ as in lesson 1: breathe out hard at the back of the throat, and never soften it at the end of a word. Do not say it as the ch of church.
 
 notes.it:
 1. Hoe gaat het met jou?: gaan vuol dire andare, e hoe gaat het? è "come va?", alla lettera "come va la cosa". Met vuol dire con, come in met melk (lezione 1), e dopo met la parola per tu non è jij ma jou: met jou, con te.
@@ -188,60 +293,96 @@ notes.it:
 5. Koffie?: una domanda di una parola sola, con la voce che sale, come Met melk? nella lezione 1. In olandese basta una parola per fare un'offerta.
 6. Ja, lekker. Een grote: lekker vuol dire buono, gustoso, ma qui è "volentieri". L'aggettivo grote prende il posto del nome: uno grande, cioè un caffè grande (in olandese si pensa a un kopje, una tazza). La -e finale dell'aggettivo la vedremo più avanti.
 
+notes.en:
+1. Hoe gaat het met jou?: gaan means "to go", and hoe gaat het? is "how are you?", word for word "how goes it?", close to English "how's it going?". Met means "with", as in met melk (lesson 1), and after met the word for "you" is not jij but jou: met jou, "with you".
+2. Niet zo goed: "not so good", the same words in the same order as English. The answer is often shortened to goed, "good" or "fine", as in lesson 1.
+3. Ik heb slecht geslapen: "I slept badly". The Dutch perfect (heb ... geslapen, "have slept") is the everyday past for a finished event, where English uses the simple past. Heb stands second in the sentence, and the past participle geslapen goes to the end.
+4. Wat jammer: wat is "what" and jammer is "a shame". Together they are one set phrase, "what a shame", said as one unit.
+5. Koffie?: one word, said with a rising voice, is already an offer, as in English: "Coffee?" It works like Met melk? in lesson 1.
+6. Ja, lekker. Een grote: lekker means "tasty" of food, but as an answer it means "lovely". Een grote is "a large one": the noun is left out, as in English, and the adjective takes an -e because the coffee, de koffie, is a de-word. English adjectives never change.
+
 ex1:
 - Hoe gaat het?
   it: Come va?
+  en: How are you?
 - Niet zo goed.
   it: Non tanto bene.
+  en: Not so good.
 - Ik heb slecht geslapen.
   it: Ho dormito male.
+  en: I slept badly.
 - Wat jammer!
   it: Che peccato!
+  en: What a shame!
 - Ja, lekker. Een grote.
   it: Sì, volentieri. Uno grande.
+  en: Yes, lovely. A large one.
 
 ex2:
 - [Hoe] gaat het?
   it: Come va?
+  en: How are you?
 - Ik heb [goed] geslapen.
   it: Ho dormito bene.
+  en: I slept well.
 - O, [wat] jammer.
   it: Oh, che peccato.
+  en: Oh, what a shame.
 - [Ja], lekker.
   it: Sì, volentieri.
+  en: Yes, lovely.
 - Niet [zo] slecht.
   it: Non tanto male.
+  en: Not so bad.
 
 == 4 A1
 numeral: Vierde les
 numeral.pron.it: *vi‣r*dë lès
+numeral.pron.en: *vee‣r*dë lehss
 title: Waar is het station?
 title.it: Dov'è la stazione?
+title.en: Where is the station?
 
 voices: m f m f m f
 dialogue:
 - Pardon, ik zoek het station in Utrecht.
   it: Scusi, cerco la stazione di Utrecht.
   pron.it: par*don*, Ik suk ët sta*scion* In *œ*trèχt.
+  en: Excuse me, I'm looking for the station in Utrecht.
+  pron.en: par*dOn*, ik sook ët sta*shOn* in *œ*trehχt.
 - Het station? Daar, links. Naast de bank.
   it: La stazione? Lì, a sinistra. Accanto alla banca.
   pron.it: ët sta*scion*? da‣r, lInks. na‣s dë bank.
+  en: The station? There, on the left. Next to the bank.
+  pron.en: ët sta*shOn*? da‣r, links. na‣s dë bank.
 - Is het ver? Volgens mij wel.
   it: È lontano? Secondo me sì.
   pron.it: Is ët fèr? *vol*χëns mèi wèl.
+  en: Is it far? I think so.
+  pron.en: iss ët fehr? *vOl*χëns mehï wehl.
 - Nee, vijf minuten, zo ver is het niet.
   it: No, cinque minuti, non è così lontano (no, cinque minuti, non è tanto lontano).
   pron.it: ne‣, vèif *mi*nütë, zo‣ vèr Is ët nit.
+  en: No, five minutes, it's not that far.
+  pron.en: nay‣, vehïf *mee*nütë, zoh‣ vehr iss ët neet.
 - Ah, goed. Dank u wel voor de hulp!
   it: Ah, bene. Grazie mille per l'aiuto!
   pron.it: ah, χut. dank ü wèl vo‣r dë hœlp!
+  en: Ah, good. Thank you very much for the help!
+  pron.en: ah, χoot. dank ü wehl voh‣r dë hœlp!
 - Graag gedaan.
   it: Di niente (volentieri fatto).
   pron.it: χra‣ χë*da‣n*.
+  en: You're welcome (gladly done).
+  pron.en: χra‣ χë*da‣n*.
 
 sounds.it:
 1. La ij di vijf è il dittongo di jij (lezione 2): èi, come in "vèif". La v di vijf e di ver è quasi una f, un po' sorda: non la dire come la v dolce di "vino".
 2. Alla fine di minuten la n non si sente: la -en finale si dice ë, una vocale debole. La parola si ferma sulla e debole, senza una n.
+
+sounds.en:
+1. The ij of vijf is the diphthong of jij (lesson 2): vehïf, the e of bed gliding into a quick y. The v of vijf and ver is almost an f, often half an f: do not say it as the v of very.
+2. At the end of minuten the n is not said: the final -en is said ë, a weak vowel, and the word stops on that weak ë without an n.
 
 notes.it:
 1. Pardon, ik zoek: pardon serve per attirare l'attenzione, come il nostro "scusi". Ik zoek è "cerco": zoeken è il verbo, e zoek è la forma che si usa con ik. Il presente si spiega nella lezione 5.
@@ -252,69 +393,113 @@ notes.it:
 6. Vijf minuten: minuten è il plurale di minuut con la fine -en, e anche qui la n non si dice. Lo riprenderemo nella lezione 6, con gli altri plurali.
 7. Dank u wel, graag gedaan: u è il lei di cortesia, e dank u wel è il nostro "grazie mille", come nella lezione 1. Graag gedaan è la risposta dopo il grazie, il nostro "prego" (di niente): non si dice alstublieft, che è per offrire qualcosa.
 
+notes.en:
+1. Pardon, ik zoek: pardon means "excuse me" and is said to get someone's attention. Ik zoek is "I'm looking for" or "I look for": the verb is zoeken, and zoek is the form used with ik.
+2. Het station: Dutch has two words for "the": het for station and de for bank. English has one, so learn each noun with its article: het station, de bank.
+3. Daar, links: daar is "there", links is "on the left", and rechts is "on the right". It is a short answer with no verb, and English gives directions the same way: "There, on the left."
+4. Naast de bank: naast is "next to", and bank is "bank", the place that holds money. The word de bank also means a bench in a park and a sofa at home.
+5. Is het ver?: as in English "Is it far?", a yes or no question puts the verb first: is comes before het. Ver means "far".
+6. Vijf minuten: minuten is the plural of minuut, "minute", with the ending -en. The n is not said (see the sounds).
+7. Dank u wel, graag gedaan: u is the polite "you", and dank u wel is "thank you very much", as in lesson 1. Graag gedaan is the answer to thanks, "you're welcome", literally "gladly done". It is not alstublieft, which is for offering something.
+
 ex1:
 - Pardon!
   it: Scusi!
+  en: Excuse me!
 - Daar, links.
   it: Lì, a sinistra.
+  en: There, on the left.
 - Naast de bank.
   it: Accanto alla banca.
+  en: Next to the bank.
 - Is het ver?
   it: È lontano?
+  en: Is it far?
 - Graag gedaan.
   it: Di niente.
+  en: You're welcome.
 
 ex2:
 - De bank is [daar], links.
   it: La banca è lì, a sinistra.
+  en: The bank is there, on the left.
 - Ik [zoek] het station.
   it: Cerco la stazione.
+  en: I'm looking for the station.
 - Het station is [naast] de bank.
   it: La stazione è accanto alla banca.
+  en: The station is next to the bank.
 - Is de bank [ver]?
   it: È lontana la banca?
+  en: Is the bank far?
 - [Graag] gedaan.
   it: Di niente.
+  en: Gladly done.
 
 culture.it:
 Nei Paesi Bassi le biciclette hanno una corsia tutta loro, il fietspad, spesso di asfalto rosso e separata da quella delle auto. Il fietspad non è un marciapiede: è la pista dei ciclisti, e a piedi non ci si cammina. Per chiedere la strada basta dire pardon, e la risposta è spesso una sola parola con il dito puntato: daar, là.
 
+culture.en:
+In the Netherlands bicycles have a lane of their own, the fietspad, often of red asphalt and separate from the car lanes. A fietspad is not a pavement (American: sidewalk): it is the cyclists' track, and you do not walk on it. To ask the way it is enough to say pardon, and the answer is often a single word with a pointing finger: daar, "there".
+
 == 5 A1
 numeral: Vijfde les
 numeral.pron.it: *vèiv*dë lès
+numeral.pron.en: *vehïv*dë lehss
 title: Woon je in Amsterdam?
 title.it: Abiti ad Amsterdam?
+title.en: Do you live in Amsterdam?
 
 voices: f m f m f m f m
 dialogue:
 - Woon je in Amsterdam?
   it: Abiti ad Amsterdam?
   pron.it: wo‣n yë In amstër*dam*?
+  en: Do you live in Amsterdam?
+  pron.en: woh‣n yë in amstër*dam*?
 - Nee, ik woon in Leiden. En jij?
   it: No, abito a Leida. E tu?
   pron.it: ne‣, Ik wo‣n In *lèi*dë. èn yèi?
+  en: No, I live in Leiden. And you?
+  pron.en: nay‣, ik woh‣n in *lehï*dë. ehn yehï?
 - In Rome. Maar ik werk hier een jaar.
   it: A Roma. Ma lavoro qui per un anno (lavoro qui un anno).
   pron.it: In *ro‣*më. ma‣r Ik wèrk hi‣r ën ya‣r.
+  en: In Rome. But I'm working here for a year.
+  pron.en: in *roh‣*më. ma‣r ik wehrk hee‣r ën ya‣r.
 - Vind je Amsterdam mooi?
   it: Trovi bella Amsterdam?
   pron.it: vInt yë amstër*dam* mo‣i?
+  en: Do you find Amsterdam beautiful?
+  pron.en: vint yë amstër*dam* moh‣ï?
 - Ja, ik vind het hier wel mooi.
   it: Sì, qui la trovo proprio bella.
   pron.it: ya‣, Ik fInt ët hi‣r wèl mo‣i.
+  en: Yes, I do find it beautiful here.
+  pron.en: ya‣, ik fint ët hee‣r wehl moh‣ï.
 - Geweldig! Fijn om te horen.
   it: Fantastico! Che bello sentirlo.
   pron.it: χë*wèl*dëχ! fèin om të *ho‣*rë.
+  en: Wonderful! Good to hear.
+  pron.en: χë*wehl*dëχ! fehïn Om të *hoh‣*rë.
 - Heel mooi. Maar duur.
   it: Molto bella. Ma cara.
   pron.it: he‣l mo‣i. ma‣r dü‣r.
+  en: Very beautiful. But expensive.
+  pron.en: hay‣l moh‣ï. ma‣r dü‣r.
 - Net als Rome.
   it: Proprio come Roma.
   pron.it: nèt als *ro‣*më.
+  en: Just like Rome.
+  pron.en: neht als *roh‣*më.
 
 sounds.it:
 1. La oo di woon e di mooi è lunga e chiusa: si dice wo‣n e mo‣i, con la bocca quasi tonda. Non è la o breve di koffie: la differenza tra le due la senti a ogni parola.
 2. La w di woon e di werk non è la nostra v né la w inglese: il labbro di sotto sfiora appena i denti, senza strisciare. Il suono è più dolce della v italiana.
+
+sounds.en:
+1. The oo of woon and mooi is long: woh‣n and moh‣ï, with the lips almost round. It is not the short O of koffie (*kO*fee): you hear the difference in every word.
+2. The w of woon and werk is not the English w, and not the v of very: the lower lip touches the upper teeth lightly, softer than v, and the lips do not round as for the w of we.
 
 notes.it:
 1. Woon je in Amsterdam?: wonen vuol dire abitare. Ik woon è "io abito", e jij woont è "tu abiti": la -t cade quando je viene dopo il verbo, come in ben jij (lezione 2). Per questo la domanda dice woon je?, con la -t caduta.
@@ -324,75 +509,122 @@ notes.it:
 5. Heel mooi. Maar duur: heel davanti a un aggettivo vuol dire "molto", come in heel mooi. Duur è "caro" (il prezzo): non va confuso con l'italiano duro, che in olandese è hard. Maar qui è il nostro "ma"; più avanti vedrai che può voler dire anche "solo".
 6. Net als Rome: net als vuol dire "proprio come", "come": net als Rome è "come Roma". Lo puoi usare per paragonare due cose: net als jij, come te.
 
+notes.en:
+1. Woon je in Amsterdam?: wonen means "to live", and ik woon is "I live". Jij woont, "you live", loses its -t when je comes after the verb, as in ben jij (lesson 2): so the question is woon je?
+2. Nee, ik woon in Leiden: in before a city means "in", as in English: woon in Leiden is "I live in Leiden". The verb changes with the person: ik woon, jij woont, hij woont.
+3. In Rome. Maar ik werk hier een jaar: maar is "but", and after it the verb comes straight after the subject ik. Hier is "here". Een jaar is "a year": Dutch puts no preposition before a period of time, where English says "for a year".
+4. Vind je Amsterdam mooi?: vind je is "do you find". Jij vindt, "you find", loses its -t when je comes after the verb, as in woon je. Vinden is "to find", and with an adjective such as mooi it means "to find something beautiful".
+5. Heel mooi. Maar duur: heel before an adjective means "very", as in heel mooi, "very beautiful". Duur means "expensive", said of a price.
+6. Net als Rome: net als means "just like" or "like". Net als Rome is "just like Rome". You can use it to compare two things: net als jij, "like you".
+
 ex1:
 - Ik woon in Leiden.
   it: Abito a Leida.
+  en: I live in Leiden.
 - Ik werk hier een jaar.
   it: Lavoro qui per un anno.
+  en: I'm working here for a year.
 - Vind je Amsterdam mooi?
   it: Trovi bella Amsterdam?
+  en: Do you find Amsterdam beautiful?
 - Heel mooi, maar duur.
   it: Molto bella, ma cara.
+  en: Very beautiful, but expensive.
 - Net als Rome.
   it: Proprio come Roma.
+  en: Just like Rome.
 
 ex2:
 - Woon [je] in Rome?
   it: Abiti a Roma?
+  en: Do you live in Rome? (to a friend)
 - Ik [werk] hier.
   it: Lavoro qui.
+  en: I'm working here.
 - Vind je Leiden [mooi]?
   it: Trovi bella Leida?
+  en: Do you find Leiden beautiful?
 - Het is heel [duur].
   it: È molto cara.
+  en: It's very expensive.
 - [Net] als Rome.
   it: Proprio come Roma.
+  en: Just like Rome.
 
 culture.it:
 Amsterdam, Rotterdam, L'Aia e Utrecht formano la Randstad, l'area urbana dell'ovest dei Paesi Bassi: le città sono vicine l'una all'altra, e in treno si va da una all'altra in meno di un'ora. Per questo molti olandesi abitano in una città e lavorano in un'altra. I treni sono frequenti, e il pendolare è una figura comune, non un'eccezione.
 
+culture.en:
+Amsterdam, Rotterdam, The Hague and Utrecht make up the Randstad, the urban area of the west of the Netherlands: the cities are close to one another, and by train you can get from one to another in less than an hour. That is why many Dutch people live in one city and work in another. Trains are frequent, and the commuter is a common figure, not an exception.
+
 == 6 A1
 numeral: Zesde les
 numeral.pron.it: *zèz*dë lès
+numeral.pron.en: *zehz*dë lehss
 title: Twee stroopwafels
 title.it: Due stroopwafel
+title.en: Two stroopwafels
 
 voices: f m f m f m f m f m
 dialogue:
 - Goedemorgen! Twee stroopwafels, alstublieft.
   it: Buongiorno! Due stroopwafel, per favore.
   pron.it: χudë*mor*χë! twe‣ *stro‣p*wafëls, alstü*blift*.
+  en: Good morning! Two stroopwafels, please.
+  pron.en: χoodë*mOr*χë! tway‣ *stroh‣p*wafëls, alstü*bleeft*.
 - Ja, twee stroopwafels, mevrouw.
   it: Sì, due stroopwafel, signora.
   pron.it: ya‣, twe‣ *stro‣p*wafëls, më*vrau*.
+  en: Yes, two stroopwafels, madam.
+  pron.en: ya‣, tway‣ *stroh‣p*wafëls, më*vrow*.
 - Ja, dat is goed, dank u wel.
   it: Sì, va bene, grazie mille.
   pron.it: ya‣, dat Is χut, dank ü wèl.
+  en: Yes, that's fine, thank you very much.
+  pron.en: ya‣, dat iss χoot, dank ü wehl.
 - Groot of klein?
   it: Grandi o piccole?
   pron.it: χro‣t of klèin?
+  en: Large or small?
+  pron.en: χroh‣t Of klehïn?
 - Groot, alstublieft.
   it: Grandi, per favore.
   pron.it: χro‣t, alstü*blift*.
+  en: Large, please.
+  pron.en: χroh‣t, alstü*bleeft*.
 - Dat is zes euro.
   it: Sono sei euro.
   pron.it: dat I sès *ø‣*ro.
+  en: That's six euros.
+  pron.en: dat i sehss *ø‣*roh.
 - Zes euro? Voor twee koekjes?
   it: Sei euro? Per due biscotti?
   pron.it: zès *ø‣*ro? vo‣r twe‣ *kuk*yës?
+  en: Six euros? For two biscuits?
+  pron.en: zehss *ø‣*roh? voh‣r tway‣ *kook*yëss?
 - Ja, voor twee, mevrouw.
   it: Sì, per due, signora.
   pron.it: ya‣, vo‣r twe‣, më*vrau*.
+  en: Yes, for two, madam.
+  pron.en: ya‣, voh‣r tway‣, më*vrow*.
 - Dat is gek.
   it: Ma dai, è assurdo.
   pron.it: dat Is χèk.
+  en: That's mad.
+  pron.en: dat iss χehk.
 - Mevrouw, het zijn geen koekjes. Het zijn stroopwafels.
   it: Signora, non sono biscotti (sono nessun biscotto). Sono stroopwafel.
   pron.it: më*vrau*, ët sèin χe‣n *kuk*yës. ët sèin *stro‣p*wafëls.
+  en: Madam, they're not biscuits. They're stroopwafels.
+  pron.en: më*vrow*, ët sehïn χay‣n *kook*yëss. ët sehïn *stroh‣p*wafëls.
 
 sounds.it:
 1. La oo di stroop è lunga e chiusa, come in woon: stro‣p, con la bocca quasi tonda. Non è la o breve di koffie (lezione 1).
 2. Nei plurali stroopwafels e koekjes la e delle sillabe finali è debole, ë: si dice appena, come la -en di minuten (lezione 4), e la parola si chiude in fretta.
+
+sounds.en:
+1. The oo of stroop is long, as in woon (lesson 5): stroh‣p, with the lips almost round. It is not the short O of koffie (*kO*fee, lesson 1).
+2. In the plurals stroopwafels and koekjes the e of -fels and -jes is a weak ë, said barely, like the -en of minuten (lesson 4): *stroh‣p*wafëls, *kook*yëss. The word closes quickly.
 
 notes.it:
 1. Twee stroopwafels: le parole in -je fanno il plurale in -s, come koekjes. Il plurale in -en lo hai visto con minuten nella lezione 4. Stroopwafel è il nome di un dolce: la cialda allo sciroppo, che si mangia in tutti i Paesi Bassi.
@@ -402,83 +634,129 @@ notes.it:
 5. Mevrouw: il titolo di signora. Lo usi con una donna che non conosci, come nei negozi. Per un uomo si dice meneer.
 6. Het zijn geen koekjes: het zijn è "sono" al plurale, con het anche per le cose plurali. Geen sostituisce een: "non un biscotto" diventa geen koekje, e geen koekjes è "non biscotti". Lo vedremo nella lezione 17, con niet.
 
+notes.en:
+1. Twee stroopwafels: stroopwafel takes -s in the plural, and so do words ending in -je (koekjes). The plural in -en you saw with minuten (lesson 4). A stroopwafel is a syrup waffle, eaten all over the Netherlands.
+2. Groot of klein?: groot is "large" and klein is "small". Both are adjectives. Standing alone, after is or as an answer, they take no ending: Groot., with no -e.
+3. Dat is zes euro: the numbers from 6 to 20 are zes, zeven, acht, negen, tien, elf, twaalf, dertien, veertien, vijftien, zestien, zeventien, achttien, negentien, twintig. After a number Dutch keeps euro in the singular, zes euro, where English adds an s: "six euros".
+4. Voor twee koekjes?: koekje is "biscuit", and the English word cookie comes from it. Voor is "for". Dutch uses the ending -je all the time, as English -let does in piglet, also where nothing is small: koekjes are ordinary biscuits.
+5. Mevrouw: "madam", said to a woman you do not know, as in a shop.
+6. Het zijn geen koekjes: het zijn is "they are", and Dutch uses het for things in the plural too. Geen means "no" or "not any": geen koekjes is "no biscuits", and het zijn geen koekjes is "they are not biscuits".
+
 ex1:
 - Twee stroopwafels, alstublieft.
   it: Due stroopwafel, per favore.
+  en: Two stroopwafels, please.
 - Groot of klein?
   it: Grandi o piccole?
+  en: Large or small?
 - Dat is zes euro.
   it: Sono sei euro.
+  en: That's six euros.
 - Voor twee koekjes?
   it: Per due biscotti?
+  en: For two biscuits?
 - Mevrouw!
   it: Signora!
+  en: Madam!
 
 ex2:
 - [Twee] koekjes, alstublieft.
   it: Due biscotti, per favore.
+  en: Two biscuits, please.
 - [Groot] of klein?
   it: Grandi o piccole?
+  en: Large or small?
 - Dat is [zes] euro.
   it: Sono sei euro.
+  en: That's six euros.
 - Het zijn [zes] koekjes.
   it: Sono sei biscotti.
+  en: They're six biscuits.
 - Het zijn [stroopwafels].
   it: Sono stroopwafel.
+  en: They're stroopwafels.
 
 culture.it:
 La stroopwafel viene da Gouda, una città della provincia di Zuid-Holland. Sono due cialde sottili unite da uno strato di sciroppo, e si mangiano così, oppure si appoggiano sopra una tazza di caffè: il calore del caffè le ammorbidisce e lo sciroppo si scioglie un poco. Si trovano nei mercati e nelle stazioni, e il caffè e la stroopwafel si mangiano spesso insieme.
 
+culture.en:
+The stroopwafel comes from Gouda, a town in the province of South Holland. It is two thin wafers joined by a layer of syrup, and you eat it as it is, or set it on top of a cup of coffee: the heat of the coffee softens it and the syrup melts a little. You find them at markets and at stations, and coffee and a stroopwafel are often eaten together.
+
 aside.it:
 Domani c'è la lezione di ripasso: niente di nuovo, solo tutto messo in ordine. Prenditi il tempo che serve.
+
+aside.en:
+The next lesson is the revision: nothing new, just everything in order. Take the time you need.
 
 == 7 A1
 kind: revision
 numeral: Zevende les
 numeral.pron.it: *ze‣*vëndë lès
+numeral.pron.en: *zay‣*vëndë lehss
 title: Herhaling
 title.it: Ripasso
+title.en: Revision
 
 dialogue:
 - Pardon, is de koffie hier lekker?
   it: Scusi, il caffè qui è buono?
   pron.it: par*don*, Is dë *ko*fi hi‣r *lè*kër?
+  en: Excuse me, is the coffee here lovely?
+  pron.en: par*dOn*, iss dë *kO*fee hee‣r *leh*kër?
   refs: 1 3 4 5
 - Heel lekker. Maar duur.
   it: Buonissimo. Ma caro.
   pron.it: he‣ *lè*kër. ma‣r dü‣r.
+  en: Very lovely. But expensive.
+  pron.en: hay‣ *leh*kër. ma‣r dü‣r.
   refs: 3 5
 - Duur? Hoe duur?
   it: Caro? Quanto caro?
   pron.it: dü‣r? hu dü‣r?
+  en: Expensive? How expensive?
+  pron.en: dü‣r? hoo dü‣r?
   refs: 3 5
 - Twee euro. Voor een kopje!
   it: Due euro. Per una tazzina!
   pron.it: twe‣ *ø‣*ro. vo‣r ën *kop*yë!
+  en: Two euros. For a cup!
+  pron.en: tway‣ *ø‣*roh. voh‣r ën *kOp*yë!
   refs: 1 6
 - O, dat is niet zo duur.
   it: Oh, non è tanto caro.
   pron.it: o‣, dat Is nit so‣ dü‣r.
+  en: Oh, that's not so expensive.
+  pron.en: oh‣, dat iss neet soh‣ dü‣r.
   refs: 3 5 6
 - Woont u hier?
   it: Lei abita qui?
   pron.it: wo‣nt ü hi‣r?
+  en: Do you live here?
+  pron.en: woh‣nt ü hee‣r?
   refs: 5
 - Nee, ik werk hier een jaar. Ik ben Italiaans.
   it: No, lavoro qui per un anno (lavoro qui un anno). Sono italiano.
   pron.it: ne‣, Ik wèrk hi‣r ën ya‣r. Ig bèn itali*a‣ns*.
+  en: No, I'm working here for a year. I'm Italian.
+  pron.en: nay‣, ik wehrk hee‣r ën ya‣r. ig behn eetalee*a‣ns*.
   refs: 2 5
 - Italiaans? Uit Rome?
   it: Italiano? Di Roma (da Roma)?
   pron.it: itali*a‣ns*? œit *ro‣*më?
+  en: Italian? From Rome?
+  pron.en: eetalee*a‣ns*? œït *roh‣*më?
   refs: 2 5
 - Nee, uit Milaan. En u? Bent u Nederlands?
   it: No, di Milano (da Milano). E lei? Lei è olandese?
   pron.it: ne‣, œit mi*la‣n*. èn ü? bènt ü *ne‣*dërlants?
+  en: No, from Milan. And you? Are you Dutch?
+  pron.en: nay‣, œït mee*la‣n*. ehn ü? behnt ü *nay‣*dërlants?
   refs: 1 2
 - Nee, ik ben Italiaans. Net als jij!
   it: No, sono italiano. Proprio come te! (qui si passa dal lei al tu)
   pron.it: ne‣, Ig bèn itali*a‣ns*. nèt als yèi!
+  en: No, I'm Italian. Just like you!
+  pron.en: nay‣, ig behn eetalee*a‣ns*. neht als yehï!
   refs: 2 5
 
 notes.it:
@@ -495,7 +773,7 @@ Hai fatto sei lezioni, e hai già in mano le parole per ordinare un caffè, chie
 
 Regola: una vocale è lunga quando è scritta doppia (aa, ee, oo, uu) oppure quando la sillaba finisce con la vocale, come la o di grote (lezione 3). Una vocale seguita da una consonante doppia (koffie) è breve, e lo è anche quando la sillaba finisce in consonante (kopje).
 
-2. Le vocali e i dittonghi incontrati (lezioni 1, 2, 4, 5)
+2. Le vocali e i dittonghi incontrati (lezioni 1, 2, 3, 4, 5, 6)
 
 | Scrittura | Suono | Esempio |
 |---|---|---|
@@ -506,7 +784,7 @@ Regola: una vocale è lunga quando è scritta doppia (aa, ee, oo, uu) oppure qua
 | ou, au | au | jou (3) |
 | eu | ø‣ | euro (6): tra la e e la o, labbra in avanti |
 
-3. Consonanti e accento (lezioni 1, 2, 3, 4, 6)
+3. Consonanti e accento (lezioni 1, 2, 3, 4, 5, 6)
 
 - g e ch: un suono di gola, χ: goedemorgen (1), graag (1), slecht (3). Mai la g di gatto.
 - w: un suono leggero, con il labbro di sotto che sfiora i denti: wat (3), woon (5).
@@ -516,7 +794,7 @@ Regola: una vocale è lunga quando è scritta doppia (aa, ee, oo, uu) oppure qua
 - -en in fine di parola si dice ë, la n non si sente: minuten (4).
 - L'accento cade di solito sulla prima sillaba: koffie (1), Leiden (5), Nederlands (2). Fanno eccezione le parole che vengono da altre lingue, come station (4), che porta l'accento sull'ultima sillaba: sta*scion*.
 
-4. zijn, essere, al presente (lezioni 2, 4, 6)
+4. zijn, essere, al presente (lezioni 2, 4, 6, 7)
 
 | Persona | Forma | Esempio |
 |---|---|---|
@@ -528,7 +806,7 @@ Regola: una vocale è lunga quando è scritta doppia (aa, ee, oo, uu) oppure qua
 
 Ricorda: nel presente la t della forma per jij cade quando je o jij vanno dopo il verbo (ben jij, woon je), e resta con u (bent u, woont u).
 
-5. I pronomi soggetto, pieni e deboli (lezioni 1, 2, 5, 6)
+5. I pronomi soggetto, pieni e deboli (lezioni 1, 5, 7)
 
 | Persona | Forma piena | Forma debole | Esempio |
 |---|---|---|---|
@@ -551,7 +829,7 @@ Quando je o jij vengono dopo il verbo, il verbo perde la -t (woon je); con u la 
 | de | per la maggior parte dei nomi, e per tutti i plurali | de bank (4) |
 | het | per circa un terzo dei nomi, da imparare parola per parola | het station (4) |
 
-Plurali: in -en per minuut, che diventa minuten (4); in -s per le parole che finiscono in -je o in -el, come koekjes (6) e stroopwafels (6). Dopo un numero euro resta singolare: zes euro (6).
+Plurali: in -en per minuut, che diventa minuten (4); in -s per le parole che finiscono in -je e per molte in -el, come koekjes (6) e stroopwafels (6). Dopo un numero euro resta singolare: zes euro (6).
 
 7. I numeri da 1 a 20 (lezioni 1, 4, 6)
 
@@ -572,38 +850,148 @@ Un'ultima cosa: il numero uno si scrive één, con gli accenti, e si dice e‣n;
 
 Chiudiamo la settimana con le parole che hai già in mano: goedemorgen, alstublieft, dank u wel, graag gedaan. Ci vediamo nella lezione 8.
 
+notes.en:
+You have done six lessons, and you already have the words to order a coffee, ask a price and make small talk. You do not need to learn these tables by heart: doubts are normal, and Dutch is learned by listening and speaking, not only from books. Everything is in order here, to come back to when you need it.
+
+1. Long and short vowels (lessons 1, 3, 4, 5, 6)
+
+| Sound | Long (double letter, or one letter at the end of a syllable) | Short (syllable closed by a consonant) |
+|---|---|---|
+| a | graag (1, long a) | dank (1, short, dark a) |
+| e | heel (5) | melk (1), ver (2) |
+| o | groot (6), mooi (5), stroop (6) | koffie (1), kopje (1) |
+| u | duur (5) | (no example yet) |
+
+Rule: a vowel is long when it is written double (aa, ee, oo, uu), or when its syllable ends in the vowel, as the o of grote (lesson 3). A vowel followed by a double consonant (koffie) is short, and so is one whose syllable ends in a consonant (kopje). Length changes the word, as in English bit and beat.
+
+2. Vowels and diphthongs met so far (lessons 1 to 6)
+
+| Spelling | Sound | Example |
+|---|---|---|
+| oe | oo, as in food | goedemorgen (1) |
+| ij, ei | ehï, the e of bed gliding into a quick y | jij (2), vijf (4), Leiden (5), klein (6) |
+| ui | œï, a sound English does not have | uit (2) |
+| ie | ee, short; ee‣, long before r | hier (5): hee‣r |
+| ou, au | ow, as in now | jou (3) |
+| eu | ø‣, lips rounded as for oh, tongue as for ay | euro (6): *ø‣*roh |
+
+3. Consonants and stress (lessons 1 to 6)
+
+- g and ch: one sound made in the throat, χ: goedemorgen (1), graag (1), slecht (3). Never the g of go.
+- w: a soft sound, the lower lip lightly on the upper teeth: wat (3), woon (5). Not the w of we.
+- v: almost an f, often half an f: vijf (4), ver (2).
+- z: the z of zoo, not the s of see: zes (6).
+- sch: an s followed by χ, never sk or sh (no example yet).
+- -en at the end of a word is said ë, and the n is not said: minuten (4).
+- The stress usually falls on the first syllable: koffie (1), Leiden (5), Nederlands (2). Station (4) is stressed on its last syllable, unlike English: sta*shOn*.
+
+4. zijn, to be, in the present (lessons 2, 4, 6, 7)
+
+| Person | Form | Example |
+|---|---|---|
+| I | ben | Ik ben Eva (2) |
+| you, to a friend | bent | Ben jij Italiaans? (2: the -t drops in the question: ben jij) |
+| you, formal | bent | Bent u Nederlands? (7: the -t stays) |
+| he, she, it | is | Is het ver? (4) |
+| we, you (plural), they | zijn | Het zijn stroopwafels (6): the plural form |
+
+Remember: in the present the -t of the jij form drops when je or jij comes after the verb (ben jij, woon je), and stays with u (bent u, woont u).
+
+5. Subject pronouns, full and weak (lessons 1, 5, 7)
+
+| Person | Full form | Weak form | Example |
+|---|---|---|---|
+| I | ik | ik | Ik woon in Leiden (5) |
+| you, to a friend | jij | je | Woon je in Amsterdam? (5) |
+| you, formal | u | u | Dank u wel (1), Woont u hier? (7) |
+| he | hij | hij | (no example yet) |
+| she | zij | ze | (no example yet) |
+| we | wij | we | (no example yet) |
+| you, plural | jullie | jullie | (no example yet) |
+| they | zij | ze | (no example yet) |
+
+When je or jij comes after the verb, the verb loses its -t (woon je); with u it keeps it (woont u). English has one "you" where Dutch has jij or je, u and jullie.
+
+6. een, de, het, and the plurals (lessons 1, 4, 6)
+
+| Article | Use | Example |
+|---|---|---|
+| een | a, an (for every noun) | een kopje koffie (1) |
+| de | most nouns, and all plurals | de bank (4) |
+| het | the other nouns; learn each one with its article | het station (4) |
+
+English has one "the", Dutch has de and het. Plurals: in -en, as minuut becomes minuten (4); in -s for words ending in -je, as koekjes (6), and in -el, as stroopwafels (6). After a number, euro stays singular: zes euro (6), "six euros".
+
+7. The numbers 1 to 20 (lessons 1, 4, 6)
+
+| Number | Dutch | Number | Dutch |
+|---|---|---|---|
+| 1 | één | 11 | elf |
+| 2 | twee | 12 | twaalf |
+| 3 | drie | 13 | dertien |
+| 4 | vier | 14 | veertien |
+| 5 | vijf | 15 | vijftien |
+| 6 | zes | 16 | zestien |
+| 7 | zeven | 17 | zeventien |
+| 8 | acht | 18 | achttien |
+| 9 | negen | 19 | negentien |
+| 10 | tien | 20 | twintig |
+
+One last thing: the number one is written één, with the accents, and said ay‣n; the article een is said ën (lesson 1).
+
+The week closes with the words you already have: goedemorgen, alstublieft, dank u wel, graag gedaan.
+
 == 8 A1
 numeral: Achtste les
 numeral.pron.it: *aχt*stë lès
+numeral.pron.en: *aχt*stë lehss
 title: Een kamer voor vannacht
 title.it: Una stanza per stanotte
+title.en: A room for tonight
 voices: m f m f m f m
 
 dialogue:
 - Hallo! Heeft u een kamer voor vannacht? Ik ben moe van de reis.
   it: Salve! Ha una stanza per stanotte? Sono stanco del viaggio (sono stanco dal viaggio).
   pron.it: ha*lo‣*! he‣ft ü ën *ka‣*mër vo‣r *va*naχt? Ig bèn mu van dë rèis.
+  en: Hello! Do you have a room for tonight? I'm tired from the journey.
+  pron.en: ha*loh‣*! hay‣ft ü ën *ka‣*mër voh‣r *va*naχt? ig behn moo van dë rehïss.
 - Ja, zeker. Een moment, alstublieft. Voor één persoon?
   it: Sì, certo, un momento, per favore. Per una sola persona?
   pron.it: ya‣, *ze‣*kër. ën mo*mènt*, alstü*blift*. vo‣r e‣n pèr*so‣n*?
+  en: Yes, of course. One moment, please. For one person?
+  pron.en: ya‣, *zay‣*kër. ën moh*mehnt*, alstü*bleeft*. voh‣r ay‣n pehr*soh‣n*?
 - Ja. Is er een douche?
   it: Sì. C'è una doccia? (è là una doccia)
   pron.it: ya‣. Is ër ën dusc'?
+  en: Yes. Is there a shower?
+  pron.en: ya‣. iss ër ën doosh?
 - Ja, en een mooi uitzicht.
   it: Sì, e una bella vista (un bello sguardo-fuori).
   pron.it: ya‣, èn ën mo‣i *œit*zIχt.
+  en: Yes, and a beautiful view.
+  pron.en: ya‣, ehn ën moh‣ï *œït*ziχt.
 - Lekker! Wat mooi! Op de zee?
   it: Ottimo! Che bello! Sul mare?
   pron.it: *lè*kër! wat mo‣i! ob dë ze‣?
+  en: Lovely! How beautiful! Over the sea?
+  pron.en: *leh*kër! wat moh‣ï! Ob dë zay‣?
 - Op de parkeerplaats. Daar is het helemaal rustig.
   it: Sul parcheggio (sul posto-di-parcheggio). Lì è tutto tranquillo (lì è tutto quieto).
   pron.it: ob dë par*ke‣r*plats. da‣r Is ët helë*ma‣l* *rœ*stëχ.
+  en: Over the car park. It's completely quiet there.
+  pron.en: Ob dë par*kay‣r*plats. da‣r iss ët haylë*ma‣l* *rœ*stëχ.
 - Prima. Ik neem hem.
   it: Va bene (prima: ottimo). La prendo (prendo lui).
   pron.it: *pri*ma. Ik ne‣m hèm.
+  en: Fine. I'll take it.
+  pron.en: *pree*ma. ik nay‣m hehm.
 
 sounds.it:
 1. La ui di uitzicht si dice œi: il suono che l'italiano non ha. Lo stesso dittongo lo hai già sentito in uit (lezione 2). Arrotonda le labbra come per dire u, poi la voce scivola verso la i. Non dirla come "ui" italiano, né come "au": ascolta la registrazione e ripeti.
+
+sounds.en:
+1. The ui of uitzicht is œï, a sound English does not have: it is the œ of bus, close to the vowel of British hurt said short with rounded lips and no r, gliding into a quick y. It is the diphthong of uit (lesson 2), figured *œït*ziχt. Do not say it as the "oy" of boy or the "ow" of now: listen to the recording and repeat.
 
 notes.it:
 1. Heeft u een kamer voor vannacht?: hebben vuol dire avere. Heeft è la forma per u, e la t resta, come in bent u (lezione 7). Nella domanda il verbo va per primo, come in Is het ver? (lezione 4). Vannacht è stanotte. Tutte le forme di hebben le vedremo nella lezione di ripasso.
@@ -614,69 +1002,113 @@ notes.it:
 6. Op de zee, op de parkeerplaats: op vuol dire "sul" o "nel" quando si parla di un posto aperto, come il mare o un parcheggio. De zee è il mare, de parkeerplaats è il parcheggio; sono entrambe parole di genere de, come de bank (lezione 4).
 7. Prima. Ik neem hem: prima, qui, vuol dire "va bene, ottimo", non "prima" nel tempo. Nemen vuol dire prendere. Hem vuol dire "lo" o "la" per una parola di genere de: la kamer diventa hem, come de bank (lezione 4) diventa hem. Lo vedremo più avanti.
 
+notes.en:
+1. Heeft u een kamer voor vannacht?: hebben means "to have". Heeft is its form with u, the polite "you", and the t stays, as in bent u (lesson 7). Dutch has no "do" in questions: heeft u een kamer? is "do you have a room?", with the verb first, as in Is het ver? (lesson 4). Vannacht is "tonight", the night to come.
+2. Kamer means "room", and a hotel room is a kamer too. Voor means "for", as in voor twee koekjes (lesson 6).
+3. Voor één persoon?: één, with the accent, is the number "one", said ay‣n. The article een, "a", is said ën (lesson 1). Here it is the number: "one person".
+4. Is er een douche?: er has no single English word. In is er it is the "there" of "is there a shower?", and the noun comes after it, with een.
+5. Een mooi uitzicht: uitzicht is a het-word, and after een a het-word takes the adjective bare: een mooi uitzicht, "a beautiful view". English adjectives never change; Dutch adds -e in some phrases, but not here.
+6. Op de zee, op de parkeerplaats: op is "on", but of a view English says "over": "over the sea", "over the car park" (a parking lot in American English). De zee (the sea) and de parkeerplaats (the car park) are de-words, like de bank (lesson 4).
+7. Prima. Ik neem hem: prima is an answer meaning "fine" or "great". Nemen means "to take". Hem is "it" for a de-word used as an object: de kamer becomes hem, so ik neem hem is "I'll take it". Hem also means "him".
+
 ex1:
 - Is er een kamer voor één persoon?
   it: C'è una stanza per una sola persona?
+  en: Is there a room for one person?
 - Het uitzicht is heel mooi.
   it: La vista è molto bella.
+  en: The view is very beautiful.
 - Ik neem de kamer met douche.
   it: Prendo la stanza con la doccia.
+  en: I'll take the room with a shower.
 - Prima, dat is goed.
   it: Benissimo, va bene.
+  en: Fine, that's good.
 - Heeft u een douche?
   it: Ha una doccia?
+  en: Do you have a shower?
 
 ex2:
 - [Heeft] u een kamer?
   it: Ha una stanza?
+  en: Do you have a room? (formal)
 - Is er een [kamer] met uitzicht?
   it: C'è una stanza con vista?
+  en: Is there a room with a view?
 - Voor [één] persoon.
   it: Per una sola persona.
+  en: For one person.
 - Het uitzicht is [mooi].
   it: La vista è bella.
+  en: The view is beautiful.
 - Ik [neem] de kamer met uitzicht.
   it: Prendo la stanza con vista.
+  en: I'll take the room with a view.
 
 culture.it:
 Le case olandesi, soprattutto quelle antiche lungo i canali di Amsterdam, sono strette e alte, e le scale interne sono così ripide che somigliano più a una scala a pioli che alla nostra. Per questo i mobili grandi entrano ed escono spesso dalla finestra: in cima alla facciata sporge un gancio di ferro con una carrucola, e il divano sale dalla strada fino al piano di sopra. Molte case antiche lo conservano ancora, e chi lo vede capisce subito che la casa è vecchia.
 
+culture.en:
+Dutch houses, especially the old ones along the canals of Amsterdam, are narrow and tall, and the stairs inside are so steep that they are more like a ladder. So big furniture often goes in and out through the window: at the top of the front an iron hook with a pulley sticks out, and a sofa is hoisted from the street up to the floor above. Many old houses still have one, and anyone who sees it knows at once that the house is old.
+
 == 9 A1
 numeral: Negende les
 numeral.pron.it: *ne‣*χëndë lès
+numeral.pron.en: *nay‣*χëndë lehss
 title: Wat doet je zus?
 title.it: Che lavoro fa tua sorella?
+title.en: What does your sister do?
 voices: m f m f m f m f
 
 dialogue:
 - Wat doet jouw zus?
   it: Che lavoro fa tua sorella? (che fa tua sorella)
   pron.it: wa dut yau zœs?
+  en: What does your sister do?
+  pron.en: wa doot yow zœss?
 - Ze werkt bij een bank, op kantoor.
   it: Lavora in una banca (lavora presso una banca). In ufficio.
   pron.it: zë wèrkd bèi ën bank, op kan*to‣r*.
+  en: She works at a bank, at the office.
+  pron.en: zë wehrkd behï ën bank, Op kan*toh‣r*.
 - Vindt ze haar werk leuk?
   it: Le piace il suo lavoro? (trova lei il suo lavoro divertente)
   pron.it: vInt së ha‣r wèrk lø‣k?
+  en: Does she like her work?
+  pron.en: vint së ha‣r wehrk lø‣k?
 - Nee, niet echt. Ze is altijd moe.
   it: No, non proprio. È sempre stanca.
   pron.it: ne‣, nit èχt. zë Is *al*tèit mu.
+  en: No, not really. She's always tired.
+  pron.en: nay‣, neet ehχt. zë iss *al*tehït moo.
 - Waarom niet? Ze houdt toch van geld?
   it: Perché no? Ama il denaro, no? (tiene pure a denaro)
   pron.it: wa*rom* nit? zë hau toχ fan χèlt?
+  en: Why not? She loves money, doesn't she?
+  pron.en: wa*rOm* neet? zë how tOχ fan χehlt?
 - Ja, ze houdt van geld. Dat is duidelijk.
   it: Sì, ama il denaro (tiene a denaro). È chiaro.
   pron.it: ya‣, zë haut fan χèlt. dat Is *dœi*dëlëk.
+  en: Yes, she loves money. That's obvious.
+  pron.en: ya‣, zë howt fan χehlt. dat iss *dœï*dëlëk.
 - Dat begrijp ik niet, dat is gek. Werk is belangrijk.
   it: Non lo capisco, è strano. Il lavoro è importante.
   pron.it: dad bë*χrèip* Ik nit, dat Is χèk. wèrk Is bë*lang*rèik.
+  en: I don't understand that, that's mad. Work is important.
+  pron.en: dad bë*χrehïp* ik neet, dat iss χehk. wehrk iss bë*lang*rehïk.
 - Maar het is altijd het geld van anderen.
   it: Ma è sempre il denaro degli altri.
   pron.it: ma‣r ët Is *al*tèit ët χèlt fan *an*dërë.
+  en: But it's always other people's money.
+  pron.en: ma‣r ët iss *al*tehït ët χehlt fan *an*dërë.
 
 sounds.it:
 1. La d finale si dice t, come nel goed della lezione 3 (χut). Lo stesso in vindt e houdt: la d si scrive, ma si legge una t sola, e la pronuncia figurata scrive vInt e haut.
 2. La ou di houden si dice au, il suono della au di "auto": un solo suono scritto in due modi, come ij (lezione 2) ed ei (lezione 5).
+
+sounds.en:
+1. The d at the end of a word is said t, as in goed (lesson 1), figured χoot. It is the same in vindt and houdt: the d is written, but a single t is said, figured vint and howt.
+2. The ou of houdt is ow, as in now, never the ow of show. Like ij (lesson 2) and ei (lesson 5), it is one sound written in two ways, ou and au: houdt is figured howt.
 
 notes.it:
 1. Wat doet jouw zus?: doen vuol dire fare. Wat doet ...? chiede il lavoro, alla lettera "che cosa fa?". Zus è la sorella. Jouw è il tuo, davanti a un nome: lo vedremo più avanti, insieme a mijn e haar.
@@ -687,65 +1119,106 @@ notes.it:
 6. Waarom niet? Ze houdt toch van geld?: waarom è perché. Toch, in una domanda, chiede una conferma: "no?", "vero?". Houden van vuol dire amare, voler bene, come in ik hou van je. Non confonderlo con tenere: houden, da solo, vuol dire tenere, e lo vedremo più avanti.
 7. Het geld, van anderen: het geld è il denaro (het è l'articolo che hai visto nella lezione 4, con het station). Altijd vuol dire sempre; anderen sono gli altri, il plurale di ander, con la fine -en che hai visto in minuten (lezione 4). Van vuol dire "di" nel senso del possesso; con le persone lo vedremo più avanti.
 
+notes.en:
+1. Wat doet jouw zus?: doen means "to do". Wat doet ...? asks about someone's job, literally "what does ... do?". Zus is "sister". Jouw means "your" to a friend, and it stands before a noun: jouw zus.
+2. Ze werkt bij een bank: werken means "to work", and werk is its stem, also the noun "work". Bij means "at", as in bij een bank, "at a bank". Bank here means the bank for money; de bank (lesson 4) can also be a sofa. After ze the verb takes -t: werkt.
+3. Ze: the weak form of zij, "she". Said without stress it is zë; zij, said zehï, is the full form, used for emphasis.
+4. Vindt ze haar werk leuk?: vinden with an adjective means "to find": ik vind het hier wel mooi (lesson 5) is "I do find it beautiful here". Iets leuk vinden, "to find something nice", is the usual way to say "to like": vindt ze haar werk leuk? is "does she like her work?". Vindt is the form for ze: the same -t as werkt, written dt. Leuk means "nice", "pleasant", and also "fun".
+5. Nee, niet echt: niet means "not", as in niet zo goed (lesson 3). Echt means "really", so niet echt is "not really".
+6. Waarom niet? Ze houdt toch van geld?: waarom is "why". Toch in a question asks for agreement, like English "doesn't she?". Houden van means "to love" or "to be fond of". Houden on its own means "to hold".
+7. Het geld, van anderen: het geld is "the money"; het is the article you met with het station (lesson 4). Altijd means "always". Anderen is the plural of ander, "other". Van anderen is "other people's": literally "of others".
+
 ex1:
 - Wat doet ze?
   it: Che lavoro fa?
+  en: What does she do?
 - Ze werkt in Leiden.
   it: Lavora a Leida.
+  en: She works in Leiden.
 - Ze houdt van koffie.
   it: Ama il caffè.
+  en: She loves coffee.
 - Dat is niet echt leuk.
   it: Non è proprio piacevole.
+  en: That's not really nice.
 - Het is altijd duur.
   it: È sempre caro.
+  en: It's always expensive.
 
 ex2:
 - Wat [doet] ze in Leiden?
   it: Cosa fa a Leida?
+  en: What does she do in Leiden?
 - Ze [werkt] bij een bank.
   it: Lavora in una banca.
+  en: She works at a bank.
 - Houdt ze [van] haar werk?
   it: Ama il suo lavoro?
+  en: Does she love her work?
 - Ze is [altijd] bij de bank.
   it: È sempre in banca.
+  en: She's always at the bank.
 - Waarom [niet]?
   it: Perché no?
+  en: Why not?
 
 culture.it:
 Nei Paesi Bassi lavorare a tempo parziale è molto comune: quasi la metà dei lavoratori ha un contratto a tempo parziale, e tra le donne la quota è ancora più alta. Chi lavora tre giorni alla settimana non è considerato un caso strano, anzi. Una domanda come "Wat doet jouw zus?" si fa spesso in famiglia e tra amici, senza nessuna curiosità particolare: è solo un modo per parlare.
 
+culture.en:
+In the Netherlands part-time work is very common: it is among the highest rates in Europe, and it is more common among women than among men. Someone who works three days a week is not thought odd at all. A question like "Wat doet jouw zus?" is often asked in the family or among friends, with no particular curiosity: it is just a way to talk.
+
 == 10 A1
 numeral: Tiende les
 numeral.pron.it: *tin*dë lès
+numeral.pron.en: *teen*dë lehss
 title: Is er een apotheek?
 title.it: C'è una farmacia?
+title.en: Is there a chemist's?
 voices: m f m f m f m
 
 dialogue:
 - Ik ben ziek en moe. Is er een apotheek in de buurt?
   it: Sono malato e stanco. C'è una farmacia qui vicino (nel vicinato)?
   pron.it: Ig bèn zik èn mu. Is ër ën apo*te‣k* In dë bü‣rt?
+  en: I'm ill and tired. Is there a chemist's nearby?
+  pron.en: ig behn zeek ehn moo. iss ër ën apO*tay‣k* in dë bü‣rt?
 - Ja, er is er een in de Dorpsstraat. Het is niet ver.
   it: Sì, ce n'è una in Dorpsstraat (nella strada del villaggio). Non è lontano.
-  pron.it: ya‣, ër Is ër ën In dë *dorps*strat.
+  pron.it: ya‣, ër Is ër ën In dë *dorps*strat. ët Is nit fèr.
+  en: Yes, there's one in the Dorpsstraat. It's not far.
+  pron.en: ya‣, ër iss ër ën in dë *dOrps*strat. ët iss neet fehr.
 - Is die op zondag open? Ik ben hier nieuw.
   it: È aperta la domenica? Sono nuovo qui (sono nuovo di qui).
   pron.it: Is di op *son*daχ *o‣*pë? Ig bèn hi‣r niu.
+  en: Is that one open on Sunday? I'm new here.
+  pron.en: iss dee Op *sOn*daχ *oh‣*pë? ig behn hee‣r neew.
 - Op zondag? Hier is op zondag niets open.
   it: La domenica? Qui di domenica non è aperto niente (qui è di domenica niente aperto).
   pron.it: op *son*daχ? hi‣r Is op *son*daχ nits *o‣*pë.
+  en: On Sunday? Nothing is open here on Sunday.
+  pron.en: Op *sOn*daχ? hee‣r iss Op *sOn*daχ neets *oh‣*pë.
 - Wat jammer, dat is moeilijk. Niets? Ook de supermarkt niet?
   it: Che peccato, è difficile. Niente? Neanche il supermercato (anche il supermercato no)?
-  pron.it: nits? o‣g dë *sü*përmarkt nit?
+  pron.it: wat *ya*mër, dat Is *mui*lëk. nits? o‣g dë *sü*përmarkt nit?
+  en: What a shame, that's difficult. Nothing? Not the supermarket either?
+  pron.en: wat *ya*mër, dat iss *mooï*lëk. neets? oh‣g dë *sü*përmarkt neet?
 - Alleen de kerk. Om tien uur, misschien.
   it: Solo la chiesa. Alle dieci, forse (a dieci ore, forse).
   pron.it: a*le‣n* dë kèrk. om tin ü‣r, mIs*χin*.
+  en: Only the church. At ten o'clock, maybe.
+  pron.en: a*lay‣n* dë kehrk. Om teen ü‣r, mis*χeen*.
 - Heeft de kerk ook paracetamol?
   it: La chiesa ha anche il paracetamolo?
   pron.it: he‣f dë kèrk o‣k *pa‣*rassetamol?
+  en: Does the church also have paracetamol?
+  pron.en: hay‣f dë kehrk oh‣k *pa‣*rassaytamOl?
 
 sounds.it:
 1. La ee di apotheek e quella di een sono lunghe e chiuse: apo*te‣k*, come una e tenuta a lungo. La e di er è un'altra cosa: breve e debole, ër. Non allungarla: ascolta le due parole una dopo l'altra, e ripeti.
+
+sounds.en:
+1. The ee of apotheek is long and closed, the ay of day held: apO*tay‣k*. The e of er is another sound, short and weak, ër, so do not stretch it. The article een is weak too: in the sentence it is said ën, not held. Say the two words one after the other, and repeat.
 
 notes.it:
 1. Is er een apotheek in de buurt?: er is vuol dire "c'è", ed è la stessa costruzione di Is er een douche? (lezione 8). In de buurt è "qui vicino", alla lettera "nel vicinato". Apotheek è la farmacia, dove si va con la ricetta del medico. Il drogist vende shampoo e le medicine più comuni, come il paracetamolo: non confonderli.
@@ -756,65 +1229,106 @@ notes.it:
 6. Ook de supermarkt niet?: ook vuol dire anche, e in una frase negativa diventa "neanche". Niet, il "non" che hai già visto nella lezione 3, qui va in fondo alla frase.
 7. Alleen de kerk. Om tien uur: alleen vuol dire solo. Om davanti a un'ora vuol dire "alle": om tien uur è "alle dieci". La parola uur è l'ora; l'orologio lo vedremo più avanti.
 
+notes.en:
+1. Is er een apotheek in de buurt?: er is means "there is", the same construction as Is er een douche? (lesson 8). In de buurt is "nearby", literally "in the neighbourhood". Apotheek is the chemist's (a pharmacy in American English), where prescriptions are filled. A drogist sells shampoo and common medicines such as paracetamol: do not confuse the two.
+2. Ja, er is er een: er has no single English word. Here the second er stands in for apotheek, and the answer is "there's one".
+3. Die means "that", for a de-word, as in de apotheek. With het station (lesson 4) you would say dat. De is the article for most nouns and for every plural; het is for many others, so learn each noun with its article.
+4. Op zondag, hier is op zondag niets open: op with a day means "on", as in English: op zondag is "on Sunday". Hier (lesson 5) means "here". When a word other than the subject opens the sentence, the verb stays second and the subject follows it: hier is op zondag niets open, "here, on Sunday, nothing is open".
+5. Niets: niets means "nothing", and niets open is "nothing open". Niets? on its own repeats the word, as English "Nothing?" does.
+6. Ook de supermarkt niet?: ook means "also", but in a negative sentence it means "not ... either": "not the supermarket either?". Niet, the "not" of lesson 3 (niet zo goed), goes at the end here.
+7. Alleen de kerk. Om tien uur: alleen means "only". Om before an hour means "at": om tien uur is "at ten o'clock". Uur is "hour".
+
 ex1:
 - Is er een kerk in de buurt?
   it: C'è una chiesa qui vicino?
+  en: Is there a church nearby?
 - De bank is op zondag niet open.
   it: La banca non è aperta la domenica.
+  en: The bank isn't open on Sunday.
 - Alleen de kerk is open.
   it: Solo la chiesa è aperta.
+  en: Only the church is open.
 - Ik heb geen koffie.
   it: Non ho caffè.
+  en: I haven't got any coffee.
 - Om tien uur ben ik hier.
   it: Alle dieci sono qui.
+  en: I'm here at ten o'clock.
 
 ex2:
 - Is er een supermarkt in de [buurt]?
   it: C'è un supermercato qui vicino?
+  en: Is there a supermarket nearby?
 - Is de supermarkt op [zondag] open?
   it: Il supermercato è aperto la domenica?
+  en: Is the supermarket open on Sunday?
 - Hier is [geen] apotheek.
   it: Qui non c'è nessuna farmacia.
+  en: There's no chemist's here.
 - Alleen de [kerk].
   it: Solo la chiesa.
+  en: Only the church.
 - Om [tien] uur.
   it: Alle dieci.
+  en: At ten o'clock.
 
 culture.it:
 Nelle grandi città molti negozi restano aperti anche la domenica. Nei piccoli paesi, soprattutto nelle zone della Bijbelgordel, la cintura protestante del paese, la domenica è un giorno di quiete: la gente va in chiesa e molte saracinesche restano abbassate. Chi ha bisogno di una medicina la domenica, nei paesi, spesso deve cercarla fuori dal paese.
 
+culture.en:
+In the big cities many shops stay open on Sundays too. In the small villages, especially in the Bijbelgordel, the Protestant belt of the country, Sunday is a quiet day: people go to church and many shutters stay down. Someone who needs medicine on a Sunday in the villages often has to look for it outside the village.
+
 == 11 A1
 numeral: Elfde les
 numeral.pron.it: *èlv*dë lès
+numeral.pron.en: *ehlv*dë lehss
 title: Kun je koken?
 title.it: Sai cucinare?
+title.en: Can you cook?
 voices: f m f m f m f
 
 dialogue:
 - Welkom, kom binnen! Kun je koken?
   it: Benvenuto, entra! Sai cucinare? (puoi tu cucinare)
   pron.it: *wèl*kom, kom *bI*në! kœn yë *ko‣*kë?
+  en: Welcome, come in! Can you cook?
+  pron.en: *wehl*kOm, kOm *bi*në! kœn yë *koh‣*kë?
 - Ja, een beetje. Pasta. Ik kook graag.
   it: Sì, un po'. Pasta. Cucino volentieri.
   pron.it: ya‣, ën *be‣*cë. *pa*sta. I ko‣k χra‣χ.
+  en: Yes, a bit. Pasta. I like cooking.
+  pron.en: ya‣, ën *bay‣*chë. *pa*sta. i koh‣k χra‣χ.
 - Ik snap het. Fijn! Kun je de badkamer schoonmaken?
   it: Capisco. Bene! Puoi pulire il bagno? (puoi il bagno pulito-fare)
   pron.it: Ik snap hët. fèin! kœn yë dë *bad*kamër *sχo‣n*makë?
+  en: I see. Lovely! Can you clean the bathroom?
+  pron.en: ik snap hët. fehïn! kœn yë dë *bad*kamër *sχoh‣n*makë?
 - Natuurlijk, dat doe ik graag. Ik ben altijd thuis.
   it: Certo, lo faccio volentieri. Sono sempre a casa.
   pron.it: na*tü‣r*lëk, da du Ik χra‣χ. Ig bèn *al*tèi tœis.
+  en: Of course, I like doing that. I'm always at home.
+  pron.en: na*tü‣r*lëk, da doo ik χra‣χ. ig behn *al*tehï tœïss.
 - Mooi, ik ben bijna nooit thuis. En heb je een fiets?
   it: Bene, io non sono quasi mai a casa. E hai una bici?
   pron.it: mo‣i, Ig bèn *bèi*na no‣i tœis. èn hèp yë ën fits?
+  en: Good, I'm hardly ever at home. And have you got a bike?
+  pron.en: moh‣ï, ig behn *behï*na noh‣ï tœïss. ehn hehp yë ën feets?
 - Nee, ik heb geen fiets. Ik loop altijd. Geen problemen.
   it: No, non ho nessuna bici. Vado sempre a piedi. Nessun problema.
   pron.it: ne‣, Ik hèp χe‣n fits. Ik lo‣p *al*tèit. χe‣n pro*ble‣*më.
+  en: No, I haven't got a bike. I always walk. No problem.
+  pron.en: nay‣, ik hehp χay‣n feets. ik loh‣p *al*tehït. χay‣n prO*blay‣*më.
 - Geen fiets? Dank je wel. De volgende, alsjeblieft!
   it: Nessuna bici? Grazie mille (ringrazio te bene). Il prossimo, per favore (se ti piace)!
   pron.it: χe‣n fits? dank yë wèl. dë *vol*χëndë, alscë*blift*!
+  en: No bike? Thank you very much. Next, please!
+  pron.en: χay‣n feets? dank yë wehl. dë *vOl*χëndë, alshë*bleeft*!
 
 sounds.it:
 1. Sch è una s seguita dalla χ di gola: *sχo‣n*makë. Non è la sc di scena: la s resta sorda, e poi arriva la χ, raschiata in fondo alla gola, come nella lezione 1.
+
+sounds.en:
+1. Sch is an s followed by the χ of the throat, the sound of lesson 1 (graag, χra‣χ): figured sχ, as in schoonmaken, *sχoh‣n*makë. It is never the sh of shop or the sk of skin: the s stays unvoiced, and then the χ is scraped from the back of the throat.
 
 notes.it:
 1. Kun je koken?: kunnen vuol dire potere e anche sapere nel senso di saper fare. Kun je è "puoi" o "sai", e la domanda sì/no mette il verbo per primo, come in Is het ver? (lezione 4). Quando je viene dopo il verbo, la -t cade, come in woon je (lezione 5). Le altre forme le vedremo nella lezione di ripasso.
@@ -825,78 +1339,129 @@ notes.it:
 6. Nee, ik heb geen fiets: geen prende il posto di een, come in geen koekjes (lezione 6). Ik heb geen fiets è "non ho nessuna bici".
 7. Dank je wel. De volgende, alsjeblieft!: dank je wel è la forma con je, da dare del tu: a un amico o a un coinquilino si dice je, e a uno sconosciuto dank u wel (lezione 1). Alsjeblieft è la forma con je di alstublieft (lezione 1): il "per favore" di chi ti chiede o ti porge una cosa. Qui "dank je wel" è un "no, grazie" ironico, e la frase vuol dire "il prossimo!".
 
+notes.en:
+1. Kun je koken?: kunnen means "can" and also "to know how to". Kun je koken? is "can you cook?". After je the -t drops, as in woon je (lesson 5).
+2. Ja, een beetje: een beetje is "a bit", literally "a little piece". Een, said ën, is the article of lesson 1, as in een kopje koffie.
+3. De badkamer: badkamer is "bathroom", literally "bath room". Its second part, kamer, is the room of lesson 8, and a bathroom is a room like the others. Schoonmaken is "to clean". In the sentence it comes at the end, after kun je de badkamer: the infinitive goes last.
+4. Natuurlijk: natuurlijk is "of course", literally "naturally". It is a short answer, and in speech Dutch often says it alone.
+5. En heb je een fiets?: heb je is "have you". The -t of hebt drops after je, as in woon je (lesson 5). Heb is the form of hebben, "to have", from lesson 3 (ik heb slecht geslapen). Fiets is "bike", a de-word.
+6. Nee, ik heb geen fiets: geen means "no" or "not any". It also stands before plurals, as in geen koekjes (lesson 6). Ik heb geen fiets is "I haven't got a bike".
+7. Dank je wel. De volgende, alsjeblieft!: dank je wel is "thank you very much" said to a friend, with je; to a stranger you say dank u wel (lesson 1). Alsjeblieft is the je form of alstublieft (lesson 1): "please", or "here you are" when you hand something over. Here dank je wel is an ironic "no, thanks", and the sentence means "next!".
+
 ex1:
 - Kun je pasta koken?
   it: Sai cucinare la pasta?
+  en: Can you cook pasta?
 - Kun je de fiets schoonmaken?
   it: Puoi pulire la bici?
+  en: Can you clean the bike?
 - Natuurlijk heb ik een fiets.
   it: Certo, ho una bici.
+  en: Of course I have a bike.
 - Ja, een beetje pasta.
   it: Sì, un po' di pasta.
+  en: Yes, a bit of pasta.
 - Alsjeblieft, een kopje koffie.
   it: Ecco, una tazza di caffè.
+  en: Here you are, a cup of coffee.
 
 ex2:
 - Een [beetje] pasta, alsjeblieft.
   it: Un po' di pasta, per favore.
+  en: A bit of pasta, please.
 - Ik [heb] een beetje pasta.
   it: Ho un po' di pasta.
+  en: I've got a bit of pasta.
 - Kun je de badkamer [schoonmaken]?
   it: Puoi pulire il bagno?
+  en: Can you clean the bathroom?
 - Dank je [wel].
   it: Grazie mille.
+  en: Thank you very much.
 - De [volgende]!
   it: Il prossimo!
+  en: Next!
 
 culture.it:
 Nei Paesi Bassi, quando una casa di studenti cerca un nuovo coinquilino, spesso organizza un hospiteren: una serata di colloqui in cui i candidati visitano la casa e rispondono alle domande dei coinquilini, a volte tutti insieme. Le domande sono pratiche: sai cucinare, chi pulisce il bagno, hai una bici. L'aria è più quella di un colloquio di lavoro che di un invito a cena, e chi non convince sente subito la frase: "De volgende, alsjeblieft!", il prossimo, per favore.
 
+culture.en:
+In the Netherlands, when a student house looks for a new housemate, it often holds a hospiteren: an evening of interviews in which the candidates visit the house and answer the housemates' questions, sometimes all together. The questions are practical: can you cook, who cleans the bathroom, have you got a bike. The mood is more like a job interview than a dinner invitation, and anyone who does not convince hears the sentence at once: "De volgende, alsjeblieft!", "Next, please!"
+
 aside.it:
 Due settimane sono fatte. Non cercare di ricordare tutto: le parole tornano, e le userai di nuovo nelle prossime lezioni.
+
+aside.en:
+Two weeks are done. Do not try to remember everything: the words come back, and you will use them again in the next lessons.
 
 == 12 A1
 numeral: Twaalfde les
 numeral.pron.it: *twa‣lv*dë lès
+numeral.pron.en: *twa‣lv*dë lehss
 title: Een roze fiets
 title.it: Una bici rosa
+title.en: A pink bike
 voices: m f m f m f m f m f
 
 dialogue:
 - Pardon, is dit van u?
   it: Scusi, è sua questa bici? (è questo di lei)
   pron.it: par*don*, Is dIt fan ü?
+  en: Excuse me, is this yours?
+  pron.en: par*dOn*, iss dit fan ü?
 - Nee, die is van mijn man.
   it: No, quella è di mio marito (del mio uomo).
   pron.it: ne‣, di Is fan mèin man.
+  en: No, that one is my husband's.
+  pron.en: nay‣, dee iss fan mehïn man.
 - Een roze fiets? Wat mooi!
   it: Una bici rosa? Che bella!
   pron.it: ën *ro‣*zë fits? wat mo‣i!
+  en: A pink bike? How beautiful!
+  pron.en: ën *roh‣*zë feets? wat moh‣ï!
 - Ja. Een roze fiets steelt niemand, zegt hij.
   it: Sì. Nessuno ruba una bici rosa, dice lui (una bici rosa ruba nessuno, dice lui).
   pron.it: ya‣. ën *ro‣*zë fit ste‣lt *ni*mant, zèχt hèi.
+  en: Yes. Nobody steals a pink bike, he says.
+  pron.en: ya‣. ën *roh‣*zë feet stay‣lt *nee*mant, zehχt hehï.
 - Hoe kan dat nu?
   it: Come mai, adesso? (come può essere?)
   pron.it: hu kan dat nü?
+  en: How can that be?
+  pron.en: hoo kan dat nü?
 - Hij denkt: een dief wil een gewone fiets.
   it: Pensa: un ladro vuole una bici normale (un ladro vuole una bici comune).
   pron.it: hèi dènkt: ën dif wIl ën χë*wo‣*në fits.
+  en: He thinks: a thief wants an ordinary bike.
+  pron.en: hehï dehnkt: ën deef wil ën χë*woh‣*në feets.
 - Wat slim! Heeft hij maar één fiets?
   it: Che furbo! Ha una bici sola?
   pron.it: wat slIm! he‣ft hèi ma‣r e‣n fits?
+  en: How clever! Has he only got one bike?
+  pron.en: wat slim! hay‣ft hehï ma‣r ay‣n feets?
 - Nu wel. De andere twee zijn gestolen.
   it: Ora sì (ora bene). Le altre due sono state rubate (sono rubate).
   pron.it: nü wèl. dë *an*dërë twe‣ zèin χë*sto‣*lë.
+  en: Now he has. The other two have been stolen.
+  pron.en: nü wehl. dë *an*dërë tway‣ zehïn χë*stoh‣*lë.
 - Dat is niet leuk voor het gezin.
   it: Non è bello per la famiglia.
   pron.it: dat Is nit lø‣k fo‣r ët χë*zIn*.
+  en: That's not nice for the family.
+  pron.en: dat iss neet lø‣k foh‣r ët χë*zin*.
 - Dan koop ik ook een roze fiets!
   it: Allora compro anch'io una bici rosa (allora compro io anche)!
   pron.it: dan ko‣p Ik o‣k ën *ro‣*zë fits!
+  en: Then I'll also buy a pink bike!
+  pron.en: dan koh‣p ik oh‣k ën *roh‣*zë feets!
 
 sounds.it:
 1. La ie di fiets e di niemand è la nostra i, tesa, a labbra distese: fits, *ni*mant. Non è la i rilassata di ik e di dit, che tende quasi a una e chiusa.
 2. La z di zegt e di zijn è dolce, come la s di rosa (lezione 6). Alla fine di zegt la g diventa la χ di gola, e la t resta: zeχt.
+
+sounds.en:
+1. The ie of fiets and niemand is the ee of see: feets, *nee*mant. It is not the i of ik and dit, the i of sit.
+2. The z of zegt and zijn is the z of zoo, as in zes (lesson 6), not the s of see. At the end of zegt the g becomes the throat sound χ, and the t stays: zehχt.
 
 notes.it:
 1. Is dit van u?: van u vuol dire "di lei", con la forma di cortesia u (lezione 1). Davanti a un nome, "di lei" diventa uw, "suo": uw fiets, che vedremo più avanti. Jouw, della lezione 9, è il tuo. Dit vuol dire "questo", e nelle domande come is dit? si usa anche con parole di genere de; dat l'hai già incontrato nella lezione 6, e die nella lezione 10.
@@ -908,75 +1473,124 @@ notes.it:
 7. De andere twee zijn gestolen: zijn è "sono" (lezione 6), e gestolen è il participio di stelen, "rubati". Andere è "altre", e twee è "due" (lezione 6). Qui zijn gestolen è un passivo, "sono state rubate"; nel passato attivo stelen vuole hebben: ze hebben mijn fiets gestolen. Il participio lo vedremo più avanti.
 8. Dan koop ik ook een roze fiets!: kopen vuol dire comprare. Dan, all'inizio della frase, lascia il verbo al secondo posto, e il soggetto viene dopo: la regola completa la vedremo più avanti. Ook è "anche", come in ook de supermarkt (lezione 10).
 
+notes.en:
+1. Is dit van u?: van u means "yours", with the formal u (lesson 1). Jouw (lesson 9) is "your", said to a friend. Dit means "this", dat (lesson 6) means "that", and die (lesson 10) means "that one".
+2. Die is van mijn man: die means "that one", for a de-word such as de fiets. Van with a person means "of", so van mijn man is "my husband's". Mijn means "my", and stays the same before every noun: mijn man, mijn fiets.
+3. Een roze fiets steelt niemand: roze means "pink". Steelt is the form for he, she or it, from stelen, "to steal", and it takes -t, as werkt does (lesson 9). Niemand means "nobody". The object een roze fiets opens the sentence, so the verb stays second and the subject follows it: "nobody steals a pink bike".
+4. Zegt hij: zeggen means "to say". Hij is "he", here the husband. Zegt hij, placed at the end, is "he says".
+5. Wat slim!: wat in an exclamation is "what" or "how", as in wat jammer (lesson 3). Slim means "clever", not "slim": slank is "slim", in the sense of slender.
+6. Heeft hij maar één fiets? Nu wel: maar here means "only", not "but" (the "but" of lesson 2). Nu is "now", and wel says yes to the question: nu wel is "now he has".
+7. De andere twee zijn gestolen: zijn means "are" (lesson 6), and gestolen is the past participle of stelen. Here zijn gestolen is a passive: "have been stolen". Twee means "two" (lesson 6).
+8. Dan koop ik ook een roze fiets!: kopen means "to buy". Dan opens the sentence, so the verb stays second and the subject follows: dan koop ik. Ook means "also", as in ook de supermarkt (lesson 10).
+
 ex1:
 - Dat is mijn fiets.
   it: Quella è la mia bici.
+  en: That's my bike.
 - Die roze fiets is van mijn zus.
   it: Quella bici rosa è di mia sorella.
+  en: That pink bike is my sister's.
 - Niemand steelt mijn fiets.
   it: Nessuno ruba la mia bici.
+  en: Nobody steals my bike.
 - Wat zegt hij?
   it: Cosa dice?
+  en: What does he say?
 - Ik koop nu een fiets.
   it: Adesso compro una bici.
+  en: I'm buying a bike now.
 
 ex2:
 - Die fiets is van [mijn] zus.
   it: Quella bici è di mia sorella.
+  en: That bike is my sister's.
 - [Niemand] steelt mijn fiets.
   it: Nessuno ruba la mia bici.
+  en: Nobody steals my bike.
 - [Wat] mooi, die fiets!
   it: Che bella, quella bici!
+  en: How beautiful, that bike!
 - De andere [fiets] is gestolen.
   it: L'altra bici è stata rubata.
+  en: The other bike has been stolen.
 - Dan [koop] ik ook een fiets.
   it: Allora compro anch'io una bici.
+  en: Then I'll also buy a bike.
 
 culture.it:
 Nelle città olandesi il furto di biciclette è frequente, e per questo molti usano due lucchetti, uno per la ruota e uno per il telaio. Chi ha una seconda bici, più vecchia e meno bella, la usa per le commissioni in centro: se la rubano, il danno è piccolo, e quella buona resta a casa. Una bici lasciata senza lucchetto, da queste parti, è quasi un invito.
 
+culture.en:
+In Dutch cities bike theft is common, and so many people use two locks, one for the wheel and one for the frame. Someone with a second bike, older and plainer, uses it for errands in town: if it is stolen the loss is small, and the good one stays at home. A bike left without a lock, in the Netherlands, is almost an invitation.
+
 == 13 A1
 numeral: Dertiende les
 numeral.pron.it: *dèr*tindë lès
+numeral.pron.en: *dehr*teendë lehss
 title: Half negen
 title.it: Le otto e mezza
+title.en: Half past eight
 voices: m f m f m f m f m f
 
 dialogue:
 - Brr. Koud, hè?
   it: Brr. Freddo, vero?
-  pron.it: beè*rèr*. kaut, hè?
+  pron.it: brr. kaut, hè?
+  en: Brr. Cold, isn't it?
+  pron.en: brr. kowt, heh?
 - Heel koud. Hoe laat is het? Ik heb honger.
   it: Molto freddo. Che ore sono (come tardi è)? Ho fame.
   pron.it: he‣l kaut. hu la‣t Is hët? Ik hèp *hong*ër.
+  en: Very cold. What time is it (how late is it)? I'm hungry.
+  pron.en: hay‣l kowt. hoo la‣t iss hët? ik hehp *hOng*ër.
 - Half negen.
   it: Le otto e mezza (mezza nove).
   pron.it: half *ne‣*χë.
+  en: Half past eight.
+  pron.en: half *nay‣*χë.
 - Dan moeten we nog een half uur wachten.
   it: Allora dobbiamo aspettare ancora mezz'ora.
   pron.it: dan *mu*të wë noχ ën half ü‣r *waχ*të.
+  en: Then we have to wait another half hour.
+  pron.en: dan *moo*të wë nOχ ën half ü‣r *waχ*të.
 - De winkel gaat om negen uur open.
   it: Il negozio apre alle nove (il negozio va alle nove ore aperto).
   pron.it: dë *wIn*kël χa‣t om *ne‣*χë ü‣r *o‣*pë.
+  en: The shop opens at nine (goes open at nine o'clock).
+  pron.en: dë *win*kël χa‣t Om *nay‣*χë ü‣r *oh‣*pë.
 - Dan drinken we eerst koffie.
   it: Allora prendiamo prima un caffè.
   pron.it: dan *drIn*kë wë e‣rst *ko*fi.
+  en: Then we'll have coffee first.
+  pron.en: dan *drin*kë wë ay‣rst *kO*fee.
 - Goed idee. Daar is een café. Ik heb zin in koffie.
   it: Ottima idea. C'è un bar lì. Ho voglia di caffè (ho voglia in caffè).
-  pron.it: χut i*de‣*. da‣r Is ën ka*fe‣*.
+  pron.it: χut i*de‣*. da‣r Is ën ka*fe‣*. Ik hèp sIn In *ko*fi.
+  en: Good idea. There's a café there. I fancy a coffee.
+  pron.en: χoot ee*day‣*. da‣r iss ën ka*fay‣*. ik hehp sin in *kO*fee.
 - Trouwens, het café is leuk.
   it: A proposito, il bar è carino.
   pron.it: *trau*ëns, ët ka*fe‣* Is lø‣k.
+  en: By the way, the café is nice.
+  pron.en: *trow*ëns, ët ka*fay‣* iss lø‣k.
 - Dat gaat om tien uur open.
   it: Il bar apre alle dieci (quello va alle dieci ore aperto).
   pron.it: dat χa‣t om tin ü‣r *o‣*pë.
+  en: That opens at ten (goes open at ten o'clock).
+  pron.en: dat χa‣t Om teen ü‣r *oh‣*pë.
 - Goed. Dan wachten we toch maar bij de winkel. Koud, hè?
   it: Va bene, allora aspettiamo lo stesso davanti al negozio. Fa freddo, vero?
   pron.it: χut. dan *waχ*të wë toχ ma‣r bèi dë *wIn*kël. kaut, hè?
+  en: Good. Then we'll wait at the shop anyway. Cold, isn't it?
+  pron.en: χoot. dan *waχ*të wë tOχ ma‣r behï dë *win*kël. kowt, heh?
 
 sounds.it:
 1. La uu di uur è una ü, tra la i e la u, con le labbra in avanti, come nella u tedesca: ü‣r. Non è la u di "uva", né una i di "vino" con le labbra distese.
 2. Idee e café hanno l'accento sull'ultima sillaba, come caffè in italiano: i*de‣*, ka*fe‣*. Non dirle con l'accento sulla prima.
+
+sounds.en:
+1. The uu of uur is ü, the sound of German über, figured ü‣r: say ee with your lips rounded as for oo. It is not the oo of food, nor the ee of see with the lips spread.
+2. Idee and café are stressed on the last syllable: ee*day‣*, ka*fay‣*. Do not stress the first syllable.
 
 notes.it:
 1. Koud, hè?: koud vuol dire freddo. Hè, alla fine di una frase, chiede conferma: "vero?", "no?". Non è un'esitazione: è una domanda vera, alla quale si risponde.
@@ -987,80 +1601,124 @@ notes.it:
 6. Goed idee. Daar is een café: goed è buono, come in goed (lezione 3), e idee è l'idea. Daar, lì, lo hai visto nella lezione 4. Un café è un bar, dove si beve anche birra: non è il caffè italiano, che in olandese è koffie.
 7. Dat gaat om tien uur open. Dan wachten we toch maar bij de winkel: dat è "quello", come in dat is zes euro (lezione 6). Toch, come nella lezione 9, chiede conferma o dà un senso di "lo stesso": "aspettiamo lo stesso".
 
+notes.en:
+1. Koud, hè?: koud means "cold". Hè, at the end of a sentence, asks for agreement, like English "isn't it?". It is not a hesitation: it is a real question, and you answer it.
+2. Hoe laat is het?: hoe is "how", as in hoe gaat het? (lesson 3). Laat means "late" and also "the time": hoe laat is "what time", literally "how late". Het is laat means "it is late".
+3. Half negen: half means "half", and with the time it points to the next hour: half negen is "half past eight", literally "half nine". Half negen is 8.30, never 9.30: 9.30 is half tien. In British English "half nine" means 9.30, so do not translate it word for word.
+4. De winkel gaat om negen uur open: winkel is "shop". Om means "at", as in om tien uur (lesson 10). Gaat ... open is one verb in two parts: gaat is the form of gaan, which you met in hoe gaat het? (lesson 3), and open goes to the end.
+5. Dan drinken we eerst koffie: dan opens the sentence, so the verb stays second: dan drinken we, as in dan koop ik (lesson 12). Drinken means "to drink", and eerst means "first", in time.
+6. Goed idee. Daar is een café: goed is "good", idee is "idea", and daar is "there", as in daar, links (lesson 4). Café, a word English has too, is in Dutch also a pub, where beer is drunk as well as coffee. Ik heb zin in koffie is "I fancy a coffee".
+7. Dat gaat om tien uur open. Dan wachten we toch maar bij de winkel: dat means "that", as in dat is zes euro (lesson 6). Toch maar means "anyway", a different use of the toch of lesson 9.
+
 ex1:
 - Het is koud en laat.
   it: Fa freddo ed è tardi.
+  en: It's cold and late.
 - De winkel gaat om half tien open.
   it: Il negozio apre alle nove e mezza.
+  en: The shop opens at half past nine.
 - Dan wachten we bij de bank.
   it: Allora aspettiamo davanti alla banca.
+  en: Then we'll wait at the bank.
 - Drinken we een kopje koffie?
   it: Beviamo una tazza di caffè?
+  en: Shall we have a cup of coffee?
 - Het café gaat om negen uur open.
   it: Il bar apre alle nove.
+  en: The café opens at nine.
 
 ex2:
 - Hoe [laat] is het?
   it: Che ore sono?
+  en: What time is it?
 - Het is [half] tien.
   it: Sono le nove e mezza.
+  en: It's half past nine.
 - De bank gaat om negen uur [open].
   it: La banca apre alle nove.
+  en: The bank opens at nine.
 - Dan drinken we [eerst] koffie.
   it: Allora prendiamo prima un caffè.
+  en: Then we'll have coffee first.
 - Dat is een goed [idee].
   it: È una buona idea.
+  en: That's a good idea.
 
 culture.it:
 Nelle città olandesi c'è una sera alla settimana, la koopavond, in cui i negozi restano aperti più a lungo. Il giorno cambia da città a città, e in molte è il giovedì o il venerdì. Quella sera il centro si riempie di gente che fa la spesa dopo il lavoro, e la città è più viva che di giorno.
+
+culture.en:
+In Dutch cities there is one evening a week, the koopavond, when the shops stay open later. The day changes from city to city, and in many it is Thursday or Friday. That evening the centre fills with people doing their shopping after work, and the city is livelier than by day.
 
 == 14 A1
 kind: revision
 numeral: Veertiende les
 numeral.pron.it: *ve‣r*tindë lès
+numeral.pron.en: *vay‣r*teendë lehss
 title: Herhaling
 title.it: Ripasso
+title.en: Revision
 
 dialogue:
 - Goedemorgen! Hoe laat is het?
   it: Buongiorno! Che ore sono? (come tardi è)
   pron.it: χudë*mor*χë! hu la‣t Is hët?
+  en: Good morning! What time is it (how late is it)?
+  pron.en: χoodë*mOr*χë! hoo la‣t iss hët?
   refs: 1 3 13
 - Half tien.
   it: Le nove e mezza (mezza dieci).
   pron.it: half tin.
+  en: Half past nine.
+  pron.en: half teen.
   refs: 13
 - Half tien? O, het is laat!
   it: Le nove e mezza? Oh, è tardi!
   pron.it: half tin? o‣, ët Is la‣t!
+  en: Half past nine? Oh, it's late!
+  pron.en: half teen? oh‣, ët iss la‣t!
   refs: 3 13
 - Laat? Waarom?
   it: Tardi? Perché?
   pron.it: la‣t? wa*rom*?
+  en: Late? Why?
+  pron.en: la‣t? wa*rOm*?
   refs: 9 13
 - Om tien uur ben ik bij de bank.
   it: Alle dieci devo essere in banca (alle dieci sono presso la banca).
   pron.it: om tin ü‣r bèn Ig bèi dë bank.
+  en: At ten o'clock I'm at the bank.
+  pron.en: Om teen ü‣r behn ig behï dë bank.
   refs: 2 4 9 10
 - Om tien uur? Dan heb je een half uur.
   it: Alle dieci? Allora hai mezz'ora.
   pron.it: om tin ü‣r? dan hèp yë ën half ü‣r.
+  en: At ten o'clock? Then you have half an hour.
+  pron.en: Om teen ü‣r? dan hehp yë ën half ü‣r.
   refs: 10 11 12 13
 - Een half uur? Het is toch half elf?
   it: Mezz'ora? Non sono le dieci e mezza? (non è mezza undici)
   pron.it: ën half ü‣r? ët Is toχ half èlf?
+  en: Half an hour? It's half past ten, isn't it?
+  pron.en: ën half ü‣r? ët iss tOχ half ehlf?
   refs: 7 9 13
 - Nee. Half tien, niet half elf!
   it: No. Le nove e mezza, non le dieci e mezza (mezza dieci, non mezza undici)!
   pron.it: ne‣. half tin, nit half èlf!
+  en: No. Half past nine, not half past ten!
+  pron.en: nay‣. half teen, neet half ehlf!
   refs: 3 7 13
 - O, dan drinken we eerst koffie!
   it: Oh, allora prima beviamo un caffè!
   pron.it: o‣, dan *drIn*kë wë e‣rst *ko*fi!
+  en: Oh, then we'll have coffee first!
+  pron.en: oh‣, dan *drin*kë wë ay‣rst *kO*fee!
   refs: 3 13
 - Goed idee. Maar het is zondag, hè?
   it: Ottima idea. Ma è domenica, no?
   pron.it: χut i*de‣*. ma‣r ët I *son*daχ, hè?
+  en: Good idea. But it's Sunday, isn't it?
+  pron.en: χoot ee*day‣*. ma‣r ët i *sOn*daχ, heh?
   refs: 3 5 10 13
 
 notes.it:
@@ -1170,41 +1828,166 @@ Le decine vengono dopo l'unità: eenentwintig è "uno e venti". Attenzione alla 
 
 Chiudiamo la settimana con una parola che confonde molti italiani: half. Guarda sempre all'ora dopo: half tien sono le nove e mezza.
 
+notes.en:
+You have done thirteen lessons, and you already have most of the basic grammar: the present, the pronouns, the possessives, the clock. You do not need to learn it by heart. Doubts are normal, and the language sticks when you speak it. Everything is in order here, to come back to when you need it.
+
+1. The present: stem, stem + t, plural -en (lessons 5, 7, 9)
+
+| Person | wonen (to live) | werken (to work) |
+|---|---|---|
+| ik (I) | woon | werk |
+| jij (you, to a friend) | woont | werkt |
+| u (you, formal) | woont | werkt |
+| hij, zij, het (he, she, it) | woont | werkt |
+| wij, we (we) | wonen | werken |
+| jullie (you, plural) | wonen | werken |
+| zij, ze (they) | wonen | werken |
+
+For ik use the stem alone, the infinitive without -en: werk from werken, woon from wonen (the long vowel is written double, see below). With jij, u, hij, zij and het add -t. English adds -s only for he, she and it. The plural takes -en, which at the end of a word is said ë and the n is not heard: minuten (lesson 4). Jullie is "you" plural; zij and ze are "they".
+
+Spelling, four rules:
+- A long vowel in a closed syllable is written double: ik woon, where the n closes the syllable. In an open syllable, as in the infinitive wo-nen, it is written once.
+- A double consonant in the infinitive is written once in the present: zitten (to sit), ik zit.
+- v and z at the end of the stem become f and s: leven (to be alive) gives ik leef; lezen (to read) gives ik lees.
+- d + t is written dt: vindt (lesson 9) and houdt (lesson 9), and it is said t.
+
+2. The t after je and jij, and the t with u (lessons 2, 5, 7, 8, 11)
+
+| Phrase | Form | Note |
+|---|---|---|
+| woon je? | no t | je after the verb (lesson 5) |
+| ben jij? | no t | jij after the verb (lesson 2) |
+| heb je? | no t | je after the verb (lesson 11) |
+| kun je? | no t | je after the verb (lesson 11) |
+| bent u? | t | u keeps the t (lesson 7) |
+| woont u? | t | u keeps the t (lesson 7) |
+| heeft u? | t | u keeps the t (lesson 8) |
+
+When je or jij comes after the verb, the t drops. With u the t stays.
+
+3. hebben and kunnen, in full (lessons 3, 8, 11)
+
+| Person | hebben (to have) | kunnen (can, to know how to) |
+|---|---|---|
+| ik (I) | heb (lesson 3) | kan |
+| jij (you, to a friend) | hebt, or heb je (lesson 11) | kunt, or kun je (lesson 11) |
+| u (you, formal) | heeft (lesson 8) | kunt |
+| hij, zij, het | heeft | kan |
+| wij, we | hebben | kunnen |
+| jullie | hebben | kunnen |
+| zij, ze | hebben | kunnen |
+
+Kunnen means both "can" and "to know how to": kun je koken? is "can you cook?" (lesson 11).
+
+4. The possessives, in full (lessons 9, 12)
+
+| Person | Possessive | Example |
+|---|---|---|
+| ik (my) | mijn | mijn man (lesson 12) |
+| jij (your, to a friend) | jouw, or je | jouw zus (lesson 9) |
+| u (your, formal) | uw | uw fiets (completion) |
+| hij (his) | zijn | zijn fiets (completion) |
+| zij, ze (her) | haar | haar werk (lesson 9) |
+| wij (our) | ons, onze | ons huis (completion) |
+| jullie (your, plural) | jullie | jullie fiets (completion) |
+| zij, ze (their) | hun | hun fiets (completion) |
+
+Mijn does not change before any word: mijn man, mijn fiets. English has one "your" for jij and u; Dutch has jouw and uw. Van with a person or a group of people means "of": van anderen (lesson 9), van mijn man (lesson 12).
+
+5. Er is, de and het, and hij for things (lessons 4, 8, 10, 12)
+
+| Article | Use | Example |
+|---|---|---|
+| een | a, an, for every singular noun | een kopje koffie (lesson 1) |
+| de | most nouns, and all plurals | de bank (lesson 4), de winkel (lesson 13) |
+| het | the other nouns; learn each one with its article | het station (lesson 4), het geld (lesson 9) |
+
+Het is said with the weak ë of the -en in minuten (lesson 4): ët, not a short e. For things, a de-word is called hij in Dutch, where English says "it": de fiets, hij is roze ("the bike, it is pink"). A het-word stays het. As an object, a de-word is hem: ik neem hem (lesson 8).
+
+Er is means "there is", and er zijn means "there are" (completion). Is er een douche? (lesson 8) is "is there a shower?". The second er, in er is er een (lesson 10), stands in for a noun already named.
+
+6. The time: the clock and the days (lessons 10, 13)
+
+| Time | Dutch | English |
+|---|---|---|
+| 8.30 | half negen | half past eight (lesson 13) |
+| 9.30 | half tien | half past nine |
+| 10.30 | half elf | half past ten |
+| 9.00 | om negen uur | at nine o'clock (lesson 13) |
+
+Half points to the next hour: half tien is half past nine, not half past ten. Om with an hour means "at": om tien uur is "at ten o'clock" (lesson 10). The days have no capital letter in Dutch, and take op in front (op zondag, lesson 10, "on Sunday"): maandag (Monday), dinsdag (Tuesday), woensdag (Wednesday), donderdag (Thursday), vrijdag (Friday), zaterdag (Saturday), zondag (Sunday).
+
+7. Numbers to 100 (lessons 6, 8, completion)
+
+| Number | Dutch | Number | Dutch |
+|---|---|---|---|
+| 20 | twintig | 21 | eenentwintig (one and twenty) |
+| 22 | tweeëntwintig | 30 | dertig |
+| 40 | veertig | 50 | vijftig |
+| 60 | zestig | 70 | zeventig |
+| 80 | tachtig | 90 | negentig |
+| 100 | honderd | | |
+
+The units come before the tens: eenentwintig is "one and twenty". Be careful with the two spellings of one: één, the number, said ay‣n, and een, the article, said ën, as in voor één persoon (lesson 8).
+
+Close the week with the word that trips up many English speakers: half. Always look at the next hour: half tien is half past nine. In British English "half nine" means 9.30, the opposite of Dutch half negen, which is 8.30.
+
 == 15 A1
 numeral: Vijftiende les
 numeral.pron.it: *vèif*tindë lès
+numeral.pron.en: *vehïf*teendë lehss
 title: Met mij
 title.it: Sono io
+title.en: It's me
 
 voices: f m f m f m f m
 dialogue:
 - Hoi, met mij. Wat doe je?
   it: Ciao, sono io. Che fai?
   pron.it: hoi, mèt mèi. wa du yë?
+  en: Hi, it's me. What are you doing?
+  pron.en: hOï, meht mehï. wa doo yë?
 - Ik kook. Ik sta al twee uur in de keuken, en het is nog lang niet klaar.
   it: Cucino. Sono in cucina da due ore, e è ancora ben lontano dall'essere pronto. (Sto già due ore in cucina.)
   pron.it: I ko‣k. Ik sta‣ al twe‣ ü‣r In dë *kø‣*kë, èn ët Is noχ lang nit kla‣r.
+  en: I'm cooking. I've been in the kitchen for two hours (I stand in the kitchen already two hours), and it's still a long way from ready.
+  pron.en: i koh‣k. ik sta‣ al tway‣ ü‣r in dë *kø‣*kë, ehn ët iss nOχ lang neet kla‣r.
 - Wat kook je dan?
   it: Che cucini, allora?
   pron.it: wat ko‣k yë dan?
+  en: What are you cooking, then?
+  pron.en: wat koh‣k yë dan?
 - Dat weet ik nog niet. Ik lees het recept en zoek de juiste pan, want de andere is te klein.
   it: Non lo so ancora. Leggo la ricetta e cerco la padella giusta, perché l'altra è troppo piccola.
   pron.it: dat we‣t Ik noχ nit. Ik le‣s ët rë*ssèpt* èn zug dë *yœi*stë pan, wan dë *an*dërë Is të klèin.
+  en: I don't know that yet. I'm reading the recipe and looking for the right pan, because the other one is too small.
+  pron.en: dat way‣t ik nOχ neet. ik lay‣ss ët rë*ssehpt* ehn zoog dë *yœï*stë pan, wan dë *an*dërë iss të klehïn.
 - Wat eten we dan vanavond, misschien?
   it: Allora, cosa mangiamo stasera, forse?
   pron.it: wat *e‣*të wë dan va*na‣*vont, mIs*χin*?
+  en: What are we eating tonight, then, maybe?
+  pron.en: wat *ay‣*të wë dan va*na‣*vOnt, mis*χeen*?
 - Vanavond eten we brood, denk ik. Dat is makkelijk en snel.
   it: Stasera mangiamo pane, credo. È facile e veloce.
   pron.it: va*na‣*vont *e‣*të wë bro‣t, dènk Ik. dat Is *ma*këlëk èn snèl.
+  en: Tonight we're eating bread, I think. That's easy and quick.
+  pron.en: va*na‣*vOnt *ay‣*të wë broh‣t, dehnk ik. dat iss *ma*këlëk ehn snehl.
 - Brood? Maar je kookt toch?
   it: Pane? Ma non stai cucinando?
   pron.it: bro‣t? ma‣r yë ko‣k toχ?
+  en: Bread? But you're cooking, aren't you?
+  pron.en: broh‣t? ma‣r yë koh‣k tOχ?
 - Ja. Het recept is in het Frans.
   it: Sì. La ricetta è in francese.
   pron.it: ya‣. ët rë*ssèpt* Is In ët frans.
+  en: Yes. The recipe is in French.
+  pron.en: ya‣. ët rë*ssehpt* iss in ët frans.
 
 sounds.it:
 1. La r si scrive r anche nella pronuncia figurata, e in olandese si sente sempre, anche in fondo alla parola: recept, Frans. Non saltarla, come fa chi è abituato alle parole italiane che finiscono in vocale.
+
+sounds.en:
+1. The r is always said in Dutch, also after a vowel and at the end of a word, where many English speakers drop it, as in car or more. Hear it in recept (rë*ssehpt*) and Frans (frans): a light tap of the tongue, or an r in the throat, but never dropped.
 
 notes.it:
 1. Hoi, met mij: hoi è il ciao della lezione 2. Al telefono met mij, alla lettera "con me", vuol dire "sono io". Chi risponde dice il proprio nome, come vedrai nella cultura.
@@ -1216,71 +1999,117 @@ notes.it:
 7. Brood? Maar je kookt toch?: maar qui vuol dire "ma", e toch chiede conferma, come in ze houdt toch van geld (lezione 9). Qui je viene prima del verbo, per questo la -t resta: je kookt. Il troncamento della -t vale solo quando je o jij vengono dopo.
 8. Het recept is in het Frans: Frans è il francese, come Italiaans è l'italiano (lezione 2). Davanti alla lingua l'olandese mette het, e l'italiano no: in het Frans è "in francese". La battuta è questa: la ricetta è in francese, e chi cucina non lo legge.
 
+notes.en:
+1. Hoi, met mij: hoi is "hi", the friendly greeting of lesson 2 (Hoi! Ik ben Luca). On the phone, met mij, literally "with me", means "it's me". Whoever answers gives their name, as the culture note shows.
+2. Wat doe je?: doen means "to do", and wat doe je? is "what are you doing?". The form for jij would be doet, but after the verb je drops the -t, as in woon je (lesson 5).
+3. Ik kook, wat kook je: koken means "to cook", and kook is the form for ik. Ik kook is "I cook" and "I'm cooking": Dutch uses one present for both, as ik werk is "I work" and "I'm working". After the verb je drops the -t again, as in kun je koken (lesson 11).
+4. Dat weet ik nog niet: weten means "to know" a fact, and the form for ik is weet. Nog niet is "not yet": nog is "still" or "yet".
+5. Ik lees het recept: lezen means "to read". Recept, "recipe", is a het-word, like het station (lesson 4): learn it with its article.
+6. Vanavond eten we brood, denk ik: vanavond, "tonight", opens the sentence, so the verb eten comes second, before we, as in dan drinken we (lesson 13). English keeps the subject first: "Tonight we're eating bread". Denk ik, "I think", is tacked on at the end, and there too the verb comes first: denk ik.
+7. Brood? Maar je kookt toch?: maar means "but" here, and toch asks for agreement, like "aren't you?", as in ze houdt toch van geld (lesson 9). Je comes before the verb, so the -t stays: je kookt. The -t drops only when je or jij comes after the verb.
+8. Het recept is in het Frans: Frans means "French", as Italiaans means "Italian" (lesson 2). English puts no article before a language, but Dutch puts het: in het Frans is "in French". The joke: the recipe is in French, and the cook does not read French.
+
 ex1:
 - Hij leest het recept in de keuken.
   it: Legge la ricetta in cucina.
+  en: He reads the recipe in the kitchen.
 - Wat eet je vanavond?
   it: Cosa mangi stasera?
+  en: What are you eating tonight?
 - Dat weet ik niet.
   it: Non lo so.
+  en: I don't know that.
 - Ik kook niet.
   it: Non cucino.
+  en: I'm not cooking.
 - Wat doe je nu?
   it: Che fai adesso?
+  en: What are you doing now?
 
 ex2:
 - Ik [kook] niet, ik eet brood.
   it: Non cucino, mangio pane.
+  en: I'm not cooking, I'm eating bread.
 - Ik [lees] het recept.
   it: Leggo la ricetta.
+  en: I'm reading the recipe.
 - Ik eet [nog] geen brood.
   it: Non mangio ancora pane.
+  en: I'm not eating any bread yet.
 - [Vanavond] eten we brood.
   it: Stasera mangiamo pane.
+  en: Tonight we're eating bread.
 - Dat recept is [makkelijk].
   it: Quella ricetta è facile.
+  en: That recipe is easy.
 
 culture.it:
 Nei Paesi Bassi, al telefono, non si dice "pronto": si risponde con il proprio cognome, preceduto da met. Chi risponde dice "Met Jansen", e chi chiama capisce subito di avere il numero giusto. Tra parenti e amici, chi chiama può dire solo il proprio nome, come nella nostra scena: met mij, sono io. Il nome arriva prima di qualsiasi saluto: al telefono, dunque, si sente Met Jansen.
 
+culture.en:
+In the Netherlands, on the phone, people answer with their own surname, preceded by met: whoever answers says "Met Jansen", and the caller knows at once that they have the right number. Among relatives and friends the caller can simply say met mij, as in this lesson's scene: "it's me". The name comes before any greeting, so on the phone the first words you hear are "Met Jansen".
+
 == 16 A1
 numeral: Zestiende les
 numeral.pron.it: *zè*stindë lès
+numeral.pron.en: *zeh*steendë lehss
 title: Elke ochtend
 title.it: Ogni mattina
+title.en: Every morning
 
 voices: f m f m f m f m f
 dialogue:
 - Hoe laat sta je op?
   it: A che ora ti alzi? (Quanto tardi stai su?)
   pron.it: hu la‣t sta‣ yë op?
+  en: What time do you get up (how late do you stand up)?
+  pron.en: hoo la‣t sta‣ yë Op?
 - Om zes uur. Dat is vroeg, maar ik vind het helemaal prima.
   it: Alle sei. È presto, ma per me va benissimo. (Lo trovo del tutto ottimo.)
   pron.it: om zès ü‣r. dat Is fruχ, ma‣r Ik fInt ët helë*ma‣l* *pri*ma.
+  en: At six o'clock. That's early, but I'm perfectly happy with it.
+  pron.en: Om zehss ü‣r. dat iss frooχ, ma‣r ik fint ët haylë*ma‣l* *pree*ma.
 - Elke dag, ook op zaterdag?
   it: Ogni giorno, anche il sabato?
   pron.it: *èl*kë daχ, o‣k op *sa‣*tërdaχ?
+  en: Every day, also on Saturday?
+  pron.en: *ehl*kë daχ, oh‣k Op *sa‣*tërdaχ?
 - Meestal. Ik fiets altijd een uur naar mijn werk, door de regen en de wind.
   it: Di solito. Vado sempre in bici al lavoro per un'ora, con la pioggia e il vento. (Pedalo sempre un'ora verso il mio lavoro.)
   pron.it: *me‣*stal. Ik fits *al*tèit ën ü‣r na‣r mèin wèrk, do‣r dë *re‣*χë èn dë wInt.
+  en: Mostly. I always cycle for an hour to work, through the rain and the wind.
+  pron.en: *may‣*stal. ik feets *al*tehït ën ü‣r na‣r mehïn wehrk, doh‣r dë *ray‣*χë ehn dë wint.
 - Dan ben je 's avonds zeker moe.
   it: Allora la sera sarai sicuramente stanco.
   pron.it: dan bèn yë ès *a‣*vont *se‣*kër mu.
+  en: Then you're definitely tired in the evenings.
+  pron.en: dan behn yë ehss *a‣*vOnt *say‣*kër moo.
 - Ja, ik ga vroeg naar bed. Mijn vrienden zeggen dat het gek is, maar ik slaap er goed van.
   it: Sì, vado a letto presto. I miei amici dicono che è da matti, ma io dormo benissimo.
   pron.it: ya‣, Ik χa‣ vruχ na‣r bèt. mèin *vrin*dë *zè*χë dat ët χèk Is, ma‣r Ik sla‣p ër χut fan.
+  en: Yes, I go to bed early. My friends say it's mad, but I sleep well because of it.
+  pron.en: ya‣, ik χa‣ vrooχ na‣r beht. mehïn *vreen*dë *zeh*χë dat ët χehk iss, ma‣r ik sla‣p ër χoot fan.
 - Slaap je nooit uit?
   it: Non dormi mai fino a tardi? (Non dormi mai fuori?)
   pron.it: sla‣p yë no‣it œit?
+  en: Do you never sleep in (sleep out)?
+  pron.en: sla‣p yë noh‣ït œït?
 - Nooit. Mijn hond wil om zes uur naar buiten.
   it: Mai. Il mio cane vuole uscire alle sei.
   pron.it: no‣it. mèin hont wIl om zès ü‣r na‣r *bœi*të.
+  en: Never. My dog wants to go outside at six o'clock.
+  pron.en: noh‣ït. mehïn hOnt wil Om zehss ü‣r na‣r *bœï*të.
 - Dan is je hond de baas, hè?
   it: Allora il cane comanda, no?
   pron.it: dan Is yë hon dë ba‣s, hè?
+  en: Then your dog is the boss, isn't it?
+  pron.en: dan iss yë hOn dë ba‣ss, heh?
 
 sounds.it:
 1. La ui di buiten è il dittongo œi, lo stesso di uit (lezione 2) e di uitzicht (lezione 8): la u si arrotonda e la voce scivola verso la i. Non dirla come "ui" italiano.
+
+sounds.en:
+1. The ui of buiten is œï again, as in uit (lesson 2): the œ gliding into a quick y, a sound English does not have, figured *bœï*të.
 
 notes.it:
 1. Hoe laat sta je op?: opstaan vuol dire alzarsi. Il verbo si spezza in due parti: sta è al secondo posto, e op va in fondo alla frase; intero, il verbo si scrive opstaan. Con je dopo il verbo la -t cade: staat diventa sta je, come woon je (lezione 5). Lo vedremo per intero nella lezione 27.
@@ -1291,74 +2120,121 @@ notes.it:
 6. Mijn hond wil ... naar buiten: wil è "vuole", dal verbo willen, che vedremo nella lezione 25. Buiten da solo vuol dire fuori, e con naar diventa "verso fuori". Nota che manca il verbo di movimento: dopo wil, moet o mag, l'olandese spesso dice solo dove si va, ik wil naar huis, "voglio andare a casa", mentre l'italiano non può togliere "andare" o "uscire".
 7. Dan is je hond de baas, hè?: baas è il capo, una parola di genere de. Hè, in fondo, chiede conferma (lezione 13). La battuta: è il cane a decidere a che ora ci si alza.
 
+notes.en:
+1. Hoe laat sta je op?: opstaan means "to get up", and it splits like the English phrasal verb: sta goes second and op goes to the end. After je the -t drops, as in woon je (lesson 5).
+2. Om zes uur: om with an hour means "at", as in om tien uur (lesson 10). Hoe laat (lesson 13) asks the time, here when you get up.
+3. Elke dag: "every day". Elke goes with de-words, like dag; with het-words it is elk: elk kopje, "every cup" (kopje, lesson 1, is a het-word).
+4. Meestal, altijd, nooit: "mostly", "always", "never". English puts "always" before the verb, "I always cycle", while Dutch puts altijd after it: ik fiets altijd. Nooit in a question goes before the split part of the verb: slaap je nooit uit?
+5. Ik fiets altijd een uur naar mijn werk: fietsen means "to cycle", from fiets, "bike" (lesson 11). A length of time takes no preposition in Dutch, as in een jaar (lesson 5), where English needs "for": "for an hour".
+6. Mijn hond wil ... naar buiten: wil means "wants" (willen is "want", never "will"). Dutch often leaves out the verb of movement after wil: wil naar buiten is "wants to go outside", and English usually adds "go".
+7. Dan is je hond de baas, hè?: baas is "boss", a de-word; English boss comes from the Dutch word. Hè, at the end, asks for agreement, as in lesson 13. The joke: the dog decides when you get up.
+
 ex1:
 - Hoe laat ga je naar bed?
   it: A che ora vai a letto?
+  en: What time do you go to bed?
 - Mijn vriend fietst altijd naar zijn werk.
   it: Il mio amico va sempre al lavoro in bici.
+  en: My friend always cycles to work.
 - Ik slaap nooit uit.
   it: Non dormo mai fino a tardi.
+  en: I never sleep in.
 - Elke dag, hè?
   it: Ogni giorno, eh?
+  en: Every day, isn't it?
 - Mijn hond slaapt vroeg.
   it: Il mio cane dorme presto.
+  en: My dog sleeps early.
 
 ex2:
 - [Elke] dag fiets ik naar mijn werk.
   it: Ogni giorno vado in bici al lavoro.
+  en: Every day I cycle to work.
 - Hij gaat [altijd] vroeg naar bed.
   it: Va sempre a letto presto.
+  en: He always goes to bed early.
 - Mijn vrienden slapen [nooit] uit.
   it: I miei amici non dormono mai fino a tardi.
+  en: My friends never sleep in.
 - Hoe [laat] is het?
   it: Che ore sono?
+  en: What time is it?
 - De hond gaat om zeven uur naar [buiten].
   it: Il cane esce alle sette.
+  en: The dog goes outside at seven o'clock.
 
 culture.it:
 Nei Paesi Bassi si va in bicicletta con qualsiasi tempo. Ci sono più biciclette che abitanti, e chi pedala sotto la pioggia porta un paio di pantaloni antipioggia, o un impermeabile lungo fino alle ginocchia. La bici serve per la scuola, per il lavoro e per la spesa: in una famiglia ce ne sono spesso due o tre, e ognuno ha la sua.
 
+culture.en:
+In the Netherlands people cycle in any weather. There are more bicycles than people, and whoever pedals in the rain wears waterproof trousers, or a raincoat down to the knees. The bike is used for school, for work and for shopping: a family often has two or three, and each person has their own.
+
 == 17 A1
 numeral: Zeventiende les
 numeral.pron.it: *ze‣*vëntindë lès
+numeral.pron.en: *zay‣*vënteendë lehss
 title: Bij de huisarts
 title.it: Dal medico di famiglia
+title.en: At the GP's
 
 voices: m f m f m f m f m f
 dialogue:
 - Wat is er aan de hand?
   it: Che cosa le succede? (che cosa c'è sulla mano?)
   pron.it: wat Is ër a‣n dë hant?
+  en: What's the matter (what is there on the hand)?
+  pron.en: wat iss ër a‣n dë hant?
 - Mijn rug doet pijn. Al drie dagen, en 's nachts slaap ik slecht.
   it: Mi fa male la schiena. Da tre giorni, e di notte dormo male. (La mia schiena fa dolore.)
   pron.it: mèin rœχ dut pèin. al dri *da‣*χë, èn ès naχt sla‣p Ik slèχt.
+  en: My back hurts. For three days already, and at night I sleep badly.
+  pron.en: mehïn rœχ doot pehïn. al dree *da‣*χë, ehn ehss naχt sla‣p ik slehχt.
 - Gaat u maar liggen. Doet het hier pijn?
   it: Si stenda pure. Le fa male qui? (Vada pure a giacere. Fa dolore qui?)
   pron.it: χa‣t ü ma‣r *lI*χë. dut ët hi‣r pèin?
+  en: Just go and lie down. Does it hurt here?
+  pron.en: χa‣t ü ma‣r *li*χë. doot ët hee‣r pehïn?
 - Ja, het doet echt pijn.
   it: Sì, fa davvero male.
   pron.it: ya‣, ë dut èχt pèin.
+  en: Yes, it really hurts.
+  pron.en: ya‣, ë doot ehχt pehïn.
 - En hier, iets lager?
   it: E qui, un po' più in basso?
   pron.it: èn hi‣r, its *la‣*χër?
+  en: And here, a bit lower?
+  pron.en: ehn hee‣r, eets *la‣*χër?
 - Heel erg.
   it: Moltissimo. (Molto grave.)
   pron.it: he‣l èrχ.
+  en: Very much.
+  pron.en: hay‣l ehrχ.
 - Een moment, ik wil het even goed bekijken, het ziet er niet goed uit.
   it: Un momento, voglio controllarla bene, non ha un bell'aspetto.
   pron.it: ën mo*mènt*, Ik wIl ët *e‣*vë χud bë*kèi*kë, ët sit ër nit χut œit.
+  en: One moment, I just want to take a good look at it, it doesn't look good.
+  pron.en: ën moh*mehnt*, ik wil ët *ay‣*vë χood bë*kehï*kë, ët seet ër neet χoot œït.
 - Is het erg, dokter?
   it: È grave, dottore?
   pron.it: Is ët èrχ, *dok*tër?
+  en: Is it bad, doctor?
+  pron.en: iss ët ehrχ, *dOk*tër?
 - U moet rust nemen. Twee weken geen tuinwerk en geen zware dingen. U drinkt veel water en gaat vroeg naar bed. Belt u maar als het niet beter gaat.
   it: Deve riposare. Due settimane niente lavoro in giardino e niente cose pesanti. Beva molta acqua e vada a letto presto. Mi chiami se non va meglio.
   pron.it: ü mut rœst *ne‣*më. twe‣ *we‣*kë χe‣n *tœin*wèrk èn χe‣n *zwa‣*rë *dIng*ë. ü drInkt fe‣l *wa‣*tër èn χa‣t fruχ na‣r bèt. bèlt ü ma‣r als ët nid *be‣*tër χa‣t.
+  en: You must rest. For two weeks, no gardening and no heavy things. You drink a lot of water and go to bed early. Just phone if it doesn't get better.
+  pron.en: ü moot rœst *nay‣*më. tway‣ *way‣*kë χay‣n *tœïn*wehrk ehn χay‣n *zwa‣*rë *ding*ë. ü drinkt fay‣l *wa‣*tër ehn χa‣t frooχ na‣r beht. behlt ü ma‣r als ët need *bay‣*tër χa‣t.
 - Maar dokter, ik ben tuinman.
   it: Ma dottore, io sono giardiniere.
   pron.it: ma‣r *dok*tër, Ig bèn *tœin*man.
+  en: But doctor, I'm a gardener.
+  pron.en: ma‣r *dOk*tër, ig behn *tœïn*man.
 
 sounds.it:
 1. La ui di tuin è œi, il dittongo di uit (lezione 2): la u si arrotonda e la voce scivola verso la i. La uu di uur (lezione 10) è invece ü, una u tesa con le labbra in avanti. Sono due suoni diversi: tuin si dice tœin, uur si dice ü‣r.
+
+sounds.en:
+1. The ui of tuin is œï, the diphthong of uit (lesson 2): the œ gliding into a quick y, figured *tœïn*man. The u of U moet, the formal "you", is ü, a different sound: say ee with your lips rounded as for oo.
 
 notes.it:
 1. Wat is er aan de hand?: is er vuol dire "c'è", come in Is er een douche? (lezione 8). Aan de hand, alla lettera "sulla mano", è un modo fisso per "che cosa succede?". Il medico lo chiede a chi è entrato con un problema.
@@ -1370,71 +2246,118 @@ notes.it:
 7. Twee weken geen tuinwerk: geen prende il posto di een, o si mette davanti a un nome senza articolo, come in geen koekjes (lezione 6) e geen fiets (lezione 11). Niet, invece, nega verbi, aggettivi e avverbi: dat is niet zo duur (lezione 7), con niet prima di zo. Qui tuinwerk non ha nessun articolo, quindi si usa geen.
 8. Ik ben tuinman: il mestiere si dice senza articolo, come in italiano: ik ben tuinman, "sono giardiniere". La battuta: il medico vieta proprio il lavoro di cui vive.
 
+notes.en:
+1. Wat is er aan de hand?: is er means "is there", as in Is er een douche? (lesson 8). Aan de hand, literally "on the hand", is a fixed phrase for "what's the matter?", and the doctor asks it of someone who comes in with a problem.
+2. Mijn rug doet pijn: rug is "back", a de-word. Doen means "to do", but with pijn it means "to hurt", as in pijn doen. As in English "my back hurts", the part that hurts is the subject, so the two languages agree here.
+3. Gaat u maar liggen: maar means "just", and gaan liggen, literally "go lying", means "lie down".
+4. Doet het hier pijn?: this is a yes/no question, so the verb comes first, as in Is het ver? (lesson 4). Het is a vague subject, "it", for no particular thing: "it hurts".
+5. Heel erg: heel means "very", as in heel mooi (lesson 5). Erg means "bad" on its own, as in Is het erg?, and "very" before an adjective, as in erg moe (lesson 3). Together, here, they make "very much".
+6. U moet rust nemen: moet means "must", and a second verb goes to the end of the clause: nemen, "take", is the last word, where English keeps "take" right after "must". Rust nemen, literally "take rest", is "rest".
+7. Twee weken geen tuinwerk: geen means "no" or "not any", and it stands before a noun with no article, as in geen koekjes (lesson 6) and geen fiets (lesson 11). Niet negates verbs, adjectives and adverbs, and goes before zo, as in dat is niet zo duur (lesson 7).
+8. Ik ben tuinman: Dutch names a job with no article, where English needs "a": "I'm a gardener". The joke: the doctor forbids the very work the patient lives on.
+
 ex1:
 - Ik heb pijn in mijn rug.
   it: Ho male alla schiena.
+  en: I've got a pain in my back.
 - Dat is niet zo erg.
   it: Non è così grave.
+  en: That's not so bad.
 - U moet naar de dokter.
   it: Deve andare dal dottore.
+  en: You must go to the doctor.
 - Ik moet naar mijn werk.
   it: Devo andare al lavoro.
+  en: I must go to work.
 - Ik heb geen koffie.
   it: Non ho caffè.
+  en: I haven't got any coffee.
 
 ex2:
 - Haar [rug] doet pijn.
   it: A lei fa male la schiena.
+  en: Her back hurts.
 - Ga maar [liggen], je bent moe.
   it: Vai pure a sdraiarti, sei stanco.
+  en: Just go and lie down, you're tired.
 - Drie dagen [geen] werk.
   it: Tre giorni niente lavoro.
+  en: No work for three days.
 - Hij is [tuinman].
   it: È giardiniere.
+  en: He's a gardener.
 - Het doet [heel erg] pijn.
   it: Mi fa molto male.
+  en: It hurts very much.
 
 culture.it:
 Nei Paesi Bassi il primo medico da cercare è l'huisarts, il medico di famiglia. Ogni persona è iscritta presso uno, e per quasi tutto si comincia da lui: il raffreddore, il mal di schiena, un dolore che non passa. Il medico di famiglia visita, consiglia e decide se serve uno specialista; spesso dà più consigli che ricette. Per un appuntamento si chiama lo studio del medico, come si farebbe da noi con un ambulatorio.
 
+culture.en:
+In the Netherlands the first doctor to go to is the huisarts, the family doctor (GP). Everyone is registered with one, and for almost anything you start with them: a cold, a backache, a pain that does not go away. The family doctor examines you, advises you and decides whether you need a specialist. For an appointment you phone the practice, the doctor's surgery.
+
 aside.it:
 Tre settimane sono fatte. Le cose cominciano a sistemarsi da sole: non avere fretta, e continua a leggere ad alta voce.
+
+aside.en:
+Three weeks are done. Things are starting to settle by themselves: do not rush, and keep reading aloud.
 
 == 18 A1
 numeral: Achttiende les
 numeral.pron.it: *aχ*tindë lès
+numeral.pron.en: *aχ*teendë lehss
 title: Zullen we uitgaan?
 title.it: Usciamo?
+title.en: Shall we go out?
 
 voices: f m f m f m f m
 dialogue:
 - Het is een hele lange week. Ik heb zin in een geweldige avond. Zullen we vanavond uitgaan?
   it: È una settimana lunghissima. Ho proprio voglia di una bella serata. Usciamo stasera?
   pron.it: ët Is ën *he‣*lë *lang*ë we‣k. Ik hèp sIn In ën χë*wèl*dëχë *a‣*vont. *zœ*lë wë va*na‣*vont *œit*χan?
+  en: It's been a whole long week. I fancy a wonderful evening. Shall we go out tonight?
+  pron.en: ët iss ën *hay‣*lë *lang*ë way‣k. ik hehp sin in ën χë*wehl*dëχë *a‣*vOnt. *zœ*lë wë va*na‣*vOnt *œït*χan?
 - Ik ben er blij mee. Het maakt mij niet uit. Waar naartoe?
   it: Ne sono contento. A me non importa. Dove andiamo?
   pron.it: Ig bèn ër blèi me‣. ët ma‣kt mèi nit œit. wa‣r nar*tu*?
+  en: I'm happy with that. It doesn't matter to me. Where to?
+  pron.en: ig behn ër blehï may‣. ët ma‣kt mehï neet œït. wa‣r nar*too*?
 - Zullen we Bram en Lotte uitnodigen, zoals vorige keer?
   it: Invitiamo Bram e Lotte, come l'altra volta?
   pron.it: *zœ*lë wë bram èn *lo*të *œit*nodëχë, zo*als* *fo‣*rëχë ke‣r?
+  en: Shall we invite Bram and Lotte, like last time?
+  pron.en: *zœ*lë wë bram ehn *lO*të *œït*nohdëχë, zoh*als* *foh‣*rëχë kay‣r?
 - Hem? Hij praat de hele avond over zijn auto, en over zijn werk.
   it: Lui? Parla tutta la sera della sua macchina e del suo lavoro.
   pron.it: hèm? hèi pra‣ dë *he‣*lë *a‣*vont *o‣*vër zèin *au*to, èn *o‣*vër zèin wèrk.
+  en: Him? He talks the whole evening about his car, and about his work.
+  pron.en: hehm? hehï pra‣ dë *hay‣*lë *a‣*vOnt *oh‣*vër zehïn *ow*toh, ehn *oh‣*vër zehïn wehrk.
 - En haar?
   it: E lei?
   pron.it: èn ha‣r?
+  en: And her?
+  pron.en: ehn ha‣r?
 - Zij praat ook over zijn auto, net als hij.
   it: Anche lei parla della sua macchina, proprio come lui.
   pron.it: zèi pra‣t o‣k *o‣*vër zèin *au*to, nèt als hèi.
+  en: She also talks about his car, just like him.
+  pron.en: zehï pra‣t oh‣k *oh‣*vër zehïn *ow*toh, neht als hehï.
 - Dan nodigen we ze maar niet uit, dat is beter voor iedereen.
   it: Allora non li invitiamo, è meglio per tutti.
   pron.it: da *no‣*dëχë wë zë ma‣r nit œit, dat Is *be‣*tër vo‣r ide*re‣n*.
+  en: Then we just don't invite them, that's better for everyone.
+  pron.en: da *noh‣*dëχë wë zë ma‣r neet œït, dat iss *bay‣*tër voh‣r eeday*ray‣n*.
 - Goed. Dan praat jij de hele avond over jouw auto.
   it: Bene. Allora parli tu tutta la sera della tua macchina.
   pron.it: χut. dan pra‣t yèi dë *he‣*lë *a‣*vont *o‣*vër yau *au*to.
+  en: Good. Then you talk the whole evening about your car.
+  pron.en: χoot. dan pra‣t yehï dë *hay‣*lë *a‣*vOnt *oh‣*vër yow *ow*toh.
 
 sounds.it:
 1. La au di auto è lo stesso dittongo della ou di houdt (lezione 9): un suono solo, scritto in due modi, come ij (lezione 2) ed ei (lezione 5). Si dice au, come nella parola italiana "auto".
+
+sounds.en:
+1. The au of auto is ow, figured *ow*toh: the ow of now, never the ow of show. It is the same sound as the ou of houdt (lesson 9), one sound written in two ways, like ij (lesson 1) and ei (lesson 5).
 
 notes.it:
 1. Zullen we vanavond uitgaan?: zullen we è una formula fissa per proporre: "usciamo?", "che ne dici se...?". Uitgaan vuol dire uscire. Qui il verbo coniugato è zullen, e uitgaan, all'infinito, resta intero in fondo alla frase. Quando invece è uitgaan a essere coniugato, si spezza in due parti e uit va in fondo: ga je vanavond uit?, "esci stasera?". Lo vedremo nella lezione 27.
@@ -1446,72 +2369,118 @@ notes.it:
 7. Dan nodigen we ze maar niet uit: ze è la forma debole di hen, "li, loro", per più persone: si dice ze, senza enfasi. Hen, la forma piena, si dice quando si mette in risalto. Uit va in fondo, come in uitgaan.
 8. Dan praat jij de hele avond over jouw auto: jouw è il tuo (lezione 9), e jij è il soggetto. La battuta: non invitano Bram e Lotte perché lui parla sempre della sua auto; ma la serata, a sentire l'amico, sarà uguale, perché anche chi propone di uscire parla solo della sua.
 
+notes.en:
+1. Zullen we vanavond uitgaan?: zullen we is a fixed phrase for a suggestion: "shall we ...?". Uitgaan, "to go out", is the infinitive, so it stays whole at the end of the sentence. Conjugated, it splits, with uit at the end, as in nodigen we ... uit (note 7).
+2. Waar naartoe?: naartoe means "to" or "towards", and waar is "where", so waar naartoe is "where to?". Naar, "to", you met in lesson 16 (naar mijn werk).
+3. Zullen we Bram en Lotte uitnodigen?: uitnodigen means "to invite". As with uitgaan, a conjugated uitnodigen splits, and uit goes to the end (see note 7).
+4. Hem? / En haar?: hem and haar are the object forms, "him" and "her", when they stand alone; you met hem in lesson 8 (ik neem hem). Hij and zij are the subjects, "he" and "she": hij praat, zij praat.
+5. Hij praat de hele avond over zijn auto: praten over means "to talk about". Hele is heel with the ending -e before a noun: de hele avond, "the whole evening". Heel without the -e is "very" before an adjective: heel mooi (lesson 5).
+6. Zij praat ook over zijn auto: zijn is "his" here, and haar is "her" (lesson 9): the joke is that she, too, talks about his car. Ook comes after the verb, praat ook, where English puts "also" before it: "she also talks".
+7. Dan nodigen we ze maar niet uit: ze is the weak form of hen, "them" for several people. It is said ze, without stress; hen, the full form, is used for emphasis. Uit goes to the end, as in uitnodigen (note 3).
+8. Dan praat jij de hele avond over jouw auto: jouw is "your", said to a friend (lesson 9), and jij is the subject. The joke: without Bram and Lotte, he says, she will be the one talking about her car all evening.
+
 ex1:
 - Zullen we koffie drinken?
   it: Beviamo un caffè?
+  en: Shall we have a coffee?
 - Ik praat niet over mijn auto.
   it: Non parlo della mia macchina.
+  en: I don't talk about my car.
 - Hij praat over zijn vrienden.
   it: Parla dei suoi amici.
+  en: He talks about his friends.
 - Zij praat de hele dag over haar vrienden.
   it: Parla tutto il giorno dei suoi amici.
+  en: She talks the whole day about her friends.
 - En jij? Ook?
   it: E tu? Anche tu?
+  en: And you, also?
 
 ex2:
 - Zullen we ook [uitgaan]?
   it: Usciamo anche noi?
+  en: Shall we also go out?
 - [Waar] ga je naartoe?
   it: Dove vai?
+  en: Where are you going?
 - Zullen we mijn vrienden [uitnodigen]?
   it: Invitiamo i miei amici?
+  en: Shall we invite my friends?
 - Zij praat de hele dag over [haar] hond.
   it: Parla tutto il giorno del suo cane.
+  en: She talks the whole day about her dog.
 - Ik praat [ook] over mijn werk.
   it: Anche io parlo del mio lavoro.
+  en: I also talk about my work.
 
 == 19 A1
 numeral: Negentiende les
 numeral.pron.it: *ne‣*χëntindë lès
+numeral.pron.en: *nay‣*χënteendë lehss
 title: Gefeliciteerd!
 title.it: Auguri!
+title.en: Congratulations!
 
 voices: f m f m f m f m f m
 dialogue:
 - Wat een mooi feest! Gefeliciteerd! Hoe oud ben je nu?
   it: Che bella festa! Auguri! Quanti anni compi?
   pron.it: wat ën mo‣i fe‣st! χëfelissi*te‣rt*! hu aud bèn yë nü?
+  en: What a beautiful party! Congratulations! How old are you now?
+  pron.en: wat ën moh‣ï fay‣st! χëfayleessee*tay‣rt*! hoo owd behn yë nü?
 - Ik ben veertig. Ga zitten, in de kring. Mijn dochter brengt zo de taart, en mijn vader de koffie.
   it: Ne ho quaranta. (Sono quaranta.) Siediti, nel cerchio. Mia figlia porta subito la torta, e mio padre il caffè.
   pron.it: Ig bèn *ve‣r*tëχ. χa‣ *zI*të, In dë krIng. mèin *doχ*tër brèngt so‣ dë ta‣rt, èn mèin *va‣*dër dë *ko*fi.
+  en: I'm forty. Sit down, in the circle. My daughter's bringing the cake in a moment, and my father the coffee.
+  pron.en: ig behn *vay‣r*tëχ. χa‣ *zi*të, in dë kring. mehïn *dOχ*tër brehngt soh‣ dë ta‣rt, ehn mehïn *va‣*dër dë *kO*fee.
 - Dat geloof ik niet, je ziet er jong uit, veel jonger dan veertig.
   it: Non ci credo, sembri giovane, molto più giovane dei tuoi quarant'anni.
   pron.it: dat χë*lo‣f* Ik nit, yë zit ër yong œit, ve‣l *yong*ër dan *ve‣r*tëχ.
+  en: I don't believe that, you look young, much younger than forty.
+  pron.en: dat χë*loh‣f* ik neet, yë zeet ër yOng œït, vay‣l *yOng*ër dan *vay‣r*tëχ.
 - Dank je, dat hoor ik vaak van mijn vrienden.
   it: Grazie, lo sento spesso dai miei amici.
   pron.it: dank yë, dat ho‣r Ik fa‣k fan mèin *vrin*dë.
+  en: Thanks, I often hear that from my friends.
+  pron.en: dank yë, dat hoh‣r ik fa‣k fan mehïn *vreen*dë.
 - Gefeliciteerd!
   it: Auguri!
   pron.it: χëfelissi*te‣rt*!
+  en: Congratulations!
+  pron.en: χëfayleessee*tay‣rt*!
 - Waarmee?
   it: Per che cosa? (Con cosa?)
   pron.it: war*me‣*?
+  en: With what?
+  pron.en: war*may‣*?
 - Met ... uw vrouw?
   it: Per... sua moglie? (Con... la sua moglie?)
   pron.it: mèt... üu vrau?
+  en: With ... your wife?
+  pron.en: meht... üw vrow?
 - Mijn vrouw? Ik ben de buurman, en ik woon hier al lang.
   it: Mia moglie? Io sono il vicino di casa, e abito qui da tanto tempo.
   pron.it: mèin vrau? Ig bèn dë *bü‣r*man, èn Ik wo‣n hi‣r a lang.
+  en: My wife? I'm the neighbour, and I've been living here for a long time.
+  pron.en: mehïn vrow? ig behn dë *bü‣r*man, ehn ik woh‣n hee‣r a lang.
 - O, sorry. Gefeliciteerd met uw buurvrouw, dan! Ik wens haar veel geluk.
   it: Oh, scusi. Allora auguri alla sua vicina! Le auguro tanta felicità.
   pron.it: o‣, *so*ri. χëfelissi*te‣rt* mèt üu *bü‣r*vrau, dan! Ik wèns ha‣r ve‣l χë*lœk*.
+  en: Oh, sorry. Congratulations to your neighbour, then! I wish her lots of luck.
+  pron.en: oh‣, *sO*ree. χëfayleessee*tay‣rt* meht üw *bü‣r*vrow, dan! ik wehns ha‣r vay‣l χë*lœk*.
 - Dank u wel! U kent de Nederlandse gewoontes goed.
   it: Grazie mille! Lei conosce bene le usanze olandesi.
   pron.it: dank ü wèl! ü kèn dë *ne‣*dërlandsë χë*wo‣n*tës χut.
+  en: Thank you very much! You know the Dutch customs well.
+  pron.en: dank ü wehl! ü kehn dë *nay‣*dërlandsë χë*woh‣n*tëss χoot.
 
 sounds.it:
 1. La uu di buurman non è la u di "uva": è la ü di uur (lezione 13), tra la i e la u, con le labbra in avanti. Buurman si legge *bü‣r*man.
 2. L'accento di gefeliciteerd cade sull'ultima sillaba piena, teerd: χëfelissi*te‣rt*, con la t finale che si dice t, come in goed (lezione 3).
+
+sounds.en:
+1. The uu of buurman is ü, as in uur (lesson 10): say ee with your lips rounded as for oo, not the oo of food. Buurman is figured *bü‣r*man.
+2. The stress of gefeliciteerd falls on its last full syllable, -teerd, and the final d is said t, as in goed (lesson 1).
 
 notes.it:
 1. Gefeliciteerd!: vuol dire "auguri!" e "complimenti!", per un compleanno o per ogni occasione lieta. Chi compie gli anni è jarig: wie is er jarig?, chi festeggia? Gefeliciteerd met più una persona vuol dire "auguri per" quella persona, e si dice ai suoi familiari e amici: gefeliciteerd met uw buurvrouw.
@@ -1523,75 +2492,124 @@ notes.it:
 7. Gefeliciteerd met uw buurvrouw: uw è la forma di u (lezione 12): "suo", "di lei", come nel dare del lei. Met, con, qui indica la persona che festeggia: gli auguri si fanno a chi ti sta davanti, per il compleanno di lei.
 8. U kent de Nederlandse gewoontes goed: kennen vuol dire conoscere una persona, un luogo, una cosa che hai visto o provato: lo distingui da weten, sapere un fatto (lezione 15). Gewoonte è usanza, abitudine. Nederlandse, olandese, prende la -e perché è preceduto da de: de Nederlandse gewoontes.
 
+notes.en:
+1. Gefeliciteerd!: means "congratulations!", for a birthday or any happy occasion. Gefeliciteerd met plus a person means "congratulations to" that person, said to their family and friends, as in gefeliciteerd met uw buurvrouw (note 7).
+2. Hoe oud ben je nu?: oud means "old", and hoe oud is the question for age, "how old", asked of anyone. Nu, "now", you met in lesson 12 (nu wel).
+3. Ik ben veertig: age takes zijn, "to be", not hebben, "to have", as in English "I'm forty". So ik ben veertig is never "ik heb veertig".
+4. Ga zitten, in de kring: zitten means "to sit", and ga zitten, "go sit", is "sit down". Kring is "circle", a de-word, so in de kring is "in the circle".
+5. Waarmee?: "with what?", waar, "what", joined to mee, a form of met, "with". Here it asks what the congratulations are for.
+6. Ik ben de buurman: buurman is "the neighbour", one particular person, so it takes de, as English takes "the". Compare ik ben tuinman in lesson 17, a job: Dutch has no article there, and English needs "a".
+7. Gefeliciteerd met uw buurvrouw: uw is "your", the form of u (lesson 1): uw buurvrouw, "your neighbour", for a formal "you". Met here means "to", and names the person celebrated.
+8. U kent de Nederlandse gewoontes goed: kennen means "to know" a person, a place or a thing you have experienced, while weten means "to know" a fact (lesson 15). Gewoonte is "custom" or "habit". Nederlandse takes -e because de comes before it: de Nederlandse gewoontes.
+
 ex1:
 - Gefeliciteerd met je dochter!
   it: Auguri per tua figlia!
+  en: Congratulations to your daughter!
 - Hoe oud is jouw buurman?
   it: Quanti anni ha il tuo vicino?
+  en: How old is your neighbour?
 - Mijn dochter is tien.
   it: Mia figlia ha dieci anni.
+  en: My daughter is ten.
 - Wij gaan zitten.
   it: Ci sediamo.
+  en: We're going to sit down.
 - Dank u wel, dokter.
   it: Grazie mille, dottore.
+  en: Thank you very much, doctor.
 
 ex2:
 - [Gefeliciteerd] met je buurman!
   it: Auguri per il tuo vicino!
+  en: Congratulations to your neighbour!
 - Hoe [oud] is je dochter?
   it: Quanti anni ha tua figlia?
+  en: How old is your daughter?
 - Mijn vrouw [is] veertig.
   it: Mia moglie ha quarant'anni.
+  en: My wife is forty.
 - [Ga] zitten, dan breng ik koffie.
   it: Siediti, ti porto un caffè.
+  en: Sit down, then I'll bring coffee (to a friend).
 - Ik [ken] mijn buurman goed.
   it: Conosco bene il mio vicino.
+  en: I know my neighbour well.
 
 culture.it:
 Nei Paesi Bassi il compleanno si festeggia spesso in casa, con i parenti e gli amici, e gli invitati si siedono in cerchio. Chi arriva fa il giro del cerchio e dà la mano a tutti, uno dopo l'altro, e a ciascuno fa gli auguri per il festeggiato: gefeliciteerd met je moeder, auguri per tua madre; gefeliciteerd met je buurman, auguri per il tuo vicino. Così nessuno viene dimenticato. Di solito si offre il caffè con una fetta di torta.
 
+culture.en:
+In the Netherlands a birthday is often celebrated at home, with relatives and friends, and the guests sit in a circle. Whoever arrives goes round the circle, shakes hands with everyone, one after another, and offers each of them congratulations for the birthday person: gefeliciteerd met je moeder, "congratulations to your mother"; gefeliciteerd met je buurman, "congratulations to your neighbour". That way nobody is forgotten. Usually coffee is served with a slice of cake.
+
 == 20 A1
 numeral: Twintigste les
 numeral.pron.it: *twIn*tëχstë lès
+numeral.pron.en: *twin*tëχstë lehss
 title: Hebben we nog brood?
 title.it: Abbiamo ancora pane?
+title.en: Have we still got bread?
 
 voices: m f m f m f m f m f
 dialogue:
 - Het is al laat. Ik heb honger. Hebben we nog brood?
   it: È già tardi. Ho fame. Abbiamo ancora pane?
   pron.it: ët Is a la‣t. Ik hèp *hong*ër. *hè*bë wë noχ bro‣t?
+  en: It's already late. I'm hungry. Have we still got any bread?
+  pron.en: ët iss a la‣t. ik hehp *hOng*ër. *heh*bë wë nOχ broh‣t?
 - Nee, er is geen brood meer, het is al op.
   it: No, non c'è più pane, è già finito.
   pron.it: ne‣, ër Is χe‣n bro‣t me‣r, ët Is al op.
+  en: No, there's no bread any more, it's already finished.
+  pron.en: nay‣, ër iss χay‣n broh‣t may‣r, ët iss al Op.
 - Dat is niet goed, ik ga straks naar de winkel om brood te halen.
   it: Non va bene, più tardi vado al negozio a prendere il pane.
   pron.it: dat Is nit χut, Ik χa‣ straks na‣r dë *wIn*kël om bro‣ të *ha‣*lë.
+  en: That's not good, I'm going to the shop later to get some bread.
+  pron.en: dat iss neet χoot, ik χa‣ straks na‣r dë *win*kël Om broh‣ të *ha‣*lë.
 - Neem dan ook geld mee, en een grote tas.
   it: Allora porta anche i soldi, e una borsa grande.
   pron.it: ne‣m dan o‣k χèlt me‣, èn ën *χro‣*të tas.
+  en: Then also take money with you, and a big bag.
+  pron.en: nay‣m dan oh‣k χehlt may‣, ehn ën *χroh‣*të tass.
 - En melk? Hebben we nog melk, of is alles op?
   it: E il latte? Abbiamo ancora latte, o è finito tutto?
   pron.it: èn mèlk? *hè*bë wë noχ mèlk, of Is *a*lës op?
+  en: And milk? Have we still got any milk, or is everything finished?
+  pron.en: ehn mehlk? *heh*bë wë nOχ mehlk, Of iss *a*lëss Op?
 - Ook geen melk, niet eens voor de koffie.
   it: Neanche il latte, nemmeno per il caffè.
   pron.it: o‣k χe‣n mèlk, nit e‣ns fo‣r dë *ko*fi.
+  en: No milk either, not even for the coffee.
+  pron.en: oh‣k χay‣n mehlk, neet ay‣ns foh‣r dë *kO*fee.
 - Is er nog kaas in huis? Ik wil een boterham met kaas, met veel boter.
   it: C'è ancora formaggio in casa? Voglio una fetta di pane col formaggio, con tanto burro.
   pron.it: Is ër noχ ka‣s In hœis? Ik wIl ën *bo‣*tërha mèt ka‣s, mèt fe‣l *bo‣*tër.
+  en: Is there still any cheese in the house? I want a cheese sandwich, with a lot of butter.
+  pron.en: iss ër nOχ ka‣ss in hœïss? ik wil ën *boh‣*tërha meht ka‣ss, meht fay‣l *boh‣*tër.
 - Een beetje, een klein stukje.
   it: Un po', un pezzettino.
   pron.it: ën *be‣*cë, ën klèin *stœk*yë.
+  en: A bit, a small piece.
+  pron.en: ën *bay‣*chë, ën klehïn *stœk*yë.
 - Hoeveel?
   it: Quanto?
   pron.it: hu*ve‣l*?
+  en: How much?
+  pron.en: hoo*vay‣l*?
 - Niet veel. En hij is groen.
   it: Non molto. Ed è verde.
   pron.it: nit fe‣l. èn hèi Is χrun.
+  en: Not much. And it's green.
+  pron.en: neet fay‣l. ehn hehï iss χroon.
 
 sounds.it:
 1. La g di groen è la χ di gola della lezione 1, e la oe si dice u: χrun. Non è la g di "gatto".
 2. In kaas la aa è lunga e chiara, ka‣s, e si distingue dalla a breve di dank (lezione 1): la voce resta sulla a più a lungo.
+
+sounds.en:
+1. The g of groen is the throat sound χ of lesson 1, not the g of go, and oe is said oo, as in food: χroon.
+2. In kaas the aa is long and bright, ka‣ss, and it is kept apart from the short a of dank (lesson 1): hold the vowel longer.
 
 notes.it:
 1. Hebben we nog brood?: hebben vuol dire avere, e we è "noi": "abbiamo". Nog vuol dire "ancora", e si mette prima del nome: nog brood, "ancora pane". Lo stesso nog torna nella domanda sul formaggio.
@@ -1602,84 +2620,129 @@ notes.it:
 6. En hij is groen: hij sostituisce kaas, perché è una parola di genere de (lezione 14), e groen vuol dire verde. La battuta: il formaggio è diventato verde, cioè ammuffito. "Niet veel" suona tranquillo, ma il formaggio no.
 7. Nog e weer: il nostro "ancora" ha due parole in olandese. Nog è "ancora" nel senso di "ancora un po'" o "ancora in corso"; weer è "di nuovo", come in "ci risiamo", e lo vedremo nella lezione 27.
 
+notes.en:
+1. Hebben we nog brood?: hebben means "to have", and we is "we", so hebben we is "have we". Nog means "still", and it goes before the noun: nog brood is "still any bread".
+2. Er is geen brood meer: geen, as in geen koekjes (lesson 6), stands before a noun with no article. Meer comes after the noun and means "any more": er is geen brood meer is "there's no bread any more". With a verb Dutch uses niet meer instead: ik woon hier niet meer, "I don't live here any more".
+3. En melk? Ook geen melk: ook, "also" (lesson 10), here means "either" with geen: "no milk either". Melk is not counted, so it takes no een and no plural.
+4. Is er nog kaas? Een beetje: er is, "there is", as in Is er een apotheek? (lesson 10). Een beetje, "a bit", you met in lesson 11 (ja, een beetje). Kaas is a de-word, and for things it is taken up as hij (note 6).
+5. Hoeveel?: "how much?". The answer niet veel is "not much": veel means "much" or "a lot", and its opposite is weinig, "little".
+6. En hij is groen: hij takes the place of kaas, as a de-word used for a thing, so English says "it". The joke: little cheese is left, and it has gone green, which means mouldy.
+
 ex1:
 - Ik heb geen melk meer.
   it: Non ho più latte.
+  en: I haven't got any more milk.
 - Is er nog brood?
   it: C'è ancora pane?
+  en: Is there still any bread?
 - Hoeveel kaas is er?
   it: Quanto formaggio c'è?
+  en: How much cheese is there?
 - Dat is niet veel.
   it: Non è molto.
+  en: That's not much.
 - Het brood is groen.
   it: Il pane è verde.
+  en: The bread is green.
 
 ex2:
 - Er is geen melk [meer].
   it: Non c'è più latte.
+  en: There's no milk any more.
 - Is er [nog] melk?
   it: C'è ancora latte?
+  en: Is there still any milk?
 - [Hoeveel] kaas is er?
   it: Quanto formaggio c'è?
+  en: How much cheese is there?
 - Ik heb niet [veel] brood.
   it: Non ho molto pane.
+  en: I haven't got much bread.
 - Het brood is [groen].
   it: Il pane è verde.
+  en: The bread is green.
 
 culture.it:
 Il formaggio olandese si vende secondo la stagionatura: jong (giovane), belegen (stagionato) e oud (vecchio). Il gouda, il più noto, è spesso una forma tonda o un blocco di pasta gialla, e lo si compra a fette sottili al banco. Ad Alkmaar, in estate, c'è ancora il mercato del formaggio, con i portatori che trasportano le forme su una barella di legno: una tradizione che si vede ancora, anche se il mercato è soprattutto per i turisti.
+
+culture.en:
+Dutch cheese is sold by its age: jong (young), belegen (matured) and oud (old). Gouda, the best known, is often a round wheel or a block of yellow cheese, and it is bought in thin slices at the counter. In Alkmaar, in summer, there is still a cheese market, with porters who carry the cheeses on wooden barrows: a tradition you can still see, although the market is mostly for tourists.
 
 == 21 A1
 kind: revision
 numeral: Eenentwintigste les
 numeral.pron.it: enën*twIn*tëχstë lès
+numeral.pron.en: aynën*twin*tëχstë lehss
 title: Herhaling
 title.it: Ripasso
+title.en: Revision
 
 dialogue:
 - Hoi, met mij. Kun je zondag?
   it: Ciao, sono io. Ce la fai domenica? (puoi domenica?)
   pron.it: hoi, mèt mèi. kœn yë *zon*daχ?
+  en: Hi, it's me. Can you make Sunday?
+  pron.en: hOï, meht mehï. kœn yë *zOn*daχ?
   refs: 10 11 15
 - Ja. Hoe laat?
   it: Sì. A che ora?
   pron.it: ya‣. hu la‣t?
+  en: Yes. What time?
+  pron.en: ya‣. hoo la‣t?
   refs: 1 13
 - Om half elf. Hij is tien!
   it: Alle dieci e mezza (a metà undici). Compie dieci anni! (lui è dieci)
   pron.it: om half èlf. hèi Is tin!
+  en: At half past ten. He's ten!
+  pron.en: Om half ehlf. hehï iss teen!
   refs: 10 12 13 14 19
 - Tien? Wat leuk! Wat koop ik?
   it: Dieci? Che bello! Cosa compro?
   pron.it: tin? wat lø‣k! wat ko‣p Ik?
+  en: Ten? How nice! What do I buy?
+  pron.en: teen? wat lø‣k! wat koh‣p ik?
   refs: 3 9 12
 - Niets. Of een beetje kaas.
   it: Niente. O un po' di formaggio.
   pron.it: nits. of ën *be‣*cë ka‣s.
+  en: Nothing. Or a bit of cheese.
+  pron.en: neets. Of ën *bay‣*chë ka‣ss.
   refs: 6 10 11 20
 - Kaas? Houdt hij van kaas?
   it: Formaggio? Gli piace il formaggio? (Tiene al formaggio?)
   pron.it: ka‣s? haut hèi van ka‣s?
+  en: Cheese? Does he love cheese?
+  pron.en: ka‣ss? howt hehï van ka‣ss?
   refs: 9 20
 - Heel veel. En van brood.
   it: Tantissimo. E il pane.
   pron.it: he‣l ve‣l. èn van bro‣t.
+  en: A lot. And bread.
+  pron.en: hay‣l vay‣l. ehn van broh‣t.
   refs: 5 9 15 20
 - En melk?
   it: E il latte?
   pron.it: èn mèlk?
+  en: And milk?
+  pron.en: ehn mehlk?
   refs: 1 20
 - Nee, hij drinkt geen melk.
   it: No, non beve latte.
   pron.it: ne‣, hèi drInkt χe‣n mèlk.
+  en: No, he doesn't drink any milk.
+  pron.en: nay‣, hehï drinkt χay‣n mehlk.
   refs: 6 11 12 13
 - Goed, zondag om half elf. Gefeliciteerd!
   it: Bene, domenica alle dieci e mezza. Auguri!
   pron.it: χut, *zon*daχ om half èlf. χëfelissi*te‣rt*!
+  en: Good, Sunday at half past ten. Congratulations!
+  pron.en: χoot, *zOn*daχ Om half ehlf. χëfayleessee*tay‣rt*!
   refs: 3 10 13 14 19
 - Dank je wel. Maar ik ben het niet: het is mijn hond!
   it: Grazie. Ma il compleanno non è mio: è del mio cane! (ma non sono io, è il mio cane)
   pron.it: dank yë wèl. ma‣r Ig bèn ët nit: ët Is mèin hont!
+  en: Thank you very much. But it's not me: it's my dog!
+  pron.en: dank yë wehl. ma‣r ig behn ët neet: ët iss mehïn hOnt!
   refs: 2 3 11 12 16
 
 notes.it:
@@ -1781,52 +2844,181 @@ Per la data si usa op più il giorno e il mese: op drie mei, op de eerste mei (c
 
 Chiudiamo la settimana con l'augurio che sentirai più spesso, a ogni compleanno: Gefeliciteerd!
 
+notes.en:
+You have done six lessons, from 15 to 20: the present, the question, the object pronouns, negation, time and food. You do not need to learn them by heart. The tables below are there for when you have a doubt, and doubts are normal: the language sticks when you speak it.
+
+1. Word order I: the verb second (lessons 4, 10, 12, 13, 15, 16)
+
+| Opening | Verb | Rest of the sentence | Lesson |
+|---|---|---|---|
+| Ik woon in Leiden. (subject) | woon | in Leiden | 5 |
+| Vanavond eten we brood. (time) | eten | we brood | 15 |
+| Dan drinken we eerst koffie. (then) | drinken | we eerst koffie | 13 |
+| Hier is op zondag niets open. (place) | is | op zondag niets open | 10 |
+| Dan koop ik ook een fiets. (then) | koop | ik ook een fiets | 12 |
+
+When the sentence opens with something other than the subject, the subject comes after the verb; English keeps the subject first ("Tonight we eat bread"). In a yes/no question the verb comes first: Is het ver? (4), Kun je koken? (11). After the verb, je and jij drop the -t: woon je (5), ben jij (2), kun je (11). With u the -t stays: woont u (7). When je comes before the verb, the -t stays: Maar je kookt toch? (15).
+
+2. niet and geen (lessons 3, 6, 7, 9, 11, 15, 20)
+
+| Example | Lesson | Rule |
+|---|---|---|
+| Ik heb geen fiets. | 11 | geen before a noun with no article |
+| Het zijn geen koekjes. | 6 | geen before a plural noun |
+| Er is geen brood meer. | 20 | geen before a noun with no article; meer after it |
+| Niet zo goed. | 3 | niet before zo and an adjective |
+| Dat is niet zo duur. | 7 | niet before zo |
+| Niet echt. | 9 | niet before an adverb |
+| Dat weet ik niet. | 15 | niet at the end of the sentence |
+
+Rule: geen means "no" or "not any" (English "not a" too), and comes before a noun with no article, singular or plural. Niet negates the rest (verbs, adjectives and adverbs) and goes at the end of the sentence or before the word it negates.
+
+3. Personal pronouns, subject and object (lessons 1, 2, 5, 6, 8, 15, 18)
+
+| Person | Subject (full / weak) | Object (full / weak) | Example |
+|---|---|---|---|
+| I | ik / ik | mij / me | Met mij (15); me is completion |
+| you (to a friend) | jij / je | jou / je | Ben jij Italiaans? (2) |
+| you (formal) | u / u | u / u | Dank u wel (1) |
+| he | hij / hij | hem / hem | Ik neem hem (8); Hem? (18) |
+| she | zij / ze | haar / haar | En haar? (18); Zij praat (18) |
+| it | het / het | het / het | Is het ver? (4) |
+| we | wij / we | ons / ons | completion |
+| you (plural) | jullie / jullie | jullie / jullie | completion |
+| they | zij / ze | hen / ze | Dan nodigen we ze (18) |
+
+English has one "you" for u, jij and jullie, and one "they" for zij and hen; Dutch keeps them apart. The full form stands alone, in an answer, or after a preposition (met mij, 15; naar mij, completion). The weak form is used inside the sentence, without emphasis: dan nodigen we ze maar niet uit (18).
+
+4. Frequency words and where they go: altijd, meestal, nooit, ook, nog (lessons 10, 16, 18, 20)
+
+| Word | Meaning | Example | Position | Lesson |
+|---|---|---|---|---|
+| altijd | always | Ik fiets altijd een uur. | after the verb | 16 |
+| meestal | mostly | Meestal. | alone, as an answer | 16 |
+| nooit | never | Slaap je nooit uit? | before the split part of the verb | 16 |
+| ook | also | Zij praat ook over zijn auto. | after the verb | 18 |
+| ook geen / ook niet | neither, not ... either | Ook geen melk. | with geen or niet | 10, 20 |
+| nog | still | Is er nog kaas? | before the noun | 20 |
+
+English puts "always", "never" and "also" before the main verb ("I always cycle"); Dutch puts altijd, nooit and ook after the verb (ik fiets altijd).
+
+5. Question words (lessons 3, 9, 13, 18, 19, 20)
+
+| Word | Meaning | Example | Lesson |
+|---|---|---|---|
+| wat | what | Wat doet jouw zus? | 9 |
+| waar naartoe | where to | Waar naartoe? | 18 |
+| waarmee | with what | Waarmee? | 19 |
+| waarom | why | Waarom niet? | 9 |
+| hoe | how | Hoe gaat het? | 3 |
+| hoe laat | what time | Hoe laat is het? | 13 |
+| hoe oud | how old | Hoe oud ben je nu? | 19 |
+| hoeveel | how much | Hoeveel? | 20 |
+| wie | who | completion: Wie is dat? | completion |
+| wanneer | when | completion: Wanneer? | completion |
+
+Question words open the sentence, and the verb comes second: Wat kook je? (15), Hoe laat sta je op? (16). Waarmee is one word for "with what".
+
+6. kennen and weten (lessons 15, 19)
+
+| Person | weten (to know a fact) | kennen (to know a person, a place) |
+|---|---|---|
+| I | weet | ken (completion) |
+| you (to a friend) | weet | kent (completion) |
+| you (formal) | weet | kent |
+| he, she, it | weet | kent (completion) |
+| we, you (plural), they | weten | kennen (completion) |
+
+Examples: Dat weet ik nog niet (15); U kent de Nederlandse gewoontes goed (19). English has one verb, "know", for both. The difference between the two verbs: weten for a fact, kennen for a person, a place, or a thing you know from experience.
+
+7. Ordinal numbers and dates (lessons 15 and 21 in the titles; completion for the rest)
+
+| Ordinal | Dutch | Use |
+|---|---|---|
+| first | de eerste | completion: de eerste mei |
+| second | de tweede | completion: de tweede les |
+| fifteenth | vijftiende | Vijftiende les (title of lesson 15) |
+| twenty-first | eenentwintigste | Eenentwintigste les (title of this lesson) |
+
+After eerste and tweede, Dutch adds -de up to nineteen and -ste from twenty: vijftiende, eenentwintigste. For a date Dutch uses op with the day and the month: op drie mei ("on the third of May"), op de eerste mei (completion). The days of the week take op: op zondag (10).
+
+The week ends with the wish you will hear most often at a birthday: Gefeliciteerd!
+
 == 22 A1
 numeral: Tweeëntwintigste les
 numeral.pron.it: tweën*twIn*tëχstë lès
+numeral.pron.en: twayën*twin*tëχstë lehss
 title: Deze of die?
 title.it: Queste o quelle?
+title.en: This one or that one?
 
 voices: f m f m f m f m f m f m
 dialogue:
 - Wat kosten deze appels? Ze zijn heel mooi en heel vers.
   it: Quanto costano queste mele? Sono davvero belle e fresche.
   pron.it: wat *ko*stë *de‣*zë *a*pëls? zë zèin he‣l mo‣i èn he‣l vèrs.
+  en: What do these apples cost? They're lovely and very fresh.
+  pron.en: wat *kO*stë *day‣*zë *a*pëls? zë zehïn hay‣l moh‣ï ehn hay‣l vehrs.
 - Die rode? Twee euro vijftig per kilo.
   it: Quelle rosse? Due euro e cinquanta al chilo.
   pron.it: di *ro‣*dë? twe‣ *ø‣*ro *vèif*tëχ pèr *ki*lo.
+  en: Those red ones? Two euros fifty per kilo.
+  pron.en: dee *roh‣*dë? tway‣ *ø‣*roh *vehïf*tëχ pehr *kee*loh.
 - En die groene? Die zijn ook mooi.
   it: E quelle verdi? Sono belle anche quelle.
   pron.it: èn di *χru*në? di zèin o‣k mo‣i.
+  en: And those green ones? They're lovely too.
+  pron.en: ehn dee *χroo*në? dee zehïn oh‣k moh‣ï.
 - Ook twee vijftig. Ik heb er veel, neem er gerust een paar.
   it: Anche due e cinquanta. Ne ho molte: prendine pure un paio.
   pron.it: o‣k twe‣ *vèif*tëχ. Ik hèp ër ve‣l, ne‣m ër χë*rœst* ën pa‣r.
+  en: Two fifty as well. I've got plenty, feel free to take a few.
+  pron.en: oh‣k tway‣ *vehïf*tëχ. ik hehp ër vay‣l, nay‣m ër χë*rœst* ën pa‣r.
 - Zijn de groene ook zuur?
   it: Anche le verdi sono acide?
   pron.it: zèin dë *χru*në o‣k sü‣r?
+  en: Are the green ones sour too?
+  pron.en: zehïn dë *χroo*në oh‣k sü‣r?
 - Een beetje. Voor de taart zijn ze precies goed.
   it: Un po'. Per la torta sono perfette.
   pron.it: ën *be‣*cë. vo‣r dë ta‣rt sèin zë prë*ssis* χut.
+  en: A bit. For the tart they're just right.
+  pron.en: ën *bay‣*chë. voh‣r dë ta‣rt sehïn zë prë*sseess* χoot.
 - Wat is dit? Ik ken het misschien niet, het is nieuw voor mij.
   it: Che cos'è questo? Forse non lo conosco, per me è nuovo.
   pron.it: wat Is dIt? I kèn ët mIs*χin* nit, ët Is niu vo‣r mèi.
+  en: What's this? I might not know it, it's new to me.
+  pron.en: wat iss dit? i kehn ët mis*χeen* neet, ët iss neew voh‣r mehï.
 - Dat is rabarber. Veel mensen vinden het lekker.
   it: È rabarbaro. Molti lo trovano buono. (Molta gente lo trova buono.)
-  pron.it: dat Is ra*bar*bër.
+  pron.it: dat Is ra*bar*bër. ve‣l *mèn*së *vIn*dë ët *lè*kër.
+  en: That's rhubarb. A lot of people think it's tasty.
+  pron.en: dat iss ra*bar*bër. vay‣l *mehn*së *vin*dë ët *leh*kër.
 - Welke appels zijn het lekkerst? Die wil ik wel proberen, dan weet ik het zeker.
   it: Quali mele sono le più buone? Quelle le voglio provare, così so di sicuro.
   pron.it: *wèl*kë *a*pël sèin ët *lè*kërst? di wIl Ik wèl pro*be‣*rë, dan we‣t Ik ët *se‣*kër.
+  en: Which apples are the tastiest? I'd like to try those, then I'll know for sure.
+  pron.en: *wehl*kë *a*pël sehïn ët *leh*kërst? dee wil ik wehl proh*bay‣*rë, dan way‣t ik ët *say‣*kër.
 - Eerlijk gezegd?
   it: A dire il vero? (detto con onestà?)
   pron.it: *e‣r*lëk χë*zèχt*?
+  en: To be honest (said honestly)?
+  pron.en: *ay‣r*lëk χë*zehχt*?
 - Ja, graag. Maar niet te duur, ik let op mijn geld.
   it: Sì, volentieri. Ma non troppo caro, faccio attenzione ai soldi.
   pron.it: ya‣, χra‣χ. ma‣r ni të dü‣r, Ik lèt op mèin χèlt.
+  en: Yes, please. But not too expensive, I'm watching my money.
+  pron.en: ya‣, χra‣χ. ma‣r nee të dü‣r, ik leht Op mehïn χehlt.
 - Die van de buurman.
   it: Quelle del vicino.
   pron.it: di van dë *bü‣r*man.
+  en: The ones from the neighbour.
+  pron.en: dee van dë *bü‣r*man.
 sounds.it:
 1. La e di deze è lunga e chiusa, come la ee di zee (lezione 8): de‣zë. La z è dolce, come la s di rosa, e la e finale si dice appena. Dit e dat, invece, hanno una i e una a brevi: non allungarle.
+
+sounds.en:
+1. The e of deze is long and closed, the ay of day held, as in zee (lesson 8): *day‣*zë. The z is the z of zoo, and the final e is barely said. Dit and dat, by contrast, have a short i and a short a: say them short, do not hold them.
 
 notes.it:
 1. Wat kosten deze appels?: kosten è il verbo costare, e qui è al plurale perché le mele sono più di una. Per una sola cosa si direbbe wat kost. Wat kosten è "quanto costano".
@@ -1838,76 +3030,126 @@ notes.it:
 7. Eerlijk gezegd?: eerlijk vuol dire onesto, sincero. Eerlijk gezegd è il nostro "a dire il vero", e non va tradotto alla lettera. Lekker, che hai visto nella lezione 3, è buono, gustoso.
 8. Die van de buurman: die, qui, sostituisce le mele, senza ripeterle. Van vuol dire "di", come in van mijn man (lezione 12). De buurman è il vicino di casa, la persona che hai già incontrato nella lezione 19. La battuta: il venditore dice che le mele migliori sono quelle del vicino.
 
+notes.en:
+1. Wat kosten deze appels?: kosten is "to cost", in the plural because the apples are more than one, as in English: "these apples cost", "this apple costs". For a single thing Dutch says wat kost. Dutch asks without a "do": wat kosten deze appels is "what cost these apples", where English needs "what do these apples cost?".
+2. Deze appels: deze means "this" or "these", for something near the speaker. It goes with a de-word and with every plural: deze appel, deze appels. With a het-word Dutch says dit: dit uitzicht, "this view" (lesson 8).
+3. Die rode?: die means "that" or "those", for something further away, with de-words and plurals: die appels, "those apples". Here die stands alone, "those ones", and the adjective after it takes -e: die rode, "those red ones". English never adds an ending to "red".
+4. Per kilo, twee euro vijftig: per is "a" in prices, as in "a kilo". Dutch says the euros first, then the cents, with no word for the point: twee euro vijftig is "two euros fifty", and English says it the same way. Ook twee vijftig is "two fifty as well": ook means "also", as in lesson 10.
+5. Wat is dit? Dat is rabarber: when dit and dat stand alone with is, they name a thing without showing its gender: dat is rabarber, "that's rhubarb", although rabarber is a de-word.
+6. Welke appels zijn het lekkerst?: welke means "which" and asks for a choice between several things. Het lekkerst, "the tastiest", is the superlative: Dutch puts het in front and adds -st, where English adds -est.
+7. Eerlijk gezegd?: eerlijk means "honest". Eerlijk gezegd is the phrase "to be honest", and it is not translated word for word: it is "honestly said". Lekker, from lesson 3, means "tasty".
+8. Die van de buurman: die stands for the apples, so they are not repeated: "the ones". Van means "of", as in van mijn man (lesson 12). De buurman is "the neighbour", the word you first saw in lesson 19. The joke: the seller says the best apples are the neighbour's.
+
 ex1:
 - Hoeveel kosten die rode appels?
   it: Quanto costano quelle mele rosse?
+  en: How much do those red apples cost?
 - Die groene is van de buurman.
   it: Quella verde è del vicino.
+  en: The green one is the neighbour's.
 - Ik neem deze appels.
   it: Prendo queste mele.
+  en: I'll take these apples.
 - Dat is niet duur.
   it: Non è caro.
+  en: That's not expensive.
 - Eerlijk gezegd vind ik de rabarber lekker.
   it: A dire il vero trovo buono il rabarbaro.
+  en: To be honest, I find the rhubarb tasty.
 
 ex2:
 - Wat [kost] die rabarber?
   it: Quanto costa quel rabarbaro?
+  en: What does that rhubarb cost?
 - [Welke] rabarber is het lekkerst?
   it: Quale rabarbaro è il più buono?
+  en: Which rhubarb is the tastiest?
 - Die [rode] is niet duur.
   it: Quella rossa non è cara.
+  en: That red one is not expensive.
 - [Dat] is mijn buurman.
   it: Quello è il mio vicino.
+  en: That is my neighbour.
 - [Eerlijk] gezegd vind ik die appels niet mooi.
   it: A dire il vero non trovo belle quelle mele.
+  en: To be honest, I don't find those apples lovely.
 
 culture.it:
 Nei Paesi Bassi si paga quasi sempre con la carta di debito, con il codice pin: in olandese si dice pinnen. Il contante è sempre meno usato, e molti banchi del mercato, come anche i negozietti e i bar piccoli, accettano solo la carta. Se vedi il cartello "alleen pinnen", vuol dire solo con la carta. Prima di andare al mercato, controlla che la carta funzioni, e chiedi con gentilezza: Kan ik pinnen? Posso pagare con la carta?
 
+culture.en:
+In the Netherlands people very often pay by debit card, with a PIN: in Dutch it is called pinnen. Cash is used less and less, and some market stalls, small shops and small cafés take only cards. If you see the sign "alleen pinnen", it means card only. Before you go to the market, check that your card works, and ask politely: Kan ik pinnen? Can I pay by card?
+
 == 23 A1
 numeral: Drieëntwintigste les
 numeral.pron.it: driën*twIn*tëχstë lès
+numeral.pron.en: dreeën*twin*tëχstë lehss
 title: Een oude fiets
 title.it: Una bici vecchia
+title.en: An old bike
 
 voices: f m f m f m f m f m f
 dialogue:
 - Ik zoek een goedkope fiets. Mijn oude fiets doet het niet meer.
   it: Cerco una bici economica. La mia vecchia non va più (non fa più il suo lavoro).
   pron.it: Ik suk ën *χut*kopë fits. mèin *au*dë fits dut ët nit me‣r.
+  en: I'm looking for a cheap bike. My old bike doesn't work any more.
+  pron.en: ik sook ën *χoot*kohpë feets. mehïn *ow*dë feets doot ët neet may‣r.
 - Deze blauwe? Vijftig euro, dat is een goede prijs, geloof me.
   it: Questa blu? Cinquanta euro, è un buon prezzo, credimi.
   pron.it: *de‣*zë *blau*ë? *vèif*tëχ *ø‣*ro, dat Is ën *χu*dë prèis, χë*lo‣f* më.
+  en: This blue one? Fifty euros, that's a good price, believe me.
+  pron.en: *day‣*zë *blow*ë? *vehïf*tëχ *ø‣*roh, dat iss ën *χoo*dë prehïss, χë*loh‣f* më.
 - Ik heb liever een zwarte. Blauw vind ik helemaal niet mooi.
   it: Preferisco una nera. Il blu non mi piace (non lo trovo bello).
   pron.it: Ik hèp *li*vër ën *zwar*të. blau vInt Ik helë*ma‣l* nit mo‣i.
+  en: I'd rather have a black one. I don't find blue lovely at all.
+  pron.en: ik hehp *lee*vër ën *zwar*të. blow vint ik haylë*ma‣l* neet moh‣ï.
 - Deze zwarte is ook goed. Oud, maar sterk, en niet zwaar.
   it: Anche questa nera va bene. Vecchia, ma robusta, e non pesa molto.
   pron.it: *de‣*zë *zwar*të Is o‣k χut. aut, ma‣r stèrk, è nit swa‣r.
+  en: This black one is good too. Old, but strong, and not heavy.
+  pron.en: *day‣*zë *zwar*të iss oh‣k χoot. owt, ma‣r stehrk, eh neet swa‣r.
 - Gaat hij lang mee?
   it: Dura a lungo? (Va lungo insieme?)
   pron.it: χa‣t hèi lang me‣?
+  en: Does it last long?
+  pron.en: χa‣t hehï lang may‣?
 - Gaat u veel fietsen?
   it: Va molto in bici?
   pron.it: χa‣t ü ve‣l *fit*së?
+  en: Are you going to cycle a lot?
+  pron.en: χa‣t ü vay‣l *feet*së?
 - Ik fiets naar de winkel en terug. Elke dag. Doen de remmen het?
   it: Vado al negozio e torno in bici. Ogni giorno. I freni funzionano? (I freni lo fanno?)
   pron.it: Ik fits na‣r dë *wIn*kël èn të*rœχ*. *èl*kë daχ. dun dë *rè*më hët?
+  en: I cycle to the shop and back. Every day. Do the brakes work?
+  pron.en: ik feets na‣r dë *win*kël ehn të*rœχ*. *ehl*kë daχ. doon dë *reh*më hët?
 - Nee. Maar de bel doet het wel. Heel hard.
   it: No. Ma il campanello funziona. Fortissimo. (Il campanello lo fa, invece. Molto forte.)
   pron.it: ne‣. ma‣r dë bèl dut ët wèl. he‣l hart.
+  en: No. But the bell does work. Very loud.
+  pron.en: nay‣. ma‣r dë behl doot ët wehl. hay‣l hart.
 - Een bel is belangrijk, want ik fiets vaak in de drukte.
   it: Il campanello è importante, perché in mezzo alla gente vado spesso in bici.
   pron.it: ën bèl Is bë*lang*rèik, want Ik fits fa‣k In dë *drœk*të.
+  en: A bell is important, because I often cycle in the crowds.
+  pron.en: ën behl iss bë*lang*rehïk, want ik feets fa‣k in dë *drœk*të.
 - Dat klopt. In de drukte hoort iedereen hem, zo hard is hij.
   it: È vero. Nella folla lo sentono tutti, tanto è forte.
   pron.it: dat klopt. In dë *drœk*të ho‣rt ide*re‣n* hèm, zo‣ hart Is hèi.
+  en: That's right. In the crowds everyone hears it, it's so loud.
+  pron.en: dat klOpt. in dë *drœk*të hoh‣rt eeday*ray‣n* hehm, zoh‣ hart iss hehï.
 - Hard? Dan koop ik hem.
   it: Forte? Allora la compro. (Allora compro lui: la bici è «lui».)
   pron.it: hart? dan ko‣p Ik hèm.
+  en: Loud? Then I'll buy it.
+  pron.en: hart? dan koh‣p ik hehm.
 sounds.it:
 1. Goedkoop unisce due suoni che abbiamo visto: la oe di goed (lezione 3), la nostra u, e la oo di koop (lezione 12), una o chiusa e lunga. Si dice *χut*ko‣p. Non sono la stessa vocale ripetuta.
+
+sounds.en:
+1. Goedkoop joins two Dutch vowel spellings: the oe of goed (lesson 1), said oo, and the oo of koop (lesson 12), said oh: *χoot*kohpë. They are two different vowels, not one vowel said twice.
 
 notes.it:
 1. Ik zoek een goedkope fiets: zoeken vuol dire cercare. Goedkoop, "economico", prende la -e davanti a fiets: una parola de, con een. Deze blauwe?: la stessa regola con deze, "questa": deze blauwe fiets, con fiets sottinteso. Davanti a una parola de, l'aggettivo prende -e.
@@ -1919,73 +3161,121 @@ notes.it:
 7. Maar de bel doet het wel. Heel hard: bel è il campanello, non il verbo bellen (suonare, telefonare). Maar vuol dire "ma", e wel, qui, dice "invece sì". Heel hard vuol dire "fortissimo", detto di un suono: hard, da solo, è anche "duro".
 8. Hard? Dan koop ik hem: dan apre la frase, e il verbo viene dopo: koop ik, come in dan koop ik ook (lezione 12). Hem è il pronome per una parola de, come la fiets: ik neem hem (lezione 8). La battuta: un campanello forte basta a convincere, anche senza freni.
 
+notes.en:
+1. Ik zoek een goedkope fiets: zoeken means "to look for". Goedkoop, "cheap", takes -e before fiets: a de-word, with een, "a cheap bike". Deze blauwe?: the same rule with deze, "this": deze blauwe fiets, with fiets left out. Before a de-word the adjective takes -e, where English "cheap" never changes.
+2. Ik heb liever een zwarte: liever means "rather", so ik heb liever is "I'd rather have". Zwarte stands for fiets: een zwarte is "a black one", with the -e as above.
+3. Deze zwarte is ook goed: the same word as before, now with deze. Oud, maar sterk: oud means "old", sterk "strong". After is, the adjective takes no -e: hij is oud, "it is old". Oud, alone, is the base form.
+4. Gaat hij lang mee?: meegaan means "to last", literally "to go along". The verb splits like uitgaan (lesson 18): gaat goes second, and mee goes to the end.
+5. Gaat u veel fietsen?: gaan with a second verb at the end says what is going to happen: gaat u ... fietsen, "are you going to cycle". The infinitive goes to the end, as in kun je koken (lesson 11). Like English "going to", gaan + infinitive points to what comes next, but the infinitive goes to the end of the clause.
+6. Doen de remmen het?: doen het means "work", "function": de remmen doen het, "the brakes work". Het is a vague word here, like the "it" of "it hurts", and the subject de remmen stays where it is. Mijn rug doet pijn (lesson 17) has the same doen, with pijn, "pain".
+7. Maar de bel doet het wel. Heel hard: bel is "bell", een bel. Maar is "but", and wel stresses the point: "but the bell does work". Heel hard means "very loud", said of a sound; hard alone also means "hard".
+8. Hard? Dan koop ik hem: after dan the verb comes next, koop ik, as in dan koop ik ook een roze fiets (lesson 12). English keeps the subject first: "then I buy it". Hem stands for the bike, a de-word, as in ik neem hem (lesson 8). The joke: a loud bell is enough to sell the bike, even without brakes.
+
 ex1:
 - Mijn vriend zoekt een zwarte fiets.
   it: Il mio amico cerca una bici nera.
+  en: My friend is looking for a black bike.
 - Deze zwarte fiets is oud.
   it: Questa bici nera è vecchia.
+  en: This black bike is old.
 - Mijn vrouw heeft liever een blauwe fiets.
   it: Mia moglie preferisce una bici blu.
+  en: My wife would rather have a blue bike.
 - De remmen doen het niet.
   it: I freni non funzionano.
+  en: The brakes don't work.
 - Die blauwe fiets is niet duur.
   it: Quella bici blu non è cara.
+  en: That blue bike is not expensive.
 
 ex2:
 - Die blauwe fiets is [goedkoop].
   it: Quella bici blu è economica.
+  en: That blue bike is cheap.
 - [Deze] zwarte fiets is oud.
   it: Questa bici nera è vecchia.
+  en: This black bike is old.
 - Die fiets gaat niet lang [mee].
   it: Quella bici non dura a lungo.
+  en: That bike doesn't last long.
 - Mijn bel doet [het] niet meer.
   it: Il mio campanello non funziona più.
+  en: My bell doesn't work any more.
 - Hij is [oud].
   it: È vecchio.
+  en: It's old.
 
 culture.it:
 Molte biciclette olandesi, soprattutto le omafiets, le "bici della nonna", hanno il freno a contropedale: per frenare basta pedalare all'indietro. In olandese si chiama terugtraprem. Chi arriva da fuori spesso non lo conosce, e la prima volta sorprende. Se provi una bici usata, chiedi: Doen de remmen het? Funzionano i freni?
 
+culture.en:
+Many Dutch bikes, above all the omafiets, the "grandma's bike", have a back-pedal brake: to brake you simply pedal backwards. In Dutch it is called a terugtraprem. People from abroad often do not know it, and it surprises them the first time. If you try a second-hand bike, ask: Doen de remmen het? Do the brakes work?
+
 == 24 A1
 numeral: Vierentwintigste les
 numeral.pron.it: virën*twIn*tëχstë lès
+numeral.pron.en: veerën*twin*tëχstë lehss
 title: Mag ik hier parkeren?
 title.it: Posso parcheggiare qui?
+title.en: May I park here?
 
 voices: f m f m f m f m f m
 dialogue:
 - Mag ik mijn fiets hier zetten? Het is maar voor een moment, ik ben zo terug.
   it: Posso mettere la bici qui? È solo per un momento, torno subito.
   pron.it: maχ Ik mèin fits hi‣r *zè*të? ët Is ma‣r vo‣r ën mo*mènt*, Ig bèn zo‣ të*rœχ*.
+  en: May I put my bike here? It's only for a moment, I'll be right back.
+  pron.en: maχ ik mehïn feets hee‣r *zeh*të? ët iss ma‣r voh‣r ën moh*mehnt*, ig behn zoh‣ të*rœχ*.
 - Nee, dat mag niet.
   it: No, non è permesso.
   pron.it: ne‣, dat maχ nit.
+  en: No, that's not allowed.
+  pron.en: nay‣, dat maχ neet.
 - Waarom niet? Dat begrijp ik niet, er staan hier al veel fietsen.
   it: Perché no? Non lo capisco: qui ci sono già molte bici.
   pron.it: wa*rom* nit? dad bë*χrèip* Ik nit, ër sta‣n hi‣r al ve‣l *fit*së.
+  en: Why not? I don't understand that, there are already lots of bikes here.
+  pron.en: wa*rOm* neet? dad bë*χrehïp* ik neet, ër sta‣n hee‣r al vay‣l *feet*së.
 - U moet hem in de fietsenstalling zetten, dat is de regel, en dat staat op het bord.
   it: Deve metterla nel deposito bici: è la regola, e c'è scritto sul cartello.
   pron.it: ü mut hèm In dë *fit*sënstalIng *zè*të, dat Is dë *re‣*χël, èn dat sta‣t op ëd bort.
+  en: You have to put it in the bike park, that's the rule, and it says so on the sign.
+  pron.en: ü moot hehm in dë *feet*sënstaling *zeh*të, dat iss dë *ray‣*χël, ehn dat sta‣t Op ëd bOrt.
 - Waar is die? Ik ben hier niet vaak.
   it: Dov'è? Non sono qui spesso (ci vengo di rado).
   pron.it: wa‣r Is di? Ig bèn hi‣r nit fa‣k.
+  en: Where is that? I'm not here often.
+  pron.en: wa‣r iss dee? ig behn hee‣r neet fa‣k.
 - Onder het station. Hij is gratis, en het is er rustig, dichtbij de ingang.
   it: Sotto la stazione. È gratis, e lì è tranquillo, vicino all'ingresso.
   pron.it: *on*dër ët sta*scion*. hèi Is *χra‣*tIs, èn ët Is ë *rœ*stëχ, dIχt*bèi* dë *In*χang.
+  en: Under the station. It's free, and it's quiet there, close to the entrance.
+  pron.en: *On*dër ët sta*shOn*. hehï iss *χra‣*tiss, ehn ët iss ë *rœ*stëχ, diχt*behï* dë *in*χang.
 - Gratis? Dat is mooi, want ik wil niet betalen.
   it: Gratis? Bene, non voglio pagare.
   pron.it: *χra‣*tIs? dat Is mo‣i, want Ik wIl nid bë*ta‣*lë.
+  en: Free? That's lovely, because I don't want to pay.
+  pron.en: *χra‣*tiss? dat iss moh‣ï, want ik wil need bë*ta‣*lë.
 - Ja, en er is genoeg ruimte voor alle fietsen.
   it: Sì, e c'è posto per tutte le bici. (genoeg ruimte: abbastanza spazio)
   pron.it: ya‣, èn ër Is χë*nuχ* *rœim*të vo‣r *a*lë *fit*së.
+  en: Yes, and there is enough space for all the bikes.
+  pron.en: ya‣, ehn ër iss χë*nooχ* *rœïm*të voh‣r *a*lë *feet*së.
 - Kan ik hem daar ook terugvinden?
   it: Posso ritrovarla anche lì? (Posso ritrovare lui anche là?)
   pron.it: kan Ik hèm da‣r o‣k të*rœχ*fIndë?
+  en: Can I find it there again as well?
+  pron.en: kan ik hehm da‣r oh‣k të*rœχ*findë?
 - Dat is een andere vraag.
   it: Questa è un'altra domanda.
   pron.it: dat Is ën *an*dërë vra‣χ.
+  en: That's a different question.
+  pron.en: dat iss ën *an*dërë vra‣χ.
 sounds.it:
 1. La g finale di mag e di vraag si dice χ, la stessa di gola della lezione 1: maχ, vra‣χ. Non è la g di "gatto": la si raschia in fondo alla bocca, come in goed (lezione 3), e la vocale prima resta quella che è: a breve in mag, a lunga in vraag.
+
+sounds.en:
+1. The g at the end of maχ and vra‣χ is said χ, the same throat sound as in lesson 1 (goed, graag): scrape it at the back of the throat, never the g of go. The vowel before it stays what it is: short in maχ, long in vra‣χ.
 
 notes.it:
 1. Mag ik mijn fiets hier zetten?: mogen vuol dire "è permesso", "posso" nel senso del permesso. Mag è la forma per ik, e mag ik ...? è la richiesta gentile: "posso...?". Zetten, "mettere", va in fondo alla frase, come schoonmaken nella lezione 11. Lo vedremo bene nella lezione di ripasso.
@@ -1996,32 +3286,58 @@ notes.it:
 6. Kan ik hem daar ook terugvinden?: kunnen dice la possibilità: kan ik è "posso (riuscire a)". Mag, invece, dice il permesso. La differenza è il centro di questa scena: mag, il permesso; kan, la possibilità. Terugvinden, "ritrovare", va in fondo, come zetten.
 7. Dat is een andere vraag: andere vuol dire "altra", come de andere twee (lezione 12). Vraag è la domanda, e il verbo essere, is, sta al secondo posto. La risposta è ironica: lasciarla lì è permesso, ritrovarla tra migliaia di bici è un altro discorso.
 
+notes.en:
+1. Mag ik mijn fiets hier zetten?: mogen means "to be allowed", the "may" of permission. Mag is the form for ik, and mag ik ...? is the polite request, "may I ...?", the same in English. Zetten, "to put", goes to the end of the sentence, as schoonmaken does in kun je de badkamer schoonmaken? (lesson 11).
+2. Nee, dat mag niet: niet goes at the end of the sentence, as in dat weet ik nog niet (lesson 15). Mag niet means "it is not allowed", "you may not".
+3. Waarom niet?: waarom means "why", as in lesson 9. Niet on its own is "not", and "why not?" works in English too.
+4. U moet hem in de fietsenstalling zetten: moeten means "must" or "have to", and moet stands second, as in u moet rust nemen (lesson 17). English keeps the verb next to "must" ("you must put it"); Dutch sends the second verb, zetten, to the end. Hem is the bike, a de-word (lesson 8). Fietsenstalling, "bike park", is one word made of fietsen and stalling.
+5. Onder het station. Hij is gratis: onder means "under", and gratis means "free of charge", without any change. Hij stands for the bike park, a de-word: Dutch says hij for it, where English says "it".
+6. Kan ik hem daar ook terugvinden?: kunnen is "can" for ability or possibility, so kan ik is "I can". Mag, by contrast, is permission. English "can" covers both, while "may" is the permission word. Terugvinden, "to find again", goes to the end, as zetten does in note 1.
+7. Dat is een andere vraag: andere means "other" or "different", as in de andere twee (lesson 12). Vraag is "question", and is is the second word. The answer is a joke: leaving the bike there is allowed, but finding it again is another question.
+8. Want ik wil niet betalen: wil is "want", never "will", as in ik wil het even goed bekijken (lesson 17). Dutch makes the future with gaan or zullen, not with willen.
+
 ex1:
 - Mag ik hier zitten?
   it: Posso sedermi qui?
+  en: May I sit here?
 - Hier mag je niet zitten.
   it: Qui non ci si può sedere.
+  en: You're not allowed to sit here.
 - Hij moet naar buiten.
   it: Deve uscire.
+  en: He has to go outside.
 - Waar is de fietsenstalling?
   it: Dov'è il deposito bici?
+  en: Where is the bike park?
 - Kan ik hem daar ook zetten?
   it: Posso metterla anche lì?
+  en: Can I put it there too?
 
 ex2:
 - Kan ik mijn fiets daar [zetten]?
   it: Posso mettere la bici là?
+  en: Can I put my bike there?
 - Hier [mag] je niet fietsen.
   it: Qui non si può andare in bici.
+  en: You're not allowed to cycle here.
 - Ik [moet] naar de fietsenstalling.
   it: Devo andare al deposito bici.
+  en: I have to go to the bike park.
 - De koffie is [gratis].
   it: Il caffè è gratis.
+  en: The coffee is free.
 - Ik wil een [andere] fiets.
   it: Voglio un'altra bici.
+  en: I want a different bike.
 
 culture.it:
 Davanti alle grandi stazioni olandesi ci sono depositi per le bici, spesso sotterranei e molto grandi: quello sotto la stazione di Utrecht è tra i più grandi del mondo. Lasciare la bici alla stazione è la cosa più normale: si prende il treno, e la bici resta lì ad aspettare. Se cerchi un posto gratis, chiedi: Is dit gratis? È gratis?
+
+culture.en:
+In front of the big Dutch stations there are bike parks, often underground and very large: the one under Utrecht station is among the biggest in the world. Leaving your bike at the station is the most normal thing: you take the train, and the bike waits there. If you are looking for a free place, ask: Is dit gratis? Is this free?
+
+aside.en:
+A month of Dutch is almost done. Read aloud the numbers you see in the street, prices, times and number plates: that is how the pronunciation sticks, without effort.
 
 aside.it:
 Un mese di olandese è quasi fatto. Leggi ad alta voce i numeri che vedi per strada, prezzi, orari e targhe: la pronuncia si fissa così, senza fatica.
@@ -2029,52 +3345,83 @@ Un mese di olandese è quasi fatto. Leggi ad alta voce i numeri che vedi per str
 == 25 A1
 numeral: Vijfentwintigste les
 numeral.pron.it: vèifën*twIn*tëχstë lès
+numeral.pron.en: vehïfën*twin*tëχstë lehss
 title: Liever thee
 title.it: Meglio il tè
+title.en: I'd rather have tea
 
 voices: m f m f m f m f m f m f m
 dialogue:
 - Wil je koffie of thee? Ik heb ze allebei in huis, dus je mag kiezen.
   it: Vuoi caffè o tè? Li ho tutti e due in casa, puoi scegliere.
   pron.it: wIl yë *ko*fi of te‣? Ik hèp së alë*bèi* In hœis, dœs yë maχ *ki*zë.
+  en: Do you want coffee or tea? I've got both in the house, so you can choose.
+  pron.en: wil yë *kO*fee Of tay‣? ik hehp së alë*behï* in hœïss, dœss yë maχ *kee*zë.
 - Graag thee.
   it: Volentieri il tè.
   pron.it: χra‣χ te‣.
+  en: Tea, please.
+  pron.en: χra‣χ tay‣.
 - Thee? Dat is goed. Wil je er suiker bij?
   it: Tè? Va bene. Vuoi anche lo zucchero?
   pron.it: te‣? dat Is χut. wIl yë ër *sœi*kër bèi?
+  en: Tea? That's fine. Do you want sugar with it?
+  pron.en: tay‣? dat iss χoot. wil yë ër *sœï*kër behï?
 - Nee, zonder suiker, dank je.
   it: No, senza zucchero, grazie.
   pron.it: ne‣, *zon*dër *sœi*kër, dank yë.
+  en: No, without sugar, thank you.
+  pron.en: nay‣, *zOn*dër *sœï*kër, dank yë.
 - Drink je niet graag koffie? Ik maak hem sterk.
   it: Non bevi volentieri il caffè? Lo preparo forte (lo faccio forte).
   pron.it: drInk yë nit χra‣χ *ko*fi? Ik ma‣k hèm stèrk.
+  en: Don't you like drinking coffee? I make it strong.
+  pron.en: drink yë neet χra‣χ *kO*fee? ik ma‣k hehm stehrk.
 - Jawel, maar ik drink liever thee.
   it: Sì che bevo, ma preferisco il tè.
   pron.it: ya*wèl*, ma‣r Ig drInk *li*vër te‣.
+  en: Yes, I do, but I'd rather drink tea.
+  pron.en: ya*wehl*, ma‣r ig drink *lee*vër tay‣.
 - En wat drink je het liefst?
   it: E cosa bevi di preferenza? (E che cosa bevi il più volentieri?)
   pron.it: èn wa drInk yë ët lifst?
+  en: And what do you like drinking best?
+  pron.en: ehn wa drink yë ët leefst?
 - Chocolademelk. Met slagroom, heel veel.
   it: Latte al cioccolato. Con panna, tantissima (con tanta panna).
   pron.it: scioko*la‣*dëmèlk. mèt *sla*χrom, he‣l ve‣l.
+  en: Chocolate milk. With whipped cream, lots of it.
+  pron.en: shohkoh*la‣*dëmehlk. meht *sla*χrohm, hay‣l vay‣l.
 - Neem een koekje, die zijn heel lekker.
   it: Prendi un biscotto, sono buonissimi. (Prendi un biscotto, quelli sono molto buoni.)
   pron.it: ne‣m ën *kuk*yë, di zèin he‣ *lè*kër.
+  en: Have a biscuit, they're very tasty.
+  pron.en: nay‣m ën *kook*yë, dee zehïn hay‣ *leh*kër.
 - Ze zijn wel groot, hè?
   it: Sono proprio grandi, no?
   pron.it: zë zèin wèl χro‣t, hè?
+  en: They're quite big, aren't they?
+  pron.en: zë zehïn wehl χroh‣t, heh?
 - Ja, ze zijn net uit de winkel.
   it: Sì, li ho appena presi in negozio. (Sì, sono appena usciti dal negozio.)
   pron.it: ya‣, zë zèi nèt œi dë *wIn*kël.
+  en: Yes, they're just out of the shop.
+  pron.en: ya‣, zë zehï neht œï dë *win*kël.
 - Dank je wel. Mag ik er nog een?
   it: Grazie. Posso prenderne ancora uno?
   pron.it: dank yë wèl. maχ Ik ër noχ e‣n?
+  en: Thank you very much. May I have another one?
+  pron.en: dank yë wehl. maχ ik ër nOχ ay‣n?
 - Nog een? Je hebt er al een gehad!
   it: Ancora uno? Ne hai già preso uno! (Ne hai già avuto uno!)
   pron.it: noχ e‣n? yë hèpt ër al ën χë*hat*!
+  en: Another one? You've already had one!
+  pron.en: nOχ ay‣n? yë hehpt ër al ën χë*hat*!
 sounds.it:
 1. La ie di liefst è una i tesa, come la nostra: lifst. La th di thee non si sente: si dice t, come in tè, e la ee è lunga: te‣.
+
+sounds.en:
+1. The ie of liefst is the ee of see, kept short: leefst. The th of thee is not the English th: it is a plain t, as in tea, and the ee is said ay‣, long: tay‣.
 
 notes.it:
 1. Wil je koffie of thee?: willen vuol dire "volere". Wil è la forma per ik, e anche per hij e zij: mijn hond wil (lezione 16). Con je dopo il verbo la -t cade: wil je, come in woon je (lezione 5). Con u la -t resta: wilt u. Of vuol dire "o".
@@ -2087,29 +3434,53 @@ notes.it:
 8. Mag ik er nog een?: er sostituisce la parola koekje, e een è "uno". Er nog een è "ancora uno di quelli". Questo er con i numeri lo ritroverai nella lezione 40. Nog, "ancora", è la stessa parola della lezione 20.
 9. Je hebt er al een gehad!: qui je sta prima del verbo, quindi la -t resta, come in maar je kookt toch (lezione 15). Gehad è il participio di hebben, e con al ("già") dice che è successo: "ne hai già preso uno". Il passato con hebben lo vedremo nella lezione 31.
 
+notes.en:
+1. Wil je koffie of thee?: willen is "want", never "will". Wil is the form for ik, and also for hij and zij, as in mijn hond wil (lesson 16). With je after the verb the -t drops: wil je, as in woon je (lesson 5). With u the -t stays: wilt u. Of means "or".
+2. Graag thee: graag means "gladly", "with pleasure". It is an adverb, and it has no single English word: here English says "please". Ik drink graag thee is "I like drinking tea", word for word "I drink tea gladly". Graag alone is the answer, as in Ja, graag (lesson 1).
+3. Drink je niet graag koffie?: Dutch has no "do" here: drink je niet graag is "drink you not gladly", where English needs "Don't you like drinking coffee?". Drink je loses its -t after je, as in woon je (lesson 5).
+4. Jawel, maar ik drink liever thee: jawel answers a negative question and contradicts it: English says "Yes, I do". Liever is the comparative of graag, "more gladly", "rather": ik heb liever een zwarte is "I'd rather have a black one" (lesson 23).
+5. En wat drink je het liefst?: het liefst is the superlative of graag: "most gladly", "best of all". So graag, liever, het liefst are "gladly", "rather", "best".
+6. Chocolademelk. Met slagroom: chocolademelk is chocolate milk, one word made of chocolade and melk. Slagroom is whipped cream, the cream you put on top.
+7. Neem een koekje: nemen means "to take", and neem is the form for an offer: "have". Koekje, "biscuit", is a het-word (English "cookie" comes from it), plural koekjes, as in lesson 6: every diminutive in -je is a het-word.
+8. Mag ik er nog een?: er stands for the biscuit, and English has no single word for it here: "one of them". Een is "one". Nog een is "another one"; the same nog is in nog een half uur (lesson 13), "another half hour".
+9. Je hebt er al een gehad!: je stays before the verb, so its -t stays, as in maar je kookt toch? (lesson 15). Gehad is the participle of hebben, and al, "already", says that it has happened. English has the same form here: "you've already had one".
+
 ex1:
 - Ik drink graag koffie.
   it: Bevo volentieri il caffè.
+  en: I like drinking coffee.
 - Wat drinkt hij het liefst?
   it: Cosa beve lui di preferenza?
+  en: What does he like drinking best?
 - Neem nog een kopje thee.
   it: Prendi ancora una tazza di tè.
+  en: Have another cup of tea.
 - Chocolademelk met slagroom, alsjeblieft.
   it: Latte al cioccolato con la panna, per favore.
+  en: Chocolate milk with whipped cream, please.
 - Mag ik nog een kopje thee?
   it: Posso avere ancora una tazza di tè?
+  en: May I have another cup of tea?
 
 ex2:
 - Drink je liever koffie [of] chocolademelk?
   it: Preferisci bere caffè o latte al cioccolato?
+  en: Would you rather drink coffee or chocolate milk?
 - Ik drink [graag] chocolademelk.
   it: Bevo volentieri latte al cioccolato.
+  en: I like drinking chocolate milk.
 - Hij drinkt [liever] koffie.
   it: Lui preferisce bere caffè.
+  en: He would rather drink coffee.
 - Wat eet je het [liefst]?
   it: Cosa mangi di preferenza?
+  en: What do you like eating best?
 - Neem een [boterham] met kaas.
   it: Prendi una fetta di pane col formaggio.
+  en: Have a sandwich with cheese.
 
 culture.it:
 In casa, con il caffè o il tè, quasi sempre si offre qualcosa di dolce: un koekje, un biscotto, o una fetta di torta. Chi ospita chiede: Wil je nog een koekje? Vuoi ancora un biscotto? La risposta gentile è Graag!, oppure, se sei sazio, Nee, dank je wel.
+
+culture.en:
+At home, with coffee or tea, something sweet is often offered: a koekje, a biscuit, or a slice of cake. The host asks: Wil je nog een koekje? Would you like another biscuit? The polite answer is Graag!, or, if you are full, Nee, dank je wel.
