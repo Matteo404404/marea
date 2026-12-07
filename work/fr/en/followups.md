@@ -3,3 +3,10 @@
 - fr Perfectionnement 26: es/it note 3 said relou is not verlan (it is, of lourd). FIXED in the working copy, 2026-12-06.
 - fr Perfectionnement 49 (revision tables, es side, maybe it): sentence numbers off (e.g. lesson 44 sentence 13). FIXED in the working copy (Sonnet, checked by count), 2026-12-06.
 - fr Perfectionnement 43, es note on sentence 13: «chocolatina» used wrongly: checked, the note is right (a small chocolate bar in Spain); nothing to do.
+- fr Mastery 29, es note 5: "nunca déclarer" for testifying softened to "sobre todo témoigner o déposer". 2026-12-06.
+- fr Mastery 52, es note 16 comments on a line "Si, c'est un autre mot" that is not in the dialogue; es notes 14/15 out of sentence order. FIXED before the Mastery merge (Sonnet, diff checked), 2026-12-07.
+- fr Mastery 53, es notes cite wrong sentence numbers (e.g. "sentence 31"). FIXED before the Mastery merge (Sonnet, diff checked), 2026-12-07.
+- fr Mastery 58, es note 1: claims toujours comes after pas; check against the line (pas toujours = not always, toujours pas = still not) and fix es (and it if the same). FIXED before the Mastery merge (Sonnet, diff checked), 2026-12-07.
+- fr Mastery 62, es note 13: wrong headword («Le rapport aurait été rédigé»); match it to the sentence it explains. FIXED before the Mastery merge (Sonnet, diff checked), 2026-12-07.
+- fr Mastery 89, es note 2 (and it if the same): antecedent of «en» given as «des mots», sentence 1 has «des choses». FIXED before the Mastery merge (Sonnet, diff checked), 2026-12-07.
+- fr Mastery 94, sentence 29: es line says «Tu padre» where the French says «Votre oncle» (check it too). FIXED before the Mastery merge (Sonnet, diff checked), 2026-12-07.
