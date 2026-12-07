@@ -5,35 +5,54 @@ bases: it en
 == 10 A1
 numeral: Tiende les
 numeral.pron.it: *tin*dë lès
+numeral.pron.en: *teen*dë lehss
 title: Is er een apotheek?
 title.it: C'è una farmacia?
+title.en: Is there a chemist's?
 voices: m f m f m f m
 
 dialogue:
 - Ik ben ziek en moe. Is er een apotheek in de buurt?
   it: Sono malato e stanco. C'è una farmacia qui vicino (nel vicinato)?
   pron.it: Ig bèn zik èn mu. Is ër ën apo*te‣k* In dë bü‣rt?
+  en: I'm ill and tired. Is there a chemist's nearby?
+  pron.en: ig behn zeek ehn moo. iss ër ën apO*tay‣k* in dë bü‣rt?
 - Ja, er is er een in de Dorpsstraat. Het is niet ver.
   it: Sì, ce n'è una in Dorpsstraat (nella strada del villaggio). Non è lontano.
   pron.it: ya‣, ër Is ër ën In dë *dorps*strat.
+  en: Yes, there's one in the Dorpsstraat. It's not far.
+  pron.en: ya‣, ër iss ër ën in dë *dOrps*strat. ët iss neet fehr.
 - Is die op zondag open? Ik ben hier nieuw.
   it: È aperta la domenica? Sono nuovo qui (sono nuovo di qui).
   pron.it: Is di op *son*daχ *o‣*pë? Ig bèn hi‣r niu.
+  en: Is that one open on Sunday? I'm new here.
+  pron.en: iss dee Op *sOn*daχ *oh‣*pë? ig behn hee‣r neew.
 - Op zondag? Hier is op zondag niets open.
   it: La domenica? Qui di domenica non è aperto niente (qui è di domenica niente aperto).
   pron.it: op *son*daχ? hi‣r Is op *son*daχ nits *o‣*pë.
+  en: On Sunday? Nothing is open here on Sunday.
+  pron.en: Op *sOn*daχ? hee‣r iss Op *sOn*daχ neets *oh‣*pë.
 - Wat jammer, dat is moeilijk. Niets? Ook de supermarkt niet?
   it: Che peccato, è difficile. Niente? Neanche il supermercato (anche il supermercato no)?
   pron.it: nits? o‣g dë *sü*përmarkt nit?
+  en: What a shame, that's difficult. Nothing? Not the supermarket either?
+  pron.en: wat *ya*mër, dat iss *mooï*lëk. neets? oh‣g dë *sü*përmarkt neet?
 - Alleen de kerk. Om tien uur, misschien.
   it: Solo la chiesa. Alle dieci, forse (a dieci ore, forse).
   pron.it: a*le‣n* dë kèrk. om tin ü‣r, mIs*χin*.
+  en: Only the church. At ten o'clock, maybe.
+  pron.en: a*lay‣n* dë kehrk. Om teen ü‣r, mis*χeen*.
 - Heeft de kerk ook paracetamol?
   it: La chiesa ha anche il paracetamolo?
   pron.it: he‣f dë kèrk o‣k *pa‣*rassetamol?
+  en: Does the church also have paracetamol?
+  pron.en: hay‣f dë kehrk oh‣k *pa‣*rassaytamOl?
 
 sounds.it:
 1. La ee di apotheek e quella di een sono lunghe e chiuse: apo*te‣k*, come una e tenuta a lungo. La e di er è un'altra cosa: breve e debole, ër. Non allungarla: ascolta le due parole una dopo l'altra, e ripeti.
+
+sounds.en:
+1. The ee of apotheek is long and closed, the ay of day held: apO*tay‣k*. The e of er is another sound, short and weak, ër, so do not stretch it. The article een is weak too: in the sentence it is said ën, not held. Say the two words one after the other, and repeat.
 
 notes.it:
 1. Is er een apotheek in de buurt?: er is vuol dire "c'è", ed è la stessa costruzione di Is er een douche? (lezione 8). In de buurt è "qui vicino", alla lettera "nel vicinato". Apotheek è la farmacia, dove si va con la ricetta del medico. Il drogist vende shampoo e le medicine più comuni, come il paracetamolo: non confonderli.
@@ -44,29 +63,51 @@ notes.it:
 6. Ook de supermarkt niet?: ook vuol dire anche, e in una frase negativa diventa "neanche". Niet, il "non" che hai già visto nella lezione 3, qui va in fondo alla frase.
 7. Alleen de kerk. Om tien uur: alleen vuol dire solo. Om davanti a un'ora vuol dire "alle": om tien uur è "alle dieci". La parola uur è l'ora; l'orologio lo vedremo più avanti.
 
+notes.en:
+1. Is er een apotheek in de buurt?: er is means "there is", the same construction as Is er een douche? (lesson 8). In de buurt is "nearby", literally "in the neighbourhood". Apotheek is the chemist's (a pharmacy in American English), where prescriptions are filled. A drogist sells shampoo and common medicines such as paracetamol: do not confuse the two.
+2. Ja, er is er een: er has no single English word. Here the second er stands in for apotheek, and the answer is "there's one".
+3. Die means "that", for a de-word, as in de apotheek. With het station (lesson 4) you would say dat. De is the article for most nouns and for every plural; het is for many others, so learn each noun with its article.
+4. Op zondag, hier is op zondag niets open: op with a day means "on", as in English: op zondag is "on Sunday". Hier (lesson 5) means "here". When a word other than the subject opens the sentence, the verb stays second and the subject follows it: hier is op zondag niets open, "here, on Sunday, nothing is open".
+5. Niets: niets means "nothing", and niets open is "nothing open". Niets? on its own repeats the word, as English "Nothing?" does.
+6. Ook de supermarkt niet?: ook means "also", but in a negative sentence it means "not ... either": "not the supermarket either?". Niet, the "not" of lesson 3 (niet zo goed), goes at the end here.
+7. Alleen de kerk. Om tien uur: alleen means "only". Om before an hour means "at": om tien uur is "at ten o'clock". Uur is "hour".
+
 ex1:
 - Is er een kerk in de buurt?
   it: C'è una chiesa qui vicino?
+  en: Is there a church nearby?
 - De bank is op zondag niet open.
   it: La banca non è aperta la domenica.
+  en: The bank isn't open on Sunday.
 - Alleen de kerk is open.
   it: Solo la chiesa è aperta.
+  en: Only the church is open.
 - Ik heb geen koffie.
   it: Non ho caffè.
+  en: I haven't got any coffee.
 - Om tien uur ben ik hier.
   it: Alle dieci sono qui.
+  en: I'm here at ten o'clock.
 
 ex2:
 - Is er een supermarkt in de [buurt]?
   it: C'è un supermercato qui vicino?
+  en: Is there a supermarket nearby?
 - Is de supermarkt op [zondag] open?
   it: Il supermercato è aperto la domenica?
+  en: Is the supermarket open on Sunday?
 - Hier is [geen] apotheek.
   it: Qui non c'è nessuna farmacia.
+  en: There's no chemist's here.
 - Alleen de [kerk].
   it: Solo la chiesa.
+  en: Only the church.
 - Om [tien] uur.
   it: Alle dieci.
+  en: At ten o'clock.
 
 culture.it:
 Nelle grandi città molti negozi restano aperti anche la domenica. Nei piccoli paesi, soprattutto nelle zone della Bijbelgordel, la cintura protestante del paese, la domenica è un giorno di quiete: la gente va in chiesa e molte saracinesche restano abbassate. Chi ha bisogno di una medicina la domenica, nei paesi, spesso deve cercarla fuori dal paese.
+
+culture.en:
+In the big cities many shops stay open on Sundays too. In the small villages, especially in the Bijbelgordel, the Protestant belt of the country, Sunday is a quiet day: people go to church and many shutters stay down. Someone who needs medicine on a Sunday in the villages often has to look for it outside the village.

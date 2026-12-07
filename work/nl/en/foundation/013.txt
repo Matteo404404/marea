@@ -5,45 +5,71 @@ bases: it en
 == 13 A1
 numeral: Dertiende les
 numeral.pron.it: *dèr*tindë lès
+numeral.pron.en: *dehr*teendë lehss
 title: Half negen
 title.it: Le otto e mezza
+title.en: Half past eight
 voices: m f m f m f m f m f
 
 dialogue:
 - Brr. Koud, hè?
   it: Brr. Freddo, vero?
   pron.it: beè*rèr*. kaut, hè?
+  en: Brr. Cold, isn't it?
+  pron.en: bayeh*rehr*. kowt, heh?
 - Heel koud. Hoe laat is het? Ik heb honger.
   it: Molto freddo. Che ore sono (come tardi è)? Ho fame.
   pron.it: he‣l kaut. hu la‣t Is hët? Ik hèp *hong*ër.
+  en: Very cold. What time is it (how late is it)? I'm hungry.
+  pron.en: hay‣l kowt. hoo la‣t iss hët? ik hehp *hOng*ër.
 - Half negen.
   it: Le otto e mezza (mezza nove).
   pron.it: half *ne‣*χë.
+  en: Half past eight.
+  pron.en: half *nay‣*χë.
 - Dan moeten we nog een half uur wachten.
   it: Allora dobbiamo aspettare ancora mezz'ora.
   pron.it: dan *mu*të wë noχ ën half ü‣r *waχ*të.
+  en: Then we have to wait another half hour.
+  pron.en: dan *moo*të wë nOχ ën half ü‣r *waχ*të.
 - De winkel gaat om negen uur open.
   it: Il negozio apre alle nove (il negozio va alle nove ore aperto).
   pron.it: dë *wIn*kël χa‣t om *ne‣*χë ü‣r *o‣*pë.
+  en: The shop opens at nine (goes open at nine o'clock).
+  pron.en: dë *win*kël χa‣t Om *nay‣*χë ü‣r *oh‣*pë.
 - Dan drinken we eerst koffie.
   it: Allora prendiamo prima un caffè.
   pron.it: dan *drIn*kë wë e‣rst *ko*fi.
+  en: Then we'll have coffee first.
+  pron.en: dan *drin*kë wë ay‣rst *kO*fee.
 - Goed idee. Daar is een café. Ik heb zin in koffie.
   it: Ottima idea. C'è un bar lì. Ho voglia di caffè (ho voglia in caffè).
   pron.it: χut i*de‣*. da‣r Is ën ka*fe‣*.
+  en: Good idea. There's a café there. I fancy a coffee.
+  pron.en: χoot ee*day‣*. da‣r iss ën ka*fay‣*. ik hehp sin in *kO*fee.
 - Trouwens, het café is leuk.
   it: A proposito, il bar è carino.
   pron.it: *trau*ëns, ët ka*fe‣* Is lø‣k.
+  en: By the way, the café is nice.
+  pron.en: *trow*ëns, ët ka*fay‣* iss lø‣k.
 - Dat gaat om tien uur open.
   it: Il bar apre alle dieci (quello va alle dieci ore aperto).
   pron.it: dat χa‣t om tin ü‣r *o‣*pë.
+  en: That opens at ten (goes open at ten o'clock).
+  pron.en: dat χa‣t Om teen ü‣r *oh‣*pë.
 - Goed. Dan wachten we toch maar bij de winkel. Koud, hè?
   it: Va bene, allora aspettiamo lo stesso davanti al negozio. Fa freddo, vero?
   pron.it: χut. dan *waχ*të wë toχ ma‣r bèi dë *wIn*kël. kaut, hè?
+  en: Good. Then we'll wait at the shop anyway. Cold, isn't it?
+  pron.en: χoot. dan *waχ*të wë tOχ ma‣r behï dë *win*kël. kowt, heh?
 
 sounds.it:
 1. La uu di uur è una ü, tra la i e la u, con le labbra in avanti, come nella u tedesca: ü‣r. Non è la u di "uva", né una i di "vino" con le labbra distese.
 2. Idee e café hanno l'accento sull'ultima sillaba, come caffè in italiano: i*de‣*, ka*fe‣*. Non dirle con l'accento sulla prima.
+
+sounds.en:
+1. The uu of uur is ü, the sound of German über, figured ü‣r: say ee with your lips rounded as for oo. It is not the oo of food, nor the ee of see with the lips spread.
+2. Idee and café are stressed on the last syllable: ee*day‣*, ka*fay‣*. Do not stress the first syllable.
 
 notes.it:
 1. Koud, hè?: koud vuol dire freddo. Hè, alla fine di una frase, chiede conferma: "vero?", "no?". Non è un'esitazione: è una domanda vera, alla quale si risponde.
@@ -54,29 +80,51 @@ notes.it:
 6. Goed idee. Daar is een café: goed è buono, come in goed (lezione 3), e idee è l'idea. Daar, lì, lo hai visto nella lezione 4. Un café è un bar, dove si beve anche birra: non è il caffè italiano, che in olandese è koffie.
 7. Dat gaat om tien uur open. Dan wachten we toch maar bij de winkel: dat è "quello", come in dat is zes euro (lezione 6). Toch, come nella lezione 9, chiede conferma o dà un senso di "lo stesso": "aspettiamo lo stesso".
 
+notes.en:
+1. Koud, hè?: koud means "cold". Hè, at the end of a sentence, asks for agreement, like English "isn't it?". It is not a hesitation: it is a real question, and you answer it.
+2. Hoe laat is het?: hoe is "how", as in hoe gaat het? (lesson 3). Laat means "late" and also "the time": hoe laat is "what time", literally "how late". Het is laat means "it is late".
+3. Half negen: half means "half", and with the time it points to the next hour: half negen is "half past eight", literally "half nine". Half negen is 8.30, never 9.30: 9.30 is half tien. In British English "half nine" means 9.30, so do not translate it word for word.
+4. De winkel gaat om negen uur open: winkel is "shop". Om means "at", as in om tien uur (lesson 10). Gaat ... open is one verb in two parts: gaat is the form of gaan, which you met in hoe gaat het? (lesson 3), and open goes to the end.
+5. Dan drinken we eerst koffie: dan opens the sentence, so the verb stays second: dan drinken we, as in dan koop ik (lesson 12). Drinken means "to drink", and eerst means "first", in time.
+6. Goed idee. Daar is een café: goed is "good", idee is "idea", and daar is "there", as in daar, links (lesson 4). Café, a word English has too, is in Dutch also a pub, where beer is drunk as well as coffee. Ik heb zin in koffie is "I fancy a coffee".
+7. Dat gaat om tien uur open. Dan wachten we toch maar bij de winkel: dat means "that", as in dat is zes euro (lesson 6). Toch maar means "anyway", a different use of the toch of lesson 9.
+
 ex1:
 - Het is koud en laat.
   it: Fa freddo ed è tardi.
+  en: It's cold and late.
 - De winkel gaat om half tien open.
   it: Il negozio apre alle nove e mezza.
+  en: The shop opens at half past nine.
 - Dan wachten we bij de bank.
   it: Allora aspettiamo davanti alla banca.
+  en: Then we'll wait at the bank.
 - Drinken we een kopje koffie?
   it: Beviamo una tazza di caffè?
+  en: Shall we have a cup of coffee?
 - Het café gaat om negen uur open.
   it: Il bar apre alle nove.
+  en: The café opens at nine.
 
 ex2:
 - Hoe [laat] is het?
   it: Che ore sono?
+  en: What time is it?
 - Het is [half] tien.
   it: Sono le nove e mezza.
+  en: It's half past nine.
 - De bank gaat om negen uur [open].
   it: La banca apre alle nove.
+  en: The bank opens at nine.
 - Dan drinken we [eerst] koffie.
   it: Allora prendiamo prima un caffè.
+  en: Then we'll have coffee first.
 - Dat is een goed [idee].
   it: È una buona idea.
+  en: That's a good idea.
 
 culture.it:
 Nelle città olandesi c'è una sera alla settimana, la koopavond, in cui i negozi restano aperti più a lungo. Il giorno cambia da città a città, e in molte è il giovedì o il venerdì. Quella sera il centro si riempie di gente che fa la spesa dopo il lavoro, e la città è più viva che di giorno.
+
+culture.en:
+In Dutch cities there is one evening a week, the koopavond, when the shops stay open later. The day changes from city to city, and in many it is Thursday or Friday. That evening the centre fills with people doing their shopping after work, and the city is livelier than by day.

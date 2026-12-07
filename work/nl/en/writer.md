@@ -329,3 +329,11 @@ Notes
   of een" (it also stands before plurals).
 - Dutch words that English took (koekje, cookie) get a one-clause note; the American word in
   brackets only for words English did not take from Dutch.
+
+## Rules added after week 2
+
+- Describe a sound only with the key's row for it (œï is "the œ gliding into a quick y", never "lips as for oo"); quote only words whose figure stands in the lesson's `pron.en` lines (houdt howt, not houden).
+- Never state a statistic the Italian side gave without checking it (part-time "nearly half"): say "very common" or cut it.
+- Explain a word order from the real Dutch: in "Een roze fiets steelt niemand" niemand is the subject, the object is fronted. A note that says "toch asks for agreement" must fit the line it comments on (toch maar is "anyway").
+- A translation of "op" with a view is "over", not "a sea view" / "in" (it must still answer the question before it); an Italian remark on a Dutch word English shares (café) is rewritten for English, not translated.
+- Revision tables: one English word per Dutch word even across a table (wonen "to live", leven "to be alive"), no "one" for een, and never a sentence like "de fiets is hij".

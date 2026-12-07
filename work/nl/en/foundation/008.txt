@@ -5,35 +5,54 @@ bases: it en
 == 8 A1
 numeral: Achtste les
 numeral.pron.it: *aχt*stë lès
+numeral.pron.en: *aχt*stë lehss
 title: Een kamer voor vannacht
 title.it: Una stanza per stanotte
+title.en: A room for tonight
 voices: m f m f m f m
 
 dialogue:
 - Hallo! Heeft u een kamer voor vannacht? Ik ben moe van de reis.
   it: Salve! Ha una stanza per stanotte? Sono stanco del viaggio (sono stanco dal viaggio).
   pron.it: ha*lo‣*! he‣ft ü ën *ka‣*mër vo‣r *va*naχt? Ig bèn mu van dë rèis.
+  en: Hello! Do you have a room for tonight? I'm tired from the journey.
+  pron.en: ha*loh‣*! hay‣ft ü ën *ka‣*mër voh‣r *va*naχt? ig behn moo van dë rehïss.
 - Ja, zeker. Een moment, alstublieft. Voor één persoon?
   it: Sì, certo, un momento, per favore. Per una sola persona?
   pron.it: ya‣, *ze‣*kër. ën mo*mènt*, alstü*blift*. vo‣r e‣n pèr*so‣n*?
+  en: Yes, of course. One moment, please. For one person?
+  pron.en: ya‣, *zay‣*kër. ën moh*mehnt*, alstü*bleeft*. voh‣r ay‣n pehr*soh‣n*?
 - Ja. Is er een douche?
   it: Sì. C'è una doccia? (è là una doccia)
   pron.it: ya‣. Is ër ën dusc'?
+  en: Yes. Is there a shower?
+  pron.en: ya‣. iss ër ën doosh?
 - Ja, en een mooi uitzicht.
   it: Sì, e una bella vista (un bello sguardo-fuori).
   pron.it: ya‣, èn ën mo‣i *œit*zIχt.
+  en: Yes, and a beautiful view.
+  pron.en: ya‣, ehn ën moh‣ï *œït*ziχt.
 - Lekker! Wat mooi! Op de zee?
   it: Ottimo! Che bello! Sul mare?
   pron.it: *lè*kër! wat mo‣i! ob dë ze‣?
+  en: Lovely! How beautiful! Over the sea?
+  pron.en: *leh*kër! wat moh‣ï! Ob dë zay‣?
 - Op de parkeerplaats. Daar is het helemaal rustig.
   it: Sul parcheggio (sul posto-di-parcheggio). Lì è tutto tranquillo (lì è tutto quieto).
   pron.it: ob dë par*ke‣r*plats. da‣r Is ët helë*ma‣l* *rœ*stëχ.
+  en: Over the car park. It's completely quiet there.
+  pron.en: Ob dë par*kay‣r*plats. da‣r iss ët haylë*ma‣l* *rœ*stëχ.
 - Prima. Ik neem hem.
   it: Va bene (prima: ottimo). La prendo (prendo lui).
   pron.it: *pri*ma. Ik ne‣m hèm.
+  en: Fine. I'll take it.
+  pron.en: *pree*ma. ik nay‣m hehm.
 
 sounds.it:
 1. La ui di uitzicht si dice œi: il suono che l'italiano non ha. Lo stesso dittongo lo hai già sentito in uit (lezione 2). Arrotonda le labbra come per dire u, poi la voce scivola verso la i. Non dirla come "ui" italiano, né come "au": ascolta la registrazione e ripeti.
+
+sounds.en:
+1. The ui of uitzicht is œï, a sound English does not have: it is the œ of bus, close to the vowel of British hurt said short with rounded lips and no r, gliding into a quick y. It is the diphthong of uit (lesson 2), figured *œït*ziχt. Do not say it as the "oy" of boy or the "ow" of now: listen to the recording and repeat.
 
 notes.it:
 1. Heeft u een kamer voor vannacht?: hebben vuol dire avere. Heeft è la forma per u, e la t resta, come in bent u (lezione 7). Nella domanda il verbo va per primo, come in Is het ver? (lezione 4). Vannacht è stanotte. Tutte le forme di hebben le vedremo nella lezione di ripasso.
@@ -44,29 +63,51 @@ notes.it:
 6. Op de zee, op de parkeerplaats: op vuol dire "sul" o "nel" quando si parla di un posto aperto, come il mare o un parcheggio. De zee è il mare, de parkeerplaats è il parcheggio; sono entrambe parole di genere de, come de bank (lezione 4).
 7. Prima. Ik neem hem: prima, qui, vuol dire "va bene, ottimo", non "prima" nel tempo. Nemen vuol dire prendere. Hem vuol dire "lo" o "la" per una parola di genere de: la kamer diventa hem, come de bank (lezione 4) diventa hem. Lo vedremo più avanti.
 
+notes.en:
+1. Heeft u een kamer voor vannacht?: hebben means "to have". Heeft is its form with u, the polite "you", and the t stays, as in bent u (lesson 7). Dutch has no "do" in questions: heeft u een kamer? is "do you have a room?", with the verb first, as in Is het ver? (lesson 4). Vannacht is "tonight", the night to come.
+2. Kamer means "room", and a hotel room is a kamer too. Voor means "for", as in voor twee koekjes (lesson 6).
+3. Voor één persoon?: één, with the accent, is the number "one", said ay‣n. The article een, "a", is said ën (lesson 1). Here it is the number: "one person".
+4. Is er een douche?: er has no single English word. In is er it is the "there" of "is there a shower?", and the noun comes after it, with een.
+5. Een mooi uitzicht: uitzicht is a het-word, and after een a het-word takes the adjective bare: een mooi uitzicht, "a beautiful view". English adjectives never change; Dutch adds -e in some phrases, but not here.
+6. Op de zee, op de parkeerplaats: op is "on", but of a view English says "over": "over the sea", "over the car park" (a parking lot in American English). De zee (the sea) and de parkeerplaats (the car park) are de-words, like de bank (lesson 4).
+7. Prima. Ik neem hem: prima is an answer meaning "fine" or "great". Nemen means "to take". Hem is "it" for a de-word used as an object: de kamer becomes hem, so ik neem hem is "I'll take it". Hem also means "him".
+
 ex1:
 - Is er een kamer voor één persoon?
   it: C'è una stanza per una sola persona?
+  en: Is there a room for one person?
 - Het uitzicht is heel mooi.
   it: La vista è molto bella.
+  en: The view is very beautiful.
 - Ik neem de kamer met douche.
   it: Prendo la stanza con la doccia.
+  en: I'll take the room with a shower.
 - Prima, dat is goed.
   it: Benissimo, va bene.
+  en: Fine, that's good.
 - Heeft u een douche?
   it: Ha una doccia?
+  en: Do you have a shower?
 
 ex2:
 - [Heeft] u een kamer?
   it: Ha una stanza?
+  en: Do you have a room? (formal)
 - Is er een [kamer] met uitzicht?
   it: C'è una stanza con vista?
+  en: Is there a room with a view?
 - Voor [één] persoon.
   it: Per una sola persona.
+  en: For one person.
 - Het uitzicht is [mooi].
   it: La vista è bella.
+  en: The view is beautiful.
 - Ik [neem] de kamer met uitzicht.
   it: Prendo la stanza con vista.
+  en: I'll take the room with a view.
 
 culture.it:
 Le case olandesi, soprattutto quelle antiche lungo i canali di Amsterdam, sono strette e alte, e le scale interne sono così ripide che somigliano più a una scala a pioli che alla nostra. Per questo i mobili grandi entrano ed escono spesso dalla finestra: in cima alla facciata sporge un gancio di ferro con una carrucola, e il divano sale dalla strada fino al piano di sopra. Molte case antiche lo conservano ancora, e chi lo vede capisce subito che la casa è vecchia.
+
+culture.en:
+Dutch houses, especially the old ones along the canals of Amsterdam, are narrow and tall, and the stairs inside are so steep that they are more like a ladder. So big furniture often goes in and out through the window: at the top of the front an iron hook with a pulley sticks out, and a sofa is hoisted from the street up to the floor above. Many old houses still have one, and anyone who sees it knows at once that the house is old.

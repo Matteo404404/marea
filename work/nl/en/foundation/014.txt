@@ -6,49 +6,71 @@ bases: it en
 kind: revision
 numeral: Veertiende les
 numeral.pron.it: *ve‣r*tindë lès
+numeral.pron.en: *vay‣r*teendë lehss
 title: Herhaling
 title.it: Ripasso
+title.en: Revision
 
 dialogue:
 - Goedemorgen! Hoe laat is het?
   it: Buongiorno! Che ore sono? (come tardi è)
   pron.it: χudë*mor*χë! hu la‣t Is hët?
+  en: Good morning! What time is it (how late is it)?
+  pron.en: χoodë*mOr*χë! hoo la‣t iss hët?
   refs: 1 3 13
 - Half tien.
   it: Le nove e mezza (mezza dieci).
   pron.it: half tin.
+  en: Half past nine.
+  pron.en: half teen.
   refs: 13
 - Half tien? O, het is laat!
   it: Le nove e mezza? Oh, è tardi!
   pron.it: half tin? o‣, ët Is la‣t!
+  en: Half past nine? Oh, it's late!
+  pron.en: half teen? oh‣, ët iss la‣t!
   refs: 3 13
 - Laat? Waarom?
   it: Tardi? Perché?
   pron.it: la‣t? wa*rom*?
+  en: Late? Why?
+  pron.en: la‣t? wa*rOm*?
   refs: 9 13
 - Om tien uur ben ik bij de bank.
   it: Alle dieci devo essere in banca (alle dieci sono presso la banca).
   pron.it: om tin ü‣r bèn Ig bèi dë bank.
+  en: At ten o'clock I'm at the bank.
+  pron.en: Om teen ü‣r behn ig behï dë bank.
   refs: 2 4 9 10
 - Om tien uur? Dan heb je een half uur.
   it: Alle dieci? Allora hai mezz'ora.
   pron.it: om tin ü‣r? dan hèp yë ën half ü‣r.
+  en: At ten o'clock? Then you have half an hour.
+  pron.en: Om teen ü‣r? dan hehp yë ën half ü‣r.
   refs: 10 11 12 13
 - Een half uur? Het is toch half elf?
   it: Mezz'ora? Non sono le dieci e mezza? (non è mezza undici)
   pron.it: ën half ü‣r? ët Is toχ half èlf?
+  en: Half an hour? It's half past ten, isn't it?
+  pron.en: ën half ü‣r? ët iss tOχ half ehlf?
   refs: 7 9 13
 - Nee. Half tien, niet half elf!
   it: No. Le nove e mezza, non le dieci e mezza (mezza dieci, non mezza undici)!
   pron.it: ne‣. half tin, nit half èlf!
+  en: No. Half past nine, not half past ten!
+  pron.en: nay‣. half teen, neet half ehlf!
   refs: 3 7 13
 - O, dan drinken we eerst koffie!
   it: Oh, allora prima beviamo un caffè!
   pron.it: o‣, dan *drIn*kë wë e‣rst *ko*fi!
+  en: Oh, then we'll have coffee first!
+  pron.en: oh‣, dan *drin*kë wë ay‣rst *kO*fee!
   refs: 3 13
 - Goed idee. Maar het is zondag, hè?
   it: Ottima idea. Ma è domenica, no?
   pron.it: χut i*de‣*. ma‣r ët I *son*daχ, hè?
+  en: Good idea. But it's Sunday, isn't it?
+  pron.en: χoot ee*day‣*. ma‣r ët i *sOn*daχ, heh?
   refs: 3 5 10 13
 
 notes.it:
@@ -157,3 +179,107 @@ I giorni, con op davanti (op zondag, lezione 10): maandag (lunedì), dinsdag (ma
 Le decine vengono dopo l'unità: eenentwintig è "uno e venti". Attenzione alla differenza: één (il numero uno, con l'accento, detto e‣n) e een (l'articolo, detto ën), come in voor één persoon (lezione 8).
 
 Chiudiamo la settimana con una parola che confonde molti italiani: half. Guarda sempre all'ora dopo: half tien sono le nove e mezza.
+
+notes.en:
+You have done thirteen lessons, and you already have most of the basic grammar: the present, the pronouns, the possessives, the clock. You do not need to learn it by heart. Doubts are normal, and the language sticks when you speak it. Everything is in order here, to come back to when you need it.
+
+1. The present: stem, stem + t, plural -en (lessons 5, 7, 9)
+
+| Person | wonen (to live) | werken (to work) |
+|---|---|---|
+| ik (I) | woon | werk |
+| jij (you, to a friend) | woont | werkt |
+| u (you, formal) | woont | werkt |
+| hij, zij, het (he, she, it) | woont | werkt |
+| wij, we (we) | wonen | werken |
+| jullie (you, plural) | wonen | werken |
+| zij, ze (they) | wonen | werken |
+
+For ik use the stem alone, the infinitive without -en: werk from werken, woon from wonen (the long vowel is written double, see below). With jij, u, hij, zij and het add -t. English adds -s only for he, she and it. The plural takes -en, which at the end of a word is said ë and the n is not heard: minuten (lesson 4). Jullie is "you" plural; zij and ze are "they".
+
+Spelling, four rules:
+- A long vowel in a closed syllable is written double: ik woon, where the n closes the syllable. In an open syllable, as in the infinitive wo-nen, it is written once.
+- A double consonant in the infinitive is written once in the present: zitten (to sit), ik zit.
+- v and z at the end of the stem become f and s: leven (to be alive) gives ik leef; lezen (to read) gives ik lees.
+- d + t is written dt: vindt (lesson 9) and houdt (lesson 9), and it is said t.
+
+2. The t after je and jij, and the t with u (lessons 2, 5, 7, 8, 11)
+
+| Phrase | Form | Note |
+|---|---|---|
+| woon je? | no t | je after the verb (lesson 5) |
+| ben jij? | no t | jij after the verb (lesson 2) |
+| heb je? | no t | je after the verb (lesson 11) |
+| kun je? | no t | je after the verb (lesson 11) |
+| bent u? | t | u keeps the t (lesson 7) |
+| woont u? | t | u keeps the t (lesson 7) |
+| heeft u? | t | u keeps the t (lesson 8) |
+
+When je or jij comes after the verb, the t drops. With u the t stays.
+
+3. hebben and kunnen, in full (lessons 3, 8, 11)
+
+| Person | hebben (to have) | kunnen (can, to know how to) |
+|---|---|---|
+| ik (I) | heb (lesson 3) | kan |
+| jij (you, to a friend) | hebt, or heb je (lesson 11) | kunt, or kun je (lesson 11) |
+| u (you, formal) | heeft (lesson 8) | kunt |
+| hij, zij, het | heeft | kan |
+| wij, we | hebben | kunnen |
+| jullie | hebben | kunnen |
+| zij, ze | hebben | kunnen |
+
+Kunnen means both "can" and "to know how to": kun je koken? is "can you cook?" (lesson 11).
+
+4. The possessives, in full (lessons 9, 12)
+
+| Person | Possessive | Example |
+|---|---|---|
+| ik (my) | mijn | mijn man (lesson 12) |
+| jij (your, to a friend) | jouw, or je | jouw zus (lesson 9) |
+| u (your, formal) | uw | uw fiets (completion) |
+| hij (his) | zijn | zijn fiets (completion) |
+| zij, ze (her) | haar | haar werk (lesson 9) |
+| wij (our) | ons, onze | ons huis (completion) |
+| jullie (your, plural) | jullie | jullie fiets (completion) |
+| zij, ze (their) | hun | hun fiets (completion) |
+
+Mijn does not change before any word: mijn man, mijn fiets. English has one "your" for jij and u; Dutch has jouw and uw. Van with a person or a group of people means "of": van anderen (lesson 9), van mijn man (lesson 12).
+
+5. Er is, de and het, and hij for things (lessons 4, 8, 10, 12)
+
+| Article | Use | Example |
+|---|---|---|
+| een | a, an, for every singular noun | een kopje koffie (lesson 1) |
+| de | most nouns, and all plurals | de bank (lesson 4), de winkel (lesson 13) |
+| het | the other nouns; learn each one with its article | het station (lesson 4), het geld (lesson 9) |
+
+Het is said with the weak ë of the -en in minuten (lesson 4): ët, not a short e. For things, a de-word is called hij in Dutch, where English says "it": de fiets, hij is roze ("the bike, it is pink"). A het-word stays het. As an object, a de-word is hem: ik neem hem (lesson 8).
+
+Er is means "there is", and er zijn means "there are" (completion). Is er een douche? (lesson 8) is "is there a shower?". The second er, in er is er een (lesson 10), stands in for a noun already named.
+
+6. The time: the clock and the days (lessons 10, 13)
+
+| Time | Dutch | English |
+|---|---|---|
+| 8.30 | half negen | half past eight (lesson 13) |
+| 9.30 | half tien | half past nine |
+| 10.30 | half elf | half past ten |
+| 9.00 | om negen uur | at nine o'clock (lesson 13) |
+
+Half points to the next hour: half tien is half past nine, not half past ten. Om with an hour means "at": om tien uur is "at ten o'clock" (lesson 10). The days have no capital letter in Dutch, and take op in front (op zondag, lesson 10, "on Sunday"): maandag (Monday), dinsdag (Tuesday), woensdag (Wednesday), donderdag (Thursday), vrijdag (Friday), zaterdag (Saturday), zondag (Sunday).
+
+7. Numbers to 100 (lessons 6, 8, completion)
+
+| Number | Dutch | Number | Dutch |
+|---|---|---|---|
+| 20 | twintig | 21 | eenentwintig (one and twenty) |
+| 22 | tweeëntwintig | 30 | dertig |
+| 40 | veertig | 50 | vijftig |
+| 60 | zestig | 70 | zeventig |
+| 80 | tachtig | 90 | negentig |
+| 100 | honderd | | |
+
+The units come before the tens: eenentwintig is "one and twenty". Be careful with the two spellings of one: één, the number, said ay‣n, and een, the article, said ën, as in voor één persoon (lesson 8).
+
+Close the week with the word that trips up many English speakers: half. Always look at the next hour: half tien is half past nine. In British English "half nine" means 9.30, the opposite of Dutch half negen, which is 8.30.

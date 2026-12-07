@@ -5,39 +5,61 @@ bases: it en
 == 9 A1
 numeral: Negende les
 numeral.pron.it: *ne‣*χëndë lès
+numeral.pron.en: *nay‣*χëndë lehss
 title: Wat doet je zus?
 title.it: Che lavoro fa tua sorella?
+title.en: What does your sister do?
 voices: m f m f m f m f
 
 dialogue:
 - Wat doet jouw zus?
   it: Che lavoro fa tua sorella? (che fa tua sorella)
   pron.it: wa dut yau zœs?
+  en: What does your sister do?
+  pron.en: wa doot yow zœss?
 - Ze werkt bij een bank, op kantoor.
   it: Lavora in una banca (lavora presso una banca). In ufficio.
   pron.it: zë wèrkd bèi ën bank, op kan*to‣r*.
+  en: She works at a bank, at the office.
+  pron.en: zë wehrkd behï ën bank, Op kan*toh‣r*.
 - Vindt ze haar werk leuk?
   it: Le piace il suo lavoro? (trova lei il suo lavoro divertente)
   pron.it: vInt së ha‣r wèrk lø‣k?
+  en: Does she like her work?
+  pron.en: vint së ha‣r wehrk lø‣k?
 - Nee, niet echt. Ze is altijd moe.
   it: No, non proprio. È sempre stanca.
   pron.it: ne‣, nit èχt. zë Is *al*tèit mu.
+  en: No, not really. She's always tired.
+  pron.en: nay‣, neet ehχt. zë iss *al*tehït moo.
 - Waarom niet? Ze houdt toch van geld?
   it: Perché no? Ama il denaro, no? (tiene pure a denaro)
   pron.it: wa*rom* nit? zë hau toχ fan χèlt?
+  en: Why not? She loves money, doesn't she?
+  pron.en: wa*rOm* neet? zë how tOχ fan χehlt?
 - Ja, ze houdt van geld. Dat is duidelijk.
   it: Sì, ama il denaro (tiene a denaro). È chiaro.
   pron.it: ya‣, zë haut fan χèlt. dat Is *dœi*dëlëk.
+  en: Yes, she loves money. That's obvious.
+  pron.en: ya‣, zë howt fan χehlt. dat iss *dœï*dëlëk.
 - Dat begrijp ik niet, dat is gek. Werk is belangrijk.
   it: Non lo capisco, è strano. Il lavoro è importante.
   pron.it: dad bë*χrèip* Ik nit, dat Is χèk. wèrk Is bë*lang*rèik.
+  en: I don't understand that, that's mad. Work is important.
+  pron.en: dad bë*χrehïp* ik neet, dat iss χehk. wehrk iss bë*lang*rehïk.
 - Maar het is altijd het geld van anderen.
   it: Ma è sempre il denaro degli altri.
   pron.it: ma‣r ët Is *al*tèit ët χèlt fan *an*dërë.
+  en: But it's always other people's money.
+  pron.en: ma‣r ët iss *al*tehït ët χehlt fan *an*dërë.
 
 sounds.it:
 1. La d finale si dice t, come nel goed della lezione 3 (χut). Lo stesso in vindt e houdt: la d si scrive, ma si legge una t sola, e la pronuncia figurata scrive vInt e haut.
 2. La ou di houden si dice au, il suono della au di "auto": un solo suono scritto in due modi, come ij (lezione 2) ed ei (lezione 5).
+
+sounds.en:
+1. The d at the end of a word is said t, as in goed (lesson 1), figured χoot. It is the same in vindt and houdt: the d is written, but a single t is said, figured vint and howt.
+2. The ou of houdt is ow, as in now, never the ow of show. Like ij (lesson 2) and ei (lesson 5), it is one sound written in two ways, ou and au: houdt is figured howt.
 
 notes.it:
 1. Wat doet jouw zus?: doen vuol dire fare. Wat doet ...? chiede il lavoro, alla lettera "che cosa fa?". Zus è la sorella. Jouw è il tuo, davanti a un nome: lo vedremo più avanti, insieme a mijn e haar.
@@ -48,29 +70,51 @@ notes.it:
 6. Waarom niet? Ze houdt toch van geld?: waarom è perché. Toch, in una domanda, chiede una conferma: "no?", "vero?". Houden van vuol dire amare, voler bene, come in ik hou van je. Non confonderlo con tenere: houden, da solo, vuol dire tenere, e lo vedremo più avanti.
 7. Het geld, van anderen: het geld è il denaro (het è l'articolo che hai visto nella lezione 4, con het station). Altijd vuol dire sempre; anderen sono gli altri, il plurale di ander, con la fine -en che hai visto in minuten (lezione 4). Van vuol dire "di" nel senso del possesso; con le persone lo vedremo più avanti.
 
+notes.en:
+1. Wat doet jouw zus?: doen means "to do". Wat doet ...? asks about someone's job, literally "what does ... do?". Zus is "sister". Jouw means "your" to a friend, and it stands before a noun: jouw zus.
+2. Ze werkt bij een bank: werken means "to work", and werk is its stem, also the noun "work". Bij means "at", as in bij een bank, "at a bank". Bank here means the bank for money; de bank (lesson 4) can also be a sofa. After ze the verb takes -t: werkt.
+3. Ze: the weak form of zij, "she". Said without stress it is zë; zij, said zehï, is the full form, used for emphasis.
+4. Vindt ze haar werk leuk?: vinden with an adjective means "to find": ik vind het hier wel mooi (lesson 5) is "I do find it beautiful here". Iets leuk vinden, "to find something nice", is the usual way to say "to like": vindt ze haar werk leuk? is "does she like her work?". Vindt is the form for ze: the same -t as werkt, written dt. Leuk means "nice", "pleasant", and also "fun".
+5. Nee, niet echt: niet means "not", as in niet zo goed (lesson 3). Echt means "really", so niet echt is "not really".
+6. Waarom niet? Ze houdt toch van geld?: waarom is "why". Toch in a question asks for agreement, like English "doesn't she?". Houden van means "to love" or "to be fond of". Houden on its own means "to hold".
+7. Het geld, van anderen: het geld is "the money"; het is the article you met with het station (lesson 4). Altijd means "always". Anderen is the plural of ander, "other". Van anderen is "other people's": literally "of others".
+
 ex1:
 - Wat doet ze?
   it: Che lavoro fa?
+  en: What does she do?
 - Ze werkt in Leiden.
   it: Lavora a Leida.
+  en: She works in Leiden.
 - Ze houdt van koffie.
   it: Ama il caffè.
+  en: She loves coffee.
 - Dat is niet echt leuk.
   it: Non è proprio piacevole.
+  en: That's not really nice.
 - Het is altijd duur.
   it: È sempre caro.
+  en: It's always expensive.
 
 ex2:
 - Wat [doet] ze in Leiden?
   it: Cosa fa a Leida?
+  en: What does she do in Leiden?
 - Ze [werkt] bij een bank.
   it: Lavora in una banca.
+  en: She works at a bank.
 - Houdt ze [van] haar werk?
   it: Ama il suo lavoro?
+  en: Does she love her work?
 - Ze is [altijd] bij de bank.
   it: È sempre in banca.
+  en: She's always at the bank.
 - Waarom [niet]?
   it: Perché no?
+  en: Why not?
 
 culture.it:
 Nei Paesi Bassi lavorare a tempo parziale è molto comune: quasi la metà dei lavoratori ha un contratto a tempo parziale, e tra le donne la quota è ancora più alta. Chi lavora tre giorni alla settimana non è considerato un caso strano, anzi. Una domanda come "Wat doet jouw zus?" si fa spesso in famiglia e tra amici, senza nessuna curiosità particolare: è solo un modo per parlare.
+
+culture.en:
+In the Netherlands part-time work is very common: it is among the highest rates in Europe, and it is more common among women than among men. Someone who works three days a week is not thought odd at all. A question like "Wat doet jouw zus?" is often asked in the family or among friends, with no particular curiosity: it is just a way to talk.

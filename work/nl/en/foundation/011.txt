@@ -5,35 +5,54 @@ bases: it en
 == 11 A1
 numeral: Elfde les
 numeral.pron.it: *èlv*dë lès
+numeral.pron.en: *ehlv*dë lehss
 title: Kun je koken?
 title.it: Sai cucinare?
+title.en: Can you cook?
 voices: f m f m f m f
 
 dialogue:
 - Welkom, kom binnen! Kun je koken?
   it: Benvenuto, entra! Sai cucinare? (puoi tu cucinare)
   pron.it: *wèl*kom, kom *bI*në! kœn yë *ko‣*kë?
+  en: Welcome, come in! Can you cook?
+  pron.en: *wehl*kOm, kOm *bi*në! kœn yë *koh‣*kë?
 - Ja, een beetje. Pasta. Ik kook graag.
   it: Sì, un po'. Pasta. Cucino volentieri.
   pron.it: ya‣, ën *be‣*cë. *pa*sta. I ko‣k χra‣χ.
+  en: Yes, a bit. Pasta. I like cooking.
+  pron.en: ya‣, ën *bay‣*chë. *pa*sta. i koh‣k χra‣χ.
 - Ik snap het. Fijn! Kun je de badkamer schoonmaken?
   it: Capisco. Bene! Puoi pulire il bagno? (puoi il bagno pulito-fare)
   pron.it: Ik snap hët. fèin! kœn yë dë *bad*kamër *sχo‣n*makë?
+  en: I see. Lovely! Can you clean the bathroom?
+  pron.en: ik snap hët. fehïn! kœn yë dë *bad*kamër *sχoh‣n*makë?
 - Natuurlijk, dat doe ik graag. Ik ben altijd thuis.
   it: Certo, lo faccio volentieri. Sono sempre a casa.
   pron.it: na*tü‣r*lëk, da du Ik χra‣χ. Ig bèn *al*tèi tœis.
+  en: Of course, I like doing that. I'm always at home.
+  pron.en: na*tü‣r*lëk, da doo ik χra‣χ. ig behn *al*tehï tœïss.
 - Mooi, ik ben bijna nooit thuis. En heb je een fiets?
   it: Bene, io non sono quasi mai a casa. E hai una bici?
   pron.it: mo‣i, Ig bèn *bèi*na no‣i tœis. èn hèp yë ën fits?
+  en: Good, I'm hardly ever at home. And have you got a bike?
+  pron.en: moh‣ï, ig behn *behï*na noh‣ï tœïss. ehn hehp yë ën feets?
 - Nee, ik heb geen fiets. Ik loop altijd. Geen problemen.
   it: No, non ho nessuna bici. Vado sempre a piedi. Nessun problema.
   pron.it: ne‣, Ik hèp χe‣n fits. Ik lo‣p *al*tèit. χe‣n pro*ble‣*më.
+  en: No, I haven't got a bike. I always walk. No problem.
+  pron.en: nay‣, ik hehp χay‣n feets. ik loh‣p *al*tehït. χay‣n prO*blay‣*më.
 - Geen fiets? Dank je wel. De volgende, alsjeblieft!
   it: Nessuna bici? Grazie mille (ringrazio te bene). Il prossimo, per favore (se ti piace)!
   pron.it: χe‣n fits? dank yë wèl. dë *vol*χëndë, alscë*blift*!
+  en: No bike? Thank you very much. Next, please!
+  pron.en: χay‣n feets? dank yë wehl. dë *vOl*χëndë, alshë*bleeft*!
 
 sounds.it:
 1. Sch è una s seguita dalla χ di gola: *sχo‣n*makë. Non è la sc di scena: la s resta sorda, e poi arriva la χ, raschiata in fondo alla gola, come nella lezione 1.
+
+sounds.en:
+1. Sch is an s followed by the χ of the throat, the sound of lesson 1 (graag, χra‣χ): figured sχ, as in schoonmaken, *sχoh‣n*makë. It is never the sh of shop or the sk of skin: the s stays unvoiced, and then the χ is scraped from the back of the throat.
 
 notes.it:
 1. Kun je koken?: kunnen vuol dire potere e anche sapere nel senso di saper fare. Kun je è "puoi" o "sai", e la domanda sì/no mette il verbo per primo, come in Is het ver? (lezione 4). Quando je viene dopo il verbo, la -t cade, come in woon je (lezione 5). Le altre forme le vedremo nella lezione di ripasso.
@@ -44,32 +63,57 @@ notes.it:
 6. Nee, ik heb geen fiets: geen prende il posto di een, come in geen koekjes (lezione 6). Ik heb geen fiets è "non ho nessuna bici".
 7. Dank je wel. De volgende, alsjeblieft!: dank je wel è la forma con je, da dare del tu: a un amico o a un coinquilino si dice je, e a uno sconosciuto dank u wel (lezione 1). Alsjeblieft è la forma con je di alstublieft (lezione 1): il "per favore" di chi ti chiede o ti porge una cosa. Qui "dank je wel" è un "no, grazie" ironico, e la frase vuol dire "il prossimo!".
 
+notes.en:
+1. Kun je koken?: kunnen means "can" and also "to know how to". Kun je koken? is "can you cook?". After je the -t drops, as in woon je (lesson 5).
+2. Ja, een beetje: een beetje is "a bit", literally "a little piece". Een, said ën, is the article of lesson 1, as in een kopje koffie.
+3. De badkamer: badkamer is "bathroom", literally "bath room". Its second part, kamer, is the room of lesson 8, and a bathroom is a room like the others. Schoonmaken is "to clean". In the sentence it comes at the end, after kun je de badkamer: the infinitive goes last.
+4. Natuurlijk: natuurlijk is "of course", literally "naturally". It is a short answer, and in speech Dutch often says it alone.
+5. En heb je een fiets?: heb je is "have you". The -t of hebt drops after je, as in woon je (lesson 5). Heb is the form of hebben, "to have", from lesson 3 (ik heb slecht geslapen). Fiets is "bike", a de-word.
+6. Nee, ik heb geen fiets: geen means "no" or "not any". It also stands before plurals, as in geen koekjes (lesson 6). Ik heb geen fiets is "I haven't got a bike".
+7. Dank je wel. De volgende, alsjeblieft!: dank je wel is "thank you very much" said to a friend, with je; to a stranger you say dank u wel (lesson 1). Alsjeblieft is the je form of alstublieft (lesson 1): "please", or "here you are" when you hand something over. Here dank je wel is an ironic "no, thanks", and the sentence means "next!".
+
 ex1:
 - Kun je pasta koken?
   it: Sai cucinare la pasta?
+  en: Can you cook pasta?
 - Kun je de fiets schoonmaken?
   it: Puoi pulire la bici?
+  en: Can you clean the bike?
 - Natuurlijk heb ik een fiets.
   it: Certo, ho una bici.
+  en: Of course I have a bike.
 - Ja, een beetje pasta.
   it: Sì, un po' di pasta.
+  en: Yes, a bit of pasta.
 - Alsjeblieft, een kopje koffie.
   it: Ecco, una tazza di caffè.
+  en: Here you are, a cup of coffee.
 
 ex2:
 - Een [beetje] pasta, alsjeblieft.
   it: Un po' di pasta, per favore.
+  en: A bit of pasta, please.
 - Ik [heb] een beetje pasta.
   it: Ho un po' di pasta.
+  en: I've got a bit of pasta.
 - Kun je de badkamer [schoonmaken]?
   it: Puoi pulire il bagno?
+  en: Can you clean the bathroom?
 - Dank je [wel].
   it: Grazie mille.
+  en: Thank you very much.
 - De [volgende]!
   it: Il prossimo!
+  en: Next!
 
 culture.it:
 Nei Paesi Bassi, quando una casa di studenti cerca un nuovo coinquilino, spesso organizza un hospiteren: una serata di colloqui in cui i candidati visitano la casa e rispondono alle domande dei coinquilini, a volte tutti insieme. Le domande sono pratiche: sai cucinare, chi pulisce il bagno, hai una bici. L'aria è più quella di un colloquio di lavoro che di un invito a cena, e chi non convince sente subito la frase: "De volgende, alsjeblieft!", il prossimo, per favore.
 
+culture.en:
+In the Netherlands, when a student house looks for a new housemate, it often holds a hospiteren: an evening of interviews in which the candidates visit the house and answer the housemates' questions, sometimes all together. The questions are practical: can you cook, who cleans the bathroom, have you got a bike. The mood is more like a job interview than a dinner invitation, and anyone who does not convince hears the sentence at once: "De volgende, alsjeblieft!", "Next, please!"
+
 aside.it:
 Due settimane sono fatte. Non cercare di ricordare tutto: le parole tornano, e le userai di nuovo nelle prossime lezioni.
+
+aside.en:
+Two weeks are done. Do not try to remember everything: the words come back, and you will use them again in the next lessons.

@@ -5,45 +5,71 @@ bases: it en
 == 12 A1
 numeral: Twaalfde les
 numeral.pron.it: *twa‣lv*dë lès
+numeral.pron.en: *twa‣lv*dë lehss
 title: Een roze fiets
 title.it: Una bici rosa
+title.en: A pink bike
 voices: m f m f m f m f m f
 
 dialogue:
 - Pardon, is dit van u?
   it: Scusi, è sua questa bici? (è questo di lei)
   pron.it: par*don*, Is dIt fan ü?
+  en: Excuse me, is this yours?
+  pron.en: par*dOn*, iss dit fan ü?
 - Nee, die is van mijn man.
   it: No, quella è di mio marito (del mio uomo).
   pron.it: ne‣, di Is fan mèin man.
+  en: No, that one is my husband's.
+  pron.en: nay‣, dee iss fan mehïn man.
 - Een roze fiets? Wat mooi!
   it: Una bici rosa? Che bella!
   pron.it: ën *ro‣*zë fits? wat mo‣i!
+  en: A pink bike? How beautiful!
+  pron.en: ën *roh‣*zë feets? wat moh‣ï!
 - Ja. Een roze fiets steelt niemand, zegt hij.
   it: Sì. Nessuno ruba una bici rosa, dice lui (una bici rosa ruba nessuno, dice lui).
   pron.it: ya‣. ën *ro‣*zë fit ste‣lt *ni*mant, zèχt hèi.
+  en: Yes. Nobody steals a pink bike, he says.
+  pron.en: ya‣. ën *roh‣*zë feet stay‣lt *nee*mant, zehχt hehï.
 - Hoe kan dat nu?
   it: Come mai, adesso? (come può essere?)
   pron.it: hu kan dat nü?
+  en: How can that be?
+  pron.en: hoo kan dat nü?
 - Hij denkt: een dief wil een gewone fiets.
   it: Pensa: un ladro vuole una bici normale (un ladro vuole una bici comune).
   pron.it: hèi dènkt: ën dif wIl ën χë*wo‣*në fits.
+  en: He thinks: a thief wants an ordinary bike.
+  pron.en: hehï dehnkt: ën deef wil ën χë*woh‣*në feets.
 - Wat slim! Heeft hij maar één fiets?
   it: Che furbo! Ha una bici sola?
   pron.it: wat slIm! he‣ft hèi ma‣r e‣n fits?
+  en: How clever! Has he only got one bike?
+  pron.en: wat slim! hay‣ft hehï ma‣r ay‣n feets?
 - Nu wel. De andere twee zijn gestolen.
   it: Ora sì (ora bene). Le altre due sono state rubate (sono rubate).
   pron.it: nü wèl. dë *an*dërë twe‣ zèin χë*sto‣*lë.
+  en: Now he has. The other two have been stolen.
+  pron.en: nü wehl. dë *an*dërë tway‣ zehïn χë*stoh‣*lë.
 - Dat is niet leuk voor het gezin.
   it: Non è bello per la famiglia.
   pron.it: dat Is nit lø‣k fo‣r ët χë*zIn*.
+  en: That's not nice for the family.
+  pron.en: dat iss neet lø‣k foh‣r ët χë*zin*.
 - Dan koop ik ook een roze fiets!
   it: Allora compro anch'io una bici rosa (allora compro io anche)!
   pron.it: dan ko‣p Ik o‣k ën *ro‣*zë fits!
+  en: Then I'll also buy a pink bike!
+  pron.en: dan koh‣p ik oh‣k ën *roh‣*zë feets!
 
 sounds.it:
 1. La ie di fiets e di niemand è la nostra i, tesa, a labbra distese: fits, *ni*mant. Non è la i rilassata di ik e di dit, che tende quasi a una e chiusa.
 2. La z di zegt e di zijn è dolce, come la s di rosa (lezione 6). Alla fine di zegt la g diventa la χ di gola, e la t resta: zeχt.
+
+sounds.en:
+1. The ie of fiets and niemand is the ee of see: feets, *nee*mant. It is not the i of ik and dit, the i of sit.
+2. The z of zegt and zijn is the z of zoo, as in zes (lesson 6), not the s of see. At the end of zegt the g becomes the throat sound χ, and the t stays: zehχt.
 
 notes.it:
 1. Is dit van u?: van u vuol dire "di lei", con la forma di cortesia u (lezione 1). Davanti a un nome, "di lei" diventa uw, "suo": uw fiets, che vedremo più avanti. Jouw, della lezione 9, è il tuo. Dit vuol dire "questo", e nelle domande come is dit? si usa anche con parole di genere de; dat l'hai già incontrato nella lezione 6, e die nella lezione 10.
@@ -55,29 +81,52 @@ notes.it:
 7. De andere twee zijn gestolen: zijn è "sono" (lezione 6), e gestolen è il participio di stelen, "rubati". Andere è "altre", e twee è "due" (lezione 6). Qui zijn gestolen è un passivo, "sono state rubate"; nel passato attivo stelen vuole hebben: ze hebben mijn fiets gestolen. Il participio lo vedremo più avanti.
 8. Dan koop ik ook een roze fiets!: kopen vuol dire comprare. Dan, all'inizio della frase, lascia il verbo al secondo posto, e il soggetto viene dopo: la regola completa la vedremo più avanti. Ook è "anche", come in ook de supermarkt (lezione 10).
 
+notes.en:
+1. Is dit van u?: van u means "yours", with the formal u (lesson 1). Jouw (lesson 9) is "your", said to a friend. Dit means "this", dat (lesson 6) means "that", and die (lesson 10) means "that one".
+2. Die is van mijn man: die means "that one", for a de-word such as de fiets. Van with a person means "of", so van mijn man is "my husband's". Mijn means "my", and stays the same before every noun: mijn man, mijn fiets.
+3. Een roze fiets steelt niemand: roze means "pink". Steelt is the form for he, she or it, from stelen, "to steal", and it takes -t, as werkt does (lesson 9). Niemand means "nobody". The object een roze fiets opens the sentence, so the verb stays second and the subject follows it: "nobody steals a pink bike".
+4. Zegt hij: zeggen means "to say". Hij is "he", here the husband. Zegt hij, placed at the end, is "he says".
+5. Wat slim!: wat in an exclamation is "what" or "how", as in wat jammer (lesson 3). Slim means "clever", not "slim": slank is "slim", in the sense of slender.
+6. Heeft hij maar één fiets? Nu wel: maar here means "only", not "but" (the "but" of lesson 2). Nu is "now", and wel says yes to the question: nu wel is "now he has".
+7. De andere twee zijn gestolen: zijn means "are" (lesson 6), and gestolen is the past participle of stelen. Here zijn gestolen is a passive: "have been stolen". Twee means "two" (lesson 6).
+8. Dan koop ik ook een roze fiets!: kopen means "to buy". Dan opens the sentence, so the verb stays second and the subject follows: dan koop ik. Ook means "also", as in ook de supermarkt (lesson 10).
+
 ex1:
 - Dat is mijn fiets.
   it: Quella è la mia bici.
+  en: That's my bike.
 - Die roze fiets is van mijn zus.
   it: Quella bici rosa è di mia sorella.
+  en: That pink bike is my sister's.
 - Niemand steelt mijn fiets.
   it: Nessuno ruba la mia bici.
+  en: Nobody steals my bike.
 - Wat zegt hij?
   it: Cosa dice?
+  en: What does he say?
 - Ik koop nu een fiets.
   it: Adesso compro una bici.
+  en: I'm buying a bike now.
 
 ex2:
 - Die fiets is van [mijn] zus.
   it: Quella bici è di mia sorella.
+  en: That bike is my sister's.
 - [Niemand] steelt mijn fiets.
   it: Nessuno ruba la mia bici.
+  en: Nobody steals my bike.
 - [Wat] mooi, die fiets!
   it: Che bella, quella bici!
+  en: How beautiful, that bike!
 - De andere [fiets] is gestolen.
   it: L'altra bici è stata rubata.
+  en: The other bike has been stolen.
 - Dan [koop] ik ook een fiets.
   it: Allora compro anch'io una bici.
+  en: Then I'll also buy a bike.
 
 culture.it:
 Nelle città olandesi il furto di biciclette è frequente, e per questo molti usano due lucchetti, uno per la ruota e uno per il telaio. Chi ha una seconda bici, più vecchia e meno bella, la usa per le commissioni in centro: se la rubano, il danno è piccolo, e quella buona resta a casa. Una bici lasciata senza lucchetto, da queste parti, è quasi un invito.
+
+culture.en:
+In Dutch cities bike theft is common, and so many people use two locks, one for the wheel and one for the frame. Someone with a second bike, older and plainer, uses it for errands in town: if it is stolen the loss is small, and the good one stays at home. A bike left without a lock, in the Netherlands, is almost an invitation.
