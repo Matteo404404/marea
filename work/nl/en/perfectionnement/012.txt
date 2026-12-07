@@ -6,49 +6,70 @@ bases: it en
 numeral: Twaalfde les
 title: Sfeervol en knus
 title.it: Atmosferico e accogliente
+title.en: Atmospheric and cosy
 voices: f f f f m f f f m f f f m f f f f m f f
 
 dialogue:
 - "Dit is het appartement, en het is werkelijk sfeervol," zegt mevrouw Kuipers, de makelaar.
   it: "Questo è l'appartamento, ed è davvero pieno di atmosfera," dice la signora Kuipers, l'agente immobiliare.
+  en: "This is the flat, and it really is atmospheric," says Mrs Kuipers, the estate agent.
 - Het is donker, want de ramen kijken uit op een binnenplaats.
   it: È buio, perché le finestre danno su un cortile interno.
+  en: It's dark, because the windows look out onto a courtyard.
 - "Het is inderdaad erg donker," zegt Femke.
   it: "In effetti è molto buio," dice Femke.
+  en: "It is indeed very dark," says Femke.
 - "Dat hoort bij de sfeer, mevrouw. Het is een appartement met karakter."
   it: "Fa parte dell'atmosfera, signora. È un appartamento con carattere."
+  en: "That's part of the atmosphere, madam. It's a flat with character."
 - "Hoeveel kamers heeft het eigenlijk?" vraagt Sander.
   it: "Quante stanze ha, in realtà?" chiede Sander.
+  en: "How many rooms does it actually have?" asks Sander.
 - "Het is knus," zegt mevrouw Kuipers. "Het is een woning van bescheiden omvang, en dat is juist het voordeel."
   it: "È accogliente," dice la signora Kuipers. "È un'abitazione di dimensioni modeste, e proprio questo è il vantaggio."
+  en: "It's cosy," says Mrs Kuipers. "It's a property of modest size, and that's precisely the advantage."
 - "Knus betekent dus klein, begrijp ik het goed?" vraagt Femke.
   it: "Quindi accogliente vuol dire piccolo, ho capito bene?" chiede Femke.
+  en: "So cosy means small, do I understand that correctly?" asks Femke.
 - "Zowel de keuken als de slaapkamer zijn precies goed, dat zeg ik altijd."
   it: "Sia la cucina sia la camera da letto vanno benissimo, questo lo dico sempre."
+  en: "Both the kitchen and the bedroom are just right, I always say that."
 - "En het ligt op loopafstand van het station, staat er in de advertentie," zegt Sander.
   it: "E si trova a due passi dalla stazione, c'è scritto nell'annuncio," dice Sander.
+  en: "And it's within walking distance of the station, it says so in the advert," says Sander.
 - "Dat klopt. Het ligt net boven het spoor."
   it: "È vero. Si trova proprio sopra i binari."
+  en: "That's right. It's right above the railway line."
 - "Boven het spoor? Dan hoor je de trein elke keer," zegt Femke.
   it: "Sopra i binari? Allora si sente il treno ogni volta," dice Femke.
+  en: "Above the railway line? Then you hear the train every time," says Femke.
 - "Dat is het ritme van de stad, mevrouw. Daar went u aan."
   it: "È il ritmo della città, signora. Ci si abitua."
+  en: "That's the rhythm of the city, madam. You get used to it."
 - "Hoe staat het eigenlijk met het onderhoud?" vraagt Sander.
   it: "E come sta messo, in realtà, con la manutenzione?" chiede Sander.
+  en: "And how's the maintenance, actually?" asks Sander.
 - "Het heeft veel potentie. Alles moet worden opgeknapt, maar dat is het leuke ervan."
   it: "Ha molte potenzialità. Va tutto sistemato, ma è proprio questo il bello."
+  en: "It has a lot of potential. Everything has to be done up, but that's the nice thing about it."
 - "Dus noch de vloer, noch het plafond is in orde?" vraagt Femke.
   it: "Quindi né il pavimento né il soffitto sono in ordine?" chiede Femke.
+  en: "So neither the floor nor the ceiling is in order?" asks Femke.
 - "Ze zijn er wel, mevrouw, en dat is toch al iets."
   it: "Ci sono, signora, e questo è già qualcosa."
+  en: "They're there, madam, and that's at least something."
 - "Wij willen het toch, niet alleen om de ligging, maar ook omdat we niets anders vinden."
   it: "Lo vogliamo comunque, non solo per la posizione, ma anche perché non troviamo altro."
+  en: "We want it anyway, not only for the location, but also because we're not finding anything else."
 - "Hetzij de trein, hetzij de buren, daar kunnen we mee leven."
   it: "O il treno o i vicini: ci possiamo convivere."
+  en: "Whether it's the train or the neighbours, we can live with that."
 - "Dan moet u boven de vraagprijs bieden. Of u doet dat, of u gaat naar huis."
   it: "Allora dovete offrire sopra il prezzo richiesto. O lo fate, o tornate a casa."
+  en: "Then you have to bid above the asking price. Either you do that, or you go home."
 - "Er hebben al twaalf andere stellen een bod gedaan."
   it: "Dodici altre coppie hanno già fatto un'offerta."
+  en: "Twelve other couples have already made an offer."
 
 notes.it:
 1. Makelaar (frase 1): è l'agente immobiliare, la persona che vende o affitta una casa per conto del proprietario; si dice de makelaar, e qui è una donna, la signora Kuipers, che dà del u ai clienti.
@@ -67,26 +88,53 @@ notes.it:
 14. Boven de vraagprijs bieden (frase 19): vraagprijs è il prezzo richiesto dal venditore; bieden vuol dire "fare un'offerta" e boven la vraagprijs vuol dire più del prezzo chiesto. Esempio: Ze hebben boven de vraagprijs geboden, "hanno fatto un'offerta più alta del prezzo richiesto".
 15. Een bod doen (frase 20): è l'espressione per "fare un'offerta" nelle compravendite; bod è "offerta", come nel mercato all'asta. Esempio: Hij heeft een bod gedaan op het huis, "ha fatto un'offerta sulla casa".
 
+notes.en:
+1. Makelaar (sentence 1): the makelaar is the estate agent, who sells or rents a house for its owner. The word is the same for a woman, as Mrs Kuipers shows, and she addresses her clients with the formal u.
+2. Sfeervol (sentence 1): in a listing or an agent's talk it is often a polite word, and it can mean the place is dark. In ordinary talk it means "atmospheric", full of character. Example: Een sfeervol café, "an atmospheric café".
+3. Het is inderdaad erg donker (sentence 3): inderdaad is "indeed", confirming what was said. Erg before an adjective means "very", as in erg donker, "very dark"; it is not the "bad" of niet erg (lesson 11, note 12).
+4. Knus (sentence 6): in ordinary talk it means "cosy", warm and snug. In estate agents' talk it often means small. Example: Een knus restaurantje, "a cosy little restaurant".
+5. Zowel ... als (sentence 8): zowel ... als is "both ... and", joining two items, and the verb usually goes plural. It is more formal than en. Example: Zowel de auto als de fiets zijn kapot, "both the car and the bike are broken".
+6. Op loopafstand (sentence 9): op loopafstand van is "within walking distance of", the standard phrase in property adverts. Loopafstand is the distance you walk. Example: Het is op loopafstand van het strand, "it's within walking distance of the beach".
+7. Net boven het spoor (sentence 10): net here means "right", "just": net boven het spoor is "right above the railway line". Spoor means both the track and the railway line. Example: Het huis staat net naast het spoor, "the house is right beside the railway line".
+8. Veel potentie (sentence 14): potentie, "potential", is the word an agent uses for a flat that needs work. English agents say "potential" in the same way.
+9. Opknappen (sentence 14): opknappen is "to do up", "to fix up". It is separable, and its participle is opgeknapt. Example: We gaan de keuken opknappen, "we're going to do up the kitchen".
+10. Noch de vloer, noch het plafond (sentence 15): noch ... noch is "neither ... nor", a rather formal pair that needs no niet: noch de vloer, noch het plafond is in orde. Example: Noch hij noch zij weet het, "neither he nor she knows".
+11. Niet alleen ... maar ook (sentence 17): niet alleen ... maar ook is "not only ... but also", and the weight falls on the second item. Example: Niet alleen de ligging, maar ook de prijs, "not only the location, but also the price".
+12. Hetzij ... hetzij (sentence 18): hetzij ... hetzij is "whether it's ... or", a formal and written form; in speech people say of ... of. Example: Hetzij vandaag, hetzij morgen, "whether it's today or tomorrow".
+13. Of ... of (sentence 19): of ... of is "either ... or", the everyday form for a choice. Example: Of je komt, of je blijft thuis, "either you come, or you stay at home".
+14. Boven de vraagprijs bieden (sentence 19): vraagprijs is "the asking price", the price the seller asks. Bieden is "to bid", and boven de vraagprijs bieden is "to bid above the asking price". Example: Ze hebben boven de vraagprijs geboden, "they bid above the asking price".
+15. Een bod doen (sentence 20): een bod doen is "to make an offer" on a house. Bod is "offer", as in an auction. Example: Hij heeft een bod gedaan op het huis, "he made an offer on the house".
+
 ex1:
 - Hij is zowel slim als handig, en daarom vinden de collega's hem geweldig.
   it: È sia intelligente sia abile, e per questo i colleghi lo adorano.
+  en: He is both clever and handy, and that's why his colleagues find him brilliant.
 - Niet alleen de huur, maar ook de kosten van de verwarming zijn gestegen.
   it: Non solo l'affitto, ma anche le spese del riscaldamento sono aumentate.
+  en: Not only the rent, but also the cost of heating has gone up.
 - Noch mijn zus, noch haar man wil in dat appartement wonen.
   it: Né mia sorella né suo marito vogliono vivere in quell'appartamento.
+  en: Neither my sister nor her husband wants to live in that flat.
 - Hetzij vandaag, hetzij volgende week, het huis moet worden opgeknapt.
   it: O oggi o la settimana prossima, la casa va sistemata.
+  en: Whether it's today or next week, the house has to be done up.
 - Het appartement ligt op loopafstand van het strand.
   it: L'appartamento si trova a due passi dalla spiaggia.
+  en: The flat is within walking distance of the beach.
 
 ex2:
 - Dat is een [knus] café, met een kachel en oude stoelen.
   it: È un locale accogliente, con una stufa e vecchie sedie.
+  en: That's a cosy café, with a stove and old chairs.
 - Er [hebben] al twaalf mensen een bod gedaan.
   it: Dodici persone hanno già fatto un'offerta.
+  en: Twelve people have already made an offer.
 - Of je komt, [of] je blijft thuis.
   it: O vieni o resti a casa.
+  en: Either you come, or you stay at home.
 - Zowel de [kamers] als de keuken zijn klein.
   it: Sia le stanze sia la cucina sono piccole.
+  en: Both the rooms and the kitchen are small.
 - We gaan het huis [opknappen].
   it: Sistemeremo la casa.
+  en: We're going to do up the house.

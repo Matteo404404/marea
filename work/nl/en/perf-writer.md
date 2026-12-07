@@ -118,3 +118,11 @@ course, not two, as a Perfectionnement follows its Foundation book.
 - Use the course's grammar terms: "simple past" and "past perfect", never "imperfect" or "pluperfect", in notes and revision tables.
 - A note's example is the real form it names: alweer alone needs its own example (Hij is alweer te laat), not a line that has ook alweer; a verb is quoted as in its line (bleef, not bleven). Never state a word's position ("mee goes to the end") without looking at the line: met hem mee has mee after the pronoun.
 - Translate werden + comparative as "became" or "were made" (the dikes were made higher), and give every sound or style claim that came from the Italian note ("in speech waarvan") a check, or cut it.
+
+## Rules added after week 2
+
+- Dutch present with future sense ("ik laat het niemand zien", "morgen koop ik") is English "I won't show it", "I'm buying"; never leave a literal present. Examples in notes must be good English ("the rain is stopping", never "it's stopping raining").
+- One English equivalent per expression in lines, notes and exercises (rekening houden met = "take into account" everywhere; Hou je taai = "Hang in there"). Reuse the Foundation English for quoted Foundation lines (a little table for two, a little bill).
+- A "(lesson N, note M)" reference must point to a note that treats the very point cited: zit te wachten does not explain te between a separable prefix and the verb (vol te houden). Do not copy agreement or register claims from the Italian note (noch ... noch "agrees with the nearer item") unless you can check them.
+- In a revision lesson the expression list repeats the lesson's own form "(lesson N, note M)", and the English column of a table translates the row as a phrase (naar verwachting = "according to the forecast", not "is expected to").
+- A note's sentence numbers list every sentence that holds the expression (volhouden is in sentences 3 and 16), and a dialogue line that glosses a word for Italian readers (kaartje, kaart) glosses it for English readers too.

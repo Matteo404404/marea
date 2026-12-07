@@ -6,39 +6,55 @@ bases: it en
 numeral: Tiende les
 title: Code oranje
 title.it: Allerta arancione
+title.en: Orange warning
 voices: m m m m m m m m m m m m m m m
 
 dialogue:
 - Om negen uur 's ochtends geeft het KNMI in De Bilt code geel af: er gaat een stevige wind waaien.
   it: Alle nove del mattino il KNMI di De Bilt diffonde l'allerta gialla: arriverà un vento sostenuto.
+  en: At nine in the morning the KNMI in De Bilt issues a yellow warning: a strong wind is going to blow.
 - Om twaalf uur is het code oranje, en het hele land zet de radio aan.
   it: A mezzogiorno è allerta arancione, e tutto il paese accende la radio.
+  en: At twelve o'clock it's an orange warning, and the whole country switches on the radio.
 - Op de radio praten ze over niets anders dan de wind, en de presentator spreekt van de grootste bedreiging van het jaar.
   it: Alla radio non si parla d'altro che del vento, e il conduttore parla della più grave minaccia dell'anno.
+  en: On the radio they talk about nothing but the wind, and the presenter speaks of the biggest threat of the year.
 - "Naar verwachting waait het vanavond hard," zegt de weerman, "maar precies waar, dat weten we nog niet."
   it: "Secondo le previsioni stasera soffierà forte," dice il meteorologo, "ma dove, esattamente, non lo sappiamo ancora."
+  en: "The wind is expected to blow hard this evening," says the weatherman, "but exactly where, we don't know yet."
 - Om drie uur sluiten de kantoren, want het is vermoedelijk gevaarlijk om op de fiets naar huis te gaan.
   it: Alle tre chiudono gli uffici, perché presumibilmente è pericoloso tornare a casa in bicicletta.
+  en: At three o'clock the offices close, because it's presumably dangerous to go home by bike.
 - Dirk fietst toch naar huis, zoals elke dag. Hij fietst al dertig jaar in de wind, en hij is nog nooit thuisgebleven.
   it: Dirk va comunque a casa in bicicletta, come ogni giorno. Pedala da trent'anni col vento, e non è mai rimasto a casa.
+  en: Dirk cycles home anyway, as he does every day. He has been cycling in the wind for thirty years, and he has never once stayed at home.
 - "Waarschijnlijk valt het wel mee," zegt hij tegen de buurvrouw, die een kaars koopt.
   it: "Probabilmente non è poi così grave," dice alla vicina, che compra una candela.
+  en: "It's probably not that bad," he says to the woman next door, who is buying a candle.
 - De buurvrouw koopt ook een zaklamp, twee batterijen en een paraplu waar niemand om gevraagd heeft.
   it: La vicina compra anche una torcia, due batterie e un ombrello che nessuno le ha chiesto.
+  en: The woman next door also buys a torch, two batteries and an umbrella that nobody asked for.
 - "De kans op een storm is klein," zegt de weerman, "maar het kan wel eens gebeuren."
   it: "La possibilità di una tempesta è piccola," dice il meteorologo, "ma potrebbe anche succedere."
+  en: "The chance of a storm is small," says the weatherman, "but it might well happen."
 - Op de televisie laat een verslaggever een tuinstoel zien die in de wind over het gras rolt. "Het zou kunnen dat die straks op iemands hoofd terechtkomt," zegt hij.
   it: In televisione un cronista mostra una sedia da giardino che rotola sull'erba nel vento. "Potrebbe finire sulla testa di qualcuno," dice.
+  en: On television a reporter shows a garden chair that rolls over the grass in the wind. "It could be that it ends up on someone's head later," he says.
 - Het is kwart over vier, en de wind is er nog niet.
   it: Sono le quattro e un quarto, e il vento non c'è ancora.
+  en: It's a quarter past four, and the wind isn't here yet.
 - "Mogelijk komt de storm pas 's nachts," zegt de weerman, en het land blijft achter het raam wachten.
   it: "Forse la tempesta arriverà solo di notte," dice il meteorologo, e il paese resta dietro la finestra ad aspettare.
+  en: "Possibly the storm won't come until night," says the weatherman, and the country keeps waiting behind the window.
 - De gordijnen bewegen niet, en niemand durft de deur open te doen.
   it: Le tende non si muovono, e nessuno osa aprire la porta.
+  en: The curtains don't move, and nobody dares to open the door.
 - Om half twaalf 's nachts waait er eindelijk een windje.
   it: Alle undici e mezza di notte finalmente c'è una brezza.
+  en: At half past eleven at night, there's finally a little breeze.
 - De volgende ochtend is het land teleurgesteld: de storm was alleen maar een storm.
   it: La mattina dopo il paese è deluso: la tempesta era soltanto una tempesta.
+  en: The next morning the country is disappointed: the storm was nothing but a storm.
 
 notes.it:
 1. Het KNMI (frase 1): è il Koninklijk Nederlands Meteorologisch Instituut, l'istituto meteorologico nazionale, con sede a De Bilt; la parola si legge come una sigla e si dice "het KNMI" con l'articolo neutro.
@@ -54,26 +70,50 @@ notes.it:
 11. Mogelijk (frase 12): come avverbio vuol dire "forse, possibilmente", e riguarda la possibilità di un fatto. Esempio: Mogelijk komt hij later, "forse arriverà più tardi".
 12. Alleen maar een storm (frase 15): alleen maar vuol dire "soltanto", più forte di alleen; teleurgesteld è "deluso", da teleurstellen, "deludere". La battuta sta nel fatto che la tempesta non ha mantenuto ciò che prometteva.
 
+notes.en:
+1. Het KNMI (sentence 1): the KNMI is the Royal Netherlands Meteorological Institute, the national weather service, based in De Bilt. It is said as its letters, with het: het KNMI.
+2. Code geel, code oranje (sentence 2): code is the warning level, and there are three: geel, oranje and rood, "yellow, orange and red". British forecasts call the middle level "amber", so code oranje is an orange warning in the Netherlands and an amber one in Britain. Oranje never changes: code oranje.
+3. Naar verwachting (sentence 4): means "according to the forecast", "it is expected". Example: Naar verwachting regent het morgen, "it is expected to rain tomorrow".
+4. Vermoedelijk (sentence 5): "presumably", from vermoeden, "a suspicion". Example: Hij komt vermoedelijk laat, "he will presumably be late".
+5. Is thuisgebleven (sentence 6): blijven takes zijn in the perfect, as in hij is blijven zitten (lesson 1, note 6), and the participle thuisgebleven means "stayed at home". Example: Ik ben gisteren thuisgebleven, "I stayed at home yesterday".
+6. Het valt wel mee (sentence 7): vallen mee means "to turn out better than feared", and its opposite is vallen tegen, "to turn out worse than hoped". Example: Het weer valt tegen, "the weather is disappointing".
+7. Waarschijnlijk (sentence 7): "probably". Vermoedelijk, in sentence 5, is "presumably". Example: Waarschijnlijk regent het morgen, "it'll probably rain tomorrow".
+8. De kans op een storm (sentence 9): de kans op means "the chance of", and it takes a noun. Example: De kans op regen is groot, "the chance of rain is high".
+9. Het kan wel eens gebeuren (sentence 9): wel eens with a verb means "might well", "can happen": Het kan wel eens gebeuren, "it might well happen". The same wel eens has another use: Ik ben er wel eens geweest, "I've been there now and then".
+10. Het zou kunnen dat (sentence 10): means "it could be that". Zou, "would", softens kunnen, "can", so zou kunnen is "could" or "might". After dat Dutch sends the verb to the end, as in dat die straks op iemands hoofd terechtkomt; English keeps it after the subject: "that it ends up on someone's head". Example: Het zou kunnen dat de trein vertraging heeft, "it could be that the train is delayed".
+11. Mogelijk (sentence 12): as an adverb it means "possibly", about whether something may happen. Example: Mogelijk komt hij later, "he may come later".
+12. Alleen maar een storm (sentence 15): alleen maar is "only", "nothing but", more emphatic than alleen. Teleurgesteld, "disappointed", comes from teleurstellen, "to disappoint". The joke is that the storm did not live up to what it promised.
+
 ex1:
 - Het KNMI geeft vandaag code geel af voor het noorden van het land.
   it: Oggi il KNMI diffonde l'allerta gialla per il nord del paese.
+  en: Today the KNMI issues a yellow warning for the north of the country.
 - Naar verwachting komt de regen pas in de avond.
   it: Secondo le previsioni la pioggia arriverà solo in serata.
+  en: The rain is not expected until the evening.
 - Mijn broer komt vermoedelijk laat, want hij staat in de file.
   it: Mio fratello arriverà probabilmente in ritardo, perché è bloccato nel traffico.
+  en: My brother will presumably be late, because he's stuck in a traffic jam.
 - De kans op vorst is groot, want vannacht daalt de temperatuur tot min tien.
   it: La probabilità di gelo è alta, perché stanotte la temperatura scenderà fino a meno dieci.
+  en: The chance of frost is high, because tonight the temperature falls to minus ten.
 - Het zou kunnen dat de trein vertraging heeft.
   it: Potrebbe darsi che il treno abbia un ritardo.
+  en: It could be that the train is delayed.
 
 ex2:
 - Het [valt] wel mee, hoor.
   it: Non è poi così grave, dai.
+  en: It turns out not to be that bad, you know.
 - De [kans] op regen is groot.
   it: La possibilità di pioggia è alta.
+  en: The chance of rain is high.
 - Het [zou] kunnen dat hij morgen komt.
   it: Potrebbe darsi che arrivi domani.
+  en: It could be that he comes tomorrow.
 - Het kan [wel eens] gebeuren.
   it: Potrebbe anche succedere.
+  en: It might well happen.
 - [Naar verwachting] regent het vanavond.
   it: Secondo le previsioni stasera piove.
+  en: It's expected to rain this evening.
