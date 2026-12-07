@@ -5,8 +5,10 @@ bases: it en
 == 44 A2
 numeral: Vierenveertigste les
 numeral.pron.it: virën*ve‣r*tëχstë lès
+numeral.pron.en: veerën*vay‣r*tëχstë lehss
 title: Als het mooi weer is
 title.it: Se fa bel tempo
+title.en: If the weather is beautiful
 
 voices: m f m m f m f m f m f m f
 
@@ -14,41 +16,66 @@ dialogue:
 - Als het mooi weer is, gaan we naar het strand. Het wordt vast warm.
   it: Se fa bel tempo (se è bel tempo), andiamo in spiaggia. Di sicuro farà caldo.
   pron.it: … strant … warm
+  en: If the weather is beautiful, we're going to the beach. It's sure to get warm.
+  pron.en: … strant … warm
 - Neem je dan een handdoek en de andere dingen mee?
   it: Allora porti l'asciugamano e le altre cose?
   pron.it: … han*duk* …
+  en: Then are you taking a towel and the other things with you?
+  pron.en: … han*dook* …
 - Ja, en ook een boek, want het is daar rustig. Ik geloof dat ik dan lekker kan lezen.
   it: Sì, e anche un libro, perché lì è tranquillo (lett.: perché è lì tranquillo). Credo che potrò leggere con calma.
   pron.it: … *le‣*zë
+  en: Yes, and a book too, because it's quiet there. I believe I can have a lovely read then.
+  pron.en: … *lay‣*zë
 - Als we naar het strand gaan, moeten we vroeg vertrekken, anders is er geen plek meer.
   it: Se andiamo in spiaggia, dobbiamo partire presto, altrimenti non c'è più posto.
   pron.it: … *mu*të … fër*trè*kë *an*dërs …
+  en: If we go to the beach, we have to leave early, otherwise there's no spot left.
+  pron.en: … *moo*të … fër*treh*kë *an*dërs …
 - Als we vroeg vertrekken, moet ik vroeg opstaan. Ik hoop dat het dan al warm is.
   it: Se partiamo presto, devo alzarmi presto. Spero che faccia già caldo.
   pron.it: … *op*stan …
+  en: If we leave early, I have to get up early. I hope it's already warm then.
+  pron.en: … *Op*stan …
 - Als je vroeg opstaat, ben je de hele dag chagrijnig.
   it: Se ti alzi presto, sei di cattivo umore tutto il giorno.
   pron.it: … *op*sta‣t … scia*χrèi*nëχ
+  en: If you get up early, you're grumpy all day.
+  pron.en: … *Op*stat … sha*χrehï*nëχ
 - Ik ben niet chagrijnig. Ik ben alleen moe.
   it: Non sono di cattivo umore. Sono solo stanco.
+  en: I'm not grumpy. I'm only tired.
 - En ik verveel me op het strand, zeker als het warm is.
   it: E in spiaggia mi annoio (annoio me stesso), soprattutto quando fa caldo (lett.: quando è caldo).
   pron.it: … fër*ve‣l* … warm …
+  en: And I get bored on the beach, especially when it's warm.
+  pron.en: … fër*vay‣l* … warm …
 - Wanneer is het eigenlijk mooi weer?
   it: Quando fa bel tempo, in realtà?
+  en: When is the weather actually beautiful?
 - Zondag, dan ben ik vrij.
   it: Domenica, allora sono libero.
+  en: Sunday, then I'm free.
 - Zondag? Dan staan we om zeven uur op.
   it: Domenica? Allora ci alziamo alle sette.
   pron.it: … sta‣n … *ze‣*vë …
+  en: Sunday? Then we get up at seven o'clock.
+  pron.en: … sta‣n … *zay‣*vë …
 - Dan ben ik de hele dag chagrijnig.
   it: Allora sono di cattivo umore tutto il giorno.
+  en: Then I'm grumpy all day.
 - Dan hopen we maar op regen.
   it: Allora speriamo nella pioggia. (Allora speriamo solo su pioggia.)
   pron.it: … *ho‣*pë … *re‣*χë
+  en: Then we just hope for rain.
+  pron.en: … *hoh‣*pë … *ray‣*χë
 
 sounds.it:
 1. La ch di chagrijnig, parola venuta dal francese, si dice come la sc di scena, non come la g di gola di goed (lezione 1).
+
+sounds.en:
+1. The ch of chagrijnig, a word from French, is said sh, as in shop, and the g after it is the χ of goed (lesson 1): sha*χrehï*nëχ.
 
 notes.it:
 1. Als het mooi weer is: als vuol dire "se", e come dat e omdat (lezioni 39, 41) porta il verbo in fondo alla frase: is. Vuol dire anche "come", come in net als (lezione 5), ma qui è il se. Attenzione: als vuol dire anche "quando", per ciò che si ripete o che deve ancora succedere: als ik moe ben, ga ik slapen, "quando sono stanco vado a dormire"; per una volta sola nel passato si usa invece toen (lo vedremo nella lezione 46); dopo als il presente olandese spesso corrisponde al futuro italiano: als het morgen regent, blijven we thuis (se domani pioverà, restiamo a casa).
@@ -59,29 +86,51 @@ notes.it:
 6. Wanneer is het eigenlijk mooi weer?: wanneer, nella domanda, è "quando" (lezione 33: wanneer is die toets?); eigenlijk, "in realtà", l'hai già visto nella lezione 37.
 7. Dan hopen we maar op regen: hopen op vuol dire "sperare in"; maar qui è un "pure", detto con rassegnazione, e la battuta è che sperano nella pioggia per restare a letto.
 
+notes.en:
+1. Als het mooi weer is: als means "if" here. Like dat and omdat (lessons 39, 41), it sends the verb to the end of its clause: is. Als also means "when", for what happens again and again: als ik moe ben, ga ik naar bed, "when I'm tired, I go to bed".
+2. Gaan we naar het strand: after an als clause the main clause starts with its verb, and the subject comes after it: gaan we, "we're going". English keeps the subject first: "we're going to the beach".
+3. Als we naar het strand gaan, moeten we vroeg vertrekken: moeten, "have to", takes the bare infinitive at the end of its clause, vertrekken, "leave". The verb gaan of the als clause goes to the end too: als we naar het strand gaan. English keeps "leave" next to "have to": "we have to leave early".
+4. Als je vroeg opstaat, ben je de hele dag chagrijnig: opstaan is "to get up", split as in Hoe laat sta je op? (lesson 16). De hele dag is "all day", as de hele avond (lesson 18).
+5. En ik verveel me op het strand: verveel me is a reflexive verb, and me is the short form of mij. English "I get bored" has no "me", but Dutch needs it: verveel me, "I get bored".
+6. Wanneer is het eigenlijk mooi weer?: wanneer in a question is "when", as in Wanneer beginnen we dan? (lesson 26). Eigenlijk is "actually" (lesson 29, Hoe weet jij dat eigenlijk?); here it stands in the middle of the clause, before mooi weer.
+7. Dan hopen we maar op regen: hopen op is "to hope for". Here maar means "just": we can only hope for rain.
+
 ex1:
 - Als het regent, gaan we niet naar het strand.
   it: Se piove, non andiamo in spiaggia.
+  en: If it rains, we're not going to the beach.
 - Als ik moe ben, ga ik naar bed.
   it: Quando sono stanco, vado a letto.
+  en: When I'm tired, I go to bed.
 - Wanneer gaan we naar het strand?
   it: Quando andiamo in spiaggia?
+  en: When are we going to the beach?
 - We moeten vroeg vertrekken.
   it: Dobbiamo partire presto.
+  en: We have to leave early.
 - Als het warm is, ga ik naar het strand.
   it: Se fa caldo, vado in spiaggia.
+  en: If it's warm, I'm going to the beach.
 
 ex2:
 - Als ik vroeg [vertrek], ben ik moe.
   it: Se parto presto, sono stanco.
+  en: If I leave early, I'm tired.
 - Als je vroeg [opstaat], ben je moe.
   it: Se ti alzi presto, sei stanco.
+  en: If you get up early, you're tired.
 - Hij is niet chagrijnig, hij is alleen [moe].
   it: Non è di cattivo umore, è solo stanco.
+  en: He isn't grumpy, he's only tired.
 - Wanneer gaan we [eigenlijk] naar het strand?
   it: Quando andiamo in spiaggia, in realtà?
+  en: When are we actually going to the beach?
 - Als het [droog] blijft, gaan we fietsen.
   it: Se resta asciutto, andiamo in bici.
+  en: If it stays dry, we're going cycling.
 
 culture.it:
 Scheveningen, la spiaggia di Den Haag, è la più famosa dei Paesi Bassi: nelle giornate di sole la sabbia si riempie in fretta, e molti portano il windscherm, il paravento di tela che ripara dal vento del mare del Nord. Il vento, qui, c'è quasi sempre, anche quando il cielo è azzurro.
+
+culture.en:
+Scheveningen, the beach of The Hague, is one of the best-known beaches in the Netherlands. On sunny days the sand fills up quickly, and many people bring a windscherm, a canvas windbreak that shelters them from the North Sea wind. It is often windy there, even when the sky is blue.

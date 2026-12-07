@@ -373,3 +373,12 @@ Notes
 - vroeger is "in the old days", never "long ago"; a revision table or note says so everywhere it quotes vroeger.
 - A sound note quotes a figure from `--say` and explains it (had is figured hat because final d is said t); never an unexplained figure that looks like the English word.
 - A revision table's rule paragraph states once where Dutch differs from English (participle -ed against ge- + -t / -d; -er / -st on long adjectives; nog for "still" and "yet"), and the revision never speaks in the first person ("We end the week").
+
+## Rules added after week 7
+
+- Never let two Dutch words share one English word, also toen and dan: toen is "at that point" in a story (En toen? "And at that point?"), dan is "then"; lastig is "difficult" when zwaar is "hard"; goed is "good" (never "fine") in niet goed uit; lekker keeps "well" in ik voel me lekker.
+- Add nothing the Dutch lacks: "it's sure to get", "there's no spot left" (not "there'll be"), "When I'm tired" in an ex that the note glosses as "when"; wel is "I do know", not "of course".
+- A word that is plural in English takes "they" and "them" (bril: where are my glasses? Have you lost them?), and the note says so; never "it".
+- A note quotes only a dialogue form of its lesson: gaan is last in "als we naar het strand gaan", but "dat het gaat regenen" ends in regenen, so it is no example; "Weet jij waar mijn tas is?" is not a dialogue line (waar: "Waar is die?", lesson 24).
+- A revision table row carries no remark about itself ("filmpje is not in these lessons"); its heading lists only the lessons whose forms it quotes; claims such as "not 'I have cooked'" or "English drops the pronoun" are softened or cut unless checked.
+- Add culture.en and aside.en wherever the Italian has them; the checker does not flag a missing culture.en.

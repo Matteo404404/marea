@@ -5,8 +5,10 @@ bases: it en
 == 43 A2
 numeral: Drieënveertigste les
 numeral.pron.it: driën*ve‣r*tëχstë lès
+numeral.pron.en: dreeën*vay‣r*tëχstë lehss
 title: Gisteravond
 title.it: Ieri sera
+title.en: Last night
 
 voices: f m f m f m f m f m f m f m f m f
 
@@ -14,54 +16,88 @@ dialogue:
 - Waar was u gisteravond om negen uur?
   it: Dov'era lei ieri sera alle nove?
   pron.it: … χIstër*a‣*vont …
+  en: Where were you last night at nine o'clock?
+  pron.en: … χistë*ra‣*vOnt …
 - Thuis. Ik was aan het koken, zoals altijd. Er was soep voor het avondeten.
   it: A casa. Stavo cucinando (ero al cucinare), come sempre. C'era la zuppa per cena.
   pron.it: … sup … avon*de‣*të
+  en: At home. I was cooking, as always. There was soup for dinner.
+  pron.en: … soop … avOn*day‣*të
 - En daarna?
   it: E dopo?
+  en: And after that?
 - Daarna belde ik mijn moeder. Dat doe ik vaak. Zij wil altijd alles weten, ook over mijn vrienden.
   it: Poi ho chiamato mia madre. Lo faccio spesso. Vuole sempre sapere tutto, anche dei miei amici.
   pron.it: … *bèl*dë … *mu*dër … *we‣*të …
+  en: After that I rang my mother. I often do that. She always wants to know everything, about my friends too.
+  pron.en: … *behl*dë … *moo*dër … *way‣*të …
 - Waar ging het gesprek over?
   it: Di che cosa si parlava? (lett.: dove andava il discorso?)
   pron.it: … χIng … χë*sprèk* …
+  en: What was the conversation about?
+  pron.en: … χing … χë*sprehk* …
 - Over de vakantie. Dat vertelt ze elke week, en elke keer wordt het langer.
   it: Delle vacanze. Me lo racconta ogni settimana, e ogni volta è più lungo.
   pron.it: … va*kan*si … fër*tèlt* … wort … *lang*ër
+  en: About the holiday. She tells it every week, and every time it gets longer.
+  pron.en: … va*kan*see … fër*tehlt* … wOrt … *lang*ër
 - Hoe lang praatte u?
   it: Quanto ha parlato?
   pron.it: … *pra‣*të …
+  en: How long did you talk?
+  pron.en: … *pra‣*të …
 - Twee uur. Zij praatte, ik luisterde. Ik zei helemaal niets.
   it: Due ore. Parlava lei, io ascoltavo. Non ho detto proprio niente (ho detto niente del tutto).
   pron.it: … *lœi*stërdë … sèi …
+  en: Two hours. She talked, I listened. I said nothing at all.
+  pron.en: … *lœï*stërdë … sehï …
 - En toen?
   it: E poi?
+  en: And at that point?
 - Toen stopte ze. Ik zette de televisie aan.
   it: Allora smise. Accesi la televisione. (Misi la televisione su.)
   pron.it: … *stop*të … *sè*të … telëvi*zi* …
+  en: At that point she stopped. I switched on the television.
+  pron.en: … *stOp*të … *seh*të … taylëvee*zee* …
 - Waarom zette u de televisie aan?
   it: Perché ha acceso la televisione?
+  en: Why did you switch on the television?
 - Omdat ik een rustige avond wilde, zonder haar verhalen te moeten horen.
   it: Perché volevo una serata tranquilla, senza dover ascoltare i suoi racconti.
   pron.it: … *rœ*stëχë … vër*ha‣*lë …
+  en: Because I wanted a quiet evening, without having to hear her stories.
+  pron.en: … *rœ*stëχë … vër*ha‣*lë …
 - Wat zag u?
   it: Cosa ha visto?
   pron.it: … saχ …
+  en: What did you see?
+  pron.en: … saχ …
 - Een detective. Maar ik viel in slaap, misschien na een kwartier, alsof ik al moe was.
   it: Un poliziesco. Ma mi sono addormentato, forse dopo un quarto d'ora, come se fossi già stanco.
   pron.it: … di*tèk*tIf … fil … kwar*ti‣r* *al*sof …
+  en: A detective. But I fell asleep, maybe after a quarter of an hour, as if I was already tired.
+  pron.en: … dee*tehk*tif … feel … kwar*tee‣r* *al*sOf …
 - Wie was de dader?
   it: Chi era l'assassino?
   pron.it: … *da‣*dër
+  en: Who was the culprit?
+  pron.en: … *da‣*dër
 - Dat weet ik niet. Ik sliep al, want het was volgens mij al heel laat.
   it: Non lo so. Dormivo già, perché secondo me era già molto tardi.
   pron.it: … slip …
+  en: I don't know. I was already asleep, because it was already very late, as far as I can tell.
+  pron.en: … sleep …
 - Dan heeft u geen alibi.
   it: Allora lei non ha un alibi.
   pron.it: … *a‣*libi
+  en: Then you have no alibi.
+  pron.en: … *a‣*leebee
 
 sounds.it:
 1. Praatte e zette si dicono con una sola t: pra‣të e zètë, la e finale diventa ë, come in luisterde e in belde.
+
+sounds.en:
+1. The letters tt in praatte are said as one t, and the final -e of the simple past is the weak ë: praatte is *pra‣*të, belde is *behl*dë, luisterde is *lœï*stërdë.
 
 notes.it:
 1. Waar was u gisteravond om negen uur?: was è l'imperfetto di zijn, "era", e gisteravond è "ieri sera", come gisteren (lezione 29); u è il lei, perché il commissario non conosce l'uomo.
@@ -72,26 +108,45 @@ notes.it:
 6. Ik viel in slaap. Ik sliep al: vallen e slapen all'imperfetto cambiano vocale (viel, sliep): li ritrovi nella lezione 46, e tutti insieme nel ripasso della lezione 49.
 7. Dan heeft u geen alibi: dan apre la frase e il verbo heeft va al secondo posto; geen (lezione 17) nega un sostantivo senza articolo, come nella lezione 6 (het zijn geen koekjes).
 
+notes.en:
+1. Waar was u gisteravond om negen uur?: was is the simple past of zijn, "was", as in English. Gisteravond is "last night", as gisteren is "yesterday" (lesson 29). U is the polite "you" (lesson 1, dank u wel): the detective speaks formally to the man.
+2. Ik was aan het koken: aan het with the infinitive shows that the action is going on, so ik was aan het koken is "I was (busy) cooking", as ik ben aan het koken is "I'm (busy) cooking".
+3. Daarna belde ik mijn moeder: belde is the simple past of bellen, "to ring" someone. The stem bel ends in l, so the ending is -de: belde.
+4. Hoe lang praatte u?: praten is "to talk", and praatte is "talked". The stem praat ends in t, a letter of 't kofschip (t, k, f, s, ch, p), so the ending is -te; after the other consonants it is -de, as in belde (note 3).
+5. Toen stopte ze. Ik zette de televisie aan: toen marks one moment in the past, here "at that point", as in lesson 38 (Toen had ik lang haar). Aan goes to the end: zetten with aan is "to switch on", like the English phrasal verb switch on, and it stays at the end of the main clause: ik zette de televisie aan, "I switched the television on".
+6. Ik viel in slaap. Ik sliep al: vallen and slapen change their vowel in the simple past (viel, sliep), as English does in fall, fell and sleep, slept. In slaap has no article, as in English "to fall asleep". Al means "already": ik sliep al is "I was already asleep".
+7. Dan heeft u geen alibi: dan is "then" and opens the sentence, so the verb heeft is in second place, before u. Geen means "no" or "not any" before a noun with no article: geen alibi is "no alibi", as het zijn geen koekjes in lesson 6 ("they are not biscuits").
+
 ex1:
 - Ik was thuis.
   it: Ero a casa.
+  en: I was at home.
 - Wat zag je gisteravond?
   it: Che cosa hai visto ieri sera?
+  en: What did you see last night?
 - Zij sliep al om negen uur.
   it: Dormiva già alle nove.
+  en: She was already asleep at nine o'clock.
 - Ze praatte twee uur.
   it: Parlava per due ore.
+  en: She talked for two hours.
 - Daarna zette hij de televisie aan.
   it: Poi accese la televisione.
+  en: After that he switched on the television.
 
 ex2:
 - Ik [was] thuis.
   it: Ero a casa.
+  en: I was at home.
 - De kat [sliep] op de bank.
   it: Il gatto dormiva sul divano.
+  en: The cat slept on the sofa.
 - Om negen uur [stopte] ze met praten.
   it: Alle nove smise di parlare.
+  en: At nine o'clock she stopped talking.
 - Hij [zette] de verwarming aan.
   it: Accese il riscaldamento.
+  en: He switched on the heating.
 - Wie [was] de man met de kat?
   it: Chi era l'uomo con il gatto?
+  en: Who was the man with the cat?

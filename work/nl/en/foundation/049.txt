@@ -6,45 +6,59 @@ bases: it en
 kind: revision
 numeral: Negenenveertigste les
 numeral.pron.it: neχënën*ve‣r*tëχstë lès
+numeral.pron.en: nayχënën*vay‣r*tëχstë lehss
 title: Herhaling
 title.it: Ripasso
+title.en: Revision
 
 dialogue:
 - Goedemorgen! Wat een weer.
   it: Buongiorno! Che tempo!
+  en: Good morning! What weather.
   refs: 1 31 38
 - Ja. Ik ben gisteren de hele dag thuisgebleven.
   it: Sì. Ieri sono rimasto a casa tutto il giorno.
+  en: Yes. I stayed at home all day yesterday.
   refs: 29 31 35
 - Wat heb je dan gedaan?
   it: E allora che cosa hai fatto?
+  en: What did you do, then?
   refs: 13 31
 - Ik heb gekookt en een film gekeken.
   it: Ho cucinato e ho guardato un film (ho cucinato e un film guardato).
+  en: I cooked and watched a film.
   refs: 31
 - Ik ook. Maar toen ik klein was, was het altijd mooi weer op vakantie.
   it: Anch'io. Ma quando ero piccolo il tempo era sempre bello in vacanza.
+  en: Me too. But when I was small, the weather was always beautiful on holiday.
   refs: 9 38 45 46
 - Echt? Waar gingen jullie dan naartoe?
   it: Davvero? Dove andavate, allora?
+  en: Really? Where did you go, then?
   refs: 9 18 32 46
 - Elke zomer met de auto ver weg.
   it: Ogni estate, in macchina, lontano (ogni estate con la macchina lontano via).
+  en: Every summer, by car, far away.
   refs: 4 16 18 46
 - Vroeger was alles beter, hè?
   it: Una volta era tutto meglio, eh?
+  en: In the old days everything was better, wasn't it?
   refs: 13 38
 - Ja. En het weer was toen altijd goed.
   it: Sì. E il tempo, allora, era sempre bello.
+  en: Yes. And the weather was always good back then.
   refs: 3 9 38
 - Waar was dat dan precies?
   it: Dove era, esattamente?
+  en: Where was that exactly, then?
   refs: 4 37 38
 - Aan de zee. Dat weet je toch?
   it: Sul mare (al mare). Lo sai, no?
+  en: At the seaside. You know that, don't you?
   refs: 8 9 15
 - Ja, toen gingen jullie naar Italië.
   it: Ah, allora andavate in Italia.
+  en: Oh yes, you went to Italy back then.
   refs: 32 38 46
 
 notes.it:
@@ -136,5 +150,97 @@ De melk ligt op de bank (lezione 30); de fles staat op tafel (lezione 48); de br
 
 Hai chiuso la settimana: quello che hai incontrato dalla lezione 43 in poi lo ritroverai parlando, e le tabelle restano qui per quando hai un dubbio.
 
+notes.en:
+You have done forty-eight lessons. Most of the grammar of these weeks is here, but you do not need to learn it by heart: the tables are there for when you have a doubt, and doubt is normal. The language is fixed by speaking it.
+
+1. The simple past: regular and irregular (lessons 31, 32, 41, 43, 46)
+
+| Infinitive | Stem | Singular | Plural | Lesson |
+|---|---|---|---|---|
+| praten (to talk) | praat | praatte | praatten | 43 |
+| luisteren (to listen) | luister | luisterde | luisterden | 43 |
+| stoppen (to stop) | stop | stopte | stopten | 43 |
+| bellen (to ring) | bel | belde | belden | 43 |
+| regenen (to rain) | regen | regende | regenden | 31 |
+
+A stem ending in t, k, f, s, ch or p takes -te and -ten (praatte); the others take -de and -den (belde, regenden). Dutch calls this rule 't kofschip, from the letters t, k, f, s, ch, p.
+
+| Infinitive | Singular | Plural | Lesson |
+|---|---|---|---|
+| zijn (to be) | was | waren | 31 |
+| hebben (to have) | had | hadden | 31 |
+| komen (to come) | kwam | kwamen | 41 |
+| gaan (to go) | ging | gingen | 32 |
+| lopen (to walk) | liep | liepen | 46 |
+| zien (to see) | zag | zagen | 43 |
+| vallen (to fall) | viel | vielen | 43 |
+| slapen (to sleep) | sliep | sliepen | 43 |
+
+Irregular forms are not made from the stem: learn them with the verb.
+
+2. Perfect or simple past? (lessons 31, 38, 43)
+
+| Use | Dutch | English |
+|---|---|---|
+| a finished action, told as a recent fact | Ik heb gekookt (31) | I cooked |
+| a state or description of the past | Toen had ik lang haar (38) | Back then I had long hair |
+| actions in a story, one after another | Toen stopte ze. Ik zette de televisie aan (43) | At that point she stopped. I switched on the television. |
+| a habit of the past | Er was ijs op de grachten. Elke winter (38) | There was ice on the canals. Every winter. |
+
+English uses the simple past for all four rows, so the difference is in Dutch: the perfect is the usual past for a finished action, and the simple past is the past of descriptions, habits and stories. Ik heb gekookt is "I cooked", where Dutch has a perfect.
+
+3. Als, wanneer, toen, of (lessons 33, 38, 44, 46, 48)
+
+| Word | Means | Example | Lesson |
+|---|---|---|---|
+| als | "if"; "when", for what repeats or lies ahead | Als het mooi weer is, gaan we naar het strand | 44 |
+| wanneer | "when", in a question or a clause | Wanneer is die toets? / Weet jij wanneer we vertrekken? | 33, 48 |
+| toen (conjunction) | "when", for one moment or period of the past; the verb goes to the end | Toen ik klein was, liep ik elke dag naar school | 46 |
+| toen (adverb) | "back then"; the verb stays second | Toen had ik lang haar | 38 |
+| of | "if", "whether", in indirect questions | Weet jij of de sleutels in de keuken liggen? | 48 |
+
+After als and of the verb goes to the end of its clause. When the als clause comes first, the main clause starts with its verb: als het mooi weer is, gaan we naar het strand. Toen as a conjunction also sends the verb to the end; toen as an adverb is "back then" and keeps the verb second. English says "when" for als, wanneer and toen alike, and "if" for als and of; Dutch chooses by meaning. It uses als for what repeats or lies ahead, wanneer in questions, and toen for one moment in the past.
+
+4. Reflexive verbs: zich vervelen, "to get bored" (lessons 44, 45)
+
+| Person | Reflexive pronoun | Present of vervelen | English |
+|---|---|---|---|
+| ik (I) | me | ik verveel me | I get bored |
+| jij (you) | je | jij verveelt je | you get bored |
+| u (you, formal) | zich | u verveelt zich | you get bored |
+| hij, zij, het (he, she, it) | zich | hij verveelt zich | he, she or it gets bored |
+| wij (we) | ons | wij vervelen ons | we get bored |
+| jullie (you, plural) | je | jullie vervelen je | you get bored |
+| zij (they) | zich | zij vervelen zich | they get bored |
+
+English leaves the pronoun out of many of these: verveel me is "I get bored", with no pronoun, and zich aankleden is "get dressed" (lesson 45). Dutch and English do not always agree: opstaan, "to get up" (lesson 16), has no pronoun in either language. Reflexive verbs take hebben in the perfect, as in ik heb me al gewassen (lesson 45), which English says in the simple past: "I already washed".
+
+5. The diminutive: -je, -tje, -pje, -etje (lessons 1, 6, 29, 31, 47)
+
+| Rule | Example | Lesson |
+|---|---|---|
+| -je, the most common | kop → kopje; koek → koekje | 1, 6 |
+| -tje after a long vowel with l, n or r, and after -el, -en, -er | paal → paaltje; bier → biertje; tafel → tafeltje | 29, 47 |
+| -pje after m, when a long vowel, l or r comes before it | film → filmpje | 31 |
+| -etje after a short vowel and l, m, n, r or ng | bol → bolletje | 47 |
+| -ing → -inkje | rekening → rekeninkje | 47 |
+
+Every diminutive is a het-word: het kopje, het biertje, het bolletje. English has only a few diminutives (-let, -ie), and koekje is a word English took from Dutch: "cookie". The Dutch -je marks small things, but also friendliness: een biertje is "a beer", said among friends.
+
+6. Liggen, staan, zitten: where things are (lessons 19, 30, 48)
+
+| Verb | Used for | ik | jij | u, hij, zij, het | wij |
+|---|---|---|---|---|---|
+| liggen (to lie) | a thing lying flat or resting | lig | ligt (lig je) | ligt | liggen |
+| staan (to stand) | a thing upright or standing | sta | staat (sta je) | staat | staan |
+| zitten (to sit) | a thing sitting, or sitting on or in something | zit | zit (zit je) | zit | zitten |
+
+English usually says just "is" or "are" for all three, and Dutch chooses the verb by how the thing is placed: De melk ligt op de bank (lesson 30), "the milk is lying on the sofa"; De fles staat op tafel (lesson 48), "the bottle is standing on the table"; Die zit op je neus (lesson 48), "it's sitting on your nose"; Ga zitten (lesson 19), "sit down".
+
+The week ends here: the simple past, als, toen and of, and the reflexive verbs should now be familiar, and the tables stay here for when you have a doubt.
+
 aside.it:
 Con la lezione 50 comincia la seconda onda: le istruzioni sono lì.
+
+aside.en:
+The second wave starts in lesson 50: the instructions are there.

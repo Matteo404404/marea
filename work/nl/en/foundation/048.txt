@@ -5,8 +5,10 @@ bases: it en
 == 48 A2
 numeral: Achtenveertigste les
 numeral.pron.it: aχtën*ve‣r*tëχstë lès
+numeral.pron.en: aχtën*vay‣r*tëχstë lehss
 title: Weet jij of ...?
 title.it: Sai se ...?
+title.en: Do you know if ...?
 
 voices: f m f m f m f m f m f m
 
@@ -14,39 +16,63 @@ dialogue:
 - Weet jij of de sleutels in de keuken liggen?
   it: Sai se le chiavi sono in cucina (sai se le chiavi giacciono in cucina)?
   pron.it: … *slø‣*tëls …
+  en: Do you know if the keys are lying in the kitchen?
+  pron.en: … *slø‣*tëls …
 - Ik weet niet of ze daar liggen. Ik kijk wel even, misschien in mijn jas.
   it: Non so se sono lì. Guardo un attimo, forse nella giacca.
+  en: I don't know if they're lying there. I'm having a quick look, maybe in my coat.
 - En de fles water? Staat die in de koelkast?
   it: E la bottiglia d'acqua? È in frigo (sta in frigo)?
   pron.it: … flès *wa‣*tër sta‣ …
+  en: And the bottle of water? Is it standing in the fridge?
+  pron.en: … flehss *wa‣*tër sta‣ …
 - Die staat op tafel. Ik heb hem daar net zelf neergezet.
   it: È sul tavolo (quella sta sul tavolo). L'ho messa lì io poco fa.
   pron.it: … *ne‣r*χëzèt
+  en: It's standing on the table. I just put it down there myself.
+  pron.en: … *nay‣r*χëzeht
 - Weet jij ook of de melk in de koelkast staat?
   it: Sai anche se il latte è in frigo?
+  en: Do you know if the milk is standing in the fridge too?
 - Dat weet ik niet, ik heb die niet gezien. Ik ga zo even kijken.
   it: Non lo so, non l'ho visto (lett.: non so, non l'ho visto). Vado a guardare tra poco.
   pron.it: … *kèi*kë
+  en: I don't know, I didn't see it. I'm going to have a look in a minute.
+  pron.en: … *kehï*kë
 - Weet jij wanneer we vertrekken?
   it: Sai quando partiamo?
+  en: Do you know when we're leaving?
 - Om half negen. Dat weet ik wel! Dat heb ik net nog gezien, en ik probeer het niet te vergeten.
   it: Alle otto e mezza (a mezza nove). Lo so benissimo (questo so bene)! L'ho visto poco fa, e cerco di non dimenticarlo.
   pron.it: … pro*bIr* …
+  en: At half past eight. That I do know! I just saw that, and I'm trying not to forget it.
+  pron.en: … proh*bir* …
 - En weet je waar mijn bril is?
   it: E sai dove sono i miei occhiali?
   pron.it: … brIl …
+  en: And do you know where my glasses are?
+  pron.en: … bril …
 - Ik weet niet waar hij is. Ben je hem kwijt? Dan gaan we samen zoeken.
   it: Non so dov'è. L'hai perso? (sei lui perso?) Allora cerchiamo insieme.
   pron.it: … kwèit … *sa‣*më …
+  en: I don't know where they are. Have you lost them? Then we're going to look for it together.
+  pron.en: … kwehït … *sa‣*më …
 - Ja, ik heb overal gezocht. Ik heb hem nog niet gevonden.
   it: Sì, ho cercato dappertutto. Non l'ho ancora trovato.
   pron.it: … ovë*ral* χë*zoχt* … χë*von*dë
+  en: Yes, I looked everywhere. I haven't found them yet.
+  pron.en: … ohvë*ral* χë*zOχt* … χë*vOn*dë
 - Die zit op je neus.
   it: Ce l'hai sul naso (quello siede sul tuo naso)!
   pron.it: … zIt … nø‣s
+  en: They're sitting on your nose.
+  pron.en: … zit … nø‣ss
 
 sounds.it:
 1. La eu di neus si dice nø‣s: labbra arrotondate, come la eu francese di deux; in italiano non c'è un suono uguale.
+
+sounds.en:
+1. The eu of neus is ø‣: round your lips as for oh and say it with the tongue as for ay, a vowel English does not have: neus is nø‣ss.
 
 notes.it:
 1. Weet jij of de sleutels in de keuken liggen?: of, "se" in una domanda inserita in un'altra frase, non è la o italiana; il verbo va in fondo, come in ik weet niet of ik kom (lezione 41). Weten è sapere un fatto (lezione 15).
@@ -57,26 +83,45 @@ notes.it:
 6. Ik weet niet waar hij is: waar, "dove", l'hai già incontrato nella lezione 18; in una domanda indiretta il verbo va in fondo, come in weet jij of ... liggen?
 7. Die zit op je neus: zitten si dice anche di una cosa che sta addosso o dentro qualcosa, come de bril, gli occhiali; bril vuol dire occhiali, non "brillo". Nota che bril è singolare: waar is mijn bril? è "dove sono i miei occhiali?", e lo riprendi con hij o die.
 
+notes.en:
+1. Weet jij of de sleutels in de keuken liggen?: of, "if", opens a question inside a sentence, and the Dutch verb goes to the end: liggen. English puts "are lying" straight after "the keys": "Do you know if the keys are lying in the kitchen?" Weten is "to know" a fact.
+2. De sleutels liggen in de keuken: liggen is "to lie", for things lying flat or resting, as in De melk ligt op de bank (lesson 30), "the milk is lying on the sofa". Sleutels, "keys", is the plural of sleutel (lesson 33).
+3. Staat die in de koelkast?: staan is "to stand", for things upright, such as a bottle. Die is "it": de fles is a de-word, so it is die, and English "it".
+4. Weet jij wanneer we vertrekken?: wanneer in a question inside a sentence means "when", and the verb goes to the end: vertrekken, "to leave" (lesson 44).
+5. Om half negen. Dat weet ik wel!: half negen is "half past eight": Dutch counts towards the next hour, as half tien is "half past nine" (lesson 14). Wel adds emphasis: "That I do know!"
+6. Ik weet niet waar hij is: waar, "where", as in Waar is die? (lesson 24). In a question inside a sentence the verb goes to the end: is. Hij stands for bril, a de-word.
+7. Die zit op je neus: zitten is "to sit", said of things that sit on or in something, like glasses on a nose. Bril is singular in Dutch, so it is hij or die; English "glasses" is plural, so the English lines say "they" and "them".
+
 ex1:
 - Weet jij waar mijn sleutel is?
   it: Sai dov'è la mia chiave?
+  en: Do you know where my key is?
 - Ik weet niet of de fles op tafel staat.
   it: Non so se la bottiglia è sul tavolo.
+  en: I don't know if the bottle is standing on the table.
 - De fles staat op tafel.
   it: La bottiglia è sul tavolo.
+  en: The bottle is standing on the table.
 - Waar is mijn bril?
   it: Dove sono i miei occhiali?
+  en: Where are my glasses?
 - Ik weet niet wanneer de bus komt.
   it: Non so quando arriva l'autobus.
+  en: I don't know when the bus is coming.
 
 ex2:
 - Weet jij [of] de sleutels op tafel liggen?
   it: Sai se le chiavi sono sul tavolo?
+  en: Do you know if the keys are lying on the table?
 - De fles [staat] in de koelkast.
   it: La bottiglia è in frigo.
+  en: The bottle is standing in the fridge.
 - Ik weet niet [waar] mijn sleutels zijn.
   it: Non so dove siano le mie chiavi.
+  en: I don't know where my keys are.
 - Weet jij [wanneer] hij komt?
   it: Sai quando viene?
+  en: Do you know when he's coming?
 - Mijn bril [zit] op mijn neus.
   it: Ho gli occhiali sul naso.
+  en: My glasses are sitting on my nose.

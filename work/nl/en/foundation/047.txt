@@ -5,8 +5,10 @@ bases: it en
 == 47 A2
 numeral: Zevenenveertigste les
 numeral.pron.it: zevënën*ve‣r*tëχstë lès
+numeral.pron.en: zayvënën*vay‣r*tëχstë lehss
 title: Een rekeninkje?
 title.it: Un conticino?
+title.en: A little bill?
 
 voices: f m f m f m f m f m f m f m m f
 
@@ -14,52 +16,85 @@ dialogue:
 - Een tafeltje voor twee?
   it: Un tavolino per due?
   pron.it: … *ta‣*fëlcë …
+  en: A little table for two?
+  pron.en: … *ta‣*fëlchë …
 - Ja, graag. Bij het raam. Dan zie ik de mensen op de fiets, dat vind ik geweldig.
   it: Sì, volentieri. Vicino alla finestra. Così vedo la gente in bici (lett.: vedo le persone sulla bici). Lo trovo fantastico.
   pron.it: … ra‣m …
+  en: Yes, please. By the window. Then I see the people on bikes, I think that's wonderful.
+  pron.en: … ra‣m …
 - Dat kan. Gaat u maar zitten. Ik kom zo even terug.
   it: Certo. Si accomodi pure (vada pure a sedere). Torno subito (vengo tra poco un momento indietro).
+  en: Certainly. Go ahead and sit down. I'm coming back in a minute.
 - Dank u wel, we zitten hier heel prettig.
   it: Grazie, qui stiamo davvero bene.
   pron.it: … *prè*tëχ
+  en: Thank you, we're very comfortable here.
+  pron.en: … *preh*tëχ
 - Wat wilt u drinken?
   it: Cosa desidera da bere?
   pron.it: … wIlt …
+  en: What would you like to drink?
+  pron.en: … wilt …
 - Een kopje thee en een biertje. Voor mijn vrouw hetzelfde.
   it: Una tazza di tè e una birra (una tazzina di tè e una birretta). Per mia moglie lo stesso.
   pron.it: … *bi‣r*cë …
+  en: A cup of tea and a beer. The same for my wife.
+  pron.en: … *bee‣r*chë …
 - Iets erbij?
   it: Qualcos'altro? (qualcosa in più?)
   pron.it: … èr*bèi*
+  en: Anything to go with that?
+  pron.en: … ehr*behï*
 - Wat heeft u vandaag?
   it: Cosa c'è oggi? (lett.: cosa ha lei oggi?)
   pron.it: … van*da‣χ*
+  en: What have you got today?
+  pron.en: … van*da‣χ*
 - Appeltaart, en die maken we zelf in onze eigen keuken. Ik breng hem zo. Het spijt me, de andere taart is op.
   it: Torta di mele, la facciamo noi in cucina. Gliela porto subito. Mi dispiace, l'altra torta è finita.
   pron.it: *a*pëltart … *ma‣*kë … zèlf … *èi*χë … brèng …
+  en: Apple tart, and we make that ourselves in our own kitchen. I'm bringing it in a minute. I'm sorry, the other tart's all gone.
+  pron.en: *a*pëltart … *ma‣*kë … zehlf … *ehï*χë … brehng …
 - Een stukje appeltaart, alstublieft.
   it: Una fetta di torta di mele, per favore (un pezzettino di torta di mele).
   pron.it: … *stœk*yë *a*pëlta‣rt …
+  en: A slice of apple tart, please.
+  pron.en: … *stœk*yë *a*pëltart …
 - Met slagroom, of zonder?
   it: Con la panna, o senza?
   pron.it: … *son*dër
+  en: With whipped cream, or without?
+  pron.en: … *sOn*dër
 - Een klein beetje.
   it: Solo un pochino.
+  en: A little bit.
 - En een bolletje ijs bij de taart?
   it: E una pallina di gelato con la torta? (lett.: vicino alla torta?)
   pron.it: … *bo*lècë …
+  en: And a scoop of ice cream with the tart?
+  pron.en: … *bO*lehchë …
 - Een heel klein bolletje, want de taart is al zoet genoeg.
   it: Una pallina piccolissima, perché la torta è già abbastanza dolce.
   pron.it: … zut …
+  en: A very small scoop, because the tart is sweet enough already.
+  pron.en: … zoot …
 - Mag ik dan een rekeninkje? Het was een heel fijne middag.
   it: Allora posso avere un conticino? È stato un pomeriggio molto piacevole.
   pron.it: … *re‣*kënInkyë … *mI*daχ
+  en: May I have a little bill, then? It was a very lovely afternoon.
+  pron.en: … *ray‣*këninkyë … *mi*daχ
 - Een rekening, meneer. Die is niet klein.
   it: Il conto, signore. Non è piccolo.
   pron.it: … *re‣*kënIng …
+  en: A bill, sir. It isn't small.
+  pron.en: … *ray‣*këning …
 
 sounds.it:
 1. La -tje finale si dice c dolce, come la c di cena e non quella di casa: *ta‣*fëlcë, *bi‣r*cë.
+
+sounds.en:
+1. The letters -tje at the end of a word are said ch, as in church, and nothing else: tafeltje is *ta‣*fëlchë, biertje is *bee‣r*chë.
 
 notes.it:
 1. Een tafeltje, een kopje, een biertje, een stukje, een bolletje, een rekeninkje: sono tutti diminutivi in -je o -tje, e ogni diminutivo è una parola het (lezione 1: kopje; la regola completa nella lezione 49).
@@ -70,29 +105,51 @@ notes.it:
 6. Een heel klein bolletje: heel, "molto", come in heel mooi (lezione 5); klein, "piccolo", ripetuto, come dice chi vuole poco.
 7. Mag ik dan een rekeninkje?: mag ik, "posso", chiede un permesso (lezione 24); rekeninkje è il diminutivo di rekening, il conto: -ing diventa -inkje. La battuta: il conto non è piccolo.
 
+notes.en:
+1. Een tafeltje, een kopje, een biertje, een stukje, een bolletje, een rekeninkje: all are diminutives, ending in -je, -tje or -inkje, and each is a het-word. The ending makes a thing small, but Dutch uses it for things that are not small too: een biertje is "a beer". Kopje is from lesson 1.
+2. Bij het raam: bij means "by" here, and the window, het raam, is a het-word.
+3. Gaat u maar zitten: with u the verb comes first, and u follows it, as in a question. Maar softens the order into an invitation: "go ahead and sit down".
+4. Iets erbij: iets means "anything" in a question, as here. Erbij, "with it" or "with that", is an adverb and goes to the end of the sentence: "Anything to go with that?"
+5. Met slagroom. Een klein beetje: slagroom, "whipped cream", is from lesson 25 (Met slagroom, heel veel). Een beetje, "a little bit", is from lesson 11 (Ja, een beetje).
+6. Een heel klein bolletje: heel means "very" before an adjective, as in heel mooi (lesson 5). Heel klein repeats the idea of small for emphasis.
+7. Mag ik dan een rekeninkje?: mag ik, "may I", asks permission, as in Mag ik mijn fiets hier zetten? (lesson 24). Rekeninkje is the diminutive of rekening, "bill": -ing becomes -inkje. The waiter answers: Die is niet klein, "it isn't small", so the joke is that a little bill is not small.
+
 ex1:
 - Een tafeltje voor één persoon, alstublieft.
   it: Un tavolino per una persona, per favore.
+  en: A little table for one, please.
 - Ik neem een stukje appeltaart.
   it: Prendo una fetta di torta di mele.
+  en: I'm having a slice of apple tart.
 - Dat is een klein bolletje ijs.
   it: Questa è una pallina piccola di gelato.
+  en: That's a small scoop of ice cream.
 - Een kopje koffie en een biertje, alstublieft.
   it: Una tazza di caffè e una birra, per favore.
+  en: A cup of coffee and a beer, please.
 - De rekening is niet klein.
   it: Il conto non è piccolo.
+  en: The bill isn't small.
 
 ex2:
 - Een [tafeltje] bij het raam, alstublieft.
   it: Un tavolino vicino alla finestra, per favore.
+  en: A little table by the window, please.
 - Een [kopje] koffie, alstublieft.
   it: Una tazza di caffè, per favore.
+  en: A cup of coffee, please.
 - Met [slagroom]?
   it: Con la panna?
+  en: With whipped cream?
 - Een heel klein [stukje], alstublieft.
   it: Una fetta piccolissima, per favore.
+  en: A very small slice, please.
 - Mag ik de [rekening], alstublieft?
   it: Posso avere il conto, per favore?
+  en: May I have the bill, please?
 
 culture.it:
 In un caffè olandese si chiede il conto al cameriere quando si è finito, e quasi tutti pagano con la pinpas, la carta di debito; la mancia non è obbligatoria, ma è normale arrotondare. Prima di mangiare si dice Eet smakelijk!, buon appetito.
+
+culture.en:
+In a Dutch café you ask the waiter for the bill when you have finished, and paying by pinpas, the debit card, is very common. A tip is not compulsory, but rounding up the bill is normal. Before a meal people say Eet smakelijk!, "enjoy your meal".
