@@ -195,3 +195,11 @@ content/nl/appendix-foundation.en.txt and appendix-perfectionnement.en.txt): one
   between near-synonyms).
 - The first lessons bridge from the end of Perfectionnement (C1); the tasks and rubrics then
   rise towards C2.
+
+## Rules added after week 1 (lessons 3–7)
+
+- A Dutch indicative after alsof is the English subjunctive in every line, exercise and note ("as if it were nothing", "as if she already knew it", "as if he had"); als keeps one word through a lesson ("if" in all, or "when" in all).
+- A pronoun for a role or an unnamed speaker is never invented: no "he" for the speaker of a toast, no "themselves" for de trainer (rephrase: "has become resigned"), no "father-in-law" for Henk when the Dutch only says Henk.
+- Never write "English does the same", "has the same flatness / irony / formula" or "English keeps the same stiffness" for a note's point unless the exact sentence is checked; cut the sentence instead. A note never explains the translation's own word ("pop is translated figure"): use the English term (a doll, a cash machine) and state the fact.
+- One English verb per Dutch verb, also for achten ("regard") against beschouwen ("consider"), ergens voor staan ("stand for") against ergens achter staan ("stand behind"), gesprek ("talk" everywhere, title included); do not add "so", "went on", "company", "whole" the Dutch lacks.
+- A revision table's "Lesson" column names the lesson where the quoted words first stand: a quote that exists only in the revision's own dialogue is "7", not the lesson of the idea; a sentence under the table says only what holds for every row.
