@@ -5,8 +5,10 @@ bases: it en
 == 37 A2
 numeral: Zevenendertigste les
 numeral.pron.it: zevënën*dèr*tëχstë lès
+numeral.pron.en: zayvënën*dehr*tëχstë lehss
 title: Je hebt gelijk
 title.it: Hai ragione
+title.en: You're right
 
 voices: f m f m f m f m f m f m
 
@@ -14,42 +16,69 @@ dialogue:
 - Ik denk dat Amsterdam mooier is dan Rotterdam, dat is toch duidelijk?
   it: Penso che Amsterdam sia più bella di Rotterdam, è chiaro, no?
   pron.it: … *mo‣*yër … rotër*dam* … *dœi*dëlëk
+  en: I think Amsterdam is more beautiful than Rotterdam, that's clear, isn't it?
+  pron.en: … *moh‣*yër … rOtër*dam* … *dœï*dëlëk
 - Rotterdam is moderner, met al die nieuwe gebouwen, die zien er echt mooi uit.
   it: Rotterdam è più moderna, con tutti quei palazzi nuovi, che hanno davvero un bell'aspetto.
   pron.it: … mo*dèr*nër … *ni*wë χë*bau*ë … zin …
+  en: Rotterdam is more modern, with all those new buildings, which really look beautiful.
+  pron.en: … moh*dehr*nër … *nee*wë χë*bow*ë … zeen …
 - Amsterdam is ouder, dat zie je aan de huizen en aan de grachten.
   it: Amsterdam è più antica, si vede dalle case e dai canali (lo vedi dalle case).
   pron.it: … *au*dër … *hœi*zë … *χraχ*të
+  en: Amsterdam is older, you can see that from the houses and the canals.
+  pron.en: … *ow*dër … *hœï*zë … *χraχ*të
 - De haven van Rotterdam is groter, en belangrijker voor het hele land.
   it: Il porto di Rotterdam è più grande, e più importante per tutto il paese.
   pron.it: … *ha‣*vë … *χro‣*tër … bë*lang*rèikër … lant
+  en: The port of Rotterdam is bigger, and more important for the whole country.
+  pron.en: … *ha‣*vë … *χroh‣*tër … bë*lang*rehïkër … lant
 - Amsterdam is duurder, veel duurder dan Utrecht en Rotterdam.
   it: Amsterdam è più cara, molto più cara di Utrecht e di Rotterdam.
   pron.it: … *dü‣r*dër …
+  en: Amsterdam is more expensive, much more expensive than Utrecht and Rotterdam.
+  pron.en: … *dü‣r*dër …
 - Daar heb je gelijk in, dat geef ik toe.
   it: Su questo hai ragione, lo ammetto. (Là hai ragione in questo.)
   pron.it: … χë*lèik* … χe‣f … tu
+  en: You're right there, I admit it.
+  pron.en: … χë*lehïk* … χay‣f … too
 - En de grachten, die zijn toch prachtig om langs te fietsen?
   it: E i canali, non sono bellissimi da percorrere in bici?
   pron.it: … *praχ*tëχ … langs …
+  en: And the canals, they're gorgeous to cycle along, aren't they?
+  pron.en: … *praχ*tëχ … langs …
 - Ja, dat vind ik ook, maar niet als het regent.
   it: Sì, anch'io lo trovo, ma non quando piove.
   pron.it: … *re‣*χënt
+  en: Yes, I think so too, but not when it rains.
+  pron.en: … *ray‣*χënt
 - Waar woon jij eigenlijk?
   it: Ma tu dove abiti, in realtà?
   pron.it: … *èi*χënlëk
+  en: Where do you actually live?
+  pron.en: … *ehï*χënlëk
 - In Utrecht, vlak bij het station, en het is er rustig, een fijne plek.
   it: A Utrecht, vicino alla stazione, ed è tranquilla, un posto piacevole (lett. un posto fine).
   pron.it: … vlag … *fèi*në …
+  en: In Utrecht, right by the station, and it's quiet there, a lovely place.
+  pron.en: … vlag … *fehï*në …
 - Utrecht? Dat is niet oud en niet modern.
   it: Utrecht? Non è né antica né moderna.
   pron.it: … mo*dèrn*
+  en: Utrecht? That's neither old nor modern.
+  pron.en: … moh*dehrn*
 - Dat is het beste: precies ertussenin.
   it: È la cosa migliore: proprio in mezzo.
   pron.it: … *bè*stë prë*ssis* èrtœssë*nIn*
+  en: That's the best: exactly in between.
+  pron.en: … *beh*stë prë*sseess* ehrtœssë*nin*
 
 sounds.it:
 1. La -er finale del comparativo non è la r italiana: la r dopo una vocale è appena accennata, e la e diventa ë (mooier, ouder, groter).
+
+sounds.en:
+1. The -er at the end of a comparative is said with its r, where many English speakers drop it, and its e is the weak ë: *moh‣*yër (mooier), *ow*dër (ouder), *χroh‣*tër (groter).
 
 notes.it:
 1. Ik denk dat Amsterdam mooier is dan Rotterdam: dat introduce una frase secondaria, e il verbo, is, va alla fine. Lo vedremo bene nella lezione 39, con ik denk dat het gaat regenen.
@@ -60,30 +89,52 @@ notes.it:
 6. Dat is het beste: het beste, "il migliore", è un superlativo, e lo vedremo per intero nella lezione 40.
 7. Ertussenin vuol dire "proprio in mezzo", da tussen, "tra": la battuta è che la scelta migliore è quella a metà tra Amsterdam e Rotterdam, cioè nessuna delle due.
 
+notes.en:
+1. Ik denk dat Amsterdam mooier is dan Rotterdam: dat opens a subordinate clause, and its verb, is, goes after mooier, where English has "is more beautiful".
+2. Mooier, ouder, groter, moderner, duurder: the comparative adds -er, as English does to "bigger" and "older". Dutch adds it to long adjectives too: moderner, where English says "more modern". Groot loses one o (groter), and duur gets a d (duurder). Dan here means "than", the second half of the comparison; elsewhere dan is "then".
+3. De haven van Rotterdam: haven, "port", is a de-word, so de haven. Van means "of", as in "the port of Rotterdam"; in van mijn man (lesson 12) it means "belonging to".
+4. Daar heb je gelijk in: gelijk hebben is "to be right", with hebben, "to have", where English uses "be": "You're right" is heb je gelijk. Gelijk on its own means "equal" or "the same", and it is not translated that way here.
+5. Waar woon jij eigenlijk?: eigenlijk is "actually", and here it goes at the end of the clause. After waar the verb comes second and the subject after it, with no "do": woon jij, with no -t, as in woon je (lesson 5).
+6. Dat is het beste: het beste is "the best", the superlative of goed, with het and no noun.
+7. Ertussenin is "in between", from tussen, "between"; precies is "exactly". The joke is that the best choice is the one in the middle, which is neither of the two.
+
 ex1:
 - Amsterdam is groter dan Utrecht.
   it: Amsterdam è più grande di Utrecht.
+  en: Amsterdam is bigger than Utrecht.
 - Rotterdam is moderner dan Amsterdam.
   it: Rotterdam è più moderna di Amsterdam.
+  en: Rotterdam is more modern than Amsterdam.
 - Mijn vriend heeft gelijk.
   it: Il mio amico ha ragione.
   pron.it: … χë*lèik* …
+  en: My friend is right.
 - Ik denk dat Utrecht het beste is.
   it: Penso che Utrecht sia la migliore.
+  en: I think Utrecht is the best.
 - Deze fiets is duurder dan die.
   it: Questa bici è più cara di quella.
+  en: This bike is more expensive than that one.
 
 ex2:
 - Deze fiets is [mooier] dan die.
   it: Questa bici è più bella di quella.
+  en: This bike is more beautiful than that one.
 - Rotterdam is [groter] dan Utrecht.
   it: Rotterdam è più grande di Utrecht.
+  en: Rotterdam is bigger than Utrecht.
 - Ik heb [gelijk].
   it: Ho ragione.
+  en: I'm right.
 - Wat doe jij [eigenlijk]?
   it: Ma tu che fai, in realtà?
+  en: What do you actually do?
 - Mijn fiets is niet nieuw en niet [modern].
   it: La mia bici non è nuova e non è moderna.
+  en: My bike is neither new nor modern.
 
 culture.it:
 Amsterdam è la città dei canali: l'anello di canali del Seicento è patrimonio mondiale UNESCO dal 2010. Rotterdam, bombardata nel maggio 1940, è stata ricostruita con edifici moderni, e il suo porto è il più grande d'Europa. Quando qualcuno ha ragione, in olandese si dice semplicemente Je hebt gelijk, "hai ragione".
+
+culture.en:
+Amsterdam is the city of canals: its seventeenth-century ring of canals has been a UNESCO World Heritage Site since 2010. Rotterdam was bombed in May 1940 and rebuilt with modern buildings, and its port is the largest in Europe. When someone is right, the Dutch simply say Je hebt gelijk, "you're right".

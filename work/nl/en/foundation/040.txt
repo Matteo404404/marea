@@ -5,8 +5,10 @@ bases: it en
 == 40 A2
 numeral: Veertigste les
 numeral.pron.it: *ve‣r*tëχstë lès
+numeral.pron.en: *vay‣r*tëχstë lehss
 title: De lekkerste haring
 title.it: L'aringa più buona
+title.en: The loveliest herring
 
 voices: m f m f f m m f m f m f m f m f
 
@@ -14,48 +16,77 @@ dialogue:
 - Twee haringen, alstublieft, en een broodje erbij.
   it: Due aringhe, per favore, e un panino da accompagnare.
   pron.it: … *ha‣*rIngë … *bro‣*cë èr*bèi*
+  en: Two herrings, please, and a roll as well.
+  pron.en: … *ha‣*ringë … *broh‣*chë ehr*behï*
 - Met uitjes?
   it: Con le cipolline?
   pron.it: … *œi*cës
+  en: With onions?
+  pron.en: … *œï*chëss
 - Ja, graag. Is dit de lekkerste haring van de stad?
   it: Sì, grazie. È questa l'aringa più buona della città?
   pron.it: … *lè*kërstë *ha‣*rIng … stat
+  en: Yes, please. Is this the loveliest herring in town?
+  pron.en: … *leh*kërstë *ha‣*ring … stat
 - De lekkerste van het land, meneer, en dat zeg ik niet vaak, echt niet.
   it: La più buona del paese, signore, e non lo dico spesso, davvero no.
+  en: The loveliest in the country, sir, and I don't say that often, really I don't.
 - Hoe eet u hem?
   it: Come la mangia?
   pron.it: … e‣t …
+  en: How do you eat it?
+  pron.en: … ay‣t …
 - Bij de staart, en dan zo naar binnen, in één keer, en dan is hij al op.
   it: Dalla coda, e poi così, giù in gola, in un boccone, e poi è già finita.
   pron.it: … sta‣rt …
+  en: By the tail, and then down it goes, in one go, and then it's already gone.
+  pron.en: … sta‣rt …
 - Ik heb er nog nooit een gegeten, maar ik wil het wel proberen.
   it: Non ne ho mai mangiata una, ma voglio proprio provarla.
+  en: I've never eaten one, but I do want to try it.
 - Dan neemt u er twee.
   it: Allora ne prenda due.
   pron.it: … ne‣mt …
+  en: Then you take two of them.
+  pron.en: … nay‣mt …
 - Hoeveel kosten ze eigenlijk?
   it: Quanto costano, in realtà?
+  en: How much do they actually cost?
 - Drie euro per stuk.
   it: Tre euro al pezzo.
   pron.it: dri … stœk
+  en: Three euros each.
+  pron.en: dree … stœk
 - Ik hoop dat hij net zo lekker is als hij ruikt.
   it: Spero che sia buona come il suo odore.
   pron.it: … rœikt
+  en: I hope it's as lovely as it smells.
+  pron.en: … rœïkt
 - Volgens onze klanten is hij de beste, meneer.
   it: Secondo i nostri clienti è la migliore, signore.
   pron.it: … *on*zë *klan*të …
+  en: According to our customers it's the best, sir.
+  pron.en: … *On*zë *klan*të …
 - Dat is mijn duurste lunch van de week.
   it: Questo è il mio pranzo più caro della settimana.
   pron.it: … *dü‣r*stë lœnsc' … we‣k
+  en: That's my most expensive lunch of the week.
+  pron.en: … *dü‣r*stë lœnsh … way‣k
 - En uw beste.
   it: E anche il suo migliore.
+  en: And your best.
 - Mijn vrouw eet er geen, dat is maar goed ook.
   it: Mia moglie non ne mangia, meno male. (Mia moglie ne mangia nessuna.)
+  en: My wife doesn't eat any, which is just as well.
 - Dan eet u er drie.
   it: Allora ne mangi tre.
+  en: Then you eat three of them.
 
 sounds.it:
 1. La ui di uitjes, come nella parola uit (lezione 2), si dice œi, non come la u italiana; la -st finale di lekkerst si dice tutta, senza una vocale in mezzo.
+
+sounds.en:
+1. The ui of uitjes, as in uit (lesson 2), is said œï, and the -st of lekkerst is said in full, with no vowel between s and t: *œï*chëss (uitjes), *leh*kërst (lekkerst).
 
 notes.it:
 1. De lekkerste haring: lekker, "buono" nel senso del gusto (lezione 3), fa il superlativo con -st e con l'articolo: de lekkerste haring, l'aringa più buona; dopo il verbo, senza nome, si dice het lekkerst: welke appels zijn het lekkerst? (lezione 22).
@@ -67,32 +98,58 @@ notes.it:
 7. Drie euro per stuk: per vuol dire "al", come in twee euro vijftig per kilo (lezione 22); stuk è "pezzo", una parola het.
 8. Dat is mijn duurste lunch van de week, en uw beste: duurste è il superlativo di duur (lezione 37), e beste, "migliore", è il superlativo di goed. Mijn vrouw eet er geen, "non ne mangia", con er geen (lezione 11): la battuta è che, se la moglie non ne mangia, il cliente ne mangia tre.
 
+notes.en:
+1. De lekkerste haring: lekker, "lovely", as in lesson 3, takes -st and the article for the superlative: de lekkerste haring, "the loveliest herring". After the verb, with no noun, it is het lekkerst (lesson 22), "the loveliest".
+2. De lekkerste van het land: van means "of" and names the group you pick from, and English says "in" here: "the loveliest in the country".
+3. Hoe eet u hem?: eten is "to eat". U is the polite "you". Hem is "it" for a de-word, the herring, as in neem hem (lesson 8).
+4. Bij de staart, en dan zo naar binnen: bij de staart is "by the tail". Zo naar binnen, "down it goes", describes the gesture; naar binnen is "inside", as in lesson 32.
+5. Ik heb er nog nooit een gegeten: er stands for haring, and een is "one": "I've never eaten one". Gegeten is the participle of eten, which takes hebben (lesson 32). Nog nooit is "never".
+6. Dan neemt u er twee: with a number, er is "of them", which English often leaves out, as in mag ik er nog een? (lesson 25), "may I have another one?": "then you take two of them".
+7. Drie euro per stuk: per means "a" or "each", as in twee euro vijftig per kilo (lesson 22), "two euros fifty a kilo". Stuk, "piece", is a het-word.
+8. Dat is mijn duurste lunch van de week, en uw beste: duurste is the superlative of duur, "expensive" (lesson 5), and beste, "best", is the superlative of goed. Mijn vrouw eet er geen: er geen means "not any". The joke: if his wife eats none, the customer has to eat three.
+
 ex1:
 - Dit is de duurste fiets van de stad.
   it: Questa è la bici più cara della città.
+  en: This is the most expensive bike in town.
 - Ik eet er geen.
   it: Non ne mangio.
+  en: I don't eat any.
 - Hij heeft er drie gegeten.
   it: Lui ne ha mangiate tre.
+  en: He's eaten three of them.
 - Het is de beste dag van de week.
   it: È il giorno migliore della settimana.
+  en: It's the best day of the week.
 - Ik eet de haring bij de staart.
   it: Mangio l'aringa dalla coda.
+  en: I eat the herring by the tail.
 
 ex2:
 - Dit is de [lekkerste] kaas.
   it: Questo è il formaggio più buono.
+  en: This is the loveliest cheese.
 - Ik heb het nog nooit [gezien].
   it: Non l'ho mai visto.
+  en: I've never seen it.
 - Dat is mijn [duurste] fiets.
   it: Questa è la mia bici più cara.
+  en: That's my most expensive bike.
 - Hij eet er [drie].
   it: Lui ne mangia tre.
+  en: He eats three of them.
 - Ik heb [geen] tijd.
   it: Non ho tempo.
+  en: I have no time.
 
 culture.it:
 Ogni anno, verso fine maggio o a giugno, arriva la stagione dell'Hollandse Nieuwe, l'aringa nuova appena salata. Si mangia cruda, con cipolla tritata, e si tiene per la coda, sollevandola in alto prima di morderla. È un cibo da banco: si mangia in piedi, davanti al banco del pescivendolo.
 
+culture.en:
+Around the end of May or in June each year, the season of the Hollandse Nieuwe begins: the new herring, lightly salted. It is eaten raw, with chopped onion, held by the tail and lifted high before you bite. It is street food: you eat it standing up at the fishmonger's counter.
+
 aside.it:
 Le lezioni si allungano, e tu sai già molto più di quanto pensi. Non avere fretta: ogni frase che capisci è un passo avanti.
+
+aside.en:
+The lessons are getting longer, and you already know much more than you think. Take your time: every sentence you understand is a step forward.

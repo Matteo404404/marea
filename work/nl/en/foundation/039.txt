@@ -5,8 +5,10 @@ bases: it en
 == 39 A2
 numeral: Negenendertigste les
 numeral.pron.it: neχënën*dèr*tëχstë lès
+numeral.pron.en: nayχënën*dehr*tëχstë lehss
 title: Ik denk dat het gaat regenen
 title.it: Penso che pioverà
+title.en: I think it's going to rain
 
 voices: f m f m f m f m f m f m f m
 
@@ -14,44 +16,71 @@ dialogue:
 - Gaan we morgen fietsen, de hele dag, naar de duinen?
   it: Andiamo in bici domani, tutto il giorno, alle dune?
   pron.it: … *dœi*në
+  en: Are we going cycling tomorrow, all day, to the dunes?
+  pron.en: … *dœï*në
 - Dat ligt aan het weer, en dat is moeilijk te zeggen, want het weer is hier altijd anders.
   it: Dipende dal tempo (lett. sta sul tempo), ed è difficile dirlo, perché qui il tempo è sempre diverso.
   pron.it: … *an*dërs
+  en: That depends on the weather, and that's hard to say, because the weather is always different here.
+  pron.en: … *an*dërs
 - Ik hoop op zon, want ik heb al lang niet gefietst.
   it: Spero nel sole, perché è da tanto che non vado in bici.
   pron.it: … ho‣p … χë*fitst*
+  en: I hope for sun, because I haven't cycled for a long time.
+  pron.en: … hoh‣p … χë*feetst*
 - Ik ook. Dan neem ik water en brood mee.
   it: Anch'io. Allora porto acqua e pane.
+  en: Me too. Then I'll take water and bread with me.
 - Gaat het morgen regenen?
   it: Domani pioverà? (Va domani a piovere?)
   pron.it: … *re‣*χënë
+  en: Is it going to rain tomorrow?
+  pron.en: … *ray‣*χënë
 - Ik denk dat het gaat regenen, eerlijk gezegd, en dat zie ik aan de wolken.
   it: Penso che pioverà, sinceramente, e lo vedo dalle nuvole. (Penso che va a piovere, onestamente detto.)
   pron.it: … *wol*kë
+  en: I think it's going to rain, to be honest, and I can see that from the clouds.
+  pron.en: … *wOl*kë
 - De app zegt dat het droog blijft, de hele week.
   it: L'app dice che resterà asciutto, per tutta la settimana.
   pron.it: … ap … dro‣χ blèift … we‣k
+  en: The app says it stays dry all week.
+  pron.en: … ap … droh‣χ blehïft … way‣k
 - De app zegt altijd dat het droog blijft.
   it: L'app dice sempre che resterà asciutto.
+  en: The app always says it stays dry.
 - Vertrouw je die app eigenlijk wel?
   it: Ma ti fidi davvero di quell'app?
   pron.it: vër*trau* …
+  en: Do you actually trust that app?
+  pron.en: vër*trow* …
 - Niet echt, daarom haal ik toch mijn regenpak.
   it: Non proprio, quindi prendo comunque il mio impermeabile (lett. vado a prendere il mio impermeabile).
   pron.it: … *da‣*rom ha‣l … *re‣*χënpak
+  en: Not really, so I'm getting my raincoat anyway.
+  pron.en: … *da‣*rOm ha‣l … *ray‣*χënpak
 - En wat zegt jouw knie eigenlijk?
   it: E il tuo ginocchio che cosa dice, in realtà?
   pron.it: … kni …
+  en: And what does your knee actually say?
+  pron.en: … knee …
 - Mijn knie zegt dat het gaat regenen, omdat hij pijn doet.
   it: Il mio ginocchio dice che pioverà, perché fa male.
   pron.it: … om*dat* …
+  en: My knee says it's going to rain, because it hurts.
+  pron.en: … Om*dat* …
 - En wie heeft er gelijk, de app of jouw knie?
   it: E chi ha ragione, l'app o il tuo ginocchio?
+  en: And who's right, the app or your knee?
 - Mijn knie. Die heeft altijd gelijk.
   it: Il mio ginocchio. Ha sempre ragione lui.
+  en: My knee. It's always right.
 
 sounds.it:
 1. La -en dell'infinito, come in regenen, zetten (lezione 24) e nemen (lezione 27), non si dice con la n: la vocale finale diventa ë.
+
+sounds.en:
+1. The -en of an infinitive is said ë, with no n: regenen is *ray‣*χënë, as maken is *ma‣*kë.
 
 notes.it:
 1. Dat ligt aan het weer: liggen aan vuol dire "dipendere da": dat ligt aan het weer è "dipende dal tempo". Non pensare al liggen di de melk ligt op de bank (lezione 30): qui nessuno è sdraiato.
@@ -63,29 +92,52 @@ notes.it:
 7. En wie heeft er gelijk?: gelijk hebben, "avere ragione", come nella lezione 37. Er qui non si traduce: serve a introdurre la domanda.
 8. Die heeft altijd gelijk: die sostituisce knie, una parola de, e heeft è il verbo hebben alla terza persona. La battuta: il ginocchio ha sempre ragione, più dell'app.
 
+notes.en:
+1. Dat ligt aan het weer: liggen aan means "to depend on", so dat ligt aan het weer is "that depends on the weather". Liggen on its own means "to lie".
+2. Gaat het morgen regenen?: gaan with an infinitive makes the future, as English "going to" does: gaat regenen is "is going to rain". Het is the empty subject of the weather, and English says "it" too: "it's raining". In this yes/no question gaat comes first and regenen goes to the end, after morgen.
+3. Ik denk dat het gaat regenen: dat opens a subordinate clause, and its verbs go to the end: dat het gaat regenen, "I think it's going to rain". Compare ik denk dat Amsterdam mooier is (lesson 37).
+4. De app zegt dat het droog blijft: zeggen is "to say", and blijven, "to stay", goes to the end after dat, as gaat regenen does. Droog is "dry". App is a de-word: de app.
+5. En wat zegt jouw knie?: jouw is "your", the full form; the short form is je, as in jouw zus (lesson 9) and je hond (lesson 16). Knie, "knee", is a de-word.
+6. Mijn knie zegt dat het gaat regenen, omdat hij pijn doet: omdat, "because", opens a subordinate clause like dat, and doet goes to the end. Hij is the knee, so English says "it": "because it hurts". Pijn doen is "to hurt".
+7. En wie heeft er gelijk?: gelijk hebben, "to be right", as in lesson 37. Er is not translated here.
+8. Die heeft altijd gelijk: die stands for knie, a de-word, so English says "it": "It's always right". The joke is that the knee is always right, more than the app.
+
 ex1:
 - Mijn knie doet pijn.
   it: Mi fa male il ginocchio.
+  en: My knee hurts.
 - Ik denk dat het morgen droog is.
   it: Penso che domani sarà asciutto.
+  en: I think it'll be dry tomorrow.
 - Denk jij dat het gaat regenen?
   it: Pensi che pioverà?
+  en: Do you think it's going to rain?
 - Mijn zus is slank.
   it: Mia sorella è snella.
+  en: My sister is slim.
 - Waarom doe je dat?
   it: Perché fai così?
+  en: Why do you do that?
 
 ex2:
 - Wij denken dat het morgen gaat [regenen].
   it: Pensiamo che domani pioverà.
+  en: We think it's going to rain tomorrow.
 - Mijn knie zegt dat het [droog] blijft.
   it: Il mio ginocchio dice che resterà asciutto.
+  en: My knee says it stays dry.
 - Mijn knie [doet] pijn.
   it: Il ginocchio mi fa male.
+  en: My knee hurts.
 - Hij [wil] fietsen.
   it: Lui vuole andare in bici.
+  en: He wants to cycle.
 - Mijn zus heeft altijd [gelijk].
   it: Mia sorella ha sempre ragione.
+  en: My sister is always right.
 
 culture.it:
 Nei Paesi Bassi si parla molto del tempo, e per andare in bici molti controllano l'app Buienradar, che mostra in tempo reale dove piove e dove la pioggia sta arrivando. Prima di uscire si chiede: Gaat het regenen? Pioverà?
+
+culture.en:
+In the Netherlands people talk a lot about the weather, and many people check Buienradar before cycling: an app with a live rain radar that shows where it is raining and where the rain is heading. Before going out you may ask: Gaat het regenen? Is it going to rain?

@@ -5,53 +5,82 @@ bases: it en
 == 36 A2
 numeral: Zesendertigste les
 numeral.pron.it: zezën*dèr*tëχstë lès
+numeral.pron.en: zayzën*dehr*tëχstë lehss
 title: Nog niet
 title.it: Non ancora
+title.en: Not yet
 
 voices: f m f m f m f m f m f m f m
 
 dialogue:
 - Heb je je kamer opgeruimd, of moet ik het doen?
   it: Hai riordinato la stanza, o devo farlo io?
+  en: Have you tidied your room, or do I have to do it?
 - Nog niet, ik had het helemaal vergeten.
   it: Non ancora, me ne ero proprio dimenticato.
+  en: Not yet, I had completely forgotten it.
 - Heb je je huiswerk gemaakt, voor morgen?
   it: Hai fatto i compiti, per domani?
   pron.it: … *hœi*swèrk χë*ma‣kt* …
+  en: Have you done your homework for tomorrow?
+  pron.en: … *hœï*swehrk χë*ma‣kt* …
 - Nog niet, ik begin zo, want er is nog veel te doen.
   it: Non ancora, comincio tra poco, perché c'è ancora molto da fare.
   pron.it: … bë*χIn* …
+  en: Not yet, I'm starting in a minute, because there's still a lot to do.
+  pron.en: … bë*χin* …
 - Heb je de hond uitgelaten?
   it: Hai portato fuori il cane? (Hai lasciato uscire il cane?)
   pron.it: … *œit*χëlatë
+  en: Have you taken the dog out?
+  pron.en: … *œït*χëlatë
 - Die heb ik net uitgelaten, hij wilde zo graag naar buiten, en nu slaapt hij op de bank.
   it: L'ho appena portato fuori, voleva tanto uscire, e ora dorme sul divano.
   pron.it: … *wIl*dë … sla‣pt …
+  en: I've just taken him out, he wanted so badly to go outside, and now he's sleeping on the sofa.
+  pron.en: … *wil*dë … sla‣pt …
 - Heb je oma gebeld?
   it: Hai chiamato la nonna?
   pron.it: … *o‣*ma χë*bèlt*
+  en: Have you rung Gran?
+  pron.en: … *oh‣*ma χë*behlt*
 - Ik heb haar een berichtje gestuurd, het is al laat voor een telefoontje.
   it: Le ho mandato un messaggino, è già tardi per una telefonata.
   pron.it: … bë*rIχ*cë χë*stü‣rt* … telë*fo‣n*cë
+  en: I've sent her a text, it's already late for a phone call.
+  pron.en: … bë*riχ*chë χë*stü‣rt* … taylë*foh‣n*chë
 - Heb je de telefoonrekening betaald? Die moet nog.
   it: Hai pagato la bolletta del telefono? Deve ancora essere pagata.
   pron.it: … telë*fo‣n*rëkenIng bë*ta‣lt* …
+  en: Have you paid the phone bill? It still has to be paid.
+  pron.en: … taylë*foh‣n*rëkayning bë*ta‣lt* …
 - Nog niet, eerst alle andere dingen.
   it: Non ancora, prima tutte le altre cose.
+  en: Not yet, all the other things first.
 - Wat heb je dan wél gedaan, de hele dag?
   it: Allora, che cosa hai fatto invece, tutto il giorno?
   pron.it: … we‣l …
+  en: What did you do then, all day?
+  pron.en: … way‣l …
 - Ik ben begonnen, ik ben er al een tijd mee bezig.
   it: Ho cominciato, e da un po' ci sto lavorando.
   pron.it: … bë*χo*në … *be‣*zëχ
+  en: I started, I've been busy with it for a while.
+  pron.en: … bë*χO*në … *bay‣*zëχ
 - Waarmee dan?
   it: Con che cosa, allora?
+  en: What with, then?
 - Met nadenken.
   it: Con il pensiero. (Con il pensare.)
   pron.it: … *na‣*dènkë
+  en: By thinking.
+  pron.en: … *na‣*dehnkë
 
 sounds.it:
 1. Il prefisso separabile porta l'accento anche nel participio: *op*geruimd, *uit*gelaten, come in uitgaan (lezione 18); be- e ver- non si accentano mai.
+
+sounds.en:
+1. The stress stays on the prefix of a split verb's participle, as in English "OUTgoing": *Op*χërœïmt (opgeruimd), *œït*χëlatë (uitgelaten). Be- never takes it: bë*ta‣lt* (betaald), bë*χO*në (begonnen); ver- does not either.
 
 notes.it:
 1. Heb je je kamer opgeruimd?: opruimen vuol dire "riordinare, sistemare"; il suo op- va in fondo alla frase, e nel participio la ge- si mette in mezzo, come in ingecheckt (lezione 29) e in opgeruimd, già visto nella lezione 31. Il primo je è il soggetto, il secondo je è "tua", come in je hond (lezione 16).
@@ -63,26 +92,46 @@ notes.it:
 7. Heb je de telefoonrekening betaald?: betalen, "pagare", fa betaald, e begonnen, "cominciato", ha la stessa regola: be- e ver- non prendono un'altra ge-, come vergeten (lezione 33). Beginnen, però, fa il passato con zijn: ik ben begonnen, "ho cominciato" (sono passato dal non fare al fare, un cambiamento di stato).
 8. Wat heb je dan wél gedaan?: wél, "invece sì", risponde a un nog niet e ribalta la frase. Waarmee, "con che cosa", l'hai già visto nella lezione 19: è waar più mee, come waarom è waar più om (lezione 9). Met nadenken, "con il pensiero": la battuta è che ha cominciato solo a pensarci.
 
+notes.en:
+1. Heb je je kamer opgeruimd?: opruimen is "to tidy up". Like a phrasal verb, its op- goes to the end of the main clause, and in the participle the ge- goes between op- and the verb, as in ingecheckt (lesson 29) and opgeruimd (lesson 31). The first je is "you", the second je means "your", as in je hond (lesson 16).
+2. Nog niet: nog means "still" or "yet", as in hebben we nog brood? (lesson 20), "do we still have any bread?". With niet it is "not yet", the answer of someone who still has something to do.
+3. Heb je je huiswerk gemaakt?: huiswerk, "homework", is a het-word. Maken means "do" here, as in English "do your homework". Gemaakt takes -t because the stem ends in k, as gekookt (lesson 31).
+4. Die heb ik net uitgelaten: uitlaten is "to take out" a pet for a walk. Like a phrasal verb, its uit goes to the end and joins the participle. Die stands for de hond, a de-word, and comes first while heb stays second. Net here means "just", a moment ago; it is not net als (lesson 5), "just like".
+5. Heb je oma gebeld?: oma, "Gran", is a de-word, but in the family it is used without an article, like a name, as "Gran" is in English: "Have you rung Gran?" Bellen is "to ring" on the phone. Gebeld takes -d because the stem bel ends in l (lesson 33).
+6. Ik heb haar een berichtje gestuurd: haar means "her", as in "I've sent her a text". Berichtje, "a little message", is a -je diminutive and a het-word, like koekje (lesson 6). Sturen takes -d because the stem ends in r.
+7. Heb je de telefoonrekening betaald?: betalen is "to pay", and betaald takes no extra ge-: be- and ver- never add one, as in vergeten (lesson 33). Begonnen in ik ben begonnen takes zijn, the change from not doing something to doing it, and the English is the simple past, "I started".
+8. Wat heb je dan wél gedaan?: wél marks the contrast with nog niet: it asks what was done after all. Waarmee (lesson 19) is "with what": waar and mee joined into one word. Met nadenken is "by thinking": the joke is that all he has done is think.
+
 ex1:
 - Hij heeft zijn kamer niet opgeruimd.
   it: Non ha riordinato la sua stanza.
+  en: He hasn't tidied his room.
 - Heb je de buurman al gebeld?
   it: Hai già chiamato il vicino?
+  en: Have you already rung the neighbour?
 - Ik heb mijn huiswerk nog niet gemaakt.
   it: Non ho ancora fatto i compiti.
+  en: I haven't done my homework yet.
 - De telefoonrekening is betaald.
   it: La bolletta del telefono è pagata.
+  en: The phone bill is paid.
 - Ik heb hem net gebeld.
   it: L'ho appena chiamato.
+  en: I've just rung him.
 
 ex2:
 - Ik heb de hond al [uitgelaten].
   it: Ho già portato fuori il cane.
+  en: I've already taken the dog out.
 - Ik heb mijn huiswerk [gemaakt].
   it: Ho fatto i compiti.
+  en: I've done my homework.
 - Ik heb de telefoonrekening [betaald].
   it: Ho pagato la bolletta del telefono.
+  en: I've paid the phone bill.
 - Ik ben net [begonnen].
   it: Ho appena cominciato.
+  en: I've just started.
 - Ik heb mijn vrienden [gebeld].
   it: Ho chiamato i miei amici.
+  en: I've rung my friends.

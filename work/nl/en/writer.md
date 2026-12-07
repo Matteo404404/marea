@@ -365,3 +365,11 @@ Notes
 ## Rules added after week 5 (coordinator)
 
 - Rule "The perfect is the everyday past" applies to every dialogue line: a finished weekend, evening or trip is the English simple past (What did you do this weekend? I stayed at home. I tidied the kitchen), never "What have you done this weekend? I've stayed at home". Reviewers: check every en: line with a Dutch perfect against this.
+
+## Rules added after week 6
+
+- Never write that English "does the same", "keeps the verb in place" or "has the same split" without checking the exact sentence: jij takes was where English has "you were"; eigenlijk goes at the end of the Dutch clause, not mid-sentence like "actually"; a yes/no question (Gaat het regenen?) has the verb first, never "second".
+- Add no modal or possessive the Dutch lacks: "Dan neemt u er twee" is "Then you take two of them" (not "you'll"), "met de vrienden" is "with the friends" (not "our"), "En uw beste" is "And your best" (not "yours is the best").
+- vroeger is "in the old days", never "long ago"; a revision table or note says so everywhere it quotes vroeger.
+- A sound note quotes a figure from `--say` and explains it (had is figured hat because final d is said t); never an unexplained figure that looks like the English word.
+- A revision table's rule paragraph states once where Dutch differs from English (participle -ed against ge- + -t / -d; -er / -st on long adjectives; nog for "still" and "yet"), and the revision never speaks in the first person ("We end the week").

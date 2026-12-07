@@ -5,8 +5,10 @@ bases: it en
 == 38 A2
 numeral: Achtendertigste les
 numeral.pron.it: aχtën*dèr*tëχstë lès
+numeral.pron.en: aχtën*dehr*tëχstë lehss
 title: Vroeger
 title.it: Una volta
+title.en: In the old days
 
 voices: f m f m f m f m f m f m f m f
 
@@ -14,49 +16,80 @@ dialogue:
 - Kijk! Toen had ik lang haar en een rare trui.
   it: Guarda! Allora avevo i capelli lunghi (lungo capello) e un maglione strano.
   pron.it: … tun … *ra‣*rë trœi
+  en: Look! Then I had long hair and an odd jumper.
+  pron.en: … toon … *ra‣*rë trœï
 - En ik had een baard, net als papa.
   it: E io avevo la barba (una barba), come papà.
   pron.it: … ba‣rt
+  en: And I had a beard, just like Dad.
+  pron.en: … ba‣rt
 - Zeg, had jij toen veel vrienden?
   it: Dimmi, allora avevi tanti amici?
   pron.it: zèχ …
+  en: Tell me, did you have a lot of friends then?
+  pron.en: zehχ …
 - Ja, ik had er zoveel dat ik ze niet meer telde.
   it: Sì, ne avevo così tanti che non li contavo più.
   pron.it: … *tèl*dë
+  en: Yes, I had so many that I didn't count them any more.
+  pron.en: … *tehl*dë
 - We waren zo slank, veel slanker dan nu.
   it: Eravamo così snelli, molto più snelli di adesso.
   pron.it: … *wa‣*rë … slank … *slan*kër …
+  en: We were so slim, much slimmer than now.
+  pron.en: … *wa‣*rë … slank … *slan*kër …
 - We waren zo jong, en mijn broer en ik waren altijd buiten, in hetzelfde park.
   it: Eravamo così giovani, e mio fratello e io stavamo sempre fuori, nello stesso parco.
   pron.it: … bru‣r … *hèt*zèlvdë park
+  en: We were so young, and my brother and I were always outside, in the same park.
+  pron.en: … broo‣r … *heht*zehlvdë park
 - Er was ijs op de grachten, zo dik dat we erop konden lopen.
   it: C'era ghiaccio sui canali, così spesso che ci si poteva camminare sopra.
   pron.it: … èis … *χraχ*të … dIg … *kon*dë *lo‣*pë
+  en: There was ice on the canals, so thick that we could walk on it.
+  pron.en: … ehïss … *χraχ*të … dig … *kOn*dë *loh‣*pë
 - Elke winter, na school, met de vrienden.
   it: Ogni inverno, dopo la scuola, con gli amici.
   pron.it: … *wIn*tër na‣ sχo‣l …
+  en: Every winter, after school, with the friends.
+  pron.en: … *win*tër na‣ sχoh‣l …
 - En wat deden we dan, op het ijs?
   it: E che cosa facevamo, allora, sul ghiaccio?
   pron.it: … *de‣*dë …
+  en: And what did we do then, on the ice?
+  pron.en: … *day‣*dë …
 - We liepen erop en lachten, tot het donker werd, en iedereen was blij.
   it: Camminavamo sopra e ridevamo, finché si faceva buio, e tutti erano felici.
   pron.it: … *li*pë … *laχ*të … *don*kër wèrt …
+  en: We walked on it and laughed, until it got dark, and everyone was happy.
+  pron.en: … *lee*pë … *laχ*të … *dOn*kër wehrt …
 - En we hadden altijd tijd voor elkaar.
   it: E avevamo sempre tempo l'uno per l'altro.
   pron.it: … *ha*dë … *èl*kar
+  en: And we always had time for each other.
+  pron.en: … *ha*dë … *ehl*kar
 - Vroeger was alles beter.
   it: Una volta tutto era migliore.
   pron.it: *vru*χër … *be‣*tër
+  en: In the old days everything was better.
+  pron.en: *vroo*χër … *bay‣*tër
 - Ja, echt waar, dat weet ik nog heel goed, maar het is al lang geleden.
   it: Sì, è proprio vero, me lo ricordo benissimo, ma è passato molto tempo. (Ma è già molto tempo fa.)
   pron.it: … χë*le‣*dë
+  en: Yes, it's really true, I still remember that very well, but it was a long time ago.
+  pron.en: … χë*lay‣*dë
 - Ook het weer?
   it: Anche il tempo?
+  en: The weather too?
 - Nee. Het weer was toen ook slecht.
   it: No. Anche il tempo era brutto, allora.
+  en: No. The weather was bad then too.
 
 sounds.it:
 1. IJ e ei si dicono allo stesso modo, èi, come in mijn (lezione 12): ijs si legge èis; la a di had è breve, una a scura; quella di waren è lunga, perché la sillaba è aperta: *wa‣*rë.
+
+sounds.en:
+1. Ij and ei are said alike, ehï: mijn is mehïn (lesson 12), and ijs is ehïss. The a of had is short and dark, never the a of cat (figured hat, because d is said t at the end of a word); the a of waren is long, because its syllable is open: *wa‣*rë.
 
 notes.it:
 1. Kijk! Toen had ik lang haar: kijken, "guardare", qui è l'invito "guarda!"; toen, "allora", ricorda un momento del passato. Had è l'imperfetto di hebben, "avevo", come in daarna had ik geen tijd (lezione 31).
@@ -68,30 +101,53 @@ notes.it:
 7. Vroeger was alles beter: vroeger e toen sono "una volta" e "allora", ma toen indica un momento preciso; vroeger è un passato generico. Beter è il comparativo di goed, "buono", come mooier nella lezione 37: lo vedremo tutto nel ripasso (lezione 42).
 8. Ook het weer? Nee. Het weer was toen ook slecht.: il weer è il tempo atmosferico, una parola het. Weer può voler dire anche "di nuovo" (lezione 29), e il contesto dice quale. La battuta: si ricorda tutto come migliore, ma il tempo era brutto anche allora.
 
+notes.en:
+1. Kijk! Toen had ik lang haar: kijken is "to look", and here it is the call "look!". Toen is "then", a moment in the past. Had is the past of hebben, "had", as in daarna had ik geen tijd (lesson 31). Rare, in een rare trui, is raar, "odd"; the English "rare" means "uncommon", so keep the two apart. A jumper is what Americans call a sweater.
+2. Haar here is "hair", spelled like haar, "her" (lesson 9): the context decides. Haar is singular, as "hair" is in English: mijn haar is lang, "my hair is long".
+3. We waren zo slank: waren is the past of zijn for we, and was serves ik, jij, hij and zij: het was te koud (lesson 32). Jij takes was too, where English has "you were". Zo, "so", comes before the adjective, as in "so slim".
+4. Slank means "slim", and slim, which you met in lesson 12, means "clever": a false friend for English speakers.
+5. Er was ijs op de grachten: er was is "there was", the past of er is. Ijs is "ice", a het-word. Op with a surface is "on", as in op de tafel (lesson 30). Gracht, "canal", is the word for the canals of Amsterdam (lesson 37).
+6. En we hadden altijd tijd: hadden is the plural of had, used with wij, jullie and zij, as waren is in note 3. Altijd, "always", is as in lesson 9.
+7. Vroeger was alles beter: vroeger is "in the old days", a general past, and toen is "then", one moment in the past. Beter is the comparative of goed, "good", as mooier is of mooi (lesson 37).
+8. Ook het weer? Nee. Het weer was toen ook slecht.: het weer, "the weather", is a het-word. Weer can also mean "again", as in lesson 29, and the context shows which. The joke: they remember the past as better, but the weather was bad then too.
+
 ex1:
 - Toen had ik een baard.
   it: Allora avevo la barba.
+  en: Then I had a beard.
 - In de winter was het koud.
   it: In inverno faceva freddo.
+  en: In winter it was cold.
 - Vroeger was het weer beter.
   it: Una volta il tempo era migliore.
+  en: In the old days the weather was better.
 - Mijn broer was zo slank.
   it: Mio fratello era così snello.
   pron.it: … yong
+  en: My brother was so slim.
 - Toen waren we jong.
   it: Allora eravamo giovani.
+  en: Then we were young.
 
 ex2:
 - Toen [had] mijn broer een baard.
   it: Allora mio fratello aveva la barba.
+  en: Then my brother had a beard.
 - Mijn vrienden [waren] ook jong.
   it: Anche i miei amici erano giovani.
+  en: My friends were young too.
 - Er [was] veel ijs in de winter.
   it: C'era molto ghiaccio in inverno.
+  en: There was a lot of ice in winter.
 - Vroeger was het ijs [dikker].
   it: Una volta il ghiaccio era più spesso.
+  en: In the old days the ice was thicker.
 - In de winter was het weer [slecht].
   it: In inverno il tempo era brutto.
+  en: In winter the weather was bad.
 
 culture.it:
 L'Elfstedentocht è una gara di pattinaggio su ghiaccio naturale: circa 200 chilometri attraverso undici città della Frisia, sui canali ghiacciati. L'ultima volta si è corsa nel 1997, e da allora gli olandesi aspettano ancora un inverno abbastanza freddo per rifarla.
+
+culture.en:
+The Elfstedentocht is a skating race on natural ice: about 200 kilometres through eleven towns in Friesland, over the frozen canals. It was last held in 1997, and since then the Dutch have been waiting for a winter cold enough to hold it again.
