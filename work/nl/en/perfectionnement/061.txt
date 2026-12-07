@@ -6,56 +6,80 @@ bases: it en
 numeral: Eenenzestigste les
 title: De verhuizing
 title.it: Il trasloco
+title.en: The removal
 
 voices: m f m m f m f m m m f m f m f m f m f m m f m
 
 dialogue:
 - Mevrouw, is dit de nieuwe flat in Den Bosch?
   it: Signora, è questo il nuovo appartamento a Den Bosch?
+  en: Madam, is this the new flat in Den Bosch?
 - Ik denk van wel. Het adres klopt, in elk geval.
   it: Credo di sì. In ogni caso l'indirizzo è giusto.
+  en: I think so. The address is right, at any rate.
 - We wachten niet langer, want de vrachtwagen staat al een tijdje dubbel geparkeerd.
   it: Non aspettiamo oltre, perché il camion è in doppia fila già da un po'.
+  en: We're not waiting any longer, because the lorry has been double-parked for a while.
 - Dan staan we op de derde verdieping. Hoe steil is die trap?
   it: Allora siamo al terzo piano. Quanto è ripida la scala?
+  en: Then we'll be on the third floor. How steep is that staircase?
 - Niet te steil, denk ik. Ik heb de flat alleen op foto's gezien.
   it: Non troppo, credo. Ho visto l'appartamento solo in foto.
+  en: Not too steep, I think. I've only seen the flat in photos.
 - Dat hoop ik. Want van beneden ziet hij er al steil uit.
   it: Lo spero. Vista da sotto sembra già ripida.
+  en: I hope so. Because from below it already looks steep.
 - Op de foto's zag hij er gewoon uit, maar foto's zijn waarschijnlijk altijd wat mooier dan de werkelijkheid.
   it: Nelle foto sembrava normale, ma le foto sono probabilmente sempre un po' più belle della realtà.
+  en: In the photos it looked perfectly ordinary, but photos are probably always a bit nicer than reality.
 - Dat zegt iedereen, mevrouw. Zullen we dan maar meteen even boven gaan kijken?
   it: Lo dicono tutti, signora. Allora saliamo a dare un'occhiata?
+  en: Everyone says that, madam. Shall we go upstairs and have a look straight away, then?
 - Dan gaat de kast niet over de trap. Hij gaat door het raam.
   it: Allora l'armadio non passa per le scale. Entra dalla finestra.
+  en: Then the wardrobe won't go up the staircase. It'll go through the window.
 - Door het raam? Dat dacht ik al, want de hijskraan staat er al.
   it: Dalla finestra? Lo immaginavo, la gru è già lì fuori.
+  en: Through the window? I thought as much, because the crane is already there.
 - Past hij er wel door?
   it: Ci passa, però?
+  en: Will it fit through, though?
 - Ik hoop het. Anders zagen we hem in tweeën, en dat wilt u vast niet.
   it: Lo spero. Altrimenti lo segheremo in due, e questo lei non lo vuole di certo.
+  en: I hope so. Otherwise we'll saw it in two, and surely you don't want that.
 - Dat wil ik niet. Dat hoop ik ook.
   it: No, non lo voglio. Lo spero anch'io.
+  en: I don't want that. I hope so too.
 - Ik heb er een goed gevoel over, maar zeker weten doe ik het pas als hij er echt op zijn plek staat.
   it: Ho una buona sensazione, ma ne sarò sicuro solo quando sarà davvero al suo posto.
+  en: I have a good feeling about it, but I'll only know for sure when it's really in its place.
 - Dat is verstandig, meneer. Ik wil niet dat hij halverwege blijft steken, en ook niet op de trap.
   it: È saggio, signore. Non voglio che si fermi a metà, e nemmeno sulle scale.
+  en: That's sensible, sir. I don't want it to get stuck halfway, and not on the staircase either.
 - Doet u het raam dan open? Dan kan de kraan naar binnen.
   it: Allora apre lei la finestra? Così la gru può entrare.
+  en: Will you open the window, then? Then the crane can come in.
 - Dat doe ik al, maar het zit vast. Het is al jaren niet open geweest.
   it: Lo sto già facendo, ma è bloccata. Non si apre da anni.
+  en: I'm already doing that, but it's stuck. It hasn't been open for years.
 - Ik ga voorzichtig met een ijzeren staaf proberen of het raam losschiet.
   it: Provo con cautela con una leva di ferro, a vedere se il telaio si stacca.
+  en: I'll carefully try an iron bar to see if the window comes loose.
 - Ga uw gang, meneer, ik ben er al een tijdje mee bezig, en het begint te schuiven.
   it: Faccia pure, signore, ci sto lavorando da un po', e comincia a muoversi.
+  en: Go ahead, sir. I've been at it for a while, and it's starting to slide.
 - Ken jij Den Bosch, Bram? Dan weet je misschien hoe de straten lopen.
   it: Conosci Den Bosch, Bram? Così forse sai come sono disposte le strade.
+  en: Do you know Den Bosch, Bram? Then you might know how the streets are laid out.
 - Ik denk van niet. Ik ben alleen in 's-Hertogenbosch geweest, en dat twee keer.
   it: Credo di no. Sono stato solo a 's-Hertogenbosch, e per due volte.
+  en: I don't think so. I've only been to 's-Hertogenbosch, and that was twice.
 - Dat is dezelfde stad, meneer. Den Bosch is de gewone naam van 's-Hertogenbosch.
   it: È la stessa città, signore. Den Bosch è il nome comune di 's-Hertogenbosch.
+  en: That's the same city, sir. Den Bosch is the everyday name for 's-Hertogenbosch.
 - Ik dacht van niet.
   it: Pensavo di no.
+  en: I thought not.
 
 notes.it:
 1. Den Bosch (frase 1, 22): è il nome comune della città, e 's-Hertogenbosch il nome ufficiale; in italiano si usa il nome olandese.
@@ -71,26 +95,50 @@ notes.it:
 11. Van niet (frase 21): "credo di no", come van wel nella frase 2; il senso è sempre quello di una risposta che sostituisce la frase.
 12. Dacht (frase 23): è il passato di denken; Ik dacht van niet, "pensavo di no", è la battuta finale, perché Bram pensava che Den Bosch e 's-Hertogenbosch fossero due città diverse.
 
+notes.en:
+1. Den Bosch (sentences 1, 20 and 22): the everyday name of the city. 's-Hertogenbosch is its official name (sentences 21 and 22).
+2. Ik denk van wel (sentence 2): "I think so". Van wel replaces a whole sentence. Example: Komt hij vanavond? Ik denk van wel, "Is he coming tonight? I think so".
+3. Steil (sentences 4, 5 and 6): "steep". Example: Die weg is erg steil, "that road is very steep".
+4. Dat hoop ik (sentences 6 and 13): dat stands for the whole sentence before it, and means "I hope so". Example: Het regent morgen. Dat hoop ik niet, "It'll rain tomorrow. I hope not".
+5. Dat dacht ik al (sentence 10): "I thought as much", the answer of someone who had expected it. Example: Het is weer druk. Dat dacht ik al, "It's busy again. I thought as much".
+6. De hijskraan (sentence 10): "crane", the machine that lifts the furniture. Example: De hijskraan tilt de auto over de muur, "the crane lifts the car over the wall".
+7. Ik hoop het (sentence 12): het stands for a whole sentence, as in Ik weet het niet, "I don't know". Ik hoop het and dat hoop ik both say "I hope so" in English.
+8. Ook (sentence 13): in Dat hoop ik ook, ook means "too". With niet it becomes "neither", as in Ik ook niet, "me neither".
+9. Dat doe ik al (sentence 17): "I'm already doing that", where dat refers to the action just named. Example: Wil jij de tafel dekken? Dat doe ik al, "Will you lay the table? I'm already doing that".
+10. Vastzitten (sentence 17): "to be stuck", literally "to sit fast". Example: De deur zit vast, "the door is stuck".
+11. Van niet (sentence 21): "I don't think so", the answer that replaces the sentence, as van wel does in sentence 2.
+12. Dacht (sentences 10 and 23): the past of denken, "to think". Ik dacht van niet, "I thought not", is Bram's last line. He thought Den Bosch and 's-Hertogenbosch were two different cities.
+
 ex1:
 - Verschijnt hij vanavond? Ik denk van wel.
   it: Si presenta stasera? Credo di sì.
+  en: Will he turn up tonight? I think so.
 - Regent het morgen? Dat hoop ik niet.
   it: Domani piove? Spero di no.
+  en: Will it rain tomorrow? I hope not.
 - Heeft zij de sleutel? Ik weet het niet, maar ik hoop het.
   it: Ha lei la chiave? Non lo so, ma lo spero.
+  en: Has she got the key? I don't know, but I hope so.
 - Ik ga mee naar de markt. Ik ook.
   it: Vengo al mercato. Anch'io.
+  en: I'm coming to the market. Me too.
 - Is de kast al gebracht? Dat dacht ik al.
   it: L'armadio è già stato portato? Lo immaginavo.
+  en: Has the wardrobe been brought already? I thought as much.
 
 ex2:
 - Komt hij vanavond? Ik denk van [wel].
   it: Viene stasera? Credo di sì.
+  en: Is he coming tonight? I think so.
 - Dat wil ik niet. Dat [hoop] ik ook.
   it: Non lo voglio. Lo spero anch'io.
+  en: I don't want that. I hope so too.
 - Wil jij de tafel dekken? Dat doe ik [al].
   it: Vuoi apparecchiare la tavola? Lo sto già facendo.
+  en: Will you lay the table? I'm already doing that.
 - De trap is erg [steil].
   it: La scala è molto ripida.
+  en: The staircase is very steep.
 - Het raam zit [vast].
   it: La finestra è bloccata.
+  en: The window is stuck.

@@ -6,48 +6,68 @@ bases: it en
 numeral: Zestigste les
 title: Water
 title.it: Acqua
+title.en: Water
 
 voices: m m m m m m m m m m m m m m m m m m m
 
 dialogue:
 - Mijn vader wilde al jaren een bootvakantie met de hele familie maken, en dit jaar zou het eindelijk gebeuren.
   it: Mio padre voleva da anni una vacanza in barca con tutta la famiglia, e quest'anno doveva finalmente succedere.
+  en: For years my father had wanted a boat holiday with the whole family, and this year it was finally going to happen.
 - Hij had het plan helemaal uitgewerkt: twee weken varen, elke avond een andere haven en geen enkele file.
   it: Aveva studiato il piano in ogni dettaglio: due settimane di navigazione, ogni sera un porto diverso e nessuna coda.
+  en: He had worked out the whole plan in full detail: two weeks of sailing, a different harbour every evening and not a single traffic jam.
 - Hij had er zelfs een kaart bij getekend, met rode pijltjes voor elke etappe.
   it: Aveva perfino disegnato una mappa, con frecce rosse per ogni tappa.
+  en: He had even drawn a map for it, with little red arrows for each leg.
 - Mijn moeder las de route, keek hem aan en zei: "Je draagt water naar de zee, Peter. Mijn broer vaart daar al dertig jaar."
   it: Mia madre lesse il percorso, lo guardò e disse: "Porti acqua al mare, Peter. Mio fratello ci naviga da trent'anni."
+  en: My mother read the route, looked at him and said: "You're carrying coals to Newcastle, Peter. My brother has been sailing there for thirty years."
 - Oom Joost zei niets. Stille wateren hebben diepe gronden, en hij wist meer dan hij liet merken.
   it: Lo zio Joost non disse niente. Le acque calme hanno fondali profondi, e sapeva più di quanto lasciasse vedere.
+  en: Uncle Joost said nothing. Still waters run deep, and he knew more than he let on.
 - Achteraf denk ik dat hij misschien gewoon wilde zien hoe mijn vader zich zou redden.
   it: Col senno di poi credo che forse volesse solo vedere come se la sarebbe cavata mio padre.
+  en: With hindsight I think he perhaps just wanted to see how my father would cope.
 - De boot was al gehuurd, en het water stond mijn vader tot de lippen.
   it: La barca era già noleggiata, e mio padre aveva l'acqua alla gola.
+  en: The boat had already been hired, and my father was in deep water.
 - Mijn moeder hield haar hoofd boven water met extra diensten in het ziekenhuis.
   it: Mia madre teneva la testa a galla con turni extra in ospedale.
+  en: My mother kept her head above water with extra shifts at the hospital.
 - Ze klaagde er nooit over, maar ik hoorde haar 's avonds vaak zuchten in de keuken.
   it: Non si lamentava mai, ma la sera la sentivo spesso sospirare in cucina.
+  en: She never complained about it, but in the evenings I often heard her sighing in the kitchen.
 - Toen kwam boven water dat mijn vader de boot nog niet had betaald.
   it: Poi venne a galla che mio padre non aveva ancora pagato la barca.
+  en: At that point it came to light that my father had not yet paid for the boat.
 - Mijn zus en ik waren als twee druppels water, en we dachten precies hetzelfde.
   it: Mia sorella e io eravamo come due gocce d'acqua, e pensavamo esattamente la stessa cosa.
+  en: My sister and I were as alike as two peas in a pod, and we thought exactly the same.
 - Bij de kiosk aan de haven watertandden we allebei van het ijs in de vitrine.
   it: Al chiosco del porto ci venne l'acquolina in bocca a tutti e due, davanti al gelato nella vetrina.
+  en: At the kiosk by the harbour we both had our mouths watering at the ice cream in the display case.
 - Mijn vader deed water bij de wijn en huurde een kleinere boot, met één slaapkamer minder.
   it: Mio padre fece un compromesso e noleggiò una barca più piccola, con una cabina in meno.
+  en: My father compromised and hired a smaller boat, with one bedroom fewer.
 - Hij gaf rustig toe dat het minder was, maar de zee, zei hij, blijft altijd dezelfde.
   it: Ammise con calma che era meno, ma il mare, disse, resta sempre lo stesso.
+  en: He calmly admitted it was less, but the sea, he said, always stays the same.
 - Het eerste bezoek aan de haven was een slag in het water: de sluis was dicht.
   it: La prima visita al porto fu un buco nell'acqua: la chiusa era sbarrata.
+  en: The first visit to the harbour was a washout: the lock was closed.
 - Mijn zus was er het hardst van teleurgesteld, en een moment lang zei ze niets.
   it: Mia sorella ne fu la più delusa, e per un momento non disse nulla.
+  en: My sister was the most disappointed by it, and for a moment she said nothing.
 - Mijn tante viel tussen wal en schip: ze wilde mee, maar moest werken.
   it: Mia zia cadde tra due sedie: voleva venire, ma doveva lavorare.
+  en: My aunt fell between two stools: she wanted to come along, but had to work.
 - "Voordat mijn vader het geld terugbetaalt," zei mijn moeder, "zal er nog heel wat water door de Rijn stromen."
   it: "Prima che mio padre restituisca i soldi," disse mia madre, "ne passerà ancora di acqua sotto i ponti."
+  en: "Before my father pays the money back," said my mother, "a lot more water will have to flow under the bridge."
 - Ten slotte viel de vakantie in het water: het regende twee weken lang, en de boot bleef in de haven.
   it: Alla fine la vacanza andò a monte: per due settimane piovve, e la barca rimase in porto.
+  en: In the end the holiday fell through: it rained for two weeks, and the boat stayed in the harbour.
 
 notes.it:
 1. De haven (frase 2): è il porto; esempio: De haven van Harlingen is klein, "il porto di Harlingen è piccolo".
@@ -79,26 +99,66 @@ tussen wal en schip vallen (frase 17, nota 13)
 er zal nog heel wat water door de Rijn stromen (frase 18, nota 14)
 in het water vallen (frase 19, nota 15)
 
+notes.en:
+1. De haven (sentences 2, 12, 15 and 19): the harbour, where the boats are moored. Example: De haven van Harlingen is klein, "the harbour of Harlingen is small".
+2. Water naar de zee dragen (sentence 4): the English is "to carry coals to Newcastle", doing something pointless for someone who already has plenty. The image is not the same: the Dutch carries water to the sea, the English coals to Newcastle. Example: Hem uitleggen hoe je moet zwemmen is water naar de zee dragen, "explaining to him how to swim is carrying coals to Newcastle".
+3. Stille wateren hebben diepe gronden (sentence 5): "still waters run deep". The image is the same in English. Example: Wees voorzichtig met hem, stille wateren hebben diepe gronden, "be careful with him: still waters run deep".
+4. Huren (sentences 7 and 13): "to hire", for a boat or a bike. Example: We huren een fiets voor de dag, "we're hiring a bike for the day".
+5. Het water staat hem tot de lippen (sentence 7): the water reaches his lips, so he is in trouble. English says "to be in deep water", which also uses water, though not the lips. Example: Na de verbouwing staat het water hem tot de lippen, "after the renovation he is in deep water".
+6. Het hoofd boven water houden (sentence 8): "to keep one's head above water", with the same image in English. Example: Ze houdt het hoofd boven water met twee banen, "she keeps her head above water with two jobs".
+7. Boven water komen (sentence 10): "to come to light", said of something that was hidden. Example: Het verhaal kwam pas jaren later boven water, "the story only came to light years later".
+8. Als twee druppels water (sentence 11): "as alike as two peas in a pod". The image changes from water drops to peas. Example: De tweeling lijkt als twee druppels water op elkaar, "the twins look as alike as two peas in a pod".
+9. Watertanden (sentence 12): "to make one's mouth water", with the same image in English. Example: De geur van de pannenkoeken doet me watertanden, "the smell of the pancakes makes my mouth water".
+10. Water bij de wijn doen (sentence 13; Foundation, lesson 95): "to compromise", "to make concessions", with a little water poured into the wine in Dutch. Example: Hij deed water bij de wijn en huurde een kleinere boot, "he compromised and hired a smaller boat".
+11. Een slag in het water (sentence 15): "a washout", a failure. The image is not the same: English has no blow in the water. Example: De onderhandelingen waren een slag in het water, "the negotiations were a washout".
+12. Sluis (sentence 15): "lock", the basin with gates that raises or lowers boats between two stretches of water. Example: De sluis gaat om acht uur open, "the lock opens at eight".
+13. Tussen wal en schip vallen (sentence 17): "to fall between two stools", with a different image: the stools, not the quay and the ship. Example: Wie tussen wal en schip valt, krijgt van beide kanten geen steun, "anyone who falls between two stools gets no support from either side".
+14. Er zal nog heel wat water door de Rijn stromen (sentence 18): "a lot more water will have to flow under the bridge", the same idea of time passing, with a bridge instead of the Rhine. English says "water under the bridge" more often of things long past. Example: Er zal nog heel wat water door de Rijn stromen voordat we de uitslag weten, "a lot more water will have to flow under the bridge before we know the result".
+15. In het water vallen (sentence 19): "to fall through"; of an outdoor event spoilt by rain, British English also says "to be rained off". The water image is lost in English. Example: Het feest is in het water gevallen door de regen, "the party fell through because of the rain".
+16. Expressions of this lesson, with the sentence and the note:
+water naar de zee dragen (sentence 4, note 2)
+stille wateren hebben diepe gronden (sentence 5, note 3)
+het water staat hem tot de lippen (sentence 7, note 5)
+het hoofd boven water houden (sentence 8, note 6)
+boven water komen (sentence 10, note 7)
+als twee druppels water (sentence 11, note 8)
+watertanden (sentence 12, note 9)
+water bij de wijn doen (sentence 13, note 10)
+een slag in het water (sentence 15, note 11)
+tussen wal en schip vallen (sentence 17, note 13)
+er zal nog heel wat water door de Rijn stromen (sentence 18, note 14)
+in het water vallen (sentence 19, note 15)
+
 ex1:
 - Met die regen valt ons weekend zeker in het water.
   it: Con questa pioggia il nostro weekend andrà sicuramente a monte.
+  en: With that rain our weekend will certainly fall through.
 - Hij houdt zijn hoofd boven water, maar het is moeilijk.
   it: Riesce a restare a galla, ma è difficile.
+  en: He keeps his head above water, but it's hard.
 - De twee zussen lijken als twee druppels water op elkaar.
   it: Le due sorelle si assomigliano come due gocce d'acqua.
+  en: The two sisters look as alike as two peas in a pod.
 - Dat plan was een slag in het water, en niemand was verbaasd.
   it: Quel piano è stato un buco nell'acqua, e nessuno si è stupito.
+  en: That plan was a washout, and nobody was surprised.
 - Hij moet nog wat water bij de wijn doen, anders komt er geen deal.
   it: Deve ancora fare un compromesso, altrimenti non si chiude l'accordo.
+  en: He still has to compromise a little, otherwise there won't be a deal.
 
 ex2:
 - Haar plan is in het water [gevallen].
   it: Il suo piano è andato a monte.
+  en: Her plan has fallen through.
 - Dat was een [slag] in het water.
   it: Quello è stato un buco nell'acqua.
+  en: That was a washout.
 - Na de verbouwing staat het water hem tot de [lippen].
   it: Dopo i lavori è con l'acqua alla gola.
+  en: After the renovation he is in deep water.
 - Het verhaal kwam pas later [boven] water.
   it: La storia è venuta a galla solo più tardi.
+  en: The story only came to light later.
 - Die tweeling lijkt als twee [druppels] water op elkaar.
   it: Quei gemelli si assomigliano come due gocce d'acqua.
+  en: Those twins look as alike as two peas in a pod.

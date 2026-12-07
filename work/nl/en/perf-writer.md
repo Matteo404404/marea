@@ -174,3 +174,11 @@ course, not two, as a Perfectionnement follows its Foundation book.
 - Natural English for a craving or a wish: trek in een stoel is "what I feel like most of all is a chair", never "I feel like a chair"; zich weinig aantrekken van is "care little about", not "take to heart very little"; lekker is "nice" or "tasty", never "lovely" for wine.
 - A revision table's English column repeats the lesson's English word for word (Western Scheldt, "a coffee", "in later times"), and its paragraph is true of every row (not "which" for waarbij, not "a matter for Dutch alone" when the rows are different words).
 - A false friend in a dialogue line (slim = clever) goes into the note of that sentence, and a note sentence list counts every line with the word (slijpen is in sentences 4 and 16).
+
+## Rules added after week 9
+
+- A Dutch title or object keeps its Dutch sense and the English title where you are sure: Lof der zotheid is "In Praise of Folly" in the line; velgen are "wheel rims" (never "alloy wheels"); a proverb that has an English one of the same sense gets it ("Honesty is the best policy" for Eerlijk duurt het langst).
+- Do not write "the image is not the same" or "the animals change" unless you checked: a mountain is not an animal, "a fish out of water" is not vreemde eend in de bijt ("the odd one out"), and "boven water komen" needs no claim at all. Say what the English words are, once.
+- Two Dutch idioms never share one English phrase: een slag in het water is "a washout", in het water vallen is "fall through" (never "washed out"); keep the same English in the lines, notes, exercises and the revision table.
+- A Dutch present with future sense is English future ("Otherwise we'll saw it in two"); "try with an iron bar whether" becomes "try an iron bar to see if"; "tired of" and "tired from" are not the same (moe van zijn werk is "tired from his work").
+- Revision paragraphs claim only what is true of every row: no "its verbs have no t or d", no "afloat or at the bottom", no repeated intro ("most are figurative" twice); a table's sense column repeats the English of the lessons.
