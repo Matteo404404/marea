@@ -6,51 +6,66 @@ bases: it en
 numeral: Achtenveertigste les
 title: Uw bezwaar
 title.it: Il suo ricorso
+title.en: Your objection
 
 voices: m m m m m m m m m m m m m m
 
 dialogue:
 - Geachte mevrouw Van Dijk,
   it: Gentile signora Van Dijk,
+  en: Dear Mrs Van Dijk,
 
 - Inzake uw bezwaarschrift delen wij u mede dat het in behandeling nemen ervan heeft geleid tot de volgende conclusie. Wij hebben uw brief met zorg gelezen en uw argumenten één voor één beoordeeld.
   it: In merito al suo ricorso, la informiamo che l'esame dello stesso ha portato alle seguenti conclusioni. Abbiamo letto la sua lettera con cura e valutato uno per uno i suoi argomenti.
+  en: Regarding your letter of objection, we inform you that our consideration of it has led to the following conclusion. We have read your letter with care and assessed your arguments one by one.
 
 - Wij hebben het dossier opgevraagd, alsmede het verslag van de handhavingsambtenaar. Ook de gegevens over de inzamelingsdag zijn daarbij betrokken, en de foto's die de handhaver maakte.
   it: Abbiamo richiesto il fascicolo, nonché la relazione dell'agente addetto ai controlli. Vi sono compresi anche i dati sul giorno del ritiro e le foto scattate dall'agente.
+  en: We asked for the file, as well as the report of the enforcement officer. The details of the collection day have also been included, and so have the photographs the officer took.
 
 - Uw bezwaar is ontvankelijk, doch ongegrond. Wij hebben er begrip voor dat u een andere uitleg had, maar het besluit blijft staan.
   it: Il suo ricorso è ammissibile, ma infondato. Comprendiamo che lei avesse un'altra spiegazione, ma la decisione resta invariata.
+  en: Your objection is admissible, but unfounded. We appreciate that you had a different explanation, but the decision stands.
 
 - Uw verzoek om kwijtschelding wordt niet gehonoreerd. Wij hebben daarbij de omstandigheden zorgvuldig in aanmerking genomen, zoals de korte tijd tussen de twee dagen.
   it: La sua richiesta di remissione non viene accolta. Abbiamo tenuto conto con attenzione delle circostanze, come il breve intervallo tra i due giorni.
+  en: Your request for remission is not granted. In doing so we have carefully taken the circumstances into account, such as the short time between the two days.
 
 - Het college acht de stelling dat de bak niemand heeft gehinderd niet van belang, daar de regel niet op hinder is gebaseerd. Dat is een begrijpelijke redenering, maar zij is voor het besluit niet doorslaggevend.
   it: La giunta considera irrilevante la tesi secondo cui il bidone non ha arrecato disturbo, dato che la norma non si basa sul disturbo. È un ragionamento comprensibile, ma per la decisione non è determinante.
+  en: The Mayor and Aldermen consider the claim that the bin has inconvenienced no one irrelevant, since the rule is not based on nuisance. That is an understandable line of reasoning, but it is not decisive for the decision.
 
 - Ten behoeve van een geordende inzameling is vastgesteld dat afvalbakken uitsluitend op de dag van inzameling buiten mogen worden gezet. Dit geldt voor alle bewoners van de wijk, zonder uitzondering, ook voor wie een andere dag gewend is.
   it: Per garantire un ritiro ordinato è stabilito che i bidoni possano essere esposti solo il giorno del ritiro. Questo vale per tutti i residenti del quartiere, senza eccezioni, anche per chi è abituato a un altro giorno.
+  en: In the interest of an orderly collection, it has been laid down that waste bins may be put out only on the day of collection. This applies to all residents of the neighbourhood, without exception, also to those who are used to another day.
 
 - Inzake de overtreding blijft de boete onverminderd van kracht. Een regel is pas belangrijk als iedereen zich eraan houdt.
   it: Riguardo all'infrazione, la multa resta in vigore senza riduzioni. Una regola è davvero importante solo se tutti vi si attengono.
+  en: Regarding the offence, the fine remains in force, unreduced. A rule is only important when everyone keeps to it.
 
 - Middels deze brief wordt de boete derhalve gehandhaafd. Wij begrijpen dat u dat niet graag hoort.
   it: Con la presente la multa è quindi confermata. Comprendiamo che non le faccia piacere sentirlo [lett. che lei lo senta malvolentieri].
+  en: By means of this letter the fine is therefore upheld. We understand that you don't like to hear that.
 
 - Tegen dit besluit staat binnen zes weken beroep open bij de rechtbank.
   it: Contro la presente decisione è possibile ricorrere entro sei settimane al tribunale.
+  en: Against this decision, an appeal to the court is open within six weeks.
 
 - De afdeling Handhaving blijft ook in de toekomst toezien op de naleving van de regels. Wij hebben er vertrouwen in dat u dat begrijpt. Voor vragen kunt u contact met ons opnemen.
   it: Il servizio Controlli continuerà a vigilare [lett. guardare sopra] sul rispetto delle norme anche in futuro. Confidiamo che lei lo comprenda [lett. abbiamo fiducia che lei lo capisca]. Per domande può mettersi in contatto con noi.
+  en: The Enforcement Department will continue to monitor compliance with the rules in the future too. We trust you understand that. For questions, you can get in touch with us.
 
 - Hoogachtend,
   it: Distinti saluti,
+  en: Yours faithfully,
 
 - Namens het college, de afdeling Handhaving.
   it: Per conto della giunta, il servizio Controlli.
+  en: On behalf of the Mayor and Aldermen, the Enforcement Department.
 
 - P.S. Met ingang van volgende maand wordt het afval een dag eerder opgehaald; de nieuwe kalender is bijgevoegd.
   it: P.S. A partire dal mese prossimo i rifiuti saranno ritirati un giorno prima; il nuovo calendario è allegato.
+  en: P.S. With effect from next month, the waste will be collected a day earlier; the new calendar is enclosed.
 
 notes.it:
 1. Geachte mevrouw (frase 1): è il saluto formale, "gentile signora"; si usa quando non si conosce la persona o per una lettera ufficiale; l'opposto informale è Beste.
@@ -69,26 +84,53 @@ notes.it:
 14. Met ingang van (frase 14): vuol dire "a partire da", e il P.S. dà spesso la notizia più utile; esempio: Met ingang van morgen is de winkel dicht, "da domani il negozio è chiuso".
 15. Jip-en-Janneketaal (frase 2, 3, 7, 8, 9): ecco le parole di questa lettera nel linguaggio semplice, come nella lezione 32, nota 8: inzake è over, mededelen è laten weten, in behandeling nemen è bekijken, alsmede è en ook, ten behoeve van è voor, onverminderd van kracht è blijft gelden, middels è met, derhalve è dus.
 
+notes.en:
+1. Geachte mevrouw (sentence 1): the formal greeting of a letter. Foundation, lesson 89, gives the formal openings, "Geachte heer" ("Dear Sir") and "Geachte mevrouw" ("Dear Madam"). Here the name is known, so the English is "Dear Mrs Van Dijk".
+2. Inzake (sentences 2 and 8): "regarding", the official word for "about". In plain language it is over, "about". Example: Inzake uw aanvraag, "regarding your application".
+3. Mededelen (sentence 2): "to inform", "to let know". The verb is separable: mede goes to the end of the main clause, after u: delen wij u mede, "we inform you". Compare Foundation, lesson 80, where the particle goes to the end of a main clause. In plain language it is laten weten, "let know".
+4. In behandeling nemen (sentence 2): "to take up for consideration", "to deal with". Ervan, "of it", refers to the letter of objection. Example: De gemeente neemt de aanvraag in behandeling, "the municipality takes the application under consideration". In plain language it is bekijken, "look at".
+5. Alsmede (sentence 3): "as well as", "and also", joining two things on the same level. In plain language it is en ook. Example: Hij belde zijn advocaat alsmede zijn zus, "he phoned his lawyer as well as his sister".
+6. Ontvankelijk and ongegrond (sentence 4): ontvankelijk is "admissible", accepted as valid in form; ongegrond is "unfounded", not justified on the merits. Example: Het beroep is ongegrond, "the appeal is unfounded".
+7. Kwijtschelding (sentence 5): "remission", the waiving of a debt or a fine. Example: Hij vroeg kwijtschelding van de schuld, "he asked for remission of the debt".
+8. Ten behoeve van (sentence 7): "in the interest of", "for the benefit of". In plain language it is voor, "for". Example: Ten behoeve van de kinderen is er een speeltuin, "in the interest of the children there is a playground".
+9. Onverminderd van kracht (sentence 8): "remains in force, unreduced". In plain language it is blijft gelden, "still applies". Example: De regel blijft onverminderd van kracht, "the rule remains in force, unreduced".
+10. Middels (sentence 9): "by means of". In plain language it is met, "with", or door middel van. Example: Middels een brief werd hij geïnformeerd, "he was informed by means of a letter".
+11. Derhalve (sentence 9): "therefore", more formal than dus, "so". It is the same word as in lesson 47, note 6.
+12. Beroep (sentence 10): "appeal", the step to the court after the objection. Example: Hij is in beroep gegaan bij de rechter, "he appealed to the judge".
+13. Hoogachtend and namens het college (sentences 12 and 13): the closing is the one of lesson 47, note 13, "yours faithfully". Namens means "on behalf of". Example: Namens het bestuur, "on behalf of the board".
+14. Met ingang van (sentence 14): "with effect from", "from". The P.S. carries the news the reader needs. Example: Met ingang van morgen is de winkel dicht, "with effect from tomorrow the shop is closed".
+15. Jip-en-Janneketaal (sentences 2, 3, 7, 8 and 9): the plain-language equivalents of this letter, as in lesson 32, note 8, "the Jip-and-Janneke language". Inzake is "about", mededelen is "let know", in behandeling nemen is "look at", alsmede is "and also", ten behoeve van is "for", onverminderd van kracht is "still applies", middels is "with", derhalve is "so".
+
 ex1:
 - Wij hebben het college gevraagd de cijfers toe te lichten.
   it: Abbiamo chiesto alla giunta di spiegare le cifre.
+  en: We asked the Mayor and Aldermen to explain the figures.
 - Ten behoeve van de jeugd blijft het park dit jaar langer open.
   it: Per i giovani il parco quest'anno resta aperto più a lungo.
+  en: In the interest of young people, the park stays open longer this year.
 - Middels een brief is de boete gehandhaafd.
   it: Con una lettera la multa è stata confermata.
+  en: By means of a letter, the fine has been upheld.
 - Het college acht het verzoek om kwijtschelding niet van belang.
   it: La giunta ritiene irrilevante la richiesta di remissione.
+  en: The Mayor and Aldermen consider the request for remission irrelevant.
 - De boete blijft onverminderd van kracht tot de uitspraak.
   it: La multa resta in vigore senza riduzioni fino alla sentenza.
+  en: The fine remains in force, unreduced, until the judgment.
 
 ex2:
 - Het bezwaar is [ontvankelijk], maar ongegrond.
   it: Il ricorso è ammissibile, ma infondato.
+  en: The objection is admissible, but unfounded.
 - De boete blijft [onverminderd] van kracht.
   it: La multa resta in vigore senza riduzioni.
+  en: The fine remains in force, unreduced.
 - Wij hebben het verslag van de [handhavingsambtenaar] opgevraagd.
   it: Abbiamo richiesto la relazione dell'agente addetto ai controlli.
+  en: We asked for the report of the enforcement officer.
 - Uw verzoek om [kwijtschelding] wordt niet gehonoreerd.
   it: La sua richiesta di remissione non viene accolta.
+  en: Your request for remission is not granted.
 - Het afval wordt volgende maand een dag [eerder] opgehaald.
   it: Dal mese prossimo i rifiuti saranno ritirati un giorno prima.
+  en: The waste will be collected a day earlier next month.
