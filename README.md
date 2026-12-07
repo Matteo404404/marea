@@ -91,7 +91,9 @@ v1.16.8 they speak to English speakers too: Foundation is complete for them
 (translations and notes rethought for English readers, figured pronunciation
 respelled for English readers, and its own book in English); Perfectionnement is
 complete for them since v1.16.9 too (the 70 lessons with English translations
-and notes, and its book in English); Mastery follows. The other
+and notes, and its book in English), and so is Mastery since v1.17.0 (the 100
+lessons with English translations, notes and tasks, and its book in English):
+the whole French course for English speakers. The other
 languages have 13 sample
 lessons (lessons 1–8, 26, 51 and 76 of Foundation, one lesson each of
 Perfectionnement and Mastery), with translations and notes in Italian, English

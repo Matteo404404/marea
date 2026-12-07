@@ -83,7 +83,8 @@ index (MEMORY.md is loaded automatically) and only the files named below.
 ## Progress (update each week)
 
 - en→fr Foundation (2026-12-06): English side of the 100 lessons (Haiku per week, Sonnet review per week, coordinator check of every week; runner work/tools/addbase/run.py with work/tools/addbase/fr-en.json), merged (bases: es it en), English book content/fr/appendix-foundation.en.txt by Opus, released as v1.16.8.
-- en→fr Perfectionnement (2026-12-06): English side of the 70 lessons (same flow; brief builds on the English Foundation), merged, English book content/fr/appendix-perfectionnement.en.txt by Opus (221 rows checked), released as v1.16.9. Next: Mastery, v1.17.0; then name the English Mastery in the Foundation and Perfectionnement English book intros. Follow-ups in work/fr/en/followups.md.
+- en→fr Perfectionnement (2026-12-06): English side of the 70 lessons (same flow; brief builds on the English Foundation), merged, English book content/fr/appendix-perfectionnement.en.txt by Opus (221 rows checked), released as v1.16.9.
+- en→fr Mastery (2026-12-07): English side of the 100 lessons, merged, English book content/fr/appendix-mastery.en.txt by Opus (228 rows checked; the Foundation and Perfectionnement English intros now name the later courses); Sonnet cohesion audit of the three English courses (cross-course references checked, grammar terms unified on the Foundation forms, 22 notes turned into pointers); released as v1.17.0. en→fr is a DONE pair. Next pair: en→nl (user, 2026-12-06), on the user's go; same runner (work/tools/addbase, a new config), one course after the other. Follow-ups in work/fr/en/followups.md.
 
 - pt Mastery: done (100 lessons + book, released in v1.13.0, 2026-11-29).
 - fr/es Foundation: all 100 lessons + book, released in v1.13.1.
@@ -187,7 +188,7 @@ Italian→Spanish complete (Foundation, Perfectionnement, Mastery + books). Then
 2. ~~Italian→French~~: done, v1.14.2, v1.14.3, v1.15.0 (2026-12-01).
 2b. **Italian→Spanish** (next, user 2026-12-01): add the Italian base to the 270 Spanish lessons;
    patches after each course, then v1.16.0.
-3. **English→French** (user, 2026-12-06: go, full auto until the complete release): same three courses with English as base language → patches v1.16.8 / v1.16.9, then v1.17.0. Plan: work/fr/en/PLAN.md. Setup done 2026-12-06 (not committed): key section "For English speakers",
+3. ~~English→French~~: done, v1.16.8, v1.16.9, v1.17.0 (2026-12-07). (user, 2026-12-06: go, full auto until the complete release): same three courses with English as base language → patches v1.16.8 / v1.16.9, then v1.17.0. Plan: work/fr/en/PLAN.md. Setup done 2026-12-06 (not committed): key section "For English speakers",
    figure_fr.py --base en (pron.en converted from pron.es), 270 working copies in work/fr/en/, briefs, shared.md,
    models Foundation 1–2, Perfectionnement 1, Mastery 1–2. Next: Foundation week 1 (lessons 3–7) with Haiku.
 3b. **English→Dutch** (user, 2026-12-06: the pair after en→fr): the English base added to the Dutch lessons, the same way.
