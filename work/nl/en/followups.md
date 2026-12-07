@@ -5,4 +5,4 @@
 - nl Mastery 2, ex1 2: it: «Lisa disse che ci stava» where the Dutch has «Ze zei»; Italian side; open.
 - Foundation 007 notes.it: section headers list the wrong lessons (2 omits 3 and 6, 3 omits 5, 4 omits 7, 5 lists 2 and 6 but uses 1, 5, 7); section 6 says every -el noun takes -s (engel → engelen, stoel → stoelen are not). Fixed 2026-12-07.
 - Perfectionnement (reviewers, weeks 4–8): Italian-side items to check before the merge: refs to lesson 81 (men) and 64 (Rembrandt) in 24–26; note 1 of 34 miscounts the poem lines; note 14 of 54 names Dirk as the speaker of line 17 (voice f). Done 2026-12-07: refs 64 and 81 are right; 34 and 54 fixed.
-- Perfectionnement 063 (week 9 reviewer): the Italian notes' sentence numbers are wrong (the English side was renumbered to match the dialogues). Italian side; check before the merge.
+- Perfectionnement 063 (week 9 reviewer): the Italian notes' sentence numbers are wrong (the English side was renumbered to match the dialogues). Fixed 2026-12-07 with the revision refs of 42, 49 and 70: every (lezione N, frase M) in the revision tables now matches the dialogue line it quotes (checked by script against the Dutch).
