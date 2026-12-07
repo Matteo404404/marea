@@ -436,3 +436,11 @@ Notes
 - zoet of water is "fresh" (zoet water is "fresh water"); a Dutch indicative after alsof is the English subjunctive ("as if the dike were a park").
 - An ex2 line never gives the answer in the Dutch word: "say "je" to everyone" for a [je] blank becomes "address everyone informally".
 - A revision table keeps no Italian words ("in fondo", "vicino al participio"); a note never explains a word the lesson does not have (zich vervelen).
+
+## Rules added after week 14
+
+- A false-friend dialogue keeps the confusion alive in English: when a speaker mistakes raar for "rare", write "raar" and "rare" (never "strange" twice), and let slank be "slim" and slim "clever" in the dialogue, notes and revision alike.
+- A revision table's English column holds an English tense or form that fits every example (nooit with the perfect is "I've never thought of that", not the simple past); never write that the Dutch object becomes the English subject, and never "agree with English" for the imperfect: the Dutch label is "simple past".
+- A revision list keeps every row of the Italian list that holds for English (afsluiten), and drops only the Italian-only ones (prima, duur).
+- Never claim two spellings "share a sound" (yacht is not yaχt in English) or that a landmark is a cathedral without checking (the Dom is a tower; its church is no longer the cathedral).
+- A false-friend or table note for a dialogue word English also has (folder: leaflet, the computer kind is a map) is added where the word first stands.

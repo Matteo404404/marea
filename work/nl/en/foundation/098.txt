@@ -6,57 +6,75 @@ bases: it en
 kind: revision
 numeral: Achtennegentigste les
 numeral.pron.it: aχtë*ne‣*χëntëχstë lès
+numeral.pron.en: aχtë*nay‣*χëntëχstë lehss
 title: Herhaling
 title.it: Ripasso
+title.en: Revision
 
 dialogue:
 - Pardon, zou u mij kunnen zeggen hoe ik bij het station kom?
   it: Scusi, potrebbe dirmi come arrivo alla stazione?
+  en: Excuse me, could you tell me how I get to the station?
   refs: 54 79
 - Natuurlijk. U gaat deze straat uit en dan links.
   it: Certo. Esce da questa strada (va fuori di questa strada) e poi gira a sinistra.
+  en: Of course. You leave this street and then turn left.
   refs: 11 22 69
 - Mag ik vragen hoe lang het ongeveer duurt?
   it: Posso chiedere quanto ci vuole, più o meno?
+  en: May I ask how long it takes, roughly?
   refs: 65 68 87
 - Ongeveer tien minuten, niet meer.
   it: Più o meno dieci minuti, non di più.
+  en: About ten minutes, no more.
   refs: 10 65
 - Het zou mij helpen als u het nog eens zei.
   it: Mi aiuterebbe se me lo ripetesse ancora una volta (sarebbe di aiuto a me se lo dicesse ancora una volta).
+  en: It would help me if you said it once more.
   refs: 50 71 72
 - Eerst links, daarna de tweede straat weer links.
   it: Prima a sinistra, poi di nuovo a sinistra alla seconda strada.
+  en: First left, then left again at the second street.
   refs: 29 69 97
 - Hierbij dank ik u voor uw tijd.
   it: Con la presente la ringrazio per il suo tempo (con ciò ringrazio lei per il suo tempo).
+  en: I hereby thank you for your time.
   refs: 1 89
 - Hierbij? U praat als een brief!
   it: Con la presente? Parla come una lettera!
+  en: Hereby? You talk like a letter!
   refs: 89 95
 - Ik wilde niet onbeleefd zijn.
   it: Non volevo essere scortese.
+  en: I didn't want to be rude.
   refs: 68 89
 - Dat bent u zeker niet. Uit welk land komt u?
   it: Non lo è di sicuro. Da che paese viene?
+  en: You certainly aren't. Which country are you from?
   refs: 53 74
 - Uit Italië. Ik leer al lang Nederlands.
   it: Dall'Italia. Studio l'olandese da molto tempo (imparo già a lungo olandese).
+  en: From Italy. I've been learning Dutch for a long time.
   refs: 25 33 49
 - Dat hoor ik. Uit welke stad?
   it: Si sente (lo sento). Di che città?
+  en: I can hear that. From which city?
   refs: 22 29 40
 - Uit Milaan.
   it: Da Milano.
+  en: From Milan.
   refs: 2
 - Echt? Dan kunnen we ook gewoon Italiaans spreken, hoor.
   it: Davvero? Allora possiamo anche parlare italiano, eh.
+  en: Really? Then we can also just speak Italian, you know.
   refs: 52 54 72
 - Kunt u Italiaans?
   it: Lei sa l'italiano (lei può italiano)?
+  en: Can you speak Italian?
   refs: 2 54
 - Certo! Mia madre è di Milano. La stazione è di là.
   it: Certo! Mia madre è di Milano. La stazione è di là.
+  en: Of course! My mother is from Milan. The station is over there.
   refs: 2
 
 notes.it:
@@ -135,3 +153,85 @@ Leggi le frasi ad alta voce, anche da solo: la lingua si fissa così.
 - maar in fine frase: "Stuur het maar" vuol dire "mandalo pure".
 
 Hai chiuso la quattordicesima settimana: le tabelle restano qui per quando hai un dubbio, e il resto lo ritrovi parlando.
+
+notes.en:
+You have finished the fourteenth week, and these rules are the ones you will need most often. Read the sentences aloud, even alone: that is how the language sticks.
+
+1. The tenses together, each beside its English equivalent (lessons 67, 71, 73, 85, 86)
+
+| Form | English | Example | Lesson |
+|---|---|---|---|
+| present | present | Ik erger me aan het lawaai | 85 |
+| perfect: heb + participle | simple past or present perfect | Daar heb ik nooit aan gedacht | 85 |
+| simple past: was | simple past | Hij zei dat hij moe was | 71 |
+| simple past: wilde | simple past | Ze vroeg waarom ik de baan wilde | 86 |
+| past perfect: had + participle | past perfect | Hij zei dat hij het hele weekend had gewerkt | 71 |
+| past perfect after nadat | past perfect | Nadat ik de keuken had opgeruimd, heb ik boodschappen gedaan | 67 |
+| zullen: zal | will | Ik zal ervoor zorgen dat het minder wordt | 85 |
+| zou + infinitive | would | Als ik de loterij won, zou ik een boerderij kopen | 73 |
+| zou hebben / had gehad | would have | Als jij vorig jaar een lot had gekocht, had je nu een boerderij gehad | 73 |
+
+Where Dutch differs from English: the perfect (heb gewerkt) is the everyday past for a finished event, where English uses the simple past ("I worked"), and the present perfect with nooit ("I've never thought of that"). The simple past, the past perfect and zou + infinitive have the same meaning as in English; only the verb at the end of a subordinate clause moves (see 3).
+
+2. The passive in the tenses seen so far (lessons 57, 64, 88, 97)
+
+| Form | English | Example | Lesson |
+|---|---|---|---|
+| wordt + participle | is + participle | Het wordt dag en nacht bewaakt | 64 |
+| werd + participle | was + participle | Hij werd in 1932 afgesloten | 88 |
+| werden + participle (plural) | were + participle | Daarna werden de Deltawerken gebouwd | 88 |
+| is + participle (perfect) | has been + participle | Mijn fiets is gestolen | 57 |
+| er wordt + participle (no subject) | is + participle, no er | Er wordt Fries gesproken | 97 |
+
+The Dutch passive uses worden (wordt, werd), where English has "is" and "was"; in the perfect it uses zijn, and English says "has been". In er wordt Fries gesproken, er is not translated: "Frisian is spoken".
+
+3. The verb at the end: the cases of these weeks (lessons 50, 67, 86, 87, 88, 89)
+
+| Case | English | Example | Lesson |
+|---|---|---|---|
+| subordinate clause with waarom | ask why | Ze vroeg waarom ik de baan wilde | 86 |
+| subordinate clause with nadat | after | Nadat ik de keuken had opgeruimd, heb ik boodschappen gedaan | 67 |
+| relative clause with wie | anyone who | Wie over de dijk rijdt, ziet aan de ene kant het IJsselmeer | 88 |
+| te + infinitive | be on the point of | Het overleg staat op het punt te beginnen | 87 |
+| double infinitive with laten | make (someone) + infinitive | Ze hebben me drie keer laten wachten | 89 |
+| zou ... willen + infinitive, the two infinitives at the end | would like to | Ik zou hier graag willen werken | 50 |
+
+Where Dutch differs from English: the verb goes to the end of a subordinate clause (waarom ik de baan wilde), while English keeps it next to its subject: "why I wanted the job". A second verb also goes to the end (hebben ... laten wachten, zou ... willen werken), where English keeps its verbs together: "They made me wait three times", "I would like to work here".
+
+4. Er: its main uses (lessons 59, 76, 80, 85, 94)
+
+| Use | English | Example | Lesson |
+|---|---|---|---|
+| er + van | of it | U zei dat u er genoeg van had | 85 |
+| er + aan (of a thing) | on it | Ik heb er drie dagen aan gewerkt | 94 |
+| er + over (time) | it took | Ik heb er twee uur over gedaan | 76 |
+| daar + aan | about that | Daar denk ik altijd aan | 59 |
+| er first, the subject after the verb | there is, there are | Er zijn pepernoten, kleine kruidenkoekjes, en chocoladeletters | 80 |
+| er + voor before dat | make sure that | Ik zal ervoor zorgen dat het minder wordt | 85 |
+
+Er has no single English word. It becomes "of it", "on it" or "there" (er zijn = there are), or it drops out, as in "it took me two hours". Where English says "there are", the subject follows the verb in both languages.
+
+5. False friends (lesson 96)
+
+- slim: clever, not "slim" (that is slank): "Hij is zo slim" means that he is clever.
+- brutaal: cheeky or rude, not brutal (brutal is wreed): "Brutaal" means "cheeky".
+- raar: strange, not rare (rare is zeldzaam): "Raar" means "strange".
+- dom: stupid. The Dom, with a capital D, is the tower in Utrecht: "Ik voel me zo dom" means "I feel so stupid".
+
+6. Separable verbs and fixed prepositions (lessons 85, 89, 94)
+
+- zich ergeren aan (be annoyed by): "Ik erger me aan het lawaai".
+- rekenen op (count on): "Ik reken op uw begrip".
+- ervoor zorgen dat (make sure that): "Ik zal ervoor zorgen dat het minder wordt".
+- terugbellen (ring back): "En ik wil dat ze me vandaag nog terugbellen".
+- aanpassen (change): "Ik ga het aanpassen".
+- afsluiten (close): "Ik sluit af met" means "I'll close with".
+
+7. The particles (lessons 76, 89, 90, 91)
+
+- maar: "Schrijf maar op" means "just write it down".
+- wel: "Ik ben wel zenuwachtig" means "I'm nervous, though".
+- toch: "Maar je werkt toch thuis?" means "But surely you work at home?": in a question, toch asks for confirmation.
+- maar at the end of a sentence: "Stuur het maar" means "just send it".
+
+You have finished the fourteenth week: the tables stay here for when you have a doubt, and the rest comes back to you by speaking.

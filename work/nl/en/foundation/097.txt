@@ -5,8 +5,10 @@ bases: it en
 == 97 B2
 numeral: Zevenennegentigste les
 numeral.pron.it: zevënë*ne‣*χëntëχstë lès
+numeral.pron.en: zayvënë*nay‣*χëntëχstë lehss
 title: Talen van het koninkrijk
 title.it: Le lingue del regno
+title.en: Languages of the kingdom
 
 voices: f f f f f f f f f f f f f f f
 
@@ -14,44 +16,70 @@ dialogue:
 - Het Nederlands is niet de enige taal van het koninkrijk.
   it: L'olandese non è l'unica lingua del regno.
   pron.it: … *e‣*nëχë … *ko‣*nInkrèik
+  en: Dutch is not the only language of the kingdom.
+  pron.en: … *ay‣*nëχë … *koh‣*ninkrehïk
 - Het Fries is de tweede officiële taal van Nederland.
   it: Il frisone è la seconda lingua ufficiale dei Paesi Bassi.
   pron.it: … *twe‣*dë ofi*sce‣*lë …
+  en: Frisian is the second official language of the Netherlands.
+  pron.en: … *tway‣*dë Ofee*shay‣*lë …
 - Er wordt Fries gesproken in Friesland, in het noorden van het land.
   it: Si parla frisone in Frisia, nel nord del paese (c'è parlato frisone in Frisia).
+  en: Frisian is spoken in Friesland, in the north of the country.
 - Het Limburgs, dat in het zuiden wordt gesproken, heeft tonen.
   it: Il limburghese, che si parla nel sud, ha i toni.
   pron.it: … *lIm*bœrχs … *to‣*në
+  en: Limburgish, which is spoken in the south, has tones.
+  pron.en: … *lim*bœrχs … *toh‣*në
 - Door de toon kan een woord een heel andere betekenis krijgen.
   it: A seconda del tono, una parola può avere un significato molto diverso.
   pron.it: … to‣n … bë*te‣*kënIs …
+  en: Because of the tone, a word can get a very different meaning.
+  pron.en: … toh‣n … bë*tay‣*këniss …
 - In het oosten van het land wordt Nedersaksisch gesproken.
   it: Nell'est del paese si parla il basso sassone.
   pron.it: … *o‣*stë … nedër*sak*sis …
+  en: In the east of the country Low Saxon is spoken.
+  pron.en: … *oh‣*stë … naydër*sak*seess …
 - Op Aruba, Curaçao en Bonaire wordt Papiaments gesproken.
   it: Ad Aruba, Curaçao e Bonaire si parla il papiamento.
   pron.it: … a*ru*ba küra*sau* … bo*nè‣r* … papia*mènts* …
+  en: Papiamento is spoken on Aruba, Curaçao and Bonaire.
+  pron.en: … a*roo*ba küra*ssow* … boh*neh‣r* … papeea*mehnts* …
 - Het Papiaments heeft woorden uit het Spaans, het Portugees en het Nederlands.
   it: Il papiamento ha parole prese (ha parole da) dallo spagnolo, dal portoghese e dall'olandese.
   pron.it: … spa‣ns … portü*χe‣s* …
+  en: Papiamento has words from Spanish, Portuguese and Dutch.
+  pron.en: … spa‣ns … pOrtü*χay‣ss* …
 - Buiten het koninkrijk ligt Suriname, dat sinds 1975 onafhankelijk is.
   it: Fuori dal regno c'è il Suriname (fuori del regno si trova il Suriname), che è indipendente dal 1975.
   pron.it: … süri*na‣*më … onaf*han*këlëk …
+  en: Outside the kingdom lies Suriname, which has been independent since 1975.
+  pron.en: … süree*na‣*më … Onaf*han*këlëk …
 - In Suriname is het Nederlands de officiële taal.
   it: In Suriname la lingua ufficiale è l'olandese.
+  en: In Suriname, Dutch is the official language.
 - Veel mensen spreken daar ook andere talen, thuis en op straat, dat is geweldig.
   it: In quel paese molte persone parlano anche altre lingue, in casa e per strada: è bellissimo.
+  en: Many people there also speak other languages, at home and in the street; that's wonderful.
 - Die talen laten zien hoe rijk het taalgebied is, en hoe verschillend.
   it: Queste lingue mostrano quanto è ricca e quanto è varia l'area linguistica.
   pron.it: … rèik … vërs*χI*lënt
+  en: These languages show how rich the language area is, and how different.
+  pron.en: … rehïk … vërs*χi*lënt
 - Volgens mij is dat het mooiste van het koninkrijk.
   it: Secondo me è la cosa più bella del regno.
   pron.it: … *mo‣i*stë …
+  en: In my view, that's the most beautiful thing in the kingdom.
+  pron.en: … *moh‣ï*stë …
 - Het gaat dus niet om één taal, maar om veel talen naast elkaar.
   it: Non si tratta quindi di una sola lingua (non va quindi su una lingua), ma di molte lingue, una accanto all'altra.
+  en: It's therefore not about one language, but about many languages side by side.
 - Wie goed luistert, hoort ze allemaal, van Leeuwarden tot Paramaribo.
   it: Chi ascolta bene le sente tutte, da Leeuwarden a Paramaribo.
   pron.it: … *lœi*stërt … *le‣u*ardë … parama*ri*bo
+  en: Anyone who listens carefully hears them all, from Leeuwarden to Paramaribo.
+  pron.en: … *lœï*stërt … *lay‣w*ardë … parama*ree*boh
 
 notes.it:
 1. Er wordt Fries gesproken in Friesland: er wordt gesproken è il passivo con er, "si parla", come in Er wordt hier hard gewerkt (lezione 66).
@@ -62,26 +90,45 @@ notes.it:
 6. Het gaat dus niet om één taal, maar om veel talen naast elkaar: het gaat om vuol dire "si tratta di": het gaat om geld, "si tratta di soldi"; waar gaat het om?, "di che cosa si tratta?". Non confonderlo con hoe gaat het?, "come va?" (lezione 3): è lo stesso verbo, ma con om cambia senso. Naast elkaar, "uno accanto all'altro".
 7. Wie goed luistert, hoort ze allemaal: wie, "chi", porta il verbo in fondo, luistert, come nella lezione 88; la frase principale comincia poi con il verbo, hoort.
 
+notes.en:
+1. Er wordt Fries gesproken in Friesland: wordt gesproken is the passive, "is spoken". Er has no English word here: the sentence is simply "Frisian is spoken in Friesland".
+2. Het Limburgs, dat in het zuiden wordt gesproken, heeft tonen: dat is the word for "which", and wordt gesproken goes to the end of its clause, "which is spoken in the south". Tonen is the plural of de toon, "tone", which comes in the next line: in Limburgish the tone of the voice can tell two words apart.
+3. Door de toon kan een woord een heel andere betekenis krijgen: door means "because of" here; it can also mean "through" or "by", but it is not "a door" (een deur). Een betekenis krijgen is "to get a meaning", and betekenis comes from betekenen, "to mean".
+4. Het Papiaments heeft woorden uit het Spaans, het Portugees en het Nederlands: uit means "from" here: woorden uit het Spaans, "words from Spanish".
+5. Buiten het koninkrijk ligt Suriname, dat sinds 1975 onafhankelijk is: liggen is used for places too, "to lie". Suriname is no longer part of the kingdom, and Dutch is still its official language.
+6. Het gaat dus niet om één taal, maar om veel talen naast elkaar: het gaat om means "it is about", and naast elkaar is "side by side".
+7. Wie goed luistert, hoort ze allemaal: the verb luistert ends the clause that begins with wie, and the main clause then starts with its verb, hoort, so the verb is second, as in every main clause.
+
 ex1:
 - Hier wordt veel Nederlands gesproken.
   it: Qui si parla molto olandese.
+  en: A lot of Dutch is spoken here.
 - Het Papiaments is een taal.
   it: Il papiamento è una lingua.
+  en: Papiamento is a language.
 - In Paramaribo wordt Nederlands gesproken.
   it: A Paramaribo si parla olandese.
+  en: Dutch is spoken in Paramaribo.
 - Suriname is onafhankelijk.
   it: Il Suriname è indipendente.
+  en: Suriname is independent.
 - Het Nedersaksisch is een taal.
   it: Il basso sassone è una lingua.
+  en: Low Saxon is a language.
 
 ex2:
 - Er wordt [Limburgs] gesproken in het zuiden.
   it: Si parla limburghese nel sud.
+  en: Limburgish is spoken in the south.
 - Het Papiaments heeft ook woorden uit het [Portugees].
   it: Il papiamento ha anche parole dal portoghese.
+  en: Papiamento also has words from Portuguese.
 - Het Fries wordt in het [noorden] gesproken.
   it: Il frisone si parla nel nord.
+  en: Frisian is spoken in the north.
 - Suriname ligt buiten het [koninkrijk].
   it: Il Suriname si trova fuori dal regno.
+  en: Suriname lies outside the kingdom.
 - Op [Curaçao] wordt ook Papiaments gesproken.
   it: Anche a Curaçao si parla papiamento.
+  en: Papiamento is also spoken on Curaçao.

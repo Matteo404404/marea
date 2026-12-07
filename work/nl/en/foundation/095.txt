@@ -5,8 +5,10 @@ bases: it en
 == 95 B2
 numeral: Vijfennegentigste les
 numeral.pron.it: vèifë*ne‣*χëntëχstë lès
+numeral.pron.en: vehïfë*nay‣*χëntëχstë lehss
 title: Met de deur in huis
 title.it: Dritto al punto
+title.en: Straight to the point
 
 voices: f f f f f f f f f f f f f f f f
 
@@ -14,49 +16,79 @@ dialogue:
 - Nederlands heeft veel vaste uitdrukkingen, en die vertaal je niet woord voor woord.
   it: L'olandese ha molte espressioni fisse, che non si traducono parola per parola.
   pron.it: … *va*stë *œit*drœkIngë … vër*ta‣l* …
+  en: Dutch has many fixed expressions, and you don't translate those word for word.
+  pron.en: … *va*stë *œït*drœkingë … vër*ta‣l* …
 - Veel komen uit een land van water, handel en landbouw.
   it: Molte vengono da un paese d'acqua, di commercio e di agricoltura.
   pron.it: … *han*dël … *land*bau
+  en: Many come from a country of water, trade and farming.
+  pron.en: … *han*dël … *land*bow
 - Met de deur in huis vallen betekent: direct ter zake komen.
   it: Cadere con la porta in casa (letteralmente) vuol dire: andare subito al punto.
   pron.it: … *fa*lë bë*te‣*kënt di*rèk* tèr *za‣*kë …
+  en: To fall into the house with the door means: come straight to the point.
+  pron.en: … *fa*lë bë*tay‣*kënt dee*rehkt* tehr *za‣*kë …
 - De kogel is door de kerk betekent: de beslissing is definitief.
   it: La palla è passata per la chiesa (letteralmente) vuol dire: la decisione è definitiva.
   pron.it: … *ko‣*χël … bë*slI*ssIng … defini*tif*
+  en: The bullet has gone through the church means: the decision is final.
+  pron.en: … *koh‣*χël … bë*sli*ssing … dayfeenee*teef*
 - Nu komt de aap uit de mouw betekent: nu komt de waarheid aan het licht.
   it: Ora esce la scimmia dalla manica (letteralmente) vuol dire: ora la verità viene fuori.
   pron.it: … a‣p … mau … *wa‣r*hèit …
+  en: Now the monkey comes out of the sleeve means: now the truth comes to light.
+  pron.en: … a‣p … mow … *wa‣r*hehït …
 - Water bij de wijn doen betekent: iets toegeven.
   it: Mettere acqua nel vino (letteralmente) vuol dire: fare concessioni.
   pron.it: … wèin … *tu*χevë
+  en: Putting water into the wine means: making concessions.
+  pron.en: … wehïn … *too*χayvë
 - Iets aan de grote klok hangen betekent: iets overal rondvertellen.
   it: Appendere qualcosa alla grande campana (letteralmente) vuol dire: raccontarlo ai quattro venti.
   pron.it: … klok *hang*ë … ovë*ral* *ront*fërtèlë
+  en: Hanging something on the big bell means: telling it everywhere.
+  pron.en: … klOk *hang*ë … ohvë*ral* *rOnt*fërtehlë
 - De koe bij de hoorns vatten betekent: een probleem moedig aanpakken.
   it: Prendere la mucca per le corna (letteralmente) vuol dire: affrontare il problema di petto.
   pron.it: … ku … ho‣rns *fa*të … pro*ble‣m* *mu*dëχ *a‣n*pakë
+  en: Taking the cow by the horns means: tackling a problem head-on.
+  pron.en: … koo … hoh‣rns *fa*të … prO*blay‣m* *moo*dëχ *a‣n*pakë
 - Gebruik ze in een gesprek, niet in een formele brief.
   it: Usale in una conversazione, non in una lettera formale.
   pron.it: χë*brœik* … for*me‣*lë brif
+  en: Use them in a conversation, not in a formal letter.
+  pron.en: χë*brœïk* … fOr*may‣*lë breef
 - Ze maken een zin levendig, en Nederlanders gebruiken ze vaak.
   it: Rendono una frase viva, e gli olandesi le usano spesso.
   pron.it: … *le‣*vëndëχ …
+  en: They make a sentence lively, and the Dutch use them often.
+  pron.en: … *lay‣*vëndëχ …
 - Je hoort ze op straat en leest ze in de krant.
   it: Le senti per strada e le leggi sul giornale.
   pron.it: … le‣st …
+  en: You hear them in the street and read them in the newspaper.
+  pron.en: … lay‣st …
 - Vraag ook aan een Nederlander wat ze betekenen, die helpt graag.
   it: Chiedi anche a un olandese che cosa significano: lui ti aiuta volentieri.
   pron.it: … *ne‣*dërlandër … bë*te‣*kënë …
+  en: Ask a Dutch person, too, what they mean: they're glad to help.
+  pron.en: … *nay‣*dërlandër … bë*tay‣*kënë …
 - Wie ze kent, begrijpt het Nederlands beter.
   it: Chi le conosce capisce meglio l'olandese.
   pron.it: … bë*χrèipt* …
+  en: Anyone who knows them understands Dutch better.
+  pron.en: … bë*χrehïpt* …
 - Probeer er elke dag één te gebruiken.
   it: Prova a usarne una ogni giorno.
+  en: Try to use one of them every day.
 - Maak er zelf een paar zinnen mee, met je eigen woorden.
   it: Fanne qualche frase, con parole tue.
   pron.it: … *zI*në …
+  en: Make a few sentences with them yourself, in your own words.
+  pron.en: … *zi*në …
 - Zo leer je ze vanzelf.
   it: Così le impari senza accorgertene (così le impari da sé).
+  en: That way you learn them naturally.
 
 notes.it:
 1. Nederlands heeft veel vaste uitdrukkingen: una vaste uitdrukking è un'espressione fissa, come "in bocca al lupo" in italiano.
@@ -67,29 +99,51 @@ notes.it:
 6. Iets aan de grote klok hangen betekent: iets overal rondvertellen: la grande klok è la campana più grande, e la frase vuol dire "raccontarlo a tutti".
 7. De koe bij de hoorns vatten: dove l'italiano prende il toro per le corna, l'olandese prende la mucca; vatten è "afferrare", e aanpakken, "affrontare", si stacca: ik pak het probleem aan.
 
+notes.en:
+1. Nederlands heeft veel vaste uitdrukkingen: vaste uitdrukkingen are fixed expressions, like "break a leg" in English.
+2. Met de deur in huis vallen betekent: direct ter zake komen: ter zake komen means "to come to the point", and the literal sense is falling into the house with the door.
+3. De kogel is door de kerk betekent: de beslissing is definitief: the literal sense is that the bullet has gone through the church, and the decision is final.
+4. Nu komt de aap uit de mouw: it is said when what somebody was hiding comes out, their real intention; de mouw is "sleeve".
+5. Water bij de wijn doen betekent: iets toegeven: toegeven means "to give in" or "to concede", and the literal sense is putting water into the wine.
+6. Iets aan de grote klok hangen betekent: iets overal rondvertellen: the literal sense is hanging something on the big bell, so that everyone hears it.
+7. De koe bij de hoorns vatten: English has a bull here, "take the bull by the horns", and Dutch has a cow. Vatten means "to grab", and aanpakken, "to tackle", is a separable verb.
+
 ex1:
 - Hij valt altijd met de deur in huis.
   it: Lui va sempre dritto al punto.
+  en: He always comes straight to the point.
 - De kogel is door de kerk.
   it: La decisione è definitiva.
+  en: The decision is final.
 - Nu komt de aap uit de mouw.
   it: Ora la verità viene fuori.
+  en: Now the truth comes to light.
 - Je moet de koe bij de hoorns vatten.
   it: Devi affrontare il problema di petto.
+  en: You have to tackle the problem head-on.
 - Ik doe water bij de wijn.
   it: Faccio concessioni.
+  en: I make concessions.
 
 ex2:
 - Met de [deur] in huis vallen.
   it: Cadere con la porta in casa.
+  en: To fall into the house with the door.
 - Iets aan de grote [klok] hangen.
   it: Appendere qualcosa alla grande campana.
+  en: To hang something on the big bell.
 - De koe bij de [hoorns] vatten.
   it: Prendere la mucca per le corna.
+  en: To take the cow by the horns.
 - Nu komt de [aap] uit de mouw.
   it: Ora esce la scimmia dalla manica.
+  en: Now the monkey comes out of the sleeve.
 - Water bij de [wijn] doen.
   it: Mettere acqua nel vino.
+  en: To put water into the wine.
 
 aside.it:
 Mancano cinque lezioni alla fine di questo corso.
+
+aside.en:
+Five lessons are left before the end of this course.

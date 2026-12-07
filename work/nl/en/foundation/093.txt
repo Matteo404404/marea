@@ -5,8 +5,10 @@ bases: it en
 == 93 B2
 numeral: Drieënnegentigste les
 numeral.pron.it: drië*ne‣*χëntëχstë lès
+numeral.pron.en: dreeë*nay‣*χëntëχstë lehss
 title: Nederlands in België
 title.it: L'olandese in Belgio
+title.en: Dutch in Belgium
 
 voices: f f f f f f f f f f f f f
 
@@ -14,41 +16,66 @@ dialogue:
 - Het Nederlands wordt niet alleen in Nederland gesproken.
   it: L'olandese non si parla solo nei Paesi Bassi.
   pron.it: … χë*spro‣*kë
+  en: Dutch is not only spoken in the Netherlands.
+  pron.en: … χë*sproh‣*kë
 - Ook in Vlaanderen, het noordelijke deel van België, wordt het gesproken.
   it: Anche nelle Fiandre, la parte settentrionale del Belgio, si parla (viene parlato).
   pron.it: … *vla‣n*dërë … *no‣r*dëlëkë … *bèl*χië …
+  en: It is also spoken in Flanders, the northern part of Belgium.
+  pron.en: … *vla‣n*dërë … *noh‣r*dëlëkë … *behl*χeeë …
 - Sinds 1980 bestaat de Nederlandse Taalunie, opgericht door Nederland en België.
   it: Dal 1980 esiste la Nederlandse Taalunie, fondata dai Paesi Bassi e dal Belgio.
   pron.it: sInts bë*sta‣d* … *ta‣*lüni *op*χërIχ …
+  en: The Nederlandse Taalunie has existed since 1980, founded by the Netherlands and Belgium.
+  pron.en: sints bë*sta‣d* … *ta‣*lünee *Op*χëriχ …
 - Die organisatie zorgt voor samenwerking over de taal tussen beide landen.
   it: Questa organizzazione coordina (provvede a) la collaborazione sulla lingua tra i due paesi.
   pron.it: … orχani*za‣t*si zorχt … *sa‣*mënwèrkIng … *lan*dë
+  en: That organisation ensures cooperation on the language between the two countries.
+  pron.en: … Orχanee*za‣t*see zOrχt … *sa‣*mënwehrking … *lan*dë
 - In het Vlaams zegt men soms "goesting" voor "zin" en "plezant" voor "leuk".
   it: In fiammingo si dice a volte "goesting" per "zin" e "plezant" per "leuk".
   pron.it: … fla‣m … *χu*stIng … ple*zant* …
+  en: In Flemish, people sometimes say "goesting" for "zin" and "plezant" for "leuk".
+  pron.en: … fla‣m … *χoo*sting … play*zant* …
 - Ook "dag" is in Vlaanderen een groet, voor hallo en voor tot ziens.
   it: Anche "dag" è un saluto nelle Fiandre, per ciao e per arrivederci.
+  en: "Dag" is also a greeting in Flanders, for hello and for goodbye.
 - In het Vlaams zegt men "gij" of "ge" voor "jij".
   it: In fiammingo si dice "gij" o "ge" per "jij".
   pron.it: … χèi … χë …
+  en: In Flemish, people say "gij" or "ge" for "jij".
+  pron.en: … χehï … χë …
 - In het zuiden en in Vlaanderen klinkt de g zachter.
   it: Nel sud e nelle Fiandre la g suona più dolce (più morbida).
   pron.it: … *sœi*dë … klInk … χe‣ *zaχ*tër
+  en: In the south and in Flanders the g sounds softer.
+  pron.en: … *sœï*dë … klink … χay‣ *zaχ*tër
 - Brussel is officieel tweetalig: Frans en Nederlands.
   it: Bruxelles è ufficialmente bilingue: francese e olandese.
   pron.it: *brœ*ssël … ofi*sce‣l* *twe‣*talëχ …
+  en: Brussels is officially bilingual: French and Dutch.
+  pron.en: *brœ*ssël … Ofee*shay‣l* *tway‣*talëχ …
 - "Vlaams" is de naam die men geeft aan het Nederlands van Vlaanderen en zijn dialecten.
   it: "Fiammingo" è il nome dato all'olandese delle Fiandre e ai suoi dialetti.
   pron.it: … na‣m … χe‣ft … dia*lèk*të
+  en: "Vlaams" is the name people give to the Dutch of Flanders and its dialects.
+  pron.en: … na‣m … χay‣ft … deea*lehk*të
 - Het is geen aparte taal: het is één taal met veel verschillende varianten.
   it: Non è una lingua separata: è una sola lingua con molte varianti.
   pron.it: … a*par*të … vërs*χI*lëndë vari*an*të
+  en: It is not a separate language: it is one language with many different variants.
+  pron.en: … a*par*të … vërs*χi*lëndë varee*an*të
 - Brussel laat zien dat twee talen naast elkaar kunnen bestaan.
   it: Bruxelles mostra che due lingue possono convivere (esistere una accanto all'altra).
   pron.it: … *ta‣*lë … bë*sta‣n*
+  en: Brussels shows that two languages can exist side by side.
+  pron.en: … *ta‣*lë … bë*sta‣n*
 - Wie Nederlands leert, kan zich dus in het hele taalgebied redden.
   it: Chi impara l'olandese, quindi, se la cava in tutta l'area linguistica (può cavarsela nell'intera area linguistica).
   pron.it: … le‣rt … zIχ … *ta‣l*χëbit *rè*dë
+  en: Anyone who learns Dutch can therefore get by in the whole language area.
+  pron.en: … lay‣rt … ziχ … *ta‣l*χëbeet *reh*dë
 
 notes.it:
 1. Het Nederlands wordt niet alleen in Nederland gesproken. Ook in Vlaanderen ...: niet alleen ..., (maar) ook vuol dire "non solo ..., ma anche": hij spreekt niet alleen Nederlands, maar ook Frans.
@@ -60,26 +87,46 @@ notes.it:
 7. "Vlaams" is de naam die men geeft aan het Nederlands van Vlaanderen en zijn dialecten: è un nome per la stessa lingua, non una lingua diversa.
 8. Wie Nederlands leert, kan zich dus in het hele taalgebied redden: zich redden vuol dire "cavarsela": ik red me wel, "me la cavo"; het taalgebied, "l'area linguistica", è taal + gebied.
 
+notes.en:
+1. Het Nederlands wordt niet alleen in Nederland gesproken. Ook in Vlaanderen ...: niet alleen means "not only", and ook, "also", begins the next sentence. Wordt ... gesproken is the passive, "is spoken": wordt, then the participle at the end.
+2. Sinds 1980 bestaat de Nederlandse Taalunie, opgericht door Nederland en België: with sinds, bestaat is "has existed", the present where English uses the perfect. Opgericht is the past participle of oprichten, "to found": the Dutch Language Union was founded by the Netherlands and Belgium.
+3. In het Vlaams zegt men soms "goesting" voor "zin": goesting is a Flemish word, used where standard Dutch says zin, "fancy", as in zin hebben, "to feel like".
+4. In het Vlaams zegt men "gij" of "ge" voor "jij": gij and ge are Flemish forms of "you"; standard Dutch says jij.
+5. In het zuiden en in Vlaanderen klinkt de g zachter: in the north the g is the rough χ sound, while in the south and in Flanders it is softer.
+6. Brussel is officieel tweetalig: tweetalig, "bilingual", is twee, "two", + taal, "language", + -ig.
+7. "Vlaams" is de naam die men geeft aan het Nederlands van Vlaanderen en zijn dialecten: Flemish is the name for the Dutch of Flanders, not for a different language.
+8. Wie Nederlands leert, kan zich dus in het hele taalgebied redden: zich redden means "to get by", and taalgebied is taal, "language", + gebied, "area", so "language area".
+
 ex1:
 - Frans wordt ook gesproken.
   it: Si parla anche il francese.
+  en: French is also spoken.
 - Brussel ligt in België.
   it: Bruxelles si trova in Belgio.
+  en: Brussels lies in Belgium.
 - De taal wordt in Vlaanderen gesproken.
   it: La lingua si parla nelle Fiandre.
+  en: The language is spoken in Flanders.
 - Wij gebruiken het woord zin.
   it: Noi usiamo la parola zin.
+  en: We use the word zin.
 - Dat is één taal met twee namen.
   it: È una sola lingua con due nomi.
+  en: That's one language with two names.
 
 ex2:
 - Frans wordt ook in België [gesproken].
   it: Il francese si parla anche in Belgio.
+  en: French is also spoken in Belgium.
 - Sinds 1980 [bestaat] die organisatie.
   it: Dal 1980 esiste quell'organizzazione.
+  en: That organisation has existed since 1980.
 - In het Vlaams zegt men soms "plezant" voor "[leuk]".
   it: In fiammingo si dice a volte "plezant" per "leuk".
+  en: In Flemish, people sometimes say "plezant" for "nice".
 - In het Vlaams zegt men ook "[gij]" voor "jij".
   it: In fiammingo si dice anche "gij" per "jij".
+  en: In Flemish, people also say "gij" for "jij".
 - Brussel heeft [twee] talen.
   it: Bruxelles ha due lingue.
+  en: Brussels has two languages.

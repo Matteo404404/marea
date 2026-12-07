@@ -5,8 +5,10 @@ bases: it en
 == 94 B2
 numeral: Vierennegentigste les
 numeral.pron.it: virë*ne‣*χëntëχstë lès
+numeral.pron.en: veerë*nay‣*χëntëχstë lehss
 title: Dat is niet goed
 title.it: Così non va
+title.en: That's not good
 
 voices: f m f m f m f m f m f m f m f m f m
 
@@ -14,47 +16,73 @@ dialogue:
 - Hier is mijn plan voor de nieuwe folder.
   it: Ecco il mio piano per il nuovo depliant.
   pron.it: … *fol*dër
+  en: Here is my plan for the new leaflet.
+  pron.en: … *fOl*dër
 - Laat me het even rustig bekijken, dan geef ik je een eerlijk antwoord.
   it: Lascia che lo guardi con calma, poi ti do una risposta onesta.
+  en: Let me look at it calmly for a moment, then I'll give you an honest answer.
 - Ik hoop dat het goed is, ik ben er zelf best trots op.
   it: Spero che vada bene, io ne sono piuttosto fiera.
+  en: I hope it's good, I'm pretty proud of it myself.
 - Dat is niet goed.
   it: Non va bene (quello non è buono).
+  en: That's not good.
 - Niet goed? Ik heb er drie dagen aan gewerkt, elke avond tot laat.
   it: Non va bene? Ci ho lavorato per tre giorni, ogni sera fino a tardi.
+  en: Not good? I worked on it for three days, every evening until late.
 - Nee. Pagina twee klopt niet, dat zie je zo.
   it: No. La pagina due non è corretta, si vede subito.
   pron.it: … pa*χi*na …
+  en: No. Page two isn't right, you can see that straight away.
+  pron.en: … pa*χee*na …
 - Welke fout dan?
   it: Quale errore, allora?
   pron.it: … fau …
+  en: Which mistake, then?
+  pron.en: … fow …
 - De datum klopt niet. En eerlijk gezegd is pagina drie ook zwak.
   it: La data è sbagliata (non quadra). E a dire il vero (onestamente detto), anche la pagina tre è debole.
   pron.it: … swak
+  en: The date isn't right. And to be honest, page three is also weak.
+  pron.en: … swak
 - Zwak? Dat is niet aardig, na al dat werk.
   it: Debole? Non è molto gentile, dopo tutto quel lavoro.
+  en: Weak? That's not nice, after all that work.
 - Het is eerlijk. Dat helpt je meer, ook voor de volgende keer.
   it: È sincero. Ti aiuta di più, anche per la prossima volta.
+  en: It's honest. That helps you more, also for next time.
 - Ik ga het aanpassen. Ik werk de hele avond.
   it: Lo modifico. Lavoro tutta la sera.
   pron.it: … *a‣n*passë …
+  en: I'm going to change it. I'll work all evening.
+  pron.en: … *a‣n*passë …
 - Doe dat, want de folder moet morgen af zijn.
   it: Fallo, perché il depliant deve essere pronto domani.
+  en: Do that, because the leaflet has to be finished tomorrow.
 - Dat wordt druk, maar ik vertrouw erop dat het op tijd klaar is.
   it: Sarà dura, ma confido che sia pronto in tempo.
+  en: It's going to be busy, but I trust it'll be ready on time.
 - Goed gedaan, dat ziet er helemaal anders uit.
   it: Fatto bene (bene fatto): questo sembra completamente un'altra cosa.
+  en: Well done, that looks completely different.
 - Goed? Alleen goed?
   it: Bene? Solo bene?
+  en: Good? Only good?
 - Niet verkeerd, zelfs.
   it: Non male, anzi (non sbagliato, persino).
   pron.it: … fër*ke‣rt* zèlfs
+  en: Not bad, even.
+  pron.en: … fër*kay‣rt* zehlfs
 - Is dat positief?
   it: È positivo?
   pron.it: … pozi*tif*
+  en: Is that positive?
+  pron.en: … pohzee*teef*
 - In Nederland is dat een compliment. Ga je mee naar de borrel?
   it: Nei Paesi Bassi è un complimento. Vieni anche tu alla borrel (vai con noi alla borrel)?
   pron.it: … kompli*mènt* …
+  en: In the Netherlands that's a compliment. Are you coming along to the borrel?
+  pron.en: … kOmplee*mehnt* …
 
 notes.it:
 1. Dat is niet goed: qui niet goed vuol dire "non va bene", una frase secca ma non un insulto.
@@ -66,29 +94,53 @@ notes.it:
 7. In Nederland is dat een compliment: een compliment è "un complimento" (een compliment geven, "fare un complimento"); la battuta è che niet verkeerd, "non male", per un olandese vale già come lode.
 8. Ga je mee naar de borrel?: meegaan vuol dire "venire anche tu", e la borrel è il bicchiere del venerdì dopo il lavoro (lezione 79).
 
+notes.en:
+1. Hier is mijn plan voor de nieuwe folder: a folder is a leaflet or brochure. The kind on a computer is a map in Dutch.
+2. Dat is niet goed: here niet goed means "not good", a blunt line, but not an insult.
+3. Pagina twee klopt niet. Welke fout dan?: klopt niet is "isn't right", as in lesson 72. Fout is "mistake" here, so welke fout dan is "which mistake, then".
+4. Eerlijk gezegd is pagina drie ook zwak: eerlijk gezegd is "to be honest", as in lesson 22, and zwak is "weak".
+5. Ik ga het aanpassen: aanpassen means "to change" or "to adjust", and ik ga with an infinitive is "I'm going to".
+6. Goed gedaan: gedaan is the past participle of doen, "to do", and goed gedaan is "well done".
+7. Niet verkeerd, zelfs: niet verkeerd is "not bad", and zelfs adds "even": the praise is understated.
+8. In Nederland is dat een compliment: een compliment is "a compliment", the same word as in English, and here "not bad" already counts as one.
+9. Ga je mee naar de borrel?: meegaan means "to come along", so ga je mee is "are you coming along?". The borrel is an informal gathering with something to drink, as in lesson 79.
+
 ex1:
 - Ik ga het morgen aanpassen.
   it: Lo modifico domani.
+  en: I'm going to change it tomorrow.
 - Dat helpt je niet.
   it: Questo non ti aiuta.
+  en: That doesn't help you.
 - Gaat hij mee naar de borrel?
   it: Viene anche lui alla borrel?
+  en: Is he coming along to the borrel?
 - Het is niet eerlijk.
   it: Non è giusto.
+  en: It's not honest.
 - Dat is niet verkeerd.
   it: Non è sbagliato.
+  en: That's not bad.
 
 ex2:
 - Het boek [klopt] niet.
   it: Il libro non è corretto.
+  en: The book isn't right.
 - [Eerlijk] gezegd is het boek ook zwak.
   it: A dire il vero, anche il libro è debole.
+  en: To be honest, the book is also weak.
 - Ik werk de hele [dag].
   it: Lavoro tutto il giorno.
+  en: I'll work all day.
 - Het is goed [gedaan].
   it: È fatto bene.
+  en: It's been done well.
 - Ga je mee naar het [feest]?
   it: Vieni anche tu alla festa?
+  en: Are you coming along to the party?
 
 culture.it:
 La franchezza olandese è un modo di rispettare l'altro: si dice la cosa com'è, senza giri di parole. Il proverbio «Doe maar gewoon, dan doe je al gek genoeg» vuol dire: comportati in modo normale, e sei già abbastanza strano.
+
+culture.en:
+Dutch directness is a form of respect: you say things as they are, without beating about the bush. The proverb "Doe maar gewoon, dan doe je al gek genoeg" means: just act normally, and you are already mad enough.

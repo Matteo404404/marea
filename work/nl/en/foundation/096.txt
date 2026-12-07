@@ -5,8 +5,10 @@ bases: it en
 == 96 B2
 numeral: Zesennegentigste les
 numeral.pron.it: zezë*ne‣*χëntëχstë lès
+numeral.pron.en: zayzë*nay‣*χëntëχstë lehss
 title: Valse vrienden
 title.it: Falsi amici
+title.en: False friends
 
 voices: m f m f m f m f m f m f m
 
@@ -14,39 +16,62 @@ dialogue:
 - Goedemiddag. Ik zoek een cadeau voor mijn zoon. Hij is zo slim en hij leest elke avond graag.
   it: Buongiorno. Cerco un regalo per mio figlio. È così magro e legge volentieri ogni sera.
   pron.it: … zo‣n …
+  en: Good afternoon. I'm looking for a present for my son. He's so clever, and he likes reading every evening.
+  pron.en: … zoh‣n …
 - Slim? Dat betekent intelligent. Bedoelt u slank?
   it: Slim? Vuol dire "intelligente". Intende snello?
   pron.it: … Intèli*χènt* bë*dult* …
+  en: "Slim"? That means "intelligent". Do you mean slim?
+  pron.en: … intehlee*χehnt* bë*doolt* …
 - Ja, slank! Hoeveel kost dit boek eigenlijk?
   it: Sì, snello! Quanto costa, in realtà, questo libro?
+  en: Yes, slim! How much does this book cost, actually?
 - Dit boek is niet duur. Het is prima voor tien euro, en het is erg mooi.
   it: Questo libro non è caro. Va benissimo per dieci euro (è prima per dieci euro), ed è davvero bello.
+  en: This book isn't expensive. It's fine for ten euros, and it's very beautiful.
 - Prima? Voor mij betekent prima "eerst", niet "goed", dat geloof ik.
   it: "Prima"? Per me "prima" vuol dire "per primo", non "bene", credo.
+  en: "Prima"? For me "prima" means "first", not "good", I think.
 - Hier betekent prima "goed". Het is echt prima, meneer, u kunt er gerust op rekenen.
   it: Qui "prima" vuol dire "bene". È davvero ottimo, signore, può starne certo.
   pron.it: … *re‣*kënë
+  en: Here "prima" means "good". It really is fine, sir, you can safely count on it.
+  pron.en: … *ray‣*kënë
 - Goed. En die jongen daar is erg brutaal en hij loopt steeds rond.
   it: Bene. E quel ragazzo laggiù è molto brutto e non sta mai fermo.
   pron.it: … *yong*ë … brü*ta‣l* …
+  en: Good. And that boy over there is very cheeky, and he keeps walking around.
+  pron.en: … *yOng*ë … brü*ta‣l* …
 - Brutaal betekent "sfacciato", niet "brutto". Hij pakt gewoon de koekjes, zonder te vragen.
   it: Brutaal vuol dire "sfacciato", non "brutto". Prende semplicemente (prende e basta) i biscotti, senza chiedere.
   pron.it: … sfak*scia‣*to … *brœ*to … pakt …
+  en: "Brutaal" means "cheeky", not "brutal". He just takes the biscuits, without asking.
+  pron.en: … sfak*sha‣*toh … *brœ*toh … pakt …
 - Dan is hij raar, bedoel ik: een raar kind, een zeldzaam kind.
   it: Allora è un bambino raro, voglio dire: un bambino unico.
   pron.it: … kInt … *zèlt*sam …
+  en: Then he's "raar", I mean: a "raar" child, a rare child.
+  pron.en: … kint … *zehlt*sam …
 - Raar betekent "strano". Hij is niet zeldzaam, hij is gewoon druk op zijn manier.
   it: "Raar" vuol dire "strano". Non è raro, è solo vivace a modo suo.
   pron.it: … *stra‣*no …
+  en: "Raar" means "strange". He isn't rare, he's just lively in his own way.
+  pron.en: … *stra‣*noh …
 - Strano? Ik voel me zo dom, en ook een beetje gek.
   it: Strano? Mi sento così stupido, e anche un po' matto.
   pron.it: … dom …
+  en: Strange? I feel so stupid, and a bit mad too.
+  pron.en: … dOm …
 - De Dom? Bedoelt u die toren daar?
   it: Il Dom? Intende quella torre là?
   pron.it: … *to‣*rë …
+  en: The Dom? Do you mean that tower over there?
+  pron.en: … *toh‣*rë …
 - Nee, dom: stupido. Maar ik neem dit boek, en daarna ga ik naar die toren.
   it: No, dom: stupido. Ma prendo questo libro, e poi vado a vedere quella torre.
   pron.it: … stü*pi*do …
+  en: No, dom: stupid. But I'll take this book, and after that I'll go to that tower.
+  pron.en: … stü*pee*doh …
 
 notes.it:
 1. Hij is zo slim: slim vuol dire "intelligente", non "magro": per "magro" in olandese si dice slank.
@@ -56,29 +81,50 @@ notes.it:
 5. Hij is gewoon druk: druk, detto di un bambino, è "vivace, agitato"; het is druk vuol dire "c'è molta gente, c'è traffico", e ik heb het druk, "sono molto occupato".
 6. Ik voel me zo dom: dom vuol dire "stupido", ma de Dom di Utrecht è la cattedrale, con la sua torre altissima: per questo il commesso capisce male.
 
+notes.en:
+1. Hij is zo slim: slim means "clever" in Dutch, not "slim". The Dutch word for "slim" is slank.
+2. Prima? Voor mij betekent prima "eerst": prima means "fine" or "great" in Dutch, not "first", and the next line corrects the customer.
+3. Brutaal betekent ...: brutaal means "cheeky" or "rude", not "brutal", which is wreed in Dutch.
+4. Raar betekent ...: raar means "strange", not "rare", which is zeldzaam in Dutch.
+5. Hij is gewoon druk op zijn manier: said of a child, druk means "lively" rather than "busy".
+6. Ik voel me zo dom: dom means "stupid". The shop assistant hears the same sound as De Dom, the tower in Utrecht, and asks about it.
+
 ex1:
 - Dit boek is niet duur.
   it: Questo libro non è caro.
+  en: This book isn't expensive.
 - Het is echt prima.
   it: È davvero ottimo.
+  en: It really is fine.
 - Mijn zoon is slim.
   it: Mio figlio è intelligente.
+  en: My son is clever.
 - Die jongen is brutaal.
   it: Quel ragazzo è sfacciato.
+  en: That boy is cheeky.
 - Ik voel me niet dom.
   it: Non mi sento stupido.
+  en: I don't feel stupid.
 
 ex2:
 - Die vrouw is erg [slim].
   it: Quella donna è molto intelligente.
+  en: That woman is very clever.
 - Mijn zoon is niet [dom].
   it: Mio figlio non è stupido.
+  en: My son is not stupid.
 - Dit boek is [prima] voor tien euro.
   it: Questo libro va benissimo per dieci euro.
+  en: This book is fine for ten euros.
 - Mijn zoon is soms [brutaal].
   it: Mio figlio è a volte sfacciato.
+  en: My son is sometimes cheeky.
 - Dat is een [raar] kind.
   it: È un bambino strano.
+  en: That's a strange child.
 
 culture.it:
 La Domtoren di Utrecht, alta 112 metri, è il campanile più alto dei Paesi Bassi. Fu costruita tra il 1321 e il 1382 per il duomo, la cattedrale di San Martino; Dom viene dal latino domus, come il nostro duomo. Nel 1674 una tempesta fece crollare la navata, che non fu mai ricostruita: per questo oggi la torre sta da sola, e dove c'era la navata c'è una piazza, il Domplein. Con una visita guidata si sale in cima per 465 gradini.
+
+culture.en:
+The Dom tower in Utrecht, 112 metres high, is the tallest church tower in the Netherlands. It was built between 1321 and 1382 for the cathedral of Saint Martin. Dom comes from the Latin domus, "house", and the English word "dome" has the same root. In 1674 a storm brought down the nave, which was never rebuilt: so the tower now stands alone, and where the nave was there is a square, the Domplein. On a guided visit you climb 465 steps to the top.
