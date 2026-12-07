@@ -353,3 +353,11 @@ Notes
 - A -t-drop example must show a verb that loses it (woon je, wil je, drink je); kun je does not. A "(lesson N)" never points at a later lesson, and a note quotes the exact dialogue form (want ik wil niet betalen, not "Ik wil niet betalen").
 - Never write "English says the same", "has no X" or "does not change with the person" unchecked: English verbs do change (he wants), "going to" is not the same place as Dutch's final infinitive, and "can" is only informally permission.
 - A sound note about split verbs or sounds not in the lesson's `pron.en` takes its figure from `--say` (*œït*doon, *may‣*naymë), and a revision paragraph is true sentence by sentence, with no calques ("the heart of this scene").
+
+## Rules added after week 5
+
+- Two Dutch words never share one English word, also across the lesson's exercises: geweest is "been", gegaan is "gone" or "went" (never "I've been to the bank" for naar de bank gegaan); mooi, leuk, lekker and heerlijk each keep their own word (mooi "beautiful", leuk "nice", lekker "lovely", as in lessons 1–11).
+- A perfect with "all day" or "all evening" is the English simple past (he cooked all evening); "has cooked all evening" and "How has he got home?" are not English.
+- A claim about when a verb takes zijn or hebben must be one you know: vergeten takes hebben and zijn both, so say so instead of inheriting a split from the Italian side. Never write that English "drops it" or "says" something about a Dutch pattern without checking (morgen is het zaterdag: state only the verb-second order).
+- A note comments only on words of its own lesson, with the real sense of the line (iets is "anything" in a question); no remark that has no content for English (prepositions "take de or het"), no "as on the British sign", and no American word where British and American agree (fridge).
+- A revision table keeps the Italian table's columns and rows (infinitive, jij, u), with English meanings; where a row's word is not in a dialogue, say nothing false about its lesson.

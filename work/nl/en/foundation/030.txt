@@ -5,38 +5,59 @@ bases: it en
 == 30 A2
 numeral: Dertigste les
 numeral.pron.it: *dèr*tëχstë lès
+numeral.pron.en: *dehr*tëχstë lehss
 title: Waar is de afstandsbediening?
 title.it: Dov'è il telecomando?
+title.en: Where is the remote control?
 
 voices: m f m f m f m f m
 dialogue:
 - Waar is de afstandsbediening? Ik zie hem niet meer. Ik kan hem ook niet vinden.
   it: Dov'è il telecomando? Non lo vedo più. Non riesco nemmeno a trovarlo.
   pron.it: … *af*stantsbëdinIng … si …
+  en: Where is the remote control? I don't see it any more. I can't find it either.
+  pron.en: … *af*stantsbëdeening … see …
 - Op de tafel. Kijk daar nog even goed. Tussen de kopjes en de borden.
   it: Sul tavolo. Guarda ancora bene lì. Tra le tazzine e i piatti.
   pron.it: … *ta‣*fël kèig … *tœ*ssë … *kop*yës … *bor*dë
+  en: On the table. Have another good look there. Between the cups and the plates.
+  pron.en: … *ta‣*fël kehïg … *tœ*ssë … *kOp*yëss … *bOr*dë
 - Niet op de tafel. Daar zoek ik al tien minuten. Ik ben er helemaal moe van.
   it: Non sul tavolo. Lo cerco lì da dieci minuti. (Lì cerco già dieci minuti.) Ne sono proprio stufo.
+  en: Not on the table. I've been looking there for ten minutes already. I'm completely tired of it.
 - Onder de krant? Daar ligt hij soms. Of misschien op de stoel.
   it: Sotto il giornale? A volte sta lì. (Lì giace a volte.) O forse sulla sedia.
   pron.it: … krant … lIχt … stul
+  en: Under the newspaper? It sometimes lies there. Or maybe on the chair.
+  pron.en: … krant … liχt … stool
 - Niet onder de krant. Hij ligt ook niet op de vloer, zie je.
   it: Non sotto il giornale. Non sta neanche per terra, vedi. (Non giace neanche sul pavimento.)
   pron.it: … vlu‣r …
+  en: Not under the newspaper. It isn't lying on the floor either, you see.
+  pron.en: … vloo‣r …
 - Achter het kussen? Naast de bank? Of op een andere plek?
   it: Dietro il cuscino? Accanto al divano? O in un altro posto?
   pron.it: *aχ*tër … *kœ*ssë … plèk
+  en: Behind the cushion? Next to the sofa? Or in another spot?
+  pron.en: *aχ*tër … *kœ*ssë … plehk
 - Nee, daar is hij ook niet. Ik heb echt geen idee.
   it: No, non è neanche lì. Davvero non ne ho idea.
+  en: No, it isn't there either. I really have no idea.
 - In de koelkast? Daar kijk je nog niet, toch?
   it: Nel frigorifero? Lì non hai ancora guardato, vero?
   pron.it: … *kul*kast …
+  en: In the fridge? You're not looking there yet, are you?
+  pron.en: … *kool*kast …
 - Ja! En de melk ligt op de bank.
   it: Sì! E il latte è sul divano. (Il latte giace sul divano.)
   pron.it: … lIχt …
+  en: Yes! And the milk is lying on the sofa.
+  pron.en: … liχt …
 sounds.it:
 1. Nei composti l'accento cade sulla prima parte: koelkast si dice *kul*kast, afstandsbediening si dice *af*stantsbëdinIng. La seconda parte resta più leggera, come in una parola italiana composta.
+
+sounds.en:
+1. In compounds the stress falls on the first part, as in English DOOR-bell: *kool*kast (koelkast), *af*stantsbëdeening (afstandsbediening). The second part is lighter.
 
 notes.it:
 1. Waar is de afstandsbediening?: waar è "dove", e il verbo is sta al secondo posto, come in waar naartoe? (lezione 18). Afstandsbediening è il telecomando, una parola de fatta di afstand, distanza, e bediening, comando: una parola lunga, ma si capisce dalle sue due metà.
@@ -47,29 +68,52 @@ notes.it:
 6. In de koelkast: koelkast è il frigorifero, una parola de. In de koelkast è "nel frigorifero": in, dentro.
 7. De melk ligt op de bank: liggen vuol dire stare sdraiato o giacere, e ligt è la forma per una cosa che giace. L'olandese distingue se una cosa giace, sta in piedi o è seduta: lo vedremo per intero nella lezione 48.
 
+notes.en:
+1. Waar is de afstandsbediening?: waar is "where is", and the subject comes after the verb, the same order as English "Where is the remote control?". Afstandsbediening is a de-word, built from afstand, "distance", and bediening, "control". In the lines that follow it is hij, "it", not het.
+2. Op de tafel: op means "on" for a thing lying on a surface, as in English "on the table". Tafel is a de-word. For something inside a container Dutch uses in, as in English "in the fridge" (in de koelkast).
+3. Niet op de tafel: niet goes before the part it negates, here the place: niet op de tafel, "not on the table". When niet negates the whole sentence it goes last, as in dat weet ik nog niet (lesson 15).
+4. Onder de krant, achter het kussen, naast de bank: onder is "under", achter is "behind", and naast is "next to" (lesson 4). Tussen, "between", is in the lesson too: tussen de kopjes en de borden.
+5. De bank: bank is the same word as the bank of lesson 4, where you keep money. Here it is the sofa. English "bank" never means a sofa, so the translation says sofa, and the sentence shows which one it is.
+6. In de koelkast: koelkast is "the fridge", a de-word, built from koel, "cool", and kast, "cupboard": in de koelkast is "in the fridge".
+7. De melk ligt op de bank: liggen is "to lie", and ligt is "lies" or "is lying" for a thing lying flat. Dutch uses different verbs for a thing that lies, stands or sits, where English usually says just "is": the milk and the remote control here lie.
+8. Ook niet: ook means "also", but ook niet means "either": Ik kan hem ook niet vinden, "I can't find it either".
+
 ex1:
 - Het kussen ligt niet op de bank.
   it: Il cuscino non è sul divano.
+  en: The cushion isn't lying on the sofa.
 - De krant ligt onder de tafel.
   it: Il giornale è sotto il tavolo.
+  en: The newspaper is lying under the table.
 - Ga naast de krant zitten.
   it: Siediti accanto al giornale.
+  en: Go and sit next to the newspaper.
 - De afstandsbediening is niet in de koelkast.
   it: Il telecomando non è nel frigorifero.
+  en: The remote control isn't in the fridge.
 - Waar is de tafel?
   it: Dov'è il tavolo?
+  en: Where is the table?
 
 ex2:
 - Het kussen [ligt] op de bank.
   it: Il cuscino è sul divano.
+  en: The cushion is lying on the sofa.
 - De krant ligt [onder] de tafel.
   it: Il giornale è sotto il tavolo.
+  en: The newspaper is lying under the table.
 - Het kussen ligt [naast] de koelkast.
   it: Il cuscino è accanto al frigorifero.
+  en: The cushion is lying next to the fridge.
 - De afstandsbediening ligt [niet] op de tafel.
   it: Il telecomando non è sul tavolo.
+  en: The remote control isn't lying on the table.
 - De afstandsbediening ligt [achter] het kussen.
   it: Il telecomando è dietro il cuscino.
+  en: The remote control is lying behind the cushion.
 
 culture.it:
 Nei Paesi Bassi le case hanno spesso grandi finestre, e molte famiglie non chiudono le tende la sera. Dalla strada si vede il salotto: il divano, la lampada, a volte la televisione. Non è una curiosità: una casa ordinata e luminosa è un motivo di orgoglio, e chi passa non ci fa caso.
+
+culture.en:
+In the Netherlands houses often have large windows, and many families don't close the curtains in the evening. From the street you can see into the living room: the sofa, the lamp, sometimes the television. Nobody finds this odd: a tidy, bright home is something to be proud of, and passers-by take no notice.

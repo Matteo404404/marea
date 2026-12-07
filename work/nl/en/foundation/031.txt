@@ -5,46 +5,72 @@ bases: it en
 == 31 A2
 numeral: Eenendertigste les
 numeral.pron.it: enën*dèr*tëχstë lès
+numeral.pron.en: aynën*dehr*tëχstë lehss
 title: Wat heb je gedaan?
 title.it: Che cosa hai fatto?
+title.en: What have you done?
 
 voices: m f m f m f m f m f m f
 dialogue:
 - Wat heb je dit weekend gedaan? Ik zie je bijna nooit. Vertel eens hoe het was.
   it: Che cosa hai fatto questo fine settimana? Ci vediamo quasi mai (ti vedo quasi mai). Raccontami com'è andata.
   pron.it: … *wi*kènt … vër*tèl* … was
+  en: What have you done this weekend? I hardly ever see you. Tell me how it was.
+  pron.en: … *wee*kehnt … vër*tehl* … wass
 - Ik ben thuisgebleven, lekker rustig. Ik was blij dat ik even rust had.
   it: Sono rimasto a casa, tranquillo. (Sono rimasto a casa, gustosamente calmo.) Ero contento di avere un po' di pace.
   pron.it: … *tœis*χëblevë … hat
+  en: I've stayed at home, nice and quiet. I was glad I had a bit of rest.
+  pron.en: … *tœïs*χëblayvë … hat
 - Het hele weekend?
   it: Tutto il fine settimana?
+  en: The whole weekend?
 - Ja. Ik heb de keuken opgeruimd, ik heb gekookt, ik heb gestofzuigd. Dat was best veel werk.
   it: Sì. Ho sistemato la cucina, ho cucinato, ho passato l'aspirapolvere. È stato proprio parecchio lavoro.
   pron.it: … *op*χërœimt … χë*ko‣kt* … χë*stof*zœiχt … bèst …
+  en: Yes. I've tidied the kitchen, I've cooked, I've vacuumed. That was quite a lot of work.
+  pron.en: … *Op*χërœïmt … χë*koh‣kt* … χë*stOf*zœïχt … behst …
 - Wat een druk weekend! Zoiets doe je toch nooit?
   it: Che fine settimana pieno di impegni! (Che affollato fine settimana!) Una cosa così non la fai mai, no?
   pron.it: … drœk … zo*its* …
+  en: What a busy weekend! You never do something like that, do you?
+  pron.en: … drœk … zoh*eets* …
 - Nou ja. Eerst heb ik een film gekeken. Het is een hele goede film, vooral het eind.
   it: Beh, sì. Prima ho guardato un film. È un film molto bello, soprattutto il finale.
   pron.it: nau … fIlm χë*ke‣*kë … *vo‣*ral … èint
+  en: Well, yes. First I watched a film. It's a really good film, especially the ending.
+  pron.en: now … film χë*kay‣*kë … *voh‣*ral … ehïnt
 - Hoeveel films?
   it: Quanti film?
   pron.it: … fIlms
+  en: How many films?
+  pron.en: … films
 - Vijf.
   it: Cinque.
+  en: Five.
 - Dat is wel erg veel, hoor. Vijf? Waarom zoveel?
   it: Sono davvero tanti, sai. Cinque? Perché tanti?
   pron.it: … zo*ve‣l*
+  en: That's really a lot, you know. Five? Why so many?
+  pron.en: … zoh*vay‣l*
 - Ik had er misschien wel veel zin in. Het regende de hele dag.
   it: Forse avevo proprio tanta voglia. (Forse avevo bene molta voglia in esso.) Pioveva tutto il giorno.
   pron.it: … *re‣*χëndë …
+  en: Maybe I really felt like it. It rained all day.
+  pron.en: … *ray‣*χëndë …
 - Vijf films in één weekend?
   it: Cinque film in un fine settimana?
+  en: Five films in one weekend?
 - Daarna had ik geen tijd meer.
   it: Dopo non avevo più tempo.
   pron.it: *da‣r*na hat … tèit …
+  en: After that I had no time left.
+  pron.en: *da‣r*na hat … tehït …
 sounds.it:
 1. Il ge- del participio non si accenta: ge- si dice χë, come in gekookt e gestofzuigd. La d finale si dice t, come in goed (lezione 3).
+
+sounds.en:
+1. The ge- of a participle is never stressed: it is said χë, the throat sound of goed (lesson 1), as in χë*koh‣kt* (gekookt) and χë*stOf*zœïχt (gestofzuigd). A final d is said t, where English keeps it voiced: gestofzuigd ends in t.
 
 notes.it:
 1. Wat heb je dit weekend gedaan?: il passato si fa come in italiano con hebben, "avere": heb je è "hai", e il participio gedaan va in fondo alla frase. Doen, fare, l'hai già incontrato in wat doe je? (lezione 15).
@@ -56,26 +82,46 @@ notes.it:
 7. Eerst... daarna: eerst è "prima", daarna è "dopo" o "poi", e insieme mettono in ordine due cose, come in italiano.
 8. Daarna had ik geen tijd meer: had è il passato di hebben, "avevo": lo vedremo nella lezione 38. Geen ... meer è "non ... più", come in er is geen brood meer (lezione 20).
 
+notes.en:
+1. Wat heb je dit weekend gedaan?: the perfect is made with hebben, "have": heb je is "have you", and the participle gedaan goes to the end, after dit weekend, where English puts "done" straight after "have". Doen is "to do", as in wat doe je? (lesson 15).
+2. Ik ben thuisgebleven: blijven is "to stay", and thuis is "at home", where you are. This participle takes zijn, not hebben: ben thuisgebleven is "I've stayed at home", with "be" where English always has "have".
+3. Ik heb de keuken opgeruimd: opruimen is "to tidy up". Op- is separable, but in the participle it joins the verb: opgeruimd, with ge after op.
+4. Gekookt, gestofzuigd, gekeken: the regular participle is ge- plus the stem, with -t or -d. If the stem ends in t, k, f, s, ch or p (the Dutch mnemonic 't kofschip), it takes -t: gekookt, from koken, whose stem ends in k. Otherwise it takes -d: gestofzuigd, from stofzuigen, whose stem ends in g. Gekeken is irregular: the vowel changes, and it is learnt with the verb.
+5. Wat een druk weekend: druk means "busy", as in a busy weekend, and also "crowded". Weekend is a het-word, like uitzicht (lesson 8): dit weekend is "this weekend".
+6. Nou ja: it answers a remark without arguing, "well, yes" or "oh well", and often comes before an explanation.
+7. Eerst... daarna: eerst is "first", and daarna is "after that". Together they put two things in order, as "first ... then" does in English.
+8. Daarna had ik geen tijd meer: had is the past of hebben, "to have". Geen ... meer means "no ... left" or "no more", as in er is geen brood meer (lesson 20), "there is no bread left".
+
 ex1:
 - Mijn vriend heeft de film gekeken.
   it: Il mio amico ha guardato il film.
+  en: My friend has watched the film.
 - Ik heb niet gekookt.
   it: Non ho cucinato.
+  en: I haven't cooked.
 - Ik heb de tafel opgeruimd.
   it: Ho sistemato il tavolo.
+  en: I've tidied the table.
 - Eerst heb ik gekookt, daarna heb ik gestofzuigd.
   it: Prima ho cucinato, poi ho passato l'aspirapolvere.
+  en: First I cooked, then I vacuumed.
 - Ik ben de hele dag thuisgebleven.
   it: Sono rimasto a casa tutto il giorno.
+  en: I stayed at home all day.
 
 ex2:
 - Zij [heeft] de keuken gestofzuigd.
   it: Lei ha passato l'aspirapolvere in cucina.
+  en: She has vacuumed the kitchen.
 - Wat heeft hij gisteren [gedaan]?
   it: Che cosa ha fatto ieri?
+  en: What did he do yesterday?
 - Hij heeft de hele avond [gekookt].
   it: Ha cucinato tutta la sera.
+  en: He cooked all evening.
 - Zij hebben vijf films [gekeken].
   it: Hanno guardato cinque film.
+  en: They have watched five films.
 - Nu heb ik geen [tijd].
   it: Adesso non ho tempo.
+  en: I have no time now.

@@ -5,51 +5,81 @@ bases: it en
 == 29 A2
 numeral: Negenentwintigste les
 numeral.pron.it: neχënën*twIn*tëχstë lès
+numeral.pron.en: nayχënën*twin*tëχstë lehss
 title: Inchecken!
 title.it: Fai il check-in!
+title.en: Checking in!
 
 voices: m f m f m f m f m f m f m
 dialogue:
 - Heb je een OV-chipkaart bij je?
   it: Hai una tessera OV con te?
   pron.it: … of-*cIp*kard …
+  en: Have you got an OV-chipkaart with you?
+  pron.en: … Of-*chip*kard …
 - Ja, hier, in mijn tas.
   it: Sì, eccola, nella borsa.
   pron.it: … tas
+  en: Yes, here, in my bag.
+  pron.en: … tass
 - Houd hem tegen het paaltje. Hoor je de piep?
   it: Tienila contro il paletto. (Tienilo contro il paletto.) Senti il bip?
   pron.it: haut … *te‣*χë … *pa‣l*cë ho‣r … pip
+  en: Hold it against the post. Do you hear the beep?
+  pron.en: howt … *tay‣*χë … *pa‣l*chë hoh‣r … peep
 - Ja, ik hoor hem goed.
   it: Sì, lo sento bene.
+  en: Yes, I hear it clearly.
 - Mooi, dan halen we de trein nog net. Nu ben je ingecheckt. Ga maar door, de weg is vrij.
   it: Bene, così il treno lo prendiamo per un pelo (appena in tempo). Ora hai fatto il check-in. Vai pure, il passaggio è libero.
   pron.it: … trèi … *In*χëcèkt … wèχ … frèi
+  en: Good, then we'll just catch the train. Now you've checked in. Go on, the way is clear.
+  pron.en: … trehï … *in*χëchehkt … wehχ … frehï
 - Dank je wel! Dat is fijn.
   it: Grazie! È proprio comodo.
   pron.it: … fèin
+  en: Thank you very much! That's lovely.
+  pron.en: … fehïn
 - Graag gedaan, hoor. Het duurt maar een moment.
   it: Di niente. Ci vuole solo un momento.
   pron.it: … dü‣rt …
+  en: You're welcome, really. It only takes a moment.
+  pron.en: … dü‣rt …
 - En bij het uitstappen, moet ik dan iets doen?
   it: E quando scendo, devo fare qualcosa?
   pron.it: … *œit*stapë … its …
+  en: And when getting off, do I have to do something then?
+  pron.en: … *œït*stapë … eets …
 - Ja. Check dan weer uit. Vergeet het niet!
   it: Sì, poi fai di nuovo il check-out. Non dimenticarlo!
   pron.it: … cèg … we‣r … vër*χe‣t* …
+  en: Yes. Then check out again. Don't forget it!
+  pron.en: … chehg … way‣r … vër*χay‣t* …
 - Wat gebeurt er als ik het vergeet? Kost het dan meer?
   it: Che succede se me ne dimentico? Allora costa di più?
   pron.it: … χë*bø‣rt* … kost …
+  en: What happens if I forget it? Does it cost more, then?
+  pron.en: … χë*bø‣rt* … kOst …
 - Dan betaal je veel meer.
   it: Allora paghi molto più del dovuto.
   pron.it: … bë*ta‣l* …
+  en: Then you pay a lot more.
+  pron.en: … bë*ta‣l* …
 - Dat wil ik echt niet betalen! Hoe weet jij dat eigenlijk?
   it: Non voglio pagarlo, davvero! (Non voglio pagare di più, davvero.) Come fai a saperlo, poi?
   pron.it: … *èi*χënlëk
+  en: I really don't want to pay that! How do you actually know that?
+  pron.en: … *ehï*χënlëk
 - Gisteren.
   it: Ieri.
   pron.it: *χI*stërë
+  en: Yesterday.
+  pron.en: *χi*stërë
 sounds.it:
 1. Nelle parole di più sillabe la e delle sillabe deboli è ë, senza suono pieno: be*ta‣*lë (betalen), vër*χe‣*të (vergeten). Accento su ta e ge; be- e ver- non si accentano mai, e la -en finale perde la n.
+
+sounds.en:
+1. In words of more than one syllable the weak e is said ë, very short and neutral, like the a of about: bë*ta‣l* (betaal), vër*χay‣t* (vergeet). The stress falls on the root, as in English forget (for-GET): ta in betaal, ge in vergeet. Be- and ver- never take it.
 
 notes.it:
 1. Heb je een OV-chipkaart bij je?: OV sta per openbaar vervoer, il trasporto pubblico. Heb je è "hai": il verbo sta al secondo posto, e con je dopo il verbo la -t cade, come in heb je (lezione 11).
@@ -61,32 +91,58 @@ notes.it:
 7. Wat gebeurt er als ik het vergeet?: gebeuren vuol dire succedere, e er è la parolina che l'olandese aggiunge quando il soggetto è vago o non è nominato, come in er is (lezione 8): qui non si traduce. Als è "se": il verbo della frase con als va alla fine: als ik het vergeet. Il se si spiega per intero nella lezione 44.
 8. Dan betaal je veel meer. Hoe weet jij dat eigenlijk?: betalen vuol dire pagare. Meer, "più", l'hai già visto in er is geen brood meer (lezione 20): veel meer è "molto di più". Weet è la forma di weten, sapere un fatto (lezione 15). La battuta: Gisteren, "ieri": lo sa perché è successo proprio a lui.
 
+notes.en:
+1. Heb je een OV-chipkaart bij je?: OV stands for openbaar vervoer, public transport. Heb je is "have you", and bij je is "with you", word for word "at you". The verb comes first, as in the English question "Have you got ...?".
+2. Houd hem tegen het paaltje: houden is "to hold", and tegen is "against". For jij the imperative is the bare stem, with no -t: houd, as in ga zitten (lesson 19), "sit down". With u the verb is followed by u: gaat u maar liggen (lesson 17), "go and lie down". Hem is "it" for the card, a de-word, so it is hem and not het (neem hem, lesson 8). Paaltje, "post", is a het-word: every diminutive in -je is a het-word, as kopje (lesson 1).
+3. Hoor je de piep?: horen is "to hear". Jij hoort becomes hoor je, and the -t drops after je, as in woon je (lesson 5). The beep, de piep, is a de-word.
+4. Nu ben je ingecheckt: inchecken is "to check in". In- is separable, like the particle of a phrasal verb: in the participle the ge goes between in- and the verb, as in ingecheckt. Ben je ingecheckt is "you've checked in", and it takes zijn, "be", not hebben: a change of place or state takes zijn, where English always says "have".
+5. En bij het uitstappen, moet ik dan iets doen?: bij het with an infinitive means "when getting off". Uitstappen is "to get off", the opposite of instappen, "to get on". A modal takes a bare infinitive, but Dutch sends the infinitive to the end, after iets: moet ik ... iets doen. English keeps the verb next to "have to".
+6. Check dan weer uit. Vergeet het niet!: uitchecken is "to check out", and uit goes to the end of the main clause, like the "out" of a phrasal verb. Weer is "again", and dan is "then". Vergeet is the jij imperative of vergeten, "to forget": the bare stem, no -t, as in houd. Niet goes last, after het: vergeet het niet, "don't forget it".
+7. Wat gebeurt er als ik het vergeet?: gebeuren is "to happen". Er has no English word here: it is an empty subject, so "what happens" needs none. Als is "if" here (it is ook that means "also"), and the verb goes last in its clause: als ik het vergeet.
+8. Dan betaal je veel meer. Hoe weet jij dat eigenlijk?: betalen is "to pay", and jij betaalt becomes betaal je, with the -t dropped after je. Veel meer is "a lot more". Weet is the verb weten, "to know" a fact, as in weet ik (lesson 15). The answer Gisteren, "yesterday", is the joke: he knows because it happened to him yesterday.
+
 ex1:
 - Vergeet je tas niet!
   it: Non dimenticare la borsa!
+  en: Don't forget your bag!
 - Hoor je het niet?
   it: Non lo senti?
+  en: Don't you hear it?
 - Ik ben bij het station.
   it: Sono alla stazione.
+  en: I'm at the station.
 - Weet jij waar mijn tas is?
   it: Sai dov'è la mia borsa?
+  en: Do you know where my bag is?
 - Ik heb geen OV-chipkaart.
   it: Non ho una tessera OV.
+  en: I haven't got an OV-chipkaart.
 
 ex2:
 - Ik [houd] mijn OV-chipkaart tegen het paaltje.
   it: Tengo la mia tessera OV contro il paletto.
+  en: I hold my OV-chipkaart against the post.
 - Ik ben bij het station [ingecheckt].
   it: Ho fatto il check-in alla stazione.
+  en: I've checked in at the station.
 - Ik [vergeet] mijn tas nooit.
   it: Non dimentico mai la borsa.
+  en: I never forget my bag.
 - Hij betaalt veel [meer].
   it: Lui paga molto di più.
+  en: He pays a lot more.
 - Wat [gebeurt] er met de kat?
   it: Che cosa succede al gatto?
+  en: What happens to the cat?
 
 culture.it:
 Nei Paesi Bassi i mezzi pubblici si pagano con l'OV-chipkaart, una tessera ricaricabile. Si passa la tessera davanti al lettore quando si sale (inchecken, il check-in) e quando si scende (uitchecken, il check-out). Se dimentichi il check-out, di solito ti addebitano la tariffa più alta: è proprio quello che capita al viaggiatore della scena. Oggi in alcune città si può pagare anche con la carta bancaria, senza la tessera.
 
+culture.en:
+In the Netherlands public transport is paid for with the OV-chipkaart, a rechargeable card. You hold it against the reader when you get on (inchecken, check in) and again when you get off (uitchecken, check out). If you forget to check out, you are usually charged the highest fare: exactly what happens to the traveller in the scene. Today in some cities you can also pay with a bank card, without an OV-chipkaart.
+
 aside.it:
 Una lezione più lunga, dopo il ripasso: prenditi il tuo tempo. Va bene anche leggerla due volte.
+
+aside.en:
+A longer lesson, after the revision: take your time. It is fine to read it twice too.

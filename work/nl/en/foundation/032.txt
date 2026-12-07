@@ -5,45 +5,70 @@ bases: it en
 == 32 A2
 numeral: Tweeëndertigste les
 numeral.pron.it: tweën*dèr*tëχstë lès
+numeral.pron.en: twayën*dehr*tëχstë lehss
 title: Een weekend in Maastricht
 title.it: Un fine settimana a Maastricht
+title.en: A weekend in Maastricht
 
 voices: m f m f m f m f m f m f
 dialogue:
 - Hé, daar ben je weer. Heb je een leuk weekend gehad?
   it: Ehi, eccoti di nuovo. Hai passato un bel fine settimana? (Hai avuto un bel fine settimana?)
   pron.it: he‣ …
+  en: Hey, there you are again. Have you had a nice weekend?
+  pron.en: hay‣ …
 - Heerlijk. We zijn in Maastricht geweest. Met de trein, met vrienden. Het weer was mooi, en de zon scheen ook.
   it: Stupendo. Siamo stati a Maastricht. (Siamo a Maastricht stati.) In treno, con gli amici. Il tempo era bello, e c'era anche il sole.
   pron.it: *he‣r*lëk … ma*strIχt* χë*we‣st* … zon sχe‣n …
+  en: Wonderful. We've been to Maastricht. By train, with friends. The weather was beautiful, and the sun shone too.
+  pron.en: *hay‣r*lëk … ma*striχt* χë*way‣st* … zOn sχay‣n …
 - Heb je de grotten gezien?
   it: Hai visto le grotte?
   pron.it: … *χro*të χë*zin*
+  en: Have you seen the caves?
+  pron.en: … *χrO*të χë*zeen*
 - Ja. Van buiten.
   it: Sì. Dall'esterno.
+  en: Yes. From the outside.
 - Jammer toch. Ben je niet naar binnen gegaan? Dat is toch het leukste?
   it: Peccato, davvero. Non sei entrato dentro? (Sei andato non verso dentro?) È la parte più bella, no?
   pron.it: … χë*χa‣n* … *lø‣k*stë
+  en: What a shame. Didn't you go inside? That's the nicest bit, isn't it?
+  pron.en: … χë*χa‣n* … *lø‣k*stë
 - Nee, het was te koud. In een grot is het altijd koud. Mijn handen waren echt koud.
   it: No, faceva troppo freddo. In una grotta fa sempre freddo. Avevo le mani proprio gelate.
   pron.it: … χrot … *han*dë *wa‣*rë …
+  en: No, it was too cold. It's always cold in a cave. My hands were really cold.
+  pron.en: … χrOt … *han*dë *wa‣*rë …
 - En hebben jullie iets gegeten?
   it: E avete mangiato qualcosa?
   pron.it: … *yœ*li its χë*χe‣*të
+  en: And have you eaten anything?
+  pron.en: … *yœ*lee eets χë*χay‣*të
 - Ja, vlaai. Dat is een taart met fruit erop.
   it: Sì, la vlaai. È una torta con la frutta sopra.
   pron.it: … vla‣i … frœit …
+  en: Yes, vlaai. It's a tart with fruit on top.
+  pron.en: … vla‣ï … frœït …
 - Waar hebben jullie die gegeten?
   it: Dove l'avete mangiata?
+  en: Where did you eat it?
 - In een klein café bij de markt, op een mooie plaats. Het terras was vol, maar de bediening ging snel.
   it: In un piccolo caffè vicino al mercato, in un bel posto. La terrazza era piena, ma il servizio era veloce.
   pron.it: … markt … *mo‣*yë pla‣ts … *tèr*ras … fol … bë*di*nIng χIng …
+  en: In a small café by the market, in a beautiful spot. The terrace was full, but the service was quick.
+  pron.en: … markt … *moh‣*yë pla‣ts … *tehr*rass … fOl … bë*dee*ning χing …
 - Lekker dan. Hoe was de vlaai?
   it: Bene. Com'era la vlaai?
+  en: Lovely, then. How was the vlaai?
 - Van buiten.
   it: Solo la parte di fuori.
+  en: From the outside.
 sounds.it:
 1. Nel sud, Maastricht e il Limburgo, la g è dolce, detta senza raschiare la gola. Nell'olandese dell'ovest è la χ di gola della lezione 1 (goed, χut): la stessa lettera, due modi di dirla.
+
+sounds.en:
+1. In the south, in Maastricht and Limburg, the g is soft: it is voiced, a light friction in the throat, without the scrape of χ. In the west it is the χ of lesson 1 (goed, χoot), the same letter said in two ways.
 
 notes.it:
 1. Heb je een leuk weekend gehad?: gehad è il participio di hebben, "avere", e va imparato con il verbo, come gezien, gegeten, gedronken e geslapen (lezione 3).
@@ -55,29 +80,52 @@ notes.it:
 7. Hebben jullie iets gegeten?: iets è "qualcosa", e jullie è il voi. Gegeten è il participio di eten, "mangiare", e si usa con heb come in ik heb gekookt (lezione 31), ma finisce in -en invece che in -t o -d, e la vocale resta la stessa.
 8. Hoe was de vlaai? Van buiten: la vlaai è una torta di frutta tipica del Limburgo, una parola de. La battuta: come le grotte, anche la vlaai è stata assaggiata solo da fuori.
 
+notes.en:
+1. Heb je een leuk weekend gehad?: gehad is the participle of hebben, "to have". It is learnt with the verb, like geslapen (lesson 3), because the participle is irregular.
+2. We zijn in Maastricht geweest: geweest is the participle of zijn, "to be". Zijn takes zijn in the perfect too, where English always has "have": we zijn ... geweest is "we've been".
+3. Heb je de grotten gezien?: gezien is the participle of zien, "to see". The form is irregular, so it is learnt as heb je gezien, "have you seen?".
+4. Van buiten en naar binnen: buiten is "outside" and binnen is "inside". Van buiten is "from the outside". Naar binnen means going in, the opposite of naar buiten (lesson 16), going out.
+5. Ben je niet naar binnen gegaan?: gegaan is the participle of gaan, "to go". Niet goes before the part it negates, here naar binnen, as in niet op de tafel (lesson 30).
+6. Het was te koud: te before an adjective means "too", as in te koud, "too cold". Koud, "cold", came up in lesson 13 (Koud, hè?). Was is the past of zijn, "to be".
+7. Hebben jullie iets gegeten?: iets is "something", or "anything" in a question. Jullie is "you" for several people; English has one "you" for one or many, so only the context shows the number. Gegeten is the participle of eten, "to eat". It takes hebben, as in ik heb gekookt (lesson 31), but it ends in -en, not -t or -d, and its vowel stays the same.
+8. Hoe was de vlaai? Van buiten: vlaai is a fruit tart from Limburg, a de-word: de vlaai. The joke is that, as with the caves, they had the vlaai only from the outside.
+
 ex1:
 - Ik heb het niet gezien.
   it: Non l'ho visto.
+  en: I haven't seen it.
 - Hebben we vlaai gegeten?
   it: Abbiamo mangiato la vlaai?
+  en: Have we eaten vlaai?
 - Het was heerlijk, hè?
   it: Era buonissimo, no?
+  en: It was wonderful, wasn't it?
 - Gisteren ben ik in Maastricht geweest.
   it: Ieri sono stato a Maastricht.
+  en: I was in Maastricht yesterday.
 - Zij is niet naar Maastricht gegaan.
   it: Lei non è andata a Maastricht.
+  en: She hasn't gone to Maastricht.
 
 ex2:
 - Ik heb vlaai [gegeten].
   it: Ho mangiato la vlaai.
+  en: I've eaten vlaai.
 - We zijn naar binnen [gegaan].
   it: Siamo entrati.
+  en: We've gone inside.
 - De koffie [was] te koud.
   it: Il caffè era troppo freddo.
+  en: The coffee was too cold.
 - Ben jij in Maastricht [geweest]?
   it: Sei stato a Maastricht?
+  en: Have you been to Maastricht?
 - Ik heb de grotten niet [gezien].
   it: Non ho visto le grotte.
+  en: I haven't seen the caves.
 
 culture.it:
 Il Limburgo è la provincia più a sud dei Paesi Bassi, e Maastricht, il suo capoluogo, è una delle città più antiche del paese. È la parte del paese con colline: un'eccezione in un paese piatto. Qui si parla con la g dolce, e si mangia la vlaai, una torta di frutta su una base di pasta lievitata. Il carnevale, in inverno, è una festa molto sentita, più che nel resto del paese. Le grotte di Maastricht sono cave di pietra calcarea sotto le colline della città.
+
+culture.en:
+Limburg is the southernmost province of the Netherlands, and Maastricht, its capital, is one of the oldest towns in the country. It is the part of the country with hills, an exception in a flat land. Here people speak with the soft g, and eat vlaai, a fruit tart on a base of leavened dough. The carnival, in winter, is a festival taken more seriously here than in the rest of the country. The caves of Maastricht are old limestone quarries under the city's hills.

@@ -5,42 +5,66 @@ bases: it en
 == 34 A2
 numeral: Vierendertigste les
 numeral.pron.it: virën*dèr*tëχstë lès
+numeral.pron.en: veerën*dehr*tëχstë lehss
 title: Te hoog
 title.it: Troppo alto
+title.en: Too high
 
 voices: f m f m f m f m f m
 dialogue:
 - Goedemorgen, meneer. Is alles in orde? Bent u goed geslapen?
   it: Buongiorno, signore. Va tutto bene? Ha dormito bene?
   pron.it: … më*ne‣r* … *or*dë …
+  en: Good morning, sir. Is everything all right? Have you slept well?
+  pron.en: … më*nay‣r* … *Or*dë …
 - Nee. Het bed is te lang. De spiegel is te hoog. De wc is te hoog. Het kussen is ook te klein. De kast is ook te hoog.
   it: No. Il letto è troppo lungo. Lo specchio è troppo alto. Il gabinetto è troppo alto. Anche il cuscino è troppo piccolo. Anche l'armadio è troppo alto.
   pron.it: … *spi*χël … ho‣χ … we*sse‣* …
+  en: No. The bed is too long. The mirror is too high. The toilet is too high. The pillow is also too small. The wardrobe is also too high.
+  pron.en: … *spee*χël … hoh‣χ … way*ssay‣* …
 - Wat vervelend. Dat spijt me. Zal ik het even nakijken?
   it: Che fastidio. Mi dispiace. Vuole che lo controlli un momento? (Devo guardarlo un momento?)
   pron.it: … spèit … zal … *na‣*kèikë
+  en: How annoying. I'm sorry about that. Shall I have a quick look at it?
+  pron.en: … spehït … zal … *na‣*kehïkë
 - Ja, graag. Ik kan hier helemaal niet slapen. Ik word er steeds wakker van.
   it: Sì, grazie. Qui non riesco proprio a dormire (non posso dormire qui). Mi sveglio di continuo per questo.
   pron.it: … *sla‣*pë … wort … ste‣ts …
+  en: Yes, please. I can't sleep here at all. I keep waking up because of it.
+  pron.en: … *sla‣*pë … wOrt … stay‣ts …
 - Dat is raar. Dan zoeken we een andere kamer voor u.
   it: Strano. Allora cerchiamo un'altra stanza per lei.
   pron.it: … ra‣r … *zu*kë …
+  en: That's strange. Then we'll look for another room for you.
+  pron.en: … ra‣r … *zoo*kë …
 - Heeft u een kleinere kamer? Die is er vast wel. Met een bed dat niet zo lang is.
   it: Ha una stanza più piccola? Ce ne sarà sicuramente una. Con un letto che non sia così lungo.
   pron.it: … *klèi*nërë … vast …
+  en: Have you got a smaller room? There's sure to be one. With a bed that isn't so long.
+  pron.en: … *klehï*nërë … vast …
 - Meneer, dit is Nederland. Hier zijn de kamers altijd klein.
   it: Signore, siamo nei Paesi Bassi. Qui le stanze sono sempre piccole.
   pron.it: … *ne‣*dërlant … *ka‣*mërs …
+  en: Sir, this is the Netherlands. Here the rooms are always small.
+  pron.en: … *nay‣*dërlant … *ka‣*mërs …
 - Hm. Heeft u niets kleiners?
   it: Mmm. Non ha niente di più piccolo?
   pron.it: ha*èm* … *klèi*nërs
+  en: Hm. Have you got nothing smaller?
+  pron.en: ha*ehm* … *klehï*nërs
 - Jawel: de kinderkamer.
   it: Sì, certo: la cameretta dei bambini.
   pron.it: … *kIn*dërkamër
+  en: Yes, there is: the children's room.
+  pron.en: … *kin*dërkamër
 - Dan neem ik hem.
   it: Allora la prendo. (Allora prendo lui: la stanza è «lui».)
+  en: Then I'll take it.
 sounds.it:
 1. Ng di lang si dice senza la g finale, come in "lungo" senza la g: la n resta in fondo alla gola, e la g non si sente: come la n di panca. Lang si dice lang.
+
+sounds.en:
+1. The ng of lang is said with no g after it, as in English singer, never as in finger: the n stays at the back of the throat and no g is heard. Lang is said lang.
 
 notes.it:
 1. Is alles in orde?: in orde vuol dire "in ordine", "a posto", e alles è "tutto". Is alles in orde? è la domanda di chi accoglie un ospite.
@@ -51,32 +75,57 @@ notes.it:
 6. Meneer e Nederland: meneer è "signore", e con u si dà del lei a un estraneo, come in heeft u (u, lezione 1). Nederland è il paese: in italiano si dice i Paesi Bassi, perché l'Olanda è solo due province.
 7. Jawel e neem hem: jawel, "sì, certo", è la risposta che abbiamo visto nella lezione 25. Neem hem, "la prendo", è il neem hem della lezione 8, con hem per una parola de: de kinderkamer.
 
+notes.en:
+1. Is alles in orde?: in orde means "in order" or "all right", and alles is "everything". Is alles in orde? is what a hotel clerk asks a guest.
+2. Het bed is te lang. De spiegel is te hoog: te before an adjective means "too", as in te lang, "too long", and te hoog, "too high". Lang is said of long things and of tall people; hoog is said of high things, such as the mirror. A tall person is lang, never hoog; a short one is klein. Genoeg, "enough", comes after the adjective: niet hoog genoeg, "not high enough".
+3. De wc, "the toilet", is a de-word, said way*ssay‣*: the letters stand for water closet.
+4. Dat is raar: raar means "strange" or "odd". It is never "rare", which in Dutch is zeldzaam.
+5. Een kleinere kamer: kamer is "room", and kleinere is "smaller": klein with -er, plus the -e of the adjective. After niets the adjective takes -s: niets kleiners, "nothing smaller". English needs no ending there.
+6. Meneer and Nederland: meneer is "sir", and u, the formal "you", is used between strangers, as in heeft u (lesson 8). Nederland is "the Netherlands". Holland is only two provinces, North and South Holland, so in English the country is the Netherlands.
+7. Jawel and neem hem: jawel is "yes, there is", the answer that contradicts a negative question, as in lesson 25. Neem hem, "I'll take it": hem stands for de kinderkamer, a de-word, as in ik neem hem (lesson 8).
+
 ex1:
 - Dat is niet zo lang.
   it: Non è così lungo.
+  en: That isn't so long.
 - Het is te koud.
   it: Fa troppo freddo.
+  en: It's too cold.
 - De tafel is niet hoog.
   it: Il tavolo non è alto.
+  en: The table isn't high.
 - Ik heb geen kleinere kamer.
   it: Non ho una stanza più piccola.
+  en: I haven't got a smaller room.
 - Ik ben lang.
   it: Sono alto.
+  en: I'm tall.
 
 ex2:
 - Die fiets is te [lang].
   it: Quella bici è troppo lunga.
+  en: That bike is too long.
 - De [spiegel] is te groot.
   it: Lo specchio è troppo grande.
+  en: The mirror is too big.
 - Dat is [raar], hè?
   it: Strano, no?
+  en: That's strange, isn't it?
 - De kamer is te [klein].
   it: La stanza è troppo piccola.
+  en: The room is too small.
 - Heeft u niets [goedkopers]?
   it: Non ha niente di più economico?
+  en: Have you got nothing cheaper?
 
 culture.it:
 Gli olandesi sono tra i popoli più alti del mondo: in media, gli uomini superano 1,80 metri. Chi è basso, qui, se ne accorge subito, e lo dice con ironia, come nella scena.
 
+culture.en:
+The Dutch are among the tallest people in the world, and many men are over 1.80 metres. A short person here notices it at once, and jokes about it, as in the scene.
+
 aside.it:
 Un terzo del corso è fatto. La lingua comincia a entrare da sola: continua così, senza fretta.
+
+aside.en:
+A third of the course is done. The language is starting to come by itself: keep going, and don't rush.

@@ -5,48 +5,76 @@ bases: it en
 == 33 A2
 numeral: Drieëndertigste les
 numeral.pron.it: driën*dèr*tëχstë lès
+numeral.pron.en: dreeën*dehr*tëχstë lehss
 title: Waar ben je geweest?
 title.it: Dove sei stato?
+title.en: Where have you been?
 
 voices: f m f m f m f m f m f m
 dialogue:
 - Waar ben je geweest? Ik heb je twee keer gebeld. Ik was echt bezorgd, hoor.
   it: Dove sei stato? Ti ho chiamato due volte. Ero davvero preoccupata, sai.
   pron.it: … χë*bèlt* … bë*zorχt* …
+  en: Where have you been? I've rung you twice. I was really worried, you know.
+  pron.en: … χë*behlt* … bë*zOrχt* …
 - Bij Thijs. Ik ben er de hele avond gebleven. Mijn telefoon is al een tijdje leeg.
   it: Da Thijs. Sono rimasto lì tutta la sera. Il telefono è scarico da un po' (è vuoto da un po').
   pron.it: … tèis … χë*ble‣*vë … telë*fo‣n* … *tèi*cë le‣χ
+  en: At Thijs's. I've stayed there all evening. My phone's been flat for a while.
+  pron.en: … tehïss … χë*blay‣*vë … taylë*foh‣n* … *tehï*chë lay‣χ
 - Zo lang? Tot één uur?
   it: Così a lungo? Fino all'una?
   pron.it: … tot …
+  en: That long? Until one o'clock?
+  pron.en: … tOt …
 - We hebben geleerd. Voor de toets. Het was een lange avond, maar het gaat wel.
   it: Abbiamo studiato. (Abbiamo imparato.) Per la verifica. È stata una serata lunga, ma va bene.
   pron.it: … χë*le‣rt* … tuts …
+  en: We've studied. For the test. It was a long evening, but it's fine.
+  pron.en: … χë*lay‣rt* … toots …
 - En hebben jullie veel geleerd?
   it: E avete studiato molto? (E avete imparato molto?)
+  en: And have you studied a lot?
 - Ja, bijna het hele boek. Het is een dik boek, hoor.
   it: Sì, quasi tutto il libro. È un libro spesso, sai.
   pron.it: … buk … dIg …
+  en: Yes, almost the whole book. It's a thick book, you know.
+  pron.en: … book … dig …
 - Dat is veel. Hoe ben je thuisgekomen?
   it: È tanto. Come sei tornato a casa?
   pron.it: … *tœis*χëkomë
+  en: That's a lot. How did you get home?
+  pron.en: … *tœïs*χëkohmë
 - Met de bus. Sorry, ik heb mijn sleutel vergeten. Gelukkig was jij nog wakker.
   it: In autobus. Scusa, ho dimenticato la chiave. Per fortuna eri ancora sveglia.
   pron.it: … bœs … *slø‣*tël vër*χe‣*të χë*lœ*këχ … *wa*kër
+  en: By bus. Sorry, I've forgotten my key. Luckily you were still awake.
+  pron.en: … bœss … *slø‣*tël vër*χay‣*të χë*lœ*këχ … *wa*kër
 - Dat is vervelend. En wanneer is die toets?
   it: Che seccatura. E quando è la verifica?
   pron.it: … fër*ve‣*lënt …
+  en: That's annoying. And when is the test?
+  pron.en: … fër*vay‣*lënt …
 - Morgen.
   it: Domani.
   pron.it: *mor*χë
+  en: Tomorrow.
+  pron.en: *mOr*χë
 - Even denken. Morgen is het zaterdag.
   it: Fammi pensare. Domani è sabato.
   pron.it: … *dèn*kë …
+  en: Let me think. Tomorrow is Saturday.
+  pron.en: … *dehn*kë …
 - Oh. Dan leer ik maandag.
   it: Ah. Allora studio lunedì. (Allora imparo lunedì.)
   pron.it: o‣ … le‣r … *ma‣n*daχ
+  en: Oh. Then I'm studying on Monday.
+  pron.en: oh‣ … lay‣r … *ma‣n*daχ
 sounds.it:
 1. Één, uno contato, si dice e‣n, con la e lunga; een, un o una, si dice ën, debole (lezione 8). Toets ha la oe di goed: tuts.
+
+sounds.en:
+1. Één, "one" when counting, is said ay‣n and kept long: tot één uur, "until one o'clock". Een, "a", is weak, ën, as in een kopje (lesson 1). Toets has the oe of goed: toots.
 
 notes.it:
 1. Waar ben je geweest?: geweest è il participio di zijn, "essere", e si usa con zijn: ben geweest, "sei stato". Il passato si fa con zijn con i verbi che indicano un cambiamento di luogo o di stato, come gaan, komen e worden, e anche con zijn e blijven, che un cambiamento non lo indicano. Gli altri vogliono hebben: heb gedaan, heb gekookt (lezione 31). Spesso è come in italiano: sono stato, sono rimasto, sono venuto. Ma le due lingue non coincidono sempre: "mi sono lavato" in olandese è ik heb me gewassen (lo vedremo nella lezione 45), e per vergeten guarda la nota 6.
@@ -57,26 +85,45 @@ notes.it:
 6. Sorry, ik heb mijn sleutel vergeten: vergeten, "dimenticare", vuole hebben quando si lascia un oggetto da qualche parte, come qui la chiave. Quando invece una cosa esce dalla memoria vuole zijn, dove l'italiano usa "avere": ik ben zijn naam vergeten, "ho dimenticato il suo nome"; ik ben het vergeten, "me ne sono dimenticato". Sorry, "scusa", l'hai visto nella lezione 19. Il participio non ha la ge-, perché il verbo comincia per ver-: lo vedremo nella lezione 36. Sleutel, la chiave, è una parola de.
 7. Morgen is het zaterdag: morgen è "domani", e i giorni della settimana li hai visti nella lezione 14: zaterdag è il sabato, maandag il lunedì. Morgen apre la frase, e il verbo is resta al secondo posto, prima del soggetto het.
 
+notes.en:
+1. Waar ben je geweest?: geweest is the participle of zijn, "to be", and it takes zijn: ben geweest, "have been". The perfect takes zijn for a change of place or state (gaan, komen), and also for zijn and blijven, which show no change. Other verbs take hebben, as in heb gedaan and heb gekookt (lesson 31). English always takes "have" in the perfect, so the "be" of these verbs is one to learn.
+2. Ik ben er de hele avond gebleven: blijven is "to stay", and it takes zijn: ben gebleven, "have stayed". Er is "there", for the place you were. De hele avond, "all evening", is the same phrase as hij praat de hele avond in lesson 18.
+3. Tot één uur: tot is "until". Één is the number "one", with its accent, not een, "a": compare voor één persoon (lesson 8).
+4. We hebben geleerd. Voor de toets: leren is "to learn" or, for a test, "to study". It takes hebben, since nothing changes place. Toets is "test".
+5. Hoe ben je thuisgekomen?: komen is "to come", and it takes zijn: ben gekomen. Thuis is "home", as in ik ben altijd thuis (lesson 11). Thuiskomen is "to get home", and its participle puts ge in the middle, between thuis and the verb, as in ingecheckt (lesson 29).
+6. Sorry, ik heb mijn sleutel vergeten: sorry is "sorry", the same word as in lesson 19. Vergeten, "to forget", takes hebben here, with the key left behind. Sleutel, "key", is a de-word. Zijn is also heard, as in ik ben het vergeten, "I've forgotten it". The participle has no ge-, because the verb begins with ver-.
+7. Morgen is het zaterdag: morgen is "tomorrow". Because morgen comes first, the verb is stays second and the subject het follows it: word for word "tomorrow is it Saturday". Zaterdag, "Saturday", is in lesson 16.
+
 ex1:
 - Ik ben naar de bank gegaan.
   it: Sono andato in banca.
+  en: I went to the bank.
 - Ik heb veel geleerd.
   it: Ho studiato molto.
+  en: I've studied a lot.
 - Is het morgen zondag?
   it: Domani è domenica?
+  en: Is it Sunday tomorrow?
 - Ik heb mijn fiets vergeten.
   it: Ho dimenticato la bici.
+  en: I've forgotten my bike.
 - Hij is nog niet hier.
   it: Non è ancora qui.
+  en: He isn't here yet.
 
 ex2:
 - Ik ben bij Thijs [gebleven].
   it: Sono rimasto da Thijs.
+  en: I've stayed at Thijs's.
 - Ik heb voor de toets [geleerd].
   it: Ho studiato per la verifica.
+  en: I've studied for the test.
 - Hoe is hij [thuisgekomen]?
   it: Come è tornato a casa?
+  en: How did he get home?
 - Ik heb mijn telefoon [vergeten].
   it: Ho dimenticato il telefono.
+  en: I've forgotten my phone.
 - Hij is de hele dag bij Thijs [gebleven].
   it: È rimasto tutto il giorno da Thijs.
+  en: He stayed at Thijs's all day.
