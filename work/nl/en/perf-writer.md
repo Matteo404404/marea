@@ -111,3 +111,10 @@ course, not two, as a Perfectionnement follows its Foundation book.
 - Grow gradually: the first ten lessons bridge from the end of Foundation (B2), with short
   reminders of what is known; from there notes get denser and finer (register, style, idiom,
   word choice) up to C1. The English of translations and notes follows the Dutch in register.
+
+## Rules added after week 1
+
+- Never write that English "keeps the verbs at the end" or "does the same" for a Dutch verb-final clause (zodat je hem kunt lezen); say that Dutch sends the verbs to the end and English keeps them after the subject. Do not add claims English "does as well" (a superlative as noun) that the Dutch note does not need.
+- Use the course's grammar terms: "simple past" and "past perfect", never "imperfect" or "pluperfect", in notes and revision tables.
+- A note's example is the real form it names: alweer alone needs its own example (Hij is alweer te laat), not a line that has ook alweer; a verb is quoted as in its line (bleef, not bleven). Never state a word's position ("mee goes to the end") without looking at the line: met hem mee has mee after the pronoun.
+- Translate werden + comparative as "became" or "were made" (the dikes were made higher), and give every sound or style claim that came from the Italian note ("in speech waarvan") a check, or cut it.
