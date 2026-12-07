@@ -1,0 +1,143 @@
+course: nl
+stage: foundation
+bases: it en
+
+== 7 A1
+kind: revision
+numeral: Zevende les
+numeral.pron.it: *ze‣*vëndë lès
+title: Herhaling
+title.it: Ripasso
+
+dialogue:
+- Pardon, is de koffie hier lekker?
+  it: Scusi, il caffè qui è buono?
+  pron.it: par*don*, Is dë *ko*fi hi‣r *lè*kër?
+  refs: 1 3 4 5
+- Heel lekker. Maar duur.
+  it: Buonissimo. Ma caro.
+  pron.it: he‣ *lè*kër. ma‣r dü‣r.
+  refs: 3 5
+- Duur? Hoe duur?
+  it: Caro? Quanto caro?
+  pron.it: dü‣r? hu dü‣r?
+  refs: 3 5
+- Twee euro. Voor een kopje!
+  it: Due euro. Per una tazzina!
+  pron.it: twe‣ *ø‣*ro. vo‣r ën *kop*yë!
+  refs: 1 6
+- O, dat is niet zo duur.
+  it: Oh, non è tanto caro.
+  pron.it: o‣, dat Is nit so‣ dü‣r.
+  refs: 3 5 6
+- Woont u hier?
+  it: Lei abita qui?
+  pron.it: wo‣nt ü hi‣r?
+  refs: 5
+- Nee, ik werk hier een jaar. Ik ben Italiaans.
+  it: No, lavoro qui per un anno (lavoro qui un anno). Sono italiano.
+  pron.it: ne‣, Ik wèrk hi‣r ën ya‣r. Ig bèn itali*a‣ns*.
+  refs: 2 5
+- Italiaans? Uit Rome?
+  it: Italiano? Di Roma (da Roma)?
+  pron.it: itali*a‣ns*? œit *ro‣*më?
+  refs: 2 5
+- Nee, uit Milaan. En u? Bent u Nederlands?
+  it: No, di Milano (da Milano). E lei? Lei è olandese?
+  pron.it: ne‣, œit mi*la‣n*. èn ü? bènt ü *ne‣*dërlants?
+  refs: 1 2
+- Nee, ik ben Italiaans. Net als jij!
+  it: No, sono italiano. Proprio come te! (qui si passa dal lei al tu)
+  pron.it: ne‣, Ig bèn itali*a‣ns*. nèt als yèi!
+  refs: 2 5
+
+notes.it:
+Hai fatto sei lezioni, e hai già in mano le parole per ordinare un caffè, chiedere un prezzo e fare due chiacchiere. Non serve imparare a memoria queste tabelle: i dubbi sono normali, e l'olandese si impara ascoltando e parlando, non solo sui libri. Qui trovi tutto in ordine, da riprendere quando ti serve.
+
+1. Vocali lunghe e brevi (lezioni 1, 3, 4, 5, 6)
+
+| Suono | Lungo (lettera doppia o una sola in fine di sillaba) | Breve (sillaba chiusa da una consonante) |
+|---|---|---|
+| a | graag (1, la a lunga) | dank (1, la a breve e scura) |
+| e | heel (5) | melk (1), ver (4) |
+| o | groot (3), mooi (5), stroop (6) | koffie (1), kopje (1) |
+| u | duur (5) | (nessun esempio ancora) |
+
+Regola: una vocale è lunga quando è scritta doppia (aa, ee, oo, uu) oppure quando la sillaba finisce con la vocale, come la o di grote (lezione 3). Una vocale seguita da una consonante doppia (koffie) è breve, e lo è anche quando la sillaba finisce in consonante (kopje).
+
+2. Le vocali e i dittonghi incontrati (lezioni 1, 2, 4, 5)
+
+| Scrittura | Suono | Esempio |
+|---|---|---|
+| oe | u (come la nostra u) | goedemorgen (1) |
+| ij, ei | èi | jij (2), vijf (4), Leiden (5), klein (6) |
+| ui | œi, un suono che l'italiano non ha | uit (2) |
+| ie | i, la nostra i, breve; i‣, lunga, davanti a r | hier (5): hi‣r |
+| ou, au | au | jou (3) |
+| eu | ø‣ | euro (6): tra la e e la o, labbra in avanti |
+
+3. Consonanti e accento (lezioni 1, 2, 3, 4, 6)
+
+- g e ch: un suono di gola, χ: goedemorgen (1), graag (1), slecht (3). Mai la g di gatto.
+- w: un suono leggero, con il labbro di sotto che sfiora i denti: wat (3), woon (5).
+- v: quasi una f, spesso sorda: vijf, ver (4).
+- z: una s dolce, come in rosa: zes (6).
+- sch: la s seguita dalla χ, lo vedremo più avanti.
+- -en in fine di parola si dice ë, la n non si sente: minuten (4).
+- L'accento cade di solito sulla prima sillaba: koffie (1), Leiden (5), Nederlands (2). Fanno eccezione le parole che vengono da altre lingue, come station (4), che porta l'accento sull'ultima sillaba: sta*scion*.
+
+4. zijn, essere, al presente (lezioni 2, 4, 6)
+
+| Persona | Forma | Esempio |
+|---|---|---|
+| ik | ben | Ik ben Eva (2) |
+| jij | bent | Ben jij Italiaans? (2, la t cade in domanda: ben jij) |
+| u | bent | Bent u Nederlands? (7, formale: la t resta) |
+| hij, zij, het | is | Is het ver? (4) |
+| wij, jullie, zij | zijn | Het zijn stroopwafels (6): la forma per il plurale |
+
+Ricorda: nel presente la t della forma per jij cade quando je o jij vanno dopo il verbo (ben jij, woon je), e resta con u (bent u, woont u).
+
+5. I pronomi soggetto, pieni e deboli (lezioni 1, 2, 5, 6)
+
+| Persona | Forma piena | Forma debole | Esempio |
+|---|---|---|---|
+| io | ik | ik | Ik woon in Leiden (5) |
+| tu | jij | je | Woon je in Amsterdam? (5) |
+| lei (formale) | u | u | Dank u wel (1), Woont u hier? (7) |
+| lui | hij | hij | completamento |
+| lei | zij | ze | completamento |
+| noi | wij | we | completamento |
+| voi | jullie | jullie | completamento |
+| loro | zij | ze | completamento |
+
+Quando je o jij vengono dopo il verbo, il verbo perde la -t (woon je); con u la tiene (woont u). Il pronome non si lascia mai cadere: ik woon, mai "woon" da solo.
+
+6. een, de, het, e i plurali (lezioni 1, 4, 6)
+
+| Articolo | Uso | Esempio |
+|---|---|---|
+| een | un, uno, una (per ogni nome) | een kopje koffie (1) |
+| de | per la maggior parte dei nomi, e per tutti i plurali | de bank (4) |
+| het | per circa un terzo dei nomi, da imparare parola per parola | het station (4) |
+
+Plurali: in -en per minuut, che diventa minuten (4); in -s per le parole che finiscono in -je o in -el, come koekjes (6) e stroopwafels (6). Dopo un numero euro resta singolare: zes euro (6).
+
+7. I numeri da 1 a 20 (lezioni 1, 4, 6)
+
+| Numero | Olandese | Numero | Olandese |
+|---|---|---|---|
+| 1 | één | 11 | elf |
+| 2 | twee | 12 | twaalf |
+| 3 | drie | 13 | dertien |
+| 4 | vier | 14 | veertien |
+| 5 | vijf | 15 | vijftien |
+| 6 | zes | 16 | zestien |
+| 7 | zeven | 17 | zeventien |
+| 8 | acht | 18 | achttien |
+| 9 | negen | 19 | negentien |
+| 10 | tien | 20 | twintig |
+
+Un'ultima cosa: il numero uno si scrive één, con gli accenti, e si dice e‣n; l'articolo een si dice ën. Lo riprenderemo nella lezione 8.
+
+Chiudiamo la settimana con le parole che hai già in mano: goedemorgen, alstublieft, dank u wel, graag gedaan. Ci vediamo nella lezione 8.

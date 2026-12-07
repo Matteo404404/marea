@@ -73,9 +73,10 @@ def gate(a, b):
         out = sh(f"target/release/marea --check {f} 2>&1").stdout.strip()
         if out != f"{f}: ok, 1 lessons":
             bad.append(f"{f}: {out[:600]}")
-    leak = sh(f"grep -nE '^ *(en|[a-z.]+\\.en): .*[¿¡]' {fs}").stdout.strip()
-    if leak:
-        bad.append("Spanish punctuation in English lines:\n" + leak[:600])
+    for rx in ("[¿¡]", CFG.get("leak")):  # Spanish punctuation, the config's words of the other base
+        leak = rx and sh(f"grep -nE {json.dumps('^ *(en|[a-z.]+[.]en): .*(' + rx + ')')} {fs}").stdout.strip()
+        if leak:
+            bad.append("another language left in English lines:\n" + leak[:600])
     return "\n".join(bad)
 
 

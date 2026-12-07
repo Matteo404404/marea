@@ -192,6 +192,12 @@ Italian→Spanish complete (Foundation, Perfectionnement, Mastery + books). Then
    figure_fr.py --base en (pron.en converted from pron.es), 270 working copies in work/fr/en/, briefs, shared.md,
    models Foundation 1–2, Perfectionnement 1, Mastery 1–2. Next: Foundation week 1 (lessons 3–7) with Haiku.
 3b. **English→Dutch** (user, 2026-12-06: the pair after en→fr): the English base added to the Dutch lessons, the same way.
+   Plan: work/nl/en/PLAN.md. Setup done 2026-12-07 (not committed): key section "For English speakers" in
+   content/nl/pronunciation.md (Italian intro moved under its heading), figure_nl.py --base en (from the IPA,
+   same words as pron.it; it output byte-identical), 270 working copies in work/nl/en/, briefs, shared.md
+   (Foundation 100, Mastery 33, 65, 89 made neutral), models Foundation 1–2, Perfectionnement 1, Mastery 1–2,
+   runner config work/tools/addbase/nl-en.json (with "leak"). Next: Foundation week 1 (lessons 3–7), on the
+   user's go. Italian-side faults: work/nl/en/followups.md.
 5. **Later (user, 2026-12-05): Arabic and Russian** as new target languages; not scheduled. Typing is ready
    (src/keyboard.rs, v1.16.4: letter row, phonetic Latin keys for ru/ar, native layouts passed through).
    v1.16.5: on-screen keyboard, the system's layout asked (Windows, macOS, Linux desktops), Arabic display

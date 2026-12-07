@@ -1,0 +1,85 @@
+course: nl
+stage: foundation
+bases: it en
+
+== 17 A1
+numeral: Zeventiende les
+numeral.pron.it: *ze‣*vëntindë lès
+title: Bij de huisarts
+title.it: Dal medico di famiglia
+
+voices: m f m f m f m f m f
+dialogue:
+- Wat is er aan de hand?
+  it: Che cosa le succede? (che cosa c'è sulla mano?)
+  pron.it: wat Is ër a‣n dë hant?
+- Mijn rug doet pijn. Al drie dagen, en 's nachts slaap ik slecht.
+  it: Mi fa male la schiena. Da tre giorni, e di notte dormo male. (La mia schiena fa dolore.)
+  pron.it: mèin rœχ dut pèin. al dri *da‣*χë, èn ès naχt sla‣p Ik slèχt.
+- Gaat u maar liggen. Doet het hier pijn?
+  it: Si stenda pure. Le fa male qui? (Vada pure a giacere. Fa dolore qui?)
+  pron.it: χa‣t ü ma‣r *lI*χë. dut ët hi‣r pèin?
+- Ja, het doet echt pijn.
+  it: Sì, fa davvero male.
+  pron.it: ya‣, ë dut èχt pèin.
+- En hier, iets lager?
+  it: E qui, un po' più in basso?
+  pron.it: èn hi‣r, its *la‣*χër?
+- Heel erg.
+  it: Moltissimo. (Molto grave.)
+  pron.it: he‣l èrχ.
+- Een moment, ik wil het even goed bekijken, het ziet er niet goed uit.
+  it: Un momento, voglio controllarla bene, non ha un bell'aspetto.
+  pron.it: ën mo*mènt*, Ik wIl ët *e‣*vë χud bë*kèi*kë, ët sit ër nit χut œit.
+- Is het erg, dokter?
+  it: È grave, dottore?
+  pron.it: Is ët èrχ, *dok*tër?
+- U moet rust nemen. Twee weken geen tuinwerk en geen zware dingen. U drinkt veel water en gaat vroeg naar bed. Belt u maar als het niet beter gaat.
+  it: Deve riposare. Due settimane niente lavoro in giardino e niente cose pesanti. Beva molta acqua e vada a letto presto. Mi chiami se non va meglio.
+  pron.it: ü mut rœst *ne‣*më. twe‣ *we‣*kë χe‣n *tœin*wèrk èn χe‣n *zwa‣*rë *dIng*ë. ü drInkt fe‣l *wa‣*tër èn χa‣t fruχ na‣r bèt. bèlt ü ma‣r als ët nid *be‣*tër χa‣t.
+- Maar dokter, ik ben tuinman.
+  it: Ma dottore, io sono giardiniere.
+  pron.it: ma‣r *dok*tër, Ig bèn *tœin*man.
+
+sounds.it:
+1. La ui di tuin è œi, il dittongo di uit (lezione 2): la u si arrotonda e la voce scivola verso la i. La uu di uur (lezione 10) è invece ü, una u tesa con le labbra in avanti. Sono due suoni diversi: tuin si dice tœin, uur si dice ü‣r.
+
+notes.it:
+1. Wat is er aan de hand?: is er vuol dire "c'è", come in Is er een douche? (lezione 8). Aan de hand, alla lettera "sulla mano", è un modo fisso per "che cosa succede?". Il medico lo chiede a chi è entrato con un problema.
+2. Mijn rug doet pijn: rug è la schiena, una parola di genere de. Doen vuol dire fare, ma con pijn significa "fare male": pijn doen. In olandese il soggetto è la parte che fa male: mijn rug doet pijn, "la mia schiena fa male".
+3. Gaat u maar liggen: maar qui vuol dire "pure", e rende l'ordine più gentile. Liggen è "essere sdraiati"; gaan liggen, alla lettera "andare a giacere", è "stendersi". Gli ordini cortesi come questo li vedremo nella lezione 29.
+4. Doet het hier pijn?: het è un soggetto vago, che non indica una cosa precisa: "fa male". Hier, qui, è la parola della lezione 5, e il verbo sta al secondo posto, come sempre nella frase principale.
+5. Heel erg: heel vuol dire "molto", come in heel mooi (lezione 5); erg, qui, rafforza. Insieme sono "moltissimo".
+6. U moet rust nemen: moet, deve, sta al secondo posto, e quando un verbo ne segue un altro, il secondo va in fondo alla frase: nemen, prendere, è l'ultima parola. Lo vedremo nella lezione 24. Rust è il riposo.
+7. Twee weken geen tuinwerk: geen prende il posto di een, o si mette davanti a un nome senza articolo, come in geen koekjes (lezione 6) e geen fiets (lezione 11). Niet, invece, nega verbi, aggettivi e avverbi: dat is niet zo duur (lezione 7), con niet prima di zo. Qui tuinwerk non ha nessun articolo, quindi si usa geen.
+8. Ik ben tuinman: il mestiere si dice senza articolo, come in italiano: ik ben tuinman, "sono giardiniere". La battuta: il medico vieta proprio il lavoro di cui vive.
+
+ex1:
+- Ik heb pijn in mijn rug.
+  it: Ho male alla schiena.
+- Dat is niet zo erg.
+  it: Non è così grave.
+- U moet naar de dokter.
+  it: Deve andare dal dottore.
+- Ik moet naar mijn werk.
+  it: Devo andare al lavoro.
+- Ik heb geen koffie.
+  it: Non ho caffè.
+
+ex2:
+- Haar [rug] doet pijn.
+  it: A lei fa male la schiena.
+- Ga maar [liggen], je bent moe.
+  it: Vai pure a sdraiarti, sei stanco.
+- Drie dagen [geen] werk.
+  it: Tre giorni niente lavoro.
+- Hij is [tuinman].
+  it: È giardiniere.
+- Het doet [heel erg] pijn.
+  it: Mi fa molto male.
+
+culture.it:
+Nei Paesi Bassi il primo medico da cercare è l'huisarts, il medico di famiglia. Ogni persona è iscritta presso uno, e per quasi tutto si comincia da lui: il raffreddore, il mal di schiena, un dolore che non passa. Il medico di famiglia visita, consiglia e decide se serve uno specialista; spesso dà più consigli che ricette. Per un appuntamento si chiama lo studio del medico, come si farebbe da noi con un ambulatorio.
+
+aside.it:
+Tre settimane sono fatte. Le cose cominciano a sistemarsi da sole: non avere fretta, e continua a leggere ad alta voce.

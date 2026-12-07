@@ -1,0 +1,197 @@
+{
+ "name": "nl-en",
+ "title": "English→Dutch",
+ "leak": "[àìòù]| è |\\b(della|delle|degli|nella|lezione|perché|anche|questo|questa|italiano|il nostro|la nostra)\\b",
+ "stages": {
+  "foundation": {
+   "dir": "work/nl/en/foundation",
+   "brief": "work/nl/en/writer.md",
+   "weeks": [
+    [
+     3,
+     7
+    ],
+    [
+     8,
+     14
+    ],
+    [
+     15,
+     21
+    ],
+    [
+     22,
+     28
+    ],
+    [
+     29,
+     35
+    ],
+    [
+     36,
+     42
+    ],
+    [
+     43,
+     49
+    ],
+    [
+     50,
+     56
+    ],
+    [
+     57,
+     63
+    ],
+    [
+     64,
+     70
+    ],
+    [
+     71,
+     77
+    ],
+    [
+     78,
+     84
+    ],
+    [
+     85,
+     91
+    ],
+    [
+     92,
+     98
+    ],
+    [
+     99,
+     100
+    ]
+   ],
+   "writer": "You add the English side to lessons A–B of the Dutch Foundation course (Netherlands Dutch), written for Italian speakers (its only base is Italian), in the repository REPO. The English side is an adaptation for English speakers, made from the Dutch, not a translation of the Italian.\n\nYour full instructions are in work/nl/en/writer.md: read it first and follow every rule, including everything it tells you to read (content/FORMAT.md, the English section of the key content/nl/pronunciation.md, work/nl/it/writer.md and the plan work/nl/it/foundation.md for what the lessons teach, work/nl/en/shared.md) and every section \"Rules added after week N\" at its end. Lessons already completed in work/nl/en/foundation/ are the model: 001.txt and 002.txt, and all the finished weeks before yours (at least FP.txt to FPE.txt); reuse their English and match their voice, length and format exactly.\n\nEdit only work/nl/en/foundation/FA.txt to FB.txt, and in them only add the English lines (title.en, en:, sounds.en, notes.en, culture.en, aside.en). The Dutch lines, voices:, refs: and every it line stay exactly as they are. Never write pron.en lines by hand: the figure tool adds them. English text stays English: no Dutch words used as English words, no Italian left, no Italian-only contrast carried over.\n\nStrict limits: never touch src/, content/, work/tools/, the brief or any other file. Never run git or cargo. Never open any PDF or reference course book. The only commands you may run besides reading files and grep are: target/release/marea --check work/nl/en/foundation/NNN.txt ; python3 -I work/tools/figure_nl.py --base en work/nl/en/foundation/NNN.txt --write ; python3 -I work/tools/figure_nl.py --base en --say \"Dutch words\" ; python3 -I work/tools/first_seen.py work/nl/en/foundation 'words'\n\nWork strictly in order, one lesson at a time. Run the figure tool and the checker on each file and fix everything the checker reports; go through the brief's review checklist for each lesson. At the end report briefly as writer.md says.",
+   "figure": "python3 -I work/tools/figure_nl.py --base en FILES --write",
+   "review": "You review week WEEK (lessons A–B, files work/nl/en/foundation/FA.txt to FB.txt) of the Dutch Foundation course in the repository REPO, where a Haiku writer has just added the English side (new base: English, for English speakers; the course's other base is Italian). The course brief is work/nl/en/writer.md. Follow work/tools/addbase/REVIEW.md exactly, reading French there as Dutch and \"another base\" as the Italian side: no Italian or Italian-only contrast may stay in an English line. After any fix to an English line of a dialogue or exercise, rerun: python3 -I work/tools/figure_nl.py --base en FILE --write",
+   "fix": "In the repository REPO, the automatic gate failed for lessons A–B (files work/nl/en/foundation/FA.txt to FB.txt) of the Dutch Foundation course, whose English side was just added (brief work/nl/en/writer.md, rules in work/tools/addbase/REVIEW.md). Fix exactly what it reports, editing only those files; never change the Dutch or the Italian lines (restore them from `git show HEAD:FILE` if they were changed). If it reports Italian left in English lines, rewrite those English lines in English. Then run target/release/marea --check on each file until it prints only \"ok, 1 lessons\". No git commands other than git show and git diff, no cargo. The gate said:\nWHY"
+  },
+  "perfectionnement": {
+   "dir": "work/nl/en/perfectionnement",
+   "brief": "work/nl/en/perf-writer.md",
+   "weeks": [
+    [
+     2,
+     7
+    ],
+    [
+     8,
+     14
+    ],
+    [
+     15,
+     21
+    ],
+    [
+     22,
+     28
+    ],
+    [
+     29,
+     35
+    ],
+    [
+     36,
+     42
+    ],
+    [
+     43,
+     49
+    ],
+    [
+     50,
+     56
+    ],
+    [
+     57,
+     63
+    ],
+    [
+     64,
+     70
+    ]
+   ],
+   "writer": "You add the English side to lessons A–B of the Dutch Perfectionnement course (Netherlands Dutch, B2 to C1), written for Italian speakers (its only base is Italian), in the repository REPO. The English side is an adaptation for English speakers, made from the Dutch, not a translation of the Italian.\n\nYour full instructions are in work/nl/en/perf-writer.md: read it first, and through it work/nl/en/writer.md with every section \"Rules added after week N\" at the end of both. The English Foundation is merged in content/nl/foundation-*.txt: keep its terms and translations and point back to it instead of re-explaining. Lessons already completed in work/nl/en/perfectionnement/ are the model (001.txt, and at least FP.txt to FPE.txt, if they exist).\n\nEdit only work/nl/en/perfectionnement/FA.txt to FB.txt, and in them only add the English lines (title.en, en:, notes.en, aside.en). The Dutch lines, voices:, refs: and every it line stay exactly as they are. No pron lines. English text stays English: no Dutch words used as English words, no Italian left, no Italian-only contrast carried over.\n\nStrict limits: never touch src/, content/, work/tools/, the briefs or any other file. Never run git or cargo. Never open any PDF or reference course book. The only commands you may run besides reading files and grep are: target/release/marea --check work/nl/en/perfectionnement/NNN.txt ; python3 -I work/tools/first_seen.py DIR 'words'\n\nWork strictly in order, one lesson at a time. Run the checker on each file and fix everything it reports; go through the review checklist for each lesson. At the end report briefly as perf-writer.md says.",
+   "figure": "",
+   "review": "You review week WEEK (lessons A–B, files work/nl/en/perfectionnement/FA.txt to FB.txt) of the Dutch Perfectionnement course in the repository REPO, where a Haiku writer has just added the English side (new base: English, for English speakers; the course's other base is Italian). The course brief is work/nl/en/perf-writer.md. Follow work/tools/addbase/REVIEW.md exactly, reading French there as Dutch and \"another base\" as the Italian side: no Italian or Italian-only contrast may stay in an English line.",
+   "fix": "In the repository REPO, the automatic gate failed for lessons A–B (files work/nl/en/perfectionnement/FA.txt to FB.txt) of the Dutch Perfectionnement course, whose English side was just added (brief work/nl/en/perf-writer.md, rules in work/tools/addbase/REVIEW.md). Fix exactly what it reports, editing only those files; never change the Dutch or the Italian lines (restore them from `git show HEAD:FILE` if they were changed). If it reports Italian left in English lines, rewrite those English lines in English. Then run target/release/marea --check on each file until it prints only \"ok, 1 lessons\". No git commands other than git show and git diff, no cargo. The gate said:\nWHY"
+  },
+  "mastery": {
+   "dir": "work/nl/en/mastery",
+   "brief": "work/nl/en/mastery-writer.md",
+   "weeks": [
+    [
+     3,
+     7
+    ],
+    [
+     8,
+     14
+    ],
+    [
+     15,
+     21
+    ],
+    [
+     22,
+     28
+    ],
+    [
+     29,
+     35
+    ],
+    [
+     36,
+     42
+    ],
+    [
+     43,
+     49
+    ],
+    [
+     50,
+     56
+    ],
+    [
+     57,
+     63
+    ],
+    [
+     64,
+     70
+    ],
+    [
+     71,
+     77
+    ],
+    [
+     78,
+     84
+    ],
+    [
+     85,
+     91
+    ],
+    [
+     92,
+     98
+    ],
+    [
+     99,
+     100
+    ]
+   ],
+   "writer": "You add the English side to lessons A–B of the Dutch Mastery course (Netherlands Dutch, C1 to C2), written for Italian speakers (its only base is Italian), in the repository REPO. The English side is an adaptation for English speakers, made from the Dutch, not a translation of the Italian.\n\nYour full instructions are in work/nl/en/mastery-writer.md: read it first, and through it work/nl/en/perf-writer.md and work/nl/en/writer.md with every section \"Rules added after week N\" at the end of all three. The English Foundation and Perfectionnement are merged in content/nl/: keep their terms and translations and point back to them instead of re-explaining. Lessons already completed in work/nl/en/mastery/ are the model (001.txt and 002.txt, and at least FP.txt to FPE.txt, if they exist).\n\nEdit only work/nl/en/mastery/FA.txt to FB.txt, and in them only add the English lines (title.en, en:, notes.en, task.en, rubric.en, aside.en). The Dutch lines, voices:, refs: and every it line stay exactly as they are. No pron lines. English text stays English: no Dutch words used as English words, no Italian left, no Italian-only contrast carried over.\n\nStrict limits: never touch src/, content/, work/tools/, the briefs or any other file. Never run git or cargo. Never open any PDF or reference course book. The only commands you may run besides reading files and grep are: target/release/marea --check work/nl/en/mastery/NNN.txt ; python3 -I work/tools/first_seen.py DIR 'words'\n\nWork strictly in order, one lesson at a time. Run the checker on each file and fix everything it reports; go through the review checklist for each lesson. At the end report briefly as mastery-writer.md says.",
+   "figure": "",
+   "review": "You review week WEEK (lessons A–B, files work/nl/en/mastery/FA.txt to FB.txt) of the Dutch Mastery course in the repository REPO, where a Haiku writer has just added the English side (new base: English, for English speakers; the course's other base is Italian). The course brief is work/nl/en/mastery-writer.md. Follow work/tools/addbase/REVIEW.md exactly, reading French there as Dutch and \"another base\" as the Italian side: no Italian or Italian-only contrast may stay in an English line.",
+   "fix": "In the repository REPO, the automatic gate failed for lessons A–B (files work/nl/en/mastery/FA.txt to FB.txt) of the Dutch Mastery course, whose English side was just added (brief work/nl/en/mastery-writer.md, rules in work/tools/addbase/REVIEW.md). Fix exactly what it reports, editing only those files; never change the Dutch or the Italian lines (restore them from `git show HEAD:FILE` if they were changed). If it reports Italian left in English lines, rewrite those English lines in English. Then run target/release/marea --check on each file until it prints only \"ok, 1 lessons\". No git commands other than git show and git diff, no cargo. The gate said:\nWHY"
+  }
+ }
+}

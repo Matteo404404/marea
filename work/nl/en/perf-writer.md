@@ -1,0 +1,113 @@
+# Dutch for English speakers, Perfectionnement: adding the English side
+
+The Perfectionnement (70 lessons, B2 → C1) was written for Italian speakers, its only base. You
+add the English side to existing lessons, exactly as the Foundation writers do.
+
+## Read first
+
+1. work/nl/en/writer.md, the Foundation brief: ALL of it applies (translations, notes rethought
+   for English speakers, English contrasts and false friends, culture, the review checklist,
+   the carried-over rules and every section "Rules added after week N"), except what it says
+   about pron.en, sounds and the figure tool.
+2. content/FORMAT.md, the lesson format.
+3. work/nl/it/perf-writer.md, sections "The lesson" and "Rules": what a Perfectionnement lesson
+   is (the text, the notes headed "(frase N)", the expression list, ex1, ex2, the revision
+   lessons). You write no Dutch, but its rules on notes and references apply to your English.
+4. The model: work/nl/en/perfectionnement/001.txt (the English side complete), and the finished
+   English weeks before yours.
+5. work/nl/en/shared.md: the shared lines already made neutral.
+
+## What is different in Perfectionnement
+
+- No figured pronunciation, no sounds, no culture: never add pron.en, sounds.en or culture.en
+  lines, never run figure_nl.py. Add `title.en:` after `title.it:`, `en:` after every `it:` of
+  the text, ex1 and ex2, `notes.en:` after `notes.it:`, and `aside.en:` only where `aside.it:`
+  exists (lesson 49: from lesson 50 each new lesson brings back the lesson 49 places earlier,
+  so 50 brings back 1 and 51 brings back 2).
+- Lessons are long (14–25 lines) and notes are many (8–15, word lessons more). notes.en keeps
+  the numbering of notes.it one to one, because notes cite each other ("as in note 7") and the
+  expression list cites them. Each note starts with the same Dutch words and "(sentence N)",
+  "(sentences 11 and 17)", "(title)", and is rethought for an English reader, never translated
+  from the Italian.
+- References: "(Fondamenti, lezione 86)" becomes "(Foundation, lesson 86)"; "(lezione N, nota
+  M)" becomes "(lesson N, note M)", "(frase N)" "(sentence N)". The course names in English are
+  Foundation, Perfectionnement, Mastery. Check that every cited lesson really has the cited
+  words (`python3 -I work/tools/first_seen.py work/nl/en/foundation 'words'`, or grep the
+  lesson) and that the cited note treats them.
+- Word lessons end their notes with the expression list. In English its heading line is
+  "Expressions of this lesson, with the sentence and the note:" and each list line keeps the
+  Dutch expression with "(sentence N, note M)".
+- Idioms: where the Italian note says the image is the same in Italian, check English: some
+  are the same in English too (door de bomen het bos niet meer zien = not to see the wood for
+  the trees), some nearly (de koe bij de hoorns vatten = to take the bull by the horns), others
+  not (een appeltje te schillen hebben = to have a bone to pick; op zwart zaad zitten = to be
+  broke; het regent pijpenstelen = it's raining cats and dogs). Give the real English
+  equivalent and say whether the image matches. Never invent an English idiom.
+- laten + infinitive is English "have / get something done", with the object in another place
+  (ik laat mijn fiets repareren = I'm having my bike repaired): say so where it comes.
+- zou / zouden of hearsay (de minister zou hebben gezegd) is "reportedly", "is said to",
+  "apparently", never a literal "would".
+- Registers: the B2–C1 texts include letters, articles, speeches, portraits, stories. Translate
+  in the same register (a formal letter is formal English: Geachte heer = Dear Sir, Met
+  vriendelijke groet = Kind regards / Yours sincerely), and keep verse lines as lines.
+- Places: the Italian names (Groninga, Zelanda, L'Aia, Anversa, Gand, Fiandre) become English or
+  stay Dutch: Groningen, Zeeland, The Hague, Antwerp, Ghent, Flanders.
+
+## Commands you may run
+
+target/release/marea --check work/nl/en/perfectionnement/NNN.txt (must print only "ok, 1
+lessons"); python3 -I work/tools/first_seen.py DIR 'words'; grep and reading files. Nothing else.
+
+## Report
+
+Per lesson: notes rethought or replaced (and why), English idiom equivalents chosen, anything
+wrong you found on the Italian or Dutch side (do not edit it), anything you were unsure of.
+A voices: line that contradicts the speaker's gender goes on the first line.
+
+## Rules carried over from the English side of French (fr/en Perfectionnement, 2026-12-06)
+
+- Translate every part of the line, and add nothing: no proverb after "It's the same here", no
+  explanation, no stage hint such as "(to a friend)" in the text (ex2 hints follow writer.md).
+- Keep one English equivalent per expression across a lesson, its exercises and its revision
+  table; reuse the English of the Foundation side for the same Dutch.
+- After writing ex1 and ex2, read each Dutch sentence next to its en: line: neighbouring
+  exercise translations have been swapped before.
+- A reference points to the note that really treats the word (open it); never attach it to a
+  different word, never add facts the cited note does not contain, never invent a Foundation
+  quotation (check it with first_seen.py).
+- A proverb is translated by its English proverb alone, if one with the same sense exists;
+  explain the Dutch wording in the note. Book and film titles in English only where you are
+  sure of the English title; otherwise the Dutch title.
+- Use the English term when one exists (a polder, a dyke, the House of Representatives for de
+  Tweede Kamer, the municipality for de gemeente); never invent an English word for a Dutch
+  official term: say what English speakers use and translate the line by its sense.
+- Before saying the English image differs, or that "English has no word / no image", check
+  English; when a Dutch idiom is figurative, give the English idiom for that sense.
+- Lines that quote a Dutch error and its correction keep both in Dutch in the translation.
+- One tense for a narration: English simple past throughout a story told in the past; a Dutch
+  present narration stays present.
+- A pronoun has a referent: hij for a de-word thing is "it", never "he".
+- Every note has a real Dutch example with its English, or none: never a placeholder, never an
+  English-only sentence.
+- The sentence numbers of a note list every sentence that holds the expression: count the Dutch
+  lines, the Italian numbers can be wrong.
+- No leftover from the Italian notes ("niente a che vedere con...", "the Italian says...",
+  "the Italian image is different"): cut it. A dialogue false friend (eventueel, actueel,
+  brutaal, slim) goes into the note of its own sentence, so notes.en keeps the numbering of
+  notes.it.
+- In a revision table the meaning column translates each row, and the sentence under it is true
+  of every row and says once where English differs.
+
+## Continuity with the English Foundation
+
+The learner arrives here from the English Foundation just finished (merged into
+content/nl/foundation-*.txt, with its English book content/nl/appendix-foundation.en.txt): one
+course, not two, as a Perfectionnement follows its Foundation book.
+- Use the same English names for grammar points and the same translations of recurring words
+  and formulas as the Foundation English side (grep content/nl/foundation-*.txt for `en:` and
+  `notes.en:` before naming a point).
+- Do not explain again what Foundation taught: point back to it, "(Foundation, lesson N)", and
+  go one step further (the nuance, the register, the exception, the written form).
+- Grow gradually: the first ten lessons bridge from the end of Foundation (B2), with short
+  reminders of what is known; from there notes get denser and finer (register, style, idiom,
+  word choice) up to C1. The English of translations and notes follows the Dutch in register.

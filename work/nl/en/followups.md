@@ -1,0 +1,5 @@
+- nl Foundation 10, 13, 22: a pron.it line lacks the last sentence of its dialogue line (e.g. lesson 22 «dat Is ra*bar*bër.» without «Veel mensen vinden het lekker.»); pron.en is complete. Found by the en→nl setup, 2026-12-07; open (Italian side; refigure with figure_nl.py after deleting the line).
+- nl Foundation 59, «Zoet, altijd. Ik eet ze nooit met spek.»: its pron.it («… *pa*nënkukë … *sœi*kër») has words of another line; pron.en falls back to the new-words rule. Found 2026-12-07; open.
+- work/tools/figure_nl.py stops with "unknown sound 'ː'" on «Het is een verslag voor het hele team.» (Foundation 66, a line with no pron.it) and on Perfectionnement B2 lessons, which it figures because their level is B2. Pre-existing; the it output was kept identical, so not fixed. Open.
+- nl Foundation 1: two it brackets repeat the line instead of a literal sense («(una tazzina caffè, per favore)», «(una tazza di caffè con latte, per lei)»). Italian side; open.
+- nl Mastery 2, ex1 2: it: «Lisa disse che ci stava» where the Dutch has «Ze zei»; Italian side; open.

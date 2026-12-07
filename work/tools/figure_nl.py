@@ -1,13 +1,18 @@
-"""Figured pronunciation of Netherlands Dutch for Italian readers.
+"""Figured pronunciation of Netherlands Dutch for Italian or English readers.
 
-usage: python3 -I figure_nl.py <lesson file>... [--write]
-       python3 -I figure_nl.py --say "<Dutch sentence>"
+usage: python3 -I figure_nl.py [--base en] <lesson file>... [--write]
+       python3 -I figure_nl.py [--base en] --say "<Dutch sentence>"
 
-Fills the missing `pron.it:` lines of Foundation lessons, following
-content/nl/pronunciation.md: in lessons 1–28 the whole line (and the
+Fills the missing `pron.it:` lines (with --base en, `pron.en:`) of Foundation
+lessons, following content/nl/pronunciation.md and its section for those
+readers: in lessons 1–28 the whole line (and the
 numeral, in every lesson), from lesson 29 only the words new in that lesson,
 the rest left out ("…"), as the Assimil books do. Existing lines are kept,
 so a hand correction survives. Without --write it prints what it would add.
+With --base en, only items that have a `pron.it:` line get a `pron.en:`
+line, placed after `en:`; the Italian figures stay first. From lesson 29 the
+English line figures the very words its Italian line figures (same_words), so
+both show the same words, whatever the Italian writer chose.
 
 The sounds come from espeak-ng (its Dutch voice), the copy bundled with the
 app's voices in ~/.local/share/lingua-onde/voices/piper. Its stress and a few
@@ -18,6 +23,7 @@ import shutil
 import stat
 import subprocess
 import sys
+from difflib import SequenceMatcher
 from functools import lru_cache
 from pathlib import Path
 
@@ -25,6 +31,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import progression  # noqa: E402
 
 FULL = 28  # full_figured() in src/format.rs
+BASE = "it"  # --base en: the English signs of the key's English section (VOWELS_EN, spell())
 
 # the app's data folder, by its name since the rename to Marea or the old one
 PIPER = next((d for d in (Path.home() / ".local/share/marea/voices/piper", Path.home() / ".local/share/lingua-onde/voices/piper") if d.exists()), Path.home() / ".local/share/marea/voices/piper")
@@ -169,6 +176,18 @@ FIX = {
     "honderdste": "hˈɔndərtstə",
 }
 
+# Hand corrections made in the Italian lines, for the English lines only, so
+# the Italian output of the tool stays exactly as it was.
+FIX_EN = {
+    "ingenieur": "ɪnʃənjˈøːr",
+    "tonen": "tˈoːnə",
+    "nos": "nˈɔs",
+    "eindigt": "ˈɛɪndəxt",
+    "uitnodiging": "ˈœytnoːdəɣɪŋ",
+    "uitjes": "ˈœytʃəs",
+    "tafeltje": "tˈaːfəltʃə",
+}
+
 # Weak forms of small words inside a sentence; at the end of a sentence or
 # before punctuation the full form stays.
 WEAK = {
@@ -196,6 +215,16 @@ VOWELS = [  # IPA, figured
     ("ə", "ë"), ("e", "e"), ("o", "o"),
 ]
 LONG = "‣"
+# English readers (--base en), by the key's section "For English speakers":
+# the signs of the French key's English section where the sound is the same
+# (ay, eh, ee, oh, O, oo, ï, sh, ž, ñ, ss), the shared ones (ë, ü, ø, œ, χ, ‣).
+VOWELS_EN = {
+    "ɛɪ": "ehï", "yʊ": "üw", "ʌʊ": "ow", "œy": "œï", "eʊ": "ay‣w",
+    "aː": "a‣", "eː": "ay‣", "oː": "oh‣", "øː": "ø‣", "ɛː": "eh‣", "ɔː": "oh‣", "ɪː": "ay‣", "ʏː": "ø‣",
+    "i": "ee", "u": "oo", "y": "ü",
+    "ɪ": "i", "ɛ": "eh", "ɑ": "a", "a": "a", "ɔ": "O", "ɵ": "œ", "ʏ": "œ",
+    "ə": "ë", "e": "ay", "o": "oh",
+}
 CONS = {
     "p": "p", "b": "b", "t": "t", "d": "d", "k": "k", "f": "f", "v": "v", "m": "m", "n": "n",
     "l": "l", "h": "h", "s": "s", "z": "z", "ʒ": "ž", "r": "r", "ʀ": "r", "ɾ": "r", "ʁ": "r", "ɹ": "r", "j": "y",
@@ -291,7 +320,7 @@ def spell(ipa_word):
     if len(toks) > 2 and toks[-1] == ("c", "n", False) and toks[-2][1] == "ə" \
             and sum(t[0] == "v" for t in toks) > 1:
         toks = toks[:-1]
-    figured = dict(VOWELS)
+    figured = dict(VOWELS) if BASE == "it" else VOWELS_EN
     vowels = [n for n, t in enumerate(toks) if t[0] == "v"]
     one_syllable = len(vowels) == 1
     letters = []
@@ -309,9 +338,21 @@ def spell(ipa_word):
             continue
         nxt = toks[n + 1] if n + 1 < len(toks) else None
         vowel_next = nxt is not None and nxt[0] == "v"
+        vowel_before = n > 0 and toks[n - 1][0] == "v"
+        if BASE == "en":
+            if v in ("tʃ", "dʒ", "ʃ", "g"):
+                letters.append({"tʃ": "ch", "dʒ": "j", "ʃ": "sh", "g": "g"}[v])
+            elif v == "ŋ":
+                letters.append("n" if nxt and nxt[1] in ("k", "g") else "ng")
+            elif v == "j" and vowel_before and not vowel_next:
+                letters.append("ï")  # mooi, haai: a quick y closes the vowel, as in boy
+            elif v == "s" and vowel_before and not (nxt and nxt[0] == "c"):
+                letters.append("ss")  # one s after a vowel could be read as in is, rose
+            else:
+                letters.append({"ʋ": "w", "w": "w", "ɲ": "ñ"}.get(v, CONS[v]))
+            continue
         nf = figured[nxt[1]] if vowel_next else ""
         front = vowel_next and nf[0] in "iIeèë"
-        vowel_before = n > 0 and toks[n - 1][0] == "v"
         if v == "tʃ":
             letters.append("c" if front else "ci" if vowel_next else "c'")
         elif v == "dʒ":
@@ -367,12 +408,18 @@ def figure(sentence):
         nxt = items[n + 1] if n + 1 < len(items) else "."
         if lw in WEAK and nxt[0].isalpha():
             sound = WEAK[lw]
+        elif BASE == "en" and lw in FIX_EN:
+            sound = FIX_EN[lw]
         else:
             sound = ipa(w)
         word = spell(sound)
         if out and out[-1][0].isalpha() or out and out[-1][:1] == "*":
             out[-1], word = assimilate(out[-1], word)
-        if out and out[-1][-1:].isalpha() and out[-1][-1] not in "aeiouèëüøœ‣" \
+        if BASE == "en":
+            c = last_consonant_en(out[-1]) if out else None
+            if c and word.lstrip("*")[:1] == c[0]:
+                out[-1] = out[-1][: -len(c)]  # is zo -> i soh, kost dat -> kos dat
+        elif out and out[-1][-1:].isalpha() and out[-1][-1] not in "aeiouèëüøœ‣" \
                 and word.lstrip("*")[:1] == out[-1][-1]:
             out[-1] = out[-1][:-1]  # kost dat -> kos dat: one consonant, heard once
         out.append(word)
@@ -380,6 +427,14 @@ def figure(sentence):
     for t in out:
         text += t if t in ".,;:?!…" or not text else " " + t
     return text, []
+
+
+def last_consonant_en(w):
+    """The consonant an English figure ends with (ss counts as one), or None
+    after a vowel sign: the h of eh, oh, the y of ay, the w of ow, ï."""
+    if not w[-1:].isalpha() or w.endswith(("eh", "oh", "ay", "sh", "ch")) or w[-1] in "aeiouOëüøœïw":
+        return None
+    return "ss" if w.endswith("ss") else w[-1]
 
 
 def met_before(path, n):
@@ -422,6 +477,35 @@ def new_words_only(sentence, met):
     return " ".join(out)
 
 
+def same_words(sentence, it_line):
+    """The English figure of the words that the Italian line `it_line` figures,
+    with its "…", or None if a word of it is not one of the sentence's. A word
+    the Italian writer corrected by hand is found by its closest figure."""
+    global BASE
+    keep = BASE
+    BASE = "it"
+    it_words = re.sub(r"[.,;:?!]", " ", figure(sentence)[0]).split()
+    BASE = "en"
+    en_words = re.sub(r"[.,;:?!]", " ", figure(sentence)[0]).split()
+    BASE = keep
+    if len(it_words) != len(en_words):
+        return None
+    out, k = [], 0
+    for tok in it_line.split():
+        if tok == "…":
+            out.append(tok)
+            continue
+        bare = lambda w: w.replace("*", "").replace(LONG, "").strip(".,;:?!")
+        score = [(SequenceMatcher(None, bare(tok), bare(w)).ratio(), -n) for n, w in enumerate(it_words) if n >= k]
+        best, at = max(score, default=(0, 0))
+        if best < 0.6:
+            return None
+        k = -at
+        out.append(en_words[k])
+        k += 1
+    return " ".join(out)
+
+
 def fill(path, write):
     lines = Path(path).read_text().split("\n")
     out, level, lesson, added, revision, met = [], None, 0, 0, False, set()
@@ -441,9 +525,12 @@ def fill(path, write):
         if line.strip() == "kind: revision":
             revision = True
         # The numeral is figured in full in every lesson, as in the books' headers.
-        if early and line.startswith("numeral: ") and not any(l.startswith("numeral.pron.it:") for l in lines[i + 1 : i + 4]):
+        if early and line.startswith("numeral: ") and not any(l.startswith(f"numeral.pron.{BASE}:") for l in lines[i + 1 : i + 4]):
+            while BASE != "it" and i + 1 < len(lines) and lines[i + 1].startswith("numeral.pron."):
+                i += 1  # the Italian figure stays first
+                out.append(lines[i])
             text, _ = figure(line[len("numeral: "):])
-            out.append(f"numeral.pron.it: {text}")
+            out.append(f"numeral.pron.{BASE}: {text}")
             added += 1
         if early and line.startswith("- ") and in_section(lines, i, "dialogue:") and not (revision and not full):
             j = i + 1
@@ -451,20 +538,29 @@ def fill(path, write):
             while j < len(lines) and lines[j].startswith("  "):
                 block.append(lines[j])
                 j += 1
-            if any(b.strip().startswith("pron.it:") for b in block):
+            if any(b.strip().startswith(f"pron.{BASE}:") for b in block):
                 # A line figured on an earlier run still counts as met, so a
                 # second run adds nothing for its words further down.
                 met.update(w.lower() for w in WORD.findall(line[2:]) if w[0].isalpha())
+            elif BASE == "en" and not any(b.strip().startswith("pron.it:") for b in block):
+                pass  # the Italian figures chose the lines: none there, none here
             else:
                 text, _ = figure(line[2:])
-                if not full:
+                if not full and BASE == "en":
+                    it_line = next(b.strip()[len("pron.it: "):] for b in block if b.strip().startswith("pron.it:"))
+                    text = same_words(line[2:], it_line)
+                    if text is None:
+                        print(f"check by hand (the Italian figure has a word the sentence lacks): {line[2:]}")
+                        text = new_words_only(line[2:], met)
+                elif not full:
                     text = new_words_only(line[2:], met)
                 if text is None:
                     out.extend(block)
                     i = j
                     continue
-                at = next((k for k, b in enumerate(block) if b.strip().startswith("it:")), len(block) - 1)
-                block.insert(at + 1, f"  pron.it: {text}")
+                after = ("it:",) if BASE == "it" else ("en:", "pron.it:")
+                at = next((k for want in after for k, b in enumerate(block) if b.strip().startswith(want)), len(block) - 1)
+                block.insert(at + 1, f"  pron.{BASE}: {text}")
                 added += 1
             out.extend(block)
             i = j
@@ -486,6 +582,9 @@ def in_section(lines, i, name):
 
 
 def selfcheck():
+    global BASE
+    keep, bad = BASE, []
+    BASE = "it"
     cases = {
         "Goedemorgen, mevrouw. Een kopje koffie, alstublieft.":
             "χudë*mor*χë, më*vrau*. ën *kop*yë *ko*fi, alstü*blift*.",
@@ -498,13 +597,49 @@ def selfcheck():
         "Eerste les": "*e‣r*stë lès",
         "Waar woont u? In Utrecht. Vier uur.": "wa‣r wo‣nt ü? In *œ*trèχt. vi‣r ü‣r.",
     }
-    bad = [(s, figure(s)[0], want) for s, want in cases.items() if figure(s)[0] != want]
-    for s, got, want in bad:
-        print(f"selfcheck: {s!r} gives {got!r}, expected {want!r}")
+    for BASE, table in (("it", cases), ("en", CASES_EN)):
+        for s, want in table.items():
+            got = figure(s)[0]
+            if got != want:
+                bad.append(s)
+                print(f"selfcheck ({BASE}): {s!r} gives {got!r}, expected {want!r}")
+    BASE = keep
     return not bad
 
 
+# English readers (--base en), by the key's English section: every sign of
+# its tables, then sentences with weak words and sounds joined across words.
+CASES_EN = {
+    # vowels: a, a‣, eh, ay, ay‣, ë, i, ee, ee‣, O, oh, oh‣, oo, oo‣, œ, ü, ü‣, ø, ø‣, eh‣
+    "man": "man", "maan": "ma‣n", "bed": "beht", "zee": "zay‣", "maken": "*ma‣*kë",
+    "zit": "zit", "ziet": "zeet", "vier": "vee‣r", "pot": "pOt", "koffie": "*kO*fee",
+    "zo": "zoh‣", "moment": "moh*mehnt*", "goed": "χoot", "boer": "boo‣r", "bus": "bœss",
+    "nu": "nü", "buren": "*bü‣*rë", "deur": "dø‣r", "neutraal": "nø*tra‣l*", "Bonaire": "boh*neh‣r*",
+    "gefeliciteerd": "χëfayleessee*tay‣rt*",
+    # diphthongs: ehï, œï, ow, a‣ï, oh‣ï, ooï, eew, ay‣w, üw
+    "mijn": "mehïn", "huis": "hœïss", "mevrouw": "më*vrow*", "lawaai": "la*wa‣ï*", "mooi": "moh‣ï",
+    "moei": "mooï", "nieuw": "neew", "leeuw": "lay‣w", "duw": "düw",
+    # consonants: χ, sχ, h, y, w, v, z, s, ss, sh, ch, ng, nk, ñ, k, g (ik ben), final b, d said p, t
+    "acht": "aχt", "school": "sχoh‣l", "praktisch": "*prak*teess", "jij": "yehï", "water": "*wa‣*tër",
+    "kassa": "*ka*ssa", "meisje": "*mehï*shë", "station": "sta*shOn*", "broodje": "*broh‣*chë",
+    "jongen": "*yOng*ë", "dank": "dank", "champagne": "sham*pa*ñë", "cola": "*koh‣*la",
+    "citroen": "si*troon*", "heb": "hehp", "ik ben": "ig behn",
+    # sentences: weak words, sounds joined across words
+    "Goedemorgen, mevrouw. Een kopje koffie, alstublieft.":
+        "χoodë*mOr*χë, më*vrow*. ën *kOp*yë *kO*fee, alstü*bleeft*.",
+    "Ik zie het. We gaan op vakantie.": "ik see hët. wë χa‣n Op fa*kan*see.",
+    "Een broodje kaas, en wat te drinken.": "ën *broh‣*chë ka‣ss, ehn wa të *drin*kë.",
+    "Mooi weer vandaag. Het is zo.": "moh‣ï way‣r van*da‣χ*. ët i soh‣.",
+}
+
+
 if __name__ == "__main__":
+    if "--base" in sys.argv:
+        k = sys.argv.index("--base")
+        BASE = sys.argv[k + 1] if k + 1 < len(sys.argv) else ""
+        del sys.argv[k : k + 2]
+        if BASE not in ("it", "en"):
+            sys.exit("--base takes it or en")
     if "--say" in sys.argv:
         for s in sys.argv[sys.argv.index("--say") + 1 :]:
             print(figure(s)[0])

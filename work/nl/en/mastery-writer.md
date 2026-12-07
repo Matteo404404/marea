@@ -1,0 +1,197 @@
+# Dutch for English speakers, Mastery: adding the English side
+
+The Mastery course (100 lessons, C1 → C2) was written for Italian speakers, its only base. You
+add the English side to the existing lessons, as the Foundation and Perfectionnement writers do:
+an adaptation for an English-speaking reader, not a translation of the Italian side. The texts
+stay; notes, false friends, contrasts, tasks and rubrics are rethought for English speakers.
+
+## Read first
+
+1. work/nl/en/perf-writer.md, and through it work/nl/en/writer.md: everything in them applies
+   (translations, notes rethought for English speakers, English contrasts and false friends,
+   the review checklist, the carried-over rules, every section "Rules added after week N"),
+   except pron.en, sounds and the figure tool.
+2. content/FORMAT.md: `tasks:`, `task.X`, `rubric.X`, `refs:`.
+3. work/nl/it/mastery-writer.md, sections "Shape" and "Rules": what a Mastery lesson is (the
+   text, the notes headed "(frase N)", ex1, ex2, the tasks, the revision lessons, the Flemish
+   lessons). You write no Dutch, but its rules on notes, tasks and references apply to your
+   English.
+4. The models: work/nl/en/mastery/001.txt and 002.txt (the English side complete), and the
+   finished English weeks before yours (at least the previous week).
+5. work/nl/en/shared.md: the shared lines already made neutral for every reader, and the tasks
+   whose English instruction must be rethought. Do not report them again.
+
+## What you add, and where
+
+- `title.en:` right after `title.it:`. Revision lessons: "Revision".
+- `en:` under every item of `dialogue:`, `ex1:` and `ex2:`, right after `it:` (before `refs:`).
+- `notes.en:` after the `notes.it:` block, with a blank line before it.
+- `task.en:` right after `task.it:` and `rubric.en:` right after `rubric.it:`, for every task.
+  The task's model answer (the item's Dutch text) is shared and has no translation line.
+- `aside.en:` only where `aside.it:` exists (lesson 49): "Tomorrow the Mastery wave begins:
+  from lesson 50 the exercise sentences start from the English, and you rebuild their Dutch."
+- No `pron.en`, `numeral.pron.en`, `sounds.en` or `culture.en` lines.
+- Never touch the Dutch lines (the text, the exercise sentences, the task's model answer),
+  `voices:`, `refs:`, `kind:` or any `it` line. Free text is never hard-wrapped.
+
+## Translations (`en:`)
+
+- Made from the Dutch, in natural English and in the register of the Dutch: an essay, a formal
+  letter, a debate, a poem, a slangy dialogue each stay what they are. British spelling; words
+  both British and American readers understand.
+- u, je / jij and jullie are all "you". ex1: from lesson 50 the learner rebuilds the Dutch from
+  your English. Where the Dutch sentence has u, je / jij or jullie (a pronoun, a possessive, an
+  imperative with u), end the line with "(formal)", "(to a friend)" or "(to several people)",
+  because English never shows it; where it has none, add nothing. Before lesson 50 add nothing
+  in ex1. ex2: the plain English sentence; it settles each blank, with the same hints where the
+  blank depends on the address.
+- An idiom gets its real English idiom when English has one; never an invented one. A literal
+  sense in round brackets only where the `it:` line has one: "(literally: …)".
+- Quoted Dutch formulas the line is about stay Dutch in quotes ("Met vriendelijke groet" when
+  the line is about the formula); other quoted Dutch is translated. Headlines, signs and email
+  subject lines are translated.
+- Places in their English form (The Hague, Flanders, Brussels, Antwerp, Ghent, Bruges, Leuven
+  stays Leuven); people of history by the name English uses (William of Orange); works by their
+  English title only where you are sure of it, otherwise the Dutch title.
+- Verse and songs: one English line per Dutch line, meaning first; no rhyme hunting.
+- Quotation marks "…"; speaker tags as in the it: line ("Franca:", "A reader:", a common noun
+  translated).
+
+## Notes (`notes.en`)
+
+- Numbered one to one with `notes.it` (notes and tasks cite "note N"). Each starts with the
+  same Dutch words and "(sentence N)", "(sentences 11 and 15)", "(title)", "(last line)".
+- Rethink each note for an English speaker; never translate the Italian one. Italian
+  equivalents become English ones; Italian false friends become English ones (only real ones,
+  checked in both directions) or go; "in Italia", "da noi" become an English-speaking country
+  only where the point holds and you are sure of it.
+- Many contrasts are agreements for English speakers: say so briefly where a learner would
+  expect a difference (Dutch and English both strand a preposition: Waar denk je aan? = What
+  are you thinking of?), and name the real differences (the verb at the end, er, the perfect
+  for a finished event, al / sinds + present, zou of hearsay).
+- English traps to use when the text has them: the word order of long subordinate clauses with
+  several verbs at the end (dat hij het niet had kunnen weten = that he could not have known);
+  the infinitive at the end where English puts it early; er in all its uses; the perfect where
+  English has the simple past; al / sinds + present where English has the present perfect; zou
+  of hearsay; u and je where English has one "you", and the drift towards je (banks and shops
+  that say je); letter formulas with no English twin (Geachte heer / mevrouw, Met vriendelijke
+  groet, Hoogachtend) and English ones with no Dutch twin; the false friends of writer.md
+  (eventueel, actueel, brutaal, slim, raar, de chef, de map, de room); Dutch directness, which an
+  English ear can hear as rudeness, and English understatement ("not bad", "quite good"), which
+  a Dutch ear can take literally.
+- References: "(Fondamenti, lezione N)" → "(Foundation, lesson N)", "(Perfezionamento, lezione
+  N, nota M)" → "(Perfectionnement, lesson N, note M)", "(lezione N, nota M)" → "(lesson N, note
+  M)". Course names in English: Foundation, Perfectionnement, Mastery ("this course"). Open every
+  cited lesson in content/nl/ or work/nl/en/ and check that its text has the words and that
+  note M treats them; a new reference you add follows the same check.
+- Notes are English: Dutch only in quoted examples; "Watch out:", never "Attenzione:"; no first
+  person; no remark on the plan, the brief, the lesson or the translation's own wording.
+- Revision lessons (7, 14 … 98): `notes.en` is the English version of the recap: same sections,
+  same tables with the same Dutch examples, English headings and meaning column; a table "Form"
+  column holds Dutch forms only, the meaning column translates them, and one true sentence under
+  the table says where English differs. A revision line quoting an earlier lesson copies that
+  lesson's English exactly (open it).
+
+## Tasks (`task.en`, `rubric.en`)
+
+- `task.en`: the same task, instructed for an English speaker. "in italiano" → "in English",
+  "a un amico italiano" → "to an English-speaking friend", "una canzone italiana" → "a song in
+  English". A task that asks for Dutch says "in Dutch". Where `task.it` gives an Italian text to
+  translate or interpret (95, 96), `task.en` gives the same text in natural English, with the
+  same facts and tenses, so the Dutch model answer still fits it. Where `task.it` asks to
+  explain in Italian (79), `task.en` asks to explain in English.
+- `rubric.en`: four or five checks separated by ";", the same ones rethought: where the Italian
+  warns against calques from Italian, the English warns against calques from English, with a
+  real example where it helps («Morgen ik ga» for "tomorrow I go", «ik wil gaan morgen» for "I
+  want to go tomorrow", «ik heb gewerkt gisteren» for "I worked yesterday", «ik woon hier voor
+  twee jaar» for "I've lived here for two years", «ik ben koud» for "I'm cold", «eventueel» for
+  "eventually"). A calque example must be a real error an English speaker makes, wrong in Dutch: never a pair that is the same
+  in both languages.
+- The model answer is shared: never change it. If it no longer fits the English task, word
+  `task.en` so it still fits and report it (shared.md lists the known cases: 33, 58, 65, 74, 80,
+  97).
+
+## Characters, stories and Flemish
+
+The Italian characters and stories keep their Italian: the interpreter and translators of
+95–96, the Dutch traveller's guide to Italy (97), Franca (98). When a line, an error or a joke
+comes from Italian, the English note names the Italian source, then says whether an English
+speaker would fall into the same trap. Lesson 33 (false friends) is framed in shared.md as a
+list for Italian speakers: the English notes explain the Italian words it quotes and add, where
+true, what the same Dutch word does to an English speaker (college is a university lecture,
+not a college). Flemish lessons (50, 55, 56, 69): each Flemish word is named as Flemish with
+its Netherlands equivalent, as notes.it does; never present it as general Dutch. If you find
+another Dutch line written for the Italian reader, do not translate it as it stands: report it.
+
+## Commands you may run
+
+target/release/marea --check work/nl/en/mastery/NNN.txt (must print only "ok, 1 lessons");
+python3 -I work/tools/first_seen.py DIR 'words'; grep and reading files. Nothing else.
+
+## Review checklist (each lesson)
+
+1. Dutch, `voices:`, `refs:` and every `it` line unchanged.
+2. Every en: line next to its Dutch: right sentence, every part translated, every negation
+   kept, nothing added; address hints in ex1 from lesson 50 and in ex2 where needed.
+3. notes.en numbered like notes.it, each rethought; no Italian word left.
+4. Every English claim and every false friend true; every "(lesson N)" and "note M" opened.
+5. task.en and rubric.en for every task, English-specific.
+6. `--check` prints only "ok, 1 lessons".
+
+## Report
+
+Per lesson: notes replaced or rethought (one line each, why), English idioms chosen, task.en /
+rubric.en changes against the Italian, anything wrong on the Italian or Dutch side (do not edit
+it), anything unsure. A voices: line that contradicts the speaker's gender goes on the first
+line.
+
+## Rules carried over from the English side of French (fr/en Mastery, 2026-12-06 and 07)
+
+Translations
+- Translate every part of the line and every negation (nauwelijks = hardly); add nothing: no
+  explanation, no Dutch word, no stage hint in the text, no "in fact", "very", "so" or "then"
+  the Dutch lacks.
+- One English equivalent per expression across the text, notes, exercises and the next revision;
+  two Dutch words never share one (vervelend "annoying" against irritant "irritating"); reuse
+  the English of earlier lessons for the same Dutch.
+- Translate the Dutch verb and tense, not a paraphrase; one past tense through a narration;
+  a narration in the past keeps its tense in the main clause; the perfect of a finished event is
+  the English simple past.
+- Translate the thing, not the word, and use the English formula where one exists: radio and
+  phone formulas, market and shop formulas, chamber formulas, letter openings and
+  closings.
+- Metalinguistic lines ("Gedogen betekent ...") keep the Dutch words; never put the English
+  gloss in brackets.
+- zou of hearsay is "reportedly", "allegedly", "is said to", in every line and exercise.
+- A pronoun for a speaker, a role or an animal stays the same through the lesson.
+- A speaker's gender decides the voices line: check every self-description (ik ben lerares, de
+  nieuwe voorzitter, zij) before relying on it, and report a contradiction on the first line.
+
+Notes
+- No invented contrast, no invented false friend; drop Italian-only ones. Before saying an
+  image differs, check English; before using an English idiom, check that it means the same;
+  never claim an English look-alike is "the same word" without checking.
+- Use the English technical name when one exists (the slippery slope, the straw man, enjambment,
+  anaphora).
+- Notes follow sentence order; a note comments only on words of its own text and cites every
+  sentence that holds the form; a reference points to the note that really treats the word.
+- Do not explain your own choices or the translation's wording in a note; state the fact only.
+- If the Italian side states something false, write the English correctly and report it.
+- A revision table's meaning column translates the form column only, never a grammar gloss;
+  the sentence under it is true of every row.
+- A rubric's calque is an error English speakers really make in that task, never a stock
+  example, a word that is already Dutch, or an error the task text already models.
+
+## Continuity with the English Foundation and Perfectionnement
+
+The learner arrives from the English Foundation and Perfectionnement (merged into
+content/nl/foundation-*.txt and content/nl/perfectionnement-*.txt, with their English books
+content/nl/appendix-foundation.en.txt and appendix-perfectionnement.en.txt): one path.
+- Use the same English names for grammar points and the same translations of recurring words,
+  formulas and idioms as the earlier English sides (grep them before naming a point).
+- Never re-explain what the earlier courses taught: refer to them ("(Perfectionnement, lesson N,
+  note M)", "(Foundation, lesson N)") and add the C1–C2 layer (literary and formal registers,
+  rhetoric, regional and historical colour, Flemish beside Netherlands Dutch, fine distinctions
+  between near-synonyms).
+- The first lessons bridge from the end of Perfectionnement (C1); the tasks and rubrics then
+  rise towards C2.
