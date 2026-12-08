@@ -202,7 +202,10 @@ Italian→Spanish complete (Foundation, Perfectionnement, Mastery + books). Then
    passes); lesson 96's Dutch lines made neutral (no Italian words); released as v1.17.1. Perfectionnement (full auto, same flow): English side of the 70 lessons merged
    (ac34b59, every week checked; Italian revision refs in 42, 49, 63, 70 fixed by script against the Dutch); English book
    content/nl/appendix-perfectionnement.en.txt by Opus (218 grammar rows checked, 92 index topics, 255 phrases; 4 wrong
-   lesson refs fixed in the Italian book); released as v1.17.2. Next: Mastery (resume.sh nl-en mastery), then its book,
+   lesson refs fixed in the Italian book); released as v1.17.2. Mastery: English side of the 100 lessons merged (1e8b68a); English book
+   content/nl/appendix-mastery.en.txt by Opus, 2026-12-08 (177 grammar rows checked against the Dutch lines, 110 index
+   topics, 296 phrases; registered in src/appendix.rs; cargo test passes; Foundation/Perfectionnement English intros
+   now say Mastery is ready; Italian book: 4 table examples and 5 phrase rows fixed against the lessons). Next:
    a cohesion audit of the three English Dutch courses, v1.18.0. Timed runs: work/tools/addbase/resume.sh (systemd-run
    timer), books: work/tools/addbase/book.sh PROMPTFILE LOG MODEL. Italian-side faults: work/nl/en/followups.md.
 5. **Later (user, 2026-12-05): Arabic and Russian** as new target languages; not scheduled. Typing is ready
