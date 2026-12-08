@@ -1,0 +1,199 @@
+# Vietnamese for English speakers, Mastery: adding the English side
+
+The Mastery course (100 lessons, C1 → C2) was written for Spanish speakers, its only base. You
+add the English side to the existing lessons, as the Foundation and Perfectionnement writers do:
+an adaptation for an English-speaking reader, not a translation of the Spanish side. The texts
+stay; notes, contrasts, tasks and rubrics are rethought for English speakers.
+
+## Read first
+
+1. work/vi/en/perf-writer.md, and through it work/vi/en/writer.md: everything in them applies
+   (translations, address words, notes rethought for English speakers, English contrasts and
+   look-alikes, the review checklist, the carried-over rules, every section "Rules added after
+   week N"), except pron.en, sounds and the figure tool.
+2. content/FORMAT.md: `tasks:`, `task.X`, `rubric.X`, `refs:`.
+3. work/vi/es/mastery-writer.md, sections "Shape" and "Rules": what a Mastery lesson is (the
+   text, the notes, ex1, ex2, the tasks, the revision lessons with refs:, the regional lessons).
+   You write no Vietnamese, but its rules on notes, tasks and references apply to your English.
+4. The models: work/vi/en/mastery/001.txt and 002.txt (the English side complete), and the
+   finished English weeks before yours (at least the previous week).
+5. work/vi/en/shared.md: the shared lines already made neutral for every reader, the tasks whose
+   English instruction must be rethought, and the lines the gate rejects unless written
+   carefully. Do not report them again.
+
+## What you add, and where
+
+- `title.en:` right after `title.es:`. Revision lessons: "Revision".
+- `en:` under every item of `dialogue:`, `ex1:` and `ex2:`, right after `es:` (before `refs:`).
+- `notes.en:` after the `notes.es:` block, with a blank line before it.
+- `task.en:` right after `task.es:` and `rubric.en:` right after `rubric.es:`, for every task.
+  The task's model answer (the item's Vietnamese text) is shared and has no translation line,
+  except where it has an `es:` line (lesson 8): then add `en:` after it.
+- `aside.en:` only where `aside.es:` exists (lesson 49): "Tomorrow the Mastery wave begins: each
+  lesson brings back an earlier text (lesson n minus 49). You read the English and rewrite the
+  Vietnamese with the same sense, tone and effect, then compare. If you came from
+  Perfectionnement, its active wave goes on at the same time."
+- No `pron.en`, `numeral.pron.en`, `sounds.en` or `culture.en` lines.
+- Never touch the Vietnamese lines (the text, the exercise sentences, the task's model answer),
+  `voices:`, `refs:`, `kind:` or any `es` line. Free text is never hard-wrapped.
+
+## Translations (`en:`)
+
+- Made from the Vietnamese, in natural English and in the register of the Vietnamese: an essay, an
+  official đơn, a debate, a poem, a chat between close friends each stay what they are. British
+  spelling; words both British and American readers understand.
+- Address words are "you", "I", "he", "she" in English. ex1: from lesson 50 the learner rebuilds
+  the Vietnamese from your English. Where the Vietnamese sentence uses an address word or a
+  self-word other than tôi (ông, bà, bác, chú, cô, anh, chị, em, cháu, con, bạn, cậu / tớ, mày /
+  tao…), end the line with a bracket that lets the learner choose it: "(to an older man)", "(to a
+  woman a little older)", "(to a younger person)", "(between close friends)", "(a grandchild to
+  Grandma)", because English never shows it; where the sentence has none, add nothing. Before
+  lesson 50 add nothing in ex1. ex2: the plain English sentence; it settles each blank, with the
+  same hints where the blank depends on the address.
+- An idiom gets its real English idiom when English has one; never an invented one. A literal
+  sense in round brackets only where the `es:` line has one: "(literally: …)" or, as in the
+  models, the literal words alone.
+- Quoted Vietnamese formulas the line is about stay Vietnamese ("kính gửi" when the line is about
+  the formula); other quoted Vietnamese is translated. Headlines, signs, notices and subject
+  lines are translated.
+- Places in their English form (writer.md); people of history by the name English uses (Ho Chi
+  Minh, the Trưng Sisters); works by their English title only where you are sure of it,
+  otherwise the Vietnamese title.
+- Verse (lục bát, ca dao, songs): one English line per Vietnamese line, meaning first; no rhyme
+  hunting.
+- Quotation marks "…"; speaker tags as in the es: line, a common noun translated. No ¿ or ¡ in
+  any English line, also where the Vietnamese quotes Spanish (shared.md).
+
+## Notes (`notes.en`)
+
+- Numbered one to one with `notes.es` (notes and tasks cite "note N"). Each starts with the same
+  Vietnamese words as the Spanish note, exactly as the text has them, then a colon.
+- Rethink each note for an English speaker; never translate the Spanish one. Spanish equivalents
+  become English ones (only real ones, checked); Spanish-only points (tú / usted, Spanish
+  subjunctive, "en España") become an English point only where it holds, or go.
+- English-speaker points to use when the text has them: address and its shifts (ông ấy against
+  bác ấy, mày / tao between friends, anh / em between partners, the self-word that changes with
+  the listener), which English cannot show; the official register of a đơn, a notice or a speech
+  (Kính gửi, Căn cứ, kính đề nghị, Trân trọng) and its English counterpart; Sino-Vietnamese
+  against native words (phụ nữ / đàn bà, phu nhân / vợ) as English sets Latin against Germanic
+  words only where the comparison holds; bị and được, the unwelcome and the welcome passive,
+  against the one English passive; time words in narration where English needs tenses; final
+  particles (ạ, nhé, nhỉ, chứ, mà, đấy); classifiers in literary use; reduplication (đo đỏ,
+  "reddish"); indirectness (nói khéo, nói tránh), which an English speaker knows as tact but
+  not always in the Vietnamese places.
+- References: "(Fundamentos, lección N)" → "(Foundation, lesson N)", "(Perfeccionamiento, lección
+  N, nota M)" → "(Perfectionnement, lesson N, note M)", "(lección N, nota M)" → "(lesson N, note
+  M)". Course names in English: Foundation, Perfectionnement, Mastery ("this course"). Open every
+  cited lesson in content/vi/ or work/vi/en/ and check that its text has the words and that note
+  M treats them; a new reference you add follows the same check.
+- Notes are English: Vietnamese only in quoted examples; no first person; no remark on the plan,
+  the brief, the lesson or the translation's own wording; never "English has the same …" unless
+  checked word for word.
+- Revision lessons (7, 14 … 98): `notes.en` is the English version of the recap: same sections,
+  same tables with the same Vietnamese examples, English headings and meaning column; a table
+  "Form" column holds Vietnamese forms only, the meaning column translates them, and one true
+  sentence under the table says where English differs. A revision line quoting an earlier lesson
+  copies that lesson's English exactly (open it).
+
+## Tasks (`task.en`, `rubric.en`)
+
+- `task.en`: the same task, instructed for an English speaker; a task that asks for Vietnamese
+  says "in Vietnamese". State the word count of the model answer, counted (`wc -w` on the model
+  line counts Vietnamese syllables, as the Spanish ranges do): "in about 60 words (the model has
+  63)". The tasks that mention Spain, Spanish or a Spanish text are listed in shared.md with how
+  to word them.
+- `rubric.en`: four or five checks separated by ";", the same ones rethought: where the Spanish
+  warns against calques from Spanish, the English warns against calques from English, with a
+  real example where it helps («Tôi là mệt» for "I'm tired", «Tôi là hai mươi tuổi» for "I'm
+  twenty", «bạn» to an elder for "you", «nó» for a person one respects, for "he" or "she",
+  «Cảm ơn bạn rất nhiều» to a teacher, «làm một quyết định» for "make a decision", «… thân mến»
+  for "Dear …" in a formal letter). A calque example must be a real error an English speaker
+  makes, wrong in Vietnamese, and never a form the model answer already shows correctly.
+  Vietnamese quoted in task.en and rubric.en uses "…".
+- The model answer is shared: never change it. If it no longer fits the English task, word
+  `task.en` so it still fits and report it.
+
+## Characters, stories and regional speech
+
+The Spanish characters and stories keep their Spanish: Lucía, Javier, Carlos Rivera, Pablo, the
+family in Valencia (54, 56), the translators and interpreter of 34–35 and 96–98. When a line, an
+error or a joke comes from Spanish (gato and ga tô, usted and the kinship words), the English
+note names the Spanish source, then says whether an English speaker falls into the same trap.
+Lesson 33 (false friends) is about Spanish speakers, as its first sentence says: its English
+notes explain the Spanish words it quotes and add, where true, what the same Vietnamese word
+does to an English speaker (pin: an English pin; ga tô: a gateau). Regional lessons (Huế,
+Nghệ, the south): each regional word is named as regional with its northern equivalent, as
+notes.es does; never present it as general Vietnamese. If you find another Vietnamese line
+written for the Spanish reader, do not translate it as it stands: report it.
+
+## Commands you may run
+
+target/release/marea --check work/vi/en/mastery/NNN.txt (must print only "ok, 1 lessons");
+python3 -I work/tools/first_seen.py DIR 'words'; grep and reading files. Nothing else.
+
+## Review checklist (each lesson)
+
+1. Vietnamese, `voices:`, `refs:` and every `es` line unchanged.
+2. Every en: line next to its Vietnamese: right sentence, every part translated, every negation
+   kept, nothing added; address hints in ex1 from lesson 50 and in ex2 where needed.
+3. notes.en numbered like notes.es, each rethought; no Spanish left (no ¿ ¡ in any en: line).
+4. Every English claim and every look-alike true; every "(lesson N)" and "note M" opened.
+5. task.en and rubric.en for every task, English-specific, with the model's word count; en:
+   under a task model that has es:.
+6. `--check` prints only "ok, 1 lessons".
+
+## Report
+
+Per lesson: notes replaced or rethought (one line each, why), English idioms chosen, task.en /
+rubric.en changes against the Spanish, anything wrong on the Spanish or Vietnamese side (do not
+edit it), anything unsure. A voices: line that contradicts the speaker's gender goes on the
+first line.
+
+## Rules carried over from the earlier English sides (fr/en and nl/en Mastery)
+
+Translations
+- Translate every part of the line and every negation; add nothing: no explanation, no
+  Vietnamese word, no stage hint in the text, no "in fact", "very", "so" or "then" the
+  Vietnamese lacks.
+- One English equivalent per expression across the text, notes, exercises and the next revision;
+  two Vietnamese words never share one; reuse the English of earlier lessons for the same
+  Vietnamese.
+- Translate the Vietnamese verb and its time, not a paraphrase; one past tense through a
+  narration; a finished event is the English simple past.
+- Translate the thing, not the word, and use the English formula where one exists: letter
+  openings and closings, notices, phone and shop formulas, official headings (Cộng hòa xã hội
+  chủ nghĩa Việt Nam = Socialist Republic of Vietnam).
+- Metalinguistic lines ("Chữ duyên nghĩa là …") keep the Vietnamese words; never put the English
+  gloss in brackets.
+- A pronoun for a speaker, a role or an animal stays the same through the lesson; never invent
+  "he" or "she" for a role the Vietnamese leaves open (the candidate, a reader): use "they" or
+  the role. Tôi of a narrator has no gender: never give one unless the text does.
+- A speaker's gender decides the voices line: check every self-description and address word
+  before relying on it, and report a contradiction on the first line.
+
+Notes
+- No invented contrast, no invented look-alike; drop Spanish-only ones. Before saying an image
+  differs, check English; before using an English idiom, check that it means the same.
+- Use the English technical name when one exists (phatic communion, the straw man, enjambment,
+  parallelism, euphemism).
+- Notes follow sentence order; a note comments only on words of its own text; a reference points
+  to the note that really treats the word.
+- Do not explain your own choices or the translation's wording in a note; state the fact only.
+- If the Spanish side states something false, write the English correctly and report it.
+- A revision table's meaning column translates the form column only, never a grammar gloss; the
+  sentence under it is true of every row.
+- A word-count range in rubric.en must fit the task's model answer (counted).
+
+## Continuity with the English Foundation and Perfectionnement
+
+The learner arrives from the English Foundation and Perfectionnement (merged into
+content/vi/foundation-*.txt and content/vi/perfectionnement-*.txt, with their English books
+content/vi/appendix-foundation.en.txt and appendix-perfectionnement.en.txt): one path.
+- Use the same English names for grammar points and the same translations of recurring words,
+  formulas and idioms as the earlier English sides (grep them before naming a point).
+- Never re-explain what the earlier courses taught: refer to them ("(Perfectionnement, lesson N,
+  note M)", "(Foundation, lesson N)") and add the C1–C2 layer (literary and official registers,
+  rhetoric, regional and historical colour, Sino-Vietnamese against native words, fine
+  distinctions between near-synonyms).
+- The first lessons bridge from the end of Perfectionnement (C1); the tasks and rubrics then
+  rise towards C2.

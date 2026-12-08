@@ -73,7 +73,8 @@ def gate(a, b):
         out = sh(f"target/release/marea --check {f} 2>&1").stdout.strip()
         if out != f"{f}: ok, 1 lessons":
             bad.append(f"{f}: {out[:600]}")
-    for rx in ("[¿¡]", CFG.get("leak")):  # Spanish punctuation, the config's words of the other base
+    # Spanish punctuation, the config's words of the other base (a stage may override them)
+    for rx in ("[¿¡]", S.get("leak", CFG.get("leak"))):
         leak = rx and subprocess.run(["grep", "-nE", f"^ *(en|[a-z.]+[.]en): .*({rx})", *files(a, b)], cwd=REPO,
                                      capture_output=True, text=True).stdout.strip()
         if leak:

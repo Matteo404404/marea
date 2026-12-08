@@ -1,0 +1,122 @@
+# Vietnamese for English speakers, Perfectionnement: adding the English side
+
+The Perfectionnement (70 lessons, B2 → C1) was written for Spanish speakers, its only base. You
+add the English side to existing lessons, exactly as the Foundation writers do.
+
+## Read first
+
+1. work/vi/en/writer.md, the Foundation brief: ALL of it applies (translations, address words,
+   notes rethought for English speakers, English contrasts and look-alikes, culture, the review
+   checklist, the carried-over rules and every section "Rules added after week N"), except what
+   it says about pron.en, sounds and the figure tool.
+2. content/FORMAT.md, the lesson format.
+3. work/vi/es/perf-writer.md: what a Perfectionnement lesson is (the text, the notes, the
+   expression list of word lessons, ex1, ex2, the revision lessons with their tables) and the
+   rules the course keeps exact (xưng hô, northern words, idioms in their real sense, tone names,
+   verse forms). You write no Vietnamese, but its rules on notes and references apply to your
+   English.
+4. The model: work/vi/en/perfectionnement/001.txt (the English side complete), and the finished
+   English weeks before yours.
+5. work/vi/en/shared.md: the shared lines already made neutral.
+
+## What is different in Perfectionnement
+
+- No figured pronunciation, no sounds, no culture: never add pron.en, sounds.en or culture.en
+  lines, never run figure_vi.py. Add `title.en:` after `title.es:`, `en:` after every `es:` of
+  the text, ex1 and ex2, `notes.en:` after `notes.es:`, and `aside.en:` only where `aside.es:`
+  exists (lesson 49: "Tomorrow this course's active wave begins: each lesson brings back a piece
+  of an earlier one (lesson n minus 49). If you came here from Foundation, that wave goes on at
+  the same time; if you started here, this one is yours.").
+- Revision lessons (7, 14 … 70) have no dialogue: `notes.en` is the English version of the
+  recap, with the same sections and tables (see writer.md, "Revision lessons"); ex1 and ex2 as
+  usual.
+- Lessons are long (14–25 lines) and notes are many (8–15, word lessons more). notes.en keeps the
+  numbering of notes.es one to one, because notes cite each other ("as in note 7") and the
+  expression list cites them. Each note starts with the same Vietnamese words as the Spanish
+  note, exactly as the text has them, then a colon, and is rethought for an English reader,
+  never translated from the Spanish.
+- References: "(Fundamentos, lección 86)" becomes "(Foundation, lesson 86)"; "(lección N, nota
+  M)" becomes "(lesson N, note M)", "(frase N)" "(sentence N)". The course names in English are
+  Foundation, Perfectionnement, Mastery. Check that every cited lesson really has the cited words
+  in a dialogue line (`python3 -I work/tools/first_seen.py work/vi/en/foundation 'words'`, or
+  grep the lesson) and that the cited note treats them. A Spanish reference that points forward
+  ("lo verás en la lección 22") is dropped.
+- Word lessons end their notes with the expression list. In English its heading line is
+  "Expressions of this lesson, with the sentence and the note:" and each list line keeps the
+  Vietnamese expression with "(sentence N, note M)", "(sentences 2 and 14, notes 2 and 14)".
+- Idioms (thành ngữ, tục ngữ): the real sense first, then the literal image; then the English
+  equivalent if there is one, and whether the image matches. Checked: nước đổ đầu vịt = like
+  water off a duck's back (the same bird); con sâu làm rầu nồi canh = one bad apple spoils the
+  barrel (literally "one worm spoils the pot of soup"); tai vách mạch rừng = walls have ears
+  (literally "the wall has ears, the forest has veins"); ăn cháo đá bát = to bite the hand that
+  feeds you (literally "eat the rice porridge, kick the bowl"). Never invent an English idiom;
+  when none fits, give the plain sense.
+- Registers: the B2–C1 texts include letters, notices, articles, speeches, portraits, stories,
+  folk verse. Translate in the same register (an official letter is official English: Kính gửi
+  = To: / Dear …, Trân trọng = Yours faithfully / Yours sincerely), and keep verse lines as
+  lines.
+- Address words in a long text: one English per speaker relation through the lesson (bà Tư is
+  "Mrs Tư" in every line; ông Tư "Mr Tư"); a shift of address that the text makes on purpose
+  (ông ấy → bác ấy) is explained in the note, since the English cannot show it.
+- Places: the Spanish names (Hanói, Saigón, la bahía de Ha Long) become English or stay
+  Vietnamese, as writer.md says.
+
+## Commands you may run
+
+target/release/marea --check work/vi/en/perfectionnement/NNN.txt (must print only "ok, 1
+lessons"); python3 -I work/tools/first_seen.py DIR 'words'; grep and reading files. Nothing else.
+
+## Report
+
+Per lesson: notes rethought or replaced (and why), English idiom equivalents chosen, anything
+wrong you found on the Spanish or Vietnamese side (do not edit it), anything you were unsure of.
+A voices: line that contradicts the speaker's gender goes on the first line.
+
+## Rules carried over from the earlier English sides (fr/en and nl/en Perfectionnement)
+
+- Translate every part of the line, and add nothing: no proverb after "it's the same here", no
+  explanation, no stage hint such as "(to a friend)" in the text (ex2 hints follow writer.md).
+- Keep one English equivalent per expression across a lesson, its exercises and its revision
+  table; reuse the English of the Foundation side for the same Vietnamese.
+- After writing ex1 and ex2, read each Vietnamese sentence next to its en: line: neighbouring
+  exercise translations have been swapped before.
+- A reference points to the note that really treats the word (open it); never attach it to a
+  different word, never add facts the cited note does not contain, never invent a Foundation
+  quotation (check it with first_seen.py).
+- A proverb is translated by its English proverb alone, if one with the same sense exists;
+  explain the Vietnamese wording in the note. Book, film and song titles in English only where
+  you are sure of the English title; otherwise the Vietnamese title.
+- Use the English term when one exists (the People's Committee for Ủy ban nhân dân, the ward for
+  phường, the residential group for tổ dân phố, the National Assembly for Quốc hội); never
+  invent an English word for a Vietnamese official term: say what English speakers use, and
+  translate the line by its sense.
+- Before saying the English image differs, or that "English has no word / no image", check
+  English; when a Vietnamese idiom is figurative, give the English idiom for that sense.
+- Lines that quote a Vietnamese error and its correction keep both in Vietnamese in the
+  translation.
+- One tense for a narration: English simple past throughout a story told in the past; a
+  narration in the present stays present.
+- Every note has a real Vietnamese example with its English, or none: never a placeholder.
+- The sentence numbers of a note and of the expression list list every sentence that holds the
+  expression: count the Vietnamese lines; the Spanish numbers can be wrong.
+- No leftover from the Spanish notes ("como en español", "el español dice…", "en España…",
+  "usted"): cut it.
+- In a revision table the meaning column translates each row, and the sentence under it is true
+  of every row and says once where English differs.
+- Use the course's English terms for the same point: address words, classifiers, time words,
+  final particles, the tone names; never "imperfect" or "conjugation" for Vietnamese verbs.
+
+## Continuity with the English Foundation
+
+The learner arrives here from the English Foundation just finished (merged into
+content/vi/foundation-*.txt, with its English book content/vi/appendix-foundation.en.txt): one
+course, not two, as a Perfectionnement follows its Foundation book.
+- Use the same English names for grammar points and the same translations of recurring words
+  and formulas as the Foundation English side (grep content/vi/foundation-*.txt for `en:` and
+  `notes.en:` before naming a point).
+- Do not explain again what Foundation taught: point back to it, "(Foundation, lesson N)", and
+  go one step further (the nuance, the register, the exception, the written form).
+- Grow gradually: the first ten lessons bridge from the end of Foundation (B2), with short
+  reminders of what is known; from there notes get denser and finer (register, style, idiom,
+  word choice, Sino-Vietnamese against native words) up to C1. The English of translations and
+  notes follows the Vietnamese in register.

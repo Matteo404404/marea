@@ -1,0 +1,71 @@
+course: vi
+stage: foundation
+bases: es en
+
+== 12 A1
+numeral: Bài thứ mười hai
+numeral.pron.es: bai→ thư↑ mươi→ hai→
+title: Chủ nhật đi đâu?
+title.es: ¿Dónde el domingo?
+voices: f m f m f m f
+
+dialogue:
+- Anh ơi! Chủ nhật anh đi chơi ở đâu?
+  es: ¡Oye! ¿Dónde va usted a pasear el domingo? (domingo hermano mayor ir divertirse en dónde)
+  pron.es: aiñ→ ơi→! chu✓ ñơt↓ aiñ→ di→ chơi→ ơ✓ dơu→?
+- Anh đi Hồ Tây. Em có đi không?
+  es: Yo voy al lago del Oeste. ¿Tú vienes? (hermano mayor ir lago Oeste. hermano menor ¿hay ir no?)
+  pron.es: aiñ→ di→ ho→ tơi→. èm→ cò↑ di→ jong→?
+- Em muốn đi, nhưng em phải học. Chán quá.
+  es: Quiero ir, pero tengo que estudiar. ¡Qué rollo! (hermano menor querer ir, pero hermano menor deber estudiar. aburrido demasiado)
+  pron.es: èm→ muơn↑ di→, ñưng→ èm→ fai✓ hòc↓. chan↑ cua↑.
+- Tiếc quá! Hồ Tây đẹp lắm, buổi chiều mát lắm. Học ngày chủ nhật?
+  es: ¡Qué pena! El lago es muy bonito y por la tarde hace fresco. ¿Estudiar en domingo? (pena demasiado! lago Oeste bonito mucho. estudiar día domingo)
+  pron.es: tiơc↑ cua↑! ho→ tơi→ dèp↓ lăm↑, buơi✓ chiơu→ mat↑ lăm↑. hòc↓ ngăi→ chu✓ ñơt↓?
+- Vâng, cả ngày em phải ngồi học ở nhà, không đi đâu được.
+  es: Sí, tengo que pasarme el día sentada estudiando en casa, no puedo ir a ninguna parte. (sí, todo día hermano menor deber sentarse estudiar en casa)
+  pron.es: vơng→, ca✓ ngăi→ èm→ fai✓ ngoi→ hòc↓ ơ✓ ña→, jong→ di→ dơu→ dươc↓.
+- Sao?
+  es: ¿Por qué?
+  pron.es: sau→?
+- Thứ hai em thi, em phải học nhiều.
+  es: El lunes tengo examen y tengo que estudiar mucho. (día dos hermano menor examinarse)
+  pron.es: thư↑ hai→ èm→ thi→, èm→ fai✓ hòc↓ ñiơu→.
+
+sounds.es:
+1. ư en thứ y nhưng: thư↑, ñưng→. th otra vez: thứ → thư↑, thi → thi→.
+2. nặng: học → hòc↓, nhật → ñơt↓. hỏi abajo: chủ → chu✓, phải → fai✓.
+
+notes.es:
+1. Em: hermano o hermana menor, y también «tú» (o «yo») cuando hablas con alguien mayor. Aquí el colega mayor dice anh de sí mismo y em al más joven; el joven dice em de sí mismo y anh al mayor. El par anh / em fija quién es mayor. Lo vimos con anh en la lección 8; em es la otra mitad.
+2. Chủ nhật: domingo. Thứ + número nombra los días: thứ hai (lunes), thứ ba (martes)… hasta thứ bảy (sábado); el domingo es chủ nhật, no «thứ tám». Ngày: día. Ngày chủ nhật = el día domingo.
+3. Đi chơi: salir / pasear / ir a divertirse. Hồ Tây: el lago del Oeste, al norte del centro de Hanói.
+4. Phải + verbo: tener que / deber. Em phải học = tengo que estudiar. La misma sílaba apareció en phải không (lección 5, «¿verdad?») y en rẽ phải (lección 10, «derecha»); aquí el sentido es «deber».
+5. Chán quá: ¡qué aburrido! Tiếc quá: ¡qué pena! Cả ngày: todo el día (cả = todo). Vâng: sí cortés del norte (lección 5). Sao: por qué (lección 9). Thi: examinarse / hacer un examen. Thứ hai em thi = el lunes tengo examen. El giro: el domingo no es libre… por el lunes.
+
+ex1:
+- Thứ hai em phải đi làm.
+  es: El lunes tengo que ir a trabajar.
+- Chủ nhật chúng ta đi chơi đi!
+  es: ¡El domingo vamos a pasear!
+- Em có muốn đi Hồ Tây không?
+  es: ¿Quieres ir al lago del Oeste?
+- Sao anh phải học?
+  es: ¿Por qué tienes que estudiar?
+- Thứ ba anh có thi không?
+  es: ¿Tienes examen el martes?
+
+ex2:
+- Chúng ta đi [chơi] ở Hồ Tây.
+  es: Vamos a pasear al lago del Oeste.
+- Anh muốn đi chơi, nhưng anh [phải] đi [làm].
+  es: Quiero ir a pasear, pero tengo que ir a trabajar.
+- Em đi làm [ngày] thứ hai, [phải] không?
+  es: Vas a trabajar el lunes, ¿verdad?
+- [Vâng], em thích Hồ Tây.
+  es: Sí, me gusta el lago del Oeste.
+- Thứ [ba] anh phải [học].
+  es: El martes tengo que estudiar.
+
+culture.es:
+El Hồ Tây (lago del Oeste) es el paseo típico del domingo en Hanói: caminar, tomar algo en una terraza, alquilar una bici. Los días de la semana se dicen thứ hai (lunes) … thứ bảy (sábado) y chủ nhật (domingo): la semana empieza en lunes, como en España.

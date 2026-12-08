@@ -1,0 +1,198 @@
+{
+ "name": "vi-en",
+ "title": "English→Vietnamese",
+ "leak": "\\b([Ll]ecci(ón|ones)|[Tt]ambién|[Pp]orque|[Ee]spañol(a|es|as)?|[Ee]spaña|[Uu]sted(es)?|[Nn]uestr[oa]s?|del|para (el|la|los|las|que)|[Hh]ispanohablantes?|es decir|por ejemplo|significa|frase|palabras?|pero|está|mañana|años?|niñ[oa]s?|[Ss]eñor(a|ita)?|pequeñ[oa]s?)\\b|ü",
+ "stages": {
+  "foundation": {
+   "dir": "work/vi/en/foundation",
+   "brief": "work/vi/en/writer.md",
+   "weeks": [
+    [
+     3,
+     7
+    ],
+    [
+     8,
+     14
+    ],
+    [
+     15,
+     21
+    ],
+    [
+     22,
+     28
+    ],
+    [
+     29,
+     35
+    ],
+    [
+     36,
+     42
+    ],
+    [
+     43,
+     49
+    ],
+    [
+     50,
+     56
+    ],
+    [
+     57,
+     63
+    ],
+    [
+     64,
+     70
+    ],
+    [
+     71,
+     77
+    ],
+    [
+     78,
+     84
+    ],
+    [
+     85,
+     91
+    ],
+    [
+     92,
+     98
+    ],
+    [
+     99,
+     100
+    ]
+   ],
+   "writer": "You add the English side to lessons A–B of the Vietnamese Foundation course (northern Vietnamese, Hanoi), written for Spanish speakers (its only base is Spanish), in the repository REPO. The English side is an adaptation for English speakers, made from the Vietnamese, not a translation of the Spanish.\n\nYour full instructions are in work/vi/en/writer.md: read it first and follow every rule, including everything it tells you to read (content/FORMAT.md, the English section of the key content/vi/pronunciation.md, work/vi/es/writer.md and the plan work/vi/es/foundation.md for what the lessons teach, work/vi/en/shared.md) and every section \"Rules added after week N\" at its end. Lessons already completed in work/vi/en/foundation/ are the model: 001.txt and 002.txt, and all the finished weeks before yours (at least FP.txt to FPE.txt); reuse their English and match their voice, length and format exactly.\n\nEdit only work/vi/en/foundation/FA.txt to FB.txt, and in them only add the English lines (title.en, en:, sounds.en, notes.en, culture.en, aside.en). The Vietnamese lines, voices:, refs: and every es line stay exactly as they are. Never write pron.en lines by hand: the figure tool adds them (lessons 1–14). English text stays English: no Vietnamese words used as English words, no Spanish left (no ¿ or ¡ in any English line), no Spanish-only contrast carried over.\n\nStrict limits: never touch src/, content/, work/tools/, the brief or any other file. Never run git or cargo. Never open any PDF or reference course book. The only commands you may run besides reading files and grep are: target/release/marea --check work/vi/en/foundation/NNN.txt ; python3 -I work/tools/figure_vi.py --base en work/vi/en/foundation/NNN.txt --write ; python3 -I work/tools/figure_vi.py --base en --say \"Vietnamese words\" ; python3 -I work/tools/first_seen.py work/vi/en/foundation 'words'\n\nWork strictly in order, one lesson at a time. Run the figure tool and the checker on each file and fix everything the checker reports; go through the brief's review checklist for each lesson. At the end report briefly as writer.md says.",
+   "figure": "python3 -I work/tools/figure_vi.py --base en FILES --write",
+   "review": "You review week WEEK (lessons A–B, files work/vi/en/foundation/FA.txt to FB.txt) of the Vietnamese Foundation course in the repository REPO, where a Haiku writer has just added the English side (new base: English, for English speakers; the course's other base is Spanish). The course brief is work/vi/en/writer.md. Follow work/tools/addbase/REVIEW.md exactly, reading French there as Vietnamese and \"another base\" as the Spanish side: no Spanish or Spanish-only contrast may stay in an English line, and no ¿ or ¡. After any change, rerun: python3 -I work/tools/figure_vi.py --base en FILE --write (it only adds missing pron.en lines, converted from pron.es).",
+   "fix": "In the repository REPO, the automatic gate failed for lessons A–B (files work/vi/en/foundation/FA.txt to FB.txt) of the Vietnamese Foundation course, whose English side was just added (brief work/vi/en/writer.md, rules in work/tools/addbase/REVIEW.md). Fix exactly what it reports, editing only those files; never change the Vietnamese or the Spanish lines (restore them from `git show HEAD:FILE` if they were changed). If it reports Spanish left in English lines, rewrite those English lines in English (a Spanish word the Vietnamese line itself quotes and discusses stays, written without ¿ or ¡). Then run target/release/marea --check on each file until it prints only \"ok, 1 lessons\". No git commands other than git show and git diff, no cargo. The gate said:\nWHY"
+  },
+  "perfectionnement": {
+   "dir": "work/vi/en/perfectionnement",
+   "brief": "work/vi/en/perf-writer.md",
+   "weeks": [
+    [
+     2,
+     7
+    ],
+    [
+     8,
+     14
+    ],
+    [
+     15,
+     21
+    ],
+    [
+     22,
+     28
+    ],
+    [
+     29,
+     35
+    ],
+    [
+     36,
+     42
+    ],
+    [
+     43,
+     49
+    ],
+    [
+     50,
+     56
+    ],
+    [
+     57,
+     63
+    ],
+    [
+     64,
+     70
+    ]
+   ],
+   "writer": "You add the English side to lessons A–B of the Vietnamese Perfectionnement course (northern Vietnamese, Hanoi, B2 to C1), written for Spanish speakers (its only base is Spanish), in the repository REPO. The English side is an adaptation for English speakers, made from the Vietnamese, not a translation of the Spanish.\n\nYour full instructions are in work/vi/en/perf-writer.md: read it first, and through it work/vi/en/writer.md with every section \"Rules added after week N\" at the end of both. The English Foundation is merged in content/vi/foundation-*.txt: keep its terms and translations and point back to it instead of re-explaining. Lessons already completed in work/vi/en/perfectionnement/ are the model (001.txt, and at least FP.txt to FPE.txt, if they exist).\n\nEdit only work/vi/en/perfectionnement/FA.txt to FB.txt, and in them only add the English lines (title.en, en:, notes.en, aside.en). The Vietnamese lines, voices:, refs: and every es line stay exactly as they are. No pron lines. English text stays English: no Vietnamese words used as English words, no Spanish left (no ¿ or ¡ in any English line), no Spanish-only contrast carried over.\n\nStrict limits: never touch src/, content/, work/tools/, the briefs or any other file. Never run git or cargo. Never open any PDF or reference course book. The only commands you may run besides reading files and grep are: target/release/marea --check work/vi/en/perfectionnement/NNN.txt ; python3 -I work/tools/first_seen.py DIR 'words'\n\nWork strictly in order, one lesson at a time. Run the checker on each file and fix everything it reports; go through the review checklist for each lesson. At the end report briefly as perf-writer.md says.",
+   "figure": "",
+   "review": "You review week WEEK (lessons A–B, files work/vi/en/perfectionnement/FA.txt to FB.txt) of the Vietnamese Perfectionnement course in the repository REPO, where a Haiku writer has just added the English side (new base: English, for English speakers; the course's other base is Spanish). The course brief is work/vi/en/perf-writer.md. Follow work/tools/addbase/REVIEW.md exactly, reading French there as Vietnamese and \"another base\" as the Spanish side: no Spanish or Spanish-only contrast may stay in an English line, and no ¿ or ¡.",
+   "fix": "In the repository REPO, the automatic gate failed for lessons A–B (files work/vi/en/perfectionnement/FA.txt to FB.txt) of the Vietnamese Perfectionnement course, whose English side was just added (brief work/vi/en/perf-writer.md, rules in work/tools/addbase/REVIEW.md). Fix exactly what it reports, editing only those files; never change the Vietnamese or the Spanish lines (restore them from `git show HEAD:FILE` if they were changed). If it reports Spanish left in English lines, rewrite those English lines in English (a Spanish word the Vietnamese line itself quotes and discusses stays, written without ¿ or ¡). Then run target/release/marea --check on each file until it prints only \"ok, 1 lessons\". No git commands other than git show and git diff, no cargo. The gate said:\nWHY"
+  },
+  "mastery": {
+   "dir": "work/vi/en/mastery",
+   "brief": "work/vi/en/mastery-writer.md",
+   "weeks": [
+    [
+     3,
+     7
+    ],
+    [
+     8,
+     14
+    ],
+    [
+     15,
+     21
+    ],
+    [
+     22,
+     28
+    ],
+    [
+     29,
+     35
+    ],
+    [
+     36,
+     42
+    ],
+    [
+     43,
+     49
+    ],
+    [
+     50,
+     56
+    ],
+    [
+     57,
+     63
+    ],
+    [
+     64,
+     70
+    ],
+    [
+     71,
+     77
+    ],
+    [
+     78,
+     84
+    ],
+    [
+     85,
+     91
+    ],
+    [
+     92,
+     98
+    ],
+    [
+     99,
+     100
+    ]
+   ],
+   "leak": "\\b([Ll]ecci(ón|ones)|[Tt]ambién|[Pp]orque|[Ee]spañol(a|es|as)?|[Ee]spaña|[Nn]uestr[oa]s?|para (el|la|los|las)|[Hh]ispanohablantes?|es decir|por ejemplo|significa|frase|palabras?|pero|está|mañana|años?|niñ[oa]s?|pequeñ[oa]s?)\\b|\\bdel [a-záéíóúñ]|ü",
+   "writer": "You add the English side to lessons A–B of the Vietnamese Mastery course (northern Vietnamese, Hanoi, C1 to C2), written for Spanish speakers (its only base is Spanish), in the repository REPO. The English side is an adaptation for English speakers, made from the Vietnamese, not a translation of the Spanish.\n\nYour full instructions are in work/vi/en/mastery-writer.md: read it first, and through it work/vi/en/perf-writer.md and work/vi/en/writer.md with every section \"Rules added after week N\" at the end of all three. The English Foundation and Perfectionnement are merged in content/vi/: keep their terms and translations and point back to them instead of re-explaining. Lessons already completed in work/vi/en/mastery/ are the model (001.txt and 002.txt, and at least FP.txt to FPE.txt, if they exist).\n\nEdit only work/vi/en/mastery/FA.txt to FB.txt, and in them only add the English lines (title.en, en:, notes.en, task.en, rubric.en, aside.en, and en: under a task model that has es:). The Vietnamese lines, voices:, refs: and every es line stay exactly as they are. No pron lines. English text stays English: no Vietnamese words used as English words, no Spanish left (no ¿ or ¡ in any English line), no Spanish-only contrast carried over.\n\nStrict limits: never touch src/, content/, work/tools/, the briefs or any other file. Never run git or cargo. Never open any PDF or reference course book. The only commands you may run besides reading files and grep are: target/release/marea --check work/vi/en/mastery/NNN.txt ; python3 -I work/tools/first_seen.py DIR 'words'\n\nWork strictly in order, one lesson at a time. Run the checker on each file and fix everything it reports; go through the review checklist for each lesson. At the end report briefly as mastery-writer.md says.",
+   "figure": "",
+   "review": "You review week WEEK (lessons A–B, files work/vi/en/mastery/FA.txt to FB.txt) of the Vietnamese Mastery course in the repository REPO, where a Haiku writer has just added the English side (new base: English, for English speakers; the course's other base is Spanish). The course brief is work/vi/en/mastery-writer.md. Follow work/tools/addbase/REVIEW.md exactly, reading French there as Vietnamese and \"another base\" as the Spanish side: no Spanish or Spanish-only contrast may stay in an English line, and no ¿ or ¡.",
+   "fix": "In the repository REPO, the automatic gate failed for lessons A–B (files work/vi/en/mastery/FA.txt to FB.txt) of the Vietnamese Mastery course, whose English side was just added (brief work/vi/en/mastery-writer.md, rules in work/tools/addbase/REVIEW.md). Fix exactly what it reports, editing only those files; never change the Vietnamese or the Spanish lines (restore them from `git show HEAD:FILE` if they were changed). If it reports Spanish left in English lines, rewrite those English lines in English (a Spanish word the Vietnamese line itself quotes and discusses stays, written without ¿ or ¡). Then run target/release/marea --check on each file until it prints only \"ok, 1 lessons\". No git commands other than git show and git diff, no cargo. The gate said:\nWHY"
+  }
+ }
+}

@@ -210,6 +210,13 @@ Italian→Spanish complete (Foundation, Perfectionnement, Mastery + books). Then
    forms: het-word, particle, simple past; Mastery 33 keeps the Italian words its Dutch text names); released as v1.18.0.
    en→nl is a DONE pair. Next pair only on the user's go. Timed runs: work/tools/addbase/resume.sh (systemd-run
    timer), books: work/tools/addbase/book.sh PROMPTFILE LOG MODEL. Italian-side faults: work/nl/en/followups.md.
+3c. **English→Vietnamese** (user, 2026-12-08: plan now, start later on the user's go): the English base added to the 270 Vietnamese lessons (only base so far: Spanish), the same way as en→nl.
+   Plan: work/vi/en/PLAN.md. Setup done 2026-12-08 by Opus (headless, book.sh), checked and committed: key section "For English speakers" in content/vi/pronunciation.md,
+   figure_vi.py --base en (pron.en converted from pron.es, --test; es output byte-identical), 270 working copies in work/vi/en/ (bases: es en; 52 missing pron.es
+   lines of Foundation 1–13 filled), briefs, shared.md (Spanish-addressed Vietnamese lines made neutral: Foundation 100, Perfectionnement 13, Mastery 1, 66, 69, 99, 100),
+   models Foundation 1–2, Perfectionnement 1, Mastery 1–2, runner config work/tools/addbase/vi-en.json (Spanish leak regex; Mastery overrides it so usted/del pass:
+   run.py now reads a stage's own "leak"). Mastery 61 ex1 2–5 (Spanish where the Vietnamese belonged) fixed in content/vi too. Open Spanish-side faults: work/vi/en/followups.md.
+   Not started. On the go: full auto, Foundation → v1.18.1, Perfectionnement → v1.18.2, Mastery + cohesion audit → v1.19.0 (runner: python3 -I work/tools/addbase/run.py . work/tools/addbase/vi-en.json <stage>).
 5. **Later (user, 2026-12-05): Arabic and Russian** as new target languages; not scheduled. Typing is ready
    (src/keyboard.rs, v1.16.4: letter row, phonetic Latin keys for ru/ar, native layouts passed through).
    v1.16.5: on-screen keyboard, the system's layout asked (Windows, macOS, Linux desktops), Arabic display

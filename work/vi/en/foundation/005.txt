@@ -1,0 +1,76 @@
+course: vi
+stage: foundation
+bases: es en
+
+== 5 A1
+numeral: Bài thứ năm
+numeral.pron.es: bai→ thư↑ năm→
+title: Bà ấy là giáo viên
+title.es: Ella es profesora
+voices: m f m m f f m f m
+
+dialogue:
+- Chào bà!
+  es: ¡Buenos días, señora! (saludar señora)
+  pron.es: chau→ ba→!
+- Chào ông! Ông có khỏe không?
+  es: ¡Buenos días, señor! ¿Cómo está usted? (saludar señor; señor tener sano no?)
+  pron.es: chau→ ong→! ong→ cò↑ juè✓ jong→?
+- Tôi khỏe, cảm ơn bà.
+  es: Estoy bien, gracias, señora. (yo sano, agradecer señora)
+  pron.es: toi→ juè✓, cam✓ ơn→ ba→.
+- Bà Lan làm gì?
+  es: ¿A qué se dedica la señora Lan? (señora Lan hacer qué)
+  pron.es: ba→ lan→ lam→ zi→?
+- Bà ấy là giáo viên.
+  es: Ella es profesora. (señora aquella es profesora)
+  pron.es: ba→ ơi↑ la→ zau↑ viơn→.
+- Còn ông? Ông là kỹ sư, phải không?
+  es: ¿Y usted? Usted es ingeniero, ¿verdad? (aún señor? señor es ingeniero, ¿cierto no?)
+  pron.es: còn→ ong→? ong→ la→ qui✓ sư→, fai✓ jong→?
+- Vâng, tôi là kỹ sư.
+  es: Sí, soy ingeniero. (sí, yo es ingeniero)
+  pron.es: vơng→, toi→ la→ qui✓ sư→.
+- Ông làm ở đâu?
+  es: ¿Dónde trabaja usted? (señor hacer en dónde)
+  pron.es: ong→ lam→ ơ✓ dơu→?
+- Ở Hà Nội.
+  es: En Hanói. (en Hanói)
+  pron.es: ơ✓ ha→ noi↓.
+
+sounds.es:
+1. ngã y hỏi comparten la flecha ✓, pero no la fila: kỹ✓ (ngã) va arriba; ở✓ y phải✓ (hỏi) van abajo. La fila te dice cuál es.
+2. ư suena en sư: labios estirados, como para una i. gi de giáo es z: zau↑. h de Hà se oye siempre (aspiración suave), nunca muda como en español «hola».
+
+notes.es:
+1. Bà: señora, para una mujer mayor. Como ông y cô (lección 1), es título y «usted». Bà Lan es «la señora Lan»; bà ấy es «ella» (lección 4: cô ấy, ông ấy).
+2. Khỏe: sano, en buena salud. Ông có khỏe không? es el saludo de cortesía «¿cómo está usted?» (señor tener sano no?); se responde Tôi khỏe, «estoy bien».
+3. Làm gì?: ¿qué hace? / ¿a qué se dedica? Làm es hacer; con un oficio pregunta el trabajo. Ông làm ở đâu? es «¿dónde trabaja?».
+4. Là + oficio, sin artículo: Bà ấy là giáo viên, tôi là kỹ sư. Igual que Tôi là người Tây Ban Nha (lección 4): no digas «una profesora».
+5. …, phải không?: ¿verdad? / ¿no es así?. Se añade al final para confirmar. Es la primera vez que lo ves; volverá.
+6. Vâng: sí (cortés), el más habitual en el norte. Dạ también se usa, sobre todo con mayores o al responder a una llamada; en el sur dạ es el sí cortés normal. Aquí el ingeniero contesta con vâng.
+7. Ở + lugar: en / estar en. Ở Hà Nội. Ở también significará «vivir» en la lección 6. Đâu es «dónde», otra palabra interrogativa en el lugar de la respuesta, como ai y gì.
+
+ex1:
+- Bà Lan làm gì?
+  es: ¿A qué se dedica la señora Lan?
+- Bà ấy là giáo viên.
+  es: Ella es profesora.
+- Ông là kỹ sư, phải không?
+  es: Usted es ingeniero, ¿verdad?
+- Vâng, tôi là kỹ sư.
+  es: Sí, soy ingeniero.
+- Ông làm ở đâu?
+  es: ¿Dónde trabaja usted?
+
+ex2:
+- Cô Hoa [là] kỹ sư.
+  es: La señorita Hoa es ingeniera.
+- Bà Lan là giáo viên, [phải] [không]?
+  es: La señora Lan es profesora, ¿verdad?
+- [Vâng], bà ấy là người Hà Nội.
+  es: Sí, ella es de Hanói.
+- Cô Hoa làm [ở] [đâu]?
+  es: ¿Dónde trabaja la señorita Hoa?
+- Tôi làm [ở] Hà Nội.
+  es: Trabajo en Hanói.

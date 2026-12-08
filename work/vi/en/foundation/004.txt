@@ -1,0 +1,73 @@
+course: vi
+stage: foundation
+bases: es en
+
+== 4 A1
+numeral: Bài thứ tư
+numeral.pron.es: bai→ thư↑ tư→
+title: Còn cô?
+title.es: ¿Y usted?
+voices: f m f m f m f
+
+dialogue:
+- Chào ông!
+  es: ¡Buenos días, señor! (saludar señor)
+  pron.es: chau→ ong→!
+- Chào cô! Cô ấy là ai?
+  es: ¡Buenos días, señorita! ¿Quién es ella? (saludar señorita; señorita aquella es quién)
+  pron.es: chau→ co→! co→ ơi↑ la→ ai→?
+- Cô ấy là Hoa. Cô ấy là bạn tôi.
+  es: Ella es Hoa. Es mi amiga. (señorita aquella es Hoa. señorita aquella es amiga yo)
+  pron.es: co→ ơi↑ la→ hua→. co→ ơi↑ la→ ban↓ toi→.
+- Hoa là người nước nào?
+  es: ¿De qué país es Hoa? (Hoa es persona país cuál)
+  pron.es: hua→ la→ ngươi→ nươc↑ nau→?
+- Hoa là người Việt Nam.
+  es: Hoa es vietnamita. (Hoa es persona Vietnam)
+  pron.es: hua→ la→ ngươi→ viơt↓ nam→.
+- Tôi cũng là người Việt Nam. Còn cô?
+  es: Yo también soy vietnamita. ¿Y usted? (yo también es persona Vietnam. y señorita)
+  pron.es: toi→ cung✓ la→ ngươi→ viơt↓ nam→. còn→ co→?
+- Tôi là người Tây Ban Nha.
+  es: Soy española. (yo es persona España)
+  pron.es: toi→ la→ ngươi→ tơi→ ban→ ña→.
+
+sounds.es:
+1. ươ vuelve en người y nước: ngươi→, nươc↑. â de ấy es la misma ơ, más breve: ơi↑ (tono sắc, ↑).
+2. v de Việt se hace con los dientes de arriba sobre el labio de abajo, con vibración: nunca una b. nh de Nha es ñ: ña→. Việt lleva nặng: viơt↓ (iê se figura iơ).
+
+notes.es:
+1. Cô ấy: ella (una mujer a la que llamarías cô). Ông ấy es «él» para un hombre mayor. Ấy señala a alguien de quien se habla, no a quien tienes delante. Lo vimos con ông y cô en la lección 1; aquí pasan a tercera persona.
+2. Là con personas: Cô ấy là Hoa, Tôi là người Tây Ban Nha. En la lección 2 là identificaba una cosa (Đây là nước cam); ahora identifica a alguien. No hace falta artículo: no digas «una Hoa».
+3. Bạn tôi: mi amigo / mi amiga. Bạn es «amigo» y va delante de tôi, como nhà tôi (casa + yo): Cô ấy là bạn tôi = ella es mi amiga.
+4. Người + país: người Việt Nam (persona Vietnam) = vietnamita; người Tây Ban Nha = española / español. Nước nào pregunta el país: nước aquí es «país», no el «agua» de nước cam (lección 2). El contexto lo aclara.
+5. Ai frente a gì: ai es quién (personas), gì es qué (cosas, lección 2). Cô ấy là ai?, no «Cô ấy là gì?».
+6. Nào: cuál / qué (entre opciones). Nước nào = qué país. Lo veremos más en la lección de repaso.
+7. Cũng: también; va delante del verbo (Tôi cũng là…). Còn cô?: ¿y usted? Còn añade «y / en cuanto a». Hoa es un nombre de pila vietnamita usado solo, sin apellido: así se presenta a la gente en la vida diaria.
+
+ex1:
+- Cô ấy là ai?
+  es: ¿Quién es ella?
+- Cô ấy là Hoa.
+  es: Ella es Hoa.
+- Hoa là người Việt Nam.
+  es: Hoa es vietnamita.
+- Còn cô?
+  es: ¿Y usted?
+- Tôi là người Tây Ban Nha.
+  es: Soy española.
+
+ex2:
+- Ông Nam là [người] nước nào?
+  es: ¿De qué país es el señor Nam?
+- Cô ấy [là] người Tây Ban Nha.
+  es: Ella es española.
+- Tôi uống trà. [Còn] ông Nam?
+  es: Yo bebo té. ¿Y el señor Nam?
+- Ông [ấy] là người Việt Nam.
+  es: Él es vietnamita.
+- Ông Nam là [ai]?
+  es: ¿Quién es el señor Nam?
+
+culture.es:
+Los nombres vietnamitas suelen ir en el orden apellido + nombre intermedio + nombre de pila, pero en el trato diario se usa solo el nombre de pila, a menudo con el título de parentesco: cô Hoa, ông Nam (lección 1). El apellido casi nunca entra en el saludo. Tây Ban Nha es España, dicho en tres sílabas a la vietnamita; Việt Nam es Vietnam.
