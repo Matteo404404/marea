@@ -58,9 +58,10 @@ Mastery is complete too: 100 lessons with open tasks, an introduction, and an
 appendix with style and grammar, an index and the expressions). Since v1.17.1
 Dutch speaks to English speakers too: Foundation is complete for them
 (translations and notes rethought for English readers, figured pronunciation
-respelled for English readers, and its own book in English), and since v1.17.2
+respelled for English readers, and its own book in English); since v1.17.2
 Perfectionnement is too (70 lessons with English translations and notes, and
-its own book in English).
+its own book in English), and since v1.18.0 Mastery is too (100 lessons with
+English translations, notes and tasks, and its own book in English).
 Spanish (of Madrid) for English speakers is complete too (Foundation: 100
 lessons with translations and notes in English, figured pronunciation for
 English readers, an introduction
