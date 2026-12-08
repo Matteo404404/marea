@@ -6,62 +6,90 @@ bases: it en
 numeral: Eenentachtigste les
 title: De familie-app
 title.it: La chat di famiglia
+title.en: The family app
 
 dialogue:
 - Joke: Familie, mama wordt in maart tachtig. Zaterdag 13 maart. Wie regelt wat?
   it: Famiglia, la mamma compie ottant'anni a marzo. Sabato 13 marzo. Chi organizza che cosa?
+  en: Family, Mum turns eighty in March. Saturday 13 March. Who's organising what?
 - Ruud: Ik regel de zaal. Ff kijken wat er vrij is in het buurthuis.
   it: Io mi occupo della sala. Un attimo, vedo che cosa è libero nel centro di quartiere.
+  en: I'll sort out the hall. Quick look to see what's free at the community centre.
 - Esmee: Ik maak een fotoboek, met foto's van vroeger. Oma als meisje, oma op de fiets, alles.
   it: Io faccio un album di fotografie di una volta. La nonna da bambina, la nonna in bici, tutto.
+  en: I'm making a photo book, with photos from the old days. Grandma as a girl, Grandma on her bike, everything.
 - Joke: Leuk, Esmee! Maar niet te veel, mama houdt niet van gedoe.
   it: Bello, Esmee! Ma non esagerare, alla mamma non piace il trambusto.
+  en: Nice, Esmee! But not too much, Mum doesn't like fuss.
 - Ruud: Een taart is geen gedoe, toch? Dan hoef ik niet te koken.
   it: Una torta non è un trambusto, no? Così non devo cucinare.
+  en: A cake's no fuss, is it? Then I don't have to cook.
 - Joke: Een taart is prima, hoor. Alleen geen toespraak.
   it: La torta va benissimo. Niente discorsi, però.
+  en: A cake's fine, mind you. Just no speech.
 - Ruud: Idd, geen toespraak. Ik kan nog geen zin zeggen zonder dat jullie lachen.
   it: Infatti, niente discorsi. Non riesco nemmeno a parlare senza che ridiate.
+  en: Indeed, no speech. I can't even get a sentence out without you laughing.
 - Esmee: Haha, Ruud. Dan doe ik de toespraak, die heb ik al klaar.
   it: Haha, Ruud. Allora faccio io il discorso, ce l'ho già pronto.
+  en: Haha, Ruud. Then I'll do the speech, I've already got it ready.
 - Joke: Esmee, nee. Mama wil geen toespraak, ze wil koffie en niet te veel mensen.
   it: Esmee, no. La mamma non vuole il discorso, vuole il caffè e non troppa gente.
+  en: Esmee, no. Mum doesn't want a speech, she wants coffee and not too many people.
 - Wim: Ik ben tot 10 maart in Portugal, en mijn telefoon doet het daar half. Wat is er al besloten?
   it: Sono in Portogallo fino al 10 marzo, e lì il telefono funziona a metà. Che cosa è già stato deciso?
+  en: I'm in Portugal until 10 March, and my phone only half works there. What has already been decided?
 - Joke: Zaterdag 13 maart. De zaal van het buurthuis, als Ruud die krijgt. Een taart, en mama mag niks weten.
   it: Sabato 13 marzo. La sala del centro di quartiere, se Ruud la ottiene. Una torta, e la mamma non deve sapere niente.
+  en: Saturday 13 March. The hall at the community centre, if Ruud gets it. A cake, and Mum mustn't know anything.
 - Ruud: Nog niet zeker, eerlijk. Ik bel vanavond nog even.
   it: Non è ancora sicura, sinceramente. Richiamo stasera.
+  en: Not sure yet, honestly. I'll phone again tonight.
 - Esmee: Mag er ook iets alcoholisch? Oma houdt van een glaasje port.
   it: Si può servire anche qualcosa di alcolico? Alla nonna piace un bicchierino di porto.
+  en: Can there be something alcoholic too? Grandma likes a glass of port.
 - Joke: Ja, een glaasje. Maar niet te veel, want mama krijgt daarna altijd de slappe lach.
   it: Sì, un bicchierino. Ma non troppo, perché poi alla mamma viene sempre la ridarella.
+  en: Yes, a glass. But not too much, because Mum always gets the giggles afterwards.
 - Wim: Dan neem ik de koffie voor mijn rekening, als dat nog niet geregeld is.
   it: Allora prendo io il caffè, se non è ancora sistemato.
+  en: Then the coffee's on me, if that isn't sorted yet.
 - Joke: Koffie doe ik zelf, Wim. Jij mag de muziek kiezen, als je nog weet wat mama leuk vindt.
   it: Il caffè lo faccio io, Wim. Tu scegli la musica, se ti ricordi ancora che cosa piace alla mamma.
+  en: I'll make the coffee myself, Wim. You can choose the music, if you still know what Mum likes.
 - Wim: Haha, Joke. Ik dacht dat ik de muziek wel kon, maar ik zing eigenlijk alleen onder de douche.
   it: Haha, Joke. Pensavo di saperla scegliere, la musica, ma in realtà canto solo sotto la doccia.
+  en: Haha, Joke. I thought I could manage the music, but actually I only sing in the shower.
 - Esmee: Dan zet ik de playlist klaar, oom, dan hoef jij niet te zingen.
   it: Allora preparo io la playlist, zio, così non devi cantare.
+  en: Then I'll get the playlist ready, Uncle, so you don't have to sing.
 - Ruud: Oké. Zaterdag 13 maart, drie uur 's middags, als de zaal vanavond vrij blijkt. Wie komt, zegt het even hier.
   it: Ok. Sabato 13 marzo, alle tre del pomeriggio, se la sala stasera risulta libera. Chi viene, lo scriva qui.
+  en: Okay. Saturday 13 March, three in the afternoon, if the hall turns out to be free tonight. Whoever's coming, just say so here.
 - Joke: Zeg, drie uur is te vroeg voor mama, die moet nog eten. Zes uur dan?
   it: Senti, alle tre è troppo presto per la mamma, che deve ancora mangiare. Alle sei, allora?
+  en: Look, three o'clock is too early for Mum, she still has to eat. Six o'clock then?
 - Ruud: Zes uur is druk voor de zaal, maar ok, het kan.
   it: Alle sei la sala è più richiesta, ma va bene, si può fare.
+  en: Six o'clock is busy for the hall, but okay, it can work.
 - Esmee: Ik heb al een idee voor de taart: iets met citroen.
   it: Io ho già un'idea per la torta: qualcosa al limone.
+  en: I've already got an idea for the cake: something with lemon.
 - Joke: Citroen is goed. Mama houdt van citroen.
   it: Il limone va bene. Alla mamma piace il limone.
+  en: Lemon's good. Mum likes lemon.
 - Esmee: En ik zoek een grote doos voor de cadeaus, zodat het niet op de tafel staat.
   it: E cerco una scatola grande per i regali, così non stanno sul tavolo.
+  en: And I'm looking for a big box for the presents, so that it isn't on the table.
 - Joke: Doe maar, maar zonder strik. Mama vindt strikken kinderachtig.
   it: Va bene, ma senza fiocco. Alla mamma i fiocchi sembrano da bambini.
+  en: Go on, then, but without a bow. Mum thinks bows are childish.
 - Ruud: Haha, Joke. Dat zegt mama al twintig jaar, en ze heeft gelijk.
   it: Haha, Joke. Lo dice la mamma da vent'anni, e ha ragione.
+  en: Haha, Joke. Mum has been saying that for twenty years, and she's right.
 - Riek: Ik lees alles hoor. Esmee heeft me per ongeluk toegevoegd. Citroen is goed, en geen toespraak, Esmee. Ik kom gewoon op de fiets.
   it: Io leggo tutto, eh. Esmee mi ha aggiunto per sbaglio. Il limone va bene, e niente discorso, Esmee. Vengo semplicemente in bici.
+  en: I read everything, mind you. Esmee added me by accident. Lemon's good, and no speech, Esmee. I'll just come by bike.
 
 notes.it:
 1. «Familie, mama wordt in maart tachtig»: il messaggio apre senza saluti, con il gruppo e il fatto; in chat il nome della persona si dice come in famiglia, «mama», e il lettore sa subito chi è.
@@ -83,31 +111,63 @@ notes.it:
 17. «Ik kom gewoon op de fiets»: l'ultima frase è la battuta: dopo aver letto tutto, Riek non discute il programma, ma annuncia il proprio arrivo.
 18. Il finale dà al gruppo un nuovo lettore, e le decisioni prese fino a quel punto restano valide: il lettore è la festeggiata.
 
+notes.en:
+1. «Familie, mama wordt in maart tachtig»: the message opens with no greeting, with the group and the news. In a family chat a person is named as the family names them, «mama», and the reader knows at once who is meant.
+2. «Zaterdag 13 maart»: the day comes first, then the date. Dutch days and months take no capital; here the capital is only because the word opens the message. The group fixes the date before it discusses anything.
+3. «Ff kijken wat er vrij is»: «ff» is the written short form of «even», "a moment"; it is normal in messages, where speech would say «even kijken». The «buurthuis» is the community centre, a local hall for meetings and parties.
+4. «Een taart is geen gedoe, toch?»: «toch» asks the group to agree, and the answer expected is yes. Ruud is not asking for an opinion but for confirmation before deciding.
+5. «gedoe» means fuss, complication: the word for things that take effort and serve no purpose.
+6. «Idd, geen toespraak»: «idd» is the written short form of «inderdaad», "indeed". Ruud agrees, and adds a joke about the way Ruud talks.
+7. «Haha, Ruud»: the laugh is written like this in messages; it is the reply of someone who laughs without adding anything.
+8. «Esmee, nee.»: Joke's no is firm but not rude: the «nee» is followed by the reason, and the reason is Mum.
+9. «Ik ben tot 10 maart in Portugal»: Wim is away and not following the discussion, so he asks what has been decided; the question comes with no greeting.
+10. «Zeg, drie uur is te vroeg»: «zeg» opens a light rebuke, as in speech: Joke corrects Ruud without giving offence.
+11. «Ja, een glaasje»: here «ja» confirms, and at once Joke limits: «niet te veel» is the part that counts.
+12. «ik zing eigenlijk alleen onder de douche»: Wim jokes about his singing; «onder de douche» says he sings only when nobody can hear him.
+13. «Mama wil geen toespraak, ze wil koffie»: Joke's sentence is said quickly, as a list of wishes; Mum appears as someone with clear tastes.
+14. «mama houdt niet van gedoe»: Joke's sentence sets the tone: the one being celebrated does not like fuss, and the group takes that into account in every decision, up to the end.
+15. «Ik lees alles hoor»: the ending turns the chat round: Mum was in the group, and has read everything. «hoor» gives the line a touch of good-natured defiance.
+16. «Esmee heeft me per ongeluk toegevoegd»: the reason for the twist: Esmee added Riek by mistake, and the sentence explains Riek's presence without more words.
+17. «Ik kom gewoon op de fiets»: the last sentence is the joke: after reading everything, Riek does not discuss the plan but announces the arrival. «gewoon» means "just" here.
+18. The ending gives the group a new reader, and the decisions taken until then stay valid: the reader is the one being celebrated.
+
 ex1:
 - Ik regel de zaal, maar ik weet nog niet of hij vrij is, dus ff geduld.
   it: Mi occupo della sala, ma non so ancora se è libera, quindi un attimo di pazienza.
+  en: I'll sort out the hall, but I don't know yet whether it's free, so just a moment's patience.
 - Een taart is geen gedoe, toch? Dan hoef ik niet te koken.
   it: Una torta non è un trambusto, no? Così non devo cucinare.
+  en: A cake's no fuss, is it? Then I don't have to cook.
 - Idd, we zijn het eens, maar niemand heeft de taart al besteld.
   it: Infatti, siamo d'accordo, ma nessuno ha ancora ordinato la torta.
+  en: Indeed, we agree, but nobody has ordered the cake yet.
 - Zeg, het is al laat, en de koffie heb ik nog niet gezet.
   it: Senti, è già tardi, e il caffè non l'ho ancora fatto.
+  en: Look, it's already late, and I haven't made the coffee yet.
 - Haha, dat heb je goed gezien, maar ik zeg het liever niet hardop.
   it: Haha, l'hai notato bene, ma preferisco non dirlo ad alta voce.
+  en: Haha, you've spotted that, but I'd rather not say it out loud (to a friend).
 
 ex2:
 - [Zeg], wat doe je nu eigenlijk?
   it: Senti, che cosa fai adesso, in realtà?
+  en: Look, what are you doing now, actually?
 - De zaal is [nog niet] vrij.
   it: La sala non è ancora libera.
+  en: The hall is not free yet.
 - De drankjes neem ik voor mijn [rekening].
   it: Le bevande le offro io.
+  en: I'll get the drinks; they're on me.
 - Je komt [toch] zaterdag?
   it: Vieni sabato, no?
+  en: You're coming Saturday, aren't you?
 - [Ff] wachten, dan ben ik er.
   it: Un attimo di attesa, poi ci sono.
+  en: Just wait a sec, then I'll be there.
 
 tasks:
 - Hoi Wim, hier is het overzicht, zodat je het niet hoeft na te lezen. Mama wordt in maart tachtig, op zaterdag 13 maart. We vieren het in de zaal van het buurthuis, als Ruud die vanavond krijgt, en niet om drie uur maar om zes uur. Esmee zorgt voor de taart, met citroen, en zet de muziek klaar, dus jij hoeft niet te zingen. Joke maakt de koffie. Er komt geen toespraak. Mama weet het zelf ook, want ze leest mee. Laat het me weten als je iets wilt veranderen.
   task.it: Scrivi in olandese il riassunto per lo zio Wim, che è via e non ha letto la chat: che cosa è stato deciso, chi fa che cosa, quando e dove, e che cosa resta aperto; circa cento parole, con «je».
+  task.en: Write in Dutch the summary for Uncle Wim, who is away and has not read the chat: what has been decided, who does what, when and where, and what is still open; about a hundred words, with "je".
   rubric.it: Il riassunto dà la data, l'ora e il luogo come sono stati decisi (zaterdag 13 maart, zes uur, buurthuis se Ruud lo ottiene); distribuisce i compiti senza invenzioni (taart e musica di Esmee, koffie di Joke); dice che non ci sarà nessun discorso; segnala che la zaal non è ancora confermata; il tono è amichevole, con «je»; il lessico è olandese standard, senza parole italiane; il testo sta fra novanta e centotrenta parole.
+  rubric.en: The summary gives the date, the time and the place as they were decided (zaterdag 13 maart, zes uur, buurthuis if Ruud gets it); it gives the jobs without invention (Esmee's cake and music, Joke's coffee); it says there is no speech; it says the hall is not yet confirmed; the tone is friendly, with "je"; after an opening phrase the verb is second ("Op zaterdag 13 maart vieren we het" is right; "Op zaterdag 13 maart we vieren het" is wrong); the vocabulary is standard Dutch, with no English words; the text is between 90 and 130 words.
