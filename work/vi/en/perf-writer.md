@@ -120,3 +120,11 @@ course, not two, as a Perfectionnement follows its Foundation book.
   reminders of what is known; from there notes get denser and finer (register, style, idiom,
   word choice, Sino-Vietnamese against native words) up to C1. The English of translations and
   notes follows the Vietnamese in register.
+
+## Rules added after week 1 (lessons 2–7)
+
+- Keep notes.en one to one with notes.es: when the Spanish note 11 treats a line, the English note 11 treats that line, and a point the Spanish skips goes inside a neighbouring note, never in a note of its own that shifts the numbers.
+- A claim about a Vietnamese word must come from the text: no accent for chuẩn, no "heard across the country" for cải lương, no "English has no set phrase" or "a word English shares" (cao su is "rubber", nothing more). A note that says "Foundation, lesson N" is checked with a word-boundary search of the dialogue lines (chú and bác first appear in the lesson 21 revision, not in a dialogue; ạ in lesson 16, thưa in lesson 50, hãy in lesson 29).
+- Add nothing the Vietnamese lacks and give each construction its fixed English: no "so" before a plain clause, no "sorry" for thưa, no "But" for riêng, no "once" for chưa bao giờ; gắp is one verb in every line of a lesson; "no sooner … than" keeps the subject the Vietnamese has (no "the door had opened" for a subject-less vừa mở cửa).
+- A foreign title that the lesson teaches stays quoted only in the line that quotes it; elsewhere give the English (giờ cao su is "the rubber hour" in text, notes and exercises, with the title "Elastic time").
+- An ex2 line must not give the answer in Vietnamese or in a word that names it ("Hàng Bạc" for a blank Hàng, "bác" for a blank bác): describe the relation instead ("the silver street", "the word for a man older than one's parents"), and give the exercise the same English as the dialogue (thought, wrongly = tưởng; convoy = đoàn xe).
