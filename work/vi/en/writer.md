@@ -380,3 +380,11 @@ Notes
 - A line that the es side reads from a speaker keeps that speaker: when es says "aún no me sale", a reply by the learner is "I haven't got it yet", not "you". The Vietnamese has no subject, so check es and the voices line for who speaks.
 - A revision table's English column translates the row ("200 (trăm is "hundred")", "50,000 dong"), and a rule such as "nhiều goes before the noun" must fit every example (việc nhiều has it after). Examples quoted in a table or note come from the dialogues of the lessons cited, not from an exercise (ngon lắm, not đẹp lắm; no lạnh in a lesson-25 note).
 - A note names only forms of its own lesson, never a choice of the course ("here we keep cái"); a borrowed word is spelled as English does (pâté, never paté), and a culture claim that the Spanish side gives as a joke or a habit (a seller's "half" is not exactly five, a dish is "the breakfast of the city") is left out unless sure.
+
+## Rules added after week 5 (lessons 29–35)
+
+- One English word per Vietnamese word, also across near-synonyms: khỏi is "recover" and đỡ "feel better"; vậy is "so" and thế thì "then"; sau đó is "after that" and rồi "then"; ừ is "yeah" and vâng "yes". Never "better" for both.
+- Add nothing the Vietnamese lacks: no "Excuse me" for a bare Cụ ơi, "really", "single", "always" for hôm nào cũng (every day), "your" for thuốc, "then" for a plain à? question. A note never states what the lines do not show (the doctor "lets him go").
+- A twist note says what the dialogue says, in both branches ("if he does meet someone, it takes an hour"); a note never claims "English has no equivalent" (for ạ), and cuts a contrast it cannot check (lúc đó / hồi đó).
+- A revision table quotes only forms of the dialogues of the lessons it cites (or of its own dialogue): ra and sang are not in any dialogue before 36, so they stay out; "(a chục)" is Vietnamese as English, write "(ten)".
+- A culture line takes the fact, not the Spanish wording ("en cada barrio", "puentes largos"): say "all over the city", "long holidays".

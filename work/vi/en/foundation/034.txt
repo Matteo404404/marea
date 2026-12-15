@@ -6,29 +6,40 @@ bases: es en
 numeral: Bài thứ ba mươi tư
 title: Chỗ cụ ngồi
 title.es: El sitio del anciano
+title.en: The old man's seat
 voices: f m f m f m f m f m
 
 dialogue:
 - Tôi đi qua đây mỗi ngày nhưng chưa biết. Cụ ơi, mái đình này làm năm nào ạ?
   es: Paso por aquí cada día y nunca lo había sabido. Abuelo, ¿en qué año se hizo este tejado del đình? (anciano ơi, tejado đình este hacer año cuál ạ)
+  en: I walk past here every day, but I don't know yet. Sir, in what year was this đình roof made?
 - Năm một nghìn chín trăm chín mươi. Đình xong thì cả làng ăn mừng.
   es: El año mil novecientos noventa. Cuando se terminó, todo el pueblo lo celebró.
+  en: One thousand nine hundred and ninety. When the đình was finished, the whole village celebrated.
 - Lâu thế rồi ạ? Cụ nhớ giỏi thật!
   es: ¿Tanto tiempo ya? ¡Qué buena memoria tiene usted! (lâu thế rồi ạ? anciano recordar bien de-verdad)
+  en: Has it been that long already? What a good memory you have!
 - Nhớ mà! Lúc đó tôi làm nhanh lắm. Ngày nào tôi cũng làm đến tối.
   es: ¡Claro que me acuerdo! Entonces trabajaba muy rápido. Todos los días trabajaba hasta la noche.
+  en: Of course I remember! At that time I worked very quickly. Every day I worked until night.
 - Hồi đó cụ làm gì ạ?
   es: ¿Qué hacía usted entonces? (tiempo ese anciano hacer qué ạ)
+  en: What did you do back then?
 - Tôi là thợ mộc, sống ở làng này. Cả đời tôi làm việc với gỗ, bây giờ vẫn làm.
   es: Yo era carpintero, y vivía en este pueblo. Toda mi vida he trabajado con la madera, y ahora sigo haciéndolo. (yo ser carpintero, vivir en pueblo este)
+  en: I was a carpenter who lived in this village. All my life I've worked with wood, and I carry on now.
 - Cụ làm cái mái này à? Khó lắm nhỉ?
   es: ¿Usted hizo este tejado? ¿Era difícil, verdad?
+  en: Did you make this roof? It was very hard, wasn't it?
 - Ừ. Tôi làm. Làm bằng tay, từng cái một.
   es: Sí. Yo lo hice. Todo a mano, pieza por pieza. (sí. yo hacer)
+  en: Yeah. I made it. Made by hand, one piece at a time.
 - Mái còn đẹp quá! Chỗ nào cũng công phu.
   es: ¡El tejado sigue precioso! Cada rincón está muy trabajado.
+  en: The roof is still so beautiful! Every spot is finely worked.
 - Còn đẹp… nhưng dột đúng chỗ tôi ngồi!
   es: Sigue bonito… ¡pero gotea justo en el sitio donde me siento! (aún bonito… pero gotear justo sitio yo sentarse)
+  en: Still beautiful… but it leaks right where I sit!
 
 notes.es:
 1. Cụ: tratamiento para una persona muy mayor (más deferente que ông / bà). Cụ ơi! = ¡anciano! / ¡abuelo! (respeto). Como ông, cô: la edad elige la palabra; cụ marca edad muy avanzada. Quien pregunta, mucho más joven, cierra sus preguntas con ạ (lección 16).
@@ -39,32 +50,56 @@ notes.es:
 6. Còn: todavía / seguir siendo (aquí delante del adjetivo). Mái còn đẹp = el tejado sigue bonito. Ya viste còn = quedar / y (lecciones 4, 17); el sitio cambia el matiz.
 7. Chỗ: sitio / lugar. Dột: gotear (el tejado). Dột một chỗ = gotea en un sitio. El giro: el tejado sigue bonito… y gotea justo encima del sitio donde se sienta el carpintero. Fíjate: un anciano no responde vâng a alguien más joven; dice ừ (lección 26).
 
+notes.en:
+1. Cụ is the word for a very old person, more respectful than ông or bà. Cụ ơi! is "Sir!", a call to an old man. A much younger speaker closes a question with ạ, the word of respect to someone older.
+2. Đình is the communal house of a village, where it meets for festivals and where its altar to the guardian spirits stands. English has no word for it, so the Vietnamese stays. Mái is "roof": mái đình này is "this roof of the đình". Cái is the measure word for things, as in cái mái.
+3. Năm is "year", and it is also the word for "five": the place decides. Năm nào? is "which year?" A year is read as a number: năm một nghìn chín trăm chín mươi is "the year one thousand nine hundred and ninety".
+4. Hồi đó is "back then", "in those days", and it first appears in this lesson: Hồi đó cụ làm gì ạ? is "What did you do back then?"
+5. Thợ mộc is "carpenter": thợ is "a skilled worker" and mộc is "wood". Tôi là thợ mộc is "I was a carpenter": là (lesson 4) says what someone is, and hồi đó gives the time. Sống ở làng này is "lived in this village", with sống meaning "live".
+6. Còn is "still" before an adjective, as in Mái còn đẹp, "the roof is still beautiful". The same word also means "left" or "and you?" (Còn cô?, lesson 4): the place in the sentence decides.
+7. Chỗ is "spot" or "place": chỗ nào cũng công phu is "every spot is finely worked", and dột một chỗ is "it leaks in one spot". Dột is "leak", said of a roof. An older speaker answers ừ, "yeah", not vâng (lesson 26). The twist: the roof is still beautiful, and it leaks right over the place where the carpenter sits.
 ex1:
 - Cụ ơi, đình này làm năm nào?
   es: Abuelo, ¿en qué año se hizo este đình?
+  en: Sir, in what year was this đình made?
 - Hồi đó tôi là thợ mộc.
   es: Entonces yo era carpintero.
+  en: Back then I was a carpenter.
 - Cái mái này còn đẹp lắm.
   es: Este tejado sigue muy bonito.
+  en: This roof is still very beautiful.
 - Nhà tôi dột một chỗ.
   es: Mi casa gotea en un sitio.
+  en: My house leaks in one spot.
 - Năm một nghìn chín trăm bảy mươi lăm.
   es: El año mil novecientos setenta y cinco.
+  en: One thousand nine hundred and seventy-five.
 
 ex2:
 - [Cụ] ơi, cụ có [khỏe] không?
   es: Abuelo, ¿se encuentra bien?
+  en: Sir, are you well?
 - Làng này có hai [nghìn] người.
   es: Este pueblo tiene dos mil personas.
+  en: This village has two thousand people.
 - [Hồi đó] bố tôi là [thợ mộc].
   es: Entonces mi padre era carpintero.
+  en: Back then my father was a carpenter.
 - Cái nón lá này [còn] đẹp!
   es: ¡Este sombrero sigue bonito!
+  en: This nón lá is still beautiful!
 - Nhưng [dột] một [chỗ]. Đúng chỗ tôi ngồi!
   es: Pero gotea en un sitio. ¡Justo en el sitio donde me siento!
+  en: But it leaks in one spot. Right on the spot where I sit!
 
 culture.es:
 El đình es la casa comunal del pueblo: fiestas, reuniones, el altar de los genios tutelares. El tejado de madera lo levantaban carpinteros del propio pueblo; a veces el mismo hombre que lo hizo sigue sentado debajo décadas después. Si gotea en un sitio, todo el mundo sabe de quién es ese sitio.
 
+culture.en:
+The đình is the communal house of a village, for festivals, meetings and the altar of its guardian spirits. Its wooden roof was raised by carpenters from the village itself, and sometimes the man who built it still sits underneath decades later. If it leaks in one spot, everyone knows whose spot it is.
+
 aside.es:
 Un tercio del curso. Ya pediste bun cha, hablaste con el médico y llegaste al pueblo. Lo que viene se apoya en esto: no hace falta volver atrás del todo.
+
+aside.en:
+A third of the course is done. You have ordered bún chả, talked to a doctor and reached the village. What comes next builds on this, so you do not need to go all the way back.

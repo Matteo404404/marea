@@ -6,31 +6,43 @@ bases: es en
 numeral: Bài thứ ba mươi mốt
 title: Cũng là thuốc
 title.es: También es medicina
+title.en: Medicine too
 voices: f m f m f m f m f m m
 
 dialogue:
 - Cho tôi thuốc đau bụng, đau từ tối qua, đau lắm. Tôi chỉ muốn khỏi nhanh thôi. Tôi phải đi làm sáng mai.
   es: Deme medicina para el dolor de barriga, desde anoche, y me duele mucho. Solo quiero curarme pronto. Mañana tengo que ir a trabajar. (dar yo medicina doler barriga, doler desde noche ayer, doler mucho)
+  en: Give me medicine for a stomach ache. It has hurt since last night, and it hurts a lot. I only want to recover quickly. I have to go to work tomorrow morning.
 - Dạ, mỗi ngày uống hai viên, sau khi ăn, nhớ uống đều. Uống xong thì nghỉ một lát nhé.
   es: Sí. Tome dos pastillas al día, después de comer, y tómelas con regularidad. Después, descanse un rato. (sí, cada día beber dos pastilla, después de comer, acordarse beber regular)
+  en: Yes. Take two pills every day, after eating, and remember to take them regularly. When you've finished, rest for a while, OK?
 - Tôi quen uống cà phê mỗi sáng, khó bỏ lắm. Tôi uống cà phê được không ạ?
   es: Tomo café todas las mañanas, me cuesta dejarlo. ¿Puedo tomar café?
+  en: I'm used to drinking coffee every morning, and it's very hard to give up. Can I drink coffee?
 - Không nên.
   es: Mejor no. (no deber)
+  en: Better not.
 - Vậy sao không nên ạ?
   es: ¿Y entonces por qué no? (así por-qué no deber ạ)
+  en: So why shouldn't I (so why not should)?
 - Để mau khỏi. Nghe lời thì sẽ đỡ nhanh thôi.
   es: Para mejorar pronto. Haga caso, que pronto se encontrará mejor. (para rápido sanar)
+  en: To recover soon. Do as you're told, and you'll feel better quickly.
 - Không cà phê à?
   es: ¿Sin café, entonces?
+  en: No coffee?
 - Trà cũng không nên. Chỉ có nước lọc thôi.
   es: Tampoco el té. Solo agua, nada más.
+  en: Better not drink tea either. Only plain water.
 - Thế thì tôi ngủ cả ngày, từ sáng đến tối. Chán thật, tôi không tin được.
   es: Entonces me duermo el día entero, de la mañana a la noche. ¡Qué aburrido, no me lo puedo creer! (entonces yo dormir entero día, desde mañana hasta noche)
+  en: Then I'll sleep all day, from morning till night. What a bore, I can't believe it!
 - Ngủ cả ngày à?
   es: ¿Dormir el día entero?
+  en: Sleep all day?
 - Cũng là thuốc!
   es: ¡También es medicina!
+  en: It's medicine too!
 
 notes.es:
 1. Thuốc: medicina / medicamento. Cho tôi thuốc đau bụng = deme medicina para el dolor de barriga (cho, lección 25; đau bụng, lección 30).
@@ -41,29 +53,50 @@ notes.es:
 6. Verb + được không?: ¿puedo…? / ¿se puede…? (permiso). Tôi uống cà phê được không? = ¿puedo tomar café? Được không ya pedía un favor (lección 27); aquí pregunta si está permitido.
 7. Thế thì: entonces / en ese caso (thế ~ así; thì, lecciones 18, 27). Cả ngày: el día entero (cả = todo / entero). El giro: sin café duerme todo el día… y el farmacéutico: eso también es thuốc.
 
+notes.en:
+1. Thuốc is "medicine". Cho tôi is "give me", as in lesson 25; thuốc đau bụng is "medicine for a stomach ache" (đau bụng, lesson 30).
+2. Dạ is a polite "yes" said at a counter, even when no question has been asked (lesson 16). Mỗi is "every": mỗi ngày is "every day". Viên is the measure word for pills and other small round things: hai viên is "two pills". Nhớ uống đều is "remember to take them regularly", with đều meaning "regular".
+3. Sau khi and trước khi are "after" and "before", followed by a verb or phrase: sau khi ăn is "after eating", trước khi ăn is "before eating". Khi is "when".
+4. Nên is "should", and không nên is "better not" (literally "not should"). Nên also means "so", as in lesson 23 (Nên… hôm nay ăn phở ở quán!).
+5. Để before a verb is "so that" or "to": Để mau khỏi is "to recover soon". Mau is "soon" and nhanh is "quickly", as in Tôi chỉ muốn khỏi nhanh thôi, "I only want to recover quickly".
+6. Verb + được không? asks permission: Tôi uống cà phê được không? is "Can I drink coffee?" In lesson 27 the same frame asks a favour: Chị bớt được không ạ? is "Can you knock some off?"
+7. Thế thì is "then", or "in that case" (lesson 26: Thế thì tuần sau phải học nhiều hơn nhé). Cả ngày is "all day": cả is "all" or "the whole". The twist: he is told no coffee and no tea, so he will sleep all day, and the pharmacist says that is medicine too.
 ex1:
 - Anh uống thuốc này sau khi ăn.
   es: Toma esta medicina después de comer.
+  en: Take this medicine after eating.
 - Mỗi ngày uống một viên, trước khi ăn.
   es: Cada día tome una pastilla, antes de comer.
+  en: Take one pill every day, before eating.
 - Chị uống trà được không?
   es: ¿Puedes tomar té?
+  en: Are you allowed to drink tea?
 - Không nên uống cà phê. Để mau khỏi.
   es: No conviene tomar café. Para mejorar pronto.
+  en: Better not drink coffee. To recover soon.
 - Thế thì chị ngủ cả ngày được không?
   es: ¿Entonces puedes dormir el día entero?
+  en: Then can you sleep all day?
 
 ex2:
 - Cho tôi [thuốc] đau bụng.
   es: Deme medicina para el dolor de barriga.
+  en: Give me medicine for a stomach ache.
 - [Mỗi] ngày uống hai [viên], [sau khi] ăn.
   es: Cada día tome dos pastillas, después de comer.
+  en: Every day take two pills, after eating.
 - Tôi ngủ ở đây [được không]?
   es: ¿Puedo dormir aquí?
+  en: Can I sleep here?
 - Chị [không nên] uống nhiều cà phê.
   es: No deberías tomar mucho café.
+  en: You'd better not drink much coffee.
 - [Thế thì] tôi ngủ [cả] ngày.
   es: Entonces me duermo el día entero.
+  en: Then I'll sleep all day.
 
 culture.es:
 En Vietnam las farmacias venden muchos medicamentos sin receta: dices lo que te pasa (đau bụng, un poco de fiebre…) y te indican la dosis en voz alta: mỗi ngày hai viên, sau khi ăn. Pregunta si puedes tomar café o alcohol; không nên suele ser la respuesta clara. Y dormir… a veces también cuenta.
+
+culture.en:
+Pharmacies in Vietnam sell many medicines without a prescription. You say what is wrong (a stomach ache, a slight fever…) and the pharmacist tells you the dose clearly: two pills every day, after eating. Ask whether you may drink coffee or alcohol, and the clear answer is often "better not". And sleep, sometimes, counts as medicine too.

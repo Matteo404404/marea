@@ -6,31 +6,43 @@ bases: es en
 numeral: Bài thứ ba mươi
 title: Không phải bệnh
 title.es: No es una enfermedad
+title.en: Not an illness
 voices: m f f m f m f m f m f
 
 dialogue:
 - Bác sĩ ơi! Cho tôi khám một chút được không ạ?
   es: ¡Doctora! ¿Puede examinarme un momento, por favor? (médico ơi)
+  en: Doctor! Could you examine me for a moment, please?
 - Vào đây, anh ngồi đi. Đừng lo, không sao đâu.
   es: Pase, siéntese. No se preocupe, no pasa nada.
+  en: Come in and sit down. Don't worry, it's no problem.
 - Anh bị làm sao? Anh kể rõ cho tôi nghe nhé.
   es: ¿Qué le pasa? Cuénteme bien qué siente. (hermano mayor sufrir hacer cómo)
+  en: What's wrong with you (you suffer how)? Tell me clearly, OK?
 - Tôi bị đau bụng, đau lắm, người hơi lạnh. Đêm qua tôi ngủ không được. Chuyện này lạ lắm.
   es: Me duele mucho la barriga y tengo un poco de frío. Anoche no pude dormir. Esto es muy raro. (yo sufrir doler barriga, doler mucho, cuerpo algo frío)
+  en: I've got a stomach ache, it really hurts, and I feel a bit cold. I couldn't sleep last night. This is very strange.
 - Từ bao giờ anh bị đau?
   es: ¿Desde cuándo le duele? (desde cuándo hermano mayor sufrir doler)
+  en: Since when have you had the pain?
 - Từ tối qua, lúc tôi đi ăn. Lúc đó tôi đói lắm, ăn rất nhanh.
   es: Desde anoche, cuando salí a comer. Tenía muchísima hambre y comí muy deprisa.
+  en: Since last night, when I went out to eat. I was very hungry then, and I ate very quickly.
 - Hôm qua anh ăn gì?
   es: ¿Qué comió ayer?
+  en: What did you eat yesterday?
 - Bún chả. Ba bát, ở quán gần nhà. Quán đó đông lắm, phải đợi một lúc.
   es: Bun cha. Tres cuencos, en un puesto cerca de casa. Estaba lleno, así que hubo que esperar un rato. (bun cha. tres cuenco, en puesto cerca casa)
+  en: Bún chả. Three bowls, at a place near home. It was very crowded, and I had to wait a while.
 - Ba bát? Một mình anh ăn hết à?
   es: ¿Tres cuencos? ¿Se los comió usted solo? (tres cuenco? uno solo hermano mayor comer acabar ¿eh?)
+  en: Three bowls? You ate them all by yourself?
 - Dạ, một mình tôi ăn hết, bác sĩ ạ. Ngon quá nên không để thừa.
   es: Sí, me los comí yo solo, doctora. Estaban tan buenos que no dejé nada.
+  en: Yes, I ate them all by myself, Doctor. They were so good that I didn't leave any.
 - Không phải bệnh!
   es: ¡No es una enfermedad!
+  en: It's not an illness!
 
 notes.es:
 1. Bác sĩ: médico / doctora. Ơi llama la atención de alguien (señorita, doctor…): Bác sĩ ơi! = ¡doctor! / ¡oiga, doctor! Como ông, cô: la edad y el oficio eligen la palabra; ơi va detrás.
@@ -40,29 +52,50 @@ notes.es:
 5. Bát: cuenco / bol (palabra de medida, norte). Ba bát bún chả = tres cuencos de bun cha. Como cốc para bebidas (lección 19) y chục para fruta (lección 22): número + bát + comida. En el sur se oye tô; aquí, bát. Một mình: solo, sin nadie más.
 6. Bệnh: enfermedad. Không phải bệnh = no es (una) enfermedad. El giro: tres cuencos de bun cha… eso no es bệnh; es hambre bien servida. El médico le deja ir.
 
+notes.en:
+1. Bác sĩ is "doctor". Ơi calls someone, as in Anh ơi! (lesson 8): the title or name comes first and ơi after it. Bác sĩ ơi! is "Doctor!".
+2. Bị is not "be" or "have": it marks something unpleasant that happens to you, as in bị đau, "to have a pain". Bị làm sao? is "What's wrong?", literally "suffer how?"
+3. Đau is "to hurt", and the part of the body comes after it: đau bụng is "stomach ache", with bụng, "stomach" (lesson 18). Người hơi lạnh is "I feel a bit cold": lạnh is "cold", as in Trời lạnh (lesson 18).
+4. Từ bao giờ? is "since when?" Từ is "from" or "since", as in làm từ sáng sớm (lesson 25). Tối qua is "last night": tối is "evening" or "night", as in tối nay (lesson 13, "tonight"), and qua is "past", as in hôm qua (lesson 26), "yesterday".
+5. Bát is the northern word for a bowl of food, as in Ba bát bún chả, "three bowls of bún chả": number, then bát, then the food. The south says tô. It works like cốc for drinks and chục for fruit. Một mình is "alone": một mình tôi ăn hết is "I ate it all by myself".
+6. Bệnh is "illness", and Không phải bệnh is "It's not an illness". The twist: three bowls of bún chả are not an illness, as the doctor says.
+
 ex1:
 - Ông ấy bị đau bụng, phải không?
   es: A él le duele la barriga, ¿verdad?
+  en: He has a stomach ache, doesn't he?
 - Tôi bị đau bụng từ tối qua.
   es: Me duele la barriga desde anoche.
+  en: I've had a stomach ache since last night.
 - Hôm qua anh ấy ăn bốn bát phở.
   es: Ayer él se comió cuatro cuencos de pho.
+  en: Yesterday he ate four bowls of phở.
 - Bác sĩ ơi, anh ấy bị đau!
   es: ¡Doctor, él tiene dolor!
+  en: Doctor, he's in pain!
 - Ba bát bún chả không phải bệnh.
   es: Tres cuencos de bun cha no son una enfermedad.
+  en: Three bowls of bún chả are not an illness.
 
 ex2:
 - Xin lỗi [bác sĩ], tôi bị đau.
   es: Perdone, doctora, me duele.
+  en: Excuse me, Doctor, I'm in pain.
 - Chị [bị] đau [ở] đâu?
   es: ¿Dónde te duele?
+  en: Where do you have the pain?
 - Tôi bị [đau] [bụng].
   es: Me duele la barriga.
+  en: I have a stomach ache.
 - [Từ] bao giờ? Từ [tối qua].
   es: ¿Desde cuándo? Desde anoche.
+  en: Since when? Since last night.
 - Hôm qua tôi ăn hai [bát] phở.
   es: Ayer me comí dos cuencos de pho.
+  en: Yesterday I ate two bowls of phở.
 
 culture.es:
 En Hanói hay muchas clínicas privadas pequeñas y farmacias en cada barrio: entras, llamas al médico («bác sĩ ơi») o hablas con el mostrador y a menudo sales con medicamento el mismo día. Para un dolor de barriga leve mucha gente empieza en casa con té de jengibre y arroz suave; el médico llega si no pasa. Tres cuencos de bun cha, eso sí, no suelen ser una enfermedad.
+
+culture.en:
+In Hanoi there are many small private clinics, and pharmacies all over the city. You walk in, call "Doctor!" (bác sĩ ơi) or speak to the counter, and often leave with medicine the same day. For a mild stomach ache many people start at home with ginger tea and something plain to eat; they see a doctor if it does not pass. Three bowls of bún chả, though, are not usually an illness.
