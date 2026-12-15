@@ -4,3 +4,6 @@
 - vi Perfectionnement 1, notes.es 8 and 11: "lo verás otra vez en la lección 3", "lo verás en la lección 22": forward references the briefs forbid (the words are there). notes.es 10 says prize draws are frequent at big weddings (unchecked). Spanish side; open.
 - vi Mastery 2, task 1: task.es asks for 120–150 words; the model has 154. Spanish side; open.
 - vi Foundation 7 (revision), notes.es table 2: «Việt → viet↓» and «xóm → som↑» disagree with the key and the tool (viơt↓, sòm↑). Spanish side; open. The English table takes its figures from `--say`.
+- vi Foundation 8 notes.es «cũng (lección 6)» and 12 notes.es «Vâng (lección 5)»: wrong lesson numbers (cũng is first in lesson 4, vâng in lesson 1). Found by the week 2 review, 2026-12-15; fix in the working copies before the Foundation merge.
+- vi Foundation 16 and 17 culture.es: unverified claims (people correct it with a smile; many shops close at midday), kept in the English side too. Check before the merge.
+- vi Foundation 22 line 10 es «mi media decena» where the Vietnamese says «của chị» (yours, the older woman's). Spanish side; fix before the merge. Foundation 25: voices line had line 15 as f (the customer, a man, says «Ớt… ít thôi»): FIXED in the working copy (f m … m m m), 2026-12-15.

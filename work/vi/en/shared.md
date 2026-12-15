@@ -30,8 +30,8 @@ Spanish side says as much as before.
 
 ## Checked and kept (story or fact, true for every reader)
 
-- Spanish characters and subjects: Foundation 4, 7 and 25 (Tôi là người Tây Ban Nha: a Spanish
-  woman), 20 (a Spanish actor), 50 (an exercise: learning Spanish for three years), 97
+- Spanish characters and subjects: Foundation 4, 7 and 25 (Tôi là người Tây Ban Nha: a Spanish woman in 4 and 7, a
+  Spanish man in 25), 20 (a Spanish actor), 50 (an exercise: learning Spanish for three years), 97
   (Vietnamese in Paris, Berlin, Madrid); Perfectionnement 3 (a teacher of Spanish), 8 and 68
   (Pablo), 55 (the diaspora); Mastery 8 (a Spanish friend), 34–35 (the translator of a Spanish
   poem, orilla), 39 (Carlos Rivera, Cerámica del Sur), 54 and 56 (the family in Valencia, mixed
