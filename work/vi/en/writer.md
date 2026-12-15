@@ -349,3 +349,11 @@ Notes
 - Never strip the other language a lesson is about: where a Vietnamese line quotes Spanish or a
   Spanish character speaks (Foundation 4, 20, 25; see shared.md), keep the Spanish the line
   quotes, explain it for the English reader, and write it without ¿ or ¡.
+
+## Rules added after week 1 (lessons 3–7)
+
+- Never quote a Vietnamese form in a note that the lesson's dialogue does not have (ông ấy in lesson 5 is first in a dialogue in lesson 15); name only the form of the lesson, such as cô ấy.
+- Spanish-only sound contrasts stay out: "never a b" for v, "the h is not silent". Say what the sound is (the v of very) and compare with English only where English speakers really err.
+- Do not carry "the adjective never changes for gender or number" into English: English adjectives do not change either. The point for English readers is that là is not put before an adjective (Tôi là mệt is wrong).
+- Do not repeat a Spanish claim the dialogue does not support (the lake being Hoan Kiem, the motorbike sleeping "every night"); say only what the lines say.
+- The same Vietnamese greeting keeps the same English across lessons (Chào cô! = Good morning, miss! in lessons 1–7), and an address word that closes a question (…, ông?) is translated ("sir") with its literal in the bracket.

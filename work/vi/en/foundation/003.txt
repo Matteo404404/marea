@@ -5,33 +5,51 @@ bases: es en
 == 3 A1
 numeral: Bài thứ ba
 numeral.pron.es: bai→ thư↑ ba→
+numeral.pron.en: baï→ tʰư↑ ba→
 title: Chỉ muốn ngồi
 title.es: Solo quiero sentarme
+title.en: I only want to sit down
 voices: f m f m f m
 
 dialogue:
 - Chào ông!
   es: ¡Buenos días, señor! (saludar señor)
   pron.es: chau→ ong→!
+  en: Good morning, sir (greet sir)!
+  pron.en: chow→ ohng→!
 - Chào cô! Cô có mệt không?
   es: ¡Buenos días, señorita! ¿Está usted cansada? (saludar señorita; señorita ¿hay cansada no?)
   pron.es: chau→ co→! co→ cò↑ met↓ jong→?
+  en: Good morning, miss! Are you tired (miss have tired no)?
+  pron.en: chow→ koh→! koh→ kO↑ mayt↓ χohng→?
 - Tôi hơi mệt, cảm ơn ông.
   es: Estoy un poco cansada, gracias, señor. (yo un poco cansada, agradecer señor)
   pron.es: toi→ hơi→ met↓, cam✓ ơn→ ong→.
+  en: I'm a little tired, thank you, sir (I a little tired, thank sir).
+  pron.en: tohï→ hơï→ mayt↓, kam✓ ơn→ ohng→.
 - Không sao. Có trà, có nước cam. Cô có muốn uống nước không?
   es: No pasa nada. Hay té y zumo de naranja. ¿Quiere usted beber algo? (no pasa nada. hay té, hay agua naranja. señorita ¿hay querer beber agua no?)
   pron.es: jong→ sau→. cò↑ cha→, cò↑ nươc↑ cam→. co→ cò↑ muơn↑ uơng↑ nươc↑ jong→?
+  en: No problem. There's tea and orange juice. Would you like a drink (miss have want drink water no)?
+  pron.en: χohng→ sow→. kO↑ cha→, kO↑ nươk↑ kam→. koh→ kO↑ mooơn↑ ooơng↑ nươk↑ χohng→?
 - Không, cảm ơn ông. Tôi muốn ngồi.
   es: No, gracias, señor. Quiero sentarme. (no, agradecer señor. yo querer sentarse)
   pron.es: jong→, cam✓ ơn→ ong→. toi→ muơn↑ ngoi→.
+  en: No, thank you, sir. I'd like to sit down (I want sit).
+  pron.en: χohng→, kam✓ ơn→ ohng→. tohï→ mooơn↑ ngohï→.
 - Mời cô ngồi!
   es: ¡Siéntese, señorita! (invitar señorita sentarse)
   pron.es: mơi→ co→ ngoi→!
+  en: Please sit down, miss (invite miss sit)!
+  pron.en: mơï→ koh→ ngohï→!
 
 sounds.es:
 1. El tono nặng, flecha ↓, fila de abajo: bajo, muy corto, cortado en la garganta. Lo oyes en met↓. Contrástalo con sắc ↑ (có↑, muơn↑) con ngang → en la fila de arriba (hơi→) y con huyền → en la de abajo (ngoi→).
 2. có tiene la o abierta: cò↑ (boca más abierta que la ô de cô). ơ suena en hơi y mời: hơi→, mơi→. ng al principio de ngồi: la n de «tengo», sin g después: ngoi→.
+
+sounds.en:
+1. The nặng tone has the arrow ↓ on the lower row: low, very short, cut off in the throat. You hear it in mayt↓ (mệt, tired). Set it against sắc ↑ on the upper row (kO↑ in có, mooơn↑ in muốn), ngang → also on the upper row (hơï→ in hơi), and huyền → on the lower row (ngohï→ in ngồi).
+2. có has the open O, kO↑, with the mouth more open than in the oh of cô (koh→). ơ is in hơi and mời: hơï→, mơï→, the lips spread and loose, with no r. ng at the start of ngồi is said as at the start of a word: the tongue as for the g of go, then the n, with no g after it: ngohï→.
 
 notes.es:
 1. Cô có mệt không?: pregunta de sí o no. La estructura es có … không? (¿hay … no?). No se cambia el orden de las palabras: el adjetivo mệt queda en su sitio. Lo veremos otra vez en las próximas lecciones.
@@ -41,26 +59,44 @@ notes.es:
 5. Muốn: querer. Va seguido de un verbo, sin «que» ni conjugación: muốn uống, muốn ngồi. Como uống (lección 2) y tìm (lección 1), el verbo no cambia. En el título, chỉ muốn ngồi = solo quiero sentarme (chỉ = solo; vuelve en la lección 23).
 6. Không: no, y también el «no» final de có … không?. Aquí Không, cảm ơn ông es «No, gracias» (reciclas cảm ơn de la lección 2). Ngồi es sentarse; mời cô ngồi retoma el mời … vào de la lección 1, ahora con ngồi.
 
+notes.en:
+1. Cô có mệt không? is a yes-or-no question. Có … không? (have … no?) wraps the statement Cô mệt (you tired), and the words keep their order: English turns it round to "Are you tired?". The answer often repeats the adjective, Mệt., rather than "yes".
+2. Mệt: tired. Tôi mệt is "I'm tired": Vietnamese needs no word for "am", and the adjective never changes for whoever is tired (tôi mệt, cô mệt).
+3. Hơi: a little. It goes before the adjective, as "a little" does in English: hơi mệt is "a little tired".
+4. Không sao is "no problem", a short form of Không sao cả (lesson 1). It brushes off thanks or an apology.
+5. Muốn: want, or "would like" when polite. It goes before a verb with no "to": muốn uống, muốn ngồi. English adds the "to" ("I'd like to sit down", literally "I want sit"). As with uống (lesson 2) and tìm (lesson 1), the verb never changes.
+6. Không: "no", and also the "not" that closes a yes-or-no question. Không, cảm ơn ông is "No, thank you, sir". Ngồi is "to sit", and Mời cô ngồi uses the mời of Mời cô vào (lesson 1), now with ngồi: "Please sit down, miss".
+
 ex1:
 - Cô có mệt không?
   es: ¿Está usted cansada?
+  en: Are you tired?
 - Tôi hơi mệt.
   es: Estoy un poco cansada.
+  en: I'm a little tired.
 - Tôi muốn ngồi.
   es: Quiero sentarme.
+  en: I'd like to sit down.
 - Không, cảm ơn ông.
   es: No, gracias, señor.
+  en: No, thank you, sir.
 - Mời cô ngồi!
   es: ¡Siéntese, señorita!
+  en: Please sit down, miss!
 
 ex2:
 - Ông Nam [có] muốn uống trà [không]?
   es: ¿Quiere el señor Nam beber té?
+  en: Does Mr Nam want to drink tea?
 - Cô [hơi] mệt. Mời cô ngồi.
   es: Está un poco cansada. Siéntese, señorita.
+  en: You're a little tired. Please sit down, miss.
 - Tôi [muốn] [uống] trà.
   es: Quiero beber té.
+  en: I'd like to drink tea.
 - [Không], cảm ơn cô. Tôi mệt.
   es: No, gracias, señorita. Estoy cansado.
+  en: No, thank you, miss. I'm tired.
 - Mời ông [ngồi] uống trà.
   es: Siéntese a beber té, señor.
+  en: Please sit down and have some tea, sir.

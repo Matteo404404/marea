@@ -5,42 +5,66 @@ bases: es en
 == 6 A1
 numeral: Bài thứ sáu
 numeral.pron.es: bai→ thư↑ său↑
+numeral.pron.en: baï→ tʰư↑ săw↑
 title: Xe máy ngủ trong nhà
 title.es: La moto duerme en casa
+title.en: The motorbike sleeps in the house
 voices: m f m f m f m f m
 
 dialogue:
 - Chào cô!
   es: ¡Buenos días, señorita! (saludar señorita)
   pron.es: chau→ co→!
+  en: Good morning, miss (greet miss)!
+  pron.en: chow→ koh→!
 - Ông ở đâu?
   es: ¿Dónde vive usted? (señor vivir dónde)
   pron.es: ong→ ơ✓ dơu→?
+  en: Where do you live (you live where)?
+  pron.en: ohng→ ơ✓ dơw→?
 - Tôi ở gần đây.
   es: Vivo cerca de aquí. (yo vivir cerca aquí)
   pron.es: toi→ ơ✓ gơn→ dơi→.
+  en: I live near here.
+  pron.en: tohï→ ơ✓ gơn→ dơï→.
 - Gần đây có nhiều nhà không, ông?
   es: ¿Hay muchas casas cerca de aquí, señor? (cerca aquí haber muchas casas no, señor?)
   pron.es: gơn→ dơi→ cò↑ ñiơu→ ña→ jong→, ong→?
+  en: Are there many houses near here, sir (near here have many houses no, sir)?
+  pron.en: gơn→ dơï→ kO↑ ñeeơw→ ña→ χohng→, ohng→?
 - Có, nhiều nhà ở gần đây.
   es: Sí, hay muchas casas por aquí. (sí, muchas casas cerca aquí)
   pron.es: cò↑, ñiơu→ ña→ ơ✓ gơn→ dơi→.
+  en: Yes, there are many houses near here (have, many houses at near here).
+  pron.en: kO↑, ñeeơw→ ña→ ơ✓ gơn→ dơï→.
 - Gần hồ?
   es: ¿Cerca del lago? (cerca lago)
   pron.es: gơn→ ho→?
+  en: Near the lake (near lake)?
+  pron.en: gơn→ hoh→?
 - Gần hồ. Nhà tôi nhỏ.
   es: Cerca del lago. Mi casa es pequeña. (cerca lago. casa yo pequeña)
   pron.es: gơn→ ho→. ña→ toi→ ñò✓.
+  en: Near the lake. My house is small (house I small).
+  pron.en: gơn→ hoh→. ña→ tohï→ ñO✓.
 - Nhỏ mà đẹp?
   es: ¿Pequeña pero bonita? (pequeña pero bonita)
   pron.es: ñò✓ ma→ dèp↓?
+  en: Small but pretty?
+  pron.en: ñO✓ ma→ dehp↓?
 - Đẹp… và xe máy của hàng xóm cũng ngủ trong nhà tôi!
   es: Bonita… ¡y la moto del vecino también duerme en mi casa! (bonita… y moto de vecino también dormir en casa yo)
   pron.es: dèp↓… va→ sè→ măi↑ cuơ✓ hang→ sòm↑ cung✓ ngu✓ chòng→ ña→ toi→!
+  en: Pretty… and the neighbour's motorbike sleeps in my house too (motorbike of neighbour sleep in house I too)!
+  pron.en: dehp↓… va→ seh→ măï↑ kooơ✓ hang→ sOm↑ koong✓ ngoo✓ chOng→ ña→ tohï→!
 
 sounds.es:
 1. La e sin sombrero es abierta, è, con la boca más abierta que en «perro»: xe → sè→, đẹp → dèp↓. đẹp lleva además nặng: corto y bajo. La ê con sombrero es la e española, como en mệt (lección 3).
 2. hỏi otra vez, fila de abajo: ở✓, ñò✓, cuơ✓. x suena s: xe → sè→, xóm → sòm↑. máy se figura măi↑: en ay la a es muy breve.
+
+sounds.en:
+1. e is eh, the e of bed, never the ay of day: xe → seh→. đẹp → dehp↓ is the same e, low and short, with the p closed and not released.
+2. The hỏi tone is again on the lower row: ở✓, nhỏ (ñO✓) and của (kooơ✓). x is s: xe is seh→, xóm is sOm↑. In máy the a is the short ă, closing on ï: măï↑.
 
 notes.es:
 1. Ở: vivir / estar en. En la lección 5, ở Hà Nội era «en Hanói»; aquí Ông ở đâu? pregunta dónde vive alguien. Gần đây: cerca de aquí. Đây lo viste en Đây là (lección 2).
@@ -50,32 +74,56 @@ notes.es:
 5. Mà: pero / y sin embargo (contraste suave). Nhỏ mà đẹp = pequeña pero bonita. Es la primera vez que lo ves.
 6. Xe máy: moto. Hàng xóm: vecino. Cũng: también. Trong: en / dentro. Ngủ: dormir. El giro: la casa es pequeña y bonita… y la moto del vecino duerme dentro cada noche. En Hanói es lo más normal del mundo.
 
+notes.en:
+1. Ở means "to live" here, where it was "in" in lesson 5 (ở Hà Nội): Ông ở đâu? is "Where do you live?". Gần đây is "near here", and đây, "here", comes from lesson 2 (Đây là nước cam).
+2. Hồ is "lake". Gần hồ is "near the lake".
+3. Nhà tôi is "my house": the owner comes after the thing, as in bạn tôi (lesson 4). The form with của ("of") also exists: xe máy của hàng xóm is "the neighbour's motorbike", where của makes the owner clear.
+4. An adjective comes after its noun: nhà nhỏ is "a small house", where English puts it first. It can also stand alone, with no word for "is": Nhà tôi nhỏ is "My house is small", like Tôi mệt in lesson 3.
+5. Mà is "but", a soft contrast: Nhỏ mà đẹp is "small but pretty".
+6. Xe máy: motorbike. Hàng xóm: neighbour. Cũng: too. Trong: in, inside. Ngủ: sleep. The twist: the house is small and pretty, and the neighbour's motorbike sleeps inside it too. In Hanoi that is not unusual.
+
 ex1:
 - Ông ở đâu?
   es: ¿Dónde vive usted?
+  en: Where do you live?
 - Tôi ở gần đây.
   es: Vivo cerca de aquí.
+  en: I live near here.
 - Nhà tôi nhỏ.
   es: Mi casa es pequeña.
+  en: My house is small.
 - Nhỏ mà đẹp.
   es: Pequeña pero bonita.
+  en: Small but pretty.
 - Xe máy của hàng xóm.
   es: La moto del vecino.
+  en: The neighbour's motorbike.
 
 ex2:
 - Ông Nam ở [gần] hồ.
   es: El señor Nam vive cerca del lago.
+  en: Mr Nam lives near the lake.
 - Nhà [của] cô Hoa đẹp.
   es: La casa de la señorita Hoa es bonita.
+  en: Miss Hoa's house is pretty.
 - Xe máy nhỏ [mà] đẹp.
   es: La moto es pequeña pero bonita.
+  en: The motorbike is small but pretty.
 - Hàng xóm [cũng] ở gần hồ.
   es: El vecino también vive cerca del lago.
+  en: The neighbour lives near the lake too.
 - Tôi [ngủ] trong nhà nhỏ.
   es: Duermo en la casa pequeña.
+  en: I sleep in a small house.
 
 culture.es:
 La xe máy es el transporte diario de Hanói: al trabajo, al mercado, a casa. Por la noche muchas se guardan dentro de la casa o en la planta baja, porque en la calle no siempre hay sitio seguro. Una nhà ống estrecha puede tener la moto «durmiendo» junto a la puerta. No es broma de la lección: es la vida cotidiana.
 
+culture.en:
+The motorbike (xe máy) is Hanoi's everyday transport: to work, to the market, home. At night many are kept inside the house or on the ground floor, because outside there is not always room or a safe place. A narrow tube house (nhà ống) can keep its motorbike "sleeping" by the front door. The joke of the lesson is real life.
+
 aside.es:
 Mañana hay lección de repaso: nada nuevo, solo poner en orden lo de esta semana. Respira: ya tienes saludos, bebidas, oficios y «mi casa es pequeña».
+
+aside.en:
+Tomorrow is a revision lesson: nothing new, only putting this week in order. Breathe: you already have greetings, drinks, jobs and "my house is small".
