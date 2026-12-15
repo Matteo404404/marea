@@ -395,3 +395,10 @@ Notes
 - Final thế is "this" or has no word ("this late", "What form is it?"), never ", then" or "so"; initial thế is "so", thế thì "then", trước tiên "to start with", trước "first", đã "first" only at the end of a clause, mong "wish" and hy vọng "hope" in every lesson.
 - Keep phải ("Why do you have to hide it?"), the fixed English of each word (sạch is "clean", đường is "road" in culture too, đi bộ is "walk", mê is "love") and add nothing: no "Please" next to nhé, no "that's all" for thôi, no "always" for hay, no "can you" for a bare request.
 - A note quotes only forms of its own lesson (no tại sao or vì sao in lesson 40), does not call a hybrid pair a single English word (hết is "completely", not "through"), and never states a Spanish joke as a custom (big nem "disappear first", a "ritual").
+
+## Rules added after week 7 (lessons 43–49)
+
+- Check who "both" and "you" refer to: a speaker's ô của cả hai người is "for both of us", not "of you"; a title is English that reads as English ("A window for sleeping", not "to sleep").
+- Keep each verb's fixed English: quên is "forget" (never "left"), and give every "(lesson N)" the first dialogue line (mang 18, vẫn 34, quên 18), not the Spanish number.
+- Never write "English has no equivalent" for ạ, and leave out a Spanish joke about a city's people (Hanoi "silence in the lift") unless the dialogue says it; say what the lines say.
+- Revision table examples come from the dialogues of the lessons cited (Đây ạ, Cho áo vào vali đi!, Cả hai.), not from exercises or a form with an ellipsis; no airline or travel statistic unless sure.

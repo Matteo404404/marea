@@ -6,40 +6,56 @@ bases: es en
 numeral: Bài thứ bốn mươi lăm
 title: Cà phê nặng
 title.es: Café pesado
+title.en: Heavy coffee
 
 voices: m f f m f m f m f m f m f m f
 
 dialogue:
 - Hộ chiếu và vé máy bay ạ. Chị đưa cho tôi nhé.
   es: El pasaporte y el billete de avión, por favor. Démelos, ¿vale? (pasaporte y billete máquina-volar ạ)
+  en: Passport and plane ticket. Give them to me, OK?
 - Đây ạ.
   es: Aquí tiene.
+  en: Here.
 - Cảm ơn. Tôi mang bao nhiêu cân được? Tôi đi hai tuần. Đồ đạc hơi nhiều.
   es: Gracias. ¿Cuántos kilos puedo llevar? Viajo dos semanas. Llevo bastantes cosas. (gracias. yo llevar cuánto kilo poder)
+  en: Thank you. How many kilos can I take? I'm going for two weeks. I've got rather a lot of luggage.
 - Hai mươi cân. Quá thì phải trả thêm tiền đấy ạ.
   es: Veinte kilos. Si se pasa, tendrá que pagar más, señora. (veinte kilos. pasar entonces tener-que pagar más ạ)
+  en: Twenty kilos. Over that, you have to pay extra.
 - Túi này nặng quá! Tôi mua đồ nhiều quá.
   es: ¡Esta bolsa pesa demasiado! He comprado demasiadas cosas.
+  en: This bag is so heavy! I've bought so many things.
 - Bao nhiêu cân?
   es: ¿Cuántos kilos?
+  en: How many kilos?
 - Hai mươi ba, vừa hơn một chút.
   es: Veintitrés, algo más. (veintitrés, justo más uno poco)
+  en: Twenty-three, just a little over.
 - Ồ, hơn ba cân rồi.
   es: Vaya, son más de tres kilos de más.
+  en: Oh, that's more than three kilos already.
 - Nhẹ hơn được không? Hay đổi túi khác được không?
   es: ¿Puede ser más ligera? ¿O puedo cambiarla por otra bolsa? (ligero más poder ¿no? o cambiar bolsa otra poder ¿no?)
+  en: Could it be lighter? Or can I change it for another bag?
 - Không được. Tại vì tôi mua… cà phê và nón.
   es: No. Porque he comprado… café y un sombrero. (no poder. porque yo comprar… café y sombrero)
+  en: No, it can't be done, because I've bought… coffee and a conical hat.
 - Nón không nặng. Nó nhẹ như lá ấy.
   es: El sombrero no pesa. Es ligero como una hoja.
+  en: The hat isn't heavy. It's as light as a leaf.
 - Vâng, nón rất nhẹ. Chị cứ mang theo nhé.
   es: Sí, el sombrero es muy ligero. Llévelo sin problema, señora.
+  en: Yes, the hat is very light. Just take it with you, OK?
 - Cà phê thì có. Tôi mua nhiều gói để tặng bạn bè.
   es: El café, sí. Compré muchos paquetes para regalar a mis amigos.
+  en: The coffee, yes. I've bought lots of packets to give to my friends.
 - Cà phê nặng thế à?
   es: ¿El café pesa tanto? (café pesado así ¿ah?)
+  en: Coffee is that heavy?
 - Xin lỗi!
   es: ¡Perdón!
+  en: Sorry!
 
 notes.es:
 1. Hộ chiếu: pasaporte. Vé máy bay: billete de avión (vé, lección 43; máy bay, lección 44). En el mostrador de facturación lo piden juntos. ạ (lección 16) suaviza el trato de servicio.
@@ -50,29 +66,51 @@ notes.es:
 6. Thì en el contraste: Nón không nặng. Cà phê thì có = el sombrero no; el café, sí. Thì (lecciones 18, 24) parte el contraste: «en cuanto al café…». Al otro lado del mostrador: Vâng, nón rất nhẹ (rất, lección 26: el «muy» neutro, delante del adjetivo).
 7. Đắt (lección 22) = caro, en el norte. En el sur se oye mắc con el mismo sentido. Aquí no hace falta; si viajas al sur, recuerda: đắt / mắc. El giro: el nón lá no pesa… el café de regalo, sí; y pide perdón por los tres kilos de más.
 
+notes.en:
+1. Hộ chiếu is "passport", and vé máy bay is "plane ticket" (vé from lesson 43, máy bay from lesson 44). At check-in the two are handed over together. ạ (lesson 16) is the respect word at the end of a polite request, here from the clerk.
+2. Cân is "kilo" (kilogram). The north says cân; the south says ký. Hai mươi cân is "twenty kilos", and bao nhiêu cân? is "how many kilos?". Vừa hơn một chút is "a little over", and hơn ba cân is "more than three kilos".
+3. Được after a verb marks what is allowed: tôi mang bao nhiêu cân được? is "how many kilos can I take?", and không được is "it can't be done".
+4. Túi is "bag", and nặng and nhẹ are "heavy" and "light": túi này nặng quá is "this bag is so heavy". Nhẹ hơn is "lighter" (hơn, lesson 43). Đổi is "change", as in đổi túi khác, "change it for another bag". Đồ is "things", and đồ nhiều quá is "so many things".
+5. Tại vì is "because": tại vì tôi mua … is "because I bought …". It is close to vì and vì … nên (lesson 36), but tại vì puts a little more weight on the cause. Nón is "conical hat", as in nón lá.
+6. Thì sets one thing against another: nón không nặng, cà phê thì có is "the hat isn't heavy; the coffee, yes". Rất goes before an adjective and means "very", as in nón rất nhẹ, "the hat is very light".
+7. The twist: the hat is light, the coffee is heavy, and she says sorry for the three extra kilos.
+
 ex1:
 - Túi của chị nặng bao nhiêu cân?
   es: ¿Cuántos kilos pesa tu bolsa?
+  en: How many kilos does your bag weigh?
 - Cái túi này nhẹ quá!
   es: ¡Qué ligera es esta bolsa!
+  en: This bag is so light!
 - Tôi mua hai cân xoài.
   es: Compro dos kilos de mangos.
+  en: I'm buying two kilos of mangoes.
 - Tại vì mưa to, tôi ở nhà.
   es: Como llueve mucho, me quedo en casa.
+  en: Because it's raining hard, I'm staying at home.
 - Hộ chiếu của anh đâu?
   es: ¿Dónde está tu pasaporte?
+  en: Where's your passport?
 
 ex2:
 - Anh cho tôi xem [hộ chiếu] và [vé máy bay] nhé!
   es: ¿Me enseña el pasaporte y el billete de avión?
+  en: Show me your passport and plane ticket, OK?
 - Tôi mua ba [cân] xoài, [nặng] hơn hai cân cà phê.
   es: Compro tres kilos de mangos, pesan más que dos kilos de café.
+  en: I'm buying three kilos of mangoes, heavier than two kilos of coffee.
 - [Nón] này [nhẹ] quá!
   es: ¡Este sombrero es ligerísimo!
+  en: This hat is so light!
 - [Tại vì] túi này [nặng] quá.
   es: Porque esta bolsa pesa demasiado.
+  en: Because this bag is so heavy.
 - Nón không nặng. Nón [nhẹ]. Cà phê [thì] có!
   es: El sombrero no pesa. El sombrero es ligero. ¡El café, sí!
+  en: The hat isn't heavy. The hat is light. The coffee, though!
 
 culture.es:
 Al volver a casa, mucha gente mete en la maleta café vietnamita (molido o en grano), salsa de pescado y un nón lá para regalar. El sombrero casi no pesa; el café y las salsas, sí. En el aeropuerto el límite de facturación suele rondar los veinte kilos en turista: si te pasas, o pagas el exceso… o sacas el café y lo repartes entre amigos en la cola. El nón lá viaja bien: solo hay que no aplastarlo.
+
+culture.en:
+When they fly home from Vietnam, many people pack Vietnamese coffee (ground or in beans), fish sauce and a nón lá to give away. The hat hardly weighs anything; the coffee and the sauces do. Airlines set a limit on checked luggage, twenty kilos in this dialogue: if you go over, you pay the extra, or you take some of the coffee out and give it away. A nón lá travels well, as long as you do not crush it.
