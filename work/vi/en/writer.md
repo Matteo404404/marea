@@ -409,3 +409,10 @@ Notes
 - Two Vietnamese words never share one English word, and one structure keeps one English: làm is "do" and việc a "thing to do" (not both "work"); được is "fine" and thôi "well"; "give up work" for nghỉ làm everywhere (never "quit work"); nếu giàu … sẽ is "If I were rich, I'd" in dialogue and exercises; làm ơn is "please", never "Excuse me".
 - Add nothing the Vietnamese lacks: no "So" for a final vậy, "clean and tidy" for sạch sẽ, "though" for a plain clause, "puts his cigarette down" in a twist note. A singular áo is "garment" (never "these clothes"), and a twist note names the speaker the voices line gives (he asks where it is sewn).
 - A revision table row quotes only forms of the dialogues of the lessons it cites, uses the English of the earlier lesson (quý is "fond of", bớt "knock some off") and carries no Spanish grammar leftover ("no subjunctive", "nói rằng").
+
+## Rules added after week 9 (lessons 57–63)
+
+- để quên is "leave behind", để lại "leave", quên "forget": never "forget" for để quên. An opening đúng rồi is "That's right", not "Yes, it's mine"; hay is "often" (never "sometimes"); trả giúp is "pay for" everywhere (never "helped pay"); a bare Vietnamese noun takes no possessive ("the wallet", "the plane").
+- "(lesson N)" is the first dialogue line of the exact sense: cho "give" is lesson 25 (lesson 19 is "to"), mong is 37, không hứa được is 27. A revision example must be a line of the dialogues cited (no invented "Anh mong em được đi!"), and a row's meaning must fit its example (mất "take (time)", not "lose").
+- A note never explains a form the dialogue lacks (muốn + được), and thảo nào opens the effect, the thing explained by what was just said. Do not translate a đi of suggestion as "go on" when English says "let's" ("Then let's decide to eat out!").
+- Culture drops the Spanish tourist joke and any "cốc or ly" order claim as a habit; state only the fact (a cốc in the north, a ly in the south).

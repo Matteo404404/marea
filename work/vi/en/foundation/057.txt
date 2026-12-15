@@ -6,42 +6,59 @@ bases: es en
 numeral: Bài thứ năm mươi bảy
 title: Mai đến trả
 title.es: Vuelve mañana a pagar
+title.en: Come and pay tomorrow
 
 voices: m f m f m f m f m f m f m f m f
 
 dialogue:
 - Xin lỗi chị… tôi quên ví rồi. Sáng nay tôi đi làm sớm quá.
   es: Perdone… se me ha olvidado la cartera. Esta mañana he salido al trabajo muy temprano.
+  en: Sorry… I've already forgotten my wallet. I went to work so early this morning.
 - Quên ví à? Sáng nay anh bận quá mà.
   es: ¿Se le ha olvidado la cartera? Esta mañana ha tenido mucha prisa, ¿verdad?
+  en: You forgot your wallet? You were so busy this morning, you know.
 - Vâng. Để lại ở nhà, trong phòng ngủ. Chiếc ví nằm yên đó.
   es: Sí. La he dejado en casa, en el dormitorio (sí. dejar-atrás en casa, en habitación dormir). La cartera sigue allí, sin tocar.
+  en: Yes. I left it at home, in the bedroom. The wallet is lying there, quite still.
 - Bao nhiêu tiền?
   es: ¿Cuánto es?
+  en: How much is it?
 - Hai trăm nghìn.
   es: Doscientos mil.
+  en: Two hundred thousand.
 - Tôi trả giúp anh, anh đừng lo gì cả. Ai cũng hay quên mà.
   es: Se lo pago yo (yo pagar ayudar hermano mayor). No se preocupe. A cualquiera se le olvidan las cosas.
+  en: I'll pay for you. Don't worry at all. Everyone often forgets things, you know.
 - Cảm ơn chị! Tôi không biết nói gì bây giờ. Tất cả nhờ chị đấy.
   es: ¡Gracias! No sé qué decir. Todo se lo debo a usted.
+  en: Thank you! I don't know what to say right now. It's all thanks to you.
 - Không có gì, ai ở đây cũng giúp thôi. Tôi luôn giúp người lạ mà.
   es: De nada, aquí cualquiera ayuda (no tener nada). Yo siempre ayudo a los desconocidos.
+  en: You're welcome. Everyone here helps. I always help strangers, you know.
 - Chị là người lạ… mà chị giúp tôi nhiều quá.
   es: Usted es una desconocida… y me ha ayudado muchísimo (hermana mayor ser persona extraña).
+  en: You're a stranger… and you've helped me so much.
 - Không sao, việc nhỏ thôi mà. Chỉ mất vài phút thôi.
   es: No pasa nada, es poca cosa. Ha sido cosa de un momento.
+  en: No problem, it's only a small thing, you know. It only took a few minutes.
 - Chị cho tôi số điện thoại được không? Để trả lại tiền cho chị.
   es: ¿Me da su número de teléfono? Para devolverle el dinero (hermana mayor dar yo número teléfono).
+  en: Could you give me your phone number? So I can pay the money back to you.
 - Được. Anh viết đi. Số này nhớ được lắm.
   es: Vale. Anótelo. Este número se recuerda bien.
+  en: Fine. Go on, write it down. This number is very easy to remember.
 - Để tôi gọi xem có đúng không.
   es: Voy a llamar para comprobar (yo llamar ver si correcto).
+  en: Let me call and see if it's right.
 - Alo? Quán phở đây.
   es: ¿Diga? Puesto de pho.
+  en: Hello? This is the phở stall.
 - Quán phở? Số của chị à?
   es: ¿Un puesto de pho? ¿Este es su número?
+  en: A phở stall? Is this your number?
 - Mai anh đến trả… và ăn phở!
   es: ¡Mañana venga a pagar… y a comer pho!
+  en: Come and pay tomorrow… and eat phở!
 
 notes.es:
 1. Ví: cartera / monedero. Quên ví = olvidarse la cartera (quên, lección 20). Xin lỗi (lección 13) abre el apuro en la caja.
@@ -52,26 +69,45 @@ notes.es:
 6. Số điện thoại: número de teléfono (số = número; điện thoại, lección 18). Chị cho tôi số điện thoại = deme su número. Viết (lección 38): anotar.
 7. Alo?: ¿diga? / ¿aló? (al contestar el teléfono). Quán phở (lección 8). El giro: pide el número para devolver el dinero… y cae en un puesto de pho; ella trabaja allí: «mañana venga a pagar… y a comer pho».
 
+notes.en:
+1. Ví is "wallet". Quên is "forget" (lesson 18): tôi quên ví rồi is "I've already forgotten my wallet", where rồi shows that it is done.
+2. Để lại is "leave": để lại ở nhà is "left it at home". Quên is the slip of memory; để lại tells you where the thing stayed.
+3. Bao nhiêu tiền is "how much is it?" (lesson 22). The answer is the number alone, Hai trăm nghìn.
+4. Trả is "pay" (lesson 26) and giúp is "help" (lesson 24): trả giúp anh is "pay for you". Trả lại is "pay back", as in để trả lại tiền cho chị.
+5. Người lạ is "stranger": người is "person" and lạ is "strange, unknown". Chị là người lạ is "You're a stranger": là links two nouns, and English needs the "a".
+6. Số điện thoại is "phone number": số is "number" and điện thoại (lesson 18) is "mobile". Cho (lesson 25) is "give", so cho tôi is "give me"; viết (lesson 32) is "write".
+7. Alo is how you answer the phone, as "Hello?" is in English. Quán phở (lesson 8) is "phở stall". The twist: he calls the number she gave him and it is a phở stall, where she tells him to come and pay tomorrow and eat phở.
+
 ex1:
 - Tôi quên ví ở siêu thị rồi.
   es: Se me ha olvidado la cartera en el supermercado.
+  en: I've already forgotten my wallet at the supermarket.
 - Chị ấy trả giúp tôi hai trăm nghìn.
   es: Ella me ha pagado doscientos mil.
+  en: She paid two hundred thousand for me.
 - Cho tôi số điện thoại của anh được không?
   es: ¿Me das tu número de teléfono?
+  en: Could you give me your phone number?
 - Người lạ này trả giúp anh ấy.
   es: Este desconocido le ha pagado a él.
+  en: This stranger paid for him.
 - Mai tôi đến quán phở để trả lại tiền.
   es: Mañana voy al puesto de pho para devolver el dinero.
+  en: Tomorrow I'll go to the phở stall to pay the money back.
 
 ex2:
 - Xin lỗi chị… tôi quên [ví] rồi. [Để lại] ở nhà.
   es: Perdone… se me ha olvidado la cartera. La he dejado en casa.
+  en: Sorry… I've already forgotten my wallet. I left it at home.
 - Ở [siêu thị] này… bao nhiêu tiền? Tôi [trả giúp] anh.
   es: En este supermercado… ¿cuánto es? Se lo pago yo.
+  en: At this supermarket… how much is it? I'll pay for you.
 - Chị là [người lạ]… Không sao.
   es: Usted es una desconocida… No pasa nada.
+  en: You're a stranger… No problem.
 - Để tôi [trả lại] tiền cho anh. Anh viết [số điện thoại] đi!
   es: Déjeme devolverle el dinero. ¡Escriba su teléfono!
+  en: Let me pay the money back to you. Go on, write down your phone number!
 - Alo? Anh [quên] ví ở [quán phở] rồi đấy!
   es: ¿Diga? ¡Se le ha olvidado la cartera en el puesto de pho!
+  en: Hello? You've already forgotten your wallet at the phở stall!

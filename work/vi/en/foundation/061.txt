@@ -6,38 +6,53 @@ bases: es en
 numeral: Bài thứ sáu mươi mốt
 title: Cốc thứ tư
 title.es: La cuarta taza
+title.en: The fourth cup
 
 voices: f m f m f m f m f m f m f m
 
 dialogue:
 - Anh đợi lâu chưa, em đến muộn quá?
   es: ¿Llevas mucho rato esperando? Llegué tarde (llevar largo aún-no esperar).
+  en: Have you been waiting long? I'm so late.
 - Tôi đợi được một tiếng rồi. Chờ lâu quá. Ghế ở đây cao quá, ngồi mỏi chân lắm.
   es: Llevo una hora esperando (yo esperar conseguir una hora). Se me ha hecho eterno; esta silla es tan alta que me cansan las piernas.
+  en: I've been waiting an hour already. It's been such a long wait. The chairs here are so high, my legs get really tired from sitting.
 - Một tiếng? Xin lỗi anh nhiều! Tại trời mưa to quá. Đường ngập hết rồi.
   es: ¿Una hora? ¡Perdona! Es que ha llovido mucho. Las calles están inundadas.
+  en: An hour? I'm so sorry! It's because it rained so hard. The roads are already completely flooded.
 - Không sao. Anh ngồi đây uống cà phê, quán này đẹp lắm. Cà phê ở đây đặc, và quán cũng cổ nữa.
   es: No pasa nada. Me he sentado aquí a tomar café; este local es muy bonito. El café de aquí es muy cargado, y el local tiene aire antiguo (cà phê đặc: café espeso; quán cổ: local de estilo antiguo).
+  en: No problem. I'm sitting here drinking coffee. This place is really beautiful. The coffee here is strong, and the place is old as well.
 - Anh làm gì trong lúc đợi em?
   es: ¿Qué has hecho mientras te esperaba? (tú hacer qué mientras esperar yo)
+  en: What were you doing while waiting for me?
 - Uống cà phê, nghe nhạc, và nhìn người qua đường. Ngoài phố vẫn còn mưa.
   es: Tomar café, escuchar música y mirar a la gente que pasa. Fuera sigue lloviendo.
+  en: Drinking coffee, listening to music, and watching people go by. It's still raining out on the street.
 - Anh uống đen hay có sữa?
   es: ¿Lo tomas solo o con leche? (tú tomar negro o tener leche)
+  en: Do you drink it black or with milk?
 - Có, nhưng ít thôi, vì anh không thích ngọt.
   es: Sí, pero poca, porque no me gusta lo dulce.
+  en: Yes, but only a little, because I don't like sweet things.
 - Bao nhiêu cốc rồi?
   es: ¿Cuántas tazas ya? (cuántas tazas ya)
+  en: How many cups have you had already?
 - Cốc thứ tư, cốc này vừa mới đến.
   es: La cuarta, esta acaba de llegar (vaso ordinal cuatro).
+  en: The fourth cup, this one has just arrived.
 - Cốc thứ tư?
   es: ¿La cuarta?
+  en: The fourth cup?
 - Đúng rồi, cốc thứ tư. Anh đếm kỹ rồi, không sai đâu.
   es: Sí, la cuarta. Las he contado bien, no me equivoco (đếm kỹ: contar con cuidado).
+  en: That's right, the fourth cup. I've counted carefully, I haven't made a mistake.
 - Thảo nào tay anh run! Anh uống nhiều quá. Mà lại uống vội nữa.
   es: ¡Con razón te tiemblan las manos! Bebes demasiado, y encima lo tomas deprisa.
+  en: No wonder your hands are shaking! You're drinking too much. And you're drinking in a hurry, too.
 - Không phải vì cà phê. Vì đợi!
   es: No es por el café. ¡Es de esperar!
+  en: It's not the coffee. It's the waiting!
 
 notes.es:
 1. Đợi: esperar. Đợi lâu chưa? = ¿llevas mucho rato esperando? (lâu, lección 23 en bao lâu). Chưa al final (lección 25) pregunta si la espera ya es larga.
@@ -46,29 +61,49 @@ notes.es:
 4. Thảo nào: con razón / ya decía yo. Thảo nào tay anh run = con razón te tiemblan las manos: va delante de la frase que se explica por lo que acabas de oír (cuatro tazas). Tay: mano / brazo.
 5. Run: temblar (de frío, de nervios… o de cafeína). Không phải vì cà phê. Vì đợi! = no es por el café, es por esperar (vì, lección 53). El giro: cuatro tazas en una hora… y la culpa del temblor es de quien llegó tarde.
 
+notes.en:
+1. Đợi is "wait". Anh đợi lâu chưa? is "Have you been waiting long?", with lâu (long) and chưa at the end asking whether the wait is already long. Chờ lâu quá, in the next line, is "It's been such a long wait" (chờ, lesson 1, is "wait for" someone).
+2. Đợi được một tiếng is "I've been waiting an hour": English needs the -ing and the perfect, while Vietnamese keeps the verb and adds được and the length of time. The được of tôi đợi được (lesson 17) is "I can wait"; with a time it shows how long the waiting has lasted.
+3. Cốc thứ tư is "the fourth cup": thứ and a number make an ordinal, and cốc (lesson 19) is "cup". Thứ tư is also "Wednesday" in the week (thứ hai, "Monday", lesson 12), so the context decides.
+4. Thảo nào is "no wonder", and it opens the sentence for the effect that the previous line explains: Thảo nào tay anh run! is "No wonder your hands are shaking!" Tay is "hand" and run is "shake".
+5. Vì is "because of": Không phải vì cà phê. Vì đợi! is "It's not the coffee. It's the waiting!" The line answers the shaking hands of note 4.
+
 ex1:
 - Chị đợi lâu chưa?
   es: ¿Llevas mucho rato esperando?
+  en: Have you been waiting long?
 - Tôi đợi được nửa tiếng.
   es: Llevo media hora esperando.
+  en: I've been waiting half an hour.
 - Anh ấy uống cốc thứ ba rồi.
   es: Él ya se toma la tercera taza.
+  en: He's already had his third cup.
 - Thảo nào chị ấy mệt: chị ấy đợi được hai tiếng rồi.
   es: Con razón está cansada: lleva dos horas esperando.
+  en: No wonder she's tired: she's already been waiting two hours.
 - Uống nhiều cà phê quá… tôi run!
   es: Demasiado café… ¡tiemblo!
+  en: Drinking too much coffee… I'm shaking!
 
 ex2:
 - Anh [đợi] [lâu] chưa? Tôi đợi [được] một tiếng.
   es: ¿Llevas mucho rato esperando? Llevo una hora esperando.
+  en: Have you been waiting long? I've been waiting an hour.
 - Một tiếng? [Xin lỗi]!
   es: ¿Una hora? ¡Perdona!
+  en: An hour? Sorry!
 - Anh làm gì? [Uống] cà phê.
   es: ¿Qué has hecho? Tomar café.
+  en: What were you doing? Drinking coffee.
 - Đây là cốc cà phê [thứ ba] của tôi.
   es: Esta es mi tercera taza de café.
+  en: This is my third cup of coffee.
 - Uống bốn cốc cà phê, [thảo] [nào] tay anh ấy [run].
   es: Cuatro tazas de café: con razón le tiemblan las manos.
+  en: Four cups of coffee: no wonder his hands are shaking.
 
 culture.es:
 En Hanói un café no se bebe de un trago: el filtro metálico (phin) gotea despacio, la calle entra por la puerta y una taza puede durar una hora de charla o de espera. En el norte se pide «cốc»; en el sur oirás «ly» con el mismo sentido. Si quedas una hora y el otro llega tarde, el riesgo es claro: segunda taza, tercera, cuarta… y las manos ya tiemblan.
+
+culture.en:
+In Hanoi a coffee is not drunk in one gulp: the metal filter (phin) drips slowly, the street comes in through the door, and one cup can last an hour of talk or waiting. A cup or glass is a cốc in the north and a ly in the south.

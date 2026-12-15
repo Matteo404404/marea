@@ -6,38 +6,53 @@ bases: es en
 numeral: Bài thứ sáu mươi
 title: Không ai nấu
 title.es: Nadie cocina
+title.en: Nobody cooks
 
-voices: m f m f m f m f m f m f m f
+voices: m f m f m f m f m f f m f m
 
 dialogue:
 - Hôm nay ai làm cơm? Anh đói quá rồi.
   es: ¿Quién cocina hoy? Ya tengo hambre (hoy quién hacer arroz).
+  en: Who's making the meal today? I'm already so hungry.
 - Em rửa bát rồi. Bát sạch hết rồi. Em rửa cả cốc nữa. Rồi cả cái chảo.
   es: Yo ya he fregado (hermana menor lavar platos ya). Los platos están todos limpios. También he lavado las tazas, y luego la sartén.
+  en: I've already washed the bowls. All the bowls are clean already. I've washed the cups as well. Then the frying pan as well.
 - Anh dọn nhà rồi. Phòng khách đẹp lắm rồi. Bàn ghế cũng hợp với nhau.
   es: Yo ya he ordenado la casa. El salón ha quedado muy bonito. Las mesas y las sillas también combinan (hợp với nhau: encajar entre sí).
+  en: I've already tidied the house. The living room already looks very nice. The tables and chairs match each other too.
 - Em đi chợ rồi. Em mua rau và thịt rồi. Thịt còn tươi lắm.
   es: Yo ya he ido al mercado (hermana menor ir mercado ya). Ya he comprado verdura y carne. La carne sigue muy fresca.
+  en: I've already been to the market. I've already bought greens and meat. The meat is still very fresh.
 - Anh viết danh sách rồi, để mua thêm đồ. Còn rau cũ thì bỏ hết.
   es: Yo ya he escrito la lista, para comprar lo que falte. Y la verdura vieja, a tirarla toda (rau cũ thì bỏ hết: la verdura vieja, tirar todo).
+  en: I've already written the list for buying more things. As for the old greens, throw them all out.
 - Thế… ai nấu?
   es: Entonces… ¿quién cocina? (entonces quién cocinar)
+  en: So… who's cooking?
 - Không ai! Hôm nay ai cũng bận.
   es: ¡Nadie! Hoy todos estamos ocupados.
+  en: Nobody! Everyone's busy today.
 - Không ai muốn làm cơm. Em cũng mệt lắm rồi.
   es: Nadie quiere cocinar. Yo también estoy muy cansada.
+  en: Nobody wants to make the meal. I'm already very tired too.
 - Thế thì quyết định ăn ngoài đi! Gần đây có quán ngon. Mùi thơm mạnh lắm.
   es: ¡Pues decidamos comer fuera! Hay un buen sitio cerca. Se huele desde lejos (mùi thơm mạnh: olor fuerte y agradable).
+  en: Then let's decide to eat out! There's a good place nearby. The aroma is really strong.
 - Được, em cũng đói rồi. Em thay quần áo đã.
   es: Vale, yo también tengo hambre. Voy a cambiarme de ropa primero (thay quần áo: cambiarse de ropa).
+  en: Fine, I'm already hungry too. I'll change my clothes first.
 - Anh thích quán nào, gần chợ hay gần nhà?
   es: ¿Qué sitio te gusta, cerca del mercado o cerca de casa?
+  en: Which place do you like, near the market or near home?
 - Quán nào cũng được, chỉ cần có chỗ ngồi thoải mái.
   es: Cualquiera vale, con tal de que haya sitio cómodo donde sentarse.
+  en: Any place is fine, as long as there's a comfortable seat.
 - Việc khó nhất hôm nay là gì?
   es: ¿Cuál ha sido la tarea más difícil de hoy? (tarea difícil más hoy es qué)
+  en: What's the hardest task today?
 - Quyết định ăn ngoài!
   es: ¡Decidir comer fuera!
+  en: Deciding to eat out!
 
 notes.es:
 1. Làm cơm: cocinar / hacer la comida (làm + cơm). No es el nấu de «cocer / guisar» (lección 23: nấu phở): làm cơm es la frase hecha de «encargarse de la comida». Hôm nay ai làm cơm? = ¿quién cocina hoy?
@@ -47,26 +62,44 @@ notes.es:
 5. Quyết định: decidir / la decisión. Ăn ngoài: comer fuera (ngoài = fuera). Quyết định ăn ngoài = decidir comer fuera.
 6. Việc nhà: las tareas de casa / el trabajo doméstico. Khó nhất: lo más difícil (nhất = el más; lo veremos más adelante). El giro: todos han hecho algo (fregar, ordenar, mercado, lista)… y nadie cocina; lo más difícil del día es decidir ir al restaurante.
 
+notes.en:
+1. Làm cơm is "make the meal", not "cook": Hôm nay ai làm cơm? is "Who's making the meal today?" Cooking itself is nấu (lesson 23), as in Thế… ai nấu?, "So… who's cooking?"
+2. Làm takes its object, and each chore has its own verb: rửa bát is "wash the bowls", dọn nhà is "tidy the house", đi chợ (lesson 14) is "go to the market", and viết (lesson 32) is "write", as in viết danh sách, "write the list".
+3. Bát is "bowl" (lesson 29), so rửa bát is "wash the bowls". Cốc (lesson 19) is "cup", and Em rửa cả cốc nữa is "I've washed the cups as well". Cái chảo is "the frying pan", with cái the classifier for most objects.
+4. Không ai is "nobody", the opposite of ai cũng (lesson 24), "everyone": Không ai muốn làm cơm is "Nobody wants to make the meal", and Hôm nay ai cũng bận is "Everyone's busy today".
+5. Quyết định is "decide", and ăn ngoài is "eat out", where ngoài is "outside". Thế thì quyết định ăn ngoài đi! is "Then let's decide to eat out!", where đi urges the others on.
+6. Việc is "task", and nhất (lesson 29) makes the superlative: Việc khó nhất hôm nay là gì? is "What's the hardest task today?" The twist: everyone has done a chore and nobody wants to cook; they decide to eat out, and that is the hardest task of the day.
+
 ex1:
 - Hôm nay ai rửa bát?
   es: ¿Quién friega hoy los platos?
+  en: Who's washing the bowls today?
 - Chị ấy rửa bát rồi. Anh ấy dọn nhà rồi.
   es: Ella ya ha fregado. Él ya ha ordenado la casa.
+  en: She's already washed the bowls. He's already tidied the house.
 - Tôi viết danh sách trước khi đi chợ.
   es: Escribo la lista antes de ir al mercado.
+  en: I write the list before going to the market.
 - Chúng ta quyết định ăn ngoài.
   es: Decidimos comer fuera.
+  en: We decided to eat out.
 - Việc nhà này khó lắm!
   es: ¡Esta tarea de casa es muy difícil!
+  en: This household task is really hard!
 
 ex2:
 - Chiều nay anh [làm cơm]. Em [rửa bát] nhé!
   es: Esta tarde cocino yo. ¡Tú friega, vale!
+  en: I'll make the meal this afternoon. You wash the bowls, OK?
 - Mai anh [đi chợ]. Em [dọn nhà] nhé!
   es: Mañana voy yo al mercado. ¡Tú ordena la casa, vale!
+  en: Tomorrow I'll go to the market. You tidy the house, OK?
 - Anh viết [danh sách] rồi. Thế… ai [nấu]?
   es: Yo ya he escrito la lista. Entonces… ¿quién cocina?
+  en: I've already written the list. So… who's cooking?
 - [Không ai] rửa bát. Ai cũng [mệt].
   es: Nadie friega. Todos estamos cansados.
+  en: Nobody's washing the bowls. Everyone's tired.
 - Thế thì [quyết định] [ăn ngoài] đi! Việc khó nhất là quyết định ăn ngoài!
   es: ¡Pues decidamos comer fuera! La tarea de casa difícil es decidir comer fuera.
+  en: Then let's decide to eat out! The hardest task is deciding to eat out!
