@@ -416,3 +416,11 @@ Notes
 - "(lesson N)" is the first dialogue line of the exact sense: cho "give" is lesson 25 (lesson 19 is "to"), mong is 37, không hứa được is 27. A revision example must be a line of the dialogues cited (no invented "Anh mong em được đi!"), and a row's meaning must fit its example (mất "take (time)", not "lose").
 - A note never explains a form the dialogue lacks (muốn + được), and thảo nào opens the effect, the thing explained by what was just said. Do not translate a đi of suggestion as "go on" when English says "let's" ("Then let's decide to eat out!").
 - Culture drops the Spanish tourist joke and any "cốc or ly" order claim as a habit; state only the fact (a cốc in the north, a ly in the south).
+
+## Rules added after week 10 (lessons 64–70)
+
+- toàn is "all", "nothing but", never "nearly all" (the Spanish "casi todos"); a bare Vietnamese verb of state keeps its sense (thấy khá mệt is "I feel quite tired", not "find it tiring"), and mà between clauses is "but" ("taught me many times, but I still don't know how"), never "and".
+- A twist or closing note says only what the lines show and carries no Spanish grammar leftover ("no subjunctive") or comment on the brief; a note never says "kept in English as a name" for a word it explains.
+- Check the voices line against who the address words make the speaker (066 line 12 is the man: "tháng trước anh mượn của em"), and give the tense the scene needs ("I'm glad we came to the sea", not "we're going", when they are already there). Use the English an earlier lesson fixed: xe "vehicle" (lesson 10), hay quá "How nice" (lesson 11), never "great" or "car" for them.
+- A revision table example comes from the dialogue of the lesson its heading cites (nhỉ is lesson 15, not 33; không thể and có lẽ use lesson 64's own lines), and a rule under a table fits every row.
+- Place names in culture and notes follow the brief too: Da Nang, never Đà Nẵng, in English prose.

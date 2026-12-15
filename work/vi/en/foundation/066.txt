@@ -6,38 +6,53 @@ bases: es en
 numeral: Bài thứ sáu mươi sáu
 title: Thang của ai?
 title.es: ¿De quién es la escalera?
+title.en: Whose ladder is it?
 
 voices: f m f m f m f m f m f m f f
 
 dialogue:
 - Chào anh, anh khỏe không ạ? Dạo này em bận quá.
   es: Buenas, ¿cómo está usted? Últimamente estoy muy ocupada.
+  en: Hello, are you well? I've been so busy lately.
 - Anh khỏe. Em cần gì thế? Cứ nói anh nghe, anh sẽ cố giúp em.
   es: Estoy bien. ¿Qué necesitas? Dime, que haré lo posible por ayudarte. (yo bien; tú necesitar qué)
+  en: I'm well. What do you need? Just tell me, and I'll try my best to help you.
 - Anh ơi, anh cho em mượn cái thang được không ạ? Em cần sửa cái đèn trên trần.
   es: Oiga, ¿me presta la escalera? Necesito arreglar la lámpara del techo. (hermano mayor dar yo pedir-prestado cosa escalera poder no)
+  en: Hey, could you lend me the ladder? I need to fix the ceiling light.
 - Xin lỗi, anh cho ông Minh mượn rồi. Anh tiếc quá.
   es: Lo siento, ya se la presté al señor Minh. Lo siento de veras. (lo-siento, yo dar señor Minh pedir-prestado ya)
+  en: Sorry, I've already lent it to Mr Minh. What a pity.
 - Ông Minh?
   es: ¿El señor Minh?
+  en: Mr Minh?
 - Ừ. Tuần trước. Ông ấy chuyển nhà nên cần thang.
   es: Sí. La semana pasada. Se muda de casa y la necesitaba.
+  en: Yeah. Last week. He was moving house, so he needed a ladder.
 - Anh đem thang sang nhà ông ấy rồi à?
   es: ¿Ya llevó la escalera a su casa? (tú llevar escalera cruzar casa él ya ¿ah?)
+  en: You've already taken the ladder over to his house?
 - Ừ. Ông ấy cần lắm, hình như không có thang thì không chuyển đồ được.
   es: Sí. La necesitaba mucho, creo que sin escalera no podía mudar sus cosas.
+  en: Yeah. He really needed it. It seems he couldn't move his things without a ladder.
 - Cái thang đó… của ai? Em hỏi cho chắc thôi.
   es: Esa escalera… ¿de quién es? Pregunto solo para estar segura.
+  en: That ladder… whose is it? I'm only asking to be sure.
 - Của anh. Anh mua nó từ lâu rồi.
   es: Mía. La compré hace mucho tiempo.
+  en: Mine. I bought it a long time ago.
 - Của anh? Anh chắc không đấy?
   es: ¿Suya? ¿Está seguro?
+  en: Yours? Are you sure?
 - Không… tháng trước anh mượn của em, em nhớ không? Lúc đó anh bảo chỉ mượn một tuần thôi.
   es: No… el mes pasado yo se la pedí a usted, ¿no se acuerda? Entonces le dije que solo la quería una semana. (no… mes anterior hermano pedir-prestado de yo, yo recordar no)
+  en: No… last month I borrowed it from you, remember? Back then I said I'd only borrow it for a week.
 - Thế thì…
   es: Entonces…
+  en: Then…
 - Thế thì ông Minh đang mượn thang của em!
   es: ¡Entonces el señor Minh está usando la escalera mía!
+  en: Then Mr Minh is borrowing my ladder!
 
 notes.es:
 1. Khỏe: estar bien de salud (anh khỏe không? = ¿cómo está usted?).
@@ -49,26 +64,46 @@ notes.es:
 7. Của (lección 6): de (posesión). Cái thang đó của ai? = esa escalera, ¿de quién es? Của anh / của em = mía / suya según quién habla.
 8. Tháng trước: el mes pasado (tháng = mes; trước, lección 58: tuần trước). El giro: él «prestó» al señor Minh… una escalera que el mes pasado le había pedido prestada a ella. Ahora ông Minh usa la de em.
 
+notes.en:
+1. Khỏe is "well", said of health: anh khỏe không? is "are you well?" and Anh khỏe is "I'm well". Ạ at the end of a line is respect to an older person, and the English leaves it out.
+2. Mượn is "borrow" and cho mượn is "lend": cho em mượn is "lend me", because the direction is in cho. English keeps the two verbs apart too: borrow and lend.
+3. Cái thang is "the ladder": cái (lesson 9) is the classifier for most objects. Được không? (lesson 27) is "could you…?" at the end of a request. Ừ (lesson 25) is "yeah", the way the man answers; vâng is the polite yes a younger person gives an older one.
+4. Cho ông Minh mượn is "lent it to Mr Minh": cho, then the person, then mượn is "lend something to someone", and ông before a name is "Mr" (lesson 1).
+5. Chuyển nhà is "move house": chuyển is "move", and nhà (lesson 6) is "house".
+6. Đem is "take" to another place: đem thang sang nhà ông ấy is "taken the ladder over to his house", where sang (lesson 64) is "over".
+7. Của is "belonging to": Cái thang đó của ai? is "whose is that ladder?". Của anh is "Mine" when the man says it of himself and "Yours?" when she asks it back.
+8. Tháng trước is "last month", as tuần trước (lesson 39) is "last week". The twist: he lent the ladder to Mr Minh, but he had borrowed it from her the month before, so Mr Minh is now borrowing hers.
+
 ex1:
 - Chị cho tôi mượn cái thang được không?
   es: ¿Me prestas la escalera?
+  en: Could you lend me the ladder?
 - Tôi cho ông ấy mượn rồi.
   es: Ya se la presté a él.
+  en: I've already lent it to him.
 - Anh đem thang sang nhà hàng xóm chưa?
   es: ¿Ya has llevado la escalera a casa del vecino?
+  en: Have you taken the ladder over to the neighbours' yet?
 - Cái thang này của em!
   es: ¡Esta escalera es mía!
+  en: This ladder is mine!
 - Tháng trước anh mượn của chị ấy.
   es: El mes pasado él se la pidió prestada a ella.
+  en: Last month he borrowed it from her.
 
 ex2:
 - Anh cho em [mượn] cái [thang] được không?
   es: ¿Me presta la escalera?
+  en: Could you lend me the ladder?
 - Chị [cho] tôi [mượn] cái ô được không?
   es: ¿Me prestas el paraguas?
+  en: Could you lend me the umbrella?
 - Em [đem] ô sang nhà bà ấy rồi.
   es: Ya he llevado el paraguas a casa de ella.
+  en: I've already taken the umbrella over to her house.
 - Cái ô đó [của] ai? Không phải [của] tôi.
   es: ¿De quién es ese paraguas? No es mío.
+  en: Whose umbrella is that? It isn't mine.
 - Tháng trước tôi [mượn] sổ tay của chị ấy.
   es: El mes pasado le pedí prestado el cuaderno a ella.
+  en: Last month I borrowed her notebook.
