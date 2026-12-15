@@ -454,3 +454,9 @@ Notes
 - Translate a proverb or phrase as it is built (nên kim is "become a needle", not "make a needle"; mà between clauses is "but"), and use no English idiom with another meaning ("wipe the smile off", "lifted to the skies").
 - A revision table example is a line of the dialogues the heading cites (check each with first_seen.py), with the English of that line; the rule under the table fits every row (mà sits between two parts, not at the end), and keep one English word for a Vietnamese word across the week (thường is "usually", hay "often", giọng "accent", nho nhỏ "smallish").
 - Claims about words and Vietnamese places are cut when not sure (bảo "look after", "harsher to Hanoi ears", "love held back", "songs travel everywhere"); má is "cheek" everywhere and "Mum" in the south, never "cheek in the north".
+
+## Rules added after week 15 (lessons 99–100)
+
+- A repeated Vietnamese phrase keeps the English of its first lesson: ôn is "revise" (lesson 39), nghỉ một chút "have a short break" (lesson 19), quán "place" or "restaurant", never "review", "rest a little" or "stall"; nhắn is "send a message", so nhắn tin is "text".
+- English must be right in its own words: vui is "fun" for a trip, not "happy"; "up to lesson one hundred", not "lesson a hundred"; đi đâu mất is "disappear", not "go missing".
+- Add no possessive the Vietnamese lacks ("your friends", "yourself"), and cite the lesson of the exact sense: không … đâu "anywhere" is lesson 12, not the "where" of lesson 5.
