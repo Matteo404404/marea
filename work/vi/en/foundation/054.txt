@@ -6,36 +6,50 @@ bases: es en
 numeral: Bài thứ năm mươi tư
 title: Không có sếp
 title.es: Sin jefe
+title.en: No boss
 
 voices: m f f m f m f m f m f m f
 
 dialogue:
 - Anh mua vé số à? Số này đẹp đấy.
   es: ¿Has comprado un billete de lotería? Este número tiene buena pinta. (tú comprar billete número ¿ah? número este bonito)
+  en: Have you bought a lottery ticket? This number looks good.
 - Ừ, tôi mua ở chợ gần nhà, hôm qua đấy. Mua một tờ thôi, cho vui.
   es: Sí, lo compré en el mercado cerca de casa. Compré uno solo, por diversión.
+  en: Yeah, I bought it at the market near home, yesterday. Only one ticket, for fun.
 - Nếu trúng số, tôi sẽ mua một ngôi nhà ở Hội An, gần chợ và có nhiều cây. Nhà có sân nhỏ, buổi tối ngồi ngoài cho mát.
   es: Si me toca, compraré una casa en Hoi An, cerca del mercado y con muchos árboles. (si acertar número, yo futuro comprar un casa en Hội An) Tendrá un patio pequeño, y por las noches me sentaré fuera a refrescarme.
+  en: If I win the lottery, I'll buy a house in Hoi An, near the market and with lots of trees. The house has a small yard, and in the evenings I'll sit outside to cool off.
 - Hội An đẹp thật! Nhưng nhiều khách lắm, mỗi ngày. Đi đâu cũng đông người, chắc ồn lắm.
   es: ¡Hoi An es preciosa de verdad! Pero hay muchísimos turistas. Dondequiera que vas hay gente, seguro que hay mucho ruido.
+  en: Hoi An really is beautiful! But there are so many visitors, every day. Wherever you go there are crowds. It must be very noisy.
 - Còn tôi sẽ nghỉ làm ngay hôm sau.
   es: Yo, en cambio, dejaré el trabajo al día siguiente. (y-en-cuanto-a yo futuro descansar trabajo ya día después)
+  en: As for me, I'll give up work the very next day.
 - Rồi làm gì?
   es: ¿Y luego qué haces?
+  en: And then what?
 - Ngồi uống cà phê cả ngày và ngủ đến trưa. Chiều thì đọc sách ngoài sân, cuộc đời thế là đủ.
   es: Sentarme a tomar café todo el día y dormir hasta el mediodía. Por la tarde, leer en el patio; con eso basta para la vida. (cuộc đời thế là đủ: con eso la vida ya es suficiente)
+  en: I'll sit drinking coffee the whole day and sleep until noon. In the afternoon I'll read books in the yard; that's enough for a life.
 - Như bây giờ?
   es: ¿Como ahora?
+  en: Like now?
 - Như bây giờ, nhưng không có sếp. Không ai bảo mình phải đi làm.
   es: Como ahora, pero sin jefe. Nadie me dice que tengo que ir a trabajar. (không ai bảo mình: nadie me manda)
+  en: Like now, but without a boss. Nobody tells me I have to go to work.
 - Không có sếp?
   es: ¿Sin jefe?
+  en: No boss?
 - Ừ. Thế thì giàu rồi, thích thật!
   es: Claro. ¡Entonces ya eres rico, qué bien! (sí. entonces rico ya, gustar de-verdad)
+  en: Yeah. Then you're already rich. I really like that!
 - Chưa. Chưa trúng số.
   es: Todavía no. Aún no me ha tocado.
+  en: Not yet. I haven't won the lottery yet.
 - Nhưng nếu được thì… giàu!
   es: Pero si se pudiera… ¡rico!
+  en: But if only… I'd be rich!
 
 notes.es:
 1. Vé số: billete de lotería. Trúng số: ganar la lotería / que te toque (trúng = acertar; số = número). Nếu trúng số, tôi sẽ… = si me toca, yo…
@@ -45,29 +59,50 @@ notes.es:
 5. Nếu … (thì) / nếu được thì: si… / si se pudiera… Ya viste nếu real (lección 27: Nếu mai em đến…). Aquí es hipótesis de sueño: no hay imperfecto de subjuntivo como en español; el verbo no cambia, solo nếu (y a veces được) marca el «ojalá». Giàu: rico / rica.
 6. El giro: si toca, casa en Hội An; el otro deja el trabajo para café todo el día… «¿como ahora?» «Como ahora, pero sin sếp» (lección 53).
 
+notes.en:
+1. Vé số is "lottery ticket". Trúng số is "win the lottery", with trúng meaning "hit" and số "number". Nếu trúng số, tôi sẽ… is "if I win the lottery, I'll…".
+2. Ngôi is the classifier for houses and buildings: một ngôi nhà is "a house". Hoi An is an old town near Da Nang, on the river, with its old quarter by the water.
+3. Nghỉ làm is "give up work" (nghỉ is "rest" or "stop", làm is "work"). Còn tôi sẽ nghỉ làm is "as for me, I'll give up work".
+4. Như is "like" or "as". Như bây giờ is "like now".
+5. Nếu … (thì) is "if", and nếu được thì is "if possible", and in this dream "if only". English changes the verb for a dream ("if I were rich"); Vietnamese does not. The verb stays the same, and only nếu (and được) marks the wish. Giàu is "rich".
+6. The twist: after the dream of coffee all day, "Like now?" "Like now, but without a boss." Sếp is "boss" (lesson 53).
+
 ex1:
 - Nếu giàu, tôi sẽ mua một ngôi nhà.
   es: Si fuera rico, compraría una casa.
+  en: If I were rich, I'd buy a house.
 - Chị ấy muốn nghỉ làm.
   es: Ella quiere dejar el trabajo.
+  en: She wants to give up work.
 - Vé số này của anh à?
   es: ¿Este billete de lotería es tuyo?
+  en: Is this lottery ticket yours?
 - Như hôm qua, trời mưa.
   es: Como ayer, llueve.
+  en: Like yesterday, it's raining.
 - Nếu được thì mình đi Hội An!
   es: ¡Si se pudiera, nos vamos a Hoi An!
+  en: If possible, let's go to Hoi An!
 
 ex2:
 - Anh mua [vé số] à? Nếu [trúng số], tôi sẽ mua một [ngôi nhà] ở Hội An.
   es: ¿Has comprado un billete de lotería? Si me toca, compraré una casa en Hoi An.
+  en: Have you bought a lottery ticket? If I win the lottery, I'll buy a house in Hoi An.
 - Còn tôi sẽ [nghỉ làm].
   es: Yo dejaré el trabajo.
+  en: As for me, I'll give up work.
 - Ngồi uống cà phê [cả] ngày. [Như] bây giờ?
   es: Sentarme a tomar café todo el día. ¿Como ahora?
+  en: Sitting drinking coffee the whole day. Like now?
 - Nếu [trúng số], tôi sẽ [nghỉ làm].
   es: Si me toca la lotería, dejaré el trabajo.
+  en: If I win the lottery, I'll give up work.
 - Nếu tôi [giàu] thì sẽ mua nhà ở Hội An.
   es: Si fuera rico compraría una casa en Hoi An.
+  en: If I were rich, I'd buy a house in Hoi An.
 
 culture.es:
 Hội An, en el centro del país, es el sueño de postal: casco antiguo de madera amarilla, farolillos y el río Thu Bồn. Mucha gente dice «si me toca, me compro una casa allí»; los billetes de lotería se venden en cada esquina. La lotería es charla de café más que plan serio: abre el «¿y tú qué harías?», y la respuesta suele ser dejar el trabajo… o una casa en Hội An.
+
+culture.en:
+Hoi An, in the centre of the country, is the postcard dream: an old town of yellow walls and wooden houses, paper lanterns and the Thu Bồn River. Many people say "if I win, I'll buy a house there", and lottery tickets are sold on almost every corner. The lottery is talk over coffee more than a serious plan: it opens with "and what would you do?", and the answer is usually to give up work… or to buy a house in Hoi An.

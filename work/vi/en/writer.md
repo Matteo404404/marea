@@ -402,3 +402,10 @@ Notes
 - Keep each verb's fixed English: quên is "forget" (never "left"), and give every "(lesson N)" the first dialogue line (mang 18, vẫn 34, quên 18), not the Spanish number.
 - Never write "English has no equivalent" for ạ, and leave out a Spanish joke about a city's people (Hanoi "silence in the lift") unless the dialogue says it; say what the lines say.
 - Revision table examples come from the dialogues of the lessons cited (Đây ạ, Cho áo vào vali đi!, Cả hai.), not from exercises or a form with an ellipsis; no airline or travel statistic unless sure.
+
+## Rules added after week 8 (lessons 50–56)
+
+- A note never explains a form the dialogue lacks (đúng alone, nói rằng, bảo em ngồi, tại vì, phòng hiện đại): the Spanish claim goes, only the quoted dialogue form is explained. Every "(lesson N)" is checked with first_seen.py: sao is not "why" in lesson 9, áo is lesson 18, hỏi is lesson 31, bao giờ is lesson 30.
+- Two Vietnamese words never share one English word, and one structure keeps one English: làm is "do" and việc a "thing to do" (not both "work"); được is "fine" and thôi "well"; "give up work" for nghỉ làm everywhere (never "quit work"); nếu giàu … sẽ is "If I were rich, I'd" in dialogue and exercises; làm ơn is "please", never "Excuse me".
+- Add nothing the Vietnamese lacks: no "So" for a final vậy, "clean and tidy" for sạch sẽ, "though" for a plain clause, "puts his cigarette down" in a twist note. A singular áo is "garment" (never "these clothes"), and a twist note names the speaker the voices line gives (he asks where it is sewn).
+- A revision table row quotes only forms of the dialogues of the lessons it cites, uses the English of the earlier lesson (quý is "fond of", bớt "knock some off") and carries no Spanish grammar leftover ("no subjunctive", "nói rằng").
