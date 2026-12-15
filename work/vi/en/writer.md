@@ -373,3 +373,10 @@ Notes
 - A lesson-19-style measure word keeps one English word through dialogue, exercises and culture (cốc is "cup" throughout, never "glass" in one place); a title never carries a bare Vietnamese address word ("I'm sorry!", not "Sorry, chị!").
 - A note quotes the form the dialogue has (uống ba cốc rồi, not uống rồi) and names only forms of its own lesson (no tiếng Anh, no gọi bằng); a revision never promises what comes next ("tomorrow, lesson 22", "come later in the course").
 - Culture sentences keep the facts and drop the Spanish joke's wording: say plainly what the watch or the owner does.
+
+## Rules added after week 4 (lessons 22–28)
+
+- Two Vietnamese words never share one English word, and one word keeps one English word through a lesson: nấu is "cook" in dialogue, notes and exercises (not "make" in one place); lửa is "flame" everywhere; a classifier line with no noun in the Vietnamese (sáu quả) is "six pieces", not "six mangoes". Never turn a Vietnamese noun-less line into one with the noun.
+- A line that the es side reads from a speaker keeps that speaker: when es says "aún no me sale", a reply by the learner is "I haven't got it yet", not "you". The Vietnamese has no subject, so check es and the voices line for who speaks.
+- A revision table's English column translates the row ("200 (trăm is "hundred")", "50,000 dong"), and a rule such as "nhiều goes before the noun" must fit every example (việc nhiều has it after). Examples quoted in a table or note come from the dialogues of the lessons cited, not from an exercise (ngon lắm, not đẹp lắm; no lạnh in a lesson-25 note).
+- A note names only forms of its own lesson, never a choice of the course ("here we keep cái"); a borrowed word is spelled as English does (pâté, never paté), and a culture claim that the Spanish side gives as a joke or a habit (a seller's "half" is not exactly five, a dish is "the breakfast of the city") is left out unless sure.

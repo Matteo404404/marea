@@ -6,41 +6,58 @@ bases: es en
 numeral: Bài thứ hai mươi lăm
 title: Không phải người Huế
 title.es: No soy de Huế
+title.en: Not from Huế
 voices: f m f m f m f m f m f m f m f m
 
 dialogue:
 - Anh ăn sáng chưa?
   es: ¿Has desayunado ya? (hermano mayor comer mañana aún-no)
+  en: Have you had breakfast yet?
 - Chưa. Có gì ngon?
   es: Todavía no. ¿Qué hay rico? (aún-no. hay qué rico)
+  en: Not yet. Is there anything good?
 - Bánh mì thịt, trứng, patê, rau thơm.
   es: Bocadillo de carne, huevo, paté y hierbas frescas. (bocadillo carne, huevo, paté y hierbas)
+  en: Bánh mì with meat, egg, pâté and fresh herbs.
 - Bánh mì này ngon không?
   es: ¿Está rico este bocadillo? (bocadillo este rico no)
+  en: Is this bánh mì good?
 - Ngon lắm, làm từ sáng sớm, bánh còn nóng.
   es: Muy rico. Lo hago desde muy temprano, y el pan está caliente. (rico mucho, hacer desde mañana temprano, pan aún caliente)
+  en: Very good. It's been made since early morning, and the bread is still hot.
 - Cho tôi một cái bánh mì thịt và một cốc cà phê.
   es: Deme un bocadillo de carne y un café. (dar yo un clasificador bocadillo carne y un vaso café)
+  en: Give me a bánh mì with meat and a cup of coffee.
 - Cà phê sữa hay cà phê đen?
   es: ¿Café con leche o café solo?
+  en: Coffee with milk or black?
 - Cà phê sữa đi, uống nóng nhé.
   es: Con leche, bien caliente, por favor. (café con leche, tomar caliente, vale)
+  en: Coffee with milk, please, and I'll drink it hot, OK?
 - Thêm ớt không?
   es: ¿Le echo chile? (añadir chile no)
+  en: Shall I add chilli?
 - Thêm.
   es: Sí, eche. (añadir)
+  en: Add some.
 - Chờ một chút, nhé, để tôi nướng bánh.
   es: Espere un momento, ¿vale? Le tuesto el pan. (esperar un poco, nhé, para yo tostar pan)
+  en: Wait a moment, OK? Let me toast the bread.
 - Ừ, cảm ơn.
   es: Vale, gracias.
+  en: OK, thanks.
 - Bánh nóng đây, anh cầm lấy đi nhé.
   es: Aquí tiene, caliente. Cójalo, ¿vale? (pan caliente aquí, hermano mayor tomar coger ir vale)
+  en: Here's the hot bread. Go on, take it, OK?
 - Thơm quá, em làm bánh ngon thật đấy.
   es: ¡Qué bien huele! Haces muy buen pan, de verdad. (oloroso mucho, tú hacer pan rico de verdad)
+  en: It smells so good! You really do make good bread.
 - Ớt… ít thôi.
   es: El chile… poquito solo. (chile… poco solamente)
+  en: Chilli… only a little.
 - Tôi là người Tây Ban Nha, không phải người Huế.
   es: Soy español, no soy de Huế. (yo soy persona España, no ser persona Huế)
+  en: I'm Spanish, not from Huế (I am person Spain, not be person Huế).
 
 notes.es:
 1. Ăn sáng: desayunar (ăn + sáng = comer + mañana). Anh ăn sáng chưa? = ¿has desayunado ya? Chưa al final de un saludo pregunta «¿ya…?» / «¿todavía no…?»; la respuesta Chưa = todavía no (lección 19).
@@ -51,32 +68,57 @@ notes.es:
 6. Ít: poco. Nhiều (lección 19) es mucho. Ít thôi = poquito solo (thôi, lección 8, cierra o suaviza).
 7. Không phải + nombre: no ser / no soy. Không phải người Huế = no soy (una persona) de Huế. Contraste con là (lección 4): Tôi là người Tây Ban Nha. El giro: chile sí, pero ít thôi: no es de Huế.
 
+notes.en:
+1. Ăn sáng is "have breakfast", from ăn (eat) and sáng (morning). Anh ăn sáng chưa? is "Have you had breakfast yet?" At the end of a question, chưa asks "yet?", and the answer Chưa is "not yet", as chưa is in lesson 19.
+2. Ngon is "good" or "tasty", said of food. Có gì ngon? is "Is there anything good?" Cho tôi is "give me", the way to order: cho, then the person, then the food. Bánh mì is Vietnamese bread, a crisp baguette-style roll, and a bánh mì thịt is that roll filled with meat. Thịt is "meat", trứng is "egg", and patê is "pâté", borrowed from French. Cốc is the northern word for "cup"; ly is the southern one.
+3. Bánh mì is counted with cái, the classifier for things, as cái giường is in lesson 9: một cái bánh mì thịt.
+4. Cà phê sữa is "coffee with milk", and cà phê đen is "black coffee". Uống nóng is "drink it hot": nóng is "hot".
+5. Thêm is "add" or "more". Thêm ớt không? is "Shall I add chilli?" Ớt is "chilli", the pepper.
+6. Ít is "little", and nhiều is "a lot", as in Nhiều thời gian quá! (lesson 23). Ít thôi is "only a little": thôi means "only" and softens the request.
+7. Không phải before a noun means "not be": không phải người Huế is "not from Huế", literally "not be a person of Huế". It contrasts with là (lesson 4): Tôi là người Tây Ban Nha is "I'm Spanish", literally "I am person Spain". The twist: chilli, yes, but only a little: he is Spanish, not from Huế, where the food is known for being hot.
+
 ex1:
 - Em ăn trưa chưa?
   es: ¿Has almorzado ya?
+  en: Have you had lunch yet?
 - Cho tôi một cái bánh mì trứng.
   es: Deme un bocadillo de huevo.
+  en: Give me a bánh mì with egg.
 - Cà phê này ngon quá!
   es: ¡Qué rico este café!
+  en: This coffee is so good!
 - Ít thôi. Tôi không thích nhiều ớt.
   es: Poquito. No me gusta mucho chile.
+  en: Only a little. I don't like a lot of chilli.
 - Anh ấy không phải người Hà Nội.
   es: Él no es de Hanói.
+  en: He isn't from Hanoi.
 
 ex2:
 - Sáng nay tôi [ăn sáng] ở nhà.
   es: Esta mañana desayuné en casa.
+  en: This morning I had breakfast at home.
 - Cho tôi một [cái] bánh mì [thịt].
   es: Deme un bocadillo de carne.
+  en: Give me a bánh mì with meat.
 - [Thêm] một cốc cà phê không?
   es: ¿Quiere otro café?
+  en: Would you like one more cup of coffee?
 - Tôi ăn [ít] thôi.
   es: Como solo un poco.
+  en: I'll only eat a little.
 - Chị ấy là người Hà Nội, [không phải] người Huế.
   es: Ella es de Hanói, no de Huế.
+  en: She's from Hanoi, not from Huế.
 
 culture.es:
 El bánh mì es desayuno de calle en todo Vietnam: baguette crujiente, thịt, trứng, patê, pepino, cilantro… y ớt. En Hanói el picante se pide; en Huế la fama es otra: la comida de allí pica de verdad. Un español que pide «ít thôi» no exagera: mide el chile con prudencia.
 
+culture.en:
+Bánh mì is street breakfast all over Vietnam: a crisp baguette with meat, egg, pâté, cucumber, coriander… and chilli. In Hanoi chilli is something you ask for; in Huế the reputation is different, and the food there is really spicy. Anyone who asks for "ít thôi" is not exaggerating: they measure the chilli with care.
+
 aside.es:
 Un cuarto del curso. A partir de mañana las lecciones crecen un poco. Ya sabes pedir, contar y decir quién eres: eso es A1 en marcha.
+
+aside.en:
+A quarter of the course is done. From tomorrow the lessons grow a little. You can now order, count and say who you are: that is A1 under way.

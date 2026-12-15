@@ -6,41 +6,58 @@ bases: es en
 numeral: Bài thứ hai mươi sáu
 title: Đắt quá!
 title.es: ¡Qué caro!
+title.en: Too expensive!
 voices: m f m f m f m f m f m f m f m f
 
 dialogue:
 - Hôm qua tôi đi chợ đêm, đông người lắm.
   es: Ayer fui al mercado nocturno, había muchísima gente. (ayer yo ir mercado noche, gente mucha mucha)
+  en: Yesterday I went to the night market. It was very crowded (yesterday I go market night, people crowded a lot).
 - Ồ, anh mua gì thế?
   es: ¡Vaya! ¿Qué compraste? (oh, tú comprar qué así)
+  en: Oh, what did you buy?
 - Cái nón lá này đẹp không?
   es: ¿Este sombrero es bonito? (clasificador sombrero-hoja este bonito no)
+  en: Is this nón lá nice?
 - Rất đẹp. Anh trả bao nhiêu?
   es: Muy bonito. ¿Cuánto pagaste? (muy bonito. hermano mayor pagar cuánto)
+  en: Very nice. How much did you pay?
 - Hai trăm nghìn, ở chợ đêm. Tiếc quá, tôi chưa biết giá.
   es: Doscientos mil, en el mercado nocturno. ¡Qué pena, no sabía el precio! (doscientos mil, en mercado noche. pena mucho, yo aún-no saber precio)
+  en: Two hundred thousand, at the night market. What a pity, I didn't know the price yet.
 - Đắt! Bình thường tám mươi, không phải hai trăm.
   es: ¡Caro! Lo normal son ochenta, no doscientos. (caro. normal ochenta, no ser doscientos)
+  en: Expensive! Normally it's eighty, not two hundred.
 - Tám mươi nghìn?
   es: ¿Ochenta mil?
+  en: Eighty thousand?
 - Ừ. Tôi đang học mặc cả.
   es: Sí. Estoy aprendiendo a regatear. (sí. yo estando aprender regatear)
+  en: Yes. I'm learning to bargain.
 - Học mặc cả ở đâu thế?
   es: ¿Y dónde estás aprendiendo a regatear? (aprender regatear en dónde así)
+  en: Where are you learning to bargain (learn bargain at where so)?
 - Ở chợ đêm, với người bán nón.
   es: En el mercado nocturno, con el vendedor de sombreros. (en mercado noche, con persona vender nón)
+  en: At the night market, with the hat seller.
 - Học bao lâu rồi?
   es: ¿Cuánto tiempo llevas aprendiendo? (aprender cuánto tiempo ya)
+  en: How long have you been learning (learn how long already)?
 - Mới một tuần thôi.
   es: Solo hace una semana. (recién una semana solamente)
+  en: Just a week.
 - Thế thì tuần sau phải học nhiều hơn nhé.
   es: Entonces la semana que viene tienes que practicar más, ¿vale? (así que semana después deber aprender más vale)
+  en: Then next week you must learn more, OK?
 - Ừ, tôi sẽ tập mỗi ngày.
   es: Sí, voy a practicar cada día. (sí, yo futuro practicar más cada día)
+  en: Yes, I'll practise every day.
 - Đang học… chưa được.
   es: Estás aprendiendo… aún no te sale. (estando aprender… aún-no conseguir)
+  en: You're learning… you haven't got it yet.
 - Chưa được thật!
   es: ¡Aún no me sale, de verdad! (aún-no conseguir de-verdad)
+  en: I really haven't got it yet!
 
 notes.es:
 1. Nón lá: el sombrero cónico de hoja de palma (nón = sombrero; lá = hoja). Cái nón (cái, lección 9). Cái nón này đẹp không? = ¿este sombrero es bonito?
@@ -52,29 +69,52 @@ notes.es:
 7. Mặc cả: regatear (la expresión fija). Học mặc cả = aprender a regatear.
 8. Được: conseguir / lograr / salir bien. Chưa được = aún no (me) sale / aún no lo logro. Thật (lección 20) refuerza. El giro: está aprendiendo a regatear… y la prueba es el precio: chưa được.
 
+notes.en:
+1. Nón lá is the conical hat of palm leaf: nón is "hat" and lá is "leaf". Cái nón này đẹp không? is "Is this nón lá nice?", with cái, the classifier for things (lesson 9), in front of nón.
+2. Rất đẹp is "very nice". Rất is the neutral "very" and goes before the adjective. Lắm comes after it and sounds warmer, as in thích lắm (lesson 8) and ngon lắm (lesson 22). Quá also comes after, and it exclaims or means "too": đắt quá (lesson 22), tiếc quá.
+3. Trả is "pay". Anh trả bao nhiêu? is "How much did you pay?" Bao nhiêu (lesson 22) without tiền also asks the price. Hai trăm nghìn is "two hundred thousand". Chợ đêm is "night market", with đêm meaning "night". Tiếc quá is "what a pity".
+4. Bình thường is "normal", and "normally" in bình thường tám mươi: the usual price is eighty (nghìn is understood). Không phải hai trăm is "not two hundred".
+5. Ừ is "yes", used between equals, or from an older person to a younger one. To an elder, say vâng (lesson 1) or dạ (lesson 16).
+6. Đang marks an action in progress, "now": Tôi đang học mặc cả is "I'm learning to bargain". The verb does not change; đang says the action is going on. Đang first came in lesson 19 (Khách đang đợi tin tôi). Học bao lâu rồi? is "How long have you been learning?": bao lâu is "how long" (lesson 23), and rồi is "already".
+7. Mặc cả is "bargain", a fixed phrase: học mặc cả is "learn to bargain".
+8. Được is "manage" or "succeed": chưa được is "not managing yet", and thật (lesson 20) makes it stronger. The twist: she is learning to bargain, and her last line admits it: she hasn't got it yet.
+
 ex1:
 - Cái nón lá này rẻ quá!
   es: ¡Qué barato es este sombrero!
+  en: This nón lá is so cheap!
 - Chị trả bao nhiêu tiền?
   es: ¿Cuánto pagaste?
+  en: How much did you pay?
 - Bình thường một trăm nghìn.
   es: Lo normal son cien mil.
+  en: Normally it's a hundred thousand.
 - Tôi đang học tiếng Việt.
   es: Estoy aprendiendo vietnamita.
+  en: I'm learning Vietnamese.
 - Anh chưa mặc cả được.
   es: Aún no te sale regatear.
+  en: You can't bargain yet.
 
 ex2:
 - Tôi muốn mua một cái [nón lá].
   es: Quiero comprar un sombrero de hoja.
+  en: I want to buy a nón lá.
 - Chị [trả] năm mươi nghìn à?
   es: ¿Pagaste cincuenta mil?
+  en: You paid fifty thousand?
 - Đắt! [Bình thường] tám mươi.
   es: ¡Caro! Lo normal son ochenta.
+  en: Expensive! Normally eighty.
 - Hôm nay tôi [đang] [mặc cả] ở chợ.
   es: Hoy estoy regateando en el mercado.
+  en: I'm bargaining at the market today.
 - Tôi chưa nói tiếng Việt [được].
   es: Aún no sé hablar vietnamita.
+  en: I can't speak Vietnamese yet.
 
 culture.es:
 El nón lá es sombrero de campo y de ciudad: sombra en la moto, en el mercado, en la foto. En los puestos para turistas el primer precio suele ir alto; mặc cả forma parte del trato, con sonrisa. Bajar un poco, no humillar: el precio final es un acuerdo, no una victoria. Lo normal son ochenta… si sonríes y has practicado.
+
+culture.en:
+The nón lá is a hat for the countryside and the city alike: shade on the motorbike, at the market, in the photo. At stalls for tourists the first price is often high; bargaining is part of the deal, done with a smile. Bring the price down a little, without humiliating the seller: the final price is an agreement, not a victory. The usual price is eighty… if you smile and have practised.
