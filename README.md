@@ -48,7 +48,10 @@ appendix; the interface is in Spanish too; Perfectionnement is complete too:
 70 lessons, an introduction, and an appendix with the grammar, a grammar index
 and the expressions; Mastery is complete too: 100 lessons with open tasks, an
 introduction, and an appendix with style and grammar, an index and the
-expressions), then Dutch for Italian speakers (Foundation is complete: 100
+expressions; since v1.18.2 Vietnamese speaks to English speakers too:
+Foundation is complete for them, with translations and notes rethought for
+English readers, figured pronunciation respelled for English readers with the
+same tone arrows, and its own book in English), then Dutch for Italian speakers (Foundation is complete: 100
 lessons of the Dutch of the Netherlands with translations and notes in
 Italian, figured pronunciation respelled for Italian readers, an introduction
 and an appendix with the grammar, a grammar index, the words and the

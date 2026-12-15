@@ -219,7 +219,11 @@ Italian→Spanish complete (Foundation, Perfectionnement, Mastery + books). Then
    lines of Foundation 1–13 filled), briefs, shared.md (Spanish-addressed Vietnamese lines made neutral: Foundation 100, Perfectionnement 13, Mastery 1, 66, 69, 99, 100),
    models Foundation 1–2, Perfectionnement 1, Mastery 1–2, runner config work/tools/addbase/vi-en.json (Spanish leak regex; Mastery overrides it so usted/del pass:
    run.py now reads a stage's own "leak"). Mastery 61 ex1 2–5 (Spanish where the Vietnamese belonged) fixed in content/vi too. Open Spanish-side faults: work/vi/en/followups.md.
-   Not started. On the go (user, 2026-12-15: go, after the v1.18.1 rebrand release): full auto, Foundation → v1.18.2, Perfectionnement → v1.18.3, Mastery + cohesion audit → v1.19.0 (runner: python3 -I work/tools/addbase/run.py . work/tools/addbase/vi-en.json <stage>).
+   Foundation (2026-12-15): English side of the 100 lessons merged (da8c586; every week checked, voices fixed in 25, 45;
+   71's «để anh lo» → «để cô lo»; Spanish-side fixes in 7, 8, 12), English book content/vi/appendix-foundation.en.txt by Opus
+   (prompt work/vi/en/book-prompt.md; it also fixed 19 examples, 114 lesson lists and 3 index rows of the Spanish book), released as v1.18.2.
+   Perfectionnement running from 2026-12-15.
+   Started (user, 2026-12-15: go, after the v1.18.1 rebrand release): full auto, Foundation → v1.18.2, Perfectionnement → v1.18.3, Mastery + cohesion audit → v1.19.0 (runner: python3 -I work/tools/addbase/run.py . work/tools/addbase/vi-en.json <stage>).
 5. **Later (user, 2026-12-05): Arabic and Russian** as new target languages; not scheduled. Typing is ready
    (src/keyboard.rs, v1.16.4: letter row, phonetic Latin keys for ru/ar, native layouts passed through).
    v1.16.5: on-screen keyboard, the system's layout asked (Windows, macOS, Linux desktops), Arabic display
