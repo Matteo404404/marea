@@ -439,3 +439,10 @@ Notes
 - trẻ con is "children" and bạn a bare "friends" (never "a child", "your friend"); đông is "crowded", not "people"; add no "please" for đi, no "that's right" for dạ vâng, no "us" for a bare họ báo.
 - Keep the tense of đã … rồi in the present ("the price is already clearly written"); a verb the Vietnamese has (xem in xem xong phim, phải chuẩn bị) stays in the English; xin is "ask for" in dialogue, notes and exercises.
 - Revision rules fit every row (chứ and cơ are particles, so "none of them asks" is false), and a closing line invents no object the lessons lack (no doorbell). A twist note says what the lines show (the guests stay longer, so they sleep less; nobody "stares").
+
+## Rules added after week 13 (lessons 85–91)
+
+- run is "shake" in every lesson (lesson 61), never "tremble"; kính gửi is "Dear Sir or Madam" (never "Dear Sirs", a calque of "muy señores míos"); chắc chắn is "bound to", never "definitely" in one lesson and "bound to" in another.
+- Add nothing the Vietnamese lacks ("isn't it?", "so" for a bare line, "some", "just"), and give a bare mà its sense ("but my head is in a muddle", not "and"); an address word that has no English use (Chúc chị may mắn, with chị spoken of in the next line) is dropped, not kept as "to you".
+- A note names no claim it cannot check ("a small craft for the bay", "it is said before an exam"), and a word keeps its fixed sense: do is "due to", việc "job" or "task", nghỉ "rest" or "take time off".
+- A revision table's examples are copied from the English of the dialogue as it stands after the review, and its rule never says "never change form" of a pattern that does (hết + noun). A speaker's line in a revision (refs) keeps the speaker the address words give (Em biết cháo của anh is "You know my porridge", said by anh).

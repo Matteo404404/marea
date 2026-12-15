@@ -6,38 +6,53 @@ bases: es en
 numeral: Bài thứ tám mươi sáu
 title: Chị ấy phỏng vấn
 title.es: Ella hace la entrevista
+title.en: She conducts the interview
 
 voices: f m f m f m f m f m m f m m
 
 dialogue:
 - Phỏng vấn xong chưa, sao lâu thế? Tôi đợi mãi giữa hành lang này.
   es: ¿Ya ha terminado la entrevista? ¿Por qué ha tardado tanto? Llevo esperando mucho rato en medio del pasillo.
+  en: Is the interview over yet? Why so long? I've been waiting for ages in the middle of this corridor!
 - Xong rồi. Căn phòng nhỏ, tôi khá hồi hộp, run cả tay.
   es: Ya ha terminado. La sala era pequeña y yo estaba bastante nervioso, con las manos temblando.
+  en: It's over. The room was small, and I was quite nervous; my hands were shaking.
 - Chị ấy hỏi gì, anh nói hết cho tôi nghe đi, đừng quên chi tiết nào nhé.
   es: ¿Qué te preguntó? Cuéntamelo todo, sin olvidar ningún detalle.
+  en: What did she ask? Tell me everything, and don't forget any details, OK?
 - Chị ấy hỏi tại sao tôi muốn việc này. Tôi nói thật lòng, chuyện này tôi nghĩ từ lâu rồi.
   es: Me preguntó por qué quiero este trabajo. Le dije la verdad: llevo tiempo pensándolo. (ella preguntar por-qué yo querer trabajo este)
+  en: She asked why I wanted this job. I answered honestly: I've been thinking about this for a long time.
 - Rồi sao?
   es: ¿Y luego?
+  en: And then?
 - Chị ấy bảo tôi ngồi xuống, rồi chị ấy mỉm cười.
   es: Me dijo que me sentara y luego sonrió. (ella mandar yo sentarse abajo)
+  en: She told me to sit down, and then she smiled.
 - Ngồi xuống, vậy là tốt rồi chứ, đúng không?
   es: ¿Que me sentara? Entonces va bien, ¿no?
+  en: Sit down? So that's already good, right?
 - Ừ. Rồi chị ấy hỏi tôi có thể bắt đầu ngày mai không.
   es: Sí. Y luego me preguntó si podía empezar mañana.
+  en: Yeah. Then she asked if I could start tomorrow.
 - Ngày mai bắt đầu, vậy là anh có việc làm rồi! Anh nói gì với chị ấy thế?
   es: ¡Empiezas mañana, así que ya tienes trabajo! ¿Qué le dijiste?
+  en: You start tomorrow, so you've already got a job! What did you say to her?
 - Tôi nói được, tôi hứa sẽ làm tốt, và cảm ơn chị ấy nữa.
   es: Dije que sí, y prometí que lo haría bien; además, le di las gracias. (yo decir poder)
+  en: I said I could, I promised I'd do well, and I thanked her too.
 - Chị ấy hỏi tôi có biết chị ấy không.
   es: Me preguntó si la conocía.
+  en: She asked me if I knew her.
 - Có à?
   es: ¿Y la conocías?
+  en: Did you?
 - Có.
   es: Sí.
+  en: I did.
 - Chị ấy là… chị tôi!
   es: ¡Ella es… mi hermana!
+  en: She's… my sister!
 
 notes.es:
 1. Hỏi + (persona) + pregunta: preguntar. Chị ấy hỏi tại sao tôi muốn việc này = me preguntó por qué quiero este trabajo. En estilo indirecto la pregunta queda casi igual: no hay «que» + subjuntivo. Tại sao / vì sao (lecciones 40, 50) siguen igual.
@@ -46,26 +61,44 @@ notes.es:
 4. Ngồi xuống: sentarse (ngồi, lección 3; xuống, lección 33: dirección «hacia abajo»). Frente a ngồi thôi (estar sentado): ngồi xuống marca el gesto de sentarse.
 5. Biết (lección 39): saber / conocer. Có biết chị ấy không = ¿la conoces? / ¿la conocía? El giro: la entrevistadora pregunta si la conoce… porque es su hermana.
 
+notes.en:
+1. Hỏi with a person and a question is "ask": Chị ấy hỏi tại sao tôi muốn việc này is "She asked why I wanted this job". The Vietnamese keeps muốn as it is; English moves the verb back to "wanted". Tại sao is "why" (lesson 44).
+2. A yes-or-no question keeps có … không when it is reported: Chị ấy hỏi tôi có thể bắt đầu ngày mai không is "She asked if I could start tomorrow". English uses "if" and moves "can" back to "could", while the Vietnamese question stays the same.
+3. Bảo + person + verb is "tell someone to do something": Chị ấy bảo tôi ngồi xuống is "She told me to sit down". The verb ngồi xuống does not change; English puts "to" before it.
+4. Ngồi is "sit" or "be sitting", as in ngồi đây (lesson 16), "sit here"; xuống adds the movement down, so ngồi xuống is "sit down".
+5. Biết is "know", and here it means knowing a person, as English "know" does too. Chị ấy hỏi tôi có biết chị ấy không is "She asked me if I knew her".
+6. The twist: he answers "I did" when asked if he knew her, and then reveals that the interviewer is his own sister.
+
 ex1:
 - Mẹ hỏi tôi có đói không.
   es: Mamá me preguntó si tenía hambre.
+  en: Mum asked me if I was hungry.
 - Bác sĩ bảo anh ấy nghỉ một tuần.
   es: El médico le dijo que descansara una semana.
+  en: The doctor told him to rest for a week.
 - Sếp hỏi tại sao tôi đến muộn.
   es: El jefe me preguntó por qué llegaba tarde.
+  en: The boss asked why I was late.
 - Anh ấy hỏi chị có biết nấu phở không.
   es: Él te preguntó si sabes hacer pho.
+  en: He asked you if you knew how to cook phở.
 - Bà bảo cháu ngồi xuống.
   es: La abuela le dijo al nieto que se sentara.
+  en: Grandma told her grandchild to sit down.
 
 ex2:
 - Bác sĩ [hỏi] tại sao anh ấy mệt.
   es: El médico preguntó por qué está cansado.
+  en: The doctor asked why he was tired.
 - Mẹ [bảo] tôi nghỉ một chút.
   es: Mamá me dijo que descansara un poco.
+  en: Mum told me to rest a little.
 - Anh ấy hỏi tôi [có thể] nghỉ hai ngày không.
   es: Él me preguntó si podía descansar dos días.
+  en: He asked me if I could rest for two days.
 - Mẹ hỏi tôi [có biết] bác sĩ không.
   es: Mamá me preguntó si conocía al médico.
+  en: Mum asked me if I knew the doctor.
 - Người ngồi ở bàn kia là… [bố tôi]!
   es: ¡La persona sentada en aquella mesa es… mi padre!
+  en: The person sitting at the table over there is… my dad!

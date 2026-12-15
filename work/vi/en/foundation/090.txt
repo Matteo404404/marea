@@ -6,38 +6,53 @@ bases: es en
 numeral: Bài thứ chín mươi
 title: Dễ như ăn cháo
 title.es: Pan comido
+title.en: A piece of cake
 
 voices: m f m m f m f m f m f m f m
 
 dialogue:
 - Chúc may mắn! Hy vọng mọi việc suôn sẻ nhé.
   es: ¡Buena suerte! Espero que todo salga bien.
+  en: Good luck! I hope everything goes smoothly, OK?
 - Cảm ơn. Anh cũng thi à, lâu rồi không gặp?
   es: Gracias. ¿Tú también te examinas? Hace tiempo que no nos vemos.
+  en: Thanks. You're sitting the exam too? It's been ages since we last met!
 - Thi. Cắn răng chịu thôi, có thắng hay không tính sau.
   es: Sí. Apretar los dientes y aguantar; ya veremos si gano. (morder diente aguantar)
+  en: I am. Just grit your teeth and bear it (bite teeth bear); whether we win or not, we'll see later.
 - Thi này dễ như ăn cháo, tôi chẳng sợ gì cả.
   es: Este examen es pan comido, no tengo miedo de nada. (examen este fácil como comer gachas)
+  en: This exam is a piece of cake (easy like eating porridge); I'm not scared of anything at all.
 - Anh nói nghe chắc thế. Thế sao anh run, nhìn tay anh xem?
   es: Lo dices con mucha seguridad. Entonces ¿por qué tiemblas? Mira cómo te tiembla la mano.
+  en: You sound so sure. So why are you shaking? Look at your hands!
 - Vì… cháo của anh bao giờ cũng cháy, nhất là khi anh vội.
   es: Porque… mis gachas siempre se queman, sobre todo cuando tengo prisa. (porque… gachas de hermano cuándo también quemarse)
+  en: Because… my porridge always burns, especially when I'm in a rush.
 - Em không run. Em bình tĩnh lắm, thật đấy.
   es: Yo no tiemblo. Estoy muy tranquila, de verdad.
+  en: I'm not shaking. I'm very calm, honestly.
 - Em nói vậy… trước khi mở đề, đợi xem đề ra sao đã.
   es: Dices eso… antes de abrir el examen, a ver cómo es.
+  en: You say that… before opening the paper, wait and see what it's like first.
 - Ừ, em không sợ đâu, chỉ hơi căng thẳng thôi mà.
   es: Sí, no tengo miedo, solo estoy un poco nerviosa.
+  en: Yeah, I'm not scared, I'm just a bit tense.
 - Được. Mình hít sâu, tập trung rồi nhìn đồng hồ.
   es: Vale. Respiramos hondo, nos concentramos y miramos el reloj.
+  en: Fine. We take a deep breath, focus, then look at the clock.
 - Ừ, từ từ thôi, tránh vội vàng, mình còn thời gian mà.
   es: Sí, con calma, nada de prisas, todavía tenemos tiempo.
+  en: Yeah, slowly does it, no rushing. We still have time.
 - Một, hai… ba, nào bắt đầu thôi!
   es: Uno, dos… tres, ¡vamos allá!
+  en: One, two… three, come on, let's start!
 - Mở đề! Cả phòng im phăng phắc.
   es: ¡Abrimos el examen! Toda la sala se queda en silencio.
+  en: Open the paper! The whole room is dead silent.
 - Đề khó quá!
   es: ¡El examen es demasiado difícil!
+  en: The paper's so hard!
 
 notes.es:
 1. Chúc may mắn: desear suerte (chúc = desear / felicitar; may mắn = suerte). Como «¡buena suerte!» antes de un thi (lección 12).
@@ -46,26 +61,43 @@ notes.es:
 4. Cháy: quemarse (la comida). Cháo … cháy = las gachas se queman. Bao giờ cũng (lección 55: lúc nào cũng): siempre. El chiste: dice que el examen es pan comido (fácil como comer gachas)… pero sus gachas siempre se le queman.
 5. Đề: el enunciado / el examen escrito (la hoja de preguntas). Mở đề = abrir el examen. Hít sâu: respirar hondo (hít = aspirar; sâu = hondo / profundo). Run (lección 61) vuelve: temblar de nervios. El giro: ella no tiembla… hasta abrir el examen; ¡demasiado difícil!
 
+notes.en:
+1. Chúc may mắn is "Good luck": chúc is "wish" and may mắn is "luck".
+2. Cắn răng chịu thôi is "grit your teeth and bear it": cắn răng is "clench the teeth", chịu is "put up with", and the phrase means there is no other choice.
+3. Dễ như ăn cháo is "a piece of cake", literally "as easy as eating rice porridge": dễ is "easy", như is "as", and cháo is "rice porridge".
+4. Cháy is "burn", as food scorches in a pan, and bao giờ cũng is "always": cháo của anh bao giờ cũng cháy is "my porridge always burns", said by him about himself.
+5. Đề is "exam paper", the sheet of questions, and mở đề is "open the paper". Hít sâu is "take a deep breath": hít is "breathe in", and sâu is "deep". Run is "shake", here with nerves (lesson 61). The twist: she says she is not shaking, but once the paper is open he says it is far too hard.
+
 ex1:
 - Chúc chị may mắn! Mai chị ấy thi.
   es: ¡Buena suerte! Mañana ella se examina.
+  en: Good luck! She sits the exam tomorrow.
 - Cắn răng chịu thôi. Không còn cách nào!
   es: Apretar los dientes y aguantar. ¡No hay otra!
+  en: Grit your teeth and bear it. There's no other way!
 - Bài này dễ như ăn cháo.
   es: Este ejercicio es pan comido.
+  en: This exercise is a piece of cake.
 - Cháo của anh ấy bao giờ cũng cháy.
   es: Sus gachas siempre se queman.
+  en: His porridge always burns.
 - Mình hít sâu trước khi mở đề.
   es: Respiramos hondo antes de abrir el examen.
+  en: We take a deep breath before opening the paper.
 
 ex2:
 - Mai chị ấy thi, mình [chúc] chị ấy [may mắn].
   es: Mañana ella se examina, le deseamos buena suerte.
+  en: She sits the exam tomorrow, and we wish her good luck.
 - Việc này [dễ như ăn cháo].
   es: Esto es pan comido.
+  en: This job is a piece of cake.
 - Sao anh ấy [run]? Vì đề khó quá!
   es: ¿Por qué tiembla él? ¡Porque el examen es demasiado difícil!
+  en: Why is he shaking? Because the paper is so hard!
 - Trước khi [mở đề], chị ấy hít sâu.
   es: Antes de abrir el examen, ella respira hondo.
+  en: Before opening the paper, she takes a deep breath.
 - Mai đề [dễ] hơn.
   es: Mañana el examen es más fácil.
+  en: Tomorrow's paper is easier.
