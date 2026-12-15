@@ -6,29 +6,40 @@ bases: es en
 numeral: Bài thứ mười tám
 title: Theo bụng tôi
 title.es: Según mi estómago
+title.en: Going by my stomach
 voices: m f m f f m f m f m
 
 dialogue:
 - Trời lạnh, mấy giờ rồi nhỉ? Tôi quên mang áo rồi.
   es: Hace frío, ¿qué hora es ya, eh? Olvidé traer la ropa de abrigo. (tiempo frío, cuántas hora ya ¿eh?)
+  en: It's cold. What time is it already, I wonder? I've forgotten to bring a jacket (weather cold, how many hours already isn't it?).
 - Đồng hồ nào đúng?
   es: ¿Qué reloj da la hora bien? (reloj cuál correcto)
+  en: Which clock is right (clock which right)?
 - Đồng hồ treo tường đúng. Nó treo dưới cửa sổ. Cả nhà đều thấy nó.
   es: El reloj de pared da bien. Está colgado debajo de la ventana. Toda la familia lo ve. (reloj colgar pared correcto. él colgar debajo ventana)
+  en: The wall clock is right. It hangs below the window. The whole family sees it (clock hang wall right. it hang below window).
 - Điện thoại tôi chậm năm phút. Tôi hay quên chỉnh giờ lại.
   es: Mi teléfono atrasa cinco minutos. Siempre se me olvida ponerlo en hora. (teléfono yo lento cinco minuto)
+  en: My mobile is five minutes slow. I often forget to reset the time (mobile I slow five minutes).
 - Tôi ghét đồng hồ chậm!
   es: ¡Odio los relojes atrasados! (yo odiar reloj lento)
+  en: I hate slow clocks (I hate clock slow)!
 - Thì theo đồng hồ treo tường. Nhìn nó là biết giờ.
   es: Entonces nos guiamos por el de pared. Con mirarlo basta para saber la hora. (entonces según reloj colgar pared)
+  en: Then go by the wall clock. Look at it and you'll know the time (then by clock hang wall).
 - Anh theo đồng hồ nào?
   es: ¿Tú te guías por qué reloj? (hermano mayor según reloj cuál)
+  en: Which clock do you go by (you by clock which)?
 - Tôi theo bụng! Bụng tôi luôn đúng.
   es: ¡Yo me guío por el estómago! Mi estómago siempre acierta. (yo según estómago)
+  en: I go by my stomach! My stomach is always right (I by stomach).
 - Bụng đúng à?
   es: ¿El estómago da bien? (estómago correcto ¿eh?)
+  en: Your stomach's right, is it (stomach right eh)?
 - Lúc nào cũng đói. Lúc nào cũng muốn ăn trưa!
   es: Siempre tiene hambre. ¡Siempre quiere comer! (cualquier momento también hambre. cualquier momento también querer comer mediodía)
+  en: It's always hungry. It always wants lunch (any moment also hungry. any moment also want eat midday)!
 
 notes.es:
 1. Trời lạnh: hace frío (lạnh = frío; trời = el tiempo). Dưới: debajo de (dưới cửa sổ = debajo de la ventana). Ghét: odiar (tôi ghét = yo odio).
@@ -39,26 +50,45 @@ notes.es:
 6. Bụng: barriga / estómago. Đói: tener hambre. Ăn trưa: comer (al mediodía) / almorzar. Trưa = mediodía.
 7. Lúc nào cũng: siempre / en cualquier momento (lúc nào = en qué momento; cũng = también, y juntos dan «siempre»). El giro: da igual el reloj; el estómago marca mediodía todo el día.
 
+notes.en:
+1. Trời lạnh is "it's cold", literally "the weather cold"; trời is "the weather" or "the sky". Dưới is "below" or "under": dưới cửa sổ is "below the window". Ghét is "hate": tôi ghét is "I hate".
+2. Nào after a noun means "which", out of several: đồng hồ nào đúng? is "which clock is right?" The same pattern came in phòng nào (lesson 9) and người nước nào (lesson 4).
+3. Đúng is "right", the correct time. Chậm is "slow" (lesson 17), and nhanh (lesson 11) is "fast" for a clock. Đồng hồ treo tường is "wall clock", literally "clock hung on the wall".
+4. Điện thoại is "mobile" (American: "cell phone"). Điện thoại tôi chậm năm phút is "my mobile is five minutes slow".
+5. Thì at the start of a reply means "then": Thì theo đồng hồ treo tường is "then go by the wall clock". Theo is "go by" or "according to".
+6. Bụng is "stomach", or "belly" in everyday talk. Đói is "hungry". Trưa is "midday", and ăn trưa is "have lunch".
+7. Lúc nào cũng is "always": lúc nào is "at what time", and cũng (lesson 4, "too") turns the pair into "always". The twist: it does not matter which clock is right, because his stomach says lunchtime all day.
+
 ex1:
 - Điện thoại này đúng.
   es: Este teléfono da bien la hora.
+  en: This mobile is right.
 - Điện thoại chị nhanh năm phút.
   es: Tu teléfono adelanta cinco minutos.
+  en: Your mobile is five minutes fast.
 - Thì theo điện thoại tôi.
   es: Entonces nos guiamos por mi teléfono.
+  en: Then go by my mobile.
 - Bụng tôi đói quá!
   es: ¡Tengo mucha hambre!
+  en: My stomach is so hungry!
 - Em lúc nào cũng mệt.
   es: Siempre estoy cansada.
+  en: I'm always tired.
 
 ex2:
 - Điện thoại [nào] nhanh?
   es: ¿Qué teléfono va adelantado?
+  en: Which mobile is fast?
 - Đồng hồ nhà tôi [treo] dưới cửa sổ.
   es: El reloj de mi casa cuelga debajo de la ventana.
+  en: The clock in my house hangs below the window.
 - Đồng hồ treo tường [nhanh] hai phút.
   es: El reloj de pared va dos minutos adelantado.
+  en: The wall clock is two minutes fast.
 - [Thì] ăn trưa [theo] điện thoại tôi.
   es: Entonces comemos según mi teléfono.
+  en: Then have lunch by my mobile.
 - Bụng tôi [đói], tôi muốn [ăn] cơm.
   es: Tengo hambre, quiero comer arroz.
+  en: My stomach is hungry, I want to have a meal.

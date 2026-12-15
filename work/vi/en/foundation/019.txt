@@ -6,25 +6,34 @@ bases: es en
 numeral: Bài thứ mười chín
 title: Một cốc, một việc
 title.es: Una taza por tarea
+title.en: One cup, one task
 voices: m f m f m f m f
 
 dialogue:
 - Hôm nay nhiều việc quá! Sáng nay tôi phải ký hai tờ giấy. Tôi chưa kịp ăn sáng nữa.
   es: ¡Hoy hay demasiado trabajo! Esta mañana tengo que firmar dos documentos. Ni siquiera he desayunado todavía. (hoy mucho trabajo demasiado. mañana-hoy yo deber firmar dos hoja papel)
+  en: There's so much work today! This morning I have to sign two sheets of paper. I haven't had time for breakfast yet (today much work too much. morning today I must sign two sheet paper).
 - Anh làm mấy việc? Việc nào gấp?
   es: ¿Cuántas tareas haces? ¿Cuál es la más urgente? (hermano mayor hacer cuántas tarea. tarea cuál urgente)
+  en: How many tasks are you doing? Which task is urgent (you do how many tasks. task which urgent)?
 - Ba việc. Chưa xong việc nào. Trưởng phòng muốn xong trước trưa. Ký giấy trước đã.
   es: Tres. Aún no he terminado ninguna. El jefe de departamento quiere todo antes del mediodía. Primero, firmar los papeles. (tres tarea. aún-no terminar tarea cuál. jefe departamento querer terminar antes mediodía)
+  en: Three. I haven't finished any yet. The head of department wants them finished before midday. I'll sign the papers first.
 - Uống cà phê đi. Nghỉ một chút đi. Chỉ mười phút thôi.
   es: Toma un café. Descansa un poco. Solo diez minutos. (beber café ir. descansar un poco ir)
+  en: Go on, have a coffee. Take a short break. It's only ten minutes.
 - Không kịp. Tôi còn phải nhắn cho khách. Khách đang đợi tin tôi.
   es: No me da tiempo. Todavía tengo que mandar un mensaje a un cliente. El cliente espera mi respuesta. (no alcanzar. yo aún tener que mandar mensaje a cliente)
+  en: I haven't got time. I still have to send a message to a client. The client is waiting for word from me.
 - Không kịp? Anh uống ba cốc rồi!
   es: ¿No te da tiempo? ¡Ya te has tomado tres tazas! (no alcanzar? hermano mayor beber tres vaso ya)
+  en: No time? You've already had three cups (you drink three cup already)!
 - Ba cốc?
   es: ¿Tres tazas?
+  en: Three cups?
 - Một cốc, một việc!
   es: ¡Una taza por tarea! (un vaso, una tarea)
+  en: One cup, one task!
 
 notes.es:
 1. Hôm nay: hoy. (Nay lo viste en tối nay, lección 13; hôm nay es el día de hoy entero.)
@@ -36,29 +45,52 @@ notes.es:
 7. Kịp: llegar a tiempo / dar tiempo. Không kịp = no me da tiempo (para el café… o para lo que sea). Nhắn: mandar un mensaje (nhắn cho khách = mandarle un mensaje a un cliente).
 8. Cốc: vaso / taza (medida para bebidas, en el norte). Ba cốc cà phê = tres cafés. Un número + cốc + bebida. El giro: no le da tiempo a tomar un café… y ya lleva tres, uno por tarea.
 
+notes.en:
+1. Hôm nay is "today". Nay means "this", as in tối nay (lesson 13, "tonight").
+2. Sáng nay is "this morning". Ký is "sign". Tờ is the classifier for sheets of paper: hai tờ giấy is "two sheets of paper". English has the same idea in "a sheet of paper".
+3. Nhiều … quá: nhiều is "a lot", and quá after an adjective or noun means "so" or "too", as in rộng quá (lesson 9). Hôm nay nhiều việc quá! is "there's so much work today!" Việc is "work", "task" or "matter".
+4. Gấp is "urgent". Việc nào gấp? is "Which task is urgent?" Nào after a noun means "which", as in lesson 18.
+5. Chưa is "not yet" and xong is "finish": chưa xong is "not finished yet". After a negative, việc nào means "any task": chưa xong việc nào is "I haven't finished any task yet". Rồi is the opposite: uống ba cốc rồi is "already had three cups". Trưởng phòng is "head of department". Trước trưa is "before midday" (trưa, lesson 18).
+6. Cà phê is "coffee", from French café, one of the everyday words Vietnamese took from French. Uống cà phê đi: the đi at the end urges, as in Chúng ta đi ăn cơm đi! (lesson 8). Nghỉ một chút is "have a short break"; chút is "a little".
+7. Kịp means "in time": không kịp is "I haven't got time", that is, "I can't make it in time". Nhắn is "send a message": nhắn cho khách is "send a message to a client".
+8. Cốc is the measure for drinks in the north, translated "cup" in this lesson: ba cốc cà phê is "three cups of coffee". English has the same kind of measure: "a cup of tea". The twist: he has no time for a coffee, yet he has had three, one for each task.
+
 ex1:
 - Tuần này tôi nhiều việc.
   es: Esta semana tengo mucho trabajo.
+  en: I have a lot of work this week.
 - Em chưa xong việc này.
   es: Aún no he terminado esta tarea.
+  en: I haven't finished this task yet.
 - Chúng ta uống cà phê đi!
   es: ¡Vamos a tomar un café!
+  en: Let's have a coffee!
 - Chị uống hai cốc rồi.
   es: Ya te has tomado dos tazas.
+  en: You've already had two cups.
 - Tôi không kịp đi chợ.
   es: No me da tiempo de ir al mercado.
+  en: I haven't got time to go to the market.
 
 ex2:
 - Chị có [nhiều] việc [không]?
   es: ¿Tienes mucho trabajo?
+  en: Do you have a lot of work?
 - Bốn việc, tôi [xong] hai việc [rồi].
   es: Cuatro tareas, ya he terminado dos.
+  en: Four tasks, I've finished two already.
 - Tôi muốn uống [cà phê] sáng nay.
   es: Esta mañana quiero tomar café.
+  en: I want to have a coffee this morning.
 - Hôm nay tôi không [kịp] ăn trưa.
   es: Hoy no me da tiempo de almorzar.
+  en: I haven't got time to have lunch today.
 - Em uống bốn [cốc] nước rồi!
   es: ¡Ya has bebido cuatro vasos de agua!
+  en: You've already had four cups of water!
 
 culture.es:
 El café de Hanói es fuerte y corto. Cà phê đen es solo, bien cargado; cà phê sữa đá lleva leche condensada y hielo: dulce, frío y muy de la ciudad. Se pide «một cốc» en el quán; a menudo el filtro metálico (phin) gotea despacio sobre el vaso. No es un café para beber de prisa… aunque hoy él no tenga tiempo.
+
+culture.en:
+Hanoi coffee is strong. Cà phê đen is black; cà phê sữa đá has condensed milk and ice: sweet, cold and very typical of the city. At a stall you order một cốc, and often the metal filter (phin) drips slowly into the cup. It is not a coffee to drink in a hurry, even though he has no time today.

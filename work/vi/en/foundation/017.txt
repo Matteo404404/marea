@@ -6,29 +6,40 @@ bases: es en
 numeral: Bài thứ mười bảy
 title: Cửa hàng mở rồi!
 title.es: ¡La tienda ya está abierta!
+title.en: The shop's already open!
 voices: f m f m f m f m f m
 
 dialogue:
 - Buổi sáng đẹp nhỉ! Tôi thích đi chợ vào buổi sáng.
   es: ¡Qué buena mañana, eh! Me gusta ir al mercado por la mañana. (parte-del-día mañana bonita ¿eh!)
+  en: What a lovely morning, isn't it! I like going to the market in the morning.
 - Bây giờ là mấy giờ?
   es: ¿Qué hora es? (ahora es cuántas hora)
+  en: What time is it (now is how many hours)?
 - Tám giờ kém mười. Còn sớm lắm.
   es: Las ocho menos diez. Todavía es muy temprano. (ocho hora menos diez)
+  en: Ten to eight. It's still very early.
 - Cửa hàng mở lúc mấy giờ?
   es: ¿A qué hora abre la tienda? (tienda abrir a cuántas hora)
+  en: What time does the shop open (shop open at how many hours)?
 - Lúc tám giờ. Đúng giờ lắm.
   es: A las ocho. Muy puntual. (a ocho hora)
+  en: At eight o'clock. Very punctual.
 - Vậy còn mười phút. Tôi đợi ở đây một lát. Không sao, tôi đợi được.
   es: Entonces quedan diez minutos. Espero aquí un momento. No pasa nada, puedo esperar. (así aún diez minuto. yo esperar aquí un momento)
+  en: Then there are ten minutes left. I'll wait here for a moment. No problem, I can wait.
 - Đồng hồ anh chậm! Anh xem lại đi.
   es: ¡Tu reloj va atrasado! Mira otra vez. (reloj hermano mayor lento. hermano mayor mirar lại ir)
+  en: Your watch is slow! Have another look.
 - Vậy à? Tôi không biết đồng hồ tôi chậm. Tôi hay xem nó buổi sáng.
   es: ¿Ah, sí? No sabía que mi reloj iba atrasado. Lo miro cada mañana. (así ¿eh? yo no saber reloj yo lento)
+  en: Is that so? I didn't know my watch was slow. I often look at it in the morning.
 - Bây giờ là tám giờ mười.
   es: Ahora son las ocho y diez. (ahora es ocho hora diez)
+  en: It's ten past eight now.
 - Cửa hàng mở rồi!
   es: ¡La tienda ya está abierta! (tienda abrir ya)
+  en: The shop's already open!
 
 notes.es:
 1. Bây giờ: ahora. Mấy giờ?: ¿qué hora? Bây giờ là mấy giờ? = ¿qué hora es? Giờ: hora.
@@ -40,29 +51,52 @@ notes.es:
 7. Rồi después del verbo: ya (lo viste en la secuencia đi thẳng, rồi rẽ trái de la lección 10; aquí cierra la acción: mở rồi = ya ha abierto). El giro: creía que faltaban diez minutos… y la tienda ya está abierta.
 8. Buổi sáng: la mañana (buổi = parte del día). Buổi sáng đẹp nhỉ! = ¡qué buena mañana, eh!
 
+notes.en:
+1. Bây giờ is "now". Bây giờ là mấy giờ? is "What time is it?", literally "now is how many hours". Giờ is "hour" or "o'clock".
+2. In the north "to", in telling the time, is kém: tám giờ kém mười is "ten to eight". "Half past" is rưỡi: tám giờ rưỡi is "half past eight". The minutes come after the hour: tám giờ mười is "ten past eight". Phút (minute) is in lesson 10.
+3. Cửa hàng is "shop" and mở is "open" (the verb). Lúc with a time is "at": Cửa hàng mở lúc mấy giờ? is "What time does the shop open?", and lúc tám giờ is "at eight o'clock".
+4. Vậy is "then" here. Còn with a time means "left": vậy còn mười phút is "then there are ten minutes left".
+5. Đợi means "wait", as chờ does (lesson 1). Một lát is "a moment", and lát is a short while: Tôi đợi ở đây một lát is "I'll wait here for a moment".
+6. Đồng hồ is "watch" or "clock". Chậm is "slow", the opposite of nhanh (lesson 11), "fast": đồng hồ anh chậm is "your watch is slow".
+7. Rồi after a verb means "already", the action now done: mở rồi is "already open". In lesson 10 the same word in đi thẳng, rồi rẽ trái meant "then"; the place in the sentence shows which. The twist: he thought there were ten minutes left, and the shop is already open.
+8. Buổi sáng is "the morning": buổi means "part of the day", as in chào buổi sáng (lesson 1). Buổi sáng đẹp nhỉ! is "What a lovely morning, isn't it!"
+
 ex1:
 - Bây giờ là chín giờ rưỡi.
   es: Ahora son las nueve y media.
+  en: It's half past nine now.
 - Chợ mở lúc năm giờ.
   es: El mercado abre a las cinco.
+  en: The market opens at five.
 - Đồng hồ tôi chậm năm phút.
   es: Mi reloj atrasa cinco minutos.
+  en: My watch is five minutes slow.
 - Vậy còn hai mươi phút.
   es: Entonces quedan veinte minutos.
+  en: Then there are twenty minutes left.
 - Cửa hàng mở lúc tám giờ kém mười.
   es: La tienda abre a las ocho menos diez.
+  en: The shop opens at ten to eight.
 
 ex2:
 - Chợ mở lúc [mấy] giờ?
   es: ¿A qué hora abre el mercado?
+  en: What time does the market open?
 - Chín giờ [kém] năm.
   es: Las nueve menos cinco.
+  en: Five to nine.
 - Quán phở [mở] lúc bảy giờ.
   es: El puesto de pho abre a las siete.
+  en: The phở stall opens at seven.
 - [Lúc] chín giờ, anh đi chợ.
   es: A las nueve vas al mercado.
+  en: At nine o'clock you go to the market.
 - Đồng hồ chị [nhanh] quá!
   es: ¡Tu reloj va muy adelantado!
+  en: Your watch is so fast!
 
 culture.es:
 En Hanói muchas tiendas y quán abren temprano (hacia las siete o las ocho) y a mediodía cierran un rato para comer. Por la tarde vuelven a abrir. Si llegas a las ocho menos diez a una tienda que abre a las ocho, a veces el dueño ya está dentro… y tu reloj, no.
+
+culture.en:
+In Hanoi many shops and stalls open early, around seven or eight, and at midday many close for a while to eat. They open again in the afternoon. If you arrive at ten to eight at a shop that opens at eight, the owner is sometimes already inside, and your watch is the one that is wrong.

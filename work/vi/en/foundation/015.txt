@@ -6,27 +6,37 @@ bases: es en
 numeral: Bài thứ mười lăm
 title: Gia đình nhỏ nhỉ!
 title.es: ¡Qué familia tan pequeña!
+title.en: What a small family, isn't it!
 voices: m f m f m f m f m
 
 dialogue:
 - Đây là bố tôi. Ông ấy kể chuyện hay. Tối nào chúng tôi cũng ngồi nghe, và ông rất vui.
   es: Este es mi padre. Él cuenta bien las historias. Todas las noches nos sentamos a escucharlo, y él está muy contento. (aquí es padre yo. él contar historia bien)
+  en: This is my father. He tells stories well. Every night we sit and listen, and he is very happy (this is father I. he tell story well).
 - Còn người này?
   es: ¿Y esta persona?
+  en: And this person?
 - Đây là mẹ tôi. Còn đây là em gái tôi.
   es: Esta es mi madre. Y esta es mi hermana menor. (aquí es madre yo. y aquí es hermana-menor yo)
+  en: This is my mother. And this is my younger sister (this is mother I. and this is younger sister I).
 - Anh có mấy anh chị em?
   es: ¿Cuántos hermanos tienes? (hermano mayor hay cuántos hermano-mayor hermana-mayor hermano-menor)
+  en: How many siblings do you have (you have how many siblings)?
 - Tôi có hai em: một em gái, một em trai. Hai em tôi đều sống ở Hà Nội. Chúng tôi hay ăn cơm với nhau.
   es: Tengo dos hermanos menores: una hermana y un hermano. Los dos viven en Hanói. Solemos comer juntos. (yo hay dos hermanos menores: una hermana-menor, un hermano-menor. los dos ambos vivir en Hanói. nosotros a menudo comer juntos)
+  en: I have two younger siblings: a younger sister and a younger brother. Both of them live in Hanoi. We often have meals together (I have two younger: one younger sister, one younger brother. both of them live Hanoi. we often eat meal together).
 - Gia đình nhỏ nhỉ!
   es: ¡Qué familia tan pequeña, eh! (familia pequeña ¿eh!)
+  en: What a small family, isn't it (family small isn't it)!
 - Nhỏ?
   es: ¿Pequeña?
+  en: Small?
 - Còn bố anh có mấy anh chị em?
   es: ¿Y tu padre cuántos hermanos tiene? (y padre hermano mayor hay cuántos hermano-mayor hermana-mayor hermano-menor)
+  en: And how many siblings does your father have (and father you have how many siblings)?
 - Bố tôi có chín anh chị em!
   es: ¡Mi padre tiene nueve hermanos! (padre yo hay nueve hermano-mayor hermana-mayor hermano-menor)
+  en: My father has nine siblings! (father I have nine siblings)
 
 notes.es:
 1. Bố: padre. Mẹ: madre. En el norte estas son las formas habituales; la nota de cultura dice cómo suenan en el sur. Đây là bố tôi = este es mi padre (của no hace falta con parentesco cercano: bố tôi, mẹ tôi, como nhà tôi en la lección 6).
@@ -38,29 +48,52 @@ notes.es:
 7. Nhỉ: ¿eh? / ¿verdad? (partícula al final, busca acuerdo, más suave que nhé de la lección 13). Gia đình nhỏ nhỉ! = ¡qué familia tan pequeña, eh! Gia đình: familia.
 8. Chín: nueve (el número ya asomó en la lista de la lección 11; aquí lo usas de verdad). El giro: la familia de él es pequeña… la de su padre, no.
 
+notes.en:
+1. Bố is "father" and mẹ is "mother". These are the northern words; the culture note gives the southern ones. Đây là bố tôi is "this is my father". Close family needs no của (of) between the words: bố tôi, mẹ tôi, as in nhà tôi (my house, lesson 6).
+2. Kể chuyện is "to tell stories" (kể is "tell", chuyện is "story" or "matter"). Ông ấy kể chuyện hay is "he tells stories well". Ông ấy is "he" for an older man, said about him, not to him.
+3. Em gái is "younger sister" and em trai is "younger brother". Gái and trai mark the sex; em marks that the person is younger than the speaker. Anh chị em is the whole group of brothers and sisters, older and younger, not split by sex: Anh có mấy anh chị em? is "How many siblings do you have?"
+4. Có here means "have" (you met it as "there is" in Có bốn phòng, lesson 9). The verb never changes for the person: tôi có, bố tôi có. English changes "have" to "has" for he, she and it.
+5. Mấy means "how many" and goes before its noun, as in Có mấy phòng? (lesson 9). Here it counts people: mấy anh chị em.
+6. Đều means "both" with two people and "all" with more: Hai em tôi đều sống ở Hà Nội is "both of my younger siblings live in Hanoi". Sống ở is "live in".
+7. Nhỉ at the end asks the listener to agree: "isn't it?". Gia đình nhỏ nhỉ! is "What a small family, isn't it!" Gia đình is "family".
+8. Chín is "nine". The number came up in the list of lesson 11, and here it is used in a sentence. The twist: his family is small, his father's is not.
+
 ex1:
 - Đây là em trai tôi.
   es: Este es mi hermano menor.
+  en: This is my younger brother.
 - Tôi có một em trai.
   es: Tengo un hermano menor.
+  en: I have one younger brother.
 - Chị có mấy em?
   es: ¿Cuántos hermanos menores tienes?
+  en: How many younger siblings do you have?
 - Gia đình tôi nhỏ.
   es: Mi familia es pequeña.
+  en: My family is small.
 - Mẹ tôi kể chuyện hay.
   es: Mi madre cuenta bien las historias.
+  en: My mother tells stories well.
 
 ex2:
 - Em [gái] tôi sống ở Hà Nội.
   es: Mi hermana menor vive en Hanói.
+  en: My younger sister lives in Hanoi.
 - Gia đình tôi có [bốn] người.
   es: Mi familia tiene cuatro personas.
+  en: My family has four people.
 - Mẹ anh có [mấy] em gái?
   es: ¿Cuántas hermanas menores tiene tu madre?
+  en: How many younger sisters does your mother have?
 - Em trai tôi [và] em gái tôi [đều] ở nhà.
   es: Mi hermano y mi hermana están los dos en casa.
+  en: My younger brother and my younger sister are both at home.
 - Nhà bố tôi rộng [nhỉ]!
   es: ¡Qué grande es la casa de mi padre, eh!
+  en: My father's house is big, isn't it!
 
 culture.es:
 En el norte se dice bố y mẹ para padre y madre. En el sur lo habitual es ba y má (mismas personas, otras palabras). Si oyes ba / má en una película sureña, es exactamente «papá / mamá». En Hanói, con la foto familiar en la mano, oirás bố tôi, mẹ tôi.
+
+culture.en:
+In the north bố and mẹ mean father and mother. In the south the usual words are ba and má: the same people, other words. If you hear ba or má in a film set in the south, it means exactly "Dad" or "Mum". In Hanoi, with the family photo in your hand, you will hear bố tôi and mẹ tôi.

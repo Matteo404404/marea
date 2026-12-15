@@ -365,3 +365,11 @@ Notes
 - "(lesson N)" is the first dialogue line: vâng is lesson 1 (lesson 5 only explains it), cũng is lesson 4, not 6 as in notes.es. Revision tables quote only forms the dialogues of lessons 1–13 have (ông ấy is first in lesson 15).
 - Sound notes name the sign and its English figure (final nh is ï + ñ, ươ is ư gliding into ơ), never a spelling remark or an unchecked "softer"; a nặng tone is "the nặng tone", not "one is nặng".
 - Keep the order of the file: aside.en goes after aside.es. A twist line names the speaker the dialogue gives (voices m: "he"), and a revision intro says "address by age", not between siblings.
+
+## Rules added after week 3 (lessons 15–21)
+
+- Add nothing the Vietnamese lacks: no "everything", "just", "can see", "and" between ex2 clauses ("wants them finished", not "wants everything done"). Two Vietnamese words never share one English word: buồn quá is "how sad" (tiếc quá is "what a pity"), tin is "word" where nhắn is "message", and đóng and diễn get different English in the text and in the brackets.
+- A literal bracket goes before the final ? or !, holds the Vietnamese words only, and has no ?, ! or "eh" of its own: "Is he really that good (good really)?", "I hate slow clocks (I hate clock slow)!". Drop nhỉ in a musing line ("What time is it already, I wonder?"), keep "isn't it" for agreement.
+- A lesson-19-style measure word keeps one English word through dialogue, exercises and culture (cốc is "cup" throughout, never "glass" in one place); a title never carries a bare Vietnamese address word ("I'm sorry!", not "Sorry, chị!").
+- A note quotes the form the dialogue has (uống ba cốc rồi, not uống rồi) and names only forms of its own lesson (no tiếng Anh, no gọi bằng); a revision never promises what comes next ("tomorrow, lesson 22", "come later in the course").
+- Culture sentences keep the facts and drop the Spanish joke's wording: say plainly what the watch or the owner does.
