@@ -388,3 +388,10 @@ Notes
 - A twist note says what the dialogue says, in both branches ("if he does meet someone, it takes an hour"); a note never claims "English has no equivalent" (for ạ), and cuts a contrast it cannot check (lúc đó / hồi đó).
 - A revision table quotes only forms of the dialogues of the lessons it cites (or of its own dialogue): ra and sang are not in any dialogue before 36, so they stay out; "(a chục)" is Vietnamese as English, write "(ten)".
 - A culture line takes the fact, not the Spanish wording ("en cada barrio", "puentes largos"): say "all over the city", "long holidays".
+
+## Rules added after week 6 (lessons 36–42)
+
+- Check who speaks before choosing a pronoun: a speaker who calls herself chị or anh says "me" (bố hay lo cho chị is "worries about me"), and the speaker of "Thế em nghĩ sao?" is the one who calls the other em. Add no vocative the Vietnamese lacks ("Yes, Grandma" for a bare Vâng ạ).
+- Final thế is "this" or has no word ("this late", "What form is it?"), never ", then" or "so"; initial thế is "so", thế thì "then", trước tiên "to start with", trước "first", đã "first" only at the end of a clause, mong "wish" and hy vọng "hope" in every lesson.
+- Keep phải ("Why do you have to hide it?"), the fixed English of each word (sạch is "clean", đường is "road" in culture too, đi bộ is "walk", mê is "love") and add nothing: no "Please" next to nhé, no "that's all" for thôi, no "always" for hay, no "can you" for a bare request.
+- A note quotes only forms of its own lesson (no tại sao or vì sao in lesson 40), does not call a hybrid pair a single English word (hết is "completely", not "through"), and never states a Spanish joke as a custom (big nem "disappear first", a "ritual").
