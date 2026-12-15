@@ -7,3 +7,4 @@
 - vi Foundation 8 notes.es «cũng (lección 6)» and 12 notes.es «Vâng (lección 5)»: wrong lesson numbers (cũng is first in lesson 4, vâng in lesson 1). Found by the week 2 review, 2026-12-15; fix in the working copies before the Foundation merge.
 - vi Foundation 16 and 17 culture.es: unverified claims (people correct it with a smile; many shops close at midday), kept in the English side too. Check before the merge.
 - vi Foundation 22 line 10 es «mi media decena» where the Vietnamese says «của chị» (yours, the older woman's). Spanish side; fix before the merge. Foundation 25: voices line had line 15 as f (the customer, a man, says «Ớt… ít thôi»): FIXED in the working copy (f m … m m m), 2026-12-15.
+- vi Foundation 45 voices: lines 6–10 were shifted (the clerk reads the scale and proposes a lighter bag, the passenger explains coffee and hat): FIXED in the working copy, m f f m f f m f m f f m f m f, 2026-12-15.
