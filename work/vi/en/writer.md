@@ -432,3 +432,10 @@ Notes
 - Do not invent a sense for a word (đám in đám cưới is not "crowd"; Tây Ban Nha is not a note for Tây "Western"), and keep an address word's role as the lines show it: check who says em and anh before choosing "I" or "you" in ex2.
 - A concession line about the future is "even if" (Even if it rains, we come too), about the past or present "although" or "even though"; football is British "football" with the American word once in brackets (soccer, bangs, field, zipper).
 - Culture states only the fact: drop "midday is sacred", "part of the ritual", "a café is always nearby" style Spanish jokes and unsure generalisations; say "in some offices", "often".
+
+## Rules added after week 12 (lessons 78–84)
+
+- A note quotes only words of its own lesson: no nhờ in lesson 78, no gọi … là in lesson 81, no mặc cả in lesson 83, and a quoted form is exact (đi xe đạp ở đây phải… dũng cảm, not a shortened one). A revision row's example is a real dialogue line, not a clause cut short (Cái tôi cần là kỳ nghỉ dài).
+- trẻ con is "children" and bạn a bare "friends" (never "a child", "your friend"); đông is "crowded", not "people"; add no "please" for đi, no "that's right" for dạ vâng, no "us" for a bare họ báo.
+- Keep the tense of đã … rồi in the present ("the price is already clearly written"); a verb the Vietnamese has (xem in xem xong phim, phải chuẩn bị) stays in the English; xin is "ask for" in dialogue, notes and exercises.
+- Revision rules fit every row (chứ and cơ are particles, so "none of them asks" is false), and a closing line invents no object the lessons lack (no doorbell). A twist note says what the lines show (the guests stay longer, so they sleep less; nobody "stares").
