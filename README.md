@@ -1,6 +1,6 @@
 # Marea
 
-Marea (formerly Lingua Onde) is a desktop app for learning languages by assimilation: a short dialogue a
+Marea is a desktop app for learning languages by assimilation: a short dialogue a
 day, heard and repeated aloud, understood through your own language, with figured pronunciation, notes, two
 exercises, a revision lesson every seven, and from lesson 50 an active wave
 that rebuilds earlier lessons from your language. The voice reads each
@@ -123,10 +123,6 @@ says so at the top of the screen; "Update now" downloads it, puts it in place
 of the old one and restarts. Your progress is kept. Settings, Updates shows
 the version and checks on request. Versions before v1.4.0 have to be
 downloaded by hand once.
-
-Marea was called Lingua Onde before version 1.11. A copy installed under
-that name updates itself to Marea and moves its progress to the new data
-folder on its own; nothing to reinstall.
 
 The downloads below exist once a version is published on
 [Releases](https://github.com/Matteo404404/marea/releases). Until that

@@ -50,18 +50,18 @@ pronunciation check) → review cards. Also: course picker, the book
 - Fonts are bundled (Noto Sans); Chinese uses a system CJK font.
 - Self-updater, installers (Windows Inno Setup, macOS dmg, Linux script).
 - Progress must survive updates: never rename course ids or the installer
-  AppId; keep shipping the lingua-onde-* updater files in every release.
+  AppId.
 
 ## Brand Commitments
 
-- Name: **Marea** (from 2026-11-28; previously "Lingua Onde"). "Tide" in
+- Name: **Marea**. "Tide" in
   Italian and Spanish, maré in Portuguese: one lesson a day, and the second
   wave brings lessons back like a tide.
-- The rename is complete (2026-11-28, version 1.11): repository
-  Matteo404404/marea, binary and data folders marea / Marea. Copies from
-  before update through old-named release files (lingua-onde-*) and move
-  their data folder on first start (src/store.rs). The installer AppId is
-  kept so Windows upgrades the old install in place.
+- Marea is the only name (user, 2026-12-15: the old name is forgotten): no
+  release file, bundle, folder or text carries it. Old installs are only
+  renamed in place: a Mac bundle becomes Marea.app at start (src/update.rs),
+  the data folder moves (src/store.rs), the Linux launcher and the Windows
+  setup replace the old files; the installer AppId stays.
 - The course does not lean on the name of any commercial method.
 
 ## Evidence on Hand

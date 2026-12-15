@@ -90,7 +90,7 @@ impl App {
         let (mut courses, problems) = store::load_courses();
         // A language is offered once its Foundation is complete; the others are
         // drafts, shown only with MAREA_DRAFTS=1 (for writing them).
-        if std::env::var_os("MAREA_DRAFTS").is_none() && std::env::var_os("LINGUA_ONDE_DRAFTS").is_none() {
+        if std::env::var_os("MAREA_DRAFTS").is_none() {
             let ready: Vec<String> = courses
                 .iter()
                 .filter(|c| c.builtin && c.stage == Some(Stage::Foundation) && c.lessons.len() >= Stage::Foundation.size() as usize)

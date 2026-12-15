@@ -12,7 +12,7 @@ Words whose sound depends on their meaning (read, live, close...) are listed
 for a human check.
 
 The sounds come from espeak-ng (its RP British voice), the copy bundled with the
-app's voices in ~/.local/share/lingua-onde/voices/piper.
+app's voices in ~/.local/share/marea/voices/piper.
 """
 import re
 import shutil
@@ -28,8 +28,8 @@ import progression  # noqa: E402
 FULL = 28  # FULL_FIGURED in src/format.rs
 
 # the app's data folder, by its name since the rename to Marea or the old one
-PIPER = next((d for d in (Path.home() / ".local/share/marea/voices/piper", Path.home() / ".local/share/lingua-onde/voices/piper") if d.exists()), Path.home() / ".local/share/marea/voices/piper")
-CACHE = Path.home() / ".cache/lingua-onde-espeak/espeak-ng"
+PIPER = Path.home() / ".local/share/marea/voices/piper"
+CACHE = Path.home() / ".cache/marea-espeak/espeak-ng"
 
 # espeak-ng's British voice gets these wrong or old-fashioned.
 FIX = {

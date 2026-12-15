@@ -1,6 +1,6 @@
 # Analysing an Assimil course, lesson by lesson
 
-Lingua Onde is a language app that follows the Assimil method. Its lessons are
+Marea is a language app that follows the Assimil method. Its lessons are
 original, but their progression must follow Assimil's patterns closely: how
 each lesson is built, how fast dialogues grow, how each new word and grammar
 point is brought in, met again, explained and revised. You read one part of

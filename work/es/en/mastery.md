@@ -1,6 +1,6 @@
 # Spanish for English speakers · Mastery plan (100 lessons)
 
-Lingua Onde's own course from C1 to C2 (C1 1–25, C2 26–100, as in
+Marea's own course from C1 to C2 (C1 1–25, C2 26–100, as in
 content/FORMAT.md, which the checker enforces, and as in the Dutch, English and
 Vietnamese Mastery), built on the Perfectionnement shape (see
 `work/PATTERNS.md` and METHOD.md section 3). The Spanish of Spain as Madrid

@@ -112,7 +112,7 @@ every rule. In short:
 - No linking is written: n before b, v, p stays n (the key says it sounds m).
 
 What changed from the earlier English key, and why: stress in bold instead of
-CAPITALS and no syllable hyphens (the book, and every other Lingua Onde key);
+CAPITALS and no syllable hyphens (the book, and every other Marea key);
 é, ou, ss, H, c/ç, gn, tch, ï instead of eh, oo, s, kh, th, ny, ch, y (the
 book's signs); r and n written as spelled instead of rr and m (the book).
 Kept against the book: ll is y, as Madrid says it today (the book still

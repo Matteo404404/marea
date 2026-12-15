@@ -6,7 +6,11 @@ index (MEMORY.md is loaded automatically) and only the files named below.
 ## Where things stand
 
 - Repo: /home/plugga404/Documents/VS_files/personal/projects/marea (GitHub Matteo404404/marea, branch main).
-  /home/plugga404/Documents/VS_files/personal/projects/lingua-onde is a symlink to it.
+- v1.18.1 (2026-12-15, user: "full rebrand to marea and total forget"): Marea is the only name. A Mac bundle
+  still called by the old name (updated from before the rename) becomes Marea.app at start (src/update.rs
+  `renamed`, test old_mac_bundle_takes_the_new_name); releases no longer ship old-named files (15 assets);
+  docs, work files, the old-path symlinks and the old env fallbacks no longer carry the old name.
+  Then (user, same day): en→vi full auto to v1.19.0, then Italian→Russian, from scratch, to v1.20.0.
 - Last release: **v1.15.0** (2026-12-01): Italian→French complete. Mastery for Italian speakers:
   Italian side of lessons 1–100 (bases: es it), book content/fr/appendix-mastery.it.txt (Opus, checked
   against the final notes), Perfezionamento book intro now points to Padronanza. Haiku wrote it week
@@ -51,7 +55,6 @@ index (MEMORY.md is loaded automatically) and only the files named below.
   work/<lang>/<base>/<stage> --check` (missing lines, lines that contradict monsieur/madame,
   agreement or names); `marea --check` counts the letters. For a language with no second voice
   yet the line costs nothing and is ready when one comes.
-  Marc's fork (marcvoolpe/lingua-onde) has no commits of its own (checked 2026-11-30).
 - **Italian→French, started 2026-12-01 (user: "lets start with ita to french full")**, full auto.
   It ADDS the Italian base to the 270 existing French lessons (one course per language and stage;
   the French dialogues stay): title.it, it:, pron.it, sounds.it, notes.it (rewritten for Italians),
@@ -216,7 +219,7 @@ Italian→Spanish complete (Foundation, Perfectionnement, Mastery + books). Then
    lines of Foundation 1–13 filled), briefs, shared.md (Spanish-addressed Vietnamese lines made neutral: Foundation 100, Perfectionnement 13, Mastery 1, 66, 69, 99, 100),
    models Foundation 1–2, Perfectionnement 1, Mastery 1–2, runner config work/tools/addbase/vi-en.json (Spanish leak regex; Mastery overrides it so usted/del pass:
    run.py now reads a stage's own "leak"). Mastery 61 ex1 2–5 (Spanish where the Vietnamese belonged) fixed in content/vi too. Open Spanish-side faults: work/vi/en/followups.md.
-   Not started. On the go: full auto, Foundation → v1.18.1, Perfectionnement → v1.18.2, Mastery + cohesion audit → v1.19.0 (runner: python3 -I work/tools/addbase/run.py . work/tools/addbase/vi-en.json <stage>).
+   Not started. On the go (user, 2026-12-15: go, after the v1.18.1 rebrand release): full auto, Foundation → v1.18.2, Perfectionnement → v1.18.3, Mastery + cohesion audit → v1.19.0 (runner: python3 -I work/tools/addbase/run.py . work/tools/addbase/vi-en.json <stage>).
 5. **Later (user, 2026-12-05): Arabic and Russian** as new target languages; not scheduled. Typing is ready
    (src/keyboard.rs, v1.16.4: letter row, phonetic Latin keys for ru/ar, native layouts passed through).
    v1.16.5: on-screen keyboard, the system's layout asked (Windows, macOS, Linux desktops), Arabic display
@@ -290,8 +293,8 @@ table row's Esempio against the cited lessons) and read the intro and several se
 2. Commit, `git tag vX.Y.Z`, `git push origin main`, `git push origin vX.Y.Z`.
 3. `gh run watch <id> --repo Matteo404404/marea --exit-status` (run in background;
    use a tracked background task, never a self-matching pgrep loop).
-4. `gh release view vX.Y.Z --repo Matteo404404/marea --json assets` → 15 assets, including
-   the four lingua-onde-* updater files. Never change the Inno AppId.
+4. `gh release view vX.Y.Z --repo Matteo404404/marea --json assets` → 15 assets
+   (no old-named files since v1.18.1, user 2026-12-15). Never change the Inno AppId.
 5. `sh packaging/install.sh`.
 6. Showcase check (CLAUDE.md rule): portfolio facts live in
    /home/plugga404/Documents/VS_files/personal/projects/Matteo404404.github.io/projects.json

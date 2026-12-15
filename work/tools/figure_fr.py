@@ -37,8 +37,8 @@ FULL = 28  # full_figured() in src/format.rs
 BASE = "es"  # --base it: the Italian spelling (sc, gn, gh, ss); --base en: the English one (see letters())
 
 # the app's data folder, by its name since the rename to Marea or the old one
-PIPER = next((d for d in (Path.home() / ".local/share/marea/voices/piper", Path.home() / ".local/share/lingua-onde/voices/piper") if d.exists()), Path.home() / ".local/share/marea/voices/piper")
-CACHE = Path.home() / ".cache/lingua-onde-espeak/espeak-ng"
+PIPER = Path.home() / ".local/share/marea/voices/piper"
+CACHE = Path.home() / ".cache/marea-espeak/espeak-ng"
 
 # espeak-ng's French voice gets these wrong. Values are IPA, lowercase keys.
 FIX = {

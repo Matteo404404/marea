@@ -84,6 +84,6 @@ Vietnamese words or on pron.en figures). Mastery has its own pattern without ust
    English speakers (the English contrasts and look-alikes of the briefs, English course names,
    the English section of the key), checked against the final notes.en, and registered in the
    BUILTIN list of src/appendix.rs next to the .es book.
-4. Releases: Foundation → v1.18.1, Perfectionnement → v1.18.2, Mastery + cohesion audit of the
+4. Releases: Foundation → v1.18.2, Perfectionnement → v1.18.3, Mastery + cohesion audit of the
    three English Vietnamese courses → v1.19.0. Each: commit, tag, push, release CI with 19
    assets, install (`sh packaging/install.sh`).

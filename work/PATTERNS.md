@@ -234,7 +234,7 @@ with work/tools/audit.py; the user was asked on 2026-12-02 whether to lengthen t
 - Espagnol perfectionnement has no second wave; Perfectionnement Allemand
   has one from lesson 56 back to lesson 1, paragraph by paragraph.
 
-## What Lingua Onde takes from this
+## What Marea takes from this
 
 - Foundation follows every point above. Lesson sizes, the grammar route,
   notes, exercises, culture, asides and revision lessons are planned against
@@ -245,4 +245,4 @@ with work/tools/audit.py; the user was asked on 2026-12-02 whether to lengthen t
 - The author's asides get their own section in a lesson (`aside.it:`).
 - Perfectionnement keeps 70 lessons (between the Spanish book's 60 and the
   German one's length) and the active wave from lesson 50.
-- Mastery, Lingua Onde's own, keeps the Perfectionnement shape at C1–C2.
+- Mastery, Marea's own, keeps the Perfectionnement shape at C1–C2.

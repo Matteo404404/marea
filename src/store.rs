@@ -95,10 +95,10 @@ pub fn builtin_courses() -> (Vec<Course>, Vec<String>) {
 }
 
 /// The data folder: progress, own courses, voices, the speech engine.
-/// `MAREA_HOME` (or the older `LINGUA_ONDE_HOME`) overrides it.
+/// `MAREA_HOME` overrides it.
 pub fn data_dir() -> PathBuf {
     static DIR: std::sync::OnceLock<PathBuf> = std::sync::OnceLock::new();
-    if let Some(p) = std::env::var_os("MAREA_HOME").or_else(|| std::env::var_os("LINGUA_ONDE_HOME")) {
+    if let Some(p) = std::env::var_os("MAREA_HOME") {
         return PathBuf::from(p);
     }
     DIR.get_or_init(|| {

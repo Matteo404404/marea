@@ -12,7 +12,7 @@ so a hand correction survives; a line whose `it:` is the line itself gets no
 figure. Without --write it prints what it would add.
 
 The sounds come from espeak-ng (its European Portuguese voice), the copy
-bundled with the app's voices in ~/.local/share/lingua-onde/voices/piper.
+bundled with the app's voices in ~/.local/share/marea/voices/piper.
 Its stress and a few sounds are wrong for some words: FIX holds the right ones.
 """
 import re
@@ -31,8 +31,8 @@ FULL = 28  # full_figured() in src/format.rs
 BASE = "it"
 
 # the app's data folder, by its name since the rename to Marea or the old one
-PIPER = next((d for d in (Path.home() / ".local/share/marea/voices/piper", Path.home() / ".local/share/lingua-onde/voices/piper") if d.exists()), Path.home() / ".local/share/marea/voices/piper")
-CACHE = Path.home() / ".cache/lingua-onde-espeak/espeak-ng"
+PIPER = Path.home() / ".local/share/marea/voices/piper"
+CACHE = Path.home() / ".cache/marea-espeak/espeak-ng"
 
 # espeak-ng's Portuguese voice gets these wrong (a lone é or à is read as the
 # letter's name, some open/closed vowels, some stresses). Values are IPA; a ˌ

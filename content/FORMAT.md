@@ -2,7 +2,7 @@
 
 One plain-text file (UTF-8) holds one course. The app reads the built-in
 courses from this folder and your own courses from its data folder
-(`~/.local/share/lingua-onde/courses/`). You can write lessons here by hand
+(`~/.local/share/marea/courses/`). You can write lessons here by hand
 or with the lesson editor inside the app; both produce this format. What each
 part is for is explained in `METHOD.md`.
 
@@ -101,7 +101,7 @@ and the sentence in the target language. Indented lines under it give:
 
 ## Checking
 
-`lingua_onde --check <file>...` lists what is wrong in a built-in lesson (a
+`marea --check <file>...` lists what is wrong in a built-in lesson (a
 number outside its level's range, a missing translation, title or note in
 one of the course's base languages, an exercise 2 sentence without
 `[blanks]`, a missing `pron:` where due) and, on lines with "gap:", what it

@@ -22,24 +22,15 @@ jobs:
           - os: ubuntu-22.04
             target: linux
             file: marea-linux-x86_64
-            # the same build under the old name, for copies from before the
-            # rename to Marea: their updater asks for this file
-            old: lingua-onde-linux-x86_64
             speech: marea-speech-linux-x86_64.tar.gz
           - os: windows-latest
             target: windows
             file: marea-windows-x86_64.exe
-            # the same build under the old name, for copies from before the
-            # rename to Marea: their updater asks for this file
-            old: lingua-onde-windows-x86_64.exe
             speech: marea-speech-windows-x86_64.zip
           # macos-14 was removed on 2026-11-02. macos-15 is still Apple silicon.
           - os: macos-15
             target: macos
             file: marea-macos-arm64.zip
-            # the same build under the old name, for copies from before the
-            # rename to Marea: their updater asks for this file
-            old: lingua-onde-macos-arm64.zip
             speech: marea-speech-macos-arm64.tar.gz
             voice: marea-voice-macos-arm64.tar.gz
           # Intel Macs (older ones, macOS 11 and 12 included): built natively,
@@ -47,9 +38,6 @@ jobs:
           - os: macos-15-intel
             target: macos-intel
             file: marea-macos-x86_64.zip
-            # the same build under the old name, for copies from before the
-            # rename to Marea: their updater asks for this file
-            old: lingua-onde-macos-x86_64.zip
             speech: marea-speech-macos-x86_64.tar.gz
             voice: marea-voice-macos-x86_64.tar.gz
     runs-on: ${{ matrix.os }}
@@ -101,13 +89,11 @@ jobs:
           case "${{ runner.os }}" in
             Linux)
               cp target/release/marea "${{ matrix.file }}"
-              cp "${{ matrix.file }}" "${{ matrix.old }}"
               # the same build packed, for the updater (src/update.rs): a third of the download
               tar -czf marea-linux-x86_64.tar.gz -C target/release marea
               ;;
             Windows)
               cp target/release/marea.exe "${{ matrix.file }}"
-              cp "${{ matrix.file }}" "${{ matrix.old }}"
               tar -czf marea-windows-x86_64.tar.gz -C target/release marea.exe
               # the setup (Start menu entry, uninstaller) around the same exe
               iscc="/c/Program Files (x86)/Inno Setup 6/ISCC.exe"
@@ -154,10 +140,6 @@ jobs:
               # but macOS then offers "Open Anyway" instead of "damaged"
               codesign --force --deep --sign - "Marea.app"
               ditto -c -k --keepParent "Marea.app" "${{ matrix.file }}"
-              # copies from before the rename look for "Lingua Onde.app" in their zip
-              mkdir old-root
-              ditto "Marea.app" "old-root/Lingua Onde.app"
-              (cd old-root && ditto -c -k --keepParent "Lingua Onde.app" "../${{ matrix.old }}")
               dmg="${{ matrix.file }}"; dmg="${dmg%.zip}.dmg"
               mkdir dmg-root
               ditto "Marea.app" "dmg-root/Marea.app"
@@ -198,7 +180,6 @@ jobs:
           # the matrix file, the speech engine, plus the Windows setup or the macOS disk image
           path: |
             marea-*
-            lingua-onde-*
           if-no-files-found: error
 
   publish:
@@ -229,10 +210,6 @@ jobs:
           test -f dist/marea-speech-macos-x86_64.tar.gz
           test -f dist/marea-voice-macos-arm64.tar.gz
           test -f dist/marea-voice-macos-x86_64.tar.gz
-          test -f dist/lingua-onde-linux-x86_64
-          test -f dist/lingua-onde-windows-x86_64.exe
-          test -f dist/lingua-onde-macos-arm64.zip
-          test -f dist/lingua-onde-macos-x86_64.zip
       - uses: softprops/action-gh-release@v3
         with:
           generate_release_notes: true
@@ -244,7 +221,7 @@ jobs:
             - **Mac with Apple silicon (M1 and later):** `marea-macos-arm64.dmg`. **Intel Mac:** `marea-macos-x86_64.dmg`. Open it and drag Marea onto Applications. The first time, open System Settings, Privacy & Security, and choose "Open Anyway".
             - **Linux:** paste in a terminal: `curl -fsSL https://raw.githubusercontent.com/Matteo404404/marea/main/packaging/install.sh | sh`
 
-            Already installed? The app updates itself; nothing to download. The other files are used by the app: the plain `.exe`, the `.zip` files, the Linux binary and the two `marea-*-x86_64.tar.gz` files by the updater, the four `marea-speech-*` files (the speech recognition engine) when you turn on pronunciation checking, and the two `marea-voice-macos-*` files (the voice engine on a Mac) when you download a voice. The four `lingua-onde-*` files are the same app under its old name, so copies installed before the rename to Marea can update.
+            Already installed? The app updates itself; nothing to download. The other files are used by the app: the plain `.exe`, the `.zip` files, the Linux binary and the two `marea-*-x86_64.tar.gz` files by the updater, the four `marea-speech-*` files (the speech recognition engine) when you turn on pronunciation checking, and the two `marea-voice-macos-*` files (the voice engine on a Mac) when you download a voice.
           files: |
             dist/marea-linux-x86_64
             dist/marea-windows-x86_64.exe
@@ -261,7 +238,3 @@ jobs:
             dist/marea-speech-macos-x86_64.tar.gz
             dist/marea-voice-macos-arm64.tar.gz
             dist/marea-voice-macos-x86_64.tar.gz
-            dist/lingua-onde-linux-x86_64
-            dist/lingua-onde-windows-x86_64.exe
-            dist/lingua-onde-macos-arm64.zip
-            dist/lingua-onde-macos-x86_64.zip

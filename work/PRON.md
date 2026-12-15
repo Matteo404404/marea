@@ -2,7 +2,7 @@
 
 Repository: this one (paths below are relative to its root).
 
-Lingua Onde follows the Assimil method. In the first 50 lessons (A1 and A2)
+Marea follows the Assimil method. In the first 50 lessons (A1 and A2)
 every dialogue line shows how it sounds, spelled for a reader of each base
 language ("prononciation figurée"), so a beginner who knows no phonetics can
 read it aloud and get close to the right sounds.

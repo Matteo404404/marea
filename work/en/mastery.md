@@ -1,6 +1,6 @@
 # English for Italian speakers · Mastery plan (100 lessons)
 
-Lingua Onde's own course from C1 to C2 (C1 1–25, C2 26–100), built on the
+Marea's own course from C1 to C2 (C1 1–25, C2 26–100), built on the
 Perfectionnement shape (see `work/PATTERNS.md` and METHOD.md section 3).
 British English; everything else in Italian. Read `work/BRIEF.md`, section
 "Mastery", first.

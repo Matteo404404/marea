@@ -191,11 +191,23 @@ fn target() -> Option<PathBuf> {
         .get_or_init(|| {
             let exe = std::env::current_exe().ok()?;
             if cfg!(target_os = "macos") {
-                return exe.ancestors().find(|p| p.extension().is_some_and(|e| e == "app")).map(Path::to_path_buf);
+                let app = exe.ancestors().find(|p| p.extension().is_some_and(|e| e == "app"))?;
+                return Some(renamed(app.to_path_buf()));
             }
             Some(exe)
         })
         .clone()
+}
+
+/// A Mac copy from before the rename is still "Lingua Onde.app" (its updates
+/// kept the bundle's name): it becomes "Marea.app" once, at start. Not on the
+/// read-only disk image, and not over a "Marea.app" already beside it.
+fn renamed(app: PathBuf) -> PathBuf {
+    let new = app.with_file_name("Marea.app");
+    if app.file_name().is_some_and(|n| n == "Lingua Onde.app") && !app.starts_with("/Volumes") && !new.exists() && std::fs::rename(&app, &new).is_ok() {
+        return new;
+    }
+    app
 }
 
 fn replace_self(tag: &str) -> Result<(), String> {
@@ -228,18 +240,9 @@ fn replace_self(tag: &str) -> Result<(), String> {
         let _ = std::fs::remove_dir_all(&unpacked);
         let ok = command("ditto").args(["-x", "-k"]).arg(&part).arg(&unpacked).status().map_err(|e| fail(e.to_string()))?;
         let _ = std::fs::remove_file(&part);
-        let app = unpacked.join(target.file_name().ok_or("no name")?);
-        // A copy installed before the rename is "Lingua Onde.app": it keeps
-        // its name, and the bundle in the zip ("Marea.app") takes its place.
-        let app = if ok.success() && app.is_dir() {
-            app
-        } else {
-            std::fs::read_dir(&unpacked)
-                .ok()
-                .and_then(|d| d.flatten().map(|e| e.path()).find(|p| p.extension().is_some_and(|x| x == "app")))
-                .unwrap_or_else(|| unpacked.join("Lingua Onde.app"))
-        };
-        if !app.is_dir() {
+        // The zip holds "Marea.app"; it takes the installed bundle's place.
+        let app = unpacked.join("Marea.app");
+        if !ok.success() || !app.is_dir() {
             return Err(fail(tr("the download is incomplete").to_string()));
         }
         app
@@ -284,6 +287,18 @@ pub fn restart() {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn old_mac_bundle_takes_the_new_name() {
+        let dir = std::env::temp_dir().join(format!("marea-bundle-{}", std::process::id()));
+        let old = dir.join("Lingua Onde.app");
+        std::fs::create_dir_all(old.join("Contents")).unwrap();
+        assert_eq!(renamed(old.clone()), dir.join("Marea.app"));
+        assert!(dir.join("Marea.app/Contents").is_dir() && !old.exists());
+        // Already Marea: nothing moves.
+        assert_eq!(renamed(dir.join("Marea.app")), dir.join("Marea.app"));
+        let _ = std::fs::remove_dir_all(&dir);
+    }
 
     /// The packed build unpacks next to the program (curl reads file:// too).
     #[test]

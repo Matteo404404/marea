@@ -1,6 +1,6 @@
 # Vietnamese for Spanish speakers · Mastery plan (100 lessons)
 
-Lingua Onde's own course from C1 to C2 (C1 1–25, C2 26–100), built on the
+Marea's own course from C1 to C2 (C1 1–25, C2 26–100), built on the
 Perfectionnement shape (see `work/PATTERNS.md` and METHOD.md section 3).
 Northern Vietnamese as the standard (other varieties where a lesson is about
 them); everything else in Spanish (neutral, tú to the learner). Read

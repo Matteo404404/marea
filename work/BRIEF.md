@@ -1,6 +1,6 @@
-# Lingua Onde lesson brief
+# Marea lesson brief
 
-You are writing lessons for Lingua Onde, a desktop app that follows the method
+You are writing lessons for Marea, a desktop app that follows the method
 of the Assimil courses. Repository: this one (paths below are relative to its root).
 
 Everything you write is original. Never copy or closely paraphrase Assimil or
