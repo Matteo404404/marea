@@ -5,36 +5,56 @@ bases: es en
 == 8 A1
 numeral: Bài thứ tám
 numeral.pron.es: bai→ thư↑ tam↑
+numeral.pron.en: baï→ tʰư↑ tam↑
 title: Đi thôi!
 title.es: ¡Vamos ya!
+title.en: Let's go!
 voices: f m f f m f m
 
 dialogue:
 - Anh ơi! Chúng ta đi ăn cơm đi! Tôi đói quá rồi, chờ gì nữa!
   es: ¡Oye, vamos a comer ya! Tengo mucha hambre, ¿a qué esperamos? (nosotros ir comer arroz ir! yo hambre demasiado ya, esperar qué más)
   pron.es: aiñ→ ơi→! chung↑ ta→ di→ ăn→ cơm→ di→! toi→ dòi↑ cua↑ zoi→, chơ→ zi→ nươ✓!
+  en: Hey, you! Let's go and eat! I'm so hungry already, what are we waiting for (hey you! we go eat rice go! I so hungry already, wait what more)?
+  pron.en: aïñ→ ơï→! choong↑ ta→ dee→ ăn→ kơm→ dee→! tohï→ dOï↑ kwa↑ zohï→, chơ→ zee→ nươ✓!
 - Ăn gì? Tôi cũng đói.
   es: ¿Qué comemos? Yo también tengo hambre. (comer qué? yo también hambre)
   pron.es: ăn→ zi→? toi→ cung✓ dòi↑.
+  en: What shall we eat? I'm hungry too (eat what? I also hungry).
+  pron.en: ăn→ zee→? tohï→ koong✓ dOï↑.
 - Phở bò. Phở bò rất ngon.
   es: Pho de ternera. El pho de ternera está muy rico. (pho ternera. pho ternera muy delicioso)
   pron.es: fơ✓ bò→. fơ✓ bò→ zơt↑ ngòn→.
+  en: Phở bò. It's very tasty (beef noodle soup. beef noodle soup very delicious).
+  pron.en: fơ✓ bO→. fơ✓ bO→ zơt↑ ngOn→.
 - Anh có thích phở không?
   es: ¿Te gusta el pho? (hermano mayor ¿hay gustar pho no?)
   pron.es: aiñ→ cò↑ thic↑ fơ✓ jong→?
+  en: Do you like phở (you have like phở no)?
+  pron.en: aïñ→ kO↑ tʰeek↑ fơ✓ χohng→?
 - Thích lắm. Sáng nào tôi cũng ăn phở.
   es: Me gusta mucho. Todas las mañanas como pho. (gustar mucho. mañana cuál yo también comer pho)
   pron.es: thic↑ lăm↑. sang↑ nau→ toi→ cung✓ ăn→ fơ✓.
+  en: I like it a lot. I eat phở every morning (like a lot. morning which I also eat phở).
+  pron.en: tʰeek↑ lăm↑. sang↑ now→ tohï→ koong✓ ăn→ fơ✓.
 - Có một quán phở gần đây, chúng ta đi bộ.
   es: Hay un puesto de pho cerca de aquí; vamos andando. (hay un puesto pho cerca aquí, nosotros ir caminar)
   pron.es: cò↑ mot↓ cuan↑ fơ✓ gơn→ dơi→, chung↑ ta→ di→ bo↓.
+  en: There's a phở stall near here, let's walk (have one stall phở near here, we go on foot).
+  pron.en: kO↑ moht↓ kwan↑ fơ✓ gơn→ dơï→, choong↑ ta→ dee→ boh↓.
 - Đi thôi!
   es: ¡Vamos ya! (ir basta)
   pron.es: di→ thoi→!
+  en: Let's go (go enough)!
+  pron.en: dee→ tʰohï→!
 
 sounds.es:
 1. ph suena f: phở → fơ✓. El tono de phở es hỏi (baja y vuelve a subir un poco), fila de abajo. bò lleva o abierta (ò) y tono huyền, fila de abajo: bò→.
 2. sắc ↑ otra vez, fila de arriba: chúng↑, thích↑, lắm↑, quán↑. một lleva nặng: mot↓ (corto y bajo).
+
+sounds.en:
+1. ph is the f of fish: phở → fơ✓. Its tone is hỏi: it dips and comes back up a little, on the lower row. bò has the open O and the huyền tone, also on the lower row: bò → bO→.
+2. The sắc tone ↑ is on the upper row again: chúng → choong↑, thích → tʰeek↑, lắm → lăm↑, quán → kwan↑. The nặng tone ↓ is low and very short, on the lower row: một → moht↓.
 
 notes.es:
 1. Chúng ta: nosotros (tú y yo incluidos). Es la primera vez que ves un «nosotros»; lo veremos más adelante con chúng tôi.
@@ -47,29 +67,53 @@ notes.es:
 8. Sáng nào … cũng: todas las mañanas (mañana cuál … también). Nào + cũng significa «cada»: sáng nào tôi cũng ăn phở. Cũng lo viste en la lección 6.
 9. Một quán: un puesto / un local. Quán es un sustantivo (puesto de comida, bar pequeño); aquí no hace falta clasificador. Một es «uno / un». Gần đây lo viste en la lección 6; đi bộ es «ir andando». Đi thôi!: ¡vamos ya! (thôi cierra la idea: basta de hablar, nos vamos).
 
+notes.en:
+1. Chúng ta is "we" including the person you are speaking to. English has one "we" for both groups; Vietnamese keeps them apart.
+2. Đi before a verb means "go and do": đi ăn is "go and eat". At the end of a sentence đi is a nudge that English says with "let's": Chúng ta đi ăn cơm đi! is "Let's go and eat!". The first đi is the verb "go".
+3. Ăn cơm is "have a meal". Cơm is cooked rice, but ăn cơm means eating a meal, not only rice. Ăn gì? is "What shall we eat?", with gì in the place of the answer, as in lesson 2.
+4. Đói is "hungry". After a word, quá means "so" or "too": đói quá is "so hungry". Rồi means "already", the state has now come: Tôi đói quá rồi is "I'm so hungry already". Chờ (lesson 1) is "wait for", and gì nữa is "what … more": chờ gì nữa is "what are we waiting for?".
+5. Rất goes before the adjective, as "very" does in English: rất ngon is "very tasty". Ngon is "tasty" or "delicious".
+6. Anh is "you" to a man of about your age or a little older; ơi after it is the call, "Hey, you!". As with ông and cô in lesson 1, the word follows the other person's age and sex. English has one "you" for all of them.
+7. Thích is "to like". Anh có thích phở không? asks "Do you like phở?". Phở is a noodle soup; phở bò has beef (bò). Lắm comes after the word, as "a lot" does in English: thích lắm. Hơi (lesson 3) came before the adjective; lắm comes after.
+8. Sáng nào … cũng means "every morning": sáng nào tôi cũng ăn phở is "every morning I eat phở", literally "morning which I also eat phở". Cũng (lesson 4) means "also"; with nào it means "every".
+9. Một quán is "a stall": quán is a small place to eat or drink, and it can follow một with no classifier. Gần đây is "near here", with đây from lesson 2. Đi bộ is "walk", on foot. Đi thôi! is "Let's go!": thôi ends the talk, "that's enough, let's go".
+
 ex1:
 - Tôi thích nước cam lắm.
   es: Me gusta mucho el zumo de naranja.
+  en: I like orange juice a lot.
 - Cô có muốn đi ăn phở không?
   es: ¿Quiere usted ir a comer pho?
+  en: Would you like to go and eat phở?
 - Chúng ta đi uống trà đi!
   es: ¡Vamos a tomar un té!
+  en: Let's go and drink tea!
 - Có một quán cơm gần nhà tôi.
   es: Hay un puesto de arroz cerca de mi casa.
+  en: There's a stall serving rice meals near my house.
 - Anh uống gì?
   es: ¿Qué bebes?
+  en: What will you drink?
 
 ex2:
 - Cô Hoa [thích] ăn phở bò.
   es: A la señorita Hoa le gusta comer pho de ternera.
+  en: Miss Hoa likes eating phở bò.
 - Cô có [thích] nước cam [không]?
   es: ¿Le gusta el zumo de naranja?
+  en: Do you like orange juice?
 - Tôi thích xe máy [lắm].
   es: Me gusta mucho la moto.
+  en: I like motorbikes a lot.
 - Gần hồ có [một] quán phở bò.
   es: Cerca del lago hay un puesto de pho de ternera.
+  en: Near the lake there's a phở bò stall.
 - [Đi] ăn cơm thôi!
   es: ¡Vamos a comer!
+  en: Let's go and eat!
 
 culture.es:
 El phở es el plato diario de Hanói: se come de desayuno y también a mediodía. Phở bò es con ternera; phở gà, con pollo. Se pide en un quán (puesto o local pequeño), a menudo de pie o en banquetas bajas. No es solo «sopa»: es la comida completa de la mañana para mucha gente.
+
+culture.en:
+Phở is a noodle soup, the everyday dish of Hanoi, eaten at breakfast and at lunch. Phở bò has beef and phở gà has chicken. You order it at a quán, a small stall or eating place, often sitting on low stools. It is more than soup: for many people it is a whole breakfast.

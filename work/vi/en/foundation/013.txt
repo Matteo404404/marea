@@ -5,39 +5,61 @@ bases: es en
 == 13 A1
 numeral: Bài thứ mười ba
 numeral.pron.es: bai→ thư↑ mươi→ ba→
+numeral.pron.en: baï→ tʰư↑ mươï→ ba→
 title: Tôi định ngủ
 title.es: Pienso dormir
+title.en: I'm planning to sleep
 voices: f m f m f m f m
 
 dialogue:
 - Chào anh! Tối nay anh có rảnh không? Tôi muốn mời anh đi ăn tối.
   es: ¡Hola! ¿Estás libre esta noche? Quiero invitarte a cenar. (saludar hermano mayor! noche esta hermano mayor ¿hay libre no?)
   pron.es: chau→ aiñ→! toi↑ năi→ aiñ→ cò↑ zaiñ✓ jong→? toi→ muơn↑ mơi→ aiñ→ di→ ăn→ toi↑.
+  en: Hello (greet you)! Are you free tonight (evening this you have free no)? I'd like to invite you to dinner.
+  pron.en: chow→ aïñ→! tohï↑ năï→ aïñ→ kO↑ zaïñ✓ χohng→? tohï→ mooơn↑ mơï→ aïñ→ dee→ ăn→ tohï↑.
 - Xin lỗi, tôi không rảnh. Tối nay tôi phải ở nhà.
   es: Lo siento, no estoy libre. Esta noche tengo que quedarme en casa. (pedir perdón, yo no libre. noche esta yo deber estar casa)
   pron.es: sin→ loi✓, toi→ jong→ zaiñ✓. toi↑ năi→ toi→ fai✓ ơ✓ ña→.
+  en: Sorry, I'm not free. I have to stay at home tonight (ask pardon, I not free. evening this I must be at house).
+  pron.en: seen→ lohï✓, tohï→ χohng→ zaïñ✓. tohï↑ năï→ tohï→ faï✓ ơ✓ ña→.
 - Thế à? Mai thì sao?
   es: ¿Ah, sí? ¿Y mañana? (mañana entonces cómo)
   pron.es: the↑ a→? mai→ thi→ sau→?
+  en: Oh? What about tomorrow (tomorrow then how)?
+  pron.en: tʰay↑ a→? maï→ tʰee→ sow→?
 - Mai tôi cũng bận cả ngày, có nhiều việc lắm, xin lỗi cô.
   es: Mañana también estoy ocupado todo el día, tengo muchísimo trabajo, perdona. (mañana yo también ocupado todo día, hay muchas cosas mucho)
   pron.es: mai→ toi→ cung✓ bơn↓ ca✓ ngăi→, cò↑ ñiơu→ viơc↓ lăm↑, sin→ loi✓ co→.
+  en: Tomorrow I'm busy all day too. I have a lot to do. Sorry, miss (tomorrow I also busy all day, have many thing much, ask pardon miss).
+  pron.en: maï→ tohï→ koong✓ bơn↓ ka✓ ngăï→, kO↑ ñeeơw→ veeơk↓ lăm↑, seen→ lohï✓ koh→.
 - Anh bận quá! Cuối tuần?
   es: ¡Qué ocupado estás! ¿El fin de semana? (hermano mayor ocupado demasiado! fin semana)
   pron.es: aiñ→ bơn↓ cua↑! cuơi↑ tuơn→?
+  en: You're so busy! What about the weekend (you busy too much! end week)?
+  pron.en: aïñ→ bơn↓ kwa↑! kooơï↑ twơn→?
 - Cuối tuần tôi… rảnh.
   es: El fin de semana… estoy libre. (fin semana yo… libre)
   pron.es: cuơi↑ tuơn→ toi→… zaiñ✓.
+  en: At the weekend… I'm free (end week I… free).
+  pron.en: kooơï↑ twơn→ tohï→… zaïñ✓.
 - Đi chơi nhé? Chúng ta đi uống trà, đi ăn phở.
   es: ¿Salimos, vale? Podemos tomar un té o comer pho. (ir divertirse ¿vale? nosotros ir beber té, ir comer pho)
   pron.es: di→ chơi→ ñè↑? chung↑ ta→ di→ uơng↑ cha→, di→ ăn→ fơ✓.
+  en: Let's go out, OK? Let's go and drink tea, and go and eat phở (go out OK? we go drink tea, go eat phở).
+  pron.en: dee→ chơï→ ñeh↑? choong↑ ta→ dee→ ooơng↑ cha→, dee→ ăn→ fơ✓.
 - Không. Tôi định ngủ.
   es: No. Pienso dormir. (no. yo pretender dormir)
   pron.es: jong→. toi→ diñ↓ ngu✓.
+  en: No. I'm planning to sleep (no. I intend sleep).
+  pron.en: χohng→. tohï→ deeñ↓ ngoo✓.
 
 sounds.es:
 1. Una sola flecha ✓, dos filas: rảnh✓ es hỏi (abajo); cũng✓ y lỗi✓ son ngã (arriba). La fila te dice cuál es.
 2. nặng: bận → bơn↓, định → diñ↓. â de bận es ơ breve (bơn↓), no la ă de ăn (lección 8).
+
+sounds.en:
+1. One arrow ✓ on two rows: rảnh is hỏi, on the lower row: zaïñ✓. cũng and lỗi are ngã, on the upper row: koong✓ and lohï✓.
+2. nặng ↓ in bận → bơn↓ and định → deeñ↓. The â of bận is a short ơ: bận → bơn↓. It is not the ă of ăn → ăn→ (lesson 8).
 
 notes.es:
 1. Rảnh: libre (de tiempo). Bận: ocupado. Anh có rảnh không? = ¿estás libre? (có … không?, lección 3). Contraste limpio: rảnh / bận.
@@ -47,26 +69,44 @@ notes.es:
 5. Nhé: ¿vale? / ¿eh? (partícula al final, busca acuerdo). Đi chơi nhé? = ¿salimos, te parece? Đi chơi lo viste en la lección 12.
 6. Định + verbo: pensar / tener la intención de. Tôi định ngủ = pienso dormir / tengo pensado dormir. Ngủ (dormir) ya salió en la lección 6… con la moto. El giro: por fin está libre, y lo único que quiere es dormir.
 
+notes.en:
+1. Rảnh is "free" (with time), and bận is "busy". Anh có rảnh không? is "Are you free?", with có … không? as in lesson 3. The two words make a clean pair: rảnh and bận.
+2. Phải ở nhà is "have to stay at home": phải with a verb means "have to" (lesson 12). Cả ngày is "all day", and việc is "work" or "things to do". Tối nay is "tonight": tối is "evening" and nay is "this". Mai is "tomorrow" and cuối tuần is "the weekend". Here the time words come first in the sentence, and the verb never changes.
+3. Xin lỗi is "sorry", a polite way to turn someone down or apologise. It refuses the invitation without being blunt.
+4. Mai thì sao? is "What about tomorrow?": thì sao asks for another option. Cũng (lesson 4) is "too": Mai tôi cũng bận is "I'm busy tomorrow too".
+5. Nhé at the end asks for agreement: "OK?". Đi chơi nhé? is "Let's go out, OK?", with đi chơi from lesson 12.
+6. Định with a verb is "plan" or "intend": tôi định ngủ is "I'm planning to sleep". Ngủ (lesson 6) is "sleep". The twist: he is free at last, and all he wants is to sleep.
+
 ex1:
 - Mai em có rảnh không?
   es: ¿Estás libre mañana?
+  en: Are you free tomorrow?
 - Tối nay tôi bận.
   es: Esta noche estoy ocupado.
+  en: I'm busy tonight.
 - Cuối tuần tôi định đi Hồ Tây.
   es: El fin de semana pienso ir al lago del Oeste.
+  en: At the weekend I'm planning to go to West Lake.
 - Xin lỗi, tôi cũng bận.
   es: Lo siento, yo también estoy ocupado.
+  en: Sorry, I'm busy too.
 - Đi ăn phở nhé?
   es: ¿Vamos a comer pho, vale?
+  en: Let's go and eat phở, OK?
 
 ex2:
 - Chủ nhật chị có [rảnh] không?
   es: ¿Estás libre el domingo?
+  en: Are you free on Sunday?
 - [Xin] [lỗi], tôi phải học.
   es: Lo siento, tengo que estudiar.
+  en: Sorry, I have to study.
 - Thứ hai em [bận] đi làm.
   es: El lunes estoy ocupada trabajando.
+  en: On Monday I'm busy at work.
 - Tối nay đi Hồ Tây [nhé]?
   es: ¿Vamos esta noche al lago del Oeste, vale?
+  en: Let's go to West Lake tonight, OK?
 - Mai tôi [định] [học].
   es: Mañana pienso estudiar.
+  en: Tomorrow I'm planning to study.

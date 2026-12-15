@@ -6,53 +6,77 @@ bases: es en
 kind: revision
 numeral: Bài thứ mười bốn
 numeral.pron.es: bai→ thư↑ mươi→ bon↑
+numeral.pron.en: baï→ tʰư↑ mươï→ bohn↑
 title: Ôn tập
 title.es: Repaso
+title.en: Revision
 
 dialogue:
 - Chào anh! Anh có thích phở không?
   es: ¡Hola! ¿Te gusta el pho? (saludar hermano mayor! hermano mayor ¿hay gustar pho no?)
   pron.es: chau→ aiñ→! aiñ→ cò↑ thic↑ fơ✓ jong→?
+  en: Hello (greet you)! Do you like phở (you have like phở no)?
+  pron.en: chow→ aïñ→! aïñ→ kO↑ tʰeek↑ fơ✓ χohng→?
   refs: 1 8
 - Thích lắm. Chúng ta đi ăn đi!
   es: Me gusta mucho. ¡Vamos a comer! (gustar mucho. nosotros ir comer ¡vamos!)
   pron.es: thic↑ lăm↑. chung↑ ta→ di→ ăn→ di→!
+  en: I like it a lot. Let's go and eat (like a lot. we go eat go)!
+  pron.en: tʰeek↑ lăm↑. choong↑ ta→ dee→ ăn→ dee→!
   refs: 8
 - Quán phở ở đâu?
   es: ¿Dónde está el puesto de pho? (puesto pho en dónde)
   pron.es: cuan↑ fơ✓ ơ✓ dơu→?
+  en: Where is the phở stall (stall phở at where)?
+  pron.en: kwan↑ fơ✓ ơ✓ dơw→?
   refs: 5 8
 - Đi thẳng, rồi rẽ trái. Không xa.
   es: Todo recto, luego a la izquierda. No está lejos. (ir recto, luego girar izquierda. no lejos)
   pron.es: di→ thăng✓, zoi→ zè✓ chai↑. jong→ sa→.
+  en: Go straight on, then turn left. It's not far (go straight on, then turn left. no far).
+  pron.en: dee→ tʰăng✓, zohï→ zeh✓ chaï↑. χohng→ sa→.
   refs: 10
 - Hay quá! Tối nay anh có rảnh không?
   es: ¡Qué bien! ¿Estás libre esta noche?
   pron.es: hăi→ cua↑! toi↑ năi→ aiñ→ cò↑ zaiñ✓ jong→?
+  en: How nice! Are you free tonight?
+  pron.en: hăï→ kwa↑! tohï↑ năï→ aïñ→ kO↑ zaïñ✓ χohng→?
   refs: 11 13
 - Xin lỗi, tối nay tôi bận.
   es: Lo siento, esta noche estoy ocupado. (pedir perdón, noche esta yo ocupado)
   pron.es: sin→ loi✓, toi↑ năi→ toi→ bơn↓.
+  en: Sorry, I'm busy tonight (ask pardon, evening this I busy).
+  pron.en: seen→ lohï✓, tohï↑ năï→ tohï→ bơn↓.
   refs: 13
 - Chủ nhật thì sao?
   es: ¿Y el domingo? (domingo entonces cómo)
   pron.es: chu✓ ñơt↓ thi→ sau→?
+  en: What about Sunday (Sunday then how)?
+  pron.en: choo✓ ñơt↓ tʰee→ sow→?
   refs: 12 13
 - Chủ nhật tôi phải học.
   es: El domingo tengo que estudiar. (domingo yo deber estudiar)
   pron.es: chu✓ ñơt↓ toi→ fai✓ hòc↓.
+  en: I have to study on Sunday (Sunday I must study).
+  pron.en: choo✓ ñơt↓ tohï→ faï✓ hOk↓.
   refs: 12
 - Thứ bảy tôi đi chợ Đồng Xuân. Anh có đi không?
   es: El sábado voy al mercado Đồng Xuân. ¿Vienes?
   pron.es: thư↑ băi✓ toi→ di→ chơ↓ dong→ suơn→. aiñ→ cò↑ di→ jong→?
+  en: On Saturday I'm going to Chợ Đồng Xuân. Are you coming?
+  pron.en: tʰư↑ băï✓ tohï→ dee→ chơ↓ dohng→ swơn→. aïñ→ kO↑ dee→ χohng→?
   refs: 10 12
 - Đi! Chúng ta ăn phở ở chợ nhé?
   es: ¡Voy! ¿Comemos pho en el mercado, vale? (¡ir! nosotros comer pho en mercado ¿vale?)
   pron.es: di→! chung↑ ta→ ăn→ fơ✓ ơ✓ chơ↓ ñè↑?
+  en: I'm coming! Let's eat phở at the market, OK (go! we eat phở at market OK)?
+  pron.en: dee→! choong↑ ta→ ăn→ fơ✓ ơ✓ chơ↓ ñeh↑?
   refs: 8 13
 - Không phở! Ở chợ, chúng ta ăn xoài.
   es: ¡Nada de pho! En el mercado comemos mangos.
   pron.es: jong→ fơ✓! ơ✓ chơ↓, chung↑ ta→ ăn→ suai→.
+  en: No phở! At the market we eat mangoes.
+  pron.en: χohng→ fơ✓! ơ✓ chơ↓, choong↑ ta→ ăn→ swaï→.
   refs: 10
 
 notes.es:
@@ -138,3 +162,87 @@ Fíjate: 15 es mười lăm (no «mười năm»). Mươi marca las decenas: hai
 Días: thứ hai (lunes), thứ ba, thứ tư, thứ năm, thứ sáu, thứ bảy (sábado), chủ nhật (domingo).
 
 Iban a por phở bò y acabaron con xoài. Semana cerrada: mañana, lección 15.
+
+notes.en:
+Two weeks done. The six tones are no longer new: your ear starts to know them before you look at the mark, though some still catch you out. This week brought address by age (anh, chị, em), the numbers to twenty and the first plans. Nothing new here: it is all put in order.
+
+1. Tones and special signs (lessons 1 to 13). The six tones do not change; this week added new sounds. Same arrow, same row.
+
+| Mark | Name | Arrow | Row | New examples this week |
+|---|---|---|---|---|
+| (none) | ngang | → | upper | ăn, đi, xa, mai, em, anh |
+| à | huyền | → | lower | bò, bằng, phòng, rồi, tuần |
+| á | sắc | ↑ | upper | thích, lắm, quán, cuối, nhé |
+| ả | hỏi | ✓ | lower | phở, thẳng, phải, rảnh, chủ, khỏe, ngủ |
+| ã | ngã | ✓ | upper | rẽ, cũng, lỗi |
+| ạ | nặng | ↓ | lower | một, rộng, học, bận, định, chị |
+
+Special signs this week (lesson 7's still hold):
+
+| Sign | How it sounds | Examples |
+|---|---|---|
+| ph | the f of fish | phở → fơ✓ |
+| kh | χ, as in Scottish loch | khỏe → χweh✓ |
+| th | tʰ, a t with a puff of air | thẳng → tʰăng✓; thích → tʰeek↑ |
+| nh at the end | ï then ñ, as in aïñ | anh → aïñ→; nhanh → ñaïñ→ |
+| nh at the start | ñ, the ny of canyon | nhà → ña→; nhật → ñơt↓ |
+| gi | z, the z of zoo, with ươ | giường → zương→ |
+| ư | oo with the lips spread, as for ee | thứ → tʰư↑; nhưng → ñưng→ |
+| ơ / â | the vowel of British bird, no r | phở → fơ✓; bận → bơn↓ (â is short) |
+| o open | O, the aw of law said short | bò → bO→; con → kOn→; học → hOk↓ |
+| ô | oh, the o of go held still | bốn → bohn↑; tối → tohï↑ |
+| e open | eh, the e of bed | em → ehm→; xe → seh→; mèo → mehw→ |
+| ươ | ư gliding into ơ | mươi → mươï→; giường → zương→ |
+
+2. Address by age: anh, chị, em, ông, cô, bà (lessons 1, 5, 8, 10, 12).
+
+| Word | Used with | As "you", "he, she", "I" |
+|---|---|---|
+| ông | an older man | "you" (sir) |
+| bà | an older woman | "you" (madam); bà ấy = "she" |
+| cô | a younger or middle-aged woman | "you" (miss); cô ấy = "she" |
+| anh | a man of about your age, or a little older | "you"; "I" when you are the older of the two |
+| chị | a woman of about your age, or a little older | "you"; like anh, "I" when you are the older |
+| em | someone younger | "you"; "I" when you are the younger |
+| tôi | (the speaker) | "I" (neutral, shows no age) |
+
+The pair anh and em (or chị and em) shows who is older: the older one says anh or chị of himself or herself and em to the other, and the younger says em of herself and anh or chị to the older.
+
+3. Vâng and dạ (lessons 1, 5, 12). In the north vâng is the usual polite "yes"; dạ is also used, mostly to elders or to answer a call. In the south dạ is the everyday word. This week vâng came back (lesson 12).
+
+4. Classifiers cái and con (lesson 9).
+
+| Classifier | For | Example |
+|---|---|---|
+| cái | things | hai cái giường (two beds); một cái của tôi (one of mine) |
+| con | animals | con mèo (a cat) |
+
+Một cái is "one" or "one of them": the classifier carries the number. With a number the classifier goes in: hai cái giường.
+
+5. Numbers một to hai mươi (lessons 8 to 11), in words. Say them aloud:
+
+| | | | |
+|---|---|---|---|
+| một | hai | ba | bốn |
+| năm | sáu | bảy | tám |
+| chín | mười | mười một | mười hai |
+| mười ba | mười bốn | mười lăm | mười sáu |
+| mười bảy | mười tám | mười chín | hai mươi |
+
+Note: fifteen is mười lăm, not mười năm (which means "ten years"). Mươi marks the tens: hai mươi is twenty.
+
+6. Place and direction (lessons 5, 6, 10). Ở + place: ở đâu? (where?), ở Hà Nội (in Hanoi), ở gần đây (near here). Gần and xa are "near" and "far". For the way: đi thẳng (straight on), rẽ trái (turn left), rẽ phải (turn right). Rồi is "then", in a sequence.
+
+7. Verbs of this week, and the days (lessons 3, 8, 12, 13).
+
+| Word | Use | Example |
+|---|---|---|
+| thích | to like | Anh có thích phở không? Thích lắm. |
+| muốn | would like (+ verb) | Em muốn đi. |
+| phải | have to (+ verb) | Em phải học. |
+| định | plan, intend (+ verb) | Tôi định ngủ. |
+| đi + verb | go and do | đi ăn, đi làm, đi chơi |
+
+Days: thứ hai (Monday), thứ ba (Tuesday), thứ tư (Wednesday), thứ năm (Thursday), thứ sáu (Friday), thứ bảy (Saturday), chủ nhật (Sunday).
+
+They set out for phở bò and ended up with mangoes.

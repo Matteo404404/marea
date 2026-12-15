@@ -5,36 +5,56 @@ bases: es en
 == 9 A1
 numeral: Bài thứ chín
 numeral.pron.es: bai→ thư↑ chin↑
+numeral.pron.en: baï→ tʰư↑ cheen↑
 title: Hai cái giường
 title.es: Dos camas
+title.en: Two beds
 voices: f m f m f m f
 
 dialogue:
 - Đây là nhà tôi. Mời anh vào, ngồi đi!
   es: Esta es mi casa. Pasa, siéntate. (aquí es casa yo. invitar hermano mayor entrar, sentarse ir)
   pron.es: dơi→ la→ ña→ toi→. mơi→ aiñ→ vau→, ngoi→ di→!
+  en: This is my house. Please come in, and sit down (this is house I. invite you enter, sit go)!
+  pron.en: dơï→ la→ ña→ tohï→. mơï→ aïñ→ vow→, ngohï→ dee→!
 - Đẹp quá! Nhà rộng quá! Có mấy phòng?
   es: ¡Qué bonita! ¡Qué casa tan grande! ¿Cuántas habitaciones hay? (bonita demasiado! casa ancha demasiado! hay cuántas habitación)
   pron.es: dèp↓ cua↑! ña→ zong↓ cua↑! cò↑ mơi↑ fòng→?
+  en: How pretty! What a big house! How many rooms are there (pretty too much! house wide too much! have how many room)?
+  pron.en: dehp↓ kwa↑! ña→ zohng↓ kwa↑! kO↑ mơï↑ fOng→?
 - Có bốn phòng. Phòng nào cũng đẹp.
   es: Hay cuatro habitaciones. Todas son bonitas. (hay cuatro habitación. habitación cuál también bonita)
   pron.es: cò↑ bon↑ fòng→. fòng→ nau→ cung✓ dèp↓.
+  en: There are four rooms. Every room is pretty (have four room. room which also pretty).
+  pron.en: kO↑ bohn↑ fOng→. fOng→ now→ koong✓ dehp↓.
 - Phòng nào là phòng của cô?
   es: ¿Cuál es su habitación? (habitación cuál es habitación de señorita)
   pron.es: fòng→ nau→ la→ fòng→ cuơ✓ co→?
+  en: Which room is yours (room which is room of miss)?
+  pron.en: fOng→ now→ la→ fOng→ kooơ✓ koh→?
 - Phòng nhỏ này. Nhỏ mà đẹp, tôi thích lắm!
   es: Esta habitación pequeña. Pequeña pero bonita, ¡me gusta mucho! (habitación pequeña esta. pequeña pero bonita, yo gustar mucho)
   pron.es: fòng→ ñò✓ năi→. ñò✓ ma→ dèp↓, toi→ thic↑ lăm↑!
+  en: This small room. Small but pretty, I like it a lot (room small this. small but pretty, I like a lot)!
+  pron.en: fOng→ ñO✓ năï→. ñO✓ ma→ dehp↓, tohï→ tʰeek↑ lăm↑!
 - Sao có hai cái giường?
   es: ¿Por qué hay dos camas? (por-qué hay dos clasificador cama)
   pron.es: sau→ cò↑ hai→ cai↑ zương→?
+  en: Why are there two beds (why have two thing bed)?
+  pron.en: sow→ kO↑ haï→ kaï↑ zương→?
 - Một cái của tôi, một cái của con mèo.
   es: Una es mía, otra es del gato. (un clasificador de yo, un clasificador de clasificador gato)
   pron.es: mot↓ cai↑ cuơ✓ toi→, mot↓ cai↑ cuơ✓ còn→ mèu→.
+  en: One is mine, and one is the cat's (one thing of I, one animal of cat).
+  pron.en: moht↓ kaï↑ kooơ✓ tohï→, moht↓ kaï↑ kooơ✓ kOn→ mehw→.
 
 sounds.es:
 1. nặng otra vez: rộng → zong↓, một → mot↓. sắc ↑ en quá↑, bốn↑, cái↑, mấy↑.
 2. ô cerrada (bốn → bon↑) frente a o abierta (phòng → fòng→, con → còn→). gi con ươ: giường → zương→. e abierta y o final: mèo → mèu→.
+
+sounds.en:
+1. Nặng ↓ again, low and short: rộng → zohng↓, một → moht↓. The sắc tone ↑ is on the upper row: quá → kwa↑, bốn → bohn↑, cái → kaï↑, mấy → mơï↑.
+2. ô is oh, the o of go held still, in bốn → bohn↑; o is the open O in phòng → fOng→ and con → kOn→. gi is the z of zoo, here before ươ: giường → zương→. The e is eh, and the o at the end of mèo is a light w: mèo → mehw→.
 
 notes.es:
 1. Rộng: amplio, grande (de espacio). Quá va después del adjetivo: rộng quá = demasiado / ¡qué…! (intensificador, como lắm de la lección 8, pero demasiado / ¡cuánto!). Đẹp quá = ¡qué bonito! Nhà rộng quá = ¡qué casa tan grande! La dueña trata de anh al invitado (lección 8), y él la llama cô.
@@ -45,29 +65,51 @@ notes.es:
 6. Cái: clasificador de cosas. Hai cái giường = dos camas. Con: clasificador de animales. Con mèo = (un) gato. El clasificador solo, con một, vale por «uno»: một cái = una (cama). Con un número, lo natural es poner el clasificador: hai cái giường.
 7. Của lo viste en la lección 6 (xe máy của hàng xóm). Aquí: một cái của tôi = una mía; một cái của con mèo = una del gato. El giro: la segunda cama no es de visitas.
 
+notes.en:
+1. Rộng is "big" for space, and quá comes after the adjective, as in lesson 8: đẹp quá is "how pretty!" and nhà rộng quá is "what a big house!". The host says anh to the guest (lesson 8), and he says cô to her (lesson 1): each picks the word by the other's age and sex.
+2. Mấy goes before its noun, as "how many" does in English: Có mấy phòng? is "How many rooms are there?". The numbers of this lesson are một (one), hai (two), ba (three) and bốn (four).
+3. Nào means "which, out of a set" (lesson 4): Phòng nào là phòng của cô? is "Which room is yours?". Phòng nào cũng đẹp is "every room is pretty", as sáng nào cũng was "every morning" in lesson 8. Này goes after its noun, where English puts "this" before it: phòng nhỏ này is "this small room".
+4. Mà (lesson 6) is "but": nhỏ mà đẹp is "small but pretty".
+5. Sao here asks "why": Sao có hai cái giường? is "Why are there two beds?". In Không sao cả (lesson 1) the same word is part of "no problem".
+6. Cái is the classifier for things and con for animals: hai cái giường is "two beds", con mèo is "a cat". English has no word like cái for beds or cats, though it has "a cup of" and "a pair of" for some nouns. Một cái can stand alone for "one of them", and with a number the classifier goes in: hai cái giường.
+7. Của (lesson 6) links a thing to its owner: một cái của tôi is "one of mine", một cái của con mèo is "one of the cat's". The twist: the second bed is not for a visitor; it is the cat's.
+
 ex1:
 - Nhà ông có mấy phòng?
   es: ¿Cuántas habitaciones hay en su casa?
+  en: How many rooms are there in your house?
 - Phòng này nhỏ quá!
   es: ¡Qué pequeña es esta habitación!
+  en: This room is so small!
 - Con mèo này của ai?
   es: ¿De quién es este gato?
+  en: Whose cat is this?
 - Hai cái giường này nhỏ quá.
   es: Estas dos camas son muy pequeñas.
+  en: These two beds are so small.
 - Sao cô mệt?
   es: ¿Por qué está usted cansada?
+  en: Why are you tired?
 
 ex2:
 - Nhà ông Nam [rộng] [quá]!
   es: ¡Qué grande es la casa del señor Nam!
+  en: Mr Nam's house is so big!
 - Nhà hàng xóm có [mấy] phòng?
   es: ¿Cuántas habitaciones tiene la casa del vecino?
+  en: How many rooms does the neighbour's house have?
 - Tôi có [hai] con mèo.
   es: Tengo dos gatos.
+  en: I have two cats.
 - Con mèo [này] ngủ trong nhà tôi.
   es: Este gato duerme en mi casa.
+  en: This cat sleeps in my house.
 - Nhà tôi có bốn [cái] giường.
   es: En mi casa hay cuatro camas.
+  en: My house has four beds.
 
 culture.es:
 En el casco antiguo de Hanói muchas casas son nhà ống: fachada estrecha (a veces solo unos metros) y varios pisos hacia arriba. Por fuera parecen delgadas; por dentro hay más habitaciones de lo que parece. Por eso «nhà rộng quá» puede sorprender a quien solo mira la calle.
+
+culture.en:
+In the Old Quarter of Hanoi many houses are nhà ống, the narrow "tube houses": a front only a few metres wide, with several floors going up. From the street they look thin; inside there are more rooms than you would expect. So nhà rộng quá, "what a big house", can surprise someone who has only seen the street.

@@ -5,36 +5,56 @@ bases: es en
 == 11 A1
 numeral: Bài thứ mười một
 numeral.pron.es: bai→ thư↑ mươi→ mot↓
+numeral.pron.en: baï→ tʰư↑ mươï→ moht↓
 title: Nhanh nhưng không khỏe
 title.es: Rápido, pero no sano
+title.en: Fast, but not healthy
 voices: f m f m f m f
 
 dialogue:
 - Chào anh! Anh đi làm bằng gì?
   es: ¡Buenos días! ¿Con qué vas al trabajo? (saludar hermano mayor! hermano mayor ir trabajar por-medio qué)
   pron.es: chau→ aiñ→! aiñ→ di→ lam→ băng→ zi→?
+  en: Good morning! How do you get to work (greet you! you go work by-means what)?
+  pron.en: chow→ aïñ→! aïñ→ dee→ lam→ băng→ zee→?
 - Chào cô! Tôi đi bằng xe đạp. Sáng nào tôi cũng đi, thích lắm.
   es: Buenos días. Voy en bicicleta. Todas las mañanas, y me gusta mucho. (yo ir por-medio bicicleta. mañana cuál yo también ir, gustar mucho)
   pron.es: chau→ co→! toi→ di→ băng→ sè→ dap↓. sang↑ nau→ toi→ cung✓ di→, thic↑ lăm↑.
+  en: Good morning, miss! I go by bike. Every morning I go, and I like it a lot (I go by bike. morning which I also go, like a lot).
+  pron.en: chow→ koh→! tohï→ dee→ băng→ seh→ dap↓. sang↑ now→ tohï→ koong✓ dee→, tʰeek↑ lăm↑.
 - Xa không?
   es: ¿Está lejos? (lejos no)
   pron.es: sa→ jong→?
+  en: Is it far (far no)?
+  pron.en: sa→ χohng→?
 - Không. Hai mươi phút thôi, đường đẹp lắm, tôi không mệt. Còn cô?
   es: No. Veinte minutos nada más, la calle es muy bonita y no me canso. ¿Y usted? (no. dos diez minuto solo, calle bonita mucho)
   pron.es: jong→. hai→ mươi→ fut↑ thoi→, dương→ dèp↓ lăm↑, toi→ jong→ met↓. còn→ co→?
+  en: No. Twenty minutes, that's all. The street is very pretty, and I'm not tired. And you (no. two ten minute only, street pretty very, I not tired, and miss)?
+  pron.en: χohng→. haï→ mươï→ foot↑ tʰohï→, dương→ dehp↓ lăm↑, tohï→ χohng→ mayt↓. kOn→ koh→?
 - Anh khỏe lắm. Hay quá! Tôi đi bằng xe máy, nhà tôi xa lắm.
   es: Usted está en forma. ¡Qué bien! Yo voy en moto, vivo muy lejos. (bueno demasiado! hermano mayor sano mucho. yo ir por-medio moto)
   pron.es: aiñ→ juè✓ lăm↑. hăi→ cua↑! toi→ di→ băng→ sè→ măi↑, ña→ toi→ sa→ lăm↑.
+  en: You're very healthy. How nice! I go by motorbike, and my house is very far (you healthy very. good too much! I go by motorbike, house I far very).
+  pron.en: aïñ→ χweh✓ lăm↑. hăï→ kwa↑! tohï→ dee→ băng→ seh→ măï↑, ña→ tohï→ sa→ lăm↑.
 - Xe máy! Nhanh không?
   es: ¡La moto! ¿Es rápido? (rápido no)
   pron.es: sè→ măi↑! ñaiñ→ jong→?
+  en: Motorbike! Is it fast?
+  pron.en: seh→ măï↑! ñaïñ→ χohng→?
 - Nhanh… nhưng không khỏe.
   es: Rápido… pero no es sano. (rápido… pero no sano)
   pron.es: ñaiñ→… ñưng→ jong→ juè✓.
+  en: Fast… but not healthy (fast… but no healthy).
+  pron.en: ñaïñ→… ñưng→ χohng→ χweh✓.
 
 sounds.es:
 1. nh final suena iñ: nhanh → ñaiñ→. kh suena j (como «jamón», más suave): khỏe → juè✓.
 2. ươ en mươi → mươi→. bằng lleva huyền (fila de abajo): băng→. nặng en đạp → dap↓.
+
+sounds.en:
+1. The final nh is ï + ñ, as in aïñ: nhanh → ñaïñ→. kh is χ, as in Scottish loch: khỏe → χweh✓.
+2. ươ is ư gliding into ơ, in one syllable: mươi → mươï→. bằng has the huyền tone, on the lower row: băng→. đạp has nặng, low and very short: đạp → dap↓.
 
 notes.es:
 1. Đi làm: ir al trabajo / trabajar (como actividad del día). Làm lo viste en la lección 5; aquí va con đi.
@@ -44,32 +64,56 @@ notes.es:
 5. Nhanh: rápido. Không khỏe: no sano / no saludable (khỏe = sano, en forma). Nhưng: pero. Es la primera vez que ves nhưng; mà (lección 6) también contrastaba, pero nhưng es el «pero» más directo.
 6. Anh otra vez (lección 8): dos colegas de edad parecida. El giro: la moto es rápida… pero el cuerpo lo nota.
 
+notes.en:
+1. Đi làm is "go to work". Làm (lesson 5) is "work", and here it follows đi. Vietnamese has no "to" after đi.
+2. Bằng is "by", for a way of travelling: đi bằng xe đạp is "go by bike", đi bằng xe máy is "go by motorbike" (xe máy, lesson 6). Bằng gì? is "by what?", which English says as "how?" in "How do you get to work?".
+3. Numbers from six to twenty, in words: sáu (six), bảy (seven), tám (eight), chín (nine), mười (ten), mười một (eleven), mười hai (twelve) up to mười chín (nineteen), and hai mươi (twenty). Vietnamese says eleven as "ten one" and twenty as "two ten": mươi marks the tens. Hai mươi phút is "twenty minutes". Đường (lesson 10) is "street" or "road".
+4. Hay means "nice" or "good". Quá (lesson 8) comes after it, as it came after rộng in lesson 9: hay quá is "how nice!".
+5. Khỏe (lesson 5) is "healthy" or "well": Tôi khỏe was "I'm well". Không khỏe is "not healthy". Nhanh is "fast". Nhưng is "but"; mà (lesson 6) also joined two opposite ideas: nhỏ mà đẹp.
+6. Anh (lesson 8) again, between two people of about the same age. The twist: the motorbike is fast, but the body notices.
+
 ex1:
 - Cô đi chợ bằng gì?
   es: ¿En qué va usted al mercado?
+  en: How do you get to the market?
 - Chị tôi đi làm bằng xe máy. Nhanh lắm!
   es: Mi hermana va al trabajo en moto. ¡Es muy rápido!
+  en: My sister goes to work by motorbike. It's very fast!
 - Nhà tôi có tám phòng.
   es: Mi casa tiene ocho habitaciones.
+  en: My house has eight rooms.
 - Xe đạp không nhanh, nhưng hay.
   es: La bici no es rápida, pero está bien.
+  en: The bike isn't fast, but it's nice.
 - Ông có khỏe không?
   es: ¿Está usted bien?
+  en: Are you well?
 
 ex2:
 - Ông Nam đi [làm] bằng xe [đạp].
   es: El señor Nam va al trabajo en bicicleta.
+  en: Mr Nam goes to work by bike.
 - Hàng xóm đi chợ [bằng] xe máy.
   es: El vecino va al mercado en moto.
+  en: The neighbour goes to the market by motorbike.
 - Chợ xa nhà tôi. Năm [mươi] phút.
   es: El mercado está lejos de mi casa. Cincuenta minutos.
+  en: The market is far from my house. Fifty minutes.
 - Xe đạp hay [quá]!
   es: ¡Qué buena es la bici!
+  en: The bike is so nice!
 - Xe máy nhanh, [nhưng] xe đạp [khỏe].
   es: La moto es rápida, pero la bici es sana.
+  en: The motorbike is fast, but the bike is healthy.
 
 culture.es:
 Por la mañana Hanói se llena de xe đạp y, sobre todo, de xe máy. La bicicleta sigue siendo habitual para trayectos cortos; la moto, para casi todo lo demás. El atasco de motos a primera hora es el paisaje sonoro de la ciudad.
 
+culture.en:
+In the morning Hanoi fills with bicycles and, above all, motorbikes. The bicycle is still common for short trips; the motorbike does almost everything else. The early-morning jam of motorbikes is the city's soundscape.
+
 aside.es:
 Ya vas por la segunda semana. No intentes memorizar cada marca de tono todavía: oye, repite y vuelve a las lecciones. Los tonos se asientan con el oído, no con la lista.
+
+aside.en:
+You are already in the second week. Do not try to memorise every tone mark yet: listen, repeat, and go back to the lessons. Tones settle in the ear, not on the list.

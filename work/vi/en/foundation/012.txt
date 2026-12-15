@@ -5,36 +5,56 @@ bases: es en
 == 12 A1
 numeral: Bài thứ mười hai
 numeral.pron.es: bai→ thư↑ mươi→ hai→
+numeral.pron.en: baï→ tʰư↑ mươï→ haï→
 title: Chủ nhật đi đâu?
 title.es: ¿Dónde el domingo?
+title.en: Where on Sunday?
 voices: f m f m f m f
 
 dialogue:
 - Anh ơi! Chủ nhật anh đi chơi ở đâu?
   es: ¡Oye! ¿Dónde va usted a pasear el domingo? (domingo hermano mayor ir divertirse en dónde)
   pron.es: aiñ→ ơi→! chu✓ ñơt↓ aiñ→ di→ chơi→ ơ✓ dơu→?
+  en: Hey, you! Where are you going out on Sunday (Sunday you go out at where)?
+  pron.en: aïñ→ ơï→! choo✓ ñơt↓ aïñ→ dee→ chơï→ ơ✓ dơw→?
 - Anh đi Hồ Tây. Em có đi không?
   es: Yo voy al lago del Oeste. ¿Tú vienes? (hermano mayor ir lago Oeste. hermano menor ¿hay ir no?)
   pron.es: aiñ→ di→ ho→ tơi→. èm→ cò↑ di→ jong→?
+  en: I'm going to West Lake. Are you coming (I go West Lake. you have go no)?
+  pron.en: aïñ→ dee→ hoh→ tơï→. ehm→ kO↑ dee→ χohng→?
 - Em muốn đi, nhưng em phải học. Chán quá.
   es: Quiero ir, pero tengo que estudiar. ¡Qué rollo! (hermano menor querer ir, pero hermano menor deber estudiar. aburrido demasiado)
   pron.es: èm→ muơn↑ di→, ñưng→ èm→ fai✓ hòc↓. chan↑ cua↑.
+  en: I'd like to go, but I have to study. How boring (I want go, but I must study. boring too much)!
+  pron.en: ehm→ mooơn↑ dee→, ñưng→ ehm→ faï✓ hOk↓. chan↑ kwa↑.
 - Tiếc quá! Hồ Tây đẹp lắm, buổi chiều mát lắm. Học ngày chủ nhật?
   es: ¡Qué pena! El lago es muy bonito y por la tarde hace fresco. ¿Estudiar en domingo? (pena demasiado! lago Oeste bonito mucho. estudiar día domingo)
   pron.es: tiơc↑ cua↑! ho→ tơi→ dèp↓ lăm↑, buơi✓ chiơu→ mat↑ lăm↑. hòc↓ ngăi→ chu✓ ñơt↓?
+  en: What a pity! West Lake is very pretty, and the afternoon is very cool. Studying on Sunday (pity too much! West Lake pretty very, afternoon cool very. study day Sunday)?
+  pron.en: teeơk↑ kwa↑! hoh→ tơï→ dehp↓ lăm↑, booơï✓ cheeơw→ mat↑ lăm↑. hOk↓ ngăï→ choo✓ ñơt↓?
 - Vâng, cả ngày em phải ngồi học ở nhà, không đi đâu được.
   es: Sí, tengo que pasarme el día sentada estudiando en casa, no puedo ir a ninguna parte. (sí, todo día hermano menor deber sentarse estudiar en casa)
   pron.es: vơng→, ca✓ ngăi→ èm→ fai✓ ngoi→ hòc↓ ơ✓ ña→, jong→ di→ dơu→ dươc↓.
+  en: Yes, I have to sit at home studying all day. I can't go anywhere (yes, all day younger one must sit study at home, not go where can).
+  pron.en: vơng→, ka✓ ngăï→ ehm→ faï✓ ngohï→ hOk↓ ơ✓ ña→, χohng→ dee→ dơw→ dươk↓.
 - Sao?
   es: ¿Por qué?
   pron.es: sau→?
+  en: Why?
+  pron.en: sow→?
 - Thứ hai em thi, em phải học nhiều.
   es: El lunes tengo examen y tengo que estudiar mucho. (día dos hermano menor examinarse)
   pron.es: thư↑ hai→ èm→ thi→, èm→ fai✓ hòc↓ ñiơu→.
+  en: I have an exam on Monday. I have to study a lot (day two younger one sit exam, younger one must study many).
+  pron.en: tʰư↑ haï→ ehm→ tʰee→, ehm→ faï✓ hOk↓ ñeeơw→.
 
 sounds.es:
 1. ư en thứ y nhưng: thư↑, ñưng→. th otra vez: thứ → thư↑, thi → thi→.
 2. nặng: học → hòc↓, nhật → ñơt↓. hỏi abajo: chủ → chu✓, phải → fai✓.
+
+sounds.en:
+1. ư is oo said with the lips spread, as for ee: thứ → tʰư↑, nhưng → ñưng→. th again, in thi → tʰee→.
+2. nặng ↓ in học → hOk↓ and nhật → ñơt↓. hỏi is on the lower row in chủ → choo✓ and phải → faï✓.
 
 notes.es:
 1. Em: hermano o hermana menor, y también «tú» (o «yo») cuando hablas con alguien mayor. Aquí el colega mayor dice anh de sí mismo y em al más joven; el joven dice em de sí mismo y anh al mayor. El par anh / em fija quién es mayor. Lo vimos con anh en la lección 8; em es la otra mitad.
@@ -43,29 +63,49 @@ notes.es:
 4. Phải + verbo: tener que / deber. Em phải học = tengo que estudiar. La misma sílaba apareció en phải không (lección 5, «¿verdad?») y en rẽ phải (lección 10, «derecha»); aquí el sentido es «deber».
 5. Chán quá: ¡qué aburrido! Tiếc quá: ¡qué pena! Cả ngày: todo el día (cả = todo). Vâng: sí cortés del norte (lección 5). Sao: por qué (lección 9). Thi: examinarse / hacer un examen. Thứ hai em thi = el lunes tengo examen. El giro: el domingo no es libre… por el lunes.
 
+notes.en:
+1. Em is "younger brother or sister". To a younger person it is "you"; said of yourself to someone older, it is "I". The older one says anh of himself and em to the younger; the younger says em of herself and anh to the older. The pair anh and em shows who is older. Anh (lesson 8) is "you" to a man of about your age.
+2. Chủ nhật is "Sunday". Thứ with a number names the days: thứ hai is "Monday", literally "the second", up to thứ bảy, "Saturday". Sunday is chủ nhật, not a numbered day. Ngày is "day": ngày chủ nhật is "on Sunday", with the "on" English uses for days.
+3. Đi chơi is "go out", "go for a day out" or "have fun". Hồ Tây is West Lake, the big lake north of central Hanoi.
+4. Phải before a verb is "have to" or "must": em phải học is "I have to study". It is the same word as phải không (lesson 5, "right?") and as rẽ phải, "turn right", in the exercises of lesson 10.
+5. Chán quá is "how boring!", and tiếc quá is "what a pity!". Cả ngày is "all day": cả is "all". Vâng (lesson 1) is the polite "yes". Sao (lesson 9) asks "why". Thi is "sit an exam", so em thi is "I have an exam". The twist: Sunday is not free, because of Monday.
+
 ex1:
 - Thứ hai em phải đi làm.
   es: El lunes tengo que ir a trabajar.
+  en: I have to go to work on Monday.
 - Chủ nhật chúng ta đi chơi đi!
   es: ¡El domingo vamos a pasear!
+  en: Let's go out on Sunday!
 - Em có muốn đi Hồ Tây không?
   es: ¿Quieres ir al lago del Oeste?
+  en: Would you like to go to West Lake?
 - Sao anh phải học?
   es: ¿Por qué tienes que estudiar?
+  en: Why do you have to study?
 - Thứ ba anh có thi không?
   es: ¿Tienes examen el martes?
+  en: Do you have an exam on Tuesday?
 
 ex2:
 - Chúng ta đi [chơi] ở Hồ Tây.
   es: Vamos a pasear al lago del Oeste.
+  en: We'll go for a day out at West Lake.
 - Anh muốn đi chơi, nhưng anh [phải] đi [làm].
   es: Quiero ir a pasear, pero tengo que ir a trabajar.
+  en: I'd like to go out, but I have to go to work.
 - Em đi làm [ngày] thứ hai, [phải] không?
   es: Vas a trabajar el lunes, ¿verdad?
+  en: You go to work on Monday, don't you?
 - [Vâng], em thích Hồ Tây.
   es: Sí, me gusta el lago del Oeste.
+  en: Yes, I like West Lake.
 - Thứ [ba] anh phải [học].
   es: El martes tengo que estudiar.
+  en: I have to study on Tuesday.
 
 culture.es:
 El Hồ Tây (lago del Oeste) es el paseo típico del domingo en Hanói: caminar, tomar algo en una terraza, alquilar una bici. Los días de la semana se dicen thứ hai (lunes) … thứ bảy (sábado) y chủ nhật (domingo): la semana empieza en lunes, como en España.
+
+culture.en:
+West Lake (Hồ Tây) is Hanoi's typical Sunday outing: a stroll round the lake, a drink on a terrace, a hired bike. The days are counted from Monday: thứ hai (Monday) up to thứ bảy (Saturday), and chủ nhật (Sunday) comes last.

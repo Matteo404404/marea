@@ -5,39 +5,61 @@ bases: es en
 == 10 A1
 numeral: Bài thứ mười
 numeral.pron.es: bai→ thư↑ mươi→
+numeral.pron.en: baï→ tʰư↑ mươï→
 title: Chợ ở đâu?
 title.es: ¿Dónde está el mercado?
+title.en: Where is the market?
 voices: f f f f f f f f
 
 dialogue:
 - Chợ Đồng Xuân ở đâu?
   es: ¿Dónde está el mercado Đồng Xuân? (mercado Đồng Xuân en dónde)
   pron.es: chơ↓ dong→ suơn→ ơ✓ dơu→?
+  en: Where is Chợ Đồng Xuân (market Đồng Xuân at where)?
+  pron.en: chơ↓ dohng→ swơn→ ơ✓ dơw→?
 - Đi thẳng, rồi rẽ trái. Đường này đông lắm, chị cẩn thận nhé.
   es: Siga todo recto y luego gire a la izquierda. Esta calle está muy llena de gente, tenga cuidado. (ir recto, luego girar izquierda. calle esta llena mucho, hermana mayor cuidado, ¿vale?)
   pron.es: di→ thăng✓, zoi→ zè✓ chai↑. dương→ năi→ dong→ lăm↑, chi↓ cơn✓ thơn↓ ñè↑.
+  en: Go straight on, then turn left. This street is very busy, be careful, OK (go straight, then turn left. street this busy very, sister be careful, OK)?
+  pron.en: dee→ tʰăng✓, zohï→ zeh✓ chaï↑. dương→ năï→ dohng→ lăm↑, chee↓ kơn✓ tʰơn↓ ñeh↑.
 - Xa không?
   es: ¿Está lejos? (lejos no)
   pron.es: sa→ jong→?
+  en: Is it far (far no)?
+  pron.en: sa→ χohng→?
 - Không xa. Năm phút thôi.
   es: No está lejos. Cinco minutos, nada más. (no lejos. cinco minuto solo)
   pron.es: jong→ sa→. năm→ fut↑ thoi→.
+  en: It's not far. Five minutes, that's all (no far. five minute only).
+  pron.en: χohng→ sa→. năm→ foot↑ tʰohï→.
 - Chị đi bộ cũng được, không cần đi xe.
   es: Puede ir andando, no hace falta ir en vehículo. (hermana mayor ir caminar también bien, no necesitar ir vehículo)
   pron.es: chi↓ di→ bo↓ cung✓ dươc↓, jong→ cơn→ di→ sè→.
+  en: Walking is fine too, you don't need to take a vehicle (sister walk also fine, not need go vehicle).
+  pron.en: chee↓ dee→ boh↓ koong✓ dươk↓, χohng→ kơn→ dee→ seh→.
 - Tôi thích đi bộ. Cảm ơn chị rất nhiều!
   es: Me gusta caminar. ¡Muchísimas gracias! (yo gustar ir caminar. agradecer hermana mayor muy mucho)
   pron.es: toi→ thic↑ di→ bo↓. cam✓ ơn→ chi↓ zơt↑ ñiơu→!
+  en: I like walking. Thank you very much (I like go walk. thank sister very much)!
+  pron.en: tohï→ tʰeek↑ dee→ boh↓. kam✓ ơn→ chee↓ zơt↑ ñeeơw→!
 - Không có gì, chuyện nhỏ thôi. Chúc chị đi vui vẻ!
   es: De nada, es poca cosa. ¡Que le vaya bien! (no hay qué, cosa pequeña solo. desear hermana mayor ir alegre)
   pron.es: jong→ cò↑ zi→, chuiơn↓ ñò✓ thoi→. chuc↑ chi↓ di→ vui→ vè✓!
+  en: You're welcome, it's only a small thing. Have a good trip (not have what, matter small only. wish sister go happy)!
+  pron.en: χohng→ kO↑ zee→, chweeơn↓ ñO✓ tʰohï→. chook↑ chee↓ dee→ vooï→ veh✓!
 - Mời chị mua xoài!
   es: ¡Le invito a comprar mangos! (invitar hermana mayor comprar mango)
   pron.es: mơi→ chi↓ muơ→ suai→!
+  en: Please buy mangoes (invite sister buy mango)!
+  pron.en: mơï→ chee↓ mooơ→ swaï→!
 
 sounds.es:
 1. th: una t seguida enseguida de un soplo de aire: thẳng → thăng✓. ch como en «chico»: chợ → chơ↓, chị → chi↓.
 2. hỏi y ngã otra vez con ✓: thẳng✓ y phải✓ van abajo (hỏi); rẽ✓ va arriba (ngã). đ firme, como en «donde»: Đồng → dong→.
+
+sounds.en:
+1. tʰ is a t with a puff of air, as in the t of top: thẳng → tʰăng✓. ch is close to the ch of church, lighter and with no puff of air: chợ → chơ↓, chị → chee↓.
+2. The hỏi tone is on the lower row in thẳng✓ and phải✓ (faï✓), and the ngã tone is on the upper row in rẽ✓ (zeh✓). đ is a firm d: Đồng → dohng→.
 
 notes.es:
 1. Chợ: mercado. Chợ Đồng Xuân es el mercado cubierto más famoso del casco antiguo de Hanói. Ở đâu? lo viste en las lecciones 5 y 6.
@@ -50,29 +72,53 @@ notes.es:
 8. Cảm ơn chị rất nhiều: muchísimas gracias (rất nhiều = muy mucho). Chuyện nhỏ thôi: es poca cosa (cosa pequeña nada más). Chúc chị đi vui vẻ!: ¡que le vaya bien! (chúc = desear, vui vẻ = alegre).
 9. Mời chị mua xoài: la vendedora te invita a comprar (mời, lección 1). Xoài: mango. El giro: te ha indicado el camino… y de paso te vende fruta.
 
+notes.en:
+1. Chợ is "market". Chợ Đồng Xuân is the well-known covered market of the Old Quarter. Ở đâu (lesson 5) asks "where", and here ở means "be at": Chợ ở đâu? is "Where is the market?".
+2. Chị means "elder sister", and as "you" it is said to a woman of about your age or a little older, as anh (lesson 8) is said to a man. The tourist and the seller say chị to each other, and English says "you" to both.
+3. Đi thẳng is "go straight on"; rẽ trái is "turn left", and rẽ phải "turn right" (in the exercises). Phải in rẽ phải means "right", not the phải of phải không (lesson 5). Rồi (lesson 8) means "already"; in a sequence it means "then": đi thẳng, rồi rẽ trái is "go straight on, then turn left".
+4. Đông is "busy", "crowded": Đường này đông lắm is "This street is very busy". Cẩn thận is "be careful". Nhé at the end asks for agreement, "OK?": chị cẩn thận nhé is "be careful, OK?".
+5. Xa is "far", and gần (lesson 6) is "near". Xa không? is "Is it far?", and không xa is "not far".
+6. Năm is "five" (it also means "year", and the context decides). Phút is "minute": năm phút is "five minutes". Thôi, as in Đi thôi (lesson 8), closes the sentence: năm phút thôi is "five minutes, that's all".
+7. Đi bộ (lesson 8) is "walk", "go on foot". Cũng được is "that's fine too": cũng is "too", được is "is fine". Không cần is "no need". Xe is "vehicle" here, as in xe máy (lesson 6). Tôi thích đi bộ is "I like walking".
+8. Cảm ơn chị rất nhiều is "thank you very much": rất goes before nhiều, as it goes before an adjective (lesson 8). Chuyện nhỏ thôi is "it's only a small thing". Chúc is "wish", and vui vẻ is "happy": Chúc chị đi vui vẻ is "Have a good trip!".
+9. Mời (lesson 1) here offers: Mời chị mua xoài is "Please buy mangoes". Xoài is "mango". The twist: she has told you the way, and now she is selling you fruit.
+
 ex1:
 - Nhà chị có xa không?
   es: ¿Tu casa está lejos?
+  en: Is your house far?
 - Đi thẳng năm phút, rồi rẽ phải.
   es: Todo recto cinco minutos, luego a la derecha.
+  en: Go straight on for five minutes, then turn right.
 - Tôi muốn mua xoài.
   es: Quiero comprar mangos.
+  en: I'd like to buy mangoes.
 - Chợ ở gần đây. Năm phút.
   es: El mercado está cerca de aquí. Cinco minutos.
+  en: The market is near here. Five minutes.
 - Chị có thích xoài không?
   es: ¿Te gustan los mangos?
+  en: Do you like mangoes?
 
 ex2:
 - Nhà chị [ở] [đâu]?
   es: ¿Dónde está tu casa?
+  en: Where is your house?
 - Rẽ [trái], rồi đi [thẳng].
   es: Gire a la izquierda, luego siga recto.
+  en: Turn left, then go straight on.
 - Nhà hàng xóm có [xa] không?
   es: ¿Está lejos la casa del vecino?
+  en: Is the neighbour's house far?
 - Chợ gần nhà tôi. [Bốn] phút.
   es: El mercado está cerca de mi casa. Cuatro minutos.
+  en: The market is near my house. Four minutes.
 - Chị [mua] [xoài] ở chợ.
   es: Compras mangos en el mercado.
+  en: You buy mangoes at the market.
 
 culture.es:
 En Hanói se pregunta el camino en la calle todo el rato, y la gente responde con đi thẳng, rẽ trái, rẽ phải. Los mercados de barrio (chợ) venden fruta, verdura y de todo; Đồng Xuân es el grande del centro. Chị es el trato natural con una mujer de edad parecida o un poco mayor: no hace falta ser familia.
+
+culture.en:
+In Hanoi people ask the way in the street all the time, and the answer is đi thẳng, rẽ trái, rẽ phải: straight on, turn left, turn right. Neighbourhood markets (chợ) sell fruit, vegetables and everything else; Đồng Xuân is the big one in the centre. Chị is the natural word for a woman of about your age or a little older: you do not have to be related.

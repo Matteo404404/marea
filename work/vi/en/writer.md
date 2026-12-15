@@ -357,3 +357,11 @@ Notes
 - Do not carry "the adjective never changes for gender or number" into English: English adjectives do not change either. The point for English readers is that là is not put before an adjective (Tôi là mệt is wrong).
 - Do not repeat a Spanish claim the dialogue does not support (the lake being Hoan Kiem, the motorbike sleeping "every night"); say only what the lines say.
 - The same Vietnamese greeting keeps the same English across lessons (Chào cô! = Good morning, miss! in lessons 1–7), and an address word that closes a question (…, ông?) is translated ("sir") with its literal in the bracket.
+
+## Rules added after week 2 (lessons 8–14)
+
+- A literal bracket repeats the Vietnamese words only: "(you have like phở no)", never "like it" or "stall of it"; it goes inside the sentence, before its ? or !, even when it covers two sentences.
+- Do not stack "Shall we … , OK?": nhé already asks, so "Let's go out, OK?". Keep each set phrase to its sense: chúc đi vui vẻ is "Have a good trip", not "Have a nice day".
+- "(lesson N)" is the first dialogue line: vâng is lesson 1 (lesson 5 only explains it), cũng is lesson 4, not 6 as in notes.es. Revision tables quote only forms the dialogues of lessons 1–13 have (ông ấy is first in lesson 15).
+- Sound notes name the sign and its English figure (final nh is ï + ñ, ươ is ư gliding into ơ), never a spelling remark or an unchecked "softer"; a nặng tone is "the nặng tone", not "one is nặng".
+- Keep the order of the file: aside.en goes after aside.es. A twist line names the speaker the dialogue gives (voices m: "he"), and a revision intro says "address by age", not between siblings.
