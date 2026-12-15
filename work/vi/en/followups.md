@@ -8,3 +8,4 @@
 - vi Foundation 16 and 17 culture.es: unverified claims (people correct it with a smile; many shops close at midday), kept in the English side too. Check before the merge.
 - vi Foundation 22 line 10 es «mi media decena» where the Vietnamese says «của chị» (yours, the older woman's). Spanish side; fix before the merge. Foundation 25: voices line had line 15 as f (the customer, a man, says «Ớt… ít thôi»): FIXED in the working copy (f m … m m m), 2026-12-15.
 - vi Foundation 45 voices: lines 6–10 were shifted (the clerk reads the scale and proposes a lighter bag, the passenger explains coffee and hat): FIXED in the working copy, m f f m f f m f m f f m f m f, 2026-12-15.
+- vi Foundation 71 line 6: the customer (who calls the barber cô) said «còn lại để anh lo»: now «để cô lo» in the working copy, 2026-12-15 (the es line already reads it as the barber). Check notes.es/notes.en that quote it.
