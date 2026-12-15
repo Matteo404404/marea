@@ -174,3 +174,11 @@ course, not two, as a Perfectionnement follows its Foundation book.
 - Add nothing the Vietnamese lacks ("permitted" for a bare khung giờ, "little" for quán, "your" for a bare kiến nghị, "jackets" for kéo khóa áo, a "that's that" explanation) and give each Vietnamese structure its English grammar ("I wish your office to examine", "propose that the contractor keep", "Come home" in a wife's message).
 - A "(lesson N)" is the first dialogue line of that sense: bảo + person + verb is lesson 5, not 17; a Foundation quotation is checked (Kính gửi and Trân trọng are Foundation, lesson 89, "Dear Sir or Madam" and "Yours faithfully").
 - A revision table quotes only forms of the dialogues it cites (được phép is a permission, not the passive được + verb: use được ghi nhận, được nhắc nhở), and a sentence under it never invents a link the lessons lack (thống nhất is not in the letters).
+
+## Rules added after week 8 (lessons 50–56)
+
+- A revision keeps every row and paragraph of the Spanish tables (the money row of the euphemism table was dropped in 056): translate them, cutting only a claim the lessons do not show ("se oye en la escuela", "almost never means all done"). A revision never swaps in Foundation numbers it has not checked: hóa ra is Foundation lesson 58, người Việt ở nước ngoài lesson 97 (not 39), chùa first appears in Chùa Cầu (lesson 18).
+- An ex2 line must not give the blank in Vietnamese ("heaven is thiên", "called Việt kiều"): describe it ("heaven (trời) and earth (đất) each have a learned word of their own").
+- Keep one English per word and the same wording of line and note: kháng chiến "resistance", sâu rộng "deeply and widely", chan "pour", bàn nhỏ "talk in low voices", rộng "big" (not "bigger"), ra hồn "decent" (never "worthy of the name"), nháp "rough draft" against bản thảo "draft".
+- Do not add a gender the Vietnamese lacks (một người "a person … their name", "the author", "the grandson's" only because the es line says nieto) or a possessive for a bare noun (cất điện thoại "put the mobile away"); gắp is "pick up", never "put in someone's bowl"; a dish name (bóng, chả) is kept and not glossed with a claim the lessons lack.
+- Check the sentence numbers of an expression list by counting the Vietnamese lines: ra mắt is also in sentence 16 (053).
