@@ -1,46 +1,63 @@
 course: vi
 stage: foundation
-bases: es
+bases: es en
 
 == 26 A2
 numeral: Bài thứ hai mươi sáu
 title: Đắt quá!
 title.es: ¡Qué caro!
+title.en: Too expensive!
 voices: m f m f m f m f m f m f m f m f
 
 dialogue:
 - Hôm qua tôi đi chợ đêm, đông người lắm.
   es: Ayer fui al mercado nocturno, había muchísima gente. (ayer yo ir mercado noche, gente mucha mucha)
+  en: Yesterday I went to the night market. It was very crowded (yesterday I go market night, people crowded a lot).
 - Ồ, anh mua gì thế?
   es: ¡Vaya! ¿Qué compraste? (oh, tú comprar qué así)
+  en: Oh, what did you buy?
 - Cái nón lá này đẹp không?
   es: ¿Este sombrero es bonito? (clasificador sombrero-hoja este bonito no)
+  en: Is this nón lá nice?
 - Rất đẹp. Anh trả bao nhiêu?
   es: Muy bonito. ¿Cuánto pagaste? (muy bonito. hermano mayor pagar cuánto)
+  en: Very nice. How much did you pay?
 - Hai trăm nghìn, ở chợ đêm. Tiếc quá, tôi chưa biết giá.
   es: Doscientos mil, en el mercado nocturno. ¡Qué pena, no sabía el precio! (doscientos mil, en mercado noche. pena mucho, yo aún-no saber precio)
+  en: Two hundred thousand, at the night market. What a pity, I didn't know the price yet.
 - Đắt! Bình thường tám mươi, không phải hai trăm.
   es: ¡Caro! Lo normal son ochenta, no doscientos. (caro. normal ochenta, no ser doscientos)
+  en: Expensive! Normally it's eighty, not two hundred.
 - Tám mươi nghìn?
   es: ¿Ochenta mil?
+  en: Eighty thousand?
 - Ừ. Tôi đang học mặc cả.
   es: Sí. Estoy aprendiendo a regatear. (sí. yo estando aprender regatear)
+  en: Yes. I'm learning to bargain.
 - Học mặc cả ở đâu thế?
   es: ¿Y dónde estás aprendiendo a regatear? (aprender regatear en dónde así)
+  en: Where are you learning to bargain (learn bargain at where so)?
 - Ở chợ đêm, với người bán nón.
   es: En el mercado nocturno, con el vendedor de sombreros. (en mercado noche, con persona vender nón)
+  en: At the night market, with the hat seller.
 - Học bao lâu rồi?
   es: ¿Cuánto tiempo llevas aprendiendo? (aprender cuánto tiempo ya)
+  en: How long have you been learning (learn how long already)?
 - Mới một tuần thôi.
   es: Solo hace una semana. (recién una semana solamente)
+  en: Just a week.
 - Thế thì tuần sau phải học nhiều hơn nhé.
   es: Entonces la semana que viene tienes que practicar más, ¿vale? (así que semana después deber aprender más vale)
+  en: Then next week you must learn more, OK?
 - Ừ, tôi sẽ tập mỗi ngày.
   es: Sí, voy a practicar cada día. (sí, yo futuro practicar más cada día)
+  en: Yes, I'll practise every day.
 - Đang học… chưa được.
   es: Estás aprendiendo… aún no te sale. (estando aprender… aún-no conseguir)
+  en: You're learning… you haven't got it yet.
 - Chưa được thật!
   es: ¡Aún no me sale, de verdad! (aún-no conseguir de-verdad)
+  en: I really haven't got it yet!
 
 notes.es:
 1. Nón lá: el sombrero cónico de hoja de palma (nón = sombrero; lá = hoja). Cái nón (cái, lección 9). Cái nón này đẹp không? = ¿este sombrero es bonito?
@@ -52,66 +69,103 @@ notes.es:
 7. Mặc cả: regatear (la expresión fija). Học mặc cả = aprender a regatear.
 8. Được: conseguir / lograr / salir bien. Chưa được = aún no (me) sale / aún no lo logro. Thật (lección 20) refuerza. El giro: está aprendiendo a regatear… y la prueba es el precio: chưa được.
 
+notes.en:
+1. Nón lá is the conical hat of palm leaf: nón is "hat" and lá is "leaf". Cái nón này đẹp không? is "Is this nón lá nice?", with cái, the classifier for things (lesson 9), in front of nón.
+2. Rất đẹp is "very nice". Rất is the neutral "very" and goes before the adjective. Lắm comes after it and sounds warmer, as in thích lắm (lesson 8) and ngon lắm (lesson 22). Quá also comes after, and it exclaims or means "too": đắt quá (lesson 22), tiếc quá.
+3. Trả is "pay". Anh trả bao nhiêu? is "How much did you pay?" Bao nhiêu (lesson 22) without tiền also asks the price. Hai trăm nghìn is "two hundred thousand". Chợ đêm is "night market", with đêm meaning "night". Tiếc quá is "what a pity".
+4. Bình thường is "normal", and "normally" in bình thường tám mươi: the usual price is eighty (nghìn is understood). Không phải hai trăm is "not two hundred".
+5. Ừ is "yes", used between equals, or from an older person to a younger one. To an elder, say vâng (lesson 1) or dạ (lesson 16).
+6. Đang marks an action in progress, "now": Tôi đang học mặc cả is "I'm learning to bargain". The verb does not change; đang says the action is going on. Đang first came in lesson 19 (Khách đang đợi tin tôi). Học bao lâu rồi? is "How long have you been learning?": bao lâu is "how long" (lesson 23), and rồi is "already".
+7. Mặc cả is "bargain", a fixed phrase: học mặc cả is "learn to bargain".
+8. Được is "manage" or "succeed": chưa được is "not managing yet", and thật (lesson 20) makes it stronger. The twist: she is learning to bargain, and her last line admits it: she hasn't got it yet.
+
 ex1:
 - Cái nón lá này rẻ quá!
   es: ¡Qué barato es este sombrero!
+  en: This nón lá is so cheap!
 - Chị trả bao nhiêu tiền?
   es: ¿Cuánto pagaste?
+  en: How much did you pay?
 - Bình thường một trăm nghìn.
   es: Lo normal son cien mil.
+  en: Normally it's a hundred thousand.
 - Tôi đang học tiếng Việt.
   es: Estoy aprendiendo vietnamita.
+  en: I'm learning Vietnamese.
 - Anh chưa mặc cả được.
   es: Aún no te sale regatear.
+  en: You can't bargain yet.
 
 ex2:
 - Tôi muốn mua một cái [nón lá].
   es: Quiero comprar un sombrero de hoja.
+  en: I want to buy a nón lá.
 - Chị [trả] năm mươi nghìn à?
   es: ¿Pagaste cincuenta mil?
+  en: You paid fifty thousand?
 - Đắt! [Bình thường] tám mươi.
   es: ¡Caro! Lo normal son ochenta.
+  en: Expensive! Normally eighty.
 - Hôm nay tôi [đang] [mặc cả] ở chợ.
   es: Hoy estoy regateando en el mercado.
+  en: I'm bargaining at the market today.
 - Tôi chưa nói tiếng Việt [được].
   es: Aún no sé hablar vietnamita.
+  en: I can't speak Vietnamese yet.
 
 culture.es:
 El nón lá es sombrero de campo y de ciudad: sombra en la moto, en el mercado, en la foto. En los puestos para turistas el primer precio suele ir alto; mặc cả forma parte del trato, con sonrisa. Bajar un poco, no humillar: el precio final es un acuerdo, no una victoria. Lo normal son ochenta… si sonríes y has practicado.
+
+culture.en:
+The nón lá is a hat for the countryside and the city alike: shade on the motorbike, at the market, in the photo. At stalls for tourists the first price is often high; bargaining is part of the deal, done with a smile. Bring the price down a little, without humiliating the seller: the final price is an agreement, not a victory. The usual price is eighty… if you smile and have practised.
 
 == 27 A2
 numeral: Bài thứ hai mươi bảy
 title: Mặc cả
 title.es: El regateo
+title.en: Bargaining
 voices: f m f m f m f m f m f m f
 
 dialogue:
 - Vải chín rồi, em mua đi!
   es: ¡Los lichis ya están maduros, cómpralos, quedan muchos! (lichi maduro ya, tú comprar ir, quedar mucho)
+  en: The lychees are ripe now, go on and buy!
 - Vải này đắt quá. Chị bớt được không ạ?
   es: Estos lichis son caros. ¿Puede bajar un poco, señora? (lichi este caro mucho. hermana mayor reducir conseguir no ạ)
+  en: These lychees are too expensive. Can you knock some off?
 - Bớt năm nghìn, vải này ngon lắm, mới hái đấy.
   es: Bajo cinco mil. Estos lichis están buenísimos, recién cogidos. (reducir cinco mil, lichi este rico mucho, nuevo fresco)
+  en: I'll knock five thousand off. These are very good, just picked.
 - Ít quá. Mười nghìn thì em lấy.
   es: Muy poco. Si baja diez mil, me lo llevo. (poco mucho. diez mil entonces hermano-menor tomar)
+  en: Too little. Ten thousand and I'll take them (ten thousand then I take).
 - Mười nghìn thì lỗ mất rồi, em ơi.
   es: Con diez mil pierdo dinero, chico. (diez mil entonces perder dinero, chico)
+  en: Ten thousand and I'd be losing money, young man.
 - Vậy chị bớt thêm chút nữa đi, nhé.
   es: Entonces baje un poco más, por favor. (así que hermana mayor reducir más poquito más ir vale)
+  en: So knock a little more off, OK?
 - Thôi, bảy nghìn. Được không? Chị chỉ bớt được thế thôi.
   es: Bueno, siete mil. ¿De acuerdo? No puedo bajar más que eso.
+  en: Right, seven thousand. Is that OK? That's all I can knock off.
 - Được. Nếu mai em đến, chị bớt nữa nhé, và giữ cho em vài quả?
   es: De acuerdo. Si mañana vengo, ¿baja un poco más y me guarda unos cuantos, vale? (conseguir. si mañana tú venir, hermana mayor reducir más vale, y guardar para tú unos fruto)
+  en: Agreed. If I come tomorrow, will you knock some more off and keep a few for me, OK?
 - Chị không hứa được, em ơi.
   es: No puedo prometerlo, chico. (hermana mayor no prometer conseguir)
+  en: I can't promise, young man.
 - Sao chị không hứa được vậy?
   es: ¿Por qué no puede prometerlo, señora? (por qué hermana mayor no prometer conseguir así)
+  en: Why can't you promise, then?
 - Nếu mai… thì hết vải!
   es: Si es mañana… ¡se habrán acabado los lichis!
+  en: If it's tomorrow… the lychees will have run out (if tomorrow then lychees run out)!
 - Hết vải?
   es: ¿Se acaban los lichis? (agotarse lichi)
+  en: The lychees run out?
 - Hết. Mai không còn quả nào!
   es: Se acaban. ¡Mañana no queda ni uno! (agotarse. mañana no quedar fruto ninguno)
+  en: They do. Tomorrow there won't be a single one left!
 
 notes.es:
 1. Bớt: bajar (el precio) / reducir. Chị bớt được không ạ? = ¿puede bajar (el precio)? El comprador es más joven que la vendedora: cierra la pregunta con ạ (lección 16). Được không pide un favor o un acuerdo (¿se puede? / ¿vale?). Được (lección 26) aquí = sí, de acuerdo / se puede.
@@ -122,78 +176,114 @@ notes.es:
 6. Hết: acabarse / no quedar. Hết vải = se han acabado los lichis. Vải: lichi (fruta). Còn (lección 17) = quedar: không còn quả nào = no queda ninguno (nào con negación, como chưa xong việc nào en la lección 19).
 7. Lấy (lección 22) al comprar. El giro: pide más descuento para mañana… y mañana no habrá vải. La temporada no espera al regateo.
 
+notes.en:
+1. Bớt is "knock off", "bring down" a price. Chị bớt được không ạ? is "Can you knock some off?" The buyer is younger than the seller, and the ạ at the end is a respect word English does not say (lesson 16). Được không? asks for agreement, "Is that OK?", and Được on its own answers "Agreed."
+2. Hái is "pick", said of fruit on the tree: mới hái is "just picked". Lỗ is a loss on a sale, and lỗ mất is "losing money".
+3. Thì closes the offer: Mười nghìn thì em lấy is "ten thousand and I'll take them", literally "ten thousand then I take". Em is how a younger speaker says "I" to an older one, here to chị (lessons 12, 16).
+4. Nếu … thì is "if … then". Nếu mai em đến, chị bớt nữa is "if I come tomorrow, knock some more off". Nếu mai… thì hết vải is "if it's tomorrow… then the lychees will have run out". This is the first time the pair appears. Nếu is "if", and đến is "come" or "arrive".
+5. Nữa is "more" or "another", after the verb: bớt nữa is "knock some more off". Nhé (lesson 10) softens the request: chị bớt nữa nhé? is "knock some more off, OK?"
+6. Hết is "run out" or "be used up": hết vải is "the lychees have run out". Vải is "lychee", the fruit. Không còn quả nào is "there won't be one left": còn is "left", and nào after a negative means "any", as in chưa xong việc nào (lesson 19).
+7. Lấy (lesson 22) is "take" when buying. The twist: the buyer asks for another discount for tomorrow, and tomorrow there are no lychees left. The season does not wait for the bargaining.
+
 ex1:
 - Anh bớt được không?
   es: ¿Puedes bajar el precio?
+  en: Can you knock some off?
 - Năm nghìn thì tôi lấy.
   es: Por cinco mil me lo llevo.
+  en: At five thousand I'll take them.
 - Nếu mai chị đến, tôi bớt nữa.
   es: Si vienes mañana, bajo un poco más.
+  en: If you come tomorrow, I'll knock some more off.
 - Hôm nay hết xoài rồi.
   es: Hoy se han acabado los mangos.
+  en: The mangoes have already run out today.
 - Được. Em lấy nửa chục.
   es: De acuerdo. Me llevo media decena.
+  en: Agreed. I'll take half a chục.
 
 ex2:
 - Hôm nay chị [bớt] cho em nhé?
   es: ¿Hoy me rebaja, vale?
+  en: Can you knock some off for me today, OK?
 - Hai mươi nghìn thì tôi [lấy] nửa chục.
   es: Por veinte mil me llevo media decena.
+  en: At twenty thousand I'll take half a chục.
 - Em mua hai chục, [được] không?
   es: Compro dos decenas, ¿de acuerdo?
+  en: I'll buy two chục, is that OK?
 - [Nếu] mai em [đến], chị bớt nữa nhé?
   es: Si mañana vengo, ¿baja un poco más, vale?
+  en: If I come tomorrow, will you knock some more off, OK?
 - Cam [hết] rồi, còn [vải].
   es: Las naranjas se han acabado, quedan lichis.
+  en: The oranges have already run out, and there are still lychees.
 
 culture.es:
 La temporada del vải (lichi) en el norte es corta: finales de primavera y principio de verano. En el puesto, bajar cinco o siete mil es el juego habitual; nhé ablanda el trato. Empujar demasiado cansa; sonreír y aceptar siete mil suele ser el punto justo. Y si dices «mañana», mira el montón: puede que no quede ni uno.
+
+culture.en:
+The lychee season in the north is short: late spring and early summer. At the stall, asking for a few thousand dong off is part of the haggling; a nhé at the end makes the request softer. Pushing too hard wears you out; smiling and accepting seven thousand is usually the right point. And if you say "tomorrow", look at the pile: there may not be a single one left.
 
 == 28 A2
 kind: revision
 numeral: Bài thứ hai mươi tám
 title: Ôn tập
 title.es: Repaso
+title.en: Revision
 
 dialogue:
 - Bánh mì trứng bao nhiêu tiền ạ?
   es: ¿Cuánto cuesta el bocadillo de huevo? (bánh-mì huevo cuánto dinero ạ)
+  en: How much is an egg bánh mì?
   refs: 16 22 25
 - Hai mươi lăm nghìn.
   es: Veinticinco mil.
+  en: Twenty-five thousand.
   refs: 22
 - Đắt quá! Chị bớt được không ạ?
   es: ¡Qué caro! ¿Me lo deja más barato? (caro demasiado. hermana-mayor reducir conseguir no ạ)
+  en: Too expensive! Can you knock some off?
   refs: 16 22 27
 - Em đang học mặc cả à?
   es: ¿Estás aprendiendo a regatear? (tú estando aprender regatear ¿eh?)
+  en: Are you learning to bargain?
   refs: 16 26
 - Dạ. Hai mươi nghìn thì em lấy.
   es: Sí. Por veinte mil me lo llevo. (dạ. veinte mil entonces hermano-menor tomar)
+  en: Yes. At twenty thousand I'll take it.
   refs: 16 22 27
 - Hai mươi nghìn thì không có trứng.
   es: Por veinte mil, sin huevo. (veinte mil entonces no hay huevo)
+  en: At twenty thousand there's no egg.
   refs: 22 25 27
 - Vậy thêm patê nhé?
   es: Entonces, ¿me pone paté? (así añadir paté ¿vale?)
+  en: Then add pâté, OK?
   refs: 13 17 25
 - Patê thêm năm nghìn.
   es: El paté son cinco mil más. (paté añadir cinco mil)
+  en: Pâté costs five thousand more.
   refs: 22 25
 - Thêm thịt nữa ạ.
   es: Y carne también, por favor. (añadir carne más ạ)
+  en: Add some more meat.
   refs: 16 25 27
 - Thịt thêm năm nghìn. Thêm ớt không?
   es: La carne, otros cinco mil. ¿Te echo chile?
+  en: Meat costs five thousand more. Shall I add chilli?
   refs: 22 25
 - Ít thôi ạ.
   es: Poquito, por favor. (poco solamente ạ)
+  en: Only a little.
   refs: 16 25
 - Hai mươi, năm, năm… ba mươi nghìn.
   es: Veinte, cinco y cinco… treinta mil.
+  en: Twenty, five, five… thirty thousand.
   refs: 22
 - Ba mươi nghìn? Em đang học… chưa được!
   es: ¿Treinta mil? Estoy aprendiendo… ¡y aún no me sale! (tres diez mil? yo estando aprender… aún-no conseguir)
+  en: Thirty thousand? I'm learning… I haven't got it yet!
   refs: 22 26
 
 notes.es:
@@ -251,39 +341,104 @@ Như thế nào? = ¿cómo es? Adjetivos solos: vui tính, nghiêm, hiền. Vớ
 
 Semana cerrada. Quería pagar veinte mil y acabó pagando treinta: el regateo, aún no le sale. Mañana, lección 29.
 
+notes.en:
+Four weeks, and the A2 level has begun (lesson 26). This week was the market and the table: prices in nghìn, the half a chục of six mangoes, the eight-hour phở, the bánh mì with little chilli, and the first bargaining. You learn the numbers by hearing them at the stall, not by reciting them. If a nghìn or a đang slows you down, keep going.
+
+1. Numbers to 100, chục, nghìn and prices (lessons 11, 22, 26).
+
+| Form | Example | Meaning |
+|---|---|---|
+| mốt | hai mươi mốt | 21 (the "one" after mươi) |
+| lăm | hai mươi lăm | 25 (the "five" after mươi) |
+| mươi | ba mươi, năm mươi | 30, 50 |
+| trăm | hai trăm | 200 (trăm is "hundred") |
+| chục | một chục | ten of something (fruit, eggs…) |
+| nửa chục | nửa chục | half a chục |
+| nghìn | năm mươi nghìn | 50,000 dong (nghìn is "thousand") |
+
+Bao nhiêu tiền? and trả bao nhiêu? both ask the price. Đắt and rẻ mean expensive and cheap. Lấy is "take" when buying, and bớt is "knock off" (lesson 27). Mốt appears only in the exercises of lesson 22.
+
+2. Classifiers and measure words (lessons 9, 19, 22). Quán is a noun ("stall"), not a classifier.
+
+| Word | Used for | Example |
+|---|---|---|
+| cái | things | cái giường, cái bánh mì, cái nón |
+| con | animals | con mèo |
+| quả | fruit (pieces) | sáu quả xoài |
+| cốc | drinks (a measure) | ba cốc cà phê |
+| chục | groups of ten | một chục |
+
+3. Degree (lessons 3, 8, 9, 19, 21, 26): hơi and rất go before the adjective; lắm and quá go after it; nhiều is "a lot", before the noun in Nhiều thời gian quá! and after it in việc nhiều (lesson 23). Rất (lesson 26) is the neutral "very" (rất đẹp, "very nice"); lắm sounds warmer (ngon lắm); quá exclaims or means "too" (đắt quá). Ít (lesson 25) is "little".
+
+4. Đang, chưa and rồi (lessons 19, 20, 21, 26).
+
+| | Meaning | Example |
+|---|---|---|
+| đang | in progress, now | Tôi đang học mặc cả. |
+| chưa | not yet | Chưa xong. Anh ăn sáng chưa? |
+| rồi | already (after the verb) | Tôi quên rồi. Anh uống ba cốc rồi. |
+
+Đang first appears in lesson 19 (Khách đang đợi tin tôi). Its use is an action in progress, with no change to the verb.
+
+5. Nếu … thì (lesson 27): a first look at "if … then".
+
+Nếu mai em đến, chị bớt nữa. / Nếu mai… thì hết vải!
+
+Thì also opens an answer (Thì theo đồng hồ treo tường, lesson 18) or a contrast (Với người thì hiền, lesson 24). The place in the sentence tells you which sense. The pair nếu … thì first appears in lesson 27.
+
+6. Ordering with cho (lesson 25). Cho tôi is "give me", the way to order: Cho tôi một cái bánh mì thịt is "Give me a bánh mì with meat". Thêm ớt không? is "Shall I add chilli?", and ít thôi is "only a little".
+
+7. Describing people (lesson 24). Như thế nào? is "what's … like?". Adjectives stand alone as the predicate: vui tính, nghiêm, hiền. Với is "with", as in với người, "with people". Address still follows age: ông, cô, bà and tôi from the first lessons, and anh, chị, em in the same way: chị ấy, anh ấy, em lấy. Ừ is "yes" between equals or to someone younger (lesson 26); vâng and dạ are said to an elder (lessons 1, 16).
+
+The week closes here. The buyer meant to pay twenty thousand and ended up paying thirty: the bargaining is not working yet.
+
 == 29 A2
 numeral: Bài thứ hai mươi chín
 title: Từ hôm nay
 title.es: Desde hoy
+title.en: From today
 voices: f m f m f m f m f m f m f
 
 dialogue:
 - Anh đã bao giờ ăn bún chả chưa?
   es: ¿Has comido alguna vez bun cha? (hermano mayor ya alguna-vez comer bún-chả aún-no)
+  en: Have you ever eaten bún chả (you already ever eat bún chả not yet)?
 - Chưa. Chưa bao giờ, nhưng tôi thích thịt nướng. Nhất là thịt nướng than hoa.
   es: No. Nunca, pero me gusta la carne a la parrilla. Sobre todo la asada al carbón. (aún-no. aún-no alguna-vez)
+  en: No. Never (not yet, not yet ever), but I like grilled meat. Especially the one grilled over charcoal.
 - Hôm nay đi ăn nhé! Có một quán gần đây, ngon lắm. Vài người bạn hay đến đó.
   es: ¡Hoy vamos a comer, vale! Hay un sitio cerca de aquí, muy bueno. Algunos amigos suelen ir. (hoy ir comer ¿vale! hay un puesto cerca aquí, rico mucho)
+  en: Let's go out to eat today, OK? There's a place nearby, very good. A few friends often go there.
 - Được! Hãy đi thôi, tôi đói rồi!
   es: ¡De acuerdo! ¡Vamos ya, tengo hambre! (conseguir! hãy ir ya, yo hambre ya)
+  en: Agreed! Let's go, I'm already hungry!
 - Ngon không?
   es: ¿Está rico?
+  en: Is it good?
 - Ngon lắm! Thịt nướng mềm, rau cũng tươi! Nước chấm vừa miệng.
   es: ¡Riquísimo! La carne está tierna, las hierbas, frescas, y la salsa, en su punto. (rico mucho! carne asada tierna, hierba también fresca)
+  en: Very good! The grilled meat is tender, and the herbs are fresh too! The dipping sauce is just right.
 - Người Hà Nội ai cũng thích.
   es: A todo el mundo en Hanói le gusta. (persona Hanói quién también gustar)
+  en: Everyone from Hanoi likes it.
 - Nhưng tôi không phải người Hà Nội.
   es: Pero yo no soy de Hanói.
+  en: But I'm not from Hanoi (but I not be person Hanoi).
 - Không sao, anh ăn đi! Tôi chờ anh một chút.
   es: No pasa nada, ¡come! Yo te espero un momento.
+  en: No problem, go on and eat! I'll wait for you a moment.
 - Tôi thích rồi! Quán này luôn đông!
   es: ¡Ya me gusta! Este sitio siempre está lleno.
+  en: I already like it! This place is always crowded!
 - Vậy thì ăn thêm một bát nữa nhé!
   es: Entonces, ¡cómete otro cuenco, vale!
+  en: Then have one more bowl, OK?
 - Thôi, một bát là đủ, tôi no rồi!
   es: No, con uno basta, ¡estoy lleno!
+  en: No, one bowl is enough, I'm already full!
 - Từ hôm nay anh cũng là người Hà Nội!
   es: ¡Desde hoy tú también eres de Hanói! (desde hoy hermano mayor también ser persona Hanói)
+  en: From today you're from Hanoi too (from today you also be person Hanoi)!
 
 notes.es:
 1. Đã bao giờ … chưa?: ¿alguna vez…? / ¿has… alguna vez? Đã marca un hecho pasado o una experiencia; bao giờ = alguna vez / cuándo. Anh đã bao giờ ăn bún chả chưa? = ¿has comido bun cha alguna vez? No hay conjugación: el tiempo lo dice đã (y chưa al final, como en ăn sáng chưa?, lección 25).
@@ -294,65 +449,102 @@ notes.es:
 6. Không phải + nombre: no ser (lección 25). Nhưng tôi không phải người Hà Nội = pero yo no soy de Hanói. Contraste con là.
 7. Từ: desde. Từ hôm nay = desde hoy. Primera vez; lo usaremos más (từ bao giờ…, lección 30). El giro: come bun cha una vez… y ya es người Hà Nội.
 
+notes.en:
+1. Đã bao giờ … chưa?: "have you ever …?". Bao giờ is "ever", and chưa at the end is the "yet" of a question, as in Anh ăn sáng chưa? (lesson 25). Đã marks a past event or an experience, but the verb never changes: ăn is "eat" and "have eaten" alike; the time comes from the words around it.
+2. Chưa bao giờ is "never", literally "not yet ever". Chưa on its own is "not yet", so the answer Chưa. Chưa bao giờ. is "No. Never." Thịt nướng is "grilled meat": nướng is "to grill", as in nướng bánh, "toast the bread" (lesson 25).
+3. Bún chả is rice noodles with grilled pork, a dish of Hanoi: bún is the noodles and chả the grilled pork. Đi ăn (lesson 8) is "to go out and eat". Nhé (lesson 10) softens an invitation, like "OK?". Hãy is new here: it urges or proposes, so hãy đi thôi is "let's go".
+4. Ngon is "good", said of food (lesson 8). Ngon không? is "Is it good?", and Ngon lắm! is "Very good!": lắm comes after the word it strengthens, as in thích lắm (lesson 8). Mềm is "tender" and tươi is "fresh": the meat is tender, the herbs are fresh.
+5. Ai cũng is "everyone": ai is "who" and cũng is "also" or "too" (lesson 4: Tôi cũng là người Việt Nam, "I'm Vietnamese too"). Người Hà Nội ai cũng thích is "everyone from Hanoi likes it".
+6. Không phải + noun means "not be", as in không phải người Huế, "not from Huế" (lesson 25). Nhưng tôi không phải người Hà Nội is "But I'm not from Hanoi", literally "but I not be person Hanoi". Là links two nouns and says what a thing is (Đây là nước cam, "this is orange juice", lesson 2); không phải says what it is not.
+7. Từ is "from" or "since": làm từ sáng sớm is "made since early morning" (lesson 25). Từ hôm nay is "from today". After one bowl of bún chả, he is from Hanoi too.
+
 ex1:
 - Chị đã bao giờ ăn phở bò chưa?
   es: ¿Has comido alguna vez pho de ternera?
+  en: Have you ever had beef phở?
 - Tôi chưa bao giờ uống trà.
   es: Nunca he bebido té.
+  en: I have never drunk tea.
 - Bún chả này ngon lắm!
   es: ¡Este bun cha está riquísimo!
+  en: This bún chả is very good!
 - Anh ấy không phải người Hà Nội.
   es: Él no es de Hanói.
+  en: He isn't from Hanoi.
 - Từ hôm nay tôi thích bún chả.
   es: Desde hoy me gusta el bun cha.
+  en: From today I like bún chả.
 
 ex2:
 - Chị [đã] [bao giờ] đến Hà Nội chưa?
   es: ¿Has estado alguna vez en Hanói?
+  en: Have you ever been to Hanoi?
 - Chưa. [Chưa bao giờ].
   es: No. Nunca.
+  en: No. Never.
 - Tối nay [đi chơi] nhé!
   es: ¡Esta noche salimos, vale!
+  en: Let's go out tonight, OK?
 - Người Việt Nam [ai cũng] thích phở.
   es: A todos los vietnamitas les gusta el pho.
+  en: Every Vietnamese person likes phở.
 - [Từ] mai chị [là] giáo viên.
   es: Desde mañana eres profesora.
+  en: From tomorrow you're a teacher.
 
 culture.es:
 El bún chả es el almuerzo de Hanói: cerdo a la parrilla, fideos de arroz finos, hierbas frescas y un cuenco de caldo agripicante para mojar. Se come al mediodía más que por la noche; en la calle ves el humo de la parrilla y oyes el «ngon không?». Un plato, y muchos forasteros se sienten un poco de Hanói.
 
+culture.en:
+Bún chả is Hanoi's lunch: grilled pork, rice noodles, fresh herbs and a bowl of dipping sauce to dip the noodles and pork in. It is eaten more at midday than in the evening. One dish is enough for many visitors to feel a little like people from Hanoi.
+
 aside.es:
 Después del repaso viene un tramo más largo. No te precipites: una lección al día basta. El oído necesita ese ritmo.
+
+aside.en:
+After the revision comes a longer stretch. Do not rush: one lesson a day is enough. The ear needs that rhythm.
 
 == 30 A2
 numeral: Bài thứ ba mươi
 title: Không phải bệnh
 title.es: No es una enfermedad
+title.en: Not an illness
 voices: m f f m f m f m f m f
 
 dialogue:
 - Bác sĩ ơi! Cho tôi khám một chút được không ạ?
   es: ¡Doctora! ¿Puede examinarme un momento, por favor? (médico ơi)
+  en: Doctor! Could you examine me for a moment, please?
 - Vào đây, anh ngồi đi. Đừng lo, không sao đâu.
   es: Pase, siéntese. No se preocupe, no pasa nada.
+  en: Come in and sit down. Don't worry, it's no problem.
 - Anh bị làm sao? Anh kể rõ cho tôi nghe nhé.
   es: ¿Qué le pasa? Cuénteme bien qué siente. (hermano mayor sufrir hacer cómo)
+  en: What's wrong with you (you suffer how)? Tell me clearly, OK?
 - Tôi bị đau bụng, đau lắm, người hơi lạnh. Đêm qua tôi ngủ không được. Chuyện này lạ lắm.
   es: Me duele mucho la barriga y tengo un poco de frío. Anoche no pude dormir. Esto es muy raro. (yo sufrir doler barriga, doler mucho, cuerpo algo frío)
+  en: I've got a stomach ache, it really hurts, and I feel a bit cold. I couldn't sleep last night. This is very strange.
 - Từ bao giờ anh bị đau?
   es: ¿Desde cuándo le duele? (desde cuándo hermano mayor sufrir doler)
+  en: Since when have you had the pain?
 - Từ tối qua, lúc tôi đi ăn. Lúc đó tôi đói lắm, ăn rất nhanh.
   es: Desde anoche, cuando salí a comer. Tenía muchísima hambre y comí muy deprisa.
+  en: Since last night, when I went out to eat. I was very hungry then, and I ate very quickly.
 - Hôm qua anh ăn gì?
   es: ¿Qué comió ayer?
+  en: What did you eat yesterday?
 - Bún chả. Ba bát, ở quán gần nhà. Quán đó đông lắm, phải đợi một lúc.
   es: Bun cha. Tres cuencos, en un puesto cerca de casa. Estaba lleno, así que hubo que esperar un rato. (bun cha. tres cuenco, en puesto cerca casa)
+  en: Bún chả. Three bowls, at a place near home. It was very crowded, and I had to wait a while.
 - Ba bát? Một mình anh ăn hết à?
   es: ¿Tres cuencos? ¿Se los comió usted solo? (tres cuenco? uno solo hermano mayor comer acabar ¿eh?)
+  en: Three bowls? You ate them all by yourself?
 - Dạ, một mình tôi ăn hết, bác sĩ ạ. Ngon quá nên không để thừa.
   es: Sí, me los comí yo solo, doctora. Estaban tan buenos que no dejé nada.
+  en: Yes, I ate them all by myself, Doctor. They were so good that I didn't leave any.
 - Không phải bệnh!
   es: ¡No es una enfermedad!
+  en: It's not an illness!
 
 notes.es:
 1. Bác sĩ: médico / doctora. Ơi llama la atención de alguien (señorita, doctor…): Bác sĩ ơi! = ¡doctor! / ¡oiga, doctor! Como ông, cô: la edad y el oficio eligen la palabra; ơi va detrás.
@@ -362,62 +554,95 @@ notes.es:
 5. Bát: cuenco / bol (palabra de medida, norte). Ba bát bún chả = tres cuencos de bun cha. Como cốc para bebidas (lección 19) y chục para fruta (lección 22): número + bát + comida. En el sur se oye tô; aquí, bát. Một mình: solo, sin nadie más.
 6. Bệnh: enfermedad. Không phải bệnh = no es (una) enfermedad. El giro: tres cuencos de bun cha… eso no es bệnh; es hambre bien servida. El médico le deja ir.
 
+notes.en:
+1. Bác sĩ is "doctor". Ơi calls someone, as in Anh ơi! (lesson 8): the title or name comes first and ơi after it. Bác sĩ ơi! is "Doctor!".
+2. Bị is not "be" or "have": it marks something unpleasant that happens to you, as in bị đau, "to have a pain". Bị làm sao? is "What's wrong?", literally "suffer how?"
+3. Đau is "to hurt", and the part of the body comes after it: đau bụng is "stomach ache", with bụng, "stomach" (lesson 18). Người hơi lạnh is "I feel a bit cold": lạnh is "cold", as in Trời lạnh (lesson 18).
+4. Từ bao giờ? is "since when?" Từ is "from" or "since", as in làm từ sáng sớm (lesson 25). Tối qua is "last night": tối is "evening" or "night", as in tối nay (lesson 13, "tonight"), and qua is "past", as in hôm qua (lesson 26), "yesterday".
+5. Bát is the northern word for a bowl of food, as in Ba bát bún chả, "three bowls of bún chả": number, then bát, then the food. The south says tô. It works like cốc for drinks and chục for fruit. Một mình is "alone": một mình tôi ăn hết is "I ate it all by myself".
+6. Bệnh is "illness", and Không phải bệnh is "It's not an illness". The twist: three bowls of bún chả are not an illness, as the doctor says.
+
 ex1:
 - Ông ấy bị đau bụng, phải không?
   es: A él le duele la barriga, ¿verdad?
+  en: He has a stomach ache, doesn't he?
 - Tôi bị đau bụng từ tối qua.
   es: Me duele la barriga desde anoche.
+  en: I've had a stomach ache since last night.
 - Hôm qua anh ấy ăn bốn bát phở.
   es: Ayer él se comió cuatro cuencos de pho.
+  en: Yesterday he ate four bowls of phở.
 - Bác sĩ ơi, anh ấy bị đau!
   es: ¡Doctor, él tiene dolor!
+  en: Doctor, he's in pain!
 - Ba bát bún chả không phải bệnh.
   es: Tres cuencos de bun cha no son una enfermedad.
+  en: Three bowls of bún chả are not an illness.
 
 ex2:
 - Xin lỗi [bác sĩ], tôi bị đau.
   es: Perdone, doctora, me duele.
+  en: Excuse me, Doctor, I'm in pain.
 - Chị [bị] đau [ở] đâu?
   es: ¿Dónde te duele?
+  en: Where do you have the pain?
 - Tôi bị [đau] [bụng].
   es: Me duele la barriga.
+  en: I have a stomach ache.
 - [Từ] bao giờ? Từ [tối qua].
   es: ¿Desde cuándo? Desde anoche.
+  en: Since when? Since last night.
 - Hôm qua tôi ăn hai [bát] phở.
   es: Ayer me comí dos cuencos de pho.
+  en: Yesterday I ate two bowls of phở.
 
 culture.es:
 En Hanói hay muchas clínicas privadas pequeñas y farmacias en cada barrio: entras, llamas al médico («bác sĩ ơi») o hablas con el mostrador y a menudo sales con medicamento el mismo día. Para un dolor de barriga leve mucha gente empieza en casa con té de jengibre y arroz suave; el médico llega si no pasa. Tres cuencos de bun cha, eso sí, no suelen ser una enfermedad.
+
+culture.en:
+In Hanoi there are many small private clinics, and pharmacies all over the city. You walk in, call "Doctor!" (bác sĩ ơi) or speak to the counter, and often leave with medicine the same day. For a mild stomach ache many people start at home with ginger tea and something plain to eat; they see a doctor if it does not pass. Three bowls of bún chả, though, are not usually an illness.
 
 == 31 A2
 numeral: Bài thứ ba mươi mốt
 title: Cũng là thuốc
 title.es: También es medicina
+title.en: Medicine too
 voices: f m f m f m f m f m m
 
 dialogue:
 - Cho tôi thuốc đau bụng, đau từ tối qua, đau lắm. Tôi chỉ muốn khỏi nhanh thôi. Tôi phải đi làm sáng mai.
   es: Deme medicina para el dolor de barriga, desde anoche, y me duele mucho. Solo quiero curarme pronto. Mañana tengo que ir a trabajar. (dar yo medicina doler barriga, doler desde noche ayer, doler mucho)
+  en: Give me medicine for a stomach ache. It has hurt since last night, and it hurts a lot. I only want to recover quickly. I have to go to work tomorrow morning.
 - Dạ, mỗi ngày uống hai viên, sau khi ăn, nhớ uống đều. Uống xong thì nghỉ một lát nhé.
   es: Sí. Tome dos pastillas al día, después de comer, y tómelas con regularidad. Después, descanse un rato. (sí, cada día beber dos pastilla, después de comer, acordarse beber regular)
+  en: Yes. Take two pills every day, after eating, and remember to take them regularly. When you've finished, rest for a while, OK?
 - Tôi quen uống cà phê mỗi sáng, khó bỏ lắm. Tôi uống cà phê được không ạ?
   es: Tomo café todas las mañanas, me cuesta dejarlo. ¿Puedo tomar café?
+  en: I'm used to drinking coffee every morning, and it's very hard to give up. Can I drink coffee?
 - Không nên.
   es: Mejor no. (no deber)
+  en: Better not.
 - Vậy sao không nên ạ?
   es: ¿Y entonces por qué no? (así por-qué no deber ạ)
+  en: So why shouldn't I (so why not should)?
 - Để mau khỏi. Nghe lời thì sẽ đỡ nhanh thôi.
   es: Para mejorar pronto. Haga caso, que pronto se encontrará mejor. (para rápido sanar)
+  en: To recover soon. Do as you're told, and you'll feel better quickly.
 - Không cà phê à?
   es: ¿Sin café, entonces?
+  en: No coffee?
 - Trà cũng không nên. Chỉ có nước lọc thôi.
   es: Tampoco el té. Solo agua, nada más.
+  en: Better not drink tea either. Only plain water.
 - Thế thì tôi ngủ cả ngày, từ sáng đến tối. Chán thật, tôi không tin được.
   es: Entonces me duermo el día entero, de la mañana a la noche. ¡Qué aburrido, no me lo puedo creer! (entonces yo dormir entero día, desde mañana hasta noche)
+  en: Then I'll sleep all day, from morning till night. What a bore, I can't believe it!
 - Ngủ cả ngày à?
   es: ¿Dormir el día entero?
+  en: Sleep all day?
 - Cũng là thuốc!
   es: ¡También es medicina!
+  en: It's medicine too!
 
 notes.es:
 1. Thuốc: medicina / medicamento. Cho tôi thuốc đau bụng = deme medicina para el dolor de barriga (cho, lección 25; đau bụng, lección 30).
@@ -428,60 +653,92 @@ notes.es:
 6. Verb + được không?: ¿puedo…? / ¿se puede…? (permiso). Tôi uống cà phê được không? = ¿puedo tomar café? Được không ya pedía un favor (lección 27); aquí pregunta si está permitido.
 7. Thế thì: entonces / en ese caso (thế ~ así; thì, lecciones 18, 27). Cả ngày: el día entero (cả = todo / entero). El giro: sin café duerme todo el día… y el farmacéutico: eso también es thuốc.
 
+notes.en:
+1. Thuốc is "medicine". Cho tôi is "give me", as in lesson 25; thuốc đau bụng is "medicine for a stomach ache" (đau bụng, lesson 30).
+2. Dạ is a polite "yes" said at a counter, even when no question has been asked (lesson 16). Mỗi is "every": mỗi ngày is "every day". Viên is the measure word for pills and other small round things: hai viên is "two pills". Nhớ uống đều is "remember to take them regularly", with đều meaning "regular".
+3. Sau khi and trước khi are "after" and "before", followed by a verb or phrase: sau khi ăn is "after eating", trước khi ăn is "before eating". Khi is "when".
+4. Nên is "should", and không nên is "better not" (literally "not should"). Nên also means "so", as in lesson 23 (Nên… hôm nay ăn phở ở quán!).
+5. Để before a verb is "so that" or "to": Để mau khỏi is "to recover soon". Mau is "soon" and nhanh is "quickly", as in Tôi chỉ muốn khỏi nhanh thôi, "I only want to recover quickly".
+6. Verb + được không? asks permission: Tôi uống cà phê được không? is "Can I drink coffee?" In lesson 27 the same frame asks a favour: Chị bớt được không ạ? is "Can you knock some off?"
+7. Thế thì is "then", or "in that case" (lesson 26: Thế thì tuần sau phải học nhiều hơn nhé). Cả ngày is "all day": cả is "all" or "the whole". The twist: he is told no coffee and no tea, so he will sleep all day, and the pharmacist says that is medicine too.
 ex1:
 - Anh uống thuốc này sau khi ăn.
   es: Toma esta medicina después de comer.
+  en: Take this medicine after eating.
 - Mỗi ngày uống một viên, trước khi ăn.
   es: Cada día tome una pastilla, antes de comer.
+  en: Take one pill every day, before eating.
 - Chị uống trà được không?
   es: ¿Puedes tomar té?
+  en: Are you allowed to drink tea?
 - Không nên uống cà phê. Để mau khỏi.
   es: No conviene tomar café. Para mejorar pronto.
+  en: Better not drink coffee. To recover soon.
 - Thế thì chị ngủ cả ngày được không?
   es: ¿Entonces puedes dormir el día entero?
+  en: Then can you sleep all day?
 
 ex2:
 - Cho tôi [thuốc] đau bụng.
   es: Deme medicina para el dolor de barriga.
+  en: Give me medicine for a stomach ache.
 - [Mỗi] ngày uống hai [viên], [sau khi] ăn.
   es: Cada día tome dos pastillas, después de comer.
+  en: Every day take two pills, after eating.
 - Tôi ngủ ở đây [được không]?
   es: ¿Puedo dormir aquí?
+  en: Can I sleep here?
 - Chị [không nên] uống nhiều cà phê.
   es: No deberías tomar mucho café.
+  en: You'd better not drink much coffee.
 - [Thế thì] tôi ngủ [cả] ngày.
   es: Entonces me duermo el día entero.
+  en: Then I'll sleep all day.
 
 culture.es:
 En Vietnam las farmacias venden muchos medicamentos sin receta: dices lo que te pasa (đau bụng, un poco de fiebre…) y te indican la dosis en voz alta: mỗi ngày hai viên, sau khi ăn. Pregunta si puedes tomar café o alcohol; không nên suele ser la respuesta clara. Y dormir… a veces también cuenta.
+
+culture.en:
+Pharmacies in Vietnam sell many medicines without a prescription. You say what is wrong (a stomach ache, a slight fever…) and the pharmacist tells you the dose clearly: two pills every day, after eating. Ask whether you may drink coffee or alcohol, and the clear answer is often "better not". And sleep, sometimes, counts as medicine too.
 
 == 32 A2
 numeral: Bài thứ ba mươi hai
 title: Trước hết, họp
 title.es: Antes que nada, reunión
+title.en: First, a meeting
 voices: f m f m f m f m f m
 
 dialogue:
 - Tuần sau chúng ta bắt đầu dự án mới, dự án này lớn lắm. Cả nhóm đều phải tham gia.
   es: La semana que viene empezamos un proyecto nuevo, y es muy grande. Todo el equipo tiene que participar. (semana siguiente nosotros empezar proyecto nuevo, proyecto este grande mucho)
+  en: Next week we start a new project, and this project is very big. The whole team has to take part.
 - Dự án lớn thế, em chưa biết gì cả. Cần làm gì trước khi bắt đầu ạ?
   es: Es un proyecto tan grande y todavía no sé nada. ¿Qué hay que hacer antes de empezar? (necesitar hacer qué antes cuando empezar ạ)
+  en: It's such a big project. I don't know anything at all yet. What needs doing before starting (need do what before start)?
 - Trước hết, chúng ta sẽ họp. Mỗi người nói ý kiến của mình.
   es: Antes que nada, vamos a reunirnos. Cada uno dirá su opinión. (antes primero, nosotros futuro reunir)
+  en: First of all, we'll have a meeting. Each person will say their own opinion.
 - Họp về gì? Em cần biết trước. Lần trước em quên cả giờ họp.
   es: ¿Reunirnos sobre qué? Necesito saberlo antes. La última vez hasta se me olvidó la hora. (em cần biết trước: yo necesito saber antes)
+  en: What's the meeting about? I need to know beforehand. Last time I even forgot the meeting time.
 - Về kế hoạch của cả tuần sau. Tôi đã viết xong rồi.
   es: Sobre el plan de toda la semana que viene. Ya lo tengo escrito.
+  en: About the plan for all of next week. I've already finished writing it.
 - Được. Cho em xem trước. Kế hoạch có những việc gì?
   es: Vale. Enséñamelo antes. ¿Qué tareas tiene el plan? (plan hay las tarea qué)
+  en: Agreed. Let me see it beforehand. What tasks does the plan have?
 - Trước hết, họp. Sau đó, tới phần việc của từng người.
   es: Antes que nada, reunirse. Después, pasamos al trabajo de cada uno.
+  en: First, a meeting. After that we get to each person's part of the work.
 - Rồi sao? Rồi làm gì nữa ạ?
   es: ¿Y luego? ¿Y qué más se hace?
+  en: And then? What else do we do?
 - Rồi họp nữa! Họp xong lại họp tiếp, cả buổi chiều nữa.
   es: ¡Luego, otra reunión! ¡Y después, otra más, toda la tarde! (luego reunir más)
+  en: Then another meeting! Once one ends, another starts straight after, all afternoon too.
 - Người ta chỉ họp!
   es: ¡La gente solo hace reuniones! (persona ta solo reunir)
+  en: People only have meetings!
 
 notes.es:
 1. Tuần sau: la semana que viene (tuần, lección 13 en cuối tuần; sau = después). Bắt đầu: empezar. Dự án: proyecto. Mới: nuevo / nueva (detrás del nombre: dự án mới).
@@ -492,59 +749,90 @@ notes.es:
 6. Họp: reunirse / tener una reunión. Về: sobre / acerca de (Họp về kế hoạch = reunión sobre el plan). Kế hoạch: plan / planificación. Em cần biết trước: necesito saberlo antes (biết: saber).
 7. Các / những: plural aproximado delante del nombre (những việc / các việc = las tareas). Son casi intercambiables aquí; lo veremos más. Người ta: la gente / uno (impersonal). El giro: el primer punto del plan… es una reunión; el segundo, otra reunión.
 
+notes.en:
+1. Tuần sau is "next week": tuần is "week", as in cuối tuần, "the weekend" (lesson 13), and sau is "after". Bắt đầu is "start", and dự án is "project". Mới comes after the noun, as in dự án mới, "a new project".
+2. Cần is "need" or "have to", with a verb after it, as in không cần đi xe, "you don't need to take the bus" (lesson 10). Cần làm gì trước? is "What needs doing beforehand?" Trước is "beforehand" or "before", as in trước khi bắt đầu, "before starting".
+3. Trước hết is "first of all", the opening of a plan or a list. It first appears in this lesson.
+4. Sẽ marks the future when it has to be said: chúng ta sẽ họp is "we'll have a meeting", literally "we will meet". The verb does not change: sẽ + verb. Contrast đang (lesson 19), which marks something in progress. Sắp, seen in the exercises, is "about to": Chúng ta sắp ăn bún chả is "We're about to eat bún chả".
+5. Họp is "meet" as a verb and "a meeting" as a noun: họp về kế hoạch is "a meeting about the plan", with về meaning "about". Em cần biết trước is "I need to know beforehand".
+6. Người ta is "people" in general, or "one": Người ta chỉ họp! is "People only have meetings!"
+7. Những before a noun makes it plural, as in những việc gì, "what tasks" (Kế hoạch có những việc gì?). The twist: the first point of the plan is a meeting, and so is the second.
+
 ex1:
 - Tuần sau chúng ta bắt đầu học bài mới.
   es: La semana que viene empezamos una lección nueva.
+  en: Next week we start a new lesson.
 - Trước hết, anh cần uống thuốc.
   es: Antes que nada, tienes que tomar la medicina.
+  en: First of all, you need to take the medicine.
 - Chị sẽ họp về dự án này.
   es: Vas a tener una reunión sobre este proyecto.
+  en: You'll have a meeting about this project.
 - Chúng ta sắp ăn bún chả.
   es: Estamos a punto de comer bun cha.
+  en: We're about to eat bún chả.
 - Người ta cần họp về kế hoạch.
   es: Hay que reunirse sobre el plan.
+  en: People need to have a meeting about the plan.
 
 ex2:
 - Tuần sau chúng ta [bắt đầu] dự án [mới].
   es: La semana que viene empezamos un proyecto nuevo.
+  en: Next week we start a new project.
 - [Cần] làm gì [trước]?
   es: ¿Qué hay que hacer antes?
+  en: What needs doing beforehand?
 - [Trước hết], tôi [sẽ] uống trà.
   es: Antes que nada, voy a tomar un té.
+  en: First of all, I'll drink tea.
 - Họp [về] [kế hoạch].
   es: Reunión sobre el plan.
+  en: A meeting about the plan.
 - [Người ta] nói tiếng Việt ở đây.
   es: Aquí se habla vietnamita.
+  en: People speak Vietnamese here.
 
 == 33 A2
 numeral: Bài thứ ba mươi ba
 title: Mười phút
 title.es: Diez minutos
+title.en: Ten minutes
 voices: f m f m f m f m f f m
 
 dialogue:
 - Em nghe nói làng anh đẹp lắm. Từ Hà Nội đến làng anh bao xa?
   es: Dicen que tu pueblo es muy bonito. ¿A qué distancia está desde Hanói? (desde Hanói llegar pueblo hermano mayor cuánto lejos)
+  en: I've heard your village is very beautiful. How far is it from Hanoi to your village (from Hanoi to village you how far)?
 - Khoảng bảy mươi cây số, xa lắm. Nhưng đường đẹp, xe chạy êm.
   es: Unos setenta kilómetros, está muy lejos. Pero la carretera es buena y el autobús va suave.
+  en: About seventy kilometres, it's very far. But the road is good, and the ride is smooth.
 - Đi bằng gì?
   es: ¿Cómo se va? (ir por-medio-de qué)
+  en: How do you get there (go by what)?
 - Đi xe khách. Mất khoảng hai tiếng, lâu lắm. Hôm nào cũng có nhiều người lên xe, nên phải chờ.
   es: En autobús interurbano. Se tarda unas dos horas, es mucho. Siempre sube mucha gente, así que hay que esperar. (ir coche pasajero. perder aproximadamente dos horas, tardar mucho)
+  en: By coach. It takes about two hours, which is a long time. Every day lots of people get on, so you have to wait.
 - Nghe thú vị quá. Rồi sao? Xuống xe thì làm gì?
   es: Qué interesante. ¿Y luego? ¿Qué se hace al bajar? (xuống xe thì làm gì: al bajar, qué hacer)
+  en: How interesting. And then? What do you do when you get off?
 - Xuống xe, đi bộ vào làng. Đường làng nhỏ, đi bộ thoải mái.
   es: Me bajo y voy a pie hasta el pueblo. El camino es estrecho, pero se anda bien. (bajar vehículo, ir pie entrar pueblo)
+  en: I get off and walk into the village. The village road is narrow, and walking is pleasant.
 - Đi bộ bao lâu? Lâu lắm nhỉ?
   es: ¿Cuánto se tarda a pie? Mucho, ¿no?
+  en: How long does it take to walk? It's a long time, isn't it?
 - Mười phút.
   es: Diez minutos.
+  en: Ten minutes.
 - Mười phút à? Thế thì gần thật.
   es: ¿Diez minutos? Entonces sí que está cerca. (diez minuto ¿eh? así entonces cerca de-verdad)
+  en: Ten minutes? Then it really is close.
 - Nhanh quá! Hình như đi bộ cũng được!
   es: ¡Qué rápido! Parece que ir a pie también vale.
+  en: So quick! It seems walking is fine too!
 - Nếu không gặp người quen. Gặp thì một tiếng!
   es: Si no me encuentro con nadie conocido. ¡Si me encuentro, una hora! (si no encontrar persona conocida. encontrar entonces una hora)
+  en: If I don't meet any acquaintances. If I do, it's an hour!
 
 notes.es:
 1. Từ … đến: desde … hasta. Từ Hà Nội đến làng = desde Hanói hasta el pueblo. Làng: pueblo / aldea. Bao xa?: ¿a qué distancia? / ¿cómo de lejos? (bao, como bao nhiêu; xa, lección 10).
@@ -554,60 +842,92 @@ notes.es:
 5. Verbos de dirección detrás de đi (o solos): xuống (bajar), vào (entrar / hacia dentro), lên (subir), về (volver / hacia casa), ra (salir / hacia fuera). Xuống xe = bajarse del vehículo. Đi bộ vào làng = ir a pie hacia el pueblo. Đi bộ: ir a pie / caminar.
 6. Gặp: encontrarse con / ver. Người quen: un conocido (người + quen = persona familiar). El giro: diez minutos a pie… si no se para con nadie; en su pueblo, eso es una hora.
 
+notes.en:
+1. Từ … đến is "from … to": Từ Hà Nội đến làng anh is "from Hanoi to your village". Làng is "village". Bao xa is "how far": bao asks "how much" and xa is "far".
+2. Khoảng is "about" or "roughly": khoảng bảy mươi cây số is "about seventy kilometres". Cây số is "kilometre", the word you hear on the road. Khoảng first appears in this lesson.
+3. Xe khách is "coach", a long-distance bus: xe is "vehicle" and khách is "passenger". Đi bằng (lesson 11) asks how you travel: Đi bằng gì? is "How do you get there?", answered by "By coach".
+4. Mất is "it takes" when it is followed by a time: mất khoảng hai tiếng is "it takes about two hours". Bao lâu? (lesson 23) asks "how long", and mất gives the answer.
+5. Directional verbs come after đi or on their own: xuống is "get off", vào is "into", and lên is "get on", as in lên xe. Xuống xe is "get off the coach", and đi bộ vào làng is "walk into the village". Đi bộ is "walk", literally "go on foot".
+6. Gặp is "meet" or "run into" a person. Người quen is "acquaintance", with người meaning "person" and quen "known". The twist: ten minutes on foot if he meets nobody he knows; if he does, it takes an hour.
+
 ex1:
 - Từ đây đến chợ bao xa?
   es: ¿A qué distancia está el mercado desde aquí?
+  en: How far is it from here to the market?
 - Khoảng mười cây số. Mất nửa tiếng.
   es: Unos diez kilómetros. Se tarda media hora.
+  en: About ten kilometres. It takes half an hour.
 - Chị đi bộ vào làng được không?
   es: ¿Puedes ir a pie hasta el pueblo?
+  en: Can you walk into the village?
 - Tôi xuống xe rồi đi bộ.
   es: Me bajo del vehículo y voy a pie.
+  en: I get off and walk.
 - Anh ấy gặp người quen ở Hồ Tây.
   es: Él se encuentra con un conocido en el lago del Oeste.
+  en: He meets an acquaintance at West Lake.
 
 ex2:
 - [Từ] nhà tôi [đến] Hồ Tây [bao xa]?
   es: ¿A qué distancia está el lago del Oeste desde mi casa?
+  en: How far is it from my home to West Lake?
 - [Khoảng] bảy mươi [cây số].
   es: Unos setenta kilómetros.
+  en: About seventy kilometres.
 - Đi [xe khách]. [Mất] khoảng hai tiếng.
   es: En autobús interurbano. Se tarda unas dos horas.
+  en: By coach. It takes about two hours.
 - Chị [vào] làng bằng xe đạp.
   es: Entras en el pueblo en bicicleta.
+  en: You go into the village by bicycle.
 - Ở chợ, tôi hay [gặp] [người quen].
   es: En el mercado me encuentro a menudo con conocidos.
+  en: At the market I often meet acquaintances.
 
 culture.es:
 Muchos habitantes de Hanói tienen quê (el pueblo de la familia) a unas horas en autobús interurbano. En Tết y en los puentes largos la ciudad se vacía hacia el pueblo: bajar del bus, caminar hasta la aldea y saludar a cada conocido en el camino. Por eso «mười phút» a menudo son una hora: el trayecto es corto; las paradas, no.
+
+culture.en:
+Many people in Hanoi have a quê, their family's home village, a few hours away by coach. At Tết and on long holidays the city empties towards the village: you get off the coach, walk to the village, and greet every acquaintance on the way. That is why "ten minutes" often means an hour: the journey is short; the stops are not.
 
 == 34 A2
 numeral: Bài thứ ba mươi tư
 title: Chỗ cụ ngồi
 title.es: El sitio del anciano
+title.en: The old man's seat
 voices: f m f m f m f m f m
 
 dialogue:
 - Tôi đi qua đây mỗi ngày nhưng chưa biết. Cụ ơi, mái đình này làm năm nào ạ?
   es: Paso por aquí cada día y nunca lo había sabido. Abuelo, ¿en qué año se hizo este tejado del đình? (anciano ơi, tejado đình este hacer año cuál ạ)
+  en: I walk past here every day, but I don't know yet. Sir, in what year was this đình roof made?
 - Năm một nghìn chín trăm chín mươi. Đình xong thì cả làng ăn mừng.
   es: El año mil novecientos noventa. Cuando se terminó, todo el pueblo lo celebró.
+  en: One thousand nine hundred and ninety. When the đình was finished, the whole village celebrated.
 - Lâu thế rồi ạ? Cụ nhớ giỏi thật!
   es: ¿Tanto tiempo ya? ¡Qué buena memoria tiene usted! (lâu thế rồi ạ? anciano recordar bien de-verdad)
+  en: Has it been that long already? What a good memory you have!
 - Nhớ mà! Lúc đó tôi làm nhanh lắm. Ngày nào tôi cũng làm đến tối.
   es: ¡Claro que me acuerdo! Entonces trabajaba muy rápido. Todos los días trabajaba hasta la noche.
+  en: Of course I remember! At that time I worked very quickly. Every day I worked until night.
 - Hồi đó cụ làm gì ạ?
   es: ¿Qué hacía usted entonces? (tiempo ese anciano hacer qué ạ)
+  en: What did you do back then?
 - Tôi là thợ mộc, sống ở làng này. Cả đời tôi làm việc với gỗ, bây giờ vẫn làm.
   es: Yo era carpintero, y vivía en este pueblo. Toda mi vida he trabajado con la madera, y ahora sigo haciéndolo. (yo ser carpintero, vivir en pueblo este)
+  en: I was a carpenter who lived in this village. All my life I've worked with wood, and I carry on now.
 - Cụ làm cái mái này à? Khó lắm nhỉ?
   es: ¿Usted hizo este tejado? ¿Era difícil, verdad?
+  en: Did you make this roof? It was very hard, wasn't it?
 - Ừ. Tôi làm. Làm bằng tay, từng cái một.
   es: Sí. Yo lo hice. Todo a mano, pieza por pieza. (sí. yo hacer)
+  en: Yeah. I made it. Made by hand, one piece at a time.
 - Mái còn đẹp quá! Chỗ nào cũng công phu.
   es: ¡El tejado sigue precioso! Cada rincón está muy trabajado.
+  en: The roof is still so beautiful! Every spot is finely worked.
 - Còn đẹp… nhưng dột đúng chỗ tôi ngồi!
   es: Sigue bonito… ¡pero gotea justo en el sitio donde me siento! (aún bonito… pero gotear justo sitio yo sentarse)
+  en: Still beautiful… but it leaks right where I sit!
 
 notes.es:
 1. Cụ: tratamiento para una persona muy mayor (más deferente que ông / bà). Cụ ơi! = ¡anciano! / ¡abuelo! (respeto). Como ông, cô: la edad elige la palabra; cụ marca edad muy avanzada. Quien pregunta, mucho más joven, cierra sus preguntas con ạ (lección 16).
@@ -618,84 +938,123 @@ notes.es:
 6. Còn: todavía / seguir siendo (aquí delante del adjetivo). Mái còn đẹp = el tejado sigue bonito. Ya viste còn = quedar / y (lecciones 4, 17); el sitio cambia el matiz.
 7. Chỗ: sitio / lugar. Dột: gotear (el tejado). Dột một chỗ = gotea en un sitio. El giro: el tejado sigue bonito… y gotea justo encima del sitio donde se sienta el carpintero. Fíjate: un anciano no responde vâng a alguien más joven; dice ừ (lección 26).
 
+notes.en:
+1. Cụ is the word for a very old person, more respectful than ông or bà. Cụ ơi! is "Sir!", a call to an old man. A much younger speaker closes a question with ạ, the word of respect to someone older.
+2. Đình is the communal house of a village, where it meets for festivals and where its altar to the guardian spirits stands. English has no word for it, so the Vietnamese stays. Mái is "roof": mái đình này is "this roof of the đình". Cái is the measure word for things, as in cái mái.
+3. Năm is "year", and it is also the word for "five": the place decides. Năm nào? is "which year?" A year is read as a number: năm một nghìn chín trăm chín mươi is "the year one thousand nine hundred and ninety".
+4. Hồi đó is "back then", "in those days", and it first appears in this lesson: Hồi đó cụ làm gì ạ? is "What did you do back then?"
+5. Thợ mộc is "carpenter": thợ is "a skilled worker" and mộc is "wood". Tôi là thợ mộc is "I was a carpenter": là (lesson 4) says what someone is, and hồi đó gives the time. Sống ở làng này is "lived in this village", with sống meaning "live".
+6. Còn is "still" before an adjective, as in Mái còn đẹp, "the roof is still beautiful". The same word also means "left" or "and you?" (Còn cô?, lesson 4): the place in the sentence decides.
+7. Chỗ is "spot" or "place": chỗ nào cũng công phu is "every spot is finely worked", and dột một chỗ is "it leaks in one spot". Dột is "leak", said of a roof. An older speaker answers ừ, "yeah", not vâng (lesson 26). The twist: the roof is still beautiful, and it leaks right over the place where the carpenter sits.
 ex1:
 - Cụ ơi, đình này làm năm nào?
   es: Abuelo, ¿en qué año se hizo este đình?
+  en: Sir, in what year was this đình made?
 - Hồi đó tôi là thợ mộc.
   es: Entonces yo era carpintero.
+  en: Back then I was a carpenter.
 - Cái mái này còn đẹp lắm.
   es: Este tejado sigue muy bonito.
+  en: This roof is still very beautiful.
 - Nhà tôi dột một chỗ.
   es: Mi casa gotea en un sitio.
+  en: My house leaks in one spot.
 - Năm một nghìn chín trăm bảy mươi lăm.
   es: El año mil novecientos setenta y cinco.
+  en: One thousand nine hundred and seventy-five.
 
 ex2:
 - [Cụ] ơi, cụ có [khỏe] không?
   es: Abuelo, ¿se encuentra bien?
+  en: Sir, are you well?
 - Làng này có hai [nghìn] người.
   es: Este pueblo tiene dos mil personas.
+  en: This village has two thousand people.
 - [Hồi đó] bố tôi là [thợ mộc].
   es: Entonces mi padre era carpintero.
+  en: Back then my father was a carpenter.
 - Cái nón lá này [còn] đẹp!
   es: ¡Este sombrero sigue bonito!
+  en: This nón lá is still beautiful!
 - Nhưng [dột] một [chỗ]. Đúng chỗ tôi ngồi!
   es: Pero gotea en un sitio. ¡Justo en el sitio donde me siento!
+  en: But it leaks in one spot. Right on the spot where I sit!
 
 culture.es:
 El đình es la casa comunal del pueblo: fiestas, reuniones, el altar de los genios tutelares. El tejado de madera lo levantaban carpinteros del propio pueblo; a veces el mismo hombre que lo hizo sigue sentado debajo décadas después. Si gotea en un sitio, todo el mundo sabe de quién es ese sitio.
 
+culture.en:
+The đình is the communal house of a village, for festivals, meetings and the altar of its guardian spirits. Its wooden roof was raised by carpenters from the village itself, and sometimes the man who built it still sits underneath decades later. If it leaks in one spot, everyone knows whose spot it is.
+
 aside.es:
 Un tercio del curso. Ya pediste bun cha, hablaste con el médico y llegaste al pueblo. Lo que viene se apoya en esto: no hace falta volver atrás del todo.
+
+aside.en:
+A third of the course is done. You have ordered bún chả, talked to a doctor and reached the village. What comes next builds on this, so you do not need to go all the way back.
 
 == 35 A2
 kind: revision
 numeral: Bài thứ ba mươi lăm
 title: Ôn tập
 title.es: Repaso
+title.en: Revision
 
 dialogue:
 - Anh đã khỏi chưa?
   es: ¿Ya estás mejor? (tú ya curarse ¿aún-no?)
+  en: Have you recovered yet?
   refs: 19 31
 - Chưa. Tôi còn hơi đau bụng.
   es: Todavía no. Aún me duele un poco la barriga. (aún un-poco doler vientre)
+  en: Not yet. I still have a bit of a stomach ache.
   refs: 3 30 34
 - Từ bao giờ?
   es: ¿Desde cuándo?
+  en: Since when?
   refs: 30
 - Từ tối qua. Tôi ăn ba bát bún chả.
   es: Desde anoche. Me comí tres cuencos de bun cha.
+  en: Since last night. I ate three bowls of bún chả.
   refs: 29 30
 - Ba bát? Anh đã uống thuốc chưa?
   es: ¿Tres cuencos? ¿Ya te has tomado la medicina?
+  en: Three bowls? Have you taken the medicine yet?
   refs: 29 30 31
 - Rồi. Mỗi ngày hai viên, sau khi ăn.
   es: Sí. Dos pastillas al día, después de comer.
+  en: Yes, I have. Two pills every day, after eating.
   refs: 20 31
 - Anh có uống cà phê không?
   es: ¿Tomas café?
+  en: Do you drink coffee?
   refs: 3 19
 - Không. Bác sĩ nói không nên.
   es: No. El médico dice que mejor no. (médico decir no conviene)
+  en: No. The doctor says better not.
   refs: 20 30 31
 - Tuần sau anh có về làng không?
   es: ¿Vuelves al pueblo la semana que viene?
+  en: Are you going back to the village next week?
   refs: 32 33
 - Có. Đi xe khách mất khoảng hai tiếng.
   es: Sí. En autobús se tarda unas dos horas. (ir autobús-de-línea perder unas dos horas)
+  en: Yes. By coach it takes about two hours.
   refs: 33
 - Rồi đi bộ vào làng?
   es: ¿Y luego a pie hasta el pueblo?
+  en: And then you walk into the village?
   refs: 10 33
 - Đúng rồi. Mười phút… nếu không gặp người quen.
   es: Eso es. Diez minutos… si no me encuentro con ningún conocido.
+  en: That's right. Ten minutes… if I don't meet any acquaintances.
   refs: 18 27 33
 - Ở làng anh có quán bún chả không?
   es: ¿En tu pueblo hay un puesto de bun cha?
+  en: Is there a bún chả place in your village?
   refs: 8 29 33
 - Có! Mẹ tôi sẽ nấu… ba bát!
   es: ¡Sí! Mi madre va a hacer… ¡tres cuencos!
+  en: Yes! My mum will cook… three bowls!
   refs: 15 23 30 32
 
 notes.es:
@@ -767,42 +1126,125 @@ Xuống xe, đi bộ vào làng = bajarse e ir a pie hacia el pueblo.
 
 Semana cerrada. Se va al pueblo a curarse… y su madre le espera con tres cuencos. Mañana, lección 36.
 
+notes.en:
+Five weeks. This week you have learned to place things in time (đã, sẽ, sắp, chưa bao giờ), and the verb has not changed once: these small words tell the time. You have been to the doctor, the pharmacy and the village. If đã or xuống slows you down, keep going: the tables below show them again.
+
+1. Time markers đang, đã, sẽ, sắp, rồi, chưa (lessons 19, 20, 26, 29, 32).
+
+| | Meaning | Example |
+|---|---|---|
+| đang | in progress, now | Tôi đang học. (I'm learning.) |
+| đã | past, experience | Anh đã khỏi chưa? (Have you recovered yet?) |
+| sẽ | future (when it has to be said) | Chúng ta sẽ họp. (We'll have a meeting.) |
+| sắp | soon, about to | Chúng ta sắp ăn bún chả. (We're about to eat bún chả; in the exercises of lesson 32.) |
+| rồi | already (after the verb) | Anh uống ba cốc rồi. (You've already had three cups.) |
+| chưa | not yet | Chưa xong. Chưa bao giờ. (Not finished yet. Never.) |
+
+The verb never changes: these words say the time.
+
+2. Đã bao giờ … chưa? / chưa bao giờ (lesson 29).
+
+Anh đã bao giờ ăn bún chả chưa? = Have you ever eaten bún chả?
+Chưa. / Chưa bao giờ. = No. / Never.
+
+Đã with bao giờ asks about experience; chưa at the end asks "yet?", as in Anh ăn sáng chưa? (lesson 25).
+
+3. bị + something unpleasant; không nên (lessons 30, 31).
+
+| Form | Use | Example |
+|---|---|---|
+| bị + … | something bad happens to you | Tôi bị đau bụng. (I've got a stomach ache.) |
+| bị làm sao? | what's wrong? | Anh bị làm sao? (What's wrong with you?) |
+| không nên | better not | Không nên. (Better not.) |
+
+Nên is "should", and it also means "so" (lesson 23): the place in the sentence tells you which.
+
+4. Để, trước khi, sau khi (lessons 31, 32).
+
+| Form | Meaning | Example |
+|---|---|---|
+| để + verb | to, so that | Để mau khỏi. (To recover soon.) |
+| trước khi | before | trước khi bắt đầu (before starting) |
+| sau khi | after | sau khi ăn (after eating) |
+
+5. Directional verbs xuống, vào, lên, về (lesson 33; về also in the dialogue above). They follow đi or stand alone.
+
+| | Meaning | Example |
+|---|---|---|
+| vào | in, into | đi bộ vào làng (walk into the village) |
+| lên | up, get on | lên xe (get on) |
+| xuống | down, get off | xuống xe (get off) |
+| về | back, home | về làng (go back to the village) |
+
+Xuống xe, đi bộ vào làng is "get off and walk into the village".
+
+6. Classifiers and measure words so far (lessons 9, 19, 22, 25, 30, 31).
+
+| Word | Used for | Example |
+|---|---|---|
+| cái | things | cái bánh mì (a bánh mì) |
+| con | animals | con mèo (a cat) |
+| quả | fruit (pieces) | sáu quả (six pieces) |
+| viên | pills | hai viên (two pills) |
+| cốc | drinks (a measure) | ba cốc (three cups) |
+| bát | bowls of food (northern) | ba bát (three bowls) |
+| chục | groups of ten | một chục (ten) |
+
+The classifier goes between the number and the noun: ba bát bún chả is "three bowls of bún chả".
+
+The week closes here. He goes back to the village, and his mother will cook three bowls for him.
+
 == 36 A2
 numeral: Bài thứ ba mươi sáu
 title: Ướt hết
 title.es: Empapado del todo
+title.en: Soaked through
 
 voices: f m f m f m f m f m f m f m
 
 dialogue:
 - Anh ơi! Mưa to quá! Em lạnh lắm, không biết làm sao.
   es: ¡Oye, hermano! ¡Qué lluvia tan fuerte! Tengo mucho frío, no sé qué hacer. (hermano mayor ơi! lluvia grande demasiado)
+  en: Hey, you! It's raining so hard! I'm very cold, I don't know what to do.
 - Em đang ở đâu?
   es: ¿Dónde estás?
+  en: Where are you?
 - Em đang về thì xe chết máy ngay giữa đường.
   es: Estaba volviendo a casa cuando la moto se me paró en medio de la calle. (hermana menor estando volver entonces moto morir máquina)
+  en: I was heading home when my motorbike stalled, right in the middle of the road.
 - Ở đâu?
   es: ¿Dónde?
+  en: Where?
 - Đường gần công ty ngập! Nước đầy cả đường rồi. Vài người đang đi bộ.
   es: ¡La calle cerca de la oficina está inundada! El agua ya llena toda la calle y algunos van a pie. (calle cerca empresa inundar)
+  en: The road near the office is flooded! The water already fills the whole road. A few people are walking.
 - Vì mưa to nên đường ngập. Em quay lại công ty đi, tránh mưa!
   es: Como llueve mucho, la calle se inunda. ¡Vuelve a la oficina y sal de la lluvia! (porque lluvia fuerte por-eso calle inundar)
+  en: Because it's raining hard, the road is flooded. Go back to the office and get out of the rain!
 - Đợi anh à?
   es: ¿Que te espere?
+  en: Wait for you?
 - Đợi anh. Anh mang áo mưa xuống ngay. Anh luôn có một cái ở đây. Em chờ anh nhé.
   es: Espérame. Bajo enseguida con el impermeable. Siempre tengo uno aquí. Y espérame aquí, ¿vale? (esperar hermano mayor. llevar abrigo-lluvia bajar enseguida)
+  en: Wait for me. I'll bring the raincoat down right away. I always have one here. Hang on for me, OK?
 - Cảm ơn anh nhiều lắm!
   es: ¡Muchas gracias!
+  en: Thank you very much!
 - Đây. Áo mưa.
   es: Aquí. El impermeable.
+  en: Here. The raincoat.
 - Chỉ có một cái?
   es: ¿Solo hay uno?
+  en: Only one?
 - Một cái thôi. Em lấy đi, anh không cần đâu.
   es: Solo uno. Tómalo tú, que yo no lo necesito.
+  en: Just one. You take it, I don't need it.
 - Thế còn anh? Anh không lạnh à?
   es: ¿Y tú, entonces? ¿No tienes frío? (thế còn anh: y tú entonces)
+  en: What about you? Aren't you cold?
 - Anh chạy lên… ướt hết!
   es: Subo corriendo… ¡empapado del todo! (correr subir… mojado todo)
+  en: I'll run up… soaked through!
 
 notes.es:
 1. Mưa: lluvia / llover. To: grande / fuerte (aquí con la lluvia). Mưa to quá! = ¡qué lluvia tan fuerte! Quá detrás del adjetivo (lección 9).
@@ -815,61 +1257,98 @@ notes.es:
 8. Mang + cosa + dirección: llevar / traer + bajar / subir… Mang áo mưa xuống = bajar con el impermeable (llevar impermeable hacia abajo). El verbo de dirección va detrás del verbo principal (como đi bộ vào làng, lección 33). Áo mưa: impermeable / chubasquero (áo = prenda; mưa = lluvia).
 9. Luôn: siempre (anh luôn có một cái ở đây = siempre tengo uno aquí). Ngay: enseguida (xuống ngay = bajo enseguida).
 10. Chạy: correr. Chạy lên = subir corriendo. Ướt: mojado / empapado. Hết detrás del adjetivo: del todo / por completo. Ướt hết = empapado del todo (primera vez que ves hết así; vuelve). El giro: solo hay un impermeable… ella se lo lleva; él sube empapado.
+
+notes.en:
+1. Mưa is "rain", and to is "hard" here: Mưa to quá! is "It's raining so hard!" Quá comes after the adjective and means "so", as in Tôi đói quá rồi (lesson 8).
+2. Lạnh is "cold", and lắm comes after it: Em lạnh lắm is "I'm very cold". Lắm strengthens the word before it, as in thích lắm (lesson 8).
+3. Vì gives the cause and nên the result: Vì mưa to nên đường ngập is "Because it's raining hard, the road is flooded". English uses one of the two for the pair, "Because …", or "It's raining hard, so …". In the exercise nên is "that's why".
+4. Đang, for something in progress (lesson 19), and thì, for the moment that cuts in, make a pair: Em đang về thì xe chết máy is "I was heading home when my motorbike stalled".
+5. Chết máy is "stall", literally "die machine": the engine dies. Đường is "road", and ngập is "flooded". Công ty is "company", here the office where she works.
+6. Đầy is "full", and here "fills": nước đầy cả đường is "the water fills the whole road", with cả for "whole". Vài is "a few": vài người is "a few people".
+7. Quay lại is "go back" to a place: quay lại công ty is "go back to the office". Đợi and chờ both mean "wait": đợi is "wait for" here, and chờ, in Em chờ anh nhé, is "hang on for".
+8. Mang is "bring" or "carry", and xuống after it means "down": mang áo mưa xuống is "bring the raincoat down". Áo mưa is "raincoat". The direction word comes after the main verb, as in đi bộ vào làng (lesson 33), "walk into the village".
+9. Luôn comes before the verb, as "always" does in English: anh luôn có một cái ở đây is "I always have one here" (lesson 2). Ngay after the verb means "right away", as in xuống ngay.
+10. Chạy is "run", and chạy lên is "run up". Ướt is "wet", and hết after an adjective means "completely": ướt hết is "soaked through". The twist: he has only one raincoat; he gives it to her and runs up soaked through.
+
 ex1:
 - Vì mưa to nên tôi ở nhà.
   es: Como llueve fuerte, me quedo en casa.
+  en: Because it's raining hard, I'm staying at home.
 - Em đang đi làm thì xe chết máy.
   es: Iba al trabajo cuando la moto se me paró.
+  en: I was going to work when my motorbike stalled.
 - Chị quay lại công ty đi. Đợi anh!
   es: Vuelve a la oficina. ¡Espérame!
+  en: Go back to the office. Wait for me!
 - Anh mang áo mưa xuống được không?
   es: ¿Puedes bajar con el impermeable?
+  en: Can you bring the raincoat down?
 - Đường ngập. Tôi chạy lên, ướt hết!
   es: La calle está inundada. Subo corriendo, ¡empapado del todo!
+  en: The road is flooded. I'll run up, soaked through!
 
 ex2:
 - Hôm qua [mưa] [to] quá, anh ở nhà.
   es: Ayer llovió muchísimo, me quedé en casa.
+  en: Yesterday it rained so hard, I stayed at home.
 - Anh [đang] đi bộ [thì] mưa to.
   es: Iba a pie cuando se puso a llover fuerte.
+  en: I was walking when it rained hard.
 - [Vì] xe chết máy [nên] tôi đi [bộ].
   es: Como la moto se paró, voy a pie.
+  en: Because the motorbike stalled, that's why I'm walking.
 - Anh [quay lại] chợ đi. [Đợi] tôi ở đây!
   es: Vuelve al mercado. ¡Espérame aquí!
+  en: Go back to the market. Wait here for me!
 - Anh [mang] áo mưa [xuống]. Anh chạy lên… [ướt] hết!
   es: Bajo con el impermeable. Subo corriendo… ¡empapado del todo!
+  en: I'll bring the raincoat down. I'll run up… soaked through!
 
 culture.es:
 En verano Hanói suele tener tormentas cortas y fuertes: en media hora la calle se llena de agua y las motos se calan en los tramos bajos. Casi todo el mundo lleva un áo mưa plegado bajo el asiento de la xe máy; si no, esperas bajo un toldo o vuelves a la oficina hasta que baje el agua. Empaparse subiendo las escaleras… también es parte del paisaje.
+
+culture.en:
+In summer Hanoi usually has short, heavy storms: within half an hour the roads can fill with water, and motorbikes stall in the low stretches. Many people keep a folded raincoat under the seat of their motorbike; if not, you wait under an awning or go back to the office until the water drops. Getting soaked on the stairs is part of the scenery too.
 
 == 37 A2
 numeral: Bài thứ ba mươi bảy
 title: Đèn ông sao
 title.es: El farolito estrella
+title.en: The star lantern
 
 voices: f m f m f m f m f m
 
 dialogue:
 - Tết Trung thu đến rồi! Các con đều mong lắm. Lũ trẻ cứ hỏi mãi từ sáng.
   es: ¡Ya llega el Tết de Medio Otoño! Los niños están de lo más ilusionados. Desde la mañana no paran de preguntar. (Tết Medio-otoño llegar ya)
+  en: The Mid-Autumn Festival is already here! The children are all looking forward to it very much. The little ones have kept asking since the morning.
 - Ừ nhỉ. Hồi bé tôi hay cầm đèn ông sao đi chơi với bạn. Đêm nào tôi cũng đi, mê nhất là trò rước đèn.
   es: Es verdad. De pequeño yo solía llevar un farolito estrella cuando salía a jugar con mis amigos. Cada noche salía, y lo que más me gustaba era el desfile de farolitos. (sí ¿eh?. época pequeño yo a-menudo sostener farol señor-estrella)
+  en: Yeah, that's right! When I was little I used to carry a star lantern when I went out to play with my friends. I went out every night, and what I loved most was the lantern parade.
 - Ngày xưa đèn bằng giấy, trẻ con đi khắp phố. Đèn nhỏ cầm trên tay, cảnh đẹp lắm.
   es: Antes los farolitos eran de papel, y los niños recorrían todo el barrio con ellos. Un farolito pequeño en la mano, una escena preciosa. (día antiguo farol con papel)
+  en: In the old days lanterns were made of paper, and the kids went all over the streets. A small lantern held in the hand, a very beautiful sight.
 - Bây giờ bằng nhựa, có cả nhạc, ở đâu cũng bán sẵn. Bấm một cái là nhạc kêu.
   es: Ahora son de plástico y hasta tienen música, y en todas partes se venden ya hechos. Basta pulsar un botón y suena la música. (ahora con plástico, hay incluso música)
+  en: Now they're made of plastic and even have music. You can buy them ready-made anywhere. Press once and the music plays.
 - Anh mua đèn này cho con gái à? Con bé thích lắm. Nó mê nhạc lắm.
   es: ¿Compras este farolito para tu hija? A ella le encantan. Le chifla la música.
+  en: Are you buying this lantern for your daughter? She likes it a lot. She loves music very much.
 - Không. Con bé có một cái rồi.
   es: No. Ya tiene uno.
+  en: No. She's got one already.
 - Cho ai?
   es: ¿Para quién?
+  en: Who for?
 - Cho tôi!
   es: ¡Para mí!
+  en: For me!
 - Anh vẫn thích đèn ông sao à? Lớn rồi mà!
   es: ¿Todavía te gustan los farolitos estrella? ¡Pero si ya eres mayor!
+  en: Do you still like star lanterns? You're grown up now!
 - Vẫn thích… và bánh trung thu nữa!
   es: Todavía me gustan… ¡y los pasteles de luna también!
+  en: I still do… and mooncakes too!
 
 notes.es:
 1. Tết Trung thu: el Tết de Medio Otoño (fiesta de la luna llena del octavo mes lunar; en español también «Fiesta de la Luna»). Đến rồi = ya llega / ya está aquí (đến, lección 27; rồi, lección 19).
@@ -882,63 +1361,101 @@ notes.es:
 8. Sẵn: ya hecho, listo (bán sẵn = se vende ya hecho).
 9. Con gái: hija (con = hijo/a; gái = mujer, como em gái, lección 15). Cho (lección 25): para / a. Mua … cho = comprar … para.
 10. Vẫn: todavía / seguir (haciendo o siendo). Tôi vẫn thích = todavía me gusta. Primera vez que lo miramos; vuelve. El giro: el farolito con música no es para su hija… es para él. Y los pasteles de luna (bánh trung thu), también.
+
+notes.en:
+1. Tết Trung thu is the Mid-Autumn Festival, the full-moon festival of the eighth lunar month (also called the Moon Festival). Đến rồi is "is already here": đến is "arrive", and rồi is "already". Bánh trung thu, in the last line, is "mooncake".
+2. Các before a noun makes it plural: các con is "the children". Đều is "all", said of several at once: các con đều mong lắm is "the children are all looking forward to it very much".
+3. Ừ nhỉ is "yeah, that's right!": ừ is "yeah", and nhỉ marks agreement or a sudden realisation. Hồi bé is "when I was little", and ngày xưa is "in the old days": both set the story in the past, and ngày xưa sounds more distant.
+4. Hay before a verb is "used to", for a habit: Hồi bé tôi hay cầm đèn ông sao is "When I was little I used to carry a star lantern". Cầm is "carry" or "hold". Đèn ông sao is "star lantern"; ông sao, literally "Mr Star", is its popular name.
+5. Bằng before a material is "made of", as in đèn bằng giấy, "a lantern made of paper": giấy is "paper", and nhựa is "plastic".
+6. Khắp is "all over": đi khắp phố is "went all over the streets", with phố as "street".
+7. Có cả is "even have": Bây giờ bằng nhựa, có cả nhạc is "Now they're made of plastic, and even have music".
+8. Sẵn is "ready-made", and bán sẵn is "sold ready-made".
+9. Con gái is "daughter": con is "child" and gái is "girl". Con bé is "the little girl", here the same child. Mua … cho is "buy … for".
+10. Vẫn is "still": Tôi vẫn thích is "I still like it". The twist: the lantern that plays music is not for his daughter but for himself, and he still likes mooncakes too.
+
 ex1:
 - Tết Trung thu đến rồi. Chị mua bánh trung thu chưa?
   es: Ya llega el Tết de Medio Otoño. ¿Ya compraste pasteles de luna?
+  en: The Mid-Autumn Festival is already here. Have you bought mooncakes yet?
 - Hồi bé em hay cầm đèn ông sao.
   es: De pequeño yo solía llevar un farolito estrella.
+  en: When I was little I used to carry a star lantern.
 - Ngày xưa đèn bằng giấy. Đèn này bằng nhựa.
   es: Antes los farolitos eran de papel. Este farolito es de plástico.
+  en: In the old days lanterns were made of paper. This lantern is made of plastic.
 - Đèn ông sao này có cả nhạc!
   es: ¡Este farolito estrella hasta tiene música!
+  en: This star lantern even has music!
 - Anh vẫn thích bánh trung thu. Mua cho con gái một cái nhé!
   es: Todavía te gustan los pasteles de luna. ¡Compra uno para tu hija!
+  en: You still like mooncakes. Buy one for your daughter, OK?
 
 ex2:
 - Anh mua [bánh trung thu] cho [con] bé.
   es: Compro pasteles de luna para la niña.
+  en: I'm buying mooncakes for the little girl.
 - [Hồi bé] tôi [hay] cầm đèn ông sao.
   es: De pequeño yo solía llevar un farolito estrella.
+  en: When I was little I used to carry a star lantern.
 - [Ngày xưa] đèn [bằng] giấy.
   es: Antes los farolitos eran de papel.
+  en: In the old days lanterns were made of paper.
 - Bây giờ bằng [nhựa], có [cả] nhạc.
   es: Ahora son de plástico y hasta tienen música.
+  en: Now they're made of plastic, and even have music.
 - Anh [vẫn] thích. Mua cho [con gái]? Không. Cho [tôi]!
   es: Todavía te gustan. ¿Compras para tu hija? No. ¡Para mí!
+  en: You still like them. Buying for your daughter? No. For me!
 
 culture.es:
 Antes del Tết Trung thu, la calle Hàng Mã en el Casco Antiguo se llena de farolitos, máscaras y juguetes: es la fiesta de los niños, con desfile de đèn ông sao bajo la luna. El bánh trung thu (pastel de luna, relleno de judía, loto o yema) se regala en familia y entre amigos. Hoy muchos farolitos son de plástico y suenan solos; el de papel de antes sigue gustando a quien lo recuerda de niño.
+
+culture.en:
+Before the Mid-Autumn Festival, phố Hàng Mã in the Old Quarter fills with lanterns, masks and toys: it is the children's festival, with star-lantern parades under the moon. Mooncakes (bánh trung thu), filled with bean paste, lotus seed or egg yolk, are given to family and friends. Today many lanterns are plastic and play music at the press of a button; the paper ones of the past still appeal to anyone who remembers them from childhood.
 
 == 38 A2
 numeral: Bài thứ ba mươi tám
 title: Nhờ anh xem hộ
 title.es: ¿Me echas un vistazo?
+title.en: Look this over for me
 
 voices: f m f m f m f m f m f
 
 dialogue:
 - Anh giúp em viết đơn được không? Đơn này khó lắm. Nhiều ô quá, em đọc không hiểu.
   es: ¿Me ayudas a rellenar la solicitud? Es muy complicada. Hay muchísimas casillas y no lo entiendo. (hermano mayor ayudar hermana-menor escribir solicitud conseguir no)
+  en: Could you help me fill in the form? This form is very difficult. There are too many boxes, and I can't make sense of it.
 - Được. Đơn gì thế?
   es: Claro. ¿Qué solicitud es esa? (conseguir. solicitud qué así)
+  en: Sure. What form is it?
 - Đơn xin học bổng đi Ý. Nhờ anh xem hộ! Em chờ anh từ chiều đấy. Hạn nộp là mai rồi, anh xem nhanh nhé!
   es: Una solicitud de beca para ir a Italia. ¡Míramela, por favor! Te he esperado desde la tarde. El plazo es mañana, ¡mírala rápido, vale! (encargar hermano mayor mirar de-favor)
+  en: A form for a scholarship to go to Italy. Look at it for me, please! I've been waiting for you since the afternoon. The deadline is already tomorrow. Look at it quickly, OK?
 - Để anh xem. Em đã học tiếng Ý chưa?
   es: Déjame mirarla. ¿Ya has estudiado italiano?
+  en: Let me look. Have you studied Italian yet?
 - Dạ, chưa.
   es: Todavía no.
+  en: No, not yet.
 - Thế em xin học bổng đi Ý? Cả nhà đều mong em đi.
   es: ¿Entonces pides una beca para Italia? Toda la familia quiere que vayas.
+  en: So you're applying for a scholarship to Italy? The whole family wishes you would go.
 - Vâng. Nếu được nhận, em sẽ học tiếng Ý thật chăm chỉ. Em sẽ học mỗi tối một tiếng.
   es: Sí. Si me aceptan, aprenderé italiano con mucho empeño. Estudiaré una hora cada noche. (sí. si conseguir aceptar, hermana-menor futuro aprender idioma Italia)
+  en: Yes. If I'm accepted, I'll study Italian really hard. I'll study for an hour every evening.
 - Học trước không? Tiếng Ý khó lắm. Nhiều từ dài quá.
   es: ¿No aprendes antes? El italiano es muy difícil. Tiene palabras larguísimas.
+  en: Aren't you going to study beforehand? Italian is very difficult. There are too many long words.
 - Không. Nhận rồi em học.
   es: No. Cuando me acepten, aprendo.
+  en: No. Once I'm accepted, I'll study.
 - Được. Hãy cố gắng nhé! Anh tin em.
   es: De acuerdo. ¡Esfuérzate, anda! Confío en ti.
+  en: All right. Do your best, OK? I believe in you.
 - Thế thì anh viết «chưa» hộ nhé!
   es: ¡Pues entonces escríbeme «aún no», vale!
+  en: Then write "not yet" for me, OK?
 
 notes.es:
 1. Giúp + persona + verbo: ayudar a alguien a… Anh giúp em viết đơn = me ayudas a rellenar la solicitud. Viết: escribir. Đơn: solicitud / formulario (papel oficial). Được không (lección 27) pide el favor.
@@ -950,60 +1467,94 @@ notes.es:
 7. Nếu … sẽ: si … entonces (futuro). Nếu được nhận, em sẽ học = si me aceptan, aprenderé. Nhận: aceptar / recibir (aquí: ser admitida). Sẽ (lección 32); nếu (lección 27). El giro: pide una beca para Italia sin saber italiano… y le pide que escriba «aún no» en el formulario.
 8. Chăm chỉ: aplicado, con empeño (thật chăm chỉ = con mucho empeño).
 9. Hãy: forma de pedir o animar con suavidad (hãy cố gắng = esfuérzate).
+
+notes.en:
+1. Giúp + person + verb is "help someone to …": Anh giúp em viết đơn is "Could you help me fill in the form?" Viết is "write", and with đơn it is "fill in". Đơn is "form". The được không at the end asks for the favour (lesson 27).
+2. Thế at the start of a line is "so": Thế em xin học bổng đi Ý? is "So you're applying for a scholarship to Italy?" At the end of a question it only makes it livelier, as in Đơn gì thế? "What form is it?" Quá in Nhiều ô quá is "too": "There are too many boxes".
+3. Xin + thing is "apply for": đơn xin học bổng is "a form for a scholarship". Học bổng is "scholarship": học is "study" and bổng is "allowance". Ý is "Italy", and tiếng Ý is "Italian", as tiếng Việt is "Vietnamese".
+4. Nhờ + person + verb is "ask someone to …", and hộ after the verb means "for someone": Nhờ anh xem is "I'm asking you to look at it", xem hộ is "look at it for me", and viết hộ is "fill it in for me". It is how people ask a small favour.
+5. Chờ is "wait": em chờ anh từ chiều is "I've been waiting for you since the afternoon". Hạn nộp is "the deadline", from nộp, "hand in".
+6. Đã … chưa? is "have you … yet?": Em đã học tiếng Ý chưa? is "Have you studied Italian yet?" Dạ is the polite word a younger speaker uses, and here it comes before "No", as in Dạ, chưa.
+7. Nếu … sẽ is "if … will": nếu được nhận, em sẽ học is "if I'm accepted, I'll study". Nhận is "accept", here "to be accepted". The twist: she applies for a scholarship to Italy without knowing Italian, and asks him to write "not yet" on the form.
+8. Chăm chỉ is "hard-working", and thật is "really": thật chăm chỉ is "really hard" (said of studying).
+9. Hãy is a gentle order or encouragement: hãy cố gắng is "do your best", and nhé softens it to "OK?".
+
 ex1:
 - Chị giúp em viết đơn xin học bổng nhé!
   es: ¡Ayúdame a rellenar la solicitud de beca!
+  en: Help me fill in the form for a scholarship, OK?
 - Em nhờ anh xem hộ bài này.
   es: Te pido que me mires esta lección.
+  en: I'm asking you to look at this lesson for me.
 - Anh ấy đã học tiếng Ý chưa?
   es: ¿Él ya ha estudiado italiano?
+  en: Has he studied Italian yet?
 - Nếu chị được nhận, chị sẽ đi Ý.
   es: Si te aceptan, irás a Italia.
+  en: If you're accepted, you'll go to Italy.
 - Đơn gì thế? Đơn xin học bổng.
   es: ¿Qué solicitud es esa? Una solicitud de beca.
+  en: What form is it? A form for a scholarship.
 
 ex2:
 - Anh viết [đơn] [hộ] em nhé!
   es: ¡Escríbeme la solicitud, vale!
+  en: Fill in the form for me, OK?
 - Anh viết [gì] [thế]?
   es: ¿Qué escribes?
+  en: What are you writing?
 - Anh ấy [xin] [học bổng] đi học.
   es: Él pide una beca para ir a estudiar.
+  en: He's applying for a scholarship to study.
 - [Nhờ] chị [viết] [hộ] em nhé!
   es: ¡Escríbemelo, por favor!
+  en: I'm asking you to fill it in for me, OK?
 - Nếu được [nhận], em [sẽ] học tiếng Ý.
   es: Si me aceptan, aprenderé italiano.
+  en: If I'm accepted, I'll study Italian.
 
 == 39 A2
 numeral: Bài thứ ba mươi chín
 title: Ôn bài đã
 title.es: Primero, a repasar
+title.en: Revise first
 
 voices: m f m f m f m f m f m
 
 dialogue:
 - Sau này em muốn làm gì? Anh hỏi rồi mà em chưa nói gì. Nói đi, anh nghe đây.
   es: ¿Qué quieres hacer más adelante? Te lo he preguntado y aún no me lo has dicho. Dime, te escucho. (después este hermana-menor querer hacer qué)
+  en: What do you want to do later on? I've already asked, and you haven't said anything yet. Go on, say it, I'm listening.
 - Em muốn làm bác sĩ để giúp người khác. Bố mẹ em cũng muốn thế.
   es: Quiero ser médica para ayudar a otras personas. Mis padres también lo quieren así. (hermana-menor querer hacer médico para ayudar persona otra)
+  en: I want to be a doctor to help other people. My parents want that too.
 - Ở Việt Nam hay ở nước ngoài? Chuyện đó để sau cũng được.
   es: ¿En Vietnam o en el extranjero? Eso puede esperar. (chuyện đó để sau cũng được: eso también puede ser después)
+  en: In Vietnam or abroad? That's fine to leave for later.
 - Chưa biết. Em hy vọng được đi học thêm, kể cả ở nước ngoài. Em thích học lắm.
   es: Todavía no lo sé. Espero poder seguir estudiando, incluso en el extranjero. Me gusta mucho estudiar.
+  en: I don't know yet. I hope I can go and study more, even abroad. I like studying very much.
 - Anh mong em được đi! Có gì anh giúp.
   es: ¡Yo deseo que puedas ir! Si necesitas algo, te ayudo.
+  en: I wish you could go! If there's anything, I'll help.
 - Cảm ơn anh.
   es: Gracias.
+  en: Thank you.
 - Mai em thi, phải không?
   es: Mañana tienes examen, ¿no?
+  en: You've got an exam tomorrow, haven't you?
 - Vâng… em lo quá. Em học mãi chán lắm rồi.
   es: Sí… estoy muy preocupada. Llevo horas estudiando y ya estoy harta.
+  en: Yes… I'm so worried. I've been studying for ages, I'm already very fed up.
 - Thi khó lắm! Tất cả bạn em đã ôn từ tuần trước.
   es: ¡El examen es muy difícil! Todos tus compañeros llevan repasando desde la semana pasada.
+  en: The exam is very difficult! All your friends have been revising since last week.
 - Thế em phải làm gì bây giờ? Em không biết bắt đầu từ đâu.
   es: Entonces, ¿qué tengo que hacer ahora? No sé por dónde empezar.
+  en: So what do I have to do now? I don't know where to start.
 - Thế thì ôn bài đã!
   es: ¡Pues entonces, primero a repasar! (entonces-pues repasar lección ya/primero)
+  en: Then revise first!
 
 notes.es:
 1. Sau này: más adelante / en el futuro (sau = después; này = este). Sau này em muốn làm gì? = ¿qué quieres hacer más adelante? Contraste con tuần sau (lección 32: la semana que viene).
@@ -1015,62 +1566,97 @@ notes.es:
 7. Được + verbo: poder / tener la ocasión de. Em hy vọng được đi học thêm = espero poder ir a estudiar más. Được ya pedía permiso o éxito (lecciones 26, 27, 31); aquí es «conseguir la oportunidad». Thêm: más / de más. Học thêm = estudiar más / seguir estudiando.
 8. Lo: preocuparse (em lo quá = estoy muy preocupada). Tất cả: todos (tất cả bạn em = todos tus compañeros).
 9. Ôn bài: repasar la lección / estudiar para el examen (ôn = repasar; bài = lección, como en Bài thứ nhất). Đã al final: primero / ya (haz esto antes). Ôn bài đã! = ¡primero repasa! / ¡a repasar ya! Primera vez que ves đã al final con este matiz; el repaso lo ordena. El giro: habla de ser médica en el extranjero… pero mañana hay examen: primero, a repasar.
+
+notes.en:
+1. Sau này is "later on" or "in the future": Sau này em muốn làm gì? is "What do you want to do later on?" Sau is "after" and này is "this". Contrast tuần sau (lesson 26), "next week".
+2. Muốn … để means "want … to …" with a purpose: Em muốn làm bác sĩ để giúp người khác is "I want to be a doctor to help other people". Người khác is "other people": người is "person" and khác is "other".
+3. Hay in a question means "or": Ở Việt Nam hay ở nước ngoài? is "In Vietnam or abroad?" Nước ngoài is "abroad", from nước, "country", and ngoài, "outside". Hay before a verb means "used to" (lesson 37).
+4. Chuyện is "matter" or "thing", and chuyện đó is "that". Để sau is "later", literally "put later": Chuyện đó để sau cũng được is "That's fine to leave for later".
+5. Biết is "know": chưa biết is "I don't know yet". Hy vọng is "hope", and mong is "wish": Anh mong em được đi is "I wish you could go".
+6. Kể cả is "even": kể cả ở nước ngoài is "even abroad".
+7. Được before a verb is "can", or "get to": em hy vọng được đi học thêm is "I hope I can go and study more". Thêm is "more", as in học thêm, "study more".
+8. Lo is "worried": em lo quá is "I'm so worried". Tất cả is "all": tất cả bạn em is "all your friends", with bạn as "friend".
+9. Ôn bài is "revise": ôn is "revise" and bài is "lesson". Đã at the end means "first": Ôn bài đã! is "Revise first!" The twist: she talks about being a doctor abroad, but tomorrow she has an exam, so first she revises.
+
 ex1:
 - Sau này anh muốn làm bác sĩ.
   es: Más adelante quiero ser médico.
+  en: Later on I want to be a doctor.
 - Chị ấy muốn làm giáo viên để giúp người khác.
   es: Ella quiere ser maestra para ayudar a otras personas.
+  en: She wants to be a teacher to help other people.
 - Anh làm ở Việt Nam hay ở nước ngoài?
   es: ¿Trabajas en Vietnam o en el extranjero?
+  en: Do you work in Vietnam or abroad?
 - Em hy vọng được học thêm tiếng Việt.
   es: Espero poder estudiar más vietnamita.
+  en: I hope I can study more Vietnamese.
 - Mai em thi. Ôn bài đã!
   es: Mañana tienes examen. ¡Primero, a repasar!
+  en: You've got an exam tomorrow. Revise first!
 
 ex2:
 - [Sau này] anh muốn đi học ở [nước ngoài].
   es: Más adelante quiero ir a estudiar al extranjero.
+  en: Later on I want to study abroad.
 - Anh muốn học tiếng Ý [để] đi [nước ngoài].
   es: Quiero aprender italiano para ir al extranjero.
+  en: I want to study Italian to go abroad.
 - Anh [thích] ăn phở [hay] bún chả?
   es: ¿Prefieres pho o bun cha?
+  en: Do you like phở or bún chả?
 - Em [hy vọng] [được] đi học [thêm].
   es: Espero poder ir a estudiar más.
+  en: I hope I can go and study more.
 - Anh [ôn bài] [đã], rồi đi chơi.
   es: Yo primero repaso, luego salgo.
+  en: I'll revise first, then go out.
 
 == 40 A2
 numeral: Bài thứ bốn mươi
 title: Cà phê trứng
 title.es: Café con huevo
+title.en: Egg coffee
 
 voices: f f f f f f f f f f f f
 
 dialogue:
 - Chị về muộn thế? Trông chị mệt quá. Chắc hôm nay chị bận lắm.
   es: ¿Vuelves tan tarde? Pareces agotada. Seguro que hoy has tenido un día muy ocupado. (hermana mayor volver tarde así)
+  en: Are you back this late? You look so tired. You must have been very busy today.
 - Thật ra chị đi học pha chế ở quán bạn. Ngày nào cũng học đến tối, mệt lắm.
   es: La verdad es que voy a clase de barista, en el local de una amiga. Todos los días estudio hasta la noche, qué cansancio. (en-realidad hermana mayor ir aprender preparar-bebidas)
+  en: Actually I'm taking barista classes at a friend's café. Every day I study until evening. I'm very tired.
 - Pha chế? Là pha cà phê đấy à?
   es: ¿Barista? ¿Eso es preparar café?
+  en: Barista? Is that making coffee?
 - Ừ. Cà phê, trà… pha ngọt lắm. Khách gọi gì cũng phải pha được.
   es: Sí. Café, té… todo con bastante azúcar. Hay que saber preparar lo que pida el cliente.
+  en: Yeah. Coffee, tea… they're made very sweet. Whatever a customer orders, you have to be able to make it.
 - Bố chị biết chưa?
   es: ¿Tu padre lo sabe ya?
+  en: Does your dad know yet?
 - Chưa. Đừng nói với ai nhé! Chỉ mình em biết thôi.
   es: Todavía no. ¡No se lo digas a nadie, vale! Solo tú lo sabes. (aún-no. no-imperativo hablar con quién vale)
+  en: Not yet. Don't say anything to anyone, OK? Only you know.
 - Sao phải giấu?
   es: ¿Por qué hay que ocultarlo?
+  en: Why do you have to hide it?
 - Vì bố nghĩ pha chế không phải việc nghiêm túc. Bố sống ở làng từ nhỏ.
   es: Porque papá piensa que ser barista no es un trabajo serio. Vive en el pueblo desde pequeño. (porque padre pensar preparar-bebidas no ser tarea seria)
+  en: Because Dad thinks being a barista isn't serious work. He's lived in the village since he was small.
 - Không nghiêm túc à?
   es: ¿No es serio?
+  en: Not serious?
 - Bố nghĩ vậy… bố buồn lắm nếu biết. Bố hay lo cho chị lắm.
   es: Papá piensa eso… y se pondría muy triste si lo supiera. Papá siempre se preocupa mucho por mí.
+  en: Dad thinks that… He'd be very sad if he knew. He often worries a lot about me.
 - Thế em nghĩ sao?
   es: ¿Y tú qué piensas?
+  en: So what do you think?
 - Em là người Hà Nội. Cà phê trứng là việc nghiêm túc lắm!
   es: Yo soy de Hanói. ¡El café con huevo es un asunto muy serio!
+  en: I'm from Hanoi. Egg coffee is very serious work!
 
 notes.es:
 1. Muộn: tarde (llegar / volver tarde). Chị về muộn thế? = ¿vuelves tan tarde? Thế al final (lección 38) da el matiz de «así de…».
@@ -1084,70 +1670,114 @@ notes.es:
 9. Nghĩ: pensar / creer. Bố nghĩ… = papá piensa que… Nghiêm túc: serio / formal (nghiêm, lección 24; túc cierra el compuesto). Không phải việc nghiêm túc = no es un trabajo serio.
 10. Sống: vivir (sống ở làng = vivir en el pueblo). Buồn: triste (bố buồn lắm = papá se pondría muy triste).
 11. Cà phê trứng: café con huevo (especialidad de Hanói: café, yema y leche condensada batidos). El giro: el padre no ve serio el oficio de barista… y la compañera de piso, que es de Hanói, recuerda que el café con huevo sí lo es.
+
+notes.en:
+1. Muộn is "late". Thế at the end of a question makes it livelier: Chị về muộn thế? is "Are you back this late?", with "this" for thế.
+2. Trông is "look": trông mệt is "look tired". Quá after an adjective means "so": mệt quá is "so tired".
+3. Thật ra is "actually" or "the truth is": it opens the confession, Thật ra chị đi học pha chế is "Actually I'm taking barista classes".
+4. Quán is "café" or "shop", and quán bạn is "a friend's café", with bạn as "friend".
+5. Pha chế is "preparing drinks", the barista's craft: đi học pha chế is "taking barista classes". Ừ is "yeah". The older sister says it, not vâng: an older speaker does not say vâng to a younger one.
+6. Ngọt is "sweet": pha ngọt lắm is "made very sweet".
+7. Đừng + verb is "don't …", a soft warning. Ai after với means "anyone": đừng nói với ai is "don't say anything to anyone".
+8. Sao is "why": Sao phải giấu? is "Why do you have to hide it?" Giấu is "hide", as with a secret.
+9. Nghĩ is "think": bố nghĩ is "Dad thinks". Nghiêm túc is "serious", and việc nghiêm túc is "serious work".
+10. Sống is "live": sống ở làng is "live in the village". Buồn is "sad": bố buồn lắm is "Dad would be very sad".
+11. Cà phê trứng is "egg coffee": coffee, egg yolk and condensed milk beaten together, a speciality of Hanoi. The twist: the father does not think being a barista is serious work, but the younger one, a Hanoian, says egg coffee is very serious.
+
 ex1:
 - Anh về muộn thế? Thật ra anh đi học pha chế.
   es: ¿Vuelves tan tarde? La verdad es que voy a clase de barista.
+  en: Are you back this late? Actually I'm taking barista classes.
 - Đừng nói với bố nhé!
   es: ¡No se lo digas a papá, vale!
+  en: Don't say anything to Dad, OK?
 - Sao phải giấu việc này?
   es: ¿Por qué hay que ocultar este asunto?
+  en: Why do you have to hide this?
 - Mẹ nghĩ pha chế không phải việc nghiêm túc.
   es: Mamá piensa que de barista no es un trabajo serio.
+  en: Mum thinks being a barista isn't serious work.
 - Người Hà Nội thích cà phê trứng lắm!
   es: ¡A la gente de Hanói le gusta mucho el café con huevo!
+  en: People from Hanoi like egg coffee very much!
 
 ex2:
 - Anh đi làm [muộn] [thế]?
   es: ¿Vas al trabajo tan tarde?
+  en: Are you going to work this late?
 - [Thật ra] anh muốn học [pha chế].
   es: En realidad quiero aprender a ser barista.
+  en: Actually I want to learn to be a barista.
 - [Đừng] nói [với] bố nhé!
   es: ¡No se lo digas a papá, vale!
+  en: Don't say anything to Dad, OK?
 - [Sao] phải [giấu]? Vì bố [nghĩ] vậy.
   es: ¿Por qué hay que ocultarlo? Porque papá piensa eso.
+  en: Why do you have to hide it? Because Dad thinks that.
 - Việc này [nghiêm túc] lắm, [đừng] chơi!
   es: ¡Este asunto es muy serio, no juegues!
+  en: This work is very serious, don't mess around!
 
 culture.es:
 El cà phê trứng nació en Hanói hacia los años cuarenta, cuando la leche escaseaba y un barista del barrio del lago Hoàn Kiếm batía yema con café y leche condensada. La espuma queda dulce y espesa; se bebe con cucharilla en locales viejos del centro. Para mucha gente de la ciudad no es solo una bebida: es una seña de identidad. Que el oficio de barista «no sea serio»… en Hanói, con un cà phê trứng delante, cuesta decirlo.
 
+culture.en:
+Egg coffee was born in Hanoi around the 1940s, when milk was scarce and a barista near Hoan Kiem Lake beat egg yolk with coffee and condensed milk. The foam stays sweet and thick; it is drunk with a spoon in the old cafés of the centre. For many people in the city it is more than a drink: it is a sign of identity. That barista work is "not serious"… in Hanoi, with an egg coffee in front of you, it is hard to say so.
+
 aside.es:
 Las lecciones se alargan un poco. Ya entiendes más de lo que crees: si una frase nueva se apoya en palabras viejas, déjala sonar otra vez y sigue.
+
+aside.en:
+The lessons are getting a little longer. You already understand more than you think: if a new sentence rests on old words, let it sound once more and carry on.
 
 == 41 A2
 numeral: Bài thứ bốn mươi mốt
 title: Nem to
 title.es: Rollitos gordos
+title.en: Big nem
 
 voices: f m f m f m f m f m f m f
 
 dialogue:
 - Cháu làm nem rán với bà nhé! Hôm nay làm món này cho cả nhà ăn. Lâu rồi cháu chưa làm đấy.
   es: ¡Haz nem rán conmigo, vale! Hoy hacemos este plato para que coma toda la familia. Hace mucho que no lo haces. (nieto hacer rollito-frito con abuela vale)
+  en: Make nem rán with me, OK? Today we're making this dish for the whole family to eat. You haven't made it for ages.
 - Vâng ạ! Cháu làm ngay đây ạ.
   es: ¡Sí, abuela! Lo hago ahora mismo.
+  en: Yes! I'll do it right away.
 - Trước tiên, trộn thịt với miến và nấm. Nhớ rửa tay sạch nhé!
   es: Primero, mezcla la carne con el fideo de cristal y los hongos. ¡Y no olvides lavarte bien las manos!
+  en: To start with, mix the meat with the glass noodles and mushrooms. Remember to wash your hands clean, OK?
 - Xong rồi ạ! Cháu làm từ giữa trưa đến giờ mà. Tay cháu mỏi rồi.
   es: ¡Ya está, abuela! Llevo desde el mediodía con esto. Tengo las manos cansadas.
+  en: Done! I've been doing this since midday. My hands are already tired.
 - Sau đó cuốn bằng bánh đa nem. Bánh mỏng lắm, cẩn thận nhé!
   es: Después envuelve con la oblea de nem. La oblea es fina, ¡ten cuidado! (después eso enrollar con oblea nem)
+  en: After that, wrap them in rice-paper wrappers. The wrappers are very thin. Be careful, OK?
 - Cuốn chặt không ạ?
   es: ¿Apretado, abuela?
+  en: Wrap them tight?
 - Cuốn chặt, nhỏ thôi nhé!
   es: ¡Enrolla apretado y pequeño nada más, vale!
+  en: Wrap them tight, small ones only, OK?
 - Cháu cuốn nhỏ ạ…
   es: Los hago pequeños, abuela…
+  en: I'll wrap them small…
 - Cuối cùng rán vàng cả hai mặt trên bếp. Nhớ lật cho đều nhé.
   es: Por último, fríelos hasta que queden dorados por los dos lados, sobre el fuego. Recuerda darles la vuelta por igual, ¿vale? (rán vàng cả hai mặt: freír dorado ambas caras)
+  en: Finally, fry them until golden on both sides on the stove. Remember to turn them evenly, OK?
 - Xong ạ! Nem này đẹp không bà?
   es: ¡Listo, abuela! ¿Están bonitos? (nem này đẹp không bà: rollito este bonito no abuela)
+  en: Done! Are these nem pretty, Grandma?
 - Nem của cháu to quá! Bà gọi là nem to.
   es: ¡Tus rollitos han salido enormes! La abuela los llama rollitos gordos.
+  en: Your nem are so big! I call them big nem.
 - Cháu cũng đói rồi ạ!
   es: ¡Y yo también tengo hambre, abuela! (cháu cũng đói rồi ạ: yo también ya tener hambre)
+  en: I'm already hungry too!
 - Thôi, ăn nem to trước đi!
   es: Bueno, ¡nos comemos primero los gordos!
+  en: Right, go on and eat the big nem first!
 
 notes.es:
 1. Cháu: nieto / nieta (y también «yo» o «tú» entre abuelos y nietos). Bà nói với cháu; cháu đáp bà. Como anh / em: la edad elige la palabra. Cháu responde con ạ (lección 16): Vâng ạ!
@@ -1162,81 +1792,124 @@ notes.es:
 10. Bếp: fogón, cocina (trên bếp = sobre el fuego).
 11. To: grande / gordo (también mưa to, lección 36). Nem to = rollito gordo. El giro: el nieto dice que los hace pequeños… y salen enormes; la abuela los llama nem to, y son los primeros en comerse.
 12. Đói: tener hambre (cháu cũng đói = yo también tengo hambre).
+
+notes.en:
+1. Cháu is "grandchild", and it is how a grandmother says "you" to her grandchild and how the grandchild says "I" to her: the grandmother calls her grandson cháu, and he answers Vâng ạ! Ạ is a respect word that a younger speaker adds at the end.
+2. Món is "dish": món này is "this dish", and cả nhà is "the whole family".
+3. Nem rán is "fried spring rolls": nem is the spring roll, and rán is "fry". In the south the same dish is called chả giò. Thịt is "meat".
+4. Trước tiên, sau đó and cuối cùng are "to start with", "after that" and "finally", the steps of a recipe. Trước hết (lesson 32) meant "first of all" in a plan; trước tiên opens the first step of a list, and trước alone, in ăn nem to trước đi, is "first".
+5. Sạch is "clean": rửa tay sạch is "wash your hands clean".
+6. Trộn is "mix", miến is "glass noodles", nấm is "mushrooms", and cuốn is "wrap". Bánh đa nem is the thin rice-paper wrapper for nem. Bằng here is "in": cuốn bằng bánh đa nem is "wrap them in rice-paper wrappers".
+7. Giữa trưa is "midday": từ giữa trưa đến giờ is "since midday, until now".
+8. An adjective after the verb works as an adverb, with no -ly: cuốn chặt is "wrap tight", and rán vàng is "fry until golden".
+9. Thôi after an adjective limits it: nhỏ thôi is "small only", here "small ones only". Nhé softens an order into "OK?", and đi at the end is "go on": ăn … đi is "go on and eat".
+10. Bếp is "stove" or "cooker": trên bếp is "on the stove".
+11. To is "big" here, as in nem to, "big nem" (mưa to, "hard", in lesson 36). The twist: he says he makes them small, and they come out enormous; the grandmother calls them big nem, and they are eaten first.
+12. Đói is "hungry": cháu cũng đói is "I'm hungry too" (Tôi đói quá rồi, lesson 8).
+
 ex1:
 - Bà ơi, cháu muốn làm nem rán!
   es: ¡Abuela, quiero hacer nem rán!
+  en: Grandma, I want to make nem rán!
 - Trước tiên chị trộn thịt với nấm.
   es: Primero mezclas la carne con los hongos.
+  en: To start with, you mix the meat with the mushrooms.
 - Cuối cùng bà rán nem to cho cả nhà.
   es: Por último la abuela fríe los rollitos gordos para toda la familia.
+  en: Finally, Grandma fries the big nem for the whole family.
 - Cuối cùng bà rán vàng.
   es: Por último la abuela fríe hasta que queden dorados.
+  en: Finally, Grandma fries them until golden.
 - Nem của bà nhỏ quá! Cháu ăn nhiều đi!
   es: ¡Los rollitos de la abuela son pequeñísimos! ¡Come mucho!
+  en: Grandma's nem are so small! Go on, eat plenty!
 
 ex2:
 - Hôm nay [bà] làm [nem rán] cho cả nhà.
   es: Hoy la abuela hace nem rán para toda la familia.
+  en: Today Grandma makes nem rán for the whole family.
 - [Trước tiên], [trộn] miến với nấm.
   es: Primero, mezcla el fideo de cristal con los hongos.
+  en: To start with, mix the glass noodles with the mushrooms.
 - [Sau đó] cháu rửa tay [sạch] nhé!
   es: ¡Después lávate bien las manos, vale!
+  en: After that, wash your hands clean, OK?
 - Cuốn [chặt], nhỏ thôi nhé! [Cuối cùng] rán [vàng].
   es: ¡Enrolla apretado, pequeño nada más! Por último, fríe dorado.
+  en: Wrap them tight, small ones only, OK? Finally, fry them until golden.
 - Nem của cháu [to] quá! Ăn nem to [trước] đi!
   es: ¡Tus rollitos han salido enormes! ¡Nos comemos primero los gordos!
+  en: Your nem are so big! Go on and eat the big nem first!
 
 culture.es:
 El nem rán (en el sur, chả giò) sale en comidas de familia y sobre todo en Tết: carne, miến, nấm y a veces zanahoria o huevo, envueltos en bánh đa nem y fritos hasta quedar dorados. En la mesa se mojan en una salsa agripicante. Hacerlos juntos es un rito: la abuela enseña el tamaño, el nieto prueba y los que salen gordos… suelen desaparecer primero.
+
+culture.en:
+Nem rán (in the south, chả giò) appears at family meals and above all at Tết, the Lunar New Year: meat, glass noodles, mushrooms and sometimes carrot or egg, wrapped in rice paper and fried until golden. At the table they are dipped in a tangy sauce. Families often make them together, as in this lesson.
 
 == 42 A2
 kind: revision
 numeral: Bài thứ bốn mươi hai
 title: Ôn tập
 title.es: Repaso
+title.en: Revision
 
 dialogue:
 - Em về muộn thế? Ướt hết rồi!
   es: ¿Vuelves tan tarde? ¡Estás empapada! (hermana-menor volver tarde así? mojado todo ya)
+  en: Are you back this late? You're already soaked through!
   refs: 36 40
 - Vâng. Em đang về thì xe chết máy.
   es: Sí. Volvía a casa cuando se me paró la moto.
+  en: Yes. I was heading home when my motorbike stalled.
   refs: 12 36
 - Vì mưa to nên đường ngập, phải không?
   es: Como llueve fuerte, la calle se inunda, ¿no? (porque lluvia grande por-eso calle inundar, ¿ser no?)
+  en: Because it's raining hard, the road is flooded, isn't it?
   refs: 5 36
 - Vâng. Em đi bộ về. Không có áo mưa!
   es: Sí. He vuelto a pie. ¡Sin impermeable!
+  en: Yes. I walked home. I didn't have a raincoat!
   refs: 33 36
 - Hôm nay là Tết Trung thu. Anh làm nem rán với bà.
   es: Hoy es el Medio Otoño. He hecho nem rán con la abuela.
+  en: Today is the Mid-Autumn Festival. I've made nem rán with Grandma.
   refs: 19 37 41
 - Nem rán? Hồi bé em hay làm với mẹ.
   es: ¿Nem rán? De pequeña los hacía a menudo con mi madre.
+  en: Nem rán? When I was little I used to make them with Mum.
   refs: 15 37 41
 - Nem của anh to quá. Bà gọi là nem to.
   es: Mis rollitos han salido enormes. La abuela los llama rollitos gordos.
+  en: My nem are so big. Grandma calls them big nem.
   refs: 16 41
 - Không sao. Em đói lắm!
   es: No pasa nada. ¡Tengo mucha hambre!
+  en: No problem. I'm very hungry!
   refs: 16 18
 - Ăn đi! Rồi em xem hộ anh đơn xin học bổng nhé?
   es: ¡Come! ¿Y luego me miras la solicitud de beca? (comer! luego hermana-menor mirar de-favor-para-mí solicitud pedir beca)
+  en: Go on, eat! Then look at my scholarship form for me, OK?
   refs: 8 38
 - Đơn của ai?
   es: ¿La solicitud de quién?
+  en: Whose form?
   refs: 6 38
 - Của anh. Anh muốn đi Ý để học thêm.
   es: La mía. Quiero ir a Italia para estudiar más.
+  en: Mine. I want to go to Italy to study more.
   refs: 38 39
 - Anh đã học tiếng Ý chưa?
   es: ¿Ya has estudiado italiano?
+  en: Have you studied Italian yet?
   refs: 29 38
 - Chưa. Nếu được nhận, anh sẽ học.
   es: Todavía no. Si me aceptan, lo estudiaré.
+  en: Not yet. If I'm accepted, I'll study.
   refs: 38
 - Thế thì… ăn nem to đã!
   es: Pues entonces… ¡primero, los rollitos gordos! (entonces-pues… comer rollito gordo primero)
+  en: Then… eat the big nem first!
   refs: 31 39 41
 
 notes.es:
@@ -1326,44 +1999,145 @@ La edad (y a veces el sexo) elige la palabra, no el tú/usted del español. Un m
 
 Semana cerrada. Ella llega empapada, él pide una beca sin saber italiano… y lo primero son los rollitos gordos. Mañana, lección 43.
 
+notes.en:
+Six weeks. Sentences now have two parts that answer each other: vì … nên, đang … thì, nếu … sẽ. You have been through a storm, a Mid-Autumn Festival, a scholarship form and an afternoon of nem with Grandma: whole scenes, not loose sentences. The tables only name what you already understand. If a vì or a hộ still does not come easily, that is fine.
+
+1. vì … nên and đang … thì (lesson 36).
+
+| Form | Meaning | Example |
+|---|---|---|
+| vì … nên | cause, then result | Vì mưa to nên đường ngập. (Because it's raining hard, the road is flooded.) |
+| đang … thì | in progress, cut off | Em đang về thì xe chết máy. (I was heading home when my motorbike stalled.) |
+
+Vì on its own (lesson 22) you have seen before; together with nên they give the cause and its result. Đang with thì marks the moment an action is cut off.
+
+2. Directional verbs after the main verb (lessons 33, 36).
+
+| | Meaning | Example |
+|---|---|---|
+| vào | in, into | đi bộ vào làng (walk into the village) |
+| lên | up | chạy lên (run up) |
+| xuống | down | mang áo mưa xuống (bring the raincoat down) |
+| về | back, home | đi bộ về (walk home) |
+| lại | back, again | quay lại công ty (go back to the office) |
+
+The direction word comes after the main verb: mang áo mưa xuống is "bring the raincoat down", the verb first and the direction after.
+
+3. Giúp, nhờ, hộ, xin (lesson 38).
+
+| Form | Meaning | Example |
+|---|---|---|
+| giúp + person + verb | help someone to … | giúp em viết đơn (help me fill in the form) |
+| nhờ + person + verb | ask someone to … | nhờ anh xem (ask you to look) |
+| hộ | for someone, after the verb | xem hộ (look at it for me) |
+| xin + thing | apply for | xin học bổng (apply for a scholarship) |
+
+Đã … chưa? (lesson 29) and nếu … sẽ (lesson 38) return in the form: Nếu được nhận, em sẽ học. (If I'm accepted, I'll study.)
+
+4. muốn … để, hy vọng, mong (lesson 39).
+
+| Form | Meaning | Example |
+|---|---|---|
+| muốn … để | want … to … | muốn làm bác sĩ để giúp người khác (want to be a doctor to help other people) |
+| hy vọng | hope | hy vọng được đi học thêm (hope to get to study more) |
+| mong | wish | mong em được đi (wish you could go) |
+| được + verb | can, get to | được đi học thêm (get to study more) |
+| ôn bài đã | revise first | Ôn bài đã! (Revise first!) |
+
+Hay in a question means "or": Ở Việt Nam hay ở nước ngoài? (In Vietnam or abroad?)
+
+5. Sequence: trước tiên … sau đó … cuối cùng (lesson 41).
+
+| | Meaning | Example |
+|---|---|---|
+| trước tiên | to start with | Trước tiên, trộn thịt… (To start with, mix the meat…) |
+| sau đó | after that | Sau đó cuốn… (After that, wrap…) |
+| cuối cùng | finally | Cuối cùng rán vàng. (Finally, fry until golden.) |
+
+Trước hết (lesson 32) meant "first of all" in a plan; trước tiên opens the first step of a list. An adjective after a verb works as an adverb: cuốn chặt is "wrap tight", rán vàng is "fry until golden".
+
+6. Past habits: hồi bé, ngày xưa, hay, vẫn, bằng (lesson 37).
+
+| Form | Meaning | Example |
+|---|---|---|
+| hồi bé | when I was little | Hồi bé tôi hay cầm đèn ông sao. (When I was little I used to carry a star lantern.) |
+| ngày xưa | in the old days | Ngày xưa đèn bằng giấy. (In the old days lanterns were made of paper.) |
+| hay + verb | used to | hay cầm (used to carry) |
+| vẫn | still | Anh vẫn thích. (You still like them.) |
+| bằng + material | made of | bằng giấy, bằng nhựa (made of paper, made of plastic) |
+
+Hồi đó (lesson 34) meant "back then"; hồi bé gives the childhood.
+
+7. Address in the family (lessons 1, 5, 15, 34, 37, 41).
+
+| Word | Who | Example |
+|---|---|---|
+| ông | an older man | chào ông (Good morning, sir) |
+| bà | an older woman, grandmother | làm nem rán với bà (make nem rán with Grandma) |
+| cụ | a very old person | cụ ơi (Sir!) |
+| bố / mẹ | father / mother | bố tôi, mẹ tôi (my Dad, my Mum) |
+| con | son, daughter, child | con gái (daughter) |
+| cháu | grandchild | Cháu làm ngay đây ạ. (I'll do it right away.) |
+| anh / chị / em | older or younger sibling; "you" and "I" by age | Anh ơi! (Hey, you!) |
+
+Age, and sometimes sex, chooses the word; English has one "you" for all of them. An older speaker does not say vâng to a younger one; cháu answers with ạ.
+
+The week closes here. She comes home soaked through, he asks for a scholarship without knowing Italian, and the big nem come first.
+
 == 43 A2
 numeral: Bài thứ bốn mươi ba
 title: Cửa sổ để ngủ
 title.es: Ventanilla para dormir
+title.en: A window for sleeping
 
 voices: f m f m f m f m f m f m f m f
 
 dialogue:
 - Anh ơi, cho tôi hai vé đi Ninh Bình. Tôi muốn đặt trước ạ.
   es: Oiga, deme dos billetes a Ninh Bình. Quiero reservarlos con antelación. (hermano mayor ơi, dar yo dos billete ir Ninh Bình)
+  en: Hey, you! Give me two tickets to Ninh Bình. I want to book ahead.
 - Ngày nào?
   es: ¿Qué día?
+  en: Which day?
 - Thứ bảy. Còn vé không? Hôm qua gọi cho bến xe mà không ai nghe máy. Tôi sợ hết mất.
   es: El sábado. ¿Quedan billetes? Ayer llamé a la estación y nadie cogió el teléfono. Tengo miedo de que se acaben. (temer agotarse perderse)
+  en: Saturday. Are there still tickets? Yesterday I called the coach station, but nobody picked up. I'm afraid they'll run out altogether.
 - Dạ, còn. Chị chờ một chút nhé, tôi kiểm tra đã.
   es: Sí, quedan. Espere un momento, por favor, que lo compruebo. (sí, quedar. esperar un poco nhé, yo comprobar đã)
+  en: Yes, there are. Wait a moment, OK? Let me check first.
 - Xe chạy lúc mấy giờ?
   es: ¿A qué hora sale el coche? (coche correr a-la-hora cuántas hora)
+  en: What time does the coach leave?
 - Lúc sáu giờ sáng. Chị hãy đến bến sớm nhé.
   es: A las seis de la mañana. Venga a la estación temprano, ¿vale? (a las seis de la mañana. usted venir a la estación temprano nhé)
+  en: At six in the morning. Come to the station early, OK?
 - Sớm quá vậy!
   es: ¡Qué temprano!
+  en: That early!
 - Đường xa, nên xe phải chạy sớm. Xe luôn chạy đúng giờ mà.
   es: El camino es largo, así que el coche tiene que salir temprano; además, siempre sale a su hora. (camino largo, así coche tener-que salir temprano)
+  en: It's a long way, so the coach has to leave early. It always leaves on time, after all.
 - Có xe nào muộn hơn không?
   es: ¿Hay algún coche más tarde? (haber coche cuál tarde más ¿no?)
+  en: Is there a later coach?
 - Có. Nhưng hết chỗ ngồi cạnh cửa sổ. Chỉ còn ghế ở cuối xe.
   es: Sí. Pero se han acabado los asientos junto a la ventanilla. Solo quedan sitios al fondo del coche. (acabarse sitio sentarse junto ventana)
+  en: Yes. But the places by the window have run out. Only seats at the back of the coach are left.
 - Hết rồi à?
   es: ¿Ya no quedan?
+  en: They've already run out?
 - Hết. Không còn chỗ cửa sổ.
   es: Acabados. No queda ningún asiento de ventanilla.
+  en: They've run out. There are no places by the window left.
 - Được rồi. Thôi, sáu giờ. Tôi cần cửa sổ…
   es: Vale. Bueno, a las seis. Necesito ventanilla…
+  en: All right. Fine, six o'clock. I need a window…
 - Để làm gì?
   es: ¿Para qué?
+  en: What for?
 - Để ngủ.
   es: Para dormir.
+  en: To sleep.
 
 notes.es:
 1. Vé: billete / ticket. Đi + lugar: ir a… Cho tôi hai vé đi Ninh Bình = deme dos billetes a Ninh Bình. Ninh Bình: provincia al sur de Hanói (paisaje de karst, Tràng An). Cho tôi (lección 25) pide la cosa. Đặt trước: reservar con antelación (đặt, «reservar»; trước, «antes»).
@@ -1375,71 +2149,110 @@ notes.es:
 7. Chỗ ngồi: asiento (chỗ = sitio, lección 34; ngồi = sentarse, lección 3). Cạnh: al lado de / junto a. Cửa sổ: ventana / ventanilla. Chỗ ngồi cạnh cửa sổ = asiento junto a la ventanilla. Hết chỗ = no quedan sitios.
 8. Cần: necesitar (lección 23). Tôi cần cửa sổ để ngủ = necesito ventanilla para dormir. Để + verbo (lección 31). El giro: hay un coche más tarde… pero sin ventanilla; elige las seis, porque sin ventana no duerme.
 
+notes.en:
+1. Vé is "ticket", and đi with a place means "to", as in hai vé đi Ninh Bình, "two tickets to Ninh Bình". Ninh Bình is a province south of Hanoi, known for its limestone scenery, and Tràng An is one of its best-known sights. Cho tôi, "give me", comes from lesson 25, and đặt trước is "book ahead", literally "book before".
+2. Ngày nào? is "Which day?". Thứ bảy is "Saturday", and the days are counted from thứ hai, "Monday" (lesson 12). Còn vé không? is "Are there still tickets?": còn means "still" or "left" (lessons 17, 27), and hết means "run out" (lesson 27), so còn vé and hết vé are opposites. Dạ, a polite "yes" (lesson 16), is the clerk's answer to a customer.
+3. Gọi cho bến xe is "call the coach station": bến is a stop or a landing stage, and bến xe is the station where coaches leave. Không ai nghe máy, literally "no one listens to the phone", is "nobody picks up". Sợ hết mất is "afraid they'll run out altogether", where mất at the end adds "altogether".
+4. Xe chạy is "the coach leaves": chạy is "run", as in chạy lên, "run up" (lesson 36), and a vehicle that runs off is leaving. Lúc sáu giờ sáng is "at six in the morning": sáng is "morning", as in ăn sáng, "have breakfast" (lesson 19). Sớm is "early" (lesson 17), and sớm quá is "that early". Nên is "so" after the reason, as in vì … nên (lesson 36), and phải is "have to".
+5. Có … nào … không? is the question "is there any …?": Có xe nào muộn hơn không? is "Is there a later coach?", literally "(have coach which late more not)". Nào after a noun asks "which" or "any", as in không còn quả nào (lesson 27), "there won't be one left".
+6. Hơn after an adjective makes the comparison: muộn hơn is "later", literally "late more". Lesson 16 names the second thing, lớn tuổi hơn anh, "older than you"; here it is left out because the other coach is clear.
+7. Chỗ ngồi is "a place to sit": chỗ is "place" (lesson 34), and ngồi is "sit" (lesson 3). Cạnh is "beside" (lesson 24), so chỗ ngồi cạnh cửa sổ is "a place by the window". Ghế, "seat", is the seat itself, as in ghế ở cuối xe, "seats at the back of the coach". Hết chỗ means the places have run out, and không còn chỗ cửa sổ is "there are no places by the window left".
+8. Cần is "need" (lesson 10), and để before a verb means "to" or "so that" (lesson 31). Tôi cần cửa sổ để ngủ is "I need a window to sleep". The twist: the later coach has no places by the window left, so she settles for six o'clock.
+
 ex1:
 - Cho tôi một vé đi Hà Nội.
   es: Deme un billete a Hanói.
+  en: Give me one ticket to Hanoi.
 - Chủ nhật còn chỗ ngồi không?
   es: ¿Quedan asientos el domingo?
+  en: Are there places left on Sunday?
 - Xe khách chạy lúc bảy giờ rưỡi.
   es: El autocar sale a las siete y media.
+  en: The coach leaves at half past seven.
 - Có quán nào gần hơn không?
   es: ¿Hay algún puesto más cerca?
+  en: Is there a nearer stall?
 - Hết vé rồi. Thứ hai thì sao?
   es: Se han acabado los billetes. ¿Y el lunes?
+  en: The tickets have run out. What about Monday?
 
 ex2:
 - Cho tôi hai [vé] đi [Ninh Bình].
   es: Deme dos billetes a Ninh Bình.
+  en: Give me two tickets to Ninh Bình.
 - Hôm nay [còn] vé đi [Ninh Bình] không?
   es: ¿Hoy quedan billetes para Ninh Bình?
+  en: Are there still tickets to Ninh Bình today?
 - Xe [chạy] lúc sáu giờ [sáng].
   es: El coche sale a las seis de la mañana.
+  en: The coach leaves at six in the morning.
 - Có chỗ ngồi [nào] [gần hơn] không?
   es: ¿Hay algún asiento más cerca?
+  en: Is there any place nearer?
 - Hết [chỗ ngồi] cạnh [cửa sổ]. Tôi cần cửa sổ để [ngủ].
   es: Se han acabado los asientos junto a la ventanilla. Necesito ventanilla para dormir.
+  en: The places by the window have run out. I need a window to sleep.
 
 culture.es:
 Los fines de semana muchos hanoianos cogen un xe khách hacia Ninh Bình: en dos horas estás entre arrozales y farallones de Tràng An o Tam Cốc. Los autocares salen de madrugada desde las estaciones del sur de la ciudad; el asiento de ventanilla se pide pronto, sobre todo si quieres dormir un rato. Reserva el sábado con antelación en temporada alta: los billetes no siempre duran hasta el viernes.
+
+culture.en:
+Many people in Hanoi take a coach to Ninh Bình at weekends. It is about two hours away, and within a short time you are among rice fields and limestone peaks, at Tràng An or Tam Cốc, where you can go by boat between the cliffs. Window seats go early, especially if you want to sleep on the way. At busy times, book ahead: tickets do not always last until the day before.
 
 == 44 A2
 numeral: Bài thứ bốn mươi tư
 title: Lúa đứng
 title.es: El arroz se queda quieto
+title.en: The rice stays still
 
 voices: f m f m f m f m f m f m f m f
 
 dialogue:
 - Anh đi tàu hay máy bay? Chuyến này đi xa đấy. Ngồi cả ngày mới đến nơi.
   es: ¿Vas en tren o en avión? Es un viaje largo; tardas todo el día en llegar. (hermano mayor ir tren o máquina-volar)
+  en: Are you going by train or by plane? This trip is a long one, you know. You sit all day before you arrive.
 - Đi tàu. Anh thường đi tàu. Ngồi trên tàu rất dễ chịu.
   es: En tren. Suelo ir en tren; se viaja muy a gusto. (en tren. soler ir en tren, sentarse en tren muy cómodo)
+  en: By train. I usually go by train. Sitting on the train is very comfortable.
 - Tại sao?
   es: ¿Por qué?
+  en: Why?
 - Rẻ hơn. Và đi tàu thì không phải lo ra sân bay sớm.
   es: Es más barato. Y en tren no hay que preocuparse por llegar al aeropuerto tan temprano. (barato más. y tren, no tener-que preocuparse llegar aeropuerto tan temprano)
+  en: It's cheaper. And going by train, you don't have to worry about getting to the airport early.
 - Em cứ tưởng tàu đắt hơn.
   es: Yo creía que el tren era más caro.
+  en: I thought the train was more expensive.
 - Không, vé tàu rẻ lắm. Em xem giá vé là biết ngay.
   es: No, el billete de tren es muy barato. Mira el precio y lo sabrás enseguida.
+  en: No, train tickets are very cheap. Look at the price and you'll know straight away.
 - Chậm hơn máy bay nhiều.
   es: Es mucho más lento que el avión. (lento más máquina-volar)
+  en: It's much slower than the plane.
 - Nhưng đẹp hơn. Cảnh đẹp tự nhiên lắm.
   es: Pero es más bonito. El paisaje es bonito de verdad.
+  en: But it's more beautiful. The natural scenery is very beautiful.
 - Đẹp hơn ở đâu?
   es: ¿Más bonito en qué?
+  en: More beautiful where?
 - Ở ghế này nhìn được ra ngoài. Cả ngày nhìn cảnh mà không chán.
   es: Desde este asiento se ve lo de fuera. Todo el día mirando el paisaje sin aburrirte.
+  en: From this seat you can see outside. You can watch the scenery all day and not get bored.
 - Xanh quá! Nhìn đồng lúa… Anh có thấy không?
   es: ¡Qué verde! Mira los arrozales… ¿Lo ves?
+  en: So green! Look at the rice fields… Can you see?
 - Đồng lúa chạy nhanh quá! Cây cối cũng đều chạy theo.
   es: ¡Los arrozales corren muy rápido! Hasta los árboles corren igual.
+  en: The rice fields are running so fast! The trees and plants are all running along too.
 - Lúa không chạy. Anh nhìn lại đi!
   es: El arroz no corre. ¡Mira otra vez!
+  en: The rice isn't running. Look again!
 - Thế cái gì chạy? Em nói đi, anh không hiểu.
   es: ¿Entonces qué corre? Dímelo, que no lo entiendo.
+  en: So what is running? Go on, tell me, I don't understand.
 - Tàu chạy, còn lúa thì đứng yên.
   es: Corre el tren; el arroz se queda quieto. (tren correr, y arroz thì estar-de-pie quieto)
+  en: The train runs, but the rice stays still.
 
 notes.es:
 1. Tàu: tren (también xe lửa = tren / «coche de fuego»; en la conversación diaria tàu es lo habitual). Máy bay: avión (máy = máquina, lección 24; bay = volar). Đi tàu / đi máy bay = ir en tren / en avión. Hay (lección 39) = o: đi tàu hay máy bay? Chuyến này: este viaje (chuyến = trayecto o viaje concreto).
@@ -1450,71 +2263,109 @@ notes.es:
 6. Thế al principio (lección 38): entonces. Cái gì: qué (cosa); cái (lección 9) delante de gì (lección 2) pregunta por una cosa concreta. Thế cái gì chạy? = ¿entonces qué corre? Đứng: estar de pie; đứng yên = quedarse quieto (yên = quieto, tranquilo). Còn … thì (lecciones 4, 24) contrapone las dos mitades: tàu chạy, còn lúa thì đứng yên. Chạy (lecciones 36, 43): tàu chạy = el tren se mueve.
 7. El giro: él cree que los arrozales «corren» por la ventanilla… y el compañero corrige: lo que corre es el tren; el arroz se queda quieto. La vista del tren enseña el truco.
 
+notes.en:
+1. Tàu is "train" and máy bay is "plane". Đi tàu and đi máy bay are "go by train" and "go by plane", and hay in a question means "or": Anh đi tàu hay máy bay? is "Are you going by train or by plane?". Chuyến này is "this trip", and đấy at the end adds a point: đi xa đấy is "is a long one, you know".
+2. Rẻ hơn is "cheaper", and đắt hơn is "more expensive" (đắt is from lesson 22). Adjective + hơn makes the comparison, as in lesson 43. Và đi tàu thì … is "and by train …": thì marks the train as the thing the sentence is about.
+3. Chậm is "slow", here the speed of the trip; in lesson 17 it was a watch that runs slow. Đẹp is "beautiful" (lesson 6), and it comes back with hơn in Nhưng đẹp hơn. Nhiều at the end adds "much": chậm hơn máy bay nhiều is "much slower than the plane".
+4. Ghế is "seat", a seat in a vehicle, as the seats at the back of the coach in lesson 43. Thấy is "see", and có … không asks "can you see?" (Anh có thấy không?).
+5. Nhìn is "look" or "see" (lesson 18). Nhìn đồng lúa is "look at the rice fields": đồng lúa is literally "field rice" (đồng is "field"), and lúa is the rice plant growing in them.
+6. Thế at the start is "so": Thế cái gì chạy? is "So what is running?" Cái (lesson 9) before gì (lesson 2) asks about one thing: cái gì is "what". Đứng is "stand", and đứng yên is "stay still", with yên meaning "still". Còn … thì sets the two against each other: the train runs, and as for the rice, it stays still.
+7. The twist: he says the rice fields are running fast, and she corrects him: the train runs, and the rice stays still.
+
 ex1:
 - Xe đạp rẻ hơn xe máy.
   es: La bici es más barata que la moto.
+  en: The bike is cheaper than the motorbike.
 - Máy bay nhanh hơn tàu.
   es: El avión es más rápido que el tren.
+  en: The plane is faster than the train.
 - Nhà này đẹp hơn nhà tôi.
   es: Esta casa es más bonita que la mía.
+  en: This house is more beautiful than my house.
 - Anh nhìn đồng lúa này!
   es: ¡Mira este arrozal!
+  en: Look at this rice field!
 - Tại sao chị đi tàu?
   es: ¿Por qué vas en tren?
+  en: Why are you going by train?
 
 ex2:
 - Tôi đi [tàu] [vì] vé rẻ hơn.
   es: Voy en tren porque el billete es más barato.
+  en: I'm going by train because the ticket is cheaper.
 - Vé [máy bay] [đắt hơn].
   es: El billete de avión es más caro.
+  en: The plane ticket is more expensive.
 - [Chậm hơn] máy bay. Nhưng [đẹp hơn].
   es: Es más lento que el avión. Pero es más bonito.
+  en: It's slower than the plane. But it's more beautiful.
 - [Nhìn] ra [ngoài] đi!
   es: ¡Mira afuera!
+  en: Go on, look outside!
 - Tàu [chạy]. Lúa [đứng].
   es: Corre el tren. El arroz se queda quieto.
+  en: The train runs. The rice stays still.
 
 culture.es:
 La línea norte–sur (đường sắt Bắc–Nam) une Hanói con Ciudad Ho Chi Minh en unas treinta horas de tren. Mucha gente elige el tren y no el avión, y no solo por el precio: desde la ventanilla ves arrozales, ríos y pueblos enteros. Los asientos duros (ghế cứng) son baratos y ruidosos; los blandos, más caros. Ir despacio, a veces, es justo lo que se busca.
+
+culture.en:
+The north–south railway links Hanoi with Ho Chi Minh City in about thirty hours. Many people choose the train for more than the price: from the window you see rice fields, rivers and whole villages. Hard seats are cheaper; soft seats cost more. Sometimes going slowly is exactly the point.
 
 == 45 A2
 numeral: Bài thứ bốn mươi lăm
 title: Cà phê nặng
 title.es: Café pesado
+title.en: Heavy coffee
 
-voices: m f f m f m f m f m f m f m f
+voices: m f f m f f m f m f f m f m f
 
 dialogue:
 - Hộ chiếu và vé máy bay ạ. Chị đưa cho tôi nhé.
   es: El pasaporte y el billete de avión, por favor. Démelos, ¿vale? (pasaporte y billete máquina-volar ạ)
+  en: Passport and plane ticket. Give them to me, OK?
 - Đây ạ.
   es: Aquí tiene.
+  en: Here.
 - Cảm ơn. Tôi mang bao nhiêu cân được? Tôi đi hai tuần. Đồ đạc hơi nhiều.
   es: Gracias. ¿Cuántos kilos puedo llevar? Viajo dos semanas. Llevo bastantes cosas. (gracias. yo llevar cuánto kilo poder)
+  en: Thank you. How many kilos can I take? I'm going for two weeks. I've got rather a lot of luggage.
 - Hai mươi cân. Quá thì phải trả thêm tiền đấy ạ.
   es: Veinte kilos. Si se pasa, tendrá que pagar más, señora. (veinte kilos. pasar entonces tener-que pagar más ạ)
+  en: Twenty kilos. Over that, you have to pay extra.
 - Túi này nặng quá! Tôi mua đồ nhiều quá.
   es: ¡Esta bolsa pesa demasiado! He comprado demasiadas cosas.
+  en: This bag is so heavy! I've bought so many things.
 - Bao nhiêu cân?
   es: ¿Cuántos kilos?
+  en: How many kilos?
 - Hai mươi ba, vừa hơn một chút.
   es: Veintitrés, algo más. (veintitrés, justo más uno poco)
+  en: Twenty-three, just a little over.
 - Ồ, hơn ba cân rồi.
   es: Vaya, son más de tres kilos de más.
+  en: Oh, that's more than three kilos already.
 - Nhẹ hơn được không? Hay đổi túi khác được không?
   es: ¿Puede ser más ligera? ¿O puedo cambiarla por otra bolsa? (ligero más poder ¿no? o cambiar bolsa otra poder ¿no?)
+  en: Could it be lighter? Or can I change it for another bag?
 - Không được. Tại vì tôi mua… cà phê và nón.
   es: No. Porque he comprado… café y un sombrero. (no poder. porque yo comprar… café y sombrero)
+  en: No, it can't be done, because I've bought… coffee and a conical hat.
 - Nón không nặng. Nó nhẹ như lá ấy.
   es: El sombrero no pesa. Es ligero como una hoja.
+  en: The hat isn't heavy. It's as light as a leaf.
 - Vâng, nón rất nhẹ. Chị cứ mang theo nhé.
   es: Sí, el sombrero es muy ligero. Llévelo sin problema, señora.
+  en: Yes, the hat is very light. Just take it with you, OK?
 - Cà phê thì có. Tôi mua nhiều gói để tặng bạn bè.
   es: El café, sí. Compré muchos paquetes para regalar a mis amigos.
+  en: The coffee, yes. I've bought lots of packets to give to my friends.
 - Cà phê nặng thế à?
   es: ¿El café pesa tanto? (café pesado así ¿ah?)
+  en: Coffee is that heavy?
 - Xin lỗi!
   es: ¡Perdón!
+  en: Sorry!
 
 notes.es:
 1. Hộ chiếu: pasaporte. Vé máy bay: billete de avión (vé, lección 43; máy bay, lección 44). En el mostrador de facturación lo piden juntos. ạ (lección 16) suaviza el trato de servicio.
@@ -1525,69 +2376,106 @@ notes.es:
 6. Thì en el contraste: Nón không nặng. Cà phê thì có = el sombrero no; el café, sí. Thì (lecciones 18, 24) parte el contraste: «en cuanto al café…». Al otro lado del mostrador: Vâng, nón rất nhẹ (rất, lección 26: el «muy» neutro, delante del adjetivo).
 7. Đắt (lección 22) = caro, en el norte. En el sur se oye mắc con el mismo sentido. Aquí no hace falta; si viajas al sur, recuerda: đắt / mắc. El giro: el nón lá no pesa… el café de regalo, sí; y pide perdón por los tres kilos de más.
 
+notes.en:
+1. Hộ chiếu is "passport", and vé máy bay is "plane ticket" (vé from lesson 43, máy bay from lesson 44). At check-in the two are handed over together. ạ (lesson 16) is the respect word at the end of a polite request, here from the clerk.
+2. Cân is "kilo" (kilogram). The north says cân; the south says ký. Hai mươi cân is "twenty kilos", and bao nhiêu cân? is "how many kilos?". Vừa hơn một chút is "a little over", and hơn ba cân is "more than three kilos".
+3. Được after a verb marks what is allowed: tôi mang bao nhiêu cân được? is "how many kilos can I take?", and không được is "it can't be done".
+4. Túi is "bag", and nặng and nhẹ are "heavy" and "light": túi này nặng quá is "this bag is so heavy". Nhẹ hơn is "lighter" (hơn, lesson 43). Đổi is "change", as in đổi túi khác, "change it for another bag". Đồ is "things", and đồ nhiều quá is "so many things".
+5. Tại vì is "because": tại vì tôi mua … is "because I bought …". It is close to vì and vì … nên (lesson 36), but tại vì puts a little more weight on the cause. Nón is "conical hat", as in nón lá.
+6. Thì sets one thing against another: nón không nặng, cà phê thì có is "the hat isn't heavy; the coffee, yes". Rất goes before an adjective and means "very", as in nón rất nhẹ, "the hat is very light".
+7. The twist: the hat is light, the coffee is heavy, and she says sorry for the three extra kilos.
+
 ex1:
 - Túi của chị nặng bao nhiêu cân?
   es: ¿Cuántos kilos pesa tu bolsa?
+  en: How many kilos does your bag weigh?
 - Cái túi này nhẹ quá!
   es: ¡Qué ligera es esta bolsa!
+  en: This bag is so light!
 - Tôi mua hai cân xoài.
   es: Compro dos kilos de mangos.
+  en: I'm buying two kilos of mangoes.
 - Tại vì mưa to, tôi ở nhà.
   es: Como llueve mucho, me quedo en casa.
+  en: Because it's raining hard, I'm staying at home.
 - Hộ chiếu của anh đâu?
   es: ¿Dónde está tu pasaporte?
+  en: Where's your passport?
 
 ex2:
 - Anh cho tôi xem [hộ chiếu] và [vé máy bay] nhé!
   es: ¿Me enseña el pasaporte y el billete de avión?
+  en: Show me your passport and plane ticket, OK?
 - Tôi mua ba [cân] xoài, [nặng] hơn hai cân cà phê.
   es: Compro tres kilos de mangos, pesan más que dos kilos de café.
+  en: I'm buying three kilos of mangoes, heavier than two kilos of coffee.
 - [Nón] này [nhẹ] quá!
   es: ¡Este sombrero es ligerísimo!
+  en: This hat is so light!
 - [Tại vì] túi này [nặng] quá.
   es: Porque esta bolsa pesa demasiado.
+  en: Because this bag is so heavy.
 - Nón không nặng. Nón [nhẹ]. Cà phê [thì] có!
   es: El sombrero no pesa. El sombrero es ligero. ¡El café, sí!
+  en: The hat isn't heavy. The hat is light. The coffee, though!
 
 culture.es:
 Al volver a casa, mucha gente mete en la maleta café vietnamita (molido o en grano), salsa de pescado y un nón lá para regalar. El sombrero casi no pesa; el café y las salsas, sí. En el aeropuerto el límite de facturación suele rondar los veinte kilos en turista: si te pasas, o pagas el exceso… o sacas el café y lo repartes entre amigos en la cola. El nón lá viaja bien: solo hay que no aplastarlo.
+
+culture.en:
+When they fly home from Vietnam, many people pack Vietnamese coffee (ground or in beans), fish sauce and a nón lá to give away. The hat hardly weighs anything; the coffee and the sauces do. Airlines set a limit on checked luggage, twenty kilos in this dialogue: if you go over, you pay the extra, or you take some of the coffee out and give it away. A nón lá travels well, as long as you do not crush it.
 
 == 46 A2
 numeral: Bài thứ bốn mươi sáu
 title: Chân quên rồi
 title.es: Las piernas ya se olvidaron
+title.en: The legs have forgotten
 
 voices: f m f m f m f m f m f m f m
 
 dialogue:
 - Hồi đó mình thường chơi đá cầu. Chiều nào cũng chơi. Quên cả giờ ăn.
   es: Entonces solíamos jugar a đá cầu. Todas las tardes jugábamos. Nos olvidábamos hasta de la hora de comer. (época esa nosotros a-menudo jugar patear-volante)
+  en: Back then we used to play đá cầu. We played every afternoon. We forgot even mealtimes.
 - Ừ, đúng thế! Nhìn ảnh này, buồn cười quá. Ai cũng cười cả.
   es: ¡Sí, es verdad! Mira esta foto, qué graciosa. Todos se reían.
+  en: Yeah, that's right! Look at this photo, how funny! Everyone was laughing.
 - Ảnh này chụp hồi nào thế? Kể cho mình đi! Kể hết nhé!
   es: ¿De cuándo es esta foto? ¡Cuéntamelo! ¡Cuéntamelo todo, venga! (foto este sacar época cuál así? contar para yo vamos)
+  en: When was this photo taken? Go on, tell me! Tell me everything, OK?
 - Hồi lớp mười, chuyện cũ rồi. Buổi đó vui lắm.
   es: De cuando estábamos en décimo. Es historia antigua. Aquel día fue muy divertido. (época clase diez, historia vieja ya)
+  en: In Year Ten. That's old history now. That time was lots of fun.
 - Mình gầy hơn bây giờ nhiều. Trông khác hẳn.
   es: Estábamos mucho más delgados que ahora. Parecíamos otras personas. (nosotros delgado más ahora mucho)
+  en: We were much thinner than now. We looked completely different.
 - Tóc dài hơn. Lúc nào cũng buộc lại.
   es: El pelo era más largo. Siempre lo llevaba recogido.
+  en: Hair was longer. It was always tied back.
 - Bây giờ tóc ngắn hơn. Đỡ rối hơn nhiều.
   es: Ahora el pelo es más corto. Ya no se enreda tanto.
+  en: Now it's shorter. It gets tangled much less.
 - Bụng to hơn. Chuyện đó xảy ra từ từ.
   es: La barriga es más grande. Eso pasó poco a poco.
+  en: The stomach is bigger. That happened gradually.
 - Không chơi đá cầu nữa à? Lâu lắm rồi nhỉ?
   es: ¿Ya no jugamos a đá cầu? Hace mucho, ¿eh? (no ya ¿ah? largo mucho ya ¿eh?)
+  en: Not playing đá cầu any more? It's been ages, hasn't it?
 - Không nữa. Bây giờ mình sống bận hơn.
   es: Ya no. Ahora estoy más ocupado.
+  en: Not any more. Now I'm busier.
 - Đầu vẫn nhớ.
   es: La cabeza todavía se acuerda.
+  en: The head still remembers.
 - Nhớ cách chơi. Luật thì vẫn nhớ hết.
   es: Se acuerda de cómo se juega. Las reglas también las recuerda todas.
+  en: It remembers how to play, and it still remembers all the rules.
 - Chân thì sao? Có còn đá nhanh được không?
   es: ¿Y las piernas? ¿Todavía pueden jugar rápido?
+  en: What about the legs? Can they still kick quickly?
 - Chân quên rồi!
   es: ¡Las piernas ya se olvidaron!
+  en: The legs have already forgotten!
 
 notes.es:
 1. Hồi đó: entonces / en aquella época (lección 34). Aquí abre el recuerdo con la foto. Bây giờ (lección 17) = ahora: el contraste pasado / presente. Chiều nào cũng: todas las tardes (nào cũng = sin excepción).
@@ -1599,70 +2487,110 @@ notes.es:
 7. Không … nữa: ya no… Không chơi đá cầu nữa = ya no jugamos a đá cầu. Nữa (lección 19: «más / también») detrás de la negación cierra el hábito: se acabó. Lâu lắm rồi nhỉ: hace muchísimo, ¿eh? (lâu lắm = mucho tiempo).
 8. Đầu: cabeza. Chân: pie / pierna. Cách: manera / modo. Cách chơi = cómo se juega. Vẫn (lección 37) = todavía. Quên: olvidar (lección 20). El giro: la cabeza todavía recuerda cómo se juega… las piernas, no. Luật: las reglas (luật = ley; en un juego, sus reglas).
 
+notes.en:
+1. Hồi đó is "back then" (lesson 34), and bây giờ is "now". Hồi đó mình thường chơi is "back then we used to play". Chiều nào cũng is "every afternoon": nào cũng means "without exception", so chiều nào cũng chơi is "we played every afternoon".
+2. Mình, between close friends, means "we" or "I" and replaces tôi or chúng ta. Ừ is "yeah", as in Ừ, đúng thế!, "yeah, that's right".
+3. Thường before a verb marks a habit: hồi đó mình thường chơi is "back then we used to play". Hay (lesson 37) marks a habit in the same way.
+4. Kể cho mình is "tell me": kể is "tell", and cho mình is "to me". Chụp is "take" a photo, so ảnh này chụp hồi nào is "when was this photo taken?" Chuyện cũ is "old history", literally "old story". Lớp mười is "Year Ten", the tenth year of school.
+5. Đá cầu is a playground game: a shuttlecock with feathers, kept in the air with the feet, the knee or the head. Đá is "kick" and cầu is "shuttlecock". Gầy is "thin", tóc is "hair", dài "long", and ngắn "short". Bụng is "stomach" (lesson 18), and to is "big", as in bụng to and in mưa to, "hard rain" (lesson 36).
+6. Adjective + hơn again (lessons 43–45): gầy hơn is "thinner", dài hơn "longer", ngắn hơn "shorter", to hơn "bigger". Each one compares with the time before, and that time is left out.
+7. Không … nữa is "not … any more": không chơi đá cầu nữa is "not playing đá cầu any more". Lâu lắm rồi nhỉ is "it's been ages, hasn't it?": lâu is "a long time", lắm "very", rồi "already", and nhỉ asks for agreement.
+8. Đầu is "head", chân is "leg" (or "foot"), and cách is "way": cách chơi is "how to play". Vẫn is "still" (lesson 34), and quên is "forget" (lesson 18). The twist: the head still remembers how to play; the legs have forgotten. Luật is "rules", the rules of the game.
+
 ex1:
 - Hồi bé tôi thường đi học bằng xe đạp.
   es: De pequeño solía ir a clase en bici.
+  en: When I was little I used to go to school by bike.
 - Bây giờ chị ấy không uống cà phê nữa.
   es: Ahora ella ya no toma café.
+  en: Now she doesn't drink coffee any more.
 - Em gái tôi gầy hơn tôi.
   es: Mi hermana menor es más delgada que yo.
+  en: My younger sister is thinner than me.
 - Ngày xưa tóc mẹ tôi dài lắm.
   es: Antes mi madre tenía el pelo muy largo.
+  en: In the old days my mum's hair was very long.
 - Mình vẫn nhớ cách chơi.
   es: Todavía recuerdo cómo se juega.
+  en: I still remember how to play.
 
 ex2:
 - [Hồi] bé tôi [thường] đi chơi với bạn.
   es: De pequeño solía salir a jugar con mis amigos.
+  en: When I was little I used to go out to play with friends.
 - Chị ấy [gầy hơn] tôi. Túi [nhẹ hơn].
   es: Ella es más delgada que yo. La bolsa es más ligera.
+  en: She's thinner than me. The bag is lighter.
 - Đường này [ngắn hơn]. Nhưng [chân] tôi mệt quá.
   es: Este camino es más corto. Pero tengo las piernas muy cansadas.
+  en: This road is shorter. But my legs are so tired.
 - Chị không uống cà phê [nữa] à?
   es: ¿Ya no tomas café?
+  en: You don't drink coffee any more?
 - Tôi [vẫn] nhớ số điện thoại. Tôi [quên] ví rồi!
   es: Todavía me acuerdo del número. ¡Se me ha olvidado la cartera!
+  en: I still remember the phone number. I've forgotten my wallet!
 
 culture.es:
 El đá cầu es el juego de patio por excelencia: un volante de goma con plumas de gallo, que se mantiene en el aire a golpe de pie, rodilla o cabeza. En los recreos de Hanói todavía se ve; hay hasta ligas y selecciones. No hace falta campo: basta un trozo de patio. De adultos, el truco se recuerda… y las piernas protestan al segundo minuto.
 
+culture.en:
+Đá cầu is the classic playground game: a shuttlecock with feathers, kept in the air with the foot, the knee or the head. You can still see it at break times in Hanoi's schools. It needs no pitch, just a patch of yard. As an adult the knack comes back, and the legs complain after two minutes.
+
 aside.es:
 Vas bien. Aunque un tono te sorprenda todavía, ya entiendes escenas enteras: sigue oyendo y repitiendo; el oído se adelanta a la regla.
+
+aside.en:
+You're doing well. Even if a tone still surprises you, you already understand whole scenes: keep listening and repeating; the ear runs ahead of the rule.
 
 == 47 A2
 numeral: Bài thứ bốn mươi bảy
 title: Chỉ mang ô
 title.es: Solo el paraguas
+title.en: Just the umbrella
 
 voices: f m f m f m f m f m f m f
 
 dialogue:
 - Cho áo vào vali đi! Nhanh lên, sắp muộn rồi. Xe đang đợi dưới nhà.
   es: ¡Mete la ropa en la maleta! Date prisa, que ya es tarde. El coche nos espera abajo. (dar ropa entrar maleta vamos)
+  en: Put the clothes in the suitcase! Hurry up, we're about to be late. The car is waiting downstairs.
 - Áo đâu, em để ở đâu rồi?
   es: ¿Dónde está la ropa? ¿Dónde la has dejado?
+  en: Where are the clothes? Where did you put them?
 - Ở trên giường. Anh không thấy à?
   es: Encima de la cama. ¿No la ves? (estar sobre cama)
+  en: On the bed. Can't you see?
 - Lấy ra đi! Để anh xem lại cho chắc.
   es: ¡Sácala! Voy a revisarla otra vez, por si acaso.
+  en: Take them out! I'll check again to be sure.
 - Lấy ra rồi. Cho vào! Cẩn thận đấy. Rồi đóng vali lại nhé.
   es: Ya la he sacado. ¡Métela! Ten cuidado. Luego cierra la maleta, ¿vale? (coger salir ya. dar entrar)
+  en: I've already taken them out. Put them in! Be careful, you know. Then close the suitcase, OK?
 - Mang theo ô! Đội mũ nữa.
   es: ¡Lleva el paraguas! Y ponte un sombrero. (llevar-consigo paraguas! cubrirse-la-cabeza sombrero también)
+  en: Take the umbrella! Wear a hat too.
 - Trời nắng mà, đội mũ tránh nắng làm gì.
   es: Pero si hace sol, ¿para qué el sombrero de sol? (cielo sol pero, llevar sombrero evitar sol hacer qué)
+  en: It's sunny, though! What's the point of a hat against the sun?
 - Em quên rồi à? Hà Nội mùa này có nắng, có mưa. Sáng nắng, trưa mưa, chiều thì chuyển mát.
   es: ¿No te acuerdas? En Hanói, en esta estación, hay sol y hay lluvia. Por la mañana sol, al mediodía lluvia, y por la tarde refresca.
+  en: Have you already forgotten? In Hanoi this season there's sun and there's rain. Sunny in the morning, rainy at midday, and in the afternoon it turns cool.
 - Thế thì cần ô và kem chống nắng, nắng gắt lắm. Da em dễ cháy nắng.
   es: Entonces hacen falta paraguas y crema solar, que el sol pega fuerte. Tengo la piel muy sensible al sol. (entonces necesitar paraguas y crema contra sol, sol duro mucho)
+  en: Then we need an umbrella and sun cream. The sun is very strong. My skin burns easily in the sun.
 - Cả hai à?
   es: ¿Las dos cosas?
+  en: Both?
 - Cả hai. Ô của cả hai người đấy.
   es: Las dos. El paraguas es para las dos personas.
+  en: Both. The umbrella is for both of us.
 - Còn kem chống nắng, em để đâu rồi?
   es: ¿Y la crema solar, dónde la has puesto?
+  en: And the sun cream, where did you put it?
 - Thôi. Chỉ mang ô!
   es: Bueno. ¡Solo llevo el paraguas!
+  en: Fine. Just take the umbrella!
 
 notes.es:
 1. Cho … vào: meter / poner … dentro. Cho áo vào vali = mete la ropa en la maleta. Cho (lección 25) + objeto + vào (dirección «hacia dentro», lección 33). El imperativo suave lleva đi al final (lección 8).
@@ -1673,68 +2601,103 @@ notes.es:
 6. Kem chống nắng: crema solar (kem = crema; chống = contra; nắng = sol). Cả hai: los dos / ambas cosas (cả, lección 31; hai = dos). Ô của cả hai người = el paraguas de / para las dos personas.
 7. El giro: hacen falta paraguas y crema… el paraguas sirve para las dos cosas; la crema, al final, no viaja. Solo entra el ô.
 
+notes.en:
+1. Cho … vào is "put … in": cho áo vào vali is "put the clothes in the suitcase". Vào is "in" or "into", and đi at the end adds the urging, as in lesson 41.
+2. Lấy … ra is "take … out": lấy is "take" (lesson 22), and ra is "out". Cho vào and lấy ra are the packing pair, put in and take out. Cẩn thận is "be careful" (lesson 10).
+3. Áo is "clothes" (áo mưa was a "raincoat" in lesson 36), and vali is "suitcase". Trên is "on" or "above": ở trên giường is "on the bed".
+4. Mang theo is "take along": mang is "bring" or "carry" (lesson 18), and theo means "along". Ô is "umbrella" in the north; the south says dù. Đội mũ is "wear a hat", with đội for wearing something on the head.
+5. Nắng is "sun" or "sunny", as in trời nắng, "it's sunny". Mùa này is "this season", and nắng gắt is "strong sun". Mà at the end objects softly: trời nắng mà is "but it's sunny!" (mà, lesson 6).
+6. Kem chống nắng is "sun cream", literally "cream against sun". Cả hai is "both", and ô của cả hai người is "the umbrella is for both of us".
+7. The twist: the umbrella will do for both of them, and the sun cream is left behind; only the umbrella is taken.
+
 ex1:
 - Cho hộ chiếu vào túi đi!
   es: ¡Mete el pasaporte en la bolsa!
+  en: Put the passport in the bag!
 - Lấy ô ra, trời mưa rồi!
   es: ¡Saca el paraguas, ya llueve!
+  en: Take the umbrella out, it's already raining!
 - Vali của anh ở trên giường.
   es: Tu maleta está encima de la cama.
+  en: Your suitcase is on the bed.
 - Mùa này Hà Nội nắng lắm.
   es: En esta estación hace mucho sol en Hanói.
+  en: In this season Hanoi gets a lot of sun.
 - Em mang theo cả hai nhé!
   es: ¡Llévate los dos, vale!
+  en: Take both with you, OK?
 
 ex2:
 - [Cho] ô [vào] túi đi!
   es: ¡Mete el paraguas en la bolsa!
+  en: Put the umbrella in the bag!
 - Áo ở [trên] [giường]. [Lấy] ra đi!
   es: La ropa está encima de la cama. ¡Sácala!
+  en: The clothes are on the bed. Take them out!
 - [Mang theo] [mũ] nhé!
   es: ¡Llévate el sombrero, vale!
+  en: Take a hat with you, OK?
 - [Mùa] này tôi mang [ô] và [kem chống nắng].
   es: En esta estación llevo paraguas y crema solar.
+  en: In this season I'm taking an umbrella and sun cream.
 - Cần ô và [kem chống nắng]. [Cả hai]! Chỉ mang ô.
   es: Hacen falta paraguas y crema solar. ¡Las dos! Solo llevo el paraguas.
+  en: We need an umbrella and sun cream. Both! Just take the umbrella.
 
 == 48 A2
 numeral: Bài thứ bốn mươi tám
 title: Trời đẹp nhỉ?
 title.es: Bonito día, ¿eh?
+title.en: Nice weather, isn't it?
 
 voices: f m f m f m f m f m f m f m f
 
 dialogue:
 - Trời đẹp nhỉ? Đi bộ thế này thích thật. Gió mạnh mà mát.
   es: Bonito día, ¿eh? Da gusto caminar así. El viento sopla fuerte, pero refresca. (cielo bonito nhỉ)
+  en: Nice weather, isn't it? Walking like this is really nice. The wind is strong, but it's cool.
 - Đẹp. Mát quá! Đi bộ thế này khỏe hơn.
   es: Bonito. ¡Qué fresco! Caminar así es mejor para la salud.
+  en: Nice. It's so cool! Walking like this is healthier.
 - Sáng nay mưa to, nhỉ? Tiếc là tôi quên ô ở nhà.
   es: Esta mañana llovió fuerte, ¿eh? Qué pena, se me olvidó el paraguas en casa.
+  en: It rained hard this morning, didn't it? What a pity, I forgot my umbrella at home.
 - Ừ, mưa xong thì mát. Đường cũng sạch, hợp để đi bộ.
   es: Sí, cuando deja de llover refresca. Y la calle está más limpia, ideal para caminar. (mưa xong thì mát: lluvia terminar entonces fresco)
+  en: Yeah, once the rain stops, it gets cool. The road's clean too, good for walking.
 - Xe buýt muộn nhỉ?
   es: El autobús llega tarde, ¿eh?
+  en: The bus is late, isn't it?
 - Muộn. Chắc tại đường đông xe.
   es: Tarde. Seguro que hay mucho tráfico.
+  en: Late. It must be because the road is busy with traffic.
 - Chờ lâu chưa anh?
   es: ¿Llevas mucho rato esperando?
+  en: Have you been waiting long?
 - Chưa lâu, mọi người cũng chờ thế thôi.
   es: No mucho. Todo el mundo espera igual. (no mucho, todos también esperar así nomás)
+  en: Not long. Everyone waits like this too.
 - Anh không nói nhiều nhỉ? Đứng cạnh nhau mà chẳng nói câu nào.
   es: No hablas mucho, ¿eh? Estamos juntos y no dices ni una palabra. (estar-de-pie junto mutuo pero ni decir frase cuál)
+  en: You don't talk much, do you? We're standing side by side and not saying a single word.
 - Người Hà Nội… đôi khi vậy. Bạn bè tôi cũng thế.
   es: La gente de Hanói… a veces es así. Mis amigos también.
+  en: The people of Hanoi… sometimes are like that. My friends are too.
 - Vậy à?
   es: ¿Ah, sí?
+  en: Is that so?
 - Nhưng hỏi đường thì nói dài. Nói mãi không hết.
   es: Pero si les preguntas el camino, hablan largo. No acaban nunca.
+  en: But if you ask the way, they talk at length. They keep talking and never run out.
 - Thế anh có hay hỏi đường không?
   es: ¿Y tú sueles preguntar el camino?
+  en: So do you often ask the way?
 - Có chứ, lạc đường thì phải hỏi. Tôi hay lạc lắm.
   es: Claro, si te pierdes, tienes que preguntar. Yo me pierdo mucho. (lạc đường: perderse)
+  en: Of course, if you get lost, you have to ask. I get lost a lot.
 - Thế thì… xe buýt đến rồi!
   es: Pues entonces… ¡ya llega el autobús!
+  en: Then… the bus has arrived!
 
 notes.es:
 1. Nhỉ al final: ¿eh? / ¿verdad? (busca acuerdo, sin exigir respuesta). Lo viste en gia đình nhỏ nhỉ! (lección 15) y en ừ nhỉ (lección 37). Trời đẹp nhỉ? = bonito día, ¿eh? No pide información: invita a asentir. Ideal para el tiempo y la espera del bus.
@@ -1745,84 +2708,122 @@ notes.es:
 6. Hỏi đường: preguntar el camino / pedir direcciones. Hỏi (preguntar); đường (calle / camino, lección 36). Nói dài = hablar largo / extensamente (dài, lección 46). Thì otra vez marca el contraste (lección 45). Lạc đường: perderse (lạc = extraviarse). Có chứ: claro (chứ = pues, enfático).
 7. El giro: el de al lado casi no habla… explica que en Hanói a veces es así, pero para pedir el camino la gente se alarga. Y justo llega el autobús: se acabó la charla.
 
+notes.en:
+1. Nhỉ at the end asks for agreement, "isn't it?" (lesson 15). Trời đẹp nhỉ? is "nice weather, isn't it?": it is a remark that invites a nod, not a question that wants information.
+2. Trời with an adjective talks about the weather: trời đẹp is "nice weather", trời nắng "it's sunny", trời mát "it's cool". Trời is "weather" or "sky".
+3. Mát is "cool", pleasant, neither hot nor cold. Mát quá! is "it's so cool!" Mưa xong thì mát is "once the rain stops, it's cool": xong is "finished", and thì links the two parts.
+4. Xe buýt is "bus", the city bus (buýt comes from French bus). It is not xe khách, the long-distance coach of lesson 33. Muộn is "late", and mọi người is "everyone", literally "every person".
+5. Nhiều is "a lot", so không nói nhiều is "doesn't talk much". Đôi khi is "sometimes", and vậy, "like that" (lesson 17): đôi khi vậy is "sometimes like that". Chẳng … nào is "not a single", so chẳng nói câu nào is "not saying a single word". Cạnh nhau is "side by side".
+6. Hỏi đường is "ask the way", with đường as "way" or "road". Nói dài is "talk at length". Thì again sets two parts against each other (lesson 45): nhưng hỏi đường thì nói dài is "but when you ask the way, they talk at length". Lạc đường is "get lost". Có chứ is "of course": chứ adds emphasis.
+7. The twist: she says he doesn't talk much, but he admits he gets lost a lot and has to ask the way; then the bus arrives.
+
 ex1:
 - Trời mát nhỉ?
   es: Hace fresco, ¿eh?
+  en: It's cool, isn't it?
 - Hôm nay trời nắng quá!
   es: ¡Hoy hace mucho sol!
+  en: It's so sunny today!
 - Đôi khi xe buýt đến muộn.
   es: A veces el autobús llega tarde.
+  en: Sometimes the bus is late.
 - Chị ấy nói nhiều lắm.
   es: Ella habla mucho.
+  en: She talks a lot.
 - Tôi hỏi đường ở chợ.
   es: Pregunto el camino en el mercado.
+  en: I ask the way at the market.
 
 ex2:
 - Quán này [đẹp] [nhỉ]?
   es: Este local es bonito, ¿eh?
+  en: This place is nice, isn't it?
 - Chiều nay trời [mát] quá!
   es: ¡Qué fresca está la tarde!
+  en: It's so cool this afternoon!
 - Hôm nay [xe buýt] đến [muộn] hơn nhỉ?
   es: Hoy el autobús llega más tarde, ¿eh?
+  en: The bus is later today, isn't it?
 - Chị ấy không [ăn] nhiều. [Đôi khi] chị ấy chỉ uống cà phê.
   es: Ella no come mucho. A veces solo toma café.
+  en: She doesn't eat much. Sometimes she only drinks coffee.
 - Anh ấy [lạc đường] nên phải [hỏi đường].
   es: Él se ha perdido, así que tiene que preguntar el camino.
+  en: He got lost, so he has to ask the way.
 
 culture.es:
 En la parada del autobús, antes de que llegue, la charla segura es el tiempo: trời đẹp, trời mát, trời mưa… Un comentario corto basta; no hace falta un discurso. En Hanói la fama de hablar poco es medio broma medio verdad: en el ascensor, silencio; en cambio, si te has perdido y preguntas el camino, te pueden explicar tres atajos, dos callejones y el puesto de pho de la esquina.
+
+culture.en:
+At the bus stop, before the bus comes, the safe topic is the weather: trời đẹp, trời mát, trời mưa… A short comment is enough; no speech is needed. As the dialogue says, someone who says little may talk at length once you ask the way.
 
 == 49 A2
 kind: revision
 numeral: Bài thứ bốn mươi chín
 title: Ôn tập
 title.es: Repaso
+title.en: Revision
 
 dialogue:
 - Thứ bảy mình đi Ninh Bình nhỉ?
   es: El sábado nos vamos a Ninh Bình, ¿eh?
+  en: We're going to Ninh Bình on Saturday, aren't we?
   refs: 14 43 46 48
 - Ừ. Đi tàu hay xe khách?
   es: Sí. ¿En tren o en autocar?
+  en: Yeah. By train or by coach?
   refs: 26 33 39 44
 - Xe khách. Nhanh hơn tàu.
   es: En autocar. Es más rápido que el tren. (rápido más tren)
+  en: By coach. It's faster than the train.
   refs: 33 44
 - Xe chạy lúc mấy giờ?
   es: ¿A qué hora sale? (coche correr a-la-hora cuántas hora)
+  en: What time does the coach leave?
   refs: 17 43
 - Lúc sáu giờ sáng. Còn hai vé cạnh cửa sổ.
   es: A las seis de la mañana. Quedan dos billetes de ventanilla.
+  en: At six in the morning. There are still two tickets by the window.
   refs: 25 43
 - Sáu giờ? Mình còn ngủ!
   es: ¿A las seis? ¡A esa hora todavía duermo! (seis hora? yo aún dormir)
+  en: Six? At that hour I'm still asleep!
   refs: 13 34 46
 - Thì ngủ trên xe. Cho áo vào vali đi!
   es: Pues duermes en el autocar. ¡Mete la ropa en la maleta! (entonces dormir en coche. dar ropa entrar maleta vamos)
+  en: Then sleep on the coach. Put the clothes in the suitcase!
   refs: 18 43 47
 - Mang theo ô không?
   es: ¿Llevo paraguas?
+  en: Take the umbrella along?
   refs: 3 47
 - Mang theo. Mùa này có nắng, có mưa.
   es: Llévalo. En esta estación hay sol y hay lluvia.
+  en: Take it along. In this season there's sun and there's rain.
   refs: 47
 - Kem chống nắng nữa?
   es: ¿Y crema solar también?
+  en: Sun cream too?
   refs: 19 47
 - Cả hai.
   es: Las dos cosas.
+  en: Both.
   refs: 47
 - Sao vali nặng thế?
   es: ¿Por qué pesa tanto la maleta?
+  en: Why is the suitcase so heavy?
   refs: 9 38 45 47
 - Tại vì mình cho hai cân xoài vào… để ăn trên xe.
   es: Porque he metido dos kilos de mangos… para comer en el autocar. (porque yo dar dos kilo mango entrar… para comer en coche)
+  en: Because I put two kilos of mangoes in… to eat on the coach.
   refs: 10 31 45 47
 - Hai cân? Mình chỉ đi hai ngày!
   es: ¿Dos kilos? ¡Solo vamos dos días!
+  en: Two kilos? I'm only going for two days!
   refs: 12 23 45
 - Thì… mỗi ngày một cân!
   es: Pues… ¡un kilo por día!
+  en: Then… one kilo a day!
   refs: 18 31 45
 
 notes.es:
@@ -1900,47 +2901,141 @@ Las tres abren la causa; nên marca el efecto cuando va en pareja con vì.
 
 Semana cerrada. Autocar a las seis, paraguas, crema… y dos kilos de mangos para dos días. Mañana, lección 50.
 
+notes.en:
+Seven weeks: nearly half the course. This week was about comparing (hơn), travelling and packing. Today just puts in order what you already use.
+
+1. Comparing with hơn (lessons 16, 43–46).
+
+| Form | Meaning | Example |
+|---|---|---|
+| adjective + hơn | -er, more … | rẻ hơn (cheaper), chậm hơn (slower), đẹp hơn (more beautiful) |
+| adjective + hơn + X | more … than X | chậm hơn máy bay (slower than the plane) |
+| gầy hơn bây giờ | thinner than now | Mình gầy hơn bây giờ. (We were thinner than now.) |
+| ngắn hơn / dài hơn | shorter / longer | tóc ngắn hơn (shorter hair) |
+
+Hơn already came in lớn tuổi hơn, "older than" (lesson 16). This week it has joined the adjective: cheaper, slower, more beautiful, thinner.
+
+2. Train, plane, tickets; còn and hết (lessons 27, 43, 44).
+
+| | Meaning | Example |
+|---|---|---|
+| vé | ticket | hai vé đi Ninh Bình (two tickets to Ninh Bình) |
+| tàu / máy bay | train / plane | đi tàu hay máy bay? (by train or by plane?) |
+| xe chạy | the coach leaves | Xe chạy lúc sáu giờ sáng. (The coach leaves at six in the morning.) |
+| còn | still, left | Còn vé không? (Are there still tickets?) |
+| hết | run out | hết chỗ ngồi (the places have run out) |
+| chỗ / cạnh / cửa sổ | place / by / window | chỗ ngồi cạnh cửa sổ (a place by the window) |
+
+Còn and hết are opposites: còn vé (tickets left), hết vé (the tickets have run out).
+
+3. Packing: directions (lesson 47).
+
+| Form | Meaning | Example |
+|---|---|---|
+| cho … vào | put … in | Cho áo vào vali. (Put the clothes in the suitcase.) |
+| lấy … ra | take … out | Lấy áo ra. (Take the clothes out.) |
+| mang theo | take along | Mang theo ô. (Take the umbrella along.) |
+| cả hai | both | Cả hai. (Both.) |
+
+The main verb comes first; the direction, vào, ra or theo, comes after it.
+
+4. Past habit against now; không … nữa (lessons 37, 46).
+
+| Form | Meaning | Example |
+|---|---|---|
+| hồi đó / hồi bé | back then / when I was little | Hồi đó mình thường chơi… (Back then we used to play…) |
+| thường / hay + verb | used to | thường chơi đá cầu (used to play đá cầu) |
+| bây giờ | now | Bây giờ tóc ngắn hơn. (Now it's shorter.) |
+| không … nữa | not … any more | Không chơi đá cầu nữa. (Not playing đá cầu any more.) |
+| mình | we / I (between friends) | mình thường chơi (we used to play) |
+
+Thường and hay both mark a habit; bây giờ sets the contrast with the present.
+
+5. Sentence particles: ạ, à, nhỉ, nhé, thôi, đi (lessons 8, 13, 15, 16, 25, 41, 43, 45, 48).
+
+| Particle | Use | Example |
+|---|---|---|
+| ạ | respect to someone older, and in service | Đây ạ. (Here.) |
+| à | surprise, or a soft check | Hết rồi à? (They've already run out?) |
+| nhỉ | isn't it? (asks for agreement) | Trời đẹp nhỉ? (Nice weather, isn't it?) |
+| nhé | OK?, said softly | Đi chơi nhé? (Let's go out, OK?) |
+| thôi | fine, that's enough | Thôi, sáu giờ. (Fine, six o'clock.) |
+| đi | urging: "go on" | Cho áo vào vali đi! (Put the clothes in the suitcase!) |
+
+They do not change the verb: they come at the end of the sentence.
+
+6. Because: tại vì and vì … nên (lessons 22, 36, 45).
+
+| Form | Use | Example |
+|---|---|---|
+| vì | because | Vì mưa to… (Because it's raining hard…) |
+| vì … nên | cause, then result | Vì mưa to nên đường ngập. (Because it's raining hard, the road is flooded.) |
+| tại vì | because, a little more emphatic | Tại vì tôi mua cà phê và nón. (Because I've bought coffee and a conical hat.) |
+
+All three give the cause; nên marks the result when it is paired with vì.
+
+The week closes here. The coach at six, the umbrella, the cream… and two kilos of mangoes for two days.
+
 aside.es:
 Se acerca la segunda ola: a partir de mañana las instrucciones están en la lección. Hoy solo disfruta del repaso; mañana empiezas a hablar tú desde el español.
+
+aside.en:
+Today just enjoy the revision: you already understand whole scenes.
 
 == 50 A2
 numeral: Bài thứ năm mươi
 title: Cà phê trước tám giờ
 title.es: Café antes de las ocho
+title.en: Coffee before eight
 
 voices: f m f m f m f m f m f m f m f
 
 dialogue:
 - Chào anh. Anh đến phỏng vấn à?
   es: Buenos días. ¿Vienes a la entrevista?
+  en: Hello. Are you here for the interview?
 - Vâng. Cảm ơn chị đã mời tôi ạ. Hôm nay trời đẹp, thưa chị, tôi đi bộ đến đây.
   es: Sí. Gracias por invitarme. Hoy hace buen tiempo, señora, y he venido andando. (sí. gracias hermana ya invitar yo)
+  en: Yes. Thank you for inviting me. The weather is nice today, madam. I walked here.
 - Vì sao anh muốn làm ở đây?
   es: ¿Por qué quieres trabajar aquí?
+  en: Why do you want to work here?
 - Tôi thích làm việc với mọi người. Công việc này rất hợp với tôi, và tôi luôn cố gắng.
   es: Me gusta trabajar con la gente. Este trabajo encaja muy bien conmigo, y siempre me esfuerzo.
+  en: I like working with everyone. This job suits me very well, and I always try hard.
 - Anh đã làm việc này bao giờ chưa?
   es: ¿Has hecho este trabajo alguna vez? (tú ya hacer trabajo este alguna-vez ¿aún-no?)
+  en: Have you ever done this work before?
 - Chưa. Nhưng tôi đã học tiếng Việt hai năm, và tôi biết nhiều. Tôi sống gần đây, đi bộ là đến nơi.
   es: No. Pero he estudiado vietnamita dos años, y sé bastante. Vivo aquí cerca, se llega andando. (đi bộ là đến nơi: andando y llego)
+  en: Not yet. But I've studied Vietnamese for two years, and I know a lot. I live close by, and walking gets me there.
 - Khi nào anh có thể bắt đầu?
   es: ¿Cuándo puedes empezar? (cuándo tú tener poder empezar)
+  en: When can you start?
 - Mai được không, chị?
   es: ¿Mañana vale?
+  en: Is tomorrow all right, madam?
 - Được.
   es: De acuerdo.
+  en: Fine.
 - Công ty mở cửa lúc mấy giờ?
   es: ¿A qué hora abre la empresa? (empresa abrir puerta a-la-hora cuántas hora)
+  en: What time does the office open?
 - Lúc tám giờ.
   es: A las ocho.
+  en: At eight.
 - Thế thì mai tôi đến lúc bảy giờ rưỡi, sớm vài phút cũng được.
   es: Entonces mañana llego a las siete y media; unos minutos antes también me vale. (entonces mañana yo venir a-la-hora siete hora y-media, pronto unos minuto también valer)
+  en: Then I'll come tomorrow at half past seven; a few minutes earlier is fine too.
 - Sớm thế à?
   es: ¿Tan temprano?
+  en: That early?
 - Vâng. Để uống cà phê trước khi bắt đầu.
   es: Sí. Para tomarme un café antes de empezar.
+  en: Yes. To have a coffee before I start.
 - Cà phê ở đây rất ngon!
   es: ¡El café de aquí está muy rico!
+  en: The coffee here is very good!
 
 notes.es:
 1. Phỏng vấn: entrevista (de trabajo). Anh đến phỏng vấn à? = ¿vienes a la entrevista? À (lección 16) pide confirmación. Làm việc: trabajar / hacer el trabajo (làm, lección 5; việc, lección 19). Mọi người: todo el mundo / la gente (mọi = todo; người = persona).
@@ -1951,29 +3046,51 @@ notes.es:
 6. Mở cửa: abrir (las puertas / el local). Công ty mở cửa lúc tám giờ = la empresa abre a las ocho. Công ty (lección 36).
 7. Sớm: temprano / pronto. Sớm thế à? = ¿tan temprano? Để + verbo (lección 31); trước khi (lección 31). El giro: puede empezar mañana… y viene a las siete y media, no por el trabajo, sino por el café de la oficina. Cà phê ở đây rất ngon: el entrevistador usa rất (lección 26), el «muy» neutro.
 
+notes.en:
+1. Phỏng vấn is "interview", for a job. Làm việc is "work": làm is "do" (lesson 5) and việc is a "thing to do" (lesson 13). Mọi người is "everyone", literally "every person" (mọi is "every", người is "person").
+2. Công việc is "job". Hợp với is "to suit": công việc này rất hợp với tôi is "this job suits me very well".
+3. Vì sao is "why": Vì sao anh muốn làm ở đây? is "Why do you want to work here?"
+4. Đã … bao giờ … chưa? is "have you ever … ?" (bao giờ, lesson 30): Anh đã làm việc này bao giờ chưa? is "Have you ever done this work before?" Năm is "year" here and "five" in lesson 10: hai năm is "two years".
+5. Khi nào is "when". Có thể with a verb means "can" for ability or possibility; được không asks for permission (lessons 27, 31): Khi nào anh có thể bắt đầu? is "When can you start?"
+6. Mở cửa is "open", said of a shop or business. Công ty (lesson 36) is "office": công ty mở cửa lúc tám giờ is "the office opens at eight".
+7. Sớm is "early": Sớm thế à? is "That early?" Để is "in order to", and trước khi is "before" (lesson 32). The twist: he'll come early, at half past seven, not for the work but to have a coffee before he starts. Rất is "very" (lesson 8): rất ngon is "very good".
+
 ex1:
 - Chị muốn làm việc ở công ty này không?
   es: ¿Quieres trabajar en esta empresa?
+  en: Do you want to work at this office?
 - Tôi đã học tiếng Tây Ban Nha ba năm.
   es: He estudiado español tres años.
+  en: I've studied Spanish for three years.
 - Khi nào chị có thể đến?
   es: ¿Cuándo puedes venir?
+  en: When can you come?
 - Công ty mở cửa lúc bảy giờ sáng.
   es: La empresa abre a las siete de la mañana.
+  en: The office opens at seven in the morning.
 - Mai tôi đến sớm, để uống cà phê.
   es: Mañana llego temprano, para tomarme un café.
+  en: Tomorrow I'll come early to have a coffee.
 
 ex2:
 - Mai tôi đến [phỏng vấn] lúc tám giờ.
   es: Mañana vengo a la entrevista a las ocho.
+  en: Tomorrow I'll come to the interview at eight.
 - [Vì sao] chị thích [làm việc] với mọi người?
   es: ¿Por qué te gusta trabajar con la gente?
+  en: Why do you like working with everyone?
 - Chị đã đến Huế [bao giờ] chưa? [Mọi người] đều thích Huế.
   es: ¿Has estado en Huế alguna vez? A todo el mundo le gusta Huế.
+  en: Have you ever been to Hue? Everyone likes Hue.
 - Tôi [có thể] làm việc [khi nào] cũng được.
   es: Puedo trabajar cuando sea.
+  en: I can work whenever, it's fine.
 - Công ty [mở cửa] lúc tám giờ. Mai tôi đến [sớm], để uống cà phê.
   es: La empresa abre a las ocho. Mañana llego temprano, para tomarme un café.
+  en: The office opens at eight. Tomorrow I'll come early, to have a coffee.
 
 aside.es:
 Empieza la segunda ola: a partir de hoy, después de cada lección, vuelve a la lección 1 (luego 2, 3…). Tapa el vietnamita, di la frase en voz alta solo desde el español y comprueba. Una al día basta; el oído ya lleva ventaja.
+
+aside.en:
+The second wave starts today: from now on, after each lesson, go back to lesson 1, then 2, 3… Cover the Vietnamese, say the sentence aloud from the English alone, then check. One a day is enough; your ear is already ahead.

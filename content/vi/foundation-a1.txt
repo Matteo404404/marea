@@ -1,6 +1,6 @@
 course: vi
 stage: foundation
-bases: es
+bases: es en
 name: Vietnamese – Foundation (A1 → B2)
 name.it: Vietnamita – Fondamenti (A1 → B2)
 name.en: Vietnamese – Foundation (A1 → B2)
@@ -9,40 +9,71 @@ name.es: Vietnamita – Fundamentos (A1 → B2)
 == 1 A1
 numeral: Bài thứ nhất
 numeral.pron.es: bai→ thư↑ ñơt↑
+numeral.pron.en: baï→ tʰư↑ ñơt↑
 title: Mời cô vào!
 title.es: ¡Pase, señorita!
+title.en: Please come in, miss!
 voices: m f m m f m f m f m
 
 dialogue:
 - Chào buổi sáng!
   es: ¡Buenos días! (saludar mañana)
+  pron.es: chau→ buơi✓ sang↑!
+  en: Good morning (greet morning)!
+  pron.en: chow→ booơï✓ sang↑!
 - Chào ông!
   es: ¡Buenos días, señor! (saludar señor)
   pron.es: chau→ ong→!
+  en: Good morning, sir (greet sir)!
+  pron.en: chow→ ohng→!
 - Chào cô!
   es: ¡Buenos días, señorita! (saludar señorita)
   pron.es: chau→ co→!
+  en: Good morning, miss (greet miss)!
+  pron.en: chow→ koh→!
 - Cô tìm ai?
   es: ¿A quién busca usted? (señorita buscar quién)
   pron.es: co→ tim→ ai→?
+  en: Who are you looking for (miss look-for who)?
+  pron.en: koh→ teem→ aï→?
 - Tôi tìm ông Nam.
   es: Busco al señor Nam. (yo buscar señor Nam)
   pron.es: toi→ tim→ ong→ nam→.
+  en: I'm looking for Mr Nam (I look-for sir Nam).
+  pron.en: tohï→ teem→ ohng→ nam→.
 - Cô chờ tôi một chút!
   es: ¡Espere un momento, por favor! (señorita esperar yo un poco)
+  pron.es: co→ chơ→ toi→ mot↓ chut↑!
+  en: Wait for me a moment (miss wait me a little)!
+  pron.en: koh→ chơ→ tohï→ moht↓ choot↑!
 - Vâng, tôi chờ ông.
   es: Sí, lo espero. (sí, yo esperar señor)
+  pron.es: vơng→, toi→ chơ→ ong→.
+  en: Yes, I'll wait for you (yes, I wait sir).
+  pron.en: vơng→, tohï→ chơ→ ohng→.
 - Cảm ơn cô nhiều!
   es: ¡Muchas gracias, señorita! (agradecer señorita mucho)
+  pron.es: cam✓ ơn→ co→ ñiơu→!
+  en: Thank you very much, miss (thank miss much)!
+  pron.en: kam✓ ơn→ koh→ ñeeơw→!
 - Không sao cả.
   es: No pasa nada. (no pasa nada)
+  pron.es: jong→ sau→ ca✓.
+  en: No problem (no matter at all).
+  pron.en: χohng→ sow→ ka✓.
 - Mời cô vào!
   es: ¡Pase, señorita! (invitar señorita entrar)
   pron.es: mơi→ co→ vau→!
+  en: Please come in, miss (invite miss enter)!
+  pron.en: mơï→ koh→ vow→!
 
 sounds.es:
 1. Cada sílaba vietnamita lleva un tono. Aquí solo hay dos, y los dos se marcan con la flecha →: el tono ngang (cô, ông, tôi, ai, Nam) suena medio-alto y llano, en la fila de arriba; el tono huyền (chào, tìm, mời, vào) es bajo y desciende despacio, en la fila de abajo. La flecha es la misma; la fila te dice cuál es.
 2. ch se dice como en «chico»: chào → chau→. La ô de cô y tôi es una o cerrada, como la o española: co→, toi→. No abras la boca como en «perro».
+
+sounds.en:
+1. Every Vietnamese syllable carries a tone. Here there are only two, and both are marked with the arrow →: the ngang tone (cô, ông, tôi, ai, Nam), with no mark, is mid-high and level, on the upper row; the huyền tone (chào, tìm, mời, vào), with the grave mark, is low and falls slowly, on the lower row. The arrow is the same; the row tells you which tone it is. Give every syllable the same weight: English makes one syllable of a word louder, Vietnamese changes only the pitch.
+2. ch is close to the ch of church, but lighter and with no puff of air: chào → chow→. The ô of cô and tôi is oh, the o of go held still, with no slide towards oo: koh→, tohï→. English says go as "go-oo"; keep your lips still.
 
 notes.es:
 1. Chào: saludar. Es el saludo de todos los días, a cualquier hora. Va seguido del título de parentesco de la persona a la que hablas: chào ông, chào cô. Con la mañana, chào buổi sáng es «buenos días» (buổi sáng es «la mañana»). No hay un «tú» y un «usted» como en español: eliges la palabra según la edad y el sexo.
@@ -53,65 +84,110 @@ notes.es:
 6. Vâng: sí, la respuesta cortés que das a una persona mayor. Cảm ơn: gracias; con ông lo verás en la lección 2. Cảm ơn cô nhiều: nhiều es «mucho» y va detrás. Không sao cả es «no pasa nada», lo que se contesta a un agradecimiento.
 7. Mời cô vào: invitar a entrar. Mời es «invitar / por favor (haga…)» y vào es «entrar». Es la fórmula de cortesía para hacer pasar a alguien.
 
+notes.en:
+1. Chào: to greet. It is the everyday greeting, at any hour, and it also says goodbye. It is followed by the kinship title of the person you speak to: chào ông, chào cô. With the morning, chào buổi sáng is "good morning" (buổi sáng is "the morning").
+2. Ông: grandfather, and also "you" or "sir" when you speak to an older man. Cô: aunt (the father's younger sister), and also "you" or "miss" with a young or middle-aged woman. Here the older man says cô to the visitor, and she says ông to him. English has one "you" for everybody; Vietnamese chooses a family word by the other person's age and sex. Before a name the same word is a title: ông Nam is "Mr Nam".
+3. Tôi: I, and also me: Tôi chờ ông (I'll wait for you), Cô chờ tôi (wait for me). It never changes, and neither does the verb: tôi tìm, cô tìm. The sentence Tôi tìm ông Nam is literally "I look-for sir Nam".
+4. Ai: who. In Vietnamese the question word stands where the answer will stand: Cô tìm ai? (miss look-for who), answered by Tôi tìm ông Nam. English moves "who" to the front; Vietnamese keeps the order of the statement.
+5. Chờ: to wait for. The person comes straight after it, with no word for "for": chờ tôi, wait for me. Cô chờ tôi một chút is "wait for me a moment": một chút is literally "a little", and here means "a moment". The verb has no endings and no tenses: Vâng, tôi chờ ông is "Yes, I'll wait for you", and the situation gives the time.
+6. Vâng: yes, the polite yes you give to someone older. Cảm ơn: thank you. In Cảm ơn cô nhiều, nhiều is "much" and comes after: "thank you very much". Không sao cả is the answer to thanks, like "no problem".
+7. Mời cô vào: please come in. Mời is "to invite", and before a verb it makes a polite offer, "please (do)"; vào is "to go in, come in". It is the polite formula for showing someone in, and the guest's title stands between the two verbs: mời cô vào.
+
 ex1:
 - Chào ông!
   es: ¡Buenos días, señor!
+  en: Good morning, sir!
 - Chào cô!
   es: ¡Buenos días, señorita!
+  en: Good morning, miss!
 - Cô tìm ai?
   es: ¿A quién busca usted?
+  en: Who are you looking for?
 - Tôi tìm ông Nam.
   es: Busco al señor Nam.
+  en: I'm looking for Mr Nam.
 - Mời cô vào!
   es: ¡Pase, señorita!
+  en: Please come in, miss!
 
 ex2:
 - [Chào] ông!
   es: ¡Buenos días, señor!
+  en: Good morning, sir!
 - Ông Nam [tìm] [ai]?
   es: ¿A quién busca el señor Nam?
+  en: Who is Mr Nam looking for?
 - [Tôi] tìm ông Nam.
   es: Busco al señor Nam.
+  en: I'm looking for Mr Nam.
 - Chào cô! Tôi tìm [ông].
   es: ¡Buenos días, señorita! Busco al señor.
+  en: Good morning, miss! I'm looking for the gentleman.
 
 culture.es:
 En Vietnam no se saluda con un «tú» o un «usted» fijo: se elige un título de parentesco según la edad y el sexo de la otra persona. Ông es para un hombre mayor, cô para una mujer más joven o de edad media, bà para una mujer mayor (la verás pronto). Antes del nombre propio suele ir ese título: ông Nam es «el señor Nam», no solo «Nam». En la puerta de una nhà ống (casa estrecha del casco antiguo de Hanói) es normal oír exactamente este intercambio: chào ông, chào cô y luego mời vào.
 
+culture.en:
+In Vietnam you do not greet someone with one fixed "you": you choose a kinship title by the other person's age and sex. Ông is for an older man, cô for a younger or middle-aged woman, bà for an older woman. The title usually goes before the name: ông Nam is "Mr Nam", not just "Nam", even where English speakers would soon move to first names. At the door of a nhà ống, the narrow "tube house" of Hanoi's Old Quarter, you can hear exactly this exchange: chào ông, chào cô, then mời vào.
+
 == 2 A1
 numeral: Bài thứ hai
 numeral.pron.es: bai→ thư↑ hai→
+numeral.pron.en: baï→ tʰư↑ haï→
 title: Đây là nước cam
 title.es: Esto es zumo de naranja
+title.en: This is orange juice
 voices: m m f m f m f m
 
 dialogue:
 - Mời cô uống nước!
   es: ¡Beba algo, señorita! (invitar señorita beber agua)
+  pron.es: mơi→ co→ uơng↑ nươc↑!
+  en: Have a drink, miss (invite miss drink water)!
+  pron.en: mơï→ koh→ ooơng↑ nươk↑!
 - Cô uống gì?
   es: ¿Qué bebe usted? (señorita beber qué)
   pron.es: co→ uơng↑ zi→?
+  en: What will you drink (miss drink what)?
+  pron.en: koh→ ooơng↑ zee→?
 - Tôi uống nước cam. Ông uống gì?
   es: Bebo zumo de naranja. ¿Qué bebe usted? (yo beber agua naranja. señor beber qué)
   pron.es: toi→ uơng↑ nươc↑ cam→. ong→ uơng↑ zi→?
+  en: I'll drink orange juice (I drink water orange). What will you drink, sir (sir drink what)?
+  pron.en: tohï→ ooơng↑ nươk↑ kam→. ohng→ ooơng↑ zee→?
 - Tôi uống trà.
   es: Yo bebo té. (yo beber té)
   pron.es: toi→ uơng↑ cha→.
+  en: I'll drink tea (I drink tea).
+  pron.en: tohï→ ooơng↑ cha→.
 - Buổi sáng tôi luôn uống nước cam.
   es: Por la mañana siempre bebo zumo de naranja. (buổi sáng yo siempre beber agua naranja)
+  pron.es: buơi✓ sang↑ toi→ luơn→ uơng↑ nươc↑ cam→.
+  en: In the morning I always drink orange juice (morning I always drink water orange).
+  pron.en: booơï✓ sang↑ tohï→ looơn→ ooơng↑ nươk↑ kam→.
 - Đây là nước cam.
   es: Esto es zumo de naranja. (aquí es agua naranja)
   pron.es: dơi→ la→ nươc↑ cam→.
+  en: This is orange juice (this is water orange).
+  pron.en: dơï→ la→ nươk↑ kam→.
 - Cảm ơn ông.
   es: Gracias, señor. (agradecer señor)
   pron.es: cam✓ ơn→ ong→.
+  en: Thank you, sir (thank sir).
+  pron.en: kam✓ ơn→ ohng→.
 - Không có gì.
   es: De nada. (no hay qué)
   pron.es: jong→ cò↑ zi→.
+  en: You're welcome (not have what).
+  pron.en: χohng→ kO↑ zee→.
 
 sounds.es:
 1. Aparece el tono sắc, flecha ↑, fila de arriba: alto y ascendente. Lo oyes en uống↑, nước↑ y có↑. En cảm el tono es hỏi (baja y vuelve a subir un poco): cam✓, fila de abajo. Recuerda: → y ✓ van en las dos filas; la fila te dice si el tono es alto o bajo.
 2. ươ de nước es ư que se desliza hacia ơ: nươc↑. tr suena como ch: trà → cha→. gì se figura zi→ (una s con zumbido, nunca la z de «zapato»). cảm y ơn son dos sílabas: no digas «ca-mơn».
+
+sounds.en:
+1. A new tone appears: sắc, arrow ↑, upper row: high and rising. You hear it in uống↑ ooơng↑, nước↑ nươk↑ and có↑ kO↑. In English a rising voice sounds like a question; here it is simply the tone of the syllable, and uống rises every time. In cảm the tone is hỏi (it dips and comes back up a little): kam✓, on the lower row. Remember: → and ✓ appear on both rows; the row tells you whether the tone is high or low.
+2. The ươ of nước is ư gliding into ơ: nươk↑, and the final k is closed without a puff of air. tr sounds ch: trà → cha→. gì is figured zee→: in the north gi is the z of zoo. cảm and ơn are two syllables: do not say "ca-mơn", and keep your lips closed on the m: kam✓ ơn→.
 
 notes.es:
 1. Uống: beber. Va seguido de lo que bebes, sin preposición: uống trà, uống nước cam. Como chào (lección 1), el verbo no se conjuga.
@@ -121,54 +197,93 @@ notes.es:
 5. Đây là: esto es / aquí está. Là presenta o identifica una cosa: Đây là nước cam. Es la primera vez que ves là; con personas lo veremos en la lección 4.
 6. Cảm ơn: gracias. Cảm ơn ông es «gracias, señor», con el mismo ông de la lección 1. Không có gì es la respuesta cortés: «de nada» (literalmente «no hay qué»).
 
+notes.en:
+1. Uống: to drink. What you drink follows directly: uống trà, uống nước cam. Like chào (lesson 1), the verb never changes: tôi uống, ông uống.
+2. Gì: what. It stands where the answer stands, like ai (who) in lesson 1: Cô uống gì? (miss drink what), answered by Tôi uống trà. Ai is for people; gì is for things.
+3. Nước cam: orange juice. Nước is "water" and also the liquid of something; cam is "orange", so nước cam is "orange water". Trà is tea. Mời cô uống nước, literally "invite miss drink water", simply offers a drink: the host offers one first thing.
+4. Luôn: always. It goes before the verb, as "always" does in English, and never changes: luôn uống. Buổi sáng is "the morning", the one of chào buổi sáng in lesson 1; at the start of the sentence it means "in the morning", with no word for "in".
+5. Đây là: this is, here is. Là links two things: Đây là nước cam, "this is orange juice". It has one form for "is", "am" and "are".
+6. Cảm ơn: thank you. Cảm ơn ông is "thank you, sir", with the ông of lesson 1. Không có gì is the polite reply, "you're welcome", literally "not have what": không is "not", có "have", gì "what".
+
 ex1:
 - Cô uống gì?
   es: ¿Qué bebe usted?
+  en: What will you drink?
 - Tôi uống nước cam.
   es: Bebo zumo de naranja.
+  en: I'll drink orange juice.
 - Tôi uống trà.
   es: Yo bebo té.
+  en: I'll drink tea.
 - Đây là nước cam.
   es: Esto es zumo de naranja.
+  en: This is orange juice.
 - Cảm ơn ông.
   es: Gracias, señor.
+  en: Thank you, sir.
 
 ex2:
 - Ông Nam [uống] trà.
   es: El señor Nam bebe té.
+  en: Mr Nam drinks tea.
 - Cô uống [nước] [cam].
   es: La señorita bebe zumo de naranja.
+  en: The young lady drinks orange juice.
 - Ông uống trà. [Đây] [là] nước cam.
   es: Usted bebe té. Esto es zumo de naranja.
+  en: You drink tea, sir. This is orange juice.
 - [Cảm] [ơn] cô. Tôi uống trà.
   es: Gracias, señorita. Yo bebo té.
+  en: Thank you, miss. I'll drink tea.
 
 == 3 A1
 numeral: Bài thứ ba
 numeral.pron.es: bai→ thư↑ ba→
+numeral.pron.en: baï→ tʰư↑ ba→
 title: Chỉ muốn ngồi
 title.es: Solo quiero sentarme
+title.en: I only want to sit down
 voices: f m f m f m
 
 dialogue:
 - Chào ông!
   es: ¡Buenos días, señor! (saludar señor)
+  pron.es: chau→ ong→!
+  en: Good morning, sir (greet sir)!
+  pron.en: chow→ ohng→!
 - Chào cô! Cô có mệt không?
   es: ¡Buenos días, señorita! ¿Está usted cansada? (saludar señorita; señorita ¿hay cansada no?)
+  pron.es: chau→ co→! co→ cò↑ met↓ jong→?
+  en: Good morning, miss! Are you tired (miss have tired no)?
+  pron.en: chow→ koh→! koh→ kO↑ mayt↓ χohng→?
 - Tôi hơi mệt, cảm ơn ông.
   es: Estoy un poco cansada, gracias, señor. (yo un poco cansada, agradecer señor)
+  pron.es: toi→ hơi→ met↓, cam✓ ơn→ ong→.
+  en: I'm a little tired, thank you, sir (I a little tired, thank sir).
+  pron.en: tohï→ hơï→ mayt↓, kam✓ ơn→ ohng→.
 - Không sao. Có trà, có nước cam. Cô có muốn uống nước không?
   es: No pasa nada. Hay té y zumo de naranja. ¿Quiere usted beber algo? (no pasa nada. hay té, hay agua naranja. señorita ¿hay querer beber agua no?)
+  pron.es: jong→ sau→. cò↑ cha→, cò↑ nươc↑ cam→. co→ cò↑ muơn↑ uơng↑ nươc↑ jong→?
+  en: No problem. There's tea and orange juice. Would you like a drink (miss have want drink water no)?
+  pron.en: χohng→ sow→. kO↑ cha→, kO↑ nươk↑ kam→. koh→ kO↑ mooơn↑ ooơng↑ nươk↑ χohng→?
 - Không, cảm ơn ông. Tôi muốn ngồi.
   es: No, gracias, señor. Quiero sentarme. (no, agradecer señor. yo querer sentarse)
   pron.es: jong→, cam✓ ơn→ ong→. toi→ muơn↑ ngoi→.
+  en: No, thank you, sir. I'd like to sit down (I want sit).
+  pron.en: χohng→, kam✓ ơn→ ohng→. tohï→ mooơn↑ ngohï→.
 - Mời cô ngồi!
   es: ¡Siéntese, señorita! (invitar señorita sentarse)
   pron.es: mơi→ co→ ngoi→!
+  en: Please sit down, miss (invite miss sit)!
+  pron.en: mơï→ koh→ ngohï→!
 
 sounds.es:
 1. El tono nặng, flecha ↓, fila de abajo: bajo, muy corto, cortado en la garganta. Lo oyes en met↓. Contrástalo con sắc ↑ (có↑, muơn↑) con ngang → en la fila de arriba (hơi→) y con huyền → en la de abajo (ngoi→).
 2. có tiene la o abierta: cò↑ (boca más abierta que la ô de cô). ơ suena en hơi y mời: hơi→, mơi→. ng al principio de ngồi: la n de «tengo», sin g después: ngoi→.
+
+sounds.en:
+1. The nặng tone has the arrow ↓ on the lower row: low, very short, cut off in the throat. You hear it in mayt↓ (mệt, tired). Set it against sắc ↑ on the upper row (kO↑ in có, mooơn↑ in muốn), ngang → also on the upper row (hơï→ in hơi), and huyền → on the lower row (ngohï→ in ngồi).
+2. có has the open O, kO↑, with the mouth more open than in the oh of cô (koh→). ơ is in hơi and mời: hơï→, mơï→, the lips spread and loose, with no r. ng at the start of ngồi is said as at the start of a word: the tongue as for the g of go, then the n, with no g after it: ngohï→.
 
 notes.es:
 1. Cô có mệt không?: pregunta de sí o no. La estructura es có … không? (¿hay … no?). No se cambia el orden de las palabras: el adjetivo mệt queda en su sitio. Lo veremos otra vez en las próximas lecciones.
@@ -178,59 +293,101 @@ notes.es:
 5. Muốn: querer. Va seguido de un verbo, sin «que» ni conjugación: muốn uống, muốn ngồi. Como uống (lección 2) y tìm (lección 1), el verbo no cambia. En el título, chỉ muốn ngồi = solo quiero sentarme (chỉ = solo; vuelve en la lección 23).
 6. Không: no, y también el «no» final de có … không?. Aquí Không, cảm ơn ông es «No, gracias» (reciclas cảm ơn de la lección 2). Ngồi es sentarse; mời cô ngồi retoma el mời … vào de la lección 1, ahora con ngồi.
 
+notes.en:
+1. Cô có mệt không? is a yes-or-no question. Có … không? (have … no?) wraps the statement Cô mệt (you tired), and the words keep their order: English turns it round to "Are you tired?". The answer often repeats the adjective, Mệt., rather than "yes".
+2. Mệt: tired. Tôi mệt is "I'm tired": Vietnamese needs no word for "am", and the adjective never changes for whoever is tired (tôi mệt, cô mệt).
+3. Hơi: a little. It goes before the adjective, as "a little" does in English: hơi mệt is "a little tired".
+4. Không sao is "no problem", a short form of Không sao cả (lesson 1). It brushes off thanks or an apology.
+5. Muốn: want, or "would like" when polite. It goes before a verb with no "to": muốn uống, muốn ngồi. English adds the "to" ("I'd like to sit down", literally "I want sit"). As with uống (lesson 2) and tìm (lesson 1), the verb never changes.
+6. Không: "no", and also the "not" that closes a yes-or-no question. Không, cảm ơn ông is "No, thank you, sir". Ngồi is "to sit", and Mời cô ngồi uses the mời of Mời cô vào (lesson 1), now with ngồi: "Please sit down, miss".
+
 ex1:
 - Cô có mệt không?
   es: ¿Está usted cansada?
+  en: Are you tired?
 - Tôi hơi mệt.
   es: Estoy un poco cansada.
+  en: I'm a little tired.
 - Tôi muốn ngồi.
   es: Quiero sentarme.
+  en: I'd like to sit down.
 - Không, cảm ơn ông.
   es: No, gracias, señor.
+  en: No, thank you, sir.
 - Mời cô ngồi!
   es: ¡Siéntese, señorita!
+  en: Please sit down, miss!
 
 ex2:
 - Ông Nam [có] muốn uống trà [không]?
   es: ¿Quiere el señor Nam beber té?
+  en: Does Mr Nam want to drink tea?
 - Cô [hơi] mệt. Mời cô ngồi.
   es: Está un poco cansada. Siéntese, señorita.
+  en: You're a little tired. Please sit down, miss.
 - Tôi [muốn] [uống] trà.
   es: Quiero beber té.
+  en: I'd like to drink tea.
 - [Không], cảm ơn cô. Tôi mệt.
   es: No, gracias, señorita. Estoy cansado.
+  en: No, thank you, miss. I'm tired.
 - Mời ông [ngồi] uống trà.
   es: Siéntese a beber té, señor.
+  en: Please sit down and have some tea, sir.
 
 == 4 A1
 numeral: Bài thứ tư
 numeral.pron.es: bai→ thư↑ tư→
+numeral.pron.en: baï→ tʰư↑ tư→
 title: Còn cô?
 title.es: ¿Y usted?
+title.en: And you?
 voices: f m f m f m f
 
 dialogue:
 - Chào ông!
   es: ¡Buenos días, señor! (saludar señor)
+  pron.es: chau→ ong→!
+  en: Good morning, sir (greet sir)!
+  pron.en: chow→ ohng→!
 - Chào cô! Cô ấy là ai?
   es: ¡Buenos días, señorita! ¿Quién es ella? (saludar señorita; señorita aquella es quién)
+  pron.es: chau→ co→! co→ ơi↑ la→ ai→?
+  en: Good morning, miss! Who is she (miss that is who)?
+  pron.en: chow→ koh→! koh→ ơï↑ la→ aï→?
 - Cô ấy là Hoa. Cô ấy là bạn tôi.
   es: Ella es Hoa. Es mi amiga. (señorita aquella es Hoa. señorita aquella es amiga yo)
+  pron.es: co→ ơi↑ la→ hua→. co→ ơi↑ la→ ban↓ toi→.
+  en: She's Hoa. She's my friend (miss that is friend I).
+  pron.en: koh→ ơï↑ la→ hwa→. koh→ ơï↑ la→ ban↓ tohï→.
 - Hoa là người nước nào?
   es: ¿De qué país es Hoa? (Hoa es persona país cuál)
   pron.es: hua→ la→ ngươi→ nươc↑ nau→?
+  en: Which country is Hoa from (Hoa is person country which)?
+  pron.en: hwa→ la→ ngươï→ nươk↑ now→?
 - Hoa là người Việt Nam.
   es: Hoa es vietnamita. (Hoa es persona Vietnam)
   pron.es: hua→ la→ ngươi→ viơt↓ nam→.
+  en: Hoa is Vietnamese (Hoa is person Vietnam).
+  pron.en: hwa→ la→ ngươï→ veeơt↓ nam→.
 - Tôi cũng là người Việt Nam. Còn cô?
   es: Yo también soy vietnamita. ¿Y usted? (yo también es persona Vietnam. y señorita)
+  pron.es: toi→ cung✓ la→ ngươi→ viơt↓ nam→. còn→ co→?
+  en: I'm Vietnamese too. And you (I also is person Vietnam, and miss)?
+  pron.en: tohï→ koong✓ la→ ngươï→ veeơt↓ nam→. kOn→ koh→?
 - Tôi là người Tây Ban Nha.
   es: Soy española. (yo es persona España)
   pron.es: toi→ la→ ngươi→ tơi→ ban→ ña→.
+  en: I'm Spanish (I am person Spain).
+  pron.en: tohï→ la→ ngươï→ tơï→ ban→ ña→.
 
 sounds.es:
 1. ươ vuelve en người y nước: ngươi→, nươc↑. â de ấy es la misma ơ, más breve: ơi↑ (tono sắc, ↑).
 2. v de Việt se hace con los dientes de arriba sobre el labio de abajo, con vibración: nunca una b. nh de Nha es ñ: ña→. Việt lleva nặng: viơt↓ (iê se figura iơ).
+
+sounds.en:
+1. ươ comes back in người and nước: ngươï→ and nươk↑, ư gliding into ơ in one syllable. The â of ấy is the same ơ, but shorter: ơï↑, with the sắc tone on the upper row.
+2. The v of Việt is the v of very. The iê of Việt is eeơ, and Việt has nặng, low and short: veeơt↓, the t closed with no puff of air. nh of Nha is the ny of canyon: ña→.
 
 notes.es:
 1. Cô ấy: ella (una mujer a la que llamarías cô). Ông ấy es «él» para un hombre mayor. Ấy señala a alguien de quien se habla, no a quien tienes delante. Lo vimos con ông y cô en la lección 1; aquí pasan a tercera persona.
@@ -241,69 +398,118 @@ notes.es:
 6. Nào: cuál / qué (entre opciones). Nước nào = qué país. Lo veremos más en la lección de repaso.
 7. Cũng: también; va delante del verbo (Tôi cũng là…). Còn cô?: ¿y usted? Còn añade «y / en cuanto a». Hoa es un nombre de pila vietnamita usado solo, sin apellido: así se presenta a la gente en la vida diaria.
 
+notes.en:
+1. Cô ấy is "she", for a woman you would call cô. Ấy marks the person being talked about, not the one in front of you: lesson 1 had cô as "you", and here, spoken about, it is "she". With ấy, ông is "he" and bà is "she".
+2. Là with a person: Cô ấy là Hoa is "She's Hoa", and Tôi là người Tây Ban Nha is "I'm Spanish". Lesson 2 used là for a thing (Đây là nước cam, "this is orange juice"); here it names a person, as English "is" does.
+3. Bạn tôi is "my friend". The owner comes after the thing owned: bạn ("friend") then tôi ("I"), where English puts "my" first.
+4. Người + country: người Việt Nam (person Vietnam) is "Vietnamese", and người Tây Ban Nha is "Spanish". Here nước means "country", not the "water" of nước cam (lesson 2); the context tells them apart.
+5. Ai (lesson 1) asks about people, gì (lesson 2) about things. Cô ấy là ai? is "Who is she?", and for a person you ask with ai, not gì.
+6. Nào: "which", choosing from a set. Nước nào is "which country".
+7. Cũng means "too" and goes before the verb: Tôi cũng là người Việt Nam is "I'm Vietnamese too", where English puts "too" at the end. Còn adds "and" or "as for": Còn cô? is "And you?". Hoa is a given name used on its own, without the family name, as people are called in everyday life.
+
 ex1:
 - Cô ấy là ai?
   es: ¿Quién es ella?
+  en: Who is she?
 - Cô ấy là Hoa.
   es: Ella es Hoa.
+  en: She's Hoa.
 - Hoa là người Việt Nam.
   es: Hoa es vietnamita.
+  en: Hoa is Vietnamese.
 - Còn cô?
   es: ¿Y usted?
+  en: And you?
 - Tôi là người Tây Ban Nha.
   es: Soy española.
+  en: I'm Spanish.
 
 ex2:
 - Ông Nam là [người] nước nào?
   es: ¿De qué país es el señor Nam?
+  en: Which country is Mr Nam from?
 - Cô ấy [là] người Tây Ban Nha.
   es: Ella es española.
+  en: She is Spanish.
 - Tôi uống trà. [Còn] ông Nam?
   es: Yo bebo té. ¿Y el señor Nam?
+  en: I'll drink tea. And Mr Nam?
 - Ông [ấy] là người Việt Nam.
   es: Él es vietnamita.
+  en: He is Vietnamese.
 - Ông Nam là [ai]?
   es: ¿Quién es el señor Nam?
+  en: Who is Mr Nam?
 
 culture.es:
 Los nombres vietnamitas suelen ir en el orden apellido + nombre intermedio + nombre de pila, pero en el trato diario se usa solo el nombre de pila, a menudo con el título de parentesco: cô Hoa, ông Nam (lección 1). El apellido casi nunca entra en el saludo. Tây Ban Nha es España, dicho en tres sílabas a la vietnamita; Việt Nam es Vietnam.
 
+culture.en:
+Vietnamese names put the family name first, then a middle name and the given name, but in everyday talk only the given name is used, often with the kinship title: cô Hoa, ông Nam (lesson 1). The family name hardly ever comes into a greeting. Tây Ban Nha is Spain, said in three syllables the Vietnamese way; Việt Nam is Vietnam.
+
 == 5 A1
 numeral: Bài thứ năm
 numeral.pron.es: bai→ thư↑ năm→
+numeral.pron.en: baï→ tʰư↑ năm→
 title: Bà ấy là giáo viên
 title.es: Ella es profesora
+title.en: She's a teacher
 voices: m f m m f f m f m
 
 dialogue:
 - Chào bà!
   es: ¡Buenos días, señora! (saludar señora)
+  pron.es: chau→ ba→!
+  en: Good morning, madam (greet madam)!
+  pron.en: chow→ ba→!
 - Chào ông! Ông có khỏe không?
   es: ¡Buenos días, señor! ¿Cómo está usted? (saludar señor; señor tener sano no?)
+  pron.es: chau→ ong→! ong→ cò↑ juè✓ jong→?
+  en: Good morning, sir! How are you (sir have healthy no)?
+  pron.en: chow→ ohng→! ohng→ kO↑ χweh✓ χohng→?
 - Tôi khỏe, cảm ơn bà.
   es: Estoy bien, gracias, señora. (yo sano, agradecer señora)
+  pron.es: toi→ juè✓, cam✓ ơn→ ba→.
+  en: I'm well, thank you, madam (I healthy, thank madam).
+  pron.en: tohï→ χweh✓, kam✓ ơn→ ba→.
 - Bà Lan làm gì?
   es: ¿A qué se dedica la señora Lan? (señora Lan hacer qué)
   pron.es: ba→ lan→ lam→ zi→?
+  en: What does Mrs Lan do (Mrs Lan do what)?
+  pron.en: ba→ lan→ lam→ zee→?
 - Bà ấy là giáo viên.
   es: Ella es profesora. (señora aquella es profesora)
   pron.es: ba→ ơi↑ la→ zau↑ viơn→.
+  en: She's a teacher (she is teacher).
+  pron.en: ba→ ơï↑ la→ zow↑ veeơn→.
 - Còn ông? Ông là kỹ sư, phải không?
   es: ¿Y usted? Usted es ingeniero, ¿verdad? (aún señor? señor es ingeniero, ¿cierto no?)
   pron.es: còn→ ong→? ong→ la→ qui✓ sư→, fai✓ jong→?
+  en: And you? You're an engineer, aren't you (you is engineer, right no)?
+  pron.en: kOn→ ohng→? ohng→ la→ kee✓ sư→, faï✓ χohng→?
 - Vâng, tôi là kỹ sư.
   es: Sí, soy ingeniero. (sí, yo es ingeniero)
   pron.es: vơng→, toi→ la→ qui✓ sư→.
+  en: Yes, I'm an engineer (yes, I am engineer).
+  pron.en: vơng→, tohï→ la→ kee✓ sư→.
 - Ông làm ở đâu?
   es: ¿Dónde trabaja usted? (señor hacer en dónde)
   pron.es: ong→ lam→ ơ✓ dơu→?
+  en: Where do you work (you work at where)?
+  pron.en: ohng→ lam→ ơ✓ dơw→?
 - Ở Hà Nội.
   es: En Hanói. (en Hanói)
   pron.es: ơ✓ ha→ noi↓.
+  en: In Hanoi (at Hanoi).
+  pron.en: ơ✓ ha→ nohï↓.
 
 sounds.es:
 1. ngã y hỏi comparten la flecha ✓, pero no la fila: kỹ✓ (ngã) va arriba; ở✓ y phải✓ (hỏi) van abajo. La fila te dice cuál es.
 2. ư suena en sư: labios estirados, como para una i. gi de giáo es z: zau↑. h de Hà se oye siempre (aspiración suave), nunca muda como en español «hola».
+
+sounds.en:
+1. The ngã and hỏi tones share the arrow ✓ but not the row: kee✓ (kỹ, ngã) is on the upper row; ơ✓ (ở) and faï✓ (phải, hỏi) are on the lower row. The row tells you which tone it is.
+2. ư in sư is oo with the lips spread, as for ee, without moving the tongue: sư→. gi in giáo is the z of zoo, and ao is ow, as in now: zow↑. The h of Hà is always said, as in house: ha→.
 
 notes.es:
 1. Bà: señora, para una mujer mayor. Como ông y cô (lección 1), es título y «usted». Bà Lan es «la señora Lan»; bà ấy es «ella» (lección 4: cô ấy, ông ấy).
@@ -314,66 +520,112 @@ notes.es:
 6. Vâng: sí (cortés), el más habitual en el norte. Dạ también se usa, sobre todo con mayores o al responder a una llamada; en el sur dạ es el sí cortés normal. Aquí el ingeniero contesta con vâng.
 7. Ở + lugar: en / estar en. Ở Hà Nội. Ở también significará «vivir» en la lección 6. Đâu es «dónde», otra palabra interrogativa en el lugar de la respuesta, como ai y gì.
 
+notes.en:
+1. Bà is the word for an older woman, used as "madam" to a stranger and as "you" in talk, like ông and cô in lesson 1. Bà Lan is "Mrs Lan", and bà ấy is "she", as cô ấy was in lesson 4.
+2. Khỏe means "healthy" or "well". Ông có khỏe không? is a polite "How are you?", and the answer is Tôi khỏe, "I'm well".
+3. Làm gì? asks what someone does for a living: Bà Lan làm gì? is "What does Mrs Lan do?" Ông làm ở đâu? is "Where do you work?", literally "you work at where".
+4. Vietnamese needs no "a" before a job: Bà ấy là giáo viên, tôi là kỹ sư. English needs one ("She's a teacher", "I'm an engineer"), though not for a nationality, as in lesson 4 ("I'm Spanish").
+5. …, phải không? is a tag at the end, "right?" or "aren't you?". It stays the same whatever the verb, while English changes the tag to match: "You're an engineer, aren't you?"
+6. Vâng is the polite "yes", the usual one in the north. Dạ is also used, mostly to elders or to answer a call; in the south dạ is the everyday word. The engineer answers with vâng.
+7. Ở means "in" or "at" before a place: Ở Hà Nội is "in Hanoi". Đâu is "where", a question word in the place of the answer, like ai (lesson 1) and gì (lesson 2): in Ông làm ở đâu? it comes last.
+
 ex1:
 - Bà Lan làm gì?
   es: ¿A qué se dedica la señora Lan?
+  en: What does Mrs Lan do?
 - Bà ấy là giáo viên.
   es: Ella es profesora.
+  en: She's a teacher.
 - Ông là kỹ sư, phải không?
   es: Usted es ingeniero, ¿verdad?
+  en: You're an engineer, aren't you?
 - Vâng, tôi là kỹ sư.
   es: Sí, soy ingeniero.
+  en: Yes, I'm an engineer.
 - Ông làm ở đâu?
   es: ¿Dónde trabaja usted?
+  en: Where do you work?
 
 ex2:
 - Cô Hoa [là] kỹ sư.
   es: La señorita Hoa es ingeniera.
+  en: Miss Hoa is an engineer.
 - Bà Lan là giáo viên, [phải] [không]?
   es: La señora Lan es profesora, ¿verdad?
+  en: Mrs Lan is a teacher, isn't she?
 - [Vâng], bà ấy là người Hà Nội.
   es: Sí, ella es de Hanói.
+  en: Yes, she's from Hanoi.
 - Cô Hoa làm [ở] [đâu]?
   es: ¿Dónde trabaja la señorita Hoa?
+  en: Where does Miss Hoa work?
 - Tôi làm [ở] Hà Nội.
   es: Trabajo en Hanói.
+  en: I work in Hanoi.
 
 == 6 A1
 numeral: Bài thứ sáu
 numeral.pron.es: bai→ thư↑ său↑
+numeral.pron.en: baï→ tʰư↑ săw↑
 title: Xe máy ngủ trong nhà
 title.es: La moto duerme en casa
+title.en: The motorbike sleeps in the house
 voices: m f m f m f m f m
 
 dialogue:
 - Chào cô!
   es: ¡Buenos días, señorita! (saludar señorita)
+  pron.es: chau→ co→!
+  en: Good morning, miss (greet miss)!
+  pron.en: chow→ koh→!
 - Ông ở đâu?
   es: ¿Dónde vive usted? (señor vivir dónde)
   pron.es: ong→ ơ✓ dơu→?
+  en: Where do you live (you live where)?
+  pron.en: ohng→ ơ✓ dơw→?
 - Tôi ở gần đây.
   es: Vivo cerca de aquí. (yo vivir cerca aquí)
   pron.es: toi→ ơ✓ gơn→ dơi→.
+  en: I live near here.
+  pron.en: tohï→ ơ✓ gơn→ dơï→.
 - Gần đây có nhiều nhà không, ông?
   es: ¿Hay muchas casas cerca de aquí, señor? (cerca aquí haber muchas casas no, señor?)
+  pron.es: gơn→ dơi→ cò↑ ñiơu→ ña→ jong→, ong→?
+  en: Are there many houses near here, sir (near here have many houses no, sir)?
+  pron.en: gơn→ dơï→ kO↑ ñeeơw→ ña→ χohng→, ohng→?
 - Có, nhiều nhà ở gần đây.
   es: Sí, hay muchas casas por aquí. (sí, muchas casas cerca aquí)
+  pron.es: cò↑, ñiơu→ ña→ ơ✓ gơn→ dơi→.
+  en: Yes, there are many houses near here (have, many houses at near here).
+  pron.en: kO↑, ñeeơw→ ña→ ơ✓ gơn→ dơï→.
 - Gần hồ?
   es: ¿Cerca del lago? (cerca lago)
   pron.es: gơn→ ho→?
+  en: Near the lake (near lake)?
+  pron.en: gơn→ hoh→?
 - Gần hồ. Nhà tôi nhỏ.
   es: Cerca del lago. Mi casa es pequeña. (cerca lago. casa yo pequeña)
   pron.es: gơn→ ho→. ña→ toi→ ñò✓.
+  en: Near the lake. My house is small (house I small).
+  pron.en: gơn→ hoh→. ña→ tohï→ ñO✓.
 - Nhỏ mà đẹp?
   es: ¿Pequeña pero bonita? (pequeña pero bonita)
   pron.es: ñò✓ ma→ dèp↓?
+  en: Small but pretty?
+  pron.en: ñO✓ ma→ dehp↓?
 - Đẹp… và xe máy của hàng xóm cũng ngủ trong nhà tôi!
   es: Bonita… ¡y la moto del vecino también duerme en mi casa! (bonita… y moto de vecino también dormir en casa yo)
   pron.es: dèp↓… va→ sè→ măi↑ cuơ✓ hang→ sòm↑ cung✓ ngu✓ chòng→ ña→ toi→!
+  en: Pretty… and the neighbour's motorbike sleeps in my house too (motorbike of neighbour sleep in house I too)!
+  pron.en: dehp↓… va→ seh→ măï↑ kooơ✓ hang→ sOm↑ koong✓ ngoo✓ chOng→ ña→ tohï→!
 
 sounds.es:
 1. La e sin sombrero es abierta, è, con la boca más abierta que en «perro»: xe → sè→, đẹp → dèp↓. đẹp lleva además nặng: corto y bajo. La ê con sombrero es la e española, como en mệt (lección 3).
 2. hỏi otra vez, fila de abajo: ở✓, ñò✓, cuơ✓. x suena s: xe → sè→, xóm → sòm↑. máy se figura măi↑: en ay la a es muy breve.
+
+sounds.en:
+1. e is eh, the e of bed, never the ay of day: xe → seh→. đẹp → dehp↓ is the same e, low and short, with the p closed and not released.
+2. The hỏi tone is again on the lower row: ở✓, nhỏ (ñO✓) and của (kooơ✓). x is s: xe is seh→, xóm is sOm↑. In máy the a is the short ă, closing on ï: măï↑.
 
 notes.es:
 1. Ở: vivir / estar en. En la lección 5, ở Hà Nội era «en Hanói»; aquí Ông ở đâu? pregunta dónde vive alguien. Gần đây: cerca de aquí. Đây lo viste en Đây là (lección 2).
@@ -383,83 +635,129 @@ notes.es:
 5. Mà: pero / y sin embargo (contraste suave). Nhỏ mà đẹp = pequeña pero bonita. Es la primera vez que lo ves.
 6. Xe máy: moto. Hàng xóm: vecino. Cũng: también. Trong: en / dentro. Ngủ: dormir. El giro: la casa es pequeña y bonita… y la moto del vecino duerme dentro cada noche. En Hanói es lo más normal del mundo.
 
+notes.en:
+1. Ở means "to live" here, where it was "in" in lesson 5 (ở Hà Nội): Ông ở đâu? is "Where do you live?". Gần đây is "near here", and đây, "here", comes from lesson 2 (Đây là nước cam).
+2. Hồ is "lake". Gần hồ is "near the lake".
+3. Nhà tôi is "my house": the owner comes after the thing, as in bạn tôi (lesson 4). The form with của ("of") also exists: xe máy của hàng xóm is "the neighbour's motorbike", where của makes the owner clear.
+4. An adjective comes after its noun: nhà nhỏ is "a small house", where English puts it first. It can also stand alone, with no word for "is": Nhà tôi nhỏ is "My house is small", like Tôi mệt in lesson 3.
+5. Mà is "but", a soft contrast: Nhỏ mà đẹp is "small but pretty".
+6. Xe máy: motorbike. Hàng xóm: neighbour. Cũng: too. Trong: in, inside. Ngủ: sleep. The twist: the house is small and pretty, and the neighbour's motorbike sleeps inside it too. In Hanoi that is not unusual.
+
 ex1:
 - Ông ở đâu?
   es: ¿Dónde vive usted?
+  en: Where do you live?
 - Tôi ở gần đây.
   es: Vivo cerca de aquí.
+  en: I live near here.
 - Nhà tôi nhỏ.
   es: Mi casa es pequeña.
+  en: My house is small.
 - Nhỏ mà đẹp.
   es: Pequeña pero bonita.
+  en: Small but pretty.
 - Xe máy của hàng xóm.
   es: La moto del vecino.
+  en: The neighbour's motorbike.
 
 ex2:
 - Ông Nam ở [gần] hồ.
   es: El señor Nam vive cerca del lago.
+  en: Mr Nam lives near the lake.
 - Nhà [của] cô Hoa đẹp.
   es: La casa de la señorita Hoa es bonita.
+  en: Miss Hoa's house is pretty.
 - Xe máy nhỏ [mà] đẹp.
   es: La moto es pequeña pero bonita.
+  en: The motorbike is small but pretty.
 - Hàng xóm [cũng] ở gần hồ.
   es: El vecino también vive cerca del lago.
+  en: The neighbour lives near the lake too.
 - Tôi [ngủ] trong nhà nhỏ.
   es: Duermo en la casa pequeña.
+  en: I sleep in a small house.
 
 culture.es:
 La xe máy es el transporte diario de Hanói: al trabajo, al mercado, a casa. Por la noche muchas se guardan dentro de la casa o en la planta baja, porque en la calle no siempre hay sitio seguro. Una nhà ống estrecha puede tener la moto «durmiendo» junto a la puerta. No es broma de la lección: es la vida cotidiana.
 
+culture.en:
+The motorbike (xe máy) is Hanoi's everyday transport: to work, to the market, home. At night many are kept inside the house or on the ground floor, because outside there is not always room or a safe place. A narrow tube house (nhà ống) can keep its motorbike "sleeping" by the front door. The joke of the lesson is real life.
+
 aside.es:
 Mañana hay lección de repaso: nada nuevo, solo poner en orden lo de esta semana. Respira: ya tienes saludos, bebidas, oficios y «mi casa es pequeña».
+
+aside.en:
+Tomorrow is a revision lesson: nothing new, only putting this week in order. Breathe: you already have greetings, drinks, jobs and "my house is small".
 
 == 7 A1
 kind: revision
 numeral: Bài thứ bảy
 numeral.pron.es: bai→ thư↑ băi✓
+numeral.pron.en: baï→ tʰư↑ băï✓
 title: Ôn tập
 title.es: Repaso
+title.en: Revision
 
 dialogue:
 - Chào ông!
   es: ¡Buenos días, señor!
   pron.es: chau→ ong→!
+  en: Good morning, sir (greet sir)!
+  pron.en: chow→ ohng→!
   refs: 1
 - Chào cô! Mời cô vào!
   es: ¡Buenos días, señorita! ¡Pase! (saludar señorita! invitar señorita entrar!)
   pron.es: chau→ co→! mơi→ co→ vau→!
+  en: Good morning, miss! Please come in, miss (invite miss enter)!
+  pron.en: chow→ koh→! mơï→ koh→ vow→!
   refs: 1
 - Cô uống gì?
   es: ¿Qué bebe usted? (señorita beber qué)
   pron.es: co→ uơng↑ zi→?
+  en: What will you drink (miss drink what)?
+  pron.en: koh→ ooơng↑ zee→?
   refs: 2
 - Tôi uống nước cam. Ông là kỹ sư, phải không?
   es: Bebo zumo de naranja. Usted es ingeniero, ¿verdad? (yo beber agua naranja. señor es ingeniero, ¿cierto no?)
   pron.es: toi→ uơng↑ nươc↑ cam→. ong→ la→ qui✓ sư→, fai✓ jong→?
+  en: I'll drink orange juice. You're an engineer, aren't you (you is engineer, right no)?
+  pron.en: tohï→ ooơng↑ nươk↑ kam→. ohng→ la→ kee✓ sư→, faï✓ χohng→?
   refs: 2 5
 - Vâng, tôi là kỹ sư. Còn cô?
   es: Sí, soy ingeniero. ¿Y usted? (sí, yo es ingeniero. y señorita)
   pron.es: vơng→, toi→ la→ qui✓ sư→. còn→ co→?
+  en: Yes, I'm an engineer. And you (and miss)?
+  pron.en: vơng→, tohï→ la→ kee✓ sư→. kOn→ koh→?
   refs: 4 5
 - Tôi là người Tây Ban Nha. Cô ấy là ai?
   es: Soy española. ¿Quién es ella? (yo es persona España. señorita aquella es quién)
   pron.es: toi→ la→ ngươi→ tơi→ ban→ ña→. co→ ơi↑ la→ ai→?
+  en: I'm Spanish. Who is she (miss that is who)?
+  pron.en: tohï→ la→ ngươï→ tơï→ ban→ ña→. koh→ ơï↑ la→ aï→?
   refs: 4
 - Cô ấy là Hoa. Cô ở đâu?
   es: Ella es Hoa. ¿Dónde vive usted? (señorita aquella es Hoa. señorita vivir dónde)
   pron.es: co→ ơi↑ la→ hua→. co→ ơ✓ dơu→?
+  en: She's Hoa. Where do you live (you live where)?
+  pron.en: koh→ ơï↑ la→ hwa→. koh→ ơ✓ dơw→?
   refs: 4 6
 - Tôi ở gần đây, gần hồ. Nhà tôi nhỏ mà đẹp.
   es: Vivo cerca de aquí, cerca del lago. Mi casa es pequeña pero bonita.
   pron.es: toi→ ơ✓ gơn→ dơi→, gơn→ ho→. ña→ toi→ ñò✓ ma→ dèp↓.
+  en: I live near here, near the lake. My house is small but pretty.
+  pron.en: tohï→ ơ✓ gơn→ dơï→, gơn→ hoh→. ña→ tohï→ ñO✓ ma→ dehp↓.
   refs: 6
 - Gần hồ? Tôi cũng ở gần hồ!
   es: ¿Cerca del lago? ¡Yo también vivo cerca del lago!
   pron.es: gơn→ ho→? toi→ cung✓ ơ✓ gơn→ ho→!
+  en: Near the lake? I live near the lake too!
+  pron.en: gơn→ hoh→? tohï→ koong✓ ơ✓ gơn→ hoh→!
   refs: 6
 - Vâng. Xe máy của ông ngủ trong nhà tôi!
   es: Sí. ¡Su moto duerme en mi casa! (sí. moto de señor dormir en casa yo)
   pron.es: vơng→. sè→ măi↑ cuơ✓ ong→ ngu✓ chòng→ ña→ toi→!
+  en: Yes. Your motorbike sleeps in my house (motorbike of you sleep in house I)!
+  pron.en: vơng→. seh→ măï↑ kooơ✓ ohng→ ngoo✓ chOng→ ña→ tohï→!
   refs: 5 6
 
 notes.es:
@@ -487,8 +785,8 @@ Seis lecciones y ninguna regla para aprender de memoria. Esta lección no es un 
 | h | aspiración, siempre se oye | Hà → ha→ |
 | nh | ñ | nhà → ña→; Nha → ña→ |
 | ng | n de «tengo», también al inicio | ngồi → ngoi→; người → ngươi→ |
-| v | dientes sobre el labio, no b | vào → vau→; Việt → viet↓; vâng → vơng→ |
-| x | s | xe → sè→; xóm → som↑ |
+| v | dientes sobre el labio, no b | vào → vau→; Việt → viơt↓; vâng → vơng→ |
+| x | s | xe → sè→; xóm → sòm↑ |
 | ơ | entre e y o, labios sin redondear | mời → mơi→; ơn → ơn→; ở → ơ✓ |
 | ư | u con labios estirados (sonrisa) | thứ → thư↑; sư → sư→ |
 | ươ | ư que se desliza a ơ | nước → nươc↑; người → ngươi→ |
@@ -527,34 +825,124 @@ Recuerda: chào ông, chào cô, bà Lan, ông Nam. Lo veremos ampliado (anh, ch
 
 El vecino de la moto era él. Los mecanismos empiezan a funcionar: mañana, lección 8.
 
+notes.en:
+Six lessons, and no rule to learn by heart. This is not a test: it puts in order what you have already heard and repeated. If something is unclear, go on for now. The aim is to be understood, not to be perfect.
+
+1. The six tones (lessons 1 to 6). Every Vietnamese syllable carries a tone. On the 🔈 line the arrow marks it, and the row (upper or lower) tells you the pitch. A different tone means a different word.
+
+| Mark | Name | Arrow | Row | Examples this week |
+|---|---|---|---|---|
+| (none) | ngang | → | upper | cô, ông, tôi, ai, Nam, đây, cam, hơi |
+| à | huyền | → | lower | chào, tìm, mời, vào, là, trà, làm, nhà, gần |
+| á | sắc | ↑ | upper | uống, nước, có, muốn, ấy, giáo, máy |
+| ả | hỏi | ✓ | lower | cảm, ở, phải, nhỏ, của |
+| ã | ngã | ✓ | upper | kỹ, cũng |
+| ạ | nặng | ↓ | lower | mệt, Việt, đẹp, Nội |
+
+→ and ✓ appear on both rows: the row tells them apart.
+
+2. Special signs so far (lessons 1 to 6).
+
+| Sign | How it sounds | Examples |
+|---|---|---|
+| ch / tr | the ch of church, lighter, with no puff of air | chào → chow→; trà → cha→ |
+| gi | z, the z of zoo | giáo → zow↑ |
+| h | always said, as in house | Hà → ha→ |
+| nh | ñ, the ny of canyon | nhà → ña→; Nha → ña→ |
+| ng | the ng of singer, also at the start | ngồi → ngohï→; người → ngươï→ |
+| v | the v of very, top teeth on the lower lip | vào → vow→; Việt → veeơt↓; vâng → vơng→ |
+| x | s | xe → seh→; xóm → sOm↑ |
+| ơ | close to British bird, no r, lips loose | mời → mơï→; ơn → ơn→; ở → ơ✓ |
+| ư | oo with the lips spread, as for ee | thứ → tʰư↑; sư → sư→ |
+| ươ | ư gliding into ơ | nước → nươk↑; người → ngươï→ |
+| ô | oh, the o of go, held still | cô → koh→; tôi → tohï→; hồ → hoh→ |
+| o | open O, the aw of law said short | có → kO↑; còn → kOn→; trong → chOng→ |
+| e | eh, the e of bed | xe → seh→; đẹp → dehp↓ |
+| ê | ay, held still | mệt → mayt↓ |
+
+3. Address by age (lessons 1, 4, 5). There is no fixed "you": you choose the kinship word by the other person's age and sex.
+
+| Word | Used with | As "you", "he", "she", "I" |
+|---|---|---|
+| ông | an older man | "you" (sir); ông ấy = "he" |
+| cô | a younger or middle-aged woman | "you" (miss); cô ấy = "she" |
+| bà | an older woman | "you" (madam); bà ấy = "she" |
+| tôi | the speaker | "I" (never changes) |
+
+Remember: chào ông, chào cô, bà Lan (Mrs Lan), ông Nam (Mr Nam).
+
+4. Vâng and dạ (lesson 5). In the north vâng is the usual polite "yes"; dạ is also used, mostly to elders or to answer a call. In the south dạ is the usual word. So far you have only met vâng.
+
+5. Là, and adjectives without là (lessons 2 to 6). Là says what someone or something is: Đây là nước cam ("this is orange juice"), Cô ấy là Hoa ("She's Hoa"), Tôi là kỹ sư ("I'm an engineer"), Bà ấy là giáo viên ("She's a teacher"). An adjective that describes takes no là and no "am", "is" or "are": Tôi mệt ("I'm tired"), Nhà tôi nhỏ ("My house is small"), Nhà nhỏ mà đẹp ("a small but pretty house"). Là is not put before an adjective: Tôi là mệt is wrong.
+
+6. Question words and yes-or-no questions (lessons 1 to 5). The question word stands where the answer goes, and the Vietnamese keeps the order of the statement: Cô tìm ai? ("Who are you looking for?"). English moves the word to the front.
+
+| Word | Meaning | Example |
+|---|---|---|
+| ai | who | Cô tìm ai? Cô ấy là ai? |
+| gì | what | Cô uống gì? Bà Lan làm gì? |
+| đâu | where | Ông làm ở đâu? Ông ở đâu? |
+| nào | which (from a set) | người nước nào? |
+| có … không? | yes-or-no question | Cô có mệt không? |
+| phải không? | "right?", "aren't you?" | Ông là kỹ sư, phải không? |
+
+7. Mời … vào, muốn, làm gì (lessons 1, 3, 5). Mời cô vào and mời cô ngồi ask someone in or to sit down. Muốn + verb: muốn uống, muốn ngồi ("would like to drink", "would like to sit down"). Làm gì asks what someone does; làm ở đâu asks where they work. There is no conjugation: the verb never changes.
+
+The neighbour with the motorbike turns out to be him. Things start to click: lesson 8 comes next.
+
 == 8 A1
 numeral: Bài thứ tám
 numeral.pron.es: bai→ thư↑ tam↑
+numeral.pron.en: baï→ tʰư↑ tam↑
 title: Đi thôi!
 title.es: ¡Vamos ya!
+title.en: Let's go!
 voices: f m f f m f m
 
 dialogue:
 - Anh ơi! Chúng ta đi ăn cơm đi! Tôi đói quá rồi, chờ gì nữa!
   es: ¡Oye, vamos a comer ya! Tengo mucha hambre, ¿a qué esperamos? (nosotros ir comer arroz ir! yo hambre demasiado ya, esperar qué más)
+  pron.es: aiñ→ ơi→! chung↑ ta→ di→ ăn→ cơm→ di→! toi→ dòi↑ cua↑ zoi→, chơ→ zi→ nươ✓!
+  en: Hey, you! Let's go and eat! I'm so hungry already, what are we waiting for (hey you! we go eat rice go! I so hungry already, wait what more)?
+  pron.en: aïñ→ ơï→! choong↑ ta→ dee→ ăn→ kơm→ dee→! tohï→ dOï↑ kwa↑ zohï→, chơ→ zee→ nươ✓!
 - Ăn gì? Tôi cũng đói.
   es: ¿Qué comemos? Yo también tengo hambre. (comer qué? yo también hambre)
+  pron.es: ăn→ zi→? toi→ cung✓ dòi↑.
+  en: What shall we eat? I'm hungry too (eat what? I also hungry).
+  pron.en: ăn→ zee→? tohï→ koong✓ dOï↑.
 - Phở bò. Phở bò rất ngon.
   es: Pho de ternera. El pho de ternera está muy rico. (pho ternera. pho ternera muy delicioso)
+  pron.es: fơ✓ bò→. fơ✓ bò→ zơt↑ ngòn→.
+  en: Phở bò. It's very tasty (beef noodle soup. beef noodle soup very delicious).
+  pron.en: fơ✓ bO→. fơ✓ bO→ zơt↑ ngOn→.
 - Anh có thích phở không?
   es: ¿Te gusta el pho? (hermano mayor ¿hay gustar pho no?)
   pron.es: aiñ→ cò↑ thic↑ fơ✓ jong→?
+  en: Do you like phở (you have like phở no)?
+  pron.en: aïñ→ kO↑ tʰeek↑ fơ✓ χohng→?
 - Thích lắm. Sáng nào tôi cũng ăn phở.
   es: Me gusta mucho. Todas las mañanas como pho. (gustar mucho. mañana cuál yo también comer pho)
+  pron.es: thic↑ lăm↑. sang↑ nau→ toi→ cung✓ ăn→ fơ✓.
+  en: I like it a lot. I eat phở every morning (like a lot. morning which I also eat phở).
+  pron.en: tʰeek↑ lăm↑. sang↑ now→ tohï→ koong✓ ăn→ fơ✓.
 - Có một quán phở gần đây, chúng ta đi bộ.
   es: Hay un puesto de pho cerca de aquí; vamos andando. (hay un puesto pho cerca aquí, nosotros ir caminar)
+  pron.es: cò↑ mot↓ cuan↑ fơ✓ gơn→ dơi→, chung↑ ta→ di→ bo↓.
+  en: There's a phở stall near here, let's walk (have one stall phở near here, we go on foot).
+  pron.en: kO↑ moht↓ kwan↑ fơ✓ gơn→ dơï→, choong↑ ta→ dee→ boh↓.
 - Đi thôi!
   es: ¡Vamos ya! (ir basta)
   pron.es: di→ thoi→!
+  en: Let's go (go enough)!
+  pron.en: dee→ tʰohï→!
 
 sounds.es:
 1. ph suena f: phở → fơ✓. El tono de phở es hỏi (baja y vuelve a subir un poco), fila de abajo. bò lleva o abierta (ò) y tono huyền, fila de abajo: bò→.
 2. sắc ↑ otra vez, fila de arriba: chúng↑, thích↑, lắm↑, quán↑. một lleva nặng: mot↓ (corto y bajo).
+
+sounds.en:
+1. ph is the f of fish: phở → fơ✓. Its tone is hỏi: it dips and comes back up a little, on the lower row. bò has the open O and the huyền tone, also on the lower row: bò → bO→.
+2. The sắc tone ↑ is on the upper row again: chúng → choong↑, thích → tʰeek↑, lắm → lăm↑, quán → kwan↑. The nặng tone ↓ is low and very short, on the lower row: một → moht↓.
 
 notes.es:
 1. Chúng ta: nosotros (tú y yo incluidos). Es la primera vez que ves un «nosotros»; lo veremos más adelante con chúng tôi.
@@ -564,65 +952,113 @@ notes.es:
 5. Rất: muy; va delante del adjetivo: rất ngon = muy rico. Ngon: rico, sabroso.
 6. Anh ơi: «¡eh!, ¡oye!», llama la atención a alguien; ơi va detrás del título. Anh: hermano mayor, y también «tú / usted» con un hombre de edad parecida o un poco mayor. Aquí ella trata de anh a su colega. Como ông y cô (lección 1), eliges según la edad; anh lo veremos mucho.
 7. Thích: gustar. Anh có thích phở không? = ¿te gusta el pho? (estructura có … không? de la lección 3). Lắm va después de la palabra: thích lắm = gusta mucho. Hơi (lección 3) iba delante; lắm va detrás.
-8. Sáng nào … cũng: todas las mañanas (mañana cuál … también). Nào + cũng significa «cada»: sáng nào tôi cũng ăn phở. Cũng lo viste en la lección 6.
+8. Sáng nào … cũng: todas las mañanas (mañana cuál … también). Nào + cũng significa «cada»: sáng nào tôi cũng ăn phở. Cũng lo viste en la lección 4.
 9. Một quán: un puesto / un local. Quán es un sustantivo (puesto de comida, bar pequeño); aquí no hace falta clasificador. Một es «uno / un». Gần đây lo viste en la lección 6; đi bộ es «ir andando». Đi thôi!: ¡vamos ya! (thôi cierra la idea: basta de hablar, nos vamos).
+
+notes.en:
+1. Chúng ta is "we" including the person you are speaking to. English has one "we" for both groups; Vietnamese keeps them apart.
+2. Đi before a verb means "go and do": đi ăn is "go and eat". At the end of a sentence đi is a nudge that English says with "let's": Chúng ta đi ăn cơm đi! is "Let's go and eat!". The first đi is the verb "go".
+3. Ăn cơm is "have a meal". Cơm is cooked rice, but ăn cơm means eating a meal, not only rice. Ăn gì? is "What shall we eat?", with gì in the place of the answer, as in lesson 2.
+4. Đói is "hungry". After a word, quá means "so" or "too": đói quá is "so hungry". Rồi means "already", the state has now come: Tôi đói quá rồi is "I'm so hungry already". Chờ (lesson 1) is "wait for", and gì nữa is "what … more": chờ gì nữa is "what are we waiting for?".
+5. Rất goes before the adjective, as "very" does in English: rất ngon is "very tasty". Ngon is "tasty" or "delicious".
+6. Anh is "you" to a man of about your age or a little older; ơi after it is the call, "Hey, you!". As with ông and cô in lesson 1, the word follows the other person's age and sex. English has one "you" for all of them.
+7. Thích is "to like". Anh có thích phở không? asks "Do you like phở?". Phở is a noodle soup; phở bò has beef (bò). Lắm comes after the word, as "a lot" does in English: thích lắm. Hơi (lesson 3) came before the adjective; lắm comes after.
+8. Sáng nào … cũng means "every morning": sáng nào tôi cũng ăn phở is "every morning I eat phở", literally "morning which I also eat phở". Cũng (lesson 4) means "also"; with nào it means "every".
+9. Một quán is "a stall": quán is a small place to eat or drink, and it can follow một with no classifier. Gần đây is "near here", with đây from lesson 2. Đi bộ is "walk", on foot. Đi thôi! is "Let's go!": thôi ends the talk, "that's enough, let's go".
 
 ex1:
 - Tôi thích nước cam lắm.
   es: Me gusta mucho el zumo de naranja.
+  en: I like orange juice a lot.
 - Cô có muốn đi ăn phở không?
   es: ¿Quiere usted ir a comer pho?
+  en: Would you like to go and eat phở?
 - Chúng ta đi uống trà đi!
   es: ¡Vamos a tomar un té!
+  en: Let's go and drink tea!
 - Có một quán cơm gần nhà tôi.
   es: Hay un puesto de arroz cerca de mi casa.
+  en: There's a stall serving rice meals near my house.
 - Anh uống gì?
   es: ¿Qué bebes?
+  en: What will you drink?
 
 ex2:
 - Cô Hoa [thích] ăn phở bò.
   es: A la señorita Hoa le gusta comer pho de ternera.
+  en: Miss Hoa likes eating phở bò.
 - Cô có [thích] nước cam [không]?
   es: ¿Le gusta el zumo de naranja?
+  en: Do you like orange juice?
 - Tôi thích xe máy [lắm].
   es: Me gusta mucho la moto.
+  en: I like motorbikes a lot.
 - Gần hồ có [một] quán phở bò.
   es: Cerca del lago hay un puesto de pho de ternera.
+  en: Near the lake there's a phở bò stall.
 - [Đi] ăn cơm thôi!
   es: ¡Vamos a comer!
+  en: Let's go and eat!
 
 culture.es:
 El phở es el plato diario de Hanói: se come de desayuno y también a mediodía. Phở bò es con ternera; phở gà, con pollo. Se pide en un quán (puesto o local pequeño), a menudo de pie o en banquetas bajas. No es solo «sopa»: es la comida completa de la mañana para mucha gente.
 
+culture.en:
+Phở is a noodle soup, the everyday dish of Hanoi, eaten at breakfast and at lunch. Phở bò has beef and phở gà has chicken. You order it at a quán, a small stall or eating place, often sitting on low stools. It is more than soup: for many people it is a whole breakfast.
+
 == 9 A1
 numeral: Bài thứ chín
 numeral.pron.es: bai→ thư↑ chin↑
+numeral.pron.en: baï→ tʰư↑ cheen↑
 title: Hai cái giường
 title.es: Dos camas
+title.en: Two beds
 voices: f m f m f m f
 
 dialogue:
 - Đây là nhà tôi. Mời anh vào, ngồi đi!
   es: Esta es mi casa. Pasa, siéntate. (aquí es casa yo. invitar hermano mayor entrar, sentarse ir)
+  pron.es: dơi→ la→ ña→ toi→. mơi→ aiñ→ vau→, ngoi→ di→!
+  en: This is my house. Please come in, and sit down (this is house I. invite you enter, sit go)!
+  pron.en: dơï→ la→ ña→ tohï→. mơï→ aïñ→ vow→, ngohï→ dee→!
 - Đẹp quá! Nhà rộng quá! Có mấy phòng?
   es: ¡Qué bonita! ¡Qué casa tan grande! ¿Cuántas habitaciones hay? (bonita demasiado! casa ancha demasiado! hay cuántas habitación)
+  pron.es: dèp↓ cua↑! ña→ zong↓ cua↑! cò↑ mơi↑ fòng→?
+  en: How pretty! What a big house! How many rooms are there (pretty too much! house wide too much! have how many room)?
+  pron.en: dehp↓ kwa↑! ña→ zohng↓ kwa↑! kO↑ mơï↑ fOng→?
 - Có bốn phòng. Phòng nào cũng đẹp.
   es: Hay cuatro habitaciones. Todas son bonitas. (hay cuatro habitación. habitación cuál también bonita)
+  pron.es: cò↑ bon↑ fòng→. fòng→ nau→ cung✓ dèp↓.
+  en: There are four rooms. Every room is pretty (have four room. room which also pretty).
+  pron.en: kO↑ bohn↑ fOng→. fOng→ now→ koong✓ dehp↓.
 - Phòng nào là phòng của cô?
   es: ¿Cuál es su habitación? (habitación cuál es habitación de señorita)
   pron.es: fòng→ nau→ la→ fòng→ cuơ✓ co→?
+  en: Which room is yours (room which is room of miss)?
+  pron.en: fOng→ now→ la→ fOng→ kooơ✓ koh→?
 - Phòng nhỏ này. Nhỏ mà đẹp, tôi thích lắm!
   es: Esta habitación pequeña. Pequeña pero bonita, ¡me gusta mucho! (habitación pequeña esta. pequeña pero bonita, yo gustar mucho)
+  pron.es: fòng→ ñò✓ năi→. ñò✓ ma→ dèp↓, toi→ thic↑ lăm↑!
+  en: This small room. Small but pretty, I like it a lot (room small this. small but pretty, I like a lot)!
+  pron.en: fOng→ ñO✓ năï→. ñO✓ ma→ dehp↓, tohï→ tʰeek↑ lăm↑!
 - Sao có hai cái giường?
   es: ¿Por qué hay dos camas? (por-qué hay dos clasificador cama)
   pron.es: sau→ cò↑ hai→ cai↑ zương→?
+  en: Why are there two beds (why have two thing bed)?
+  pron.en: sow→ kO↑ haï→ kaï↑ zương→?
 - Một cái của tôi, một cái của con mèo.
   es: Una es mía, otra es del gato. (un clasificador de yo, un clasificador de clasificador gato)
   pron.es: mot↓ cai↑ cuơ✓ toi→, mot↓ cai↑ cuơ✓ còn→ mèu→.
+  en: One is mine, and one is the cat's (one thing of I, one animal of cat).
+  pron.en: moht↓ kaï↑ kooơ✓ tohï→, moht↓ kaï↑ kooơ✓ kOn→ mehw→.
 
 sounds.es:
 1. nặng otra vez: rộng → zong↓, một → mot↓. sắc ↑ en quá↑, bốn↑, cái↑, mấy↑.
 2. ô cerrada (bốn → bon↑) frente a o abierta (phòng → fòng→, con → còn→). gi con ươ: giường → zương→. e abierta y o final: mèo → mèu→.
+
+sounds.en:
+1. Nặng ↓ again, low and short: rộng → zohng↓, một → moht↓. The sắc tone ↑ is on the upper row: quá → kwa↑, bốn → bohn↑, cái → kaï↑, mấy → mơï↑.
+2. ô is oh, the o of go held still, in bốn → bohn↑; o is the open O in phòng → fOng→ and con → kOn→. gi is the z of zoo, here before ươ: giường → zương→. The e is eh, and the o at the end of mèo is a light w: mèo → mehw→.
 
 notes.es:
 1. Rộng: amplio, grande (de espacio). Quá va después del adjetivo: rộng quá = demasiado / ¡qué…! (intensificador, como lắm de la lección 8, pero demasiado / ¡cuánto!). Đẹp quá = ¡qué bonito! Nhà rộng quá = ¡qué casa tan grande! La dueña trata de anh al invitado (lección 8), y él la llama cô.
@@ -633,64 +1069,113 @@ notes.es:
 6. Cái: clasificador de cosas. Hai cái giường = dos camas. Con: clasificador de animales. Con mèo = (un) gato. El clasificador solo, con một, vale por «uno»: một cái = una (cama). Con un número, lo natural es poner el clasificador: hai cái giường.
 7. Của lo viste en la lección 6 (xe máy của hàng xóm). Aquí: một cái của tôi = una mía; một cái của con mèo = una del gato. El giro: la segunda cama no es de visitas.
 
+notes.en:
+1. Rộng is "big" for space, and quá comes after the adjective, as in lesson 8: đẹp quá is "how pretty!" and nhà rộng quá is "what a big house!". The host says anh to the guest (lesson 8), and he says cô to her (lesson 1): each picks the word by the other's age and sex.
+2. Mấy goes before its noun, as "how many" does in English: Có mấy phòng? is "How many rooms are there?". The numbers of this lesson are một (one), hai (two), ba (three) and bốn (four).
+3. Nào means "which, out of a set" (lesson 4): Phòng nào là phòng của cô? is "Which room is yours?". Phòng nào cũng đẹp is "every room is pretty", as sáng nào cũng was "every morning" in lesson 8. Này goes after its noun, where English puts "this" before it: phòng nhỏ này is "this small room".
+4. Mà (lesson 6) is "but": nhỏ mà đẹp is "small but pretty".
+5. Sao here asks "why": Sao có hai cái giường? is "Why are there two beds?". In Không sao cả (lesson 1) the same word is part of "no problem".
+6. Cái is the classifier for things and con for animals: hai cái giường is "two beds", con mèo is "a cat". English has no word like cái for beds or cats, though it has "a cup of" and "a pair of" for some nouns. Một cái can stand alone for "one of them", and with a number the classifier goes in: hai cái giường.
+7. Của (lesson 6) links a thing to its owner: một cái của tôi is "one of mine", một cái của con mèo is "one of the cat's". The twist: the second bed is not for a visitor; it is the cat's.
+
 ex1:
 - Nhà ông có mấy phòng?
   es: ¿Cuántas habitaciones hay en su casa?
+  en: How many rooms are there in your house?
 - Phòng này nhỏ quá!
   es: ¡Qué pequeña es esta habitación!
+  en: This room is so small!
 - Con mèo này của ai?
   es: ¿De quién es este gato?
+  en: Whose cat is this?
 - Hai cái giường này nhỏ quá.
   es: Estas dos camas son muy pequeñas.
+  en: These two beds are so small.
 - Sao cô mệt?
   es: ¿Por qué está usted cansada?
+  en: Why are you tired?
 
 ex2:
 - Nhà ông Nam [rộng] [quá]!
   es: ¡Qué grande es la casa del señor Nam!
+  en: Mr Nam's house is so big!
 - Nhà hàng xóm có [mấy] phòng?
   es: ¿Cuántas habitaciones tiene la casa del vecino?
+  en: How many rooms does the neighbour's house have?
 - Tôi có [hai] con mèo.
   es: Tengo dos gatos.
+  en: I have two cats.
 - Con mèo [này] ngủ trong nhà tôi.
   es: Este gato duerme en mi casa.
+  en: This cat sleeps in my house.
 - Nhà tôi có bốn [cái] giường.
   es: En mi casa hay cuatro camas.
+  en: My house has four beds.
 
 culture.es:
 En el casco antiguo de Hanói muchas casas son nhà ống: fachada estrecha (a veces solo unos metros) y varios pisos hacia arriba. Por fuera parecen delgadas; por dentro hay más habitaciones de lo que parece. Por eso «nhà rộng quá» puede sorprender a quien solo mira la calle.
 
+culture.en:
+In the Old Quarter of Hanoi many houses are nhà ống, the narrow "tube houses": a front only a few metres wide, with several floors going up. From the street they look thin; inside there are more rooms than you would expect. So nhà rộng quá, "what a big house", can surprise someone who has only seen the street.
+
 == 10 A1
 numeral: Bài thứ mười
 numeral.pron.es: bai→ thư↑ mươi→
+numeral.pron.en: baï→ tʰư↑ mươï→
 title: Chợ ở đâu?
 title.es: ¿Dónde está el mercado?
+title.en: Where is the market?
 voices: f f f f f f f f
 
 dialogue:
 - Chợ Đồng Xuân ở đâu?
   es: ¿Dónde está el mercado Đồng Xuân? (mercado Đồng Xuân en dónde)
   pron.es: chơ↓ dong→ suơn→ ơ✓ dơu→?
+  en: Where is Chợ Đồng Xuân (market Đồng Xuân at where)?
+  pron.en: chơ↓ dohng→ swơn→ ơ✓ dơw→?
 - Đi thẳng, rồi rẽ trái. Đường này đông lắm, chị cẩn thận nhé.
   es: Siga todo recto y luego gire a la izquierda. Esta calle está muy llena de gente, tenga cuidado. (ir recto, luego girar izquierda. calle esta llena mucho, hermana mayor cuidado, ¿vale?)
+  pron.es: di→ thăng✓, zoi→ zè✓ chai↑. dương→ năi→ dong→ lăm↑, chi↓ cơn✓ thơn↓ ñè↑.
+  en: Go straight on, then turn left. This street is very busy, be careful, OK (go straight, then turn left. street this busy very, sister be careful, OK)?
+  pron.en: dee→ tʰăng✓, zohï→ zeh✓ chaï↑. dương→ năï→ dohng→ lăm↑, chee↓ kơn✓ tʰơn↓ ñeh↑.
 - Xa không?
   es: ¿Está lejos? (lejos no)
   pron.es: sa→ jong→?
+  en: Is it far (far no)?
+  pron.en: sa→ χohng→?
 - Không xa. Năm phút thôi.
   es: No está lejos. Cinco minutos, nada más. (no lejos. cinco minuto solo)
+  pron.es: jong→ sa→. năm→ fut↑ thoi→.
+  en: It's not far. Five minutes, that's all (no far. five minute only).
+  pron.en: χohng→ sa→. năm→ foot↑ tʰohï→.
 - Chị đi bộ cũng được, không cần đi xe.
   es: Puede ir andando, no hace falta ir en vehículo. (hermana mayor ir caminar también bien, no necesitar ir vehículo)
+  pron.es: chi↓ di→ bo↓ cung✓ dươc↓, jong→ cơn→ di→ sè→.
+  en: Walking is fine too, you don't need to take a vehicle (sister walk also fine, not need go vehicle).
+  pron.en: chee↓ dee→ boh↓ koong✓ dươk↓, χohng→ kơn→ dee→ seh→.
 - Tôi thích đi bộ. Cảm ơn chị rất nhiều!
   es: Me gusta caminar. ¡Muchísimas gracias! (yo gustar ir caminar. agradecer hermana mayor muy mucho)
+  pron.es: toi→ thic↑ di→ bo↓. cam✓ ơn→ chi↓ zơt↑ ñiơu→!
+  en: I like walking. Thank you very much (I like go walk. thank sister very much)!
+  pron.en: tohï→ tʰeek↑ dee→ boh↓. kam✓ ơn→ chee↓ zơt↑ ñeeơw→!
 - Không có gì, chuyện nhỏ thôi. Chúc chị đi vui vẻ!
   es: De nada, es poca cosa. ¡Que le vaya bien! (no hay qué, cosa pequeña solo. desear hermana mayor ir alegre)
+  pron.es: jong→ cò↑ zi→, chuiơn↓ ñò✓ thoi→. chuc↑ chi↓ di→ vui→ vè✓!
+  en: You're welcome, it's only a small thing. Have a good trip (not have what, matter small only. wish sister go happy)!
+  pron.en: χohng→ kO↑ zee→, chweeơn↓ ñO✓ tʰohï→. chook↑ chee↓ dee→ vooï→ veh✓!
 - Mời chị mua xoài!
   es: ¡Le invito a comprar mangos! (invitar hermana mayor comprar mango)
   pron.es: mơi→ chi↓ muơ→ suai→!
+  en: Please buy mangoes (invite sister buy mango)!
+  pron.en: mơï→ chee↓ mooơ→ swaï→!
 
 sounds.es:
 1. th: una t seguida enseguida de un soplo de aire: thẳng → thăng✓. ch como en «chico»: chợ → chơ↓, chị → chi↓.
 2. hỏi y ngã otra vez con ✓: thẳng✓ y phải✓ van abajo (hỏi); rẽ✓ va arriba (ngã). đ firme, como en «donde»: Đồng → dong→.
+
+sounds.en:
+1. tʰ is a t with a puff of air, as in the t of top: thẳng → tʰăng✓. ch is close to the ch of church, lighter and with no puff of air: chợ → chơ↓, chị → chee↓.
+2. The hỏi tone is on the lower row in thẳng✓ and phải✓ (faï✓), and the ngã tone is on the upper row in rẽ✓ (zeh✓). đ is a firm d: Đồng → dohng→.
 
 notes.es:
 1. Chợ: mercado. Chợ Đồng Xuân es el mercado cubierto más famoso del casco antiguo de Hanói. Ở đâu? lo viste en las lecciones 5 y 6.
@@ -703,61 +1188,110 @@ notes.es:
 8. Cảm ơn chị rất nhiều: muchísimas gracias (rất nhiều = muy mucho). Chuyện nhỏ thôi: es poca cosa (cosa pequeña nada más). Chúc chị đi vui vẻ!: ¡que le vaya bien! (chúc = desear, vui vẻ = alegre).
 9. Mời chị mua xoài: la vendedora te invita a comprar (mời, lección 1). Xoài: mango. El giro: te ha indicado el camino… y de paso te vende fruta.
 
+notes.en:
+1. Chợ is "market". Chợ Đồng Xuân is the well-known covered market of the Old Quarter. Ở đâu (lesson 5) asks "where", and here ở means "be at": Chợ ở đâu? is "Where is the market?".
+2. Chị means "elder sister", and as "you" it is said to a woman of about your age or a little older, as anh (lesson 8) is said to a man. The tourist and the seller say chị to each other, and English says "you" to both.
+3. Đi thẳng is "go straight on"; rẽ trái is "turn left", and rẽ phải "turn right" (in the exercises). Phải in rẽ phải means "right", not the phải of phải không (lesson 5). Rồi (lesson 8) means "already"; in a sequence it means "then": đi thẳng, rồi rẽ trái is "go straight on, then turn left".
+4. Đông is "busy", "crowded": Đường này đông lắm is "This street is very busy". Cẩn thận is "be careful". Nhé at the end asks for agreement, "OK?": chị cẩn thận nhé is "be careful, OK?".
+5. Xa is "far", and gần (lesson 6) is "near". Xa không? is "Is it far?", and không xa is "not far".
+6. Năm is "five" (it also means "year", and the context decides). Phút is "minute": năm phút is "five minutes". Thôi, as in Đi thôi (lesson 8), closes the sentence: năm phút thôi is "five minutes, that's all".
+7. Đi bộ (lesson 8) is "walk", "go on foot". Cũng được is "that's fine too": cũng is "too", được is "is fine". Không cần is "no need". Xe is "vehicle" here, as in xe máy (lesson 6). Tôi thích đi bộ is "I like walking".
+8. Cảm ơn chị rất nhiều is "thank you very much": rất goes before nhiều, as it goes before an adjective (lesson 8). Chuyện nhỏ thôi is "it's only a small thing". Chúc is "wish", and vui vẻ is "happy": Chúc chị đi vui vẻ is "Have a good trip!".
+9. Mời (lesson 1) here offers: Mời chị mua xoài is "Please buy mangoes". Xoài is "mango". The twist: she has told you the way, and now she is selling you fruit.
+
 ex1:
 - Nhà chị có xa không?
   es: ¿Tu casa está lejos?
+  en: Is your house far?
 - Đi thẳng năm phút, rồi rẽ phải.
   es: Todo recto cinco minutos, luego a la derecha.
+  en: Go straight on for five minutes, then turn right.
 - Tôi muốn mua xoài.
   es: Quiero comprar mangos.
+  en: I'd like to buy mangoes.
 - Chợ ở gần đây. Năm phút.
   es: El mercado está cerca de aquí. Cinco minutos.
+  en: The market is near here. Five minutes.
 - Chị có thích xoài không?
   es: ¿Te gustan los mangos?
+  en: Do you like mangoes?
 
 ex2:
 - Nhà chị [ở] [đâu]?
   es: ¿Dónde está tu casa?
+  en: Where is your house?
 - Rẽ [trái], rồi đi [thẳng].
   es: Gire a la izquierda, luego siga recto.
+  en: Turn left, then go straight on.
 - Nhà hàng xóm có [xa] không?
   es: ¿Está lejos la casa del vecino?
+  en: Is the neighbour's house far?
 - Chợ gần nhà tôi. [Bốn] phút.
   es: El mercado está cerca de mi casa. Cuatro minutos.
+  en: The market is near my house. Four minutes.
 - Chị [mua] [xoài] ở chợ.
   es: Compras mangos en el mercado.
+  en: You buy mangoes at the market.
 
 culture.es:
 En Hanói se pregunta el camino en la calle todo el rato, y la gente responde con đi thẳng, rẽ trái, rẽ phải. Los mercados de barrio (chợ) venden fruta, verdura y de todo; Đồng Xuân es el grande del centro. Chị es el trato natural con una mujer de edad parecida o un poco mayor: no hace falta ser familia.
 
+culture.en:
+In Hanoi people ask the way in the street all the time, and the answer is đi thẳng, rẽ trái, rẽ phải: straight on, turn left, turn right. Neighbourhood markets (chợ) sell fruit, vegetables and everything else; Đồng Xuân is the big one in the centre. Chị is the natural word for a woman of about your age or a little older: you do not have to be related.
+
 == 11 A1
 numeral: Bài thứ mười một
 numeral.pron.es: bai→ thư↑ mươi→ mot↓
+numeral.pron.en: baï→ tʰư↑ mươï→ moht↓
 title: Nhanh nhưng không khỏe
 title.es: Rápido, pero no sano
+title.en: Fast, but not healthy
 voices: f m f m f m f
 
 dialogue:
 - Chào anh! Anh đi làm bằng gì?
   es: ¡Buenos días! ¿Con qué vas al trabajo? (saludar hermano mayor! hermano mayor ir trabajar por-medio qué)
+  pron.es: chau→ aiñ→! aiñ→ di→ lam→ băng→ zi→?
+  en: Good morning! How do you get to work (greet you! you go work by-means what)?
+  pron.en: chow→ aïñ→! aïñ→ dee→ lam→ băng→ zee→?
 - Chào cô! Tôi đi bằng xe đạp. Sáng nào tôi cũng đi, thích lắm.
   es: Buenos días. Voy en bicicleta. Todas las mañanas, y me gusta mucho. (yo ir por-medio bicicleta. mañana cuál yo también ir, gustar mucho)
+  pron.es: chau→ co→! toi→ di→ băng→ sè→ dap↓. sang↑ nau→ toi→ cung✓ di→, thic↑ lăm↑.
+  en: Good morning, miss! I go by bike. Every morning I go, and I like it a lot (I go by bike. morning which I also go, like a lot).
+  pron.en: chow→ koh→! tohï→ dee→ băng→ seh→ dap↓. sang↑ now→ tohï→ koong✓ dee→, tʰeek↑ lăm↑.
 - Xa không?
   es: ¿Está lejos? (lejos no)
   pron.es: sa→ jong→?
+  en: Is it far (far no)?
+  pron.en: sa→ χohng→?
 - Không. Hai mươi phút thôi, đường đẹp lắm, tôi không mệt. Còn cô?
   es: No. Veinte minutos nada más, la calle es muy bonita y no me canso. ¿Y usted? (no. dos diez minuto solo, calle bonita mucho)
+  pron.es: jong→. hai→ mươi→ fut↑ thoi→, dương→ dèp↓ lăm↑, toi→ jong→ met↓. còn→ co→?
+  en: No. Twenty minutes, that's all. The street is very pretty, and I'm not tired. And you (no. two ten minute only, street pretty very, I not tired, and miss)?
+  pron.en: χohng→. haï→ mươï→ foot↑ tʰohï→, dương→ dehp↓ lăm↑, tohï→ χohng→ mayt↓. kOn→ koh→?
 - Anh khỏe lắm. Hay quá! Tôi đi bằng xe máy, nhà tôi xa lắm.
   es: Usted está en forma. ¡Qué bien! Yo voy en moto, vivo muy lejos. (bueno demasiado! hermano mayor sano mucho. yo ir por-medio moto)
+  pron.es: aiñ→ juè✓ lăm↑. hăi→ cua↑! toi→ di→ băng→ sè→ măi↑, ña→ toi→ sa→ lăm↑.
+  en: You're very healthy. How nice! I go by motorbike, and my house is very far (you healthy very. good too much! I go by motorbike, house I far very).
+  pron.en: aïñ→ χweh✓ lăm↑. hăï→ kwa↑! tohï→ dee→ băng→ seh→ măï↑, ña→ tohï→ sa→ lăm↑.
 - Xe máy! Nhanh không?
   es: ¡La moto! ¿Es rápido? (rápido no)
+  pron.es: sè→ măi↑! ñaiñ→ jong→?
+  en: Motorbike! Is it fast?
+  pron.en: seh→ măï↑! ñaïñ→ χohng→?
 - Nhanh… nhưng không khỏe.
   es: Rápido… pero no es sano. (rápido… pero no sano)
   pron.es: ñaiñ→… ñưng→ jong→ juè✓.
+  en: Fast… but not healthy (fast… but no healthy).
+  pron.en: ñaïñ→… ñưng→ χohng→ χweh✓.
 
 sounds.es:
 1. nh final suena iñ: nhanh → ñaiñ→. kh suena j (como «jamón», más suave): khỏe → juè✓.
 2. ươ en mươi → mươi→. bằng lleva huyền (fila de abajo): băng→. nặng en đạp → dap↓.
+
+sounds.en:
+1. The final nh is ï + ñ, as in aïñ: nhanh → ñaïñ→. kh is χ, as in Scottish loch: khỏe → χweh✓.
+2. ươ is ư gliding into ơ, in one syllable: mươi → mươï→. bằng has the huyền tone, on the lower row: băng→. đạp has nặng, low and very short: đạp → dap↓.
 
 notes.es:
 1. Đi làm: ir al trabajo / trabajar (como actividad del día). Làm lo viste en la lección 5; aquí va con đi.
@@ -767,128 +1301,226 @@ notes.es:
 5. Nhanh: rápido. Không khỏe: no sano / no saludable (khỏe = sano, en forma). Nhưng: pero. Es la primera vez que ves nhưng; mà (lección 6) también contrastaba, pero nhưng es el «pero» más directo.
 6. Anh otra vez (lección 8): dos colegas de edad parecida. El giro: la moto es rápida… pero el cuerpo lo nota.
 
+notes.en:
+1. Đi làm is "go to work". Làm (lesson 5) is "work", and here it follows đi. Vietnamese has no "to" after đi.
+2. Bằng is "by", for a way of travelling: đi bằng xe đạp is "go by bike", đi bằng xe máy is "go by motorbike" (xe máy, lesson 6). Bằng gì? is "by what?", which English says as "how?" in "How do you get to work?".
+3. Numbers from six to twenty, in words: sáu (six), bảy (seven), tám (eight), chín (nine), mười (ten), mười một (eleven), mười hai (twelve) up to mười chín (nineteen), and hai mươi (twenty). Vietnamese says eleven as "ten one" and twenty as "two ten": mươi marks the tens. Hai mươi phút is "twenty minutes". Đường (lesson 10) is "street" or "road".
+4. Hay means "nice" or "good". Quá (lesson 8) comes after it, as it came after rộng in lesson 9: hay quá is "how nice!".
+5. Khỏe (lesson 5) is "healthy" or "well": Tôi khỏe was "I'm well". Không khỏe is "not healthy". Nhanh is "fast". Nhưng is "but"; mà (lesson 6) also joined two opposite ideas: nhỏ mà đẹp.
+6. Anh (lesson 8) again, between two people of about the same age. The twist: the motorbike is fast, but the body notices.
+
 ex1:
 - Cô đi chợ bằng gì?
   es: ¿En qué va usted al mercado?
+  en: How do you get to the market?
 - Chị tôi đi làm bằng xe máy. Nhanh lắm!
   es: Mi hermana va al trabajo en moto. ¡Es muy rápido!
+  en: My sister goes to work by motorbike. It's very fast!
 - Nhà tôi có tám phòng.
   es: Mi casa tiene ocho habitaciones.
+  en: My house has eight rooms.
 - Xe đạp không nhanh, nhưng hay.
   es: La bici no es rápida, pero está bien.
+  en: The bike isn't fast, but it's nice.
 - Ông có khỏe không?
   es: ¿Está usted bien?
+  en: Are you well?
 
 ex2:
 - Ông Nam đi [làm] bằng xe [đạp].
   es: El señor Nam va al trabajo en bicicleta.
+  en: Mr Nam goes to work by bike.
 - Hàng xóm đi chợ [bằng] xe máy.
   es: El vecino va al mercado en moto.
+  en: The neighbour goes to the market by motorbike.
 - Chợ xa nhà tôi. Năm [mươi] phút.
   es: El mercado está lejos de mi casa. Cincuenta minutos.
+  en: The market is far from my house. Fifty minutes.
 - Xe đạp hay [quá]!
   es: ¡Qué buena es la bici!
+  en: The bike is so nice!
 - Xe máy nhanh, [nhưng] xe đạp [khỏe].
   es: La moto es rápida, pero la bici es sana.
+  en: The motorbike is fast, but the bike is healthy.
 
 culture.es:
 Por la mañana Hanói se llena de xe đạp y, sobre todo, de xe máy. La bicicleta sigue siendo habitual para trayectos cortos; la moto, para casi todo lo demás. El atasco de motos a primera hora es el paisaje sonoro de la ciudad.
 
+culture.en:
+In the morning Hanoi fills with bicycles and, above all, motorbikes. The bicycle is still common for short trips; the motorbike does almost everything else. The early-morning jam of motorbikes is the city's soundscape.
+
 aside.es:
 Ya vas por la segunda semana. No intentes memorizar cada marca de tono todavía: oye, repite y vuelve a las lecciones. Los tonos se asientan con el oído, no con la lista.
+
+aside.en:
+You are already in the second week. Do not try to memorise every tone mark yet: listen, repeat, and go back to the lessons. Tones settle in the ear, not on the list.
 
 == 12 A1
 numeral: Bài thứ mười hai
 numeral.pron.es: bai→ thư↑ mươi→ hai→
+numeral.pron.en: baï→ tʰư↑ mươï→ haï→
 title: Chủ nhật đi đâu?
 title.es: ¿Dónde el domingo?
+title.en: Where on Sunday?
 voices: f m f m f m f
 
 dialogue:
 - Anh ơi! Chủ nhật anh đi chơi ở đâu?
   es: ¡Oye! ¿Dónde va usted a pasear el domingo? (domingo hermano mayor ir divertirse en dónde)
+  pron.es: aiñ→ ơi→! chu✓ ñơt↓ aiñ→ di→ chơi→ ơ✓ dơu→?
+  en: Hey, you! Where are you going out on Sunday (Sunday you go out at where)?
+  pron.en: aïñ→ ơï→! choo✓ ñơt↓ aïñ→ dee→ chơï→ ơ✓ dơw→?
 - Anh đi Hồ Tây. Em có đi không?
   es: Yo voy al lago del Oeste. ¿Tú vienes? (hermano mayor ir lago Oeste. hermano menor ¿hay ir no?)
   pron.es: aiñ→ di→ ho→ tơi→. èm→ cò↑ di→ jong→?
+  en: I'm going to West Lake. Are you coming (I go West Lake. you have go no)?
+  pron.en: aïñ→ dee→ hoh→ tơï→. ehm→ kO↑ dee→ χohng→?
 - Em muốn đi, nhưng em phải học. Chán quá.
   es: Quiero ir, pero tengo que estudiar. ¡Qué rollo! (hermano menor querer ir, pero hermano menor deber estudiar. aburrido demasiado)
+  pron.es: èm→ muơn↑ di→, ñưng→ èm→ fai✓ hòc↓. chan↑ cua↑.
+  en: I'd like to go, but I have to study. How boring (I want go, but I must study. boring too much)!
+  pron.en: ehm→ mooơn↑ dee→, ñưng→ ehm→ faï✓ hOk↓. chan↑ kwa↑.
 - Tiếc quá! Hồ Tây đẹp lắm, buổi chiều mát lắm. Học ngày chủ nhật?
   es: ¡Qué pena! El lago es muy bonito y por la tarde hace fresco. ¿Estudiar en domingo? (pena demasiado! lago Oeste bonito mucho. estudiar día domingo)
+  pron.es: tiơc↑ cua↑! ho→ tơi→ dèp↓ lăm↑, buơi✓ chiơu→ mat↑ lăm↑. hòc↓ ngăi→ chu✓ ñơt↓?
+  en: What a pity! West Lake is very pretty, and the afternoon is very cool. Studying on Sunday (pity too much! West Lake pretty very, afternoon cool very. study day Sunday)?
+  pron.en: teeơk↑ kwa↑! hoh→ tơï→ dehp↓ lăm↑, booơï✓ cheeơw→ mat↑ lăm↑. hOk↓ ngăï→ choo✓ ñơt↓?
 - Vâng, cả ngày em phải ngồi học ở nhà, không đi đâu được.
   es: Sí, tengo que pasarme el día sentada estudiando en casa, no puedo ir a ninguna parte. (sí, todo día hermano menor deber sentarse estudiar en casa)
+  pron.es: vơng→, ca✓ ngăi→ èm→ fai✓ ngoi→ hòc↓ ơ✓ ña→, jong→ di→ dơu→ dươc↓.
+  en: Yes, I have to sit at home studying all day. I can't go anywhere (yes, all day younger one must sit study at home, not go where can).
+  pron.en: vơng→, ka✓ ngăï→ ehm→ faï✓ ngohï→ hOk↓ ơ✓ ña→, χohng→ dee→ dơw→ dươk↓.
 - Sao?
   es: ¿Por qué?
   pron.es: sau→?
+  en: Why?
+  pron.en: sow→?
 - Thứ hai em thi, em phải học nhiều.
   es: El lunes tengo examen y tengo que estudiar mucho. (día dos hermano menor examinarse)
+  pron.es: thư↑ hai→ èm→ thi→, èm→ fai✓ hòc↓ ñiơu→.
+  en: I have an exam on Monday. I have to study a lot (day two younger one sit exam, younger one must study many).
+  pron.en: tʰư↑ haï→ ehm→ tʰee→, ehm→ faï✓ hOk↓ ñeeơw→.
 
 sounds.es:
 1. ư en thứ y nhưng: thư↑, ñưng→. th otra vez: thứ → thư↑, thi → thi→.
 2. nặng: học → hòc↓, nhật → ñơt↓. hỏi abajo: chủ → chu✓, phải → fai✓.
+
+sounds.en:
+1. ư is oo said with the lips spread, as for ee: thứ → tʰư↑, nhưng → ñưng→. th again, in thi → tʰee→.
+2. nặng ↓ in học → hOk↓ and nhật → ñơt↓. hỏi is on the lower row in chủ → choo✓ and phải → faï✓.
 
 notes.es:
 1. Em: hermano o hermana menor, y también «tú» (o «yo») cuando hablas con alguien mayor. Aquí el colega mayor dice anh de sí mismo y em al más joven; el joven dice em de sí mismo y anh al mayor. El par anh / em fija quién es mayor. Lo vimos con anh en la lección 8; em es la otra mitad.
 2. Chủ nhật: domingo. Thứ + número nombra los días: thứ hai (lunes), thứ ba (martes)… hasta thứ bảy (sábado); el domingo es chủ nhật, no «thứ tám». Ngày: día. Ngày chủ nhật = el día domingo.
 3. Đi chơi: salir / pasear / ir a divertirse. Hồ Tây: el lago del Oeste, al norte del centro de Hanói.
 4. Phải + verbo: tener que / deber. Em phải học = tengo que estudiar. La misma sílaba apareció en phải không (lección 5, «¿verdad?») y en rẽ phải (lección 10, «derecha»); aquí el sentido es «deber».
-5. Chán quá: ¡qué aburrido! Tiếc quá: ¡qué pena! Cả ngày: todo el día (cả = todo). Vâng: sí cortés del norte (lección 5). Sao: por qué (lección 9). Thi: examinarse / hacer un examen. Thứ hai em thi = el lunes tengo examen. El giro: el domingo no es libre… por el lunes.
+5. Chán quá: ¡qué aburrido! Tiếc quá: ¡qué pena! Cả ngày: todo el día (cả = todo). Vâng: sí cortés del norte (lección 1). Sao: por qué (lección 9). Thi: examinarse / hacer un examen. Thứ hai em thi = el lunes tengo examen. El giro: el domingo no es libre… por el lunes.
+
+notes.en:
+1. Em is "younger brother or sister". To a younger person it is "you"; said of yourself to someone older, it is "I". The older one says anh of himself and em to the younger; the younger says em of herself and anh to the older. The pair anh and em shows who is older. Anh (lesson 8) is "you" to a man of about your age.
+2. Chủ nhật is "Sunday". Thứ with a number names the days: thứ hai is "Monday", literally "the second", up to thứ bảy, "Saturday". Sunday is chủ nhật, not a numbered day. Ngày is "day": ngày chủ nhật is "on Sunday", with the "on" English uses for days.
+3. Đi chơi is "go out", "go for a day out" or "have fun". Hồ Tây is West Lake, the big lake north of central Hanoi.
+4. Phải before a verb is "have to" or "must": em phải học is "I have to study". It is the same word as phải không (lesson 5, "right?") and as rẽ phải, "turn right", in the exercises of lesson 10.
+5. Chán quá is "how boring!", and tiếc quá is "what a pity!". Cả ngày is "all day": cả is "all". Vâng (lesson 1) is the polite "yes". Sao (lesson 9) asks "why". Thi is "sit an exam", so em thi is "I have an exam". The twist: Sunday is not free, because of Monday.
 
 ex1:
 - Thứ hai em phải đi làm.
   es: El lunes tengo que ir a trabajar.
+  en: I have to go to work on Monday.
 - Chủ nhật chúng ta đi chơi đi!
   es: ¡El domingo vamos a pasear!
+  en: Let's go out on Sunday!
 - Em có muốn đi Hồ Tây không?
   es: ¿Quieres ir al lago del Oeste?
+  en: Would you like to go to West Lake?
 - Sao anh phải học?
   es: ¿Por qué tienes que estudiar?
+  en: Why do you have to study?
 - Thứ ba anh có thi không?
   es: ¿Tienes examen el martes?
+  en: Do you have an exam on Tuesday?
 
 ex2:
 - Chúng ta đi [chơi] ở Hồ Tây.
   es: Vamos a pasear al lago del Oeste.
+  en: We'll go for a day out at West Lake.
 - Anh muốn đi chơi, nhưng anh [phải] đi [làm].
   es: Quiero ir a pasear, pero tengo que ir a trabajar.
+  en: I'd like to go out, but I have to go to work.
 - Em đi làm [ngày] thứ hai, [phải] không?
   es: Vas a trabajar el lunes, ¿verdad?
+  en: You go to work on Monday, don't you?
 - [Vâng], em thích Hồ Tây.
   es: Sí, me gusta el lago del Oeste.
+  en: Yes, I like West Lake.
 - Thứ [ba] anh phải [học].
   es: El martes tengo que estudiar.
+  en: I have to study on Tuesday.
 
 culture.es:
 El Hồ Tây (lago del Oeste) es el paseo típico del domingo en Hanói: caminar, tomar algo en una terraza, alquilar una bici. Los días de la semana se dicen thứ hai (lunes) … thứ bảy (sábado) y chủ nhật (domingo): la semana empieza en lunes, como en España.
 
+culture.en:
+West Lake (Hồ Tây) is Hanoi's typical Sunday outing: a stroll round the lake, a drink on a terrace, a hired bike. The days are counted from Monday: thứ hai (Monday) up to thứ bảy (Saturday), and chủ nhật (Sunday) comes last.
+
 == 13 A1
 numeral: Bài thứ mười ba
 numeral.pron.es: bai→ thư↑ mươi→ ba→
+numeral.pron.en: baï→ tʰư↑ mươï→ ba→
 title: Tôi định ngủ
 title.es: Pienso dormir
+title.en: I'm planning to sleep
 voices: f m f m f m f m
 
 dialogue:
 - Chào anh! Tối nay anh có rảnh không? Tôi muốn mời anh đi ăn tối.
   es: ¡Hola! ¿Estás libre esta noche? Quiero invitarte a cenar. (saludar hermano mayor! noche esta hermano mayor ¿hay libre no?)
+  pron.es: chau→ aiñ→! toi↑ năi→ aiñ→ cò↑ zaiñ✓ jong→? toi→ muơn↑ mơi→ aiñ→ di→ ăn→ toi↑.
+  en: Hello (greet you)! Are you free tonight (evening this you have free no)? I'd like to invite you to dinner.
+  pron.en: chow→ aïñ→! tohï↑ năï→ aïñ→ kO↑ zaïñ✓ χohng→? tohï→ mooơn↑ mơï→ aïñ→ dee→ ăn→ tohï↑.
 - Xin lỗi, tôi không rảnh. Tối nay tôi phải ở nhà.
   es: Lo siento, no estoy libre. Esta noche tengo que quedarme en casa. (pedir perdón, yo no libre. noche esta yo deber estar casa)
+  pron.es: sin→ loi✓, toi→ jong→ zaiñ✓. toi↑ năi→ toi→ fai✓ ơ✓ ña→.
+  en: Sorry, I'm not free. I have to stay at home tonight (ask pardon, I not free. evening this I must be at house).
+  pron.en: seen→ lohï✓, tohï→ χohng→ zaïñ✓. tohï↑ năï→ tohï→ faï✓ ơ✓ ña→.
 - Thế à? Mai thì sao?
   es: ¿Ah, sí? ¿Y mañana? (mañana entonces cómo)
+  pron.es: the↑ a→? mai→ thi→ sau→?
+  en: Oh? What about tomorrow (tomorrow then how)?
+  pron.en: tʰay↑ a→? maï→ tʰee→ sow→?
 - Mai tôi cũng bận cả ngày, có nhiều việc lắm, xin lỗi cô.
   es: Mañana también estoy ocupado todo el día, tengo muchísimo trabajo, perdona. (mañana yo también ocupado todo día, hay muchas cosas mucho)
+  pron.es: mai→ toi→ cung✓ bơn↓ ca✓ ngăi→, cò↑ ñiơu→ viơc↓ lăm↑, sin→ loi✓ co→.
+  en: Tomorrow I'm busy all day too. I have a lot to do. Sorry, miss (tomorrow I also busy all day, have many thing much, ask pardon miss).
+  pron.en: maï→ tohï→ koong✓ bơn↓ ka✓ ngăï→, kO↑ ñeeơw→ veeơk↓ lăm↑, seen→ lohï✓ koh→.
 - Anh bận quá! Cuối tuần?
   es: ¡Qué ocupado estás! ¿El fin de semana? (hermano mayor ocupado demasiado! fin semana)
+  pron.es: aiñ→ bơn↓ cua↑! cuơi↑ tuơn→?
+  en: You're so busy! What about the weekend (you busy too much! end week)?
+  pron.en: aïñ→ bơn↓ kwa↑! kooơï↑ twơn→?
 - Cuối tuần tôi… rảnh.
   es: El fin de semana… estoy libre. (fin semana yo… libre)
+  pron.es: cuơi↑ tuơn→ toi→… zaiñ✓.
+  en: At the weekend… I'm free (end week I… free).
+  pron.en: kooơï↑ twơn→ tohï→… zaïñ✓.
 - Đi chơi nhé? Chúng ta đi uống trà, đi ăn phở.
   es: ¿Salimos, vale? Podemos tomar un té o comer pho. (ir divertirse ¿vale? nosotros ir beber té, ir comer pho)
+  pron.es: di→ chơi→ ñè↑? chung↑ ta→ di→ uơng↑ cha→, di→ ăn→ fơ✓.
+  en: Let's go out, OK? Let's go and drink tea, and go and eat phở (go out OK? we go drink tea, go eat phở).
+  pron.en: dee→ chơï→ ñeh↑? choong↑ ta→ dee→ ooơng↑ cha→, dee→ ăn→ fơ✓.
 - Không. Tôi định ngủ.
   es: No. Pienso dormir. (no. yo pretender dormir)
   pron.es: jong→. toi→ diñ↓ ngu✓.
+  en: No. I'm planning to sleep (no. I intend sleep).
+  pron.en: χohng→. tohï→ deeñ↓ ngoo✓.
 
 sounds.es:
 1. Una sola flecha ✓, dos filas: rảnh✓ es hỏi (abajo); cũng✓ y lỗi✓ son ngã (arriba). La fila te dice cuál es.
 2. nặng: bận → bơn↓, định → diñ↓. â de bận es ơ breve (bơn↓), no la ă de ăn (lección 8).
+
+sounds.en:
+1. One arrow ✓ on two rows: rảnh is hỏi, on the lower row: zaïñ✓. cũng and lỗi are ngã, on the upper row: koong✓ and lohï✓.
+2. nặng ↓ in bận → bơn↓ and định → deeñ↓. The â of bận is a short ơ: bận → bơn↓. It is not the ă of ăn → ăn→ (lesson 8).
 
 notes.es:
 1. Rảnh: libre (de tiempo). Bận: ocupado. Anh có rảnh không? = ¿estás libre? (có … không?, lección 3). Contraste limpio: rảnh / bận.
@@ -898,81 +1530,123 @@ notes.es:
 5. Nhé: ¿vale? / ¿eh? (partícula al final, busca acuerdo). Đi chơi nhé? = ¿salimos, te parece? Đi chơi lo viste en la lección 12.
 6. Định + verbo: pensar / tener la intención de. Tôi định ngủ = pienso dormir / tengo pensado dormir. Ngủ (dormir) ya salió en la lección 6… con la moto. El giro: por fin está libre, y lo único que quiere es dormir.
 
+notes.en:
+1. Rảnh is "free" (with time), and bận is "busy". Anh có rảnh không? is "Are you free?", with có … không? as in lesson 3. The two words make a clean pair: rảnh and bận.
+2. Phải ở nhà is "have to stay at home": phải with a verb means "have to" (lesson 12). Cả ngày is "all day", and việc is "work" or "things to do". Tối nay is "tonight": tối is "evening" and nay is "this". Mai is "tomorrow" and cuối tuần is "the weekend". Here the time words come first in the sentence, and the verb never changes.
+3. Xin lỗi is "sorry", a polite way to turn someone down or apologise. It refuses the invitation without being blunt.
+4. Mai thì sao? is "What about tomorrow?": thì sao asks for another option. Cũng (lesson 4) is "too": Mai tôi cũng bận is "I'm busy tomorrow too".
+5. Nhé at the end asks for agreement: "OK?". Đi chơi nhé? is "Let's go out, OK?", with đi chơi from lesson 12.
+6. Định with a verb is "plan" or "intend": tôi định ngủ is "I'm planning to sleep". Ngủ (lesson 6) is "sleep". The twist: he is free at last, and all he wants is to sleep.
+
 ex1:
 - Mai em có rảnh không?
   es: ¿Estás libre mañana?
+  en: Are you free tomorrow?
 - Tối nay tôi bận.
   es: Esta noche estoy ocupado.
+  en: I'm busy tonight.
 - Cuối tuần tôi định đi Hồ Tây.
   es: El fin de semana pienso ir al lago del Oeste.
+  en: At the weekend I'm planning to go to West Lake.
 - Xin lỗi, tôi cũng bận.
   es: Lo siento, yo también estoy ocupado.
+  en: Sorry, I'm busy too.
 - Đi ăn phở nhé?
   es: ¿Vamos a comer pho, vale?
+  en: Let's go and eat phở, OK?
 
 ex2:
 - Chủ nhật chị có [rảnh] không?
   es: ¿Estás libre el domingo?
+  en: Are you free on Sunday?
 - [Xin] [lỗi], tôi phải học.
   es: Lo siento, tengo que estudiar.
+  en: Sorry, I have to study.
 - Thứ hai em [bận] đi làm.
   es: El lunes estoy ocupada trabajando.
+  en: On Monday I'm busy at work.
 - Tối nay đi Hồ Tây [nhé]?
   es: ¿Vamos esta noche al lago del Oeste, vale?
+  en: Let's go to West Lake tonight, OK?
 - Mai tôi [định] [học].
   es: Mañana pienso estudiar.
+  en: Tomorrow I'm planning to study.
 
 == 14 A1
 kind: revision
 numeral: Bài thứ mười bốn
 numeral.pron.es: bai→ thư↑ mươi→ bon↑
+numeral.pron.en: baï→ tʰư↑ mươï→ bohn↑
 title: Ôn tập
 title.es: Repaso
+title.en: Revision
 
 dialogue:
 - Chào anh! Anh có thích phở không?
   es: ¡Hola! ¿Te gusta el pho? (saludar hermano mayor! hermano mayor ¿hay gustar pho no?)
   pron.es: chau→ aiñ→! aiñ→ cò↑ thic↑ fơ✓ jong→?
+  en: Hello (greet you)! Do you like phở (you have like phở no)?
+  pron.en: chow→ aïñ→! aïñ→ kO↑ tʰeek↑ fơ✓ χohng→?
   refs: 1 8
 - Thích lắm. Chúng ta đi ăn đi!
   es: Me gusta mucho. ¡Vamos a comer! (gustar mucho. nosotros ir comer ¡vamos!)
   pron.es: thic↑ lăm↑. chung↑ ta→ di→ ăn→ di→!
+  en: I like it a lot. Let's go and eat (like a lot. we go eat go)!
+  pron.en: tʰeek↑ lăm↑. choong↑ ta→ dee→ ăn→ dee→!
   refs: 8
 - Quán phở ở đâu?
   es: ¿Dónde está el puesto de pho? (puesto pho en dónde)
   pron.es: cuan↑ fơ✓ ơ✓ dơu→?
+  en: Where is the phở stall (stall phở at where)?
+  pron.en: kwan↑ fơ✓ ơ✓ dơw→?
   refs: 5 8
 - Đi thẳng, rồi rẽ trái. Không xa.
   es: Todo recto, luego a la izquierda. No está lejos. (ir recto, luego girar izquierda. no lejos)
   pron.es: di→ thăng✓, zoi→ zè✓ chai↑. jong→ sa→.
+  en: Go straight on, then turn left. It's not far (go straight on, then turn left. no far).
+  pron.en: dee→ tʰăng✓, zohï→ zeh✓ chaï↑. χohng→ sa→.
   refs: 10
 - Hay quá! Tối nay anh có rảnh không?
   es: ¡Qué bien! ¿Estás libre esta noche?
   pron.es: hăi→ cua↑! toi↑ năi→ aiñ→ cò↑ zaiñ✓ jong→?
+  en: How nice! Are you free tonight?
+  pron.en: hăï→ kwa↑! tohï↑ năï→ aïñ→ kO↑ zaïñ✓ χohng→?
   refs: 11 13
 - Xin lỗi, tối nay tôi bận.
   es: Lo siento, esta noche estoy ocupado. (pedir perdón, noche esta yo ocupado)
   pron.es: sin→ loi✓, toi↑ năi→ toi→ bơn↓.
+  en: Sorry, I'm busy tonight (ask pardon, evening this I busy).
+  pron.en: seen→ lohï✓, tohï↑ năï→ tohï→ bơn↓.
   refs: 13
 - Chủ nhật thì sao?
   es: ¿Y el domingo? (domingo entonces cómo)
   pron.es: chu✓ ñơt↓ thi→ sau→?
+  en: What about Sunday (Sunday then how)?
+  pron.en: choo✓ ñơt↓ tʰee→ sow→?
   refs: 12 13
 - Chủ nhật tôi phải học.
   es: El domingo tengo que estudiar. (domingo yo deber estudiar)
   pron.es: chu✓ ñơt↓ toi→ fai✓ hòc↓.
+  en: I have to study on Sunday (Sunday I must study).
+  pron.en: choo✓ ñơt↓ tohï→ faï✓ hOk↓.
   refs: 12
 - Thứ bảy tôi đi chợ Đồng Xuân. Anh có đi không?
   es: El sábado voy al mercado Đồng Xuân. ¿Vienes?
   pron.es: thư↑ băi✓ toi→ di→ chơ↓ dong→ suơn→. aiñ→ cò↑ di→ jong→?
+  en: On Saturday I'm going to Chợ Đồng Xuân. Are you coming?
+  pron.en: tʰư↑ băï✓ tohï→ dee→ chơ↓ dohng→ swơn→. aïñ→ kO↑ dee→ χohng→?
   refs: 10 12
 - Đi! Chúng ta ăn phở ở chợ nhé?
   es: ¡Voy! ¿Comemos pho en el mercado, vale? (¡ir! nosotros comer pho en mercado ¿vale?)
   pron.es: di→! chung↑ ta→ ăn→ fơ✓ ơ✓ chơ↓ ñè↑?
+  en: I'm coming! Let's eat phở at the market, OK (go! we eat phở at market OK)?
+  pron.en: dee→! choong↑ ta→ ăn→ fơ✓ ơ✓ chơ↓ ñeh↑?
   refs: 8 13
 - Không phở! Ở chợ, chúng ta ăn xoài.
   es: ¡Nada de pho! En el mercado comemos mangos.
   pron.es: jong→ fơ✓! ơ✓ chơ↓, chung↑ ta→ ăn→ suai→.
+  en: No phở! At the market we eat mangoes.
+  pron.en: χohng→ fơ✓! ơ✓ chơ↓, choong↑ ta→ ăn→ swaï→.
   refs: 10
 
 notes.es:
@@ -1059,31 +1733,125 @@ Días: thứ hai (lunes), thứ ba, thứ tư, thứ năm, thứ sáu, thứ b�
 
 Iban a por phở bò y acabaron con xoài. Semana cerrada: mañana, lección 15.
 
+notes.en:
+Two weeks done. The six tones are no longer new: your ear starts to know them before you look at the mark, though some still catch you out. This week brought address by age (anh, chị, em), the numbers to twenty and the first plans. Nothing new here: it is all put in order.
+
+1. Tones and special signs (lessons 1 to 13). The six tones do not change; this week added new sounds. Same arrow, same row.
+
+| Mark | Name | Arrow | Row | New examples this week |
+|---|---|---|---|---|
+| (none) | ngang | → | upper | ăn, đi, xa, mai, em, anh |
+| à | huyền | → | lower | bò, bằng, phòng, rồi, tuần |
+| á | sắc | ↑ | upper | thích, lắm, quán, cuối, nhé |
+| ả | hỏi | ✓ | lower | phở, thẳng, phải, rảnh, chủ, khỏe, ngủ |
+| ã | ngã | ✓ | upper | rẽ, cũng, lỗi |
+| ạ | nặng | ↓ | lower | một, rộng, học, bận, định, chị |
+
+Special signs this week (lesson 7's still hold):
+
+| Sign | How it sounds | Examples |
+|---|---|---|
+| ph | the f of fish | phở → fơ✓ |
+| kh | χ, as in Scottish loch | khỏe → χweh✓ |
+| th | tʰ, a t with a puff of air | thẳng → tʰăng✓; thích → tʰeek↑ |
+| nh at the end | ï then ñ, as in aïñ | anh → aïñ→; nhanh → ñaïñ→ |
+| nh at the start | ñ, the ny of canyon | nhà → ña→; nhật → ñơt↓ |
+| gi | z, the z of zoo, with ươ | giường → zương→ |
+| ư | oo with the lips spread, as for ee | thứ → tʰư↑; nhưng → ñưng→ |
+| ơ / â | the vowel of British bird, no r | phở → fơ✓; bận → bơn↓ (â is short) |
+| o open | O, the aw of law said short | bò → bO→; con → kOn→; học → hOk↓ |
+| ô | oh, the o of go held still | bốn → bohn↑; tối → tohï↑ |
+| e open | eh, the e of bed | em → ehm→; xe → seh→; mèo → mehw→ |
+| ươ | ư gliding into ơ | mươi → mươï→; giường → zương→ |
+
+2. Address by age: anh, chị, em, ông, cô, bà (lessons 1, 5, 8, 10, 12).
+
+| Word | Used with | As "you", "he, she", "I" |
+|---|---|---|
+| ông | an older man | "you" (sir) |
+| bà | an older woman | "you" (madam); bà ấy = "she" |
+| cô | a younger or middle-aged woman | "you" (miss); cô ấy = "she" |
+| anh | a man of about your age, or a little older | "you"; "I" when you are the older of the two |
+| chị | a woman of about your age, or a little older | "you"; like anh, "I" when you are the older |
+| em | someone younger | "you"; "I" when you are the younger |
+| tôi | (the speaker) | "I" (neutral, shows no age) |
+
+The pair anh and em (or chị and em) shows who is older: the older one says anh or chị of himself or herself and em to the other, and the younger says em of herself and anh or chị to the older.
+
+3. Vâng and dạ (lessons 1, 5, 12). In the north vâng is the usual polite "yes"; dạ is also used, mostly to elders or to answer a call. In the south dạ is the everyday word. This week vâng came back (lesson 12).
+
+4. Classifiers cái and con (lesson 9).
+
+| Classifier | For | Example |
+|---|---|---|
+| cái | things | hai cái giường (two beds); một cái của tôi (one of mine) |
+| con | animals | con mèo (a cat) |
+
+Một cái is "one" or "one of them": the classifier carries the number. With a number the classifier goes in: hai cái giường.
+
+5. Numbers một to hai mươi (lessons 8 to 11), in words. Say them aloud:
+
+| | | | |
+|---|---|---|---|
+| một | hai | ba | bốn |
+| năm | sáu | bảy | tám |
+| chín | mười | mười một | mười hai |
+| mười ba | mười bốn | mười lăm | mười sáu |
+| mười bảy | mười tám | mười chín | hai mươi |
+
+Note: fifteen is mười lăm, not mười năm (which means "ten years"). Mươi marks the tens: hai mươi is twenty.
+
+6. Place and direction (lessons 5, 6, 10). Ở + place: ở đâu? (where?), ở Hà Nội (in Hanoi), ở gần đây (near here). Gần and xa are "near" and "far". For the way: đi thẳng (straight on), rẽ trái (turn left), rẽ phải (turn right). Rồi is "then", in a sequence.
+
+7. Verbs of this week, and the days (lessons 3, 8, 12, 13).
+
+| Word | Use | Example |
+|---|---|---|
+| thích | to like | Anh có thích phở không? Thích lắm. |
+| muốn | would like (+ verb) | Em muốn đi. |
+| phải | have to (+ verb) | Em phải học. |
+| định | plan, intend (+ verb) | Tôi định ngủ. |
+| đi + verb | go and do | đi ăn, đi làm, đi chơi |
+
+Days: thứ hai (Monday), thứ ba (Tuesday), thứ tư (Wednesday), thứ năm (Thursday), thứ sáu (Friday), thứ bảy (Saturday), chủ nhật (Sunday).
+
+They set out for phở bò and ended up with mangoes.
+
 == 15 A1
 numeral: Bài thứ mười lăm
 title: Gia đình nhỏ nhỉ!
 title.es: ¡Qué familia tan pequeña!
+title.en: What a small family, isn't it!
 voices: m f m f m f m f m
 
 dialogue:
 - Đây là bố tôi. Ông ấy kể chuyện hay. Tối nào chúng tôi cũng ngồi nghe, và ông rất vui.
   es: Este es mi padre. Él cuenta bien las historias. Todas las noches nos sentamos a escucharlo, y él está muy contento. (aquí es padre yo. él contar historia bien)
+  en: This is my father. He tells stories well. Every night we sit and listen, and he is very happy (this is father I. he tell story well).
 - Còn người này?
   es: ¿Y esta persona?
+  en: And this person?
 - Đây là mẹ tôi. Còn đây là em gái tôi.
   es: Esta es mi madre. Y esta es mi hermana menor. (aquí es madre yo. y aquí es hermana-menor yo)
+  en: This is my mother. And this is my younger sister (this is mother I. and this is younger sister I).
 - Anh có mấy anh chị em?
   es: ¿Cuántos hermanos tienes? (hermano mayor hay cuántos hermano-mayor hermana-mayor hermano-menor)
+  en: How many siblings do you have (you have how many siblings)?
 - Tôi có hai em: một em gái, một em trai. Hai em tôi đều sống ở Hà Nội. Chúng tôi hay ăn cơm với nhau.
   es: Tengo dos hermanos menores: una hermana y un hermano. Los dos viven en Hanói. Solemos comer juntos. (yo hay dos hermanos menores: una hermana-menor, un hermano-menor. los dos ambos vivir en Hanói. nosotros a menudo comer juntos)
+  en: I have two younger siblings: a younger sister and a younger brother. Both of them live in Hanoi. We often have meals together (I have two younger: one younger sister, one younger brother. both of them live Hanoi. we often eat meal together).
 - Gia đình nhỏ nhỉ!
   es: ¡Qué familia tan pequeña, eh! (familia pequeña ¿eh!)
+  en: What a small family, isn't it (family small isn't it)!
 - Nhỏ?
   es: ¿Pequeña?
+  en: Small?
 - Còn bố anh có mấy anh chị em?
   es: ¿Y tu padre cuántos hermanos tiene? (y padre hermano mayor hay cuántos hermano-mayor hermana-mayor hermano-menor)
+  en: And how many siblings does your father have (and father you have how many siblings)?
 - Bố tôi có chín anh chị em!
   es: ¡Mi padre tiene nueve hermanos! (padre yo hay nueve hermano-mayor hermana-mayor hermano-menor)
+  en: My father has nine siblings! (father I have nine siblings)
 
 notes.es:
 1. Bố: padre. Mẹ: madre. En el norte estas son las formas habituales; la nota de cultura dice cómo suenan en el sur. Đây là bố tôi = este es mi padre (của no hace falta con parentesco cercano: bố tôi, mẹ tôi, como nhà tôi en la lección 6).
@@ -1095,56 +1863,88 @@ notes.es:
 7. Nhỉ: ¿eh? / ¿verdad? (partícula al final, busca acuerdo, más suave que nhé de la lección 13). Gia đình nhỏ nhỉ! = ¡qué familia tan pequeña, eh! Gia đình: familia.
 8. Chín: nueve (el número ya asomó en la lista de la lección 11; aquí lo usas de verdad). El giro: la familia de él es pequeña… la de su padre, no.
 
+notes.en:
+1. Bố is "father" and mẹ is "mother". These are the northern words; the culture note gives the southern ones. Đây là bố tôi is "this is my father". Close family needs no của (of) between the words: bố tôi, mẹ tôi, as in nhà tôi (my house, lesson 6).
+2. Kể chuyện is "to tell stories" (kể is "tell", chuyện is "story" or "matter"). Ông ấy kể chuyện hay is "he tells stories well". Ông ấy is "he" for an older man, said about him, not to him.
+3. Em gái is "younger sister" and em trai is "younger brother". Gái and trai mark the sex; em marks that the person is younger than the speaker. Anh chị em is the whole group of brothers and sisters, older and younger, not split by sex: Anh có mấy anh chị em? is "How many siblings do you have?"
+4. Có here means "have" (you met it as "there is" in Có bốn phòng, lesson 9). The verb never changes for the person: tôi có, bố tôi có. English changes "have" to "has" for he, she and it.
+5. Mấy means "how many" and goes before its noun, as in Có mấy phòng? (lesson 9). Here it counts people: mấy anh chị em.
+6. Đều means "both" with two people and "all" with more: Hai em tôi đều sống ở Hà Nội is "both of my younger siblings live in Hanoi". Sống ở is "live in".
+7. Nhỉ at the end asks the listener to agree: "isn't it?". Gia đình nhỏ nhỉ! is "What a small family, isn't it!" Gia đình is "family".
+8. Chín is "nine". The number came up in the list of lesson 11, and here it is used in a sentence. The twist: his family is small, his father's is not.
+
 ex1:
 - Đây là em trai tôi.
   es: Este es mi hermano menor.
+  en: This is my younger brother.
 - Tôi có một em trai.
   es: Tengo un hermano menor.
+  en: I have one younger brother.
 - Chị có mấy em?
   es: ¿Cuántos hermanos menores tienes?
+  en: How many younger siblings do you have?
 - Gia đình tôi nhỏ.
   es: Mi familia es pequeña.
+  en: My family is small.
 - Mẹ tôi kể chuyện hay.
   es: Mi madre cuenta bien las historias.
+  en: My mother tells stories well.
 
 ex2:
 - Em [gái] tôi sống ở Hà Nội.
   es: Mi hermana menor vive en Hanói.
+  en: My younger sister lives in Hanoi.
 - Gia đình tôi có [bốn] người.
   es: Mi familia tiene cuatro personas.
+  en: My family has four people.
 - Mẹ anh có [mấy] em gái?
   es: ¿Cuántas hermanas menores tiene tu madre?
+  en: How many younger sisters does your mother have?
 - Em trai tôi [và] em gái tôi [đều] ở nhà.
   es: Mi hermano y mi hermana están los dos en casa.
+  en: My younger brother and my younger sister are both at home.
 - Nhà bố tôi rộng [nhỉ]!
   es: ¡Qué grande es la casa de mi padre, eh!
+  en: My father's house is big, isn't it!
 
 culture.es:
 En el norte se dice bố y mẹ para padre y madre. En el sur lo habitual es ba y má (mismas personas, otras palabras). Si oyes ba / má en una película sureña, es exactamente «papá / mamá». En Hanói, con la foto familiar en la mano, oirás bố tôi, mẹ tôi.
+
+culture.en:
+In the north bố and mẹ mean father and mother. In the south the usual words are ba and má: the same people, other words. If you hear ba or má in a film set in the south, it means exactly "Dad" or "Mum". In Hanoi, with the family photo in your hand, you will hear bố tôi and mẹ tôi.
 
 == 16 A1
 numeral: Bài thứ mười sáu
 title: Xin lỗi chị ạ!
 title.es: ¡Perdón, chị!
+title.en: I'm sorry!
 voices: f m f m f m f f
 
 dialogue:
 - Anh gọi tôi là em à?
   es: ¿Me estás llamando em? (hermano mayor llamar yo es hermana-menor ¿eh?)
+  en: Are you calling me em (you call me is em eh)?
 - Dạ… vâng. Em tưởng chị bằng tuổi em. Em không biết ạ.
   es: Eh… sí. Yo creía que tenías mi edad. No lo sabía. (yo creer que tú igual edad yo)
+  en: Er… yes. I thought you were my age. I didn't know (I think you same age I).
 - Tôi lớn tuổi hơn anh. Anh phải gọi tôi là chị. Tôi hơn anh hai tuổi. Lần sau nhớ gọi đúng nhé.
   es: Soy mayor que tú. Tienes que llamarme chị. Te llevo dos años. La próxima vez, acuérdate de llamarme bien. (yo grande edad más hermano mayor. hermano mayor deber llamar yo es hermana mayor. yo más hermano mayor dos edad)
+  en: I'm older than you. You have to call me chị. I'm two years older than you. Next time, remember to use the right word, OK?
 - Xin lỗi chị ạ!
   es: ¡Perdón, chị! (pedir perdón hermana mayor ạ)
+  en: I'm sorry!
 - Không sao. Đừng lo, chị không phiền đâu.
   es: No pasa nada. No te preocupes, no me molesta.
+  en: No problem. Don't worry, I don't mind at all.
 - Vâng. Em gọi chị là chị. Em nhớ rồi ạ.
   es: Sí. Yo te llamo chị. Ya lo tengo claro. (sí. hermano menor llamar hermana mayor es hermana mayor)
+  en: Yes. I'll call you chị. I've got it.
 - Chị đặt nước rồi. Trời nóng, chờ vài phút nhé. Em ngồi đây đi.
   es: Ya he pedido agua. Hace calor, espera unos minutos, ¿vale? Siéntate aquí. (yo pedir agua ya. tiempo caliente, esperar unos minutos nhé)
+  en: I've already ordered water. It's hot, wait a few minutes, OK? Sit here, go on.
 - Em uống gì?
   es: ¿Qué bebes? (hermano menor beber qué)
+  en: What will you drink (you drink what)?
 
 notes.es:
 1. Gọi … là + palabra de parentesco: llamar a alguien «…». Anh gọi tôi là em = me llamas em. Gọi: llamar / decirle a alguien. Es la forma de fijar el tratamiento (ông, cô en la lección 1; anh en la 8; chị en la 10; em en la 12).
@@ -1155,63 +1955,99 @@ notes.es:
 6. Dạ y vâng (lección 5): sí cortés. Dạ suena más deferente; él titubea (Dạ… vâng.) porque acaba de equivocarse. El giro: en cuanto acepta ser em, ella ya le dice em (Em uống gì?).
 7. Đặt: pedir (đặt nước = pedir agua). Chờ: esperar. Vài: unos pocos (chờ vài phút = espera unos minutos).
 
+notes.en:
+1. Gọi … là with a kinship word means "call someone …": Anh gọi tôi là em is "you call me em", literally "you call me is em". This is how an address word is set: ông and cô in lesson 1, anh in lesson 8, chị in lesson 10, em in lesson 12.
+2. À at the end of a question shows surprise or a check: Anh gọi tôi là em à? is "Are you calling me em?", said in surprise.
+3. Lớn tuổi is "older in age", and hơn is "than": Tôi lớn tuổi hơn anh is "I'm older than you". The older one is anh or chị, the younger is em, whoever is speaking. Here she is chị, and he becomes em.
+4. Ạ at the end of a sentence shows respect to someone older. English has no word for it. Xin lỗi chị ạ! is "I'm sorry", said with respect. It goes with chị, anh, ông, bà or cô, not with friends of your own age.
+5. Không sao is "no problem", the usual answer to "sorry". Lesson 1 has the fuller Không sao cả.
+6. Dạ is first heard in this lesson; vâng (lesson 1) is also a polite "yes", and dạ sounds more deferential. He hesitates (Dạ… vâng) because he has just got it wrong. The twist: as soon as he accepts being em, she calls him em (Em uống gì?).
+7. Đặt is "order" (đặt nước is "order water"). Chờ (lesson 1) is "wait", and vài is "a few": chờ vài phút is "wait a few minutes".
+
 ex1:
 - Chị lớn tuổi hơn em.
   es: Eres mayor que yo.
+  en: You're older than me.
 - Em phải gọi anh ấy là anh.
   es: Tienes que llamarle anh a él.
+  en: I have to call him anh.
 - Xin lỗi chị, em phải đi!
   es: ¡Perdón, chị, tengo que irme!
+  en: Sorry, I have to go!
 - Không sao. Em gọi anh là anh.
   es: No pasa nada. Yo te llamo anh.
+  en: No problem. I'll call you anh.
 - Chị gọi anh ấy là em à?
   es: ¿Llamas em a él?
+  en: Are you calling him em?
 
 ex2:
 - Em [gọi] anh ấy là anh, [phải] không?
   es: Tú le llamas anh, ¿verdad?
+  en: You call him anh, right?
 - Chị Hoa lớn tuổi [hơn] tôi.
   es: Hoa es mayor que yo.
+  en: Hoa is older than me.
 - Tôi phải gọi chị ấy là [chị].
   es: Tengo que llamarla chị.
+  en: I have to call her by the word for a woman a little older than me.
 - Em xin lỗi anh Nam [ạ].
   es: Perdón, anh Nam.
+  en: I'm sorry, Nam (to a man a little older).
 - Em mệt, nhưng không [sao].
   es: Estoy cansada, pero no pasa nada.
+  en: I'm tired, but it's no problem.
 
 culture.es:
 Equivocarse con anh / chị / em es el error clásico del aprendiz: tratas de em a alguien un poco mayor, o de chị a quien es menor. En Vietnam la gente lo corrige con una sonrisa, no con enfado. Gọi tôi là chị no es vanidad: es poner en su sitio la edad, que organiza todo el trato.
 
+culture.en:
+Mixing up anh, chị and em is the classic mistake of a learner: you call someone a little older em, or call someone younger chị. In Vietnam people correct it with a smile, not with annoyance. Insisting on being called chị is not vanity: it puts age in its place, and age organises all the address.
+
 aside.es:
 Ya vas por la tercera semana. Las palabras de parentesco (anh, chị, em…) te van a resultar raras un tiempo: es normal. No las memorices en lista; úsalas en cada diálogo y el oído irá eligiendo solo.
+
+aside.en:
+You are already in your third week. Kinship words such as anh, chị and em will feel strange for a while, and that is normal. Don't learn them as a list: use them in each dialogue, and your ear will start choosing them on its own.
 
 == 17 A1
 numeral: Bài thứ mười bảy
 title: Cửa hàng mở rồi!
 title.es: ¡La tienda ya está abierta!
+title.en: The shop's already open!
 voices: f m f m f m f m f m
 
 dialogue:
 - Buổi sáng đẹp nhỉ! Tôi thích đi chợ vào buổi sáng.
   es: ¡Qué buena mañana, eh! Me gusta ir al mercado por la mañana. (parte-del-día mañana bonita ¿eh!)
+  en: What a lovely morning, isn't it! I like going to the market in the morning.
 - Bây giờ là mấy giờ?
   es: ¿Qué hora es? (ahora es cuántas hora)
+  en: What time is it (now is how many hours)?
 - Tám giờ kém mười. Còn sớm lắm.
   es: Las ocho menos diez. Todavía es muy temprano. (ocho hora menos diez)
+  en: Ten to eight. It's still very early.
 - Cửa hàng mở lúc mấy giờ?
   es: ¿A qué hora abre la tienda? (tienda abrir a cuántas hora)
+  en: What time does the shop open (shop open at how many hours)?
 - Lúc tám giờ. Đúng giờ lắm.
   es: A las ocho. Muy puntual. (a ocho hora)
+  en: At eight o'clock. Very punctual.
 - Vậy còn mười phút. Tôi đợi ở đây một lát. Không sao, tôi đợi được.
   es: Entonces quedan diez minutos. Espero aquí un momento. No pasa nada, puedo esperar. (así aún diez minuto. yo esperar aquí un momento)
+  en: Then there are ten minutes left. I'll wait here for a moment. No problem, I can wait.
 - Đồng hồ anh chậm! Anh xem lại đi.
   es: ¡Tu reloj va atrasado! Mira otra vez. (reloj hermano mayor lento. hermano mayor mirar lại ir)
+  en: Your watch is slow! Have another look.
 - Vậy à? Tôi không biết đồng hồ tôi chậm. Tôi hay xem nó buổi sáng.
   es: ¿Ah, sí? No sabía que mi reloj iba atrasado. Lo miro cada mañana. (así ¿eh? yo no saber reloj yo lento)
+  en: Is that so? I didn't know my watch was slow. I often look at it in the morning.
 - Bây giờ là tám giờ mười.
   es: Ahora son las ocho y diez. (ahora es ocho hora diez)
+  en: It's ten past eight now.
 - Cửa hàng mở rồi!
   es: ¡La tienda ya está abierta! (tienda abrir ya)
+  en: The shop's already open!
 
 notes.es:
 1. Bây giờ: ahora. Mấy giờ?: ¿qué hora? Bây giờ là mấy giờ? = ¿qué hora es? Giờ: hora.
@@ -1223,60 +2059,94 @@ notes.es:
 7. Rồi después del verbo: ya (lo viste en la secuencia đi thẳng, rồi rẽ trái de la lección 10; aquí cierra la acción: mở rồi = ya ha abierto). El giro: creía que faltaban diez minutos… y la tienda ya está abierta.
 8. Buổi sáng: la mañana (buổi = parte del día). Buổi sáng đẹp nhỉ! = ¡qué buena mañana, eh!
 
+notes.en:
+1. Bây giờ is "now". Bây giờ là mấy giờ? is "What time is it?", literally "now is how many hours". Giờ is "hour" or "o'clock".
+2. In the north "to", in telling the time, is kém: tám giờ kém mười is "ten to eight". "Half past" is rưỡi: tám giờ rưỡi is "half past eight". The minutes come after the hour: tám giờ mười is "ten past eight". Phút (minute) is in lesson 10.
+3. Cửa hàng is "shop" and mở is "open" (the verb). Lúc with a time is "at": Cửa hàng mở lúc mấy giờ? is "What time does the shop open?", and lúc tám giờ is "at eight o'clock".
+4. Vậy is "then" here. Còn with a time means "left": vậy còn mười phút is "then there are ten minutes left".
+5. Đợi means "wait", as chờ does (lesson 1). Một lát is "a moment", and lát is a short while: Tôi đợi ở đây một lát is "I'll wait here for a moment".
+6. Đồng hồ is "watch" or "clock". Chậm is "slow", the opposite of nhanh (lesson 11), "fast": đồng hồ anh chậm is "your watch is slow".
+7. Rồi after a verb means "already", the action now done: mở rồi is "already open". In lesson 10 the same word in đi thẳng, rồi rẽ trái meant "then"; the place in the sentence shows which. The twist: he thought there were ten minutes left, and the shop is already open.
+8. Buổi sáng is "the morning": buổi means "part of the day", as in chào buổi sáng (lesson 1). Buổi sáng đẹp nhỉ! is "What a lovely morning, isn't it!"
+
 ex1:
 - Bây giờ là chín giờ rưỡi.
   es: Ahora son las nueve y media.
+  en: It's half past nine now.
 - Chợ mở lúc năm giờ.
   es: El mercado abre a las cinco.
+  en: The market opens at five.
 - Đồng hồ tôi chậm năm phút.
   es: Mi reloj atrasa cinco minutos.
+  en: My watch is five minutes slow.
 - Vậy còn hai mươi phút.
   es: Entonces quedan veinte minutos.
+  en: Then there are twenty minutes left.
 - Cửa hàng mở lúc tám giờ kém mười.
   es: La tienda abre a las ocho menos diez.
+  en: The shop opens at ten to eight.
 
 ex2:
 - Chợ mở lúc [mấy] giờ?
   es: ¿A qué hora abre el mercado?
+  en: What time does the market open?
 - Chín giờ [kém] năm.
   es: Las nueve menos cinco.
+  en: Five to nine.
 - Quán phở [mở] lúc bảy giờ.
   es: El puesto de pho abre a las siete.
+  en: The phở stall opens at seven.
 - [Lúc] chín giờ, anh đi chợ.
   es: A las nueve vas al mercado.
+  en: At nine o'clock you go to the market.
 - Đồng hồ chị [nhanh] quá!
   es: ¡Tu reloj va muy adelantado!
+  en: Your watch is so fast!
 
 culture.es:
 En Hanói muchas tiendas y quán abren temprano (hacia las siete o las ocho) y a mediodía cierran un rato para comer. Por la tarde vuelven a abrir. Si llegas a las ocho menos diez a una tienda que abre a las ocho, a veces el dueño ya está dentro… y tu reloj, no.
+
+culture.en:
+In Hanoi many shops and stalls open early, around seven or eight, and at midday many close for a while to eat. They open again in the afternoon. If you arrive at ten to eight at a shop that opens at eight, the owner is sometimes already inside, and your watch is the one that is wrong.
 
 == 18 A1
 numeral: Bài thứ mười tám
 title: Theo bụng tôi
 title.es: Según mi estómago
+title.en: Going by my stomach
 voices: m f m f f m f m f m
 
 dialogue:
 - Trời lạnh, mấy giờ rồi nhỉ? Tôi quên mang áo rồi.
   es: Hace frío, ¿qué hora es ya, eh? Olvidé traer la ropa de abrigo. (tiempo frío, cuántas hora ya ¿eh?)
+  en: It's cold. What time is it already, I wonder? I've forgotten to bring a jacket (weather cold, how many hours already isn't it?).
 - Đồng hồ nào đúng?
   es: ¿Qué reloj da la hora bien? (reloj cuál correcto)
+  en: Which clock is right (clock which right)?
 - Đồng hồ treo tường đúng. Nó treo dưới cửa sổ. Cả nhà đều thấy nó.
   es: El reloj de pared da bien. Está colgado debajo de la ventana. Toda la familia lo ve. (reloj colgar pared correcto. él colgar debajo ventana)
+  en: The wall clock is right. It hangs below the window. The whole family sees it (clock hang wall right. it hang below window).
 - Điện thoại tôi chậm năm phút. Tôi hay quên chỉnh giờ lại.
   es: Mi teléfono atrasa cinco minutos. Siempre se me olvida ponerlo en hora. (teléfono yo lento cinco minuto)
+  en: My mobile is five minutes slow. I often forget to reset the time (mobile I slow five minutes).
 - Tôi ghét đồng hồ chậm!
   es: ¡Odio los relojes atrasados! (yo odiar reloj lento)
+  en: I hate slow clocks (I hate clock slow)!
 - Thì theo đồng hồ treo tường. Nhìn nó là biết giờ.
   es: Entonces nos guiamos por el de pared. Con mirarlo basta para saber la hora. (entonces según reloj colgar pared)
+  en: Then go by the wall clock. Look at it and you'll know the time (then by clock hang wall).
 - Anh theo đồng hồ nào?
   es: ¿Tú te guías por qué reloj? (hermano mayor según reloj cuál)
+  en: Which clock do you go by (you by clock which)?
 - Tôi theo bụng! Bụng tôi luôn đúng.
   es: ¡Yo me guío por el estómago! Mi estómago siempre acierta. (yo según estómago)
+  en: I go by my stomach! My stomach is always right (I by stomach).
 - Bụng đúng à?
   es: ¿El estómago da bien? (estómago correcto ¿eh?)
+  en: Your stomach's right, is it (stomach right eh)?
 - Lúc nào cũng đói. Lúc nào cũng muốn ăn trưa!
   es: Siempre tiene hambre. ¡Siempre quiere comer! (cualquier momento también hambre. cualquier momento también querer comer mediodía)
+  en: It's always hungry. It always wants lunch (any moment also hungry. any moment also want eat midday)!
 
 notes.es:
 1. Trời lạnh: hace frío (lạnh = frío; trời = el tiempo). Dưới: debajo de (dưới cửa sổ = debajo de la ventana). Ghét: odiar (tôi ghét = yo odio).
@@ -1287,53 +2157,81 @@ notes.es:
 6. Bụng: barriga / estómago. Đói: tener hambre. Ăn trưa: comer (al mediodía) / almorzar. Trưa = mediodía.
 7. Lúc nào cũng: siempre / en cualquier momento (lúc nào = en qué momento; cũng = también, y juntos dan «siempre»). El giro: da igual el reloj; el estómago marca mediodía todo el día.
 
+notes.en:
+1. Trời lạnh is "it's cold", literally "the weather cold"; trời is "the weather" or "the sky". Dưới is "below" or "under": dưới cửa sổ is "below the window". Ghét is "hate": tôi ghét is "I hate".
+2. Nào after a noun means "which", out of several: đồng hồ nào đúng? is "which clock is right?" The same pattern came in phòng nào (lesson 9) and người nước nào (lesson 4).
+3. Đúng is "right", the correct time. Chậm is "slow" (lesson 17), and nhanh (lesson 11) is "fast" for a clock. Đồng hồ treo tường is "wall clock", literally "clock hung on the wall".
+4. Điện thoại is "mobile" (American: "cell phone"). Điện thoại tôi chậm năm phút is "my mobile is five minutes slow".
+5. Thì at the start of a reply means "then": Thì theo đồng hồ treo tường is "then go by the wall clock". Theo is "go by" or "according to".
+6. Bụng is "stomach", or "belly" in everyday talk. Đói is "hungry". Trưa is "midday", and ăn trưa is "have lunch".
+7. Lúc nào cũng is "always": lúc nào is "at what time", and cũng (lesson 4, "too") turns the pair into "always". The twist: it does not matter which clock is right, because his stomach says lunchtime all day.
+
 ex1:
 - Điện thoại này đúng.
   es: Este teléfono da bien la hora.
+  en: This mobile is right.
 - Điện thoại chị nhanh năm phút.
   es: Tu teléfono adelanta cinco minutos.
+  en: Your mobile is five minutes fast.
 - Thì theo điện thoại tôi.
   es: Entonces nos guiamos por mi teléfono.
+  en: Then go by my mobile.
 - Bụng tôi đói quá!
   es: ¡Tengo mucha hambre!
+  en: My stomach is so hungry!
 - Em lúc nào cũng mệt.
   es: Siempre estoy cansada.
+  en: I'm always tired.
 
 ex2:
 - Điện thoại [nào] nhanh?
   es: ¿Qué teléfono va adelantado?
+  en: Which mobile is fast?
 - Đồng hồ nhà tôi [treo] dưới cửa sổ.
   es: El reloj de mi casa cuelga debajo de la ventana.
+  en: The clock in my house hangs below the window.
 - Đồng hồ treo tường [nhanh] hai phút.
   es: El reloj de pared va dos minutos adelantado.
+  en: The wall clock is two minutes fast.
 - [Thì] ăn trưa [theo] điện thoại tôi.
   es: Entonces comemos según mi teléfono.
+  en: Then have lunch by my mobile.
 - Bụng tôi [đói], tôi muốn [ăn] cơm.
   es: Tengo hambre, quiero comer arroz.
+  en: My stomach is hungry, I want to have a meal.
 
 == 19 A1
 numeral: Bài thứ mười chín
 title: Một cốc, một việc
 title.es: Una taza por tarea
+title.en: One cup, one task
 voices: m f m f m f m f
 
 dialogue:
 - Hôm nay nhiều việc quá! Sáng nay tôi phải ký hai tờ giấy. Tôi chưa kịp ăn sáng nữa.
   es: ¡Hoy hay demasiado trabajo! Esta mañana tengo que firmar dos documentos. Ni siquiera he desayunado todavía. (hoy mucho trabajo demasiado. mañana-hoy yo deber firmar dos hoja papel)
+  en: There's so much work today! This morning I have to sign two sheets of paper. I haven't had time for breakfast yet (today much work too much. morning today I must sign two sheet paper).
 - Anh làm mấy việc? Việc nào gấp?
   es: ¿Cuántas tareas haces? ¿Cuál es la más urgente? (hermano mayor hacer cuántas tarea. tarea cuál urgente)
+  en: How many tasks are you doing? Which task is urgent (you do how many tasks. task which urgent)?
 - Ba việc. Chưa xong việc nào. Trưởng phòng muốn xong trước trưa. Ký giấy trước đã.
   es: Tres. Aún no he terminado ninguna. El jefe de departamento quiere todo antes del mediodía. Primero, firmar los papeles. (tres tarea. aún-no terminar tarea cuál. jefe departamento querer terminar antes mediodía)
+  en: Three. I haven't finished any yet. The head of department wants them finished before midday. I'll sign the papers first.
 - Uống cà phê đi. Nghỉ một chút đi. Chỉ mười phút thôi.
   es: Toma un café. Descansa un poco. Solo diez minutos. (beber café ir. descansar un poco ir)
+  en: Go on, have a coffee. Take a short break. It's only ten minutes.
 - Không kịp. Tôi còn phải nhắn cho khách. Khách đang đợi tin tôi.
   es: No me da tiempo. Todavía tengo que mandar un mensaje a un cliente. El cliente espera mi respuesta. (no alcanzar. yo aún tener que mandar mensaje a cliente)
+  en: I haven't got time. I still have to send a message to a client. The client is waiting for word from me.
 - Không kịp? Anh uống ba cốc rồi!
   es: ¿No te da tiempo? ¡Ya te has tomado tres tazas! (no alcanzar? hermano mayor beber tres vaso ya)
+  en: No time? You've already had three cups (you drink three cup already)!
 - Ba cốc?
   es: ¿Tres tazas?
+  en: Three cups?
 - Một cốc, một việc!
   es: ¡Una taza por tarea! (un vaso, una tarea)
+  en: One cup, one task!
 
 notes.es:
 1. Hôm nay: hoy. (Nay lo viste en tối nay, lección 13; hôm nay es el día de hoy entero.)
@@ -1345,58 +2243,91 @@ notes.es:
 7. Kịp: llegar a tiempo / dar tiempo. Không kịp = no me da tiempo (para el café… o para lo que sea). Nhắn: mandar un mensaje (nhắn cho khách = mandarle un mensaje a un cliente).
 8. Cốc: vaso / taza (medida para bebidas, en el norte). Ba cốc cà phê = tres cafés. Un número + cốc + bebida. El giro: no le da tiempo a tomar un café… y ya lleva tres, uno por tarea.
 
+notes.en:
+1. Hôm nay is "today". Nay means "this", as in tối nay (lesson 13, "tonight").
+2. Sáng nay is "this morning". Ký is "sign". Tờ is the classifier for sheets of paper: hai tờ giấy is "two sheets of paper". English has the same idea in "a sheet of paper".
+3. Nhiều … quá: nhiều is "a lot", and quá after an adjective or noun means "so" or "too", as in rộng quá (lesson 9). Hôm nay nhiều việc quá! is "there's so much work today!" Việc is "work", "task" or "matter".
+4. Gấp is "urgent". Việc nào gấp? is "Which task is urgent?" Nào after a noun means "which", as in lesson 18.
+5. Chưa is "not yet" and xong is "finish": chưa xong is "not finished yet". After a negative, việc nào means "any task": chưa xong việc nào is "I haven't finished any task yet". Rồi is the opposite: uống ba cốc rồi is "already had three cups". Trưởng phòng is "head of department". Trước trưa is "before midday" (trưa, lesson 18).
+6. Cà phê is "coffee", from French café, one of the everyday words Vietnamese took from French. Uống cà phê đi: the đi at the end urges, as in Chúng ta đi ăn cơm đi! (lesson 8). Nghỉ một chút is "have a short break"; chút is "a little".
+7. Kịp means "in time": không kịp is "I haven't got time", that is, "I can't make it in time". Nhắn is "send a message": nhắn cho khách is "send a message to a client".
+8. Cốc is the measure for drinks in the north, translated "cup" in this lesson: ba cốc cà phê is "three cups of coffee". English has the same kind of measure: "a cup of tea". The twist: he has no time for a coffee, yet he has had three, one for each task.
+
 ex1:
 - Tuần này tôi nhiều việc.
   es: Esta semana tengo mucho trabajo.
+  en: I have a lot of work this week.
 - Em chưa xong việc này.
   es: Aún no he terminado esta tarea.
+  en: I haven't finished this task yet.
 - Chúng ta uống cà phê đi!
   es: ¡Vamos a tomar un café!
+  en: Let's have a coffee!
 - Chị uống hai cốc rồi.
   es: Ya te has tomado dos tazas.
+  en: You've already had two cups.
 - Tôi không kịp đi chợ.
   es: No me da tiempo de ir al mercado.
+  en: I haven't got time to go to the market.
 
 ex2:
 - Chị có [nhiều] việc [không]?
   es: ¿Tienes mucho trabajo?
+  en: Do you have a lot of work?
 - Bốn việc, tôi [xong] hai việc [rồi].
   es: Cuatro tareas, ya he terminado dos.
+  en: Four tasks, I've finished two already.
 - Tôi muốn uống [cà phê] sáng nay.
   es: Esta mañana quiero tomar café.
+  en: I want to have a coffee this morning.
 - Hôm nay tôi không [kịp] ăn trưa.
   es: Hoy no me da tiempo de almorzar.
+  en: I haven't got time to have lunch today.
 - Em uống bốn [cốc] nước rồi!
   es: ¡Ya has bebido cuatro vasos de agua!
+  en: You've already had four cups of water!
 
 culture.es:
 El café de Hanói es fuerte y corto. Cà phê đen es solo, bien cargado; cà phê sữa đá lleva leche condensada y hielo: dulce, frío y muy de la ciudad. Se pide «một cốc» en el quán; a menudo el filtro metálico (phin) gotea despacio sobre el vaso. No es un café para beber de prisa… aunque hoy él no tenga tiempo.
+
+culture.en:
+Hanoi coffee is strong. Cà phê đen is black; cà phê sữa đá has condensed milk and ice: sweet, cold and very typical of the city. At a stall you order một cốc, and often the metal filter (phin) drips slowly into the cup. It is not a coffee to drink in a hurry, even though he has no time today.
 
 == 20 A1
 numeral: Bài thứ hai mươi
 title: Ai nhớ tên phim?
 title.es: ¿Quién recuerda el título?
+title.en: Who remembers the name of the film?
 voices: m f m m f m f m f
 
 dialogue:
 - Ai nhớ tên phim? Phim đó về Hà Nội thì phải.
   es: ¿Quién recuerda el título de la película? Creo que va de Hanói. (quién recordar nombre película)
+  en: Who remembers the name of the film (who remember name film)? I think it's about Hanoi.
 - Tôi quên rồi, buồn quá.
   es: Yo ya lo he olvidado, qué pena. (yo olvidar ya, triste mucho)
+  en: I've forgotten it. How sad (I forget already, sad too much).
 - Tôi cũng vậy. Dạo này trí nhớ tôi kém lắm.
   es: Yo también. Últimamente tengo muy mala memoria. (yo también así)
+  en: Me too. My memory's very poor lately (I also so. lately memory I poor very).
 - Có một người Tây Ban Nha trong phim… anh ấy đóng vai chính. Anh ấy diễn rất hay.
   es: Hay un español en la película… él hace el papel principal. Actúa muy bien. (hay una persona España en película… él actuar papel principal)
+  en: There's a Spaniard in the film… he plays the lead. He acts very well (there is one person Spain in film… he play role main. he perform very good).
 - Tôi nhớ! Anh ấy nói tiếng Việt giỏi như người Hà Nội, nhỉ? Chắc anh ấy học lâu lắm.
   es: ¡Ya recuerdo! Él habla bien vietnamita como un hanoiano, ¿eh? Seguro que lo estudió mucho tiempo. (yo recordar! él hablar lengua Vietnam bien como persona Hà Nội ¿eh?)
+  en: I remember! He speaks Vietnamese as well as someone from Hanoi, doesn't he (he speak Vietnamese good like person Hanoi isn't it)? He must have studied for ages.
 - Giỏi thật?
   es: ¿De verdad que habla bien? (bien de-verdad?)
+  en: Is he really that good (good really)?
 - Thật! Tuyệt quá! Tôi đã nghe anh ấy nói rồi.
   es: ¡De verdad! ¡Genial! Ya lo he oído hablar. (de-verdad!)
+  en: Really! Brilliant! I've already heard him speak.
 - Anh ấy có nhớ tên phim không?
   es: ¿Él recuerda el título de la película? (él ¿hay recordar nombre película no?)
+  en: Does he remember the name of the film (he has remember name film no)?
 - Không. Anh ấy cũng quên rồi!
   es: No. ¡Él también lo ha olvidado! (no. él también olvidar ya)
+  en: No. He's forgotten it too!
 
 notes.es:
 1. Nhớ: recordar / acordarse. Quên: olvidar. Ai nhớ tên phim? = ¿quién recuerda el título? Tôi quên rồi = ya lo he olvidado. Tên: nombre / título. Phim: película.
@@ -1407,72 +2338,104 @@ notes.es:
 6. Một người Tây Ban Nha: un español (người + país, lección 4). Trong: en / dentro (xe máy … ngủ trong nhà tôi, lección 6). Đóng vai chính: hacer el papel principal (đóng = actuar; đóng phim = actuar en una película).
 7. El giro: el español de la película habla muy bien vietnamita… pero tampoco recuerda el título. Como ellos.
 
+notes.en:
+1. Nhớ is "remember" and quên is "forget". Ai nhớ tên phim? is "Who remembers the name of the film?" Tên is "name" or "title", and phim is "film".
+2. Rồi after a verb means "already": quên rồi is "I've already forgotten it". The contrast with chưa (lesson 19) is clean: chưa quên is "I haven't forgotten it yet". Rồi also meant "then" in lesson 10, in đi thẳng, rồi rẽ trái; the place in the sentence shows which.
+3. Buồn is "sad", and buồn quá is "how sad"; tiếc quá (lesson 12) was "what a pity". Tôi cũng vậy is "me too": vậy is "so" or "the same".
+4. Nói is "speak" or "say". Tiếng with a language name gives the language: tiếng Việt is "Vietnamese". Anh ấy nói tiếng Việt giỏi is "he speaks Vietnamese well". Giỏi is "good at" a skill, or "well".
+5. Thật is "really" or "truly". Giỏi thật? is "Is he really that good?" Thật! alone is "Really!" Tuyệt quá is "brilliant!"
+6. Người Tây Ban Nha is "a Spaniard": người with a country's name (người Việt Nam, lesson 4) means a person from that country. Trong is "in": it came in ngủ trong nhà tôi (lesson 6), and here trong phim is "in the film". Đóng vai chính is "play the lead": đóng is "play" a part, and đóng phim is "be in a film".
+7. The twist: the Spaniard in the film speaks Vietnamese very well, yet he cannot remember the title either, like the two friends.
+
 ex1:
 - Tôi nhớ tên anh ấy.
   es: Recuerdo su nombre.
+  en: I remember his name.
 - Chị quên tên phim rồi.
   es: Ya has olvidado el título de la película.
+  en: You've already forgotten the name of the film.
 - Em nói tiếng Việt giỏi.
   es: Hablas bien vietnamita.
+  en: You speak Vietnamese well.
 - Anh ấy giỏi thật!
   es: ¡Él es muy bueno de verdad!
+  en: He's really good!
 - Ai quên tên cô ấy?
   es: ¿Quién ha olvidado su nombre?
+  en: Who has forgotten her name?
 
 ex2:
 - Anh có [nhớ] tên quán phở không?
   es: ¿Recuerdas el nombre del puesto de pho?
+  en: Do you remember the name of the phở stall?
 - Tôi [quên] rồi.
   es: Yo ya lo he olvidado.
+  en: I've forgotten it.
 - Anh ấy nói [tiếng] Việt [giỏi].
   es: Él habla bien vietnamita.
+  en: He speaks Vietnamese well.
 - Quán này đẹp [thật]!
   es: ¡Qué bonito es este puesto, de verdad!
+  en: This stall is really pretty!
 - Em [cũng] quên tên quán rồi.
   es: Yo también he olvidado el nombre del puesto.
+  en: I've forgotten the stall's name too.
 
 == 21 A1
 kind: revision
 numeral: Bài thứ hai mươi mốt
 title: Ôn tập
 title.es: Repaso
+title.en: Revision
 
 dialogue:
 - Mấy giờ rồi chị ạ?
   es: ¿Qué hora es? (cuántas hora ya hermana-mayor ạ)
+  en: What time is it already?
   refs: 16 17
 - Mười hai giờ kém mười. Em đói à?
   es: Las doce menos diez. ¿Tienes hambre? (doce hora menos diez. hermano-menor hambre ¿eh?)
+  en: Ten to twelve. Are you hungry?
   refs: 16 17 18
 - Dạ, đói quá! Chị có đi ăn trưa không?
   es: ¡Sí, muchísima! ¿Vienes a comer? (dạ, hambre demasiado. hermana-mayor ¿hay ir comer mediodía no?)
+  en: Yes, I'm so hungry! Are you going for lunch?
   refs: 3 9 16 18
 - Chưa. Hôm nay chị nhiều việc quá.
   es: Todavía no. Hoy tengo demasiado trabajo. (aún-no. hoy yo mucho trabajo demasiado)
+  en: Not yet. I have so much work today.
   refs: 19
 - Chị xong mấy việc rồi?
   es: ¿Cuántas tareas has terminado ya? (hermana-mayor terminar cuántas tarea ya)
+  en: How many tasks have you finished already?
   refs: 9 19
 - Một việc. Còn hai việc.
   es: Una. Me quedan dos. (una tarea. aún dos tarea)
+  en: One. Two are left.
   refs: 17 19
 - Nhưng đồng hồ treo tường chậm. Theo điện thoại em, mười hai giờ rồi!
   es: Pero el reloj de pared va atrasado. ¡Según mi móvil, ya son las doce!
+  en: But the wall clock's slow. By my mobile, it's already twelve!
   refs: 11 17 18
 - Điện thoại em nhanh mười phút. Đồng hồ treo tường đúng.
   es: Tu móvil va diez minutos adelantado. El reloj de pared va bien. (teléfono tú rápido diez minuto. reloj colgar pared correcto)
+  en: Your mobile is ten minutes fast. The wall clock is right.
   refs: 11 18
 - Vậy theo bụng em, mười hai giờ rưỡi rồi!
   es: Pues según mi barriga, ¡ya son las doce y media! (así según barriga yo, doce hora y-media ya)
+  en: Then by my stomach, it's already half past twelve!
   refs: 17 18
 - Bụng em lúc nào cũng nhanh!
   es: ¡Tu barriga siempre va adelantada! (barriga hermano-menor cualquier momento también rápido)
+  en: Your stomach's always fast!
   refs: 11 18
 - Thôi, em đi ăn trưa nhé?
   es: Bueno, ¿me voy a comer, vale? (basta, yo ir comer mediodía ¿vale?)
+  en: Right, I'll go and have lunch, OK?
   refs: 8 13 18
 - Chị cũng đói rồi. Đi thôi!
   es: Yo también tengo hambre ya. ¡Vamos! (yo también hambre ya. ¡ir ya!)
+  en: I'm already hungry too. Let's go!
   refs: 6 8 18
 
 notes.es:
@@ -1563,43 +2526,147 @@ Nói tiếng Việt giỏi = hablar bien vietnamita. Giỏi / thật refuerzan.
 
 El reloj de pared iba bien; la barriga, cuarenta minutos adelantada. Semana cerrada: mañana, lección 22.
 
+notes.en:
+Three weeks done. This week was the family (bố, mẹ, em gái), the time (kém, rưỡi) and the pair chưa / rồi: not yet / already. It was also the first week without the figured line, and you have kept reading: the tones are starting to come through by ear. There is nothing new to learn here. If a chị or a chưa slips past, keep going: they come back in every dialogue.
+
+1. Address by age (lessons 1, 5, 8, 10, 12, 16). Full table, with three family words that no dialogue has used yet: chú, bác, cháu.
+
+| Word | Used with | As "you", "he, she", "I" |
+|---|---|---|
+| ông | an older man | "you" (sir); ông ấy = "he" |
+| bà | an older woman | "you" (madam); bà ấy = "she" |
+| cô | a younger or middle-aged woman | "you" (miss); cô ấy = "she" |
+| bác | someone older than your parents | "you" (very respectful) |
+| chú | a man younger than your parents (your father's younger brother) | "you", respectfully |
+| anh | a man of about your age, or a little older | "you"; "I" when you are the older of the two |
+| chị | a woman of about your age, or a little older | "you"; like anh, "I" when you are the older |
+| em | someone younger | "you" to the younger; "I" when you are the younger |
+| cháu | a grandchild, nephew or niece | "I" to an elder; "you" to a child |
+| tôi | the speaker | "I" (neutral, shows no age) |
+
+The pair anh/chị + em shows who is older. Bác, chú and cháu too set the age.
+
+2. Gọi … là / gọi … bằng; vâng, dạ, ạ (lessons 1, 16).
+
+Gọi tôi là chị is "call me chị". The age rule: the older one is anh or chị; the younger is em.
+
+| Form | Use |
+|---|---|
+| vâng | polite "yes" (north, the most usual) |
+| dạ | more deferential "yes"; to elders, or when answering |
+| ạ | respect at the end of a sentence (Xin lỗi chị ạ!) |
+
+3. Family words (lesson 15).
+
+| Word | Meaning |
+|---|---|
+| bố | father (north; south: ba) |
+| mẹ | mother (north; south: má) |
+| anh chị em | brothers and sisters, the whole group |
+| em gái / em trai | younger sister / younger brother |
+| gia đình | family |
+
+Có means "have": tôi có hai em is "I have two younger siblings". Mấy asks for the number: có mấy anh chị em? is "How many siblings do you have?"
+
+4. Clock time and lúc (lessons 17, 18).
+
+| Form | Example | Meaning |
+|---|---|---|
+| mấy giờ? | Bây giờ là mấy giờ? | What time is it? |
+| giờ + number | tám giờ | eight o'clock |
+| kém | tám giờ kém mười | ten to eight |
+| rưỡi | tám giờ rưỡi | half past eight |
+| phút | năm phút | five minutes |
+| lúc | mở lúc tám giờ | opens at eight |
+| còn + time | còn mười phút | ten minutes left |
+
+Đúng / chậm / nhanh of a clock: right / slow / fast. Theo means "by" or "according to". Đồng hồ treo tường is "wall clock", điện thoại is "mobile".
+
+5. Chưa / rồi (lessons 8, 10, 17, 19, 20). The first pair of time words: "not yet" and "already".
+
+| Word | Meaning | Example |
+|---|---|---|
+| chưa | not yet | Chưa xong. Chưa quên. |
+| rồi | already (after the verb) | Uống rồi. Quên rồi. Mở rồi. |
+
+Rồi also meant "then" in Đi thẳng, rồi rẽ trái (lesson 10): the place in the sentence tells you the sense.
+
+6. Degree: nhiều, quá, hơi, lắm (lessons 3, 8, 9, 19).
+
+| Word | Position | Meaning | Example |
+|---|---|---|---|
+| hơi | before | a little | hơi mệt (a little tired) |
+| lắm | after | very much | thích lắm (like it a lot) |
+| quá | after | so, too; how …! | rộng quá (how big!) |
+| nhiều | before the noun | many, much | nhiều việc (a lot of work) |
+
+7. Verbs of this week and before (lessons 3, 8, 12, 16, 20).
+
+| Word | Use | Example |
+|---|---|---|
+| nhớ | remember | Ai nhớ tên phim? |
+| quên | forget | Tôi quên rồi. |
+| thích | like | Thích lắm. |
+| phải | have to | Anh phải gọi tôi là chị. |
+| muốn | want (+ verb) | muốn ăn trưa; muốn uống |
+
+Nói tiếng Việt giỏi is "speaks Vietnamese well". Giỏi and thật add emphasis.
+
+The wall clock was right; the stomach was forty minutes fast. Week closed.
+
 == 22 A1
 numeral: Bài thứ hai mươi hai
 title: Sáu quả xoài
 title.es: Seis mangos
+title.en: Six mangoes
 voices: f m f m f m f m f m f m f m f
 
 dialogue:
 - Xoài bao nhiêu tiền một chục?
   es: ¿Cuánto cuestan los mangos por decena? (mango cuánto dinero un chục)
+  en: How much are mangoes a chục (mangoes how much money one chục)?
 - Năm mươi nghìn.
   es: Cincuenta mil.
+  en: Fifty thousand.
 - Xoài này có ngon không?
   es: ¿Estos mangos están buenos?
+  en: Are these mangoes good (mangoes this have good no)?
 - Ngon lắm, tươi lắm, chị chọn đi nhé.
   es: Buenísimos, frescos. Elija, señora. (rico mucho, fresco mucho, hermana mayor elegir ir vale)
+  en: Very good, very fresh. Go on and choose, madam, OK?
 - Một chục là mấy quả?
   es: ¿Una decena son cuántos? (un chục es cuántos fruto)
+  en: How many is a chục?
 - Mười quả, chị ạ. Bán cho chị rẻ lắm.
   es: Diez, señora. Te lo dejo barato. (diez, hermana mayor. vender a hermana mayor barato mucho)
+  en: Ten, madam. I'll let you have them very cheap.
 - Đắt quá! Tôi lấy nửa chục thôi.
   es: ¡Qué caro! Me llevo solo media decena. (caro demasiado! yo tomar media chục solamente)
+  en: Too expensive! I'll only take half a chục.
 - Nửa chục ba mươi nghìn.
   es: Media decena, treinta mil.
+  en: Half a chục, thirty thousand.
 - Sao không phải hai mươi lăm?
   es: ¿Por qué no son veinticinco? (por-qué no ser veinte cinco?)
+  en: Why isn't it twenty-five (why not be twenty-five)?
 - Vì nửa chục của chị có sáu quả!
   es: Porque mi media decena tiene seis mangos. (porque media chục de hermana mayor hay seis fruto)
+  en: Because your half a chục has six pieces!
 - Sáu quả?
   es: ¿Seis piezas?
+  en: Six pieces?
 - Vâng. Một, hai, ba, bốn, năm, sáu quả.
   es: Sí. Uno, dos, tres, cuatro, cinco, seis.
+  en: Yes. One, two, three, four, five, six.
 - Ờ, đúng sáu quả thật.
   es: Vaya, son seis, de verdad. (ah, correcto seis fruto de verdad)
+  en: Oh, it really is six.
 - Vâng, tôi gói cho chị luôn nhé.
   es: Sí, se lo envuelvo ya, ¿vale? (correcto seis fruto, hermana mayor, yo envolver para hermana mayor ya)
+  en: Yes, I'll wrap them up for you right away, OK?
 - Thôi. Tôi lấy. Ba mươi nghìn!
   es: Bueno. Me los llevo. ¡Treinta mil!
+  en: Fine, I'll take them. Thirty thousand!
 
 notes.es:
 1. Bao nhiêu tiền?: ¿cuánto cuesta? / ¿cuánto dinero? Bao nhiêu: cuánto / cuántos. Tiền: dinero. Xoài bao nhiêu tiền một chục? = ¿a cómo sale el mango por chục?
@@ -1611,70 +2678,109 @@ notes.es:
 7. Vì: porque. Sao không phải…? = ¿por qué no es / no son…? (sao, lección 9; không phải = no es). El giro: media chục barata… porque la vendedora mete seis mangos, no cinco. Él cuenta y paga.
 8. Gói: envolver / empaquetar. Gói cho chị luôn = lo envuelvo ya para usted.
 
+notes.en:
+1. Bao nhiêu tiền? is "how much does it cost?", literally "how much money". Bao nhiêu is "how much" or "how many", and tiền is "money". The question word stays where the answer goes: in Xoài bao nhiêu tiền một chục?, năm mươi nghìn takes the place of bao nhiêu tiền.
+2. Chục is a group of ten, used in markets for fruit and eggs: một chục xoài is ten mangoes. English has no single word for it, since a dozen is twelve. Nửa is "half", so nửa chục should be five. Nghìn is "thousand": năm mươi nghìn is fifty thousand dong, the Vietnamese currency, and prices are said in nghìn.
+3. Tươi is "fresh" (of fruit, vegetables, fish), and chọn is "choose": chị chọn đi is "go on and choose". Ngon lắm, tươi lắm is "very good, very fresh": lắm comes after the adjective, as in thích lắm (lesson 8).
+4. Đắt is "expensive" and rẻ is "cheap". Đắt quá! is "Too expensive!": quá after the adjective means "too" or "so", as in rộng quá (lesson 9). Lấy is "take", the word for buying: Tôi lấy nửa chục is "I'll take half a chục". Bán is "sell": bán cho chị rẻ lắm is "I'll let you have them very cheap".
+5. Hai mươi lăm is "twenty-five". Lăm is the form of "five" after mươi, as in hai mươi lăm. Mốt is the form of "one" after mươi: hai mươi mốt is "twenty-one" (exercises of lesson 22). Ba mươi is "thirty", and một trăm is "one hundred". From 21 to 99 the pattern is the same.
+6. Quả is the classifier for fruit and for some round things. Sáu quả xoài is "six mangoes": the number, then quả, then the fruit. English has the idea only for some nouns ("a piece of fruit", "a cup of tea"), and here it simply drops out. Like cái for things and con for animals (lesson 9), it sits between the number and the noun.
+7. Vì is "because". Sao không phải…? is "why isn't it…?", literally "why not be…?", with sao meaning "why", as in Sao có hai cái giường? (lesson 9). The twist: half a chục should be five, but the seller's half has six mangoes, so the price is thirty thousand. The seller counts them out, and the buyer pays.
+8. Gói is "wrap" or "pack up". Gói cho chị luôn is "I'll wrap them up for you right away": cho chị is "for you", and luôn is "right away".
+
 ex1:
 - Một quả cam bao nhiêu tiền?
   es: ¿Cuánto cuesta una naranja?
+  en: How much is one orange?
 - Chị lấy mười quả xoài.
   es: Te llevas diez mangos.
+  en: You'll take ten mangoes.
 - Năm mươi nghìn đắt quá!
   es: ¡Cincuenta mil es demasiado caro!
+  en: Fifty thousand is too expensive!
 - Hai mươi mốt quả xoài.
   es: Veintiún mangos.
+  en: Twenty-one mangoes.
 - Một trăm nghìn một chục? Rẻ không?
   es: ¿Cien mil la decena? ¿Barato?
+  en: A hundred thousand a chục? Is that cheap?
 
 ex2:
 - Cam [bao nhiêu] tiền nửa [chục]?
   es: ¿Cuánto cuesta media decena de naranjas?
+  en: How much is half a chục of oranges?
 - Chợ này [rẻ] quá! Tôi [lấy] một chục.
   es: ¡Qué barato es este mercado! Me llevo una decena.
+  en: This market is so cheap! I'll take a chục.
 - Một chục cam sáu [mươi] [nghìn].
   es: Una decena de naranjas, sesenta mil.
+  en: A chục of oranges, sixty thousand.
 - Tôi có ba mươi [lăm] quả cam.
   es: Tengo treinta y cinco naranjas.
+  en: I have thirty-five oranges.
 - [Vì] nửa chục có sáu [quả]!
   es: Porque la media decena tiene seis mangos.
+  en: Because half a chục has six pieces!
 
 culture.es:
 En el mercado de Hanói la fruta y los huevos se venden a menudo por chục (diez), no por kilo. El precio se dice en nghìn (mil dong): «năm mươi nghìn» es lo que oyes, no «cincuenta mil unidades». Quả cuenta las piezas: một quả xoài, sáu quả. Si pides nửa chục, cuenta: a veces la «mitad» del puesto no es exactamente cinco.
+
+culture.en:
+At Hanoi markets fruit and eggs are often sold by the chục (ten). Prices are said in nghìn, thousands of dong: năm mươi nghìn is fifty thousand dong. Quả counts the pieces: một quả xoài, sáu quả.
 
 == 23 A1
 numeral: Bài thứ hai mươi ba
 title: Tám tiếng
 title.es: Ocho horas
+title.en: Eight hours
 voices: m f m f m f m f m f m f m f m
 
 dialogue:
 - Chị nấu phở bằng gì?
   es: ¿Con qué haces el pho? (hermana mayor cocinar pho con qué)
+  en: What do you cook phở with (you cook phở with what)?
 - Bằng xương bò, bánh phở, rau, gia vị.
   es: Con hueso de ternera, fideos de pho, verduras, especias.
+  en: With beef bones, phở noodles, greens and spices.
 - Thế còn nước dùng thì nấu thế nào?
   es: ¿Y el caldo, cómo se prepara? (y el caldo, cocinar cómo)
+  en: And the broth, how do you cook it (and broth then cook how)?
 - Nước dùng thì đun xương rất lâu.
   es: El caldo se hace hirviendo el hueso muchísimo rato. (caldo entonces hervir hueso muy largo)
+  en: For the broth, you boil the bones for a very long time (broth then boil bones very long).
 - Khó không?
   es: ¿Es difícil? (difícil no)
+  en: Is it hard?
 - Không khó. Chỉ cần thời gian thôi.
   es: No es difícil. Solo hace falta tiempo, nada más. (no difícil. solo necesitar tiempo, solamente)
+  en: It's not hard. It only takes time.
 - Bao lâu thì xong ạ?
   es: ¿Cuánto tarda en estar lista, señora? (cuánto tardar en estar lista, hermana mayor)
+  en: How long before it's done?
 - Tám tiếng, lửa nhỏ, phải trông suốt.
   es: Ocho horas, a fuego lento, hay que vigilarlo siempre. (ocho horas, fuego pequeño, deber vigilar siempre)
+  en: Eight hours, on a low flame. You have to watch it the whole time.
 - Tám tiếng?
   es: ¿Ocho horas?
+  en: Eight hours?
 - Vâng. Nhiều thời gian quá!
   es: Sí. ¡Demasiado tiempo! (sí. mucho tiempo demasiado)
+  en: Yes. That's too much time!
 - Vậy thì chị phải chờ cả ngày à?
   es: ¿Entonces tienes que esperar todo el día? (así que, hermana mayor deber esperar todo día ¿eh?)
+  en: So you have to wait all day?
 - Ừ, gần cả ngày, mệt lắm thật đấy!
   es: Sí, casi todo el día, ¡y agota de verdad! (sí, casi todo día, cansado mucho de verdad)
+  en: Yes, nearly all day, and it's really tiring!
 - Chị có hay nấu ở nhà không?
   es: ¿Lo cocinas a menudo en casa? (hermana mayor tener a menudo cocinar en casa no)
+  en: Do you often cook at home (you have often cook at home no)?
 - Không. Ở nhà thì không có thời gian, việc nhiều.
   es: No. En casa no hay tiempo, hay mucho trabajo. (no. en casa entonces no tener tiempo, trabajo mucho)
+  en: No. At home there's no time: there's a lot to do.
 - Nên… hôm nay ăn phở ở quán!
   es: Así que… ¡hoy comemos pho en el puesto!
+  en: So… today we'll eat phở at a stall!
 
 notes.es:
 1. Nấu: cocinar. Nấu … bằng: cocinar / hacer … con (ingredientes o medio). Bằng lo viste en đi bằng xe đạp (lección 11: «por medio de»); aquí es «con» (ingredientes). Xương: hueso. Xương bò: hueso de ternera (bò, lección 8).
@@ -1686,73 +2792,115 @@ notes.es:
 7. Chờ: esperar. Chờ cả ngày = esperar todo el día. Trông: vigilar (trông lửa = vigilar el fuego); phải trông suốt = hay que vigilarlo siempre.
 8. Nên: así que / por eso / conviene. Nên hôm nay ăn phở ở quán = así que hoy comemos pho en el puesto. El giro: «no es difícil»… si tienes ocho horas. Mejor el quán.
 
+notes.en:
+1. Nấu is "cook", and nấu … bằng is "cook … with", for ingredients or means. Bằng came in đi bằng xe đạp (lesson 11), where it means "by"; here it means "with". Xương is "bone", and xương bò is "beef bones" (bò, as in phở bò, lesson 8).
+2. Bánh phở is the flat rice noodle of phở. Bánh on its own means cake, bread or pastry; with phở it names the noodle. Rau is "greens", the leafy vegetables, and gia vị is "spices" or seasoning.
+3. Thế còn is "and what about…?", for asking about another thing. Nước dùng is the broth of phở: nước is "water", dùng is "use". Đun is "boil over heat". Nước dùng thì đun xương rất lâu is "as for the broth, the bones boil for a very long time": thì marks the topic.
+4. Khó is "hard", and Khó không? is "Is it hard?". Không khó is "It's not hard." Khó is an adjective used alone as the predicate, with no "is", as in Tôi hơi mệt (lesson 3).
+5. Chỉ cần is "only needs". Chỉ is "only", cần is "need", and thời gian is "time", the length of time. Chỉ cần thời gian is "it only takes time".
+6. Bao lâu? is "how long?", built like bao nhiêu (lesson 22). Tiếng is the "hour" of a length of time: tám tiếng is "eight hours". Giờ (lesson 17) is the hour on the clock, so tám giờ is "eight o'clock". Lửa is "fire" or "flame", and lửa nhỏ is "a low flame".
+7. Chờ is "wait", and chờ cả ngày is "wait all day": cả is "all", as in cả ngày, "the whole day". Trông is "watch over": phải trông suốt is "you have to watch it the whole time".
+8. Nên is "so" or "that's why". Nên hôm nay ăn phở ở quán is "so today we'll eat phở at a stall". The twist: it is not hard, it only takes time, and the time is eight hours, so the stall is the better choice.
+
 ex1:
 - Anh nấu cơm bằng gì?
   es: ¿Con qué cocinas el arroz?
+  en: What do you cook rice with?
 - Nấu cơm không khó.
   es: Cocinar arroz no es difícil.
+  en: Cooking rice isn't hard.
 - Nấu phở bao lâu?
   es: ¿Cuánto tarda hacer pho?
+  en: How long does it take to cook phở?
 - Chị nấu tám tiếng rồi.
   es: Ya llevas ocho horas cocinando.
+  en: You've been cooking for eight hours already.
 - Nên chúng ta ăn ở quán!
   es: ¡Así que comemos en el puesto!
+  en: So we'll eat at a stall!
 
 ex2:
 - Bà Lan [nấu] phở [bằng] xương bò.
   es: La señora Lan hace el pho con hueso de ternera.
+  en: Mrs Lan makes phở with beef bones.
 - Tôi cần [bánh] phở và [gia vị].
   es: Necesito fideos de pho y especias.
+  en: I need phở noodles and spices.
 - Tiếng Việt [khó] không?
   es: ¿Es difícil el vietnamita?
+  en: Is Vietnamese hard?
 - Tôi [chỉ] [cần] một cốc nước.
   es: Solo necesito un vaso de agua.
+  en: I only need a cup of water.
 - [Bao lâu]? [Tám] tiếng.
   es: ¿Cuánto tiempo? Ocho horas.
+  en: How long? Eight hours.
 
 culture.es:
 El pho de Hanói se hace con caldo de hueso de ternera (o de pollo), fideos de arroz, cebolleta, hierbas y especias. El caldo pide horas a fuego lento: por eso mucha gente, aunque «sepa» la receta, acaba en el quán. Phở bò y phở gà (lección 8) son el desayuno y el almuerzo de la ciudad; en casa, ocho horas suenan a domingo largo.
 
+culture.en:
+Hanoi's phở is made with broth from beef bones (or chicken), rice noodles, spring onion, herbs and spices. The broth needs hours on a low flame, so many people eat phở at a stall instead of cooking it at home. Phở bò (beef phở, lesson 8) and phở gà (chicken phở) are both common breakfasts and lunches; at home, eight hours means a very long day.
+
 aside.es:
 Casi un mes con el vietnamita. Di los números en voz alta mientras avanzas: năm mươi, tám tiếng, một trăm. La boca se acostumbra antes que la memoria.
+
+aside.en:
+Nearly a month of Vietnamese. Say the numbers aloud as you go: năm mươi, tám tiếng, một trăm. Your mouth gets used to them before your memory does.
 
 == 24 A1
 numeral: Bài thứ hai mươi tư
 title: Với máy in thì không
 title.es: Con la impresora, no
+title.en: Not with the printer
 voices: m f m f m f m f m f m f m m f
 
 dialogue:
 - Chị ấy như thế nào?
   es: ¿Cómo es ella? (hermana mayor aquella como así cuál)
+  en: What's she like?
 - Chị ấy vui tính lắm, luôn cười, ai cũng quý.
   es: Es muy simpática, siempre sonríe, y todo el mundo la quiere. (hermana mayor aquella alegre-carácter mucho, siempre reír, todos quererla)
+  en: She's very good-natured, always laughing, and everyone is fond of her.
 - Chị ấy làm ở phòng nào?
   es: ¿En qué departamento trabaja ella? (hermana mayor aquella trabajar en departamento qué)
+  en: Which department does she work in (she work in department which)?
 - Phòng tôi, ngay cạnh phòng anh.
   es: En mi departamento, justo al lado del tuyo. (departamento yo, justo al lado departamento tú)
+  en: My department, right next to yours.
 - Vậy chắc chị hay gặp chị ấy nhỉ?
   es: ¿Entonces seguro que la ves a menudo, ¿eh? (así que seguro hermana mayor a menudo ver hermana mayor aquella ¿no?)
+  en: So you probably see her often, don't you?
 - Đúng rồi, sáng nào tôi cũng chào chị ấy.
   es: Claro, todas las mañanas la saludo. (correcto, mañana cada yo también saludar ella)
+  en: Exactly, every morning I say hello to her (morning which I also greet her).
 - Có nghiêm không?
   es: ¿Es estricta? (¿hay estricta no?)
+  en: Is she strict?
 - Hơi nghiêm… với việc, phải đúng giờ, không được muộn.
   es: Un poco estricta… con el trabajo, hay que ser puntual y no llegar tarde. (un poco estricta… con tarea, deber exacto hora, no poder tarde)
+  en: A bit strict… when it comes to work. You have to be on time, and you mustn't be late.
 - Với người?
   es: ¿Con la gente? (con persona)
+  en: With people?
 - Với người thì hiền lắm, ai cần cũng giúp.
   es: Con la gente es amable: ayuda a quien lo necesite. (con persona entonces dulce mucho, quien necesitar también ayudar)
+  en: With people she's very kind: she helps anyone who needs it.
 - Thế còn lúc nghỉ trưa thì sao?
   es: ¿Y a la hora de la comida, qué tal?
+  en: And what about the lunch break?
 - Lúc nghỉ trưa thì chị ấy hay kể chuyện cười.
   es: A mediodía suele contar chistes. (momento descanso mediodía entonces ella a menudo contar historia reír)
+  en: During the lunch break she often tells jokes.
 - Hay quá!
   es: ¡Qué bien!
+  en: How nice!
 - Với máy in thì sao?
   es: ¿Y con la impresora? (con máquina imprimir entonces qué)
+  en: What about the printer?
 - Với máy in thì không!
   es: ¡Con la impresora, no!
+  en: With the printer, no!
 
 notes.es:
 1. Như thế nào?: ¿cómo es? / ¿cómo? (para describir a una persona o una cosa). Chị ấy như thế nào? = ¿cómo es ella? Như: como. Thế nào: cómo / de qué manera (thế ~ así; nào, lección 4 y 9).
@@ -1764,69 +2912,106 @@ notes.es:
 7. Chuyện: historia, asunto, conversación. Kể chuyện cười = contar chistes (kể = contar; cười = reír, sonreír).
 8. El giro: estricta con el trabajo, dulce con la gente… y la impresora no cuenta como gente.
 
+notes.en:
+1. Như thế nào? is "what is it like?", asked about a person or a thing. Chị ấy như thế nào? is "What's she like?" Như is "like", thế nào is "how", and nào is the question word, as in Hoa là người nước nào? (lesson 4).
+2. Vui tính is "good-natured", from vui (happy) and tính (temperament). An adjective needs no "is": Chị ấy vui tính is "She's good-natured", as hơi mệt is "a bit tired" (lesson 3). Luôn is "always", and it comes before the verb, as "always" does: luôn cười is "always laughing".
+3. Quý is "be fond of", and it also means "precious". Ai cũng quý is "everyone is fond of her". Ai cũng is "everyone", with cũng as in sáng nào tôi cũng (lesson 8).
+4. Nghiêm is "strict" or "serious", and hiền is "kind" or "gentle". Hơi comes before the adjective, as in hơi mệt (lesson 3): hơi nghiêm is "a bit strict".
+5. Với is "with" or "to". Với việc is "when it comes to work", and với người is "with people". Người alone means "people", while người Việt Nam (lesson 4) means "a Vietnamese person".
+6. Thì marks the topic or the contrast: Với người thì hiền is "with people she's kind", and Với máy in thì không is "with the printer, no". Máy in is "printer": máy is "machine", as in xe máy (lesson 6), and in is "print".
+7. Chuyện is "story", "matter" or "talk". Kể chuyện cười is "tell jokes": kể is "tell" and cười is "laugh", so chuyện cười is "a joke". Kể chuyện was "tell stories" in lesson 15.
+8. The twist: she is strict when it comes to work and kind to people, but the printer does not count as people.
+
 ex1:
 - Em trai anh như thế nào?
   es: ¿Cómo es tu hermano menor?
+  en: What's your younger brother like?
 - Cô ấy vui tính lắm.
   es: Ella es muy simpática.
+  en: She's very good-natured.
 - Ông ấy hơi nghiêm với việc.
   es: Él es un poco estricto con el trabajo.
+  en: He's a bit strict when it comes to work.
 - Bà ấy hiền với người.
   es: Ella es amable con la gente.
+  en: She's kind to people.
 - Máy in này hơi chậm.
   es: Esta impresora es un poco lenta.
+  en: This printer is a bit slow.
 
 ex2:
 - Nhà chị [như thế nào]?
   es: ¿Cómo es tu casa?
+  en: What's your house like?
 - Chị ấy [vui tính].
   es: Es simpática.
+  en: She's good-natured.
 - Bà ấy có [hiền] không?
   es: ¿Es amable ella?
+  en: Is she kind?
 - Ông ấy hơi nghiêm [với] em.
   es: Él es un poco estricto conmigo.
+  en: He's a bit strict with me.
 - Với người thì [hiền]. Với [máy] in thì không!
   es: Con la gente, amable. ¡Con la impresora, no!
+  en: With people she's kind. With the printer, no!
 
 == 25 A1
 numeral: Bài thứ hai mươi lăm
 title: Không phải người Huế
 title.es: No soy de Huế
-voices: f m f m f m f m f m f m f m f m
+title.en: Not from Huế
+voices: f m f m f m f m f m f m f m m m
 
 dialogue:
 - Anh ăn sáng chưa?
   es: ¿Has desayunado ya? (hermano mayor comer mañana aún-no)
+  en: Have you had breakfast yet?
 - Chưa. Có gì ngon?
   es: Todavía no. ¿Qué hay rico? (aún-no. hay qué rico)
+  en: Not yet. Is there anything good?
 - Bánh mì thịt, trứng, patê, rau thơm.
   es: Bocadillo de carne, huevo, paté y hierbas frescas. (bocadillo carne, huevo, paté y hierbas)
+  en: Bánh mì with meat, egg, pâté and fresh herbs.
 - Bánh mì này ngon không?
   es: ¿Está rico este bocadillo? (bocadillo este rico no)
+  en: Is this bánh mì good?
 - Ngon lắm, làm từ sáng sớm, bánh còn nóng.
   es: Muy rico. Lo hago desde muy temprano, y el pan está caliente. (rico mucho, hacer desde mañana temprano, pan aún caliente)
+  en: Very good. It's been made since early morning, and the bread is still hot.
 - Cho tôi một cái bánh mì thịt và một cốc cà phê.
   es: Deme un bocadillo de carne y un café. (dar yo un clasificador bocadillo carne y un vaso café)
+  en: Give me a bánh mì with meat and a cup of coffee.
 - Cà phê sữa hay cà phê đen?
   es: ¿Café con leche o café solo?
+  en: Coffee with milk or black?
 - Cà phê sữa đi, uống nóng nhé.
   es: Con leche, bien caliente, por favor. (café con leche, tomar caliente, vale)
+  en: Coffee with milk, please, and I'll drink it hot, OK?
 - Thêm ớt không?
   es: ¿Le echo chile? (añadir chile no)
+  en: Shall I add chilli?
 - Thêm.
   es: Sí, eche. (añadir)
+  en: Add some.
 - Chờ một chút, nhé, để tôi nướng bánh.
   es: Espere un momento, ¿vale? Le tuesto el pan. (esperar un poco, nhé, para yo tostar pan)
+  en: Wait a moment, OK? Let me toast the bread.
 - Ừ, cảm ơn.
   es: Vale, gracias.
+  en: OK, thanks.
 - Bánh nóng đây, anh cầm lấy đi nhé.
   es: Aquí tiene, caliente. Cójalo, ¿vale? (pan caliente aquí, hermano mayor tomar coger ir vale)
+  en: Here's the hot bread. Go on, take it, OK?
 - Thơm quá, em làm bánh ngon thật đấy.
   es: ¡Qué bien huele! Haces muy buen pan, de verdad. (oloroso mucho, tú hacer pan rico de verdad)
+  en: It smells so good! You really do make good bread.
 - Ớt… ít thôi.
   es: El chile… poquito solo. (chile… poco solamente)
+  en: Chilli… only a little.
 - Tôi là người Tây Ban Nha, không phải người Huế.
   es: Soy español, no soy de Huế. (yo soy persona España, no ser persona Huế)
+  en: I'm Spanish, not from Huế (I am person Spain, not be person Huế).
 
 notes.es:
 1. Ăn sáng: desayunar (ăn + sáng = comer + mañana). Anh ăn sáng chưa? = ¿has desayunado ya? Chưa al final de un saludo pregunta «¿ya…?» / «¿todavía no…?»; la respuesta Chưa = todavía no (lección 19).
@@ -1837,32 +3022,57 @@ notes.es:
 6. Ít: poco. Nhiều (lección 19) es mucho. Ít thôi = poquito solo (thôi, lección 8, cierra o suaviza).
 7. Không phải + nombre: no ser / no soy. Không phải người Huế = no soy (una persona) de Huế. Contraste con là (lección 4): Tôi là người Tây Ban Nha. El giro: chile sí, pero ít thôi: no es de Huế.
 
+notes.en:
+1. Ăn sáng is "have breakfast", from ăn (eat) and sáng (morning). Anh ăn sáng chưa? is "Have you had breakfast yet?" At the end of a question, chưa asks "yet?", and the answer Chưa is "not yet", as chưa is in lesson 19.
+2. Ngon is "good" or "tasty", said of food. Có gì ngon? is "Is there anything good?" Cho tôi is "give me", the way to order: cho, then the person, then the food. Bánh mì is Vietnamese bread, a crisp baguette-style roll, and a bánh mì thịt is that roll filled with meat. Thịt is "meat", trứng is "egg", and patê is "pâté", borrowed from French. Cốc is the northern word for "cup"; ly is the southern one.
+3. Bánh mì is counted with cái, the classifier for things, as cái giường is in lesson 9: một cái bánh mì thịt.
+4. Cà phê sữa is "coffee with milk", and cà phê đen is "black coffee". Uống nóng is "drink it hot": nóng is "hot".
+5. Thêm is "add" or "more". Thêm ớt không? is "Shall I add chilli?" Ớt is "chilli", the pepper.
+6. Ít is "little", and nhiều is "a lot", as in Nhiều thời gian quá! (lesson 23). Ít thôi is "only a little": thôi means "only" and softens the request.
+7. Không phải before a noun means "not be": không phải người Huế is "not from Huế", literally "not be a person of Huế". It contrasts with là (lesson 4): Tôi là người Tây Ban Nha is "I'm Spanish", literally "I am person Spain". The twist: chilli, yes, but only a little: he is Spanish, not from Huế, where the food is known for being hot.
+
 ex1:
 - Em ăn trưa chưa?
   es: ¿Has almorzado ya?
+  en: Have you had lunch yet?
 - Cho tôi một cái bánh mì trứng.
   es: Deme un bocadillo de huevo.
+  en: Give me a bánh mì with egg.
 - Cà phê này ngon quá!
   es: ¡Qué rico este café!
+  en: This coffee is so good!
 - Ít thôi. Tôi không thích nhiều ớt.
   es: Poquito. No me gusta mucho chile.
+  en: Only a little. I don't like a lot of chilli.
 - Anh ấy không phải người Hà Nội.
   es: Él no es de Hanói.
+  en: He isn't from Hanoi.
 
 ex2:
 - Sáng nay tôi [ăn sáng] ở nhà.
   es: Esta mañana desayuné en casa.
+  en: This morning I had breakfast at home.
 - Cho tôi một [cái] bánh mì [thịt].
   es: Deme un bocadillo de carne.
+  en: Give me a bánh mì with meat.
 - [Thêm] một cốc cà phê không?
   es: ¿Quiere otro café?
+  en: Would you like one more cup of coffee?
 - Tôi ăn [ít] thôi.
   es: Como solo un poco.
+  en: I'll only eat a little.
 - Chị ấy là người Hà Nội, [không phải] người Huế.
   es: Ella es de Hanói, no de Huế.
+  en: She's from Hanoi, not from Huế.
 
 culture.es:
 El bánh mì es desayuno de calle en todo Vietnam: baguette crujiente, thịt, trứng, patê, pepino, cilantro… y ớt. En Hanói el picante se pide; en Huế la fama es otra: la comida de allí pica de verdad. Un español que pide «ít thôi» no exagera: mide el chile con prudencia.
 
+culture.en:
+Bánh mì is street breakfast all over Vietnam: a crisp baguette with meat, egg, pâté, cucumber, coriander… and chilli. In Hanoi chilli is something you ask for; in Huế the reputation is different, and the food there is really spicy. Anyone who asks for "ít thôi" is not exaggerating: they measure the chilli with care.
+
 aside.es:
 Un cuarto del curso. A partir de mañana las lecciones crecen un poco. Ya sabes pedir, contar y decir quién eres: eso es A1 en marcha.
+
+aside.en:
+A quarter of the course is done. From tomorrow the lessons grow a little. You can now order, count and say who you are: that is A1 under way.
