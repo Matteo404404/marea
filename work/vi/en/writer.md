@@ -424,3 +424,11 @@ Notes
 - Check the voices line against who the address words make the speaker (066 line 12 is the man: "tháng trước anh mượn của em"), and give the tense the scene needs ("I'm glad we came to the sea", not "we're going", when they are already there). Use the English an earlier lesson fixed: xe "vehicle" (lesson 10), hay quá "How nice" (lesson 11), never "great" or "car" for them.
 - A revision table example comes from the dialogue of the lesson its heading cites (nhỉ is lesson 15, not 33; không thể and có lẽ use lesson 64's own lines), and a rule under a table fits every row.
 - Place names in culture and notes follow the brief too: Da Nang, never Đà Nẵng, in English prose.
+
+## Rules added after week 11 (lessons 71–77)
+
+- A note never explains a form the dialogue lacks (Nếu bố về sớm in lesson 72 is only in an exercise), and a revision example comes from a dialogue (Nếu mai em đến is lesson 27, Tôi tự cắt is lesson 71), never an exercise or a form with an ellipsis; drop Spanish grammar leftovers ("the verb does not change" after miễn là, "no subjunctive").
+- Two Vietnamese words never share one English word: luôn is "always" and lúc nào cũng "all the time"; cả hai is "both" and đều is not; vui keeps one English ("happy") in dialogue, exercises and culture. A bare cụ is "the elderly", never "old men"; add no "that" or "your" the Vietnamese lacks (a nice couple, not "that nice couple").
+- Do not invent a sense for a word (đám in đám cưới is not "crowd"; Tây Ban Nha is not a note for Tây "Western"), and keep an address word's role as the lines show it: check who says em and anh before choosing "I" or "you" in ex2.
+- A concession line about the future is "even if" (Even if it rains, we come too), about the past or present "although" or "even though"; football is British "football" with the American word once in brackets (soccer, bangs, field, zipper).
+- Culture states only the fact: drop "midday is sacred", "part of the ritual", "a café is always nearby" style Spanish jokes and unsure generalisations; say "in some offices", "often".

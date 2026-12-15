@@ -6,40 +6,56 @@ bases: es en
 numeral: Bài thứ bảy mươi mốt
 title: Tôi nhìn thấy
 title.es: Ya lo veo
+title.en: I can see it
 
 voices: f m f m f m f m f m f m f m f
 
 dialogue:
 - Chào anh! Anh muốn cắt kiểu gì ạ?
   es: ¡Buenas! ¿Cómo quiere el corte, señor? (hermano mayor querer cortar estilo qué)
+  en: Hello! How would you like it cut?
 - Ngắn phía sau, hai bên vừa vừa thôi, đừng cắt sát quá.
   es: Corto detrás, y a los lados, normal. No lo corte demasiado al ras.
+  en: Short at the back, the sides medium. Don't cut it too close.
 - Còn ở trên thì anh muốn để dài bao nhiêu?
   es: ¿Y arriba, cuánto quiere dejarlo? (y en arriba entonces hermano querer dejar largo cuánto)
+  en: And on top, how long do you want to leave it?
 - Đừng ngắn quá ở trên, cho tôi còn chút tóc để chải.
   es: Que no quede demasiado corto arriba, que me quede algo de pelo para peinarme.
+  en: Don't go too short on top. Leave me some hair to comb.
 - Được. Kiểu này hợp với anh đấy, trông trẻ hẳn ra.
   es: Vale. Este corte le queda bien: le hace parecer mucho más joven.
+  en: Fine. This style suits you; you look much younger.
 - Tôi muốn đổi kiểu một chút thôi, còn lại để anh lo cho đẹp.
   es: Quiero cambiar un poco el estilo; lo demás lo dejo en sus manos, que lo deje bonito. (yo querer cambiar estilo un poco nada-más, resto dejar hermano ocuparse para bonito)
+  en: I only want to change the style a little. The rest is for you to see to, to make it look nice.
 - Tóc anh dày nên tôi sẽ tỉa bớt cho gọn.
   es: Tiene el pelo grueso, así que se lo voy a aclarar un poco para que quede ordenado.
+  en: Your hair's thick, so I'll thin it out a bit to keep it neat.
 - Vâng, cô cứ cắt sao cho gọn là được.
   es: Sí, usted córtelo como quede más ordenado; con eso me basta.
+  en: Yes, just cut it so it's neat; that's fine.
 - Lần trước anh cắt ở đây?
   es: ¿La vez anterior se cortó aquí?
+  en: Did you have it cut here last time?
 - Không. Tôi tự cắt ở nhà, bằng chiếc kéo cũ.
   es: No. Me lo corto yo en casa, con unas tijeras viejas.
+  en: No. I cut it myself at home, with an old pair of scissors.
 - Tôi nhìn thấy rồi! Mái lệch hẳn sang một bên.
   es: ¡Ya lo veo! El flequillo está torcido hacia un lado.
+  en: I can see it now! The fringe is completely crooked to one side.
 - Cô tinh mắt thật đấy! Vâng. Không nhờ thợ cắt tóc từ lâu lắm rồi.
   es: ¡Qué buena vista tiene! Sí. Hace mucho que no encargo el corte a un barbero. (vâng. no encargar maestro cortar pelo desde largo mucho ya)
+  en: You've got sharp eyes! Yes. I haven't had a barber cut it for ages.
 - Thế lần này anh nhờ tôi cắt nhé? Hôm nay tôi rảnh cả chiều.
   es: Entonces esta vez ¿me encarga a mí el corte, vale? Hoy estoy libre toda la tarde.
+  en: So this time you'll ask me to cut it, OK? I'm free the whole afternoon today.
 - Vâng. Lần này tôi bảo thợ cắt cho đàng hoàng, đừng làm qua loa.
   es: Sí. Esta vez le digo al barbero que me lo corte como es debido, que no lo haga a la ligera.
+  en: Yes. This time I'll tell the barber to cut it properly, and not do a sloppy job.
 - Được. Anh ngồi đây.
   es: Vale. Siéntese aquí.
+  en: Fine. Have a seat here.
 
 notes.es:
 1. Cắt tóc: cortarse el pelo / cortar el pelo. Kiểu: estilo / modelo (de corte). Anh muốn cắt kiểu gì? = ¿cómo quiere el corte? / ¿qué estilo quiere?
@@ -51,29 +67,52 @@ notes.es:
 7. Lần trước: la vez anterior / la última vez (lần = vez; trước, lección 58). Cắt ở đây = cortarse aquí. Nhìn thấy: ver / darse cuenta (nhìn, lección 46; thấy, lección 58: tìm thấy).
 8. El giro: el cliente se cortaba solo; esta vez encarga al thợ… que ya había «visto» el corte casero.
 
+notes.en:
+1. Cắt is "cut", and kiểu is "style": Anh muốn cắt kiểu gì? is "How would you like it cut?". Vietnamese does not name the hair; English needs "it".
+2. Phía sau is "at the back", and ở trên is "on top", where trên (lesson 37) means "on" or "above". Vừa vừa is "medium", neither short nor long, so hai bên vừa vừa is "the sides medium".
+3. Đừng (lesson 16) is "don't" before a verb or an adjective: đừng cắt sát quá is "don't cut it too close", and đừng ngắn quá is "don't go too short". It works with an adjective as well as a verb.
+4. Hợp (lesson 48) is "suit": Kiểu này hợp với anh đấy is "This style suits you". Chải is "comb", so để chải is "to comb".
+5. Lo, as in Đừng lo (lesson 16, "don't worry"), here means "see to": còn lại để anh lo cho đẹp is "the rest is for you to see to, to make it look nice".
+6. Tự before a verb is "myself", "himself" and so on: Tôi tự cắt is "I cut it myself". English puts "myself" after the verb; Vietnamese puts tự before it.
+7. Nhờ (lesson 38) and bảo (lesson 53) take a person and then a verb: nhờ thợ cắt is "ask the barber to cut it", bảo thợ cắt is "tell the barber to cut it". Đàng hoàng is "properly". Lần trước (lesson 32) is "last time", and nhìn thấy (nhìn, lesson 18) is "see", as in "I can see it now". Mái is "fringe" (American: bangs).
+8. The twist: he cut his own fringe with old scissors, the barber saw it at once, and this time he asks her to cut it.
+
 ex1:
 - Chị muốn cắt kiểu gì?
   es: ¿Cómo quieres el corte?
+  en: How would you like it cut?
 - Ngắn phía sau, đừng ngắn quá ở trên.
   es: Corto detrás, que no quede demasiado corto arriba.
+  en: Short at the back, and not too short on top.
 - Lần trước anh ấy tự cắt tóc.
   es: La vez anterior él se cortó el pelo solo.
+  en: Last time he cut his hair himself.
 - Tôi nhờ thợ cắt tóc cắt.
   es: Encargo al barbero que me lo corte.
+  en: I ask the barber to cut it.
 - Đừng bảo thợ cắt ngắn quá!
   es: ¡No le digas al barbero que lo deje demasiado corto!
+  en: Don't tell the barber to cut it too short!
 
 ex2:
 - Tôi muốn đổi [kiểu] tóc, không muốn [cắt] ngắn.
   es: Quiero cambiar el estilo del pelo, no quiero cortarlo corto.
+  en: I want to change the style of my hair; I don't want it cut short.
 - [Ngắn] phía [sau]. [Đừng] ngắn quá ở trên.
   es: Corto detrás. Que no quede demasiado corto arriba.
+  en: Short at the back. Don't go too short on top.
 - Chị ấy [tự] nấu cơm, không [nhờ] ai.
   es: Ella cocina ella misma, no le pide a nadie.
+  en: She cooks the rice herself, without asking anyone.
 - Đúng. Không [nhờ] [thợ] cắt tóc.
   es: Eso es. No encargué a un barbero.
+  en: That's right. I didn't ask a barber to cut it.
 - Anh [nhờ] thợ cắt tóc cho đàng hoàng. Đừng [tự] cắt!
   es: Pídele al barbero que te lo corte como es debido. ¡No te lo cortes tú!
+  en: Ask the barber to cut it properly. Don't cut it yourself!
 
 culture.es:
 En Vietnam el thợ cắt tóc del barrio suele estar a pie de calle: silla, espejo, tijeras, a veces un televisor. No hace falta cita; entras, esperas un poco y sales en quince o veinte minutos. El corte «rápido» es lo normal: corto detrás, un poco más largo arriba, y listo. Preguntar kiểu gì abre la charla; muchos clientes ya lo tienen claro antes de sentarse.
+
+culture.en:
+The neighbourhood barber often has a small shop at street level: a chair, a mirror, scissors, sometimes a television. You don't need an appointment: you go in, wait a little and leave in fifteen or twenty minutes. A quick cut is the norm: short at the back, a little longer on top, and done. The question Anh muốn cắt kiểu gì? starts the talk, and many customers have already decided what they want before they sit down.
