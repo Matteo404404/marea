@@ -446,3 +446,11 @@ Notes
 - Add nothing the Vietnamese lacks ("isn't it?", "so" for a bare line, "some", "just"), and give a bare mà its sense ("but my head is in a muddle", not "and"); an address word that has no English use (Chúc chị may mắn, with chị spoken of in the next line) is dropped, not kept as "to you".
 - A note names no claim it cannot check ("a small craft for the bay", "it is said before an exam"), and a word keeps its fixed sense: do is "due to", việc "job" or "task", nghỉ "rest" or "take time off".
 - A revision table's examples are copied from the English of the dialogue as it stands after the review, and its rule never says "never change form" of a pattern that does (hết + noun). A speaker's line in a revision (refs) keeps the speaker the address words give (Em biết cháo của anh is "You know my porridge", said by anh).
+
+## Rules added after week 14 (lessons 92–98)
+
+- Never change a Vietnamese or Spanish line, even one that looks wrong (096 line 3 is "bánh bảo" on purpose, the learner repeating his mistake; 098 notes.es has "như lại"): check the diff of every non-English line.
+- A bracket holds the literal Vietnamese only, never an English gloss of a quoted word ("(where)", "(but)"): write the sense in the sentence ('"Mô" is close to "where"'). Quote a Vietnamese proverb or saying in "…" in the English line too.
+- Translate a proverb or phrase as it is built (nên kim is "become a needle", not "make a needle"; mà between clauses is "but"), and use no English idiom with another meaning ("wipe the smile off", "lifted to the skies").
+- A revision table example is a line of the dialogues the heading cites (check each with first_seen.py), with the English of that line; the rule under the table fits every row (mà sits between two parts, not at the end), and keep one English word for a Vietnamese word across the week (thường is "usually", hay "often", giọng "accent", nho nhỏ "smallish").
+- Claims about words and Vietnamese places are cut when not sure (bảo "look after", "harsher to Hanoi ears", "love held back", "songs travel everywhere"); má is "cheek" everywhere and "Mum" in the south, never "cheek in the north".

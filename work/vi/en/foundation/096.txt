@@ -6,43 +6,61 @@ bases: es en
 numeral: Bài thứ chín mươi sáu
 title: Cẩn thận thanh
 title.es: Cuidado con los tonos
+title.en: Mind your tones
 voices: m f m f m f m f m f m f m m f m f
 
 dialogue:
 - Cô ơi, cho tôi một cái bảo! Sáng nay đói quá rồi, từ sớm đến giờ.
   es: ¡Señorita, deme un «bảo»! Tengo muchísima hambre desde temprano.
+  en: Miss, give me one "bảo"! I've been so hungry since early this morning.
 - Bảo?
   es: ¿«Bảo»?
+  en: "Bảo"?
 - Vâng… bánh bảo! Bánh ở đây nhìn thơm quá.
   es: Sí… ¡un bollo «bảo»! Los de aquí tienen muy buena pinta.
+  en: Yes… "bánh bảo"! The ones here look so good.
 - Bánh bao! Thanh ngang, không phải hỏi. Anh đọc lại từng tiếng một xem.
   es: ¡«Bánh bao»! Tono ngang, no el hỏi. Repítelo despacio, sílaba a sílaba. (bánh bao! tono horizontal, no ser hỏi)
+  en: "Bánh bao"! The ngang tone, not the hỏi tone. Say it again, one syllable at a time.
 - À, bánh bao. Xin lỗi, tôi nói nhầm thanh!
   es: Ah, «bánh bao». ¡Perdón, he dicho mal el tono!
+  en: Oh, "bánh bao". Sorry, I got the tone wrong!
 - Dạ, không sao. Còn gì nữa không ạ?
   es: No pasa nada. ¿Algo más? (sí, no haber-problema. todavía qué más no)
+  en: No problem. Anything else?
 - Dạ chưa ạ, tôi xem thêm đã.
   es: No todavía, déjame mirar un poco más.
+  en: Not yet, I'll look a bit more first.
 - Vâng, bánh vừa hấp xong nóng hổi, anh cứ xem thoải mái nhé.
   es: Sí, los bollos acaban de salir del vapor, mira con calma.
+  en: Yes, the buns have just come out of the steamer, piping hot. Take your time, OK?
 - Cô… má đẹp quá, hôm nay trông cô tươi thật!
   es: ¡Señorita… qué mejilla más bonita! Hoy te ves radiante.
+  en: Miss… what lovely cheeks! You look radiant today, really!
 - Má?
   es: ¿Mejilla?
+  en: "Cheek"?
 - Ý tôi là… mẹ cô! Chắc mẹ cô cũng đẹp như cô.
   es: Quiero decir… ¡su madre! Seguro que tu madre también es tan guapa como tú. (idea yo ser… madre usted)
+  en: I mean… your mother! I'm sure your mother is as lovely as you.
 - À! Mẹ tôi. Ở Hà Nội nói mẹ, không nói má, anh ạ.
   es: ¡Ah! Mi madre. En Hanói se dice «mẹ», no «má», ¿vale?
+  en: Oh! My mother. In Hanoi people say "mẹ", not "má", sir.
 - Má là… bên mặt, tôi biết rồi, nhưng nói nhanh là nhầm ngay!
   es: «Má» es… la mejilla; ya lo sé, ¡pero si hablo deprisa me equivoco enseguida! (má ser… lado cara)
+  en: "Má" is… the cheek, I know, but if I speak fast I get it wrong straight away!
 - Như bài «ma, má, mà…» hôm qua tôi học!
   es: ¡Como la lección de «ma, má, mà…»! La estudié ayer.
+  en: Like the "ma, má, mà…" lesson I studied yesterday!
 - Anh nhớ bài đấy à?
   es: ¿Te acuerdas de esa lección?
+  en: Do you remember that lesson?
 - Vâng, nhưng vẫn hay nhầm lắm.
   es: Sí, pero sigo equivocándome mucho.
+  en: Yes, but I still get them wrong a lot.
 - Dạ, đúng rồi. Thanh khác, nghĩa khác. Một cái bánh bao nhé?
   es: Eso es. Otro tono, otro sentido. ¿Un «bánh bao», vale?
+  en: Yes, that's right. Different tone, different meaning. One bánh bao, OK?
 
 notes.es:
 1. Bánh bao: bollo relleno al vapor (bao, tono ngang). Bảo (hỏi) = decir / encargar / proteger. Báo (sắc) = periódico / avisar. El alumno pide bảo y bảo… y la vendedora oye otra palabra. Pareja mínima real: bao / bảo / báo.
@@ -50,26 +68,42 @@ notes.es:
 3. Má / mẹ: en el norte má = mejilla; mẹ = madre (lección 15). En el sur má puede ser «mamá». El alumno quiere elogiar a la madre y suelta má: suena a mejilla. Ý tôi là…: quiero decir… (ý = idea / intención).
 4. Như bài «ma, má, mà…»: como la serie de la lección 92. Thanh khác, nghĩa khác resume en cuatro palabras lo que allí decía el texto. El giro: dos tropiezos, una vendedora paciente… y al final, un bánh bao de verdad.
 
+notes.en:
+1. Bánh bao is a "steamed bun", with bao in the level (ngang) tone. Bảo, with the hỏi tone, means "tell". The learner asks for one "bảo" by mistake, and the seller hears a different word: bao and bảo differ only in tone.
+2. Thanh ngang, không phải hỏi is the seller naming the tone: "the ngang tone, not the hỏi tone". Không sao is "no problem". The seller answers the customer with dạ and ạ, as a seller does when serving someone.
+3. Má is "cheek", and in the south it also means "Mum"; mẹ is "mother" (lesson 15), the word Hanoi uses. The learner wants to praise the seller's mother but says má, which sounds like "cheek". Ý tôi là… is "I mean…", where ý is "idea" or "intention".
+4. Như bài «ma, má, mà…» hôm qua tôi học is "like the "ma, má, mà" lesson I studied yesterday" (lesson 92). Thanh khác, nghĩa khác sums up in four words what that lesson said. The twist: two slips, a patient seller, and, at the end, the offer of a bánh bao.
+
 ex1:
 - Cho tôi một cái bánh bao.
   es: Deme un «bánh bao».
+  en: Give me one bánh bao.
 - Không phải bảo, là bao!
   es: ¡No es «bảo», es «bao»!
+  en: It's not "bảo", it's "bao"!
 - Ở Hà Nội, mẹ không phải má.
   es: En Hanói, «mẹ» no es «má».
+  en: In Hanoi, "mẹ" is not "má".
 - Má ở hai bên mặt.
   es: Las mejillas están a los dos lados de la cara.
+  en: Cheeks are on both sides of the face.
 - Thanh khác thì nghĩa khác.
   es: Si el tono cambia, el significado cambia.
+  en: A different tone means a different meaning.
 
 ex2:
 - Cho tôi hai cái bánh [bao] nhé?
   es: Deme dos «bánh bao», ¿vale?
+  en: Give me two steamed buns, OK?
 - «Bao» có thanh [ngang], «bảo» có thanh hỏi.
   es: «Bao» tiene el tono ngang, «bảo» el hỏi.
+  en: "Bao" has the level tone, and "bảo" has the hỏi tone.
 - Ở miền Nam, người ta gọi [mẹ] là «má».
   es: En el sur llaman «má» a la madre.
+  en: In the south, people call Mum "má".
 - Má chị ấy [đẹp] quá!
   es: ¡Qué bonitas mejillas tiene ella!
+  en: Her cheeks are so lovely!
 - Xin [lỗi], tôi nói sai thanh.
   es: Perdón, he dicho mal el tono.
+  en: Sorry, I said the tone wrong.
