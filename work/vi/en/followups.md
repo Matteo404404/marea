@@ -24,3 +24,4 @@
 - vi Mastery 72 «Cây muốn lặng mà gió chẳng dừng»: the proverb has đừng: FIXED 2026-12-16 in the working copy (line 66, notes 11) and in content/vi/appendix-mastery.es.txt.
 - vi Mastery week 12, 2026-12-16: 084 task.es «unas 120–160 palabras» against a 115-word model → «unas 115». Kept: 084 es «Sí, perdón» (Bin takes the correction; the Spanish adapts the tone); Hằng is Auntie to Hà and Bin's mother (081 «Em với thằng Bin»), both right.
 - vi Mastery 87 ex1 1: «Anh viết vội … tận tay mẹ» mixed the dialogue's anh with the son of ex1 2 (es: a son to Mamá) → «Con viết vội …», en to match, 2026-12-16. Kept: 089 quotes Spanish words its Vietnamese discusses (shared.md).
+- vi Mastery 97 es «chaquetas» for áo (garments in the English) and 96 Khải made male by the es (the Vietnamese gives no sex): minor, kept. 2026-12-16.
