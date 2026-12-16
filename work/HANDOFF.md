@@ -222,7 +222,9 @@ Italian→Spanish complete (Foundation, Perfectionnement, Mastery + books). Then
    Foundation (2026-12-15): English side of the 100 lessons merged (da8c586; every week checked, voices fixed in 25, 45;
    71's «để anh lo» → «để cô lo»; Spanish-side fixes in 7, 8, 12), English book content/vi/appendix-foundation.en.txt by Opus
    (prompt work/vi/en/book-prompt.md; it also fixed 19 examples, 114 lesson lists and 3 index rows of the Spanish book), released as v1.18.2.
-   Perfectionnement running from 2026-12-15. User, 2026-12-15 evening: after Perfectionnement (v1.18.3) STOP; Mastery and v1.19.0 only when the user says, then it→ru.
+   Perfectionnement (2026-12-15/16): English side of the 70 lessons merged (1cf98ef; every week checked; voices of 58 fixed;
+   Spanish 49 table row fixed), English book content/vi/appendix-perfectionnement.en.txt by Opus (106 grammar rows,
+   81 index topics, 191 phrases; 3 Spanish book rows fixed), released as v1.18.3. Mastery NOT started. User, 2026-12-15 evening: after Perfectionnement (v1.18.3) STOP; Mastery and v1.19.0 only when the user says, then it→ru.
    Started (user, 2026-12-15: go, after the v1.18.1 rebrand release): full auto, Foundation → v1.18.2, Perfectionnement → v1.18.3, Mastery + cohesion audit → v1.19.0 (runner: python3 -I work/tools/addbase/run.py . work/tools/addbase/vi-en.json <stage>).
 5. **Later (user, 2026-12-05): Arabic and Russian** as new target languages; not scheduled. Typing is ready
    (src/keyboard.rs, v1.16.4: letter row, phonetic Latin keys for ru/ar, native layouts passed through).

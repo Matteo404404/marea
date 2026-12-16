@@ -51,7 +51,8 @@ introduction, and an appendix with style and grammar, an index and the
 expressions; since v1.18.2 Vietnamese speaks to English speakers too:
 Foundation is complete for them, with translations and notes rethought for
 English readers, figured pronunciation respelled for English readers with the
-same tone arrows, and its own book in English), then Dutch for Italian speakers (Foundation is complete: 100
+same tone arrows, and its own book in English; since v1.18.3 Perfectionnement is
+too: 70 lessons with English translations and notes, and its own book in English), then Dutch for Italian speakers (Foundation is complete: 100
 lessons of the Dutch of the Netherlands with translations and notes in
 Italian, figured pronunciation respelled for Italian readers, an introduction
 and an appendix with the grammar, a grammar index, the words and the
