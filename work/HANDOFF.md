@@ -11,6 +11,7 @@ index (MEMORY.md is loaded automatically) and only the files named below.
   `renamed`, test old_mac_bundle_takes_the_new_name); releases no longer ship old-named files (15 assets);
   docs, work files, the old-path symlinks and the old env fallbacks no longer carry the old name.
   Then (user, same day): en→vi full auto to v1.19.0, then Italian→Russian, from scratch, to v1.20.0.
+- v1.19.0 (2026-12-16): English→Vietnamese complete (Mastery + book + cohesion audit; see 3c). it→ru waits for the user's word.
 - Last release: **v1.15.0** (2026-12-01): Italian→French complete. Mastery for Italian speakers:
   Italian side of lessons 1–100 (bases: es it), book content/fr/appendix-mastery.it.txt (Opus, checked
   against the final notes), Perfezionamento book intro now points to Padronanza. Haiku wrote it week
@@ -224,7 +225,13 @@ Italian→Spanish complete (Foundation, Perfectionnement, Mastery + books). Then
    (prompt work/vi/en/book-prompt.md; it also fixed 19 examples, 114 lesson lists and 3 index rows of the Spanish book), released as v1.18.2.
    Perfectionnement (2026-12-15/16): English side of the 70 lessons merged (1cf98ef; every week checked; voices of 58 fixed;
    Spanish 49 table row fixed), English book content/vi/appendix-perfectionnement.en.txt by Opus (106 grammar rows,
-   81 index topics, 191 phrases; 3 Spanish book rows fixed), released as v1.18.3. Mastery NOT started. User, 2026-12-15 evening: after Perfectionnement (v1.18.3) STOP; Mastery and v1.19.0 only when the user says, then it→ru.
+   81 index topics, 191 phrases; 3 Spanish book rows fixed), released as v1.18.3. Mastery (2026-12-16, user: "vai fino alla 1.19"): English side of the 100 lessons merged (edd3c26; every week checked;
+   Vietnamese/Spanish fixes in 11, 14, 27, 38, 41, 49, 51, 54–56, 61–63, 66, 67, 72 (proverb «gió chẳng đừng», Spanish book too), 84, 87; list in
+   work/vi/en/followups.md), English book content/vi/appendix-mastery.en.txt by Opus (162 grammar rows, 109 index topics, 285 expressions;
+   4 Spanish book rows fixed; the English Foundation and Perfectionnement books say Mastery is ready), Sonnet cohesion audit of the three English
+   courses (2 cross-course refs fixed, terms unified: reduplicated word, sentence particle, kinship word; 4 pointers to Foundation; kẻo, không sao
+   aligned), released as v1.19.0. en→vi is a DONE pair. Open: Mastery 69 task and 70 notes keep the Spanish song of the shared model
+   (the model text is about Spanish stress). NEXT: Italian→Russian from scratch to v1.20.0, only on the user's word.
    Started (user, 2026-12-15: go, after the v1.18.1 rebrand release): full auto, Foundation → v1.18.2, Perfectionnement → v1.18.3, Mastery + cohesion audit → v1.19.0 (runner: python3 -I work/tools/addbase/run.py . work/tools/addbase/vi-en.json <stage>).
 5. **Later (user, 2026-12-05): Arabic and Russian** as new target languages; not scheduled. Typing is ready
    (src/keyboard.rs, v1.16.4: letter row, phonetic Latin keys for ru/ar, native layouts passed through).
