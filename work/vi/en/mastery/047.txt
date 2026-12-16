@@ -6,68 +6,99 @@ bases: es en
 numeral: Bài thứ bốn mươi bảy
 title: Vì sao ta nghe ra thanh
 title.es: Por qué oímos los tonos
+title.en: Why We Hear the Tone
 
 dialogue:
 - Khi người Việt nghe một tiếng, họ không chỉ nghe «nguyên âm cộng phụ âm»; họ nghe cả đường cao độ đi lên, đi xuống, gãy hoặc nặng.
   es: Cuando un vietnamita oye una sílaba, no oye solo «vocal más consonante»; oye también el camino de la altura que sube, baja, se quiebra o pesa.
+  en: When Vietnamese people hear a syllable, they do not hear only "vowel plus consonant"; they also hear the pitch line that goes up, goes down, breaks or is heavy.
 - Thanh không phải đồ trang trí trên chữ quốc ngữ: dấu trên giấy là cách ghi lại một phần của cái tai đã phân loại từ trước.
   es: El tono no es un adorno del chữ quốc ngữ: la marca en el papel es un modo de anotar una parte de lo que el oído ya había clasificado.
+  en: The tone is not a decoration on chữ quốc ngữ: the mark on paper is a way of recording a part of what the ear had already sorted.
 - Nói đơn giản: thanh là cách dùng cao độ và chất giọng để phân biệt từ, cùng một khung âm đoạn.
   es: En simple: el tono es el uso de la altura y de la calidad de voz para distinguir palabras dentro de un mismo marco silábico.
+  en: Put simply: a tone is the use of pitch and voice quality to tell words apart within the same segmental frame.
 - Ví dụ quen: ma, mà, má, mả, mã, mạ — sáu hướng khác nhau, sáu nghĩa khác nhau trong khẩu ngữ miền Bắc.
   es: Ejemplo conocido: ma, mà, má, mả, mã, mạ — seis caminos distintos, seis sentidos distintos en el habla del norte.
+  en: A familiar example: «ma», «mà», «má», «mả», «mã», «mạ» — six different directions, six different meanings in northern spoken Vietnamese.
 - Người ngoài nghe lần đầu thường bảo «tôi nghe cao thấp»; người trong cuộc nghe «tôi nghe từ nào».
   es: Quien viene de fuera suele decir la primera vez «oigo agudo y grave»; quien vive dentro oye «oigo qué palabra es».
+  en: Outsiders, hearing it for the first time, usually say "I hear high and low"; insiders hear "I hear which word".
 - Đó là điểm mấu chốt: với người đã học hệ thống, thanh là nhãn từ, không chỉ là giai điệu.
   es: Ese es el punto clave: para quien ya aprendió el sistema, el tono es una etiqueta de palabra, no solo una melodía.
+  en: That is the key point: for someone who has learned the system, the tone is a word label, not just a melody.
 - Tai không «vẽ» đường cao độ như máy đo; tai so khớp nhanh với kho mẫu trong đầu: đây có phải má không, có phải mà không.
   es: El oído no «dibuja» la curva de altura como un aparato; encaja rápido con el almacén de modelos de la cabeza: ¿es má?, ¿es mà?
+  en: The ear does not "draw" the pitch line like a measuring machine; it matches quickly against the store of patterns in the head: is this «má» or not, is it «mà» or not.
 - Kho mẫu ấy được dựng bằng hàng nghìn lần nghe đúng ngữ cảnh: mẹ nói má, bạn nói mà, bản tin nói mã…
   es: Ese almacén se construye con miles de oídas en contexto justo: la madre dice má, el amigo dice mà, el informativo dice mã…
+  en: That store of patterns is built from thousands of hearings in the right context: Mum says «má», a friend says «mà», the news bulletin says «mã»…
 - Vì thế trẻ nhỏ người Việt học thanh như học mặt chữ của miệng: trước khi viết dấu, chúng đã phân được nhiều cặp tối thiểu.
   es: Por eso el niño vietnamita aprende el tono como aprende la letra de la boca: antes de escribir la marca, ya separa muchos pares mínimos.
+  en: So young Vietnamese children learn tone as they learn the letters of the mouth: before they write the mark, they can already tell apart many minimal pairs.
 - Người lớn học tiếng Việt từ tiếng không thanh thường làm ngược: nhìn dấu trước, rồi cố «hát» theo mũi tên trong đầu.
   es: El adulto que aprende vietnamita desde una lengua sin tono suele hacer lo contrario: mira la marca primero, y luego intenta «cantar» según la flecha mental.
+  en: Adults who learn Vietnamese from a language without tones usually do it the other way round: they look at the mark first, then try to "sing" following the arrow in their head.
 - Cách ấy có ích lúc đầu; lâu dài, tai phải chuyển từ «hát đúng bài» sang «nhận đúng từ» trong ồn ào.
   es: Eso sirve al principio; a la larga, el oído debe pasar de «cantar bien la pieza» a «reconocer bien la palabra» en el ruido.
+  en: That method helps at first; in the long run, the ear must move from "singing the right tune" to "recognising the right word" in the din.
 - Trong quán đông, người bản ngữ vẫn bắt được thanh vì họ đoán theo chỗ đứng của từ trong câu, không chỉ theo đường đo sạch trên máy.
   es: En un local lleno, el nativo aún atrapa el tono porque adivina según el sitio de la palabra en la frase, no solo según la curva limpia del aparato.
+  en: In a crowded place, a native speaker still catches the tone because they guess from the position of the word in the sentence, not only from a clean pitch line on a machine.
 - Nói vậy không có nghĩa thanh «không phải âm»; nghĩa là nhận thanh là nhận cả bó: cao độ, độ dài, đặc giọng, và xác suất từ.
   es: Decir eso no significa que el tono «no sea sonido»; significa que oír el tono es oír un haz: altura, duración, timbre, y probabilidad de palabra.
+  en: Saying so does not mean that the tone is "not a sound"; it means that to hear a tone is to hear a whole bundle: pitch, length, timbre, and the probability of a word.
 - Máy đo ghi lại đường cao độ cơ bản; người nghe ghi «từ nào vừa đi qua».
   es: El aparato anota la curva fundamental; el oyente anota «qué palabra acaba de pasar».
+  en: The measuring machine records the basic pitch line; the listener records "which word has just passed".
 - Hai việc ấy liên quan, nhưng không trùng một-một: cùng một đường cao độ, ở tốc độ nói khác nhau, vẫn có thể được gắn nhãn khác nếu ngữ cảnh kéo.
   es: Las dos tareas se relacionan, pero no coinciden uno a uno: la misma curva, a otra velocidad de habla, aún puede etiquetarse distinto si el contexto tira.
+  en: The two tasks are related, but they do not match one to one: the same pitch line, at a different speed of speech, can still be given a different label if the context pulls.
 - Vì sao sáu thanh miền Bắc nghe «đủ»? Vì hệ thống đã cắt không gian cao độ–giọng thành sáu ngăn có lợi cho phân biệt từ trong ngôn ngữ ấy.
   es: ¿Por qué bastan los seis tonos del norte? Porque el sistema ha cortado el espacio altura–voz en seis cajones útiles para distinguir palabras en esa lengua.
+  en: Why do the six northern tones sound "enough"? Because the system has cut the space of pitch and voice into six compartments useful for telling words apart in that language.
 - Ngăn không phải bức tường thép: người nói lệch một chút, người nghe vẫn về đúng ngăn nếu còn chỗ dựa.
   es: El cajón no es un muro de acero: si quien habla se desvía un poco, quien oye aún vuelve al cajón justo si le queda apoyo.
+  en: A compartment is not a steel wall: if the speaker deviates a little, the listener still returns to the right compartment if there is something to lean on.
 - Chỗ dựa ấy có thể là từ láy, là cặp quen, là việc vừa nói đến «con ngựa» nên mã khó thành ma.
   es: Ese apoyo puede ser una reduplicación, un par conocido, o el hecho de que se acaba de hablar del «caballo», así que mã cuesta volverse ma.
+  en: That support can be a reduplicated word, a familiar pair, or the fact that a horse has just been talked about, so «mã» is hard to turn into «ma».
 - Thanh hỏi và thanh ngã thường làm người học ngoại mệt: hỏi đi xuống rồi lên, ngã đi lên và gãy giữa chừng; tai bản ngữ dựa thêm vào đặc giọng và thói quen từ.
   es: El tono hỏi y el ngã suelen cansar al aprendiz extranjero: el hỏi baja y vuelve a subir, el ngã sube y se quiebra a mitad; el oído nativo se apoya además en el timbre y en la costumbre léxica.
+  en: The «hỏi» and «ngã» tones often tire the foreign learner: «hỏi» falls and then rises, «ngã» rises and breaks in the middle; the native ear also leans on timbre and word habits.
 - Bài này không dạy «hát» sáu thanh; bài này giải thích vì sao người trong cuộc nghe ra từ trước khi kịp vẽ mũi tên.
   es: Esta pieza no enseña a «cantar» los seis tonos; explica por qué quien vive dentro oye la palabra antes de alcanzar a dibujar la flecha.
+  en: This piece does not teach how to "sing" the six tones; it explains why an insider hears the word before having time to draw the arrow.
 - Nếu bạn chỉ nhớ một hình: hãy tưởng tượng sáu ngăn tủ; mỗi tiếng rơi vào một ngăn; nhãn trên ngăn mới là từ.
   es: Si solo recuerda una imagen: imagine seis cajones de armario; cada sílaba cae en un cajón; la etiqueta del cajón es la palabra.
+  en: If you remember only one image: imagine six cupboard compartments; each syllable falls into one compartment; the label on the compartment is the word.
 - Máy đo là thước; tủ mới là chỗ để đồ.
   es: El aparato es la regla; el armario es donde se guarda.
+  en: The measuring machine is the ruler; the cupboard is the place for things.
 - Người học cần thước lúc đầu; muốn nghe như người bản ngữ, cần tủ đầy mẫu thật.
   es: El aprendiz necesita la regla al principio; para oír como un nativo, necesita el armario lleno de modelos reales.
+  en: A learner needs the ruler at first; to hear like a native speaker, they need a cupboard full of real patterns.
 - Và tủ ấy không đổ đầy bằng cách nhìn dấu im trên giấy một lần; nó đổ đầy bằng cách nghe cùng một cặp tối thiểu trong nhiều câu.
   es: Y ese armario no se llena mirando una sola vez la marca quieta en el papel; se llena oyendo el mismo par mínimo en muchas frases.
+  en: And that cupboard does not fill up by looking once at the still mark on paper; it fills up by hearing the same minimal pair in many sentences.
 - Vì thế, nghe thanh là kỹ năng nhận dạng, gắn với nghĩa, không chỉ là kỹ năng ca hát.
   es: Por eso oír el tono es una habilidad de reconocimiento, ligada al sentido, no solo una habilidad de canto.
+  en: So hearing the tone is a skill of recognition, tied to meaning, not only a singing skill.
 - Khi bạn bắt đầu «nghe ra từ» trước khi «nhớ tên thanh», bạn đang đi đúng hướng của tai trong cuộc.
   es: Cuando empiece a «oír la palabra» antes de «recordar el nombre del tono», irá en la dirección del oído de quien vive dentro.
+  en: When you start to "hear the word" before you "remember the name of the tone", you are going in the right direction, that of the insider's ear.
 - Còn khi bạn dừng lại ở chỗ «tôi hát đúng không?», bạn vẫn đang đứng ngoài tủ, cầm thước.
   es: Y cuando se quede en «¿lo canto bien?», seguirá fuera del armario, con la regla en la mano.
+  en: But when you stop at "am I singing it right?", you are still standing outside the cupboard, holding the ruler.
 - Hai việc ấy đều cần; chỉ có thứ tự lâu dài khác nhau.
   es: Las dos cosas hacen falta; solo cambia el orden a largo plazo.
+  en: Both are needed; only the order differs in the long run.
 - Người viết dấu trên chữ quốc ngữ ngày trước cũng đang cố giữ ngăn tủ ấy trên giấy; người nghe hôm nay vẫn mở tủ trước khi đọc dấu.
   es: Quien escribió las marcas del chữ quốc ngữ antaño también intentaba guardar aquellos cajones en el papel; quien oye hoy sigue abriendo el armario antes de leer la marca.
+  en: Those who wrote the marks on chữ quốc ngữ in the past were also trying to keep those compartments on paper; today's listener still opens the cupboard before reading the mark.
 - Vậy, vì sao ta nghe ra thanh? Vì thanh, với ta, là cửa vào từ; cao độ chỉ là một bản lề của cửa ấy.
   es: Así pues, ¿por qué oímos el tono? Porque el tono, para nosotros, es la puerta a la palabra; la altura es solo una bisagra de esa puerta.
+  en: So why do we hear the tone? Because the tone, for us, is the door into the word; pitch is only one hinge of that door.
 
 notes.es:
 1. Đường cao độ… gãy hoặc nặng: cao độ = altura tonal. Gãy = quebrarse (hỏi / ngã). Nặng = thanh nặng. El texto de divulgación abre por lo que hace el oído, no por la física sola.
@@ -84,31 +115,58 @@ notes.es:
 12. Nghe thanh = nhận dạng gắn nghĩa, không chỉ ca hát: đóng luận điểm. «Nghe ra từ» trước «nhớ tên thanh» = hướng của tai trong cuộc. Bản lề cửa: cao độ là một phần, cửa là từ.
 13. Người viết dấu quốc ngữ… giữ ngăn trên giấy: cầu nối lịch sử chữ (45) với tai hôm nay. Mở tủ trước khi đọc dấu: thứ tự của người trong cuộc.
 
+notes.en:
+1. Đường cao độ… gãy hoặc nặng: cao độ is "pitch"; gãy is "a break in the contour", as in «hỏi» and «ngã» (note 10); nặng is the "nặng" tone. The piece opens with what the ear does, not with physics alone.
+2. Dấu trên chữ quốc ngữ… tai đã phân loại từ trước: the same point as in lesson 45, where tone marks are the legacy of recording the voice. Here the mark records what the ear had already sorted.
+3. Thanh… phân biệt từ… khung âm đoạn: a plain definition for readers who are not specialists; khung âm đoạn is the "segmental frame", the vowels and consonants that stay the same. ma, mà, má, mả, mã, mạ are the minimal pairs of northern spoken Vietnamese.
+4. «Nghe cao thấp» / «nghe từ nào»: the contrast between outsider and insider. nhãn từ is a "word label", not a melody: this is the central point of the piece.
+5. So khớp với kho mẫu… hàng nghìn lần nghe đúng ngữ cảnh: kho mẫu is "store of patterns". The ear classifies; it does not draw as the machine does.
+6. Trẻ học thanh trước dấu… người lớn nhìn dấu rồi «hát»: the order of learning is reversed for adults. The long-term aim, recognising the right word in the din, replaces singing the right tune.
+7. Chỗ đứng của từ trong câu… đường đo sạch trên máy: context and the likelihood of a word move with the pitch. bó is "bundle": pitch, length, timbre and the probability of a word.
+8. Máy đo ghi lại đường cao độ cơ bản… «từ nào vừa đi qua»: the two tasks are related but not one to one. đường cao độ cơ bản is the basic pitch line; context can pull the label.
+9. Sáu thanh miền Bắc… sáu ngăn… không phải tường thép: the compartments are the system's. A slight deviation still returns to the right compartment if there is support: a reduplicated word, a familiar pair, or a context about horses, which keeps «mã» from becoming «ma».
+10. Thanh hỏi và thanh ngã… hỏi đi xuống rồi lên, ngã đi lên và gãy giữa chừng… đặc giọng và thói quen từ: đặc giọng is "timbre". «hỏi» falls and then rises; «ngã» rises and breaks in the middle. This is the classic difficulty for a learner; the native speaker does not rest only on the arrow.
+11. Sáu ngăn tủ… thước / tủ: the ruler is the measuring machine and the cupboard is the store of real patterns. Looking once at a still mark is not the same as hearing the minimal pair in many sentences.
+12. Nghe thanh là kỹ năng nhận dạng… bản lề của cửa ấy: the closing argument. Hearing the word before naming the tone is the insider's direction. Pitch is one hinge of the door; the door is the word.
+13. Người viết dấu trên chữ quốc ngữ… giữ ngăn tủ ấy trên giấy: the historical bridge from the history of writing (lesson 45) to today's ear. The tone marks of the past kept the compartments on paper; opening the cupboard before reading the mark is the insider's order.
+
 ex1:
 - Với người trong cuộc, thanh là nhãn từ; cao thấp chỉ là một phần của việc nhận ra từ nào.
   es: Para quien vive dentro, el tono es etiqueta de palabra; lo agudo y lo grave son solo una parte de reconocer qué palabra es.
+  en: For an insider, the tone is a word label; high and low are only one part of recognising which word it is.
 - Trẻ bản ngữ thường phân cặp tối thiểu trước khi viết đúng mọi dấu trên giấy.
   es: El niño nativo suele separar pares mínimos antes de escribir bien todas las marcas en el papel.
+  en: Native-speaking children usually tell apart minimal pairs before they write every mark on paper correctly.
 - Trong ồn ào, ngữ cảnh câu giúp bắt thanh không kém đường đo trên máy.
   es: En el ruido, el contexto de la frase ayuda a atrapar el tono no menos que la curva del aparato.
+  en: In the din, the context of the sentence helps catch the tone no less than the pitch line on a machine.
 - Hỏi và ngã đều có gãy; tai bản ngữ còn dựa vào đặc giọng và từ quen.
   es: Hỏi y ngã se quiebran ambos; el oído nativo se apoya también en el timbre y en la palabra habitual.
+  en: «Hỏi» and «ngã» both have a break; the native ear also leans on timbre and familiar words.
 - Muốn nghe như người trong cuộc, hãy đổ đầy tủ mẫu bằng nhiều câu, không chỉ cầm thước hát một lần.
   es: Para oír como quien vive dentro, llene el armario de modelos con muchas frases; no se quede solo con la regla cantando una vez.
+  en: To hear like an insider, fill the cupboard of patterns with many sentences, not just hold the ruler and sing once.
 
 ex2:
 - Thanh dùng cao độ và chất giọng để [phân] biệt từ.
   es: El tono usa la altura y la calidad de voz para distinguir palabras.
+  en: The tone uses pitch and voice quality to tell words apart.
 - Người ngoài nghe cao thấp; người trong cuộc nghe [từ] nào.
   es: Quien viene de fuera oye agudo y grave; quien vive dentro oye qué palabra es.
+  en: Outsiders hear high and low; insiders hear which word.
 - Tai so khớp với [kho] mẫu trong đầu hơn là «vẽ» như máy đo.
   es: El oído encaja con el almacén de modelos de la cabeza más que «dibujar» como el aparato.
+  en: The ear matches against the store of patterns in the head rather than "drawing" like a measuring machine.
 - Sáu thanh miền Bắc như sáu [ngăn] tủ có nhãn từ.
   es: Los seis tonos del norte son como seis cajones de armario con etiqueta de palabra.
+  en: The six northern tones are like six labelled cupboard compartments.
 - Nghe thanh là kỹ năng [nhận] dạng gắn nghĩa, không chỉ kỹ năng ca hát.
   es: Oír el tono es una habilidad de reconocimiento ligada al sentido, no solo una habilidad de canto.
+  en: Hearing the tone is a skill of recognition tied to meaning, not only a singing skill.
 
 tasks:
 - Trong thống kê, «trung bình» không phải «mọi người». Nó là một mốc giữa đám số; có người cao hơn, có người thấp hơn. Nếu bạn chỉ nhớ trung bình, bạn quên độ phân tán: hai lớp có cùng điểm trung bình vẫn có thể một lớp đều, một lớp lệch mạnh. Muốn hiểu số, hãy hỏi thêm: khoảng dao động bao nhiêu, và mốc ấy đại diện cho ai. Câu hỏi ấy biến con số đẹp thành bức tranh có người.
   task.es: Explica con sencillez una idea de tu propio campo (como este texto explica los tonos). Registro de divulgación: imagen clara, sin jerga innecesaria.
+  task.en: Explain simply one idea from your own field, as this piece explains the tones, in Vietnamese, in about 80 words (the model has 82): a popular register, a clear image, no needless jargon.
   rubric.es: Una sola idea central; al menos una imagen o ejemplo llano; no acumula definiciones de manual; el vietnamita suena a bài phổ biến, no a abstract; el lector no especialista entiende el punto.
+  rubric.en: One central idea; at least one plain image or example; no string of textbook definitions; the Vietnamese reads like a popular article, not an abstract, with no calque from English such as «Ý này là quan trọng» for "This idea is important", where là cannot stand before an adjective; a reader who is not a specialist gets the point.
