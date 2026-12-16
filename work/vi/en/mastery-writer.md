@@ -235,3 +235,10 @@ content/vi/appendix-foundation.en.txt and appendix-perfectionnement.en.txt): one
 - chữ is "word" (syllable only for the metre of a verse line); a note holds no remark on "the lesson", "the week's thesis" or "the task". In an ex2 line the English «…» never encloses English: write "about", "safe" in "…".
 - Lessons about Spanish speakers (33) follow shared.md: task.en keeps the Spanish-speaking classmate; the Spanish words the Vietnamese quotes stay, and the English note says what the same word does to an English speaker only where it is true (gateau, pin, chemise). "A pin for clothes", never "clothes pin" (a peg in American English).
 - Read the Vietnamese before translating a clause: "Để tâm vào việc khác với đau tim…" is "paying attention to a matter is not the same as heart pain", not "a different matter"; "Em lắc" is "shook his head", not "gave a small shake".
+
+## Rules added after week 6 (lessons 36–42)
+
+- Write only the `en` lines and `notes.en`: never replace an `es` line or a `notes.es` note (036 note 16 es was overwritten with English); diff against HEAD for removed lines before finishing.
+- A Vietnamese phrase quoted inside a line is translated in "…", with no «…» plus bracketed gloss ("«hơi cao» (a little high)", "«thôi nôi» (…)"); keep Vietnamese, without a gloss, only for a word the line defines or corrects (address words, "the word «mặc cả»"). A word-only quote in an ex2 line takes the plain English the blank needs.
+- Translate what the Vietnamese says and no more: tầng ba is "third floor" (no counting from the ground), no "only", "whole", "of the workers", "just" the Vietnamese lacks; nhắc is "remind", báo trước is "notice"; the same Vietnamese word keeps one English (thực tế "reality", ngủ trưa "midday nap" not "siesta", mờ "hazy", phủ lớp "coating", củng cố "strengthen", kiện toàn "consolidate").
+- A revision table copies the es form column exactly, translates every es meaning column (also where es has Vietnamese there), and has one true sentence under it about English; a note says nothing about "the lesson" or the translation ("English keeps one I", "closes the lesson").

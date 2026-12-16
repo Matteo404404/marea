@@ -6,70 +6,102 @@ bases: es en
 numeral: Bài thứ ba mươi sáu
 title: Hợp đồng thuê nhà
 title.es: El contrato de alquiler
+title.en: The Rental Contract
 
 dialogue:
 - HỢP ĐỒNG THUÊ NHÀ Ở số 08/2025/HĐT giữa bên A và bên B.
   es: CONTRATO DE ARRENDAMIENTO DE VIVIENDA núm. 08/2025/HĐT entre la parte A y la parte B.
+  en: HOUSING RENTAL CONTRACT No. 08/2025/HĐT between Party A and Party B.
 - Bên A (Bên cho thuê): Công ty TNHH Nhà An Cư, trụ sở tại số 12 ngõ Ải Quốc, quận Đống Đa, Hà Nội, đại diện bởi ông Lê Minh Khoa.
   es: Parte A (arrendador): Sociedad de responsabilidad limitada Nhà An Cư, domicilio en el núm. 12 del callejón Ải Quốc, distrito Đống Đa, Hanói, representada por el señor Lê Minh Khoa.
+  en: Party A (the landlord): Nhà An Cư Limited Liability Company, registered office at No. 12, Ngõ Ải Quốc, Đống Đa district, Hanoi, represented by Mr Lê Minh Khoa.
 - Bên B (Bên thuê): bà Trần Thu Hà, sinh năm 1992, số căn cước 001234567890, địa chỉ liên hệ số 5 phố Láng Hạ.
   es: Parte B (arrendataria): la señora Trần Thu Hà, nacida en 1992, documento de identidad 001234567890, domicilio de contacto núm. 5 de la calle Láng Hạ.
+  en: Party B (the tenant): Mrs Trần Thu Hà, born in 1992, identity card No. 001234567890, contact address No. 5, phố Láng Hạ.
 - Điều 1. Đối tượng thuê: căn hộ tầng ba, diện tích sử dụng khoảng bốn mươi hai mét vuông, tại địa chỉ nêu trên của bên A.
   es: Artículo 1. Objeto del arriendo: el piso del tercer piso, superficie útil de unos cuarenta y dos metros cuadrados, en la dirección arriba indicada de la parte A.
+  en: Article 1. Subject matter of the lease: a third-floor flat, usable area of about forty-two square metres, at Party A's address stated above.
 - Điều 2. Thời hạn thuê: mười hai tháng, kể từ ngày một tháng tư năm hai nghìn không trăm hai mươi lăm đến hết ngày ba mươi một tháng ba năm hai nghìn không trăm hai mươi sáu.
   es: Artículo 2. Plazo: doce meses, desde el uno de abril de dos mil veinticinco hasta el treinta y uno de marzo de dos mil veintiséis inclusive.
+  en: Article 2. Term of the lease: twelve months, from 1 April 2025 up to and including 31 March 2026.
 - Điều 3. Giá thuê: tám triệu đồng một tháng, thanh toán trước ngày năm hàng tháng bằng chuyển khoản vào tài khoản bên A ghi tại phụ lục.
   es: Artículo 3. Renta: ocho millones de đồng al mes, a abonar antes del día cinco de cada mes por transferencia a la cuenta de la parte A que figura en el anexo.
+  en: Article 3. Rent: eight million dong a month, payable before the fifth of each month by bank transfer to the account of Party A listed in the annex.
 - Điều 4. Tiền đặt cọc: mười sáu triệu đồng, tương đương hai tháng tiền thuê, bên B nộp khi ký hợp đồng.
   es: Artículo 4. Fianza: dieciséis millones de đồng, equivalentes a dos meses de renta, que la parte B entrega al firmar el contrato.
+  en: Article 4. Deposit: sixteen million dong, equal to two months' rent, which Party B pays when signing the contract.
 - Tiền đặt cọc được hoàn trả trong vòng mười lăm ngày sau khi chấm dứt hợp đồng, trừ trường hợp bên B vi phạm nghĩa vụ gây thiệt hại.
   es: La fianza se devolverá en el plazo de quince días tras la extinción del contrato, salvo que la parte B incumpla obligaciones causando daños.
+  en: The deposit is refunded within fifteen days after the contract is terminated, unless Party B breaches its obligations and causes damage.
 - Điều 5. Nghĩa vụ bên B: sử dụng nhà đúng mục đích ở; không chuyển nhượng, cho thuê lại hoặc để người khác ở thường xuyên khi chưa có văn bản đồng ý của bên A.
   es: Artículo 5. Obligaciones de la parte B: usar la vivienda para residencia; no ceder, realquilar ni dejar que otros residan de forma habitual sin consentimiento escrito de la parte A.
+  en: Article 5. Obligations of Party B: use the premises for residential purposes; not to assign, sublet or let other people live there on a regular basis without written consent from Party A.
 - Bên B chịu chi phí điện, nước, internet và phí quản lý theo hóa đơn thực tế; bảo quản tài sản, sửa chữa hư hỏng do mình gây ra.
   es: La parte B asume electricidad, agua, internet y cuota de comunidad según factura real; conserva los bienes y repara los daños que cause.
+  en: Party B pays for electricity, water, internet and building management fees according to the actual bills, keeps the property in good order, and repairs any damage it causes.
 - Điều 6. Nghĩa vụ bên A: giao nhà đúng hiện trạng kèm biên bản bàn giao; bảo đảm quyền sử dụng ổn định trong thời hạn thuê; sửa chữa hư hỏng thuộc kết cấu và hệ thống kỹ thuật chung.
   es: Artículo 6. Obligaciones de la parte A: entregar la vivienda en el estado acordado con acta de entrega; garantizar el uso estable durante el plazo; reparar daños de estructura y de las instalaciones comunes.
+  en: Article 6. Obligations of Party A: hand over the premises in their current condition, with a handover record; guarantee stable use during the term of the lease; repair damage to the structure and to the common technical systems.
 - Điều 7. Chấm dứt hợp đồng: hết hạn; thỏa thuận bằng văn bản; hoặc đơn phương theo luật khi bên kia vi phạm nghiêm trọng sau khi đã được nhắc bằng văn bản.
   es: Artículo 7. Extinción: al vencimiento; por acuerdo escrito; o unilateralmente conforme a la ley cuando la otra parte incumpla de forma grave tras un aviso escrito.
+  en: Article 7. Termination of the contract: on expiry; by written agreement; or unilaterally in accordance with the law, when the other party commits a serious breach after being reminded in writing.
 - Bên muốn chấm dứt sớm phải báo trước ít nhất ba mươi ngày, trừ trường hợp khẩn cấp đã được hai bên ghi nhận.
   es: Quien quiera terminar antes debe avisar con al menos treinta días, salvo urgencia reconocida por ambas partes.
+  en: A party that wants to end early must give at least thirty days' notice, except in an emergency that both parties have acknowledged.
 - Điều 8. Tranh chấp ưu tiên thương lượng; nếu không đạt thì đưa ra Tòa án nhân dân có thẩm quyền tại Hà Nội.
   es: Artículo 8. Los conflictos se intentan resolver primero por negociación; si no hay acuerdo, ante el Tribunal popular competente en Hanói.
+  en: Article 8. Disputes are to be settled by negotiation first; if that fails, they go to the competent People's Court in Hanoi.
 - Hợp đồng lập thành hai bản có giá trị như nhau; mỗi bên giữ một bản; có hiệu lực kể từ ngày ký.
   es: El contrato se firma en dos ejemplares de igual valor; cada parte conserva uno; surte efecto desde la fecha de firma.
+  en: The contract is drawn up in two copies of equal validity; each party keeps one; it takes effect from the date of signing.
 - Ký tại Hà Nội, ngày hai mươi tám tháng ba năm hai nghìn không trăm hai mươi lăm. Bên A. Bên B.
   es: Firmado en Hanói, el veintiocho de marzo de dos mil veinticinco. Parte A. Parte B.
+  en: Signed in Hanoi on 28 March 2025. Party A. Party B.
 - Đến đây là giấy tờ. Phần dưới là lời người đã ký bên B viết lại cho bạn cùng phòng, bằng tiếng người.
   es: Hasta aquí el papel. Lo que sigue es lo que la parte B reescribió para su compañera de piso, en lengua de personas.
+  en: That is where the paperwork ends. What follows is what the person who signed for Party B rewrote for a flatmate, in plain human language.
 - «Bên A» là chủ nhà, công ty; «bên B» là mình, người thuê.
   es: «Parte A» es el casero, la empresa; «parte B» soy yo, la inquilina.
+  en: «Bên A» is the landlord, the company; «bên B» is me, the tenant.
 - Căn hộ tầng ba, khoảng bốn mươi hai mét, thuê một năm; tiền tám triệu mỗi tháng, chuyển trước ngày năm.
   es: El piso del tercero, unos cuarenta y dos metros, un año; ocho millones al mes, transferencia antes del día cinco.
+  en: The third-floor flat, about forty-two square metres, for one year; eight million a month, transferred before the fifth.
 - Đặt cọc hai tháng: mười sáu triệu. Họ giữ, rồi trả lại trong mười lăm ngày sau khi mình trả nhà, trừ khi mình làm hỏng đồ hoặc làm sai hợp đồng.
   es: Fianza de dos meses: dieciséis millones. La guardan y la devuelven en quince días tras entregar las llaves, salvo que yo haya roto algo o el contrato.
+  en: Deposit of two months: sixteen million dong. They hold it, and return it within fifteen days after I hand the flat back, unless I have broken something or gone against the contract.
 - Không được cho người khác ở dài, không được cho thuê lại, không được đổi mục đích thành kho hoặc quán, nếu chưa có giấy họ đồng ý.
   es: No se puede dejar vivir a otros de forma fija, ni realquilar, ni convertir el piso en almacén o local, sin su papel de sí.
+  en: No letting other people live there long-term, no subletting, no turning it into a warehouse or a café, unless they have agreed in writing.
 - Điện nước mạng phí quản lý mình trả; hỏng do mình thì mình sửa; tường nứt vì ống chung thì họ sửa.
   es: Luz, agua, red y comunidad las pago yo; lo que rompa yo, lo arreglo yo; si la pared se agrieta por una tubería común, lo arreglan ellos.
+  en: I pay for electricity, water, internet and the management fee; if I break something, I fix it; if the wall cracks because of a shared pipe, they fix it.
 - Muốn chuyển đi sớm thì báo trước ba mươi ngày; hết hạn thì hết, trừ khi ký tiếp.
   es: Si quiero irme antes, aviso con treinta días; al vencimiento se acaba, salvo renovación.
+  en: If I want to move out early, I give thirty days' notice; when the term expires, it ends, unless I sign again.
 - Cãi nhau thì nói chuyện trước; không xong mới ra tòa ở Hà Nội.
   es: Si hay pelea, se habla primero; si no hay salida, al tribunal en Hanói.
+  en: If there is a row, talk first; if it does not work out, take it to court in Hanoi.
 - Hai bản, mỗi bên một; ký xong mới có hiệu lực, không phải lúc mình «đồng ý miệng» trên Zalo.
   es: Dos ejemplares, uno cada una; solo vale tras la firma, no cuando «dijimos que sí» por Zalo.
+  en: Two copies, one each; it takes effect only once it is signed, not when we have "agreed by word of mouth" on Zalo.
 - Bạn cùng phòng hỏi: «Vậy điều nào mình dễ quên nhất?»
   es: La compañera preguntó: «¿Y cuál es el artículo que más fácil se nos olvida?»
+  en: My flatmate asked: "So which article do we most easily forget?"
 - Tôi chỉ điều 5: không để bạn trai ở «thường xuyên» nếu chưa có văn bản.
   es: Señalé el artículo 5: no dejar que el novio viva «de forma habitual» sin papel escrito.
+  en: I pointed to Article 5: don't let the boyfriend live there "on a regular basis" without written consent.
 - «Thường xuyên» trên giấy không có lịch; trên đời thì chủ nhà sẽ đếm dép ở cửa.
   es: «De forma habitual» en el papel no trae calendario; en la vida, el casero cuenta las zapatillas en la puerta.
+  en: «Thường xuyên» on paper has no calendar; in real life the landlord counts the flip-flops at the door.
 - Bạn cười: «Vậy mình viết phụ lục: dép của ai cũng phải về trước nửa đêm.»
   es: Ella rió: «Entonces redactamos un anexo: toda zapatilla vuelve antes de medianoche.»
+  en: My flatmate laughed: "So let's write an annex: anyone's flip-flops must be back before midnight."
 - Tôi bảo: «Phụ lục ấy Zalo chấp nhận; hợp đồng thì không.»
   es: Dije: «Ese anexo lo acepta Zalo; el contrato, no.»
+  en: I said: "Zalo accepts that annex; the contract does not."
 - Rồi tôi gấp hai bản giấy, đặt lên tủ lạnh, và dán tờ ghi chú: «Ngày năm — chuyển khoản. Đọc lại điều 5 trước khi mua dép đôi thứ ba.»
   es: Luego doblé los dos ejemplares, los puse sobre la nevera y pegué un papelito: «Día cinco — transferencia. Relee el artículo 5 antes de comprar el tercer par de zapatillas.»
+  en: Then I folded the two paper copies, put them on the fridge, and stuck up a note: "The fifth: bank transfer. Reread Article 5 before buying the third pair of flip-flops."
 
 notes.es:
 1. HỢP ĐỒNG THUÊ NHÀ Ở số 08/2025/HĐT giữa bên A và bên B: hợp đồng thuê nhà ở = contrato de arrendamiento de vivienda. Bên A / bên B = parte A / parte B, la pareja fija del papel jurídico vietnamita: A suele ser quien da (cho thuê), B quien recibe (thuê). Số …/HĐT es el número interno inventado del contrato. El texto abre en mayúsculas de portada, no de conversación.
@@ -89,31 +121,61 @@ notes.es:
 15. Phụ lục ấy Zalo chấp nhận; hợp đồng thì không: Zalo acepta el chiste del anexo de zapatillas; el contrato, no. Hai bản… không phải lúc mình «đồng ý miệng» trên Zalo: đồng ý miệng = acuerdo oral / «sí» de boca. El contraste cierra el tema del văn bản.
 16. Dán tờ ghi chú: «Ngày năm — chuyển khoản. Đọc lại điều 5 trước khi mua dép đôi thứ ba.»: tờ ghi chú = el papelito. El final baja el contrato a la nevera y deja la obligación más fácil de olvidar en una frase que se puede leer al abrir la puerta.
 
+notes.en:
+1. HỢP ĐỒNG THUÊ NHÀ Ở số 08/2025/HĐT giữa bên A và bên B: the title is the formula of a legal paper, set in capitals as a cover page is<<X>> and bên B are "Party A" and "Party B", the fixed pair of a contract: A is usually the one who gives (cho thuê) and B the one who takes (thuê). The number 08/2025/HĐT is an internal code of the document.
+2. Bên A (Bên cho thuê)… Bên B (Bên thuê): bên cho thuê and bên thuê are "the landlord" and "the tenant"; the legal words are "lessor" and "lessee", rarely used in speech. Công ty TNHH is "limited liability company". The company's name is fictional. Đại diện bởi is "represented by". Số căn cước is "identity card number". The contract names people and figures; it is not an essay.
+3. Điều 1. Đối tượng thuê… diện tích sử dụng khoảng bốn mươi hai mét vuông: Điều is "Article", the numbered unit of the contract. Đối tượng thuê is "the subject matter of the lease", here the flat. Diện tích sử dụng is "usable area", the term of Vietnamese property papers. Khoảng is "about": the contract allows a margin, not a surveyor's figure.
+4. Điều 2. Thời hạn thuê: mười hai tháng, kể từ ngày… đến hết ngày…: thời hạn is "term". Kể từ … đến hết … is "from … up to and including …": both dates are written in full. The later gloss returns to một năm, "a year", the speech form of the same twelve months.
+5. Điều 3. Giá thuê… thanh toán trước ngày năm… bằng chuyển khoản: giá thuê is "the rent". Thanh toán is the formal word for paying; in speech people say trả tiền. Chuyển khoản is "bank transfer". Phụ lục is "annex". Trước ngày năm is "before the fifth": a fixed day, not "as soon as possible".
+6. Điều 4. Tiền đặt cọc… tương đương hai tháng tiền thuê: tiền đặt cọc is "the deposit", the sum held as security. Tương đương is "equal to". Hoàn trả is "refund". Chấm dứt hợp đồng is "termination of the contract". Trừ trường hợp … vi phạm nghĩa vụ gây thiệt hại is "except where … breaches an obligation and causes damage". Nghĩa vụ is a Sino-Vietnamese word for an obligation.
+7. Điều 5. Nghĩa vụ bên B… không chuyển nhượng, cho thuê lại… khi chưa có văn bản đồng ý: chuyển nhượng is "to assign", a right or property passed on; cho thuê lại is "to sublet". Ở thường xuyên is "to live there on a regular basis", the key phrase of Article 5. Văn bản đồng ý is "written consent". Đúng mục đích ở is "for residential purposes", not for business.
+8. Bên B chịu chi phí… bảo quản tài sản, sửa chữa hư hỏng do mình gây ra: chịu chi phí is "to bear the costs". Hóa đơn thực tế is "the actual bill". Bảo quản is "to keep in good order". Hư hỏng do mình gây ra is "damage caused by oneself": the line between what Party B repairs and what Party A repairs (sentence 11: the structure and the common systems).
+9. Điều 7. Chấm dứt… đơn phương theo luật khi bên kia vi phạm nghiêm trọng sau khi đã được nhắc bằng văn bản: đơn phương is "unilateral", by one party alone. Vi phạm nghiêm trọng is "serious breach". Nhắc bằng văn bản is "to remind in writing". Báo trước ít nhất ba mươi ngày is "at least thirty days' notice". The article separates three ways to end: expiry, written agreement and unilateral termination.
+10. Điều 8. Tranh chấp ưu tiên thương lượng… Tòa án nhân dân có thẩm quyền: tranh chấp is "dispute". Ưu tiên thương lượng is "gives priority to negotiation". Tòa án nhân dân is the "People's Court", the usual English name of the ordinary courts. Có thẩm quyền is "competent": the court with jurisdiction over the case. Hai bản có giá trị như nhau is "two copies of equal validity", the closing formula.
+11. Đến đây là giấy tờ. Phần dưới là lời người đã ký bên B… bằng tiếng người: giấy tờ is "the paperwork". Tiếng người is "plain human language", set against the Sino-Vietnamese legal register of the contract. The second half is a rewrite for a flatmate; it does not claim to be a second contract.
+12. «Bên A» là chủ nhà… «bên B» là mình: chủ nhà is "the landlord", the word of speech, where the contract says bên cho thuê. Mình is "I", in talk with a flatmate. The switch from bà Trần Thu Hà to mình marks who is speaking now; English cannot show it.
+13. Không được cho người khác ở dài… nếu chưa có giấy họ đồng ý: ở dài is "to live there long-term", the gloss of ở thường xuyên. Giấy họ đồng ý is "their written agreement": giấy is the everyday word for a paper, where văn bản is the formal one, and the contract uses văn bản. Kho and quán are the examples of a change of use: a warehouse and a café.
+14. «Thường xuyên» trên giấy không có lịch; trên đời thì chủ nhà sẽ đếm dép ở cửa: on paper, thường xuyên has no calendar; in life the landlord counts the flip-flops at the door. Đếm dép ở cửa is an informal test of "living there", the joke that answers Article 5 in the flatmate's own terms.
+15. Phụ lục ấy Zalo chấp nhận; hợp đồng thì không: Zalo, the messaging app, accepts that annex of flip-flops; the contract does not. Hai bản… không phải lúc mình «đồng ý miệng» trên Zalo: đồng ý miệng is "agreed by word of mouth", a spoken yes, which is not a signed agreement. The contrast closes the question of written form.
+16. Dán tờ ghi chú: «Ngày năm — chuyển khoản. Đọc lại điều 5 trước khi mua dép đôi thứ ba.»: tờ ghi chú is "the note", a slip stuck up on the fridge. Ngày năm is "the fifth", a day of the month, not a time. The ending takes the contract down to the fridge and leaves the duty in one sentence that can be read on opening the door.
+
 ex1:
 - Trong hợp đồng, «bên A» thường là bên cho thuê, «bên B» là bên thuê; đổi chỗ hai chữ là đổi cả nghĩa vụ.
   es: En el contrato, «parte A» suele ser el arrendador y «parte B» el arrendatario; cambiarles el sitio cambia también las obligaciones.
+  en: In the contract «bên A» is usually the landlord and «bên B» the tenant; swap the two words and the obligations change too.
 - Tiền đặt cọc tương đương hai tháng thuê được hoàn trả sau khi chấm dứt, trừ khi bên thuê gây thiệt hại.
   es: La fianza equivalente a dos meses se devuelve al extinguirse el contrato, salvo que el inquilino cause daños.
+  en: The deposit, equal to two months' rent, is refunded after the contract is terminated, unless the tenant causes damage.
 - «Ở thường xuyên» trên giấy không ghi số đêm; trên đời người ta đếm dép và ánh đèn.
   es: «Residir de forma habitual» en el papel no fija noches; en la vida se cuentan zapatillas y luces encendidas.
+  en: «Ở thường xuyên» on paper does not record how many nights; in real life people count the flip-flops and the lights.
 - Đơn phương chấm dứt sau khi đã nhắc bằng văn bản khác thỏa thuận miệng trên tin nhắn.
   es: Extinguir unilateralmente tras un aviso escrito no es lo mismo que un acuerdo oral por mensaje.
+  en: Terminating unilaterally after written notice is different from an oral agreement made by message.
 - Phụ lục có giá trị khi gắn vào hợp đồng đã ký; phụ lục Zalo chỉ có giá trị giữa hai người cười.
   es: Un anexo vale cuando va unido al contrato firmado; un anexo de Zalo solo vale entre dos personas que se ríen.
+  en: An annex has force when it is attached to the signed contract; a Zalo annex has force only between two people who are laughing.
 
 ex2:
 - Bên thuê phải [đặt] cọc hai tháng tiền thuê khi ký hợp đồng.
   es: El inquilino debe dejar una fianza de dos meses de renta al firmar el contrato.
+  en: The tenant must put down a deposit of two months' rent when signing the contract.
 - Giá thuê được [thanh] toán trước ngày năm mỗi tháng bằng chuyển khoản.
   es: La renta se abona antes del día cinco de cada mes por transferencia.
+  en: The rent is paid before the fifth of each month by bank transfer.
 - Không được [cho] thuê lại căn hộ nếu chưa có văn bản đồng ý của bên cho thuê.
   es: No se puede realquilar el piso sin consentimiento escrito del arrendador.
+  en: You must not sublet the flat without written consent from the landlord.
 - Muốn chấm dứt sớm phải [báo] trước ít nhất ba mươi ngày.
   es: Quien quiera terminar antes debe avisar con al menos treinta días.
+  en: Anyone who wants to end early must give at least thirty days' notice.
 - Tranh chấp ưu tiên [thương] lượng trước khi đưa ra tòa.
   es: Los conflictos priorizan la negociación antes de ir a juicio.
+  en: Disputes give priority to negotiation before they go to court.
 
 tasks:
 - Nghĩa vụ bên thuê (nói thường): trả đủ tiền thuê đúng hạn; giữ nhà sạch và không phá; tự trả điện nước mạng phí quản lý; không cho người ở dài, không cho thuê lại, không đổi thành quán nếu chưa có giấy chủ nhà; hỏng do mình thì mình sửa; muốn đi sớm thì báo trước ba mươi ngày; trả nhà đúng hiện trạng để lấy lại tiền cọc. Không cần chữ «nghĩa vụ» hay «đơn phương»; cần đủ việc và đủ số ngày.
   task.es: Resume en vietnamita llano las obligaciones del inquilino (sin jerga de contrato). Incluye pago, uso, huéspedes, gastos, daños y preaviso.
+  task.en: Summarise the tenant's obligations in plain Vietnamese, with no contract jargon, in about 85 words (the model has 85). Cover payment, use, guests, bills, damage and notice.
   rubric.es: Cubre al menos pago, uso/huéspedes, gastos, daños y preaviso; el registro es de boca, no de điều khoản; no copia un bloque entero del contrato; el vietnamita suena natural; se entiende sin glosario jurídico.
+  rubric.en: The summary covers payment, use, guests, bills, damage and notice; the register is plain speech, not the numbered articles of the contract; no whole clause is copied; the Vietnamese sounds natural, with no calque such as «cho ba mươi ngày thông báo» for "give thirty days' notice"; it reads without a legal glossary.
