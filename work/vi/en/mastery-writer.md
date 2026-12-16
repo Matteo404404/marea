@@ -197,3 +197,11 @@ content/vi/appendix-foundation.en.txt and appendix-perfectionnement.en.txt): one
   distinctions between near-synonyms).
 - The first lessons bridge from the end of Perfectionnement (C1); the tasks and rubrics then
   rise towards C2.
+
+## Rules added after week 1 (lessons 3–7)
+
+- dạ is not "Yes" before a statement or a figure ("Dạ, em xin theo chính sách": "I'll go with…"); keep "Yes" only where it answers or accepts. Never write that dạ or ạ "has no English word": say what the frame does. A "thưa chị" vocative is "Ms Hương", never the bare first name.
+- Add nothing the Vietnamese lacks ("just", "also", "sincerely" for trân trọng, "the question of", "sound" technician) and keep one English per Vietnamese word through the lesson: nhân sự is "human resources" everywhere; chăn màn is "blankets and mosquito nets" in dialogue, notes and ex1; quý is "valued"; ly is "glass", chén "small cup", cốc "cup"; rửa bát is "wash up".
+- Translate the thing: a mic test is "Testing, testing", dô is "cheers", đầu bạc răng long is "to grow old together (grey head, loose teeth)". Narration keeps one tense (past from the first particular event), also in a revision line.
+- Notes carry no remark on the translation's own wording ("English turns mình into my", "English keeps I the whole time") and no unchecked claim: Hoa sữa is not osmanthus; "tầng 12 is the eleventh floor", "English has no title", "English has the same question at a door" go. When a Spanish note is wrong (006 and 007: the mother calls herself em and her husband anh, not "le dice em"), write the English right and report it.
+- A literal bracket goes before the final ? or !; a calque example in a rubric must be wrong Vietnamese the model does not show ("tôi" to one's parents when the model says con).
