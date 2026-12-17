@@ -1,0 +1,1 @@
+- ru Foundation week 3, 2026-12-17: 018 culture «nove grandi stazioni» (Moscow has ten since 2021) → «una decina»; plan line for 20: л in вальс is soft (ь), not dark: fixed in foundation.md.

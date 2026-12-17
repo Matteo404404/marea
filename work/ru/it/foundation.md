@@ -447,7 +447,7 @@ expressions, with more texts without speakers.
   verbs: lesson 22). Recycle: идти́, бу́дем.
 - Words: танцева́ть (танцу́ю), улыба́ться, смотре́ть, вперёд, вниз,
   тепе́рь, уже́, раз, вальс. F: раз in counting = one (раз, два, три).
-- Sounds: the dark л before a consonant (вальс, val's); ё always stressed
+- Sounds: the soft л before ь (вальс, val's); ё always stressed
   (вперёд).
 - Culture: none.
 - Aside: three weeks done; the next revision puts the six cases in a map.
