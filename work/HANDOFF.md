@@ -231,8 +231,15 @@ Italian→Spanish complete (Foundation, Perfectionnement, Mastery + books). Then
    4 Spanish book rows fixed; the English Foundation and Perfectionnement books say Mastery is ready), Sonnet cohesion audit of the three English
    courses (2 cross-course refs fixed, terms unified: reduplicated word, sentence particle, kinship word; 4 pointers to Foundation; kẻo, không sao
    aligned), released as v1.19.0. en→vi is a DONE pair. Open: Mastery 69 task and 70 notes keep the Spanish song of the shared model
-   (the model text is about Spanish stress). NEXT: Italian→Russian from scratch to v1.20.0, only on the user's word.
+   (the model text is about Spanish stress). NEXT: Italian→Russian from scratch to v1.20.0: started 2026-12-17 on the user's go ("fallo fino a 1.20", full auto; see 3d).
    Started (user, 2026-12-15: go, after the v1.18.1 rebrand release): full auto, Foundation → v1.18.2, Perfectionnement → v1.18.3, Mastery + cohesion audit → v1.19.0 (runner: python3 -I work/tools/addbase/run.py . work/tools/addbase/vi-en.json <stage>).
+3d. **Italian→Russian** (user, 2026-12-17: "fallo fino a 1.20", full auto): a NEW target written from scratch for Italian speakers,
+   Foundation → v1.19.1, Perfectionnement → v1.19.2, Mastery + cohesion audit → v1.20.0. Reference book: Assimil "Le nouveau russe sans
+   peine" (French edition, scan, 70 lessons), OCR'd and turned into our notes work/analysis/russe-01-35.md and russe-36-end.md; the user
+   allowed deleting the zip from ~/Downloads once the notes exist (the PDF is kept in /home/plugga404/Documents/VS_files/personal/data/marea-books/russe/
+   like the other books). Pipeline: Opus setup A (stress convention in the app, content/ru/pronunciation.md for Italian readers,
+   work/tools/figure_ru.py, content/ru files, BUILTIN), Opus setup B (work/ru/it/ plan, briefs, models 001–002, runner config
+   work/tools/addbase/ru-it.json; run.py's leak check now follows the config's "base"), then the weekly runner (Haiku writer, Sonnet review).
 5. **Later (user, 2026-12-05): Arabic and Russian** as new target languages; not scheduled. Typing is ready
    (src/keyboard.rs, v1.16.4: letter row, phonetic Latin keys for ru/ar, native layouts passed through).
    v1.16.5: on-screen keyboard, the system's layout asked (Windows, macOS, Linux desktops), Arabic display

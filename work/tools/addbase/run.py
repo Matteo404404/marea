@@ -1,4 +1,5 @@
-"""Adds a base language to an existing course, week by week, headless: for one stage, per week in
+"""Adds a base language to an existing course (or, with a config whose writer writes new lessons, writes a new course),
+week by week, headless: for one stage, per week in
 order, a Haiku writer (the PLAN's prompt), a Sonnet reviewer (REVIEW.md), the gate (figure tool,
 only additions to the week's files, marea --check clean; one Sonnet fix if it fails), then commit
 and push the week. Stops at the first week that fails the gate twice.
@@ -74,11 +75,12 @@ def gate(a, b):
         if out != f"{f}: ok, 1 lessons":
             bad.append(f"{f}: {out[:600]}")
     # Spanish punctuation, the config's words of the other base (a stage may override them)
+    base = CFG.get("base", "en")  # the reader's language, whose lines are checked
     for rx in ("[¿¡]", S.get("leak", CFG.get("leak"))):
-        leak = rx and subprocess.run(["grep", "-nE", f"^ *(en|[a-z.]+[.]en): .*({rx})", *files(a, b)], cwd=REPO,
+        leak = rx and subprocess.run(["grep", "-nE", f"^ *({base}|[a-z.]+[.]{base}): .*({rx})", *files(a, b)], cwd=REPO,
                                      capture_output=True, text=True).stdout.strip()
         if leak:
-            bad.append("another language left in English lines:\n" + leak[:600])
+            bad.append(f"another language left in {base} lines:\n" + leak[:600])
     return "\n".join(bad)
 
 
