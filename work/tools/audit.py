@@ -8,7 +8,7 @@ import re
 import sys
 from pathlib import Path
 
-WORD = re.compile(r"[^\W\d_]+(?:['’][^\W\d_]+)*", re.UNICODE)
+WORD = re.compile(r"(?:[^\W\d_]|\u0301)+(?:['’][^\W\d_]+)*", re.UNICODE)  # \u0301: Russian stress marks
 # Foundation targets from PATTERNS.md: (first, last, lines, words, notes)
 BANDS = [(1, 3, (3, 6), (15, 30), (4, 8)), (4, 14, (5, 8), (30, 60), (5, 9)), (15, 25, (6, 9), (45, 70), (5, 10)),
          (26, 35, (8, 10), (45, 90), (6, 9)), (36, 50, (9, 15), (70, 150), (6, 12)), (51, 75, (8, 20), (70, 150), (4, 14)),

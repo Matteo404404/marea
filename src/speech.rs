@@ -708,6 +708,15 @@ mod tests {
     }
 
     #[test]
+    fn russian_heard_without_stress_marks() {
+        // Whisper writes no stress marks; the lesson's line has them.
+        let a = score("ru", "Я не зна\u{301}ю, где он живёт.", "Я не знаю, где он живет.");
+        assert_eq!(a.score, 1.0);
+        assert_eq!(a.words[2], ("зна\u{301}ю".to_string(), true));
+        assert_eq!(score("ru", "Мне два\u{301}дцать лет", "Мне 20 лет").score, 1.0);
+    }
+
+    #[test]
     fn portuguese() {
         let a = score("pt", "Bom dia, eu me chamo Pedro.", "Bom dia! Eu me chamo Pedro.");
         assert_eq!(a.score, 1.0);

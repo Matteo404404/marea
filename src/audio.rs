@@ -869,6 +869,12 @@ pub fn sentence_at(starts: &[f64], secs: f64) -> usize {
     starts.partition_point(|&s| s <= secs).saturating_sub(1)
 }
 
+/// One line for the engine. Russian stress marks are for the reader; the
+/// engine is given the plain text (the cache keeps the text as written).
+fn request(text: &str, out: &Path) -> String {
+    serde_json::json!({ "text": crate::model::unstressed(text), "output_file": out }).to_string()
+}
+
 /// One long-running piper per language, fed one JSON line per sentence.
 fn speech_worker(dir: PathBuf, rx: Receiver<Job>, ctx: egui::Context, failed: Arc<Mutex<BTreeMap<String, String>>>) {
     let fail = |lang: &str, why: String| {
@@ -919,7 +925,7 @@ fn speech_worker(dir: PathBuf, rx: Receiver<Job>, ctx: egui::Context, failed: Ar
         }
         let (_, stdin, stdout, _) = engines.get_mut(&job.lang).expect("inserted above");
         let tmp = job.out.with_extension("part.wav");
-        let line = serde_json::json!({ "text": job.text, "output_file": tmp }).to_string();
+        let line = request(&job.text, &tmp);
         let mut reply = String::new();
         let ok = writeln!(stdin, "{line}").is_ok() && stdin.flush().is_ok() && stdout.read_line(&mut reply).is_ok_and(|n| n > 0);
         if ok && tmp.is_file() {
@@ -937,6 +943,14 @@ fn speech_worker(dir: PathBuf, rx: Receiver<Job>, ctx: egui::Context, failed: Ar
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn the_engine_gets_no_stress_marks() {
+        let line = request("Я зна\u{301}ю.", Path::new("/tmp/x.wav"));
+        let v: serde_json::Value = serde_json::from_str(&line).unwrap();
+        assert_eq!(v["text"], "Я знаю.");
+        assert_eq!(v["output_file"], "/tmp/x.wav");
+    }
 
     /// Downloads the engine and a voice (~85 MB), then speaks one sentence.
     /// Run on purpose: `cargo test -- --ignored voice`.

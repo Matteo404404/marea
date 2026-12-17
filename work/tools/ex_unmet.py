@@ -28,7 +28,7 @@ def lines(block, section):
         if m:
             sec = m.group(1)
         elif sec == section and l.startswith("- "):
-            out.append(l[2:].replace("[", "").replace("]", ""))
+            out.append(l[2:].replace("[", "").replace("]", "").replace("\u0301", ""))  # Russian stress marks
     return out
 
 

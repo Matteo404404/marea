@@ -9,7 +9,7 @@ import re
 import sys
 from pathlib import Path
 
-WORD = re.compile(r"[^\W\d_]+(?:['’][^\W\d_]+)*", re.UNICODE)
+WORD = re.compile(r"(?:[^\W\d_]|\u0301)+(?:['’][^\W\d_]+)*", re.UNICODE)  # \u0301: Russian stress marks
 # Median words per lesson of the Assimil books (work/analysis), smoothed: they grow,
 # then stay level (Foundation from about lesson 60, Perfectionnement from 40).
 CURVE = {

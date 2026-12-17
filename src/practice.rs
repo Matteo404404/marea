@@ -9,7 +9,7 @@ use eframe::egui::{self, RichText};
 
 use crate::app::App;
 use crate::i18n::{in_sentence, tr, trf};
-use crate::model::{Item, Stage, lang_name};
+use crate::model::{Item, Stage, lang_name, unstressed};
 use crate::theme::{self, ACCENT, ACCENT_SOFT, BAD, GOOD, HIGHLIGHT, WARN, bold, caps, medium, muted};
 
 // ------------------------------------------------------------ checking
@@ -129,8 +129,9 @@ pub fn compare(answer: &str, model: &str) -> Comparison {
             };
         }
     }
-    // Arabic vowel marks are optional in writing: with or without them is right.
-    let bare = |s: &str| s.to_lowercase().chars().filter(|c| !matches!(c, '\u{064b}'..='\u{065f}' | '\u{0670}')).collect::<String>();
+    // Arabic vowel marks and Russian stress marks are optional in writing:
+    // with or without them is right.
+    let bare = |s: &str| unstressed(&s.to_lowercase()).chars().filter(|c| !matches!(c, '\u{064b}'..='\u{065f}' | '\u{0670}')).collect::<String>();
     let (mut i, mut j) = (0, 0);
     let (mut words, mut extra) = (Vec::new(), Vec::new());
     while i < a.len() || j < m.len() {
@@ -498,6 +499,19 @@ impl App {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn russian_stress_marks_are_not_typed() {
+        // A typed answer, and an exercise 2 blank, without the marks are right.
+        assert_eq!(compare("я не знаю", "Я не зна\u{301}ю.").verdict, Verdict::Right);
+        assert_eq!(compare("знаю", "зна\u{301}ю").verdict, Verdict::Right);
+        assert_eq!(compare("зна\u{301}ю", "зна\u{301}ю").verdict, Verdict::Right);
+        // ё for е is only an accent slip.
+        assert_eq!(compare("все", "всё").verdict, Verdict::Accents);
+        // Word lookups and indexes fold the marks away; tokens keep the word whole.
+        assert_eq!(tokens("Я зна\u{301}ю."), ["Я", "зна\u{301}ю"]);
+        assert_eq!(fold("Зна\u{301}ю"), "знаю");
+    }
 
     #[test]
     fn forgiving_but_precise() {

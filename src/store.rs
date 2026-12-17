@@ -36,7 +36,7 @@ macro_rules! files {
 /// Built-in lesson files. Files with the same `course:` and `stage:` lines
 /// add lessons to one course; the first file of a course names it. Courses
 /// appear in this order.
-pub const BUILTIN: &[(&str, &str)] = files!("en", "es", "fr", "de", "nl", "pt", "zh", "la", "vi");
+pub const BUILTIN: &[(&str, &str)] = files!("en", "es", "fr", "de", "nl", "pt", "zh", "la", "vi", "ru");
 
 /// The key to a language's figured pronunciation, where one exists.
 const PRONUNCIATION: &[(&str, &str)] = &[
@@ -45,6 +45,7 @@ const PRONUNCIATION: &[(&str, &str)] = &[
     ("fr", include_str!("../content/fr/pronunciation.md")),
     ("nl", include_str!("../content/nl/pronunciation.md")),
     ("pt", include_str!("../content/pt/pronunciation.md")),
+    ("ru", include_str!("../content/ru/pronunciation.md")),
     ("vi", include_str!("../content/vi/pronunciation.md")),
 ];
 

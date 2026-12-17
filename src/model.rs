@@ -216,6 +216,21 @@ impl Item {
     }
 }
 
+/// The text without the stress marks of Russian lessons (U+0301 after a
+/// Cyrillic letter), for the voice and for checking answers. Other scripts
+/// keep the mark: in decomposed Vietnamese it is a tone.
+pub fn unstressed(s: &str) -> String {
+    let mut out = String::with_capacity(s.len());
+    let mut prev = ' ';
+    for c in s.chars() {
+        if !(c == '\u{301}' && matches!(prev, '\u{400}'..='\u{4ff}')) {
+            out.push(c);
+        }
+        prev = c;
+    }
+    out
+}
+
 /// Free text for `base`: its own, else the one written for every language,
 /// else the usual fallback.
 fn text_in<'a>(map: &'a BTreeMap<String, String>, base: &str) -> &'a str {
@@ -520,6 +535,14 @@ pub fn lang_color(code: &str) -> Color32 {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn stress_marks_go_only_from_cyrillic() {
+        assert_eq!(unstressed("Я не зна\u{301}ю, где он живёт."), "Я не знаю, где он живёт.");
+        assert_eq!(unstressed("Сего\u{301}дня"), "Сегодня");
+        // Vietnamese written decomposed: the acute is a tone and stays.
+        assert_eq!(unstressed("ca\u{301}"), "ca\u{301}");
+    }
 
     #[test]
     fn blanks_and_parts() {

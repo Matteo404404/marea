@@ -1306,8 +1306,9 @@ impl App {
         let mut new_course = false;
 
         // One card per language: its three courses side by side, in order.
+        // A language with no lesson yet (being written) has no card.
         let mut langs: Vec<String> = Vec::new();
-        for c in self.courses.iter().filter(|c| c.builtin) {
+        for c in self.courses.iter().filter(|c| c.builtin && !c.lessons.is_empty()) {
             if !langs.contains(&c.lang) {
                 langs.push(c.lang.clone());
             }

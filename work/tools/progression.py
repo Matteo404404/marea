@@ -33,7 +33,8 @@ def lessons(text):
 
 
 def words(lines):
-    return {w.lower().replace("’", "'") for l in lines for w in WORD.findall(l)}
+    # Russian stress marks (U+0301) are not word characters for re: drop them.
+    return {w.lower().replace("’", "'") for l in lines for w in WORD.findall(l.replace("\u0301", ""))}
 
 
 def main():

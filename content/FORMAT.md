@@ -10,7 +10,7 @@ part is for is explained in `METHOD.md`.
 
 - `course: es` the target language. Codes: `it` Italian, `en` English, `es`
   Spanish, `fr` French, `de` German, `nl` Dutch, `pt` Portuguese, `zh`
-  Chinese, `la` Latin, `vi` Vietnamese.
+  Chinese, `la` Latin, `vi` Vietnamese, `ru` Russian.
 - `stage: foundation`, `perfectionnement` or `mastery` (built-in courses).
 - `bases: it` the learners' languages the course is written for. Without it,
   a built-in course gives Italian, English and Spanish (the Spanish course
@@ -98,6 +98,19 @@ and the sentence in the target language. Indented lines under it give:
 - `task.it: ...` and `rubric.it: ...` (tasks only): the instruction, and the
   self-check criteria separated by `;`. The item's sentence is a model answer;
   its translation is optional.
+
+## Russian
+
+Russian text (dialogue, exercises, titles, numerals, Russian words in notes)
+shows its stress, as the Assimil book does: a combining acute (U+0301)
+after the stressed vowel of every word of two or more syllables (зна́ю,
+молоко́), and ё always written, with no mark (ещё). One-syllable words have
+none, except a preposition or не that takes the word's stress (на́ пол, не́
+был); a hyphenated word counts as one (по-ру́сски). The mark is for the
+reader only: the app removes it from the text it gives the voice, and
+ignores it when it compares typed answers, exercise 2 blanks, searches and
+what speech recognition heard. `work/tools/figure_ru.py` writes the
+`pron.it:` lines from the marked text and refuses a word without its mark.
 
 ## Checking
 

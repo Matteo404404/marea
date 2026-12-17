@@ -624,7 +624,7 @@ mod tests {
     fn builtin_courses_are_valid() {
         let (courses, problems) = crate::store::builtin_courses();
         assert!(problems.is_empty(), "{problems:?}");
-        assert_eq!(courses.len(), 27, "three courses for each of nine languages");
+        assert_eq!(courses.len(), 30, "three courses for each of ten languages");
         let ids: Vec<&str> = courses.iter().take(3).map(|c| c.id.as_str()).collect();
         assert_eq!(ids, ["core-en", "core-en-perfectionnement", "core-en-mastery"]);
         let problems: Vec<String> = courses
