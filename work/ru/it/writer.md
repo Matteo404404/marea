@@ -242,3 +242,11 @@ plan you changed or think is wrong.
 - Revision tables: a letter counts as met if any dialogue word has it (ф in ко́фе, ц in италья́нец, ю in слу́шаю); the example must show the very sound claimed (ss between vowels: спаси́бо, not сего́дня).
 - Italian text: «» only around Russian, never around an Italian word; "..." or plain text for Italian; no Cyrillic in `it:` lines, so a Russian reply is not quoted there.
 - Keep every line of the plan's scene (here «Как по-ру́сски ...?» in lesson 3); a line that only praises the other's Russian, repeated from an earlier lesson, does not belong in a new scene. If a fix shortens the dialogue, add natural lines until lengthen_check is ok.
+
+## Rules added after week 2
+
+- The twist speaker must be the one the scene sets up: before writing the last line, check who asks, who answers and that the speakers alternate so that person really speaks last (lesson 11: the one who invited says "then I'll come to you"; lesson 13: the guard who reveals the window). A line that does not answer the previous one ("А днём?" → "Хорошо́.") is a bug.
+- A word or form a note or exercise uses must already be in a dialogue line (у меня́ есть, был / была́, днём): put it in the dialogue, or change the exercise. Do not rely on the note to introduce it.
+- Sounds points quote only words from the lesson's own pron lines (not де́лали if the dialogue lacks it) and say only what is true: -его / -ого has г = v after е or о; что is što, the т stays.
+- Asides and notes give counts and claims only after checking (lesson 10: after lesson 7 only ъ was missing, so "a third of the alphabet left" was false). In revision lessons, a possessive example must really be a possessive (её in "я её не понима́ю" is "la"), and every table example must be a word that appears in a dialogue (но́вый did not).
+- ex2 with a past tense: the Italian must settle the gender (use он / она́ as subject), because "facevi" fits both де́лал and де́лала.

@@ -1,0 +1,191 @@
+course: ru
+stage: foundation
+bases: it
+
+== 14 A1
+kind: revision
+numeral: Четы́рнадцатый уро́к
+numeral.pron.it: ci*tyr*natsatyi u*rok*
+title: Повторе́ние
+title.it: Ripasso
+
+voices: f m f m f m f m f m f m
+dialogue:
+- Вот краси́вая кварти́ра в Москве́!
+  it: Ecco un bell'appartamento a Mosca!
+  pron.it: vot kra*ssi*vaia kvar*ti*ra vmask*vie*!
+  refs: 1 5 10
+- Ко́мнаты больши́е?
+  it: Le stanze sono grandi?
+  pron.it: *kom*naty bal'*šy*ie?
+  refs: 10
+- Да, и ку́хня больша́я, и о́кна больши́е. Мно́го све́та!
+  it: Sì, e la cucina è grande, e le finestre sono grandi. Tanta luce!
+  pron.it: da, i *kuχ*nia bal'*ša*ia, i *ok*na bal'*šy*ie. *mno*ga *svie*ta!
+  refs: 1 9 10 13
+- Лифт здесь есть?
+  it: C'è l'ascensore, qui?
+  pron.it: lift zdies' iest'?
+  refs: 4 10
+- Есть, и ли́фт, и балко́н.
+  it: Sì, c'è sia l'ascensore sia il balcone.
+  pron.it: iest', i lift, i bal*kon*.
+  refs: 1 10
+- Ско́лько она́ сто́ит?
+  it: Quanto costa?
+  pron.it: *skol'*ka a*na* *sto*it?
+  refs: 1 6 9
+- Дёшево! Э́то пя́тый эта́ж.
+  it: Costa poco! È il quarto piano (il quinto, per loro).
+  pron.it: *dio*šyva! *e*ta *pia*tyi e*taš*.
+  refs: 4 6 10
+- Мне о́чень нра́вится! Где э́то?
+  it: Mi piace molto! Dov'è?
+  pron.it: mnie *o*cin' *nra*vitsa! gdie *e*ta?
+  refs: 2 4 5
+- Вот здесь.
+  it: Qui.
+  pron.it: vot zdies'.
+  refs: 1 4
+- Здесь? Но э́то мой балко́н!
+  it: Qui? Ma questo è il mio balcone!
+  pron.it: zdies'? no *e*ta moi bal*kon*!
+  refs: 3 4 8 10
+- И твоя́ ку́хня, и твоё окно́.
+  it: E la tua cucina, e la tua finestra.
+  pron.it: i tva*ia* *kuχ*nia, i tva*io* ak*no*.
+  refs: 1 8 10
+- Но мы здесь живём!
+  it: Ma noi abitiamo qui!
+  pron.it: no my zdies' žy*viom*!
+  refs: 3 4 5 11
+
+notes.it:
+Eccoci al secondo ripasso. Non c'è niente da imparare a memoria: le tabelle sono un punto di riferimento, da guardare quando ti serve una forma. Ogni esempio viene da una lezione precisa, e il numero di lezione è scritto accanto.
+
+1. L'alfabeto (lezioni 1–13). I trentatré segni, con il suono e una parola già incontrata in un dialogo. L'unica lettera che non compare ancora in nessun dialogo è il «ъ», il segno duro: non si legge, ma separa una consonante dalla vocale che segue, che si dice con la i davanti: «объясни́ть» (spiegare) si dice abi*snit'*. Lo incontrerai più avanti.
+
+| Lettera | Figurata | Esempio | Lezione |
+|---|---|---|---|
+| а | a | спаси́бо | 1 |
+| б | b | бли́зко | 4 |
+| в | v | вот | 1 |
+| г | g (gh davanti a e, i) | го́род | 5 |
+| д | d | до́брый | 1 |
+| е | ie; senza accento si dice i | нет | 2 |
+| ё | io (sempre accentata) | матрёшка | 6 |
+| ж | ž (sempre dura) | живёте | 5 |
+| з | z | зову́т | 2 |
+| и | i | и | 1 |
+| й | i (brevissima, dopo vocale) | музе́й | 4 |
+| к | k | ко́фе | 1 |
+| л | l | Лу́ка | 2 |
+| м | m | меня́ | 1 |
+| н | n | он | 4 |
+| о | o accentata; a senza accento | о́чень, молоко́ | 2, 1 |
+| п | p | по-ру́сски | 3 |
+| р | r | рубле́й | 1 |
+| с | s (ss tra due vocali) | спаси́бо | 1 |
+| т | t | то́же | 2 |
+| у | u | учи́тель | 2 |
+| ф | f | ко́фе | 1 |
+| х | χ | хорошо́ | 1 |
+| ц | ts | италья́нец | 2 |
+| ч | c (dolce, come ciao) | почему́ | 6 |
+| ш | š | ваш | 1 |
+| щ | sc (lunga e molle) | ещё | 3 |
+| ъ | non si legge, separa una consonante dalla vocale che segue | объясни́ть (più avanti) | |
+| ы | y | вы | 2 |
+| ь | non si legge, rende molle la consonante prima (apostrofo) | день | 1 |
+| э | e aperta | э́то | 4 |
+| ю | iu | слу́шаю | 1 |
+| я | ia (i senza accento) | я | 2 |
+
+2. Genere e plurale dei nomi (lezioni 2, 5, 8, 10). Il genere si legge dalla finale del singolare: consonante, di solito maschile («брат», «сын»); «-а» o «-я», femminile («ма́ма», «семья́»); «-о» o «-е», neutro («окно́»). Eccezioni: «па́па», maschile anche se finisce in «-а», e le parole in «-ь», che possono essere maschili («учи́тель») o femminili. Al plurale: il femminile in «-а» diventa «-ы» dopo una consonante dura («ко́мнаты») e «-и» dopo «к», «г», «х», «ж», «ш», «ч», «щ» («студе́нтки»); il neutro in «-о» diventa «-а» («о́кна»); il maschile cambia la finale in modo diverso e spesso sposta l'accento.
+
+| Singolare | Plurale | Perché |
+|---|---|---|
+| студе́нтка | студе́нтки | femminile: dopo к si scrive -и |
+| ко́мната | ко́мнаты | femminile: dopo т si scrive -ы |
+| окно́ | о́кна | neutro in -о: diventa -а |
+| врач | врачи́ | maschile in consonante: dopo ч si scrive -и, l'accento va alla fine |
+| го́род | города́ | maschile: diventa -а e l'accento si sposta |
+| учи́тель | учителя́ | maschile in -ь: diventa -я e l'accento si sposta |
+
+Regola di ortografia: dopo «к», «г», «х», «ж», «ш», «ч», «щ» si scrive sempre «-и», mai «-ы».
+
+3. I possessivi (lezioni 1, 8, 9). Il possessivo concorda con la cosa posseduta, come in italiano: «мой брат», «моя́ сестра́», «моё фо́то», «ваш ко́фе» (lezione 1). Ecco la tabella completa.
+
+| Persona | maschile | femminile | neutro | plurale |
+|---|---|---|---|---|
+| io | мой | моя́ | моё | мои́ |
+| tu | твой | твоя́ | твоё | твои́ |
+| noi | наш | на́ша | на́ше | на́ши |
+| voi, lei | ваш | ва́ша | ва́ше | ва́ши |
+
+Le forme di terza persona non cambiano mai: «его́» (di lui, suo: lo hai visto in «его́ день», lezione 12), «её» (di lei, sua) e «их» (di loro). «Её» lo hai incontrato anche come oggetto, «я её не понима́ю» (lezione 13).
+
+4. Gli aggettivi al nominativo (lezioni 5, 10, 13). L'aggettivo concorda con la parola a cui si riferisce, nel genere e nel numero. Le quattro forme sono tutte in questa tabella; dopo «к», «г», «х», «ж», «ш», «ч», «щ» la finale è «-и», come in «ма́ленькие».
+
+| Aggettivo | maschile | femminile | neutro | plurale |
+|---|---|---|---|---|
+| grande (-ой) | большо́й | больша́я | большо́е | больши́е |
+| bello (-ый) | краси́вый | краси́вая | краси́вое | краси́вые |
+| piccolo (-ий) | ма́ленький | ма́ленькая | ма́ленькое | ма́ленькие |
+
+Il plurale è uguale per tutti i generi: «о́кна больши́е», «свет и вид о́чень краси́вые» (lezione 13).
+
+5. Il prepositivo singolare (lezioni 5, 9). Dopo «в» e «на» i nomi di luogo prendono la finale in «-е». Dopo «-ия» la finale è «-и».
+
+| Parola | Con в / на | Finale |
+|---|---|---|
+| Москва́ | в Москве́ | -а diventa -е |
+| Рим | в Ри́ме | consonante: -е |
+| Петербу́рг | в Петербу́рге | consonante: -е |
+| ба́нк | в ба́нке | consonante: -е |
+| по́чта | на по́чте | -а diventa -е |
+| шко́ла | в шко́ле | -а diventa -е |
+| больни́ца | в больни́це | -а diventa -е |
+| Ита́лия | в Ита́лии | -ия diventa -и |
+
+«В» per un luogo in cui si sta dentro (in banca, a scuola); «на» per una funzione o per alcune frasi fisse, come «на по́чте», all'ufficio postale.
+
+6. Le due coniugazioni (lezioni 3, 5, 7, 11). Il presente di «де́лать», prima coniugazione; di «говори́ть», seconda; e di «жить», che ha l'accento sempre sulla desinenza.
+
+| Persona | де́лать | говори́ть | жить |
+|---|---|---|---|
+| я | де́лаю | говорю́ | живу́ |
+| ты | де́лаешь | говори́шь | живёшь |
+| он, она́, оно́ | де́лает | говори́т | живёт |
+| мы | де́лаем | говори́м | живём |
+| вы | де́лаете | говори́те | живёте |
+| они́ | де́лают | говоря́т | живу́т |
+
+Desinenze: prima coniugazione «-ю, -ешь, -ет, -ем, -ете, -ют»; seconda «-ю, -ишь, -ит, -им, -ите, -ят». Con «вы» il verbo va al plurale anche con una sola persona, come si è visto con «вы говори́те», lezione 3.
+
+7. Il passato (lezioni 8, 12). Il passato si forma così: radice più «-л» per un uomo, «-ла» per una donna, «-ло» per una cosa neutra, «-ли» per il plurale. Non dipende dalla persona, ma dal genere di chi compie l'azione.
+
+| Chi | де́лать | жить | быть |
+|---|---|---|---|
+| lui (он) | де́лал | жил | был |
+| lei (она́) | де́лала | жила́ | была́ |
+| neutro (оно́) | де́лало | жи́ло | бы́ло |
+| plurale (мы, вы, они́) | де́лали | жи́ли | бы́ли |
+
+Con «вы» e un solo uomo o una sola donna si usa il plurale: «вы бы́ли», come per il presente. «Чита́л» può essere "ho letto" o "leggevo": la differenza la vedremo nella lezione 33.
+
+8. I pronomi (lezioni 1–13). Il soggetto, la forma per l'oggetto («меня́», «вас») e la forma per «a me, a te» («мне», «тебе́»).
+
+| Soggetto | Oggetto | Dativo (a...) |
+|---|---|---|
+| я | меня́ | мне |
+| ты | тебя́ | тебе́ |
+| он, оно́ | его́ | ему́ |
+| она́ | её | ей |
+| мы | нас | нам |
+| вы | вас | вам |
+| они́ | их | им |
+
+Il soggetto si dice quando serve, perché la desinenza del verbo già indica la persona. Con «нра́виться» il dativo è la persona che apprezza: «мне нра́вится», mi piace.
+
+Ora sai leggere tutto l'alfabeto, dire di dove sei e dove lavori, chiedere un prezzo e dire che cosa ti piace: la settimana prossima andiamo avanti.

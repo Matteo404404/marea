@@ -1,0 +1,85 @@
+course: ru
+stage: foundation
+bases: it
+
+== 9 A1
+numeral: Девя́тый уро́к
+numeral.pron.it: di*via*tyi u*rok*
+title: Где ты рабо́таешь?
+title.it: Dove lavori?
+
+voices: m m m m m m m m m m m m
+dialogue:
+- Где рабо́тает твой па́па?
+  it: Dove lavora tuo papà?
+  pron.it: gdie ra*bo*tait tvoi *pa*pa?
+- В ба́нке.
+  it: In banca.
+  pron.it: *vban*ki.
+- А твоя́ ма́ма? Где она́ рабо́тает?
+  it: E tua mamma? Dove lavora?
+  pron.it: a tva*ia* *ma*ma? gdie a*na* ra*bo*tait?
+- В больни́це. Она́ врач.
+  it: In ospedale. Lei è medico.
+  pron.it: vbal'*ni*tse. a*na* vrac'.
+- А сестра́? Она́ то́же рабо́тает?
+  it: E tua sorella? Lavora anche lei?
+  pron.it: a si*stra*? a*na* *to*že ra*bo*tait?
+- На по́чте.
+  it: All'ufficio postale.
+  pron.it: na*poc'*ti.
+- А брат? Он то́же рабо́тает?
+  it: E tuo fratello? Lavora anche lui?
+  pron.it: a brat? on *to*že ra*bo*tait?
+- В шко́ле. Он учи́тель.
+  it: A scuola. È insegnante.
+  pron.it: *fško*li. on u*ci*til'.
+- А ты? И где ты рабо́таешь?
+  it: E tu? E dove lavori?
+  pron.it: a ty? i gdie ty ra*bo*taiš?
+- Я? Я в де́тском саду́.
+  it: Io? Io all'asilo.
+  pron.it: ia? ia *vdiet*skam sa*du*.
+- В де́тском саду́?
+  it: All'asilo?
+  pron.it: *vdiet*skam sa*du*?
+- Там о́чень, о́чень мно́го рабо́ты!
+  it: Lì c'è un sacco di lavoro!
+  pron.it: tam *o*cin', *o*cin' *mno*ga ra*bo*ty!
+
+sounds.it:
+1. La «ц» è la z di «zio», sempre dura, e la pronuncia figurata la scrive ts: «в больни́це» si legge vbal'*ni*tse. Non è mai la z di «rosa»: quella è la «з» (lezione 2).
+2. La «ч» è la c di «ciao», ma davanti a una consonante, come in «по́чте», non ha la i dopo: si dice c' con l'apostrofo, e la parola si legge na*poc'*ti. L'apostrofo vuol dire solo "molle", come in «брать» (lezione 8).
+
+notes.it:
+1. «Где рабо́тает твой па́па?»: dove lavora tuo papà? «Где» chiede il luogo, come nella lezione 4. «Рабо́тает» è la terza persona di «рабо́тать», lavorare: la hai già vista con «рабо́таю» (lezione 5). «Твой» vuol dire tuo, lo hai incontrato nella lezione 8.
+2. «В ба́нке», «на по́чте», «в шко́ле», «в больни́це»: il luogo in cui si lavora si dice con «в» o «на» e il nome va al caso prepositivo: la finale cambia in «-е». «Банк» diventa «ба́нке», «по́чта» diventa «по́чте», «шко́ла» diventa «шко́ле», «больни́ца» diventa «больни́це». Il caso lo hai visto con «в Москве́» (lezione 5), e lo riprendiamo nella lezione di ripasso.
+3. «В» o «на»: «в» per un luogo in cui si sta dentro (in banca, in ospedale, a scuola). «На» per una funzione o per alcune frasi fisse, come «на по́чте», all'ufficio postale. Attenzione al falso amico: «по́чта» vuol dire sia l'ufficio postale sia la posta, cioè la corrispondenza. Per l'ufficio si dice sempre «на по́чте», mai «в по́чте».
+4. «Она́ врач»: lei è medico. «Врач» vale per un uomo e per una donna, senza una forma in «-ка»: è diverso da «учи́тель» e «учи́тельница» della lezione 2.
+5. «А ты? И где ты рабо́таешь?»: e tu? e dove lavori? Il bambino riceve il «ты» dagli adulti, come in italiano il tu. Il presente completo di «рабо́тать» è «рабо́таю», «рабо́таешь», «рабо́тает», «рабо́таем», «рабо́таете», «рабо́тают»: l'accento resta sulla «о» della radice in tutte le forme.
+6. «В де́тском саду́»: all'asilo. «Сад» vuol dire giardino, e «де́тский сад» è il giardino dei bambini, cioè l'asilo. Qui la finale «-у» è un altro caso di luogo: lo vedremo nella lezione 62.
+7. «Там о́чень, о́чень мно́го рабо́ты!»: lì c'è un sacco di lavoro! «Мно́го» vuol dire molto, e il nome che segue va al genitivo: «рабо́ты», forma di «рабо́та». Lo vedremo nella lezione 23. La battuta: per il bambino anche l'asilo è un lavoro, e faticoso.
+
+ex1:
+- Мой брат рабо́тает в шко́ле.
+  it: Mio fratello lavora a scuola.
+- Я рабо́таю в Москве́.
+  it: Io lavoro a Mosca.
+- Где твоя́ сестра́?
+  it: Dov'è tua sorella?
+- Здесь мно́го рабо́ты!
+  it: Qui c'è tanto lavoro!
+- Она́ врач, а я учи́тель.
+  it: Lei è medico, e io sono insegnante.
+
+ex2:
+- Мой брат рабо́тает в [шко́ле].
+  it: Mio fratello lavora a scuola.
+- Твой па́па рабо́тает в [ба́нке].
+  it: Tuo papà lavora in banca.
+- Я рабо́таю на [по́чте].
+  it: Io lavoro alla posta.
+- Она́ [врач].
+  it: Lei è medico.
+- Я рабо́таю в [де́тском саду́].
+  it: Io lavoro all'asilo.
