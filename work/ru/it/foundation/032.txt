@@ -1,0 +1,93 @@
+course: ru
+stage: foundation
+bases: it
+
+== 32 A2
+numeral: Три́дцать второ́й уро́к
+numeral.pron.it: *tri*tsat' fta*roi* u*rok*
+title: Зубно́й врач
+title.it: Il dentista
+
+voices: m f m f m f m f m f m f m f m f
+dialogue:
+- Здра́вствуйте! У меня́ боли́т зуб. Когда́ мо́жно прийти́?
+  it: Buongiorno! Mi fa male il dente. Quando posso venire?
+  pron.it: … ba*lit* zup … *mož*na …
+- Здра́вствуйте! Че́рез неде́лю, в сре́ду.
+  it: Buongiorno! Fra una settimana, mercoledì.
+  pron.it: … *ce*ris …
+- Че́рез неде́лю? Неде́лю наза́д вы то́же сказа́ли: че́рез неде́лю! А ра́ньше нельзя́?
+  it: Fra una settimana? Una settimana fa mi ha detto lo stesso: fra una settimana! E prima non si può?
+  pron.it: … na*zat* … *ran'*še nil'*zia*
+- Нельзя́. Тогда́ за́втра, в семь.
+  it: No. Allora domani, alle sette.
+  pron.it: … fsiem'
+- Ве́чера?
+  it: Di sera?
+  pron.it: *vie*cira
+- Утра́. Ве́чером врач не рабо́тает.
+  it: Di mattina. Di sera il dottore non lavora.
+  pron.it: u*tra* …
+- В семь утра́? Да я в семь утра́ ещё сплю!
+  it: Alle sette di mattina? Ma alle sette dormo ancora!
+  pron.it: … spliu
+- А в во́семь? Э́то то́же ра́но?
+  it: E alle otto? È presto anche questo?
+  pron.it: … *vvo*ssim' … *ra*na
+- В во́семь то́же сплю! Мо́жно по́зже и́ли нельзя́?
+  it: Alle otto dormo ancora! Si può più tardi, o no?
+  pron.it: … *po*zže *i*li …
+- А в де́вять?
+  it: E alle nove?
+- В де́вять то́же. Я могу́ то́лько по́сле обе́да, не ра́ньше.
+  it: Alle nove, pure. Io posso solo dopo pranzo, non prima.
+  pron.it: … ma*gu* …
+- По́сле обе́да? В час врач уже́ свобо́ден.
+  it: Dopo pranzo? All'una il dottore è già libero.
+  pron.it: … fcias …
+- Тогда́ в час! Хорошо́, спаси́бо.
+  it: Allora all'una! Va bene, grazie.
+- Хорошо́. Но зуб у вас сейча́с ещё боли́т?
+  it: Va bene. Ma adesso il dente le fa ancora male?
+- Ну да, о́чень боли́т!
+  it: Sì, eccome, fa molto male!
+- Зна́чит, зуб у вас боли́т не о́чень.
+  it: Allora il dente non le fa tanto male.
+
+sounds.it:
+1. «зуб» si legge zup: la «з» all'inizio resta z, ma la «б» in fondo alla parola diventa p, perché le consonanti in fine di parola si dicono sorde.
+2. «в семь» si legge fsiem': la «в» si lega a «семь» e davanti a una sorda diventa f, e la «ь» rende molle la «м».
+
+notes.it:
+1. «У меня́ боли́т зуб»: mi fa male il dente, letteralmente "presso di me fa male il dente". «У меня́» è lo stesso di «у меня́ есть» (lezione 10). «Боли́т» è la forma di «он» e si accorda con la cosa che fa male, «зуб»: il dente è uno solo.
+2. «Когда́ мо́жно прийти́?»: quando si può venire? «Мо́жно» vuol dire si può, è permesso, ed «нельзя́» il contrario: non si può. «Прийти́» è venire a piedi, lo hai visto nella lezione 31.
+3. «Че́рез неде́лю, в сре́ду»: fra una settimana, mercoledì. «Че́рез» con l'accusativo dice fra quanto tempo succede qualcosa, a partire da adesso: «неде́лю» è l'accusativo di «неде́ля». «В сре́ду» è il mercoledì, come nella lezione 27.
+4. «Неде́лю наза́д»: una settimana fa. «Наза́д» vuol dire fa, e sta dopo il periodo di tempo, all'accusativo. «Ра́ньше» è più presto, e «по́зже», più tardi, viene due battute dopo.
+5. «В семь», «в во́семь», «в де́вять», «в час»: alle sette, alle otto, alle nove, all'una. Per l'ora si usa «в» e il numero, come «alle» in italiano. L'ora detta per esteso, con la parola per "ore", la vedremo nella lezione 52.
+6. «Утра́», «ве́чера», «ве́чером»: «утра́» e «ве́чера» sono i genitivi di «у́тро» e «ве́чер» e dicono la parte del giorno dopo l'ora: «в семь утра́», alle sette di mattina. «Ве́чером» è invece "la sera", come nella lezione 11.
+7. «Я в семь утра́ ещё сплю»: alle sette di mattina dormo ancora. «Спать» è irregolare: «сплю», «спишь», «спит», «спим», «спи́те», «спят». «Ещё» è ancora.
+8. «Я могу́ то́лько по́сле обе́да»: posso solo dopo pranzo. «Мочь» fa «могу́», «мо́жешь», «мо́жет», «мо́жем», «мо́жете», «мо́гут»: «мо́жно» ha la stessa radice. «По́сле обе́да» è il genitivo, come nella lezione 17.
+
+ex1:
+- Я ещё сплю.
+  it: Dormo ancora.
+- Мо́жно в три?
+  it: Si può alle tre?
+- У него́ боли́т зуб.
+  it: A lui fa male il dente.
+- Врач свобо́ден то́лько по́сле обе́да.
+  it: Il dottore è libero solo dopo pranzo.
+- Неде́лю наза́д я был в кафе́.
+  it: Una settimana fa ero al bar.
+
+ex2:
+- Че́рез [неде́лю], в сре́ду.
+  it: Fra una settimana, mercoledì.
+- Я ещё [сплю].
+  it: Dormo ancora.
+- У меня́ [боли́т] зуб.
+  it: Mi fa male il dente.
+- [Мо́жно] по́зже?
+  it: Si può più tardi?
+- Я [могу́] то́лько по́сле обе́да.
+  it: Io posso solo dopo pranzo.
