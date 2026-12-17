@@ -130,6 +130,7 @@ for w, (a, b) in enumerate(S["weeks"], 1):
         c = commit(f"{CFG['title']} {STAGE}: lessons {a}–{b} (week {w})", S.get("brief", ""))
         save(w, status="done", commit=c[:100])
     except Exception as e:
-        save(w, status="error", err=str(e)[:300])
+        # the status stays at the step that failed, so a restart redoes that step
+        save(w, err=str(e)[:300])
         break
 print("stopped" if any(v.get("status") != "done" for v in state.values()) or len(state) < len(S["weeks"]) else "complete")
