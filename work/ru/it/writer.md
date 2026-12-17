@@ -250,3 +250,11 @@ plan you changed or think is wrong.
 - Sounds points quote only words from the lesson's own pron lines (not де́лали if the dialogue lacks it) and say only what is true: -его / -ого has г = v after е or о; что is što, the т stays.
 - Asides and notes give counts and claims only after checking (lesson 10: after lesson 7 only ъ was missing, so "a third of the alphabet left" was false). In revision lessons, a possessive example must really be a possessive (её in "я её не понима́ю" is "la"), and every table example must be a word that appears in a dialogue (но́вый did not).
 - ex2 with a past tense: the Italian must settle the gender (use он / она́ as subject), because "facevi" fits both де́лал and де́лала.
+
+## Rules added after week 3
+
+- Read each scene aloud as a conversation: every line must answer the one before it and belong to its speaker's role (lesson 20: the teacher counts "раз, два, три", not the student; lesson 18: a woman going to Moscow cannot ask a man going to Petersburg "do you live there?"; lesson 17: the "Вме́сте? Но я бу́ду спать" objection led nowhere). Keep the plan's opening lines when they set up the scene.
+- Do not repeat a joke or a phrase in several lines ("Он то́же до́ма" three times, "Э́то далеко́!" twice) and do not hand the twist over before the last line; a last line that repeats what the previous lines already agreed (lesson 15) has no twist.
+- The grammar example the plan names must be in a dialogue line, with the right form: lesson 18 needs «в Москву́» (accusative) next to «в Москве́»; a revision table must hold every form the plan lists (the neuter short forms, «-ой» / «-ем» / «-ей», the imperative in «-й», «сюда́»), and each example word must be in some dialogue, so put the word there.
+- A sound note says only what is true: «ь» makes the consonant soft (вальс is val', спать is spat'), it is not a "dark л" or a "final т"; a note on «его́» as an object pronoun points to «её» (lesson 13), not to the possessive of lesson 8; never claim a word "does not change" («вальс» has cases). Cite a lesson only after first_seen (the «что» of «потому́ что» is lesson 6).
+- Stress every Russian word in ex1 and ex2 too (Э́тот, not Этот), and after every rewrite run lengthen_check: a lesson that falls under the minimum needs more natural lines, not padding.

@@ -1,0 +1,92 @@
+course: ru
+stage: foundation
+bases: it
+
+== 19 A1
+numeral: Девятна́дцатый уро́к
+numeral.pron.it: divit*na*tsatyi u*rok*
+title: С кем ты идёшь?
+title.it: Con chi vai?
+
+voices: f f f f f f f f f f f f f f
+dialogue:
+- Что ты де́лаешь сего́дня ве́чером? Ты до́ма?
+  it: Cosa fai stasera? Sei a casa?
+  pron.it: što ty *die*laiš si*vod*nia *vie*ciram? ty *do*ma?
+- Смотрю́ фильм с дру́гом. Он то́же до́ма.
+  it: Guardo un film con un amico. Anche lui è a casa.
+  pron.it: sma*triu* fil'm *zdru*gam. on *to*že *do*ma.
+- С кем? С Ива́ном? Он тебе́ нра́вится!
+  it: Con chi? Con Ivan? Ti piace!
+  pron.it: skiem? sy*va*nam? on ti*bie* *nra*vitsa!
+- Нет. Он мне не нра́вится.
+  it: No. Non mi piace.
+  pron.it: niet. on mnie nin*ra*vitsa.
+- С Анто́ном? Он то́же краси́вый!
+  it: Con Anton? È bello anche lui!
+  pron.it: san*to*nam? on *to*že kra*ssi*vyi!
+- Нет. С Баро́ном.
+  it: No. Con Baron.
+  pron.it: niet. zba*ro*nam.
+- С Баро́ном? Кто тако́й Баро́н?
+  it: Con Baron? Chi è Baron?
+  pron.it: zba*ro*nam? kto ta*koi* ba*ron*?
+- Ты его́ не зна́ешь. Он о́чень краси́вый!
+  it: Non lo conosci. È molto bello!
+  pron.it: ty i*vo* ni*zna*iš. on *o*cin' kra*ssi*vyi!
+- Не зна́ю. Кто он? Где он?
+  it: Non lo conosco. Chi è? Dov'è?
+  pron.it: ni*zna*iu. kto on? gdie on?
+- Мой пёс. Он вот здесь.
+  it: Il mio cane. È qui.
+  pron.it: moi pios. on vot zdies'.
+- Пёс? И ты с ним смо́тришь фи́льмы?
+  it: Un cane? E guardi film con lui?
+  pron.it: pios? i ty snim *smo*triš *fil'*my?
+- Не я с ним. Он всегда́ смо́трит фи́льмы со мно́й.
+  it: Non io con lui. È lui che guarda sempre film con me.
+  pron.it: ni*ia* snim. on fsig*da* *smo*trit *fil'*my sam*noi*.
+- Каки́е фи́льмы он смо́трит?
+  it: Quali film guarda?
+  pron.it: ka*ki*ie *fil'*my on *smo*trit?
+- Осо́бенно про соба́к.
+  it: Soprattutto quelli sui cani.
+  pron.it: a*sso*binna prassa*bak*.
+
+sounds.it:
+1. «с дру́гом» si legge *zdru*gam: davanti a una consonante sonora la «с» diventa z, come la s di "rosa".
+2. «со мно́й» si legge sam*noi*: la «о» senza accento si dice a, come in «с молоко́м» (lezione 1).
+
+notes.it:
+1. «Что ты де́лаешь сего́дня ве́чером? Ты до́ма?»: cosa fai stasera? Sei a casa? «Ве́чером» è il caso strumentale di «ве́чер», la sera, senza preposizione: lo hai visto con la finale in «-ом» nella lezione 11, come «у́тром». «До́ма» l'hai incontrato nella lezione 18.
+2. «Смотрю́ фильм с дру́гом»: guardo un film con un amico. Lo strumentale è la forma che il russo usa dopo «с», con (per esempio «с молоко́м», lezione 1). Il maschile in consonante prende la finale «-ом»: «дру́гом», «Ива́ном»... Le altre finali, «-ой», «-ем», «-ей», le ritroverai nella lezione di ripasso.
+3. «С кем? С Ива́ном?»: con chi? Con Ivan? «Кем» è lo strumentale di «кто», chi: la domanda «с кем» vuole il caso strumentale. I nomi maschili in consonante prendono «-ом» anche dopo «с»: «с Анто́ном», «с Баро́ном».
+4. «Он тебе́ нра́вится!» e «Он мне не нра́вится.»: ti piace! Non mi piace. Qui «тебе́» e «мне» sono il dativo della lezione 13: chi prova il piacere, e «нра́вится» resta al singolare perché la cosa che piace è una sola, una persona. Attenzione: «не» sta davanti al verbo.
+5. «Кто тако́й Баро́н?»: chi è Baron? «Тако́й» vuol dire tale, e «кто тако́й» si usa per chiedere "chi è" una persona di cui si sente il nome per la prima volta.
+6. «Ты его́ не зна́ешь»: non lo conosci. «Его́» è «lo»: come «её» nella lezione 13 («я её не понима́ю»), è la forma di «он» quando è l'oggetto. «Зна́ешь» viene da «знать», come nella lezione 15.
+7. «со мно́й» e «с ним»: con me, con lui. Il pronome dopo «с» prende la forma strumentale: «со мно́й» (la «с» diventa «со» davanti alla «м»), «с ним», come «с тобо́й» (lezione 15). La tabella completa dei pronomi la vedremo nella lezione 35.
+8. «Осо́бенно про соба́к»: soprattutto quelli sui cani. È la battuta: il cane guarda film con lei, e soprattutto quelli sui cani. «Про» vuol dire su, a proposito di, e «соба́к» è il plurale di «соба́ка», una forma che vedremo più avanti.
+
+ex1:
+- Я смотрю́ фильм с Ива́ном.
+  it: Guardo un film con Ivan.
+- Ты идёшь с Анто́ном?
+  it: Vai con Anton?
+- Я живу́ с ним.
+  it: Vivo con lui.
+- Я с тобо́й.
+  it: Sono con te.
+- Э́тот фильм про соба́к.
+  it: Questo film è sui cani.
+
+ex2:
+- Я смотрю́ фильм с [Ива́ном].
+  it: Guardo un film con Ivan.
+- Он живёт с [Анто́ном].
+  it: Lui vive con Anton.
+- Я иду́ в магази́н [с] тобо́й.
+  it: Vado al negozio con te.
+- [Ве́чером] я смотрю́ фильм.
+  it: Stasera guardo un film.
+- Э́тот фильм про [соба́к].
+  it: Questo film è sui cani.
