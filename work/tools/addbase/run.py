@@ -89,7 +89,7 @@ def gate(a, b):
                 if (m or inside) and re.search(rx, l[m.end():] if m else l):
                     leak.append(f"{f}:{i}:{l}")
         if leak:
-            bad.append(f"another language left in {base} lines:\n" + "\n".join(leak)[:600])
+            bad.append(f"another language left in {base} lines:\n" + "\n".join(leak)[:4000])
     return "\n".join(bad)
 
 
