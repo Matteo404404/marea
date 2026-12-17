@@ -1,0 +1,80 @@
+course: ru
+stage: foundation
+bases: it
+
+== 5 A1
+numeral: Пя́тый уро́к
+numeral.pron.it: *pia*tyi u*rok*
+title: Вы живёте в Москве́?
+title.it: Abita a Mosca?
+
+voices: f m f m f m f m f
+dialogue:
+- Вы живёте в Москве́?
+  it: Lei abita a Mosca?
+  pron.it: vy žy*vio*ti vmask*vie*?
+- Нет, я живу́ в Петербу́рге. А вы?
+  it: No, io abito a San Pietroburgo. E lei?
+  pron.it: niet, ia žy*vu* fpitir*bur*ghi. a vy?
+- А я в Ри́ме.
+  it: Io a Roma.
+  pron.it: a ia *vri*mi.
+- Вы живёте в Ри́ме? Далеко́!
+  it: Lei abita a Roma? Lontano!
+  pron.it: vy žy*vio*ti *vri*mi? dali*ko*!
+- Да, но рабо́таю здесь, в Москве́.
+  it: Sì, ma lavoro qui, a Mosca.
+  pron.it: da, no ra*bo*taiu zdies', vmask*vie*.
+- А вам нра́вится Москва́?
+  it: E le piace Mosca?
+  pron.it: a vam *nra*vitsa mask*va*?
+- О́чень. Большо́й, краси́вый го́род.
+  it: Moltissimo. È una città grande e bella.
+  pron.it: *o*cin'. bal'*šoi*, kra*ssi*vyi *go*rat.
+- Но о́чень до́рого.
+  it: Ma è molto cara.
+  pron.it: no *o*cin' *do*raga.
+- Да, до́рого. Как в Ри́ме!
+  it: Sì, è cara. Come a Roma!
+  pron.it: da, *do*raga. kak *vri*mi!
+
+sounds.it:
+1. Dopo la «ж» la «и» si dice y, come dopo «ш»: «живёте» si dice žy*vio*ti. La «ж» è la j di «abat-jour», sempre dura: mai la g di «giorno».
+2. La «ё» è sempre accentata, e la pronuncia figurata la mette in grassetto: in «живёте» la sillaba accentata è vio, žy*vio*ti. È la stessa vocale di «ещё», che hai visto nella lezione 3.
+3. A fine parola le consonanti sonore diventano sorde: la «д» di «го́род» si dice t, come la «т». Così «го́род» si dice *go*rat.
+
+notes.it:
+1. «Вы живёте», «я живу́»: abitare, vivere. In russo è un verbo solo, «жить»: «живу́» io abito, «живёшь» tu abiti, «живёт» lui o lei abita, «живём» noi abitiamo, «живёте» voi (lei) abitate, «живу́т» loro abitano. L'accento cade sempre sulla desinenza: la tabella completa la vedremo nella lezione di ripasso.
+2. «в Москве́», «в Петербу́рге», «в Ри́ме»: in, a Mosca, a San Pietroburgo, a Roma. Dopo «в» per dire dove si è, il nome della città prende una finale in «-е»: «Москва́» diventa «Москве́», «Рим» diventa «Ри́ме». Questo caso si chiama prepositivo: lo vedremo nella lezione 9.
+3. «рабо́таю», «рабо́таете»: lavoro, lavorate. È un verbo della prima coniugazione, come «понима́ю» (lezione 3): io «рабо́таю», voi (lei) «рабо́таете». Le forme le metteremo in ordine nella lezione di ripasso.
+4. «Вам нра́вится Москва́?»: le piace Mosca? Il verbo «нра́виться» vuol dire piacere, ma il russo lo usa al contrario di noi: la cosa che piace è il soggetto, e la persona che la gradisce sta al dativo, qui «вам» (a lei). Lo hai già visto con «мне то́же» (lezione 2): la spiegazione completa la vedremo nella lezione 13.
+5. «большо́й», «краси́вый», «го́род»: grande, bello, città. Gli aggettivi concordano con la parola a cui si riferiscono: «го́род» è maschile, quindi «большо́й» finisce in «-ой» e «краси́вый» in «-ый». Con una parola femminile si direbbe «краси́вая у́лица», una bella via. Lo vedremo meglio nella lezione 30.
+6. «до́рого»: caro, costoso. «Но о́чень до́рого» vuol dire ma è molto caro. È un avverbio e non cambia forma. Il contrario è «дёшево», economico: lo vedremo nella lezione 6.
+7. «Как в Ри́ме!»: come a Roma! «Как» vuol dire come, e confronta: «Как вас зову́т?» (lezione 2) era una domanda, qui è un paragone. Il tono è scherzoso: anche a Mosca si spende come a Roma.
+
+ex1:
+- Вы живёте в Москве́?
+  it: Lei abita a Mosca?
+- Я живу́ в Петербу́рге.
+  it: Io abito a San Pietroburgo.
+- Я рабо́таю здесь, в Москве́.
+  it: Lavoro qui, a Mosca.
+- А вам нра́вится Москва́?
+  it: E le piace Mosca?
+- Но о́чень до́рого.
+  it: Ma è molto cara.
+
+ex2:
+- [Вы] живёте в Москве́?
+  it: Lei abita a Mosca?
+- Я [живу́] в Петербу́рге.
+  it: Io abito a San Pietroburgo.
+- Я [рабо́таю] здесь.
+  it: Io lavoro qui.
+- [Вам] нра́вится Москва́?
+  it: Le piace Mosca?
+- Большо́й, [краси́вый] го́род.
+  it: Una città grande e bella.
+
+culture.it:
+Tra Mosca e San Pietroburgo corre il treno ad alta velocità «Сапса́н», che copre il percorso in circa quattro ore. Le due città sono molto diverse: Pietroburgo, fondata da Pietro il Grande nel 1703, ha canali e palazzi affacciati sulla Neva, mentre Mosca è molto più grande e ha più di dodici milioni di abitanti.

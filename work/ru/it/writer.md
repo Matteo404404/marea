@@ -234,3 +234,11 @@ No git, no cargo, nothing outside your own lesson files.
 Report briefly: per lesson the lines and words, the checker output, any
 word whose stress you were unsure of and what you did, anything in the
 plan you changed or think is wrong.
+
+## Rules added after week 1
+
+- A note's claim must be true for the very forms quoted: the stress on «жить» never moves (живу́, живёшь ... all on the ending), and «жить» is first conjugation. Do not give "the stress moves" examples unless the stress really moves; when unsure, cut the claim.
+- The revision dialogue is a new scene with its own twist, in new sentences that reuse the week's words (refs: to the lessons they come from), never the week's lines copied one after another.
+- Revision tables: a letter counts as met if any dialogue word has it (ф in ко́фе, ц in италья́нец, ю in слу́шаю); the example must show the very sound claimed (ss between vowels: спаси́бо, not сего́дня).
+- Italian text: «» only around Russian, never around an Italian word; "..." or plain text for Italian; no Cyrillic in `it:` lines, so a Russian reply is not quoted there.
+- Keep every line of the plan's scene (here «Как по-ру́сски ...?» in lesson 3); a line that only praises the other's Russian, repeated from an earlier lesson, does not belong in a new scene. If a fix shortens the dialogue, add natural lines until lengthen_check is ok.

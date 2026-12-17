@@ -1,0 +1,77 @@
+course: ru
+stage: foundation
+bases: it
+
+== 3 A1
+numeral: Тре́тий уро́к
+numeral.pron.it: *trie*tii u*rok*
+title: Вы говори́те по-ру́сски?
+title.it: Lei parla russo?
+
+voices: m f m f m f m f m
+dialogue:
+- Извини́те, вы говори́те по-италья́нски?
+  it: Scusi, lei parla italiano?
+  pron.it: izvi*ni*ti, vy gava*ri*ti paita*l'ian*ski?
+- Нет, я не говорю́ по-италья́нски. А вы говори́те по-ру́сски?
+  it: No, non parlo italiano. E lei parla russo?
+  pron.it: niet, ia nigava*riu* paita*l'ian*ski. a vy gava*ri*ti pa*ru*ski?
+- Немно́го. Я понима́ю, но говорю́ пло́хо.
+  it: Un po'. Capisco, ma parlo male.
+  pron.it: nim*no*ga. ia pani*ma*iu, no gava*riu* *plo*χa.
+- Вы о́чень хорошо́ говори́те!
+  it: Lei parla molto bene!
+  pron.it: vy *o*cin' χara*šo* gava*ri*ti!
+- Спаси́бо. Как по-ру́сски «arrivederci»?
+  it: Grazie. Come si dice "arrivederci" in russo?
+  pron.it: spa*ssi*ba. kak pa*ru*ski arrivederci?
+- До свида́ния. Вы меня́ понима́ете?
+  it: Si dice così. Mi capisce?
+  pron.it: dasvi*da*niia. vy mi*nia* pani*ma*iti?
+- Ещё раз, пожа́луйста. Ме́дленно.
+  it: Ancora una volta, per favore. Piano.
+  pron.it: i*scio* ras, pa*žal*sta. *mie*dlinna.
+- До свида́ния!
+  it: Arrivederci!
+  pron.it: dasvi*da*niia!
+- Хорошо́! До свида́ния!
+  it: Bene! Arrivederci!
+  pron.it: χara*šo*! dasvi*da*niia!
+
+sounds.it:
+1. Una lettera nuova: «ш», la sc di «scena», ma più scura e sempre dura, con la punta della lingua alzata e indietro. «хорошо́» si dice χara*šo*: la «о» senza accento si legge a, come nella lezione 1.
+2. «щ» è la sc di «pesce», lunga e molle: «ещё» si dice i*scio*. Nella lezione 2 hai visto la «ч», la c di ciao: non confonderle.
+3. Il segno «ь», come in «день» (lezione 1), non ha suono: rende molle la consonante prima. Nella pronuncia figurata lo trovi come apostrofo: dien'. L'apostrofo vuol dire solo "molle": dopo non c'è nessuna vocale.
+
+notes.it:
+1. «Извини́те»: scusi, letteralmente "scusate". Si dice a uno sconosciuto per attirare la sua attenzione. È la forma di cortesia del «вы» (lo hai visto nella lezione 2 con «Здра́вствуйте»): con chi non conosci si usa il «вы», il nostro lei, e il verbo va al plurale.
+2. «вы говори́те», «я говорю́»: il verbo «говори́ть», parlare. La desinenza dice la persona: «говорю́» io parlo, «говори́те» voi (lei) parlate. Il pronome «я» di solito si dice comunque, anche se la desinenza già indica la persona: «я не говорю́». Questo verbo è della seconda coniugazione: le tabelle le vediamo nella lezione di ripasso.
+3. «по-ру́сски», «по-италья́нски»: in russo, in italiano. Il russo non dice "in" e il nome della lingua: usa una parola sola, con «по-» davanti. Così «Как по-ру́сски ...?» vuol dire come si dice in russo ...? Qui la risposta è «до свида́ния» (lezione 1).
+4. «Немно́го», «но»: «немно́го» vuol dire un po'. «Но» è il nostro ma, e unisce due frasi: «Я понима́ю, но говорю́ пло́хо» (capisco, ma parlo male).
+5. «понима́ю», «понима́ете»: capire. È della prima coniugazione, con finali diverse da «говори́ть»: «понима́ю» io capisco, «понима́ете» voi (lei) capite. Lo incontrerai di nuovo nella lezione 5 con «рабо́таю».
+6. «пло́хо», «хорошо́»: male e bene. Sono avverbi e non cambiano forma: «говори́ть хорошо́», parlare bene; «о́чень хорошо́», molto bene (lo hai già visto nella lezione 2 con «о́чень»).
+7. «Вы меня́ понима́ете?»: la domanda non cambia l'ordine delle parole, come in «Вы говори́те по-италья́нски?»: basta alzare la voce sulla parola che conta. «Меня́» vuol dire me, mi (lo hai visto nelle lezioni 1 e 2): le forme dei pronomi le mettiamo in ordine nella lezione di ripasso.
+
+ex1:
+- Вы говори́те по-италья́нски?
+  it: Lei parla italiano?
+- Я понима́ю, но говорю́ пло́хо.
+  it: Capisco, ma parlo male.
+- Ме́дленно, пожа́луйста.
+  it: Più piano, per favore.
+- Вы о́чень хорошо́ говори́те!
+  it: Lei parla molto bene!
+- Ещё раз, пожа́луйста.
+  it: Ancora una volta, per favore.
+
+ex2:
+- [Извини́те], вы говори́те по-ру́сски?
+  it: Scusi, lei parla russo?
+- Я [понима́ю], но говорю́ пло́хо.
+  it: Capisco, ma parlo male.
+- Вы [хорошо́] говори́те!
+  it: Lei parla bene!
+- [Ме́дленно], пожа́луйста.
+  it: Più piano, per favore.
+- [Ещё] [раз], пожа́луйста.
+  it: Ancora una volta, per favore.
