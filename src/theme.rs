@@ -27,8 +27,9 @@ macro_rules! palette {
     )*};
 }
 
-// Station signage: a warm grey ground, white enamel panels, a near-black
-// wall for the sidebar. Colour comes from the line (below), not the chrome.
+// Station signage: a warm grey ground, white enamel panels, a sidebar one
+// shade deeper than the ground (near-black in the dark theme). Colour comes
+// from the line (below), not the chrome.
 palette! {
     BG = (243, 242, 239), (18, 18, 18);
     CARD = (255, 255, 255), (30, 30, 30);
@@ -36,9 +37,13 @@ palette! {
     MUTED = (100, 100, 100), (158, 158, 158);
     LINE = (226, 223, 218), (52, 52, 52);
     TRACK = (232, 229, 224), (50, 50, 50);
-    NAV = (28, 28, 28), (12, 12, 12);
-    NAV_TEXT = (214, 214, 214), (214, 214, 214);
-    NAV_MUTED = (150, 150, 150), (150, 150, 150);
+    NAV = (232, 230, 225), (12, 12, 12);
+    NAV_TITLE = (28, 28, 28), (255, 255, 255);
+    NAV_TEXT = (52, 52, 52), (214, 214, 214);
+    NAV_MUTED = (112, 112, 112), (150, 150, 150);
+    /// The course switcher's panel and a hovered row on the sidebar.
+    NAV_RAISED = (222, 219, 213), (36, 36, 36);
+    NAV_HOVER = (214, 210, 203), (46, 46, 46);
     // GOOD and WARN are dark enough on the light theme to be read as text (4.5:1).
     GOOD = (32, 128, 72), (84, 190, 122);
     GOOD_SOFT = (224, 240, 229), (30, 52, 38);

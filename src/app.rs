@@ -529,7 +529,7 @@ impl App {
             }
             theme::logo(ui, 32.0);
             if !compact {
-                crate::script::label(ui, theme::display("Marea").size(24.0).color(Color32::WHITE));
+                crate::script::label(ui, theme::display("Marea").size(24.0).color(theme::NAV_TITLE()));
             }
         });
         ui.add_space(20.0);
@@ -578,8 +578,7 @@ impl App {
         let (rect, resp) = ui.allocate_exact_size(size, egui::Sense::click());
         let resp = resp.on_hover_text(tr("Change course"));
         let p = ui.painter();
-        let fill = if resp.hovered() { 22 } else { 12 };
-        p.rect_filled(rect, 6, Color32::from_white_alpha(fill));
+        p.rect_filled(rect, 6, if resp.hovered() { theme::NAV_HOVER() } else { theme::NAV_RAISED() });
         // The line's marker: its code on a square of its colour.
         let badge = if compact { rect.center() } else { egui::pos2(rect.left() + 28.0, rect.center().y) };
         p.rect_filled(egui::Rect::from_center_size(badge, egui::vec2(32.0, 32.0)), 4, theme::FILL());
@@ -591,7 +590,7 @@ impl App {
                 egui::Align2::LEFT_CENTER,
                 lang_name(&lang, &base),
                 egui::FontId::new(16.0, theme::sign_family()),
-                Color32::WHITE,
+                theme::NAV_TITLE(),
             );
             p.text(egui::pos2(x, rect.center().y + 10.0), egui::Align2::LEFT_CENTER, &detail, egui::FontId::proportional(12.5), NAV_TEXT());
             // a drawn chevron: the fonts have no reliable one
@@ -2058,7 +2057,7 @@ fn nav_item(ui: &mut egui::Ui, icon: theme::Icon, label: &str, selected: bool, c
     if selected {
         p.rect_filled(rect, 4, theme::FILL());
     } else if resp.hovered() {
-        p.rect_filled(rect, 4, Color32::from_white_alpha(14));
+        p.rect_filled(rect, 4, theme::NAV_RAISED());
     }
     let color = if selected { theme::ON_FILL() } else { NAV_TEXT() };
     let y = rect.center().y;
@@ -2267,7 +2266,7 @@ impl eframe::App for App {
             egui::Panel::left("nav")
                 .exact_size(if compact { 72.0 } else { 232.0 })
                 .resizable(false)
-                .frame(egui::Frame::new().fill(NAV()).inner_margin(egui::Margin::symmetric(12, 18)))
+                .frame(egui::Frame::new().fill(NAV()).stroke(egui::Stroke::new(1.0, theme::LINE())).inner_margin(egui::Margin::symmetric(12, 18)))
                 .show(ui, |ui| self.nav(ui, compact));
         }
 
