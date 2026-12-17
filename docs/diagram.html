@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How Marea works</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --color-paper:  #f1f0ec;
+      --color-ink:    #111216;
+      --color-muted:  #63646c;
+      --color-rule:   rgba(17,18,22,0.14);
+      --font-sans:    'Bricolage Grotesque', system-ui, sans-serif;
+      --font-mono:    'Geist Mono', ui-monospace, monospace;
+    }
+    body {
+      font-family: var(--font-sans);
+      background: var(--color-paper);
+      color: var(--color-ink);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 3rem 2rem;
+    }
+    .frame { max-width: 1280px; width: 100%; min-width: 0; }
+    .diagram-container { width: 100%; overflow-x: auto; }
+    h1 {
+      font-family: var(--font-sans);
+      font-size: 1.75rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      margin-bottom: 0.5rem;
+    }
+    .subtitle { font-size: 1rem; color: var(--color-muted); margin-bottom: 1.5rem; }
+    footer {
+      margin-top: 1rem;
+      padding-top: 0.75rem;
+      border-top: 1px solid var(--color-rule);
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--color-muted);
+    }
+    svg { width: 100%; min-width: 1280px; display: block; }
+    @media print {
+      .diagram-container { overflow-x: visible; }
+      svg { min-width: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <h1>How Marea works</h1>
+    <p class="subtitle">Course text and offline voices feed one lesson a day; progress brings old lessons back.</p>
+    <div class="diagram-container">
+      <svg viewBox="0 0 1280 624" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="marea-diagram-title marea-diagram-desc">
+        <title id="marea-diagram-title">How Marea works</title>
+        <desc id="marea-diagram-desc">Marea reads built-in course files and speaks them with offline Piper voices in a guided daily lesson, checks pronunciation offline with whisper.cpp, saves progress, and brings lesson n back as the active wave after lesson n+49.</desc>
+        <defs>
+          <marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#63646c"/></marker>
+          <marker id="arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#2b3fff"/></marker>
+          <marker id="arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#1f2bb8"/></marker>
+        </defs>
+        <rect width="100%" height="100%" fill="#f1f0ec"/>
+<path d="M 148,176 V 80 Q 148,72 156,72 H 336" fill="none" stroke="#63646c" stroke-width="1.2" marker-end="url(#arrow)"/>
+<path d="M 256,216 H 336" fill="none" stroke="#2b3fff" stroke-width="1.4" marker-end="url(#arrow-accent)"/>
+<path d="M 256,312 H 336" fill="none" stroke="#63646c" stroke-width="1.2" marker-end="url(#arrow)"/>
+<path d="M 256,472 H 336" fill="none" stroke="#63646c" stroke-width="1.2" marker-end="url(#arrow)"/>
+<path d="M 476,336 V 432" fill="none" stroke="#63646c" stroke-width="1.2" marker-end="url(#arrow)"/>
+<path d="M 616,472 H 712" fill="none" stroke="#63646c" stroke-width="1.2" marker-end="url(#arrow)"/>
+<path d="M 616,256 H 712" fill="none" stroke="#2b3fff" stroke-width="1.4" marker-end="url(#arrow-accent)"/>
+<path d="M 616,72 H 812 Q 820,72 820,80 V 216" fill="none" stroke="#63646c" stroke-width="1" stroke-dasharray="4,3" marker-end="url(#arrow)"/>
+<path d="M 928,256 H 1024" fill="none" stroke="#63646c" stroke-width="1.2" marker-end="url(#arrow)"/>
+<path d="M 1132,296 V 384 Q 1132,392 1124,392 H 584 Q 576,392 576,384 V 336" fill="none" stroke="#63646c" stroke-width="1" stroke-dasharray="4,3" marker-end="url(#arrow)"/>
+<rect x="216" y="52" width="60" height="12" rx="2" fill="#f1f0ec"/>
+<text x="246" y="61" fill="#5a5b63" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">QUESTIONS</text>
+<rect x="262" y="196" width="68" height="12" rx="2" fill="#f1f0ec"/>
+<text x="296" y="205" fill="#2b3fff" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">LESSON TEXT</text>
+<rect x="264" y="292" width="64" height="12" rx="2" fill="#f1f0ec"/>
+<text x="296" y="301" fill="#5a5b63" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">SPOKEN WAV</text>
+<rect x="266" y="452" width="60" height="12" rx="2" fill="#f1f0ec"/>
+<text x="296" y="461" fill="#5a5b63" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">RECORDING</text>
+<rect x="392" y="378" width="76" height="12" rx="2" fill="#f1f0ec"/>
+<text x="430" y="387" fill="#5a5b63" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">AFTER STEP 8</text>
+<rect x="632" y="452" width="64" height="12" rx="2" fill="#f1f0ec"/>
+<text x="664" y="461" fill="#5a5b63" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">TRANSCRIPT</text>
+<rect x="634" y="236" width="60" height="12" rx="2" fill="#f1f0ec"/>
+<text x="664" y="245" fill="#2b3fff" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">COMPLETED</text>
+<rect x="676" y="52" width="76" height="12" rx="2" fill="#f1f0ec"/>
+<text x="714" y="61" fill="#5a5b63" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">START LESSON</text>
+<rect x="942" y="236" width="68" height="12" rx="2" fill="#f1f0ec"/>
+<text x="976" y="245" fill="#5a5b63" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">DUE LESSONS</text>
+<rect x="826" y="372" width="48" height="12" rx="2" fill="#f1f0ec"/>
+<text x="850" y="381" fill="#5a5b63" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">REBUILD</text>
+<rect x="40" y="176" width="216" height="80" rx="6" fill="#f1f0ec"/>
+<rect x="40" y="176" width="216" height="80" rx="6" fill="rgba(17,18,22,0.05)" stroke="#63646c" stroke-width="1"/>
+<rect x="48" y="182" width="36" height="12" rx="2" fill="transparent" stroke="rgba(99,100,108,0.50)" stroke-width="0.8"/>
+<text x="66" y="191" fill="#5a5b63" font-size="7" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.08em">FILES</text>
+<text x="148" y="211" fill="#111216" font-size="12" font-weight="600" font-family="'Bricolage Grotesque', system-ui, sans-serif" text-anchor="middle">Course files</text>
+<text x="148" y="224.75" fill="#63646c" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">content/&lt;lang&gt;/*.txt</text>
+<text x="148" y="237.75" fill="#63646c" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">3 courses: 100, 70, 100 lessons</text>
+<rect x="40" y="280" width="216" height="64" rx="6" fill="#f1f0ec"/>
+<rect x="40" y="280" width="216" height="64" rx="6" fill="rgba(17,18,22,0.03)" stroke="rgba(17,18,22,0.30)" stroke-width="1"/>
+<rect x="48" y="286" width="24" height="12" rx="2" fill="transparent" stroke="rgba(17,18,22,0.22)" stroke-width="0.8"/>
+<text x="60" y="295" fill="#5a5b63" font-size="7" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.08em">TTS</text>
+<text x="148" y="314" fill="#111216" font-size="12" font-weight="600" font-family="'Bricolage Grotesque', system-ui, sans-serif" text-anchor="middle">Piper voices</text>
+<text x="148" y="327.75" fill="#63646c" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">offline, downloaded once</text>
+<rect x="40" y="432" width="216" height="80" rx="6" fill="#f1f0ec"/>
+<rect x="40" y="432" width="216" height="80" rx="6" fill="rgba(99,100,108,0.10)" stroke="#5a5b63" stroke-width="1"/>
+<rect x="48" y="438" width="20" height="12" rx="2" fill="transparent" stroke="rgba(90,91,99,0.40)" stroke-width="0.8"/>
+<text x="58" y="447" fill="#5a5b63" font-size="7" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.08em">IN</text>
+<text x="148" y="473.5" fill="#111216" font-size="12" font-weight="600" font-family="'Bricolage Grotesque', system-ui, sans-serif" text-anchor="middle">Your voice</text>
+<text x="148" y="487.25" fill="#63646c" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">microphone, after a lesson</text>
+<rect x="336" y="40" width="280" height="64" rx="6" fill="#f1f0ec"/>
+<rect x="336" y="40" width="280" height="64" rx="6" fill="rgba(17,18,22,0.02)" stroke="rgba(17,18,22,0.20)" stroke-width="1" stroke-dasharray="4,3"/>
+<rect x="344" y="46" width="24" height="12" rx="2" fill="transparent" stroke="rgba(17,18,22,0.22)" stroke-width="0.8"/>
+<text x="356" y="55" fill="#5a5b63" font-size="7" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.08em">OPT</text>
+<text x="476" y="74" fill="#111216" font-size="12" font-weight="600" font-family="'Bricolage Grotesque', system-ui, sans-serif" text-anchor="middle">Level test</text>
+<text x="476" y="87.75" fill="#63646c" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">about 10 min, sets the start</text>
+<rect x="336" y="176" width="280" height="160" rx="6" fill="#f1f0ec"/>
+<rect x="336" y="176" width="280" height="160" rx="6" fill="rgba(43,63,255,0.08)" stroke="#2b3fff" stroke-width="1"/>
+<rect x="344" y="182" width="28" height="12" rx="2" fill="transparent" stroke="rgba(43,63,255,0.50)" stroke-width="0.8"/>
+<text x="358" y="191" fill="#2b3fff" font-size="7" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.08em">CORE</text>
+<text x="476" y="220" fill="#111216" font-size="12" font-weight="600" font-family="'Bricolage Grotesque', system-ui, sans-serif" text-anchor="middle">Daily lesson</text>
+<text x="476" y="233.75" fill="#63646c" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">src/session.rs</text>
+<text x="360" y="248.25" fill="#5a5b63" font-size="11" font-family="'Bricolage Grotesque', system-ui, sans-serif">1–3  listen, repeat aloud</text>
+<text x="360" y="263.25" fill="#5a5b63" font-size="11" font-family="'Bricolage Grotesque', system-ui, sans-serif">4–5  read with translation, notes</text>
+<text x="360" y="278.25" fill="#5a5b63" font-size="11" font-family="'Bricolage Grotesque', system-ui, sans-serif">6  translate, fill in the gaps</text>
+<text x="360" y="293.25" fill="#5a5b63" font-size="11" font-family="'Bricolage Grotesque', system-ui, sans-serif">7–9  read, listen, two past dialogues</text>
+<text x="360" y="308.25" fill="#5a5b63" font-size="11" font-family="'Bricolage Grotesque', system-ui, sans-serif">every 7th lesson: revision</text>
+<rect x="336" y="432" width="280" height="80" rx="6" fill="#f1f0ec"/>
+<rect x="336" y="432" width="280" height="80" rx="6" fill="#ffffff" stroke="#111216" stroke-width="1"/>
+<rect x="344" y="438" width="24" height="12" rx="2" fill="transparent" stroke="rgba(17,18,22,0.40)" stroke-width="0.8"/>
+<text x="356" y="447" fill="#111216" font-size="7" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.08em">ASR</text>
+<text x="476" y="467" fill="#111216" font-size="12" font-weight="600" font-family="'Bricolage Grotesque', system-ui, sans-serif" text-anchor="middle">Pronunciation check</text>
+<text x="476" y="480.75" fill="#63646c" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">whisper.cpp, offline</text>
+<text x="476" y="493.75" fill="#63646c" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">recording deleted after</text>
+<rect x="712" y="432" width="216" height="80" rx="6" fill="#f1f0ec"/>
+<rect x="712" y="432" width="216" height="80" rx="6" fill="#ffffff" stroke="#111216" stroke-width="1"/>
+<rect x="720" y="438" width="24" height="12" rx="2" fill="transparent" stroke="rgba(17,18,22,0.40)" stroke-width="0.8"/>
+<text x="732" y="447" fill="#111216" font-size="7" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.08em">OUT</text>
+<text x="820" y="467" fill="#111216" font-size="12" font-weight="600" font-family="'Bricolage Grotesque', system-ui, sans-serif" text-anchor="middle">Word feedback</text>
+<text x="820" y="480.75" fill="#63646c" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">heard: green, retry: red</text>
+<text x="820" y="493.75" fill="#63646c" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">a score per sentence</text>
+<rect x="712" y="216" width="216" height="80" rx="6" fill="#f1f0ec"/>
+<rect x="712" y="216" width="216" height="80" rx="6" fill="rgba(17,18,22,0.05)" stroke="#63646c" stroke-width="1"/>
+<rect x="720" y="222" width="28" height="12" rx="2" fill="transparent" stroke="rgba(99,100,108,0.50)" stroke-width="0.8"/>
+<text x="734" y="231" fill="#5a5b63" font-size="7" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.08em">DATA</text>
+<text x="820" y="251" fill="#111216" font-size="12" font-weight="600" font-family="'Bricolage Grotesque', system-ui, sans-serif" text-anchor="middle">Progress</text>
+<text x="820" y="264.75" fill="#63646c" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">progress.json</text>
+<text x="820" y="277.75" fill="#63646c" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">per course id + lesson</text>
+<rect x="1024" y="216" width="216" height="80" rx="6" fill="#f1f0ec"/>
+<rect x="1024" y="216" width="216" height="80" rx="6" fill="#ffffff" stroke="#111216" stroke-width="1"/>
+<rect x="1032" y="222" width="40" height="12" rx="2" fill="transparent" stroke="rgba(17,18,22,0.40)" stroke-width="0.8"/>
+<text x="1052" y="231" fill="#111216" font-size="7" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.08em">REVIEW</text>
+<text x="1132" y="251" fill="#111216" font-size="12" font-weight="600" font-family="'Bricolage Grotesque', system-ui, sans-serif" text-anchor="middle">Active wave</text>
+<text x="1132" y="264.75" fill="#63646c" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">from lesson 50</text>
+<text x="1132" y="277.75" fill="#63646c" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">lesson n due after n+49</text>
+<line x1="40" y1="560" x2="1240" y2="560" stroke="rgba(17,18,22,0.10)" stroke-width="0.8"/>
+<text x="40" y="576" fill="#63646c" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" letter-spacing="0.18em">LEGEND</text>
+<rect x="40" y="586" width="14" height="10" rx="2" fill="rgba(43,63,255,0.08)" stroke="#2b3fff" stroke-width="1"/>
+<text x="60" y="595" fill="#63646c" font-size="9" font-family="'Bricolage Grotesque', system-ui, sans-serif">Daily lesson</text>
+<rect x="156" y="586" width="14" height="10" rx="2" fill="rgba(17,18,22,0.05)" stroke="#63646c" stroke-width="1"/>
+<text x="176" y="595" fill="#63646c" font-size="9" font-family="'Bricolage Grotesque', system-ui, sans-serif">Files on disk</text>
+<rect x="276" y="586" width="14" height="10" rx="2" fill="rgba(17,18,22,0.03)" stroke="rgba(17,18,22,0.30)" stroke-width="1"/>
+<text x="296" y="595" fill="#63646c" font-size="9" font-family="'Bricolage Grotesque', system-ui, sans-serif">Downloaded once</text>
+<rect x="408" y="586" width="14" height="10" rx="2" fill="rgba(99,100,108,0.10)" stroke="#5a5b63" stroke-width="1"/>
+<text x="428" y="595" fill="#63646c" font-size="9" font-family="'Bricolage Grotesque', system-ui, sans-serif">Your input</text>
+<rect x="512" y="586" width="14" height="10" rx="2" fill="#ffffff" stroke="#111216" stroke-width="1"/>
+<text x="532" y="595" fill="#63646c" font-size="9" font-family="'Bricolage Grotesque', system-ui, sans-serif">App step</text>
+<rect x="604" y="586" width="14" height="10" rx="2" fill="rgba(17,18,22,0.02)" stroke="rgba(17,18,22,0.20)" stroke-width="1" stroke-dasharray="4,3"/>
+<text x="624" y="595" fill="#63646c" font-size="9" font-family="'Bricolage Grotesque', system-ui, sans-serif">Optional</text>
+<line x1="696" y1="592" x2="724" y2="592" stroke="#2b3fff" stroke-width="1.2" marker-end="url(#arrow-accent)"/>
+<text x="732" y="595" fill="#63646c" font-size="9" font-family="'Bricolage Grotesque', system-ui, sans-serif">Main path</text>
+<line x1="812" y1="592" x2="840" y2="592" stroke="#63646c" stroke-width="1.2" marker-end="url(#arrow)"/>
+<text x="848" y="595" fill="#63646c" font-size="9" font-family="'Bricolage Grotesque', system-ui, sans-serif">Data</text>
+<line x1="900" y1="592" x2="928" y2="592" stroke="#63646c" stroke-width="1.2" stroke-dasharray="4,3" marker-end="url(#arrow)"/>
+<text x="936" y="595" fill="#63646c" font-size="9" font-family="'Bricolage Grotesque', system-ui, sans-serif">Optional / return</text>
+      </svg>
+    </div>
+    <footer>State as of 17 Dec 2026. Facts from README.md and METHOD.md.</footer>
+  </div>
+</body>
+</html>

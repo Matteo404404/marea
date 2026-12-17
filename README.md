@@ -11,6 +11,9 @@ fits what you already know, and after the last listening of each lesson the
 app can check your pronunciation, sentence by sentence, with speech
 recognition that runs offline. How it works is in [METHOD.md](METHOD.md).
 
+![Course files and offline Piper voices feed the daily lesson, whisper.cpp checks pronunciation offline, and progress brings each lesson back as the active wave](docs/diagram.png)
+*How it works, as of 17 Dec 2026. Source: [docs/diagram.html](docs/diagram.html).*
+
 The first time it opens, the app asks which language to speak (Italiano,
 English or Español, each written in its own language, with the courses ready
 for its speakers); Settings changes it later.
