@@ -1,0 +1,236 @@
+# Russian for Italian speakers, Foundation: what every week must follow
+
+Read first, in this order:
+1. work/BRIEF.md: the sections "The learner", "How a Foundation lesson is
+   built", "The revision lesson" and "Checks". Where it speaks of English,
+   read Russian; where it names figure_en.py and content/en/pronunciation.md,
+   use the tool and key below.
+2. METHOD.md section 1, content/FORMAT.md (with its section "Russian"),
+   work/PATTERNS.md.
+3. The plan: work/ru/it/foundation.md: its opening sections, the grammar
+   path table, and your lessons' blocks.
+4. The pronunciation key: content/ru/pronunciation.md, section "Per chi
+   parla italiano". Learn it: sounds lines and notes quote sounds with
+   exactly its signs.
+5. Every lesson already written in work/ru/it/foundation/ (all of them in
+   the first weeks; later at least the two weeks before yours): reuse their
+   words, point back to their notes, match their voice and format.
+   001.txt and 002.txt are the models.
+
+Files: work/ru/it/foundation/NNN.txt, one lesson each, a new file you
+create, starting:
+
+    course: ru
+    stage: foundation
+    bases: it
+
+    == N A1
+    numeral: Тре́тий уро́к
+    title: ...
+    title.it: ...
+
+Levels: A1 1–25, A2 26–50, B1 51–75, B2 76–100.
+
+## The lesson
+
+- `numeral:` the Russian ordinal + уро́к, stressed: Пе́рвый уро́к, Второ́й,
+  Тре́тий, Четвёртый, Пя́тый, Шесто́й, Седьмо́й, Восьмо́й, Девя́тый,
+  Деся́тый, Оди́ннадцатый, Двена́дцатый, Трина́дцатый, Четы́рнадцатый,
+  Пятна́дцатый, Шестна́дцатый, Семна́дцатый, Восемна́дцатый,
+  Девятна́дцатый, Двадца́тый уро́к; then Два́дцать пе́рвый уро́к, Два́дцать
+  второ́й ... Тридца́тый, Три́дцать пе́рвый ... Сороково́й, Со́рок пе́рвый
+  ... Пятидеся́тый, Пятьдеся́т пе́рвый ... Шестидеся́тый, Шестьдеся́т
+  пе́рвый ... Семидеся́тый, Се́мьдесят пе́рвый ... Восьмидеся́тый,
+  Во́семьдесят пе́рвый ... Девяно́стый, Девяно́сто пе́рвый ... Девяно́сто
+  девя́тый, Со́тый уро́к. The tool adds `numeral.pron.it:`.
+- `title:` a short Russian title of the scene (the plan's), stressed;
+  `title.it:` its Italian. Revision lessons: title "Повторе́ние",
+  title.it "Ripasso".
+- `voices:` on the line just before `dialogue:`, one letter per dialogue
+  line (f or m). Russian shows the speaker's gender in the past (я был / я
+  была́), in short adjectives (рад / ра́да, гото́в / гото́ва, до́лжен /
+  должна́, свобо́ден / свобо́дна), in nouns for people (я студе́нтка) and in
+  the words others use to address them: each letter must match every such
+  form in that line. A text with one voice repeats one letter.
+- `dialogue:` one item per line of the plan's size, each with `it:`, a
+  natural Italian translation; where Russian builds the sentence
+  differently, add the word-for-word sense in brackets, only where it
+  teaches something: «Mi chiamo Luca (mi chiamano Luca).»
+- Address: вы to strangers, older people, in shops and offices, to a boss;
+  ты among friends, family, children, young people of the same age. In
+  Italian use lei / tu to match, one form per speaker through the lesson.
+  вы takes a plural verb and plural short adjectives even for one person
+  (вы свобо́дны), and Italian then says "lei è libero".
+- `pron.it:` never write it by hand. Run
+  `python3 -I work/tools/figure_ru.py work/ru/it/foundation/NNN.txt --write`
+  after the dialogue is final: it adds the numeral line and, in lessons
+  1–28, the whole sentence; from lesson 29 only the new words. It reads
+  the sounds from the stressed Russian, so it refuses a word without its
+  mark ("no stress mark on ...", "N lines need stress marks"): add the
+  mark in the Russian line and run it again. Never edit a pron line to
+  hide a problem in the Russian.
+- `sounds.it:` one to three points on a sound of this lesson compared with
+  Italian, quoting figured sounds with the key's signs (y, š, ž, χ, the
+  apostrophe for softness, c / ci / c', sc / sci / sc', ts, gh, ss, z for
+  the s of rosa) and the stressed syllable between asterisks, copied from
+  the lesson's own pron lines (mala*ko*). In nearly every lesson of weeks
+  1–4, then when a sound is new or tricky. In lessons 1–13 the sounds
+  points also bring in the Cyrillic letters the plan names, a few at a
+  time; 7 and 14 hold the whole alphabet table.
+- `notes.it:` four to eight notes on words of the dialogue, in order, as
+  BRIEF.md says. Each starts with the Russian word or phrase in «» and a
+  colon: «Слу́шаю вас»: ... Explain cases, aspect, motion verbs and the
+  like simply and truly, compared with Italian, with the plan's grammar
+  step and nothing beyond it. Point back ("l'abbiamo visto nella lezione
+  3") and ahead ("lo vedremo nella lezione di ripasso").
+- `ex1:` five items, `ex2:` five sentences (four in lessons 1–2) with
+  [blanks], `culture.it:` and `aside.it:` as BRIEF.md and the plan say.
+- Revision lessons: BRIEF.md "The revision lesson", in Italian, with the
+  plan's sections and full tables (case endings, conjugations, the
+  pronouns, numbers...). The dialogue is a NEW little scene between two
+  people about one situation, never a montage of the week's lines: no names
+  or people from earlier lessons, one speaker per line, speakers alternate,
+  the twist makes sense on its own. Lessons 7, 14, 21 and 28 get pron.it on
+  their dialogue too (the tool does it).
+
+## Stress and script
+
+- Every Russian word of two or more syllables carries its stress mark, a
+  combining acute (U+0301) typed right after the stressed vowel: зна́ю,
+  молоко́. Everywhere Russian is written: titles, numerals, dialogue, ex1,
+  ex2 (inside the brackets too), and Russian quoted in notes, sounds,
+  culture and asides. ё is always written as ё (never е) and takes no
+  mark: ещё, всё, тётя. One-syllable words have no mark (дом, вот, как),
+  except a preposition or не that takes the word's stress (на́ пол, не́
+  был). A hyphenated word counts as one: по-ру́сски, кто́-нибудь.
+  Prepositions written with a hyphen (из-за, из-под) stay unmarked.
+- Stress cannot be guessed: it is the dictionary's. It moves inside a word:
+  была́ but бы́ли, жила́, начала́; го́род / города́, дом / дома́; за́нят /
+  занята́; могу́ / мо́жешь; пишу́ / пи́шешь. When you are not sure of a
+  form's stress, use another word whose stress you are sure of. Never
+  leave a mark out to get past the tool.
+- Cyrillic only in Russian text. Russian lines are all Cyrillic: never a
+  Latin letter inside a Russian word (a Latin o, a, e, c, p, x, y look the
+  same: type Cyrillic). Translations (`it:`), titles in Italian and the
+  pron lines have no Cyrillic at all.
+- In Italian free text (notes, sounds, culture, aside) every Russian word,
+  phrase, ending or letter stands inside «»: «вы», «-ом», «ы». Table rows
+  in a revision lesson are the only exception. Figured sounds are in Latin
+  letters and take no «»: mala*ko*. Italian glosses and literal senses go
+  in "..." ("ascolto voi").
+- Italian prose stays Italian: quote a Russian word as an example, never
+  use it as an Italian word ("ha preso il treno", not "ha preso il
+  «по́езд»"; "la dacia" is Italian and fine). Write "tè", never "the".
+
+## Rules
+
+- Standard Russian as people in Moscow say it today, correct spelling and
+  punctuation (commas before что, кото́рый, когда́ in clauses; the dash
+  for a missing "is" between two nouns: Мой муж — фото́граф). Natural
+  Russian, nothing a Russian speaker would find odd or bookish unless the
+  plan asks for a written register.
+- Everyday modern life, gently humorous: no politics, war, religion as a
+  topic, or jokes about nations. Everything original. Never open the
+  reference course books (they are kept outside the repository) or any
+  PDF. Only well-established facts about Russia; never invent legends,
+  sayings or anecdotes about real people or places.
+- Italian: natural, tu to the learner ("ricorda", "nota"), never lei or voi
+  to the learner, no English words in Italian text where Italian has one.
+- Each lesson uses only words and forms met before plus the plan's new
+  step. Check with `python3 -I work/tools/progression.py . ru/it foundation
+  1 N`. It counts every inflected form as a new word, so its "new words"
+  are higher than the real count, and an exercise word it lists as "not
+  met" may be another case of a word met: that is fine only if the form
+  itself was explained (a case already taught); otherwise change the
+  sentence.
+- Any count a note states is true; every "(lezione N)" points to the lesson
+  where the word first appears in a dialogue line
+  (`python3 -I work/tools/first_seen.py work/ru/it/foundation 'word'`
+  finds it; stress marks are ignored); ex2 Italian is a plain
+  translation, never a riddle or a hint about the answer; no line
+  contradicts another; one answer per blank (if ты and вы forms both fit,
+  the Italian must settle it with tu or lei).
+- Names belong to one lesson; no continuing story, no recurring cast.
+  Russian first names with the patronymic where the scene is formal.
+- Length: the plan's line count and word aim, within the curve:
+  `python3 -I work/tools/lengthen_check.py work/ru/it/foundation
+  work/ru/it/foundation N N` must print ok (it counts the dialogue's
+  words; revision lessons are not counted). Reach the aim with natural
+  lines, never with padding; a later lesson is never clearly shorter than
+  an earlier one.
+- Grammar truths to keep exact: six cases (nominative, genitive, dative,
+  accusative, instrumental, prepositional; Italian names: nominativo,
+  genitivo, dativo, accusativo, strumentale, prepositivo); в / на + the
+  prepositional for where, + the accusative for where to; the accusative
+  of a masculine noun for a living being is its genitive (ви́жу бра́та); no
+  present "to be", no articles; the past agrees in gender and number,
+  never in person; the perfective has no present, its present form is a
+  future; after 2, 3, 4 the genitive singular, after 5–20 the genitive
+  plural, and the last word of a compound number decides; идти́ / е́хать
+  is one direction now, ходи́ть / е́здить is habit or there and back;
+  never one negation with ни- words (никто́ не); unstressed о is said a,
+  unstressed е and я are said i; final б в г д ж з are said p f k t š s.
+- Italian traps to name when they come: ты and вы against tu and lei;
+  no articles; aspect against passato prossimo and imperfetto (чита́л may
+  be "ho letto" as well as "leggevo"); cases where Italian uses
+  prepositions; "andare" as four verbs; "mettere" as three (положи́ть,
+  поста́вить, пове́сить); "sposarsi" as three (вы́йти за́муж за, жени́ться
+  на, пожени́ться); half past as "half of the next hour" (полови́на
+  второ́го = l'una e mezza); пе́рвый эта́ж is the ground floor; false
+  friends: фами́лия (cognome), магази́н (negozio), кварти́ра
+  (appartamento), журна́л (rivista), газе́та (giornale), анекдо́т
+  (barzelletta), симпати́чный (carino, of looks), кабине́т (studio,
+  ambulatorio), ба́нка (barattolo), ма́рка (francobollo), обе́д (pranzo),
+  котле́та (polpetta schiacciata), реце́пт (ricetta medica), купе́
+  (scompartimento), арти́ст (attore, interprete).
+- Revision dialogues: a scene that makes sense line by line when read
+  aloud, with a clear twist at the end. Never a string of the week's
+  sentences.
+- Revision tables: every example true and from the lesson cited, stressed.
+- Facts in the plan are checked: if you change one, say so in the report
+  with the reason; never replace a true fact with a guess.
+- Free text is never hard-wrapped: each note, each sounds point, the
+  culture paragraph and the aside are one line each, as in 001.txt.
+- One speaker per dialogue line; tenses consistent inside a story told in
+  the past.
+
+## Commands you may run
+
+Besides reading files and grep, only these:
+
+- `target/release/marea --check work/ru/it/foundation/NNN.txt`
+- `python3 -I work/tools/figure_ru.py work/ru/it/foundation/NNN.txt --write`
+- `python3 -I work/tools/figure_ru.py --say "фра́за по-ру́сски"` (prints the
+  figure of a stressed phrase, to quote in sounds)
+- `python3 -I work/tools/progression.py . ru/it foundation 1 N`
+- `python3 -I work/tools/first_seen.py work/ru/it/foundation 'word'`
+- `python3 -I work/tools/lengthen_check.py work/ru/it/foundation work/ru/it/foundation N N`
+- `grep -nP '[а-яёА-ЯЁ]\x{301}?[a-zA-Z]|[a-zA-Z][а-яёА-ЯЁ]' FILE` (Latin
+  letters inside Russian words: must print nothing)
+
+No git, no cargo, nothing outside your own lesson files.
+
+## Review checklist, for each lesson before you finish
+
+1. The plan's block: scene, twist kept for the last line, grammar step,
+   words, sounds, culture, aside; the lines and words within the plan's
+   size (lengthen_check ok).
+2. Every Russian word of two or more syllables stressed, and stressed
+   right; ё written; no mark on one-syllable words; no Latin letter in a
+   Russian word (the grep above).
+3. Each voices letter matches the gender of that line's speaker in every
+   past, short adjective and noun for people; ты / вы and tu / lei
+   consistent per speaker.
+4. Italian natural; no Cyrillic in it: lines; every Russian word in notes,
+   sounds, culture and aside inside «»; no English.
+5. Notes in dialogue order, each starting from its «phrase»; every grammar
+   claim true and within the plan's path; every "(lezione N)" right.
+6. Sounds quote the figures exactly as the pron lines give them.
+7. ex1 five items, ex2 five (four in lessons 1–2), one answer per blank,
+   no unmet word (progression.py).
+8. figure_ru.py --write run last, then `marea --check` prints only
+   "ok, 1 lessons".
+
+Report briefly: per lesson the lines and words, the checker output, any
+word whose stress you were unsure of and what you did, anything in the
+plan you changed or think is wrong.

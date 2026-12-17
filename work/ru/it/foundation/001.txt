@@ -1,0 +1,85 @@
+course: ru
+stage: foundation
+bases: it
+
+== 1 A1
+numeral: Пе́рвый уро́к
+numeral.pron.it: *pier*vyi u*rok*
+title: Ко́фе, пожа́луйста
+title.it: Un caffè, per favore
+
+voices: f m f m f m f m f m
+dialogue:
+- До́брый день!
+  it: Buongiorno (buon giorno)!
+  pron.it: *do*bryi dien'!
+- До́брый день! Слу́шаю вас.
+  it: Buongiorno! Mi dica (ascolto voi).
+  pron.it: *do*bryi dien'! *slu*šaiu vas.
+- Оди́н ко́фе, пожа́луйста.
+  it: Un caffè, per favore.
+  pron.it: a*din* *ko*fe, pa*žal*sta.
+- С молоко́м?
+  it: Con latte?
+  pron.it: smala*kom*?
+- Да, с молоко́м и с са́харом.
+  it: Sì, con latte e con zucchero.
+  pron.it: da, smala*kom* i *ssa*χaram.
+- Хорошо́. Вот, пожа́луйста, ваш ко́фе.
+  it: Bene. Ecco a lei, il suo caffè (ecco, per favore, vostro caffè).
+  pron.it: χara*šo*. vot, pa*žal*sta, vaš *ko*fe.
+- Спаси́бо! Ско́лько с меня́?
+  it: Grazie! Quanto le devo (quanto da me)?
+  pron.it: spa*ssi*ba! *skol'*ka smi*nia*?
+- Две́сти рубле́й.
+  it: Duecento rubli.
+  pron.it: *dvie*sti ru*bliei*.
+- Вот, пожа́луйста.
+  it: Ecco a lei.
+  pron.it: vot, pa*žal*sta.
+- Спаси́бо! До свида́ния!
+  it: Grazie! Arrivederci!
+  pron.it: spa*ssi*ba! dasvi*da*niia!
+
+sounds.it:
+1. Sotto ogni frase trovi la pronuncia figurata: il russo scritto come lo leggerebbe un italiano, con i segni della guida alla pronuncia. Nel testo russo ogni parola di due o più sillabe porta un accento sulla vocale su cui cade la voce: «молоко́». Nella pronuncia figurata quella sillaba è in grassetto: mala*ko*. I russi non scrivono questi accenti: li mettiamo noi, per te, in tutto il corso.
+2. Guarda «молоко́»: si scrive con tre o, ma si dice mala*ko*. In russo la «о» senza accento si legge a. Lo stesso in «хорошо́», χara*šo*, e in «до свида́ния», dasvi*da*niia. Solo la «о» accentata resta o: «ско́лько», *skol'*ka.
+3. Alcune lettere cirilliche somigliano alle nostre ma sono altre: «В» è la v («вот», vot), «Р» è la r («рубле́й», ru*bliei*), «С» è la s («спаси́бо», spa*ssi*ba), «Н» è la n («день», dien'), «У» è la u («слу́шаю», *slu*šaiu), «Х» è un suono di gola, χ («хорошо́»). Le altre le impariamo una lezione alla volta.
+
+notes.it:
+1. «До́брый день»: buongiorno, letteralmente "buon giorno". Si usa dalla tarda mattina a sera, con chiunque. Al mattino presto si dice «до́брое у́тро», buon mattino, e la sera «до́брый ве́чер», buonasera.
+2. «Слу́шаю вас»: letteralmente "ascolto voi", cioè "mi dica". È la frase di chi serve al banco, risponde al telefono o riceve un cliente. «Вас» viene da «вы», voi: in russo si dà del voi a chi non si conosce, dove noi diamo del lei. Lo vedremo nella lezione 2.
+3. «Оди́н ко́фе»: il russo non ha articoli. «Ко́фе» da solo vuol dire un caffè, il caffè, del caffè: lo capisci dalla situazione. «Оди́н» vuol dire uno, e qui insiste sul numero: un caffè solo.
+4. «С молоко́м», «с са́харом»: «с» vuol dire con. Hai notato? Dopo «с», «молоко́» (latte) diventa «молоко́м» e «са́хар» (zucchero) diventa «са́харом». In russo le parole cambiano la fine secondo il loro ruolo nella frase, un po' come in latino. Non preoccuparti: queste forme le incontrerai tante volte, e le metteremo in ordine più avanti.
+5. «Пожа́луйста»: per favore, quando chiedi («оди́н ко́фе, пожа́луйста»); ecco, quando porgi qualcosa («вот, пожа́луйста»); e prego, quando qualcuno ti ringrazia. Vale come i nostri tre. «Вот» vuol dire ecco.
+6. «Ваш ко́фе»: il suo caffè (letteralmente "vostro caffè"); «ваш» è il possessivo di «вы». «Ко́фе» non cambia mai forma ed è maschile, anche se finisce in «-е»: per questo si dice «ваш» e non un'altra forma. Nella lingua parlata molti lo fanno neutro, e i russi stessi ne discutono volentieri.
+7. «Ско́лько с меня́?»: quanto le devo?, letteralmente "quanto da me?". È una frase fatta: si dice al bar, in negozio, in taxi. «Две́сти рубле́й»: duecento rubli. Anche «рубль», rublo, cambia forma dopo i numeri: vedremo la regola più avanti.
+8. «До свида́ния»: arrivederci, letteralmente "fino al rivedersi". Si dice come una parola sola: dasvi*da*niia. «Спаси́бо» vuol dire grazie.
+
+ex1:
+- До́брый день!
+  it: Buongiorno!
+- Ко́фе с молоко́м.
+  it: Un caffè con latte.
+- Вот, пожа́луйста.
+  it: Ecco a lei.
+- Спаси́бо! Ско́лько с меня́?
+  it: Grazie! Quanto le devo?
+- До свида́ния!
+  it: Arrivederci!
+
+ex2:
+- [До́брый] [день]!
+  it: Buongiorno!
+- Оди́н ко́фе с [молоко́м], [пожа́луйста].
+  it: Un caffè con latte, per favore.
+- Ско́лько с [меня́]?
+  it: Quanto le devo?
+- [Спаси́бо]! [До] свида́ния!
+  it: Grazie! Arrivederci!
+
+culture.it:
+In Russia si beve moltissimo tè: a colazione, al lavoro, dopo cena, quando arriva un ospite. Lo si beve nel bicchiere o nella tazza grande, spesso con una fetta di limone, con lo zucchero o con un cucchiaino di marmellata. Il caffè ha avuto la sua rivincita nelle grandi città, dove oggi le caffetterie sono dappertutto e il cappuccino si chiama «капучи́но», come da noi. La moneta è il rublo, «рубль», diviso in cento copechi, «копе́йки». Per pagare un caffè bastano tre parole: «Ско́лько с меня́?»
+
+aside.it:
+Benvenuto nel russo! L'alfabeto cirillico sembra un muro, ma non lo è: ha trentatré lettere, molte le conosci già, e la pronuncia figurata ti accompagna frase per frase. In due settimane lo leggerai senza pensarci.

@@ -5,7 +5,7 @@ only additions to the week's files, marea --check clean; one Sonnet fix if it fa
 and push the week. Stops at the first week that fails the gate twice.
 usage: python3 -I work/tools/addbase/run.py <repo> <config.json> <stage>   (resumable: state in
 work/tools/addbase/state-<name>-<stage>.json, logs in work/tools/logs/)"""
-import json, subprocess, sys, time
+import json, re, subprocess, sys, time
 from pathlib import Path
 
 REPO = Path(sys.argv[1]).resolve()
@@ -74,13 +74,22 @@ def gate(a, b):
         out = sh(f"target/release/marea --check {f} 2>&1").stdout.strip()
         if out != f"{f}: ok, 1 lessons":
             bad.append(f"{f}: {out[:600]}")
-    # Spanish punctuation, the config's words of the other base (a stage may override them)
+    # Spanish punctuation, the config's words of the other base (a stage may override them),
+    # in the reader's keyed lines (it:, title.it:...) and free-text sections (notes.it:...)
     base = CFG.get("base", "en")  # the reader's language, whose lines are checked
+    keyed, section = re.compile(rf"^ *({base}|[a-z.]+[.]{base}): "), re.compile(rf"^[a-z]+[.]{base}:\s*$")
     for rx in ("[¿¡]", S.get("leak", CFG.get("leak"))):
-        leak = rx and subprocess.run(["grep", "-nE", f"^ *({base}|[a-z.]+[.]{base}): .*({rx})", *files(a, b)], cwd=REPO,
-                                     capture_output=True, text=True).stdout.strip()
+        leak = []
+        for f in files(a, b) if rx else []:
+            inside = False
+            for i, l in enumerate((REPO / f).read_text().splitlines() if (REPO / f).exists() else [], 1):
+                if re.match(r"^[a-z0-9.]+:", l):
+                    inside = bool(section.match(l))
+                m = keyed.match(l)
+                if (m or inside) and re.search(rx, l[m.end():] if m else l):
+                    leak.append(f"{f}:{i}:{l}")
         if leak:
-            bad.append(f"another language left in {base} lines:\n" + leak[:600])
+            bad.append(f"another language left in {base} lines:\n" + "\n".join(leak)[:600])
     return "\n".join(bad)
 
 

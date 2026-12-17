@@ -1,0 +1,78 @@
+{
+ "name": "ru-it",
+ "title": "Italian→Russian",
+ "base": "it",
+ "leak": "\\b([Tt]he|[Aa]nd|[Ww]ith|[Ww]hich|[Tt]his|[Tt]hat|[Yy]ou|[Yy]our|[Ll]essons?|[Ss]entences?|[Ww]ords?|[Mm]eans?|[Ii]s|[Aa]re|[Ww]as|[Ww]ere|[Oo]f|[Ii]t's|[Hh]ere|[Ff]or|[Nn]ot|[Bb]ut|[Ww]hen|[Ww]hat|[Ss]ays?|[Ll]iterally|[Pp]lease|[Hh]ow|[Ii]talian|[Rr]ussian|[Ll]eçon|[Aa]vec|[Vv]ous|[Tt]rès|[Tt]ambién|[Pp]orque)\\b|ñ|^(?!\\s*\\|).*[А-ЯЁа-яё][^«»]*(«|$)",
+ "stages": {
+  "foundation": {
+   "dir": "work/ru/it/foundation",
+   "brief": "work/ru/it/writer.md",
+   "weeks": [
+    [
+     3,
+     7
+    ],
+    [
+     8,
+     14
+    ],
+    [
+     15,
+     21
+    ],
+    [
+     22,
+     28
+    ],
+    [
+     29,
+     35
+    ],
+    [
+     36,
+     42
+    ],
+    [
+     43,
+     49
+    ],
+    [
+     50,
+     56
+    ],
+    [
+     57,
+     63
+    ],
+    [
+     64,
+     70
+    ],
+    [
+     71,
+     77
+    ],
+    [
+     78,
+     84
+    ],
+    [
+     85,
+     91
+    ],
+    [
+     92,
+     98
+    ],
+    [
+     99,
+     100
+    ]
+   ],
+   "writer": "You write lessons A–B (new files FA.txt to FB.txt in work/ru/it/foundation/) of the Russian Foundation course for Italian speakers (standard Moscow Russian, A1 to B2; the only base is Italian), in the repository REPO. Each lesson is a new, original scene written from its block in the plan work/ru/it/foundation.md (the blocks of lessons A–B, in the plan's section for week WEEK, and the grammar path table at the top of the plan).\n\nYour full instructions are in work/ru/it/writer.md: read it first and follow every rule, including everything it tells you to read (work/BRIEF.md, METHOD.md section 1, content/FORMAT.md with its Russian section, work/PATTERNS.md, the Italian section of the key content/ru/pronunciation.md) and every section \"Rules added after week N\" at its end. The lessons already written in work/ru/it/foundation/ are the model: 001.txt and 002.txt, and all the finished lessons before yours (at least FP.txt to FPE.txt); reuse their words, point back to their notes, and match their voice, length and format exactly.\n\nCreate only work/ru/it/foundation/FA.txt to FB.txt, one lesson per file, each starting with the lines course: ru, stage: foundation, bases: it and a blank line. Every Russian word of two or more syllables carries its stress mark (U+0301 after the stressed vowel; ё always written). Cyrillic only in Russian lines; Italian lines all Italian, with Russian words quoted in «» in notes, sounds, culture and asides; no English. Never write pron.it lines by hand: the figure tool adds them.\n\nStrict limits: never touch src/, content/, work/tools/, the brief, the plan, earlier lessons or any other file. Never run git or cargo. Never open any PDF or reference course book. The only commands you may run besides reading files and grep are the ones listed in work/ru/it/writer.md under \"Commands you may run\".\n\nWork strictly in order, one lesson at a time: write it, run python3 -I work/tools/figure_ru.py work/ru/it/foundation/NNN.txt --write, then target/release/marea --check work/ru/it/foundation/NNN.txt, and fix everything they report; go through the brief's review checklist for each lesson. At the end report briefly as writer.md says.",
+   "figure": "python3 -I work/tools/figure_ru.py FILES --write",
+   "review": "You review week WEEK (lessons A–B, files work/ru/it/foundation/FA.txt to FB.txt) of the Russian Foundation course for Italian speakers in the repository REPO, where a Haiku writer has just written these NEW lessons from the plan work/ru/it/foundation.md (the blocks of lessons A–B). The brief is work/ru/it/writer.md. Follow work/ru/it/REVIEW.md exactly; in it, <first>–<last> is A–B and <week> is WEEK. These are new files: there is no earlier version to compare with in git, so read each file whole.",
+   "fix": "In the repository REPO, the automatic gate failed for lessons A–B (new files work/ru/it/foundation/FA.txt to FB.txt) of the Russian Foundation course for Italian speakers (brief work/ru/it/writer.md, plan work/ru/it/foundation.md, rules in work/ru/it/REVIEW.md). Fix exactly what it reports, editing only those files. A missing file means the lesson was not written: write it from its plan block, following the brief. If it reports another language in Italian lines: rewrite English (or French, Spanish) words in Italian, and put every Russian word, ending or letter of Italian free text inside «» (revision tables excepted); Italian translation lines (it:) have no Cyrillic at all. Then run python3 -I work/tools/figure_ru.py FILE --write and target/release/marea --check FILE on each file until it prints only \"ok, 1 lessons\". No git commands, no cargo. The gate said:\nWHY"
+  }
+ }
+}

@@ -240,6 +240,8 @@ Italian→Spanish complete (Foundation, Perfectionnement, Mastery + books). Then
    like the other books). Pipeline: Opus setup A (stress convention in the app, content/ru/pronunciation.md for Italian readers,
    work/tools/figure_ru.py, content/ru files, BUILTIN), Opus setup B (work/ru/it/ plan, briefs, models 001–002, runner config
    work/tools/addbase/ru-it.json; run.py's leak check now follows the config's "base"), then the weekly runner (Haiku writer, Sonnet review).
+   Setup B done 2026-12-17 (not committed): see work/ru/it/PLAN.md (plan, brief, REVIEW.md, models 001–002,
+   ru-it.json; run.py's leak check now also reads the free-text sections; first_seen.py ignores stress marks). Next: Foundation week 1.
 5. **Later (user, 2026-12-05): Arabic and Russian** as new target languages; not scheduled. Typing is ready
    (src/keyboard.rs, v1.16.4: letter row, phonetic Latin keys for ru/ar, native layouts passed through).
    v1.16.5: on-screen keyboard, the system's layout asked (Windows, macOS, Linux desktops), Arabic display

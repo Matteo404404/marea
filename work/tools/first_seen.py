@@ -26,8 +26,9 @@ def main():
     d = Path(sys.argv[1])
     files = sorted(d.glob("[0-9][0-9][0-9].txt"))
     for pat in sys.argv[2:]:
-        rx = re.compile(pat, re.I)
-        hit = next(((f.stem, l) for f in files for l in dialogue_lines(f.read_text()) if rx.search(l)), None)
+        # Russian stress marks (U+0301) are ignored on both sides: "знаю" finds "зна́ю"
+        rx = re.compile(pat.replace("\u0301", ""), re.I)
+        hit = next(((f.stem, l) for f in files for l in dialogue_lines(f.read_text()) if rx.search(l.replace("\u0301", ""))), None)
         print(f"{pat}: " + (f"{int(hit[0])}  {hit[1][:90]}" if hit else "none"))
 
 
