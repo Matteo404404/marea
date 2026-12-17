@@ -1,0 +1,87 @@
+course: ru
+stage: foundation
+bases: it
+
+== 45 A2
+numeral: Со́рок пя́тый уро́к
+numeral.pron.it: *so*rak *pia*tyi u*rok*
+title: Мне кто́-нибудь звони́л?
+title.it: Mi ha chiamato qualcuno?
+
+voices: m f m f m f m f m f m f m f m f m
+dialogue:
+- Мне кто́-нибудь звони́л сего́дня?
+  it: Mi ha chiamato qualcuno oggi?
+  pron.it: … zva*nil* …
+- Кто́-то звони́л, часа́ два наза́д, пока́ ты спал.
+  it: Qualcuno ha chiamato, circa due ore fa, mentre dormivi.
+  pron.it: … spal
+- Кто?
+  it: Chi?
+- Не зна́ю. Он не сказа́л, как его́ зову́т.
+  it: Non lo so. Non ha detto come si chiama.
+- Он что́-нибудь переда́л, и́ли нет?
+  it: Ha lasciato qualcosa, o no?
+  pron.it: … piri*dal* …
+- Сказа́л, что позвони́т ещё раз, ве́чером и́ли за́втра.
+  it: Ha detto che richiama ancora, stasera o domani.
+  pron.it: … pazva*nit* …
+- А что́-нибудь ещё?
+  it: E nient'altro?
+- Да: что ты до́лжен ему́ ты́сячу рубле́й.
+  it: Sì: che gli devi mille rubli.
+  pron.it: … *ty*ssiciu …
+- Э́то же не так мно́го, пра́вда? Ну, почти́ ничего́, я ду́маю.
+  it: Non è mica tanto, no? Be', quasi niente, credo.
+- Для него́ мно́го, па́па. Он уже́ второ́й день звони́т!
+  it: Per lui è tanto, papà. Chiama già da due giorni!
+  pron.it: … zva*nit*
+- Ну и что же мне тепе́рь де́лать?
+  it: E allora che cosa devo fare, adesso?
+- Ну, позвони́ ему́ сам, пря́мо сейча́с.
+  it: Be', chiamalo tu, subito.
+  pron.it: … pazva*ni* …
+- Нет, я не хочу́ звони́ть.
+  it: No, non ho voglia di chiamarlo.
+  pron.it: … zva*nit'*
+- Тогда́ он сам прие́дет к нам домо́й, и бу́дет ещё ху́же!
+  it: Allora verrà lui stesso a casa nostra, e sarà ancora peggio!
+  pron.it: … knam … *χu*že
+- Хорошо́, а е́сли он позвони́т ещё раз, пока́ я до́ма?
+  it: Va bene, ma se richiama ancora mentre sono in casa?
+- Ну и что мне ему́ сказа́ть?
+  it: E che cosa gli dico io?
+- Скажи́ ему́, что меня́ нет до́ма!
+  it: Digli che non sono in casa!
+
+notes.it:
+1. «Мне кто́-нибудь звони́л?»: qualcuno ha chiamato per me? «Кто́-нибудь» vuol dire "qualcuno, chiunque", e in una domanda o in una richiesta si usa il «-нибудь». «Звони́л» è al maschile perché «кто́-нибудь» è maschile singolare: il passato concorda con il genere, come nella lezione 12. «Мне» è "a me" (lezione 2).
+2. «Кто́-то звони́л»: «-то» vuol dire "qualcuno, ma non so chi", come in «Кто́-то же его́ съел!» (lezione 41). Quindi «кто́-то» si dice quando sai che c'è stata una persona, ma non chi sia.
+3. «Он что́-нибудь переда́л?»: «переда́ть» vuol dire "passare un messaggio", qui "far sapere qualcosa". «Что́-нибудь» in una domanda è "qualcosa", e lo stesso «-нибудь» vale per «А что́-нибудь ещё?».
+4. «Позвони́т ещё раз»: «позвони́т» è il futuro perfettivo di «позвони́ть», come «пода́рим» (lezione 26). «Ещё раз» è "ancora una volta", come nella lezione 3.
+5. «Ты́сячу рубле́й»: «ты́сячу» è l'accusativo di «ты́сяча», e il nome dopo va al genitivo plurale: «рубле́й» è la stessa forma di «две́сти рубле́й» (lezione 1); la regola la spiegheremo più avanti. «До́лжен» è un aggettivo corto maschile, come «свобо́ден» (lezione 16): qui "devi" nel senso di "hai un debito con". «Ему́» è "a lui" (lezione 25).
+6. «Скажи́ ему́, что меня́ нет до́ма»: «скажи́» è l'imperativo di «сказа́ть» (lezione 25). «Нет» con il genitivo dice l'assenza, come «Нет молока́» (lezione 23): «меня́ нет до́ма» è "non ci sono in casa". «Е́сли» è il "se" della condizione (lezione 37).
+
+ex1:
+- Кто́-то звони́л мне вчера́.
+  it: Qualcuno mi ha chiamato ieri.
+- Ты что́-нибудь ви́дел?
+  it: Hai visto qualcosa?
+- Ты до́лжен мне ты́сячу рубле́й?
+  it: Mi devi mille rubli?
+- Меня́ нет до́ма.
+  it: Non sono in casa.
+- Он позвони́т ещё раз.
+  it: Richiamerà ancora una volta.
+
+ex2:
+- Мне [кто́-нибудь] звони́л?
+  it: Mi ha chiamato qualcuno?
+- [Кто́-то] звони́л, часа́ два наза́д.
+  it: Qualcuno ha chiamato, circa due ore fa.
+- Он [что́-нибудь] переда́л?
+  it: Ha lasciato qualcosa?
+- Ты [до́лжен] ему́ ты́сячу рубле́й.
+  it: Gli devi mille rubli.
+- Скажи́ ему́, что меня́ [нет] до́ма!
+  it: Digli che non sono in casa!

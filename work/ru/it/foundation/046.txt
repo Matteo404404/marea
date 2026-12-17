@@ -1,0 +1,85 @@
+course: ru
+stage: foundation
+bases: it
+
+== 46 A2
+numeral: Со́рок шесто́й уро́к
+numeral.pron.it: *so*rak šy*stoi* u*rok*
+title: Говоря́т...
+title.it: Si dice...
+
+voices: f m f m f m f m f m f m f m f m
+dialogue:
+- Говоря́т, у нас бу́дет но́вый дире́ктор.
+  it: Dicono che avremo un nuovo direttore.
+  pron.it: gava*riat* …
+- Кто говори́т? Я ничего́ не зна́ю.
+  it: Chi lo dice? Io non so niente.
+  pron.it: … gava*rit* …
+- Все говоря́т, и я то́же.
+  it: Lo dicono tutti, anch'io.
+- И како́й он вообще́?
+  it: E com'è, in generale?
+- Говоря́т, о́чень стро́гий. Он не лю́бит, когда́ опа́здывают и́ли ме́дленно рабо́тают.
+  it: Dicono che è molto severo. Non ama quando si arriva in ritardo o si lavora lentamente.
+  pron.it: … *stro*ghii … ni*liu*bit … a*pa*zdyvaiut … ra*bo*taiut
+- Да? А он молодо́й и́ли нет?
+  it: Davvero? E lui è giovane o no?
+  pron.it: … mala*doi* …
+- Говоря́т, ещё совсе́м молодо́й. Но никто́ его́ ещё не ви́дел.
+  it: Dicono che è ancora molto giovane. Ma nessuno l'ha ancora visto.
+- Как же тогда́ все зна́ют? Наве́рное, вы то́же зна́ете?
+  it: E allora come fanno tutti a saperlo? Forse lei lo sa già?
+  pron.it: … *zna*iut …
+- Не зна́ю. Мне так сказа́ла И́ра, а она́ всё зна́ет.
+  it: Non so. Me l'ha detto Ira, e lei sa tutto.
+  pron.it: … ska*za*la *i*ra …
+- Интере́сно. И что ещё говоря́т?
+  it: Interessante. E cos'altro dicono?
+- Говоря́т, что он ка́ждое у́тро в во́семь уже́ на рабо́те.
+  it: Dicono che ogni mattina alle otto è già al lavoro.
+- Хм. Ну а ещё?
+  it: Hm. E poi?
+  pron.it: χm …
+- А ещё говоря́т, что он о́чень лю́бит ко́фе.
+  it: E dicono anche che ama moltissimo il caffè.
+- Ого́! Ко́фе — э́то о́чень, о́чень хорошо́!
+  it: Accidenti! Il caffè è davvero una bella cosa!
+- А вы то́же за ко́фе, как все?
+  it: E lei va a prendere il caffè, come tutti?
+- Да. Я как раз иду́ за ко́фе. Я ваш но́вый дире́ктор.
+  it: Sì. Sto andando proprio a prendere il caffè. Sono il suo nuovo direttore.
+
+notes.it:
+1. «Говоря́т, у нас бу́дет но́вый дире́ктор»: "dicono che avremo un nuovo direttore". Il russo usa la terza persona plurale senza soggetto per dire "si dice", "dicono": in italiano facciamo lo stesso. «У нас бу́дет» vuol dire "avremo", come «бу́ду» nella lezione 17.
+2. «Все говоря́т»: "lo dicono tutti". «Все» è "tutti" e vuole il verbo al plurale. «Я то́же» è "anch'io" (lezione 2).
+3. «Говоря́т, о́чень стро́гий»: «стро́гий» vuol dire "severo, esigente", non "strano": "strano" è «стра́нный». «Он не лю́бит, когда́ опа́здывают»: «когда́» introduce una frase, "quando", e prima c'è la virgola; «опа́здывают» è "arrivano in ritardo", con il soggetto implicito "loro" (lezione 40 per «опа́здываю»).
+4. «Никто́ его́ ещё не ви́дел»: «никто́» è "nessuno", e il «не» resta davanti al verbo, come in «Никто́. Все ра́но ушли́ домо́й» della lezione 41 e «ничего́ не» della lezione 11. «Его́» qui è "lo", come in «Кто́-то же его́ съел!» (lezione 41).
+5. «Мне так сказа́ла И́ра»: "me l'ha detto Ira". «Мне» è "a me" (lezione 2), «сказа́ла» è il passato femminile di «сказа́ть» (lezione 12 per il passato).
+6. «Он ка́ждое у́тро в во́семь уже́ на рабо́те»: in russo non serve il verbo «быть» al presente: «он на рабо́те», "è al lavoro". «В во́семь» è "alle otto" (lezione 32).
+7. «А ещё говоря́т, что он о́чень лю́бит ко́фе»: «что» introduce la frase dopo «говоря́т», con la virgola davanti, come «потому́ что» (lezione 6). «Лю́бит» è "ama", come «лю́бишь» (lezione 39), e «ко́фе» è una delle poche parole che non cambia mai forma.
+8. «Я как раз иду́ за ко́фе. Я ваш но́вый дире́ктор»: «как раз» vuol dire "proprio". «Иду́ за ко́фе» è "vado a prendere il caffè": «за» in questo senso vuole lo strumentale, ma «ко́фе» non cambia, quindi la forma non si vede: lo riprenderemo più avanti. «Ваш» è il possessivo di «вы», come «ваш ко́фе» (lezione 1).
+
+ex1:
+- Говоря́т, он молодо́й.
+  it: Dicono che è giovane.
+- Никто́ не говори́т по-ру́сски.
+  it: Nessuno parla russo.
+- Я опа́здываю ка́ждое у́тро.
+  it: Arrivo in ritardo ogni mattina.
+- Все говоря́т, что он стро́гий.
+  it: Tutti dicono che è severo.
+- Я ничего́ не зна́ю.
+  it: Non so niente.
+
+ex2:
+- [Говоря́т], у нас бу́дет но́вый дире́ктор.
+  it: Dicono che avremo un nuovo direttore.
+- [Все] говоря́т, и я то́же.
+  it: Lo dicono tutti, anch'io.
+- Он не [лю́бит], когда́ опа́здывают.
+  it: Non ama quando si arriva in ritardo.
+- Я как [раз] иду́ за ко́фе.
+  it: Sto andando proprio a prendere il caffè.
+- Никто́ его́ не [ви́дел].
+  it: Nessuno l'ha visto.
