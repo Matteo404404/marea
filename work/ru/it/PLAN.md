@@ -94,9 +94,70 @@ Steps:
 
 ## Mastery (to v1.20.0)
 
-Planned only after Perfectionnement is merged: work/ru/it/mastery.md and
-mastery-writer.md (100 lessons, C1→C2), a model and a stage in
-ru-it.json; the same weekly loop, merge, book
-(content/ru/appendix-mastery.it.txt), release. After Mastery, a Sonnet
-cohesion audit of the three courses (cross-course references, one term per
-grammar point, pointers back to Foundation), then v1.20.0.
+Setup D (Opus, 2026-12-18), planned from the Foundation and the
+Perfectionnement plan while its last weeks were still being written:
+- work/ru/it/mastery.md: the plan of the 100 lessons (C1 1–25, C2 26–100):
+  how the course works, what the learner already has (Foundation's scenes,
+  Perfectionnement's word lessons, portraits and figures: never retold), the
+  thread table of the language path (register and the functional styles,
+  spoken Russian, aspect nuances, participial syntax, word order and
+  emphasis, word formation, the precise word, punctuation, rhetoric,
+  idioms and catchphrases, varieties, humour, verse, Italian and Russian,
+  the culture of conversation, pastiche), 14 weeks with a focus each, one
+  block per lesson (kind, items, words, text and last line, Language step
+  with its Foundation and Perfectionnement lessons, notes, tasks with their
+  rubric idea), revision lessons every 7th, asides in 25 and 49.
+- work/ru/it/mastery-writer.md: the writer's brief. It makes the writer read
+  writer.md and perf-writer.md (their stress, script and shared rules and
+  every weekly rule apply) and says what Mastery adds: length by the new
+  curve, notes 12–16, ex1 and ex2 at C2, the open tasks (a stressed Russian
+  model, task.it, a 4–5 point rubric.it), the revision text as a new scene
+  with refs, and "For the reviewer" (REVIEW.md with the Mastery points;
+  weekly rules are appended to mastery-writer.md).
+- The models work/ru/it/mastery/001.txt (essay «Здра́сьте», 378 words) and
+  002.txt (chat and letter «Што́ры», 337 words): `marea --check` ok, 1
+  lessons; lengthen_check ok; stress check and leak regex clean.
+- work/tools/lengthen_check.py: a "mastery" curve (340 words in lesson 1,
+  400 by 14, 450 from 26; at most 40 items), chosen from the end of
+  Perfectionnement (320) and the Dutch and Portuguese Mastery for Italians
+  (430–550 Dutch and Portuguese words); `lengthen_check.py
+  work/ru/it/mastery work/ru/it/mastery A B` picks it from the path.
+- work/tools/addbase/ru-it.json, stage "mastery": weeks 3–7, 8–14 ...
+  92–98, 99–100, figure "", writer / review / fix prompts with the same
+  fill() placeholders as the perfectionnement stage.
+
+Steps:
+1. Commit setup D (work/ru/it/mastery.md, mastery-writer.md, mastery/001.txt
+   and 002.txt, PLAN.md, ru-it.json, work/tools/lengthen_check.py).
+2. After Perfectionnement week 10 is done (the plan and the brief point to
+   its lessons 64–70), the weeks:
+   `python3 -I work/tools/addbase/run.py . work/tools/addbase/ru-it.json mastery`
+   (15 weeks). Per week: Haiku writes, Sonnet reviews by REVIEW.md with the
+   Mastery points of mastery-writer.md and appends "Rules added after week
+   N" to mastery-writer.md, the gate (no removed tracked lines, `marea
+   --check` "ok, 1 lessons", the Italian leak regex, which also reads
+   task.it and rubric.it), one Sonnet fix, commit and push. State in
+   work/tools/addbase/state-ru-it-mastery.json.
+3. The coordinator checks every week: stress spot checks and the stress
+   one-liner of perf-writer.md on the week's files, voices against the past
+   tenses, `lengthen_check.py work/ru/it/mastery work/ru/it/mastery A B`,
+   `extra_checks.py` on all the files, the facts of the plan's real people
+   and places, idioms and catchphrases real and exact, each task's model
+   meeting its rubric, the revision text a new scene.
+4. Merge: `python3 -I work/tools/merge_stage.py . ru mastery --from work/ru/it/mastery --write`
+   (C1 1–25 into content/ru/mastery-c1.txt, C2 26–100 into mastery-c2.txt),
+   then `cargo test --release --locked`.
+5. Book: content/ru/appendix-mastery.it.txt (intro with the sentence on
+   Perfectionnement's wave, the style and grammar appendix from the revision
+   sections, the index topic → lessons, the expressions; model
+   content/nl/appendix-mastery.it.txt), registered in BUILTIN in
+   src/appendix.rs.
+6. Cohesion audit of the three courses (Sonnet): cross-course references
+   point to the right lesson ("Fondamenti", "Perfezionamento", "lezione N"),
+   one Italian term per grammar point across the three courses and their
+   books, pointers back instead of re-explanations, no character, line or
+   punchline reused, the length curves joined (Foundation 155 → Perf 200 →
+   320 → Mastery 340 → 450). Fixes in place, then `cargo test --release
+   --locked`.
+7. Release v1.20.0 (work/HANDOFF.md, "Release steps"): Russian for Italians
+   complete, all three courses.

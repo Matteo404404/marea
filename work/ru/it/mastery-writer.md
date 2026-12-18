@@ -1,0 +1,293 @@
+# Russian for Italian speakers, Mastery: what every week must follow
+
+Read first, in this order:
+1. work/ru/it/writer.md, the Foundation brief, whole: its sections "Stress
+   and script" and "Rules" and every "Rules added after week N" apply here
+   too (stress marks on every Russian word of two or more syllables, ё
+   always written and never marked, Cyrillic only in Russian lines, every
+   Russian word of Italian free text inside «», no «» in `it:` lines, no
+   English, ты / вы matched by tu / lei, the voices letters, facts checked,
+   one speaker per line, the twist kept for the last line).
+2. work/ru/it/perf-writer.md, the Perfezionamento brief, whole: its
+   sections "The lesson" and "Rules" and every "Rules added after week N"
+   apply here too (the note format «...» (frase N):, Moscow Russian and its
+   punctuation, years in words, back references checked with first_seen.py,
+   one answer per blank, scenes that add up, idioms in their real shape and
+   sense, the stress slips its weeks list). Where this brief says otherwise,
+   this brief wins.
+3. work/BRIEF.md: the sections "The learner", "Mastery" and "Checks" (read
+   Russian where it says English, mastery where it says foundation).
+4. METHOD.md section 3; content/FORMAT.md (`tasks:`, `task.it:`,
+   `rubric.it:`, `refs:`, `kind: revision`, and the section "Russian").
+5. The plan: work/ru/it/mastery.md (its opening sections and thread table,
+   then your lessons' blocks).
+6. The models: work/ru/it/mastery/001.txt (an essay) and 002.txt (two texts,
+   a chat and a letter): their layout, note style, exercises, tasks and
+   rubrics. For a Mastery revision lesson's layout (revision text with
+   `refs:`, sections with tables, one task, no exercises) look at
+   work/nl/it/mastery/007.txt; copy its layout only, never its content.
+7. The approved lessons of this course: work/ru/it/mastery/ from 001.txt
+   to the last one written; read all lessons of the previous week.
+8. Foundation and Perfezionamento are known to the learner:
+   work/ru/it/foundation/*.txt and work/ru/it/perfectionnement/*.txt (merged
+   later in content/ru/), with their plans work/ru/it/foundation.md (the
+   grammar path table) and work/ru/it/perfectionnement.md (the thread
+   table), which name the lesson that explains each point. Never teach again
+   what they taught: point back to it and go further.
+
+What does not apply in this course: pron.it lines, figure_ru.py --write,
+sounds, culture sections, progression.py, Foundation's line counts,
+Perfezionamento's word-lesson expression list and its length curve.
+
+Files: work/ru/it/mastery/NNN.txt, one lesson each, a new file you create,
+starting:
+
+    course: ru
+    stage: mastery
+    bases: it
+
+    == N C1      (C2 from lesson 26)
+    kind: revision    (only on revision lessons)
+    numeral: ...
+    title: ...
+    title.it: ...
+
+## What Mastery adds
+
+- `numeral:` the Russian ordinal + уро́к, stressed, exactly as Foundation's
+  lesson of the same number writes it (Пе́рвый уро́к ... Со́тый уро́к): copy
+  it from work/ru/it/foundation/NNN.txt. No `numeral.pron.it:`.
+- `title:` the plan's Russian title (or better), stressed; `title.it:` its
+  Italian. Revision lessons: «Повторе́ние», "Ripasso".
+- `voices:` on the line just before `dialogue:`, one letter per item,
+  matching the speaker's gender in every past, short adjective and noun for
+  people (writer.md). An essay, letter or column takes the author's letter
+  throughout (her own pasts decide it); a chat or a dialogue changes letter
+  with the speaker.
+- `dialogue:` the text, one item per numbered sentence, of the kind, size
+  and ending the plan's block gives, within the Mastery curve: `python3 -I
+  work/tools/lengthen_check.py work/ru/it/mastery work/ru/it/mastery N N`
+  prints ok (it counts the Russian words: about 340 in lesson 1, 400 by 14,
+  450 from 26; at most 40 items). Reach it with real content (an argument,
+  a scene, a detail), never with padding. Each item has `it:`, a free,
+  natural Italian translation that renders tone and register, not only
+  sense; for an idiom, the Italian meaning first, then the literal sense in
+  brackets only where it teaches something.
+- `notes.it:` 12–16 notes (the block gives the number), in the order of the
+  text, in the format of perf-writer.md: «words of the text» (frase N): ...
+  They cover the block's Language step in depth and what Mastery is about:
+  register and its shifts, what is meant but not said, irony, cultural and
+  historical references, idioms and collocations, the precise word against
+  its near-synonyms (with examples), rhetoric, word order and emphasis;
+  contrasts with Italian. A note is at most about 120 words; a note that
+  needs more is two notes. The last note says what the ending does, briefly,
+  and never retells the text.
+- `ex1:` five NEW demanding sentences or short passages (8–35 words) to
+  translate, where the nuance matters (register, aspect, a particle, an
+  idiom, word order), each with `it:`. From lesson 50 the learner rebuilds
+  them from the Italian, so the Italian must point to one natural Russian
+  text.
+- `ex2:` five NEW sentences, each with one or two [blanks] of one or two
+  words, stressed inside the brackets too: collocations, idioms, connectors,
+  particles, prefixes, the lesson's forms. `it:` the plain Italian sentence,
+  never a hint or a riddle. Each blank has one right answer given the
+  Italian (perf-writer.md's list of near-synonyms never blanked applies;
+  add: одна́ко / тем не ме́нее, сле́довательно / зна́чит, по-ви́димому /
+  ка́жется, заяви́ть / сообщи́ть unless the Italian settles it).
+- Exercise words: those of the lesson's text and notes and those met in
+  Foundation, Perfezionamento and this course so far (first_seen.py on the
+  three folders). A word met nowhere is replaced.
+- `tasks:` the block's one or two tasks. Each item:
+  - the item's text: the model answer in Russian, stressed like every other
+    Russian line, of the length and register the task asks, good natural
+    Russian that does what the task says and meets its own rubric (if the
+    rubric asks for вы, the model has вы); never a copy of the text;
+  - `task.it:` the instruction in Italian (tu to the learner), with the
+    length ("in circa 80 parole") and what to include; Russian words in «»;
+  - `rubric.it:` four or five self-check points separated by `;` (meaning;
+    register; structure; idiom; effect, adapted to the task, from the
+    block's rubric idea), each a short Italian sentence with no `;` inside.
+  The model needs no `it:`.
+- Revision lessons (7, 14 ... 98): `kind: revision`; a `voices:` line;
+  `dialogue:` the revision text, 20–30 items, a NEW scene with new people
+  that happens in time and uses the week's devices and words (never a
+  string of the week's lines handed to new speakers), each item with
+  `refs:` to the week's lessons it draws on; `notes.it:` a few lines of
+  encouragement, then the block's four to six numbered sections, each with
+  a table (`| ... |` rows) and examples quoted exactly from the week's texts
+  with their lesson; forms no text holds go in a "Completamento" line; no
+  ex1, no ex2; one task.
+- `aside.it:` only where the plan says (lessons 25 and 49), one line.
+- Every note starts on its own line ("1. ..."). Free text is never
+  hard-wrapped: each note, each line of a revision introduction, each task
+  and rubric line and the aside are one line each; only table rows take one
+  line per row.
+
+## Rules
+
+- Everything original. Never open the reference course books (kept outside
+  the repository) or any PDF. Literary pieces are "in the manner of" an era
+  or genre, never imitating a living author's text and never retelling the
+  premise or structure of a famous story, sketch, song or poem. Quote only
+  titles or a few words of public-domain works (the plan names them); later
+  authors appear by name and title only. Invented books, studies, papers,
+  companies, towns and clubs have invented names, never a real publisher,
+  paper, bank or institution.
+- Real people, places and history: only the facts the plan gives (they were
+  checked: keep them) and other well-established ones; when unsure, leave it
+  out. Never invent a quotation, opinion, anecdote or saying of a real
+  person, and never tell a legend as fact. "(note to the writer: ...)" in a
+  block means: keep that fact as general as the note says. If you change or
+  drop a fact, say so in the report with the reason; never add a date,
+  number or name you are not sure of. Things that may change (a law, a
+  price, an institution's name) are written so they stay true, or left out.
+  Legal and official texts follow Russian practice in general terms; when
+  unsure of a rule, keep the document generic and lawful (an association's
+  own rules, not a law).
+- Standard Moscow Russian as people say and write it today, in the register
+  the block asks for, nothing a Russian speaker would find odd. Spoken
+  reductions (щас, чё, ты́ща, ваще́), slang, dialect, old forms and wrong
+  forms quoted as wrong (зво́нит, сде́лать душ) appear only where the block
+  names them, and each is named in a note as what it is (разгово́рное,
+  просторе́чное, сленг, диале́ктное, устаре́вшее, оши́бка). A dialect speaker's
+  lines keep standard spelling; the narrator and the notes say how she
+  speaks. A wrong stress quoted as wrong keeps its mark on the wrong vowel
+  and the note says so.
+- Address: вы and ты as writer.md says; the switch, where the block makes it
+  the point, is visible and the Italian follows it (lei / tu; voi for вы to
+  several people). Вы and Ваш take a capital only in a letter to one person.
+  The author speaks to the learner with ты and the Italian with tu.
+- Italian: natural, tu to the learner, never lei or voi to the learner. No
+  English words in Italian text (write attenuazione, tempi comici, battuta
+  finale, gergo aziendale, not "hedging", "timing", "punchline", "jargon";
+  the automatic gate rejects common English words in Italian lines).
+  Italian prose stays Italian: quote a Russian word as an example, never use
+  it as an Italian word; no transliteration in Italian text and `it:` lines
+  (a name has its usual Italian spelling, one spelling per name). Italian
+  grammar: the congiuntivo where Italian wants it; se + congiuntivo
+  imperfetto + condizionale; gender follows the Italian word.
+- In Italian text the earlier courses are "Fondamenti" and
+  "Perfezionamento", never "Foundation" or "Perfectionnement"; this course
+  is "questo corso" (or "Padronanza").
+- References, in brackets only and one course per bracket: "(lezione N)" is
+  this course; "(Perfezionamento, lezione N)" and "(Fondamenti, lezione
+  N)" the earlier ones. N is the lesson whose DIALOGUE first has that very
+  form, found with `python3 -I work/tools/first_seen.py
+  work/ru/it/foundation 'regex'` (or .../perfectionnement, .../mastery); for
+  a grammar point, the lesson whose note explains it (the plans name it):
+  open the lesson and check the note says it. Every "frase N", "nota N" and
+  "lezione N, nota M" opened and counted. If no earlier lesson says it, give
+  no reference.
+- No recurring characters: a name used in an earlier lesson of any of the
+  three courses is another person; never "lo conosci già". One name, one
+  person, and a surname belongs to one family, within a week. Never reuse a
+  line or a punchline of an earlier lesson.
+- Dialogues and stories hold together line by line: each line answers the
+  one before it, nobody asks what they have just been told, a speaker knows
+  only what their role knows; facts, places, times, clocks, amounts and
+  counts stay put and add up; tenses consistent (a story in the past stays
+  in the past; a story in the present, lesson 22, stays in the present;
+  people of another century stay in it, with nothing anachronistic). The
+  twist follows from the whole text and is kept for the last line or two;
+  the note explains the joke the text really tells. Write the facts and the
+  clock first, then the lines.
+- Idioms, proverbs, catchphrases and fixed formulas: only ones you are sure
+  exist, in their real shape and sense, said in the setting where Russians
+  say them; quote a catchphrase exactly with its source (the plan gives it);
+  if you are not sure, write a plainer sentence. An Italian counterpart only
+  when it really exists and means the same.
+- Grammar and usage claims exact and true in general: no "sempre", "mai"
+  where usage varies; say what is usual and what is also heard; name the
+  true class and case of every form a note quotes. Keep the truths writer.md
+  lists.
+- Verse (lessons 59, 64–70 and any poem in a task): every line a full
+  Russian sentence or a clean fragment; the stress marks make the metre:
+  count the syllables and the beats of every line before you claim a metre;
+  rhymes really rhyme (a near rhyme is named as such); counts of stanzas,
+  lines and feet match the text; facts about real poems exact.
+- Sounds: a note discusses a sound only where it is the point (lessons 51,
+  52, 54). Never figure a sound by hand: copy the figure from a Foundation
+  pron line or run `python3 -I work/tools/figure_ru.py --say "фра́за"` and
+  copy its output.
+- A note explains only what is in its own sentence and never claims
+  something about another text without rereading it. A table's columns hold
+  what their headers say. Notes never mention the plan, the brief, the
+  writer or originality, and make no remarks about writing the lesson: the
+  learner never sees the plan.
+- Never put an Italian word in a Russian line, not even in quotes or in
+  Cyrillic letters: describe it in Russian, and put the Italian in `it:`
+  lines and notes (lessons 33, 55, 94–96 too). Loanwords that are Russian
+  words (капучи́но, либре́тто, па́ста) are Russian. Never leave a note to
+  yourself in a lesson file.
+
+## Commands you may run
+
+Besides reading files and grep, only these:
+
+- `target/release/marea --check work/ru/it/mastery/NNN.txt`
+- `python3 -I work/tools/lengthen_check.py work/ru/it/mastery work/ru/it/mastery N N`
+- `python3 -I work/tools/extra_checks.py work/ru/it/mastery/*.txt`
+- `python3 -I work/tools/first_seen.py work/ru/it/foundation 'word'` (and
+  the same on work/ru/it/perfectionnement and work/ru/it/mastery)
+- `python3 -I work/tools/figure_ru.py --say "фра́за"` (lessons 51, 52, 54
+  only)
+- the Latin-letter grep and the stress check of perf-writer.md, "Commands
+  you may run", with the same allowed hits.
+
+No git, no cargo, nothing outside your own lesson files.
+
+## Checks before you finish
+
+- `marea --check` prints "ok, 1 lessons" for each file (no `gap:`: every
+  lesson has its tasks); lengthen_check prints ok for each ordinary lesson.
+- `extra_checks.py` on all the course's files reports no repeated title
+  (the revision lessons' «Повторе́ние» excepted) and no dialogue line
+  repeated in another lesson.
+- The stress check and the Latin-letter grep: nothing but the allowed hits,
+  in the text, exercises, task models and Russian quoted in notes and
+  tables.
+- Every reference verified with first_seen.py or by opening the note;
+  every "frase N" and "nota N" counted.
+- Reread every lesson once against this brief and the block: the facts,
+  forms and ending of the block kept; the text coherent line by line and
+  the voices right; the joke works and the notes explain it; natural Russian
+  in the asked register with the right stress; natural Italian; one answer
+  per blank; each task's model does what its instruction asks and meets its
+  rubric; no doubtful fact; every count true; no English and no Cyrillic
+  outside «» in Italian text (revision tables excepted); no «» inside «»
+  in Italian text (the gate reads «по́лное «здра́вствуйте»» as Cyrillic
+  outside quotes: quote the words separately); nothing hard-wrapped.
+
+Report briefly: per lesson items, words, notes, tasks; checker output; facts
+and stresses you were unsure of and what you did with them; any choice the
+plan did not settle; anything in the plan you think is wrong (quote it, do
+not change it).
+
+## For the reviewer
+
+Follow work/ru/it/REVIEW.md, with these changes for this course:
+- The files are work/ru/it/mastery/NNN.txt; the plan is
+  work/ru/it/mastery.md; the standard is this brief with writer.md's and
+  perf-writer.md's shared rules and weekly rules, and the models 001.txt and
+  002.txt.
+- There are no pron.it lines and no sounds: skip REVIEW.md step 3 and the
+  sounds point; never run figure_ru.py --write. Skip progression.py:
+  instead check that exercise words are met in the lesson or in the three
+  courses (first_seen.py on the three folders).
+- Length: `python3 -I work/tools/lengthen_check.py work/ru/it/mastery
+  work/ru/it/mastery <first> <last>`.
+- Check also: the block's facts, forms and ending are in text lines; every
+  idiom, proverb and catchphrase is real, exact and used in its sense; the
+  register is the one the block asks for, and every spoken, slang, dialect,
+  old or wrong form is named in a note; notes 12–16, each at most about 120
+  words; ex1 and ex2 new sentences with one answer per blank; each task has
+  a stressed Russian model that does what the instruction says and meets its
+  4–5 point rubric; the revision text is a new scene whose `refs:` point to
+  lessons that really hold its words or devices, and its tables quote lines
+  as they stand; verse counts and metres hold; no Italian word in a Russian
+  line; the stress check and the Latin-letter grep give only allowed hits.
+- Append your rules to this file (work/ru/it/mastery-writer.md), not to
+  writer.md or perf-writer.md, as a section "## Rules added after week
+  <week>" at its end.
+
+Rules added after a week go below this line.

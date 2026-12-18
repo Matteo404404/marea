@@ -1,7 +1,7 @@
 """Checks lengthened lessons against their originals.
 usage: python3 -I lengthen_check.py <dir> <orig dir> [from] [to]
 For each lesson: the dialogue's words against the books' curve (Perfectionnement
-when the path names it), every original dialogue line still inside one new line
+or Mastery when the path names it), every original dialogue line still inside one new line
 (word for word), the original last line still last, one voice per line, the
 line cap, notes in order.
 python3 -I lengthen_check.py --target <stage> <n> prints the target of lesson n."""
@@ -15,6 +15,8 @@ WORD = re.compile(r"(?:[^\W\d_]|\u0301)+(?:['’][^\W\d_]+)*", re.UNICODE)  # \u
 CURVE = {
     "foundation": [(1, 35), (7, 50), (14, 75), (20, 90), (30, 110), (40, 125), (50, 135), (60, 150), (70, 155), (100, 155)],
     "perfectionnement": [(1, 200), (10, 220), (20, 255), (30, 290), (40, 320), (70, 320)],
+    # Marea's own course: starts just above Perfectionnement's end, level from C2 (lesson 26)
+    "mastery": [(1, 340), (14, 400), (26, 450), (100, 450)],
 }
 
 
@@ -26,12 +28,13 @@ def target(stage, n):
         if a <= n <= b:
             t = x + (y - x) * (n - a) / (b - a)
             break
-    cap = 28 if stage == "perfectionnement" else 12 if n < 15 else 16 if n < 30 else 18
+    cap = 40 if stage == "mastery" else 28 if stage == "perfectionnement" else 12 if n < 15 else 16 if n < 30 else 18
     return round(t), round(0.9 * t), round(1.35 * t), cap
 
 
 assert target("foundation", 1)[:3] == (35, 32, 47) and target("foundation", 80)[0] == 155
 assert target("perfectionnement", 45)[0] == 320 and target("foundation", 10)[3] == 12
+assert target("mastery", 1)[:3] == (340, 306, 459) and target("mastery", 60)[0] == 450
 
 
 def parse(text):
@@ -57,7 +60,7 @@ def main():
     if sys.argv[1] == "--target":
         print(*target(sys.argv[2], int(sys.argv[3])))
         return
-    stage = "perfectionnement" if "perfectionnement" in sys.argv[1] else "foundation"
+    stage = next((s for s in ("perfectionnement", "mastery") if s in sys.argv[1]), "foundation")
     new, orig = Path(sys.argv[1]), Path(sys.argv[2])
     a, b = (int(sys.argv[3]), int(sys.argv[4])) if len(sys.argv) > 4 else (1, 999)
     for f in sorted(new.glob("*.txt")):
