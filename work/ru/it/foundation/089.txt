@@ -1,0 +1,82 @@
+course: ru
+stage: foundation
+bases: it
+
+== 89 B2
+numeral: Во́семьдесят девя́тый уро́к
+numeral.pron.it: *vo*ssim'dissit di*via*tyi u*rok*
+title: Из-за дождя́
+title.it: Per colpa della pioggia
+
+voices: m f m f m f m f m f m f m f m f
+dialogue:
+- Из-за дождя́ мы сего́дня не пое́хали на да́чу, как и в про́шлую суббо́ту.
+  it: A causa della pioggia oggi non siamo andati in dacia, come sabato scorso.
+  pron.it: izzadaž*dia* … nipa*ie*χali … *fpro*šluiu …
+- А благодаря́ дождю́ мы весь день смотре́ли фи́льмы и пи́ли чай.
+  it: E grazie alla pioggia abbiamo guardato film e bevuto il tè tutto il giorno.
+  pron.it: … blagada*ria* daž*diu* … sma*trie*li …
+- Хотя́ я о́чень хоте́л весь день рабо́тать в саду́.
+  it: Anche se io volevo tanto lavorare in giardino tutto il giorno.
+- Но в саду́ нельзя́ рабо́тать, потому́ что там дождь.
+  it: Ma in giardino non si può lavorare, perché lì piove.
+- Зна́ю. Поэ́тому я и смотрю́ с тобо́й фильм, а не рабо́таю.
+  it: Lo so. Per questo guardo un film con te, e non lavoro.
+- И как тебе́ э́тот фильм? Мне о́чень нра́вится.
+  it: E come ti sembra questo film? A me piace molto.
+- Мне то́же. Но уже́ по́здно, и я о́чень хочу́ есть.
+  it: Anche a me. Ma è già tardi e ho una gran fame.
+- Хле́ба почти́ нет, и молока́ то́же нет.
+  it: Il pane non c'è quasi più, e nemmeno il latte.
+- Тогда́ я пойду́ в магази́н за хле́бом и молоко́м.
+  it: Allora vado al negozio a prendere pane e latte.
+- Не выходи́, на у́лице дождь и о́чень холо́дно!
+  it: Non uscire, fuori piove e fa molto freddo!
+  pron.it: nivyχa*di* …
+- Ничего́, я бы́стро: пять мину́т.
+  it: Non importa, faccio presto: cinque minuti.
+- Несмотря́ на дождь, ты всё-таки идёшь?
+  it: Nonostante la pioggia, vai lo stesso?
+  pron.it: nisma*tria* …
+- Да. Без хле́ба нельзя́, а магази́н совсе́м ря́дом.
+  it: Sì. Senza pane non si può, e il negozio è proprio vicino.
+- Ла́дно, иди́. Но возьми́ зонт и наде́нь шарф.
+  it: Va bene, vai. Ma prendi l'ombrello e mettiti la sciarpa.
+- Не волну́йся: благодаря́ мне у тебя́ за́втра бу́дет хлеб.
+  it: Non preoccuparti: grazie a me domani avrai il pane.
+- А из-за тебя́ у нас бу́дет мо́крый пол.
+  it: E per colpa tua avremo il pavimento bagnato.
+  pron.it: … *mo*kryi pol
+
+notes.it:
+1. «Из-за дождя́»: «из-за» con il genitivo vuol dire "a causa di", e si usa per una causa che non piace: qui la pioggia ha impedito la gita. «дождя́» è il genitivo di «дождь». La parola «из-за» si scrive con il trattino e non ha accento.
+2. «благодаря́ дождю́»: «благодаря́» con il dativo vuol dire "grazie a", e si usa per una causa che fa piacere. Il dativo di «дождь» è «дождю́», con la desinenza «-ю».
+3. «Хотя́ я хоте́л»: «хотя́» vuol dire "anche se", "sebbene". Dopo «хотя́» il verbo è all'indicativo, mentre l'italiano con "sebbene" vuole il congiuntivo. Chi parla è un uomo, quindi «хоте́л», e non «хоте́ла».
+4. «потому́ что» e «поэ́тому»: «потому́ что» (lezione 6) introduce la causa: "perché, dato che". «Поэ́тому» (lezione 31) introduce la conseguenza: "per questo".
+5. «Несмотря́ на дождь»: «несмотря́ на» con l'accusativo vuol dire "nonostante". L'accusativo di «дождь» è uguale al nominativo, quindi la forma non cambia. «Всё-таки» vuol dire "lo stesso", "comunque", e si scrive con il trattino.
+6. «благодаря́ мне»: stessa costruzione della riga 2, ma con «мне», il dativo di «я»: chi parla rivendica il merito, con ironia.
+7. «из-за тебя́»: stessa costruzione della riga 1, con il genitivo «тебя́»; qui è una colpa. «Мо́крый» è "bagnato", «пол» è il pavimento: non confonderlo con «пол» che vuol dire anche "sesso".
+
+ex1:
+- Из-за дождя́ мы сего́дня не пое́хали на да́чу.
+  it: A causa della pioggia oggi non siamo andati in dacia.
+- А благодаря́ дождю́ мы весь день смотре́ли фи́льмы.
+  it: E grazie alla pioggia abbiamo guardato film tutto il giorno.
+- Хотя́ я о́чень хоте́л весь день рабо́тать в саду́.
+  it: Anche se volevo tanto lavorare in giardino tutto il giorno.
+- Несмотря́ на дождь, ты всё-таки идёшь?
+  it: Nonostante la pioggia, vai lo stesso?
+- А из-за тебя́ у нас бу́дет мо́крый пол.
+  it: E per colpa tua avremo il pavimento bagnato.
+
+ex2:
+- [Из-за] дождя́ мы сего́дня не пое́хали на да́чу.
+  it: A causa della pioggia oggi non siamo andati in dacia.
+- А [благодаря́] дождю́ мы весь день смотре́ли фи́льмы.
+  it: E grazie alla pioggia abbiamo guardato film tutto il giorno.
+- [Хотя́] я о́чень хоте́л весь день рабо́тать в саду́.
+  it: Anche se volevo tanto lavorare in giardino tutto il giorno.
+- Несмотря́ на дождь, ты [всё-таки] идёшь?
+  it: Nonostante la pioggia, vai lo stesso?
+- А из-за тебя́ у нас бу́дет [мо́крый] пол.
+  it: E per colpa tua avremo il pavimento bagnato.

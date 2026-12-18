@@ -1,0 +1,87 @@
+course: ru
+stage: foundation
+bases: it
+
+== 86 B2
+numeral: Во́семьдесят шесто́й уро́к
+numeral.pron.it: *vo*ssim'dissit šy*stoi* u*rok*
+title: Он сказа́л, что...
+title.it: Ha detto che...
+
+voices: m f m f m f m f m f m f m f m f
+dialogue:
+- Ну что, ма́ма звони́ла? Что она́ хоте́ла от нас?
+  it: Allora, ha chiamato la mamma? Cosa voleva da noi?
+  pron.it: … zva*ni*la …
+- Звони́ла час наза́д. Твоя́ ма́ма, то есть моя́ свекро́вь. Она́ сказа́ла, что прие́дет в суббо́ту.
+  it: Sì, un'ora fa. Tua madre, cioè mia suocera. Ha detto che sarebbe venuta sabato.
+  pron.it: … svi*krof'* …
+- Опя́ть в суббо́ту! А что ещё она́ сказа́ла?
+  it: Di nuovo sabato! E cos'altro ha detto?
+  pron.it: … patili*fo*nu
+- Она́ спроси́ла, есть ли у нас свобо́дная ко́мната для неё и для её чемода́на.
+  it: Ha chiesto se abbiamo una stanza libera per lei e per la sua valigia.
+  pron.it: … spra*ssi*la … sva*bod*naia …
+- Коне́чно, есть, ко́мната совсе́м свобо́дна. Ты ей отве́тила?
+  it: Certo che c'è, la stanza è proprio libera. Le hai risposto?
+  pron.it: … iei at*vie*tila
+- Отве́тила, что есть. И она́ сказа́ла, что́бы ты встре́тил её на вокза́ле.
+  it: Ho risposto di sì. E ha detto che tu vada a prenderla alla stazione.
+  pron.it: … *fstrie*til …
+- Я? Встреча́ть её? Я же в суббо́ту рабо́таю, ты зна́ешь!
+  it: Io? Andare a prenderla? Ma il sabato lavoro, lo sai!
+- Я ей так и сказа́ла, коне́чно.
+  it: Certo, è quello che le ho detto anch'io.
+- А что она́ тогда́ тебе́ отве́тила?
+  it: E lei cosa ti ha risposto, allora?
+- Она́ сказа́ла: «Ничего́, ты же ничего́ не де́лаешь!»
+  it: Ha detto: non importa, tanto non fai niente!
+- Ну, ла́дно. А ещё что́-нибудь она́ тебе́ говори́ла?
+  it: Va bene. Ti ha detto anche qualcos'altro?
+  pron.it: … gava*ri*la
+- Торт она́ уже́ печёт для нас.
+  it: Sta già cuocendo la torta per noi.
+  pron.it: … pi*ciot* …
+- Ну, э́то хорошо́. А ско́лько она́ у нас бу́дет? Два дня, три?
+  it: Be', questo è bene. E quanto si fermerà da noi? Due giorni, tre?
+- Она́ сказа́ла, что оста́нется у нас на ме́сяц.
+  it: Ha detto che resterà da noi un mese.
+  pron.it: … na*mie*ssits
+- Она́ так и сказа́ла? Че́стно?
+  it: Ha detto proprio così? Davvero?
+- Нет. Э́то я так поняла́.
+  it: No. È così che ho capito io.
+
+notes.it:
+1. «свекро́вь»: è la madre del marito, vista da chi è sposata con lui; l'italiano dice "suocera" per tutte e due le madri, ma il russo distingue: la madre della moglie è «тёща». «То есть» vuol dire "cioè", e serve a precisare: l'abbiamo visto nella lezione 82.
+2. «прие́дет»: nel discorso riportato il russo mantiene il tempo delle parole originali: «я прие́ду» diventa «прие́дет», futuro. L'italiano invece di solito cambia il tempo e dice "sarebbe venuta", condizionale.
+3. «есть ли у нас»: la domanda riportata si fa con «ли» dopo il verbo: «есть ли» vuol dire "se c'è", "se abbiamo". «Есть» lo abbiamo visto nella lezione 10.
+4. «что́бы ты встре́тил её»: un ordine riportato si dice con «что́бы» e il passato, «встре́тил»: la forma in «-л» qui non dice il tempo, è il modo del congiuntivo, "che tu vada a prenderla". «её» è l'accusativo di «она́» (lezione 13).
+5. «Я же в суббо́ту рабо́таю»: «же» rafforza la frase: "ma il sabato lavoro, lo sai!". Lo abbiamo visto nella lezione 22.
+6. «ничего́» vuol dire "non importa", come nella lezione 22. «ничего́ не де́лаешь» è "non fai niente", con «ничего́ не» come nella lezione 11. Qui il russo riporta le parole esatte, con i due punti e le virgolette.
+7. «печёт»: la terza persona singolare di «печь», cuocere. La seconda persona «печёшь» l'abbiamo vista nella lezione 81.
+8. «поняла́»: il passato femminile di «поня́ть», capire, come nella lezione 81. Chi parla è una donna, quindi dice «поняла́» e non «по́нял».
+
+ex1:
+- Она́ сказа́ла, что прие́дет в суббо́ту.
+  it: Ha detto che sarebbe venuta sabato.
+- Она́ спроси́ла, есть ли у нас свобо́дная ко́мната.
+  it: Ha chiesto se abbiamo una stanza libera.
+- Ты ей отве́тила?
+  it: Le hai risposto?
+- Я же в суббо́ту рабо́таю!
+  it: Ma il sabato lavoro!
+- Ничего́, ты же ничего́ не де́лаешь!
+  it: Non importa, tanto non fai niente!
+
+ex2:
+- Она́ сказа́ла, что [прие́дет] в суббо́ту.
+  it: Ha detto che sarebbe venuta sabato.
+- Она́ спроси́ла, [есть] ли у нас свобо́дная ко́мната.
+  it: Ha chiesto se abbiamo una stanza libera.
+- Она́ сказа́ла, [что́бы] ты встре́тил её на вокза́ле.
+  it: Ha detto che tu la vada a prendere alla stazione.
+- Торт она́ уже́ [печёт].
+  it: Sta già cuocendo la torta.
+- И ещё она́ сказа́ла, что оста́нется у нас на [ме́сяц].
+  it: E ha anche detto che resterà da noi un mese.
