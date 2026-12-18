@@ -346,3 +346,10 @@ plan you changed or think is wrong.
 - Keep the plan's twist wording when the plan gives it: lesson 97 ends «Дава́йте лу́чше обра́тно на вы: так быстре́е», not a new joke that needs words the plan does not bring (снача́ла, зако́нчу). A past blank in ex2 needs он / она́ or a name in the Russian («Ма́ша, ты не [могла́] бы»; «Он уже́ [дописа́л]»).
 - Sound and particle notes say only what is true: final «д» of «ведь» is said t (viet'), not "v before д"; «-ка» makes an order lighter ("dai, dammi"), it is not "un attimo"; «ну» gets its own note when the plan names it. Every plan example of a case form (lesson 94 «на семи́») must stand in a dialogue line or be reported, never silently dropped.
 - Facts: «журна́л» comes out weekly or monthly, not only monthly; «двух» is also the genitive, so the table row for «в двух шага́х» is prepositional; a revision table row must be a form that a dialogue holds (the nominative «семь» is in 94) and a note must not say "from today" for something taught in lesson 30.
+
+## Rules added after week 15
+
+- Advice lines must be real Russian, not a word-for-word Italian: «Ру́сские де́ти чита́ют про́сто» says that children read simply; the sense was "in children's books everything is simple" («В де́тских кни́гах всё про́сто»). «Мне прия́тно быть с тобо́й на э́тих уро́ках» becomes «Мне прия́тно занима́ться с тобо́й»; do not use «и э́то бу́дет хорошо́» as a filler ending.
+- Keep every item the plan lists (lesson 99: podcasts; lesson 100: "each of its first lessons brings one of these back": «в ка́ждом из его́ пе́рвых уро́ков»), and a line must not repeat the same opening («Ты уже́» three times) or the same phrase («да́же когда́») in two lines.
+- Cite a lesson only after first_seen on the exact form: «привы́к» is 57 (not 97), «смотрю́» is 19, and a note must not mention a form («дней») before the line that holds it. A late lesson still avoids new words the plan does not bring («сна́чала»: use a met word such as «лу́чше»).
+- A last-lesson plan figure is checked by arithmetic (lessons 52–100 are 49), and run lengthen_check again after every rewrite: lesson 100 fell two words under the minimum.

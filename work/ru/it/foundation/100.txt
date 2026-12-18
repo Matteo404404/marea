@@ -1,0 +1,88 @@
+course: ru
+stage: foundation
+bases: it
+
+== 100 B2
+numeral: Со́тый уро́к
+numeral.pron.it: *so*tyi u*rok*
+title: До свида́ния!
+title.it: Arrivederci!
+
+voices: f f f f f f f f f f f f f f f
+dialogue:
+- Вот и всё: мы прошли́ сто уро́ков, и э́то мно́го.
+  it: Ecco, è tutto: abbiamo percorso cento lezioni, e sono tante.
+  pron.it: … u*ro*kaf …
+- Ты мно́го зна́ешь, и э́то ви́дно, когда́ ты чита́ешь и слу́шаешь.
+  it: Sai già molto, e si vede quando leggi e ascolti.
+- Мне о́чень прия́тно занима́ться с тобо́й.
+  it: Mi fa molto piacere studiare con te.
+  pron.it: … zani*ma*tsa …
+- Ты уже́ мо́жешь говори́ть о себе́, о рабо́те и о том, где живёшь.
+  it: Ormai puoi parlare di te, del lavoro e di dove vivi.
+  pron.it: … žy*vioš*
+- За́втра ты начнёшь второ́й круг: ка́ждый день — оди́н уро́к.
+  it: Domani inizi la seconda ondata: ogni giorno una lezione.
+  pron.it: … nac'*nioš* … kruk … u*rok*
+- Пе́рвым бу́дет пятьдеся́т второ́й уро́к, пото́м пятьдеся́т тре́тий, и так до конца́.
+  it: Per prima la 52, poi la 53, e così fino alla 100.
+  pron.it: … pid'di*ssiat* … *trie*tii …
+- Э́то со́рок де́вять дней.
+  it: Sono quarantanove giorni.
+  pron.it: … dniei
+- Сле́дующий курс мо́жно нача́ть сра́зу: в ка́ждом из его́ пе́рвых уро́ков ты ещё раз встре́тишь оди́н из э́тих уро́ков, поэ́тому ничего́ не забу́дешь.
+  it: Il corso successivo, il Perfezionamento, si può cominciare subito: in ognuna delle sue prime lezioni ritroverai una di queste, quindi non dimenticherai niente.
+  pron.it: … kurs … na*ciat'* … *fkaž*dam … *pier*vyχ … i*ze*tiχ …
+- Ка́ждый день говори́ вслух что́-нибудь, да́же са́мое просто́е.
+  it: Ogni giorno parla ad alta voce, anche la cosa più semplice.
+  pron.it: … pra*sto*ie
+- Не на́до учи́ть всё сра́зу: лу́чше ка́ждый день немно́го.
+  it: Non serve imparare tutto in una volta: meglio ogni giorno un poco.
+  pron.it: … u*cit'* …
+- Ошиба́ться не стра́шно: все ошиба́ются, и ру́сские то́же.
+  it: Sbagliare non è grave: sbagliano tutti, anche i russi.
+  pron.it: ašy*ba*tsa ni*straš*na … ašy*ba*iutsa … *ru*skiie …
+- Ско́ро ты бу́дешь ду́мать по-ру́сски, и тебе́ бу́дет ле́гче.
+  it: Presto penserai in russo, e sarà più facile per te.
+- Спаси́бо тебе́ за всё!
+  it: Grazie di tutto!
+- Мы с тобо́й ещё встре́тимся — в сле́дующем ку́рсе.
+  it: Io e te ci rivedremo, nel prossimo corso.
+  pron.it: … *fslie*duiuscim *kur*si
+- До свида́ния, и уда́чи!
+  it: Arrivederci, e buona fortuna!
+  pron.it: … u*da*ci
+
+notes.it:
+1. «сто уро́ков»: dopo «сто» il nome va al genitivo plurale, e «уро́ков» è il genitivo plurale di «уро́к». Non cambia il senso, cambia solo la desinenza.
+2. «прошли́»: dal verbo «пройти́», andare attraverso, percorrere; è il passato plurale del perfettivo, lo hai visto nella lezione 55.
+3. «Мне о́чень прия́тно»: il "mi fa piacere" russo ha il «мне» al dativo, come «мне нра́вится» della lezione 18, e una parola in «-о» al posto del verbo.
+4. «начнёшь» e «круг»: «начнёшь» viene dal perfettivo «нача́ть», cominciare. Il presente di un verbo perfettivo è un futuro, come «куплю́» della lezione 28. «Круг» è una parola nuova: il cerchio, e qui un "giro" di lezioni.
+5. «пятьдеся́т второ́й уро́к» e «дней»: gli ordinali servono a dire il numero della lezione, come nella riga "numeral" in cima a ogni lezione. Dopo «со́рок де́вять» decide l'ultima parola, «де́вять»: il nome va al genitivo plurale, «дней».
+6. «Сле́дующий курс»: il corso successivo, il Perfezionamento. «Курс» è una parola nuova, il corso di studi.
+7. «Не на́до учи́ть»: non serve imparare; «не на́до» è della lezione 22, con il verbo all'infinito.
+8. «Ошиба́ться не стра́шно»: sbagliare non è grave. «Стра́шно» qui vuol dire "grave", come in «Ничего́ стра́шного!» della lezione 81, non "che fa paura".
+
+ex1:
+- Вот и всё: мы прошли́ сто уро́ков.
+  it: Ecco, è tutto: abbiamo percorso cento lezioni.
+- За́втра ты начнёшь второ́й круг.
+  it: Domani inizi la seconda ondata.
+- Э́то со́рок де́вять дней.
+  it: Sono quarantanove giorni.
+- Ошиба́ться не стра́шно.
+  it: Sbagliare non è grave.
+- До свида́ния, и уда́чи!
+  it: Arrivederci, e buona fortuna!
+
+ex2:
+- Вот и всё: мы [прошли́] сто уро́ков.
+  it: Ecco, è tutto: abbiamo percorso cento lezioni.
+- Мне о́чень [прия́тно] занима́ться с тобо́й.
+  it: Mi fa molto piacere studiare con te.
+- Не на́до учи́ть [всё] сра́зу.
+  it: Non serve imparare tutto in una volta.
+- Ско́ро ты бу́дешь [ду́мать] по-ру́сски.
+  it: Presto penserai in russo.
+- [Спаси́бо] тебе́!
+  it: Grazie a te!
