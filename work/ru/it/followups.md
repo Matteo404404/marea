@@ -1,3 +1,4 @@
 - ru Foundation week 3, 2026-12-17: 018 culture «nove grandi stazioni» (Moscow has ten since 2021) → «una decina»; plan line for 20: л in вальс is soft (ь), not dark: fixed in foundation.md.
 - 2026-12-17 19:00–19:42: a network outage (EAI_AGAIN) failed the week 8 writer ten times; the runner now keeps the failed step as the status (a restart redoes it); the partial 050–055 were deleted and week 8 restarted.
 - ru Foundation 58: «выру́чаешь» → «выруча́ешь» (and its figure), 2026-12-18 (week 10 review).
+- ru Foundation 80: «Теа́тральная» → «Театра́льная» (and its figure), 2026-12-18.
