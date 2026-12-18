@@ -48,13 +48,55 @@ Perfectionnement → v1.19.2, Mastery + cohesion audit → v1.20.0.
    against its lesson).
 6. Release v1.19.1 (work/HANDOFF.md, "Release steps").
 
-## Perfectionnement (to v1.19.2) and Mastery (to v1.20.0)
+## Perfectionnement (to v1.19.2)
 
-Planned only after Foundation is merged, by a later run that reads the
-finished Foundation and its book: work/ru/it/perfectionnement.md and
-perf-writer.md (70 lessons, B2→C1), then work/ru/it/mastery.md and
-mastery-writer.md (100 lessons, C1→C2), each with models and a stage added
-to ru-it.json; the same weekly loop, merge, book
-(content/ru/appendix-<stage>.it.txt), release. After Mastery, a Sonnet
+Setup C (Opus, 2026-12-18), planned from the finished Foundation:
+- work/ru/it/perfectionnement.md: the plan of the 70 lessons (B2 1–45, C1
+  46–70): rules from our notes on the Assimil Perfectionnement books, the
+  thread table of the language path, one block per lesson (kind, items,
+  words from the curve, text and last line, Language step with its
+  Foundation lessons, notes), revision sections every 7th lesson, asides
+  in 35 and 49.
+- work/ru/it/perf-writer.md: the writer's brief. It makes the writer read
+  writer.md (its stress, script and shared rules and every weekly rule
+  apply) and says what changes: no pron.it, sounds or culture, no
+  figure_ru.py, length by `lengthen_check.py work/ru/it/perfectionnement
+  work/ru/it/perfectionnement N N` (the Perfectionnement curve, 200 → 320
+  words), a stress-check one-liner, and a section "For the reviewer" (the
+  changes to REVIEW.md; weekly rules are appended to perf-writer.md).
+- The model work/ru/it/perfectionnement/001.txt (word lesson «Идти́»;
+  `marea --check`: ok, 1 lessons; lengthen_check ok, 190 words).
+- work/tools/addbase/ru-it.json, stage "perfectionnement": weeks 2–7,
+  8–14 ... 64–70, figure "" (no figured lines), writer / review / fix
+  prompts with the same fill() placeholders as the foundation stage.
+
+Steps:
+1. Commit setup C (work/ru/it/perfectionnement.md, perf-writer.md,
+   perfectionnement/001.txt, PLAN.md, ru-it.json).
+2. Weeks: `python3 -I work/tools/addbase/run.py . work/tools/addbase/ru-it.json perfectionnement`
+   (10 weeks). Per week: Haiku writes, Sonnet reviews by REVIEW.md with
+   perf-writer.md's changes and appends "Rules added after week N" to
+   perf-writer.md, the gate (no removed tracked lines, `marea --check`
+   clean, the Italian leak regex), one Sonnet fix, commit and push. State
+   in work/tools/addbase/state-ru-it-perfectionnement.json.
+3. The coordinator checks every week: stress spot checks, the stress-check
+   one-liner of perf-writer.md on the week's files, voices against the
+   past tenses, `lengthen_check.py work/ru/it/perfectionnement
+   work/ru/it/perfectionnement A B`, `extra_checks.py` on all the files,
+   the facts of portraits and figures against the plan, idioms real and in
+   their real sense.
+4. Merge: `python3 -I work/tools/merge_stage.py . ru perfectionnement --from work/ru/it/perfectionnement --write`,
+   then `cargo test --release --locked`.
+5. Book: content/ru/appendix-perfectionnement.it.txt (intro, grammar,
+   index, phrases of the word lessons; model
+   content/nl/appendix-perfectionnement.it.txt), registered in src/appendix.rs.
+6. Release v1.19.2.
+
+## Mastery (to v1.20.0)
+
+Planned only after Perfectionnement is merged: work/ru/it/mastery.md and
+mastery-writer.md (100 lessons, C1→C2), a model and a stage in
+ru-it.json; the same weekly loop, merge, book
+(content/ru/appendix-mastery.it.txt), release. After Mastery, a Sonnet
 cohesion audit of the three courses (cross-course references, one term per
 grammar point, pointers back to Foundation), then v1.20.0.

@@ -73,6 +73,56 @@
    "figure": "python3 -I work/tools/figure_ru.py FILES --write",
    "review": "You review week WEEK (lessons A–B, files work/ru/it/foundation/FA.txt to FB.txt) of the Russian Foundation course for Italian speakers in the repository REPO, where a Haiku writer has just written these NEW lessons from the plan work/ru/it/foundation.md (the blocks of lessons A–B). The brief is work/ru/it/writer.md. Follow work/ru/it/REVIEW.md exactly; in it, <first>–<last> is A–B and <week> is WEEK. These are new files: there is no earlier version to compare with in git, so read each file whole.",
    "fix": "In the repository REPO, the automatic gate failed for lessons A–B (new files work/ru/it/foundation/FA.txt to FB.txt) of the Russian Foundation course for Italian speakers (brief work/ru/it/writer.md, plan work/ru/it/foundation.md, rules in work/ru/it/REVIEW.md). Fix exactly what it reports, editing only those files. A missing file means the lesson was not written: write it from its plan block, following the brief. If it reports another language in Italian lines: rewrite English (or French, Spanish) words in Italian, and put every Russian word, ending or letter of Italian free text inside «» (revision tables excepted); Italian translation lines (it:) have no Cyrillic at all. Then run python3 -I work/tools/figure_ru.py FILE --write and target/release/marea --check FILE on each file until it prints only \"ok, 1 lessons\". No git commands, no cargo. The gate said:\nWHY"
+  },
+  "perfectionnement": {
+   "dir": "work/ru/it/perfectionnement",
+   "brief": "work/ru/it/perf-writer.md",
+   "weeks": [
+    [
+     2,
+     7
+    ],
+    [
+     8,
+     14
+    ],
+    [
+     15,
+     21
+    ],
+    [
+     22,
+     28
+    ],
+    [
+     29,
+     35
+    ],
+    [
+     36,
+     42
+    ],
+    [
+     43,
+     49
+    ],
+    [
+     50,
+     56
+    ],
+    [
+     57,
+     63
+    ],
+    [
+     64,
+     70
+    ]
+   ],
+   "writer": "You write lessons A–B (new files FA.txt to FB.txt in work/ru/it/perfectionnement/) of the Russian Perfectionnement course for Italian speakers (standard Moscow Russian, B2 to C1, levels B2 1–45 and C1 46–70; the only base is Italian), in the repository REPO. Each lesson is a new, original text written from its block in the plan work/ru/it/perfectionnement.md (the blocks of lessons A–B, in the plan's section for week WEEK, after the plan's opening sections and thread table).\n\nYour full instructions are in work/ru/it/perf-writer.md: read it first and follow every rule, including everything it tells you to read (work/ru/it/writer.md with its stress, script and shared rules and every \"Rules added after week N\" section at its end, work/BRIEF.md, METHOD.md section 2, work/PATTERNS.md, content/FORMAT.md with its Russian section) and every section \"Rules added after week N\" at the end of perf-writer.md itself. The lessons already written in work/ru/it/perfectionnement/ are the model: 001.txt, and all the finished lessons before yours (at least FP.txt to FPE.txt); point back to their notes and to Foundation's (work/ru/it/foundation/), and match their voice and format exactly.\n\nCreate only work/ru/it/perfectionnement/FA.txt to FB.txt, one lesson per file, each starting with the lines course: ru, stage: perfectionnement, bases: it and a blank line. Every Russian word of two or more syllables carries its stress mark (U+0301 after the stressed vowel; ё always written), in the text, titles, numerals, exercises (inside the brackets too) and Russian quoted in notes. Cyrillic only in Russian lines; Italian lines all Italian, with Russian words quoted in «» in notes and asides (revision tables excepted); no English. This course has no pron.it lines, no sounds and no culture sections.\n\nStrict limits: never touch src/, content/, work/tools/, the briefs, the plan, earlier lessons or any other file. Never run git or cargo. Never open any PDF or reference course book. The only commands you may run besides reading files and grep are the ones listed in work/ru/it/perf-writer.md under \"Commands you may run\".\n\nWork strictly in order, one lesson at a time: write it, then run target/release/marea --check on it, lengthen_check, the stress check and the Latin-letter grep, and fix everything they report; go through the brief's \"Checks before you finish\" for each lesson. At the end report briefly as perf-writer.md says.",
+   "figure": "",
+   "review": "You review week WEEK (lessons A–B, files work/ru/it/perfectionnement/FA.txt to FB.txt) of the Russian Perfectionnement course for Italian speakers in the repository REPO, where a Haiku writer has just written these NEW lessons from the plan work/ru/it/perfectionnement.md (the blocks of lessons A–B). The brief is work/ru/it/perf-writer.md, which builds on the Foundation brief work/ru/it/writer.md. Follow work/ru/it/REVIEW.md exactly, with the changes listed in the section \"For the reviewer\" of perf-writer.md; in REVIEW.md, <first>–<last> is A–B and <week> is WEEK. Append your rules to work/ru/it/perf-writer.md, never to writer.md. These are new files: there is no earlier version to compare with in git, so read each file whole.",
+   "fix": "In the repository REPO, the automatic gate failed for lessons A–B (new files work/ru/it/perfectionnement/FA.txt to FB.txt) of the Russian Perfectionnement course for Italian speakers (brief work/ru/it/perf-writer.md, plan work/ru/it/perfectionnement.md, rules in work/ru/it/REVIEW.md with the changes in the section \"For the reviewer\" of perf-writer.md). Fix exactly what it reports, editing only those files. A missing file means the lesson was not written: write it from its plan block, following the brief. If it reports another language in Italian lines: rewrite English (or French, Spanish) words in Italian, and put every Russian word, ending or letter of Italian free text inside «» (revision tables excepted); Italian translation lines (it:) have no Cyrillic at all. This course has no pron.it lines: never run figure_ru.py. Then run target/release/marea --check FILE on each file until it prints only \"ok, 1 lessons\". No git commands, no cargo. The gate said:\nWHY"
   }
  }
 }

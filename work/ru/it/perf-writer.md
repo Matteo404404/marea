@@ -1,0 +1,271 @@
+# Russian for Italian speakers, Perfectionnement: what every week must follow
+
+Read first, in this order:
+1. work/ru/it/writer.md, the Foundation brief, whole: its sections "Stress
+   and script" and "Rules" and every "Rules added after week N" apply here
+   too (stress marks on every Russian word of two or more syllables, ё
+   always written and never marked, Cyrillic only in Russian lines, every
+   Russian word of Italian free text inside «», no «» in `it:` lines, no
+   English, ты / вы matched by tu / lei, the voices letters, facts checked,
+   one speaker per line, the twist kept for the last line). What does not
+   apply in this course: pron.it lines, figure_ru.py --write, sounds,
+   culture sections, progression.py and Foundation's line counts.
+2. work/BRIEF.md: the sections "The learner", "Perfectionnement" and
+   "Checks" (read Russian where it says English, perfectionnement where it
+   says foundation).
+3. METHOD.md section 2, work/PATTERNS.md section "Perfectionnement",
+   content/FORMAT.md with its section "Russian".
+4. The plan: work/ru/it/perfectionnement.md (its opening sections and
+   thread table, then your lessons' blocks).
+5. The model: work/ru/it/perfectionnement/001.txt (a word lesson). For the
+   layout of the other kinds, with Italian notes, look at the Dutch course
+   for Italians: work/nl/it/perfectionnement/004.txt (a portrait), 005.txt
+   (a story), 007.txt (a revision lesson). Copy their layout, length and
+   note style, never their content.
+6. The approved lessons of this course: work/ru/it/perfectionnement/ from
+   001.txt to the last one written; read all lessons of the previous week.
+7. Foundation is known to the learner: work/ru/it/foundation/*.txt (100
+   lessons, notes in Italian) and its plan work/ru/it/foundation.md, whose
+   grammar path table names the lesson that explains each point. Never
+   teach again what Foundation taught: point back to it and go further.
+
+Files: work/ru/it/perfectionnement/NNN.txt, one lesson each, a new file you
+create, starting:
+
+    course: ru
+    stage: perfectionnement
+    bases: it
+
+    == N B2      (C1 from lesson 46)
+    numeral: ...
+    title: ...
+    title.it: ...
+
+## The lesson
+
+- `numeral:` the Russian ordinal + уро́к, stressed, exactly as Foundation's
+  lesson of the same number writes it (Пе́рвый уро́к, Второ́й уро́к ...
+  Семидеся́тый уро́к): copy it from work/ru/it/foundation/NNN.txt. No
+  `numeral.pron.it:`.
+- `title:` a short Russian title (the plan's, or better), stressed;
+  `title.it:` its Italian, no Cyrillic. Revision lessons: `kind: revision`,
+  title «Повторе́ние», title.it "Ripasso".
+- `voices:` on the line just before `dialogue:`, one letter (f or m) per
+  item. In a dialogue each letter matches its speaker's gender in every
+  past, short adjective and noun for people, as writer.md says. A text with
+  one narrator repeats one letter, matching the narrator's own past forms
+  (я пошёл: m); a third-person text takes one letter of your choice.
+- `dialogue:` the text, one item per numbered sentence or dialogue line,
+  of the kind, size and ending the plan gives: within the curve, so that
+  `python3 -I work/tools/lengthen_check.py work/ru/it/perfectionnement
+  work/ru/it/perfectionnement N N` prints ok (it counts the Russian words;
+  the plan's block gives the aim). Reach it with natural sentences, never
+  with padding. Each item has `it:`, a free, natural Italian translation;
+  for an idiom, the Italian meaning first, then the literal sense in
+  brackets: «Piove (va la pioggia).» A Russian quotation inside the
+  Italian takes plain "...".
+- No `pron.it:` lines, no `sounds.it:`, no `culture.it:`: culture lives in
+  the text and the notes.
+- `notes.it:` 10–14 notes, in the order of the text (word lessons 15–25,
+  almost all idioms). Each note starts from the words of the text, exactly
+  as the text has them, in «», with the sentence number: «речь идёт о»
+  (frase 4): ... Then the meaning, the literal sense of an idiom in "...",
+  one to three short examples in «» with their Italian, a family of related
+  words or senses when useful, a contrast with Italian when it teaches
+  something, "ricorda" back references. A word lesson's last note is the
+  expression list, one line each: «идти́ навстре́чу» (frase 9, nota 12),
+  with the right sentence and note numbers.
+- `ex1:` five NEW sentences of 5–20 words to translate (never copies of
+  text lines), each with `it:`. From lesson 50 the learner rebuilds them
+  from the Italian, so the Italian must point to one natural Russian
+  sentence.
+- `ex2:` five sentences with one to three [blanks] of one or two words
+  each, stressed inside the brackets too, with `it:` the plain Italian
+  sentence (never a hint or a riddle). Each blank has only one right
+  answer given the Italian: settle the gender of a past (lui / lei), the
+  aspect (finirò / finirei / finivo), ты or вы (tu / lei). Never blank a
+  word the Italian cannot tell from a near-synonym: потому́ что / так как,
+  но / а / одна́ко, е́сли / когда́, хотя́ / несмотря́ на то что, мо́жно /
+  разреши́те, сейча́с / тепе́рь, о́чень / весьма́.
+- Revision lessons (7, 14 ... 70): `kind: revision`, no `dialogue:` and no
+  voices line; `notes.it:` a few lines of encouragement, then the plan's
+  numbered sections with tables (`| ... |` rows as in
+  work/nl/it/perfectionnement/007.txt) and examples taken from the week's
+  texts, each cited with its lesson and stressed; forms no text holds go
+  in a "Completamento" line, never in an example column. `ex1:` and `ex2:`
+  hold the practice (five + five): plain natural sentences, not puzzles
+  that cram two points together.
+- `aside.it:` only where the plan says (lessons 35 and 49).
+- Every note starts on its own line ("1. ..."). Free text is never
+  hard-wrapped: each note, each line of the revision introduction and the
+  aside are one line each; only table rows and the expression list take one
+  line per row.
+
+## Rules
+
+- Everything original. Never open the reference course books (kept outside
+  the repository) or any PDF. Real places, people and history: only
+  well-established facts; when unsure, leave it out. Never invent an
+  anecdote, a saying or a quotation about a real person or place. Legends,
+  superstitions and folklore are told as such ("secondo la credenza
+  popolare", «по пове́рью»). Quote only titles or a few words of
+  public-domain works (Pushkin, Chekhov). Describe a real artwork only as
+  it is.
+- Facts in the plan were checked: keep them. If you change or drop one, say
+  so in the report with the reason; never replace a true fact with a guess,
+  and never add a date, number or name you are not sure of. Things that may
+  change (a museum's name, a record) are written so they stay true.
+- Standard Russian as people in Moscow say and write it today, correct
+  spelling and punctuation (commas before что, кото́рый, когда́, a gerund
+  or participle phrase after its noun, the parenthetical words; the dash
+  between two nouns and in direct speech: «...», — говори́т она́). Natural
+  Russian, nothing a Russian speaker would find odd. The written register
+  only where the plan asks for it (letters, notices, news, the figure
+  lessons); spoken forms (щас, мол, небо́сь) only where the plan names
+  them, and each is named as spoken in a note.
+- Address: вы to strangers, customers, older people, officials, a boss; ты
+  among friends, family, children, colleagues of the same age. The Italian
+  matches (lei / tu), one form per speaker through the lesson; вы to two
+  or more people is voi. The author speaks to the learner with ты (as in
+  Fondamenti 99) and the Italian with tu.
+- Italian: natural, tu to the learner ("ricorda", "nota", "fai
+  attenzione"), never lei or voi to the learner. No English words in
+  Italian text. Italian prose stays Italian: quote a Russian word as an
+  example, never use it as an Italian word. Italian grammar: the
+  congiuntivo where Italian wants it (penso che sia, sebbene fosse, prima
+  che arrivi); se + congiuntivo imperfetto + condizionale, never "se
+  avrei". Gender in Italian follows the Italian word, never the Russian one.
+- In Italian text the earlier course is "Fondamenti", never "Foundation";
+  this course is "questo corso".
+- Back references: "(Fondamenti, lezione N)" or "(Fondamenti, lezione N:
+  «word»)" where N is the Foundation lesson whose DIALOGUE first has that
+  very form or phrase. Find it with
+  `python3 -I work/tools/first_seen.py work/ru/it/foundation 'regex'`
+  (stress marks are ignored; it also matches inside longer words, so read
+  the line it prints; a word only in notes or culture does not count). For
+  a grammar point, N is the lesson whose note explains it: the Foundation
+  plan's grammar path table names it; open the lesson and check the note
+  says it.
+- "(lezione N)" alone means this course; use it for earlier lessons of this
+  course (check with first_seen.py on work/ru/it/perfectionnement) and,
+  sparingly, for later ones the plan names. A bracket names one course
+  only. Every "frase N", "nota N" and "lezione N, nota M" must point at the
+  right sentence or note: open it and count. Never put a reference next to
+  a word that note does not contain; if no earlier note says it, give no
+  reference.
+- Dialogues must hold together line by line: each line answers the one
+  before it, nobody asks what they have just said or been told, nobody
+  repeats a question already answered, and a speaker knows what their role
+  knows. Write the voices line first and count: with two voices
+  alternating, an odd count ends with whoever opened. Read the dialogue
+  aloud as two people before you write the notes.
+- A story keeps its own facts straight from line to line (tenses
+  consistent: a story in the past stays in the past; the same person does
+  the same thing; places and times stay put; times, amounts and clocks add
+  up). The twist must follow from the text, stay in the last line or two,
+  and never be given away earlier; the note must explain the joke the text
+  really tells.
+- No recurring characters: a name used in an earlier lesson of either
+  course is another person; never write "lo conosci già" about a character.
+  Never reuse a Foundation dialogue line or its punchline.
+- Idioms and proverbs in their real shape and real sense: explain the sense
+  first (как воды́ в рот набра́л = tacere ostinatamente), then the literal
+  image. Use an idiom only where the scene fits its sense; if you are not
+  sure a phrase is said that way, write a plainer sentence. An Italian
+  counterpart only when it really exists and means the same.
+- Grammar claims must be exact; do not overstate a rule ("sempre", "mai")
+  when usage varies: say what is usual and what is also heard. Keep the
+  truths Foundation taught (writer.md, "Rules"). Name the true class of
+  every form a note quotes (participle, gerund, short adjective, adverb);
+  check the case of every form you name.
+- Stress: the dictionary's, checked word by word (writer.md "Stress and
+  script" and the stress slips its weekly rules list). When you are not
+  sure of a form's stress, use another word. A note discusses stress only
+  where it decides the meaning or moves in a way to learn (сто́ит / стои́т,
+  до́ма / дома́, за́ руку). Never figure a sound by hand; if a sound is the
+  point, copy its figure from a Foundation pron line.
+- A note explains only what is in its own sentence. It never claims
+  something about another text without rereading it. Any count a note
+  states (seven idioms, three verbs) is true: count it.
+- Notes never mention the plan, the brief or "il gag del piano", and make no
+  remarks about writing the lesson: the learner never sees the plan. Write
+  "la battuta", "il finale".
+- Exercise sentences are small scenes, logical on their own, made of words
+  the learner has met (Foundation and this course so far, plus the lesson's
+  own); they restate the lesson's facts exactly and never contradict the
+  text.
+- Every reference to "ieri", "la settimana prossima" or another lesson
+  fits the course order: lesson N is read after lesson N − 1.
+- From lesson 50 the course is C1 and the active wave runs: do not describe
+  how the app shows it beyond what lesson 49's aside says.
+- Never put an Italian word in a Russian line, not even in quotes: explain
+  in Russian inside the text, and put the Italian only in `it:` lines and
+  notes. Never leave a note to yourself in a lesson file.
+
+## Commands you may run
+
+Besides reading files and grep, only these:
+
+- `target/release/marea --check work/ru/it/perfectionnement/NNN.txt`
+- `python3 -I work/tools/lengthen_check.py work/ru/it/perfectionnement work/ru/it/perfectionnement N N`
+- `python3 -I work/tools/extra_checks.py work/ru/it/perfectionnement/*.txt`
+- `python3 -I work/tools/first_seen.py work/ru/it/foundation 'word'` (and
+  the same on work/ru/it/perfectionnement)
+- `grep -nP '[а-яёА-ЯЁ]\x{301}?[a-zA-Z]|[a-zA-Z][а-яёА-ЯЁ]' FILE` (Latin
+  letters inside Russian words: must print nothing)
+- the stress check, which lists Russian words of two or more vowels with
+  no mark, words with two marks or with ё and a mark, and one-vowel words
+  with a mark:
+
+      python3 -I -c "import re,sys;[print(f'{p}:{i}: {w}') for p in sys.argv[1:] for i,l in enumerate(open(p,encoding='utf-8'),1) for w in re.findall(r'[А-Яа-яЁё\u0301]+',l) if (len(re.findall('[аеиоуыэюяё]',w.lower()))>1 and '\u0301' not in w and 'ё' not in w.lower()) or w.count('\u0301')>1 or ('ё' in w.lower() and '\u0301' in w) or (len(re.findall('[аеиоуыэюяё]',w.lower()))==1 and '\u0301' in w)]" FILE
+
+  The only hits allowed: a preposition or не that takes the stress (на́
+  пол, за́ руку, не́ было) and the word after it, the unstressed half of a
+  hyphenated word (кто́-нибудь, я́-то, всё-таки), prepositions written
+  with a hyphen (из-за), and a quoted ending or suffix («-у́», «-нибудь»).
+
+No git, no cargo, nothing outside your own lesson files.
+
+## Checks before you finish
+
+- `marea --check` prints "ok, 1 lessons" for each file; lengthen_check
+  prints ok for each ordinary lesson.
+- `extra_checks.py` on all the course's files reports no repeated title
+  (the revision lessons' «Повторе́ние» excepted) and no dialogue line
+  repeated in another lesson.
+- The stress check and the Latin-letter grep: nothing but the allowed hits.
+- Every "(Fondamenti, lezione N)" verified with first_seen.py; every
+  "(lezione N, nota M)", "frase N" and "nota N" opened and counted.
+- Reread every lesson once against this brief: the plan's block kept
+  (facts, idioms, Language step in text lines, ending); the dialogue
+  coherent line by line and the voices letters right; the joke works and
+  the notes explain it correctly; natural Russian with the right stress;
+  natural Italian; one answer per blank; no doubtful fact; every count
+  true; notes not hard-wrapped; no English and no Cyrillic outside «» in
+  Italian text (revision tables excepted).
+
+Report briefly: per lesson items, words, notes; checker output; facts and
+stresses you were unsure of and what you did with them; any choice the plan
+did not settle; anything in the plan you think is wrong (quote it, do not
+change it).
+
+## For the reviewer
+
+Follow work/ru/it/REVIEW.md, with these changes for this course:
+- The files are work/ru/it/perfectionnement/NNN.txt; the plan is
+  work/ru/it/perfectionnement.md; the standard is this brief, writer.md's
+  shared rules, and the model 001.txt.
+- There are no pron.it lines and no sounds: skip REVIEW.md step 3 and the
+  sounds point; never run figure_ru.py --write. Skip progression.py:
+  instead check that exercise words are met in Foundation or in this
+  course (first_seen.py on both directories) or explained in the lesson.
+- Length: `python3 -I work/tools/lengthen_check.py
+  work/ru/it/perfectionnement work/ru/it/perfectionnement <first> <last>`.
+- Check also: the plan's facts, idioms and Language forms are in text
+  lines; each idiom is real and used in its real sense; the expression
+  list matches its sentences and notes; the revision tables cite lines that
+  exist; the stress check and the Latin-letter grep give only allowed hits.
+- Append your rules to this file (work/ru/it/perf-writer.md), not to
+  writer.md, as a section "## Rules added after week <week>" at its end.
+
+Rules added after a week go below this line.
