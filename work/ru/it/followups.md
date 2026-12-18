@@ -3,3 +3,4 @@
 - ru Foundation 58: «выру́чаешь» → «выруча́ешь» (and its figure), 2026-12-18 (week 10 review).
 - ru Foundation 80: «Теа́тральная» → «Театра́льная» (and its figure), 2026-12-18.
 - ru Foundation 57, 75: «ста́новится» → «стано́вится» (and figures), 2026-12-18 (week 14 review).
+- ru Foundation 81: «сме́таной» → «смета́ной» (book writer), 2026-12-18. Lesson 52 «полвторо́го — э́то два три́дцать» is the character's mistake, corrected by the next line: kept.
