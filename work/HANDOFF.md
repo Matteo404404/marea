@@ -240,8 +240,17 @@ Italian→Spanish complete (Foundation, Perfectionnement, Mastery + books). Then
    like the other books). Pipeline: Opus setup A (stress convention in the app, content/ru/pronunciation.md for Italian readers,
    work/tools/figure_ru.py, content/ru files, BUILTIN), Opus setup B (work/ru/it/ plan, briefs, models 001–002, runner config
    work/tools/addbase/ru-it.json; run.py's leak check now follows the config's "base"), then the weekly runner (Haiku writer, Sonnet review).
-   Setup B done 2026-12-17 (not committed): see work/ru/it/PLAN.md (plan, brief, REVIEW.md, models 001–002,
-   ru-it.json; run.py's leak check now also reads the free-text sections; first_seen.py ignores stress marks). Next: Foundation week 1.
+   Setup B done 2026-12-17: see work/ru/it/PLAN.md (plan, brief, REVIEW.md, models 001–002,
+   ru-it.json; run.py's leak check now also reads the free-text sections; first_seen.py ignores stress marks).
+   Foundation (2026-12-17/18): 100 lessons, every week checked (fixes in work/ru/it/followups.md), then an Opus check of every Russian
+   line (57 stress forms, 5 grammar faults: work/ru/it/russian-check.md), merged into content/ru/foundation-*.txt; Italian book
+   content/ru/appendix-foundation.it.txt by Opus (116 index topics, 1122 words, 127 phrases); released as v1.19.1. A language is
+   offered only once its Foundation has 100 lessons (MAREA_DRAFTS=1 shows drafts). Perfezionamento setup by Opus (plan of 70 lessons,
+   perf-writer.md, model 001, stage "perfectionnement" in ru-it.json); its runner started 2026-12-18.
+   Safety net: systemd user timer marea-guard (~/.config/systemd/user/marea-guard.{service,timer}, every 2 h and 10 min after boot)
+   runs `resume.sh <stage>` for the stage named in ~/.config/marea-guard-stage when no runner is alive; the runner runs inside that
+   service. Empty the stage file after v1.20.0.
+   App: the light theme's sidebar is now one shade deeper than the page with dark text (was near-black), v1.19.1.
 5. **Later (user, 2026-12-05): Arabic and Russian** as new target languages; not scheduled. Typing is ready
    (src/keyboard.rs, v1.16.4: letter row, phonetic Latin keys for ru/ar, native layouts passed through).
    v1.16.5: on-screen keyboard, the system's layout asked (Windows, macOS, Linux desktops), Arabic display
