@@ -1,0 +1,159 @@
+course: ru
+stage: mastery
+bases: it
+
+== 7 C1
+kind: revision
+numeral: Седьмо́й уро́к
+title: Повторе́ние
+title.it: Ripasso
+
+voices: m f m f f f f m f m f m m f m f m f m m f f m m f
+dialogue:
+- Ба́бушка, приве́т!))) Я уже́ у вхо́да, щас зайду́.
+  it: Nonna, ciao!))) Sono già all'ingresso, arrivo subito.
+  refs: 2
+- Здра́вствуй, вну́чок, но без «приве́т»: ты же зна́ешь, что я не в ча́те.
+  it: Buongiorno, nipote, ma senza il "ciao": sai bene che non sono in chat.
+  refs: 1 2
+- Ла́дно, здра́сьте. Тут такси́ не могло́ найти́ ну́жный дом.
+  it: Va bene, salve. Qui il taxi non riusciva a trovare la casa giusta.
+  refs: 1
+- Ли́дия Па́вловна, с юбиле́ем! Вот откры́тка от всего́ отде́ла.
+  it: Lidia Pavlovna, auguri per questo compleanno tondo! Ecco un biglietto da parte di tutto l'ufficio.
+  refs: 3
+- Спаси́бо. Ты же всегда́ пи́шешь «Уважа́емая» да́же мне, когда́ мы ещё вме́сте рабо́тали.
+  it: Grazie. Tu scrivi sempre "Gentile" anche a me, quando lavoravamo ancora insieme.
+  refs: 2 3
+- Так при́нято. Жела́ем вам кре́пкого здоро́вья и до́лгих лет, и что́бы на ку́хне у вас всегда́ бы́ло тепло́.
+  it: È l'uso. Le auguriamo salute robusta e lunga vita, e che in cucina ci sia sempre calore.
+  refs: 3 4
+- Ах, откры́тки я терпе́ть не могу́, но э́ту, так и быть, оста́влю.
+  it: Ah, i biglietti li sopporto poco, ma questo lo tengo, va bene.
+  refs: 3
+- Ли́дия Па́вловна, рекоменду́ю вам сего́дня без то́рта, а то жа́лобы на бо́ли в спи́не никуда́ не де́лись.
+  it: Lidia Pavlovna, le consiglio di non mangiare la torta oggi, perché i dolori alla schiena non sono spariti.
+  refs: 5
+- Жа́лобы? Де́нис, вы же са́ми сказа́ли, что спина́ про́сто уста́ла!
+  it: Lamentele? Denis, lei stesso ha detto che la schiena è semplicemente stanca!
+  refs: 5
+- Уста́ла, зна́чит, сего́дня ей на́до отдыха́ть, а не танцева́ть.
+  it: Stanca, quindi oggi deve riposare, non ballare.
+  refs: 5
+- Ра́зве юбиле́й — э́то боле́знь? Ведь танцева́ть в восемьдеся́т то́же мо́жно.
+  it: Ma un compleanno tondo non è una malattia! Dopotutto ballare a ottant'anni si può.
+  refs: 4 5
+- Мо́жно, но ме́дленно, и без ва́льса с вну́ком.
+  it: Si può, ma piano, e niente valzer con il nipote.
+  refs: 5
+- Вальс со мной? А меня́ кто́-нибудь спроси́л?
+  it: Un valzer con me? E qualcuno l'ha chiesto a me?
+  refs: 5
+- Артём, здра́вствуйте, давно́ не виде́лись.
+  it: Artem, buongiorno, da tanto non ci vediamo.
+  refs: 1
+- Ну да, давно́: я ведь всё вре́мя в ча́те, а вжи́вую — то́лько по пра́здникам.
+  it: Sì, da tanto: io sono sempre in chat, e dal vivo solo alle feste.
+  refs: 2 4
+- Ну что ты всё в ча́те да в ча́те? Скажи́ лу́чше что́-нибудь челове́ческое.
+  it: Ma che fai, sempre in chat e in chat? Dimmi piuttosto qualcosa di umano.
+  refs: 2 4
+- Ба́бушка, я же гото́вился, я хоте́л сказа́ть речь.
+  it: Nonna, mi ero preparato, volevo fare un discorso.
+  refs: 4 6
+- Ну, говори́, то́лько без вступле́ний.
+  it: Va bene, parla, ma senza preamboli.
+  refs: 6
+- Позво́льте мне, дороги́е друзья́, сказа́ть не́сколько слов о ба́бушке.
+  it: Permettetemi, cari amici, di dire qualche parola sulla nonna.
+  refs: 6
+- Одна́жды ба́бушка сказа́ла мне, что… Нет, подожди́те, я сби́лся.
+  it: Un giorno la nonna mi ha detto che… No, aspettate, mi sono confuso.
+  refs: 6
+- Ничего́, я сама́ договорю́: за то, что́бы ты в сле́дующий раз позвони́л, а не писа́л.
+  it: Non fa niente, lo finisco io: alziamo i bicchieri perché alla prossima tu telefoni e non scrivi.
+  refs: 6
+- Пра́вильно, он у вас хоро́ший, но с телефо́ном не расстаётся.
+  it: Ha ragione, il suo è un bravo ragazzo, ma non si stacca dal telefono.
+  refs: 2
+- Вот и диа́гноз: у ва́шего вну́ка то́же бо́ли, то́лько в па́льцах от клавиату́ры.
+  it: Ecco la diagnosi: anche suo nipote ha dolori, solo alle dita, per la tastiera.
+  refs: 5
+- Ла́дно, поня́л: сего́дня без ча́та, то́лько речь, торт и «здра́сьте».
+  it: Va bene, ho capito: oggi niente chat, solo il discorso, la torta e "salve".
+  refs: 1 6
+- Вот тепе́рь ты говори́шь как челове́к, без «)))» и без «щас». Спаси́бо, вну́чок.
+  it: Adesso parli come una persona, senza faccine e senza parole da chat. Grazie, nipote.
+  refs: 2
+
+notes.it:
+Questa settimana hai messo in ordine il registro, dal primo saluto al brindisi finale. Non ti serve ricordare tutte le parole: basta vedere a quale registro appartengono e perché la scena cambia tono quando cambia chi parla.
+Le sei tabelle che seguono riprendono solo esempi dei testi di questa settimana; quello che non compare in nessun testo è nella riga Completamento.
+
+1. Lo stesso senso in registri diversi (lezioni 1, 2). Il saluto cambia con il registro, e la stessa cosa si può dire in modi diversi.
+
+| Registro | Forma | Esempio dal testo | Lezione |
+|---|---|---|---|
+| parlato | здра́сьте | «Здра́сьте!» (frase 2) | 1 |
+| neutro, formale | здра́вствуйте | la vicina lo dice per intero, ogni volta (frase 17) | 1 |
+| neutro | сейча́с | «Сейча́с — жалюзи́.» (frase 33) | 2 |
+
+Completamento: «щас» è la forma parlata di «сейча́с» (Perfezionamento, lezione 61); «в настоя́щее вре́мя» è il registro d'ufficio per "al momento": nessun testo di questa settimana lo usa.
+
+2. Saluti, aperture e chiusure (lezioni 1, 2). Una lettera ha un inizio e una fine fissi, una chat no: anche così si riconosce il registro.
+
+| Formula | Dove | Lezione |
+|---|---|---|
+| «приве́т» | collega, in ufficio (frase 5) | 1 |
+| «До́брый день, колле́ги!» | mail del capo, a qualunque ora (frase 7) | 1 |
+| «Здоро́во!» | vicino tra uomini (frase 12) | 1 |
+| «Де́вочки, приве́т!)))» | chat dei genitori (frase 1) | 2 |
+| «Уважа́емая О́льга Петро́вна!» | apertura della lettera (frase 18) | 2 |
+| «С уваже́нием, Мари́на Серге́евна Кузнецо́ва» | chiusura della lettera (frase 30) | 2 |
+
+3. Auguri e complimenti (lezione 3). La carta d'auguri è un genere con le sue formule, e il registro si vede dal caso e dal tu o dal lei.
+
+| Costruzione | Esempio | Lezione |
+|---|---|---|
+| жела́ть + genitivo | «Жела́ем сча́стья, здоро́вья, успе́хов в рабо́те» (frase 10) | 3 |
+| жела́ть + infinito | «Жела́ем ей оста́ться тако́й же энерги́чной» (frase 18) | 3 |
+| от всей души́ | «от всей души́» (frase 7) | 3 |
+| с юбиле́ем | «с юбиле́ем» (frase 13) | 3 |
+| Уважа́емая / Дорога́я | «Дорога́я» — э́то всё-та́ки тепло́ (frase 6) | 3 |
+
+4. Particelle dell'argomentare e verbi con «-ся» (lezione 4). Nella discussione le particelle portano il tono, e i verbi con «-ся» del parlare dicono quanto si è andati avanti.
+
+| Particella o verbo | Esempio | Lezione |
+|---|---|---|
+| ведь | а ведь кто́-то из твои́х роди́телей (frase 1) | 4 |
+| ра́зве | Ра́зве ты когда́-нибудь ви́дел (frase 3) | 4 |
+| же | Ты же сам замеча́л (frase 13) | 4 |
+| ну | Ну что́ тут ска́жешь? (frase 5) | 4 |
+| -то | Неуже́ли кто́-то всерьёз (frase 7) | 4 |
+| разговори́ться, засиде́ться | разгово́рились, засиде́лись (frase 4) | 4 |
+| наговори́ться | Они́ наговори́лись на всю неде́лю (frase 5) | 4 |
+
+5. Parole del mestiere e parole semplici (lezione 5). Il verbale dice la cosa in forma impersonale; il medico, poi, la ripete con parole da tutti i giorni.
+
+| Registro professionale | Registro comune | Lezione |
+|---|---|---|
+| «жа́лобы на бо́ли в поясни́чной о́бласти» (frase 1) | «Спина́ боли́т, сил нет» (frase 15) | 5 |
+| «Диа́гноз: люмба́лгия» (frase 9) | «Спина́ у вас, голу́бчик, про́сто уста́ла» (frase 16) | 5 |
+| «Рекомендо́вано: поко́й, тепло́» (frase 11) | «э́то не волше́бство, а вре́мя и поко́й» (frase 20) | 5 |
+| «Назна́чено: нестеро́идный противовоспали́тельный препара́т» (frase 13) | «табле́тки обы́чные» (frase 20) | 5 |
+
+6. La cornice di un brindisi (lezione 6). Il brindisi ha una forma riconoscibile: apertura, presentazione, racconto, morale, e un finale che riprende il filo.
+
+| Parte | Esempio | Lezione |
+|---|---|---|
+| apertura | «Дороги́е друзья́!» (frase 1) | 6 |
+| presentazione | «Позво́льте мне» (frase 1) | 6 |
+| racconto | «Одна́жды в небольшо́й дере́вне жил стари́к-пова́р» (frase 4) | 6 |
+| morale | «Я хочу́, что́бы в твоём до́ме никогда́ не конча́лась еда́» (frase 24) | 6 |
+| formula del brindisi | «Так вы́пьем же за то, что́бы…» (frase 26) | 6 |
+| filo perso | «ой, подожди́те, я опя́ть потеря́л нить» (frase 26) | 6 |
+
+tasks:
+- Ли́дия Па́вловна, торт сего́дня не е́шьте: спина́ опя́ть заны́ет. Она́ у вас уста́ла, ей на́до отдыха́ть, а не пляса́ть. Танцу́йте потихо́ньку, то́лько без ва́льса с вну́ком!
+  task.it: Riscrivi nel registro parlato le tre battute del dottore (frasi 8, 10 e 12): stesso senso, sempre con «вы» ma senza parole da ufficio.
+  rubric.it: Il senso resta: niente torta oggi, riposo e ballo lento; il tono è parlato dall'inizio alla fine, con frasi brevi; «вы» resta e non c'è nessuna parola ufficiale come «рекоменду́ю» o «жа́лобы»; la battuta sul valzer con il nipote è conservata; la resa è di circa tre battute.

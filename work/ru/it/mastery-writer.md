@@ -291,3 +291,11 @@ Follow work/ru/it/REVIEW.md, with these changes for this course:
   <week>" at its end.
 
 Rules added after a week go below this line.
+
+## Rules added after week 1
+
+- Every reason and every act belongs to the speaker and the moment: no «а то» before a consequence that is not bad, no handwriting as the reason for handing a gift over, nobody who arrives twice, no toast that ends complete and then starts again. If a speaker loses the thread of the closing formula, that formula appears once, broken off, in the last line; the full «что́бы» + past stands earlier in a plain line («Я хочу́, что́бы ...»).
+- Numbers and forms: пя́теро / тро́е only with men or mixed groups (пять подру́г); stress the short passives (ска́зано) and the past of деться (не де́лись); never mark a one-vowel word (вальс); a name in a note is a name the text gives (name her in a line, or say "la collega").
+- A task model has the length the task says (count its words: no more than about a fifth over) and does every point of its own rubric: each fact the rubric names, the register, the joke or ending it asks for, ты or вы as asked (ты with a name and patronymic is odd: use вы).
+- Ex2 blanks: the Italian must leave one answer (от всей души́ / от всего́ се́рдца, вообще́-то / на са́мом де́ле, «юбиле́й» all fit a loose translation); blank the lesson's own forms, not easy words like вчера́ or сказа́л. Every exercise word is met in the three courses or the lesson (принима́ть, жа́ловаться were not).
+- Italian text: Cyrillic only inside «» (not и for "e", not a bare -ся or a name: Serëža); no nested «»; Russian has no vocative (друзья́ is a plural nominative); «юбиле́й» is not "giubileo" (say compleanno o anniversario tondo); never point to a later lesson of this course; revision tables pair true equivalents (диагноз ↔ the plain sentence that says the same), and every «(frase N)» is counted again after any edit.
