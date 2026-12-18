@@ -247,6 +247,11 @@ Italian→Spanish complete (Foundation, Perfectionnement, Mastery + books). Then
    content/ru/appendix-foundation.it.txt by Opus (116 index topics, 1122 words, 127 phrases); released as v1.19.1. A language is
    offered only once its Foundation has 100 lessons (MAREA_DRAFTS=1 shows drafts). Perfezionamento setup by Opus (plan of 70 lessons,
    perf-writer.md, model 001, stage "perfectionnement" in ru-it.json); its runner started 2026-12-18.
+   Perfezionamento (2026-12-18): 70 lessons, every week checked, then an Opus check of every Russian line
+   (work/ru/it/russian-check-perf.md; it also found that the Foundation check had wrongly made хо́лодно into холо́дно: restored),
+   merged; Italian book content/ru/appendix-perfectionnement.it.txt by Opus (417 grammar rows, 106 index topics, 253 phrases);
+   released as v1.19.2. Padronanza setup by Opus (work/ru/it/mastery.md, mastery-writer.md, models 001–002, stage "mastery",
+   a Mastery length curve in lengthen_check.py); its runner started 2026-12-18 (guard stage "ru-it mastery").
    Safety net: systemd user timer marea-guard (~/.config/systemd/user/marea-guard.{service,timer}, every 2 h and 10 min after boot)
    runs `resume.sh <stage>` for the stage named in ~/.config/marea-guard-stage when no runner is alive; the runner runs inside that
    service. Empty the stage file after v1.20.0.

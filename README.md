@@ -93,7 +93,9 @@ and an appendix with style and grammar, an index and the expressions). Russian
 v1.19.1 (100 lessons from A1 to B2 with translations and notes in Italian, a
 stress mark on every Russian word of two or more syllables, figured
 pronunciation respelled for Italian readers, and an appendix with the grammar,
-an index, the words and the expressions). French of
+an index, the words and the expressions) and, since v1.19.2, Perfectionnement
+complete (70 lessons from B2 to C1 and an appendix with the grammar, an index
+and the expressions). French of
 France for Spanish speakers has Foundation complete (100 lessons with
 translations and notes in Spanish, figured pronunciation respelled for Spanish
 readers, an introduction and an appendix with the grammar, a grammar index,
