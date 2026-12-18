@@ -269,3 +269,11 @@ Follow work/ru/it/REVIEW.md, with these changes for this course:
   writer.md, as a section "## Rules added after week <week>" at its end.
 
 Rules added after a week go below this line.
+
+## Rules added after week 1
+
+- Make every scene's facts and times add up, and keep the last line a real surprise: lesson 5 had Natasha walk away from the entrance while her husband waited at that entrance (she must come out and meet the car), and "two hours, then one more hour" did not reach midnight from seven o'clock. Write the clock first (7, +5 hours = midnight; he waits two hours before she leaves), then the lines.
+- Check the logic of each reply before the notes: lesson 3 had «Тогда́ тем бо́лее не сверли́те» after "I am hurrying to finish", «Како́й ремо́нт?» after "I will finish the renovation", and the same question asked twice («Ну а что тако́е?» then «А вам како́е де́ло»). One question, one answer, and a reproach that follows from the line before.
+- Grammar and stress slips: «Каза́нь» is feminine («сама́», not «сам»); «ве́чера» is the genitive, the plural is «вечера́»; «два сви́тера» (singular stress, not «свитера́»); «оде́ть / надеть»: «одела́», «надела́» in the feminine; «в дверя́х» (not «двера́х»); «по» takes the dative («по ней», «по у́лице»), never the prepositional; «учи́ть» is also "imparare a memoria", not only "insegnare". Name the real case of every form a note quotes.
+- Back references: cite the lesson that really teaches the point (comparatives are Fondamenti 59, not 57; «неё» is 30; «дома́» has no note in 43, so give no number). In `it:` lines and Italian free text never put «» around an Italian word or a quotation, and never leave an English word ("blanks", "Practice"): write "spazi da riempire", "Pratica".
+- The plan's Language forms must stand in text lines, not only in notes (lesson 4: «каза́нец / казаня́нка / каза́нцы» needed «Каза́нцы» in a line); a speaker's «ты» or «вы» fits the relation (a guest and his friend: «Тебе́ не жа́рко?»), and every line's voice letter matches who speaks it. Exercises use words met in a dialogue or the lesson's notes: no «кран», «течёт», «заво́д», «по́чта» out of nowhere, and ex2 never blanks a word where two verbs fit the Italian equally.
