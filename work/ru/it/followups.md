@@ -6,3 +6,4 @@
 - ru Foundation 81: «сме́таной» → «смета́ной» (book writer), 2026-12-18. Lesson 52 «полвторо́го — э́то два три́дцать» is the character's mistake, corrected by the next line: kept.
 - ru Perfezionamento 51: «Па́лата» → «Пала́та» (text and note 9), 2026-12-18 (week 9 review).
 - ru Perfezionamento 4: «к чаю́» → «к ча́ю», 2026-12-18 (Mastery setup).
+- ru Foundation: the Opus check had turned хо́лодно into холо́дно (38, 49, 55, 57, 77, 89 and the book); restored хо́лодно, the standard stress, 2026-12-18 (found by the Perfezionamento check).
