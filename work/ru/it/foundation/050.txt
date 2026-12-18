@@ -1,0 +1,90 @@
+course: ru
+stage: foundation
+bases: it
+
+== 50 A2
+numeral: Пятидеся́тый уро́к
+numeral.pron.it: pitidi*ssia*tyi u*rok*
+title: Собесе́дование
+title.it: Il colloquio
+
+voices: f m f m f m f m f m f m f m f m
+dialogue:
+- Здра́вствуйте! Проходи́те, пожа́луйста.
+  it: Buongiorno! Prego, entri.
+  pron.it: … praχa*di*ti …
+- Здра́вствуйте! Я сего́дня пришёл на собесе́дование в ваш магази́н. Спаси́бо.
+  it: Buongiorno! Oggi sono venuto per il colloquio nel suo negozio. Grazie.
+  pron.it: … nassabi*ssie*davaniie …
+- Сади́тесь, пожа́луйста. Расскажи́те о себе́.
+  it: Si sieda, prego. Mi parli di sé.
+  pron.it: sa*di*tis' … raska*žy*ti assi*bie*
+- Я о́чень люблю́ кни́ги. Я чита́ю ка́ждый день, и до́ма, и в метро́, и в па́рке.
+  it: Amo moltissimo i libri. Leggo ogni giorno, a casa, in metro e al parco.
+  pron.it: … liu*bliu* *kni*ghi …
+- У вас есть о́пыт?
+  it: Ha esperienza?
+  pron.it: … *o*pyt
+- Да. Я чита́ю уже́ два́дцать лет, и мне э́то о́чень нра́вится.
+  it: Sì. Leggo da vent'anni, e mi piace moltissimo.
+- Я име́ю в виду́ о́пыт рабо́ты в магази́не.
+  it: Intendo l'esperienza di lavoro in un negozio.
+  pron.it: … i*mie*iu vvi*du* …
+- Нет, в магази́не я не рабо́тал. Но я о́чень бы́стро учу́сь.
+  it: No, in un negozio non ho mai lavorato. Ma imparo in fretta.
+  pron.it: … *by*stra u*cius'*
+- Хорошо́. Каки́е кни́ги вам нра́вятся?
+  it: Bene. Quali libri le piacciono?
+- Мне нра́вятся все. Я чита́ю и но́вые, и больши́е, и ма́ленькие.
+  it: Mi piacciono tutti. Leggo libri nuovi, grandi e piccoli.
+  pron.it: … *ma*lin'kiie
+- Ого́! Тогда́ вы, наве́рное, зна́ете все но́вые кни́ги?
+  it: Accidenti! Allora immagino che conosca tutte le novità?
+- Не все. Но их мно́го, а я чита́ю ка́ждый день.
+  it: Non tutte. Ma sono tante, e io leggo ogni giorno.
+- Вы мо́жете рабо́тать ка́ждый день?
+  it: Può lavorare ogni giorno?
+- Коне́чно. Я ка́ждый день свобо́ден, и днём, и ве́чером.
+  it: Certo. Sono libero ogni giorno, di giorno e di sera.
+- Отли́чно. Каки́е кни́ги вы бу́дете продава́ть?
+  it: Benissimo. Quali libri venderà?
+  pron.it: … prada*vat'*
+- Продава́ть? Я ду́мал, я бу́ду их чита́ть.
+  it: Vendere? Pensavo di leggerli io!
+
+notes.it:
+1. «Проходи́те, пожа́луйста»: entri, prego. Non è un ordine: l'imperativo imperfettivo, in «-ите», invita con gentilezza e senza chiedere una cosa precisa. «Сади́тесь» (nella battuta dopo) segue lo stesso schema.
+2. «Сади́тесь, пожа́луйста. Расскажи́те о себе́»: i due imperativi hanno aspetti diversi. «Сади́тесь» invita, è imperfettivo; «Расскажи́те» è perfettivo e chiede una cosa sola, un racconto da fare una volta. «О себе́» vuol dire "di sé": «о» vuole il preposizionale, e «себе́» è la forma del preposizionale di «себя́».
+3. «У вас есть о́пыт?»: ha esperienza? Il russo non ha il verbo avere: si dice «у вас есть», letteralmente "presso di voi c'è", come «у меня́ есть» (lezione 10). Qui «вы» è il lei, e il verbo, quando c'è, va al plurale.
+4. «Я чита́ю уже́ два́дцать лет»: leggo da vent'anni. Con «уже́» e il presente si dice un'azione iniziata nel passato e ancora in corso, come in italiano ("leggo da vent'anni"). Il «лет» dopo «два́дцать» è una forma speciale: ne parleremo più avanti.
+5. «Я име́ю в виду́»: letteralmente "ho in vista", cioè "intendo". È un'espressione fissa, che si usa per precisare quello che si voleva dire.
+6. «Нет, в магази́не я не рабо́тал. Но я о́чень бы́стро учу́сь»: «рабо́тал» è il passato maschile di «рабо́тать» (lezione 12): il genere si sente dalla fine. Il «-сь» di «учу́сь» è il «-ся» dei verbi con la particella attaccata, come «сади́тесь»: resta sempre alla fine della forma.
+7. «Каки́е кни́ги вы бу́дете продава́ть?»: «бу́дете» più l'infinito imperfettivo «продава́ть» dice l'azione in generale: venderà. Il perfettivo sarebbe una vendita sola.
+8. «Я ду́мал, я бу́ду их чита́ть»: «ду́мал» è il passato maschile di «ду́мать» (lezione 42): lo dice un uomo, e il genere si sente nella fine. «Бу́ду чита́ть» è il futuro imperfettivo della lezione 17.
+
+ex1:
+- Я бу́ду рабо́тать ка́ждый день.
+  it: Lavorerò ogni giorno.
+- Я уже́ прочита́л кни́гу.
+  it: Ho già letto il libro.
+- Мне нра́вятся все кни́ги.
+  it: Mi piacciono tutti i libri.
+- У меня́ есть о́пыт.
+  it: Ho esperienza.
+- Ого́! Э́то о́чень хорошо́.
+  it: Accidenti! È davvero molto bene.
+
+ex2:
+- [Сади́тесь], пожа́луйста.
+  it: Si sieda, per favore.
+- Я чита́ю [уже́] два́дцать лет.
+  it: Leggo da vent'anni.
+- Расскажи́те [о себе́].
+  it: Mi parli di sé.
+- Каки́е кни́ги вы [бу́дете] продава́ть?
+  it: Quali libri venderà?
+- У вас [есть] о́пыт?
+  it: Ha esperienza?
+
+aside.it:
+Da oggi comincia la seconda ondata. Ogni giorno, prima o dopo la lezione nuova, ripassa quella che ti tocca: oggi la 1, domani la 2, e così via. Leggi il dialogo in italiano, di' ad alta voce ogni frase in russo, poi scopri la soluzione e confronta.
