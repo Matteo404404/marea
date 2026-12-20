@@ -37,7 +37,7 @@ if TOKEN.exists():
 
 
 def agent(prompt, model, log):
-    for _ in range(10):
+    for _ in range(30):
         r = subprocess.run(["claude", "-p", prompt, "--model", model, "--permission-mode", "bypassPermissions"],
                            cwd=REPO, capture_output=True, text=True, env=ENV)
         out = r.stdout + r.stderr
@@ -45,7 +45,8 @@ def agent(prompt, model, log):
             f.write(f"--- {time.strftime('%m-%d %H:%M')} exit {r.returncode}\n{out}\n")
         if r.returncode == 0:
             return out
-        time.sleep(1800 if "limit" in out.lower() else 120)  # usage limit or transient failure
+        # usage limit; network down (it has lasted hours); other transient failure
+        time.sleep(1800 if "limit" in out.lower() else 600 if "reach the API" in out else 120)
     raise RuntimeError(f"agent failed: {log}")
 
 
