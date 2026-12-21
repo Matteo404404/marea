@@ -91,7 +91,7 @@ Fondamenti N and Perf N are the lessons it goes back to):
 |---|---|---|
 | Register: the functional styles (разгово́рный, нейтра́льный, официа́льно-делово́й, нау́чный, публицисти́ческий, худо́жественный) and their shifts | 1, 2, 3, 5, 18, 36, 37, 39, 43, 44, 45, 71 | 7, 21, 42, 49, 77 |
 | Spoken Russian: reductions, particles, fillers, response words, address, self-repair | 1, 4, 20, 27, 53, 78, 79, 81, 82, 83 | 7, 21, 84 |
-| Aspect nuances: promise and reality, the annulled result, бы́вало + perfective future, the narrative present, aspect in correction, in polite and rude requests, in negation | 9, 11, 22, 24, 27, 57, 60, 87 | 14, 28, 63, 91 |
+| Aspect nuances: promise and reality, the annulled result, быва́ло + perfective future, the narrative present, aspect in correction, in polite and rude requests, in negation | 9, 11, 22, 24, 27, 57, 60, 87 | 14, 28, 63, 91 |
 | Participial syntax: participle and gerund phrases, their place and commas, the literary period, participles of documents and science | 25, 26, 31, 40, 41, 44, 74 | 28, 35, 42, 49 |
 | Word order and emphasis: theme and rheme, the new item last, inversion in speech, verse and folk tale, emphatic particles | 4, 15, 22, 58, 64, 68 | 21, 28, 63, 70 |
 | Word formation in depth: prefixes with -ся (нае́сться, разговори́ться), compounds and abbreviations, abstract nouns, slang suffixes, loans, old roots | 4, 16, 24, 29, 38, 53, 89, 92, 94 | 7, 28, 35, 56, 91, 98 |
@@ -134,7 +134,7 @@ sentence about Perfezionamento's wave above), the style and grammar appendix
 
 ## Lessons
 
-## Week 1 · Стиль и ре́гистр: от ку́хни до канцеля́рии (register)
+## Week 1 · Стиль и реги́стр: от ку́хни до канцеля́рии (register)
 
 ### 1 · C1 · essay · 26 items · ~340 words · Здра́сьте (Salve)
 - Text: written (the model). One man's day counted in greetings: the
@@ -318,7 +318,7 @@ sentence about Perfezionamento's wave above), the style and grammar appendix
   spoken register; the implicature visible).
 
 ### 12 · C1 · feuilleton · 27 items · ~391 words · Спра́вка (Il certificato)
-- Text: a feuilleton (фелье́тон, the satirical newspaper genre of the
+- Text: a feuilleton (фельето́н, the satirical newspaper genre of the
   Soviet press) about a pensioner whom an invented office asks for a
   certificate that he is alive (спра́вка о том, что он жив) to keep a
   payment; the office accepts it only from the person himself; he comes in
@@ -368,7 +368,7 @@ sentence about Perfezionamento's wave above), the style and grammar appendix
   compulsory everywhere since 2009). The custom: a first-year girl rings
   the bell sitting on a graduate's shoulder. Last line: «А тепе́рь —
   звоно́к. Для вас он звени́т в после́дний раз, а для неё — в пе́рвый.»
-- Language: rhetorical devices and their Russian names (анафо́ра, антите́за,
+- Language: rhetorical devices and their Russian names (ана́фора, антите́за,
   града́ция, ритори́ческий вопро́с); пусть + verb in the solemn style
   (Fondamenti 60); the vocative address «Дороги́е выпускники́!»; the new
   item last for emphasis (Perf 64).
@@ -380,7 +380,7 @@ sentence about Perfezionamento's wave above), the style and grammar appendix
 ### 16 · C1 · advert · 27 items · ~408 words · Вид на лес (Vista sul bosco)
 - Text: an advert for a new residential complex, ЖК «Сосно́вый бор»
   («евродву́шка», «в ша́говой досту́пности», «пре́миум-класс»,
-  «эколо́гичный», «закры́тая террито́рия», «вид на лес»), then the same text
+  «экологи́чный», «закры́тая террито́рия», «вид на лес»), then the same text
   annotated by a sceptic, sentence by sentence. Last line: the view of the
   forest is from the twenty-fifth floor, beyond the motorway, «е́сли встать
   на подоко́нник».
@@ -442,7 +442,7 @@ sentence about Perfezionamento's wave above), the style and grammar appendix
 
 ### 20 · C1 · column · 28 items · ~425 words · Да нет, наве́рное (Sì no, forse)
 - Text: a columnist (f) on the Russian art of refusing without saying no
-  («Я поду́маю», «Посмо́трим», «Ну, не зна́ю», «Как-нибу́дь пото́м», «Е́сли
+  («Я поду́маю», «Посмо́трим», «Ну, не зна́ю», «Ка́к-нибудь пото́м», «Е́сли
   бу́дет вре́мя», and «Да нет, наве́рное», which is a no) and of agreeing
   without saying yes («Ну, дава́й», «Мо́жно», «Почему́ бы и нет»). Last line:
   she sends the column to her editor, who answers: «Посмо́трим.»
@@ -488,27 +488,27 @@ sentence about Perfezionamento's wave above), the style and grammar appendix
   pay. Last line: in the end everyone walks the corridor in the dark,
   «зато́ по справедли́вости».
 - Language: skaz: the narrator's spoken syntax (ну, зна́чит, тут он и
-  говори́т), official words in a plain mouth (собра́ние, вопро́с, гражда́не,
+  говори́т), official words in a plain mouth (собра́ние, вопро́с, гра́ждане,
   места́ о́бщего по́льзования); Zoshchenko named in a note as the master of
   the genre, by name only.
 - Notes: 12–15.
 - Tasks: retell the story in neutral modern Russian, about 100 words
   (rubric: facts kept; no skaz features left; the ending's irony kept).
 
-### 24 · C1 · memoir · 28 items · ~442 words · Бы́вало (Capitava)
+### 24 · C1 · memoir · 28 items · ~442 words · Быва́ло (Capitava)
 - Text: summers at the grandmother's dacha remembered: the smell of currant
   leaves, the Saturday bathhouse, the radio in the evening, the
-  gooseberries; the grandmother's habits told with бы́вало («Бы́вало,
+  gooseberries; the grandmother's habits told with быва́ло («Быва́ло,
   вста́нет в пять, пойдёт на огоро́д ...»). Ends plainly: the dacha was sold;
   the currant bush still grows by the fence, and the narrator saw it from
   the train.
-- Language: the past of habit: бы́вало + perfective future (бы́вало,
+- Language: the past of habit: быва́ло + perfective future (быва́ло,
   придёт и ся́дет) against the imperfective past (приходи́ла, сади́лась);
-  saturative prefixes of childhood (набе́гаться, наку́паться, наи́граться);
+  saturative prefixes of childhood (набе́гаться, накупа́ться, наигра́ться);
   sensory words (па́хнуть + instrumental, шурша́ть, скрипе́ть).
 - Notes: 12–15.
 - Tasks: write about 150 words about a place you remember, with two
-  sentences with бы́вало (rubric: бы́вало + perfective future right;
+  sentences with быва́ло (rubric: быва́ло + perfective future right;
   sensory detail; past tenses consistent).
 
 ### 25 · C1 · flash fiction · 28 items · ~446 words · Одно́й фра́зой (In una frase)
@@ -558,10 +558,10 @@ sentence about Perfezionamento's wave above), the style and grammar appendix
 
 ### 28 · C2 · revision · 26 items · Повторе́ние (Ripasso)
 - Text: New Year's Eve: three generations tell stories at the table: a
-  grandfather's memory with бы́вало, a mother's story in the present, a
+  grandfather's memory with быва́ло, a mother's story in the present, a
   teenager's one-sentence story (refs 22–27).
 - Sections: 1 the narrative present; 2 aspect in narration (table:
-  background, events); 3 бы́вало + perfective future; 4 participle and
+  background, events); 3 быва́ло + perfective future; 4 participle and
   gerund phrases and their commas (table); 5 free indirect speech; 6 skaz.
 - Task: tell a story with a twist in about 200 words (rubric: one tense
   line; aspect right; the twist prepared and kept to the end).
@@ -705,7 +705,7 @@ sentence about Perfezionamento's wave above), the style and grammar appendix
 ### 38 · C2 · dialogue · 28 items · ~450 words · Зо́на ро́ста (Margini di crescita)
 - Text: an annual review at an invented IT company: the manager's (f)
   corporate jargon («зо́на ро́ста», «вы́йти из зо́ны комфо́рта», «дава́й
-  синхронизи́руемся», «фидба́к», «дедла́йн», «пофи́ксить», «клю́чевые
+  синхронизи́руемся», «фидба́к», «дедла́йн», «пофи́ксить», «ключевы́е
   показа́тели») and what each side means; the employee (m) translates it
   for himself. Last line: he asks for feedback on her; she answers «Дава́й
   э́то обсу́дим на сле́дующей встре́че».
@@ -873,7 +873,7 @@ sentence about Perfezionamento's wave above), the style and grammar appendix
 - Task: write a conference abstract of about 100 words (rubric: aim,
   material, result; hedges; impersonal register).
 
-## Week 8 · Ру́сский на всех широта́х (the varieties)
+## Week 8 · Ру́сский на всех широ́тах (the varieties)
 
 ### 50 · C2 · dialogue · 28 items · ~450 words · Поре́брик (Il cordolo)
 - Text: a Muscovite (m) visits a friend in Petersburg (f); they argue over
@@ -903,8 +903,8 @@ sentence about Perfezionamento's wave above), the style and grammar appendix
 - Tasks: describe your own accent or dialect in Russian, about 100 words
   (rubric: two features named; an example of each; neutral register).
 
-### 52 · C2 · radio · 28 items · ~450 words · Було́чная (La panetteria)
-- Text: a radio programme on pronunciation: the old Moscow norm (було́чная
+### 52 · C2 · radio · 28 items · ~450 words · Бу́лочная (La panetteria)
+- Text: a radio programme on pronunciation: the old Moscow norm (бу́лочная
   and коне́чно said with шн; коне́чно and ску́чно are still said so today),
   the southern fricative г of the Don and Kuban, the "television norm",
   who sounds how to whom; listeners call in. Ends with a listener's
@@ -918,7 +918,7 @@ sentence about Perfezionamento's wave above), the style and grammar appendix
 
 ### 53 · C2 · dialogue · 30 items · ~450 words · Кринж (Il cringe)
 - Text: a grandmother (f) asks her grandson (m) to explain his messages:
-  кринж, краш, рофл, вайб, и́зи, чи́лить, агри́ться, и́мба, соря́н; their
+  кринж, краш, рофл, вайб, и́зи, чи́лить, а́гриться, и́мба, соря́н; their
   sources (English, games) and how Russian grammar takes them in. Last
   line: she writes to her friend that the new neighbour is «краш», and the
   grandson: «Ба, э́то кринж.»
@@ -995,7 +995,7 @@ sentence about Perfezionamento's wave above), the style and grammar appendix
   1834.)
 - Language: folk-tale formulas and word order (verb first: жил-был, пошёл
   Ива́н); the number three; fixed epithets with short adjectives (до́брый
-  мо́лодец, кра́сна деви́ца, си́не мо́ре); parody: high form, low matter.
+  мо́лодец, кра́сна де́вица, си́не мо́ре); parody: high form, low matter.
 - Notes: 13–16.
 - Tasks: write the opening of a fairy tale about the metro, about 100
   words (rubric: three formulas; verb-first order; the parody's contrast).
@@ -1016,7 +1016,7 @@ sentence about Perfezionamento's wave above), the style and grammar appendix
 - Text: a sketch: a man calls his internet provider; the voice robot
   answers «Я вас не по́нял. Переформули́руйте вопро́с»; he tries every
   register, polite, official, rude. Last line: at last a human operator
-  answers him: «Я вас не по́няла. Переформули́руйте вопро́с.»
+  answers him: «Я вас не поняла́. Переформули́руйте вопро́с.»
 - Language: the ladder of a request (Не могли́ бы вы ..., Прошу́ ..., Да
   сде́лайте же!); polite and rude imperatives and their aspect (Perf 33).
 - Notes: 13–16.
@@ -1038,7 +1038,7 @@ sentence about Perfezionamento's wave above), the style and grammar appendix
 
 ### 62 · C2 · satire · 28 items · ~450 words · Пли́тка (Le piastrelle)
 - Text: satirical news in news register: the invented town of Ве́рхние
-  Лопу́хи replaces the pavement tiles laid last year with "identical but
+  Лопухи́ replaces the pavement tiles laid last year with "identical but
   newer" tiles, and plans the same for next year; quotes from an invented
   official and residents. Last line: the old new tiles will go to the next
   district, to replace its former new ones.
@@ -1080,7 +1080,7 @@ sentence about Perfezionamento's wave above), the style and grammar appendix
 - Text: the Silver Age of Russian poetry, from the 1890s to the early
   1920s: the Symbolists (Блок, «Ночь, у́лица, фона́рь, апте́ка», 1912, a few
   words), the Acmeists (Гумилёв, Ахма́това, Мандельшта́м, by name and title
-  only), the Futurists (Маяко́вский and his "ladder" lines, лесе́нка),
+  only), the Futurists (Маяко́вский and his "ladder" lines, ле́сенка),
   Цвета́ева; sound and image. Ends plainly.
 - Language: words of poetry (стихотворе́ние, строфа́, строка́, ри́фма,
   о́браз, зву́копись); the nominal sentence of verse; Perf 67 for стихи́ and
@@ -1142,7 +1142,7 @@ sentence about Perfezionamento's wave above), the style and grammar appendix
 - Task: write a short poem in any form of the week (rubric: the form kept;
   stress right; one image).
 
-## Week 11 · Пу́блицистика (the press and argument)
+## Week 11 · Публици́стика (the press and argument)
 
 ### 71 · C2 · editorial · 28 items · ~450 words · Лёд тро́нулся (Il ghiaccio si è rotto)
 - Text: an editorial of an invented city paper on a courtyard car park that
@@ -1352,7 +1352,7 @@ sentence about Perfezionamento's wave above), the style and grammar appendix
 ### 89 · C2 · essay · 28 items · ~450 words · По́шлость (La pošlost')
 - Text: Russian words an Italian translates with difficulty, beyond Perf 54
   (тоска́, ую́т, быт, аво́сь named and pointed back): по́шлость (Nabokov's
-  pages on it in his book on Gogol named), ха́мство, на́дрыв, у́даль,
+  pages on it in his book on Gogol named), ха́мство, надры́в, у́даль,
   раздо́лье. Last line: the essayist tries to explain по́шлость with an
   example and sees that the example is itself по́шлый.
 - Language: culture-bound words and their families (по́шлый, хам, хами́ть,
@@ -1400,7 +1400,7 @@ sentence about Perfezionamento's wave above), the style and grammar appendix
 - Text: a letter in the manner of the 1840s: an invented Russian painter
   living in Rome writes to his brother in Petersburg about light, models,
   money and Roman winters; older formulas in modern spelling (Любе́зный
-  брат, сей, ны́не, весьма́, и́бо, да́бы, покорне́йше прошу́, оста́юсь ваш
+  брат, сей, ны́не, весьма́, и́бо, да́бы, поко́рнейше прошу́, остаю́сь ваш
   ...). Gogol, who wrote much of «Мёртвые ду́ши» in Rome, named in a note;
   no meeting with him invented. Ends with the closing formula.
 - Language: older forms and formulas of the 19th-century letter (сей, о́ный,
@@ -1412,7 +1412,7 @@ sentence about Perfezionamento's wave above), the style and grammar appendix
 ### 94 · C2 · essay · 28 items · ~450 words · Са́льдо и либре́тто (Saldo e libretto)
 - Text: how Russian took in words: Dutch under Peter I (верфь, га́вань,
   руль, матро́с), French in the 19th century (пляж, пальто́, тротуа́р,
-  абажу́р), Italian in music, banking and food (о́пера, а́рия, тено́р,
+  абажу́р), Italian in music, banking and food (о́пера, а́рия, те́нор,
   либре́тто; ка́сса, са́льдо, не́тто, бру́тто, банкро́т, from "banca rotta";
   вермише́ль, макаро́ны; газе́та goes back to "gazzetta"); English today.
   Ends with an Italian word the essayist met where she did not expect it.

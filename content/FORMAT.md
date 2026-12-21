@@ -110,7 +110,10 @@ none, except a preposition or не that takes the word's stress (на́ пол, 
 reader only: the app removes it from the text it gives the voice, and
 ignores it when it compares typed answers, exercise 2 blanks, searches and
 what speech recognition heard. `work/tools/figure_ru.py` writes the
-`pron.it:` lines from the marked text and refuses a word without its mark.
+`pron.it:` lines from the marked text and refuses a word without its mark;
+`work/tools/stress_ru.py` checks every mark against a stress dictionary
+(`--fix` corrects, `--context` compares homographs with a model). Never mark
+a doubtful word from memory: `--say 'сло́во'` gives its stress.
 
 ## Checking
 

@@ -588,7 +588,7 @@ expressions, with more texts without speakers.
 
 ### 29 · A2 · 15 lines · ~108 words · Дава́й погуля́ем! (Facciamo una passeggiata!)
 - Scene: a couple (f, m) on a Sunday. «Дава́й погуля́ем в па́рке!» «Дождь
-  идёт.» «Ну и что? Возьмём зонт.» «Хорошо́. А пото́м?» «Пото́м поси́дим в
+  идёт.» «Ну и что? Возьмём зонт.» «Хорошо́. А пото́м?» «Пото́м посиди́м в
   кафе́.» «А пото́м?» «Пото́м пое́дем домо́й и посмо́трим фильм.» Twist:
   «Тогда́ дава́й сра́зу посмо́трим фильм. Парк и кафе́ — в фи́льме.»
 - Grammar: explained: дава́й / дава́йте + the perfective's "we" form
@@ -721,11 +721,11 @@ expressions, with more texts without speakers.
 ### 37 · A2 · 16 lines · ~120 words · Инстру́кция (Le istruzioni)
 - Scene: two flatmates (m, f) assemble a bookcase. «Ты не зна́ешь, где
   ма́ленькая дета́ль?» «Не зна́ю. Посмотри́ в инстру́кции.» «Здесь не
-  напи́сано, ну́жна ли она́.» ... At the end the bookcase stands. Twist:
+  напи́сано, нужна́ ли она́.» ... At the end the bookcase stands. Twist:
   «Гото́во! Но одна́ дета́ль оста́лась.» «Зна́чит, она́ была́ ли́шняя.»
   «И́ли шкаф сейча́с упадёт.»
 - Grammar: explained: ли for "if / whether" in indirect questions (не
-  зна́ю, ну́жна ли она́: never е́сли, which is "if" of conditions); ну́жен
+  зна́ю, нужна́ ли она́: never е́сли, which is "if" of conditions); ну́жен
   / нужна́ / ну́жно (needed: a short adjective); пере- (redo: переде́лать)
   as a first non-motion prefix.
 - Words: шкаф, дета́ль, инстру́кция, ну́жен, ли́шний, упа́сть,
@@ -811,14 +811,14 @@ expressions, with more texts without speakers.
 
 ### 43 · A2 · 16 lines · ~128 words · Вы́играл! (Ha vinto!)
 - Scene: a man (m) tells his wife (f) he has won a prize at a company
-  quiz. «Я вы́играл!» «Что?» «Пое́здку на дво́их на мо́ре!» «Когда́?» «Мы
+  quiz. «Я вы́играл!» «Что?» «Пое́здку на двои́х на мо́ре!» «Когда́?» «Мы
   вы́летим в пя́тницу.» «В пя́тницу я рабо́таю.» He reads the details: a
   week on the Black Sea. Twist: «Ничего́. Пое́ду с ма́мой.» «С твое́й
   ма́мой?» «Нет, с твое́й. Она́ уже́ собрала́ чемода́н.»
 - Grammar: explained: вы- (out, and doing something through: вы́йти,
   вы́играть, вы́пить, вы́учить; the stress always on вы́ in the
   perfective); ста́ло + dative state (мне ста́ло лу́чше: seen if used).
-- Words: вы́играть, пое́здка, на дво́их, вы́лететь, верну́ться, чемода́н,
+- Words: вы́играть, пое́здка, на двои́х, вы́лететь, верну́ться, чемода́н,
   Чёрное мо́ре. F: none.
 - Sounds: вы́-: a stressed prefix.
 - Culture: the Black Sea resorts, Sochi (name only).
@@ -1144,7 +1144,7 @@ expressions, with more texts without speakers.
 
 ### 64 · B1 · 17 lines · ~152 words · Добро́ пожа́ловать! (Benvenuti!)
 - Scene: arrivals: a driver (m) with a name sign meets a businesswoman (f)
-  after a delay. «Наш рейс заде́ржали на три часа́. Вы жда́ли?» «Ничего́,
+  after a delay. «Наш рейс задержа́ли на три часа́. Вы жда́ли?» «Ничего́,
   я ждал.» «Мы вы́летели из Ри́ма в де́сять, а прилете́ли в два.» They
   walk out, he carries her case, he looks around the car park. Twist: «Вы
   так до́лго жда́ли...» «Да. Так до́лго, что тепе́рь не по́мню, где
@@ -1153,7 +1153,7 @@ expressions, with more texts without speakers.
   улете́ть); на + accusative for a delay (опозда́ть на час, заде́ржан на
   три часа́); заде́ржан, закры́т (short passive forms: seen since lesson
   4, a first explanation).
-- Words: рейс, заде́ржать, вы́лететь, прилете́ть, табли́чка, чемода́н,
+- Words: рейс, задержа́ть, вы́лететь, прилете́ть, табли́чка, чемода́н,
   води́тель, добро́ пожа́ловать. F: none.
 - Sounds: none.
 - Culture: none.
@@ -1404,7 +1404,7 @@ expressions, with more texts without speakers.
   having done; set against the present gerund (lesson 74: while doing);
   the proverb «Пе́рвый блин ко́мом».
 - Words: блин, мука́, яйцо́, доба́вить, смеша́ть, сковорода́, печь,
-  получа́ться, сме́тана, варе́нье. F: none.
+  получа́ться, смета́на, варе́нье. F: none.
 - Sounds: none.
 - Culture: Maslenitsa (Ма́сленица), the week of blini before Lent.
 
@@ -1422,9 +1422,9 @@ expressions, with more texts without speakers.
 - Sounds: none.
 - Culture: none.
 
-### 83 · B2 · 16 lines · ~155 words · Подаро́к к юбиле́ю (Il regalo per il compleanno tondo)
+### 83 · B2 · 16 lines · ~155 words · Пода́рок к юбиле́ю (Il regalo per il compleanno tondo)
 - Scene: two colleagues (f, m) choose a gift for their boss's sixtieth
-  birthday. «Чита́я его́ стра́ницу, я по́нял, что он лю́бит ры́бу.»
+  birthday. «Чита́я его́ страни́цу, я по́нял, что он лю́бит ры́бу.»
   «Слу́шая его́ ка́ждый день, я поняла́, что он лю́бит говори́ть.» They go
   through ideas. Twist: «Подари́м ему́ микрофо́н.» «И у́дочку. Пусть
   выбира́ет: говори́ть и́ли лови́ть ры́бу.»

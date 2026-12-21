@@ -232,9 +232,40 @@ Besides reading files and grep, only these:
 - `python3 -I work/tools/figure_ru.py --say "фра́за"` (lessons 51, 52, 54
   only)
 - the Latin-letter grep and the stress check of perf-writer.md, "Commands
-  you may run", with the same allowed hits.
+  you may run", with the same allowed hits (and a compound with ё stressed
+  elsewhere: трёхсо́т, трёхэта́жный).
+- `python3 -I work/tools/stress_ru.py work/ru/it/mastery/NNN.txt`, the
+  stress dictionary, with `--fix`, `--unknown` or `--say 'сло́во'` (section
+  "The stress dictionary").
 
 No git, no cargo, nothing outside your own lesson files.
+
+## The stress dictionary
+
+Lessons 1–49 had more than 700 wrong stresses that neither the writers nor
+the reviewers saw (быва́ло, снача́ла, се́мьдесят, напи́сано, томо́в, Михаи́л),
+so never mark a word from memory when in doubt.
+
+- `--say 'написано'` gives the stress of one form. After writing a lesson
+  run `--fix` on it: it corrects every word that has only one right stress.
+  Then run the command without options and settle what it prints; only a
+  stress quoted as wrong beside the right one may stay («звони́т», а не
+  «зво́нит»).
+- `--unknown` lists the words the dictionary lacks (names, diminutives,
+  compounds, misspelt words): check each one by its parts, or replace it.
+- The dictionary accepts both words of a homograph pair. Decide by grammar:
+  - genitive singular or plural: after два, три, четы́ре, о́ба, о́бе the
+    genitive singular (четы́ре сло́ва, четы́ре строфы́, о́бе реки́), то́чной
+    цены́ нет; in the plural ли́ца, места́, слова́, све́чи, со́сны, тру́бы,
+    чи́сла, це́ны, пироги́;
+  - the locative in -у́ stands only after в and на (в лесу́, на берегу́, на
+    полу́, в шкафу́); the dative does not have it (по ле́су, по бе́регу, по
+    по́лу, к шка́фу);
+  - сто́ит (is worth) / стои́т (stands); до́ма (at home) / дома́ (houses); в
+    душе́ (in the soul) / в ду́ше (in the shower); о́тзыв (review), о́рган
+    (body), мо́лча, ко́ротко, часы́ ти́кают, от ча́са до двух;
+  - present or imperative: вы отно́ситесь, вы смо́трите / относи́тесь!,
+    смотри́те!
 
 ## Checks before you finish
 
@@ -243,6 +274,7 @@ No git, no cargo, nothing outside your own lesson files.
 - `extra_checks.py` on all the course's files reports no repeated title
   (the revision lessons' «Повторе́ние» excepted) and no dialogue line
   repeated in another lesson.
+- The stress dictionary prints nothing, and you checked its `--unknown` words.
 - The stress check and the Latin-letter grep: nothing but the allowed hits,
   in the text, exercises, task models and Russian quoted in notes and
   tables.
@@ -285,7 +317,10 @@ Follow work/ru/it/REVIEW.md, with these changes for this course:
   4–5 point rubric; the revision text is a new scene whose `refs:` point to
   lessons that really hold its words or devices, and its tables quote lines
   as they stand; verse counts and metres hold; no Italian word in a Russian
-  line; the stress check and the Latin-letter grep give only allowed hits.
+  line; the stress check and the Latin-letter grep give only allowed hits;
+  the stress dictionary prints nothing, its `--unknown` words are checked and
+  every homograph is the right one of the two (section "The stress
+  dictionary").
 - Append your rules to this file (work/ru/it/mastery-writer.md), not to
   writer.md or perf-writer.md, as a section "## Rules added after week
   <week>" at its end.
@@ -304,17 +339,17 @@ Rules added after a week go below this line.
 
 - Voices in a story, feuilleton or scene: a narration line takes the narrator's letter (m) even when it is about a woman («Она́ посмотре́ла ...»), a line of pure speech the speaker's letter, and no line mixes both («Докуме́нты, — объясни́ла она́, — ...»): write the speech as its own line. A scene's facts and replies are written as a list first: lesson 11 had a candle "not now" and then "light it before my mother", a hostess asking the guest how many roses she had brought, and «в э́том вся моя́ ста́рая привы́чка» as a reply to nothing; lesson 13 said «на э́том всё» and went on for eight lines; lesson 10 gave the kettle a life of twenty minutes against a boiling time of forty; lesson 9 told the tiles' colour twice and ended in the present after a past story. A twist needs clues that fit the text (the candle was found "somewhere", the colour was "familiar") and the last line.
 - Every form the plan's Language line names stands in a text line, in its own lesson: lesson 9 lacked «зако́нчим / зака́нчиваем», lesson 10 «потряса́ющий», lesson 13 the percentage. A line is never a copy of an earlier lesson's line (lesson 9's «По телефо́ну ... Мину́точку» was Perfezionamento 13) and a lesson never points to its own course as another one («Пустя́к» of lesson 9 is "(lezione 9)", not Perfezionamento).
-- Exercises are new: ex2 of lesson 13 was five text lines, and every sentence of lesson 12's ex2 was a note's or a line's. Blank forms the Italian settles (не гля́дя, на, дура́ками), never «вообще́-то / на са́мом де́ле», «заяви́л / сказа́л», «ввиду́ / в связи́ с / из-за». ex1 sentences have eight words or more and use met words only (no «безопа́сность», «собира́ться», «меня́ть», «ка́чество», «зажгу́»). A sentence must not contradict the text (a kettle that "could speak" in a lesson where it speaks).
+- Exercises are new: ex2 of lesson 13 was five text lines, and every sentence of lesson 12's ex2 was a note's or a line's. Blank forms the Italian settles (не гля́дя, на, дурака́ми), never «вообще́-то / на са́мом де́ле», «заяви́л / сказа́л», «ввиду́ / в связи́ с / из-за». ex1 sentences have eight words or more and use met words only (no «безопа́сность», «собира́ться», «меня́ть», «ка́чество», «зажгу́»). A sentence must not contradict the text (a kettle that "could speak" in a lesson where it speaks).
 - Task models have the length the task says, counted: lesson 12's letter had 140 words for "circa 100", lesson 13's reply 113 for "circa 80", lesson 11's two versions 68 and 62 for "circa 50"; and each model does what its rubric names (lesson 10's review had no ironic sentence, lesson 9's list used the present «снима́ем, де́лаем» where the rubric asks for perfective futures).
-- Stress and forms: «постуча́л» (not по́стукал), «в ви́де» (not виде́), «по́зднего» (not по́здного), «идёт» (ё), «к ча́ю», «сме́йся», «Ставь» (one vowel, no mark), «ко́ротко» (adverb; коротко́ is the neuter short adjective), «Двадца́тое», «ноября́», «длила́сь»; a short participle you cannot check («пройден», «вдавлено») is replaced by another verb. Italian text names people and things in Italian, never in transliterated Russian («il prorab» is "il capocantiere"), and a revision table quotes the line as it stands, with no «» inside «».
+- Stress and forms: «постуча́л» (not по́стукал), «в ви́де» (not виде́), «по́зднего» (not по́здного), «идёт» (ё), «к ча́ю», «сме́йся», «Ставь» (one vowel, no mark), «ко́ротко» (adverb; коротко́ is the neuter short adjective), «Двадца́тое», «ноября́», «дли́лась»; a short participle you cannot check («пройден», «вдавлено») is replaced by another verb. Italian text names people and things in Italian, never in transliterated Russian («il prorab» is "il capocantiere"), and a revision table quotes the line as it stands, with no «» inside «».
 
 ## Rules added after week 3
 
-- A wrong stress quoted as wrong is typed as the Cyrillic letter plus the combining acute (U+0301), never a precomposed Latin «ó»: lesson 19 had «звóнит» with U+00F3, which the Latin-letter grep does not catch. Scan for it: any character from U+00C0 to U+024F inside a Russian line is an error. Keep the plan's names and titles (ЖК «Сосно́вый бор», «Три шти́ля», «Да нет, наве́рное» in a text line), and keep a plan's phrase only where you can say its stress (a hyphenated «как-нибу́дь» you cannot check is reported, not guessed).
+- A wrong stress quoted as wrong is typed as the Cyrillic letter plus the combining acute (U+0301), never a precomposed Latin «ó»: lesson 19 had «звóнит» with U+00F3, which the Latin-letter grep does not catch. Scan for it: any character from U+00C0 to U+024F inside a Russian line is an error. Keep the plan's names and titles (ЖК «Сосно́вый бор», «Три шти́ля», «Да нет, наве́рное» in a text line), and keep a plan's phrase only where you can say its stress (a hyphenated «ка́к-нибудь» is looked up, not guessed).
 - Every reply follows the line before it and every fact is told once: lesson 19 had «Как вы сказали?» about a surname nobody had said, «Не начина́йте опя́ть» before anything began, a «вопро́с» answered by a non sequitur («Поэ́тому звони́ть сто́ит»), and an ending with «споко́йной но́чи» in a daytime call; lesson 21 had the chair ask who would give up «ме́сто у окна́» in a car-park hearing, and a «Коллега» for a stranger. Write the cast, the facts and the order of lines first; give the glosses of an advert what the claim hides (the free thing is the call, the contract waits in the office), not a verdict.
 - Tasks have the length the task says, counted: 101 words for «circa 150» (lesson 15), 90 for 120 (17), 66 for 80 (18), 52 for 60 (19). Three refusals «dello stesso invito» refuse one invitation (the same Friday), not Friday and Saturday. A rhetorical question in a model must make sense («чтобы двор стал тише только для машин» did not).
 - A revision table copies the words of the lesson as they stand: lesson 21 quoted a middle style «для науки и хорошей прозы» (the text says «для писем, сатир и учебных сочинений»), a low style «где говорят ба́тя, а не оте́ц», and a «Пусть на у́лице бу́дет поря́док» that no line has. Open the lesson and copy; a form no text holds goes in the Completamento line.
-- Claims about usage are cut when you cannot verify them: «ЕГЭ» "read letter by letter", the stress of «Да нет» "turns it into a joke", «Да ну» "also means va bene", an invented proverb presented as a school saying (use the real «Поспе́шишь — люде́й насмеши́шь»). `it:` lines never transliterate a Russian word («da net» → "sì no"); a short passive participle whose stress you cannot check («обеща́на», «прода́ны») becomes another verb; «аккура́тность» is "ordine, pulizia", not "precisione".
+- Claims about usage are cut when you cannot verify them: «ЕГЭ» "read letter by letter", the stress of «Да нет» "turns it into a joke", «Да ну» "also means va bene", an invented proverb presented as a school saying (use the real «Поспеши́шь — люде́й насмеши́шь»). `it:` lines never transliterate a Russian word («da net» → "sì no"); a short passive participle whose stress you cannot check («обе́щана», «про́даны») becomes another verb; «аккура́тность» is "ordine, pulizia", not "precisione".
 - Exercises: ex1 must not contradict the text (the judge «вы́слушал о́бе кома́нды» when he arrives after the debate), and an ex1 or ex2 sentence is not a note's example or a text line with one word blanked (lesson 16 «Ку́хня и гости́ная сли́лись в одну́ ко́мнату»). Near-synonyms are never the blank: «хотя́ / несмотря́ на то что» for "anche se", «пусть / пуска́й», «обеща́л / пообеща́л», «пое́ду / е́ду» for "andrò domani".
 
 ## Rules added after week 4
@@ -328,7 +363,7 @@ Rules added after a week go below this line.
 ## Rules added after week 5
 
 - Every `it:` line is Italian, with no «» and no Cyrillic: lesson 31 had English `it:` lines from line 5 on, and lessons 30 and 33 put «себе́» and «аудито́рия» in an `it:` line. Never translate a Russian word with an Italian word that means something else («репети́тор» is not "ripetitore": say "insegnante privato"). A Russian term of the lesson is described in Italian in `it:` lines, and quoted in «» only in notes.
-- Check each claim about a word against what you are sure of, and cut the rest: «недое́сть» is "mangiare meno del necessario" (not "leave part on the plate"); «предоста́вить отчёт» is the classic mistake for «предста́вить отчёт»; «Казни́ть, нельзя́ помилова́ть» means "giustiziare, non si può perdonare" (not an invented «без пощады́»); «-ент / -емент» is not a general rule («докуме́нт» is a thing); «надеть ребёнку шапку» also exists; «процеди́ть» is "filtrare"; «конфе́та» is a cioccolatino or a caramella, not "any sweet"; «дека́да» as "pay week" was an unchecked claim. Stresses: «бурча́т» (not бу́рчат), «вы́черкнула» (perfective, stress on вы-) and «вычёркивала», «запя́тыми», «на запято́й», «выпускнике́».
+- Check each claim about a word against what you are sure of, and cut the rest: «недое́сть» is "mangiare meno del necessario" (not "leave part on the plate"); «предоста́вить отчёт» is the classic mistake for «предста́вить отчёт»; «Казни́ть, нельзя́ поми́ловать» means "giustiziare, non si può perdonare" (not an invented «без поща́ды»); «-ент / -емент» is not a general rule («докуме́нт» is a thing); «надеть ребёнку шапку» also exists; «процеди́ть» is "filtrare"; «конфе́та» is a cioccolatino or a caramella, not "any sweet"; «дека́да» as "pay week" was an unchecked claim. Stresses: «бурча́т» (not бу́рчат), «вы́черкнула» (perfective, stress on вы-) and «вычёркивала», «запяты́ми», «на запято́й», «выпускнике́».
 - A story has the plan's last line as its last item and no more than 40 items: lesson 34 had 42 items, went on for 14 lines after the ending, gave Oksana's narration the letter f, and counted «четыре слова» for five. Write the cast, the clock, the money and the list of words left after each crossing first; narration lines take the narrator's letter (m), every pure speech line its speaker's letter. A revision text has no speaker labels inside a line («Вади́м: — ...»), its `refs:` point to lessons that really hold the line's words (not 22, 24 for a smell of coffee) and every character is a new person.
 - Exercises: an ex1 or ex2 sentence is never a lesson line with one word changed or blanked (lesson 31's «Дом, [постро́енный] в про́шлом ве́ке» and «Мы вошли́ мо́лча, [не зна́я]» were text and task lines), never a copy of the task's paragraph, and ex1 has eight words or more. Blanks with near-synonyms are out («адреса́нт / отправи́тель», «по-мо́ему / на мой взгляд», «сказа́л» for «сказа́л / сообщи́л»). Every exercise word is met in the three courses or the lesson (конфере́нция, фру́кты, ию́ля, ряд, отпра́вленное were not).
 - Task models are counted and checked line by line: lesson 29 had 61 words for «circa 80», lesson 32 147 for «circa 100», lesson 34's letter 57 for «circa ottanta»; lesson 30's correction left «абоне́нт» uncorrected and its text made no sense («фильм эффективный, зато абонент в бассейн дешевле»); lesson 31 explained commas "around" a phrase that has one comma. The model corrects every error, each explanation is true of the text it explains, and the Italian instruction names the number of errors only if the model fixes exactly that many.

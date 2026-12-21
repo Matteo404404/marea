@@ -421,8 +421,8 @@ lessons) and the expressions of the word lessons (`== phrases`). Model:
 - Notes: 11–13; управля́ющая компа́ния (the company that runs a block),
   ЖКХ (the housing services) as words people use.
 
-### 23 · B2 · story · 20 items · ~266 words · Тиха́я охо́та (La caccia silenziosa)
-- Text: a city man goes mushroom picking with an old neighbour (тиха́я
+### 23 · B2 · story · 20 items · ~266 words · Ти́хая охо́та (La caccia silenziosa)
+- Text: a city man goes mushroom picking with an old neighbour (ти́хая
   охо́та, "the quiet hunt"): she fills her basket, he walks for hours and
   finds only a мухомо́р; they sit for a while, talk, walk again. He buys
   a basket of бе́лые грибы́ at the station market to show his wife. Last
@@ -752,7 +752,7 @@ lessons) and the expressions of the word lessons (`== phrases`). Model:
   school with him.
 - Language: names and their forms (full, short, tender, familiar;
   Fondamenti 90, 97); the patronymic in speech (Серге́ич); expressive
-  suffixes: -ище (до́мище), -ишко (доми́шко), -ёнок / -я́та (котёнок,
+  suffixes: -ище (доми́ще), -ишко (доми́шко), -ёнок / -я́та (котёнок,
   котя́та, медвежо́нок).
 - Notes: 11–13; when each form is polite, friendly, rude.
 
@@ -894,7 +894,7 @@ lessons) and the expressions of the word lessons (`== phrases`). Model:
   on piles; in winter cars drive across the frozen Lena; Oymyakon, among
   the coldest inhabited places on earth; the Lena Pillars, UNESCO (2012);
   mammoths found in the frozen ground; most of Russia's diamonds; the
-  Yakut horse, which spends the winter outdoors; строга́нина, thin shavings
+  Yakut horse, which spends the winter outdoors; строгани́на, thin shavings
   of frozen fish. Last line: at minus twenty the people of Yakutsk say it
   is warm today.
 - Language: чем ... тем + comparative (чем холодне́е, тем ...); всё +
@@ -998,7 +998,7 @@ lessons) and the expressions of the word lessons (`== phrases`). Model:
   woman who runs her first marathon: дава́й (let's; and "come on", "bye");
   дать сло́во; дать себе́ сло́во; дать поня́ть; не дава́ть поко́я; дать о
   себе́ знать; дать доро́гу; дать на чай; бо́льше пяти́десяти ей не дашь;
-  она́ пробежа́ла, добежа́ла, обогна́ла. Last line: her grandson at the
+  она́ пробежа́ла, добежа́ла, обогнала́. Last line: her grandson at the
   finish: «Ну, ты даёшь!»
 - Language: the irregular дать (дам, дашь, даст, дади́м, дади́те, даду́т)
   and дава́ть (даю́, даёшь); дава́й(те) + imperfective infinitive or +
@@ -1032,7 +1032,7 @@ lessons) and the expressions of the word lessons (`== phrases`). Model:
   одно́й стороны́ ... с друго́й стороны́, тем не ме́нее, одна́ко,
   сле́довательно, таки́м о́бразом, ины́ми слова́ми, коро́че говоря́, в
   о́бщем, кста́ти; the commas of parenthetical words (вво́дные слова́).
-- Notes: 11–13; отно́ситься к + dative (to think of, to treat).
+- Notes: 11–13; относи́ться к + dative (to think of, to treat).
 
 ### 69 · C1 · letter · 22 items · ~320 words · Дорого́й чита́тель (Caro lettore)
 - Text: the author's farewell: go now to real Russian (news, novels,

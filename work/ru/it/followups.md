@@ -7,3 +7,8 @@
 - ru Perfezionamento 51: «Па́лата» → «Пала́та» (text and note 9), 2026-12-18 (week 9 review).
 - ru Perfezionamento 4: «к чаю́» → «к ча́ю», 2026-12-18 (Mastery setup).
 - ru Foundation: the Opus check had turned хо́лодно into холо́дно (38, 49, 55, 57, 77, 89 and the book); restored хо́лодно, the standard stress, 2026-12-18 (found by the Perfezionamento check).
+- 2026-12-22, all three courses: stress marks checked with work/tools/stress_ru.py (dictionary, then Silero for homographs); hundreds corrected, see HANDOFF 3d. Names checked on Russian Wikipedia or Wiktionary: Прего́ля, Тери́берка, Во́ткинск, Ключевска́я, Фиорава́нти, Ро́сси, Чехонте́, Ка́менка. Corrected without a source found: Ме́лихово, Кул-Шари́ф.
+- ru Foundation 83: «Подари́м» → «Пода́рим» (as lesson 26 teaches); 52, 56: «от ча́са до двух»; 67: «на каки́е чи́сла».
+- ru Perfezionamento 41: «в ду́ше» (in the shower) → «в душе́» (in the soul); 53 «о́рган»; 68 «отно́ситесь»; notes 4, 20, 26, 47, 50 explained the wrong stress.
+- ru Padronanza grammar found on the way: 7 «заны́ет» → «зано́ет», 15 «ошиби́лись» → «оши́блись», 24 «молча́ем» → «молчи́м», 25 «сиде́я» → «си́дя», 32 «нача́нется» → «начнётся», 34 «кто не права́» → «кто не прав», 18 «по-лати́ни» → «по-латы́ни», 29 «госта́м» → «гостя́м».
+- ru Padronanza 34: «ПРИЕ́ЗД СУББО́ТУ» (no source, unnatural) → «БУ́ДУ СУББО́ТУ». Checked: a sign written ЗПТ or ТЧК counts as a word (order 108 of 2007, art. 75), telegrams were paid by the word and dropped prepositions (Wikipedia); 27–28: opening at Lužniki and Miša's flight on 3 August 1980 (Wikipedia); 41: Speranskij taught at the seminary (Brockhaus–Efron) and came back to state service.

@@ -252,6 +252,14 @@ Italian→Spanish complete (Foundation, Perfectionnement, Mastery + books). Then
    merged; Italian book content/ru/appendix-perfectionnement.it.txt by Opus (417 grammar rows, 106 index topics, 253 phrases);
    released as v1.19.2. Padronanza setup by Opus (work/ru/it/mastery.md, mastery-writer.md, models 001–002, stage "mastery",
    a Mastery length curve in lengthen_check.py); its runner started 2026-12-18 (guard stage "ru-it mastery").
+   **Stress check (2026-12-22):** two Padronanza lessons read word by word had wrong stresses that the Haiku writers, the Sonnet
+   reviews and both Opus checks had let through, so work/tools/stress_ru.py now checks every mark against Wiktionary's 977,000
+   Russian forms (--fix, --unknown, --say) and --context compares each sentence with the Silero model, which sees homographs
+   (четы́ре сло́ва / слова́). Data and venv in ~/.local/share/marea-stress (not in the repo; the tool's docstring says how to rebuild).
+   Corrected: 33 words in the Foundation and 245 in the Perfezionamento (both already released), 713 in Padronanza 1–49, the two
+   books, the plans, nine weekly rules that taught a wrong stress and seven notes that explained one; released as v1.19.3.
+   From week 8 the gate runs --fix (the mastery stage's "figure"), the brief gives writer and reviewer the tool, and week.sh prints
+   its three lists: read them for every week. Lessons 1–42 were corrected inside the runner's commit 44294ca ("week 7").
    Safety net: systemd user timer marea-guard (~/.config/systemd/user/marea-guard.{service,timer}, every 2 h and 10 min after boot)
    runs `resume.sh <stage>` for the stage named in ~/.config/marea-guard-stage when no runner is alive; the runner runs inside that
    service. Empty the stage file after v1.20.0.
