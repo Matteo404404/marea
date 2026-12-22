@@ -6,10 +6,12 @@ index (MEMORY.md is loaded automatically) and only the files named below.
 ## Where things stand
 
 - Repo: /home/plugga404/Documents/VS_files/personal/projects/marea (GitHub Matteo404404/marea, branch main).
-- Last release: **v1.20.0** (2026-12-22): Italian→Russian complete, a new target written from scratch (see 3d).
+- Last release: **v1.20.1** (2026-12-22): LanguageTool on every published course (en, es, fr, nl, pt and the Italian, Spanish and English
+  sides; it has no Vietnamese): about 25 faults corrected, among them the Dutch diminutive «rekeningetje», taught as «rekeninkje» in
+  Foundation 47 and 49 (checked on woordenlijst.org). Before it, v1.20.0 (same day): Italian→Russian complete (see 3d).
   Done pairs, 12 of 24: it→en, es→vi, it→nl, en→es, it→pt, es→fr, it→fr, it→es, en→fr, en→nl, en→vi, it→ru.
-  **Next pair: Italian→German, from scratch** (user, 2026-12-22: "Si" to the proposal), Foundation → v1.20.1,
-  Perfectionnement → v1.20.2, Mastery + audit → v1.21.0. Setup A (key, figure tool, dictionary check) started 2026-12-22 from
+  **Next pair: Italian→German, from scratch** (user, 2026-12-22: "Si" to the proposal), Foundation → v1.20.2,
+  Perfectionnement → v1.20.3, Mastery + audit → v1.21.0. Setup A (key, figure tool, dictionary check) started 2026-12-22 from
   work/de/it/setup-a-prompt.md; setup B (plan, briefs, runner config) follows.
   **STOP after setup B (user, 2026-12-22): no Foundation lesson, not even the models 001-002, before the user says go** (waiting for
   more usage). No runner, no timer, no cron until then. Notes on the two German Assimil books are
