@@ -409,3 +409,10 @@ Rules added after a week go below this line.
 - The stress dictionary is run before anything else is claimed, and its hits are read: «брато́в» was also the wrong word (бра́тьев), «верлибр» had no mark, «е́дешь», «вы́шла». Never type a Latin á é ý inside a Russian word.
 - ex2 `it:` translates its own sentence (week 10's 068 had "senza biglietto" for «ра́но» and two other unrelated sentences); ex1 `it:` too («стоя́т» is not "sta zitta").
 - A revision text is a scene where something is at stake between the speakers and a detail from the first lines pays off at the end; a quiz (question, definition, question) is not a scene.
+
+## Rules added after week 11
+
+- A text of argument or a scene is written as a chain first: who says what, to whom, and why it answers the line before. Week 11 had to be rewritten: a "circle" fallacy that was no circle, an interview whose replies matched no question, an attack on someone who had not spoken, a revision that was a heap of the week's words. Every count the text states («тре́тий хоро́ший вопро́с») is counted.
+- A literary reference is checked before it is explained: the fable is «Ле́бедь, Щу́ка и Рак» (the plan writes another order), «Слона́-то я и не приме́тил» is a line of «Любопы́тный», not a fable's title, Тришка mends his own caftan (he is not a tailor), «а Ва́ська слу́шает да ест» is about ignoring a reproach.
+- Exercises are new sentences, never a text line with a blank, and a preposition alone («в», «на») is not worth a blank. A task model has the length asked and is itself correct, sensible Russian.
+- Stresses and forms of week 11: «го́лоса» is the genitive singular and «голоса́» the plural; «я сужу́» (never «судию́»), «завёрнутый», «заве́домо», «паркова́ться», «зану́да», «класси́ческий», «очередно́е», «молчи́т», «течёт». One mark per word: «рукава́», not «ру́кава́».
