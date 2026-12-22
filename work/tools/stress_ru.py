@@ -33,7 +33,7 @@ SOFT = "ий его ему им ем ая ей ую ею ее ие их ими".
 OK = {
     "кра́сна": "the folk tale's fixed epithet, кра́сна де́вица",
     "со́чах": "quoted as wrong: Со́чи does not decline",
-    "нове́е": "Wiktionary has only но́вее; the norm is нове́е, like the other comparatives in -е́е",
+    "нове́е": "English Wiktionary has only но́вее; Russian Wiktionary (Zaliznyak) gives нове́е",
 }
 UNSTRESSED = {"из-за", "из-под", "обо", "безо", "изо", "ото", "подо", "передо"}
 
