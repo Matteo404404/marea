@@ -39,7 +39,7 @@ dialogue:
   refs: 78
 - Под каки́м контро́лем? Я вчера́ наступи́л — и чуть не улете́л в сморо́дину.
   it: Sotto quale controllo? Ieri ci ho messo il piede e per poco non volavo nel ribes.
-  refs: 83
+  refs: 82
 - Да ну?
   it: Ma dai?
   refs: 79
@@ -54,19 +54,19 @@ dialogue:
   refs: 79
 - Бо́ря, переда́й компо́т и не спорь с ма́мой: всё равно́ проигра́ешь.
   it: Borja, passami la composta e non discutere con mamma: tanto perdi.
-  refs: 81
+  refs: 83
 - Я не спо́рю, я объясня́ю. Доска́ нужна́ хоро́шая, а хоро́шие до́ски щас сто́ят ты́щу, и не одну́.
   it: Non discuto, spiego. Ci vuole una buona tavola, e le buone tavole adesso costano mille rubli, e più di mille.
   refs: 83
 - До́ски лежа́т в сара́е с про́шлого ле́та.
   it: Le tavole sono nel capanno dall'estate scorsa.
-  refs: 83
+  refs: 80
 - Да ла́дно? Э́то те са́мые?
   it: Ma non mi dire! Proprio quelle?
-  refs: 79
+  refs: 78, 79
 - Те са́мые. Ты их сам привёз, геро́й.
   it: Proprio quelle. Le hai portate tu, eroe.
-  refs: 82
+  refs: 78
 - Пап, ну ты ваще́.
   it: Papà, sei incredibile.
   refs: 83
@@ -91,8 +91,8 @@ dialogue:
 - Бо́ря, ты э́то сейча́с серьёзно?
   it: Borja, dici sul serio?
   refs: 78
-- Серьёзно, серьёзно. Ми́тя, сохрани́ за́пись: бу́дем включа́ть её отцу́ ка́ждое у́тро.
-  it: Sul serio, sul serio. Mitja, salva la registrazione: gliela faremo sentire ogni mattina.
+- Серьёзно, при свиде́телях! Ми́тя, сохрани́ за́пись: бу́дем включа́ть её отцу́ ка́ждое у́тро.
+  it: Sul serio, davanti a testimoni! Mitja, salva la registrazione: gliela faremo sentire ogni mattina.
   refs: 81
 
 notes.it:
@@ -154,7 +154,7 @@ Leggi la scena ad alta voce e cambia tono per ogni personaggio: poi ripassa le t
 | шеф | al tassista | «Шеф, на вокза́л!» | lezione 83, frase 1 |
 | команди́р | al tassista o a un uomo | «Команди́р, на мосту́ про́бка.» | lezione 83, frase 15 |
 
-5. Le riduzioni del parlato e la forma scritta (lezione 83).
+5. Le forme del parlato e la forma scritta (lezione 83).
 
 | Parlato | Scritto | Esempio | Dove |
 |---|---|---|---|
@@ -167,6 +167,6 @@ Leggi la scena ad alta voce e cambia tono per ogni personaggio: poi ripassa le t
 Completamento: la forma piena «ты́сяча» non compare nelle frasi citate; l'accento è sulla prima sillaba, come in «ты́ща».
 
 tasks:
-- Приве́т! Я хочу́ рассказа́ть, чему́ меня́ научи́ла э́та неде́ля. Ну, гла́вное: живо́й разгово́р совсе́м не похо́ж на текст в уче́бнике. Во-пе́рвых, лю́ди не догова́ривают. Они́ начина́ют фра́зу, броса́ют её, поправля́ются: «то есть», «верне́е» — и иду́т да́льше. Ра́ньше я ду́мала, что э́то оши́бки, а тепе́рь понима́ю, что так рабо́тает живо́й язы́к. Во-вторы́х, коро́ткие отве́ты. Одно́ «да ну» мо́жет означа́ть и удивле́ние, и недове́рие, поэ́тому на́до слу́шать не слова́, а го́лос. В-тре́тьих, обраще́ния. Нейтра́льного сло́ва для незнако́мого челове́ка в ру́сском нет, и я тепе́рь про́сто говорю́ «извини́те» и начина́ю вопро́с. И после́днее. Разгово́рные фо́рмы вро́де «щас» я понима́ю, но в письме́ не пишу́. В о́бщем, сове́т тако́й: слу́шайте люде́й в о́череди, в такси́ и на ку́хне, повторя́йте за ни́ми и не бо́йтесь переспра́шивать. И ещё: не расстра́ивайтесь, е́сли сра́зу не поймёте шу́тку, тут ну́жно вре́мя и мно́го разгово́ров. Спаси́бо, что дослу́шали до конца́!
+- Приве́т! Я хочу́ рассказа́ть, чему́ меня́ научи́ла э́та неде́ля. Ну, гла́вное: живо́й разгово́р совсе́м не похо́ж на текст в уче́бнике. Во-пе́рвых, лю́ди не догова́ривают. Они́ начина́ют фра́зу, броса́ют её, поправля́ются: «то есть», «верне́е» — и иду́т да́льше. Ра́ньше я ду́мала, что э́то оши́бки, а тепе́рь понима́ю, что так рабо́тает живо́й язы́к. Во-вторы́х, коро́ткие отве́ты. Одно́ «да ну» мо́жет означа́ть и удивле́ние, и недове́рие, поэ́тому на́до слу́шать не слова́, а го́лос. В-тре́тьих, обраще́ния. Нейтра́льного сло́ва для незнако́мого челове́ка в ру́сском нет, и я тепе́рь про́сто говорю́ «извини́те» и начина́ю вопро́с. И после́днее. Разгово́рные фо́рмы вро́де «щас» я понима́ю, но в письме́ не пишу́. В о́бщем, сове́т тако́й: слу́шайте люде́й в о́череди, в такси́ и на ку́хне, повторя́йте за ни́ми и не бо́йтесь переспра́шивать. И ещё: не расстра́ивайтесь, е́сли сра́зу не поймёте шу́тку: тут ну́жно вре́мя и мно́го разгово́ров. Спаси́бо, что дослу́шали до конца́!
   task.it: Registra in russo, in circa 150 parole, un intervento di due minuti su che cosa hai imparato sul russo parlato: apertura, tre punti e chiusura; parla in modo naturale ma chiaro, con al massimo due riempitivi.
   rubric.it: L'intervento è parlato ma chiaro; ci sono al massimo due riempitivi; la struttura è riconoscibile (apertura, tre punti, chiusura); gli esempi di russo parlato sono esatti; la lunghezza è di circa 150 parole.

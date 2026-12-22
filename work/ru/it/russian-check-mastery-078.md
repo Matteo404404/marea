@@ -1,0 +1,100 @@
+# Russian Padronanza 078-084 (it base): last reading, 2026-12-22
+
+Every line of lessons 078-084 read: dialogue, exercises, notes, tables, tasks, Italian. Format: lesson | place | old → new | why. "frase N" is the dialogue line, counted from 1.
+
+- 078 | frase 3 | Ты? Кото́рая с обе́да пла́тья ме́рила? → Ты? Да ты, небо́сь, с обе́да пла́тья ме́рила! | sense: the friend was away for three months (frase 30) and cannot know it; now she guesses
+- 078 | frase 3 it | Tu? Che da dopo pranzo ti provavi vestiti? → Tu? Ma se scommetto che ti provavi vestiti da dopo pranzo! | follows the Russian
+- 078 | frase 26 | кино́ око́нчено → кино́ ко́нчилось | natural spoken form; «око́нчено» is bookish
+- 078 | nota 14 | «-то» sposta l'attenzione sulla parola a cui si attacca: "ma quando, esattamente?". → «-то», attaccato al verbo, rende la domanda più insistente: "ma quando, esattamente?". | false: it is attached to «бы́ло», the stress of the question is on «когда́»
+- 078 | ex2.2 | Вы что, ни [ра́зу] не ви́делись? → Она́ ещё ни [ра́зу] не опозда́ла на рабо́ту. | frase 7 with a blank
+- 078 | ex2.2 it | it: Ma come, non vi siete visti neanche una volta? → it: Lei non è ancora arrivata tardi al lavoro neanche una volta. | follows the Russian
+- 079 | frase 13 it | Ce l'ha sempre con tutti: ora i cani, → Non gli va mai bene niente: ora i cani, | «всем недово́лен»: the list is of things, not people
+- 079 | frase 23 | И что, так уж пло́хо несёт? Вы скажи́те → И что, так уж пло́хо пою́? Вы скажи́те | sense: the answer is about the voice, not about how the pipe carries
+- 079 | frase 23 it | E lo porta poi così male? Lo dica → E che, canto poi così male? Lo dica | follows the Russian
+- 079 | frase 27 | сказа́ть: «Сосе́д, мне ра́но встава́ть». → сказа́ть: «Сосе́д, пожа́луйста, поти́ше, лю́ди спят». | it named her (frasi 10-11: she is up at six) four lines before the answer
+- 079 | frase 27 it | dire: "Vicino, mi alzo presto". → dire: "Vicino, per favore, più piano, la gente dorme". | follows the Russian
+- 079 | frase 30 it | lì non fa che mugugnare. → lì non fa che mugolare. | «мыча́ть» is to hum without words; "mugugnare" is to grumble
+- 079 | ex1.4 | — Ты лифт опя́ть не дождался́? → — Ты опя́ть не дожда́лся ли́фта? | «дожда́ться» takes the genitive; «дожда́лся» is the first form of the norm
+- 079 | ex2.1 | — Вы устаёте от шу́ма? — [Ещё бы]! Ка́ждую ночь одно́ и то же. → — Вы пойдёте на конце́рт? — [Ещё бы]! У меня́ уже́ и биле́т есть. | «Ещё как!» fitted the old sentence as well
+- 079 | ex2.1 it | it: "È stanco del rumore?" "Eccome! Ogni notte la stessa storia". → it: "Va al concerto?" "Eccome! Ho già anche il biglietto". | follows the Russian
+- 079 | ex2.3 | Глухо́й-[то] он глухо́й, а всё слы́шит. → Краси́вый-[то] он краси́вый, а петь не уме́ет. | frase 15 with a blank
+- 079 | ex2.3 it | it: Sordo è sordo, però sente tutto. → it: Bello è bello, però non sa cantare. | follows the Russian
+- 079 | ex2.5 | У нас в до́ме чита́ть бо́льше [не́чего], кро́ме объявле́ний. → В дере́вне зимо́й по вечера́м де́лать [не́чего]. | frase 6 with a blank
+- 079 | ex2.5 it | it: Nel nostro palazzo non c'è altro da leggere, a parte gli avvisi. → it: In campagna, d'inverno, la sera non c'è niente da fare. | follows the Russian
+- 079 | task | С «Ну да» сосе́дка даёт поня́ть, что бума́жка для неё не но́вость, и отвеча́ет холодне́е. «Вряд ли» звучи́т мя́гче, чем «Ну да!»: она́ не смеётся над ним, а про́сто сомнева́ется и даёт ему́ догова́ривать. Тако́й отве́т звучи́т ве́жливее и оставля́ет ме́сто для разгово́ра. → «Ну да» холодне́е, чем «Ви́дела»: сосе́дка сра́зу даёт поня́ть, что бума́жка для неё не но́вость. «Вряд ли» мя́гче, чем «Ну да!»: она́ не смеётся над ним, а про́сто сомнева́ется и оставля́ет ме́сто для разгово́ра. | the instruction asks for two sentences, the model had three; «даёт ему́ догова́ривать» was not Russian for "lets him finish"
+- 079 | task.it | le battute 2–12 → le battute 1–12 | the model starts from line 1
+- 079 | note 10 e 11 | «Ну и?» (16), «Глухо́й-то» (15) → «Глухо́й-то» (15), «Ну и?» (16) | the notes follow the order of the lines
+- 080 | frase 1 | есть слова́ на слу́чай, когда́ па́дает молото́к → есть слова́ на тот слу́чай, когда́ па́дает молото́к | «на слу́чай» wants «е́сли» or a noun; before «когда́» it needs «тот»
+- 080 | frase 2 it | Il russo ha anche il "mat": è forte, antico e ben noto a tutti, → Il russo ha anche il turpiloquio vero e proprio: è forte, antico e ben noto a tutti, | a transliterated Russian word in an it: line
+- 080 | frase 8 it | "Mamma mia bella" è un'esclamazione → "Mamma mia" è un'esclamazione | natural Italian
+- 080 | frase 19 | а произноси́ть спеши́ть не сто́ит. → а спеши́ть их произноси́ть не сто́ит. | word order: two infinitives in the wrong order
+- 080 | nota 5 | alla lettera "«ё», roba mia". Esprime → non ha un senso letterale: dentro si riconosce solo «моё», "mio". Esprime | "roba mia" is not what the word says
+- 080 | ex1.5 | Понима́ть таки́е слова́ поле́зно, но спеши́ть их произноси́ть не сто́ит. → Он набра́л во́здуха, посмотре́л на сгоре́вший у́жин и сказа́л то́лько: «Ну и ла́дно». | a copy of frase 19
+- 080 | ex1.5 it | it: Capire queste parole è utile, ma non c'è fretta di pronunciarle. → it: Prese fiato, guardò la cena bruciata e disse soltanto: "E pazienza". | follows the Russian
+- 080 | ex2.3 | Чёрт [побери́]! Опя́ть сло́ман лифт. → Чем бли́же пра́здник, [тем] доро́же пода́рки. | two answers: «чёрт возьми́» as well
+- 080 | ex2.3 it | it: Che il diavolo se lo porti! L'ascensore è di nuovo rotto. → it: Più si avvicina la festa, più sono cari i regali. | follows the Russian
+- 081 | frase 18 | И пожа́луйста, не на́до писа́ть «ок». → И, пожа́луйста, не на́до писа́ть «ок». | punctuation: the parenthetical stands between two commas after «и»
+- 081 | frase 28 | Не порва́лся. Зато́ у вхо́да → Не порва́лся. А у вхо́да | «зато́» compensated for nothing: a bag that holds is good news
+- 081 | frase 28 it | Non si è rotta. In compenso all'ingresso → Non si è rotta. E all'ingresso | follows the Russian
+- 081 | ex1.2 | нас привезёт сосе́д, на́ша опя́ть сло́мана. → нас привезёт сосе́д: на́ша опя́ть сло́мана. | punctuation: a reason without a conjunction takes the colon
+- 081 | ex1.3 | стои́т с вчера́шнего дня. → стои́т со вчера́шнего дня. | «со» before «вч-»
+- 082 | frase 5 | А е́сли не понра́вятся, жена́ вам их наза́д вернёт? Не вернёт! Всё съест, ещё и попро́сит → А е́сли не понра́вятся, я вам де́ньги верну́! То́лько не придётся: жена́ всё съест, ещё и попро́сит | sense: a wife who gives the peaches back to her husband explains nothing; a trader promises the money back
+- 082 | frase 5 it | E se non le piacciono, sua moglie gliele restituisce? Non le restituisce! Le mangia tutte, → E se non le piacciono, le ridò i soldi! Ma non ce ne sarà bisogno: sua moglie le mangia tutte, | follows the Russian
+- 082 | frase 6 | Како́й я вам «мужчи́на» с портфе́лем? → Како́й я вам «мужчи́на с портфе́лем»? | the quotation is the whole phrase: he objects to the briefcase, and the Italian has it so
+- 082 | frase 9 | пока́ я выбира́ю вам са́мые мя́гкие! → пока́ я выбира́ю вам са́мые мя́гкие пе́рсики! | no noun near the adjective: the peaches are five lines back
+- 082 | frase 9 it | mentre le scelgo le più morbide! → mentre le scelgo le pesche più morbide! | follows the Russian
+- 082 | frase 17 | два́дцать ро́лей → два́дцать роле́й | stress: ро́ли, роле́й
+- 082 | ex2.1 | Бери́те, не [пожале́ете]! → Возьми́те э́ту ку́ртку, не [пожале́ете]! | frase 4 with a blank
+- 082 | ex2.1 it | it: Lo prenda, non se ne pentirà! → it: Prenda questa giacca, non se ne pentirà! | follows the Russian
+- 082 | ex2.2 | Како́й я [вам] де́душка? Мне со́рок лет! → [Како́й я] вам де́душка? Мне со́рок лет! | two answers: «тебе́» fitted the Italian too
+- 082 | ex2.4 | Взве́сьте мне килогра́мм с [похо́дом]. → Да́йте мне килогра́мм с [похо́дом]. | «взве́сьте» is met nowhere in the three courses
+- 082 | ex2.4 it | it: Mi pesi un chilo abbondante. → it: Mi dia un chilo abbondante. | follows the Russian
+- 082 | ex2.5 | За [про́бу] де́нег не беру́т. → Купи́ ма́ме цветы́, она́ тебе́ спаси́бо [ска́жет]. | frase 3 with a blank
+- 082 | ex2.5 it | it: L'assaggio non si paga. → it: Compra dei fiori alla mamma, ti ringrazierà. | follows the Russian
+- 082 | task | Продаве́ц уга́дывает во́зраст покупа́теля по похо́дке и → Продаве́ц определя́ет во́зраст покупа́теля на глаз и | an invented fact: nobody in the text is judged by the walk
+- 082 | task | Сосе́ди по ряду́ → Сосе́ди по ря́ду | stress: the dative is ря́ду; ряду́ only after в
+- 082 | task | назва́л покупа́теля про́сто «Шлем». → назва́л покупа́теля про́сто Шле́мом. | government: «назва́ть» takes the instrumental
+- 082 | task | «Бери́те, не пожале́ете!» → «Бери́те пе́рсики, не пожале́ете!» | the rubric asks for his exact words (frase 4)
+- 082 | nota 1 | «са́ми снима́ли» → «са́ми с дере́вьев снима́ли» | the quotation as it stands in the line
+- 083 | frase 6 | Три́дцать лет вози́л люде́й к поезда́м. → Три́дцать лет вожу́ люде́й к поезда́м. | he still does it, as the Italian says
+- 083 | frase 18 | От филосо́фии вре́мя идёт, вот чё гла́вное. → От филосо́фии вре́мя быстре́е идёт, вот чё гла́вное. | sense: it answers «маши́ны быстре́е не е́дут»; time passes with or without philosophy
+- 083 | frase 18 it | Con la filosofia il tempo passa, ecco che cosa conta. → Con la filosofia il tempo va più veloce, ecco che cosa conta. | follows the Russian
+- 083 | frase 22 it | Ce l'ha la chiave? → La chiave ce l'ha, lei? | read as a question to the passenger, whom he calls ты
+- 083 | frase 24 | А щас гляди́: про́бка пошла́, сейча́с во дворы́ нырнём, → А тепе́рь гляди́: про́бка пошла́, щас во дворы́ нырнём, | «щас» and «сейча́с» in one sentence of the same speaker
+- 083 | nota 7 | «-то» sposta la domanda dal luogo al senso: "ma dove vai, davvero?". → «-то» rende la domanda più insistente, "ma dove vai, poi?"; dal luogo al senso la sposta la frase dopo. | false: the particle does not change the meaning, «Не на вокза́л, а ваще́» does
+- 083 | ex1.2 | я не тороплю́сь, но пожа́луйста, не на́до → я не тороплю́сь, но, пожа́луйста, не на́до | punctuation: the parenthetical stands between two commas
+- 083 | ex1.4 | Тут все дворы́ переры́ты, так что → Тут во всех двора́х копа́ют, так что | «переры́ты» is met nowhere in the three courses
+- 083 | ex1.4 it | it: Qui tutti i cortili sono sottosopra, per cui → it: Qui scavano in tutti i cortili, per cui | "sottosopra" did not say what the Russian said
+- 083 | ex2.3 | Хоть [пешко́м] иди́, всё равно́ опозда́ем. → [Хоть] всю ночь не спи, всё равно́ не успе́ешь. | sense: one does not go on foot to be faster; the blank is now the lesson's «хоть» + imperative
+- 083 | ex2.3 it | it: Anche andando a piedi, faremmo comunque tardi. → it: Anche a non dormire tutta la notte, non farai comunque in tempo. | follows the Russian
+- 083 | ex2.4 e it | Ско́лько с [меня́]? / it: Quant'è? → Ско́лько [с нас] за четы́ре пирожка́? / it: Quanto le dobbiamo per quattro fagottini? | frase 25 with a blank
+- 083 | ex2.5 | Сда́чи не [на́до]. → Мне не [стра́шен] да́же ваш нача́льник. | frase 27 with a blank, and «ну́жно» fitted too
+- 083 | ex2.5 it | it: Tenga pure il resto. → it: Non mi fa paura neanche il vostro capo. | follows the Russian
+- 084 | frase 28 | Серьёзно, серьёзно. Ми́тя, сохрани́ за́пись: → Серьёзно, при свиде́телях! Ми́тя, сохрани́ за́пись: | the grandmother answered a question put to Borja as if she were him; now she seals it with the witnesses of frase 2
+- 084 | frase 28 it | it: Sul serio, sul serio. Mitja, → it: Sul serio, davanti a testimoni! Mitja, | follows the Russian
+- 084 | sezione 5 | 5. Le riduzioni del parlato e la forma scritta (lezione 83). → 5. Le forme del parlato e la forma scritta (lezione 83). | «Во-о́т» is a lengthening, not a reduction
+- 084 | task | не поймёте шу́тку, тут ну́жно вре́мя → не поймёте шу́тку: тут ну́жно вре́мя | punctuation: a reason without a conjunction takes the colon
+- 084 | frase 10 refs | 83 → 82 | «Како́й ...?» that rejects is lesson 82's (frasi 6, 10)
+- 084 | frase 17 refs | 83 → 80 | the dacha and last year's things are 80, frase 27; nothing in 83
+- 084 | frase 15 refs | 81 → 83 | «всё равно́» is in 83, frase 22
+- 084 | frase 18 refs | 79 → 78, 79 | «те са́мые»: «В той са́мой» is 78, frase 10
+- 084 | frase 19 refs | 82 → 78 | «Те са́мые» again
+
+## Not certain
+
+Nothing here was looked up in an outside source: "from memory" means exactly that.
+
+- 079, ex1.4: «дожда́лся» is given as the first form of the norm and «дождался́» as the older one from memory; the stress tool accepts both.
+- 080, frase 24: «слесаре́й» and «ро́жениц» left; «сле́сарей» and «рожени́ц» are also admitted (tool). «шевели́т» left; «шеве́лит» is the older form (from memory).
+- 080, frase 12: «ду́ля» as the first sense of «фиг» and, in nota 6, the belief that naming the devil calls him are common knowledge, from memory.
+- 080, frase 17: «капе́ц» and «офиге́ть» as "younger" than the other words is from memory, with no date given.
+- 080, frase 5: «слу́жит прили́чной заме́ной, все э́то понима́ют» says that «блин» stands for another word without hinting at which one. Left: no letter, sound or form is named.
+- 082, frase 17: «роле́й» is the strict form (from memory); the tool also accepts «ро́лей».
+- 082, nota 10: «това́рищ» as the official form of address in the army and «граждани́н нача́льник» as a prisoner's formula are from memory.
+- 079, frasi 27-28: the reader can guess the author of the notice before «У меня́.»; the hint that named her was removed, the bathrobe was left because the neighbour does not take it.
+- 083, frase 22: «пока́ стои́м, всё равно́ стои́м» repeats itself; left as speech.
+- 084: a revision item must have `refs:`; those of frasi 5, 8, 14 and 17 point to a similar turn or setting, not to the same words.
+- Task lengths: the plan asks for about 100 words in 078 and 083, the instructions say 90 and the models have 81 and 88. 079 has 70 for 80, 080 has 75 for 90, 082 has 109 for 120, 084 has 141 for 150. Left: no model is more than about a fifth off its instruction.
+- 081 has 31 dialogue lines where the plan says 32; the length check accepts it.
+- Exercise words were checked with first_seen.py only where a sentence was new or a word looked rare, not word by word.
+- Not checked: whether lessons after 084 quote a line changed here; they were not to be opened.
