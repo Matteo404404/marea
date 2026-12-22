@@ -4,6 +4,8 @@ usage: python3 -I extra_checks.py <file>...
 - Latin: the pron line without macrons equals the sentence; the sentence has no macrons.
 - Chinese: pron has tone marks; the sentence has Han characters.
 - Any: a lesson title repeated in the same course; a dialogue line repeated in another lesson.
+- Italian notes: a «quotation» beside "(frase N)", "lezione N, frase M" or "(Perfezionamento, lezione N)" that is not in
+  the line or lesson named. Lessons that are not among the files are not looked at.
 """
 import re
 import sys
@@ -35,7 +37,52 @@ def letters(s):
     return re.sub(r"[^\w]", "", s).lower()
 
 
+STAGES = {"Fondamenti": "foundation", "Perfezionamento": "perfectionnement", "Padronanza": "mastery"}
+QUOTES = r"((?:«[^»]+»(?:,| e| o)? ?)+)"
+
+
+def numbers(s):
+    """[8, 9, 10, 13] for "8–10 e 13"."""
+    out = []
+    for a, b in re.findall(r"(\d+)(?:[–-](\d+))?", s):
+        out += range(int(a), int(b or a) + 1)
+    return out
+
+
+def quoted(q, text):
+    """Whether every word of a quotation begins like one of the text: a note may give the words in another order or
+    in their dictionary form."""
+    return all(w[:max(3, len(w) - 3)] in text for w in (letters(x) for x in q.split()))
+
+
+def references(num, stage, block, lessons):
+    """The quotations of a lesson's Italian notes that are not where the note says."""
+    def text(stage, n, phrases=None):
+        whole, dialogue = lessons.get((stage, n), ("", []))
+        return "".join(dialogue[i - 1] for i in phrases if i <= len(dialogue)) if phrases else whole
+
+    notes = re.search(r"(?ms)^notes\.it:\n(.*?)(?=^\w[\w.]*:|\Z)", block)
+    for line in notes[1].split("\n") if notes else []:
+        found = []
+        row = re.search(r"lezione (\d+), fras[ei] ([\d–, e]+)", line) if line.startswith("|") else None
+        if row:
+            found.append((re.findall(r"«([^»]+)»", line), any, stage, row[1], numbers(row[2])))
+        for qs, n, phrases in [] if row or line.startswith("|") else re.findall(
+                QUOTES + r"\((?:lezione (\d+), )?fras[ei] ([\d–, e]+)\)", line):
+            found.append((re.findall(r"«([^»]+)»", qs), all, stage, n or num, numbers(phrases)))
+        for q, name, n in re.findall(r"«([^»]+)» \((?:(\w+), )?lezione (\d+)\)", line):
+            found.append(([q], any, STAGES.get(name, stage), n, None))
+        for name, n, q in re.findall(r"\((\w+), lezione (\d+): «([^»]+)»", line):
+            found.append(([q], any, STAGES.get(name, stage), n, None))
+        for qs, need, where, n, phrases in found:
+            t = text(where, n, phrases)
+            if qs and t and not need(quoted(q, t) for q in qs):
+                yield f"«{'», «'.join(qs)}» is not in {where} {n}" + (f", line {phrases}" if phrases else "")
+
+
+assert numbers("8–10 e 13") == [8, 9, 10, 13] and quoted("заме́на до́ма", "озаменедомофона") and not quoted("окно́", "дом")
 problems = []
+lessons, blocks = {}, []
 titles = defaultdict(list)
 lines = defaultdict(list)
 for f in sys.argv[1:]:
@@ -44,6 +91,9 @@ for f in sys.argv[1:]:
     for b in re.split(r"(?m)^(?===\s)", text)[1:]:
         num = b.split()[1]
         at = f"{f} {lang} {num}"
+        stage = re.search(r"(?m)^stage:\s*(\w+)", text)
+        lessons[(stage and stage[1], num)] = letters(b), [letters(s) for sec, s, _ in items(b) if sec == "dialogue"]
+        blocks.append((at, num, stage and stage[1], b))
         m = re.search(r"(?m)^title:\s*(.+)$", b)
         if m:
             titles[(lang, m.group(1).strip())].append(num)
@@ -60,6 +110,8 @@ for f in sys.argv[1:]:
                     problems.append(f"{at}: no Chinese characters: {s}")
                 if pron and not re.search(r"[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]", pron):
                     problems.append(f"{at}: pinyin without tone marks: {pron}")
+for at, num, stage, b in blocks:
+    problems += [f"{at}: {r}" for r in references(num, stage, b, lessons)]
 for (lang, t), nums in titles.items():
     if len(nums) > 1:
         problems.append(f"{lang}: title '{t}' used by lessons {nums}")

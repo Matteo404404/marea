@@ -226,7 +226,8 @@ Besides reading files and grep, only these:
 
 - `target/release/marea --check work/ru/it/mastery/NNN.txt`
 - `python3 -I work/tools/lengthen_check.py work/ru/it/mastery work/ru/it/mastery N N`
-- `python3 -I work/tools/extra_checks.py work/ru/it/mastery/*.txt`
+- `python3 -I work/tools/extra_checks.py work/ru/it/{foundation,perfectionnement,mastery}/*.txt | grep mastery/`:
+  "is not in" means that a note or table quotes words the named line does not have: correct the quotation or the number
 - `python3 -I work/tools/first_seen.py work/ru/it/foundation 'word'` (and
   the same on work/ru/it/perfectionnement and work/ru/it/mastery)
 - `python3 -I work/tools/figure_ru.py --say "фра́за"` (lessons 51, 52, 54
