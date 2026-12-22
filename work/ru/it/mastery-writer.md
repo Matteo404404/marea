@@ -440,3 +440,10 @@ Look for these before you finish; they passed the writer and the reviewer.
 - The essay on swearing never hints at мат by letters or sounds («начина́ется так же, как друго́е», «пе́рвый звук»). `it:` lines quote no Russian word in «»: render it with an Italian equivalent.
 - Stress slips of week 12: «ся́ду», «плаще́», «тишине́», «ноча́м», «на́чали», «дви́гать», «барито́н», «буква́льно», «се́рдится», «констру́ктор», «целико́м», «тро́гал», «продаве́ц», «су́дарь», «про́ще», «боя́лись», «аппендици́том», «прибью́»; one-vowel words take no mark («шеф», «ты», «касс»). Never type á é ó ý or ѝ inside a Russian word.
 - Count words before finishing: 079, 082 and 083 were 20–140 words under the minimum after their broken lines were fixed, and every task model is counted against its instruction.
+
+## Rules added after week 13
+
+- Write the cast, the calendar and the facts before the lines, then reread each line as an answer to the one before: week 13 had to be largely rewritten (tea "in a cup" served in a small cup, a non-apology from a woman with no reason to write, a revision whose speakers swapped roles, "since Luka was tiny" for a 16-year-old cat). A task model uses the lesson's names, and a portrait or card scene keeps one cast.
+- Two lessons never share exercises: 089 and 090 had the same ex1 and half of ex2. ex1 and ex2 test their own lesson's words.
+- Stress and homographs of week 13: «по́двиг», «по́мнит», «ждала́», «вечера́м», «вы ухо́дите» (уходи́те is the imperative), «узнаю́т» (present; узна́ют is future), «про́воды» (send-off; the tool only knows прово́ды, so avoid it), «до́ску» (accusative), «Кузьмича́», «Лука́»; one-vowel words take no mark («страх», «боль», «мой», «ним», «луг», «цифр»). Run `--context` too: it finds these.
+- Forms that are not Russian: «го́стей» as a vocative (го́сти), «претену́ет» (претенду́ет), «мы провалю́», «услы́шали Вас все» for "everybody heard it", a Ukrainian «Оле́на» for a Russian aunt.
