@@ -41,8 +41,8 @@ dialogue:
   it: Di solito chiamano quando a Mosca è mattina: la nonna si è già alzata e i nipoti non sono ancora andati a letto.
 - Са́мое необы́чное — Но́вый год: в ка́ждом по́ясе по́лночь наступа́ет в свой час. Ёлка, пода́рки и стол везде́ одина́ковые.
   it: La cosa più curiosa è il Capodanno: in ogni fuso la mezzanotte scocca alla sua ora. L'albero, i regali e la tavola sono uguali dappertutto.
-- Снача́ла он прихо́дит на Камча́тку, ведь там по́лночь наступа́ет ра́ньше всех.
-  it: Arriva prima in Kamčatka, perché lì la mezzanotte scocca prima di tutte le altre zone.
+- Снача́ла он прихо́дит на Камча́тку и на Чуко́тку, ведь там по́лночь наступа́ет ра́ньше, чем во всей остально́й стране́.
+  it: Arriva prima in Kamčatka e in Čukotka, perché lì la mezzanotte scocca prima che in tutto il resto del paese.
 - Зате́м он дви́жется на за́пад, по́яс за по́ясом, пока́ не добира́ется до Калинингра́да.
   it: Poi si sposta verso ovest, fuso dopo fuso, finché non arriva a Kaliningrad.
 - Москва́ получа́ет его́ почти́ в конце́ э́той о́череди, и тогда́ там бьют часы́, кото́рые пока́зывают по телеви́зору.
@@ -68,13 +68,13 @@ dialogue:
 
 notes.it:
 1. «Росси́я занима́ет» (frase 1): "occupa, si estende su". «Оди́ннадцать часовы́х поясо́в»: dopo «оди́ннадцать» il genitivo plurale; «часово́й по́яс» è il fuso orario, alla lettera "cintura delle ore". «Наве́рное» attenua il superlativo, come fa spesso chi divulga.
-2. «Что́бы поня́ть» e «предста́вьте себе́» (frase 2): le due mosse di chi spiega: dire a che cosa serve l'esempio e invitare a immaginarlo. «Себе́» è obbligatorio: «предста́вить» da solo vuol dire presentare.
+2. «Что́бы поня́ть» e «предста́вьте себе́» (frase 2): le due mosse di chi spiega: dire a che cosa serve l'esempio e invitare a immaginarlo. «Себе́» toglie ogni dubbio: «предста́вить» da solo può voler dire anche "presentare".
 3. «То есть» (frase 3): "cioè", riformula in concreto quello che è appena stato detto in astratto. Due momenti opposti, «по́здний ве́чер» e «у́тро», fanno il lavoro di una tabella.
 4. «живёт по вре́мени» (frase 4): "segue l'orario", con «по» e il dativo. «Опережа́ть» è essere avanti e regge l'accusativo; la distanza si dice «на» più accusativo, «на два часа́».
 5. «на двена́дцать часо́в» (frase 5): dopo «два», «три», «четы́ре» si ha «часа́», da «пять» in su «часо́в», e conta l'ultima parola del numero.
 6. «похо́же на ле́стницу» (frase 6): il paragone, strumento principale della divulgazione, con «на» e l'accusativo. «У кото́рой ка́ждая ступе́нька» è "in cui ogni gradino".
 7. «доста́точно посчита́ть» (frase 7): "basta calcolare", impersonale con l'infinito. «Звучи́т сло́жно, но» anticipa l'obiezione di chi legge e la smonta.
-8. «в де́сять часо́в ве́чера» e «во́семь часо́в утра́» (frase 8): le parti del giorno vanno al genitivo, «ве́чера» e «утра́», con l'accento sulla desinenza solo nel secondo. «Возьмём приме́р» introduce il caso concreto.
+8. «де́сять часо́в ве́чера» e «во́семь часо́в утра́» (frase 8): le parti del giorno vanno al genitivo, «ве́чера» e «утра́», con l'accento sulla desinenza solo nel secondo. «Возьмём приме́р» introduce il caso concreto.
 9. «на семь часо́в» (frase 11): stessa costruzione della frase 4, applicata a due città russe. Il verbo al presente e il complemento di misura bastano a dare la regola.
 10. «что́бы никого́ не разбуди́ть» (frase 14): scopo con l'infinito, perché il soggetto è lo stesso. «Не в любо́е вре́мя, а так» corregge un'idea ovvia: non "quando si vuole".
 11. «по́яс за по́ясом» (frase 18): nome, «за», nome allo strumentale: "uno dopo l'altro". «Пока́ не добира́ется» vale "finché non arriva", con un «не» che in italiano si può omettere o tenere.
@@ -89,24 +89,24 @@ ex1:
   it: Una differenza di due ore sembra un dettaglio, finché non bisogna telefonare in un'altra città.
 - Е́сли бы все жи́ли по одному́ вре́мени, звонки́ бы́ли бы про́ще, но и у́тро бы́ло бы друго́е.
   it: Se tutti vivessero sullo stesso orario, le telefonate sarebbero più semplici, ma anche la mattina sarebbe diversa.
-- Когда́ на Камча́тке наступа́ет Но́вый год, в Калинингра́де ещё тот же са́мый день.
-  it: Quando in Kamčatka scocca il Capodanno, a Kaliningrad è ancora lo stesso giorno.
-- Из-за ра́зницы во вре́мени одна́ и та же да́та в стране́ начина́ется в ра́зные часы́.
-  it: A causa della differenza di orario, la stessa data in Russia comincia a ore diverse.
+- Когда́ на Камча́тке наступа́ет Но́вый год, в Калинингра́де ещё день три́дцать пе́рвого декабря́.
+  it: Quando in Kamčatka scocca il Capodanno, a Kaliningrad è ancora il pomeriggio del trentuno dicembre.
+- Из-за ра́зницы во вре́мени одна́ и та же да́та начина́ется в Росси́и в ра́зное вре́мя.
+  it: A causa della differenza di orario, la stessa data comincia in Russia in momenti diversi.
 
 ex2:
 - Камча́тка [опережа́ет] Москву́ на де́вять часо́в.
   it: La Kamčatka è avanti di nove ore rispetto a Mosca.
 - Вчера́ ба́бушка [позвони́ла] вну́кам.
   it: Ieri la nonna ha telefonato ai nipoti.
-- Но́вый год [наступи́л] ра́ньше на восто́ке.
-  it: Il Capodanno è arrivato prima a est.
+- По́лночь [наступи́ла] ра́ньше на восто́ке.
+  it: La mezzanotte è scoccata prima a est.
 - В Калинингра́де сейча́с [ве́чер], а на Камча́тке уже́ [у́тро].
   it: A Kaliningrad ora è sera, in Kamčatka è già mattina.
 - Я [бы] позвони́л, но уже́ по́здно.
   it: Chiamerei, ma è già tardi.
 
 tasks:
-- Предста́вьте себе́ библиоте́ку, где са́мые ну́жные кни́ги лежа́т на столе́ у вхо́да. Э́то и есть иде́я кэ́ша. Компью́тер храни́т в бы́строй па́мяти то, что неда́вно испо́льзовал, и поэ́тому не и́щет э́то ка́ждый раз за́ново. Наприме́р, когда́ вы открыва́ете сайт во второ́й раз, бра́узер — програ́мма, в кото́рой открыва́ют са́йты, — берёт карти́нки со своего́ стола́, а не скача́ет их сно́ва. Так страни́ца открыва́ется быстре́е. Гла́вный риск в том, что кэш мо́жет устаре́ть: тогда́ вы ви́дите ста́рую ве́рсию, пока́ па́мять не обнови́тся. Поэ́тому иногда́ поле́зно очи́стить кэш, и тогда́ страни́ца загру́зится за́ново. Кэш похо́ж на запи́ску на столе́: он помога́ет, пока́ не ста́нет ста́рым. И́менно поэ́тому кэш поле́зен, но тре́бует внима́ния. Так рабо́тают мно́гие програ́ммы, а не то́лько бра́узеры. Тако́й приме́р поймёт вся́кий, кто не разбира́ется в компью́терах.
+- Предста́вьте себе́ библиоте́ку, где са́мые ну́жные кни́ги лежа́т на столе́ у вхо́да. Э́то и есть иде́я кэ́ша. Компью́тер храни́т в бы́строй па́мяти то, что неда́вно испо́льзовал, и поэ́тому не и́щет э́то ка́ждый раз за́ново. Наприме́р, когда́ вы открыва́ете сайт во второ́й раз, бра́узер — програ́мма, в кото́рой открыва́ют са́йты, — берёт карти́нки со своего́ стола́, а не скача́ет их сно́ва. Так страни́ца открыва́ется быстре́е. Гла́вный риск в том, что кэш мо́жет устаре́ть: тогда́ вы ви́дите ста́рую ве́рсию, пока́ па́мять не обнови́тся. Поэ́тому иногда́ поле́зно очи́стить кэш, и тогда́ страни́ца загру́зится за́ново. Кэш похо́ж на запи́ску на столе́: он помога́ет, пока́ не устаре́ет. И́менно поэ́тому кэш поле́зен, но тре́бует внима́ния. Так рабо́тают мно́гие програ́ммы, а не то́лько бра́узеры. Тако́й приме́р поймёт да́же тот, кто не разбира́ется в компью́терах.
   task.it: Spiega in russo, in circa 120 parole, un'idea della tua materia in modo semplice: una sola idea, un esempio concreto, e nessun termine lasciato senza spiegazione.
   rubric.it: C'è una sola idea, che viene spiegata con parole semplici; c'è un esempio concreto e riconoscibile; ogni termine tecnico è spiegato, come «кэш» e «бра́узер»; il registro è divulgativo e chiaro; la lunghezza è di circa 120 parole.

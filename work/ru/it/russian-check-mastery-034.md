@@ -1,0 +1,267 @@
+# Russian Padronanza 034-049 (it base): last reading, 2026-12-22
+
+Every line of lessons 034-049 read: dialogue, exercises, notes, tables, tasks, Italian. Format: lesson | place | old → new | why. "frase N" is the dialogue line, counted from 1.
+
+- 034 | frase 8 | У меня́ хва́тит на шесть слов, не бо́льше. → Де́нег у меня́ хва́тит на шесть слов, не бо́льше. | «хва́тит» had nothing to be enough of
+- 034 | frase 12 | и ка́ждое сто́ит как сло́во. → и ка́ждый знак сто́ит как сло́во. | agreement: «ка́ждое» had no neuter noun
+- 034 | frase 14 | Ча́сто пи́шут и ещё про́ще: → Ча́сто пи́шут ещё про́ще: | extra «и»
+- 034 | frase 21 | Э́то умести́тся в шесть, и оста́нется на сда́чу. → В шесть укла́дываемся, ещё и сда́ча бу́дет. | «оста́нется на сда́чу» is not said
+- 034 | frase 22 | а «не права́» я скажу́ ей в лицо́. → а «не права́» я скажу́ ей сама́. | «сказа́ть в лицо́» is for a harsh truth, not for one's own fault
+- 034 | frase 22 it | e che avevo torto glielo dirò in faccia. → e che avevo torto glielo dirò di persona. | follows the Russian
+- 034 | frase 28 it | "PERDONA". Una parola. → "PERDONAMI". Una parola. | what an Italian telegram would say, one word too
+- 034 | nota 5 | «хвата́ть» regge «на» con l'accusativo per dire "per quanto": «хва́тит на шесть слов». → «хвата́ть / хвати́ть», "bastare", è impersonale: ciò che basta va al genitivo, «де́нег», e ciò per cui basta va con «на» e l'accusativo, «на шесть слов». | «на» does not mean "per quanto"; the note repeated its own quote
+- 034 | nota 8 | l'aggettivo breve femminile ha la desinenza accentata. → è l'aggettivo breve femminile di «прав», con l'accento sulla desinenza. | not true of every short feminine
+- 034 | nota 9 | Le maiuscole conservano gli accenti. → L'accento sulle maiuscole è per te che leggi: in un telegramma vero non c'è. | a telegram has no stress marks
+- 034 | task | Привезу́ тебе́ варе́нье из Москвы́. → Привезу́ тебе́ конфе́т из Москвы́. | sense: jam is what the mother makes
+- 034 | frase 23 | никто́ не стал торопи́ть: → никто́ не стал её торопи́ть: | the verb wants its object; length
+- 035 | frase 6 | Нет, э́то почти́ просторе́чное сло́во. → Нет, Жа́нна, э́то почти́ просторе́чное сло́во. | the third speaker had no name anywhere
+- 035 | frase 6 it | No, è un verbo quasi popolare. → No, Žanna, è un verbo quasi popolare. | follows the Russian
+- 035 | frase 8 | и им смею́тся над знатоко́м. → и так посме́иваются над знатока́ми. | «им смею́тся над» is not Russian usage
+- 035 | frase 8 it | e con lui si prende in giro l'intenditore. → e così si prendono in giro gli intenditori. | follows the Russian
+- 035 | frase 10 it | Certo: la virgola va prima del gerundio. Di solito → Certo: "Uscì, senza dire una parola". In russo di solito | the quoted sentence was not translated
+- 035 | frase 11 | мне то́же убра́ть? → мне убра́ть? | nothing had been removed before
+- 035 | frase 11 it | devo toglierlo anch'io? → devo toglierlo? | follows the Russian
+- 035 | frase 13 | Ещё мэр. У меня́ так: → Ещё про мэ́ра. У меня́ так: | case
+- 035 | frase 17 | Тепе́рь заголо́вок на весь разворо́т: → Тепе́рь гла́вный заголо́вок, на обло́жку: | contradiction: from frase 19 on it is the cover, not a double page
+- 035 | frase 17 it | Adesso il titolo per tutta la doppia pagina: → Adesso il titolo principale, per la copertina: | follows the Russian
+- 035 | frase 18 it | e via anche le sigle della virgola e del punto. → e via anche le sigle della virgola e del punto. "FIERA APRE SABATO VENITE". | the headline was not translated
+- 035 | frase 20 | Тогда́ оста́вим то́лько глаго́л: «ЖДЁМ». → Тогда́ оди́н глаго́л: «ЖДЁМ». | sense: «ждём» was not in the headline, so it cannot be «left»
+- 035 | frase 20 it | Allora lasciamo solo il verbo. La desinenza → Allora un verbo solo: "ASPETTIAMO". La desinenza | follows the Russian
+- 035 | frase 21 | Да́та и ме́сто стоя́т ря́дом, в афи́ше, а э́то сло́во → Да́та и ме́сто бу́дут внизу́, ме́лко, а э́то сло́во | sense: a cover has no «афи́ша» beside it
+- 035 | frase 21 it | Aspettiamo. La data e il luogo stanno accanto, nel programma, e questa parola → "ASPETTIAMO". La data e il luogo andranno in basso, in piccolo, e questa parola | follows the Russian
+- 035 | frase 26 | Впервы́е за мно́го лет, а мне их да́же не хвата́ет. → Впервы́е за мно́го лет, и мне их да́же не хвата́ет. | «а» opposed nothing
+- 035 | sezione 2 | due parole quasi uguali cambiano senso con il caso che le segue, o con il suffisso. → due parole quasi uguali si distinguono per il prefisso, per il suffisso e per ciò che le segue. | false: «оде́ть» and «наде́ть» take the same case
+- 035 | sezione 5 | «Конфе́та» — шокола́дная и́ли караме́ль в обёртке → «Конфе́та» мо́жет быть шокола́дной, мо́жет быть караме́лью в обёртке | quote as in lesson 33
+- 035 | sezione 5 | «Гастроно́м» — магази́н проду́ктов → «Гастроно́м» — продукто́вый магази́н | quote as in lesson 33
+- 035 | sezione 6 | и ка́ждое стои́т как сло́во → и ка́ждый знак сто́ит как сло́во | quote as in lesson 34; «стои́т» was the wrong word (costa = сто́ит)
+- 035 | task | Вчера́ в четве́рг на планёрке → Вчера́ на планёрке | «Вчера́, в четве́рг,» wants commas; the model must be shorter than the text (it had 39 words for 38)
+- 035 | task | попроси́л переписа́ть вступле́ние и заголо́вок. → попроси́л переписа́ть вступле́ние. | the same; nobody had spoken of the headline
+- 035 | rubrica | le virgole e il trattino sono al loro posto. → le virgole sono al loro posto. | the model needs no dash
+- 036 | frase 1 it | Lo statuto del SNT "Alba" mi hanno dato insieme → Lo statuto dell'associazione di giardinieri "Alba" me l'hanno dato insieme | Italian: untranslated initials, missing pronoun
+- 036 | frase 2 | определя́ет поря́док жи́зни това́рищества → определя́ет поря́док де́ятельности това́рищества | the formula of a statute; «поря́док жи́зни» is for a person
+- 036 | frase 5 it | "Essere obbligato" vuol dire → "È tenuto" vuol dire | quotes frase 4
+- 036 | frase 8 it | "Va pagato" vuol dire "deve essere versato" → "Va pagata" vuol dire "deve essere versata" | quotes frase 7
+- 036 | frase 12 | Соба́ка без поводка́ — э́то вопро́с ко всем сра́зу. → Соба́ка без поводка́ — э́то уже́ не ли́чное де́ло хозя́ина, а о́бщее. | «вопро́с ко всем» is a question put to all: no sense
+- 036 | frase 12 it | Un cane senza guinzaglio è una questione che riguarda tutti insieme. → Un cane senza guinzaglio non è più affare del padrone, ma di tutti. | follows the Russian
+- 036 | frase 14 | мо́жно прийти́ на собра́ние, мо́жно не прийти́, и э́то не наруше́ние. → мо́жно прийти́ на собра́ние, мо́жно и не приходи́ть, и э́то не наруше́ние. | aspect: «мо́жно не» takes the imperfective
+- 036 | frase 31 | «Реша́ются» — страда́тельная фо́рма: в предложе́нии не ска́зано, кто реша́ет. → «Реша́ются» — страда́тельная фо́рма: кто реша́ет, ска́зано то́лько в са́мом конце́, твори́тельным падежо́м. | false: frase 30 says who, «о́бщим собра́нием»
+- 036 | frase 31 it | Il verbo è alla forma passiva: la frase non dice chi decide. → Il verbo è alla forma passiva: chi decide è detto solo in fondo, con il complemento d'agente. | follows the Russian
+- 036 | nota 1 | 1. «настоя́щий» (frase 2): nel linguaggio → 1. «СНТ» (frase 1) è la sigla di «садово́дческое некомме́рческое това́рищество», l'associazione dei proprietari di piccoli lotti con orto e dacia. «Настоя́щий» (frase 2): nel linguaggio | the initials were never explained
+- 036 | nota 1 | Il senso di "vero, autentico" esiste, ma è del parlato: «настоя́щий банк» (lezione 19) è una banca vera. Il dimostrativo chiude il testo sul documento che lo contiene, come si fa nei regolamenti. → Fuori dai documenti il senso più comune è "vero, autentico". | false: that sense is neutral, not spoken; the last sentence said nothing
+- 036 | nota 5 | "non più tardi del primo giugno", con il genitivo del mese; → "non più tardi del primo giugno": dopo il comparativo il termine di paragone va al genitivo; | the genitive comes from the comparative
+- 036 | nota 6 | «обя́зан» è un obbligo che qualcuno ha scritto, → «обя́зан» è di solito un obbligo che viene da una regola o da una promessa, | too narrow
+- 036 | nota 8 | il verbo diventa un nome e la frase si accorcia. → il verbo diventa un nome e la persona che agisce sparisce. | false: officialese does not shorten
+- 036 | nota 9 | lo stesso passivo regge «реша́ются» (frase 31). → «реша́ются» (frase 30) è lo stesso passivo, ma lì chi decide è detto, con lo strumentale «о́бщим собра́нием». | follows the text
+- 036 | nota 10 | aggettivo breve usato solo come predicato: "ha facoltà di", "può". → parola invariabile, usata solo come predicato: "ha facoltà di", "può". Si dice «он впра́ве», «она́ впра́ве», «они́ впра́ве», senza accordo. | false: «впра́ве» is a predicative adverb, not a short adjective
+- 036 | ex1.1 | впра́ве не прийти́ на собра́ние, → впра́ве не приходи́ть на собра́ние, | aspect: permission not to do takes the imperfective
+- 036 | ex1.2 it | e ora sa che cos'è un avviso scritto. → e ora sa che cos'è un avviso del genere. | тако́е предупрежде́ние
+- 036 | ex2.1 | Ты [впра́ве] не пойти́ на собра́ние. → Ты [впра́ве] не ходи́ть на собра́ние. | the same aspect
+- 036 | task | жгут то́лько в отведённом ме́сте. → жгут то́лько в специа́льном ме́сте. | «отведённом» is the statute's formula
+- 036 | task | без письма́ от правле́ния. На собра́ние ходи́ть мо́жно, но никто́ не заставля́ет. → без письма́ от правле́ния. Большо́й пра́здник снача́ла обсуди́ с правле́нием. На собра́ние ходи́ть мо́жно, но никто́ не заставля́ет. Голосу́ет то́лько тот, кто заплати́л взнос. | 65 words for circa 80; facts of frasi 20 and 23
+- 037 | frase 2 | Все три начина́ются одина́ково, а конча́ются по-ра́зному. → Ша́пка у всех трёх одна́ и та же, а да́льше ме́жду ни́ми нет ничего́ о́бщего. | false: the first opens with «Вы мне надое́ли», the second with «Уважа́емый»; only the heading is the same
+- 037 | frase 2 it | Tutte e tre cominciano allo stesso modo, ma finiscono in modo diverso. → L'intestazione è la stessa in tutte e tre, ma dopo non hanno niente in comune. | follows the Russian
+- 037 | frase 4 it | La domanda si scrive su un modulo fisso, e il modulo ha le sue regole: → La domanda si scrive in una forma stabilita, che ha le sue regole: | фо́рма is not a printed form
+- 037 | frase 9 it | da parte della responsabile del reparto ordini, → da parte dell'addetta dell'ufficio ordini, | ме́неджер отде́ла is an employee (frase 1), not its head
+- 037 | frase 11 | Обы́чно предупрежда́ют за две неде́ли, и так при́нято почти́ везде́. → Обы́чно предупрежда́ют за две неде́ли: тако́е здесь о́бщее пра́вило. | fact: it is the rule, not a custom of some firms
+- 037 | frase 11 it | con due settimane di anticipo, e così si fa quasi ovunque. → con due settimane di anticipo: è la regola generale. | follows the Russian
+- 037 | frase 12 | Две неде́ли — срок переда́чи дел: кто́-то до́лжен приня́ть рабо́ту, и без э́того уходи́ть нельзя́. → За э́ти две неде́ли передаю́т дела́: кто́-то до́лжен приня́ть рабо́ту, пока́ челове́к не ушёл. | false: once the notice is over one may leave
+- 037 | frase 12 it | Due settimane sono il tempo per passare le consegne: qualcuno deve prendere il lavoro, e senza questo non si può andar via. → In quelle due settimane si passano le consegne: qualcuno deve prendere in mano il lavoro prima che la persona se ne vada. | follows the Russian
+- 037 | frase 14 | терпе́ть ва́шего бардака́ не бу́ду, и я увольня́юсь!» → терпе́ть ва́шего бардака́ не бу́ду: я увольня́юсь!» | «и я» joined nothing
+- 037 | frase 15 | «Ско́лько мо́жно: за полго́да меня́ → «Ско́лько мо́жно! За полго́да меня́ | punctuation of the exclamation
+- 037 | frase 19 | ка́ждое сло́во проверя́ешь, и оно́ всё равно́ выхо́дит сли́шком ве́жливым. → ка́ждое сло́во проверя́ют по три ра́за, и от э́того слов стано́вится то́лько бо́льше. | repeated frase 18
+- 037 | frase 19 it | si controlla ogni parola, e comunque viene fuori troppo cortese. → si ricontrolla ogni parola tre volte, e così le parole non fanno che aumentare. | follows the Russian
+- 037 | frase 21 it | Vorrei ringraziare il collettivo per → Vorrei ringraziare i colleghi per | Italian
+- 037 | frase 22 | ка́ждая фра́за в нём извиня́ется за предыду́щую. → ка́ждая фра́за в нём извиня́лась за предыду́щую. | tense
+- 037 | frase 22 it | e ogni frase si scusa per quella precedente. → e ogni frase si scusava per quella precedente. | follows the Russian
+- 037 | frase 28 | Одна́ строка́, без извине́ний, без оби́д и без ли́шних слов. → Одна́ строка́, без извине́ний и без оби́д. | frase 29 says it again
+- 037 | frase 28 it | senza scuse, senza offese e senza parole di troppo. → senza scuse e senza risentimenti. | оби́да is not "offesa" here
+- 037 | frase 30 | Зато́ така́я фо́рма как раз нужна́ докуме́нту: в ней есть всё, что ну́жно. → Зато́ есть всё, что ну́жно: кто пи́шет, о чём про́сит и с како́го числа́. | the third line in a row saying the same
+- 037 | frase 30 it | Però proprio questa forma serve al documento: contiene tutto ciò che serve. → In compenso c'è tutto ciò che serve: chi scrive, che cosa chiede e da quale giorno. | follows the Russian
+- 037 | frase 31 | а не разгово́р, и в докуме́нте ли́шнего не ну́жно. → а не разгово́р: на него́ не отвеча́ют, его́ подпи́сывают. | the same; now it prepares the ending
+- 037 | frase 31 it | non una conversazione, e in un documento il superfluo non serve. → non una conversazione: non le si risponde, la si firma. | follows the Russian
+- 037 | frase 32 | да́та уже́ стои́т, и э́то то́же фо́рмула. → их ви́дно по да́там. | sense: a date is not a formula
+- 037 | frase 32 it | la data c'è già, e anche questa è una formula. → si vedono dalle date. | follows the Russian
+- 037 | frase 35 | чита́ют до́льше всего́, а то, что напи́сано ко́ротко, подпи́сывают быстре́е. → он откла́дывает на пото́м, а то, что напи́сано ко́ротко, подпи́сывает сра́зу. | sense: long texts take longer to read says nothing
+- 037 | frase 35 it | Perciò ciò che è scritto lungo si legge più a lungo, e ciò che è scritto corto si firma prima. → Perciò quello che è scritto in lungo lo rimanda a dopo, e quello che è scritto in breve lo firma subito. | follows the Russian
+- 037 | nota 4 | Il russo costruisce così il titolo: a chi, poi da chi. In italiano lo stesso schema è "al direttore ... da parte della responsabile". → Il russo costruisce così l'intestazione, che in ufficio si chiama «ша́пка» (frase 2): a chi, poi da chi. In italiano lo stesso schema è "al direttore ... da parte dell'addetta". | «ша́пка» explained; ме́неджер
+- 037 | nota 6 | e nel testo «Вам» e «Вы» restano maiuscoli. → e la seconda lettera lo rispetta sempre; quella arrabbiata scrive «ва́шего» (frase 14) con la minuscola. | frase 14 has the small letter
+- 037 | nota 8 | 8. «извиня́ется» (frase 22): il verbo è riflessivo e dà una persona alla frase: ogni frase si scusa per quella precedente. → 8. «извиня́лась» (frase 22): il soggetto è «фра́за», trattata come una persona: ogni frase si scusa per quella precedente. | quote; being reflexive has nothing to do with it
+- 037 | nota 9 | Il mese resta al genitivo: «января́». → Il mese resta al genitivo: «января́». Molti uffici del personale preferiscono la data senza «с», perché con «с» non è chiaro se quel giorno si lavora ancora. | a real caution about this formula
+- 037 | nota 10 | ma subito dopo (frase 30) ricorda che il documento ha bisogno proprio di questo. → e subito dopo (frase 30) elenca ciò che invece non manca. | follows the text
+- 037 | nota 13 | chi scrive lungo si legge a lungo, e chi scrive corto si firma prima. → chi scrive in lungo aspetta, chi scrive in breve ha subito la firma. | follows the text; Italian
+- 037 | ex1.4 | поэ́тому и да́ту ста́вим не сего́дня, а за́втра. → поэ́тому и да́ту поста́вим за́втра. | «ста́вим не сего́дня, а за́втра» is unclear
+- 037 | ex1.4 it | perciò mettiamo anche la data non di oggi ma di domani. → perciò anche la data la metteremo domani. | follows the Russian
+- 038 | frase 6 | из зо́ны комфо́рта. Про́бовать но́вое. → из зо́ны комфо́рта. Попро́бовать что́-то но́вое. | aspect: parallel to «вы́йти»
+- 038 | frase 6 it | Provare cose nuove. → Provare qualcosa di nuovo. | follows the Russian
+- 038 | frase 10 | Ты угада́л: э́то то, чего́ мы ещё ждём, → Второ́е: э́то то, чего́ мы ещё ждём, | «угада́л» cannot answer an either-or question
+- 038 | frase 10 it | Hai indovinato: è quello → La seconda: è quello | follows the Russian
+- 038 | frase 17 | не опозда́ть на собра́ние. → не опа́здывать на собра́ния. | aspect: a rule for the whole year, as in the task model
+- 038 | frase 22 | Ой, мне то́лько что позвони́ли. → Ой, мне то́лько что написа́ли. | nobody has answered a telephone in the scene
+- 038 | frase 22 it | Oh, mi hanno appena telefonato. → Oh, mi hanno appena scritto. | follows the Russian
+- 038 | frase 27 | Наве́рное, э́то то́же зо́на ро́ста. Пра́вда, не всё успе́л записа́ть. → Пра́вда, не всё успе́л записа́ть. Наве́рное, э́то то́же зо́на ро́ста. | order: the growth area is what he did not do, not what he did
+- 038 | frase 27 it | Normale. Ho fatto tutto quello che avevo promesso, e anche qualcosa in più. Forse anche questo è una zona di crescita. Certo, non sono riuscito a scrivere tutto. → Tutto sommato bene. Ho fatto tutto quello che avevo promesso, e anche qualcosa in più. Certo, non sono riuscito a mettere per iscritto tutto. Forse anche questa è una zona di crescita. | follows the Russian
+- 038 | frase 29 it | L'anno scorso anche a me hanno parlato di una zona di crescita, → Anche l'anno scorso mi avevano parlato di una zona di crescita, | «то́же» goes with the year, not with «мне»
+- 038 | frase 32 | дава́й зака́нчивать: в понеде́льник у нас встре́ча с зака́зчиком. → дава́й зака́нчивать: у меня́ че́рез пять мину́т совеща́ние. | a meeting on Monday is no reason to stop now; two frasi later she has a meeting «сейча́с»
+- 038 | frase 32 it | chiudiamo: lunedì abbiamo la riunione con il cliente. → chiudiamo: fra cinque minuti ho una riunione. | follows the Russian
+- 038 | frase 34 | Но сейча́с у меня́ совеща́ние, так что → Но мне уже́ пора́ на совеща́ние, так что | follows frase 32
+- 038 | frase 34 it | Ma adesso ho una riunione, quindi → Ma adesso devo andare alla riunione, quindi | follows the Russian
+- 038 | frase 35 | А фидбэ́к на тебя́ мо́жно дать? Ты же то́же моя́ зо́на ро́ста. → А мо́жно и мне дать тебе́ фидбэ́к? У тебя́ ведь то́же есть зо́на ро́ста. | government: дать фидбэ́к кому́; a person is not a «зо́на ро́ста»
+- 038 | frase 35 it | Ma posso darti un riscontro su di te? Anche tu sei la mia zona di crescita. → Ma posso darti anch'io un riscontro? Anche tu avrai pure una zona di crescita. | follows the Russian
+- 038 | nota 1 | attenuare una critica senza togliergliela. → attenuare una critica senza ritirarla. | Italian
+- 038 | note | «Ники́та» → Nikita | a name in Italian text is written in Italian
+- 038 | nota 9 | con l'accento sulla prima sillaba. Si declina → qui con l'accento sulla seconda sillaba; si sente spesso anche sulla prima. Si declina | the note contradicted the mark of the text
+- 038 | nota 15 | La battuta sta nel fatto che "discuterne" è l'ultima parola della manager, e la conversazione non arriva a un risultato. Non è un rifiuto: è il modo gentile di non rispondere. → Nikita chiede di poter giudicare anche lui, e la manager, che per tutto il colloquio ha giudicato con garbo, con lo stesso garbo si sottrae. Non è un rifiuto: è il modo gentile di non rispondere. | false: «discuterne» is not the last word; the joke is the reversal
+- 038 | ex2.4 | - Я [бы сказа́ла], что ты прав. /   it: Direi che hai ragione. → - Как мать я [бы сказа́ла], что ты прав. /   it: Da madre direi che hai ragione. | the Italian did not settle the gender
+- 038 | ex2.5 it | Di nuovo ironizzi. → Stai di nuovo ironizzando. | Italian
+- 038 | rubrica | cioè l'anno, l'errore, il lunedì e il piano; → cioè l'anno, l'errore, la scadenza di lunedì e il piano; | Italian
+- 039 | frase 2 | остальны́е не пришли́ и не присла́ли дове́ренности. → остальны́е не яви́лись и дове́ренностей не присла́ли. | register of minutes; genitive after the negation
+- 039 | frase 5 it | un condomino del primo piano sull'umidità → un condomino del pianterreno sull'umidità | «пе́рвый эта́ж» is the ground floor (Fondamenti 10)
+- 039 | frase 6 | потому́ что не совпа́ли сро́ки. → потому́ что не согласо́ваны сро́ки. | collocation: the dates of a contract are agreed, they do not «coincide»
+- 039 | frase 6 it | perché i tempi non coincidevano. → perché i tempi non sono ancora concordati. | follows the Russian
+- 039 | frase 10 | собра́ть по́дписи для письма́ в управля́ющую компа́нию, → собра́ть по́дписи под письмо́м о подва́ле в управля́ющую компа́нию, | collocation; the letter had no subject
+- 039 | frase 10 it | le firme per la lettera alla società di gestione, → le firme per la lettera sullo scantinato alla società di gestione, | follows the Russian
+- 039 | frase 11 | потому́ что реше́ние по нему́ ещё не гото́во. → потому́ что цена́ ещё неизве́стна. | a decision is made by the meeting, it cannot be «not ready»
+- 039 | frase 11 it | perché la decisione non è ancora pronta. → perché il prezzo non si conosce ancora. | follows the Russian
+- 039 | frase 12 | Ну, что, каки́е реше́ния при́няли? → Ну что, каки́е реше́ния при́няли? | punctuation: «ну что» is one particle
+- 039 | frase 21 | одни́ про́тив всего́, други́е ни за что. → одни́ про́тив всего́, други́е ни за, ни про́тив. | «ни за что» means "for nothing in the world"
+- 039 | frase 21 it | c'è chi è contro tutto e chi non è a favore di niente. → c'è chi è contro tutto e chi non è né a favore né contro. Si sa. | follows the Russian; the last sentence was missing
+- 039 | frase 29 | собира́ть по́дписи для письма́ в управля́ющую компа́нию, → собира́ть по́дписи под письмо́м о подва́ле в управля́ющую компа́нию, | as frase 10
+- 039 | frase 29 it | le firme per una lettera alla società di gestione, → le firme per una lettera sullo scantinato alla società di gestione, | follows the Russian
+- 039 | frase 31 | У меня́, на пя́том. И́ли у почто́вых я́щиков. Звоно́к → Лист пока́ у меня́, на пя́том, а за́втра бу́дет у почто́вых я́щиков. Звоно́к | sense: the secretary collects, so why at the speaker's; two places without a reason
+- 039 | frase 31 it | Da me, al quinto piano. O alla cassetta delle lettere. Il campanello → Per ora il foglio ce l'ho io, al quarto piano, e domani sarà vicino alle cassette delle lettere. Il campanello | follows the Russian; пя́тый эта́ж = quarto piano
+- 039 | nota 1 | con frasi brevi e senza soggetto. Il russo non dice chi parla: ogni riga è un fatto del verbale. → con frasi brevi e spesso senza soggetto: ogni riga è un fatto, senza commenti. | false: frasi 2 and 6 have a subject
+- 039 | nota 4 | il passato plurale senza soggetto dice che qualcosa è stato fatto, senza dire da chi. Nel verbale è la regola: registra l'atto, non chi lo compie. → i verbi al passato plurale aprono le parti del verbale. «Слу́шали» e «Постанови́ли» non hanno soggetto, perché agisce tutta l'assemblea; «Вы́ступили» qui ce l'ha, «тро́е жильцо́в», ma senza nomi. | false for «вы́ступили»
+- 039 | nota 14 | dice che nulla è stato deciso, e il vicino → vorrebbe dire che tutto è in regola; dopo tanti rinvii vuol dire che non si muove niente, e il vicino | false: the roof was decided
+- 039 | ex1.5 it | scrivetelo per iscritto entro venerdì. → comunicatelo per iscritto entro venerdì. | Italian
+- 039 | task | Я сиде́ла у окна́ и всё слы́шала. Снача́ла председа́тель всё рассказа́л и предложи́л поста́вить шлагба́ум. Пото́м тро́е жильцо́в вы́ступили про́тив, а остальны́е молча́ли. Говори́ли споко́йно, без кри́ка. Голосова́ли де́вять челове́к за и тро́е про́тив. В о́бщем, шлагба́ум бу́дет, а заказа́ть его́ поручи́ли председа́телю. Ну, ты же зна́ешь, как у нас голосу́ют. Так что за́втра во дворе́ уже́ все бу́дут об э́том говори́ть. → Снача́ла председа́тель рассказа́л, что э́то за шлагба́ум и где он бу́дет стоя́ть. Ну, тут сра́зу встаёт оди́н: я, говори́т, про́тив. За ним второ́й, тре́тий. Тро́е вы́ступили, и все про́тив. А пото́м проголосова́ли, и что ты ду́маешь? Де́вять за и то́лько тро́е про́тив. Так что шлагба́ум у нас бу́дет. А заказа́ть его́ поручи́ли председа́телю: сам докла́дывал — сам и зака́зывай. | the model added facts (the window, the calm, tomorrow) that its rubric forbids, and «голосова́ли де́вять челове́к за» is not Russian
+- 040 | frase 5 | Поэ́тому дове́ренность обы́чно выдаётся на конкре́тное де́ло. → Дове́ренность обы́чно выдаётся на конкре́тное де́ло. | «поэ́тому» explained nothing
+- 040 | frase 5 it | Per questo la procura di solito è rilasciata → La procura di solito è rilasciata | follows the Russian
+- 040 | frase 11 | Э́то запи́сывают обы́чно пря́мо в те́ксте. → Тако́е усло́вие обы́чно ука́зывают пря́мо в те́ксте. | government: запи́сывать в текст; word order
+- 040 | frase 11 it | Di solito queste cose si scrivono proprio nel testo. → Di solito una condizione così si indica direttamente nel testo. | follows the Russian
+- 040 | frase 17 it | Allora può annullarla in qualsiasi momento: → Allora può revocarla in qualsiasi momento: | the Italian term
+- 040 | frase 19 | Я. Я должна́ удостове́рить ва́шу по́дпись. Для э́того ну́жен па́спорт. → Я. Вы подпи́шете при мне, и я удостове́рю дове́ренность. Для э́того ну́жен па́спорт. | fact: the notary certifies the power of attorney, signed before her
+- 040 | frase 19 it | Io. Sono tenuta a certificare la sua firma, e per questo serve il passaporto. → Io. Lei firma davanti a me, e io autentico la procura. Per questo serve il passaporto. | follows the Russian
+- 040 | frase 23 | а на са́мой дове́ренности ва́ша по́дпись бу́дет удостове́рена. → а сама́ дове́ренность бу́дет удостове́рена сего́дня. | the same
+- 040 | frase 23 it | e sulla procura stessa la sua firma sarà certificata. → e la procura stessa sarà autenticata oggi. | follows the Russian
+- 040 | nota 8 | 8. «срок де́йствия» (frase 15) → 8. «о сро́ке де́йствия» (frase 15) | quote as in the line
+- 040 | nota 9 | 9. «удостове́рить» (frase 19): il verbo del notaio che attesta una firma apposta davanti a lui. In italiano si dice "autenticare" o "certificare la firma". → 9. «удостове́рю» (frase 19): futuro perfettivo di «удостове́рить», il verbo del notaio che dà valore legale a un atto firmato davanti a lui, «при мне». In italiano si dice "autenticare". | follows the text
+- 040 | nota 10 | la forma breve («по́дпись бу́дет удостове́рена») → la forma breve («дове́ренность бу́дет удостове́рена») | follows the text
+- 040 | nota 13 | è la battuta: la macchina resta dove sta, nel garage, fuori dalla procura. → è un modo fisso di dire "che resti lì, non toccatela". | the joke belongs to the last note
+- 040 | nota 14 | con la frase più semplice, e la battuta sta nel fatto che il garage si vende e l'auto no, come il nonno aveva già detto. → con due permessi che non stanno insieme: se il garage si vende, la macchina non può restare dove sta. Il nonno non se ne accorge, o non vuole accorgersene. | the note had missed the joke
+- 040 | ex1.2 | Нота́риус удостове́рит ва́шу по́дпись, но прове́рит и па́спорт. → Нота́риус удостове́рит дове́ренность, но снача́ла прове́рит ваш па́спорт. | as frase 19
+- 040 | ex1.2 it | Il notaio certificherà la sua firma, ma controllerà anche il passaporto. → Il notaio autenticherà la procura, ma prima controllerà il suo passaporto. | follows the Russian
+- 040 | task | она́ остаётся де́душкина. → она́ остаётся де́душкиной. | остава́ться takes the instrumental
+- 041 | frase 1 it | in una famiglia di un sacerdote di campagna. → nella famiglia di un sacerdote di campagna. | Italian
+- 041 | frase 31 | а «Свод» — де́йствующее пра́во. → а «Свод» — пра́во, де́йствовавшее тогда́. | fact: the Свод is no longer in force
+- 041 | frase 31 it | il Compendio è il diritto in vigore. → il Compendio è il diritto allora in vigore. | follows the Russian
+- 041 | nota 13 | «Ты́сячи ука́зов» è un genitivo plurale dopo «ты́сячи». → In «ты́сячи ука́зов» il secondo nome va al genitivo plurale, perché «ты́сячи» si comporta come un nome di quantità. | the note called the whole phrase a genitive
+- 041 | ex1.1 | заняла́ не́сколько лет и тре́бовала внима́ния. → заняла́ не́сколько лет и потре́бовала большо́го внима́ния. | the Italian has "molta"; aspect parallel to «заняла́»
+- 042 | frase 1 it | di un lotto nel SNT "Radura del Bosco", → di un lotto nell'associazione di giardinieri "Radura del Bosco", | untranslated Russian initials
+- 042 | frase 4 it | La domanda l'ho scritta secondo il modulo: → La domanda l'ho scritta nella forma prescritta: | «по фо́рме» is not a printed form
+- 042 | frase 5 it | del consiglio direttivo del SNT "Radura del Bosco" → del consiglio direttivo dell'associazione di giardinieri "Radura del Bosco" | the same
+- 042 | frase 7 | что в заявле́нии ли́шнее не ну́жно, → что в заявле́нии ли́шнего не ну́жно, | genitive after «не ну́жно»
+- 042 | frase 8 it | e che a casa sua nel capanno stessero dieci samovar. → e che a casa, nel capanno, tenesse dieci samovar. | Italian
+- 042 | frase 19 | самова́р до́лжен быть электри́ческий. → самова́р до́лжен быть электри́ческим. | instrumental after «быть» in an official letter
+- 042 | sezione 2 | 2. Il frame di una domanda → 2. Lo schema di una domanda | English word
+- 043 | frasi 9, 11, task | но́белевск → Но́белевск | spelling: «Но́белевская пре́мия» takes the capital
+- 043 | frase 12 | Кста́ти, о слова́х. «Рефле́кс» пришло́ к нам из латы́ни → Кста́ти, о слова́х. Сло́во «рефле́кс» пришло́ к нам из латы́ни | agreement: «рефле́кс» is masculine
+- 043 | frase 26 | и о еде́ я не сказа́л ни сло́ва. → и едо́й в за́ле не па́хнет. | contradiction: he has spoken of food for the whole lecture
+- 043 | frase 26 it | e del mangiare non ho detto una parola. → e in sala non c'è nessun profumo di cucina. | follows the Russian
+- 043 | nota 4 | «по́сле» regge il genitivo plurale. → «по́сле» regge il genitivo, qui plurale. | exact
+- 043 | ex2.1 | - Усло́вный рефле́кс [представля́ет собо́й] связь, кото́рая возника́ет в о́пыте. /   it: Il riflesso condizionato costituisce un legame che nasce nell'esperienza. → - Э́та привы́чка [представля́ет собо́й] обы́чный усло́вный рефле́кс. /   it: Questa abitudine costituisce un normale riflesso condizionato. | it was frase 23 with a blank
+- 043 | ex2.3 | - Тру́дность [состои́т] в том, что соба́ка замеча́ет всё. /   it: La difficoltà consiste nel fatto che il cane nota tutto. → - Тру́дность [состои́т] в том, что студе́нты бы́стро всё забыва́ют. /   it: La difficoltà consiste nel fatto che gli studenti dimenticano tutto in fretta. | it was frase 17 with a blank
+- 044 | frase 2 it | verificarla con più rigore. → verificarla con più rigore e su un numero maggiore di edifici. | the end of the line was not translated
+- 044 | frase 5 | по шкале́ из десяти́ пу́нктов, кото́рую → по десятиба́лльной шкале́, кото́рую | collocation: a scale has «ба́ллы», «пункт» is a calque
+- 044 | frase 15 | когда́ чистота́ влия́ет на поведе́ние жильцо́в, а не наоборо́т. → когда́ и чистота́, и ве́жливость зави́сят от како́й-то тре́тьей причи́ны. | frase 12 had said it already
+- 044 | frase 15 it | il caso in cui la pulizia influisce sul comportamento dei condomini, e non viceversa. → il caso in cui sia la pulizia sia la cortesia dipendano da una terza causa. | follows the Russian
+- 044 | frase 19 | Ито́г. Мы не утвержда́ем, → Мы не утвержда́ем, | the summary came eight lines before the end, with new results after it
+- 044 | frase 19 it | Riepilogo. Non affermiamo che → Non affermiamo che | follows the Russian
+- 044 | frase 27 | Таки́м о́бразом, гипо́теза остаётся откры́той, → Ито́г. Таки́м о́бразом, гипо́теза остаётся откры́той, | the summary stands where the paper ends
+- 044 | frase 27 it | In conclusione l'ipotesi resta aperta, → Riepilogo. In conclusione, l'ipotesi resta aperta, | follows the Russian
+- 044 | frase 20 it | La verifica richiederà un'osservazione più lunga, che tenga conto sia della composizione dei residenti sia dell'età dell'edificio, per alcuni anni. → La verifica richiederà un'osservazione di alcuni anni, che tenga conto sia della composizione dei residenti sia dell'età degli edifici. | follows the Russian
+- 044 | frase 22 it | e anche questo limita le nostre conclusioni. → e anche questo limita le nostre conclusioni, soprattutto per gli edifici di vecchia costruzione. | the end of the line was not translated
+- 044 | frase 24 it | Probabilmente le portinaie hanno idee proprie → Forse le portinaie hanno idee proprie | возмо́жно
+- 044 | frase 26 it | che la stessa osservazione abbia spinto → che la procedura stessa di osservazione abbia spinto | «сама́» is not "the same"
+- 044 | nota 4 | verbo di metodo al plurale impersonale, con il «мы» sottinteso. → verbo di metodo al plurale senza soggetto: conta che cosa si registrava, non chi lo faceva. | no «мы» is understood in this form
+- 044 | nota 5 | 5. «по шкале́ из десяти́ пу́нктов» (frase 5): «по» con il dativo dice "secondo", «из» con il genitivo plurale «десяти́» dice "di dieci". → 5. «по десятиба́лльной шкале́» (frase 5): «по» con il dativo dice "secondo". «Десятиба́лльный» è un composto, «де́сять» al genitivo («десяти́») più «балл», "punto, voto": "di dieci punti". | follows the text
+- 044 | nota 11 | «Существу́ют» è al plurale senza articolo, come in italiano "esistono". → «Существу́ют» precede il soggetto, come in italiano "esistono". | a verb has no article
+- 044 | nota 12 | «А не наоборо́т» vale "e non viceversa". → «Зави́сят от» regge il genitivo: «от тре́тьей причи́ны». | follows the text
+- 044 | nota 14 | «Ито́г» (frase 19) apre la sezione in cui l'autore dice che cosa afferma e che cosa no: "affermiamo soltanto" è la misura della prudenza. → Nella frase 19 l'autore dice che cosa afferma e che cosa no: «лишь», "soltanto", è la misura della prudenza. | follows the text
+- 044 | nota 15 | 15. «Таки́м о́бразом» e «пожа́луй» (frase 27) chiudono l'articolo → 15. «Ито́г» (frase 27) apre il riepilogo; «Таки́м о́бразом» e «пожа́луй» chiudono l'articolo | follows the text
+- 044 | nota 15 | è un passivo impersonale, "sono necessarie ulteriori ricerche". → ha il verbo in «-ся» e il soggetto dopo, "sono necessarie ulteriori ricerche". | not impersonal: the subject is «иссле́дования»
+- 044 | ex2.3 | - Тре́буются [дальне́йшие] иссле́дования. /   it: Sono necessarie ulteriori ricerche. → - [Дальне́йшие] наблюде́ния мы провели́ в друго́м райо́не. /   it: Le ulteriori osservazioni le abbiamo condotte in un altro quartiere. | it was frase 28 with a blank
+- 044 | ex2.4 | - Э́ти вы́воды нельзя́ [счита́ть] оконча́тельными. /   it: Queste conclusioni non si possono considerare definitive. → - Э́тот результа́т нельзя́ [счита́ть] случа́йным. /   it: Questo risultato non si può considerare casuale. | it was frase 17 with a blank
+- 044 | task 2 | «Ка́ждое „здра́вствуйте” де́лает → «Ка́ждое „здра́вствуйте“ де́лает | Russian inner quotes close with “
+- 044 | task 2 | иссле́дование э́того не изуча́ло; → иссле́дование э́того не проверя́ло; | «иссле́дование изуча́ло» is a tautology
+- 044 | task 2 | Тре́буются дальне́йшие иссле́дования. Изуча́лась чистота́ по шкале́ управля́ющей компа́нии, а не сча́стье консье́ржек и́ли восто́рг сосе́дей. → Изуча́лась чистота́ по шкале́ управля́ющей компа́нии, а не сча́стье консье́ржек и́ли восто́рг сосе́дей. Тре́буются дальне́йшие иссле́дования. | the closing formula closes
+- 045 | frase 4 it | su cui si lavora più di un anno. → su cui si lavora per anni. | sense of «не оди́н год»
+- 045 | frase 5 it | La accompagna l'autoreferat, cioè un riassunto del lavoro scritto dall'autore stesso. → La accompagna il riassunto ufficiale, cioè un'esposizione breve del lavoro scritta dall'autore stesso. | no transliterated Russian in Italian
+- 045 | frase 6 it | spesso la si giudica proprio dall'autoreferat. → spesso la si giudica proprio dal riassunto. | the same
+- 045 | frase 7 | сове́те, соста́вленном из специали́стов → сове́те, состоя́щем из специали́стов | collocation: a council «состои́т из» its members
+- 045 | frase 15 | но пи́шут на нём почти́ все. → но пи́шут им почти́ все. | government: писа́ть каки́м сти́лем («на» is for a language)
+- 045 | nota 7 | si legge come una parola sola e si declina poco. → si legge come una parola sola e nello scritto di solito resta invariata. | «si declina poco» says nothing
+- 045 | nota 9 | In italiano lo stesso «noi» suona → In italiano lo stesso "noi" suona | «» are for Russian
+- 045 | ex1.4 | - За дли́нными слова́ми иногда́ не стои́т никако́й но́вой мы́сли. /   it: A volte dietro le parole lunghe non c'è nessuna idea nuova. → - За э́тим отка́зом не стои́т никако́й оби́ды: у профе́ссора про́сто нет вре́мени. /   it: Dietro questo rifiuto non c'è nessun risentimento: il professore semplicemente non ha tempo. | it was frase 21 with two words changed
+- 045 | ex1.5 | - Пе́рвую ступе́нь прохо́дят мно́гие, а до второ́й добира́ются далеко́ не все. /   it: Il primo gradino lo superano in molti, ma al secondo non arrivano affatto tutti. → - Экза́мены сдаю́т мно́гие, но до защи́ты добира́ются далеко́ не все. /   it: Gli esami li danno in molti, ma alla discussione non arrivano affatto tutti. | it was frase 3 word for word
+- 045 | ex2.2 | - Реше́ние до́лжен [утверди́ть] ВАК. /   it: La decisione deve essere confermata dalla VAK. → - Пове́стку дня до́лжен [утверди́ть] председа́тель. /   it: L'ordine del giorno deve essere approvato dal presidente. | it was frase 13 with a blank
+- 045 | ex2.3 | - Чле́ны сове́та голосу́ют [та́йно]. /   it: I membri del consiglio votano in segreto. → - На собра́нии голосова́ли [та́йно], а не откры́то. /   it: All'assemblea si è votato a scrutinio segreto, non in modo palese. | it was frase 12 with a blank
+- 045 | ex2.5 | - Всё бы́ло вку́сно безо вся́ких [огово́рок]. /   it: Era tutto buono senza alcuna riserva. → - Он согласи́лся безо вся́ких [огово́рок]. /   it: Ha accettato senza alcuna riserva. | it was frase 28 with a blank
+- 045 | task | и бесе́ды с пацие́нтами. Устано́влено, → и бесе́ды с пацие́нтами. Осо́бое внима́ние уделя́ется разли́чиям ме́жду у́тренними и вече́рними часа́ми приёма. Устано́влено, | order: the method was given after the conclusions
+- 045 | task | подде́рживают са́ми ожида́ющие. В си́лу → подде́рживают са́ми ожида́ющие. Опи́сано, как занима́ют о́чередь, кто следи́т за поря́дком и как разреша́ются спо́ры. В си́лу | the same
+- 045 | task | Его́ результа́ты мо́гут быть поле́зны при организа́ции приёма. Предполага́ется описа́ть, как занима́ют о́чередь, кто следи́т за поря́дком и как разреша́ются спо́ры. Осо́бое внима́ние уделя́ется разли́чиям ме́жду у́тренними и вече́рними часа́ми приёма. → Результа́ты рабо́ты мо́гут быть поле́зны при организа́ции приёма. | the same; «его́» pointed to a study not yet made
+- 045 | task.it | Scrivi in russo l'autoreferat di una tesi → Scrivi in russo il riassunto ufficiale («авторефера́т») di una tesi | no transliterated Russian
+- 046 | frase 8 | но лю́ди выбира́ли спи́сок. → но лю́ди составля́ли спи́ски. | collocation: a queue «составля́ет спи́сок»
+- 046 | frase 8 it | ma la gente sceglieva la lista. → ma la gente faceva le liste. | follows the Russian
+- 046 | frase 12 it | Ho letto con attenzione l'autoreferat. → Ho letto con attenzione il riassunto ufficiale. | no transliterated Russian in Italian
+- 046 | frase 28 it | chi è l'ultimo al guardaroba? → chi è l'ultimo della fila per il guardaroba? | clear Italian
+- 046 | nota 1 | la formula di apertura, impersonale, con il participio allo strumentale. → la formula di apertura, al passivo in «-ся», con il participio allo strumentale. | not impersonal: the subject is «заседа́ние»
+- 046 | ex2.3 | - Позво́лю себе́ не [согласи́ться]. /   it: Mi permetto di dissentire. → - Разреши́те с ва́ми не [согласи́ться]. /   it: Mi permetta di non essere d'accordo con lei. | it was frase 15 with a blank
+- 046 | ex2.4 | - Сло́во [предоставля́ется] соиска́телю. /   it: La parola viene data al candidato. → - Сло́во [предоставля́ется] второ́му оппоне́нту. /   it: La parola viene data al secondo opponente. | it was frase 1 with a blank
+- 046 | ex2.5 | - В сле́дующей статье́ упуще́ние бу́дет [испра́влено]. /   it: Nel prossimo articolo la mancanza sarà corretta. → - Оши́бка в табли́це бу́дет [испра́влена] за́втра. /   it: L'errore nella tabella sarà corretto domani. | it was frase 19 with one word changed
+- 046 | task | Глубокоуважа́емый соиска́тель, у меня́ → Уважа́емый соиска́тель, у меня́ | «глубокоуважа́емый» goes up to the council, not to the candidate
+- 047 | frase 17 | Снача́ла он прихо́дит на Камча́тку, ведь там по́лночь наступа́ет ра́ньше всех. → Снача́ла он прихо́дит на Камча́тку и на Чуко́тку, ведь там по́лночь наступа́ет ра́ньше, чем во всей остально́й стране́. | «ра́ньше всех» compares people, not places; Chukotka keeps the same time as Kamchatka
+- 047 | frase 17 it | Arriva prima in Kamčatka, perché lì la mezzanotte scocca prima di tutte le altre zone. → Arriva prima in Kamčatka e in Čukotka, perché lì la mezzanotte scocca prima che in tutto il resto del paese. | follows the Russian
+- 047 | nota 2 | «Себе́» è obbligatorio: «предста́вить» da solo vuol dire presentare. → «Себе́» toglie ogni dubbio: «предста́вить» da solo può voler dire anche "presentare". | false: «предста́вь, что...» without «себе́» is common
+- 047 | nota 8 | 8. «в де́сять часо́в ве́чера» e → 8. «де́сять часо́в ве́чера» e | quote as in the line
+- 047 | ex1.3 | в Калинингра́де ещё тот же са́мый день. → в Калинингра́де ещё день три́дцать пе́рвого декабря́. | sense: the same day as what? There it is two in the afternoon of the 31st
+- 047 | ex1.3 it | a Kaliningrad è ancora lo stesso giorno. → a Kaliningrad è ancora il pomeriggio del trentuno dicembre. | follows the Russian
+- 047 | ex1.5 | одна́ и та же да́та в стране́ начина́ется в ра́зные часы́. → одна́ и та же да́та начина́ется в Росси́и в ра́зное вре́мя. | collocation; the Italian says "in Russia"
+- 047 | ex1.5 it | la stessa data in Russia comincia a ore diverse. → la stessa data comincia in Russia in momenti diversi. | follows the Russian
+- 047 | ex2.3 | - Но́вый год [наступи́л] ра́ньше на восто́ке. /   it: Il Capodanno è arrivato prima a est. → - По́лночь [наступи́ла] ра́ньше на восто́ке. /   it: La mezzanotte è scoccata prima a est. | "è arrivato" also gave «пришёл»
+- 047 | task | он помога́ет, пока́ не ста́нет ста́рым. → он помога́ет, пока́ не устаре́ет. | collocation
+- 047 | task | Тако́й приме́р поймёт вся́кий, кто не разбира́ется → Тако́й приме́р поймёт да́же тот, кто не разбира́ется | sense: «вся́кий, кто не» said that only the ignorant understand
+- 048 | frase 1 | вы́шедшая в изда́тельстве «Речна́я излу́чина», посвящена́ → подгото́вленная к печа́ти изда́тельством «Речна́я излу́чина», посвящена́ | contradiction: frasi 24 and 28 recommend it for publication, so it is not out yet
+- 048 | frase 1 it | pubblicata dalla casa editrice "Ansa del fiume", → preparata per la stampa dalla casa editrice "Ansa del fiume", | follows the Russian
+- 048 | frase 1 | со́рок иллюстра́ций и ни одно́й ли́шней скро́мности. → со́рок иллюстра́ций и ни ка́пли ли́шней скро́мности. | «скро́мность» cannot be counted
+- 048 | frase 1 it | e nessuna modestia di troppo. → e nemmeno un briciolo di modestia di troppo. | follows the Russian
+- 048 | frase 2 it | Il lavoro presenta senza dubbio un interesse non solo per gli specialisti, → Il lavoro è senza dubbio di interesse non solo per gli specialisti, | Italian
+- 048 | frase 24 it | Ne vale la fatica. → Ne vale la pena. | Italian
+- 048 | frase 28 | а́втор прие́дет и их попро́бует. → а́втор прие́дет и попро́бует их. | word order
+- 048 | nota 1 | 1. «вы́шедшая в изда́тельстве» (frase 1): participio passato attivo di «вы́йти», "uscita presso". → 1. «подгото́вленная к печа́ти изда́тельством» (frase 1): participio passato passivo di «подгото́вить», con l'agente allo strumentale: "preparata per la stampa dalla casa editrice". | follows the text
+- 048 | nota 14 | la condizione «принципиа́льное», di principio, → la condizione che il recensore considera di principio («принципиа́льным», frase 25) | the form stood nowhere in the text
+- 048 | ex2.4 | - Замеча́ния не [умаля́ют] досто́инств кни́ги. /   it: Le osservazioni non sminuiscono i pregi del libro. → - Э́та оши́бка не [умаля́ет] его́ заслу́г. /   it: Questo errore non sminuisce i suoi meriti. | it was frase 17 with a blank
+- 048 | ex2.5 | - Кни́га мо́жет быть [рекомендо́вана] к печа́ти. /   it: Il libro può essere raccomandato per la stampa. → - Его́ статья́ уже́ [рекомендо́вана] к печа́ти. /   it: Il suo articolo è già stato raccomandato per la stampa. | it was frase 24 with a blank
+- 049 | frase 13 it | Il suo sondaggio presenta senza dubbio un interesse. → Il suo sondaggio è senza dubbio interessante. | Italian
+- 049 | task | что они́ едя́т у́тром. Полу́ченные → что они́ едя́т у́тром. Отде́льно рассма́тривается вопро́с о том, как меня́ется за́втрак дете́й и взро́слых. Полу́ченные | order: part of the method was given after the conclusions
+- 049 | task | на бо́лее широ́ком материа́ле. Отде́льно рассма́тривается вопро́с о том, как меня́ется за́втрак дете́й и взро́слых. Предполага́ется → на бо́лее широ́ком материа́ле. Предполага́ется | the same
+- 049 | task.it | Scrivi in russo l'abstract di una relazione → Scrivi in russo la sintesi di una relazione | English word
+- 042 | frase 11 | правле́ние собра́лось на заседа́ние, → правле́ние собрало́сь на заседа́ние, | stress: the strict form is «собрало́сь» («собра́лось» is also heard)
+- 035 | sezione 2 | | «Оде́ть» зна́чит дать кому́-то оде́жду | → | «Оде́ть» отвеча́ет на вопро́с «кого́?» | | the row stood in no line of lesson 30; it is now frase 5
+- 038 | nota 13 | 13. «пофи́ксить» (frase 22): verbo del gergo, dal verbo inglese per "riparare", con il prefisso «по-» che lo rende perfettivo; al passato «пофи́ксил». → 13. «пофи́ксил» (frase 22): da «пофи́ксить», verbo del gergo formato sul verbo inglese per "riparare", con il prefisso «по-» che lo rende perfettivo; dopo «что́бы» va al passato. | quote as in the line
+
+## Not certain
+
+Nothing here was looked up in an outside source: "from memory" means exactly that.
+
+- 034: that in 1979 «ЗПТ» and «ТЧК» were charged as words is common knowledge, from memory; kept.
+- 036, frase 25: letting a plot only with the board's written consent is the invented association's own rule; by law an owner can probably let without it (from memory). Kept, as the brief allows.
+- 037, nota 9: the caution about «с» before the date of leaving is personnel-office advice, from memory. The line itself keeps «с пятна́дцатого января́», the common form.
+- 038: the stress dictionary gives only «фидбэ́к»; that «фи́дбэк» is also heard is from memory.
+- 039: «пе́рвый эта́ж» and «пя́тый эта́ж» are now "pianterreno" and "quarto piano", as Fondamenti 10 teaches; Fondamenti 67 and 70 and Perfezionamento 5 translate the floor number literally.
+- 040: one year when no term is given, and revocation at the notary's, are the general rule, from memory.
+- 041: facts beyond the plan, from memory and kept: the code of 1649 as the last one before, the Raccolta starting from 1649 in order of date and holding abrogated laws, the Свод ordered by subject. "Codice del Concilio" is one of several Italian names for the «Собо́рное уложе́ние».
+- 042: «собрало́сь» is the strict form, «собра́лось» is also heard (from memory; the dictionary accepts both).
+- 044: «десятиба́лльный» is not in the stress dictionary; the stress is that of «балл».
+- 045: some universities now confer degrees themselves, so «как пра́вило» in frase 13 must stay; that «ВАК» is usually left undeclined in writing is from memory.
+- 047: Chukotka on the same time as Kamchatka (UTC+12), and New Year programmes shown by local time, are from memory.
+- Not checked: whether lessons after 049 quote a line changed here (they were not to be opened).
