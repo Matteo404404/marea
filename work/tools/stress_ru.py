@@ -35,6 +35,8 @@ OK = {
     "со́чах": "quoted as wrong: Со́чи does not decline",
     "нове́е": "English Wiktionary has only но́вее; Russian Wiktionary (Zaliznyak) gives нове́е",
 }
+# words too («го́лос зво́нок», «вы пого́дите»), but in these lessons always written for звоно́к, звонки́, те́сно, погоди́те
+RARE = "зво́нок зво́нки тесно́ пого́дите".split()
 UNSTRESSED = {"из-за", "из-под", "обо", "безо", "изо", "ото", "подо", "передо"}
 
 
@@ -130,6 +132,8 @@ def load():
         out[w] = {int(n.rstrip("?")): not n.endswith("?") for n in ns.split()}
     for w in OK:
         out.setdefault(bare(w), {})[stress(w)] = True
+    for w in RARE:
+        out[bare(w)].pop(stress(w), None)
     return out
 
 
