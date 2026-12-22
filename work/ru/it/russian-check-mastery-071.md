@@ -1,0 +1,97 @@
+# Russian Padronanza 071-077 (it base): last reading, 2026-12-22
+
+Every line of lessons 071-077 read: dialogue, exercises, notes, tables, tasks, Italian. Format: lesson | place | old → new | why. "frase N" is the dialogue line, counted from 1.
+
+- 071 | frase 13 it | su cui sedersi a scommettere quanto dureranno le altalene → su cui stare seduti a chiedersi quanto dureranno le altalene | «гада́ть» is to wonder, not to bet
+- 071 | frase 13 | Что же получи́ли мы, то есть весь дом? → Что же в ито́ге получи́л дом? | «мы» is the paper in every other line; here it became the residents
+- 071 | frase 13 it | Che cosa abbiamo ottenuto noi, cioè tutta la casa? → Che cosa ha ottenuto, alla fine, la casa? | follows the Russian
+- 071 | frase 21 it | Di gente così, a dire il vero, ce n'è più di quanto pensassimo. → Di gente così, tra l'altro, ce n'è più di quanto pensassimo. | «кста́ти»
+- 071 | frase 24 | У́рну поста́вим, фона́рь нам уже́ обеща́ли, а о наве́се поду́маем». → Об у́рне уже́ спо́рят, фона́рь обеща́ли, а о наве́се мы ещё напи́шем». | sense: a newspaper does not install bins, and frase 16 says nobody agrees where the bin goes
+- 071 | frase 24 it | Il cestino lo metteremo, il lampione ce l'hanno già promesso, e alla tettoia penseremo". → Sul cestino si sta già litigando, il lampione è stato promesso, e della tettoia scriveremo ancora". | follows the Russian
+- 071 | nota 5 | mette prima il nome al genitivo plurale e poi il numero, separato dal trattino. → mette prima il nome al genitivo plurale e poi il numero, dopo il verbo o dopo un trattino. | the first of the two quoted items has «бы́ло», no dash
+- 071 | nota 7 | "reliquia, cosa sacra" → "cosa sacra, luogo sacro" | a relic is «рели́квия»
+- 071 | nota 14 | il cortile e le macchine; «о́ба» vorrebbe accanto il suo nome. La → il cortile e le macchine. La | false: «о́ба» also stands alone
+- 071 | nota 15 | L'ultima parola, «не спо́рить», chiude → Le ultime parole, «не спо́рить», chiudono | two words
+- 071 | ex1.1 | Не сто́лько ва́жно, кто был прав, ско́лько то, что двор → Ва́жно не сто́лько то, кто был прав, ско́лько то, что двор | «не сто́лько … ско́лько» must stand before the two things compared
+- 071 | ex1.1 it | quanto che il cortile sia finalmente tornato a sembrare un cortile. → quanto che il cortile somigli finalmente a un cortile. | «стал похо́ж»: nothing says it had been one before
+- 072 | frase 2 | У ка́ждой тако́й уло́вки есть и́мя. → Винова́ты в э́том уло́вки, и у ка́ждой есть своё и́мя. | «тако́й уло́вки» pointed to nothing: no trick had been mentioned
+- 072 | frase 2 it | Ognuno di questi trucchi ha un nome. I manuali → La colpa è di certi trucchi, e ognuno ha il suo nome. I manuali | follows the Russian
+- 072 | frase 13 it | in cui l'argomento si regge da solo. → in cui l'argomento si regge su se stesso. | «сам на себе́»; "da solo" would praise the argument
+- 072 | frase 24 | так не написа́л никто́, да́же инжене́р. → так не написа́л никто́, да́же наш че́стный председа́тель. | no engineer in this text (he is in lesson 71); the honest chairman is in frase 14
+- 072 | frase 24 it | nessuno l'ha scritto, nemmeno l'ingegnere. → nessuno l'ha scritto, nemmeno il nostro onesto presidente. | follows the Russian
+- 072 | ex2.3 | Что бы [ни] реши́ло собра́ние → Что бы [ни реши́ло] собра́ние | a particle alone is not worth a blank
+- 072 | task | «Ты же ве́чно не пла́тишь во́время» → «Ты же сам ве́чно не пла́тишь во́время» | quotation of frase 7
+- 073 | frase 26 it | it: No comment. → it: Nessun commento. | English; the title already has the Italian
+- 073 | nota 1 | detta a chi ha appena letto il proprio romanzo, è → detta a chi ha passato la notte sul suo romanzo, è | "proprio" made the presenter the author
+- 073 | nota 12 | la formula dei portavoce, "no comment". → la formula dei portavoce, "nessun commento". | English
+- 073 | nota 14 | e il nome che la conduttrice pronuncia è già mezzo rivelato. → e la persona che la conduttrice indica è già mezza smascherata. | she says no name, only «ста́ршая сестра́»
+- 073 | ex1.3 it | Si può forse parlare di un libro se se ne sono lette solo la copertina e la prima pagina? → Si può forse parlare di un libro se lei ne ha letto solo la copertina e la prima pagina? | the Russian has «вы»: the Italian must lead back to it
+- 073 | ex1.4 it | in compenso ha ringraziato a lungo per la domanda. → in compenso ha ringraziato molto a lungo per la domanda. | «о́чень до́лго»
+- 073 | ex2.2 | - Вы отвеча́ете вопро́сом [на вопро́с]. → - На экза́мене нельзя́ отвеча́ть вопро́сом [на вопро́с]. | frase 7 with a blank
+- 073 | ex2.2 it | Lei risponde a una domanda con una domanda. → All'esame non si può rispondere a una domanda con una domanda. | follows the Russian
+- 073 | ex2.4 | - Зайдём с друго́й [стороны́]. → - Е́сли он молчи́т, зайди́те с друго́й [стороны́]. | frase 29 with a blank
+- 073 | ex2.4 it | it: Prendiamola da un altro lato. → it: Se tace, la prenda da un altro lato. | follows the Russian
+- 074 | frase 2 | Коне́ц апре́ля, за́втра пе́рвые ма́йские выходны́е, и → Нача́ло ма́я, впереди́ дли́нные ма́йские выходны́е, и | the plan says May; bird cherry (frase 23) and its cold belong to May round Moscow
+- 074 | frase 2 it | Fine aprile, domani cominciano le feste di maggio, e → Inizio maggio, ci aspettano i lunghi giorni di festa, e | follows the Russian
+- 074 | frase 17 | Па́хнет землёй, бензи́ном и пирожка́ми → Па́хнет землёй, рези́новыми сапога́ми и пирожка́ми | no petrol smell in an electric train
+- 074 | frase 17 it | C'è odore di terra, di benzina e di fagottini → C'è odore di terra, di stivali di gomma e di fagottini | follows the Russian
+- 074 | frase 28 it | grida dalla piattaforma la mamma → grida dal vestibolo della carrozza la mamma | «та́мбур» is inside the train; "piattaforma" read as the platform
+- 074 | ex1.4 | стоя́щий здесь со вчера́шнего дня, → стоя́щий здесь с са́мого утра́, | sense: nobody sells ice cream on his feet since yesterday
+- 074 | ex1.4 it | che sta qui da ieri, → che sta qui da stamattina presto, | follows the Russian
+- 074 | ex2.1 | - В саду́ уже́ [цветёт] черёмуха. → - Когда́ [цветёт] черёмуха, в Москве́ ча́сто стано́вится хо́лодно. | frase 23 with one word changed
+- 074 | ex2.1 it | Nel giardino il pado è già in fiore. → Quando fiorisce il pado, a Mosca spesso fa freddo. | follows the Russian
+- 074 | ex2.2 | - Он пожима́ет [плеча́ми] и молчи́т. → - На все вопро́сы сын то́лько пожима́ет [плеча́ми]. | frase 6 with one word changed
+- 074 | ex2.2 it | it: Alza le spalle e tace. → it: A tutte le domande il figlio si limita ad alzare le spalle. | follows the Russian
+- 074 | ex2.3 | - В ваго́не па́хнет [землёй]. → - По́сле дождя́ в лесу́ [па́хнет] гриба́ми. | frase 2 with a blank
+- 074 | ex2.3 it | it: Nel vagone c'è odore di terra. → it: Dopo la pioggia nel bosco c'è odore di funghi. | follows the Russian
+- 074 | ex2.4 | - Же́нщина, [держа́щая] коро́бку, смо́трит в окно́. → - Прости́те, кто [после́дний] в ка́ссу? | frase 18 with a blank, and «кото́рая де́ржит» fitted too
+- 074 | ex2.4 it | it: La donna che tiene la scatola guarda dal finestrino. → it: Scusi, chi è l'ultimo della coda per la cassa? | follows the Russian
+- 074 | ex2.5 | - Мы успе́ли в после́днюю [секу́нду]. → - Она́ слу́шает с [ви́дом] челове́ка, кото́рый всё зна́ет. | frase 29 with a blank
+- 074 | ex2.5 it | it: Ce l'abbiamo fatta all'ultimo secondo. → it: Ascolta con l'aria di una persona che sa tutto. | follows the Russian
+- 075 | frase 13 | а де́ньги на забо́р мы возьмём из насти́ла. → а де́ньги на пери́ла мы возьмём из насти́ла. | sense: the fence was already paid; «три́шкин кафта́н» (frase 14) needs the hole to move from the railings to the decking
+- 075 | frase 13 it | e i soldi per la recinzione li prenderemo dal piano di calpestio → e i soldi per i parapetti li prenderemo dal piano di calpestio | follows the Russian
+- 075 | frase 34 it | il nostro se n'è andato a galla. → il nostro ha preso il largo. | Italian: "a galla" is to float up
+- 075 | ex1.4 it | Pagare un vecchio debito con un nuovo prestito significa soltanto spostare il buco. → Saldare un vecchio debito con un nuovo prestito è un caffettano di Trishka bello e buono. | the Italian must lead back to the Russian
+- 075 | ex2.1 | а его́ так и [не бы́ло]. → а он [так и] не пришёл. | the genitive takes «не́ было»; the sentence says that it never came
+- 075 | ex2.2 | - Ка́ждый тя́нет в свою́ [сто́рону]. → - В их семье́ все [тя́нут] в ра́зные сто́роны. | frase 8 with a blank
+- 075 | ex2.2 it | it: Ognuno tira dalla sua parte. → it: Nella loro famiglia tutti tirano in direzioni diverse. | follows the Russian
+- 075 | ex2.4 | - Рабо́ты веду́тся в соотве́тствии [с гра́фиком]. → - Пока́ всё идёт [в соотве́тствии] с пла́ном. | frase 11 with a blank
+- 075 | ex2.4 it | it: I lavori procedono in conformità al calendario. → it: Per ora tutto procede in conformità al piano. | follows the Russian
+- 075 | ex2.5 | - [Слона́]-то он и не приме́тил. → - Он пересчита́л все запяты́е, а [слона́]-то и не приме́тил: в письме́ нет а́дреса. | the catchphrase alone was frase 17; now it has a case of its own
+- 075 | ex2.5 it | it: Proprio l'elefante non ha notato. → it: Ha ricontato tutte le virgole, ma proprio l'elefante non l'ha notato: nella lettera manca l'indirizzo. | follows the Russian
+- 076 | frase 5 | с телефо́ном не сопе́рничать: → с телефо́ном не тяга́ться: | the idiom with dative and infinitive is «не тяга́ться»
+- 076 | frase 6 | трево́га до́ма, заба́вный, но ва́жный звоно́к ба́бушки. → трево́га до́ма, сро́чный звоно́к ба́бушки. | sense: a funny call is no case of need
+- 076 | frase 6 it | la telefonata buffa ma importante della nonna. → la telefonata urgente della nonna. | follows the Russian
+- 076 | frase 14 | телефо́н — за дверь, спо́ры → телефо́н — в шкаф, спо́ры | contradicts frase 1 and 9: the phones lie in the cupboard, not outside the room
+- 076 | frase 14 it | il telefono fuori dalla porta, le discussioni → il telefono nell'armadietto, le discussioni | follows the Russian
+- 076 | frase 19 | Мне в нём не хвата́ет одного́: → В тако́м пра́виле не хвата́ет одного́: | «в нём» read as "in the sock" or "in the phone" of the line before
+- 076 | frase 19 it | Ci manca solo una cosa: il ragazzo stesso. → In una regola così manca solo una cosa: il ragazzo stesso. | follows the Russian
+- 076 | frase 19 | я писа́ла запи́ски на ладо́ни, → я писа́ла запи́ски под па́ртой, | a note to a friend is not written on the palm
+- 076 | frase 19 it | scrivevo bigliettini sul palmo della mano, → scrivevo bigliettini sotto il banco, | follows the Russian
+- 076 | ex1.3 | сле́дует сперва́ спроси́ть, кого́ → сле́дует сперва́ спроси́ть себя́, кого́ | "chiedersi" in the Italian
+- 076 | ex2.1 | - Из э́того ещё не [сле́дует], что он прав. → - Он не то́лько говори́т, [но и] де́лает. | frase 16 with a blank, and the same blank as lesson 72, ex2.2
+- 076 | ex2.1 it | it: Da questo non segue ancora che abbia ragione. → it: Non solo parla, ma fa anche. | follows the Russian
+- 076 | ex2.3 | - Я [сужу́] по себе́. → - Я не [сужу́] о лю́дях по оде́жде. | frase 19 with a blank
+- 076 | ex2.3 it | it: Giudico da me. → it: Non giudico le persone dal vestito. | follows the Russian
+- 077 | frase 5 it | Con un "no comment" non te la cavi. → Con un "nessun commento" non te la cavi. | English; same words as lesson 73
+- 077 | introduzione | con un'ora per chiudere il numero. → con il numero da chiudere in serata. | no line gives one hour
+- 077 | task | Вчера́ ве́чером на на́бережной откры́лась городска́я библиоте́ка, закры́тая на ремо́нт с ма́рта. → Вчера́ ве́чером на на́бережной по́сле ремо́нта сно́ва откры́лась городска́я библиоте́ка, закры́тая с ма́рта. | a library "closed for repairs" cannot open: it reopens after them
+- 073 | nota 7 | Chi la usa non aspetta un'informazione, vuole che l'altro si vergogni della risposta mancata. → Qui la conduttrice non aspetta un'informazione: vuole che l'ospite si vergogni della risposta mancata. | false in general: «неуже́ли» is also plain surprise
+- 076 | ex2.5 | - Е́сли [бы] я знал → - [Е́сли бы] я знал | a particle alone is not worth a blank
+
+## Not certain
+
+Nothing here was looked up in an outside source: "from memory" means exactly that.
+
+- 071, nota 2: the exact words «Лёд тро́нулся, господа́ прися́жные заседа́тели!» and the claim that the image is older than the novel are from memory; the plan gives the novel and the year.
+- 071, task: «о́тдали» is the strict stress and «отда́ли» is also admitted (from memory; the stress tool accepts both).
+- 072, nota 1: «подме́на те́зиса» as the Latin "ignoratio elenchi" is the usual equation, from memory. ex2.2: «лифтёр» is given as "tecnico dell'ascensore"; the word also names the attendant who runs the lift. Neither the tool nor the earlier lessons have it.
+- 073, frasi 9 and 25: «сле́дователь» is rendered "giudice istruttore", the traditional Italian translation; a present-day one would be "inquirente". Left.
+- 074, frase 2: changed from the end of April to the beginning of May, as the plan asks. In a cold year bird cherry flowers near Moscow only towards the middle of the month (from memory).
+- 075: the wording of the four fables («Да то́лько воз и ны́не там», «а Ва́ська слу́шает да ест», the elephant of «Любопы́тный», the sleeves and skirts of «Три́шкин кафта́н») is from memory. The plan writes the title as «Ле́бедь, Рак и Щу́ка»; the lesson has «Ле́бедь, Щу́ка и Рак», the title as I know it. Krylov's birth year, 1769, is the plan's; some sources give 1768.
+- 075, frase 23: «о льде» left; «обо льде» is also said.
+- 076, frase 12: Newton under the apple tree is used as a joke, not told as a fact; the story is traditional.
+- 076, frase 5: «тяга́ться» is met in no earlier lesson and no note explains it; the Italian line gives its sense.
+- Task lengths against the plan: the plan asks for about 150 words in 076 and about 100 in 077; the instructions say 120 and 80 and the models have 111 and about 70. Model and instruction agree, so both were left.
+- 077 has 25 dialogue lines where the plan says 26; it is inside the range of a revision lesson, left.
+- Not checked: whether lessons after 077 quote a line changed here; they were not to be opened.

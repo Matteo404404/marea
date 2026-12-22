@@ -11,8 +11,8 @@ voices: f f f f f f f f f f f f f f f f f f f f f f f f f f f f
 dialogue:
 - В на́шем домово́м ча́те спо́рят ка́ждый день, и почти́ всегда́ спор конча́ется совсе́м не тем, с чего́ начался́.
   it: Nella chat del nostro condominio si litiga ogni giorno, e quasi sempre la lite finisce in tutt'altro modo da come era cominciata.
-- У ка́ждой тако́й уло́вки есть и́мя. Их давно́ описа́ли в уче́бниках ло́гики, но в ча́те э́ти уче́бники никто́ не открыва́л.
-  it: Ognuno di questi trucchi ha un nome. I manuali di logica li hanno descritti da tempo, ma nella chat quei manuali nessuno li ha aperti.
+- Винова́ты в э́том уло́вки, и у ка́ждой есть своё и́мя. Их давно́ описа́ли в уче́бниках ло́гики, но в ча́те э́ти уче́бники никто́ не открыва́л.
+  it: La colpa è di certi trucchi, e ognuno ha il suo nome. I manuali di logica li hanno descritti da tempo, ma nella chat quei manuali nessuno li ha aperti.
 - Пе́рвая называ́ется «подме́на те́зиса»: вме́сто одного́ вопро́са отвеча́ют на друго́й, кото́рый удо́бнее.
   it: Il primo si chiama "sostituzione della tesi": invece di rispondere a una domanda si risponde a un'altra, più comoda.
 - Я спроси́ла, почему́ тре́тий ме́сяц не рабо́тает лифт, а Тама́ра Степа́новна отве́тила, что я сама́ опа́здываю со взно́сами на ремо́нт.
@@ -34,7 +34,7 @@ dialogue:
 - А ведь мо́жно ещё убира́ть по о́череди, но э́того почему́-то никто́ не предлага́ет.
   it: Eppure si potrebbe anche pulire a turno, ma chissà perché nessuno lo propone.
 - Са́мый краси́вый — поро́чный круг, где до́вод де́ржится сам на себе́.
-  it: Il più bello è il circolo vizioso, in cui l'argomento si regge da solo.
+  it: Il più bello è il circolo vizioso, in cui l'argomento si regge su se stesso.
 - «Наш председа́тель — че́стный челове́к». — «Отку́да вы зна́ете?» — «Он сам сказа́л, а че́стный челове́к врать не бу́дет».
   it: "Il nostro presidente è una persona onesta". "Come fa a saperlo?" "L'ha detto lui, e una persona onesta non mente".
 - Заме́тьте: ни одна́ из э́тих уло́вок не тре́бует зло́го у́мысла. Все они́ рожда́ются из уста́лости и жела́ния вы́играть. Не на́до быть ни дурако́м, ни злоде́ем: доста́точно о́чень хоте́ть оказа́ться пра́вым.
@@ -55,8 +55,8 @@ dialogue:
   it: Per quanto Tamara Stepanovna non mi piaccia, sulle quote aveva ragione.
 - То́лько спра́шивала я о друго́м.
   it: Solo che io avevo chiesto un'altra cosa.
-- Есть, коне́чно, и че́стный приём: сказа́ть «не зна́ю». В на́шем ча́те его́ пока́ не замеча́ли: за пять лет так не написа́л никто́, да́же инжене́р.
-  it: Esiste naturalmente anche una mossa onesta: dire "non lo so". Nella nostra chat per ora non è mai stata avvistata: in cinque anni nessuno l'ha scritto, nemmeno l'ingegnere.
+- Есть, коне́чно, и че́стный приём: сказа́ть «не зна́ю». В на́шем ча́те его́ пока́ не замеча́ли: за пять лет так не написа́л никто́, да́же наш че́стный председа́тель.
+  it: Esiste naturalmente anche una mossa onesta: dire "non lo so". Nella nostra chat per ora non è mai stata avvistata: in cinque anni nessuno l'ha scritto, nemmeno il nostro onesto presidente.
 - Я сама́, че́стно говоря́, не раз по́льзовалась все́ми пятью́ уло́вками и не всегда́ э́то замеча́ла.
   it: Io stessa, a dire la verità, ho usato più di una volta tutti e cinque i trucchi, e non sempre me ne sono accorta.
 - Чужу́ю оши́бку мы ви́дим сра́зу, а свою́ — то́лько в тот день, когда́ в неё ты́чет весь подъе́зд.
@@ -99,7 +99,7 @@ ex2:
   it: Cerchiamo di non scendere sul personale.
 - Из э́того ника́к не [сле́дует], что винова́т лифтёр.
   it: Da questo non segue affatto che la colpa sia del tecnico dell'ascensore.
-- Что бы [ни] реши́ло собра́ние, я плати́ть бу́ду.
+- Что бы [ни реши́ло] собра́ние, я плати́ть бу́ду.
   it: Qualunque cosa decida l'assemblea, io pagherò.
 - Наш разгово́р попа́л в [поро́чный круг].
   it: La nostra conversazione è finita in un circolo vizioso.
@@ -107,6 +107,6 @@ ex2:
   it: È di nuovo una sostituzione della tesi: io avevo chiesto dei tempi.
 
 tasks:
-- Пе́рвое. «Лифт не рабо́тает? А вы са́ми опа́здываете со взно́сами» — подме́на те́зиса: отве́т не о ли́фте. Второ́е. «Ты же ве́чно не пла́тишь во́время» — перехо́д на ли́чности: труба́ течёт незави́симо от долго́в И́горя. Тре́тье. «Вы хоти́те, что́бы мы жи́ли, как в тюрьме́» — соло́менное чу́чело: о тюрьме́ никто́ не говори́л. Четвёртое. «И́ли убо́рщица, и́ли грязь» — ло́жная диле́мма: мо́жно убира́ть по о́череди. Пя́тое. «Он че́стный, потому́ что сам так сказа́л» — поро́чный круг: до́вод уже́ счита́ет те́зис дока́занным.
+- Пе́рвое. «Лифт не рабо́тает? А вы са́ми опа́здываете со взно́сами» — подме́на те́зиса: отве́т не о ли́фте. Второ́е. «Ты же сам ве́чно не пла́тишь во́время» — перехо́д на ли́чности: труба́ течёт незави́симо от долго́в И́горя. Тре́тье. «Вы хоти́те, что́бы мы жи́ли, как в тюрьме́» — соло́менное чу́чело: о тюрьме́ никто́ не говори́л. Четвёртое. «И́ли убо́рщица, и́ли грязь» — ло́жная диле́мма: мо́жно убира́ть по о́череди. Пя́тое. «Он че́стный, потому́ что сам так сказа́л» — поро́чный круг: до́вод уже́ счита́ет те́зис дока́занным.
   task.it: Rileggi il testo e scegli cinque errori di ragionamento. Per ciascuno scrivi in russo una riga: la frase che lo mostra, il nome russo e perché il passaggio non regge.
   rubric.it: Ogni errore è nominato con il termine russo giusto; per ciascuno è citato il passo sbagliato; la spiegazione dice che cosa manca al ragionamento; ogni voce è breve e in ordine; il registro è neutro, da lezione.
