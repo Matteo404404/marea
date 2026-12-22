@@ -10,7 +10,9 @@ index (MEMORY.md is loaded automatically) and only the files named below.
   Done pairs, 12 of 24: it→en, es→vi, it→nl, en→es, it→pt, es→fr, it→fr, it→es, en→fr, en→nl, en→vi, it→ru.
   **Next pair: Italian→German, from scratch** (user, 2026-12-22: "Si" to the proposal), Foundation → v1.20.1,
   Perfectionnement → v1.20.2, Mastery + audit → v1.21.0. Setup A (key, figure tool, dictionary check) started 2026-12-22 from
-  work/de/it/setup-a-prompt.md; setup B (plan, briefs, models, runner config) follows. Notes on the two German Assimil books are
+  work/de/it/setup-a-prompt.md; setup B (plan, briefs, runner config) follows.
+  **STOP after setup B (user, 2026-12-22): no Foundation lesson, not even the models 001-002, before the user says go** (waiting for
+  more usage). No runner, no timer, no cron until then. Notes on the two German Assimil books are
   complete: work/analysis/german-ease-*.md (100 lessons), perf-allemand-*.md (56).
 - v1.18.1 (2026-12-15, user: "full rebrand to marea and total forget"): Marea is the only name. A Mac bundle
   still called by the old name (updated from before the rename) becomes Marea.app at start (src/update.rs
