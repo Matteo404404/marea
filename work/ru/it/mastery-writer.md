@@ -383,3 +383,11 @@ Rules added after a week go below this line.
 - No invented explanations: «ка́ша» is not named for being cooked long, «ВАК» and «вуз» are read as words, not letter by letter, «вы́шедшая» is an active participle, «проти́вный» is not "voting against".
 - 12–16 notes means 16 at most (047 had 28). Each note explains something (register, idiom, grammar, nuance); a note that only restates the line is cut.
 - Reach the length with new facts and replies, not with a closing paragraph that repeats the text in other words; run lengthen_check before the notes. A task model is counted: it has the length its instruction says.
+
+## Rules added after week 8
+
+- Check the fact the lesson teaches before you write it: lesson 54 gave «торты́» as the norm (it is «то́рты»), lesson 52 said «коне́чно» with «ч» is today's norm (it is «шн», as in «ску́чно»; only «бу́лочная» moved to «чн»), lesson 50 said the text does not tell which word belongs to which city. If the plan's fact and your draft disagree, the plan wins.
+- Keep the plan's cast, direction and list whole: 055 swapped the sisters, so the last line lost its sense, and dropped «де́лать за́втрак»; 050 dropped «ку́рица / ку́ра», 053 «а́гриться». Tick every listed word against the dialogue, not the notes.
+- A scene must be possible as told: a speaker does not answer a request that is only read from a letter, narration lines take the narrator's letter, a caller cannot be answered by the host in the expert's voice. After writing, list line number, speaker and voice letter; count voices against lines.
+- A revision text uses new people (056 reused Ро́ма, Ле́ра, Мари́я Ива́новна and Ри́та), and its table cells hold the word as it stands in the quoted line, in the same case.
+- Run lengthen_check before writing notes (all of week 8's first fixes fell under 405 once incoherent sentences were cut) and the stress dictionary after every edit: «урони́л», «состави́тели», «сдаду́тся», «подпёрла», «передала́», «снача́ла», «страда́ю».
