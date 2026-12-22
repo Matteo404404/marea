@@ -1,0 +1,88 @@
+# Russian Padronanza 092-098 (it base): last reading, 2026-12-22
+
+Every line of lessons 092-098 read: dialogue, exercises, notes, tables, tasks, Italian. Format: lesson | place | old → new | why. "frase N" is the dialogue line, counted from 1.
+
+- 092 | frase 1 | кото́рые зна́чат почти́ одно́ и то же, но живу́т в ра́зных места́х → кото́рые вы́росли из одного́ ко́рня, но живу́т в ра́зных места́х | sense: head/chapter and country/side do not mean "almost the same"; frase 13 says so
+- 092 | frase 1 it | coppie di parole che vogliono dire quasi la stessa cosa, ma abitano → coppie di parole nate dalla stessa radice, che però abitano | follows the Russian
+- 092 | frase 25 | А в ты́сяча семьсо́т девяно́сто седьмо́м году́ писа́тель Карамзи́н → А в конце́ восемна́дцатого ве́ка писа́тель Карамзи́н | fact: the sources give 1796 or 1797 for the printed «слёзы»
+- 092 | frase 25 it | E nel 1797 lo scrittore → E alla fine del Settecento lo scrittore | follows the Russian
+- 092 | nota 2 | «-оро-», «-оло-», «-ере-» dove lo slavo del sud ha «-ра-», «-ла-», «-ре-». → «-оро-», «-оло-», «-ере-» dove lo slavo del sud ha «-ра-», «-ла-» (o «-ле-»), «-ре-». | the text's own pair «мле́ко» / «молоко́» has «-ле-»
+- 092 | nota 13 | Il segno proposto nel 1783 era un altro, fatto di due lettere unite, e non attecchì; i due puntini si imposero con l'esempio di chi scriveva, non per legge. → I due puntini si diffusero a poco a poco, con l'esempio di chi scriveva e stampava; ancora oggi nei testi comuni molti li tralasciano. | fact: the sources disagree on the sign proposed in 1783, and "non per legge" is not certain
+- 092 | ex2.2 | Мне и в го́лову не [пришло́], что → Мне и в [го́лову] не пришло́, что | two answers: «приходи́ло» as well
+- 092 | task | а две то́чки над «е» напеча́тал в ты́сяча семьсо́т девяно́сто седьмо́м Карамзи́н. → а две то́чки над «е» в конце́ восемна́дцатого ве́ка напеча́тал Карамзи́н. | the same date as in frase 25
+- 093 | frase 17 it | finché la luce è uguale → finché la luce è uniforme | Italian: "uguale" to what
+- 093 | frase 26 it | Di una sola cosa vi prego → Di una sola cosa Vi prego | capital as in the rest of the letter
+- 093 | nota 3 | in italiano rende bene il "Voi" di quel secolo. → in italiano lo rende bene il "Voi" di quel secolo. | the pronoun was missing
+- 093 | nota 8 | la doppia negazione «ни ..., ни» elenca → la correlazione «ни ..., ни» elenca | grammar term: it is a correlative, not a double negation
+- 093 | nota 11 | la formula delle richieste, soprattutto di denaro. → la formula delle richieste cerimoniose. | a claim without a source
+- 093 | nota 14 | dopo freddo, debiti e nostalgia → dopo umidità, soldi che mancano e nostalgia | the letter has no debts, and the days are warm
+- 093 | ex1.4 | Зима́ в э́том го́роде мя́гче на́шей, зато́ в ко́мнатах холодне́е, чем на у́лице. → Их кварти́ра бо́льше на́шей, зато́ зимо́й у них холодне́е, чем на у́лице. | a copy of frase 12
+- 093 | ex1.4 it | In questa città l'inverno è più mite del nostro; in compenso nelle stanze fa più freddo che fuori. → Il loro appartamento è più grande del nostro; in compenso d'inverno da loro fa più freddo che fuori. | follows the Russian
+- 093 | ex2.1 | Я был весьма́ обра́дован [Ва́шим] письмо́м. → Переда́йте Ва́шей супру́ге мой ни́зкий [покло́н]. | a copy of frase 3, with an easy word blanked
+- 093 | ex2.1 it | it: Mi ha molto rallegrato la Vostra lettera. → it: Portate alla Vostra consorte i miei più devoti ossequi. | follows the Russian
+- 093 | ex2.5 it | Rispondete presto, fatemi la cortesia. → Rispondete presto, fatemi la grazia. | "cortesia" also admits «одолже́ние»; nota 12 gives "grazia"
+- 093 | task | Купе́ц из Москвы́ заказа́л большу́ю карти́ну → Оди́н москви́ч заказа́л большу́ю карти́ну | rubric: no old form left
+- 094 | frase 12 | он даёт ему́ род, паде́ж и своё ударе́ние. → он даёт ему́ род, ча́сто и падежи́, а иногда́ и своё ударе́ние. | contradiction: frase 5 and 13 say many loans have no cases
+- 094 | frase 12 it | le dà un genere, dei casi e un accento suo. → le dà un genere, spesso anche i casi, e a volte un accento suo. | follows the Russian
+- 094 | frase 21 | А «ка́ссой» мы называ́ем и око́шко, и я́щик → «Ка́сса» то́же у нас как до́ма: так мы называ́ем и око́шко, и я́щик | «а» opposed nothing in frase 20
+- 094 | frase 21 it | La parola "cassa", poi, da noi indica lo sportello → Anche la parola "cassa" da noi è di casa: chiamiamo così lo sportello | follows the Russian
+- 094 | ex1.2 | Заче́м говори́ть по-чужо́му, е́сли своё сло́во коро́че и никому́ не на́до его́ объясня́ть? → Заче́м брать чужо́е сло́во, е́сли своё коро́че и его́ никому́ не на́до объясня́ть? | «говори́ть по-чужо́му» is not said
+- 094 | ex1.2 it | Perché parlare alla straniera, se la nostra parola è più corta → Perché prendere una parola straniera, se la nostra è più corta | follows the Russian
+- 094 | ex2.1 | Сло́во «пальто́» не [склоня́ется], поэ́тому говоря́т «без пальто́». → Э́та фами́лия не [склоня́ется] ни в мужско́м ро́де, ни в же́нском. | a copy of frase 5
+- 094 | ex2.1 it | La parola per "cappotto" non si declina, perciò si dice "senza cappotto" sempre nella stessa forma. → Questo cognome non si declina né al maschile né al femminile. | follows the Russian
+- 094 | ex2.2 | Э́то сло́во [восхо́дит] к италья́нскому выраже́нию. → Назва́ние на́шей у́лицы [восхо́дит] к и́мени ста́рой дере́вни. | a copy of frase 9
+- 094 | ex2.2 it | Questa parola risale a un'espressione italiana. → Il nome della nostra via risale a quello di un vecchio villaggio. | follows the Russian
+- 094 | ex2.4 | Э́то сло́во пришло́ к нам [че́рез] францу́зский. → Но́вости дохо́дят до него́ то́лько [че́рез] сосе́дей. | a copy of frase 11
+- 094 | ex2.4 it | Questa parola è arrivata da noi attraverso il francese. → Le notizie gli arrivano solo attraverso i vicini. | follows the Russian
+- 095 | frase 6 | На сле́дующей страни́це италья́нец перехо́дит на друго́е вре́мя → На сле́дующей страни́це а́втор перехо́дит на друго́е вре́мя | «италья́нец» is a man nobody has named (Italian "l'italiano", the language)
+- 095 | frase 6 it | Nella pagina dopo l'italiano passa a un altro tempo → Nella pagina dopo l'autore passa a un altro tempo | follows the Russian
+- 095 | frase 16 | - Понеде́льник. Тётка обраща́ется → - Понеде́льник, два ме́сяца спустя́. Тётка обраща́ется | clock: three hundred pages (frase 26) were translated in fifteen days
+- 095 | frase 16 it | it: Lunedì. La zia si rivolge → it: Lunedì, due mesi dopo. La zia si rivolge | follows the Russian
+- 095 | nota 4 | il perfettivo rende i due primi, l'imperfettivo il terzo. → di solito il perfettivo rende i primi due, l'imperfettivo il terzo. | not always: a passato prossimo can want the imperfective
+- 095 | nota 5 | «ка́ждый ве́чер» annuncia l'abitudine → «ка́ждый ве́чер» segnala l'abitudine | it closes the sentence, it announces nothing
+- 095 | nota 6 | L'italiano usa i suffissi "-etto", "-ino" senza effetto infantile → L'italiano usa spesso i suffissi "-etto", "-ino" senza effetto infantile | not always true
+- 095 | nota 11 | che è il modo russo di dire "sì" → un modo russo molto comune di dire "sì" | «да» exists too
+- 095 | nota 14 | La cortese domanda «нельзя́ ли» di solito non ammette un no. → La domanda con «нельзя́ ли» è cortese nella forma, ma qui suona come una decisione già presa. | false as a general claim: it is an ordinary polite request
+- 095 | ex2.3 | не [сло́во в сло́во], а так → не сло́во в [сло́во], а так | a blank has one or two words
+- 095 | ex2.4 | Он [сде́лал вид], что не услы́шал вопро́са. → Он сде́лал [вид], что не услы́шал вопро́са. | two answers: «притвори́лся» as well
+- 095 | ex2.5 it | Il mio vecchio dizionario è tornato ancora una volta utile. → Il mio vecchio dizionario mi è tornato utile ancora una volta. | Italian word order
+- 096 | frase 15 | кото́рое зна́чит про́сто «ку́кла» → кото́рое зна́чит «театра́льная ку́кла» | sense: with a mere doll, "named after his trade" explained nothing
+- 096 | nota 5 | il russo non ha articoli, e l'articolo italiano è un'aggiunta obbligata. → il russo non ha articoli, e in italiano metterlo è una scelta del traduttore: "Delitto e castigo" e "Padri e figli" ne fanno a meno. | false: the text's other two titles have no article
+- 096 | ex2.1 | переводи́ли [по словарю́]. → переводи́ли по [словарю́]. | two answers: «со словарём» as well
+- 096 | ex2.4 | Ста́рый фильм вы́шел на экра́ны [под] но́вым назва́нием. → У э́той ска́зки италья́нское [происхожде́ние]. | two answers: «с но́вым назва́нием» as well
+- 096 | ex2.4 it | Il vecchio film è uscito nelle sale con un titolo nuovo. → Questa fiaba è di origine italiana. | follows the Russian
+- 096 | ex2.5 | Э́тот рома́н преврати́лся [в] хоро́ший фильм. → Наш ти́хий двор [преврати́лся] в большу́ю стро́йку. | a preposition alone blanked; a novel does not «преврати́ться» into a film
+- 096 | ex2.5 it | Questo romanzo è diventato un bel film. → Il nostro cortile tranquillo si è trasformato in un grande cantiere. | follows the Russian
+- 096 | task | и в э́том сло́ве «всегда́» слышна́ → и в э́том «всегда́» слышна́ | clumsy: no word had been named
+- 097 | voices | f f f f f f f f f f f f f f f f f f f f f f f f f f f f → m m m m m m m m m m m m m m m m m m m m m m m m m m m m | the text has no woman speaking of herself: narrator's letter
+- 097 | frase 18 | и то и друго́е поду́мать заста́вит. → и то и друго́е вы́зовет вопро́сы. | «поду́мать заста́вит» without an object is translated ("danno da pensare")
+- 097 | frase 18 it | tutte e due le cose danno da pensare. → tutte e due le cose faranno nascere domande. | follows the Russian
+- 097 | nota 3 | l'imperativo negativo generale è imperfettivo. → l'imperativo negativo, nei consigli e nei divieti, è di norma imperfettivo. | exact claim: a warning takes the perfective («не упади́»)
+- 097 | nota 5 | «Та́почки» è il rito dell'ospitalità russa: il padrone le offre sulla porta, e l'assenza stupisce un russo più di ogni altra cosa. → Le «та́почки» sono un rito dell'ospitalità russa: il padrone di casa le offre sulla porta, e un russo nota subito se mancano. | agreement (a plural) and an exaggerated claim
+- 097 | nota 12 | «Поду́мать заста́вит» vuol dire che il padrone di casa si chiederà che cosa è andato storto. → «Вы́звать вопро́сы» è "far nascere domande": il padrone di casa si chiederà che cosa è andato storto. | follows the text
+- 097 | ex2.1 it | In questo appartamento non toccare le cose! → Vietato toccare le cose in questo appartamento! | two answers: "non toccare" is also «не тро́гай»
+- 097 | ex2.2 | Италья́нцы сидя́т на ка́мне [и ничего́]. → Он всю ночь спал с откры́тым окно́м — [и ничего́]. | a copy of frase 28
+- 097 | ex2.2 it | Gli italiani si siedono sulla pietra e non gli succede niente. → Ha dormito tutta la notte con la finestra aperta, e non gli è successo niente. | follows the Russian
+- 097 | ex2.3 | Её при́няли [за] италья́нку. → Её [при́няли] за италья́нку. | a preposition alone blanked
+- 097 | ex2.5 it | ognuno è sicuro di fare tutto meglio di chiunque. → ognuno è sicuro di fare tutto meglio di tutti. | «лу́чше всех»
+- 098 | frase 1 | кто сего́дня напи́шет «все» вме́сто «всё», тот → кто забу́дет то́чки над «ё», тот | the rule did not cover the ending: the notice was written before, and its word is «ждем»
+- 098 | frase 1 it | chi stasera scrive "tutti" al posto di "tutto" la prossima volta → chi dimentica i due puntini sulla e la prossima volta | follows the Russian
+- 098 | frase 6 | Я бы перевёл «настоя́щим письмо́м»: чита́тель → В италья́нских пи́сьмах на э́тот слу́чай есть своя́ ста́рая фо́рмула: чита́тель | sense: they translate into Italian, and he gave a Russian phrase
+- 098 | frase 6 it | Io tradurrei "con la presente": il lettore → Nelle lettere italiane per questi casi c'è una vecchia formula: il lettore | follows the Russian
+- 098 | frase 9 | герои́ня получа́ет са́льдо из ба́нка и узнаёт, что она́ банкро́т. → герои́ня ви́дит в вы́писке из ба́нка са́льдо и понима́ет, что она́ банкро́т. | one does not «получа́ть са́льдо из ба́нка»
+- 098 | frase 9 it | la protagonista riceve il saldo dalla banca e scopre di essere in bancarotta. → la protagonista vede il saldo sull'estratto conto e capisce di essere in bancarotta. | follows the Russian
+- 098 | frase 16 | И по всему́ до́му у них «до́мики» → И всё у них «до́мики» | sense: there are no little houses all over the house
+- 098 | frase 16 it | E per tutta la casa è un continuo di casette → E da loro è tutto un continuo di casette | follows the Russian
+- 098 | frase 20 | «Окно́ тётки» → «Тёткино окно́» | the natural Russian title: possessive adjective
+- 098 | frase 23 it | Chi ha trovato nei suoi fogli la e → Chi ha trovato nei propri fogli la e | ambiguous "suoi"
+- 098 | frase 26 | Покупа́ет, И́нна Оле́говна: → Покупа́ете вы, И́нна Оле́говна: | the last line did not say who buys the cake
+- 098 | frase 26 it | La compra qualcuno, Inna Olegovna: → La compra lei, Inna Olegovna: | follows the Russian
+
+## Not certain
+
+- 092, frase 24: the date 1783 and Princess Dashkova are the plan's; what she proposed is told differently (a web search today: «ё» in some sources, «io» in the record of the meeting according to one). The text says only «осо́бым зна́ком». Left.
+- 092, frase 25: the first books printed with «ё» are given as 1796 or 1797 (same search). Made general: the end of the eighteenth century.
+- 092, frase 23: the 1917 decree called the use of «ё» desirable but not obligatory (from memory). «Не тро́нула» is acceptable. Left.
+- 094, frase 11: that «газе́та» comes from the Venetian coin and passed through French is the usual account, not proven; the text says «вероя́тно» and note 8 "spiegazione tradizionale". Left.
+- 094, frase 9: the broken bench of the bankrupt is told with «говоря́т», and note 6 says so. Left.
+- 096, title.it: the lesson has "Master e Maestro", the plan "Il Maestro e il Master". Titles are not to be changed. Left.
