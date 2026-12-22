@@ -431,3 +431,12 @@ Look for these before you finish; they passed the writer and the reviewer.
 - Homographs: «звоно́к», «звонки́» (nouns), «те́сно», «погоди́те», «самого́ ожида́ния», «по среда́м».
 - A blank whose verb is past: name the person, or the Italian leaves man or woman open. One blank, one answer: try «согла́сно» for «по», «зате́м» for «пото́м».
 - Russian floors count the ground floor: «пя́тый эта́ж» is "quarto piano", «пе́рвый эта́ж» "pianterreno".
+
+## Rules added after week 12
+
+- Spoken texts are still one conversation: write who knows what and each speaker's gender first, then check every reply against the line before. Week 12's seven lessons had to be rewritten: the neighbour praised his own singing as a stranger's, the voice messages did not grow, a passenger called a driver's «команди́р» was the passenger herself, the revision dinner was a heap of replies. A header line ("first voice message") takes the narrator's letter m.
+- A clue may come early, the answer only in the last line, and it must answer the question by its grammar («у кого́ хвати́ло сме́лости?» — «У меня́.»).
+- Slang, fillers and address forms are said by the people who really say them: passengers call a taxi driver «шеф», «команди́р»; a trader needs a named fruit before «сла́дкая».
+- The essay on swearing never hints at мат by letters or sounds («начина́ется так же, как друго́е», «пе́рвый звук»). `it:` lines quote no Russian word in «»: render it with an Italian equivalent.
+- Stress slips of week 12: «ся́ду», «плаще́», «тишине́», «ноча́м», «на́чали», «дви́гать», «барито́н», «буква́льно», «се́рдится», «констру́ктор», «целико́м», «тро́гал», «продаве́ц», «су́дарь», «про́ще», «боя́лись», «аппендици́том», «прибью́»; one-vowel words take no mark («шеф», «ты», «касс»). Never type á é ó ý or ѝ inside a Russian word.
+- Count words before finishing: 079, 082 and 083 were 20–140 words under the minimum after their broken lines were fixed, and every task model is counted against its instruction.
