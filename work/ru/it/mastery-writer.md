@@ -447,3 +447,11 @@ Look for these before you finish; they passed the writer and the reviewer.
 - Two lessons never share exercises: 089 and 090 had the same ex1 and half of ex2. ex1 and ex2 test their own lesson's words.
 - Stress and homographs of week 13: «по́двиг», «по́мнит», «ждала́», «вечера́м», «вы ухо́дите» (уходи́те is the imperative), «узнаю́т» (present; узна́ют is future), «про́воды» (send-off; the tool only knows прово́ды, so avoid it), «до́ску» (accusative), «Кузьмича́», «Лука́»; one-vowel words take no mark («страх», «боль», «мой», «ним», «луг», «цифр»). Run `--context` too: it finds these.
 - Forms that are not Russian: «го́стей» as a vocative (го́сти), «претену́ет» (претенду́ет), «мы провалю́», «услы́шали Вас все» for "everybody heard it", a Ukrainian «Оле́на» for a Russian aunt.
+
+## Rules added after week 14
+
+- A fact about language is checked before it is written: «ё» was not removed and "reinvented" in 1917–1918; «пальто́» does not decline because its «о» is not a Russian ending, not because it is neuter; Italian "maestro" also names a craftsman; the passato remoto is not the pluperfect («давнопроше́дшее»); an aunt does not say "lei" to a nephew; a Pavia station sign is not an Italian word "where nobody expects it". The plan's details stay (Princess Dashkova by name, «і», the Italian dishes, the infinitive of instructions).
+- Exercises are new and test nuance. All seven lessons of week 14 blanked text lines or wrote riddles in place of translations («la seconda della coppia»). An `it:` line that must name a Russian word renders its meaning in Italian and stays a natural sentence.
+- A revision lesson is a scene with a rule or a stake in the first line and its payoff in the last (here: whoever drops the dots of «ё» brings the cake), not a quiz of questions and definitions.
+- Never write Italian in Cyrillic («фи́льи»), and no note remarks on what the text "does not name" or invents.
+- Stress slips of week 14: «письме́», «голова́», «ошиби́ться», «до́роги» (short plural of «дорого́й») against «дороги́х», «двумя́», «конча́ется», «су́ффикс», «тяну́ть», «перепи́сывала», «поже́ртвовать», «слышна́», «жи́вы», «виси́т», «молчали́вый», «моро́женое», «парике́», «покупа́ет», «сие́ста», «Рода́ри»; no mark on «шрифт», «верфь», «лайк», «вещь», «дед».
