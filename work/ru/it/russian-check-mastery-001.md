@@ -1,0 +1,142 @@
+# Russian Padronanza (it base), lessons 001–025: last reading, 2026-12-22
+
+Every line read whole: dialogue, ex1, ex2, task models, notes, tables. Format: lesson | line | old → new | why.
+
+- 001 | frase 6 | его́ говоря́т на ты и свои́м, и → его́ говоря́т свои́м и тем, с кем на ты, и | government: «говорить слово на ты» is not Russian
+- 001 | nota 6 | 6. «на ты и свои́м» (frase 6): «говори́ть на ты» è "dare del tu" → 6. «свои́м и тем, с кем на ты» (frase 6): «быть с ке́м-то на ты» è "darsi del tu" | quote follows the line
+- 001 | frase 23 it | suona come un'offesa → suona come se ce l'avessi con lui | «обида» is the resentment of the speaker, not an insult
+- 001 | nota 3 | più debole e più parlato di «хоте́ть» → più debole di «хоте́ть» | «хочется» is neutral, not colloquial
+- 001 | nota 8 | dove l'italiano ne ha bisogno di tre → dove all'italiano ne servono tre | Italian
+- 001 | task 1 | Вы́брать приве́тствие зна́чит вы́брать реги́стр. → По́лная фо́рма звучи́т официа́льно, а «приве́т» говоря́т свои́м: вы́брать приве́тствие зна́чит вы́брать реги́стр. | 49 words for 60
+- 001 | task 2 | Приве́т, Ди́ма! Мо́жем перенести́ встре́чу на пя́тницу? В четве́рг у меня́ не получа́ется. Приве́т! Слу́шай, дава́й уви́димся не в четве́рг, а в пя́тницу? → Приве́т, Ди́ма! Мо́жешь перенести́ на́шу встре́чу с четверга́ на пя́тницу? В четве́рг у меня́ не получа́ется. Спаси́бо! Приве́т! Слу́шай, дава́й уви́димся не в четве́рг, а в пя́тницу? До встре́чи! | the instruction asks «ты» and a closing in each message
+- 002 | voices | voices: f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f f → voices: f f f f f f f f f f f f f f f f m f f f f f f f f f f f f f m m f | 17, 31, 32 are the narrator
+- 002 | nota 4 | «оборва́ть» è "strappare, tirare giù", con il prefisso «об-» che porta l'azione fino in fondo. → «оборва́ть» è "strappare via, tirare giù". | doubtful claim on the prefix
+- 002 | task | Благодарю́ Вас за письмо́. Сообща́ю, что што́ры, ку́пленные в сентябре́, вися́т в кла́ссе. Но́вый сбор прово́дится на жалюзи́ для окна́ у доски́: у́тром со́лнце слепи́т дете́й. Отчёт → Благодарю́ Вас за письмо́ и за забо́ту о кла́ссе. Сообща́ю, что што́ры, ку́пленные в сентябре́, не пострада́ли и по-пре́жнему вися́т в кла́ссе. Но́вый сбор прово́дится не на што́ры, а на жалюзи́ для окна́ у доски́: у́тром со́лнце слепи́т дете́й, и они́ не ви́дят, что на ней напи́сано. Отчёт | 53 words for 80
+- 004 | frase 1 | а ведь кто́-то из твои́х роди́телей до сих пор по́мнит их наизу́сть → а ведь твои́ роди́тели до сих пор по́мнят их наизу́сть | «кто-то из твоих родителей» of two people is odd
+- 004 | frase 1 it | eppure qualcuno dei tuoi genitori le ricorda ancora a memoria → eppure i tuoi genitori le ricordano ancora a memoria | follows the Russian
+- 004 | frase 5 | Ну что́ тут ска́жешь? Они́ → Ну что тут ска́жешь? Они́ | one-syllable word takes no mark
+- 004 | frase 5 it | Avevano parlato per tutta la settimana, e nessuno → Avevano parlato quanto basta per tutta la settimana a venire, e nessuno | sense of «наговорились на неделю вперёд»
+- 004 | frase 9 | хотя́ никто́ ни о чём не спра́шивает → хотя́ разгово́р то́лько на́чался | the concession explained nothing
+- 004 | frase 9 it | anche se nessuno ha chiesto niente → anche se la conversazione è appena cominciata | follows the Russian
+- 004 | frase 20 | что все уже́ не спеша́т, и никто́ не смо́трит на часы́ → что никто́ уже́ не спеши́т и не смо́трит на часы́ | «все не спешат» unnatural
+- 004 | nota 7 | «Ну что́ тут ска́жешь?» (frase 5): «ну» apre una replica che chiude la discussione: si usa come nella domanda «Ну и что?» (Perfezionamento, lezione 3). Dà il tono del parlato: chi lo dice ha già deciso. → «Ну что тут ска́жешь?» (frase 5): domanda retorica del parlato, "che cosa vuoi dire?": non c'è niente da aggiungere, la cosa si commenta da sola. «ну» apre la replica, come in «Ну и что?» (Perfezionamento, lezione 3), e «ска́жешь» è il futuro perfettivo con il «ты» generico. | the sense was wrong
+- 004 | nota 6 | «наговори́ться» è parlare a sazietà: il prefisso «на-» porta l'azione fino al limite, e il senso è "averne abbastanza". → «наговори́ться» è parlare a sazietà: il prefisso «на-» insieme con «-ся» dice che l'azione è durata quanto si voleva. «на всю неде́лю вперёд» è "quanto basta per tutta la settimana a venire". | it is the two together; "averne abbastanza" says boredom
+- 004 | nota 9 | Dopo «что» il secondo termine sta al nominativo, come «бли́зость»: in italiano → Dopo «что» il secondo termine sta nello stesso caso del primo, qui al nominativo, «бли́зость»: in italiano | not always the nominative
+- 004 | nota 10 | e «сам» lo mette in prima persona: "l'hai notato tu stesso" → e «сам» è "tu stesso": "l'hai notato anche tu" | «сам» is not a first person
+- 004 | nota 11 | esprime il congiuntivo, "in modo che occupino": in italiano "contro il fatto che occupi" → corrisponde al congiuntivo italiano: "contro il fatto che occupi il posto della cucina" | wrong gloss
+- 004 | nota 13 | con «ты» di chi dà consigli → con il «ты» di chi dà consigli | Italian
+- 004 | ex1.5 it | Non ci eravamo messi d'accordo per stare di sabato senza telefoni? → Ma se eravamo d'accordo che sabato saremmo stati senza telefoni! | the Russian is not a question
+- 004 | task | Вы пи́шете, что видеозвоно́к заменя́ет ку́хню, а я ду́маю, что он заменя́ет доро́гу. → Вы пи́шете, что видеозвоно́к не заме́нит ку́хню. Согла́сен, но он заменя́ет доро́гу. | the column says the opposite
+- 004 | task | и мы смеёмся над пересо́ленным су́пом. Ведь → и мы смеёмся над пересо́ленным су́пом. По воскресе́ньям мы вме́сте пьём чай, ка́ждый у своего́ окна́, и засиде́ться мо́жем до по́лночи. Ведь | 88 words for 120
+- 004 | task | Ра́зве у меня́ есть друго́й спо́соб посиде́ть с ней на её ку́хне? А ва́ши → Ра́зве у меня́ есть друго́й спо́соб посиде́ть с ней на её ку́хне в обы́чный вто́рник? А ва́ши | length
+- 005 | frase 1 | в поясни́чной о́бласти, с отда́чей в ле́вую но́гу, уси́ливающиеся → в поясни́чной о́бласти, бо́льше сле́ва, уси́ливающиеся | pain down the leg is not «люмбалгия» (frase 9); «с отдачей» is not the medical term
+- 005 | frase 1 it | Sorella, scriva: lamentele per dolori alla regione lombare, con irradiazione alla gamba sinistra, che si fanno più forti sotto sforzo e di notte. → Infermiera, scriva: lamenta dolori alla regione lombare, più a sinistra, che si accentuano sotto sforzo e di notte. | «сестра» is the nurse; the Italian formula
+- 005 | frase 9 | Нет, сгла́жен — зна́чит, изги́ба почти́ нет. → Да, изги́ба почти́ нет. | «Нет» denied what the line then confirmed
+- 005 | frase 9 it | No, appiattita vuol dire che la curva quasi non c'è. → Sì, la curva quasi non c'è. | follows the Russian
+- 005 | frase 24 | Тогда́ слу́шайте: вернётесь че́рез неде́лю, и мы посмо́трим → Тогда́ слу́шайте: ско́ро придёте ко мне ещё раз, мы посмо́трим | a week does not fit a three-day certificate
+- 005 | frase 24 it | torni fra una settimana, e vediamo → fra poco torni da me, vediamo | follows the Russian
+- 005 | nota 1 | introduce il sintomo, "lamentele per dolori" → introduce il sintomo: in italiano la cartella dice "lamenta dolori" | the Italian formula
+- 005 | nota 1 | senza verbo di persona → senza un verbo coniugato | Italian
+- 005 | nota 4 | con la radice latina «lumbus», "lombo", e → con la radice latina di "lombo" e quella greca di "dolore", e | the word is half Greek
+- 005 | nota 7 | un composto con «про́тив-» → un composto con «противо-» | the prefix is «противо-»
+- 005 | nota 8 | una parola affettuosa che il medico usa con il paziente → una parola affettuosa, oggi un po' antiquata, che il medico usa con il paziente | register
+- 005 | nota 11 | è l'imperativo di «ждать», con il genitivo dopo la negazione → è l'imperativo di «ждать», che con una cosa attesa e non certa vuole il genitivo, «чу́да», anche senza negazione | the genitive is the verb's
+- 005 | ex2.1 it | lamentele per dolori alla schiena → lamenta dolori alla schiena | Italian
+- 005 | task | Врач сказа́л, что ничего́ стра́шного: спина́ про́сто уста́ла. Я весь а́вгуст таска́л на да́че мешки́ с карто́шкой. Табле́тки обы́чные, чу́да ждать не на́до. Больни́чный → Представля́ешь, врач сказа́л, что ничего́ стра́шного: спина́ про́сто уста́ла. Я же весь а́вгуст таска́л на да́че мешки́ с карто́шкой. Табле́тки обы́чные, чу́да ждать не на́до, на́до лежа́ть. Больни́чный | 46 words for 60; no «ты»
+- 005 | task | врач сам прописа́л! → врач сам прописа́л! Заходи́, на дива́не хва́тит ме́ста и тебе́. | «ты» asked by the rubric
+- 006 | frase 3 | кото́рая, по-мо́ему, объясня́ет его́ лу́чше любо́го пода́рка → кото́рая, по-мо́ему, говори́т о нём бо́льше, чем любы́е поздравле́ния | «объясняет его» of a person, and a gift explains nothing
+- 006 | frase 3 it | che, secondo me, lo spiega meglio di qualunque regalo → che, secondo me, dice di lui più di qualunque augurio | follows the Russian
+- 006 | frase 4 | Одна́жды в небольшо́й дере́вне жил стари́к-по́вар → Жил-был в небольшо́й дере́вне стари́к-по́вар | «однажды жил» is a mistake: «однажды» wants a single event
+- 006 | frase 5 | то ма́ло, но он никогда́ → то ма́ло, и он никогда́ | no opposition
+- 006 | frase 11 | сто́рож — э́то не в той исто́рии, а в друго́й, про забо́р → сто́рож не из э́той исто́рии, а из друго́й, про забо́р | unnatural
+- 006 | frase 22 | за то, что он всегда́ откры́т, и за то, что у него́ всегда́ есть ме́сто → за то, что дверь у него́ всегда́ откры́та и за столо́м всегда́ есть ме́сто | «он открыт» of a person
+- 006 | frase 22 it | perché è sempre aperto, e perché a casa sua c'è sempre un posto → perché la sua porta è sempre aperta e alla sua tavola c'è sempre un posto | follows the Russian
+- 006 | nota 4 | «Одна́жды», «полна́» (frase 4): «Одна́жды» apre la parabola come un racconto, al passato, e «жил» è il passato maschile di «жить». → «Жил-был», «полна́» (frase 4): «жил-был» è il "c'era una volta" delle fiabe, e apre la parabola. «Одна́жды», "una volta", vuole invece un fatto solo: «Одна́жды он переезжа́л» (frase 19). | follows the line
+- 006 | nota 12 | «Я хочу́, что́бы в твоём до́ме не конча́лась еда́» → «Я хочу́, что́бы в твоём до́ме никогда́ не конча́лась еда́» | inexact quotation
+- 006 | ex1.2 | Он ре́дко говори́л о себе́, но по́здно но́чью всегда́ по́мнил о друзья́х. → Он ре́дко говори́т о себе́, зато́ о друзья́х гото́в расска́зывать до утра́. | no sense
+- 006 | ex1.2 it | Parlava raramente di sé, ma anche tardi di notte pensava sempre agli amici. → Parla raramente di sé, ma degli amici è pronto a raccontare fino al mattino. | follows the Russian
+- 006 | task | Одна́жды мы пое́хали втроём в похо́д, и в пять утра́ Ка́тя уже́ ста́вила пала́тку, а Тиму́р спал в спа́льном мешке́ и ничего́ не слы́шал. → Одна́жды мы пошли́ втроём в похо́д, и в пять утра́ Ка́тя уже́ вари́ла ка́шу на костре́, а Тиму́р спал в пала́тке и ничего́ не слы́шал. Она́ не ста́ла его́ буди́ть, а про́сто сказа́ла мне, что ка́ши хва́тит то́лько на двои́х. Че́рез мину́ту Тиму́р уже́ сиде́л у костра́ с ло́жкой и уверя́л нас, что всегда́ люби́л у́тро. | nobody pitches a tent at five in the morning round a sleeper; 105 words for 150
+- 007 | frase 2 it | Buongiorno, nipote, ma → Buongiorno, nipotino, ma | Italian
+- 007 | frase 25 it | Grazie, nipote. → Grazie, nipotino. | Italian
+- 007 | frase 5 | Ты же всегда́ пи́шешь «Уважа́емая» да́же мне, когда́ мы ещё вме́сте рабо́тали. → Ты же и ра́ньше писа́ла мне «Уважа́емая», когда́ мы ещё вме́сте рабо́тали. | present tense with a past clause
+- 007 | frase 5 it | Tu scrivi sempre "Gentile" anche a me, quando lavoravamo ancora insieme. → Tu mi scrivevi "Gentile" anche prima, quando lavoravamo ancora insieme. | follows the Russian
+- 007 | frase 7 it | Ah, i biglietti li sopporto poco, ma questo lo tengo, va bene. → Ah, i biglietti non li sopporto, ma questo, e va bene, lo tengo. | sense
+- 007 | frase 8 | рекоменду́ю вам сего́дня без то́рта, а то жа́лобы → рекоменду́ю вам сего́дня обойти́сь без то́рта: жа́лобы | government; «а то» introduced no consequence
+- 007 | frase 8 it | non mangiare la torta oggi, perché → fare a meno della torta oggi: | follows the Russian
+- 007 | frase 10 | Уста́ла, зна́чит, сего́дня ей → Уста́ла — зна́чит, сего́дня ей | punctuation
+- 007 | frase 11 it | Ma un compleanno tondo non è una malattia! Dopotutto → Un compleanno tondo è forse una malattia? Dopotutto | the Russian is a question
+- 007 | frase 16 it | sempre in chat e in chat? → sempre in chat, sempre in chat? | Italian
+- 007 | frase 17 | я хоте́л сказа́ть речь → я хоте́л произнести́ речь | collocation
+- 007 | frase 23 | то́лько в па́льцах от клавиату́ры → то́лько в па́льцах, от клавиату́ры | comma
+- 007 | tabella 3 | «Жела́ем ей оста́ться тако́й же энерги́чной» → «Жела́ем Вам всегда́ остава́ться тако́й же энерги́чной» | follows lesson 3
+- 007 | tabella 4 | а ведь кто́-то из твои́х роди́телей (frase 1) → а ведь твои́ роди́тели до сих пор по́мнят (frase 1) | follows lesson 4
+- 007 | tabella 4 | Ну что́ тут ска́жешь? → Ну что тут ска́жешь? | no mark
+- 007 | tabella 6 | «Одна́жды в небольшо́й дере́вне жил стари́к-по́вар» → «Жил-был в небольшо́й дере́вне стари́к-по́вар» | follows lesson 6
+- 003 | frase 3 | э́ти четы́ре стро́фы → э́ти четы́ре строфы́ | genitive singular after four
+- 003 | frase 6 | всем нам ста́вит чай → всем нам зава́ривает чай | «ставить чай» is not making tea
+- 003 | frase 9 | Тогда́ по-обы́чному. → Зна́чит, как обы́чно. | «по-обычному» is not said; «Тогда» stood in the line before
+- 003 | frase 12 | доба́вим: «кре́пкого здоро́вья» e «всего́ → доба́вим: «кре́пкого здоро́вья» и «всего́ | an Italian "e" in a Russian line
+- 003 | frase 18 | «Жела́ем ей оста́ться тако́й же энерги́чной». → «Жела́ем Вам всегда́ остава́ться тако́й же энерги́чной». | the card is written to her, not about her; aspect
+- 003 | frase 18 it | "Le auguriamo di restare energica come sempre" → "Le auguriamo di restare sempre così energica" | follows the Russian
+- 003 | frase 5 it | e con lei diamo del lei: "cara" → e ci diamo del lei: "cara" | Italian
+- 003 | nota 5 | È la formula più affettuosa dei biglietti, e Irina → È una formula calda dei biglietti, e Irina | overclaim
+- 003 | nota 6 | «успе́хов», il plurale di «успе́х» con la «е» tonica. «в рабо́те» è il locativo: "nel lavoro" → «успе́хов», genitivo plurale di «успе́х». «в рабо́те» è al prepositivo: "nel lavoro" | case names
+- 003 | nota 12 | «Жела́ем ей оста́ться тако́й же энерги́чной» (frase 18): «жела́ть» può reggere anche l'infinito, senza genitivo: "auguriamo di restare". Dopo «оста́ться» va lo strumentale: «тако́й же энерги́чной» è "così energica come prima", al femminile. → «Жела́ем Вам всегда́ остава́ться тако́й же энерги́чной» (frase 18): «жела́ть» può reggere anche l'infinito, senza genitivo; qui è l'imperfettivo, perché l'augurio dura: "le auguriamo di restare". Dopo «остава́ться» va lo strumentale: «тако́й же энерги́чной» è "così energica come adesso", al femminile. «Вам» ha la maiuscola di rispetto, perché il biglietto è per una persona sola. | follows the line
+- 003 | nota 13 | «без рабо́ты и дня» (frase 19): «без» vuole il genitivo: «без рабо́ты» e «без дня», con «и» che vale "nemmeno". «не мо́жет» sottintende "fare a meno": "senza lavoro non regge nemmeno un giorno". → «без рабо́ты и дня не мо́жет» (frase 19): «без» vuole il genitivo, «рабо́ты». «и дня не» è "nemmeno un giorno": «и» rafforza la negazione, e «дня» è al genitivo perché la frase è negativa. Dopo «не мо́жет» è sottinteso "vivere": "senza lavoro non regge nemmeno un giorno". | false: there is no «без дня»
+- 003 | ex1.4 | Ты, пра́вда, гото́в уйти́ → Ты пра́вда гото́в уйти́ | «правда» as a particle takes no commas
+- 003 | ex2.3 it | e con lei diamo del lei. → e con lei ci diamo del lei. | Italian
+- 003 | task | Без по́вода. Окса́на → Без по́вода, про́сто так. Но́вым колле́гам о́чень повезло́. Окса́на | 50 words for 60
+- 008 | frase 8 it | In cima c'è "il migliore di tutti", detto → In cima c'è "meglio di tutti", detto | «лучше» is the adverb: the answer to "come va"
+- 008 | frase 25 it | "Il migliore di tutti", detto con ironia: tutto → "Meglio di tutti", detto con ironia: tutto | same
+- 008 | frase 14 it | detto però senza nessuna enfasi → detto però senza punto esclamativo | what the Russian and note 9 say
+- 008 | nota 3 | è l'aggettivo "normale", che viene da «но́рма», la norma → è l'avverbio di «норма́льный», "normale", che viene da «но́рма», la norma | it is not the adjective
+- 008 | nota 6 | è il comparativo di «плохо́й»: "anche peggio" → è il comparativo di «пло́хо», "male", oltre che di «плохо́й»: "anche peggio" | here the adverb
+- 008 | nota 7 | il superlativo "il migliore di tutti", detto con ironia. La forma è intera, il senso si rovescia. In italiano "il migliore di tutti" può essere sincero: in questa risposta è un segnale di ironia. → "meglio di tutti": il comparativo «лу́чше» con il genitivo «всех» fa da superlativo. Detto con ironia, il senso si rovescia. In italiano "benissimo" può essere sincero: in questa risposta la lode è troppo grande per esserlo. | sense and form
+- 008 | nota 8 | Il contrario, «у́мный», sarebbe un complimento pieno. → «у́мный», detto senza negazione, sarebbe un complimento pieno. | «умный» is not the contrary of «неглупый»
+- 008 | nota 14 |  Il glossario è una scala al contrario, e la sua ultima riga la ribalta. →  | false: the glossary follows the order of the scale
+- 008 | ex1.2 it | o dici "va bene" solo per non farmi insistere? → o dici "non c'è male" solo perché io non insista? | «ничего» as the lesson translates it
+- 008 | ex2.5 | зна́чит, он [продаёт] что́-то. → зна́чит, он что́-то [продаёт]. | word order
+- 009 | frase 13 | подре́жем и поста́вим → подре́жем и поло́жим | tiles are «кладут»
+- 009 | frase 18 | над ра́ковиной, ста́рым ковшо́м, и привы́кла → над ра́ковиной, из ста́рого ковша́, и привы́кла | «мыться из ковша»
+- 009 | frase 18 it | con un vecchio mestolo → con un vecchio pentolino | sense
+- 009 | frase 21 | В ноябре́ Арка́дий принёс → В середи́не ноября́ Арка́дий принёс | «В ноябре» already opened frase 18
+- 009 | frase 21 it | A novembre Arkadij ha portato → A metà novembre Arkadij ha portato | follows the Russian
+- 009 | ex2.4 | что ремо́нт не ско́ро. → что ремо́нт ко́нчится не ско́ро. | the verb was missing
+- 009 | task | Пе́рвого сентября́ мы сни́мем ста́рую пли́тку и прове́рим тру́бы. Тре́тьего сентября́ мы сде́лаем штукату́рку, и стена́ бу́дет со́хнуть три дня. Седьмо́го сентября́ мы привезём но́вую пли́тку и прове́рим её разме́р. Двена́дцатого сентября́ мы поста́вим пли́тку и ва́нну. Двадца́того сентября́ мы зако́нчим рабо́ту и сдади́м её вам. Е́сли что́-то не полу́чится, мы позвони́м вам в тот же день. → Пе́рвого сентября́ мы сни́мем ста́рую пли́тку. Второ́го сентября́ мы поменя́ем трубу́. Тре́тьего сентября́ мы оштукату́рим сте́ну: она́ бу́дет со́хнуть неде́лю. Деся́того сентября́ мы привезём но́вую пли́тку ну́жного разме́ра. Двена́дцатого сентября́ мы поло́жим пли́тку. Пятна́дцатого сентября́ мы поста́вим но́вый кран. Двадца́того сентября́ мы сдади́м вам гото́вую рабо́ту. Е́сли что́-то изме́нится, мы позвони́м вам в тот же день. | the rubric asks one job for each date; «поставим плитку», «сделаем штукатурку»
+- 010 | frase 9 | заче́м нужна́ кры́шка с окно́м → заче́м нужна́ кры́шка с око́шком | a lid has an «окошко»
+- 010 | frase 16 | нет кры́шки с окно́м → нет кры́шки с око́шком | same
+- 010 | frase 6 it | una premura per il padrone di casa → una premura verso il padrone | sense
+- 010 | task | Раздража́ет одно́: → Ля́мки широ́кие, и пле́чи не устаю́т, да́же когда́ я несу́ домо́й проду́кты. За три го́да ни одна́ из них не оторвала́сь. Раздража́ет одно́: | 75 words for 100
+- 011 | frase 1 | я её упако́вывала в спе́шке → я де́лала её в спе́шке | «упаковывать упаковку»
+- 011 | frase 1 it | l'ho incartata di fretta → l'ho fatta di fretta | follows the Russian
+- 011 | frase 4 | Да ещё цветы́. Каки́е краси́вые! Ско́лько их тут? → Да ещё цветы́! Каки́е краси́вые! | the hostess asked the guest to count the roses she could see
+- 011 | frase 4 it | E in più i fiori. Come sono belli! Quanti sono? → E in più i fiori! Come sono belli! | follows the Russian
+- 011 | frase 5 | Пять роз. Нечётное число́ → Пять роз, я сама́ счита́ла. Нечётное число́ | answers the new line 4
+- 011 | frase 5 it | Cinque rose. Un numero dispari → Cinque rose, le ho contate io. Un numero dispari | follows the Russian
+- 011 | frase 7 | Открыва́й дава́й, я уже́ сгора́ю от любопы́тства! → Открыва́й дава́й, не тяни́! | the guest knows what is inside: she cannot die of curiosity
+- 011 | frase 7 it | Dai, apri, sto morendo di curiosità! → Dai, apri, non farla lunga! | follows the Russian
+- 011 | frase 8 | Сейча́с, сейча́с. Ой, как → Сейча́с, сейча́с, я и сама́ сгора́ю от любопы́тства. Ой, как | the phrase goes to the hostess
+- 011 | frase 8 it | Un attimo, un attimo. Oh, che → Un attimo, un attimo, anch'io sto morendo di curiosità. Oh, che | follows the Russian
+- 011 | frase 13 it | Ma che lecchina sei! → Ma che ruffiana sei! | Italian
+- 011 | frase 15 | Ставь чай, а я → Ставь ча́йник, а я | collocation
+- 011 | frase 22 | Сейча́с. Ой, я беру́ свечу́ и ви́жу: на дне накле́йка. «Лава́нда», ручна́я рабо́та. → Сейча́с, то́лько свечу́ поста́влю. Ой, на дне накле́йка: «Лава́нда», ручна́я рабо́та. | nobody narrates their own gesture
+- 011 | frase 22 it | Subito. Oh, prendo la candela e vedo: sul fondo c'è un'etichetta. "Lavanda", fatta a mano. Che bella che l'hai scelta! → Subito, metto solo a posto la candela. Oh, sul fondo c'è un'etichetta: "Lavanda", fatta a mano. Che bella l'hai scelta! | follows the Russian
+- 011 | frase 26 | Нет, подожди́ ... Ой, а у меня́ така́я же была́ ... /   it → Нет, подожди́… Ой, а у меня́ така́я же была́… /   it | Russian ellipsis
+- 011 | nota 13 | «Ой, а у меня́ така́я же была́ ...» (frase 26) → «Ой, а у меня́ така́я же была́…» (frase 26) | quote
+- 011 | nota 3 | «тра́титься» con la desinenza riflessiva vuol dire "mettersi a spendere": in italiano "ti sei messa a spendere" → «тра́титься», con la particella riflessiva, vuol dire "spendere del proprio": in italiano "metterti a spendere" | sense of «тратиться»
+- 011 | nota 5 | «сгора́ю от любопы́тства» è "sto morendo di curiosità" (letteralmente "brucio"). → «не тяни́» è "non farla lunga". La padrona di casa risponde «сгора́ю от любопы́тства» (frase 8), "sto morendo di curiosità", alla lettera "brucio". | follows the lines
+- 011 | nota 9 | "ma che lecchina sei!" → "ma che ruffiana sei!" | Italian
+- 011 | task 1 | Сего́дня я была́ у Све́ты на дне рожде́ния. → Представля́ешь, я то́лько что от Све́ты, с дня рожде́ния. | the instruction asks the «ты» with the husband
+- 011 | task 1 | на меня́ посмотре́ла: сказа́ла, что за́пах ей знако́м. Наве́рное, мне показа́лось. → на меня́ посмотре́ла: сказа́ла, что цвет ей знако́м. Наве́рное, мне показа́лось. Ты не по́мнишь, отку́да у нас была́ э́та свеча́? | 41 words for 50; in the scene it is the colour
+- 011 | task 2 | Лари́са принесла́ мне свечу́ с лава́ндой, а я сказа́ла → Представля́ешь, Лари́са принесла́ мне свечу́ с лава́ндой, а я, как поло́жено, сказа́ла | same
+- 011 | task 2 | Ле́том я сама́ покупа́ла таки́е све́чи. Торт → Я сама́ покупа́ла таку́ю в про́шлом году́, по́мнишь? Так что и пра́вда не на́до бы́ло. Торт | 38 words for 50; the time of the scene
+- 012 | frase 1 it | ha ricevuto una lettera → ricevette una lettera | the story is in the passato remoto
+- 012 | frase 10 it | Sono venuto da solo, con il passaporto. → Sono venuto di persona, con il passaporto. | sense of «сам»
+- 012 | frase 14 | Но я же у вас на глаза́х стою́! → Но я же стою́ у вас пе́ред глаза́ми! | «на глазах» is for an event, not a person
+- 012 | frase 22 | че́рез прила́вок → че́рез сто́йку | «прилавок» is a shop's; frase 7 has «стойка»
+- 012 | nota 2 | già vista in una lettera di Perfezionamento (lezione 22) → già vista in una lettera (Perfezionamento, lezione 22) | form of the reference
+- 012 | nota 11 | «тем, кто» è il dativo di chi. → «тем, кто» è al dativo: "a chi". | clear
+- 012 | ex1.4 | приём сего́дня закры́т, и вам на́до прийти́ за́втра. → приёма сего́дня нет, приходи́те за́втра. | collocation
+- 012 | ex1.4 it | oggi il ricevimento è chiuso, e dovrà tornare domani. → oggi non si riceve, torni domani. | follows the Russian
+- 012 | task | В связи́ с пла́новой прове́ркой мне предложи́ли подтверди́ть, что я жив. Я пришёл ли́чно, → На про́шлой неде́ле я получи́л письмо́ Ва́шего управле́ния: в связи́ с пла́новой прове́ркой мне предложи́ли подтверди́ть, что я жив. В понеде́льник я пришёл ли́чно, | 71 words for 100
+- 012 | task | докуме́нт. Прошу́ Вас → докуме́нт. Меня́ попроси́ли принести́ ту са́мую спра́вку, за кото́рой я и пришёл. Прошу́ Вас | same
