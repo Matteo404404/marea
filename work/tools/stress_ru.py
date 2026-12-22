@@ -35,12 +35,13 @@ OK = {
     "кра́сна": "the folk tale's fixed epithet, кра́сна де́вица",
     "со́чах": "quoted as wrong: Со́чи does not decline",
     "зву́копись": "Russian Wiktionary",
+    "скольки́": "Russian Wiktionary: colloquial, до скольки́",
     "нове́е": "English Wiktionary has only но́вее; Russian Wiktionary (Zaliznyak) gives нове́е",
 }
 # what a lesson quotes as wrong, and where
 QUOTED = {"ква́ртал": "mastery/054 mastery/056", "тиха́я": "perfectionnement/023"}
-# words too («го́лос зво́нок», «вы пого́дите»), but in these lessons always written for звоно́к, звонки́, те́сно, погоди́те
-RARE = "зво́нок зво́нки тесно́ пого́дите".split()
+# words too («го́лос зво́нок», «вы пого́дите»), but in these lessons always written for звоно́к, звонки́, те́сно, погоди́те, поездо́в
+RARE = "зво́нок зво́нки тесно́ пого́дите по́ездов по́ездам по́ездами по́ездах".split()
 UNSTRESSED = {"из-за", "из-под", "обо", "безо", "изо", "ото", "подо", "передо"}
 
 
