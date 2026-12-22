@@ -400,3 +400,11 @@ Rules added after a week go below this line.
 - A revision text is one scene that can happen (057–063's was a heap of quoted lines): each line answers the one before, a detail given early pays off in the last line, and every `refs:` and table cell is checked against the rewritten lessons.
 - A sketch with a repeated reply needs the requests the plan names (here also a rude imperfective imperative) and no invented phrase («без поме́т»). Stresses and forms: «с утра́», «к Но́вому го́ду», «иденти́чна», «к се́ти», «та же» (no mark), «откро́ю», «пе́рвые две строки́».
 - Keep the plan's item range and title (061 had 23 items for 26–34, 059 had "Le canzonette popolari" for "Le častuški"); exercise words are met in the three courses or the lesson (дво́рник, батаре́я, ю́бка were not).
+
+## Rules added after week 10
+
+- Verse first, on paper: write each line as numbered syllables and put every stressed syllable of a word of two or more on an even one (iamb); rhyme the line ends (masculine or feminine, say which). Week 10's poem, song and radio poem had 7 to 10 syllables a line and no rhyme, and the notes claimed metre and rhyme anyway. A quoted line in a table or note is copied from the lesson, not improved.
+- Every line must be Russian someone would say: not «коньки́ ... звони́т», «и мо́лча дво́рник», «пришла́ от вас», «не вспо́мни» as a prohibition (a plan's «Не вспомина́й» stays imperfective), «лица́» as a plural (it is ли́ца; лица́ is the genitive singular), «чита́ли вслух» as "listened", «семидеся́т уро́к» (the numeral is Семидеся́тый: copy it from Foundation).
+- The stress dictionary is run before anything else is claimed, and its hits are read: «брато́в» was also the wrong word (бра́тьев), «верлибр» had no mark, «е́дешь», «вы́шла». Never type a Latin á é ý inside a Russian word.
+- ex2 `it:` translates its own sentence (week 10's 068 had "senza biglietto" for «ра́но» and two other unrelated sentences); ex1 `it:` too («стоя́т» is not "sta zitta").
+- A revision text is a scene where something is at stake between the speakers and a detail from the first lines pays off at the end; a quiz (question, definition, question) is not a scene.
