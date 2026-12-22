@@ -8,6 +8,8 @@ Read first: content/FORMAT.md (Russian section), work/ru/it/shared.md, work/ru/i
 4. Names and conventions. One Italian spelling for each Russian name and place (scientific transliteration as in Fondamenti: Gennadij, Klavdija, Tjutčev); floors the Italian way («пя́тый эта́ж» is "quarto piano"); «крыльцо́» is not "portico"; the lei and the tu of the translations follow «вы» and «ты».
 5. Books. The introduction of each book names the courses as the app does and says that all three are ready; no book says something that the lessons deny; the rows on the same point agree from one book to the next.
 
+6. Reuse. extra_checks.py also prints the dialogue lines that two lessons share: list those that are not set phrases, and any ending or joke told twice, under "Left open".
+
 Correct only what is wrong or really disagrees, with the smallest change. Never touch a Russian line of a dialogue, an exercise or a task model, never a lesson's number, title or `refs:`. After the changes run on each file you changed `target/release/marea --check FILE` ("ok, 1 lessons") and `python3 -I work/tools/stress_ru.py FILE` (prints nothing), and extra_checks again.
 
 Write the list of changes to work/ru/it/cohesion-audit.md (course, lesson, place, old → new, why) with a section "Left open" for what needs a decision. No git, no cargo, no PDF or reference course book, no credential files.
