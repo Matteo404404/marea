@@ -416,3 +416,18 @@ Rules added after a week go below this line.
 - A literary reference is checked before it is explained: the fable is «Ле́бедь, Щу́ка и Рак» (the plan writes another order), «Слона́-то я и не приме́тил» is a line of «Любопы́тный», not a fable's title, Тришка mends his own caftan (he is not a tailor), «а Ва́ська слу́шает да ест» is about ignoring a reproach.
 - Exercises are new sentences, never a text line with a blank, and a preposition alone («в», «на») is not worth a blank. A task model has the length asked and is itself correct, sensible Russian.
 - Stresses and forms of week 11: «го́лоса» is the genitive singular and «голоса́» the plural; «я сужу́» (never «судию́»), «завёрнутый», «заве́домо», «паркова́ться», «зану́да», «класси́ческий», «очередно́е», «молчи́т», «течёт». One mark per word: «рукава́», not «ру́кава́».
+
+## What the final reading keeps finding (lessons 1–70, about 1,000 corrections)
+
+Look for these before you finish; they passed the writer and the reviewer.
+
+- «зато́», «а», «но», «хотя́», «поэ́тому», «то́же» that join nothing: say aloud what is opposed, compensated, explained or repeated. If there is no answer, the line is wrong.
+- «он», «его́», «их», «за ним», «э́то» with no noun near it, or with the wrong one; a reply to something nobody said; a fact (day, number, who has the object) that another line denies.
+- The last line given away a few lines earlier.
+- Italian turned into Russian words: «ли́ния» of a poem (строка́), «ра́зницы» (разли́чия), «поста́вить пли́тку» (положи́ть), «по шкале́ из десяти́ пу́нктов» (по десятиба́лльной шкале́), «смотре́ть за шокола́дом», «запи́сывать в те́ксте».
+- Aspect after «мо́жно не», «нельзя́», «не на́до», «впра́ве не»: the imperfective. A result already there: the perfective.
+- Set phrases without a comma: «и то и друго́е», «то есть», «ну что», «говори́л как все».
+- Notes that give a false reason (a genitive "because of на", "a short adjective" for «впра́ве»): name the word that governs, or give only the form.
+- Homographs: «звоно́к», «звонки́» (nouns), «те́сно», «погоди́те», «самого́ ожида́ния», «по среда́м».
+- A blank whose verb is past: name the person, or the Italian leaves man or woman open. One blank, one answer: try «согла́сно» for «по», «зате́м» for «пото́м».
+- Russian floors count the ground floor: «пя́тый эта́ж» is "quarto piano", «пе́рвый эта́ж» "pianterreno".
