@@ -455,3 +455,11 @@ Look for these before you finish; they passed the writer and the reviewer.
 - A revision lesson is a scene with a rule or a stake in the first line and its payoff in the last (here: whoever drops the dots of «ё» brings the cake), not a quiz of questions and definitions.
 - Never write Italian in Cyrillic («фи́льи»), and no note remarks on what the text "does not name" or invents.
 - Stress slips of week 14: «письме́», «голова́», «ошиби́ться», «до́роги» (short plural of «дорого́й») against «дороги́х», «двумя́», «конча́ется», «су́ффикс», «тяну́ть», «перепи́сывала», «поже́ртвовать», «слышна́», «жи́вы», «виси́т», «молчали́вый», «моро́женое», «парике́», «покупа́ет», «сие́ста», «Рода́ри»; no mark on «шрифт», «верфь», «лайк», «вещь», «дед».
+
+## Rules added after week 15
+
+- A letter or an essay is still a chain: each line follows from the one before and is true. Week 15 had to be rewritten: an answer "shorter than the question" that was longer, a "we" from the letter writer in advice for the learner and a partner, "the other goes back to Russian" followed by "let the other speak Italian", an invented image for each thread («ключи́ от мно́гих двере́й», «пряма́я речь ста́ла про́сто ре́чью»). Say what the learner can now do, in words a Russian would use.
+- Tick every item of the block's Text line against the dialogue: 099 had no dictionary with stress marks, no radio or podcasts, no «попро́буй» or «не бо́йся», and a wave that did not stop at lesson 100.
+- Exercises of the last lessons are not beginner sentences («Мне нра́вится ру́сская му́зыка», «Лу́чше по́здно, чем никогда́»): ex1 has eight words or more, ex2 blanks an expression of the lesson.
+- A task model never takes its sentences from the lesson's text (100 reused the road, the map, the stress and the jokes).
+- Stress and usage: «пи́сьма» (plural; письма́ is the genitive singular), «со зла» (not «из зло́сти»), «не со зла», «у языка́ нет фи́ниша»; no mark on «спорь».
