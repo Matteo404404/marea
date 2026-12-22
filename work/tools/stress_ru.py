@@ -149,7 +149,9 @@ def look(d, token):
         if vowels(w) < 2 or n is None:
             continue
         if not k:
-            return "", None
+            # a stressed «е» in place of «ё» («пойме́те»)
+            yo = w.replace("е" + ACUTE, "ё").replace("Е" + ACUTE, "Ё")
+            return (w, [yo]) if yo != w and (known(d, bare(yo)) or {}).get(n) else ("", None)
         if not k.get(n):
             plain = w.replace(ACUTE, "")
             return w, [mark(plain, x) for x, standard in k.items() if standard or not any(k.values())]
@@ -205,6 +207,7 @@ def test():
     assert look(d, "НУЖНО́") == ("НУЖНО́", ["НУ́ЖНО"]) and look(d, "томов") == (None, None)
     assert look(d, "помиле́е") == (None, None) and look(d, "поми́лее") == ("поми́лее", ["помиле́е"])
     assert look(d, "абракада́бра") == ("", None)
+    assert look({**d, "поймёте": {1: True}}, "Пойме́те") == ("Пойме́те", ["Поймёте"])
     assert WORD.findall("«-лете́-», «при-», кто́-то и вы-") == ["кто́-то", "и"]
     d.update({"купли": {0: True}, "продажи": {1: True}, "купли-продажи": {3: True}, "санкт-петербург": {3: True},
               "полили": {0: True, 1: True}})
