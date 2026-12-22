@@ -268,7 +268,8 @@ Italian→Spanish complete (Foundation, Perfectionnement, Mastery + books). Then
    three courses ("is not in" = a note quotes words the line does not have). Merged in content/ru/mastery-c1.txt and -c2.txt.
    Safety net: systemd user timer marea-guard (~/.config/systemd/user/marea-guard.{service,timer}, every 2 h and 10 min after boot)
    runs `resume.sh <stage>` for the stage named in ~/.config/marea-guard-stage when no runner is alive; the runner runs inside that
-   service. The stage file is empty since the last week was written: the timer then does nothing.
+   service. Off since 2026-12-22, with the stage file empty: for the next pair write its stage there and run
+   `systemctl --user enable --now marea-guard.timer`.
    **Book, audit, release** (2026-12-22): Italian book content/ru/appendix-mastery.it.txt by Opus (18 sections, 253 table rows,
    189 index topics, 367 expressions; prompt work/ru/it/book-prompt-mastery.md), read by the coordinator; Sonnet cohesion audit of
    the three courses (work/ru/it/cohesion-audit.md: one set of grammar terms, one transliteration; the open points are decided at
