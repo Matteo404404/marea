@@ -261,9 +261,9 @@ Italian→Spanish complete (Foundation, Perfectionnement, Mastery + books). Then
    From week 8 the gate runs --fix (the mastery stage's "figure"), the brief gives writer and reviewer the tool, and week.sh prints
    its three lists: read them for every week. Lessons 1–42 were corrected inside the runner's commit 44294ca ("week 7").
    **Final Opus reading of Padronanza** (prompt work/ru/it/mastery-check-prompt.md, run with book.sh; lists in
-   work/ru/it/russian-check-mastery-*.md): stopped by the usage limit on 2026-12-22 at 02:10. Read: 001–012 and 026–034 (reread 034,
-   it may be half done). To do: 013–025, 035–049, then 050–100 when written. After each run: stress_ru.py --fix (Opus adds
-   a few wrong marks), marea --check, and read its list. Weeks 8 and 9 (050–063) were also read in full by the coordinator.
+   work/ru/it/russian-check-mastery-*.md): read 001–012 and 026–034 on 2026-12-22; 013–025 and 034–049 started at 04:28 the same
+   day. To do: 050–100, week by week once the coordinator has read them. After each run: stress_ru.py --fix (Opus adds a few wrong
+   marks), marea --check, and read its list. Weeks 8 to 10 (050–070) were also read in full by the coordinator.
    Safety net: systemd user timer marea-guard (~/.config/systemd/user/marea-guard.{service,timer}, every 2 h and 10 min after boot)
    runs `resume.sh <stage>` for the stage named in ~/.config/marea-guard-stage when no runner is alive; the runner runs inside that
    service. Empty the stage file after v1.20.0.
