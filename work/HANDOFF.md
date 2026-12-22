@@ -6,13 +6,16 @@ index (MEMORY.md is loaded automatically) and only the files named below.
 ## Where things stand
 
 - Repo: /home/plugga404/Documents/VS_files/personal/projects/marea (GitHub Matteo404404/marea, branch main).
+- Last release: **v1.20.0** (2026-12-22): Italian→Russian complete, a new target written from scratch (see 3d).
+  Done pairs, 12 of 24: it→en, es→vi, it→nl, en→es, it→pt, es→fr, it→fr, it→es, en→fr, en→nl, en→vi, it→ru.
+  **Nothing is running and nothing is queued: the next pair starts only on the user's go.**
 - v1.18.1 (2026-12-15, user: "full rebrand to marea and total forget"): Marea is the only name. A Mac bundle
   still called by the old name (updated from before the rename) becomes Marea.app at start (src/update.rs
   `renamed`, test old_mac_bundle_takes_the_new_name); releases no longer ship old-named files (15 assets);
   docs, work files, the old-path symlinks and the old env fallbacks no longer carry the old name.
   Then (user, same day): en→vi full auto to v1.19.0, then Italian→Russian, from scratch, to v1.20.0.
-- v1.19.0 (2026-12-16): English→Vietnamese complete (Mastery + book + cohesion audit; see 3c). it→ru waits for the user's word.
-- Last release: **v1.15.0** (2026-12-01): Italian→French complete. Mastery for Italian speakers:
+- v1.19.0 (2026-12-16): English→Vietnamese complete (Mastery + book + cohesion audit; see 3c).
+- v1.15.0 (2026-12-01): Italian→French complete. Mastery for Italian speakers:
   Italian side of lessons 1–100 (bases: es it), book content/fr/appendix-mastery.it.txt (Opus, checked
   against the final notes), Perfezionamento book intro now points to Padronanza. Haiku wrote it week
   by week from work/fr/it/mastery-writer.md (rules after weeks 1–14); every week reviewed and fixed
@@ -39,7 +42,6 @@ index (MEMORY.md is loaded automatically) and only the files named below.
   card). Downloads fall back to wget, and a stalled one fails after a minute. Updates: release builds are
   stripped (Linux 51 → 41 MB) and Linux/Windows also ship marea-*-x86_64.tar.gz (about a third), which the
   updater tries first (fallback: the plain build); the banner shows the MB downloaded.
-- Done pairs: it→en, es→vi, it→nl, en→es, it→pt, es→fr, it→fr (all 3 courses + books).
 - App, 2026-11-30 (released in v1.14.1): voices now play inside the app (cpal, src/audio.rs `Sound`),
   so the lit dialogue line no longer runs ahead of the voice (mpv took 0.5–0.9 s to start;
   Windows' player gave no position at all). Test: `cargo test voice_starts_at_once -- --ignored`.
@@ -231,7 +233,7 @@ Italian→Spanish complete (Foundation, Perfectionnement, Mastery + books). Then
    4 Spanish book rows fixed; the English Foundation and Perfectionnement books say Mastery is ready), Sonnet cohesion audit of the three English
    courses (2 cross-course refs fixed, terms unified: reduplicated word, sentence particle, kinship word; 4 pointers to Foundation; kẻo, không sao
    aligned), released as v1.19.0. en→vi is a DONE pair. Open: Mastery 69 task and 70 notes keep the Spanish song of the shared model
-   (the model text is about Spanish stress). NEXT: Italian→Russian from scratch to v1.20.0: started 2026-12-17 on the user's go ("fallo fino a 1.20", full auto; see 3d).
+   (the model text is about Spanish stress). Then Italian→Russian from scratch, DONE in v1.20.0 (see 3d).
    Started (user, 2026-12-15: go, after the v1.18.1 rebrand release): full auto, Foundation → v1.18.2, Perfectionnement → v1.18.3, Mastery + cohesion audit → v1.19.0 (runner: python3 -I work/tools/addbase/run.py . work/tools/addbase/vi-en.json <stage>).
 3d. **Italian→Russian** (user, 2026-12-17: "fallo fino a 1.20", full auto): a NEW target written from scratch for Italian speakers,
    Foundation → v1.19.1, Perfectionnement → v1.19.2, Mastery + cohesion audit → v1.20.0. Reference book: Assimil "Le nouveau russe sans
@@ -266,8 +268,17 @@ Italian→Spanish complete (Foundation, Perfectionnement, Mastery + books). Then
    three courses ("is not in" = a note quotes words the line does not have). Merged in content/ru/mastery-c1.txt and -c2.txt.
    Safety net: systemd user timer marea-guard (~/.config/systemd/user/marea-guard.{service,timer}, every 2 h and 10 min after boot)
    runs `resume.sh <stage>` for the stage named in ~/.config/marea-guard-stage when no runner is alive; the runner runs inside that
-   service. Empty the stage file after v1.20.0.
-   App: the light theme's sidebar is now one shade deeper than the page with dark text (was near-black), v1.19.1.
+   service. The stage file is empty since the last week was written: the timer then does nothing.
+   **Book, audit, release** (2026-12-22): Italian book content/ru/appendix-mastery.it.txt by Opus (18 sections, 253 table rows,
+   189 index topics, 367 expressions; prompt work/ru/it/book-prompt-mastery.md), read by the coordinator; Sonnet cohesion audit of
+   the three courses (work/ru/it/cohesion-audit.md: one set of grammar terms, one transliteration; the open points are decided at
+   its end); then work/tools/lt_check.py (LanguageTool, offline) and a rule on prepositions, now in stress_ru.py, found seven
+   faults that every reading had let through (list in followups.md). Released as v1.20.0.
+   **Before the next release of any pair run lt_check.py on its stages** and read the findings: 40 seconds for 270 lessons.
+   Pictures without touching the desktop: `env -u WAYLAND_DISPLAY MAREA_HOME=DIR xvfb-run -a target/release/marea --screenshot out.png
+   --open study:4` (a progress.json in DIR picks the base, course and lesson; src/app.rs, App::new, lists what --open takes).
+   App: the light theme's sidebar is now one shade deeper than the page with dark text (was near-black), v1.19.1; Cyrillic titles
+   are bold like the Latin ones (Archivo has no Cyrillic: Noto Sans Bold is its first fallback), v1.20.0.
 5. **Later (user, 2026-12-05): Arabic and Russian** as new target languages; not scheduled. Typing is ready
    (src/keyboard.rs, v1.16.4: letter row, phonetic Latin keys for ru/ar, native layouts passed through).
    v1.16.5: on-screen keyboard, the system's layout asked (Windows, macOS, Linux desktops), Arabic display

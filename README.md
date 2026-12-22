@@ -28,13 +28,13 @@ literal word-for-word rendering in brackets where the language says it
 differently, and exercises built from new sentences rather than the
 dialogue's own. The built-in courses are original lessons written for this app
 (English, Spanish, French, German, Dutch, Portuguese from Portugal, Mandarin
-with pinyin, Latin with vowel lengths, and Vietnamese). Russian and Arabic are
-ready in the app for your own courses and future ones (names, voices, speech
-recognition, keyboard; Arabic laid out right to left, long paragraphs broken
-in reading order and set flush right; every text field with Arabic, the lesson
-editor's included, shows it the same way, with the arrows, clicks and
-selection working on what is drawn), with no built-in lessons yet. They are being written
-one pair of languages at a time: English for Italian speakers first
+with pinyin, Latin with vowel lengths, Vietnamese, and Russian with its stress
+marks). Arabic is ready in the app for your own courses and future ones
+(names, voices, speech recognition, keyboard; laid out right to left, long
+paragraphs broken in reading order and set flush right; every text field with
+Arabic, the lesson editor's included, shows it the same way, with the arrows,
+clicks and selection working on what is drawn), with no built-in lessons yet.
+The courses are being written one pair of languages at a time: English for Italian speakers first
 (Foundation is complete: 100 lessons with translations and notes in Italian,
 an introduction, and an appendix with the grammar, a grammar index, the words
 both ways and the expressions; Perfectionnement is complete too: 70 lessons,
@@ -93,9 +93,11 @@ and an appendix with style and grammar, an index and the expressions). Russian
 v1.19.1 (100 lessons from A1 to B2 with translations and notes in Italian, a
 stress mark on every Russian word of two or more syllables, figured
 pronunciation respelled for Italian readers, and an appendix with the grammar,
-an index, the words and the expressions) and, since v1.19.2, Perfectionnement
+an index, the words and the expressions), since v1.19.2 Perfectionnement
 complete (70 lessons from B2 to C1 and an appendix with the grammar, an index
-and the expressions). French of
+and the expressions) and, since v1.20.0, Mastery complete (100 lessons from C1
+to C2 with open tasks, and an appendix with style and grammar, an index and
+the expressions). French of
 France for Spanish speakers has Foundation complete (100 lessons with
 translations and notes in Spanish, figured pronunciation respelled for Spanish
 readers, an introduction and an appendix with the grammar, a grammar index,

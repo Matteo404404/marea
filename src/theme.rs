@@ -232,15 +232,16 @@ pub fn setup(ctx: &egui::Context) {
             fonts.families.entry(fam).or_default().push("cjk".into());
         }
     }
-    // Bold and medium fall back to the regular list (CJK, symbols, emoji).
+    // Bold and medium fall back to the regular list (CJK, symbols, emoji);
+    // Archivo has no Cyrillic, so its titles take Noto's bold first.
     let regular = fonts.families[&FontFamily::Proportional].clone();
     for (family, first) in [
-        (bold_family(), "noto-bold"),
-        (medium_family(), "noto-medium"),
-        (display_family(), "archivo-bold"),
-        (sign_family(), "archivo-semibold"),
+        (bold_family(), &["noto-bold"][..]),
+        (medium_family(), &["noto-medium"]),
+        (display_family(), &["archivo-bold", "noto-bold"]),
+        (sign_family(), &["archivo-semibold", "noto-bold"]),
     ] {
-        let mut list = vec![first.to_string()];
+        let mut list: Vec<String> = first.iter().map(|f| f.to_string()).collect();
         list.extend(regular.iter().cloned());
         fonts.families.insert(family, list);
     }

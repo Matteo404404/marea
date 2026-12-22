@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Checks the stress marks of Russian text against a dictionary of stressed word forms.
+"""Checks the stress marks of Russian text against a dictionary of stressed word forms (and «подо мной», «об у́жине»).
 usage: python3 -I work/tools/stress_ru.py FILE...            file:line: word -> the dictionary's stress, for a
                                                              wrong mark or a missing one
        python3 -I work/tools/stress_ru.py --fix FILE...      corrects the words that have only one right stress
@@ -44,6 +44,8 @@ QUOTED = {"ква́ртал": "mastery/054 mastery/056", "тиха́я": "perfec
 # words too («го́лос зво́нок», «вы пого́дите»), but in these lessons always written for звоно́к, звонки́, те́сно, погоди́те, поездо́в
 RARE = "неотку́да зво́нок зво́нки тесно́ пого́дите по́ездов по́ездам по́ездами по́ездах".split()
 UNSTRESSED = {"из-за", "из-под", "обо", "безо", "изо", "ото", "подо", "передо"}
+# «Под мной» and «о ужине» passed every reading: подо мной, со мной, ко мне, обо мне; об before a vowel
+PREPOSITION = re.compile(r"(?<![-а-яё])(?:(?:под|над|перед|с|к|об?) мн(?:ой|е)(?![а-яё])|о [аоуиэ])", re.I)
 
 
 def bare(w):
@@ -240,6 +242,8 @@ def test():
     assert look(d, "НУЖНО́") == ("НУЖНО́", ["НУ́ЖНО"]) and look(d, "томов") == ("томов", ["томо́в"])
     assert look(d, "помиле́е") == (None, None) and look(d, "поми́лее") == ("поми́лее", ["помиле́е"])
     assert look(d, "абракада́бра") == ("", None)
+    assert all(map(PREPOSITION.search, ["Под мной окно", "письмо к мне", "думала о ужине"]))
+    assert not PREPOSITION.search("Надо мной, со мной, обо мне, об ужине, о еде, к мнению, О, это он")
     k = {"квартал": {1: True}, "тихая": {0: True}}
     assert look(accept(k, "work/ru/it/mastery/054.txt"), "ква́ртал") == (None, None) != look(accept(k, "x.txt"), "ква́ртал")
     assert look({**d, "поймёте": {1: True}}, "Пойме́те") == ("Пойме́те", ["Поймёте"])
@@ -281,6 +285,9 @@ def main(args):
                 elif w and unknown is None:
                     bad += 1
                     print(f"{f}:{i}: {w} -> {' / '.join(right)}")
+            if unknown is None and (m := PREPOSITION.search(line.replace(ACUTE, ""))):
+                bad += 1
+                print(f"{f}:{i}: {m[0]} -> the preposition needs its «о» or «б»")
     for w, where in sorted((unknown or {}).items()):
         print(f"{w}\t{len(where)}\t{where[0]}")
     sys.exit(1 if bad else 0)
