@@ -1,0 +1,79 @@
+{
+ "name": "de-it",
+ "title": "Italian→German",
+ "base": "it",
+ "leak": "\\b([Tt]he|[Aa]nd|[Ww]ith|[Ww]hich|[Tt]his|[Tt]hat|[Yy]ou|[Yy]our|[Ll]essons?|[Ss]entences?|[Ww]ords?|[Mm]eans?|[Ii]s|[Aa]re|[Ww]ere|[Oo]f|[Ii]t's|[Hh]ere|[Ff]or|[Nn]ot|[Bb]ut|[Ww]hen|[Ww]hat|[Ss]ays?|[Ll]iterally|[Pp]lease|[Hh]ow|[Ii]talian|[Gg]erman|[Ll]eçon|[Aa]vec|[Vv]ous|[Tt]rès|[Pp]ourquoi|[Cc]'est|[Tt]ambién|[Pp]orque|[Ll]ección|[Uu]sted|[Pp]ero|[Pp]our|[Dd]ans|[Uu]ne|[Mm]erci|[Bb]eaucoup|[Tt]oujours|[Mm]uy|[Mm]ucho|[Gg]racias|[Hh]ola)\\b|ñ",
+ "stages": {
+  "foundation": {
+   "dir": "work/de/it/foundation",
+   "brief": "work/de/it/writer.md",
+   "weeks": [
+    [
+     3,
+     7
+    ],
+    [
+     8,
+     14
+    ],
+    [
+     15,
+     21
+    ],
+    [
+     22,
+     28
+    ],
+    [
+     29,
+     35
+    ],
+    [
+     36,
+     42
+    ],
+    [
+     43,
+     49
+    ],
+    [
+     50,
+     56
+    ],
+    [
+     57,
+     63
+    ],
+    [
+     64,
+     70
+    ],
+    [
+     71,
+     77
+    ],
+    [
+     78,
+     84
+    ],
+    [
+     85,
+     91
+    ],
+    [
+     92,
+     98
+    ],
+    [
+     99,
+     100
+    ]
+   ],
+   "writer": "You write lessons A–B (new files FA.txt to FB.txt in work/de/it/foundation/) of the German Foundation course for Italian speakers (standard German of Germany, A1 to B2; the only base is Italian), in the repository REPO. Each lesson is a new, original scene written from its block in the plan work/de/it/foundation.md (the blocks of lessons A–B, in the plan's section for week WEEK, and the grammar path table at the top of the plan).\n\nYour full instructions are in work/de/it/writer.md: read it first and follow every rule, including everything it tells you to read (work/BRIEF.md, METHOD.md section 1, content/FORMAT.md with its German section, work/PATTERNS.md, the Italian section of the key content/de/pronunciation.md) and every section \"Rules added after week N\" at its end. The lessons already written in work/de/it/foundation/ are the model: 001.txt and 002.txt, and all the finished lessons before yours (at least FP.txt to FPE.txt); reuse their words, point back to their notes, and match their voice, length and format exactly.\n\nCreate only work/de/it/foundation/FA.txt to FB.txt, one lesson per file, each starting with the lines course: de, stage: foundation, bases: it and a blank line. Italian lines all Italian; in notes, sounds, culture and asides every German word stands inside «», Italian glosses in \"...\"; no English. A new noun always has its article and its plural («die Tür, -en»), taken from check_de.py --say and never from memory. Never write pron.it lines by hand: the figure tool adds them.\n\nNo tool sees two faults, so read each German line twice for them: the case the verb wants (ich helfe der Frau) and the place of the verb (weil ich keine Zeit habe; heute gehe ich).\n\nStrict limits: never touch src/, content/, work/tools/, the brief, the plan, earlier lessons or any other file. Never run git or cargo. Never open any PDF or reference course book, nor work/de/old-drafts/ or work/de/lessons/. The only commands you may run besides reading files and grep are the ones listed in work/de/it/writer.md under \"Commands you may run\".\n\nWork strictly in order, one lesson at a time: write it, run python3 -I work/tools/figure_de.py work/de/it/foundation/NNN.txt --write, then python3 -I work/tools/check_de.py work/de/it/foundation/NNN.txt, then target/release/marea --check work/de/it/foundation/NNN.txt, and fix everything they report; go through the brief's review checklist for each lesson. At the end report briefly as writer.md says.",
+   "figure": "python3 -I work/tools/figure_de.py FILES --write",
+   "check": "python3 -I work/tools/check_de.py FILES",
+   "review": "You review week WEEK (lessons A–B, files work/de/it/foundation/FA.txt to FB.txt) of the German Foundation course for Italian speakers in the repository REPO, where a Haiku writer has just written these NEW lessons from the plan work/de/it/foundation.md (the blocks of lessons A–B). The brief is work/de/it/writer.md. Follow work/de/it/REVIEW.md exactly; in it, <first>–<last> is A–B and <week> is WEEK. Read every German line, one by one, for the two faults no tool sees, the case the verb wants and the place of the verb, and say so in the report for each lesson, as REVIEW.md asks. These are new files: there is no earlier version to compare with in git, so read each file whole.",
+   "fix": "In the repository REPO, the automatic gate failed for lessons A–B (new files work/de/it/foundation/FA.txt to FB.txt) of the German Foundation course for Italian speakers (brief work/de/it/writer.md, plan work/de/it/foundation.md, rules in work/de/it/REVIEW.md). Fix exactly what it reports, editing only those files. A missing file means the lesson was not written: write it from its plan block, following the brief. If it reports another language in Italian lines: rewrite English (or French, Spanish) words in Italian. If check_de.py reports a gender, a plural, a case, an ending or a spelling: correct it (python3 -I work/tools/check_de.py --say Tür gehen gives a word's forms); a wrong form shown on purpose stands right after \"non\" or \"mai\". A gap: line about the figured pronunciation means that figure_de.py refused a word: correct the word, or write that line's pron.it by hand with the signs of content/de/pronunciation.md. After changing a German dialogue line delete its old pron.it line. Then run python3 -I work/tools/figure_de.py FILE --write, python3 -I work/tools/check_de.py FILE (it must print nothing) and target/release/marea --check FILE on each file until it prints only \"ok, 1 lessons\". No git commands, no cargo. The gate said:\nWHY"
+  }
+ }
+}

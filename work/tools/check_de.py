@@ -399,6 +399,7 @@ def stated(d, line):
         e = d.get(m[1])
         if e and "p" not in e.get("e", []) and (e.get("e") or e.get("d")):
             yield from verdict(m[2][0], (e.get("e"), e.get("d")), m[0], lambda: "; ".join(describe(d, m[1])))
+    line = line.replace(" sich", "")  # sich freuen, freute sich, hat sich gefreut
     for m in PARTS.finditer(line):
         inf, one, two, aux, part = m.groups()
         e = d.get(inf) or {}
@@ -584,9 +585,9 @@ def test():
     if DATA.exists():
         real = Dictionary()
         for line in ("die Tür, -en", "das Mädchen, -", "der Bahnhof, ¨-e", "das Buch, ¨-er", "fahren, fährt, fuhr, ist gefahren", "bleiben, blieb, ist geblieben",
-                     "aufstehen, stand auf, ist aufgestanden", "der See, -n", "die See", "das Restaurant, -s", "der Student, -en", "das Museum, die Museen"):
+                     "aufstehen, stand auf, ist aufgestanden", "der See, -n", "die See", "das Restaurant, -s", "der Student, -en", "das Museum, die Museen", "sich freuen, freute sich, hat sich gefreut"):
             assert not list(stated(real, line)), (line, list(stated(real, line)))
-        for line in ("der Tür, -en", "das Fenster, -s", "der Mädchen, -", "das Buch, -e", "bleiben, blieb, hat geblieben", "die Bahnhof, ¨-e"):
+        for line in ("der Tür, -en", "das Fenster, -s", "der Mädchen, -", "das Buch, -e", "bleiben, blieb, hat geblieben", "die Bahnhof, ¨-e", "sich freuen, freute sich, ist gefreut"):
             assert any(x[0] for x in stated(real, line)), line
         for s in ("Ich heiße Jonas und komme aus Italien.", "Wir haben heute Abend keine Zeit, aber morgen früh geht’s.", "Die Kaffeetasse steht auf dem Küchentisch."):
             assert not [x for c in (spelling, agreement, auxiliary) for x in c(real, s)], (s, [x for c in (spelling, agreement, auxiliary) for x in c(real, s)])

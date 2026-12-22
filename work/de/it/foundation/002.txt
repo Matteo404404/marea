@@ -1,0 +1,79 @@
+course: de
+stage: foundation
+bases: it
+
+== 2 A1
+numeral: Zweite Lektion
+numeral.pron.it: *tsvai*të lèk*tsyo‣n*
+title: Ist hier frei?
+title.it: È libero qui?
+
+voices: m f m f m f m f m
+dialogue:
+- Guten Tag! Ist hier frei?
+  it: Buongiorno! È libero qui?
+  pron.it: *gu‣*tën ta‣k! ist hi‣a frai?
+- Ja, bitte. Woher kommen Sie?
+  it: Sì, prego. Da dove viene?
+  pron.it: ya‣, *bi*të. vo*he‣a* *ko*mën zi‣?
+- Ich komme aus Rom. Und Sie?
+  it: Vengo da Roma. E lei?
+  pron.it: iç *ko*më aus ro‣m. unt zi‣?
+- Aus Hamburg. Ich heiße Anna Weber.
+  it: Da Amburgo. Mi chiamo Anna Weber.
+  pron.it: aus *ham*burk. iç *hai*ssë *a*na *ve‣*ba.
+- Freut mich! Ich bin Luca Rossi.
+  it: Piacere (mi rallegra)! Io sono Luca Rossi.
+  pron.it: froit miç! iç bin *lu‣*ka *ro*ssi.
+- Sind Sie Student?
+  it: È uno studente (è lei studente)?
+  pron.it: zint zi‣ štu*dènt*?
+- Nein, ich bin Koch. Und Sie?
+  it: No, sono cuoco. E lei?
+  pron.it: nain, iç bin koχ. unt zi‣?
+- Ich bin Lehrerin, und ich lerne Italienisch.
+  it: Sono insegnante, e imparo l'italiano (e io imparo italiano).
+  pron.it: iç bin *le‣*rërin, unt iç *lèr*në ita*lye‣*niš.
+- Und ich lerne Deutsch!
+  it: E io imparo il tedesco!
+  pron.it: unt iç *lèr*në doic'!
+
+sounds.it:
+1. Attenzione a due coppie di lettere. «Ei» si legge ai: «heiße», *hai*ssë; «frei», frai; «nein», nain. «Ie» si legge i, lunga: «hier», hi‣a, e «Wiedersehen» nella lezione 1, *vi‣*daze‣ën. In «ie», insomma, la e non si sente: serve solo ad allungare la i. E «eu» si legge oi: «freut», froit; «Deutsch», doic'.
+2. Il «ch» ha due suoni. In «ich», iç, e in «mich», miç, è un soffio leggero, con la lingua come per dire i: non è mai «ik» e nemmeno la sc di scena. In «Koch», koχ, dopo una o, si soffia invece in fondo alla gola. Decide la vocale che viene prima: nella frase «Ich bin Koch» li hai tutti e due.
+3. La «h» all'inizio di parola si sente sempre, come un soffio su un vetro: «hier», hi‣a; «Hamburg», *ham*burk. E nota la fine di «Hamburg» e di «Tag»: in fondo alla parola la «g» si dice k.
+
+notes.it:
+1. «Ist hier frei?»: è libero qui? Per fare una domanda a cui si risponde sì o no, il tedesco mette il verbo al primo posto: «Sie sind Student» è un'affermazione, «Sind Sie Student?» è una domanda. In italiano cambia solo il tono della voce, qui cambia l'ordine delle parole. In «Ist hier frei?» il soggetto, il posto, resta sottinteso: è una formula fissa.
+2. «Woher kommen Sie?»: da dove viene?, letteralmente "da dove viene lei?". Con una parola interrogativa, questa va al primo posto e il verbo subito dopo. «Woher» vuol dire da dove.
+3. «Ich komme aus Rom»: vengo da Roma, sono di Roma. «Aus» vuol dire da, per l'origine: «aus Italien», dall'Italia, «aus Hamburg», da Amburgo. Guarda dov'è il verbo: al secondo posto, come in «Ich heiße Anna Weber» e in «Ich lerne Deutsch». È la regola d'oro della frase tedesca, e la incontrerai ogni giorno.
+4. «Ich komme», «Sie kommen»: con «ich», io, il verbo finisce in «-e», con «Sie», lei, finisce in «-en». In italiano basta dire "vengo"; in tedesco il pronome si dice sempre: «ich komme», non «komme» da solo.
+5. «Ich heiße»: mi chiamo, letteralmente "io ho nome". Il "mi" non c'è: «Ich heiße Anna». La lettera «ß» si trova solo in tedesco, dopo una vocale lunga o un dittongo, e si dice come la s di sole.
+6. «Freut mich»: piacere, letteralmente "mi rallegra". Si dice quando ci si presenta, spesso con una stretta di mano.
+7. «Ich bin», «Sie sind»: io sono, lei è. È il verbo essere, «sein», irregolare come il nostro. Con i mestieri non serve l'articolo, come da noi: «Ich bin Koch», sono cuoco.
+8. «Lehrerin»: insegnante, donna. Un uomo è «der Lehrer, -», una donna «die Lehrerin, -nen»: per dire la persona al femminile si aggiunge quasi sempre «-in». Così «der Student, -en» e «die Studentin, -nen», «der Koch, ¨-e» e «die Köchin, -nen». I due puntini prima del trattino, «¨-e», vogliono dire che al plurale la vocale prende l'Umlaut: «die Köche».
+
+ex1:
+- Ist hier frei?
+  it: È libero qui?
+- Ja, bitte.
+  it: Sì, prego.
+- Woher kommen Sie?
+  it: Da dove viene?
+- Ich komme aus Rom.
+  it: Vengo da Roma.
+- Ich bin Koch, und ich lerne Deutsch.
+  it: Sono cuoco e imparo il tedesco.
+
+ex2:
+- [Woher] kommen [Sie]?
+  it: Da dove viene?
+- Ich [heiße] Anna. Und Sie?
+  it: Mi chiamo Anna. E lei?
+- [Sind] Sie Student?
+  it: È uno studente?
+- Nein, ich [bin] Koch und [lerne] Deutsch.
+  it: No, sono cuoco e imparo il tedesco.
+
+culture.it:
+Sui treni a lunga percorrenza la prenotazione del posto è quasi sempre facoltativa: con il solo biglietto ti siedi dove è libero. I posti prenotati sono segnalati, con il tratto del viaggio in cui sono occupati. Prima di sedersi accanto a qualcuno, però, un tedesco chiede: «Ist hier frei?», oppure «Ist hier noch frei?», è ancora libero? La stessa domanda si fa nei caffè affollati e nei «Biergarten», dove è normale sedersi al tavolo di persone che non si conoscono. Si risponde «Ja, bitte», e spesso la conversazione comincia lì.

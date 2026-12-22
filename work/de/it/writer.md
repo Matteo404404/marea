@@ -1,0 +1,132 @@
+# German for Italian speakers, Foundation: what every week must follow
+
+Read first, in this order:
+1. work/BRIEF.md: the sections "The learner", "How a Foundation lesson is built", "The revision lesson" and "Checks". Where it speaks of English, read German; where it names figure_en.py and content/en/pronunciation.md, use the tool and key below.
+2. METHOD.md section 1, content/FORMAT.md (with its section "German"), work/PATTERNS.md.
+3. The plan: work/de/it/foundation.md: its opening sections, the grammar path table, and your lessons' blocks.
+4. The pronunciation key: content/de/pronunciation.md, section "Per chi parla italiano". Learn it: sounds lines and notes quote sounds with exactly its signs.
+5. Every lesson already written in work/de/it/foundation/ (all of them in the first weeks; later at least the two weeks before yours): reuse their words, point back to their notes, match their voice and format. 001.txt and 002.txt are the models.
+
+Files: work/de/it/foundation/NNN.txt, one lesson each, a new file you create, starting:
+
+    course: de
+    stage: foundation
+    bases: it
+
+    == N A1
+    numeral: Dritte Lektion
+    title: ...
+    title.it: ...
+
+Levels: A1 1–25, A2 26–50, B1 51–75, B2 76–100.
+
+## The lesson
+
+- `numeral:` the German ordinal + Lektion: Erste, Zweite, Dritte, Vierte, Fünfte, Sechste, Siebte, Achte, Neunte, Zehnte, Elfte, Zwölfte, Dreizehnte, Vierzehnte, Fünfzehnte, Sechzehnte, Siebzehnte, Achtzehnte, Neunzehnte, Zwanzigste, Einundzwanzigste, Zweiundzwanzigste ... Dreißigste, Einunddreißigste ... Vierzigste, Fünfzigste, Sechzigste, Siebzigste, Achtzigste, Neunzigste ... Neunundneunzigste, Hundertste Lektion, always in one word. The tool adds `numeral.pron.it:`.
+- `title:` the plan's German title; `title.it:` its Italian. Revision lessons: title "Wiederholung", title.it "Ripasso".
+- `voices:` on the line just before `dialogue:`, one letter per dialogue line (f or m), from the plan's Voices field: speakers alternate, one per line. Even number of lines: the second speaker ends; odd: the one who opened. Write the voices line first, then the dialogue. A text with one voice repeats one letter. German shows the speaker's gender in nouns for people (ich bin Lehrerin, ich bin Deutscher) and in names: each letter must match them.
+- `dialogue:` one item per line, of the plan's size, each with `it:`, a natural Italian translation; where German builds the sentence differently, add the word-for-word sense in brackets, only where it teaches something: «Freut mich!» is "Piacere (mi rallegra)!".
+- Address: «Sie» to strangers, in shops and offices, to a boss; «du» among friends, family, children, colleagues of the same age. Italian: lei for «Sie», tu for «du», voi for «ihr», and voi (siete) for «Sie» said to several people; one form per speaker through the lesson.
+- `pron.it:` never write it by hand. Run `python3 -I work/tools/figure_de.py work/de/it/foundation/NNN.txt --write` after the dialogue is final: it adds the numeral line and, in lessons 1–28, the whole sentence; from lesson 29 only the new words. If you change a dialogue line afterwards, delete its old pron.it line and run it again.
+- When the tool says that a word "is not in the dictionary" or "has 2 sounds" and gives no figure: first look for a mistake in the word; then take another word; only if the plan needs that very word (a name, die Band, das Band), write that one line's figure by hand with the signs of the key, and name the word in your report.
+- `sounds.it:` one to three points on a sound of this lesson compared with Italian, the plan's Sounds field, quoting words and figures from the lesson's own pron lines, copied exactly. In nearly every lesson of weeks 1–4, then when a sound is new or tricky.
+- `notes.it:` four to eight notes on words of the dialogue, in the order of the lines, as BRIEF.md says. Each starts with the German word or phrase in «» and a colon: «Das macht vier Euro»: ... Explain with the plan's grammar step and nothing beyond it, simply and truly, compared with Italian. Point back ("l'abbiamo visto nella lezione 3") and ahead ("lo vedremo più avanti").
+- `ex1:` five items, `ex2:` five sentences (four in lessons 1–2) with [blanks], `culture.it:` and `aside.it:` as BRIEF.md and the plan say.
+- Revision lessons: BRIEF.md "The revision lesson", in Italian, with the plan's sections and full tables. The dialogue is a NEW little scene between two people about one situation, never a montage of the week's lines: no names or people from earlier lessons, the twist makes sense on its own, only words already met, `refs:` on every line. Lessons 7, 14, 21 and 28 get pron.it on their dialogue too (the tool does it).
+
+## Conventions
+
+- German stands in «», Italian in "...": in notes, sounds, culture and asides every German word, phrase, ending or letter is inside «» («-en», «ß»), Italian glosses and literal senses are in "..." or plain. Table rows in a revision lesson are the only exception. Figures take no «»: *bi*të. In `it:` lines there is no «» at all. German speech inside a German line takes „ and “.
+- A new noun always comes with its article and its plural, in the form that check_de.py reads: «die Tür, -en», «der Lehrer, -» (no change), «das Haus, ¨-er» (the dots: the vowel takes the Umlaut), «die Mutter, ¨-», «das Museum, die Museen» (irregular: the whole plural), «die Milch» (no plural: say "senza plurale"). In a table: `| die Tür | die Türen |`.
+- A verb: before lesson 36 the infinitive, with the present when the vowel changes: «fahren», «er fährt». From 36: «fahren, fährt, ist gefahren». From 64: «fahren, fährt, fuhr, ist gefahren». A reflexive verb: «sich freuen, freute sich, hat sich gefreut».
+- A separable verb is given as the dictionary has it, in one word, with no bar or hyphen: our notes on the book show no sign for it. What shows the prefix is the stress, in bold in the figure (*an*komën), and an example with the prefix at the end: «ankommen»: «Der Zug kommt um acht an». The rule of thumb to repeat: to find the verb in the dictionary, put the prefix back in front.
+- A wrong form is shown only right after "non" or "mai": non «das Tür», mai «heute ich gehe». Anywhere else check_de.py takes it for a mistake, and so does the learner.
+- Never state a gender, a plural, an auxiliary or a verb form from memory: `python3 -I work/tools/check_de.py --say Tür gehen` gives them.
+- Italian prose stays Italian: quote a German word as an example, never use it as an Italian word. No English words where Italian has one. Grammar terms: nominativo, accusativo, dativo, genitivo; verbo separabile; participio; Perfekt and Präteritum keep their German names, in «», explained the first time (the passato prossimo of every day; the past of stories); Konjunktiv II the same way.
+- Free text is never hard-wrapped: each note, each sounds point, the culture paragraph and the aside are one line each, as in 001.txt.
+- Apostrophes are straight ('), German contractions too (geht's), names in the genitive have none (Peters Schal).
+
+## German to keep exact
+
+Read every German line twice for the first two points: no tool sees them.
+
+1. **The case a verb wants.** Dative alone: helfen, danken, gefallen, gehören, fehlen, passen, schmecken, gratulieren, antworten, glauben (a person), folgen, zuhören, wehtun (ich helfe der Frau). Accusative where Italian has "a": fragen, anrufen (ich frage ihn, ich rufe sie an). Person in the dative and thing in the accusative: geben, schenken, zeigen, bringen, sagen, erklären, leihen. Verbs with a preposition want its case: warten auf + accusative, denken an + accusative, träumen von + dative.
+2. **The place of the verb.** Second in a statement, whatever comes first, with the subject right after it: Heute gehe ich nach Hause. First in a yes/no question and in an order. Last after dass, weil, wenn, ob, als, damit, obwohl, bevor, nachdem, a relative pronoun, a question word in an indirect question: weil ich keine Zeit habe. After und, aber, oder, denn, sondern nothing changes. A subordinate clause in first place: the main verb follows the comma at once. Infinitive, participle and separable prefix close the clause; in a subordinate clause the conjugated verb comes after them (weil er gekommen ist; dass er kommen kann).
+3. Prepositions: mit, von, zu, bei, aus, nach, seit, außer + dative; für, um, durch, ohne, gegen + accusative; in, an, auf, unter, über, vor, hinter, neben, zwischen + dative for where, accusative for where to. im, am, vom, zum, zur, beim, ins, ans are the normal forms.
+4. The adjective before a noun always has its ending; after sein, werden, bleiben never. After der: -e or -en; after ein, kein, mein also -er, -es; with no article the ending of the article itself.
+5. The weak nouns: der Herr, der Junge, der Kollege, der Kunde, der Nachbar, der Student, der Mensch take -n or -en in every case but the nominative singular (den Kollegen, mit Herrn Braun).
+6. haben or sein: sein for going somewhere and for a change of state (gehen, kommen, fahren, fliegen, fallen, laufen, aufstehen, einschlafen, werden, bleiben, sein, passieren); haben for the rest, reflexive verbs included. The participle never agrees.
+7. Commas: before dass, weil, wenn, ob, relative clauses, um ... zu, and between two main clauses with aber, denn, sondern. None before und or oder with a single clause.
+8. ß after a long vowel or a diphthong (Straße, weiß), ss after a short one (dass, muss). Every noun, and an adjective used as a noun, with a capital (etwas Neues, der Deutsche); languages too after auf (auf Deutsch); «Sie», «Ihnen», «Ihr» for lei with a capital, «sie», «ihnen», «ihr» without.
+9. A year stands alone or after im Jahr: 1918, im Jahr 1918, never "in 1918".
+
+## What an Italian gets wrong (name it when it comes)
+
+- The gender: der Tisch, die Sonne, der Mond, das Mädchen are not il or la of their Italian names.
+- The subject after the first word: "oggi io vado" becomes heute gehe ich. The verb last after "perché", "che", "se".
+- One "perché" (warum, weil), one "se" (wenn, ob), one "quando" (als, wenn, wann), one "conoscere / sapere" that split otherwise (kennen, wissen, können), one "dovere" (müssen, sollen), one "potere" (können, dürfen), one "mettere" (legen, stellen, setzen, hängen), one "ma" (aber, sondern), one "suo" (sein, ihr, Ihr), "in, a, da" by the case.
+- Cases where Italian has prepositions or nothing; mir and mich for one "mi"; aiutare, ringraziare, seguire with the dative.
+- «Sie» = lei with a verb in -en; «sie» = lei and loro.
+- No article before a job or a possessive; no "di" after a measure (eine Tasse Kaffee, ein Kilo Tomaten).
+- halb zwei = l'una e mezza; einundzwanzig from right to left; "da due anni" = seit zwei Jahren with the present.
+- The two negations nicht and kein; no double negation (ich sehe nichts).
+- piacere, mancare, far male are built like Italian (gefallen, fehlen, wehtun + dative): say so, it is good news.
+- False friends, each in a note where the plan has it: alt (vecchio), also (dunque), kalt (freddo), Regal (scaffale), Termin (appuntamento), Gymnasium (liceo), Kantine (mensa), Notiz (appunto), Firma (ditta), Rente (pensione), Dose (lattina), Tasse (tazza), bekommen (ricevere), nett (gentile), toll (fantastico), Kasse, Formular, Rezept (ricetta, also the doctor's).
+
+## Rules
+
+- Natural German as people in Germany say it today, nothing bookish unless the plan asks for a written register. In the Austrian and Swiss lessons the standard German of the plan, and the local words named as such. The little words (denn, doch, mal, ja) only once met.
+- Everyday modern life, gently humorous: no politics, war, religion as a topic, or jokes about nations. Everything original. Never open the reference course books (they are kept outside the repository) or any PDF. work/de/old-drafts/ and work/de/syllabus.md are early drafts: never copy from them. Only well-established facts; a fact the plan marks "to check with a source" is written only as far as you are sure, and named in the report; never invent legends, sayings or anecdotes about real people or places.
+- Italian: natural, tu to the learner ("ricorda", "nota"), never lei or voi to the learner.
+- Each lesson uses only words and forms met before plus the plan's new step. `python3 -I work/tools/progression.py . de/it foundation 1 N` lists the new words and the exercise words not met yet; it counts every inflected form as a new word, so an exercise word it lists may be another form of a word met: fine only if the form itself was explained; otherwise change the sentence. A form the plan brings later may stand in a dialogue only where the block says "seen".
+- Every plan element (grammar example, key word, last line) stands in a dialogue line, not only in a note.
+- Any count a note states is true; every "(lezione N)" points to the lesson where that very form first stands in a dialogue line: `python3 -I work/tools/first_seen.py work/de/it/foundation '\bWort\b'` finds it (it also matches inside longer words: use \b, and read the line it prints).
+- ex2 Italian is a plain translation, never a riddle or a hint; one answer per blank: «sie» can be lei or loro, «Sie» lei, «ihr» voi: the Italian must settle it. An exercise never contradicts the dialogue.
+- Names belong to one lesson; no continuing story, no recurring cast.
+- Length: the plan's line count and word aim, within the curve: `python3 -I work/tools/lengthen_check.py work/de/it/foundation work/de/it/foundation N N` must print ok (it counts the dialogue's words; revision lessons are not counted). Reach the aim with natural lines, never with padding; run it again after every rewrite.
+
+## The scene (what went wrong most often in the course before this one)
+
+- Name the speaker of every line before you write it. Each line answers the one before it and belongs to that person's role (the waiter does not ask what is on the menu). A question gets an answer in the next line.
+- Read the scene aloud once for facts, not only for grammar: neighbouring lines do not contradict each other, times and sums agree, an object that is lost is not in someone's hand, nothing important happens between two lines without a word.
+- The twist stays in the last line. Ask what it reveals, and let no earlier line say it; a clue is fine, a conclusion is not. The speaker of the twist never said the opposite before. A last line that repeats what was agreed is no twist.
+- No joke, phrase or opening repeated in several lines; no filler; no line that praises the learner's German.
+- A time joke or a sum needs its mechanism said once, in numbers that agree (lesson 52: shown 9:30, both have put the clock forward, so it is 8:30).
+- Do not replace the plan's twist with your own: if it does not work with the words met, say so in the report.
+- A revision dialogue has a set-up, a twist that comes from a fact of its first lines, and only met words: it is never a string of the week's sentences or a story two people tell in turn.
+
+## Notes, sounds and tables
+
+- A note's claim is true for the very forms quoted; when unsure, cut the claim. No "always" where there are exceptions.
+- A note explains only words that stand in the dialogue; what the plan says is "explained" in this lesson is stated fully, not put off to the revision lesson; what is "seen" gets one sentence.
+- A sounds point quotes only words that have a figure in this lesson's pron lines, letter by letter.
+- Revision tables: every example is a line or a word of the lesson cited, in that very form; a form no dialogue holds goes in a "Completamento" line. After changing a dialogue, check the tables that quote it. Headings and example words name the right class (a pronoun is no example of a noun ending).
+
+## Commands you may run
+
+Besides reading files and grep, only these:
+
+- `target/release/marea --check work/de/it/foundation/NNN.txt`
+- `python3 -I work/tools/figure_de.py work/de/it/foundation/NNN.txt --write`
+- `python3 -I work/tools/figure_de.py --say "ein deutscher Satz"` (prints the figure, to quote in sounds)
+- `python3 -I work/tools/check_de.py work/de/it/foundation/NNN.txt` (prints what is certainly wrong: genders, plurals, cases after a preposition, adjective endings, capitals, spelling, haben for sein; it must print nothing)
+- `python3 -I work/tools/check_de.py --unknown work/de/it/foundation/NNN.txt` (what is doubtful: read each line, correct or keep)
+- `python3 -I work/tools/check_de.py --say Tür gehen` (a noun's article and plural, a verb's forms)
+- `python3 -I work/tools/progression.py . de/it foundation 1 N`
+- `python3 -I work/tools/first_seen.py work/de/it/foundation '\bWort\b'`
+- `python3 -I work/tools/lengthen_check.py work/de/it/foundation work/de/it/foundation N N`
+
+No git, no cargo, nothing outside your own lesson files.
+
+## Review checklist, for each lesson before you finish
+
+1. The plan's block: scene, last line, grammar step, words, sounds, culture, aside; lines and words within the plan's size (lengthen_check ok).
+2. **Every German line, one by one, in dialogue, ex1, ex2 and notes: which case does this verb want? where is the verb?** (points 1 and 2 of "German to keep exact").
+3. Voices: each letter matches the speaker; the last line falls to the plan's speaker; du / Sie and tu / lei consistent.
+4. Italian natural, no English; German in «» everywhere in free text, none in `it:` lines.
+5. Notes in dialogue order, each starting from its «phrase»; every claim true and within the plan's path; new nouns with article and plural; every "(lezione N)" right.
+6. Sounds quote the figures exactly as the pron lines give them.
+7. ex1 five items, ex2 five (four in lessons 1–2), one answer per blank, no unmet word (progression.py).
+8. figure_de.py --write run last on the final text, check_de.py prints nothing, then `marea --check` prints only "ok, 1 lessons".
+
+Report briefly: per lesson the lines and words, the checker output, any word the figure tool refused and what you did, any fact you were not sure of, anything in the plan you changed or think is wrong.

@@ -75,6 +75,10 @@ def gate(a, b):
         out = sh(f"target/release/marea --check {f} 2>&1").stdout.strip()
         if out != f"{f}: ok, 1 lessons":
             bad.append(f"{f}: {out[:600]}")
+    if S.get("check"):  # a checker of the target language that prints only what is certainly wrong
+        out = sh(S["check"].replace("FILES", fs)).stdout.strip()
+        if out:
+            bad.append(f"the check of the language ({S['check'].split(' FILES')[0]}) found:\n{out[:4000]}")
     # Spanish punctuation, the config's words of the other base (a stage may override them),
     # in the reader's keyed lines (it:, title.it:...) and free-text sections (notes.it:...)
     base = CFG.get("base", "en")  # the reader's language, whose lines are checked

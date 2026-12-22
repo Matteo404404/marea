@@ -126,7 +126,8 @@ so that `work/tools/check_de.py` can check them:
   `das Haus, ¨-er`, `das Museum, die Museen`; in a table, `| die Tür | die
   Türen |`;
 - a strong verb with its past forms and auxiliary: `gehen, ging, ist
-  gegangen`, or with the present too: `fahren, fährt, fuhr, ist gefahren`;
+  gegangen`, or with the present too: `fahren, fährt, fuhr, ist gefahren`; a
+  reflexive one: `sich freuen, freute sich, hat sich gefreut`;
 - German words in «guillemets»; a wrong form only right after "non" or "mai"
   (non «das Tür»), where the check leaves it alone.
 

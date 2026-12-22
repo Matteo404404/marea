@@ -11,9 +11,9 @@ index (MEMORY.md is loaded automatically) and only the files named below.
   Foundation 47 and 49 (checked on woordenlijst.org). Before it, v1.20.0 (same day): Italian→Russian complete (see 3d).
   Done pairs, 12 of 24: it→en, es→vi, it→nl, en→es, it→pt, es→fr, it→fr, it→es, en→fr, en→nl, en→vi, it→ru.
   **Next pair: Italian→German, from scratch** (user, 2026-12-22: "Si" to the proposal), Foundation → v1.20.2,
-  Perfectionnement → v1.20.3, Mastery + audit → v1.21.0. Setup A (key, figure tool, dictionary check) done 2026-12-22 (see 3e);
-  setup B (plan, briefs, runner config) follows.
-  **STOP after setup B (user, 2026-12-22): it writes the two model lessons 001-002 and nothing more; lesson 003 on only when the user
+  Perfectionnement → v1.20.3, Mastery + audit → v1.21.0. Setup A (key, figure tool, dictionary check) and setup B (plan, briefs,
+  runner config, the two model lessons) done 2026-12-22 (see 3e and work/de/it/PLAN.md, with the commands to start).
+  **STOP here (user, 2026-12-22): setup B wrote the two model lessons 001-002 and nothing more; lesson 003 on only when the user
   says go** (waiting for more usage). No runner, no timer, no cron until then. Notes on the two German Assimil books are
   complete: work/analysis/german-ease-*.md (100 lessons), perf-allemand-*.md (56).
 - v1.18.1 (2026-12-15, user: "full rebrand to marea and total forget"): Marea is the only name. A Mac bundle
@@ -295,9 +295,14 @@ Italian→Spanish complete (Foundation, Perfectionnement, Mastery + books). Then
    (the German one has the sounds of 990,000 forms); rebuild in a minute with check_de.py --build. The way nouns and verbs are written
    in the notes is in content/FORMAT.md, "German". Signs: š for sch, ç for ich, χ for ach, one ø and one ü, ‣ for every long vowel,
    also in the second part of a compound.
-   For setup B: put check_de.py in the gate and have week.sh print its --unknown list; names of the cast go in figure_de.py's FIX
-   (Giulia and Luca are there) and in work/tools/names.json; run lt_check.py before the release (check_de.py does not see a wrong but
-   possible form, das for dass, nor word order).
+   Names of the cast go in figure_de.py's FIX and in work/tools/names.json.
+   **Setup B done 2026-12-22** (prompt work/de/it/setup-b-prompt.md): the plan work/de/it/foundation.md (100 blocks; its bullets are
+   single lines, so check_de.py reads every German quotation in it), the brief writer.md, REVIEW.md, PLAN.md (the pipeline to v1.21.0
+   and the commands to start), the models 001 and 002, the config work/tools/addbase/de-it.json. run.py has a "check" command in the
+   gate (check_de.py for German), week.sh prints the German lists, lt_check.py checks German as de-DE; LanguageTool is in
+   ~/.local/share/marea-german/LanguageTool-6.6.
+   **Neither check_de.py nor LanguageTool sees the case a verb wants (ich helfe die Frau) nor the place of the verb (weil ich habe keine
+   Zeit)**: the reviewer reads every line for these two and says so in the report; the coordinator checks that it did.
 5. **Later (user, 2026-12-05): Arabic and Russian** as new target languages; not scheduled. Typing is ready
    (src/keyboard.rs, v1.16.4: letter row, phonetic Latin keys for ru/ar, native layouts passed through).
    v1.16.5: on-screen keyboard, the system's layout asked (Windows, macOS, Linux desktops), Arabic display

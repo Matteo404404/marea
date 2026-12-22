@@ -10,7 +10,8 @@ spoken forms): read them all, correct only what is wrong.
 # shortcut: target text inside the notes is not checked, it becomes "x"; the quotations are extra_checks.py's job."""
 import bisect, collections, glob, json, re, subprocess, sys, tempfile
 
-OFF = "UPPERCASE_SENTENCE_START,WHITESPACE_RULE,COMMA_PARENTHESIS_WHITESPACE,DOPPIE_VIRGOLETTE,RU_UNPAIRED_BRACKETS"
+VARIANT = {"de": "de-DE"}  # plain "de" has no spelling check
+OFF = "UPPERCASE_SENTENCE_START,WHITESPACE_RULE,COMMA_PARENTHESIS_WHITESPACE,DOPPIE_VIRGOLETTE,RU_UNPAIRED_BRACKETS,GERMAN_WORD_REPEAT_BEGINNING_RULE"
 
 
 def pieces(path, base):
@@ -39,7 +40,7 @@ def findings(ltdir, lang, rows):
     with tempfile.NamedTemporaryFile("w", suffix=".txt", encoding="utf-8") as f:
         f.write("\n\n".join(r[-1] for r in rows))
         f.flush()
-        out = subprocess.run(["java", "-jar", f"{ltdir}/languagetool-commandline.jar", "-l", lang, "--json",
+        out = subprocess.run(["java", "-jar", f"{ltdir}/languagetool-commandline.jar", "-l", VARIANT.get(lang, lang), "--json",
                               "-c", "utf-8", "-d", OFF, f.name], capture_output=True, text=True)
     if '{"software"' not in out.stdout:
         sys.exit(f"LanguageTool failed: {out.stderr[-500:]}")
@@ -59,7 +60,7 @@ if __name__ == "__main__":
         for lang in (target, base):
             unknown = collections.Counter()
             for rule, where, word, better, text, o in findings(ltdir, lang, [(f, n, t) for f, n, tgt, t in rows if tgt == (lang == target)]):
-                if "MORFOLOGIK" in rule or "HUNSPELL" in rule:
+                if "MORFOLOGIK" in rule or "HUNSPELL" in rule or "SPELLER" in rule:
                     unknown[word] += 1
                 else:
                     print(f"{where} [{rule}] «{word}» → {better} | …{text[max(0, o - 40):o + len(word) + 40]}…")

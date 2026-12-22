@@ -32,7 +32,7 @@ FULL = 28  # full_figured() in src/format.rs
 # Loans, names and irregular stress, in IPA: words the dictionary lacks, or has with two sounds of which one is rare,
 # regional or another word (der Tag, das Tag; die Post, the Post on a forum). The word as it is written in the sentence.
 FIX = {
-    "Giulia": "ˈd͡ʒuːli̯a", "Luca": "ˈluːka", "Anna": "ˈana", "Maria": "maˈʁiːa", "Lena": "ˈleːna", "Hans": "hans",
+    "Giulia": "ˈd͡ʒuːli̯a", "Luca": "ˈluːka", "Rossi": "ˈʁɔsi", "Mimi": "ˈmiːmi", "Bertha": "ˈbɛʁta", "Schilda": "ˈʃɪlda", "Anna": "ˈana", "Maria": "maˈʁiːa", "Lena": "ˈleːna", "Hans": "hans",
     "Paris": "paˈʁiːs", "Rom": "ʁoːm", "China": "ˈçiːna", "Sechs": "zɛks",
     "Kaffee": "ˈkafe", "Tee": "teː", "Eis": "aɪ̯s", "Rum": "ʁʊm", "Quark": "kvaʁk", "Burger": "ˈbœːɐ̯ɡɐ", "Cafeteria": "kafeteˈʁiːa",
     "Garage": "ɡaˈʁaːʒə", "Garagen": "ɡaˈʁaːʒən", "Service": "ˈsœːɐ̯vɪs", "Job": "d͡ʒɔp", "Star": "ʃtaːɐ̯", "Uni": "ˈʊni", "Tunnel": "ˈtʊnl̩", "Orange": "oˈʁɑ̃ːʒə",
@@ -46,6 +46,7 @@ FIX = {
     "irgendeine": "ɪʁɡn̩tˈʔaɪ̯nə", "irgendeinen": "ɪʁɡn̩tˈʔaɪ̯nən", "irgendeinem": "ɪʁɡn̩tˈʔaɪ̯nəm", "irgendeiner": "ɪʁɡn̩tˈʔaɪ̯nɐ",
     "tun": "tuːn", "kosten": "ˈkɔstn̩", "kostet": "ˈkɔstət", "koste": "ˈkɔstə", "handeln": "ˈhandl̩n", "raten": "ˈʁaːtn̩", "rate": "ˈʁaːtə",
     "sucht": "zuːxt", "suchte": "ˈzuːxtə", "verbracht": "fɛɐ̯ˈbʁaxt", "beachten": "bəˈʔaxtn̩", "beachtet": "bəˈʔaxtət",
+    "dreieinhalb": "dʁaɪ̯ʔaɪ̯nˈhalp", "Werde": "ˈveːɐ̯də",
     "eurem": "ˈɔɪ̯ʁəm", "zurecht": "t͡suˈʁɛçt", "umziehen": "ˈʊmˌt͡siːən", "ausschalten": "ˈaʊ̯sˌʃaltn̩", "durchgehen": "ˈdʊʁçˌɡeːən", "umgeben": "ʊmˈɡeːbn̩",
 }
 # Verbs whose prefix is stressed only in a rare sense (übersetzen, to ferry): the usual one is taken.
@@ -236,7 +237,7 @@ def figure(sentence):
     global DICT
     DICT = DICT or check_de.Dictionary()
     for short, full in SPOKEN.items():
-        sentence = sentence.replace(short, full)
+        sentence = re.sub(rf"(?<!\w){re.escape(short)}", full, sentence)  # not the end of «Luca.»
     parts, problems, pairs, built = [], [], [], {}
     start = True
     for t in WORD.findall(sentence):
@@ -354,7 +355,7 @@ CASES = {
     "Ich bin Giulia. Ich komme aus Italien.": "iç bin *giu‣*lya. iç *ko*më aus i*ta‣*lyën.",
     "Wie geht es Ihnen? – Danke, gut.": "vi‣ ghe‣t ès *i‣*nën? *dan*kë, gu‣t.",
     "Geht’s dir gut? Ich hab’ keine Zeit.": "ghe‣ts di‣a gu‣t? iç ha‣p *kai*në tsait.",
-    "Die Tür ist offen.": "di‣ tü‣a ist *o*fën.", "Er ruft um 8 Uhr an.": "e‣a ru‣ft um 8 u‣a an.",
+    "Die Tür ist offen.": "di‣ tü‣a ist *o*fën.", "Er ruft um 8 Uhr an.": "e‣a ru‣ft um 8 u‣a an.", "Ich heiße Luca.": "iç *hai*ssë *lu‣*ka.",
     "Dr. Weber, z. B.": "*dok*to‣a *ve‣*ba, tsum *bai*špi‣l",
     # numerals, one stress for all of them; a compound the dictionary lacks; a word whose only full vowel is stressed
     "Einundzwanzigste Lektion": "ainunt*tsvan*tsiçstë lèk*tsyo‣n*", "Neunundneunzigste Lektion": "noinunt*noin*tsiçstë lèk*tsyo‣n*",
