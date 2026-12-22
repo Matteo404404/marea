@@ -34,7 +34,7 @@ dialogue:
 - Я вас не по́нял. Переформули́руйте вопро́с.
   it: Non ho capito. Riformuli la domanda.
 - Сейча́с объясню́ на па́льцах. Интерне́та нет ни в телефо́не, ни в ноутбу́ке, ни в холоди́льнике, кото́рый с неда́вних пор то́же «у́мный» и без се́ти оби́жен на весь свет.
-  it: Adesso glielo spiego per filo e per segno. Internet non c'è né nel telefono, né nel portatile, né nel frigorifero, che da un po' è intelligente anche lui e senza rete ce l'ha con il mondo.
+  it: Adesso glielo spiego in parole povere. Internet non c'è né nel telefono, né nel portatile, né nel frigorifero, che da un po' è intelligente anche lui e senza rete ce l'ha con il mondo.
 - Я вас не по́нял. Переформули́руйте вопро́с.
   it: Non ho capito. Riformuli la domanda.
 - Вы, наве́рное, ро́бот? Тогда́ соедини́те меня́ с челове́ком, пожа́луйста. Челове́к поймёт меня́ с пе́рвого ра́за, потому́ что и сам когда́-то звони́л в таку́ю слу́жбу.
@@ -45,8 +45,8 @@ dialogue:
   it: E me la passi, su! Che cosa aspetta?
 - Я вас не по́нял. Переформули́руйте вопро́с.
   it: Non ho capito. Riformuli la domanda.
-- Отвеча́йте, когда́ с ва́ми разгова́ривают! И не повторя́йте мне одно́ и то же, я не попуга́й и не пе́рвый раз с ва́ми говорю́!
-  it: Risponda quando le si parla! E non mi ripeta sempre la stessa cosa, non sono un pappagallo e non è la prima volta che parlo con lei!
+- Отвеча́йте, когда́ с ва́ми разгова́ривают! И не повторя́йте мне одно́ и то же, вы же не попуга́й, и я не пе́рвый раз с ва́ми говорю́!
+  it: Risponda quando le si parla! E non mi ripeta sempre la stessa cosa, non è mica un pappagallo, e non è la prima volta che parlo con lei!
 - Я вас не по́нял. Переформули́руйте вопро́с.
   it: Non ho capito. Riformuli la domanda.
 - Ла́дно. Я плачу́ за интерне́т ка́ждый ме́сяц, в срок, да́же за те дни, когда́ его́ нет, и мне ка́жется, что я име́ю пра́во на норма́льный отве́т, а не на чью́-то за́пись.
@@ -108,12 +108,12 @@ ex2:
   it: Mi faccia la cortesia di controllare il mio conto.
 - Э́то про́сто: сейча́с объясню́ вам на [па́льцах].
   it: È semplice: adesso glielo spiego in parole povere.
-- Ве́чером услу́гу вре́менно [приостанови́ли].
-  it: La sera il servizio è stato temporaneamente sospeso.
+- Вчера́ ве́чером услу́гу вре́менно [приостанови́ли].
+  it: Ieri sera il servizio è stato temporaneamente sospeso.
 - Е́сли [ве́рить] прогно́зу, за́втра пойдёт снег.
   it: A dar retta alle previsioni, domani nevicherà.
 
 tasks:
-- Здра́вствуйте! Не могли́ бы вы приня́ть зака́з? Мне, пожа́луйста, пи́ццу с гриба́ми. «Я вас не по́нял. Переформули́руйте вопро́с». Хорошо́. Прошу́ доста́вить по моему́ а́дресу одну́ пи́ццу с гриба́ми в тече́ние ча́са. «Я вас не по́нял. Переформули́руйте вопро́с». Да вези́те же вы её наконе́ц, я с утра́ ничего́ не ел! «Я вас не по́нял. Переформули́руйте вопро́с». Тут звоня́т в дверь. Курье́р с пи́ццей! «Наконе́ц-то!» — говорю́ я. А он: «Я вас не по́нял». И пи́ццу не отдаёт.
+- Здра́вствуйте! Не могли́ бы вы приня́ть зака́з? Мне, пожа́луйста, пи́ццу с гриба́ми. «Я вас не по́нял. Переформули́руйте вопро́с». Хорошо́. Прошу́ доста́вить по моему́ а́дресу одну́ пи́ццу с гриба́ми в тече́ние ча́са. «Я вас не по́нял. Переформули́руйте вопро́с». Ска́жем по-просто́му: пи́цца, грибы́, голо́дный челове́к. «Я вас не по́нял. Переформули́руйте вопро́с». Да вези́те же вы её наконе́ц, я с утра́ ничего́ не ел! «Я вас не по́нял. Переформули́руйте вопро́с». Тут звоня́т в дверь. Курье́р с пи́ццей! «Наконе́ц-то!» — говорю́ я. А он: «Я вас не по́нял». И пи́ццу не отдаёт.
   task.it: Scrivi in russo la scena successiva: un cliente chiama un ristorante, il robot ripete sempre la stessa frase e il cliente passa da un registro all'altro. In circa 90 parole, mantieni la logica assurda, cambia registro (cortese, ufficiale, brusco) e chiudi con una battuta.
   rubric.it: La logica assurda del robot è mantenuta; i registri cambiano dal cortese all'ufficiale al brusco; la frase del robot resta identica; c'è una battuta finale che aggiunge qualcosa di nuovo; la lunghezza è di circa 90 parole.

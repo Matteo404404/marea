@@ -29,8 +29,8 @@ dialogue:
   it: Invitato a spiegarlo in parole semplici, Koltunov ha accettato di buon grado.
 - «Мы не меня́ем пли́тку. Мы осуществля́ем её сохране́ние путём по́лной заме́ны».
   it: "Noi non sostituiamo le piastrelle. Ne attuiamo la conservazione mediante rimozione e rimpiazzo integrale."
-- Сто́имость рабо́т не называ́ется: по слова́м чино́вников, э́то вну́тренняя информа́ция, а пла́тит за них посёлок. Изве́стно то́лько, что су́мма кру́глая.
-  it: Il costo dei lavori non viene indicato: secondo i funzionari è un'informazione interna, e a pagare è la cittadina. Si sa soltanto che la cifra è tonda.
+- Сто́имость рабо́т не называ́ется: по слова́м чино́вников, э́то вну́тренняя информа́ция, хотя́ пла́тит за рабо́ты посёлок. Изве́стно то́лько, что су́мма кру́глая.
+  it: Il costo dei lavori non viene indicato: secondo i funzionari è un'informazione interna, anche se a pagare i lavori è la cittadina. Si sa soltanto che la cifra è tonda.
 - На торже́ственном откры́тии тротуа́ра Колтуно́в перере́зал ле́нточку, ту же, что и в про́шлом году́, то́лько посвеже́е.
   it: All'inaugurazione solenne del marciapiede Koltunov ha tagliato il nastro, lo stesso dell'anno scorso, solo più fresco.
 - Игра́л шко́льный орке́стр, а пе́рвым по обновлённому тротуа́ру прошёл сам Колтуно́в и два́жды похвали́л свои́ ощуще́ния.
@@ -39,12 +39,12 @@ dialogue:
   it: Le opinioni degli abitanti interpellati dalla redazione sono discordi.
 - Пенсионе́р Фёдор Кузьми́ч всё же ви́дит одну́ ва́жную ра́зницу.
   it: Il pensionato Fëdor Kuz'mič una differenza importante però la vede.
-- Пли́тка та же, то́лько доро́же ста́ла.
-  it: Le piastrelle sono le stesse, solo che sono diventate più care.
+- «Пли́тка та же, то́лько доро́же ста́ла».
+  it: "Le piastrelle sono le stesse, solo che sono diventate più care."
 - Жи́тельница до́ма но́мер семь Ираи́да Степа́новна Пахо́мова настро́ена благожела́тельно.
   it: La signora Iraida Stepanovna Pachomova, residente al numero sette, è ben disposta.
-- Я хожу́ по э́той у́лице два́дцать лет, и пли́тка на ней всегда́ как но́вая. Грех жа́ловаться!
-  it: Percorro questa via da vent'anni, e le piastrelle sono sempre come nuove. Sarebbe un peccato lamentarsi!
+- «Я хожу́ по э́той у́лице два́дцать лет, и пли́тка на ней всегда́ как но́вая. Грех жа́ловаться!»
+  it: "Percorro questa via da vent'anni, e le piastrelle sono sempre come nuove. Sarebbe un peccato lamentarsi!"
 - По слова́м Колтуно́ва, тепе́решняя пли́тка иденти́чна пре́жней, но вы́глядит совреме́ннее и бо́лее ста́тусно.
   it: Secondo Koltunov le piastrelle attuali sono identiche a quelle di prima, ma hanno un aspetto più moderno e più di prestigio.
 - Как сообщи́ли в администра́ции, в сле́дующем году́ её заме́нят на таку́ю же, но ещё бо́лее но́вую.
@@ -82,15 +82,15 @@ notes.it:
 9. «Грех жа́ловаться» (frase 18): "non ci si può lamentare", letteralmente "è peccato". La signora loda in buona fede, e la sua lode è la critica più dura: se la via è sempre come nuova, la rifanno di continuo.
 10. «бо́лее ста́тусно» (frase 19): «ста́тусный» è parola recente per ciò che fa fare bella figura. In bocca a un funzionario riempie il vuoto lasciato da «иденти́чна».
 11. «по друго́й статье́» (frase 22): «статья́» è il capitolo di bilancio. Risposta tipica: la domanda è giusta, ma appartiene a un altro ufficio e a un altro anno.
-12. «ста́рая но́вая пли́тка» (frase 23): un ossimoro, due aggettivi che si escludono. Ricorda il «ста́рый Но́вый год», il Capodanno del vecchio calendario, che si festeggia il 13 gennaio.
+12. «ста́рая но́вая пли́тка» (frase 23): un ossimoro, due aggettivi che si escludono. Ricorda il «ста́рый Но́вый год», il Capodanno del vecchio calendario, che si festeggia nella notte tra il 13 e il 14 gennaio.
 13. «не наме́рены» (frase 25): «наме́рен» è un aggettivo breve, "intenzionato", seguito dall'infinito: è il modo ufficiale di dire «не хоти́м».
 14. «замени́ть там его́ бы́вшую но́вую» (frase 30): il finale resta nel tono della cronaca e allarga il giro al distretto vicino. La notizia non ha una fine, ha un percorso.
 
 ex1:
 - Администра́ция заяви́ла, что пли́тка заменена́ в соотве́тствии с пла́ном, хотя́ жи́тели э́того пла́на никогда́ не ви́дели.
   it: L'amministrazione ha dichiarato che la pavimentazione è stata sostituita secondo il piano, anche se gli abitanti quel piano non l'hanno mai visto.
-- Е́сли бы ста́рая пли́тка была́ плохо́й, никто́ не стал бы переноси́ть её в сосе́дний райо́н.
-  it: Se le vecchie piastrelle fossero state cattive, nessuno si sarebbe messo a spostarle nel distretto vicino.
+- Е́сли бы ста́рая пли́тка была́ плохо́й, никто́ не стал бы везти́ её в сосе́дний райо́н.
+  it: Se le vecchie piastrelle fossero state cattive, nessuno si sarebbe messo a portarle nel distretto vicino.
 - Чино́вник говори́л до́лго и краси́во, но так и не отве́тил, ско́лько сто́ят рабо́ты.
   it: Il funzionario ha parlato a lungo e bene, ma alla fine non ha detto quanto costano i lavori.
 - Вме́сто того́ что́бы почини́ть кры́шу шко́лы, в посёлке опя́ть переложи́ли тротуа́р.
@@ -102,7 +102,7 @@ ex2:
 - По [слова́м] дире́ктора, шко́лу откро́ют в сентябре́.
   it: Secondo il direttore, la scuola aprirà a settembre.
 - [В це́лях] безопа́сности вход вре́менно закры́т.
-  it: Per motivi di sicurezza l'ingresso è temporaneamente chiuso.
+  it: Ai fini della sicurezza l'ingresso è temporaneamente chiuso.
 - Расписа́ние уже́ [утверждено́] дире́ктором.
   it: L'orario è già stato approvato dal direttore.
 - Жильцы́ до́ма [разошли́сь] во мне́ниях.
@@ -111,6 +111,6 @@ ex2:
   it: Nel frattempo gli operai stanno già smontando la recinzione.
 
 tasks:
-- Уважа́емые жи́тели! В це́лях обеспе́чения комфо́ртной городско́й среды́ администра́ция информи́рует о проведе́нии рабо́т по обновле́нию покры́тия гла́вной у́лицы. Обновле́ние осуществля́ется путём заме́ны. Заме́на, в свою́ о́чередь, не явля́ется измене́нием. Но́вое покры́тие по́лностью соотве́тствует пре́жнему, за исключе́нием сте́пени его́ обновле́ния. Сро́ки заверше́ния рабо́т бу́дут определены́ по ито́гам их заверше́ния. Администра́ция благодари́т жи́телей за понима́ние, кото́рое, как мы наде́емся, та́кже бу́дет обновлено́.
+- Уважа́емые жи́тели! В це́лях обеспе́чения комфо́ртной городско́й среды́ администра́ция информи́рует о проведе́нии рабо́т по обновле́нию покры́тия гла́вной у́лицы. Обновле́ние осуществля́ется путём заме́ны. Заме́на, в свою́ о́чередь, не явля́ется измене́нием. Но́вое покры́тие по́лностью соотве́тствует пре́жнему, за исключе́нием сте́пени его́ обновле́ния. Жи́телям рекоменду́ется по́льзоваться у́лицей в обы́чном режи́ме, принима́я во внима́ние возмо́жные неудо́бства. Сро́ки заверше́ния рабо́т бу́дут определены́ по ито́гам их заверше́ния. Дополни́тельная информа́ция бу́дет предоста́влена дополни́тельно. Администра́ция благодари́т жи́телей за понима́ние, кото́рое, как мы наде́емся, та́кже бу́дет обновлено́.
   task.it: Scrivi in russo il comunicato ufficiale dell'amministrazione sulla sostituzione della pavimentazione, di circa 80 parole: linguaggio burocratico, nessuna informazione concreta e l'assurdo detto con la massima serietà. Usa «обновле́ние», «заме́на» e almeno un'altra espressione d'ufficio.
   rubric.it: Il registro è quello ufficiale; il comunicato non dice niente di concreto; l'assurdo è detto con serietà; ci sono espressioni burocratiche; la lunghezza è di circa 80 parole.

@@ -1,0 +1,103 @@
+# Russian Padronanza 061-070 (it base): last reading, 2026-12-22
+
+Every line of lessons 061-070 read: dialogue, exercises, notes, tables, tasks, Italian. Format: lesson | place | old → new | why. "frase N" is the dialogue line, counted from 1.
+
+- 061 | frase 4 | без еди́ного бра́ка. → без мале́йшего бра́ка. | «брак» as a defect is uncountable
+- 061 | frase 4 it | senza un solo difetto. → senza il minimo difetto. | follows the Russian
+- 061 | nota 3 | «без еди́ного бра́ка» → «без мале́йшего бра́ка» | quotes the new line
+- 061 | frase 8 | то́же не выпуска́ет из рук лук. → не выпуска́ет из рук свой лук. | «то́же» had nothing to refer to
+- 061 | frase 14 | на́до по сре́дам. → на́до по среда́м. | the strict stress for the weekday
+- 061 | nota 8 | «по сре́дам» è "tutti i mercoledì". → «по среда́м» è "tutti i mercoledì" (si dice anche «по сре́дам», ormai ammesso). | strict form first, the other named
+- 061 | frase 16 it | un bel po' di lisički, ma la bambina → un bel po' di lisički, i finferli, ma la bambina | the pun was lost without the gloss, given for the other words
+- 061 | frase 18 | а слы́шно два смы́сла. → а слы́шатся два смы́сла. | agreement with a plural subject
+- 061 | frase 21 | желе́зку на две́ри. → желе́зку на двери́. | place: «на двери́»
+- 061 | frase 22 | В магази́не я купи́ла атла́с на пла́тье, а муж, кото́рый всё слы́шит по-сво́ему, принёс мне а́тлас ми́ра. → Для но́вого пла́тья я оста́вила му́жу запи́ску «Купи́ атла́с», а он прочита́л её по-сво́ему и принёс мне а́тлас ми́ра. | sense: she had already bought the satin, so the atlas and the missing dress explained nothing; and the two words differ only in writing without marks
+- 061 | frase 22 it | In negozio ho preso del raso per un vestito, e mio marito, che capisce sempre a modo suo, mi ha portato un atlante del mondo. → Per farmi un vestito nuovo ho lasciato a mio marito un biglietto: compra il raso. Lui l'ha letto a modo suo e mi ha portato un atlante del mondo. | follows the Russian
+- 061 | frase 23 | Тепе́рь у меня́ нет пла́тья, зато́ есть → Пла́тья у меня́ так и нет, зато́ есть | she never had the dress
+- 061 | frase 23 it | Adesso il vestito non ce l'ho, in compenso → Il vestito continuo a non averlo, in compenso | follows the Russian
+- 061 | frase 28 it | chiede di avere il suo e andarsene. → chiede la liquidazione. | the pun is on the liquidazione (nota 15)
+- 062 | frase 11 | э́то вну́тренняя информа́ция, а пла́тит за них посёлок. → э́то вну́тренняя информа́ция, хотя́ пла́тит за рабо́ты посёлок. | «за них» pointed to the officials
+- 062 | frase 11 it | è un'informazione interna, e a pagare è la cittadina. → è un'informazione interna, anche se a pagare i lavori è la cittadina. | follows the Russian
+- 062 | frase 16 | - Пли́тка та же, то́лько доро́же ста́ла. → - «Пли́тка та же, то́лько доро́же ста́ла». | a quoted witness in a news text, like the official
+- 062 | frase 16 it | it: Le piastrelle sono le stesse, solo che sono diventate più care. → it: "Le piastrelle sono le stesse, solo che sono diventate più care." | follows the Russian
+- 062 | frase 18 | - Я хожу́ по э́той у́лице два́дцать лет, и пли́тка на ней всегда́ как но́вая. Грех жа́ловаться! → - «Я хожу́ по э́той у́лице два́дцать лет, и пли́тка на ней всегда́ как но́вая. Грех жа́ловаться!» | the same
+- 062 | frase 18 it | it: Percorro questa via da vent'anni, e le piastrelle sono sempre come nuove. Sarebbe un peccato lamentarsi! → it: "Percorro questa via da vent'anni, e le piastrelle sono sempre come nuove. Sarebbe un peccato lamentarsi!" | follows the Russian
+- 062 | nota 12 | che si festeggia il 13 gennaio. → che si festeggia nella notte tra il 13 e il 14 gennaio. | exact date
+- 062 | ex1.2 | никто́ не стал бы переноси́ть её → никто́ не стал бы везти́ её | tiles are not carried by hand to another district
+- 062 | ex1.2 it | si sarebbe messo a spostarle nel distretto vicino. → si sarebbe messo a portarle nel distretto vicino. | follows the Russian
+- 062 | ex2.2 it | Per motivi di sicurezza → Ai fini della sicurezza | one answer: «из соображе́ний» fitted too
+- 062 | task | Сро́ки заверше́ния → Жи́телям рекоменду́ется по́льзоваться у́лицей в обы́чном режи́ме, принима́я во внима́ние возмо́жные неудо́бства. Сро́ки заверше́ния | length: 60 words for circa 80
+- 062 | task | по ито́гам их заверше́ния. → по ито́гам их заверше́ния. Дополни́тельная информа́ция бу́дет предоста́влена дополни́тельно. | the same
+- 063 | frase 1 | и тут звукоопера́тор уже́ → и звукоопера́тор уже́ | «и тут» announces a sudden event, there is none
+- 063 | frase 1 it | mancano venti minuti, e il fonico → mancano venti minuti all'entrata in scena, e il fonico | follows the Russian
+- 063 | frase 9 | а вода́ всё текла́, ни в ска́зке сказа́ть → а вода́ всё текла́, да так, что ни в ска́зке сказа́ть | the formula hung on nothing
+- 063 | frase 9 it | E aspetta aspetta, gli inquilini, e l'acqua continuava a scorrere, che a parole non si può dire né con la penna descrivere. → Aspetta e aspetta, gli inquilini aspettavano, e l'acqua continuava a scorrere, tanto che non si può raccontare in una fiaba né descrivere con la penna. | broken Italian
+- 063 | frase 18 it | mi ha chiesto del luk, e io → mi ha chiesto del luk (la cipolla, ma anche l'arco), e io | the pun was lost without the gloss
+- 063 | frase 25 | Гле́б, → Глеб, | no mark on a one-vowel word
+- 063 | task | В италья́нском мо́жно сыгра́ть на сло́ве «счёт»: брак, где всё по счёту, хоро́ш, пока́ оди́н из супру́гов не попроси́л счёт, как в рестора́не. Друго́е сло́во, а уда́р тот же. → По-италья́нски мо́жно сыгра́ть на сло́ве, кото́рое зна́чит и «подсчёт», и «счёт» в рестора́не: тако́й брак хоро́ш, пока́ всё схо́дится и никто́ не попроси́л счёт. Друго́е сло́во, а эффе́кт тот же. | «всё по счёту» does not mean that the sums tally; «уда́р» is translated Italian
+- 064 | frase 1 | случи́лось за де́сять мину́т. → случи́лось за полчаса́. | the poem goes from «ещё темно́» to «уже́ светло́»: not in ten minutes
+- 064 | frase 1 it | è successo in dieci minuti. → è successo in mezz'ora. | follows the Russian
+- 064 | frase 23 it | Ma guarda il verso → Ma guardate il verso | the poet says voi throughout
+- 064 | nota 2 | nel parlato direbbe «выво́дит щенка́». Il presente «выво́дит» racconta una scena che si ripete ogni mattina. → nel parlato si direbbe «выво́дит щенка́». Il presente «выво́дит» mette la scena sotto gli occhi, come gli altri presenti della poesia. | false: it is one morning, not a habit; Italian
+- 064 | ex2.4 | - В я́мбе снача́ла идёт сла́бый слог, а [пото́м] си́льный. → - В я́мбе снача́ла идёт [сла́бый] слог, а пото́м [си́льный]. | two answers: «зате́м» fitted too
+- 065 | frase 17 | Строка́ — одна́ его́ ли́ния. → Строка́ — оди́н ряд слов в нём. | «ли́ния» is translated Italian
+- 065 | frase 20 | - Звукопи́сь — э́то → - Зву́копись — э́то | wrong stress: зву́копись, like жи́вопись, ле́топись (from memory; the tool lacks the word)
+- 065 | frase 20 | а твёрдые согла́сные — стук. → а «т» и «к» — стук. | «твёрдые согла́сные» are the non-palatalised ones, not the plosives
+- 065 | frase 20 it | le consonanti dure il colpo. → i suoni t e k rendono il colpo. | follows the Russian
+- 065 | nota 2 | per un nome nato per caso e rimasto. → per un nome nato dopo e rimasto. | false: the text says by analogy, not by chance
+- 065 | nota 8 | tre oggetti duri e piccoli, o una pietra. → tre titoli che nominano cose concrete, da tenere in mano. | the sentence made no sense
+- 065 | nota 9 | dunque verso la fine del periodo. → dunque quando l'età d'argento era ormai alla fine. | agrees with the dates of the text
+- 065 | ex1.1 | - Назва́ние не о́чень то́чное, но оно́ прижи́лось, и его́ все зна́ют. → - Но́вое назва́ние у́лицы так и не прижи́лось: все называ́ют её по-ста́рому. | copy of frase 2
+- 065 | ex1.1 it | Il nome non è molto preciso, ma ha preso piede, e lo conoscono tutti. → Il nuovo nome della via non ha mai preso piede: tutti la chiamano come prima. | follows the Russian
+- 065 | ex1.5 | - Её стро́ки звуча́т то как вопро́с, то как про́сьба. → - Э́то письмо́ звучи́т то как про́сьба, то как прика́з, и я не зна́ю, что отве́тить. | copy of frase 15 with two words changed
+- 065 | ex1.5 it | I suoi versi suonano ora come una domanda, ora come una richiesta. → Questa lettera suona ora come una richiesta, ora come un ordine, e non so che cosa rispondere. | follows the Russian
+- 065 | ex2.1 | - Я зна́ю э́то стихотворе́ние [наизу́сть]. → - Назва́ние появи́лось по [анало́гии] с други́м, бо́лее ста́рым. | the same sentence and blank as lesson 64, ex2.5
+- 065 | ex2.1 it | So questa poesia a memoria. → Il nome è nato per analogia con un altro, più antico. | follows the Russian
+- 065 | ex2.5 | [звукопи́сь] → [зву́копись] | wrong stress: зву́копись, like жи́вопись, ле́топись (from memory; the tool lacks the word)
+- 066 | frase 5 | Ита́к… Расписа́ние там → Расписа́ние там | «ита́к» opens the song, not the remark on the timetable
+- 066 | frase 5 | когда́ его́ переста́ли ждать. → когда́ его́ переста́ли ждать. Ита́к… | the same
+- 066 | frase 5 it | Dunque... L'orario → L'orario | follows the Russian
+- 066 | frase 5 it | quando si è smesso di aspettarlo. → quando si è smesso di aspettarlo. Dunque... | follows the Russian
+- 066 | nota 11 | Il tetrametro giambico è quello della lezione precedente (lezione 64). → Il metro è lo stesso della poesia sul cortile, il tetrametro giambico (lezione 64). | lesson 64 is not the previous one
+- 066 | nota 15 | due primavere hanno finito la pazienza, → due primavere hanno esaurito la pazienza, | Italian
+- 067 | frase 19 | На второ́м ра́зе Кла́ра → На второ́й раз Кла́ра | usage
+- 067 | frase 19 it | tre volte di fila. Alla seconda → tre volte in fretta. Alla seconda | follows the Russian
+- 067 | frase 21 | Коро́тко, я́сно → Ко́ротко, я́сно | the strict stress of the adverb
+- 067 | nota 12 | La «звукопи́сь» → La «зву́копись» | wrong stress: зву́копись, like жи́вопись, ле́топись (from memory; the tool lacks the word)
+- 067 | ex1.3 it | Senza i vicini in casa c'è una gran pace → Senza i vicini nel palazzo c'è una gran pace | «в до́ме»: the neighbours' building
+- 067 | ex2.3 it | Non sono un'allodola e non mi piace → Non sono mattiniero e non mi piace | «жа́воронок» is the early riser; the Italian bird does not say it
+- 067 | ex2.5 | - Без [труда́] не вы́тащишь и ры́бку из пруда́. → - [Жи́ли-бы́ли] стари́к и стару́ха, и бы́ло у них три сы́на. | frase 20 with a blank
+- 067 | ex2.5 it | Senza fatica non si tira fuori neanche un pesciolino dallo stagno. → C'erano una volta un vecchio e una vecchia, e avevano tre figli. | follows the Russian
+- 068 | frase 25 | «Навстре́чу поднима́лись лю́ди». → «Лю́ди поднима́лись нам навстре́чу». | the prose example had the same order as the verse, so it proved nothing
+- 068 | frase 25 it | "Incontro salivano delle persone". → "Delle persone salivano verso di noi". | follows the Russian
+- 068 | frase 28 | Э́то не то, что знамени́тая → Э́то не то же са́мое, что знамени́тая | ambiguous: «не то, что» reads as "not what"
+- 068 | nota 12 | («Ли́ца плыву́т вверх, навстре́чу») → («Лю́ди поднима́лись нам навстре́чу») | the prose version the text gives
+- 068 | ex2.2 | одна́ [за] друго́й. → одна́ [за друго́й]. | a preposition alone is not worth a blank
+- 068 | ex2.4 | - В стиха́х без ри́фмы ритм [де́ржится] на строка́х. → - Весь дом [де́ржится] на ба́бушке. | copy of frase 22
+- 068 | ex2.4 it | Nelle poesie senza rima il ritmo si regge sulle righe. → Tutta la casa si regge sulla nonna. | follows the Russian
+- 068 | task | в чье́й-то ку́хне. → на чье́й-то ку́хне. | «на ку́хне»
+- 069 | nota 13 | «звукопи́сь» → «зву́копись» | wrong stress: зву́копись, like жи́вопись, ле́топись (from memory; the tool lacks the word)
+- 069 | ex2.5 | не мо́жем [не] поздра́вить → не мо́жем [не поздра́вить] | a particle alone is not worth a blank
+- 069 | task | Поэ́т бу́дит → Напи́сано оно́ в ты́сяча восемьсо́т два́дцать девя́том году́, а слова́ в нём просты́е и я́сные. Поэ́т бу́дит | length: 92 words for circa 120
+- 070 | frase 3 it | oggi legge Gleb. → stasera legge Gleb. | an evening
+- 070 | frase 19 | А тепе́рь мой гла́вный стих. Он про зонт, → А тепе́рь моё гла́вное стихотворе́ние. Оно́ про зонт, | «стих» for a whole poem is substandard; a poet at a reading says «стихотворе́ние»
+- 070 | frase 23 | Наконе́ц-то дочита́л! Семён Ильи́ч, вот ваш зонт. → Спаси́бо, Глеб. А вот и ваш зонт, Семён Ильи́ч. | the hostess was rude to her own poet
+- 070 | frase 23 it | Finalmente ha finito! Semën Il'ič, ecco il suo ombrello. → Grazie, Gleb. Ed ecco il suo ombrello, Semën Il'ič. | follows the Russian
+- 070 | sezione 4 | «звукопи́сь» → «зву́копись» | wrong stress: зву́копись, like жи́вопись, ле́топись (from memory; the tool lacks the word)
+- 070 | frase 26 refs | non mi lasciano uscire per delle poesie. refs: 67 → non mi lasciano uscire per delle poesie. refs: 69 | «по́вод» is in lesson 69, frase 5, not in 67
+
+## Not certain
+
+Nothing here was looked up in an outside source: "from memory" means exactly that.
+
+- 061, frase 14: «по среда́м» as the traditional stress of the weekday and «по сре́дам» as admitted are from memory; the stress tool accepts both. Frase 21: «на двери́» for the place is from memory too.
+- 061, nota 7: the accusative «косу́» is right; some dictionaries also give «ко́су» (from memory, not in the tool), and the note does not say so.
+- 061, nota 3: the two origins of «брак» (from «брать»; from German) are the usual etymology, from memory. Nota 9: the two spellings of «мир» before 1918, from memory.
+- 061 and 063: the `it:` lines keep the Russian word under discussion in Latin letters (brak, ključ, luk, kosa). The brief asks for a description instead; without the word the pun is lost. Left, with a gloss added where it was missing.
+- 062, frase 13: «похвали́л свои́ ощуще́ния» is odd on purpose; left as satire.
+- 064, frase 20 (more than seven years for «Евге́ний Оне́гин») and frase 26 (1829): from memory and from the plan.
+- 065: «зву́копись» is not in the stress tool; the plan, the sentence model and the pattern of «жи́вопись» agree. The titles of the three Acmeist books, the ladder line in the 1920s and 1921 for Blok and Gumilëv are from memory. «Жемчуга́» came out before Acmeism had its name: the line only calls it a book of Gumilëv's.
+- 067, frase 23: «ко́роток» and «коро́ток» are both in the tool; left as it was. Frase 21: «ко́ротко» follows the brief, and «коро́тко» is admitted.
+- 069: Tjutčev's dates and his years as a diplomat abroad, and in the task the words «вью́га зли́лась» of Puškin, are from memory.
+- 070, Completamento: «кольцева́я» rhyme is also called «опоя́санная»; the note gives one name only.
+- Not checked: whether lessons after 070 quote a line changed here; they were not to be opened. Section 1-5 of 063 and 070 were checked against the lessons as they stand now.

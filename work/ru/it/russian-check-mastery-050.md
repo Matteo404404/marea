@@ -1,0 +1,143 @@
+# Russian Padronanza 050-060 (it base): last reading, 2026-12-22
+
+Every line of lessons 050-060 read: dialogue, exercises, notes, tables, tasks, Italian. Format: lesson | place | old → new | why. "frase N" is the dialogue line, counted from 1.
+
+- 050 | frase 1 | а на двери́ то́лько ци́фрами напи́сано. → а на дверя́х то́лько номера́ кварти́р. | «ци́фрами напи́сано» left unsaid what was written; one door for all the houses
+- 050 | frase 1 it | e sulle porte ci sono solo numeri. → e sulle porte ci sono solo i numeri degli appartamenti. | follows the Russian
+- 050 | frase 5 | Помоги́ с чемода́ном, а то у него́ колёсико застря́ло в бордю́ре. → Помоги́ с чемода́ном: колёсико слома́лось, и я не могу́ втащи́ть его́ на бордю́р. | sense: a wheel does not get stuck in a kerb
+- 050 | frase 5 it | Aiutami con la valigia: una rotella si è incastrata nel cordolo. → Aiutami con la valigia: si è rotta una rotella e non riesco a tirarla su sul cordolo. | follows the Russian
+- 050 | frase 6 | В поре́брике, Фе́дя. → На поре́брик, Фе́дя. | case: echoes the new frase 5
+- 050 | frase 6 it | Nel porébrik, Fedja. → Sul porébrik, Fedja. | follows the Russian
+- 050 | frase 7 | говори́ла, как все. → говори́ла как все. | punctuation: «как все» is a fixed adverbial, no comma
+- 050 | frase 9 | и тепе́рь в ней мёрзну. Отопле́ние, пра́вда, обеща́ют то́лько на сле́дующей неде́ле. → и уже́ в ней мёрзну. | he asks about her room and then tells her when her own heating starts; the fact is moved to her line
+- 050 | frase 9 it | e adesso ci gelo dentro. Il riscaldamento, per la verità, lo promettono solo per la settimana prossima. → e ci sto già gelando dentro. | follows the Russian
+- 050 | frase 10 | - Наде́нь под ку́ртку мой бадло́н, чёрный. Он тебе́, коне́чно, мал, зато́ тёплый. → - Отопле́ние обеща́ют то́лько на сле́дующей неде́ле. Наде́нь под ку́ртку мой бадло́н, чёрный. Он тебе́, коне́чно, бу́дет мал, зато́ тёплый. | she answers the question
+- 050 | frase 10 it | Mettiti sotto il giubbotto il mio badlón, quello nero. Ti è piccolo, certo, però è caldo. → Il riscaldamento lo promettono solo per la settimana prossima. Mettiti sotto il giubbotto il mio badlón, quello nero. Ti starà piccolo, certo, però è caldo. | follows the Russian
+- 050 | frase 11 | Твой кто? А, водола́зка. → Твой что? А, водола́зка. | «кто» is for people
+- 050 | frase 12 | Как хо́чешь. У нас на у́жин гре́ча и ку́ра, так что по доро́ге ку́пим бу́лку. → Как хо́чешь. Тогда́ оставля́й чемода́н, и пойдём в магази́н. На у́жин у нас гре́ча и ку́ра, на́до то́лько купи́ть бу́лку. | sense: they stood at her door with the suitcase and then were «on the way» to nowhere
+- 050 | frase 12 it | Come vuoi. Per cena abbiamo gréča e kúra, quindi per strada compriamo la búlka. → Come vuoi. Allora lascia la valigia e andiamo a fare la spesa. Per cena abbiamo gréča e kúra, manca solo la búlka. | follows the Russian
+- 050 | frase 13 it | La grečka con il pollo → La gréčka con il pollo | accent as on the other words
+- 050 | frase 21 | Зна́чит, и ты у себя́ в Москве́ мо́жешь сказа́ть «поре́брик»? → Зна́чит, ты и в Москве́ мо́жешь сказа́ть «поре́брик»? | she lives in Petersburg: «у себя́ в Москве́» contradicted the text
+- 050 | frase 21 it | Quindi anche tu, a Mosca, puoi dire porébrik? → Quindi puoi dire porébrik anche a Mosca? | follows the Russian
+- 050 | frase 22 | То́лько посмо́трят, отку́да прие́хала. → То́лько спро́сят, отку́да я прие́хала. | «посмотре́ть, отку́да прие́хала» makes no sense
+- 050 | frase 22 it | Si chiedono solo da dove arrivo. → Mi chiederanno solo da dove arrivo. | follows the Russian
+- 050 | frase 24 | Я хожу́ сюда́ ка́ждый день, и меня́ здесь зна́ют. → Я хожу́ ми́мо ка́ждый день, и меня́ здесь зна́ют. | contradiction: a daily customer would know that the kiosk has only до́нер
+- 050 | frase 24 it | Ci vengo tutti i giorni, e qui mi conoscono. → Ci passo davanti tutti i giorni, e qui mi conoscono. | follows the Russian
+- 050 | nota 3 | «в бордю́ре» (frase 5) e «В поре́брике» (frase 6) → «на бордю́р» (frase 5) e «На поре́брик» (frase 6) | quotes the text
+- 050 | nota 6 | è il palombaro, e il nome ricorda la sua tuta a collo alto. → è il palombaro, e il nome viene da lì: era la maglia da portare sotto lo scafandro. | the sweater under the diving suit, not the suit
+- 050 | nota 7 | a Pietroburgo si accorciano così «гре́чка», il grano saraceno, e «ку́рица», il pollo da mangiare. Fedja risponde con le forme di Mosca → a Pietroburgo si dicono così «гре́чка», il grano saraceno, e «ку́рица», il pollo da mangiare. Fedja risponde con le forme comuni | false: «гре́ча» is not a shortening, «гре́чка» is its diminutive; the other forms are the standard ones
+- 050 | ex1.1 | здесь все говоря́т его́ ка́ждый день. /   it: Comunque chiamino questa parola nel dizionario, qui la dicono tutti ogni giorno. → здесь его́ слы́шишь ка́ждый день. /   it: Comunque chiamino questa parola nel dizionario, qui la si sente ogni giorno. | «говори́ть сло́во» in this sense is weak Russian
+- 050 | ex2.2 | там называ́ется [пара́дная]. /   it: Là il normale ingresso di un palazzo si chiama "parádnaja". → там называ́ют [пара́дной]. /   it: Là il normale ingresso di un palazzo lo chiamano "parádnaja". | two answers: «называ́ется» takes пара́дная or пара́дной
+- 050 | ex2.3 | - Я с утра́ ничего́ [не ел]. /   it: Da stamattina non ho mangiato niente (parla un uomo). → - Он весь день рабо́тал и с утра́ ничего́ [не ел]. /   it: Ha lavorato tutto il giorno e da stamattina non ha mangiato niente. | it was frase 23 with a blank
+- 050 | ex2.4 | - Ни [того́], ни друго́го я не зна́ю. /   it: Non conosco né l'una né l'altra cosa. → - Ни [того́], ни друго́го сло́ва в э́том словаре́ нет. /   it: In questo dizionario non c'è né l'una né l'altra parola. | it was frase 27 with a blank
+- 050 | ex2.5 | - С [вас] семьсо́т рубле́й. /   it: Sono settecento rubli (dice il venditore ai clienti). → - Чай и бу́лка с изю́мом? С [вас] две́сти рубле́й. /   it: Un tè e un panino all'uvetta? Sono duecento rubli (a un cliente, con il lei). | it was frase 28 with a blank
+- 051 | frase 4 | Ой, ба́ско како́й плато́к! И цвет → Ой, како́й плато́к, ба́ско-то как! И цвет | «ба́ско» is an adverb: it cannot go with «како́й плато́к»
+- 051 | frase 5 | Како́й плато́к? «Ба́ско» → Как-как? «Ба́ско» | he brought the scarf himself: he cannot ask which one
+- 051 | frase 5 it | Che fazzoletto? "Básko" è un modello? → Come come? "Básko" è un modello? | follows the Russian
+- 051 | frase 6 | А мне послы́шалось, что э́то ма́рка платко́в. → А я реши́л, что э́то фасо́н платка́. | contradiction with frase 5 (a model, not a brand); he had not misheard
+- 051 | frase 6 it | E io avevo creduto che fosse una marca di fazzoletti. → E io avevo creduto che fosse un modello di fazzoletto. | follows the Russian
+- 051 | frase 10 | Она́ говори́т «молоко́» так, что слышны́ все три «о», и «хорошо́» у неё кру́глое, по́лное. Ка́ждое сло́во у неё бы́ло как бу́дто отде́льное, не́куда спеши́ть. → Она́ говори́ла «молоко́» так, что слышны́ бы́ли все три «о», и «хорошо́» у неё выходи́ло кру́глое, по́лное. Ка́ждое сло́во звуча́ло отде́льно, как бу́дто спеши́ть ей не́куда. | tense: present and past mixed in one story; «не́куда спеши́ть» hung loose
+- 051 | frase 10 it | Lei dice la parola per latte facendo sentire tutte e tre le o, e il suo "bene" è tondo, pieno. Ogni sua parola sembrava staccata dalle altre, senza nessuna fretta. → Lei diceva la parola per latte facendo sentire tutte e tre le o, e il suo "bene" usciva tondo, pieno. Ogni parola suonava staccata dalle altre, come se non avesse nessuna fretta. | follows the Russian
+- 051 | frase 16 it | la lampadina nell'ingresso? → la lampadina nell'andito? | he must not understand the word in the next line
+- 051 | frase 17 it | Ma dove sarebbero questi séni? → Ma dove sarebbe questo andito? | a transliteration that in Italian means "breasts"
+- 051 | frase 18 it | tra il portico e la casa, → tra la scaletta d'ingresso e la stanza, | «крыльцо́» is not a portico
+- 051 | frase 23 | «А по-на́шему-то поня́ть мо́жет?» → «А по-на́шему-то он понима́ет?» | collocation: «понима́ть по-на́шему»
+- 051 | nota 1 | «Сестра́ де́да»: per Denis è una prozia, ma in russo di tutti i giorni è una nonna. → «Сестре́ моего́ де́да»: per Denis è una prozia, ma nel russo di tutti i giorni ci si rivolge a lei come a una nonna. | quote; the claim was too strong
+- 051 | nota 2 | parola dialettale del Nord, "bello, ben fatto". → avverbio dialettale del Nord, "bello, bene". | word class: an adverb
+- 051 | nota 4 | «на ватру́шки» (frase 8) è la parente più nota, di solito dolce. → Le «ватру́шки» (frase 8) sono le parenti più note, di solito dolci. | Italian agreement
+- 051 | nota 10 | dativo con l'infinito perfettivo: non è → dativo con l'infinito perfettivo negato: non è | precision
+- 051 | ex2.1 | - Где напи́сано «о», там она́ «о» и [говори́т]. /   it: Dove c'è scritto o, lei dice proprio o. → - Моя́ ба́бушка вы́росла на Се́вере, но никогда́ не [о́кала]. /   it: Mia nonna è cresciuta al Nord, ma non ha mai parlato con la o piena. | it was frase 14 with a blank
+- 051 | ex2.2 | - Ешь, пока́ не [осты́ли]. /   it: Mangia prima che si raffreddino (parlando di focaccine). → - Пей чай, пока́ не [осты́л]. /   it: Bevi il tè prima che si raffreddi. | it was frase 9 with a blank
+- 051 | ex2.3 | - Пого́ду смотрю́, а остально́е [выключа́ю]. /   it: Il meteo lo guardo, il resto lo spengo. → - Кни́га на ве́рхней по́лке, мне её не [доста́ть]. /   it: Il libro è sullo scaffale in alto, non ci arrivo a prenderlo. | it was frase 22 with a blank; now it tests nota 10
+- 051 | ex2.5 | - Слу́шать [не́чего]. /   it: Non c'è niente da ascoltare. → - В э́том магази́не да́же вы́брать [не́чего]. /   it: In questo negozio non c'è neanche niente da scegliere. | it was frase 22 with a blank
+- 051 | task | э́то не оши́бка хара́ктера, а след → э́то не недоста́ток, а след | «оши́бка хара́ктера» is not said
+- 051 | task | По нему́ ви́дно, отку́да челове́к начина́л. → По нему́ слы́шно, отку́да челове́к прие́хал. | an accent is heard; «отку́да начина́л» makes no sense
+- 052 | frase 2 | отку́да беру́тся э́ти ра́зницы → отку́да беру́тся э́ти разли́чия | «ра́зница» has no such plural
+- 052 | frase 8 | Пойму́т, но поду́мают, что вы чита́ете по бума́жке. → Мо́жет, и не попра́вят, но поду́мают, что вы чита́ете по бума́жке. | it did not answer «меня́ попра́вят?»
+- 052 | frase 8 it | La capiranno, ma penseranno che stia leggendo da un foglietto. → Magari non la correggono, ma penseranno che stia leggendo da un foglietto. | follows the Russian
+- 052 | frase 18 | А телеви́зор её не по́ртил? → А телеви́зор её не испо́ртил? | aspect: a result
+- 052 | nota 14 | «заме́тьте» (frase 26): "notate". → «заме́тьте» (frase 26): "noti, ci faccia caso". | she speaks to one listener with вы
+- 052 | ex1.4 | - Не сме́йтесь над чужи́м произноше́нием: у вас самого́ оно́ то́же есть. /   it: Non ridete della pronuncia altrui: ne avete una anche voi. → - Не сме́йтесь над чужи́м акце́нтом: у вас он то́же есть. /   it: Non ridete dell'accento altrui: ce l'avete anche voi. | everyone has a pronunciation: the point is the accent; «самого́» was singular and masculine against "voi"
+- 052 | ex1.5 | тем ме́ньше отлича́ются их го́воры. → тем ме́ньше различа́ются их го́воры. | «различа́ться» among themselves, «отлича́ться» from something
+- 052 | ex2.1 | - «Ску́чно» мы произно́сим [че́рез] «ш». /   it: La parola per "noioso" la pronunciamo con il suono "sc". → - Э́то сло́во [ре́жет] мне слух. /   it: Questa parola mi stride all'orecchio. | two answers: «че́рез» and «с», both in the text
+- 052 | ex2.2 | - Вы чита́ете по [бума́жке]. /   it: Lei legge dal foglietto. → - Дире́ктор прочита́л всю речь по [бума́жке]. /   it: Il direttore ha letto tutto il discorso da un foglietto. | it was frase 8 with a blank
+- 052 | ex2.3 | - Она́ как говори́ла, [так и] говори́т. /   it: Parlava così e così continua a parlare. → - Он как опа́здывал, [так и] опа́здывает. /   it: Arrivava in ritardo e continua ad arrivare in ritardo. | it was frase 21 with a blank
+- 052 | ex2.4 | - С «г» у вас всё [так]. /   it: Con la sua g è tutto a posto (la risposta a chi chiede che cosa non va). → - Что с э́тим сло́вом [не так]? /   it: Che cos'ha che non va questa parola? | it was frase 12 with a blank
+- 053 | frase 2 | дя́дя танцу́ет на сва́дьбе и ду́мает, что краси́во. А он ду́мает, что все в восто́рге. → дя́дя танцу́ет на сва́дьбе и уве́рен, что все в восто́рге. А тебе́ хо́чется провали́ться сквозь зе́млю. | the two sentences said the same thing with an «а»; who is embarrassed was missing
+- 053 | frase 2 it | lo zio balla a un matrimonio ed è convinto di farlo bene. E lui è convinto che tutti siano entusiasti. → lo zio balla a un matrimonio ed è convinto che tutti siano entusiasti. E tu vorresti sprofondare. | follows the Russian
+- 053 | frase 17 | «Экза́мен — и́зи». → «Рофл: экза́мен — и́зи, а я три но́чи не спал». | «рофл», a word of the plan, stood only in the task, unexplained
+- 053 | frase 17 it | E "ízi"? C'era in un messaggio, a proposito dell'esame. → E "ízi"? C'era in un messaggio: "Rofl: l'esame è ízi, e io non ho dormito per tre notti". | follows the Russian
+- 053 | frase 18 | - Легко́. Не склоня́ется, не спряга́ется: экза́мен и́зи, зада́ча и́зи. → - Э́то «легко́». Не склоня́ется, не спряга́ется: экза́мен и́зи, зада́ча и́зи. А «рофл» — э́то когда́ смешно́ до слёз. | explains «рофл»
+- 053 | frase 18 it | vale per l'esame come per il problema. → vale per l'esame come per il problema. E "rofl" è quando si ride fino alle lacrime. | follows the Russian
+- 053 | frase 19 | А о́коло экза́мена стоя́ло ещё «и́мба». → А ря́дом стоя́ло ещё «и́мба». | «о́коло экза́мена» is not said of words in a message
+- 053 | frase 19 it | E accanto all'esame c'era anche "ímba". → E lì accanto c'era anche "ímba". | follows the Russian
+- 053 | frase 23 | а мне — три бу́квы с хво́стиком. → а мне — пять букв. | «три бу́квы» is the euphemism for an obscenity; and «соря́н» has five letters
+- 053 | frase 23 it | e a me toccano due sillabe. → e a me toccano cinque lettere. | follows the Russian
+- 053 | frase 30 it | Nonna, che imbarazzo. → Nonna, questo è krinž. | the last line must use the word explained in frase 1
+- 053 | nota 9 | 9. «и́зи» (frase 17, 18): da "easy". È indeclinabile: «не склоня́ется, не спряга́ется» distingue le due flessioni, dei nomi e dei verbi. → 9. «и́зи» (frase 17, 18): da "easy". È indeclinabile: «не склоня́ется, не спряга́ется» distingue le due flessioni, dei nomi e dei verbi. «Рофл» (frase 17, 18) viene dalle iniziali inglesi di "rotolarsi per terra dal ridere": è una cosa molto buffa, o uno scherzo. | the new word
+- 053 | nota 12 | 12. «три бу́квы с хво́стиком» (frase 23): "tre lettere e rotti": la nonna misura con disprezzo la lunghezza della scusa, anche se le lettere sono cinque. «С хво́стиком» vuol dire "e qualcosa in più". → 12. «пять букв» (frase 23): la nonna misura la scusa in lettere, e ha contato bene: «соря́н» ne ha cinque. «Позвони́л бы оди́н раз»: il passato con «бы» fa da rimprovero, "bastava che telefonassi una volta". | follows the new line
+- 053 | ex2.4 | - Дава́й по [поря́дку]. /   it: Andiamo con ordine. → - Расскажи́ всё по [поря́дку]. /   it: Racconta tutto con ordine. | it was frase 1 with a blank
+- 053 | ex2.5 | - Обе́д [осты́л], а тебя́ нет. /   it: Il pranzo si è raffreddato, e tu non ci sei. → - Я [помолоде́ла] лет на де́сять. /   it: Sono ringiovanita di una decina d'anni. | it was frase 23 with a blank
+- 053 | task | и мы до́лго смея́лись до слёз. → и мы смея́лись до слёз. | «до́лго» does not go with «до слёз»
+- 054 | frase 18 | что у них все говоря́т «кварта́л», а отчёты → что у них все говоря́т «ква́ртал», а отчёты | the wrong stress had been «corrected»: the line lost its sense
+- 054 | nota 1 | «О» diventa «об» davanti a vocale. → «О» diventa «об» davanti ai suoni a, e, i, o, u: «об ударе́нии», ma «о ёлке». | not before every vowel letter
+- 054 | nota 4 | è l'errore più citato del russo: in molti lo fanno, e altrettanti lo correggono. → è uno degli errori di accento più citati: in molti lo fanno, e in molti lo correggono. | claims nobody can count
+- 054 | nota 10 | «Ква́ртал» è frequente → «Ква́ртал» (frase 16, 18) è frequente | says where the wrong form stands
+- 054 | nota 10 | 10. «кварта́л» (frase 17, 18): → 10. «кварта́л» (frase 17): | frase 18 has the wrong form
+- 054 | ex2.1 | - [По] словарю́, так говори́ть нельзя́. /   it: Secondo il dizionario, così non si può dire. → - На собра́нии все [веду́т] себя́ по-ра́зному. /   it: Alla riunione ognuno si comporta in modo diverso. | two answers: «по» and «согла́сно» both take the dative
+- 054 | ex2.2 | - На су́мму э́то не [влия́ет]. /   it: Questo non influisce sul totale. → - Пого́да на моё настрое́ние не [влия́ет]. /   it: Il tempo non influisce sul mio umore. | it was frase 19 with a blank
+- 054 | ex2.3 | - Я бы на собесе́довании не [рискова́л]. /   it: Io, a un colloquio di lavoro, non rischierei (parla un uomo). → - Я бы на твоём ме́сте не [рискова́л]. /   it: Al posto tuo non rischierei (parla un uomo). | it was frase 25 with a blank
+- 054 | ex2.4 | - Переда́йте дире́ктору [приве́т]. /   it: Porti i miei saluti al direttore. → - [Переда́йте] приве́т ва́шей сестре́. /   it: Porti i miei saluti a sua sorella. | it was frase 9 with a blank
+- 054 | ex2.5 | - Е́сли все ста́нут так говори́ть, словари́ [сдаду́тся]. /   it: Se tutti cominceranno a parlare così, i dizionari si arrenderanno. → - Они́ никогда́ не [сдаду́тся]. /   it: Non si arrenderanno mai. | it was frasi 24 and 25 with a blank
+- 055 | frase 7 | Живу́ одна́, спра́виться уме́ю. → Живу́ одна́, справля́ться уме́ю. | aspect: a standing ability
+- 055 | frase 14 | А то я уже́ реши́ла, что ты там по утра́м подраба́тываешь. → А то я уже́ реши́ла, что ты там по утра́м подраба́тываешь. И с авто́бусом у тебя́ то́же не всё в поря́дке. | frase 15 defended the bus before anybody had said a word about it
+- 055 | frase 14 it | ci facessi un secondo lavoro. → ci facessi un secondo lavoro. E anche con l'autobus c'è qualcosa che non va. | follows the Russian
+- 055 | frase 20 | Мать то́же счита́ет, → Ма́ма то́же счита́ет, | what one sister says to another; «для ма́мы» in frase 11
+- 055 | frase 22 | я сего́дня взяла́ пя́тый трамва́й... то есть се́ла на пя́тый. Не сме́йся! Тут у вас всё так бы́стро, что ду́мать не успева́ешь. → я сего́дня сама́ спроси́ла доро́гу и да́же поняла́ отве́т. Не сме́йся! Тут у вас говоря́т так бы́стро, что ду́мать не успева́ешь. | the sister's own slip gave the last line away six lines early
+- 055 | frase 22 it | Rita, oggi ho "preso" il tram numero cinque... cioè ci sono salita. Non ridere! Qui da voi va tutto così in fretta che non si fa in tempo a pensare. → Rita, oggi ho chiesto la strada da sola e ho perfino capito la risposta. Non ridere! Qui da voi parlano così in fretta che non si fa in tempo a pensare. | follows the Russian
+- 055 | nota 5 | «Име́ть со́весть» è espressione vera e rara nella forma affermativa: di solito si dice «име́й со́весть!», "abbi un po' di ritegno". → «Име́ть со́весть» si dice davvero, soprattutto come rimprovero: «име́й со́весть!», "abbi un po' di ritegno". | the claim about rarity cannot be sustained
+- 055 | nota 14 | Il finale è in una sola frase non conclusa (frase 27): la maestra di russo di casa ha detto, → La battuta è nella frase 27, lasciata a metà: la maestra di russo di casa ha detto, | clearer Italian
+- 056 | frase 17 | С пе́рвого ра́за да с пра́вильным глаго́лом. Ну, го́рько! → Сама́ заме́тила, сама́ себя́ и попра́вила. Ну, го́рько! | false: she had begun with the wrong verb, so not «с пе́рвого ра́за»
+- 056 | frase 17 it | Brava Innocka! Al primo colpo e con il verbo giusto. E allora, amaro! → Brava Innočka! Te ne sei accorta da sola e ti sei corretta da sola. E allora, amaro! | follows the Russian; spelling of the name
+- 056 | frase 25 | Но вайб и́мба. → Но вайб — и́мба. | dash between two nouns
+- 056 | sezione 4 | | чи́лить | riposarsi | → | рофл | cosa molto buffa, scherzo | nome maschile | lezione 53, frase 18 | / | чи́лить | riposarsi | | the word is now in lesson 53
+- 056 | task | Но́рма: «Извини́те, я оста́вил водола́зку в подъе́зде». По-петербу́ргски: «Извини́те, я оста́вил бадло́н в пара́дной». → Но́рма: «Извини́те, я забы́л водола́зку в подъе́зде». По-петербу́ргски: «Извини́те, я забы́л бадло́н в пара́дной». | the instruction says "ho dimenticato" and the three lines must have the same sense
+- 057 | nota 8 | la seconda risposta è all'accusativo, perché sottintende "mangio". → le due risposte sono all'accusativo, perché sottintendono "mangio", ma si vede solo nella seconda. | «О́вощи» is an accusative too
+- 057 | ex2.5 | - Мы два часа́ иска́ли магази́н, и всё [зря]: он закры́т. /   it: Abbiamo cercato il negozio per due ore, e tutto per niente: è chiuso. → - Он сел на [дие́ту] и уже́ неде́лю не ест сла́дкого. /   it: Si è messo a dieta e da una settimana non mangia dolci. | two answers: «зря» and «напра́сно»
+- 057 | task | тяжёлый, как ги́ря. Ка́ждый ве́чер → тяжёлый, как ги́ря. Слова́рь я то́же купи́л: он подпира́ет дверь. Ка́ждый ве́чер | length: 97 words for circa 120
+- 057 | task | Прекра́сное сло́во! Нача́льник → Прекра́сное сло́во! Коро́ткое, ве́жливое, и никаки́х падеже́й. Нача́льник | the same
+- 057 | task | А я ей: «Ла́дно». И тут жена́ → А я ей: «Ла́дно». Сын говори́т: «Па́па, дай де́нег». А я ему́: «Ла́дно». И тут жена́ | the same
+- 058 | frase 10 | а тре́тье, как вы́яснилось пото́м, — судьба́. → а о тре́тьем ска́зка пока́ молчи́т. | contradiction: in frase 32 the third trial is the umbrella, not fate
+- 058 | frase 10 it | e la terza, come si seppe poi, il destino. → e della terza la fiaba per ora tace. | follows the Russian
+- 058 | frase 22 | У меня́ был гре́бень, а не зонт. → Я зака́зывал гре́бень, а не зонт. | «у меня́ был гре́бень» says he had owned a comb
+- 058 | frase 22 it | Il mio era un pettine, non un ombrello. → Io avevo ordinato un pettine, non un ombrello. | follows the Russian
+- 058 | nota 8 | Sul terzo viaggio l'ascoltatore → Al terzo viaggio l'ascoltatore | Italian
+- 058 | nota 10 | È un modo di dire comunissimo, e nelle fiabe il verbo segue volentieri il nome. → È un modo di dire comunissimo; qui l'oggetto sta davanti al verbo, come spesso nel racconto popolare. | contradicted nota 3 (the verb before the subject)
+- 058 | ex2.1 | - Тако́й красоты́ ни в ска́зке сказа́ть, ни [перо́м описа́ть]. /   it: Una bellezza così non si può raccontare in una fiaba né descrivere con la penna. → - Там така́я красота́, что ни в ска́зке сказа́ть, ни [перо́м описа́ть]. /   it: Là c'è una bellezza che non si può raccontare in una fiaba né descrivere con la penna. | the formula in its usual construction, as in the text
+- 058 | task | попроси́л по́мощи у турнике́та, но турнике́т молча́л и то́лько спра́шивал ка́рту. → попроси́л по́мощи у дежу́рной, но дежу́рная смотре́ла в телефо́н и молча́ла. | sense: a silent turnstile that asks, and in the middle of a change of lines
+- 058 | task | А нача́льник уже́ ждал его́ наверху́, стра́шный, → А на рабо́те уже́ ждал его́ нача́льник, стра́шный, | sense: the boss does not wait at the top of the metro stairs; verb first
+- 059 | frase 13 it | Andavo al punto di ritiro, → Sono andata al punto di ritiro, | one event, told by a woman (nota 9)
+- 059 | frase 30 | - Вся семья́ сошла́сь за стол. /   it: tutta la famiglia si è messa a tavola. → - Се́ли все за о́бщий стол. /   it: ci siamo seduti tutti alla stessa tavola. | government: «сойти́сь за столо́м», not «за стол»; metre (7 syllables, stresses on 1, 5, 7) and rhyme стол / пошёл kept
+- 060 | frase 13 it | Adesso glielo spiego per filo e per segno. → Adesso glielo spiego in parole povere. | «на па́льцах» is the simple explanation, not the detailed one (nota 9)
+- 060 | frase 19 | я не попуга́й и не пе́рвый раз с ва́ми говорю́! → вы же не попуга́й, и я не пе́рвый раз с ва́ми говорю́! | sense: the one who repeats is the robot
+- 060 | frase 19 it | non sono un pappagallo e non è la prima volta → non è mica un pappagallo, e non è la prima volta | follows the Russian
+- 060 | ex2.4 | - Ве́чером услу́гу вре́менно [приостанови́ли]. /   it: La sera il servizio → - Вчера́ ве́чером услу́гу вре́менно [приостанови́ли]. /   it: Ieri sera il servizio | one event in the past
+- 060 | task | Да вези́те же вы её → Ска́жем по-просто́му: пи́цца, грибы́, голо́дный челове́к. «Я вас не по́нял. Переформули́руйте вопро́с». Да вези́те же вы её | length: 75 words for circa 90
+
+## Not certain
+
+Nothing here was looked up in an outside source: "from memory" means exactly that.
+
+- 050: «до́нер» is not in the stress dictionary; the stress is from memory. That «водола́зка» comes from the jersey worn under the diving suit is from memory.
+- 050, 053, 055: the `it:` lines keep the Russian words under discussion in Latin letters (porébrik, krinž, búlka). The brief asks for a description instead, but here the words are the subject and a description would lose the dialogue. Left as it was.
+- 051: «ба́ско» (stress and northern use) is not in the stress dictionary; from the plan and from memory. It is an adverb in the text; the adjective is «баско́й».
+- 051, frase 10 and nota 6: a full «о» in all three syllables of «молоко́» is the usual description of the Vologda speech; from memory.
+- 052: the «шн» of «яи́чница» and «наро́чно» as today's norm, and the southern «г», are from memory; both are standard textbook facts.
+- 053: «рофл» is explained as "very funny" and "a joke"; both uses are from memory. «Имбала́нс» is not in the stress dictionary.
+- 054, frase 9: that a recent dictionary admits «вклю́чит» is from memory (a large pronouncing dictionary of the 2010s); the line names none. The label "colloquial" for «до́говор» and the neuter «ко́фе» in speech are from memory too.
+- 054: «ква́ртал», «зво́нит», «вклю́чит», «торты́» stand as wrong or non-strict forms quoted on purpose. `stress_ru.py --fix` turns «ква́ртал» in frase 18 into the right form and breaks the line: do not run --fix on 054 or 056.
+- 055, frase 7: Rita has "thirty and something" years and fifteen in Milan, so she arrived very young; possible, left.
+- 057, nota 1: Rajkin as actor and Žvaneckij as author and performer of his own texts, from memory and from the plan.
+- 058, nota 14: the line and the year of the «Ска́зка о золото́м петушке́» are the plan's.
+- 059: the derivation of «часту́шка» from «ча́стый» is given as what is usually said, not as certain.
+- Not checked: whether lessons after 060 (063 above all) quote a line changed here; they were not to be opened. Lines changed that a revision could quote: 057 none, 058 frasi 10 and 22, 059 frase 30, 060 frase 19.

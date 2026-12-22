@@ -16,6 +16,7 @@ It cannot tell homographs apart: «сло́ва» and «слова́» are both 
 the CPU torch in that venv) disagree. The model errs too, so a person decides there.
 A right form that the dictionary lacks goes in OK below, with the reason."""
 import gzip, json, re, sys
+from collections import ChainMap
 from pathlib import Path
 
 DATA = Path.home() / ".local/share/marea-stress/forms.tsv"
@@ -33,8 +34,11 @@ SOFT = "ий его ему им ем ая ей ую ею ее ие их ими".
 OK = {
     "кра́сна": "the folk tale's fixed epithet, кра́сна де́вица",
     "со́чах": "quoted as wrong: Со́чи does not decline",
+    "зву́копись": "Russian Wiktionary",
     "нове́е": "English Wiktionary has only но́вее; Russian Wiktionary (Zaliznyak) gives нове́е",
 }
+# what a lesson quotes as wrong, and where
+QUOTED = {"ква́ртал": "mastery/054 mastery/056", "тиха́я": "perfectionnement/023"}
 # words too («го́лос зво́нок», «вы пого́дите»), but in these lessons always written for звоно́к, звонки́, те́сно, погоди́те
 RARE = "зво́нок зво́нки тесно́ пого́дите".split()
 UNSTRESSED = {"из-за", "из-под", "обо", "безо", "изо", "ото", "подо", "передо"}
@@ -137,6 +141,12 @@ def load():
     return out
 
 
+def accept(d, f):
+    """The dictionary for one file: what the lesson quotes as wrong passes there."""
+    here = [w for w, where in QUOTED.items() if any(x in f for x in where.split())]
+    return ChainMap({bare(w): {**d[bare(w)], stress(w): True} for w in here}, d) if here else d
+
+
 def known(d, w):
     """The dictionary's stresses of the bare word w, also through a «не-» or «по-» it does not list."""
     if w in d:
@@ -228,6 +238,8 @@ def test():
     assert look(d, "НУЖНО́") == ("НУЖНО́", ["НУ́ЖНО"]) and look(d, "томов") == ("томов", ["томо́в"])
     assert look(d, "помиле́е") == (None, None) and look(d, "поми́лее") == ("поми́лее", ["помиле́е"])
     assert look(d, "абракада́бра") == ("", None)
+    k = {"квартал": {1: True}, "тихая": {0: True}}
+    assert look(accept(k, "work/ru/it/mastery/054.txt"), "ква́ртал") == (None, None) != look(accept(k, "x.txt"), "ква́ртал")
     assert look({**d, "поймёте": {1: True}}, "Пойме́те") == ("Пойме́те", ["Поймёте"])
     assert WORD.findall("«-лете́-», «при-», кто́-то и вы-") == ["кто́-то", "и"]
     d.update({"купли": {0: True}, "продажи": {1: True}, "купли-продажи": {3: True}, "санкт-петербург": {3: True},
@@ -244,7 +256,8 @@ def main(args):
         return test()
     if args[:1] == ["--context"]:
         return context(args[1:])
-    d = load()
+    words_of = load()
+    d = words_of
     if args[:1] == ["--say"]:
         k = known(d, bare(args[1]))
         return print(" / ".join(mark(bare(args[1]), n) + ("" if s else " (not standard)") for n, s in k.items())
@@ -254,6 +267,7 @@ def main(args):
     bad = 0
     for f in args[unknown is not None or fixing:]:
         text = Path(f).read_text(encoding="utf-8")
+        d = accept(words_of, f)
         if fixing and (new := "".join(fix(d, line) for line in text.splitlines(keepends=True))) != text:
             Path(f).write_text(new, encoding="utf-8")
             text = new
