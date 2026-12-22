@@ -329,8 +329,8 @@ Subagents never run on Fable; Opus at most, always with an explicit model.
    (only "Revisão" repeated is OK), `python3 -I work/tools/progression.py . pt/it mastery A B | grep "not met"`.
 5. Append "## Rules added after week N" (the week's mistakes) to the writer brief.
 6. Merge: `python3 -I work/tools/merge_stage.py . pt mastery --from work/pt/it/mastery --write`,
-   `cargo test --release --locked` (39 pass, 6 ignored), commit (only content/… files;
-   work/ is gitignored), push.
+   `cargo test --release --locked` (39 pass, 6 ignored), commit (the merged content/… files and the
+   changed briefs, tools and HANDOFF in work/; .gitignore keeps builds and logs out), push.
 
 Edit with Python scripts (`python3 -I - <<'EOF'`, `assert s.count(a)==1` before replace)
 or full-file heredocs. Never run `cargo fmt`.

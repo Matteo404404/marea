@@ -1,7 +1,6 @@
 # Writing courses with AI agents
 
-Marea's built-in courses (English for Italian speakers, Vietnamese for
-Spanish speakers, more to come) are written by AI agents under one reviewing
+Marea's built-in courses are written by AI agents under one reviewing
 agent, one week of lessons at a time. This file explains the loop and where
 its pieces are, so you can run it with your own agents: a new language pair,
 a new course, or fixes to an existing one.
@@ -13,9 +12,10 @@ a new course, or fixes to an existing one.
   course's plan, writes the writer's brief, reads and fixes every lesson the
   writer produces, merges and releases. It never hands review to the writer.
 - **Writer**: a cheaper headless agent that writes one week (seven lessons)
-  per run from the plan and the brief. Here it is the Cursor CLI on its Auto
-  model, run by `work/tools/cursor_week.sh`; any agent that can read files,
-  write files and run one command will do.
+  per run from the plan and the brief. Here it is Claude Haiku, started by
+  `work/tools/addbase/run.py`, which adds a Sonnet review and the checker
+  after each week; any agent that can read files, write files and run one
+  command will do.
 
 ## The loop, one week at a time
 
@@ -31,12 +31,14 @@ a new course, or fixes to an existing one.
    one writer file per course: `work/vi/es/writer.md`, `perf-writer.md`,
    `mastery-writer.md`, `work/nl/it/writer.md`, `work/es/en/writer.md`,
    `perf-writer.md`, `mastery-writer.md`, `work/en/perf-writer.md`, `mastery-writer.md`).
-3. **Write** one week:
-   `STAGE=vi-perfectionnement work/tools/cursor_week.sh 8 14 auto`
-   (stages: `vi-foundation`, `vi-perfectionnement`, `vi-mastery`, the
-   default English `perfectionnement`, `mastery`; the third argument is the
-   model). The writer edits only `work/<lang>[/<base>]/<stage>/NNN.txt`
-   and may run only the checker. A log goes to `work/tools/logs/`.
+3. **Write** the weeks in order:
+   `python3 -I work/tools/addbase/run.py . work/tools/addbase/ru-it.json <stage>`
+   (one config per language pair; it stops at the first week that fails its
+   checks twice). `STAGE=vi-perfectionnement work/tools/cursor_week.sh 8 14 auto`
+   writes a single week with the Cursor CLI instead. The writer edits only its
+   `work/<lang>[/<base>]/<stage>/NNN.txt` files and may run only the checks in
+   its brief; the runner commits and pushes each week that passes. Logs go to
+   `work/tools/logs/`.
 4. **Check** every file: `target/release/marea --check FILE` (format,
    levels, tone marks of figured pronunciation, gaps). Then the reviewer
    reads every lesson in full: the checker cannot see a wrong fact, an
