@@ -1,5 +1,9 @@
 # German figured pronunciation key (pron.it, pron.en, pron.es)
 
+**Superseded for Italian readers (2026-12-22): the key is content/de/pronunciation.md and work/tools/figure_de.py writes the lines.**
+This is the key of the drafts in work/de/old-drafts/ and work/de/lessons/; its Italian signs (accents for the stress, ss, sh, kh, s for the
+voiced s) are not the app's. Kept for a future English or Spanish section.
+
 Standard German of Germany, careful everyday speech as on the course audio. Follow it for every dialogue line of lessons 1–50. Readers know no phonetics: each line must read naturally in their own spelling.
 
 ## Rules for every reader

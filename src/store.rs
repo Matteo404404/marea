@@ -40,6 +40,7 @@ pub const BUILTIN: &[(&str, &str)] = files!("en", "es", "fr", "de", "nl", "pt", 
 
 /// The key to a language's figured pronunciation, where one exists.
 const PRONUNCIATION: &[(&str, &str)] = &[
+    ("de", include_str!("../content/de/pronunciation.md")),
     ("en", include_str!("../content/en/pronunciation.md")),
     ("es", include_str!("../content/es/pronunciation.md")),
     ("fr", include_str!("../content/fr/pronunciation.md")),

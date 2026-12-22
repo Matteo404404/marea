@@ -25,7 +25,10 @@ Produce:
    given with article and plural, separable prefixes marked as our notes say the book does), length, notes in the order of the text,
    what an Italian gets wrong (gender, word order, cases, false friends, Lei = Sie), and how to run figure_de.py and check_de.py.
 3. work/de/it/REVIEW.md: the weekly reviewer's rules (Sonnet), with the checks to run: check_de.py, figure_de.py, marea --check,
-   extra_checks.py, lengthen_check.py and work/tools/lt_check.py with de-DE every week, not only before the release.
+   extra_checks.py, lengthen_check.py and work/tools/lt_check.py with de-DE every week, not only before the release. Tested on
+   planted faults: check_de.py sees plurals, auxiliaries, capitals and ß; it lets pass a second, regional gender (eine Foto, das
+   Butter), which LanguageTool sees, with das for dass. **Neither sees the case a verb wants (ich helfe die Frau) nor the place of
+   the verb (weil ich habe keine Zeit, ich gehe)**: the reviewer reads every line for these two, one by one, and says so in the report.
 4. work/tools/addbase/de-it.json, stage "foundation": weeks from 3–7, prompts with the same placeholders as ru-it.json, a leak
    regex for Italian text with English, French or Spanish words, "figure" running figure_de.py --write.
 5. work/de/it/PLAN.md: the pipeline to v1.21.0 (Foundation v1.20.2, Perfectionnement v1.20.3, Mastery and cohesion audit v1.21.0),

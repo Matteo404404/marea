@@ -779,6 +779,7 @@ mod tests {
     fn other_languages_and_edges() {
         assert_eq!(score("fr", "J'ai dix-sept ans.", "J'ai 17 ans").score, 1.0);
         assert_eq!(score("de", "Ich möchte eine Fahrkarte.", "Ich mochte 1 Fahrkarte").score, 1.0);
+        assert_eq!(score("de", "Um zwölf Uhr, in der Straße siebzehn.", "Um 12 Uhr in der Strasse 17.").score, 1.0);
         assert_eq!(score("es", "Tengo dos hermanos", "tengo 2 hermanos").score, 1.0);
         // A number outside the table stays digits.
         assert_eq!(marks(&score("en", "I am forty", "I am 40")), [true, true, false]);

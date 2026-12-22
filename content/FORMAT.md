@@ -115,6 +115,28 @@ what speech recognition heard. `work/tools/figure_ru.py` writes the
 (`--fix` corrects, `--context` compares homographs with a model). Never mark
 a doubtful word from memory: `--say 'сло́во'` gives its stress.
 
+## German
+
+German text carries no mark: the spelling is that of Germany since the 1996
+reform (ß after a long vowel, ss after a short one), with every noun
+capitalised. Notes and books state a noun and a verb always in the same way,
+so that `work/tools/check_de.py` can check them:
+
+- a noun with its article and plural: `die Tür, -en`, `der Lehrer, -`,
+  `das Haus, ¨-er`, `das Museum, die Museen`; in a table, `| die Tür | die
+  Türen |`;
+- a strong verb with its past forms and auxiliary: `gehen, ging, ist
+  gegangen`, or with the present too: `fahren, fährt, fuhr, ist gefahren`;
+- German words in «guillemets»; a wrong form only right after "non" or "mai"
+  (non «das Tür»), where the check leaves it alone.
+
+`work/tools/figure_de.py` writes the `pron.it:` lines and refuses a word it
+does not know or that has two sounds (die Band, das Band). `check_de.py`
+prints what is certainly wrong (articles, plurals, cases after a preposition,
+adjective endings, capitals, old or Swiss spelling, haben for sein), with
+`--unknown` what is doubtful. Never state a gender, a plural or an auxiliary
+from memory: `check_de.py --say Tür gehen` gives them.
+
 ## Checking
 
 `marea --check <file>...` lists what is wrong in a built-in lesson (a

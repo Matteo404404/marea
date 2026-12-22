@@ -118,11 +118,14 @@ pub fn compare(answer: &str, model: &str) -> Comparison {
     let (a, m) = (tokens(answer), tokens(model));
     let fa: Vec<String> = a.iter().map(|t| fold(t)).collect();
     let fm: Vec<String> = m.iter().map(|t| fold(t)).collect();
+    // German typed without the dots: "fuer" for "für" is an accent slip too, like "Strasse" for "Straße".
+    let dots: Vec<String> = m.iter().map(|t| fold(&t.to_lowercase().replace('ä', "ae").replace('ö', "oe").replace('ü', "ue"))).collect();
+    let same = |i: usize, j: usize| fa[i] == fm[j] || fa[i] == dots[j];
     // Longest common subsequence of the folded words.
     let mut dp = vec![vec![0u16; fm.len() + 1]; fa.len() + 1];
     for i in (0..fa.len()).rev() {
         for j in (0..fm.len()).rev() {
-            dp[i][j] = if fa[i] == fm[j] {
+            dp[i][j] = if same(i, j) {
                 dp[i + 1][j + 1] + 1
             } else {
                 dp[i + 1][j].max(dp[i][j + 1])
@@ -135,7 +138,7 @@ pub fn compare(answer: &str, model: &str) -> Comparison {
     let (mut i, mut j) = (0, 0);
     let (mut words, mut extra) = (Vec::new(), Vec::new());
     while i < a.len() || j < m.len() {
-        if i < a.len() && j < m.len() && fa[i] == fm[j] {
+        if i < a.len() && j < m.len() && same(i, j) {
             let w = if bare(&a[i]) == bare(&m[j]) {
                 Word::Right
             } else {
@@ -524,6 +527,10 @@ mod tests {
         assert_eq!(c.extra, ["très"]);
         assert_eq!(compare("", "Bien.").verdict, Verdict::Wrong);
         assert_eq!(compare("Strasse", "Straße").verdict, Verdict::Accents);
+        assert_eq!(compare("Fuer Muetter, schoene Gruesse", "Für Mütter, schöne Grüße.").verdict, Verdict::Accents);
+        assert_eq!(compare("fur", "für").verdict, Verdict::Accents);
+        assert_eq!(compare("neue Frauen", "neue Frauen").verdict, Verdict::Right);
+        assert_eq!(compare("fuehr", "für").verdict, Verdict::Wrong);
         assert_eq!(compare("toi la nguoi Y", "Tôi là người Ý.").verdict, Verdict::Accents);
         assert_eq!(compare("l eau", "l'eau").verdict, Verdict::Right);
         // Other scripts: ё for е is an accent; Arabic vowel marks are optional,

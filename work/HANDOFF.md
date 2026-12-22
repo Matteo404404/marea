@@ -11,8 +11,8 @@ index (MEMORY.md is loaded automatically) and only the files named below.
   Foundation 47 and 49 (checked on woordenlijst.org). Before it, v1.20.0 (same day): Italian→Russian complete (see 3d).
   Done pairs, 12 of 24: it→en, es→vi, it→nl, en→es, it→pt, es→fr, it→fr, it→es, en→fr, en→nl, en→vi, it→ru.
   **Next pair: Italian→German, from scratch** (user, 2026-12-22: "Si" to the proposal), Foundation → v1.20.2,
-  Perfectionnement → v1.20.3, Mastery + audit → v1.21.0. Setup A (key, figure tool, dictionary check) started 2026-12-22 from
-  work/de/it/setup-a-prompt.md; setup B (plan, briefs, runner config) follows.
+  Perfectionnement → v1.20.3, Mastery + audit → v1.21.0. Setup A (key, figure tool, dictionary check) done 2026-12-22 (see 3e);
+  setup B (plan, briefs, runner config) follows.
   **STOP after setup B (user, 2026-12-22): it writes the two model lessons 001-002 and nothing more; lesson 003 on only when the user
   says go** (waiting for more usage). No runner, no timer, no cron until then. Notes on the two German Assimil books are
   complete: work/analysis/german-ease-*.md (100 lessons), perf-allemand-*.md (56).
@@ -287,6 +287,17 @@ Italian→Spanish complete (Foundation, Perfectionnement, Mastery + books). Then
    --open study:4` (a progress.json in DIR picks the base, course and lesson; src/app.rs, App::new, lists what --open takes).
    App: the light theme's sidebar is now one shade deeper than the page with dark text (was near-black), v1.19.1; Cyrillic titles
    are bold like the Latin ones (Archivo has no Cyrillic: Noto Sans Bold is its first fallback), v1.20.0.
+3e. **Italian→German** (user, 2026-12-22): a NEW target written from scratch, as 3d. **Setup A done 2026-12-22, checked by the coordinator**
+   (prompt work/de/it/setup-a-prompt.md): key content/de/pronunciation.md (registered in src/store.rs), work/tools/figure_de.py,
+   work/tools/check_de.py, the eight header-only course files (bases: it; the old three-base drafts are in work/de/old-drafts/),
+   voices.py knows German, a typed ae/oe/ue counts as an accent slip like ss for ß (src/practice.rs).
+   Both tools read ~/.local/share/marea-german/german.sqlite: the two Wiktionary extracts of kaikki.org, English and German edition
+   (the German one has the sounds of 990,000 forms); rebuild in a minute with check_de.py --build. The way nouns and verbs are written
+   in the notes is in content/FORMAT.md, "German". Signs: š for sch, ç for ich, χ for ach, one ø and one ü, ‣ for every long vowel,
+   also in the second part of a compound.
+   For setup B: put check_de.py in the gate and have week.sh print its --unknown list; names of the cast go in figure_de.py's FIX
+   (Giulia and Luca are there) and in work/tools/names.json; run lt_check.py before the release (check_de.py does not see a wrong but
+   possible form, das for dass, nor word order).
 5. **Later (user, 2026-12-05): Arabic and Russian** as new target languages; not scheduled. Typing is ready
    (src/keyboard.rs, v1.16.4: letter row, phonetic Latin keys for ru/ar, native layouts passed through).
    v1.16.5: on-screen keyboard, the system's layout asked (Windows, macOS, Linux desktops), Arabic display

@@ -25,16 +25,19 @@ VOC = {  # forms of address: the listener's gender
     "fr": {"monsieur": "m", "madame": "f", "mademoiselle": "f", "messieurs": None},
     "es": {"señor": "m", "señora": "f", "señorita": "f", "caballero": "m"},
     "en": {"sir": "m", "madam": "f", "ma'am": "f"},
+    "de": {"mein herr": "m", "gnädige frau": "f"},
 }
 TITLE = {  # titles before a name: that person's gender
     "fr": {"monsieur": "m", "madame": "f", "mademoiselle": "f", "m.": "m", "mme": "f"},
     "es": {"señor": "m", "señora": "f", "señorita": "f", "don": "m", "doña": "f"},
     "en": {"mr": "m", "mrs": "f", "ms": "f", "miss": "f"},
+    "de": {"herr": "m", "frau": "f"},
 }
 INTRO = {  # the speaker gives their name
     "fr": r"\b(?:je m'appelle|moi,? c'est|je suis)\s+([A-ZÉÈ][\w-]+)",
     "es": r"\b(?:me llamo|soy)\s+([A-ZÁÉÍÓÚÑ][\w-]+)",
     "en": r"\b(?:my name is|my name's|i'm|i am)\s+([A-Z][\w-]+)",
+    "de": r"\b(?:ich heiße|mein name ist|ich bin(?: der| die)?|hier ist)\s+([A-ZÄÖÜ][\w-]+)",
 }
 SELF = {  # the speaker's own adjective or participle
     "fr": r"\bje (?:suis|me sens|serai|étais|reste)\s+(?:(?:très|un peu|si|trop|bien|assez|vraiment|tellement|pas|plus|déjà|toujours|encore)\s+)*(\w+)",
@@ -46,7 +49,7 @@ INTERJ = {  # one word said of oneself
     "es": {"encantado": "m", "encantada": "f", "perdonado": None},
     "en": {},
 }
-DEFAULT = {"fr": "f", "es": "m", "en": "f"}  # the gender of each language's main voice
+DEFAULT = {"fr": "f", "es": "m", "en": "f", "de": "m"}  # the gender of each language's main voice
 NAME_LINE = re.compile(r"^([A-ZÀ-Ý][\w'-]+(?: [A-ZÀ-Ýa-zà-ÿ][\w'-]+){0,2})\s?:\s")
 
 
