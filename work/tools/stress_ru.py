@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Checks the stress marks of Russian text against a dictionary of stressed word forms.
-usage: python3 -I work/tools/stress_ru.py FILE...            file:line: word -> the dictionary's stress
+usage: python3 -I work/tools/stress_ru.py FILE...            file:line: word -> the dictionary's stress, for a
+                                                             wrong mark or a missing one
        python3 -I work/tools/stress_ru.py --fix FILE...      corrects the words that have only one right stress
                                                              (not one quoted as wrong beside the right one),
                                                              then prints what is left
@@ -32,7 +33,9 @@ SOFT = "ий его ему им ем ая ей ую ею ее ие их ими".
 OK = {
     "кра́сна": "the folk tale's fixed epithet, кра́сна де́вица",
     "со́чах": "quoted as wrong: Со́чи does not decline",
+    "нове́е": "Wiktionary has only но́вее; the norm is нове́е, like the other comparatives in -е́е",
 }
+UNSTRESSED = {"из-за", "из-под", "обо", "безо", "изо", "ото", "подо", "передо"}
 
 
 def bare(w):
@@ -140,13 +143,25 @@ def known(d, w):
     return None
 
 
+def words(line):
+    """The words of a line that show their stress: not an unstressed preposition, nor the word after a preposition,
+    «не» or «ни» that takes the stress (на́ пол, не́ был)."""
+    before = ""
+    for m in WORD.finditer(line):
+        w = m[0].lower()
+        lost = ACUTE not in w and ACUTE in before and vowels(before) == 1
+        before = w
+        if not (lost or w in UNSTRESSED or w == "надо" and line[m.end():].startswith(" мн")):
+            yield m
+
+
 def look(d, token):
-    """(None, None) when the stress is right or not shown, ("", None) when unknown, else (word, its right forms)."""
+    """(None, None) when the stress is right, ("", None) when unknown, else (word, its right forms)."""
     # «ку́пли-прода́жи» shows a stress in each part, «ка́к-нибудь» one for the whole
     whole = "-" not in token or known(d, bare(token)) and token.count(ACUTE) < 2
     for w in [token] if whole else token.split("-"):
         n, k = stress(w), known(d, bare(w))
-        if vowels(w) < 2 or n is None:
+        if vowels(w) < 2:
             continue
         if not k:
             # a stressed «е» in place of «ё» («пойме́те»)
@@ -161,14 +176,15 @@ def look(d, token):
 def fix(d, line):
     """The line with every wrong stress corrected that has one right form, unless the line has that one too:
     then the wrong one is quoted as wrong («звони́т», а не «зво́нит»)."""
-    def right(m):
+    out, end = "", 0
+    for m in words(line):
         t = m[0]
         for _ in t.split("-"):
             w, forms = look(d, t)
-            if w and len(forms) == 1 and forms[0].lower() not in line.lower():
+            if w and len(forms) == 1 and (ACUTE not in w or forms[0].lower() not in line.lower()):
                 t = t.replace(w, forms[0])
-        return t
-    return WORD.sub(right, line)
+        out, end = out + line[end:m.start()] + t, m.end()
+    return out + line[end:]
 
 
 def context(files):
@@ -204,7 +220,8 @@ def test():
     assert look(d, "тво́рог") == look(d, "творо́г") == (None, None)
     assert look(d, "зво́нит") == ("зво́нит", ["звони́т"])
     assert fix(d, "Говоря́т «звони́т», а не «зво́нит».") == "Говоря́т «звони́т», а не «зво́нит»."
-    assert look(d, "НУЖНО́") == ("НУЖНО́", ["НУ́ЖНО"]) and look(d, "томов") == (None, None)
+    assert fix(d, "Из-за́ томов, на́ томов, надо мной: томов.") == "Из-за́ томо́в, на́ томов, надо мной: томо́в."
+    assert look(d, "НУЖНО́") == ("НУЖНО́", ["НУ́ЖНО"]) and look(d, "томов") == ("томов", ["томо́в"])
     assert look(d, "помиле́е") == (None, None) and look(d, "поми́лее") == ("поми́лее", ["помиле́е"])
     assert look(d, "абракада́бра") == ("", None)
     assert look({**d, "поймёте": {1: True}}, "Пойме́те") == ("Пойме́те", ["Поймёте"])
@@ -237,7 +254,7 @@ def main(args):
             Path(f).write_text(new, encoding="utf-8")
             text = new
         for i, line in enumerate(text.splitlines(), 1):
-            for t in WORD.findall(line):
+            for t in (m[0] for m in words(line)):
                 w, right = look(d, t)
                 if w == "" and unknown is not None:
                     unknown.setdefault(t.lower(), []).append(f"{f}:{i}")
