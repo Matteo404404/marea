@@ -179,3 +179,11 @@ Report briefly: per lesson the lines and words, the checker output, any word the
 4. In a revision lesson German outside the table rows stands in «», and a table of regular participles takes no irregular one («mitgebracht»).
 5. The Italian lines agree with the Italian noun, not the German one: «die Bohrmaschine» is "il trapano", so «Eva hat sie mir gegeben» is "me l'ha dato Eva", never "data" (lesson 37 mixed the two).
 6. In sounds.it a stressed syllable has its two signs, *maχt*: one alone breaks the bold. In a revision table German stands in «», never in "...".
+
+## Rules added after week 7
+
+1. A line added to reach the count must follow from the one before: no "what did he do then?" after "he was strict", no food offered in the middle of it, no "trotzdem" with nothing it goes against.
+2. From lesson 36 a verb in a note has infinitive, present and Perfekt («fallen, fällt, ist gefallen»); the simple past («fiel», «hängte») waits for lesson 64.
+3. A note gives a reason only if it is the real one: «ihn» is accusative because it is the object, not because of «legen»; «Dann geben Sie mir» is a request, not a plain statement.
+4. A grammar step the block lists as explained is given whole (all the reflexive pronouns, both verbs of each pair «stehen / stellen», every case row of a revision table, genitive too).
+5. Two people in a scene alternate f and m when the plan does not say they are alike; an ex2 Italian must rule out the near verb or participle («steht» or «liegt»).
