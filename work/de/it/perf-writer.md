@@ -204,3 +204,9 @@ Rules added after a week go below this line.
 - A rule in a note is tried on the other words it covers (8: «*durch*fahren» and «durch*fah*ren» with senses swapped; 11: «wieder-» does not always separate, see «wiederholen»; 10: «die Erwachsenen» takes the article too).
 - A blank has no twin verb and no sentence copied from a note (9: «[gezogen]» also allowed «umgezogen»; 10: «Bleib hier, solange du willst»).
 - Italian in «it:» lines has no German word and no regional form (11: «la guida del Watt», «(lo Strandkorb)», «solo più le case»).
+- "La finale", never "la desinenza", and "il piuccheperfetto" in Italian sentences (10, 12, 14: ten times; extra_checks.py now reports them). Italian words quoted in a note stand in "...", also "prima che" (10).
+- The literal sense in an `it:` line is a plain bracket, "(siamo tutti nel treno)": no "lett." (8, 9, 13).
+- The Italian title gives nothing away: no "Aggirare o travolgere?" over a joke on those two senses (8).
+- A note explains the words as they stand in that line: in «Im Zug zieht es» the «Zug» is the train (9), and the two senses of «während» are each shown on the line that has it (10).
+- A revision table has no two columns that say the same thing; its examples are whole sentences of the lesson; the opening lines are new every week (14).
+- ex1 and ex2 practise the step of the lesson: a lesson on participles has participles in at least five of the ten sentences (12).

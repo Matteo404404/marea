@@ -149,7 +149,7 @@ In this file every bullet is one line, never wrapped, so that `python3 -I work/t
 
 ## Week 2
 
-### 8 · B2 · phone call · 18 lines · ~216 words · Umfahren! (Aggirare o travolgere?)
+### 8 · B2 · phone call · 18 lines · ~216 words · Umfahren! (Un cartello in mezzo alla strada)
 - Scene (two telephones: a site manager in her office, a lorry driver in his cab): f: «Wo sind Sie denn? Wir warten seit einer Stunde auf Ihren Sand!» m: «Ich stehe vor der Baustelle, und mitten auf der Straße steht ein Schild.» f: «Das Schild müssen Sie umfahren.» m: «Umfahren? Sind Sie sicher?» f: «Ganz sicher! Soll ich es wiederholen?» m: «Nein, ich wollte es nur nicht falsch verstehen. Mich hat vorhin schon ein Traktor überholt.» f: «Sie haben den Plan doch unterschrieben!» m: «Unterschrieben ja. Gelesen nein.» f: «Umfahren, geradeaus, dann sind Sie da!» m: «Gut, wie Sie wollen. Moment ...» A crash. f: «Was war denn das? Haben Sie das Schild umfahren?»
 - Voices: f opens, m ends.
 - Last line: «Nein, umgefahren. Genau wie Sie gesagt haben!»
