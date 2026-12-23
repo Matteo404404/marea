@@ -18,6 +18,7 @@ de-*)
   python3 -I work/tools/check_de.py $L
   python3 -I work/tools/check_de.py --unknown $L
   python3 -I work/tools/figure_de.py $L | grep -E ": lesson [0-9]+: |: built: "
-  python3 -I work/tools/lt_check.py "$LT" de it "$2" | grep -F -e "words not in" $(for f in $L; do printf -- '-e %s: ' "$f"; done) ;;
+  W=$(python3 -I -c "import json;print(json.load(open('$F'))['$3']['lessons'])")
+  python3 -I work/tools/lt_check.py "$LT" de it "$2:$W" ;;
 esac
 echo "== review tail"; tail -c 2000 "work/tools/logs/$1-$2-w$3-review.log"

@@ -3,12 +3,14 @@ it found «о у́жине», «Бежи́» for «Беги́» and "un'ordine" 
 
 usage: python3 -I work/tools/lt_check.py LTDIR TARGET BASE STAGE...
        python3 -I work/tools/lt_check.py ~/lt/LanguageTool-6.6 ru it foundation perfectionnement mastery
+       a STAGE may name some lessons only: foundation:22-28 (a week is much quicker than the stage)
 LTDIR: https://languagetool.org/download/LanguageTool-stable.zip, unzipped (needs java).
 
 Prints the grammar findings one per line, then the unknown words. Most are false alarms (names, slang,
 spoken forms): read them all, correct only what is wrong.
 # shortcut: target text inside the notes is not checked, it becomes "x"; the quotations are extra_checks.py's job."""
 import bisect, collections, glob, json, re, subprocess, sys, tempfile
+from concurrent.futures import ThreadPoolExecutor
 
 VARIANT = {"de": "de-DE"}  # plain "de" has no spelling check
 OFF = "UPPERCASE_SENTENCE_START,WHITESPACE_RULE,COMMA_PARENTHESIS_WHITESPACE,DOPPIE_VIRGOLETTE,RU_UNPAIRED_BRACKETS,GERMAN_WORD_REPEAT_BEGINNING_RULE"
@@ -54,12 +56,15 @@ def findings(ltdir, lang, rows):
 if __name__ == "__main__":
     ltdir, target, base, *stages = sys.argv[1:]
     for stage in stages:
-        files = sorted(glob.glob(f"work/{target}/{base}/{stage}/[0-9]*.txt"))
+        stage, _, span = stage.partition(":")
+        first, last = map(int, span.split("-")) if span else (1, 999)
+        files = [f for f in sorted(glob.glob(f"work/{target}/{base}/{stage}/[0-9]*.txt")) if first <= int(f[-7:-4]) <= last]
         rows = [(f, n, is_target, t) for f in files for n, is_target, t in pieces(f, base)]
         assert rows, f"no lessons in work/{target}/{base}/{stage}"
-        for lang in (target, base):
+        run = lambda lang: list(findings(ltdir, lang, [(f, n, t) for f, n, tgt, t in rows if tgt == (lang == target)]))
+        for lang, found in zip((target, base), ThreadPoolExecutor(2).map(run, (target, base))):  # two languages at once
             unknown = collections.Counter()
-            for rule, where, word, better, text, o in findings(ltdir, lang, [(f, n, t) for f, n, tgt, t in rows if tgt == (lang == target)]):
+            for rule, where, word, better, text, o in found:
                 if "MORFOLOGIK" in rule or "HUNSPELL" in rule or "SPELLER" in rule:
                     unknown[word] += 1
                 else:
