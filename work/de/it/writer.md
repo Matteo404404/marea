@@ -153,3 +153,5 @@ Report briefly: per lesson the lines and words, the checker output, any word the
 2. No line brings grammar the plan explains later, even a small one: «auf dem See» (dative), a «wer» clause, «es» for a thing, «ja» as a little word.
 3. Every listed word stands in a dialogue line (lesson 17 had lost «der Bruder»), and what the grammar step says it "also settles" gets its sentence in a note (lesson 16: «Guten Tag» is an accusative).
 4. `sounds.it` quotes only figures that stand in this lesson's pron lines, and compares only with an Italian sound that is really the same («lungo» has a g, «singen» has none).
+5. A rule about stress or sound in sounds.it is true for every word it covers: try two or three with figure_de.py --say first (lesson 17 said that all numbers from 13 up are stressed on the ten; 13–19 are stressed on the first part).
+6. An Italian line is what an Italian would say ("Continuiamo a remare!", not "Remiamo avanti!"; "di sera", not "la sera", for «am Abend»).
