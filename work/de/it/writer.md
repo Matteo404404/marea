@@ -170,3 +170,10 @@ Report briefly: per lesson the lines and words, the checker output, any word the
 2. Give a line to the right speaker: after inserting or removing one, count the turns again (lesson 33 had the friend who refused to run proposing to run).
 3. An exercise's Italian must force the German blank: "Canto molto bene" does not ask for «kann»; "non possiamo" may be «können» or «dürfen».
 4. «sitzen» is essere seduto, not sedersi; two blanks in ex2 never test the same word in the same sentence pattern.
+
+## Rules added after week 6
+
+1. Copy the plan's sentences as they stand: rewriting them lost the grammar example or its words (lesson 38 had dropped both «Wenn Sie …» lines, «fragen nach» and «gesehen»). A listed word gets a new line or a clause that the scene can explain, never a tail on a plan line («für die Reise» for a drill).
+2. Every added line stays true next to the lines around it: no «jeden Abend» about a film found yesterday, and no line naming what the last line reveals (lesson 40 said the paint was new).
+3. A note's rule is limited to what it covers: "the accusative first" holds for two pronouns only, «jemand» can take endings, «ng» in «Ausgang» is one sound.
+4. In a revision lesson German outside the table rows stands in «», and a table of regular participles takes no irregular one («mitgebracht»).
