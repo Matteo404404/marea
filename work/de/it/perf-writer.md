@@ -193,3 +193,7 @@ Rules added after a week go below this line.
 - A plan sentence in «» stays exact, no added word, and every listed form stands in the text (3: «immer übrig», «schlafen schon»; 4: no adjective in «-er»; 6: no «fände», «bliebe»).
 - What was before the story's past is in the pluperfect (5: «Sein Vater starb früh, und seither arbeitete er» → «war gestorben ... hatte gearbeitet»).
 - Notes follow the line order and claim no more than is true (2: order 3, 4, 6 ... 2; «ohne» does not forbid the article; the comma before «oder» is optional).
+- A classic tale is retold with what belongs to it: no family, past or feelings of your own for its hero (5: a father who had died early), and the hours agree (5: lights in the evening, then the harbour at work, then a funeral).
+- The plan's label "F" is written out as a sentence: "Non va confuso con ..." (4 and 6 had «F: ...» in a note; extra_checks.py now reports it).
+- In a revision table the example is the bare German sentence, with no "..." round it; the first column is a form the learner can reuse («jemandem auf die Nerven gehen»), and the Italian column translates that form, not the sentence (7).
+- "Mir geht es gut" is "sto bene": the Italian of a pattern is what an Italian says, never its parts one by one (7: "a me va bene"; 4: "i gelsenkirchenesi" for "quelli di Gelsenkirchen").

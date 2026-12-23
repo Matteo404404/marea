@@ -4,6 +4,7 @@ usage: python3 -I extra_checks.py <file>...
 - Latin: the pron line without macrons equals the sentence; the sentence has no macrons.
 - Chinese: pron has tone marks; the sentence has Han characters.
 - Any: a lesson title repeated in the same course; a dialogue line repeated in another lesson.
+- Any: a * without its pair; the plan's label "F:" left in a note.
 - Italian notes: a «quotation» beside "(frase N)", "lezione N, frase M" or "(Perfezionamento, lezione N)" that is not in
   the line or lesson named. Lessons that are not among the files are not looked at.
 """
@@ -117,6 +118,8 @@ for at, num, stage, b in blocks:
         part = l if re.match(r"[a-z]", l) else part
         if l.count("*") % 2 and (re.match(r"\s*(\w+\.)*pron\.", l) or part.startswith(("sounds.", "notes."))):
             problems.append(f"{at}: a * without its pair: {l.strip()[:90]}")
+        if part.startswith("notes.") and re.search(r"\bF: ", l):  # the plan's own mark for a false friend
+            problems.append(f"{at}: the plan's label F: in a note: {l.strip()[:90]}")
 for (lang, t), nums in titles.items():
     if len(nums) > 1:
         problems.append(f"{lang}: title '{t}' used by lessons {nums}")
