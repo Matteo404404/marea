@@ -218,3 +218,10 @@ Rules added after a week go below this line.
 - An idiom is explained with its real sense, checked on the idiom whole (16: «sich die Butter nicht vom Brot nehmen lassen» is not "losing one's bread"; «sauer» also means "arrabbiato").
 - A grammar note is tried on the very line: which word is first, where the subject is, which ending (15: after «eines» the adjective has «-en», not a strong ending; 19: «lässt sich das Modell» has the subject behind the verb).
 - One speaker's orders agree from line to line (17: "don't move at all", then "come down slowly"), and a sentence that follows another has a link with it (17: "it is warm inside. Only my back hurts").
+
+## Rules added after week 4
+- Follow every object and fact of a scene to the end: a ball cannot be fetched and held at once, a note cannot carry one word and also the thing remembered, "ihm" must still point to the person meant (22: the red ball, the heard bang before "ieri?"; 23: «Auf dem Zettel stand nur: Keller»; 25: «gab ihm fünfzehn Euro» after the neighbour's line).
+- Every line must answer the one before, also in the sense: no invented filler (26: «Gerne auch mehr», «Die Kasse weiß mehr»; 27: «Einkaufen ist aber auch Hausarbeit» after driving to work), and no added line between a plan sentence and the line that answers it (24: between the sign and «Das wird wohl einen Grund haben»).
+- «es» in «es fällt ihr ein» is the subject, not an accusative; a note states the case only after trying it on the line (23).
+- A reference is opened before it is written: Fondamenti has no «Ich werfe den Ball», no «Schwarzes Brett»; a bare number in the plan's Refs is a lesson of this course, not of Fondamenti (22, 24, 26).
+- Every example of a Grammar rule is in the text, one for each position or form listed (22: «nicht» before infinitive, prefix, adjective; 23: «zerreißen», «zerschneiden»; 27: «zwei Drittel»).
