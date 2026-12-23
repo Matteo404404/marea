@@ -1,0 +1,22 @@
+You write the Italian book (appendix) of the German STAGE course of Marea, for Italian speakers, in the repository /home/plugga404/Documents/VS_files/personal/projects/marea (Rust/egui language app). If graphify-out/graph.json exists, use graphify query "<question>" before grepping code.
+
+The STAGE lessons are merged in content/de/STAGE-*.txt (bases: it). This is the first and only book of this course: write content/de/appendix-STAGE.it.txt from the lessons. Models for structure, voice, length and sections: the Italian books of the other from-scratch courses, above all content/nl/appendix-STAGE.it.txt (Dutch for Italians) and content/ru/appendix-STAGE.it.txt, and content/FORMAT.md for the book format. Header lines: course: de / stage: STAGE / base: it. Start from the draft: `python3 -I work/tools/appendix_draft.py . de/it STAGE <a folder in your scratch directory>` (forms.tsv and grammar.tsv; working files, never inside the repository).
+
+Contents, as in those books:
+- introduction: the German of the course (standard German of Germany, with Austria and Switzerland where a lesson goes there), how to study a lesson, the figured pronunciation (signs of content/de/pronunciation.md, nothing else), the revision lessons, the two waves (count which lessons carry a culture note before saying how many do), what comes next: Fondamenti, then Perfezionamento and Padronanza. Those two are NOT ready yet for German: say they are on their way, never that they can be started now;
+- grammar with full tables: pronunciation and spelling (ß, Umlaut, capitals, final consonants), gender and plural by type, the four cases, articles and «kein», possessives, personal and reflexive pronouns, the adjective in its three patterns and as a noun, comparison, prepositions by case and with wo / wohin, verbs with a preposition with «da-» and «wo-», the present, separable and inseparable verbs, modals, imperative, Perfekt (haben / sein), Präteritum, Plusquamperfekt, future, the passive in every tense and with a modal, Konjunktiv II, Konjunktiv I to recognise, word order (main clause, question, subordinate clause, Zeit before Ort, «nicht»), conjunctions, relative clauses, numbers, time and dates, the little words (doch, ja, mal, denn, eben, halt, etwa), «Sie» and «du»; and one table of the strong and mixed verbs met, with the three forms and the lesson;
+- index: topic | lessons where it is explained;
+- words: the ones the lessons teach, nouns with article and plural as in the notes («die Flasche, -n»), verbs with the forms as in the notes, Italian gloss, lessons;
+- phrases with their lessons.
+
+Terms, the same as the lessons (work/de/it/writer.md, all the "Rules added" sections): «finale», never "desinenza"; «Umlaut», never "dieresi"; the tenses and moods by their German names as the lessons write them (Perfekt, Präteritum, Konjunktiv II), with the Italian comparison. German in «», Italian words quoted in "...". No labels of the plan («F:»).
+
+Check every row against the lessons: each German example must be a real line (or a real part of a line) of the lesson it cites; each "(lezione N)" the lesson where it appears or is explained (write a short script in your scratch folder that checks all quotations and numbers; python3 -I work/tools/first_seen.py helps); each Italian gloss must agree with that lesson's it: line and notes. A form no lesson contains is marked "(completamento)". A rule is stated only as strongly as it is true: German has many exceptions in gender and plural. Facts about the German-speaking countries stay as the lessons give them; no invented claims.
+
+If a lesson itself looks wrong (a rule, a form, a reference), do not edit it: list it in the report with the lesson number.
+
+Then register the book in src/appendix.rs: add the include_str!("../content/de/appendix-STAGE.it.txt") line where the other books are listed. Run python3 -I work/tools/check_de.py content/de/appendix-STAGE.it.txt, cargo build --release --locked and cargo test --release --locked (all must pass).
+
+Limits: no git commands (the coordinator commits). Never cargo fmt. Never open any PDF or reference course book. Never read credential files, nor any file named pron-key*. Do not spawn other agents. Edit only content/de/appendix-STAGE.it.txt and src/appendix.rs. Never write the app's former name.
+
+At the end report in under 25 lines: the file, its line count and the number of grammar rows, index topics, words and phrases; the checks and their output; the lessons that look wrong; anything left open.
