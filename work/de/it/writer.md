@@ -248,3 +248,10 @@ Report briefly: per lesson the lines and words, the checker output, any word the
 5. In a table the number in brackets is always the lesson, never the line of the scene: a quotation of the revision itself has the revision's own number (lesson 91 had 1–16).
 6. In a passive lesson the Italian line is passive too ("viene messa in ordine", "vengo salvato", "si ripara sempre qualcosa"), not "la mette in ordine qualcuno" or "mi salvano".
 7. A note quotes the line that is there after the last change: «Damals war er ...», not an earlier «In diesem Moment war er ...» (lesson 87). The Perfekt passive is «ist» + participle + «worden», in that order.
+
+## Rules added after week 14
+
+1. Lines added to reach the count go in the middle of the scene, never between the plan's last exchanges and the twist, and none undoes the set-up (lesson 92 cancelled the schnitzel, lesson 97 said «Damit ich wach bleibe» and offered the tea three times before «Tee?»).
+2. After «als ob» the verb is Konjunktiv II in every line, exercises too: «als ob du krank wärst», never «bist».
+3. The Italian of a Konjunktiv I line is a real Italian sentence ("il sindaco sarebbe soddisfatto"), never «c'è scritto che ... sia» or a bare congiuntivo.
+4. What the plan's Grammar field explains is all in the notes: the form in both halves of the unreal condition (93), «sie hätten» and «dass» + indicative for reported speech (96).
