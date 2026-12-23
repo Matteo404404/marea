@@ -5,7 +5,7 @@ usage: python3 -I extra_checks.py <file>...
 - Chinese: pron has tone marks; the sentence has Han characters.
 - Any: a lesson title repeated in the same course; a dialogue line repeated in another lesson.
 - Any: a * without its pair; the plan's label "F:" left in a note.
-- German for Italians: an empty line before section 1 of a revision.
+- German for Italians: an empty line before section 1 of a revision. No «» in an it: line, "..." there.
 - German for Italians: the three grammar terms the course does not use (desinenza, trapassato, dieresi).
 - Italian notes: a «quotation» beside "(frase N)", "lezione N, frase M" or "(Perfezionamento, lezione N)" that is not in
   the line or lesson named; an example under "Esempio della lezione N" (or "Esempio (lezione)") that is not in
@@ -136,6 +136,8 @@ for at, num, stage, b in blocks:
             problems.append(f"{at}: a * without its pair: {l.strip()[:90]}")
         if at.split()[1] == "de" and re.search(r"(?i)\b(desinenz[ae]|trapassato|dieresi)\b", l):
             problems.append(f"{at}: this course says finale, piuccheperfetto, Umlaut: {l.strip()[:90]}")
+        if at.split()[1] == "de" and re.match(r"\s+it:.*[«»]", l):
+            problems.append(f"{at}: «» in an it: line: {l.strip()[:90]}")
         if part.startswith("notes.") and re.search(r"\bF: ", l):  # the plan's own mark for a false friend
             problems.append(f"{at}: the plan's label F: in a note: {l.strip()[:90]}")
 for (lang, t), nums in titles.items():

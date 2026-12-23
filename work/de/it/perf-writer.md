@@ -293,3 +293,7 @@ Rules added after a week go below this line.
 - Check what a word is in its sentence before explaining it (64: in «steigt in Karlsbad ein Herr Möller in die Postkutsche» «ein» is the article, not the prefix of «einsteigen»).
 - In a disguise or twist text no helpful line or added word points at the solution (67: «Werkstatt» for a car; 65: «Sie sind doch derjenige, der jeden Abend als Erster einschläft» for a married couple).
 - A dictionary form in a note takes no "(frase N)"; only words copied from the line do (64–68, ten times).
+- A sentence whose sense hangs on its commas keeps the same play in Italian: "Il capo dice che l'apprendista fa il pane migliore" / "Il capo, dice l'apprendista, fa il pane migliore" (68).
+- A crossword, a count of letters or of words is true of the German word: the Italian line names it, "Ehemann" (marito) (66).
+- One sentence is never the example of three rows: quote it once above the table (70).
+- «zum einen ..., zum anderen» = primo, secondo; «einerseits ..., andererseits» = da un lato, dall'altro (65).
