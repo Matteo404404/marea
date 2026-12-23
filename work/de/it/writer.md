@@ -155,3 +155,11 @@ Report briefly: per lesson the lines and words, the checker output, any word the
 4. `sounds.it` quotes only figures that stand in this lesson's pron lines, and compares only with an Italian sound that is really the same («lungo» has a g, «singen» has none).
 5. A rule about stress or sound in sounds.it is true for every word it covers: try two or three with figure_de.py --say first (lesson 17 said that all numbers from 13 up are stressed on the ten; 13–19 are stressed on the first part).
 6. An Italian line is what an Italian would say ("Continuiamo a remare!", not "Remiamo avanti!"; "di sera", not "la sera", for «am Abend»).
+
+## Rules added after week 4
+
+1. Before keeping an added or changed line, ask what its speaker knows and wants: no "I don't know him" about a person the last line names, no weekend day asked as free right after the weekend's plans (lessons 23, 25), no line that answers nothing (lesson 28 «Nein, das ist meine Tasche»).
+2. Keep the plan's opening and its exchanges; change a line only when the grammar path forbids it (lesson 22 had a clerk ordering «Zwei Karten, bitte?» instead of asking «Für wen»).
+3. An ex2 blank of a pronoun needs the noun in the line: "Ce l'ho già" allows «ihn», «sie», «es» (lesson 24: «Der Hammer? Ich habe ihn schon.»).
+4. A note's side remarks are checked like the rest: no "all months are stressed on the second syllable", no «keine Kinder» as an example of a feminine singular.
+
