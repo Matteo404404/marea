@@ -231,3 +231,10 @@ Rules added after a week go below this line.
 - No line before the end shows or names what the end reveals: a «Karaffe Wasser» in the corner (4), «an der Kasse», «Ein König bezahlt aber trotzdem» before the bill (6).
 - Every added line is checked against what its speaker has already said and done: «Ich schwöre gar nichts» right after swearing (3), «zehn nach elf» after «Viertel nach elf» (7), a word explained («„Abgang“ kannte ich nur …») before anybody has said it (4).
 - Each double or form of the Language line stands in the text, and so does each answer a task or a scene counts on: «sich erheben / aufstehen» were only in an exercise (6), the three questions of the form had no answers (7).
+- A claim the text makes about itself must hold line by line: «Die Fakten blieben in allen fünf Fassungen dieselben» while the weather and the label named none of them (5). Better still, make the fact do the joke: «Die Aussichten bleiben bedeckt, was man vom Becher nicht sagen kann».
+- A joke is not explained, or contradicted, by the next line: she looks at the door at «Schöner Abgang», then says she knew the word only for trains (4).
+- An answer that takes up a word needs the word just before it: «Bei uns heißt das „Kopf“» came sixteen lines after «Haupt» (6).
+- ex2 blanks practise a word or form of this very lesson: «ich bin [ganz] Ohr», «auf der [Hand]», «kennt sich [aus]» had nothing to do with it (4, 5).
+- Where German «ihr / sein» is clear, Italian "suo" may not be: "gli occhi di lei", "il petto di lui" (5). The tense of a story stays the same in the Italian: passato remoto beside imperfetto, no passato prossimo in between (4, 5).
+- In a revision, a table of pairs shows the pair side by side, both whole sentences (what is said, what is written), not one half with its gloss (7).
+- A note counts right or does not count: «drei Wörter» for four, «fünf Wörter» for six (4, 5). Italian articles before a German word follow its sound: "l'«aufstehen» solenne".
