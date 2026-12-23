@@ -177,3 +177,5 @@ Report briefly: per lesson the lines and words, the checker output, any word the
 2. Every added line stays true next to the lines around it: no «jeden Abend» about a film found yesterday, and no line naming what the last line reveals (lesson 40 said the paint was new).
 3. A note's rule is limited to what it covers: "the accusative first" holds for two pronouns only, «jemand» can take endings, «ng» in «Ausgang» is one sound.
 4. In a revision lesson German outside the table rows stands in «», and a table of regular participles takes no irregular one («mitgebracht»).
+5. The Italian lines agree with the Italian noun, not the German one: «die Bohrmaschine» is "il trapano", so «Eva hat sie mir gegeben» is "me l'ha dato Eva", never "data" (lesson 37 mixed the two).
+6. In sounds.it a stressed syllable has its two signs, *maχt*: one alone breaks the bold. In a revision table German stands in «», never in "...".

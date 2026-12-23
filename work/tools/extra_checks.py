@@ -112,6 +112,11 @@ for f in sys.argv[1:]:
                     problems.append(f"{at}: pinyin without tone marks: {pron}")
 for at, num, stage, b in blocks:
     problems += [f"{at}: {r}" for r in references(num, stage, b, lessons)]
+    part = ""
+    for l in b.splitlines():  # an unclosed * prints the stress sign itself, and the wrong syllable in bold
+        part = l if re.match(r"[a-z]", l) else part
+        if l.count("*") % 2 and (re.match(r"\s*(\w+\.)*pron\.", l) or part.startswith(("sounds.", "notes."))):
+            problems.append(f"{at}: a * without its pair: {l.strip()[:90]}")
 for (lang, t), nums in titles.items():
     if len(nums) > 1:
         problems.append(f"{lang}: title '{t}' used by lessons {nums}")
