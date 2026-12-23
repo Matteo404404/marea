@@ -263,3 +263,11 @@ Rules added after a week go below this line.
 - One name, one person in a week: Jonas and Mia were the daughter's friends in 19 and pupils in 21.
 - The Italian name of a term is the same in the line, the note and the revision: «das falsche Entweder-oder» "falso dilemma" (19, 21).
 - A sentence with two senses keeps both in Italian when it can: «Nichts wiegt weniger» "Niente pesa meno" (16).
+
+## Rules added after week 4
+
+- A plan sentence's actor stays the actor: «asked what he owed» is the guest, not the innkeeper asking the guest; and a step the story needs (a beer ordered before the sip, a window still open) stands in the text (25, 27).
+- What the finale reveals must be true of every earlier line: a cat has no glasses (23); a saying stays a saying, never the man's real name («Mein Name ist Hase», 24).
+- «trotzdem» only with a real obstacle behind it, «streng genommen» only where something is redefined (26, 28).
+- In a revision the scene ends with its turn: the confessions, then the last line; no «später», no narrator's aside between them (28).
+- Case after a set phrase is checked, not guessed: «sich einer Sache sicher sein» takes the genitive (22).
