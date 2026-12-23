@@ -240,3 +240,9 @@ Rules added after a week go below this line.
 - A text about words may quote them in its Italian lines, "-le", "-chen", in "..."; never go round them ("un terzo suffisso", "la parola locale per pacchetto") (32).
 - Things are named with the word of their world: Tell has a crossbow, so the arrow is "sulla balestra" (34).
 - The expression list gives the dictionary form, «jemanden aufhalten», not the words of the line, «hielt ihn auf» (30).
+
+## Rules added after week 6
+- The «» sentences of the scene keep their order, and no added line comes between the story and the finale that answers it (36: «Das gehört eigentlich verboten» moved up; 39: three filler lines between the legend and «Wer das glaubt»).
+- An added line must not change what a plan sentence means (38: making the evening Silvester, although «beleidigt, wegen Silvester» speaks of a past one).
+- Every added line says something that makes sense and follows the one before: no film never mentioned, no general remark with no object (37: «Die Handlung des Films»; 40: «Solche Dinge sind selten bewiesen worden»; 41: «haben wir das nie verstanden»).
+- A revision table holds every item the plan names, in the columns it names, and a modal's example has the sense of its row (42: «muss» and «dürfte» left out of the scale, no past column, «wolle» of a wish given for «will» of a claim).
