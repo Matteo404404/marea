@@ -259,3 +259,7 @@ Rules added after a week go below this line.
 - The Italian takes the sense the verb has in this very line, not the sense of its stem: «So sieht kein Dieb aus» is "un ladro non ha questa faccia", not "così non guarda un ladro" (20).
 - A task model does what its own instruction says to what it names: "rewrite three sentences of the lesson" names the three, and the model rewrites those, not three new ones (16).
 - What the title names is named in the text: a plea «für einen Dackel» never said «Dackel» (20).
+- No explanation in brackets inside an Italian line, least of all in the last one: German school marks become the Italian ones ("un dieci" for «eine Eins», "appena la sufficienza" for «eine Vier») and the note says so (18, 19).
+- One name, one person in a week: Jonas and Mia were the daughter's friends in 19 and pupils in 21.
+- The Italian name of a term is the same in the line, the note and the revision: «das falsche Entweder-oder» "falso dilemma" (19, 21).
+- A sentence with two senses keeps both in Italian when it can: «Nichts wiegt weniger» "Niente pesa meno" (16).
