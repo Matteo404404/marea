@@ -138,3 +138,4 @@ Report briefly: per lesson the lines and words, the checker output, any word the
 3. One letter of `voices:` per speaker: two people in a scene get alternating letters, never the same letter for the whole text unless both are the same gender in the plan.
 4. A note compares with Italian only after checking the Italian side: «die Lampe» and "la lampada" have the same gender, so it is no example of a difference.
 5. Revision: no dialogue line copied from an earlier lesson; a table quotes only forms that stand in a dialogue (other forms go in "Completamento").
+6. Notes stand in the order of the dialogue lines they explain; no words about the course's own making in a lesson («Una riga per chiudere la settimana»).
