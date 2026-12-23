@@ -130,3 +130,11 @@ No git, no cargo, nothing outside your own lesson files.
 8. figure_de.py --write run last on the final text, check_de.py prints nothing, then `marea --check` prints only "ok, 1 lessons".
 
 Report briefly: per lesson the lines and words, the checker output, any word the figure tool refused and what you did, any fact you were not sure of, anything in the plan you changed or think is wrong.
+
+## Rules added after week 1
+
+1. Tick off the plan's block element by element before finishing: every listed word, noun and turn of the scene stands in a dialogue line (lesson 5 had lost the handbag, lesson 6 «immer»).
+2. After writing the last line, reread the four lines before it: none may ask or say what the twist answers, and each must answer the one before.
+3. One letter of `voices:` per speaker: two people in a scene get alternating letters, never the same letter for the whole text unless both are the same gender in the plan.
+4. A note compares with Italian only after checking the Italian side: «die Lampe» and "la lampada" have the same gender, so it is no example of a difference.
+5. Revision: no dialogue line copied from an earlier lesson; a table quotes only forms that stand in a dialogue (other forms go in "Completamento").
