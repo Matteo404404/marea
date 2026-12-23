@@ -18,7 +18,7 @@ dialogue:
   it: Sì, è la mia borsa.
   refs: 5 16
 - Sie dürfen keinen Wein mitnehmen.
-  it: Lei non può portare via del vino.
+  it: Non può portare il vino a bordo.
   refs: 32 16 20
 - Aber das ist guter Wein aus Italien!
   it: Ma è vino buono dall'Italia!
@@ -38,18 +38,18 @@ dialogue:
 - Dann müssen Sie schnell sein!
   it: Allora deve fare in fretta!
   refs: 30 18 1
-- Aber der Wein ist für meine Mutter!
-  it: Ma il vino è per mia madre!
-  refs: 31 22 12 8
-- Dann kaufen Sie Kaffee für Ihre Mutter!
-  it: Allora compri del caffè per sua madre!
-  refs: 24 1 22 12
-- Nein, ich will den Wein noch heute trinken.
-  it: No, voglio bere il vino oggi stesso.
-  refs: 27 31 19 6
-- Jetzt? Sie haben keine Zeit!
-  it: Adesso? Lei non ha tempo!
-  refs: 9 10 12 27
+- Aber der Wein ist sehr gut!
+  it: Ma il vino è molto buono!
+  refs: 31 6 3
+- Dann trinken Sie ihn hier!
+  it: Allora lo beva qui!
+  refs: 11 4 24
+- Ohne Sie? Nein, das ist nicht schön.
+  it: Senza di lei? No, non è bello.
+  refs: 33 32
+- Ich arbeite noch!
+  it: Io sto ancora lavorando!
+  refs: 12 19
 - Und wann sind Sie fertig?
   it: E quando ha finito?
   refs: 16 2
@@ -86,8 +86,10 @@ Il modale è coniugato, e il verbo che porta il senso va in fondo, all'infinito 
 | Dove sta l'aggettivo | Esempio | Lezione |
 |---|---|---|
 | dopo «die» (o «der», «das»), al femminile | «die gelbe Tonne» (30) | 30 |
+| dopo «der», al maschile | Completamento: «der kleine Sohn» | — |
 | dopo «mein», al maschile | «Und mein kleiner Sohn?» (32) | 32 |
 | dopo «meine», al femminile | «Es ist meine erste Fahrstunde.» (26) | 26 |
+| dopo «ein», al neutro | «ein neues Ticket» (35) | 35 |
 | senza articolo, al maschile | «Ja. Guter Kuchen ist gesund.» (31) | 31 |
 | plurale dopo «die» | Completamento: «die kleinen Kinder» | — |
 | dopo «sein» e «werden» non c'è finale | «Der Hund ist schön!» (28) | 28 |
@@ -99,7 +101,7 @@ Dopo «der», «die», «das» la finale è «-e»; dopo «ein» e «mein» al m
 | wer | chi, colui che | «Wer nicht läuft, bleibt nicht gesund.» (33) | 33 |
 | was | ciò che, dopo «alles», «nichts», «etwas» | «Alles, was ich weiß, ist: Er zieht endlich aus.» (34) | 34 |
 | dass | che | «Er sagt, dass Sport gefährlich ist.» (31) | 31 |
-Con «wer», «was» e «dass» il verbo va in fondo alla frase subordinata; la frase principale, dopo la virgola, comincia con il verbo al secondo posto: «bleibt nicht gesund». Con un modale, anche in una subordinata, l'infinito viene prima del verbo coniugato: «Frau Krause sagt, dass sie nicht schlafen kann.» (34).
+Con «wer», «was» e «dass» il verbo va in fondo alla frase subordinata; se la subordinata viene prima, la principale comincia, dopo la virgola, con il verbo: «bleibt nicht gesund». Con un modale, anche in una subordinata, l'infinito viene prima del verbo coniugato: «Frau Krause sagt, dass sie nicht schlafen kann.» (34).
 
 5. «der», «meins», «Ihres», «welcher», «jeder» da soli (lezioni 30, 32, 34)
 | Forma | Esempio | Lezione |
@@ -109,7 +111,7 @@ Con «wer», «was» e «dass» il verbo va in fondo alla frase subordinata; la 
 | Ihres (il suo) | «Das ist Ihres!» (32) | 32 |
 | welcher | Completamento: «Welcher ist es?» | — |
 | jeder | Completamento: «Jeder kommt.» | — |
-Il possessivo che sta da solo prende la finale del nome: «mein Handy», «meins»; «Ihr Handy», «Ihres». Con un maschile, «der Schal» diventa «meiner»: Completamento.
+Il possessivo che sta da solo prende le finali di «der», «die», «das»: «das Handy», «meins»; «die Katze», «meine»; «der Schal», «meiner».
 
 6. Giorni e parti del giorno (lezioni 25, 30, 31, 34)
 | Quando | Tedesco | Esempio | Lezione |
