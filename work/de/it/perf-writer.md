@@ -197,3 +197,10 @@ Rules added after a week go below this line.
 - The plan's label "F" is written out as a sentence: "Non va confuso con ..." (4 and 6 had «F: ...» in a note; extra_checks.py now reports it).
 - In a revision table the example is the bare German sentence, with no "..." round it; the first column is a form the learner can reuse («jemandem auf die Nerven gehen»), and the Italian column translates that form, not the sentence (7).
 - "Mir geht es gut" is "sto bene": the Italian of a pattern is what an Italian says, never its parts one by one (7: "a me va bene"; 4: "i gelsenkirchenesi" for "quelli di Gelsenkirchen").
+
+## Rules added after week 2
+- No line before the finale uses the word, form or sense the finale turns on (8: «Gestern fuhr ein Traktor es fast um» showed «umfahren» = travolgere before the joke; the pronoun also goes before a noun subject: «fuhr es ein Traktor fast um»).
+- After writing, follow each person's place and posture to the end: who sits, who has gone, what has already been asked (9: he loses the seat, then «setzt er sich hin» although he writes «im Stehen»; 11: the tourist asked the fisherman eight lines before his question; 13: Eulenspiegel went back to the bakery and was then far away).
+- A rule in a note is tried on the other words it covers (8: «*durch*fahren» and «durch*fah*ren» with senses swapped; 11: «wieder-» does not always separate, see «wiederholen»; 10: «die Erwachsenen» takes the article too).
+- A blank has no twin verb and no sentence copied from a note (9: «[gezogen]» also allowed «umgezogen»; 10: «Bleib hier, solange du willst»).
+- Italian in «it:» lines has no German word and no regional form (11: «la guida del Watt», «(lo Strandkorb)», «solo più le case»).
