@@ -255,3 +255,6 @@ Report briefly: per lesson the lines and words, the checker output, any word the
 2. After «als ob» the verb is Konjunktiv II in every line, exercises too: «als ob du krank wärst», never «bist».
 3. The Italian of a Konjunktiv I line is a real Italian sentence ("il sindaco sarebbe soddisfatto"), never «c'è scritto che ... sia» or a bare congiuntivo.
 4. What the plan's Grammar field explains is all in the notes: the form in both halves of the unreal condition (93), «sie hätten» and «dass» + indicative for reported speech (96).
+5. The Italian of the dialogue lines in Konjunktiv I uses the conditional of the press ("le strade sarebbero pulite"), like the exercises: one lesson, one way (lesson 96).
+6. A list of false friends says what the word is NOT ("die Kasse: la cassa, non la casa"), and takes every one the notes named («putzen», «die Notiz» were missing in lesson 98).
+7. A saying is translated with an Italian saying ("con i se e con i ma la storia non si fa"); the literal words go in the note (lesson 94).
