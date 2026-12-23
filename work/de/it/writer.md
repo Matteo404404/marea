@@ -163,3 +163,10 @@ Report briefly: per lesson the lines and words, the checker output, any word the
 3. An ex2 blank of a pronoun needs the noun in the line: "Ce l'ho già" allows «ihn», «sie», «es» (lesson 24: «Der Hammer? Ich habe ihn schon.»).
 4. A note's side remarks are checked like the rest: no "all months are stressed on the second syllable", no «keine Kinder» as an example of a feminine singular.
 
+
+## Rules added after week 5
+
+1. After the plan's twist-bearing turn, do not fill the line count with new characters or objects (a second doctor, a cat at a pool, a suitcase): every line's person and thing must already be there, and each speaker keeps what they know (lesson 34's trumpet player asked when the neighbour would move).
+2. Give a line to the right speaker: after inserting or removing one, count the turns again (lesson 33 had the friend who refused to run proposing to run).
+3. An exercise's Italian must force the German blank: "Canto molto bene" does not ask for «kann»; "non possiamo" may be «können» or «dürfen».
+4. «sitzen» is essere seduto, not sedersi; two blanks in ex2 never test the same word in the same sentence pattern.
