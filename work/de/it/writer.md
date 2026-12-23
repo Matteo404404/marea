@@ -217,3 +217,11 @@ Report briefly: per lesson the lines and words, the checker output, any word the
 5. The Italian shows the grammar the lesson teaches when Italian has it: «damit du anrufen kannst» is "perché potessi chiamare tu", not "così puoi chiamare tu". An Italian word in a note stands in "...", never in «» ("di", not «di»).
 6. A lesson number after a word is checked with grep for that meaning: «weiß» (bianco) is lesson 18, «weiß» (so) lesson 31.
 7. A table holds only what its title says: «das Telefon» and «das Gesicht» do not belong among the adjectives used as nouns.
+
+## Rules added after week 11
+
+1. The plan's grammar sentence and plan words stay as written («Als ich eingeschlafen bin, war es noch hell», «die Bahn»), and every element of the grammar step has its line («wo», «warten auf»).
+2. Read each question with its answer and each «sie», «es», «die» with the last noun before it: «Ist die Tür zu?» - «Ja. Aber ich weiß nicht, ob ich sie zugemacht habe» is nonsense (lesson 76), and a revision scene where nobody answers anybody is rewritten whole (lesson 77).
+3. A dialogue between two people alternates f and m even when the plan says the same letter opens and ends (lesson 76 had seventeen «f»).
+4. A table example is copied from the dialogue with every word («dieses alte Zelt», «in Hamburg»), and every section item the plan names is there («was», «wer», «wo»).
+5. Check what a note says about word order against its own example: the preposition stands before the relative pronoun, never after.
