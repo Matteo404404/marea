@@ -258,3 +258,10 @@ Report briefly: per lesson the lines and words, the checker output, any word the
 5. The Italian of the dialogue lines in Konjunktiv I uses the conditional of the press ("le strade sarebbero pulite"), like the exercises: one lesson, one way (lesson 96).
 6. A list of false friends says what the word is NOT ("die Kasse: la cassa, non la casa"), and takes every one the notes named («putzen», «die Notiz» were missing in lesson 98).
 7. A saying is translated with an Italian saying ("con i se e con i ma la storia non si fa"); the literal words go in the note (lesson 94).
+
+## Rules added after week 15
+
+1. A text of the course speaking to the learner still ticks off the plan's scene item by item: lesson 99 had lost the radio, the series, the podcast and the article of new nouns.
+2. The plan's words all stand in a dialogue line (lesson 100 had lost «das Ende»), and no line says the last line's word before it («Adieu»).
+3. Say every sentence for sense, not only grammar: nobody can «die Nachrichten langsam hören»; the speed belongs to whoever reads them.
+4. No line with two possible subjects: «Seine ersten Lektionen bringen diese hier alle wieder mit» says nothing a German would say.
