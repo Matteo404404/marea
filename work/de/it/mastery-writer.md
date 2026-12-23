@@ -224,3 +224,10 @@ No git, no cargo, no PDF, no script of your own, nothing outside your own lesson
 Report briefly: for each lesson the items, words, number of notes, words of each task model, and what the checks printed; every fact the plan marks "to check with a source" as you wrote it; any word or phrase you were not sure of; anything in the plan you think is wrong (quote it; do not change it).
 
 Rules added after a week go below this line.
+
+## Rules added after week 1
+
+- The plan's pairs stay glued and the plan's one last line is one item: nothing between «Und in zehn Minuten sind Sie dran.» and «So lebt denn wohl!», or «Moment …» and «Was begehrt Ihr noch?» (6); «„Sehr mineralisch“ … Es war das Leitungswasser.» (4) and «„Fundstück 318 …“» (7) had been split in two.
+- No line before the end shows or names what the end reveals: a «Karaffe Wasser» in the corner (4), «an der Kasse», «Ein König bezahlt aber trotzdem» before the bill (6).
+- Every added line is checked against what its speaker has already said and done: «Ich schwöre gar nichts» right after swearing (3), «zehn nach elf» after «Viertel nach elf» (7), a word explained («„Abgang“ kannte ich nur …») before anybody has said it (4).
+- Each double or form of the Language line stands in the text, and so does each answer a task or a scene counts on: «sich erheben / aufstehen» were only in an exercise (6), the three questions of the form had no answers (7).
