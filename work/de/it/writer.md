@@ -227,3 +227,11 @@ Report briefly: per lesson the lines and words, the checker output, any word the
 5. Check what a note says about word order against its own example: the preposition stands before the relative pronoun, never after.
 6. The Italian line agrees with what it stands for and says it as an Italian would: «die Sonnenbrille» is "gli occhiali", so "ce li hai sul naso"; «schon die ganze Zeit» is not "da tutto il tempo"; no "in fondo" or "leggera" added to fill (lessons 73, 75, 76).
 7. A «Completamento» is only for a form no scene contains: grep first («Stell dir vor» gives the dative «dir» in lesson 62).
+
+## Rules added after week 12
+
+1. The plan's facts and grammar words are not changed or dropped: Brentano invented the Loreley (he did not write down an old story), and «trotzdem», «außerdem», «sich freuen über», «selbst», «war» + participle each need a dialogue line.
+2. No line that only makes the count or seats a form: no weekend and coffee in a doctor's answer, no «Mit wem denn?» right after «mit ihnen», no order that the next line does not answer (lesson 79).
+3. «denn» in «Wie viel denn?» is the particle, not the conjunction "perché": a table of conjunctions quotes a real one, and every table quotation is copied with its capitals and every word, under the right lesson number.
+4. Every new noun of the dialogue gets article and plural, and every new verb its forms (lessons 78–83 lacked most of them).
+5. After the formal greeting and its comma the letter goes on with a small letter («vielen Dank»).
