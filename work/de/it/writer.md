@@ -245,3 +245,6 @@ Report briefly: per lesson the lines and words, the checker output, any word the
 2. In the passive the thing is the subject: «nichts» in «Es ist nichts gestohlen worden» and «etwas» in «Es wird etwas repariert» are never a "complemento oggetto"; a separable verb splits in the present and the Präteritum, not only in one of them.
 3. An added line gives away nothing the plan reveals later, and its times and places agree with the scene (lesson 88 told of the clean bathroom early; lesson 90 said "im Rathaus vielleicht?" inside the town hall).
 4. A comparison with an Italian sound or stress is said aloud first: «Theater» and "teatro" are stressed on the same syllable.
+5. In a table the number in brackets is always the lesson, never the line of the scene: a quotation of the revision itself has the revision's own number (lesson 91 had 1–16).
+6. In a passive lesson the Italian line is passive too ("viene messa in ordine", "vengo salvato", "si ripara sempre qualcosa"), not "la mette in ordine qualcuno" or "mi salvano".
+7. A note quotes the line that is there after the last change: «Damals war er ...», not an earlier «In diesem Moment war er ...» (lesson 87). The Perfekt passive is «ist» + participle + «worden», in that order.
