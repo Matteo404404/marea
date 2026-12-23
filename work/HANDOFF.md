@@ -12,8 +12,7 @@ index (MEMORY.md is loaded automatically) and only the files named below.
   example checked by script). Nine Italian lines of Foundation with «» instead of "..." put right.
   RUNNING: Mastery (v1.21.0): plan work/de/it/mastery.md, briefs mastery-writer.md and mastery-review.md, runner stage "de-it mastery".
   Every week is read whole by the coordinator, corrected, its rules added to work/de/it/mastery-writer.md, committed ("lessons N–M read
-  and corrected"): git log says how far. Facts to look up before their week: 29, 32, 41, 43, 47, 50, 51, 54, 62, 65, 76, 82, 93, 95, 96,
-  97; the dialect lines of 50–54 want a source or a native reader. After lesson 100: merge, book, Sonnet cohesion audit of the three
+  and corrected"): git log says how far. Facts to look up before their week: 50, 51, 54, 62, 65, 76, 82, 93, 95, 96, 97; the dialect lines of 50–54 want a source or a native reader. After lesson 100: merge, book, Sonnet cohesion audit of the three
   courses, LanguageTool on all stages; the introductions of the Foundation book (line 64) and of the Perfectionnement book must then say
   that Padronanza is ready.
 - v1.20.2 (2026-12-23): Italian→German Foundation, 100 lessons and the Italian book (41 grammar sections, 146 index topics, 1172 words,
