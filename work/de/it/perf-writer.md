@@ -269,3 +269,9 @@ Rules added after a week go below this line.
 - Decide who is who and what «Sie» means before writing: the chairman does not speak of «der Vorstand» as another man, and «Sie stehen auf meinem Salat» is said to her, not of the gnomes (55); robbers who fled do not then search the yard and «go back» (50).
 - An exercise uses only words first_seen.py finds: «Ausschuss», «Papierkram», «sehenswert», «füttern» had never been met (51, 53, 55).
 - A note says which way round a form stands: «Einem Nachbarn zufolge» has «zufolge» after its noun; the witness is «der Zeuge», the testimony is not (50, 53).
+- «dort», «er», «diesen ...» point to the thing named in the line just before: after a line on something else, name it again («Im Wald», 50; «Diesen Trichter» five lines after the funnel, 54).
+- Two lines in a row, or three in five, never open with the same subject («Der Direktor ... Der Direktor ... Der Direktor nickte», 52): give the next one a pronoun or another opening.
+- Clock times add up: a meeting from nine to twelve has no lunch before "after three hours" (52).
+- In an Italian story told in the passato remoto every verb of the frame is in it, the first and the last line too (52: "si riunirono", "prendemmo").
+- «Den nehmen wir» is a man: "questo lo prendiamo" (53).
+- An example used in one row of a table is not used again in the next: take an exercise of the lesson instead (56).
