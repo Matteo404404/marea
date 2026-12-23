@@ -246,3 +246,10 @@ Rules added after a week go below this line.
 - In a dialogue each new offer is tried against what that speaker said before: «Nur nicht um drei» after offering three to half past four, «Die Nummer habe ich schon» before knowing the name (11).
 - An idiom or fixed phrase is used with its own object and sense: «Den Kuchen muss man ihr lassen» for praise, «Kann man lassen» explained as «lassen» + infinitive (12, 8).
 - A revision story gives nobody a week's line that the story denies («Gar nicht mal so schlecht, hatte der Vater gesagt», who never had), and its notes hold no drafting remark («no wait, lesson 8 must hold?») (14).
+- A person in the story says what fits this evening, not a line of the week put in his mouth: «Hiermit kündige ich das Abendessen … fristlos» broke the rule that nobody is impolite (14). Nor does a revision repeat the gesture of the last one («sah an die Decke», 7 and 14).
+- When the German plays on a word (the «ihr» the son picks up), the Italian line must hold it too: "Che luce avete, qui" – "E perché «avete»?" (9). A colour, a shop or a dish with a speaking name is translated, never kept in German with a bracket (9).
+- One German word, one Italian word through lesson and revision: «irgendwann» "prima o poi", «demnächst» "prossimamente" (11, 14); the title.it and the line it comes from say the same (8, 12).
+- Every particle or form the block lists gets its note, also when it is one line in the text: «doch» and «halt» had none (9).
+- A thing keeps its nature: an alarm clock with batteries has no cable, one always set to the same hour was not «mehrfach neu gestellt» (13).
+- The polite form in Italian: "Lei" with a capital as a pronoun of its own ("Chiama Lei?", "a Lei"); "la", "le", "suo", "sua" small, but capital in a formal letter only if the whole letter does so (10, 11, 14).
+- Revision tables: the German words of the first column in «», whole sentences of the text without them; no example standing alone above a table, no added «Completamento» (7, 14).
