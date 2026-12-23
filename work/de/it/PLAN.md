@@ -52,7 +52,7 @@ From /home/plugga404/Documents/VS_files/personal/projects/marea:
 4. Book: content/de/appendix-foundation.it.txt by Opus after the merge (`python3 -I work/tools/appendix_draft.py . de/it foundation work/de/it/appendix-foundation` for forms.tsv and grammar.tsv; model content/nl/appendix-foundation.it.txt; registered in BUILTIN in src/appendix.rs; must pass builtin_appendices_match_their_lessons; check_de.py on it).
 5. Release v1.20.2 (work/HANDOFF.md, "Release steps"): with 100 lessons German appears in the app for Italian readers.
 
-## Perfectionnement (to v1.20.3)
+## Perfectionnement (to v1.20.3): DONE 2026-12-23
 
 1. Setup C (Opus), planned from the finished Foundation and from work/analysis/perf-allemand-01-27.md and perf-allemand-28-end.md: work/de/it/perfectionnement.md (70 lessons, B2 1–45, C1 46–70), work/de/it/perf-writer.md, the model work/de/it/perfectionnement/001.txt, stage "perfectionnement" in de-it.json (no figured lines: "figure" empty; "check" as in Foundation). Models of form: the same files in work/ru/it/.
 2. Weeks: `work/tools/addbase/resume.sh de-it perfectionnement`, checked each week as above.

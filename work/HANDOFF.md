@@ -6,19 +6,19 @@ index (MEMORY.md is loaded automatically) and only the files named below.
 ## Where things stand
 
 - Repo: /home/plugga404/Documents/VS_files/personal/projects/marea (GitHub Matteo404404/marea, branch main).
-- Last release: **v1.20.2** (2026-12-23): Italian→German Foundation, 100 lessons written from scratch (Haiku per week, Sonnet review,
-  every lesson read by the coordinator) and the Italian book content/de/appendix-foundation.it.txt by Opus (41 grammar sections, 146
-  index topics, 1172 words, 180 phrases, every quotation checked by script); its author found nine small faults in the lessons, fixed.
-  Two broken bold signs in Spanish 17 and Portuguese repaired. Perfectionnement: 70 lessons written, read and merged on 2026-12-23; its book next, then v1.20.3. Setup D done the same day (Opus):
-  work/de/it/mastery.md, mastery-writer.md, mastery-review.md, models 001–002, stage "mastery" in de-it.json; its weeks run with
-  "de-it mastery". Facts to look up before their week: 24, 29, 32, 41, 43, 47, 50, 51, 54, 62, 65, 76, 82, 93, 95, 96, 97; the dialect
-  lines of 50–54 want a source or a native reader. Perfectionnement in detail (v1.20.3): plan
-  work/de/it/perfectionnement.md, runner stage "de-it perfectionnement". Every week is read whole by the coordinator, corrected,
-  its rules added to work/de/it/perf-writer.md, committed ("lessons N–M read and corrected"): git log says how far. The facts of a
-  week are looked up before it is written. The findings of extra_checks.py on the other courses were read one by one on
-  2026-12-23: one was a real fault (French Perfectionnement 28, a wrong sentence number, corrected), the others are glosses and
-  declined forms. When it is out, the Foundation book's introduction must
-  stop saying that Perfezionamento is on its way.
+- Last release: **v1.20.3** (2026-12-23): Italian→German Perfectionnement, 70 lessons written from scratch (plan work/de/it/perfectionnement.md
+  by Opus, Haiku per week, Sonnet review, every lesson read and corrected by the coordinator, the facts looked up) and the Italian book
+  content/de/appendix-perfectionnement.it.txt by Opus (54 grammar chapters, 686 table rows, 153 index topics, 222 expressions, every
+  example checked by script). Nine Italian lines of Foundation with «» instead of "..." put right.
+  RUNNING: Mastery (v1.21.0): plan work/de/it/mastery.md, briefs mastery-writer.md and mastery-review.md, runner stage "de-it mastery".
+  Every week is read whole by the coordinator, corrected, its rules added to work/de/it/mastery-writer.md, committed ("lessons N–M read
+  and corrected"): git log says how far. Facts to look up before their week: 29, 32, 41, 43, 47, 50, 51, 54, 62, 65, 76, 82, 93, 95, 96,
+  97; the dialect lines of 50–54 want a source or a native reader. After lesson 100: merge, book, Sonnet cohesion audit of the three
+  courses, LanguageTool on all stages; the introductions of the Foundation book (line 64) and of the Perfectionnement book must then say
+  that Padronanza is ready.
+- v1.20.2 (2026-12-23): Italian→German Foundation, 100 lessons and the Italian book (41 grammar sections, 146 index topics, 1172 words,
+  180 phrases). The findings of extra_checks.py on the other courses were read one by one the same day: one was a real fault (French
+  Perfectionnement 28, a wrong sentence number, corrected), the others are glosses and declined forms.
 - v1.20.1 (2026-12-22): LanguageTool on every published course (en, es, fr, nl, pt and the Italian, Spanish and English
   sides; it has no Vietnamese): about 25 faults corrected, among them the Dutch diminutive «rekeningetje», taught as «rekeninkje» in
   Foundation 47 and 49 (checked on woordenlijst.org). Before it, v1.20.0 (same day): Italian→Russian complete (see 3d).
