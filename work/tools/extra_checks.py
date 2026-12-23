@@ -5,6 +5,7 @@ usage: python3 -I extra_checks.py <file>...
 - Chinese: pron has tone marks; the sentence has Han characters.
 - Any: a lesson title repeated in the same course; a dialogue line repeated in another lesson.
 - Any: a * without its pair; the plan's label "F:" left in a note.
+- Italian revisions: an empty line before section 1.
 - German for Italians: the three grammar terms the course does not use (desinenza, trapassato, dieresi).
 - Italian notes: a «quotation» beside "(frase N)", "lezione N, frase M" or "(Perfezionamento, lezione N)" that is not in
   the line or lesson named; an example under "Esempio della lezione N" (or "Esempio (lezione)") that is not in
@@ -126,6 +127,8 @@ for f in sys.argv[1:]:
                     problems.append(f"{at}: pinyin without tone marks: {pron}")
 for at, num, stage, b in blocks:
     problems += [f"{at}: {r}" for r in references(num, stage, b, lessons)]
+    if re.search(r"(?m)^kind: revision", b) and re.search(r"(?m)^notes\.it:\n.+\n1\. ", b):
+        problems.append(f"{at}: no empty line between the opening sentence and section 1")
     part = ""
     for l in b.splitlines():  # an unclosed * prints the stress sign itself, and the wrong syllable in bold
         part = l if re.match(r"[a-z]", l) else part
