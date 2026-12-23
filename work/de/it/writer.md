@@ -225,3 +225,5 @@ Report briefly: per lesson the lines and words, the checker output, any word the
 3. A dialogue between two people alternates f and m even when the plan says the same letter opens and ends (lesson 76 had seventeen «f»).
 4. A table example is copied from the dialogue with every word («dieses alte Zelt», «in Hamburg»), and every section item the plan names is there («was», «wer», «wo»).
 5. Check what a note says about word order against its own example: the preposition stands before the relative pronoun, never after.
+6. The Italian line agrees with what it stands for and says it as an Italian would: «die Sonnenbrille» is "gli occhiali", so "ce li hai sul naso"; «schon die ganze Zeit» is not "da tutto il tempo"; no "in fondo" or "leggera" added to fill (lessons 73, 75, 76).
+7. A «Completamento» is only for a form no scene contains: grep first («Stell dir vor» gives the dative «dir» in lesson 62).
