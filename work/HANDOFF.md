@@ -6,7 +6,13 @@ index (MEMORY.md is loaded automatically) and only the files named below.
 ## Where things stand
 
 - Repo: /home/plugga404/Documents/VS_files/personal/projects/marea (GitHub Matteo404404/marea, branch main).
-- Last release: **v1.20.1** (2026-12-22): LanguageTool on every published course (en, es, fr, nl, pt and the Italian, Spanish and English
+- Last release: **v1.20.2** (2026-12-23): Italian→German Foundation, 100 lessons written from scratch (Haiku per week, Sonnet review,
+  every lesson read by the coordinator) and the Italian book content/de/appendix-foundation.it.txt by Opus (41 grammar sections, 146
+  index topics, 1172 words, 180 phrases, every quotation checked by script); its author found nine small faults in the lessons, fixed.
+  Two broken bold signs in Spanish 17 and Portuguese repaired. NEXT: Perfectionnement (v1.20.3): brief work/de/it/setup-c-prompt.md,
+  plan work/de/it/perfectionnement.md, then its weeks with the runner. When it is out, the Foundation book's introduction must
+  stop saying that Perfezionamento is on its way.
+- v1.20.1 (2026-12-22): LanguageTool on every published course (en, es, fr, nl, pt and the Italian, Spanish and English
   sides; it has no Vietnamese): about 25 faults corrected, among them the Dutch diminutive «rekeningetje», taught as «rekeninkje» in
   Foundation 47 and 49 (checked on woordenlijst.org). Before it, v1.20.0 (same day): Italian→Russian complete (see 3d).
   Done pairs, 12 of 24: it→en, es→vi, it→nl, en→es, it→pt, es→fr, it→fr, it→es, en→fr, en→nl, en→vi, it→ru.

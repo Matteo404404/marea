@@ -39,7 +39,7 @@ From /home/plugga404/Documents/VS_files/personal/projects/marea:
 
 3. To hear when a week is done: `work/tools/addbase/watch.sh de-it-foundation de-it.json`
 
-## Foundation (to v1.20.2)
+## Foundation (to v1.20.2): DONE 2026-12-23
 
 1. Per week: Haiku writes the new files from the plan's blocks; Sonnet reviews by REVIEW.md and adds "Rules added after week N" to writer.md; the gate: figure_de.py `--write`, `marea --check` "ok, 1 lessons" for every file, check_de.py prints nothing, the Italian leak regex; one Sonnet fix if it fails; then commit and push.
 2. The coordinator checks every week (work/HANDOFF.md, "My job each week"), starting from `work/tools/addbase/week.sh de-it foundation N`:
