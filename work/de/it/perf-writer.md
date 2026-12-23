@@ -229,3 +229,10 @@ Rules added after a week go below this line.
 - The other speaker's blindness is the joke: no line says to his face what the finale reveals (24: "your phone call cannot be missed" in line 1).
 - The revision opens with one or two lines about that very week, never with "Sei lezioni ... Prendi una sezione alla volta, e leggi ad alta voce" (7, 14, 21, 28).
 - The Italian title and names of an `it:` line are Italian a person would write on that very notice, menu or sign (26: "Bella coabitazione cerca coinquilini").
+
+## Rules added after week 5
+- Never give away the finale, not even in a note or a helpful line (29: «für fast alles einen Termin, auch für ein Wildschwein»; 31: «die Akten» named again after the message had lost the noun, «die Pflanzen» in a note).
+- Hours and order of events agree with the headline (29: the boar spent the night there, so it came in the evening, not «am frühen Morgen»; 34: the arrow is on the bow before the shot, not after).
+- A real person gets no invented line, feeling or judgement to fill the count (33: «man hörte ihn gern», «ihm war nicht wohl dabei», «niemand fragte weiter»).
+- A report's indirect question or order is explained by what stands last, the verb, not «la domanda va in fondo» (31); and every form of the Grammar field stands in a line (29: «es gebe»; 32: «-lein», «-erl», «nagelneu»; 34: «fast»).
+- Exercises say what a German says: a price does not get «billiger», rain does not «aufhalten» children at home, «hoffen» does not report with Konjunktiv I on its own (29, 30, 33).
