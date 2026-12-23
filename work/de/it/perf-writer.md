@@ -217,3 +217,4 @@ Rules added after a week go below this line.
 - Everything the finale or a later line names has been introduced (16: the prize, a sausage, was missing before «schnitt den Preis in der Mitte durch»).
 - An idiom is explained with its real sense, checked on the idiom whole (16: «sich die Butter nicht vom Brot nehmen lassen» is not "losing one's bread"; «sauer» also means "arrabbiato").
 - A grammar note is tried on the very line: which word is first, where the subject is, which ending (15: after «eines» the adjective has «-en», not a strong ending; 19: «lässt sich das Modell» has the subject behind the verb).
+- One speaker's orders agree from line to line (17: "don't move at all", then "come down slowly"), and a sentence that follows another has a link with it (17: "it is warm inside. Only my back hurts").
