@@ -66,6 +66,8 @@ From /home/plugga404/Documents/VS_files/personal/projects/marea:
 4. Cohesion audit of the three courses: references across courses, one Italian term per grammar point in the lessons and the books, no scene, character or last line used twice, the length curves joined; LanguageTool on all three stages (`python3 -I work/tools/lt_check.py ~/.local/share/marea-german/LanguageTool-6.6 de it foundation perfectionnement mastery`). Fixes in place, then `cargo test --release --locked`.
 5. Release v1.21.0: German for Italians complete, all three courses.
 
-## Culture facts checked with a source (2026-12-23, lessons 1-77)
+## Culture facts checked with a source (2026-12-23, lessons 1-91)
 
 Web search, no correction needed: Fischmarkt 1703 (hamburg.de), Spaghettieis, Mannheim 1969, Fontanella "secondo la versione più diffusa" because a rival claim exists (dpa), electronic sick note 2023 (TK, IHK), Schildbürger 1598, the second edition of the Lalebuch of 1597 (Wikipedia), Erdäpfel and Marillen in the EU protocol of 1995 (RIS, Der Standard), Melitta Bentz 1908 (DPMA), Hansaplast 1922 (Beiersdorf), marks changed with no time limit at 1.95583 (Bundesbank), the Dassler split of 1948, Adidas registered on 18 August 1949 (adidas-group.com). The other culture notes carry general knowledge, not looked up.
+
+Lessons 78-91, no correction needed: Loreley 132 m, Brentano 1801 and Heine 1824 (some sources say 1800 and 1823), Cologne Cathedral 1248, 1322, 1842, 1880, tallest building until the Washington Monument of 1884, the crane on the south tower (koelner-dom.de, Structurae, Wikipedia). The end of the works is given as 1473 for the tower and 1560 for the rest: "Im 16. Jahrhundert wurde nicht mehr gebaut" stays. Deposit: 25 cents on throwaway, 8 or 15 on refillable (Verbraucherzentrale).
