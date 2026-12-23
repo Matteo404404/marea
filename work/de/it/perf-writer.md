@@ -236,3 +236,7 @@ Rules added after a week go below this line.
 - A real person gets no invented line, feeling or judgement to fill the count (33: «man hörte ihn gern», «ihm war nicht wohl dabei», «niemand fragte weiter»).
 - A report's indirect question or order is explained by what stands last, the verb, not «la domanda va in fondo» (31); and every form of the Grammar field stands in a line (29: «es gebe»; 32: «-lein», «-erl», «nagelneu»; 34: «fast»).
 - Exercises say what a German says: a price does not get «billiger», rain does not «aufhalten» children at home, «hoffen» does not report with Konjunktiv I on its own (29, 30, 33).
+- Reported speech in Italian: "dice di aver pensato" when one reports about oneself; the conditional of the press only for what others are said to have done ("sarebbe entrato") (29: "dicono che avrebbero pensato").
+- A text about words may quote them in its Italian lines, "-le", "-chen", in "..."; never go round them ("un terzo suffisso", "la parola locale per pacchetto") (32).
+- Things are named with the word of their world: Tell has a crossbow, so the arrow is "sulla balestra" (34).
+- The expression list gives the dictionary form, «jemanden aufhalten», not the words of the line, «hielt ihn auf» (30).

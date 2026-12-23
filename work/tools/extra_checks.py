@@ -7,8 +7,8 @@ usage: python3 -I extra_checks.py <file>...
 - Any: a * without its pair; the plan's label "F:" left in a note.
 - German for Italians: the three grammar terms the course does not use (desinenza, trapassato, dieresi).
 - Italian notes: a «quotation» beside "(frase N)", "lezione N, frase M" or "(Perfezionamento, lezione N)" that is not in
-  the line or lesson named; an example under "Esempio della lezione N" that is not in lesson N. Lessons that are not
-  among the files are not looked at.
+  the line or lesson named; an example under "Esempio della lezione N" (or "Esempio (lezione)") that is not in
+  lesson N. Lessons that are not among the files are not looked at.
 """
 import re
 import sys
@@ -68,13 +68,16 @@ def references(num, stage, block, lessons):
     example = None  # the lesson a revision table takes its last column from
     for line in notes[1].split("\n") if notes else []:
         found = []
-        head = re.search(r"Esempio della lezione (\d+) *\|\s*$", line)
+        head = re.search(r"Esempio (?:della lezione (\d+)|(\(lezione\))) *\|\s*$", line)
         if head or not line.startswith("|"):
-            example = head and head[1]
+            example = head and (head[1] or head[2])
         elif example and re.search(r"\w", line):
-            for cell in re.sub(r"\(lezione \d+[^)]*\)", "", line.strip("| ").split("|")[-1]).split(";"):
-                if text(stage, example) and letters(cell) not in text(stage, example):
-                    yield f"the table's example is not in {stage} {example}: {cell.strip()[:90]}"
+            last = line.strip("| ").split("|")[-1]
+            own = re.search(r"\((\d+)\)\s*$", last)  # "Esempio (lezione)": each row names its lesson
+            n = own[1] if own else example
+            for cell in re.sub(r"\((?:lezione )?\d+[^)]*\)", "", last).split(";"):
+                if text(stage, n) and letters(cell) not in text(stage, n):
+                    yield f"the table's example is not in {stage} {n}: {cell.strip()[:90]}"
         row = re.search(r"lezione (\d+), fras[ei] ([\d–, e]+)", line) if line.startswith("|") else None
         if row:
             found.append((re.findall(r"«([^»]+)»", line), any, stage, row[1], numbers(row[2])))
