@@ -14,11 +14,10 @@ index (MEMORY.md is loaded automatically) and only the files named below.
   Perfectionnement → v1.20.3, Mastery + audit → v1.21.0. Setup A (key, figure tool, dictionary check) and setup B (plan, briefs,
   runner config, the two model lessons) done 2026-12-22 (see 3e and work/de/it/PLAN.md, with the commands to start).
   **GO (user, 2026-12-23: "vai col tedesco, full auto fino a mastery compreso")**: full auto to v1.21.0.
-  **PAUSED (user, 2026-12-23: "Stop poi ti dico quando riprendere")**: Foundation 1-63 written, reviewed, read by the coordinator and
-  pushed (weeks 1-9). Week 10 (64-70) is written by Haiku but not reviewed: its files are only in the working tree, uncommitted, and
-  the state file says "reviewing", so the runner restarts from the Sonnet review. Runner, timer and guard stage are off. To resume, on the
-  user's word: `echo "de-it foundation" > ~/.config/marea-guard-stage`, `systemctl --user enable --now marea-guard.timer`,
-  `systemctl --user start --no-block marea-guard.service`; then watch.sh and the weekly reading as before. Notes on the two German Assimil books are
+  Paused and resumed by the user on 2026-12-23 after week 9 (1-63 done). It runs inside marea-guard.service, guard stage
+  "de-it foundation"; to pause: `systemctl --user disable --now marea-guard.timer`, `systemctl --user stop marea-guard.service` and an
+  empty ~/.config/marea-guard-stage; to resume: write the stage there, `systemctl --user enable --now marea-guard.timer`,
+  `systemctl --user start --no-block marea-guard.service`. Notes on the two German Assimil books are
   complete: work/analysis/german-ease-*.md (100 lessons), perf-allemand-*.md (56).
 - v1.18.1 (2026-12-15, user: "full rebrand to marea and total forget"): Marea is the only name. A Mac bundle
   still called by the old name (updated from before the rename) becomes Marea.app at start (src/update.rs
