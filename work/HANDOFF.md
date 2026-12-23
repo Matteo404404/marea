@@ -12,8 +12,9 @@ index (MEMORY.md is loaded automatically) and only the files named below.
   Two broken bold signs in Spanish 17 and Portuguese repaired. RUNNING: Perfectionnement (v1.20.3): plan
   work/de/it/perfectionnement.md, runner stage "de-it perfectionnement". Every week is read whole by the coordinator, corrected,
   its rules added to work/de/it/perf-writer.md, committed ("lessons N–M read and corrected"): git log says how far. The facts of a
-  week are looked up before it is written. Before v1.21.0: read the findings of extra_checks.py on the Russian, French and Dutch
-  courses (it now reads notes past "Completamento:" and compares the examples of revision tables), and correct the real ones. When it is out, the Foundation book's introduction must
+  week are looked up before it is written. The findings of extra_checks.py on the other courses were read one by one on
+  2026-12-23: one was a real fault (French Perfectionnement 28, a wrong sentence number, corrected), the others are glosses and
+  declined forms. When it is out, the Foundation book's introduction must
   stop saying that Perfezionamento is on its way.
 - v1.20.1 (2026-12-22): LanguageTool on every published course (en, es, fr, nl, pt and the Italian, Spanish and English
   sides; it has no Vietnamese): about 25 faults corrected, among them the Dutch diminutive «rekeningetje», taught as «rekeninkje» in
