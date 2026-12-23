@@ -238,3 +238,10 @@ Report briefly: per lesson the lines and words, the checker output, any word the
 6. Never more than eight notes, in an ordinary lesson: lessons 79 and 80 had eleven and twelve. Join two points on the same line or the next one in one note.
 7. A revision's scene is read as a story: what the traveller says must lead to the last line (chocolate put in the boot, the officer opens the boot, it has melted: lesson 84).
 8. In an Italian line «dopo aver» needs the same subject as the main clause: «Nachdem ich ... gebacken hatte, hat Opa ...» is "dopo che avevo fatto ..., il nonno ..." (lesson 83).
+
+## Rules added after week 13
+
+1. The plan's scene is kept word for word in a revision too: lesson 91 had swapped «gestrichen», «eingeladen», «geliefert», «Band», «Mitte», «Hälfte» and «nächstes Jahr» for other words; its new words go in the intro of the notes.
+2. In the passive the thing is the subject: «nichts» in «Es ist nichts gestohlen worden» and «etwas» in «Es wird etwas repariert» are never a "complemento oggetto"; a separable verb splits in the present and the Präteritum, not only in one of them.
+3. An added line gives away nothing the plan reveals later, and its times and places agree with the scene (lesson 88 told of the clean bathroom early; lesson 90 said "im Rathaus vielleicht?" inside the town hall).
+4. A comparison with an Italian sound or stress is said aloud first: «Theater» and "teatro" are stressed on the same syllable.
