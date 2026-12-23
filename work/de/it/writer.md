@@ -205,3 +205,5 @@ Report briefly: per lesson the lines and words, the checker output, any word the
 2. A revision keeps the plan's scene, words and last line (lesson 63 had swapped the pumpkin and the donkey for an apple and a dog); its new words are listed in the intro of the notes.
 3. A line added around the plan's twist must not break its logic: no boast between «niemand etwas gesehen» and «so dunkel» (lesson 58), no «Die Preise kann ich mir nicht vorstellen» after someone has read them (lesson 62).
 4. A revision table has every item the plan's section names («gut, viel, gern, hoch, nah», all five participle families).
+5. The plan's labels never reach the lesson: «F:» in the plan means a false friend, in the note write the warning in words. The two dots are «l'Umlaut», never «la dieresi».
+6. A question's courtesy goes where an Italian puts it ("quante persone vivono in casa sua?", not "quante persone vivono, per favore, nella sua casa?").
