@@ -246,3 +246,8 @@ Rules added after a week go below this line.
 - An added line must not change what a plan sentence means (38: making the evening Silvester, although «beleidigt, wegen Silvester» speaks of a past one).
 - Every added line says something that makes sense and follows the one before: no film never mentioned, no general remark with no object (37: «Die Handlung des Films»; 40: «Solche Dinge sind selten bewiesen worden»; 41: «haben wir das nie verstanden»).
 - A revision table holds every item the plan names, in the columns it names, and a modal's example has the sense of its row (42: «muss» and «dürfte» left out of the scale, no past column, «wolle» of a wish given for «will» of a claim).
+- The Italian word for a thing is the Italian one, and the same through the course: "marzapane", never "marzipan" (39, against 18); a pronoun agrees with the Italian noun: "i raggi ... li chiamò" (40).
+- When a joke hangs on the word order, the Italian line leaves its own verb for the end too (41: "Che lei a me ... un bicchiere d'acqua ... porti!").
+- The expression list follows the order of the lines and gives each idiom with its verb in the infinitive: «auf der Hand liegen» (37). A list in a revision has no "- " before its lines (42).
+- A note never says a sense "is not to be confused" with another sense of the same verb: it lists both (37: «streichen» = tinteggiare, spalmare, cancellare).
+- "geboren" takes «wurde» and «ist» alike: never a blank there (42).
