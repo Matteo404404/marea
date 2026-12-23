@@ -195,3 +195,6 @@ Report briefly: per lesson the lines and words, the checker output, any word the
 3. Two speakers never share one letter of `voices:` for a whole text (lesson 52 had seventeen «f»).
 4. No line added only to seat a listed word: «Das Zelt ist nicht zum Lachen» is not German, and nobody tells a person who is not laughing to stop.
 5. A revision table of endings gives every gender and the plural for all four cases, and the possessive table every person.
+6. The ending of a word is always "la finale" («-en»), never "la desinenza": one Italian term for each thing in the whole course.
+7. «denn» in a question stands before a noun subject: «Wo ist denn dein Heft?», not «Wo ist dein Heft denn?» (after a pronoun: «Was macht ihr denn?»).
+8. A note quotes the line as it now stands: after changing a dialogue line, change its quotation in the notes too (lessons 51, 54).
