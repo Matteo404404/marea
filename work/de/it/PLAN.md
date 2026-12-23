@@ -1,6 +1,8 @@
 # Italian→German: the pipeline to v1.21.0
 
 > **GO (user, 2026-12-23: "vai col tedesco, full auto fino a mastery compreso")**: full auto through the three courses, their books and releases, to v1.21.0. The weeks stay in order, each one checked by the coordinator.
+>
+> **PAUSED (user, 2026-12-23)** after week 9: 1-63 done, 64-70 written but not reviewed. Nothing runs until the user says to resume; how to resume is in work/HANDOFF.md, "Where things stand".
 
 A new target written from scratch for Italian speakers. The course has only the Italian base. Foundation → v1.20.2, Perfectionnement → v1.20.3, Mastery + cohesion audit → v1.21.0.
 
