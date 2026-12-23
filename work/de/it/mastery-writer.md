@@ -238,3 +238,11 @@ Rules added after a week go below this line.
 - Where German «ihr / sein» is clear, Italian "suo" may not be: "gli occhi di lei", "il petto di lui" (5). The tense of a story stays the same in the Italian: passato remoto beside imperfetto, no passato prossimo in between (4, 5).
 - In a revision, a table of pairs shows the pair side by side, both whole sentences (what is said, what is written), not one half with its gloss (7).
 - A note counts right or does not count: «drei Wörter» for four, «fünf Wörter» for six (4, 5). Italian articles before a German word follow its sound: "l'«aufstehen» solenne".
+
+## Rules added after week 2
+
+- A deadpan answer still answers its own review and contradicts nothing: ask what the line claims and whether it can follow: «nicht zuständig» then «hat sich entschuldigt», a photographer below who makes a path look flat, mushrooms «informiert» about plans (10).
+- A count that the plan's scene fixes holds in every added line: the «empty fridge» got milk and eggs, four seats became three (9); «mit sofortiger Wirkung» then ending at the next ring (13).
+- In a dialogue each new offer is tried against what that speaker said before: «Nur nicht um drei» after offering three to half past four, «Die Nummer habe ich schon» before knowing the name (11).
+- An idiom or fixed phrase is used with its own object and sense: «Den Kuchen muss man ihr lassen» for praise, «Kann man lassen» explained as «lassen» + infinitive (12, 8).
+- A revision story gives nobody a week's line that the story denies («Gar nicht mal so schlecht, hatte der Vater gesagt», who never had), and its notes hold no drafting remark («no wait, lesson 8 must hold?») (14).
