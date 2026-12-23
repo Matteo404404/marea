@@ -263,3 +263,9 @@ Rules added after a week go below this line.
 - A colour verb with a new sense is one word: «blaumachen», «schwarzfahren», «rotsehen» (45).
 - A place in a story is used once: whoever sits on a bench at the start does not find somebody else on "the bench" later (45).
 - A revision table gives whole sentences, from the first capital to the full stop, also when the example is long; an exercise of the lesson serves when the line is too long (49).
+
+## Rules added after week 8
+- Two plan sentences that are question and answer, or set-up and reason, stay side by side: never a line between «... eingereicht hast» and «Und warum schreiben sie das nicht?», between «Braucht die Firma einen neuen Stuhl?» and «Es gab nämlich ...», or before the last line (51, 52, 55).
+- Decide who is who and what «Sie» means before writing: the chairman does not speak of «der Vorstand» as another man, and «Sie stehen auf meinem Salat» is said to her, not of the gnomes (55); robbers who fled do not then search the yard and «go back» (50).
+- An exercise uses only words first_seen.py finds: «Ausschuss», «Papierkram», «sehenswert», «füttern» had never been met (51, 53, 55).
+- A note says which way round a form stands: «Einem Nachbarn zufolge» has «zufolge» after its noun; the witness is «der Zeuge», the testimony is not (50, 53).
