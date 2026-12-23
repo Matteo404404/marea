@@ -65,3 +65,7 @@ From /home/plugga404/Documents/VS_files/personal/projects/marea:
 3. Merge, book content/de/appendix-mastery.it.txt.
 4. Cohesion audit of the three courses: references across courses, one Italian term per grammar point in the lessons and the books, no scene, character or last line used twice, the length curves joined; LanguageTool on all three stages (`python3 -I work/tools/lt_check.py ~/.local/share/marea-german/LanguageTool-6.6 de it foundation perfectionnement mastery`). Fixes in place, then `cargo test --release --locked`.
 5. Release v1.21.0: German for Italians complete, all three courses.
+
+## Culture facts checked with a source (2026-12-23, lessons 1-77)
+
+Web search, no correction needed: Fischmarkt 1703 (hamburg.de), Spaghettieis, Mannheim 1969, Fontanella "secondo la versione più diffusa" because a rival claim exists (dpa), electronic sick note 2023 (TK, IHK), Schildbürger 1598, the second edition of the Lalebuch of 1597 (Wikipedia), Erdäpfel and Marillen in the EU protocol of 1995 (RIS, Der Standard), Melitta Bentz 1908 (DPMA), Hansaplast 1922 (Beiersdorf), marks changed with no time limit at 1.95583 (Bundesbank), the Dassler split of 1948. Adidas in 1949 was not confirmed by this search. The other culture notes carry general knowledge, not looked up.
