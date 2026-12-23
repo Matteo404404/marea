@@ -235,3 +235,6 @@ Report briefly: per lesson the lines and words, the checker output, any word the
 3. «denn» in «Wie viel denn?» is the particle, not the conjunction "perché": a table of conjunctions quotes a real one, and every table quotation is copied with its capitals and every word, under the right lesson number.
 4. Every new noun of the dialogue gets article and plural, and every new verb its forms (lessons 78–83 lacked most of them).
 5. After the formal greeting and its comma the letter goes on with a small letter («vielen Dank»).
+6. Never more than eight notes, in an ordinary lesson: lessons 79 and 80 had eleven and twelve. Join two points on the same line or the next one in one note.
+7. A revision's scene is read as a story: what the traveller says must lead to the last line (chocolate put in the boot, the officer opens the boot, it has melted: lesson 84).
+8. In an Italian line «dopo aver» needs the same subject as the main clause: «Nachdem ich ... gebacken hatte, hat Opa ...» is "dopo che avevo fatto ..., il nonno ..." (lesson 83).
