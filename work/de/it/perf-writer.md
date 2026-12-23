@@ -287,3 +287,9 @@ Rules added after a week go below this line.
 - "un rospo in gola" is not «ein Frosch im Hals»: an Italian idiom that looks the same is checked for its sense first (59).
 - A blank is one word of the week's step, never the time or place beside it: «am Morgen [gelegt]», not «[am Morgen] [gelegt]» (57).
 - «der Bezirk» = distretto; «am Kanal», «an der Spree» = lungo il canale, lungo la Sprea (61).
+
+## Rules added after week 10
+- Added lines never split a plan sentence from the line that answers it, and each must make sense said after the one before (68: «Was? Das habe ich nie gesagt!» five lines after «Eben nicht! ...»; 65: «Das war Ihr Argument ... oder habe ich mich verhört?»; 66: «dann liest er die nächste Frage vor» when one word was left).
+- Check what a word is in its sentence before explaining it (64: in «steigt in Karlsbad ein Herr Möller in die Postkutsche» «ein» is the article, not the prefix of «einsteigen»).
+- In a disguise or twist text no helpful line or added word points at the solution (67: «Werkstatt» for a car; 65: «Sie sind doch derjenige, der jeden Abend als Erster einschläft» for a married couple).
+- A dictionary form in a note takes no "(frase N)"; only words copied from the line do (64–68, ten times).
