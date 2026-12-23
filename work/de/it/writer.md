@@ -187,3 +187,11 @@ Report briefly: per lesson the lines and words, the checker output, any word the
 3. A note gives a reason only if it is the real one: «ihn» is accusative because it is the object, not because of «legen»; «Dann geben Sie mir» is a request, not a plain statement.
 4. A grammar step the block lists as explained is given whole (all the reflexive pronouns, both verbs of each pair «stehen / stellen», every case row of a revision table, genitive too).
 5. Two people in a scene alternate f and m when the plan does not say they are alike; an ex2 Italian must rule out the near verb or participle («steht» or «liegt»).
+
+## Rules added after week 8
+
+1. A text the plan tells in the Perfekt stays in the Perfekt in every past sentence, not only in the plan's two quoted ones (lesson 51 slipped into the present).
+2. Before a time or clock twist, write down who knows what and which clock each line reads: no line may contradict it («Die stimmt bestimmt nicht» from the person who believes the clock).
+3. Two speakers never share one letter of `voices:` for a whole text (lesson 52 had seventeen «f»).
+4. No line added only to seat a listed word: «Das Zelt ist nicht zum Lachen» is not German, and nobody tells a person who is not laughing to stop.
+5. A revision table of endings gives every gender and the plural for all four cases, and the possessive table every person.
