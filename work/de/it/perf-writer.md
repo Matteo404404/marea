@@ -186,3 +186,10 @@ No git, no cargo, no PDF, no script of your own, nothing outside your own lesson
 Report briefly: for each lesson the lines, words and number of notes, and what the checks printed; every fact the plan marks "to check with a source" as you wrote it; any word or phrase you were not sure of; anything in the plan you changed or think is wrong (quote it).
 
 Rules added after a week go below this line.
+
+## Rules added after week 1
+- Test each reply against the two lines before it: who did what, and when, must not clash (3: «Bestimmt nicht ich» then «habe ich ihn hereingeschleppt»; 6: «seit Sie gegangen sind» before she had gone).
+- Say the case the verb wants in exercises too: warten auf + accusative (4, ex1: «hat uns gewartet» for «hat auf uns gewartet»).
+- A plan sentence in «» stays exact, no added word, and every listed form stands in the text (3: «immer übrig», «schlafen schon»; 4: no adjective in «-er»; 6: no «fände», «bliebe»).
+- What was before the story's past is in the pluperfect (5: «Sein Vater starb früh, und seither arbeitete er» → «war gestorben ... hatte gearbeitet»).
+- Notes follow the line order and claim no more than is true (2: order 3, 4, 6 ... 2; «ohne» does not forbid the article; the comma before «oder» is optional).
