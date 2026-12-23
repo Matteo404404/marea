@@ -198,3 +198,10 @@ Report briefly: per lesson the lines and words, the checker output, any word the
 6. The ending of a word is always "la finale" («-en»), never "la desinenza": one Italian term for each thing in the whole course.
 7. «denn» in a question stands before a noun subject: «Wo ist denn dein Heft?», not «Wo ist dein Heft denn?» (after a pronoun: «Was macht ihr denn?»).
 8. A note quotes the line as it now stands: after changing a dialogue line, change its quotation in the notes too (lessons 51, 54).
+
+## Rules added after week 9
+
+1. A tense the plan brings later stays out: before lesson 64 no «kosteten», write «haben ... gekostet» as the plan does.
+2. A revision keeps the plan's scene, words and last line (lesson 63 had swapped the pumpkin and the donkey for an apple and a dog); its new words are listed in the intro of the notes.
+3. A line added around the plan's twist must not break its logic: no boast between «niemand etwas gesehen» and «so dunkel» (lesson 58), no «Die Preise kann ich mir nicht vorstellen» after someone has read them (lesson 62).
+4. A revision table has every item the plan's section names («gut, viel, gern, hoch, nah», all five participle families).
