@@ -40,7 +40,7 @@ Levels: B2 1–45, C1 46–70.
 - A verb comes with its forms: «ausgehen, ging aus, ist ausgegangen», and with the present first when its vowel changes: «fahren, fährt, fuhr, ist gefahren». A separable verb is written in one word, as in the dictionary, with an example that shows the prefix at the end. A reflexive verb: «sich irren, irrte sich, hat sich geirrt».
 - Never state a gender, a plural, an auxiliary or a verb form from memory: `python3 -I work/tools/check_de.py --say Schild ausgehen` gives them.
 - A wrong form is shown only right after "non" or "mai": non «wegen den Regen». Anywhere else the checker takes it for a mistake, and so does the learner.
-- One Italian term for each thing in the whole course: "la finale" of a word, never "la desinenza"; "l'Umlaut", never "la dieresi"; nominativo, accusativo, dativo, genitivo; verbo separabile; participio; frase principale, frase secondaria. «Perfekt», «Präteritum», «Konjunktiv I», «Konjunktiv II» keep their German names, in «».
+- One Italian term for each thing in the whole course: "il piuccheperfetto" (never "il trapassato"); "la finale" of a word, never "la desinenza"; "l'Umlaut", never "la dieresi"; nominativo, accusativo, dativo, genitivo; verbo separabile; participio; frase principale, frase secondaria. «Perfekt», «Präteritum», «Konjunktiv I», «Konjunktiv II» keep their German names, in «».
 - The first course is "Fondamenti", never "Foundation"; this one is "questo corso"; the third is "Padronanza".
 - Apostrophes are straight ('), in German contractions too (geht's); a name in the genitive has none (Peters Haus).
 
