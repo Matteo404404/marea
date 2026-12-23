@@ -282,3 +282,8 @@ Rules added after a week go below this line.
 - The word of the finale is nowhere before it, and a figure lesson adds no habit or place the block does not give (61: «man kennt sie als Berliner»; 57: «hatte sie alle selbst gezeichnet», «starb sie in Amsterdam»).
 - Every form of the Grammar field is counted word by word against the lines (60: «auch wenn»; 61: «mehrere»; 62: «gedenken», «sicher sein»).
 - A note says only what the line shows: «sämtliche» with no adjective behind it is no example of the ending, «aufbinden» is not «binden», and an article quoted gets the right reason (61, 59, 58: «den Klaus» answers «wen»).
+- An empty line stands between the opening sentence of a revision and its section "1." (49, 56, 63: it was missing three times).
+- When the joke of the finale rests on a German idiom, the Italian line gives the literal sense in a bracket, or the reader of the Italian cannot laugh (59: "Ha avuto proprio fortuna (ha avuto un maiale)!").
+- "un rospo in gola" is not «ein Frosch im Hals»: an Italian idiom that looks the same is checked for its sense first (59).
+- A blank is one word of the week's step, never the time or place beside it: «am Morgen [gelegt]», not «[am Morgen] [gelegt]» (57).
+- «der Bezirk» = distretto; «am Kanal», «an der Spree» = lungo il canale, lungo la Sprea (61).

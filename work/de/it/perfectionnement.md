@@ -650,7 +650,7 @@ In this file every bullet is one line, never wrapped, so that `python3 -I work/t
 - Culture: pigs of marzipan bring luck on New Year's Eve.
 - Refs: Fondamenti 65 («die Tierärztin»), 86 («begraben»), 97 («wach»), 27, 56 (animals); 32 (strengthening compounds), 13 (Eulenspiegel takes words literally), 39 («das Marzipan»), 31 (Konjunktiv I).
 
-### 60 · C1 · dialogue · 26 lines · ~320 words · Bitte wenden! (Fate inversione!)
+### 60 · C1 · dialogue · 26 lines · ~320 words · Bitte wenden! (Faccia inversione!)
 - Scene (a car in the rain, a man who knows better, and the voice of the navigator): m: «Ich brauche dich nicht. Ich kenne die Strecke.» f: «Wohin Sie auch fahren, ich finde den Weg. In zweihundert Metern links abbiegen.» m: «Ich fahre geradeaus, egal was du sagst.» f: «Bitte wenden.» m: «Wer auch immer dich gebaut hat, war noch nie in dieser Gegend.» f: «Wie Sie wollen. Die Straße endet in achthundert Metern.» m: «Selbst wenn sie enden würde, käme ich weiter.» f: «Was auch passiert: Bitte bleiben Sie ruhig.» m: «Ich bin ruhig!» f: «So schön die Aussicht auch ist: Das ist ein Fluss.» m: «Das ist eine Abkürzung.» f: «Wie oft ich es auch sage, Sie hören nicht zu.» f: «Bitte steigen Sie aus, solange es noch geht.» m: «Na wunderbar. Nasse Füße! Und was jetzt?»
 - Voices: m opens, f ends.
 - Last line: «Sie haben Ihr Ziel erreicht. Welches auch immer es war.»
