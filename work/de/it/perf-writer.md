@@ -258,3 +258,8 @@ Rules added after a week go below this line.
 - A word of one country stays in the mouth of its speaker: the guest from Hamburg says «Fahrrad» and «Straßenbahn», only the caretaker says «Velo» and «das Tram», neuter (47: «mit dem Velo», «mit dem Tram ... Wie oft fährt der?»).
 - Before writing, count the Words and Grammar fields against the lines, every item (45: «krankschreiben», «sich totlachen» missing; 43: the ninetieth birthday never said).
 - An exercise must be a sentence with a sense of its own and use this week's step (47: «es sei denn, du fährst zu schnell»; 44, 45: blanks on «hat», «gehört», «geschickt»).
+- When a text is about a German word itself (46, 48), the `it:` line keeps the word in "..." with its sense in a plain bracket: 'Un "Ohrwurm" (verme dell'orecchio) è una canzone ...'. It is the one exception to "no German in an it: line".
+- "worüber lacht" is "di cui ride", never "se ne ride" (43); "ob ihm etwas fehlt" is "se ha qualcosa, se sta male" (44); an adverb of degree stays: "am liebsten" = "preferisce" (43).
+- A colour verb with a new sense is one word: «blaumachen», «schwarzfahren», «rotsehen» (45).
+- A place in a story is used once: whoever sits on a bench at the start does not find somebody else on "the bench" later (45).
+- A revision table gives whole sentences, from the first capital to the full stop, also when the example is long; an exercise of the lesson serves when the line is too long (49).
