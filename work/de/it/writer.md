@@ -207,3 +207,10 @@ Report briefly: per lesson the lines and words, the checker output, any word the
 4. A revision table has every item the plan's section names («gut, viel, gern, hoch, nah», all five participle families).
 5. The plan's labels never reach the lesson: «F:» in the plan means a false friend, in the note write the warning in words. The two dots are «l'Umlaut», never «la dieresi».
 6. A question's courtesy goes where an Italian puts it ("quante persone vivono in casa sua?", not "quante persone vivono, per favore, nella sua casa?").
+
+## Rules added after week 10
+
+1. An added line brings no new fact that can be false or that the plan leaves open: no «nur zwei Firmen» in a real town, no invented tables or head counts in a true story (lesson 64); a story introduces its people by name before using the name.
+2. Follow who buys, says and does what: an Austrian says «Paradeiser» also when speaking of another customer (lesson 67), and «dort» must point to the right room (lesson 68).
+3. An Italian line translates a German word the scene is about by the word itself: when the point is «Paradeiser» against «Tomaten», "pomodori" for both loses it (lesson 67).
+4. A table's claim about what "no scene contains" is checked with grep over all dialogues («gekommen», «gesehen», «gestanden» were there), and a photo album is not «das Buch» (lesson 70).
