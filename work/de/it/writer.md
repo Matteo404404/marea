@@ -214,3 +214,6 @@ Report briefly: per lesson the lines and words, the checker output, any word the
 2. Follow who buys, says and does what: an Austrian says «Paradeiser» also when speaking of another customer (lesson 67), and «dort» must point to the right room (lesson 68).
 3. An Italian line translates a German word the scene is about by the word itself: when the point is «Paradeiser» against «Tomaten», "pomodori" for both loses it (lesson 67).
 4. A table's claim about what "no scene contains" is checked with grep over all dialogues («gekommen», «gesehen», «gestanden» were there), and a photo album is not «das Buch» (lesson 70).
+5. The Italian shows the grammar the lesson teaches when Italian has it: «damit du anrufen kannst» is "perché potessi chiamare tu", not "così puoi chiamare tu". An Italian word in a note stands in "...", never in «» ("di", not «di»).
+6. A lesson number after a word is checked with grep for that meaning: «weiß» (bianco) is lesson 18, «weiß» (so) lesson 31.
+7. A table holds only what its title says: «das Telefon» and «das Gesicht» do not belong among the adjectives used as nouns.
