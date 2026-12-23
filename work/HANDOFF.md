@@ -9,8 +9,10 @@ index (MEMORY.md is loaded automatically) and only the files named below.
 - Last release: **v1.20.2** (2026-12-23): Italian→German Foundation, 100 lessons written from scratch (Haiku per week, Sonnet review,
   every lesson read by the coordinator) and the Italian book content/de/appendix-foundation.it.txt by Opus (41 grammar sections, 146
   index topics, 1172 words, 180 phrases, every quotation checked by script); its author found nine small faults in the lessons, fixed.
-  Two broken bold signs in Spanish 17 and Portuguese repaired. Perfectionnement: 70 lessons written, read and merged on 2026-12-23; its book next, then v1.20.3. In parallel setup D
-  (work/de/it/setup-d-prompt.md, Opus): plan and briefs of Mastery. Perfectionnement in detail (v1.20.3): plan
+  Two broken bold signs in Spanish 17 and Portuguese repaired. Perfectionnement: 70 lessons written, read and merged on 2026-12-23; its book next, then v1.20.3. Setup D done the same day (Opus):
+  work/de/it/mastery.md, mastery-writer.md, mastery-review.md, models 001–002, stage "mastery" in de-it.json; its weeks run with
+  "de-it mastery". Facts to look up before their week: 24, 29, 32, 41, 43, 47, 50, 51, 54, 62, 65, 76, 82, 93, 95, 96, 97; the dialect
+  lines of 50–54 want a source or a native reader. Perfectionnement in detail (v1.20.3): plan
   work/de/it/perfectionnement.md, runner stage "de-it perfectionnement". Every week is read whole by the coordinator, corrected,
   its rules added to work/de/it/perf-writer.md, committed ("lessons N–M read and corrected"): git log says how far. The facts of a
   week are looked up before it is written. The findings of extra_checks.py on the other courses were read one by one on

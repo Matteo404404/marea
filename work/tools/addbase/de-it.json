@@ -125,6 +125,77 @@
    "check": "python3 -I work/tools/check_de.py FILES",
    "review": "You review week WEEK (lessons A–B, files work/de/it/perfectionnement/FA.txt to FB.txt) of the German Perfectionnement course for Italian speakers in the repository REPO, where a Haiku writer has just written these NEW lessons from the plan work/de/it/perfectionnement.md (the blocks of lessons A–B). The brief is work/de/it/perf-writer.md. Follow work/de/it/perf-review.md exactly; in it, <first>–<last> is A–B and <week> is WEEK. Read every German line, one by one, for the faults no tool sees, first of all the case the verb wants and the place of the verb, and say so in the report for each lesson, as perf-review.md asks. Append your rules to work/de/it/perf-writer.md, never to writer.md. These are new files: there is no earlier version to compare with in git, so read each file whole.",
    "fix": "In the repository REPO, the automatic gate failed for lessons A–B (new files work/de/it/perfectionnement/FA.txt to FB.txt) of the German Perfectionnement course for Italian speakers (brief work/de/it/perf-writer.md, plan work/de/it/perfectionnement.md, rules in work/de/it/perf-review.md). Fix exactly what it reports, editing only those files. A missing file means the lesson was not written: write it from its plan block, following the brief. If it reports another language in Italian lines: rewrite English (or French, Spanish) words in Italian. If check_de.py reports a gender, a plural, a case, an ending or a spelling: correct it (python3 -I work/tools/check_de.py --say Schild ausgehen gives a word's forms); a wrong form shown on purpose stands right after \"non\" or \"mai\". This course has no pron.it lines: never run figure_de.py. If you change a German line, correct the notes, tables and exercises that quote it. Then run python3 -I work/tools/check_de.py FILE (it must print nothing) and target/release/marea --check FILE on each file until it prints only \"ok, 1 lessons\". No git commands, no cargo. The gate said:\nWHY"
+  },
+  "mastery": {
+   "dir": "work/de/it/mastery",
+   "brief": "work/de/it/mastery-writer.md",
+   "weeks": [
+    [
+     3,
+     7
+    ],
+    [
+     8,
+     14
+    ],
+    [
+     15,
+     21
+    ],
+    [
+     22,
+     28
+    ],
+    [
+     29,
+     35
+    ],
+    [
+     36,
+     42
+    ],
+    [
+     43,
+     49
+    ],
+    [
+     50,
+     56
+    ],
+    [
+     57,
+     63
+    ],
+    [
+     64,
+     70
+    ],
+    [
+     71,
+     77
+    ],
+    [
+     78,
+     84
+    ],
+    [
+     85,
+     91
+    ],
+    [
+     92,
+     98
+    ],
+    [
+     99,
+     100
+    ]
+   ],
+   "writer": "You write lessons A–B (new files FA.txt to FB.txt in work/de/it/mastery/) of the German Mastery course for Italian speakers (standard German of Germany, levels C1 1–25 and C2 26–100; the only base is Italian), in the repository REPO. Each lesson is a new, original text written from its block in the plan work/de/it/mastery.md (the blocks of lessons A–B, in the plan's section for week WEEK, after the plan's opening sections and the thread table).\n\nYour full instructions are in work/de/it/mastery-writer.md: read it first and follow every rule, including everything it tells you to read and every section \"Rules added after week N\" at its end. It is complete in itself: you need no other brief. The models are work/de/it/mastery/001.txt (a text) and 002.txt (a dialogue); the finished lessons before yours (at least FP.txt to FPE.txt) show the voice and the format to match; point back to their notes, to Perfezionamento's (work/de/it/perfectionnement/) and to Foundation's (work/de/it/foundation/).\n\nCreate only work/de/it/mastery/FA.txt to FB.txt, one lesson per file, each starting with the lines course: de, stage: mastery, bases: it and a blank line. Keep the plan's German sentences, its verses and its last line word for word and in their order, and never put a line of yours between a question and its answer or a set-up and its finale. Ten to twelve notes in every lesson, fourteen at most. Every lesson has its open tasks (tasks: with task.it: and rubric.it:); a revision lesson has refs: on every item, one task and no exercises. Italian lines all Italian; in notes, tasks, rubrics and asides every German word stands inside «», Italian glosses in \"...\"; no «» in it: lines; no English. This course has no pron.it lines, no sounds and no culture sections. A new noun has its article and its plural, a verb its forms, taken from check_de.py --say and never from memory.\n\nNo tool sees these faults, so read each German line twice for them: the case the verb wants (ich helfe der Frau), the place of the verb (weil ich keine Zeit habe), the genitive after wegen, trotz, während and their like (wegen des Regens), the Konjunktiv I of a report, the order of two pronouns (ich habe es ihr gesagt), the noun with its right verb (eine Entscheidung treffen). Then read each line once more for sense, against the line before it and the line after it.\n\nStrict limits: never touch src/, content/, work/tools/, the briefs, the plan, earlier lessons or any other file. Never run git or cargo. Never open any PDF or reference course book, nor work/de/old-drafts/ or work/de/lessons/. The only commands you may run besides reading files and grep are the ones listed in work/de/it/mastery-writer.md under \"Commands you may run\".\n\nWork strictly in order, one lesson at a time: write it, then run on it python3 -I work/tools/check_de.py work/de/it/mastery/NNN.txt, python3 -I work/tools/lengthen_check.py work/de/it/mastery work/de/it/mastery N N, python3 -I work/tools/extra_checks.py work/de/it/{foundation,perfectionnement,mastery}/*.txt | grep mastery/ and target/release/marea --check work/de/it/mastery/NNN.txt, and fix everything they report; go through the brief's checklist for each lesson before the next one. At the end report briefly as mastery-writer.md says.",
+   "figure": "",
+   "check": "python3 -I work/tools/check_de.py FILES",
+   "review": "You review week WEEK (lessons A–B, files work/de/it/mastery/FA.txt to FB.txt) of the German Mastery course for Italian speakers in the repository REPO, where a Haiku writer has just written these NEW lessons from the plan work/de/it/mastery.md (the blocks of lessons A–B). The brief is work/de/it/mastery-writer.md. Follow work/de/it/mastery-review.md exactly; in it, <first>–<last> is A–B and <week> is WEEK. Read every German line, one by one, for the faults no tool sees, first of all the case the verb wants and the place of the verb; then read every line for sense, against the line before and the line after; say both in the report for each lesson, as mastery-review.md asks. Append your rules to work/de/it/mastery-writer.md, never to another brief. These are new files: there is no earlier version to compare with in git, so read each file whole.",
+   "fix": "In the repository REPO, the automatic gate failed for lessons A–B (new files work/de/it/mastery/FA.txt to FB.txt) of the German Mastery course for Italian speakers (brief work/de/it/mastery-writer.md, plan work/de/it/mastery.md, rules in work/de/it/mastery-review.md). Fix exactly what it reports, editing only those files. A missing file means the lesson was not written: write it from its plan block, following the brief. If it reports another language in Italian lines: rewrite English (or French, Spanish) words in Italian. If check_de.py reports a gender, a plural, a case, an ending or a spelling: correct it (python3 -I work/tools/check_de.py --say Schild ausgehen gives a word's forms); a wrong form shown on purpose stands right after \"non\" or \"mai\". A gap: line about tasks means the lesson lacks its open tasks: add them from its plan block; one about refs means a revision item has no refs: line. This course has no pron.it lines: never run figure_de.py. If you change a German line, correct the notes, tables, exercises and tasks that quote it. Then run python3 -I work/tools/check_de.py FILE (it must print nothing) and target/release/marea --check FILE on each file until it prints only \"ok, 1 lessons\". No git commands, no cargo. The gate said:\nWHY"
   }
  }
 }
