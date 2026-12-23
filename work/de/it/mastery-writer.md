@@ -271,3 +271,8 @@ Rules added after a week go below this line.
 - «trotzdem» only with a real obstacle behind it, «streng genommen» only where something is redefined (26, 28).
 - In a revision the scene ends with its turn: the confessions, then the last line; no «später», no narrator's aside between them (28).
 - Case after a set phrase is checked, not guessed: «sich einer Sache sicher sein» takes the genitive (22).
+- An added line must not take the point away from a plan line: «Zucker im Kaffee: null» on the 13th killed «Trinke gar keinen Kaffee» on the 16th (26); a light broken «seit dem Sommer» made the slip about the light no slip (24).
+- Play fair with the finale: the clue it needs stands in the text and works like a cause: the music stops on the very evening he sits down (22).
+- A set phrase gets an Italian set phrase in the line ("casco dalle nuvole"), its literal sense goes into the note, never into a bracket in the line (24).
+- Dates in a diary: no weekday, unless the whole month agrees with it (26).
+- An «(lezione N)» is opened before it is written: «heiraten» was sent to a lesson that only had the word (27). The word for a trade is the one that fits its rank: «der Geselle» is no "garzone" (25).
