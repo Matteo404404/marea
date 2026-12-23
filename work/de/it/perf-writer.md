@@ -210,3 +210,10 @@ Rules added after a week go below this line.
 - A note explains the words as they stand in that line: in «Im Zug zieht es» the «Zug» is the train (9), and the two senses of «während» are each shown on the line that has it (10).
 - A revision table has no two columns that say the same thing; its examples are whole sentences of the lesson; the opening lines are new every week (14).
 - ex1 and ex2 practise the step of the lesson: a lesson on participles has participles in at least five of the ten sentences (12).
+
+## Rules added after week 3
+- Every form of the block's Grammar field stands in a dialogue line, not only in a note (15: «außerhalb» and the conjunction «während»; 17: «hinein», «heraus», «drinnen», «draußen», «nach oben»; 19: «kann gewaschen werden»).
+- A line you add between two plan sentences must leave the next one its reason: nobody promises silence just before «Und Papa hat es ihr verraten!», no train still stands after it has left (20; 15: «Nach dem Halt» after «Im Moment stehen wir»; 17: «eine Viertelstunde» after "I don't know how long").
+- Everything the finale or a later line names has been introduced (16: the prize, a sausage, was missing before «schnitt den Preis in der Mitte durch»).
+- An idiom is explained with its real sense, checked on the idiom whole (16: «sich die Butter nicht vom Brot nehmen lassen» is not "losing one's bread"; «sauer» also means "arrabbiato").
+- A grammar note is tried on the very line: which word is first, where the subject is, which ending (15: after «eines» the adjective has «-en», not a strong ending; 19: «lässt sich das Modell» has the subject behind the verb).
