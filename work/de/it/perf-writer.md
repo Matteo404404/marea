@@ -251,3 +251,10 @@ Rules added after a week go below this line.
 - The expression list follows the order of the lines and gives each idiom with its verb in the infinitive: «auf der Hand liegen» (37). A list in a revision has no "- " before its lines (42).
 - A note never says a sense "is not to be confused" with another sense of the same verb: it lists both (37: «streichen» = tinteggiare, spalmare, cancellare).
 - "geboren" takes «wurde» and «ist» alike: never a blank there (42).
+
+## Rules added after week 7
+- In a figure lesson a line added between plan sentences states no new fact, habit, motive or feeling: only what follows from the block's facts, or plain arithmetic on them (48: «jeder Beleg musste abgeschrieben werden», «jeder Bogen musste von Hand geprüft werden», «der sie nicht aufgeben wollte»).
+- Every turn of a game or plan works with what is already placed: who sits where, how many chairs, who is speaking (43: the neighbours invited although the twins already sat there, Oma sent to the kitchen on her own birthday; 45: «Sie blieb wie angewurzelt stehen» then «als sie schon vor ihm stand»).
+- A word of one country stays in the mouth of its speaker: the guest from Hamburg says «Fahrrad» and «Straßenbahn», only the caretaker says «Velo» and «das Tram», neuter (47: «mit dem Velo», «mit dem Tram ... Wie oft fährt der?»).
+- Before writing, count the Words and Grammar fields against the lines, every item (45: «krankschreiben», «sich totlachen» missing; 43: the ninetieth birthday never said).
+- An exercise must be a sentence with a sense of its own and use this week's step (47: «es sei denn, du fährst zu schnell»; 44, 45: blanks on «hat», «gehört», «geschickt»).
