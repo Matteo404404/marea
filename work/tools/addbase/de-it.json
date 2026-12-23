@@ -74,6 +74,57 @@
    "check": "python3 -I work/tools/check_de.py FILES",
    "review": "You review week WEEK (lessons A–B, files work/de/it/foundation/FA.txt to FB.txt) of the German Foundation course for Italian speakers in the repository REPO, where a Haiku writer has just written these NEW lessons from the plan work/de/it/foundation.md (the blocks of lessons A–B). The brief is work/de/it/writer.md. Follow work/de/it/REVIEW.md exactly; in it, <first>–<last> is A–B and <week> is WEEK. Read every German line, one by one, for the two faults no tool sees, the case the verb wants and the place of the verb, and say so in the report for each lesson, as REVIEW.md asks. These are new files: there is no earlier version to compare with in git, so read each file whole.",
    "fix": "In the repository REPO, the automatic gate failed for lessons A–B (new files work/de/it/foundation/FA.txt to FB.txt) of the German Foundation course for Italian speakers (brief work/de/it/writer.md, plan work/de/it/foundation.md, rules in work/de/it/REVIEW.md). Fix exactly what it reports, editing only those files. A missing file means the lesson was not written: write it from its plan block, following the brief. If it reports another language in Italian lines: rewrite English (or French, Spanish) words in Italian. If check_de.py reports a gender, a plural, a case, an ending or a spelling: correct it (python3 -I work/tools/check_de.py --say Tür gehen gives a word's forms); a wrong form shown on purpose stands right after \"non\" or \"mai\". A gap: line about the figured pronunciation means that figure_de.py refused a word: correct the word, or write that line's pron.it by hand with the signs of content/de/pronunciation.md. After changing a German dialogue line delete its old pron.it line. Then run python3 -I work/tools/figure_de.py FILE --write, python3 -I work/tools/check_de.py FILE (it must print nothing) and target/release/marea --check FILE on each file until it prints only \"ok, 1 lessons\". No git commands, no cargo. The gate said:\nWHY"
+  },
+  "perfectionnement": {
+   "dir": "work/de/it/perfectionnement",
+   "brief": "work/de/it/perf-writer.md",
+   "weeks": [
+    [
+     2,
+     7
+    ],
+    [
+     8,
+     14
+    ],
+    [
+     15,
+     21
+    ],
+    [
+     22,
+     28
+    ],
+    [
+     29,
+     35
+    ],
+    [
+     36,
+     42
+    ],
+    [
+     43,
+     49
+    ],
+    [
+     50,
+     56
+    ],
+    [
+     57,
+     63
+    ],
+    [
+     64,
+     70
+    ]
+   ],
+   "writer": "You write lessons A–B (new files FA.txt to FB.txt in work/de/it/perfectionnement/) of the German Perfectionnement course for Italian speakers (standard German of Germany, levels B2 1–45 and C1 46–70; the only base is Italian), in the repository REPO. Each lesson is a new, original text written from its block in the plan work/de/it/perfectionnement.md (the blocks of lessons A–B, in the plan's section for week WEEK, after the plan's opening sections and the grammar path table).\n\nYour full instructions are in work/de/it/perf-writer.md: read it first and follow every rule, including everything it tells you to read and every section \"Rules added after week N\" at its end. It is complete in itself: you need no other brief. The model is work/de/it/perfectionnement/001.txt; the finished lessons before yours (at least FP.txt to FPE.txt) show the voice and the format to match; point back to their notes and to Foundation's (work/de/it/foundation/).\n\nCreate only work/de/it/perfectionnement/FA.txt to FB.txt, one lesson per file, each starting with the lines course: de, stage: perfectionnement, bases: it and a blank line. Keep the plan's German sentences and its last line word for word. At most eight notes in every lesson. Italian lines all Italian; in notes and asides every German word stands inside «», Italian glosses in \"...\"; no «» in it: lines; no English. This course has no pron.it lines, no sounds and no culture sections. A new noun has its article and its plural, a verb its forms, taken from check_de.py --say and never from memory.\n\nNo tool sees these faults, so read each German line twice for them: the case the verb wants (ich helfe der Frau), the place of the verb (weil ich keine Zeit habe), the genitive after wegen, trotz, während and their like (wegen des Regens), the Konjunktiv I of a report, the order of two pronouns (ich habe es ihr gesagt).\n\nStrict limits: never touch src/, content/, work/tools/, the briefs, the plan, earlier lessons or any other file. Never run git or cargo. Never open any PDF or reference course book, nor work/de/old-drafts/ or work/de/lessons/. The only commands you may run besides reading files and grep are the ones listed in work/de/it/perf-writer.md under \"Commands you may run\".\n\nWork strictly in order, one lesson at a time: write it, then run on it python3 -I work/tools/check_de.py work/de/it/perfectionnement/NNN.txt, python3 -I work/tools/lengthen_check.py work/de/it/perfectionnement work/de/it/perfectionnement N N, python3 -I work/tools/extra_checks.py work/de/it/perfectionnement/*.txt and target/release/marea --check work/de/it/perfectionnement/NNN.txt, and fix everything they report; go through the brief's checklist for each lesson before the next one. At the end report briefly as perf-writer.md says.",
+   "figure": "",
+   "check": "python3 -I work/tools/check_de.py FILES",
+   "review": "You review week WEEK (lessons A–B, files work/de/it/perfectionnement/FA.txt to FB.txt) of the German Perfectionnement course for Italian speakers in the repository REPO, where a Haiku writer has just written these NEW lessons from the plan work/de/it/perfectionnement.md (the blocks of lessons A–B). The brief is work/de/it/perf-writer.md. Follow work/de/it/perf-review.md exactly; in it, <first>–<last> is A–B and <week> is WEEK. Read every German line, one by one, for the faults no tool sees, first of all the case the verb wants and the place of the verb, and say so in the report for each lesson, as perf-review.md asks. Append your rules to work/de/it/perf-writer.md, never to writer.md. These are new files: there is no earlier version to compare with in git, so read each file whole.",
+   "fix": "In the repository REPO, the automatic gate failed for lessons A–B (new files work/de/it/perfectionnement/FA.txt to FB.txt) of the German Perfectionnement course for Italian speakers (brief work/de/it/perf-writer.md, plan work/de/it/perfectionnement.md, rules in work/de/it/perf-review.md). Fix exactly what it reports, editing only those files. A missing file means the lesson was not written: write it from its plan block, following the brief. If it reports another language in Italian lines: rewrite English (or French, Spanish) words in Italian. If check_de.py reports a gender, a plural, a case, an ending or a spelling: correct it (python3 -I work/tools/check_de.py --say Schild ausgehen gives a word's forms); a wrong form shown on purpose stands right after \"non\" or \"mai\". This course has no pron.it lines: never run figure_de.py. If you change a German line, correct the notes, tables and exercises that quote it. Then run python3 -I work/tools/check_de.py FILE (it must print nothing) and target/release/marea --check FILE on each file until it prints only \"ok, 1 lessons\". No git commands, no cargo. The gate said:\nWHY"
   }
  }
 }
