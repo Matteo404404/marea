@@ -275,3 +275,10 @@ Rules added after a week go below this line.
 - In an Italian story told in the passato remoto every verb of the frame is in it, the first and the last line too (52: "si riunirono", "prendemmo").
 - «Den nehmen wir» is a man: "questo lo prendiamo" (53).
 - An example used in one row of a table is not used again in the next: take an exercise of the lesson instead (56).
+
+## Rules added after week 9
+- Put each plan sentence against the next before adding anything: the line after it answers it or follows from it, and whoever acts first learns why (59: the vet put his boots on before the call was made; 62: «Hat sich denn niemand angemeldet» before «Warum denn das?»).
+- A line added to reach the count is said in one breath to a German and checked for sense; if it cannot be explained, it goes (62: «Und wie haben Sie das durchgehalten ... mit dem Telefon in der Hand?»; 61: «die runden Gebäcke»).
+- The word of the finale is nowhere before it, and a figure lesson adds no habit or place the block does not give (61: «man kennt sie als Berliner»; 57: «hatte sie alle selbst gezeichnet», «starb sie in Amsterdam»).
+- Every form of the Grammar field is counted word by word against the lines (60: «auch wenn»; 61: «mehrere»; 62: «gedenken», «sicher sein»).
+- A note says only what the line shows: «sämtliche» with no adjective behind it is no example of the ending, «aufbinden» is not «binden», and an article quoted gets the right reason (61, 59, 58: «den Klaus» answers «wen»).
