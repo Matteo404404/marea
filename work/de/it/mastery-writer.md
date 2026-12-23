@@ -253,3 +253,9 @@ Rules added after a week go below this line.
 - A thing keeps its nature: an alarm clock with batteries has no cable, one always set to the same hour was not «mehrfach neu gestellt» (13).
 - The polite form in Italian: "Lei" with a capital as a pronoun of its own ("Chiama Lei?", "a Lei"); "la", "le", "suo", "sua" small, but capital in a formal letter only if the whole letter does so (10, 11, 14).
 - Revision tables: the German words of the first column in «», whole sentences of the text without them; no example standing alone above a table, no added «Completamento» (7, 14).
+
+## Rules added after week 3
+
+- The Italian takes the sense the verb has in this very line, not the sense of its stem: «So sieht kein Dieb aus» is "un ladro non ha questa faccia", not "così non guarda un ladro" (20).
+- A task model does what its own instruction says to what it names: "rewrite three sentences of the lesson" names the three, and the model rewrites those, not three new ones (16).
+- What the title names is named in the text: a plea «für einen Dackel» never said «Dackel» (20).
