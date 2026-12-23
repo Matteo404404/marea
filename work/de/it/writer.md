@@ -146,3 +146,10 @@ Report briefly: per lesson the lines and words, the checker output, any word the
 2. Strangers stay on «Sie» in every line, also when the grammar step lists a «du» form (lesson 9 opened with «hast du», then answered with «Sie»).
 3. What the block says is "explained" is stated in full in a note: all the numbers, the whole of «sein», the plural endings; every new noun of the dialogue gets article and plural.
 4. A revision table quotes a line exactly as it stands (no word dropped or moved) and has every column and section the plan lists.
+
+## Rules added after week 3
+
+1. After the plan's lines, every added line must still make sense as an answer in that place and in that scene (lesson 19 had «Es ist nur weit weg» about a hotel that looked too big; lesson 16 a goodbye said to the woman who was leaving too).
+2. No line brings grammar the plan explains later, even a small one: «auf dem See» (dative), a «wer» clause, «es» for a thing, «ja» as a little word.
+3. Every listed word stands in a dialogue line (lesson 17 had lost «der Bruder»), and what the grammar step says it "also settles" gets its sentence in a note (lesson 16: «Guten Tag» is an accusative).
+4. `sounds.it` quotes only figures that stand in this lesson's pron lines, and compares only with an Italian sound that is really the same («lungo» has a g, «singen» has none).
