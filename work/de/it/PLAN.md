@@ -1,6 +1,6 @@
 # Italian→German: the pipeline to v1.21.0
 
-> **STOP after the models 001-002: lesson 003 starts only on the user's word** (user, 2026-12-22: waiting for more usage). Until then: no runner, no timer, no cron, no guard stage, nobody writes lesson 003 by hand.
+> **GO (user, 2026-12-23: "vai col tedesco, full auto fino a mastery compreso")**: full auto through the three courses, their books and releases, to v1.21.0. The weeks stay in order, each one checked by the coordinator.
 
 A new target written from scratch for Italian speakers. The course has only the Italian base. Foundation → v1.20.2, Perfectionnement → v1.20.3, Mastery + cohesion audit → v1.21.0.
 
@@ -15,7 +15,7 @@ A new target written from scratch for Italian speakers. The course has only the 
   - work/tools/figure_de.py: "Luca." at the end of a sentence is no longer read as "Lucirca" (the short form "ca."); the plan's names and «dreieinhalb» in FIX; work/tools/names.json has Bruno, Eva, Peter, Thomas.
 - LanguageTool 6.6 (needs java) is in /home/plugga404/.local/share/marea-german/LanguageTool-6.6 beside the dictionary; if it is missing: https://languagetool.org/download/LanguageTool-stable.zip
 
-## To start, on the user's word
+## To start (go given 2026-12-23)
 
 From /home/plugga404/Documents/VS_files/personal/projects/marea:
 
