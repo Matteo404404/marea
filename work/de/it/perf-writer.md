@@ -225,3 +225,7 @@ Rules added after a week go below this line.
 - «es» in «es fällt ihr ein» is the subject, not an accusative; a note states the case only after trying it on the line (23).
 - A reference is opened before it is written: Fondamenti has no «Ich werfe den Ball», no «Schwarzes Brett»; a bare number in the plan's Refs is a lesson of this course, not of Fondamenti (22, 24, 26).
 - Every example of a Grammar rule is in the text, one for each position or form listed (22: «nicht» before infinitive, prefix, adjective; 23: «zerreißen», «zerschneiden»; 27: «zwei Drittel»).
+- The line a rule needs is in the text in its plain form, not as a shortened answer (22: «gestern nicht» shown as "nicht at the end of the whole sentence").
+- The other speaker's blindness is the joke: no line says to his face what the finale reveals (24: "your phone call cannot be missed" in line 1).
+- The revision opens with one or two lines about that very week, never with "Sei lezioni ... Prendi una sezione alla volta, e leggi ad alta voce" (7, 14, 21, 28).
+- The Italian title and names of an `it:` line are Italian a person would write on that very notice, menu or sign (26: "Bella coabitazione cerca coinquilini").
