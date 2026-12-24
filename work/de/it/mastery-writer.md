@@ -357,3 +357,10 @@ Rules added after a week go below this line.
 - Whatever is changed in the course of a story ends in the state the finale shows: a dash dictated, taken out and put back would stand on the banner (77).
 - Before an Italian line explains a German pun, look for an Italian word with the same two senses: "aiuto, che bestie" for «hilfe, die spinnen», "saltò la corrente e poi fuori la prima parola gentile" (75, 76). The note explains the German.
 - A verb that serves two halves fits both: «vom Wetter nichts weiß und von dir auch nur, dass ...», not «verstehe» (74).
+
+## Rules added after week 12
+
+- An ex2 mini-dialogue is read aloud with the blank filled: the answer must be a reply one would give: «Das Essen ist fertig!» – «[Genau], ich komme» and «Wer ist das?» – «[Ach so], dein Bruder!» answer nothing (78).
+- A scene that only talks about a place is not in it, and a sign the block prescribes stays in the items: the laboratory turned into a real lift with floors to go (79); the one-sided call lost its dashes and the son said the mother's share (80).
+- A proverb, saying or idiom added to the block's ones is a real one, in its real shape: «Wer zu schnell rennt, stolpert» is none (83).
+- Who did what in the finale is read off the last line's subject before the last note is written: «Es steht seit gestern unten vor der Tür» means that she bought the camper, not he (83).
