@@ -293,3 +293,8 @@ Rules added after a week go below this line.
 - In minutes and court reports each act belongs to who may do it, and nothing follows the end: the meeting was closed before its last decision (39); the judge turned down an offer only the plaintiff could refuse, and found «nichts über Äpfel» in an apple case (40).
 - A story in the Präteritum quotes the clauses of its papers in „ “, it does not drop them in the present among its own sentences (42).
 - In a revision table the example holds the very word of its row: the row «wegen» → «weil» showed a sentence without «weil» (42).
+- A character who cannot do a thing does not do it before the lesson lets him: Herr Ahrend spoke four faultless verb sentences in line 8 and learned them in line 26 (37).
+- The word of the right field in Italian: a civil case has "l'attore" and "la convenuta", never "il querelante", who belongs to a crime (40). Introduce him once in plain words ("che ha fatto causa").
+- A task that asks for facts one can prove has a model with facts one can prove: a real person, looked up, no invented one (41).
+- The heading of a paragraph covers all its clauses: drums stood under «Süßigkeiten», the dog as a horse under «Fernsehen» (38). Headings may be as dry and as funny as the rest.
+- The capital of politeness: "Lei", "a Lei" alone; "la", "le", "suo" small (37).
