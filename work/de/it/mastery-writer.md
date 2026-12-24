@@ -286,3 +286,10 @@ Rules added after a week go below this line.
 - A German word stays in an Italian line only where Italian cannot play the same game. «scheinbar / anscheinend» is "apparentemente / a quanto pare", «brauchen … zu» is "aver bisogno … di": the whole talk works in Italian, wrong forms included ("più rumoroso come") (30). No capitals for stress ("DI").
 - An image the next line takes literally stays literal: «Kohle und Kies, Moos und Heu» must be "carbone e ghiaia, muschio e fieno", or nothing lies in the garden (29).
 - One thing, one gender through the Italian text: the dead word is "la parola": "nata", "la ricordiamo", "della defunta" (32).
+
+## Rules added after week 6
+
+- A new clause of a rule or contract is tried against every clause before it: a cup taken "for four weeks" was never given back (36); care ending at 18 o'clock met a bedtime and a Sunday pick-up, a contract "until they are grown" was also extended automatically (38).
+- In minutes and court reports each act belongs to who may do it, and nothing follows the end: the meeting was closed before its last decision (39); the judge turned down an offer only the plaintiff could refuse, and found «nichts über Äpfel» in an apple case (40).
+- A story in the Präteritum quotes the clauses of its papers in „ “, it does not drop them in the present among its own sentences (42).
+- In a revision table the example holds the very word of its row: the row «wegen» → «weil» showed a sentence without «weil» (42).
