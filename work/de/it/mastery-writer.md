@@ -377,3 +377,10 @@ Rules added after a week go below this line.
 - «nicht müssen» is "non c'è bisogno che", in the exercises too, never "non devi" (85).
 - A pronoun goes back to the last noun of its gender: «Die Anzeige sprang auf zwanzig Minuten, und Vater gab ihr gute Ratschläge» advises the board; name the person (91).
 - Inside a family the Italian says "tu": "non dovevi disturbarti" (91).
+
+## Rules added after week 14
+
+- Before the voices line, mark who says each «» sentence of the plan and in which language's sense the word is meant: the «Kamera» question went to the Italian, the misunderstanding ran backwards, and his «firma» came out as "ditta" in his own Italian line (92).
+- A dictionary claim is checked with check_de.py --say or left out: «auffegen» does exist, and «gebrannte Mandeln» are not the Italian "confetti" («die Zuckermandel») (92).
+- Decide what each person reads, writes and orders in which language: the translator does not look for the Italian word that stands on her page, and the Milanese says «Würstel», not «Würste» (93, 94).
+- The revision table's header is Italian, "| Tedesco | In italiano | Esempio (lezione) |"; "German / Italian heading" in the layout above is a placeholder (98).
