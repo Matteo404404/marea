@@ -367,3 +367,9 @@ Rules added after a week go below this line.
 - Slang is translated with Italian slang of the same age, not kept in German with a gloss: «Digga» "zio", «dufte» "ganzo", «knorke» "una cannonata", so that the last line works in Italian too (82).
 - A proverb gets one Italian line: the Italian sister, or the literal sense where the next speaker takes up its words («Eigener Herd» and the camper's «Herd»); never both (83).
 - An insult the other one takes literally is translated literally: "Uomo da doccia calda!" – "Io la doccia la faccio calda" (81). «Eben nicht» is "appunto, no" (80).
+
+## Rules added after week 13
+
+- Before writing decide in whose home the evening is and who leaves, and read every formula off that: «Kommt gut nach Hause» is said to those who leave, and «bei den Hellwigs» cannot end with «Kommt doch kurz rein» said by the narrator (90).
+- A time before the hour is counted again in Italian: «um zehn vor elf» is "alle undici meno dieci", not "dieci meno dieci" (90).
+- No exercise or task model does what the lesson's own text says not to do: «Wenn du eine helfende Hand brauchst, sag es mir» under a letter that refuses to write «Melde dich, wenn du etwas brauchst» (85).
