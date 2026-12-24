@@ -283,3 +283,6 @@ Rules added after a week go below this line.
 - What the Language line or the list of entries names stands in the text, every one: «Geschwätz», «Gejammer», «mitnichten», «-ling» without contempt were missing (33, 34).
 - A wrong form in an exercise to correct is really wrong: «anscheinend so getan» is good German and no slip; and the model does the whole instruction, reasons included (30).
 - A revision scene keeps the finale's word out of every earlier line («abwaschen» in line 1 before «Abwasch») and has no line a German could not say («Uwe nannte sie die Einzige, die so etwas durfte») (35).
+- A German word stays in an Italian line only where Italian cannot play the same game. «scheinbar / anscheinend» is "apparentemente / a quanto pare", «brauchen … zu» is "aver bisogno … di": the whole talk works in Italian, wrong forms included ("più rumoroso come") (30). No capitals for stress ("DI").
+- An image the next line takes literally stays literal: «Kohle und Kies, Moos und Heu» must be "carbone e ghiaia, muschio e fieno", or nothing lies in the garden (29).
+- One thing, one gender through the Italian text: the dead word is "la parola": "nata", "la ricordiamo", "della defunta" (32).
