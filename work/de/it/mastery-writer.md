@@ -345,3 +345,11 @@ Rules added after a week go below this line.
 - A formula or a table example is quoted whole, never with «…» in the place of a word (67, 70).
 - The bold of a stress covers the syllable: «*But*ter», not «*Butt*er» (65).
 - A model text agrees with the story it continues: the chief who rents has no «Haus und Hof» (70). A blank is not used twice in one week (67, 68).
+
+## Rules added after week 11
+
+- The plot is checked on a timeline before writing: nobody gets off at Würzburg and is grabbed before München, no snail leads and is far behind, no visitor praises a thing he is said to be returning, and «takes it back» means withdrawing the praise (71, 73, 74, 75).
+- Never add a line between a plan question and its answer, or after the reveal and before the last line: «Am Steuer saß ...» was cut from «Ja? Wer?», and «Der Arme ...» stood before the finale (73, 72).
+- A note on a zeugma, a case or a word order is checked on the very words: «fiel das erste Wort» is not «ausfallen», «um ... anhalten» has «an» as prefix and «um» as preposition, «Schlag auf einen Topf» takes the accusative (75, 71).
+- A capital or spelling claim in the text is true of today's spelling: «kleinschreiben» (small initial) is one word, «recht haben» and «Recht haben» are both right (76).
+- A revision story is written with one small cast kept on a list (who phones, who writes, who paints) and its finale words appear nowhere earlier; its refs name a lesson whose device that line really has (77).
