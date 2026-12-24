@@ -364,3 +364,6 @@ Rules added after a week go below this line.
 - A scene that only talks about a place is not in it, and a sign the block prescribes stays in the items: the laboratory turned into a real lift with floors to go (79); the one-sided call lost its dashes and the son said the mother's share (80).
 - A proverb, saying or idiom added to the block's ones is a real one, in its real shape: «Wer zu schnell rennt, stolpert» is none (83).
 - Who did what in the finale is read off the last line's subject before the last note is written: «Es steht seit gestern unten vor der Tür» means that she bought the camper, not he (83).
+- Slang is translated with Italian slang of the same age, not kept in German with a gloss: «Digga» "zio", «dufte» "ganzo", «knorke» "una cannonata", so that the last line works in Italian too (82).
+- A proverb gets one Italian line: the Italian sister, or the literal sense where the next speaker takes up its words («Eigener Herd» and the camper's «Herd»); never both (83).
+- An insult the other one takes literally is translated literally: "Uomo da doccia calda!" – "Io la doccia la faccio calda" (81). «Eben nicht» is "appunto, no" (80).
