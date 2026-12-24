@@ -318,4 +318,7 @@ Rules added after a week go below this line.
 - A task model keeps the facts of the text, not new ones («zehn Minuten», a second eater of the one roll), and its rubric counts what the instruction counts: two regional words, ten lines, times written in digits (50, 54, 55, 56).
 - A dialect lesson uses only the forms of its block: «ooch», «nischt», «mir» for «mich», «et», «de» had slipped into Berlin speech (54).
 - ex1 and ex2 are built new for the lesson's step: copies of text lines, an Italian that says «suo» for «mein» and blanks on words that do not train the step are no exercise (50, 51, 52).
-
+- No label in brackets after an Italian line, in ex1 and ex2 either («(in berlinese)», «(alla viennese)»). Where the blank wants a regional word, the German sentence names the place: «In Basel hat das Tram immer [Vortritt]» (50–55).
+- A German word inside spoken Italian that already has quotation marks stands bare: "Guardi che quella è una Semmel", never a quotation mark inside a quotation mark (56).
+- A note quotes the line as it stands, dialect included, never a detour round it («la prima parola della frase è «ist» senza la «t»») (50).
+- The accident happens as it would happen: one sits down on a hat, one does not «trifft» it (51).
