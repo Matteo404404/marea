@@ -11,8 +11,8 @@ voices: f f f f f f f f f f f f f f f f f f f f f f f f f f f f f
 dialogue:
 - Herr Vogt verlor an diesem Morgen den Hut und die Geduld.
   it: Quella mattina il signor Vogt perse il cappello e la pazienza.
-- Den Hut hatte ihm ein Windstoß vom Kopf gerissen, und die Geduld war beim Warten auf den Bus geblieben.
-  it: Il cappello gliel'aveva strappato di testa una raffica, e la pazienza era rimasta alla fermata dell'autobus.
+- Den Hut hatte ihm ein Windstoß vom Kopf gerissen, und die Geduld hatte er an der Bushaltestelle gelassen.
+  it: Il cappello gliel'aveva strappato di testa una raffica, e la pazienza l'aveva lasciata alla fermata dell'autobus.
 - In Kassel regnete es seit dem Frühstück, und bis zum Bahnhof waren es noch zehn Minuten zu Fuß.
   it: A Kassel pioveva dalla colazione, e fino alla stazione c'erano ancora dieci minuti a piedi.
 - Er schlug den Kragen hoch und den Weg zum Bahnhof ein.
@@ -40,7 +40,7 @@ dialogue:
 - Das Fenster blieb zu, der Keks blieb liegen, und bis Fulda sagte keiner mehr ein Wort.
   it: Il finestrino rimase chiuso, il biscotto rimase lì, e fino a Fulda nessuno disse più una parola.
 - In Fulda fiel erst der Strom aus und dann das erste freundliche Wort.
-  it: A Fulda se ne andò prima la luce, e poi venne fuori la prima parola gentile.
+  it: A Fulda saltò prima la corrente e poi fuori la prima parola gentile.
 - Im Dunkeln, meinte die Dame, sehe er viel netter aus, und das sei keine Beleidigung.
   it: Al buio, disse la signora, lui aveva un'aria molto più simpatica, e non era un'offesa.
 - Er machte einen Witz und sich Hoffnungen.
@@ -75,8 +75,8 @@ notes.it:
 4. «Sie sprach laut und vier Sprachen» (frase 9): «laut sprechen», parlare forte, e «vier Sprachen sprechen», parlare quattro lingue: un avverbio di modo e un oggetto legati da «und», come se fossero dello stesso genere. In italiano "parlava forte e quattro lingue" stride allo stesso modo, ed è giusto che strida: lo zeugma vive di quel piccolo urto.
 5. «Er half ihr aus dem Mantel und aus der Verlegenheit» (frase 11): «jemandem aus dem Mantel helfen» è aiutare a togliere il cappotto; «jemandem aus der Verlegenheit helfen» è togliere dall'imbarazzo. «helfen» vuole il dativo, «ihr», e la preposizione «aus» regge due dativi, uno di stoffa e uno d'animo. «die Verlegenheit, -en».
 6. «Als es um das Fenster ging, bot sie ihm erst einen Keks an und dann die Stirn» (frase 14): la prima metà è «anbieten», offrire; la seconda è «jemandem die Stirn bieten», tener testa. Il prefisso «an» chiude la prima metà e non vale per la seconda. «es geht um» vuol dire "si tratta di". In italiano "offrì un biscotto e poi battaglia".
-7. «In Fulda fiel erst der Strom aus und dann das erste freundliche Wort» (frase 16): «der Strom fällt aus» vuol dire che la corrente salta; «ein Wort fällt» vuol dire che una parola viene detta, pronunciata. Il prefisso «aus» vale solo per la prima metà. «ausfallen, fällt aus, fiel aus, ist ausgefallen». In italiano "se ne andò la luce" e "venne fuori una parola".
-8. «Er machte einen Witz und sich Hoffnungen» (frase 18): «einen Witz machen» è fare una battuta; «sich Hoffnungen machen» è farsi illusioni, con il riflessivo al dativo, «sich», e la cosa all'accusativo. «die Hoffnung, -en», la speranza: al plurale, in questa formula, ha il sapore di speranze mal fondate. L'italiano "fece ... e si fece" regge lo zeugma.
+7. «In Fulda fiel erst der Strom aus und dann das erste freundliche Wort» (frase 16): «der Strom fällt aus» vuol dire che la corrente salta; «ein Wort fällt» vuol dire che una parola viene detta, pronunciata. Il prefisso «aus» vale solo per la prima metà. «ausfallen, fällt aus, fiel aus, ist ausgefallen». L'italiano ci riesce con un altro verbo: "saltò la corrente" e "saltò fuori una parola".
+8. «Er machte einen Witz und sich Hoffnungen» (frase 18): «einen Witz machen» è fare una battuta; «sich Hoffnungen machen» è farsi illusioni, con il riflessivo al dativo, «sich», e la cosa all'accusativo. «die Hoffnung, -en», la speranza: al plurale, in questa formula, ha spesso il sapore di speranze mal fondate. L'italiano "fece ... e si fece" regge lo zeugma.
 9. «Sie nahm noch ein Stück Schokolade und ihn nicht ganz ernst» (frase 23): «ein Stück nehmen», prendere un pezzo; «jemanden ernst nehmen», prendere sul serio. «ihn» è all'accusativo come «ein Stück», e l'orecchio per un attimo crede che lei prenda anche lui. «nicht ganz» ridimensiona. Anche l'italiano usa "prendere" nei due sensi.
 10. «Kurz vor München fasste er Mut und sie am Ärmel» (frase 26): «Mut fassen» è farsi coraggio; «jemanden am Ärmel fassen» è prendere qualcuno per la manica, con la persona all'accusativo e la parte con «an» e il dativo. «der Ärmel, -». Anche «Er hielt den Atem und um ihre Hand an» (frase 27) unisce «den Atem anhalten», trattenere il fiato, e «um die Hand anhalten», chiedere la mano.
 11. «Sie schlug die Augen nieder, ihr Buch auf und seinen Antrag aus» (frase 29): un tema, «schlagen», e tre prefissi: «die Augen niederschlagen», abbassare gli occhi; «ein Buch aufschlagen», aprirlo; «einen Antrag ausschlagen», respingere una proposta. Il primo sembra un sì timido, il terzo dice no. «der Antrag, ¨-e» è la domanda di matrimonio e anche quella in carta bollata.
@@ -106,6 +106,6 @@ ex2:
   it: Trattenne il fiato per la tensione.
 
 tasks:
-- Am Samstag verlor ich im Supermarkt den Einkaufszettel und die Geduld. Ich nahm trotzdem einen Wagen, der nach links zog. Am Kühlregal machte ich die Tür auf und die Augen zu. Die Milch stand natürlich ganz hinten. An der Kasse ließ ich viel Geld und meinen Schirm. Zu Hause packte ich die Tüten aus und den Ärger gleich wieder ein.
+- Am Samstag verlor ich im Supermarkt den Einkaufszettel und die Orientierung. Ich nahm trotzdem einen Wagen, der nach links zog. Am Kühlregal machte ich die Tür auf und die Augen zu. Die Milch stand natürlich ganz hinten. An der Kasse ließ ich viel Geld und meinen Schirm. Zu Hause packte ich die Tüten aus und den Ärger gleich wieder ein.
   task.it: Scrivi un giro al supermercato in sei frasi, in tedesco, con quattro zeugmi (un verbo con due complementi che non stanno bene insieme); fra due zeugmi metti una frase semplice; due zeugmi hanno un verbo separabile, e l'ultima frase chiude la storia.
   rubric.it: Entrambe le metà di ogni zeugma esistono in tedesco; due zeugmi hanno un verbo separabile; la storia va avanti da una frase all'altra; almeno una frase semplice sta fra due zeugmi; l'ultima frase chiude il giro.

@@ -353,3 +353,7 @@ Rules added after a week go below this line.
 - A note on a zeugma, a case or a word order is checked on the very words: «fiel das erste Wort» is not «ausfallen», «um ... anhalten» has «an» as prefix and «um» as preposition, «Schlag auf einen Topf» takes the accusative (75, 71).
 - A capital or spelling claim in the text is true of today's spelling: «kleinschreiben» (small initial) is one word, «recht haben» and «Recht haben» are both right (76).
 - A revision story is written with one small cast kept on a list (who phones, who writes, who paints) and its finale words appear nowhere earlier; its refs name a lesson whose device that line really has (77).
+- A number given in a note is counted on the line: three asides, not four; a question of eight words, not nine (72, 74).
+- Whatever is changed in the course of a story ends in the state the finale shows: a dash dictated, taken out and put back would stand on the banner (77).
+- Before an Italian line explains a German pun, look for an Italian word with the same two senses: "aiuto, che bestie" for «hilfe, die spinnen», "saltò la corrente e poi fuori la prima parola gentile" (75, 76). The note explains the German.
+- A verb that serves two halves fits both: «vom Wetter nichts weiß und von dir auch nur, dass ...», not «verstehe» (74).
