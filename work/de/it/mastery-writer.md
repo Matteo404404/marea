@@ -384,3 +384,10 @@ Rules added after a week go below this line.
 - A dictionary claim is checked with check_de.py --say or left out: «auffegen» does exist, and «gebrannte Mandeln» are not the Italian "confetti" («die Zuckermandel») (92).
 - Decide what each person reads, writes and orders in which language: the translator does not look for the Italian word that stands on her page, and the Milanese says «Würstel», not «Würste» (93, 94).
 - The revision table's header is Italian, "| Tedesco | In italiano | Esempio (lezione) |"; "German / Italian heading" in the layout above is a placeholder (98).
+
+## Rules added after week 15
+
+- The codes of one reference agree in grade: the task model set «stets bemüht» (failed) beside «zu unserer vollsten Zufriedenheit» (top) (99).
+- An added sentence states a consequence that really follows: «Schreib über etwas, das dich interessiert, sonst lernst du nur für dich» says nothing (99).
+- In an essay built on the block's threads each added line carries one of the threads named and leaves the plan's lines true: «der Meister sucht gar nicht mehr» denied «zwei davon wegzulassen», while register and the unsaid were missing (100).
+- A task model is read as German of its own, first sentence first: «Ich bemerkte es nicht, sondern erst im Zug» has nothing for «sondern» to correct (100).
