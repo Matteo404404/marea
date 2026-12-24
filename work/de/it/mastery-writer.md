@@ -298,3 +298,11 @@ Rules added after a week go below this line.
 - A task that asks for facts one can prove has a model with facts one can prove: a real person, looked up, no invented one (41).
 - The heading of a paragraph covers all its clauses: drums stood under «Süßigkeiten», the dog as a horse under «Fernsehen» (38). Headings may be as dry and as funny as the rest.
 - The capital of politeness: "Lei", "a Lei" alone; "la", "le", "suo" small (37).
+
+## Rules added after week 7
+
+- A question and its answer stay glued also when the answer is followed by «Wie winzig?» or «Und die fallen nicht runter?»: added lines go after the pair is closed, never between a claim and the question that takes it up (43: fog and elephants split three pairs; 46).
+- A note never states what the last line reveals, sums included, and every fact added around a real person or a measurement comes from the block: no invented childhood, fame, weather or feeling (47: the fifty pairs added up in an early note, «Vom Ruhm hielt er wenig»).
+- A genre keeps its order: a paper has nothing but the last line after its thanks, and no thought on the results comes after them (44: discussion after «Dank gebührt»).
+- A participle phrase speaks of the subject, also in an exercise: «Die Zeit vergeht, den Kopf über das Heft gebeugt» (45).
+- Added lines are literal German about things that can happen: «eine Wolke auf dem Rücken eines Elefanten», «ein Witz, den keiner kennt», «man konnte die Aufgabe gut ins Heft schreiben» say nothing (43, 45, 47).
