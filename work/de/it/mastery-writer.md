@@ -329,3 +329,8 @@ Rules added after a week go below this line.
 - A verse or a riddle in a task model or a story is read aloud for beats, rhyme and sense: rhyme words strung together are no limerick (58, 63: «vom Mond im Schein», «Was mag? / Ihr Tag?»).
 - An aphorism states one thought that can be true: try each as a claim, and nothing but the last one breaks off with «...» (59: «Das Gedächtnis hält dafür besser als jeder Fakt»).
 - "The quotations" of a task are the lesson's own: no new quotation in a model or an exercise (62: Goethe lines the block never checked).
+- An Italian line about a German word gives its senses in running speech, never in brackets: 'Lo "Schloss", castello e lucchetto!', '"die Kiefer", il pino, e "der Kiefer", la mascella' (60).
+- A rule a character has invoked holds for the rest of the scene, or the other one says that it does not: «zwei Artikel, das gilt nicht!» and then a second word with two articles (60).
+- A line said to have a beat is quoted whole and scans whole: no word left out to make it fit (58).
+- In the Italian polite form only «Lei» as a stand-alone pronoun has a capital: "le cadrà un macigno", "benché le abbia chiesto" (61, 62).
+- A note knows who speaks and which meal it is: the question «Was denn?» is the teacher's, not the vet's (62); «Guten Abend» is no lunch (57).
