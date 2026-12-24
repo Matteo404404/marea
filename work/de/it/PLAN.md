@@ -58,7 +58,7 @@ From /home/plugga404/Documents/VS_files/personal/projects/marea:
 2. Weeks: `work/tools/addbase/resume.sh de-it perfectionnement`, checked each week as above.
 3. Merge, book content/de/appendix-perfectionnement.it.txt, release v1.20.3.
 
-## Mastery and cohesion audit (to v1.21.0)
+## Mastery and cohesion audit (to v1.21.0): DONE 2026-12-24
 
 1. Setup D (Opus): work/de/it/mastery.md (100 lessons, C1 1–25, C2 26–100), work/de/it/mastery-writer.md, the models 001 and 002, stage "mastery" in de-it.json.
 2. Weeks: `work/tools/addbase/resume.sh de-it mastery`, checked each week as above.

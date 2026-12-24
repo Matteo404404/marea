@@ -6,30 +6,25 @@ index (MEMORY.md is loaded automatically) and only the files named below.
 ## Where things stand
 
 - Repo: /home/plugga404/Documents/VS_files/personal/projects/marea (GitHub Matteo404404/marea, branch main).
-- Last release: **v1.20.3** (2026-12-23): Italian→German Perfectionnement, 70 lessons written from scratch (plan work/de/it/perfectionnement.md
-  by Opus, Haiku per week, Sonnet review, every lesson read and corrected by the coordinator, the facts looked up) and the Italian book
-  content/de/appendix-perfectionnement.it.txt by Opus (54 grammar chapters, 686 table rows, 153 index topics, 222 expressions, every
-  example checked by script). Nine Italian lines of Foundation with «» instead of "..." put right.
-  RUNNING: Mastery (v1.21.0): plan work/de/it/mastery.md, briefs mastery-writer.md and mastery-review.md, runner stage "de-it mastery".
-  Every week is read whole by the coordinator, corrected, its rules added to work/de/it/mastery-writer.md, committed ("lessons N–M read
-  and corrected"): git log says how far. All facts of the plan are checked with a source, 76 (Bauhaus) and 95 (Seume, from his own book) included; the regional words of 50–54 too, but no native reader has seen those five lessons. After lesson 100: merge, book, Sonnet cohesion audit of the three
-  courses, LanguageTool on all stages; the introductions of the Foundation book (line 64) and of the Perfectionnement book must then say
-  that Padronanza is ready.
+- Last release: **v1.21.0** (2026-12-24): Italian→German complete. Mastery, 100 lessons written from scratch (plan work/de/it/mastery.md by
+  Opus, Haiku per week, Sonnet review, every lesson read and corrected by the coordinator, the facts looked up), the Italian book
+  content/de/appendix-mastery.it.txt by Opus (27 chapters, 522 table rows, 180 index topics, 450 expressions, every example checked by
+  script), and the Sonnet cohesion audit of the three courses (450 changes, work/de/it/cohesion-audit.md, with what is left open).
+  Terms fixed by the audit: "prima / seconda posizione", "frase secondaria", "nome debole", "piuccheperfetto", names of tenses in «» in the
+  notes, polite "Lei" with the capital only as a stand-alone pronoun. No native reader has seen the regional sentences of Mastery 50–54.
+  **Nothing is running. Wait for the user's OK before a new pair** (offered next: Italian→Vietnamese, a new base on the existing lessons).
+- v1.20.3 (2026-12-23): Italian→German Perfectionnement, 70 lessons and the Italian book (54 grammar chapters, 686 table rows, 153 index
+  topics, 222 expressions).
 - v1.20.2 (2026-12-23): Italian→German Foundation, 100 lessons and the Italian book (41 grammar sections, 146 index topics, 1172 words,
   180 phrases). The findings of extra_checks.py on the other courses were read one by one the same day: one was a real fault (French
   Perfectionnement 28, a wrong sentence number, corrected), the others are glosses and declined forms.
 - v1.20.1 (2026-12-22): LanguageTool on every published course (en, es, fr, nl, pt and the Italian, Spanish and English
   sides; it has no Vietnamese): about 25 faults corrected, among them the Dutch diminutive «rekeningetje», taught as «rekeninkje» in
   Foundation 47 and 49 (checked on woordenlijst.org). Before it, v1.20.0 (same day): Italian→Russian complete (see 3d).
-  Done pairs, 12 of 24: it→en, es→vi, it→nl, en→es, it→pt, es→fr, it→fr, it→es, en→fr, en→nl, en→vi, it→ru.
-  **Next pair: Italian→German, from scratch** (user, 2026-12-22: "Si" to the proposal), Foundation → v1.20.2,
-  Perfectionnement → v1.20.3, Mastery + audit → v1.21.0. Setup A (key, figure tool, dictionary check) and setup B (plan, briefs,
-  runner config, the two model lessons) done 2026-12-22 (see 3e and work/de/it/PLAN.md, with the commands to start).
-  **GO (user, 2026-12-23: "vai col tedesco, full auto fino a mastery compreso")**: full auto to v1.21.0.
-  Paused and resumed by the user on 2026-12-23 after week 9 (1-63 done). It runs inside marea-guard.service, guard stage
-  "de-it foundation"; to pause: `systemctl --user disable --now marea-guard.timer`, `systemctl --user stop marea-guard.service` and an
-  empty ~/.config/marea-guard-stage; to resume: write the stage there, `systemctl --user enable --now marea-guard.timer`,
-  `systemctl --user start --no-block marea-guard.service`. Notes on the two German Assimil books are
+  Done pairs, 13 of 24: it→en, es→vi, it→nl, en→es, it→pt, es→fr, it→fr, it→es, en→fr, en→nl, en→vi, it→ru, it→de.
+  Italian→German ran in marea-guard.service (guard stage "de-it <stage>" in ~/.config/marea-guard-stage, now empty). To run a stage: write it
+  there, `systemctl --user enable --now marea-guard.timer`, `systemctl --user start --no-block marea-guard.service`; to pause:
+  `systemctl --user disable --now marea-guard.timer`, `systemctl --user stop marea-guard.service` and an empty stage file. Notes on the two German Assimil books are
   complete: work/analysis/german-ease-*.md (100 lessons), perf-allemand-*.md (56).
 - v1.18.1 (2026-12-15, user: "full rebrand to marea and total forget"): Marea is the only name. A Mac bundle
   still called by the old name (updated from before the rename) becomes Marea.app at start (src/update.rs
