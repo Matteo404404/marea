@@ -373,3 +373,7 @@ Rules added after a week go below this line.
 - Before writing decide in whose home the evening is and who leaves, and read every formula off that: «Kommt gut nach Hause» is said to those who leave, and «bei den Hellwigs» cannot end with «Kommt doch kurz rein» said by the narrator (90).
 - A time before the hour is counted again in Italian: «um zehn vor elf» is "alle undici meno dieci", not "dieci meno dieci" (90).
 - No exercise or task model does what the lesson's own text says not to do: «Wenn du eine helfende Hand brauchst, sag es mir» under a letter that refuses to write «Melde dich, wenn du etwas brauchst» (85).
+- Where a story has a street, a house or a room, it is drawn before writing: the lady who lives across the road cannot send the narrator «gegenüber» for roses that stand on her side; «nebenan» is right (86).
+- «nicht müssen» is "non c'è bisogno che", in the exercises too, never "non devi" (85).
+- A pronoun goes back to the last noun of its gender: «Die Anzeige sprang auf zwanzig Minuten, und Vater gab ihr gute Ratschläge» advises the board; name the person (91).
+- Inside a family the Italian says "tu": "non dovevi disturbarti" (91).
