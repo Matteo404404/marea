@@ -334,3 +334,9 @@ Rules added after a week go below this line.
 - A line said to have a beat is quoted whole and scans whole: no word left out to make it fit (58).
 - In the Italian polite form only «Lei» as a stand-alone pronoun has a capital: "le cadrà un macigno", "benché le abbia chiesto" (61, 62).
 - A note knows who speaks and which meal it is: the question «Was denn?» is the teacher's, not the vet's (62); «Guten Abend» is no lunch (57).
+
+## Rules added after week 10
+
+- A model poem and a verse quoted in an exercise are scanned foot by foot, and each line is still a whole, sensible German sentence: «und niemand kennt das Päckchen mehr» said nothing, iambs stood where trochees were asked, «aus ganzem Herz» and «der nie zu spät gekommen kann» are no German (64, 66, 68, 70).
+- What a note says of a rhyme or a word's sound is tried on other words: «Lauch» rhymes with «Rauch», not only with «auch»; «Käse» has two syllables; «eignen» does not rhyme with «Prise» (65, 66, 69).
+- A twin formula that says one thing twice is "senso raddoppiato", never "doppio senso", which is the pun (67, 70).
