@@ -14,3 +14,5 @@ Correct only what is wrong or really disagrees, with the smallest change. Never 
 Write the list of changes to work/de/it/cohesion-audit.md (course, lesson, place, old → new, why) with a section "Left open" for what needs a decision. No git, no cargo, no PDF or reference course book, no credential files, nothing named pron-key*. Do not spawn other agents.
 
 At the end report in under 20 lines: how many changes of each kind, the worst disagreements, what is left open.
+
+Known faults to correct in the same pass (found while the book was written): German names of tenses and moods without «» in the running text of the notes, where the course writes «Konjunktiv II», «Perfekt», «Präteritum»: "Konjunktiv" in Padronanza 11, 14 (table), 57, 62, 65, 68, 87, 88, 89; "Perfekt" in 86; "Präteritum" in 38 and 90; look for the same in the other two courses only if «» is their rule too. Padronanza 57, note 3: "ogni Stammgast" without «». Padronanza 39, notes 3 and 13: "della riferita" is odd Italian, "del discorso riferito".
