@@ -276,3 +276,10 @@ Rules added after a week go below this line.
 - A set phrase gets an Italian set phrase in the line ("casco dalle nuvole"), its literal sense goes into the note, never into a bracket in the line (24).
 - Dates in a diary: no weekday, unless the whole month agrees with it (26).
 - An «(lezione N)» is opened before it is written: «heiraten» was sent to a lesson that only had the word (27). The word for a trade is the one that fits its rank: «der Geselle» is no "garzone" (25).
+
+## Rules added after week 5
+
+- Lines added to reach the length are part of the scene: each answers the one before and knows who has done what; in lessons 29–34 filler contradicted the story (a lent thing never lent, the faint speaker swapped, a jumble about pan lids and dishwashers) (29, 30, 34).
+- What the Language line or the list of entries names stands in the text, every one: «Geschwätz», «Gejammer», «mitnichten», «-ling» without contempt were missing (33, 34).
+- A wrong form in an exercise to correct is really wrong: «anscheinend so getan» is good German and no slip; and the model does the whole instruction, reasons included (30).
+- A revision scene keeps the finale's word out of every earlier line («abwaschen» in line 1 before «Abwasch») and has no line a German could not say («Uwe nannte sie die Einzige, die so etwas durfte») (35).
