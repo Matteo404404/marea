@@ -322,3 +322,10 @@ Rules added after a week go below this line.
 - A German word inside spoken Italian that already has quotation marks stands bare: "Guardi che quella è una Semmel", never a quotation mark inside a quotation mark (56).
 - A note quotes the line as it stands, dialect included, never a detour round it («la prima parola della frase è «ist» senza la «t»») (50).
 - The accident happens as it would happen: one sits down on a hat, one does not «trifft» it (51).
+
+## Rules added after week 9
+
+- A comic or game dialogue keeps its stage: an inserted pair never takes back what was just said or served, the score is counted, and a plan's "he" is checked against who it is (57: water brought before the coffee; 60: «zwei zu null» at three all; 63: the man who never smiles was the waiter, not the grandfather).
+- A verse or a riddle in a task model or a story is read aloud for beats, rhyme and sense: rhyme words strung together are no limerick (58, 63: «vom Mond im Schein», «Was mag? / Ihr Tag?»).
+- An aphorism states one thought that can be true: try each as a claim, and nothing but the last one breaks off with «...» (59: «Das Gedächtnis hält dafür besser als jeder Fakt»).
+- "The quotations" of a task are the lesson's own: no new quotation in a model or an exercise (62: Goethe lines the block never checked).
