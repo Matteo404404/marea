@@ -310,3 +310,12 @@ Rules added after a week go below this line.
 - Every clue agrees with the finale down to the room: the bulb is changed next door, so the light flickers from next door (48).
 - Standard German of Germany unless the lesson is about another country: «die Turnhalle», not «der Turnsaal» (49).
 - An example in a revision table is a whole item or a whole sentence of it, never one cut short with a new full stop (49).
+
+## Rules added after week 8
+
+- Every added line is a thing a person could say there, with a fact the scene holds: no sea in Hannover, no fish caught by a reporter, no hat, stairs or «Ziel» that mean nothing, no publisher in the wrong city (50, 51, 52).
+- A revision scene is checked against its finale as a chain of causes: who sits next to the basket, who has not eaten, and no other person eats the thing; refs name lessons whose device the line really has (56: a mouth full with nothing before it, «Gell» in a Zurich mouth, a Vienna word sent to the lesson on the North).
+- A task model keeps the facts of the text, not new ones («zehn Minuten», a second eater of the one roll), and its rubric counts what the instruction counts: two regional words, ten lines, times written in digits (50, 54, 55, 56).
+- A dialect lesson uses only the forms of its block: «ooch», «nischt», «mir» for «mich», «et», «de» had slipped into Berlin speech (54).
+- ex1 and ex2 are built new for the lesson's step: copies of text lines, an Italian that says «suo» for «mein» and blanks on words that do not train the step are no exercise (50, 51, 52).
+
