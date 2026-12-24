@@ -340,3 +340,8 @@ Rules added after a week go below this line.
 - A model poem and a verse quoted in an exercise are scanned foot by foot, and each line is still a whole, sensible German sentence: «und niemand kennt das Päckchen mehr» said nothing, iambs stood where trochees were asked, «aus ganzem Herz» and «der nie zu spät gekommen kann» are no German (64, 66, 68, 70).
 - What a note says of a rhyme or a word's sound is tried on other words: «Lauch» rhymes with «Rauch», not only with «auch»; «Käse» has two syllables; «eignen» does not rhyme with «Prise» (65, 66, 69).
 - A twin formula that says one thing twice is "senso raddoppiato", never "doppio senso", which is the pun (67, 70).
+- A form that is counted is counted in Italian too: an Elfchen has 1, 2, 3, 4 and 1 words in its `it:` line ("Pioggia / sul vetro / conta le dita / poi perde il conto / ancora") (69).
+- Where Italian has the same game, it plays it: "cuore" and "dolore", "le ha perse dormendo", "un ahimè e un putiferio"; the German word stands in the `it:` line only where the sound itself is the matter («Schlauch», «auch») (66–70).
+- A formula or a table example is quoted whole, never with «…» in the place of a word (67, 70).
+- The bold of a stress covers the syllable: «*But*ter», not «*Butt*er» (65).
+- A model text agrees with the story it continues: the chief who rents has no «Haus und Hof» (70). A blank is not used twice in one week (67, 68).
