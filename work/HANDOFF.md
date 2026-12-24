@@ -388,7 +388,8 @@ table row's Esempio against the cited lessons) and read the intro and several se
    use a tracked background task, never a self-matching pgrep loop).
 4. `gh release view vX.Y.Z --repo Matteo404404/marea --json assets` → 15 assets
    (no old-named files since v1.18.1, user 2026-12-15). Never change the Inno AppId.
-5. `sh packaging/install.sh`.
+5. `sh packaging/install.sh`. To check it, compare with the build (`cmp ~/.local/bin/marea target/release/marea`): there is no
+   `--version`, any unknown option opens the app on the user's own profile.
 6. Showcase check (CLAUDE.md rule): portfolio facts live in
    /home/plugga404/Documents/VS_files/personal/projects/Matteo404404.github.io/projects.json
    (Marea: "270 lessons per language"); run the showcase skill only if a published fact changes.
