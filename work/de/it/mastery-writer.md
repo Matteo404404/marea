@@ -306,3 +306,7 @@ Rules added after a week go below this line.
 - A genre keeps its order: a paper has nothing but the last line after its thanks, and no thought on the results comes after them (44: discussion after «Dank gebührt»).
 - A participle phrase speaks of the subject, also in an exercise: «Die Zeit vergeht, den Kopf über das Heft gebeugt» (45).
 - Added lines are literal German about things that can happen: «eine Wolke auf dem Rücken eines Elefanten», «ein Witz, den keiner kennt», «man konnte die Aufgabe gut ins Heft schreiben» say nothing (43, 45, 47).
+- A blank in ex2 is a form the lesson brought, found in its text or notes; «der Chef [sei] nicht im Haus» under a lesson on numbers and legends is not (47, 48).
+- Every clue agrees with the finale down to the room: the bulb is changed next door, so the light flickers from next door (48).
+- Standard German of Germany unless the lesson is about another country: «die Turnhalle», not «der Turnsaal» (49).
+- An example in a revision table is a whole item or a whole sentence of it, never one cut short with a new full stop (49).
