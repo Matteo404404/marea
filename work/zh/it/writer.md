@@ -188,3 +188,11 @@ Report briefly: per lesson the checker output, the pinyin lines you wrote by han
 - A culture subject used once is not used again (the New Year's ravioli are in 6, the parks in 8, the KTV in 27): look at the earlier lessons' culture before writing.
 - "Come nella lezione N" only when the word has the same meaning there; when the meaning changes, say so ("nella lezione 15 era in che modo").
 - An Italian word quoted ("che", "e", "a") stands in "...", never in «».
+
+## Rules added after week 6
+
+- Tick the block's Words for measure words too: every new noun that has one in the plan gets it in a note, with pinyin (嘴, 药, 问题, 超市, 锁, 电视 ...).
+- A revision table has every row the plan lists (105, 250, 1000 ...): a form no dialogue holds goes in the "Completamento" line with its value; a row's class is true (穿红大衣的 is a whole phrase, not an adjective).
+- ex1 and ex2 practise the lesson's new grammar (要是, 什么都), and each blank has one answer a Chinese would accept: 能 also fits where 可以 is blanked, 好 where 完 follows 吃.
+- A culture paragraph is checked against every earlier one: hot water on trains (11), neighbours in lifts and WeChat at work (34) are used.
+- A tone or a structure claim holds for the word as it is said there: 北口 is said béikǒu; 在我家喝茶呢 has 在 of place, not of "stare facendo".
