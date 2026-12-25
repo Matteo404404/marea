@@ -152,3 +152,6 @@ Report briefly: per lesson the checker output, the pinyin lines you wrote by han
 - A note says nothing about a word's history, sound or "Pisa"-like likeness that you cannot state as fact; a culture paragraph has no "the most common", "nobody minds", "more than".
 - Tables have no `|---|` row (see 007). The Grammar field's extra points (languages with 文/语, «呢» for "where is") are in a note too.
 - Week 2 onwards keeps a few word-for-word brackets, one per new structure, not none.
+- Every Chinese example in a revision table has its pinyin beside it. Each revision opens with words of its own on what that week taught, never the opening of an earlier revision.
+- Sounds are described with the words of the key: -ng is the n of "banco" with the tongue back, a third tone goes low (it does not "fall", which is the fourth), 二 èr has the vowel of the English "the".
+- A thing keeps one Italian name in the whole course: 火锅 = fonduta cinese, 面条 = spaghetti, 饺子 = ravioli, 老板 = titolare.
