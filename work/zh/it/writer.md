@@ -144,3 +144,11 @@ Report briefly: per lesson the checker output, the pinyin lines you wrote by han
 - A revision table that teaches pronunciation says how the letter is said, not only where it occurs; each example is one line or word of the lesson cited, never two lines joined.
 - A culture paragraph says something the reader did not know and that is certain (how relatives are named, what is on the table), never a general remark on family or respect.
 - A glossed word has the Italian an Italian says (好吃 = buono, saporito), then the literal sense; "scusa" for 你, "scusi" for 您, in notes and exercises too.
+
+## Rules added after week 2
+
+- One form per speaker reaches fixed phrases too: between two who say 你, «请坐» is "siediti, prego" or "accomodati", never "si accomodi".
+- Read each ex Chinese as something said aloud: not 咖啡太热 for a drink to refuse, not 这儿有一个人吗 for "is anyone here?", not a bare 请吃. An exercise that differs from a dialogue line only by 他/她 or one name is a repeat.
+- A note says nothing about a word's history, sound or "Pisa"-like likeness that you cannot state as fact; a culture paragraph has no "the most common", "nobody minds", "more than".
+- Tables have no `|---|` row (see 007). The Grammar field's extra points (languages with 文/语, «呢» for "where is") are in a note too.
+- Week 2 onwards keeps a few word-for-word brackets, one per new structure, not none.

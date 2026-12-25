@@ -1,0 +1,92 @@
+course: zh
+stage: foundation
+bases: it
+
+== 12 A1
+numeral: 第十二课
+title: 这双鞋是谁的？
+title.it: Di chi sono queste scarpe?
+
+voices: f m f m f m f m f m
+dialogue:
+- 这双鞋是你的吗？
+  pron: Zhè shuāng xié shì nǐ de ma?
+  it: Queste scarpe sono tue (questo paio di scarpe è di te)?
+- 不是，我的是黑的。
+  pron: Bú shì, wǒ de shì hēi de.
+  it: No, le mie sono nere (le mie sono quelle nere).
+- 这双黑的是不是你的？
+  pron: Zhè shuāng hēi de shì bu shì nǐ de?
+  it: Queste nere sono tue?
+- 不是，太小了。
+  pron: Bú shì, tài xiǎo le.
+  it: No, sono troppo piccole.
+- 那双很大，是你的吧？
+  pron: Nà shuāng hěn dà, shì nǐ de ba?
+  it: Quelle sono molto grandi: sono tue, no?
+- 也不是，太大了。
+  pron: Yě bú shì, tài dà le.
+  it: Nemmeno, sono troppo grandi.
+- 那你的鞋在哪儿？
+  pron: Nà nǐ de xié zài nǎr?
+  it: Allora dove sono le tue scarpe?
+- 这双新的是谁的？
+  pron: Zhè shuāng xīn de shì shéi de?
+  it: Queste nuove, di chi sono?
+- 不知道。
+  pron: Bù zhīdào.
+  it: Non lo so.
+- 那是我的吧！
+  pron: Nà shì wǒ de ba!
+  it: Allora saranno le mie!
+
+sounds.it:
+1. «鞋 xié» ha la x di «谢 xiè» della lezione 2 e la e chiara di «也 yě» della lezione 3: una sillaba sola, senza staccare.
+2. «知 zhī»: la i dopo zh non è una i italiana. La lingua resta indietro, come per «是 shì» della lezione 4, e la voce continua senza il sorriso. «双 shuāng» si dice in un fiato, come una sillaba sola.
+3. «的 de» è una sillaba brevissima: nessun tono, una e spenta e una d senza soffio. Dillo piano, quasi senza sentirla.
+
+notes.it:
+1. «的 de»: lega chi possiede alla cosa. «你的鞋 nǐ de xié» sono le tue scarpe, «谁的鞋 shéi de xié» le scarpe di chi: l'ordine è l'opposto del "di" italiano, il possessore viene prima. Con i familiari il «的 de» non serve: «我妈妈 wǒ māma», mia mamma, come nella lezione 4.
+2. «鞋 xié» (双 shuāng, 只 zhī): la parola di misura sta tra «这 zhè» e il nome: «这双鞋 zhè shuāng xié», mai «这鞋双 zhè xié shuāng». «双 shuāng» è il paio, quello che va a coppie; «只 zhī» è uno solo. Nel carattere, a sinistra, c'è il cuoio (革): per ricordarlo, le scarpe sono di cuoio.
+3. «黑的 hēi de»: un aggettivo con «的 de» fa il lavoro di un nome, e il nome cade: «我的是黑的 wǒ de shì hēi de», le mie sono nere. Dopo «是 shì», un colore prende quasi sempre «的 de».
+4. «那 nà»: quel, con la parola di misura, «那双很大 nà shuāng hěn dà», quel paio è molto grande. All'inizio della frase vuol dire allora, come nella lezione 3: «那你的鞋在哪儿？ Nà nǐ de xié zài nǎr?», allora dove sono le tue scarpe? È la stessa parola.
+5. «小 xiǎo» e «大 dà»: per ricordarlo, «大 dà» è un uomo con le braccia aperte, e «小 xiǎo» ha tre piccoli tratti, come una cosa piccola. «太小了 tài xiǎo le» e «太大了 tài dà le» vogliono dire troppo piccole, troppo grandi (davvero troppo): «太 tài» davanti all'aggettivo, come «太热 tài rè» della lezione 8, e «了 le» in fondo. Il «了 le» lo vedremo nelle lezioni 16 e 17.
+6. «知道 zhīdào»: sapere un fatto. «不知道 bù zhīdào» vuol dire non lo so. Per una persona, come in «不认识 bú rènshi» della lezione 9, si usa un'altra parola.
+7. «吧 ba»: in fondo alla frase è una supposizione che aspetta un sì: «是你的吧？ shì nǐ de ba?», sono tue, no? La stessa parola chiude l'ultima riga, dove la supposizione è di chi parla.
+
+ex1:
+- 这双鞋很新。
+  pron: Zhè shuāng xié hěn xīn.
+  it: Queste scarpe sono nuove.
+- 那双鞋太大了。
+  pron: Nà shuāng xié tài dà le.
+  it: Quelle scarpe sono troppo grandi.
+- 他不知道。
+  pron: Tā bù zhīdào.
+  it: Lui non lo sa.
+- 那是他的吗？
+  pron: Nà shì tā de ma?
+  it: Quello è suo?
+- 我的鞋很小。
+  pron: Wǒ de xié hěn xiǎo.
+  it: Le mie scarpe sono piccole.
+
+ex2:
+- 你[知道]他是谁吗？
+  pron: Nǐ zhīdào tā shì shéi ma?
+  it: Sai chi è lui?
+- 那[双]鞋是谁的？
+  pron: Nà shuāng xié shì shéi de?
+  it: Di chi sono quelle scarpe?
+- 你的[鞋]很大。
+  pron: Nǐ de xié hěn dà.
+  it: Le tue scarpe sono grandi.
+- 这双鞋[太]小了。
+  pron: Zhè shuāng xié tài xiǎo le.
+  it: Queste scarpe sono troppo piccole.
+- [这]双鞋是我的。
+  pron: Zhè shuāng xié shì wǒ de.
+  it: Queste scarpe sono mie.
+
+culture.it:
+In molte case cinesi ci si toglie le scarpe appena si entra, le si lascia vicino alla porta, e dentro si indossano le pantofole. Quando arriva un ospite, di solito gliene porgono un paio. In alcune case c'è un armadio pieno di pantofole, proprio per chi viene a trovare la famiglia. È un gesto semplice, che dice all'ospite di sentirsi a casa.

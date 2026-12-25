@@ -1,0 +1,95 @@
+course: zh
+stage: foundation
+bases: it
+
+== 13 A1
+numeral: 第十三课
+title: 你会做饭吗？
+title.it: Sai cucinare?
+
+voices: f m f m f m f m f m
+dialogue:
+- 你会做饭吗？
+  pron: Nǐ huì zuòfàn ma?
+  it: Sai cucinare?
+- 会一点儿。你呢？
+  pron: Huì yìdiǎnr. Nǐ ne?
+  it: Un po' (so un po'). E tu?
+- 我不会，我会吃！
+  pron: Wǒ bú huì, wǒ huì chī!
+  it: Io no, so solo mangiare!
+- 那你爱不爱吃面条？
+  pron: Nà nǐ ài bu ài chī miàntiáo?
+  it: Allora ti piacciono gli spaghetti?
+- 太好了！我爱吃面条！
+  pron: Tài hǎo le! Wǒ ài chī miàntiáo!
+  it: Che bello! Adoro gli spaghetti!
+- 你吃不吃牛肉？
+  pron: Nǐ chī bu chī niúròu?
+  it: Mangi il manzo?
+- 吃！牛肉面很好吃！
+  pron: Chī! Niúròumiàn hěn hǎochī!
+  it: Sì! Quelli al manzo sono buonissimi!
+- 好，请坐，请坐！
+  pron: Hǎo, qǐng zuò, qǐng zuò!
+  it: Bene, siediti, siediti!
+- 这是什么？
+  pron: Zhè shì shénme?
+  it: Cos'è questo?
+- 方便面！牛肉的！
+  pron: Fāngbiànmiàn! Niúròu de!
+  it: Spaghetti istantanei! Al manzo!
+
+sounds.it:
+1. «会 huì» è una sillaba sola, huei: la h con il soffio, poi la u che scivola nella e. Non dirla come due sillabe, hu-i.
+2. -ian si dice ièn, con la e aperta: «面 miàn» e «点 diǎn» non suonano come il nome Diana. La n chiude la sillaba con la punta della lingua.
+3. «一 yī» davanti a un terzo tono diventa yì: «一点儿 yìdiǎnr». Davanti a «个 ge», invece, diventa yí, come in «有一个» della lezione 11.
+
+notes.it:
+1. «会 huì»: saper fare, perché lo si è imparato. «你会做饭吗？ Nǐ huì zuòfàn ma?», sai cucinare? «会唱歌 huì chànggē», sa cantare, è la stessa cosa con un altro verbo. Con la negazione si dice «我不会 wǒ bú huì», non so, con «不» che diventa bú davanti al quarto tono. Lo abbiamo già visto nella lezione 11, «我们都会做», la sappiamo fare tutti. Per le lingue si aggiunge al paese «文 wén» o «语 yǔ»: «中文 Zhōngwén», il cinese, «意大利文 Yìdàlìwén», l'italiano, «英语 Yīngyǔ», l'inglese. «会说中文 huì shuō Zhōngwén» è saper parlare cinese.
+2. «做饭 zuòfàn»: cucinare. «饭 fàn» (碗 wǎn, 顿 dùn) è il riso cotto, e in generale il pasto. Il segno a sinistra, 饣, è il cibo, come in «饺 jiǎo» della lezione 6: per ricordarlo, il pasto ha il suo segno.
+3. «会一点儿 huì yìdiǎnr» e «你呢？ Nǐ ne?»: «一点儿 yìdiǎnr» viene dopo il verbo e vuol dire un po': so un po'. «呢 ne» dopo una parola riprende la domanda: «你呢？ Nǐ ne?» vuol dire e tu? Dopo un nome, «呢 ne» chiede anche dove sia: «我的笔呢？ Wǒ de bǐ ne?», e la mia penna? Il «儿» in fondo è una r, come in «这儿» della lezione 9.
+4. «爱不爱 ài bu ài» e «面条 miàntiáo»: la domanda con il verbo, come «喝不喝» della lezione 2, qui con «爱 ài». «爱 ài» davanti a un verbo, «爱吃 ài chī», vuol dire che piace mangiare. «面条 miàntiáo» sono gli spaghetti cinesi, di farina.
+5. «太好了 tài hǎo le»: che bello! È «太……了» della lezione 12, ma qui è un'esclamazione, e il «了» non dice nulla del passato: lo vedremo nelle lezioni 16 e 17.
+6. «请坐 qǐng zuò» e «坐 zuò»: «请 qǐng» viene prima di quello che si chiede, e non alla fine come il nostro per favore: «请坐 qǐng zuò» vuol dire siediti, prego, o si accomodi. «坐 zuò» sono due persone (人) sopra la terra (土): per ricordarlo, chi si siede sta a terra con gli altri.
+7. «方便面 fāngbiànmiàn» e «牛肉的 niúròu de»: gli spaghetti istantanei; «方便 fāngbiàn» è comodo, pratico. «牛肉的» sono quelli al manzo: il nome «面 miàn» cade e resta il «的 de», come in «黑的 hēi de» della lezione 12. «牛肉 niúròu» (块 kuài, 斤 jīn) è la carne di manzo.
+
+ex1:
+- 他会唱歌。
+  pron: Tā huì chànggē.
+  it: Lui sa cantare.
+- 我不会做饭。
+  pron: Wǒ bú huì zuòfàn.
+  it: Io non so cucinare.
+- 请坐，我们吃面条。
+  pron: Qǐng zuò, wǒmen chī miàntiáo.
+  it: Siediti, mangiamo gli spaghetti.
+- 你爱吃牛肉吗？
+  pron: Nǐ ài chī niúròu ma?
+  it: Ti piace il manzo?
+- 你会不会做比萨？
+  pron: Nǐ huì bu huì zuò bǐsà?
+  it: Sai fare la pizza?
+
+ex2:
+- 她[会]做饭吗？
+  pron: Tā huì zuòfàn ma?
+  it: Lei sa cucinare?
+- 我妈妈[爱]吃面条。
+  pron: Wǒ māma ài chī miàntiáo.
+  it: Mia mamma ama mangiare gli spaghetti.
+- 我想吃饭，你[呢]？
+  pron: Wǒ xiǎng chī fàn, nǐ ne?
+  it: Io ho voglia di mangiare, e tu?
+- [请]喝咖啡。
+  pron: Qǐng hē kāfēi.
+  it: Prego, bevi il caffè.
+- [面条]很好吃。
+  pron: Miàntiáo hěn hǎochī.
+  it: Gli spaghetti sono buonissimi.
+
+culture.it:
+Sui treni e nelle stazioni cinesi l'acqua calda si trova quasi ovunque: nelle carrozze e nelle sale d'attesa ci sono distributori di acqua calda, e chi viaggia porta con sé la tazza o la confezione di spaghetti istantanei. Basta versare l'acqua, aspettare qualche minuto, e il pasto è pronto. Di notte sono una cena comoda per chi torna tardi dal lavoro o aspetta un treno: bastano una forchetta di plastica, spesso già nella confezione, e un posto dove appoggiarsi.
+
+aside.it:
+Domani arriva il ripasso: in due settimane hai già capito una cena intera, con le sue domande e la sua sorpresa.

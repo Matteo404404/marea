@@ -1,0 +1,87 @@
+course: zh
+stage: foundation
+bases: it
+
+== 9 A1
+numeral: 第九课
+title: 这儿很安静
+title.it: Qui è tranquillo
+
+voices: m f m f m f m f m
+dialogue:
+- 你住哪儿？
+  pron: Nǐ zhù nǎr?
+  it: Dove abiti?
+- 我住这儿。你也住这儿吗？
+  pron: Wǒ zhù zhèr. Nǐ yě zhù zhèr ma?
+  it: Abito qui. Abiti qui anche tu?
+- 是。这儿很安静。
+  pron: Shì. Zhèr hěn ānjìng.
+  it: Sì. Qui è tranquillo.
+- 不安静！有人唱歌。
+  pron: Bù ānjìng! Yǒu rén chànggē.
+  it: Non è tranquillo! Qualcuno canta (c'è persona che canta).
+- 好听不好听？
+  pron: Hǎotīng bu hǎotīng?
+  it: È bello da sentire?
+- 很难听！
+  pron: Hěn nántīng!
+  it: Stonatissimo!
+- 你认识他吗？
+  pron: Nǐ rènshi tā ma?
+  it: Lo conosci?
+- 不认识。他是谁？
+  pron: Bú rènshi. Tā shì shéi?
+  it: Non lo conosco. Chi è?
+- 是我。我爱唱歌！
+  pron: Shì wǒ. Wǒ ài chànggē!
+  it: Sono io. Mi piace cantare!
+
+sounds.it:
+1. Il -n e il -ng non sono la stessa cosa: in «安静 ānjìng» la prima sillaba, «ān», chiude con la punta della lingua dietro i denti, come la n di "pan"; la seconda, «jìng», resta aperta in fondo alla gola, come la ng di "banco". Non aggiungere mai una vocale alla fine.
+2. La r di «人 rén» e di «认 rèn» è la sc di "sci" fatta con la voce, come in «热 rè» della lezione 8. La e che la segue è breve e spenta: non la dire come la nostra è.
+
+notes.it:
+1. «住 zhù» e «这儿 zhèr»: «住 zhù» è abitare, e il luogo viene subito dopo, senza preposizione: «住这儿 zhù zhèr», abitare qui. Si può dire anche «住在这儿 zhù zài zhèr». «你住哪儿？ Nǐ zhù nǎr?», dove abiti?, è una domanda normale tra vicini. «这儿 zhèr» è qui, con la r finale come «哪儿 nǎr» della lezione 6.
+2. «安 ān» (in «安静 ānjìng»): sotto il tetto (宀) c'è «女 nǚ», donna. Per ricordarlo, non come storia del carattere: il tetto sopra la donna è la casa tranquilla. «安静 ānjìng» è un aggettivo, e «很安静 hěn ānjìng» è una frase intera, come «很忙 hěn máng» della lezione 1: non c'è «是 shì» davanti.
+3. «有人 yǒu rén»: qualcuno, c'è qualcuno che. «有人唱歌 yǒu rén chànggē» non dice chi canta: dice che c'è qualcuno che canta. «有 yǒu» è avere della lezione 5, qui vuol dire c'è, e «人 rén» (个 ge) è la persona.
+4. «好听 hǎotīng» e «难听 nántīng»: «好 hǎo» o «难 nán» davanti a un verbo vogliono dire bello da, brutto da: «好听» è piacevole da sentire, «难听» è stonato. Con due sillabe la domanda ripete la parola, «好听不好听？ Hǎotīng bu hǎotīng?», oppure la prima metà, «好不好听？ Hǎo bu hǎo tīng?». «听 tīng» ha ancora la bocca (口), anche se si sente con le orecchie: nella forma tradizionale 聽 c'era l'orecchio.
+5. «认识 rènshi»: conoscere una persona. «你认识他吗？ Nǐ rènshi tā ma?», lo conosci? «不认识 bú rènshi», non lo conosco: «不 bù» davanti al quarto tono diventa bú, come in «不要 bú yào» della lezione 2. Per una cosa che si sa, invece, si usa un'altra parola, che vedremo più avanti.
+6. «爱 ài», «唱歌 chànggē» e «是我 shì wǒ»: «爱 ài» davanti a un verbo vuol dire amare, avere l'abitudine di, o piacere. «唱歌 chànggē», cantare, è alla lettera "cantare canzoni": «歌 gē» è la canzone, e l'oggetto fa già parte del verbo. «是我 shì wǒ» è sono io, con «是 shì» tra due pronomi o nomi, come in «这是我 zhè shì wǒ» della lezione 4.
+
+ex1:
+- 他住这儿吗？
+  pron: Tā zhù zhèr ma?
+  it: Lui abita qui?
+- 他爱唱歌。
+  pron: Tā ài chànggē.
+  it: Gli piace cantare.
+- 你认识我妈妈吗？
+  pron: Nǐ rènshi wǒ māma ma?
+  it: Conosci mia mamma?
+- 这儿有人住吗？
+  pron: Zhèr yǒu rén zhù ma?
+  it: Ci abita qualcuno, qui?
+- 他唱歌很难听。
+  pron: Tā chànggē hěn nántīng.
+  it: Quando canta è proprio brutto da sentire.
+
+ex2:
+- 她[住]哪儿？
+  pron: Tā zhù nǎr?
+  it: Dove abita lei?
+- 这儿[安静]吗？
+  pron: Zhèr ānjìng ma?
+  it: È tranquillo qui?
+- 我们[认识]他。
+  pron: Wǒmen rènshi tā.
+  it: Noi lo conosciamo.
+- 他[爱]吃饺子。
+  pron: Tā ài chī jiǎozi.
+  it: Gli piacciono i ravioli.
+- 她唱歌很[好听]。
+  pron: Tā chànggē hěn hǎotīng.
+  it: Quando canta è bello sentirla.
+
+culture.it:
+In Cina si canta volentieri, anche in pubblico: nei parchi, al mattino, c'è spesso chi canta in gruppo, e accanto altri fanno ginnastica senza badarci. Il luogo classico per cantare però è il KTV, il karaoke cinese: si affitta una saletta con gli amici e si va avanti per ore, una canzone dopo l'altra. Chi stona non deve preoccuparsi troppo: quello che conta è stare insieme, e la canzone continua lo stesso.

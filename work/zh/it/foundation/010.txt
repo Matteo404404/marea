@@ -1,0 +1,89 @@
+course: zh
+stage: foundation
+bases: it
+
+== 10 A1
+numeral: 第十课
+title: 几个人？
+title.it: Quante persone?
+
+voices: f m f m f m f m f
+dialogue:
+- 你们好！几个人？
+  pron: Nǐmen hǎo! Jǐ ge rén?
+  it: Buonasera! Siete in quanti?
+- 八个人。
+  pron: Bā ge rén.
+  it: In otto.
+- 一、二、三、四、五、六、七。七个人！
+  pron: Yī, èr, sān, sì, wǔ, liù, qī. Qī ge rén!
+  it: Uno, due, tre, quattro, cinque, sei, sette. Sette persone!
+- 不对，我们是八个人！
+  pron: Bú duì, wǒmen shì bā ge rén!
+  it: No, non torna: siamo in otto!
+- 谁不在？
+  pron: Shéi bú zài?
+  it: Chi manca?
+- 一、二、三、四、五、六、七……谁不在？
+  pron: Yī, èr, sān, sì, wǔ, liù, qī…… Shéi bú zài?
+  it: Uno, due, tre, quattro, cinque, sei, sette... Chi manca?
+- 你也吃火锅吗？
+  pron: Nǐ yě chī huǒguō ma?
+  it: Anche tu mangi la fonduta cinese?
+- 我也吃！
+  pron: Wǒ yě chī!
+  it: Anch'io!
+- 那是八个人！
+  pron: Nà shì bā ge rén!
+  it: Allora siete otto!
+
+sounds.it:
+1. In «四 sì» la i dopo la s non è la i di "sì": come nella lezione 6, con «公司 gōngsī», la lingua resta ferma e la voce esce come un ronzio. Non dire "si", né "sci".
+2. «一 yī», «七 qī» e «八 bā» hanno il primo tono, alto e piatto, come una nota tenuta: la voce non scende alla fine della parola, anche quando la contano una per una. «七 qī» ha un soffio forte, «八 bā» non ne ha.
+3. «六 liù» si dice liou, con la i breve e la u che si chiude. «二 èr» è una sola vocale, breve e spenta, con la punta della lingua piegata indietro: non c'è nessuna i, e la r non vibra.
+
+notes.it:
+1. «几个人？ Jǐ ge rén?»: quante persone? «几 jǐ» chiede un numero piccolo, fino a una decina, e sta dove starà la risposta, come «什么 shénme» della lezione 2. Dopo «几 jǐ» c'è la parola di misura, «个 ge», come dopo ogni numero.
+2. «八个人 bā ge rén»: numero, parola di misura, nome. «个 ge» è la parola di misura più comune, per le persone e per molte cose: «八个人», mai «八人 bā rén» nel parlato. Il nome non ha plurale: «人 rén» resta uguale, e il numero dice quanti sono. La serie si completa con «零 líng», zero, «九 jiǔ», nove, e «十 shí», dieci: nei dialoghi arrivano più avanti.
+3. «一、二、三…… yī, èr, sān……»: i numeri da uno a sette. «一 yī», «二 èr» e «三 sān» sono i tratti stessi: uno, due, tre trattini. «二 èr» si conta così, ma davanti a una parola di misura cambia: lo vedremo nella lezione 20. Non confondere «人 rén», «个 ge», «八 bā» e «入 rù», entrare: per ricordarli, in «人 rén» i due tratti si toccano in cima, in «八 bā» stanno staccati, «个 ge» ha un tratto in più sotto, e in «入 rù» il tratto di destra sale sopra l'altro.
+4. «不对 bú duì»: sbagliato, non è così. «不» davanti al quarto tono diventa bú. Non va confuso con «不是 bú shì» della lezione 7: «不对» dice che un conto non torna, «不是» che una cosa non è un'altra.
+5. «谁不在？ Shéi bú zài?»: chi non c'è? «谁 shéi» è il soggetto, e il soggetto sta in testa, dove starebbe la risposta. «不在 bú zài» è non essere in un posto, come in «我不在公司 wǒ bú zài gōngsī» della lezione 6.
+6. «也 yě» e «火锅 huǒguō»: «你也吃火锅吗？ Nǐ yě chī huǒguō ma?», anche tu mangi la pentola di brodo? «也 yě» va prima del verbo, come nella lezione 3. «火锅 huǒguō», la fonduta cinese, è una pentola di brodo che bolle al centro del tavolo: ognuno vi cuoce quello che sceglie.
+7. «那是八个人！ Nà shì bā ge rén!»: «那 nà» qui vuol dire allora, come nella lezione 3, e «是 shì» presenta il conto: allora siete otto.
+
+ex1:
+- 你们几个人？
+  pron: Nǐmen jǐ ge rén?
+  it: Quante persone siete?
+- 我们六个人。
+  pron: Wǒmen liù ge rén.
+  it: Siamo in sei.
+- 谁在家？
+  pron: Shéi zài jiā?
+  it: Chi c'è a casa?
+- 我也吃火锅。
+  pron: Wǒ yě chī huǒguō.
+  it: Anch'io mangio la fonduta cinese.
+- 五个人吃八个包子。
+  pron: Wǔ ge rén chī bā ge bāozi.
+  it: Cinque persone mangiano otto baozi.
+
+ex2:
+- 我们[七]个人。
+  pron: Wǒmen qī ge rén.
+  it: Siamo in sette.
+- 你家有[几]个人？
+  pron: Nǐ jiā yǒu jǐ ge rén?
+  it: In quanti siete in famiglia?
+- 四个人吃[八]个饺子。
+  pron: Sì ge rén chī bā ge jiǎozi.
+  it: Quattro persone mangiano otto ravioli.
+- 我不吃[火锅]。
+  pron: Wǒ bù chī huǒguō.
+  it: Io non mangio la fonduta cinese.
+- 他有三[个]手机。
+  pron: Tā yǒu sān ge shǒujī.
+  it: Lui ha tre telefoni.
+
+culture.it:
+La fonduta cinese, «火锅 huǒguō», è un pasto da fare in gruppo: al centro del tavolo bolle un brodo, e ognuno cuoce nel brodo le verdure, la carne o i funghi che ha scelto. Si mangia piano, si chiacchiera, e si ordina a mano a mano. Molti ristoranti dividono la pentola a metà, con un brodo piccante da una parte e uno delicato dall'altra, perché non tutti amano il piccante. Anche contare si fa con le mani: da uno a cinque con le dita aperte, e dal sei al dieci con gesti precisi di una mano sola, che si capiscono anche da lontano.
