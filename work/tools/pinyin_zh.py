@@ -94,8 +94,9 @@ def cut(d, clause):
         if w == "个人" and before and before in zh.COUNT or len(w) == 2 and w[0] == "不" and w[1] == before:  # yí ge rén, yào bu yào
             words += w
             continue
-        if re.fullmatch(".得[上下进出回过起][来去]", w):  # kàndechūlai is put together below
-            words += [w[:-3], w[-3], w[-2:]]
+        if w in ("来", "去") and re.fullmatch(".得[上下进出回过起]", words[-1] if words else ""):  # 看得出 来: put together below, kàndechūlai
+            v = words.pop()
+            words += [v[0], v[1], v[2] + w]
             continue
         if len(w) < 2 or NUMERAL.fullmatch(w) or e.get("h") or "o" in e:
             if len(w) == 1 and words and len(words[-1]) == 1 and d.kinds(words[-1] + w) == {"name"}:
