@@ -275,3 +275,11 @@ Report briefly: per lesson the checker output, the pinyin lines you wrote by han
 - When a character passes from 您 to 你 the Italian passes from Lei to tu in that very line, and a note says why: it is part of the scene (lesson 87).
 - A word keeps one pinyin through the whole course: grep the earlier lessons before writing it (母亲 mǔqīn, 好记 hǎo jì, 只有 zhǐyǒu, 十几 shíjǐ).
 - "Per ricordarlo:" opens its sentence, it is never hung at the end.
+
+## Rules added after week 14
+
+- A claim about a part of a character is checked side by side: 曷 is on the left in 歇 and on the right in 喝, not "on the right in both".
+- Tick the block's Characters, Notes, Grammar and Culture once more: 由/油, 雪, 信, 甜, 咸, 枣, 层, 小心, the gifts and the lifts were missing or replaced.
+- ex2 never blanks 由于 (因为 fits) or 不少 (很多 fits), covers each new structure it can, and never blanks half a word (the 公 of 公鸡).
+- ex1 and ex2 use only words met: 生活, 钱包, 办公室 are unmet even if their characters are known, and 意见 comes first in 95.
+- An Italian line says what joins two halves: 直到上星期 + an event is "così fino alla settimana scorsa, quando ...", never "fino alla settimana scorsa ha inventato".
