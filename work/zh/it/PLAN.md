@@ -39,6 +39,7 @@ From /home/plugga404/Documents/VS_files/personal/projects/marea:
    python3 -I work/tools/check_zh.py --test
    python3 -I work/tools/pinyin_zh.py --test
    python3 -I work/tools/plan_zh.py --test
+   python3 -I work/tools/quote_zh.py --test
    python3 -I work/tools/check_zh.py work/zh/it/foundation.md
    ls ~/.local/share/marea-german/LanguageTool-6.6/languagetool-commandline.jar
    ```

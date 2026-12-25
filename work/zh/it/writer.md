@@ -162,3 +162,7 @@ Report briefly: per lesson the checker output, the pinyin lines you wrote by han
 - Tick the "explained" Grammar of the block clause by clause (minutes with 分, no 了 with 是, 在, 有 and adjectives in the past), and the plan's Notes pairs (老王, 楼上, 女儿).
 - "Lo abbiamo visto nella lezione N" only for a form that first_seen.py finds there; never "mai", "senza" or "vuole" as an absolute when people also say it otherwise.
 - The Italian of Lei has a capital everywhere (Lei, Suo); nothing above the last line's note says what the twist reveals (that 豆豆 is the dog).
+- A note starts from the few words it explains, not from the whole line with its translation, and says one or two things: a note of more than about 90 words is two notes, or has something to cut.
+- Every «...» of characters has its pinyin, the measure words in brackets too: «电影 diànyǐng» (部 bù).
+- No comparison between two different 了: 太小了 is "troppo", not a change.
+- A form is named by what it does ("si usa con", "si dice a"), in Italian that an Italian would write; Italian words stand in "...", never in «».
