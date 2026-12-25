@@ -254,3 +254,10 @@ Report briefly: per lesson the checker output, the pinyin lines you wrote by han
 - Nothing in a lesson takes a side on politics: mainland China and Taiwan are two usages of one language, never "un paese".
 - V得 + direction is one word too: tīngdechūlai, kàndechūlai; and V满 is one word: zhànmǎnle, zuòmǎnle.
 - When a character says 您 where an Italian would say tu (a grandson to his grandmother), the Italian keeps Lei and a note says why, once.
+
+## Rules added after week 12
+
+- ex2 blanks the lesson's new structure in at least two sentences, one answer only: never 不管 against 无论, 即使 against 就算, 华语 against 中文, 都 where 也 fits too.
+- A comment on the plan's Notes and Characters is ticked to the end: 众, 够花了, the sum of 快六百块, 让人羡慕, the 火 and 王 families, 巾, 没有人不 were all missing.
+- Family words are counted: 奶奶的奶奶 is the trisnonna, not the bisnonna; a character's parts are checked in their place (驾 has 马 below, not on the left).
+- An exercise with a 既然 or a 即使 still has to be something people say (not 他买了一张门票，太不便宜了), and its Italian must not add a sense the Chinese lacks.
