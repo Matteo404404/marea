@@ -28,7 +28,7 @@ NOT_NUMBERS = ("万一", "千万", "一一")
 TITLES = "先生|小姐|女士|太太|老师|经理|医生|大夫|师傅|教授|同学|阿姨|叔叔|总|大妈|大爷|大娘|奶奶|爷爷|姑娘|编辑|导演|记者|司机|律师"
 SURNAMES = "王李张刘陈杨黄赵吴周徐孙马朱胡郭何高林罗郑梁谢宋唐许韩冯邓曹彭曾萧田董袁潘于蒋蔡余杜叶程苏魏吕丁任沈姚卢姜崔钟谭陆汪范金石廖贾夏韦付方白邹孟熊秦邱江尹薛闫段雷侯龙史陶黎贺顾毛郝龚邵万钱严覃武戴莫孔向汤"
 TWO_WAYS = set("还给 都会 大都 一行 得了 不得 没收 同行 好学 正当 朝阳 重读 教学 看中 空地 着手 本行 地带".split())  # huángěi, or hái gěi
-RESULT = "完懂掉错住坏饱"  # after a verb of one syllable: chīwán
+RESULT = "完懂掉错住坏饱满"  # after a verb of one syllable: chīwán
 
 
 def figures(d, text):
@@ -93,6 +93,9 @@ def cut(d, clause):
         before = words[-1][-1] if words else ""
         if w == "个人" and before and before in zh.COUNT or len(w) == 2 and w[0] == "不" and w[1] == before:  # yí ge rén, yào bu yào
             words += w
+            continue
+        if re.fullmatch(".得[上下进出回过起][来去]", w):  # kàndechūlai is put together below
+            words += [w[:-3], w[-3], w[-2:]]
             continue
         if len(w) < 2 or NUMERAL.fullmatch(w) or e.get("h") or "o" in e:
             if len(w) == 1 and words and len(words[-1]) == 1 and d.kinds(words[-1] + w) == {"name"}:
@@ -178,7 +181,7 @@ def clause_pinyin(d, clause, problems):
                 out[k][1] = zh.said_tone(d, chars, tones, k, 0, len(chars), w, i, then)[0][0]
                 if c == "不" and out[k][1] == 5 and 0 < k < len(chars) - 1 and chars[k - 1] != chars[k + 1] and chars[k - 2:k] != chars[k + 1:k + 3] and chars[k + 1:k + 3] != "清楚":
                     out[k][2] = out[k + 1][2] = ""  # kànbudǒng, but shì bu shì
-            if c == "得" and w[0] == "得" and out[k][0] == "de" and 0 < k < len(chars) - 1 and words[n + 1:n + 2] == [chars[k + 1]] and chars[k + 1] in RESULT + "见到动" and len(words[n - 1]) == 1 and "verb" in d.kinds(words[n - 1]):
+            if c == "得" and w[0] == "得" and out[k][0] == "de" and 0 < k < len(chars) - 1 and (words[n + 1:n + 2] == [chars[k + 1]] and chars[k + 1] in RESULT + "见到动" or re.fullmatch("[上下进出回过起][来去]", "".join(words[n + 1:n + 2]))) and len(words[n - 1]) == 1 and "verb" in d.kinds(words[n - 1]):
                 out[k][1], out[k][2], out[k + 1][2] = 5, "", ""  # chīdewán, tīngdejiàn, but chàng de hǎo
         at += len(w)
     return out
@@ -237,6 +240,7 @@ CASES = {
     "你好！我叫马可。": "Nǐ hǎo! Wǒ jiào Mǎkě.", "你是美国人吗？不是，我是意大利人。": "Nǐ shì Měiguórén ma? Bú shì, wǒ shì Yìdàlìrén.",
     "他跑得很快，我得走了。": "Tā pǎo de hěn kuài, wǒ děi zǒu le.", "这个多少钱？两块五。": "Zhège duōshao qián? Liǎng kuài wǔ.",
     "我想不起来，也听不清楚。": "Wǒ xiǎngbuqǐlai, yě tīng bu qīngchu.", "问问他吧。": "Wènwen tā ba.",
+    "谁都看得出来！": "Shéi dōu kàndechūlai!",
     "咱们吃得完吗？": "Zánmen chīdewán ma?", "你没弄坏我的锁吧？": "Nǐ méi nònghuài wǒ de suǒ ba?", "你看得懂看不懂？": "Nǐ kàndedǒng kànbudǒng?", "她喜欢不喜欢喝茶？要不要？好不好？": "Tā xǐhuan bu xǐhuan hē chá? Yào bu yào? Hǎo bu hǎo?", "我在2026年3月12号去过北京。": "Wǒ zài èr líng èr liù nián sānyuè shí'èr hào qùguo Běijīng.",
     "第一次、第二十一课。": "Dì yī cì, dì èrshíyī kè.", "王先生，小王来了。": "Wáng xiānsheng, Xiǎo Wáng lái le.", "我想看看那本书。": "Wǒ xiǎng kànkan nà běn shū.",
     "我吃完饭了，你呢？": "Wǒ chīwán fàn le, nǐ ne?", "西安很远，女儿不想去。": "Xī'ān hěn yuǎn, nǚ'ér bù xiǎng qù.", "她说：“你试试一下。”": "Tā shuō: “Nǐ shìshi yíxià.”",

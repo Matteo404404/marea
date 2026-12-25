@@ -8,6 +8,7 @@ in brackets after a noun, (个、位); a table cell of characters alone, unless 
 and of the exercises are pinyin_zh.py's job. What the dictionary cannot settle is printed and left as it is."""
 import re
 import sys
+import unicodedata
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -68,9 +69,14 @@ def note(d, line, asked):
     return re.sub(rf"(?<=» )\(({HAN}(?:、{HAN})*)\)", measures, line)
 
 
+def bare(s):
+    """The letters alone: no tones, no spaces."""
+    return re.sub("[^a-z]", "", "".join(c for c in unicodedata.normalize("NFD", s.lower()) if not unicodedata.combining(c)))
+
+
 def row(d, line, asked):
     cells = line.strip().strip("|").split("|")
-    letters = [re.sub("[^a-zà-ÿā-ǿ]", "", c.lower()) for c in cells]
+    letters = [bare(c) for c in cells]
     out = []
     for n, c in enumerate(cells):
         s = c.strip()
@@ -79,7 +85,7 @@ def row(d, line, asked):
             p = said(d, s)
             if p is None:
                 asked.append(s)
-            elif not any(re.sub("[^a-zà-ÿā-ǿ]", "", p.lower()) in x for x in letters):
+            elif not any(bare(p) in x for x in letters):  # without tones: a reading put by hand (bēizhe) wins
                 s = f"{s} {p}"
         out.append(f" {s} " if s else " ")
     return "|" + "|".join(out) + "|"
@@ -108,6 +114,7 @@ def selfcheck():
     assert said(d, "太……了") == "tài…… le"
     assert row(d, "| 几点 | jǐ diǎn | 几点开始？ | 16 |", a) == "| 几点 | jǐ diǎn | 几点开始？ Jǐ diǎn kāishǐ? | 16 |"
     assert row(d, "| 行 | háng | 银行 |", a) == "| 行 | háng | 银行 yínháng |"
+    assert row(d, "| 背着电脑 | bēizhe diànnǎo |", a) == "| 背着电脑 | bēizhe diànnǎo |"
     assert row(d, "| 他 | | numero + 个 | 12 |", a) == "| 他 tā | | numero + 个 | 12 |" and not a
     print("ok")
 

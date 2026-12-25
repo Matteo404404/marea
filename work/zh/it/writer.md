@@ -250,3 +250,7 @@ Report briefly: per lesson the checker output, the pinyin lines you wrote by han
 - An Italian line of the dialogue never says "another word" for the word itself without sense, and keeps the pun ("patate" for 土豆); a grandson who says 您 in Chinese says Lei in every Italian line.
 - Read the tool's pinyin of every new exercise: it glued 的话 into dehuà and 坐电梯 into one word, and gave 背着 "bèi" for bēi (carry on the back).
 - A quoted line in a note is copied from the dialogue (也不用吃饭, not 也不用睡觉), and "come nella lezione N" only for the same sense (行吗 is not 你真行).
+- When a line is about a word (chuzuche / jichengche), the Italian shows the word itself, in pinyin without tones and in quotation marks.
+- Nothing in a lesson takes a side on politics: mainland China and Taiwan are two usages of one language, never "un paese".
+- V得 + direction is one word too: tīngdechūlai, kàndechūlai; and V满 is one word: zhànmǎnle, zuòmǎnle.
+- When a character says 您 where an Italian would say tu (a grandson to his grandmother), the Italian keeps Lei and a note says why, once.
