@@ -264,3 +264,11 @@ Report briefly: per lesson the checker output, the pinyin lines you wrote by han
 - 里 after a noun is li, without a tone, in sentences and tables alike: yí jù huà li.
 - A possible or unreal 即使 / 就算 is "anche se" + subjunctive in the Italian ("anche se venissi..., non te lo direi").
 - 也 belongs to the word it touches: 去年夏天，你奶奶不是也病了吗 is "anche l'estate scorsa", not "anche tua nonna".
+
+## Rules added after week 13
+
+- A note's grammar and character claims are checked against the line and the form: 只要两三天 is not the 只要……就 of lesson 72, a two-syllable verb said twice keeps its tones (pīpíng pīpíng), simplified 内 holds 人.
+- Every item of Grammar, Notes and Characters is ticked: 竟然, 或者 against 还是, 左右, 谁不, 墨, the notices, the 走 and 虫 groups were all missing.
+- ex1 is a sentence with a point someone would make, not the new word forced in (其中的故事甚至很有名).
+- ex2 does not blank 由 where 用 fits, 摘 where 拿 fits, or 应聘 where 面试 fits.
+- The culture paragraph is on the plan's subject (the building's chat, not the property company).
