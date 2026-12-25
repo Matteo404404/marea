@@ -290,4 +290,4 @@ Report briefly: per lesson the checker output, the pinyin lines you wrote by han
 - Read the Italian of every "X instead of Y" line against the Chinese: 把睡觉说成水饺 is "dici ravioli al posto di dormire", never the reverse (wrong twice in lesson 100).
 - ex2 blanks the lesson's own structure (首先……其次, 把……改成), not an old 比 or 最; nobody says 首先……其次 for two errands.
 - Tick the plan's Notes to the end also in the last lessons: the proverb, what to read next, 提笔忘字, the second wave and the level were missing.
-
+- Chinese particles and words are masculine in the Italian of the notes: il «是», il «的», il «了».
