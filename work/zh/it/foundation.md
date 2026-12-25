@@ -898,14 +898,14 @@ Moved for an Italian, against the book: «很 hěn» before an adjective in the 
 - Scene: The canteen of an office in January: she needs a boyfriend for three days.
 - Voices: f (who asks) and m (a colleague): m ends.
 - Dialogue: «你能帮我一个忙吗？» «当然。什么忙？» «春节快到了，我父母每天问我什么时候结婚。» «他们没给你介绍男朋友吗？» «介绍了六个！我跟他们都见了面，吃了饭，没有一个合适的。» «那我能帮什么忙？» «请你当我的男朋友，陪我回家过年，就三天。» «假的？» «对！你只要笑一笑，陪我爸爸聊聊天，喝喝酒。» «要是他们问，咱们打算什么时候结婚呢？» «你就说：先努力工作，明年再说。礼物我来买！» «行。不过，初四你也得跟我回家，我妈也天天问我！»
-- Last line: «行。不过，初四你也得跟我回家，我妈也天天问我！ Xíng. Búguò, chū sì nǐ yě děi gēn wǒ huí jiā, wǒ mā yě tiāntiān wèn wǒ!» = Va bene. Però il quarto giorno vieni anche tu a casa mia: anche mia madre me lo chiede tutti i giorni!
+- Last line: «行。不过，初四你也得跟我回家，我妈也天天问我！ Xíng. Búguò, chūsì nǐ yě děi gēn wǒ huí jiā, wǒ mā yě tiāntiān wèn wǒ!» = Va bene. Però il quarto giorno vieni anche tu a casa mia: anche mia madre me lo chiede tutti i giorni!
 - Grammar: explained: verbs made of verb + object, which split: «见面 jiànmiàn», «帮忙 bāngmáng», «结婚 jiéhūn», «聊天 liáo tiān», «吃饭 chī fàn», «睡觉 shuìjiào», «生气 shēngqì», «请假 qǐngjià»: what counts, measures or finishes goes in the middle: «帮我一个忙 bāng wǒ yí ge máng», «见了面 jiànle miàn», «见过两次面 jiànguo liǎng cì miàn», «聊聊天 liáoliao tiān»; the person never comes after them: «跟他见面 gēn tā jiànmiàn», never «见面他», «跟她结婚 gēn tā jiéhūn», never «结婚她»; «没有一个……的 méiyǒu yí ge…… de» = nemmeno uno.
-- Words: 春节 Chūnjié = Capodanno cinese; 父母 fùmǔ = genitori; 结婚 jiéhūn = sposarsi; 介绍 jièshào = presentare; 当 dāng = fare da; 陪 péi = accompagnare, tenere compagnia; 过年 guònián = festeggiare il Capodanno; 假 jiǎ = finto; 笑 xiào = ridere, sorridere; 努力 nǔlì = con impegno; 礼物 lǐwù (份、件) = regalo; 初四 chū sì = il quattro (del primo mese lunare); 天天 tiāntiān = tutti i giorni.
+- Words: 春节 Chūnjié = Capodanno cinese; 父母 fùmǔ = genitori; 结婚 jiéhūn = sposarsi; 介绍 jièshào = presentare; 当 dāng = fare da; 陪 péi = accompagnare, tenere compagnia; 过年 guònián = festeggiare il Capodanno; 假 jiǎ = finto; 笑 xiào = ridere, sorridere; 努力 nǔlì = con impegno; 礼物 lǐwù (份、件) = regalo; 初四 chūsì = il quattro (del primo mese lunare); 天天 tiāntiān = tutti i giorni.
 - Notes: «当 dāng» + job or role; «明年再说 míngnián zàishuō» = se ne riparla l'anno prossimo; «礼物我来买 lǐwù wǒ lái mǎi» = al regalo ci penso io; «初一 chūyī», «初二 chū'èr»: the first ten days of a lunar month; «天天 tiāntiān» = «每天 měi tiān».
 - Characters: «婚 hūn» = woman (女) + evening (昏): weddings used to be at dusk; «笑 xiào» with the bamboo.
 - Culture: the questions at the New Year table; renting a partner for the holidays is a real trade, with prices online (to check with a source).
 - Refs: 24 («见面 jiànmiàn»), 45 («帮忙 bāngmáng»), 40 («聊天 liáo tiān»), 26 («过 guò»).
-- Pinyin by hand: «假的？ Jiǎ de?» «行。不过，初四你也得跟我回家，我妈也天天问我！ Xíng. Búguò, chū sì nǐ yě děi gēn wǒ huí jiā, wǒ mā yě tiāntiān wèn wǒ!»
+- Pinyin by hand: «假的？ Jiǎ de?» «行。不过，初四你也得跟我回家，我妈也天天问我！ Xíng. Búguò, chūsì nǐ yě děi gēn wǒ huí jiā, wǒ mā yě tiāntiān wèn wǒ!»
 
 ### 66 · B1 · 14 lines · ~166 characters · 妈妈的箱子 Māma de xiāngzi (La valigia della mamma)
 - Scene: The security check of a railway station in September: an official, a student, a suitcase that weighs more than he does.
@@ -940,7 +940,7 @@ Moved for an Italian, against the book: «很 hěn» before an adjective in the 
 - Last line: «狗吃完本子，又把网线咬断了！ Gǒu chīwán běnzi, yòu bǎ wǎngxiàn yǎoduàn le!» = Il cane, finito il quaderno, ha morso anche il cavo di internet e l'ha tagliato!
 - Grammar: explained: «被 bèi» = da, the passive: thing + «被 bèi» + who did it + verb + what became of it: «作业被狗吃了 zuòyè bèi gǒu chī le»; the doer may be left out: «本子被扔掉了 běnzi bèi rēngdiào le»; as with «把 bǎ» the verb does not stand bare; «不 bù», «没 méi» stand before «被 bèi»: «没被偷 méi bèi tōu»; mostly for things that turn out badly, far rarer than the Italian passive; «把 bǎ» and «被 bèi» are the two faces of one fact: «狗把作业吃了 gǒu bǎ zuòyè chī le», «作业被狗吃了 zuòyè bèi gǒu chī le».
 - Words: 上课 shàngkè = fare lezione, inizia la lezione; 交 jiāo = consegnare; 被 bèi = da (passive); 突然 tūrán = all'improvviso; 本子 běnzi (个) = quaderno; 咬 yǎo = mordere; 相信 xiāngxìn = credere; 淋 lín = bagnare (la pioggia); 湿 shī = bagnato; 掉 diào = (after a verb) via; 风 fēng = vento; 吹 chuī = soffiare; 追 zhuī = rincorrere; 根本 gēnběn = affatto; 网线 wǎngxiàn (根) = cavo di rete; 断 duàn = spezzarsi.
-- Notes: «扔掉 rēngdiào», «吃掉 chīdiào», «忘掉 wàngdiào»: «掉 diào» = via, del tutto; «追上 zhuī shàng» = raggiungere; «根本不 gēnběn bù» = per niente; «你们家不是没有狗吗？ Nǐmen jiā bú shì méiyǒu gǒu ma?» = ma voi non avete un cane!
+- Notes: «扔掉 rēngdiào», «吃掉 chīdiào», «忘掉 wàngdiào»: «掉 diào» = via, del tutto; «追上 zhuīshàng» = raggiungere; «根本不 gēnběn bù» = per niente; «你们家不是没有狗吗？ Nǐmen jiā bú shì méiyǒu gǒu ma?» = ma voi non avete un cane!
 - Characters: «湿 shī», «淋 lín», «浇 jiāo» with water; «咬 yǎo», «吹 chuī», «喊 hǎn» with the mouth; «被 bèi» with the clothes 衤, because it was a quilt first (55).
 - Culture: homework sent by phone and corrected online; the class chat where the teacher writes to the parents every evening.
 - Refs: 61, 62 («把 bǎ»), 30 («作业 zuòyè»), 66 (directions).

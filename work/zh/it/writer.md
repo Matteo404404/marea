@@ -239,3 +239,6 @@ Report briefly: per lesson the checker output, the pinyin lines you wrote by han
 - Tick the plan's Notes and Characters again: 当, 天天, 初一, 老头子, 大哥大, 占线, 打给, 怎么行, 光 before the verb and the 街, 推, 桶, 脑 group were missing.
 - In the Italian of a scene, fix who says tu or Lei to whom once and keep it for every line (a customer and a waitress say Lei: "mi porta", not "portami").
 - An exercise blank has no second answer a Chinese would take: 读 / 上 (大学), 光 / 完 (花), 也许 / 可能.
+- 差点儿 + verb is "per poco non" + imperfect in Italian: "per poco non dimenticavo".
+- Every word of the dialogue has its share in the Italian line: 只是 (soltanto), 突然 (all'improvviso), 还 (perfino) were lost; and 姐姐, 爸爸 belong to the person who speaks (mia sorella).
+- Words in brackets of a Completamento have pinyin and meaning like any other quotation.
