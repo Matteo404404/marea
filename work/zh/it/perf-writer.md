@@ -170,3 +170,6 @@ Report briefly: per lesson the checker output, the pinyin lines you wrote by han
 - Do not explain a form by a sense it has not: 一路 is not "di corsa", 吃不消 is the negative of 吃得消, the thing between 过 and 来 is an object, not a complement (lessons 9, 10).
 - Never "non si dice" of a form people do say: 也别 is everyday Chinese (lesson 12).
 - A story keeps one past in Italian from the first line to the last, passato remoto or passato prossimo, narrator's sentences included (lessons 10, 11).
+- 奶奶, 阿姨, 大爷 said to a stranger are "signora", "signore" with Lei, never "nonna" (lesson 14); 老板 to a seller is "scusi" (lesson 13, "titolare"). 老吴 is one name through the lesson: "il vecchio Wu", not also "Lao Wu" (lesson 9).
+- No sentence on how the lesson is made ("una riga ciascuno", "non stanno in nessuna battuta"): a section is headed by its forms (lesson 14). A note says nothing twice only to be longer (lesson 11: "è il frigo che manda il messaggio").
+- At least three blanks of ex2 are the lesson's own step: a [没] of the first course is not (lesson 8).
