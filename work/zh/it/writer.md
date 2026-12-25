@@ -220,3 +220,11 @@ Report briefly: per lesson the checker output, the pinyin lines you wrote by han
 - An exercise is a sentence someone would say, 8–16 characters in week 8, with each blank forced: not where 更 and 还 both fit.
 - Table examples come from the dialogue of the lesson cited, not from its exercises: `python3 -I work/tools/table_zh.py work/zh/it/foundation N N` must list only components.
 - A verb said twice has its second syllable neutral: bǐbi, kànkan, wènwen.
+
+## Rules added after week 9
+
+- The culture paragraph is on the plan's subject, never a neighbouring one (relatives' names for three generations, toilet paper for 11 November); if an earlier lesson used the subject, take another angle of the same subject.
+- Before closing, tick the plan's Notes item by item (马上, 打八折, 算, 认真, 说一句话, «把门关上», the family words were all missing).
+- A radical or grammar claim is checked on the form itself: 忘 has 心 below, not 忄; 的, 得, 地 sound alike but are written differently; 就 never stands before the subject in 一……就……; 又……又…… is not "again".
+- 除了 means "oltre a" or "tranne" by what follows (也/还 or 都), not by the presence of 以外.
+- A revision row shows its word in the position the section is about (给 and 对 before the verb, not as the main verb).
