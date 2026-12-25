@@ -272,3 +272,6 @@ Report briefly: per lesson the checker output, the pinyin lines you wrote by han
 - ex1 is a sentence with a point someone would make, not the new word forced in (其中的故事甚至很有名).
 - ex2 does not blank 由 where 用 fits, 摘 where 拿 fits, or 应聘 where 面试 fits.
 - The culture paragraph is on the plan's subject (the building's chat, not the property company).
+- When a character passes from 您 to 你 the Italian passes from Lei to tu in that very line, and a note says why: it is part of the scene (lesson 87).
+- A word keeps one pinyin through the whole course: grep the earlier lessons before writing it (母亲 mǔqīn, 好记 hǎo jì, 只有 zhǐyǒu, 十几 shíjǐ).
+- "Per ricordarlo:" opens its sentence, it is never hung at the end.

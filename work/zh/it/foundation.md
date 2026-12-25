@@ -1212,7 +1212,7 @@ Moved for an Italian, against the book: «很 hěn» before an adjective in the 
 - Characters: «林 lín» = two trees, «森 sēn» three; «简 jiǎn» with the bamboo: the first books were strips of bamboo.
 - Culture: job interviews: the paper with two hands, the small tests before the interview begins.
 - Refs: 32 («觉得 juéde»), 81 («碰倒 pèngdǎo»), 53 («虽然 suīrán»), 40 («年轻人 niánqīngrén»: 52).
-- Pinyin by hand: «您好！我看到了招聘广告，是来面试的。我姓林。 Nín hǎo! Wǒ kàndàole zhāopìn guǎnggào, shì lái miànshì de. Wǒ xìng Lín.» «给我？写得真好！您的经验很丰富。 Gěi wǒ? Xiě de zhēn hǎo! Nín de jīngyàn hěn fēngfù.» «刚才只有一位倒茶的大爷进来过。 Gāngcái zhǐ yǒu yí wèi dào chá de dàye jìnlaiguo.» «他倒很热情，还问我紧不紧张。 Tā dào hěn rèqíng, hái wèn wǒ jǐn bu jǐnzhāng.»
+- Pinyin by hand: «您好！我看到了招聘广告，是来面试的。我姓林。 Nín hǎo! Wǒ kàndàole zhāopìn guǎnggào, shì lái miànshì de. Wǒ xìng Lín.» «给我？写得真好！您的经验很丰富。 Gěi wǒ? Xiě de zhēn hǎo! Nín de jīngyàn hěn fēngfù.» «刚才只有一位倒茶的大爷进来过。 Gāngcái zhǐyǒu yí wèi dào chá de dàye jìnlaiguo.» «他倒很热情，还问我紧不紧张。 Tā dào hěn rèqíng, hái wèn wǒ jǐn bu jǐnzhāng.»
 
 ### 90 · B2 · 9 lines · ~191 characters · 鱼香肉丝里没有鱼 Yúxiāngròusī li méiyǒu yú (Nel "maiale al profumo di pesce" non c'è pesce)
 - Scene: Text: a short article on the names of dishes, with a true menu and an invented guest.
