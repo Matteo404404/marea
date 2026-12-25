@@ -151,3 +151,11 @@ No git, no cargo, nothing outside your own lesson files. Characters are searched
 7. `pinyin_zh.py --write` run last on the final text and its pinyin read; check_zh.py prints nothing, its `--unknown` list read; then `marea --check` prints only "ok, 1 lessons".
 
 Report briefly: per lesson the checker output, the pinyin lines you wrote by hand in the exercises, the facts marked "to check with a source", any line of the plan that seems wrong or unnatural to you.
+
+## Rules added after week 1
+
+- Say a particle, result or 差点儿 the way the plan's Grammar says it, then check the direction: with a wanted thing 差点儿没 + verb means it did happen, barely or "quasi non" (lesson 6, 认出); "il 一 cade" means it is left out, not that it stands before the measure word (lesson 5, 是件好事).
+- In an example of a structure the complement is what you say it is: «在两千五百多年以前建的» shows a time, not a place (lesson 4).
+- An exercise is a sentence with a reason to be said: not two opposites forced into the frame (lesson 2, 既不难也不简单), not a cause that happens in the wrong place (lesson 5, 从楼梯上摔断了腿: 从楼梯上摔下来).
+- A blank with 到期 also takes 过期, and with 有时 printed again in the other half it gives itself away: blank the word only one can fill (lesson 6).
+- Notes follow the order of the lines, and a note on the last line comes last (lessons 2, 4, 5: a note on frase 13 stood first).
