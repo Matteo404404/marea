@@ -162,3 +162,11 @@ Report briefly: per lesson the checker output, the pinyin lines you wrote by han
 - Italian "per poco non" says that a thing did not happen (per poco non cadevo). For 差点儿没 + something wanted write "quasi non": «差点儿没认出自己来» is "quasi non mi riconoscevo", never "per poco non mi riconoscevo" (lesson 6).
 - 呗 is not always "e basta": «猜就猜呗» is "e va bene, giochiamo", «马呗» "il cavallo, no?" (lessons 3, 7). The people of a town are "gli abitanti di ...", no invented name (lesson 4: "suzhouesi").
 - In a table the pinyin of a piece of a sentence begins with a small letter (lesson 7). A verb with 上 as its result is one word: «穿上 chuānshàng», «戴上 dàishàng» («关上 guānshang» as the dictionaries); 好 + verb of the senses too: «好喝 hǎohē».
+
+## Rules added after week 2
+
+- An exercise is never a text line with a word changed, and two exercises of one lesson never share a frame (lesson 8, 这个垃圾要在晚上八点以前扔; lesson 11, 作为普通的使用者; lesson 10, two 明白过来 after 半天).
+- Verb and subject or object must be ones people join: 吃香 is said of people, trades and goods, not of a restaurant's dishes in a vague "这种" (lesson 9); 相信 takes a claim, not a cheap thing (lesson 13, 相信这么便宜的东西).
+- Do not explain a form by a sense it has not: 一路 is not "di corsa", 吃不消 is the negative of 吃得消, the thing between 过 and 来 is an object, not a complement (lessons 9, 10).
+- Never "non si dice" of a form people do say: 也别 is everyday Chinese (lesson 12).
+- A story keeps one past in Italian from the first line to the last, passato remoto or passato prossimo, narrator's sentences included (lessons 10, 11).
