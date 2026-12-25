@@ -678,13 +678,13 @@ Moved for an Italian, against the book: «很 hěn» before an adjective in the 
 - Refs: 34 («在 zài»), 37 («戴 dài»), 30 («还没 hái méi»), 10 («火 huǒ» in «火锅 huǒguō»).
 - Pinyin by hand: «“你们太瘦了，我要住三个月。妈妈。” “Nǐmen tài shòu le, wǒ yào zhù sān ge yuè. Māma.”»
 
-### 48 · A2 · 14 lines · ~145 characters · 吃得完吗？ Chī dewán ma? (Riusciamo a finirlo?)
+### 48 · A2 · 14 lines · ~145 characters · 吃得完吗？ Chīdewán ma? (Riusciamo a finirlo?)
 - Scene: A crowded restaurant: a hungry couple, seven dishes, then an eighth and a cake.
 - Voices: m and f (a couple): f ends.
 - Dialogue: «我饿极了，点了七个菜。咱们吃得完吗？» «吃不完就打包带走。» «这盘羊肉太辣了，我吃不了。» «好。这个真好吃！菜单上叫什么？» «字太小，我没戴眼镜，看不清楚。» «问问服务员吧。……他太忙，听不见。» «哎，这只龙虾真大！咱们点龙虾了吗？» «是饭店送的吧。» «这儿的人真客气！还送了一个蛋糕！» «蛋糕上写着什么？» «“祝奶奶生日快乐”。» «奶奶？谁的奶奶？» «旁边那桌都在看咱们呢……» «那怎么办？龙虾已经吃完了！»
 - Last line: «那怎么办？龙虾已经吃完了！ Nà zěnme bàn? Lóngxiā yǐjīng chīwán le!» = E adesso che si fa? L'aragosta l'abbiamo già finita!
-- Grammar: explained: «得 de» or «不 bù» between the verb and its result = riuscire, non riuscire: «吃得完 chī dewán», «吃不完 chībuwán»; «看得清楚 kàn de qīngchu», «看不清楚 kàn bù qīngchu»; «听得见 tīngdejiàn», «听不见 tīngbujiàn»; «吃得了 chī de liǎo», «吃不了 chī bu liǎo» = farcela, non farcela; it is not «不能»: «不能吃 bù néng chī» = is not allowed, not good to eat, «吃不完 chībuwán» = I cannot finish it; the question: «吃得完吃不完？ Chī dewán chībuwán?», «吃得完吗？ Chī dewán ma?»; most frequent in the negative.
-- Words: 饿 è = affamato; 哎 āi = ehi, oh; 点 diǎn = ordinare; 龙虾 lóngxiā (只) = aragosta; 盘 pán = piatto (measure word); 羊肉 yángròu (块、斤) = carne di montone; 菜单 càidān (份、个) = menù; 字 zì (个) = carattere, scrittura; 眼镜 yǎnjìng (副) = occhiali; 服务员 fúwùyuán (个、位) = cameriere; 饭店 fàndiàn (家) = ristorante, albergo; 送 sòng = regalare, portare; 祝 zhù = augurare; 生日快乐 shēngrì kuàilè = buon compleanno; 打包 dǎbāo = farsi incartare; 带走 dàizǒu = portare via; 吃不了 chī bu liǎo = non riuscire a mangiare.
+- Grammar: explained: «得 de» or «不 bù» between the verb and its result = riuscire, non riuscire: «吃得完 chīdewán», «吃不完 chībuwán»; «看得清楚 kàn de qīngchu», «看不清楚 kàn bu qīngchu»; «听得见 tīngdejiàn», «听不见 tīngbujiàn»; «吃得了 chīdeliǎo», «吃不了 chībuliǎo» = farcela, non farcela; it is not «不能»: «不能吃 bù néng chī» = is not allowed, not good to eat, «吃不完 chībuwán» = I cannot finish it; the question: «吃得完吃不完？ Chīdewán chībuwán?», «吃得完吗？ Chīdewán ma?»; most frequent in the negative.
+- Words: 饿 è = affamato; 哎 āi = ehi, oh; 点 diǎn = ordinare; 龙虾 lóngxiā (只) = aragosta; 盘 pán = piatto (measure word); 羊肉 yángròu (块、斤) = carne di montone; 菜单 càidān (份、个) = menù; 字 zì (个) = carattere, scrittura; 眼镜 yǎnjìng (副) = occhiali; 服务员 fúwùyuán (个、位) = cameriere; 饭店 fàndiàn (家) = ristorante, albergo; 送 sòng = regalare, portare; 祝 zhù = augurare; 生日快乐 shēngrì kuàilè = buon compleanno; 打包 dǎbāo = farsi incartare; 带走 dàizǒu = portare via; 吃不了 chībuliǎo = non riuscire a mangiare.
 - Notes: «点 diǎn» now is ordinare: hours, points, orders; «打包 dǎbāo» is normal and well seen; «一桌 yì zhuō» = a whole table of people; «龙虾 lóngxiā» = "drago" + "gambero": the dearest thing on the menu; «祝 zhù» + person + wish; «我吃不了 wǒ chībuliǎo» = troppo, or too hot, for me.
 - Characters: «饿 è», «饱 bǎo», «饭 fàn», «饺 jiǎo»: the food family 饣; «盘 pán», «盒 hé»: the vessel (皿) below.
 - Culture: ordering for the table, dishes in the middle; one more dish than the guests, so that nobody thinks the host is mean; today many places ask not to waste.
@@ -931,7 +931,7 @@ Moved for an Italian, against the book: «很 hěn» before an adjective in the 
 - Characters: «记 jì», «读 dú», «讲 jiǎng», «请 qǐng», «谁 shéi»: the word sign 讠; «码 mǎ» has the horse again for its sound, as «妈 mā» and «吗 ma».
 - Culture: what one leaves in taxis: with the car booked by phone, the driver can be reached with a touch; lost property comes back more often than one thinks.
 - Refs: 50 («连 lián»), 39 («一……也不 yī…… yě bù»), 46 («借 jiè»), 66 («出来 chūlai»).
-- Pinyin by hand: «以前我能背二十多个，现在连一个也背不出来。 Yǐqián wǒ néng bèi èrshí duō ge, xiànzài lián yí ge yě bèi bu chūlái.» «也不记得。都存在手机里，我从来不看。 Yě bú jìde. Dōu cún zài shǒujī li, wǒ cónglái bú kàn.»
+- Pinyin by hand: «以前我能背二十多个，现在连一个也背不出来。 Yǐqián wǒ néng bèi èrshí duō ge, xiànzài lián yí ge yě bèibuchūlai.» «也不记得。都存在手机里，我从来不看。 Yě bú jìde. Dōu cún zài shǒujī li, wǒ cónglái bú kàn.»
 
 ### 68 · B1 · 14 lines · ~170 characters · 被狗吃了 Bèi gǒu chī le (Se l'è mangiato il cane)
 - Scene: A classroom, first hour: a teacher collects the exercise books and gets a story.
@@ -1010,12 +1010,12 @@ Moved for an Italian, against the book: «很 hěn» before an adjective in the 
 - Refs: 50 («才 cái»), 72 («只要 zhǐyào»), 18 («生日 shēngrì»), 67 («记得 jìde»).
 - Pinyin by hand: «都不对。只有关心我的人才知道。 Dōu bú duì. Zhǐyǒu guānxīn wǒ de rén cái zhīdào.» «啊，是您的生日！可是……是几月几号呢？ Ā, shì nín de shēngrì! Kěshì…… shì jǐ yuè jǐ hào ne?»
 
-### 74 · B1 · 15 lines · ~175 characters · 想不起来 Xiǎng bù qǐlai (Non mi viene in mente)
+### 74 · B1 · 15 lines · ~175 characters · 想不起来 Xiǎngbuqǐlai (Non mi viene in mente)
 - Scene: The foyer of a conference centre: a man with a wide smile stops a woman who cannot place him.
 - Voices: m (who greets) and f (who does not remember): m ends.
 - Dialogue: «好久不见！你看起来一点儿也没变！» «是啊，好久不见！你也……越来越帅了！» «你还在那家大公司上班吗？» «对，还在那儿。你呢？还做……原来的工作？» «还做。对了，你母亲的腿好起来了吗？» «好多了！你……你太太好吗？» «我还没结婚呢。» «说起来真不好意思，我想不起来你的名字了。» «没关系，你猜！» «你姓陈！咱们是中学同学！» «不是，不是。» «那是……旅行的时候认识的？» «也不是。其实咱们没见过面。» «没见过？那你怎么知道我母亲腿疼？» «谁的母亲腿不疼？我是卖保险的，这样聊起来容易得多！»
 - Last line: «谁的母亲腿不疼？我是卖保险的，这样聊起来容易得多！ Shéi de mǔqīn tuǐ bù téng? Wǒ shì mài bǎoxiǎn de, zhèyàng liáo qǐlai róngyì de duō!» = Quale madre non ha male alle gambe? Io vendo assicurazioni: così si attacca discorso molto più facilmente!
-- Grammar: explained: «起来 qǐlai» beyond "su": to begin and go on («笑起来 xiào qǐlai» = mettersi a ridere, «好起来 hǎo qǐlai» = cominciare a star meglio), to seem when one tries («看起来 kàn qǐlai» = a vederlo, «听起来 tīng qǐlai», «说起来 shuō qǐlai», «吃起来 chī qǐlai»), to come back to mind («想起来 xiǎng qǐlai» = ricordarsi, «想不起来 xiǎng bù qǐlai» = non viene in mente); «想起来 xiǎng qǐlai» (the name comes) against «想出来 xiǎng chūlai» (one invents it: 75). Seen: «其实 qíshí» = in realtà (85).
+- Grammar: explained: «起来 qǐlai» beyond "su": to begin and go on («笑起来 xiào qǐlai» = mettersi a ridere, «好起来 hǎo qǐlai» = cominciare a star meglio), to seem when one tries («看起来 kàn qǐlai» = a vederlo, «听起来 tīng qǐlai», «说起来 shuō qǐlai», «吃起来 chī qǐlai»), to come back to mind («想起来 xiǎng qǐlai» = ricordarsi, «想不起来 xiǎngbuqǐlai» = non viene in mente); «想起来 xiǎng qǐlai» (the name comes) against «想出来 xiǎng chūlai» (one invents it: 75). Seen: «其实 qíshí» = in realtà (85).
 - Words: 看起来 kàn qǐlai = sembrare (a vedersi); 变 biàn = cambiare; 帅 shuài = bello (di un uomo); 原来 yuánlái = di prima; 母亲 mǔqīn (位) = madre; 说起来 shuō qǐlai = a dirla tutta; 想起来 xiǎng qǐlai = venire in mente; 陈 Chén = Chen (cognome); 中学 zhōngxué (所、个) = scuola media e superiore; 旅行 lǚxíng = viaggiare; 其实 qíshí = in realtà; 保险 bǎoxiǎn (份) = assicurazione; 聊起来 liáo qǐlai = mettersi a chiacchierare; 容易 róngyì = facile.
 - Notes: «母亲 mǔqīn» in writing and with respect, «妈妈 māma» in speech; rhetorical: «谁的母亲腿不疼？ Shéi de mǔqīn tuǐ bù téng?» = a chi non fa male?; «好多了 hǎoduō le» = va molto meglio; «帅 shuài» for men, «漂亮 piàoliang» for women and things.
 - Characters: «母 mǔ» was a drawing of a woman (女) with two dots for the breasts; «旅 lǚ», «陈 Chén» as wholes.
@@ -1135,7 +1135,7 @@ Moved for an Italian, against the book: «很 hěn» before an adjective in the 
 - Characters: «驾 jià» with the horse (马) below: one used to drive horses; «踩 cǎi» with the foot.
 - Culture: driving licences and the great number of pupils over sixty since the age limit was lifted in 2020 (to check with a source); four exams.
 - Refs: 51 («会 huì»), 67 («差点儿 chàdiǎnr»), 38 («要是 yàoshi»), 82 («老伴 lǎobàn»).
-- Pinyin by hand: «教练，今天我非学会倒车不可！ Jiàoliàn, jīntiān wǒ fēi xuéhuì dàochē bùkě!» «大妈，别急，先系好安全带。 Dàmā, bié jí, xiān jìhǎo ānquándài.» «系好了。我学了八个月，同学们都毕业了。 Jìhǎo le. Wǒ xuéle bā ge yuè, tóngxuémen dōu bìyè le.» «慢慢往后倒……转弯……踩刹车！停！ Mànmàn wǎng hòu dào…… zhuǎnwān…… cǎi shāchē! Tíng!» «他不能不上班啊。我得自己会开，否则哪儿也去不了。 Tā bù néng bú shàngbān a. Wǒ děi zìjǐ huì kāi, fǒuzé nǎr yě qù bu liǎo.» «去看美丽的大草原！年轻的时候，我老伴说要开车带我去。 Qù kàn měilì de dà cǎoyuán! Niánqīng de shíhou, wǒ lǎobàn shuō yào kāichē dài wǒ qù.» «那您呢？考过几次了？ Nà nín ne? Kǎoguo jǐ cì le?»
+- Pinyin by hand: «教练，今天我非学会倒车不可！ Jiàoliàn, jīntiān wǒ fēi xuéhuì dàochē bùkě!» «大妈，别急，先系好安全带。 Dàmā, bié jí, xiān jìhǎo ānquándài.» «系好了。我学了八个月，同学们都毕业了。 Jìhǎo le. Wǒ xuéle bā ge yuè, tóngxuémen dōu bìyè le.» «慢慢往后倒……转弯……踩刹车！停！ Mànmàn wǎng hòu dào…… zhuǎnwān…… cǎi shāchē! Tíng!» «他不能不上班啊。我得自己会开，否则哪儿也去不了。 Tā bù néng bú shàngbān a. Wǒ děi zìjǐ huì kāi, fǒuzé nǎr yě qùbuliǎo.» «去看美丽的大草原！年轻的时候，我老伴说要开车带我去。 Qù kàn měilì de dà cǎoyuán! Niánqīng de shíhou, wǒ lǎobàn shuō yào kāichē dài wǒ qù.» «那您呢？考过几次了？ Nà nín ne? Kǎoguo jǐ cì le?»
 
 ### 84 · B2 · revision · 16 lines · ~178 characters · 复习 Fùxí (Ripasso)
 - Scene: The office of a manager, a Thursday in July: an employee with a sad face and a very big bag.
@@ -1335,7 +1335,7 @@ Moved for an Italian, against the book: «很 hěn» before an adjective in the 
 - Last line: «这个我也不清楚：我自己还没学完呢！ Zhège wǒ yě bù qīngchu: wǒ zìjǐ hái méi xuéwán ne!» = Questo non lo so neanch'io: nemmeno io ho ancora finito!
 - Grammar: explained: how a written speech is ordered: «首先 shǒuxiān», «其次 qícì», «第三 dì sān», «最重要的是 zuì zhòngyào de shì», «总之 zǒngzhī»; «把A改成B bǎ A gǎichéng B» = cambiare A in B (成: 96); nothing else new: the whole course at work, each construction with the lesson that brought it.
 - Words: 课本 kèběn (本) = libro di testo; 效果 xiàoguǒ (个) = effetto, risultato; 首先 shǒuxiān = in primo luogo; 其次 qícì = in secondo luogo; 改 gǎi = cambiare, correggere; 词 cí (个) = parola; 永远 yǒngyuǎn = per sempre; 念 niàn = leggere ad alta voce; 停止 tíngzhǐ = smettere; 帮助 bāngzhù = aiutare, aiuto; 犯 fàn = commettere; 错误 cuòwù (个) = errore; 开口 kāikǒu = aprire bocca; 流利 liúlì = fluente.
-- Notes: «忘不了 wàng bu liǎo» = non si dimentica (48); «开口 kāikǒu» = parlare; «犯错误 fàn cuòwù», «说错 shuōcuò», «念错 niàncuò»; the proverb «活到老，学到老 huó dào lǎo, xuédào lǎo» = non si finisce mai di imparare; what to read next: subtitles, menus, comics, the messages of friends.
+- Notes: «忘不了 wàngbuliǎo» = non si dimentica (48); «开口 kāikǒu» = parlare; «犯错误 fàn cuòwù», «说错 shuōcuò», «念错 niàncuò»; the proverb «活到老，学到老 huó dào lǎo, xuédào lǎo» = non si finisce mai di imparare; what to read next: subtitles, menus, comics, the messages of friends.
 - Characters: the dictionary by radicals and the dictionary in the phone: how to look up a character one cannot read: draw it with a finger, or photograph it.
 - Culture: films and series with subtitles in characters: in China nearly everything has them, because the characters unite those whom the pronunciation divides.
 - Refs: 96, 79, 85, 87, 11 («比萨 bǐsà»).

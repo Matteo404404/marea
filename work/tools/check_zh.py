@@ -538,7 +538,7 @@ def said_tone(d, chars, tones, i, start, end, word=None, at=0, then=""):
         whole = "".join(chars[i:i + 3]) not in ("不得了", "不得不", "不得已", "不见得") and chars[max(start, i - 2)] != "不"  # 不对不对
         if whole and (prev == nxt or i - 2 >= start and chars[i - 2:i] == chars[i + 1:i + 3] or verb and nxt in COMPLEMENTS and len(then) < 2):
             return (5,), True  # shì bu shì, xǐhuan bu xǐhuan, kànbudǒng
-        if verb and re.match("[上下进出回过起开][来去]", "".join(chars[i + 1:i + 3])) or verb and len(then) < 2 and nxt in "上下起开清住倒掉过":
+        if (verb or prev == "想") and re.match("[上下进出回过起开][来去]|清楚", "".join(chars[i + 1:i + 3])) or prev in "上下进出回过" and nxt in "来去" or verb and len(then) < 2 and nxt in "上下起开清住倒掉过":
             return (5, 4, 2), False  # shuōbuchūlai
     light = word and len(word) > 1 and {r[at][1] for _, r in d.readings(word)} or set()
     if c == "不" and at and 5 in light:

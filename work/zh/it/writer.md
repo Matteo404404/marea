@@ -206,3 +206,7 @@ Report briefly: per lesson the checker output, the pinyin lines you wrote by han
 - The culture paragraph is on the plan's subject (queues, the courtyard neighbours, the soup, ordering for the table), not on another one the writer finds easier.
 - Tick the plan's Grammar, Characters and Notes to the end: each negation, both word orders, the food family 饣 and the vessel 皿, the sum of the bill.
 - Every measure word and component in brackets has its pinyin too: (个 ge), (位 wèi), (块 kuài); a note starts from a word of the dialogue (大哥, not 哥哥).
+- 太……了 is one structure, "troppo": its 了 never "says that something has changed" (said wrongly in weeks 3 and 7).
+- 三斤 is "un chilo e mezzo" in the Italian, never "tre mezzi chili"; the note says what a 斤 is.
+- Quotation marks in an `it:` line are "...", never “...”.
+- The pinyin of 得 / 不 + result is one word: chīdewán, chībuwán, tīngbujiàn, xiǎngbuqǐlai; but kàn bu qīngchu.
