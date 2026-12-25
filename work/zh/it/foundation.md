@@ -522,7 +522,7 @@ Moved for an Italian, against the book: «很 hěn» before an adjective in the 
 
 ## Week 6
 
-### 36 · A2 · 13 lines · ~115 characters · 多喝热水 Duō hē rèshuǐ (Beva molta acqua calda)
+### 36 · A2 · 13 lines · ~115 characters · 多喝热水 Duō hē rèshuǐ (Bevi tanta acqua calda)
 - Scene: A doctor's surgery: a patient wants medicine and gets the national remedy.
 - Voices: m (the patient) and f (the doctor): m ends.
 - Dialogue: «医生，我头疼，嗓子也疼。» «发烧吗？» «昨天晚上三十八度，今天好一点儿了。» «张嘴，我看看。……是感冒，没什么大问题。» «我应该吃什么药？» «不用吃药。你得多休息，多喝热水。» «能喝酒吗？» «当然不能！也不能抽烟。» «那咖啡可以喝吗？» «最好别喝。喝热水！» «我妈妈也这么说：多喝热水！» «你妈妈也是医生吗？» «不是。可是她不要钱！»
@@ -556,13 +556,13 @@ Moved for an Italian, against the book: «很 hěn» before an adjective in the 
 - Dialogue: «你买彩票了吗？» «买了。要是我有一百万，我就买房子。» «在哪儿买？» «在上海，在市中心。» «一百万？一百万只能买一个厨房，没有客厅，也没有卧室！» «真的吗？一个厨房这么贵？» «上海市中心的房子，一平米十万块。» «要是在小城市买呢？» «如果在小城市，就能买一套大的。» «可是我的工作和朋友都在上海。» «那怎么办？» «没问题！我就买那个厨房，我喜欢做饭！»
 - Last line: «没问题！我就买那个厨房，我喜欢做饭！ Méi wèntí! Wǒ jiù mǎi nàge chúfáng, wǒ xǐhuan zuòfàn!» = Nessun problema! Compro quella cucina: mi piace cucinare!
 - Grammar: explained: «要是……就…… yàoshi…… jiù……» = se ..., (allora) ...: «就 jiù» stands after the subject and before the verb, never at the head; «如果 rúguǒ» = the same, a little more written; no congiuntivo, no condizionale: «要是我有一百万 yàoshi wǒ yǒu yìbǎi wàn» is "se ho" and "se avessi": the sense decides; «的话 dehuà» at the end in the note; big numbers go by ten thousand: «万 wàn»: «十万 shíwàn» = centomila, «一百万 yìbǎi wàn» = un milione.
-- Words: 要是 yàoshi = se; 彩票 cǎipiào (张) = biglietto della lotteria; 万 wàn = diecimila; 上海 Shànghǎi = Shanghai; 市中心 shìzhōngxīn (个) = centro città; 厨房 chúfáng (个、间) = cucina; 客厅 kètīng (个、间) = soggiorno; 卧室 wòshì (间、个) = camera da letto; 平米 píng mǐ = metro quadro; 城市 chéngshì (座、个) = città; 如果 rúguǒ = se; 套 tào = measure word of flats and sets.
+- Words: 要是 yàoshi = se; 彩票 cǎipiào (张) = biglietto della lotteria; 万 wàn = diecimila; 上海 Shànghǎi = Shanghai; 市中心 shìzhōngxīn (个) = centro città; 厨房 chúfáng (个、间) = cucina; 客厅 kètīng (个、间) = soggiorno; 卧室 wòshì (间、个) = camera da letto; 平米 píngmǐ = metro quadro; 城市 chéngshì (座、个) = città; 如果 rúguǒ = se; 套 tào = measure word of flats and sets.
 - Notes: how to read big numbers: count the zeros by four; «没问题 méi wèntí» = nessun problema; «真的吗？ Zhēn de ma?»; «一套房子 yí tào fángzi»: a flat is counted as a set of rooms.
 - Sounds: «万 wàn» uan, falling, against «晚 wǎn» wǎn; «厨 chú», «出 chū»: ch.
 - Characters: «房 fáng», «厨 chú», «厅 tīng»: the shapes that cover: 户, 厂; «城 chéng» = earth (土) + 成 for the sound.
 - Culture: prices: in the centre of Shanghai a square metre costs well over a hundred thousand yuan (to check with a source); a flat before a wedding.
 - Refs: 24 («就 jiù»), 20 (numbers), 33 («千 qiān»).
-- Pinyin by hand: «上海市中心的房子，一平米十万块。 Shànghǎi shìzhōngxīn de fángzi, yì píng mǐ shíwàn kuài.»
+- Pinyin by hand: «上海市中心的房子，一平米十万块。 Shànghǎi shìzhōngxīn de fángzi, yì píngmǐ shíwàn kuài.»
 
 ### 39 · A2 · 12 lines · ~130 characters · 随便 Suíbiàn (Come vuoi tu)
 - Scene: A pavement at half past six: a hungry couple, a man of good will, and the most dangerous word in the language.
@@ -596,7 +596,7 @@ Moved for an Italian, against the book: «很 hěn» before an adjective in the 
 - Voices: f (at home) and m (just back from work): f ends.
 - Dialogue: «你是谁？为什么开我家的门？» «这是我家啊！八零二！» «你看错了，这是七零二。» «哎呀，我走错楼层了！真不好意思！» «没事。你没弄坏我的锁吧？» «没有没有。我刚下班，太累了，没看清楚。» «我听见有人开门，还想报警呢！» «对不起，对不起！我现在就上楼。» «没关系。你吃完饭了吗？» «还没有。我太太做好饭了，正在家里等我。» «你太太？她也走错了，在我家喝茶呢！»
 - Last line: «你太太？她也走错了，在我家喝茶呢！ Nǐ tàitai? Tā yě zǒucuò le, zài wǒ jiā hē chá ne!» = Sua moglie? Ha sbagliato anche lei: è da me che prende il tè!
-- Grammar: explained: a second word glued to the verb says how the action ended: «完 wán» finished, «到 dào» reached, got, «错 cuò» wrong, «好 hǎo» done and ready, «见 jiàn» perceived, «懂 dǒng» understood, «清楚 qīngchu» clearly, «坏 huài» broken: «吃完 chīwán», «找到 zhǎodào», «走错 zǒucuò», «做好 zuòhǎo», «看见 kànjiàn», «听懂 tīngdǒng», «弄坏 nòng huài»; nothing comes between the two but «了 le» comes after both: «走错了 zǒucuò le»; negation «没 méi»: «没看清楚 méi kàn qīngchu» = non ho visto bene; the action and its result are two things: «找 zhǎo» = cercare, «找到 zhǎodào» = trovare.
+- Grammar: explained: a second word glued to the verb says how the action ended: «完 wán» finished, «到 dào» reached, got, «错 cuò» wrong, «好 hǎo» done and ready, «见 jiàn» perceived, «懂 dǒng» understood, «清楚 qīngchu» clearly, «坏 huài» broken: «吃完 chīwán», «找到 zhǎodào», «走错 zǒucuò», «做好 zuòhǎo», «看见 kànjiàn», «听懂 tīngdǒng», «弄坏 nònghuài»; nothing comes between the two but «了 le» comes after both: «走错了 zǒucuò le»; negation «没 méi»: «没看清楚 méi kàn qīngchu» = non ho visto bene; the action and its result are two things: «找 zhǎo» = cercare, «找到 zhǎodào» = trovare.
 - Words: 零 líng = zero; 错 cuò = sbagliato; 哎呀 āiyā = accidenti; 楼层 lóucéng (个) = piano; 不好意思 bù hǎoyìsi = che imbarazzo, scusi; 没事 méi shì = non fa niente; 弄 nòng = fare, maneggiare; 坏 huài = rotto, cattivo; 锁 suǒ (把) = serratura; 下班 xiàbān = uscire dal lavoro; 完 wán = finire; 门 mén (个) = porta; 开门 kāi mén = aprire la porta; 报警 bàojǐng = chiamare la polizia; 太太 tàitai (位、个) = moglie, signora; 茶 chá (杯、壶) = tè.
 - Notes: the number of a flat is read digit by digit: «八零二 bā líng èr»; «不好意思 bù hǎoyìsi» for small faults, «对不起 duìbuqǐ» for bigger ones; «哎呀！ Āiyā!»; «还想……呢 hái xiǎng…… ne» = stavo già per; «上楼 shàng lóu» = salire.
 - Sounds: «错 cuò» cuò, «坐 zuò» zuò: c with breath, z without; «层 céng» céng, c again: ts with breath, never the c of "cena".

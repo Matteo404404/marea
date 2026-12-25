@@ -196,3 +196,6 @@ Report briefly: per lesson the checker output, the pinyin lines you wrote by han
 - ex1 and ex2 practise the lesson's new grammar (要是, 什么都), and each blank has one answer a Chinese would accept: 能 also fits where 可以 is blanked, 好 where 完 follows 吃.
 - A culture paragraph is checked against every earlier one: hot water on trains (11), neighbours in lifts and WeChat at work (34) are used.
 - A tone or a structure claim holds for the word as it is said there: 北口 is said béikǒu; 在我家喝茶呢 has 在 of place, not of "stare facendo".
+- An example in a table belongs to the row's class: 我给你买的 is 是……的 without 是 ("te l'ho comprato io"), not a noun left out.
+- The title's Italian uses the same form of address as the dialogue (你 = tu).
+- No exercise with 我来 + verb, or with any use of a known word that no lesson has explained yet.
