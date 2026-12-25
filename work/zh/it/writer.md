@@ -174,3 +174,6 @@ Report briefly: per lesson the checker output, the pinyin lines you wrote by han
 - ex2 blanks the new word or structure of the lesson (极了, 的 of 是……的, 得, 过), not an old 很 or 不.
 - Read each ex Chinese aloud: not 请你坐 (请坐), not a sentence nobody asks (我们认识路吗).
 - A sounds point compares only what is the same: the i of 医 is the i of 你; 吧 does not "mean allora".
+- 个 is «个 ge» everywhere, in the brackets too; 过 after a verb is «过 guo», «过 guò» only when it is a verb (attraversare).
+- A revision ends with its last table: no closing line that sums up the week ("Questa settimana hai imparato a ...").
+- Before writing "non si dice", ask whether the form exists with another meaning (很好唱 = facile da cantare): then say so.
