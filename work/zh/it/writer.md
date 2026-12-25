@@ -155,3 +155,10 @@ Report briefly: per lesson the checker output, the pinyin lines you wrote by han
 - Every Chinese example in a revision table has its pinyin beside it. Each revision opens with words of its own on what that week taught, never the opening of an earlier revision.
 - Sounds are described with the words of the key: -ng is the n of "banco" with the tongue back, a third tone goes low (it does not "fall", which is the fourth), 二 èr has the vowel of the English "the".
 - A thing keeps one Italian name in the whole course: 火锅 = fonduta cinese, 面条 = spaghetti, 饺子 = ravioli, 老板 = titolare.
+
+## Rules added after week 3
+
+- A character note states the plan's explanation as it is (which part is above, which below; 您 is 你 with 心 under it); a traditional form stands in the line with the word "tradizionale".
+- Tick the "explained" Grammar of the block clause by clause (minutes with 分, no 了 with 是, 在, 有 and adjectives in the past), and the plan's Notes pairs (老王, 楼上, 女儿).
+- "Lo abbiamo visto nella lezione N" only for a form that first_seen.py finds there; never "mai", "senza" or "vuole" as an absolute when people also say it otherwise.
+- The Italian of Lei has a capital everywhere (Lei, Suo); nothing above the last line's note says what the twist reveals (that 豆豆 is the dog).

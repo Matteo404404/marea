@@ -1,0 +1,87 @@
+course: zh
+stage: foundation
+bases: it
+
+== 17 A1
+numeral: 第十七课
+title: 下雨了！
+title.it: Piove!
+
+voices: f m f m f m f m f m
+dialogue:
+- 外边下雨了！真冷！
+  pron: Wàibian xià yǔ le! Zhēn lěng!
+  it: Fuori piove! Che freddo!
+- 没关系，我有伞，很大！
+  pron: Méi guānxi, wǒ yǒu sǎn, hěn dà!
+  it: Non fa niente, ho l'ombrello, è grande!
+- 太好了！你的伞在哪儿？
+  pron: Tài hǎo le! Nǐ de sǎn zài nǎr?
+  it: Ottimo! Dov'è il tuo ombrello?
+- 在我的包里。
+  pron: Zài wǒ de bāo li.
+  it: È nella mia borsa.
+- 那你的包在哪儿？
+  pron: Nà nǐ de bāo zài nǎr?
+  it: E la tua borsa, dov'è?
+- 包在车里。
+  pron: Bāo zài chē li.
+  it: La borsa è in macchina.
+- 车呢？
+  pron: Chē ne?
+  it: E la macchina?
+- 我今天坐地铁，车在家。
+  pron: Wǒ jīntiān zuò dìtiě, chē zài jiā.
+  it: Oggi ho preso la metro, la macchina è a casa.
+- 那我们没有伞。
+  pron: Nà wǒmen méiyǒu sǎn.
+  it: Allora non abbiamo l'ombrello.
+- 你看，不下了！我们回家吧！
+  pron: Nǐ kàn, bú xià le! Wǒmen huí jiā ba!
+  it: Guarda, ha smesso! Andiamo a casa!
+
+sounds.it:
+1. «雨 yǔ» ha la ü: le labbra stanno tonde come per dire u, ma la lingua è avanti come per dire i. È la u del francese "tu", e dopo la y i due puntini non si scrivono, perché il suono è lo stesso.
+2. «伞 sǎn» e «三 sān» (lezione 10) hanno la stessa vocale: la sola differenza è il tono. Il terzo tono di «伞 sǎn» è basso, in fondo alla voce; il primo di «三 sān» è alto e piatto.
+
+notes.it:
+1. «外边下雨了！ Wàibian xià yǔ le!»: «外边 wàibian» è fuori. «下雨 xià yǔ» vuol dire piovere, alla lettera "scende pioggia": il verbo viene prima della pioggia, e non c'è nessun soggetto, come in italiano "piove". Il «了 le» in fondo dice che la situazione è cambiata: prima non pioveva, adesso sì. Non è un passato. «真冷 zhēn lěng» è che freddo.
+2. «雨 yǔ»: pioggia. È un disegno: il cielo sopra e le gocce sotto. Anche «伞 sǎn» si ricorda guardandolo, perché sembra un ombrello aperto. «冷 lěng» ha a sinistra i due trattini del ghiaccio, e «洗 xǐ» di «洗碗 xǐwǎn» (lezione 11) ne ha tre, quelli dell'acqua.
+3. «没关系，我有伞，很大！ Méi guānxi, wǒ yǒu sǎn, hěn dà!»: «没关系 méi guānxi» vuol dire non fa niente: risponde a «对不起 duìbuqǐ» e tranquillizza chi si scusa. «有 yǒu» vuol dire avere, come nella lezione 5. «伞 sǎn» (把 bǎ) è l'ombrello.
+4. «在我的包里 zài wǒ de bāo li»: «在 zài» davanti al luogo vuol dire essere in, e «的 de» della lezione 12 lega «我» a «包». «包 bāo» (个 ge) è la borsa: è lo stesso carattere di «包子 bāozi» della lezione 2, e l'idea è quella di avvolgere. «里 lǐ» è dentro, e viene dopo la cosa, come «楼下» nella lezione 15: «包在车里 bāo zài chē li», la borsa è in macchina. Mai «在里我的包 zài lǐ wǒ de bāo».
+5. «我今天坐地铁，车在家。 Wǒ jīntiān zuò dìtiě, chē zài jiā.»: «今天 jīntiān» è oggi, e sta prima del verbo, come «明天» nella lezione 15: «我今天坐地铁», oggi ho preso la metro. «车在家 chē zài jiā» vuol dire la macchina è a casa: «在» con il luogo viene dopo il soggetto.
+6. «你看，不下了！我们回家吧！ Nǐ kàn, bú xià le! Wǒmen huí jiā ba!»: «你看 nǐ kàn» vuol dire guarda. «不下了 bú xià le» è non piove più: la pioggia è finita, e il «了 le» in fondo dice il cambiamento, come «下雨了» della prima nota. Allo stesso modo «没有了 méiyǒu le» vuol dire non ce n'è più. «吧 ba» qui propone di fare una cosa insieme: dai, andiamo. Nella lezione 12, in «是你的吧？ Shì nǐ de ba?», era invece una supposizione. «回 huí» vuol dire tornare, e «回家 huí jiā» è tornare a casa.
+
+ex1:
+- 今天很冷。
+  pron: Jīntiān hěn lěng.
+  it: Oggi fa freddo.
+- 我妈妈在家。
+  pron: Wǒ māma zài jiā.
+  it: Mia mamma è in casa.
+- 外边没有人。
+  pron: Wàibian méiyǒu rén.
+  it: Fuori non c'è nessuno.
+- 你们回家吗？
+  pron: Nǐmen huí jiā ma?
+  it: Tornate a casa?
+- 没关系，我不冷。
+  pron: Méi guānxi, wǒ bù lěng.
+  it: Non fa niente, non ho freddo.
+
+ex2:
+- 今天[下雨]了。
+  pron: Jīntiān xià yǔ le.
+  it: Oggi piove.
+- [没关系]，我们坐出租车吧。
+  pron: Méi guānxi, wǒmen zuò chūzūchē ba.
+  it: Non fa niente, prendiamo un taxi.
+- 我妈妈的[包]很大。
+  pron: Wǒ māma de bāo hěn dà.
+  it: La borsa di mia mamma è grande.
+- 现在我[回]家。
+  pron: Xiànzài wǒ huí jiā.
+  it: Adesso torno a casa.
+- 外边[冷]吗？
+  pron: Wàibian lěng ma?
+  it: Fa freddo, fuori?
