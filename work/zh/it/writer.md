@@ -166,3 +166,11 @@ Report briefly: per lesson the checker output, the pinyin lines you wrote by han
 - Every «...» of characters has its pinyin, the measure words in brackets too: «电影 diànyǐng» (部 bù).
 - No comparison between two different 了: 太小了 is "troppo", not a change.
 - A form is named by what it does ("si usa con", "si dice a"), in Italian that an Italian would write; Italian words stand in "...", never in «».
+
+## Rules added after week 4
+
+- Tick the block's Notes, Words and Characters too: every listed pair or word (再见, 小路, 周, 找), every component (钅, 间, 辶), every "explained" item in full (all five 边 words, the other measure words, the 了 against 过 contrast), and the measure word of each new noun.
+- A culture paragraph never mentions the scene or its characters: it gives the twist away or invents.
+- ex2 blanks the new word or structure of the lesson (极了, 的 of 是……的, 得, 过), not an old 很 or 不.
+- Read each ex Chinese aloud: not 请你坐 (请坐), not a sentence nobody asks (我们认识路吗).
+- A sounds point compares only what is the same: the i of 医 is the i of 你; 吧 does not "mean allora".
