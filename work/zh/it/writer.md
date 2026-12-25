@@ -228,3 +228,6 @@ Report briefly: per lesson the checker output, the pinyin lines you wrote by han
 - A radical or grammar claim is checked on the form itself: 忘 has 心 below, not 忄; 的, 得, 地 sound alike but are written differently; 就 never stands before the subject in 一……就……; 又……又…… is not "again".
 - 除了 means "oltre a" or "tranne" by what follows (也/还 or 都), not by the presence of 以外.
 - A revision row shows its word in the position the section is about (给 and 对 before the verb, not as the main verb).
+- 阿姨 said to a stranger is "signora" and 叔叔 "signore" in the Italian (the note explains the literal word); 师傅 is never "maestro" as a call: leave it out or use "scusi", with the literal word in brackets.
+- Read each Italian line against its own Chinese once more for who does what: 不让她听见 is "così non mi sente", 最后这个 is "quest'ultimo", 最大的 is "la più grande", not "grandissima".
+- An Italian pronoun agrees with the noun of its own line (饺子 = ravioli: "mangiarli"; 台阶 = gradini: "li ho contati").
