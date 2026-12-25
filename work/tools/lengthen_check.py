@@ -20,11 +20,12 @@ CURVE = {
     # Marea's own course: starts just above Perfectionnement's end, level from C2 (lesson 26)
     "mastery": [(1, 340), (14, 400), (26, 450), (100, 450)],
 }
-# Characters per lesson of Chinese with Ease (work/analysis/chinese-ease-*.md), smoothed; 104 lessons, one course.
+# Characters per lesson. Foundation: Chinese with Ease (work/analysis/chinese-ease-*.md) up to lesson 38; from there the book
+# stays level, while this course rises slowly to 200, because it ends at B2 (work/zh/it/foundation.md).
 # shortcut: no Chinese book was measured beyond it, so the later courses take 1.5 characters for a word of CURVE;
 # correct them here when their plans are written.
 CHINESE = {
-    "foundation": [(1, 25), (7, 40), (14, 58), (21, 80), (28, 105), (38, 130), (90, 130), (100, 160)],
+    "foundation": [(1, 22), (6, 42), (8, 46), (12, 58), (15, 64), (20, 84), (27, 102), (38, 130), (100, 200)],
     **{stage: [(n, round(1.5 * words)) for n, words in CURVE[stage]] for stage in ("perfectionnement", "mastery")},
 }
 
@@ -44,7 +45,7 @@ def target(stage, n, chinese=False):
 assert target("foundation", 1)[:3] == (35, 32, 47) and target("foundation", 80)[0] == 155
 assert target("perfectionnement", 45)[0] == 320 and target("foundation", 10)[3] == 12
 assert target("mastery", 1)[:3] == (340, 306, 459) and target("mastery", 60)[0] == 450
-assert target("foundation", 7, True)[0] == 40 and target("mastery", 60, True)[0] == 675
+assert target("foundation", 7, True)[0] == 44 and target("foundation", 100, True)[0] == 200 and target("mastery", 60, True)[0] == 675
 
 
 def parse(text):
@@ -101,4 +102,5 @@ def main():
         print(f"{f.name}: {'ok' if not probs else '; '.join(probs)} ({len(od)}→{len(d)} lines, {sum(len(WORD.findall(s)) for s in od)}→{words} words)")
 
 
-main()
+if __name__ == "__main__":
+    main()

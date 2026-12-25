@@ -25,7 +25,7 @@ MARKS = {"，": ", ", "、": ", ", "。": ". ", "？": "? ", "！": "! ", "：":
 DIGITS = "零〇一二两三四五六七八九"
 NUMERAL = re.compile("[零〇一二两三四五六七八九十百千万亿]+")
 NOT_NUMBERS = ("万一", "千万", "一一")
-TITLES = "先生|小姐|女士|太太|老师|经理|医生|大夫|师傅|教授|同学|阿姨|叔叔|总|大妈|大爷|大娘|姑娘|编辑|导演|记者|司机|律师"
+TITLES = "先生|小姐|女士|太太|老师|经理|医生|大夫|师傅|教授|同学|阿姨|叔叔|总|大妈|大爷|大娘|奶奶|爷爷|姑娘|编辑|导演|记者|司机|律师"
 SURNAMES = "王李张刘陈杨黄赵吴周徐孙马朱胡郭何高林罗郑梁谢宋唐许韩冯邓曹彭曾萧田董袁潘于蒋蔡余杜叶程苏魏吕丁任沈姚卢姜崔钟谭陆汪范金石廖贾夏韦付方白邹孟熊秦邱江尹薛闫段雷侯龙史陶黎贺顾毛郝龚邵万钱严覃武戴莫孔向汤"
 TWO_WAYS = set("还给 都会 大都 一行 得了 不得 没收 同行 好学 正当 朝阳 重读 教学 看中 空地 着手 本行 地带".split())  # huángěi, or hái gěi
 RESULT = "完懂掉错住"  # after a verb of one syllable: chīwán
@@ -115,7 +115,8 @@ def numeral(w):
     """The breaks in a numeral: 二十三 èrshísān, 三百五十 sānbǎi wǔshí, 一九九八 yī jiǔ jiǔ bā."""
     if not re.search("[十百千万亿]", w):
         return [" "] * len(w)
-    return ["" if not i or c in "十百千万亿" or w[i - 1] == "十" else " " for i, c in enumerate(w)]
+    # 一百万 yībǎi wàn, but 十万 shíwàn, 三万 sānwàn (GB/T 16159)
+    return ["" if not i or c in "十百千" or c in "万亿" and re.search("(?:^|亿)[^百千万亿]$", w[:i]) or c not in "万亿" and w[i - 1] == "十" else " " for i, c in enumerate(w)]
 
 
 def clause_pinyin(d, clause, problems):
@@ -124,7 +125,7 @@ def clause_pinyin(d, clause, problems):
     for n, w in enumerate(words):
         left, right = words[:n], words[n + 1:]
         prev, start = left[-1] if left else "", len(out)
-        verb = bool(d.kinds(prev) & {"verb", "adj"})
+        verb = bool(d.kinds(prev) & {"verb", "adj", "to"})
         if len(w) > 1 and NUMERAL.fullmatch(w) and w not in NOT_NUMBERS:
             for gap, c in zip(numeral(w), w):
                 s, t = zh.plain("líng" if c == "〇" else zh.show([d.readings(c)[0][1][0]]))
@@ -140,7 +141,7 @@ def clause_pinyin(d, clause, problems):
         else:
             right_one, _ = zh.reading(d, left, w, right)
             surname = w in SURNAMES
-            named = surname and (re.match(TITLES, "".join(right)) or prev in ("小", "老") and not (right and len(right[0]) == 1 and d.get(w).get("h")))
+            named = surname and (re.match(TITLES, "".join(right)) or prev == "姓" or prev in ("小", "老") and not (right and len(right[0]) == 1 and d.get(w).get("h")))
             if surname and not named and (not d.get(w).get("h") or right and len(right[0]) == 1 and not d.get(right[0]).get("h") and right[0] != "儿"):
                 problems.append(f"{w}{''.join(right[:1])}: a name? then it goes in NAMES of check_zh.py")
             if named:
@@ -157,7 +158,7 @@ def clause_pinyin(d, clause, problems):
             apart = ""
         elif w == "了" and verb and right and right[0] not in tuple("吗呢吧啊呀嘛"):
             apart = ""
-        elif w in RESULT and len(prev) == 1 and "verb" in d.kinds(prev):
+        elif w in RESULT and len(prev) == 1 and verb:
             apart = ""
         elif len(w) == 1 and w == prev and "verb" in d.kinds(w):  # 找找 zhǎozhao
             apart, out[-1][1] = "", 5
@@ -195,6 +196,7 @@ def pinyin(d, text):
             out += (gap if gap or not s[0] in "aāáǎàeēéěèoōóǒò" else "'") + (s.capitalize() if capital else s)
     out = re.sub(r" +", " ", out)
     out = re.sub(r" (?=[,.?!:;…”)’%])|(?<=[“(‘]) ", "", out).strip()
+    out = re.sub(r"(?<=[.?!])(?=…)", " ", out)  # 我看看。……是: kànkan. …… Shì
     return re.sub(rf"(^[“(‘]?|[.?!…][”)’]? [“(‘]?|: “)([{zh.LETTER}])", lambda m: m[1] + m[2].upper(), out), problems
 
 

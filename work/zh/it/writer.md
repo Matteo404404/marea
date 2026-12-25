@@ -1,0 +1,138 @@
+# Chinese for Italian speakers, Foundation: what every week must follow
+
+Read first, in this order:
+1. work/BRIEF.md: the sections "The learner", "How a Foundation lesson is built", "The revision lesson" and "Checks". Where it speaks of English, read Chinese; where it speaks of a figured pronunciation, read pinyin: Chinese has a `pron:` line (pinyin) under every sentence and never a `pron.it:`.
+2. METHOD.md section 1, content/FORMAT.md (with its section "Chinese"), work/PATTERNS.md.
+3. The plan: work/zh/it/foundation.md: its opening sections, the grammar path table, and your lessons' blocks.
+4. The pronunciation key: content/zh/pronunciation.md. Your sounds points and notes say nothing that contradicts it.
+5. Every lesson already written in work/zh/it/foundation/ (all of them in the first weeks; later at least the two weeks before yours): point back to their notes, match their voice and format. 001.txt and 002.txt are the models.
+
+**The three things that come first**
+
+- **The Chinese of the dialogue is in the plan. Copy it, character for character**, with its punctuation. You write the rest: the Italian, the notes, the sounds, the exercises, the culture. A line that seems wrong to you is copied all the same and named in your report.
+- **No tone, no character and no measure word from memory, ever.** The pinyin comes from `pinyin_zh.py` or from the plan's "Pinyin by hand"; the reading, the measure word and the level of a word from `check_zh.py --say`.
+- **Nothing before its lesson.** Exercises, examples in notes and tables use only words met in a dialogue up to this lesson and only structures the plan has brought.
+
+Files: work/zh/it/foundation/NNN.txt, one lesson each, a new file you create, starting:
+
+    course: zh
+    stage: foundation
+    bases: it
+
+    == N A1
+    numeral: 第三课
+    title: ...
+    title.it: ...
+
+Levels: A1 1–25, A2 26–50, B1 51–75, B2 76–100.
+
+## The lesson
+
+- `numeral:` 第 + the number in characters + 课: 第三课, 第十课, 第十一课, 第二十课, 第二十一课 ... 第九十九课, 第一百课. No pinyin line for it.
+- `title:` the plan's Chinese title, `title.it:` its Italian. Revision lessons: 复习, "Ripasso".
+- `voices:` on the line just before `dialogue:`, one letter per dialogue line (f or m), from the plan's Voices field: who is named first opens, speakers alternate. A text with one voice repeats one letter. (The app has one Chinese voice, a woman's: write the real letters all the same.)
+- `dialogue:` one item per line of the plan, in its order, each with `it:`, and `pron:` from the tool.
+- `it:` a natural Italian translation, what an Italian would say there. Where Chinese builds the sentence differently, add the word-for-word sense in brackets, lower case, only where it teaches something: `Cosa mangi (tu mangi che cosa)?`, `Fuori piove (cade pioggia, ora)!`. Often in weeks 1–6, then only for the new structure of the lesson. Never two sets of brackets in a line.
+- Address: 你 = tu, 您 = Lei (with a capital), 你们 = voi; one form per speaker through the lesson. Chinese does not say the gender of the speaker nor the number of the noun: take them from the scene and from `voices:` ("sono stanca" for an f), and keep them through the lesson. 他 is lui, 她 lei, 它 a thing or an animal.
+- `pron:` never write it by hand but for the lines the plan lists under "Pinyin by hand": copy those first, as `  pron: ...` under their sentence. Then run `python3 -I work/tools/pinyin_zh.py work/zh/it/foundation/NNN.txt --write`: it adds the missing ones and prints the sentences it cannot settle. For a sentence of an exercise that it cannot settle, change the sentence; if you cannot, look each word up with `check_zh.py --say`, write the line, and name it in your report. If you change a Chinese sentence afterwards, delete its old pron line and run the tool again.
+- `sounds.it:` one to three points on a sound or a tone of this lesson compared with Italian, from the plan's Sounds field, on words of the dialogue. In every lesson of weeks 1–4, in most of weeks 5–10, then when the plan has one. The tones first: an Italian loses them when the sentence is a question, an exclamation or a list.
+- `notes.it:` four to eight notes, never more, on words of the dialogue, in the order of the lines. Each starts with the Chinese word or phrase with its pinyin in «» and a colon: «我很忙 wǒ hěn máng»: ... Explain the plan's grammar step fully and nothing beyond it, simply and truly, compared with Italian. Point back ("l'abbiamo visto nella lezione 3") and ahead ("lo vedremo più avanti").
+- The plan's **Characters** point is one of the notes: it starts with the character, «好 hǎo»: ..., and stands where the word stands. Take apart one or two characters at most. What the plan calls a "memory aid" is given as such: "per ricordarlo", never as the history of the character. Add no etymology of your own.
+- `ex1:` five sentences, new combinations of met words, each with `it:`; `ex2:` five sentences (four in lessons 1–2) with [blanks]. The brackets stand round whole words, the ones this lesson brings: `我[跟]妈妈去。`. The learner may type characters or pinyin. Numbers in characters, never in figures. One right answer for each blank, settled by the Italian: beware of pairs with the same Italian (他 and 她, 二 and 两, 不要 and 别, 能 and 可以, 也许 and 可能, 但是 and 可是, 的 left out). If two answers are right, blank another word.
+- `culture.it:` a paragraph of 60 to 110 words on the plan's subject, `aside.it:` when the plan has one, as BRIEF.md says. A lesson whose block has no Culture has none.
+- Revision lessons (7, 14 ... 98): BRIEF.md "The revision lesson", in Italian, with the plan's Sections and full tables, `kind: revision`, `refs:` on every dialogue line (the lessons its words and forms come from), no exercises. The new words of its dialogue are named with pinyin and Italian in the opening lines of the notes, from the plan's Notes field.
+
+## Conventions
+
+- Chinese stands in «» with its pinyin inside, after a space: «学生 xuésheng», «你吃什么？ Nǐ chī shénme?»: a word or phrase with a small letter and no full stop, a whole sentence with its capital and its final mark. Italian glosses and literal senses are in "..." or plain. A single character of a word: «见 jiàn». In a table no «»: `| 银行 | yínháng | banca |`. In `it:` lines there is no «» and no Chinese at all. Chinese speech inside a Chinese line takes “ and ”.
+- The second time a word is quoted in the same note its pinyin may stay out if the first is near; in doubt, put it.
+- A **new noun** has its measure word after it in round brackets, the first the plan gives (two when both are common): «书 shū» (本 běn), «狗 gǒu» (只 zhī). Before lesson 10 it is only shown. When the plan gives none, write none.
+- 不 and 一 with the tone they are said with (bú shì, yí ge, yì bēi), two third tones as they are (nǐ hǎo), the neutral tone without a mark, 儿 as r (yìdiǎnr): this is what the tools write. When a note speaks of the tone change itself, say it in words.
+- A wrong form is shown only right after "non" or "mai": non «他是很高 tā shì hěn gāo», mai «三书 sān shū». Anywhere else check_zh.py and the learner take it for a mistake.
+- A traditional character only where the plan asks for one, in a line that contains the word "tradizionale".
+- One Italian term for each thing in the whole course: carattere (never ideogramma or segno), tono, sillaba, pinyin, parola di misura (never classificatore), particella (了, 吗, 吧, 呢, 着, 过), verbo, aggettivo, risultato and direzione after a verb. A structure is named by its characters: «把 bǎ», «是……的 shì …… de».
+- Italian prose stays Italian: no English words where Italian has one, no grammar of European languages forced on Chinese ("congiuntivo", "participio" only to say that Chinese has none).
+- Free text is never hard-wrapped: each note, each sounds point, the culture paragraph and the aside are one line each, as in 001.txt.
+- Apostrophes are straight ('), in Italian and in pinyin (nǚ'ér). Chinese punctuation is full-width (，。？！：；“”《》……), the pinyin's is ours.
+
+## Chinese to keep exact
+
+These are the faults an Italian makes, and a writer too. No tool is sure of them: read every Chinese sentence you wrote yourself (exercises, examples in notes, tables) once for each point.
+
+1. **Order.** Subject, time, place or person or means, verb, object: 我明天跟朋友在家吃饭. Nothing of this kind after the verb: mai 我吃饭在家, mai 我去北京明天. After the verb stand only the object, how long, how many times, the result.
+2. **是** only between two nouns, or with 的: 他很高, mai 他是很高; 这是红的.
+3. **了** is no past tense. After the verb: one fact done; at the end: something is new. None with 没, with habits, with 是, 在, 有, 想, 喜欢, 知道, with an adjective in the past (昨天很冷).
+4. **没** for what did not happen, and with 有; **不** for the rest.
+5. A **measure word** between a number or 这, 那, 哪, 每, 几 and the noun; **两** before it, **二** in counting, in 十二, 二十, 第二.
+6. **的** before a noun, **得** after a verb, **地** before a verb.
+7. **在** (be in, be doing) and **再** (again); **他**, **她**, **它**: the ear does not hear the difference.
+8. **把** wants a known thing before the verb and something after it (a result, a place, a person, 了): 把门关上, mai 把门关.
+9. **比** with a bare adjective, no 很.
+10. **也, 都, 就, 才, 还** after the subject and before the verb.
+11. What describes stands before what is described, whole sentences too, with 的: 我昨天买的书.
+12. **见面, 结婚, 帮忙, 聊天, 睡觉, 生气** take no object: 跟他见面, 帮他的忙.
+13. **还是** in a question, **或者** in a statement; **和** only between nouns.
+14. 会 (have learnt, will), 能 (be able), 可以 (be allowed); 想 (would like, think of), 要 (want, will), 觉得 (find, think).
+15. Natural first: short sentences, the subject left out when it is clear, the little words (吧, 呢, 啊) where people put them. Nothing translated word for word from Italian.
+
+## What an Italian gets wrong (name it when it comes)
+
+- He hears the tone as the melody of the sentence: a question lifts it, a full stop drops it.
+- He looks for plural, gender, article, tense, "che", "di", "a", and for a word for sì and no.
+- He says p, t, k without breath, and a Chinese hears b, d, g; he reads c, z, q, x, zh, r, e, h as Italian letters.
+- One "essere" that splits (是, 在, 有, nothing), one "due" (二, 两), one "non" (不, 没), one "sapere" (知道, 会, 认识 for conoscere), one "potere" (能, 可以, 会), one "volere" (想, 要), one "ancora" (还, 再, 又), one "prendere", one "portare" (带, 拿, 送, 穿, 戴), one "chiedere" (问, 请, 要), one "di", one "o" (还是, 或者), one "ma" (可是, 不过, 而是).
+- He puts time and place after the verb, the relative clause after the noun, the "se" clause last.
+- What is easier than in Italian: say so, it is good news.
+
+## Rules
+
+- Everyday modern life, gently humorous: no politics, war, religion as a topic, or jokes about nations. Everything original. Never open the reference course books (they are kept outside the repository), a PDF, an audio file. work/zh/old-drafts/, work/zh/lessons/ and work/zh/syllabus.md are early drafts: never copy from them. Only well-established facts; a fact the plan marks "to check with a source" is written only as far as you are sure, and named in the report; never invent legends, sayings, statistics or anecdotes.
+- Italian: natural, tu to the learner ("ricorda", "nota"), never lei or voi to the learner.
+- Every element of the plan's Grammar field that is "explained" is stated in full in a note, not put off to the revision; what is "seen" gets one sentence.
+- A note explains only words that stand in the dialogue, and its claim is true for the very forms quoted; when unsure, cut the claim. No "always" where there are exceptions.
+- Any count a note states is true; every "(lezione N)" points to the lesson where that very form first stands in a dialogue line: `python3 -I work/tools/first_seen.py work/zh/it/foundation '什么'` finds it.
+- `python3 -I work/tools/progression.py . zh/it foundation 1 N` lists the new characters of each lesson and the exercise characters not met yet: there must be none. A met character may still make a word that nobody has met (学 and 生 do not give 学生): check the word too.
+- ex2 Italian is a plain translation, never a riddle or a hint. An exercise never contradicts the dialogue and repeats none of its lines.
+- Names belong to one lesson; exercises use no names but those of their own dialogue.
+- ex1 and ex2 grow with the lessons: 3–8 characters a sentence in week 1, 8–15 in week 7, 12–22 from week 11.
+
+## Faults that came back in every course before this one
+
+- **Tick off the block** element by element before finishing: grammar, every listed word that a note should explain, sounds, characters, culture, aside.
+- **The last line is not given away**: no title, translation, note or sounds point above it says what it reveals. The note on the last line comes last.
+- A translation is what an Italian would say there ("Come mai così tardi?", not "Tu come solo ora vieni?"); courtesy goes where an Italian puts it; the Italian agrees with the Italian noun; a saying is translated with an Italian saying, its literal words go in the note. When the scene plays on a word (土豆 in Taipei), the Italian shows it.
+- An exercise's Italian must force the blank: "Sono occupato" does not ask for 很, "Sono molto occupato" does.
+- Notes follow the order of the lines; no more than eight: join two points on the same line in one note. No words about the course's own making ("una riga per chiudere la settimana"), no label of the plan ("Seen", "Sounds").
+- A note gives a reason only if it is the real one. No comparison with an Italian word before checking the Italian side; no comparison with an Italian sound that is not really the same.
+- A note quotes the line as it stands in the dialogue, every word and mark of it.
+- Revision: the dialogue of the plan, `refs:` on every line; every section the plan lists, every item it names, every row of a table filled; examples are lines or words of the lessons cited, in that very form, with the lesson number in brackets; a form no dialogue holds goes in a "Completamento" line, after a grep that shows that there is none. The number in brackets is always a lesson, never a line. Headings and examples name the right class.
+- A table holds only what its title says.
+- No filler, no line of praise for the learner's Chinese.
+
+## Commands you may run
+
+Besides reading files and grep, only these:
+
+- `python3 -I work/tools/pinyin_zh.py work/zh/it/foundation/NNN.txt --write` (adds the missing pinyin, prints what it cannot settle)
+- `python3 -I work/tools/pinyin_zh.py --say "我昨天买的书"` (prints the pinyin of a phrase, to quote in a note: read it, the tool can be wrong)
+- `python3 -I work/tools/plan_zh.py work/zh/it/foundation.md work/zh/it/foundation/NNN.txt` (dialogue, title, voices, pinyin by hand as in the plan; forms used too early in the exercises; it must print nothing)
+- `python3 -I work/tools/check_zh.py work/zh/it/foundation/NNN.txt` (what is certainly wrong: readings, tones, spelling, characters, a measure word; it must print nothing)
+- `python3 -I work/tools/check_zh.py --unknown work/zh/it/foundation/NNN.txt` (what is doubtful, and the shapes of an Italian's Chinese: read each line, correct or keep)
+- `python3 -I work/tools/check_zh.py --say 银行 书` (a word's readings, measure words, level, meaning)
+- `python3 -I work/tools/progression.py . zh/it foundation 1 N`
+- `python3 -I work/tools/first_seen.py work/zh/it/foundation '什么'`
+- `python3 -I work/tools/lengthen_check.py work/zh/it/foundation work/zh/it/foundation N N`
+- `target/release/marea --check work/zh/it/foundation/NNN.txt`
+
+No git, no cargo, nothing outside your own lesson files. Characters are searched with `LC_ALL=C.UTF-8 grep`.
+
+## Review checklist, for each lesson before you finish
+
+1. The plan's block: dialogue, title and voices as they stand (plan_zh.py prints nothing), grammar step, sounds, characters, culture, aside.
+2. **Every Chinese sentence you wrote yourself, one by one: would a Chinese say it? where do time and place stand? is there a 是, a 了, a 很 too many? is there a measure word?** ("Chinese to keep exact").
+3. Italian natural, no English; 你 tu, 您 Lei; gender and number the same through the lesson; Chinese in «» with its pinyin everywhere in free text, none in `it:` lines.
+4. Notes in dialogue order, four to eight, each starting from its «phrase»; every claim true and within the plan's path; new nouns with their measure word; every "(lezione N)" right; the last line not given away.
+5. ex1 five items, ex2 five (four in lessons 1–2), one answer per blank, no unmet character or word (progression.py), no structure the plan brings later.
+6. pinyin_zh.py --write run last on the final text, check_zh.py prints nothing, its --unknown list read, then `marea --check` prints only "ok, 1 lessons".
+
+Report briefly: per lesson the checker output, the pinyin lines you wrote by hand in the exercises, any fact you were not sure of, any line of the plan that seems wrong or unnatural to you.

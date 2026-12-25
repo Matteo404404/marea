@@ -48,6 +48,7 @@ const PRONUNCIATION: &[(&str, &str)] = &[
     ("pt", include_str!("../content/pt/pronunciation.md")),
     ("ru", include_str!("../content/ru/pronunciation.md")),
     ("vi", include_str!("../content/vi/pronunciation.md")),
+    ("zh", include_str!("../content/zh/pronunciation.md")),
 ];
 
 pub fn pronunciation_key(lang: &str) -> Option<&'static str> {

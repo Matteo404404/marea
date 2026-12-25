@@ -22,8 +22,9 @@ de-*)
   python3 -I work/tools/lt_check.py "$LT" de it "$2:$W" ;;
 zh-*)
   LT=${LT:-$HOME/.local/share/marea-german/LanguageTool-6.6}
-  echo "== Chinese: wrong, then doubtful, then the words above the level (HSK=5 week.sh ...), then LanguageTool"
+  echo "== Chinese: wrong, then not as in the plan, then doubtful, then the words above the level (HSK=5 week.sh ...), then LanguageTool"
   python3 -I work/tools/check_zh.py $L
+  python3 -I work/tools/plan_zh.py "work/zh/it/$2.md" $L
   python3 -I work/tools/check_zh.py --unknown $L
   python3 -I work/tools/check_zh.py --hsk "${HSK:-3}" $L
   W=$(python3 -I -c "import json;print(json.load(open('$F'))['$3']['lessons'])")

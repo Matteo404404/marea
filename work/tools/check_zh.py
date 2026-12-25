@@ -13,7 +13,8 @@ characters; a tone mark on the wrong vowel, a missing apostrophe (Xiān for Xī'
 you); no capital at the start or in a name; traditional characters; half-width punctuation in Chinese, full-width in pinyin; 不 and 一
 without the tone they are said with (bú shì, yí ge, yì tiān; dì yī); in a note, a measure word that no dictionary gives the noun («一张书»).
 It does not see a wrong character that is a word (在 for 再, 他 for 她, 的 for 得), a wrong sentence, a tone the context
-changes, or which of two right readings the sentence wants, but for the few patterns in reading(): --unknown lists the others.
+changes, or which of two right readings the sentence wants, but for the few patterns in reading(): --unknown lists the others,
+and the sentence shapes that are nearly always an Italian's Chinese (SHAPES: 他是很高, 二个, 也我, 去北京明天, 请把门关).
 The data stay out of the repository, in ~/.local/share/marea-chinese (chinese.sqlite, built from DOWNLOADS, a folder with):
   cedict.txt.gz     CC-CEDICT, CC BY-SA 4.0   https://www.mdbg.net/chinese/export/cedict/cedict_1_0_ts_utf-8_mdbg.txt.gz
   Chinese.jsonl.gz  Wiktionary, CC BY-SA      https://kaikki.org/dictionary/Chinese/kaikki.org-dictionary-Chinese.jsonl.gz
@@ -31,10 +32,17 @@ DATA = Path.home() / ".local/share/marea-chinese/chinese.sqlite"
 # The pinyin writes 不 and 一 with the tone they are said with (bú shì, yí ge, yì tiān), as the reference book does: pinyin_zh.py
 # writes by it and this file checks by it. False: the dictionary's bù and yī. Two third tones are never rewritten (nǐ hǎo).
 TONE_CHANGES = True
-NAMES = {}  # the course's people: "王丽": "Wáng Lì", "马可": "Mǎkě"
+NAMES = {"王大明": "Wáng Dàmíng", "豆豆": "Dòudou", "乐乐": "Lèle"}  # the course's people: "王丽": "Wáng Lì", "马可": "Mǎkě"
 # How the course writes a word when the dictionaries differ or lack it
 OK = {"这个": "zhège", "那个": "nàge", "哪个": "nǎge", "一个": "yī ge", "两个": "liǎng ge", "几个": "jǐ ge", "每个": "měi ge", "第一": "dì yī", "吃饭": "chī fàn",
-      "不是": "bù shì", "不客气": "bù kèqi", "一下": "yīxià", "每周": "měi zhōu", "故宫": "Gùgōng", "亲爱的": "qīn'ài de"}
+      "不是": "bù shì", "不客气": "bù kèqi", "一下": "yīxià", "每周": "měi zhōu", "故宫": "Gùgōng", "亲爱的": "qīn'ài de", "马马虎虎": "mǎmahūhū",
+      # apart, each word with its own sense: a learner sees zài nǐ jiā, zài jiā
+      "在家": "zài jiā", "不要": "bù yào", "就是": "jiù shì", "太好了": "tài hǎo le", "几点": "jǐ diǎn", "十分钟": "shí fēnzhōng", "上个星期": "shàng ge xīngqī",
+      "下个星期": "xià ge xīngqī", "别看": "bié kàn", "戴帽子": "dài màozi", "最大": "zuì dà", "那天": "nà tiān", "一百万": "yībǎi wàn",
+      "你真行": "nǐ zhēn xíng", "不会吧": "bù huì ba", "哪里哪里": "nǎli nǎli", "一下班": "yī xià bān", "一下楼": "yī xià lóu", "他家": "tā jiā", "她家": "tā jiā",
+      "才能": "cái néng", "不可": "bùkě", "可不是": "kě bù shì", "这次": "zhè cì", "十年": "shí nián", "更好": "gèng hǎo", "中国菜": "Zhōngguó cài", "北方人": "běifāngrén",
+      "知道": "zhīdào", "不知道": "bù zhīdào", "穿着": "chuānzhe"}
+IN_ONE_WORD = {("虎", "hu", 1)}  # a reading that only a word above has; elsewhere the check of the words sees it (lǎohū)
 
 # ---------------------------------------------------------------- syllables
 FINALS = {"b p": "a o ai ei ao an en ang eng i ie iao ian in ing u", "p m": "ou", "m": "a o e ai ei ao an en ang eng i ie iao iu ian in ing u",
@@ -437,7 +445,7 @@ def reading(d, left, w, right):
     if w == "得":
         if re.match("了|过", after) and prev and not verb(prev):
             return "de2", False
-        if prev and prev in "我你您他她它们咱就都也还总可非只" + "我们你们他们她们咱们大家因为现在今天明天以后":
+        if prev and prev in [*"我你您他她它们咱就都也还总可非只", *"我们 你们 他们 她们 咱们 大家 因为 现在 今天 明天 以后".split()]:
             return ("dei3", after1[0] not in "了到着过") if verb(after1) or after1[:1] == "多" else (None, False)
         if verb(prev) and prev not in "想要会":
             return "de5", bool(re.match(DEGREE, after))
@@ -494,7 +502,7 @@ def reading(d, left, w, right):
         return (None, False) if prev in tuple("走跑飞跳穿越渡闪路度") else ("guo5", False)
     if w == "过":
         return "guo4", False
-    if w in "上里" and d.kinds(prev) & {"noun", "name"}:
+    if w in "上里" and (d.kinds(prev) & {"noun", "name"} or prev in ("车", "包")):
         return ("shang5" if w == "上" else "li5"), False  # the HSK list: chē shang, jiā li
     if w in "不一":
         return ("bu4" if w == "不" else "yi1"), False  # said_tone() has their changes
@@ -628,7 +636,7 @@ def sentence(d, text, pron, whole=True):
         known = d.char(c)
         if not known:
             yield False, c, "not in the dictionary"
-        elif (s, t) not in known and not (t == 5 and any(s == a for a, _ in known)):
+        elif (s, t) not in known and (c, s, t) not in IN_ONE_WORD and not (t == 5 and any(s == a for a, _ in known)):
             wrong.add(i)
             yield True, f"{c} {line.syllable(*spans[i])}", "read " + ", ".join(sorted(mark(a, b) for a, b in known))
     # each word: first as the pinyin joins the syllables, then as the dictionary cuts the characters
@@ -845,6 +853,38 @@ def notes(d, text):
             yield sure and not listed and not re.search(r": no pinyin for [^;]+$", why), words, why  # 很暖和 nuǎnhuo: perhaps only the last word
 
 
+# Sentence shapes that are nearly always an Italian's Chinese; each has right uses too, so they are only doubtful
+WHO, STOP = "(?:我|你|您|他|她|它|咱|妈妈|爸爸|老师|朋友)", "[^，。！？；：…”]"
+WHEN = "(?:昨天|今天|明天|后天|每天|现在|早上|晚上|中午|星期[一二三四五六天日]|去年|今年|明年|[一二三四五六七八九十半]点(?:半)?)"
+SHAPES = [(re.compile(p), why) for p, why in [
+    (f"(?<![可但还就要总真])是(?:很|非常|太|比较|特别){STOP}{{1,2}}(?:[。！？，]|$)", "an adjective without 是: 他很高"),
+    ("(?<![可但还就要总真不])是(?:红|黑|白|蓝|绿|黄|大|小|新|旧|高|贵|热|冷|累|忙|漂亮)(?:[。！？，]|$)", "after 是 an adjective wants 的, or 很 without 是: 是红的, 很红"),
+    (f"(?<![十百千万亿第零〇一二三四五六七八九])二(?:个|点|岁|张|本|杯|瓶|块|条|只|次|天|位|件|斤|公斤|小时|分钟|百|千|万)", "两 before a measure word, except in 十二, 二十, 第二"),
+    ("不有", "没有"),
+    (f"没(?!有|电|钱|事|用|什么|办法|时间|人){STOP}{{1,6}}了(?:[。！？，]|$)", "没 + verb has no 了"),
+    (f"(?:昨天|去年|以前|那时候|小时候){STOP}{{0,4}}(?:很|不){STOP}{{1,4}}(?<!为)了(?:[。！？]|$)", "了 is no past tense: 昨天很冷"),
+    (f"(?:昨天|上个星期|上个月|去年|刚才){STOP}{{0,3}}不(?!是|在|知道|想|太|会|能|用|舒服|对)", "没 for what did not happen"),
+    (f"(?<=[去来吃喝买看写做说])了(?!{STOP}*(?:年|月|天|星期|小时|分钟|次|遍|了吗)){STOP}{{1,8}}(?<!极|太)了(?:[。！]|$)", "two 了 in a single event"),
+    (f"(?:^|[，。！？；：“])(?:也|都){WHO}", "也, 都 stand before the verb, after the subject"),
+    (f"(?:见面|结婚|帮忙|聊天|吵架|生气|请假|离婚)(?:我|你|您|他|她|咱)", "the person comes before, with 跟: 跟他见面, 帮他的忙"),
+    (rf"([{HAN}])不\1{STOP}*吗", "verb-不-verb without 吗"),
+    (f"比{STOP}{{1,8}}(?:很|非常|太(?!太)|真)", "no 很 in a comparison with 比"),
+    (f"(?:去|来|吃|喝|买|看|写|做|学|睡觉|上班|工作|回家)(?!是|在|到|就|才|的){STOP}{{0,4}}{WHEN}(?:[。！？]|$)", "the time stands before the verb"),
+    (f"(?:吃饭|喝茶|喝咖啡|睡觉|工作|学习|看书|上班|做饭|等你|见面|聊天)在", "the place stands before the verb: 在家吃饭"),
+    (f"(?:去|来|吃|喝|买|看|住|工作|说话|吃饭){STOP}{{0,4}}跟{WHO}(?:[。！？]|$)", "the person stands before the verb: 跟妈妈去"),
+    (f"把{STOP}{{1,8}}(?:看|关|开|吃|喝|买|写|做|洗|放|拿|搬|扔|送|卖|用|找|说|听|打|修|挂|穿)(?:[。！？，]|$)", "把 wants something after the verb: 把门关上"),
+    (f"还是(?!很|有|不|没|要|想|会|能|别|去|来|在|那|这|买|吃|走|等|先){STOP}{{1,8}}(?:。|！|$)", "还是 only in a question; 或者 in a statement"),
+    (f"{STOP}{{2,}}和{WHO}(?:们)?(?:很|不|也|都|要|想|去|来|吃|喝|看|买|是|有|在)(?!.{{0,6}}(?:都|一起))", "和 joins nouns, not sentences"),
+    ("在(?:来一|说一|见[。！？]|给我)|再(?:家|公司|学校|哪儿|这儿|那儿)", "在 or 再?"),
+]]
+
+
+def shapes(text):
+    for shape, why in SHAPES:
+        if m := shape.search(text):
+            yield False, m[0].strip("。！？，；：“"), why
+
+
 def pieces(text):
     """(line number, Chinese, pinyin or None, is it a sentence) of what a learner reads."""
     part, lines = None, text.split("\n")
@@ -870,7 +910,7 @@ def findings(d, text):
     for n, s, pron, is_sentence in pieces(text):
         found = notes(d, s)
         if is_sentence:
-            found = [*characters(d, s), *((False, *x[1:]) for x in measures(d, s)), *(sentence(d, s, pron) if pron and units(s) else ())]
+            found = [*characters(d, s), *shapes(s), *((False, *x[1:]) for x in measures(d, s)), *(sentence(d, s, pron) if pron and units(s) else ())]
         seen = set()
         for x in found:
             if x not in seen:
@@ -955,6 +995,9 @@ def test():
     assert [syllables(w) for w in ("Zhōngguórén", "Xī'ān", "xiān", "diǎnr", "nǎr", "nǚ'ér", "ciao", "molto")] == [3, 2, 1, 2, 2, 2, 0, 0]
     assert len(SYLLABLES) == 413 and not {"bong", "fi", "gi", "jang", "tü"} & SYLLABLES
     assert SHOWN_WRONG.search("non ") and not SHOWN_WRONG.search("si scrive ")
+    wrong = "他是很高。|我昨天去了北京了。|我们是二个人。|我不有钱。|我没吃了。|也我去。|我明天见面他。|你去不去吗？|我比你很高。|我去北京明天。|我吃饭在家。|请把门关。|我喝茶还是咖啡。"
+    right = "可是很好。|我学了两年汉语了。|十二点见。|我没钱了。|我也去。|我跟他见面。|我比你高。|我明天去北京。|把门关上。|这是红的。|手机没电了。|还是很冷。|二十二个人。"
+    assert all(any(shapes(x)) for x in wrong.split("|")) and not [x for x in right.split("|") if any(shapes(x))]
     if not DATA.exists():
         return print("the dictionary is not built: only the rules were tested")
     d = Dictionary()

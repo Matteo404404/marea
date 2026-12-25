@@ -1,0 +1,85 @@
+course: zh
+stage: foundation
+bases: it
+
+== 2 A1
+numeral: 第二课
+title: 你吃什么？
+title.it: Cosa mangi?
+
+voices: f m f m f m f m
+dialogue:
+- 你好！你吃什么？
+  pron: Nǐ hǎo! Nǐ chī shénme?
+  it: Ciao! Cosa mangi (tu mangi che cosa)?
+- 我吃包子。
+  pron: Wǒ chī bāozi.
+  it: Prendo i baozi (io mangio baozi).
+- 你喝不喝豆浆？
+  pron: Nǐ hē bu hē dòujiāng?
+  it: Bevi il latte di soia (tu bevi non bevi latte di soia)?
+- 喝。
+  pron: Hē.
+  it: Sì (bevo).
+- 要不要糖？
+  pron: Yào bu yào táng?
+  it: Vuoi lo zucchero (vuoi non vuoi zucchero)?
+- 不要糖。
+  pron: Bú yào táng.
+  it: No, senza zucchero (non voglio zucchero).
+- 好！
+  pron: Hǎo!
+  it: Va bene!
+- 谢谢！
+  pron: Xièxie!
+  it: Grazie!
+
+sounds.it:
+1. Ecco il primo tono, alto e piatto come una nota tenuta: «吃 chī», «喝 hē», «包 bāo». La voce non scende alla fine, anche se chiudi la frase.
+2. La «b» e la «d» del pinyin sono la p e la t italiane, senza far vibrare la gola: «包子 bāozi» comincia come "pane", «豆浆 dòujiāng» come "tondo". La «t» di «糖 táng» invece ha un soffio forte, che sposta un foglietto davanti alla bocca: in italiano non c'è.
+3. La «i» di «吃 chī» non è una i. Di' la c di "cena", porta la punta della lingua un po' più indietro e lascia uscire la voce senza muoverla. La i vera, con le labbra che sorridono, è quella di «你 nǐ».
+4. «不 bù» davanti a un quarto tono diventa bú, e qui lo vedi già scritto: «不要 bú yào». Tra due verbi uguali è leggero, senza tono: «喝不喝 hē bu hē».
+
+notes.it:
+1. «你吃什么？ Nǐ chī shénme?»: cosa mangi? «什么 shénme», che cosa, non va all'inizio come in italiano: resta dove starà la risposta. «你吃什么？ Nǐ chī shénme?», «我吃包子 wǒ chī bāozi».
+2. «我吃包子 wǒ chī bāozi»: chi fa l'azione, il verbo, la cosa: l'ordine è quello italiano. Il verbo ha una sola forma, «吃 chī»: mangio, mangi, mangiamo, mangiare. Per questo «我 wǒ» e «你 nǐ» si dicono, quando servono a capire di chi si parla.
+3. «包子 bāozi» (个 ge): un panino di pasta lievitata, ripieno e cotto al vapore. Uno o dieci, la parola non cambia, e non c'è articolo. Accanto a ogni nome nuovo trovi tra parentesi la parola che serve per contarlo: per ora guardala soltanto, la useremo dalla lezione 10.
+4. «你喝不喝豆浆？ Nǐ hē bu hē dòujiāng?»: bevi il latte di soia? È il secondo modo di fare una domanda: il verbo, «不 bu», di nuovo il verbo. Vuol dire la stessa cosa di «你喝豆浆吗？ Nǐ hē dòujiāng ma?»: scegline uno, mai tutti e due insieme. «豆浆 dòujiāng» (杯 bēi, 碗 wǎn) è la bevanda calda di soia della colazione.
+5. «喝 hē»: sì! Il cinese non ha una parola che vada sempre bene per sì e per no. Si ripete il verbo della domanda: «喝 hē», bevo, cioè sì; «不喝 bù hē», non bevo, cioè no.
+6. «吃 chī», «喝 hē», «吗 ma»: a sinistra hanno tutti e tre lo stesso quadratino, «口 kǒu», bocca. Lo trovi in molti caratteri che hanno a che fare con la bocca: mangiare, bere, e anche le paroline che si aggiungono parlando.
+7. «不要糖 bú yào táng»: senza zucchero, alla lettera "non voglio zucchero". «要 yào» è volere, prendere. «糖 táng» (块 kuài) è lo zucchero, e anche la caramella: lo capisci dalla situazione.
+8. «好 hǎo»: da solo vuol dire va bene, d'accordo. È lo stesso «好 hǎo» di «你好 nǐ hǎo», nella lezione 1.
+
+ex1:
+- 你喝什么？
+  pron: Nǐ hē shénme?
+  it: Cosa bevi?
+- 我喝豆浆。
+  pron: Wǒ hē dòujiāng.
+  it: Bevo latte di soia.
+- 你吃不吃包子？
+  pron: Nǐ chī bu chī bāozi?
+  it: Mangi i baozi?
+- 不吃，谢谢。
+  pron: Bù chī, xièxie.
+  it: No, grazie.
+- 我很忙，再见！
+  pron: Wǒ hěn máng, zàijiàn!
+  it: Ho molto da fare, arrivederci!
+
+ex2:
+- 你吃[什么]？
+  pron: Nǐ chī shénme?
+  it: Cosa mangi?
+- 我[喝]豆浆，不[吃]包子。
+  pron: Wǒ hē dòujiāng, bù chī bāozi.
+  it: Bevo latte di soia, non mangio baozi.
+- 你要[不]要糖？
+  pron: Nǐ yào bu yào táng?
+  it: Vuoi lo zucchero?
+- 不要，[谢谢]。
+  pron: Bú yào, xièxie.
+  it: No, grazie.
+
+culture.it:
+La colazione cinese è calda, e molti la comprano sotto casa o vicino alla metropolitana, da un banco o da una piccola bottega che apre all'alba. Ci sono i «包子 bāozi», di carne o di verdura, la pasta fritta in lunghi bastoni che si chiama «油条 yóutiáo», e il latte di soia, appena fatto, che in molte città si beve dolce e a Shanghai si trova anche salato, con dentro erbe e pezzetti di «油条 yóutiáo». Si paga con il telefono, si prende il sacchetto e spesso si mangia camminando verso il lavoro.
