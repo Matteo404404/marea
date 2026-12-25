@@ -210,3 +210,11 @@ Report briefly: per lesson the checker output, the pinyin lines you wrote by han
 - 三斤 is "un chilo e mezzo" in the Italian, never "tre mezzi chili"; the note says what a 斤 is.
 - Quotation marks in an `it:` line are "...", never “...”.
 - The pinyin of 得 / 不 + result is one word: chīdewán, chībuwán, tīngbujiàn, xiǎngbuqǐlai; but kàn bu qīngchu.
+
+## Rules added after week 8
+
+- A revision row or an exercise never gets a made-up "quotation": an example under a lesson number is copied from that lesson's file (grep it first).
+- A culture paragraph takes the angle no earlier one has used, even when the plan's subject was touched before (heating in 29, station checks in 37).
+- A character note checks every component claimed against the simplified form itself (炼 has 火, not 钅).
+- "Il contrario di" is said only of a real opposite: 不比 negates 比, it is not its contrary; 早 before a verb and after it are different things.
+- An exercise is a sentence someone would say, 8–16 characters in week 8, with each blank forced: not where 更 and 还 both fit.
