@@ -261,3 +261,6 @@ Report briefly: per lesson the checker output, the pinyin lines you wrote by han
 - A comment on the plan's Notes and Characters is ticked to the end: 众, 够花了, the sum of 快六百块, 让人羡慕, the 火 and 王 families, 巾, 没有人不 were all missing.
 - Family words are counted: 奶奶的奶奶 is the trisnonna, not the bisnonna; a character's parts are checked in their place (驾 has 马 below, not on the left).
 - An exercise with a 既然 or a 即使 still has to be something people say (not 他买了一张门票，太不便宜了), and its Italian must not add a sense the Chinese lacks.
+- 里 after a noun is li, without a tone, in sentences and tables alike: yí jù huà li.
+- A possible or unreal 即使 / 就算 is "anche se" + subjunctive in the Italian ("anche se venissi..., non te lo direi").
+- 也 belongs to the word it touches: 去年夏天，你奶奶不是也病了吗 is "anche l'estate scorsa", not "anche tua nonna".
