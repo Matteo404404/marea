@@ -5,13 +5,14 @@ usage: python3 -I progression.py <repo> <lang> <course> [from] [to]
 Lessons come from content/<lang>/<course>-*.txt, replaced by any written
 lesson in work/<lang>/<course>/NNN.txt. A word counts as met once it is in
 an earlier dialogue or in the same lesson's dialogue; names, numbers and
-words that differ only by case count as the same.
+words that differ only by case count as the same. In Chinese the words are characters.
 """
 import re
 import sys
 from pathlib import Path
 
-WORD = re.compile(r"[^\W\d_]+(?:['’][^\W\d_]+)*", re.UNICODE)
+sys.path.insert(0, str(Path(__file__).parent))
+from words import WORD  # noqa: E402
 
 
 def lessons(text):

@@ -736,7 +736,7 @@ impl Voices {
         let gaps: Vec<f32> = (0..spoken.len())
             .map(|k| match k {
                 0 => 0.0,
-                _ if texts[spoken[k - 1]].trim_end_matches(['"', '\'', '»', '”', ')']).ends_with('?') => 0.85,
+                _ if texts[spoken[k - 1]].trim_end_matches(['"', '\'', '»', '”', ')']).ends_with(['?', '？']) => 0.85,
                 _ => 0.6,
             })
             .collect();
@@ -872,7 +872,20 @@ pub fn sentence_at(starts: &[f64], secs: f64) -> usize {
 /// One line for the engine. Russian stress marks are for the reader; the
 /// engine is given the plain text (the cache keeps the text as written).
 fn request(text: &str, out: &Path) -> String {
-    serde_json::json!({ "text": crate::model::unstressed(text), "output_file": out }).to_string()
+    let text = chinese_respelled(&crate::model::unstressed(text));
+    serde_json::json!({ "text": text, "output_file": out }).to_string()
+}
+
+/// Chinese words that the engine's espeak misreads, in characters of the same
+/// sound: it spells the r of 哪儿 or 一点儿 out in English ("na three five"),
+/// and reads 便宜 as biànyí.
+/// shortcut: xiong, qiong and jiong (熊猫, 兄弟, 穷) come out in English too and
+/// have no other spelling; they need another voice.
+fn chinese_respelled(text: &str) -> String {
+    let chars: Vec<char> = text.chars().collect();
+    let han = |i: usize| chars.get(i).is_some_and(|&c| crate::practice::is_cjk(c));
+    let r = |i: usize| chars[i] == '儿' && i > 0 && han(i - 1) && chars.get(i + 1) != Some(&'子');
+    (0..chars.len()).map(|i| if r(i) { '而' } else { chars[i] }).collect::<String>().replace("便宜", "骈宜")
 }
 
 /// One long-running piper per language, fed one JSON line per sentence.
@@ -950,6 +963,13 @@ mod tests {
         let v: serde_json::Value = serde_json::from_str(&line).unwrap();
         assert_eq!(v["text"], "Я знаю.");
         assert_eq!(v["output_file"], "/tmp/x.wav");
+    }
+
+    #[test]
+    fn the_engine_gets_chinese_it_can_read() {
+        assert_eq!(chinese_respelled("你在哪儿？一点儿也不便宜。"), "你在哪而？一点而也不骈宜。");
+        assert_eq!(chinese_respelled("他儿子说：儿童节快乐！"), "他儿子说：儿童节快乐！");
+        assert_eq!(chinese_respelled("Ciao, перевод."), "Ciao, перевод.");
     }
 
     /// Downloads the engine and a voice (~85 MB), then speaks one sentence.

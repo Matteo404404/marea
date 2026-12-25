@@ -5,7 +5,8 @@ import re
 import sys
 from pathlib import Path
 
-WORD = re.compile(r"[^\W\d_]+(?:['’][^\W\d_]+)*", re.UNICODE)
+sys.path.insert(0, str(Path(__file__).parent))
+from words import WORD  # noqa: E402
 repo, lang, course, d = Path(sys.argv[1]), sys.argv[2], sys.argv[3], Path(sys.argv[4])
 a, b = (int(sys.argv[5]), int(sys.argv[6])) if len(sys.argv) > 6 else (1, 999)
 

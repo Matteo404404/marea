@@ -27,7 +27,8 @@ book `appendix-<stage>.X.txt`. Only the first file of a stage supplies its
 `bases:` line; the app reports a later file whose line differs, so change the
 line in every file of the stage at once, and only when the whole stage has the
 new base (`--check` requires `title.X`, `notes.X`, the translations and, in
-Foundation 1–28, `pron.X` for every base the header lists).
+Foundation 1–28, `pron.X` for every base the header lists). Chinese has no
+`pron.X` lines: its pinyin (`pron:`, on every item) is the pronunciation line.
 
 A built-in course is split by level: `es/foundation-a1.txt`,
 `es/foundation-a2.txt`, ... `es/mastery-c2.txt`, each starting with the same
@@ -138,13 +139,39 @@ adjective endings, capitals, old or Swiss spelling, haben for sein), with
 `--unknown` what is doubtful. Never state a gender, a plural or an auxiliary
 from memory: `check_de.py --say Tür gehen` gives them.
 
+## Chinese
+
+Simplified characters, without spaces, with full-width punctuation (，。？！：；
+“”《》). Every dialogue, ex1 and ex2 item has its pinyin in `pron:`, with the
+punctuation and capitals of our alphabet:
+
+- the tone marks of the dictionary, none on a neutral syllable (`xièxie`,
+  `wǒmen`, `kànkan`); two third tones in a row stay as they are (`nǐ hǎo`);
+- 不 and 一 with the tone they are said with: `bú shì`, `bù hǎo`, `yí ge`,
+  `yì bēi`; `yī` alone, in numbers and ordinals (`dì yī`, `shíyī`); 不 is
+  neutral in `shì bu shì` and `kànbudǒng`;
+- words joined as in GB/T 16159: `Zhōngguórén`, `zhège`, `liǎng ge`,
+  `kànguo`, `chī fàn`; 儿 is an r (`yìdiǎnr`, `zhèr`), and stays in the text.
+
+In ex2 the brackets stand around whole words: `我[是]意大利人。`; the learner
+may type the characters or the pinyin, with or without tones. In notes and
+books a Chinese word is followed by its pinyin: «银行 yínháng», 银行 yínháng,
+`| 银行 | yínháng |`; a wrong form comes only right after "non" or "mai".
+
+`work/tools/pinyin_zh.py FILE --write` writes the `pron:` lines that are
+missing and lists those it is not sure of. `work/tools/check_zh.py` prints
+what is certainly wrong, with `--unknown` what is doubtful, with `--hsk 3` the
+words above a level. Never state a reading or a measure word from memory:
+`check_zh.py --say 银行 书` gives them.
+
 ## Checking
 
 `marea --check <file>...` lists what is wrong in a built-in lesson (a
 number outside its level's range, a missing translation, title or note in
 one of the course's base languages, an exercise 2 sentence without
 `[blanks]`, a missing `pron:` where due) and, on lines with "gap:", what it
-still lacks to be finished: the figured pronunciation of lessons 1–28, the
+still lacks to be finished: the figured pronunciation of lessons 1–28 (1–14
+in Vietnamese, none in Chinese), the
 revision lesson of every 7th place, the lesson references of a revision
 dialogue, the open tasks of a Mastery lesson.
 

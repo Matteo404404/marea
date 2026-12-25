@@ -12,7 +12,7 @@ spoken forms): read them all, correct only what is wrong.
 import bisect, collections, glob, json, re, subprocess, sys, tempfile
 from concurrent.futures import ThreadPoolExecutor
 
-VARIANT = {"de": "de-DE"}  # plain "de" has no spelling check
+VARIANT = {"de": "de-DE", "zh": "zh-CN"}  # plain "de" has no spelling check
 OFF = "UPPERCASE_SENTENCE_START,WHITESPACE_RULE,COMMA_PARENTHESIS_WHITESPACE,DOPPIE_VIRGOLETTE,RU_UNPAIRED_BRACKETS,GERMAN_WORD_REPEAT_BEGINNING_RULE"
 
 

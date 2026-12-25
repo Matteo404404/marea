@@ -80,7 +80,12 @@ pub fn fold(s: &str) -> String {
     out
 }
 
-fn is_cjk(c: char) -> bool {
+/// A line's length in letters: a Chinese character says what three of them do.
+pub fn length(s: &str) -> usize {
+    s.chars().map(|c| if is_cjk(c) { 3 } else { 1 }).sum()
+}
+
+pub fn is_cjk(c: char) -> bool {
     matches!(c, '\u{3400}'..='\u{9fff}' | '\u{f900}'..='\u{faff}')
 }
 
@@ -165,18 +170,98 @@ pub fn compare(answer: &str, model: &str) -> Comparison {
     Comparison { verdict, words, extra }
 }
 
-/// Like `compare`, against the item's sentence; for Chinese typed in pinyin,
-/// against its pinyin line, tones not required.
-pub fn compare_item(answer: &str, item: &Item) -> Comparison {
-    let latin_for_chinese = item.text.chars().any(is_cjk) && !answer.chars().any(is_cjk) && !item.pron.is_empty();
-    if latin_for_chinese {
-        let mut c = compare(answer, &item.pron);
-        if c.verdict == Verdict::Accents {
-            c.verdict = Verdict::Right;
+/// An answer in Latin letters to Chinese that has its pinyin.
+fn in_pinyin(answer: &str, text: &str, item: &Item) -> bool {
+    text.chars().any(is_cjk) && !answer.chars().any(is_cjk) && !item.pron.is_empty()
+}
+
+/// Compares pinyin: spaces and apostrophes do not count (beijing ren,
+/// beijingren), nv is nü, ni3 hao3 is ni hao. Tones are not required, but
+/// once some are typed a wrong one is shown.
+fn compare_pinyin(answer: &str, model: &str) -> Comparison {
+    let mut plain = String::new();
+    for c in answer.to_lowercase().chars() {
+        let tone = matches!(c, '1'..='5') && plain.ends_with(char::is_alphabetic);
+        if !tone {
+            plain.push(if c == 'v' { 'ü' } else { c });
         }
-        return c;
     }
-    compare(answer, &item.plain())
+    let toned = plain != fold(&plain).replace('v', "ü") && plain.chars().any(|c| "āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ".contains(c));
+    let letters = |s: &str| tokens(&s.to_lowercase()).concat();
+    let mut c = compare(&plain, model);
+    if fold(&letters(&plain)) == fold(&letters(model)) {
+        let wrong_tone = toned && letters(&plain) != letters(model);
+        if !(wrong_tone && c.verdict == Verdict::Accents) {
+            let mark = if wrong_tone { Word::Accent } else { Word::Right };
+            c.words = tokens(model).into_iter().map(|w| (w, mark)).collect();
+            c.extra.clear();
+        }
+        c.verdict = if wrong_tone { Verdict::Accents } else { Verdict::Right };
+    } else if !toned {
+        for (_, w) in c.words.iter_mut().filter(|(_, w)| *w == Word::Accent) {
+            *w = Word::Right;
+        }
+    }
+    c
+}
+
+/// Like `compare`, against the item's sentence; Chinese may be typed in pinyin.
+pub fn compare_item(answer: &str, item: &Item) -> Comparison {
+    if in_pinyin(answer, &item.text, item) { compare_pinyin(answer, &item.pron) } else { compare(answer, &item.plain()) }
+}
+
+/// An answer to blank `k` of an exercise 2 sentence; Chinese may be typed in pinyin.
+pub fn compare_blank(answer: &str, item: &Item, k: usize) -> Comparison {
+    let text = item.blanks().get(k).cloned().unwrap_or_default();
+    match blank_pinyin(item, k).filter(|_| in_pinyin(answer, &text, item)) {
+        Some(p) => compare_pinyin(answer, &p),
+        None => compare(answer, &text),
+    }
+}
+
+/// The syllables of a pinyin line: a new one starts at the consonant before a
+/// vowel, for the others are kept apart by an apostrophe (Xī'ān).
+fn syllables(pron: &str) -> Vec<String> {
+    let mut out = Vec::new();
+    for word in tokens(pron) {
+        let letters: Vec<char> = word.chars().collect();
+        let plain: Vec<char> = letters.iter().map(|c| fold(&c.to_string()).chars().next().unwrap_or(*c)).collect();
+        let vowel = |i: usize| "aeiou".contains(plain[i]);
+        let (mut from, mut seen) = (0, false);
+        for i in 0..letters.len() {
+            if vowel(i) && (i == 0 || !vowel(i - 1)) {
+                if seen {
+                    let start = if i >= 2 && plain[i - 1] == 'h' && "zcs".contains(plain[i - 2]) { i - 2 } else { i - 1 };
+                    out.push(letters[from..start].iter().collect());
+                    from = start;
+                }
+                seen = true;
+            }
+        }
+        out.push(letters[from..].iter().collect());
+    }
+    out
+}
+
+/// The part of the sentence's pinyin that belongs to blank `k`; None when the
+/// line has not one syllable for each character (a number in figures). The 儿
+/// of 哪儿 has none of its own: it is the r of nǎr.
+fn blank_pinyin(item: &Item, k: usize) -> Option<String> {
+    let mut said = syllables(&item.pron).into_iter().peekable();
+    let (mut blank, mut last, mut out) = (0, String::new(), String::new());
+    for (text, is_blank) in item.parts() {
+        for unit in tokens(&text) {
+            let own = said.peek().is_some_and(|s| fold(s).starts_with("er"));
+            if unit != "儿" || own || !last.ends_with('r') {
+                last = said.next()?;
+                if is_blank && blank == k {
+                    out.push_str(&last);
+                }
+            }
+        }
+        blank += is_blank as usize;
+    }
+    (said.next().is_none() && !out.is_empty()).then_some(out)
 }
 
 pub fn show_comparison(ui: &mut egui::Ui, c: &Comparison) {
@@ -553,5 +638,30 @@ mod tests {
         assert_eq!(compare_item("wo shi xuesheng", &it).verdict, Verdict::Right);
         let c = compare_item("我学生", &it);
         assert_eq!(c.words[1], ("是".to_string(), Word::Missing));
+        // Spaces, apostrophes, ü as v and tones as figures do not matter; a wrong tone mark is shown.
+        for typed in ["wo shi xue sheng", "woshixuesheng", "wo3 shi4 xue2sheng5", "Wǒ shì xuésheng"] {
+            let c = compare_item(typed, &it);
+            assert!(c.verdict == Verdict::Right && c.extra.is_empty(), "{typed}: {c:?}");
+        }
+        assert_eq!(compare_item("wó shì xuésheng", &it).verdict, Verdict::Accents);
+        let c = compare_item("wo xuesheng", &it);
+        assert_eq!((c.verdict, c.words[1].clone()), (Verdict::Wrong, ("shì".to_string(), Word::Missing)));
+    }
+
+    #[test]
+    fn chinese_blanks_in_pinyin() {
+        assert_eq!(syllables("Zhōngguórén qù Xī'ān, zhèr."), ["Zhōng", "guó", "rén", "qù", "Xī", "ān", "zhèr"]);
+        let it = |text: &str, pron: &str| Item { text: text.into(), pron: pron.into(), ..Default::default() };
+        let a = it("我[女儿]在[哪儿]？她[不想]去。", "Wǒ nǚ'ér zài nǎr? Tā bù xiǎng qù.");
+        for (k, typed) in [(0, "女儿"), (0, "nǚ'ér"), (0, "nver"), (1, "哪儿"), (1, "nar"), (2, "bu xiang"), (2, "bùxiǎng")] {
+            assert_eq!(compare_blank(typed, &a, k).verdict, Verdict::Right, "{typed}");
+        }
+        assert_eq!(compare_blank("búxiǎng", &a, 2).verdict, Verdict::Accents);
+        assert_eq!(compare_blank("nali", &a, 1).verdict, Verdict::Wrong);
+        assert_eq!(compare_blank("", &a, 1).verdict, Verdict::Wrong);
+        // A number in figures: no syllable for each character, so only the characters are taken.
+        assert_eq!(blank_pinyin(&it("12点[走]。", "Shí'èr diǎn zǒu."), 0), None);
+        // Other languages as before.
+        assert_eq!(compare_blank("bien", &it("Muy [bien], [gracias].", ""), 0).verdict, Verdict::Right);
     }
 }

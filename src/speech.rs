@@ -457,6 +457,11 @@ fn same(expected: &str, heard: &str) -> bool {
         return true;
     }
     let (e, h) = (fold(&e), fold(&h));
+    // Chinese characters that sound the same: the recognizer cannot tell he from she.
+    let alike = |g: &&str| !e.is_empty() && !h.is_empty() && g.contains(&e) && g.contains(&h);
+    if ["他她它", "的地得", "在再", "做作"].iter().any(alike) {
+        return true;
+    }
     e == h || (e.chars().count() >= 4 && similarity(&e, &h) >= 0.75)
 }
 
@@ -771,6 +776,8 @@ mod tests {
         assert_eq!(score("zh", "我有三个孩子", "我有3个孩子").score, 1.0);
         assert_eq!(score("zh", "我有两个孩子", "我有2个孩子").score, 1.0);
         assert_eq!(score("zh", "十二点", "12点").score, 1.0);
+        assert_eq!(score("zh", "她跑得很快。", "他跑的很快").score, 1.0);
+        assert!(score("zh", "她来了", "我来了").score < 1.0);
         assert_eq!(zh_number(35).as_deref(), Some("三十五"));
         assert_eq!(zh_number(20).as_deref(), Some("二十"));
     }

@@ -11,7 +11,7 @@ use eframe::egui::{self, Color32, RichText};
 use crate::app::{App, Screen};
 use crate::i18n::{in_sentence, plural, tr, trf};
 use crate::model::{Item, Lesson, lang_color, lang_name};
-use crate::practice::{Practice, Verdict, compare};
+use crate::practice::{Practice, Verdict, compare_blank};
 use crate::store::{Card, Grade, day_key, today};
 use crate::theme::{
     self, ACCENT, ACCENT_SOFT, BAD, CARD, GOOD, GOOD_SOFT, HIGHLIGHT, INK, MUTED, WARN, WARN_SOFT, bold, caps, medium,
@@ -1126,7 +1126,7 @@ impl App {
                     Step::Read | Step::ReadAgain => {
                         self.listen_panel(ui, "dlg", &lang, &lesson.dialogue, rec);
                         // The guide is offered where the spelled-out sounds are read, not only with the notes.
-                        let figured = lesson.dialogue.iter().any(|i| i.figured(&base).is_some());
+                        let figured = lesson.dialogue.iter().any(|i| i.figured(&base).is_some() || !i.pron.is_empty());
                         ui.horizontal(|ui| {
                             if let Some(s) = self.session.as_mut() {
                                 ui.checkbox(&mut s.hide_tr, tr("Hide the translation"));
@@ -1270,7 +1270,7 @@ impl App {
             titled(ui, tr("From the author"), lesson.aside_in(&base));
             return event;
         }
-        let figured = lesson.dialogue.iter().any(|i| i.figured(&base).is_some());
+        let figured = lesson.dialogue.iter().any(|i| i.figured(&base).is_some() || !i.pron.is_empty());
         if figured && crate::store::pronunciation_key(lang).is_some() && ui.add(theme::secondary(tr("Pronunciation guide"))).clicked() {
             self.key_open = true;
         }
@@ -1304,7 +1304,7 @@ impl App {
                             theme::number(ui, i + 1, on);
                             ui.vertical(|ui| {
                                 ui.spacing_mut().item_spacing.y = 1.0;
-                                ui.add(egui::Label::new(RichText::new(it.plain()).size(16.0)).wrap());
+                                ui.add(egui::Label::new(crate::script::chinese(ui, RichText::new(it.plain()).size(16.0))).wrap());
                                 ui.add(egui::Label::new(muted(it.tr(&base)).size(13.0)).wrap());
                             });
                         });
@@ -1390,7 +1390,8 @@ impl App {
                                         continue;
                                     }
                                     let answer = &mut s.answers[i][k];
-                                    let width = (text.chars().count() as f32 * 12.0 + 34.0).max(70.0);
+                                    let width = (crate::practice::length(&text) as f32 * 12.0 + 34.0).max(70.0);
+                                    crate::script::room(ui, width + 16.0);
                                     // As in the books: one dot for each missing letter.
                                     let dots = "·".repeat(text.chars().filter(|c| c.is_alphanumeric()).count());
                                     ui.add_enabled_ui(!s.checked, |ui| {
@@ -1403,7 +1404,7 @@ impl App {
                                         })
                                     });
                                     if s.checked {
-                                        match compare(answer, &text).verdict {
+                                        match compare_blank(answer, it, k).verdict {
                                             Verdict::Right => theme::icon_label(ui, theme::Icon::Check, medium(""), 16.0, GOOD()),
                                             Verdict::Accents => theme::icon_label(ui, theme::Icon::Check, medium(&text), 16.0, WARN())
                                                 .on_hover_text(tr("Almost: check the accents")),
@@ -1435,9 +1436,9 @@ impl App {
                     let mut total = 0;
                     for (i, it) in lesson.ex2.iter().enumerate() {
                         let typed = |k: usize| s.answers[i].get(k).map(|a| a.as_str()).unwrap_or("");
-                        for (k, b) in it.blanks().iter().enumerate() {
+                        for k in 0..it.blanks().len() {
                             total += 1;
-                            right += (compare(typed(k), b).verdict != Verdict::Wrong) as u32;
+                            right += (compare_blank(typed(k), it, k).verdict != Verdict::Wrong) as u32;
                         }
                     }
                     s.score = (right, total);
@@ -2017,7 +2018,7 @@ fn notes_rows(ui: &mut egui::Ui, notes: &str, refs: Option<&[Vec<usize>]>, lit: 
                         ui.vertical(|ui| {
                             ui.set_width(ui.available_width());
                             let color = ui.visuals().text_color();
-                            ui.add(egui::Label::new(theme::starred(p, 16.0, color)).wrap());
+                            ui.add(egui::Label::new(crate::script::chinese(ui, theme::starred(p, 16.0, color))).wrap());
                         });
                     });
                 })

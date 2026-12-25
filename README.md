@@ -387,7 +387,7 @@ time, Home offers the last dialogue to listen to and repeat.
   punctuation, accents and tone marks are forgiven, as is one letter in
   four in words of four letters or more; numbers written as digits count
   as the words (0–20; Chinese 0–99); Chinese is compared character by
-  character. The recording is deleted once transcribed.
+  character, and 他, 她, 它 count as the same, since they sound the same. The recording is deleted once transcribed.
 - Before a release, the "Check platforms" workflow (run by hand in GitHub
   Actions) downloads the voices and speaks on Linux, Windows and macOS, and
   transcribes two spoken sentences with the speech engine built there.
@@ -440,7 +440,9 @@ format is in `content/FORMAT.md`.
 - `assets/NotoSans-*.ttf` is Noto Sans (Regular, Medium, Bold), under the SIL
   Open Font License in `assets/NotoSans-OFL.txt`; `assets/Archivo-*.ttf`
   (Bold, SemiBold: the titles) is Archivo, under the same license in
-  `assets/Archivo-OFL.txt`. The app license does not replace those font
+  `assets/Archivo-OFL.txt`; `assets/NotoSansSC-Regular.ttf` is Noto Sans SC
+  cut to the 8,105 characters of the Chinese standard, under the same license
+  in `assets/NotoSansSC-OFL.txt`. The app license does not replace those font
   licenses.
 
 ## Tests

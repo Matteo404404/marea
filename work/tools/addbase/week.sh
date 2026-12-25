@@ -20,5 +20,13 @@ de-*)
   python3 -I work/tools/figure_de.py $L | grep -E ": lesson [0-9]+: |: built: "
   W=$(python3 -I -c "import json;print(json.load(open('$F'))['$3']['lessons'])")
   python3 -I work/tools/lt_check.py "$LT" de it "$2:$W" ;;
+zh-*)
+  LT=${LT:-$HOME/.local/share/marea-german/LanguageTool-6.6}
+  echo "== Chinese: wrong, then doubtful, then the words above the level (HSK=5 week.sh ...), then LanguageTool"
+  python3 -I work/tools/check_zh.py $L
+  python3 -I work/tools/check_zh.py --unknown $L
+  python3 -I work/tools/check_zh.py --hsk "${HSK:-3}" $L
+  W=$(python3 -I -c "import json;print(json.load(open('$F'))['$3']['lessons'])")
+  python3 -I work/tools/lt_check.py "$LT" zh it "$2:$W" ;;
 esac
 echo "== review tail"; tail -c 2000 "work/tools/logs/$1-$2-w$3-review.log"

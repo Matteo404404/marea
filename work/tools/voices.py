@@ -26,6 +26,7 @@ VOC = {  # forms of address: the listener's gender
     "es": {"señor": "m", "señora": "f", "señorita": "f", "caballero": "m"},
     "en": {"sir": "m", "madam": "f", "ma'am": "f"},
     "de": {"mein herr": "m", "gnädige frau": "f"},
+    "zh": {"先生": "m", "小姐": "f", "女士": "f", "太太": "f", "妈妈": "f", "爸爸": "m", "阿姨": "f", "叔叔": "m"},  # also 王先生
 }
 TITLE = {  # titles before a name: that person's gender
     "fr": {"monsieur": "m", "madame": "f", "mademoiselle": "f", "m.": "m", "mme": "f"},
@@ -49,7 +50,8 @@ INTERJ = {  # one word said of oneself
     "es": {"encantado": "m", "encantada": "f", "perdonado": None},
     "en": {},
 }
-DEFAULT = {"fr": "f", "es": "m", "en": "f", "de": "m"}  # the gender of each language's main voice
+DEFAULT = {"fr": "f", "es": "m", "en": "f", "de": "m", "zh": "f"}  # the gender of each language's main voice
+CHINESE = str.maketrans({"，": ", ", "。": ". ", "？": "? ", "！": "! ", "：": ": "})  # its punctuation, for the rules below
 NAME_LINE = re.compile(r"^([A-ZÀ-Ý][\w'-]+(?: [A-ZÀ-Ýa-zà-ÿ][\w'-]+){0,2})\s?:\s")
 
 
@@ -63,7 +65,7 @@ def lessons(path):
             if l == "dialogue:":
                 inside = True
             elif inside and l.startswith("- "):
-                lines.append(l[2:])
+                lines.append(l[2:].translate(CHINESE).strip())
             elif inside and not l.startswith("  "):
                 break
         if lines:
@@ -107,7 +109,7 @@ def settle(lines, lang, vocab, proven=False):
         # A text read by one voice (a biography, a letter, a lecture) has long
         # lines and almost no questions; a conversation, short lines and many.
         q = sum(l.rstrip(' »"”').endswith("?") for l in lines) / len(lines)
-        avg = sum(len(l) for l in lines) / len(lines)
+        avg = sum(len(l) for l in lines) / len(lines) * (3 if lang == "zh" else 1)  # a character says what three letters do
         if q < 0.1 and avg >= 45:
             return [DEFAULT[lang]] * len(lines), "", ["A"] * len(lines)
         if not (q >= 0.2 and avg <= 60) and len(lines) > 2:
@@ -142,7 +144,7 @@ def settle(lines, lang, vocab, proven=False):
         low = text.lower()
         other = [p for p in people if p != s]
         for word, g in VOC.get(lang, {}).items():
-            if g and two and re.search(rf"(?:^|[,¡¿!.;:]\s*){re.escape(word)}\s*(?:[,!?.;]|$)", low):
+            if g and two and re.search(rf"(?:^|[,¡¿!.;:]\s*){'[一-鿿]?' if lang == 'zh' else ''}{re.escape(word)}\s*(?:[,!?.;]|$)", low):
                 clues[other[0]].add(g)
         for t, g in TITLE.get(lang, {}).items():
             for m in re.finditer(rf"(?:^|[,¡¿!.]\s*){re.escape(t)}\s+([A-ZÀ-Ý][\w-]+)\s*(?:[,!?.]|$)", text, re.I):

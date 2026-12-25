@@ -19,6 +19,12 @@ sys.path.insert(0, str(Path(__file__).parent))
 import progression as P  # noqa: E402
 
 repo, lang, stage, out = Path(sys.argv[1]), sys.argv[2], sys.argv[3], Path(sys.argv[4])
+words = P.words
+if lang.split("/")[0] == "zh":  # the index lists words, not characters: the dictionary finds them
+    import check_zh
+
+    chinese = check_zh.Dictionary()
+    words = lambda lines: {w for l in lines for run in re.findall(f"[{check_zh.HAN}]+", l) for w in check_zh.segment(chinese, run)}  # noqa: E731
 out.mkdir(parents=True, exist_ok=True)
 files = sorted((repo / "work" / lang / stage).glob("[0-9][0-9][0-9].txt"))
 
@@ -28,7 +34,7 @@ for f in files:
     n = int(f.stem)
     text = f.read_text(encoding="utf-8")
     lesson = P.lessons(text)[n]
-    for w in P.words(lesson["dialogue"]):
+    for w in words(lesson["dialogue"]):
         if n not in forms[w]:
             forms[w].append(n)
     notes_key = re.search(r"(?m)^notes\.(it|es):", text)  # Italian or Spanish base

@@ -5,7 +5,7 @@ usage: python3 -I extra_checks.py <file>...
 - Chinese: pron has tone marks; the sentence has Han characters.
 - Any: a lesson title repeated in the same course; a dialogue line repeated in another lesson.
 - Any: a * without its pair; the plan's label "F:" left in a note.
-- German for Italians: an empty line before section 1 of a revision. No «» in an it: line, "..." there.
+- German and Chinese for Italians: an empty line before section 1 of a revision. No «» in an it: line, "..." there.
 - German for Italians: the three grammar terms the course does not use (desinenza, trapassato, dieresi).
 - Italian notes: a «quotation» beside "(frase N)", "lezione N, frase M" or "(Perfezionamento, lezione N)" that is not in
   the line or lesson named; an example under "Esempio della lezione N" (or "Esempio (lezione)") that is not in
@@ -55,7 +55,9 @@ def numbers(s):
 
 def quoted(q, text):
     """Whether every word of a quotation begins like one of the text: a note may give the words in another order or
-    in their dictionary form."""
+    in their dictionary form. Chinese words have no endings: its characters are looked for as they are, without the pinyin."""
+    if chinese := re.findall("[㐀-鿿]+", q):
+        return all(run in text for run in chinese)
     return all(w[:max(3, len(w) - 3)] in text for w in (letters(x) for x in q.split()))
 
 
@@ -95,6 +97,7 @@ def references(num, stage, block, lessons):
                 yield f"«{'», «'.join(qs)}» is not in {where} {n}" + (f", line {phrases}" if phrases else "")
 
 
+assert quoted("你好 nǐ hǎo", "妈妈你好我来了") and not quoted("我来吧", "妈妈你好我来了")
 assert numbers("8–10 e 13") == [8, 9, 10, 13] and quoted("заме́на до́ма", "озаменедомофона") and not quoted("окно́", "дом")
 problems = []
 lessons, blocks = {}, []
@@ -113,7 +116,7 @@ for f in sys.argv[1:]:
         if m:
             titles[(lang, m.group(1).strip())].append(num)
         for sec, s, pron in items(b):
-            if sec == "dialogue" and len(s) > 25:
+            if sec == "dialogue" and len(s) > (12 if lang == "zh" else 25):
                 lines[(lang, s)].append(num)
             if lang == "la":
                 if s.translate(MACRON) != s:
@@ -127,7 +130,7 @@ for f in sys.argv[1:]:
                     problems.append(f"{at}: pinyin without tone marks: {pron}")
 for at, num, stage, b in blocks:
     problems += [f"{at}: {r}" for r in references(num, stage, b, lessons)]
-    if at.split()[1] == "de" and re.search(r"(?m)^kind: revision", b) and re.search(r"(?m)^notes\.it:\n.+\n1\. ", b):
+    if at.split()[1] in ("de", "zh") and re.search(r"(?m)^kind: revision", b) and re.search(r"(?m)^notes\.it:\n.+\n1\. ", b):
         problems.append(f"{at}: no empty line between the opening sentence and section 1")
     part = ""
     for l in b.splitlines():  # an unclosed * prints the stress sign itself, and the wrong syllable in bold
@@ -136,7 +139,7 @@ for at, num, stage, b in blocks:
             problems.append(f"{at}: a * without its pair: {l.strip()[:90]}")
         if at.split()[1] == "de" and re.search(r"(?i)\b(desinenz[ae]|trapassato|dieresi)\b", l):
             problems.append(f"{at}: this course says finale, piuccheperfetto, Umlaut: {l.strip()[:90]}")
-        if at.split()[1] == "de" and re.match(r"\s+it:.*[«»]", l):
+        if at.split()[1] in ("de", "zh") and re.match(r"\s+it:.*[«»]", l):
             problems.append(f"{at}: «» in an it: line: {l.strip()[:90]}")
         if part.startswith("notes.") and re.search(r"\bF: ", l):  # the plan's own mark for a false friend
             problems.append(f"{at}: the plan's label F: in a note: {l.strip()[:90]}")

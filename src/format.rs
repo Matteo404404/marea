@@ -20,9 +20,14 @@ const TEXTS: [(&str, Text); 4] = [
 
 /// Foundation lessons with a full figured pronunciation line; later lessons
 /// spell only their new words, as the Assimil books do. Le Vietnamien sans
-/// peine transcribes the dialogues of lessons 1–14 only.
+/// peine transcribes the dialogues of lessons 1–14 only; Chinese has none,
+/// its pinyin (`pron:`, on every line) is the pronunciation.
 pub fn full_figured(lang: &str) -> u32 {
-    if lang == "vi" { 14 } else { 28 }
+    match lang {
+        "zh" => 0,
+        "vi" => 14,
+        _ => 28,
+    }
 }
 
 /// The arrow a figured Vietnamese syllable carries for its tone (see
@@ -690,6 +695,7 @@ mod tests {
             g,
             ["es lesson 26: gap: 1 dialogue lines lack pron.it/pron.en (figured pronunciation)"]
         );
+        assert!(builtin_gaps(&with("zh", st), l).is_empty(), "pinyin is the pronunciation of Chinese");
         l.dialogue[0].figured.insert("en".into(), "OH-lah".into());
         assert!(builtin_gaps(&es, l).is_empty());
         l.number = 28;

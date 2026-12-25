@@ -4,12 +4,14 @@ For each lesson: the dialogue's words against the books' curve (Perfectionnement
 or Mastery when the path names it), every original dialogue line still inside one new line
 (word for word), the original last line still last, one voice per line, the
 line cap, notes in order.
-python3 -I lengthen_check.py --target <stage> <n> prints the target of lesson n."""
+python3 -I lengthen_check.py --target <stage> <n> [zh] prints the target of lesson n.
+Chinese (zh in the path) is counted in characters, against its own curve."""
 import re
 import sys
 from pathlib import Path
 
-WORD = re.compile(r"(?:[^\W\d_]|\u0301)+(?:['’][^\W\d_]+)*", re.UNICODE)  # \u0301: Russian stress marks
+sys.path.insert(0, str(Path(__file__).parent))
+from words import WORD  # noqa: E402
 # Median words per lesson of the Assimil books (work/analysis), smoothed: they grow,
 # then stay level (Foundation from about lesson 60, Perfectionnement from 40).
 CURVE = {
@@ -18,11 +20,18 @@ CURVE = {
     # Marea's own course: starts just above Perfectionnement's end, level from C2 (lesson 26)
     "mastery": [(1, 340), (14, 400), (26, 450), (100, 450)],
 }
+# Characters per lesson of Chinese with Ease (work/analysis/chinese-ease-*.md), smoothed; 104 lessons, one course.
+# shortcut: no Chinese book was measured beyond it, so the later courses take 1.5 characters for a word of CURVE;
+# correct them here when their plans are written.
+CHINESE = {
+    "foundation": [(1, 25), (7, 40), (14, 58), (21, 80), (28, 105), (38, 130), (90, 130), (100, 160)],
+    **{stage: [(n, round(1.5 * words)) for n, words in CURVE[stage]] for stage in ("perfectionnement", "mastery")},
+}
 
 
-def target(stage, n):
+def target(stage, n, chinese=False):
     """(aim, lo, hi, max lines) for lesson n: lo 0.9 of the curve, hi 1.35."""
-    pts = CURVE[stage]
+    pts = (CHINESE if chinese else CURVE)[stage]
     t = pts[-1][1]
     for (a, x), (b, y) in zip(pts, pts[1:]):
         if a <= n <= b:
@@ -35,6 +44,7 @@ def target(stage, n):
 assert target("foundation", 1)[:3] == (35, 32, 47) and target("foundation", 80)[0] == 155
 assert target("perfectionnement", 45)[0] == 320 and target("foundation", 10)[3] == 12
 assert target("mastery", 1)[:3] == (340, 306, 459) and target("mastery", 60)[0] == 450
+assert target("foundation", 7, True)[0] == 40 and target("mastery", 60, True)[0] == 675
 
 
 def parse(text):
@@ -58,7 +68,7 @@ def norm(s):
 
 def main():
     if sys.argv[1] == "--target":
-        print(*target(sys.argv[2], int(sys.argv[3])))
+        print(*target(sys.argv[2], int(sys.argv[3]), "zh" in sys.argv[4:]))
         return
     stage = next((s for s in ("perfectionnement", "mastery") if s in sys.argv[1]), "foundation")
     new, orig = Path(sys.argv[1]), Path(sys.argv[2])
@@ -72,10 +82,11 @@ def main():
         if kind == "revision":
             continue
         words = sum(len(WORD.findall(s)) for s in d)
-        _, lo, hi, cap = target(stage, n)
+        chinese = "zh" in new.parts
+        _, lo, hi, cap = target(stage, n, chinese)
         probs = []
         if not lo <= words <= hi:
-            probs.append(f"{words} words (target {lo}-{hi})")
+            probs.append(f"{words} {'characters' if chinese else 'words'} (target {lo}-{hi})")
         if len(d) > max(cap, len(od)):
             probs.append(f"{len(d)} lines (at most {cap})")
         if len(voices) != len(d):
@@ -83,7 +94,7 @@ def main():
         for o in od:
             # exactly, punctuation included: other lessons and the book quote it
             # (a final . ? ! may give way to the clause that now follows)
-            if not any(o.strip().rstrip(".?!…") in x for x in d):
+            if not any(o.strip().rstrip(".?!…。？！") in x for x in d):
                 probs.append(f"original line changed or lost: {o}")
         if od and d and norm(od[-1]) not in norm(d[-1]):
             probs.append("the original last line is no longer last")

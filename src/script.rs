@@ -27,7 +27,7 @@ pub fn rtl(text: &str) -> bool {
 pub fn label(ui: &mut Ui, text: impl Into<WidgetText>) -> egui::Response {
     let text = text.into();
     if !text.text().chars().any(is_arabic) {
-        return ui.label(text);
+        return ui.label(chinese(ui, text));
     }
     let job = text.into_layout_job(ui.style(), egui::FontSelection::Default, ui.text_valign());
     // Several formats in one text (none of ours mixes them with Arabic).
@@ -54,6 +54,59 @@ pub fn label(ui: &mut Ui, text: impl Into<WidgetText>) -> egui::Response {
     .inner
 }
 
+/// Signs that cannot start a line of Chinese, and those that cannot end one.
+/// egui breaks after any character and knows only some of them.
+const CLOSING: &str = "，。、！？：；）”’》…—·";
+const OPENING: &str = "（“‘《";
+
+/// A text to be wrapped in `ui`, with the lines of Chinese that would start
+/// with a comma (or end with an opening bracket) broken one character earlier.
+pub fn chinese(ui: &Ui, text: impl Into<WidgetText>) -> WidgetText {
+    let text = text.into();
+    if !text.text().chars().any(crate::practice::is_cjk) || ui.wrap_mode() == TextWrapMode::Extend {
+        return text;
+    }
+    let mut job = LayoutJob::clone(&text.into_layout_job(ui.style(), egui::FontSelection::Default, ui.text_valign()));
+    // The room egui's label will have, after what is already on the row.
+    let width = ui.available_width();
+    let mut start = 0;
+    while let Some(at) = misplaced(ui, &job, width, start) {
+        job.text.insert(at, '\n');
+        for s in &mut job.sections {
+            s.byte_range = s.byte_range.start + (s.byte_range.start > at.into()) as usize..s.byte_range.end + (s.byte_range.end > at.into()) as usize;
+        }
+        start = at + 1;
+    }
+    WidgetText::LayoutJob(Arc::new(job))
+}
+
+/// The byte where the first badly broken line at or after byte `start` should break instead.
+fn misplaced(ui: &Ui, job: &LayoutJob, width: f32, start: usize) -> Option<usize> {
+    let mut trial = job.clone();
+    trial.wrap.max_width = width;
+    if ui.layout().main_wrap() && let Some(first) = trial.sections.first_mut() {
+        first.leading_space = width - ui.available_size_before_wrap().x;
+    }
+    let galley = ui.ctx().fonts_mut(|f| f.layout_job(trial));
+    let chars: Vec<(usize, char)> = job.text.char_indices().collect();
+    let mut end = 0;
+    for row in &galley.rows {
+        let first = end;
+        end += row.char_count_including_newline().0;
+        if row.ends_with_newline || end >= chars.len() {
+            continue;
+        }
+        let mut p = end;
+        while p > first + 1 && (CLOSING.contains(chars[p].1) || OPENING.contains(chars[p - 1].1)) {
+            p -= 1;
+        }
+        if p < end && p > first + 1 && chars[p].0 >= start {
+            return Some(chars[p].0);
+        }
+    }
+    None
+}
+
 /// A row of pieces (words, answer fields) that wraps, from the right for a
 /// right-to-left sentence.
 pub fn wrapped<R>(ui: &mut Ui, rtl: bool, add: impl FnOnce(&mut Ui) -> R) -> R {
@@ -61,6 +114,13 @@ pub fn wrapped<R>(ui: &mut Ui, rtl: bool, add: impl FnOnce(&mut Ui) -> R) -> R {
         ui.with_layout(Layout::right_to_left(Align::Center).with_main_wrap(true), add).inner
     } else {
         ui.horizontal_wrapped(add).inner
+    }
+}
+
+/// In a `wrapped` row: goes to the next one when `width` does not fit here (egui would squeeze a field into what is left).
+pub fn room(ui: &mut Ui, width: f32) {
+    if ui.available_size_before_wrap().x < width {
+        ui.end_row();
     }
 }
 
@@ -369,6 +429,25 @@ mod tests {
         assert_eq!(visual("أنا Marco، عمري 25 سنة."), ".سنة 25 عمري ،Marco أنا");
         // A sentence of another language keeps its order.
         assert_eq!(visual("Si dice شكرا جزيلا, alla lettera."), "Si dice جزيلا شكرا, alla lettera.");
+    }
+
+    #[test]
+    fn chinese_lines_do_not_start_with_a_comma() {
+        let ctx = egui::Context::default();
+        let text = "你好，你好！我们（今天）去，看看。你说：“好，走吧！”他也去，她呢？";
+        let _ = ctx.run_ui(egui::RawInput::default(), |ui| {
+            for width in 60..200 {
+                ui.set_max_width(width as f32);
+                let WidgetText::LayoutJob(job) = chinese(ui, egui::RichText::new(text).size(18.0)) else { panic!("a layout job") };
+                assert_eq!(job.text.replace('\n', ""), text);
+                let mut job = LayoutJob::clone(&job);
+                job.wrap.max_width = ui.available_width();
+                for row in &ui.ctx().fonts_mut(|f| f.layout_job(job)).rows {
+                    let row = row.text();
+                    assert!(!row.starts_with(|c| CLOSING.contains(c)) && !row.ends_with(|c| OPENING.contains(c)), "{width}: {row}");
+                }
+            }
+        });
     }
 
     #[test]

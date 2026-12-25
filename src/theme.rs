@@ -141,7 +141,8 @@ pub fn HOVER_FILL() -> Color32 {
     lerp(line_rgb(), CARD(), if dark() { 0.68 } else { 0.8 })
 }
 
-/// A font that has Chinese characters, from the usual system places.
+/// A system font for the characters noto-sc lacks (traditional ones), from
+/// the usual places.
 fn cjk_font() -> Option<Vec<u8>> {
     let mut candidates: Vec<String> = Vec::new();
     if cfg!(target_os = "linux") {
@@ -216,16 +217,22 @@ pub fn setup(ctx: &egui::Context) {
         // Noto Sans Arabic (OFL, as Noto Sans): Arabic letters, with the
         // presentation forms that joining them will need.
         ("noto-arabic", &include_bytes!("../assets/NotoSansArabic-Regular.ttf")[..]),
+        // Noto Sans SC (OFL, assets/NotoSansSC-OFL.txt), weight 400 without
+        // hinting: the 8,105 characters of the Chinese standard, the radicals
+        // and the full-width punctuation, in their mainland shapes.
+        ("noto-sc", &include_bytes!("../assets/NotoSansSC-Regular.ttf")[..]),
         // Archivo (OFL, assets/Archivo-OFL.txt): the signage voice of titles.
         ("archivo-bold", &include_bytes!("../assets/Archivo-Bold.ttf")[..]),
         ("archivo-semibold", &include_bytes!("../assets/Archivo-SemiBold.ttf")[..]),
     ] {
         fonts.font_data.insert(name.into(), Arc::new(egui::FontData::from_static(bytes)));
     }
-    fonts.families.entry(FontFamily::Proportional).or_default().insert(0, "noto".into());
+    // Chinese before egui's emoji fonts, which have a bold ！ and ？ of their own.
+    fonts.families.entry(FontFamily::Proportional).or_default().splice(0..0, ["noto".into(), "noto-sc".into()]);
     fonts.families.entry(FontFamily::Monospace).or_default().push("noto".into());
     // Arabic, then egui's Hack for the arrows of the on-screen keyboard (⇧ ←).
     fonts.families.entry(FontFamily::Proportional).or_default().extend(["noto-arabic".into(), "Hack".into()]);
+    fonts.families.entry(FontFamily::Monospace).or_default().push("noto-sc".into());
     if let Some(bytes) = cjk_font() {
         fonts.font_data.insert("cjk".into(), Arc::new(egui::FontData::from_owned(bytes)));
         for fam in [FontFamily::Proportional, FontFamily::Monospace] {
@@ -1065,10 +1072,10 @@ fn note_label(ui: &mut Ui, text: &str, header: bool) {
         let size = ui.style().text_styles[&TextStyle::Body].size;
         let mut job = starred(text, size, ui.visuals().text_color());
         job.wrap.max_width = ui.available_width();
-        ui.add(egui::Label::new(job).wrap());
+        ui.add(egui::Label::new(crate::script::chinese(ui, job)).wrap());
     } else {
         let t = RichText::new(text);
-        ui.add(egui::Label::new(if header { t.family(bold_family()) } else { t }).wrap());
+        ui.add(egui::Label::new(crate::script::chinese(ui, if header { t.family(bold_family()) } else { t })).wrap());
     }
 }
 

@@ -13,7 +13,7 @@ use crate::app::{App, Screen};
 use crate::audio::Player;
 use crate::i18n::{tr, trf};
 use crate::model::{Course, Item, Lesson, Level, lang_name};
-use crate::practice::{Verdict, Word, compare, fold, tokens};
+use crate::practice::{Verdict, Word, compare_blank, compare_item, fold, length, tokens};
 use crate::store::{LevelTest, day_key, today};
 use crate::theme::{self, ACCENT, ACCENT_SOFT, BAD, GOOD, INK, LINE, caps, medium, muted};
 
@@ -89,7 +89,7 @@ pub enum Kind {
     /// An exercise 2 sentence and its missing words.
     Blank(Item),
     /// A line heard, to be written down.
-    Dictation(String),
+    Dictation(Item),
     /// A line to say aloud.
     Say(Item),
 }
@@ -275,7 +275,8 @@ impl Test {
             .flatten()
             .filter(|q| q.skill == Skill::Listening)
             .filter_map(|q| match &q.kind {
-                Kind::Choice { text, .. } | Kind::Dictation(text) => Some(text.clone()),
+                Kind::Choice { text, .. } => Some(text.clone()),
+                Kind::Dictation(item) => Some(item.plain()),
                 _ => None,
             })
             .collect()
@@ -308,21 +309,21 @@ fn level_questions(lessons: &[(usize, &Lesson)], level: Level, base: &str, rng: 
         .flat_map(|&(c, l)| l.dialogue.iter().map(move |it| (it, (c, l.number))))
         .filter_map(|(it, from)| {
             let tr = clean(it.tr.get(base)?);
-            ((12..=140).contains(&it.plain().chars().count()) && !tr.is_empty()).then(|| (it, tr.clone(), from, words(&tr)))
+            ((12..=140).contains(&length(&it.plain())) && !tr.is_empty()).then(|| (it, tr.clone(), from, words(&tr)))
         })
         .collect();
     let mut order: Vec<usize> = (0..lines.len()).collect();
     rng.shuffle(&mut order);
     let mut order = order.into_iter();
     let per = PER_LEVEL.div_ceil(if speaking { 4 } else { 3 });
-    let short = |i: &usize| lines[*i].0.plain().chars().count() <= 80;
+    let short = |i: &usize| length(&lines[*i].0.plain()) <= 80;
     let ask = |skill, kind, i: usize| Question { skill, kind, from: lines[i].2 };
     let mut chosen = |skill, order: &mut std::vec::IntoIter<usize>| -> Vec<Question> {
         order.filter_map(|i| choice(&lines, i, rng).map(|kind| ask(skill, kind, i))).take(per).collect()
     };
     let reading = chosen(Skill::Reading, &mut order);
     let listening = if level >= Level::B1 {
-        order.by_ref().filter(short).take(per).map(|i| ask(Skill::Listening, Kind::Dictation(lines[i].0.plain()), i)).collect()
+        order.by_ref().filter(short).take(per).map(|i| ask(Skill::Listening, Kind::Dictation(lines[i].0.clone()), i)).collect()
     } else {
         chosen(Skill::Listening, &mut order)
     };
@@ -412,10 +413,8 @@ fn clean(tr: &str) -> String {
 /// Each missing word right, or right but for an accent (half), over the words.
 fn blank_score(item: &Item, typed: &[String]) -> f32 {
     let blanks = item.blanks();
-    let sum: f32 = blanks
-        .iter()
-        .enumerate()
-        .map(|(k, b)| match compare(typed.get(k).map_or("", String::as_str), b).verdict {
+    let sum: f32 = (0..blanks.len())
+        .map(|k| match compare_blank(typed.get(k).map_or("", String::as_str), item, k).verdict {
             Verdict::Right => 1.0,
             Verdict::Accents => 0.5,
             Verdict::Wrong => 0.0,
@@ -436,8 +435,8 @@ fn advice(skill: Skill) -> &'static str {
 
 /// A dictation: right 1, right but for accents half, else half the share of
 /// the words right, so a near miss never beats a missing accent.
-fn dictation_score(typed: &str, line: &str) -> f32 {
-    let c = compare(typed, line);
+fn dictation_score(typed: &str, line: &Item) -> f32 {
+    let c = compare_item(typed, line);
     match c.verdict {
         Verdict::Right => 1.0,
         Verdict::Accents => 0.5,
@@ -781,7 +780,7 @@ impl App {
         theme::card().inner_margin(22).show(ui, |ui| {
             ui.set_width(ui.available_width());
             let heard = match &q.kind {
-                Kind::Dictation(text) => Some((tr("Listen, then write what you hear."), text)),
+                Kind::Dictation(item) => Some((tr("Listen, then write what you hear."), &item.plain())),
                 Kind::Choice { text, .. } if q.skill == Skill::Listening => Some((tr("Listen, then choose what it means."), text)),
                 _ => None,
             };
@@ -833,7 +832,7 @@ impl App {
                         score = st.choice.map(|c| if c == *answer { 1.0 } else { 0.0 });
                     }
                 }
-                Kind::Dictation(text) => {
+                Kind::Dictation(item) => {
                     if !no_sound {
                         if st.typed.len() != 1 {
                             st.typed = vec![String::new()];
@@ -848,7 +847,7 @@ impl App {
                                 .margin(egui::Margin::symmetric(8, 4))
                         });
                         if !st.typed[0].trim().is_empty() {
-                            score = Some(dictation_score(&st.typed[0], text));
+                            score = Some(dictation_score(&st.typed[0], item));
                         }
                     }
                 }
@@ -869,7 +868,8 @@ impl App {
                             }
                             // As in exercise 2: one dot for each missing letter.
                             let dots = "·".repeat(text.chars().filter(|c| c.is_alphanumeric()).count());
-                            let width = (text.chars().count() as f32 * 12.0 + 34.0).max(70.0);
+                            let width = (length(&text) as f32 * 12.0 + 34.0).max(70.0);
+                            crate::script::room(ui, width + 16.0);
                             crate::keyboard::field(ui, &lang, &mut st.typed[b], ("blank", b), |t| {
                                 egui::TextEdit::singleline(t)
                                     .hint_text(dots)
@@ -1090,8 +1090,7 @@ mod tests {
                     assert!(!options[*answer].contains('('), "the literal sense is left out");
                     text.clone()
                 }
-                Kind::Dictation(text) => text.clone(),
-                Kind::Blank(it) | Kind::Say(it) => it.plain(),
+                Kind::Blank(it) | Kind::Say(it) | Kind::Dictation(it) => it.plain(),
             };
             let n: u32 = text.split_whitespace().find_map(|w| w.trim_end_matches('.').parse().ok().filter(|n| *n > 3)).unwrap();
             assert_eq!(q.from, (0, n));
@@ -1317,7 +1316,7 @@ mod tests {
         assert_eq!(s(" Aquí ", "mismo."), 1.0);
         assert_eq!(s("aqui", "mismo"), 0.75, "a missing accent is half right");
         assert_eq!(s("alli", ""), 0.0);
-        let d = |typed: &str| dictation_score(typed, "Está aquí mismo.");
+        let d = |typed: &str| dictation_score(typed, &Item { text: "Está aquí mismo.".into(), ..Default::default() });
         assert_eq!((d("está aquí mismo"), d("Esta aqui mismo."), d("Está aquí")), (1.0, 0.5, 0.5 * 2.0 / 3.0));
         assert_eq!(clean("Ecco a lei (qui lei è). Una [bella] tazza ."), "Ecco a lei. Una bella tazza.");
     }

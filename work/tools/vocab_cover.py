@@ -13,5 +13,5 @@ text = "".join(p.read_text() for p in sorted((repo / "content" / lang).glob("fou
 seen = {w.lower().replace("’", "'") for l in text.split("\n") if l.startswith("- ") for w in WORD.findall(l[2:])}
 freq = [l.split()[0] for l in (repo / "work" / "freq" / f"{lang}.txt").read_text().split("\n") if l.strip()]
 freq = [w for w in freq if WORD.fullmatch(w)][:top]
-missing = [w for w in freq if w not in seen]
+missing = [w for w in freq if w not in (text if lang == "zh" else seen)]  # Chinese lines have no spaces
 print(f"{lang}: {top - len(missing)}/{top} of the most frequent words ({100 - 100 * len(missing) // top}%); missing: {' '.join(missing[:show])}")
