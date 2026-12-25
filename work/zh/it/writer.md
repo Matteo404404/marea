@@ -185,3 +185,6 @@ Report briefly: per lesson the checker output, the pinyin lines you wrote by han
 - ex2 blanks only a word the Italian forces: «非常» against «很», or «在» against «正在», leave two right answers.
 - Keep a word-for-word bracket for each new structure of the lesson.
 - A sound compared with Italian must really be in the Italian word: -iao is the end of "miao", not of "ciao".
+- A culture subject used once is not used again (the New Year's ravioli are in 6, the parks in 8, the KTV in 27): look at the earlier lessons' culture before writing.
+- "Come nella lezione N" only when the word has the same meaning there; when the meaning changes, say so ("nella lezione 15 era in che modo").
+- An Italian word quoted ("che", "e", "a") stands in "...", never in «».

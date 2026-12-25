@@ -72,9 +72,10 @@ def row(d, line, asked):
     cells = line.strip().strip("|").split("|")
     letters = [re.sub("[^a-zà-ÿā-ǿ]", "", c.lower()) for c in cells]
     out = []
-    for c in cells:
+    for n, c in enumerate(cells):
         s = c.strip()
-        if re.search(HAN, s) and not LATIN.search(s):
+        reading = len(plain(s)) == 1 and n + 1 < len(cells) and re.fullmatch("[a-zà-ÿā-ǿ]+", cells[n + 1].strip())  # | 行 | háng |: another reading
+        if re.search(HAN, s) and not LATIN.search(s) and not reading:
             p = said(d, s)
             if p is None:
                 asked.append(s)
@@ -106,6 +107,7 @@ def selfcheck():
     assert note(d, "«你吃什么？» e «王先生»", a) == "«你吃什么？ Nǐ chī shénme?» e «王先生 Wáng xiānsheng»"
     assert said(d, "太……了") == "tài…… le"
     assert row(d, "| 几点 | jǐ diǎn | 几点开始？ | 16 |", a) == "| 几点 | jǐ diǎn | 几点开始？ Jǐ diǎn kāishǐ? | 16 |"
+    assert row(d, "| 行 | háng | 银行 |", a) == "| 行 | háng | 银行 yínháng |"
     assert row(d, "| 他 | | numero + 个 | 12 |", a) == "| 他 tā | | numero + 个 | 12 |" and not a
     print("ok")
 
