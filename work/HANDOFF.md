@@ -12,7 +12,8 @@ index (MEMORY.md is loaded automatically) and only the files named below.
   script), and the Sonnet cohesion audit of the three courses (450 changes, work/de/it/cohesion-audit.md, with what is left open).
   Terms fixed by the audit: "prima / seconda posizione", "frase secondaria", "nome debole", "piuccheperfetto", names of tenses in «» in the
   notes, polite "Lei" with the capital only as a stand-alone pronoun. No native reader has seen the regional sentences of Mastery 50–54.
-  **Nothing is running. Wait for the user's OK before a new pair** (offered next: Italian→Vietnamese, a new base on the existing lessons).
+- **Running: Italian→Chinese** (user, 2026-12-25: "fai tutto", full auto to v1.22.0, then wait for the user's OK before a new pair). Plan,
+  decisions and commands: work/zh/it/PLAN.md; setup in 3f. Guard stage "zh-it foundation".
 - v1.20.3 (2026-12-23): Italian→German Perfectionnement, 70 lessons and the Italian book (54 grammar chapters, 686 table rows, 153 index
   topics, 222 expressions).
 - v1.20.2 (2026-12-23): Italian→German Foundation, 100 lessons and the Italian book (41 grammar sections, 146 index topics, 1172 words,
@@ -22,7 +23,7 @@ index (MEMORY.md is loaded automatically) and only the files named below.
   sides; it has no Vietnamese): about 25 faults corrected, among them the Dutch diminutive «rekeningetje», taught as «rekeninkje» in
   Foundation 47 and 49 (checked on woordenlijst.org). Before it, v1.20.0 (same day): Italian→Russian complete (see 3d).
   Done pairs, 13 of 24: it→en, es→vi, it→nl, en→es, it→pt, es→fr, it→fr, it→es, en→fr, en→nl, en→vi, it→ru, it→de.
-  Italian→German ran in marea-guard.service (guard stage "de-it <stage>" in ~/.config/marea-guard-stage, now empty). To run a stage: write it
+  Italian→German ran in marea-guard.service (guard stage "de-it <stage>" in ~/.config/marea-guard-stage). To run a stage: write it
   there, `systemctl --user enable --now marea-guard.timer`, `systemctl --user start --no-block marea-guard.service`; to pause:
   `systemctl --user disable --now marea-guard.timer`, `systemctl --user stop marea-guard.service` and an empty stage file. Notes on the two German Assimil books are
   complete: work/analysis/german-ease-*.md (100 lessons), perf-allemand-*.md (56).
@@ -334,6 +335,17 @@ Italian→Spanish complete (Foundation, Perfectionnement, Mastery + books). Then
 Release numbering (memory release-numbering.md): a new minor only when a pair has
 all three courses with books; a patch as soon as each course with its book is done;
 2.0.0 at 24 pairs. Never move existing tags.
+
+3f. **Italian→Chinese** (user, 2026-12-25): a NEW target written from scratch, as 3d and 3e. The reference book (Chinese with Ease, scans and
+   audio, from the user's Drive) is in /home/plugga404/Documents/VS_files/personal/data/marea-books/chinese, never in the repository; notes on its
+   105 lessons: work/analysis/chinese-ease-*.md. Three lines as in the book: characters, pinyin (`pron:`), Italian; no figured line. 不 and 一
+   are written with the tone they are said with, two third tones are not. **Setup A and B done and checked by the coordinator 2026-12-25**:
+   check_zh.py (readings, tones, characters, measure words, from CC-CEDICT, Wiktionary, the HSK list and Unihan in
+   ~/.local/share/marea-chinese/), pinyin_zh.py (writes the pinyin), plan_zh.py (plan and lessons against each other, forms used too early).
+   The plan holds the whole Chinese dialogue of all 100 lessons, read by the coordinator before the start: the writer copies it and writes the
+   Italian side. No tool sees 在/再, 他/她, a sentence nobody would say: every Chinese sentence is read one by one.
+   App: Noto Sans SC is bundled, typed answers in characters or pinyin, lines never start with a comma. One Chinese voice, a woman's
+   (huayan), which cannot say xiong, qiong, jiong (work-around for 儿 and 便宜 in src/audio.rs).
 
 ## Writer: Haiku (user's choice for these chats)
 
