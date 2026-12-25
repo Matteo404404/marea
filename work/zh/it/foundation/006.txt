@@ -1,0 +1,93 @@
+course: zh
+stage: foundation
+bases: it
+
+== 6 A1
+numeral: 第六课
+title: 在吗？
+title.it: Ci sei?
+
+voices: m f m f m f m f m
+dialogue:
+- 在吗？
+  pron: Zài ma?
+  it: Ci sei?
+- 在！
+  pron: Zài!
+  it: Ci sono!
+- 你在哪儿？
+  pron: Nǐ zài nǎr?
+  it: Dove sei?
+- 我在公司。
+  pron: Wǒ zài gōngsī.
+  it: Sono in ufficio.
+- 你爸爸妈妈在家吗？
+  pron: Nǐ bàba māma zài jiā ma?
+  it: I tuoi sono a casa?
+- 在。你也在公司吗？
+  pron: Zài. Nǐ yě zài gōngsī ma?
+  it: Sì. Anche tu sei in ufficio?
+- 我不在公司。
+  pron: Wǒ bú zài gōngsī.
+  it: Non sono in ufficio.
+- 那你在哪儿？
+  pron: Nà nǐ zài nǎr?
+  it: E allora dove sei?
+- 我在你家。饺子很好吃！
+  pron: Wǒ zài nǐ jiā. Jiǎozi hěn hǎochī!
+  it: Sono a casa tua. I ravioli sono buonissimi!
+
+sounds.it:
+1. In «公司 gōngsī» la i dopo la s non è una i: la lingua resta dov'è e la voce esce come un ronzio, senza diventare "si".
+2. «哪儿 nǎr» è una sola sillaba: la punta della lingua si piega indietro alla fine, e la r non vibra mai.
+3. La z di «在 zài» è un ts senza soffio, come la z di "pizza", ma detta una volta sola: non si raddoppia.
+
+notes.it:
+1. «在吗？ Zài ma?»: ci sei? È il primo messaggio che molti mandano, e a qualcuno dà fastidio, perché non dice che cosa si vuole. Come risposta, «在 zài» da solo vuol dire ci sono.
+2. «你在哪儿？ Nǐ zài nǎr?»: «在 zài» è essere in un posto, trovarsi. «哪儿 nǎr», dove, sta al posto della risposta, come «谁 shéi» nella lezione 4. L'"essere" italiano in cinese si divide in tre: «是 shì» per dire chi o che cosa, «在 zài» per dire dove, e nessun verbo davanti a un aggettivo.
+3. «我在公司 wǒ zài gōngsī»: sono in ufficio, senza preposizione. «公司 gōngsī» (家 jiā) è l'azienda, l'ufficio.
+4. «爸爸妈妈 bàba māma»: papà e mamma, i genitori, di solito in questo ordine, e senza nessuna "e".
+5. «家 jiā»: casa, ma anche famiglia: «在家 zài jiā» vuol dire a casa. Per ricordarlo: sopra c'è il tetto (宀) e sotto «豕 shǐ», il maiale; perché ci sia proprio un maiale si discute ancora.
+6. «你也在公司吗？ Nǐ yě zài gōngsī ma?»: anche tu sei in ufficio? «也 yě», che conosci dalla lezione 3, va prima di «在 zài», che qui è il verbo.
+7. «我在你家 wǒ zài nǐ jiā»: sono a casa tua. «你家 nǐ jiā» si dice senza nessuna parola in mezzo, come «我妈妈 wǒ māma» nella lezione 4.
+8. «饺子很好吃 jiǎozi hěn hǎochī»: «饺子 jiǎozi» (个 ge) sono i ravioli cinesi; «好吃 hǎochī», buono da mangiare, alla lettera "bello da mangiare".
+
+culture.it:
+A Capodanno cinese, in molte famiglie del Nord, si preparano insieme i ravioli: ci si siede intorno al tavolo, c'è chi impasta, chi riempie e chi chiude ogni pezzo con le dita. In una casa così i genitori danno da mangiare a chi arriva, anche senza avviso, e un piatto in più sul tavolo è la risposta più naturale. Chi passa a trovare un amico all'ora di pranzo può trovarsi a tavola senza averlo previsto.
+
+aside.it:
+Domani arriva la prima lezione di ripasso: niente di nuovo, solo quello che hai già incontrato, messo in ordine.
+
+ex1:
+- 我在家。
+  pron: Wǒ zài jiā.
+  it: Sono a casa.
+- 他在哪儿？
+  pron: Tā zài nǎr?
+  it: Dov'è lui?
+- 我爸爸在公司。
+  pron: Wǒ bàba zài gōngsī.
+  it: Mio papà è in ufficio.
+- 饺子好吃吗？
+  pron: Jiǎozi hǎochī ma?
+  it: I ravioli sono buoni?
+- 你妈妈也在家吗？
+  pron: Nǐ māma yě zài jiā ma?
+  it: Anche tua mamma è a casa?
+
+ex2:
+- 我妈妈[在]公司。
+  pron: Wǒ māma zài gōngsī.
+  it: Mia mamma è in ufficio.
+- 她在[哪儿]？
+  pron: Tā zài nǎr?
+  it: Dov'è lei?
+- 我[也]在家。
+  pron: Wǒ yě zài jiā.
+  it: Anch'io sono a casa.
+- 包子很[好吃]。
+  pron: Bāozi hěn hǎochī.
+  it: I baozi sono buonissimi.
+- 爸爸在[家]。
+  pron: Bàba zài jiā.
+  it: Papà è a casa.

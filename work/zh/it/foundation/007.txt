@@ -1,0 +1,132 @@
+course: zh
+stage: foundation
+bases: it
+
+== 7 A1
+kind: revision
+numeral: 第七课
+title: 复习
+title.it: Ripasso
+
+voices: f m f m f m f m f m
+dialogue:
+- 你好！你在哪儿？
+  pron: Nǐ hǎo! Nǐ zài nǎr?
+  it: Ciao! Dove sei?
+  refs: 1 6
+- 我在家。
+  pron: Wǒ zài jiā.
+  it: Sono a casa.
+  refs: 1 6
+- 你吃什么？
+  pron: Nǐ chī shénme?
+  it: Cosa mangi?
+  refs: 2
+- 我吃饺子，喝豆浆。
+  pron: Wǒ chī jiǎozi, hē dòujiāng.
+  it: Mangio i ravioli, bevo latte di soia.
+  refs: 2 6
+- 你爸爸在家吗？
+  pron: Nǐ bàba zài jiā ma?
+  it: Papà è a casa?
+  refs: 1 4 6
+- 他不在。他在公司，很忙。
+  pron: Tā bú zài. Tā zài gōngsī, hěn máng.
+  it: Non c'è. È in ufficio, è molto occupato.
+  refs: 1 4 6
+- 我也很忙，很累！
+  pron: Wǒ yě hěn máng, hěn lèi!
+  it: Anch'io sono molto occupata, sono stanca!
+  refs: 1 3
+- 对不起，你是谁？
+  pron: Duìbuqǐ, nǐ shì shéi?
+  it: Scusa, ma chi sei?
+  refs: 4 5
+- 我是谁？我是你妈妈！
+  pron: Wǒ shì shéi? Wǒ shì nǐ māma!
+  it: Chi sono? Sono tua mamma!
+  refs: 1 4
+- 不是！我妈妈在家！
+  pron: Bú shì! Wǒ māma zài jiā!
+  it: No! La mia mamma è a casa!
+  refs: 1 4 6
+
+notes.it:
+Questa volta non c'è niente di nuovo: rimettiamo in ordine quello che hai incontrato nelle sei lezioni precedenti. Non serve impararlo a memoria: i dubbi sono normali, e il cinese si capisce anche quando una regola non è ancora ferma.
+
+1. I toni e il neutro (lezioni 1, 4, 5, 6)
+| Tono | Parola | Pinyin | Significato |
+| primo | 家 | jiā | casa (lezione 6) |
+| secondo | 忙 | máng | occupato (lezione 1) |
+| terzo | 好 | hǎo | buono (lezione 1) |
+| quarto | 是 | shì | essere (lezione 4) |
+| neutro | 吗 | ma | domanda (lezione 1) |
+Il tono fa parte della parola, come una consonante: nemmeno la domanda lo cambia, perché a farla basta «吗 ma». Due terzi di seguito, come in «你好 nǐ hǎo» (lezione 1): il primo si dice come un secondo, e il pinyin non lo scrive.
+
+2. Il pinyin che inganna (lezioni 1, 2, 4, 5, 6)
+| Lettera | Come si dice | Parola | Pinyin | Lezione |
+| h | si sente, un soffio in gola | 好 | hǎo | 1 |
+| ch | la c di "cena" con la lingua indietro, con un soffio | 吃 | chī | 2 |
+| zh | come ch, senza soffio | 这 | zhè | 4 |
+| sh | lo sc di "sci" con la lingua indietro | 是 | shì | 4 |
+| z | la z di "pizza", senza soffio | 在 | zài | 6 |
+| j | la c di "cena", sorridendo, senza soffio | 家 | jiā | 6 |
+| q | la c di "cena", sorridendo, con un soffio | 对不起 | duìbuqǐ | 5 |
+| x | tra s e sc di "sci", sorridendo | 谢谢 | xièxie | 2 |
+| r finale | la punta della lingua si piega indietro | 哪儿 | nǎr | 6 |
+Completamento: c, come in «菜 cài», non compare in nessun dialogo finora: la vedremo più avanti. La i si legge in tre modi:
+
+| Dopo | Parola | Pinyin | Lezione |
+| b p m d t n l j q x | 你 | nǐ | 1 |
+| z c s | 公司 | gōngsī | 6 |
+| zh ch sh r | 是 | shì | 4 |
+
+3. Nessuna coniugazione, nessun plurale, nessun articolo, nessun genere (lezioni 1, 2, 4, 5)
+| Frase | Pinyin | Lezione |
+| 我吃包子 | wǒ chī bāozi | 2 |
+| 你吃什么？ | Nǐ chī shénme? | 2 |
+| 他很忙 | tā hěn máng | 4 |
+| 她很漂亮 | tā hěn piàoliang | 4 |
+| 你们没有笔吗？ | Nǐmen méiyǒu bǐ ma? | 5 |
+Il verbo «吃 chī» non cambia mai. Il plurale si fa solo con «们 men» sui pronomi (sezione 8). «他 tā» e «她 tā» si dicono allo stesso modo. Completamento: «他吃 tā chī» e «我们吃 wǒmen chī» non compaiono ancora nei dialoghi, ma il verbo resta uguale.
+
+4. Le domande (lezioni 1, 2, 4, 6)
+| Domanda | Pinyin | Lezione |
+| 你忙吗？ | Nǐ máng ma? | 1 |
+| 你喝不喝豆浆？ | Nǐ hē bu hē dòujiāng? | 2 |
+| 你吃什么？ | Nǐ chī shénme? | 2 |
+| 这是谁？ | Zhè shì shéi? | 4 |
+| 你在哪儿？ | Nǐ zài nǎr? | 6 |
+La parola che chiede sta dove starà la risposta, mai in testa alla frase. «吗 ma» e la domanda con il verbo non si usano insieme: scegline una.
+
+5. Sì e no con il verbo (lezioni 2, 4, 5)
+Il cinese risponde ripetendo il verbo della domanda: il sì e il no cambiano a seconda della domanda.
+| Domanda | Sì | No | Lezione |
+| 你有没有手机？ Nǐ yǒu méiyǒu shǒujī? | 有 yǒu | 没有 méiyǒu | 5 |
+| 他是不是老师？ Tā shì bu shì lǎoshī? | 是 shì | 不是 bú shì | 4 |
+| 要不要糖？ Yào bu yào táng? | 要 yào | 不要 bú yào | 2 |
+
+6. «不 bù» e «没有 méiyǒu» (lezioni 1, 2, 3, 5, 7)
+| Forma | Parola | Pinyin | Lezione |
+| 不 con l'aggettivo | 不忙 | bù máng | 1 |
+| 不 con il verbo | 不买 | bù mǎi | 3 |
+| 不 davanti al quarto tono diventa bú | 不要 | bú yào | 2 |
+| 不 davanti al quarto tono diventa bú | 不是 | bú shì | 7 |
+| 没有, il contrario di 有 | 没有笔 | méiyǒu bǐ | 5 |
+«没有 méiyǒu» non si usa con «不»: si dice sempre «没有 méiyǒu» per "non avere".
+
+7. I tre "essere" (lezioni 1, 4, 6)
+| Frase | Pinyin | Quale essere | Lezione |
+| 这是我妈妈 | Zhè shì wǒ māma | «是 shì», tra due nomi o pronomi | 4 |
+| 我在公司 | Wǒ zài gōngsī | «在 zài», dove si è | 6 |
+| 她很漂亮 | Tā hěn piàoliang | nessun verbo: l'aggettivo, con «很 hěn» | 4 |
+Davanti a un aggettivo non si mette «是 shì»: «我很忙 wǒ hěn máng» (lezione 1) è già una frase intera.
+
+8. I pronomi con «们 men», e «也 yě» (lezioni 3, 5, 6)
+| Singolare | Pinyin | Plurale | Pinyin |
+| 我 | wǒ (io) | 我们 | wǒmen (noi) |
+| 你 | nǐ (tu) | 你们 | nǐmen (voi) |
+| 他, 她 | tā (lui, lei) | 他们 | tāmen (loro) |
+Completamento: «他们 tāmen» (loro) non compare nei dialoghi finora. «也 yě» va prima del verbo: «我也买苹果 wǒ yě mǎi píngguǒ» (lezione 3), «你也在公司吗？ Nǐ yě zài gōngsī ma?» (lezione 6).
+
+Da qui in poi le lezioni si allungano e si parla di più: intanto hai già incontrato più di cinquanta caratteri, e ogni carattere è una sillaba.

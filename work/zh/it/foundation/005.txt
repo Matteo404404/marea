@@ -1,0 +1,82 @@
+course: zh
+stage: foundation
+bases: it
+
+== 5 A1
+numeral: 第五课
+title: 你有笔吗？
+title.it: Hai una penna?
+
+voices: m f m f m f m
+dialogue:
+- 你好！你有笔吗？
+  pron: Nǐ hǎo! Nǐ yǒu bǐ ma?
+  it: Buongiorno! Hai una penna?
+- 对不起，我没有笔。
+  pron: Duìbuqǐ, wǒ méiyǒu bǐ.
+  it: Mi dispiace, non ho una penna.
+- 你们没有笔吗？
+  pron: Nǐmen méiyǒu bǐ ma?
+  it: Non avete penne?
+- 没有。你有没有手机？
+  pron: Méiyǒu. Nǐ yǒu méiyǒu shǒujī?
+  it: No. Hai il telefono?
+- 有，我有手机。
+  pron: Yǒu, wǒ yǒu shǒujī.
+  it: Sì, ho il telefono.
+- 那不用笔，用手机！
+  pron: Nà bú yòng bǐ, yòng shǒujī!
+  it: Allora non serve la penna, usa il telefono!
+- 好！我用手机。
+  pron: Hǎo! Wǒ yòng shǒujī.
+  it: Va bene! Uso il telefono.
+
+sounds.it:
+1. «手机 shǒujī» e «对不起 duìbuqǐ»: j e q si fanno con la lingua piatta dietro i denti di sotto e le labbra tirate in un sorriso. La q ha un soffio forte, la j non ne ha: un foglietto davanti alla bocca si muove solo per la q.
+2. «有 yǒu» si dice iou, come una i breve seguita da "ou". «用 yòng» finisce in -ong, che si dice ung, con la u: la y iniziale è la i di "ieri".
+
+notes.it:
+1. «笔 bǐ» (支 zhī, 枝 zhī): penna, e in generale ciò che serve a scrivere. In alto c'è il segno del bambù (⺮) e sotto «毛 máo», pelo: il pennello di un tempo.
+2. «对不起 duìbuqǐ»: scusi, mi dispiace, per un piccolo sbaglio, per un no o per una spinta tra la gente.
+3. «我没有笔 wǒ méiyǒu bǐ»: «有 yǒu» è avere, ed è il verbo che si nega con «没 méi»: «没有 méiyǒu», mai «不有 bù yǒu».
+4. «你们 nǐmen»: voi. Il plurale dei pronomi si fa con «们 men»: «我们 wǒmen» (noi), «你们 nǐmen» (voi), «他们 tāmen» (loro). All'albergo si dice voi, come in italiano a un negozio. La forma di cortesia, il Lei, la vedremo più avanti.
+5. «你有没有手机？ Nǐ yǒu méiyǒu shǒujī?»: la domanda con il verbo e la sua negazione, come «喝不喝 hē bu hē» nella lezione 2. Si risponde con il verbo: «有 yǒu» per sì, «没有 méiyǒu» per no.
+6. «手机 shǒujī» (个 ge, 部 bù): telefono cellulare, alla lettera "mano" più "macchina". «手 shǒu», la mano, è anche una parola da sola.
+7. «不用笔 búyòng bǐ»: non serve la penna. «用 yòng» è usare; «不用 búyòng» vuol dire non serve, non c'è bisogno.
+
+ex1:
+- 我有笔，你没有。
+  pron: Wǒ yǒu bǐ, nǐ méiyǒu.
+  it: Io ho una penna, tu no.
+- 我们没有手机。
+  pron: Wǒmen méiyǒu shǒujī.
+  it: Non abbiamo il telefono.
+- 你用什么？
+  pron: Nǐ yòng shénme?
+  it: Che cosa usi?
+- 你们有包子吗？
+  pron: Nǐmen yǒu bāozi ma?
+  it: Avete i baozi?
+- 不用，谢谢。
+  pron: Búyòng, xièxie.
+  it: No, grazie, non serve.
+
+ex2:
+- 我们[没有]笔。
+  pron: Wǒmen méiyǒu bǐ.
+  it: Non abbiamo penne.
+- 你[有]手机吗？
+  pron: Nǐ yǒu shǒujī ma?
+  it: Hai il telefono?
+- [对不起]，我没有手机。
+  pron: Duìbuqǐ, wǒ méiyǒu shǒujī.
+  it: Scusi, non ho il telefono.
+- 我们[用]手机。
+  pron: Wǒmen yòng shǒujī.
+  it: Usiamo il telefono.
+- 那你们[不用]笔吗？
+  pron: Nà nǐmen bú yòng bǐ ma?
+  it: Allora non vi serve la penna?
+
+culture.it:
+In molti posti, in Cina, si usa un codice QR da inquadrare con il telefono: per il menu, per un modulo da compilare, per pagare. Il codice si apre subito, e il modulo si riempie sullo schermo. Così la penna e la carta si chiedono sempre meno, anche in albergo: chi arriva senza penna di solito non deve cercarne una, basta il telefono.

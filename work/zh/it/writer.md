@@ -136,3 +136,9 @@ No git, no cargo, nothing outside your own lesson files. Characters are searched
 6. pinyin_zh.py --write run last on the final text, check_zh.py prints nothing, its --unknown list read, then `marea --check` prints only "ok, 1 lessons".
 
 Report briefly: per lesson the checker output, the pinyin lines you wrote by hand in the exercises, any fact you were not sure of, any line of the plan that seems wrong or unnatural to you.
+
+## Rules added after week 1
+
+- ex1 and ex2 never repeat a whole line of the dialogue, not even with a blank in it: change the subject, the object or the kind of sentence.
+- Before closing a lesson, tick the block's Grammar and Characters fields element by element: what is "explained" is said now (a negation, the three "essere", 他们), never "lo vedremo più avanti", and the plan's character note is there, with every new noun's measure word.
+- A revision table that teaches pronunciation says how the letter is said, not only where it occurs; each example is one line or word of the lesson cited, never two lines joined.

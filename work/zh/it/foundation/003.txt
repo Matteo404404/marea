@@ -1,0 +1,76 @@
+course: zh
+stage: foundation
+bases: it
+
+== 3 A1
+numeral: 第三课
+title: 我也买！
+title.it: Lo compro anch'io!
+
+voices: m f m f m f
+dialogue:
+- 我买苹果。你买什么？
+  pron: Wǒ mǎi píngguǒ. Nǐ mǎi shénme?
+  it: Io compro le mele. E tu, cosa compri (tu compri che cosa)?
+- 我也买苹果。
+  pron: Wǒ yě mǎi píngguǒ.
+  it: Compro anch'io le mele (io anche compro mele).
+- 我不买牛奶。
+  pron: Wǒ bù mǎi niúnǎi.
+  it: Non compro il latte (io non compro latte).
+- 那我也不买。
+  pron: Nà wǒ yě bù mǎi.
+  it: Allora non compro nemmeno io.
+- 好，我走！
+  pron: Hǎo, wǒ zǒu!
+  it: Va bene, me ne vado!
+- 我也走！
+  pron: Wǒ yě zǒu!
+  it: Vado anch'io!
+
+sounds.it:
+1. La p di «苹果 píngguǒ» ha un soffio forte: davanti alla bocca un foglietto si muove. In italiano la p non si aspira così; la b di «包子 bāozi», della lezione 2, non ha nessun soffio.
+2. «买 mǎi» è un terzo tono: bassa, in fondo alla voce, e in mezzo alla frase non risale, come in «我买苹果 wǒ mǎi píngguǒ». Risale un poco solo alla fine della frase, come «走 zǒu» in «好，我走！ Hǎo, wǒ zǒu!».
+3. «也 yě» si dice come la ie di "ieri", con la e aperta. In «果 guǒ» la u è breve e scivola subito sulla o, come in "uomo".
+
+notes.it:
+1. «买 mǎi»: comprare. Per ricordarlo, il suo gemello «卖 mài» (vendere) ha in cima una croce, un «十 shí»: «卖 mài» è «买 mǎi» con la croce sopra, e i due si incontrano più avanti nel corso.
+2. «苹果 píngguǒ» (个 ge): mela, o mele: la parola non cambia. In cima a «苹 píng» c'è il segno dell'erba (艹), che si trova in molti nomi di piante.
+3. «也 yě»: anche. Va prima del verbo, o dell'aggettivo che fa da verbo, e mai alla fine della frase: «我也买 wǒ yě mǎi», non «也我买 yě wǒ mǎi». Con «不 bù» la negazione viene dopo «也 yě»: «我也不买 wǒ yě bù mǎi» è "non compro nemmeno io".
+4. «牛奶 niúnǎi» (杯 bēi, 瓶 píng): latte, alla lettera "mucca" più "latte". Nella frase «我不买牛奶 wǒ bù mǎi niúnǎi» non c'è né articolo né "del": "non compro latte".
+5. «那 nà»: allora, in questo caso, e apre la frase. «那我也不买 nà wǒ yě bù mǎi» vuol dire "allora non compro nemmeno io", con «也 yě» e «不 bù» nell'ordine già visto.
+6. «走 zǒu»: andarsene, camminare. Non indica un posto: per andare in un luogo si usa un altro verbo, che vedremo nella lezione 8. «我走 wǒ zǒu» è "me ne vado": il verbo da solo, per quello che si sta per fare.
+
+ex1:
+- 你买什么？
+  pron: Nǐ mǎi shénme?
+  it: Cosa compri?
+- 我也喝豆浆。
+  pron: Wǒ yě hē dòujiāng.
+  it: Anch'io bevo latte di soia.
+- 我不买苹果。
+  pron: Wǒ bù mǎi píngguǒ.
+  it: Non compro mele.
+- 那你吃包子吗？
+  pron: Nà nǐ chī bāozi ma?
+  it: Allora mangi i baozi?
+- 你也走吗？
+  pron: Nǐ yě zǒu ma?
+  it: Te ne vai anche tu?
+
+ex2:
+- 你[买]牛奶吗？
+  pron: Nǐ mǎi niúnǎi ma?
+  it: Compri il latte?
+- 你不买[苹果]吗？
+  pron: Nǐ bù mǎi píngguǒ ma?
+  it: Non compri le mele?
+- [那]你喝不喝豆浆？
+  pron: Nà nǐ hē bu hē dòujiāng?
+  it: Allora il latte di soia lo bevi?
+- 我[也]不喝[牛奶]。
+  pron: Wǒ yě bù hē niúnǎi.
+  it: Neanch'io bevo latte.
+- 我很累，我[走]！
+  pron: Wǒ hěn lèi, wǒ zǒu!
+  it: Sono stanco, me ne vado!
