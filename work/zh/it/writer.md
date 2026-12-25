@@ -199,3 +199,10 @@ Report briefly: per lesson the checker output, the pinyin lines you wrote by han
 - An example in a table belongs to the row's class: 我给你买的 is 是……的 without 是 ("te l'ho comprato io"), not a noun left out.
 - The title's Italian uses the same form of address as the dialogue (你 = tu).
 - No exercise with 我来 + verb, or with any use of a known word that no lesson has explained yet.
+
+## Rules added after week 7
+
+- ex1 and ex2 keep to 8–15 characters in week 7 (from week 11, 12–22): not 你弟弟在哪儿 or 服务员来了.
+- The culture paragraph is on the plan's subject (queues, the courtyard neighbours, the soup, ordering for the table), not on another one the writer finds easier.
+- Tick the plan's Grammar, Characters and Notes to the end: each negation, both word orders, the food family 饣 and the vessel 皿, the sum of the bill.
+- Every measure word and component in brackets has its pinyin too: (个 ge), (位 wèi), (块 kuài); a note starts from a word of the dialogue (大哥, not 哥哥).
