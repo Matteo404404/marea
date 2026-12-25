@@ -231,3 +231,11 @@ Report briefly: per lesson the checker output, the pinyin lines you wrote by han
 - 阿姨 said to a stranger is "signora" and 叔叔 "signore" in the Italian (the note explains the literal word); 师傅 is never "maestro" as a call: leave it out or use "scusi", with the literal word in brackets.
 - Read each Italian line against its own Chinese once more for who does what: 不让她听见 is "così non mi sente", 最后这个 is "quest'ultimo", 最大的 is "la più grande", not "grandissima".
 - An Italian pronoun agrees with the noun of its own line (饺子 = ravioli: "mangiarli"; 台阶 = gradini: "li ho contati").
+
+## Rules added after week 10
+
+- A table or note never says a form "stands in no dialogue" without a grep over every lesson, the revision's own dialogue included (下去 stands in 70), and never says "at the head of the sentence" of 突然 or 终于.
+- The culture paragraph is still on the plan's subject (the shared telephone, the rented partner, checks and mothers' parcels, taxis, the class chat): week 10 replaced five of them with neighbouring ones.
+- Tick the plan's Notes and Characters again: 当, 天天, 初一, 老头子, 大哥大, 占线, 打给, 怎么行, 光 before the verb and the 街, 推, 桶, 脑 group were missing.
+- In the Italian of a scene, fix who says tu or Lei to whom once and keep it for every line (a customer and a waitress say Lei: "mi porta", not "portami").
+- An exercise blank has no second answer a Chinese would take: 读 / 上 (大学), 光 / 完 (花), 也许 / 可能.
