@@ -125,7 +125,7 @@ Moved for an Italian, against the book: «很 hěn» before an adjective in the 
 - Culture: photos on the phone are shown at once, also at work; family first.
 - Refs: 1 («很 hěn»), 2 («不 bù» before a fourth tone), 3 («那 nà»).
 
-### 5 · A1 · 7 lines · ~44 characters · 你有笔吗？ Nǐ yǒu bǐ ma? (Ha una penna?)
+### 5 · A1 · 7 lines · ~44 characters · 你有笔吗？ Nǐ yǒu bǐ ma? (Hai una penna?)
 - Scene: The reception desk of a hotel: a guest must fill in the form and looks for a pen; the receptionist has none, but there is a code on the desk to frame with the phone.
 - Voices: m (a guest) and f (the receptionist): m ends.
 - Dialogue: «你好！你有笔吗？» «对不起，我没有笔。» «你们没有笔吗？» «没有。你有没有手机？» «有，我有手机。» «那不用笔，用手机！» «好！我用手机。»

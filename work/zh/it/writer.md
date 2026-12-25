@@ -142,3 +142,5 @@ Report briefly: per lesson the checker output, the pinyin lines you wrote by han
 - ex1 and ex2 never repeat a whole line of the dialogue, not even with a blank in it: change the subject, the object or the kind of sentence.
 - Before closing a lesson, tick the block's Grammar and Characters fields element by element: what is "explained" is said now (a negation, the three "essere", 他们), never "lo vedremo più avanti", and the plan's character note is there, with every new noun's measure word.
 - A revision table that teaches pronunciation says how the letter is said, not only where it occurs; each example is one line or word of the lesson cited, never two lines joined.
+- A culture paragraph says something the reader did not know and that is certain (how relatives are named, what is on the table), never a general remark on family or respect.
+- A glossed word has the Italian an Italian says (好吃 = buono, saporito), then the literal sense; "scusa" for 你, "scusi" for 您, in notes and exercises too.
