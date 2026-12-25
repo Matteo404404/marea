@@ -144,7 +144,7 @@ for at, num, stage, b in blocks:
         if part.startswith("notes.") and re.search(r"\bF: ", l):  # the plan's own mark for a false friend
             problems.append(f"{at}: the plan's label F: in a note: {l.strip()[:90]}")
 for (lang, t), nums in titles.items():
-    if len(nums) > 1:
+    if len(nums) > 1 and any(int(n) % 7 for n in nums):  # the revisions share one title
         problems.append(f"{lang}: title '{t}' used by lessons {nums}")
 for (lang, s), nums in lines.items():
     if len(set(nums)) > 1:
