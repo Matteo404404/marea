@@ -242,3 +242,11 @@ Report briefly: per lesson the checker output, the pinyin lines you wrote by han
 - 差点儿 + verb is "per poco non" + imperfect in Italian: "per poco non dimenticavo".
 - Every word of the dialogue has its share in the Italian line: 只是 (soltanto), 突然 (all'improvviso), 还 (perfino) were lost; and 姐姐, 爸爸 belong to the person who speaks (mia sorella).
 - Words in brackets of a Completamento have pinyin and meaning like any other quotation.
+
+## Rules added after week 11
+
+- ex1 and ex2 are 12–22 characters each, counted, and practise the lesson's new structure: most of week 11's were 5–10 and had to be rewritten.
+- A character note and every "explained" sense of the block are all there (宀, 母, 地书; 起来 cominciare, 下去 continuare, 听得出来), and no note uses a word met only later (停下来 in 75).
+- An Italian line of the dialogue never says "another word" for the word itself without sense, and keeps the pun ("patate" for 土豆); a grandson who says 您 in Chinese says Lei in every Italian line.
+- Read the tool's pinyin of every new exercise: it glued 的话 into dehuà and 坐电梯 into one word, and gave 背着 "bèi" for bēi (carry on the back).
+- A quoted line in a note is copied from the dialogue (也不用吃饭, not 也不用睡觉), and "come nella lezione N" only for the same sense (行吗 is not 你真行).

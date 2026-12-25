@@ -1046,7 +1046,7 @@ Moved for an Italian, against the book: «很 hěn» before an adjective in the 
 - Characters: writing with water on the ground (地书): the characters live as long as they are wet; «湖 hú», «流 liú» with water.
 - Culture: the park at dawn: tai chi, choirs, birds in cages brought out for air; for many retired people a daily appointment.
 - Refs: 47 («着 zhe»), 58 («高高兴兴 gāogāoxìngxìng»), 33 («一样 yíyàng»), 8 («公园 gōngyuán»).
-- Pinyin by hand: «早上六点，公园里已经站满了人。 Zǎoshang liù diǎn, gōngyuán li yǐjīng zhànmǎnle rén.» «树上挂着鸟笼。鸟儿唱着歌，主人坐在下面喝茶。 Shù shang guàzhe niǎolóng. Niǎor chàngzhe gē, zhǔrén zuò zài xiàmian hē chá.» «一位老先生拿着一支大毛笔，用水在地上写诗。 Yí wèi lǎo xiānsheng názhe yì zhī dà máobǐ, yòng shuǐ zài dìshang xiě shī.» «八点，老人们提着菜，高高兴兴地回家去了。 Bā diǎn, lǎorénmen tízhe cài, gāogāoxìngxìng de huí jiā qù le.» «一位奶奶摇摇头：“年纪轻轻的，怎么不锻炼身体！” Yí wèi nǎinai yáoyao tóu: “Niánjì qīngqīng de, zěnme bú duànliàn shēntǐ!”»
+- Pinyin by hand: «这时候，年轻人才背着电脑，打着哈欠，从地铁站里走出来。 Zhè shíhou, niánqīngrén cái bēizhe diànnǎo, dǎzhe hāqian, cóng dìtiězhàn li zǒu chūlai.» «早上六点，公园里已经站满了人。 Zǎoshang liù diǎn, gōngyuán li yǐjīng zhànmǎnle rén.» «树上挂着鸟笼。鸟儿唱着歌，主人坐在下面喝茶。 Shù shang guàzhe niǎolóng. Niǎor chàngzhe gē, zhǔrén zuò zài xiàmian hē chá.» «一位老先生拿着一支大毛笔，用水在地上写诗。 Yí wèi lǎo xiānsheng názhe yì zhī dà máobǐ, yòng shuǐ zài dìshang xiě shī.» «八点，老人们提着菜，高高兴兴地回家去了。 Bā diǎn, lǎorénmen tízhe cài, gāogāoxìngxìng de huí jiā qù le.» «一位奶奶摇摇头：“年纪轻轻的，怎么不锻炼身体！” Yí wèi nǎinai yáoyao tóu: “Niánjì qīngqīng de, zěnme bú duànliàn shēntǐ!”»
 
 ### 77 · B2 · revision · 13 lines · ~189 characters · 复习 Fùxí (Ripasso)
 - Scene: The entrance of a gym in a shopping street: a very thin salesman with leaflets in his hand.
@@ -1056,7 +1056,7 @@ Moved for an Italian, against the book: «很 hěn» before an adjective in the 
 - Sections: 1 conditions: «只要……就 zhǐyào…… jiù», «只有……才 zhǐyǒu…… cái», «要是……就 yàoshi…… jiù» (table: enough, necessary, possible); 2 «起来 qǐlai», «下来 xiàlai», «下去 xiàqu», «出来 chūlai»: up and down, and what they become (table: direction, extended sense, with «不 bù» in the middle); 3 «不但……而且 búdàn…… érqiě», «除了……以外 chúle…… yǐwài», «又……又 yòu…… yòu»; 4 describing a place: «着 zhe», «满 mǎn», «像……似的 xiàng…… shìde»; 5 «就 jiù» and «才 cái» once more; 6 how the mainland and Taiwan name the same things (table: 地铁 and 捷运, 出租车 and 计程车, 自行车 and 脚踏车, 土豆 and 马铃薯); 7 rhetorical questions: «不是……吗？ Bú shì…… ma?», «谁……不……？ Shéi…… bù……?», «怎么行？ Zěnme xíng?».
 - Notes: new words in the dialogue, to name in the opening lines: «办卡 bàn kǎ» = fare la tessera, «坚持 jiānchí» = tener duro, «停 tíng» = fermarsi, «健身房 jiànshēnfáng» = palestra, «游泳池 yóuyǒngchí» = piscina, «胖子 pàngzi» = ciccione, «跑步机 pǎobùjī» = tapis roulant, «变化 biànhuà» = cambiamento.
 - Refs: 71–76, 54, 67.
-- Pinyin by hand: «真的吗？每天要练多长时间？ Zhēn de ma? Měi tiān yào liàn duō cháng shíjiān?» «一个小时。只要坚持下去，谁都看得出来！ Yí ge xiǎoshí. Zhǐyào jiānchí xiàqu, shéi dōu kàn de chūlái!»
+- Pinyin by hand: «真的吗？每天要练多长时间？ Zhēn de ma? Měi tiān yào liàn duō cháng shíjiān?» «一个小时。只要坚持下去，谁都看得出来！ Yí ge xiǎoshí. Zhǐyào jiānchí xiàqu, shéi dōu kàndechūlai!»
 
 ## Week 12
 
