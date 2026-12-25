@@ -218,3 +218,5 @@ Report briefly: per lesson the checker output, the pinyin lines you wrote by han
 - A character note checks every component claimed against the simplified form itself (炼 has 火, not 钅).
 - "Il contrario di" is said only of a real opposite: 不比 negates 比, it is not its contrary; 早 before a verb and after it are different things.
 - An exercise is a sentence someone would say, 8–16 characters in week 8, with each blank forced: not where 更 and 还 both fit.
+- Table examples come from the dialogue of the lesson cited, not from its exercises: `python3 -I work/tools/table_zh.py work/zh/it/foundation N N` must list only components.
+- A verb said twice has its second syllable neutral: bǐbi, kànkan, wènwen.

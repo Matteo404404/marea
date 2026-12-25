@@ -33,6 +33,7 @@ A Haiku writer has just written new lessons of the Chinese Foundation course for
    - `python3 -I work/tools/check_zh.py --unknown FILE...`: read every line it prints; each is a right form it is not sure of, or a fault. The lines with a reason in words (了 is no past tense, the place stands before the verb ...) are faults nine times in ten;
    - `python3 -I work/tools/lt_check.py ~/.local/share/marea-german/LanguageTool-6.6 zh it foundation:<first>-<last>`: LanguageTool, for 的 / 得 / 地, measure words, 门 / 们, 己 / 已, and the Italian side. Read all it prints; some are false alarms;
    - `python3 -I work/tools/pinyin_zh.py FILE --write` after any change to a Chinese sentence: it only adds missing lines, so first delete the old `pron:` of what you changed;
+   - `python3 -I work/tools/table_zh.py work/zh/it/foundation <last> <last>` for the revision: an example with a lesson number stands in that lesson's dialogue; only components may remain;
    - `python3 -I work/tools/quote_zh.py FILE --write`: adds the pinyin that a «...», a measure word in brackets or a table cell lacks; what it prints as "by hand" you complete;
    - `python3 -I work/tools/lengthen_check.py work/zh/it/foundation work/zh/it/foundation <first> <last>` prints ok for every ordinary lesson;
    - `python3 -I work/tools/extra_checks.py work/zh/it/foundation/*.txt`: no title or line repeated in two lessons, no quotation that is not where the note says;

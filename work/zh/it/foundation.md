@@ -712,7 +712,7 @@ Moved for an Italian, against the book: «很 hěn» before an adjective in the 
 - Grammar: explained: «就 jiù» and «才 cái» after a time: «八点就到了 bā diǎn jiù dào le» = alle otto ero già qui (earlier than expected, with «了 le»), «八点才起床 bā diǎn cái qǐchuáng» = mi sono alzato solo alle otto (later than expected, without «了 le»); the same with quantities: «一天就学会了 yì tiān jiù xuéhuì le», «学了三年才学会 xuéle sān nián cái xuéhuì»; the clock with «刻 kè» and «差 chà»: «差一刻九点 chà yí kè jiǔ diǎn» = le nove meno un quarto; «早 zǎo», «晚 wǎn» after the verb: «来早了 lái zǎo le», «来晚了 lái wǎn le». Seen: «连……都 lián…… dōu» (67).
 - Words: 才 cái = solo allora, appena; 就 jiù = già; 刻 kè = quarto d'ora; 差 chà = mancare; 起床 qǐchuáng = alzarsi; 闹钟 nàozhōng (个) = sveglia; 响 xiǎng = suonare; 醒 xǐng = svegliarsi; 脸 liǎn (张) = faccia; 身份证 shēnfènzhèng (张) = carta d'identità; 护照 hùzhào (本、个) = passaporto; 票 piào (张) = biglietto; 行李 xíngli (件) = bagaglio; 课 kè (节、门) = lezione; 南站 nán zhàn = stazione sud; 地方 dìfang (个) = posto.
 - Notes: «才 cái» with impatience: «你怎么才来？ Nǐ zěnme cái lái?»; big cities have a station for each side: «北京南站 Běijīng nán zhàn», «北京西站 Běijīng xī zhàn»; the plain name is a station too; «起床 qǐchuáng» splits: «几点起的床？ Jǐ diǎn qǐ de chuáng?» (65); «早到 zǎo dào» and «到早了 dào zǎo le».
-- Characters: «醒 xǐng» and «酒 jiǔ»: the wine jar (酉) on the left; «床 chuáng» with the wood (木).
+- Characters: «醒 xǐng» and «酒 jiǔ»: the wine jar (酉), on the left in the first, on the right in the second; «床 chuáng» with the wood (木).
 - Culture: look at the name of the station twice: Beijing, Beijing South and Beijing West are far from one another; trains are booked with the identity card, the ticket is in the card: one passes the gate with card or passport; stations close the gates a few minutes before departure (to check with a source).
 - Aside: the second wave: after this lesson take lesson 1, cover the Chinese, read the Italian and say the Chinese aloud; then compare. Tomorrow 51 and 2, and so on.
 - Refs: 24 («就 jiù»), 16 (clock), 22 («是……的 shì…… de»), 30 («还没 hái méi»).
@@ -767,7 +767,7 @@ Moved for an Italian, against the book: «很 hěn» before an adjective in the 
 - Characters: «比 bǐ»: two people side by side, facing the same way, and «北 běi» (37): two people back to back.
 - Culture: the daily chart of steps among friends in WeChat, and the tricks to climb it.
 - Refs: 33 («跟……一样 gēn…… yíyàng»), 27 («得 de»), 52 («更 gèng»), 22 («是……的 shì…… de»).
-- Pinyin by hand: «我比你多得多！一万六千步，第一名！ Wǒ bǐ nǐ duō de duō! Yíwàn liùqiān bù, dì yī míng!» «没有，比去年重了两公斤。 Méiyǒu, bǐ qùnián zhòngle liǎng gōngjīn.» «好吧，不是我走的。是狗带着我的手机走的！ Hǎo ba, bú shì wǒ zǒu de. Shì gǒu dàizhe wǒ de shǒujī zǒu de!»
+- Pinyin by hand: «那咱们比比！现在就去公园走一万步！ Nà zánmen bǐbi! Xiànzài jiù qù gōngyuán zǒu yíwàn bù!» «我比你多得多！一万六千步，第一名！ Wǒ bǐ nǐ duō de duō! Yíwàn liùqiān bù, dì yī míng!» «没有，比去年重了两公斤。 Méiyǒu, bǐ qùnián zhòngle liǎng gōngjīn.» «好吧，不是我走的。是狗带着我的手机走的！ Hǎo ba, bú shì wǒ zǒu de. Shì gǒu dàizhe wǒ de shǒujī zǒu de!»
 
 ### 55 · B1 · 13 lines · ~152 characters · 南方比北方冷？ Nánfāng bǐ běifāng lěng? (Al sud fa più freddo che al nord?)
 - Scene: A January evening in a flat south of the great river: a girl from Harbin sits on the sofa in her coat.
