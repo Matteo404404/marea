@@ -284,3 +284,10 @@ Report briefly: per lesson the checker output, the pinyin lines you wrote by han
 - ex1 and ex2 use only words met: 生活, 钱包, 办公室 are unmet even if their characters are known, and 意见 comes first in 95.
 - An Italian line says what joins two halves: 直到上星期 + an event is "così fino alla settimana scorsa, quando ...", never "fino alla settimana scorsa ha inventato".
 - Every table of a revision has its row of headings first.
+
+## Rules added after week 15
+
+- Read the Italian of every "X instead of Y" line against the Chinese: 把睡觉说成水饺 is "dici ravioli al posto di dormire", never the reverse (wrong twice in lesson 100).
+- ex2 blanks the lesson's own structure (首先……其次, 把……改成), not an old 比 or 最; nobody says 首先……其次 for two errands.
+- Tick the plan's Notes to the end also in the last lessons: the proverb, what to read next, 提笔忘字, the second wave and the level were missing.
+
