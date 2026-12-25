@@ -159,3 +159,6 @@ Report briefly: per lesson the checker output, the pinyin lines you wrote by han
 - An exercise is a sentence with a reason to be said: not two opposites forced into the frame (lesson 2, 既不难也不简单), not a cause that happens in the wrong place (lesson 5, 从楼梯上摔断了腿: 从楼梯上摔下来).
 - A blank with 到期 also takes 过期, and with 有时 printed again in the other half it gives itself away: blank the word only one can fill (lesson 6).
 - Notes follow the order of the lines, and a note on the last line comes last (lessons 2, 4, 5: a note on frase 13 stood first).
+- Italian "per poco non" says that a thing did not happen (per poco non cadevo). For 差点儿没 + something wanted write "quasi non": «差点儿没认出自己来» is "quasi non mi riconoscevo", never "per poco non mi riconoscevo" (lesson 6).
+- 呗 is not always "e basta": «猜就猜呗» is "e va bene, giochiamo", «马呗» "il cavallo, no?" (lessons 3, 7). The people of a town are "gli abitanti di ...", no invented name (lesson 4: "suzhouesi").
+- In a table the pinyin of a piece of a sentence begins with a small letter (lesson 7). A verb with 上 as its result is one word: «穿上 chuānshàng», «戴上 dàishàng» («关上 guānshang» as the dictionaries); 好 + verb of the senses too: «好喝 hǎohē».

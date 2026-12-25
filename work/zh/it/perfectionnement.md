@@ -118,7 +118,7 @@ Throughout: «你 nǐ» = tu, «您 nín» = Lei. The app's voice cannot say xio
 - Grammar: explained: four little words of speech at the end of the sentence: «嘛 ma» = it is obvious, you know it («这是规矩嘛 zhè shì guīju ma»), never a question; «呗 bei» = that is all, what else («开着灯睡呗 kāizhe dēng shuì bei»); «啦 la» = «了 le» + «啊 a», livelier («你输啦 nǐ shū la»); «着呢 zhe ne» after an adjective = eccome, altroché («外面冷着呢 wàimiàn lěngzhe ne»), while in «灯还开着呢 dēng hái kāizhe ne» «着 zhe» is the state (Fondamenti 47); the pattern «A就A呗» = e va bene («猜就猜呗 cāi jiù cāi bei»); «谁……谁…… shéi…… shéi……» recalled: «谁输了谁去 shéi shūle shéi qù».
 - Words: 男人 nánrén (个) = uomo; 灯 dēng (盏) = luce, lampada; 呗 bei = (particella: e basta, tutto qui); 猜拳 cāi quán = fare alla morra cinese; 输 shū = perdere (una gara); 赢 yíng = vincere; 啦 la = (particella: 了 + 啊); 零下 líng xià = sotto zero; 电费 diànfèi = bolletta della luce; 咦 yí = toh, to'; 停电 tíngdiàn = mancare la corrente; 整 zhěng = intero; 刚刚 gānggāng = appena.
 - Notes: «石头、剪刀、布 shítou, jiǎndāo, bù» = sasso, forbici, carta: in Chinese the third is cloth; «不算 bú suàn» = non vale; «三次里赢两次 sān cì li yíng liǎng cì» = due su tre; «你一个大男人 nǐ yí ge dà nánrén» = un uomo grande e grosso come te; «可是你付 kěshì nǐ fù» with the emphatic «可是 kěshì»: the bill is yours.
-- Characters: «输 shū» and «赢 yíng»: both hold 贝, the shell that was money, in «赢 yíng» at the foot; «灯 dēng» has the fire 火.
+- Characters: «赢 yíng» holds 贝, the shell that was money, at the foot; «输 shū» has the cart 车 on the left; «灯 dēng» has the fire 火.
 - Refs: Fondamenti 47 («着 zhe»), 76 («嘛 ma»), 81 («规矩 guīju»), 82 («谁……谁…… shéi…… shéi……»).
 - Pinyin by hand: «不算不算，三次里赢两次才算嘛！ Bú suàn bú suàn, sān cì li yíng liǎng cì cái suàn ma!»
 

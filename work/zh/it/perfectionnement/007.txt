@@ -12,7 +12,7 @@ voices: f m f m f m f m f m f m f m f m
 dialogue:
 - 听众朋友，晚上好！第一位打进电话来的是谁？
   pron: Tīngzhòng péngyou, wǎnshang hǎo! Dì yī wèi dǎ jìn diànhuà lái de shì shéi?
-  it: Buonasera, cari ascoltatori! Chi è il primo che è riuscito a telefonare?
+  it: Buonasera, cari ascoltatori! Chi è il primo che ha preso la linea?
   refs: 1
 - 是我！我打了两个小时，好不容易才打进来的。
   pron: Shì wǒ! Wǒ dǎle liǎng ge xiǎoshí, hǎobùróngyì cái dǎ jìnlai de.
@@ -20,7 +20,7 @@ dialogue:
   refs: 1 6
 - 幸亏您没放弃。答对三个问题，就能得大奖！
   pron: Xìngkuī nín méi fàngqì. Dá duì sān ge wèntí, jiù néng dé dà jiǎng!
-  it: Per fortuna non si è arreso. Se indovina tre risposte, vince il premio grosso!
+  it: Per fortuna non si è arreso. Se risponde bene a tre domande, vince il premio grosso!
   refs: 6
 - 太好了，问吧！我既不紧张，也不……好吧，有点儿紧张。
   pron: Tài hǎo le, wèn ba! Wǒ jì bù jǐnzhāng, yě bù…… Hǎo ba, yǒudiǎnr jǐnzhāng.
@@ -40,7 +40,7 @@ dialogue:
   refs: 5
 - 马呗！名字里就写着呢。
   pron: Mǎ bei! Míngzi li jiù xiězhe ne.
-  it: Il cavallo, e basta! Sta già scritto nel titolo.
+  it: Il cavallo, no? È già scritto nel nome.
   refs: 3
 - 又对了！最后一题：苏州建于多少年以前？
   pron: Yòu duì le! Zuìhòu yì tí: Sūzhōu jiàn yú duōshao nián yǐqián?
@@ -52,7 +52,7 @@ dialogue:
   refs: 1
 - 不能打听！还有十秒钟，随便猜一个呗！
   pron: Bù néng dǎting! Hái yǒu shí miǎozhōng, suíbiàn cāi yí ge bei!
-  it: Non vale chiedere in giro! Restano dieci secondi, indovini a caso, e basta!
+  it: Non vale chiedere in giro! Restano dieci secondi: tiri a indovinare, e via!
   refs: 1 3
 - 两千……两千五百年！
   pron: Liǎngqiān…… Liǎngqiān wǔbǎi nián!
@@ -99,7 +99,7 @@ Parole nuove del dialogo: «放弃 fàngqì» (rinunciare), «答对 dá duì» 
 | Schema | Vale per | Esempio | Pinyin | Lezione |
 | 既……又…… jì…… yòu…… | sia ... sia | 既是课本，又是一个装满故事的箱子 | jì shì kèběn, yòu shì yí ge zhuāngmǎn gùshi de xiāngzi | 2 |
 | 既不……，也不…… jì bù……, yě bù…… | né ... né | 既不用背，也不用抄 | jì búyòng bèi, yě búyòng chāo | 2 |
-| 有的……，有的……，还有的…… yǒu de……, yǒu de……, hái yǒu de…… | alcuni ..., altri ..., altri ancora | 有的课是对话，有的课是文章，还有的课是信 | Yǒu de kè shì duìhuà, yǒu de kè shì wénzhāng, hái yǒu de kè shì xìn | 2 |
+| 有的……，有的……，还有的…… yǒu de……, yǒu de……, hái yǒu de…… | alcuni ..., altri ..., altri ancora | 有的课是对话，有的课是文章，还有的课是信 | yǒu de kè shì duìhuà, yǒu de kè shì wénzhāng, hái yǒu de kè shì xìn | 2 |
 3. Le particelle in fondo alla frase: «嘛 ma», «呗 bei», «啦 la», «着呢 zhe ne», «啊 a», «吧 ba», «呢 ne»
 | Particella | Che cosa aggiunge | Esempio | Pinyin | Lezione |
 | 嘛 ma | è ovvio, lo sai | 这是规矩嘛 | zhè shì guīju ma | 3 |
@@ -118,16 +118,16 @@ Parole nuove del dialogo: «放弃 fàngqì» (rinunciare), «答对 dá duì» 
 | 因为 yīnwèi | perché: la parola di tutti i giorni | 因为腿不好 | yīnwèi tuǐ bù hǎo | 5 |
 5. Le parole di un racconto: «从前 cóngqián», «有一天 yǒu yì tiān», «过了…… guòle……», «第二年 dì èr nián», «从那以后 cóng nà yǐhòu»
 | Parola | Vale per | Esempio | Pinyin | Lezione |
-| 从前 cóngqián | un tempo | 从前，北方边境上住着一位老人 | Cóngqián, běifāng biānjìng shang zhùzhe yí wèi lǎorén | 5 |
-| 有一天 yǒu yì tiān | un giorno | 有一天，他的马走丢了 | Yǒu yì tiān, tā de mǎ zǒu diū le | 5 |
+| 从前 cóngqián | un tempo | 从前，北方边境上住着一位老人 | cóngqián, běifāng biānjìng shang zhùzhe yí wèi lǎorén | 5 |
+| 有一天 yǒu yì tiān | un giorno | 有一天，他的马走丢了 | yǒu yì tiān, tā de mǎ zǒu diū le | 5 |
 | 过了…… guòle…… | dopo (un certo tempo) | 过了几个月 | guòle jǐ ge yuè | 5 |
-| 第二年 dì èr nián | l'anno dopo | 第二年，边境上打起仗来 | Dì èr nián, biānjìng shang dǎ qǐ zhàng lái | 5 |
-| 从那以后 cóng nà yǐhòu | da allora | 从那以后，人们遇到倒霉事 | Cóng nà yǐhòu, rénmen yùdào dǎoméi shì | 5 |
-Poi, una riga ciascuno: «了 le»: «他从马上摔了下来 tā cóng mǎ shang shuāile xiàlai» (lezione 5), il fatto che manda avanti la storia. «着 zhe»: «天天骑着那匹马 tiāntiān qízhe nà pǐ mǎ» (lezione 5), lo sfondo che dura. Verbo nudo: «都来安慰他 dōu lái ānwèi tā» (lezione 5), ciò che si fa di solito o si pensa.
+| 第二年 dì èr nián | l'anno dopo | 第二年，边境上打起仗来 | dì èr nián, biānjìng shang dǎ qǐ zhàng lái | 5 |
+| 从那以后 cóng nà yǐhòu | da allora | 从那以后，人们遇到倒霉事 | cóng nà yǐhòu, rénmen yùdào dǎoméi shì | 5 |
+E poi i fatti: con «了 le» quelli che mandano avanti la storia, «他从马上摔了下来 tā cóng mǎ shang shuāile xiàlai» (lezione 5); con «着 zhe» lo sfondo che dura, «天天骑着那匹马 tiāntiān qízhe nà pǐ mǎ» (lezione 5); con il verbo nudo ciò che si fa di solito o si pensa, «都来安慰他 dōu lái ānwèi tā» (lezione 5).
 6. «幸亏 xìngkuī», «好不容易 hǎobùróngyì», «差点儿 chàdiǎnr», «差点儿没 chàdiǎnr méi», «白 bái»
 | Parola | Vale per | Esempio | Pinyin | Lezione |
 | 幸亏 xìngkuī | per fortuna | 幸亏早上我太太提醒我 | xìngkuī zǎoshang wǒ tàitai tíxǐng wǒ | 6 |
 | 好不容易 hǎobùróngyì | a gran fatica | 我好不容易才请了半天假 | wǒ hǎobùróngyì cái qǐngle bàntiān jià | 6 |
 | 差点儿 chàdiǎnr | per poco, quasi | 差点儿忘了 | chàdiǎnr wàng le | 6 |
-| 差点儿没 chàdiǎnr méi | per poco non | 我差点儿没认出自己来 | wǒ chàdiǎnr méi rènchū zìjǐ lái | 6 |
+| 差点儿没 chàdiǎnr méi | quasi non: ci si riesce, ma a stento | 我差点儿没认出自己来 | wǒ chàdiǎnr méi rènchū zìjǐ lái | 6 |
 | 白 bái | a vuoto, per niente | 白跑了一趟 | bái pǎole yí tàng | 6 |
