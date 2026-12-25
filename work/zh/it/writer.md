@@ -283,3 +283,4 @@ Report briefly: per lesson the checker output, the pinyin lines you wrote by han
 - ex2 never blanks 由于 (因为 fits) or 不少 (很多 fits), covers each new structure it can, and never blanks half a word (the 公 of 公鸡).
 - ex1 and ex2 use only words met: 生活, 钱包, 办公室 are unmet even if their characters are known, and 意见 comes first in 95.
 - An Italian line says what joins two halves: 直到上星期 + an event is "così fino alla settimana scorsa, quando ...", never "fino alla settimana scorsa ha inventato".
+- Every table of a revision has its row of headings first.

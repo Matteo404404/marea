@@ -1249,7 +1249,7 @@ Moved for an Italian, against the book: «很 hěn» before an adjective in the 
 - Characters: «由 yóu» and «油 yóu»; «雪 xuě»: the rain (雨) above; «篮 lán» with the bamboo.
 - Culture: the cobbler with his box at the gate of the compound; the QR code even there, since about 2015 (to check with a source).
 - Refs: 88 («甚至 shènzhì»), 82 («退休 tuìxiū»), 80 («维修 wéixiū»), 40 («一边 yìbiān»).
-- Pinyin by hand: «随着城市的发展，旁边的小店都关了门，只有他还留在那儿。 Suízhe chéngshì de fāzhǎn, pángbiān de xiǎodiàn dōu guānle mén, zhǐ yǒu tā hái liú zài nàr.» «他不但修鞋，还修伞、修包、配钥匙，甚至修过篮球。 Tā búdàn xiū xié, hái xiū sǎn, xiū bāo, pèi yàoshi, shènzhì xiūguo lánqiú.» «下雪的早晨，他戴着手套，一边干活，一边听京剧。 Xià xuě de zǎochen, tā dàizhe shǒutào, yìbiān gànhuó, yìbiān tīng jīngjù.» «有人建议他退休，他摇摇头：“习惯了，在家反而睡不着。” Yǒu rén jiànyì tā tuìxiū, tā yáoyao tóu: “Xíguàn le, zài jiā fǎn'ér shuìbuzháo.”»
+- Pinyin by hand: «随着城市的发展，旁边的小店都关了门，只有他还留在那儿。 Suízhe chéngshì de fāzhǎn, pángbiān de xiǎodiàn dōu guānle mén, zhǐyǒu tā hái liú zài nàr.» «他不但修鞋，还修伞、修包、配钥匙，甚至修过篮球。 Tā búdàn xiū xié, hái xiū sǎn, xiū bāo, pèi yàoshi, shènzhì xiūguo lánqiú.» «下雪的早晨，他戴着手套，一边干活，一边听京剧。 Xià xuě de zǎochen, tā dàizhe shǒutào, yìbiān gànhuó, yìbiān tīng jīngjù.» «有人建议他退休，他摇摇头：“习惯了，在家反而睡不着。” Yǒu rén jiànyì tā tuìxiū, tā yáoyao tóu: “Xíguàn le, zài jiā fǎn'ér shuìbuzháo.”»
 
 ### 93 · B2 · 10 lines · ~200 characters · 一封投诉信 Yì fēng tóusù xìn (Una lettera di reclamo)
 - Scene: Text: a formal letter to the manager of a residential compound, about a cock.
@@ -1275,7 +1275,7 @@ Moved for an Italian, against the book: «很 hěn» before an adjective in the 
 - Characters: «鹦 yīng», «鹉 wǔ», «鸡 jī», «鸭 yā»: the bird (鸟) on the right; «闻 wén» (26) once more.
 - Culture: what one hears in every metro: «请先下后上 qǐng xiān xià hòu shàng», «请站稳扶好 qǐng zhàn wěn fú hǎo».
 - Refs: 29 («换 huàn»), 79 («观众 guānzhòng»), 80 («一模一样 yìmú-yíyàng»).
-- Pinyin by hand: «各位听众，早上好！现在播送本市新闻。 Gèwèi tīngzhòng, zǎoshang hǎo! Xiànzài bōsòng běn shì xīnwén.» «根据地铁公司的消息，上星期三号线发生了一件怪事。 Gēnjù dìtiě gōngsī de xiāoxi, shàng xīngqī sān hào xiàn fāshēngle yí jiàn guàishì.» «连续三天，中心站的乘客都听到广播：“列车晚点二十分钟，请换乘公交车。” Liánxù sān tiān, zhōngxīn zhàn de chéngkè dōu tīngdào guǎngbō: “Lièchē wǎndiǎn èrshí fēnzhōng, qǐng huànchéng gōngjiāochē.”»
+- Pinyin by hand: «各位听众，早上好！现在播送本市新闻。 Gèwèi tīngzhòng, zǎoshang hǎo! Xiànzài bōsòng běn shì xīnwén.» «根据地铁公司的消息，上星期三号线发生了一件怪事。 Gēnjù dìtiě gōngsī de xiāoxi, shàngxīngqī sān hào xiàn fāshēngle yí jiàn guàishì.» «连续三天，中心站的乘客都听到广播：“列车晚点二十分钟，请换乘公交车。” Liánxù sān tiān, zhōngxīn zhàn de chéngkè dōu tīngdào guǎngbō: “Lièchē wǎndiǎn èrshí fēnzhōng, qǐng huànchéng gōngjiāochē.”»
 
 ### 95 · B2 · 10 lines · ~198 characters · 甜的还是咸的？ Tián de háishi xián de? (Dolce o salato?)
 - Scene: Text: a husband tells of the war of the breakfasts between north and south.
