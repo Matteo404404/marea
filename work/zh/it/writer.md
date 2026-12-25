@@ -177,3 +177,11 @@ Report briefly: per lesson the checker output, the pinyin lines you wrote by han
 - 个 is «个 ge» everywhere, in the brackets too; 过 after a verb is «过 guo», «过 guò» only when it is a verb (attraversare).
 - A revision ends with its last table: no closing line that sums up the week ("Questa settimana hai imparato a ...").
 - Before writing "non si dice", ask whether the form exists with another meaning (很好唱 = facile da cantare): then say so.
+
+## Rules added after week 5
+
+- Before closing, tick the block's Grammar, Notes, Sounds and Characters items one by one: each was missed somewhere (the meals and the moments of the day, «听说», the adjective after «一样», the two readings of 行 and 乐, the other words for "nonna").
+- A character note starts with the character and states the plan's explanation; «耳», 氵 and the like are claimed only where the form quoted really has them (traditional forms in a line with "tradizionale").
+- ex2 blanks only a word the Italian forces: «非常» against «很», or «在» against «正在», leave two right answers.
+- Keep a word-for-word bracket for each new structure of the lesson.
+- A sound compared with Italian must really be in the Italian word: -iao is the end of "miao", not of "ciao".
