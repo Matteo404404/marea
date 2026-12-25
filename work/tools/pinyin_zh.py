@@ -80,7 +80,7 @@ def cut(d, clause):
     out, at = [], 0
     for m in NUMERAL.finditer(clause):
         w, before = m[0], clause[:m.start()][-1:]
-        if before != "第" and (len(w) < 2 or w in NOT_NUMBERS or before and before in "统唯专单" or w[0] in "百千万亿"):
+        if before != "第" and (len(w) < 2 or w in NOT_NUMBERS or before and before in "统唯专单乱" or w[0] in "百千万亿"):
             continue
         if before == "第":
             out += zh.segment(d, clause[at:m.start() - 1]) + ["第"]
@@ -93,6 +93,9 @@ def cut(d, clause):
         before = words[-1][-1] if words else ""
         if w == "个人" and before and before in zh.COUNT or len(w) == 2 and w[0] == "不" and w[1] == before:  # yí ge rén, yào bu yào
             words += w
+            continue
+        if w == "年前" and before and before in zh.COUNT + "多几" or w == "的话" and (not clause.endswith("的话") or re.search("(?:说|讲|听|写|问)(?:过|完|出来)?$", "".join(words))):
+            words += [w[0], w[1]]  # 三百年前 sānbǎi nián qián; 他说的话 tā shuō de huà
             continue
         if w in ("来", "去") and re.fullmatch(".得[上下进出回过起]", words[-1] if words else ""):  # 看得出 来: put together below, kàndechūlai
             v = words.pop()
@@ -246,6 +249,7 @@ CASES = {
     "第一次、第二十一课。": "Dì yī cì, dì èrshíyī kè.", "王先生，小王来了。": "Wáng xiānsheng, Xiǎo Wáng lái le.", "我想看看那本书。": "Wǒ xiǎng kànkan nà běn shū.",
     "我吃完饭了，你呢？": "Wǒ chīwán fàn le, nǐ ne?", "西安很远，女儿不想去。": "Xī'ān hěn yuǎn, nǚ'ér bù xiǎng qù.", "她说：“你试试一下。”": "Tā shuō: “Nǐ shìshi yíxià.”",
     "一百个人，一千块，三百五十块。": "Yìbǎi ge rén, yìqiān kuài, sānbǎi wǔshí kuài.", "我睡着了。": "Wǒ shuìzháo le.", "外面下着大雨。": "Wàimiàn xiàzhe dàyǔ.",
+    "四百年前，他没说出来的话。": "Sìbǎi nián qián, tā méi shuō chūlai de huà.", "要是你有时间的话，就来吧。": "Yàoshi nǐ yǒu shíjiān dehuà, jiù lái ba.",
     "一个月一次，星期一去。": "Yí ge yuè yí cì, xīngqīyī qù.", "万一下雨，怎么办？": "Wànyī xià yǔ, zěnme bàn?", "不客气，对不起！": "Bú kèqi, duìbuqǐ!", "孩子们都去吃饭。": "Háizimen dōu qù chī fàn.",
     "我[不]喝[咖啡]。": "Wǒ bù hē kāfēi.", "他有2个孩子。": "Tā yǒu liǎng ge háizi.", "你有一点儿累。": "Nǐ yǒuyìdiǎnr lèi."}
 ASKED = {"还书还是借书？": "还 is", "我叫王丽。": "a name?", "这是还给你的。": "还给", "他重看了。": "重 is", "啊，是你！": "啊 is", "电话是8:30。": "how is it read"}

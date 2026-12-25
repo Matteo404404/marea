@@ -32,7 +32,11 @@ DATA = Path.home() / ".local/share/marea-chinese/chinese.sqlite"
 # The pinyin writes 不 and 一 with the tone they are said with (bú shì, yí ge, yì tiān), as the reference book does: pinyin_zh.py
 # writes by it and this file checks by it. False: the dictionary's bù and yī. Two third tones are never rewritten (nǐ hǎo).
 TONE_CHANGES = True
-NAMES = {"王大明": "Wáng Dàmíng", "豆豆": "Dòudou", "乐乐": "Lèle"}  # the course's people: "王丽": "Wáng Lì", "马可": "Mǎkě"
+NAMES = {"王大明": "Wáng Dàmíng", "豆豆": "Dòudou", "乐乐": "Lèle",  # the course's people: "王丽": "Wáng Lì", "马可": "Mǎkě"
+         # Perfectionnement: figures, places, a painting
+         "塞翁": "Sàiwēng", "曹操": "Cáo Cāo", "曹冲": "Cáo Chōng", "利玛窦": "Lì Mǎdòu", "徐光启": "Xú Guāngqǐ", "屠呦呦": "Tú Yōuyōu", "叶公": "Yè Gōng",
+         "马泰奥": "Mǎtài'ào", "里奇": "Lǐqí", "徐霞客": "Xú Xiákè", "苏东坡": "Sū Dōngpō", "张择端": "Zhāng Zéduān", "贾岛": "Jiǎ Dǎo", "秦始皇": "Qín Shǐhuáng", "范统": "Fàn Tǒng", "子涵": "Zǐhán",
+         "拙政园": "Zhuōzhèng Yuán", "李子坝": "Lǐzǐbà", "莫高窟": "Mògāokū", "保罗": "Bǎoluó", "萨尔皮": "Sà'ěrpí", "马切拉塔": "Mǎqièlātǎ", "清明上河图": "Qīngmíng Shànghé Tú"}
 # How the course writes a word when the dictionaries differ or lack it
 OK = {"这个": "zhège", "那个": "nàge", "哪个": "nǎge", "一个": "yī ge", "两个": "liǎng ge", "几个": "jǐ ge", "每个": "měi ge", "第一": "dì yī", "吃饭": "chī fàn",
       "不是": "bù shì", "不客气": "bù kèqi", "一下": "yīxià", "每周": "měi zhōu", "故宫": "Gùgōng", "亲爱的": "qīn'ài de", "马马虎虎": "mǎmahūhū",
@@ -41,7 +45,16 @@ OK = {"这个": "zhège", "那个": "nàge", "哪个": "nǎge", "一个": "yī g
       "下个星期": "xià ge xīngqī", "别看": "bié kàn", "戴帽子": "dài màozi", "最大": "zuì dà", "那天": "nà tiān", "一百万": "yībǎi wàn",
       "你真行": "nǐ zhēn xíng", "不会吧": "bù huì ba", "哪里哪里": "nǎli nǎli", "一下班": "yī xià bān", "一下楼": "yī xià lóu", "他家": "tā jiā", "她家": "tā jiā",
       "才能": "cái néng", "不可": "bùkě", "可不是": "kě bù shì", "这次": "zhè cì", "十年": "shí nián", "更好": "gèng hǎo", "中国菜": "Zhōngguó cài", "北方人": "běifāngrén",
-      "知道": "zhīdào", "不知道": "bù zhīdào", "穿着": "chuānzhe"}
+      "知道": "zhīdào", "不知道": "bù zhīdào", "穿着": "chuānzhe",
+      # the reading a text nearly always wants (明朝 the dynasty), and words the dictionaries lack or write otherwise
+      "明朝": "Míngcháo", "实在": "shízài", "切成": "qiēchéng", "编辑": "biānjí", "干干净净": "gāngānjìngjìng", "动不动": "dòngbudòng", "塞翁失马": "sàiwēng-shīmǎ",
+      "手忙脚乱": "shǒumáng-jiǎoluàn", "在家里": "zài jiā li", "城东": "chéngdōng", "丢三落四": "diūsān-làsì", "叶公好龙": "Yè Gōng hào lóng", "一五一十": "yīwǔ-yīshí", "半斤八两": "bànjīn-bāliǎng",
+      "乱七八糟": "luànqībāzāo", "窝心": "wōxīn", "学习班": "xuéxíbān",
+      # the word in the dictionary is another one: 把手 the handle, 口气 the tone of voice, 松下 the firm
+      "把手": "bǎ shǒu", "叹了口气": "tànle kǒu qì", "松下": "sōng xià", "谈谈": "tántan", "说不出来": "shuōbuchūlai", "说不出": "shuōbuchū", "说不出话来": "shuōbuchū huà lái",
+      "算了": "suàn le", "一眼": "yī yǎn", "多了一": "duōle yī", "准备好": "zhǔnbèi hǎo", "放手": "fàngshǒu", "一天天": "yī tiāntiān",
+      # measure words that paint stay apart like every measure word: yí zhèn dàyǔ, yì liǎn huáiyí
+      "一阵": "yī zhèn", "一身": "yī shēn", "一肚子": "yī dùzi", "一番": "yī fān", "一脸": "yī liǎn"}
 IN_ONE_WORD = {("虎", "hu", 1)}  # a reading that only a word above has; elsewhere the check of the words sees it (lǎohū)
 
 # ---------------------------------------------------------------- syllables
@@ -451,6 +464,8 @@ def reading(d, left, w, right):
             return "de5", bool(re.match(DEGREE, after))
         return None, False
     if w == "地":
+        if len(prev) > 3 or len(prev) == 2 and prev[0] == prev[1] or re.search(rf"一([{HAN}])一\1$", "".join(left)):
+            return "de5", False  # 平平安安地, 怦怦地, 一片一片地
         if re.search("[的这那此各]$", before) or not after:
             return "di4", True
         return ("de5", False) if len(prev) > 1 and d.kinds(prev) & {"adj", "adv", "verb"} and verb(after1) else (None, False)
@@ -535,10 +550,10 @@ def said_tone(d, chars, tones, i, start, end, word=None, at=0, then=""):
     prev, nxt = chars[i - 1] if i > start else "", chars[i + 1] if i + 1 < end else ""
     if c == "不" and prev and nxt:
         verb = d.kinds(prev) & {"verb"} and prev not in MODAL
-        whole = "".join(chars[i:i + 3]) not in ("不得了", "不得不", "不得已", "不见得") and chars[max(start, i - 2)] != "不"  # 不对不对
+        whole = "".join(chars[i:i + 3]) not in ("不得了", "不得不", "不得已", "不见得") and (i - 2 < start or chars[i - 2] not in "不说")  # 不对不对, 说长不长
         if whole and (prev == nxt or i - 2 >= start and chars[i - 2:i] == chars[i + 1:i + 3] or verb and nxt in COMPLEMENTS and len(then) < 2):
             return (5,), True  # shì bu shì, xǐhuan bu xǐhuan, kànbudǒng
-        if (verb or prev == "想") and re.match("[上下进出回过起开][来去]|清楚", "".join(chars[i + 1:i + 3])) or prev in "上下进出回过" and nxt in "来去" or verb and len(then) < 2 and nxt in "上下起开清住倒掉过":
+        if (verb or prev == "想") and re.match("[上下进出回过起开][来去]|清楚", "".join(chars[i + 1:i + 3])) or prev in "上下进出回过" and nxt in "来去" or verb and len(then) < 2 and nxt in "上下起开清住倒掉过出":
             return (5, 4, 2), False  # shuōbuchūlai
     light = word and len(word) > 1 and {r[at][1] for _, r in d.readings(word)} or set()
     if c == "不" and at and 5 in light:
@@ -732,7 +747,7 @@ def sentence(d, text, pron, whole=True):
                 yield sure, f"{w} {here(i, k)}", f"one word: {said(d, w, next(r for a, r in readings if a != 'c'))}"
     for i, k in groups:  # joined, and not one word
         w = "".join(chars[i:k])
-        if re.fullmatch(r"(.)不\1", w):
+        if re.fullmatch(r"(.)不\1", w) and w not in OK:  # 动不动 is a word
             yield True, f"{w} {here(i, k)}", "apart: shì bu shì"
         elif k - i > 1 and "o" in d.get(w) and any(g == " " for *_, g, _ in d.readings(w)[0][1]):
             yield True, f"{w} {here(i, k)}", f"apart: {said(d, w, d.readings(w)[0][1])}"
@@ -803,7 +818,7 @@ def characters(d, text, quoted=False):
 FOR_ONE_KIND = set("本张条只把件辆座棵匹头支朵台架艘位名间栋幢颗粒顶盏幅扇封份篇首部册枝根家所口")
 
 
-ALSO = {"口人", "家人", "幅地图", "枝花"}  # right, and in neither dictionary's list
+ALSO = {"口人", "家人", "幅地图", "枝花", "张账单", "杆秤", "条理由", "片沙漠", "座佛像", "段城墙", "道墙", "件作品", "只闹钟", "根绳子"}  # right, and in neither dictionary's list
 
 
 def measures(d, text):
@@ -815,14 +830,14 @@ def measures(d, text):
 
 
 SHOWN_WRONG = re.compile(r"(?:\b(?:non|mai|no|né|errore|sbagliat[oaie]|invece di|anziché)\b|[*✗])[^«»|.;]{0,25}$", re.I)
-RUN = re.compile(rf"[{HAN}〇](?:[{HAN}〇A-Za-z0-9，。？！、：；…“”《》（）]*[{HAN}〇？！。…”》）])?")
-AFTER = re.compile(rf"(?:»|\*+)?(?: \| | ?\(| ?[,=:] ?| )(?:«|\*+)?([{LETTER}…][{LETTER}'’ ,.?!…-]*)")
+RUN = re.compile(rf"[{HAN}〇](?:[{HAN}〇A-Za-z0-9，。？！、：；…—·“”‘’《》（）]*[{HAN}〇？！。…”’》）])?")
+AFTER = re.compile(rf"(?:»|\*+)?(?: \| | ?\(| ?[,=:] ?| )(?:«|\*+)?([{LETTER}…][{LETTER}'‘’–—“”:; ,.?!…-]*)")
 NOT_ITALIAN = re.compile("[āáǎēěīíǐōǒūúǔǖǘǚǜ]")
 
 
 def notes(d, text):
     """The runs of Chinese in a line of a note, each with the pinyin after it, when there is one."""
-    old_forms = "tradizional" in text.lower()  # a note on the traditional characters shows some
+    old_forms = re.search("tradi[tz]ional", text.lower())  # a note on the traditional characters shows some
     end = None
     for m in RUN.finditer(text):
         # 我, 你, 他 wǒ, nǐ, tā: the pinyin after the last one may be that of them all
