@@ -173,3 +173,11 @@ Report briefly: per lesson the checker output, the pinyin lines you wrote by han
 - 奶奶, 阿姨, 大爷 said to a stranger are "signora", "signore" with Lei, never "nonna" (lesson 14); 老板 to a seller is "scusi" (lesson 13, "titolare"). 老吴 is one name through the lesson: "il vecchio Wu", not also "Lao Wu" (lesson 9).
 - No sentence on how the lesson is made ("una riga ciascuno", "non stanno in nessuna battuta"): a section is headed by its forms (lesson 14). A note says nothing twice only to be longer (lesson 11: "è il frigo che manda il messaggio").
 - At least three blanks of ex2 are the lesson's own step: a [没] of the first course is not (lesson 8).
+
+## Rules added after week 3
+
+- A blank of ex2 is the lesson's own form and only it fits: not 而是 where 是 also works, not 一向 where 一直 does, never a word printed again in the same sentence (lessons 15, 20, 钓 …… 钓到); a lesson on prepositions blanks its prepositions (lesson 18 had 香 and 人口 and none of 靠着, 朝着).
+- An exercise needs a situation that holds together: not words forced into the frame (lesson 19, 早点儿回家，以便先做晚饭; 以免下雨的时候屋里湿了; lesson 17, 担心万一).
+- Say what a word does in this sentence, not in general: 据 stands before the source (lesson 15), 都 in 脸都红了 is "perfino", not "tutto" (lesson 16), 连牛都拉得起来 is what the rope can lift, not the rope (lesson 17).
+- 您 in the text is "Lei" with a capital in every Italian line, pronouns too (La tiriamo, non Le ho): lesson 17.
+- Every "explained" clause and every chosen subject of the block reaches a note; merge two points on neighbouring lines to make room (lessons 17, 19, 20: 到底, 为此, 可是).
