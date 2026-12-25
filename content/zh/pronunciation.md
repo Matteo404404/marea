@@ -204,7 +204,7 @@ A Pechino e nel nord molte parole finiscono con 儿, che si scrive come un
 carattere ma non fa sillaba: la vocale prima si chiude piegando indietro la punta
 della lingua. 哪儿 nǎr (dove), 这儿 zhèr (qui), 花儿 huār (fiore). La n davanti
 non si sente più: 一点儿 yìdiǎnr (un po') si dice come «diar», 玩儿 wánr
-(divertirsi) come «uar». Nel sud e a Taiwan si usano le forme senza: 哪里 nǎli,
+(divertirsi) come «uar». Nel sud e a Taiwan si usano le forme senza: 哪里 nǎlǐ,
 一点 yìdiǎn.
 
 ### Dove finisce la sillaba

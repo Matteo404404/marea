@@ -162,6 +162,7 @@ const BUILTIN: &[&str] = &[
     include_str!("../content/de/appendix-foundation.it.txt"),
     include_str!("../content/de/appendix-perfectionnement.it.txt"),
     include_str!("../content/de/appendix-mastery.it.txt"),
+    include_str!("../content/zh/appendix-foundation.it.txt"),
 ];
 
 pub fn builtin() -> Vec<Appendix> {
@@ -375,7 +376,7 @@ impl App {
                 .collect(),
         };
         rows.retain(|(l, r, ls)| (all || ls.iter().any(|&n| studied(n))) && (q.is_empty() || fold(l).contains(&q) || fold(r).contains(&q)));
-        rows.sort_by_key(|(l, _, _)| fold(l));
+        rows.sort_by_key(|(l, _, _)| sort_key(l));
         let total = match st.tab {
             4 => a.index.len(),
             5 => a.words.len(),
@@ -532,9 +533,26 @@ impl App {
     }
 }
 
+/// What a row is sorted by: a Chinese entry by the pinyin beside it, since the
+/// characters have no alphabetical order.
+fn sort_key(s: &str) -> String {
+    let s = fold(s);
+    let chinese = s.chars().find(|c| c.is_alphanumeric()).is_some_and(crate::practice::is_cjk);
+    let start = if chinese { s.find(|c: char| c.is_ascii_alphabetic()).unwrap_or(0) } else { 0 };
+    s[start..].to_string()
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn chinese_entries_sort_by_their_pinyin() {
+        let mut v = ["炸 zhá", "爱 ài", "«把 bǎ»: spostare", "饿 è"];
+        v.sort_by_key(|s| sort_key(s));
+        assert_eq!(v, ["爱 ài", "«把 bǎ»: spostare", "饿 è", "炸 zhá"]);
+        assert_eq!(sort_key("«Über» di"), fold("«Über» di"));
+    }
 
     #[test]
     fn parses_every_section() {

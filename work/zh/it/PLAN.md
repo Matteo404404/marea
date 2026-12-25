@@ -58,6 +58,8 @@ From /home/plugga404/Documents/VS_files/personal/projects/marea:
 
 ## Foundation (to v1.21.1)
 
+Done 2026-12-25: 100 lessons, the book (work/zh/it/book-prompt.md), v1.21.1. Tools written on the way: quote_zh.py (missing pinyin in notes and tables), table_zh.py (a table's example stands in the lesson it cites), joins_zh.py (one word, one spelling through the course). Setup C: work/zh/it/setup-c-prompt.md.
+
 1. Per week: Haiku writes the new files from the plan's blocks; Sonnet reviews by REVIEW.md and adds "Rules added after week N" to writer.md; the gate: pinyin_zh.py `--write`, `marea --check` "ok, 1 lessons" for every file, check_zh.py and plan_zh.py print nothing, the Italian leak regex; one Sonnet fix if it fails; then commit and push.
 2. The coordinator checks every week (work/HANDOFF.md, "My job each week"), starting from `work/tools/addbase/week.sh zh-it foundation N` (HSK=5 in front from week 9):
    - **every Chinese sentence of the exercises, notes and tables** for what no tool sees (REVIEW.md, point 2): order, 他 / 她, 得 for 的, the right one of two readings, whether a Chinese would say it. The review log must have the line with the count for each lesson;
