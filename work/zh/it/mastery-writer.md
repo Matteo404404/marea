@@ -326,3 +326,11 @@ The faults that came back there week after week. Tick each one before you finish
 - One character keeps one form of address through a scene: the doctor says 您 to every patient (lesson 66).
 - The animal of a fable has in Italian the gender of its Italian name: il corvo, lui, also when the Chinese writes 她 (lesson 64).
 - Quotes inside an Italian quote are single: "mi chiamo 'míngrìhuánghuā'" (lesson 66).
+
+## Rules added after week 11
+
+- A word of a [blank] stands nowhere else in ex1 or ex2, not even as a small word: 唯独, 样样, 因为 were printed in ex1 and blanked in ex2, and 把 stood in three sentences (lessons 73, 75).
+- task.it keeps the time, the length and the secret of the plan: it does not say who the culprit is, and a model that contradicts its task is corrected (lesson 73 "chi ha messo il caffè", 71 五十分钟 against "cinque minuti").
+- A tale keeps one tense from the first Italian line to the last, and 人家, 他 are traced to their person before they are translated: 人家女儿 is the seller's daughter (lessons 72, 74, 76).
+- A note counts what it says it counts and says only what the block's step needs: three «把», not four; 限购 is the verb "limitare"; a memory aid uses the parts that the simplified character has (lessons 71, 73, 74, 75).
+- Tick Grammar and Notes item by item before finishing: «流水句», quotation marks as distance, the subjects of the train and of 就着, the grandmother's hen as a hen (lessons 72, 74).
