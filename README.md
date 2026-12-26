@@ -109,8 +109,10 @@ grammar, an index and the expressions). Mandarin (Putonghua, simplified
 characters) for Italian speakers has Foundation complete since v1.21.1 (100
 lessons from A1 to B2, more than a thousand characters, with the pinyin of
 every sentence and translations and notes in Italian, an introduction, and an
-appendix with the grammar, an index, the words and the expressions); an answer
-may be typed in characters or in pinyin. French of
+appendix with the grammar, an index, the words and the expressions) and, since
+v1.21.2, Perfectionnement complete (70 lessons from B2 to C1 and an appendix
+with the grammar, an index and the expressions); an answer may be typed in
+characters or in pinyin. French of
 France for Spanish speakers has Foundation complete (100 lessons with
 translations and notes in Spanish, figured pronunciation respelled for Spanish
 readers, an introduction and an appendix with the grammar, a grammar index,

@@ -69,3 +69,11 @@ Done 2026-12-25: 100 lessons, the book (work/zh/it/book-prompt.md), v1.21.1. Too
    - the facts the plan marks "to check with a source" (`grep -n "to check with a source" work/zh/it/foundation.md`).
 3. Merge: `python3 -I work/tools/merge_stage.py . zh foundation --from work/zh/it/foundation --write`, then `cargo test --release --locked`.
 4. Book and release as for German (work/de/it/PLAN.md, "Foundation", 4 and 5).
+
+## Perfectionnement (to v1.21.2)
+
+Done 2026-12-26: 70 lessons (weeks of perf-writer.md, rules added after each), the book (work/zh/it/book-prompt-perfectionnement.md, without a word list: the app shows one only for Foundation), v1.21.2. joins_zh.py now takes several folders: a word is joined or apart in the same way in all the courses.
+
+## Mastery (to v1.22.0)
+
+Running since 2026-12-26: plan mastery.md, brief mastery-writer.md (with the rules carried over from Perfectionnement), review mastery-review.md, guard stage "zh-it mastery". To hear when a week is done: `work/tools/addbase/watch.sh zh-it-mastery zh-it.json`. Then the book, the cohesion audit of the three courses (work/de/it/cohesion-prompt.md is the model) and the release. A native reader is most needed for lessons 50–54, 58, 79, 81, 83, 86, 87, 90.

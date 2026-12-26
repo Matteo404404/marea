@@ -6,7 +6,12 @@ index (MEMORY.md is loaded automatically) and only the files named below.
 ## Where things stand
 
 - Repo: /home/plugga404/Documents/VS_files/personal/projects/marea (GitHub Matteo404404/marea, branch main).
-- Last release: **v1.21.1** (2026-12-25): Italian→Chinese Foundation, 100 lessons written from scratch (the whole Chinese of every dialogue in
+- Last release: **v1.21.2** (2026-12-26): Italian→Chinese Perfectionnement, 70 lessons written from scratch (plan
+  work/zh/it/perfectionnement.md by Opus, Haiku per week, Sonnet review, every lesson read and corrected by the coordinator, the facts
+  looked up) and the Italian book content/zh/appendix-perfectionnement.it.txt (55 grammar chapters, 1086 table rows, 163 index topics,
+  237 expressions, every example checked by script against its lesson). About 1500 characters in the two courses together. No native
+  reader has seen the Chinese.
+- v1.21.1 (2026-12-25): Italian→Chinese Foundation, 100 lessons written from scratch (the whole Chinese of every dialogue in
   the plan work/zh/it/foundation.md by Opus, Haiku per week, Sonnet review, every lesson read and corrected by the coordinator) and the
   Italian book content/zh/appendix-foundation.it.txt (51 grammar chapters, 166 index topics, 1408 words, 179 phrases). 1062 characters in
   dialogues and exercises. The book's words sort by pinyin (sort_key in src/appendix.rs). No native reader has seen the Chinese; the one
@@ -18,8 +23,9 @@ index (MEMORY.md is loaded automatically) and only the files named below.
   Terms fixed by the audit: "prima / seconda posizione", "frase secondaria", "nome debole", "piuccheperfetto", names of tenses in «» in the
   notes, polite "Lei" with the capital only as a stand-alone pronoun. No native reader has seen the regional sentences of Mastery 50–54.
 - **Running: Italian→Chinese** (user, 2026-12-25: "fai tutto", full auto to v1.22.0, then wait for the user's OK before a new pair). Plan,
-  decisions and commands: work/zh/it/PLAN.md; setup in 3f. Foundation done; next the plan of Perfectionnement (work/zh/it/setup-c-prompt.md,
-  Opus), read by the coordinator before the runner starts with guard stage "zh-it perfectionnement".
+  decisions and commands: work/zh/it/PLAN.md; setup in 3f. Foundation and Perfectionnement done; Mastery is
+  running (guard stage "zh-it mastery", plan work/zh/it/mastery.md read by the coordinator), then its book, the Sonnet cohesion audit
+  of the three courses and v1.22.0.
 - v1.20.3 (2026-12-23): Italian→German Perfectionnement, 70 lessons and the Italian book (54 grammar chapters, 686 table rows, 153 index
   topics, 222 expressions).
 - v1.20.2 (2026-12-23): Italian→German Foundation, 100 lessons and the Italian book (41 grammar sections, 146 index topics, 1172 words,
