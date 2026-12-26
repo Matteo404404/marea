@@ -291,3 +291,11 @@ The faults that came back there week after week. Tick each one before you finish
 - An answer after a silence is written "...Sono io": no space after the three dots (lessons 43, 46).
 - A memory aid or a list of characters uses only characters of this lesson (lesson 44).
 - The person of a lesson keeps the same sex in the lines and in the notes: 翁教授 is la professoressa (lesson 46).
+
+## Rules added after week 8
+
+- A regional or running word needs one odd Italian word that works in every line that takes it up (整 "combinare", 埋汰 "zozzo", 唠嗑 "ciacolare"), and a mixed-dialect last line keeps the plan's mixed Italian; a pun on sound is shown in pinyin, 歌 "gē" / 鸽 "gēzi" (lessons 50, 56).
+- Every clause of Grammar and every subject of Notes is ticked off one by one: the dialect's words were quoted and half of them never explained (啥, 老, 吃咖啡, 侬, 跟你看我不一样, 凤爪; lessons 50, 52, 53).
+- A note says who speaks and what happens only after counting the lines: the zoo joke is Lin's, not Zhang's; the tea goes into the wife's bowl; a table that 果然 stops wobbling was never "feared" (lessons 51, 53, 54).
+- An idiom or a verb in an exercise keeps its own object and a possible situation: 一丝不乱 is hair, not chopsticks; nobody leans on a stick with strong legs or orders "a seat" (lessons 52, 53, 54).
+
