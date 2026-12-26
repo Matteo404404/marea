@@ -321,3 +321,8 @@ The faults that came back there week after week. Tick each one before you finish
 - A chain or a pun on sound shows the pinyin in every Italian line of the chain, and in the Italian of the model: translating the senses alone leaves nothing chained (lesson 70).
 - Who is the subject of a report in code is checked: «刚接完一个电话» is the boss, not the speaker, and «自己开个小店» is the grandson's own shop (lessons 65, 69).
 - A note on a character says where the part really is (the dot of «兔» is at the bottom right) and one «Per ricordarlo» makes sense alone; one character note a lesson, not two or three (lessons 64, 65, 67, 68).
+- 街上 jiē shang, 这条路上 zhè tiáo lù shang, “……”里的话 li de huà: the place word after a noun is apart and without a tone (lessons 66, 68).
+- 闷热 mēnrè, 火上加油 huǒshàngjiāyóu, 记得住 jìdezhù also when it is the blank; 不管 "not to care" is bù guǎn, "no matter" bùguǎn (lessons 65, 68, 69, 70).
+- One character keeps one form of address through a scene: the doctor says 您 to every patient (lesson 66).
+- The animal of a fable has in Italian the gender of its Italian name: il corvo, lui, also when the Chinese writes 她 (lesson 64).
+- Quotes inside an Italian quote are single: "mi chiamo 'míngrìhuánghuā'" (lesson 66).

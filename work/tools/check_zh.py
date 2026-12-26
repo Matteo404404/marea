@@ -65,7 +65,7 @@ OK = {"这个": "zhège", "那个": "nàge", "哪个": "nǎge", "一个": "yī g
       "乱七八糟": "luànqībāzāo", "窝心": "wōxīn", "学习班": "xuéxíbān",
       # the word in the dictionary is another one: 把手 the handle, 口气 the tone of voice, 松下 the firm
       "把手": "bǎ shǒu", "叹了口气": "tànle kǒu qì", "松下": "sōng xià", "谈谈": "tántan", "说不出来": "shuōbuchūlai", "说不出": "shuōbuchū", "说不出话来": "shuōbuchū huà lái",
-      "算了": "suàn le", "一眼": "yī yǎn", "多了一": "duōle yī", "准备好": "zhǔnbèi hǎo", "放手": "fàngshǒu", "一天天": "yī tiāntiān",
+      "算了": "suàn le", "算了一": "suànle yī", "一眼": "yī yǎn", "多了一": "duōle yī", "准备好": "zhǔnbèi hǎo", "放手": "fàngshǒu", "一天天": "yī tiāntiān",
       # measure words that paint stay apart like every measure word: yí zhèn dàyǔ, yì liǎn huáiyí
       # Mastery
       "干饭": "gànfàn", "转发": "zhuǎnfā", "涨停": "zhǎngtíng", "摇摇头": "yáoyao tóu", "起不来": "qǐbulái", "儿臣": "érchén", "倒垃圾": "dào lājī", "家人们": "jiārénmen",
