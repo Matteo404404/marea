@@ -275,3 +275,7 @@ The faults that came back there week after week. Tick each one before you finish
 - "本台", "我方" are the speaker's own ("questo ufficio", "la scrivente"); "codesto" is only the addressee's (贵台) (lesson 40).
 - A reporter, a teacher or a lawyer keeps the gender of `voices:` in the task's Italian too: "la giornalista" (lesson 37).
 - A note says nothing that sounds like an explanation and is none ("la frase arriva a un punto, e lì si ferma"): say what the word does, or cut (lessons 36, 38, 39, 40).
+- 归个人所有 gèrén suǒyǒu, 大笑 dàxiào, 洗车费 xǐchēfèi, 从……上看 cóng…… shang kàn, 这条路上 zhè tiáo lù shang (lessons 36, 37, 40, 41).
+- 过年再说 is "se ne riparla a Capodanno", never "dopo" (lesson 39). 面条 is "noodles" everywhere, never "spaghetti" (lesson 42).
+- 老 + surname is "il vecchio Hao", "il vecchio Yin", never "Lao Hao" (lessons 35, 42).
+- A clause of a contract or of a ruling must be true to what the Chinese measures: 以……为准 names the thing that decides (lesson 38).
