@@ -360,3 +360,11 @@ The faults that came back there week after week. Tick each one before you finish
 - 试一试 shì yi shì; 一刻钟 yí kè zhōng; 坐下 zuòxia; 穿不进去 chuānbujìnqu; 上大学 shàng dàxué (lessons 85, 86, 87, 88).
 - A high-school 老师 is "il professore", a primary-school one "il maestro" (lesson 88).
 - When a task's model has a pun, the Italian needs one that works too: 长生……虫 "avrà per sempre..." / "... i vermi" (lesson 91).
+
+## Rules added after week 14
+
+- A note on a character, a structure or a fact is checked against the very form: 琴 is a given name, not a surname; 夸 has 大 on top and no 口, 辞 has 辛 on the right; a glass pane is replaced while the window stays (lessons 92, 93, 94, 97).
+- An exercise has fifteen characters counted and one answer: 带着 and 怀着, 没有吵架 and 没有吵成, 注意身体 and 保重身体 all fit their Italian, so blank another word (lessons 92, 93, 95, 97).
+- The Italian takes the right person and sense of a line: 你又辣又苦了 is said to the boy ("amaro"), 跑得远 is far off key, not "from far away", 第一个音 is a sound, not a syllable, 有点儿甜 is not "troppo dolce" (lessons 92–95).
+- Every subject of Grammar and Notes of the block reaches a note, the revision's too: the diary by the hour, the hot tea, 够了，够了 twice, the daughter at the door (lessons 92, 94, 98).
+- A polite refusal is not glossed by its words: the «够了，够了» that loses the plate is "insist a little", not "I want no more" (lesson 98).
