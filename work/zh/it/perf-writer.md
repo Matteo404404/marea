@@ -203,3 +203,6 @@ Report briefly: per lesson the checker output, the pinyin lines you wrote by han
 - A part of a character is where the simplified form has it, and a claim about who is subject is checked on the line: 瓦 is under 瓷, 今天 is not the subject of 我不是少了一个女儿 (lessons 29, 32).
 - A column or item the block's Sections name is in the table: "place in the sentence", 三来, «那顶谁也不敢再提的帽子» (lessons 34, 35).
 - One Italian name for one thing through title, lines and notes (帽子 "cappello", not also "berretto"), and 字 is "carattere", never "lettera" (lessons 32, 34).
+- After the Italian of a joke, ask who it is about: 多了一个跟我一起洗碗的人 is the son-in-law, "una persona in più", never "ne ho guadagnata una", a daughter (lesson 29).
+- 不错 búcuò is "not bad"; "without a mistake" is 一个字也没错 (lesson 33).
+- A noun that comes back as 那本书 is one book from its first line: "un libro", not "i libri" (lesson 33); dates in a note go in order of time.
