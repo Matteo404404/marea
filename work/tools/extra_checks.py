@@ -4,6 +4,7 @@ usage: python3 -I extra_checks.py <file>...
 - Latin: the pron line without macrons equals the sentence; the sentence has no macrons.
 - Chinese: pron has tone marks; the sentence has Han characters.
 - Any: a lesson title repeated in the same course; a dialogue line repeated in another lesson.
+- Any: an it: line printed again, nearly the same, under one of the next two sentences: lines that slipped down.
 - Any: a * without its pair; the plan's label "F:" left in a note.
 - German and Chinese for Italians: an empty line before section 1 of a revision. No «» in an it: line, "..." there.
 - German for Italians: the three grammar terms the course does not use (desinenza, trapassato, dieresi).
@@ -15,6 +16,7 @@ import re
 import sys
 import unicodedata
 from collections import defaultdict
+from difflib import SequenceMatcher
 
 MACRON = str.maketrans("āēīōūȳĀĒĪŌŪȲ", "aeiouyAEIOUY")
 
@@ -132,6 +134,12 @@ for at, num, stage, b in blocks:
     problems += [f"{at}: {r}" for r in references(num, stage, b, lessons)]
     if at.split()[1] in ("de", "zh") and re.search(r"(?m)^kind: revision", b) and re.search(r"(?m)^notes\.it:\n.+\n1\. ", b):
         problems.append(f"{at}: no empty line between the opening sentence and section 1")
+    pairs = re.findall(r"(?m)^- (.+)\n(?:  (?!it:).*\n)*  it: (.+)$", b)
+    alike = lambda x, y: SequenceMatcher(None, x, y).ratio()
+    for i, (s, it) in enumerate(pairs):
+        for s2, it2 in pairs[i + 1:i + 3]:
+            if len(it) > 25 and alike(it, it2) > .85 and alike(s, s2) < .5:
+                problems.append(f"{at}: the Italian of the line before is printed again: {it2[:80]}")
     part = ""
     for l in b.splitlines():  # an unclosed * prints the stress sign itself, and the wrong syllable in bold
         part = l if re.match(r"[a-z]", l) else part

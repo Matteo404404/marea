@@ -356,3 +356,7 @@ The faults that came back there week after week. Tick each one before you finish
 - A note never repeats the plan's instruction or the making of the course ("si dice una volta sola", "tre esempi bastano", "è un fatto sicuro", "verificato il …"), and checks who says a polite word: «光临» is the host's, the last line of 89 is the mother's (lessons 86, 87, 88, 89).
 - A pun carried by the Italian stays whole through the lesson: "umile" in the quotation, "umido" in the last line; 犬子 keeps a dog in every line that leads to 真犬 (lessons 89, 90).
 - A table column headed "nel parlato" holds the spoken equivalent of that row, not a nearby line of the text: «别推门» is not «请勿倚靠车门» (lesson 91).
+- After correcting the Italian of a dialogue, read every pair again, Chinese and Italian side by side: in lesson 87 eight lines had slipped down by one, two were printed twice and the last joke was lost.
+- 试一试 shì yi shì; 一刻钟 yí kè zhōng; 坐下 zuòxia; 穿不进去 chuānbujìnqu; 上大学 shàng dàxué (lessons 85, 86, 87, 88).
+- A high-school 老师 is "il professore", a primary-school one "il maestro" (lesson 88).
+- When a task's model has a pun, the Italian needs one that works too: 长生……虫 "avrà per sempre..." / "... i vermi" (lesson 91).
