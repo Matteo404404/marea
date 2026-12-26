@@ -287,3 +287,7 @@ The faults that came back there week after week. Tick each one before you finish
 - A character memory aid is checked part by part: 瓜 has the hook inside and 爪 has not; 玫瑰 have 王, not 木; 把 puts the object, not the subject, before the verb (lessons 45, 47, 48).
 - No note repeats the plan's instruction to the writer ("Cultura:", "non ha fonte", "si dice che lui la usa, mai che l'ha inventata"): write the fact itself, only as sure as the block has it (lessons 45, 47, 48).
 - The column "Nel parlato" or "forma parlata" of a revision table holds Chinese, the Italian sense has its own column; and a table has a row for every item of its section, one from each lesson (49: no example row, no title and no thanks of a paper).
+- The checker's last list of wk.sh ("line of N") shows pinyin that a note writes otherwise than the line it quotes: make the note follow the line (lessons 22, 30, 38, 47, 48).
+- An answer after a silence is written "...Sono io": no space after the three dots (lessons 43, 46).
+- A memory aid or a list of characters uses only characters of this lesson (lesson 44).
+- The person of a lesson keeps the same sex in the lines and in the notes: 翁教授 is la professoressa (lesson 46).
