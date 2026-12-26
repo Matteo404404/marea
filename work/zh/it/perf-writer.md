@@ -244,3 +244,6 @@ Report briefly: per lesson the checker output, the pinyin lines you wrote by han
 - An exercise needs a reason for both halves: not 这篇文章写得不错，可惜作者灰心了, not 听了三遍，白听了 with nothing missed, not 老板说了很多好话 (lesson 59).
 - "Fondamenti, lezione N" means that sense too: 粉丝 in lesson 90 is vermicelli, 通过 in 94 is "per mezzo di", 至于 in lesson 8 is "quanto a", 把 is explained from 61 (lessons 58–61).
 - A word of an exercise made of met characters can still be unmet (香味, 俩, 回国): run plan_zh.py before finishing (week 9).
+- 唯独 leaves out one thing, not one person: "una cosa sola non sapeva fare", never "soltanto lui non sapeva" (lesson 57).
+- 越来越 is yuè lái yuè, 每天 měi tiān, 一整天 yì zhěngtiān, everywhere (lessons 41, 57, 62).
+- After "dovunque" and "tanto vale che" the Italian verb is a subjunctive with its subject: "dovunque tu vada", "che tu la dica" (lessons 60, 61).

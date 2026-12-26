@@ -593,7 +593,7 @@ Throughout: «你 nǐ» = tu, «您 nín» = Lei. The app's voice cannot say xio
 - Notes: «你问她，是什么意思？ Nǐ wèn tā, shì shénme yìsi?»: in the same sentence two senses; «可不是那个意思 kě bú shì nàge yìsi» with emphatic «可 kě»; the etiquette of the gift: refuse twice, accept at the third; «她也是这个意思 tā yě shì zhège yìsi»; the eighth note is the list of the senses of «意思 yìsi».
 - Characters: «意 yì» = sound 音 over heart 心; «思 sī» = field 田 over heart.
 - Refs: Fondamenti 34 («邻居 línjū»), 41 («意思 yìsi», «不好意思 bù hǎoyìsi»), 45 («帮忙 bāngmáng»), 49 («有意思 yǒu yìsi»), 69 («茶叶 cháyè»).
-- Pinyin by hand: «王姐，上次搬家，您连搬带扫，帮我忙了一整天，这是我的一点儿意思。 Wáng jiě, shàng cì bānjiā, nín lián bān dài sǎo, bāng wǒ mángle yì zhěng tiān, zhè shì wǒ de yìdiǎnr yìsi.» «邻居之间，说来说去都是“谢谢”，多没意思！拿回去。 Línjū zhījiān, shuō lái shuō qù dōu shì “xièxie”, duō méi yìsi! Ná huíqu.» «没有别的意思？那你站在门口看来看去，看什么呢？ Méiyǒu biéde yìsi? Nà nǐ zhàn zài ménkǒu kàn lái kàn qù, kàn shénme ne?» «我的意思是……这个意思嘛……我不太好意思说。 Wǒ de yìsi shì…… Zhège yìsi ma…… Wǒ bú tài hǎoyìsi shuō.»
+- Pinyin by hand: «王姐，上次搬家，您连搬带扫，帮我忙了一整天，这是我的一点儿意思。 Wáng jiě, shàng cì bānjiā, nín lián bān dài sǎo, bāng wǒ mángle yì zhěngtiān, zhè shì wǒ de yìdiǎnr yìsi.» «邻居之间，说来说去都是“谢谢”，多没意思！拿回去。 Línjū zhījiān, shuō lái shuō qù dōu shì “xièxie”, duō méi yìsi! Ná huíqu.» «没有别的意思？那你站在门口看来看去，看什么呢？ Méiyǒu biéde yìsi? Nà nǐ zhàn zài ménkǒu kàn lái kàn qù, kàn shénme ne?» «我的意思是……这个意思嘛……我不太好意思说。 Wǒ de yìsi shì…… Zhège yìsi ma…… Wǒ bú tài hǎoyìsi shuō.»
 
 ### 42 · B2 · revision · 16 lines · ~248 characters · 复习 Fùxí (Ripasso)
 - Scene: Dialogue in the kitchen: a boy hands his mother a formal application for a dog; the family council has already had one.
@@ -797,7 +797,7 @@ Throughout: «你 nǐ» = tu, «您 nín» = Lei. The app's voice cannot say xio
 - Refs: Fondamenti 38 («如果 rúguǒ»), 55 («南方 nánfāng»), 68 («被 bèi»), 88 («其中 qízhōng»), 97 («千万 qiānwàn»).
 - Pinyin by hand: «如果要在中国古人里选一位饭友，很多人会选苏东坡。 Rúguǒ yào zài Zhōngguó gǔrén li xuǎn yí wèi fànyǒu, hěn duō rén huì xuǎn Sū Dōngpō.» «第一站是黄州。钱不够花，他便在城东的山坡上种地，从此自称“东坡”。 Dì yī zhàn shì Huángzhōu. Qián búgòu huā, tā biàn zài chéngdōng de shānpō shang zhòng dì, cóngcǐ zìchēng “Dōngpō”.» «于是他写下了自己的做法：少放水，小火慢慢煮，“火候足时他自美”。 Yúshì tā xiěxiàle zìjǐ de zuòfǎ: shǎo fàng shuǐ, xiǎo huǒ mànmàn zhǔ, “huǒhou zú shí tā zì měi”.» «第二站是惠州，大家都为他难过，他却爱上了荔枝，说要是每天能吃三百颗，愿意一辈子做南方人。 Dì èr zhàn shì Huìzhōu, dàjiā dōu wèi tā nánguò, tā què àishàngle lìzhī, shuō yàoshi měi tiān néng chī sānbǎi kē, yuànyì yíbèizi zuò nánfāngrén.» «在那里，他吃到了烤生蚝，马上叮嘱儿子：“千万别说出去！要是让北方的大官们知道了，都会来跟我抢的。” Zài nàli, tā chī dàole kǎo shēngháo, mǎshàng dīngzhǔ érzi: “Qiānwàn bié shuō chūqu! Yàoshi ràng běifāng de dàguānmen zhīdào le, dōu huì lái gēn wǒ qiǎng de.”»
 
-### 58 · C1 · dialogue · 17 lines · ~280 characters · 吃了吗，您？ Chī le ma, nín? (Mangiato, signora?)
+### 58 · C1 · dialogue · 17 lines · ~280 characters · 吃了吗，您？ Chī le ma, nín? (Ha mangiato?)
 - Scene: Dialogue in the courtyard of a Beijing block, dog on the lead: two neighbours speak with the tail of the sentence first.
 - Voices: f (who goes out with a lunch box) and m (the man with the dog): f opens and ends.
 - Dialogue: «吃了吗，您？» «吃了，刚吃完，炸酱面。遛狗呢，您这是？» «可不是嘛，刚下楼。天儿真好，今儿，一点儿风都没有。» «好什么呀，热死了都。您家那位呢？怎么没一块儿出来？» «别提了，住院了，上礼拜。» «哟！怎么了这是？前两天我还看见他来着，在楼下下棋。» «跟楼上的老冯比吃饺子来着，一口气吃了六十个。» «六十个？！我的天！赢了没有？» «赢是赢了，赢了一盒胃药。» «至于吗，就为了一盒药！他这个人啊，就是爱面子。» «谁说不是呢！我不过就说了他一句罢了，还不高兴了，跟我。» «男人嘛，都这样。现在好点儿了吧，他？» «好多了，都能下地走路了。昨天还问我来着：“晚上吃什么？”» «得，没事儿了！只要还惦记着吃，就死不了。» «您忙您的吧，我得给他送饭去，医院里的饭，他吃不惯，说一点儿味儿都没有。» «送的什么呀，闻着这么香？我这刚吃完，又饿了都。» «饺子呗，还能是什么！»
@@ -856,7 +856,7 @@ Throughout: «你 nǐ» = tu, «您 nín» = Lei. The app's voice cannot say xio
 - Notes: «看了一眼 kànle yì yǎn»; «对猫毛过敏 duì māo máo guòmǐn» with «对 duì»; the comedy of who owns whom: «养了他五年 yǎngle tā wǔ nián»; «“谢谢你” “xièxie nǐ”» for the dead mouse; «直 + verb».
 - Characters: «爪 zhuǎ», «抓 zhuā», «爬 pá»: the claw; «鼠 shǔ» with its teeth and tail.
 - Refs: Fondamenti 31 («感冒 gǎnmào»), 33 («猫 māo»), 47 («沙发 shāfā»), 60 («越……越…… yuè…… yuè……»), 64 («终于 zhōngyú»), 83 («不得不 bùdébù»).
-- Pinyin by hand: «她越躲我，我越忍不住要坐在她腿上：我们猫，最懂得关心人。 Tā yuè duǒ wǒ, wǒ yuè rěnbuzhù yào zuò zài tā tuǐ shang: wǒmen māo, zuì dǒngde guānxīn rén.» «星期三。两条腿的在电脑前坐了一整天，仿佛在跟那个发光的盒子吵架。 Xīngqīsān. Liǎng tiáo tuǐ de zài diànnǎo qián zuòle yì zhěng tiān, fǎngfú zài gēn nàge fāguāng de hézi chǎojià.» «我不由得同情他，便在键盘上走了一圈，帮他写了三行，他居然全部删掉了。 Wǒ bùyóude tóngqíng tā, biàn zài jiànpán shang zǒule yì quān, bāng tā xiěle sān háng, tā jūrán quánbù shāndiào le.» «我不放心，把我最好的一只老鼠放在了他的枕头上。 Wǒ bú fàngxīn, bǎ wǒ zuì hǎo de yì zhī lǎoshǔ fàng zàile tā de zhěntou shang.»
+- Pinyin by hand: «她越躲我，我越忍不住要坐在她腿上：我们猫，最懂得关心人。 Tā yuè duǒ wǒ, wǒ yuè rěnbuzhù yào zuò zài tā tuǐ shang: wǒmen māo, zuì dǒngde guānxīn rén.» «星期三。两条腿的在电脑前坐了一整天，仿佛在跟那个发光的盒子吵架。 Xīngqīsān. Liǎng tiáo tuǐ de zài diànnǎo qián zuòle yì zhěngtiān, fǎngfú zài gēn nàge fāguāng de hézi chǎojià.» «我不由得同情他，便在键盘上走了一圈，帮他写了三行，他居然全部删掉了。 Wǒ bùyóude tóngqíng tā, biàn zài jiànpán shang zǒule yì quān, bāng tā xiěle sān háng, tā jūrán quánbù shāndiào le.» «我不放心，把我最好的一只老鼠放在了他的枕头上。 Wǒ bú fàngxīn, bǎ wǒ zuì hǎo de yì zhī lǎoshǔ fàng zàile tā de zhěntou shang.»
 
 ### 63 · C1 · revision · 17 lines · ~268 characters · 复习 Fùxí (Ripasso)
 - Scene: Dialogue in a restaurant: a lady complains of the salt; the waiter defends the cook, who has quarrelled with his wife.
