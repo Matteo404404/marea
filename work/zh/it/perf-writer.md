@@ -235,3 +235,5 @@ Report briefly: per lesson the checker output, the pinyin lines you wrote by han
 - An exercise word must have stood in a text up to that very lesson: run plan_zh.py on the exercises, never borrow from a later lesson (lesson 50: 公共汽车 is first in lesson 53).
 - Every item of the block's Grammar and every subject of its Notes and Characters is ticked against the notes (lessons 50–54: 凡……者, 只 «一», 变回, 从A讲到B, 还得, 老伴儿, 榴莲, 门, 就差, «发»).
 - Notes go in line order, and each gloss is checked word by word: 于 is not "ieri", 啦 is not "esatto" (lessons 50, 52, 53).
+- 不能 is two words, bù néng; 没过几天 is méi guò jǐ tiān, 过 is the verb there (lessons 50, 55, 56).
+- 后果自负 in a comic rule is "a suo rischio e pericolo"; 想多了 is "farsi troppe idee", not "pensarci troppo" (lessons 50, 55).
