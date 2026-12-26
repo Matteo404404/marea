@@ -36,7 +36,20 @@ NAMES = {"王大明": "Wáng Dàmíng", "豆豆": "Dòudou", "乐乐": "Lèle", 
          # Perfectionnement: figures, places, a painting
          "塞翁": "Sàiwēng", "曹操": "Cáo Cāo", "曹冲": "Cáo Chōng", "利玛窦": "Lì Mǎdòu", "徐光启": "Xú Guāngqǐ", "屠呦呦": "Tú Yōuyōu", "叶公": "Yè Gōng",
          "马泰奥": "Mǎtài'ào", "里奇": "Lǐqí", "徐霞客": "Xú Xiákè", "苏东坡": "Sū Dōngpō", "张择端": "Zhāng Zéduān", "贾岛": "Jiǎ Dǎo", "秦始皇": "Qín Shǐhuáng", "范统": "Fàn Tǒng", "子涵": "Zǐhán",
-         "拙政园": "Zhuōzhèng Yuán", "李子坝": "Lǐzǐbà", "莫高窟": "Mògāokū", "保罗": "Bǎoluó", "萨尔皮": "Sà'ěrpí", "马切拉塔": "Mǎqièlātǎ", "清明上河图": "Qīngmíng Shànghé Tú"}
+         "拙政园": "Zhuōzhèng Yuán", "李子坝": "Lǐzǐbà", "莫高窟": "Mògāokū", "保罗": "Bǎoluó", "萨尔皮": "Sà'ěrpí", "马切拉塔": "Mǎqièlātǎ", "清明上河图": "Qīngmíng Shànghé Tú",
+         # Mastery
+         "小骆": "Xiǎo Luò", "小宇": "Xiǎo Yǔ", "老戴": "Lǎo Dài", "汪姐": "Wāng jiě", "何亮": "Hé Liàng", "丁丁": "Dīngdīng", "小冬": "Xiǎo Dōng", "小乔": "Xiǎo Qiáo",
+         "小虎": "Xiǎohǔ", "田小虎": "Tián Xiǎohǔ", "朵朵": "Duǒduo", "老郝": "Lǎo Hǎo", "吕不韦": "Lǚ Bùwéi", "费先生": "Fèi xiānsheng", "韩先生": "Hán xiānsheng", "柳女士": "Liǔ nǚshì",
+         "冯老师": "Féng lǎoshī", "尹志平": "Yǐn Zhìpíng", "老尹": "Lǎo Yǐn", "沈括": "Shěn Kuò", "毕昇": "Bì Shēng", "蒲奶奶": "Pú nǎinai", "翁教授": "Wēng jiàoshòu", "梦溪园": "Mèngxī yuán",
+         "叶先生": "Yè xiānsheng", "赵元任": "Zhào Yuánrèn", "林老师": "Lín lǎoshī", "张老师": "Zhāng lǎoshī", "罗素": "Luósù", "阿丽思": "Ālìsī", "小兰": "Xiǎo Lán", "牛奶奶": "Niú nǎinai",
+         "刘奶奶": "Liú nǎinai", "蓝爷爷": "Lán yéye", "老孟": "Lǎo Mèng", "孟师傅": "Mèng shīfu", "张打油": "Zhāng Dǎyóu", "王老板": "Wáng lǎobǎn", "阿里": "Ālǐ", "小丁": "Xiǎo Dīng",
+         "曹总": "Cáo zǒng", "曹操": "Cáo Cāo", "诸葛亮": "Zhūgě Liàng", "小崔": "Xiǎo Cuī", "包小川": "Bāo Xiǎochuān", "小杰": "Xiǎo Jié", "老周": "Lǎo Zhōu", "老赵": "Lǎo Zhào",
+         "小吕": "Xiǎo Lǚ", "许老师": "Xǔ lǎoshī", "老高": "Lǎo Gāo", "豆豆": "Dòudou", "胡奶奶": "Hú nǎinai", "柳宗元": "Liǔ Zōngyuán", "小鲁": "Xiǎo Lǔ", "常远": "Cháng Yuǎn",
+         "归有光": "Guī Yǒuguāng", "刘禹锡": "Liú Yǔxī", "顾老师": "Gù lǎoshī", "魏大爷": "Wèi dàye", "韩非子": "Hán Fēizǐ", "孔子": "Kǒngzǐ", "扬州": "Yángzhōu", "长安": "Cháng'ān",
+         "西安": "Xī'ān", "明朝": "Míngcháo", "郑国": "Zhèngguó", "罗老师": "Luó lǎoshī", "石磊": "Shí Lěi", "玉珍姐": "Yùzhēn jiě", "小琴": "Xiǎo Qín", "老唐": "Lǎo Táng",
+         "小夏": "Xiǎo Xià", "大黄": "Dàhuáng", "花花": "Huāhua", "郑叔叔": "Zhèng shūshu", "米兰": "Mǐlán", "福建": "Fújiàn", "荷兰": "Hélán", "荷兰人": "Hélánrén",
+         "波斯人": "Bōsīrén", "俄国": "Éguó", "俄国人": "Éguórén", "土耳其人": "Tǔ'ěrqírén", "葡萄牙人": "Pútáoyárén", "摩洛哥": "Móluògē", "蒙特贝洛": "Méngtèbèiluò", "百味来": "Bǎiwèilái",
+         "法拉利": "Fǎlālì", "满得宝": "Mǎndébǎo", "美山": "Měishān", "雨果": "Yǔguǒ", "乌狗": "Wūgǒu", "乌先生": "Wū xiānsheng"}
 # How the course writes a word when the dictionaries differ or lack it
 OK = {"这个": "zhège", "那个": "nàge", "哪个": "nǎge", "一个": "yī ge", "两个": "liǎng ge", "几个": "jǐ ge", "每个": "měi ge", "第一": "dì yī", "吃饭": "chī fàn",
       "不是": "bù shì", "不客气": "bù kèqi", "一下": "yīxià", "每周": "měi zhōu", "故宫": "Gùgōng", "亲爱的": "qīn'ài de", "马马虎虎": "mǎmahūhū",
@@ -54,6 +67,46 @@ OK = {"这个": "zhège", "那个": "nàge", "哪个": "nǎge", "一个": "yī g
       "把手": "bǎ shǒu", "叹了口气": "tànle kǒu qì", "松下": "sōng xià", "谈谈": "tántan", "说不出来": "shuōbuchūlai", "说不出": "shuōbuchū", "说不出话来": "shuōbuchū huà lái",
       "算了": "suàn le", "一眼": "yī yǎn", "多了一": "duōle yī", "准备好": "zhǔnbèi hǎo", "放手": "fàngshǒu", "一天天": "yī tiāntiān",
       # measure words that paint stay apart like every measure word: yí zhèn dàyǔ, yì liǎn huáiyí
+      # Mastery
+      "干饭": "gànfàn", "转发": "zhuǎnfā", "涨停": "zhǎngtíng", "摇摇头": "yáoyao tóu", "起不来": "qǐbulái", "儿臣": "érchén", "倒垃圾": "dào lājī", "家人们": "jiārénmen",
+      "背着手": "bèizhe shǒu", "母后": "mǔhòu", "乃是": "nǎishì", "不当": "bùdàng", "人话": "rénhuà", "信谣": "xìnyáo", "回府": "huífǔ", "共进": "gòngjìn",
+      "做东": "zuòdōng", "落地": "luòdì", "坠地": "zhuìdì", "收摊": "shōutān", "抄底": "chāodǐ", "追高": "zhuīgāo", "套牢": "tàoláo", "上夜班": "shàng yèbān",
+      "点点头": "diǎndian tóu", "松了一口气": "sōngle yī kǒu qì", "差得远": "chà de yuǎn", "挨骂": "áimà", "聚餐": "jùcān", "重做": "chóng zuò", "手心": "shǒuxīn", "周末愉快": "zhōumò yúkuài",
+      "要说的": "yào shuō de", "有创造力": "yǒu chuàngzàolì", "有主见": "yǒu zhǔjiàn", "好了好了": "hǎo le hǎo le", "好好好": "hǎo hǎo hǎo", "买买买": "mǎi mǎi mǎi", "着凉": "zháoliáng", "受得了": "shòudeliǎo",
+      "赶时间": "gǎn shíjiān", "穿上": "chuānshàng", "堵上": "dǔshàng", "不等于": "bù děngyú", "绕远": "ràoyuǎn", "长江路": "Chángjiāng Lù", "黄河路": "Huánghé Lù", "诉诸": "sùzhū",
+      "诉诸权威": "sùzhū quánwēi", "神清气爽": "shénqīng-qìshuǎng", "心平气和": "xīnpíng-qìhé", "如初": "rúchū", "长不成": "zhǎngbuchéng", "流不成": "liúbuchéng", "管不好": "guǎnbuhǎo", "负责任": "fù zérèn",
+      "上年纪": "shàng niánjì", "售完即止": "shòuwán jí zhǐ", "温馨提示": "wēnxīn tíshì", "从重处罚": "cóngzhòng chǔfá", "点亮": "diǎnliàng", "凉了半截": "liángle bànjié", "往心里去": "wǎng xīnli qù", "教书": "jiāoshū",
+      "发福": "fāfú", "戴上": "dàishàng", "当上": "dāngshàng", "挂上": "guàshàng", "飞走": "fēizǒu", "打死": "dǎsǐ", "叹了一口气": "tànle yī kǒu qì", "出了一口气": "chūle yī kǒu qì",
+      "出了一口气": "chūle yī kǒu qì", "要不": "yàobù", "来年": "láinián", "哈哈大笑": "hāhā dàxiào", "心里有鬼": "xīnli yǒu guǐ", "经验丰富": "jīngyàn fēngfù", "转过身": "zhuǎnguò shēn", "端上桌": "duānshàng zhuō",
+      "此人": "cǐ rén", "一字不差": "yī zì bù chà", "山脚": "shānjiǎo", "琴盖": "qíngài", "站起身": "zhànqǐ shēn", "拿起笔": "náqǐ bǐ", "头一回": "tóu yī huí", "自古": "zìgǔ",
+      "充上电": "chōngshàng diàn", "一身轻松": "yī shēn qīngsōng", "实话实说": "shíhuà shí shuō", "早睡早起": "zǎo shuì zǎo qǐ", "谈不拢": "tánbulǒng", "叹了口气": "tànle kǒu qì", "一群人": "yī qún rén", "手指头": "shǒuzhǐtou",
+      "有话要说": "yǒu huà yào shuō", "画饼": "huàbǐng", "对齐": "duìqí", "躺平": "tǎngpíng", "内卷": "nèijuǎn", "中奖": "zhòngjiǎng", "中大奖": "zhòng dàjiǎng", "首饰店": "shǒushì diàn",
+      "白头到老": "báitóu dào lǎo", "咚咚咚": "dōng dōng dōng", "老伴": "lǎobàn", "赌气": "dǔqì", "热热闹闹": "rèrènàonào", "甩锅": "shuǎiguō", "一行小字": "yī háng xiǎo zì", "一式三份": "yī shì sān fèn",
+      "一式两份": "yī shì liǎng fèn", "全年无休": "quánnián wúxiū", "服务质量": "fúwù zhìliàng", "所称": "suǒchēng", "面部表情": "miànbù biǎoqíng", "下列": "xiàliè", "写明": "xiěmíng", "逗笑": "dòuxiào",
+      "任何人": "rènhé rén", "暖气管": "nuǎnqìguǎn", "有权": "yǒuquán", "打鼓": "dǎgǔ", "登台": "dēngtái", "未尽": "wèijìn", "列席": "lièxí", "抓紧时间": "zhuājǐn shíjiān",
+      "审理": "shěnlǐ", "诉称": "sùchēng", "辩称": "biànchēng", "洗车": "xǐchē", "洗车店": "xǐchē diàn", "洗车费": "xǐchē fèi", "精神损失费": "jīngshén sǔnshīfèi", "并排": "bìngpái",
+      "电话局": "diànhuàjú", "避雨": "bìyǔ", "接走": "jiēzǒu", "种上": "zhòngshàng", "妥否": "tuǒfǒu", "来文": "láiwén", "出席率": "chūxílǜ", "听得出": "tīngdechū",
+      "装作": "zhuāngzuò", "练好": "liànhǎo", "第三次": "dì sān cì", "配角": "pèijué", "原班人马": "yuánbān rénmǎ", "正因为如此": "zhèng yīnwèi rúcǐ", "无助于": "wúzhù yú", "不足之处": "bùzú zhī chù",
+      "物理量": "wùlǐliàng", "关键词": "guānjiàncí", "论文": "lùnwén", "校报": "xiàobào", "炒熟": "chǎoshú", "打发时间": "dǎfā shíjiān", "酒坛子": "jiǔtánzi", "梦溪笔谈": "mèngxī bǐtán",
+      "退场": "tuìchǎng", "散场": "sànchǎng", "发白": "fābái", "精密": "jīngmì", "在座": "zàizuò", "左上方": "zuǒshàngfāng", "冒泡": "màopào", "白线": "bái xiàn",
+      "过不完": "guòbuwán", "猜得到": "cāidedào", "离不开": "líbukāi", "人民路口": "Rénmín Lù kǒu", "和平街": "Hépíng Jiē", "出界": "chūjiè", "安好心": "ān hǎoxīn", "比不上": "bǐbushàng",
+      "施氏食狮史": "shī shì shí shī shǐ", "埋汰": "máitai", "唠嗑": "làokē", "得劲": "déjìn", "靓仔": "liàngzǎi", "靓女": "liàngnǚ", "弄堂": "lòngtáng", "鲔鱼": "wěiyú",
+      "择菜": "zháicài", "老灵": "lǎo líng", "侬": "nóng", "阿拉": "ālā", "老克勒": "lǎokèlè", "啥子": "sházi", "莫得": "mòdé", "莫得事": "mòdé shì",
+      "一丝不乱": "yī sī bù luàn", "照见": "zhàojiàn", "笔直": "bǐzhí", "壶嘴": "húzuǐ", "壶盖": "húgài", "竹椅子": "zhú yǐzi", "埋单": "máidān", "搞定": "gǎodìng",
+      "保定话": "Bǎodìng huà", "常熟话": "Chángshú huà", "湖南话": "Húnán huà", "又惊又喜": "yòu jīng yòu xǐ", "做得了": "zuòdeliǎo", "好使": "hǎoshǐ", "那啥": "nà shá", "曲儿": "qǔr",
+      "想不出": "xiǎngbuchū", "译好": "yìhǎo", "家里人": "jiā li rén", "反过来": "fǎn guòlai", "逗哏": "dòugén", "捧哏": "pěnggén", "一面之缘": "yī miàn zhī yuán", "面不改色": "miànbùgǎisè",
+      "面面俱到": "miànmiàn-jùdào", "衣见钟情": "yī jiàn zhōngqíng", "衣衣不舍": "yīyī-bùshě", "老王": "Lǎo Wáng", "诗人们": "shīrénmen", "冷冰冰": "lěngbīngbīng", "发笑": "fāxiào", "咬掉": "yǎodiào",
+      "忘不了": "wàngbuliǎo", "直不起": "zhíbuqǐ", "高高的": "gāogāo de", "心字头上": "xīn zì tóu shang", "差强人意": "chāqiáng-rényì", "了如指掌": "liǎorúzhǐzhǎng", "来来往往": "láiláiwǎngwǎng", "端端正正": "duānduānzhèngzhèng",
+      "拿不定": "nábudìng", "首当其冲": "shǒudāngqíchōng", "一网打尽": "yìwǎng-dǎjìn", "浪子回头": "làngzǐ huítóu", "终点站": "zhōngdiǎnzhàn", "准点": "zhǔndiǎn", "报销单": "bàoxiāodān", "烦人": "fánrén",
+      "删改": "shāngǎi", "坐过站": "zuòguò zhàn", "罄竹难书": "qìngzhú-nánshū", "转晴": "zhuǎn qíng", "凤尾": "fèngwěi", "种地": "zhòng dì", "每人": "měi rén", "外套": "wàitào",
+      "够着了": "gòuzháo le", "对门": "duìmén", "清高": "qīnggāo", "守夜": "shǒuyè", "合上": "héshàng", "盖上": "gàishàng", "门把手": "ménbǎshou", "好在": "hǎozài",
+      "明明白白": "míngmíngbáibái", "黄灿灿": "huángcàncàn", "脚步声": "jiǎobùshēng", "到齐": "dàoqí", "菜价": "càijià", "站直": "zhànzhí", "劝架": "quànjià", "年年": "niánnián",
+      "人人": "rénrén", "一步两级": "yí bù liǎng jí", "香满天": "xiāng mǎn tiān", "陋室": "lòushì", "斗室": "dǒushì", "项脊轩": "Xiàngjǐxuān", "重来": "chónglái", "合脚": "héjiǎo",
+      "狗形": "gǒuxíng", "立起了": "lìqǐle", "卖起了": "màiqǐle", "有空": "yǒukòng", "种下": "zhòngxià", "座位上": "zuòwèi shang", "尺码表": "chǐmǎbiǎo", "何不": "hébù",
+      "弯下腰": "wānxià yāo", "哎": "āi", "沉痛": "chéntòng", "城西": "chéngxī", "煤气罐": "méiqìguàn", "照价赔偿": "zhàojià péicháng", "过去时": "guòqùshí", "改用": "gǎiyòng",
+      "难吃": "nánchī", "跑调": "pǎodiào", "翻成": "fānchéng", "端走": "duānzǒu", "踢碎": "tīsuì", "结业": "jiéyè", "持证人": "chízhèngrén", "放慢速度": "fàngmàn sùdù",
+      "地铁口": "dìtiěkǒu", "二话没说": "èrhuà méi shuō", "才高八斗": "cáigāobādǒu", "斗转星移": "dǒuzhuǎnxīngyí", "打碎": "dǎsuì", "碰碎": "pèngsuì", "出嫁": "chūjià", "翻出": "fānchū",
+      "柴堆": "cháiduī", "摸黑": "mōhēi", "挂断": "guàduàn", "压低": "yādī", "满地": "mǎndì", "心急": "xīnjí", "乘凉": "chéngliáng", "特此": "tècǐ",
       "一阵": "yī zhèn", "一身": "yī shēn", "一肚子": "yī dùzi", "一番": "yī fān", "一脸": "yī liǎn"}
 IN_ONE_WORD = {("虎", "hu", 1)}  # a reading that only a word above has; elsewhere the check of the words sees it (lǎohū)
 
@@ -466,6 +519,8 @@ def reading(d, left, w, right):
     if w == "地":
         if len(prev) > 3 or len(prev) == 2 and prev[0] == prev[1] or re.search(rf"一([{HAN}])一\1$", "".join(left)):
             return "de5", False  # 平平安安地, 怦怦地, 一片一片地
+        if not after and len(prev) > 1 and d.kinds(prev) & {"adj", "adv"}:
+            return "de5", False  # «激动地»
         if re.search("[的这那此各]$", before) or not after:
             return "di4", True
         return ("de5", False) if len(prev) > 1 and d.kinds(prev) & {"adj", "adv", "verb"} and verb(after1) else (None, False)
@@ -490,7 +545,7 @@ def reading(d, left, w, right):
     if w == "个":
         return "ge5", False
     if w in "啊哇呀哦嗯哎":
-        return ({"啊": "a5", "哇": "wa5", "呀": "ya5"}.get(w), False) if left else (None, False)
+        return ({"啊": "a5", "哇": "wa5", "呀": "ya5", "哦": "o5"}.get(w), False) if left else (None, False)
     if w == "了":
         if prev in ("不", "得") and len(left) > 1 and verb(left[-2]) and after1 != "了":
             return ("liao3", True) if prev == "不" else (None, False)  # chībuliǎo
@@ -550,7 +605,7 @@ def said_tone(d, chars, tones, i, start, end, word=None, at=0, then=""):
     prev, nxt = chars[i - 1] if i > start else "", chars[i + 1] if i + 1 < end else ""
     if c == "不" and prev and nxt:
         verb = d.kinds(prev) & {"verb"} and prev not in MODAL
-        whole = "".join(chars[i:i + 3]) not in ("不得了", "不得不", "不得已", "不见得") and (i - 2 < start or chars[i - 2] not in "不说")  # 不对不对, 说长不长
+        whole = "".join(chars[i:i + 3]) not in ("不得了", "不得不", "不得已", "不见得") and (i - 2 < start or chars[i - 2] not in "不说爱")  # 不对不对, 说长不长, 爱去不去
         if whole and (prev == nxt or i - 2 >= start and chars[i - 2:i] == chars[i + 1:i + 3] or verb and nxt in COMPLEMENTS and len(then) < 2):
             return (5,), True  # shì bu shì, xǐhuan bu xǐhuan, kànbudǒng
         if (verb or prev == "想") and re.match("[上下进出回过起开][来去]|清楚", "".join(chars[i + 1:i + 3])) or prev in "上下进出回过" and nxt in "来去" or verb and len(then) < 2 and nxt in "上下起开清住倒掉过出":
@@ -818,7 +873,7 @@ def characters(d, text, quoted=False):
 FOR_ONE_KIND = set("本张条只把件辆座棵匹头支朵台架艘位名间栋幢颗粒顶盏幅扇封份篇首部册枝根家所口")
 
 
-ALSO = {"口人", "家人", "幅地图", "枝花", "张账单", "杆秤", "条理由", "片沙漠", "座佛像", "段城墙", "道墙", "件作品", "只闹钟", "根绳子"}  # right, and in neither dictionary's list
+ALSO = {"口人", "家人", "幅地图", "枝花", "张账单", "杆秤", "条理由", "片沙漠", "座佛像", "段城墙", "道墙", "件作品", "只闹钟", "根绳子", "副面孔", "条缝", "股烟", "张鱼", "张爸爸", "项事业", "项措施", "段回忆", "件证据", "支队", "条舌头", "根糖葫芦", "条鱿鱼", "根拐杖", "段绕口令", "根雨", "座雕像"}  # right, and in neither dictionary's list
 
 
 def measures(d, text):
@@ -992,7 +1047,7 @@ RIGHT = {  # Chinese: its pinyin; nothing certain may be found
     "我们一起去吃饭，好吗？": "Wǒmen yìqǐ qù chī fàn, hǎo ma?", "3点见！": "Sān diǎn jiàn!", "我用手机唱卡拉OK。": "Wǒ yòng shǒujī chàng kǎlā OK.",
     "他睡着了，灯还亮着。": "Tā shuìzháo le, dēng hái liàngzhe.", "还书的人还没来。": "Huán shū de rén hái méi lái.", "这个东西不错，对不对？": "Zhège dōngxi búcuò, duì bu duì?",
     "快进来吧，他出去了。": "Kuài jìnlái ba, tā chūqu le.", "我不知道。": "Wǒ bù zhīdao.", "他只有一只猫。": "Tā zhǐ yǒu yì zhī māo.",
-    "你们的朋友们呢？": "Nǐmen de péngyoumen ne?", "不对不对，不是这样。": "Bú duì bú duì, bú shì zhèyàng."}
+    "爱去不去！": "Ài qù bú qù!", "你们的朋友们呢？": "Nǐmen de péngyoumen ne?", "不对不对，不是这样。": "Bú duì bú duì, bú shì zhèyàng."}
 WRONG = {  # Chinese, pinyin: what a certain finding must name
     ("银行很远。", "Yínxíng hěn yuǎn."): "yínháng", ("我很好。", "Wǒ hén hǎo."): "hěn", ("你好！", "Ní hǎo!"): "nǐ", ("我不是。", "Wǒ bù shì."): "bú",
     ("一个人来。", "Yī ge rén lái."): "yí", ("我们一起去。", "Wǒmen yīqǐ qù."): "yì", ("第一天。", "Dì yì tiān."): "yī", ("你是不是他？", "Nǐ shì bú shì tā?"): "bu",

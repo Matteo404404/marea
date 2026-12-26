@@ -2,7 +2,7 @@
 """Checks the tables of the Chinese revisions: an example with a lesson number must stand in that lesson's dialogue.
 usage: python3 -I table_zh.py LESSON_DIR [FROM TO]
 Prints each row whose Chinese (the longest cell of characters) is not in the dialogue or the title of the lesson in its last cell that is a number;
-"Fondamenti 12" in a table of Perfectionnement is lesson 12 of the foundation folder beside it."""
+"Fondamenti 12" and "Perfezionamento 12" in a table of a later course are lessons of the folders beside it."""
 import re
 import sys
 from pathlib import Path
@@ -23,13 +23,14 @@ def lines(path):
 
 def main(folder, first=1, last=999):
     said, bad = {int(p.stem): lines(p) for p in sorted(Path(folder).glob("[0-9]*.txt"))}, 0
-    said |= {f"Fondamenti {int(p.stem)}": lines(p) for p in Path(folder).with_name("foundation").glob("[0-9]*.txt")}
+    for name, stage in (("Fondamenti", "foundation"), ("Perfezionamento", "perfectionnement")):
+        said |= {f"{name} {int(p.stem)}": lines(p) for p in Path(folder).with_name(stage).glob("[0-9]*.txt")}
     for p in sorted(Path(folder).glob("[0-9]*.txt")):
         if int(p.stem) % 7 or not int(first) <= int(p.stem) <= int(last):
             continue
         for l in p.read_text(encoding="utf-8").split("\n"):
             cells = [c.strip() for c in l.strip("|").split("|")] if l.startswith("|") else []
-            number = next((int(c) if c.isdigit() else c for c in reversed(cells) if re.fullmatch(r"(?:Fondamenti )?\d+", c)), None)
+            number = next((int(c) if c.isdigit() else c for c in reversed(cells) if re.fullmatch(r"(?:Fondamenti |Perfezionamento )?\d+", c)), None)
             example = max((han(c) for c in cells if not re.search(r"\+|……|…", c)), key=len, default="")
             if number in said and example and not any(example in s for s in said[number]):
                 bad += 1

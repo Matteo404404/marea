@@ -3,7 +3,7 @@
 usage: python3 -I quote_zh.py <file>... [--write]
        python3 -I quote_zh.py --test
 
-Three places: a «...» of characters alone in a note, unless the same words stood with their pinyin earlier in that note; the measure words
+Three places: a «...» of characters alone in a note (or in the instruction and the check list of a Mastery task), unless the same words stood with their pinyin earlier in that note; the measure words
 in brackets after a noun, (个、位); a table cell of characters alone, unless a cell of its row has that very pinyin. Lines of the dialogue
 and of the exercises are pinyin_zh.py's job. What the dictionary cannot settle is printed and left as it is."""
 import re
@@ -28,6 +28,7 @@ def said(d, text):
     out, problems = py.pinyin(d, bare)
     if problems or "_" in out or not out:
         return None
+    out = re.sub("(?<=… )(?:Le|Ba|Ma|Ne|De)(?![a-zà-ÿā-ǿ])", lambda m: m[0].lower(), out)  # 有……没……了？
     first = re.search(f"{HAN}+", bare)[0]
     if not re.search("[。？！]”?$", bare) and not py.clause_pinyin(d, first, [])[0][3]:
         out = re.sub(LATIN, lambda m: m[0].lower(), out, count=1)
@@ -96,7 +97,7 @@ def fill(d, path, write):
     book = not any(l.startswith("== ") for l in old)
     for l in old:
         part = m[1] if (m := re.match(r"([a-z][\w.]*):", l)) else part
-        free = book or (part or "").split(".")[0] in ("notes", "sounds", "culture", "aside")
+        free = book or (part or "").split(".")[0] in ("notes", "sounds", "culture", "aside") or part == "tasks" and re.match(r" +(?:task|rubric)\.", l)
         new.append(l if not free or "tradizionale" in l and "|" in l else row(d, l, asked) if l.startswith("|") else note(d, l, asked))
     n = sum(a != b for a, b in zip(old, new))
     print(f"{path}: {n} lines {'completed' if write else 'to complete'}" + (f"; by hand: {' / '.join(dict.fromkeys(asked))}" if asked else ""))

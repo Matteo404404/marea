@@ -7,9 +7,10 @@ Every block holds its whole dialogue, so the plan can be judged before a lesson 
 (GRAMMAR, the path table in machine form), a new word that the block does not list, a length off the curve or shorter than the
 lesson before, a last line said by the wrong voice, a measure word that no dictionary gives the noun. In perfectionnement.md, which
 starts from the foundation.md beside it: PERF for GRAMMAR; the mean length of a week, not each lesson, never falls (dialogues are
-shorter than texts); no title or line of Foundation comes back; no syllable the app's voice cannot say. In a lesson file: a
+shorter than texts); no title or line of Foundation comes back; no syllable the app's voice cannot say. mastery.md starts from both:
+MASTERY; the same rules, at most 15 new characters in a lesson after week 3, and every ordinary lesson with its tasks and their models. In a lesson file: a
 dialogue line, a title or a pinyin given by hand that is not the plan's, voices that do not alternate as the plan says, a form too early in an
-exercise and, in Perfectionnement, a word that no block up to there has.
+exercise and, after Foundation, a word that no block up to there has; in Mastery a model answer that is not the plan's.
 The table's patterns are few and cautious: they see 把 or 比, not a relative clause or a word order. Pinyin is check_zh.py's job."""
 import re
 import sys
@@ -56,6 +57,14 @@ PERF = [  # the same for Perfectionnement
     (50, "凡, 须, 不得, 严禁, 违者", "凡(?!是)|(?<!必)须|(?<![恨舍笑巴])不得(?!了|不|已)|严禁|违者"), (51, "一股, 一丝, 一番, 一通", "一[股丝番通]"), (55, "原则上", "原则上"), (57, "唯独, 看作", "唯独|看作"), (58, "来着, 罢了", "来着|罢了"), (60, "未免, 不无, 何尝, 无非, 并非, 不妨", "未免|不无|何尝|无非|并非|不妨"),
     (61, "无不, 先后", "无不|先后"), (62, "不由得, 巴不得, 忍不住, 懒得", "不由得|巴不得|忍不住|懒得"), (64, "除此之外", "除此之外"), (65, "诚然, 由此可见, 何况, 总而言之", "诚然|由此可见|何况|总而言之|退一步说|换句话说"),
 ]
+MASTERY = [  # the same for Mastery
+    (25, "看官, 且听下回分解", "看官|且听下回分解"), (38, "甲方, 乙方", "甲方|乙方"), (40, "诉称, 本院认为", "诉称|本院认为"), (41, "享年", "享年"), (57, "合着, 敢情", "合着(?!书)|敢情"), (66, "差强人意, 首当其冲", "差强人意|首当其冲"),
+    (85, "乃, 吾", "乃(?!是|至)|吾"), (86, "余 = I, 矣, 若有所", "余(?=[夜翻喜倦自只甚起])|矣|若有所"), (87, "非……也, 何处", "非[^常但洲，。]{1,3}也|何处"), (89, "令尊, 家父, 犬子, 寒舍", "令尊|家父|犬子|寒舍|贵府|拙作"), (90, "何……之有", "何.之有"),
+    (92, "检讨书", "检讨书"), (93, "节哀", "节哀"), (99, "兹证明, 务必", "兹证明|务必"),
+]
+TABLE = {"foundation": GRAMMAR, "perfectionnement": PERF, "mastery": MASTERY}
+BEFORE = {"foundation": (), "perfectionnement": ("foundation",), "mastery": ("foundation", "perfectionnement")}
+NAME = {"foundation": "Fondamenti", "perfectionnement": "Perfezionamento"}
 UNSAID = ("xiong", "qiong", "jiong")  # the Chinese voice of the app has no such syllables
 
 
@@ -64,14 +73,20 @@ def blocks(text):
     out = {}
     for part in re.split(r"(?m)^(?=### \d+ · )", text)[1:]:
         part = re.split(r"(?m)^## ", part)[0]
-        m = re.match(r"### (\d+) · (\w\d) · (?:(\w+) · )?(\d+) lines · ~(\d+) characters · (\S+) ", part)
+        m = re.match(r"### (\d+) · (\w\d) · (?:([\w' -]+) · )?(\d+) lines · ~(\d+) characters · (\S+) ", part)
         assert m, f"header not understood: {part[:90]}"
         field = dict(re.findall(r"(?m)^- (\w[\w -]*): (.*)$", part))
         out[int(m[1])] = {"level": m[2], "revision": m[3] == "revision", "lines": int(m[4]), "count": int(m[5]), "title": m[6],
                           "voices": field.get("Voices", ""), "dialogue": re.findall("«([^«»]*)»", field.get("Dialogue", "")),
                           "last": (re.findall("«([^«»]*)»", field.get("Last line", "")) or [""])[0], "words": field.get("Words", ""), "hand": field.get("Pinyin by hand", ""),
-                          "all": "\n".join(v for k, v in field.items() if k != "Dialogue")}
+                          "models": re.findall("Model: «([^«»]*)»", field.get("Tasks", "")),
+                          "all": "\n".join(v for k, v in field.items() if k not in ("Dialogue", "Tasks"))}
     return out
+
+
+def earlier(path):
+    """[(name, number, block)] of the courses before this one, from the plans beside it."""
+    return [(NAME[s], n, b) for s in BEFORE[path.stem] for n, b in blocks(path.with_name(f"{s}.md").read_text(encoding="utf-8")).items()]
 
 
 def voices(block):
@@ -106,13 +121,14 @@ def learnt(d, b):
 
 
 def check_plan(path, first, last):
-    d, plan, perf = zh.Dictionary(), blocks(path.read_text(encoding="utf-8")), "perf" in path.name
+    d, plan, stage = zh.Dictionary(), blocks(path.read_text(encoding="utf-8")), path.stem
+    perf, mastery = stage != "foundation", stage == "mastery"
     met, met_words, before, rows, said, titles, weeks = set(), set(), 0, [], {}, {}, []
-    for n, b in blocks(path.with_name("foundation.md").read_text(encoding="utf-8")).items() if perf else ():
+    for name, n, b in earlier(path):
         met |= {c for s in b["dialogue"] for c in s if zh.IS_HAN.match(c)}
         met_words |= learnt(d, b)
-        said |= {s: f"Fondamenti {n}" for s in b["dialogue"]}
-        titles[b["title"]] = f"Fondamenti {n}"
+        said |= {s: f"{name} {n}" for s in b["dialogue"]}
+        titles[b["title"]] = f"{name} {n}"
     for n in sorted(plan):
         b, bad = plan[n], []
         chars = {c for s in b["dialogue"] for c in s if zh.IS_HAN.match(c)}
@@ -127,7 +143,7 @@ def check_plan(path, first, last):
         ends = re.search(r"\b([fm]) ends", b["voices"])
         if ends and voices(b) and voices(b)[-1] != ends[1]:
             bad.append(f"{len(b['dialogue'])} lines: the last one falls to the other voice")
-        aim, lo, hi, cap = target("perfectionnement" if perf else "foundation", n, True)
+        aim, lo, hi, cap = target(stage, n, True)
         if not b["revision"]:
             if not lo <= count <= hi or len(b["dialogue"]) > cap:
                 bad.append(f"{len(b['dialogue'])} lines, {count} characters: the curve asks {lo}-{hi}, at most {cap} lines")
@@ -136,14 +152,20 @@ def check_plan(path, first, last):
             before = max(before, count)
             weeks += [[]] * ((n + 6) // 7 - len(weeks))
             weeks[-1] = weeks[-1] + [count]
-        elif perf and len(weeks) > 1 and sum(weeks[-1]) / len(weeks[-1]) < sum(weeks[-2]) / len(weeks[-2]) - 3:
+        elif perf and len(weeks) > 1 and sum(weeks[-1]) / len(weeks[-1]) < min(aim, sum(weeks[-2]) / len(weeks[-2])) - 3:  # a long week does not lift the curve
             bad.append(f"the week's lessons have {sum(weeks[-1]) // len(weeks[-1])} characters, those of the week before {sum(weeks[-2]) // len(weeks[-2])}")
-        bad += [x for s in b["dialogue"] for x in early(n, s, PERF if perf else GRAMMAR)]
+        bad += [x for s in b["dialogue"] for x in early(n, s, TABLE[stage])]
         if perf:
             bad += [f"the voice cannot say {c}" for c in sorted(chars) if {s for s, _ in d.char(c)} & set(UNSAID)]
             if b["title"] != "复习" and b["title"] in titles:
                 bad.append(f"the title of lesson {titles[b['title']]}")
             titles[b["title"]] = n
+        if mastery:
+            if n > 21 and len(new) > 15:
+                bad.append(f"{len(new)} new characters: {''.join(new)}")
+            if not b["models"]:
+                bad.append("no task with its model")
+            words += segments(d, b["models"])
         for w in dict.fromkeys(words):
             if not named(w, met_words, b["all"]) and not set(w) <= set("第" + zh.COUNT):
                 bad.append(f"a new word the block does not name: {w}")
@@ -152,7 +174,7 @@ def check_plan(path, first, last):
             known = e.get("m", []) + e.get("M", [])
             bad += [f"{w} counted with {c}: the dictionaries have {'、'.join(known) or 'nothing'}" for c in cl.split("、") if known and c not in known + ANY and c + w not in zh.ALSO]
         for s in b["dialogue"]:
-            if (len(s) > 5 or perf and s == b["dialogue"][-1]) and s in said:
+            if (len(s) > 5 or perf and s == b["dialogue"][-1]) and said.get(s, n) != n:
                 bad.append(f"already in lesson {said[s]}: {s}")
             said.setdefault(s, n)
         if first <= n <= last:
@@ -166,9 +188,9 @@ def check_plan(path, first, last):
 
 
 def check_lessons(path, files):
-    plan, bad, perf = blocks(path.read_text(encoding="utf-8")), 0, "perf" in path.name
-    d, table = zh.Dictionary(), PERF if perf else GRAMMAR
-    before = set().union(*(learnt(d, b) for b in blocks(path.with_name("foundation.md").read_text(encoding="utf-8")).values())) if perf else set()
+    plan, bad, perf = blocks(path.read_text(encoding="utf-8")), 0, path.stem != "foundation"
+    d, table = zh.Dictionary(), TABLE[path.stem]
+    before = set().union(*(learnt(d, b) for _, _, b in earlier(path)))
     for f in files:
         lesson = Path(f).read_text(encoding="utf-8")
         n = int(re.search(r"(?m)^== (\d+)", lesson)[1])
@@ -194,6 +216,8 @@ def check_lessons(path, files):
         letters = re.search(r"(?m)^voices: (.*)", lesson)
         if not letters or letters[1].split() != voices(b):
             found.append("voices: the plan asks " + " ".join(voices(b)))
+        if path.stem == "mastery" and items.get("tasks", []) != b["models"]:
+            found.append("tasks: the model answers are not the plan's: " + " / ".join(m[:12] for m in b["models"]))
         found += [f"too early, {x}" for part in ("ex1", "ex2") for s in items.get(part, []) for x in early(n, re.sub(r"[\[\]]", "", s), table)]
         if perf:  # Foundation has progression.py for this
             met = before.union(*(learnt(d, plan[k]) for k in plan if k <= n))
@@ -213,6 +237,8 @@ def test():
     assert (b["dialogue"], b["last"], voices(b), b["title"]) == (["你好！", "你好吗？"], "你好吗？ Nǐ hǎo ma?", ["f", "m"], "你好！"), b
     c = blocks("### 22 · B2 · post · 3 lines · ~3 characters · 好 Hǎo (Bene)\n- Voices: [m m f]: a post\n- Dialogue: «好» «好» «好»\n")[22]
     assert voices(c) == ["m", "m", "f"] and not c["revision"], c
+    c = blocks("### 1 · C1 · essay · 1 lines · ~1 characters · 好 Hǎo (Bene)\n- Dialogue: «好»\n- Tasks: 1 say it (rubric: «好 hǎo»). Model: «很好。»; 2 again (rubric: x). Model: «好吧。»\n")[1]
+    assert c["models"] == ["很好。", "好吧。"], c
     assert early(5, "何必呢", PERF) and not early(13, "何必呢", PERF)
     assert early(1, "我也买") and early(1, "要不要") and not early(3, "我也买")
     print("ok")
