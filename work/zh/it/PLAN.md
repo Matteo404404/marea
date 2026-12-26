@@ -76,4 +76,4 @@ Done 2026-12-26: 70 lessons (weeks of perf-writer.md, rules added after each), t
 
 ## Mastery (to v1.22.0)
 
-Running since 2026-12-26: plan mastery.md, brief mastery-writer.md (with the rules carried over from Perfectionnement), review mastery-review.md, guard stage "zh-it mastery". To hear when a week is done: `work/tools/addbase/watch.sh zh-it-mastery zh-it.json`. Then the book, the cohesion audit of the three courses (work/de/it/cohesion-prompt.md is the model) and the release. A native reader is most needed for lessons 50–54, 58, 79, 81, 83, 86, 87, 90.
+Done 2026-12-26: 100 lessons (weeks of mastery-writer.md, rules added after each), the book (book-prompt-mastery.md), the cohesion audit of the three courses (cohesion-prompt.md, result and open points in cohesion-audit.md), v1.22.0. extra_checks.py now also finds an Italian line printed again under the next sentence. A native reader is most needed for lessons 50–54, 58, 78–84, 86, 87, 90.

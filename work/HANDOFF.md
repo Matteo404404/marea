@@ -6,7 +6,15 @@ index (MEMORY.md is loaded automatically) and only the files named below.
 ## Where things stand
 
 - Repo: /home/plugga404/Documents/VS_files/personal/projects/marea (GitHub Matteo404404/marea, branch main).
-- Last release: **v1.21.2** (2026-12-26): Italian→Chinese Perfectionnement, 70 lessons written from scratch (plan
+- Last release: **v1.22.0** (2026-12-26): Italian→Chinese complete. Mastery, 100 lessons written from scratch (plan
+  work/zh/it/mastery.md by Opus, Haiku per week, Sonnet review, every lesson read and corrected by the coordinator, the facts
+  looked up), the Italian book content/zh/appendix-mastery.it.txt by Opus (28 grammar chapters, 689 table rows, 191 index topics,
+  338 expressions, every example checked by script against its lesson, read by the coordinator), and the Sonnet cohesion audit of the
+  three courses (189 lines, work/zh/it/cohesion-audit.md, with what is left open). Fixed by the audit: one pinyin per word through the
+  courses (街上 jiē shang, 一早 yìzǎo, 哪里 nǎli, V + 好 joined), 字 = "carattere", 您 = "Lei" also from a grandchild, 面条 = "noodles",
+  floors keep the Chinese number (note 5 of Foundation 58). No native reader has seen the Chinese: most needed for Mastery 50–54, 58,
+  78–84, 86, 87, 90.
+- v1.21.2 (2026-12-26): Italian→Chinese Perfectionnement, 70 lessons written from scratch (plan
   work/zh/it/perfectionnement.md by Opus, Haiku per week, Sonnet review, every lesson read and corrected by the coordinator, the facts
   looked up) and the Italian book content/zh/appendix-perfectionnement.it.txt (55 grammar chapters, 1086 table rows, 163 index topics,
   237 expressions, every example checked by script against its lesson). About 1500 characters in the two courses together. No native
@@ -22,10 +30,8 @@ index (MEMORY.md is loaded automatically) and only the files named below.
   script), and the Sonnet cohesion audit of the three courses (450 changes, work/de/it/cohesion-audit.md, with what is left open).
   Terms fixed by the audit: "prima / seconda posizione", "frase secondaria", "nome debole", "piuccheperfetto", names of tenses in «» in the
   notes, polite "Lei" with the capital only as a stand-alone pronoun. No native reader has seen the regional sentences of Mastery 50–54.
-- **Running: Italian→Chinese** (user, 2026-12-25: "fai tutto", full auto to v1.22.0, then wait for the user's OK before a new pair). Plan,
-  decisions and commands: work/zh/it/PLAN.md; setup in 3f. Foundation and Perfectionnement done; Mastery is
-  running (guard stage "zh-it mastery", plan work/zh/it/mastery.md read by the coordinator), then its book, the Sonnet cohesion audit
-  of the three courses and v1.22.0.
+- **Nothing runs** (guard stage empty, marea-guard.timer disabled). STOP: a new pair only on the user's word (offered next: it→vi).
+  Plan, decisions and commands of Italian→Chinese: work/zh/it/PLAN.md; setup in 3f.
 - v1.20.3 (2026-12-23): Italian→German Perfectionnement, 70 lessons and the Italian book (54 grammar chapters, 686 table rows, 153 index
   topics, 222 expressions).
 - v1.20.2 (2026-12-23): Italian→German Foundation, 100 lessons and the Italian book (41 grammar sections, 146 index topics, 1172 words,
@@ -34,7 +40,7 @@ index (MEMORY.md is loaded automatically) and only the files named below.
 - v1.20.1 (2026-12-22): LanguageTool on every published course (en, es, fr, nl, pt and the Italian, Spanish and English
   sides; it has no Vietnamese): about 25 faults corrected, among them the Dutch diminutive «rekeningetje», taught as «rekeninkje» in
   Foundation 47 and 49 (checked on woordenlijst.org). Before it, v1.20.0 (same day): Italian→Russian complete (see 3d).
-  Done pairs, 13 of 24: it→en, es→vi, it→nl, en→es, it→pt, es→fr, it→fr, it→es, en→fr, en→nl, en→vi, it→ru, it→de.
+  Done pairs, 14 of 24: it→en, es→vi, it→nl, en→es, it→pt, es→fr, it→fr, it→es, en→fr, en→nl, en→vi, it→ru, it→de, it→zh.
   Italian→German ran in marea-guard.service (guard stage "de-it <stage>" in ~/.config/marea-guard-stage). To run a stage: write it
   there, `systemctl --user enable --now marea-guard.timer`, `systemctl --user start --no-block marea-guard.service`; to pause:
   `systemctl --user disable --now marea-guard.timer`, `systemctl --user stop marea-guard.service` and an empty stage file. Notes on the two German Assimil books are
