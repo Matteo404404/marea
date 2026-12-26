@@ -267,3 +267,11 @@ The faults that came back there week after week. Tick each one before you finish
 - 呛人 is qiàng rén (smoke that stings); 坐下来 zuò xiàlai; 就算……了 "it already counts as" is jiù suàn, 就算 "even if" jiùsuàn (lessons 29, 32, 33).
 - A character is masculine in Italian: "lo shì di shìqing", "è lo zài di xiànzài" (lesson 34).
 - One gloss for a new word in the lesson and in the revision: 团建 "gita aziendale", 订金 "acconto" (lessons 32, 34, 35).
+
+## Rules added after week 6
+
+- Count every exercise before finishing, office sentences too: at least fifteen characters ("对此，我们高度重视。" is ten; lessons 36–42), and a word of a later lesson is not met (视为 in 36, a lesson before 38 brings it).
+- A claim that a word "already stood in lesson N", or what a title or a word plays on, is checked in that very text: 视为 is not in 36, 认为 starts in Fondamenti 89, 一声 in Perfezionamento 10, the title of 40 has no 告 (lessons 38, 40, 41).
+- "本台", "我方" are the speaker's own ("questo ufficio", "la scrivente"); "codesto" is only the addressee's (贵台) (lesson 40).
+- A reporter, a teacher or a lawyer keeps the gender of `voices:` in the task's Italian too: "la giornalista" (lesson 37).
+- A note says nothing that sounds like an explanation and is none ("la frase arriva a un punto, e lì si ferma"): say what the word does, or cut (lessons 36, 38, 39, 40).
