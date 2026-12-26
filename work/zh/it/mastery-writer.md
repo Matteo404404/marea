@@ -368,3 +368,6 @@ The faults that came back there week after week. Tick each one before you finish
 - The Italian takes the right person and sense of a line: 你又辣又苦了 is said to the boy ("amaro"), 跑得远 is far off key, not "from far away", 第一个音 is a sound, not a syllable, 有点儿甜 is not "troppo dolce" (lessons 92–95).
 - Every subject of Grammar and Notes of the block reaches a note, the revision's too: the diary by the hour, the hot tea, 够了，够了 twice, the daughter at the door (lessons 92, 94, 98).
 - A polite refusal is not glossed by its words: the «够了，够了» that loses the plate is "insist a little", not "I want no more" (lesson 98).
+- 过 "past, across, too far" keeps its tone (走过沙漠 zǒuguò shāmò, 煮过了头 zhǔguòle tóu); only 过 of experience is guo (lessons 95, 97).
+- 每当 měidāng, 初二 chū'èr, 飞快 fēikuài, 坐下 zuòxia, 看不懂 kànbudǒng, 洗碗 xǐ wǎn (lessons 92, 93, 96, 97, 98).
+- What an Italian cooks in Italy is pasta in the Italian line, also when the Chinese says 面条 (lesson 95).
