@@ -228,3 +228,11 @@ The faults that came back there week after week. Tick each one before you finish
 - The why of a character's part is given only when it is true: 冫 in 凑 says nothing (lesson 11). No claim about "un cinese": say who, in this scene.
 - Pinyin: 上大学 shàng dàxué, 还给 huán gěi, 直说 zhí shuō, 追加 zhuījiā, 仅供参考 jǐn gōng cānkǎo, 嘴里 zuǐ li, 销售部 xiāoshòubù (lessons 9–14).
 - A schema in a note has its pinyin too: «没……没…… méi…… méi……», not «没A没B» (lesson 9).
+
+## Rules added after week 3
+
+- An exercise for a figure, a fallacy or a euphemism is a real instance of it, used in its own sense: a house filling up with shopping is no 滑坡谬误 (17), and «公司刚刚调整结构，没有人离开» turns the euphemism against itself (18).
+- Every item of the Grammar field is written somewhere, the short ones too: the name 反问 (15), 零A (16), who a euphemism protects and 谁都……谁也不 (18), the refutation by a plain fact and 不管……都 (19).
+- A rubric asks only for the form the model answer has: not «将永远» when the model says 将不再, 将第一次 (15).
+- 咬 of a mosquito is "pungere" in Italian, never "mordere" (20); 让你穿条裤子都不行 is "non posso nemmeno farti mettere", not "non riesci nemmeno a mettere" (17).
+- Pinyin: 一大束 is read as a name (write 一束很大的花); 这么直的话 is zhí de huà; 过 after a verb is guo, fànguo cuò, méi shàngguo dàxué (17, 18, 20).
