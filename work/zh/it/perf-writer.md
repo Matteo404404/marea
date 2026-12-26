@@ -247,3 +247,11 @@ Report briefly: per lesson the checker output, the pinyin lines you wrote by han
 - 唯独 leaves out one thing, not one person: "una cosa sola non sapeva fare", never "soltanto lui non sapeva" (lesson 57).
 - 越来越 is yuè lái yuè, 每天 měi tiān, 一整天 yì zhěngtiān, everywhere (lessons 41, 57, 62).
 - After "dovunque" and "tanto vale che" the Italian verb is a subjunctive with its subject: "dovunque tu vada", "che tu la dica" (lessons 60, 61).
+
+## Rules added after week 10
+
+- A connective needs the logic it states in an exercise: 何况 adds a further reason to a first one, 也就是说 draws what follows from a premise, 却 stands in the half that goes against expectation (lessons 64, 65, 67: 这家店的饺子好吃，何况它很便宜; 明天不去了，也就是说，周末你自己去).
+- A blank fails when an everyday sister fits the Italian: 哪怕 (即使), 然而 (但是), 靠 (看), 恨不得 (巴不得) (lessons 65, 68, 69).
+- A four-character saying keeps its usual grammar: 一五一十地 stands before the verb, not 讲得一五一十; 心里七上八下 takes 心里 (lesson 66).
+- An «it:» line holds no Chinese character, also where the text speaks of a word: the word goes in pinyin in quotation marks; a string without punctuation is rendered, not left out (lessons 67, 68, 69).
+- What a note says of a structure is checked on its line: in 是他让孩子这么说的, 是 puts 他 in relief, it does not move a long subject after the verb (lesson 67).
