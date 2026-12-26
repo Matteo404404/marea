@@ -1,13 +1,13 @@
 """Two characters written joined in one lesson and apart in another: compares the pinyin of all the sentences.
-usage: python3 work/tools/joins_zh.py FOLDER (from the repository). Most lines are right (了 at the end of a sentence, a verb with its object): read the rest."""
+usage: python3 -I work/tools/joins_zh.py FOLDER... (from the repository; F, P, M = the first letter of the folder). Most lines are right (了 at the end of a sentence, a verb with its object): read the rest."""
 import re,glob,collections,sys
 sys.path.insert(0,"work/tools"); import check_zh as zh
 seen=collections.defaultdict(lambda:{0:[],1:[]})
 d=zh.Dictionary()
 import unicodedata
 def bare(s): return "".join(c for c in unicodedata.normalize("NFD",s.lower().replace("ü","v")) if not unicodedata.combining(c))
-for f in sorted(glob.glob(sys.argv[1]+"/[0-9]*.txt")):
-    ls=open(f,encoding="utf-8").read().split("\n"); n=f[-7:-4]
+for f in [f for d_ in sys.argv[1:] for f in sorted(glob.glob(d_+"/[0-9]*.txt"))]:
+    ls=open(f,encoding="utf-8").read().split("\n"); n=f.split("/")[-2][0].upper()+f[-7:-4]
     for i,l in enumerate(ls):
         if not l.startswith("- "): continue
         p=next((x[8:] for x in ls[i+1:i+3] if x.startswith("  pron: ")),None)
