@@ -224,3 +224,6 @@ Report briefly: per lesson the checker output, the pinyin lines you wrote by han
 - The Italian of a line about "those who like it" adds no noun the Chinese lacks, and 来了客人 before 说着说着…一说就是半天 is a habit, not one visit (lesson 44).
 - Every "refs:" of a revision is grepped in that lesson's text, never guessed (lesson 49: 21 for 越……越 and 办公室).
 - Every chosen subject of the block's Notes reaches a note (lessons 43, 46, 47: 这就对了, 多大年纪, 从早喝到晚, 上班); a field "five lines" of an aside is its length, not an instruction to print.
+- An exercise in the past of the story stays in the past in Italian: 正要出门，忽然响了起来 is "Stava per uscire, quando ... ha squillato" (lesson 44).
+- An Italian sentence has one subject: not "Con un paziente come Lei, se non gli si scrive ..., non si dà pace" (lesson 45), not "Chiacchierando, fuori è calato il buio" (lesson 44).
+- 故 never stands before 意大利人: the eye reads 故意 (lesson 46, now 故多数意大利人).
