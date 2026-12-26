@@ -184,3 +184,11 @@ Report briefly: per lesson the checker output, the pinyin lines you wrote by han
 - The learner never reads how the course was checked: no "nessuna riga dei due corsi lo contiene", no "ricerca su foundation" (lesson 21). A "Completamento" gives the form, its use, one example with its Italian, and stops.
 - The pinyin of a quote keeps the joins of the line it comes from: duànle, diàole, kèqile inside a sentence, never "duàn le" (lessons 16, 17, 21).
 - An essay that speaks to the reader with 你 stays with tu: a 您 inside it is somebody's voice and stands in quotation marks (lesson 18, the navigator).
+
+## Rules added after week 4
+
+- Read the Italian of an exercise against its Chinese word by word before keeping it: it must say the same thing and be something that happens (lesson 26, 音量太小 rendered "parla troppo forte"; lesson 25, «直到现在» glued in pinyin and «一本一本地» as "běndì"; lesson 24, goods that 延期).
+- A blank of ex2 is the step of this lesson and no printed word gives it away: not 加班 before 加, and never a word used in its mainland sense in a lesson on another usage (lesson 22, [加班]加到; lesson 27, 不会啊 as "I can't").
+- Every item of the block's "explained" list reaches a note or a table, also those the text lacks (lessons 22, 24, 25: 高铁, 空调, 可, 令人, 然后).
+- A claim on characters is checked on the simplified form and on the two words compared: 线 has 纟, not 糸; 秤 and 称 are two characters (lessons 22, 25).
+- The learner never reads how a fact was checked: no "Controllato il ...", no "compare solo nella nota" (lessons 27, 28).
