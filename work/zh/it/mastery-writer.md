@@ -308,3 +308,8 @@ The faults that came back there week after week. Tick each one before you finish
 - 您 in Chinese is Lei in every Italian line of that speaker, short ones too, and a sudden 你 is tu: "Sei ingrassato" and "Ma va'" were said to a 您; 谢谢你 to the clerk was made Lei (lessons 57, 62).
 - Read the two exercises for cause and sound before anything: 蓝 for 兰 is no mistake one can hear, a washed car answers no 有道理, a small room makes nobody bend, a boss does not 独当一面 (lessons 57, 58, 60, 61).
 - Every note ends on its own line and says a thing that is true of the line: two notes glued as "esce.3.", a source's three books given to one author, and filler such as "la frase è la sua prima battuta da trovatore" were all there (lessons 58, 59, 61, 62).
+- V + 成 + 了 is V chéngle: 听成了 tīng chéngle, 念成了 niàn chéngle; V + 坏, 光 are one word: 洗坏了 xǐhuàile, 丢光了 diūguāng le (lessons 60, 61, 62).
+- 见一面 jiàn yí miàn, 从头到尾 cóngtóudàowěi, 这回 zhè huí (lessons 58, 60, 62).
+- Verses in the Italian line are separated by " / ", all of them in the lesson the same way (lesson 58).
+- A book title inside a note stands in «» with its pinyin, or is left out; never bare 《》 (lesson 58).
+- `refs:` separates the numbers with spaces, no commas (lesson 63).
