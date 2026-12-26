@@ -344,3 +344,7 @@ The faults that came back there week after week. Tick each one before you finish
 - A fact in a note is true of the very thing: 苏轼 is a Song poet, not Tang; 骂 has two 口 on top, not 罒; 小鲁 is 小 + surname, not a whole name; 凉 is not "tiepido e freddo insieme" (lessons 82, 83, 84).
 - The narrative of a text keeps the tense of the plan's Italian last line from the first line on: "disse" at the end means passato remoto and imperfetto everywhere (lesson 84).
 - 她 and 他 are read in the Chinese before the noun is translated: 一个背着书包的孩子，她 is "una bambina" (lesson 80).
+- 一千 yìqiān, 一万 yíwàn are one word before a measure word; "only want" is zhǐ yào, "as long as" zhǐyào; 慢慢 mànmàn, 刚刚 gānggāng, 道理 dàoli, 楼下 lóu xià (lessons 78, 80, 81, 84).
+- V + 好 "ready, well" is one word: 抄好 chāohǎo, 想好 xiǎnghǎo, 包好 bāohǎo (lessons 79, 83).
+- 字 is "carattere" in Italian, never "parola", above all where one reads the first of every verse (lessons 83, 84).
+- When the Chinese rhymes to make one laugh, the Italian rhymes too, and says the same thing (lesson 84).
