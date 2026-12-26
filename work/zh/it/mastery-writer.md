@@ -217,3 +217,9 @@ The faults that came back there week after week. Tick each one before you finish
 - Italian to check aloud: "all'una", not "alle una"; 周六 of one story is "sabato", not "il sabato"; 请 on a child's notice is "per favore" (lessons 4, 7).
 - 第五天 is dì wǔ tiān; V+出去 / 下来 is fā chūqu, tíng xiàlai; 忍不住 rěnbuzhù; 谁也不见 bú jiàn is two words (不见 bújiàn is "sparito") (lessons 3, 4, 6, 7).
 - In a rubric each point is one plain sentence: read it as the learner who ticks it (lesson 3).
+
+## Rules added after week 2
+
+- A word or particle that a later line takes up again gets one Italian word that works in every place, chosen before the first line: 好啊 glad and angry is "ah, bene" three times, never "ci sto" and then "lo stesso «ah, sì»"; a note on «吧» needs something of it to be seen in the line (lesson 9).
+- Before the Italian or a note of a punchline or a flattering answer, work out who speaks to whom and who gains: who lends what to whom (11, last line), 我还以为没完呢 "I thought there was more" (14), 老同学 said to a woman (11).
+- The word of a blank stands nowhere else in the exercises of the lesson, in ex1 or ex2: not 不赖 or 凑合 translated in ex1 and blanked in ex2 (12), not 创造力 or 随时 (13).
