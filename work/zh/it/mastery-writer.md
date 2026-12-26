@@ -301,3 +301,10 @@ The faults that came back there week after week. Tick each one before you finish
 - 上大学 is shàng dàxué (上 is the verb); 坐到晚上 zuò dào wǎnshang (lessons 50, 51).
 - When the Italian line keeps a Chinese word in pinyin, its sense stands beside it in brackets the first time; the last word of a joke is given in Italian (lesson 54, "Tiramisù").
 - Title and first line say the same thing in the same person: tu with tu (lesson 50).
+
+## Rules added after week 9
+
+- A line whose joke is a sound shows the pinyin word in the Italian itself, with its sense in brackets, in every line that turns on it: "ciao" alone loses 吵, "quattordici" loses 四 / 十, "Il fratello" loses 哥拉 (lessons 57, 60, 61).
+- 您 in Chinese is Lei in every Italian line of that speaker, short ones too, and a sudden 你 is tu: "Sei ingrassato" and "Ma va'" were said to a 您; 谢谢你 to the clerk was made Lei (lessons 57, 62).
+- Read the two exercises for cause and sound before anything: 蓝 for 兰 is no mistake one can hear, a washed car answers no 有道理, a small room makes nobody bend, a boss does not 独当一面 (lessons 57, 58, 60, 61).
+- Every note ends on its own line and says a thing that is true of the line: two notes glued as "esce.3.", a source's three books given to one author, and filler such as "la frase è la sua prima battuta da trovatore" were all there (lessons 58, 59, 61, 62).
