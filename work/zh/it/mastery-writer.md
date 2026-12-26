@@ -206,3 +206,10 @@ The faults that came back there week after week. Tick each one before you finish
 - `refs:` are grepped, never guessed.
 
 **The pinyin joined as in the other two courses**: yuè lái yuè, měi tiān, yì zhěngtiān, zhèzhǒng, nàzhǒng, zhèwèi, nàwèi, gèwèi, bù néng, guì gōngsī, huí jiā, pá shān, shàngchuáng, yí bù, wǎng qián, hǎo jǐ, 没过几天 méi guò jǐ tiān. The check over all three: `python3 -I work/tools/joins_zh.py work/zh/it/foundation work/zh/it/perfectionnement work/zh/it/mastery | grep M` (many rows are two different words: read the lines, look only at yours).
+
+## Rules added after week 1
+
+- Read each exercise as a small story and ask whether it can happen: no thought arrives after its own proof (3: «只回了“收到”，我还以为他没看»), no time the app forbids (3: a message withdrawn after three minutes), no cause that does not cause (4: not trading, so the price stands still), and the verb of the thing (5: a football is 踢, not 打).
+- The court, classical and office forms keep their own speaker and company: «儿臣» is only what a child calls himself, never what the father calls the child (6); «乃是» goes with «今日», not «今天» (6); «和面» is huó, so keep a two-reading verb out of an exercise (3).
+- A task that asks to rewrite or answer gives in task.it what is to be rewritten, and its rubric asks only for what the plan's model does (6: five breakfast sentences that the task never showed).
+- A revision table has a real row or no row: no «(sotto)» in a cell, no example moved to another column or register to fill it, no «Completamento» in another sense (7: «从今天起» as net speech, «用餐» as classical, «掉坑里» for "cadere").
