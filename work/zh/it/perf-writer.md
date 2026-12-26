@@ -227,3 +227,11 @@ Report briefly: per lesson the checker output, the pinyin lines you wrote by han
 - An exercise in the past of the story stays in the past in Italian: 正要出门，忽然响了起来 is "Stava per uscire, quando ... ha squillato" (lesson 44).
 - An Italian sentence has one subject: not "Con un paziente come Lei, se non gli si scrive ..., non si dà pace" (lesson 45), not "Chiacchierando, fuori è calato il buio" (lesson 44).
 - 故 never stands before 意大利人: the eye reads 故意 (lesson 46, now 故多数意大利人).
+
+## Rules added after week 8
+
+- Before keeping a blank, try 都, 一顿 / 一通, 一丝 / 一线, 满脸 / 一脸, 但是: if one fits, the Italian cannot settle it and the sentence changes (lessons 50, 51, 55: [一律]八块钱, 骂了一[顿], [一丝]希望, [却]没有考上).
+- Compute every number and tense of the Italian from its line: 六百八 is 680, not 608, and 车刚开 in a tale is "era appena partito" (lessons 51, 52).
+- An exercise word must have stood in a text up to that very lesson: run plan_zh.py on the exercises, never borrow from a later lesson (lesson 50: 公共汽车 is first in lesson 53).
+- Every item of the block's Grammar and every subject of its Notes and Characters is ticked against the notes (lessons 50–54: 凡……者, 只 «一», 变回, 从A讲到B, 还得, 老伴儿, 榴莲, 门, 就差, «发»).
+- Notes go in line order, and each gloss is checked word by word: 于 is not "ieri", 啦 is not "esatto" (lessons 50, 52, 53).
