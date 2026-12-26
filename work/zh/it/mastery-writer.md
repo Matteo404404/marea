@@ -279,3 +279,11 @@ The faults that came back there week after week. Tick each one before you finish
 - 过年再说 is "se ne riparla a Capodanno", never "dopo" (lesson 39). 面条 is "noodles" everywhere, never "spaghetti" (lesson 42).
 - 老 + surname is "il vecchio Hao", "il vecchio Yin", never "Lao Hao" (lessons 35, 42).
 - A clause of a contract or of a ruling must be true to what the Chinese measures: 以……为准 names the thing that decides (lesson 38).
+
+## Rules added after week 7
+
+- Before the first `it:` line or note, fix each speaker's gender from `voices:`, a title and a surname too: 翁教授 who speaks as f is "la professoressa Weng" everywhere (lesson 46).
+- A sentence with 连……也 / 都 比不上 or 为……所 is turned round before it is translated: 连松烟墨也比不上 says that the famous ink is the one beaten, and 为广大顾客所熟悉 does say by whom (lessons 44, 47).
+- A character memory aid is checked part by part: 瓜 has the hook inside and 爪 has not; 玫瑰 have 王, not 木; 把 puts the object, not the subject, before the verb (lessons 45, 47, 48).
+- No note repeats the plan's instruction to the writer ("Cultura:", "non ha fonte", "si dice che lui la usa, mai che l'ha inventata"): write the fact itself, only as sure as the block has it (lessons 45, 47, 48).
+- The column "Nel parlato" or "forma parlata" of a revision table holds Chinese, the Italian sense has its own column; and a table has a row for every item of its section, one from each lesson (49: no example row, no title and no thanks of a paper).
