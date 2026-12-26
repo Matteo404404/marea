@@ -213,3 +213,6 @@ Report briefly: per lesson the checker output, the pinyin lines you wrote by han
 - An exercise is used once: not the same sentence in ex1 and in ex2, not two with one frame, not a text line with its object changed (lesson 38, 这算什么 and 她那是随便说说 twice; lessons 36, 37, 经研究 and 这双旧鞋穿了十年).
 - A note claims only what the block or the line shows: no rule of use of your own, and a point the block states is not turned into its opposite (lesson 38, "il detto viene sempre prima di una domanda"; lesson 37, «二手» is "the ordinal", not "non è un numero d'ordine").
 - Count the block's items against the notes before finishing: every saying, the name of its kind and every "explained" structure (lesson 38, «千里送鹅毛» and «歇后语» were in no note; lesson 39, «既……也……»).
+- «» hold Chinese only; an Italian gloss stands in "..." (lessons 36–41: «non darle retta»). A Chinese word in the opening lines or in a heading of a revision has its «» and its pinyin (lesson 42: (之, 其, 所)).
+- 王姐 is "signora Wang", explained once in a note; no "Wang jie" in an Italian line (lesson 41). Check in `voices:` who says the line before naming the speaker in a note (lesson 41: 别的意思 is the young man's).
+- The Italian of a comic notice is the Italian of a real one: "Esaminato il caso, l'azienda decide", not "Dopo esame" (lessons 36, 42).
