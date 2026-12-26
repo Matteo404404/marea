@@ -178,3 +178,31 @@ No git, no cargo, nothing outside your own lesson files. Characters are searched
 8. `pinyin_zh.py --write` run last on the final text and its pinyin read; check_zh.py prints nothing, its `--unknown` list read; then `marea --check` prints only "ok, 1 lessons".
 
 Report briefly: per lesson the checker output, the pinyin lines you wrote by hand in the exercises, which six exercises practise the step, the facts marked "to check with a source", any line of the plan that seems wrong or unnatural to you.
+
+## Rules carried over from the second course (its weeks 4–10)
+
+The faults that came back there week after week. Tick each one before you finish a lesson.
+
+**The Italian of the lines**
+- Say to yourself what the line means, then write it: 多了一个跟我一起洗碗的人 is "ho una persona in più che lava i piatti con me" (the son-in-law), never "ne ho guadagnata una"; 唯独不会说假话 is "una cosa sola non sapeva fare", never "soltanto lui non sapeva"; 你问她，是什么意思 is "tu che chiedi di lei, che vuol dire?"; 遛狗呢，您这是？ asks the other person.
+- Hear the Italian as an Italian does: "pensaci tu" is "take care of it"; "ieri sera" is not the night one slept ("stanotte"); "mi ha tolto cinquecento yuan" is a theft ("mi ha fatto ... di sconto"); 想多了 is "farsi troppe idee"; 后果自负 "a suo rischio e pericolo".
+- Compute numbers and tenses: 六百八 is 680; 车刚开 in a tale is "era appena partito"; a story of the past stays in the past in the exercises too.
+- One subject for each Italian sentence; after "dovunque" and "tanto vale che" a subjunctive with its subject. A comic notice is written as a real one is: "Esaminato il caso, l'azienda decide".
+- Classical verse: first say who does what (言师采药去: "dice che il maestro è andato").
+- 小何 is Xiao He, never "He" alone; 王姐, 谭姐 are "signora", explained once in a note; 老师 follows `voices:` (f: "professoressa", "maestra"). Who says 您 keeps Lei to the end, also when he is surprised.
+- A noun that comes back as 那本书 is one from its first line; one thing has one Italian name through title, lines and notes.
+
+**The exercises**
+- Read each for its sense and its reason: 别把困难放在眼里 does not mean "non sottovalutare"; 何况 adds a further reason to a first one, 也就是说 draws what follows, 却 stands in the half that goes against expectation; 把 wants something after the verb.
+- Before keeping a blank try its sisters: 都 / 一律, 一顿 / 一通, 即使 / 哪怕, 但是 / 然而, 然后 / 随后, 巴不得 / 恨不得, 看 / 靠, 是 / 而是. If one fits the Italian, blank another word.
+- 一个字也没错, not 不错 ("not bad"). 故 never before 意大利人 (the eye reads 故意). A saying keeps its usual grammar: 一五一十地讲, 心里七上八下.
+- Not the same sentence or frame twice in a lesson; a word made of met characters can be unmet (香味, 俩, 回国): run plan_zh.py before finishing.
+
+**The notes and the tables**
+- Tick every item of the block's Grammar, Notes and Characters: each reaches a note or a table, also those the text lacks.
+- Notes in line order; look in `voices:` who speaks before you name the speaker; a claim only as the block has it, a part of a character only where the simplified form has it (线 has 纟, 瓷 has 瓦 below).
+- "Fondamenti, lezione N" means that word in that sense (粉丝 in 90 is vermicelli, 至于 in 8 is "quanto a").
+- «» hold Chinese only, an Italian gloss stands in "..."; also in the opening lines and headings of a revision a Chinese word has «» and pinyin. An `it:` line holds no Chinese character: pinyin in quotation marks.
+- `refs:` are grepped, never guessed.
+
+**The pinyin joined as in the other two courses**: yuè lái yuè, měi tiān, yì zhěngtiān, zhèzhǒng, nàzhǒng, zhèwèi, nàwèi, gèwèi, bù néng, guì gōngsī, huí jiā, pá shān, shàngchuáng, yí bù, wǎng qián, hǎo jǐ, 没过几天 méi guò jǐ tiān. The check over all three: `python3 -I work/tools/join_zh.py work/zh/it/foundation/*.txt work/zh/it/perfectionnement/*.txt work/zh/it/mastery/*.txt` (many rows are two different words: read the lines, look only at yours).
