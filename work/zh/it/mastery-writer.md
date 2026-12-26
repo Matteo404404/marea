@@ -262,3 +262,8 @@ The faults that came back there week after week. Tick each one before you finish
 - 落 has two readings that matter: 落在办公室 "left behind" is là, 落在手里 "ends up" is luò; keep the first out of an exercise (33).
 - A verb-and-noun table of a revision holds every pair the week's lesson teaches, the unprinted ones under "Completamento" (35: 养成习惯, 履行合同 and 引起注意 were missing).
 - 字 counted or changed is "carattere" in every line, not "parola" (34, 35); a 搭配 is "accoppiata", never "collocamento", which is finding someone a job (31).
+- "Per ricordarlo" must be true and make sense as Italian: read it alone (lessons 32, 33).
+- Who speaks: in a two-voice dialogue the odd lines are one person's and the even lines the other's; check it before "la smentita del figlio" (lesson 33).
+- 呛人 is qiàng rén (smoke that stings); 坐下来 zuò xiàlai; 就算……了 "it already counts as" is jiù suàn, 就算 "even if" jiùsuàn (lessons 29, 32, 33).
+- A character is masculine in Italian: "lo shì di shìqing", "è lo zài di xiànzài" (lesson 34).
+- One gloss for a new word in the lesson and in the revision: 团建 "gita aziendale", 订金 "acconto" (lessons 32, 34, 35).
