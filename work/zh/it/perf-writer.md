@@ -195,3 +195,11 @@ Report briefly: per lesson the checker output, the pinyin lines you wrote by han
 - Who says Lei goes on with Lei when he is surprised too: 让我看看 to a teacher is "Mi faccia vedere", not "Fammi" (lesson 28).
 - Read the Italian phrase for what an Italian hears: "pensaci tu" is "take care of it", not 你自己想想; "ieri sera" is not when one slept, that is "stanotte" (lessons 22, 27).
 - 小何, 小宝 keep "Xiao" in Italian (Xiao He), never the surname alone: "He" (lesson 24). 贵公司 is two words, guì gōngsī.
+
+## Rules added after week 5
+
+- Say every exercise aloud before keeping it: 把 needs something after the verb, 决定 takes no 吧, 就有打折 is not said (lessons 31, 33: 他把这首诗倒着背, 我决定从头学起吧).
+- In a blank no sister form of the course also fits: not 而是 where 是 works, not 不见得 where 未必 works; and three of the five are this lesson's grammar, not names of places or met words (lessons 29, 31, 32).
+- A part of a character is where the simplified form has it, and a claim about who is subject is checked on the line: 瓦 is under 瓷, 今天 is not the subject of 我不是少了一个女儿 (lessons 29, 32).
+- A column or item the block's Sections name is in the table: "place in the sentence", 三来, «那顶谁也不敢再提的帽子» (lessons 34, 35).
+- One Italian name for one thing through title, lines and notes (帽子 "cappello", not also "berretto"), and 字 is "carattere", never "lettera" (lessons 32, 34).
