@@ -334,3 +334,6 @@ The faults that came back there week after week. Tick each one before you finish
 - A tale keeps one tense from the first Italian line to the last, and 人家, 他 are traced to their person before they are translated: 人家女儿 is the seller's daughter (lessons 72, 74, 76).
 - A note counts what it says it counts and says only what the block's step needs: three «把», not four; 限购 is the verb "limitare"; a memory aid uses the parts that the simplified character has (lessons 71, 73, 74, 75).
 - Tick Grammar and Notes item by item before finishing: «流水句», quotation marks as distance, the subjects of the train and of 就着, the grandmother's hen as a hen (lessons 72, 74).
+- Read the characters before the pinyin: 来稿中选出来的 is láigǎo zhōng xuǎn chūlai de ("chosen among"), not zhòngxuǎn (lesson 75).
+- 开门 kāi mén, 台上 tái shang, 系好了 jìhǎo le, 想好了 xiǎnghǎole, 订好了 dìnghǎole, 坐下了 zuòxia le, 亲口 qīnkǒu, 看一看 kàn yi kàn; 再说 "then say" is zài shuō, "besides, later" zàishuō; V + 到 + place or limit is apart: 过到一块儿 guò dào yíkuàir (lessons 71–76).
+- A note that counts ("in six characters") is counted again after every change (lesson 74).
