@@ -65,7 +65,7 @@ OK = {"这个": "zhège", "那个": "nàge", "哪个": "nǎge", "一个": "yī g
       "乱七八糟": "luànqībāzāo", "窝心": "wōxīn", "学习班": "xuéxíbān",
       # the word in the dictionary is another one: 把手 the handle, 口气 the tone of voice, 松下 the firm
       "把手": "bǎ shǒu", "叹了口气": "tànle kǒu qì", "松下": "sōng xià", "谈谈": "tántan", "说不出来": "shuōbuchūlai", "说不出": "shuōbuchū", "说不出话来": "shuōbuchū huà lái",
-      "算了": "suàn le", "算了一": "suànle yī", "一眼": "yī yǎn", "多了一": "duōle yī", "准备好": "zhǔnbèi hǎo", "放手": "fàngshǒu", "一天天": "yī tiāntiān",
+      "算了": "suàn le", "一眼": "yī yǎn", "多了一": "duōle yī", "准备好": "zhǔnbèi hǎo", "放手": "fàngshǒu", "一天天": "yī tiāntiān",
       # measure words that paint stay apart like every measure word: yí zhèn dàyǔ, yì liǎn huáiyí
       # Mastery
       "干饭": "gànfàn", "转发": "zhuǎnfā", "涨停": "zhǎngtíng", "摇摇头": "yáoyao tóu", "起不来": "qǐbulái", "儿臣": "érchén", "倒垃圾": "dào lājī", "家人们": "jiārénmen",
@@ -804,7 +804,7 @@ def sentence(d, text, pron, whole=True):
         w = "".join(chars[i:k])
         if re.fullmatch(r"(.)不\1", w) and w not in OK:  # 动不动 is a word
             yield True, f"{w} {here(i, k)}", "apart: shì bu shì"
-        elif k - i > 1 and "o" in d.get(w) and any(g == " " for *_, g, _ in d.readings(w)[0][1]):
+        elif k - i > 1 and "o" in d.get(w) and any(g == " " for *_, g, _ in d.readings(w)[0][1]) and (w[-1] != "了" or "".join(chars[k:k + 2]) != "一下"):  # 算了 "drop it", but 算了一下
             yield True, f"{w} {here(i, k)}", f"apart: {said(d, w, d.readings(w)[0][1])}"
         elif k - i > 1 and set(w[:-1]) <= set(COUNT) and (w[-1] == "个" or "classifier" in d.kinds(w[-1]) and not d.readings(w)) and w[-1] not in COUNT + "号点":
             yield True, f"{w} {here(i, k)}", "a number and its measure word are apart"
@@ -1044,7 +1044,7 @@ RIGHT = {  # Chinese: its pinyin; nothing certain may be found
     "银行在哪儿？": "Yínháng zài nǎr?", "他跑得很快。": "Tā pǎo de hěn kuài.", "我得走了。": "Wǒ děi zǒu le.", "我们都会说汉语。": "Wǒmen dōu huì shuō Hànyǔ.",
     "他长大了，头发很长。": "Tā zhǎngdà le, tóufa hěn cháng.", "第一课，十一点，一九九八年。": "Dì yī kè, shíyī diǎn, yī jiǔ jiǔ bā nián.",
     "我去过西安，女儿没去过。": "Wǒ qùguo Xī'ān, nǚ'ér méi qùguo.", "我听不懂，也看不见。": "Wǒ tīngbudǒng, yě kànbujiàn.", "你看一看吧。": "Nǐ kàn yi kàn ba.",
-    "我们一起去吃饭，好吗？": "Wǒmen yìqǐ qù chī fàn, hǎo ma?", "3点见！": "Sān diǎn jiàn!", "我用手机唱卡拉OK。": "Wǒ yòng shǒujī chàng kǎlā OK.",
+    "我们一起去吃饭，好吗？": "Wǒmen yìqǐ qù chī fàn, hǎo ma?", "3点见！": "Sān diǎn jiàn!", "我算了一下。": "Wǒ suànle yíxià.", "我用手机唱卡拉OK。": "Wǒ yòng shǒujī chàng kǎlā OK.",
     "他睡着了，灯还亮着。": "Tā shuìzháo le, dēng hái liàngzhe.", "还书的人还没来。": "Huán shū de rén hái méi lái.", "这个东西不错，对不对？": "Zhège dōngxi búcuò, duì bu duì?",
     "快进来吧，他出去了。": "Kuài jìnlái ba, tā chūqu le.", "我不知道。": "Wǒ bù zhīdao.", "他只有一只猫。": "Tā zhǐ yǒu yì zhī māo.",
     "爱去不去！": "Ài qù bú qù!", "你们的朋友们呢？": "Nǐmen de péngyoumen ne?", "不对不对，不是这样。": "Bú duì bú duì, bú shì zhèyàng."}
