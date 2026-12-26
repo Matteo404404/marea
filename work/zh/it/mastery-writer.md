@@ -313,3 +313,11 @@ The faults that came back there week after week. Tick each one before you finish
 - Verses in the Italian line are separated by " / ", all of them in the lesson the same way (lesson 58).
 - A book title inside a note stands in «» with its pinyin, or is left out; never bare 《》 (lesson 58).
 - `refs:` separates the numbers with spaces, no commas (lesson 63).
+
+## Rules added after week 10
+
+- An exercise on an idiom keeps the idiom's own sense and object, and the sentence must hold together: 狼吞虎咽 is only for food, 差强人意 does not go with «不算满意», nobody sends an incurable patient to another doctor, hearing a door is no «说走就走» (lessons 65, 66, 67).
+- Translated idiom is a blanked idiom given away: a word in [ ] of ex2 is not used or translated in ex1, so share the six idioms of a lesson between the two (lesson 66: four of five were in both).
+- A chain or a pun on sound shows the pinyin in every Italian line of the chain, and in the Italian of the model: translating the senses alone leaves nothing chained (lesson 70).
+- Who is the subject of a report in code is checked: «刚接完一个电话» is the boss, not the speaker, and «自己开个小店» is the grandson's own shop (lessons 65, 69).
+- A note on a character says where the part really is (the dot of «兔» is at the bottom right) and one «Per ricordarlo» makes sense alone; one character note a lesson, not two or three (lessons 64, 65, 67, 68).
