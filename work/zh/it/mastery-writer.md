@@ -254,3 +254,11 @@ The faults that came back there week after week. Tick each one before you finish
 - The dots of a schema are always six: «既然……，那就……», in the pinyin too; 过 in 曾经……过 is guo (lesson 24).
 - "Per poco non" takes the imperfetto: "per poco non urlavo" (lesson 24). An hour in the voice of a police report is "ore ventidue e otto minuti".
 - "One after the other" agrees with its noun: "si accese una lampada dopo l'altra" (lesson 27).
+
+## Rules added after week 5
+
+- The line that plants the end shows in Italian the thing the end takes up: «一张爸爸» is "un foglio di papà", not "un papà" (29); 终于 of a death is "finalmente", not "alla fine" (30).
+- A lesson on characters or words practises them in the exercises too, naming the parts or the word meant (“从”字是两个“人”), not with everyday sentences (33: no sentence of ex1 had the step).
+- 落 has two readings that matter: 落在办公室 "left behind" is là, 落在手里 "ends up" is luò; keep the first out of an exercise (33).
+- A verb-and-noun table of a revision holds every pair the week's lesson teaches, the unprinted ones under "Completamento" (35: 养成习惯, 履行合同 and 引起注意 were missing).
+- 字 counted or changed is "carattere" in every line, not "parola" (34, 35); a 搭配 is "accoppiata", never "collocamento", which is finding someone a job (31).
