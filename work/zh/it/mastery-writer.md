@@ -371,3 +371,10 @@ The faults that came back there week after week. Tick each one before you finish
 - 过 "past, across, too far" keeps its tone (走过沙漠 zǒuguò shāmò, 煮过了头 zhǔguòle tóu); only 过 of experience is guo (lessons 95, 97).
 - 每当 měidāng, 初二 chū'èr, 飞快 fēikuài, 坐下 zuòxia, 看不懂 kànbudǒng, 洗碗 xǐ wǎn (lessons 92, 93, 96, 97, 98).
 - What an Italian cooks in Italy is pasta in the Italian line, also when the Chinese says 面条 (lesson 95).
+
+## Rules added after week 15
+
+- 把A说成B means that B came out instead of A: the Italian says which word was meant and which was said (99: «把“卖”说成“买”» is "volendo dire mài, ha detto mǎi").
+- In a list of the holder's abilities, check whose action each clause is: in 能听懂“我马上就到” the one who has not left is the speaker heard, not the holder (99).
+- Block items that are easy to drop are the ones after the last semicolon: the seal and "every sentence true" (99), the one closing line of the last note and why an essay ends on another's words (100).
+- An exercise is read for its logic before its step: «下雨的时候，屋顶是去年才换的» holds nothing together (99).
