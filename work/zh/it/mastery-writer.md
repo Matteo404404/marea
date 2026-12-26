@@ -223,3 +223,8 @@ The faults that came back there week after week. Tick each one before you finish
 - A word or particle that a later line takes up again gets one Italian word that works in every place, chosen before the first line: 好啊 glad and angry is "ah, bene" three times, never "ci sto" and then "lo stesso «ah, sì»"; a note on «吧» needs something of it to be seen in the line (lesson 9).
 - Before the Italian or a note of a punchline or a flattering answer, work out who speaks to whom and who gains: who lends what to whom (11, last line), 我还以为没完呢 "I thought there was more" (14), 老同学 said to a woman (11).
 - The word of a blank stands nowhere else in the exercises of the lesson, in ex1 or ex2: not 不赖 or 凑合 translated in ex1 and blanked in ex2 (12), not 创造力 or 随时 (13).
+- A scale of judgements needs Italian words that Italians use as judgements: 凑合 "così così", not "va così"; 不赖 "mica male" or "non è mica male"; one character more in Chinese is one word more in Italian (还真行: "davvero passabile") (lesson 12).
+- Who says what, by `voices:`, before a note says "lei" or "lui": the car sold long ago is his (lesson 11).
+- The why of a character's part is given only when it is true: 冫 in 凑 says nothing (lesson 11). No claim about "un cinese": say who, in this scene.
+- Pinyin: 上大学 shàng dàxué, 还给 huán gěi, 直说 zhí shuō, 追加 zhuījiā, 仅供参考 jǐn gōng cānkǎo, 嘴里 zuǐ li, 销售部 xiāoshòubù (lessons 9–14).
+- A schema in a note has its pinyin too: «没……没…… méi…… méi……», not «没A没B» (lesson 9).
