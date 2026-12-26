@@ -236,3 +236,9 @@ The faults that came back there week after week. Tick each one before you finish
 - A rubric asks only for the form the model answer has: not «将永远» when the model says 将不再, 将第一次 (15).
 - 咬 of a mosquito is "pungere" in Italian, never "mordere" (20); 让你穿条裤子都不行 is "non posso nemmeno farti mettere", not "non riesci nemmeno a mettere" (17).
 - Pinyin: 一大束 is read as a name (write 一束很大的花); 这么直的话 is zhí de huà; 过 after a verb is guo, fànguo cuò, méi shàngguo dàxué (17, 18, 20).
+- An Italian gloss in a note stands in "...", never in '...' (lessons 15–20): single quotes are only for a quotation inside a quotation.
+- In a table "che cosa si dice / che cosa si intende" the second cell is the naked word (è vecchio, è morto, licenzia), never the euphemism again (lesson 21).
+- 到大街上去 is 大街上 + 去: dào dàjiē shang qù, not shàngqu; 穿上去 is chuān shàngqu; 上了年纪 shàngle niánjì; 一楼 yī lóu; 最好的 "the best" zuì hǎo de (最好 zuìhǎo is "had better") (lessons 15, 16, 18, 21).
+- 师傅 said to a driver is "Scusi" when one calls him; inside 您说得对 it falls: "Ha ragione Lei" (lesson 19).
+- The brackets of a blank hold the whole word: [受得了], not 受得[了] (lesson 18).
+- "Di' a un amico", with the apostrophe, is the imperative (lesson 16).
