@@ -378,3 +378,4 @@ The faults that came back there week after week. Tick each one before you finish
 - In a list of the holder's abilities, check whose action each clause is: in 能听懂“我马上就到” the one who has not left is the speaker heard, not the holder (99).
 - Block items that are easy to drop are the ones after the last semicolon: the seal and "every sentence true" (99), the one closing line of the last note and why an essay ends on another's words (100).
 - An exercise is read for its logic before its step: «下雨的时候，屋顶是去年才换的» holds nothing together (99).
+- 说成 shuōchéng, 心里 xīnli, 愣住了 lèngzhù le at the end of a sentence (lessons 99, 100).
