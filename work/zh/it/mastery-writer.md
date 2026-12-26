@@ -242,3 +242,11 @@ The faults that came back there week after week. Tick each one before you finish
 - 师傅 said to a driver is "Scusi" when one calls him; inside 您说得对 it falls: "Ha ragione Lei" (lesson 19).
 - The brackets of a blank hold the whole word: [受得了], not 受得[了] (lesson 18).
 - "Di' a un amico", with the apostrophe, is the imperative (lesson 16).
+
+## Rules added after week 4
+
+- No note before the last hands the reader what the end withholds, not even in passing: that the director does not remember a name (23, note on «加油啊»), the question «谁包的» (24, note 1).
+- A gloss that sounds clever is checked like a fact: two «谁…… 谁……» of a rule are one person (24), «两位» does count two (22), it is the reflected moon that breaks, not the well (27).
+- Blank words are counted over both exercises before finishing: «又», «总有», «没», «不», «更» stood elsewhere or twice in the same sentence (22, 23, 26).
+- A tale keeps passato remoto and imperfetto to its last line, the tasks' too (27); a girl detective is "la sottoscritta" (24).
+- A rubric point that the plan's model does not meet is a fault of the plan: correct the model there and in the lesson (25: praise with «好» was missing).
