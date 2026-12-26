@@ -250,3 +250,7 @@ The faults that came back there week after week. Tick each one before you finish
 - Blank words are counted over both exercises before finishing: «又», «总有», «没», «不», «更» stood elsewhere or twice in the same sentence (22, 23, 26).
 - A tale keeps passato remoto and imperfetto to its last line, the tasks' too (27); a girl detective is "la sottoscritta" (24).
 - A rubric point that the plan's model does not meet is a fault of the plan: correct the model there and in the lesson (25: praise with «好» was missing).
+- 铺 as a bed or a berth is pù: 下铺 xiàpù, 上铺 shàngpù (lesson 28). 只见 zhǐjiàn, 天上 tiān shang, 往前 wǎng qián, 四十年里 nián li (lessons 22, 25, 27).
+- The dots of a schema are always six: «既然……，那就……», in the pinyin too; 过 in 曾经……过 is guo (lesson 24).
+- "Per poco non" takes the imperfetto: "per poco non urlavo" (lesson 24). An hour in the voice of a police report is "ore ventidue e otto minuti".
+- "One after the other" agrees with its noun: "si accese una lampada dopo l'altra" (lesson 27).

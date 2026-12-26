@@ -78,7 +78,7 @@ OK = {"这个": "zhège", "那个": "nàge", "哪个": "nǎge", "一个": "yī g
       "上年纪": "shàng niánjì", "售完即止": "shòuwán jí zhǐ", "温馨提示": "wēnxīn tíshì", "从重处罚": "cóngzhòng chǔfá", "点亮": "diǎnliàng", "凉了半截": "liángle bànjié", "往心里去": "wǎng xīnli qù", "教书": "jiāoshū",
       "发福": "fāfú", "戴上": "dàishàng", "当上": "dāngshàng", "挂上": "guàshàng", "飞走": "fēizǒu", "打死": "dǎsǐ", "叹了一口气": "tànle yī kǒu qì", "出了一口气": "chūle yī kǒu qì",
       "出了一口气": "chūle yī kǒu qì", "要不": "yàobù", "来年": "láinián", "哈哈大笑": "hāhā dàxiào", "心里有鬼": "xīnli yǒu guǐ", "经验丰富": "jīngyàn fēngfù", "转过身": "zhuǎnguò shēn", "端上桌": "duānshàng zhuō",
-      "此人": "cǐ rén", "一字不差": "yī zì bù chà", "山脚": "shānjiǎo", "琴盖": "qíngài", "站起身": "zhànqǐ shēn", "拿起笔": "náqǐ bǐ", "头一回": "tóu yī huí", "自古": "zìgǔ",
+      "此人": "cǐ rén", "一字不差": "yī zì bù chà", "山脚": "shānjiǎo", "琴盖": "qíngài", "下铺": "xiàpù", "站起身": "zhànqǐ shēn", "拿起笔": "náqǐ bǐ", "头一回": "tóu yī huí", "自古": "zìgǔ",
       "充上电": "chōngshàng diàn", "一身轻松": "yī shēn qīngsōng", "实话实说": "shíhuà shí shuō", "早睡早起": "zǎo shuì zǎo qǐ", "谈不拢": "tánbulǒng", "叹了口气": "tànle kǒu qì", "一群人": "yī qún rén", "手指头": "shǒuzhǐtou",
       "有话要说": "yǒu huà yào shuō", "画饼": "huàbǐng", "对齐": "duìqí", "躺平": "tǎngpíng", "内卷": "nèijuǎn", "中奖": "zhòngjiǎng", "中大奖": "zhòng dàjiǎng", "首饰店": "shǒushì diàn",
       "白头到老": "báitóu dào lǎo", "咚咚咚": "dōng dōng dōng", "老伴": "lǎobàn", "赌气": "dǔqì", "热热闹闹": "rèrènàonào", "甩锅": "shuǎiguō", "一行小字": "yī háng xiǎo zì", "一式三份": "yī shì sān fèn",
