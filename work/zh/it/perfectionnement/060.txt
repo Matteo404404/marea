@@ -1,0 +1,93 @@
+course: zh
+stage: perfectionnement
+bases: it
+
+== 60 C1
+numeral: 第六十课
+title: 一封家书
+title.it: Una lettera da casa
+
+voices: m m m m m m m m m m m m m
+dialogue:
+- 儿子：你的信收到了。你妈妈看了五遍，我只看了一遍，因为信一直在她手里。
+  pron: Érzi: nǐ de xìn shōudào le. Nǐ māma kànle wǔ biàn, wǒ zhǐ kànle yí biàn, yīnwèi xìn yìzhí zài tā shǒu li.
+  it: Figlio mio: la tua lettera è arrivata. Tua madre l'ha letta cinque volte, io una sola, perché è sempre stata nelle sue mani.
+- 你说米兰的面条煮得未免太硬，我们听了，不无同情。
+  pron: Nǐ shuō Mǐlán de miàntiáo zhǔ de wèimiǎn tài yìng, wǒmen tīng le, bù wú tóngqíng.
+  it: Dici che a Milano gli spaghetti sono cotti un po' troppo al dente: a sentirlo, non ci è mancata la compassione.
+- 你说想家，其实，我们又何尝不想你呢？
+  pron: Nǐ shuō xiǎng jiā, qíshí, wǒmen yòu hécháng bù xiǎng nǐ ne?
+  it: Dici che ti manca casa. E noi, in fondo, come potremmo non sentire la tua mancanza?
+- 你妈妈嘴上说家里安静多了，可是每次做饭，没有一次不多做一碗。
+  pron: Nǐ māma zuǐ shang shuō jiā li ānjìng duō le, kěshì měi cì zuòfàn, méiyǒu yí cì bù duō zuò yì wǎn.
+  it: Tua madre a parole dice che in casa c'è molta più calma; eppure, ogni volta che cucina, non manca mai di farne una ciotola in più.
+- 我劝她别担心，她说：“我哪里是担心，无非是做习惯了。”
+  pron: Wǒ quàn tā bié dānxīn, tā shuō: “Wǒ nǎlǐ shì dānxīn, wúfēi shì zuò xíguàn le.”
+  it: Le ho detto di non preoccuparsi, e lei ha risposto: "Ma che preoccupazione! È solo che ci ho preso l'abitudine."
+- 你每次来信都说“一切都好”。这四个字并非不好，只是未免太短。
+  pron: Nǐ měi cì láixìn dōu shuō “yíqiè dōu hǎo”. Zhè sì ge zì bìngfēi bù hǎo, zhǐshì wèimiǎn tài duǎn.
+  it: Ogni volta che scrivi dici "va tutto bene". Quei quattro caratteri non sono affatto male: è solo che sono un po' troppo pochi.
+- 我们年纪大了，不怕听坏消息，就怕听不到消息。
+  pron: Wǒmen niánjì dà le, bú pà tīng huài xiāoxi, jiù pà tīngbudào xiāoxi.
+  it: Siamo avanti con gli anni: non ci spaventano le brutte notizie, ci spaventa non averne.
+- 感冒了，吵架了，考试没通过，都不妨告诉我们。我们不会笑话你，最多笑一会儿。
+  pron: Gǎnmào le, chǎojià le, kǎoshì méi tōngguò, dōu bùfáng gàosu wǒmen. Wǒmen bú huì xiàohua nǐ, zuì duō xiào yíhuìr.
+  it: Un raffreddore, un litigio, un esame andato male: puoi benissimo dircelo. Non ti prenderemo in giro: al massimo ridiamo un po'.
+- 家里一切都好：楼下的桂花开了，隔壁的孩子在学小提琴，可惜还没学会。
+  pron: Jiā li yíqiè dōu hǎo: lóu xià de guìhuā kāi le, gébì de háizi zài xué xiǎotíqín, kěxī hái méi xuéhuì.
+  it: A casa va tutto bene: sotto casa è fiorito l'osmanto, e il bambino della porta accanto studia il violino, ma purtroppo non l'ha ancora imparato.
+- 随信寄去你爱吃的辣酱六瓶。钱够不够用？不够要说；够，也不妨少花一点儿。
+  pron: Suí xìn jì qù nǐ ài chī de làjiàng liù píng. Qián gòu bu gòu yòng? Búgòu yào shuō; gòu, yě bùfáng shǎo huā yìdiǎnr.
+  it: Con la lettera ti spediamo sei vasetti della salsa piccante che ti piace. I soldi bastano? Se non bastano, dillo; anche se bastano, nulla vieta di spenderne un po' meno.
+- 天冷了，要穿秋裤，这一点没有商量的余地。
+  pron: Tiān lěng le, yào chuān qiūkù, zhè yì diǎn méiyǒu shāngliang de yúdì.
+  it: Si è fatto freddo: devi metterti la calzamaglia, e su questo non si discute.
+- 祝你学习进步！爸爸，十一月十二日。
+  pron: Zhù nǐ xuéxí jìnbù! Bàba, shíyīyuè shí'èr rì.
+  it: Ti auguro buoni progressi negli studi! Papà, 12 novembre.
+- 另外，以上都是你妈妈说的，我只负责写。我自己想说的只有一句：早点儿回来吃饭。
+  pron: Lìngwài, yǐshàng dōu shì nǐ māma shuō de, wǒ zhǐ fùzé xiě. Wǒ zìjǐ xiǎng shuō de zhǐyǒu yí jù: zǎo diǎnr huílai chī fàn.
+  it: Inoltre: tutto quello che c'è scritto sopra l'ha detto tua madre, io mi sono occupato solo di scrivere. Di mio, c'è una cosa sola da dire: torna presto a mangiare a casa.
+
+notes.it:
+1. «煮得未免太硬 zhǔ de wèimiǎn tài yìng» (frase 2): «未免 wèimiǎn», un po' troppo, a dire il vero, è dello scritto; nel parlato si dice «有点儿太硬 yǒudiǎnr tài yìng». Per i genitori cinesi la pasta al dente è proprio questo. «不无同情 bù wú tóngqíng» è "non senza compassione": «不无 bù wú» vuole un nome, e nel parlato si dice «有点儿同情 yǒudiǎnr tóngqíng».
+2. «又何尝不想你呢 yòu hécháng bù xiǎng nǐ ne» (frase 3) e «没有一次不多做一碗 méiyǒu yí cì bù duō zuò yì wǎn» (frase 4): «何尝不…… hécháng bù……» è una domanda che nega, con la risposta già data: "come potremmo non...?". «没有一次不…… méiyǒu yí cì bù……» è "non c'è volta che non", cioè "ogni volta". Due negazioni fanno un sì: nel parlato si dice «怎么会不 zěnme huì bù» e «每次都 měi cì dōu».
+3. «我哪里是担心，无非是做习惯了 wǒ nǎlǐ shì dānxīn, wúfēi shì zuò xíguàn le» (frase 5): «哪里是…… nǎlǐ shì……» corregge l'idea altrui, "ma figurati". «无非 wúfēi» vuol dire "non è altro che", e nel parlato si dice «就是 jiù shì». «并非不好，只是未免太短 bìngfēi bù hǎo, zhǐshì wèimiǎn tài duǎn» (frase 6): «并非 bìngfēi» è "non è affatto", con la sorella parlata «不是 bú shì»; «未免 wèimiǎn» è la nota 1.
+4. «不怕听坏消息，就怕听不到消息 bú pà tīng huài xiāoxi, jiù pà tīngbudào xiāoxi» (frase 7): «不怕……，就怕…… bú pà……, jiù pà……» è "non temo..., temo...". «听不到 tīngbudào» è il potenziale: non riuscire a sentire, come «吃不完 chībuwán» (lezione 1).
+5. «都不妨告诉我们 dōu bùfáng gàosu wǒmen» (frase 8): «不妨 bùfáng» è "nulla vieta di, tanto vale", e nel parlato si dice «可以 kěyǐ». «感冒 gǎnmào» (Fondamenti, lezione 31) è prendere il raffreddore; in «考试没通过 kǎoshì méi tōngguò» «通过 tōngguò» è superare, mentre in Fondamenti, lezione 94, era "per mezzo di". In «最多笑一会儿 zuì duō xiào yíhuìr», «最多 zuì duō» è "al massimo".
+6. «随信寄去 suí xìn jì qù» (frase 10): «随信 suí xìn» è "in allegato alla lettera", e «寄去 jì qù» è spedire verso chi legge. «辣酱六瓶 làjiàng liù píng» segue l'ordine della lezione 36: il numero viene dopo il nome. Per il carattere: «信 xìn» ha 亻 a sinistra, la persona, e 言 a destra, la parola; «寄 jì» ha 宀 sopra, il tetto. «够，也不妨少花一点儿 gòu, yě bùfáng shǎo huā yìdiǎnr»: basta o no, un consiglio di risparmio arriva.
+7. «要穿秋裤 yào chuān qiūkù» (frase 11): «秋裤 qiūkù» è la calzamaglia che la mamma raccomanda sempre. «没有商量的余地 méiyǒu shāngliang de yúdì» è "non c'è margine di trattativa". «祝你学习进步 zhù nǐ xuéxí jìnbù» (frase 12): «祝 zhù» (Fondamenti, lezione 48) è augurare. La lettera si apre con il saluto e i due punti, e si chiude con la firma e la data.
+
+ex1:
+- 他的做法未免太急了，应该先问问大家的意见。
+  pron: Tā de zuòfǎ wèimiǎn tài jí le, yīnggāi xiān wènwen dàjiā de yìjiàn.
+  it: Il suo modo di fare è un po' troppo frettoloso: avrebbe dovuto prima chiedere il parere di tutti.
+- 他们两个人天天吵架，无非是为了一点儿小事。
+  pron: Tāmen liǎng ge rén tiāntiān chǎojià, wúfēi shì wèile yìdiǎnr xiǎoshì.
+  it: Quei due litigano ogni giorno, e non è che per delle sciocchezze.
+- 我们并非不想去，只是今天实在太忙。
+  pron: Wǒmen bìngfēi bù xiǎng qù, zhǐshì jīntiān shízài tài máng.
+  it: Non è che non vogliamo andare: è che oggi proprio non ce la facciamo.
+- 我今天很忙，最多能帮你一个小时。
+  pron: Wǒ jīntiān hěn máng, zuì duō néng bāng nǐ yí ge xiǎoshí.
+  it: Oggi ho molto da fare: posso aiutarti al massimo per un'ora.
+- 她哪里是不关心，只是不太会说话。
+  pron: Tā nǎlǐ shì bù guānxīn, zhǐshì bú tài huì shuōhuà.
+  it: Non è che non le importi: è solo che non sa esprimersi bene.
+
+ex2:
+- 他听了这话，[不无]担心，但没有说出来。
+  pron: Tā tīngle zhè huà, bù wú dānxīn, dàn méiyǒu shuō chūlai.
+  it: Ha sentito queste parole, non senza preoccupazione, ma non l'ha detto.
+- 每次来北京，他[没有一次]不来看我。
+  pron: Měi cì lái Běijīng, tā méiyǒu yí cì bù lái kàn wǒ.
+  it: Ogni volta che è venuto a Pechino, non ha mai mancato di venire a trovarmi.
+- 有什么想法，你[不妨]说出来听听。
+  pron: Yǒu shénme xiǎngfǎ, nǐ bùfáng shuō chūlai tīngting.
+  it: Se hai un'idea, tanto vale che la dica: sentiamo.
+- 妈妈说，冬天一定要穿[秋裤]。
+  pron: Māma shuō, dōngtiān yídìng yào chuān qiūkù.
+  it: La mamma dice che d'inverno bisogna mettersi la calzamaglia.
+- 我弟弟每天练[小提琴]，邻居都有意见。
+  pron: Wǒ dìdi měi tiān liàn xiǎotíqín, línjū dōu yǒu yìjiàn.
+  it: Mio fratello si esercita ogni giorno con il violino, e i vicini hanno da ridire.

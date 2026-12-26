@@ -237,3 +237,10 @@ Report briefly: per lesson the checker output, the pinyin lines you wrote by han
 - Notes go in line order, and each gloss is checked word by word: 于 is not "ieri", 啦 is not "esatto" (lessons 50, 52, 53).
 - 不能 is two words, bù néng; 没过几天 is méi guò jǐ tiān, 过 is the verb there (lessons 50, 55, 56).
 - 后果自负 in a comic rule is "a suo rischio e pericolo"; 想多了 is "farsi troppe idee", not "pensarci troppo" (lessons 50, 55).
+
+## Rules added after week 9
+
+- Read each question and tail of spoken Chinese for who is asked: 遛狗呢，您这是？ is "Lei porta fuori il cane?", not "porto fuori il cane, Lei dove va?" (lesson 58).
+- An exercise needs a reason for both halves: not 这篇文章写得不错，可惜作者灰心了, not 听了三遍，白听了 with nothing missed, not 老板说了很多好话 (lesson 59).
+- "Fondamenti, lezione N" means that sense too: 粉丝 in lesson 90 is vermicelli, 通过 in 94 is "per mezzo di", 至于 in lesson 8 is "quanto a", 把 is explained from 61 (lessons 58–61).
+- A word of an exercise made of met characters can still be unmet (香味, 俩, 回国): run plan_zh.py before finishing (week 9).
