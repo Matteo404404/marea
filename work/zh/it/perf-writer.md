@@ -181,3 +181,6 @@ Report briefly: per lesson the checker output, the pinyin lines you wrote by han
 - Say what a word does in this sentence, not in general: 据 stands before the source (lesson 15), 都 in 脸都红了 is "perfino", not "tutto" (lesson 16), 连牛都拉得起来 is what the rope can lift, not the rope (lesson 17).
 - 您 in the text is "Lei" with a capital in every Italian line, pronouns too (La tiriamo, non Le ho): lesson 17.
 - Every "explained" clause and every chosen subject of the block reaches a note; merge two points on neighbouring lines to make room (lessons 17, 19, 20: 到底, 为此, 可是).
+- The learner never reads how the course was checked: no "nessuna riga dei due corsi lo contiene", no "ricerca su foundation" (lesson 21). A "Completamento" gives the form, its use, one example with its Italian, and stops.
+- The pinyin of a quote keeps the joins of the line it comes from: duànle, diàole, kèqile inside a sentence, never "duàn le" (lessons 16, 17, 21).
+- An essay that speaks to the reader with 你 stays with tu: a 您 inside it is somebody's voice and stands in quotation marks (lesson 18, the navigator).
