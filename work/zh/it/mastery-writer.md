@@ -337,3 +337,10 @@ The faults that came back there week after week. Tick each one before you finish
 - Read the characters before the pinyin: 来稿中选出来的 is láigǎo zhōng xuǎn chūlai de ("chosen among"), not zhòngxuǎn (lesson 75).
 - 开门 kāi mén, 台上 tái shang, 系好了 jìhǎo le, 想好了 xiǎnghǎole, 订好了 dìnghǎole, 坐下了 zuòxia le, 亲口 qīnkǒu, 看一看 kàn yi kàn; 再说 "then say" is zài shuō, "besides, later" zàishuō; V + 到 + place or limit is apart: 过到一块儿 guò dào yíkuàir (lessons 71–76).
 - A note that counts ("in six characters") is counted again after every change (lesson 74).
+
+## Rules added after week 12
+
+- Picture what a note or an Italian line claims before writing it: walking to a lamp the shadow shortens, it does not first lengthen; 三个不少 is "tre non sono poche", never "tre non bastano" (lessons 80, 81).
+- A fact in a note is true of the very thing: 苏轼 is a Song poet, not Tang; 骂 has two 口 on top, not 罒; 小鲁 is 小 + surname, not a whole name; 凉 is not "tiepido e freddo insieme" (lessons 82, 83, 84).
+- The narrative of a text keeps the tense of the plan's Italian last line from the first line on: "disse" at the end means passato remoto and imperfetto everywhere (lesson 84).
+- 她 and 他 are read in the Chinese before the noun is translated: 一个背着书包的孩子，她 is "una bambina" (lesson 80).
