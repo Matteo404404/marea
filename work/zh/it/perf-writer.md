@@ -216,3 +216,11 @@ Report briefly: per lesson the checker output, the pinyin lines you wrote by han
 - «» hold Chinese only; an Italian gloss stands in "..." (lessons 36–41: «non darle retta»). A Chinese word in the opening lines or in a heading of a revision has its «» and its pinyin (lesson 42: (之, 其, 所)).
 - 王姐 is "signora Wang", explained once in a note; no "Wang jie" in an Italian line (lesson 41). Check in `voices:` who says the line before naming the speaker in a note (lesson 41: 别的意思 is the young man's).
 - The Italian of a comic notice is the Italian of a real one: "Esaminato il caso, l'azienda decide", not "Dopo esame" (lessons 36, 42).
+
+## Rules added after week 7
+
+- Read an exercise for its sense, not its frame: the blank's sentence must mean what the Italian says (lesson 43, 别把这点儿困难放在眼里 for "non sottovalutare" says the opposite; 这道题越来越难了 of one exercise).
+- Before keeping a blank, try the everyday sister of the written word and the other words of time: if it fits, blank something else (lesson 46, 随后/然后, 即可/就可以, 各有各的 with 各 printed; lesson 48, 哪怕/即使).
+- The Italian of a line about "those who like it" adds no noun the Chinese lacks, and 来了客人 before 说着说着…一说就是半天 is a habit, not one visit (lesson 44).
+- Every "refs:" of a revision is grepped in that lesson's text, never guessed (lesson 49: 21 for 越……越 and 办公室).
+- Every chosen subject of the block's Notes reaches a note (lessons 43, 46, 47: 这就对了, 多大年纪, 从早喝到晚, 上班); a field "five lines" of an aside is its length, not an instruction to print.
