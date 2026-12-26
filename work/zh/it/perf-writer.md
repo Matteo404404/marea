@@ -255,3 +255,5 @@ Report briefly: per lesson the checker output, the pinyin lines you wrote by han
 - A four-character saying keeps its usual grammar: 一五一十地 stands before the verb, not 讲得一五一十; 心里七上八下 takes 心里 (lesson 66).
 - An «it:» line holds no Chinese character, also where the text speaks of a word: the word goes in pinyin in quotation marks; a string without punctuation is rendered, not left out (lessons 67, 68, 69).
 - What a note says of a structure is checked on its line: in 是他让孩子这么说的, 是 puts 他 in relief, it does not move a long subject after the verb (lesson 67).
+- In a line of classical verse say who does what before translating: 言师采药去 is "dice che il maestro è andato", not "il maestro dice" (lesson 67).
+- 老师 in an Italian line follows `voices:`: an f voice is "professoressa" or "maestra" (lesson 70).
