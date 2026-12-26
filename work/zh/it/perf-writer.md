@@ -192,3 +192,6 @@ Report briefly: per lesson the checker output, the pinyin lines you wrote by han
 - Every item of the block's "explained" list reaches a note or a table, also those the text lacks (lessons 22, 24, 25: 高铁, 空调, 可, 令人, 然后).
 - A claim on characters is checked on the simplified form and on the two words compared: 线 has 纟, not 糸; 秤 and 称 are two characters (lessons 22, 25).
 - The learner never reads how a fact was checked: no "Controllato il ...", no "compare solo nella nota" (lessons 27, 28).
+- Who says Lei goes on with Lei when he is surprised too: 让我看看 to a teacher is "Mi faccia vedere", not "Fammi" (lesson 28).
+- Read the Italian phrase for what an Italian hears: "pensaci tu" is "take care of it", not 你自己想想; "ieri sera" is not when one slept, that is "stanotte" (lessons 22, 27).
+- 小何, 小宝 keep "Xiao" in Italian (Xiao He), never the surname alone: "He" (lesson 24). 贵公司 is two words, guì gōngsī.
