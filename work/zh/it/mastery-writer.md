@@ -213,3 +213,7 @@ The faults that came back there week after week. Tick each one before you finish
 - The court, classical and office forms keep their own speaker and company: «儿臣» is only what a child calls himself, never what the father calls the child (6); «乃是» goes with «今日», not «今天» (6); «和面» is huó, so keep a two-reading verb out of an exercise (3).
 - A task that asks to rewrite or answer gives in task.it what is to be rewritten, and its rubric asks only for what the plan's model does (6: five breakfast sentences that the task never showed).
 - A revision table has a real row or no row: no «(sotto)» in a cell, no example moved to another column or register to fill it, no «Completamento» in another sense (7: «从今天起» as net speech, «用餐» as classical, «掉坑里» for "cadere").
+- The court register is kept in Italian through every line that has it: 父皇 is "Maestà padre" each time, 儿臣 "la Sua umile figlia", never dropped (lesson 6).
+- Italian to check aloud: "all'una", not "alle una"; 周六 of one story is "sabato", not "il sabato"; 请 on a child's notice is "per favore" (lessons 4, 7).
+- 第五天 is dì wǔ tiān; V+出去 / 下来 is fā chūqu, tíng xiàlai; 忍不住 rěnbuzhù; 谁也不见 bú jiàn is two words (不见 bújiàn is "sparito") (lessons 3, 4, 6, 7).
+- In a rubric each point is one plain sentence: read it as the learner who ticks it (lesson 3).

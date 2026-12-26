@@ -14,7 +14,7 @@ dialogue:
   it: Mio cugino ha speculato in Borsa per dieci anni: di soldi non ne sono rimasti molti, in compenso gli è rimasto in testa un intero vocabolario da agente di cambio.
 - 周六，姨妈派他去菜市场买两斤西红柿，我跟着去提袋子。
   pron: Zhōuliù, yímā pài tā qù càishìchǎng mǎi liǎng jīn xīhóngshì, wǒ gēnzhe qù tí dàizi.
-  it: Il sabato la zia lo manda al mercato a comprare un chilo di pomodori, e io lo seguo per portare le borse.
+  it: Sabato la zia lo manda al mercato a comprare un chilo di pomodori, e io lo seguo per portare le borse.
 - 一进门，他先不问价，背着手把整个市场走了一圈，说这叫“看大盘”。
   pron: Yí jìn mén, tā xiān bú wèn jià, bèizhe shǒu bǎ zhěnggè shìchǎng zǒule yì quān, shuō zhè jiào “kàn dàpán”.
   it: Appena entrato, per prima cosa non chiede i prezzi: con le mani dietro la schiena fa un giro di tutto il mercato, e dice che questo si chiama "guardare l'andamento generale".
@@ -38,7 +38,7 @@ dialogue:
   it: "Calma, non è ancora sul fondo." Gli si illuminano gli occhi, a me invece si addormentano le gambe a forza di stare in piedi.
 - 下午一点，大姐开始收摊，把剩下的往袋子里一倒：“十块钱，全拿走！”
   pron: Xiàwǔ yì diǎn, dàjiě kāishǐ shōutān, bǎ shèngxia de wǎng dàizi li yí dào: “Shí kuài qián, quán názǒu!”
-  it: Alle una del pomeriggio la signora comincia a chiudere il banco e rovescia il resto nella busta: "Dieci yuan, tutto quanto!"
+  it: All'una del pomeriggio la signora comincia a chiudere il banco e rovescia il resto nella busta: "Dieci yuan, tutto quanto!"
 - “抄底成功！”表哥提着八斤西红柿，走得像刚领了奖似的。
   pron: “Chāodǐ chénggōng!” Biǎogē tízhe bā jīn xīhóngshì, zǒu de xiàng gāng lǐngle jiǎng shìde.
   it: "Comprato ai minimi, colpo riuscito!" Mio cugino, con quattro chili di pomodori in mano, cammina come se avesse appena ritirato un premio.
@@ -79,14 +79,14 @@ ex1:
   it: Ieri il titolo ha toccato il massimo consentito; oggi invece cala senza sosta, e i miei soldi sono rimasti incastrati.
 - 别人天天买来买去，他却坚持长期持有，最后钱比谁都多。
   pron: Biéren tiāntiān mǎi lái mǎi qù, tā què jiānchí chángqī chíyǒu, zuìhòu qián bǐ shéi dōu duō.
-  it: Gli altri comprano di continuo; lui invece tiene duro a lungo, e alla fine ha più soldi di tutti.
+  it: Gli altri comprano di continuo; lui invece si tiene i suoi titoli a lungo, e alla fine ha più soldi di tutti.
 - 我妈从不炒股，可是明天菜贵不贵，她比我表哥看得还准。
   pron: Wǒ mā cóng bù chǎogǔ, kěshì míngtiān cài guì bu guì, tā bǐ wǒ biǎogē kàn de hái zhǔn.
   it: Mia madre non ha mai giocato in Borsa, ma se domani la verdura sarà cara o no lo vede meglio di mio cugino.
 
 ex2:
 - 股价连着两天往上走，很多人就忍不住[追高]，最后亏得很厉害。
-  pron: Gǔjià liánzhe liǎng tiān wǎng shàng zǒu, hěn duō rén jiù rěn bu zhù zhuīgāo, zuìhòu kuī de hěn lìhai.
+  pron: Gǔjià liánzhe liǎng tiān wǎng shàng zǒu, hěn duō rén jiù rěnbuzhù zhuīgāo, zuìhòu kuī de hěn lìhai.
   it: Il titolo è salito per due giorni di fila, e molti non resistono: inseguono il rialzo, e alla fine ci rimettono parecchio.
 - 在饭桌上他满口[行话]，姨妈一句也听不懂。
   pron: Zài fànzhuō shang tā mǎnkǒu hánghuà, yímā yí jù yě tīngbudǒng.
@@ -103,6 +103,6 @@ ex2:
 
 tasks:
 - 周一，牛奶高价进入冰箱，全家看好。周二有人观望，周三有人追高，一口气喝掉半盒。周四开始横盘，再也没有人碰它。到了周日，奶奶决定抄底，打开一闻，脸色立刻下跌：“这哪儿是牛奶，这是酸奶！”
-  it: Lunedì il latte entra in frigo a prezzo alto, e tutta la famiglia è fiduciosa. Martedì qualcuno sta a guardare; mercoledì qualcun altro compra a rialzo e ne beve mezzo cartone d'un fiato. Giovedì il prezzo resta in laterale, e nessuno lo tocca più. Domenica la nonna decide di comprare ai minimi, lo apre, lo annusa, e la sua faccia segna subito un ribasso: "Ma quale latte: questo è yogurt!"
+  it: Lunedì il latte entra in frigo a prezzo alto, e tutta la famiglia è fiduciosa. Martedì qualcuno sta a guardare; mercoledì qualcuno insegue il rialzo e ne beve mezzo cartone d'un fiato. Giovedì il prezzo resta in laterale, e nessuno lo tocca più. Domenica la nonna decide di comprare ai minimi, lo apre, lo annusa, e la sua faccia segna subito un ribasso: "Ma quale latte: questo è yogurt!"
   task.it: Racconta, con le parole della Borsa, la vita di un cartone di latte in frigorifero, in circa 90 caratteri, con un finale in cinese semplice.
   rubric.it: Usi quattro parole del mestiere, e ognuna nel suo senso; la storia si capisce dall'inizio alla fine; il tono resta serio, senza una battuta; il finale è in cinese semplice; la lunghezza è fra 80 e 100 caratteri.
