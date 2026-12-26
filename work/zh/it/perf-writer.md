@@ -206,3 +206,10 @@ Report briefly: per lesson the checker output, the pinyin lines you wrote by han
 - After the Italian of a joke, ask who it is about: 多了一个跟我一起洗碗的人 is the son-in-law, "una persona in più", never "ne ho guadagnata una", a daughter (lesson 29).
 - 不错 búcuò is "not bad"; "without a mistake" is 一个字也没错 (lesson 33).
 - A noun that comes back as 那本书 is one book from its first line: "un libro", not "i libri" (lesson 33); dates in a note go in order of time.
+
+## Rules added after week 6
+
+- Read each Italian line for what the Chinese means, not word by word: 你问她，是什么意思 is "tu che chiedi di lei, che cosa vuol dire?", not "chiedilo a lei"; 下个星期一定还 is "la settimana prossima, di sicuro", not "lunedì"; a narrator of voice f is "una principiante" (lessons 37, 38, 41).
+- An exercise is used once: not the same sentence in ex1 and in ex2, not two with one frame, not a text line with its object changed (lesson 38, 这算什么 and 她那是随便说说 twice; lessons 36, 37, 经研究 and 这双旧鞋穿了十年).
+- A note claims only what the block or the line shows: no rule of use of your own, and a point the block states is not turned into its opposite (lesson 38, "il detto viene sempre prima di una domanda"; lesson 37, «二手» is "the ordinal", not "non è un numero d'ordine").
+- Count the block's items against the notes before finishing: every saying, the name of its kind and every "explained" structure (lesson 38, «千里送鹅毛» and «歇后语» were in no note; lesson 39, «既……也……»).
