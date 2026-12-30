@@ -216,3 +216,11 @@ Report briefly: per lesson the checker output, for each exercise sentence the le
 - A line of the dialogue is called "battuta 3", never "riga 3". In the Italian lines the three points are "...", the sign … stays in the Arabic only.
 - Every Arabic word quoted in a note has its transliteration at least the first time, the roots too: ه د ء (h d ').
 - "Che ne dici se" and "e se" take "andassimo" in Italian.
+
+## Rules added after week 7
+
+- Kinship and grammar words are checked on their meaning: «عَمَّة» is the father's sister and «عَمّ» his brother, never "zia/zio del padre"; before a pronoun it is "pronome attaccato", not "desinenza".
+- A word the scene plays on stays as it is in the `it:` lines (tammuz, yulyu): translated as "luglio", "che cos'è luglio?" makes no sense.
+- Tick off Roots, Notes and Grammar of the block again at the end: a whole root note, a feminine («إِصْبَع»), a time expression or the table the Grammar field asks for were missing.
+- In a revision no cell says "completa": fill every cell with its form, or drop the lesson column; the "Completamento" line under the table says what no dialogue holds.
+- Count the words of each exercise (four at least in week 7) and read it as a remark somebody makes: no «هُوَ» for "è", no «هُوَ يَبِيعُ البَيْت كُلّ سَنَة».
