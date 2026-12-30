@@ -1077,6 +1077,27 @@ fn note_label(ui: &mut Ui, text: &str, header: bool) {
     }
 }
 
+/// The width of a word in a table's cell, as `note_label` draws it.
+fn word_width(ui: &Ui, word: &str, header: bool) -> f32 {
+    let size = ui.style().text_styles[&TextStyle::Body].size;
+    let family = if header { bold_family() } else { egui::FontFamily::Proportional };
+    crate::script::word_width(ui, word, FontId::new(size, family))
+}
+
+/// The widths of a table's columns from what each needs (its longest word, its
+/// longest cell on one line): no word is broken while there is room for all of
+/// them, long cells get more of the rest, and what is left over goes to all.
+fn column_widths(need: &[(f32, f32)], room: f32) -> Vec<f32> {
+    let least: f32 = need.iter().map(|n| n.0).sum();
+    if least > room {
+        return need.iter().map(|n| n.0 * room / least).collect();
+    }
+    let wish: f32 = need.iter().map(|n| (n.1 - n.0).max(0.0)).sum();
+    let share = ((room - least) / wish.max(1.0)).min(1.0);
+    let left = (room - least - wish * share) / need.len() as f32;
+    need.iter().map(|n| n.0 + (n.1 - n.0).max(0.0) * share + left).collect()
+}
+
 /// A small Markdown subset for the pronunciation keys and the notes:
 /// headings, pipe tables, bullets and paragraphs (wrapped lines join up);
 /// `**` and backticks are dropped, `*...*` (a stressed syllable) is bold.
@@ -1161,17 +1182,29 @@ pub fn markdown(ui: &mut Ui, text: &str) {
             Block::Bullet(b) => note_label(ui, &format!("•  {b}"), false),
             Block::Table(rows) => {
                 // Columns share the width, so cells wrap instead of widening the page.
-                let cols = rows.iter().map(Vec::len).max().unwrap_or(1).max(1) as f32;
-                let col_w = ((ui.available_width() - 14.0 * (cols - 1.0)) / cols).max(60.0);
+                let cols = rows.iter().map(Vec::len).max().unwrap_or(1).max(1);
+                let mut need = vec![(0.0_f32, 0.0_f32); cols];
+                for (r, row) in rows.iter().enumerate() {
+                    for (n, cell) in need.iter_mut().zip(row) {
+                        let words = cell.split_whitespace().map(|w| word_width(ui, w, r == 0));
+                        // Chinese has no spaces and breaks anywhere: a "word" asks for no more than this.
+                        let (longest, all) = words.fold((0.0_f32, 0.0), |(l, a), w| (l.max(w.min(120.0)), a + w + 5.0));
+                        *n = (n.0.max(longest), n.1.max(all));
+                    }
+                }
+                let gap = if cols > 5 { 8.0 } else { 14.0 };
+                let widths = column_widths(&need, ui.available_width() - gap * (cols as f32 - 1.0));
                 egui::Grid::new(("md-table", i))
                     .striped(true)
-                    .spacing([14.0, 4.0])
-                    .min_col_width(col_w)
-                    .max_col_width(col_w)
+                    .spacing([gap, 4.0])
+                    .min_col_width(0.0)
                     .show(ui, |ui| {
                         for (r, row) in rows.iter().enumerate() {
-                            for cell in row {
-                                note_label(ui, cell, r == 0);
+                            for (cell, w) in row.iter().zip(&widths) {
+                                ui.vertical(|ui| {
+                                    ui.set_width(*w);
+                                    note_label(ui, cell, r == 0);
+                                });
                             }
                             ui.end_row();
                         }
@@ -1190,4 +1223,20 @@ pub fn lerp(a: Color32, b: Color32, t: f32) -> Color32 {
 /// `color` mixed into the card colour: soft backgrounds for coloured labels.
 pub fn soft(color: Color32) -> Color32 {
     lerp(color, CARD(), if dark() { 0.78 } else { 0.85 })
+}
+
+#[cfg(test)]
+mod tests {
+    use super::column_widths;
+
+    #[test]
+    fn a_table_breaks_no_word_while_there_is_room() {
+        // A narrow column, a wide one, one of a single word: longest words 30, 60, 50.
+        let w = column_widths(&[(30.0, 30.0), (60.0, 400.0), (50.0, 90.0)], 300.0);
+        assert!((w.iter().sum::<f32>() - 300.0).abs() < 0.1);
+        assert!(w[0] >= 30.0 && w[1] >= 60.0 && w[2] >= 50.0 && w[1] > w[2]);
+        // Short cells spread over the page; words too long for it share it.
+        assert_eq!(column_widths(&[(20.0, 20.0), (40.0, 40.0)], 100.0), [40.0, 60.0]);
+        assert_eq!(column_widths(&[(100.0, 100.0), (300.0, 300.0)], 200.0), [50.0, 150.0]);
+    }
 }

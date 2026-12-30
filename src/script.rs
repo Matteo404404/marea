@@ -220,6 +220,14 @@ pub fn width(ui: &Ui, s: &str, font: &FontId) -> f32 {
     ui.ctx().fonts_mut(|f| f.layout_job(LayoutJob::simple_singleline(s.to_owned(), font.clone(), Color32::PLACEHOLDER)).size().x)
 }
 
+/// The width of `word` as `label` draws it, Arabic larger.
+pub fn word_width(ui: &Ui, word: &str, mut font: FontId) -> f32 {
+    if word.chars().any(is_arabic) {
+        font.size *= ARABIC;
+    }
+    width(ui, word, &font).ceil() + 1.0
+}
+
 /// `text` broken at `width` between words, in logical order (so the first
 /// line holds the beginning), each line then put in drawing order.
 pub fn lines(ui: &Ui, text: &str, font: FontId, width_limit: f32) -> Vec<Line> {
