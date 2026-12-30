@@ -1,0 +1,86 @@
+course: ar
+stage: foundation
+bases: it
+
+== 100 B2
+numeral: الدَّرْسُ المِئَة
+numeral.pron.it: Ad-darsu l-mi'a
+title: إِلَى اللِّقَاء!
+title.it: Arrivederci!
+
+voices: f f f f f f f f
+dialogue:
+- هَا نَحْنُ نَصِل إِلَى الصَّفْحَةِ الأَخِيرَة. قَبْلَ مِئَةِ دَرْس كُنْتَ تَقْرَأ “صَبَاحَ الخَيْر” حَرْفًا حَرْفًا.
+  pron: Hā naḥnu naṣil ilā ṣ-ṣafḥati l-aẖīra. Qabla mi'ati dars kunta taqra' “ṣabāḥa l-ẖayr” ḥarfan ḥarfan.
+  it: Eccoci arrivati all'ultima pagina. Cento lezioni fa leggevi "Buongiorno" lettera per lettera.
+- مُنْذُ ذٰلِكَ اليَوْم زُرْتَ مُدُنًا كَثِيرَة: شَرِبْتَ العَصِير فِي القَاهِرَة، وَبَحَثْتَ عَنْ مِفْتَاح فِي بَيْرُوت، وَضِعْتَ فِي الصَّحْرَاء.
+  pron: Munḏu ḏālika l-yawm zurta mudunan kaṯīra: šaribta l-ʿaṣīr fī l-Qāhira, wa baḥaṯta ʿan miftāḥ fī Bayrūt, wa ḍiʿta fī ṣ-ṣaḥrā'.
+  it: Da quel giorno hai visitato molte città: hai bevuto il succo al Cairo, hai cercato una chiave a Beirut, ti sei perso nel deserto.
+- عَرَفْتَ نَاسًا لَا يُشْبِهُون أَحَدًا: جَدَّة أَشْهَر مِنَ المُمَثِّلِين، وَجَمَلًا يُحِبّ كُتُبَ القَوَاعِد، وَرَجُلًا رَكَضَ وَرَاءَ الحَافِلَة فَدَخَلَ السِّبَاق.
+  pron: ʿArafta nāsan lā yušbihūn aḥadan: jadda ašhar mina l-mumaṯṯilīn, wa jamalan yuḥibb kutuba l-qawāʿid, wa rajulan rakaḍa warā'a l-ḥāfila fa daẖala s-sibāq.
+  it: Hai conosciuto persone che non assomigliano a nessuno: una nonna più famosa degli attori, un cammello che ama i libri di grammatica, e un uomo che è corso dietro all'autobus ed è entrato in gara.
+- أَخْطَأْتَ، وَنَسِيتَ، وَرَجَعْتَ إِلَى الدَّرْسِ السَّابِق، ثُمَّ تَابَعْتَ. وَهٰذَا هُوَ السِّرّ.
+  pron: Aẖṭa'ta, wa nasīta, wa rajaʿta ilā d-darsi s-sābiq, ṯumma tābaʿta. Wa hāḏā huwa s-sirr.
+  it: Hai sbagliato, hai dimenticato, sei tornato alla lezione precedente, poi hai continuato. E questo è il segreto.
+- رُبَّمَا تَسْأَل نَفْسَك: مَاذَا أَفْعَلُ الآن؟ الجَوَاب بَسِيط: اقْرَأْ، وَاسْمَعْ، وَتَكَلَّمْ، حَتَّى لَوْ ضَحِكَ النَّاس.
+  pron: Rubbamā tas'al nafsak: māḏā afʿalu l-ān? Al-jawāb basīṭ: iqra', wa smaʿ, wa takallam, ḥattā law ḍaḥika n-nās.
+  it: Forse ti chiedi (chiedi alla-tua-anima): che cosa faccio adesso? La risposta è semplice: leggi, ascolta e parla, anche se la gente ride.
+- فَالنَّاس يَضْحَكُون لِأَنَّهُمْ فَرِحُوا بِك، لَا لِأَنَّك أَخْطَأْتَ. وَلَا يُوجَد عَرَبِيّ لَا يُحِبّ أَنْ يُصَحِّحَ لَك كَلِمَة وَيُقَدِّمَ كُوبَ شَاي.
+  pron: Fa n-nās yaḍḥakūn li'annahum fariḥū bik, lā li'annak aẖṭa'ta. Wa lā yūjad ʿarabiyy lā yuḥibb an yuṣaḥḥiḥa lak kalima wa yuqaddima kūba šāy.
+  it: Dunque la gente ride perché è contenta di te, non perché hai sbagliato. E non c'è arabo che non ami correggerti una parola e offrirti un bicchiere di tè.
+- وَالآن أَغْلِقِ الكِتَاب، وَافْتَحِ النَّافِذَة. الجَوّ جَمِيل، وَهُنَاكَ شَخْص فِي الحَدِيقَة.
+  pron: Wa l-ān aġliqi l-kitāb, wa ftaḥi n-nāfiḏa. Al-jaww jamīl, wa hunāka šaẖṣ fī l-ḥadīqa.
+  it: E ora chiudi il libro e apri la finestra. Il tempo è bello, e c'è qualcuno in giardino.
+- قُلْ لَهُ شَيْئًا. أَنْتَ تَعْرِفُ الكَلِمَةَ الأُولَى!
+  pron: Qul lahu šay'an. Anta taʿrifu l-kalimata l-ūlā!
+  it: Digli qualcosa. La prima parola la sai!
+
+sounds.it:
+1. La voce della prima lezione e quella dell'ultima dicono le stesse parole, «صَبَاحَ الخَيْر Ṣabāḥa l-ẖayr»: la ẖ raschia come il ch del tedesco "Bach". Confrontale con la tua voce, sillaba per sillaba.
+
+notes.it:
+1. «إِلَى اللِّقَاء ilā l-liqā'»: il titolo, arrivederci, "all'incontro"; l'hai letto nella lezione 40. «لِقَاء liqā'» (plurale «لِقَاءَات liqā'āt») è l'incontro: la radice ل ق ي (l q y) dà anche «لَقِيَ laqiya», incontrare, e «الْتَقَى iltaqā», incontrarsi (lezione 92).
+2. «هَا نَحْنُ hā naḥnu»: eccoci. «حَرْفًا حَرْفًا ḥarfan ḥarfan»: lettera per lettera. «حَرْف ḥarf» (plurale «حُرُوف ḥurūf») è la lettera, e la ripetizione con la -an dice il modo: così legge chi comincia.
+3. «وَضِعْتَ wa ḍiʿta»: ti sei perso, da «ضَاعَ ḍāʿa», perdersi. È un verbo debole al centro, come «بِعْتُ biʿtu» della lezione 47: la vocale lunga della radice diventa corta nella coniugazione. «زُرْتَ zurta», da «زَارَ zāra», «يَزُور yazūr», è "hai visitato"; «بَحَثْتَ عَنْ baḥaṯta ʿan» è "hai cercato": il verbo vuole «عَنْ ʿan». Riconosci le scene: il succo al Cairo è della lezione 2, la chiave di Beirut della 4, il deserto della 19.
+4. «لَا يُشْبِهُون أَحَدًا lā yušbihūn aḥadan»: non assomigliano a nessuno. «أَشْبَهَ ašbaha» e «يُشْبِه yušbih» sono somigliare a, e l'oggetto non vuole preposizione: «أَحَدًا» prende la -an. «أَشْهَر مِنَ المُمَثِّلِين ašhar mina l-mumaṯṯilīn»: «أَشْهَر ašhar» è più famoso e resta senza desinenza davanti a «مِنْ min»; «مُمَثِّل mumaṯṯil» (plurale «مُمَثِّلُون mumaṯṯilūn») è l'attore, e dopo la preposizione prende il -īn. La nonna è quella della lezione 44, il cammello della 95, l'uomo dell'autobus della 87.
+5. «إِلَى الدَّرْسِ السَّابِق ilā d-darsi s-sābiq»: alla lezione precedente. «سَابِق sābiq» è precedente, e come aggettivo sta dopo il nome, con l'articolo.
+6. «حَتَّى لَوْ ḥattā law»: anche se. «حَتَّى ḥattā» e «لَوْ law» (lezione 69) insieme vogliono il passato: «حَتَّى لَوْ ضَحِكَ النَّاس ḥattā law ḍaḥika n-nās» è "anche se la gente ride". «تَسْأَل نَفْسَك tas'al nafsak»: ti chiedi, alla lettera "chiedi alla tua anima": il nome «نَفْس nafs», anima, con il possessivo -k dice il riflessivo.
+7. «لَا يُوجَد عَرَبِيّ لَا يُحِبّ lā yūjad ʿarabiyy lā yuḥibb»: non c'è arabo che non ami. Sono due negazioni, come in italiano: "non c'è … che non"; «لَا يُوجَد lā yūjad» è della lezione 13. «أَنْ يُصَحِّحَ an yuṣaḥḥiḥa» è "di correggere": «صَحَّحَ ṣaḥḥaḥa», «يُصَحِّح yuṣaḥḥiḥ» è correggere, con la -a dopo «أَنْ an». «يُقَدِّمَ yuqaddima», da «قَدَّمَ qaddama», «يُقَدِّم yuqaddim», è offrire, "mettere davanti": la radice ق د م (q d m) dà anche «قَدَم qadam», piede, «قَادِم qādim», che viene, e «قَدِيم qadīm», antico.
+8. «قُلْ لَهُ شَيْئًا qul lahu šay'an»: digli qualcosa. «قُلْ qul» è l'imperativo di «قَالَ qāla», dire, e «لَهُ lahu» è "a lui". «الكَلِمَةَ الأُولَى al-kalimata l-ūlā» è la prima parola: quella della lezione 1. Torna alla prima pagina: «صَبَاحَ الخَيْر! Ṣabāḥa l-ẖayr!», buongiorno.
+
+ex1:
+- سَأَتَكَلَّمُ العَرَبِيَّة مَعَ أَصْدِقَائِي، حَتَّى لَوْ ضَحِكُوا كَثِيرًا.
+  pron: Sa'atakallamu l-ʿarabiyya maʿa aṣdiqā'ī, ḥattā law ḍaḥikū kaṯīran.
+  it: Parlerò arabo con i miei amici, anche se ridono molto.
+- عَرَفْتُ فِي هٰذِهِ المَدِينَة رَجُلًا لَا يُشْبِه أَحَدًا.
+  pron: ʿAraftu fī hāḏihi l-madīna rajulan lā yušbih aḥadan.
+  it: In questa città ho conosciuto un uomo che non assomiglia a nessuno.
+- زُرْتُ مُدُنًا كَثِيرَة هٰذَا الصَّيْف، وَشَرِبْتُ القَهْوَة فِي كُلِّ مَدِينَة.
+  pron: Zurtu mudunan kaṯīra hāḏā ṣ-ṣayf, wa šaribtu l-qahwa fī kulli madīna.
+  it: Ho visitato molte città quest'estate, e in ogni città ho bevuto il caffè.
+- هَا نَحْنُ فِي القَاهِرَة، حَيْثُ شَرِبْنَا العَصِير مَعَ أَصْدِقَائِنَا.
+  pron: Hā naḥnu fī l-Qāhira, ḥayṯu šaribnā l-ʿaṣīr maʿa aṣdiqā'inā.
+  it: Eccoci al Cairo, dove abbiamo bevuto il succo con i nostri amici.
+- أَخْطَأْتُ كَثِيرًا فِي الكَلِمَاتِ الجَدِيدَة، وَلٰكِنَّنِي تَابَعْتُ الدَّرْس.
+  pron: Aẖṭa'tu kaṯīran fī l-kalimāti l-jadīda, wa lākinnanī tābaʿtu d-dars.
+  it: Ho sbagliato molto nelle parole nuove, ma ho continuato con la lezione.
+
+ex2:
+- سَأَقْرَأ هٰذَا الكِتَاب، [حَتَّى] لَوْ كَانَتْ كَلِمَاتُهُ صَعْبَة.
+  pron: Sa'aqra' hāḏā l-kitāb, ḥattā law kānat kalimātuhu ṣaʿba.
+  it: Leggerò questo libro, anche se le sue parole sono difficili.
+- هٰذَا الصَّبَاح [صَحَّحَ] لِي صَدِيقِي كَلِمَة فِي المَكْتَب، فَشَكَرْتُهُ.
+  pron: Hāḏā ṣ-ṣabāḥ ṣaḥḥaḥa lī ṣadīqī kalima fī l-maktab, fa šakartuhu.
+  it: Stamattina il mio amico mi ha corretto una parola in ufficio, e io l'ho ringraziato.
+- [قَدَّمَ] لِي صَدِيقِي كُوبَ شَاي فِي البَيْت هٰذَا المَسَاء.
+  pron: Qaddama lī ṣadīqī kūba šāy fī l-bayt hāḏā l-masā'.
+  it: Stasera, in casa, il mio amico mi ha offerto un bicchiere di tè.
+- هٰذَا الصَّبَاح قَرَأْتُ الصَّفْحَة [حَرْفًا] حَرْفًا مَعَ صَدِيقِي.
+  pron: Hāḏā ṣ-ṣabāḥ qara'tu ṣ-ṣafḥa ḥarfan ḥarfan maʿa ṣadīqī.
+  it: Stamattina ho letto la pagina lettera per lettera con il mio amico.
+- هٰذِهِ الصُّورَة [تُشْبِه] جَدَّتِي كَثِيرًا، وَهِيَ جَمِيلَة جِدًّا.
+  pron: Hāḏihi ṣ-ṣūra tušbih jaddatī kaṯīran, wa hiya jamīla jiddan.
+  it: Questa foto somiglia molto a mia nonna, ed è molto bella.
+
+aside.it:
+Ecco la fine dei Fondamenti. La seconda ondata continua: le lezioni dalla 51 alla 100 sono ancora da dire partendo dall'italiano, con l'arabo coperto. Poi viene il Perfezionamento, con testi più lunghi, la stampa e le storie.
