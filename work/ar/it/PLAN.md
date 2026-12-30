@@ -1,0 +1,32 @@
+# Italian→Arabic: the pipeline to v1.23.0
+
+> **GO (user, 2026-12-30: "Ispirati e vai full auto fino alla ultima nuova versione", with the Assimil book attached)**: full auto through the three courses, their books and releases, as for Chinese. After v1.23.0 stop and wait for the user's OK before a new pair.
+
+A new target written from scratch for Italian speakers: modern standard Arabic. Only the Italian base. Foundation → v1.22.1, Perfectionnement → v1.22.2, Mastery + cohesion audit → v1.23.0. The path is the Chinese one: work/zh/it/PLAN.md.
+
+The book the user gave: Assimil "L'arabe sans peine", tome 1 (J.-J. Schmidt; 42 lessons, "arabe moderne unifié"), a scan, in /home/plugga404/Documents/VS_files/personal/data/marea-books/arabic (never in the repository). Only its structure is studied, by one agent, into work/analysis/arabe-01-42.md; no text of it is copied, and no writer opens it. Tome 2 is not there: from about lesson 45 the order of the grammar is ours, on the model of the other courses.
+
+## Setup
+
+- Analysis of the book (Opus): work/analysis/arabe-01-42.md. Prompt: work/ar/it/analysis-prompt.md.
+- A (Opus): dictionary and checks, transliteration tool, course files, app. Prompt: work/ar/it/setup-a-prompt.md.
+- B (Opus): key, plan, brief, review rules, runner config, two model lessons.
+- C and D (Opus): the same for Perfectionnement and Mastery, each after the course before it.
+
+## Decisions (coordinator, 2026-12-30, from the pages of the book)
+
+- **The language**: modern standard Arabic, the one of the press, radio and television, as the book has it. A dialect word only where it is named as such, with its country.
+- **Three lines**, as in the book: Arabic, transliteration (`pron:`), Italian with the word-for-word sense in brackets where the two languages differ. No figured line (`pron.it`).
+- **What is written is what is said.** The book gives in both lines what a careful speaker says: «hal turīd jarīda», not «hal turīdu jarīdatan». So:
+  - every vowel inside a word is written, with šadda and sukūn;
+  - the ending of case or mood is written only where it is said: before a word that begins with hamzat al-waṣl (it carries the link: الدَّرْسُ الأَوَّل ad-darsu l-awwal), on a ة that is followed by its complement (عُلْبَةَ شَاي ʿulbata šāy), with a suffix (بَيْتُكَ, or بَيْتُك as the book ends it), in the adverbs in -an (شُكْرًا, جِدًّا), and where a lesson teaches it or the register asks for it (news, speeches, verse: Perfectionnement and Mastery);
+  - elsewhere the last letter stands bare, and that means "the ending is not said here"; a sukūn on a last letter is a real one (هَلْ, مِنْ, لَمْ يَكْتُبْ).
+  Text, transliteration and voice then agree, and the transliteration is derived from the text by a tool, never written from memory.
+- **The signs of the transliteration** are the book's, with the Italian u for the French ou: ā ī ū; ḥ ṣ ḍ ṭ ẓ with a dot; ṯ ḏ ẖ with a line below (ث ذ خ); š (ش), ġ (غ), j (ج), q (ق), w, y; ʿ for ʿayn (raised), ' for hamza inside and at the end of a word, not at its beginning; ay, aw. The article al-, joined to the sun letters (aš-šams), l- after a vowel (wa l-ān). ة is a, and at when it is linked.
+- **Spelling** is the standard one: hamza written where the norm puts it (أَنَا, إِلَى), none on hamzat al-waṣl (اِبْن is written ابْن), final ي with its dots and ى without, no ٱ.
+- Punctuation of the Arabic: ، ؛ ؟ and “ ” for quotations («» hold the Arabic in the Italian notes). Numbers in words.
+- The alphabet comes as in the book, before lesson 1, in the key (four forms, sound, sign), and again a few letters at a time in the notes of the first weeks. Exercise 2 is typed in Arabic; the app already turns Latin keys into Arabic letters and does not ask for the vowels.
+- The vowels can be hidden in the app, so that the reader does what the book wants: learns little by little to do without them.
+- Every seventh lesson is a revision with its own dialogue and tables, as in every course.
+- One Arabic voice, a man's (kareem): both speakers are said by it; the `voices:` line keeps the speakers' real letters.
+- Content: everyday life in the Arab countries today, each scene in a place that is named; formulas such as الحَمْدُ لِلّٰه and إِنْ شَاءَ اللّٰه as people use them; nothing on politics or conflicts, no religious teaching; culture only where it is certain, the rest marked "to check with a source".
