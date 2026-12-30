@@ -160,3 +160,7 @@ Report briefly: per lesson the checker output, for each exercise sentence the le
 - Say each exercise aloud in Italian and Arabic: «هٰذِهِ حَقِيبَتِي كَبِيرَة» for "questa è la mia borsa grande" is broken, «هَلِ الاسْم جَمِيل؟» is never said. No name from outside the lesson (nor a flower as a name).
 - Every lesson of weeks 1–6 has at least one word-for-word bracket in its dialogue.
 - In notes `*` is the stress sign: never use it to mark unmet forms; write a "Completamento: ..." line under the table.
+- In the `it:` lines a name is written as an Italian newspaper would, without signs: Karim, Yusuf, Layla, Sami; the signs belong to the transliteration.
+- A note never repeats what the translation already says ("la sedia è sotto la gatta: la gatta ci sta sopra"): it says what Arabic does differently.
+- A table cell holds one form or one word: the column is about ten letters wide in the app, and a list in a cell becomes a tower. Lists of letters go in a line of text under the table.
+- In a revision the text that follows a section's heading runs on in the same line in the app: end the heading with a full stop when text and not a table comes next.
