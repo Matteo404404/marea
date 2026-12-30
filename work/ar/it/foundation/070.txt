@@ -1,0 +1,125 @@
+course: ar
+stage: foundation
+bases: it
+
+== 70 B1
+kind: revision
+numeral: الدَّرْسُ السَّبْعُون
+numeral.pron.it: Ad-darsu s-sabʿūn
+title: مُرَاجَعَة
+title.it: Ripasso
+
+voices: f m f m f m f m f m f
+dialogue:
+- أَهْلًا بِك فِي بَرْنَامَجِ “لَوْ كُنْتُ أَعْرِف”! مَا اسْمُك، وَمَاذَا تَشْتَغِل؟
+  pron: Ahlan bik fī barnāmaji “law kuntu aʿrif”! Mā smuk, wa māḏā taštaġil?
+  it: Benvenuto a "Se lo sapessi"! Come si chiama, e che lavoro fa?
+  refs: 6 25 65 68 69
+- اسْمِي وَلِيد، وَأَشْتَغِل فِي مَخْبَز. اسْتَيْقَظْتُ اليَوْم فِي الثَّالِثَة!
+  pron: Ismī Walīd, wa aštaġil fī maẖbaz. Istayqaẓtu l-yawm fī ṯ-ṯāliṯa!
+  it: Mi chiamo Walid, e lavoro in un panificio. Oggi mi sono svegliato alle tre!
+  refs: 6 8 18 65 68
+- إِذَا أَجَبْتَ عَنْ ثَلَاثَةِ أَسْئِلَة، رَبِحْتَ السَّيَّارَة. السُّؤَالُ الأَوَّل: أَيْنَ بُنِيَتِ الأَهْرَام؟
+  pron: Iḏā ajabta ʿan ṯalāṯati as'ila, rabiḥta s-sayyāra. As-su'ālu l-awwal: ayna buniyati l-ahrām?
+  it: Se risponde a tre domande, vince la macchina. La prima domanda: dove sono state costruite le piramidi?
+  refs: 4 43 54 64 67
+- فِي مِصْر! لَوْ قُلْتُ شَيْئًا آخَر، لَضَحِكَ أَوْلَادِي.
+  pron: Fī Miṣr! Law qultu šay'an āẖar, laḍaḥika awlādī.
+  it: In Egitto! Se dicessi altro, i miei figli riderebbero.
+  refs: 10 33 69
+- أَحْسَنْتَ! السُّؤَالُ الثَّانِي: مِنْ أَيّ لُغَة أُخِذَتْ كَلِمَةُ “جَبْر”؟
+  pron: Aḥsanta! As-su'ālu ṯ-ṯānī: min ayy luġa uẖiḏat kalimatu “jabr”?
+  it: Bravo! La seconda domanda: da quale lingua viene la parola "algebra"?
+  refs: 44 50 61 67
+- مِنَ اللُّغَةِ العَرَبِيَّة. أَخَذَهَا مِنَّا العَالَم كُلُّهُ!
+  pron: Mina l-luġati l-ʿarabiyya. Aẖaḏahā minnā l-ʿālam kulluhu!
+  it: Dalla lingua araba. Il mondo intero (il mondo, tutto-lui) l'ha presa da noi!
+  refs: 4 19 29 50
+- مُمْتَاز! السُّؤَالُ الأَخِير، وَهُوَ أَصْعَبُهَا: مَتَى تَزَوَّجْتَ؟
+  pron: Mumtāz! As-su'ālu l-aẖīr, wa huwa aṣʿabuhā: matā tazawwajta?
+  it: Eccellente! L'ultima domanda, la più difficile: quando si è sposato?
+  refs: 15 20
+- فِي… فِي الصَّيْف… كَانَ يَوْمًا جَمِيلًا…
+  pron: Fī… Fī ṣ-ṣayf… Kāna yawman jamīlan…
+  it: In... in estate... era una bella giornata...
+  refs: 8 62
+- زَوْجَتُك تُشَاهِدُنَا، يَا وَلِيد. اسْتَعْمِلْ ذَاكِرَتَك!
+  pron: Zawjatuk tušāhidunā, yā Walīd. Istaʿmil ḏākiratak!
+  it: Sua moglie ci sta guardando, Walid. Usi la memoria!
+  refs: 6 10 51 68
+- هَلْ يُمْكِنُنِي أَنْ أَتَّصِلَ بِصَدِيق؟
+  pron: Hal yumkinunī an attaṣila bi ṣadīq?
+  it: Posso chiamare un amico?
+  refs: 6 12 23 51
+- اتَّصَلَتْ زَوْجَتُك. تَقُول: “ارْبَحِ السَّيَّارَة، فَأَنْتَ سَتَنَام فِيهَا اللَّيْلَة!”
+  pron: Ittaṣalat zawjatuk. Taqūl: “Irbaḥi s-sayyāra, fa anta satanām fīhā l-layla!”
+  it: Ha telefonato Sua moglie. Dice: "Vinci la macchina, perché stanotte ci dormi dentro!"
+  refs: 4 10 20 22 38 51 64
+
+notes.it:
+Il racconto, il passivo, i tre "se" e le forme del verbo: sei lezioni fitte, raccolte qui in sette tabelle. Sbagliare una vocale all'inizio è normale: torna alla riga giusta quando ti serve.
+Le parole nuove di questo dialogo: «بَرْنَامَج barnāmaj» (plurale «بَرَامِج barāmij») è il programma; «مَخْبَز maẖbaz» (plurale «مَخَابِز maẖābiz») il panificio; «بَنَى banā», «يَبْنِي yabnī», è costruire; «الأَهْرَام al-ahrām» sono le piramidi; «أَحْسَنْتَ aḥsanta» è "bravo", alla lettera "hai fatto bene"; «أَصْعَب aṣʿab» è "più difficile"; «جَبْر jabr» è l'algebra, "il rimettere insieme"; «تَزَوَّجَ tazawwaja», «يَتَزَوَّج yatazawwaj», è sposarsi; «ذَاكِرَة ḏākira» è la memoria; «اللَّيْلَة al-layla» è "stanotte".
+
+1. I tre "se"
+| Parola | Senso | Verbi | Negativa | Lezione |
+| إِذَا iḏā | probabile | passato | إِذَا لَمْ iḏā lam | 54 |
+| إِنْ in | aperto | passato o accorciato | إِنْ لَمْ in lam | 66 |
+| لَوْ law | non è così | passato; poi «لَـ» | لَمَا lamā | 69 |
+La prima metà di «لَوْ law» si nega con «لَوْ لَمْ law lam». Esempi dai dialoghi: «وَإِذَا لَمْ أَسْتَيْقِظْ؟ Wa iḏā lam astayqiẓ?» (lezione 68), «وَإِنْ لَمْ يَكْفِ المَال، بِعْتُ دَرَّاجَتِي wa in lam yakfi l-māl, biʿtu darrājatī» (lezione 66), «لَوْ كُنْتُ غَنِيَّة، لَاشْتَرَيْتُ بَيْتًا law kuntu ġaniyya, laštaraytu baytan» (lezione 69).
+
+2. Il passivo, passato e presente
+| Passato | Presente | Passivo passato | Passivo presente | Italiano |
+| كَتَبَ kataba | يَكْتُب yaktub | كُتِبَ kutiba | يُكْتَب yuktab | scrivere |
+| قَالَ qāla | يَقُول yaqūl | قِيلَ qīla | يُقَال yuqāl | dire |
+| أَرْسَلَ arsala | يُرْسِل yursil | أُرْسِلَ ursila | يُرْسَل yursal | mandare |
+| سَأَلَ sa'ala | يَسْأَل yas'al | سُئِلَ su'ila | يُسْأَل yus'al | chiedere |
+In italiano il passivo è "è stato" con il participio, oppure "si" con il verbo; in arabo cambiano le vocali, e non si dice chi ha agito. «يُقَال yuqāl» è "si dice", «سُئِلَ الجِيرَان su'ila l-jīrān» "i vicini sono stati interrogati" (lezione 67).
+
+3. Le forme del verbo
+| Forma | Passato | Presente | Imperativo | Participio | Nome |
+| II, insegnare | عَلَّمَ ʿallama | يُعَلِّم yuʿallim | عَلِّمْ ʿallim | مُعَلِّم muʿallim | تَعْلِيم taʿlīm |
+| II, cambiare | غَيَّرَ ġayyara | يُغَيِّر yuġayyir | غَيِّرْ ġayyir | مُغَيِّر muġayyir | تَغْيِير taġyīr |
+| III, aiutare | سَاعَدَ sāʿada | يُسَاعِد yusāʿid | سَاعِدْ sāʿid | مُسَاعِد musāʿid | مُسَاعَدَة musāʿada |
+| III, guardare | شَاهَدَ šāhada | يُشَاهِد yušāhid | شَاهِدْ šāhid | مُشَاهِد mušāhid | مُشَاهَدَة mušāhada |
+| IV, mandare | أَرْسَلَ arsala | يُرْسِل yursil | أَرْسِلْ arsil | مُرْسِل mursil | إِرْسَال irsāl |
+| IV, informare | أَخْبَرَ aẖbara | يُخْبِر yuẖbir | أَخْبِرْ aẖbir | مُخْبِر muẖbir | إِخْبَار iẖbār |
+| V, ricordarsi | تَذَكَّرَ taḏakkara | يَتَذَكَّر yataḏakkar | تَذَكَّرْ taḏakkar | مُتَذَكِّر mutaḏakkir | تَذَكُّر taḏakkur |
+| V, cambiare | تَغَيَّرَ taġayyara | يَتَغَيَّر yataġayyar | تَغَيَّرْ taġayyar | مُتَغَيِّر mutaġayyir | تَغَيُّر taġayyur |
+| VI, litigare | تَشَاجَرَ tašājara | يَتَشَاجَر yatašājar | تَشَاجَرْ tašājar | مُتَشَاجِر mutašājir | تَشَاجُر tašājur |
+| VI, scambiarsi | تَبَادَلَ tabādala | يَتَبَادَل yatabādal | تَبَادَلْ tabādal | مُتَبَادِل mutabādil | تَبَادُل tabādul |
+| VIII, scegliere | اخْتَارَ iẖtāra | يَخْتَار yaẖtār | اخْتَرْ iẖtar | مُخْتَار muẖtār | اخْتِيَار iẖtiyār |
+| VIII, proporre | اقْتَرَحَ iqtaraḥa | يَقْتَرِح yaqtariḥ | اقْتَرِحْ iqtariḥ | مُقْتَرِح muqtariḥ | اقْتِرَاح iqtirāḥ |
+| X, usare | اسْتَعْمَلَ istaʿmala | يَسْتَعْمِل yastaʿmil | اسْتَعْمِلْ istaʿmil | مُسْتَعْمِل mustaʿmil | اسْتِعْمَال istiʿmāl |
+| X, accogliere | اسْتَقْبَلَ istaqbala | يَسْتَقْبِل yastaqbil | اسْتَقْبِلْ istaqbil | مُسْتَقْبِل mustaqbil | اسْتِقْبَال istiqbāl |
+Completamento: questi verbi vengono dalle lezioni 44, 51, 55, 58, 62, 65 e 68; le forme che non hai letto completano la tabella. Solo nelle forme VIII e X, tra queste, la alif iniziale cade dopo una vocale.
+
+4. I participi, chi fa e che cosa è fatto
+| Parola | Chi o che cosa | Forma | Lezione |
+| مُعَلِّمَة muʿallima | chi insegna | II | 49 |
+| مُزْدَحِم muzdaḥim | che si affolla | VIII | 25 |
+| مُمْتَاز mumtāz | che si distingue | VIII | 15 |
+| مُوَظَّف muwaẓẓaf | chi è impiegato | II | 37 |
+| مُغْلَق muġlaq | ciò che è chiuso | IV | 54 |
+Chi fa prende mu- e la i, come «مُمَثِّل mumaṯṯil», attore; ciò che è fatto prende mu- e la a.
+
+5. Raccontare
+| Parola | Senso | Lezione |
+| وَ | e | 1 |
+| ثُمَّ ṯumma | poi | 25 |
+| فَـ | e allora | 50 |
+| فَجْأَةً faj'atan | all'improvviso | 64 |
+| بَدَأَ bada'a | cominciò, poi il presente | 33 |
+
+6. Sì e no
+| Parola | Senso | Quando | Lezione |
+| نَعَمْ naʿam | sì | per confermare | 1 |
+| لَا lā | no | per negare | 2 |
+| بَلَى balā | invece sì | contro un no | 67 |
+Esempi dai dialoghi: «نَعَمْ، وَالشَّمْس جَمِيلَة naʿam, wa š-šams jamīla» (lezione 1), «لَا، يَا سَيِّدِي. عِنْدِي عَصِير لَيْمُون lā, yā sayyidī. ʿindī ʿaṣīr laymūn» (lezione 2), «بَلَى! سُرِقَ غَدَائِي مِنَ الثَّلَّاجَة balā! suriqa ġadā'ī mina ṯ-ṯallāja» (lezione 67).
+
+7. Potere, dovere, servire
+| Parola | Senso | Costruzione | Lezione |
+| يُمْكِن yumkin | è possibile | يُمْكِن أَنْ yumkin an | 23 |
+| أَسْتَطِيع astaṭīʿ | riesco | أَسْتَطِيع أَنْ astaṭīʿ an | 68 |
+| يَجِب yajib | bisogna | يَجِب أَنْ yajib an | 12 |
+| نَحْتَاج naḥtāj | ci serve | نَحْتَاج إِلَى naḥtāj ilā | 59 |

@@ -249,3 +249,10 @@ Report briefly: per lesson the checker output, for each exercise sentence the le
 - A stressed syllable is written between stars, *...*, which the app draws in bold: na-*sī*-tu, never na-SĪ-tu.
 - After a comparative with "di quanto" the Italian takes the subjunctive: "più bello di quanto pensassi"; "per poco non dimenticavo" keeps its "non".
 - The note's Italian keeps the Lei of the dialogue («ادْخُلْ», "entri"), and the Italian line drops no word of the Arabic («الآن», «مَا زَالَ»).
+
+## Rules added after week 10
+
+- After «إِنْ» both verbs are cut short (or both past), and nowhere else: not «نَذْهَبْ» after «حَسَنًا», not in «نَذْهَبْ … إِنْ لَمْ …» with the "if" second, and a «لَا» + short form after the condition needs «فَـ»: avoid it.
+- From week 9 count ex2 too: lessons 65–69 had sentences of two to five words. Widen with words that belong («أَمْسِ سُرِقَ كِتَابِي مِنَ المَكْتَب»), and «تَسْتَيْقِظُون» keeps no -a before «فِي».
+- A note states the whole Grammar, Notes and Roots fields of the block (the eighth form's list, the proverb, the second root, «تِلْكَ», «خَلْفِيّ»): tick them off; in week 10 every lesson lacked some.
+- The `it:` line keeps the Lei on the verb's person («تَأْكُلَ»: "Lei ha mangiato"), and the title too («اسْتَيْقِظْ!»: "Si svegli!"); «عَلَى الجَبَل» is in montagna, not in collina.
