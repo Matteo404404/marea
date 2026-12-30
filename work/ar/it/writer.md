@@ -269,3 +269,11 @@ Report briefly: per lesson the checker output, for each exercise sentence the le
 - Suo, Sua, La, Gliel' take the capital in every line said to a person called Lei ("davanti al Suo negozio"): week 11 had lost it in three lessons.
 - The Italian pronoun agrees with the Italian word of the line before ("un profumo ... lo sento, non l'ho trovato"), not with the Arabic feminine.
 - A bracket stands beside the words it explains and leaves the sentence whole: "finché non segnano (fino-a-che segnano)", never "Resta (fino-a-che) non segnano".
+
+## Rules added after week 12
+
+- From week 12 every ex1 and ex2 sentence has eight words at least (count them, a blank is one word): week 12 came with three to seven. Widen with a second clause from a dialogue, not with «فِي البَيْت كُلّ يَوْم».
+- Tick off the block: 80 lacked the hundreds and thousands, 78 «وَضْع», 79 the colours of the face, 81 half the Words field, 83 «جَاءَ» beside «أَتَى».
+- A "(lezione N)" is checked on the whole word: first_seen.py also finds it inside a longer one («كَتَبَ» in «مَكْتَب»). Read the dialogue line it prints.
+- A revision table "with two participles" has both, and no form is called «non esiste» unless it is certain.
+- A culture paragraph has 60–110 words and only what a source gives; the `it:` line keeps the tense of the Arabic («سَتَصِل» is "arriva", not "chiamerà").
