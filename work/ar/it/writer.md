@@ -301,3 +301,6 @@ Report briefly: per lesson the checker output, for each exercise sentence the le
 - A word quoted alone from a linked line keeps no linking vowel: quote the next word too («غَيَّرْتُمُ القُفْل»).
 - An exercise sentence is a whole sentence with its own sense: no fragment («هٰذَا المِفْتَاح الَّذِي ...»), no filler «هُنَا» or «أَيْضًا» to reach eight words.
 - A revision example with a lesson number is copied from that lesson's dialogue, never a form made up from its verb («يَشْرَبُونَ»); grep before writing the number.
+- "Words never met" are looked for with grep in every lesson, notes and tables too, before the line says so («مُسَافِر» was in 51 and 83).
+- No grammar name the course has not used: the endings are "la -u, la -a, la -i", never nominativo, accusativo, genitivo.
+- When the transliteration tool cannot read a right form, the form stays and the tool is told in the report: no ending is added to please it.
