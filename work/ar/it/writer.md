@@ -153,3 +153,10 @@ No git, no cargo, nothing outside your own lesson files. Arabic is searched with
 6. translit_ar.py --write run last on the final text, check_ar.py prints nothing, its --unknown list read, then `marea --check` prints only "ok, 1 lessons".
 
 Report briefly: per lesson the checker output, for each exercise sentence the lesson and line it was built from, any fact you were not sure of, any line of the plan that seems wrong or unnatural to you.
+
+## Rules added after week 1
+
+- Every "explained" point, every pair of the Notes and Letters fields and every new noun's plural stands in a note: tick them off before finishing. A culture paragraph never ends on something that hints at the twist (a seat taken, with a cat on the chair as last line).
+- Say each exercise aloud in Italian and Arabic: «هٰذِهِ حَقِيبَتِي كَبِيرَة» for "questa è la mia borsa grande" is broken, «هَلِ الاسْم جَمِيل؟» is never said. No name from outside the lesson (nor a flower as a name).
+- Every lesson of weeks 1–6 has at least one word-for-word bracket in its dialogue.
+- In notes `*` is the stress sign: never use it to mark unmet forms; write a "Completamento: ..." line under the table.
