@@ -293,3 +293,11 @@ Report briefly: per lesson the checker output, for each exercise sentence the le
 - A person in an exercise is somebody's: «صَدِيقِي ṣadīqī», «أَخِي aẖī», «المُدِير al-mudīr», never a bare «الصَّدِيق» "l'amico" that nobody has named.
 - The five sentences of ex1 use five points of the lesson: three "hanno bussato alla porta" in one lesson teach one thing.
 - «الحَدِيقَة» is "il parco" where one runs, "il giardino" at home; «قَبْلَ المَوْعِد» is "prima del previsto"; a medicine «si prende», its literal sense goes in a bracket.
+
+## Rules added after week 14
+
+- A rule in a note is checked on the word it quotes: «خَيْمَةً» does take -an (no alif on ة); «رَقْم» in «رَقْم اثْنَيْ عَشَرَ» is the first noun of the chain; the joke of a last line is read again before it is explained.
+- Outside 95 no -un or -in, and no -ni on a dual that nothing follows; after «لَمْ أَعُدْ» the second verb is a plain present («أَعْمَل», «يَشْرَبُ القَهْوَة»), never cut short.
+- A word quoted alone from a linked line keeps no linking vowel: quote the next word too («غَيَّرْتُمُ القُفْل»).
+- An exercise sentence is a whole sentence with its own sense: no fragment («هٰذَا المِفْتَاح الَّذِي ...»), no filler «هُنَا» or «أَيْضًا» to reach eight words.
+- A revision example with a lesson number is copied from that lesson's dialogue, never a form made up from its verb («يَشْرَبُونَ»); grep before writing the number.
