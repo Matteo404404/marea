@@ -1,0 +1,103 @@
+course: ar
+stage: foundation
+bases: it
+
+== 15 A1
+numeral: الدَّرْسُ الخَامِسَ عَشَرَ
+numeral.pron.it: Ad-darsu l-ẖāmisa ʿašara
+title: كَمْ لَاعِبًا عِنْدَكُمْ؟
+title.it: Quanti giocatori avete?
+
+voices: m f m f m f m f m
+dialogue:
+- كَمْ لَاعِبًا عِنْدَكُمْ؟
+  pron: Kam lāʿiban ʿindakum?
+  it: Quanti giocatori avete (quanto giocatore presso-di-voi)?
+- عِنْدَنَا سَبْعَة: أَرْبَعَةُ أَوْلَاد وَثَلَاث بَنَات. وَأَنْتُمْ؟
+  pron: ʿIndanā sabʿa: arbaʿatu awlād wa ṯalāṯ banāt. Wa antum?
+  it: Ne abbiamo sette: quattro ragazzi e tre ragazze. E voi?
+- نَحْنُ سِتَّة فَقَطْ: خَمْسَةُ أَوْلَاد وَبِنْت وَاحِدَة.
+  pron: Naḥnu sitta faqaṭ: ẖamsatu awlād wa bint wāḥida.
+  it: Noi siamo sei soltanto: cinque ragazzi e una ragazza.
+- طَيِّب. هَلْ عِنْدَكُمْ كُرَة؟
+  pron: Ṭayyib. Hal ʿindakum kura?
+  it: Va bene. Avete un pallone?
+- نَعَمْ، عِنْدَنَا كُرَتَان وَعَشَرَةُ قُمْصَان.
+  pron: Naʿam, ʿindanā kuratān wa ʿašaratu qumṣān.
+  it: Sì, abbiamo due palloni e dieci maglie.
+- وَمَنِ الحَكَم؟
+  pron: Wa mani l-ḥakam?
+  it: E chi è l'arbitro?
+- جَدِّي! هٰذَا هُوَ، عَلَى الكُرْسِيّ.
+  pron: Jaddī! Hāḏā huwa, ʿalā l-kursiyy.
+  it: Mio nonno! Eccolo, sulla sedia.
+- جَدُّك؟ لَا، لَا!
+  pron: Jadduk? Lā, lā!
+  it: Tuo nonno? No, no!
+- لِمَاذَا؟ جَدِّي حَكَم مُمْتَاز: لَا يَنَام كَثِيرًا!
+  pron: Limāḏā? Jaddī ḥakam mumtāz: lā yanām kaṯīran!
+  it: Perché? Mio nonno è un ottimo arbitro: non dorme molto!
+
+sounds.it:
+1. La ẖ di «خَمْسَةُ أَوْلَاد ẖamsatu awlād» raschia come il ch del tedesco "Bach": tieni la gola aperta, senza il colpo della c di "casa".
+2. La ṯ di «ثَلَاث بَنَات ṯalāṯ banāt» è la th dell'inglese "think": la punta della lingua tra i denti, non una s.
+3. La ʿ di «أَرْبَعَةُ أَوْلَاد arbaʿatu awlād» e di «سَبْعَة sabʿa» stringe la gola con la voce, come in «عِنْدَنَا ʿindanā»: non saltarla. In «سِتَّة sitta» la t è doppia: fermati un attimo su di essa.
+
+notes.it:
+1. «كَمْ لَاعِبًا kam lāʿiban»: quanti giocatori. Dopo «كَمْ kam», quanto, il nome sta al singolare, con la -an, anche se il suo plurale è «لَاعِبُون lāʿibūn». «عِنْدَكُمْ ʿindakum», presso di voi, è "avete" detto a tutta la squadra.
+2. «لَاعِب lāʿib»: la radice è ل ع ب (l ʿ b), l'idea del gioco. «يَلْعَب yalʿab» è gioca, «مَلْعَب malʿab» il campo: tre consonanti, un'idea, e le vocali intorno fanno la parola. Così l'arabo costruisce quasi tutto, e così si spiegano «قَهْوَة qahwa» e «مَقْهَى maqhā» della lezione 5.
+3. «عِنْدَنَا سَبْعَة ʿindanā sabʿa»: ne abbiamo sette. Da tre a dieci il nome sta al plurale e il numero prende il genere contrario a quello del singolare: con un nome maschile la forma in ة, «أَرْبَعَةُ أَوْلَاد arbaʿatu awlād», con un femminile quella senza, «ثَلَاث بَنَات ṯalāṯ banāt». Per contare senza nome si usa la forma in ة:
+
+| Numero | Con un nome maschile | Con un nome femminile |
+| tre | ثَلَاثَة ṯalāṯa | ثَلَاث ṯalāṯ |
+| quattro | أَرْبَعَة arbaʿa | أَرْبَع arbaʿ |
+| cinque | خَمْسَة ẖamsa | خَمْس ẖams |
+| sei | سِتَّة sitta | سِتّ sitt |
+| sette | سَبْعَة sabʿa | سَبْع sabʿ |
+| otto | ثَمَانِيَة ṯamāniya | ثَمَانِي ṯamānī |
+| nove | تِسْعَة tisʿa | تِسْع tisʿ |
+| dieci | عَشَرَة ʿašara | عَشْر ʿašr |
+
+Completamento: nei dialoghi hai letto solo alcune di queste forme; le altre completano la tabella.
+4. «بِنْت وَاحِدَة bint wāḥida»: una ragazza sola. Per dire uno basta il nome; «وَاحِد wāḥid» o «وَاحِدَة wāḥida», dopo il nome, insiste. Per due non serve il numero: il nome prende «ـَان», e un femminile in ة prende «ـَتَان»: «كُرَة kura» (plurale «كُرَات kurāt») diventa «كُرَتَان kuratān».
+5. «عَشَرَةُ قُمْصَان ʿašaratu qumṣān»: dieci maglie. «قَمِيص qamīṣ» (plurale «قُمْصَان qumṣān») è maschile, e conta il singolare: il numero prende la ة.
+6. «مَنِ الحَكَم؟ Mani l-ḥakam?»: chi è l'arbitro? «مَنْ man», chi, davanti all'articolo diventa «مَنِ mani»: la -i lega le due parole, come in «هَلِ البَاب hali l-bāb» della lezione 9. «حَكَم ḥakam», arbitro, ha il plurale «حُكَّام ḥukkām».
+7. «جَدِّي jaddī»: mio nonno. «جَدّ jadd», nonno, ha il plurale «أَجْدَاد ajdād», che vuol dire anche antenati; la -ī è il "mio" di «بَيْتِي baytī» della lezione 9. «هٰذَا هُوَ hāḏā huwa»: eccolo, alla lettera "questo lui".
+8. «لِمَاذَا limāḏā»: perché, cioè «لِـ li-», per, e «مَاذَا māḏā», che cosa. «لَا يَنَام lā yanām» è "non dorme": «نَامَ nāma», dormire, fa «يَنَام yanām». «كَثِيرًا kaṯīran», molto, accompagna il verbo; con un aggettivo si dice «جِدًّا jiddan», come in «جَمِيلًا جِدًّا jamīlan jiddan» della lezione 8.
+
+culture.it:
+Le cifre che usiamo noi, 0 1 2 3, sono arrivate in Europa dal mondo arabo: i matematici le hanno diffuse nei loro libri di calcolo, ed è per questo che si chiamano cifre arabe. Nel mondo arabo, però, le cifre cambiano da un paese all'altro. In Marocco, Algeria e Tunisia si usano le forme che conosciamo; in Egitto e in Arabia Saudita si usano le cifre orientali, con segni diversi: ٠ ١ ٢ ٣ ٤ ٥ ٦ ٧ ٨ ٩. Anche i numeri scritti in mezzo a una riga che va da destra a sinistra si leggono da sinistra a destra: il numero ha una direzione tutta sua.
+
+ex1:
+- عِنْدَنَا عَشَرَة.
+  pron: ʿIndanā ʿašara.
+  it: Ne abbiamo dieci.
+- نَحْنُ أَرْبَعَةُ أَوْلَاد فَقَطْ.
+  pron: Naḥnu arbaʿatu awlād faqaṭ.
+  it: Siamo solo quattro ragazzi.
+- كَمْ وَلَدًا عِنْدَكُمْ؟
+  pron: Kam waladan ʿindakum?
+  it: Quanti ragazzi avete?
+- جَدِّي لَا يَنَام.
+  pron: Jaddī lā yanām.
+  it: Mio nonno non dorme.
+- عِنْدَنَا كُرَة وَاحِدَة.
+  pron: ʿIndanā kura wāḥida.
+  it: Abbiamo una palla.
+
+ex2:
+- عِنْدَنَا [ثَلَاث] بَنَات.
+  pron: ʿIndanā ṯalāṯ banāt.
+  it: Abbiamo tre ragazze.
+- عِنْدَنَا خَمْسَةُ [أَوْلَاد].
+  pron: ʿIndanā ẖamsatu awlād.
+  it: Abbiamo cinque ragazzi.
+- هَلْ عِنْدَكُمْ [حَكَم]؟
+  pron: Hal ʿindakum ḥakam?
+  it: Avete un arbitro?
+- [كَمْ] عِنْدَكُمْ؟
+  pron: Kam ʿindakum?
+  it: Quanti ne avete?
+- طَيِّب، عِنْدَنَا [كُرَتَان].
+  pron: Ṭayyib, ʿindanā kuratān.
+  it: Va bene, abbiamo due palloni.

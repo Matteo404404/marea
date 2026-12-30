@@ -175,3 +175,10 @@ Report briefly: per lesson the checker output, for each exercise sentence the le
 - The "Completamento" line of a revision is one short sentence for the learner: which forms he has already read, and that the others complete the table. Never a list of all the forms that stand in no dialogue.
 - Two tables in a row need a line of text between them. A cell that mixes Arabic and Italian starts with the Italian: "entrare (دَخَلَ)", never "دَخَلَ, entrare": the comma jumps to the wrong side.
 - alif is masculine (un alif, l'alif), so is sukūn; hamza, fatḥa, kasra and ḍamma are feminine; šadda is masculine as in the key (lo šadda).
+
+## Rules added after week 3
+
+- A "Completamento" line never lists forms (week 2 said it, and it came back in six lessons): "nei dialoghi hai letto le forme di io e di tu; le altre completano la tabella". An example column holds only lines of the lessons cited, with the lesson number.
+- Tick off the block clause by clause, the small ones too: "one: alone or with «وَاحِد»", "the noun in the plural", "-īn after a preposition", "also «لٰكِنَّهُ»", and every plural of the Words field.
+- No -a or -u left at the end of an exercise: «غَسَلَ القَمِيص», «وَرَقْم مَقْعَدِك» (link only before the article). Eight with a feminine noun is «ثَمَانِي».
+- Every ex2 blank is a word this lesson brings (not «أَيْنَ», «أَنْتَ», «لَا», «طَيِّب» again), and every ex1 sentence means something: «عِنْدَنَا خَمْسَة وَعِشْرُون» without a noun is not said.
