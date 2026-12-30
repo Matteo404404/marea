@@ -256,3 +256,6 @@ Report briefly: per lesson the checker output, for each exercise sentence the le
 - From week 9 count ex2 too: lessons 65–69 had sentences of two to five words. Widen with words that belong («أَمْسِ سُرِقَ كِتَابِي مِنَ المَكْتَب»), and «تَسْتَيْقِظُون» keeps no -a before «فِي».
 - A note states the whole Grammar, Notes and Roots fields of the block (the eighth form's list, the proverb, the second root, «تِلْكَ», «خَلْفِيّ»): tick them off; in week 10 every lesson lacked some.
 - The `it:` line keeps the Lei on the verb's person («تَأْكُلَ»: "Lei ha mangiato"), and the title too («اسْتَيْقِظْ!»: "Si svegli!"); «عَلَى الجَبَل» is in montagna, not in collina.
+- «ẓ» is always "la ḏ scura", in the words of the key, never "una z scura". Alif is masculine: "un alif", "l'alif", never "la alif".
+- A word-for-word bracket shows a structure; "(non ... ancora)" shows nothing: leave it out.
+- In the everyday lessons the Italian past is the passato prossimo ("ha portato"); the passato remoto is for the tales (64 and the like).

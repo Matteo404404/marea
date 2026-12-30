@@ -1015,7 +1015,7 @@ Moved for an Italian, against the book: the three ways of "avere" in the first t
 - Culture: none.
 - Refs: 13, 23 («يُوجَد yūjad», «مَفْتُوح maftūḥ»), 32 («كَسَرَ kasara»), 55 («أَرْسَلَ arsala», «أَخْبَرَ aẖbara»).
 
-### 68 · B1 · 11 lines · ~86 words · اسْتَيْقِظْ! Istayqiẓ! (Svegliati!)
+### 68 · B1 · 11 lines · ~86 words · اسْتَيْقِظْ! Istayqiẓ! (Si svegli!)
 - Numeral: «الدَّرْسُ الثَّامِن وَالسِّتُّون Ad-darsu ṯ-ṯāmin wa s-sittūn»
 - Scene: Djerba, Tunisia, a white house rented for a week: the owner shows it to a guest who wants only to sleep.
 - Voices: f (the owner) and m (the guest): f ends.
@@ -1025,7 +1025,7 @@ Moved for an Italian, against the book: the three ways of "avere" in the first t
 - Words: اسْتَرَاحَ istarāḥa, يَسْتَرِيح yastarīḥ = riposarsi; سَفَر safar = viaggio; اسْتِقْبَال istiqbāl = accoglienza; اسْتَعْمَلَ istaʿmala, يَسْتَعْمِل yastaʿmil = usare; آلَة āla pl. آلَات ālāt = macchina, apparecchio; زِرّ zirr pl. أَزْرَار azrār = pulsante, bottone; اسْتَخْدَمَ istaẖdama, يَسْتَخْدِم yastaẖdim = usare; سَاخِن sāẖin = caldo (di cose); مَفْهُوم mafhūm = chiaro, capito; اسْتَطَاعَ istaṭāʿa, يَسْتَطِيع yastaṭīʿ = potere, riuscire; اسْتَأْجَرَ ista'jara, يَسْتَأْجِر yasta'jir = prendere in affitto; اسْتَيْقَظَ istayqaẓa, يَسْتَيْقِظ yastayqiẓ = svegliarsi; اسْتَقْبَلَ istaqbala, يَسْتَقْبِل yastaqbil = accogliere; أَحْضَرَ aḥḍara, يُحْضِر yuḥḍir = portare; فُطُور fuṭūr = colazione; رَفَضَ rafaḍa, يَرْفُض yarfuḍ = rifiutare.
 - Roots: ق ب ل: «قَبْلَ qabla» prima, «قَابَلَ qābala» incontrare, «اسْتَقْبَلَ istaqbala» accogliere, «المُسْتَقْبَل al-mustaqbal» il futuro; خ د م: «خِدْمَة ẖidma» servizio, «اسْتَخْدَمَ istaẖdama».
 - Notes: «أَهْلًا بِك ahlan bik» = benvenuto (a te), and «فِيك fīk» in Lebanon; «شُكْرًا عَلَى šukran ʿalā» = grazie di; «سَاخِن sāẖin» for water, food, «حَارّ ḥārr» for the weather; «وَهِيَ لَك wa hiya lak» = è a Sua disposizione; "nessuno" = «أَحَد aḥad» + "non".
-- Sounds: ista-, always with the i heard after a silence and lost after a vowel: hali starāḥta, lā astayqiẓ; ẓ at the end of astayqiẓ.
+- Sounds: ista-, always with the i heard after a silence and lost after a vowel: hali staraḥta, lā astayqiẓ; ẓ at the end of astayqiẓ.
 - Culture: Djerba, the island in the south of Tunisia joined to the mainland by a road that the Romans first built (to check with a source).
 - Refs: 42 (the forms), 63 (II to VI), 65 (the eighth), 64 («رَاحَة rāḥa»).
 
