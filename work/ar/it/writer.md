@@ -213,4 +213,6 @@ Report briefly: per lesson the checker output, for each exercise sentence the le
 - Count every exercise sentence (four words at least in week 6) and make at least two ex2 blanks the lesson's structure itself («أَنَّهُ», «إِنَّهُ»); «كَذٰلِكَ» is not "così" and «جِدًّا» does not make «أَعْرِف» "conosco molto bene".
 - No sound claim from memory: the Arabic z is the s of "rosa", not the z of "zio"; ḏ is not a z; «مِنِ» keeps its n; the u of "uomo" is w, not a long ū.
 - Verb forms: «سَافَرَ» is III, «تَكَلَّمَ» V, «انْتَظَرَ» VIII. A revision opens with its own words and every "Completamento" line speaks of a row or form that exists.
-
+- A line of the dialogue is called "battuta 3", never "riga 3". In the Italian lines the three points are "...", the sign … stays in the Arabic only.
+- Every Arabic word quoted in a note has its transliteration at least the first time, the roots too: ه د ء (h d ').
+- "Che ne dici se" and "e se" take "andassimo" in Italian.

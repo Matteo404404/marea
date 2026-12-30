@@ -890,6 +890,8 @@ def notes(d, text):
             yield from plural(d, runs[k - 1][0], run)
         after = AFTER.match(text, m.end())
         right, problems = translit_ar.said(d, run, False)
+        if len(run.split()) > 2 and all(w in translit_ar.CONSONANTS for w in run.split()):  # a root, ه د ء: here the hamza is written wherever it stands
+            right, problems = " ".join(translit_ar.CONSONANTS[w] for w in run.split()), []
         if not after or problems or len(units(run)) < 2:
             continue
         n = len(right.split())
