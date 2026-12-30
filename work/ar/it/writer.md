@@ -172,3 +172,6 @@ Report briefly: per lesson the checker output, for each exercise sentence the le
 - At least two ex1 sentences use the lesson's new structure, and every ex2 blank is a word the lesson brings, not «نَعَمْ» or «لَا».
 - «فِي البَحْر» is "in the water", not "al mare"; a word for a place and one for a drink that are both "caffè" in Italian must be told apart in the same lesson.
 - One note per line: a number glued to the end of the line above loses a note.
+- The "Completamento" line of a revision is one short sentence for the learner: which forms he has already read, and that the others complete the table. Never a list of all the forms that stand in no dialogue.
+- Two tables in a row need a line of text between them. A cell that mixes Arabic and Italian starts with the Italian: "entrare (دَخَلَ)", never "دَخَلَ, entrare": the comma jumps to the wrong side.
+- alif is masculine (un alif, l'alif), so is sukūn; hamza, fatḥa, kasra and ḍamma are feminine; šadda is masculine as in the key (lo šadda).
