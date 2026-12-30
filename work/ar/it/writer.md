@@ -246,3 +246,6 @@ Report briefly: per lesson the checker output, for each exercise sentence the le
 - Every new verb of the block stands in a note with both forms, every new noun with its plural: tick the Words field off one by one.
 - A revision table has no «»; each section holds what the plan lists (the order column, "per" with no preposition, «لَيْسَ» in the sisters) and nothing false of its class («كَادَ» takes a present, not -an).
 - From week 9 the dialogue still has one or two word-for-word brackets, on the new structure.
+- A stressed syllable is written between stars, *...*, which the app draws in bold: na-*sī*-tu, never na-SĪ-tu.
+- After a comparative with "di quanto" the Italian takes the subjunctive: "più bello di quanto pensassi"; "per poco non dimenticavo" keeps its "non".
+- The note's Italian keeps the Lei of the dialogue («ادْخُلْ», "entri"), and the Italian line drops no word of the Arabic («الآن», «مَا زَالَ»).
