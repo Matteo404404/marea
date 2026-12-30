@@ -266,3 +266,6 @@ Report briefly: per lesson the checker output, for each exercise sentence the le
 - A revision section that asks for a table of a verb or of the family has every person or every relative in the table: the «أَحَبَّ» paradigm, the order, «ابْن» and «بِنْت» of each uncle and aunt. A "Completamento" line or a list of met forms does not stand for it.
 - Tick off the block: Roots and the "met" verbs were missing again (س ج ل, ف و ز, «أَحَبَّ», «قَلَبَ», «أَكْمَلَ», «شَمَّ يَشُمّ»). A line of the dialogue is "battuta", never "riga".
 - Every exercise has six words at least, is something a person says, and «إِلَّا» «soltanto» needs a negation («لَا يُوجَد … إِلَّا»), never a plain question with «هَلْ».
+- Suo, Sua, La, Gliel' take the capital in every line said to a person called Lei ("davanti al Suo negozio"): week 11 had lost it in three lessons.
+- The Italian pronoun agrees with the Italian word of the line before ("un profumo ... lo sento, non l'ho trovato"), not with the Arabic feminine.
+- A bracket stands beside the words it explains and leaves the sentence whole: "finché non segnano (fino-a-che segnano)", never "Resta (fino-a-che) non segnano".
