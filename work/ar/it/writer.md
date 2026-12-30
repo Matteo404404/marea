@@ -235,3 +235,6 @@ Report briefly: per lesson the checker output, for each exercise sentence the le
 - No «فِي البَحْر» for "al mare", no «بِسُرْعَة جِدًّا», no sentence that opens with «فَـ» with nothing before it.
 - Every explained point, new verb and plural of the block stands in a note, the lists inside the Grammar field too («قَابَلَ», «أَعْطَى», «يَقِف», «يَضَع», «مَتَى» only asks); week 8 lost several in each lesson.
 - A table row is true of its class: «مَنْ طَبَخَ؟» is a question, not a relative; every note starts with its «phrase».
+- A table has 6 columns at most (seen on the screen: with 9 the words break in two). The form's number and its Italian go in one cell («II, insegnare»); the examples of the dialogues go in a sentence under the table.
+- The Italian pronoun follows the Italian noun: "il caffè ... lo berrò", though «قَهْوَة» is feminine; «اسْم» of a book is "titolo".
+- "plurale", in full, never "pl.".

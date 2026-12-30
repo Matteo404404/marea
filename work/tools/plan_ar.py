@@ -211,6 +211,7 @@ def check_lessons(path, files):
             found.append("voices: the plan asks " + " ".join(voices(b)))
         found += [f"too early, {x}" for part in ("ex1", "ex2") for s in items.get(part, []) for x in early(n, re.sub(r"[\[\]]", "", s), TABLE[path.stem])]
         found += [f"\"{x}\": the app shows this as it stands; {x.split(':')[0]}.it:, or no line at all" for x in re.findall(r"(?m)^(?:sounds|notes|culture|aside):.*", lesson)]
+        found += [f"a table of {x.count('|') - 1} columns breaks its words on the screen, 6 at most: {x[:60]}" for x in re.findall(r"(?m)(?:^[^|\n].*\n|^\n)(\|.*)", lesson) if x.count("|") > 7]
         for x in found:
             print(f"{f}: {x}")
         bad += len(found)

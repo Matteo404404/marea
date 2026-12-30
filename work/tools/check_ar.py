@@ -34,7 +34,7 @@ DATA = Path.home() / ".local/share/marea-arabic/arabic.sqlite"
 # People and places of the course: capital in the transliteration, and never "not in the dictionaries". Here go the names that the dictionaries
 # lack, and those that are also a common word (سَمِير «who sits up at night», مِصْر «border»); a name that is only a name (بَيْرُوت, فَاطِمَة) needs no line.
 # Without the article: قَاهِرَة. The value, when there is one, is the transliteration itself, for a foreign name whose letters do not give it.
-NAMES = dict.fromkeys("""مِصْر قَاهِرَة إِسْكَنْدَرِيَّة أَسْوَان مَغْرِب رِبَاط فَاس جَزَائِر قَيْرَوَان صَفَاقُس حَلَب عَمَّان بَتْرَاء عَقَبَة قُدْس عِرَاق سُعُودِيَّة رِيَاض جُدَّة دَوْحَة بَحْرَيْن
+NAMES = dict.fromkeys("""مِصْر مُتَنَبِّي قَاهِرَة إِسْكَنْدَرِيَّة أَسْوَان مَغْرِب رِبَاط فَاس جَزَائِر قَيْرَوَان صَفَاقُس حَلَب عَمَّان بَتْرَاء عَقَبَة قُدْس عِرَاق سُعُودِيَّة رِيَاض جُدَّة دَوْحَة بَحْرَيْن
     مَنَامَة إِمَارَات مَسْقَط نِزْوَى يَمَن سُودَان خُرْطُوم نِيل رُومَا بُنْدُقِيَّة صِقِلِّيَّة
     كَرِيم لَيْلَى سَمِير سَمِيرَة أَحْمَد مُحَمَّد عَلِيّ عُمَر خَالِد هِشَام طَارِق هُدَى عَائِشَة خَدِيجَة مَارْكُو لُوكَا
     يُوسُف مَرْيَم سَلْمَى سَامِي رِيم مَاجِد كِلْيُوبَاتْرَا حَسَن جُحَا يُونُس زِيَاد نَبِيل آدَم وَلِيد رَشِيد أَنَس أَيْمَن نَادِيَة لِينَا سَيْف مَيْثَاء سُعَاد هَانِي
