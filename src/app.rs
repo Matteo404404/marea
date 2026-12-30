@@ -593,9 +593,12 @@ impl App {
                 egui::FontId::new(16.0, theme::sign_family()),
                 theme::NAV_TITLE(),
             );
-            p.text(egui::pos2(x, rect.center().y + 10.0), egui::Align2::LEFT_CENTER, &detail, egui::FontId::proportional(12.5), NAV_TEXT());
+            // "Perfezionamento · B2 → C1" is wider than the row: a little smaller, it stays inside.
+            let wide = p.layout_no_wrap(detail.clone(), egui::FontId::proportional(12.5), NAV_TEXT()).size().x;
+            let size = 12.5 * ((rect.right() - 8.0 - x) / wide).min(1.0);
+            p.text(egui::pos2(x, rect.center().y + 10.0), egui::Align2::LEFT_CENTER, &detail, egui::FontId::proportional(size), NAV_TEXT());
             // a drawn chevron: the fonts have no reliable one
-            let c = egui::pos2(rect.right() - 16.0, rect.center().y);
+            let c = egui::pos2(rect.right() - 16.0, rect.center().y - 9.0);
             p.line(
                 vec![c + egui::vec2(-4.0, -2.0), c + egui::vec2(0.0, 2.0), c + egui::vec2(4.0, -2.0)],
                 egui::Stroke::new(1.6, NAV_MUTED()),
