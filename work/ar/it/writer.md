@@ -182,3 +182,6 @@ Report briefly: per lesson the checker output, for each exercise sentence the le
 - Tick off the block clause by clause, the small ones too: "one: alone or with «وَاحِد»", "the noun in the plural", "-īn after a preposition", "also «لٰكِنَّهُ»", and every plural of the Words field.
 - No -a or -u left at the end of an exercise: «غَسَلَ القَمِيص», «وَرَقْم مَقْعَدِك» (link only before the article). Eight with a feminine noun is «ثَمَانِي».
 - Every ex2 blank is a word this lesson brings (not «أَيْنَ», «أَنْتَ», «لَا», «طَيِّب» again), and every ex1 sentence means something: «عِنْدَنَا خَمْسَة وَعِشْرُون» without a noun is not said.
+- The keys are `sounds.it:`, `notes.it:`, `culture.it:`, `aside.it:`. A lesson without culture has no culture line at all: "culture: none." is shown to the learner as it stands.
+- Every word of the Arabic line is in its Italian: «خَمْسَة وَعِشْرُون» had been lost. A table of a series (13–19, the days) has all its rows.
+- عَرَبَة is "carrozza" in the whole course.

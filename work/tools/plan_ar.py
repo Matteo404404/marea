@@ -210,6 +210,7 @@ def check_lessons(path, files):
         if not letters or letters[1].split() != voices(b):
             found.append("voices: the plan asks " + " ".join(voices(b)))
         found += [f"too early, {x}" for part in ("ex1", "ex2") for s in items.get(part, []) for x in early(n, re.sub(r"[\[\]]", "", s), TABLE[path.stem])]
+        found += [f"\"{x}\": the app shows this as it stands; {x.split(':')[0]}.it:, or no line at all" for x in re.findall(r"(?m)^(?:sounds|notes|culture|aside):.*", lesson)]
         for x in found:
             print(f"{f}: {x}")
         bad += len(found)
