@@ -32,10 +32,12 @@ CHINESE = {
 }
 # Words per lesson. An Arabic word holds the article, "and", "to", "my": a text takes about 0.7 of the words it has in a European
 # language (0.69 against English in 2,600 translated examples of Wiktionary). Foundation: the six weeks of L'Arabe sans peine
-# (32, 38, 44, 53, 64, 61 words, work/ar/it/PLAN.md) up to lesson 42; from there, and in the other two courses, 0.7 of CURVE.
-# shortcut: beyond lesson 42 no Arabic book was measured, correct it when the plans of the courses are written.
+# (32, 38, 44, 53, 64, 61 words, work/ar/it/PLAN.md) up to lesson 42, then slowly up to a lesson 100 that takes about as long to say
+# as the Russian one: 138 words and 259 syllables there; ten of its lines put into Arabic have 0.89 of its words and 1.05 of its
+# syllables, and a late dialogue of the plan has 2.4 syllables a word, so 112 words. The other two courses: 0.7 of CURVE.
+# shortcut: Perfectionnement and Mastery are not measured, correct them when their plans are written.
 ARABIC = {
-    "foundation": [(1, 28), (4, 32), (11, 38), (18, 44), (25, 53), (32, 61), (42, 68), (60, 100), (70, 108), (100, 108)],
+    "foundation": [(1, 28), (4, 32), (11, 38), (18, 44), (25, 53), (32, 61), (42, 66), (60, 82), (80, 98), (100, 112)],
     "perfectionnement": [(n, round(0.7 * w)) for n, w in CURVE["perfectionnement"]],
     "mastery": [(n, round(0.7 * w)) for n, w in CURVE["mastery"]],
 }

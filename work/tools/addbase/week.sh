@@ -31,8 +31,9 @@ zh-*)
   python3 -I work/tools/lt_check.py "$LT" zh it "$2:$W" ;;
 ar-*)
   LT=${LT:-$HOME/.local/share/marea-german/LanguageTool-6.6}
-  echo "== Arabic: wrong, then doubtful, then the transliteration, then the words above the level (LEVEL=B1 week.sh ...), then LanguageTool"
+  echo "== Arabic: wrong, then not as in the plan, then doubtful, then the transliteration, then the words above the level (LEVEL=B1 week.sh ...), then LanguageTool"
   python3 -I work/tools/check_ar.py $L
+  python3 -I work/tools/plan_ar.py "work/ar/it/$2.md" $L
   python3 -I work/tools/check_ar.py --unknown $L
   python3 -I work/tools/translit_ar.py --all $L
   python3 -I work/tools/check_ar.py --level "${LEVEL:-A2}" $L

@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
-"""Checks the tables of the Chinese revisions: an example with a lesson number must stand in that lesson's dialogue.
+"""Checks the tables of the Chinese and Arabic revisions: an example with a lesson number must stand in that lesson's dialogue.
 usage: python3 -I table_zh.py LESSON_DIR [FROM TO]
-Prints each row whose Chinese (the longest cell of characters) is not in the dialogue or the title of the lesson in its last cell that is a number;
+Prints each row whose Chinese or Arabic (the longest cell in that script; Arabic without its vowels) is not in the dialogue or the title of the lesson in its last cell that is a number;
 "Fondamenti 12" and "Perfezionamento 12" in a table of a later course are lessons of the folders beside it."""
 import re
 import sys
 from pathlib import Path
 
-HAN = re.compile("[一-鿿]")
+HAN = re.compile("[一-鿿\u0621-\u064a]")  # Chinese characters and Arabic letters, without the vowel signs
 
 
 def han(s):

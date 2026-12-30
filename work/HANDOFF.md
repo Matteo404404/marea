@@ -31,7 +31,8 @@ index (MEMORY.md is loaded automatically) and only the files named below.
   Terms fixed by the audit: "prima / seconda posizione", "frase secondaria", "nome debole", "piuccheperfetto", names of tenses in «» in the
   notes, polite "Lei" with the capital only as a stand-alone pronoun. No native reader has seen the regional sentences of Mastery 50–54.
 - **Running: Italian→Arabic** (user, 2026-12-30: full auto to v1.23.0, then STOP). Plan, decisions and commands: work/ar/it/PLAN.md; setup in 3g.
-  Done: study of the book, tools, app (part A). Now: part B, key and plan of Foundation. The guard is off until the first week starts.
+  Done: study of the book, tools, app (part A), key, plan of the 100 lessons with whole dialogues, brief, review rules, models 001–002 (part B).
+  Now: Foundation, weeks from 3–7, by the guard (stage `ar-it foundation`); the coordinator reads every week. Then the Italian book and v1.22.1.
   Plan, decisions and commands of Italian→Chinese: work/zh/it/PLAN.md; setup in 3f.
 - v1.20.3 (2026-12-23): Italian→German Perfectionnement, 70 lessons and the Italian book (54 grammar chapters, 686 table rows, 153 index
   topics, 222 expressions).

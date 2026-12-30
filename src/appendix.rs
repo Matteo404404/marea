@@ -243,16 +243,15 @@ impl App {
         if newcomer && self.appendix_ui.tab < 2 {
             theme::tinted(ACCENT_SOFT()).show(ui, |ui| {
                 ui.set_width(ui.available_width());
-                ui.horizontal_wrapped(|ui| {
-                    crate::script::label(ui, medium(if foundation {
-                        tr("Before lesson 1: read the introduction. The pronunciation key can wait: each lesson explains the sounds it uses.")
-                    } else {
-                        tr("Before lesson 1: read the introduction.")
-                    }));
-                    if ui.add(theme::ghost(tr("I already know the method: start lesson 1"))).clicked() {
-                        self.begin_course(ci);
-                    }
-                });
+                crate::script::label(ui, medium(if foundation {
+                    tr("Before lesson 1: read the introduction. The pronunciation key can wait: each lesson explains the sounds it uses.")
+                } else {
+                    tr("Before lesson 1: read the introduction.")
+                }));
+                // Below the sentence: beside it a long translation was squeezed into a column of one word a line.
+                if ui.add(theme::ghost(tr("I already know the method: start lesson 1"))).clicked() {
+                    self.begin_course(ci);
+                }
             });
             ui.add_space(8.0);
         }

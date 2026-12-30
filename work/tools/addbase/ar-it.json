@@ -1,0 +1,79 @@
+{
+ "name": "ar-it",
+ "title": "Italian→Arabic",
+ "base": "it",
+ "leak": "\\b([Tt]he|[Aa]nd|[Ww]ith|[Ww]hich|[Tt]his|[Tt]hat|[Yy]ou|[Yy]our|[Ll]essons?|[Ss]entences?|[Ww]ords?|[Mm]eans?|[Ii]s(?!')|[Aa]re|[Ww]ere|[Oo]f|[Ii]t's|[Hh]ere|[Ff]or|[Nn]ot|[Bb]ut|[Ww]hen|[Ww]hat|[Ss]ays?|[Ll]iterally|[Pp]lease|[Hh]ow|[Ii]talian|[Aa]rabic|[Ll]eçon|[Aa]vec|[Vv]ous|[Tt]rès|[Pp]ourquoi|[Cc]'est|[Tt]ambién|[Pp]orque|[Ll]ección|[Uu]sted|[Pp]ero|[Pp]our|[Dd]ans|[Uu]ne|[Mm]erci|[Bb]eaucoup|[Tt]oujours|[Mm]uy|[Mm]ucho|[Gg]racias|[Hh]ola)\\b|ñ",
+ "stages": {
+  "foundation": {
+   "dir": "work/ar/it/foundation",
+   "brief": "work/ar/it/writer.md work/ar/it/foundation.md",
+   "weeks": [
+    [
+     3,
+     7
+    ],
+    [
+     8,
+     14
+    ],
+    [
+     15,
+     21
+    ],
+    [
+     22,
+     28
+    ],
+    [
+     29,
+     35
+    ],
+    [
+     36,
+     42
+    ],
+    [
+     43,
+     49
+    ],
+    [
+     50,
+     56
+    ],
+    [
+     57,
+     63
+    ],
+    [
+     64,
+     70
+    ],
+    [
+     71,
+     77
+    ],
+    [
+     78,
+     84
+    ],
+    [
+     85,
+     91
+    ],
+    [
+     92,
+     98
+    ],
+    [
+     99,
+     100
+    ]
+   ],
+   "writer": "You write lessons A–B (new files FA.txt to FB.txt in work/ar/it/foundation/) of the Arabic Foundation course for Italian speakers (modern standard Arabic, fully vocalised, with its transliteration, A1 to B2; the only base is Italian), in the repository REPO. Each lesson is written from its block in the plan work/ar/it/foundation.md (the blocks of lessons A–B, in the plan's section for week WEEK, and the opening sections and the grammar path table at the top of the plan). The block holds the whole Arabic dialogue: copy it sign for sign, vowels included; you write the Italian, the notes, the sounds, the exercises and the culture.\n\nYour full instructions are in work/ar/it/writer.md: read it first and follow every rule, including everything it tells you to read (work/BRIEF.md, METHOD.md section 1, content/FORMAT.md with its Arabic section, work/PATTERNS.md, the key content/ar/pronunciation.md) and every section \"Rules added after week N\" at its end. The lessons already written in work/ar/it/foundation/ are the model: 001.txt and 002.txt, and all the finished lessons before yours (at least FP.txt to FPE.txt); point back to their notes, and match their voice and format exactly.\n\nCreate only work/ar/it/foundation/FA.txt to FB.txt, one lesson per file, each starting with the lines course: ar, stage: foundation, bases: it and a blank line. Italian lines all Italian; in notes, sounds, culture and asides every Arabic word stands inside «» with its transliteration, «كِتَاب kitāb», Italian glosses in \"...\"; no English. No vowel, no plural, no gender and no transliteration from memory: the transliteration comes from translit_ar.py, a word's vowels, plural and gender from the plan or from check_ar.py --say. Never write a pron.it line.\n\nNo tool is sure of the Arabic you write yourself in the exercises, notes and tables: build each sentence by changing one thing in a line of a dialogue already met, read it twice, for the agreement, for an ending written where nothing links it or missing where it links, for the article, for the preposition, and ask whether an Arab would say it.\n\nStrict limits: never touch src/, content/, work/tools/, the brief, the plan, earlier lessons or any other file. Never run git or cargo. Never open any PDF or reference course book, nor a file named pron-key*. The only commands you may run besides reading files and grep are the ones listed in work/ar/it/writer.md under \"Commands you may run\".\n\nWork strictly in order, one lesson at a time: write it, run python3 -I work/tools/translit_ar.py work/ar/it/foundation/NNN.txt --write, then python3 -I work/tools/plan_ar.py work/ar/it/foundation.md work/ar/it/foundation/NNN.txt, then python3 -I work/tools/check_ar.py work/ar/it/foundation/NNN.txt and the same with --unknown, then target/release/marea --check work/ar/it/foundation/NNN.txt, and fix everything they report; go through the brief's review checklist for each lesson. At the end report briefly as writer.md says.",
+   "figure": "python3 -I work/tools/translit_ar.py FILES --write",
+   "check": "python3 -I work/tools/check_ar.py FILES; python3 -I work/tools/plan_ar.py work/ar/it/foundation.md FILES",
+   "review": "You review week WEEK (lessons A–B, files work/ar/it/foundation/FA.txt to FB.txt) of the Arabic Foundation course for Italian speakers in the repository REPO, where a Haiku writer has just written these NEW lessons from the plan work/ar/it/foundation.md (the blocks of lessons A–B). The brief is work/ar/it/writer.md. Follow work/ar/it/REVIEW.md exactly; in it, <first>–<last> is A–B and <week> is WEEK. Read every Arabic sentence, one by one, for the faults no tool sees (a vowel that makes another real word, agreement, an article too many, a link written where nothing links, a missing -an, the preposition a verb wants, whether an Arab would say it), and say so in the report for each lesson, as REVIEW.md asks. These are new files: there is no earlier version to compare with in git, so read each file whole.",
+   "fix": "In the repository REPO, the automatic gate failed for lessons A–B (new files work/ar/it/foundation/FA.txt to FB.txt) of the Arabic Foundation course for Italian speakers (brief work/ar/it/writer.md, plan work/ar/it/foundation.md, rules in work/ar/it/REVIEW.md). Fix exactly what it reports, editing only those files. A missing file means the lesson was not written: write it from its plan block, following the brief. If it reports another language in Italian lines: rewrite English (or French, Spanish) words in Italian. If plan_ar.py reports a dialogue line, a title, a numeral or voices that are not the plan's: copy the plan's; \"too early\" in an exercise: write another sentence without that form. If check_ar.py reports a vowel, a hamza, an ending, an agreement or a plural: correct it (python3 -I work/tools/check_ar.py --say كِتَاب gives a word's readings, plural and gender); a wrong form shown on purpose stands right after \"non\" or \"mai\". A missing pron: line means that translit_ar.py could not read the sentence: run it on the file, it says which letter lacks its vowel or which word lacks its link, and correct the Arabic. After changing an Arabic sentence delete its old pron: line. Then run python3 -I work/tools/translit_ar.py FILE --write, python3 -I work/tools/check_ar.py FILE and python3 -I work/tools/plan_ar.py work/ar/it/foundation.md FILE (they must print nothing wrong) and target/release/marea --check FILE on each file until it prints only \"ok, 1 lessons\". No git commands, no cargo. The gate said:\nWHY"
+  }
+ }
+}

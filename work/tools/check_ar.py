@@ -13,7 +13,7 @@ Certain: an inner letter without its sign; signs that no reading of the letters 
 hamza; a sign or a hamza on hamzat al-waṣl; ى for ي, ه for ة; šadda missing on a sun letter or put on a moon letter; a sukūn at the end of a word
 that has an ending, and the reverse (هَل); no ending before hamzat al-waṣl, in the past, in the subjunctive, in 11–19; شُكْرَا without its -an; ٱ,
 tatweel, Latin punctuation, figures; in two neighbouring words the gender of a demonstrative or of an adjective, the noun after 3–10 and after 11–99,
-the genitive after a preposition, the verb after لَمْ, لَنْ, أَنْ, لِـ, the object in -an after «I» or «you»; a pron: line that is not the one translit_ar.py
+the genitive after a preposition, the verb after لَمْ, لَنْ, أَنْ, لِـ, أَنَا, نَحْنُ, لَيْسَ before a verb, لَا before a past, the object in -an after «I» or «you»; a pron: line that is not the one translit_ar.py
 writes; in a note, a plural that neither dictionary gives (كِتَاب kitāb, pl. كُتَّاب kuttāb; | singolare | plurale |).
 It does not see a possible reading that is not the one meant (عَلِمَ for عَلَّمَ, مُدَرِّسَة for مَدْرَسَة: --unknown lists the rare ones), a wrong ending
 that is possible (الكِتَابَ for الكِتَابُ), the object after «he» or «she», agreement at a distance, a wrong word, a wrong sentence.
@@ -35,10 +35,17 @@ DATA = Path.home() / ".local/share/marea-arabic/arabic.sqlite"
 # lack, and those that are also a common word (سَمِير «who sits up at night», مِصْر «border»); a name that is only a name (بَيْرُوت, فَاطِمَة) needs no line.
 # Without the article: قَاهِرَة. The value, when there is one, is the transliteration itself, for a foreign name whose letters do not give it.
 NAMES = dict.fromkeys("""مِصْر قَاهِرَة إِسْكَنْدَرِيَّة أَسْوَان مَغْرِب رِبَاط فَاس جَزَائِر قَيْرَوَان صَفَاقُس حَلَب عَمَّان بَتْرَاء عَقَبَة قُدْس عِرَاق سُعُودِيَّة رِيَاض جُدَّة دَوْحَة بَحْرَيْن
-    مَنَامَة إِمَارَات مَسْقَط يَمَن سُودَان خُرْطُوم نِيل رُومَا بُنْدُقِيَّة صِقِلِّيَّة
-    كَرِيم لَيْلَى سَمِير سَمِيرَة أَحْمَد مُحَمَّد عَلِيّ عُمَر خَالِد هِشَام طَارِق هُدَى عَائِشَة خَدِيجَة مَارْكُو لُوكَا""".split(), "")
+    مَنَامَة إِمَارَات مَسْقَط نِزْوَى يَمَن سُودَان خُرْطُوم نِيل رُومَا بُنْدُقِيَّة صِقِلِّيَّة
+    كَرِيم لَيْلَى سَمِير سَمِيرَة أَحْمَد مُحَمَّد عَلِيّ عُمَر خَالِد هِشَام طَارِق هُدَى عَائِشَة خَدِيجَة مَارْكُو لُوكَا
+    يُوسُف مَرْيَم سَلْمَى سَامِي رِيم مَاجِد كِلْيُوبَاتْرَا حَسَن جُحَا يُونُس زِيَاد نَبِيل آدَم وَلِيد رَشِيد أَنَس أَيْمَن نَادِيَة لِينَا سَيْف مَيْثَاء سُعَاد هَانِي
+    طَرَابُلُس بُلَيْدَة لَنْدَن جِرْبَة""".split(), "")
 # Right, and in neither dictionary
-OK = {"أَلَمْ": "أَ + لَمْ: didn't", "أَلَيْسَ": "أَ + لَيْسَ: isn't"}
+OK = {"أَلَمْ": "أَ + لَمْ: didn't", "أَلَيْسَ": "أَ + لَيْسَ: isn't", "أَلُو": "on the telephone", "أَهُوَ": "أَ + هُوَ", "أَهِيَ": "أَ + هِيَ",
+      "أَسْمَاك": "plural of سَمَك (Wiktionary)", "حَلَوِيَّات": "sweets", "كُشَرِي": "the Egyptian dish",
+      "إِلِكْتُرُونِيّ": "with the u that everybody says", "إِلِكْتُرُونِيَّة": "its feminine",
+      # words of one country, named as such in a note
+      "دِلْوَقْتِي": "now, Egypt", "هَلَّأ": "now, Lebanon and Jordan", "دَابَا": "now, Morocco"}
+OK |= {f"{who}قْرَؤُ{it}": "he reads it: the hamza sits on و before a suffix (the dictionary writes يَقْرَأُهُ)" for who in ("أَ", "تَ", "يَ", "نَ") for it in ("هُ", "هَا", "هُمْ")}
 
 LETTERS = "ءآأؤإئابةتثجحخدذرزسشصضطظعغفقكلمنهويى"
 HAMZA = "ءأإؤئ"
@@ -581,9 +588,9 @@ def word_findings(d, word, linked):
         kept = [*ours[:-1], [*ours[-1][:2], "0"]]
         if ours[-1][0] == "ي" and ours[-1][2] == "a" and any(a.enc0.startswith("1s") for a in d.fitting(spell([*ours[:-1], ["ي", False, ""]]))):
             return  # هِوَايَتِيَ المُفَضَّلَة: the other form of the suffix ـِي
-        link = "a" if spell(kept) in ("مِنْ", "وَمِنْ") else "u" if re.search("[كهت][ُِ]مْ$|تُمْ$|أَنْتُمْ$", spell(kept)) else "u" if kept[-1][0] == "و" else "i"
+        link = "a" if spell(kept) in ("مِنْ", "وَمِنْ") else "u" if re.search("[كهت][ُِ]مْ$|تُمْ$|أَنْتُمْ$", spell(kept)) else "u" if kept[-1][0] == "و" and len(kept) > 2 and spell(kept) not in ("وَلَوْ", "وَأَوْ", "فَلَوْ") else "i"
         if d.fitting(spell(kept)):
-            if ours[-1][2] != link and not (link == "u" and ours[-1][2] == "i" and "هِمْ" in spell(kept)):
+            if ours[-1][2] != link and not (link == "a" and ours[-1][2] == "i") and not (link == "u" and ours[-1][2] == "i" and "هِمْ" in spell(kept)):
                 yield True, word, f"before hamzat al-waṣl: {spell([*kept[:-1], [*kept[-1][:2], link]])}"
             return
     if linked and spell(ours).endswith("وُا") and d.fitting(spell(ours)[:-2] + "\u0652ا"):
@@ -624,6 +631,7 @@ def rare(d, word):
 PREPOSITIONS = set("في من إلى على عن مع منذ عند بعد قبل تحت فوق أمام وراء خلف بين حول دون بدون خلال ضد نحو عبر قرب حسب".split())
 SUBJUNCTIVE = set("أن لن كي لكي ألا لئلا كيلا".split())
 THIS = {"هذا": "m", "هذه": "f", "ذلك": "m", "تلك": "f"}
+PERSON = {"أنا": "1s", "نحن": "1p", "هو": "3", "هي": "3"}
 UNITS = set("ثلاث أربع خمس ست سبع ثماني ثمان تسع عشر ثلاثة أربعة خمسة ستة سبعة ثمانية تسعة عشرة".split())
 TENS = set("عشرون عشرين ثلاثون ثلاثين أربعون أربعين خمسون خمسين ستون ستين سبعون سبعين ثمانون ثمانين تسعون تسعين".split())
 HUNDRED = set("مئة مائة ألف مليون مئتا مئتي ألفا ألفي".split())
@@ -676,6 +684,10 @@ def with_an(d, w):
     """The form in -an with its alif, when the word has one: كِتَابًا; None for سَيَّارَة, أَحْمَد, سِينَمَا."""
     if not w.bare_end or w.us[-1][0] in "ةء" or w.the or not w.found or w.found[0].pos == "noun_prop":
         return None
+    if any(p[0] in "بلك" for p in w.found[0].pre):
+        return None  # بِأَلَم is no object
+    if re.fullmatch("[أآ].{2,3}", w.letters) and w.found[0].pos.startswith("adj"):
+        return None  # آخَر, أَسْوَد, أَكْبَر take no -an
     form = spell([*w.us[:-1], [*w.us[-1][:2], "an"], ["ا", False, ""]])
     return form if any(a.nominal for a in d.fitting(form)) else None
 
@@ -686,6 +698,8 @@ def neighbours(d, words):
     for i, w in enumerate(ws):
         then, after, before = (ws[k] if 0 <= k < len(ws) else None for k in (i + 1, i + 2, i - 1))
         pair = w.text + (f" {then.text}" if then else "")
+        if then and wasl(then.text) and w.letters in ("من", "ومن", "فمن") and "مِن" in w.text and w.last in ("a", "i") and (w.last == "a") != then.letters.startswith("ال"):
+            yield True, pair, "مِنَ before the article, مِنِ before any other hamzat al-waṣl"
         if not w.found:
             continue
         # ---- the ending where it is said
@@ -704,13 +718,15 @@ def neighbours(d, words):
             yield False, w.text, "an ending that nothing asks for: " + spell([*w.us[:-1], [*w.us[-1][:2], ""]])
         if not then and w.last in ("a", "i", "u", "un", "in") and w.found[0].cas in ("n", "a", "g") and w.found[0].nominal and not w.found[0].enc0:
             yield False, w.text, "an ending that nothing asks for: is it meant?"
+        if then and w.the and w.last in ("a", "i", "u") and w.nominal and not wasl(then.text) and then.letters != "عشر" and w.key not in ("الحمد", "السلام", "بالرغم"):
+            yield False, pair, "an ending that nothing asks for: nothing links after the article"
         # ---- the numbers
         teens = w.letters in ("عشر", "عشرة") and before and before.key in UNITS | {"أحد", "إحدى", "اثنا", "اثني", "اثنتا", "اثنتي"}
         number = w.key in UNITS and not teens and not (before and before.key in ("الساعة", "ساعة"))
         if number and then and then.letters in ("عشر", "عشرة"):
             if w.last != "a" and w.key not in ("ثماني",) or then.last != "a":
                 yield True, pair, "in 11–19 both words end in -a: خَمْسَةَ عَشَرَ"
-        elif then and then.nominal and not then.the and then.letters not in HUNDRED | {"آلاف", "ملايين"}:
+        elif then and then.nominal and not then.the and then.letters not in HUNDRED | {"آلاف", "ملايين", "فقط"} and not (then.found and then.found[0].pre[:1] in (("وَ",), ("فَ",))):  # خَمْسَة وَعِشْرُون
             if number and w.all(lambda a: a.nominal):
                 if w.letters[-1] == "ة" and w.last == "":
                     yield True, pair, "a number's ة is linked to its noun: " + spell([*w.us[:-1], [*w.us[-1][:2], "u"]])
@@ -746,7 +762,7 @@ def neighbours(d, words):
         if w.key in SUBJUNCTIVE and (w.key != "ألا" or then.verb and w.us[1][1]) and (imperfect or w.key == "لن" and then.verb):
             if not any("s" in a.mod and a.asp == "i" for a in then.found):
                 yield True, pair, f"after {w.text} the subjunctive"
-            elif then.bare_end:
+            elif then.bare_end and not then.all(lambda a: a.enc0):
                 yield True, pair, "the subjunctive's -a is said: " + spell([*then.us[:-1], [*then.us[-1][:2], "a"]])
         if w.key == "حتى" and imperfect and then.bare_end:
             yield False, pair, "the subjunctive's -a is said: " + spell([*then.us[:-1], [*then.us[-1][:2], "a"]])
@@ -759,6 +775,8 @@ def neighbours(d, words):
             if written and cases and cases <= {"n", "a"} and cases:
                 yield True, pair, "after a preposition the genitive"
         # ---- agreement
+        if w.key in THIS and not then.the and then.number == "s" and then.all(lambda a: a.pos == "noun" and not a.enc0 and not a.pre) and then.gender and then.gender != THIS[w.key]:
+            yield then.gender == "f" and then.us[-1][0] == "ة", pair, f"{then.text} is {'feminine' if then.gender == 'f' else 'masculine'}: this is {'هٰذِهِ' if then.gender == 'f' else 'هٰذَا'}"
         if w.key in THIS and then.the and then.all(lambda a: a.pos in ("noun", "noun_prop")) and then.number in ("s", "p"):
             g = then.gender if then.number == "s" else "f" if then.all(lambda a: a.source != "calima" or a.rat == "i") else ""
             if g and g != THIS[w.key]:
@@ -769,6 +787,19 @@ def neighbours(d, words):
             alone = not before or not before.found or not (before.nominal and not before.the)
             certain = w.us[-1][0] == "ة" and w.last == "" if not w.the else alone
             yield certain, pair, f"{w.text} is {'feminine' if w.gender == 'f' else 'masculine'}, the adjective is not"
+        elif adjective and w.the and not then.the and w.all(lambda a: a.pos == "noun" and not a.enc0 and a.pre == ("ال",)) and w.gender and then.gender and (w.number == "s" and w.gender != then.gender) and not (before and before.found):
+            yield False, pair, f"{w.text} is {'feminine' if w.gender == 'f' else 'masculine'}: does the adjective speak of it?"
+        # ---- the verb, its person, its negation
+        if re.match("(?:ليس|ليست|لست|لسنا|لستم|ليسوا)$", w.key) and then.verb:
+            yield True, pair, "لَيْسَ denies a noun or an adjective, never a verb: لَا, لَمْ, لَنْ"
+        if w.key == "لا" and then.verb and then.all(lambda a: a.asp == "p") and then.letters not in ("زال", "زالت", "زلت", "بأس"):
+            yield True, pair, "لَا does not deny the past: مَا, or لَمْ + the present"
+        if w.key in PERSON and then.verb and not any((a.per + a.num).startswith(PERSON[w.key]) for a in then.found) and all(a.per for a in then.found):
+            yield w.key in ("أنا", "نحن") or then.all(lambda a: a.per == "1"), pair, "the verb is not of this person"
+        if w.verb and w.all(lambda a: a.per == "3" and not a.enc0) and w.number == "p" and then.the and then.nominal and then.number == "p" and not (before and before.nominal):
+            yield False, pair, "the verb before its subject is singular; is this its object?"
+        if w.the and w.last in ("u", "a", "i") and then.the and then.all(lambda a: a.pos == "noun" and a.pre == ("ال",)) and w.all(lambda a: a.pos == "noun") and then.key not in {"اليوم", "الآن", *("ال" + x for x in TENS | HUNDRED)} and not any(x.found and x.found[0].pos == "verb" for x in ws[:i]):
+            yield False, pair, "two nouns with the article: in a chain the first has none"
         if form := with_an(d, then):
             ends = not after or after.found and after.all(lambda a: PARTICLE.match(a.pos) or a.pre[:1] in (("وَ",), ("فَ",), ("بِ",), ("لِ",)))
             person = w.verb and w.all(lambda a: a.per in ("1", "2") and a.vox != "p" and not a.enc0) and w.key not in ("كنت",)
@@ -836,7 +867,7 @@ SHOWN_WRONG = re.compile(r"(?:\b(?:non|mai|no|né|errore|sbagliat[oaie]|invece d
 RUN = re.compile(rf"[{AR}]+(?:[ ،؛؟.!:…“”–-]+[{AR}]+)*(?:[؟!…”]|\.(?=[»”]| [{'A-ZĀĪŪʿṢṬḌḤŠṮḎ'}]))*")
 AFTER = re.compile(r"(?:»|\*+)?(?: \| | ?\(| ?[=:] ?| )(?:«|\*+)?([A-Za-zāīūḥṣḍṭẓṯḏẖšġʿĀĪŪḤṢḌṬẒṮḎŠĠ'’“][^|«»()*]*)")
 OURS_ONLY = re.compile("[āīūḥṣḍṭẓṯḏẖšġʿ]")
-PLURAL = re.compile(r"^[^|«»]{0,3}[»)]?[^|«»]{0,40}\bpl(?:\.|urale)[^|«»؀-ۿ]{0,12}[«]?$", re.I)
+PLURAL = re.compile(r"^[^|«»]{0,30}[»)]?[^|«»]{0,40}\bpl(?:\.|urale)[^|«»؀-ۿ]{0,12}[«]?$", re.I)
 
 
 def skeleton(s):
@@ -1036,7 +1067,8 @@ RIGHT = """السَّلَامُ عَلَيْكُمْ! | أَهْلًا وَسَ�
     ذَهَبْتُ إِلَى القَاهِرَة مَعَ أَخِي. | عِنْدِي ثَلَاثَةُ كُتُب وَثَلَاثُ سَيَّارَات. | فِي الفُنْدُق عِشْرُون غُرْفَة. | خَمْسَةَ عَشَرَ كِتَابًا | إِنْ شَاءَ اللّٰه! | مِنَ البَيْتِ إِلَى المَطَار | هَلِ القَهْوَة بَارِدَة؟
     أَيْنَ مِفْتَاحُ الغُرْفَة؟ | تَفَضَّلْ، اجْلِسْ هُنَا. | لِمَاذَا لَا تَأْكُل؟ لِأَنَّنِي لَسْتُ جَائِعًا. | سَأَكْتُب لَك غَدًا. | يَوْمُ الجُمُعَة | قَالَتِ البِنْت: “أَنَا مِنْ إِيطَالِيَا.” | عَلَيْكُمُ السَّلَام.
     المُدَرِّسُون فِي المَدْرَسَة. | مَعَ المُدَرِّسِين | هٰذِهِ الكُتُب جَدِيدَة. | كَمْ كِتَابًا عِنْدَك؟ | حَضْرَتُك مِصْرِيّ؟ | تَعَالَ مَعِي! | لٰكِنْ أَيْنَ الطَّبِيب؟ | لِلطَّبِيبِ بَيْتٌ وَاسِع. | وَالآن نَشْرَبُ القَهْوَة، أَلَيْسَ كَذٰلِكَ؟
-    السَّاعَةُ الآنَ التَّاسِعَة. | هٰذَا مُسْتَشْفًى كَبِير."""
+    السَّاعَةُ الآنَ التَّاسِعَة. | هٰذَا مُسْتَشْفًى كَبِير. | سِتَّة فَقَطْ! | خَمْسَة وَعِشْرُون شَخْصًا | رَأَيْتُ شَيْئًا آخَر. | ابْنِي أَطْوَلُ مِنِ ابْنِك. | هَلْ مِنِ اعْتِرَاض؟ | هٰذِهِ الكُتُب نَقْرَؤُهَا فِي البَيْت. | شَعَرْتُ بِأَلَم. | لَوِ اشْتَرَيْتُ بِطَاقَة | أُرِيد أَنْ أَشْكُرَك.
+    لَيْسَ جَائِعًا. | لَا يَعْرِف. | أَنَا أَعْرِف. | هِيَ تَعْرِف."""
 WRONG = {  # Arabic: what a certain finding must say
     "هٰذَا كِتُاب.": "a on ت", "هٰذَا كِتاب.": "no sign on ت", "عِنْدِي قلَم.": "a on ق, not no sign", "مُدرِّس": "مُدَرِّس", "الشَمْس جَمِيلَة.": "šadda on the sun letter ش", "القَّمَر جَمِيل.": "no šadda on the moon letter ق",
     "المَدِينَة الْكَبِيرَة": "no sukūn: الكَبِيرَة", "إِبْن كَرِيم": "ابْن", "اِسْمِي كَرِيم.": "carries no sign", "أَلبَيْت": "البَيْت", "انَا كَرِيم.": "أَنَا", "سُأَال": "سُؤَال", "قِرَائَة": "قِرَاءَة",
@@ -1045,10 +1077,11 @@ WRONG = {  # Arabic: what a certain finding must say
     "نَعَمْ, أَعْرِف.": "،", "هَلْ تَعْرِف?": "؟", "عِنْدِي 3 كُتُب.": "in words", "أَيْنَ البَيْت ؟": "no space", "قَالَ: «نَعَمْ».": "“ ”", "هٰذَا السَّيَّارَة جَدِيدَة.": "هٰذِهِ", "هٰذِهِ البَيْت كَبِير.": "هٰذَا", "هٰذَا الكُتُب": "plural of things",
     "ذٰلِكَ المَدِينَة": "تِلْكَ", "سَيَّارَة جَدِيد": "the adjective is not", "البَيْتُ الجَدِيدَة": "the adjective is not", "ثَلَاثَةُ كِتَاب": "plural", "ثَلَاثُ كُتُب": "with ة", "أَرْبَعَةُ سَيَّارَات": "without ة", "ثَلَاثَة كُتُب": "is linked",
     "عِشْرُون كُتُب": "singular", "عِشْرُون كِتَاب": "كِتَابًا", "خَمْسَة عَشَر": "11–19", "فِي البَيْتُ": "genitive", "مَعَ المُدَرِّسُون": "genitive", "لَمْ يَكْتُب": "يَكْتُبْ", "لَمْ يَكُونُ": "jussive", "لَمْ يَكْتُبُونَ": "jussive", "أُرِيد أَنْ أَذْهَب.": "أَذْهَبَ",
-    "لَنْ يَذْهَبُونَ": "subjunctive", "ذَهَبْت إِلَى السُّوق.": "past", "أَعْرِف مَطْعَم.": "مَطْعَمًا", "أَعْرِف مَطْعَمًا مُمْتَاز.": "مُمْتَازًا", "أَنَا جِئْتُ لِأَعْمَل.": "لِأَعْمَلَ", "بَيْتك جَمِيل.": "بَيْتُك"}
+    "لَنْ يَذْهَبُونَ": "subjunctive", "ذَهَبْت إِلَى السُّوق.": "past", "أَعْرِف مَطْعَم.": "مَطْعَمًا", "أَعْرِف مَطْعَمًا مُمْتَاز.": "مُمْتَازًا", "أَنَا جِئْتُ لِأَعْمَل.": "لِأَعْمَلَ", "بَيْتك جَمِيل.": "بَيْتُك",
+    "أَطْوَلُ مِنَ ابْنِك": "مِنِ", "هٰذَا مَدِينَة جَمِيلَة.": "هٰذِهِ", "لَيْسَ يَعْرِف.": "never a verb", "لَا ذَهَبْتُ.": "does not deny the past", "أَنَا تَعْرِف.": "not of this person", "نَحْنُ أَعْرِف.": "not of this person"}
 NOTES = {  # a line of a note: what a certain finding must say, "" for a right one
     "1. «كِتَاب kitāb» è maschile; «كِتَاب» kitāb, كِتَاب (kitāb), pl. كُتُب kutub.": "", "| كِتَاب | kitāb | libro |": "", "non «كِتُاب», ma il finale ـُك e سَـ": "", "عـ ـعـ ـع": "", "«مَا اسْمُك؟ Mā smuk?» «come ti chiami»": "", "**بَيْت** bayt, casa": "",
-    "«هٰذَا البَيْت hāḏā l-bayt» e «البَيْت al-bayt»": "", "البَيْت è la casa": "", "«كِتَاب kitab»": "kitāb", "| بَيْت | bait |": "bayt", "الشَّمْس (al-šams)": "aš-šams", "كِتَاب kitāb, pl. كِتَابَات kitābāt": "kutub" and "كُتُب", "بَيْتُك (baytuka)": "baytuk"}
+    "«هٰذَا البَيْت hāḏā l-bayt» e «البَيْت al-bayt»": "", "البَيْت è la casa": "", "«كِتَاب kitab»": "kitāb", "| بَيْت | bait |": "bayt", "الشَّمْس (al-šams)": "aš-šams", "كِتَاب kitāb, pl. كِتَابَات kitābāt": "kutub" and "كُتُب", "«كِتَاب kitāb» (plurale «كِتَابَات kitābāt»)": "كُتُب", "«كِتَاب kitāb» (plurale «كُتُب kutub»)": "", "بَيْتُك (baytuka)": "baytuk"}
 
 
 def test():
