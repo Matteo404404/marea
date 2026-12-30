@@ -195,3 +195,11 @@ Report briefly: per lesson the checker output, for each exercise sentence the le
 - One name for each thing: "possessivo" for -ī, -k, -hu ... on a noun or a preposition, "pronome attaccato" on a verb and after «لٰكِنَّ»; never "suffisso". "Desinenza" is only the short ending -u, -a, -i, -an and the end of a verb.
 - A sounds point is on words of this lesson's dialogue, never on words of other lessons only.
 - An exam passed is "Congratulazioni!", not "Auguri!". Lei, Suo and La keep their capital inside the notes too.
+
+## Rules added after week 5
+
+- Count the words of ex1 and ex2: four to seven in week 5, never a two-word sentence or a piece without a sense of its own, and at least two ex2 blanks on the lesson's new structure («لَمْ», «مَا», «لَا تَقُلْ»).
+- A case table is checked row by row against the plan: the second noun of a chain is -i, the predicate -un, what follows «كَأَنَّ» and «لٰكِنَّ» is -a; an example shows the ending its row names. A conjugation table has no «—»: every person is filled.
+- No "indefinite + article" link in an exercise: «سَآكُل سَلَطَةَ الآن», «عِنْدَك مَوْز اليَوْم» are wrong or unsaid; put another word between.
+- Tick off the block: every new verb with its two forms, every plural, every word of each root, every item of the Grammar field («لَمْ تَدْخُلِي», «إِلَيْك», «كَأَنَّ»).
+- One Italian name per thing across lessons («قِطَّة» is "gatta" since lesson 5), and the title keeps the lesson's tu or Lei.
