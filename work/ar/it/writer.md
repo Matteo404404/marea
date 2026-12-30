@@ -277,3 +277,8 @@ Report briefly: per lesson the checker output, for each exercise sentence the le
 - A "(lezione N)" is checked on the whole word: first_seen.py also finds it inside a longer one («كَتَبَ» in «مَكْتَب»). Read the dialogue line it prints.
 - A revision table "with two participles" has both, and no form is called «non esiste» unless it is certain.
 - A culture paragraph has 60–110 words and only what a source gives; the `it:` line keeps the tense of the Arabic («سَتَصِل» is "arriva", not "chiamerà").
+- Every Arabic word named for the first time in a note has its transliteration («صَبْر ṣabr», «وَضْع waḍʿ»); without it only a word already written there.
+- A bracket gives the word-for-word sense where it differs from the Italian: "(si-ferma sull'insegnante)", never the same words again ("Chi lo nutre (chi-lo-nutre)").
+- After «مَهْمَا, أَيْنَمَا, كُلَّمَا» two Arabic pasts often hold for every time: the Italian is then a present ("dovunque metta la gabbia, sente tutto").
+- A gloss in a note keeps the Lei of the dialogue line it explains ("dopo il Suo arrivo"), and an Italian proverb is quoted as people say it ("chi tace acconsente").
+- A table has no column that repeats another one.
