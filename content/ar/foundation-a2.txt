@@ -1,3 +1,2546 @@
 course: ar
 stage: foundation
 bases: it
+
+== 26 A2
+numeral: الدَّرْسُ السَّادِس وَالعِشْرُون
+numeral.pron.it: Ad-darsu s-sādis wa l-ʿišrūn
+title: مُنْذُ مَتَى أَنْتَ هُنَا؟
+title.it: Da quanto tempo è qui?
+
+voices: f m f m f m f m
+dialogue:
+- صَبَاحَ الخَيْر، يَا عَمِّي! مُنْذُ مَتَى أَنْتَ هُنَا؟
+  pron: Ṣabāḥa l-ẖayr, yā ʿammī! Munḏu matā anta hunā?
+  it: Buongiorno, zio! Da quanto tempo (da quando) è qui?
+- مُنْذُ السَّاعَةِ السَّادِسَة، يَا ابْنَتِي.
+  pron: Munḏu s-sāʿati s-sādisa, yā bnatī.
+  it: Dalle sei, figlia mia.
+- وَهَلْ فِي النِّيل كَثِير مِنَ السَّمَك؟
+  pron: Wa hal fī n-Nīl kaṯīr mina s-samak?
+  it: C'è molto pesce nel Nilo?
+- نَعَمْ، فِي النَّهْر أَسْمَاك كَثِيرَة: صَغِيرَة وَكَبِيرَة.
+  pron: Naʿam, fī n-nahr asmāk kaṯīra: ṣaġīra wa kabīra.
+  it: Sì, nel fiume ci sono molti pesci: piccoli e grandi.
+- كَمْ سَمَكَة مَعَكَ الآن؟
+  pron: Kam samaka maʿaka l-ān?
+  it: Quanti pesci ha con sé adesso?
+- مَعِي شَبَكَة، وَكُرْسِيّ، وَقَلِيل مِنَ الشَّاي… وَالكَثِير مِنَ الوَقْت.
+  pron: Maʿī šabaka, wa kursiyy, wa qalīl mina š-šāy… Wa l-kaṯīr mina l-waqt.
+  it: Ho una rete, una sedia, un po' di tè... e molto tempo.
+- وَلَا سَمَكَة وَاحِدَة؟ وَمَاذَا سَتَقُول لِزَوْجَتِك؟
+  pron: Wa lā samaka wāḥida? Wa māḏā sataqūl li zawjatik?
+  it: E nemmeno un pesce? E cosa dirà a Sua moglie?
+- لَا مُشْكِلَة: بَعْدَ قَلِيل يَفْتَحُ السُّوق، وَهُنَاكَ أَسْمَاك مُمْتَازَة!
+  pron: Lā muškila: baʿda qalīl yaftaḥu s-sūq, wa hunāka asmāk mumtāza!
+  it: Nessun problema: tra poco apre il mercato, e lì ci sono pesci ottimi!
+
+sounds.it:
+1. «مُنْذُ munḏu»: la ḏ si fa con la lingua tra i denti e la voce accesa, come in «هٰذَا hāḏā» della lezione 5.
+2. «السَّاعَةِ السَّادِسَة as-sāʿati s-sādisa»: due ā lunghe, una per parola: tienile tutte e due per due tempi, e lascia brevi le vocali in mezzo.
+3. «كَثِير kaṯīr»: la ṯ si fa con la lingua tra i denti e un soffio, senza voce, come in «ثَلَاث ṯalāṯ».
+
+notes.it:
+1. «يَا عَمِّي yā ʿammī»: "zio mio". Si dice a un uomo più anziano che non si conosce, con rispetto, e lui risponde «يَا ابْنَتِي yā bnatī», "figlia mia". «عَمّ ʿamm», zio paterno, fa il plurale «أَعْمَام aʿmām». «ابْنَة ibna», figlia, fa il plurale «بَنَات banāt». «مُنْذُ مَتَى munḏu matā» è "da quando?", con «مَتَى matā», quando, già visto nella lezione 20.
+2. «مُنْذُ munḏu»: da, per il tempo. Con un momento: «مُنْذُ السَّاعَةِ السَّادِسَة munḏu s-sāʿati s-sādisa», dalle sei; con una durata: «مُنْذُ سَاعَتَيْن munḏu sāʿatayn», da due ore. Il verbo è al presente, o non c'è: "sei qui da" si dice così. Se invece il verbo è al passato, la stessa parola vale "fa": «مُنْذُ سَاعَة munḏu sāʿa» è allora "un'ora fa".
+3. «كَثِير مِنَ kaṯīr mina» e «قَلِيل مِنَ qalīl mina»: molto, molti; poco, pochi, con il nome dopo, con l'articolo: «كَثِير مِنَ السَّمَك kaṯīr mina s-samak», molto pesce. In «أَسْمَاك كَثِيرَة asmāk kaṯīra», invece, «كَثِيرَة kaṯīra» è un aggettivo: molti pesci, dopo il nome. «نَهْر nahr», fiume, fa il plurale «أَنْهَار anhār».
+4. «سَمَك samak», pesce, è il pesce in genere, e «سَمَكَة samaka» è uno dei pesci: il plurale «أَسْمَاك asmāk» cambia dentro la parola: molti nomi arabi fanno così, e per questo ogni nome nuovo va imparato con il suo plurale. «صَغِيرَة ṣaġīra» e «كَبِيرَة kabīra» sono al femminile perché «أَسْمَاك» è un plurale di cose: come nella lezione 9, le cose al plurale vogliono il femminile singolare.
+5. Radici: س م ك (s m k): «سَمَك samak», «سَمَكَة samaka», e «سَمَّاك sammāk», pescivendolo: la lettera doppia al centro fa il mestiere.
+6. «كَمْ سَمَكَة مَعَكَ الآن؟ Kam samaka maʿaka l-ān?»: «مَعَكَ maʿaka» è "con te" (lezione 4); "con me" è «مَعِي maʿī», e «مَعِي شَبَكَة maʿī šabaka» è "ho con me una rete". «شَبَكَة šabaka», rete, fa il plurale «شَبَكَات šabakāt»; è anche la rete del telefono. «شَاي šāy» è il tè.
+7. «لَا lā» davanti a un nome senza articolo vuol dire "nessuno": «وَلَا سَمَكَة وَاحِدَة wa lā samaka wāḥida», neanche un pesce. «مُشْكِلَة muškila», problema, fa il plurale «مَشَاكِل mašākil».
+8. «يَفْتَحُ السُّوق yaftaḥu s-sūq»: "apre il mercato", con il verbo prima del soggetto, come nella lezione 22. «بَعْدَ قَلِيل baʿda qalīl» è "tra poco", anche questo dalla lezione 22. In «أَسْمَاك مُمْتَازَة asmāk mumtāza» l'aggettivo è al femminile singolare perché «أَسْمَاك asmāk» è un plurale di cose: "ottimi" in italiano è maschile plurale, in arabo no.
+
+ex1:
+- الصَّبَاح جَمِيل، وَالنَّهْر هَادِئ.
+  pron: Aṣ-ṣabāḥ jamīl, wa n-nahr hādi'.
+  it: Il mattino è bello, e il fiume è calmo.
+- كَمْ سَمَكَة عِنْدَك فِي الشَّبَكَة؟
+  pron: Kam samaka ʿindak fī š-šabaka?
+  it: Quanti pesci hai nella rete?
+- مُنْذُ الصَّبَاح وَأَنَا هُنَا.
+  pron: Munḏu ṣ-ṣabāḥ wa anā hunā.
+  it: Sono qui dal mattino.
+- فِي السُّوق كَثِير مِنَ السَّمَك.
+  pron: Fī s-sūq kaṯīr mina s-samak.
+  it: Al mercato c'è molto pesce.
+- المُشْكِلَة كَبِيرَة جِدًّا، يَا عَمِّي.
+  pron: Al-muškila kabīra jiddan, yā ʿammī.
+  it: Il problema è molto grosso, zio.
+
+ex2:
+- أَنَا هُنَا [مُنْذُ] سَاعَتَيْن.
+  pron: Anā hunā munḏu sāʿatayn.
+  it: Sono qui da due ore.
+- هُنَاكَ [أَسْمَاك] كَثِيرَة فِي السُّوق.
+  pron: Hunāka asmāk kaṯīra fī s-sūq.
+  it: Ci sono molti pesci al mercato.
+- مَعِي [شَبَكَة] كَبِيرَة.
+  pron: Maʿī šabaka kabīra.
+  it: Ho una rete grande.
+- النِّيل [نَهْر] كَبِير.
+  pron: An-Nīl nahr kabīr.
+  it: Il Nilo è un grande fiume.
+- عِنْدِي [شَاي].
+  pron: ʿIndī šāy.
+  it: Ho del tè.
+
+culture.it:
+In Egitto il pesce che si chiama «بُلْطِيّ bulṭiyy» è la tilapia, un pesce d'acqua dolce che vive nel Nilo. A sud di Assuan, dietro la grande diga, il fiume forma il lago Nasser, e lì la tilapia è la parte più grande di quello che si pesca. Molto di quel pesce parte per i mercati del paese: si vende fresco, sotto il ghiaccio, e i pesci più grandi anche già tagliati in filetti.
+
+== 27 A2
+numeral: الدَّرْسُ السَّابِع وَالعِشْرُون
+numeral.pron.it: Ad-darsu s-sābiʿ wa l-ʿišrūn
+title: لَسْتُ سَامِي
+title.it: Non sono Sami
+
+voices: f m f m f m f m
+dialogue:
+- عَفْوًا، يَا سَيِّدِي، هَلْ هٰذَا المَقْعَد فَارِغ؟
+  pron: ʿAfwan, yā sayyidī, hal hāḏā l-maqʿad fāriġ?
+  it: Mi scusi, signore, questo posto è libero?
+- لَا، لَيْسَ فَارِغًا. أَنْتَظِر صَدِيقَة.
+  pron: Lā, laysa fāriġan. Antaẓir ṣadīqa.
+  it: No, non è libero (non-è vuoto). Aspetto un'amica.
+- هَلْ أَنْتَ سَامِي؟ أَنْتَ لَسْتَ طَوِيلًا!
+  pron: Hal anta Sāmī? Anta lasta ṭawīlan!
+  it: Lei è Sami? Lei non è alto!
+- وَأَنْتِ رِيم؟ شَعْرُك لَيْسَ أَسْوَد!
+  pron: Wa anti Rīm? Šaʿruk laysa aswad!
+  it: E Lei è Rim? I Suoi capelli non sono neri!
+- وَأَيْنَ الوَرْدَةُ الحَمْرَاء؟
+  pron: Wa ayna l-wardatu l-ḥamrā'?
+  it: E dov'è la rosa rossa?
+- هٰذِهِ هِيَ، لٰكِنَّهَا لَيْسَتْ حَمْرَاء: هِيَ صَفْرَاء.
+  pron: Hāḏihi hiya, lākinnahā laysat ḥamrā': hiya ṣafrā'.
+  it: Eccola, ma non è rossa: è gialla.
+- غَرِيب! … طَيِّب، أَنَا لَسْتُ رِيم. أَنَا أُخْتُهَا: رِيم خَجُولَة جِدًّا.
+  pron: Ġarīb! … Ṭayyib, anā lastu Rīm. Anā uẖtuhā: Rīm ẖajūla jiddan.
+  it: Strano! ... Va bene, io non sono Rim. Sono sua sorella: Rim è molto timida.
+- الحَمْدُ لِلّٰه! أَنَا أَيْضًا لَسْتُ سَامِي: أَنَا أَخُوهُ!
+  pron: Al-ḥamdu li llāh! Anā ayḍan lastu Sāmī: anā aẖūhu!
+  it: Grazie al cielo! Neanch'io sono Sami: sono suo fratello!
+
+sounds.it:
+1. «لَيْسَ laysa», «لَسْتُ lastu»: la y di «لَيْسَ» si sente; in «لَسْتُ» sparisce, e la s va dritta sulla t.
+2. «خَجُول ẖajūl», «خَجُولَة ẖajūla»: la ẖ raschia come in «خُبْز ẖubz», e la j è la g di "gelo": due suoni diversi, da tenere separati.
+3. «أَنْتَظِر antaẓir»: la ẓ è la ḏ detta con la lingua bassa, scura come la ṭ e la ḍ della lezione 19: la vocale vicina si fa più cupa.
+
+notes.it:
+1. «لَيْسَ فَارِغًا laysa fāriġan»: "non è libero". «لَيْسَ laysa» è "non essere": ha le desinenze del passato ma il senso del presente: «لَسْتُ lastu», non sono; «لَسْتَ lasta», non sei (a un uomo); «لَسْتِ lasti», non sei (a una donna); «لَيْسَتْ laysat», non è (lei, femminile); «لَسْنَا lasnā», non siamo; «لَسْتُمْ lastum», non siete; «لَيْسُوا laysū», non sono (loro). Ciò che segue prende la -an, come dopo «كَانَ kāna» (lezione 8). «فَارِغ fāriġ», libero, vuoto: un posto occupato è «مَشْغُول mašġūl».
+2. «أَنْتَظِر antaẓir»: aspetto. Viene dalla radice ن ظ ر (n ẓ r), quella di «يَنْظُر yanẓur», guarda: «انْتَظَرَ intaẓara», «يَنْتَظِر yantaẓir», aspettare, è come continuare a guardare.
+3. «لَيْسَ laysa» si usa con un nome o un aggettivo, mai con un verbo: con un verbo si usa «لَا lā». «أَنْتَ لَسْتَ طَوِيلًا anta lasta ṭawīlan», "Lei non è alto": l'aggettivo prende la -an. Per "non ho", accanto a «مَا عِنْدِي mā ʿindī» della lezione 11, si dice «لَيْسَ عِنْدِي laysa ʿindī», più usato nello scritto.
+4. «شَعْرُك لَيْسَ أَسْوَد šaʿruk laysa aswad»: "il Suo capello non è nero". «شَعْر šaʿr», capelli, è singolare: «شَعْرُك šaʿruk» è "il Suo capello", e in italiano si dice "capelli" al plurale. «أَسْوَد aswad», nero, è un colore: non prende la -an.
+5. «هٰذِهِ هِيَ hāḏihi hiya»: "eccola, è questa". Alla lettera è "questa lei": indica la cosa di cui si parlava. «لٰكِنَّهَا lākinnahā», ma lei, con «لٰكِنَّ lākinna» (lezione 19) e il pronome. «وَرْدَة warda», rosa, fa il plurale «وُرُود wurūd»; «حَمْرَاء ḥamrā'» e «صَفْرَاء ṣafrā'», rossa e gialla, sono colori: come nella lezione 9, non prendono la -an.
+6. «خَجُولَة ẖajūla» è "timida", femminile di «خَجُول ẖajūl», e concorda con chi è descritta. «أُخْتُهَا uẖtuhā», sua sorella, con il possessivo «ـهَا»: «أُخْت uẖt», sorella, l'hai visto nella lezione 20.
+7. «أَنَا أَيْضًا لَسْتُ سَامِي anā ayḍan lastu Sāmī»: neanch'io sono Sami: «أَيْضًا ayḍan» sta prima della negazione. «أَخ aẖ», fratello, fa il plurale «إِخْوَة iẖwa». Con un possessivo la vocale breve della parola diventa lunga: «أَخُوهُ aẖūhu», suo fratello; «أَخِي aẖī», mio fratello; come «أَبُوك abūk», tuo padre, e «أَبِي abī», mio padre.
+
+ex1:
+- الكُرْسِيّ لَيْسَ كَبِيرًا.
+  pron: Al-kursiyy laysa kabīran.
+  it: La sedia non è grande.
+- أَنَا لَسْتُ طَوِيلًا.
+  pron: Anā lastu ṭawīlan.
+  it: Io non sono alto.
+- أَنَا أَيْضًا لَسْتُ جَائِعًا.
+  pron: Anā ayḍan lastu jā'iʿan.
+  it: Neanch'io ho fame.
+- هٰذِهِ هِيَ الوَرْدَة.
+  pron: Hāḏihi hiya l-warda.
+  it: Ecco la rosa.
+- أَخِي فِي البَيْت.
+  pron: Aẖī fī l-bayt.
+  it: Mio fratello è in casa.
+
+ex2:
+- الوَرْدَة [لَيْسَتْ] صَفْرَاء.
+  pron: Al-warda laysat ṣafrā'.
+  it: La rosa non è gialla.
+- أَنَا [لَسْتُ] خَجُولًا.
+  pron: Anā lastu ẖajūlan.
+  it: Non sono timido.
+- [يَنْتَظِرُ] الأُسْتَاذ هُنَا.
+  pron: Yantaẓiru l-ustāḏ hunā.
+  it: Il professore aspetta qui.
+- هٰذَا [أَخِي].
+  pron: Hāḏā aẖī.
+  it: Questo è mio fratello.
+- هَلْ عِنْدَك [أَخ]؟
+  pron: Hal ʿindak aẖ?
+  it: Hai un fratello?
+
+== 28 A2
+kind: revision
+numeral: الدَّرْسُ الثَّامِن وَالعِشْرُون
+numeral.pron.it: Ad-darsu ṯ-ṯāmin wa l-ʿišrūn
+title: مُرَاجَعَة
+title.it: Ripasso
+
+voices: f m f m f m f m f m
+dialogue:
+- مَا بِك، يَا صَغِيرِي؟ هَلْ تَبْحَث عَنْ أُمِّك؟
+  pron: Mā bik, yā ṣaġīrī? Hal tabḥaṯ ʿan ummik?
+  it: Che cos'hai (che in-te), piccolo mio? Cerchi tua madre?
+  refs: 2 6 13 16 24
+- لَا، أَبْحَث عَنْ أَبِي. كَانَ مَعِي قَبْلَ قَلِيل.
+  pron: Lā, abḥaṯ ʿan abī. Kāna maʿī qabla qalīl.
+  it: No, cerco mio padre. Era con me poco fa.
+  refs: 2 4 8 12 21 22
+- كَيْفَ هُوَ؟ هَلْ هُوَ طَوِيل؟
+  pron: Kayfa huwa? Hal huwa ṭawīl?
+  it: Com'è? È alto?
+  refs: 1 2 4 12
+- لَيْسَ طَوِيلًا. قَمِيصُهُ أَزْرَق، وَمَعَهُ حَقِيبَة.
+  pron: Laysa ṭawīlan. Qamīṣuhu azraq, wa maʿahu ḥaqība.
+  it: Non è alto. La sua camicia è azzurra, e ha con sé una borsa.
+  refs: 4 9 12 16 27
+- وَأَيْنَ كُنْتُمْ؟
+  pron: Wa ayna kuntum?
+  it: E dove eravate?
+  refs: 3 8
+- أَمَامَ دُكَّانِ الحَلْوَى. قَالَ لِي: “لَحْظَة وَاحِدَة!” وَدَخَلَ.
+  pron: Amāma dukkāni l-ḥalwā. Qāla lī: “Laḥẓa wāḥida!” Wa daẖala.
+  it: Davanti alla pasticceria. Mi ha detto: "Un momento!" ed è entrato.
+  refs: 1 9 11 15
+- هَلْ يُمْكِن أَنْ نَتَّصِلَ بِهِ؟
+  pron: Hal yumkin an nattaṣila bihi?
+  it: Si può telefonargli?
+  refs: 12 23 24
+- لَا، هَاتِفُهُ مَعِي.
+  pron: Lā, hātifuhu maʿī.
+  it: No, il suo telefono ce l'ho io.
+  refs: 2 4
+- طَيِّب، نَبْحَث عَنْهُ مَعًا. هَلْ أَنْتَ خَائِف؟
+  pron: Ṭayyib, nabḥaṯ ʿanhu maʿan. Hal anta ẖā'if?
+  it: Va bene, lo cerchiamo insieme. Hai paura?
+  refs: 3 8
+- أَنَا لَا، وَلٰكِنَّ أَبِي وَحْدَهُ الآن، وَهُوَ خَائِف دَائِمًا!
+  pron: Anā lā, wa lākinna abī waḥdahu l-ān, wa huwa ẖā'if dā'iman!
+  it: Io no, ma mio padre adesso è solo, e lui ha sempre paura!
+  refs: 1 4 5 12 17 21
+
+notes.it:
+Il verbo prima del soggetto, «أَلَا alā», «يُمْكِن أَنْ yumkin an», i participi, l'ora, «مُنْذُ munḏu» e «لَيْسَ laysa»: sono le novità degli ultimi sei dialoghi, raccolte qui in tabelle da consultare quando serve.
+Le parole nuove di questo dialogo sono «بَحَثَ baḥaṯa», «يَبْحَث yabḥaṯ», cercare, con «عَنْ ʿan»; «صَغِيرِي ṣaġīrī», piccolo mio; «دُكَّان dukkān» (plurale «دَكَاكِين dakākīn»), negozio; «حَلْوَى ḥalwā», dolci; «لَحْظَة laḥẓa», momento; «مَعًا maʿan», insieme; «خَائِف ẖā'if», che ha paura; «دَائِمًا dā'iman», sempre. Poi rileggi il dialogo con le vocali nascoste, dal comando che sta sopra: le parole le conosci tutte.
+
+1. Il verbo e il suo soggetto (lezioni 19, 22).
+
+Prima del soggetto il verbo resta al singolare e ne segue il genere; dopo il soggetto concorda.
+
+| Ordine | Esempio | Lezione |
+| prima | يُغَنِّي الأَوْلَاد yuġannī l-awlād | 22 |
+| prima | وَيَرْقُصُ الضُّيُوف wa yarquṣu ḍ-ḍuyūf | 22 |
+| prima | نَجَحَتِ ابْنَتِي najaḥati bnatī | 22 |
+| dopo | نَحْنُ نَمْشِي naḥnu namšī | 19 |
+
+Completamento: con i bambini prima del verbo si dice «الأَوْلَاد يُغَنُّون al-awlād yuġannūn», i bambini cantano.
+
+2. "Non" fino a qui (lezioni 4, 11, 23, 27).
+
+| Si nega | Esempio | Lezione |
+| presente | لَا أَعْرِف lā aʿrif | 4 |
+| avere | مَا عِنْدِي mā ʿindī | 11 |
+| aggettivo | لَيْسَ فَارِغًا laysa fāriġan | 27 |
+| aggettivo | غَيْر مَسْمُوح ġayr masmūḥ | 23 |
+
+«لَيْسَ laysa» si usa con un nome o un aggettivo, e cambia con la persona:
+
+| Persona | Forma |
+| io | لَسْتُ lastu |
+| tu (uomo) | لَسْتَ lasta |
+| tu (donna) | لَسْتِ lasti |
+| lui | لَيْسَ laysa |
+| lei | لَيْسَتْ laysat |
+| noi | لَسْنَا lasnā |
+| voi | لَسْتُمْ lastum |
+| loro | لَيْسُوا laysū |
+
+3. I participi (lezioni 3, 23, 24, 27).
+
+Chi fa ha spesso una ā lunga dopo la prima consonante; ciò che è fatto ha ma- davanti e una ū lunga.
+
+| Tipo | Esempio | Lezione |
+| chi fa | طَالِب ṭālib | 3 |
+| chi fa | نَائِمَة nā'ima | 24 |
+| chi fa | فَارِغ fāriġ | 27 |
+| fatto | مَمْنُوع mamnūʿ | 23 |
+| fatto | مَفْتُوح maftūḥ | 23 |
+
+4. L'ora e il momento del giorno (lezioni 18, 24, 26).
+
+Davanti alle forme della prima tabella si dice «السَّاعَةُ as-sāʿatu».
+
+| Ora | Forma |
+| l'una | الوَاحِدَة al-wāḥida |
+| le due | الثَّانِيَة aṯ-ṯāniya |
+| le tre | الثَّالِثَة aṯ-ṯāliṯa |
+| le quattro | الرَّابِعَة ar-rābiʿa |
+| le cinque | الخَامِسَة al-ẖāmisa |
+| le sei | السَّادِسَة as-sādisa |
+| le sette | السَّابِعَة as-sābiʿa |
+| le otto | الثَّامِنَة aṯ-ṯāmina |
+| le nove | التَّاسِعَة at-tāsiʿa |
+| le dieci | العَاشِرَة al-ʿāšira |
+| le undici | الحَادِيَةَ عَشْرَةَ al-ḥādiyata ʿašrata |
+| le dodici | الثَّانِيَةَ عَشْرَةَ aṯ-ṯāniyata ʿašrata |
+
+Dopo l'ora si aggiungono i quarti e la mezza:
+
+| Italiano | Arabo |
+| e un quarto | وَالرُّبْع wa r-rubʿ |
+| e mezza | وَالنِّصْف wa n-niṣf |
+| meno un quarto | إِلَّا الرُّبْع illā r-rubʿ |
+
+E i momenti del giorno:
+
+| Quando | Arabo |
+| di mattina | صَبَاحًا ṣabāḥan |
+| a mezzogiorno | ظُهْرًا ẓuhran |
+| di sera | مَسَاءً masā'an |
+| di notte | لَيْلًا laylan |
+
+5. "Da" (lezioni 3, 24, 26).
+
+| Senso | Esempio | Lezione |
+| luogo | أَنَا مِنْ رُومَا anā min Rūmā | 3 |
+| tempo | مُنْذُ السَّاعَةِ السَّادِسَة munḏu s-sāʿati s-sādisa | 26 |
+| presso | عِنْدَكُمْ ʿindakum | 24 |
+
+Con «مُنْذُ munḏu» il verbo è al presente, oppure non c'è.
+
+6. Molto e poco (lezioni 15, 19, 26).
+
+| Forma | Esempio | Lezione |
+| aggettivo | أَسْمَاك كَثِيرَة asmāk kaṯīra | 26 |
+| aggettivo | مَاء قَلِيل mā' qalīl | 19 |
+| con il nome | كَثِير مِنَ السَّمَك kaṯīr mina s-samak | 26 |
+| con il nome | قَلِيل مِنَ الشَّاي qalīl mina š-šāy | 26 |
+| con il verbo | يَنَام كَثِيرًا yanām kaṯīran | 15 |
+
+7. La famiglia (lezioni 15, 16, 20, 21, 22, 26, 27).
+
+| Parola | Esempio | Lezione |
+| mio padre | أَبِي abī | 21 |
+| mia madre | أُمِّي ummī | 16 |
+| mia sorella | أُخْتِي uẖtī | 20 |
+| mio figlio | ابْنِي ibnī | 21 |
+| mia figlia | ابْنَتِي ibnatī | 22 |
+| mio nonno | جَدِّي jaddī | 15 |
+| mia nonna | جَدَّتِي jaddatī | 21 |
+| mio zio | عَمِّي ʿammī | 26 |
+| suo fratello | أَخُوهُ aẖūhu | 27 |
+
+Padre e fratello allungano la vocale davanti al possessivo:
+
+| Di chi | Padre | Fratello |
+| mio | أَبِي abī | أَخِي aẖī |
+| tuo | أَبُوك abūk | أَخُوك aẖūk |
+| suo (di lui) | أَبُوهُ abūhu | أَخُوهُ aẖūhu |
+
+8. Gli ordini (lezioni 1, 2, 11, 13, 19, 20, 25).
+
+| A chi | Esempio | Lezione |
+| un uomo | تَفَضَّلْ tafaḍḍal | 2 |
+| un uomo | اجْلِسْ ijlis | 11 |
+| un uomo | خُذْ ẖuḏ | 19 |
+| un uomo | انْظُرْ unẓur | 19 |
+| un uomo | ارْجِعْ irjiʿ | 25 |
+| una donna | تَفَضَّلِي tafaḍḍalī | 1 |
+| una donna | افْتَحِي iftaḥī | 19 |
+| una donna | انْظُرِي unẓurī | 20 |
+| più persone | تَفَضَّلُوا tafaḍḍalū | 13 |
+
+9. I numeri (lezioni 15, 18, 21, 22, 23, 25).
+
+Con «مِئَة mi'a», cento, e «أَلْف alf», mille, il nome sta al singolare.
+
+| Numero | Esempio | Lezione |
+| 4 ragazzi | أَرْبَعَةُ أَوْلَاد arbaʿatu awlād | 15 |
+| 3 ragazze | ثَلَاث بَنَات ṯalāṯ banāt | 15 |
+| 11 | أَحَدَ عَشَرَ لَاعِبًا aḥada ʿašara lāʿiban | 18 |
+| 25 | خَمْس وَعِشْرُون ẖams wa ʿišrūn | 21 |
+| 40 | أَرْبَعُون سَنَة arbaʿūn sana | 21 |
+| 10 volte | عَشْرَ مَرَّات ʿašra marrāt | 22 |
+| 100 | مِئَةِ مِتْر mi'ati mitr | 25 |
+| 1000 | أَلْف سَنَة alf sana | 23 |
+
+== 29 A2
+numeral: الدَّرْسُ التَّاسِع وَالعِشْرُون
+numeral.pron.it: Ad-darsu t-tāsiʿ wa l-ʿišrūn
+title: أُحِبُّ البَحْر
+title.it: Amo il mare
+
+voices: m f m f m f m f m f
+dialogue:
+- يَا حَبِيبَتِي، هَلْ تَسْمَعِين هٰذَا الصَّوْتَ الجَمِيل؟
+  pron: Yā ḥabībatī, hal tasmaʿīn hāḏā ṣ-ṣawta l-jamīl?
+  it: Amore mio, senti questo bel suono?
+- أَيّ صَوْت؟
+  pron: Ayy ṣawt?
+  it: Quale suono?
+- هٰذَا الصَّوْتُ الهَادِئ، كَأَنَّهُ البَحْر!
+  pron: Hāḏā ṣ-ṣawtu l-hādi', ka'annahu l-baḥr!
+  it: Questo suono calmo: sembra il mare (come-se-lui il mare)!
+- نَعَمْ، أَنَا أَيْضًا أَسْمَع شَيْئًا.
+  pron: Naʿam, anā ayḍan asmaʿ šay'an.
+  it: Sì, anch'io sento qualcosa.
+- أُحِبُّ البَحْر فِي اللَّيْل! كَأَنَّنَا وَحْدَنَا فِي العَالَم.
+  pron: Uḥibbu l-baḥr fī l-layl! Ka'annanā waḥdanā fī l-ʿālam.
+  it: Amo il mare di notte! Sembra che siamo soli al mondo.
+- وَأَنَا أُحِبُّك! وَلٰكِنَّنِي أُحِبُّ النَّوْم أَيْضًا.
+  pron: Wa anā uḥibbuk! Wa lākinnanī uḥibbu n-nawm ayḍan.
+  it: E io amo te! Ma amo anche il sonno.
+- انْتَظِرِي! اسْمَعِي كَيْفَ يَتَكَلَّمُ المَاء، كَأَنَّهُ يُغَنِّي لَنَا!
+  pron: Intaẓirī! Ismaʿī kayfa yatakallamu l-mā', ka'annahu yuġannī lanā!
+  it: Aspetta! Ascolta come parla l'acqua: sembra che canti per noi!
+- يَا حَبِيبِي، هٰذَا الفُنْدُق بَعِيد عَنِ البَحْر.
+  pron: Yā ḥabībī, hāḏā l-funduq baʿīd ʿani l-baḥr.
+  it: Amore mio, questo albergo è lontano dal mare.
+- وَمَا هٰذَا الصَّوْت؟
+  pron: Wa mā hāḏā ṣ-ṣawt?
+  it: E che suono è questo?
+- هٰذِهِ غَسَّالَةُ الجِيرَان!
+  pron: Hāḏihi ġassālatu l-jīrān!
+  it: È la lavatrice dei vicini!
+
+sounds.it:
+1. «أُحِبّ uḥibb» e «حَبِيبَتِي ḥabībatī»: la ḥ è il soffio del fondo della gola, come nella prima lezione; la doppia bb di «أُحِبّ» si tiene fino alla fine, come in "abbaglio", e non si spezza in due b.
+2. «صَوْت ṣawt»: la ṣ è una s scura, con la lingua bassa, e la vocale che segue si fa più cupa; la t finale è chiara. La -aw- si dice come in "auto".
+
+notes.it:
+1. «يَا حَبِيبَتِي yā ḥabībatī»: amore mio, detto a una donna. A un uomo si dice «يَا حَبِيبِي yā ḥabībī», come nella battuta 8. Si dice a chi si ama, ma anche a un figlio o a un amico. «حَبِيب ḥabīb» (plurale «أَحِبَّاء aḥibbā'») è caro, amato: la sua radice ح ب ب (ḥ b b) è quella di «أُحِبّ uḥibb» della nota 4.
+2. «أَيّ صَوْت؟ Ayy ṣawt?»: quale suono? «أَيّ ayy» vuol dire quale, o che, e qui il nome che segue sta senza articolo. «صَوْت ṣawt» (plurale «أَصْوَات aṣwāt») è voce e suono, e anche rumore.
+3. «كَأَنَّهُ البَحْر ka'annahu l-baḥr»: sembra il mare, alla lettera "come-se lui il mare". «كَأَنَّ ka'anna» vuol dire come se, sembra, e come «لٰكِنَّ lākinna» della lezione 19 vuole dopo di sé un nome o un pronome attaccato: «كَأَنَّهُ ka'annahu» (lui), «كَأَنَّنَا ka'annanā» (noi), «كَأَنَّك ka'annak» (tu). «كَأَنَّنَا وَحْدَنَا ka'annanā waḥdanā» è "sembra che siamo soli": «وَحْدَنَا waḥdanā», da soli, noi, è la forma di «وَحْدَهُ waḥdahu» della lezione 28. «وَلٰكِنَّنِي wa lākinnanī», ma io, è lo stesso pronome attaccato dopo «لٰكِنَّ».
+4. «أُحِبّ uḥibb»: amo, mi piace. «أَحَبَّ aḥabba», «يُحِبّ yuḥibb» (amare). Il verbo ha la stessa consonante due volte: le due si scrivono con una lettera sola e lo šadda, «أُحِبّ», «تُحِبّ tuḥibb», «نُحِبّ nuḥibb». Con un oggetto la fine prende un pronome attaccato: «أُحِبُّك uḥibbuk», ti amo. Con «أَنْ an» viene la forma in -a, non l'infinito: «أُحِبّ أَنْ أَنَامَ uḥibb an anāma», mi piace dormire. Per qualcosa che vedi o assaggi ora, la lezione 19 ha «تُعْجِبُنِي tuʿjibunī», dove la cosa è il soggetto. Dalla stessa radice di «أُحِبّ» viene «حُبّ ḥubb», amore.
+5. «يَتَكَلَّمُ المَاء yatakallamu l-mā'»: alla lettera "parla l'acqua". Il verbo viene prima del soggetto e resta al singolare, come «يُغَنِّي الأَوْلَاد yuġannī l-awlād» della lezione 22. «تَكَلَّمَ takallama», «يَتَكَلَّم yatakallam» (parlare).
+6. «عَنِ البَحْر ʿani l-baḥr»: dal mare. «عَنْ ʿan» davanti all'articolo prende la -i, come nella domanda «هَلِ المِفْتَاح hali l-miftāḥ» della lezione 4. La preposizione appartiene all'aggettivo: «بَعِيد عَنْ baʿīd ʿan» è lontano da, come «بَعِيد عَنْ هُنَا baʿīd ʿan hunā» della lezione 13. «الفُنْدُق al-funduq» è l'albergo, plurale «فَنَادِق fanādiq».
+7. «غَسَّالَةُ الجِيرَان ġassālatu l-jīrān»: la lavatrice dei vicini. «غَسَّالَة ġassāla» (plurale «غَسَّالَات ġassālāt») è "quella che lava", dalla radice غ س ل (ġ s l) di «غَسَلَ ġasala», lavare, lezione 16: la lettera doppia al centro fa del verbo sia il mestiere sia la macchina.
+
+ex1:
+- أُحِبُّ البَحْر فِي الصَّبَاح.
+  pron: Uḥibbu l-baḥr fī ṣ-ṣabāḥ.
+  it: Amo il mare al mattino.
+- أُحِبّ أَنْ أَكْتُبَ رِسَالَة جَمِيلَة.
+  pron: Uḥibb an aktuba risāla jamīla.
+  it: Mi piace scrivere un bel messaggio.
+- كَأَنَّنَا وَحْدَنَا فِي البَيْت.
+  pron: Ka'annanā waḥdanā fī l-bayt.
+  it: Sembra che siamo soli in casa.
+- أَيّ صَوْت هٰذَا فِي اللَّيْل؟
+  pron: Ayy ṣawt hāḏā fī l-layl?
+  it: Che suono è questo, di notte?
+- هٰذَا الفُنْدُق قَرِيب مِنَ البَحْر.
+  pron: Hāḏā l-funduq qarīb mina l-baḥr.
+  it: Questo albergo è vicino al mare.
+
+ex2:
+- [أُحِبُّ] النَّوْم فِي هٰذَا الفُنْدُق.
+  pron: Uḥibbu n-nawm fī hāḏā l-funduq.
+  it: Amo dormire in questo albergo.
+- [أَيّ] فُنْدُق قَرِيب مِنَ البَحْر؟
+  pron: Ayy funduq qarīb mina l-baḥr?
+  it: Quale albergo è vicino al mare?
+- أُحِبّ [أَنْ] أَنَامَ فِي البَيْت.
+  pron: Uḥibb an anāma fī l-bayt.
+  it: Mi piace dormire a casa.
+- هٰذَا [الصَّوْت] هَادِئ جِدًّا.
+  pron: Hāḏā ṣ-ṣawt hādi' jiddan.
+  it: Questo suono è molto calmo.
+- [العَالَم] جَمِيل فِي الصَّبَاح.
+  pron: Al-ʿālam jamīl fī ṣ-ṣabāḥ.
+  it: Il mondo è bello al mattino.
+
+== 30 A2
+numeral: الدَّرْسُ الثَّلَاثُون
+numeral.pron.it: Ad-darsu ṯ-ṯalāṯūn
+title: الطَّبْخ سَهْل
+title.it: Cucinare è facile
+
+voices: m f m f m f m f m
+dialogue:
+- اليَوْم سَأَطْبُخ أَنَا! الطَّبْخ سَهْل: أَعْرِف كُلّ شَيْء مِنَ الإِنْتَرْنِت.
+  pron: Al-yawm sa'aṭbuẖ anā! Aṭ-ṭabẖ sahl: aʿrif kull šay' mina l-intarnit.
+  it: Oggi cucino io! Cucinare (il-cucinare) è facile: da internet so tutto.
+- صَحِيح؟ وَمَاذَا سَنَأْكُل؟
+  pron: Ṣaḥīḥ? Wa māḏā sana'kul?
+  it: Davvero? E cosa mangiamo?
+- كُشَرِي! أَوَّلًا غَسْلُ الأَرُزّ وَالعَدَس، ثُمَّ قَطْعُ البَصَل.
+  pron: Kušarī! Awwalan ġaslu l-aruzz wa l-ʿadas, ṯumma qaṭʿu l-baṣal.
+  it: Koshari! Prima il lavaggio del riso e delle lenticchie, poi il taglio delle cipolle.
+- القَطْع بِالسِّكِّين، يَا حَبِيبِي، لَا بِالمِلْعَقَة!
+  pron: Al-qaṭʿ bi s-sikkīn, yā ḥabībī, lā bi l-milʿaqa!
+  it: Si taglia (il-taglio) col coltello, amore mio, non col cucchiaio!
+- أَعْرِف، أَعْرِف! بَعْدَ ذٰلِكَ وَضْعُ المَاء عَلَى النَّار.
+  pron: Aʿrif, aʿrif! Baʿda ḏālika waḍʿu l-mā' ʿalā n-nār.
+  it: Lo so, lo so! Poi si mette l'acqua sul fuoco.
+- وَالمِلْح؟ مَتَى تَضَعُ المِلْح؟
+  pron: Wa l-milḥ? Matā taḍaʿu l-milḥ?
+  it: E il sale? Quando metti il sale?
+- المِلْح فِي النِّهَايَة. وَالآن… الانْتِظَار.
+  pron: Al-milḥ fī n-nihāya. Wa l-ān… Al-intiẓār.
+  it: Il sale alla fine. E adesso... l'attesa.
+- هُنَاكَ رَائِحَة غَرِيبَة. هَلْ هُوَ الأَرُزّ؟
+  pron: Hunāka rā'iḥa ġarība. Hal huwa l-aruzz?
+  it: C'è un odore strano. È il riso?
+- لَا… نَعَمْ. طَيِّب، بَقِيَ شَيْء وَاحِد: الاتِّصَال بِالمَطْعَم!
+  pron: Lā… Naʿam. Ṭayyib, baqiya šay' wāḥid: al-ittiṣāl bi l-maṭʿam!
+  it: No... sì. Va bene, resta una cosa sola: telefonare al ristorante!
+
+sounds.it:
+1. «الانْتِظَار al-intiẓār», «الاتِّصَال al-ittiṣāl»: la l dell'articolo si sente, perché dopo di lei viene una vocale, la i breve con cui comincia la parola; non si raddoppia come davanti alle lettere del sole.
+
+notes.it:
+1. «الطَّبْخ سَهْل aṭ-ṭabẖ sahl»: cucinare è facile. Qui l'arabo non usa l'infinito: usa il nome del verbo, con l'articolo davanti; «الطَّبْخ aṭ-ṭabẖ» è "il cucinare". «سَهْل sahl», facile, lo hai visto nella formula «أَهْلًا وَسَهْلًا ahlan wa sahlan» della lezione 2. La radice ط ب خ (ṭ b ẖ) torna in «طَبَخَ ṭabaẖa», cucinare, e in «مَطْبَخ maṭbaẖ», cucina: entrambi della lezione 16.
+2. «صَحِيح؟ ṣaḥīḥ?»: davvero? Alla lettera è "giusto?", come nella lezione 18.
+3. «غَسْلُ الأَرُزّ ġaslu l-aruzz»: il lavaggio del riso, cioè lavare il riso. Il nome del verbo prende dopo di sé l'oggetto: «غَسْلُ ġaslu» è il primo nome, con la -u, e «الأَرُزّ al-aruzz» il secondo, con l'articolo. Per i verbi più semplici il nome del verbo ha spesso questo modello: «غَسْل ġasl», «قَطْع qaṭʿ», «طَبْخ ṭabẖ», «وَضْع waḍʿ», «أَكْل akl», da «أَكَلَ» della lezione 16. Il verbo di «قَطْع» è «قَطَعَ qaṭaʿa», «يَقْطَع yaqṭaʿ» (tagliare). I verbi più lunghi ne hanno uno proprio: «انْتِظَار intiẓār», aspettare; «اتِّصَال ittiṣāl», telefonare; «تَصْوِير taṣwīr», fotografare, della lezione 23.
+4. «لَا بِالمِلْعَقَة lā bi l-milʿaqa»: non con il cucchiaio. «لَا lā» davanti a un nome vuol dire non, e il nome che segue è quello che si esclude. «مِلْعَقَة milʿaqa», cucchiaio, ha il plurale «مَلَاعِق malāʿiq»; «سِكِّين sikkīn», coltello, ha «سَكَاكِين sakākīn».
+5. «بَعْدَ ذٰلِكَ وَضْعُ المَاء baʿda ḏālika waḍʿu l-mā'»: dopo di ciò, poi, e «وَضْعُ المَاء waḍʿu l-mā'» è il mettere l'acqua. Il nome «وَضْع waḍʿ» viene dalla radice و ض ع (w ḍ ʿ) di «وَضَعَ waḍaʿa», «يَضَع yaḍaʿ» (mettere), e «ذٰلِكَ ḏālika» è quello, quella cosa.
+6. «هُنَاكَ رَائِحَة غَرِيبَة hunāka rā'iḥa ġarība»: c'è un odore strano. «هُنَاكَ hunāka», c'è, è seguito dal nome senza articolo, come «هُنَاكَ سُوق hunāka sūq» della lezione 25. «رَائِحَة rā'iḥa», odore, ha il plurale «رَوَائِح rawā'iḥ»; è femminile, e «غَرِيبَة ġarība» concorda con lei.
+7. «بَقِيَ شَيْء وَاحِد baqiya šay' wāḥid»: resta una cosa sola. «بَقِيَ baqiya» è il passato, è rimasto; «يَبْقَى yabqā», restare. Il verbo viene prima del soggetto e resta al singolare, come «يُغَنِّي الأَوْلَاد yuġannī l-awlād» della lezione 22. «وَاحِد wāḥid» segue il nome: "uno solo".
+8. «الاتِّصَال بِالمَطْعَم al-ittiṣāl bi l-maṭʿam»: il telefonare al ristorante. «الاتِّصَال al-ittiṣāl» è il nome del verbo di «اتَّصَلَ ittaṣala», telefonare. Il verbo vuole «بِـ» davanti a chi si chiama, come in «أَتَّصِلَ بِك attaṣila bik» della lezione 24.
+
+ex1:
+- هَلِ الطَّبْخ سَهْل، يَا حَبِيبِي؟
+  pron: Hali ṭ-ṭabẖ sahl, yā ḥabībī?
+  it: Cucinare è facile, amore mio?
+- وَضْعُ المِلْح فِي النِّهَايَة.
+  pron: Waḍʿu l-milḥ fī n-nihāya.
+  it: Il sale si mette alla fine.
+- الاتِّصَال بِالمَطْعَم سَهْل جِدًّا!
+  pron: Al-ittiṣāl bi l-maṭʿam sahl jiddan!
+  it: Telefonare al ristorante è facilissimo!
+- رَائِحَةُ الأَرُزّ جَمِيلَة جِدًّا.
+  pron: Rā'iḥatu l-aruzz jamīla jiddan.
+  it: Il riso ha un profumo buonissimo.
+- مَتَى تَضَعُ العَدَس عَلَى النَّار؟
+  pron: Matā taḍaʿu l-ʿadas ʿalā n-nār?
+  it: Quando metti le lenticchie sul fuoco?
+
+ex2:
+- [الطَّبْخ] سَهْل جِدًّا.
+  pron: Aṭ-ṭabẖ sahl jiddan.
+  it: Cucinare è molto facile.
+- [قَطْعُ] البَصَل بِالسِّكِّين سَهْل.
+  pron: Qaṭʿu l-baṣal bi s-sikkīn sahl.
+  it: Tagliare le cipolle con il coltello è facile.
+- [الانْتِظَار] فِي المَطْعَم طَوِيل.
+  pron: Al-intiẓār fī l-maṭʿam ṭawīl.
+  it: Al ristorante l'attesa è lunga.
+- هُنَاكَ [رَائِحَة] قَوِيَّة فِي المَطْبَخ.
+  pron: Hunāka rā'iḥa qawiyya fī l-maṭbaẖ.
+  it: C'è un odore forte in cucina.
+- هَلْ يُمْكِنُ [الاتِّصَال] بِالمَطْعَم؟
+  pron: Hal yumkinu l-ittiṣāl bi l-maṭʿam?
+  it: Si può telefonare al ristorante?
+
+culture.it:
+Il koshari è il piatto di strada del Cairo: si dice «كُشَرِي kušarī», e lo si trova per le strade e nei locali della città. Riso, lenticchie, pasta, ceci e cipolle fritte stanno tutti in una sola ciotola, e sopra va una salsa di pomodoro, con aceto e aglio. È un piatto senza carne. A parte si aggiunge, a piacere, una salsa piccante.
+
+== 31 A2
+numeral: الدَّرْسُ الحَادِي وَالثَّلَاثُون
+numeral.pron.it: Ad-darsu l-ḥādī wa ṯ-ṯalāṯūn
+title: تُفَّاحَة وَاحِدَة
+title.it: Una mela sola
+
+voices: m f m f m f m f m f
+dialogue:
+- تَفَضَّلِي، يَا سَيِّدَتِي! عِنْدِي تُفَّاح وَمَوْز وَبُرْتُقَال.
+  pron: Tafaḍḍalī, yā sayyidatī! ʿIndī tuffāḥ wa mawz wa burtuqāl.
+  it: Prego, signora! Ho mele, banane e arance.
+- أُرِيد تُفَّاحَة، مِنْ فَضْلِك.
+  pron: Urīd tuffāḥa, min faḍlik.
+  it: Vorrei una mela, per favore.
+- كِيلُو تُفَّاح؟
+  pron: Kīlū tuffāḥ?
+  it: Un chilo di mele?
+- لَا، تُفَّاحَة وَاحِدَة. وَمَوْزَة، وَبُرْتُقَالَتَيْن صَغِيرَتَيْن.
+  pron: Lā, tuffāḥa wāḥida. Wa mawza, wa burtuqālatayn ṣaġīratayn.
+  it: No, una mela sola. E una banana, e due arance piccole.
+- هٰذَا قَلِيل! الخَضْرَاوَاتُ اليَوْم مُمْتَازَة أَيْضًا: الطَّمَاطِم، وَالبَصَل، وَالبَطَاطِس.
+  pron: Hāḏā qalīl! Al-ẖaḍrāwātu l-yawm mumtāza ayḍan: aṭ-ṭamāṭim, wa l-baṣal, wa l-baṭāṭis.
+  it: Questo è poco! Oggi anche le verdure sono ottime: pomodori, cipolle e patate.
+- شُكْرًا، لَا أُرِيد شَيْئًا آخَر. قَالَ لِيَ الطَّبِيب: “فَاكِهَة كُلّ يَوْم!”
+  pron: Šukran, lā urīd šay'an āẖar. Qāla liya ṭ-ṭabīb: “Fākiha kull yawm!”
+  it: Grazie, non voglio altro. Mi (a-me) ha detto il dottore: "Frutta ogni giorno!"
+- وَالتَّمْر فَاكِهَة! خُذِي تَمْرَة.
+  pron: Wa t-tamr fākiha! H̱uḏī tamra.
+  it: E i datteri sono frutta! Prenda un dattero.
+- تَمْرَة وَاحِدَة… لَذِيذَة جِدًّا!
+  pron: Tamra wāḥida… Laḏīḏa jiddan!
+  it: Un dattero solo... buonissimo!
+- كَمْ تَمْرَة تُرِيدِين؟ وَاحِدَة؟
+  pron: Kam tamra turīdīn? Wāḥida?
+  it: Quanti datteri vuole? Uno?
+- لَا، لَا: كِيلُو تَمْر، وَكِيلُو حَلَوِيَّات!
+  pron: Lā, lā: kīlū tamr, wa kīlū ḥalawiyyāt!
+  it: No, no: un chilo di datteri, e un chilo di dolci!
+
+sounds.it:
+1. «تُفَّاحَة tuffāḥa», «حَلَوِيَّات ḥalawiyyāt»: in tutte e due l'accento cade sulla ā lunga, che dura due tempi; un italiano la accorcia.
+2. «مَوْز mawz»: la -aw- si dice come in "auto", e le labbra si arrotondano alla fine.
+
+notes.it:
+1. «تُفَّاح tuffāḥ»: mele. È il nome della specie, al maschile singolare, come «مَوْز mawz», banane, «بُرْتُقَال burtuqāl», arance, e «تَمْر tamr», datteri. Per uno solo si aggiunge la ة: «تُفَّاحَة tuffāḥa», una mela; «تَمْرَة tamra», un dattero. Per contare più di uno si usa il plurale in «ـَات»: «ثَلَاث تُفَّاحَات ṯalāṯ tuffāḥāt», tre mele.
+2. «كِيلُو تُفَّاح kīlū tuffāḥ»: un chilo di mele. «كِيلُو kīlū» non cambia, e la misura sta accanto al nome, senza articolo.
+3. «بُرْتُقَالَتَيْن صَغِيرَتَيْن burtuqālatayn ṣaġīratayn»: due arance piccole. Il duale fa «ـَيْن» quando la parola è oggetto o viene dopo una preposizione, e l'aggettivo prende la stessa fine.
+4. «هٰذَا قَلِيل hāḏā qalīl»: è poco. «قَلِيل qalīl» è poco, come «مَاء قَلِيل mā' qalīl» della lezione 19. «الخَضْرَاوَات مُمْتَازَة al-ẖaḍrāwāt mumtāza»: le verdure sono ottime. Sono cose al plurale, e l'aggettivo è femminile singolare, come «أَسْمَاك مُمْتَازَة asmāk mumtāza» della lezione 26.
+5. «الطَّمَاطِم وَالبَطَاطِس aṭ-ṭamāṭim wa l-baṭāṭis»: pomodori e patate. Il nome cambia con il Paese: in Libano e in Giordania il pomodoro si chiama «بَنَدُورَة banadūra» e la patata «بَطَاطَا baṭāṭā».
+6. «قَالَ لِيَ الطَّبِيب qāla liya ṭ-ṭabīb»: mi ha detto il dottore. «لِي lī», a me, diventa «لِيَ liya» davanti all'articolo; «قَالَ لِي qāla lī» della lezione 28 sta davanti ai due punti, senza articolo. «شَيْئًا آخَر šay'an āẖar», altro, è della lezione 22.
+7. «وَالتَّمْر فَاكِهَة wa t-tamr fākiha»: e i datteri sono frutta. «فَاكِهَة fākiha» è la frutta in genere; il plurale è «فَوَاكِه fawākih».
+8. «حَلَوِيَّات ḥalawiyyāt»: dolci. È al plurale in «ـَات», come «تُفَّاحَات tuffāḥāt»: così fanno molti nomi in ة, come «سَيَّارَة sayyāra», «سَيَّارَات sayyārāt», e molte parole straniere, come «كِيلُومِتْرَات kīlūmitrāt», chilometri. La radice ح ل و (ḥ l w) è quella di «حُلْو ḥulw», dolce, e di «حَلْوَى ḥalwā», dolci, della lezione 28.
+
+ex1:
+- أُرِيد كِيلُو تُفَّاح، مِنْ فَضْلِك.
+  pron: Urīd kīlū tuffāḥ, min faḍlik.
+  it: Vorrei un chilo di mele, per favore.
+- هَلْ عِنْدَك مَوْز وَبُرْتُقَال، يَا سَيِّدِي؟
+  pron: Hal ʿindak mawz wa burtuqāl, yā sayyidī?
+  it: Ha banane e arance, signore?
+- الفَوَاكِه فِي السُّوق مُمْتَازَة.
+  pron: Al-fawākih fī s-sūq mumtāza.
+  it: Al mercato la frutta è ottima.
+- أُرِيد تُفَّاحَتَيْن صَغِيرَتَيْن، مِنْ فَضْلِك.
+  pron: Urīd tuffāḥatayn ṣaġīratayn, min faḍlik.
+  it: Vorrei due mele piccole, per favore.
+- كَمْ تَمْرَة أَكَلْتَ اليَوْم؟
+  pron: Kam tamra akalta l-yawm?
+  it: Quanti datteri hai mangiato oggi?
+
+ex2:
+- أُرِيد [كِيلُو] مَوْز، مِنْ فَضْلِك.
+  pron: Urīd kīlū mawz, min faḍlik.
+  it: Vorrei un chilo di banane, per favore.
+- فِي حَقِيبَتِي [تَمْرَة] وَاحِدَة.
+  pron: Fī ḥaqībatī tamra wāḥida.
+  it: Nella mia borsa c'è un solo dattero.
+- [الخَضْرَاوَات] فِي هٰذَا المَطْعَم مُمْتَازَة.
+  pron: Al-ẖaḍrāwāt fī hāḏā l-maṭʿam mumtāza.
+  it: In questo ristorante le verdure sono ottime.
+- أُرِيد [بُرْتُقَالَتَيْن] صَغِيرَتَيْن، مِنْ فَضْلِك.
+  pron: Urīd burtuqālatayn ṣaġīratayn, min faḍlik.
+  it: Vorrei due arance piccole, per favore.
+- هُنَاكَ [حَلَوِيَّات] كَثِيرَة فِي السُّوق.
+  pron: Hunāka ḥalawiyyāt kaṯīra fī s-sūq.
+  it: Al mercato ci sono molti dolci.
+
+culture.it:
+Nel Golfo i datteri sono decine di qualità, e ognuna ha un nome proprio. La palma da dattero sopporta bene il caldo secco della regione. In estate si vendono freschi, appena raccolti; per il resto dell'anno si trovano secchi, e si conservano a lungo. Si offrono spesso agli ospiti insieme al caffè arabo, chiaro e profumato di cardamomo, servito in piccole tazze senza manico.
+
+== 32 A2
+numeral: الدَّرْسُ الثَّانِي وَالثَّلَاثُون
+numeral.pron.it: Ad-darsu ṯ-ṯānī wa ṯ-ṯalāṯūn
+title: مَنْ كَسَرَ الكُوب؟
+title.it: Chi ha rotto il bicchiere?
+
+voices: f m f m f m f m f m f
+dialogue:
+- مَنْ كَسَرَ الكُوبَ الأَخْضَر؟
+  pron: Man kasara l-kūba l-aẖḍar?
+  it: Chi ha rotto il bicchiere verde?
+- أَنَا لَمْ أَكْسِرْهُ، يَا مَامَا!
+  pron: Anā lam aksirhu, yā māmā!
+  it: Io non l'ho rotto, mamma!
+- كَانَ هُنَا فِي الصَّبَاح، وَالآن هُوَ عَلَى الأَرْض مِثْلَ الرَّمْل!
+  pron: Kāna hunā fī ṣ-ṣabāḥ, wa l-ān huwa ʿalā l-arḍ miṯla r-raml!
+  it: Era qui stamattina, e adesso è per terra come la sabbia!
+- أَنَا مَا دَخَلْتُ المَطْبَخ. كُنْتُ فِي غُرْفَتِي، كَمَا قُلْتِ لِي.
+  pron: Anā mā daẖaltu l-maṭbaẖ. Kuntu fī ġurfatī, kamā qulti lī.
+  it: Io non sono entrato in cucina. Ero in camera mia, come mi hai detto.
+- وَأُخْتُك؟
+  pron: Wa uẖtuk?
+  it: E tua sorella?
+- هِيَ أَيْضًا لَمْ تَدْخُلْ. هِيَ نَائِمَة كَالمَلَاك.
+  pron: Hiya ayḍan lam tadẖul. Hiya nā'ima ka l-malāk.
+  it: Anche lei non è entrata. Dorme come un angelo (come l'angelo).
+- وَلَمْ تَسْمَعْ شَيْئًا؟
+  pron: Wa lam tasmaʿ šay'an?
+  it: E non hai sentito niente?
+- سَمِعْتُ صَوْتًا… القِطَّة! نَعَمْ، القِطَّة كَسَرَتِ الكُوب!
+  pron: Samiʿtu ṣawtan… Al-qiṭṭa! Naʿam, al-qiṭṭa kasarati l-kūb!
+  it: Ho sentito un rumore... la gatta! Sì, la gatta ha rotto il bicchiere!
+- القِطَّة؟
+  pron: Al-qiṭṭa?
+  it: La gatta?
+- نَعَمْ، قِطَّة كَبِيرَة وَسَوْدَاء. رَأَيْتُهَا!
+  pron: Naʿam, qiṭṭa kabīra wa sawdā'. Ra'aytuhā!
+  it: Sì, una gatta grande e nera. L'ho vista!
+- وَلٰكِنْ، يَا وَلَدِي… نَحْنُ لَيْسَ عِنْدَنَا قِطَّة!
+  pron: Wa lākin, yā waladī… Naḥnu laysa ʿindanā qiṭṭa!
+  it: Ma figlio mio... noi non abbiamo una gatta!
+
+sounds.it:
+1. «عَلَى الأَرْض ʿalā l-arḍ», «الرَّمْل ar-raml»: in «أَرْض arḍ» e «رَمْل raml» le due consonanti finali stanno insieme, senza vocale in mezzo; non aggiungere una e di appoggio: ognuna delle due parole è una sillaba sola.
+
+notes.it:
+1. «كَسَرَ kasara»: ha rotto. Il verbo è «كَسَرَ», «يَكْسِر yaksir» (rompere). La radice ك س ر (k s r) torna in «كَسْر kasr», rottura, e «مَكْسُور maksūr», rotto. Il bicchiere è «كُوب kūb» (plurale «أَكْوَاب akwāb»).
+2. «أَنَا لَمْ أَكْسِرْهُ anā lam aksirhu»: non l'ho rotto. «لَمْ lam» con il presente nega il passato: il presente si accorcia e la sua ultima lettera ha un sukūn vero, come in «لَمْ أَكْسِرْ lam aksir» e «لَمْ تَدْخُلْ lam tadẖul»; le forme in «ـُون» perdono la -n, come in «لَمْ يَدْخُلُوا lam yadẖulū», e così quelle in «ـِين»: «لَمْ تَدْخُلِي lam tadẖulī», non sei entrata. «ـهُ» è il pronome attaccato: lo. Per il passato non si dice «لَا lā»: «لَمْ» è la negazione dei libri e dei giornali.
+3. «مِثْلَ الرَّمْل miṯla r-raml»: come la sabbia. «مِثْلَ miṯla» sta davanti a un nome e prende anche il possessivo: «مِثْلَك miṯlak», come te. Nella stessa battuta «فِي الصَّبَاح fī ṣ-ṣabāḥ», al mattino, dice la stessa cosa di «صَبَاحًا ṣabāḥan» della lezione 24.
+4. «مَا دَخَلْتُ المَطْبَخ mā daẖaltu l-maṭbaẖ»: non sono entrato in cucina. «مَا mā» davanti al passato dice che un fatto non è accaduto: è la negazione che si sente di più parlando. «دَخَلَ daẖala», entrare, vuole l'oggetto senza preposizione: «دَخَلَ المَطْبَخ daẖala l-maṭbaẖ» è "entrare la cucina", in italiano "entrare in cucina".
+5. «كَمَا قُلْتِ لِي kamā qulti lī»: come mi hai detto. «كَمَا kamā» vuole dopo di sé un verbo; davanti a un nome c'è anche «كَـ», attaccato, come in «كَالمَلَاك ka l-malāk», come l'angelo; «كَأَنَّ ka'anna», come se, l'hai visto nella lezione 29. «قُلْتِ qulti», hai detto, è il passato accorciato di «قَالَ qāla», come «كُنْتُ kuntu» lo è di «كَانَ kāna»: lo vedremo alla lezione 38.
+6. «رَأَيْتُهَا ra'aytuhā»: l'ho vista. «رَأَى ra'ā», «يَرَى yarā» (vedere). Il pronome «ـهَا» è "la", e si riferisce alla gatta: «قِطَّة qiṭṭa» è femminile, come nella lezione 5.
+7. «لَيْسَ عِنْدَنَا قِطَّة laysa ʿindanā qiṭṭa»: non abbiamo una gatta. «لَيْسَ عِنْدَ laysa ʿinda» vuol dire non avere, come «مَا عِنْدِي mā ʿindī» della lezione 11.
+
+ex1:
+- أَنَا لَمْ أَفْهَمْ شَيْئًا.
+  pron: Anā lam afham šay'an.
+  it: Non ho capito niente.
+- مَا دَخَلَ أَبِي المَطْبَخ.
+  pron: Mā daẖala abī l-maṭbaẖ.
+  it: Mio padre non è entrato in cucina.
+- أَنْتَ هَادِئ مِثْلَ الأُسْتَاذ.
+  pron: Anta hādi' miṯla l-ustāḏ.
+  it: Sei calmo come il professore.
+- كَمَا قَالَ أَبِي، البَحْر هَادِئ.
+  pron: Kamā qāla abī, al-baḥr hādi'.
+  it: Come ha detto mio padre, il mare è calmo.
+- رَأَيْتُ الكُوبَ الأَخْضَر فِي المَطْبَخ.
+  pron: Ra'aytu l-kūba l-aẖḍar fī l-maṭbaẖ.
+  it: Ho visto il bicchiere verde in cucina.
+
+ex2:
+- الوَلَد [كَسَرَ] الكُوبَ الأَخْضَر.
+  pron: Al-walad kasara l-kūba l-aẖḍar.
+  it: Il bambino ha rotto il bicchiere verde.
+- سَأَفْعَل [كَمَا] قَالَ الطَّبِيب.
+  pron: Sa'afʿal kamā qāla ṭ-ṭabīb.
+  it: Farò come ha detto il dottore.
+- أَنْتِ جَمِيلَة [مِثْلَ] أُمِّك.
+  pron: Anti jamīla miṯla ummik.
+  it: Sei bella come tua madre.
+- أَنَا [لَمْ] أَسْمَعْ شَيْئًا.
+  pron: Anā lam asmaʿ šay'an.
+  it: Io non ho sentito niente.
+- أَنَا [مَا] دَخَلْتُ غُرْفَتِي.
+  pron: Anā mā daẖaltu ġurfatī.
+  it: Io non sono entrato in camera mia.
+
+== 33 A2
+numeral: الدَّرْسُ الثَّالِث وَالثَّلَاثُون
+numeral.pron.it: Ad-darsu ṯ-ṯāliṯ wa ṯ-ṯalāṯūn
+title: لَا تَقُلْ شَيْئًا!
+title.it: Non dica niente!
+
+voices: f m f m f m f m
+dialogue:
+- عَفْوًا، مِنْ فَضْلِك، لَا تَتَكَلَّمْ فِي الهَاتِف! الفِيلْم بَدَأَ.
+  pron: ʿAfwan, min faḍlik, lā tatakallam fī l-hātif! Al-fīlm bada'a.
+  it: Scusi, per favore, non parli al telefono! Il film è iniziato.
+- آسِف! … أَلُو؟ أَنَا فِي السِّينَمَا، لَا تَتَّصِلْ بِي الآن!
+  pron: Āsif! … Alū? Anā fī s-sīnamā, lā tattaṣil bī l-ān!
+  it: Mi scusi! ... Pronto? Sono al cinema, non mi chiamare adesso!
+- وَلَا تَضَعْ قَدَمَيْك عَلَى المَقْعَد!
+  pron: Wa lā taḍaʿ qadamayk ʿalā l-maqʿad!
+  it: E non metta i piedi (i-due-piedi) sul sedile!
+- لَا تَغْضَبِي، يَا سَيِّدَتِي. أَنَا رَأَيْتُ هٰذَا الفِيلْم مَرَّتَيْن.
+  pron: Lā taġḍabī, yā sayyidatī. Anā ra'aytu hāḏā l-fīlm marratayn.
+  it: Non si arrabbi, signora. Io ho visto questo film due volte.
+- وَأَنَا لَمْ أَرَهُ! لَا تَقُلْ شَيْئًا، مِنْ فَضْلِك.
+  pron: Wa anā lam arahu! Lā taqul šay'an, min faḍlik.
+  it: E io non l'ho visto! Non dica niente, per favore.
+- لَا تَخَافِي. أَنَا لَا أَقُول أَبَدًا مَنْ قَتَلَ المُدِير…
+  pron: Lā taẖāfī. Anā lā aqūl abadan man qatala l-mudīr…
+  it: Non abbia paura. Io non dico mai chi ha ucciso il direttore...
+- المُدِير سَيَمُوت؟!
+  pron: Al-mudīr sayamūt?!
+  it: Il direttore morirà?!
+- آه… نَعَمْ. وَلٰكِنْ لَا تَنْظُرِي إِلَى الطَّبَّاخ!
+  pron: Āh… Naʿam. Wa lākin lā tanẓurī ilā ṭ-ṭabbāẖ!
+  it: Ah... sì. Ma non guardi il cuoco!
+
+sounds.it:
+1. «لَا تَقُلْ شَيْئًا lā taqul šay'an»: la u di «تَقُلْ taqul» è breve, e la parola finisce con la l senza vocale: taqul, non taqūl. In «لَا أَقُول lā aqūl» della battuta 6, invece, la ū è lunga.
+
+notes.it:
+1. «لَا تَتَكَلَّمْ lā tatakallam»: non parlare. «لَا lā» con il presente accorciato, con il sukūn in fondo, è l'ordine di non fare: a un uomo «لَا تَتَكَلَّمْ», a una donna «لَا تَغْضَبِي lā taġḍabī» della battuta 4, a più persone «لَا تَتَكَلَّمُوا lā tatakallamū». Senza sukūn, «لَا تَتَكَلَّم lā tatakallam» è "tu non parli": in pausa si dice uguale, ma è un'altra forma. «غَضِبَ ġaḍiba», «يَغْضَب yaġḍab» (arrabbiarsi).
+2. «الفِيلْم بَدَأَ al-fīlm bada'a»: il film è iniziato. Il verbo viene dopo il soggetto e concorda con lui, al maschile singolare. «بَدَأَ bada'a», cominciare, ha il presente «يَبْدَأ yabda'». «فِيلْم fīlm», film, fa il plurale «أَفْلَام aflām». «السِّينَمَا as-sīnamā», il cinema, è della battuta 2.
+3. «قَدَمَيْك qadamayk»: i tuoi piedi. È il duale di «قَدَم qadam», piede, e perde la -n davanti al possessivo, come «عَيْنَيْك ʿaynayk», i tuoi occhi, della lezione 19. Il plurale di «قَدَم» è «أَقْدَام aqdām».
+4. «مَرَّتَيْن marratayn»: due volte. È il duale di «مَرَّة marra», volta, con «ـَيْن» come oggetto dopo il verbo. «رَأَيْتُ ra'aytu», ho visto, è il passato di «رَأَى ra'ā», vedere (lezione 32).
+5. «لَمْ أَرَهُ lam arahu»: non l'ho visto. Dopo «لَمْ lam», «يَرَى yarā» perde la vocale finale: «أَرَ ara», e il pronome «ـهُ» è "lo". «يَقُول yaqūl», dire, perde la ū lunga davanti al sukūn dell'ordine: «لَا تَقُلْ lā taqul». La radice ق و ل (q w l) dà «قَالَ qāla», ha detto, «قُلْ qul», di', e «قَوْل qawl», un detto: la و compare e scompare.
+6. «مَنْ قَتَلَ man qatala»: chi ha ucciso. «مَنْ man», chi, si usa anche nel mezzo della frase, come qui. «قَتَلَ qatala», «يَقْتُل yaqtul» (uccidere). «أَبَدًا abadan», mai, viene dopo il verbo con «لَا lā»: «لَا أَقُول أَبَدًا lā aqūl abadan» è "non dico mai". In «لَا تَخَافِي lā taẖāfī», non abbia paura, la ā resta lunga perché dopo c'è la -ī: il verbo è «خَافَ ẖāfa», «يَخَاف yaẖāf».
+7. «سَيَمُوت sayamūt»: morirà. È il futuro con «سَـ» davanti al presente di «مَاتَ māta», morire, «يَمُوت yamūt». «مُدِير mudīr», direttore, fa il plurale «مُدَرَاء mudarā'».
+8. «الطَّبَّاخ aṭ-ṭabbāẖ»: il cuoco. È il nome di un mestiere. La radice ط ب خ (ṭ b ẖ) è quella di «طَبْخ ṭabẖ», cucinare, della lezione 30, e di «طَبَخَ ṭabaẖa», della lezione 16.
+
+ex1:
+- لَا تَغْضَبْ، يَا صَدِيقِي!
+  pron: Lā taġḍab, yā ṣadīqī!
+  it: Non arrabbiarti, amico mio!
+- لَا تَخَافِي، الفِيلْم جَمِيل.
+  pron: Lā taẖāfī, al-fīlm jamīl.
+  it: Non avere paura, il film è bello.
+- أَنَا أَكَلْتُ الكُشَرِي مَرَّتَيْن.
+  pron: Anā akaltu l-kušarī marratayn.
+  it: Ho mangiato il koshari due volte.
+- لَا تَتَكَلَّمْ فِي السِّينَمَا!
+  pron: Lā tatakallam fī s-sīnamā!
+  it: Non parlare al cinema!
+- الطَّبَّاخ لَا يَنَام أَبَدًا.
+  pron: Aṭ-ṭabbāẖ lā yanām abadan.
+  it: Il cuoco non dorme mai.
+
+ex2:
+- لَا [تَنْظُرْ] إِلَى المُدِير!
+  pron: Lā tanẓur ilā l-mudīr!
+  it: Non guardare il direttore!
+- لَا [تَدْخُلِي] المَطْبَخ، يَا أُمِّي!
+  pron: Lā tadẖulī l-maṭbaẖ, yā ummī!
+  it: Non entrare in cucina, mamma!
+- أَنَا لَا أَشْرَبُ القَهْوَة [أَبَدًا].
+  pron: Anā lā ašrabu l-qahwa abadan.
+  it: Io non bevo mai il caffè.
+- [مَنْ] هُوَ الطَّبَّاخ هُنَا؟
+  pron: Man huwa ṭ-ṭabbāẖ hunā?
+  it: Chi è il cuoco qui?
+- الفِيلْم [سَيَبْدَأ] بَعْدَ قَلِيل.
+  pron: Al-fīlm sayabda' baʿda qalīl.
+  it: Il film comincerà tra poco.
+
+culture.it:
+In Arabia Saudita le sale sono rimaste chiuse per circa trentacinque anni. La prima a riaprire, a Riad nell'aprile del 2018, ha proiettato un film americano di supereroi, e da allora ne sono nate molte altre in diverse città del paese. Il nome è «سِينَمَا sīnamā», cinema, e il film è «فِيلْم fīlm»: due parole prese dalle lingue europee, che l'arabo ha adattato ai suoi suoni.
+
+== 34 A2
+numeral: الدَّرْسُ الرَّابِع وَالثَّلَاثُون
+numeral.pron.it: Ad-darsu r-rābiʿ wa ṯ-ṯalāṯūn
+title: مِنَ الغَد!
+title.it: Da domani!
+
+voices: m f m f m f m f m f m
+dialogue:
+- مِنَ الغَد لَنْ آكُلَ الحَلْوَى!
+  pron: Mina l-ġad lan ākula l-ḥalwā!
+  it: Da domani non mangerò più i dolci!
+- أَبَدًا؟
+  pron: Abadan?
+  it: Mai?
+- أَبَدًا. وَلَنْ أَشْرَبَ القَهْوَة بِالسُّكَّر، وَلَنْ آخُذَ المِصْعَد.
+  pron: Abadan. Wa lan ašraba l-qahwa bi s-sukkar, wa lan āẖuḏa l-miṣʿad.
+  it: Mai. Non berrò il caffè con lo zucchero, e non prenderò l'ascensore.
+- وَالسَّيَّارَة؟
+  pron: Wa s-sayyāra?
+  it: E la macchina?
+- سَأَمْشِي كُلّ صَبَاح مِنَ البَيْت إِلَى المَكْتَب.
+  pron: Sa'amšī kull ṣabāḥ mina l-bayt ilā l-maktab.
+  it: Camminerò ogni mattina da casa all'ufficio.
+- البَيْت بَعِيد! وَمَاذَا سَتَأْكُل؟
+  pron: Al-bayt baʿīd! Wa māḏā sata'kul?
+  it: La casa è lontana! E cosa mangerà?
+- سَلَطَة كُلّ يَوْم. كُلُّ الزُّمَلَاء سَيَنْظُرُون إِلَيَّ، وَجَمِيعُهُمْ سَيَقُولُون: “مَنْ هٰذَا الرَّجُلُ القَوِيّ؟”
+  pron: Salaṭa kull yawm. Kullu z-zumalā' sayanẓurūn ilayya, wa jamīʿuhum sayaqūlūn: “Man hāḏā r-rajulu l-qawiyy?”
+  it: Insalata ogni giorno. Tutti i colleghi mi guarderanno, e tutti diranno: "Chi è quest'uomo forte?"
+- جَمِيل جِدًّا! وَلٰكِنْ… مَا هٰذَا فِي يَدِك؟
+  pron: Jamīl jiddan! Wa lākin… Mā hāḏā fī yadik?
+  it: Molto bello! Ma... che cos'è questo che ha in mano?
+- كَعْكَة بِالعَسَل.
+  pron: Kaʿka bi l-ʿasal.
+  it: Una torta al miele.
+- وَكُلّ هٰذِهِ الحَلْوَى عَلَى الطَّاوِلَة؟
+  pron: Wa kull hāḏihi l-ḥalwā ʿalā ṭ-ṭāwila?
+  it: E tutti questi dolci (tutto questo dolce) sul tavolo?
+- قُلْتُ لَك: مِنَ الغَد! اليَوْم سَآكُل كُلّ شَيْء!
+  pron: Qultu lak: mina l-ġad! Al-yawm sa'ākul kull šay'!
+  it: Le ho detto: da domani! Oggi mangerò tutto!
+
+sounds.it:
+1. «آكُل ākul», «آخُذَ āẖuḏa»: la ā in apertura comincia con un colpo di gola, la hamza, seguito dalla a lunga: non la si salta, come nella lezione 22.
+2. «إِلَيَّ ilayya»: la y è doppia, si sente tutta e non come una i sola.
+
+notes.it:
+1. «مِنَ الغَد mina l-ġad»: da domani. «الغَد al-ġad» è il domani con l'articolo; «غَدًا ġadan», domani, sta da solo, come nella lezione 8. «لَنْ آكُلَ lan ākula»: non mangerò. «لَنْ lan» prende la forma in -a, come «أَنْ an» della lezione 12, e il futuro negativo non ha «سَـ»: si dice «لَنْ آكُلَ», mai «سَـ» con «لَنْ».
+2. «بِالسُّكَّر bi s-sukkar»: con lo zucchero. «بِـ» qui vuol dire con, e si attacca alla parola. «سُكَّر sukkar», zucchero: la radice è س ك ر (s k r), e la parola italiana zucchero viene dall'arabo.
+3. «آخُذَ āẖuḏa» e «آكُل ākul»: nel presente di «أَخَذَ aẖaḏa», prendere (lezione 11), e di «أَكَلَ akala», mangiare (lezione 16), la a- di "io" incontra la hamza della radice, e le due diventano «آ ā». «آكُل ākul», mangio; dopo «لَنْ lan» c'è la -a: «لَنْ آكُلَ lan ākula», «لَنْ آخُذَ lan āẖuḏa».
+4. «كُلّ kull» ha tre usi: «كُلّ يَوْم kull yawm», ogni giorno, come in «فَاكِهَة كُلّ يَوْم fākiha kull yawm» della lezione 31; «كُلُّ الزُّمَلَاء kullu z-zumalā'», tutti i colleghi, con il plurale e l'articolo; «كُلّ هٰذِهِ الحَلْوَى kull hāḏihi l-ḥalwā», tutti questi dolci: davanti a un singolare con l'articolo o con «هٰذَا hāḏā» vuol dire tutto.
+5. «إِلَيَّ ilayya»: verso di me. Davanti a un possessivo «إِلَى ilā» e «عَلَى ʿalā» cambiano la vocale finale in -ay: «إِلَيْك ilayk», verso di te, «عَلَيْهِ ʿalayhi», su di lui. «جَمِيعُهُمْ jamīʿuhum» è "tutti loro": «جَمِيع jamīʿ», tutti, prende il possessivo o sta davanti a un plurale; ha la radice ج م ع (j m ʿ) di «الجُمْعَة al-jumʿa», il venerdì, e «جَامِعَة jāmiʿa», università.
+6. «جَمِيل جِدًّا! jamīl jiddan!»: benissimo, come commento. «فِي يَدِك fī yadik»: in mano: «يَد yad», mano, con il possessivo «ـك», che vale per il tuo e per il Suo.
+7. «كَعْكَة بِالعَسَل kaʿka bi l-ʿasal»: torta al miele. «بِـ» qui vuol dire con; in «بِالقِطَار bi l-qiṭār» della lezione 14, in treno, dice il mezzo. «عَسَل ʿasal» è il miele. «الطَّاوِلَة aṭ-ṭāwila» della battuta 10 è il tavolo, plurale «طَاوِلَات ṭāwilāt».
+8. «سَآكُل sa'ākul»: mangerò. Il futuro in «سَـ» davanti al presente, come nella lezione 20: è l'opposto di «لَنْ آكُلَ lan ākula» della battuta 1.
+
+ex1:
+- لَنْ أَشْرَبَ القَهْوَةَ الآن.
+  pron: Lan ašraba l-qahwata l-ān.
+  it: Non berrò il caffè adesso.
+- أَنَا فِي المَكْتَب كُلّ يَوْم.
+  pron: Anā fī l-maktab kull yawm.
+  it: Sono in ufficio ogni giorno.
+- جَمِيعُهُمْ يَشْرَبُونَ القَهْوَة فِي المَكْتَب.
+  pron: Jamīʿuhum yašrabūna l-qahwa fī l-maktab.
+  it: Tutti loro bevono il caffè in ufficio.
+- سَآكُل سَلَطَة مَعَ الزُّمَلَاء.
+  pron: Sa'ākul salaṭa maʿa z-zumalā'.
+  it: Mangerò un'insalata con i colleghi.
+- لَنْ أَذْهَبَ إِلَى المَكْتَبِ اليَوْم.
+  pron: Lan aḏhaba ilā l-maktabi l-yawm.
+  it: Non andrò in ufficio oggi.
+
+ex2:
+- [لَنْ] أَشْرَبَ الشَّاي بِالسُّكَّر.
+  pron: Lan ašraba š-šāy bi s-sukkar.
+  it: Non berrò il tè con lo zucchero.
+- [كُلّ] شَيْء لَذِيذ هُنَا.
+  pron: Kull šay' laḏīḏ hunā.
+  it: Qui è tutto buonissimo.
+- هَاتِفِي عَلَى [الطَّاوِلَة] فِي المَكْتَب.
+  pron: Hātifī ʿalā ṭ-ṭāwila fī l-maktab.
+  it: Il mio telefono è sul tavolo in ufficio.
+- أَنَا [آكُل] كَعْكَة بِالعَسَل.
+  pron: Anā ākul kaʿka bi l-ʿasal.
+  it: Mangio una torta al miele.
+- لَنْ [آخُذَ] السَّيَّارَةَ اليَوْم.
+  pron: Lan āẖuḏa s-sayyārata l-yawm.
+  it: Oggi non prenderò la macchina.
+
+aside.it:
+Un terzo del corso è alle tue spalle. Con il passato, il futuro e le quattro maniere di dire "non" puoi già raccontare una giornata tua.
+
+== 35 A2
+kind: revision
+numeral: الدَّرْسُ الخَامِس وَالثَّلَاثُون
+numeral.pron.it: Ad-darsu l-ẖāmis wa ṯ-ṯalāṯūn
+title: مُرَاجَعَة
+title.it: Ripasso
+
+voices: m m m m m m m m m
+dialogue:
+- هَلْ رَأَيْتَ شَيْئًا أَمْسِ فِي اللَّيْل؟
+  pron: Hal ra'ayta šay'an amsi fī l-layl?
+  it: Ha visto qualcosa ieri notte?
+  refs: 2 8 29 32
+- لَا، لَمْ أَرَ شَيْئًا.
+  pron: Lā, lam ara šay'an.
+  it: No, non ho visto niente.
+  refs: 22 32 33
+- وَهَلْ سَمِعْتَ صَوْتًا؟
+  pron: Wa hal samiʿta ṣawtan?
+  it: E ha sentito un rumore?
+  refs: 2 22 29
+- لَا، مَا سَمِعْتُ صَوْتًا. كُنْتُ نَائِمًا.
+  pron: Lā, mā samiʿtu ṣawtan. Kuntu nā'iman.
+  it: No, non ho sentito nessun rumore. Dormivo.
+  refs: 8 22 24 29 32
+- وَالجِيرَان؟ مَاذَا قَالُوا لَك؟
+  pron: Wa l-jīrān? Māḏā qālū lak?
+  it: E i vicini? Che cosa Le hanno detto?
+  refs: 2 10 22 28
+- لَمْ يَقُولُوا شَيْئًا. وَلَنْ يَقُولُوا: هُمْ يَنَامُون كَثِيرًا.
+  pron: Lam yaqūlū šay'an. Wa lan yaqūlū: hum yanāmūn kaṯīran.
+  it: Non hanno detto niente. E non diranno niente: dormono molto.
+  refs: 15 22 32 33 34
+- طَيِّب. أَنَا أَبْحَث عَنْ دَرَّاجَةِ جَارِك. كَانَتْ هُنَا، أَمَامَ البَاب.
+  pron: Ṭayyib. Anā abḥaṯ ʿan darrājati jārik. Kānat hunā, amāma l-bāb.
+  it: Va bene. Cerco la bicicletta del Suo vicino. Era qui, davanti alla porta.
+  refs: 4 8 9 13 22 28
+- أَنَا لَمْ آخُذْ دَرَّاجَة، وَلَا أَعْرِف أَيْنَ هِيَ الدَّرَّاجَةُ الحَمْرَاء!
+  pron: Anā lam āẖuḏ darrāja, wa lā aʿrif ayna hiya d-darrājatu l-ḥamrā'!
+  it: Io non ho preso nessuna bicicletta, e non so dove sia la bicicletta rossa!
+  refs: 3 4 5 19 27 32 34
+- وَمَنْ قَالَ لَك، يَا سَيِّدِي: “حَمْرَاء”؟
+  pron: Wa man qāla lak, yā sayyidī: “Ḥamrā'”?
+  it: E chi Gliel'ha detto, signore: "rossa"?
+  refs: 2 10 27 28
+
+notes.it:
+I casi, che hai letto fin dalla lezione 1 ogni volta che la voce li fa sentire, qui sono messi in ordine per intero: non c'è niente da imparare a memoria. Con loro ci sono le maniere di dire "non" e il passato per intero.
+La parola nuova di questo dialogo è «دَرَّاجَة darrāja» (plurale «دَرَّاجَات darrājāt»), bicicletta: «دَرَّاجَةِ جَارِك darrājati jārik» è la bicicletta del Suo vicino.
+
+1. Il negativo, tutto (lezioni 4, 11, 15, 23, 26, 27, 31, 32, 33, 34)
+| Si nega | Esempio | Lezione | Italiano |
+| frase senza verbo | لَيْسَ فَارِغًا laysa fāriġan | 27 | non è libero |
+| avere | مَا عِنْدِي mā ʿindī | 11 | non ho |
+| avere | لَيْسَ عِنْدَنَا laysa ʿindanā | 32 | non abbiamo |
+| presente | لَا أَعْرِف lā aʿrif | 4 | non so |
+| passato | لَمْ أَكْسِرْهُ lam aksirhu | 32 | non l'ho rotto |
+| passato | مَا دَخَلْتُ mā daẖaltu | 32 | non sono entrato |
+| futuro | لَنْ آكُلَ lan ākula | 34 | non mangerò |
+| ordine | لَا تَتَكَلَّمْ lā tatakallam | 33 | non parlare |
+| aggettivo | غَيْر مَسْمُوح ġayr masmūḥ | 23 | non permesso |
+| nome | لَا سَمَكَة lā samaka | 26 | nessun pesce |
+| niente | لَا أُرِيد شَيْئًا lā urīd šay'an | 31 | non voglio niente |
+Completamento: "nessuno" si dice con «لَا lā» e «أَحَد aḥad»: «لَا أَعْرِف أَحَدًا lā aʿrif aḥadan», non conosco nessuno.
+
+2. Il passato di «كَتَبَ kataba», «كَانَ kāna» e «قَالَ qāla» (lezioni 8, 16, 28, 34).
+Le desinenze sono le stesse per tutti i verbi; «كَانَ kāna» e «قَالَ qāla» si accorciano davanti a quelle che cominciano per consonante. Hai già letto, per esempio, «كَتَبْتَ katabta» (lezione 16), «كُنْتُ kuntu» (lezione 8), «قَالَ qāla» (lezione 28) e «قُلْتُ qultu» (lezione 34).
+
+| Persona | Desinenza | scrivere | essere | dire |
+| io | -tu | كَتَبْتُ katabtu | كُنْتُ kuntu | قُلْتُ qultu |
+| tu (uomo) | -ta | كَتَبْتَ katabta | كُنْتَ kunta | قُلْتَ qulta |
+| tu (donna) | -ti | كَتَبْتِ katabti | كُنْتِ kunti | قُلْتِ qulti |
+| lui | -a | كَتَبَ kataba | كَانَ kāna | قَالَ qāla |
+| lei | -at | كَتَبَتْ katabat | كَانَتْ kānat | قَالَتْ qālat |
+| noi | -nā | كَتَبْنَا katabnā | كُنَّا kunnā | قُلْنَا qulnā |
+| voi | -tum | كَتَبْتُمْ katabtum | كُنْتُمْ kuntum | قُلْتُمْ qultum |
+| loro | -ū | كَتَبُوا katabū | كَانُوا kānū | قَالُوا qālū |
+
+3. Il presente e le sue desinenze (lezioni 12, 18, 20, 29, 32, 33, 34)
+| Quando | Desinenza | Esempio | Lezione | Italiano |
+| da solo | -u | يَتَكَلَّمُ المَاء yatakallamu l-mā' | 29 | l'acqua parla |
+| dopo أَنْ | -a | أَنْ أَذْهَبَ an aḏhaba | 18 | andare (io) |
+| dopo لَنْ | -a | لَنْ آكُلَ lan ākula | 34 | non mangerò |
+| dopo لِكَيْ | -a | لِكَيْ أَزُورَ likay azūra | 20 | per andare a trovare |
+| dopo حَتَّى | -a | حَتَّى تَتْعَبَ ḥattā tatʿaba | 12 | fino a stancarti |
+| dopo لَمْ | nessuna | لَمْ أَكْسِرْهُ lam aksirhu | 32 | non l'ho rotto |
+| ordine con لَا | nessuna | لَا تَتَكَلَّمْ lā tatakallam | 33 | non parlare |
+La -u si scrive solo dove la voce lega, per esempio davanti all'articolo. Con "tu" a una donna e con "loro" cade invece la -n:
+
+| Persona | da solo | in -a | accorciato |
+| lui | يَكْتُب yaktub | يَكْتُبَ yaktuba | يَكْتُبْ yaktub |
+| tu (donna) | تَكْتُبِين taktubīn | تَكْتُبِي taktubī | تَكْتُبِي taktubī |
+| loro | يَكْتُبُون yaktubūn | يَكْتُبُوا yaktubū | يَكْتُبُوا yaktubū |
+
+4. I casi, in ordine (lezioni 1, 8, 18, 19, 24, 27, 28, 29, 32, 34).
+Le desinenze di un nome sono tre: -u, -a e -i; senza articolo prendono anche una n.
+
+| Caso | con articolo | senza |
+| in -u | -u | -un |
+| in -a | -a | -an |
+| in -i | -i | -in |
+Il duale e il plurale che finisce in -n hanno due sole forme:
+
+| Numero | in -u | in -a e -i |
+| duale | -ān | -ayn |
+| plurale | -ūn | -īn |
+Chi chiede quale caso:
+
+| Chi | Caso | Esempio | Lezione | Italiano |
+| soggetto | -u | كُلُّ الزُّمَلَاء kullu z-zumalā' | 34 | tutti i colleghi |
+| predicato | -un | الجَوّ جَمِيل al-jaww jamīl | 1 | il tempo è bello |
+| oggetto | -a | الكُوبَ الأَخْضَر al-kūba l-aẖḍar | 32 | il bicchiere verde |
+| oggetto | -an | سَمِعْتُ صَوْتًا samiʿtu ṣawtan | 32 | ho sentito un rumore |
+| dopo كَانَ | -an | كَانَ هَادِئًا kāna hādi'an | 8 | era calmo |
+| dopo لَيْسَ | -an | لَيْسَ فَارِغًا laysa fāriġan | 27 | non è libero |
+| dopo لٰكِنَّ | -a | لٰكِنَّ النُّجُوم lākinna n-nujūm | 19 | ma le stelle |
+| dopo كَأَنَّ | -a | كَأَنَّهُ البَحْر ka'annahu l-baḥr | 29 | sembra il mare |
+| quanti, 11–99 | -an | أَحَدَ عَشَرَ لَاعِبًا aḥada ʿašara lāʿiban | 18 | undici giocatori |
+| quando | -an | صَبَاحًا ṣabāḥan | 24 | di mattina |
+| come, quanto | -an | يَنَامُون كَثِيرًا yanāmūn kaṯīran | 35 | dormono molto |
+| dopo preposizione | -i | أَمَامَ دُكَّانِ الحَلْوَى amāma dukkāni l-ḥalwā | 28 | davanti al negozio di dolci |
+| secondo nome di una catena | -i | غَسَّالَةُ الجِيرَان ġassālatu l-jīrān | 29 | la lavatrice dei vicini |
+In «كَأَنَّهُ البَحْر ka'annahu l-baḥr» il caso in -a tocca al pronome attaccato «ـهُ», che sta al posto di un nome. Il corso scrive una desinenza solo dove si sente: dove la voce lega, per esempio davanti all'articolo o sul primo nome di una catena, e la -an con l'alif; -un e -in non sono ancora scritte. La n non la prendono i colori, come «حَمْرَاء ḥamrā'», molti nomi propri e alcuni plurali, come «أَصْدِقَاء aṣdiqā'».
+
+5. Ogni, tutti, alcuni, molto, poco (lezioni 22, 26, 31, 34)
+| Parola | Con | Esempio | Lezione | Italiano |
+| كُلّ kull | nome senza articolo: ogni | كُلّ يَوْم kull yawm | 31 | ogni giorno |
+| كُلّ kull | plurale con articolo: tutti | كُلُّ الزُّمَلَاء kullu z-zumalā' | 34 | tutti i colleghi |
+| كُلّ kull | singolare con dimostrativo: tutto | كُلّ هٰذِهِ الحَلْوَى kull hāḏihi l-ḥalwā | 34 | tutti questi dolci |
+| جَمِيع jamīʿ | possessivo: tutti loro | جَمِيعُهُمْ jamīʿuhum | 34 | tutti loro |
+| بَعْض baʿḍ | nome con articolo: alcuni | بَعْضُ الأَصْدِقَاء baʿḍu l-aṣdiqā' | 22 | alcuni amici |
+| كَثِير kaṯīr | con مِنَ: molto | كَثِير مِنَ السَّمَك kaṯīr mina s-samak | 26 | molto pesce |
+| قَلِيل qalīl | con مِنَ: poco | قَلِيل مِنَ الشَّاي qalīl mina š-šāy | 26 | un po' di tè |
+
+6. "Come" (lezioni 29, 32)
+| Parola | Davanti a | Esempio | Lezione | Italiano |
+| كَـ ka- | un nome | كَالمَلَاك ka l-malāk | 32 | come l'angelo |
+| مِثْلَ miṯla | un nome | مِثْلَ الرَّمْل miṯla r-raml | 32 | come la sabbia |
+| كَمَا kamā | un verbo | كَمَا قُلْتِ kamā qulti | 32 | come hai detto |
+| كَأَنَّ ka'anna | un nome o un pronome | كَأَنَّهُ البَحْر ka'annahu l-baḥr | 29 | sembra il mare |
+
+7. I nomi del verbo incontrati (lezioni 16, 23, 24, 27, 30)
+| Nome del verbo | Lezione | Verbo nel dialogo | Lezione | Italiano |
+| الطَّبْخ aṭ-ṭabẖ | 30 | طَبَخَ ṭabaẖa | 16 | cucinare |
+| غَسْل ġasl | 30 | غَسَلْتَ ġasalta | 16 | lavare |
+| وَضْع waḍʿ | 30 | تَضَع taḍaʿ | 30 | mettere |
+| التَّصْوِير at-taṣwīr | 23 | نُصَوِّرَ nuṣawwira | 23 | fotografare |
+| الانْتِظَار al-intiẓār | 30 | أَنْتَظِر antaẓir | 27 | aspettare |
+| الاتِّصَال al-ittiṣāl | 30 | أَتَّصِلَ attaṣila | 24 | telefonare |
+
+8. Uno preso dal mucchio (lezione 31).
+Il nome della specie è maschile singolare, e la ة ne toglie uno. Per contare c'è il plurale: «ثَلَاث تُفَّاحَات ṯalāṯ tuffāḥāt», tre mele.
+
+| Forma | Uso | Esempio | Lezione | Italiano |
+| تُفَّاح tuffāḥ | la specie | عِنْدِي تُفَّاح ʿindī tuffāḥ | 31 | ho delle mele |
+| تُفَّاحَة tuffāḥa | una sola | تُفَّاحَة وَاحِدَة tuffāḥa wāḥida | 31 | una mela sola |
+| تَمْر tamr | la specie | كِيلُو تَمْر kīlū tamr | 31 | un chilo di datteri |
+| تَمْرَة tamra | uno solo | تَمْرَة وَاحِدَة tamra wāḥida | 31 | un dattero solo |
+
+== 36 A2
+numeral: الدَّرْسُ السَّادِس وَالثَّلَاثُون
+numeral.pron.it: Ad-darsu s-sādis wa ṯ-ṯalāṯūn
+title: أَوَّلُ مَرَّة
+title.it: La prima volta
+
+voices: m f m f m f m f m
+dialogue:
+- صَبَاحَ الخَيْر! هَلْ أَنْتِ جَاهِزَة، يَا سَيِّدَتِي؟
+  pron: Ṣabāḥa l-ẖayr! Hal anti jāhiza, yā sayyidatī?
+  it: Buongiorno! È pronta, signora?
+- لَا أَعْرِف… أَنَا خَائِفَة قَلِيلًا. هٰذِهِ أَوَّلُ مَرَّة!
+  pron: Lā aʿrif… Anā ẖā'ifa qalīlan. Hāḏihi awwalu marra!
+  it: Non so... Sono un po' spaventata (spaventata poco). È la prima volta!
+- لَا تَخَافِي! الجَوّ جَمِيل، وَالرِّيح هَادِئَة.
+  pron: Lā taẖāfī! Al-jaww jamīl, wa r-rīḥ hādi'a.
+  it: Non abbia paura! Il tempo è bello (il-tempo bello), e il vento è calmo.
+- وَإِلَى أَيْنَ نَحْنُ ذَاهِبُون؟ إِلَى السَّمَاء؟
+  pron: Wa ilā ayna naḥnu ḏāhibūn? Ilā s-samā'?
+  it: E dove stiamo andando? Verso il cielo?
+- فَوْقَ النِّيل، ثُمَّ فَوْقَ المَعَابِدِ القَدِيمَة. الصُّعُود سَهْل، وَالنُّزُول… سَنَرَى!
+  pron: Fawqa n-Nīl, ṯumma fawqa l-maʿābidi l-qadīma. Aṣ-ṣuʿūd sahl, wa n-nuzūl… Sanarā!
+  it: Sopra il Nilo, poi sopra i templi antichi. La salita è facile, e la discesa... vedremo!
+- سَنَرَى؟ كَمْ مَرَّة طِرْتَ فِي هٰذَا البَالُون؟
+  pron: Sanarā? Kam marra ṭirta fī hāḏā l-bālūn?
+  it: Vedremo? Quante volte ha volato con questa mongolfiera?
+- أَنَا؟ هٰذِهِ المَرَّةُ الثَّانِيَة.
+  pron: Anā? Hāḏihi l-marratu ṯ-ṯāniya.
+  it: Io? Questa è la seconda volta.
+- الثَّانِيَة فَقَطْ؟ وَالمَرَّةُ الأُولَى؟ كَيْفَ كَانَتْ؟
+  pron: Aṯ-ṯāniya faqaṭ? Wa l-marratu l-ūlā? Kayfa kānat?
+  it: Solo la seconda? E la prima? Com'è stata?
+- كَانَتْ مُمْتَازَة، يَا سَيِّدَتِي: كَانَ الأُسْتَاذ جَالِسًا بِجَانِبِي!
+  pron: Kānat mumtāza, yā sayyidatī: kāna l-ustāḏ jālisan bi jānibī!
+  it: È stata magnifica, signora: l'istruttore era seduto accanto a me!
+
+sounds.it:
+1. «صُعُود ṣuʿūd» e «نُزُول nuzūl»: la ū dell'ultima sillaba è lunga e prende l'accento. Tienila per due tempi e non spostare l'accento sulla prima sillaba.
+2. «ذَاهِبُون ḏāhibūn» e «نُزُول nuzūl»: due suoni diversi. La ḏ si dice con la punta della lingua tra i denti, con la voce che vibra; la z invece è la s di "rosa" detta al Nord, mai la z di "zio".
+
+notes.it:
+1. «جَاهِزَة jāhiza», pronta: è un participio, la forma del verbo che dice chi sta facendo una cosa o sta per farla. Si usa come un aggettivo, accordato con chi è: con «أَنْتِ anti» (battuta 1) è femminile; in «نَحْنُ ذَاهِبُون naḥnu ḏāhibūn», stiamo andando (battuta 4), è maschile plurale. Il participio non dice il tempo: per dire "era" si mette prima «كَانَ kāna».
+2. «أَوَّلُ مَرَّة awwalu marra», la prima volta: l'ordinale sta davanti al nome, senza articolo, e non cambia (battuta 2). Dopo il nome, con l'articolo, si accorda come un aggettivo: «المَرَّةُ الأُولَى al-marratu l-ūlā», la prima volta della battuta 8. Allo stesso modo, davanti al nome, «آخِر āẖir» vuol dire ultimo: «آخِر مَرَّة āẖir marra», l'ultima volta. Dopo il nome si dice invece «الأَخِير al-aẖīr»: «المَرَّةُ الأَخِيرَة al-marratu l-aẖīra».
+3. «الرِّيح ar-rīḥ», il vento (plurale «رِيَاح riyāḥ»), è femminile senza ة: per questo l'aggettivo è «هَادِئَة hādi'a» (battuta 3). Lo sono anche «شَمْس šams» (lezione 1), «أَرْض arḍ» (lezione 32), «نَار nār» (lezione 30) e «يَد yad», mano (lezione 11): si imparano una per una.
+4. «الصُّعُود aṣ-ṣuʿūd», la salita, e «النُّزُول an-nuzūl», la discesa, sono nomi del verbo: dicono l'azione, come "salire" e "scendere", e hanno una ū lunga. Così anche «دُخُول duẖūl», entrare, e «خُرُوج ẖurūj», uscire. Radici: ص ع د (ṣ ʿ d), come in «المِصْعَد al-miṣʿad», l'ascensore (lezione 17); ن ز ل (n z l), come in «انْزِلِي inzilī», scenda (lezione 17).
+5. «المَعَابِدِ القَدِيمَة al-maʿābidi l-qadīma», i templi antichi: «مَعْبَد maʿbad», tempio, ha il plurale «مَعَابِد maʿābid», e le cose al plurale vogliono l'aggettivo femminile singolare. «قَدِيم qadīm», antico, vecchio, si dice delle cose; di una persona anziana si dice «كَبِير فِي السِّنّ kabīr fī s-sinn», grande di età.
+6. «سَنَرَى sanarā», vedremo: il futuro si fa con «سَـ» davanti al presente, come «سَأَمْشِي sa'amšī», camminerò, della lezione 34. Qui la persona è "noi".
+7. «طِرْتَ ṭirta», hai volato: è il passato di «طَارَ ṭāra», volare, al presente «يَطِير yaṭīr». La persona è «أَنْتَ anta», che in arabo si usa con tutti: a uno sconosciuto in italiano si dice Lei, "ha volato". La vocale breve in mezzo è i; in «قُلْتُ qultu», ho detto (lezione 34), è u: la regola la vedremo più avanti.
+8. «كَانَ الأُسْتَاذ جَالِسًا بِجَانِبِي kāna l-ustāḏ jālisan bi jānibī»: «كَانَ kāna» mette al passato il participio «جَالِس jālis», seduto, della stessa radice di «اجْلِسْ ijlis», siediti (lezione 11); dopo «كَانَ» prende la -an. «بِجَانِبِي bi jānibī», accanto a me, è "al mio lato": «جَانِب jānib», lato, plurale «جَوَانِب jawānib».
+
+ex1:
+- أَنَا جَاهِز، وَالجَوّ جَمِيل.
+  pron: Anā jāhiz, wa l-jaww jamīl.
+  it: Io sono pronto, e il tempo è bello.
+- هُوَ نَائِم فِي البَيْتِ الآن.
+  pron: Huwa nā'im fī l-bayti l-ān.
+  it: Lui dorme in casa adesso.
+- نَحْنُ ذَاهِبُون إِلَى السُّوقِ الآن.
+  pron: Naḥnu ḏāhibūn ilā s-sūqi l-ān.
+  it: Stiamo andando al mercato adesso.
+- هٰذَا أَوَّلُ يَوْم لِي.
+  pron: Hāḏā awwalu yawm lī.
+  it: È il mio primo giorno.
+- الرِّيح بَارِدَة جِدًّا هُنَا.
+  pron: Ar-rīḥ bārida jiddan hunā.
+  it: Qui il vento è molto freddo.
+
+ex2:
+- هِيَ [جَاهِزَة]، وَالسَّمَاء جَمِيلَة.
+  pron: Hiya jāhiza, wa s-samā' jamīla.
+  it: Lei è pronta, e il cielo è bello.
+- هَلْ أَنْتَ [خَائِف] جِدًّا؟
+  pron: Hal anta ẖā'if jiddan?
+  it: Ha molta paura?
+- هٰذَا البَيْت [قَدِيم] جِدًّا.
+  pron: Hāḏā l-bayt qadīm jiddan.
+  it: Questa casa è molto vecchia.
+- أَنَا [ذَاهِب] إِلَى البَيْتِ اليَوْم.
+  pron: Anā ḏāhib ilā l-bayti l-yawm.
+  it: Sto andando a casa oggi.
+- [سَنَرَى] المَعَابِدَ القَدِيمَة غَدًا.
+  pron: Sanarā l-maʿābida l-qadīma ġadan.
+  it: Domani vedremo i templi antichi.
+
+culture.it:
+A Luxor i palloni ad aria calda si alzano all'alba dalla riva occidentale del Nilo, la riva della Valle dei Re e di molti templi antichi. Un pallone non ha volante: il pilota decide solo se salire o scendere, scaldando l'aria con una fiamma, e per il resto va dove lo porta il vento. Per questo si parte presto: finché il sole non ha scaldato la terra, l'aria è più calma e il volo più sicuro.
+
+== 37 A2
+numeral: الدَّرْسُ السَّابِع وَالثَّلَاثُون
+numeral.pron.it: Ad-darsu s-sābiʿ wa ṯ-ṯalāṯūn
+title: هَلْ سَمِعْتَ الخَبَر؟
+title.it: Ha sentito la notizia?
+
+voices: f m f m f m f m f m
+dialogue:
+- هَلْ سَمِعْتَ الخَبَر؟ سَيَأْتِي اليَوْم مُوَظَّف جَدِيد إِلَى مَكْتَبِنَا.
+  pron: Hal samiʿta l-ẖabar? Saya'tī l-yawm muwaẓẓaf jadīd ilā maktabinā.
+  it: Ha sentito la notizia? Oggi arriverà un nuovo impiegato nel nostro ufficio.
+- نَعَمْ، سَمِعْتُ أَنَّ اسْمَهُ مَاجِد.
+  pron: Naʿam, samiʿtu anna smahu Mājid.
+  it: Sì, ho sentito che si chiama Majid.
+- نَعَمْ، وَيَقُولُون إِنَّهُ ابْنُ المُدِير!
+  pron: Naʿam, wa yaqūlūn innahu bnu l-mudīr!
+  it: Sì, e dicono che è il figlio del direttore!
+- حَقًّا؟ مَنْ قَالَ لَك ذٰلِكَ؟
+  pron: Ḥaqqan? Man qāla lak ḏālika?
+  it: Davvero? Chi Gliel'ha detto (chi ha-detto a-Lei ciò)?
+- كُلُّ الزُّمَلَاء! وَأَظُنّ أَنَّهُ لَا يَعْرِف شَيْئًا عَنِ العَمَل.
+  pron: Kullu z-zumalā'! Wa aẓunn annahu lā yaʿrif šay'an ʿani l-ʿamal.
+  it: Tutti i colleghi! E penso che non sappia niente sul lavoro.
+- وَلٰكِنَّنِي أَعْرِف أَنَّهُ دَرَسَ فِي الجَامِعَة خَمْسَ سَنَوَات.
+  pron: Wa lākinnanī aʿrif annahu darasa fī l-jāmiʿa ẖamsa sanawāt.
+  it: Ma io so che ha studiato all'università per cinque anni.
+- وَيَقُولُون إِنَّهُ كَسْلَان وَإِنَّهُ يَأْكُل كَثِيرًا.
+  pron: Wa yaqūlūn innahu kaslān wa innahu ya'kul kaṯīran.
+  it: E dicono che è pigro e che mangia molto.
+- هٰذَا غَيْر صَحِيح أَبَدًا: أَنَا آكُل قَلِيلًا!
+  pron: Hāḏā ġayr ṣaḥīḥ abadan: anā ākul qalīlan!
+  it: Non è vero per niente: io mangio poco!
+- أَنْتَ؟… عَفْوًا، مَا اسْمُك؟
+  pron: Anta?… ʿAfwan, mā smuk?
+  it: Lei? Scusi, come si chiama?
+- مَاجِد. تَشَرَّفْنَا!
+  pron: Mājid. Tašarrafnā!
+  it: Majid. Piacere!
+
+sounds.it:
+1. «أَنَّ anna» e «إِنَّ inna»: la nn doppia si tiene a lungo, come in "anno". Con una n sola, «أَنْ an» è un'altra parola, che vuole il verbo dopo.
+2. «أَظُنّ aẓunn»: la ẓ è la ḏ scura: la punta della lingua tra i denti, e la voce più cupa. La nn finale è doppia, tenuta come nel punto 1.
+
+notes.it:
+1. «الخَبَر al-ẖabar», la notizia, ha il plurale «أَخْبَار aẖbār». Con l'articolo, «الأَخْبَار al-aẖbār» è anche il telegiornale, come quando in italiano diciamo "le notizie". «سَيَأْتِي saya'tī», arriverà, è il futuro di «أَتَى atā», «يَأْتِي ya'tī» (venire).
+2. «مُوَظَّف muwaẓẓaf», impiegato, con il plurale «مُوَظَّفُون muwaẓẓafūn», viene dalla radice و ظ ف (w ẓ f), la stessa di «وَظِيفَة waẓīfa», impiego. Dalla radice د ر س (d r s) viene «دَرَسَ darasa», «يَدْرُس yadrus» (studiare), che incontri alla battuta 6: hanno la stessa radice «دَرْس dars», lezione, «مَدْرَسَة madrasa», scuola, e «مُدَرِّس mudarris», insegnante.
+3. «أَنَّ anna», che: va dopo i verbi di sentire, sapere e pensare, e subito dopo vuole un nome o un pronome attaccato, mai un verbo: «سَمِعْتُ أَنَّ اسْمَهُ samiʿtu anna smahu» (battuta 2), «أَنَّهُ دَرَسَ annahu darasa» (battuta 6). Come dopo «لٰكِنَّ lākinna» (lezione 19) e «كَأَنَّ ka'anna» (lezione 29), il nome prende la -a. Da non confondere con «أَنْ» (lezione 12), che vuole il verbo in -a: «أُرِيد أَنْ يَدْرُسَ urīd an yadrusa», voglio che studi, contro «أَعْرِف أَنَّهُ يَدْرُس aʿrif annahu yadrus», so che studia.
+4. «يَقُولُون yaqūlūn», dicono, si dice: è il presente plurale di «قَالَ qāla» (lezione 28). Dopo "dire" il "che" è «إِنَّ inna», non «أَنَّ»: «يَقُولُون إِنَّهُ ابْنُ المُدِير yaqūlūn innahu bnu l-mudīr» (battuta 3). In principio di frase «إِنَّ» vuol dire "davvero" e spesso non si traduce.
+5. «أَظُنّ aẓunn», penso: dal verbo «ظَنَّ ẓanna», «يَظُنّ yaẓunn» (pensare, credere), che vuole «أَنَّ anna» come «أَعْرِف aʿrif». «عَنِ العَمَل ʿani l-ʿamal», sul lavoro (plurale «أَعْمَال aʿmāl»): «عَنْ ʿan» vuol dire su, a proposito di, e davanti all'articolo prende la -i.
+6. «خَمْسَ سَنَوَات ẖamsa sanawāt», per cinque anni: la durata si dice senza "per", e il numero prende la -a dell'oggetto. Il plurale di «سَنَة sana», anno, è «سَنَوَات sanawāt»; davanti a un nome femminile il numero non ha la ة.
+7. «كَسْلَان kaslān», pigro: ha la forma di «تَعْبَان taʿbān», stanco (lezione 12), e come lui non prende la -an.
+8. «غَيْر صَحِيح ġayr ṣaḥīḥ», non vero: «غَيْر» davanti a un aggettivo vuol dire non, e «صَحِيح» è vero, giusto (lezione 18). «أَبَدًا abadan», mai (lezione 33), qui vuol dire per niente.
+
+ex1:
+- أَظُنّ أَنَّهُ نَائِم فِي البَيْت.
+  pron: Aẓunn annahu nā'im fī l-bayt.
+  it: Penso che stia dormendo in casa.
+- أَعْرِف أَنَّهُ مُوَظَّف كَسْلَان.
+  pron: Aʿrif annahu muwaẓẓaf kaslān.
+  it: So che è un impiegato pigro.
+- قَالَ إِنَّهُ تَعْبَان جِدًّا.
+  pron: Qāla innahu taʿbān jiddan.
+  it: Ha detto che è molto stanco.
+- هَلْ تَظُنّ أَنَّهُ جَاهِز؟
+  pron: Hal taẓunn annahu jāhiz?
+  it: Pensa che sia pronto?
+- سَمِعْتُ أَنَّ المُدِير فِي المَكْتَب.
+  pron: Samiʿtu anna l-mudīr fī l-maktab.
+  it: Ho sentito che il direttore è in ufficio.
+
+ex2:
+- أَظُنّ [أَنَّهُ] كَسْلَان جِدًّا.
+  pron: Aẓunn annahu kaslān jiddan.
+  it: Penso che sia molto pigro.
+- هٰذَا الخَبَر [غَيْر] صَحِيح.
+  pron: Hāḏā l-ẖabar ġayr ṣaḥīḥ.
+  it: Questa notizia non è vera.
+- يَقُولُون [إِنَّهُ] مُوَظَّف جَدِيد.
+  pron: Yaqūlūn innahu muwaẓẓaf jadīd.
+  it: Dicono che è un nuovo impiegato.
+- هَلْ سَمِعْتَ [الأَخْبَارَ] اليَوْم؟
+  pron: Hal samiʿta l-aẖbāra l-yawm?
+  it: Oggi ha sentito le notizie?
+- هٰذَا الكِتَاب عَنِ [العَمَل].
+  pron: Hāḏā l-kitāb ʿani l-ʿamal.
+  it: Questo libro è sul lavoro.
+
+== 38 A2
+numeral: الدَّرْسُ الثَّامِن وَالثَّلَاثُون
+numeral.pron.it: Ad-darsu ṯ-ṯāmin wa ṯ-ṯalāṯūn
+title: أَقْدَمُ شَيْء فِي الدُّكَّان
+title.it: La cosa più antica del negozio
+
+voices: m f m f m f m f m
+dialogue:
+- تَفَضَّلِي! عِنْدِي أَجْمَلُ الأَشْيَاء فِي السُّوق.
+  pron: Tafaḍḍalī! ʿIndī ajmalu l-ašyā' fī s-sūq.
+  it: Prego, si accomodi! Ho le cose più belle del mercato.
+- زُرْتُ دَكَاكِين كَثِيرَة، وَأُرِيد شَيْئًا قَدِيمًا جِدًّا.
+  pron: Zurtu dakākīn kaṯīra, wa urīd šay'an qadīman jiddan.
+  it: Ho visitato molti negozi, e voglio qualcosa di molto antico.
+- هٰذَا أَقْدَمُ دُكَّان فِي الشَّارِع، وَهٰذِهِ السَّاعَة أَقْدَمُ شَيْء فِي الدُّكَّان!
+  pron: Hāḏā aqdamu dukkān fī š-šāriʿ, wa hāḏihi s-sāʿa aqdamu šay' fī d-dukkān!
+  it: Questo è il negozio più antico della via, e quest'orologio è la cosa più antica del negozio!
+- جَمِيلَة! مِنْ أَيْنَ هِيَ؟ وَبِكَمْ؟
+  pron: Jamīla! Min ayna hiya? Wa bikam?
+  it: Bello! Da dove viene? E quanto costa (con quanto)?
+- بِأَلْفِ جُنَيْه فَقَطْ. كَانَتْ لِلمَلِكَة كِلْيُوبَاتْرَا.
+  pron: Bi alfi junayh faqaṭ. Kānat li l-malika Kilyūbātrā.
+  it: Solo mille lire egiziane. Apparteneva alla regina Cleopatra.
+- هَلْ قُلْتَ: كِلْيُوبَاتْرَا؟
+  pron: Hal qulta: Kilyūbātrā?
+  it: Ha detto: Cleopatra?
+- نَعَمْ، يَا سَيِّدَتِي. وَكَانَتِ السَّاعَة مَعَهَا كُلّ يَوْم.
+  pron: Naʿam, yā sayyidatī. Wa kānati s-sāʿa maʿahā kull yawm.
+  it: Sì, signora. E l'orologio stava con lei ogni giorno.
+- وَلٰكِنَّهَا سَاعَة إِلِكْتُرُونِيَّة، وَفِيهَا رَادِيُو!
+  pron: Wa lākinnahā sāʿa ilikturūniyya, wa fīhā rādiyū!
+  it: Ma è un orologio elettronico, e c'è dentro una radio!
+- طَبْعًا! كِلْيُوبَاتْرَا كَانَتْ أَغْنَى مَلِكَة فِي العَالَم!
+  pron: Ṭabʿan! Kilyūbātrā kānat aġnā malika fī l-ʿālam!
+  it: Certo! Cleopatra era la regina più ricca del mondo!
+
+sounds.it:
+1. «أَقْدَم aqdam», «أَجْمَل ajmal»: la sillaba iniziale comincia con la hamza, un colpo di gola prima della a. Non saltarla: è la prima lettera del superlativo.
+2. «كِلْيُوبَاتْرَا Kilyūbātrā»: l'arabo non ha la p, e la p del nome diventa b. La ā finale è lunga: tienila per due tempi.
+
+notes.it:
+1. «أَجْمَلُ ajmalu» e «أَقْدَمُ aqdamu», il più bello e il più antico: il superlativo ha la stessa forma per tutti gli aggettivi brevi, con «أَ a» davanti e una seconda a: «جَمِيل jamīl» (lezione 1) diventa «أَجْمَل», «قَدِيم qadīm» (lezione 36) diventa «أَقْدَم». Sta davanti al nome e non cambia: con un singolare senza articolo, «أَقْدَمُ دُكَّان aqdamu dukkān», il negozio più antico (battuta 3); con un plurale con l'articolo, «أَجْمَلُ الأَشْيَاء ajmalu l-ašyā'», le cose più belle (battuta 1).
+2. «زُرْتُ zurtu», ho visitato: è il passato di «زَارَ zāra». Come «قَالَ qāla» (lezione 28), ha la vocale lunga per lui, lei e loro; davanti a una desinenza che comincia con consonante la vocale si accorcia. È u in «زُرْتُ» e in «قُلْتَ qulta», hai detto (battuta 6); è i in «بِعْتُ biʿtu», ho venduto, «طِرْتَ ṭirta» (lezione 36) e «نِمْتُ nimtu», ho dormito. «دُكَّان dukkān», negozio, ha il plurale «دَكَاكِين dakākīn» (battuta 2).
+3. «قَدِيمًا qadīman», antico: radice ق د م (q d m), la stessa di «قَدَم qadam», piede (lezione 33): una radice, due famiglie di parole.
+4. «السَّاعَة as-sāʿa», l'orologio: è la stessa parola che vuol dire ora, come in «فِي السَّاعَةِ الثَّامِنَة fī s-sāʿati ṯ-ṯāmina», alle otto (lezione 18).
+5. «بِكَمْ؟ Bikam?», quanto costa?: «بِـ» sta davanti al prezzo, come in «بِأَلْفِ جُنَيْه bi alfi junayh», per mille lire (battuta 5). Il plurale di «جُنَيْه junayh», lira egiziana, è «جُنَيْهَات junayhāt». Ogni paese ha la sua moneta: «دِينَار dīnār» in Giordania, Tunisia e Kuwait, «دِرْهَم dirham» in Marocco e negli Emirati, «رِيَال riyāl» in Oman e in Qatar. Dalla radice ب ي ع (b y ʿ) vengono «بَاعَ bāʿa», «يَبِيع yabīʿ» (vendere) e «بَائِع bā'iʿ», venditore.
+6. «فِيهَا رَادِيُو fīhā rādiyū», c'è dentro una radio: «فِيهَا fīhā» è "in essa", e così l'arabo dice che una cosa ne contiene un'altra.
+7. «أَغْنَى مَلِكَة aġnā malika», la regina più ricca: è il superlativo di «غَنِيّ ġaniyy», ricco (plurale «أَغْنِيَاء aġniyā'»). «مَلِكَة malika», regina, ha il plurale «مَلِكَات malikāt». Con «كَانَتْ kānat» la frase è al passato.
+
+ex1:
+- هٰذَا أَجْمَلُ بَيْت فِي الشَّارِع.
+  pron: Hāḏā ajmalu bayt fī š-šāriʿ.
+  it: Questa è la casa più bella della via.
+- زُرْتُ بَيْتَ جَدِّي أَمْسِ.
+  pron: Zurtu bayta jaddī amsi.
+  it: Ieri ho visitato la casa di mio nonno.
+- هَلْ قُلْتَ شَيْئًا لِلمُدِير؟
+  pron: Hal qulta šay'an li l-mudīr?
+  it: Ha detto qualcosa al direttore?
+- هٰذِهِ السَّاعَة قَدِيمَة جِدًّا.
+  pron: Hāḏihi s-sāʿa qadīma jiddan.
+  it: Quest'orologio è molto antico.
+- أَنَا قُلْتُ ذٰلِكَ أَمْسِ.
+  pron: Anā qultu ḏālika amsi.
+  it: Ieri l'ho detto io.
+
+ex2:
+- [بِكَمْ] هٰذِهِ السَّاعَةُ القَدِيمَة؟
+  pron: Bikam hāḏihi s-sāʿatu l-qadīma?
+  it: Quanto costa questo orologio antico?
+- هٰذَا الكِتَاب بِخَمْسَةِ [جُنَيْهَات].
+  pron: Hāḏā l-kitāb bi ẖamsati junayhāt.
+  it: Questo libro costa cinque lire egiziane.
+- هِيَ [مَلِكَة] غَنِيَّة جِدًّا.
+  pron: Hiya malika ġaniyya jiddan.
+  it: È una regina molto ricca.
+- هٰذَا [أَقْدَمُ] مَطْعَم فِي الشَّارِع.
+  pron: Hāḏā aqdamu maṭʿam fī š-šāriʿ.
+  it: Questo è il ristorante più antico della via.
+- هُوَ [زَارَ] السُّوق أَمْسِ.
+  pron: Huwa zāra s-sūq amsi.
+  it: Ieri lui ha visitato il mercato.
+
+culture.it:
+Il Khan el-Khalili è il grande mercato della città vecchia del Cairo: un labirinto di vicoli e di botteghe che risale al quattordicesimo secolo. Qui spesso il prezzo non è scritto sul cartellino: si discute. Si parte da una cifra alta, si risponde con una più bassa, e si va avanti a lungo, con pazienza e spesso con un sorriso. In Egitto la moneta si chiama «جُنَيْه junayh», la lira egiziana: è questo il nome che sentirai al banco.
+
+== 39 A2
+numeral: الدَّرْسُ التَّاسِع وَالثَّلَاثُون
+numeral.pron.it: Ad-darsu t-tāsiʿ wa ṯ-ṯalāṯūn
+title: أَيْنَ الوَلَدَان؟
+title.it: Dove sono i due bambini?
+
+voices: f m f m f m f m f m f m
+dialogue:
+- كَيْفَ الحَال فِي البَيْت؟ أَيْنَ الوَلَدَان؟
+  pron: Kayfa l-ḥāl fī l-bayt? Ayna l-waladān?
+  it: Come va a casa? Dove sono i due bambini?
+- كُلّ شَيْء بِخَيْر. هُمَا فِي غُرْفَتِهِمَا.
+  pron: Kull šay' bi ẖayr. Humā fī ġurfatihimā.
+  it: Tutto bene (tutto con bene). Loro due sono nella loro stanza.
+- هَلْ أَكَلَا؟
+  pron: Hal akalā?
+  it: Hanno mangiato?
+- نَعَمْ، أَكَلَا، وَشَرِبَا الحَلِيب، ثُمَّ غَسَلَا أَيْدِيَهُمَا.
+  pron: Naʿam, akalā, wa šaribā l-ḥalīb, ṯumma ġasalā aydiyahumā.
+  it: Sì, hanno mangiato, hanno bevuto il latte e poi si sono lavati le mani.
+- وَمَاذَا يَفْعَلَانِ الآن؟ هَلْ يَنَامَان؟
+  pron: Wa māḏā yafʿalāni l-ān? Hal yanāmān?
+  it: E che cosa fanno adesso? Dormono?
+- لَا، يَلْعَبَان.
+  pron: Lā, yalʿabān.
+  it: No, giocano.
+- غَرِيب، أَنَا لَا أَسْمَعُهُمَا! هُمَا دَائِمًا يَصْرُخَان.
+  pron: Ġarīb, anā lā asmaʿuhumā! Humā dā'iman yaṣruẖān.
+  it: Strano, non li sento! Gridano sempre.
+- أَنَا أَيْضًا لَا أَسْمَعُهُمَا. الهُدُوء جَمِيل!
+  pron: Anā ayḍan lā asmaʿuhumā. Al-hudū' jamīl!
+  it: Nemmeno io li sento. Che bella pace!
+- الهُدُوء مَعَ طِفْلَيْن؟ يَا حَبِيبِي، اذْهَبْ وَانْظُرْ!
+  pron: Al-hudū' maʿa ṭiflayn? Yā ḥabībī, iḏhab wa nẓur!
+  it: La pace con due bambini? Amore mio, vai a guardare!
+- آه… هُمَا يَرْسُمَان.
+  pron: Āh… Humā yarsumān.
+  it: Ah... stanno disegnando.
+- هٰذَا جَمِيل! وَمَاذَا يَرْسُمَان؟
+  pron: Hāḏā jamīl! Wa māḏā yarsumān?
+  it: Che bello! E che cosa disegnano?
+- بَحْرًا كَبِيرًا أَزْرَق… عَلَى الحَائِط، وَعَلَى البَاب، وَعَلَى جَدِّهِمَا!
+  pron: Baḥran kabīran azraq… ʿAlā l-ḥā'iṭ, wa ʿalā l-bāb, wa ʿalā jaddihimā!
+  it: Un grande mare blu... sul muro, sulla porta e sul nonno!
+
+sounds.it:
+1. «يَنَامَان yanāmān», «يَلْعَبَان yalʿabān»: l'accento cade sulla -ān finale, lunga. Tienila per due tempi: è la desinenza che dice "in due".
+2. «هُمَا humā» e «غُرْفَتِهِمَا ġurfatihimā»: la h si sente sempre, come un soffio, anche tra due vocali. Non saltarla.
+
+notes.it:
+1. «الوَلَدَان al-waladān», i due bambini: è il duale di «وَلَد walad», ragazzo o figlio, e si usa sempre quando sono due, persone o cose. Come soggetto la desinenza è -ān; dopo una preposizione, o come oggetto, è -ayn: «وَلَدَيْن waladayn». Anche l'aggettivo va al duale: «طِفْلَان صَغِيرَان ṭiflān ṣaġīrān», due bambini piccoli. Per "noi due" non c'è una forma: si dice «نَحْنُ».
+2. «هُمَا humā», loro due: è il pronome del duale. Attaccato a un nome o a un verbo diventa «ـهُمَا»: «غُرْفَتِهِمَا ġurfatihimā» (battuta 2), la loro stanza, «أَسْمَعُهُمَا asmaʿuhumā», li sento, e «أَيْدِيَهُمَا aydiyahumā» (battuta 4), le loro mani, dal plurale di «يَد yad», mano. «كُلّ شَيْء بِخَيْر kull šay' bi ẖayr» vuol dire tutto bene, con «بِخَيْر bi ẖayr» come nella lezione 1.
+3. «أَكَلَا akalā», hanno mangiato; «شَرِبَا šaribā», hanno bevuto; «غَسَلَا ġasalā», hanno lavato: il passato di loro due finisce in -ā. Lui fa «أَكَلَ akala» con la -a, loro due con la -ā lunga.
+4. «يَنَامَان yanāmān» e «يَلْعَبَان yalʿabān», dormono e giocano: il presente del duale finisce in -ān, e davanti all'articolo prende la -i, come in «يَفْعَلَانِ الآن yafʿalāni l-ān» (battuta 5). Per "voi due" c'è «أَنْتُمَا antumā», con «تَلْعَبَان talʿabān», giocate. Se il verbo viene prima del soggetto resta al singolare: «يَلْعَبُ الوَلَدَان yalʿabu l-waladān», i due bambini giocano.
+5. «يَصْرُخَان yaṣruẖān», gridano: è il duale di «يَصْرُخ yaṣruẖ», da «صَرَخَ ṣaraẖa» (gridare).
+6. Radici: «الهُدُوء al-hudū'», la calma (battuta 8), viene da ه د ء (h d '), come «هَادِئ hādi'», calmo (lezione 8). «يَرْسُمَان yarsumān», disegnano (battuta 10), viene da ر س م (r s m): «رَسَمَ rasama», disegnare, «رَسْم rasm», disegno, e «رَسَّام rassām», pittore.
+7. «طِفْلَيْن ṭiflayn», due bambini piccoli: il singolare è «طِفْل ṭifl», il plurale «أَطْفَال aṭfāl». Dopo «مَعَ maʿa» (battuta 9) il duale finisce in -ayn.
+8. «بَحْرًا baḥran», un mare: è l'oggetto di un verbo che non si ripete. La domanda è «مَاذَا يَرْسُمَان؟ Māḏā yarsumān?» (battuta 11), e la risposta prende la -an come se il verbo ci fosse. «عَلَى الحَائِط ʿalā l-ḥā'iṭ», sul muro: «حَائِط ḥā'iṭ» ha il plurale «حِيطَان ḥīṭān».
+
+ex1:
+- الوَلَدَان يَلْعَبَان فِي الحَدِيقَة.
+  pron: Al-waladān yalʿabān fī l-ḥadīqa.
+  it: I due bambini giocano in giardino.
+- هُمَا يَكْتُبَانِ الآن فِي المَكْتَب.
+  pron: Humā yaktubāni l-ān fī l-maktab.
+  it: Loro due scrivono adesso in ufficio.
+- أَنَا فِي البَيْت مَعَ طِفْلَيْن صَغِيرَيْن.
+  pron: Anā fī l-bayt maʿa ṭiflayn ṣaġīrayn.
+  it: Sono in casa con due bambini piccoli.
+- أَكَلَا الخُبْز فِي المَطْبَخ.
+  pron: Akalā l-ẖubz fī l-maṭbaẖ.
+  it: Loro due hanno mangiato il pane in cucina.
+- هَلْ يَشْرَبَانِ الحَلِيب فِي المَطْبَخ؟
+  pron: Hal yašrabāni l-ḥalīb fī l-maṭbaẖ?
+  it: Loro due bevono il latte in cucina?
+
+ex2:
+- الوَلَدَان [يَنَامَانِ] الآن فِي البَيْت.
+  pron: Al-waladān yanāmāni l-ān fī l-bayt.
+  it: I due bambini dormono adesso in casa.
+- هُمَا [صَرَخَا] كَثِيرًا فِي الحَدِيقَة.
+  pron: Humā ṣaraẖā kaṯīran fī l-ḥadīqa.
+  it: Loro due hanno gridato molto in giardino.
+- هُنَاكَ طِفْلَان [صَغِيرَان] فِي الحَدِيقَة.
+  pron: Hunāka ṭiflān ṣaġīrān fī l-ḥadīqa.
+  it: Ci sono due bambini piccoli in giardino.
+- هٰذَا [حَائِط] كَبِير جِدًّا.
+  pron: Hāḏā ḥā'iṭ kabīr jiddan.
+  it: Questo è un muro molto grande.
+- هَلْ [تَلْعَبَان] فِي الحَدِيقَة؟
+  pron: Hal talʿabān fī l-ḥadīqa?
+  it: Voi due giocate in giardino?
+
+== 40 A2
+numeral: الدَّرْسُ الأَرْبَعُون
+numeral.pron.it: Ad-darsu l-arbaʿūn
+title: مَا رَأْيُك؟
+title.it: Che ne dici?
+
+voices: f m f m f m f m f
+dialogue:
+- اليَوْم عُطْلَة! مَا رَأْيُك لَوْ ذَهَبْنَا إِلَى البَحْر؟
+  pron: Al-yawm ʿuṭla! Mā ra'yuk law ḏahabnā ilā l-baḥr?
+  it: Oggi è giorno libero! Che ne dici (qual è la tua opinione) se andassimo al mare?
+- البَحْر بَارِد فِي هٰذَا الشَّهْر.
+  pron: Al-baḥr bārid fī hāḏā š-šahr.
+  it: Il mare è freddo in questo mese.
+- وَلَوْ ذَهَبْنَا إِلَى الجَبَل؟ نَمْشِي، وَنَتَنَفَّسُ الهَوَاءَ النَّقِيّ…
+  pron: Wa law ḏahabnā ilā l-jabal? Namšī, wa natanaffasu l-hawā'a n-naqiyy…
+  it: E se andassimo in montagna? Camminiamo e respiriamo l'aria pura...
+- الجَبَل بَعِيد، وَالطَّرِيق طَوِيل.
+  pron: Al-jabal baʿīd, wa ṭ-ṭarīq ṭawīl.
+  it: La montagna è lontana, e la strada è lunga.
+- وَلَوْ زُرْنَا أُمَّك؟
+  pron: Wa law zurnā ummak?
+  it: E se andassimo a trovare tua madre?
+- زُرْنَاهَا يَوْمَ الأَحَد. وَهِيَ تَتَكَلَّم كَثِيرًا.
+  pron: Zurnāhā yawma l-aḥad. Wa hiya tatakallam kaṯīran.
+  it: Siamo andati da lei domenica. E lei parla molto.
+- طَيِّب. وَلَوْ ذَهَبْنَا إِلَى المَدِينَةِ القَدِيمَة مَشْيًا، وَأَكَلْنَا السَّمَك؟
+  pron: Ṭayyib. Wa law ḏahabnā ilā l-madīnati l-qadīma mašyan, wa akalnā s-samak?
+  it: Va bene. E se andassimo a piedi nella città vecchia, e mangiassimo il pesce?
+- وَلَوْ بَقِينَا فِي البَيْت؟ هُنَا كُلّ شَيْء مُمْتَاز: التِّلِفِزْيُون، وَالشَّاي، وَأَنْتِ!
+  pron: Wa law baqīnā fī l-bayt? Hunā kull šay' mumtāz: at-tilifizyūn, wa š-šāy, wa anti!
+  it: E se restassimo in casa? Qui è tutto ottimo: la televisione, il tè e tu!
+- مُمْتَاز! أَنْتَ مَعَ التِّلِفِزْيُون وَالشَّاي، وَأَنَا فِي البَحْر. إِلَى اللِّقَاء!
+  pron: Mumtāz! Anta maʿa t-tilifizyūn wa š-šāy, wa anā fī l-baḥr. Ilā l-liqā'!
+  it: Ottimo! Tu con la televisione e il tè, e io al mare. Arrivederci!
+
+sounds.it:
+1. «رَأْيُك ra'yuk»: la hamza davanti alla y è un colpo di gola: la sillaba si chiude di colpo, e poi viene la y. Non dirla come una i sola.
+2. «لَوْ law»: il dittongo aw è quello di "auto", e alla fine le labbra si arrotondano.
+
+notes.it:
+1. «عُطْلَة ʿuṭla», giorno libero, vacanza: il plurale è «عُطَل ʿuṭal». «مَا رَأْيُك؟ Mā ra'yuk?» è "qual è la tua opinione?", cioè "che ne dici?", e si chiede di tutto.
+2. «لَوْ ذَهَبْنَا law ḏahabnā», se andassimo (battuta 1): per proporre si usa «لَوْ law», se, con il passato, anche da solo, come in «وَلَوْ ذَهَبْنَا wa law ḏahabnā», e se andassimo. Il passato qui non parla di ieri. Il "se" dei fatti immaginati lo vedremo più avanti (lezione 69).
+3. Radici: «رَأْيُك ra'yuk» (battuta 1) viene da ر أ ي (r ' y): «رَأَى ra'ā», vedere, e «رَأْي ra'y», opinione, plurale «آرَاء ārā'». «نَمْشِي namšī», camminiamo (battuta 3), viene da م ش ي (m š y), come «مَشْي mašy», il camminare.
+4. «هٰذَا الشَّهْر hāḏā š-šahr», questo mese: «شَهْر šahr», mese, ha il plurale «شُهُور šuhūr». "In questo mese" si dice con «فِي fī», come in italiano.
+5. «الهَوَاءَ النَّقِيّ al-hawā'a n-naqiyy», l'aria pura: «هَوَاء hawā'», aria, è l'oggetto di «نَتَنَفَّس natanaffas», respiriamo, da «تَنَفَّسَ tanaffasa», e prende la -a davanti all'articolo. «نَقِيّ naqiyy», puro, è maschile come «هَوَاء». «الجَبَل al-jabal», la montagna, ha il plurale «جِبَال jibāl».
+6. «زُرْنَا zurnā», siamo andati a trovare: il passato di "noi" finisce in -nā, come in «ذَهَبْنَا ḏahabnā» e «بَقِينَا baqīnā», siamo rimasti; in «زُرْنَا» la vocale di mezzo si accorcia, come in «كُنَّا kunnā», eravamo. Non è la «ـنَا» di «مَكْتَبِنَا maktabinā», il nostro ufficio (lezione 37). In «زُرْنَاهَا zurnāhā» ci sono "noi" e "lei". In «أُمَّك ummak», tua madre (battuta 5), l'oggetto ha la -a davanti a «ـك».
+7. «مَشْيًا mašyan», a piedi: è il nome del verbo "camminare" con la -an. Il mezzo si dice invece con «بِـ» e l'articolo, come «بِالقِطَار bi l-qiṭār» (lezione 14). «المَدِينَةِ القَدِيمَة al-madīnati l-qadīma» è la città vecchia, la medina: «مَدِينَة madīna», città, ha il plurale «مُدُن mudun».
+8. «إِلَى اللِّقَاء ilā l-liqā'», arrivederci, alla lettera "all'incontro": «لِقَاء liqā'», incontro, ha il plurale «لِقَاءَات liqā'āt». È un altro saluto accanto a «مَعَ السَّلَامَة maʿa s-salāma» (lezione 1).
+
+ex1:
+- مَا رَأْيُك لَوْ بَقِينَا هُنَا؟
+  pron: Mā ra'yuk law baqīnā hunā?
+  it: Che ne dici se restassimo qui?
+- ذَهَبْنَا مَشْيًا إِلَى المَدِينَة.
+  pron: Ḏahabnā mašyan ilā l-madīna.
+  it: Siamo andati a piedi in città.
+- أُحِبُّ الهَوَاءَ النَّقِيّ فِي الجَبَل.
+  pron: Uḥibbu l-hawā'a n-naqiyy fī l-jabal.
+  it: Amo l'aria pura in montagna.
+- مَا رَأْيُك فِي المَدِينَة؟
+  pron: Mā ra'yuk fī l-madīna?
+  it: Che ne pensi della città?
+- الجِبَال بَعِيدَة عَنِ المَدِينَة.
+  pron: Al-jibāl baʿīda ʿani l-madīna.
+  it: Le montagne sono lontane dalla città.
+
+ex2:
+- هٰذَا [الشَّهْر] بَارِد جِدًّا.
+  pron: Hāḏā š-šahr bārid jiddan.
+  it: Questo mese è molto freddo.
+- أَنَا أَذْهَب [مَشْيًا] إِلَى البَيْت.
+  pron: Anā aḏhab mašyan ilā l-bayt.
+  it: Vado a casa a piedi.
+- هُنَاكَ [جِبَال] كَثِيرَة وَجَمِيلَة.
+  pron: Hunāka jibāl kaṯīra wa jamīla.
+  it: Ci sono molte belle montagne.
+- الهَوَاء [نَقِيّ] جِدًّا هُنَا.
+  pron: Al-hawā' naqiyy jiddan hunā.
+  it: Qui l'aria è molto pura.
+- [وَلَوْ] ذَهَبْنَا إِلَى البَيْت؟
+  pron: Wa law ḏahabnā ilā l-bayt?
+  it: E se andassimo a casa?
+
+== 41 A2
+numeral: الدَّرْسُ الحَادِي وَالأَرْبَعُون
+numeral.pron.it: Ad-darsu l-ḥādī wa l-arbaʿūn
+title: ابْنِي أَطْوَل مِنِ ابْنِك
+title.it: Mio figlio è più alto del Suo
+
+voices: f f f f f f f m m
+dialogue:
+- ابْنِي أَطْوَل مِنِ ابْنِك، أَلَيْسَ كَذٰلِكَ؟
+  pron: Ibnī aṭwal mini bnik, alaysa kaḏālika?
+  it: Mio figlio è più alto del Suo, non è così?
+- نَعَمْ، وَلٰكِنَّ ابْنِي أَسْرَع مِنْهُ، وَهُوَ أَصْغَر.
+  pron: Naʿam, wa lākinna bnī asraʿ minhu, wa huwa aṣġar.
+  it: Sì, però mio figlio è più veloce di lui, e lui è più piccolo.
+- ابْنِي يَقْرَأُ الكُتُب وَهُوَ يَأْكُل!
+  pron: Ibnī yaqra'u l-kutub wa huwa ya'kul!
+  it: Mio figlio legge i libri mentre mangia!
+- وَابْنِي يَتَكَلَّمُ الإِنْجِلِيزِيَّة وَالإِيطَالِيَّة وَهُوَ نَائِم!
+  pron: Wa bnī yatakallamu l-injilīziyya wa l-īṭāliyya wa huwa nā'im!
+  it: E mio figlio parla inglese e italiano mentre dorme!
+- ابْنِي أَكْبَر مِنْهُ بِسَنَة، وَدَرَجَاتُهُ فِي المَدْرَسَة أَفْضَل.
+  pron: Ibnī akbar minhu bi sana, wa darajātuhu fī l-madrasa afḍal.
+  it: Mio figlio è più grande di lui di un anno, e i suoi voti a scuola sono migliori.
+- وَابْنِي يُحِبّ أُمَّهُ أَكْثَر مِنْ كُلّ شَيْء!
+  pron: Wa bnī yuḥibb ummahu akṯar min kull šay'!
+  it: E mio figlio vuole più bene a sua madre di qualsiasi cosa!
+- هَا هُمَا! لِنَسْأَلْهُمَا.
+  pron: Hā humā! Linas'alhumā.
+  it: Eccoli! Chiediamo a loro.
+- مَامَا، هَلْ يُمْكِنُنِي أَنْ آكُلَ عِنْدَ صَدِيقِي اليَوْم؟ طَعَامُهُمْ أَطْيَب مِنْ طَعَامِنَا!
+  pron: Māmā, hal yumkinunī an ākula ʿinda ṣadīqī l-yawm? Ṭaʿāmuhum aṭyab min ṭaʿāminā!
+  it: Mamma, posso (è possibile a me) mangiare dal mio amico oggi? Il loro cibo è più buono del nostro!
+- وَأَنَا عِنْدَكُمْ، يَا خَالَتِي: بَيْتُكُمْ أَهْدَأ مِنْ بَيْتِنَا!
+  pron: Wa anā ʿindakum, yā ẖālatī: baytukum ahda' min baytinā!
+  it: E io da voi, zia: casa vostra è più tranquilla della nostra!
+
+sounds.it:
+1. «مِنْ min» cambia suono secondo quello che segue: «مِنْهُ minhu», di lui, e «مِنِ ابْنِك mini bnik», di Suo figlio: davanti a «ابْن ibn» la n prende una i, e la i di «ابْن» cade.
+2. «أَهْدَأ ahda'»: la hamza finale è un colpo di gola che chiude la parola. Falla sentire.
+
+notes.it:
+1. «أَطْوَل مِنِ ابْنِك aṭwal mini bnik», più alto del Suo: il comparativo è la forma del superlativo, senza articolo, più «مِنْ min», di. È una sola per maschile, femminile e plurale: «هِيَ أَطْوَل مِنْهُ hiya aṭwal minhu», lei è più alta di lui. «أَفْضَل afḍal» è migliore, «أَكْثَر akṯar» di più, «أَقَلّ aqall» di meno. «أَلَيْسَ كَذٰلِكَ؟ Alaysa kaḏālika?», non è così?, ha sempre la stessa forma.
+2. Radici: «أَطْوَل aṭwal» viene da ط و ل (ṭ w l), come «طَوِيل ṭawīl», lungo, alto, e «طُول ṭūl», lunghezza. «دَرَجَاتُهُ darajātuhu», i suoi voti (battuta 5), viene da د ر ج (d r j), come «دَرَج daraj», le scale (lezione 12), e «دَرَّاجَة darrāja», bicicletta (lezione 35): «دَرَجَة daraja», gradino, grado, voto, ha il plurale «دَرَجَات darajāt».
+3. «مِنْهُ minhu», di lui; «مِنْك mink», di te; «مِنِّي minnī», di me: «أَسْرَع مِنْهُ asraʿ minhu», più veloce di lui (battuta 2). «أَصْغَر aṣġar», più piccolo, ha la stessa forma, da «صَغِير ṣaġīr». «أَكْبَر مِنْهُ بِسَنَة akbar minhu bi sana», più grande di lui di un anno (battuta 5): di quanto, si dice con «بِـ».
+4. «وَهُوَ يَأْكُل wa huwa ya'kul», mentre mangia (battuta 3): «وَ wa» con il pronome vuol dire mentre, per due cose che succedono insieme. «يَقْرَأ yaqra'», legge, è il presente di «قَرَأَ qara'a» (leggere).
+5. «يُحِبّ أُمَّهُ yuḥibb ummahu», vuole bene a sua madre: «أُمّ umm» è l'oggetto e prende la -a davanti a «ـهُ». «أَكْثَر مِنْ كُلّ شَيْء akṯar min kull šay'» è più di ogni cosa. «المَدْرَسَة al-madrasa», la scuola (battuta 5), ha il plurale «مَدَارِس madāris».
+6. «هَا هُمَا hā humā», eccoli: «هَا hā» indica, e «هُمَا humā» è loro due. «لِنَسْأَلْهُمَا linas'alhumā», chiediamo a loro: «لِـ» davanti al presente di "noi", che prende il sukūn, è un invito, "facciamo". Dopo «فَـ», allora, la i cade: «فَلْنَذْهَبْ fa lnaḏhab», allora andiamo.
+7. «يُمْكِنُنِي أَنْ آكُلَ yumkinunī an ākula», posso mangiare: «يُمْكِن yumkin», è possibile, con «ـنِي», a me, e «أَنْ an» più il verbo in -a (lezione 23). «طَعَام ṭaʿām» è il cibo. «أَطْيَب مِنْ طَعَامِنَا aṭyab min ṭaʿāminā», più buono del nostro: da «طَيِّب ṭayyib», buono.
+8. «يَا خَالَتِي yā ẖālatī», zia: alla lettera "zia mia", la sorella della madre, ma si dice anche alla mamma di un amico; il plurale di «خَالَة ẖāla» è «خَالَات ẖālāt». «أَهْدَأ مِنْ بَيْتِنَا ahda' min baytinā», più tranquilla della nostra: «هَادِئ hādi'», calmo (lezione 8), fa «أَهْدَأ ahda'».
+
+ex1:
+- هٰذَا البَيْت أَكْبَر مِنْ بَيْتِي.
+  pron: Hāḏā l-bayt akbar min baytī.
+  it: Questa casa è più grande della mia.
+- الشَّاي أَطْيَب مِنَ القَهْوَة.
+  pron: Aš-šāy aṭyab mina l-qahwa.
+  it: Il tè è più buono del caffè.
+- هِيَ تَكْتُب وَهِيَ تَشْرَب.
+  pron: Hiya taktub wa hiya tašrab.
+  it: Lei scrive mentre beve.
+- لِنَذْهَبْ إِلَى البَحْر مَعًا!
+  pron: Linaḏhab ilā l-baḥr maʿan!
+  it: Andiamo al mare insieme!
+- أُحِبُّ الجَبَل أَكْثَر مِنَ البَحْر.
+  pron: Uḥibbu l-jabal akṯar mina l-baḥr.
+  it: Amo la montagna più del mare.
+
+ex2:
+- هُوَ [أَطْوَل] مِنْ أَخِي.
+  pron: Huwa aṭwal min aẖī.
+  it: Lui è più alto di mio fratello.
+- أُخْتِي أَصْغَر [مِنْهُ] بِسَنَة.
+  pron: Uẖtī aṣġar minhu bi sana.
+  it: Mia sorella è più piccola di lui di un anno.
+- هُوَ يَكْتُب [وَهُوَ] يَأْكُل.
+  pron: Huwa yaktub wa huwa ya'kul.
+  it: Lui scrive mentre mangia.
+- يَا [خَالَتِي]، الجَوّ جَمِيل.
+  pron: Yā ẖālatī, al-jaww jamīl.
+  it: Zia mia, il tempo è bello.
+- [لِنَشْرَبْ] قَهْوَة فِي البَيْت.
+  pron: Linašrab qahwa fī l-bayt.
+  it: Beviamo un caffè in casa.
+
+culture.it:
+In arabo lo zio e la zia non hanno un solo nome per ogni parte della famiglia. Il fratello della madre è «خَال ẖāl», quello del padre è «عَمّ ʿamm»; la sorella della madre è «خَالَة ẖāla», quella del padre è «عَمَّة ʿamma». Il nome dice da quale parte viene la parentela, e così in famiglia non serve spiegarlo: basta la parola.
+
+== 42 A2
+kind: revision
+numeral: الدَّرْسُ الثَّانِي وَالأَرْبَعُون
+numeral.pron.it: Ad-darsu ṯ-ṯānī wa l-arbaʿūn
+title: مُرَاجَعَة
+title.it: Ripasso
+
+voices: f m f m f m f m f m
+dialogue:
+- يَقُولُون إِنَّك أَكْبَرُ رَجُل فِي عُمَان. كَمْ عُمْرُك، يَا جَدِّي؟
+  pron: Yaqūlūn innak akbaru rajul fī ʿUmān. Kam ʿumruk, yā jaddī?
+  it: Dicono che Lei è l'uomo più anziano dell'Oman. Quanti anni ha, nonno?
+  refs: 15 21 37 41
+- مِئَة وَثَلَاث سَنَوَات.
+  pron: Mi'a wa ṯalāṯ sanawāt.
+  it: Centotré anni.
+  refs: 21 25
+- مَا شَاءَ اللّٰه! وَمَا هُوَ السِّرّ؟
+  pron: Mā šā'a llāh! Wa mā huwa s-sirr?
+  it: Mashallah! E qual è il segreto?
+  refs: 1 6
+- أَنَام وَأَنَا أَضْحَك، وَآكُلُ التَّمْر، وَأَمْشِي كُلّ يَوْم.
+  pron: Anām wa anā aḍḥak, wa ākulu t-tamr, wa amšī kull yawm.
+  it: Dormo ridendo, mangio i datteri e cammino ogni giorno.
+  refs: 15 19 31
+- وَكَمْ كِيلُومِتْرًا تَمْشِي؟
+  pron: Wa kam kīlūmitran tamšī?
+  it: E quanti chilometri cammina?
+  refs: 15 19
+- اثْنَيْن: كِيلُومِتْر إِلَى السُّوق، وَكِيلُومِتْر إِلَى البَيْت.
+  pron: Iṯnayn: kīlūmitr ilā s-sūq, wa kīlūmitr ilā l-bayt.
+  it: Due: un chilometro fino al mercato, e un chilometro fino a casa.
+  refs: 7 20
+- وَحْدَك؟
+  pron: Waḥdak?
+  it: Da solo?
+  refs: 17
+- لَا، مَعَ أَخِي. نَحْنُ نَمْشِي مَعًا، وَلٰكِنَّهُ أَسْرَع مِنِّي.
+  pron: Lā, maʿa aẖī. Naḥnu namšī maʿan, wa lākinnahu asraʿ minnī.
+  it: No, con mio fratello. Camminiamo insieme, ma lui è più veloce di me.
+  refs: 19 28 41
+- أَسْرَع؟ هَلْ هُوَ أَصْغَر مِنْك؟
+  pron: Asraʿ? Hal huwa aṣġar mink?
+  it: Più veloce? È più piccolo di Lei?
+  refs: 3 41
+- لَا! هُوَ أَكْبَر مِنِّي بِثَلَاثِ سَنَوَات. أَنَا “الصَّغِير” فِي العَائِلَة!
+  pron: Lā! Huwa akbar minnī bi ṯalāṯi sanawāt. Anā “aṣ-ṣaġīr” fī l-ʿā'ila!
+  it: No! È più grande di me di tre anni. Io sono il "piccolo" della famiglia!
+  refs: 21 28 41
+
+notes.it:
+Confrontare, parlare di due, dire che cosa si sa o si dice: le novità di queste lezioni stanno qui, una tabella alla volta.
+Le parole nuove di questo dialogo: «مَا شَاءَ اللّٰه mā šā'a llāh», ciò che Dio ha voluto, si dice per ammirare un bambino, un'età o una casa; «سِرّ sirr», segreto, con il plurale «أَسْرَار asrār»; «ضَحِكَ ḍaḥika», «يَضْحَك yaḍḥak» (ridere); «عَائِلَة ʿā'ila», famiglia, con il plurale «عَائِلَات ʿā'ilāt»; «كِيلُومِتْر kīlūmitr», chilometro. Centotré anni si dicono «مِئَة وَثَلَاث سَنَوَات mi'a wa ṯalāṯ sanawāt», con le unità dopo il cento.
+
+1. Più, più di, il più.
+Il comparativo è la forma del superlativo senza articolo, seguita da «مِنْ min». Una forma sola per maschile, femminile e plurale.
+
+| Aggettivo | Più di | Esempio | Lezione |
+| طَوِيل ṭawīl | أَطْوَل aṭwal | أَطْوَل مِنِ ابْنِك aṭwal mini bnik | 41 |
+| سَرِيع sarīʿ | أَسْرَع asraʿ | أَسْرَع مِنْهُ asraʿ minhu | 41 |
+| صَغِير ṣaġīr | أَصْغَر aṣġar | وَهُوَ أَصْغَر wa huwa aṣġar | 41 |
+| كَبِير kabīr | أَكْبَر akbar | أَكْبَر مِنْهُ akbar minhu | 41 |
+| طَيِّب ṭayyib | أَطْيَب aṭyab | أَطْيَب مِنْ طَعَامِنَا aṭyab min ṭaʿāminā | 41 |
+| هَادِئ hādi' | أَهْدَأ ahda' | أَهْدَأ مِنْ بَيْتِنَا ahda' min baytinā | 41 |
+| كَثِير kaṯīr | أَكْثَر akṯar | أَكْثَر مِنْ كُلّ شَيْء akṯar min kull šay' | 41 |
+
+Quattro forme da riconoscere: «أَفْضَل afḍal» (lezione 41) e «خَيْر مِنْ ẖayr min», migliore di; «أَكْثَر akṯar», di più; «أَقَلّ aqall», di meno. Il superlativo si fa con la stessa forma, davanti al nome.
+
+| Aggettivo | Il più | Esempio | Lezione |
+| جَمِيل jamīl | أَجْمَل ajmal | أَجْمَلُ الأَشْيَاء ajmalu l-ašyā' | 38 |
+| قَدِيم qadīm | أَقْدَم aqdam | أَقْدَمُ دُكَّان aqdamu dukkān | 38 |
+| غَنِيّ ġaniyy | أَغْنَى aġnā | أَغْنَى مَلِكَة aġnā malika | 38 |
+
+Dopo il nome con l'articolo la forma si accorda: «ابْنِي الأَكْبَر ibnī l-akbar», mio figlio maggiore, «ابْنَتِي الكُبْرَى ibnatī l-kubrā», mia figlia maggiore.
+
+2. «أَنْ an», «أَنَّ anna», «إِنَّ inna», «لٰكِنَّ lākinna», «كَأَنَّ ka'anna»: che cosa segue.
+Queste parole legano due frasi, e ognuna vuole qualcosa dopo di sé.
+
+| Parola | Che cosa segue | Esempio | Lezione |
+| أَنْ an | il verbo in -a | أُرِيد أَنْ أَجْلِسَ urīd an ajlisa | 12 |
+| أَنَّ anna | un nome o un pronome attaccato | سَمِعْتُ أَنَّ اسْمَهُ samiʿtu anna smahu | 37 |
+| إِنَّ inna | un pronome o un nome, dopo «قَالَ» | يَقُولُون إِنَّهُ yaqūlūn innahu | 37 |
+| لٰكِنَّ lākinna | un pronome o un nome | وَلٰكِنَّنِي تَعْبَان wa lākinnanī taʿbān | 19 |
+| كَأَنَّ ka'anna | un pronome o un nome | كَأَنَّهُ البَحْر ka'annahu l-baḥr | 29 |
+
+«أَنَّ anna» è "che" dopo sapere, sentire e pensare; «إِنَّ inna» è "che" dopo dire. Dopo «أَنَّ» non viene il verbo subito: prima c'è il pronome attaccato, o il nome.
+
+3. Il duale.
+Per due persone o due cose c'è una forma apposta: nei nomi, nei pronomi e nei verbi.
+
+| Forma | Uso | Esempio | Lezione |
+| الوَلَدَان al-waladān | soggetto, in -ān | الوَلَدَان al-waladān | 39 |
+| طِفْلَيْن ṭiflayn | dopo preposizione, in -ayn | مَعَ طِفْلَيْن maʿa ṭiflayn | 39 |
+| هُمَا humā | loro due | هُمَا فِي غُرْفَتِهِمَا humā fī ġurfatihimā | 39 |
+| غُرْفَتِهِمَا ġurfatihimā | possessivo di loro due | غُرْفَتِهِمَا ġurfatihimā | 39 |
+| يَلْعَبَان yalʿabān | presente, in -ān | يَلْعَبَان yalʿabān | 39 |
+| أَكَلَا akalā | passato, in -ā | أَكَلَا akalā | 39 |
+
+Completamento: per "voi due" c'è «أَنْتُمَا antumā», con il presente «تَلْعَبَان talʿabān», giocate.
+
+4. Il passato dei verbi con la vocale lunga: «قَالَ qāla», «بَاعَ bāʿa», «نَامَ nāma».
+La vocale lunga in mezzo si accorcia davanti alle desinenze che cominciano con consonante.
+
+| Persona | قَالَ qāla | بَاعَ bāʿa | نَامَ nāma |
+| io | قُلْتُ qultu | بِعْتُ biʿtu | نِمْتُ nimtu |
+| tu (uomo) | قُلْتَ qulta | بِعْتَ biʿta | نِمْتَ nimta |
+| tu (donna) | قُلْتِ qulti | بِعْتِ biʿti | نِمْتِ nimti |
+| lui | قَالَ qāla | بَاعَ bāʿa | نَامَ nāma |
+| lei | قَالَتْ qālat | بَاعَتْ bāʿat | نَامَتْ nāmat |
+| noi | قُلْنَا qulnā | بِعْنَا biʿnā | نِمْنَا nimnā |
+| voi | قُلْتُمْ qultum | بِعْتُمْ biʿtum | نِمْتُمْ nimtum |
+| loro | قَالُوا qālū | بَاعُوا bāʿū | نَامُوا nāmū |
+
+Completamento: di «قَالَ qāla» hai letto le forme di io, di tu, di lui e di loro; le altre completano la tabella.
+
+5. Il participio, e «وَ wa» che vuol dire mentre.
+Il participio dice chi fa o sta per fare una cosa, e concorda con chi è, come un aggettivo.
+
+| Participio | Senso | Esempio | Lezione |
+| جَاهِز jāhiz | pronto | أَنْتِ جَاهِزَة anti jāhiza | 36 |
+| خَائِف ẖā'if | spaventato | أَنَا خَائِفَة anā ẖā'ifa | 36 |
+| ذَاهِب ḏāhib | che va | نَحْنُ ذَاهِبُون naḥnu ḏāhibūn | 36 |
+| نَائِم nā'im | che dorme | نَائِمَة nā'ima | 24 |
+| جَالِس jālis | seduto | جَالِسًا jālisan | 36 |
+
+«وَ wa» con il pronome vuol dire mentre: «يَقْرَأُ الكُتُب وَهُوَ يَأْكُل yaqra'u l-kutub wa huwa ya'kul», legge i libri mentre mangia (lezione 41).
+
+6. Proporre, invitare.
+
+| Espressione | Senso | Esempio | Lezione |
+| هَيَّا hayyā | dai, andiamo | هَيَّا إِلَى البَحْر hayyā ilā l-baḥr | 8 |
+| مَا رَأْيُك؟ Mā ra'yuk? | che ne dici? | مَا رَأْيُك لَوْ ذَهَبْنَا mā ra'yuk law ḏahabnā | 40 |
+| لَوْ ذَهَبْنَا law ḏahabnā | e se andassimo | وَلَوْ ذَهَبْنَا إِلَى الجَبَل wa law ḏahabnā ilā l-jabal | 40 |
+| لِنَسْأَلْهُمَا linas'alhumā | chiediamo a loro | لِنَسْأَلْهُمَا linas'alhumā | 41 |
+
+Allo stesso modo di «لِنَسْأَلْهُمَا linas'alhumā» si dice «لِنَذْهَبْ linaḏhab», andiamo.
+
+7. Le forme del verbo, primo sguardo.
+La radice di tre consonanti entra in una decina di forme, ognuna con un suo senso. La seconda raddoppia la consonante di mezzo e vuol dire far fare, o fare a fondo: «عَلَّمَ ʿallama», insegnare, da «عَلِمَ ʿalima», sapere; «صَوَّرَ ṣawwara», fotografare, da «صُورَة ṣūra», foto. Il suo presente comincia con yu-, «يُصَوِّر yuṣawwir», e il nome del verbo è come «تَصْوِير taṣwīr». Altre le hai già lette senza il nome, e le studieremo una alla volta dalla lezione 44.
+
+| Forma | Il verbo | Esempio | Lezione |
+| II | fotografare | نُصَوِّرَ nuṣawwira | 23 |
+| III | viaggiare | أُسَافِر usāfir | 20 |
+| V | parlare | يَتَكَلَّمُ الإِنْجِلِيزِيَّة yatakallamu l-injilīziyya | 41 |
+| VIII | aspettare | أَنْتَظِر antaẓir | 27 |
+
+== 43 A2
+numeral: الدَّرْسُ الثَّالِث وَالأَرْبَعُون
+numeral.pron.it: Ad-darsu ṯ-ṯāliṯ wa l-arbaʿūn
+title: صُوَرُ العُرْس
+title.it: Le foto delle nozze
+
+voices: f m f m f m f m f m
+dialogue:
+- انْظُرْ، وَصَلَتْ صُوَرُ العُرْس!
+  pron: Unẓur, waṣalat ṣuwaru l-ʿurs!
+  it: Guarda, sono arrivate le foto delle nozze!
+- جَمِيلَة! مَنِ المَرْأَةُ الَّتِي تَرْقُص مَعَ أَبِي؟
+  pron: Jamīla! Mani l-mar'atu llatī tarquṣ maʿa abī?
+  it: Bellissime! Chi è la donna che balla con mio padre?
+- هٰذِهِ عَمَّتِي الَّتِي تَعِيش فِي كَنَدَا.
+  pron: Hāḏihi ʿammatī llatī taʿīš fī Kanadā.
+  it: Questa è mia zia, quella che vive in Canada.
+- وَالأَوْلَادُ الَّذِينَ يَأْكُلُونَ الكَعْكَة تَحْتَ الطَّاوِلَة؟
+  pron: Wa l-awlādu llaḏīna ya'kulūna l-kaʿka taḥta ṭ-ṭāwila?
+  it: E i bambini che mangiano la torta sotto il tavolo?
+- هُمْ أَوْلَادُ أُخْتِك!
+  pron: Hum awlādu uẖtik!
+  it: Sono i figli di tua sorella!
+- وَهٰذَا الرَّجُلُ الَّذِي يَنَام فِي كُلِّ الصُّوَر، مَنْ هُوَ؟
+  pron: Wa hāḏā r-rajulu llaḏī yanām fī kulli ṣ-ṣuwar, man huwa?
+  it: E quest'uomo che dorme in tutte le foto, chi è?
+- أَيّ رَجُل؟
+  pron: Ayy rajul?
+  it: Quale uomo?
+- هٰذَا الَّذِي لَهُ شَارِب كَبِير. أَكَلَ ثَلَاثَةَ أَطْبَاق مِنَ الأَرُزّ، ثُمَّ نَامَ بِجَانِبِ العَرُوس!
+  pron: Hāḏā llaḏī lahu šārib kabīr. Akala ṯalāṯata aṭbāq mina l-aruzz, ṯumma nāma bi jānibi l-ʿarūs!
+  it: Quello che (il-quale) ha i baffi grandi. Ha mangiato tre piatti di riso, poi si è addormentato accanto alla sposa!
+- لَا أَعْرِفُهُ. ظَنَنْتُ أَنَّهُ مِنْ عَائِلَتِك أَنْتَ!
+  pron: Lā aʿrifuhu. Ẓanantu annahu min ʿā'ilatik anta!
+  it: Non lo conosco. Credevo che fosse della tua famiglia!
+- وَأَنَا ظَنَنْتُ أَنَّهُ مِنْ عَائِلَتِك أَنْتِ!
+  pron: Wa anā ẓanantu annahu min ʿā'ilatik anti!
+  it: E io credevo che fosse della tua, di famiglia!
+
+sounds.it:
+1. La doppia ll di «الَّذِي allaḏī» e di «الَّتِي allatī» si tiene come la doppia di "palla": la l dell'articolo e quella della parola si sentono tutte e due.
+2. Dopo una vocale la a dell'articolo cade: in «الرَّجُلُ الَّذِي ar-rajulu llaḏī» la a di «الَّذِي allaḏī» non si dice, e la -u del nome resta.
+
+notes.it:
+1. «صُوَرُ العُرْس ṣuwaru l-ʿurs»: le foto delle nozze. «صُورَة ṣūra» fa il plurale «صُوَر ṣuwar», «عُرْس ʿurs», nozze, fa «أَعْرَاس aʿrās». Il verbo «وَصَلَ waṣala» vuol dire arrivare, e al presente fa «يَصِل yaṣil». Le cose al plurale vogliono il verbo al femminile singolare: «وَصَلَتْ waṣalat» è "è arrivata", come gli aggettivi della lezione 9.
+2. «المَرْأَةُ الَّتِي تَرْقُص al-mar'atu llatī tarquṣ»: la donna che balla. «المَرْأَة al-mar'a» è la donna; senza articolo si dice «امْرَأَة imra'a», e il plurale è «نِسَاء nisā'» (lezione 21); «رَقَصَ raqaṣa» (ballare) è della lezione 22. Il "che" dopo un nome è «الَّذِي allaḏī» per il maschile singolare, «الَّتِي allatī» per il femminile singolare e per le cose al plurale, «الَّذِينَ allaḏīna» per le persone al plurale: concorda con il nome. Si usa dopo un nome con l'articolo, come qui, o con un possessivo.
+3. «عَمَّتِي الَّتِي تَعِيش ʿammatī llatī taʿīš»: mia zia, quella che vive. «عَمَّة ʿamma» è la zia da parte di padre (sua sorella), plurale «عَمَّات ʿammāt». Il verbo «عَاشَ ʿāša» vuol dire vivere, e al presente fa «يَعِيش yaʿīš». Dopo un nome senza articolo e senza possessivo non c'è nessuna parola per il "che": «رَجُل يَنَام rajul yanām» è "un uomo che dorme".
+4. Radici: «تَعِيش taʿīš» viene da ع ي ش (ʿ y š), come «عَيْش ʿayš», il pane dell'Egitto, di cui parla la cultura della lezione 10. «الصُّوَر aṣ-ṣuwar» viene da ص و ر (ṣ w r): «صُورَة ṣūra», foto; «يُصَوِّر yuṣawwir», fotografa; «تَصْوِير taṣwīr», fotografia (lezione 23); «مُصَوِّر muṣawwir», fotografo.
+5. «الأَوْلَادُ الَّذِينَ يَأْكُلُونَ al-awlādu llaḏīna ya'kulūna»: i bambini che mangiano. Di «وَلَد walad», ragazzo, hai qui il plurale «أَوْلَاد awlād». Quando si parla di persone, più di due, il "che" è «الَّذِينَ allaḏīna», e "loro" è «هُمْ hum», non «هِيَ hiya», che si dice per le cose: «هُمْ أَوْلَادُ أُخْتِك hum awlādu uẖtik», sono i figli di tua sorella, detto a un uomo.
+6. «الرَّجُلُ الَّذِي ar-rajulu llaḏī»: l'articolo di «الَّذِي allaḏī» si lega alla parola prima. Per questo la -u di «الرَّجُلُ ar-rajulu» si sente, e la a cade. «هٰذَا الرَّجُلُ الَّذِي يَنَام hāḏā r-rajulu llaḏī yanām» è "quest'uomo che dorme", e il "che" è quello della nota 2.
+7. «هٰذَا الَّذِي لَهُ شَارِب hāḏā llaḏī lahu šārib»: quello che, chi. Da solo «الَّذِي allaḏī» vuol dire "quello che" o "chi". «لَهُ lahu» è "a lui", e «لَهُ شَارِب lahu šārib» è "ha i baffi", alla lettera "a lui baffo": «شَارِب šārib», baffo, fa il plurale «شَوَارِب šawārib». «أَطْبَاق aṭbāq» è il plurale di «طَبَق ṭabaq», piatto: dopo «ثَلَاثَةَ ṯalāṯata» il nome va al plurale.
+8. «ظَنَنْتُ ẓanantu»: credevo; l'arabo usa il passato semplice. «ظَنَّ ẓanna», di cui hai letto «أَظُنّ aẓunn» nella lezione 37, ha la consonante doppia: davanti a una desinenza che comincia con consonante, come «ـتُ», la doppia si apre in due lettere, come «أُحِبّ uḥibb» (lezione 29) e «أَحْبَبْتُ aḥbabtu». Poi viene «أَنَّهُ annahu» (lezione 37). In «عَائِلَتِك أَنْتَ ʿā'ilatik anta», «أَنْتَ anta» ripetuto dopo il possessivo mette l'accento su "tua".
+
+ex1:
+- الكِتَابُ الَّذِي عَلَى الطَّاوِلَة جَمِيل.
+  pron: Al-kitābu llaḏī ʿalā ṭ-ṭāwila jamīl.
+  it: Il libro che è sul tavolo è bello.
+- المَرْأَةُ الَّتِي تَعِيش هُنَا عَمَّتِي.
+  pron: Al-mar'atu llatī taʿīš hunā ʿammatī.
+  it: La donna che vive qui è mia zia.
+- أَيْنَ الأَوْلَادُ الَّذِينَ يَنَامُون؟
+  pron: Ayna l-awlādu llaḏīna yanāmūn?
+  it: Dove sono i bambini che dormono?
+- الوَلَدُ الَّذِي يَنَام هُنَاكَ أَخِي.
+  pron: Al-waladu llaḏī yanām hunāka aẖī.
+  it: Il ragazzo che dorme là è mio fratello.
+- الصُّوَرُ الَّتِي وَصَلَتْ جَمِيلَة.
+  pron: Aṣ-ṣuwaru llatī waṣalat jamīla.
+  it: Le foto che sono arrivate sono belle.
+
+ex2:
+- الرَّجُلُ [الَّذِي] يَأْكُل هُنَا أَبِي.
+  pron: Ar-rajulu llaḏī ya'kul hunā abī.
+  it: L'uomo che mangia qui è mio padre.
+- [وَصَلَتِ] الصُّوَر إِلَى البَيْت.
+  pron: Waṣalati ṣ-ṣuwar ilā l-bayt.
+  it: Le foto sono arrivate a casa.
+- الأَوْلَادُ [الَّذِينَ] يَأْكُلُون هُنَا أَوْلَادُ أُخْتِي.
+  pron: Al-awlādu llaḏīna ya'kulūn hunā awlādu uẖtī.
+  it: I bambini che mangiano qui sono i figli di mia sorella.
+- هُوَ [يَعِيش] فِي كَنَدَا.
+  pron: Huwa yaʿīš fī Kanadā.
+  it: Lui vive in Canada.
+- هٰذِهِ [الصُّورَة] جَمِيلَة جِدًّا!
+  pron: Hāḏihi ṣ-ṣūra jamīla jiddan!
+  it: Questa foto è bellissima!
+
+== 44 A2
+numeral: الدَّرْسُ الرَّابِع وَالأَرْبَعُون
+numeral.pron.it: Ad-darsu r-rābiʿ wa l-arbaʿūn
+title: عَلِّمْنِي!
+title.it: Insegnami!
+
+voices: f m f m f m f m f
+dialogue:
+- عَلِّمْنِي، يَا وَلَدِي! كَيْفَ يَعْمَل هٰذَا الهَاتِف؟
+  pron: ʿAllimnī, yā waladī! Kayfa yaʿmal hāḏā l-hātif?
+  it: Insegnami (insegna-mi), figlio mio! Come funziona questo telefono?
+- أَوَّلًا غَيِّرِي اللُّغَة، يَا جَدَّتِي. الآن كُلّ شَيْء بِالعَرَبِيَّة.
+  pron: Awwalan ġayyirī l-luġa, yā jaddatī. Al-ān kull šay' bi l-ʿarabiyya.
+  it: Prima cambia la lingua, nonna. Adesso è tutto in arabo.
+- جَيِّد. وَكَيْفَ أُصَوِّر؟ أُرِيد أَنْ أُصَوِّرَ مَطْبَخِي.
+  pron: Jayyid. Wa kayfa uṣawwir? Urīd an uṣawwira maṭbaẖī.
+  it: Bene. E come si fotografa? Voglio fotografare la mia cucina.
+- جَرِّبِي: تَضْغَطِين هُنَا. لَا تُحَرِّكِي يَدَك!
+  pron: Jarribī: taḍġaṭīn hunā. Lā tuḥarrikī yadak!
+  it: Prova: premi qui. Non muovere la mano!
+- وَكَيْفَ أُكَبِّرُ الصُّورَة؟ عَيْنَايَ ضَعِيفَتَان.
+  pron: Wa kayfa ukabbiru ṣ-ṣūra? ʿAynāya ḍaʿīfatān.
+  it: E come ingrandisco la foto? I miei occhi sono deboli.
+- بِإِصْبَعَيْن، هٰكَذَا. هَلْ فَهِمْتِ، أَمْ تُرِيدِين أَنْ أُكَرِّرَ؟
+  pron: Bi iṣbaʿayn, hākaḏā. Hal fahimti, am turīdīn an ukarrira?
+  it: Con due dita, così. Hai capito, o vuoi che lo ripeta?
+- فَهِمْتُ، فَهِمْتُ. شُكْرًا، يَا حَبِيبِي.
+  pron: Fahimtu, fahimtu. Šukran, yā ḥabībī.
+  it: Ho capito, ho capito. Grazie, tesoro mio.
+- أَلُو، يَا جَدَّتِي؟ مَضَى أُسْبُوع، وَأَنْتِ لَا تَتَّصِلِين! مَاذَا تَفْعَلِين؟
+  pron: Alū, yā jaddatī? Maḍā usbūʿ, wa anti lā tattaṣilīn! Māḏā tafʿalīn?
+  it: Pronto, nonna? È passata una settimana, e tu non chiami! Che cosa fai?
+- أُصَوِّرُ الطَّعَام، وَأُعَلِّمُ النَّاسَ الطَّبْخ. عِنْدِي الآن عِشْرُون أَلْفَ مُتَابِع!
+  pron: Uṣawwiru ṭ-ṭaʿām, wa uʿallimu n-nāsa ṭ-ṭabẖ. ʿIndī l-ān ʿišrūn alfa mutābiʿ!
+  it: Fotografo quello che cucino e insegno alla gente a cucinare. Adesso ho ventimila follower!
+
+sounds.it:
+1. La doppia consonante regge la parola: «عَلِّمْنِي ʿallimnī», «غَيِّرِي ġayyirī», «أُكَبِّر ukabbir». Senza la doppia, «عَلِمَ ʿalima» è un altro verbo, sapere, e non insegnare.
+
+notes.it:
+1. «عَلِّمْنِي ʿallimnī»: insegnami. È la forma II: la consonante di mezzo si raddoppia e il verbo vuol dire far fare qualcosa a qualcuno, o far diventare una cosa. «عَلَّمَ ʿallama» insegnare, da «عَلِمَ ʿalima» sapere; «كَبَّرَ kabbara» ingrandire, da «كَبِير kabīr» grande; «صَوَّرَ ṣawwara» fotografare; «جَرَّبَ jarraba» provare; «كَرَّرَ karrara» ripetere. Il presente comincia con yu- e ha la i di mezzo: «يُعَلِّم yuʿallim». L'imperativo non ha alif: «عَلِّمْ ʿallim», «جَرِّبِي jarribī». Il nome del verbo ha la i lunga: «تَعْلِيم taʿlīm» insegnamento, «تَغْيِير taġyīr» cambiamento, «تَصْوِير taṣwīr» fotografia. Il «ـنِي» alla fine è "mi".
+2. Radici: «عَلِّمْنِي ʿallimnī» viene da ع ل م (ʿ l m): «مُعَلِّم muʿallim» maestro, «عِلْم ʿilm» scienza, «عَالَم ʿālam» mondo (lezione 29). «غَيِّرِي ġayyirī» viene da غ ي ر (ġ y r): «غَيْر ġayr» (lezione 23), davanti a un aggettivo vuol dire "non".
+3. «غَيِّرِي اللُّغَة ġayyirī l-luġa»: cambia la lingua, detto a una donna: l'imperativo femminile finisce in -ī. «اللُّغَة al-luġa» è "la lingua", plurale «لُغَات luġāt». «غَيَّرَ ġayyara» cambiare fa al presente «يُغَيِّر yuġayyir», e «بِالعَرَبِيَّة bi l-ʿarabiyya» è "in arabo": «بِـ» è "in" davanti alla lingua. È della forma II, come «يُغَنِّي yuġannī» e «يُصَفِّق yuṣaffiq», della lezione 22.
+4. «جَرِّبِي: تَضْغَطِين هُنَا jarribī: taḍġaṭīn hunā»: prova: premi qui. «جَرَّبَ jarraba» provare fa «يُجَرِّب yujarrib», e «ضَغَطَ ḍaġaṭa» premere fa «يَضْغَط yaḍġaṭ». «حَرَّكَ ḥarraka», muovere, fa «يُحَرِّك yuḥarrik», e «لَا تُحَرِّكِي lā tuḥarrikī» è "non muovere": dopo «لَا» il presente si accorcia, e la -n cade.
+5. «أُكَبِّر ukabbir» e «عَيْنَايَ ʿaynāya»: «كَبَّرَ kabbara» ingrandire fa «يُكَبِّر yukabbir». «عَيْنَايَ» sono i miei occhi: il duale di «عَيْن ʿayn», con il "mio", come «يَدَايَ yadāya» della lezione 19. «ضَعِيف ḍaʿīf» debole ha il plurale «ضُعَفَاء ḍuʿafā'»; «عَيْن» è femminile anche senza la ة, perciò l'aggettivo è «ضَعِيفَتَان ḍaʿīfatān».
+6. «بِإِصْبَعَيْن bi iṣbaʿayn»: con due dita. «إِصْبَع iṣbaʿ» dito ha il plurale «أَصَابِع aṣābiʿ» e il duale «إِصْبَعَيْن iṣbaʿayn», dopo «بِـ» con la -ayn. Nell'arabo corretto «إِصْبَع» è femminile. «كَرَّرَ karrara», ripetere, fa «يُكَرِّر yukarrir». «هٰكَذَا hākaḏā» è "così". «أَمْ am» è "o", come nella lezione 24.
+7. «مَضَى أُسْبُوع maḍā usbūʿ»: è passata una settimana. «مَضَى maḍā» passare, del tempo, fa «يَمْضِي yamḍī»; «أُسْبُوع usbūʿ» settimana ha il plurale «أَسَابِيع asābīʿ».
+8. «عِشْرُون أَلْفَ مُتَابِع ʿišrūn alfa mutābiʿ»: dopo «أَلْف alf» mille il nome è al singolare. «مُتَابِع mutābiʿ» vuol dire chi segue. Il secondo oggetto del verbo non ha la "a" italiana: «أُعَلِّمُ النَّاسَ الطَّبْخ uʿallimu n-nāsa ṭ-ṭabẖ» è "insegno alla gente a cucinare", alla lettera "insegno la gente la cucina". «الطَّبْخ aṭ-ṭabẖ» è il nome del verbo cucinare, della lezione 30.
+
+ex1:
+- أُرِيد أَنْ أُكَبِّرَ الصُّورَة.
+  pron: Urīd an ukabbira ṣ-ṣūra.
+  it: Voglio ingrandire la foto.
+- عَلِّمِي الوَلَدَ الطَّبْخ.
+  pron: ʿAllimī l-walada ṭ-ṭabẖ.
+  it: Insegna al ragazzo a cucinare.
+- غَيَّرْتُ الهَاتِفَ القَدِيم.
+  pron: Ġayyartu l-hātifa l-qadīm.
+  it: Ho cambiato il vecchio telefono.
+- لَا تَضْغَطِي هُنَا، يَا جَدَّتِي!
+  pron: Lā taḍġaṭī hunā, yā jaddatī!
+  it: Non premere qui, nonna!
+- هَلْ تُرِيدِين أَنْ أُغَيِّرَ اللُّغَة؟
+  pron: Hal turīdīn an uġayyira l-luġa?
+  it: Vuoi che cambi la lingua?
+
+ex2:
+- هُوَ [يُغَيِّرُ] الهَاتِف كُلّ سَنَة.
+  pron: Huwa yuġayyiru l-hātif kull sana.
+  it: Lui cambia telefono ogni anno.
+- [جَرَّبَ] أَخِي الطَّعَامَ الجَدِيد.
+  pron: Jarraba aẖī ṭ-ṭaʿāma l-jadīd.
+  it: Mio fratello ha provato il cibo nuovo.
+- أُمِّي [كَرَّرَتِ] السُّؤَال مَرَّة أُخْرَى.
+  pron: Ummī karrarati s-su'āl marra uẖrā.
+  it: Mia madre ha ripetuto la domanda un'altra volta.
+- عَيْنَا جَدَّتِي [ضَعِيفَتَان] جِدًّا.
+  pron: ʿAynā jaddatī ḍaʿīfatān jiddan.
+  it: Gli occhi di mia nonna sono molto deboli.
+- أَبِي [عَلَّمَ] البِنْتَ الطَّبْخ.
+  pron: Abī ʿallama l-binta ṭ-ṭabẖ.
+  it: Mio padre ha insegnato alla ragazza a cucinare.
+
+== 45 A2
+numeral: الدَّرْسُ الخَامِس وَالأَرْبَعُون
+numeral.pron.it: Ad-darsu l-ẖāmis wa l-arbaʿūn
+title: خَمْسُون صُنْدُوقًا
+title.it: Cinquanta scatoloni
+
+voices: m f m f m f m f m f m f
+dialogue:
+- كَمْ صُنْدُوقًا عِنْدَنَا؟
+  pron: Kam ṣundūqan ʿindanā?
+  it: Quanti scatoloni abbiamo?
+- خَمْسُون صُنْدُوقًا! الكُتُب هُنَا، وَالمَلَابِس هُنَاكَ، وَالصُّحُون وَالأَكْوَاب فِي المَطْبَخ.
+  pron: H̱amsūn ṣundūqan! Al-kutub hunā, wa l-malābis hunāka, wa ṣ-ṣuḥūn wa l-akwāb fī l-maṭbaẖ.
+  it: Cinquanta scatoloni! I libri qui, i vestiti là, i piatti e i bicchieri in cucina.
+- هَلْ كَتَبْتِ الأَسْمَاء عَلَى الصَّنَادِيق؟
+  pron: Hal katabti l-asmā' ʿalā ṣ-ṣanādīq?
+  it: Hai scritto i nomi sugli scatoloni?
+- نَعَمْ، كَتَبْتُ اسْمَ الغُرْفَة وَعَدَدَ الأَشْيَاء عَلَى كُلّ وَاحِد.
+  pron: Naʿam, katabtu sma l-ġurfa wa ʿadada l-ašyā' ʿalā kull wāḥid.
+  it: Sì, ho scritto il nome della stanza e il numero delle cose su ognuno.
+- وَأَيْنَ مَفَاتِيحُ البَيْتِ الجَدِيد؟
+  pron: Wa ayna mafātīḥu l-bayti l-jadīd?
+  it: E dove sono le chiavi della casa nuova?
+- مَعَ الأَوْرَاق، فِي الصُّنْدُوقِ الأَزْرَقِ الصَّغِير.
+  pron: Maʿa l-awrāq, fī ṣ-ṣundūqi l-azraqi ṣ-ṣaġīr.
+  it: Con i fogli, nello scatolone blu piccolo.
+- جَيِّد. وَالأَوْلَاد؟ هَلْ هُمْ جَاهِزُون؟
+  pron: Jayyid. Wa l-awlād? Hal hum jāhizūn?
+  it: Bene. E i bambini? Sono pronti?
+- هُمْ فِي السَّيَّارَة، مَعَ الكَرَاسِيّ وَالأَلْعَاب.
+  pron: Hum fī s-sayyāra, maʿa l-karāsiyy wa l-alʿāb.
+  it: Sono in macchina, con le sedie e i giochi.
+- وَأَيْنَ السُّلَحْفَاة؟ لَمْ أَرَهَا مُنْذُ الصَّبَاح.
+  pron: Wa ayna s-sulaḥfā? Lam arahā munḏu ṣ-ṣabāḥ.
+  it: E la tartaruga? Non l'ho vista da stamattina.
+- السُّلَحْفَاة؟… كَانَتْ نَائِمَة فِي أَحَدِ الصَّنَادِيق!
+  pron: As-sulaḥfā?… Kānat nā'ima fī aḥadi ṣ-ṣanādīq!
+  it: La tartaruga? ... Dormiva (era addormentata) in uno degli scatoloni!
+- فِي أَيّ صُنْدُوق؟
+  pron: Fī ayy ṣundūq?
+  it: In quale scatolone?
+- لَا أَعْرِف. هَيَّا نَفْتَحْ: عِنْدَنَا خَمْسُون صُنْدُوقًا!
+  pron: Lā aʿrif. Hayyā naftaḥ: ʿindanā ẖamsūn ṣundūqan!
+  it: Non lo so. Su, apriamo: abbiamo cinquanta scatoloni!
+
+sounds.it:
+1. Nelle parole «صَنَادِيق ṣanādīq» e «مَفَاتِيح mafātīḥ» l'accento cade sull'ultima sillaba, che ha la ī lunga seguita da una consonante: non anticiparlo.
+2. La ṣ di «صُنْدُوق ṣundūq», di «صُحُون ṣuḥūn» e di «الصَّبَاح aṣ-ṣabāḥ» è la s scura: la lingua si abbassa al centro, come nella lezione 2.
+
+notes.it:
+1. «كَمْ صُنْدُوقًا kam ṣundūqan»: quanti scatoloni. «كَمْ kam» vuole il nome al singolare con la -an, come nella lezione 15: «كَمْ لَاعِبًا عِنْدَكُمْ؟ Kam lāʿiban ʿindakum?» Quanti giocatori avete? «عِنْدَنَا ʿindanā» è "presso di noi", cioè "abbiamo".
+2. I plurali cambiano dentro la parola, per famiglie. (a) u - ū: «بَيْت bayt» → «بُيُوت buyūt», «دَرْس dars» → «دُرُوس durūs», «صَحْن ṣaḥn» → «صُحُون ṣuḥūn». (b) a - ā con la hamza in testa: «وَلَد walad» → «أَوْلَاد awlād», «بَاب bāb» → «أَبْوَاب abwāb», «كُوب kūb» → «أَكْوَاب akwāb», «وَرَقَة waraqa» → «أَوْرَاق awrāq». (c) i - ā: «رَجُل rajul» → «رِجَال rijāl», «جَبَل jabal» → «جِبَال jibāl». (d) quattro consonanti: «صُنْدُوق ṣundūq» → «صَنَادِيق ṣanādīq», «مِفْتَاح miftāḥ» → «مَفَاتِيح mafātīḥ», «مَطْبَخ maṭbaẖ» → «مَطَابِخ maṭābiẖ». La quarta famiglia non prende mai né -an né -un. Nessuna regola dà il plurale dal singolare: si imparano insieme, e l'orecchio poi indovina.
+3. «الصُّحُون وَالأَكْوَاب aṣ-ṣuḥūn wa l-akwāb»: piatti e bicchieri. «صَحْن ṣaḥn» è il piatto, plurale «صُحُون ṣuḥūn»; «طَبَق ṭabaq», della lezione 43, vuol dire lo stesso piatto: a seconda del paese si dice l'uno o l'altro.
+4. «عَدَدَ الأَشْيَاء ʿadada l-ašyā'»: il numero delle cose. «عَدَد ʿadad» è il numero che conta, plurale «أَعْدَاد aʿdād»; «رَقْم raqm» è il numero che indica, come «رَقْمُ العَرَبَة raqmu l-ʿaraba» della lezione 18. «عَلَى كُلّ وَاحِد ʿalā kull wāḥid»: su ognuno, con «كُلّ kull» davanti al singolare.
+5. Radici: «الأَلْعَاب al-alʿāb» viene da ل ع ب (l ʿ b): «لُعْبَة luʿba» giocattolo, plurale «لُعَب luʿab» e «أَلْعَاب alʿāb» giochi e giocattoli; «لَاعِب lāʿib» giocatore (lezione 15), «مَلْعَب malʿab» campo da gioco. «مَلَابِس malābis» viene da ل ب س (l b s): i vestiti, e «لَبِسَ labisa» vuol dire indossare.
+6. «لَمْ أَرَهَا lam arahā»: non l'ho vista. «رَأَى ra'ā» vuol dire vedere, e al presente fa «يَرَى yarā». Dopo «لَمْ lam» il presente si accorcia, e «أَرَى arā» diventa «أَرَ ara»; il "la" è attaccato al verbo, «ـهَا»: è la «سُلَحْفَاة sulaḥfā», tartaruga, plurale «سَلَاحِف salāḥif». «مُنْذُ الصَّبَاح munḏu ṣ-ṣabāḥ» è da stamattina.
+7. «فِي أَحَدِ الصَّنَادِيق fī aḥadi ṣ-ṣanādīq»: in uno degli scatoloni. «أَحَد aḥad» vuol dire uno; seguito da un plurale con l'articolo diventa "uno dei", e il femminile è «إِحْدَى iḥdā».
+8. «هَيَّا نَفْتَحْ hayyā naftaḥ»: su, apriamo. Hai letto «هَيَّا hayyā» nella lezione 8. Con un verbo, questo prende il sukūn: «نَفْتَحْ naftaḥ» senza la -u.
+
+ex1:
+- الكُتُبُ الجَدِيدَة فِي الصَّنَادِيق.
+  pron: Al-kutubu l-jadīda fī ṣ-ṣanādīq.
+  it: I libri nuovi sono negli scatoloni.
+- هَلْ عِنْدَك أَكْوَاب كَثِيرَة؟
+  pron: Hal ʿindak akwāb kaṯīra?
+  it: Hai molti bicchieri?
+- هٰذِهِ الكُتُب جَدِيدَة جِدًّا.
+  pron: Hāḏihi l-kutub jadīda jiddan.
+  it: Questi libri sono nuovissimi.
+- هَلِ الأَوْلَاد فِي السَّيَّارَةِ الآن؟
+  pron: Hali l-awlād fī s-sayyārati l-ān?
+  it: I bambini sono in macchina adesso?
+- الأَلْعَاب فِي أَحَدِ الصَّنَادِيق.
+  pron: Al-alʿāb fī aḥadi ṣ-ṣanādīq.
+  it: I giochi sono in uno degli scatoloni.
+
+ex2:
+- أَيْنَ [الأَوْرَاق] وَمَفَاتِيحُ البَيْت؟
+  pron: Ayna l-awrāq wa mafātīḥu l-bayt?
+  it: Dove sono i fogli e le chiavi di casa?
+- هُنَاكَ [صُنْدُوق] أَزْرَق كَبِير.
+  pron: Hunāka ṣundūq azraq kabīr.
+  it: Là c'è uno scatolone blu grande.
+- هَلِ [المَلَابِس] فِي السَّيَّارَة؟
+  pron: Hali l-malābis fī s-sayyāra?
+  it: I vestiti sono in macchina?
+- [الصَّنَادِيقُ] الكَبِيرَة فِي المَطْبَخ.
+  pron: Aṣ-ṣanādīqu l-kabīra fī l-maṭbaẖ.
+  it: Gli scatoloni grandi sono in cucina.
+- هٰذِهِ [السُّلَحْفَاة] صَغِيرَة جِدًّا!
+  pron: Hāḏihi s-sulaḥfā ṣaġīra jiddan!
+  it: Questa tartaruga è piccolissima!
+
+== 46 A2
+numeral: الدَّرْسُ السَّادِس وَالأَرْبَعُون
+numeral.pron.it: Ad-darsu s-sādis wa l-arbaʿūn
+title: مَا هُوَ تَمُّوز؟
+title.it: Che cos'è tammuz?
+
+voices: f m f m f m f f m f f m f
+dialogue:
+- مَتَى نَلْتَقِي؟ أَنَا حُرَّة فِي تَمُّوز.
+  pron: Matā naltaqī? Anā ḥurra fī tammūz.
+  it: Quando ci vediamo? Io sono libera a tammuz.
+- تَمُّوز؟ مَا هُوَ تَمُّوز؟
+  pron: Tammūz? Mā huwa tammūz?
+  it: Tammuz? Che cos'è (che lui) tammuz?
+- هُوَ الشَّهْرُ الَّذِي بَعْدَ حَزِيرَان!
+  pron: Huwa š-šahru llaḏī baʿda ḥazīrān!
+  it: È il mese (il-quale) dopo haziran!
+- وَمَا هُوَ حَزِيرَان؟ عِنْدَنَا فِي مِصْر نَقُول: يُونْيُو، يُولْيُو.
+  pron: Wa mā huwa ḥazīrān? ʿIndanā fī Miṣr naqūl: yūnyū, yūlyū.
+  it: E che cos'è haziran? Da noi, in Egitto, diciamo yunyu, yulyu.
+- وَنَحْنُ فِي تُونِس نَقُول: جُوَان، جُوِيلِيَة.
+  pron: Wa naḥnu fī Tūnis naqūl: juwān, juwīliya.
+  it: E noi, a Tunisi, diciamo juwan, juwiliya.
+- أَنَا عِنْدِي وَقْت مِنَ العَاشِر إِلَى العِشْرِين مِنْ يُولْيُو.
+  pron: Anā ʿindī waqt mina l-ʿāšir ilā l-ʿišrīn min yūlyū.
+  it: Io ho tempo dal dieci al venti di yulyu.
+- مِنْ تَمُّوز!
+  pron: Min tammūz!
+  it: Di tammuz!
+- مِنْ جُوِيلِيَة!
+  pron: Min juwīliya!
+  it: Di juwiliya!
+- يَا صَدِيقَتَيَّ، هٰذَا صَعْب. مَا رَأْيُكُمَا لَوْ قُلْنَا: فِي الشَّهْرِ السَّابِع؟
+  pron: Yā ṣadīqatayya, hāḏā ṣaʿb. Mā ra'yukumā law qulnā: fī š-šahri s-sābiʿ?
+  it: Amiche mie, è difficile. Che ne dite se dicessimo: nel settimo mese?
+- فِي الشَّهْرِ السَّابِع، يَوْمَ السَّبْت، الخَامِسَ عَشَرَ!
+  pron: Fī š-šahri s-sābiʿ, yawma s-sabt, al-ẖāmisa ʿašara!
+  it: Nel settimo mese, sabato, il quindici!
+- فِكْرَة مُمْتَازَة! وَفِي أَيّ سَاعَة؟
+  pron: Fikra mumtāza! Wa fī ayy sāʿa?
+  it: Ottima idea! E a che ora?
+- السَّابِعَة مَسَاءً.
+  pron: As-sābiʿa masā'an.
+  it: Alle sette di sera.
+- بِتَوْقِيتِ مَنْ؟
+  pron: Bi tawqīti man?
+  it: Con l'ora di chi?
+
+sounds.it:
+1. La doppia mm di «تَمُّوز tammūz» si tiene a lungo, come la doppia di "mamma".
+2. La ū lunga di «يُونْيُو yūnyū» e di «يُولْيُو yūlyū» si tiene a lungo: non è la u di "uomo", che è una w. La y è la i di "ieri".
+
+notes.it:
+1. «نَلْتَقِي naltaqī»: ci vediamo, dal verbo «الْتَقَى iltaqā», incontrarsi, già letto nella lezione 20. «حُرّ ḥurr», libero, ha il plurale «أَحْرَار aḥrār»; detto a una donna è «حُرَّة ḥurra». «فِي تَمُّوز fī tammūz» è "a tammūz", cioè a luglio: il mese si dice con «فِي fī», come in italiano.
+2. «مَا هُوَ تَمُّوز؟ mā huwa tammūz?»: che cos'è tammūz? «هُوَ huwa» sta davanti al nome, dove l'italiano mette "è", ma non è un verbo: alla lettera "che cosa lui tammūz". «الشَّهْرُ الَّذِي بَعْدَ حَزِيرَان aš-šahru llaḏī baʿda ḥazīrān»: il mese dopo ḥazīrān, cioè dopo giugno. «الشَّهْر aš-šahr» ha il plurale «شُهُور šuhūr», e «الَّذِي allaḏī» è il "che" dopo un nome con l'articolo (lezione 43).
+3. I mesi hanno tre serie di nomi. Nel Levante, dove si dice «تَمُّوز tammūz» e «حَزِيرَان ḥazīrān», i nomi vengono dal calendario siriaco; in Egitto e nel Golfo sono quelli del calendario latino; in Tunisia e in Algeria vengono dal francese: «جُوَان juwān», giugno, e «جُوِيلِيَة juwīliya», luglio, sono quelli del dialogo.
+
+| Mese | Levante | Egitto e Golfo |
+| gennaio | كَانُونُ الثَّانِي kānūnu ṯ-ṯānī | يَنَايِر yanāyir |
+| febbraio | شُبَاط šubāṭ | فِبْرَايِر fibrāyir |
+| marzo | آذَار āḏār | مَارِس māris |
+| aprile | نِيسَان nīsān | أَبْرِيل abrīl |
+| maggio | أَيَّار ayyār | مَايُو māyū |
+| giugno | حَزِيرَان ḥazīrān | يُونْيُو yūnyū |
+| luglio | تَمُّوز tammūz | يُولْيُو yūlyū |
+| agosto | آب āb | أَغُسْطُس aġusṭus |
+| settembre | أَيْلُول aylūl | سِبْتَمْبِر sibtambir |
+| ottobre | تِشْرِينُ الأَوَّل tišrīnu l-awwal | أُكْتُوبَر uktūbar |
+| novembre | تِشْرِينُ الثَّانِي tišrīnu ṯ-ṯānī | نُوفِمْبَر nūfimbar |
+| dicembre | كَانُونُ الأَوَّل kānūnu l-awwal | دِيسَمْبَر dīsambar |
+
+4. «مِنَ العَاشِر إِلَى العِشْرِين مِنْ يُولْيُو mina l-ʿāšir ilā l-ʿišrīn min yūlyū»: dal dieci al venti di luglio. La data si dice con l'ordinale e «مِنْ min»: «العَاشِر مِنْ يُولْيُو al-ʿāšir min yūlyū», il dieci di luglio; lo stesso per «الخَامِسَ عَشَرَ مِنْ تَمُّوز al-ẖāmisa ʿašara min tammūz». «مِنَ» e «إِلَى ilā» sono "dal" e "al". «العَاشِر al-ʿāšir» è il decimo, come «الطَّابِقِ العَاشِر aṭ-ṭābiqi l-ʿāšir» della lezione 17.
+5. «يَا صَدِيقَتَيَّ yā ṣadīqatayya»: amiche mie. È il duale con il "mio", come «يَدَايَ yadāya» della lezione 19. «رَأْيُكُمَا ra'yukumā» è il vostro parere, di voi due: il «ـكُمَا» è il "voi" duale, attaccato al nome. «لَوْ قُلْنَا law qulnā», se dicessimo, è il passato dopo «لَوْ law», come «لَوْ ذَهَبْنَا law ḏahabnā» della lezione 40.
+6. «فِي الشَّهْرِ السَّابِع fī š-šahri s-sābiʿ»: nel settimo mese. «الشَّهْرُ السَّابِع aš-šahru s-sābiʿ» è capito da tutti, anche da chi chiama il mese con un altro nome. «سَنَةَ أَلْفَيْن وَعِشْرِين sanata alfayn wa ʿišrīn» è l'anno duemilaventi: prima le migliaia, poi le centinaia, le unità e le decine.
+7. «فِكْرَة مُمْتَازَة fikra mumtāza»: ottima idea. «فِكْرَة fikra» ha due plurali, «أَفْكَار afkār» e «فِكَر fikar». Radici: ف ك ر (f k r): «فِكْرَة fikra» idea, e «فَكَّرَ fakkara» pensare, della forma II, come «عَلَّمَ ʿallama» della lezione 44. Radice و ق ت (w q t): «وَقْت waqt» tempo (lezione 20), e «تَوْقِيت tawqīt» orario.
+8. «بِتَوْقِيتِ مَنْ؟ bi tawqīti man?»: con l'ora di chi? «مَنْ man», chi, sta al posto del secondo nome della catena e vuol dire "di chi"; nella lezione 10 «لِمَنْ liman» lo faceva con «لِـ li-». D'estate Beirut e il Cairo hanno di solito la stessa ora, e Tunisi è indietro di due ore.
+
+ex1:
+- أَنَا حُرّ مِنَ العَاشِر مِنْ تَمُّوز.
+  pron: Anā ḥurr mina l-ʿāšir min tammūz.
+  it: Sono libero dal dieci di tammuz.
+- عِنْدِي عُطْلَة فِي الشَّهْرِ الخَامِس.
+  pron: ʿIndī ʿuṭla fī š-šahri l-ẖāmis.
+  it: Ho le ferie nel quinto mese.
+- هٰذِهِ الفِكْرَة جَيِّدَة جِدًّا.
+  pron: Hāḏihi l-fikra jayyida jiddan.
+  it: Questa idea è davvero buona.
+- لَوْ ذَهَبْنَا إِلَى البَحْر؟
+  pron: Law ḏahabnā ilā l-baḥr?
+  it: E se andassimo al mare?
+- أَنْتِ حُرَّة فِي الخَامِس مِنْ تَمُّوز؟
+  pron: Anti ḥurra fī l-ẖāmis min tammūz?
+  it: Sei libera il cinque di tammuz?
+
+ex2:
+- هَلْ أَنْتَ [حُرّ] غَدًا؟
+  pron: Hal anta ḥurr ġadan?
+  it: Sei libero domani?
+- اليَوْمُ العَاشِر مِنْ [تَمُّوز].
+  pron: Al-yawmu l-ʿāšir min tammūz.
+  it: Oggi è il dieci di tammuz.
+- عِنْدِي [فِكْرَة]، يَا صَدِيقَتِي!
+  pron: ʿIndī fikra, yā ṣadīqatī!
+  it: Ho un'idea, amica mia!
+- الطَّرِيق إِلَى الجَبَل [صَعْب].
+  pron: Aṭ-ṭarīq ilā l-jabal ṣaʿb.
+  it: La strada per la montagna è difficile.
+- نَحْنُ فِي الشَّهْرِ [السَّابِع].
+  pron: Naḥnu fī š-šahri s-sābiʿ.
+  it: Siamo nel settimo mese.
+
+culture.it:
+In Libano, in Siria e in Iraq luglio si dice «تَمُّوز tammūz», come un antico dio della Mesopotamia: è uno dei nomi che dal calendario babilonese sono passati al siriaco e poi all'arabo. In Egitto e nel Golfo si dice «يُولْيُو yūlyū», dal latino, come in Europa; in Tunisia «جُوِيلِيَة juwīliya», dal francese. Accanto a questi mesi corre l'anno islamico, di dodici lune: è più corto di quello solare di circa undici giorni, e per questo le sue feste cambiano data ogni anno.
+
+== 47 A2
+numeral: الدَّرْسُ السَّابِع وَالأَرْبَعُون
+numeral.pron.it: Ad-darsu s-sābiʿ wa l-arbaʿūn
+title: بِعْتُ السَّيَّارَة
+title.it: Ho venduto la macchina
+
+voices: f m f m f m f m f m f m
+dialogue:
+- جَدِّي، أَيْنَ سَيَّارَتُك؟
+  pron: Jaddī, ayna sayyāratuk?
+  it: Nonno, dov'è la tua macchina?
+- بِعْتُهَا أَمْسِ. قَالَتْ جَدَّتُك إِنَّهَا قَدِيمَة وَخَطِيرَة.
+  pron: Biʿtuhā amsi. Qālat jaddatuk innahā qadīma wa ẖaṭīra.
+  it: L'ho venduta ieri. Tua nonna ha detto che è vecchia e pericolosa.
+- بِعْتَ السَّيَّارَة؟ وَكَيْفَ نِمْتَ؟
+  pron: Biʿta s-sayyāra? Wa kayfa nimta?
+  it: Hai venduto la macchina? E come hai dormito?
+- لَمْ أَنَمْ! نَامَتْ جَدَّتُك، وَأَنَا قُمْتُ ثَلَاثَ مَرَّات، وَنَظَرْتُ مِنَ النَّافِذَة إِلَى مَكَانِهَا الفَارِغ.
+  pron: Lam anam! Nāmat jaddatuk, wa anā qumtu ṯalāṯa marrāt, wa naẓartu mina n-nāfiḏa ilā makānihā l-fāriġ.
+  it: Non ho dormito! Tua nonna ha dormito, e io mi sono alzato tre volte e ho guardato dalla finestra il suo posto vuoto.
+- مِسْكِين! وَمَنِ اشْتَرَاهَا؟
+  pron: Miskīn! Wa mani štarāhā?
+  it: Poverino! E chi l'ha comprata?
+- شَابّ مِنَ الحَيّ. زُرْتُهُ اليَوْم صَبَاحًا.
+  pron: Šābb mina l-ḥayy. Zurtuhu l-yawm ṣabāḥan.
+  it: Un ragazzo del quartiere. Sono andato a trovarlo stamattina (oggi, di mattina).
+- زُرْتَهُ؟ لِمَاذَا؟
+  pron: Zurtahu? Limāḏā?
+  it: Sei andato da lui? Perché?
+- أَرَدْتُ أَنْ أَرَاهَا. ثُمَّ قُلْتُ لَهُ: “بِعْنِي السَّيَّارَة!”
+  pron: Aradtu an arāhā. Ṯumma qultu lahu: “Biʿnī s-sayyāra!”
+  it: Volevo vederla. Poi gli ho detto: "Vendimi la macchina!"
+- وَمَاذَا قَالَ؟
+  pron: Wa māḏā qāla?
+  it: E lui che cosa ha detto?
+- قَالَ: “لَنْ أَبِيعَهَا، يَا عَمِّي: هِيَ سَيَّارَة مُمْتَازَة!”
+  pron: Qāla: “Lan abīʿahā, yā ʿammī: hiya sayyāra mumtāza!”
+  it: Ha detto: "Non la vendo, zio: è una macchina eccellente!"
+- وَالآن؟
+  pron: Wa l-ān?
+  it: E adesso?
+- الآن هِيَ أَمَامَ البَاب: اشْتَرَيْتُهَا بِأَلْفِ دِرْهَم أَكْثَر!
+  pron: Al-ān hiya amāma l-bāb: ištaraytuhā bi alfi dirham akṯar!
+  it: Adesso è davanti alla porta: l'ho ricomprata per mille dirham in più!
+
+sounds.it:
+1. In «نِمْتَ nimta» la i è breve, in «نَامَتْ nāmat» la ā è lunga: è lo stesso verbo, e dalla vocale l'orecchio sente la persona prima della desinenza.
+2. Lo stesso in «قُلْتُ qultu» e «قَالَ qāla»: davanti alla -t, la ā lunga di «قَالَ» diventa una u breve.
+
+notes.it:
+1. «بِعْتُهَا biʿtuhā»: l'ho venduta. Il verbo, la persona e l'oggetto stanno in una parola sola: «بِعْتُ biʿtu» è "ho venduto", «ـهَا» è "lei", cioè la macchina. «بَاعَ bāʿa», vendere, fa al presente «يَبِيع yabīʿ». «إِنَّ inna» dopo «قَالَ qāla» è il "che" del dire, come nella lezione 37: «قَالَتْ جَدَّتُك إِنَّهَا qālat jaddatuk innahā» è "ha detto che è".
+2. I verbi con la vocale lunga in mezzo si dividono in tre famiglie dal presente: «قَالَ qāla», «يَقُول yaqūl» (così «زَارَ zāra», «قَامَ qāma», «كَانَ kāna»); «بَاعَ bāʿa», «يَبِيع yabīʿ» (così «عَاشَ ʿāša», «طَارَ ṭāra»); «نَامَ nāma», «يَنَام yanām» (così «خَافَ ẖāfa»). La vocale lunga si accorcia davanti alla desinenza che comincia con consonante: «قُلْتُ qultu», «بِعْتَ biʿta», «نِمْتَ nimta», «قُمْتُ qumtu». Dopo «لَمْ lam» e all'imperativo si accorcia: «لَمْ أَنَمْ lam anam», «بِعْ biʿ», «قُلْ qul». Altrove resta lunga: «نَامَتْ nāmat».
+
+| Passato | Presente | Con لَمْ | Ordine |
+| قَالَ qāla | يَقُول yaqūl | لَمْ يَقُلْ lam yaqul | قُلْ qul |
+| بَاعَ bāʿa | يَبِيع yabīʿ | لَمْ يَبِعْ lam yabiʿ | بِعْ biʿ |
+| نَامَ nāma | يَنَام yanām | لَمْ يَنَمْ lam yanam | نَمْ nam |
+
+3. Radici: «قُمْتُ qumtu» viene da ق و م (q w m): «قَامَ qāma» alzarsi, al presente «يَقُوم yaqūm», e «مَقَام maqām» è il luogo dove si sta e, nella musica araba, il modo. «مَكَانِهَا makānihā» viene da ك و ن (k w n): «كَانَ kāna» essere, e «مَكَان makān», il posto dove una cosa è, con il plurale «أَمَاكِن amākin».
+4. «مَنِ اشْتَرَاهَا؟ Mani štarāhā?»: chi l'ha comprata? «اشْتَرَى ištarā», comprare, al presente fa «يَشْتَرِي yaštarī»; davanti a un pronome attaccato la ى diventa ا, come in «اشْتَرَاهَا ištarāhā».
+5. «زُرْتُهُ اليَوْم صَبَاحًا zurtuhu l-yawm ṣabāḥan»: sono andato a trovarlo stamattina, alla lettera "oggi, di mattina". «زُرْتُهُ zurtuhu» è fatto come «بِعْتُهَا biʿtuhā»: il verbo, la persona e l'oggetto in una parola. «شَابّ šābb» giovane ha il plurale «شَبَاب šabāb»; «حَيّ ḥayy» quartiere ha il plurale «أَحْيَاء aḥyā'».
+6. «بِعْنِي السَّيَّارَة biʿnī s-sayyāra»: vendimi la macchina. Il verbo ha due oggetti, la persona e la cosa, senza nessuna "a": «بِعْنِي biʿnī» è "vendi-mi". «أَرَدْتُ aradtu», volevo, è il passato di «أَرَادَ arāda», volere, e segue le stesse regole: la vocale lunga si accorcia davanti a «ـتُ».
+7. «لَنْ أَبِيعَهَا lan abīʿahā»: non la vendo. Dopo «لَنْ lan» il verbo prende la -a, e la ī resta lunga: «أَبِيعَ abīʿa». «يَا عَمِّي yā ʿammī»: zio, detto a un uomo più anziano; «عَمّ ʿamm» è lo zio da parte di padre, e «يَا عَمِّي» l'hai già letto nella lezione 26.
+8. «بِأَلْفِ دِرْهَم أَكْثَر bi alfi dirham akṯar»: per mille dirham in più. «بِـ» vuol dire "per" davanti al prezzo, e dopo «أَلْف alf» mille il nome è al singolare. «دِرْهَم dirham», dirham, moneta, ha il plurale «دَرَاهِم darāhim». «أَكْثَر akṯar», di più, è della lezione 41.
+
+ex1:
+- هَلْ بِعْتِ السَّيَّارَة أَمْسِ؟
+  pron: Hal biʿti s-sayyāra amsi?
+  it: Hai venduto la macchina ieri?
+- نَامَ الوَلَد جَيِّدًا أَمْسِ.
+  pron: Nāma l-walad jayyidan amsi.
+  it: Il ragazzo ha dormito bene ieri.
+- لَمْ أَبِعْ هٰذِهِ السَّيَّارَة.
+  pron: Lam abiʿ hāḏihi s-sayyāra.
+  it: Non ho venduto questa macchina.
+- قُلْ لِي، أَيْنَ الصُّورَة؟
+  pron: Qul lī, ayna ṣ-ṣūra?
+  it: Dimmi, dov'è la foto?
+- بِعْنَا البَيْتَ القَدِيم أَمْسِ.
+  pron: Biʿnā l-bayta l-qadīm amsi.
+  it: Abbiamo venduto la casa vecchia ieri.
+
+ex2:
+- الرَّجُل [بَاعَ] السَّيَّارَة أَمْسِ.
+  pron: Ar-rajul bāʿa s-sayyāra amsi.
+  it: L'uomo ha venduto la macchina ieri.
+- الوَلَد [قَامَ] مِنَ الكُرْسِيّ.
+  pron: Al-walad qāma mina l-kursiyy.
+  it: Il ragazzo si è alzato dalla sedia.
+- أَيْنَ [اشْتَرَى] أَبِي السَّيَّارَة؟
+  pron: Ayna štarā abī s-sayyāra?
+  it: Dove ha comprato la macchina mio padre?
+- عَمِّي [يَبِيعُ] السَّمَك فِي السُّوق.
+  pron: ʿAmmī yabīʿu s-samak fī s-sūq.
+  it: Mio zio vende il pesce al mercato.
+- هٰذَا الطَّرِيق [خَطِير] جِدًّا.
+  pron: Hāḏā ṭ-ṭarīq ẖaṭīr jiddan.
+  it: Questa strada è molto pericolosa.
+
+== 48 A2
+numeral: الدَّرْسُ الثَّامِن وَالأَرْبَعُون
+numeral.pron.it: Ad-darsu ṯ-ṯāmin wa l-arbaʿūn
+title: بِلَا هَوَاتِف
+title.it: Senza telefoni
+
+voices: f m f m f m f m f m f m
+dialogue:
+- أَبِي، كَيْفَ كُنْتُمْ تَعِيشُون بِلَا هَوَاتِف؟
+  pron: Abī, kayfa kuntum taʿīšūn bilā hawātif?
+  it: Papà, come vivevate senza telefoni?
+- كُنَّا نَعِيش جَيِّدًا! كُنْتُ أَلْعَب مَعَ أَوْلَادِ الحَيّ كُلّ مَسَاء.
+  pron: Kunnā naʿīš jayyidan! Kuntu alʿab maʿa awlādi l-ḥayy kull masā'.
+  it: Vivevamo bene! Giocavo (ero io-gioco) con i ragazzi del quartiere ogni sera.
+- وَكَيْفَ كُنْتَ تَتَّصِل بِهِمْ؟
+  pron: Wa kayfa kunta tattaṣil bihim?
+  it: E come li chiamavi?
+- كُنْتُ أَقِف تَحْتَ النَّافِذَة، وَكُنْتُ أَصْرُخ بِصَوْت عَالٍ: “يَا حَسَن!”
+  pron: Kuntu aqif taḥta n-nāfiḏa, wa kuntu aṣruẖ bi ṣawt ʿālin: “Yā Ḥasan!”
+  it: Stavo sotto la finestra e urlavo a voce alta: "Hasan!"
+- وَالجِيرَان؟
+  pron: Wa l-jīrān?
+  it: E i vicini?
+- كَانَ الجِيرَان يَصْرُخُون أَيْضًا: “حَسَن لَيْسَ هُنَا!”
+  pron: Kāna l-jīrān yaṣruẖūn ayḍan: “Ḥasan laysa hunā!”
+  it: Anche i vicini urlavano: "Hasan non c'è!"
+- وَمَتَى كُنْتَ تَرْجِع إِلَى البَيْت؟
+  pron: Wa matā kunta tarjiʿ ilā l-bayt?
+  it: E quando tornavi a casa?
+- عِنْدَ الغُرُوب. كَانَتْ أُمِّي تَعْرِف دَائِمًا أَيْنَ كُنْتُ.
+  pron: ʿInda l-ġurūb. Kānat ummī taʿrif dā'iman ayna kuntu.
+  it: Al tramonto. Mia madre sapeva sempre dov'ero.
+- كَيْفَ؟ لَمْ يَكُنْ عِنْدَك هَاتِف!
+  pron: Kayfa? Lam yakun ʿindak hātif!
+  it: Come? Non avevi il telefono!
+- كَانَ عِنْدَنَا شَيْء أَقْوَى مِنَ الإِنْتَرْنِت.
+  pron: Kāna ʿindanā šay' aqwā mina l-intarnit.
+  it: Avevamo una cosa più forte di internet.
+- مَا هُوَ؟
+  pron: Mā huwa?
+  it: Che cos'era?
+- الجَدَّات عِنْدَ النَّوَافِذ!
+  pron: Al-jaddāt ʿinda n-nawāfiḏ!
+  it: Le nonne alla finestra!
+
+sounds.it:
+1. In «كُنَّا kunnā» la n è doppia: tienila, come in "panna". In «كُنْتُ kuntu» e «كُنْتُمْ kuntum» ce n'è una sola.
+2. In «عَالٍ ʿālin» la -in finale si sente, perché la parola non ha l'articolo.
+
+notes.it:
+1. «كَيْفَ كُنْتُمْ تَعِيشُون kayfa kuntum taʿīšūn»: come vivevate? L'imperfetto è «كَانَ kāna» nel passato più il presente, con la stessa persona: «كُنْتُ أَلْعَب kuntu alʿab» giocavo, «كَانَتْ تَعْرِف kānat taʿrif» sapeva, «كُنَّا نَعِيش kunnā naʿīš» vivevamo. Dice l'abitudine o ciò che stava accadendo. Il passato semplice serve per ciò che è successo una volta: «لَعِبْتُ laʿibtu» ho giocato.
+2. «بِلَا bilā» vuol dire senza, e il nome che segue sta senza articolo: «بِلَا هَوَاتِف bilā hawātif», senza telefoni. «أَوْلَادِ الحَيّ awlādi l-ḥayy» sono i ragazzi del quartiere, con «حَيّ ḥayy» della lezione 47; «كُلّ مَسَاء kull masā'» è ogni sera.
+3. «كُنْتُ أَقِف kuntu aqif», stavo in piedi, da «وَقَفَ waqafa», fermarsi (lezione 25) e stare in piedi; «أَصْرُخ aṣruẖ» è il presente di «صَرَخَ ṣaraẖa», gridare, già visto nella lezione 39. «بِصَوْت عَالٍ bi ṣawt ʿālin», a voce alta: l'aggettivo finisce in -in senza articolo, e con l'articolo diventa «العَالِي al-ʿālī».
+4. «كَانَ الجِيرَان يَصْرُخُون kāna l-jīrān yaṣruẖūn»: «كَانَ kāna» davanti al suo soggetto resta al singolare; il verbo dopo il soggetto è al plurale. Il plurale di «جَار jār», vicino, è «جِيرَان jīrān».
+5. «عِنْدَ الغُرُوب ʿinda l-ġurūb»: al tramonto; davanti a un momento «عِنْدَ ʿinda» è "a". Radici: «غُرُوب ġurūb», tramonto, viene da غ ر ب (ġ r b), come «غَرْب ġarb», ovest, e «المَغْرِب al-Maġrib», il Marocco, cioè il paese dove il sole tramonta. «غَرِيب ġarīb», strano, che viene da lontano, è della lezione 18.
+6. «كَانَ عِنْدَنَا شَيْء kāna ʿindanā šay'» è "avevamo una cosa". «كَانَ عِنْدِي kāna ʿindī» è "avevo": «كَانَ kāna» non cambia con il possessore. «لَمْ يَكُنْ عِنْدِي lam yakun ʿindī» è "non avevo". «أَقْوَى aqwā», più forte, è il comparativo, con «مِنَ mina» davanti all'articolo, come nella lezione 41.
+7. «الجَدَّات al-jaddāt» è il plurale di «جَدَّة jadda», nonna, e «النَّوَافِذ an-nawāfiḏ» è il plurale di «نَافِذَة nāfiḏa», finestra, della lezione 9.
+
+ex1:
+- كُنَّا نَلْعَب فِي الشَّارِع.
+  pron: Kunnā nalʿab fī š-šāriʿ.
+  it: Giocavamo in strada.
+- كَانَ عِنْدِي هَاتِف قَدِيم.
+  pron: Kāna ʿindī hātif qadīm.
+  it: Avevo un vecchio telefono.
+- أَيْنَ كُنْتَ تَعِيش، يَا جَدِّي؟
+  pron: Ayna kunta taʿīš, yā jaddī?
+  it: Dove vivevi, nonno?
+- كَانَ الجِيرَان يَقِفُون أَمَامَ البَاب.
+  pron: Kāna l-jīrān yaqifūn amāma l-bāb.
+  it: I vicini stavano davanti alla porta.
+- لَمْ يَكُنْ عِنْدِي وَقْت.
+  pron: Lam yakun ʿindī waqt.
+  it: Non avevo tempo.
+
+ex2:
+- [كُنْتُ] أَلْعَب هُنَاكَ كُلّ يَوْم.
+  pron: Kuntu alʿab hunāka kull yawm.
+  it: Giocavo lì ogni giorno.
+- [كَانَتْ] أُمِّي تَعْرِفُ الطَّرِيق.
+  pron: Kānat ummī taʿrifu ṭ-ṭarīq.
+  it: Mia madre conosceva la strada.
+- أَنَا أَعِيش [بِلَا] هَاتِف.
+  pron: Anā aʿīš bilā hātif.
+  it: Vivo senza telefono.
+- أَرْجِع إِلَى البَيْت عِنْدَ [الغُرُوب].
+  pron: Arjiʿ ilā l-bayt ʿinda l-ġurūb.
+  it: Torno a casa al tramonto.
+- هٰذَا الجَبَل [عَالٍ] جِدًّا.
+  pron: Hāḏā l-jabal ʿālin jiddan.
+  it: Questa montagna è molto alta.
+
+== 49 A2
+kind: revision
+numeral: الدَّرْسُ التَّاسِع وَالأَرْبَعُون
+numeral.pron.it: Ad-darsu t-tāsiʿ wa l-arbaʿūn
+title: مُرَاجَعَة
+title.it: Ripasso
+
+voices: m f m f m f m
+dialogue:
+- صَبَاحَ الخَيْر! عَفْوًا، يَا سَيِّدَتِي، أَلَمْ تَكُونِي مُعَلِّمَة فِي مَدْرَسَةِ الحَيّ؟
+  pron: Ṣabāḥa l-ẖayr! ʿAfwan, yā sayyidatī, alam takūnī muʿallima fī madrasati l-ḥayy?
+  it: Buongiorno! Mi scusi, signora, Lei non era insegnante nella scuola del quartiere?
+  refs: 1 7 18 22 41 44 47
+- نَعَمْ، عَلَّمْتُ هُنَاكَ ثَلَاثِين سَنَة. كَانَ عِنْدِي تَلَامِيذ كَثِيرُون. مَنْ أَنْتَ؟
+  pron: Naʿam, ʿallamtu hunāka ṯalāṯīn sana. Kāna ʿindī talāmīḏ kaṯīrūn. Man anta?
+  it: Sì, ho insegnato lì trent'anni. Avevo molti alunni. Chi è Lei?
+  refs: 1 10 17 44 48
+- أَنَا الوَلَدُ الَّذِي كَانَ يَجْلِس بِجَانِبِ النَّافِذَة!
+  pron: Anā l-waladu llaḏī kāna yajlis bi jānibi n-nāfiḏa!
+  it: Sono il ragazzo che sedeva accanto alla finestra!
+  refs: 8 9 11 36 43
+- الوَلَدُ الَّذِي كَانَ يَنْظُر إِلَى العَصَافِير؟ الَّذِي لَمْ يَكُنْ يَكْتُبُ الدُّرُوس؟
+  pron: Al-waladu llaḏī kāna yanẓur ilā l-ʿaṣāfīr? Allaḏī lam yakun yaktubu d-durūs?
+  it: Il ragazzo che guardava gli uccellini? Quello che non scriveva le lezioni?
+  refs: 16 20 34 43 48
+- نَعَمْ، هُوَ أَنَا! كُنْتُ أُحِبُّ السَّمَاء أَكْثَر مِنَ الكُتُب. وَكُنْتِ تَقُولِين لِي: “لَنْ تَنْجَحَ أَبَدًا!”
+  pron: Naʿam, huwa anā! Kuntu uḥibbu s-samā' akṯar mina l-kutub. Wa kunti taqūlīn lī: “Lan tanjaḥa abadan!”
+  it: Sì, sono io! Amavo il cielo più dei libri. E Lei mi diceva: "Non ce la farai mai!"
+  refs: 22 29 33 34 36 41 48
+- قُلْتُ ذٰلِكَ؟ آسِفَة! وَمَاذَا تَعْمَلُ الآن؟
+  pron: Qultu ḏālika? Āsifa! Wa māḏā taʿmalu l-ān?
+  it: L'ho detto io? Mi dispiace! E adesso che lavoro fa?
+  refs: 2 17 22 41 47
+- الآن؟ أَنَا طَيَّار، يَا سَيِّدَتِي!
+  pron: Al-ān? Anā ṭayyār, yā sayyidatī!
+  it: Adesso? Sono un pilota, signora!
+  refs: 7 36
+
+aside.it:
+Domani inizia la seconda onda: dalla lezione 50 ogni giorno, oltre alla lezione nuova, ne torna una vecchia, a partire dalla prima, da dire ad alta voce partendo dall'italiano. Queste quarantanove lezioni ti sembreranno facili: e quella sarà la prova.
+
+notes.it:
+Questa settimana hai imparato a legare una frase a un nome con «الَّذِي allaḏī», a dire ciò che si faceva con «كَانَ kāna» e il presente, a riconoscere la forma II dei verbi, a usare i verbi come «قَالَ qāla», a dare il plurale per famiglie e a dire una data. Le tabelle servono quando ti manca una forma: non c'è niente da imparare a memoria.
+Le parole nuove di questo dialogo: «أَلَمْ alam», che apre una domanda al passato e si aspetta un sì; «مُعَلِّم muʿallim», maestro, qui al femminile «مُعَلِّمَة muʿallima»; «تِلْمِيذ tilmīḏ», scolaro, con il plurale «تَلَامِيذ talāmīḏ»; «عُصْفُور ʿuṣfūr», uccellino, con il plurale «عَصَافِير ʿaṣāfīr»; «طَيَّار ṭayyār», pilota.
+
+1. Il "che" dopo un nome (lezione 43).
+Il "che" concorda con il nome che lo precede. Da solo, «الَّذِي allaḏī» vuol dire "quello che" o "chi".
+
+| Il nome | Il "che" | Esempio | Lezione |
+| maschile singolare | الَّذِي allaḏī | الرَّجُلُ الَّذِي يَنَام ar-rajulu llaḏī yanām | 43 |
+| maschile singolare | الَّذِي allaḏī | الوَلَدُ الَّذِي كَانَ يَجْلِس al-waladu llaḏī kāna yajlis | 49 |
+| femminile singolare | الَّتِي allatī | المَرْأَةُ الَّتِي تَرْقُص al-mar'atu llatī tarquṣ | 43 |
+| femminile singolare | الَّتِي allatī | عَمَّتِي الَّتِي تَعِيش ʿammatī llatī taʿīš | 43 |
+| persone al plurale | الَّذِينَ allaḏīna | الأَوْلَادُ الَّذِينَ يَأْكُلُونَ al-awlādu llaḏīna ya'kulūna | 43 |
+| da solo | الَّذِي allaḏī | هٰذَا الَّذِي لَهُ شَارِب hāḏā llaḏī lahu šārib | 43 |
+
+Completamento: per le cose al plurale si usa «الَّتِي allatī», come per il femminile. Dopo un nome senza articolo non c'è nessuna parola: «رَجُل يَنَام rajul yanām», un uomo che dorme.
+
+2. L'imperfetto: «كَانَ kāna» più il presente (lezione 48).
+«كَانَ kāna» al passato, con la stessa persona del presente, dice ciò che si faceva ogni volta o che stava succedendo. Il passato semplice serve per ciò che è successo una volta. Davanti al soggetto «كَانَ» resta al singolare.
+
+| Persona | Imperfetto | Passato |
+| io | كُنْتُ أَلْعَب kuntu alʿab | لَعِبْتُ laʿibtu |
+| tu (uomo) | كُنْتَ تَلْعَب kunta talʿab | لَعِبْتَ laʿibta |
+| tu (donna) | كُنْتِ تَلْعَبِين kunti talʿabīn | لَعِبْتِ laʿibti |
+| lui | كَانَ يَلْعَب kāna yalʿab | لَعِبَ laʿiba |
+| lei | كَانَتْ تَلْعَب kānat talʿab | لَعِبَتْ laʿibat |
+| noi | كُنَّا نَلْعَب kunnā nalʿab | لَعِبْنَا laʿibnā |
+| voi | كُنْتُمْ تَلْعَبُون kuntum talʿabūn | لَعِبْتُمْ laʿibtum |
+| loro | كَانُوا يَلْعَبُون kānū yalʿabūn | لَعِبُوا laʿibū |
+
+Nei dialoghi:
+
+| Esempio | Lezione |
+| كُنْتُ أَقِف kuntu aqif | 48 |
+| كُنْتَ تَتَّصِل kunta tattaṣil | 48 |
+| كُنْتِ تَقُولِين kunti taqūlīn | 49 |
+| كَانَ يَجْلِس kāna yajlis | 49 |
+| كَانَتْ أُمِّي تَعْرِف kānat ummī taʿrif | 48 |
+| كُنَّا نَعِيش kunnā naʿīš | 48 |
+| كُنْتُمْ تَعِيشُون kuntum taʿīšūn | 48 |
+
+Completamento: nei dialoghi hai letto l'imperfetto di io, di tu, di lui, di lei, di noi e di voi; le altre forme completano la tabella.
+
+Avere, nei tre tempi:
+
+| Tempo | Forma | Senso |
+| presente | عِنْدِي ʿindī | ho |
+| passato | كَانَ عِنْدِي kāna ʿindī | avevo |
+| futuro | سَيَكُون عِنْدِي sayakūn ʿindī | avrò |
+
+Completamento: hai letto «عِنْدِي ʿindī» (lezione 2) e «كَانَ عِنْدَنَا kāna ʿindanā» (lezione 48); il futuro si fa con «سَيَكُون sayakūn» (lezione 8).
+
+3. I verbi con la vocale lunga in mezzo (lezioni 42 e 47).
+La vocale lunga si accorcia davanti a una desinenza che comincia con consonante, come in «قُلْتُ qultu», e resta lunga negli altri casi, come in «نَامَتْ nāmat».
+
+| Persona | قَالَ qāla | بَاعَ bāʿa | نَامَ nāma |
+| io | قُلْتُ qultu | بِعْتُ biʿtu | نِمْتُ nimtu |
+| tu (uomo) | قُلْتَ qulta | بِعْتَ biʿta | نِمْتَ nimta |
+| tu (donna) | قُلْتِ qulti | بِعْتِ biʿti | نِمْتِ nimti |
+| lui | قَالَ qāla | بَاعَ bāʿa | نَامَ nāma |
+| lei | قَالَتْ qālat | بَاعَتْ bāʿat | نَامَتْ nāmat |
+| noi | قُلْنَا qulnā | بِعْنَا biʿnā | نِمْنَا nimnā |
+| voi | قُلْتُمْ qultum | بِعْتُمْ biʿtum | نِمْتُمْ nimtum |
+| loro | قَالُوا qālū | بَاعُوا bāʿū | نَامُوا nāmū |
+
+Completamento: nei dialoghi hai letto le forme di io, di tu, di lui e di lei; le altre completano la tabella.
+
+4. La forma II (lezione 44).
+Il verbo raddoppia la consonante di mezzo e vuol dire far fare qualcosa, o fare a fondo. Il presente comincia con yu- e l'ordine non ha alif.
+
+| Senso | Passato | Presente | Ordine | Participio | Nome del verbo |
+| insegnare | عَلَّمَ ʿallama | يُعَلِّم yuʿallim | عَلِّمْ ʿallim | مُعَلِّم muʿallim | تَعْلِيم taʿlīm |
+| cambiare | غَيَّرَ ġayyara | يُغَيِّر yuġayyir | غَيِّرْ ġayyir | مُغَيِّر muġayyir | تَغْيِير taġyīr |
+| fotografare | صَوَّرَ ṣawwara | يُصَوِّر yuṣawwir | صَوِّرْ ṣawwir | مُصَوِّر muṣawwir | تَصْوِير taṣwīr |
+
+Completamento: nei dialoghi hai letto «عَلِّمْنِي ʿallimnī», «غَيِّرِي ġayyirī» e «أُصَوِّر uṣawwir» (lezione 44) e «عَلَّمْتُ ʿallamtu» (lezione 49); le altre forme completano la tabella.
+
+5. I plurali per famiglie (lezioni 9, 10, 21, 43, 45, 48).
+Il singolare non dà il plurale: le famiglie aiutano a ricordarlo, ma i due si imparano insieme.
+
+| Famiglia | Singolare | Plurale |
+| u - ū | بَيْت bayt | بُيُوت buyūt |
+| u - ū | صَحْن ṣaḥn | صُحُون ṣuḥūn |
+| u - ū | دَرْس dars | دُرُوس durūs |
+| a - ā con hamza in testa | وَلَد walad | أَوْلَاد awlād |
+| a - ā con hamza in testa | بَاب bāb | أَبْوَاب abwāb |
+| a - ā con hamza in testa | كُوب kūb | أَكْوَاب akwāb |
+| i - ā | رَجُل rajul | رِجَال rijāl |
+| i - ā | جَبَل jabal | جِبَال jibāl |
+| i - ā | بَحْر baḥr | بِحَار biḥār |
+| quattro consonanti | صُنْدُوق ṣundūq | صَنَادِيق ṣanādīq |
+| quattro consonanti | مِفْتَاح miftāḥ | مَفَاتِيح mafātīḥ |
+| quattro consonanti | مَطْبَخ maṭbaẖ | مَطَابِخ maṭābiẖ |
+| plurale in -ūn | جَاهِز jāhiz | جَاهِزُون jāhizūn |
+| plurale in -āt | جَدَّة jadda | جَدَّات jaddāt |
+
+Completamento: quasi tutti i plurali li hai letti nei dialoghi; gli altri completano le famiglie. I plurali di quattro consonanti non prendono mai né -an né -un.
+
+6. La data (lezione 46).
+Il giorno è un ordinale con «مِنْ min» e il mese: «العَاشِر مِنْ يُولْيُو al-ʿāšir min yūlyū» è il dieci di luglio, alla lettera "il decimo di luglio".
+
+| Parte della data | Esempio |
+| giorno | الخَامِسَ عَشَرَ al-ẖāmisa ʿašara |
+| mese | تَمُّوز tammūz |
+| anno | سَنَةَ أَلْفَيْن وَعِشْرِين sanata alfayn wa ʿišrīn |
+
+Completamento: giorno e mese li hai letti nella lezione 46; l'anno qui è il duemilaventi.
+
+7. Radici (lezioni 8, 23, 25, 36, 43, 44, 47, 49).
+Il numero dopo il senso è la lezione in cui hai letto la parola.
+
+| Radice | Parola | Senso |
+| ط ي ر ṭ y r | طِرْتَ ṭirta | hai volato (36) |
+| ط ي ر ṭ y r | طَيَّار ṭayyār | pilota (49) |
+| ط ي ر ṭ y r | مَطَار maṭār | aeroporto (25) |
+| ط ي ر ṭ y r | طَائِرَة ṭā'ira | aereo |
+| ع ل م ʿ l m | عَلِّمْنِي ʿallimnī | insegnami (44) |
+| ع ل م ʿ l m | مُعَلِّمَة muʿallima | maestra (49) |
+| ع ل م ʿ l m | عِلْم ʿilm | scienza |
+| ص و ر ṣ w r | صُوَر ṣuwar | foto, plurale (43) |
+| ص و ر ṣ w r | تَصْوِير taṣwīr | fotografia (23) |
+| ك و ن k w n | كَانَ kāna | era (8) |
+| ك و ن k w n | مَكَان makān | posto (47) |
+
+Completamento: le parole senza numero non stanno nei dialoghi.
+
+== 50 A2
+numeral: الدَّرْسُ الخَمْسُون
+numeral.pron.it: Ad-darsu l-ẖamsūn
+title: مِثْلَ الأَخْبَار
+title.it: Come il telegiornale
+
+voices: m m m m m m m m m m
+dialogue:
+- كَيْفَ كَانَ يَوْمُكَ الأَوَّل فِي القَاهِرَة، يَا مَارْكُو؟
+  pron: Kayfa kāna yawmuka l-awwal fī l-Qāhira, yā Mārkū?
+  it: Com'è andato il tuo primo giorno al Cairo, Marco?
+- كَانَ رَائِعًا! عِنْدَمَا وَصَلْتُ إِلَى المَحَطَّة، كَانَتْ عِنْدِي حَقِيبَتَان، فَأَخَذْتُ سَيَّارَةَ أُجْرَة.
+  pron: Kāna rā'iʿan! ʿIndamā waṣaltu ilā l-maḥaṭṭa, kānat ʿindī ḥaqībatān, fa aẖaḏtu sayyārata ujra.
+  it: Stupendo! Quando sono arrivato alla stazione, avevo (presso-di-me) due valigie, e ho preso un taxi.
+- وَهَلْ تَكَلَّمْتَ بِالعَرَبِيَّة مَعَ السَّائِق؟
+  pron: Wa hal takallamta bi l-ʿarabiyya maʿa s-sā'iq?
+  it: E hai parlato in arabo con l'autista?
+- طَبْعًا. وَلَمَّا قُلْتُ لَهُ: “أُرِيدُ الذَّهَاب إِلَى وَسَطِ المَدِينَة”، ضَحِكَ كَثِيرًا.
+  pron: Ṭabʿan. Wa lammā qultu lahu: “Urīdu ḏ-ḏahāb ilā wasaṭi l-madīna”, ḍaḥika kaṯīran.
+  it: Certo. Quando gli ho detto: "Voglio andare in centro", ha riso molto.
+- لِمَاذَا ضَحِكَ؟
+  pron: Limāḏā ḍaḥika?
+  it: Perché ha riso?
+- لِأَنَّنِي أَتَكَلَّم مِثْلَ الأَخْبَار فِي التِّلِفِزْيُون!
+  pron: Li'annanī atakallam miṯla l-aẖbār fī t-tilifizyūn!
+  it: Perché parlo come il telegiornale in televisione!
+- وَهَلْ فَهِمْتَهُ أَنْتَ؟
+  pron: Wa hal fahimtahu anta?
+  it: E tu l'hai capito?
+- لَا! عِنْدَمَا يَتَكَلَّمُ المِصْرِيُّون بِسُرْعَة، لَا أَفْهَم كَلِمَة وَاحِدَة. وَلٰكِنَّهُ كَانَ لَطِيفًا: سَأَلَنِي عَنِ الطَّقْس.
+  pron: Lā! ʿIndamā yatakallamu l-miṣriyyūn bi surʿa, lā afham kalima wāḥida. Wa lākinnahu kāna laṭīfan: sa'alanī ʿani ṭ-ṭaqs.
+  it: No! Quando gli egiziani parlano in fretta, non capisco una parola. Ma è stato gentile: mi ha chiesto del tempo.
+- وَلِمَاذَا عَنِ الطَّقْس؟
+  pron: Wa limāḏā ʿani ṭ-ṭaqs?
+  it: E perché del tempo?
+- لِأَنَّ الأَخْبَار تَنْتَهِي دَائِمًا بِالطَّقْس!
+  pron: Li'anna l-aẖbār tantahī dā'iman bi ṭ-ṭaqs!
+  it: Perché il telegiornale finisce sempre con il tempo!
+
+sounds.it:
+1. «لِأَنَّنِي li'annanī» e «لِأَنَّ li'anna»: fra la i e la a c'è la hamza, un colpo di gola: la voce si ferma un attimo, e le due vocali non si fondono.
+2. «عِنْدَمَا ʿindamā» si dice come una parola sola, con la ʿ in gola all'inizio. La ā finale è lunga: un italiano la accorcia, ma qui non va accorciata.
+
+notes.it:
+1. «عِنْدَمَا وَصَلْتُ ʿindamā waṣaltu»: quando sono arrivato. «عِنْدَمَا ʿindamā» è il "quando" che lega due fatti, con qualsiasi tempo, e il verbo viene subito dopo; «مَتَى matā» (lezione 20) serve solo a chiedere. «عِنْدَمَا يَتَكَلَّمُ المِصْرِيُّون ʿindamā yatakallamu l-miṣriyyūn» è "quando parlano gli egiziani": il verbo, messo prima del soggetto, resta al singolare. «مِصْرِيّ miṣriyy» (egiziano) fa il plurale «مِصْرِيُّون miṣriyyūn».
+2. «كَانَتْ عِنْدِي حَقِيبَتَان kānat ʿindī ḥaqībatān»: avevo due valigie. «كَانَ عِنْدِي kāna ʿindī» vuol dire "avevo", come «كَانَ عِنْدَنَا kāna ʿindanā» nella lezione 48. Il verbo si accorda con la cosa che c'è: «حَقِيبَة ḥaqība» (la borsa della lezione 4, qui valigia) è femminile, quindi «كَانَتْ kānat». «حَقِيبَتَان ḥaqībatān» è il duale, due cose. «مَحَطَّة maḥaṭṭa» (stazione) fa il plurale «مَحَطَّات maḥaṭṭāt».
+3. «فَأَخَذْتُ fa aẖaḏtu»: e così ho preso. «فَـ» attaccato al verbo vuol dire "e così" o "e allora": è il passo successivo di un racconto. «سَيَّارَةَ أُجْرَة sayyārata ujra» è l'auto a tariffa, cioè il taxi; per strada si dice «تَاكْسِي tāksī». La ة di «سَيَّارَة sayyāra» qui prende la -a, perché la parola è l'oggetto del verbo e il primo nome di una catena.
+4. «السَّائِق as-sā'iq»: l'autista, plurale «سَائِقُون sā'iqūn», dalla radice س و ق (s w q), come «سُوق sūq», mercato. «الذَّهَاب aḏ-ḏahāb», l'andare, viene dalla radice ذ ه ب (ḏ h b), quella di «ذَهَبَ ḏahaba», andare; un biglietto di andata e ritorno è «ذَهَاب وَإِيَاب ḏahāb wa iyāb».
+5. «وَلَمَّا قُلْتُ wa lammā qultu»: e quando ho detto. «لَمَّا lammā» è "quando, appena", ma solo con il passato, per una cosa successa una volta, e vuole anche lui il verbo subito dopo. «وَسَطِ المَدِينَة wasaṭi l-madīna» è il centro della città: il primo nome della catena non prende l'articolo, e dopo «إِلَى ilā» prende la -i. «وَسَط wasaṭ» fa il plurale «أَوْسَاط awsāṭ».
+6. «لِمَاذَا limāḏā» chiede, «لِأَنَّ li'anna» risponde: perché. Dopo «لِأَنَّ» viene un nome o un pronome attaccato: «لِأَنَّنِي li'annanī», perché io, «لِأَنَّهُ li'annahu», perché lui. È sorella di «أَنَّ anna», che abbiamo visto nella lezione 37.
+7. «سَأَلَنِي عَنِ الطَّقْس sa'alanī ʿani ṭ-ṭaqs»: mi ha chiesto del tempo. Con «سَأَلَ sa'ala» la persona è l'oggetto diretto, attaccato al verbo: «سَأَلَنِي sa'alanī» è "mi ha chiesto". La cosa di cui si chiede vuole «عَنْ ʿan», che davanti all'articolo prende la -i: «عَنِ الطَّقْس ʿani ṭ-ṭaqs». «طَقْس ṭaqs» è il tempo che fa, e «جَوّ jaww», visto nella lezione 1, è un'altra parola per lo stesso. «كَلِمَة kalima», parola, fa il plurale «كَلِمَات kalimāt».
+
+culture.it:
+In tutto il mondo arabo l'arabo standard, «الفُصْحَى al-fuṣḥā», è la lingua dei giornali, dei libri, dei discorsi ufficiali e dei telegiornali: la stessa per un giornalista del Cairo, di Beirut o di Rabat. Nelle case e per strada ognuno parla il dialetto del suo paese. Il dialetto egiziano è però quello che molti capiscono quasi ovunque, perché per decenni il cinema e le serie tv del Cairo sono arrivate in quasi tutti i paesi arabi. Chi conosce l'arabo standard si fa capire quasi dappertutto, anche se non capisce il dialetto del posto. Il dialetto si impara poi sul posto, ascoltando.
+
+aside.it:
+Da oggi, dopo questa lezione, torna la lezione 1: copri l'arabo, dillo ad alta voce partendo dall'italiano, poi controlla. Dieci minuti al giorno, non di più.
+
+ex1:
+- عِنْدَمَا وَصَلْتُ إِلَى البَيْت، كَانَ الجَوّ جَمِيلًا.
+  pron: ʿIndamā waṣaltu ilā l-bayt, kāna l-jaww jamīlan.
+  it: Quando sono arrivato a casa, il tempo era bello.
+- لَمَّا قُلْتُ ذٰلِكَ، ضَحِكَتْ أُمِّي كَثِيرًا.
+  pron: Lammā qultu ḏālika, ḍaḥikat ummī kaṯīran.
+  it: Quando l'ho detto, mia madre ha riso molto.
+- لِمَاذَا لَا تَأْكُل؟ لِأَنَّنِي أَكَلْتُ فِي البَيْت.
+  pron: Limāḏā lā ta'kul? Li'annanī akaltu fī l-bayt.
+  it: Perché non mangi? Perché ho mangiato a casa.
+- كُنْتُ جَوْعَان، فَأَكَلْتُ الخُبْز.
+  pron: Kuntu jawʿān, fa akaltu l-ẖubz.
+  it: Avevo fame, e così ho mangiato il pane.
+- هَلْ سَمِعْتَ الأَخْبَار فِي التِّلِفِزْيُون؟
+  pron: Hal samiʿta l-aẖbār fī t-tilifizyūn?
+  it: Hai sentito il telegiornale alla televisione?
+
+ex2:
+- [عِنْدَمَا] يَتَكَلَّمُ الأَوْلَاد، لَا أَفْهَم.
+  pron: ʿIndamā yatakallamu l-awlād, lā afham.
+  it: Quando parlano i bambini, non capisco.
+- [كَانَتْ] عِنْدِي حَقِيبَة جَدِيدَة.
+  pron: Kānat ʿindī ḥaqība jadīda.
+  it: Avevo una borsa nuova.
+- نَذْهَب إِلَى البَحْر [لِأَنَّ] الجَوّ جَمِيل.
+  pron: Naḏhab ilā l-baḥr li'anna l-jaww jamīl.
+  it: Andiamo al mare perché il tempo è bello.
+- هٰذَا الرَّجُل [مِصْرِيّ]، وَيَعْمَل هُنَا.
+  pron: Hāḏā r-rajul miṣriyy, wa yaʿmal hunā.
+  it: Quest'uomo è egiziano e lavora qui.
+- أَبِي يَتَكَلَّم [بِسُرْعَة] دَائِمًا.
+  pron: Abī yatakallam bi surʿa dā'iman.
+  it: Mio padre parla sempre in fretta.

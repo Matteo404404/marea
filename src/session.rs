@@ -845,10 +845,14 @@ impl App {
                         // pages of the books, so each sentence can be compared with its translation.
                         if show_target && show_tr && ui.available_width() >= 520.0 {
                             ui.columns(2, |cols| {
+                                // Arabic ends at the right edge of its column: some air before the translation.
+                                let left = if crate::script::rtl(&item.text) { 16 } else { 0 };
                                 // Columns are justified; a plain top-down layout keeps the words' spacing.
                                 cols[0].with_layout(egui::Layout::top_down(egui::Align::LEFT), target);
                                 cols[1].with_layout(egui::Layout::top_down(egui::Align::LEFT), |ui| {
-                                    crate::script::label(ui, RichText::new(item.tr(&base)).size(size - 2.0));
+                                    egui::Frame::new().inner_margin(egui::Margin { left, ..Default::default() }).show(ui, |ui| {
+                                        crate::script::label(ui, RichText::new(item.tr(&base)).size(size - 2.0));
+                                    });
                                 });
                             });
                             return;
