@@ -57,6 +57,11 @@ pub fn fold(s: &str) -> String {
         ("ł", "l"),
         ("ř", "r"),
         ("ţťț", "t"),
+        ("ḥẖ", "h"), // the signs of the Arabic transliteration: "sabah" finds ṣabāḥ
+        ("ṣ", "s"),
+        ("ḍḏ", "d"),
+        ("ṭṯ", "t"),
+        ("ẓ", "z"),
         ("ё", "е"),
         ("أإآٱ", "ا"),
         ("ؤ", "و"),
@@ -610,6 +615,7 @@ mod tests {
         // Word lookups and indexes fold the marks away; tokens keep the word whole.
         assert_eq!(tokens("Я зна\u{301}ю."), ["Я", "зна\u{301}ю"]);
         assert_eq!(fold("Зна\u{301}ю"), "знаю");
+        assert_eq!(fold("ṣabāḥ, ẖubz, ʿaẓīm"), "sabah, hubz, ʿazim");
     }
 
     #[test]
