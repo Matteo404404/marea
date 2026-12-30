@@ -10,7 +10,7 @@ part is for is explained in `METHOD.md`.
 
 - `course: es` the target language. Codes: `it` Italian, `en` English, `es`
   Spanish, `fr` French, `de` German, `nl` Dutch, `pt` Portuguese, `zh`
-  Chinese, `la` Latin, `vi` Vietnamese, `ru` Russian.
+  Chinese, `la` Latin, `vi` Vietnamese, `ru` Russian, `ar` Arabic.
 - `stage: foundation`, `perfectionnement` or `mastery` (built-in courses).
 - `bases: it` the learners' languages the course is written for. Without it,
   a built-in course gives Italian, English and Spanish (the Spanish course
@@ -27,8 +27,9 @@ book `appendix-<stage>.X.txt`. Only the first file of a stage supplies its
 `bases:` line; the app reports a later file whose line differs, so change the
 line in every file of the stage at once, and only when the whole stage has the
 new base (`--check` requires `title.X`, `notes.X`, the translations and, in
-Foundation 1–28, `pron.X` for every base the header lists). Chinese has no
-`pron.X` lines: its pinyin (`pron:`, on every item) is the pronunciation line.
+Foundation 1–28, `pron.X` for every base the header lists). Chinese and Arabic
+have no `pron.X` lines: the pinyin or the transliteration (`pron:`, on every
+item) is the pronunciation line.
 
 A built-in course is split by level: `es/foundation-a1.txt`,
 `es/foundation-a2.txt`, ... `es/mastery-c2.txt`, each starting with the same
@@ -84,8 +85,8 @@ and the sentence in the target language. Indented lines under it give:
 - `it: ...`, `en: ...` the translation for each base language, with the
   word-for-word sense in parentheses where the languages differ:
   `it: Come va (che tale)?`.
-- `pron: ...` pinyin (Chinese, every item) or vowel lengths (Latin, every
-  dialogue line).
+- `pron: ...` pinyin (Chinese, every item), transliteration (Arabic, every
+  item) or vowel lengths (Latin, every dialogue line).
 - `pron.it: ...` the figured pronunciation for an Italian reader (likewise
   `pron.en`, `pron.es`): the sentence spelled as that reader would read it
   aloud, following `content/<lang>/pronunciation.md`. Built-in Foundation
@@ -164,6 +165,34 @@ what is certainly wrong, with `--unknown` what is doubtful, with `--hsk 3` the
 words above a level. Never state a reading or a measure word from memory:
 `check_zh.py --say 银行 书` gives them.
 
+## Arabic
+
+Every vowel inside a word is written, with šadda and sukūn; the last letter
+stands bare where its ending is not said («هَلْ تُرِيد جَرِيدَة؟»), and a sukūn on it
+is a real one («هَلْ», «لَمْ يَكْتُبْ»). An ending is written only where it is said:
+before a word that begins with hamzat al-waṣl («الدَّرْسُ الأَوَّل»), on a ة followed
+by its complement («عُلْبَةَ شَاي»), before a suffix (whose own last -a or -i is not
+said: «بَيْتُك»), in -an wherever the spelling has its alif, in the subjunctive, in
+the past, in 11–19. The article's ل has no sukūn («القَمَر»). Punctuation is ، ؛ ؟
+and “ ”; numbers are in words. The order of šadda and vowel in the file does
+not matter.
+
+Every dialogue, ex1 and ex2 item has its transliteration in `pron:`, never in
+brackets, written by `work/tools/translit_ar.py FILE --write` from the text
+alone: it reports a missing vowel and guesses none. The numeral's one is
+`numeral.pron.it:`. In notes and tables the Arabic stands in «» with its
+transliteration («كِتَاب kitāb»), or in cells of its own; the same tool
+completes them. A plural in a table comes from
+`work/tools/check_ar.py --say كِتَاب`, never from memory. `check_ar.py` prints what
+is certainly wrong, with `--unknown` what is doubtful, with `--level A2` the
+words above a level; people and places go in its table NAMES. Both need the
+dictionary that `check_ar.py --build` makes in `~/.local/share/marea-arabic`.
+
+The learner may hide the vowels (the box above the dialogue): the short ones,
+sukūn and the small alif go from the sentences, while šadda, -an, hamza and
+madda stay; notes, tables and books keep all. In exercise 2 vowels are never
+asked, and ا for أ, ه for ة, ى for ي are right.
+
 ## Checking
 
 `marea --check <file>...` lists what is wrong in a built-in lesson (a
@@ -171,7 +200,7 @@ number outside its level's range, a missing translation, title or note in
 one of the course's base languages, an exercise 2 sentence without
 `[blanks]`, a missing `pron:` where due) and, on lines with "gap:", what it
 still lacks to be finished: the figured pronunciation of lessons 1–28 (1–14
-in Vietnamese, none in Chinese), the
+in Vietnamese, none in Chinese and Arabic), the
 revision lesson of every 7th place, the lesson references of a revision
 dialogue, the open tasks of a Mastery lesson.
 

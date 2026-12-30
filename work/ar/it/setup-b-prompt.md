@@ -39,3 +39,13 @@ Write the plan week by week into the file as you go, so that nothing is lost if 
 Check your own work: the config is valid JSON and the runner reads it without starting a week; every lesson 1–100 has a block; no grammar point is used in a block before the lesson that brings it; no two scenes alike, none like the book's; every Arabic line of the plan passes check_ar.py; cargo test --release --locked passes.
 
 Finish with a report in under 35 lines: files, decisions, the faults no tool sees, facts to check with a source, the lines of Arabic you are least sure of (lesson, line, why).
+
+What part A found and chose, to respect in the plan and the brief:
+- check_ar.py sees nearly every missing sign and about nine wrong inner vowels in ten; it does not see a wrong word that exists, a form that is another real word (الدِّرْس, شُقَّة), a wrong case that is possible in itself, one missing or wrong written ending in three, an ending written where we leave it out (one in two), or agreement at a distance. These are for the eye: yours in the plan, the reviewer's in the lessons.
+- `وَ` and `فَـ` are written apart in the transliteration (wa lākinna), and بِـ لِـ كَـ too before a noun (bi, li, ka); حَيَاة is ḥayā; -iyy at the end of عَرَبِيّ; names have a capital after the article (al-Qāhira), days and months do not.
+- NAMES in check_ar.py: choose the cast's names for the whole Foundation in the plan and add them, above all the names that are also words (سَعِيد). A name belongs to one lesson; names of today, of men and women alike, no name of a known person.
+- lengthen_check.py has a curve ARABIC["foundation"]: the book's six weeks to lesson 42, then a guess (100 words at lesson 60, 108 from 70 on, flat). Settle it with your plan, rising to lesson 100.
+- The numeral is written in the file (`numeral: الدَّرْسُ الثَّالِث`), the tool adds its transliteration (`numeral.pron.it`). A title has no transliteration on screen: the title of a lesson of the first four weeks is a phrase that stands in its dialogue.
+- The voice says ظ as ḏ with a dark vowel and n before b as m; no lesson rests on hearing those. It was heard only by programs, never by a person.
+- LanguageTool (work/tools/lt_check.py) always proposes صحيفة for جريدة: ignore it.
+- The app takes an answer without vowels, with ا for أ, ه for ة, ى for ي: exercise 2 never asks about those.

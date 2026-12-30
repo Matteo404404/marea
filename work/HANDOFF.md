@@ -30,7 +30,8 @@ index (MEMORY.md is loaded automatically) and only the files named below.
   script), and the Sonnet cohesion audit of the three courses (450 changes, work/de/it/cohesion-audit.md, with what is left open).
   Terms fixed by the audit: "prima / seconda posizione", "frase secondaria", "nome debole", "piuccheperfetto", names of tenses in «» in the
   notes, polite "Lei" with the capital only as a stand-alone pronoun. No native reader has seen the regional sentences of Mastery 50–54.
-- **Nothing runs** (guard stage empty, marea-guard.timer disabled). STOP: a new pair only on the user's word (offered next: it→vi).
+- **Running: Italian→Arabic** (user, 2026-12-30: full auto to v1.23.0, then STOP). Plan, decisions and commands: work/ar/it/PLAN.md; setup in 3g.
+  Done: study of the book, tools, app (part A). Now: part B, key and plan of Foundation. The guard is off until the first week starts.
   Plan, decisions and commands of Italian→Chinese: work/zh/it/PLAN.md; setup in 3f.
 - v1.20.3 (2026-12-23): Italian→German Perfectionnement, 70 lessons and the Italian book (54 grammar chapters, 686 table rows, 153 index
   topics, 222 expressions).
@@ -364,6 +365,11 @@ all three courses with books; a patch as soon as each course with its book is do
    Italian side. No tool sees 在/再, 他/她, a sentence nobody would say: every Chinese sentence is read one by one.
    App: Noto Sans SC is bundled, typed answers in characters or pinyin, lines never start with a comma. One Chinese voice, a woman's
    (huayan), which cannot say xiong, qiong, jiong (work-around for 儿 and 便宜 in src/audio.rs).
+3g. **Italian→Arabic** (user, 2026-12-30): a NEW target written from scratch, as 3f. The reference book (L'arabe sans peine, tome 1, a scan of 42
+   lessons, in the reference folder outside the repository) was studied into work/analysis/arabe-01-42.md. Setup A (Opus, 2026-12-30): check_ar.py
+   (morphology database, Wiktionary, KELLY) and translit_ar.py, src/arabic.rs (each word respelled as it sounds, because the engine puts its own
+   vowels on Arabic), the box that hides the vowels, content/ar with headers only. The Arabic is written with its inner vowels, and an ending only
+   where it is said: transliteration and voice follow the text. My review scripts are in work/tools/coord (they were lost once with /tmp).
 
 ## Writer: Haiku (user's choice for these chats)
 

@@ -185,6 +185,11 @@ impl Item {
         self.text.replace(['[', ']'], "")
     }
 
+    /// The sentence as it is drawn: Arabic without its vowels when the learner hides them.
+    pub fn shown(&self) -> String {
+        crate::script::shown(&self.plain())
+    }
+
     /// The words between `[ ]`, in order.
     pub fn blanks(&self) -> Vec<String> {
         let mut out = Vec::new();
@@ -471,7 +476,9 @@ pub const LANGS: &[LangInfo] = &[
         spanish: "Árabe",
         native: "العربية",
         color: Color32::from_rgb(0, 122, 94),
-        voice: ("ar/ar_JO/kareem/medium/ar_JO-kareem-medium", None),
+        // The engine puts vowels of its own on every text whose voice is "ar", over
+        // the lessons' and often wrong; espeak knows the same voice by its name.
+        voice: ("ar/ar_JO/kareem/medium/ar_JO-kareem-medium", Some("Arabic")),
         other: None,
     },
     LangInfo {

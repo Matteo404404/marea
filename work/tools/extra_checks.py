@@ -2,11 +2,11 @@
 
 usage: python3 -I extra_checks.py <file>...
 - Latin: the pron line without macrons equals the sentence; the sentence has no macrons.
-- Chinese: pron has tone marks; the sentence has Han characters.
+- Chinese: pron has tone marks; the sentence has Han characters. Arabic: the sentence has Arabic letters.
 - Any: a lesson title repeated in the same course; a dialogue line repeated in another lesson.
 - Any: an it: line printed again, nearly the same, under one of the next two sentences: lines that slipped down.
 - Any: a * without its pair; the plan's label "F:" left in a note.
-- German and Chinese for Italians: an empty line before section 1 of a revision. No «» in an it: line, "..." there.
+- German, Chinese and Arabic for Italians: an empty line before section 1 of a revision. No «» in an it: line, "..." there.
 - German for Italians: the three grammar terms the course does not use (desinenza, trapassato, dieresi).
 - Italian notes: a «quotation» beside "(frase N)", "lezione N, frase M" or "(Perfezionamento, lezione N)" that is not in
   the line or lesson named; an example under "Esempio della lezione N" (or "Esempio (lezione)") that is not in
@@ -17,6 +17,10 @@ import sys
 import unicodedata
 from collections import defaultdict
 from difflib import SequenceMatcher
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).parent))
+from words import ARABIC, unvowelled  # noqa: E402
 
 MACRON = str.maketrans("āēīōūȳĀĒĪŌŪȲ", "aeiouyAEIOUY")
 
@@ -60,6 +64,8 @@ def quoted(q, text):
     in their dictionary form. Chinese words have no endings: its characters are looked for as they are, without the pinyin."""
     if chinese := re.findall("[㐀-鿿]+", q):
         return all(run in text for run in chinese)
+    if ARABIC.search(q):  # without its transliteration
+        q = " ".join(w for w in q.split() if ARABIC.search(w))
     return all(w[:max(3, len(w) - 3)] in text for w in (letters(x) for x in q.split()))
 
 
@@ -100,6 +106,7 @@ def references(num, stage, block, lessons):
 
 
 assert quoted("你好 nǐ hǎo", "妈妈你好我来了") and not quoted("我来吧", "妈妈你好我来了")
+assert quoted("البَيْت al-bayt", "هذاالبيتكبير") and not quoted("كِتَاب kitāb", "هذاالبيتكبير")
 assert numbers("8–10 e 13") == [8, 9, 10, 13] and quoted("заме́на до́ма", "озаменедомофона") and not quoted("окно́", "дом")
 problems = []
 lessons, blocks = {}, []
@@ -118,13 +125,15 @@ for f in sys.argv[1:]:
         if m:
             titles[(lang, m.group(1).strip())].append(num)
         for sec, s, pron in items(b):
-            if sec == "dialogue" and len(s) > (12 if lang == "zh" else 25):
+            if sec == "dialogue" and len(unvowelled(s)) > (12 if lang == "zh" else 25):
                 lines[(lang, s)].append(num)
             if lang == "la":
                 if s.translate(MACRON) != s:
                     problems.append(f"{at}: Latin text has macrons: {s}")
                 if pron and letters(pron.translate(MACRON)) != letters(s):
                     problems.append(f"{at}: pron differs from text:\n    {s}\n    {pron}")
+            if lang == "ar" and not ARABIC.search(s):
+                problems.append(f"{at}: no Arabic letters: {s}")
             if lang == "zh":
                 if not re.search(r"[一-鿿]", s):
                     problems.append(f"{at}: no Chinese characters: {s}")
@@ -132,7 +141,7 @@ for f in sys.argv[1:]:
                     problems.append(f"{at}: pinyin without tone marks: {pron}")
 for at, num, stage, b in blocks:
     problems += [f"{at}: {r}" for r in references(num, stage, b, lessons)]
-    if at.split()[1] in ("de", "zh") and re.search(r"(?m)^kind: revision", b) and re.search(r"(?m)^notes\.it:\n.+\n1\. ", b):
+    if at.split()[1] in ("de", "zh", "ar") and re.search(r"(?m)^kind: revision", b) and re.search(r"(?m)^notes\.it:\n.+\n1\. ", b):
         problems.append(f"{at}: no empty line between the opening sentence and section 1")
     pairs = re.findall(r"(?m)^- (.+)\n(?:  (?!it:).*\n)*  it: (.+)$", b)
     alike = lambda x, y: SequenceMatcher(None, x, y).ratio()
@@ -147,7 +156,7 @@ for at, num, stage, b in blocks:
             problems.append(f"{at}: a * without its pair: {l.strip()[:90]}")
         if at.split()[1] == "de" and re.search(r"(?i)\b(desinenz[ae]|trapassato|dieresi)\b", l):
             problems.append(f"{at}: this course says finale, piuccheperfetto, Umlaut: {l.strip()[:90]}")
-        if at.split()[1] in ("de", "zh") and re.match(r"\s+it:.*[«»]", l):
+        if at.split()[1] in ("de", "zh", "ar") and re.match(r"\s+it:.*[«»]", l):
             problems.append(f"{at}: «» in an it: line: {l.strip()[:90]}")
         if part.startswith("notes.") and re.search(r"\bF: ", l):  # the plan's own mark for a false friend
             problems.append(f"{at}: the plan's label F: in a note: {l.strip()[:90]}")

@@ -24,7 +24,7 @@ def pieces(path, base):
         head = re.match(r"([a-z][\w.]*):", line)
         part = head[1] if head else part
         if line.startswith("- ") and part in ("dialogue", "ex1", "ex2", "tasks"):
-            yield n, True, re.sub("[\u0301\\[\\]]", "", line[2:])
+            yield n, True, re.sub("[\u0301\u064c-\u0652\u0670\\[\\]]", "", line[2:])  # without stress marks and Arabic vowels, but -an
         elif m := re.match(rf"\s*(?:{base}|(?:title|task|rubric)\.{base}): (.*)", line):
             yield n, False, m[1]
         elif part in (f"notes.{base}", f"culture.{base}") and not head and not re.match(r"\|[-| ]+\|$", line):

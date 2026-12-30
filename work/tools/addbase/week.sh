@@ -29,5 +29,14 @@ zh-*)
   python3 -I work/tools/check_zh.py --hsk "${HSK:-3}" $L
   W=$(python3 -I -c "import json;print(json.load(open('$F'))['$3']['lessons'])")
   python3 -I work/tools/lt_check.py "$LT" zh it "$2:$W" ;;
+ar-*)
+  LT=${LT:-$HOME/.local/share/marea-german/LanguageTool-6.6}
+  echo "== Arabic: wrong, then doubtful, then the transliteration, then the words above the level (LEVEL=B1 week.sh ...), then LanguageTool"
+  python3 -I work/tools/check_ar.py $L
+  python3 -I work/tools/check_ar.py --unknown $L
+  python3 -I work/tools/translit_ar.py --all $L
+  python3 -I work/tools/check_ar.py --level "${LEVEL:-A2}" $L
+  W=$(python3 -I -c "import json;print(json.load(open('$F'))['$3']['lessons'])")
+  python3 -I work/tools/lt_check.py "$LT" ar it "$2:$W" ;;
 esac
 echo "== review tail"; tail -c 2000 "work/tools/logs/$1-$2-w$3-review.log"

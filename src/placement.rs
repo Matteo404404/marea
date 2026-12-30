@@ -863,11 +863,10 @@ impl App {
                         let mut b = 0;
                         for (text, blank) in item.parts() {
                             if !blank {
-                                crate::script::label(ui, RichText::new(text).size(19.0));
+                                crate::script::label(ui, RichText::new(crate::script::shown(&text)).size(19.0));
                                 continue;
                             }
-                            // As in exercise 2: one dot for each missing letter.
-                            let dots = "·".repeat(text.chars().filter(|c| c.is_alphanumeric()).count());
+                            let dots = crate::practice::dots(&text);
                             let width = (length(&text) as f32 * 12.0 + 34.0).max(70.0);
                             crate::script::room(ui, width + 16.0);
                             crate::keyboard::field(ui, &lang, &mut st.typed[b], ("blank", b), |t| {
@@ -886,7 +885,7 @@ impl App {
                 }
                 Kind::Say(item) => {
                     crate::script::label(ui, medium(tr("Say the sentence aloud.")).size(17.0));
-                    crate::script::label(ui, RichText::new(item.plain()).size(22.0));
+                    crate::script::label(ui, RichText::new(item.shown()).size(22.0));
                     crate::script::label(ui, muted(clean(item.tr(&base))).size(15.0));
                     ui.add_space(6.0);
                     // The Record button draws the heard words itself.

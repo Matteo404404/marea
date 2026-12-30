@@ -1070,12 +1070,10 @@ pub fn tone_rows(ui: &mut Ui, target: &str, figured: &str, size: f32, color: Col
 fn note_label(ui: &mut Ui, text: &str, header: bool) {
     if text.contains('*') && !header {
         let size = ui.style().text_styles[&TextStyle::Body].size;
-        let mut job = starred(text, size, ui.visuals().text_color());
-        job.wrap.max_width = ui.available_width();
-        ui.add(egui::Label::new(crate::script::chinese(ui, job)).wrap());
+        crate::script::paragraph(ui, starred(text, size, ui.visuals().text_color()));
     } else {
         let t = RichText::new(text);
-        ui.add(egui::Label::new(crate::script::chinese(ui, if header { t.family(bold_family()) } else { t })).wrap());
+        crate::script::paragraph(ui, if header { t.family(bold_family()) } else { t });
     }
 }
 

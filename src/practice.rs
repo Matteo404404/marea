@@ -82,7 +82,17 @@ pub fn fold(s: &str) -> String {
 
 /// A line's length in letters: a Chinese character says what three of them do.
 pub fn length(s: &str) -> usize {
-    s.chars().map(|c| if is_cjk(c) { 3 } else { 1 }).sum()
+    s.chars().filter(|&c| !is_vowel_sign(c)).map(|c| if is_cjk(c) { 3 } else { 1 }).sum()
+}
+
+/// For a blank, as in the books: one dot for each missing letter.
+pub fn dots(text: &str) -> String {
+    "·".repeat(text.chars().filter(|&c| c.is_alphanumeric() && !is_vowel_sign(c)).count())
+}
+
+/// A sign over or under an Arabic letter: a short vowel, sukūn, šadda, a small alif.
+pub fn is_vowel_sign(c: char) -> bool {
+    matches!(c, '\u{064b}'..='\u{065f}' | '\u{0670}')
 }
 
 pub fn is_cjk(c: char) -> bool {
@@ -92,7 +102,7 @@ pub fn is_cjk(c: char) -> bool {
 /// A mark written over or under the letter before it (combining accents,
 /// Arabic short vowels): part of the word, not a letter of its own.
 fn is_mark(c: char) -> bool {
-    matches!(c, '\u{0300}'..='\u{036f}' | '\u{064b}'..='\u{065f}' | '\u{0670}')
+    matches!(c, '\u{0300}'..='\u{036f}') || is_vowel_sign(c)
 }
 
 /// Words, without punctuation; Chinese characters one by one.
@@ -139,12 +149,13 @@ pub fn compare(answer: &str, model: &str) -> Comparison {
     }
     // Arabic vowel marks and Russian stress marks are optional in writing:
     // with or without them is right.
-    let bare = |s: &str| unstressed(&s.to_lowercase()).chars().filter(|c| !matches!(c, '\u{064b}'..='\u{065f}' | '\u{0670}')).collect::<String>();
+    let bare = |s: &str| unstressed(&s.to_lowercase()).chars().filter(|&c| !is_vowel_sign(c)).collect::<String>();
     let (mut i, mut j) = (0, 0);
     let (mut words, mut extra) = (Vec::new(), Vec::new());
     while i < a.len() || j < m.len() {
         if i < a.len() && j < m.len() && same(i, j) {
-            let w = if bare(&a[i]) == bare(&m[j]) {
+            // So are the hamza on its alif, ة for ه and ي for ى, as people type Arabic.
+            let w = if bare(&a[i]) == bare(&m[j]) || m[j].chars().any(crate::script::is_arabic) {
                 Word::Right
             } else {
                 Word::Accent
@@ -477,7 +488,7 @@ impl App {
                                         if target_ready && theme::icon_ghost(ui, theme::Icon::Play, tr("Listen")).clicked() {
                                             play = Some(i);
                                         }
-                                        crate::script::label(ui, bold(it.plain()).size(18.0).color(ACCENT()));
+                                        crate::script::label(ui, bold(it.shown()).size(18.0).color(ACCENT()));
                                     });
                                     self.pron_lines(ui, it);
                                     if !typed.trim().is_empty() {
@@ -565,7 +576,7 @@ impl App {
                             play = Some(i);
                         }
                     });
-                    crate::script::label(ui, RichText::new(&it.text).size(16.0).color(ACCENT()));
+                    crate::script::label(ui, RichText::new(it.shown()).size(16.0).color(ACCENT()));
                     if !it.tr(&base).is_empty() {
                         egui::CollapsingHeader::new(muted(tr("In your language")))
                             .id_salt(("task-tr", i))
@@ -618,12 +629,15 @@ mod tests {
         assert_eq!(compare("fuehr", "für").verdict, Verdict::Wrong);
         assert_eq!(compare("toi la nguoi Y", "Tôi là người Ý.").verdict, Verdict::Accents);
         assert_eq!(compare("l eau", "l'eau").verdict, Verdict::Right);
-        // Other scripts: ё for е is an accent; Arabic vowel marks are optional,
-        // a hamza seat is an accent.
+        // Other scripts: ё for е is an accent; Arabic vowel marks are optional
+        // and never wrong, and so are the hamza, the dots of ة and those of ي.
         assert_eq!(compare("ещё", "Ещё.").verdict, Verdict::Right);
         assert_eq!(compare("еще", "Ещё.").verdict, Verdict::Accents);
         assert_eq!(compare("مرحبَ", "مرحب").verdict, Verdict::Right);
-        assert_eq!(compare("اهلا", "أهلا").verdict, Verdict::Accents);
+        for typed in ["اعرف القاهره في مستشفي", "أعرف القاهرة فى مستشفى", "أُعْرُفْ القاهِرَه فِي مُستشفًى"] {
+            assert_eq!(compare(typed, "أَعْرِف القَاهِرَة فِي مُسْتَشْفًى.").verdict, Verdict::Right, "{typed}");
+        }
+        assert_eq!(compare("اعرف القاهر", "أَعْرِف القَاهِرَة").verdict, Verdict::Wrong);
         assert_eq!(compare("مرحبا بك", "مرحبا").verdict, Verdict::Wrong);
     }
 

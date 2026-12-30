@@ -5,14 +5,15 @@ usage: python3 -I progression.py <repo> <lang> <course> [from] [to]
 Lessons come from content/<lang>/<course>-*.txt, replaced by any written
 lesson in work/<lang>/<course>/NNN.txt. A word counts as met once it is in
 an earlier dialogue or in the same lesson's dialogue; names, numbers and
-words that differ only by case count as the same. In Chinese the words are characters.
+words that differ only by case count as the same. In Chinese the words are characters,
+in Arabic dictionary forms.
 """
 import re
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-from words import WORD  # noqa: E402
+from words import WORD, plain  # noqa: E402
 
 
 def lessons(text):
@@ -35,7 +36,7 @@ def lessons(text):
 
 def words(lines):
     # Russian stress marks (U+0301) are not word characters for re: drop them.
-    return {w.lower().replace("’", "'") for l in lines for w in WORD.findall(l.replace("\u0301", ""))}
+    return {plain(w).replace("’", "'") for l in lines for w in WORD.findall(l.replace("\u0301", ""))}
 
 
 def main():

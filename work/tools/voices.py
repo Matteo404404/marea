@@ -18,6 +18,9 @@ import json, re, sys
 from pathlib import Path
 
 HERE = Path(__file__).parent
+sys.path.insert(0, str(HERE))
+from words import unvowelled  # noqa: E402
+
 # First names (and roles) with a known gender; "x" marks words that are not.
 NAMES = {k: v for k, v in json.loads((HERE / "names.json").read_text()).items() if v in ("f", "m")}
 
@@ -27,6 +30,7 @@ VOC = {  # forms of address: the listener's gender
     "en": {"sir": "m", "madam": "f", "ma'am": "f"},
     "de": {"mein herr": "m", "gnädige frau": "f"},
     "zh": {"先生": "m", "小姐": "f", "女士": "f", "太太": "f", "妈妈": "f", "爸爸": "m", "阿姨": "f", "叔叔": "m"},  # also 王先生
+    "ar": {"سيدي": "m", "سيدتي": "f", "آنستي": "f", "أمي": "f", "أبي": "m", "أختي": "f", "أخي": "m", "أستاذ": "m", "أستاذة": "f", "دكتور": "m", "دكتورة": "f"},  # also يَا سَيِّدِي
 }
 TITLE = {  # titles before a name: that person's gender
     "fr": {"monsieur": "m", "madame": "f", "mademoiselle": "f", "m.": "m", "mme": "f"},
@@ -50,8 +54,8 @@ INTERJ = {  # one word said of oneself
     "es": {"encantado": "m", "encantada": "f", "perdonado": None},
     "en": {},
 }
-DEFAULT = {"fr": "f", "es": "m", "en": "f", "de": "m", "zh": "f"}  # the gender of each language's main voice
-CHINESE = str.maketrans({"，": ", ", "。": ". ", "？": "? ", "！": "! ", "：": ": "})  # its punctuation, for the rules below
+DEFAULT = {"fr": "f", "es": "m", "en": "f", "de": "m", "zh": "f", "ar": "m"}  # the gender of each language's main voice
+PLAIN = str.maketrans({"，": ", ", "。": ". ", "？": "? ", "！": "! ", "：": ": ", "،": ",", "؟": "?", "؛": ";"})  # Chinese and Arabic punctuation, for the rules below
 NAME_LINE = re.compile(r"^([A-ZÀ-Ý][\w'-]+(?: [A-ZÀ-Ýa-zà-ÿ][\w'-]+){0,2})\s?:\s")
 
 
@@ -65,7 +69,7 @@ def lessons(path):
             if l == "dialogue:":
                 inside = True
             elif inside and l.startswith("- "):
-                lines.append(l[2:].translate(CHINESE).strip())
+                lines.append(unvowelled(l[2:]).translate(PLAIN).strip())
             elif inside and not l.startswith("  "):
                 break
         if lines:
@@ -144,7 +148,7 @@ def settle(lines, lang, vocab, proven=False):
         low = text.lower()
         other = [p for p in people if p != s]
         for word, g in VOC.get(lang, {}).items():
-            if g and two and re.search(rf"(?:^|[,¡¿!.;:]\s*){'[一-鿿]?' if lang == 'zh' else ''}{re.escape(word)}\s*(?:[,!?.;]|$)", low):
+            if g and two and re.search(rf"(?:^|[,¡¿!.;:]\s*){'[一-鿿]?' if lang == 'zh' else '(?:يا )?' if lang == 'ar' else ''}{re.escape(word)}\s*(?:[,!?.;]|$)", low):
                 clues[other[0]].add(g)
         for t, g in TITLE.get(lang, {}).items():
             for m in re.finditer(rf"(?:^|[,¡¿!.]\s*){re.escape(t)}\s+([A-ZÀ-Ý][\w-]+)\s*(?:[,!?.]|$)", text, re.I):

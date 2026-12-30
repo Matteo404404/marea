@@ -5,6 +5,9 @@ import re
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).parent))
+from words import unmet_arabic  # noqa: E402
+
 repo, lang = Path(sys.argv[1]), sys.argv[2]
 top = int(sys.argv[3]) if len(sys.argv) > 3 else 1000
 show = int(sys.argv[4]) if len(sys.argv) > 4 else 80
@@ -13,5 +16,5 @@ text = "".join(p.read_text() for p in sorted((repo / "content" / lang).glob("fou
 seen = {w.lower().replace("’", "'") for l in text.split("\n") if l.startswith("- ") for w in WORD.findall(l[2:])}
 freq = [l.split()[0] for l in (repo / "work" / "freq" / f"{lang}.txt").read_text().split("\n") if l.strip()]
 freq = [w for w in freq if WORD.fullmatch(w)][:top]
-missing = [w for w in freq if w not in (text if lang == "zh" else seen)]  # Chinese lines have no spaces
+missing = unmet_arabic(freq, text) if lang == "ar" else [w for w in freq if w not in (text if lang == "zh" else seen)]  # Chinese lines have no spaces
 print(f"{lang}: {top - len(missing)}/{top} of the most frequent words ({100 - 100 * len(missing) // top}%); missing: {' '.join(missing[:show])}")

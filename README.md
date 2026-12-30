@@ -33,7 +33,8 @@ marks). Arabic is ready in the app for your own courses and future ones
 (names, voices, speech recognition, keyboard; laid out right to left, long
 paragraphs broken in reading order and set flush right; every text field with
 Arabic, the lesson editor's included, shows it the same way, with the arrows,
-clicks and selection working on what is drawn), with no built-in lessons yet.
+clicks and selection working on what is drawn; the vowels can be hidden, and the
+voice says a text with vowels as it is written), with no built-in lessons yet.
 The courses are being written one pair of languages at a time: English for Italian speakers first
 (Foundation is complete: 100 lessons with translations and notes in Italian,
 an introduction, and an appendix with the grammar, a grammar index, the words
@@ -417,6 +418,7 @@ format is in `content/FORMAT.md`.
   the joined dialogue recording. `src/speech.rs` speech recognition:
   download, microphone, transcription, scoring and the Record button.
   `src/format.rs` lesson files and the built-in lesson rules.
+  `src/arabic.rs` Arabic as the voice must be given it.
   `src/store.rs` data folder, progress, review schedule. `src/theme.rs`
   colours (each course is a metro line in its language's colour), fonts,
   the drawn icons, the logo, the line rail and the shared widgets;

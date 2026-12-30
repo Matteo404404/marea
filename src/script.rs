@@ -7,9 +7,10 @@
 //! text itself (for speech, answers and files) keeps its logical order.
 
 use std::sync::Arc;
+use std::sync::atomic::{AtomicBool, Ordering};
 
 use eframe::egui::{self, Align, Color32, FontId, Layout, TextWrapMode, Ui, WidgetText};
-use egui::text::LayoutJob;
+use egui::text::{LayoutJob, TextFormat};
 
 /// Drawn with the Arabic font, so one shaped run for egui: letters, vowel
 /// marks and Arabic punctuation (، ؟ ؛).
@@ -17,10 +18,36 @@ pub fn is_arabic(c: char) -> bool {
     matches!(c, '\u{0600}'..='\u{06FF}' | '\u{FB50}'..='\u{FDFF}' | '\u{FE70}'..='\u{FEFF}')
 }
 
-/// A paragraph whose first letter is Arabic reads right to left.
+/// A paragraph whose first letter is Arabic reads right to left, but not a note
+/// that opens with an Arabic word, nor an Arabic word with its transliteration.
 pub fn rtl(text: &str) -> bool {
-    text.chars().find(|c| c.is_alphanumeric()).is_some_and(is_arabic)
+    let letters = |arabic: bool| text.chars().filter(|&c| c.is_alphabetic() && is_arabic(c) == arabic && !crate::practice::is_vowel_sign(c)).count();
+    text.chars().find(|c| c.is_alphabetic()).is_some_and(is_arabic) && letters(false) * 3 < letters(true) * 2
 }
+
+/// The learner's choice (`Saved::hide_vowels`): Arabic sentences are shown as
+/// they are printed, without the short vowels.
+static HIDE_VOWELS: AtomicBool = AtomicBool::new(false);
+
+pub fn hide_vowels(on: bool) {
+    HIDE_VOWELS.store(on, Ordering::Relaxed);
+}
+
+/// A sentence as the learner wants to see it: Arabic with its vowels, or without
+/// them. The voice, the checks and the notes always have the full text.
+pub fn shown(text: &str) -> String {
+    if HIDE_VOWELS.load(Ordering::Relaxed) { unvowelled(text) } else { text.to_string() }
+}
+
+/// Without fatḥa, ḍamma, kasra, sukūn and the small alif; šadda, the endings
+/// in -an, -un, -in, hamza and madda stay, as an Arabic book prints them.
+fn unvowelled(text: &str) -> String {
+    text.chars().filter(|c| !matches!(c, '\u{064E}'..='\u{0650}' | '\u{0652}' | '\u{0670}')).collect()
+}
+
+/// Arabic letters are small for their type size, and their vowels smaller:
+/// they are drawn this much larger than the Latin text around them.
+const ARABIC: f32 = 1.3;
 
 /// `ui.label`, with Arabic laid out right: lines broken in reading order,
 /// words of each line in drawing order, an Arabic paragraph flush right.
@@ -30,19 +57,49 @@ pub fn label(ui: &mut Ui, text: impl Into<WidgetText>) -> egui::Response {
         return ui.label(chinese(ui, text));
     }
     let job = text.into_layout_job(ui.style(), egui::FontSelection::Default, ui.text_valign());
-    // Several formats in one text (none of ours mixes them with Arabic).
-    if job.sections.len() != 1 {
-        return ui.label(WidgetText::LayoutJob(job));
-    }
-    let format = job.sections[0].format.clone();
+    let chars: Vec<char> = job.text.chars().collect();
+    // Each character's format: the text may have several (a bold word in a note).
+    let of: Vec<TextFormat> = job
+        .text
+        .char_indices()
+        .map(|(at, c)| {
+            let section = job.sections.iter().find(|s| s.byte_range.contains(&at.into())).unwrap_or(&job.sections[0]);
+            let mut format = section.format.clone();
+            if is_arabic(c) {
+                format.font_id.size *= ARABIC;
+            }
+            format.valign = Align::Center;
+            format
+        })
+        .collect();
+    let drawn = |ids: &mut dyn Iterator<Item = (usize, char)>| {
+        let mut row = LayoutJob::default();
+        for (i, c) in ids {
+            match row.sections.last_mut() {
+                Some(last) if last.format == of[i] => {
+                    row.text.push(c);
+                    last.byte_range.end = row.text.len().into();
+                }
+                _ => row.append(&c.to_string(), 0.0, of[i].clone()),
+            }
+        }
+        row
+    };
     let width = if ui.wrap_mode() == TextWrapMode::Extend { f32::INFINITY } else { ui.available_width() };
-    let lines = lines(ui, &job.text, format.font_id.clone(), width);
+    // In a `wrapped` row the text goes on where the row does.
+    let piece = ui.layout().prefer_right_to_left() && ui.layout().main_wrap();
+    let first = if piece { ui.available_size_before_wrap().x } else { width };
+    let lines = broken(&chars, first, width, |r| {
+        let word = drawn(&mut r.map(|i| (i, chars[i])));
+        ui.ctx().fonts_mut(|f| f.layout_job(word)).size().x
+    });
     let align = if rtl(&job.text) { Align::Max } else { Align::Min };
-    ui.with_layout(Layout::top_down(align), |ui| {
-        ui.spacing_mut().item_spacing.y = 0.0;
+    // In its place among the others of a row (a title, a number before a sentence), not at the far edge.
+    let in_place = piece || lines.len() == 1 && ui.layout().is_horizontal() && !ui.layout().main_wrap();
+    let add_lines = |ui: &mut Ui| {
         let mut out: Option<egui::Response> = None;
         for line in lines {
-            let row = Arc::new(LayoutJob::single_section(line.text, format.clone()));
+            let row = Arc::new(drawn(&mut line.from.iter().copied().zip(line.text.chars())));
             let r = ui.add(egui::Label::new(WidgetText::LayoutJob(row)).wrap_mode(TextWrapMode::Extend));
             out = Some(match out {
                 Some(o) => o.union(r),
@@ -50,8 +107,21 @@ pub fn label(ui: &mut Ui, text: impl Into<WidgetText>) -> egui::Response {
             });
         }
         out.unwrap_or_else(|| ui.label(""))
+    };
+    if in_place {
+        return add_lines(ui);
+    }
+    ui.with_layout(Layout::top_down(align), |ui| {
+        ui.spacing_mut().item_spacing.y = 0.0;
+        add_lines(ui)
     })
     .inner
+}
+
+/// A paragraph of a note or a table's cell: `label`, wrapped wherever it stands.
+pub fn paragraph(ui: &mut Ui, text: impl Into<WidgetText>) -> egui::Response {
+    let text = text.into();
+    if text.text().chars().any(is_arabic) { label(ui, text) } else { ui.add(egui::Label::new(chinese(ui, text)).wrap()) }
 }
 
 /// Signs that cannot start a line of Chinese, and those that cannot end one.
@@ -111,7 +181,9 @@ fn misplaced(ui: &Ui, job: &LayoutJob, width: f32, start: usize) -> Option<usize
 /// right-to-left sentence.
 pub fn wrapped<R>(ui: &mut Ui, rtl: bool, add: impl FnOnce(&mut Ui) -> R) -> R {
     if rtl {
-        ui.with_layout(Layout::right_to_left(Align::Center).with_main_wrap(true), add).inner
+        // One row high at first: centred in all the height left, the pieces would stand at different heights.
+        let size = egui::vec2(ui.available_width(), ui.spacing().interact_size.y);
+        ui.allocate_ui_with_layout(size, Layout::right_to_left(Align::Center).with_main_wrap(true), add).inner
     } else {
         ui.horizontal_wrapped(add).inner
     }
@@ -152,6 +224,12 @@ pub fn width(ui: &Ui, s: &str, font: &FontId) -> f32 {
 /// line holds the beginning), each line then put in drawing order.
 pub fn lines(ui: &Ui, text: &str, font: FontId, width_limit: f32) -> Vec<Line> {
     let chars: Vec<char> = text.chars().collect();
+    broken(&chars, width_limit, width_limit, |r| width(ui, &chars[r].iter().collect::<String>(), &font))
+}
+
+/// The same, with another limit for the first line, and the width of a stretch
+/// of characters given by `measure`.
+fn broken(chars: &[char], first: f32, width_limit: f32, measure: impl Fn(std::ops::Range<usize>) -> f32) -> Vec<Line> {
     let mut out = Vec::new();
     let mut start = 0;
     loop {
@@ -168,15 +246,16 @@ pub fn lines(ui: &Ui, text: &str, font: FontId, width_limit: f32) -> Vec<Line> {
             while j < end && chars[j] == ' ' {
                 j += 1;
             }
-            let w = width(ui, &chars[i..j].iter().collect::<String>(), &font);
-            if used + w > width_limit && i > from {
-                out.push(line(&chars, from..i, base_rtl));
+            let w = measure(i..j);
+            let limit = if out.is_empty() { first } else { width_limit };
+            if used + w > limit && i > from {
+                out.push(line(chars, from..i, base_rtl));
                 (from, used) = (i, 0.0);
             }
             used += w;
             i = j;
         }
-        out.push(line(&chars, from..end, base_rtl));
+        out.push(line(chars, from..end, base_rtl));
         if end == chars.len() {
             return out;
         }
@@ -382,7 +461,7 @@ fn order(chars: &[char], range: std::ops::Range<usize>, base_rtl: bool) -> Vec<(
                 let after = tokens[i + 1..].iter().find_map(|t| t.1);
                 match (before, after) {
                     (Some(a), Some(b)) if a == b => a,
-                    _ => base_rtl,
+                    _ => base_rtl || ends_arabic(chars, tokens[i].0.start),
                 }
             })
         })
@@ -409,6 +488,26 @@ fn order(chars: &[char], range: std::ops::Range<usize>, base_rtl: bool) -> Vec<(
     out
 }
 
+/// In a text of ours, a sign that belongs to the Arabic beside it: the stop of a
+/// sentence quoted in «» («نَعَمْ. Naʿam.») or alone in a table's cell, “ ” around
+/// it, and ! or … after it anywhere. The full stop after an Arabic word is ours.
+fn ends_arabic(chars: &[char], at: usize) -> bool {
+    let sign = |c: char| !c.is_whitespace() && !c.is_alphanumeric() && !"«»()|".contains(c);
+    if !sign(chars[at]) {
+        return false;
+    }
+    let before = chars[..at].iter().rev().find(|c| !sign(**c));
+    let after = chars[at..].iter().find(|c| !sign(**c));
+    if before.is_some_and(|c| is_arabic(*c)) && !after.is_some_and(|c| c.is_alphanumeric()) {
+        let quoted = match chars[..at].iter().rev().find(|c| "«»".contains(**c)) {
+            Some(c) => *c == '«',
+            None => chars.iter().find(|c| c.is_alphanumeric()).is_some_and(|c| is_arabic(*c)),
+        };
+        return quoted || "!…”".contains(chars[at]);
+    }
+    after.is_some_and(|c| is_arabic(*c)) && chars[at] == '“'
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -429,6 +528,23 @@ mod tests {
         assert_eq!(visual("أنا Marco، عمري 25 سنة."), ".سنة 25 عمري ،Marco أنا");
         // A sentence of another language keeps its order.
         assert_eq!(visual("Si dice شكرا جزيلا, alla lettera."), "Si dice جزيلا شكرا, alla lettera.");
+    }
+
+    #[test]
+    fn the_stop_of_a_quoted_sentence_is_arabic() {
+        assert_eq!(visual("«نعم. Naʿam.»"), "«.نعم Naʿam.»");
+        assert_eq!(visual("«هل تعرف؟ Hal taʿrif?» è"), "«تعرف؟ هل Hal taʿrif?» è");
+        assert_eq!(visual("«قال: “نعم!” Qāla»"), "«”!نعم“ :قال Qāla»");
+        assert_eq!(visual("نعم. Naʿam."), ".نعم Naʿam.");
+        assert_eq!(visual("La parola كتاب. Poi"), "La parola كتاب. Poi");
+        assert_eq!(visual("1. نعم."), ".نعم .1");
+        assert!(rtl("نعم، أنا كريم.") && !rtl("وَالمَاء wa l-mā'") && !rtl("«كتاب kitāb» è una parola"));
+    }
+
+    #[test]
+    fn hidden_vowels_leave_what_a_book_prints() {
+        assert_eq!(unvowelled("أَعْرِف مَطْعَمًا مُمْتَازًا، سَيَّارَة، الآن، هٰذَا."), "أعرف مطعمًا ممتازًا، سيّارة، الآن، هذا.");
+        assert_eq!(unvowelled("Voilà, perché"), "Voilà, perché");
     }
 
     #[test]

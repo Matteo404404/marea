@@ -143,7 +143,7 @@ def check_plan(path, first, last):
         ends = re.search(r"\b([fm]) ends", b["voices"])
         if ends and voices(b) and voices(b)[-1] != ends[1]:
             bad.append(f"{len(b['dialogue'])} lines: the last one falls to the other voice")
-        aim, lo, hi, cap = target(stage, n, True)
+        aim, lo, hi, cap = target(stage, n, "zh")
         if not b["revision"]:
             if not lo <= count <= hi or len(b["dialogue"]) > cap:
                 bad.append(f"{len(b['dialogue'])} lines, {count} characters: the curve asks {lo}-{hi}, at most {cap} lines")

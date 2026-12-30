@@ -784,7 +784,11 @@ impl App {
             return;
         }
         if !item.pron.is_empty() {
-            crate::script::label(ui, RichText::new(&item.pron).size(14.0).italics().color(ACCENT()));
+            // Under its sentence, so at the right for Arabic.
+            let align = if crate::script::rtl(&item.text) { egui::Align::Max } else { egui::Align::Min };
+            ui.with_layout(egui::Layout::top_down(align), |ui| {
+                crate::script::label(ui, RichText::new(&item.pron).size(14.0).italics().color(ACCENT()));
+            });
         }
         if let Some(f) = item.figured(&self.base()) {
             match theme::tone_rows(ui, &item.text, f, 14.0, FIGURED()) {
@@ -827,8 +831,8 @@ impl App {
                         ui.spacing_mut().item_spacing.y = 3.0;
                         let size = if big { 21.0 } else { 19.0 };
                         let target = |ui: &mut egui::Ui| {
-                            ui.horizontal_wrapped(|ui| {
-                                crate::script::label(ui, RichText::new(item.plain()).size(size));
+                            crate::script::wrapped(ui, !item.refs.is_empty() && crate::script::rtl(&item.text), |ui| {
+                                crate::script::label(ui, RichText::new(item.shown()).size(size));
                                 if !item.refs.is_empty() {
                                     let refs: Vec<String> = item.refs.iter().map(u32::to_string).collect();
                                     crate::script::label(ui, muted(format!("({})", refs.join(", "))).size(13.0))
@@ -841,8 +845,8 @@ impl App {
                         // pages of the books, so each sentence can be compared with its translation.
                         if show_target && show_tr && ui.available_width() >= 520.0 {
                             ui.columns(2, |cols| {
-                                target(&mut cols[0]);
                                 // Columns are justified; a plain top-down layout keeps the words' spacing.
+                                cols[0].with_layout(egui::Layout::top_down(egui::Align::LEFT), target);
                                 cols[1].with_layout(egui::Layout::top_down(egui::Align::LEFT), |ui| {
                                     crate::script::label(ui, RichText::new(item.tr(&base)).size(size - 2.0));
                                 });
@@ -1131,6 +1135,10 @@ impl App {
                             if let Some(s) = self.session.as_mut() {
                                 ui.checkbox(&mut s.hide_tr, tr("Hide the translation"));
                             }
+                            if lang == "ar" && ui.checkbox(&mut self.saved.hide_vowels, tr("Hide the vowels")).changed() {
+                                crate::script::hide_vowels(self.saved.hide_vowels);
+                                self.mark_dirty();
+                            }
                             if figured && crate::store::pronunciation_key(&lang).is_some() {
                                 ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
                                     if ui.add(theme::secondary(tr("Pronunciation guide"))).clicked() {
@@ -1304,7 +1312,7 @@ impl App {
                             theme::number(ui, i + 1, on);
                             ui.vertical(|ui| {
                                 ui.spacing_mut().item_spacing.y = 1.0;
-                                ui.add(egui::Label::new(crate::script::chinese(ui, RichText::new(it.plain()).size(16.0))).wrap());
+                                crate::script::paragraph(ui, RichText::new(it.shown()).size(16.0));
                                 ui.add(egui::Label::new(muted(it.tr(&base)).size(13.0)).wrap());
                             });
                         });
@@ -1340,7 +1348,7 @@ impl App {
                         }
                         ui.vertical(|ui| {
                             ui.spacing_mut().item_spacing.y = 4.0;
-                            crate::script::label(ui, RichText::new(it.plain()).size(19.0));
+                            crate::script::label(ui, RichText::new(it.shown()).size(19.0));
                             self.pron_lines(ui, it);
                             if shown.contains(&i) {
                                 crate::script::label(ui, RichText::new(format!("→ {}", it.tr(&base))).color(GOOD()).size(16.0));
@@ -1386,14 +1394,13 @@ impl App {
                                 let mut k = 0;
                                 for (text, blank) in it.parts() {
                                     if !blank {
-                                        crate::script::label(ui, RichText::new(text).size(19.0));
+                                        crate::script::label(ui, RichText::new(crate::script::shown(&text)).size(19.0));
                                         continue;
                                     }
                                     let answer = &mut s.answers[i][k];
                                     let width = (crate::practice::length(&text) as f32 * 12.0 + 34.0).max(70.0);
                                     crate::script::room(ui, width + 16.0);
-                                    // As in the books: one dot for each missing letter.
-                                    let dots = "·".repeat(text.chars().filter(|c| c.is_alphanumeric()).count());
+                                    let dots = crate::practice::dots(&text);
                                     ui.add_enabled_ui(!s.checked, |ui| {
                                         crate::keyboard::field(ui, lang, answer, (i, k), |t| {
                                             egui::TextEdit::singleline(t)
@@ -1419,7 +1426,7 @@ impl App {
                                     if can_play && theme::icon_ghost(ui, theme::Icon::Play, tr("Listen")).clicked() {
                                         play = Some(i);
                                     }
-                                    crate::script::label(ui, RichText::new(it.plain()).color(ACCENT()));
+                                    crate::script::label(ui, RichText::new(it.shown()).color(ACCENT()));
                                 });
                                 self.pron_lines(ui, it);
                             }
@@ -1635,7 +1642,7 @@ impl App {
                     if self.voices.ready(&lang) && theme::icon_ghost(ui, theme::Icon::Play, tr("Listen")).clicked() {
                         self.play_seq(&tag, &lang, vec![item.plain()], 0, true);
                     }
-                    crate::script::label(ui, bold(item.plain()).size(25.0).color(ACCENT()));
+                    crate::script::label(ui, bold(item.shown()).size(25.0).color(ACCENT()));
                 });
                 self.pron_lines(ui, &item);
             });
@@ -1824,7 +1831,7 @@ fn pronunciation_check(ui: &mut egui::Ui, lang: &str, dialogue: &[Item]) {
         }
         for (i, item) in dialogue.iter().enumerate() {
             ui.add_space(6.0);
-            crate::script::label(ui, RichText::new(format!("{}. {}", i + 1, item.plain())).size(17.0));
+            crate::script::label(ui, RichText::new(format!("{}. {}", i + 1, item.shown())).size(17.0));
             let _ = crate::speech::check_button(ui, lang, &item.plain());
         }
     });
@@ -1927,7 +1934,7 @@ impl App {
                         }
                         ui.vertical(|ui| {
                             ui.spacing_mut().item_spacing.y = 2.0;
-                            crate::script::label(ui, medium(it.plain()).size(16.5));
+                            crate::script::label(ui, medium(it.shown()).size(16.5));
                             crate::script::label(ui, muted(it.tr(&base)).size(14.5));
                             crate::script::label(ui, muted(trf("{0} · lesson {1}", &[&self.course_label(*ci), &n])).size(12.0));
                         });
@@ -2018,7 +2025,7 @@ fn notes_rows(ui: &mut egui::Ui, notes: &str, refs: Option<&[Vec<usize>]>, lit: 
                         ui.vertical(|ui| {
                             ui.set_width(ui.available_width());
                             let color = ui.visuals().text_color();
-                            ui.add(egui::Label::new(crate::script::chinese(ui, theme::starred(p, 16.0, color))).wrap());
+                            crate::script::paragraph(ui, theme::starred(p, 16.0, color));
                         });
                     });
                 })

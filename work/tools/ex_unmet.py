@@ -6,7 +6,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-from words import WORD  # noqa: E402
+from words import WORD, plain  # noqa: E402
 repo, lang, course, d = Path(sys.argv[1]), sys.argv[2], sys.argv[3], Path(sys.argv[4])
 a, b = (int(sys.argv[5]), int(sys.argv[6])) if len(sys.argv) > 6 else (1, 999)
 
@@ -35,8 +35,8 @@ def lines(block, section):
 
 met = set()
 for n in sorted(L):
-    met |= {w.lower() for s in lines(L[n], "dialogue") for w in WORD.findall(s)}
+    met |= {plain(w) for s in lines(L[n], "dialogue") for w in WORD.findall(s)}
     if a <= n <= b and (d / f"{n:03d}.txt").exists():
-        un = sorted({w for s in lines(L[n], "ex1") + lines(L[n], "ex2") for w in WORD.findall(s) if w.lower() not in met and not w[0].isupper()})
+        un = sorted({w for s in lines(L[n], "ex1") + lines(L[n], "ex2") for w in WORD.findall(s) if plain(w) not in met and not w[0].isupper()})
         if un:
             print(n, " ".join(un))

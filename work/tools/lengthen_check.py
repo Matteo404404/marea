@@ -4,8 +4,8 @@ For each lesson: the dialogue's words against the books' curve (Perfectionnement
 or Mastery when the path names it), every original dialogue line still inside one new line
 (word for word), the original last line still last, one voice per line, the
 line cap, notes in order.
-python3 -I lengthen_check.py --target <stage> <n> [zh] prints the target of lesson n.
-Chinese (zh in the path) is counted in characters, against its own curve."""
+python3 -I lengthen_check.py --target <stage> <n> [zh|ar] prints the target of lesson n.
+Chinese (zh in the path) is counted in characters, against its own curve; Arabic (ar) in words, against its own."""
 import re
 import sys
 from pathlib import Path
@@ -30,11 +30,20 @@ CHINESE = {
     "perfectionnement": [(1, 215), (10, 235), (20, 255), (30, 275), (40, 290), (70, 320)],
     "mastery": [(1, 325), (14, 360), (26, 385), (50, 400), (100, 400)],
 }
+# Words per lesson. An Arabic word holds the article, "and", "to", "my": a text takes about 0.7 of the words it has in a European
+# language (0.69 against English in 2,600 translated examples of Wiktionary). Foundation: the six weeks of L'Arabe sans peine
+# (32, 38, 44, 53, 64, 61 words, work/ar/it/PLAN.md) up to lesson 42; from there, and in the other two courses, 0.7 of CURVE.
+# shortcut: beyond lesson 42 no Arabic book was measured, correct it when the plans of the courses are written.
+ARABIC = {
+    "foundation": [(1, 28), (4, 32), (11, 38), (18, 44), (25, 53), (32, 61), (42, 68), (60, 100), (70, 108), (100, 108)],
+    "perfectionnement": [(n, round(0.7 * w)) for n, w in CURVE["perfectionnement"]],
+    "mastery": [(n, round(0.7 * w)) for n, w in CURVE["mastery"]],
+}
 
 
-def target(stage, n, chinese=False):
+def target(stage, n, lang=""):
     """(aim, lo, hi, max lines) for lesson n: lo 0.9 of the curve, hi 1.35."""
-    pts = (CHINESE if chinese else CURVE)[stage]
+    pts = {"zh": CHINESE, "ar": ARABIC}.get(lang, CURVE)[stage]
     t = pts[-1][1]
     for (a, x), (b, y) in zip(pts, pts[1:]):
         if a <= n <= b:
@@ -47,8 +56,9 @@ def target(stage, n, chinese=False):
 assert target("foundation", 1)[:3] == (35, 32, 47) and target("foundation", 80)[0] == 155
 assert target("perfectionnement", 45)[0] == 320 and target("foundation", 10)[3] == 12
 assert target("mastery", 1)[:3] == (340, 306, 459) and target("mastery", 60)[0] == 450
-assert target("foundation", 7, True)[0] == 44 and target("foundation", 100, True)[0] == 200 and target("mastery", 60, True)[0] == 400
-assert target("perfectionnement", 1, True)[:2] == (215, 194) and target("perfectionnement", 70, True)[0] == 320
+assert target("foundation", 7, "zh")[0] == 44 and target("foundation", 100, "zh")[0] == 200 and target("mastery", 60, "zh")[0] == 400
+assert target("perfectionnement", 1, "zh")[:2] == (215, 194) and target("perfectionnement", 70, "zh")[0] == 320
+assert target("foundation", 11, "ar")[0] == 38 and target("perfectionnement", 1, "ar")[0] == 140
 
 
 def parse(text):
@@ -72,7 +82,7 @@ def norm(s):
 
 def main():
     if sys.argv[1] == "--target":
-        print(*target(sys.argv[2], int(sys.argv[3]), "zh" in sys.argv[4:]))
+        print(*target(sys.argv[2], int(sys.argv[3]), *sys.argv[4:5]))
         return
     stage = next((s for s in ("perfectionnement", "mastery") if s in sys.argv[1]), "foundation")
     new, orig = Path(sys.argv[1]), Path(sys.argv[2])
@@ -86,11 +96,11 @@ def main():
         if kind == "revision":
             continue
         words = sum(len(WORD.findall(s)) for s in d)
-        chinese = "zh" in new.parts
-        _, lo, hi, cap = target(stage, n, chinese)
+        lang = next((p for p in new.parts if p in ("zh", "ar")), "")
+        _, lo, hi, cap = target(stage, n, lang)
         probs = []
         if not lo <= words <= hi:
-            probs.append(f"{words} {'characters' if chinese else 'words'} (target {lo}-{hi})")
+            probs.append(f"{words} {'characters' if lang == 'zh' else 'words'} (target {lo}-{hi})")
         if len(d) > max(cap, len(od)):
             probs.append(f"{len(d)} lines (at most {cap})")
         if len(voices) != len(d):

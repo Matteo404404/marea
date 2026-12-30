@@ -36,7 +36,7 @@ macro_rules! files {
 /// Built-in lesson files. Files with the same `course:` and `stage:` lines
 /// add lessons to one course; the first file of a course names it. Courses
 /// appear in this order.
-pub const BUILTIN: &[(&str, &str)] = files!("en", "es", "fr", "de", "nl", "pt", "zh", "la", "vi", "ru");
+pub const BUILTIN: &[(&str, &str)] = files!("en", "es", "fr", "de", "nl", "pt", "zh", "la", "vi", "ru", "ar");
 
 /// The key to a language's figured pronunciation, where one exists.
 const PRONUNCIATION: &[(&str, &str)] = &[
@@ -359,6 +359,8 @@ pub struct Saved {
     pub daily_goal_min: u32,
     pub cards_after_lesson: bool,
     pub show_pron: bool,
+    /// Arabic sentences are shown without their short vowels.
+    pub hide_vowels: bool,
     pub prefer_voice: bool,
     /// The listening steps (or lists, outside a lesson) where the voice waits
     /// after each sentence for the learner to repeat it; elsewhere the
@@ -394,6 +396,7 @@ impl Default for Saved {
             // Not part of the Assimil method: the learner can turn it on.
             cards_after_lesson: false,
             show_pron: true,
+            hide_vowels: false,
             prefer_voice: false,
             pause_steps: Default::default(),
             lessons: BTreeMap::new(),

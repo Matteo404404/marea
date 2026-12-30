@@ -20,11 +20,11 @@ const TEXTS: [(&str, Text); 4] = [
 
 /// Foundation lessons with a full figured pronunciation line; later lessons
 /// spell only their new words, as the Assimil books do. Le Vietnamien sans
-/// peine transcribes the dialogues of lessons 1–14 only; Chinese has none,
-/// its pinyin (`pron:`, on every line) is the pronunciation.
+/// peine transcribes the dialogues of lessons 1–14 only; Chinese and Arabic have
+/// none, their pinyin or transliteration (`pron:`, on every line) is the pronunciation.
 pub fn full_figured(lang: &str) -> u32 {
     match lang {
-        "zh" => 0,
+        "zh" | "ar" => 0,
         "vi" => 14,
         _ => 28,
     }
@@ -311,7 +311,7 @@ pub fn plan(stage: Option<Stage>, level: Level) -> Option<(u32, u32)> {
 /// one of the course's base languages (`Course::bases`), an
 /// exercise 2 sentence without [blanks], an ordinary lesson without both
 /// exercises, a revision lesson off the 7th place, or a missing pronunciation line
-/// (every Chinese sentence carries pinyin, every Latin dialogue line its vowel lengths).
+/// (every Chinese sentence carries pinyin, every Arabic one its transliteration, every Latin dialogue line its vowel lengths).
 pub fn builtin_problems(c: &Course, l: &Lesson) -> Vec<String> {
     let mut out = Vec::new();
     let lang = c.lang.as_str();
@@ -412,7 +412,7 @@ fn item_problems(out: &mut Vec<String>, at: &str, lang: &str, bases: &[&str], pa
     if !open && !it.task.is_empty() {
         out.push(format!("{at}: {part} `{s}`: task lines belong to tasks:"));
     }
-    let needs_pron = (lang == "zh" && part != "tasks") || (lang == "la" && part == "dialogue");
+    let needs_pron = (matches!(lang, "zh" | "ar") && part != "tasks") || (lang == "la" && part == "dialogue");
     if needs_pron && it.pron.is_empty() {
         out.push(format!("{at}: {part} `{s}` has no pron:"));
     }
@@ -629,7 +629,7 @@ mod tests {
     fn builtin_courses_are_valid() {
         let (courses, problems) = crate::store::builtin_courses();
         assert!(problems.is_empty(), "{problems:?}");
-        assert_eq!(courses.len(), 30, "three courses for each of ten languages");
+        assert_eq!(courses.len(), 33, "three courses for each of eleven languages (Arabic still without lessons)");
         let ids: Vec<&str> = courses.iter().take(3).map(|c| c.id.as_str()).collect();
         assert_eq!(ids, ["core-en", "core-en-perfectionnement", "core-en-mastery"]);
         let problems: Vec<String> = courses
@@ -673,11 +673,13 @@ mod tests {
         assert_eq!(builtin_problems(&for_italians, l), Vec::<String>::new());
         assert!(builtin_problems(&es, l).iter().any(|p| p.contains("notes.en missing")));
         l.notes.insert("en".into(), "1. A note".into());
-        assert!(
-            builtin_problems(&with("zh", st), l)
-                .iter()
-                .any(|p| p.contains("ex1 `Bien.` has no pron:"))
-        );
+        for lang in ["zh", "ar"] {
+            assert!(
+                builtin_problems(&with(lang, st), l)
+                    .iter()
+                    .any(|p| p.contains("ex1 `Bien.` has no pron:"))
+            );
+        }
         assert!(
             builtin_problems(&with("es", Some(Stage::Mastery)), l)
                 .iter()
@@ -696,6 +698,7 @@ mod tests {
             ["es lesson 26: gap: 1 dialogue lines lack pron.it/pron.en (figured pronunciation)"]
         );
         assert!(builtin_gaps(&with("zh", st), l).is_empty(), "pinyin is the pronunciation of Chinese");
+        assert!(builtin_gaps(&with("ar", st), l).is_empty(), "the transliteration is the pronunciation of Arabic");
         l.dialogue[0].figured.insert("en".into(), "OH-lah".into());
         assert!(builtin_gaps(&es, l).is_empty());
         l.number = 28;

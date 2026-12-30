@@ -3,6 +3,7 @@
 
 mod app;
 mod appendix;
+mod arabic;
 mod audio;
 mod editor;
 mod format;

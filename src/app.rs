@@ -102,6 +102,7 @@ impl App {
         crate::i18n::set_base(&Saved::default().base);
         let saved = Saved::load();
         crate::i18n::set_base(&saved.base);
+        crate::script::hide_vowels(saved.hide_vowels);
         let voices = Voices::new(store::data_dir().join("voices"), ctx.clone());
         voices.fetch_second(ctx);
         let mut app = App {
@@ -1090,8 +1091,13 @@ impl App {
                         // Stations are named as on the map: revisions as such, and
                         // today's with its title.
                         let label = if stop == theme::Stop::Here {
-                            let t: String = l.title.chars().take(24).collect();
-                            format!("{} {}{}", l.number, t, if l.title.chars().count() > 24 { "…" } else { "" })
+                            let mut letters = 0;
+                            let short = |c: &char| {
+                                letters += usize::from(!crate::practice::is_vowel_sign(*c));
+                                letters <= 24
+                            };
+                            let t: String = l.title.chars().take_while(short).collect();
+                            crate::script::one_line(&format!("{} {}{}", l.number, t, if t.len() < l.title.len() { "…" } else { "" }))
                         } else if l.revision {
                             format!("{} {}", l.number, tr("Review"))
                         } else {
@@ -1922,7 +1928,7 @@ impl App {
                 changed |= ui
                     .checkbox(
                         &mut self.saved.show_pron,
-                        tr("Show how to pronounce: spelled-out sounds, pinyin, Latin vowel lengths"),
+                        tr("Show how to pronounce: spelled-out sounds, pinyin, Arabic in Latin letters, Latin vowel lengths"),
                     )
                     .changed();
             });

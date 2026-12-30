@@ -870,9 +870,10 @@ pub fn sentence_at(starts: &[f64], secs: f64) -> usize {
 }
 
 /// One line for the engine. Russian stress marks are for the reader; the
-/// engine is given the plain text (the cache keeps the text as written).
+/// engine is given the plain text, and Arabic as it sounds (the cache keeps the
+/// text as written).
 fn request(text: &str, out: &Path) -> String {
-    let text = chinese_respelled(&crate::model::unstressed(text));
+    let text = crate::arabic::spoken(&chinese_respelled(&crate::model::unstressed(text)));
     serde_json::json!({ "text": text, "output_file": out }).to_string()
 }
 
@@ -901,15 +902,21 @@ fn speech_worker(dir: PathBuf, rx: Receiver<Job>, ctx: egui::Context, failed: Ar
         if job.out.is_file() {
             continue;
         }
-        if engines.get(&job.lang).is_some_and(|e| (e.3 - job.speed).abs() > 0.001) {
-            if let Some((mut child, ..)) = engines.remove(&job.lang) {
+        // Arabic typed without vowels (a learner's own lesson) needs an engine that adds them.
+        let bare = job.lang == "ar" && !crate::arabic::vowelled(&job.text);
+        let engine = if bare { "ar without vowels".to_string() } else { job.lang.clone() };
+        if engines.get(&engine).is_some_and(|e| (e.3 - job.speed).abs() > 0.001) {
+            if let Some((mut child, ..)) = engines.remove(&engine) {
                 let _ = child.kill();
             }
         }
-        if !engines.contains_key(&job.lang) {
-            let Some((model, config)) = Voices::files(&dir, &job.lang) else {
+        if !engines.contains_key(&engine) {
+            let Some((model, mut config)) = Voices::files(&dir, &job.lang) else {
                 continue;
             };
+            if bare {
+                config = model.with_extension("onnx.json"); // the voice's own, see `LangInfo::voice`
+            }
             let speaker = voice_of(&job.lang).and_then(|v| v.2).map(|s| s.to_string());
             let spawned = engine_command(&dir)
                 .args(speaker.iter().flat_map(|s| ["--speaker", s.as_str()]))
@@ -934,9 +941,9 @@ fn speech_worker(dir: PathBuf, rx: Receiver<Job>, ctx: egui::Context, failed: Ar
             let (Some(stdin), Some(stdout)) = (child.stdin.take(), child.stdout.take()) else {
                 continue;
             };
-            engines.insert(job.lang.clone(), (child, stdin, BufReader::new(stdout), job.speed));
+            engines.insert(engine.clone(), (child, stdin, BufReader::new(stdout), job.speed));
         }
-        let (_, stdin, stdout, _) = engines.get_mut(&job.lang).expect("inserted above");
+        let (_, stdin, stdout, _) = engines.get_mut(&engine).expect("inserted above");
         let tmp = job.out.with_extension("part.wav");
         let line = request(&job.text, &tmp);
         let mut reply = String::new();
@@ -946,7 +953,7 @@ fn speech_worker(dir: PathBuf, rx: Receiver<Job>, ctx: egui::Context, failed: Ar
             ctx.request_repaint();
         } else {
             fail(&job.lang, tr("the voice engine stopped; try again").to_string());
-            if let Some((mut child, ..)) = engines.remove(&job.lang) {
+            if let Some((mut child, ..)) = engines.remove(&engine) {
                 let _ = child.kill();
             }
         }
