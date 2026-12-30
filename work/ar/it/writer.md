@@ -185,3 +185,10 @@ Report briefly: per lesson the checker output, for each exercise sentence the le
 - The keys are `sounds.it:`, `notes.it:`, `culture.it:`, `aside.it:`. A lesson without culture has no culture line at all: "culture: none." is shown to the learner as it stands.
 - Every word of the Arabic line is in its Italian: «خَمْسَة وَعِشْرُون» had been lost. A table of a series (13–19, the days) has all its rows.
 - عَرَبَة is "carrozza" in the whole course.
+
+## Rules added after week 4
+
+- Say the Italian of every exercise too: «[يُغَنِّي] الأَوْلَاد» is "I bambini cantano", never "Canta i bambini"; 19:00 is "le sette di sera", never "le tre di sera" for 15:00. Adjectives like «عَطْشَان», «تَعْبَان», «جَوْعَان» take no -an: after «لَسْتُ» use another word.
+- A revision has every section of the plan with its full tables (all the persons of «لَيْسَ», hours 1–12, the four parts of the day, every family name listed): a "Completamento" line does not stand for them.
+- A note quotes and explains in clear Italian: no "già sentite", "dice è e insiste" or half sentences; an ordinal is not the feminine of another one («الثَّالِثَة» is "terza", not the feminine of «الثَّانِي»).
+- A culture paragraph says only what a source gives: no reason added for why a custom helps, no "the fish everybody eats". Time differences are checked: Morocco is on UTC+0 since September 2026.

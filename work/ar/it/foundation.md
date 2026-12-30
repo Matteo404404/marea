@@ -407,11 +407,11 @@ Moved for an Italian, against the book: the three ways of "avere" in the first t
 - Culture: the Museum of Islamic Art in Doha, by the architect I. M. Pei, on its own small island by the sea front; opened in 2008 (to check with a source).
 - Refs: 13 («يُوجَد yūjad»), 12 («أَنْ an»), 21 («عُمْرُهُ ʿumruhu»).
 
-### 24 · A1 · 9 lines · ~53 words · كَمِ السَّاعَةُ الآن؟ Kami s-sāʿatu l-ān? (Che ore sono adesso?)
+### 24 · A1 · 9 lines · ~54 words · كَمِ السَّاعَةُ الآن؟ Kami s-sāʿatu l-ān? (Che ore sono adesso?)
 - Numeral: «الدَّرْسُ الرَّابِع وَالعِشْرُون Ad-darsu r-rābiʿ wa l-ʿišrūn»
 - Scene: A telephone call from Casablanca to Muscat: Khālid, wide awake, and Salmā, who was not.
 - Voices: m (Khālid) and f (Salmā): m ends.
-- Dialogue: «أَلُو؟ مَسَاءَ الخَيْر، يَا سَلْمَى!» «مَنْ مَعِي؟ كَمِ السَّاعَةُ الآن؟» «أَنَا خَالِد، مِنَ الدَّارِ البَيْضَاء. السَّاعَةُ التَّاسِعَة مَسَاءً.» «عِنْدَكُمْ! هُنَا فِي مَسْقَط مُنْتَصَفُ اللَّيْل.» «آه! هَلْ كُنْتِ نَائِمَة؟» «طَبْعًا! أَهُوَ شَيْء مُهِمّ أَمْ لَا؟» «مُهِمّ جِدًّا: أُرِيد أَنْ أَتَّصِلَ بِك غَدًا، صَبَاحًا أَوْ مَسَاءً.» «غَدًا؟ وَلِمَاذَا تَتَّصِلُ اليَوْم؟» «لِكَيْ أَعْرِفَ كَمِ السَّاعَة عِنْدَكُمْ!»
+- Dialogue: «أَلُو؟ مَسَاءَ الخَيْر، يَا سَلْمَى!» «مَنْ مَعِي؟ كَمِ السَّاعَةُ الآن؟» «أَنَا خَالِد، مِنَ الدَّارِ البَيْضَاء. السَّاعَةُ التَّاسِعَة مَسَاءً.» «عِنْدَكُمْ! هُنَا فِي مَسْقَط بَعْدَ مُنْتَصَفِ اللَّيْل.» «آه! هَلْ كُنْتِ نَائِمَة؟» «طَبْعًا! أَهُوَ شَيْء مُهِمّ أَمْ لَا؟» «مُهِمّ جِدًّا: أُرِيد أَنْ أَتَّصِلَ بِك غَدًا، صَبَاحًا أَوْ مَسَاءً.» «غَدًا؟ وَلِمَاذَا تَتَّصِلُ اليَوْم؟» «لِكَيْ أَعْرِفَ كَمِ السَّاعَة عِنْدَكُمْ!»
 - Last line: «لِكَيْ أَعْرِفَ كَمِ السَّاعَة عِنْدَكُمْ! Likay aʿrifa kami s-sāʿa ʿindakum!» = Per sapere che ore sono da voi!
 - Grammar: explained: the clock: «كَمِ السَّاعَة؟ Kami s-sāʿa?» "quanto l'ora?"; «السَّاعَةُ التَّاسِعَة as-sāʿatu t-tāsiʿa», with the ordinals (one o'clock apart: «السَّاعَةُ الوَاحِدَة as-sāʿatu l-wāḥida»); «وَالنِّصْف wa n-niṣf» e mezza, «وَالرُّبْع wa r-rubʿ» e un quarto, «إِلَّا الرُّبْع illā r-rubʿ» meno un quarto (one word for now), «وَعَشْرُ دَقَائِق wa ʿašru daqā'iq» e dieci; the parts of the day as adverbs in -an: «صَبَاحًا ṣabāḥan», «ظُهْرًا ẓuhran», «مَسَاءً masā'an», «لَيْلًا laylan»; "o": «أَمْ am» in a question that asks to choose, with «أَ a» at the head; «أَوْ aw» in all the rest. Seen: «نَائِمَة nā'ima» "dormiente" = che dorme: the participle for what one is doing.
 - Words: تَاسِع tāsiʿ = nono; مَسَاءً masā'an = di sera; مُنْتَصَف muntaṣaf = metà; لَيْل layl = notte; نَائِم nā'im = addormentato; طَبْعًا ṭabʿan = certo; مُهِمّ muhimm = importante; أَمْ am = o, oppure; اتَّصَلَ ittaṣala, يَتَّصِل yattaṣil = telefonare (with «بِـ»); أَوْ aw = o; صَبَاحًا ṣabāḥan = di mattina.
