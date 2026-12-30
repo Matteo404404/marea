@@ -164,3 +164,11 @@ Report briefly: per lesson the checker output, for each exercise sentence the le
 - A note never repeats what the translation already says ("la sedia è sotto la gatta: la gatta ci sta sopra"): it says what Arabic does differently.
 - A table cell holds one form or one word: the column is about ten letters wide in the app, and a list in a cell becomes a tower. Lists of letters go in a line of text under the table.
 - In a revision the text that follows a section's heading runs on in the same line in the app: end the heading with a full stop when text and not a table comes next.
+
+## Rules added after week 2
+
+- A claim about spelling or word order is checked on the very word quoted: the hamza of «شَيْء» has no seat, a noun follows «هُنَاكَ», the -n falls after «أَنْ», not before.
+- Every explained point, new verb ("he did, he does") and new plural of the block stands in a note, the revision's persons and table rows included; "not in any dialogue" is said only after a grep («عَلَى» is in «عَلَيْكُمْ»).
+- At least two ex1 sentences use the lesson's new structure, and every ex2 blank is a word the lesson brings, not «نَعَمْ» or «لَا».
+- «فِي البَحْر» is "in the water", not "al mare"; a word for a place and one for a drink that are both "caffè" in Italian must be told apart in the same lesson.
+- One note per line: a number glued to the end of the line above loses a note.
