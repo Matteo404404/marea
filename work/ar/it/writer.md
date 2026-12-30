@@ -192,3 +192,6 @@ Report briefly: per lesson the checker output, for each exercise sentence the le
 - A revision has every section of the plan with its full tables (all the persons of «لَيْسَ», hours 1–12, the four parts of the day, every family name listed): a "Completamento" line does not stand for them.
 - A note quotes and explains in clear Italian: no "già sentite", "dice è e insiste" or half sentences; an ordinal is not the feminine of another one («الثَّالِثَة» is "terza", not the feminine of «الثَّانِي»).
 - A culture paragraph says only what a source gives: no reason added for why a custom helps, no "the fish everybody eats". Time differences are checked: Morocco is on UTC+0 since September 2026.
+- One name for each thing: "possessivo" for -ī, -k, -hu ... on a noun or a preposition, "pronome attaccato" on a verb and after «لٰكِنَّ»; never "suffisso". "Desinenza" is only the short ending -u, -a, -i, -an and the end of a verb.
+- A sounds point is on words of this lesson's dialogue, never on words of other lessons only.
+- An exam passed is "Congratulazioni!", not "Auguri!". Lei, Suo and La keep their capital inside the notes too.
