@@ -206,3 +206,11 @@ Report briefly: per lesson the checker output, for each exercise sentence the le
 - The diphthong -aw- is the one of "auto", in every lesson; a sounds point compares two forms that both stand in the dialogue.
 - "Desinenza, desinenze", never "la fine, le fini" of a word.
 - The transliteration of «سَآكُل» is sa'ākul (the tool is corrected): a hamza inside a word is always written.
+
+## Rules added after week 6
+
+- A note states every clause of the block's Grammar, Notes, Roots and Words, and states it in full when it says "explained": the second pattern («آخِر» beside «أَوَّل»), every weak vowel (u and i), the dual verb before its subject, «بَقِينَا» and «كُنَّا» beside «زُرْنَا», both forms of every new verb, every new plural. In week 6 six lessons of seven lacked some.
+- Count every exercise sentence (four words at least in week 6) and make at least two ex2 blanks the lesson's structure itself («أَنَّهُ», «إِنَّهُ»); «كَذٰلِكَ» is not "così" and «جِدًّا» does not make «أَعْرِف» "conosco molto bene".
+- No sound claim from memory: the Arabic z is the s of "rosa", not the z of "zio"; ḏ is not a z; «مِنِ» keeps its n; the u of "uomo" is w, not a long ū.
+- Verb forms: «سَافَرَ» is III, «تَكَلَّمَ» V, «انْتَظَرَ» VIII. A revision opens with its own words and every "Completamento" line speaks of a row or form that exists.
+
