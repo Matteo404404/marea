@@ -126,8 +126,8 @@ def and_apart(d, a, us):
     """وَلٰكِنْ, وَعَلَيْكُمْ are words of their own in a dictionary, for us وَ and a word; وَقَدِ, وَهَلِ, وَلَدَيْنَا and وَلَسْتُ look like others."""
     if not a or a.pre or us[0] != ["و", False, "a"]:
         return False
-    if ar.spell(us[1:]).startswith("لَدَي"):
-        return True  # but وَلَدِي is my son
+    if re.fullmatch("لَدَي(?:[َّ]{1,2}|ْ?(?:ن.?ا|ك|ه).*)", rest := ar.spell(us[1:])) and rest != "لَدَيْ":
+        return True  # but وَلَدِي is my son and وَلَدَيْن two boys
     return re.fullmatch("قد|هل|لست(?:ما?|ن)?|لسنا", ar.bare(ar.spell(us[1:]))) or a.pos in ("conj", "prep", "interj") and any(x.pos in ("conj", "prep") for x in fitting(d, ar.spell(us[1:])))
 
 
@@ -339,7 +339,7 @@ CASES = {
     "اللّٰهُ أَكْبَر، بِاللّٰهِ عَلَيْك!": "Allāhu akbar, bi llāhi ʿalayk!", "اسْمِي كَرِيم. مَا اسْمُك؟": "Ismī Karīm. Mā smuk?", "أَنَا مِنْ مِصْر، مِنَ القَاهِرَة.": "Anā min Miṣr, mina l-Qāhira.", "هَلِ اسْمُهُ عَلِيّ؟": "Hali smuhu ʿAliyy?",
     "وَلَدِي وَبِنْتِي فِي البَيْت.": "Waladī wa bintī fī l-bayt.", "سَأَذْهَبُ غَدًا إِلَى السُّوق.": "Sa'aḏhabu ġadan ilā s-sūq.", "اكْتُبْ! اجْلِسْ! امْشُوا! ادْعُوا": "Uktub! Ijlis! Imšū! Udʿū", "يَوْمُ الاثْنَيْنِ وَاجْتِمَاع": "Yawmu l-iṯnayni wa jtimāʿ",
     "مِئَة وَمِائَة وَخَمْسَةَ عَشَرَ": "Mi'a wa mi'a wa ẖamsata ʿašara", "كَتَبُوا رِسَالَة لِلدُّكْتُور وَلِلمُدِير.": "Katabū risāla li d-duktūr wa li l-mudīr.", "لِمَاذَا؟ لِأَنَّ… بِكَمْ؟ بِهِ، لَهُمْ.": "Limāḏā? Li'anna… Bikam? Bihi, lahum.",
-    "بِقَهْوَة، لِكَرِيم، كَالعَسَل": "Bi qahwa, li Karīm, ka l-ʿasal", "بِخَيْر. وَأَيْنَ البَاب؟": "Bi ẖayr. Wa ayna l-bāb?", "سُؤَال، شَيْء، مَاء، قِرَاءَة، قُرْآن، آخِر": "Su'āl, šay', mā', qirā'a, qur'ān, āẖir", "سَآكُل، وَآكُل، فَرَامِل": "Sa'ākul, wa ākul, farāmil", "وَدَعَانَا، وَجَدْتُهُ، وَصَلَ.": "Wa daʿānā, wajadtuhu, waṣala.", "وَلَسْتُ، وَقَدِ ابْتَلَّتْ، وَهَلِ البَيْت": "Wa lastu, wa qadi btallat, wa hali l-bayt", "وَلَدَيْنَا سُؤَال. ابْدَئِي بِالفِعْل.": "Wa ladaynā su'āl. Ibda'ī bi l-fiʿl.", "عَرَبِيّ، عَرَبِيَّة، عَدُوّ، أَيَّام، بَيْت، يَوْم": "ʿArabiyy, ʿarabiyya, ʿaduww, ayyām, bayt, yawm",
+    "بِقَهْوَة، لِكَرِيم، كَالعَسَل": "Bi qahwa, li Karīm, ka l-ʿasal", "بِخَيْر. وَأَيْنَ البَاب؟": "Bi ẖayr. Wa ayna l-bāb?", "سُؤَال، شَيْء، مَاء، قِرَاءَة، قُرْآن، آخِر": "Su'āl, šay', mā', qirā'a, qur'ān, āẖir", "سَآكُل، وَآكُل، فَرَامِل": "Sa'ākul, wa ākul, farāmil", "وَدَعَانَا، وَجَدْتُهُ، وَصَلَ.": "Wa daʿānā, wajadtuhu, waṣala.", "وَلَسْتُ، وَقَدِ ابْتَلَّتْ، وَهَلِ البَيْت": "Wa lastu, wa qadi btallat, wa hali l-bayt", "وَلَدَيْنَا سُؤَال. ابْدَئِي بِالفِعْل.": "Wa ladaynā su'āl. Ibda'ī bi l-fiʿl.", "مَعَ وَلَدَيْن، وَلَدَيَّ وَقْت، وَلَدَيْهِ": "Maʿa waladayn, wa ladayya waqt, wa ladayhi", "عَرَبِيّ، عَرَبِيَّة، عَدُوّ، أَيَّام، بَيْت، يَوْم": "ʿArabiyy, ʿarabiyya, ʿaduww, ayyām, bayt, yawm",
     "هٰؤُلَاءِ، أُولٰئِكَ، الَّذِي، وَالَّتِي": "Hā'ulā'i, ulā'ika, allaḏī, wa llatī", "مُسْتَشْفًى، حَيَاة، حَيَاتِي": "Mustašfan, ḥayā, ḥayātī", "اللَّيْل، لِلَّيْل، وَاللُّغَة": "Al-layl, li l-layl, wa l-luġa", "قَالَ: “أَهْلًا يَا سَمِير!” ثُمَّ ذَهَبَ.": "Qāla: “Ahlan yā Samīr!” Ṯumma ḏahaba.",
     "أَنَا مِنْ [مِصْر].": "Anā min Miṣr.", "وَعَلَيْكُمُ السَّلَام! وَلٰكِنَّ وَلَدِي وَرَاءَ البَاب": "Wa ʿalaykumu s-salām! Wa lākinna waladī warā'a l-bāb", "امْرَأَة، المَرْأَة، ابْنَتِي": "Imra'a, al-mar'a, ibnatī", "كِتَابٌ جَدِيدٌ، فِي بَيْتٍ كَبِيرٍ": "Kitābun jadīdun, fī baytin kabīrin", "فَلْنَذْهَبْ! لِنَأْكُلَ وَنَشْرَبَ.": "Fa lnaḏhab! Lina'kula wa našraba.", "الْقَمَرُ وَالْهَدَايَا الْعَرَبِيَّةُ. الْتَقَى بِهِ": "Al-qamaru wa l-hadāyā l-ʿarabiyyatu. Iltaqā bihi", "أَنَا مُوَظَّف، هٰذَا سَيِّدِي": "Anā muwaẓẓaf, hāḏā sayyidī"}
 ASKED = {"كتَاب": "no vowel on ك", "البَيْت الكَبِير": "ending before hamzat al-waṣl", "عِنْدِي 3 كُتُب": "Arabic words", "مِنْ البَيْت": "ending before hamzat al-waṣl"}

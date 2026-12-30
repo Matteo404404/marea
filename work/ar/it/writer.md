@@ -310,3 +310,4 @@ Report briefly: per lesson the checker output, for each exercise sentence the le
 - A sound or grammar claim is checked on the very word and line quoted: the ḥ of «حَلَمْتُ» stands before a vowel, not before l; «فَتَحْتُ» after «كُلَّمَا» was "aprivo" in that line, not "apro".
 - A past fact said of an exercise carries «كَانَ» in the Arabic too: «المُنَاقَشَة حَادَّة» is "è accesa", "è stata" asks for «كَانَتِ».
 - The aside and the notes state the whole block of the last lessons too: the second wave, every new word of Words («سَابِق»), both halves of a Notes pair; no plan label ("Roots:") in a note.
+- The app's word is "la seconda onda", never "ondata".
