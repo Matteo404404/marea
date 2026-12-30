@@ -82,7 +82,7 @@ def letters(us, i, start, after_vowel, a, problems, word):
             i += 1
             continue
         if c == "آ":
-            out += "ā" if i == first else "'ā"
+            out += "ā" if i == first and start else "'ā"
             i += 1
             continue
         if c == "ى" or c == "ٱ" or c == "ا":
@@ -329,7 +329,7 @@ CASES = {
     "اللّٰهُ أَكْبَر، بِاللّٰهِ عَلَيْك!": "Allāhu akbar, bi llāhi ʿalayk!", "اسْمِي كَرِيم. مَا اسْمُك؟": "Ismī Karīm. Mā smuk?", "أَنَا مِنْ مِصْر، مِنَ القَاهِرَة.": "Anā min Miṣr, mina l-Qāhira.", "هَلِ اسْمُهُ عَلِيّ؟": "Hali smuhu ʿAliyy?",
     "وَلَدِي وَبِنْتِي فِي البَيْت.": "Waladī wa bintī fī l-bayt.", "سَأَذْهَبُ غَدًا إِلَى السُّوق.": "Sa'aḏhabu ġadan ilā s-sūq.", "اكْتُبْ! اجْلِسْ! امْشُوا! ادْعُوا": "Uktub! Ijlis! Imšū! Udʿū", "يَوْمُ الاثْنَيْنِ وَاجْتِمَاع": "Yawmu l-iṯnayni wa jtimāʿ",
     "مِئَة وَمِائَة وَخَمْسَةَ عَشَرَ": "Mi'a wa mi'a wa ẖamsata ʿašara", "كَتَبُوا رِسَالَة لِلدُّكْتُور وَلِلمُدِير.": "Katabū risāla li d-duktūr wa li l-mudīr.", "لِمَاذَا؟ لِأَنَّ… بِكَمْ؟ بِهِ، لَهُمْ.": "Limāḏā? Li'anna… Bikam? Bihi, lahum.",
-    "بِقَهْوَة، لِكَرِيم، كَالعَسَل": "Bi qahwa, li Karīm, ka l-ʿasal", "بِخَيْر. وَأَيْنَ البَاب؟": "Bi ẖayr. Wa ayna l-bāb?", "سُؤَال، شَيْء، مَاء، قِرَاءَة، قُرْآن، آخِر": "Su'āl, šay', mā', qirā'a, qur'ān, āẖir", "عَرَبِيّ، عَرَبِيَّة، عَدُوّ، أَيَّام، بَيْت، يَوْم": "ʿArabiyy, ʿarabiyya, ʿaduww, ayyām, bayt, yawm",
+    "بِقَهْوَة، لِكَرِيم، كَالعَسَل": "Bi qahwa, li Karīm, ka l-ʿasal", "بِخَيْر. وَأَيْنَ البَاب؟": "Bi ẖayr. Wa ayna l-bāb?", "سُؤَال، شَيْء، مَاء، قِرَاءَة، قُرْآن، آخِر": "Su'āl, šay', mā', qirā'a, qur'ān, āẖir", "سَآكُل، وَآكُل": "Sa'ākul, wa ākul", "عَرَبِيّ، عَرَبِيَّة، عَدُوّ، أَيَّام، بَيْت، يَوْم": "ʿArabiyy, ʿarabiyya, ʿaduww, ayyām, bayt, yawm",
     "هٰؤُلَاءِ، أُولٰئِكَ، الَّذِي، وَالَّتِي": "Hā'ulā'i, ulā'ika, allaḏī, wa llatī", "مُسْتَشْفًى، حَيَاة، حَيَاتِي": "Mustašfan, ḥayā, ḥayātī", "اللَّيْل، لِلَّيْل، وَاللُّغَة": "Al-layl, li l-layl, wa l-luġa", "قَالَ: “أَهْلًا يَا سَمِير!” ثُمَّ ذَهَبَ.": "Qāla: “Ahlan yā Samīr!” Ṯumma ḏahaba.",
     "أَنَا مِنْ [مِصْر].": "Anā min Miṣr.", "وَعَلَيْكُمُ السَّلَام! وَلٰكِنَّ وَلَدِي وَرَاءَ البَاب": "Wa ʿalaykumu s-salām! Wa lākinna waladī warā'a l-bāb", "امْرَأَة، المَرْأَة، ابْنَتِي": "Imra'a, al-mar'a, ibnatī", "كِتَابٌ جَدِيدٌ، فِي بَيْتٍ كَبِيرٍ": "Kitābun jadīdun, fī baytin kabīrin", "فَلْنَذْهَبْ! لِنَأْكُلَ وَنَشْرَبَ.": "Fa lnaḏhab! Lina'kula wa našraba.", "الْقَمَرُ وَالْهَدَايَا الْعَرَبِيَّةُ. الْتَقَى بِهِ": "Al-qamaru wa l-hadāyā l-ʿarabiyyatu. Iltaqā bihi", "أَنَا مُوَظَّف، هٰذَا سَيِّدِي": "Anā muwaẓẓaf, hāḏā sayyidī"}
 ASKED = {"كتَاب": "no vowel on ك", "البَيْت الكَبِير": "ending before hamzat al-waṣl", "عِنْدِي 3 كُتُب": "Arabic words", "مِنْ البَيْت": "ending before hamzat al-waṣl"}

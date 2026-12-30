@@ -203,3 +203,6 @@ Report briefly: per lesson the checker output, for each exercise sentence the le
 - No "indefinite + article" link in an exercise: «سَآكُل سَلَطَةَ الآن», «عِنْدَك مَوْز اليَوْم» are wrong or unsaid; put another word between.
 - Tick off the block: every new verb with its two forms, every plural, every word of each root, every item of the Grammar field («لَمْ تَدْخُلِي», «إِلَيْك», «كَأَنَّ»).
 - One Italian name per thing across lessons («قِطَّة» is "gatta" since lesson 5), and the title keeps the lesson's tu or Lei.
+- The diphthong -aw- is the one of "auto", in every lesson; a sounds point compares two forms that both stand in the dialogue.
+- "Desinenza, desinenze", never "la fine, le fini" of a word.
+- The transliteration of «سَآكُل» is sa'ākul (the tool is corrected): a hamza inside a word is always written.
