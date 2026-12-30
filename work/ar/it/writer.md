@@ -238,3 +238,11 @@ Report briefly: per lesson the checker output, for each exercise sentence the le
 - A table has 6 columns at most (seen on the screen: with 9 the words break in two). The form's number and its Italian go in one cell («II, insegnare»); the examples of the dialogues go in a sentence under the table.
 - The Italian pronoun follows the Italian noun: "il caffè ... lo berrò", though «قَهْوَة» is feminine; «اسْم» of a book is "titolo".
 - "plurale", in full, never "pl.".
+
+## Rules added after week 9
+
+- A note quotes the dialogue sign for sign («ثَمَانِيَ», not «ثَمَانِي») and there are never more than eight: lessons 59 and 61 had 9 and 13. Count them.
+- From week 9 every exercise sentence has six words at least and is something a person says; no «هُوَ» for "è", no «هُنَا» or «فِي البَيْت» added to fill it.
+- Every new verb of the block stands in a note with both forms, every new noun with its plural: tick the Words field off one by one.
+- A revision table has no «»; each section holds what the plan lists (the order column, "per" with no preposition, «لَيْسَ» in the sisters) and nothing false of its class («كَادَ» takes a present, not -an).
+- From week 9 the dialogue still has one or two word-for-word brackets, on the new structure.
