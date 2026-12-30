@@ -447,7 +447,8 @@ fn mirror(c: char) -> char {
 
 /// The characters of `range` in drawing order, each with its direction. Tokens: an Arabic word (egui
 /// keeps it whole and right to left) or one other character; a neutral
-/// between two runs of one direction takes it, else the paragraph's.
+/// between two runs of one direction takes it, else the paragraph's. In a note
+/// «» are the note's own quotes: «كَـ», «كَمَا kamā» are two quotations, in that order.
 fn order(chars: &[char], range: std::ops::Range<usize>, base_rtl: bool) -> Vec<(usize, bool)> {
     let mut tokens: Vec<(std::ops::Range<usize>, Option<bool>)> = Vec::new();
     for i in range {
@@ -459,7 +460,8 @@ fn order(chars: &[char], range: std::ops::Range<usize>, base_rtl: bool) -> Vec<(
             }
             tokens.push((i..i + 1, Some(true)));
         } else {
-            tokens.push((i..i + 1, c.is_alphanumeric().then_some(false)));
+            let ours = !base_rtl && matches!(c, '«' | '»');
+            tokens.push((i..i + 1, (c.is_alphanumeric() || ours).then_some(false)));
         }
     }
     let resolved: Vec<bool> = (0..tokens.len())
@@ -544,6 +546,7 @@ mod tests {
         assert_eq!(visual("«هل تعرف؟ Hal taʿrif?» è"), "«تعرف؟ هل Hal taʿrif?» è");
         assert_eq!(visual("«قال: “نعم!” Qāla»"), "«”!نعم“ :قال Qāla»");
         assert_eq!(visual("نعم. Naʿam."), ".نعم Naʿam.");
+        assert_eq!(visual("Come: «كـ», «كما kamā», «نعم»"), "Come: «كـ», «كما kamā», «نعم»");
         assert_eq!(visual("La parola كتاب. Poi"), "La parola كتاب. Poi");
         assert_eq!(visual("1. نعم."), ".نعم .1");
         assert!(rtl("نعم، أنا كريم.") && !rtl("وَالمَاء wa l-mā'") && !rtl("«كتاب kitāb» è una parola"));

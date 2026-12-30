@@ -28,13 +28,13 @@ literal word-for-word rendering in brackets where the language says it
 differently, and exercises built from new sentences rather than the
 dialogue's own. The built-in courses are original lessons written for this app
 (English, Spanish, French, German, Dutch, Portuguese from Portugal, Mandarin
-with pinyin, Latin with vowel lengths, Vietnamese, and Russian with its stress
-marks). Arabic is ready in the app for your own courses and future ones
-(names, voices, speech recognition, keyboard; laid out right to left, long
+with pinyin, Latin with vowel lengths, Vietnamese, Russian with its stress
+marks, and modern standard Arabic with its vowels and a transliteration).
+Arabic is laid out right to left, long
 paragraphs broken in reading order and set flush right; every text field with
 Arabic, the lesson editor's included, shows it the same way, with the arrows,
 clicks and selection working on what is drawn; the vowels can be hidden, and the
-voice says a text with vowels as it is written), with no built-in lessons yet.
+voice says a text with vowels as it is written.
 The courses are being written one pair of languages at a time: English for Italian speakers first
 (Foundation is complete: 100 lessons with translations and notes in Italian,
 an introduction, and an appendix with the grammar, a grammar index, the words
@@ -115,7 +115,12 @@ v1.21.2 Perfectionnement complete (70 lessons from B2 to C1 and an appendix
 with the grammar, an index and the expressions) and, since v1.22.0, Mastery
 complete (100 lessons from C1 to C2 with open tasks, and an appendix with style
 and grammar, an index and the expressions); an answer may be typed in
-characters or in pinyin. French of
+characters or in pinyin. Modern standard Arabic for Italian speakers has
+Foundation complete since v1.22.1 (100 lessons from A1 to B2, every inner vowel
+written, the transliteration of every sentence, translations and notes in
+Italian, an introduction, and an appendix with the grammar, an index, the words
+and the expressions); an answer may be typed in Arabic letters or with Latin
+keys. French of
 France for Spanish speakers has Foundation complete (100 lessons with
 translations and notes in Spanish, figured pronunciation respelled for Spanish
 readers, an introduction and an appendix with the grammar, a grammar index,

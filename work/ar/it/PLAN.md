@@ -79,4 +79,10 @@ From /home/plugga404/Documents/VS_files/personal/projects/marea
    - `python3 -I work/tools/progression.py . ar/it foundation 1 N`, `python3 -I work/tools/lengthen_check.py work/ar/it/foundation work/ar/it/foundation A B`, `python3 -I work/tools/extra_checks.py work/ar/it/foundation/*.txt`, `python3 work/tools/voices.py work/ar/it/foundation --check`, at a revision `python3 -I work/tools/table_zh.py work/ar/it/foundation N N`;
    - the facts the plan marks "to check with a source" (`grep -n "to check with a source" work/ar/it/foundation.md`).
 3. Merge: `python3 -I work/tools/merge_stage.py . ar foundation --from work/ar/it/foundation --write`, then `cargo test --release --locked`.
-4. Book and release as for German (work/de/it/PLAN.md, "Foundation", 4 and 5).
+4. Book and release as for German (work/de/it/PLAN.md, "Foundation", 4 and 5). Prompt of the book: work/ar/it/book-prompt.md.
+
+The 100 lessons are done, read and corrected by the coordinator, and merged (2026-12-31).
+
+## Perfectionnement (to v1.22.2)
+
+Setup C (Opus): work/ar/it/setup-c-prompt.md. Then the weeks by the guard (stage `ar-it perfectionnement`), read by the coordinator like Foundation's; merge, Italian book, release.

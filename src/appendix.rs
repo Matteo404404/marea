@@ -165,6 +165,7 @@ const BUILTIN: &[&str] = &[
     include_str!("../content/zh/appendix-foundation.it.txt"),
     include_str!("../content/zh/appendix-perfectionnement.it.txt"),
     include_str!("../content/zh/appendix-mastery.it.txt"),
+    include_str!("../content/ar/appendix-foundation.it.txt"),
 ];
 
 pub fn builtin() -> Vec<Appendix> {
@@ -415,12 +416,12 @@ impl App {
                             ui.spacing_mut().item_spacing.x = gap;
                             ui.allocate_ui(egui::vec2(left - 6.0, 0.0), |ui| {
                                 ui.set_width(left - 6.0);
-                                ui.add(egui::Label::new(bold(l).size(15.5)).wrap());
+                                crate::script::paragraph(ui, bold(l).size(15.5));
                             });
                             if mid > 0.0 {
                                 ui.allocate_ui(egui::vec2(mid, 0.0), |ui| {
                                     ui.set_width(mid);
-                                    ui.add(egui::Label::new(RichText::new(r).size(15.5)).wrap());
+                                    crate::script::paragraph(ui, RichText::new(r).size(15.5));
                                 });
                             }
                             ui.allocate_ui(egui::vec2(right - 6.0, 0.0), |ui| {

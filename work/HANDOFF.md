@@ -6,7 +6,14 @@ index (MEMORY.md is loaded automatically) and only the files named below.
 ## Where things stand
 
 - Repo: /home/plugga404/Documents/VS_files/personal/projects/marea (GitHub Matteo404404/marea, branch main).
-- Last release: **v1.22.0** (2026-12-26): Italian→Chinese complete. Mastery, 100 lessons written from scratch (plan
+- Last release: **v1.22.1** (2026-12-31): Italian→Arabic Foundation, 100 lessons written from scratch (the whole Arabic of every dialogue in
+  the plan work/ar/it/foundation.md by Opus, Haiku per week, Sonnet review, every lesson read and corrected by the coordinator) and the
+  Italian book content/ar/appendix-foundation.it.txt by Opus (69 grammar chapters, 2045 table rows, 164 index topics, 1272 words, 216
+  phrases, every example checked by script against its lesson). In the app: words and phrases of the book in reading order for Arabic, «» of a
+  note never reordered, air between the Arabic and its translation, table columns as wide as their longest word, the "Before lesson 1"
+  button, the course name inside its box, the book's search finds a transliteration typed without its signs. No native reader has seen the
+  Arabic (most needed for 95); one voice, a man's.
+- v1.22.0 (2026-12-26): Italian→Chinese complete. Mastery, 100 lessons written from scratch (plan
   work/zh/it/mastery.md by Opus, Haiku per week, Sonnet review, every lesson read and corrected by the coordinator, the facts
   looked up), the Italian book content/zh/appendix-mastery.it.txt by Opus (28 grammar chapters, 689 table rows, 191 index topics,
   338 expressions, every example checked by script against its lesson, read by the coordinator), and the Sonnet cohesion audit of the
@@ -31,8 +38,10 @@ index (MEMORY.md is loaded automatically) and only the files named below.
   Terms fixed by the audit: "prima / seconda posizione", "frase secondaria", "nome debole", "piuccheperfetto", names of tenses in «» in the
   notes, polite "Lei" with the capital only as a stand-alone pronoun. No native reader has seen the regional sentences of Mastery 50–54.
 - **Running: Italian→Arabic** (user, 2026-12-30: full auto to v1.23.0, then STOP). Plan, decisions and commands: work/ar/it/PLAN.md; setup in 3g.
-  Done: study of the book, tools, app (part A), key, plan of the 100 lessons with whole dialogues, brief, review rules, models 001–002 (part B).
-  Now: Foundation, weeks from 3–7, by the guard (stage `ar-it foundation`); the coordinator reads every week. Then the Italian book and v1.22.1. In main and not yet released (go out with v1.22.1): the "Before lesson 1" button of the book under its sentence, table columns as wide as their longest word (src/theme.rs), the course name of the sidebar inside its box (src/app.rs).
+  Done: Foundation (v1.22.1). Now: the plan of Perfectionnement (setup C, prompt work/ar/it/setup-c-prompt.md, writes work/ar/it/perfectionnement.md);
+  the coordinator reads every dialogue of it, then the weeks run by the guard (stage `ar-it perfectionnement`), the Italian book, v1.22.2;
+  then Mastery the same way, the cohesion audit, v1.23.0. The introduction of the Foundation book says that the two later courses are
+  on their way: change it at each release.
   Plan, decisions and commands of Italian→Chinese: work/zh/it/PLAN.md; setup in 3f.
 - v1.20.3 (2026-12-23): Italian→German Perfectionnement, 70 lessons and the Italian book (54 grammar chapters, 686 table rows, 153 index
   topics, 222 expressions).
