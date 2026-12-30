@@ -259,3 +259,10 @@ Report briefly: per lesson the checker output, for each exercise sentence the le
 - «ẓ» is always "la ḏ scura", in the words of the key, never "una z scura". Alif is masculine: "un alif", "l'alif", never "la alif".
 - A word-for-word bracket shows a structure; "(non ... ancora)" shows nothing: leave it out.
 - In the everyday lessons the Italian past is the passato prossimo ("ha portato"); the passato remoto is for the tales (64 and the like).
+
+## Rules added after week 11
+
+- Claims on sounds and grammar are checked on the very word: «مَرَرْتُ» has no double r; «إِنَّ» and «أَنَّ» differ by the vowel, not the hamza; the -iyy colours do take -an; two words "one after the other" must stand so in the line.
+- A revision section that asks for a table of a verb or of the family has every person or every relative in the table: the «أَحَبَّ» paradigm, the order, «ابْن» and «بِنْت» of each uncle and aunt. A "Completamento" line or a list of met forms does not stand for it.
+- Tick off the block: Roots and the "met" verbs were missing again (س ج ل, ف و ز, «أَحَبَّ», «قَلَبَ», «أَكْمَلَ», «شَمَّ يَشُمّ»). A line of the dialogue is "battuta", never "riga".
+- Every exercise has six words at least, is something a person says, and «إِلَّا» «soltanto» needs a negation («لَا يُوجَد … إِلَّا»), never a plain question with «هَلْ».
