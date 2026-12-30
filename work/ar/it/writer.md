@@ -224,3 +224,6 @@ Report briefly: per lesson the checker output, for each exercise sentence the le
 - Tick off Roots, Notes and Grammar of the block again at the end: a whole root note, a feminine («إِصْبَع»), a time expression or the table the Grammar field asks for were missing.
 - In a revision no cell says "completa": fill every cell with its form, or drop the lesson column; the "Completamento" line under the table says what no dialogue holds.
 - Count the words of each exercise (four at least in week 7) and read it as a remark somebody makes: no «هُوَ» for "è", no «هُوَ يَبِيعُ البَيْت كُلّ سَنَة».
+- A set phrase is checked for its colour, not only its words: «أَوْلَاد الشَّارِع» are homeless children, the boys one plays with are «أَوْلَاد الحَيّ».
+- Names in Italian as they sound: «حَسَن» is Hasan with one s (Hassan would be «حَسَّان»). Month names in the tables are written small, tišrīnu.
+- «مَرْأَة» stands only with the article: without it «امْرَأَة».
