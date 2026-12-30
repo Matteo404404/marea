@@ -282,3 +282,11 @@ Report briefly: per lesson the checker output, for each exercise sentence the le
 - After «مَهْمَا, أَيْنَمَا, كُلَّمَا» two Arabic pasts often hold for every time: the Italian is then a present ("dovunque metta la gabbia, sente tutto").
 - A gloss in a note keeps the Lei of the dialogue line it explains ("dopo il Suo arrivo"), and an Italian proverb is quoted as people say it ("chi tace acconsente").
 - A table has no column that repeats another one.
+
+## Rules added after week 13
+
+- A note is checked against the sentence it quotes: who is the subject, what is the object, who speaks. Week 13 called the object of «أَكَلَتِ السَّتَائِر» its subject, gave the runner's line to the reporter, and quoted «مِثْلِك» as «مِثْلَك».
+- A claim on a word holds in the whole lesson and the next ones: «قَبْلَ الغَد» has the article, «إِذْ» does not always take «إِنَّ», «بَيْنَمَا» does not need «كَانَ».
+- Read each exercise for its logic too: no "non ho tempo per cambiarmi perché fa bello", no "tocca a te mangiare il pane", no «لِذٰلِكَ» or «غَيْرَ أَنَّ» with nothing before it.
+- Tick off the block: tables asked by the Grammar field (88), a line said both ways (85), «أَثْنَاءَ» against «بَيْنَمَا» (86), «مِنَ المُهِمّ أَنْ» (90), «لِأَنَّ» and «بِفَضْلِ» (88). Revision tables have no «».
+- A culture paragraph stays on the plan's subject and says nothing a source does not give.
