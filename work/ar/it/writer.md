@@ -227,3 +227,11 @@ Report briefly: per lesson the checker output, for each exercise sentence the le
 - A set phrase is checked for its colour, not only its words: «أَوْلَاد الشَّارِع» are homeless children, the boys one plays with are «أَوْلَاد الحَيّ».
 - Names in Italian as they sound: «حَسَن» is Hasan with one s (Hassan would be «حَسَّان»). Month names in the tables are written small, tišrīnu.
 - «مَرْأَة» stands only with the article: without it «امْرَأَة».
+
+## Rules added after week 8
+
+- An exercise noun that is the object takes -a when a link follows («تُشَاهِدُ التِّلِفِزْيُونَ اليَوْم», never -u), and «ـُك» is written bare («أَتَّصِل بِك»).
+- A blank has one answer: «لَمَّا» and «عِنْدَمَا» both fit a past, and «أَخْبِرْنِي» needs something that says it is a man («يَا أَبِي»); every ex2 blank is a word of this lesson.
+- No «فِي البَحْر» for "al mare", no «بِسُرْعَة جِدًّا», no sentence that opens with «فَـ» with nothing before it.
+- Every explained point, new verb and plural of the block stands in a note, the lists inside the Grammar field too («قَابَلَ», «أَعْطَى», «يَقِف», «يَضَع», «مَتَى» only asks); week 8 lost several in each lesson.
+- A table row is true of its class: «مَنْ طَبَخَ؟» is a question, not a relative; every note starts with its «phrase».
