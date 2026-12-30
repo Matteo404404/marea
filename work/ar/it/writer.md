@@ -290,3 +290,6 @@ Report briefly: per lesson the checker output, for each exercise sentence the le
 - Read each exercise for its logic too: no "non ho tempo per cambiarmi perché fa bello", no "tocca a te mangiare il pane", no «لِذٰلِكَ» or «غَيْرَ أَنَّ» with nothing before it.
 - Tick off the block: tables asked by the Grammar field (88), a line said both ways (85), «أَثْنَاءَ» against «بَيْنَمَا» (86), «مِنَ المُهِمّ أَنْ» (90), «لِأَنَّ» and «بِفَضْلِ» (88). Revision tables have no «».
 - A culture paragraph stays on the plan's subject and says nothing a source does not give.
+- A person in an exercise is somebody's: «صَدِيقِي ṣadīqī», «أَخِي aẖī», «المُدِير al-mudīr», never a bare «الصَّدِيق» "l'amico" that nobody has named.
+- The five sentences of ex1 use five points of the lesson: three "hanno bussato alla porta" in one lesson teach one thing.
+- «الحَدِيقَة» is "il parco" where one runs, "il giardino" at home; «قَبْلَ المَوْعِد» is "prima del previsto"; a medicine «si prende», its literal sense goes in a bracket.
