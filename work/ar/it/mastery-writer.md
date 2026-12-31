@@ -298,3 +298,7 @@ Tick each one before you finish a lesson.
 - Where the step is a device (rhyme, double sense, a dot, a noise, hope), every exercise is built on it from the start: lesson 57 had ten unrhymed sentences and 59 had none of the second half on a double sense.
 - A rubric never quotes the model answer: its Arabic example comes from the text of the lesson (57, 58, 61, 62).
 - Every numbered note starts its own line, and a table the block asks for is in the note (61: two notes glued, no noise table; 60: no table of letters).
+- A revision with many short lines: after the last edit read each Arabic line with the Italian right under it. In 63 six Italian lines had slipped by one («لَا.» had the examiner's question under it); `extra_checks.py` now reports it.
+- «رَقَصَتْ» and «رَفَضَتْ» differ by one dot that goes from one letter to the next: count the dots of both words before a note says how many change (60).
+- An exercise of a rhyme lesson rhymes, all ten (57, ex1 4); one of a hope lesson hopes, all ten (62, ex2 5).
+- The capital of Sudan is «الخُرْطُوم al-H̱urṭūm», as in Perfezionamento (56, 59).

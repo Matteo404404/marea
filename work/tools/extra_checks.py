@@ -147,8 +147,12 @@ for at, num, stage, b in blocks:
     alike = lambda x, y: SequenceMatcher(None, x, y).ratio()
     for i, (s, it) in enumerate(pairs):
         for s2, it2 in pairs[i + 1:i + 3]:
-            if len(it) > 25 and alike(it, it2) > .85 and alike(s, s2) < .5:
+            if (len(it) > 25 and alike(it, it2) > .85 or min(len(it), len(it2)) > 40 and alike(it, it2) > .7) and alike(s, s2) < .5:
                 problems.append(f"{at}: the Italian of the line before is printed again: {it2[:80]}")
+    if at.split()[1] == "ar":
+        for s, it in pairs:  # an Italian line that has slipped onto the next sentence: «لَا.» with three sentences under it
+            if len(it) > 40 and len(it) > 5 * len(unvowelled(s)):
+                problems.append(f"{at}: the Italian is far longer than its line, has it slipped?: {s[:40]} | {it[:60]}")
     part = ""
     for l in b.splitlines():  # an unclosed * prints the stress sign itself, and the wrong syllable in bold
         part = l if re.match(r"[a-z]", l) else part
@@ -158,7 +162,9 @@ for at, num, stage, b in blocks:
             problems.append(f"{at}: this course says finale, piuccheperfetto, Umlaut: {l.strip()[:90]}")
         if at.split()[1] in ("de", "zh", "ar") and re.match(r"\s+it:.*[«»]", l):
             problems.append(f"{at}: «» in an it: line: {l.strip()[:90]}")
-        if at.split()[1] == "ar" and part.startswith("notes.") and not l.startswith("|"):  # a word in «» has its transliteration the first time a note quotes it; a particle or an ending (بِـ, ـِي) may go without
+        if at.split()[1] == "ar" and l.count("«") != l.count("»"):
+            problems.append(f"{at}: a « without its »: {l.strip()[:90]}")
+        if at.split()[1] == "ar" and (part.startswith("notes.") or re.match(r"\s+rubric\.", l)) and not l.startswith("|"):  # a word in «» has its transliteration the first time a note quotes it; a particle or an ending (بِـ, ـِي) may go without
             quotes = [q for lead, q in re.findall(r"(senza vocali: )?«([^»]*)»", l) if not lead]
             for q in quotes:
                 if re.search(r"[؀-ۿ]{3}", q) and "ـ" not in q and not re.search("[a-zʿāīū]", q) and not any(q in o and re.search("[a-zʿāīū]", o) for o in quotes):

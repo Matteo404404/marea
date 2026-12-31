@@ -59,6 +59,8 @@ def is_name(d, word, near=("", "")):
     """A name: in NAMES, or a word that the dictionaries know only as one (بَيْرُوت). سَعِيد, a man or «happy», is one only from NAMES. near: the words before and after, with no pause between."""
     if re.fullmatch("[وفبلك]?عبد", ar.bare(near[0])) or re.fullmatch("[وفبلك]?عبد", ar.bare(word)) and ar.bare(near[1]).startswith("ال"):
         return True  # عَبْدُ الكَرِيم
+    if "بن" in (ar.bare(near[0]), ar.bare(near[1])):
+        return True  # سَعْدُ بْنُ مَسْعُود
     if ar.bare(word).endswith(("الكريم", "الأيمن", "السيف", "سندويتش", "سندويتشات", "كاتشب", "غيروس", "شاورما", "غرام", "غرامات", "فاكس", "أوكي", "زيرو", "تشيفرا", "بورو")):
         return False  # loans that a dictionary has as names; and يَا سَيِّدِي الكَرِيم: with the article it is «generous», not the man of Fondamenti 6
     if m := re.fullmatch(f"[وفبلك]?((?:ال|لل)?)({'|'.join(BOTH)})", ar.bare(word)):
@@ -371,6 +373,7 @@ CASES = {
 CASES["نَجْمَة وَاحِدَة. فِي نَجْمَة، يَا نَجْمَة! خَالِي نَادِر رَجُل أَمِين، وَالعَقْد صَالِح."] = "Najma wāḥida. Fī najma, yā Najma! H̱ālī Nādir rajul amīn, wa l-ʿaqd ṣāliḥ."
 CASES["إِذَنْ “نَبِيل”: رَجُل نَبِيل."] = "Iḏan “Nabīl”: rajul nabīl."
 CASES["يَا وَلَدَيَّ، لَدَيَّ شَيْء وَلَدَيَّ وَقْت."] = "Yā waladayya, ladayya šay' wa ladayya waqt."
+CASES["سَعْدُ بْنُ مَسْعُودٍ قَالَ"] = "Saʿdu bnu Masʿūdin qāla"
 CASES["البَابُ الأَيْمَن"] = "Al-bābu l-ayman"
 CASES["قَلْبُهَا سَلِيم، وَعَيْنَاهَا صَافِيَتَان."] = "Qalbuhā salīm, wa ʿaynāhā ṣāfiyatān."
 CASES["يَنَام حَتَّى المَغْرِب فِي المَغْرِب، وَالعَمّ صَالِح فِي حَمَاة، وَعَبْدُ الكَرِيم."] = "Yanām ḥattā l-maġrib fī l-Maġrib, wa l-ʿamm Ṣāliḥ fī Ḥamā, wa ʿAbdu l-Karīm."
