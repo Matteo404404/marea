@@ -264,3 +264,7 @@ Tick each one before you finish a lesson.
 - Before the notes, make one tick list from the block's Notes field, "As printed", Culture and Roots, and give each item its note: every lesson of the week lost three to six of them.
 - A table has every column and row the Sections line names («the order it stands for», "five amounts"), and a revision ends with its last table: what the plan says to add after it goes into the opening lines (39, 42).
 - A rubric point the plan's model does not meet ("both parties named", "present and absent") is reworded so that it does, and named in the report (40, 42).
+- Whoever is "Lei" stays "Lei" to the last line, also where the Arabic goes from «حَضْرَتُكُمْ» to «أَنْتَ» (37).
+- Words that are counted in a note ("due parole") are counted in the Arabic first: «مَا شَاءَ اللّٰه» is three (40).
+- A table: headers in small letters, no «» in its cells (38, 39, 42).
+- The literal sense in brackets says what the Arabic words say, not the same Italian once more: «كَأَنَّ شَيْئًا لَمْ يَكُنْ» (come-se una-cosa non-fosse-stata) (41).
