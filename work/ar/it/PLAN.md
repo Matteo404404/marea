@@ -11,7 +11,8 @@ The book the user gave: Assimil "L'arabe sans peine", tome 1 (J.-J. Schmidt; 42 
 - Analysis of the book (Opus), done 2026-12-30: work/analysis/arabe-01-42.md. Prompt: work/ar/it/analysis-prompt.md.
 - A (Opus): dictionary and checks, transliteration tool, course files, app. Prompt: work/ar/it/setup-a-prompt.md.
 - B (Opus), done 2026-12-30, every dialogue read and some thirty lines corrected by the coordinator the same day: key (content/ar/pronunciation.md), plan (work/ar/it/foundation.md), brief (writer.md), review rules (REVIEW.md), runner config (work/tools/addbase/ar-it.json), work/tools/plan_ar.py, two model lessons (foundation/001.txt, 002.txt). Prompt: work/ar/it/setup-b-prompt.md.
-- C and D (Opus): the same for Perfectionnement and Mastery, each after the course before it.
+- C (Opus), done 2026-12-31: Perfectionnement (perfectionnement.md, perf-writer.md, perf-review.md); its 70 lessons and its book are released as v1.22.2.
+- D (Opus), running from 2026-12-31: Mastery. Prompt: work/ar/it/setup-d-prompt.md. Book prompts: book-prompt.md, book-prompt-perfectionnement.md.
 
 ## Decisions (coordinator, 2026-12-30, from the pages of the book)
 
