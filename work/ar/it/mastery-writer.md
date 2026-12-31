@@ -279,3 +279,10 @@ Tick each one before you finish a lesson.
 - The names of the letters are written as the course writes the sounds: "la šīn", never "la shīn" (43, 49).
 - "In cinque parole" in a note: count the Arabic words first (47).
 - «قَدْ» with the present stays in the Italian: "si può forse spiegare" (49).
+
+## Rules added after week 8
+
+- A dialect word the lesson plays on stays visible in the Italian, in transliteration, so that the next line's misunderstanding works (052, 053: «شْلُونَك» written "come stai?" lost "che colore").
+- Every ending before the article or a past of forms VII–X is written, and no other: check each exercise word by word (050–055: «الضَّيْفُ فِي», «الجَارُ لِلطَّبَّاخِ», «أَعْرِف اسْمَ»).
+- A note's claim about who speaks, a form or an image is read against the line again; no filler sentence that sums up what the note "shows" (051: the passer-by called "il narratore"; 054: the mother's wish given to the mother-in-law).
+- A family word is translated by who it is in the scene, not by its dictionary entry: «عَمِّي» said by a daughter-in-law is "mio suocero" (054).
