@@ -245,3 +245,6 @@ Report briefly: per lesson the checker output, for each exercise sentence the le
 3. «إِحْدَى», «أَحَد» before a superlative take it in -i, «أَحَدُ أَكْبَرِ البُيُوتِ», and after «حَتَّى لَا» the verb is in -a (lesson 53).
 4. One person in the Italian through the whole lesson: a «نَفْس» that is "il mio io" is "lui", and a speaker addressed as Lei is never "Ascoltala"; «الشَّقَّة الرَّابِعَة» is flat number four, not a fourth edition (lessons 50, 51).
 5. The `it:` of ex2 has no square brackets (lessons 50–55).
+- A note never talks about the table or the course ("la tabella usa", "Completamento", "le tabelle riprendono"): it says the form and where it is (56).
+- In Italian text the comma is Italian: «...», «...», never «...»، «...» (50).
+- A thing that Italian has in the other gender changes its title too: the coffee is "il re delle bevande", with (la-regina) in brackets (55).
