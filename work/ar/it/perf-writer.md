@@ -237,3 +237,11 @@ Report briefly: per lesson the checker output, for each exercise sentence the le
 - A root is given with its letters in both scripts, «ق ط ع q ṭ ʿ», and every word of its family with its transliteration (43–48).
 - "La stessa battuta, senza vocali:" and never "la riga" (43–47).
 - A historical name in Italian is written as Italian books write it, without dots: Ibn Hawqal, Shahrazad (47); a ruler is a "sovrano", not a "governatore", when he governs for nobody (48).
+
+## Rules added after week 8
+
+1. An exercise needs a logic of its own, and never opens with «لِذَا» or «عِلَاوَةً عَلَى ذٰلِكَ»: not "go to bed late unless you have an exam", not "without the rain I would not have slept in the garden" (lessons 50–55).
+2. The reason for an ending is checked on the word: «سَتَائِرَ» has -a as a plural of that pattern, «قَوَانِينَ» as an object, «أَرْبَعَ مَرَّاتٍ» -in from the chain; «لَعَلَّ» does not govern a noun that follows «مِنْ» (lessons 53, 54).
+3. «إِحْدَى», «أَحَد» before a superlative take it in -i, «أَحَدُ أَكْبَرِ البُيُوتِ», and after «حَتَّى لَا» the verb is in -a (lesson 53).
+4. One person in the Italian through the whole lesson: a «نَفْس» that is "il mio io" is "lui", and a speaker addressed as Lei is never "Ascoltala"; «الشَّقَّة الرَّابِعَة» is flat number four, not a fourth edition (lessons 50, 51).
+5. The `it:` of ex2 has no square brackets (lessons 50–55).
