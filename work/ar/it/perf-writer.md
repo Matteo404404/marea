@@ -259,3 +259,11 @@ Report briefly: per lesson the checker output, for each exercise sentence the le
 - The hidden word of ex2 is one the course has already used: «أَجَّلَ» was in no text (60).
 - A root that has a hamza writes it in Latin too: «ء ث ر ' ṯ r» (57).
 - The opening of a revision names the six scenes of the week and says "ti hanno insegnato", never "questa settimana hai visto" (56, 63).
+
+## Rules added after week 10
+
+1. ex1 and ex2 are scenes on the lesson's structure, never a subject-free line filled up with «هٰذَا الصَّبَاح», «هُنَا», «هٰذَا المَسَاء» or a bare «الرَّجُل»: most of lessons 64–70 had to be rewritten.
+2. A note's claim is checked on the line: «أُمُّهُمْ» is the subject, so the verb is not singular "because there are many brothers"; «يَا أُخْتِي» has a possessivo; «أَنَّهُ المُحِيط» is the pool, not the grandfather (lessons 64, 65, 69).
+3. Every word of the line reaches the Italian: «كَمَا يُرْوَى», «مَشْكُورِين» ("gentilmente"), a feminine «القَمَر» seen as "la luna" ("la chiamo"), «جِينَّارُو» is Gennaro, «الرَّحَّالَة» with a man's voice is "il viaggiatore" (lessons 64, 67–69).
+4. In a revision the lines without vowels all come first and the vowelled ones after; no "riga", "accusativo" or "genitivo"; a table of numbers has every class, from 1 to 1000 (lesson 70).
+5. In an ordinary lesson no -in, also after «رُبَّ», and no -ka said before «أَنْ»: «رُبَّ صَدِيق», «إِيَّاك أَنْ»; "-īn" is bare before a noun, «خَمْسِين رَجُلًا» (lessons 65, 66, 69).
