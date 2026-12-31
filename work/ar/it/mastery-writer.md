@@ -290,3 +290,11 @@ Tick each one before you finish a lesson.
 - Also a particle has its transliteration in a note: «بِـ bi-», «كَـ ka-», «ـنِي -nī», «مَا … ـش mā … -š» (50, 51, 53, 54, 55); `extra_checks.py` now reports every whole word in «» that has none.
 - An hour, a number or a place said again in a note is the one of the text: it is one o'clock in Mosul, not two (53); Tripoli of Lebanon is named so, because lesson 38 is in the Libyan one (54).
 - "Lei" has its capital also as "La" and "con Lei" (51).
+
+## Rules added after week 9
+
+- Where a word with two senses carries the lesson, the Italian shows it in transliteration in every line that takes it up, and no note before the twist names the second sense (59: «بَيْت bayt», «بَحْر baḥr»; 57, note 3 had already called the old man a swindler).
+- Jussive forms are read for their root before the Italian: «لَمْ تَضِعِ النُّقَط» is "i punti non sono andati persi", from «ضَاعَ», not "non si sono messi" (60).
+- Where the step is a device (rhyme, double sense, a dot, a noise, hope), every exercise is built on it from the start: lesson 57 had ten unrhymed sentences and 59 had none of the second half on a double sense.
+- A rubric never quotes the model answer: its Arabic example comes from the text of the lesson (57, 58, 61, 62).
+- Every numbered note starts its own line, and a table the block asks for is in the note (61: two notes glued, no noise table; 60: no table of letters).
