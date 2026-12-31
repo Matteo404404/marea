@@ -201,3 +201,11 @@ Report briefly: per lesson the checker output, for each exercise sentence the le
 - «أَمْسِ amsi» keeps its -i everywhere, as in Fondamenti (23–25).
 - A -n of «ـٌ ـً ـٍ» before an alif without hamza is joined with an i: «ابْنَةٌ اسْمُهَا ibnatuni smuhā» (25); the tool writes it now.
 - «قَبْلَ سَاعَة» after a promise reads two ways ("within an hour", "an hour ago"): choose words that say one thing (22).
+
+## Rules added after week 5
+
+1. Read a changed exercise to the end for gender, case and ending: «جَدَّتِي نَقَصَ», «الصُّنْدُوق ثَقِيلًا» without «كَانَ», «إِنَّنِي أَبَا المِفْتَاح», «أَنْ أَفْعَل», «يَوْمِ الجُمُعَة» (lessons 30–34).
+2. The usual rule holds in exercises and notes: no «عَلَيْكَ», «عِشْرِينَ عَامًا» before a consonant, «سَنَةً», «قَامَةً» or «يَفْرَحُ» (lessons 29, 31–33).
+3. A note is checked word by word against its own line: the same «لَمْ يَعُدْ» is two verbs, «سَبْعَ سَنَوَات» has -a for time and not for the number, «يَحْكِي» is he who tells (lessons 33, 34).
+4. Every item of the block is ticked, Culture and the clause "explained" with another verb included; «ذَاتَ يَوْم», the book's title and Ibn Battuta's airport were missing (lessons 29, 33, 34).
+5. In a dialogue between strangers the Italian is Lei in every line and table (lesson 35), and a story keeps one past (lesson 34).
