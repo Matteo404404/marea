@@ -188,6 +188,8 @@ def word_sounds(d, word, after_vowel, capital, problems, near=("", "")):
         parts = [CONSONANTS[p[0]] + ar.units(p)[0][2] for p in m.groups()[:3] if p]
         return " ".join([*parts, ("llāh" if parts or after_vowel else "Allāh") + ar.VOWELS.get(m[4], "")]), ar.units(word)
     us, a, said, i, article = split(d, word)
+    if near[0] == "يَا" and said and said[0][0] == "و":
+        said, i = [], 0  # يَا وَلَدَيَّ: who is called has no "and" before
     out, start = "", True
     for q in said:
         out += CONSONANTS[q[0]] + q[2].replace("0", "")
@@ -368,6 +370,7 @@ CASES = {
     "أَنَا مِنْ [مِصْر].": "Anā min Miṣr.", "وَعَلَيْكُمُ السَّلَام! وَلٰكِنَّ وَلَدِي وَرَاءَ البَاب": "Wa ʿalaykumu s-salām! Wa lākinna waladī warā'a l-bāb", "امْرَأَة، المَرْأَة، ابْنَتِي": "Imra'a, al-mar'a, ibnatī", "كِتَابٌ جَدِيدٌ، فِي بَيْتٍ كَبِيرٍ": "Kitābun jadīdun, fī baytin kabīrin", "فَلْنَذْهَبْ! لِنَأْكُلَ وَنَشْرَبَ.": "Fa lnaḏhab! Lina'kula wa našraba.", "الْقَمَرُ وَالْهَدَايَا الْعَرَبِيَّةُ. الْتَقَى بِهِ": "Al-qamaru wa l-hadāyā l-ʿarabiyyatu. Iltaqā bihi", "أَنَا مُوَظَّف، هٰذَا سَيِّدِي": "Anā muwaẓẓaf, hāḏā sayyidī"}
 CASES["نَجْمَة وَاحِدَة. فِي نَجْمَة، يَا نَجْمَة! خَالِي نَادِر رَجُل أَمِين، وَالعَقْد صَالِح."] = "Najma wāḥida. Fī najma, yā Najma! H̱ālī Nādir rajul amīn, wa l-ʿaqd ṣāliḥ."
 CASES["إِذَنْ “نَبِيل”: رَجُل نَبِيل."] = "Iḏan “Nabīl”: rajul nabīl."
+CASES["يَا وَلَدَيَّ، لَدَيَّ شَيْء وَلَدَيَّ وَقْت."] = "Yā waladayya, ladayya šay' wa ladayya waqt."
 CASES["قَلْبُهَا سَلِيم، وَعَيْنَاهَا صَافِيَتَان."] = "Qalbuhā salīm, wa ʿaynāhā ṣāfiyatān."
 CASES["يَنَام حَتَّى المَغْرِب فِي المَغْرِب، وَالعَمّ صَالِح فِي حَمَاة، وَعَبْدُ الكَرِيم."] = "Yanām ḥattā l-maġrib fī l-Maġrib, wa l-ʿamm Ṣāliḥ fī Ḥamā, wa ʿAbdu l-Karīm."
 CASES["أَمِينُ بْنُ عَبْدِ الكَرِيمِ الحَدَّادُ الحَلَبِيّ. هَلْ أَنْتَ حَدَّاد؟"] = "Amīnu bnu ʿAbdi l-Karīmi l-Ḥaddādu l-Ḥalabiyy. Hal anta ḥaddād?"

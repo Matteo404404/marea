@@ -252,3 +252,7 @@ Tick each one before you finish a lesson.
 - "La stessa battuta, senza vocali" is copied from this lesson's "As printed" line, then compared letter by letter (031 had lesson 30's line).
 - A sentence built round a blank is a real event with somebody in it: no invented sense («الجَوْن» as "in bianco e nero"), no rope in one's hand for no reason, and the object without article keeps its -an (029, 030, 033, 034).
 - A rubric is ticked against the model before it is written ("un solo verbo per frase" where the model has two, 030), and a revision's verb table shows in a column the form that the text has (035).
+- In a revision only the sections have a number: a line that follows a table inside a section starts without one, and its Arabic words stand between «» (35).
+- «كَـ», «لِـ», «بِـ» between «» have their transliteration too: ka-, li-, bi- (29, 32, 34).
+- «لَبَن laban» is "lo yogurt" in these courses, «حَلِيب ḥalīb» "il latte" (29).
+- A note that lists what a line says is checked against that line alone (30, note 12: the dress was in another one).
