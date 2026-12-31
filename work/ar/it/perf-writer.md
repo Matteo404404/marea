@@ -155,3 +155,10 @@ No git, no cargo, nothing outside your own lesson files. Arabic is searched with
 7. translit_ar.py --write run last on the final text, check_ar.py prints nothing, its --unknown list read, then `marea --check` prints only "ok, 1 lessons".
 
 Report briefly: per lesson the checker output, for each exercise sentence the lesson and battuta it was built from, any line of the plan that seems wrong or unnatural to you.
+
+## Rules added after week 1
+
+1. An exercise is a thing somebody says in a believable scene, with its own logic, never words joined to show the structure: not «قَرَأْتُ كُلَّ الكُتُب أَمْسِ مَا عَدَا الكِتَابَ الأَوَّل», «أَكَلْتُ الكَعْكَة ... وَلَمْ أَتْرُكْ غَيْرَهَا» (lessons 3, 4, 6); no filler to reach the length.
+2. After a change, follow the case and the mood to the end: -an on an indefinite object («خُطَبًا», 2), -i after «لَا سِيَّمَا» as in «كُتُبِ الشِّعْر» (2), the second verb after «فَلْنَذْهَبْ» (6), the šadda of «حَارّ» (6).
+3. A note's rule must be true of the very form: after «عَنْ» the -i comes from the preposition (2); «اثْنَيْ» is the dual as object, not "a dual and a singular" (6); the dual loses -n in a chain, not "before the article" (5); never point forward («lezione 6» in 2 and 3, «lezione 43» in 7).
+4. The Italian must be Italian: "begli stivaletti", "di una riunione: una, due"; a literal bracket only where it shows a structure, never «per grazia di» (2, 3, 5, 6).
