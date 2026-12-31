@@ -227,3 +227,8 @@ Tick each one before you finish a lesson.
 - A revision's table row takes its example from the text of the very lesson in its last cell, and has every item the section names (021: «هُوَ السَّيْف» given as lesson 16; «لَوْ أَنَّ», «مَاذَا لَوْ», «إِنْ لَمْ», «نِعْمَ», «بِئْسَ» missing).
 - A plan label never opens a note ("As printed, battuta 2:", "Recalled:"), and no note is glued to the end of the one above (018, 019, 020, 015).
 - Tick the block's Notes field and Roots line subject by subject before finishing: they were left out in five lessons of six (015 «يَا سَمِيرُ»; 016 and 018 and 019 and 020 the root).
+- **The length a task asks is the length of its model**, counted in Arabic words as written (the article, "and", "my" are part of their word): the plan's figures were all too high and are corrected; if the model changes, count again (017 asked 45–55 with a model of 33).
+- Italian lines and glosses have "..." and never "…"; a literal gloss has a hyphen between all its words, "(le-frasi-doppie)" (021).
+- A particle of one letter has its transliteration too: «لِـ li-», «لَـ la-», «كَـ ka-», «بِـ bi-» (017, 018, 020).
+- An image that the text has not is not made up in a note: "una grancassa davanti a un topo" (019).
+- Read the Italian of an exercise once more without the Arabic: "se ne va a letto" for a sleepiness that leaves one in bed says something else (016).

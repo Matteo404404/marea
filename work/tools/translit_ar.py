@@ -59,7 +59,7 @@ def is_name(d, word, near=("", "")):
     """A name: in NAMES, or a word that the dictionaries know only as one (بَيْرُوت). سَعِيد, a man or «happy», is one only from NAMES. near: the words before and after, with no pause between."""
     if re.fullmatch("[وفبلك]?عبد", ar.bare(near[0])) or re.fullmatch("[وفبلك]?عبد", ar.bare(word)) and ar.bare(near[1]).startswith("ال"):
         return True  # عَبْدُ الكَرِيم
-    if ar.bare(word).endswith(("الكريم", "سندويتش", "سندويتشات", "كاتشب", "غيروس", "شاورما", "غرام", "غرامات", "فاكس", "أوكي", "زيرو", "تشيفرا", "بورو")):
+    if ar.bare(word).endswith(("الكريم", "السيف", "سندويتش", "سندويتشات", "كاتشب", "غيروس", "شاورما", "غرام", "غرامات", "فاكس", "أوكي", "زيرو", "تشيفرا", "بورو")):
         return False  # loans that a dictionary has as names; and يَا سَيِّدِي الكَرِيم: with the article it is «generous», not the man of Fondamenti 6
     if m := re.fullmatch(f"[وفبلك]?((?:ال|لل)?)({'|'.join(BOTH)})", ar.bare(word)):
         beside = BOTH[m[2]]
@@ -67,7 +67,8 @@ def is_name(d, word, near=("", "")):
     if ar.bare(word) == "المغرب" and SUNSET.fullmatch(ar.bare(near[0])):
         return False
     found = d.fitting(word)
-    if any(a.source == "course" and a.pos == "noun_prop" for a in found):
+    called = d.fitting(re.sub("[\u064b-\u0650]$", "", word)) if re.fullmatch(TITLES, ar.bare(near[0])) else []  # يَا سَمِيرُ: NAMES has it without the ending
+    if any(a.source == "course" and a.pos == "noun_prop" for a in found + called):
         return True
     return bool(found) and all(a.pos == "noun_prop" or a.pos == "verb" and a.lp < found[0].lp - 1 for a in found) and not any(SMALL.match(a.gloss) for a in found)
 
@@ -369,6 +370,7 @@ CASES["نَجْمَة وَاحِدَة. فِي نَجْمَة، يَا نَجْ�
 CASES["إِذَنْ “نَبِيل”: رَجُل نَبِيل."] = "Iḏan “Nabīl”: rajul nabīl."
 CASES["يَنَام حَتَّى المَغْرِب فِي المَغْرِب، وَالعَمّ صَالِح فِي حَمَاة، وَعَبْدُ الكَرِيم."] = "Yanām ḥattā l-maġrib fī l-Maġrib, wa l-ʿamm Ṣāliḥ fī Ḥamā, wa ʿAbdu l-Karīm."
 CASES["أَمِينُ بْنُ عَبْدِ الكَرِيمِ الحَدَّادُ الحَلَبِيّ. هَلْ أَنْتَ حَدَّاد؟"] = "Amīnu bnu ʿAbdi l-Karīmi l-Ḥaddādu l-Ḥalabiyy. Hal anta ḥaddād?"
+CASES["يَا سَمِيرُ، يَا كَرِيمُ، أَيْنَ السَّيْف؟"] = "Yā Samīru, yā Karīmu, ayna s-sayf?"
 CASES["وَ“الاسْم”، وَ“دَار”."] = "Wa “al-ism”, wa “dār”."
 CASES["ابْنَةٌ اسْمُهَا لَيْلَى، رَأَيْتُ رَجُلًا اسْمُهُ عَلِيّ."] = "Ibnatuni smuhā Laylā, ra'aytu rajulani smuhu ʿAliyy."
 ASKED = {"كتَاب": "no vowel on ك", "البَيْت الكَبِير": "ending before hamzat al-waṣl", "عِنْدِي 3 كُتُب": "Arabic words", "مِنْ البَيْت": "ending before hamzat al-waṣl"}
