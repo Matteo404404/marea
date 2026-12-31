@@ -256,3 +256,6 @@ Report briefly: per lesson the checker output, for each exercise sentence the le
 3. "Nei dialoghi non c'è" in a revision is grepped first: «بِأَنْ» stood in 59 and «اقْتَصَرَ» in 57 (lesson 63).
 4. An exercise has somebody in it and a logic: no bare «الرَّجُل», «الطِّفْل» or «هُوَ», no «يَا صَدِيقِي» or «فِي المَكْتَب» to reach the length, no half line of the text (lessons 57–62).
 5. In the usual rule also no -un on a predicate and no -an on ة or on a colour: «لَذِيذ جِدًّا», «صَعْبَة», «مُضْحِكَة», «قَمِيصًا أَبْيَض» (lessons 57, 58, 61).
+- The hidden word of ex2 is one the course has already used: «أَجَّلَ» was in no text (60).
+- A root that has a hamza writes it in Latin too: «ء ث ر ' ṯ r» (57).
+- The opening of a revision names the six scenes of the week and says "ti hanno insegnato", never "questa settimana hai visto" (56, 63).
