@@ -248,3 +248,11 @@ Report briefly: per lesson the checker output, for each exercise sentence the le
 - A note never talks about the table or the course ("la tabella usa", "Completamento", "le tabelle riprendono"): it says the form and where it is (56).
 - In Italian text the comma is Italian: «...», «...», never «...»، «...» (50).
 - A thing that Italian has in the other gender changes its title too: the coffee is "il re delle bevande", with (la-regina) in brackets (55).
+
+## Rules added after week 9
+
+1. Every "explained" item of the block stands in a note, the whole list: the verbs that begin, go on and stop, «مِمَّا», the four steps of a long sentence, «يُسْعِدُنِي» and «يُؤْسِفُنِي» were left out (lessons 59, 60, 62); after the last note check that no number is glued to the line above (61).
+2. An `it:` is checked for quantity and direction: «يَزِيد وَزْنُهَا عَلَى كِيلُو وَنِصْف» is "supera il chilo e mezzo", not "pesa un chilo e mezzo in più"; «لَا يَلْتَقِي بَعْضُهَا بِبَعْض» is not "pochi si incontrano" (lesson 62).
+3. "Nei dialoghi non c'è" in a revision is grepped first: «بِأَنْ» stood in 59 and «اقْتَصَرَ» in 57 (lesson 63).
+4. An exercise has somebody in it and a logic: no bare «الرَّجُل», «الطِّفْل» or «هُوَ», no «يَا صَدِيقِي» or «فِي المَكْتَب» to reach the length, no half line of the text (lessons 57–62).
+5. In the usual rule also no -un on a predicate and no -an on ة or on a colour: «لَذِيذ جِدًّا», «صَعْبَة», «مُضْحِكَة», «قَمِيصًا أَبْيَض» (lessons 57, 58, 61).
