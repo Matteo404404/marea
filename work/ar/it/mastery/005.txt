@@ -1,0 +1,120 @@
+course: ar
+stage: mastery
+bases: it
+
+== 5 C1
+numeral: الدَّرْسُ الخَامِس
+numeral.pron.it: Ad-darsu l-ẖāmis
+title: سَقَطَ فِنْجَان
+title.it: È caduta una tazzina
+
+voices: m m m m m m m m m m m m m
+dialogue:
+- مَا حَدَثَ: فِي مَقْهَى الجِسْر، فِي بَغْدَاد، سَقَطَ فِنْجَانُ قَهْوَة عَنِ الطَّاوِلَة وَانْكَسَرَ.
+  pron: Mā ḥadaṯa: fī maqhā l-jisr, fī Baġdād, saqaṭa finjānu qahwa ʿani ṭ-ṭāwila wa nkasara.
+  it: Il fatto: al Caffè del Ponte, a Baghdad, una tazzina di caffè è caduta dal tavolo e si è rotta.
+- نَشْرَةُ الأَخْبَار: شَهِدَ أَحَدُ مَقَاهِي العَاصِمَة مَسَاءَ اليَوْم سُقُوطَ فِنْجَان، وَلَمْ تُعْرَفْ أَسْبَابُ الحَادِث بَعْدُ.
+  pron: Našratu l-aẖbār: šahida aḥadu maqāhī l-ʿāṣima masā'a l-yawm suqūṭa finjān, wa lam tuʿraf asbābu l-ḥādiṯ baʿdu.
+  it: Notiziario: uno dei caffè della capitale ha assistito (ha-testimoniato) stasera alla caduta di una tazzina, e le cause dell'incidente non sono ancora note.
+- تَقْرِيرُ الشُّرْطَة: فِي الخَامِسَة وَسَبْعِ دَقَائِق عُثِرَ عَلَى فِنْجَان فِي خَمْسِ قِطَع. وَمَا زَالَ البَحْث جَارِيًا عَنِ السَّادِسَة.
+  pron: Taqrīru š-šurṭa: fī l-ẖāmisa wa sabʿi daqā'iq ʿuṯira ʿalā finjān fī ẖamsi qiṭaʿ. Wa mā zāla l-baḥṯ jāriyan ʿani s-sādisa.
+  it: Rapporto della polizia: alle cinque e sette minuti è stata ritrovata una tazzina in cinque pezzi. Sono tuttora in corso le ricerche del sesto (la-sesta).
+- المُعَلِّقُ الرِّيَاضِيّ: الفِنْجَان عَلَى الحَافَّة… يَمِيل يَمِينًا، يَمِيل يَسَارًا… النَّادِل يَقْفِز… يَا إِلٰهِي، لَمْ يُمْسِكْ بِهِ!
+  pron: Al-muʿalliqu r-riyāḍiyy: al-finjān ʿalā l-ḥāffa… Yamīl yamīnan, yamīl yasāran… An-nādil yaqfiz… Yā ilāhī, lam yumsik bihi!
+  it: Il commentatore sportivo: La tazzina è sull'orlo... si inclina a destra, si inclina a sinistra... il cameriere salta... Dio mio, non l'ha presa!
+- الشَّاعِر: هَوَى كَنَجْمَة تَعِبَتْ مِنَ السَّمَاء، فَبَكَتْهُ الطَّاوِلَة، وَلَبِسَتِ الأَرْض عَلَيْهِ السَّوَاد.
+  pron: Aš-šāʿir: hawā ka najma taʿibat mina s-samā', fa bakathu ṭ-ṭāwila, wa labisati l-arḍ ʿalayhi s-sawād.
+  it: Il poeta: È precipitata come una stella stanca del cielo; il tavolo l'ha pianta, e la terra si è vestita di nero per lei.
+- النَّشْرَةُ الجَوِّيَّة: أَمْطَار مِنَ القَهْوَة فَوْقَ الطَّاوِلَةِ السَّابِعَة، مَعَ احْتِمَالِ سُقُوطِ السُّكَّر فِي وَقْت لَاحِق.
+  pron: An-našratu l-jawwiyya: amṭār mina l-qahwa fawqa ṭ-ṭāwilati s-sābiʿa, maʿa ḥtimāli suqūṭi s-sukkar fī waqt lāḥiq.
+  it: Bollettino del tempo: Piogge di caffè sul settimo tavolo, con probabilità di caduta dello zucchero più tardi.
+- الخَبِيرُ الاقْتِصَادِيّ: يَعْكِس هٰذَا السُّقُوط تَرَاجُعًا عَامًّا فِي أَدَاءِ الفَنَاجِين، غَيْرَ أَنَّ الأَكْوَاب مَا زَالَتْ مُسْتَقِرَّة.
+  pron: Al-ẖabīru l-iqtiṣādiyy: yaʿkis hāḏā s-suqūṭ tarājuʿan ʿāmman fī adā'i l-fanājīn, ġayra anna l-akwāb mā zālat mustaqirra.
+  it: L'esperto di economia: Questa caduta riflette un calo generale nel rendimento delle tazzine, ma i bicchieri restano stabili.
+- العَاشِقَة: كَسَرْتَهُ كَمَا كَسَرْتَ قَلْبِي، يَا فُؤَاد، وَبِالابْتِسَامَةِ نَفْسِهَا!
+  pron: Al-ʿāšiqa: kasartahu kamā kasarta qalbī, yā Fu'ād, wa bi l-ibtisāmati nafsihā!
+  it: L'innamorata: L'hai rotta come hai rotto il mio cuore, Fuad, e con lo stesso sorriso!
+- الفَيْلَسُوف: هَلْ سَقَطَ الفِنْجَان، أَمْ أَنَّ الطَّاوِلَة هِيَ الَّتِي تَرَكَتْهُ؟
+  pron: Al-faylasūf: hal saqaṭa l-finjān, am anna ṭ-ṭāwila hiya llatī tarakathu?
+  it: Il filosofo: La tazzina è caduta, o è il tavolo che l'ha lasciata andare?
+- الإِعْلَان: هَلِ انْكَسَرَ فِنْجَانُك؟ لَا تَقْلَقْ! فَنَاجِينُ “الأَمَل” تَسْقُط أَلْفَ مَرَّة، وَتَبْقَى مُبْتَسِمَة.
+  pron: Al-iʿlān: hali nkasara finjānuk? Lā taqlaq! Fanājīnu “al-amal” tasquṭ alfa marra, wa tabqā mubtasima.
+  it: La pubblicità: Ti si è rotta la tazzina? Non preoccuparti! Le tazzine "Speranza" cadono mille volte e restano sorridenti.
+- الجَدَّة: لَا تَحْزَنُوا، انْكَسَرَ الشَّرّ!
+  pron: Al-jadda: lā taḥzanū, inkasara š-šarr!
+  it: La nonna: Non vi rattristate: si è rotta la sfortuna!
+- الطِّفْل: لَسْتُ أَنَا!
+  pron: Aṭ-ṭifl: lastu anā!
+  it: Il bambino: Non sono stato io!
+- الفَاتُورَة: قَهْوَة وَاحِدَة، أَلْفَا دِينَار. كُوبُ مَاء، مَجَّانًا. فِنْجَان وَاحِد، سَبْعَةُ آلَافِ دِينَار. شُكْرًا لِزِيَارَتِكُمْ.
+  pron: Al-fātūra: qahwa wāḥida, alfā dīnār. Kūbu mā', majjānan. Finjān wāḥid, sabʿatu ālāfi dīnār. Šukran li ziyāratikum.
+  it: Il conto: Un caffè, duemila dinari. Un bicchiere d'acqua, gratis. Una tazzina, settemila dinari. Grazie della visita.
+
+notes.it:
+1. «سَقَطَ فِنْجَانُ قَهْوَة saqaṭa finjānu qahwa» (battuta 1): la versione di partenza. «مَا حَدَثَ mā ḥadaṯa», quello che è successo, la annuncia senza nessun colore. Il verbo viene prima della cosa, «سَقَطَ saqaṭa» è il verbo di tutti i giorni, «عَنِ الطَّاوِلَة ʿani ṭ-ṭāwila» dice da dove e «وَانْكَسَرَ wa nkasara» che cosa ne è stato. «فِنْجَانُ قَهْوَة finjānu qahwa», una tazzina di caffè, è una catena. «جِسْر jisr» (plurale «جُسُور jusūr») è il ponte.
+2. «شَهِدَ أَحَدُ مَقَاهِي العَاصِمَة šahida aḥadu maqāhī l-ʿāṣima» (battuta 2): per la stampa un luogo "assiste" ai fatti: «شَهِدَ šahida» è vedere di persona. «أَحَدُ aḥadu», uno dei, non dice quale caffè, e «لَمْ تُعْرَفْ» è un passivo che non dice chi non sa. «عَاصِمَة ʿāṣima» (plurale «عَوَاصِم ʿawāṣim») è la capitale. La stessa battuta, senza vocali: «نشرة الأخبار: شهد أحد مقاهي العاصمة مساء اليوم سقوط فنجان، ولم تعرف أسباب الحادث بعد.» Chi legge riconosce il notiziario dalle prime due parole.
+3. «عُثِرَ عَلَى فِنْجَان ʿuṯira ʿalā finjān» (battuta 3): «عَثَرَ ʿaṯara», «يَعْثُر yaʿṯur», con «عَلَى ʿalā», trovare per caso. Un verbo con preposizione ha un passivo senza soggetto, sempre maschile singolare: è stato rinvenuto. Il rapporto conta: l'ora e «خَمْسِ قِطَع ẖamsi qiṭaʿ», cinque pezzi, con «خَمْس ẖams» senza ة perché «قِطْعَة qiṭʿa» è femminile. «السَّادِسَة as-sādisa», la sesta, è il pezzo che manca. «مَا زَالَ البَحْث جَارِيًا mā zāla l-baḥṯ jāriyan» (Fondamenti, lezione 60): «جَارِيًا jāriyan», in corso, è in -an.
+4. «الفِنْجَان عَلَى الحَافَّة al-finjān ʿalā l-ḥāffa» (battuta 4): il cronista mette in testa la cosa e va al presente, con frasi corte e i puntini che tengono il fiato. «مَالَ māla», «يَمِيل yamīl», inclinarsi, si ripete con «يَمِينًا yamīnan» e «يَسَارًا yasāran», a destra e a sinistra. «لَمْ يُمْسِكْ بِهِ lam yumsik bihi», non l'ha presa: «أَمْسَكَ» vuole «بِـ» davanti alla cosa afferrata. Poi il grido, e la partita è persa.
+5. «هَوَى كَنَجْمَة hawā ka najma» (battuta 5): «هَوَى hawā», «يَهْوِي yahwī», cadere dall'alto, è una parola da poesia. La tazzina diventa una stella, con «كَـ», come, e il tavolo piange. In «لَبِسَتِ الأَرْض عَلَيْهِ السَّوَاد labisati l-arḍ ʿalayhi s-sawād» la terra indossa il nero del lutto: è il caffè sparso sul pavimento. «عَلَيْهِ ʿalayhi», per lui, è maschile come «فِنْجَان finjān»; in italiano, con la tazzina, diventa "per lei".
+6. «أَمْطَار مِنَ القَهْوَة amṭār mina l-qahwa» (battuta 6): il bollettino tratta il caffè come il tempo, con «جَوِّيّ jawwiyy», del tempo, e frasi senza verbo. «مَعَ احْتِمَالِ maʿa ḥtimāli», con probabilità di, è la sua formula: «احْتِمَال iḥtimāl» (plurale «احْتِمَالَات iḥtimālāt») sta in catena con «سُقُوطِ السُّكَّر suqūṭi s-sukkar», e «فِي وَقْت لَاحِق fī waqt lāḥiq», in un momento successivo, è più alto di «بَعْدَ قَلِيل baʿda qalīl», fra poco.
+7. «يَعْكِس هٰذَا السُّقُوط تَرَاجُعًا عَامًّا yaʿkis hāḏā s-suqūṭ tarājuʿan ʿāmman» (battuta 7): una frase da esperto che andrebbe bene per qualunque cosa. Ama i nomi: «سُقُوط suqūṭ», caduta, «تَرَاجُع tarājuʿ», calo, «أَدَاء adā'», prestazione. «عَكَسَ ʿakasa», «يَعْكِس yaʿkis», riflettere; radice «ع ك س» ʿ k s, con «العَكْس al-ʿaks», il contrario (Perfezionamento, lezione 18), e «انْعِكَاس inʿikās», riflesso. «غَيْرَ أَنَّ ġayra anna», tuttavia (Fondamenti, lezione 85), rassicura i mercati dei bicchieri.
+8. «كَسَرْتَهُ كَمَا كَسَرْتَ قَلْبِي kasartahu kamā kasarta qalbī» (battuta 8): il paragone che aspettava da tempo: «كَمَا kamā», come, ripete il verbo «كَسَرَ kasara» e passa dalla tazzina al cuore. L'innamorata non racconta la caduta: accusa, in seconda persona. «وَبِالابْتِسَامَةِ نَفْسِهَا wa bi l-ibtisāmati nafsihā», e con lo stesso sorriso: «نَفْس nafs» dopo il nome, con il pronome, vuol dire "lo stesso".
+9. «هَلْ سَقَطَ الفِنْجَان، أَمْ أَنَّ الطَّاوِلَة hal saqaṭa l-finjān, am anna ṭ-ṭāwila» (battuta 9): «هَلْ … أَمْ hal … am» mette davanti a una scelta (lezione 2). Dopo «أَمْ am», «أَنَّ anna» con un nome vuol dire "o non sarà che". «هِيَ الَّتِي تَرَكَتْهُ hiya llatī tarakathu», è lei che l'ha lasciata (Perfezionamento, lezione 1): il colpevole è il tavolo, e la domanda del filosofo è già la sua tesi.
+10. «فَنَاجِينُ “الأَمَل” fanājīnu “al-amal”» (battuta 10): la pubblicità ti fa una domanda, ti vieta di preoccuparti, «لَا تَقْلَقْ lā taqlaq», e ti dà la marca, «الأَمَل al-amal», la speranza. «أَلْفَ مَرَّة alfa marra», mille volte, è in -a perché dice quante. «تَبْقَى مُبْتَسِمَة tabqā mubtasima», restano sorridenti: un plurale di cose vuole il femminile singolare.
+11. «لَا تَحْزَنُوا، انْكَسَرَ الشَّرّ lā taḥzanū, inkasara š-šarr» (battuta 11): la nonna parla a tutti, con un divieto al plurale, e dà la formula di casa. In molte famiglie, in vari paesi, quando si rompe un bicchiere o un piatto si dice che il male, «الشَّرّ aš-šarr» (plurale «شُرُور šurūr»), si è rotto con lui: la sfortuna se n'è andata con il coccio.
+12. «لَسْتُ أَنَا lastu anā» (battuta 12): «لَسْتُ lastu» è «لَيْسَ laysa», non essere, alla prima persona: "non sono io". Il bambino non dice che cosa è successo né chi è stato: risponde a una domanda che nessuno gli ha ancora fatto. Due parole, le più corte del testo e le più sospette.
+13. «الفَاتُورَة: قَهْوَة وَاحِدَة al-fātūra: qahwa wāḥida» (battuta 13): il conto non ha verbi e non ha sentimenti: cose, numeri e prezzi. Il giro sta nella riga della tazzina, «فِنْجَان وَاحِد، سَبْعَةُ آلَافِ دِينَار finjān wāḥid, sabʿatu ālāfi dīnār»: quello che per gli altri era un fatto, un lutto o un problema filosofico costa più di tre caffè. Poi il ringraziamento per la visita, con la stessa calma.
+| Voce | Prime parole | Verbo (o nome) | Che cosa misura | Che cosa tace |
+| Il fatto | مَا حَدَثَ mā ḥadaṯa | verbo سَقَطَ saqaṭa | il luogo | il colpevole |
+| Notiziario | شَهِدَ أَحَدُ مَقَاهِي العَاصِمَة šahida aḥadu maqāhī l-ʿāṣima | nome سُقُوط suqūṭ | la sera | il colpevole |
+| Polizia | تَقْرِيرُ الشُّرْطَة taqrīru š-šurṭa | passivo عُثِرَ عَلَى ʿuṯira ʿalā | ora e pezzi | chi |
+| Cronista | الفِنْجَان عَلَى الحَافَّة al-finjān ʿalā l-ḥāffa | presente يَمِيل yamīl | i movimenti | il colpevole |
+| Poeta | هَوَى كَنَجْمَة hawā ka najma | verbo هَوَى hawā | niente | la tazzina |
+| Bollettino | أَمْطَار مِنَ القَهْوَة amṭār mina l-qahwa | nome أَمْطَار amṭār | la probabilità | la causa |
+| Esperto | يَعْكِس هٰذَا السُّقُوط yaʿkis hāḏā s-suqūṭ | nome تَرَاجُع tarājuʿ | le conseguenze | il colpevole |
+| Innamorata | كَسَرْتَهُ kasartahu | verbo كَسَرَ kasara | il dolore | la caduta |
+| Filosofo | هَلْ سَقَطَ الفِنْجَان hal saqaṭa l-finjān | verbo تَرَكَ taraka | niente | la risposta |
+| Pubblicità | هَلِ انْكَسَرَ فِنْجَانُك؟ Hali nkasara finjānuk? | presente تَسْقُط tasquṭ | mille cadute | il prezzo |
+| Nonna | لَا تَحْزَنُوا lā taḥzanū | verbo انْكَسَرَ inkasara | niente | chi |
+| Bambino | لَسْتُ أَنَا lastu anā | negazione لَسْتُ lastu | niente | la tazzina |
+| Conto | قَهْوَة وَاحِدَة qahwa wāḥida | nessuno | i prezzi | il sentimento |
+
+ex1:
+- فِي العَاشِرَة وَخَمْسِ دَقَائِق وُجِدَتْ دَرَّاجَةُ الجَار أَمَامَ بَابِ المَقْهَى، وَلَمْ يُعْرَفْ مَنْ تَرَكَهَا.
+  pron: Fī l-ʿāšira wa ẖamsi daqā'iq wujidat darrājatu l-jār amāma bābi l-maqhā, wa lam yuʿraf man tarakahā.
+  it: Alle dieci e cinque minuti la bicicletta del vicino è stata trovata davanti alla porta del caffè, e non si sa chi l'abbia lasciata.
+- هَوَتِ الوَرَقَة مِنَ الشَّجَرَة كَعُصْفُور تَعِبَ فِي الخَرِيف، وَبَكَتْهَا الحَدِيقَة.
+  pron: Hawati l-waraqa mina š-šajara ka ʿuṣfūr taʿiba fī l-ẖarīf, wa bakathā l-ḥadīqa.
+  it: La foglia è precipitata dall'albero come un passero stanco d'autunno, e il giardino l'ha pianta.
+- يَرَى الخَبِير أَنَّ ارْتِفَاعَ الأَسْعَار سَيَسْتَمِرّ فِي البِلَاد كُلِّهَا هٰذِهِ السَّنَة.
+  pron: Yarā l-ẖabīr anna rtifāʿa l-asʿār sayastamirr fī l-bilād kullihā hāḏihi s-sana.
+  it: L'esperto ritiene che l'aumento dei prezzi continuerà in tutto il paese quest'anno.
+- لَمْ يَعْرِفْ أَحَد بَعْدُ مَنْ كَسَرَ الكُوب، وَالقِطَّة نَائِمَة كَأَنَّ الأَمْر لَا يَهُمُّهَا.
+  pron: Lam yaʿrif aḥad baʿdu man kasara l-kūb, wa l-qiṭṭa nā'ima ka'anna l-amr lā yahummuhā.
+  it: Nessuno sa ancora chi ha rotto il bicchiere, e la gatta dorme come se la cosa non la riguardasse.
+- جَمَعَ الجَدُّ القِطَعَ المَكْسُورَة بِيَدَيْهِ فِي المَطْبَخ، وَلَمْ يَقُلْ شَيْئًا.
+  pron: Jamaʿa l-jaddu l-qiṭaʿa l-maksūra bi yadayhi fī l-maṭbaẖ, wa lam yaqul šay'an.
+  it: Il nonno ha raccolto i pezzi rotti con le sue mani, in cucina, senza dire niente.
+
+ex2:
+- عُثِرَ [عَلَى] الكُوب تَحْتَ الطَّاوِلَة صَبَاحَ اليَوْم فِي المَطْبَخِ القَدِيم.
+  pron: ʿUṯira ʿalā l-kūb taḥta ṭ-ṭāwila ṣabāḥa l-yawm fī l-maṭbaẖi l-qadīm.
+  it: Stamattina il bicchiere è stato ritrovato sotto il tavolo, nella vecchia cucina.
+- أَمْطَار فِي الصَّبَاح، مَعَ [احْتِمَالِ] عَوْدَةِ الشَّمْس بَعْدَ الظُّهْر، فَلَا تَنْسَ مِظَلَّتَك.
+  pron: Amṭār fī ṣ-ṣabāḥ, maʿa ḥtimāli ʿawdati š-šams baʿda ẓ-ẓuhr, fa lā tansa miẓallatak.
+  it: Piogge al mattino, con probabilità di un ritorno del sole nel pomeriggio: non dimenticare l'ombrello.
+- [يَعْكِس] هٰذَا المَقْهَى الفَارِغ تَرَاجُعًا عَامًّا فِي عَدَدِ الزَّبَائِن، وَالنَّادِل نَائِم.
+  pron: Yaʿkis hāḏā l-maqhā l-fāriġ tarājuʿan ʿāmman fī ʿadadi z-zabā'in, wa n-nādil nā'im.
+  it: Questo caffè vuoto riflette un calo generale nel numero dei clienti, e il cameriere dorme.
+- سَأَلَتْهُ أُمُّهُ: “مَنْ كَسَرَ الكُوب؟” فَأَجَابَ بِسُرْعَة: “[لَسْتُ] أَنَا، وَلَا القِطَّة!”
+  pron: Sa'alathu ummuhu: “Man kasara l-kūb?” Fa ajāba bi surʿa: “Lastu anā, wa lā l-qiṭṭa!”
+  it: Sua madre gli ha chiesto: "Chi ha rotto il bicchiere?" E lui ha risposto subito: "Non sono stato io, e nemmeno la gatta!"
+- تَحَدَّثَ المُعَلِّق عَنِ الفِنْجَان فِي المَقْهَى كَأَنَّهُ [مُبَارَاة] كُرَة، وَالجَمِيع يُصَفِّق.
+  pron: Taḥaddaṯa l-muʿalliq ʿani l-finjān fī l-maqhā ka'annahu mubārā kura, wa l-jamīʿ yuṣaffiq.
+  it: Il commentatore ha parlato della tazzina nel caffè come fosse una partita di calcio, e tutti applaudono.
+
+tasks:
+- الشُّرْطَة: فِي التَّاسِعَة وَثَلَاثِ دَقَائِق عُثِرَ عَلَى مِصْعَد بَيْنَ طَابِقَيْن، وَفِيهِ رَجُل وَكَعْكَة. الشَّاعِر: وَقَفَ بَيْنَ الأَرْض وَالسَّمَاء كَقَلْب لَا يَعْرِف مَا يُرِيد. الجَدَّة: الحَمْدُ لِلّٰه عَلَى السَّلَامَة، يَا ابْنِي! هَلْ أَكَلْتَ؟
+  it: Polizia: alle nove e tre minuti è stato ritrovato un ascensore tra due piani, con un uomo dentro e una torta. Poeta: si è fermato tra la terra e il cielo come un cuore che non sa cosa vuole. Nonna: Grazie a Dio stai bene, figlio mio! Hai mangiato?
+  task.it: L'ascensore di un palazzo si è fermato per quattro minuti tra due piani. Raccontalo tre volte, come la polizia, come un poeta e come una nonna: circa 40 parole in tutto.
+  rubric.it: La polizia dà l'ora precisa e non accusa nessuno; il poeta ha un'immagine e nessun numero; la nonna parla a qualcuno; le tre voci cominciano con parole diverse; il fatto è lo stesso.

@@ -197,3 +197,9 @@ Tick each one before you finish a lesson.
 - An Italian line pasted under the wrong Arabic; half of a line untranslated; "e" for a state; "anche ... non" for "nemmeno"; the Arabic gender kept in Italian ("il luna", "la caffè").
 - «-n» of «ـٌ ـً ـٍ» before hamzat al-waṣl is read -ni by the tool: «ابْنَةٌ اسْمُهَا ibnatuni smuhā»: right.
 - A phrase that belongs to one person said by the other: «عَلَى أَنْ» is "a patto che" between two, "con l'idea di" when one decides alone.
+
+## Rules added after week 1
+
+- An adjective, a number or a verb that stands alone speaks of a noun or somebody said before: find it before writing the Italian (005 «عَنِ السَّادِسَة» is the sixth piece, not six o'clock; 006 «لَقَدْ ضَاعَ» is the shoe that is lost, not "he lost it").
+- The noun after a passive is its subject («لَمْ تُعْرَفْ أَسْبَابُ الحَادِث»): only a verb with its preposition («عُثِرَ عَلَى») has a passive without one (005, note 2).
+- In a table cell that mixes Italian and Arabic the tool adds no transliteration: take it from translit_ar.py --say and write it after the Arabic (005, 007).
