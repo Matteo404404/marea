@@ -256,3 +256,11 @@ Tick each one before you finish a lesson.
 - «كَـ», «لِـ», «بِـ» between «» have their transliteration too: ka-, li-, bi- (29, 32, 34).
 - «لَبَن laban» is "lo yogurt" in these courses, «حَلِيب ḥalīb» "il latte" (29).
 - A note that lists what a line says is checked against that line alone (30, note 12: the dress was in another one).
+
+## Rules added after week 6
+
+- Exercises are new sentences: not one is a line of the text, whole, cut short or with a blank put in it (39, 40 and 41 had all or nearly all ten copied), and no blank's word is printed in another of the ten.
+- Read a clause of exception or exclusion for who is in and who is out before writing its Italian: «تُسْتَثْنَى عَائِلَةُ زَوْجَتِهِ» excludes the wife's family, it does not admit it (38, article 4 and two notes).
+- Before the notes, make one tick list from the block's Notes field, "As printed", Culture and Roots, and give each item its note: every lesson of the week lost three to six of them.
+- A table has every column and row the Sections line names («the order it stands for», "five amounts"), and a revision ends with its last table: what the plan says to add after it goes into the opening lines (39, 42).
+- A rubric point the plan's model does not meet ("both parties named", "present and absent") is reworded so that it does, and named in the report (40, 42).
