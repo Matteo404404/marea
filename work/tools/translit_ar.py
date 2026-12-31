@@ -50,7 +50,7 @@ def choose(d, word):
 
 
 # A name and a plain word too: a name only after a title or a call, or beside these words (نَجْمَة: a star, or the cow of Mastery 77)
-BOTH = {"نجمة": "أكلت|تختار", "أميرة": "أنا", "أمين": "حداد", "صالح": "", "نبيل": "“", "نادر": "", "حافظ": "", "فريد": "", "حماة": "في|من|إلى", "حداد": "أمين", "سعيد": ""}
+BOTH = {"نجمة": "أكلت|تختار", "أميرة": "أنا", "أمين": "حداد", "صالح": "", "نبيل": "“", "نادر": "", "حافظ": "", "فريد": "", "حماة": "في|من|إلى", "حداد": "أمين|الكريم", "حلبي": "الحداد", "سعيد": ""}
 TITLES = "[وف]?(?:يا|(?:ال)?(?:سيدة?|عم|خالة?|دكتورة?|أستاذة?|شيخ|حاج)|عمي|عمتي|خالي|خالتي|زميلي|زميلتي|عزيزي|عزيزتي|أب[ويا]|بن|ابن|اسمي|اسمه|اسمها)"
 SUNSET = re.compile("[وف]?(?:حتى|قبل|بعد|عند|وقت|صلاة|أذان)")
 
@@ -63,7 +63,7 @@ def is_name(d, word, near=("", "")):
         return False  # loans that a dictionary has as names; and يَا سَيِّدِي الكَرِيم: with the article it is «generous», not the man of Fondamenti 6
     if m := re.fullmatch(f"[وفبلك]?((?:ال|لل)?)({'|'.join(BOTH)})", ar.bare(word)):
         beside = BOTH[m[2]]
-        return not m[1] and any(re.fullmatch(pattern, ar.bare(x) or x) for pattern, x in ((TITLES, near[0]), (beside, near[0]), (beside, near[1])) if pattern and x)
+        return any(re.fullmatch(pattern, ar.bare(x) or x) for pattern, x in (("" if m[1] else TITLES, near[0]), (beside, near[0]), (beside, near[1])) if pattern and x)
     if ar.bare(word) == "المغرب" and SUNSET.fullmatch(ar.bare(near[0])):
         return False
     found = d.fitting(word)
@@ -239,6 +239,7 @@ def said(d, text, sentence=True):
         out += sounds
         before = us
     out = re.sub(r"\s+", " ", out)
+    out = re.sub(r"\b(wa|fa|bi|li|ka)“", r"\1 “", out)  # وَ“الحَدَّاد”: wa “al-ḥaddād”
     if sentence or text.rstrip("”»)")[-1:] in "؟!." and text:
         out = re.sub(rf"(^[“(]?|[{STOP}]+[”)]? [“(]?|: “)(?=[ʿ']?[a-zāīūḥṣḍṭẓṯḏẖšġ])(.)(.?)", lambda m: m[1] + big(m[2] + m[3]), out)
     return out, problems
@@ -367,6 +368,8 @@ CASES = {
 CASES["نَجْمَة وَاحِدَة. فِي نَجْمَة، يَا نَجْمَة! خَالِي نَادِر رَجُل أَمِين، وَالعَقْد صَالِح."] = "Najma wāḥida. Fī najma, yā Najma! H̱ālī Nādir rajul amīn, wa l-ʿaqd ṣāliḥ."
 CASES["إِذَنْ “نَبِيل”: رَجُل نَبِيل."] = "Iḏan “Nabīl”: rajul nabīl."
 CASES["يَنَام حَتَّى المَغْرِب فِي المَغْرِب، وَالعَمّ صَالِح فِي حَمَاة، وَعَبْدُ الكَرِيم."] = "Yanām ḥattā l-maġrib fī l-Maġrib, wa l-ʿamm Ṣāliḥ fī Ḥamā, wa ʿAbdu l-Karīm."
+CASES["أَمِينُ بْنُ عَبْدِ الكَرِيمِ الحَدَّادُ الحَلَبِيّ. هَلْ أَنْتَ حَدَّاد؟"] = "Amīnu bnu ʿAbdi l-Karīmi l-Ḥaddādu l-Ḥalabiyy. Hal anta ḥaddād?"
+CASES["وَ“الاسْم”، وَ“دَار”."] = "Wa “al-ism”, wa “dār”."
 CASES["ابْنَةٌ اسْمُهَا لَيْلَى، رَأَيْتُ رَجُلًا اسْمُهُ عَلِيّ."] = "Ibnatuni smuhā Laylā, ra'aytu rajulani smuhu ʿAliyy."
 ASKED = {"كتَاب": "no vowel on ك", "البَيْت الكَبِير": "ending before hamzat al-waṣl", "عِنْدِي 3 كُتُب": "Arabic words", "مِنْ البَيْت": "ending before hamzat al-waṣl"}
 
