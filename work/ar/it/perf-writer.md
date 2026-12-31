@@ -209,3 +209,7 @@ Report briefly: per lesson the checker output, for each exercise sentence the le
 3. A note is checked word by word against its own line: the same «لَمْ يَعُدْ» is two verbs, «سَبْعَ سَنَوَات» has -a for time and not for the number, «يَحْكِي» is he who tells (lessons 33, 34).
 4. Every item of the block is ticked, Culture and the clause "explained" with another verb included; «ذَاتَ يَوْم», the book's title and Ibn Battuta's airport were missing (lessons 29, 33, 34).
 5. In a dialogue between strangers the Italian is Lei in every line and table (lesson 35), and a story keeps one past (lesson 34).
+- «عَلَى أَنْ» is "a patto che" between two people, "con l'idea di" when one decides alone (33).
+- What one measures in -an is a bare noun: «نَقَصَ وَزْنًا»; with an adjective («شَعْرًا كَثِيرًا») it is an object, and «نَقَصَ» does not take one (31).
+- The word that gives the last line away gets its note, in the last note: «مُؤْتَمَر mu'tamar» was in none (31).
+- The -an is feminine in Italian too: "la -an", as "la -a", "la -i" (31).
