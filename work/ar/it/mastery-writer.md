@@ -302,3 +302,11 @@ Tick each one before you finish a lesson.
 - «رَقَصَتْ» and «رَفَضَتْ» differ by one dot that goes from one letter to the next: count the dots of both words before a note says how many change (60).
 - An exercise of a rhyme lesson rhymes, all ten (57, ex1 4); one of a hope lesson hopes, all ten (62, ex2 5).
 - The capital of Sudan is «الخُرْطُوم al-H̱urṭūm», as in Perfezionamento (56, 59).
+
+## Rules added after week 10
+
+- Every ex sentence is new: copying the text line whole, cut or blanked is no exercise, and a structure that only fills ten words («فِي المَطْبَخ», «دَائِمًا») says nothing (069 had all ten copied; 064, 067, 068 had cats on beds and pens "arriving").
+- A kināya, a proverb or a fable formula is used in its own sense and case: «كَثِيرُ الضَّيْف», «خُفَّيْ حُنَيْن» for a forgetful schoolboy, «نَؤُومُ الضُّحَى» for somebody who reads all night are not (065, 067).
+- Tick every clause of Grammar against a note, in the sayings weeks too: the form of the aphorism, the other adjective patterns, the «وَلَا» comparison, the collections' two terms were all missing (066, 067, 068, 069).
+- An Italian verb of daily life can be its opposite in the Arabic: «يَدْفَع» is "paga", not "spinge"; «كَالعَادَة» after a noun may be "come l'abitudine"; «انْتَظِرْنَا» is "aspettaci" (067, 068).
+- A rubric that counts a device is counted in the model first (066: "three times «فَلَمَّا … قَالَ»", the model has two).
