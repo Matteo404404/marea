@@ -207,3 +207,10 @@ Tick each one before you finish a lesson.
 - A line that is all in quotation marks in the Arabic keeps them in the Italian, and the quotation inside becomes '...' (004, last line).
 - The first word of a chain in ة has its link, in an exercise too: «مُبَارَاةُ كُرَةِ قَدَم», mai «مُبَارَاة كُرَة» (005). The cry is «يَا لَلْ», with -a: «يَا لَلْعَجَب», mai «يَا لِلعَجَب» (006).
 - The Italian word fits the scene: «السَّائِقِين» shouted at from a car are automobilisti, not autisti; «إِلَى الحَمَّام» for a child who must wash is "per il bagno", not "in bagno" (004, 006).
+
+## Rules added after week 2
+
+- Read the last line first and settle what it shows about who said or wrote every earlier line: the notes stay true to that without saying it (013: the "father's" replies are Anis's, and the notes spoke of a father who learns).
+- In a ritual between two people, ask who does each verb and whom each pronoun takes up: «تَعْتَذِر taʿtaḏir» is the guest declining, not the host insisting (008, line 2); «أُوصِيكُمْ بِهِ ūṣīkum bihi» recommends the man, not "quanto precede" (012).
+- A line that can be read twice keeps both readings in Italian (012: «شَعَرْنَا بِكُلّ يَوْم مِنْهَا šaʿarnā bi kull yawm minhā» is "anni che abbiamo sentito passare", not "ce ne siamo accorti").
+- Where the Arabic addresses somebody with «ـكُمْ» (-kum), the Italian is Lei or Voi with its capital in every line, exercise, model and task (012, 013: «أَخْبَارِكُمْ aẖbārikum» is the mother's family news, not the daughter's).
