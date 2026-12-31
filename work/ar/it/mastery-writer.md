@@ -240,3 +240,8 @@ Tick each one before you finish a lesson.
 - Where the text is thought or memory, the Italian keeps one tense of thought (imperfetto, "avrebbe") from its first line to its last, exercises included (023).
 - In «إِلَى بَيْتِهَا», when somebody else does the action, "a casa sua" points to the wrong person: "a casa di lei" (026).
 - A blank is never a name of the exercises: where the step is about names, blank the other words that show it (025).
+- Every verb of a root's family has its transliteration too, also when it only opens the list: «قَتَلَ qatala», uccidere (24, 25, 27).
+- A table's label covers its example: «مُسْرِعِين musriʿīn» is no "parola in -an o in ة"; the label names -īn as well (26, 28).
+- A revision's table on two or three ways of saying a thing has a row for each way, each with an example of its lesson, not one row and a paragraph (28).
+- In the Italian of a feminine speaker, «غَيْرِي ġayrī» is "le altre" (26).
+- What a person says stands between quotation marks in the Arabic whenever the Italian has them (27).

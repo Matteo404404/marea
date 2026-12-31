@@ -139,14 +139,14 @@ def letters(us, i, start, after_vowel, a, problems, word):
 
 
 def and_apart(d, a, us):
-    """وَلٰكِنْ, وَعَلَيْكُمْ are words of their own in a dictionary, for us وَ and a word; وَقَدِ, وَهَلِ, وَلَدَيْنَا and وَلَسْتُ look like others."""
+    """وَلٰكِنْ, وَعَلَيْكُمْ are words of their own in a dictionary, for us وَ and a word; وَقَدِ, وَهَلِ, وَلَدَيْنَا, وَلَسْتُ and وَعَيْنَاهَا look like others."""
     if a and a.source == "course" and us[0] in (["و", False, "a"], ["ف", False, "a"]) and (us[1] == ["ل", False, "0"] or ar.spell(us[1:]) in ar.OK):
         return True  # فَلْيُقَلْ, وَلَوْلَاك: in OK of check_ar.py as they stand
     if not a or a.pre or us[0] != ["و", False, "a"]:
         return False
     if re.fullmatch("لَدَي(?:[َّ]{1,2}|ْ?(?:ن.?ا|ك|ه).*)", rest := ar.spell(us[1:])) and rest != "لَدَيْ":
         return True  # but وَلَدِي is my son and وَلَدَيْن two boys
-    return re.fullmatch("قد|هل|هن|لست(?:ما?|ن)?|لسنا", ar.bare(ar.spell(us[1:]))) or a.pos in ("conj", "prep", "interj") and any(x.pos in ("conj", "prep") for x in fitting(d, ar.spell(us[1:])))
+    return re.fullmatch("قد|هل|هن|لست(?:ما?|ن)?|لسنا|عين.*", ar.bare(ar.spell(us[1:]))) or a.pos in ("conj", "prep", "interj") and any(x.pos in ("conj", "prep") for x in fitting(d, ar.spell(us[1:])))
 
 
 def split(d, word):
@@ -368,6 +368,7 @@ CASES = {
     "أَنَا مِنْ [مِصْر].": "Anā min Miṣr.", "وَعَلَيْكُمُ السَّلَام! وَلٰكِنَّ وَلَدِي وَرَاءَ البَاب": "Wa ʿalaykumu s-salām! Wa lākinna waladī warā'a l-bāb", "امْرَأَة، المَرْأَة، ابْنَتِي": "Imra'a, al-mar'a, ibnatī", "كِتَابٌ جَدِيدٌ، فِي بَيْتٍ كَبِيرٍ": "Kitābun jadīdun, fī baytin kabīrin", "فَلْنَذْهَبْ! لِنَأْكُلَ وَنَشْرَبَ.": "Fa lnaḏhab! Lina'kula wa našraba.", "الْقَمَرُ وَالْهَدَايَا الْعَرَبِيَّةُ. الْتَقَى بِهِ": "Al-qamaru wa l-hadāyā l-ʿarabiyyatu. Iltaqā bihi", "أَنَا مُوَظَّف، هٰذَا سَيِّدِي": "Anā muwaẓẓaf, hāḏā sayyidī"}
 CASES["نَجْمَة وَاحِدَة. فِي نَجْمَة، يَا نَجْمَة! خَالِي نَادِر رَجُل أَمِين، وَالعَقْد صَالِح."] = "Najma wāḥida. Fī najma, yā Najma! H̱ālī Nādir rajul amīn, wa l-ʿaqd ṣāliḥ."
 CASES["إِذَنْ “نَبِيل”: رَجُل نَبِيل."] = "Iḏan “Nabīl”: rajul nabīl."
+CASES["قَلْبُهَا سَلِيم، وَعَيْنَاهَا صَافِيَتَان."] = "Qalbuhā salīm, wa ʿaynāhā ṣāfiyatān."
 CASES["يَنَام حَتَّى المَغْرِب فِي المَغْرِب، وَالعَمّ صَالِح فِي حَمَاة، وَعَبْدُ الكَرِيم."] = "Yanām ḥattā l-maġrib fī l-Maġrib, wa l-ʿamm Ṣāliḥ fī Ḥamā, wa ʿAbdu l-Karīm."
 CASES["أَمِينُ بْنُ عَبْدِ الكَرِيمِ الحَدَّادُ الحَلَبِيّ. هَلْ أَنْتَ حَدَّاد؟"] = "Amīnu bnu ʿAbdi l-Karīmi l-Ḥaddādu l-Ḥalabiyy. Hal anta ḥaddād?"
 CASES["يَا سَمِيرُ، يَا كَرِيمُ، أَيْنَ السَّيْف؟"] = "Yā Samīru, yā Karīmu, ayna s-sayf?"
