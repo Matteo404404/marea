@@ -178,3 +178,11 @@ Report briefly: per lesson the checker output, for each exercise sentence the le
 - An Italian line follows the Italian gender: the tavolo is "lo", though «الطَّاوِلَة» is feminine (14). "Anche ... non" is "nemmeno" (12).
 - A revision table with more dashes than words is the wrong table: one word a row, and a column that says what it is (14).
 - The reference is always in brackets, "(Fondamenti, lezione 41)", never "in Fondamenti, lezione 41" or "nella Fondamenti" (11, 12).
+
+## Rules added after week 3
+
+1. A revision table is built from pairs that are the same thing: a verb beside its own noun, never «أَغْضَبَنِي» beside «رَفْضَ» or «اقْتَرَحْتُ» beside «شِرَاءَ»; a plan's "table of nine" has nine rows (lesson 21).
+2. Every reason in a note is checked against the form: «جَارِي» is who refuses, not a possessivo; «ثَمَانِي» goes with «مِئَة», not with «سَنَة»; «لَيْلَةَ رَأْسِ السَّنَة» has -i because of the chain, not the article (lessons 15, 16, 18). A note that explains nothing is cut.
+3. An exercise is something a person says: not a brother working on the beach «لَا طَبِيبًا بَلْ صَيَّادًا», not "I looked at her out of shame", not «سَأَسْأَل مِمَّنْ» (lessons 17, 18, 20).
+4. In an ordinary lesson no -in and no -a that nothing links, also in exercises: «بِسُرْعَة», «الجَدِيد لَجَمِيل», «الصَّغِير،», «الوَاحِد مُنْذُ» (lessons 15, 18, 19, 20).
+5. One to three literal brackets in every lesson, and every «طَلَبًا», «احْتِرَامًا» and other item of the block named in a note (lessons 15–20).
