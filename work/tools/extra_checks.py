@@ -158,6 +158,11 @@ for at, num, stage, b in blocks:
             problems.append(f"{at}: this course says finale, piuccheperfetto, Umlaut: {l.strip()[:90]}")
         if at.split()[1] in ("de", "zh", "ar") and re.match(r"\s+it:.*[«»]", l):
             problems.append(f"{at}: «» in an it: line: {l.strip()[:90]}")
+        if at.split()[1] == "ar" and part.startswith("notes.") and not l.startswith("|"):  # a word in «» has its transliteration the first time a note quotes it; a particle or an ending (بِـ, ـِي) may go without
+            quotes = [q for lead, q in re.findall(r"(senza vocali: )?«([^»]*)»", l) if not lead]
+            for q in quotes:
+                if re.search(r"[؀-ۿ]{3}", q) and "ـ" not in q and not re.search("[a-zʿāīū]", q) and not any(q in o and re.search("[a-zʿāīū]", o) for o in quotes):
+                    problems.append(f"{at}: no transliteration in the note: «{q}»")
         if part.startswith("notes.") and re.search(r"\bF: ", l):  # the plan's own mark for a false friend
             problems.append(f"{at}: the plan's label F: in a note: {l.strip()[:90]}")
 for (lang, t), nums in titles.items():

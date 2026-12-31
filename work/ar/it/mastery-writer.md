@@ -287,6 +287,6 @@ Tick each one before you finish a lesson.
 - A note's claim about who speaks, a form or an image is read against the line again; no filler sentence that sums up what the note "shows" (051: the passer-by called "il narratore"; 054: the mother's wish given to the mother-in-law).
 - A family word is translated by who it is in the scene, not by its dictionary entry: «عَمِّي» said by a daughter-in-law is "mio suocero" (054).
 - A form the course has taught is written as the course wrote it, also when the plan writes another: «الحَادِيَ عَشَرَ al-ḥādiya ʿašara» (Fondamenti), not «الحَادِي عَشَرَ» (52, 56).
-- Also a particle has its transliteration in a note: «بِـ bi-», «كَـ ka-», «ـنِي -nī», «مَا … ـش mā … -š» (50, 51, 53, 54, 55).
+- Also a particle has its transliteration in a note: «بِـ bi-», «كَـ ka-», «ـنِي -nī», «مَا … ـش mā … -š» (50, 51, 53, 54, 55); `extra_checks.py` now reports every whole word in «» that has none.
 - An hour, a number or a place said again in a note is the one of the text: it is one o'clock in Mosul, not two (53); Tripoli of Lebanon is named so, because lesson 38 is in the Libyan one (54).
 - "Lei" has its capital also as "La" and "con Lei" (51).
