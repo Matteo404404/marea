@@ -8,7 +8,7 @@ usage: python3 -I extra_checks.py <file>...
 - Any: a * without its pair; the plan's label "F:" left in a note.
 - German, Chinese and Arabic for Italians: an empty line before section 1 of a revision. No «» in an it: line, "..." there.
 - German for Italians: the three grammar terms the course does not use (desinenza, trapassato, dieresi).
-- Italian notes: a «quotation» beside "(frase N)", "lezione N, frase M" or "(Perfezionamento, lezione N)" that is not in
+- Italian notes: a «quotation» beside "(frase N)" or "(battuta N)", "lezione N, frase M" or "(Perfezionamento, lezione N)" that is not in
   the line or lesson named; an example under "Esempio della lezione N" (or "Esempio (lezione)") that is not in
   lesson N. Lessons that are not among the files are not looked at.
 """
@@ -89,11 +89,11 @@ def references(num, stage, block, lessons):
             for cell in re.sub(r"\((?:lezione )?\d+[^)]*\)", "", last).split(";"):
                 if text(stage, n) and letters(cell) not in text(stage, n):
                     yield f"the table's example is not in {stage} {n}: {cell.strip()[:90]}"
-        row = re.search(r"lezione (\d+), fras[ei] ([\d–, e]+)", line) if line.startswith("|") else None
+        row = re.search(r"lezione (\d+), (?:fras[ei]|battut[ae]) ([\d–, e]+)", line) if line.startswith("|") else None
         if row:
             found.append((re.findall(r"«([^»]+)»", line), any, stage, row[1], numbers(row[2])))
         for qs, n, phrases in [] if row or line.startswith("|") else re.findall(
-                QUOTES + r"\((?:lezione (\d+), )?fras[ei] ([\d–, e]+)\)", line):
+                QUOTES + r"\((?:lezione (\d+), )?(?:fras[ei]|battut[ae]) ([\d–, e]+)\)", line):
             found.append((re.findall(r"«([^»]+)»", qs), all, stage, n or num, numbers(phrases)))
         for q, name, n in re.findall(r"«([^»]+)» \((?:(\w+), )?lezione (\d+)\)", line):
             found.append(([q], any, STAGES.get(name, stage), n, None))

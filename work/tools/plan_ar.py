@@ -8,8 +8,9 @@ usage: python3 -I work/tools/plan_ar.py PLAN.md [FROM TO]       what is wrong in
 Every block holds its whole dialogue, so the plan can be judged before a lesson exists: a line that check_ar.py calls wrong or that
 translit_ar.py cannot read; a form used before the lesson that brings it (GRAMMAR, the path table in machine form); a new word that the
 block does not name; a length off the curve or shorter than the lesson before; a last line said by the wrong voice; a line or a title said
-twice. In a lesson file: a dialogue line, a title or a numeral that is not the plan's, voices that do not alternate as the plan says, a form too
-early in an exercise. The patterns are few and cautious: they see لَمْ, الَّذِي, a past or a dual, not a wrong ending, an agreement or a sentence
+twice. In Mastery also a task without its model answer, a word of a model that the learner has not met, more than NEW new words in a lesson
+after week 3; the field Endings may name some lines only. In a lesson file: a dialogue line, a title or a numeral that is not the plan's, voices that do not alternate as the plan says, a form too
+early in an exercise, in Mastery a model answer that is not the plan's. The patterns are few and cautious: they see لَمْ, الَّذِي, a past or a dual, not a wrong ending, an agreement or a sentence
 nobody says. The vowels and the transliteration are the job of check_ar.py and translit_ar.py."""
 import re
 import sys
@@ -61,9 +62,14 @@ PERF = [  # the same for Perfectionnement
     (52, "بَيْدَ أَنَّ", w("بَيْدَ")), (52, "عِلَاوَةً عَلَى", w("عِلَاوَةً")), (52, "فِي حِين", w("فِي حِينِ?")), (52, "لِذَا", w("لِذَا")), (57, "اقْتَصَرَ عَلَى, يُنْسَب إِلَى", w("[^ ]*قْتَصِرْ?[^ ]*|يُنْسَبُ? إِلَ[^ ]+")), (59, "أَوْشَكَ, عَلَى وَشْكِ, هَمَّ بِـ", w("أَوْشَك[^ ]*|وَشْكِ?|هَمَ[ّم][^ ]* بِ[^ ]+")),
     (60, "مَا مِنْ", w("مَا مِنْ")), (61, "اللَّوَاتِي", w("اللَّوَاتِي")), (61, "بَاتَ", w("بَات[َُ]?ت?ْ?")), (62, "سَبَقَ أَنْ", w("سَبَقَ أَنْ")), (66, "إِيَّا", w("إِيَّا[^ ]*")), (66, "عَسَى", w("عَسَى")), (68, "نَظَرًا إِلَى أَنَّ, حَيْثُ إِنَّ", w("نَظَرًا إِلَى|حَيْثُ إِنَّ[^ ]*")),
 ]
-TABLE = {"foundation": (GRAMMAR, FORMS), "perfectionnement": (PERF, ())}
-BEFORE = {"foundation": (), "perfectionnement": ("foundation",)}
-NAME = {"foundation": "Fondamenti"}
+MASTERY = [  # the same for Mastery
+    (6, "وَيْحَ, هَيْهَاتَ", w("وَيْح[^ ]*|هَيْهَاتَ")), (11, "the emphatic verb", w("لَ[أنيت][^ ]*نَّ[^ ]*")), (18, "هَلَّا", w("هَلَّا")), (19, "نِعْمَ, بِئْسَ, حَبَّذَا", w("نِعْمَ|بِئْسَ|(?:لَا )?حَبَّذَا")),
+    (38, "مَا خَلَا, حَاشَا", w("مَا خَلَا|حَاشَا")), (64, "زَعَمُوا أَنَّ", w("زَعَمُوا")), (50, "مَعْلِشّ", w("مَعْلِشّ")), (51, "دُغْرِي", w("دُغْرِي")), (53, "مَاكُو", w("مَاكُو|أَكُو|شَكُو")),
+]
+NEW = 22  # new words that a lesson of Mastery may bring after its third week
+TABLE = {"foundation": (GRAMMAR, FORMS), "perfectionnement": (PERF, ()), "mastery": (MASTERY, ())}
+BEFORE = {"foundation": (), "perfectionnement": ("foundation",), "mastery": ("foundation", "perfectionnement")}
+NAME = {"foundation": "Fondamenti", "perfectionnement": "Perfezionamento"}
 
 ORDINALS = ["", "الأَوَّل", "الثَّانِي", "الثَّالِث", "الرَّابِع", "الخَامِس", "السَّادِس", "السَّابِع", "الثَّامِن", "التَّاسِع", "العَاشِر", "الحَادِي"]
 TENS = ["", "", "العِشْرُون", "الثَّلَاثُون", "الأَرْبَعُون", "الخَمْسُون", "السِّتُّون", "السَّبْعُون", "الثَّمَانُون", "التِّسْعُون"]
@@ -87,16 +93,19 @@ def dictionary():
 
 
 def blocks(text):
-    """{number: {level, revision, lines, count, title, numeral, voices, dialogue, last, all}} of the plan."""
+    """{number: {level, revision, lines, count, title, numeral, voices, endings, dialogue, last, models, all}} of the plan; endings: the lines said whole."""
     out = {}
     for part in re.split(r"(?m)^(?=### \d+ · )", text)[1:]:
         part = re.split(r"(?m)^## ", part)[0]
         m = re.match(rf"### (\d+) · (\w\d) · (?:([\w' -]+) · )?(\d+) lines · ~(\d+) words · ([{ar.AR} ،؛؟!.:…“”]+?) (?=[^{ar.AR} ])", part)
         assert m, f"header not understood: {part[:90]}"
         field = dict(re.findall(r"(?m)^- (\w[\w -]*): (.*)$", part))
+        lines, named = re.findall("«([^«»]*)»", field.get("Dialogue", "")), field.get("Endings", "")
+        said_whole = range(1, len(lines) + 1) if named.startswith("all") else [int(x) for x in re.findall(r"\d+", named.split(":")[0])]
+        assert not named or said_whole, f"{m[1]}: endings not understood: {named[:60]}"
         out[int(m[1])] = {"level": m[2], "revision": m[3] == "revision", "lines": int(m[4]), "count": int(m[5]), "title": m[6], "numeral": (re.findall("«([^«»]*)»", field.get("Numeral", "")) or [""])[0],
-                          "voices": field.get("Voices", ""), "endings": field.get("Endings", "").startswith("all"), "dialogue": re.findall("«([^«»]*)»", field.get("Dialogue", "")),
-                          "last": (re.findall("«([^«»]*)»", field.get("Last line", "")) or [""])[0], "all": "\n".join(v for k, v in field.items() if k not in ("Dialogue", "Last line", "Numeral", "As printed"))}
+                          "voices": field.get("Voices", ""), "endings": said_whole, "dialogue": lines, "models": re.findall("Model: «([^«»]*)»", field.get("Tasks", "")),
+                          "last": (re.findall("«([^«»]*)»", field.get("Last line", "")) or [""])[0], "all": "\n".join(v for k, v in field.items() if k not in ("Dialogue", "Last line", "Numeral", "As printed", "Tasks"))}
     return out
 
 
@@ -141,6 +150,8 @@ def early(n, text, table):
 
 @lru_cache(None)
 def headword(word):
+    if inside := ar.emphatic(dictionary(), word):
+        return headword(inside)
     return ar.headword(dictionary(), word)
 
 
@@ -201,9 +212,14 @@ def check_plan(path, first, last):
             for s in [b["title"], *b["dialogue"]]:
                 bad += [f"{x[1]}: {x[2]} | {s}" for x in dict.fromkeys(ar.arabic(d, s)) if x[0]]
                 bad += [f"no transliteration, {p} | {s}" for p in tr.said(d, s)[1]]
-            bad += [x for s in b["dialogue"] for x in early(n, s, TABLE[path.stem]) + (endings(s, b["endings"]) if perf else [])]
+            bad += [x for k, s in enumerate(b["dialogue"], 1) for x in early(n, s, TABLE[path.stem]) + (endings(s, k in b["endings"]) if perf else [])]
             known = heads(b["all"])
             bad += [f"a new word the block does not name: {h}" for h in new if not ({ar.bare(h)} | near[h]) & (known | met)]
+            if path.stem == "mastery":
+                for s in b["models"]:
+                    bad += [f"{x[1]}: {x[2]} | {s}" for x in dict.fromkeys(ar.arabic(d, s)) if x[0]] + [f"no transliteration, {p} | {s}" for p in tr.said(d, s)[1]]
+                bad += [f"a word of a model not met: {x}" for x in not_met(b["models"], met | learnt(b))]
+                bad += ["no task with its model"] * (not b["models"]) + [f"{len(new)} new words, at most {NEW}"] * (n > 21 and len(new) > NEW)
         aim, lo, hi, cap = target(path.stem, n, "ar")
         if not lo <= count <= hi or len(b["dialogue"]) > cap:
             bad.append(f"{len(b['dialogue'])} lines, {count} words: the curve asks {lo}-{hi}, at most {cap} lines")
@@ -254,6 +270,8 @@ def check_lessons(path, files):
             a, p = (x[i] if i < len(x) else "(no line)" for x in (mine, b["dialogue"]))
             if a != p:
                 found.append(f"dialogue line {i + 1}: {a} -> the plan has {p}")
+        if path.stem == "mastery" and items.get("tasks", []) != b["models"]:
+            found.append("tasks: the model answers are not the plan's: " + " / ".join(m[:30] for m in b["models"]))
         letters = re.search(r"(?m)^voices: (.*)", lesson)
         if not letters or letters[1].split() != voices(b):
             found.append("voices: the plan asks " + " ".join(voices(b)))
@@ -298,6 +316,9 @@ def test():
             "- Dialogue: «صَبَاحَ الخَيْر!» «كَيْفَ الحَال اليَوْم؟»\n- Last line: «كَيْفَ الحَال اليَوْم؟ Kayfa l-ḥāl al-yawm?» = Come va?\n- Words: خَيْر ẖayr = bene.\n\n## Week 2\n")
     b = blocks(text)[1]
     assert (b["dialogue"][0], b["title"], voices(b), size(b["dialogue"])) == ("صَبَاحَ الخَيْر!", "صَبَاحَ الخَيْر!", ["f", "m"], 5), b
+    c = blocks(text.replace("- Words", "- Endings: lines 2: the second\n- Tasks: 1 say it (rubric: «نَعَمْ»). Model: «أَنَا بِخَيْر.»; 2 again (rubric: x). Model: «شُكْرًا.»\n- Words"))[1]
+    assert (c["models"], c["endings"], b["endings"], b["models"]) == (["أَنَا بِخَيْر.", "شُكْرًا."], [2], [], []), c
+    assert early(5, "وَاللّٰهِ لَأَدْفَعَنَّ!", TABLE["mastery"]) and early(12, "نِعْمَ الرَّأْي", TABLE["mastery"]) and not early(19, "نِعْمَ الرَّأْي", TABLE["mastery"])
     assert numeral(3) == "الدَّرْسُ الثَّالِث" and numeral(11) == "الدَّرْسُ الحَادِيَ عَشَرَ" and numeral(40) == "الدَّرْسُ الأَرْبَعُون" and numeral(52) == "الدَّرْسُ الثَّانِي وَالخَمْسُون", numeral(11)
     for n, s in ((5, "لَمْ أَكْتُبْ."), (10, "كَتَبْتُ رِسَالَة."), (30, "هُمَا يَكْتُبَان."), (40, "الرَّجُلُ الَّذِي يَكْتُب"), (9, "أُرِيد أَنْ أَكْتُبَ.")):
         assert early(n, s, TABLE["foundation"]), s

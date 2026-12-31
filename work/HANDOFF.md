@@ -44,9 +44,9 @@ index (MEMORY.md is loaded automatically) and only the files named below.
   notes, polite "Lei" with the capital only as a stand-alone pronoun. No native reader has seen the regional sentences of Mastery 50–54.
 - **Running: Italian→Arabic** (user, 2026-12-30: full auto to v1.23.0, then STOP). Plan, decisions and commands: work/ar/it/PLAN.md; setup in 3g.
   Done: Foundation (v1.22.1), Perfectionnement (v1.22.2). Now: the plan of Mastery (setup D, prompt work/ar/it/setup-d-prompt.md, writes
-  work/ar/it/mastery.md, mastery-writer.md, mastery-review.md, the stage in work/tools/addbase/ar-it.json, lessons 001 and 002); the
-  coordinator reads every text of it and looks its facts up, then the weeks run by the guard (stage `ar-it mastery`; the timer is off since
-  the end of Perfectionnement), the Italian book, the cohesion audit, v1.23.0. The introductions of the two Arabic books say that
+  work/ar/it/mastery.md, mastery-writer.md, mastery-review.md, the stage in work/tools/addbase/ar-it.json, lessons 001 and 002); its
+  line "Ready to read: weeks 1–N" says how far the texts are. The coordinator reads every text of it and looks its facts up. The weeks run
+  behind it by the guard (stage `ar-it mastery`, from 2026-12-31); then the Italian book, the cohesion audit, v1.23.0. The introductions of the two Arabic books say that
   Padronanza is on its way: change both at v1.23.0.
   Plan, decisions and commands of Italian→Chinese: work/zh/it/PLAN.md; setup in 3f.
 - v1.20.3 (2026-12-23): Italian→German Perfectionnement, 70 lessons and the Italian book (54 grammar chapters, 686 table rows, 153 index

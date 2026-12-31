@@ -1,0 +1,199 @@
+# Arabic for Italian speakers, Mastery: what every week must follow
+
+This brief is complete: every rule of the course stands here. Read, in this order:
+
+1. This file, whole, with every section "Rules added after week N" at its end.
+2. The plan, work/ar/it/mastery.md: its opening sections (above all "How the Arabic is written here"), the thread table, then your lessons' blocks, twice.
+3. The two models, work/ar/it/mastery/001.txt (an essay) and 002.txt (a dialogue): match their layout, the length and voice of their notes, their exercises, tasks and rubrics. For the layout of a revision only: work/ar/it/perfectionnement/070.txt (never its content), with the task that a revision has here.
+4. The lessons already written in work/ar/it/mastery/, all of the week before yours at least.
+5. The learner knows the two courses before this one: work/ar/it/foundation/*.txt (100 lessons, "Fondamenti") and work/ar/it/perfectionnement/*.txt (70 lessons, "Perfezionamento"), with their plans foundation.md and perfectionnement.md, whose tables "The grammar path at a glance" name the lesson that explains each point. You open them to point back, not to read them through.
+
+**The five things that come first**
+
+- **The Arabic of the text is in the plan. Copy it, sign for sign**, with its vowels and its punctuation. So are the model answers of the tasks. You write the rest: the Italian, the notes, the exercises, the instructions and rubrics of the tasks, the tables. A line that seems wrong to you is copied all the same and named in your report.
+- **No vowel, no plural, no gender, no root and no transliteration from memory, ever.** The transliteration comes from `translit_ar.py`; the vowels, the plural, the gender and the root of a word from the plan or from `check_ar.py --say`. A word that neither gives is not used.
+- **The end is not given away.** No title, no Italian line, no note and no task above the last line says what it reveals, draws its conclusion or uses its key word. This is the fault that came back most in the courses before.
+- **The Italian keeps the joke.** An Italian who reads only your `it:` lines must smile where an Arab smiles.
+- **Nothing before its lesson.** Exercises, examples and tables use words met in a text of the three courses up to this lesson, and structures that the path has brought.
+
+Files: work/ar/it/mastery/NNN.txt, one lesson each, a new file you create, starting:
+
+    course: ar
+    stage: mastery
+    bases: it
+
+    == N C1
+    numeral: الدَّرْسُ الثَّالِث
+    title: ...
+    title.it: ...
+
+Levels: C1 1–25, C2 26–100.
+
+## The lesson
+
+- `numeral:` the plan's Numeral, without its transliteration (the tool writes `numeral.pron.it:` under it).
+- `title:` the plan's Arabic title, `title.it:` its Italian, no Arabic in it, no transliteration line. Revisions: `kind: revision` on the line after `== N C1`, مُرَاجَعَة, "Ripasso".
+- `voices:` on the line just before `dialogue:`, one letter per line of the text, f or m, from the plan's Voices field: two speakers alternate line by line; "one voice" is the same letter throughout, also where the text quotes other people; a list in [ ] is copied as it stands.
+- `dialogue:` one item per line of the plan, in its order, each with `it:`, and `pron:` from the tool.
+- `pron:` never written by hand. `translit_ar.py FILE --write` adds the missing lines and the transliteration that a «...» or a table cell of notes, tasks and rubrics lacks, and says which letter has no vowel or which word lacks its link when it cannot read a sentence. Then correct the Arabic, never the transliteration. If you change an Arabic sentence afterwards, delete its old pron line and run the tool again. A right form that the tool cannot read stays, and you name it in the report: no ending is added to please it.
+- `notes.it:` ten to twelve notes, fourteen at most, never more (see "Notes").
+- `ex1:` five sentences, `ex2:` five with [blanks] (see "Exercises"). `tasks:` the block's one or two open tasks (see "Open tasks").
+- `aside.it:` only where the block has an Aside field (lessons 25 and 49), one line.
+- No `sounds.it:`, no `culture.it:`, no `pron.it:`: this course has none, not even an empty line for them. A cultural fact goes in a note on its own line of the text.
+- The sections stand in this order: numeral, title, title.it, voices, dialogue, notes.it, ex1, ex2, tasks, aside.it. Free text is never hard-wrapped: each note, each row of a table, each task and rubric is one line, and every note begins on its own line: a number glued to the end of the line above loses a note.
+
+## Register: the subject of this course
+
+- Before you write a lesson, say to yourself what the register of its text is, and which shift is its joke. The Italian has the same register and shifts in the same line: office Arabic becomes real Italian office language ("si comunica che", "il sottoscritto"), a contract a contract, the press an agency ("Ultim'ora", "secondo fonti attendibili"), old prose an Italian a little older and barer ("v'era", "disse"), a cartoon hero a dubbed cartoon hero ("Sciagurato!"), a grandmother a grandmother.
+- Irony here comes from a register kept with a straight face over an object that does not deserve it. So nobody winks and nobody explains: no exclamation mark that the Arabic lacks, no "ironicamente" in a translation.
+- A note names the register of a word with the same terms through the course: parlato, della stampa, scritto, d'ufficio, letterario, antico, di un solo paese (with the country); and gives the word's sister in the register next to it: «قَامَ بِالشِّرَاء» / «اشْتَرَى», «لَقِيَ حَتْفَهُ» / «مَات».
+- Between the language of books and that of the street stands the educated speech of those who talk of serious things without reading: its signs are the endings left out, short sentences, and a word of one's country now and then. Name it "il parlato colto".
+- A word of one country is a usage of one language: it stands with the name of its country in the same sentence and with the word of the common language beside it, never "sbagliato", never "rozzo", no joke on an accent.
+
+## The Italian of the lines
+
+- Each `it:` line is first of all what an Italian would say or write there. **Say to yourself what the line means, then write it.** Where the Arabic image or construction teaches something, its literal sense follows in brackets, lower case, beside the words it explains: "Eccoti il conto (ti aspetta il-conto)". The words alone, joined by a hyphen where one Arabic word takes two; never "(letteralmente: ...)", never a bracket that says the same words again or shows no structure. One pair of brackets a line at most; **one to four in every lesson**: a lesson with none has forgotten them.
+- **Every word of the Arabic line has its share in the Italian**: «فَقَطْ» (soltanto), «أَيْضًا», «حَتَّى» (perfino), «فَجْأَةً», «مَا زَالَ», «الآن», «بَلْ» (anzi), «قَدْ» + present (può darsi), «لَقَدْ» and «إِنَّ» (davvero, guardi che), «إِنَّمَا» (soltanto, invece), «كَمَا يُرْوَى». In every course before this one half of the lost jokes were a lost small word. And nothing is added that the Arabic lacks. Read each Italian line once more against its own Arabic for who does what to whom, for the tense, the number and the direction («يَزِيد عَلَى كِيلُو» is "supera il chilo", not "pesa un chilo in più"; «أَحَاطَ عِلْمًا» is to inform, not to be informed).
+- **Do not translate the words and lose the sense.** An idiom takes an Italian idiom of the same sense when there is one; otherwise its sense in plain words, and its own image in the note. A saying is translated with an Italian saying as people say it; its own words go in the note.
+- When a line plays on a word, the Italian finds a play of its own, or shows the word in transliteration in "..." and lets one see why it is funny, in every line that takes it up, with its sense in brackets the first time. A word that a later line takes up again gets one Italian word that works in every place, chosen before the first line. "La palma ha provveduto a cadere", not "è caduta": the comic form is the joke.
+- **Tu and Lei.** «أَنْتَ», «أَنْتِ» and -k are one for everybody; the Italian has tu among family, friends, children and to the learner, Lei between strangers and at work: the scene tells which, and the block when it is not plain. Fix it once and keep it for every line, title, notes, tables and tasks included, fixed phrases too («ادْخُلْ» to a customer is "entri"). **Lei, Suo, Sua, La, Le take the capital in every line and every note.** «أَنْتُمْ» is voi, and in office letters the "Lei" or "Voi" of an Italian letter.
+- The gender of who speaks and of who is spoken to comes from the scene and from `voices:`, before the first line is written, trades and surnames too. **Pronouns and adjectives follow the Italian noun, not the Arabic one**: «قَهْوَة» is feminine, the coffee is "lo"; «الطَّاوِلَة» is "il tavolo", so "lo"; «القَمَر» is "la luna", so "la chiamo"; when a title or a joke lives on the gender, the bracket shows it: "il re delle bevande (la-regina)".
+- Tenses: a tale, an old page, a life in passato remoto and imperfetto; a story of yesterday in passato prossimo; one choice from the first line to the last, tasks included. After «كُلَّمَا», «مَهْمَا», «أَيْنَمَا», «مَنْ» two Arabic pasts often hold for every time: the Italian is a present. "Per poco non" keeps its "non" and takes the imperfetto; "sebbene", "a meno che", "prima che", "magari", "purché" take the congiuntivo; what is not real takes congiuntivo and condizionale.
+- «وَ» + pronoun + verb (the state) is "mentre", or "senza" + infinitive when it is denied: never "e".
+- One thing keeps one Italian name in the three courses («عَرَبَة» carrozza, «قِطَّة» gatta, «مُعَلِّمَة» maestra), and a word one sense where the sense is the same. «أَمْسِ» is "ieri", «قَبْلَ المَوْعِد» "in anticipo".
+- Verse: the sense line by line, in good Italian prose cut like the verse, half-lines separated by " / "; a rhyme only if it comes by itself, but where the Arabic rhymes to make one laugh (81, 57) the Italian lets one hear a rhyme now and then. The note says what is lost.
+- Names are written as an Italian newspaper or book would, without signs: Khalid, Ibn Battuta, al-Mutanabbi, al-Jahiz; the signs belong to the transliteration. A place has the name an Italian map gives it (Bassora, Aleppo, Il Cairo, Damasco, Fez). «سَيِّدَتِي» and «سَيِّدِي» to a stranger are "signora", "signore".
+- In `it:` lines there is no «» and no Arabic; quoted speech takes "...", straight, a quotation inside it '...'; apostrophes are straight; three points are "...". No English word where Italian has one.
+- A line whose joke is given by a printed word (a sign, a headline, a misprint) keeps it a printed word.
+- Last of all read the Italian alone, from the title to the last line: does the end land?
+
+## Notes
+
+- Ten to twelve, fourteen at most, **in the order of the lines**. Each starts with the words it explains, **quoted from the line exactly as they stand there**, sign for sign, with their transliteration, then a colon: «لَقِيَتْ حَتْفَهَا laqiyat ḥatfahā» (battuta 4): .... A few words, not the whole line; never two pieces of a line joined; a word quoted from a link is quoted with the next word («زَوْجَتُكَ الآن»), or it would show a vowel that nothing asks for.
+- Each says one or two things, in 40 to 90 words. More is two notes, or has something to cut. Two points on the same line are one note, unless one of them is the lesson's step. A note that explains nothing, or only repeats the translation, is cut.
+- **The step the block calls "explained" is explained whole**, clause by clause, in as many notes as its parts need: what it does to the sentence and to the reader, what follows it, its sister in another register, what an Italian would say wrongly, the example of the text. Not "lo vedremo", not left for the revision. What is "recalled" gets one sentence with its lesson. A table the Grammar field asks for stands in the note. Before you finish, tick every clause of Grammar and every subject of Notes, the ones after the last semicolon too: in every course half of the faults were items of the block left out.
+- Then the rest: register and its shift; what is meant and not said; the word against its near-synonyms, with the difference said in one line; collocations (which noun this verb takes); an idiom with its real sense first and its image after; irony, and how it is made; rhetoric with its Arabic name when the block gives it («الجِنَاس», «التَّوْرِيَة»), then its Italian one.
+- A new noun that a note names has its plural after it in round brackets, as the plan gives it: «قَارِب qārib» (plurale «قَوَارِب qawārib»); a new verb "he did, he does": «أَفْسَدَ afsada», «يُفْسِد yufsid» (rovinare). When the plan gives no plural, write none. "Plurale" in full, never "pl.".
+- Roots: one note at most, from the plan's Roots field: the letters with spaces **in both scripts**, «ق ط ع q ṭ ʿ», a hamza written in Latin too («ء ث ر ' ṯ r»), only the words the plan gives, each with its transliteration and its meaning. No word of your own, no story about it.
+- **An Arabic word in a note always has its transliteration**, also in a list; only a prefix («لَـ») or a word already read in the same note goes without.
+- **As printed**: in about one lesson out of two, and always where the Notes field asks, one note shows the plan's line, or a word of it, as a newspaper prints it, and says how the reader knows. The note opens with the words it explains, like every other, and then: "La stessa battuta, senza vocali: «...»", the line copied from the plan without any sign and with no transliteration after it. **"senza vocali:" never opens a note or a sentence**: the words before it say which line is printed so. Without "senza vocali" in front, an Arabic word without vowels is a fault.
+- Culture and facts: **only what the block has**, no more surely than the block says it ("molti", "si racconta", "probabilmente"). "To check with a source" and "checked" are the coordinator's: write the fact as the block has it, add nothing, name it in the report. Tales, sayings and origins are told as such ("si racconta che"). No statistics, dates, etymologies, legends, quotations or anecdotes of your own; no subject of culture that the block does not have. Never "gli arabi" for what one country or one family does: name the place.
+- **The last line has its note last**, and it alone may speak of the end: what turns, on which word, why it is funny or why it touches, in two or three sentences, without explaining the joke to death. No note before it, not even in passing, names what the last line reveals, explains the scene as a whole or says "come vedremo alla fine".
+- Every claim is true for the very form quoted, in this line and in the others: when unsure, cut it. No "sempre", "mai", "non si dice" where the form exists with another sense: then say so. **A reason for an ending is given only if it is the real one**: ask of each what puts it there: the verb, the preposition, the chain, the number, the pattern of the word («قَوَاعِدَ» after «عَنْ» is a plural without -n, not an object; «سَبْعَ سَنَوَات» has -a because it says how long). "Il contrario di" only of a real opposite. A count is a true count. Without vowels there is no "-i" and no doubled letter to see.
+- Who is the subject, who speaks, to whom: checked in `voices:` and in the sentence before the note says "lui" or "lei". In a dialogue the odd lines are one person's and the even lines the other's.
+- References: "(Fondamenti, lezione N)", "(Perfezionamento, lezione N)", "(lezione N)" for this course, "(battuta N)" and "(nota N)" inside the lesson, always in brackets. N is the lesson where that very form, in that sense, first stands in a text: `first_seen.py` finds it; read the line it prints, since it also finds a word inside a longer one. Never write a number from memory, never point forward.
+- Say what a word does in this sentence. No label of the plan ("explained", "Roots", "as printed", "Culture"), no word on the making or checking of the course or of the note ("la tabella usa", "qui si mostra"), no praise for the learner's Arabic, no closing line.
+
+## Exercises
+
+- `ex1` five sentences to translate, `ex2` five with [blanks]: new sentences. **At least six of the ten practise the step the lesson brings**: tick them, and say in the report which six. At least three blanks of ex2 are the step itself. No line of the text, not even with one word changed; no example of a note, no sentence of a task.
+- Real length: ten to eighteen words, with two clauses or more; one of the five of ex1 may be a short passage of twenty-five. Count them (the article, "and", "my" are part of the word they lean on; a blank is one word). They grow with a second clause that belongs («لِأَنَّ», «حَتَّى», a relative, a state), **never with a filler**: no «هُنَا», «أَيْضًا», «كُلّ يَوْم», «هٰذَا الصَّبَاح», «فِي البَيْت», «يَا صَدِيقِي» to reach the number.
+- **How to stay inside what is certain.** Few check your Arabic, so do not invent. (1) Take a line of a text already met. (2) Change one or two things: a noun for another of the same gender and number, the person of a verb whose form you have looked up, a statement into its negation, another place, another number. (3) Follow the change through the sentence to its end: the adjective, the pronoun, the verb, the number, the link of the word before, the -an, the mood of the second verb. (4) Look up every form that stands in no text: `check_ar.py --say تَكْتُبُونَ`. If it is not there, choose another sentence. (5) Say it aloud from the point of view of somebody who is in that scene: a correct sentence that nobody says is thrown away.
+- Each is a whole sentence that a person would say or write in that register, in a scene one can see, with its own logic: no cause that does not cause, no "I have the key and cannot find it", no sentence that opens with «فَـ», «لِذٰلِكَ», «لِذَا» or «غَيْرَ أَنَّ» with nothing before it. It has somebody in it: a person is somebody's or has a trade («صَدِيقِي», «المُدِير»), never a bare «الرَّجُل», «الطِّفْل», «هُوَ» that nobody has named. No names but those of the text, no figures: numbers in words. The five sentences of an exercise use five different points or situations; two exercises never share a frame.
+- An exercise on a register holds that register from its first word to its last; an exercise on an idiom keeps the idiom's own sense and its own kind of object; an exercise on a structure is a real instance of it.
+- **One right answer for each blank, settled by the Italian.** The brackets stand round whole words, never a piece. The learner types without vowels, and the app takes ا for أ, ه for ة, ى for ي: a blank never turns on those signs, on a vowel or on an ending. Never blank a word that any sentence would take («يَا», «أَيْنَ», «بَعْدَ»), nor one printed elsewhere in ex1 or ex2, nor one the learner has not met. Beware of the pairs that both fit: سِوَى and إِلَّا and غَيْر and مَا عَدَا, كَيْ and لِكَيْ and لِـ and حَتَّى, لٰكِنْ and لٰكِنَّ and غَيْرَ أَنَّ and بَيْدَ أَنَّ, لَعَلَّ and رُبَّمَا and قَدْ, عِنْدَمَا and لَمَّا and حِينَ, لِذٰلِكَ and لِذَا and مِنْ ثَمَّ, عِنْدِي and لَدَيَّ, أَخَذَ and رَاحَ and بَدَأَ, ظَلَّ and بَقِيَ and مَا زَالَ, شَرِيطَةَ أَنْ and بِشَرْطِ أَنْ and عَلَى أَنْ, إِنْ and إِذَا, مُنْذُ and قَبْلَ, جِدًّا and لِلغَايَة, هَلْ and أَ, رَأَى and شَاهَدَ, قَالَ and أَجَابَ. If two are right, blank another word or make the Italian decide.
+- The Italian of an exercise is a plain translation, no riddle and no hint, in the register of its Arabic; it says what the blank says and nothing the Arabic lacks; no square brackets in it. "Era" needs «كَانَ» in the Arabic. Never pasted from another exercise: re-read each against its own Arabic.
+- In and after a lesson said with all its endings the exercises follow the usual rule, unless the sentence is a piece of the text with one change.
+
+## Open tasks
+
+- One or two a lesson, those of the block, in its order. Each is an item of `tasks:`: the model answer in Arabic, **copied from the block sign for sign** ("Model"), on one line; under it `it:` its Italian, `task.it:` the instruction, `rubric.it:` the check list. No `pron:` under a task.
+- `task.it:` tells the learner (tu) what to write, for whom, in which register and how long, in one to three sentences: "Riscrivi ..., in circa 40 parole". It gives what is to be rewritten or answered, and never shows the solution, nor names what the last line of the text reveals before the learner has read it.
+- `rubric.it:` four or five points separated by `;`, each a thing the learner can tick by looking at his own text: a fact kept, a register, a form used, a length, an effect. They come from the block's rubric, made clear; the Arabic in them stands in «» with its transliteration. The model answer meets every one of them: check it. A rubric never asks for a word or a form that the lesson has not explained.
+- From week 8 the task of a revision is a short text without vowels: the instruction gives it after "senza vocali:" as the block has it, and the model answer is the same text with its vowels.
+
+## Revisions (7, 14 ... 98)
+
+- The text of the plan with `refs:` on every line, numbers separated by spaces: the lessons of this course, earlier than this one, whose words, forms or devices it uses, found by grep, never guessed. No exercises. One task.
+- `notes.it:` opens with one or two lines on what this week taught, in words of their own, naming its six scenes ("ti hanno insegnato", never the opening of an earlier revision), then a line with the new words of the text with transliteration, plural and Italian (the plan's Notes field). An empty line, then the numbered sections of the plan, in its order, all of them, with every item they name.
+- A table: a row of headings first, no `|---|` row, no «», **six columns at most**, one form or one word in a cell, every cell filled with a word (never "—"), the transliteration in its own cell or after the Arabic, the lesson in the last cell: `5` for this course, `Perfezionamento 36`, `Fondamenti 95`. A cell that mixes Arabic and Italian starts with the Italian: "entrare (دَخَلَ)". Two tables in a row need a line of text between them. A heading followed by text ends with a full stop.
+- **An example is copied from the text of the lesson cited, in that very form**, a whole line or a piece of one, never two pieces joined, never from its exercises, tasks or notes, never made up: grep it before writing the number. It shows the form and the use its row names.
+- A form that no text holds goes in one short line under the table, "Completamento: ...", with its transliteration and its meaning, after a grep in all three courses that shows there is none; it never stands for a table the plan asks for, and the word is used in no other place.
+- A table holds only what its title says; each row is the same kind of thing in each column; the Italian heading of a column is true of every cell under it; a paradigm has all its persons, a series all its members, a "table of nine" nine rows. No heading or cell with a label of the plan.
+- Where the plan says "no table", the section is two or three sentences or a short list. Where it asks for lines as printed, those without vowels all come first, after "senza vocali:", and the vowelled ones under them.
+- It ends with its last table or line: no closing remark.
+
+## Conventions
+
+- Arabic stands in «» with its transliteration inside, after a space: «كِتَاب kitāb», «مَاذَا تُرِيد؟ Māḏā turīd?»: a word or phrase with a small letter and no full stop, a whole sentence with its capital and its final mark. Write «كِتَاب» and let the tool add the rest. Italian words and glosses are in "..." or plain, never in «», in the opening lines of a revision too.
+- A piece of a word is written with a stroke at the edge where it joins: «ـِي», «ـُك», «سَـ», «الـ», and named in Latin letters: -ī, -k, sa-. A pattern of a word is shown by an example or in Latin letters (ma- + radice), never with the letters ف ع ل, except the feet of the verse (78–81) and where a block has them.
+- A wrong form is shown only right after "non" or "mai": non «البَيْتِي». Anywhere else check_ar.py and the learner take it for a mistake. Words invented by a text (47, 60, 87) are called invented in the note.
+- One Italian term for each thing: lettera, vocale breve, vocale lunga, šadda (lo šadda), sukūn, articolo, lettera del sole, lettera della luna, **desinenza**, "**la -u, la -a, la -i, la -an**" for the endings (never nominativo, accusativo, genitivo), "la forma in -a", "la forma breve" of the verb, **possessivo** (on a noun), **pronome attaccato** (on a verb, on «إِنَّ», on a preposition), radice, forma ("la seconda forma"), nome del verbo (never masdar, never infinito), nome della volta (30), nome del modo (32), participio, aggettivo intensivo (68), duale, plurale irregolare, **catena** (two nouns with "di"), complemento, imperativo, femminile plurale. A structure is named by its words: «مَا mā» ... «إِلَّا illā». A line of the text is "**battuta 3**" in every kind of text, never "riga" or "frase"; a verse is "verso".
+- Gender in Italian: alif, sukūn and šadda are masculine, hamza, fatḥa, kasra and ḍamma feminine; a letter is feminine ("la mīm", "la ḍād"). «ẓ» is "la ḏ scura".
+- The first course is "Fondamenti", the second "Perfezionamento", this one "questo corso"; "Padronanza" only in lessons 25, 49 and 99.
+- `*` is the stress sign, two stars round a syllable (na-*sī*-tu): never for anything else.
+- Arabic punctuation is ، ؛ ؟ “ ” and the dot; in Italian text the comma is Italian: «...», «...». ʿ is ʿ, not ' nor ‘.
+
+## Arabic to keep exact
+
+These are the faults an Italian makes, and a writer too. The tools see some of them; read every Arabic sentence you wrote yourself (exercises, examples in notes, tables) once for each point.
+
+1. **What is written is what is said.** Every inner vowel, šadda and sukūn. The last letter bare, unless: the next word begins with hamzat al-waṣl (the article, اسْم, ابْن, امْرَأَة, اثْنَان, the past, the order and the noun of the forms VII–X: البَيْتُ الكَبِير, هَلِ البَيْت); it is the first word of a chain, an adjective before its noun too (كُوبَ شَاي, طَوِيلُ القَامَة), but not كُلّ, أَيّ, غَيْر, شِبْه before a noun without article; a pronoun follows; it is a past, a form after أَنْ, لَنْ, كَيْ, لِـ, أَلَّا, حَتَّى لَا, a number from 11 to 19, a word that never changes (أَيْنَ, مَعَ, بَعْدَ, حَيْثُ, أَمْسِ ...); it is an -an with its alif. No -u or -a where nothing links: «البَيْت كَبِير», mai «البَيْتُ كَبِير»; «تُرِيد أَنْ», mai «تُرِيدُ أَنْ»; «عَلَيْك», mai «عَلَيْكَ». A comparative before مِنْ is bare. -ūn, -īn, -ān take their last vowel only before hamzat al-waṣl: «عِشْرِين عَامًا». -un and -in never outside the lines said with all their endings, not after رُبَّ either: a word that would need one before hamzat al-waṣl is moved, or another put between.
+2. **The link has the right vowel**: -u for who acts and what one speaks of, -a for the object and after كَانَ, لَيْسَ, أَنَّ, إِنَّ, لَعَلَّ, لَيْتَ, -i after a preposition, on the second noun of a chain and behind هٰذَا there («كُلَّ هٰذَا الخُبْزِ الآن»). إِحْدَى, أَحَد, سَوَاء: look them up. أَبُو, أَبَا, أَبِي; ذُو, ذَا, ذِي. A time in a link says -a: «صَبَاحَ أَمْسِ».
+3. **-an** on the object without article and its adjective (أُرِيد كِتَابًا جَدِيدًا), after كَانَ, لَيْسَ, كَمْ, after 11–99, on how, why and in what (وَاقِفًا, خَوْفًا مِنْ, أَكْثَر هُدُوءًا); not on ة (but رَغْبَةً فِي, عَادَةً, and a participle with its object), not on colours, comparatives, عَطْشَان and its like, irregular plurals such as مَدَارِس, most names; not on a predicate of a sentence without كَانَ.
+4. **The article** on both noun and adjective, or on none; on one alone it makes a sentence. Never on a noun with a possessivo nor on the first noun of a chain.
+5. **Agreement**: the adjective after its noun, in its gender, also two words away; things in the plural take the feminine singular; people their plural, women the feminine plural. شَمْس, أَرْض, نَار, نَفْس, رِيح, قِدْر, قَدَم, يَد and the other parts that come in two are feminine without ة.
+6. **The verb before its subject is singular** (وَصَلَ الأَوْلَاد), after it it agrees (الأَوْلَاد وَصَلُوا).
+7. **Numbers**: 3–10 with the plural, the number with ة for a masculine singular and without for a feminine one; 11–99 with the singular in -an; hundreds and thousands with the singular; ثَمَانِي with a feminine; 1 and 2 after their noun.
+8. **"Non"**: لَا + present; لَمْ + short form, or مَا + past; لَنْ + form in -a; لَيْسَ + noun or adjective, never a verb; لَا + short form for a prohibition; لَا + noun in -a without article for "nessuno" (its -a falls before a pause); سِوَى and إِلَّا "soltanto" need a negation before them. After سَـ and سَوْفَ never a short form.
+9. **No "essere" in the present**, no هُوَ or يَكُون put in its place (but هُوَ between two nouns that both have the article: 72). **No verb "avere"**.
+10. **No infinitive**: أَنْ + the verb with its person, or the noun of the verb. كَادَ, أَخَذَ, رَاحَ, ظَلَّ, مَا زَالَ, لَمْ يَعُدْ take a plain present, أَوْشَكَ takes أَنْ; مَا إِنْ and لَمَّا a past.
+11. **أَنْ** + verb; **أَنَّ** + noun or pronoun; **إِنَّ** after قَالَ and at the head of a sentence.
+12. **Conditions**: after إِنْ, مَنْ, مَهْمَا both verbs short, or both past; an order followed by its answer has the answer short («تَعَالَ نَشْرَبْ»); فَـ before a second half that is no such verb (a noun, an order, سَـ, لَنْ, لَيْسَ, قَدْ); nowhere else a short form.
+13. **The preposition belongs to the verb**: أَبْحَث عَنْ, أَنْتَظِر (none), أَسْأَل (none) عَنْ, أَتَّصِل بِـ, أَحْتَاج إِلَى, أَخَاف مِنْ, أَرْغَب فِي, أُوَافِق عَلَى, أَشْتَاق إِلَى, أَعْتَذِر عَنْ, أَشْكُرُك عَلَى, قَرِيب مِنْ, بَعِيد عَنْ. The Italian one is no guide: take the verb with its preposition from a text.
+14. **A word that exists with another vowel is the worst fault**, since no tool sees it: جَمَل, جُمَل; مَلِك, مُلْك; شَقَّة, شُقَّة; حَمَّام, حَمَام; عَلِمَ, عَلَّمَ; مُدَرِّسَة, مَدْرَسَة; نَفْس, نَفَس; شَعْر, شِعْر; حَمَل, حِمْل; كَتَبَ, كُتِبَ. Copy a word from the plan, letter by letter and sign by sign, never write it from its sound.
+15. **Register does not mix**, unless the mixing is the joke of the sentence: بَيْدَ أَنَّ, عِلَاوَةً عَلَى, يُرْجَى, تَمَّ + noun, يَتَعَيَّن live on the page; a sentence said at the table has لٰكِنْ, أَيْضًا, مِنْ فَضْلِك.
+16. **The verb and the noun that go together**: اتَّخَذَ قَرَارًا, أَلْقَى خُطْبَة, أَجْرَى مُقَابَلَة, ارْتَكَبَ خَطَأ, أَدَّى دَوْرًا, وَجَّهَ سُؤَالًا: use a pair only as a text or the plan has it; when unsure that people join two words, take a plainer pair.
+17. Natural first: short sentences, the subject left out when the verb says it, the verb before its subject in a text, يَا before a name or a title, the formulas where people put them, nothing translated word for word from Italian.
+
+## Content
+
+- Everyday modern life, gently humorous. No politics, war, borders, religion as a topic, no jokes about nations, regions, bodies or accents. «إِنْ شَاءَ اللّٰه», «الحَمْدُ لِلّٰه», «رَحِمَهُ اللّٰه» are phrases of every day: say how people use them, no more. Real people only where the block names them, with the block's facts; never an invented saying. Everything original. Never open the reference course books (they are kept outside the repository), a PDF, an audio file. Never open a file named pron-key*.
+- Italian: natural, tu to the learner ("ricorda", "nota"), never lei or voi to the learner.
+- What an Italian gets wrong, to be named when it comes: he looks for "è", "ho", "un", an infinitive, a subjunctive; he puts the article on the first of a chain; he makes the verb plural before "i ragazzi"; he uses one "se" (إِذَا, إِنْ, لَوْ, هَلْ), one "che" (أَنْ, أَنَّ, الَّذِي, مَا), one "ma"; at this level above all he keeps one register for everything. What is easier than in Italian is good news: say so.
+- The app has one voice, a man's: no note or exercise depends on hearing who speaks.
+
+## Commands you may run
+
+Besides reading files and grep, only these:
+
+- `python3 -I work/tools/translit_ar.py work/ar/it/mastery/NNN.txt --write` (adds the missing transliteration, in the sentences, the notes, the tasks and the rubrics; prints what it cannot read, and why)
+- `python3 -I work/tools/translit_ar.py --say "كِتَابُ الوَلَد"` (the transliteration of a phrase)
+- `python3 -I work/tools/plan_ar.py work/ar/it/mastery.md work/ar/it/mastery/NNN.txt` (text, title, numeral, voices and model answers as in the plan; in the exercises a form used too early or a word not met; it must print nothing)
+- `python3 -I work/tools/check_ar.py work/ar/it/mastery/NNN.txt` (what is certainly wrong: vowels, hamza, endings, links, numbers, agreement, plurals; it must print nothing)
+- `python3 -I work/tools/check_ar.py --unknown work/ar/it/mastery/NNN.txt` (what is doubtful: read each line, correct or keep; "a rare reading" and "a name here?" are mostly right forms, a reason in words is mostly a fault)
+- `python3 -I work/tools/check_ar.py --say كِتَاب مدرسة` (a word's readings with and without vowels, plural, gender, root, level, meaning)
+- `python3 -I work/tools/first_seen.py work/ar/it/foundation 'شُكْرًا'` and the same with `work/ar/it/perfectionnement` and `work/ar/it/mastery`
+- `python3 -I work/tools/table_zh.py work/ar/it/mastery N N` (a revision: it reads Arabic too; every example stands in the lesson cited; only pieces of words may remain)
+- `python3 -I work/tools/extra_checks.py work/ar/it/mastery/NNN.txt`
+- `python3 -I work/tools/lengthen_check.py work/ar/it/mastery work/ar/it/mastery N N`
+- `target/release/marea --check work/ar/it/mastery/NNN.txt`
+
+No git, no cargo, nothing outside your own lesson files. Arabic is searched with `LC_ALL=C.UTF-8 grep`.
+
+## Review checklist, for each lesson before you finish
+
+1. The block ticked off item by item: text, title, numeral, voices and model answers as they stand (plan_ar.py prints nothing); every "explained" clause of Grammar; every subject of Notes and the root, in line order; every new noun with its plural and every new verb with its two forms, where a note names it; Culture only as the block has it; Aside where there is one.
+2. **Every Arabic sentence you wrote yourself, one by one**: from which line does it come, and does everything follow the change? Is each word the one of the plan, sign by sign? The article, the agreement, the link, the -an, the preposition, the register? Would somebody say it, there, today?
+3. The Italian, line by line against the Arabic: every small word rendered, who does what, tu / Lei with capitals, gender, number, tense, the register; one to four literal brackets; no English, no Arabic, no «». Then the Italian alone: does the end land?
+4. Notes: ten to twelve, each starting from its «phrase» as it stands in the battuta named, under 90 words, every claim true, every reference opened, every «...» with its transliteration (those after "senza vocali" excepted); the end only in the last one; no note glued to the line above.
+5. ex1 five, ex2 five; the step in at least six; the words counted; one answer for each blank; no filler; no blank that turns on a vowel or a hamza.
+6. Tasks: model copied, `it:`, `task.it:`, `rubric.it:` with four or five points; the model ticks them all.
+7. A revision: every section and row of the plan, headings in every table, every cell filled, six columns at most, every example found in the lesson cited (table_zh.py).
+8. translit_ar.py --write run last on the final text, check_ar.py prints nothing, its --unknown list read, then `marea --check` prints only "ok, 1 lessons".
+
+Report briefly: per lesson the checker output, for each exercise sentence the lesson and battuta it was built from, which six exercises practise the step, the facts marked "to check with a source", any line of the plan that seems wrong or unnatural to you.
+
+## Faults of the second course, week after week
+
+Tick each one before you finish a lesson.
+
+- The finale given away: by a note on an early line ("la gatta sotto il mucchio"), by the Italian title, by a note that explains the scene; the word that gives the last line away has its note last.
+- "Riga" or "frase" for "battuta"; "senza vocali:" at the head of a note; a transliteration missing in a list; Arabic words in "..." or Italian ones in «».
+- Words about the page itself: "la tabella usa", "Completamento" in running text, "nota culturale:", "le tabelle riprendono".
+- A form explained by a sense it has not, or by a rule that holds only for that line: test the rule on two other lines of the course before writing it.
+- A revision example that is not in the lesson cited, or two halves joined; "non compare in nessun testo" without a grep in the three courses.
+- Exercises that nobody would say: a man who looks at a woman "out of shame", guests sitting on the table, salt put in the broth "before evening", a soup that is both a cause and its effect; the text's own line with one word changed; a blank for "forse", where three words fit.
+- An Italian line pasted under the wrong Arabic; half of a line untranslated; "e" for a state; "anche ... non" for "nemmeno"; the Arabic gender kept in Italian ("il luna", "la caffè").
+- «-n» of «ـٌ ـً ـٍ» before hamzat al-waṣl is read -ni by the tool: «ابْنَةٌ اسْمُهَا ibnatuni smuhā»: right.
+- A phrase that belongs to one person said by the other: «عَلَى أَنْ» is "a patto che" between two, "con l'idea di" when one decides alone.

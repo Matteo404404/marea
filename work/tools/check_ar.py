@@ -44,6 +44,7 @@ NAMES = dict.fromkeys("""مِصْر مُتَنَبِّي قَاهِرَة إِس
     فُولْغَا حِمْص بَابِل طَنْجَة يَاسَمِين غَدَامِس مُوسَى صَفَاقِس نِزْوَى سَنْدَوِيتْش سَنْدَوِيتْشَات كَاتْشَب رَنَا شَهْرَزَاد شَهْرَيَار بَلَرْم
     بَالِيرْمُو حَوْقَل كَلْسَا كَاسَّارُو زِيزَا هَيْثَم نُورْمَان جِنْوَة أُوكِي رَنَا سَان فِيتَالِي بُولُونْيَا غِيرُوس بَارِي سَلْمَى
     سَامِي شَاوِرْمَا نَابُولِي جِينَّارُو زِرْيَاب أَنْدَلُس قُرْطُبَة إِحْسَان بَادُوفَا مِيلَانِيزِي دَمَنْهُور بُرَيْدَة غَزَالَة سَارَة عِمَاد وَائِل
+    رَؤُوف إِينَاس سَلْوَى فُؤَاد لَيَان لُوكَا فِيرَّارَا صَيْدَا رَنَا مَايَا طَارِق سُعَاد نَادِيَة مُنِير أَنِيس وَفِيقَة رِيَاض مُنْصِف سَمِير جُورْج مِنْيَا
     حَرِيصَا غَرْدَقَة آدَم خَلِيل لَاذِقِيَّة فَهْد عِمَاد شَنّ شَنٌّ طَبَقَةَ طَبَقَةُ حُنَيْنًا شَهْرَيَارُ""".split(), "")
 # Right, and in neither dictionary
 OK = {"أَلَمْ": "أَ + لَمْ: didn't", "أَلَيْسَ": "أَ + لَيْسَ: isn't", "أَلُو": "on the telephone", "أَهُوَ": "أَ + هُوَ", "أَهِيَ": "أَ + هِيَ",
@@ -51,6 +52,10 @@ OK = {"أَلَمْ": "أَ + لَمْ: didn't", "أَلَيْسَ": "أَ + ل�
       "إِلِكْتُرُونِيّ": "with the u that everybody says", "إِلِكْتُرُونِيَّة": "its feminine",
       "أَلَنْ": "أَ + لَنْ: won't", "أَرَأَيْتِ": "did you see?", "أَرَأَيْتَ": "did you see?", "تَخُنِّي": "لَمْ تَخُنِّي: تَخُنْ + نِي", "لَوْلَاك": "if it were not for you", "وَلَوْلَاك": "the same", "لَوْلَايَ": "for me", "لَوْلَاهُ": "for him", "فَلْيُقَلْ": "let it be said", "عُرْضَ": "ضَرَبَ بِهِ عُرْضَ الحَائِط", "عُرْض": "the same", "المُقَابِلَة": "opposite, the flat opposite", "أَهٰذَا": "is this?", "ضَاحِكَات": "laughing, of women", "تَارِكَات": "leaving, of women", "جَارَاتِهِنَّ": "their neighbours", "ظَانِّين": "believing", "شَهْرَيَارُ": "a name with its ending", "عَايِز": "Egypt: I want", "بِدِّي": "Syria, Lebanon: I want", "بْغِيتْ": "Morocco: I want", "أَبِي": "my father; Kuwait: I want", "فَلْيَشْتَرِ": "let him buy: لَمْ يَشْتَرِ", "النُّورْمَانُ": "a name with its ending", "كَبِرَ": "to grow older, Hans Wehr", "كَبِرْتُ": "the same", "يَكْبَر": "the same", "يَخُنِّي": "لَمْ يَخُنِّي: يَخُنْ + نِي", "قُوَايَ": "my faculties", "يَقْرَؤُنَا": "he reads us", "تْرِي": "the auctioneers' tre", "قُطَيْطَات": "kittens, the small form of قِطَّة", "عِمَادِ": "a name with its ending",
       # words of one country, named as such in a note
+      "مَعْلِشّ": "never mind, Egypt", "دُغْرِي": "straight on, the Levant", "مَاكُو": "there is not, Iraq", "أَكُو": "there is, Iraq", "شَكُو": "what is there, Iraq",
+      "لَلْهَوْل": "يَا لَلْهَوْل: what a horror", "لَلْهَوْلِ": "the same",
+      "كَبِرْتَ": "you have grown up: كَبِرَ of age",
+      "لَاكِنَّ": "misspelt on purpose, Mastery 13", "لَاكِنْ": "the same", "لَاكِنَّنِي": "the same",
       "دِلْوَقْتِي": "now, Egypt", "هَلَّأ": "now, Lebanon and Jordan", "دَابَا": "now, Morocco"}
 OK |= {f"{who}قْرَؤُ{it}": "he reads it: the hamza sits on و before a suffix (the dictionary writes يَقْرَأُهُ)" for who in ("أَ", "تَ", "يَ", "نَ") for it in ("هُ", "هَا", "هُمْ")}
 
@@ -561,9 +566,17 @@ def why_not(ours, a):
     return "; ".join(dict.fromkeys(out)) or "without the vowel of the last letter it would be a long one"
 
 
+def emphatic(d, word):
+    """لَأَدْفَعَنَّهُ, after an oath: the present inside it, أَدْفَعَ, when the dictionaries have it."""
+    m = re.fullmatch("(?:[وف]\u064e)?ل\u064e([أتني][\u064e\u064f].*\u064e|آ.*\u064e)ن[\u0651\u064e]{2}(?:ه[\u064f\u064e]ا?|ك|ن[\u0650\u064e][يا])?", word)
+    return next((x for x in (m[1], m[1][:-2] + "ى") if d.fitting(x)), None) if m else None
+
+
 def word_findings(d, word, linked):
     """(certain, word, why) for the signs of one word. linked: the next word begins with hamzat al-waṣl, so a sukūn has turned into a vowel."""
     ours = units(word)
+    if emphatic(d, word):
+        return
     if "ٱ" in word:
         yield True, word, "no ٱ: a bare ا"
     if "ـ" in word:

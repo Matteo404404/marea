@@ -36,12 +36,12 @@ CHINESE = {
 # as the Russian one: 138 words and 259 syllables there; ten of its lines put into Arabic have 0.89 of its words and 1.05 of its
 # syllables, and a late dialogue of the plan has 2.4 syllables a word, so 112 words. Perfectionnement: the texts of its plan, measured:
 # from 298 syllables a lesson in the first week up to 400 from the eighth (German levels off at 453, but there no line has to be read in another
-# script); plan_ar.py compares the means of the weeks. Mastery: 0.7 of CURVE.
-# shortcut: Mastery is not measured, correct it when its plan is written.
+# script); plan_ar.py compares the means of the weeks. Mastery: from there up to 205, level from lesson 50, read off its plan in the same
+# way (work/ar/it/mastery.md); 0.7 of CURVE would leap from 166 to 238 words in one day.
 ARABIC = {
     "foundation": [(1, 28), (4, 32), (11, 38), (18, 44), (25, 53), (32, 61), (42, 66), (60, 82), (80, 98), (100, 112)],
     "perfectionnement": [(1, 118), (10, 128), (20, 138), (30, 146), (40, 153), (50, 160), (70, 166)],
-    "mastery": [(n, round(0.7 * w)) for n, w in CURVE["mastery"]],
+    "mastery": [(1, 170), (14, 182), (26, 194), (50, 205), (100, 205)],
 }
 
 
@@ -62,7 +62,7 @@ assert target("perfectionnement", 45)[0] == 320 and target("foundation", 10)[3] 
 assert target("mastery", 1)[:3] == (340, 306, 459) and target("mastery", 60)[0] == 450
 assert target("foundation", 7, "zh")[0] == 44 and target("foundation", 100, "zh")[0] == 200 and target("mastery", 60, "zh")[0] == 400
 assert target("perfectionnement", 1, "zh")[:2] == (215, 194) and target("perfectionnement", 70, "zh")[0] == 320
-assert target("foundation", 11, "ar")[0] == 38 and target("perfectionnement", 1, "ar")[0] == 118 and target("perfectionnement", 70, "ar")[0] == 166
+assert target("foundation", 11, "ar")[0] == 38 and target("perfectionnement", 1, "ar")[0] == 118 and target("perfectionnement", 70, "ar")[0] == 166 and target("mastery", 1, "ar")[0] == 170 and target("mastery", 60, "ar")[0] == 205
 
 
 def parse(text):
