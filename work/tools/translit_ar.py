@@ -50,7 +50,7 @@ def choose(d, word):
 
 
 # A name and a plain word too: a name only after a title or a call, or beside these words (نَجْمَة: a star, or the cow of Mastery 77)
-BOTH = {"نجمة": "أكلت|تختار", "أميرة": "أنا", "أمين": "حداد", "صالح": "", "نبيل": "“", "نادر": "", "حافظ": "", "فريد": "", "حماة": "في|من|إلى", "حداد": "أمين|الكريم", "حلبي": "الحداد", "سعيد": ""}
+BOTH = {"نجمة": "أكلت|تختار", "أميرة": "أنا", "أمين": "حداد", "صالح": "", "نبيل": "“", "نادر": "", "حافظ": "", "فريد": "", "حماة": "في|من|إلى", "حداد": "أمين|الكريم", "حلبي": "الحداد", "سعيد": "", "محمود": "", "علا": "قرب"}
 TITLES = "[وف]?(?:يا|(?:ال)?(?:سيدة?|عم|خالة?|دكتورة?|أستاذة?|شيخ|حاج)|عمي|عمتي|خالي|خالتي|زميلي|زميلتي|عزيزي|عزيزتي|أب[ويا]|بن|ابن|اسمي|اسمه|اسمها)"
 SUNSET = re.compile("[وف]?(?:حتى|قبل|بعد|عند|وقت|صلاة|أذان)")
 
@@ -59,8 +59,10 @@ def is_name(d, word, near=("", "")):
     """A name: in NAMES, or a word that the dictionaries know only as one (بَيْرُوت). سَعِيد, a man or «happy», is one only from NAMES. near: the words before and after, with no pause between."""
     if re.fullmatch("[وفبلك]?عبد", ar.bare(near[0])) or re.fullmatch("[وفبلك]?عبد", ar.bare(word)) and ar.bare(near[1]).startswith("ال"):
         return True  # عَبْدُ الكَرِيم
-    if "بن" in (ar.bare(near[0]), ar.bare(near[1])):
-        return True  # سَعْدُ بْنُ مَسْعُود
+    if any(re.fullmatch("بْن[\u064e-\u0650]?", x or "") for x in near):
+        return True  # سَعْدُ بْنُ مَسْعُود, not بُنٌّ يَفُورُ
+    if ar.bare(word) == "كريم" and re.fullmatch("[وف]?الرجل|“", ar.bare(near[0]) or near[0] or ""):
+        return False  # فَالرَّجُل كَرِيم: generous, not the Karīm of Fondamenti
     if ar.bare(word).endswith(("الكريم", "الأيمن", "السيف", "سندويتش", "سندويتشات", "كاتشب", "غيروس", "شاورما", "غرام", "غرامات", "فاكس", "أوكي", "زيرو", "تشيفرا", "بورو")):
         return False  # loans that a dictionary has as names; and يَا سَيِّدِي الكَرِيم: with the article it is «generous», not the man of Fondamenti 6
     if m := re.fullmatch(f"[وفبلك]?((?:ال|لل)?)({'|'.join(BOTH)})", ar.bare(word)):
@@ -162,6 +164,8 @@ def split(d, word):
     pre = [p for p in a.pre if p != "أَ"] if a else []  # أَتَظُنّ ataẓunn: one word
     if not a and (m := re.match("([وف]َ)?([بك][َِ])?(?=ال[^َُِْ])", ar.spell(us))):
         pre = [p for p in m.groups() if p]
+    if not a and re.match("[وف]َا[^لَُِْ]ْ", ar.spell(us)):  # فَاعْصِرُوهُ, a verb that the dictionaries lack
+        pre = [ar.spell(us[:1])]
     if and_apart(d, a, us):
         pre = [ar.spell(us[:1])]
     i, article = 0, False
@@ -374,6 +378,12 @@ CASES["نَجْمَة وَاحِدَة. فِي نَجْمَة، يَا نَجْ�
 CASES["إِذَنْ “نَبِيل”: رَجُل نَبِيل."] = "Iḏan “Nabīl”: rajul nabīl."
 CASES["يَا وَلَدَيَّ، لَدَيَّ شَيْء وَلَدَيَّ وَقْت."] = "Yā waladayya, ladayya šay' wa ladayya waqt."
 CASES["سَعْدُ بْنُ مَسْعُودٍ قَالَ"] = "Saʿdu bnu Masʿūdin qāla"
+CASES["فَاعْصِرُوهُ"] = "Fa ʿṣirūhu"
+CASES["بُنٌّ يَفُورُ"] = "Bunnun yafūru"
+CASES["فَالرَّجُل كَرِيم"] = "Fa r-rajul karīm"
+CASES["أَبَا مَحْمُود"] = "Abā Maḥmūd"
+CASES["قُرْبَ العُلَا"] = "Qurba l-ʿUlā"
+CASES["مَنْ طَلَبَ العُلَا"] = "Man ṭalaba l-ʿulā"
 CASES["البَابُ الأَيْمَن"] = "Al-bābu l-ayman"
 CASES["قَلْبُهَا سَلِيم، وَعَيْنَاهَا صَافِيَتَان."] = "Qalbuhā salīm, wa ʿaynāhā ṣāfiyatān."
 CASES["يَنَام حَتَّى المَغْرِب فِي المَغْرِب، وَالعَمّ صَالِح فِي حَمَاة، وَعَبْدُ الكَرِيم."] = "Yanām ḥattā l-maġrib fī l-Maġrib, wa l-ʿamm Ṣāliḥ fī Ḥamā, wa ʿAbdu l-Karīm."

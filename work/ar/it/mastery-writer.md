@@ -310,3 +310,7 @@ Tick each one before you finish a lesson.
 - Tick every clause of Grammar against a note, in the sayings weeks too: the form of the aphorism, the other adjective patterns, the «وَلَا» comparison, the collections' two terms were all missing (066, 067, 068, 069).
 - An Italian verb of daily life can be its opposite in the Arabic: «يَدْفَع» is "paga", not "spinge"; «كَالعَادَة» after a noun may be "come l'abitudine"; «انْتَظِرْنَا» is "aspettaci" (067, 068).
 - A rubric that counts a device is counted in the model first (066: "three times «فَلَمَّا … قَالَ»", the model has two).
+- «مَنْ» takes the two short forms only when it is a condition («مَنْ يَشْرَحْ … يَضْحَكْ»). With «كَمَنْ», «هُوَ» or a noun as the other half it is "he who", and the verb is the plain one: «مَنْ يَشْرَح مَثَلًا كَمَنْ …» (069).
+- The «X، وَلَا Y» of preference is always "meglio X che Y" in Italian, in the task's model too (069).
+- An adjective that is also a name (كَرِيم, سَعِيد) has no capital when it is the adjective; the man of a proverb has one («عُرْقُوب ʿUrqūb», «سِنِمَّار Sinimmār») (065, 066).
+- Count before writing "altrettanti": five ages of a date have four delays between them (066).
