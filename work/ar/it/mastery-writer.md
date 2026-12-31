@@ -203,3 +203,7 @@ Tick each one before you finish a lesson.
 - An adjective, a number or a verb that stands alone speaks of a noun or somebody said before: find it before writing the Italian (005 «عَنِ السَّادِسَة» is the sixth piece, not six o'clock; 006 «لَقَدْ ضَاعَ» is the shoe that is lost, not "he lost it").
 - The noun after a passive is its subject («لَمْ تُعْرَفْ أَسْبَابُ الحَادِث»): only a verb with its preposition («عُثِرَ عَلَى») has a passive without one (005, note 2).
 - In a table cell that mixes Italian and Arabic the tool adds no transliteration: take it from translit_ar.py --say and write it after the Arabic (005, 007).
+- The letters of a root stand inside the «», in both scripts: «ص د ر ṣ d r», never «ص د ر» ṣ d r outside (003, 005, 006); a word named inside a note about a root has its transliteration too.
+- A line that is all in quotation marks in the Arabic keeps them in the Italian, and the quotation inside becomes '...' (004, last line).
+- The first word of a chain in ة has its link, in an exercise too: «مُبَارَاةُ كُرَةِ قَدَم», mai «مُبَارَاة كُرَة» (005). The cry is «يَا لَلْ», with -a: «يَا لَلْعَجَب», mai «يَا لِلعَجَب» (006).
+- The Italian word fits the scene: «السَّائِقِين» shouted at from a car are automobilisti, not autisti; «إِلَى الحَمَّام» for a child who must wash is "per il bagno", not "in bagno" (004, 006).

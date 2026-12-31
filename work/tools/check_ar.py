@@ -44,7 +44,7 @@ NAMES = dict.fromkeys("""مِصْر مُتَنَبِّي قَاهِرَة إِس
     فُولْغَا حِمْص بَابِل طَنْجَة يَاسَمِين غَدَامِس مُوسَى صَفَاقِس نِزْوَى سَنْدَوِيتْش سَنْدَوِيتْشَات كَاتْشَب رَنَا شَهْرَزَاد شَهْرَيَار بَلَرْم
     بَالِيرْمُو حَوْقَل كَلْسَا كَاسَّارُو زِيزَا هَيْثَم نُورْمَان جِنْوَة أُوكِي رَنَا سَان فِيتَالِي بُولُونْيَا غِيرُوس بَارِي سَلْمَى
     سَامِي شَاوِرْمَا نَابُولِي جِينَّارُو زِرْيَاب أَنْدَلُس قُرْطُبَة إِحْسَان بَادُوفَا مِيلَانِيزِي دَمَنْهُور بُرَيْدَة غَزَالَة سَارَة عِمَاد وَائِل
-    رَؤُوف إِينَاس سَلْوَى فُؤَاد لَيَان لُوكَا فِيرَّارَا صَيْدَا رَنَا مَايَا طَارِق سُعَاد نَادِيَة مُنِير أَنِيس وَفِيقَة رِيَاض مُنْصِف سَمِير جُورْج مِنْيَا
+    رَؤُوف إِينَاس سَلْوَى فُؤَاد لَيَان لُوكَا فِيرَّارَا صَيْدَا رَنَا مَايَا طَارِق سُعَاد نَادِيَة مُنِير أَنِيس وَفِيقَة رِيَاض مُنْصِف سَمِير جُورْج مِنْيَا عُثْمَانُ أَحْمَدَ عَنْتَرَةُ عَنْتَرَةَ دِمَشْقَ لِشْبُونَة مِيلَانُو فْرَانْكْفُورْت إِسْطَنْبُول بَارِيس أَكَادِير إِدْرِيس حَمْزَة تِطْوَان طَنْجَة غِرَام غِرَامَات بَاجَة سَالِم مُرَاد سَعِيدٍ عَدَنَ صَفَرٍ مُنَى حَمَاة فِرْنَاس عَبَّاس مَقَّرِيّ قُرْطُبَة فَاكْس فَرِيد زَحْلَة نُوَاكْشُوط زَيْد أَمِيرَة سُوسَة مَوْصِل رَشَا فَاس فَالِيتَا نَابُولِي مِيلَانُو أَشْعَب مَسْعُودٍ هَمَذَانِيّ
     حَرِيصَا غَرْدَقَة آدَم خَلِيل لَاذِقِيَّة فَهْد عِمَاد شَنّ شَنٌّ طَبَقَةَ طَبَقَةُ حُنَيْنًا شَهْرَيَارُ""".split(), "")
 # Right, and in neither dictionary
 OK = {"أَلَمْ": "أَ + لَمْ: didn't", "أَلَيْسَ": "أَ + لَيْسَ: isn't", "أَلُو": "on the telephone", "أَهُوَ": "أَ + هُوَ", "أَهِيَ": "أَ + هِيَ",
@@ -53,7 +53,15 @@ OK = {"أَلَمْ": "أَ + لَمْ: didn't", "أَلَيْسَ": "أَ + ل�
       "أَلَنْ": "أَ + لَنْ: won't", "أَرَأَيْتِ": "did you see?", "أَرَأَيْتَ": "did you see?", "تَخُنِّي": "لَمْ تَخُنِّي: تَخُنْ + نِي", "لَوْلَاك": "if it were not for you", "وَلَوْلَاك": "the same", "لَوْلَايَ": "for me", "لَوْلَاهُ": "for him", "فَلْيُقَلْ": "let it be said", "عُرْضَ": "ضَرَبَ بِهِ عُرْضَ الحَائِط", "عُرْض": "the same", "المُقَابِلَة": "opposite, the flat opposite", "أَهٰذَا": "is this?", "ضَاحِكَات": "laughing, of women", "تَارِكَات": "leaving, of women", "جَارَاتِهِنَّ": "their neighbours", "ظَانِّين": "believing", "شَهْرَيَارُ": "a name with its ending", "عَايِز": "Egypt: I want", "بِدِّي": "Syria, Lebanon: I want", "بْغِيتْ": "Morocco: I want", "أَبِي": "my father; Kuwait: I want", "فَلْيَشْتَرِ": "let him buy: لَمْ يَشْتَرِ", "النُّورْمَانُ": "a name with its ending", "كَبِرَ": "to grow older, Hans Wehr", "كَبِرْتُ": "the same", "يَكْبَر": "the same", "يَخُنِّي": "لَمْ يَخُنِّي: يَخُنْ + نِي", "قُوَايَ": "my faculties", "يَقْرَؤُنَا": "he reads us", "تْرِي": "the auctioneers' tre", "قُطَيْطَات": "kittens, the small form of قِطَّة", "عِمَادِ": "a name with its ending",
       # words of one country, named as such in a note
       "مَعْلِشّ": "never mind, Egypt", "دُغْرِي": "straight on, the Levant", "مَاكُو": "there is not, Iraq", "أَكُو": "there is, Iraq", "شَكُو": "what is there, Iraq",
-      "لَلْهَوْل": "يَا لَلْهَوْل: what a horror", "لَلْهَوْلِ": "the same",
+      "لَلْهَوْل": "يَا لَلْهَوْل: what a horror", "لَلْهَوْلِ": "the same", "لَلْعَجَب": "يَا لَلْعَجَب: how strange",
+      "يَمْلَؤُهَا": "fills it: the hamza sits on و before a suffix",
+      "كُمْبْيُوتَر": "computer, as people say it", "فَلْنُسَمِّهَا": "let us call it", "فَلْنُسَمِّهِ": "let us call it",
+      "ضِفْدَعَة": "ḍifdaʿa, one frog", "ثَرْ": "the sound of chatting",
+      "مَعْلِشّ": "Egyptian: never mind", "بُوه": "Italian boh", "يُسْعِدْ": "Levantine greeting", "تْرِيق": "Maltese triq", "بِيب": "Maltese bieb", "حُبْز": "Maltese ħobż", "بِلْت": "Maltese belt", "مْدِينَة": "Maltese Mdina", "كُونْت": "Maltese kont", "إِلْ": "Maltese il-", "أَعْطُونِي": "give me", "انْصَحُونِي": "advise me", "تَأْخِيرَة": "one delay, in the saying", "أَكْوِيهِ": "I iron it", "انْتَظِرُونِي": "wait for me", "بَحِبّ": "Egyptian: I love", "هَيْدَا": "Lebanese: this", "فِيي": "Lebanese: I can", "زِين": "Gulf: well", "مَسَاك": "Levantine greeting", "يْهِمِّك": "Levantine: matters to you",
+      "شْلُونَك": "Gulf, Iraq: how are you", "هَلَا": "Gulf, Iraq: hello", "عَسْلَامَة": "Tunisian: hello", "لَابَاس": "Maghrebi: fine", "شَكُو": "Iraqi: what is there",
+      "مَاكُو": "Iraqi: there is not", "بَرْشَا": "Tunisian: a lot", "هْوَايَة": "Iraqi: a lot", "يَعْطِيكِ": "Levantine: gives you", "يْعَاوْنِك": "Moroccan: helps you",
+      "كْتِير": "Levantine: a lot", "قَوِي": "Egyptian, Yemeni: a lot", "وَايِد": "Gulf: a lot", "بَزَّاف": "Maghrebi: a lot",
+      "مَوْلَايَ": "my lord", "فُلْفُل": "pepper (Hans Wehr)", "فُلْفُلًا": "the same", "مَشْيَة": "one walk", "جِلْسَة": "a way of sitting",
       "كَبِرْتَ": "you have grown up: كَبِرَ of age",
       "لَاكِنَّ": "misspelt on purpose, Mastery 13", "لَاكِنْ": "the same", "لَاكِنَّنِي": "the same",
       "دِلْوَقْتِي": "now, Egypt", "هَلَّأ": "now, Lebanon and Jordan", "دَابَا": "now, Morocco"}
@@ -734,7 +742,7 @@ def neighbours(d, words):
         if then and wasl(then.text) and w.last not in ("a", "i", "u", "an", "un", "in", "ā") and (w.bare_end or w.last == "0"):
             link = "َ" if w.key == "من" else "ُ" if re.search("[كهت][ُِ]مْ$", w.text) else "ِ" if w.last == "0" else ""
             yield True, pair, "before hamzat al-waṣl the first word has its ending" + (f": {w.text[:-1] + link if link else ''}" if link else "")
-        elif w.bare_end and w.all(lambda a: a.pos == "verb" and a.asp == "p" and not a.enc0 and a.us[-1][2] in ("a", "i", "u")):
+        elif w.bare_end and not (w.text == "مَات" and before and before.text == "شَاه") and w.all(lambda a: a.pos == "verb" and a.asp == "p" and not a.enc0 and a.us[-1][2] in ("a", "i", "u")):
             yield True, w.text, "the ending of the past is written: " + " or ".join(dict.fromkeys(spell(a.us) for a in w.found))
         elif w.bare_end and w.found[0].pos == "verb" and w.found[0].asp == "p" and not w.found[0].enc0 and w.found[0].us[-1][2] in ("a", "i", "u"):
             yield False, w.text, f"if it is the past, its ending is written: {spell(w.found[0].us)}"
@@ -800,7 +808,7 @@ def neighbours(d, words):
         if (w.key in PREPOSITIONS and w.all(lambda a: a.pos in ("prep", "adv", "noun", "conj_sub", "noun_prop") or a.source == "wiki")) and then.all(lambda a: a.nominal) and then.found:
             cases = {a.cas for a in then.found if a.us[-1][2] == then.last or then.last == ""} - {"", "u"}
             written = then.last in ("u", "un", "an") or then.last == "a" and then.the or not then.last and not then.bare_end and then.number in ("p", "d") or then.us[-1][0] == "ن" and then.number in ("p", "d")
-            if written and cases and cases <= {"n", "a"} and cases:
+            if written and cases and cases <= {"n", "a"} and not (after and after.text in ("عَشَرَ", "عَشْرَةَ")):  # عِنْدَ السَّابِعَ عَشَرَ
                 yield True, pair, "after a preposition the genitive"
         # ---- agreement
         if w.key in THIS and not then.the and then.number == "s" and then.all(lambda a: a.pos == "noun" and not a.enc0 and not a.pre) and then.gender and then.gender != THIS[w.key]:
