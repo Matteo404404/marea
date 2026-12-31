@@ -214,3 +214,8 @@ Tick each one before you finish a lesson.
 - In a ritual between two people, ask who does each verb and whom each pronoun takes up: «تَعْتَذِر taʿtaḏir» is the guest declining, not the host insisting (008, line 2); «أُوصِيكُمْ بِهِ ūṣīkum bihi» recommends the man, not "quanto precede" (012).
 - A line that can be read twice keeps both readings in Italian (012: «شَعَرْنَا بِكُلّ يَوْم مِنْهَا šaʿarnā bi kull yawm minhā» is "anni che abbiamo sentito passare", not "ce ne siamo accorti").
 - Where the Arabic addresses somebody with «ـكُمْ» (-kum), the Italian is Lei or Voi with its capital in every line, exercise, model and task (012, 013: «أَخْبَارِكُمْ aẖbārikum» is the mother's family news, not the daughter's).
+- The letters of a root stand in both scripts in every note, not only in the first ones: «ذ و ق ḏ w q» (008, 009, 011); a word named inside a root's list too: «حَفِظَ ḥafiẓa».
+- A note about two lines says which line each phrase is in: "nella battuta 7" (011, note 6).
+- Never the label "Completamento:" before what a lesson adds from another one: it is a word of the plan. The new phrase is one more item of the list (014).
+- A rubric that asks for "two of the ways of the lesson" names them in brackets (012).
+- A school or an office speaks to a parent with «ـكُمْ» in the exercises too: «ابْنَتُكُمْ», not «ابْنَتُك» (013).

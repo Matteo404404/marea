@@ -49,10 +49,23 @@ def choose(d, word):
     return whole if whole and whole.lp > found[0].lp - 1.5 else found[0] if found else None
 
 
-def is_name(d, word):
-    """A name: in NAMES, or a word that the dictionaries know only as one (بَيْرُوت). سَعِيد, a man or «happy», is one only from NAMES."""
-    if ar.bare(word).endswith(("الكريم", "سندويتش", "سندويتشات", "كاتشب", "غيروس", "شاورما")):
+# A name and a plain word too: a name only after a title or a call, or beside these words (نَجْمَة: a star, or the cow of Mastery 77)
+BOTH = {"نجمة": "أكلت|تختار", "أميرة": "أنا", "أمين": "حداد", "صالح": "", "نبيل": "“", "نادر": "", "حافظ": "", "فريد": "", "حماة": "في|من|إلى", "حداد": "أمين", "سعيد": ""}
+TITLES = "[وف]?(?:يا|(?:ال)?(?:سيدة?|عم|خالة?|دكتورة?|أستاذة?|شيخ|حاج)|عمي|عمتي|خالي|خالتي|زميلي|زميلتي|عزيزي|عزيزتي|أب[ويا]|بن|ابن|اسمي|اسمه|اسمها)"
+SUNSET = re.compile("[وف]?(?:حتى|قبل|بعد|عند|وقت|صلاة|أذان)")
+
+
+def is_name(d, word, near=("", "")):
+    """A name: in NAMES, or a word that the dictionaries know only as one (بَيْرُوت). سَعِيد, a man or «happy», is one only from NAMES. near: the words before and after, with no pause between."""
+    if re.fullmatch("[وفبلك]?عبد", ar.bare(near[0])) or re.fullmatch("[وفبلك]?عبد", ar.bare(word)) and ar.bare(near[1]).startswith("ال"):
+        return True  # عَبْدُ الكَرِيم
+    if ar.bare(word).endswith(("الكريم", "سندويتش", "سندويتشات", "كاتشب", "غيروس", "شاورما", "غرام", "غرامات", "فاكس", "أوكي", "زيرو", "تشيفرا", "بورو")):
         return False  # loans that a dictionary has as names; and يَا سَيِّدِي الكَرِيم: with the article it is «generous», not the man of Fondamenti 6
+    if m := re.fullmatch(f"[وفبلك]?((?:ال|لل)?)({'|'.join(BOTH)})", ar.bare(word)):
+        beside = BOTH[m[2]]
+        return not m[1] and any(re.fullmatch(pattern, ar.bare(x) or x) for pattern, x in ((TITLES, near[0]), (beside, near[0]), (beside, near[1])) if pattern and x)
+    if ar.bare(word) == "المغرب" and SUNSET.fullmatch(ar.bare(near[0])):
+        return False
     found = d.fitting(word)
     if any(a.source == "course" and a.pos == "noun_prop" for a in found):
         return True
@@ -169,7 +182,7 @@ def split(d, word):
 GOD = re.compile("^([وف]َ)?(?:([بت][َِ])?الل|(لِ)ل)ّ[َٰ]*ه([َُِ]?)$")  # اللّٰه, لِلّٰه: its l is not joined with a hyphen
 
 
-def word_sounds(d, word, after_vowel, capital, problems):
+def word_sounds(d, word, after_vowel, capital, problems, near=("", "")):
     if m := GOD.match(ar.spell(ar.units(word))):
         parts = [CONSONANTS[p[0]] + ar.units(p)[0][2] for p in m.groups()[:3] if p]
         return " ".join([*parts, ("llāh" if parts or after_vowel else "Allāh") + ar.VOWELS.get(m[4], "")]), ar.units(word)
@@ -188,7 +201,7 @@ def word_sounds(d, word, after_vowel, capital, problems):
         after_vowel, start = False, True
         us = [*us[:i], [first[0], first[1] and not sun, first[2]], *us[i + 1:]]
     body = a and ar.NAMES.get(a.lex) or letters(us, i, start, after_vowel, a, problems, word)
-    return out + (big(body) if capital and is_name(d, word) else body), us
+    return out + (big(body) if capital and is_name(d, word, near) else body), us
 
 
 def big(s):
@@ -205,7 +218,8 @@ def said(d, text, sentence=True):
     problems, out = [], ""
     text = re.sub(r"[\[\]]", "", text).strip()
     before = None  # the letters of the word just said, None after a pause
-    for piece in re.findall(rf"[{ar.AR}]+|\s+|.", text):
+    pieces = re.findall(rf"[{ar.AR}]+|\s+|.", text)
+    for n, piece in enumerate(pieces):
         if not ar.WORD.fullmatch(piece):
             if piece.strip():
                 before = None
@@ -217,7 +231,9 @@ def said(d, text, sentence=True):
         linked = before is not None and ar.units(piece)[0] == ["ا", False, ""]
         if linked and (before[-1][2] in ("an", "un", "in") or len(before) > 1 and before[-1][0] in "اى" and before[-2][2] == "an"):
             after, out = True, out.rstrip() + "i "  # ابْنَةٌ اسْمُهَا ibnatuni smuhā: the -n is joined with an i
-        sounds, us = word_sounds(d, piece, after, True, problems)
+        near = [pieces[k] if 0 <= k < len(pieces) and pieces[(k + n) // 2].isspace() and ar.WORD.fullmatch(pieces[k]) else "" for k in (n - 2, n + 2)]
+        near[0] = "“" if n and pieces[n - 1] == "“" else near[0]  # “نَبِيل”: a name that somebody proposes
+        sounds, us = word_sounds(d, piece, after, True, problems, near)
         if linked and not after and before[-1][2] not in ("an", "un", "in"):
             problems.append(f"{ar.spell(before)} {piece}: the first word needs its ending before hamzat al-waṣl")
         out += sounds
@@ -348,6 +364,9 @@ CASES = {
     "بِقَهْوَة، لِكَرِيم، كَالعَسَل": "Bi qahwa, li Karīm, ka l-ʿasal", "بِخَيْر. وَأَيْنَ البَاب؟": "Bi ẖayr. Wa ayna l-bāb?", "سُؤَال، شَيْء، مَاء، قِرَاءَة، قُرْآن، آخِر": "Su'āl, šay', mā', qirā'a, qur'ān, āẖir", "سَآكُل، وَآكُل، فَرَامِل": "Sa'ākul, wa ākul, farāmil", "وَدَعَانَا، وَجَدْتُهُ، وَصَلَ.": "Wa daʿānā, wajadtuhu, waṣala.", "وَلَسْتُ، وَقَدِ ابْتَلَّتْ، وَهَلِ البَيْت": "Wa lastu, wa qadi btallat, wa hali l-bayt", "وَلَدَيْنَا سُؤَال. ابْدَئِي بِالفِعْل.": "Wa ladaynā su'āl. Ibda'ī bi l-fiʿl.", "مَعَ وَلَدَيْن، وَلَدَيَّ وَقْت، وَلَدَيْهِ": "Maʿa waladayn, wa ladayya waqt, wa ladayhi", "عَرَبِيّ، عَرَبِيَّة، عَدُوّ، أَيَّام، بَيْت، يَوْم": "ʿArabiyy, ʿarabiyya, ʿaduww, ayyām, bayt, yawm",
     "هٰؤُلَاءِ، أُولٰئِكَ، الَّذِي، وَالَّتِي": "Hā'ulā'i, ulā'ika, allaḏī, wa llatī", "مُسْتَشْفًى، حَيَاة، حَيَاتِي": "Mustašfan, ḥayā, ḥayātī", "اللَّيْل، لِلَّيْل، وَاللُّغَة": "Al-layl, li l-layl, wa l-luġa", "قَالَ: “أَهْلًا يَا سَمِير!” ثُمَّ ذَهَبَ.": "Qāla: “Ahlan yā Samīr!” Ṯumma ḏahaba.",
     "أَنَا مِنْ [مِصْر].": "Anā min Miṣr.", "وَعَلَيْكُمُ السَّلَام! وَلٰكِنَّ وَلَدِي وَرَاءَ البَاب": "Wa ʿalaykumu s-salām! Wa lākinna waladī warā'a l-bāb", "امْرَأَة، المَرْأَة، ابْنَتِي": "Imra'a, al-mar'a, ibnatī", "كِتَابٌ جَدِيدٌ، فِي بَيْتٍ كَبِيرٍ": "Kitābun jadīdun, fī baytin kabīrin", "فَلْنَذْهَبْ! لِنَأْكُلَ وَنَشْرَبَ.": "Fa lnaḏhab! Lina'kula wa našraba.", "الْقَمَرُ وَالْهَدَايَا الْعَرَبِيَّةُ. الْتَقَى بِهِ": "Al-qamaru wa l-hadāyā l-ʿarabiyyatu. Iltaqā bihi", "أَنَا مُوَظَّف، هٰذَا سَيِّدِي": "Anā muwaẓẓaf, hāḏā sayyidī"}
+CASES["نَجْمَة وَاحِدَة. فِي نَجْمَة، يَا نَجْمَة! خَالِي نَادِر رَجُل أَمِين، وَالعَقْد صَالِح."] = "Najma wāḥida. Fī najma, yā Najma! H̱ālī Nādir rajul amīn, wa l-ʿaqd ṣāliḥ."
+CASES["إِذَنْ “نَبِيل”: رَجُل نَبِيل."] = "Iḏan “Nabīl”: rajul nabīl."
+CASES["يَنَام حَتَّى المَغْرِب فِي المَغْرِب، وَالعَمّ صَالِح فِي حَمَاة، وَعَبْدُ الكَرِيم."] = "Yanām ḥattā l-maġrib fī l-Maġrib, wa l-ʿamm Ṣāliḥ fī Ḥamā, wa ʿAbdu l-Karīm."
 CASES["ابْنَةٌ اسْمُهَا لَيْلَى، رَأَيْتُ رَجُلًا اسْمُهُ عَلِيّ."] = "Ibnatuni smuhā Laylā, ra'aytu rajulani smuhu ʿAliyy."
 ASKED = {"كتَاب": "no vowel on ك", "البَيْت الكَبِير": "ending before hamzat al-waṣl", "عِنْدِي 3 كُتُب": "Arabic words", "مِنْ البَيْت": "ending before hamzat al-waṣl"}
 
