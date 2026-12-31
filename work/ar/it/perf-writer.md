@@ -162,3 +162,7 @@ Report briefly: per lesson the checker output, for each exercise sentence the le
 2. After a change, follow the case and the mood to the end: -an on an indefinite object («خُطَبًا», 2), -i after «لَا سِيَّمَا» as in «كُتُبِ الشِّعْر» (2), the second verb after «فَلْنَذْهَبْ» (6), the šadda of «حَارّ» (6).
 3. A note's rule must be true of the very form: after «عَنْ» the -i comes from the preposition (2); «اثْنَيْ» is the dual as object, not "a dual and a singular" (6); the dual loses -n in a chain, not "before the article" (5); never point forward («lezione 6» in 2 and 3, «lezione 43» in 7).
 4. The Italian must be Italian: "begli stivaletti", "di una riunione: una, due"; a literal bracket only where it shows a structure, never «per grazia di» (2, 3, 5, 6).
+- «وَ» + pronoun + present (الحَال) is not "e": "mentre", "senza" + infinitive when it is denied («وَأَنَا لَا أُصَدِّق», 2). "«كَانَ» con un presente", never "«كَانَ» con l'imperfetto" (4).
+- "Forse" is قَدْ, رُبَّمَا, لَعَلَّ alike: in such a sentence the blank is the verb after it, not the word for "forse" (3).
+- The literal bracket is the words alone, joined by hyphens: "(con la-madre del-mio-occhio)", never "(letteralmente: ...)" (7).
+- "بَسِيط" is semplice, not piccolo; "حَضَرَ" a meeting is "essere a", not "frequentare" (6).

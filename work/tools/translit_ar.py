@@ -387,7 +387,7 @@ if __name__ == "__main__":
     if args[:1] == ["--say"]:
         ok = True
         for s in args[1:]:
-            text, wrong = said(D, s)
+            text, wrong = said(D, s, False)  # as in a note: small, unless it ends as a sentence
             print(text)
             for p in wrong:
                 ok = False
