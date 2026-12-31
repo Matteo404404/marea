@@ -54,9 +54,9 @@ pub struct App {
     shot: Option<Shot>,
     tick: Instant,
     new_course_lang: String,
-    new_course_open: bool,
+    pub(crate) new_course_open: bool,
     /// The course menu opens by itself (`--open switcher`, for screenshots).
-    switcher_open: bool,
+    pub(crate) switcher_open: bool,
     /// The pronunciation guide window is open.
     pub key_open: bool,
     /// The language whose guide is open, when it is not the active course's
@@ -68,8 +68,10 @@ pub struct App {
     pub updater: crate::update::Updater,
     restarting: bool,
     /// The first screen of a new learner: which language the app speaks.
-    welcome: bool,
+    pub(crate) welcome: bool,
     pub placement: Option<crate::placement::LevelState>,
+    /// The screen and step the sound card was last opened for.
+    pub(crate) spot: Option<(Screen, usize, bool)>,
 }
 
 /// What a course tile on the Courses screen asks for.
@@ -137,6 +139,7 @@ impl App {
             restarting: false,
             welcome: false,
             placement: None,
+            spot: None,
         };
         crate::update::clean_up();
         if app.shot.is_none() {
@@ -499,6 +502,11 @@ impl App {
         self.last_save = Instant::now();
     }
 
+    /// A `--screenshot` run.
+    pub(crate) fn checking(&self) -> bool {
+        self.shot.is_some()
+    }
+
     pub fn stop_audio(&mut self) {
         self.seq = None;
         self.player.stop();
@@ -737,14 +745,13 @@ impl App {
                 let planned = c.stage.filter(|_| c.builtin).map_or(c.lessons.len() as u32, |st| st.size());
                 label = format!("{label} · {}", trf("Lesson {0} of {1}", &[&l.number, &planned]));
             }
-            p.text(egui::pos2(x, rect.center().y), egui::Align2::LEFT_CENTER, label, egui::FontId::new(17.0, theme::sign_family()), fg);
-            p.text(
-                egui::pos2(rect.right() - 16.0, rect.center().y),
-                egui::Align2::RIGHT_CENTER,
-                crate::i18n::long_date(t),
-                egui::FontId::new(14.0, theme::medium_family()),
-                fg,
-            );
+            let end = p.text(egui::pos2(x, rect.center().y), egui::Align2::LEFT_CENTER, label, egui::FontId::new(17.0, theme::sign_family()), fg).right();
+            // The date gives way to the line's name in a narrow window.
+            let date = p.layout_no_wrap(crate::i18n::long_date(t), egui::FontId::new(14.0, theme::medium_family()), fg);
+            let at = rect.right() - 16.0 - date.size().x;
+            if end + 16.0 <= at {
+                p.galley(egui::pos2(at, rect.center().y - date.size().y / 2.0), date, fg);
+            }
             ui.add_space(16.0);
             let new_today = self.did_lesson_today(ci);
             self.hero(ui, ci, &c, new_today, due);
@@ -1483,7 +1490,10 @@ impl App {
                 ui.spacing_mut().item_spacing.y = 4.0;
                 match c.stage.filter(|_| c.builtin) {
                     Some(st) => {
-                        crate::script::label(ui, theme::display(st.name(&base)).size(16.0));
+                        // One word: a little smaller where the cell is narrow, never cut in two.
+                        let name = theme::display(st.name(&base));
+                        let wide = theme::text_width(ui, name.clone().size(16.0)) + 1.0;
+                        crate::script::label(ui, name.size(16.0 * (ui.available_width() / wide).min(1.0)));
                         crate::script::label(ui, muted(st.span()).size(13.0));
                     }
                     None => {
@@ -1569,7 +1579,7 @@ impl App {
             let header = bold(format!("{} · {}   {done} / {}", lvl.name(), lvl.describe(), lessons.len())).size(15.5);
             egui::CollapsingHeader::new(header)
                 .id_salt((&c.id, lvl.name()))
-                .default_open(next_level == Some(lvl) || (next_level.is_none() && lvl == Level::A1))
+                .default_open(cfg!(test) || next_level == Some(lvl) || (next_level.is_none() && lvl == Level::A1))
                 .show(ui, |ui| {
                     theme::card().inner_margin(egui::Margin::symmetric(8, 6)).show(ui, |ui| {
                         ui.set_width(ui.available_width());
@@ -1865,7 +1875,12 @@ impl App {
                     }
                 });
                 // A vertical column lets long checkbox texts wrap instead of running off the card.
-                ui.vertical(|ui| add(ui));
+                ui.vertical(|ui| {
+                    // A slider leaves room for its value.
+                    let room = ui.available_width() - 160.0;
+                    ui.spacing_mut().slider_width = ui.spacing().slider_width.min(room);
+                    add(ui)
+                });
             });
             ui.add_space(6.0);
         };
@@ -1897,7 +1912,7 @@ impl App {
                 let values = ["system", "light", "dark"];
                 let names = [tr("Automatic").to_string(), tr("Light").to_string(), tr("Dark").to_string()];
                 let at = values.iter().position(|v| *v == self.saved.theme).unwrap_or(0);
-                if let Some(k) = theme::segmented(ui, &names, at, 110.0) {
+                if let Some(k) = theme::segmented(ui, &names, at, ((ui.available_width() - 16.0) / 3.0).min(110.0)) {
                     changed |= self.saved.theme != values[k];
                     self.saved.theme = values[k].to_string();
                 }

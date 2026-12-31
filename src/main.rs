@@ -9,6 +9,8 @@ mod editor;
 mod format;
 mod i18n;
 mod keyboard;
+#[cfg(test)]
+mod layout;
 mod model;
 mod placement;
 mod script;

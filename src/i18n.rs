@@ -123,7 +123,7 @@ mod tests {
     /// The string literals passed straight to `tr(`, `trf(` and `plural(`
     /// (outside nested brackets, so `trf`'s arguments are left out).
     fn keys(src: &str) -> Vec<String> {
-        let src = src.split("#[cfg(test)]").next().unwrap_or(src);
+        let src = src.split("\n#[cfg(test)]\nmod tests").next().unwrap_or(src);
         let b = src.as_bytes();
         let mut out = Vec::new();
         for name in ["tr(", "trf(", "plural("] {

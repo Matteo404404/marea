@@ -344,6 +344,8 @@ pub fn bar(ui: &mut egui::Ui, lang: &str) {
         }
         ui.add_space(8.0);
         let label = if open { tr("Hide the keyboard") } else { tr("Keyboard on screen") };
+        let room = crate::theme::text_width(ui, egui::RichText::new(format!("⌨  {label}")).size(17.0)) + 20.0;
+        crate::script::room(ui, room);
         if key(ui, &format!("⌨  {label}"), 0.0, open).clicked() {
             open = !open;
             ctx.data_mut(|d| d.insert_temp(open_id, open));
@@ -356,9 +358,11 @@ pub fn bar(ui: &mut egui::Ui, lang: &str) {
         crate::theme::card().inner_margin(8).show(ui, |ui| {
             ui.set_width(ui.available_width());
             ui.spacing_mut().item_spacing = egui::vec2(4.0, 4.0);
+            // The keys share the row, so a letter needs no room of its own around it.
+            ui.spacing_mut().button_padding.x = 2.0;
             let gap = 4.0;
             let widest = rows(lang).iter().map(|r| r.len()).max().unwrap_or(10).max(10) as f32;
-            let w = ((ui.available_width() - gap * (widest - 1.0)) / widest).clamp(28.0, 48.0);
+            let w = ((ui.available_width() - gap * (widest - 1.0)) / widest).clamp(20.0, 48.0);
             let line = |ui: &mut egui::Ui, n: f32, add: &mut dyn FnMut(&mut egui::Ui)| {
                 ui.horizontal(|ui| {
                     ui.add_space(((ui.available_width() - n * (w + gap)) / 2.0).max(0.0));
@@ -567,10 +571,10 @@ mod tests {
     fn frame(ctx: &egui::Context, lang: &str, text: &mut String, events: Vec<egui::Event>) -> egui::Id {
         let mut id = egui::Id::NULL;
         let input = egui::RawInput { events, ..Default::default() };
-        let _ = ctx.run_ui(input, |ui| {
+        ctx.run_ui(input, |ui| {
             id = ui.id().with(("answer", 0));
             field(ui, lang, text, 0, |t| egui::TextEdit::singleline(t));
-        });
+        }).textures_delta.clear();
         id
     }
 

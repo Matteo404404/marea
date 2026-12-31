@@ -562,7 +562,7 @@ mod tests {
     fn chinese_lines_do_not_start_with_a_comma() {
         let ctx = egui::Context::default();
         let text = "你好，你好！我们（今天）去，看看。你说：“好，走吧！”他也去，她呢？";
-        let _ = ctx.run_ui(egui::RawInput::default(), |ui| {
+        ctx.run_ui(egui::RawInput::default(), |ui| {
             for width in 60..200 {
                 ui.set_max_width(width as f32);
                 let WidgetText::LayoutJob(job) = chinese(ui, egui::RichText::new(text).size(18.0)) else { panic!("a layout job") };
@@ -574,14 +574,14 @@ mod tests {
                     assert!(!row.starts_with(|c| CLOSING.contains(c)) && !row.ends_with(|c| OPENING.contains(c)), "{width}: {row}");
                 }
             }
-        });
+        }).textures_delta.clear();
     }
 
     #[test]
     fn long_arabic_breaks_in_reading_order() {
         let ctx = egui::Context::default();
         let text = "كلمة أولى ثم كلمة ثانية ثم كلمة ثالثة ثم كلمة رابعة";
-        let _ = ctx.run_ui(egui::RawInput::default(), |ui| {
+        ctx.run_ui(egui::RawInput::default(), |ui| {
             let lines = lines(ui, text, FontId::proportional(20.0), 150.0);
             assert!(lines.len() > 1, "the text should need several lines");
             // The first line drawn holds the beginning of the text, its words
@@ -593,6 +593,6 @@ mod tests {
             // The cursor after the whole text stands at the left end of the last line.
             let last = lines.last().unwrap();
             assert!(cursor_x(ui, last, text.chars().count(), &FontId::proportional(20.0)).unwrap() < 1.0);
-        });
+        }).textures_delta.clear();
     }
 }

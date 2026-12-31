@@ -373,13 +373,13 @@ impl App {
         let (lang, stage) = (course.lang.clone(), course.stage);
         let lesson = course.lessons[wi].clone();
         let rec = self.recording(ci, wi);
-        ui.horizontal(|ui| {
+        ui.horizontal_wrapped(|ui| {
             theme::badge(ui, lesson.level.name(), lesson.level.color());
             crate::script::label(ui, theme::display(trf("Lesson {0} · {1}", &[&lesson.number, &lesson.title])).size(18.0));
             crate::script::label(ui, muted(lesson.title_in(&base)));
         });
         if lesson.revision {
-            egui::CollapsingHeader::new(medium(tr("The grammar of that week — read it again")))
+            theme::fold(medium(tr("The grammar of that week — read it again")))
                 .id_salt("wave-recap")
                 .show(ui, |ui| crate::session::notes(ui, lesson.notes_in(&base)));
         }
@@ -489,11 +489,11 @@ impl App {
                                         }
                                     });
                                 } else {
-                                    ui.horizontal(|ui| {
+                                    ui.horizontal_top(|ui| {
                                         if target_ready && theme::icon_ghost(ui, theme::Icon::Play, tr("Listen")).clicked() {
                                             play = Some(i);
                                         }
-                                        crate::script::label(ui, bold(it.shown()).size(18.0).color(ACCENT()));
+                                        ui.vertical(|ui| crate::script::label(ui, bold(it.shown()).size(18.0).color(ACCENT())));
                                     });
                                     self.pron_lines(ui, it);
                                     if !typed.trim().is_empty() {
@@ -512,7 +512,7 @@ impl App {
 
     /// The old dialogue as it was, with its audio: context for the active wave.
     fn original_context(&mut self, ui: &mut egui::Ui, lang: &str, items: &[Item], rec: Option<std::path::PathBuf>) {
-        egui::CollapsingHeader::new(medium(tr("The original dialogue — listen and read it again")))
+        theme::fold(medium(tr("The original dialogue — listen and read it again")))
             .id_salt("wave-original")
             .show(ui, |ui| {
                 self.listen_panel(ui, "wave-orig", lang, items, rec);
@@ -583,7 +583,7 @@ impl App {
                     });
                     crate::script::label(ui, RichText::new(it.shown()).size(16.0).color(ACCENT()));
                     if !it.tr(&base).is_empty() {
-                        egui::CollapsingHeader::new(muted(tr("In your language")))
+                        theme::fold(muted(tr("In your language")))
                             .id_salt(("task-tr", i))
                             .show(ui, |ui| {
                                 crate::script::label(ui, it.tr(&base));

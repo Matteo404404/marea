@@ -176,9 +176,16 @@ fn download(set: &dyn Fn(&str)) -> Result<(), String> {
 
 // ------------------------------------------------------------ recording
 
-/// Records the default input device until `stop` is set or `max` passes;
-/// returns mono samples (-1..1) and their rate.
-fn record(stop: &AtomicBool, max: Duration) -> Result<(Vec<f32>, u32), String> {
+/// A Bluetooth microphone sends silence for a second or two while the headset
+/// changes mode; a microphone silent for longer than this is taken as it is.
+const OPENING: Duration = Duration::from_secs(4);
+/// What is said just before Stop is still on its way from the microphone.
+const TAIL: Duration = Duration::from_millis(350);
+
+/// Records the default input device until `stop` is set or `max` passes after
+/// `ready`, called when the microphone hears; returns mono samples (-1..1) and
+/// their rate.
+fn record(stop: &AtomicBool, max: Duration, ready: impl FnOnce()) -> Result<(Vec<f32>, u32), String> {
     let no_mic = || tr("No microphone found. Connect one, or check the system's sound settings.").to_string();
     let device = cpal::default_host().default_input_device().ok_or_else(no_mic)?;
     let supported = device.default_input_config().map_err(|e| trf("The microphone cannot be opened: {0}", &[&e]))?;
@@ -198,16 +205,28 @@ fn record(stop: &AtomicBool, max: Duration) -> Result<(Vec<f32>, u32), String> {
     }
     .map_err(|e| trf("The microphone cannot be opened: {0}", &[&e]))?;
     stream.play().map_err(|e| trf("The microphone cannot be opened: {0}", &[&e]))?;
+    let going = || !stop.load(Ordering::Relaxed) && failed.lock().is_ok_and(|f| f.is_none());
     let start = Instant::now();
-    while !stop.load(Ordering::Relaxed) && start.elapsed() < max && failed.lock().is_ok_and(|f| f.is_none()) {
+    while going() && start.elapsed() < OPENING && !samples.lock().is_ok_and(|s| hears(&s)) {
+        std::thread::sleep(Duration::from_millis(15));
+    }
+    ready();
+    let start = Instant::now();
+    while going() && start.elapsed() < max {
         std::thread::sleep(Duration::from_millis(30));
     }
+    std::thread::sleep(TAIL);
     drop(stream);
     if let Some(e) = failed.lock().ok().and_then(|f| f.clone()) {
         return Err(trf("The microphone stopped: {0}", &[&e]));
     }
     let samples = std::mem::take(&mut *samples.lock().unwrap_or_else(|e| e.into_inner()));
     Ok((samples, config.sample_rate))
+}
+
+/// An open microphone is never perfectly silent: exact zeros are a device not there yet.
+fn hears(samples: &[f32]) -> bool {
+    samples.iter().any(|s| *s != 0.0)
 }
 
 /// An input stream that mixes every frame to mono into `samples`.
@@ -526,6 +545,8 @@ pub fn score(lang: &str, expected: &str, heard: &str) -> Attempt {
 
 #[derive(Clone)]
 enum Phase {
+    /// The microphone is being opened: nothing said now would be heard.
+    Opening,
     Listening { since: Instant, max: Duration, stop: Arc<AtomicBool> },
     Checking,
     /// The result, and whether a button has handed it to its caller.
@@ -543,16 +564,25 @@ fn busy() -> bool {
     TAKES.lock().unwrap_or_else(|e| e.into_inner()).values().any(|p| !matches!(p, Phase::Done(..)))
 }
 
+/// The microphone is open: the app must not speak into it.
+pub fn recording() -> bool {
+    TAKES.lock().unwrap_or_else(|e| e.into_inner()).values().any(|p| matches!(p, Phase::Opening | Phase::Listening { .. }))
+}
+
 /// Records, transcribes and scores one take in the background.
 fn start(id: egui::Id, lang: &str, expected: &str, ctx: &egui::Context) {
     // Time to say it slowly, then the recording stops by itself.
     let words = tokens(expected).len() as u64;
     let max = Duration::from_millis((3000 + 700 * words).min(30_000));
     let stop = Arc::new(AtomicBool::new(false));
-    set_phase(id, Phase::Listening { since: Instant::now(), max, stop: stop.clone() });
+    set_phase(id, Phase::Opening);
     let (lang, expected, ctx) = (lang.to_string(), expected.to_string(), ctx.clone());
     std::thread::spawn(move || {
-        let result = record(&stop, max).and_then(|(samples, rate)| {
+        let ready = || {
+            set_phase(id, Phase::Listening { since: Instant::now(), max, stop: stop.clone() });
+            ctx.request_repaint();
+        };
+        let result = record(&stop, max, ready).and_then(|(samples, rate)| {
             set_phase(id, Phase::Checking);
             ctx.request_repaint();
             // Under half a second, or nothing above the noise: no voice reached it.
@@ -617,6 +647,22 @@ pub fn check_button(ui: &mut egui::Ui, lang: &str, expected: &str) -> Option<Att
     let id = egui::Id::new(("speech", lang, expected));
     let phase = TAKES.lock().unwrap_or_else(|e| e.into_inner()).get(&id).cloned();
     let mut fresh = None;
+    if let Some(Phase::Done(Ok(a), _)) = &phase {
+        // The sentence on lines of its own, from the right for Arabic; the score and what was heard under it.
+        ui.scope(|ui| {
+            // The first row as high as the others: it holds words, no button.
+            ui.spacing_mut().interact_size.y = 20.0;
+            crate::script::wrapped(ui, crate::script::rtl(expected), |ui| {
+                ui.spacing_mut().item_spacing.x = if lang == "zh" { 0.0 } else { 5.0 };
+                for (w, ok) in &a.words {
+                    let t = RichText::new(w).size(16.0);
+                    crate::script::label(ui, if *ok { t.color(GOOD()) } else { t.color(BAD()).underline() });
+                }
+            });
+        });
+        let heard = if a.heard.is_empty() { tr("nothing").to_string() } else { a.heard.clone() };
+        crate::script::label(ui, muted(trf("heard: {0}", &[&heard])));
+    }
     ui.horizontal_wrapped(|ui| match phase {
         None => {
             let free = !busy();
@@ -628,12 +674,16 @@ pub fn check_button(ui: &mut egui::Ui, lang: &str, expected: &str) -> Option<Att
                 start(id, lang, expected, &ctx);
             }
         }
+        Some(Phase::Opening) => {
+            ui.spinner();
+            crate::script::label(ui, muted(tr("Opening the microphone: wait before you speak…")));
+        }
         Some(Phase::Listening { since, max, stop }) => {
             if theme::icon_button(ui, theme::secondary(theme::icon_room(tr("Stop"), false)), theme::Icon::Stop, theme::INK(), false).clicked() {
                 stop.store(true, Ordering::Relaxed);
             }
             let left = max.saturating_sub(since.elapsed()).as_secs() + 1;
-            crate::script::label(ui, medium(tr("Listening…")).color(BAD()));
+            crate::script::label(ui, medium(tr("Speak now")).color(BAD()));
             crate::script::label(ui, muted(trf("stops by itself in {0} s", &[&left])));
             ctx.request_repaint_after(Duration::from_millis(200));
         }
@@ -644,15 +694,7 @@ pub fn check_button(ui: &mut egui::Ui, lang: &str, expected: &str) -> Option<Att
         Some(Phase::Done(result, delivered)) => {
             match &result {
                 Ok(a) => {
-                    ui.spacing_mut().item_spacing.x = if lang == "zh" { 0.0 } else { 5.0 };
-                    for (w, ok) in &a.words {
-                        let t = RichText::new(w).size(16.0);
-                        crate::script::label(ui, if *ok { t.color(GOOD()) } else { t.color(BAD()).underline() });
-                    }
-                    ui.spacing_mut().item_spacing.x = 8.0;
                     crate::script::label(ui, medium(format!("{:.0}%", a.score * 100.0)));
-                    let heard = if a.heard.is_empty() { tr("nothing").to_string() } else { a.heard.clone() };
-                    crate::script::label(ui, muted(trf("heard: {0}", &[&heard])));
                     if !delivered {
                         fresh = Some(a.clone());
                         set_phase(id, Phase::Done(result.clone(), true));
@@ -668,6 +710,18 @@ pub fn check_button(ui: &mut egui::Ui, lang: &str, expected: &str) -> Option<Att
         }
     });
     fresh
+}
+
+/// For the layout tests: recognition installed, and a take already heard.
+#[cfg(test)]
+pub fn pretend_ready() {
+    READY.store(true, Ordering::Relaxed);
+}
+
+#[cfg(test)]
+pub fn pretend(lang: &str, expected: &str, heard: Result<&str, &str>) {
+    let result = heard.map(|h| score(lang, expected, h)).map_err(str::to_string);
+    set_phase(egui::Id::new(("speech", lang, expected)), Phase::Done(result, false));
 }
 
 // ---------------------------------------------------------------- the CLI
@@ -836,15 +890,15 @@ mod tests {
         set_phase(id, Phase::Done(Ok(score(lang, want, "bom dia")), false));
         let mut got = Vec::new();
         for _ in 0..2 {
-            let _ = ctx.run_ui(egui::RawInput::default(), |ui| got.push(check_button(ui, lang, want)));
+            ctx.run_ui(egui::RawInput::default(), |ui| got.push(check_button(ui, lang, want))).textures_delta.clear();
         }
         assert!(got[0].as_ref().is_some_and(|a| marks(a) == [true, true, false]), "{got:?}");
         assert_eq!(got[1], None);
         // Another sentence draws its Record button; Chinese and Latin are known, Japanese is not.
-        let _ = ctx.run_ui(egui::RawInput::default(), |ui| {
+        ctx.run_ui(egui::RawInput::default(), |ui| {
             assert_eq!(check_button(ui, "zh", "你好"), None);
             assert_eq!(check_button(ui, "ja", "こんにちは"), None);
-        });
+        }).textures_delta.clear();
     }
 
     #[test]
@@ -905,7 +959,8 @@ mod tests {
     fn microphone_answers() {
         let (tx, rx) = std::sync::mpsc::channel();
         std::thread::spawn(move || {
-            let r = record(&AtomicBool::new(false), Duration::from_secs(2));
+            let start = Instant::now();
+            let r = record(&AtomicBool::new(false), Duration::from_secs(2), || println!("ready after {:?}", start.elapsed()));
             let _ = tx.send(r.map(|(s, rate)| format!("{} samples at {rate} Hz, peak {}", s.len(), s.iter().fold(0.0f32, |m, x| m.max(x.abs())))));
         });
         let r = rx.recv_timeout(Duration::from_secs(30)).expect("the microphone hangs");

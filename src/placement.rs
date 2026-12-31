@@ -160,6 +160,12 @@ impl Test {
         test
     }
 
+    /// Asks `q` now, in place of the test's own question.
+    #[cfg(test)]
+    pub fn put(&mut self, q: Question) {
+        self.questions[self.level][self.at] = q;
+    }
+
     pub fn current(&self) -> Option<&Question> {
         if self.done {
             return None;
@@ -1286,7 +1292,7 @@ mod tests {
             ..Default::default()
         };
         let draw = |app: &mut App| {
-            let _ = ctx.run_ui(Default::default(), |ui| app.placement_screen(ui));
+            ctx.run_ui(Default::default(), |ui| app.placement_screen(ui)).textures_delta.clear();
         };
         app.open_placement("es");
         draw(&mut app);

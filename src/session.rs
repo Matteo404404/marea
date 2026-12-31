@@ -422,8 +422,32 @@ impl App {
         });
     }
 
+    /// For the layout tests: the voice has just said a line and waits for the learner.
+    #[cfg(test)]
+    pub fn pretend_playing(&mut self, tag: &str, lang: &str, items: &[Item]) {
+        self.play_items(tag, lang, items, items.len() / 2, false);
+        if let Some(s) = &mut self.seq {
+            let hour = Duration::from_secs(3600);
+            (s.phase, s.repeat, s.whole) = (Phase::Gap(Instant::now() + hour, hour), true, false);
+        }
+    }
+
     pub fn drive_audio(&mut self, ctx: &egui::Context) {
         let mut error = None;
+        if crate::speech::recording() && (self.seq.is_some() || self.player.busy()) {
+            self.stop_audio();
+        }
+        // The sound card is opened with the screen that will speak, not with the first sentence.
+        let spot = (self.screen, self.session.as_ref().map_or(0, |s| s.step), self.placement.is_some());
+        if self.spot != Some(spot) {
+            self.spot = Some(spot);
+            if matches!(self.screen, Screen::Study | Screen::Review | Screen::Placement) && !self.checking() && !cfg!(test) {
+                self.player.wake();
+            }
+        }
+        if let Some(left) = self.player.rest() {
+            ctx.request_repaint_after(left);
+        }
         self.voices.set_speed(self.voice_speed());
         if let Some(seq) = self.seq.as_mut() {
             let now = Instant::now();
@@ -497,7 +521,7 @@ impl App {
                 }
                 Phase::Play(t0) => {
                     if !self.player.busy() {
-                        let took = t0.elapsed();
+                        let took = t0.elapsed().saturating_sub(self.player.lead);
                         seq.phase = if seq.single {
                             Phase::Done
                         } else if seq.is_prompt() {
@@ -628,8 +652,10 @@ impl App {
                 let running = matches!(seq_state, Some((p, ..)) if !matches!(p, Phase::Stopped | Phase::Done));
                 // One recording under mpv can pause; everything else stops.
                 let pausable = matches!(seq_state, Some((Phase::Play(_), _, _, true, _))) && self.player.controllable;
-                let key = self.pause_key(tag);
-                let mut pauses = self.saved.pause_steps.contains(&key);
+                let pauses = self.saved.pause_steps.contains(&self.pause_key(tag));
+                let playing = seq_state.filter(|_| running).map(|(_, idx, ..)| idx);
+                // In a narrow window the controls go under the text, not over it.
+                let narrow = ui.available_width() < 640.0;
                 ui.horizontal(|ui| {
                     let (icon, hint) = match (running, pausable, self.player.paused) {
                         (true, true, false) => (theme::Icon::Pause, tr("Pause")),
@@ -688,54 +714,15 @@ impl App {
                             }
                         }
                     });
-                    ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
-                        if let (true, Some((_, idx, ..))) = (running, seq_state) {
-                            if pausable && ui.add(theme::ghost(tr("Stop"))).clicked() {
-                                self.stop_audio();
-                            }
-                            if theme::icon_ghost(ui, theme::Icon::SkipNext, tr("Next sentence")).clicked() {
-                                self.play_items(tag, lang, items, idx + 1, false);
-                            }
-                            if theme::icon_ghost(ui, theme::Icon::Review, tr("Repeat this sentence")).clicked() {
-                                self.play_items(tag, lang, items, idx, false);
-                            }
-                            if theme::icon_ghost(ui, theme::Icon::SkipBack, tr("Previous sentence")).clicked() {
-                                self.play_items(tag, lang, items, idx.saturating_sub(1), false);
-                            }
-                        }
-                        // The speed, here as well as in Settings: the learner finds the voice too fast or slow while listening.
-                        let speed = self.saved.speed;
-                        egui::ComboBox::from_id_salt("listen-speed")
-                            .width(64.0)
-                            .selected_text(format!("{speed:.2}×"))
-                            .show_ui(ui, |ui| {
-                                for v in [0.7_f32, 0.8, 0.9, 1.0, 1.1, 1.2, 1.3] {
-                                    if ui.selectable_label((self.saved.speed - v).abs() < 0.01, format!("{v:.1}×")).clicked() {
-                                        self.saved.speed = v;
-                                        self.mark_dirty();
-                                    }
-                                }
-                            })
-                            .response
-                            .on_hover_text(tr("Speed"));
-                        // Chosen per step: one may be for listening straight through, another for repeating.
-                        if ui
-                            .checkbox(&mut pauses, tr("Pause to repeat"))
-                            .on_hover_text(tr("The voice waits after each sentence so you can repeat it aloud"))
-                            .changed()
-                        {
-                            if pauses {
-                                self.saved.pause_steps.insert(key.clone());
-                            } else {
-                                self.saved.pause_steps.remove(&key);
-                            }
-                            self.mark_dirty();
-                            if running {
-                                self.stop_audio();
-                            }
-                        }
-                    });
+                    if !narrow {
+                        ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| self.listen_controls(ui, tag, lang, items, playing, pausable));
+                    }
                 });
+                if narrow {
+                    ui.horizontal(|ui| {
+                        ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| self.listen_controls(ui, tag, lang, items, playing, pausable));
+                    });
+                }
                 return;
             }
             ui.horizontal(|ui| {
@@ -752,6 +739,58 @@ impl App {
                 });
             });
         });
+    }
+
+    /// The panel's right side: the sentence before, again and after while the
+    /// voice is on sentence `playing`, the speed, the pause to repeat.
+    fn listen_controls(&mut self, ui: &mut egui::Ui, tag: &str, lang: &str, items: &[Item], playing: Option<usize>, pausable: bool) {
+        let key = self.pause_key(tag);
+        let mut pauses = self.saved.pause_steps.contains(&key);
+        if let Some(idx) = playing {
+            if pausable && ui.add(theme::ghost(tr("Stop"))).clicked() {
+                self.stop_audio();
+            }
+            if theme::icon_ghost(ui, theme::Icon::SkipNext, tr("Next sentence")).clicked() {
+                self.play_items(tag, lang, items, idx + 1, false);
+            }
+            if theme::icon_ghost(ui, theme::Icon::Review, tr("Repeat this sentence")).clicked() {
+                self.play_items(tag, lang, items, idx, false);
+            }
+            if theme::icon_ghost(ui, theme::Icon::SkipBack, tr("Previous sentence")).clicked() {
+                self.play_items(tag, lang, items, idx.saturating_sub(1), false);
+            }
+        }
+        // The speed, here as well as in Settings: the learner finds the voice too fast or slow while listening.
+        let speed = self.saved.speed;
+        egui::ComboBox::from_id_salt(("listen-speed", tag))
+            .width(64.0)
+            .selected_text(format!("{speed:.2}×"))
+            .show_ui(ui, |ui| {
+                for v in [0.7_f32, 0.8, 0.9, 1.0, 1.1, 1.2, 1.3] {
+                    if ui.selectable_label((self.saved.speed - v).abs() < 0.01, format!("{v:.1}×")).clicked() {
+                        self.saved.speed = v;
+                        self.mark_dirty();
+                    }
+                }
+            })
+            .response
+            .on_hover_text(tr("Speed"));
+        // Chosen per step: one may be for listening straight through, another for repeating.
+        if ui
+            .checkbox(&mut pauses, tr("Pause to repeat"))
+            .on_hover_text(tr("The voice waits after each sentence so you can repeat it aloud"))
+            .changed()
+        {
+            if pauses {
+                self.saved.pause_steps.insert(key);
+            } else {
+                self.saved.pause_steps.remove(&key);
+            }
+            self.mark_dirty();
+            if playing.is_some() {
+                self.stop_audio();
+            }
+        }
     }
 
     /// The voice's download button, or how far the download is.
@@ -900,7 +939,10 @@ impl App {
         let width = ui.available_width();
         let pad = 10.0;
         let seg = (width - 2.0 * pad) / (n as f32 - 1.0).max(1.0);
-        let labels = seg >= 80.0;
+        // The first and the last name end with the line; the others stand centred on their stations.
+        let name = |i: usize| ui.painter().layout_no_wrap(steps[i].short().to_string(), egui::FontId::new(12.0, theme::sign_family()), INK()).size().x;
+        let place = |i: usize, w: f32| (pad + seg * i as f32 - w / 2.0).clamp(0.0, (width - w).max(0.0));
+        let labels = (1..steps.len()).all(|i| place(i - 1, name(i - 1)) + name(i - 1) + 8.0 <= place(i, name(i)));
         let (rect, _) = ui.allocate_exact_size(egui::vec2(width, if labels { 44.0 } else { 40.0 }), egui::Sense::hover());
         let y = rect.top() + 12.0;
         let x = |i: usize| rect.left() + pad + seg * i as f32;
@@ -948,13 +990,9 @@ impl App {
             }
             if labels {
                 let (family, col) = if i == at { (theme::sign_family(), INK()) } else { (egui::FontFamily::Proportional, MUTED()) };
-                p.text(
-                    egui::pos2(c.x, rect.bottom() - 8.0),
-                    egui::Align2::CENTER_CENTER,
-                    st.short(),
-                    egui::FontId::new(12.0, family),
-                    col,
-                );
+                let text = p.layout_no_wrap(st.short().to_string(), egui::FontId::new(12.0, family), col);
+                let size = text.size();
+                p.galley(egui::pos2(rect.left() + place(i, size.x), rect.bottom() - 8.0 - size.y / 2.0), text, col);
             }
             if resp.clicked() {
                 jump = Some(i);
@@ -1022,6 +1060,9 @@ impl App {
         // Header and step bar, in the same column as the content.
         ui.add_space(6.0);
         let jump = theme::page(ui, STUDY_W, |ui| {
+            // A long title has a line of its own under the row.
+            let (title, name) = (theme::display(&lesson.title).size(22.0), lang_name(&lang, &base));
+            let mut fits = true;
             ui.horizontal(|ui| {
                 let close = ui.add(theme::secondary("").min_size(egui::vec2(36.0, 36.0)));
                 theme::Icon::Close.paint(ui.painter(), egui::Rect::from_center_size(close.rect.center(), egui::vec2(12.0, 12.0)), INK());
@@ -1039,12 +1080,22 @@ impl App {
                     let pron = lesson.numeral_pron.get(&base).map(String::as_str).unwrap_or("");
                     label.on_hover_text(format!("{} {}", trf("Lesson {0}", &[&lesson.number]), pron.replace('*', "")));
                 }
-                crate::script::label(ui, theme::display(&lesson.title).size(22.0));
+                fits = theme::text_width(ui, title.clone()) + theme::text_width(ui, name.as_str()) + 50.0 <= ui.available_width();
+                if fits {
+                    crate::script::label(ui, title.clone());
+                }
                 ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
-                    theme::pill(ui, &lang_name(&lang, &base), lang_color(&lang), theme::soft(lang_color(&lang)));
-                    ui.add(egui::Label::new(muted(lesson.title_in(&base)).size(15.0)).truncate());
+                    theme::pill(ui, &name, lang_color(&lang), theme::soft(lang_color(&lang)));
+                    // A few letters and an ellipsis say nothing: then the title goes alone.
+                    if fits && ui.available_width() > 80.0 {
+                        ui.add(egui::Label::new(muted(lesson.title_in(&base)).size(15.0)).truncate());
+                    }
                 });
             });
+            if !fits {
+                crate::script::label(ui, title);
+                crate::script::label(ui, muted(lesson.title_in(&base)).size(15.0));
+            }
             ui.add_space(6.0);
             self.stepper(ui, &steps, &done, step_i)
         });
@@ -1117,7 +1168,7 @@ impl App {
                         let cur = self.heard("dlg");
                         self.listening_hero(ui, cur, lesson.dialogue.len());
                         if step == Step::FinalListen {
-                            egui::CollapsingHeader::new(muted(tr("Peek at the text (only if you are stuck)"))).show(ui, |ui| {
+                            theme::fold(muted(tr("Peek at the text (only if you are stuck)"))).show(ui, |ui| {
                                 self.dialogue_block(ui, "dlg", &lang, &lesson.dialogue, true, false);
                             });
                             pronunciation_check(ui, &lang, &lesson.dialogue);
@@ -1135,7 +1186,9 @@ impl App {
                         self.listen_panel(ui, "dlg", &lang, &lesson.dialogue, rec);
                         // The guide is offered where the spelled-out sounds are read, not only with the notes.
                         let figured = lesson.dialogue.iter().any(|i| i.figured(&base).is_some() || !i.pron.is_empty());
-                        ui.horizontal(|ui| {
+                        let guide = figured && crate::store::pronunciation_key(&lang).is_some();
+                        let wide = ui.available_width() >= 560.0;
+                        ui.horizontal_wrapped(|ui| {
                             if let Some(s) = self.session.as_mut() {
                                 ui.checkbox(&mut s.hide_tr, tr("Hide the translation"));
                             }
@@ -1143,12 +1196,9 @@ impl App {
                                 crate::script::hide_vowels(self.saved.hide_vowels);
                                 self.mark_dirty();
                             }
-                            if figured && crate::store::pronunciation_key(&lang).is_some() {
-                                ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
-                                    if ui.add(theme::secondary(tr("Pronunciation guide"))).clicked() {
-                                        self.key_open = true;
-                                    }
-                                });
+                            let open = |ui: &mut egui::Ui| ui.add(theme::secondary(tr("Pronunciation guide"))).clicked();
+                            if guide && if wide { ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), open).inner } else { open(ui) } {
+                                self.key_open = true;
                             }
                         });
                         let hide = self.session.as_ref().is_some_and(|s| s.hide_tr);
@@ -1174,7 +1224,7 @@ impl App {
                             let pl = course.lessons[j].clone();
                             let prec = self.recording(ci, j);
                             ui.add_space(8.0);
-                            ui.horizontal(|ui| {
+                            ui.horizontal_wrapped(|ui| {
                                 theme::badge(ui, pl.level.name(), pl.level.color());
                                 crate::script::label(ui, theme::display(trf("Lesson {0} · {1}", &[&pl.number, &pl.title])).size(18.0));
                                 crate::script::label(ui, muted(pl.title_in(&base)));
@@ -1243,7 +1293,7 @@ impl App {
                 });
             });
         } else {
-            egui::CollapsingHeader::new(medium(tr("The dialogue")))
+            theme::fold(medium(tr("The dialogue")))
                 .default_open(true)
                 .show(ui, |ui| self.side_dialogue(ui, lesson, &lit));
             event = self.notes_column(ui, lang, lesson, recap, &refs, lit_note);
@@ -1426,11 +1476,11 @@ impl App {
                                 }
                             });
                             if s.checked {
-                                ui.horizontal(|ui| {
+                                ui.horizontal_top(|ui| {
                                     if can_play && theme::icon_ghost(ui, theme::Icon::Play, tr("Listen")).clicked() {
                                         play = Some(i);
                                     }
-                                    crate::script::label(ui, RichText::new(it.shown()).color(ACCENT()));
+                                    ui.vertical(|ui| crate::script::label(ui, RichText::new(it.shown()).color(ACCENT())));
                                 });
                                 self.pron_lines(ui, it);
                             }
@@ -1827,7 +1877,7 @@ fn pronunciation_check(ui: &mut egui::Ui, lang: &str, dialogue: &[Item]) {
         return;
     }
     ui.add_space(12.0);
-    egui::CollapsingHeader::new(medium(tr("Check your pronunciation"))).id_salt("pron-check").show(ui, |ui| {
+    theme::fold(medium(tr("Check your pronunciation"))).id_salt("pron-check").show(ui, |ui| {
         crate::script::label(ui, muted(tr("Say each sentence aloud after pressing Record: the words in green were understood, the red ones are worth another try.")).size(14.5));
         crate::speech::offer(ui, lang);
         if !crate::speech::available(lang) {

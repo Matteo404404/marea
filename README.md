@@ -389,16 +389,21 @@ time, Home offers the last dialogue to listen to and repeat.
   question), and plays it in one go; the lit sentence follows from the
   sentences' lengths. "Pause to repeat" is kept per step.
 - The voices need nothing installed: the app plays their WAV files itself on
-  the default sound device (cpal), so the sound starts within about 60 ms and
-  the lit line follows the samples actually heard, with pause and rewind 5 s on
-  every system. Their speed, slower in Foundation's first lessons, is made by
+  the default sound device (cpal), kept open from one sentence to the next, so
+  a sentence starts within about 60 ms and the lit line follows the samples
+  actually heard, with pause and rewind 5 s on every system. The first one
+  waits up to 0.9 s with silence: Bluetooth headphones sleep when nothing
+  plays, and take about half a second to wake, which used to cost the first
+  words. The device is let go after a minute without a voice. Their speed, slower in Foundation's first lessons, is made by
   the voice engine itself. Your own recordings, and any file the app cannot
   play itself, go to `mpv` (pause, rewind 5 s and position on Linux and
   macOS), else `ffplay`, `afplay`, Windows' sound player, PipeWire,
   PulseAudio or ALSA. An outside player took up to a second to start, so the
   line lit up before the voice.
 - Speech recognition: the 🎤 Record button records you from the default
-  microphone (until Stop, or a few seconds more than the sentence needs),
+  microphone (until Stop, or a few seconds more than the sentence needs).
+  "Speak now" appears once the microphone really delivers sound, and the time
+  counts from there; a third of a second is kept after Stop. Then
   whisper.cpp transcribes it offline, and the sentence comes back with the
   words heard in green and the others in red, and a score. Case,
   punctuation, accents and tone marks are forgiven, as is one letter in
@@ -426,7 +431,8 @@ format is in `content/FORMAT.md`.
   download, microphone, transcription, scoring and the Record button.
   `src/format.rs` lesson files and the built-in lesson rules.
   `src/arabic.rs` Arabic as the voice must be given it.
-  `src/store.rs` data folder, progress, review schedule. `src/theme.rs`
+  `src/store.rs` data folder, progress, review schedule. `src/layout.rs`
+  the test that every screen fits its window. `src/theme.rs`
   colours (each course is a metro line in its language's colour), fonts,
   the drawn icons, the logo, the line rail and the shared widgets;
   `DESIGN.md` describes the look, `PRODUCT.md` whom it is for. `src/i18n.rs` the interface in the
@@ -471,6 +477,12 @@ Latin vowel lengths where due), answer checking, the review schedule, the
 joined dialogue recording and its timings, the lines notes refer to, the level
 test (levels to lessons, the stop, placing and taking it back), and that every
 interface text has its Italian and Spanish translation.
+`every_screen_fits` (`src/layout.rs`) draws every screen off screen, with the
+longest sentences and titles of every course, before and after an answer, in
+the three interface languages and at window widths from 640 to 1920, and fails
+on a word broken in the middle, a column a few letters wide, a text past the
+edge or one over another. It takes about a minute on eight cores; one part
+alone: `MAREA_LAYOUT=it:900 cargo test layout::part -- --ignored --nocapture`.
 With network (and, for the listening test, mpv with a muted config:
 `MPV_HOME` with `ao=null`):
 

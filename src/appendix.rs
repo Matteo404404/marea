@@ -228,10 +228,18 @@ impl App {
                     ui.separator();
                     ui.add_space(4.0);
                 }
+                let pages = || pages.iter().copied().filter(|&i| foundation || (i != 1 && i != 5));
+                let width = |ui: &egui::Ui, i: usize| theme::text_width(ui, medium(page_names()[i]).size(15.0)) + 2.0 * ui.spacing().button_padding.x + 1.0;
+                // A part that does not fit beside the others goes whole to the next row.
+                let all: f32 = pages().map(|i| width(ui, i) + ui.spacing().item_spacing.x).sum();
+                let full = ui.max_rect().width();
+                crate::script::room(ui, all.min(full));
                 ui.vertical(|ui| {
                     crate::script::label(ui, theme::caps(part));
                     ui.horizontal_wrapped(|ui| {
-                        for &i in pages.iter().filter(|&&i| foundation || (i != 1 && i != 5)) {
+                        for i in pages() {
+                            let w = width(ui, i);
+                            crate::script::room(ui, w);
                             if ui.selectable_label(self.appendix_ui.tab == i, medium(page_names()[i]).size(15.0)).clicked() {
                                 self.appendix_ui.tab = i;
                             }
@@ -276,7 +284,7 @@ impl App {
                     // A book's measure: long lines across a wide window tire the eye.
                     Some(p) => {
                         ui.vertical(|ui| {
-                            ui.set_max_width(720.0);
+                            ui.set_max_width(ui.available_width().min(720.0));
                             if self.appendix_ui.tab == 1 {
                                 theme::key_markdown(ui, &p, tr("You don't need to read all of this now: each lesson explains the sounds it uses. Open a section when a sound puzzles you."));
                             } else {
@@ -506,11 +514,17 @@ impl App {
                                 l.title.clone()
                             };
                             let t = bold(title).size(15.5);
-                            crate::script::label(ui, if reachable { t } else { t.color(MUTED()) });
-                            let translated = l.title_in(&base);
-                            if !translated.is_empty() && translated != l.title {
-                                crate::script::label(ui, muted(translated).size(14.0));
-                            }
+                            let t = if reachable { t } else { t.color(MUTED()) };
+                            let translated = muted(Some(l.title_in(&base)).filter(|t| *t != l.title).unwrap_or_default()).size(14.0);
+                            // Two long titles: one under the other.
+                            let long = theme::text_width(ui, t.clone()) + theme::text_width(ui, translated.clone()) + 20.0 > ui.available_width();
+                            let titles = |ui: &mut egui::Ui| {
+                                crate::script::label(ui, t);
+                                if !translated.is_empty() {
+                                    crate::script::label(ui, translated);
+                                }
+                            };
+                            if long { ui.vertical(titles).inner } else { titles(ui) }
                         });
                     })
                     .response;

@@ -6,7 +6,12 @@ index (MEMORY.md is loaded automatically) and only the files named below.
 ## Where things stand
 
 - Repo: /home/plugga404/Documents/VS_files/personal/projects/marea (GitHub Matteo404404/marea, branch main).
-- Last release: **v1.22.2** (2026-12-31): Italian→Arabic Perfectionnement, 70 lessons written from scratch (plan
+- Last release: **v1.22.3** (2026-12-31), the app only, asked by the user: a button in a row of words goes whole to the next line ("Try
+  again" under a long sentence was one letter a line; root in Btn, src/theme.rs); every screen checked at five widths by the new test
+  `every_screen_fits` (src/layout.rs), which found and now guards cut titles, answers, tables and overlapping controls; the first words are
+  no longer lost (the sound device is woken and kept open, src/audio.rs; "Speak now" only when the microphone delivers, src/speech.rs).
+  The sound on the user's Bluetooth headphones is to be confirmed by ear.
+- v1.22.2 (2026-12-31): Italian→Arabic Perfectionnement, 70 lessons written from scratch (plan
   work/ar/it/perfectionnement.md by Opus, Haiku per week, Sonnet review, every lesson read and corrected by the coordinator) and the
   Italian book content/ar/appendix-perfectionnement.it.txt by Opus (55 grammar chapters, 1273 table rows, 161 index topics, 228 phrases,
   every example checked by script against its lesson, read by the coordinator). Eight texts are said with all their endings (17, 25, 32,
@@ -43,10 +48,9 @@ index (MEMORY.md is loaded automatically) and only the files named below.
   Terms fixed by the audit: "prima / seconda posizione", "frase secondaria", "nome debole", "piuccheperfetto", names of tenses in «» in the
   notes, polite "Lei" with the capital only as a stand-alone pronoun. No native reader has seen the regional sentences of Mastery 50–54.
 - **Running: Italian→Arabic** (user, 2026-12-30: full auto to v1.23.0, then STOP). Plan, decisions and commands: work/ar/it/PLAN.md; setup in 3g.
-  Done: Foundation (v1.22.1), Perfectionnement (v1.22.2). Now: the plan of Mastery (setup D, prompt work/ar/it/setup-d-prompt.md, writes
-  work/ar/it/mastery.md, mastery-writer.md, mastery-review.md, the stage in work/tools/addbase/ar-it.json, lessons 001 and 002); its
-  line "Ready to read: weeks 1–N" says how far the texts are. The coordinator reads every text of it and looks its facts up. The weeks run
-  behind it by the guard (stage `ar-it mastery`, from 2026-12-31); then the Italian book, the cohesion audit, v1.23.0. The introductions of the two Arabic books say that
+  Done: Foundation (v1.22.1), Perfectionnement (v1.22.2). Now: Mastery. Its plan of 100 lessons is complete and read (work/ar/it/mastery.md,
+  with mastery-writer.md and mastery-review.md). The weeks run by the guard (stage `ar-it mastery`, from 2026-12-31), and the coordinator
+  reads and corrects each one; then the Italian book, the cohesion audit, v1.23.0. The introductions of the two Arabic books say that
   Padronanza is on its way: change both at v1.23.0.
   Plan, decisions and commands of Italian→Chinese: work/zh/it/PLAN.md; setup in 3f.
 - v1.20.3 (2026-12-23): Italian→German Perfectionnement, 70 lessons and the Italian book (54 grammar chapters, 686 table rows, 153 index

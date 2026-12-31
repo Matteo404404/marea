@@ -11,7 +11,8 @@ use std::io::{BufRead, BufReader, Write};
 use std::path::{Path, PathBuf};
 use std::process::{Child, ChildStdin, ChildStdout, Command, Stdio};
 use std::sync::mpsc::{Receiver, Sender, channel};
-use std::sync::{Arc, Mutex};
+use std::sync::atomic::{AtomicBool, Ordering};
+use std::sync::{Arc, Mutex, MutexGuard};
 use std::time::{Duration, Instant};
 
 use cpal::traits::{DeviceTrait, HostTrait, StreamTrait};
@@ -60,8 +61,26 @@ pub struct Player {
     pub file: Option<PathBuf>,
     pos: (f64, f64),
     last_poll: Option<Instant>,
-    sound: Option<Sound>,
+    /// The sound the app plays itself, and the open device that plays it.
+    track: Arc<Mutex<Track>>,
+    speaker: Option<Speaker>,
+    sounding: bool,
+    /// When a sound was last heard or expected: the device closes some time after.
+    used: Instant,
+    /// How long the last sound waited for the device to wake up.
+    pub lead: Duration,
+    /// An outside player that starts once the device is awake.
+    pending: Option<(Command, Instant)>,
 }
+
+/// Bluetooth headphones and some speakers switch off after a few seconds of
+/// rest and swallow what is played while they come back (measured: half a
+/// second until the link is up, then the headphones' own start). A sound on a
+/// device just opened waits this long, so its first words are heard.
+const WAKE: Duration = Duration::from_millis(900);
+/// The device stays open (silent) this long after a sound, so the next
+/// sentence starts at once; then it closes, to let the headphones rest.
+const KEEP: Duration = Duration::from_secs(60);
 
 impl Default for Player {
     fn default() -> Self {
@@ -75,7 +94,12 @@ impl Default for Player {
             file: None,
             pos: (0.0, 0.0),
             last_poll: None,
-            sound: None,
+            track: Arc::default(),
+            speaker: None,
+            sounding: false,
+            used: Instant::now(),
+            lead: Duration::ZERO,
+            pending: None,
         }
     }
 }
@@ -100,9 +124,15 @@ impl Player {
         // mpv; without a player that changes speed, the voice plays at its own.
         let speeds = ["mpv", "ffplay", "afplay"].iter().any(|p| find_program(p).is_some());
         if ((speed - 1.0).abs() < 0.01 || !speeds)
-            && let Ok(s) = Sound::open(file)
+            && let Ok(sound) = Track::read(file)
+            && self.wake()
         {
-            self.sound = Some(s);
+            let mut t = lock(&self.track);
+            let lead = t.awake.map_or(WAKE, |at| WAKE.saturating_sub(at.elapsed()));
+            *t = Track { lead: lead.as_secs_f64(), awake: t.awake, ..sound };
+            drop(t);
+            self.lead = lead;
+            self.sounding = true;
             self.controllable = true;
             self.paused = false;
             self.started = Some(Instant::now());
@@ -145,8 +175,14 @@ impl Player {
             return Err(tr("No audio player found. Install mpv to hear your own recordings.").into());
         };
         cmd.stdin(Stdio::null()).stdout(Stdio::null()).stderr(Stdio::null());
-        let child = cmd.spawn().map_err(|e| trf("could not start the audio player: {0}", &[&e]))?;
-        self.child = Some(child);
+        // The app's own silent stream wakes the device for the outside player.
+        self.lead = if self.wake() { lock(&self.track).awake.map_or(WAKE, |at| WAKE.saturating_sub(at.elapsed())) } else { Duration::ZERO };
+        if self.lead.is_zero() {
+            let child = cmd.spawn().map_err(|e| trf("could not start the audio player: {0}", &[&e]))?;
+            self.child = Some(child);
+        } else {
+            self.pending = Some((cmd, Instant::now() + self.lead));
+        }
         self.controllable = controllable;
         self.paused = false;
         self.started = Some(Instant::now());
@@ -156,8 +192,35 @@ impl Player {
         Ok(())
     }
 
+    /// Opens the sound card ahead of a sound, so that it is awake when the
+    /// sound comes; false when the app cannot open it.
+    pub fn wake(&mut self) -> bool {
+        self.used = Instant::now();
+        if self.speaker.as_ref().is_none_or(|s| s.broken.load(Ordering::Relaxed)) {
+            self.speaker = None;
+            lock(&self.track).awake = None;
+            self.speaker = Speaker::open(self.track.clone()).ok();
+        }
+        self.speaker.is_some()
+    }
+
+    /// Closes a device with nothing to play for a while; how long until then.
+    pub fn rest(&mut self) -> Option<Duration> {
+        self.speaker.as_ref()?;
+        if self.busy() {
+            return None;
+        }
+        let left = KEEP.saturating_sub(self.used.elapsed());
+        if left.is_zero() {
+            self.speaker = None;
+            return None;
+        }
+        Some(left)
+    }
+
     pub fn stop(&mut self) {
-        self.sound = None;
+        self.silence();
+        self.pending = None;
         if let Some(mut c) = self.child.take() {
             let _ = c.kill();
             let _ = c.wait();
@@ -167,15 +230,31 @@ impl Player {
         self.paused = false;
     }
 
+    /// No sound in the app; the device stays open.
+    fn silence(&mut self) {
+        self.sounding = false;
+        let mut t = lock(&self.track);
+        *t = Track { awake: t.awake, ..Track::default() };
+    }
+
     /// Still playing (or paused)?
     pub fn busy(&mut self) -> bool {
-        let finished = match (self.sound.as_ref(), self.child.as_mut()) {
-            (Some(s), _) => s.position() >= s.secs,
-            (None, None) => return false,
-            (None, Some(c)) => !matches!(c.try_wait(), Ok(None)),
+        if self.pending.as_ref().is_some_and(|(_, at)| Instant::now() >= *at) {
+            self.child = self.pending.take().and_then(|(mut c, _)| c.spawn().ok());
+        }
+        if self.pending.is_none() && self.child.is_none() && !self.sounding {
+            return false;
+        }
+        self.used = Instant::now();
+        // Headphones unplugged in the middle of a sentence: it goes on where it was, on the device that is there now.
+        let lost = self.sounding && self.speaker.as_ref().is_none_or(|s| s.broken.load(Ordering::Relaxed)) && !self.wake();
+        let finished = match self.child.as_mut() {
+            _ if self.pending.is_some() => false,
+            Some(c) => !matches!(c.try_wait(), Ok(None)),
+            None => lost || !self.sounding || lock(&self.track).ended(),
         };
         if finished {
-            self.sound = None;
+            self.silence();
             self.child = None;
             self.started = None;
             self.file = None;
@@ -184,21 +263,18 @@ impl Player {
     }
 
     pub fn toggle_pause(&mut self) {
-        if let Some(s) = &self.sound {
-            let mut c = s.clock.lock().unwrap_or_else(|e| e.into_inner());
-            c.paused = !c.paused;
-            self.paused = c.paused;
+        if self.sounding {
+            let mut t = lock(&self.track);
+            t.paused = !t.paused;
+            self.paused = t.paused;
         } else if self.ipc(r#"["cycle","pause"]"#).is_some() {
             self.paused = !self.paused;
         }
     }
 
     pub fn seek(&mut self, secs: f64) {
-        if let Some(s) = &self.sound {
-            let mut c = s.clock.lock().unwrap_or_else(|e| e.into_inner());
-            c.next = (c.next + secs * s.rate).clamp(0.0, s.secs * s.rate);
-            c.frame = c.next;
-            c.at = Some(Instant::now());
+        if self.sounding {
+            lock(&self.track).seek(secs);
             return;
         }
         self.ipc(&format!(r#"["seek",{secs},"relative"]"#));
@@ -206,8 +282,9 @@ impl Player {
 
     /// (position, duration) in seconds, polled at most four times a second.
     pub fn position(&mut self) -> (f64, f64) {
-        if let Some(s) = &self.sound {
-            return (s.position(), s.secs);
+        if self.sounding {
+            let t = lock(&self.track);
+            return (t.position(), t.secs());
         }
         if self.controllable && self.child.is_some() && self.last_poll.is_none_or(|t| t.elapsed() > Duration::from_millis(250)) {
             self.last_poll = Some(Instant::now());
@@ -256,114 +333,157 @@ impl Drop for Player {
 
 // ------------------------------------------------------- in-app sound
 
-/// A 16-bit WAV played on the default output device. It starts at once and
-/// knows where it is to the millisecond, so the line lit up is the one heard.
-struct Sound {
-    _stream: cpal::Stream,
-    clock: Arc<Mutex<Clock>>,
-    rate: f64,
-    secs: f64,
-}
-
+/// A 16-bit WAV on its way to the speakers. It knows where it is to the
+/// millisecond, so the line lit up is the one heard.
 #[derive(Default)]
-struct Clock {
-    /// The source frame the last buffer started at, when it was asked for,
-    /// and how long its samples take to reach the speakers.
+struct Track {
+    samples: Vec<f32>,
+    ch: usize,
+    rate: f64,
+    /// Seconds of silence still due before the sound: the device is waking up.
+    lead: f64,
+    /// Where the last buffer started: the source frame, the silence still due,
+    /// when it was asked for, and how long it takes to reach the speakers.
     frame: f64,
+    wait: f64,
     at: Option<Instant>,
     lag: f64,
     /// The frame the next buffer starts at.
     next: f64,
     paused: bool,
+    /// When the open device asked for its first buffer.
+    awake: Option<Instant>,
 }
 
-impl Sound {
-    fn open(file: &Path) -> Result<Sound, String> {
+fn lock(t: &Mutex<Track>) -> MutexGuard<'_, Track> {
+    t.lock().unwrap_or_else(|e| e.into_inner())
+}
+
+impl Track {
+    fn read(file: &Path) -> Result<Track, String> {
         let bytes = std::fs::read(file).map_err(|e| e.to_string())?;
         let (fmt, data) = wav_parts(&bytes)?;
         if u16::from_le_bytes([fmt[14], fmt[15]]) != 16 {
             return Err("not 16-bit".into());
         }
-        let ch = u16::from_le_bytes([fmt[2], fmt[3]]).max(1) as usize;
-        let rate = u32::from_le_bytes([fmt[4], fmt[5], fmt[6], fmt[7]]).max(1) as f64;
-        let samples: Arc<Vec<f32>> = Arc::new(data.as_chunks::<2>().0.iter().map(|&b| i16::from_le_bytes(b) as f32 / 32768.0).collect());
-        let secs = (samples.len() / ch) as f64 / rate;
-        let device = cpal::default_host().default_output_device().ok_or("no output device")?;
-        let supported = device.default_output_config().map_err(|e| e.to_string())?;
-        let config = supported.config();
-        let clock: Arc<Mutex<Clock>> = Arc::default();
-        let (s, c) = (samples, clock.clone());
-        let stream = match supported.sample_format() {
-            cpal::SampleFormat::I8 => output::<i8>(&device, &config, s, ch, rate, c),
-            cpal::SampleFormat::I16 => output::<i16>(&device, &config, s, ch, rate, c),
-            cpal::SampleFormat::I32 => output::<i32>(&device, &config, s, ch, rate, c),
-            cpal::SampleFormat::U8 => output::<u8>(&device, &config, s, ch, rate, c),
-            cpal::SampleFormat::U16 => output::<u16>(&device, &config, s, ch, rate, c),
-            cpal::SampleFormat::F32 => output::<f32>(&device, &config, s, ch, rate, c),
-            cpal::SampleFormat::F64 => output::<f64>(&device, &config, s, ch, rate, c),
-            other => return Err(format!("{other:?}")),
-        }
-        .map_err(|e| e.to_string())?;
-        stream.play().map_err(|e| e.to_string())?;
-        Ok(Sound { _stream: stream, clock, rate, secs })
+        Ok(Track {
+            samples: data.as_chunks::<2>().0.iter().map(|&b| i16::from_le_bytes(b) as f32 / 32768.0).collect(),
+            ch: u16::from_le_bytes([fmt[2], fmt[3]]).max(1) as usize,
+            rate: u32::from_le_bytes([fmt[4], fmt[5], fmt[6], fmt[7]]).max(1) as f64,
+            ..Track::default()
+        })
+    }
+
+    fn frames(&self) -> usize {
+        self.samples.len() / self.ch.max(1)
+    }
+
+    fn secs(&self) -> f64 {
+        self.frames() as f64 / self.rate.max(1.0)
     }
 
     /// Seconds heard so far: where the last buffer started, plus the time
     /// since, minus the time a sample takes to reach the speakers.
     fn position(&self) -> f64 {
-        let c = self.clock.lock().unwrap_or_else(|e| e.into_inner());
-        let Some(at) = c.at else { return 0.0 };
+        let Some(at) = self.at else { return 0.0 };
+        let rate = self.rate.max(1.0);
         // Paused, the sound stops once what was already sent has played.
-        let secs = if c.paused { c.next / self.rate } else { c.frame / self.rate + at.elapsed().as_secs_f64() - c.lag };
-        secs.clamp(0.0, self.secs)
+        let secs = if self.paused { self.next / rate } else { self.frame / rate + at.elapsed().as_secs_f64() - self.wait - self.lag };
+        secs.clamp(0.0, self.secs())
+    }
+
+    fn ended(&self) -> bool {
+        self.position() >= self.secs()
+    }
+
+    fn seek(&mut self, secs: f64) {
+        self.next = (self.next + secs * self.rate).clamp(0.0, self.frames() as f64);
+        self.frame = self.next;
+        self.wait = self.lead;
+        self.at = Some(Instant::now());
+    }
+
+    /// The next buffer at the device's own rate, by linear interpolation;
+    /// silence while the device wakes up, in a pause and after the end.
+    fn fill<T: cpal::FromSample<f32>>(&mut self, out: &mut [T], out_ch: usize, out_rate: f64) {
+        let (frames, step) = (self.frames(), self.rate / out_rate);
+        (self.frame, self.wait) = (self.next, self.lead);
+        for frame in out.chunks_mut(out_ch) {
+            let i = self.next as usize;
+            let still = self.paused || self.lead > 0.0;
+            for (o, s) in frame.iter_mut().enumerate() {
+                let v = if still || i >= frames {
+                    0.0
+                } else {
+                    let k = o.min(self.ch - 1);
+                    let a = self.samples[i * self.ch + k];
+                    let b = if i + 1 < frames { self.samples[(i + 1) * self.ch + k] } else { a };
+                    a + (b - a) * (self.next - i as f64) as f32
+                };
+                *s = <T as cpal::FromSample<f32>>::from_sample_(v);
+            }
+            if self.paused {
+            } else if self.lead > 0.0 {
+                self.lead -= 1.0 / out_rate;
+            } else {
+                self.next += step;
+            }
+        }
     }
 }
 
-/// An output stream playing `samples` (`ch` channels at `rate`) at the
-/// device's own rate, by linear interpolation; silence once they end.
-fn output<T>(
-    device: &cpal::Device,
-    config: &cpal::StreamConfig,
-    samples: Arc<Vec<f32>>,
-    ch: usize,
-    rate: f64,
-    clock: Arc<Mutex<Clock>>,
-) -> Result<cpal::Stream, cpal::Error>
+/// The default output device, open: it plays the track, else silence.
+struct Speaker {
+    _stream: cpal::Stream,
+    broken: Arc<AtomicBool>,
+}
+
+impl Speaker {
+    fn open(track: Arc<Mutex<Track>>) -> Result<Speaker, String> {
+        let device = cpal::default_host().default_output_device().ok_or("no output device")?;
+        let supported = device.default_output_config().map_err(|e| e.to_string())?;
+        let config = supported.config();
+        let broken: Arc<AtomicBool> = Arc::default();
+        let b = broken.clone();
+        let stream = match supported.sample_format() {
+            cpal::SampleFormat::I8 => output::<i8>(&device, &config, track, b),
+            cpal::SampleFormat::I16 => output::<i16>(&device, &config, track, b),
+            cpal::SampleFormat::I32 => output::<i32>(&device, &config, track, b),
+            cpal::SampleFormat::U8 => output::<u8>(&device, &config, track, b),
+            cpal::SampleFormat::U16 => output::<u16>(&device, &config, track, b),
+            cpal::SampleFormat::F32 => output::<f32>(&device, &config, track, b),
+            cpal::SampleFormat::F64 => output::<f64>(&device, &config, track, b),
+            other => return Err(format!("{other:?}")),
+        }
+        .map_err(|e| e.to_string())?;
+        stream.play().map_err(|e| e.to_string())?;
+        Ok(Speaker { _stream: stream, broken })
+    }
+}
+
+fn output<T>(device: &cpal::Device, config: &cpal::StreamConfig, track: Arc<Mutex<Track>>, broken: Arc<AtomicBool>) -> Result<cpal::Stream, cpal::Error>
 where
     T: cpal::SizedSample + cpal::FromSample<f32>,
 {
     let out_ch = (config.channels as usize).max(1);
-    let step = rate / (config.sample_rate as f64).max(1.0);
-    let frames = samples.len() / ch;
+    let out_rate = (config.sample_rate as f64).max(1.0);
     device.build_output_stream(
         *config,
         move |out: &mut [T], info: &cpal::OutputCallbackInfo| {
-            let mut c = clock.lock().unwrap_or_else(|e| e.into_inner());
-            let t = info.timestamp();
-            c.lag = t.playback.duration_since(t.callback).as_secs_f64();
-            c.at = Some(Instant::now());
-            c.frame = c.next;
-            let mut f = c.next;
-            for frame in out.chunks_mut(out_ch) {
-                let i = f as usize;
-                for (o, s) in frame.iter_mut().enumerate() {
-                    let v = if c.paused || i >= frames {
-                        0.0
-                    } else {
-                        let k = o.min(ch - 1);
-                        let a = samples[i * ch + k];
-                        let b = if i + 1 < frames { samples[(i + 1) * ch + k] } else { a };
-                        a + (b - a) * (f - i as f64) as f32
-                    };
-                    *s = <T as cpal::FromSample<f32>>::from_sample_(v);
-                }
-                if !c.paused {
-                    f += step;
-                }
-            }
-            c.next = f;
+            let mut t = lock(&track);
+            let stamp = info.timestamp();
+            t.lag = stamp.playback.duration_since(stamp.callback).as_secs_f64();
+            let now = Instant::now();
+            t.at = Some(now);
+            t.awake.get_or_insert(now);
+            t.fill(out, out_ch, out_rate);
         },
-        |_| {},
+        move |e: cpal::Error| {
+            use cpal::ErrorKind::{DeviceChanged, RealtimeDenied, Xrun};
+            if !matches!(e.kind(), DeviceChanged | Xrun | RealtimeDenied) {
+                broken.store(true, Ordering::Relaxed);
+            }
+        },
         None,
     )
 }
@@ -372,7 +492,6 @@ where
 
 const AUDIO_EXT: [&str; 8] = ["mp3", "ogg", "opus", "m4a", "aac", "wav", "flac", "wma"];
 
-/// The last number in a file name: "Leccion 12.mp3" → 12, "L012.mp3" → 12.
 /// The player every system already has, for WAV files: Windows' own sound
 /// player through PowerShell, else PipeWire, PulseAudio or ALSA on Linux.
 fn system_player(file: &Path) -> Option<Command> {
@@ -397,6 +516,7 @@ fn system_player(file: &Path) -> Option<Command> {
     })
 }
 
+/// The last number in a file name: "Leccion 12.mp3" → 12, "L012.mp3" → 12.
 fn last_number(stem: &str) -> Option<u32> {
     let mut last = None;
     let mut cur = String::new();
@@ -465,6 +585,21 @@ fn engine_url() -> Option<String> {
         _ => return None,
     };
     Some(format!("https://github.com/rhasspy/piper/releases/download/2023.11.14-2/{file}"))
+}
+
+/// For the layout tests: every language's voice is installed, but says nothing.
+#[cfg(test)]
+pub fn pretend_voices(ctx: &egui::Context) -> Voices {
+    let dir = crate::store::data_dir().join("silent-voices");
+    std::fs::create_dir_all(dir.join("piper")).unwrap();
+    let mut files = vec![Voices::piper_bin(&dir), dir.join("piper/libpiper_phonemize.1.dylib")];
+    for l in LANGS {
+        for code in [l.code.to_string(), format!("{}+", l.code)] {
+            files.extend(Voices::files(&dir, &code).into_iter().flat_map(|(m, c)| [m, c]));
+        }
+    }
+    files.iter().for_each(|f| std::fs::write(f, [0xcf, 0xfa, 0xed, 0xfe, 0x0c, 0, 0, 1]).unwrap());
+    Voices::new(dir, ctx.clone())
 }
 
 /// FNV-1a: a stable name for cached speech files.
@@ -1080,6 +1215,62 @@ mod tests {
         assert!(!p.busy());
     }
 
+    /// Feeds the device's buffers (48 kHz, stereo) for `secs`; the left channel.
+    fn heard(t: &mut Track, secs: f64) -> Vec<f32> {
+        let mut out = Vec::new();
+        for _ in 0..(secs * 100.0).round() as usize {
+            let mut buffer = [9.0f32; 960];
+            t.fill(&mut buffer, 2, 48_000.0);
+            assert!(buffer.chunks(2).all(|f| f[0] == f[1]), "a mono voice is heard on both sides");
+            out.extend(buffer.iter().step_by(2));
+        }
+        out
+    }
+
+    /// One second of voice that is never silent, at 22 kHz.
+    fn voice(lead: f64) -> Track {
+        Track { samples: (0..22_050).map(|i| 0.1 + i as f32 / 44_100.0).collect(), ch: 1, rate: 22_050.0, lead, ..Track::default() }
+    }
+
+    /// Headphones asleep swallow what comes first: the voice waits, then every
+    /// sample of it is played, from the first to the last.
+    #[test]
+    fn a_sound_on_a_sleeping_device_loses_nothing() {
+        let mut t = voice(WAKE.as_secs_f64());
+        let out = heard(&mut t, 2.5);
+        let first = out.iter().position(|&s| s != 0.0).unwrap();
+        let last = out.iter().rposition(|&s| s != 0.0).unwrap();
+        assert!((first as f64 / 48_000.0 - WAKE.as_secs_f64()).abs() < 0.001, "starts at sample {first}");
+        assert!((out[first] - 0.1).abs() < 0.001, "the first sample is lost: {}", out[first]);
+        assert!((out[last] - 0.6).abs() < 0.001, "the last sample is lost: {}", out[last]);
+        assert!(((last - first) as f64 / 48_000.0 - 1.0).abs() < 0.001, "one second lasts {} samples", last - first);
+        // An awake device plays at once.
+        assert!((heard(&mut voice(0.0), 0.1)[0] - 0.1).abs() < 0.001);
+    }
+
+    #[test]
+    fn position_waits_for_the_device_and_for_a_pause() {
+        let mut t = voice(0.5);
+        assert_eq!(t.position(), 0.0, "nothing asked for yet");
+        heard(&mut t, 0.3);
+        t.at = Some(Instant::now());
+        assert_eq!(t.position(), 0.0, "still waking up");
+        heard(&mut t, 0.7);
+        t.at = Some(Instant::now());
+        assert!((t.position() - 0.49).abs() < 0.02, "{}", t.position());
+        assert!(!t.ended());
+        t.paused = true;
+        let held = t.position();
+        assert!(heard(&mut t, 0.5).iter().all(|&s| s == 0.0), "a pause is silent");
+        assert_eq!(t.position(), held);
+        t.paused = false;
+        t.seek(-5.0);
+        assert_eq!(t.next, 0.0, "back to the start, not before it");
+        t.seek(5.0);
+        assert!(t.ended(), "a seek past the end ends it");
+        assert!(heard(&mut t, 0.1).iter().all(|&s| s == 0.0));
+    }
+
     /// Needs a sound card (plays silence): a voice is heard at once, its
     /// position keeps time with the clock, pause holds it. Before, mpv took
     /// up to a second to start while its line was already lit.
@@ -1092,14 +1283,14 @@ mod tests {
         let t = Instant::now();
         p.play(&file, 1.0).unwrap();
         eprintln!("play() returned after {:?}", t.elapsed());
-        assert!(p.sound.is_some(), "not played inside the app");
-        while p.position().0 == 0.0 && t.elapsed() < Duration::from_secs(1) {
+        assert!(p.sounding, "not played inside the app");
+        while p.position().0 == 0.0 && t.elapsed() < Duration::from_secs(3) {
             std::thread::sleep(Duration::from_millis(2));
         }
         let start = t.elapsed();
         eprintln!("heard after {start:?}");
-        // About 60 ms; the first time the device opens, up to 200.
-        assert!(start < Duration::from_millis(300), "sound began after {start:?}");
+        // The device was closed: the voice waited until it was awake, and no longer.
+        assert!(start > WAKE && start < WAKE + Duration::from_millis(400), "sound began after {start:?}");
         std::thread::sleep(Duration::from_millis(600));
         let (pos, dur) = p.position();
         let wall = (t.elapsed() - start).as_secs_f64();
@@ -1113,6 +1304,16 @@ mod tests {
         p.seek(5.0);
         std::thread::sleep(Duration::from_millis(150));
         assert!(!p.busy(), "a seek past the end ends it");
+        // The device is still open: the next sentence is heard at once.
+        let t = Instant::now();
+        p.play(&file, 1.0).unwrap();
+        while p.position().0 == 0.0 && t.elapsed() < Duration::from_secs(2) {
+            std::thread::sleep(Duration::from_millis(2));
+        }
+        eprintln!("the next one after {:?}", t.elapsed());
+        assert!(t.elapsed() < Duration::from_millis(300) && p.lead.is_zero());
+        p.stop();
+        assert!(p.rest().is_some_and(|left| left <= KEEP), "it rests after a while");
     }
 
     /// A WAV file as piper writes it (16-bit mono), with an extra chunk

@@ -447,6 +447,7 @@ pub fn keycap(ui: &mut Ui, key: &str) -> Response {
 pub struct Btn {
     button: egui::Button<'static>,
     kind: Kind,
+    text: RichText,
 }
 
 #[derive(Clone, Copy)]
@@ -466,6 +467,12 @@ impl Btn {
 
 impl egui::Widget for Btn {
     fn ui(self, ui: &mut Ui) -> Response {
+        // In a row that wraps, a button that does not fit goes to the next line whole:
+        // egui would squeeze it into what is left, one letter under the other.
+        if ui.layout().main_wrap() {
+            let width = text_width(ui, self.text) + 2.0 * ui.spacing().button_padding.x;
+            crate::script::room(ui, width);
+        }
         ui.scope(|ui| {
             let w = &mut ui.visuals_mut().widgets;
             match self.kind {
@@ -495,25 +502,34 @@ impl egui::Widget for Btn {
     }
 }
 
+/// The width of `text` on one line.
+pub fn text_width(ui: &Ui, text: impl Into<egui::WidgetText>) -> f32 {
+    text.into().into_galley(ui, Some(egui::TextWrapMode::Extend), f32::INFINITY, TextStyle::Button).size().x
+}
+
 pub fn primary(text: impl Into<String>) -> Btn {
-    let button = egui::Button::new(medium(text).color(ON_FILL())).corner_radius(4).min_size(vec2(0.0, 36.0));
-    Btn { button, kind: Kind::Primary }
+    let text = medium(text).color(ON_FILL());
+    let button = egui::Button::new(text.clone()).corner_radius(4).min_size(vec2(0.0, 36.0));
+    Btn { button, kind: Kind::Primary, text }
 }
 
 pub fn big_primary(text: impl Into<String>) -> Btn {
-    let button = egui::Button::new(medium(text).color(ON_FILL()).size(16.0)).corner_radius(4).min_size(vec2(200.0, 48.0));
-    Btn { button, kind: Kind::Primary }
+    let text = medium(text).color(ON_FILL()).size(16.0);
+    let button = egui::Button::new(text.clone()).corner_radius(4).min_size(vec2(200.0, 48.0));
+    Btn { button, kind: Kind::Primary, text }
 }
 
 pub fn secondary(text: impl Into<String>) -> Btn {
-    let button = egui::Button::new(medium(text).color(INK())).corner_radius(4).min_size(vec2(0.0, 36.0));
-    Btn { button, kind: Kind::Secondary }
+    let text = medium(text).color(INK());
+    let button = egui::Button::new(text.clone()).corner_radius(4).min_size(vec2(0.0, 36.0));
+    Btn { button, kind: Kind::Secondary, text }
 }
 
 /// A quiet action on a band of the line colour, in `fg` (the band's text).
 pub fn on_line(text: impl Into<String>, fg: Color32) -> Btn {
-    let button = egui::Button::new(medium(text).color(fg)).frame_when_inactive(false).corner_radius(4);
-    Btn { button, kind: Kind::OnLine(fg) }
+    let text = medium(text).color(fg);
+    let button = egui::Button::new(text.clone()).frame_when_inactive(false).corner_radius(4);
+    Btn { button, kind: Kind::OnLine(fg), text }
 }
 
 /// A quiet action inside running copy: underlined text that gains a soft
@@ -529,8 +545,9 @@ pub fn text_link(ui: &mut Ui, text: impl Into<String>, size: f32) -> Response {
 
 /// A borderless button for quiet actions; its surface shows on hover.
 pub fn ghost(text: impl Into<String>) -> Btn {
-    let button = egui::Button::new(RichText::new(text.into()).color(MUTED())).frame_when_inactive(false).corner_radius(4);
-    Btn { button, kind: Kind::Ghost }
+    let text = RichText::new(text.into()).color(MUTED());
+    let button = egui::Button::new(text.clone()).frame_when_inactive(false).corner_radius(4);
+    Btn { button, kind: Kind::Ghost, text }
 }
 
 /// A round filled button with one drawn icon (play, pause, stop).
@@ -570,6 +587,11 @@ pub fn icon_ghost(ui: &mut Ui, icon: Icon, hint: &str) -> Response {
     resp.on_hover_text(hint).on_hover_cursor(egui::CursorIcon::PointingHand)
 }
 
+/// A section that opens on a click; the layout tests look at it open.
+pub fn fold(title: impl Into<egui::WidgetText>) -> egui::CollapsingHeader {
+    egui::CollapsingHeader::new(title).default_open(cfg!(test))
+}
+
 /// The keyboard focus ring of the drawn buttons, in the line's ink.
 fn focus_ring(ui: &Ui, resp: &Response, rect: egui::Rect, radius: f32) {
     if resp.has_focus() {
@@ -580,6 +602,11 @@ fn focus_ring(ui: &Ui, resp: &Response, rect: egui::Rect, radius: f32) {
 /// A drawn icon before a short status label, both in `color` ("Finished",
 /// "Right", "paused"): one icon set instead of typed symbols.
 pub fn icon_label(ui: &mut Ui, icon: Icon, text: RichText, size: f32, color: Color32) -> Response {
+    // In a row that wraps it goes whole to the next line, as a button does.
+    if ui.layout().main_wrap() {
+        let width = text_width(ui, text.clone().size(size)) + size * 1.2 + 1.0;
+        crate::script::room(ui, width);
+    }
     ui.horizontal(|ui| {
         ui.spacing_mut().item_spacing.x = (size * 0.4).round();
         let (r, _) = ui.allocate_exact_size(vec2(size * 0.8, size), Sense::hover());
@@ -1054,6 +1081,8 @@ pub fn tone_rows(ui: &mut Ui, target: &str, figured: &str, size: f32, color: Col
         Icon::Speaker.paint(ui.painter(), egui::Rect::from_center_size(mark.center(), vec2(size * 0.8, size * 0.8)), color);
         for (tok, syl) in tokens.iter().zip(&syllables) {
             let low = low_tone(syl);
+            let width = text_width(ui, RichText::new(*tok).size(size)) + 1.0;
+            crate::script::room(ui, width);
             ui.vertical(|ui| {
                 ui.spacing_mut().item_spacing.y = 0.0;
                 for row_low in [false, true] {
@@ -1095,7 +1124,8 @@ fn column_widths(need: &[(f32, f32)], room: f32) -> Vec<f32> {
     let wish: f32 = need.iter().map(|n| (n.1 - n.0).max(0.0)).sum();
     let share = ((room - least) / wish.max(1.0)).min(1.0);
     let left = (room - least - wish * share) / need.len() as f32;
-    need.iter().map(|n| n.0 + (n.1 - n.0).max(0.0) * share + left).collect()
+    // Whole pixels: the grid rounds a column up, and the last one would end past the edge.
+    need.iter().map(|n| (n.0 + (n.1 - n.0).max(0.0) * share + left).floor()).collect()
 }
 
 /// A small Markdown subset for the pronunciation keys and the notes:
@@ -1116,9 +1146,8 @@ pub fn key_markdown(ui: &mut Ui, text: &str, lead: &str) {
     }
     for (i, part) in parts.enumerate() {
         let (title, body) = part.split_once('\n').unwrap_or((part, ""));
-        egui::CollapsingHeader::new(display(title.trim()).size(16.0))
+        fold(display(title.trim()).size(16.0))
             .id_salt(("key-section", i))
-            .default_open(false)
             .show(ui, |ui| markdown(ui, body));
     }
 }
@@ -1186,29 +1215,47 @@ pub fn markdown(ui: &mut Ui, text: &str) {
                 let mut need = vec![(0.0_f32, 0.0_f32); cols];
                 for (r, row) in rows.iter().enumerate() {
                     for (n, cell) in need.iter_mut().zip(row) {
-                        let words = cell.split_whitespace().map(|w| word_width(ui, w, r == 0));
+                        // A line may also end after a hyphen.
+                        let words = cell.split_whitespace().flat_map(|w| w.split_inclusive('-')).map(|w| word_width(ui, w, r == 0));
                         // Chinese has no spaces and breaks anywhere: a "word" asks for no more than this.
-                        let (longest, all) = words.fold((0.0_f32, 0.0), |(l, a), w| (l.max(w.min(120.0)), a + w + 5.0));
+                        let most = if cell.chars().any(crate::practice::is_cjk) { 120.0 } else { f32::INFINITY };
+                        let (longest, all) = words.fold((0.0_f32, 0.0), |(l, a), w| (l.max(w.min(most)), a + w + 5.0));
                         *n = (n.0.max(longest), n.1.max(all));
                     }
                 }
+                // egui lets the space at the end of a line hang over: room for it, or the column would grow.
+                let hang = 4.0;
                 let gap = if cols > 5 { 8.0 } else { 14.0 };
-                let widths = column_widths(&need, ui.available_width() - gap * (cols as f32 - 1.0));
-                egui::Grid::new(("md-table", i))
-                    .striped(true)
-                    .spacing([gap, 4.0])
-                    .min_col_width(0.0)
-                    .show(ui, |ui| {
-                        for (r, row) in rows.iter().enumerate() {
-                            for (cell, w) in row.iter().zip(&widths) {
-                                ui.vertical(|ui| {
-                                    ui.set_width(*w);
-                                    note_label(ui, cell, r == 0);
-                                });
-                            }
-                            ui.end_row();
-                        }
+                let room = ui.available_width() - gap * (cols as f32 - 1.0) - hang * cols as f32;
+                let least: f32 = need.iter().map(|n| n.0).sum();
+                // Too many columns for this window: smaller letters, then a table that
+                // slides sideways, never words cut in two or a page wider than the window.
+                let small = (room / least.max(1.0)).clamp(0.7, 1.0);
+                let widths = column_widths(&need.iter().map(|n| (n.0 * small, n.1 * small)).collect::<Vec<_>>(), room.max(least * small));
+                ui.scope(|ui| {
+                    if small < 1.0 {
+                        let size = &mut ui.style_mut().text_styles.get_mut(&TextStyle::Body).unwrap().size;
+                        *size = (*size * small - 0.1).max(1.0);
+                    }
+                    egui::ScrollArea::horizontal().id_salt(("md-slide", i)).auto_shrink([false, true]).show(ui, |ui| {
+                        egui::Grid::new(("md-table", i))
+                            .striped(true)
+                            .spacing([gap, 4.0])
+                            .min_col_width(0.0)
+                            .show(ui, |ui| {
+                                for (r, row) in rows.iter().enumerate() {
+                                    for (cell, w) in row.iter().zip(&widths) {
+                                        ui.vertical(|ui| {
+                                            ui.set_max_width(*w);
+                                            note_label(ui, cell, r == 0);
+                                            ui.set_min_width(*w + hang);
+                                        });
+                                    }
+                                    ui.end_row();
+                                }
+                            });
                     });
+                });
                 ui.add_space(6.0);
             }
         }
@@ -1233,7 +1280,7 @@ mod tests {
     fn a_table_breaks_no_word_while_there_is_room() {
         // A narrow column, a wide one, one of a single word: longest words 30, 60, 50.
         let w = column_widths(&[(30.0, 30.0), (60.0, 400.0), (50.0, 90.0)], 300.0);
-        assert!((w.iter().sum::<f32>() - 300.0).abs() < 0.1);
+        assert!((297.0..=300.0).contains(&w.iter().sum::<f32>()));
         assert!(w[0] >= 30.0 && w[1] >= 60.0 && w[2] >= 50.0 && w[1] > w[2]);
         // Short cells spread over the page; words too long for it share it.
         assert_eq!(column_widths(&[(20.0, 20.0), (40.0, 40.0)], 100.0), [40.0, 60.0]);
