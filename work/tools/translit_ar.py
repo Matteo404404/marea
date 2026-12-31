@@ -124,6 +124,8 @@ def letters(us, i, start, after_vowel, a, problems, word):
 
 def and_apart(d, a, us):
     """وَلٰكِنْ, وَعَلَيْكُمْ are words of their own in a dictionary, for us وَ and a word; وَقَدِ, وَهَلِ, وَلَدَيْنَا and وَلَسْتُ look like others."""
+    if a and a.source == "course" and us[0] in (["و", False, "a"], ["ف", False, "a"]) and (us[1] == ["ل", False, "0"] or ar.spell(us[1:]) in ar.OK):
+        return True  # فَلْيُقَلْ, وَلَوْلَاك: in OK of check_ar.py as they stand
     if not a or a.pre or us[0] != ["و", False, "a"]:
         return False
     if re.fullmatch("لَدَي(?:[َّ]{1,2}|ْ?(?:ن.?ا|ك|ه).*)", rest := ar.spell(us[1:])) and rest != "لَدَيْ":
@@ -143,7 +145,7 @@ def split(d, word):
     if not a and (m := re.match("([وف]َ)?([بك][َِ])?(?=ال[^َُِْ])", ar.spell(us))):
         pre = [p for p in m.groups() if p]
     if and_apart(d, a, us):
-        pre = ["وَ"]
+        pre = [ar.spell(us[:1])]
     i, article = 0, False
     said = []
     for p in pre:

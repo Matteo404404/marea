@@ -174,3 +174,7 @@ Report briefly: per lesson the checker output, for each exercise sentence the le
 3. Every item of the block's Grammar and Notes is ticked before finishing: forms IV and X of the passive (8), «أَرَأَيْتِ» and the unit counted (9), «بِنَاءً عَلَى» (10), «لَوْ لَمْ» (11), «كَمْ أَنَا» and «رُبَّمَا» (13).
 4. In a revision table each row is the same thing in each column: active and passive of one verb, the two-word verb beside its plain verb, trade, place and tool of one root, a dash where no text gives it (lesson 14).
 5. A note says only what is true and plain: no sentence that explains nothing, «رَشَّ» is the first form, «أَحَاطَ عِلْمًا» is to inform, not to be informed (lessons 8, 10, 11, 13).
+- The joke of a line must live in the Italian too: «قَامَتِ النَّخْلَة بِالسُّقُوط» is "la palma ha provveduto a cadere", not "è caduta" (10); "ne ha picchiati cinque", not "ha picchiato cinque" (9).
+- An Italian line follows the Italian gender: the tavolo is "lo", though «الطَّاوِلَة» is feminine (14). "Anche ... non" is "nemmeno" (12).
+- A revision table with more dashes than words is the wrong table: one word a row, and a column that says what it is (14).
+- The reference is always in brackets, "(Fondamenti, lezione 41)", never "in Fondamenti, lezione 41" or "nella Fondamenti" (11, 12).
