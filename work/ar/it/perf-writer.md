@@ -213,3 +213,11 @@ Report briefly: per lesson the checker output, for each exercise sentence the le
 - What one measures in -an is a bare noun: «نَقَصَ وَزْنًا»; with an adjective («شَعْرًا كَثِيرًا») it is an object, and «نَقَصَ» does not take one (31).
 - The word that gives the last line away gets its note, in the last note: «مُؤْتَمَر mu'tamar» was in none (31).
 - The -an is feminine in Italian too: "la -an", as "la -a", "la -i" (31).
+
+## Rules added after week 6
+
+1. An exercise in or after a lesson said with all its endings follows the usual rule: not «لَا أَعْرِفُ رَجُلًا فِي هٰذِهِ المَدِينَةِ»; nor «كَلِمَةَ وَاحِدَة», «أَكْثَرَ مِنَ» (lessons 36, 38–41).
+2. A note's reason is checked on the form: «قَوَاعِدَ» after «عَنْ» is a plural without -n, not an object; «فَاتُورَةٍ» has -in from the chain; «خَمْسُ كَبَوَات» follows the singular «كَبْوَة» (lessons 36, 38, 39).
+3. Every item of the block's Grammar and Notes fields is ticked before the list is closed: the loans lesson lacked most of them, and «قَامُوس», «شَرّ», «صِفْر» were missing (lessons 36–41).
+4. The `it:` of an exercise is re-read against its own Arabic, never pasted from another one; a blank never stands on a word any sentence would take («يَا», «أَيْنَ», «بَعْدَ») (lessons 37–39).
+5. In a revision table every cell is filled with a word, never «—», and a paradigm the plan asks for is given whole, not replaced by «Completamento» (lesson 42).
