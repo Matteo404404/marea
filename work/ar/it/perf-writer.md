@@ -234,3 +234,6 @@ Report briefly: per lesson the checker output, for each exercise sentence the le
 3. An exercise needs a logic a person would have: not «لَا أَتْعَب لِأَنَّ الطَّرِيق قَصِير، بَلْ لِأَنَّ الجَوَّ حَارّ», not «فَأَنَا أُحَضِّرُ الغَدَاء» as the second half of «سُرْعَانَ مَا», not a household trifle told with «يُرْوَى» (lessons 43, 47, 48).
 4. A revision table is the plan's, row for row and column for column: all the expressions with «قَطَعَ», subject and object for the body in twos, the five senses of «حَتَّى» as lesson 47 gives them (lesson 49).
 5. «» never holds an Italian word, also in the opening lines of a revision (lesson 49).
+- A root is given with its letters in both scripts, «ق ط ع q ṭ ʿ», and every word of its family with its transliteration (43–48).
+- "La stessa battuta, senza vocali:" and never "la riga" (43–47).
+- A historical name in Italian is written as Italian books write it, without dots: Ibn Hawqal, Shahrazad (47); a ruler is a "sovrano", not a "governatore", when he governs for nobody (48).
