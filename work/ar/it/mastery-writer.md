@@ -219,3 +219,11 @@ Tick each one before you finish a lesson.
 - Never the label "Completamento:" before what a lesson adds from another one: it is a word of the plan. The new phrase is one more item of the list (014).
 - A rubric that asks for "two of the ways of the lesson" names them in brackets (012).
 - A school or an office speaks to a parent with «ـكُمْ» in the exercises too: «ابْنَتُكُمْ», not «ابْنَتُك» (013).
+
+## Rules added after week 3
+
+- An exercise that asks for a blank of the step: at least three blanks of ex2 are the step's own words, and none of them stands anywhere else in ex1 or ex2 (017 had no blank on "only"; 015 printed «أَيَّتُهَا» in both).
+- A note never states a sense or a rule the form has not: «أَغْمَضَ عَيْنًا عَلَى» is not "chiudere un occhio su", Italian "se fossi... avrei" is not "il condizionale in tutte e due le parti", «لٰكِنَّنِي» has a pronome attaccato, not a possessivo (016, 018).
+- A revision's table row takes its example from the text of the very lesson in its last cell, and has every item the section names (021: «هُوَ السَّيْف» given as lesson 16; «لَوْ أَنَّ», «مَاذَا لَوْ», «إِنْ لَمْ», «نِعْمَ», «بِئْسَ» missing).
+- A plan label never opens a note ("As printed, battuta 2:", "Recalled:"), and no note is glued to the end of the one above (018, 019, 020, 015).
+- Tick the block's Notes field and Roots line subject by subject before finishing: they were left out in five lessons of six (015 «يَا سَمِيرُ»; 016 and 018 and 019 and 020 the root).
