@@ -108,7 +108,7 @@ Levels: C1 1–25, C2 26–100.
 - `notes.it:` opens with one or two lines on what this week taught, in words of their own, naming its six scenes ("ti hanno insegnato", never the opening of an earlier revision), then a line with the new words of the text with transliteration, plural and Italian (the plan's Notes field). An empty line, then the numbered sections of the plan, in its order, all of them, with every item they name.
 - A table: a row of headings first, no `|---|` row, no «», **six columns at most**, one form or one word in a cell, every cell filled with a word (never "—"), the transliteration in its own cell or after the Arabic, the lesson in the last cell: `5` for this course, `Perfezionamento 36`, `Fondamenti 95`. A cell that mixes Arabic and Italian starts with the Italian: "entrare (دَخَلَ)". Two tables in a row need a line of text between them. A heading followed by text ends with a full stop.
 - **An example is copied from the text of the lesson cited, in that very form**, a whole line or a piece of one, never two pieces joined, never from its exercises, tasks or notes, never made up: grep it before writing the number. It shows the form and the use its row names.
-- A form that no text holds goes in one short line under the table, "Completamento: ...", with its transliteration and its meaning, after a grep in all three courses that shows there is none; it never stands for a table the plan asks for, and the word is used in no other place.
+- A form that no text holds goes in one short line under the table, without a label, with its transliteration and its meaning, after a grep in all three courses that shows there is none; it never stands for a table the plan asks for.
 - A table holds only what its title says; each row is the same kind of thing in each column; the Italian heading of a column is true of every cell under it; a paradigm has all its persons, a series all its members, a "table of nine" nine rows. No heading or cell with a label of the plan.
 - Where the plan says "no table", the section is two or three sentences or a short list. Where it asks for lines as printed, those without vowels all come first, after "senza vocali:", and the vowelled ones under them.
 - It ends with its last table or line: no closing remark.
@@ -272,6 +272,10 @@ Tick each one before you finish a lesson.
 ## Rules added after week 7
 
 - Ask what each noun after a preposition takes up before writing the Italian: «لَمْ يَقْتَنِعَا بِالفِعْل» after the choice of a verb is "non convinti del verbo", not "non convinti affatto" (046, line 9 and its note).
-- Say who is the subject when it stands after its object, and read a chain to its end: «تَحْمِلُ اسْمَهُ فُوَّهَة» is "un cratere porta il suo nome", «جَدُّ أَبِي» "il nonno di mio padre", «الجَيْب الآخَر» "l'altra tasca", «أَقْدَم ثُقْب مَعْرُوف» is what is preserved, not what is known (045, 048).
+- Say who is the subject when it stands after its object, and read a chain to its end: «تَحْمِلُ اسْمَهُ فُوَّهَة» is "un cratere porta il suo nome", «جَدُّ أَبِي» "il nonno di mio padre", «الجَيْب الآخَر» "l'altra tasca", «أَقْدَمُ ثُقْب مَعْرُوف مَحْفُوظ فِي مُتْحَف» is "il più antico buco conosciuto è conservato in un museo" (045, 048).
 - The Italian for the turn of the last line is "la svolta", never "il turno" (043, 044, 045).
 - A list or a scale in a revision is copied whole from the plan block of its lesson: the four verbs of proof, not two; the other ways of making a word, not the pattern again (049).
+- The first noun of a chain has its ending also before a noun with "my": «أَزْرَارُ قَمِيصِي», «مِفْتَاحُ صُنْدُوقِي», as before one with the article (45, 46, 47).
+- The names of the letters are written as the course writes the sounds: "la šīn", never "la shīn" (43, 49).
+- "In cinque parole" in a note: count the Arabic words first (47).
+- «قَدْ» with the present stays in the Italian: "si può forse spiegare" (49).
