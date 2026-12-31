@@ -66,6 +66,7 @@ MASTERY = [  # the same for Mastery
     (6, "وَيْحَ, هَيْهَاتَ", w("وَيْح[^ ]*|هَيْهَاتَ")), (11, "the emphatic verb", w("لَ[أنيت][^ ]*نَّ[^ ]*")), (18, "هَلَّا", w("هَلَّا")), (19, "نِعْمَ, بِئْسَ, حَبَّذَا", w("نِعْمَ|بِئْسَ|(?:لَا )?حَبَّذَا")),
     (38, "مَا خَلَا, حَاشَا", w("مَا خَلَا|حَاشَا")), (64, "زَعَمُوا أَنَّ", w("زَعَمُوا")), (50, "مَعْلِشّ", w("مَعْلِشّ")), (51, "دُغْرِي", w("دُغْرِي")), (53, "مَاكُو", w("مَاكُو|أَكُو|شَكُو")),
 ]
+COMPARATIVE = re.compile("(?<![ء-ي])((?:[وف]َ)?أَ[ء-ي]ْ?َ?[ء-ي][َ]?[ء-ي]?ّ?)[َُ](?= مِ(?:ن|مّ))")  # أَكْبَرُ مِنْ
 NEW = 22  # new words that a lesson of Mastery may bring after its third week
 TABLE = {"foundation": (GRAMMAR, FORMS), "perfectionnement": (PERF, ()), "mastery": (MASTERY, ())}
 BEFORE = {"foundation": (), "perfectionnement": ("foundation",), "mastery": ("foundation", "perfectionnement")}
@@ -104,7 +105,7 @@ def blocks(text):
         said_whole = range(1, len(lines) + 1) if named.startswith("all") else [int(x) for x in re.findall(r"\d+", named.split(":")[0])]
         assert not named or said_whole, f"{m[1]}: endings not understood: {named[:60]}"
         out[int(m[1])] = {"level": m[2], "revision": m[3] == "revision", "lines": int(m[4]), "count": int(m[5]), "title": m[6], "numeral": (re.findall("«([^«»]*)»", field.get("Numeral", "")) or [""])[0],
-                          "voices": field.get("Voices", ""), "endings": said_whole, "dialogue": lines, "models": re.findall("Model: «([^«»]*)»", field.get("Tasks", "")),
+                          "voices": field.get("Voices", ""), "endings": said_whole, "pause": "pause" in named, "dialogue": lines, "models": re.findall("Model: «([^«»]*)»", field.get("Tasks", "")),
                           "last": (re.findall("«([^«»]*)»", field.get("Last line", "")) or [""])[0], "all": "\n".join(v for k, v in field.items() if k not in ("Dialogue", "Last line", "Numeral", "As printed", "Tasks"))}
     return out
 
@@ -114,15 +115,17 @@ def earlier(path):
     return [(NAME[s], n, b) for s in BEFORE[path.stem] for n, b in blocks(path.with_name(f"{s}.md").read_text(encoding="utf-8")).items()]
 
 
-def endings(text, whole):
-    """In a text said with all its endings a word that has lost its own; in any other one -un or -in, which only those texts have."""
-    d, out = dictionary(), []
-    for word in ar.WORD.findall(text):
+def endings(text, whole, pause=False):
+    """In a text said with all its endings a word that has lost its own (verse may drop that of the last word: pause); in any other one -un or -in, which only those texts have."""
+    d, out, words = dictionary(), [], ar.WORD.findall(text)
+    for i, word in enumerate(words, 1):
         last = ar.units(word)[-1][2]
-        if whole and last == "" and ar.bare(word)[-1] not in "اىآوي":
+        if whole and last == "" and not (pause and i == len(words)) and ar.bare(word)[-1] not in "اىآوي":
             out.append(f"this text is said with all its endings: {word} has none")
         if not whole and last in ("un", "in") and word != "سَوَاءٌ" and d.fitting(word[:-1]):
             out.append(f"-un and -in only in a text said with all its endings: {word}")
+    if not whole:
+        out += [f"a comparative before مِنْ stands bare: {m[0]}" for m in COMPARATIVE.finditer(text) if any(a.pos == "adj" for a in d.fitting(m[1]))]
     return out
 
 
@@ -212,7 +215,7 @@ def check_plan(path, first, last):
             for s in [b["title"], *b["dialogue"]]:
                 bad += [f"{x[1]}: {x[2]} | {s}" for x in dict.fromkeys(ar.arabic(d, s)) if x[0]]
                 bad += [f"no transliteration, {p} | {s}" for p in tr.said(d, s)[1]]
-            bad += [x for k, s in enumerate(b["dialogue"], 1) for x in early(n, s, TABLE[path.stem]) + (endings(s, k in b["endings"]) if perf else [])]
+            bad += [x for k, s in enumerate(b["dialogue"], 1) for x in early(n, s, TABLE[path.stem]) + (endings(s, k in b["endings"], b["pause"]) if perf else [])]
             known = heads(b["all"])
             bad += [f"a new word the block does not name: {h}" for h in new if not ({ar.bare(h)} | near[h]) & (known | met)]
             if path.stem == "mastery":
@@ -327,7 +330,8 @@ def test():
     for n, s in ((1, "كَادَ يَنَام."), (5, "لَيْسَ لَدَيَّ سِوَى كِتَاب."), (20, "مَا إِنْ وَصَلَ"), (30, "النِّسَاء يَكْتُبْنَ.")):
         assert early(n, s, TABLE["perfectionnement"]), s
     assert not early(43, "كَادَ يَنَام، وَمَا إِنْ وَصَلَ حَتَّى نَامَ.", TABLE["perfectionnement"])
-    assert endings("كَتَبَ رِسَالَةٌ", False) and endings("كِتَابُ الوَلَد", True) and not endings("كِتَابُ الوَلَد", False)
+    assert endings("هُوَ أَكْبَرُ مِنْهُ", False) and endings("أَكَلَ أَكْثَرَ مِنَ الجَمِيع", False) and not endings("هُوَ أَكْبَر مِنْهُ، أَخْرَجَ مِنَ البَيْت، أَجْمَلُ مَدِينَة", False)
+    assert endings("كَتَبَ رِسَالَةٌ", False) and endings("كِتَابُ الوَلَد", True) and not endings("كِتَابُ الوَلَد", True, True) and not endings("كِتَابُ الوَلَد", False)
     assert not [x for n in range(1, 101) for x in tr.said(dictionary(), numeral(n))[1]]
     print("ok")
 
