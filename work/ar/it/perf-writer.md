@@ -166,3 +166,11 @@ Report briefly: per lesson the checker output, for each exercise sentence the le
 - "Forse" is قَدْ, رُبَّمَا, لَعَلَّ alike: in such a sentence the blank is the verb after it, not the word for "forse" (3).
 - The literal bracket is the words alone, joined by hyphens: "(con la-madre del-mio-occhio)", never "(letteralmente: ...)" (7).
 - "بَسِيط" is semplice, not piccolo; "حَضَرَ" a meeting is "essere a", not "frequentare" (6).
+
+## Rules added after week 2
+
+1. After a noun, look up its gender and follow it to the adjective and the verb: «قِدْر» is feminine, «تُغَطَّى القِدْرُ الكَبِيرَة» (lesson 8); «نُشِرَتْ» agrees with «صُورَتُهَا», not with the dish.
+2. An exercise is read for its sense, not for its structure: no salt "put in the broth before evening", no guests sitting «عَلَى الطَّاوِلَة», no key that I have and cannot find, no bare «الجَدَّة», «الطَّالِب»; a time in a link says -a, «صَبَاحَ أَمْسِ» (lessons 8, 10, 12).
+3. Every item of the block's Grammar and Notes is ticked before finishing: forms IV and X of the passive (8), «أَرَأَيْتِ» and the unit counted (9), «بِنَاءً عَلَى» (10), «لَوْ لَمْ» (11), «كَمْ أَنَا» and «رُبَّمَا» (13).
+4. In a revision table each row is the same thing in each column: active and passive of one verb, the two-word verb beside its plain verb, trade, place and tool of one root, a dash where no text gives it (lesson 14).
+5. A note says only what is true and plain: no sentence that explains nothing, «رَشَّ» is the first form, «أَحَاطَ عِلْمًا» is to inform, not to be informed (lessons 8, 10, 11, 13).
