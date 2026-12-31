@@ -51,6 +51,8 @@ def choose(d, word):
 
 def is_name(d, word):
     """A name: in NAMES, or a word that the dictionaries know only as one (بَيْرُوت). سَعِيد, a man or «happy», is one only from NAMES."""
+    if ar.bare(word).endswith("الكريم"):
+        return False  # يَا سَيِّدِي الكَرِيم: with the article it is «generous», not the man of Fondamenti 6
     found = d.fitting(word)
     if any(a.source == "course" and a.pos == "noun_prop" for a in found):
         return True

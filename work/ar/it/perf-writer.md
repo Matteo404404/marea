@@ -186,3 +186,6 @@ Report briefly: per lesson the checker output, for each exercise sentence the le
 3. An exercise is something a person says: not a brother working on the beach «لَا طَبِيبًا بَلْ صَيَّادًا», not "I looked at her out of shame", not «سَأَسْأَل مِمَّنْ» (lessons 17, 18, 20).
 4. In an ordinary lesson no -in and no -a that nothing links, also in exercises: «بِسُرْعَة», «الجَدِيد لَجَمِيل», «الصَّغِير،», «الوَاحِد مُنْذُ» (lessons 15, 18, 19, 20).
 5. One to three literal brackets in every lesson, and every «طَلَبًا», «احْتِرَامًا» and other item of the block named in a note (lessons 15–20).
+- An Arabic word in a note always has its transliteration, also in a list of the same root: «شُبَّاك šubbāk», never «شُبَّاك» alone (15, 17–20). Only a prefix («لَـ») or a word already read in the same note goes without.
+- No note says "riletta la battuta": it tells what the last line gives away, and stops (15, 18–20).
+- «» holds Arabic only; an Italian word is in straight quotes: "loro", never «essi» (18).
