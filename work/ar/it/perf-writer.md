@@ -226,3 +226,11 @@ Report briefly: per lesson the checker output, for each exercise sentence the le
 - The -a after «لَا» falls before a comma or a full stop, as every short vowel: «وَلَا قَهْوَة،», «وَلَا مَال،» (39).
 - "Non compare in nessun testo" is written only after a grep in the first course too: «بِالرَّغْمِ مِنْ» is in Fondamenti 87 (42).
 - The Italian keeps the word the joke lives on: "con la Visa?" – "Con la carta!" (41).
+
+## Rules added after week 7
+
+1. A reason in a note must hold for the line as quoted: without vowels there is no «-i» and no doubled letter to see; «قَدَم» is feminine; «دُهِشَ» does say who feels (lessons 43–47).
+2. Tick the block's Notes and Culture fields one by one before writing the list: «مِفْتَاح», «أَلُو», «تَنْقُصُهَا سِنَّان», the end of the Nights' story, Marsala and Caltanissetta, «ضَوْء» and «نُور» were all left out (lessons 44–48); ten notes are two too many (47).
+3. An exercise needs a logic a person would have: not «لَا أَتْعَب لِأَنَّ الطَّرِيق قَصِير، بَلْ لِأَنَّ الجَوَّ حَارّ», not «فَأَنَا أُحَضِّرُ الغَدَاء» as the second half of «سُرْعَانَ مَا», not a household trifle told with «يُرْوَى» (lessons 43, 47, 48).
+4. A revision table is the plan's, row for row and column for column: all the expressions with «قَطَعَ», subject and object for the body in twos, the five senses of «حَتَّى» as lesson 47 gives them (lesson 49).
+5. «» never holds an Italian word, also in the opening lines of a revision (lesson 49).
