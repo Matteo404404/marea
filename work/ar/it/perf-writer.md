@@ -267,3 +267,6 @@ Report briefly: per lesson the checker output, for each exercise sentence the le
 3. Every word of the line reaches the Italian: «كَمَا يُرْوَى», «مَشْكُورِين» ("gentilmente"), a feminine «القَمَر» seen as "la luna" ("la chiamo"), «جِينَّارُو» is Gennaro, «الرَّحَّالَة» with a man's voice is "il viaggiatore" (lessons 64, 67–69).
 4. In a revision the lines without vowels all come first and the vowelled ones after; no "riga", "accusativo" or "genitivo"; a table of numbers has every class, from 1 to 1000 (lesson 70).
 5. In an ordinary lesson no -in, also after «رُبَّ», and no -ka said before «أَنْ»: «رُبَّ صَدِيق», «إِيَّاك أَنْ»; "-īn" is bare before a noun, «خَمْسِين رَجُلًا» (lessons 65, 66, 69).
+- "senza vocali:" never opens a sentence: the words before it say what is printed so ("La stessa battuta, senza vocali: ...") (64–69).
+- A place has the name an Italian map gives it: Hurghada, Harissa (69).
+- Newspapers have no vowels: never "leggi l'articolo prima con le vocali" (70).
