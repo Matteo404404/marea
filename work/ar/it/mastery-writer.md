@@ -232,3 +232,11 @@ Tick each one before you finish a lesson.
 - A particle of one letter has its transliteration too: «لِـ li-», «لَـ la-», «كَـ ka-», «بِـ bi-» (017, 018, 020).
 - An image that the text has not is not made up in a note: "una grancassa davanti a un topo" (019).
 - Read the Italian of an exercise once more without the Arabic: "se ne va a letto" for a sleepiness that leaves one in bed says something else (016).
+
+## Rules added after week 4
+
+- A table or a claim about endings is tested row by row against the forms it shows: «زَبَائِنِ المَقْهَى» has -i because it is first in a chain, so it is no example of -a, and «أَحْمَدَ» is no "nome in -a" (025).
+- A note says about a character only what the line shows: read the line again after the note (025: the wife takes Antara for a real man, not for paper; 027: the king answers twice, not once).
+- Where the text is thought or memory, the Italian keeps one tense of thought (imperfetto, "avrebbe") from its first line to its last, exercises included (023).
+- In «إِلَى بَيْتِهَا», when somebody else does the action, "a casa sua" points to the wrong person: "a casa di lei" (026).
+- A blank is never a name of the exercises: where the step is about names, blank the other words that show it (025).
