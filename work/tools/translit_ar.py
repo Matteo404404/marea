@@ -51,8 +51,8 @@ def choose(d, word):
 
 def is_name(d, word):
     """A name: in NAMES, or a word that the dictionaries know only as one (بَيْرُوت). سَعِيد, a man or «happy», is one only from NAMES."""
-    if ar.bare(word).endswith("الكريم"):
-        return False  # يَا سَيِّدِي الكَرِيم: with the article it is «generous», not the man of Fondamenti 6
+    if ar.bare(word).endswith(("الكريم", "سندويتش", "سندويتشات", "كاتشب")):
+        return False  # loans that a dictionary has as names; and يَا سَيِّدِي الكَرِيم: with the article it is «generous», not the man of Fondamenti 6
     found = d.fitting(word)
     if any(a.source == "course" and a.pos == "noun_prop" for a in found):
         return True
@@ -132,7 +132,7 @@ def and_apart(d, a, us):
         return False
     if re.fullmatch("لَدَي(?:[َّ]{1,2}|ْ?(?:ن.?ا|ك|ه).*)", rest := ar.spell(us[1:])) and rest != "لَدَيْ":
         return True  # but وَلَدِي is my son and وَلَدَيْن two boys
-    return re.fullmatch("قد|هل|لست(?:ما?|ن)?|لسنا", ar.bare(ar.spell(us[1:]))) or a.pos in ("conj", "prep", "interj") and any(x.pos in ("conj", "prep") for x in fitting(d, ar.spell(us[1:])))
+    return re.fullmatch("قد|هل|هن|لست(?:ما?|ن)?|لسنا", ar.bare(ar.spell(us[1:]))) or a.pos in ("conj", "prep", "interj") and any(x.pos in ("conj", "prep") for x in fitting(d, ar.spell(us[1:])))
 
 
 def split(d, word):

@@ -221,3 +221,8 @@ Report briefly: per lesson the checker output, for each exercise sentence the le
 3. Every item of the block's Grammar and Notes fields is ticked before the list is closed: the loans lesson lacked most of them, and «قَامُوس», «شَرّ», «صِفْر» were missing (lessons 36–41).
 4. The `it:` of an exercise is re-read against its own Arabic, never pasted from another one; a blank never stands on a word any sentence would take («يَا», «أَيْنَ», «بَعْدَ») (lessons 37–39).
 5. In a revision table every cell is filled with a word, never «—», and a paradigm the plan asks for is given whole, not replaced by «Completamento» (lesson 42).
+- A note opens with the word it explains; "senza vocali:" never opens a note, and what follows it is a whole sentence (39, 40).
+- «كَلِمَةُ “هَاتِف”» is a chain: the ة is said, "kalimatu" (41).
+- The -a after «لَا» falls before a comma or a full stop, as every short vowel: «وَلَا قَهْوَة،», «وَلَا مَال،» (39).
+- "Non compare in nessun testo" is written only after a grep in the first course too: «بِالرَّغْمِ مِنْ» is in Fondamenti 87 (42).
+- The Italian keeps the word the joke lives on: "con la Visa?" – "Con la carta!" (41).
