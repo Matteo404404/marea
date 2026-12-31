@@ -245,3 +245,10 @@ Tick each one before you finish a lesson.
 - A revision's table on two or three ways of saying a thing has a row for each way, each with an example of its lesson, not one row and a paragraph (28).
 - In the Italian of a feminine speaker, «غَيْرِي ġayrī» is "le altre" (26).
 - What a person says stands between quotation marks in the Arabic whenever the Italian has them (27).
+
+## Rules added after week 5
+
+- A word the lesson plays on is never translated before the story explains it: show it in transliteration in every line that takes it up (034, «غَرِيمِي» written "il mio creditore" killed the whole lesson; 030, «ـهَا» must fit both the light and the lady).
+- "La stessa battuta, senza vocali" is copied from this lesson's "As printed" line, then compared letter by letter (031 had lesson 30's line).
+- A sentence built round a blank is a real event with somebody in it: no invented sense («الجَوْن» as "in bianco e nero"), no rope in one's hand for no reason, and the object without article keeps its -an (029, 030, 033, 034).
+- A rubric is ticked against the model before it is written ("un solo verbo per frase" where the model has two, 030), and a revision's verb table shows in a column the form that the text has (035).
