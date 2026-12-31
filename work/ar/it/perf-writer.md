@@ -189,3 +189,11 @@ Report briefly: per lesson the checker output, for each exercise sentence the le
 - An Arabic word in a note always has its transliteration, also in a list of the same root: «شُبَّاك šubbāk», never «شُبَّاك» alone (15, 17–20). Only a prefix («لَـ») or a word already read in the same note goes without.
 - No note says "riletta la battuta": it tells what the last line gives away, and stops (15, 18–20).
 - «» holds Arabic only; an Italian word is in straight quotes: "loro", never «essi» (18).
+
+## Rules added after week 4
+
+1. After «سَـ» and «سَوْفَ» the verb is never short, also in the second half of a condition: «فَسَتَنْجَح», not «فَسَتَنْجَحْ»; and «مَنْ يَعْرِفُنَا يَعْرِف» is "colui che", not two short forms (lessons 22, 26).
+2. An exercise is thrown away unless somebody would say it: not "who enters this shop every day buys a present for his mother", not "almost empty, and nobody in it", no «يَا أَخِي» or «كُلّ يَوْم» put in to reach the length, no blank that two words fill (lessons 22–27).
+3. Every lesson has one to three literal brackets: lessons 22–27 had none.
+4. A note carries every item of the block's Grammar, Words and Notes fields, is written for the learner and never labels itself ("Culture:", "Riga senza vocali:"); none before the last one names what the last line reveals (lessons 22, 24, 26).
+5. A revision table's "non compare in nessun testo" is checked by grep, the revision's own dialogue too, and a condition table has the two short forms and the two pasts, not only «فَـ» (lesson 28).
