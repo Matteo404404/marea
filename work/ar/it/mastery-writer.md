@@ -268,3 +268,10 @@ Tick each one before you finish a lesson.
 - Words that are counted in a note ("due parole") are counted in the Arabic first: «مَا شَاءَ اللّٰه» is three (40).
 - A table: headers in small letters, no «» in its cells (38, 39, 42).
 - The literal sense in brackets says what the Arabic words say, not the same Italian once more: «كَأَنَّ شَيْئًا لَمْ يَكُنْ» (come-se una-cosa non-fosse-stata) (41).
+
+## Rules added after week 7
+
+- Ask what each noun after a preposition takes up before writing the Italian: «لَمْ يَقْتَنِعَا بِالفِعْل» after the choice of a verb is "non convinti del verbo", not "non convinti affatto" (046, line 9 and its note).
+- Say who is the subject when it stands after its object, and read a chain to its end: «تَحْمِلُ اسْمَهُ فُوَّهَة» is "un cratere porta il suo nome", «جَدُّ أَبِي» "il nonno di mio padre", «الجَيْب الآخَر» "l'altra tasca", «أَقْدَم ثُقْب مَعْرُوف» is what is preserved, not what is known (045, 048).
+- The Italian for the turn of the last line is "la svolta", never "il turno" (043, 044, 045).
+- A list or a scale in a revision is copied whole from the plan block of its lesson: the four verbs of proof, not two; the other ways of making a word, not the pattern again (049).
