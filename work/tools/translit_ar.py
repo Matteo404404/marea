@@ -214,8 +214,10 @@ def said(d, text, sentence=True):
             out += MARKS.get(piece, piece)
             continue
         after = before is not None and ends_in_vowel(before)
-        sounds, us = word_sounds(d, piece, after, True, problems)
         linked = before is not None and ar.units(piece)[0] == ["ا", False, ""]
+        if linked and (before[-1][2] in ("an", "un", "in") or len(before) > 1 and before[-1][0] in "اى" and before[-2][2] == "an"):
+            after, out = True, out.rstrip() + "i "  # ابْنَةٌ اسْمُهَا ibnatuni smuhā: the -n is joined with an i
+        sounds, us = word_sounds(d, piece, after, True, problems)
         if linked and not after and before[-1][2] not in ("an", "un", "in"):
             problems.append(f"{ar.spell(before)} {piece}: the first word needs its ending before hamzat al-waṣl")
         out += sounds
@@ -346,6 +348,7 @@ CASES = {
     "بِقَهْوَة، لِكَرِيم، كَالعَسَل": "Bi qahwa, li Karīm, ka l-ʿasal", "بِخَيْر. وَأَيْنَ البَاب؟": "Bi ẖayr. Wa ayna l-bāb?", "سُؤَال، شَيْء، مَاء، قِرَاءَة، قُرْآن، آخِر": "Su'āl, šay', mā', qirā'a, qur'ān, āẖir", "سَآكُل، وَآكُل، فَرَامِل": "Sa'ākul, wa ākul, farāmil", "وَدَعَانَا، وَجَدْتُهُ، وَصَلَ.": "Wa daʿānā, wajadtuhu, waṣala.", "وَلَسْتُ، وَقَدِ ابْتَلَّتْ، وَهَلِ البَيْت": "Wa lastu, wa qadi btallat, wa hali l-bayt", "وَلَدَيْنَا سُؤَال. ابْدَئِي بِالفِعْل.": "Wa ladaynā su'āl. Ibda'ī bi l-fiʿl.", "مَعَ وَلَدَيْن، وَلَدَيَّ وَقْت، وَلَدَيْهِ": "Maʿa waladayn, wa ladayya waqt, wa ladayhi", "عَرَبِيّ، عَرَبِيَّة، عَدُوّ، أَيَّام، بَيْت، يَوْم": "ʿArabiyy, ʿarabiyya, ʿaduww, ayyām, bayt, yawm",
     "هٰؤُلَاءِ، أُولٰئِكَ، الَّذِي، وَالَّتِي": "Hā'ulā'i, ulā'ika, allaḏī, wa llatī", "مُسْتَشْفًى، حَيَاة، حَيَاتِي": "Mustašfan, ḥayā, ḥayātī", "اللَّيْل، لِلَّيْل، وَاللُّغَة": "Al-layl, li l-layl, wa l-luġa", "قَالَ: “أَهْلًا يَا سَمِير!” ثُمَّ ذَهَبَ.": "Qāla: “Ahlan yā Samīr!” Ṯumma ḏahaba.",
     "أَنَا مِنْ [مِصْر].": "Anā min Miṣr.", "وَعَلَيْكُمُ السَّلَام! وَلٰكِنَّ وَلَدِي وَرَاءَ البَاب": "Wa ʿalaykumu s-salām! Wa lākinna waladī warā'a l-bāb", "امْرَأَة، المَرْأَة، ابْنَتِي": "Imra'a, al-mar'a, ibnatī", "كِتَابٌ جَدِيدٌ، فِي بَيْتٍ كَبِيرٍ": "Kitābun jadīdun, fī baytin kabīrin", "فَلْنَذْهَبْ! لِنَأْكُلَ وَنَشْرَبَ.": "Fa lnaḏhab! Lina'kula wa našraba.", "الْقَمَرُ وَالْهَدَايَا الْعَرَبِيَّةُ. الْتَقَى بِهِ": "Al-qamaru wa l-hadāyā l-ʿarabiyyatu. Iltaqā bihi", "أَنَا مُوَظَّف، هٰذَا سَيِّدِي": "Anā muwaẓẓaf, hāḏā sayyidī"}
+CASES["ابْنَةٌ اسْمُهَا لَيْلَى، رَأَيْتُ رَجُلًا اسْمُهُ عَلِيّ."] = "Ibnatuni smuhā Laylā, ra'aytu rajulani smuhu ʿAliyy."
 ASKED = {"كتَاب": "no vowel on ك", "البَيْت الكَبِير": "ending before hamzat al-waṣl", "عِنْدِي 3 كُتُب": "Arabic words", "مِنْ البَيْت": "ending before hamzat al-waṣl"}
 
 

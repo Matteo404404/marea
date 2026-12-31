@@ -197,3 +197,7 @@ Report briefly: per lesson the checker output, for each exercise sentence the le
 3. Every lesson has one to three literal brackets: lessons 22–27 had none.
 4. A note carries every item of the block's Grammar, Words and Notes fields, is written for the learner and never labels itself ("Culture:", "Riga senza vocali:"); none before the last one names what the last line reveals (lessons 22, 24, 26).
 5. A revision table's "non compare in nessun testo" is checked by grep, the revision's own dialogue too, and a condition table has the two short forms and the two pasts, not only «فَـ» (lesson 28).
+- After «كُلّ» and a preposition the noun behind «هٰذَا» has -i: «كُلَّ هٰذَا الخُبْزِ الآن», never «الخُبْزَ» (22).
+- «أَمْسِ amsi» keeps its -i everywhere, as in Fondamenti (23–25).
+- A -n of «ـٌ ـً ـٍ» before an alif without hamza is joined with an i: «ابْنَةٌ اسْمُهَا ibnatuni smuhā» (25); the tool writes it now.
+- «قَبْلَ سَاعَة» after a promise reads two ways ("within an hour", "an hour ago"): choose words that say one thing (22).
