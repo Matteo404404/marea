@@ -49,7 +49,21 @@ FORMS = [
     (39, "a dual verb", lambda a: a.pos == "verb" and a.asp == "i" and [u[0] for u in a.us[-2:]] == ["ا", "ن"], ""),
     (20, "سَـ of the future", lambda a: a.pos == "verb" and any(p == "سَ" for p in a.pre), "سيكون ستكون"),
 ]
-TABLE = {"foundation": (GRAMMAR, FORMS)}
+PERF = [  # the same for Perfectionnement
+    (2, "فَضْلًا عَنْ", w("فَضْلًا عَن[ْ\u0650]")), (2, "لَا سِيَّمَا", w("لَا سِيَّمَا")), (3, "كَادَ", w("كَاد[َُ]?[^ ]*|كِدْتُ?[^ ]*|[أتين]َكَاد[^ ]*|[أتين]َكَدْ")), (3, "قَدْ + present", w("قَدْ [أتين][َُ][^ ]*")),
+    (4, "مِنْ ثَمَّ", w("مِنْ ثَمَّ")), (5, "مَا لَبِثَ", w("مَا لَبِث[^ ]*")), (6, "إِنَّمَا", w("إِنَّمَا")), (6, "سِوَى", w("سِوَى")), (6, "مَا عَدَا", w("مَا عَدَا")), (10, "تَمَّ + noun of the verb", w("تَمَّ(?:تْ|تِ)? [^ ]+")),
+    (10, "قَامَ بِـ", w("(?:قَامَ?|قُمْ|[أتين]َقُوم)[^ ]* بِ[^ ]+")), (10, "بِنَاءً عَلَى", w("بِنَاءً عَلَى")), (11, "لَوْلَا", w("لَوْلَا[^ ]*")), (13, "كَمْ مِنْ", w("كَمْ مِنْ")), (13, "طَالَمَا, قَلَّمَا", w("طَالَمَا|قَلَّمَا")), (13, "رُبَّ", w("رُبَّ")),
+    (7, "لَعَلَّ", w("لَعَلَّ[^ ]*")), (7, "يَا لَهَا مِنْ", w("يَا لَ[^ ]+ مِنْ")), (19, "إِنَّ … لَـ", w("إِنَّ[^ ]*(?: [^ ]+)? لَ(?!ا|كَ |ك |هُ|نَا|يْس|مْ|نْ|دَى)[^ ]+")), (20, "cause in -an + preposition", w("(?:خَوْفًا|أَمَلًا|رَغْبَةً|طَلَبًا|احْتِرَامًا|هَرَبًا|ظَنًّا|حُبًّا|إِيمَانًا) (?:مِن|فِي|لِ|بِ)[^ ]*")),
+    (23, "adjective + its noun", w("(?:طَيِّب|طَوِيل|سَلِيم|خَفِيف|سَرِيع|وَاسِع|كَثِير|قَلِيل|أَسْمَر)(?:َة)?[َُِ] ال[^ ]+")), (25, "أَلَّا", w("أَلَّا")), (26, "كُلُّ مَا, كُلُّ مَنْ", w("كُلّ[َُِ]? م[َ][ان]ْ?")), (27, "شِبْه, لَا glued, مُتَعَدِّد", w("شِبْه[َُِ]?|اللَّا[^ت][^ ]*|مُتَعَدِّد[^ ]*")),
+    (29, "ذُو, ذَات, ذَوِي", w("ذُو|ذَوِي|ذَاتُ [^ ]+")), (29, "شَرِيطَةَ أَنْ", w("(?:شَرِيطَةَ|بِشَرْطِ) أَ[^ ]*")), (33, "اضْطُرَّ", w("اضْطُرّ[^ ]*")), (36, "يُرْجَى + noun, لَا يَجُوز", w("يَجُوزُ?|يُرْجَى إ[^ ]+")), (36, "وَإِنْ, حَتَّى وَلَوْ", w("حَتَّى وَلَوْ")),
+    (38, "خَيْرُ + noun", w("خَيْرُ [^ ]+")), (40, "feminine plural", w("(?:هُنَّ|كُنَّ|[^ ]+هُنَّ|[تي][َُ][^ ]*[^ي ]ْنَ)")), (43, "مَا إِنْ", w("مَا إِنْ")), (43, "سُرْعَانَ مَا", w("سُرْعَانَ")), (43, "لَيْتَ", w("لَيْت[^ ]*")), (43, "كَيْلَا", w("كَيْلَا")), (45, "لَمْ أَكَدْ", w("لَمْ [أتين]َكَد[ْ\u0650]")), (46, "ظَلَّ", w("ظَلَّ[^ ]*|ظَلِل[^ ]*|[أتين]َظَلّ[^ ]*")),
+    (47, "حَتَّى إِنَّ", w("حَتَّى إِنَّ[^ ]*")), (48, "يُرْوَى", w("يُرْوَى")), (48, "sixth form that pretends", w("[أتين]?َ?تَ?َ?(?:ظَاهَر|جَاهَل|مَارَض|نَاسَى)[^ ]*")), (50, "مَا لَمْ", w("مَا لَمْ (?:يَكُن|تَكُن)[^ ]*")), (50, "إِلَّا إِذَا", w("إِلَّا إِذَا")), (50, "مَا دَامَ", w("مَا دَام[^ ]*")),
+    (52, "بَيْدَ أَنَّ", w("بَيْدَ")), (52, "عِلَاوَةً عَلَى", w("عِلَاوَةً")), (52, "فِي حِين", w("فِي حِينِ?")), (52, "لِذَا", w("لِذَا")), (57, "اقْتَصَرَ عَلَى, يُنْسَب إِلَى", w("[^ ]*قْتَصِرْ?[^ ]*|يُنْسَبُ? إِلَ[^ ]+")), (59, "أَوْشَكَ, عَلَى وَشْكِ, هَمَّ بِـ", w("أَوْشَك[^ ]*|وَشْكِ?|هَمَ[ّم][^ ]* بِ[^ ]+")),
+    (60, "مَا مِنْ", w("مَا مِنْ")), (61, "اللَّوَاتِي", w("اللَّوَاتِي")), (61, "بَاتَ", w("بَات[َُ]?ت?ْ?")), (62, "سَبَقَ أَنْ", w("سَبَقَ أَنْ")), (66, "إِيَّا", w("إِيَّا[^ ]*")), (66, "عَسَى", w("عَسَى")), (68, "نَظَرًا إِلَى أَنَّ, حَيْثُ إِنَّ", w("نَظَرًا إِلَى|حَيْثُ إِنَّ[^ ]*")),
+]
+TABLE = {"foundation": (GRAMMAR, FORMS), "perfectionnement": (PERF, ())}
+BEFORE = {"foundation": (), "perfectionnement": ("foundation",)}
+NAME = {"foundation": "Fondamenti"}
 
 ORDINALS = ["", "الأَوَّل", "الثَّانِي", "الثَّالِث", "الرَّابِع", "الخَامِس", "السَّادِس", "السَّابِع", "الثَّامِن", "التَّاسِع", "العَاشِر", "الحَادِي"]
 TENS = ["", "", "العِشْرُون", "الثَّلَاثُون", "الأَرْبَعُون", "الخَمْسُون", "السِّتُّون", "السَّبْعُون", "الثَّمَانُون", "التِّسْعُون"]
@@ -81,8 +95,25 @@ def blocks(text):
         assert m, f"header not understood: {part[:90]}"
         field = dict(re.findall(r"(?m)^- (\w[\w -]*): (.*)$", part))
         out[int(m[1])] = {"level": m[2], "revision": m[3] == "revision", "lines": int(m[4]), "count": int(m[5]), "title": m[6], "numeral": (re.findall("«([^«»]*)»", field.get("Numeral", "")) or [""])[0],
-                          "voices": field.get("Voices", ""), "dialogue": re.findall("«([^«»]*)»", field.get("Dialogue", "")),
-                          "last": (re.findall("«([^«»]*)»", field.get("Last line", "")) or [""])[0], "all": "\n".join(v for k, v in field.items() if k not in ("Dialogue", "Last line", "Numeral"))}
+                          "voices": field.get("Voices", ""), "endings": field.get("Endings", "").startswith("all"), "dialogue": re.findall("«([^«»]*)»", field.get("Dialogue", "")),
+                          "last": (re.findall("«([^«»]*)»", field.get("Last line", "")) or [""])[0], "all": "\n".join(v for k, v in field.items() if k not in ("Dialogue", "Last line", "Numeral", "As printed"))}
+    return out
+
+
+def earlier(path):
+    """[(name, number, block)] of the courses before this one, from the plans beside it."""
+    return [(NAME[s], n, b) for s in BEFORE[path.stem] for n, b in blocks(path.with_name(f"{s}.md").read_text(encoding="utf-8")).items()]
+
+
+def endings(text, whole):
+    """In a text said with all its endings a word that has lost its own; in any other one -un or -in, which only those texts have."""
+    d, out = dictionary(), []
+    for word in ar.WORD.findall(text):
+        last = ar.units(word)[-1][2]
+        if whole and last == "" and ar.bare(word)[-1] not in "اىآوي":
+            out.append(f"this text is said with all its endings: {word} has none")
+        if not whole and last in ("un", "in") and word != "سَوَاءٌ" and d.fitting(word[:-1]):
+            out.append(f"-un and -in only in a text said with all its endings: {word}")
     return out
 
 
@@ -130,13 +161,25 @@ def learnt(b):
     return {h for s in b["dialogue"] for h in heads(s)} | heads(b["all"])
 
 
+def not_met(texts, met):
+    """The words of the exercises that no block has had yet; names apart."""
+    d = dictionary()
+    return [x for x in dict.fromkeys(x for s in texts for x in ar.WORD.findall(s))
+            if not ({ar.bare(headword(x)), *parts(x)} | {ar.bare(ar.dictionary_form(a)) for a in tr.fitting(d, x)}) & met and not tr.is_name(d, x)]
+
+
 def size(lines):
     return sum(len(WORD.findall(s)) for s in lines)
 
 
 def check_plan(path, first, last):
     d, plan = dictionary(), blocks(path.read_text(encoding="utf-8"))
-    met, words, before, rows, said, titles = set(), set(), 0, [], {}, {}
+    met, words, before, rows, said, titles, weeks, perf = set(), set(), 0, [], {}, {}, [], path.stem != "foundation"
+    for name, n, b in earlier(path):
+        words |= {headword(x) for s in b["dialogue"] for x in ar.WORD.findall(s)}
+        met |= learnt(b)
+        said |= {s: f"{name} {n}" for s in b["dialogue"]}
+        titles[b["title"]] = f"{name} {n}"
     for n in sorted(plan):
         b, bad = plan[n], []
         count = size(b["dialogue"])
@@ -146,7 +189,7 @@ def check_plan(path, first, last):
         if first <= n <= last:
             if (len(b["dialogue"]), count) != (b["lines"], b["count"]):
                 bad.append(f"the header says {b['lines']} lines, {b['count']} words: they are {len(b['dialogue'])}, {count}")
-            if not b["dialogue"] or not b["last"].startswith(b["dialogue"][-1] + " "):
+            if not b["dialogue"] or not b["last"].startswith((b["dialogue"][-1] + " ", b["dialogue"][-1].strip("“”") + " ")):
                 bad.append(f"the last line is not the dialogue's: {b['last']}")
             if b["numeral"].split(" (")[0].rsplit(" Ad-", 1)[0] != numeral(n):
                 bad.append(f"the numeral is {numeral(n)}")
@@ -158,21 +201,25 @@ def check_plan(path, first, last):
             for s in [b["title"], *b["dialogue"]]:
                 bad += [f"{x[1]}: {x[2]} | {s}" for x in dict.fromkeys(ar.arabic(d, s)) if x[0]]
                 bad += [f"no transliteration, {p} | {s}" for p in tr.said(d, s)[1]]
-            bad += [x for s in b["dialogue"] for x in early(n, s, TABLE[path.stem])]
+            bad += [x for s in b["dialogue"] for x in early(n, s, TABLE[path.stem]) + (endings(s, b["endings"]) if perf else [])]
             known = heads(b["all"])
             bad += [f"a new word the block does not name: {h}" for h in new if not ({ar.bare(h)} | near[h]) & (known | met)]
         aim, lo, hi, cap = target(path.stem, n, "ar")
         if not lo <= count <= hi or len(b["dialogue"]) > cap:
             bad.append(f"{len(b['dialogue'])} lines, {count} words: the curve asks {lo}-{hi}, at most {cap} lines")
         if not b["revision"]:
-            if count < before - 4:
+            if not perf and count < before - 4:
                 bad.append(f"{count} words: shorter than a lesson before ({before})")
             before = max(before, count)
+            weeks += [[]] * ((n + 6) // 7 - len(weeks))
+            weeks[-1] = weeks[-1] + [count]
             if b["title"] in titles:
                 bad.append(f"the title of lesson {titles[b['title']]}")
             titles[b["title"]] = n
+        elif perf and len(weeks) > 1 and sum(weeks[-1]) / len(weeks[-1]) < min(aim, sum(weeks[-2]) / len(weeks[-2])) - 3:  # a long week does not lift the curve
+            bad.append(f"the week's lessons have {sum(weeks[-1]) // len(weeks[-1])} words, those of the week before {sum(weeks[-2]) // len(weeks[-2])}")
         for s in b["dialogue"]:
-            if len(s.split()) > 3 and said.get(s, n) != n:
+            if (len(s.split()) > 3 or perf and s == b["dialogue"][-1]) and said.get(s, n) != n:
                 bad.append(f"already in lesson {said[s]}: {s}")
             said.setdefault(s, n)
         if first <= n <= last:
@@ -187,6 +234,7 @@ def check_plan(path, first, last):
 
 def check_lessons(path, files):
     plan, bad = blocks(path.read_text(encoding="utf-8")), 0
+    before = {h for _, _, b in earlier(path) for h in learnt(b)}
     for f in files:
         lesson = Path(f).read_text(encoding="utf-8")
         n = int(re.search(r"(?m)^== (\d+)", lesson)[1])
@@ -210,6 +258,9 @@ def check_lessons(path, files):
         if not letters or letters[1].split() != voices(b):
             found.append("voices: the plan asks " + " ".join(voices(b)))
         found += [f"too early, {x}" for part in ("ex1", "ex2") for s in items.get(part, []) for x in early(n, re.sub(r"[\[\]]", "", s), TABLE[path.stem])]
+        if before:  # Foundation has progression.py for this
+            texts = [re.sub(r"[\[\]]", "", s) for part in ("ex1", "ex2") for s in items.get(part, [])]
+            found += [f"a word of the exercises not met yet: {x}" for x in not_met(texts, before.union(*(learnt(plan[k]) for k in plan if k <= n)))]
         found += [f"\"{x}\": the app shows this as it stands; {x.split(':')[0]}.it:, or no line at all" for x in re.findall(r"(?m)^(?:sounds|notes|culture|aside):.*", lesson)]
         found += [f"a table of {x.count('|') - 1} columns breaks its words on the screen, 6 at most: {x[:60]}" for x in re.findall(r"(?m)(?:^[^|\n].*\n|^\n)(\|.*)", lesson) if x.count("|") > 7]
         for x in found:
@@ -251,6 +302,11 @@ def test():
     for n, s in ((5, "لَمْ أَكْتُبْ."), (10, "كَتَبْتُ رِسَالَة."), (30, "هُمَا يَكْتُبَان."), (40, "الرَّجُلُ الَّذِي يَكْتُب"), (9, "أُرِيد أَنْ أَكْتُبَ.")):
         assert early(n, s, TABLE["foundation"]), s
     assert not early(60, "لَمْ أَكْتُبْ. الرَّجُلُ الَّذِي كَتَبَ", TABLE["foundation"]) and not early(8, "كَانَ الجَوّ جَمِيلًا.", TABLE["foundation"])
+    assert not_met(["كَتَبْتُ رِسَالَة إِلَى مُحَمَّد."], heads("يَكْتُب إِلَى")) == ["رِسَالَة"], not_met(["كَتَبْتُ رِسَالَة إِلَى مُحَمَّد."], heads("يَكْتُب إِلَى"))
+    for n, s in ((1, "كَادَ يَنَام."), (5, "لَيْسَ لَدَيَّ سِوَى كِتَاب."), (20, "مَا إِنْ وَصَلَ"), (30, "النِّسَاء يَكْتُبْنَ.")):
+        assert early(n, s, TABLE["perfectionnement"]), s
+    assert not early(43, "كَادَ يَنَام، وَمَا إِنْ وَصَلَ حَتَّى نَامَ.", TABLE["perfectionnement"])
+    assert endings("كَتَبَ رِسَالَةٌ", False) and endings("كِتَابُ الوَلَد", True) and not endings("كِتَابُ الوَلَد", False)
     assert not [x for n in range(1, 101) for x in tr.said(dictionary(), numeral(n))[1]]
     print("ok")
 

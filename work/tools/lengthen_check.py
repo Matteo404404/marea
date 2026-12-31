@@ -34,11 +34,13 @@ CHINESE = {
 # language (0.69 against English in 2,600 translated examples of Wiktionary). Foundation: the six weeks of L'Arabe sans peine
 # (32, 38, 44, 53, 64, 61 words, work/ar/it/PLAN.md) up to lesson 42, then slowly up to a lesson 100 that takes about as long to say
 # as the Russian one: 138 words and 259 syllables there; ten of its lines put into Arabic have 0.89 of its words and 1.05 of its
-# syllables, and a late dialogue of the plan has 2.4 syllables a word, so 112 words. The other two courses: 0.7 of CURVE.
-# shortcut: Perfectionnement and Mastery are not measured, correct them when their plans are written.
+# syllables, and a late dialogue of the plan has 2.4 syllables a word, so 112 words. Perfectionnement: the texts of its plan, measured:
+# from 298 syllables a lesson in the first week up to 400 from the eighth (German levels off at 453, but there no line has to be read in another
+# script); plan_ar.py compares the means of the weeks. Mastery: 0.7 of CURVE.
+# shortcut: Mastery is not measured, correct it when its plan is written.
 ARABIC = {
     "foundation": [(1, 28), (4, 32), (11, 38), (18, 44), (25, 53), (32, 61), (42, 66), (60, 82), (80, 98), (100, 112)],
-    "perfectionnement": [(n, round(0.7 * w)) for n, w in CURVE["perfectionnement"]],
+    "perfectionnement": [(1, 118), (10, 128), (20, 138), (30, 146), (40, 153), (50, 160), (70, 166)],
     "mastery": [(n, round(0.7 * w)) for n, w in CURVE["mastery"]],
 }
 
@@ -60,7 +62,7 @@ assert target("perfectionnement", 45)[0] == 320 and target("foundation", 10)[3] 
 assert target("mastery", 1)[:3] == (340, 306, 459) and target("mastery", 60)[0] == 450
 assert target("foundation", 7, "zh")[0] == 44 and target("foundation", 100, "zh")[0] == 200 and target("mastery", 60, "zh")[0] == 400
 assert target("perfectionnement", 1, "zh")[:2] == (215, 194) and target("perfectionnement", 70, "zh")[0] == 320
-assert target("foundation", 11, "ar")[0] == 38 and target("perfectionnement", 1, "ar")[0] == 140
+assert target("foundation", 11, "ar")[0] == 38 and target("perfectionnement", 1, "ar")[0] == 118 and target("perfectionnement", 70, "ar")[0] == 166
 
 
 def parse(text):

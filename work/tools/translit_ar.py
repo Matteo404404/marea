@@ -139,7 +139,7 @@ def split(d, word):
             us[k + 1][2] = ""
             a = choose(d, ar.spell(us))
             break
-    pre = list(a.pre) if a else []
+    pre = [p for p in a.pre if p != "أَ"] if a else []  # أَتَظُنّ ataẓunn: one word
     if not a and (m := re.match("([وف]َ)?([بك][َِ])?(?=ال[^َُِْ])", ar.spell(us))):
         pre = [p for p in m.groups() if p]
     if and_apart(d, a, us):
@@ -241,7 +241,7 @@ def quoted(d, line, problems):
         if re.search(f"[{LATIN}]", inner) or letters_only in met or here:
             met.add(letters_only)
             return m[0]
-        if ar.SHOWN_WRONG.search(line[:m.start()]):
+        if ar.SHOWN_WRONG.search(line[:m.start()]) or ar.PRINTED.search(line[:m.start()]) and not set(inner) & set(ar.MARKS):
             return m[0]
         latin, wrong = said(d, inner, False)
         problems += wrong

@@ -38,11 +38,18 @@ NAMES = dict.fromkeys("""مِصْر مُتَنَبِّي قَاهِرَة إِس
     مَنَامَة إِمَارَات مَسْقَط نِزْوَى يَمَن سُودَان خُرْطُوم نِيل رُومَا بُنْدُقِيَّة صِقِلِّيَّة
     كَرِيم لَيْلَى سَمِير سَمِيرَة أَحْمَد مُحَمَّد عَلِيّ عُمَر خَالِد هِشَام طَارِق هُدَى عَائِشَة خَدِيجَة مَارْكُو لُوكَا
     يُوسُف مَرْيَم سَلْمَى سَامِي رِيم مَاجِد كِلْيُوبَاتْرَا حَسَن جُحَا يُونُس زِيَاد نَبِيل آدَم وَلِيد رَشِيد أَنَس أَيْمَن نَادِيَة لِينَا سَيْف مَيْثَاء سُعَاد هَانِي
-    طَرَابُلُس بُلَيْدَة لَنْدَن جِرْبَة""".split(), "")
+    طَرَابُلُس بُلَيْدَة لَنْدَن جِرْبَة
+    حُنَيْن حِيرَة صَلَالَة فَوَّاز سَعْد حَمَّادِي عَدْنَان زُهْرَة فَادِي نِزَار جِيبُوتِي مَازَارَا دِيل فَالُّو مَهْدِيَّة رُوزَا
+    فَطُّومَة تُورِينُو بُورْتَا بَالَاتْسُو تُوزَر إِدْرِيس صَوِيرَة عُلَا مَازِن دُبَيّ رِفْعَت بَاسِل تِلِمْسَان بَطُّوطَة مَالْدِيف دِلْهِي
+    فُولْغَا حِمْص بَابِل طَنْجَة يَاسَمِين غَدَامِس مُوسَى صَفَاقِس نِزْوَى سَنْدَوِيتْش سَنْدَوِيتْشَات كَاتْشَب رَنَا شَهْرَزَاد شَهْرَيَار بَلَرْم
+    بَالِيرْمُو حَوْقَل كَلْسَا كَاسَّارُو زِيزَا هَيْثَم نُورْمَان جِنْوَة أُوكِي رَنَا سَان فِيتَالِي بُولُونْيَا غِيرُوس بَارِي سَلْمَى
+    سَامِي شَاوِرْمَا نَابُولِي جِينَّارُو زِرْيَاب أَنْدَلُس قُرْطُبَة إِحْسَان بَادُوفَا مِيلَانِيزِي دَمَنْهُور بُرَيْدَة غَزَالَة سَارَة عِمَاد وَائِل
+    حَرِيصَا غَرْدَقَة آدَم خَلِيل لَاذِقِيَّة فَهْد عِمَاد شَنّ شَنٌّ طَبَقَةَ طَبَقَةُ حُنَيْنًا شَهْرَيَارُ""".split(), "")
 # Right, and in neither dictionary
 OK = {"أَلَمْ": "أَ + لَمْ: didn't", "أَلَيْسَ": "أَ + لَيْسَ: isn't", "أَلُو": "on the telephone", "أَهُوَ": "أَ + هُوَ", "أَهِيَ": "أَ + هِيَ",
       "أَسْمَاك": "plural of سَمَك (Wiktionary)", "حَلَوِيَّات": "sweets", "كُشَرِي": "the Egyptian dish",
       "إِلِكْتُرُونِيّ": "with the u that everybody says", "إِلِكْتُرُونِيَّة": "its feminine",
+      "أَلَنْ": "أَ + لَنْ: won't", "أَرَأَيْتِ": "did you see?", "أَرَأَيْتَ": "did you see?", "تَخُنِّي": "لَمْ تَخُنِّي: تَخُنْ + نِي", "لَوْلَاك": "if it were not for you", "وَلَوْلَاك": "the same", "لَوْلَايَ": "for me", "لَوْلَاهُ": "for him", "فَلْيُقَلْ": "let it be said", "عُرْضَ": "ضَرَبَ بِهِ عُرْضَ الحَائِط", "عُرْض": "the same", "المُقَابِلَة": "opposite, the flat opposite", "أَهٰذَا": "is this?", "ضَاحِكَات": "laughing, of women", "تَارِكَات": "leaving, of women", "جَارَاتِهِنَّ": "their neighbours", "ظَانِّين": "believing", "شَهْرَيَارُ": "a name with its ending", "عَايِز": "Egypt: I want", "بِدِّي": "Syria, Lebanon: I want", "بْغِيتْ": "Morocco: I want", "أَبِي": "my father; Kuwait: I want", "فَلْيَشْتَرِ": "let him buy: لَمْ يَشْتَرِ", "النُّورْمَانُ": "a name with its ending", "كَبِرَ": "to grow older, Hans Wehr", "كَبِرْتُ": "the same", "يَكْبَر": "the same", "يَخُنِّي": "لَمْ يَخُنِّي: يَخُنْ + نِي", "قُوَايَ": "my faculties", "يَقْرَؤُنَا": "he reads us", "تْرِي": "the auctioneers' tre", "قُطَيْطَات": "kittens, the small form of قِطَّة", "عِمَادِ": "a name with its ending",
       # words of one country, named as such in a note
       "دِلْوَقْتِي": "now, Egypt", "هَلَّأ": "now, Lebanon and Jordan", "دَابَا": "now, Morocco"}
 OK |= {f"{who}قْرَؤُ{it}": "he reads it: the hamza sits on و before a suffix (the dictionary writes يَقْرَأُهُ)" for who in ("أَ", "تَ", "يَ", "نَ") for it in ("هُ", "هَا", "هُمْ")}
@@ -254,6 +261,12 @@ def proclitics(letters):
             out.append((first, rest))
         if rest.startswith("ال") and len(rest) > 3:
             out.append((first + ("ال",), rest[2:]))
+        if rest[0] == "س" and len(rest) > 3 and rest[1] in "أتين":
+            out.append((first + ("س\u064e",), rest[1:]))  # سَيُسْتَعْمَل: AraMorph has few passives of the forms II–X
+        if rest[0] == "أ" and len(rest) > 3 and rest[1] in "أتين":
+            out.append((first + ("أ\u064e",), rest[1:]))  # أَتَظُنّ «do you think»
+        if rest[0] == "ل" and len(rest) > 3 and rest[1] in "أتين":
+            out.append((first + ("ل\u064e",), rest[1:]))  # إِنَّنِي لَأَخْسَر
         for prep in "بكل":
             if rest.startswith(prep) and len(rest) > 2:
                 sign = first + (prep + ("\u064e" if prep == "ك" else "\u0650"),)
@@ -343,9 +356,11 @@ class Dictionary:
                 if article and suffix:
                     continue
                 for voc, tags, pos, gender, gloss, lemma in self.wiki(stem):
-                    if article and tags & {"definite", "construct", "indefinite"} and tags & set(ENDS) | tags & {"definite"} and article or pre and pre[-1][0] in "بكلا" and pos not in ("noun", "adj", "name", "num", "pron"):
+                    if article and tags & {"definite", "construct", "indefinite"} and tags & set(ENDS) | tags & {"definite"} and article or pre and pre[-1][0] in "بكلا" and pre[-1] != "ل\u064e" and pos not in ("noun", "adj", "name", "num", "pron"):
                         continue
                     f, us = wiki_features(tags, pos, gender), tidy(units(voc))
+                    if pre[-1:] in (("س\u064e",), ("ل\u064e",), ("أ\u064e",)) and (f["pos"], f.get("asp"), f.get("mod")) != ("verb", "i", "i"):
+                        continue
                     if suffix:
                         # the ending is said before a suffix; the ى of a verb or a noun is an alif there (رَآهُ apart)
                         if f["pos"] == "verb" and tags & {"noun-from-verb", "participle"} or not (pos == "verb" or "construct" in tags) or us[-1][2] in ("", "an", "un", "in") and not long(us, len(us) - 1):
@@ -375,7 +390,7 @@ class Dictionary:
                         us = [*us[:-1], [*us[-1][:2], "an"], ["ا", False, ""]]
                     add([u for part in pre for u in units(part)] + us, lemma, "", -4.6, gloss, f, pre + own, "wiki")
             for word in (*NAMES, *OK):
-                if bare(word) == rest:
+                if bare(word) == rest and pre[-1:] not in (("س\u064e",), ("ل\u064e",), ("أ\u064e",)):
                     us = units(word)
                     us[0][1] = pre[-1:] in (("ال",), ("ل",)) and us[0][0] in SUN
                     add([u for part in pre for u in units(part)] + us, word, "", -2.5, "", {"pos": "noun_prop" if word in NAMES else "other"}, pre, "course")
@@ -864,6 +879,7 @@ def pron_findings(d, text, pron, sentence=True):
 
 # ---------------------------------------------------------------- the notes
 SHOWN_WRONG = re.compile(r"(?:\b(?:non|mai|no|né|errore|sbagliat[oaie]|invece di|anziché)\b|[*✗])[^«»|.;]{0,25}$", re.I)
+PRINTED = re.compile(r"(?:\bsenza (?:le )?vocali\b|- As printed:)[^«»]{0,40}(?:«[^«»]*)?$")  # a line shown as a newspaper prints it: it has no signs on purpose
 RUN = re.compile(rf"[{AR}]+(?:[ ،؛؟.!:…“”–-]+[{AR}]+)*(?:[؟!…”]|\.(?=[»”]| [{'A-ZĀĪŪʿṢṬḌḤŠṮḎ'}]))*")
 AFTER = re.compile(r"(?:»|\*+)?(?: \| | ?\(| ?[=:] ?| )(?:«|\*+)?([A-Za-zāīūḥṣḍṭẓṯḏẖšġʿĀĪŪḤṢḌṬẒṮḎŠĠ'’“][^|«»()*]*)")
 OURS_ONLY = re.compile("[āīūḥṣḍṭẓṯḏẖšġʿ]")
@@ -883,7 +899,7 @@ def notes(d, text):
         run = m[0]
         if "ـ" in run and all(re.search("^ـ|ـ$", w) for w in run.split() if "ـ" in w):
             continue  # ـُك, سَـ, عـ ـعـ ـع: a piece of a word, a letter's form
-        if SHOWN_WRONG.search(text[:m.start()].rstrip("«(")):
+        if SHOWN_WRONG.search(text[:m.start()].rstrip("«(")) or PRINTED.search(text[:m.start()]) and not set(run) & set(MARKS):
             continue
         yield from arabic(d, run, True)
         if k and (link := text[runs[k - 1].end():m.start()]) and PLURAL.match(link):
@@ -948,9 +964,19 @@ def table_plurals(d, line, columns):
             yield from plural(d, *(r[0] for r in runs))
 
 
+NOT_SAID = ("an ending that nothing asks for", "the last vowel of the suffix is not said", "if it is the past")
+
+
+def whole(text):
+    """Is this text said with all its endings (Fondamenti 95, one lesson in seven of the second course)? Then -un and -in come back in it."""
+    return len(re.findall(rf"[ٌٍ]{SHADDA}?(?![{AR}])", text)) > 3
+
+
 def findings(d, text):
     """(line number, certain, words, why)"""
     columns = None
+    dialogue = re.search(r"(?ms)^dialogue:\n(.*?)(?=^[a-z][\w.]*:|\Z)", text)
+    said_whole = range(text.count("\n", 0, dialogue.start(1)) + 1, text.count("\n", 0, dialogue.end(1)) + 1) if dialogue and whole("\n".join(re.findall("(?m)^- .*", dialogue[1]))) else ()
     for n, s, pron, is_sentence in pieces(text):
         if is_sentence:
             found = [*arabic(d, s), *(pron_findings(d, s, pron) if pron else ())]
@@ -965,7 +991,8 @@ def findings(d, text):
             else:
                 columns = None
         for x in dict.fromkeys(found):
-            yield n, *x
+            if x[0] or not x[2].startswith(NOT_SAID) or not (n in said_whole or s.startswith("- Dialogue: ") and whole(s)):
+                yield n, *x
 
 
 # ---------------------------------------------------------------- levels, and a word's entry
