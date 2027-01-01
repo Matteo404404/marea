@@ -348,3 +348,11 @@ Tick each one before you finish a lesson.
 - A table of verb forms gives for each sense a real verb that has that sense: «اسْتَيْقَظَ» (svegliarsi) is no example of "chiedere", nor «تَكَلَّمَ» of "diventare a poco a poco" (087, 091).
 - Names in Italian text are plain, without the signs of the transliteration: al-Jahiz, Ibn Battuta (088).
 - «صَدَقَ» is telling the truth, «صَدَّقَ» believing: read the verb of a maxim with its preposition before translating it (090).
+
+## Rules added after week 14
+
+- Read `voices:` before translating a name-calling or an address: an adjective in the masculine speaks of a man, whoever hears it («مِسْكِين» of the man who answers "yes" is "Poveretto", never "Poverina") (092).
+- A word with two readings is settled by its sentence: «فِي المَشْهَد ثَانِيَة» is "there is a second in the scene", not "in the second scene"; «المُحَامِي» is a lawyer, not a notary (098).
+- A note that says who proposes, refuses or serves is checked against the line: the officer offered «سَفَر», the mother-in-law (not the wife) beamed and served (092, 095).
+- An ex2 bracket never stands round part of a word («لِ[سَمَر]», «بِ[طَرَب]»), and no sentence of an exercise is reused in the exercises of another lesson (092, 095).
+- An "as printed" note stands in every lesson whose block has the field: four of six lessons had none (093, 094, 096, 097).
