@@ -872,16 +872,9 @@ impl App {
                                 crate::script::label(ui, RichText::new(crate::script::shown(&text)).size(19.0));
                                 continue;
                             }
-                            let dots = crate::practice::dots(&text);
                             let width = crate::practice::field_width(ui, &text);
                             crate::script::room(ui, width + 16.0);
-                            crate::keyboard::field(ui, &lang, &mut st.typed[b], ("blank", b), |t| {
-                                egui::TextEdit::singleline(t)
-                                    .hint_text(dots)
-                                    .desired_width(width)
-                                    .font(egui::FontId::proportional(18.0))
-                                    .margin(egui::Margin::symmetric(8, 4))
-                            });
+                            crate::keyboard::field(ui, &lang, &mut st.typed[b], ("blank", b), |t| crate::practice::blank_field(t, &text, width));
                             b += 1;
                         }
                     });

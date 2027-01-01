@@ -1488,15 +1488,8 @@ impl App {
                                     let answer = &mut s.answers[i][k];
                                     let width = crate::practice::field_width(ui, &text);
                                     crate::script::room(ui, width + 16.0);
-                                    let dots = crate::practice::dots(&text);
                                     ui.add_enabled_ui(!s.checked, |ui| {
-                                        crate::keyboard::field(ui, lang, answer, (i, k), |t| {
-                                            egui::TextEdit::singleline(t)
-                                                .hint_text(dots)
-                                                .desired_width(width)
-                                                .font(egui::FontId::proportional(18.0))
-                                                .margin(egui::Margin::symmetric(8, 4))
-                                        })
+                                        crate::keyboard::field(ui, lang, answer, (i, k), |t| crate::practice::blank_field(t, &text, width))
                                     });
                                     if s.checked {
                                         let c = compare_blank(answer, it, k);
