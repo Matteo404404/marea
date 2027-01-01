@@ -326,3 +326,11 @@ Tick each one before you finish a lesson.
 - «يَنْتَظِرُ الجَمِيع» with no subject named is "aspetta tutti", not "tutti aspettano": with a verb in "he" and a noun after it, ask who does it before writing the Italian (074).
 - The Italian of an object put at the head keeps the experiment visible when the text is about the order: «الكَعْكَةَ أَكَلْتُ» is "la torta ho mangiato", without "io" (072).
 - «هُمْ» is for three or more, «هُمَا» for two (072). Count the words when a note counts them: «مَنْ يَسْأَل؟» is two (074).
+
+## Rules added after week 12
+
+- A word the plan uses with two senses keeps the sense of the scene, checked in every Italian line and note: in verse «بَيْت» is "il verso" and «حَتَّى السَّاعَة» after a silence is "perfino l'orologio" (084, "Ho una casa"); a «كِتَاب» in a pocket is "una lettera", as the block says (081).
+- A transliterated or technical word of the text stays in the Italian line: a foot, a metre or a hand is never paraphrased into "un passo che torna" (079: «مُسْتَفْعِلُنْ», «رَجَز», the camels were all gone).
+- Patterns, counts and rules of a craft are copied from the block's Grammar field, then checked against it: mustafʿilun is — — ᴗ —, metres count feet per half-line, ة in pause is still read -a (079, 080, 084).
+- "To check with a source" never appears in a note: it is a remark for the coordinator (082, 083).
+- A blank that any verb would fill is no blank on the step: «طَبَخَتِ», «يَقْرَأُ», «تَحْمِلُ» practise nothing (078, 079, 080, 081).
