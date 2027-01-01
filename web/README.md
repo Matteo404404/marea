@@ -22,6 +22,12 @@ An Android phone on a USB cable, with USB debugging on, can try it all without
 publishing it: `adb reverse tcp:8787 tcp:8787`, then http://localhost:8787 in
 its Chrome.
 
+## Publish
+
+`.github/workflows/phone.yml` builds the site and puts it on GitHub Pages. It
+runs by hand only, from `main`, once Pages is on with "GitHub Actions" as its
+source. The address would be https://matteo404404.github.io/marea/
+
 ## What is different from the computer's app
 
 | | Computer | Phone |
