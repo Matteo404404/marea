@@ -151,8 +151,15 @@ window.marea = {
 
   started(error) {
     const splash = document.getElementById("splash");
-    if (error) splash.textContent = `Marea: ${error}`;
-    else splash.remove();
+    if (error) {
+      splash.textContent = `Marea: ${error}`;
+      return;
+    }
+    splash.remove();
+    // Where eframe takes in what is typed: an exercise must not be corrected by the phone.
+    const input = document.querySelector("#app input");
+    for (const a of ["autocomplete", "autocorrect", "autocapitalize"]) input?.setAttribute(a, "off");
+    input?.setAttribute("spellcheck", "false");
   },
 };
 

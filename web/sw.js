@@ -1,7 +1,7 @@
 // Makes the app work offline: the app itself is kept at the first visit, a
 // language's texts when they are first read. web/build.py writes the version
-// and the list; a new version takes the place of the old one whole, at the
-// next start, with the texts of the languages already read.
+// and the list; a new version is fetched whole beside the old one, with the
+// texts of the languages already read, and is used from the next start.
 const VERSION = "@VERSION@";
 const SHELL = ["./", "app.js", "app_bg.wasm", "marea.js", "index.json", "manifest.webmanifest", "icon-180.png", "icon-192.png", "icon-512.png"];
 const CACHE = `marea-${VERSION}`;
@@ -28,6 +28,8 @@ async function install() {
   const kept = await Promise.all([...SHELL, ...new Set(texts)].map((u) => keep(cache, new Request(u, { cache: "reload" }))));
   // Half a version would not start offline: the old one stays, and this one is tried again.
   if (!kept.every((r) => r.ok)) throw new Error("a file is missing");
+  // The app already on screen has all it needs in memory: no wait for it to close.
+  await skipWaiting();
 }
 
 async function activate() {

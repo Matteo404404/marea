@@ -242,6 +242,8 @@ A colourless enamel-and-ink chrome; the course's line colour is the only accent,
 
 A fixed left station wall (232px; 72px icon-only below 820px of window width) and a scrolling central column. Content is centred at a maximum page width with a 22px gutter each side, never narrower than 320px. Home stacks full-width panels with 16px between them: the 52px line band, the hero panel, the path card with its rail, the study calendar, the languages card. Cards pad 20px; the hero pads 28px sides, 36px top (room for its 12px enamel header), 24px bottom; tinted notice panels pad 16px. Base item spacing is 8px; button padding 14×7px; interactive height 32px, buttons 36px. The lesson session replaces the page with a top bar, the 10-station stepper, the step's content and a bottom bar of Back / Next.
 
+On a phone (the web version, below 560px of page width) the station wall becomes two bars: above, the course switcher and the settings; below, five tabs of an icon and a 12px word (Home, Today, Review, Courses, The book). A lesson hides both bars, and hides its own header and footer too while the phone's keyboard is open. One column, 8px from the edges; cards pad 14px; what stood side by side goes one under the other, and a table too wide for the page becomes rows, each cell under its column's name. Buttons are at least 40px high, icon buttons 40×40px.
+
 ## Elevation & Depth
 
 Flat. Panels sit on the ground by tone (white enamel on warm grey) and a 1px hairline. Shadows appear only on things that float above the page: windows (`0 2px 18px rgba(0,0,0,0.094)`), popups and menus (`0 2px 12px rgba(0,0,0,0.078)`), and the toast (`0 4px 16px rgba(0,0,0,0.196)`). Pressed controls sink by one pixel instead of lifting.

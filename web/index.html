@@ -12,8 +12,12 @@
     <link rel="icon" href="icon-192.png" />
     <link rel="apple-touch-icon" href="icon-180.png" />
     <style>
-      :root { color-scheme: light dark; --edge: light-dark(#e8e6e1, #0c0c0c); }
-      html, body { margin: 0; height: 100%; overflow: hidden; overscroll-behavior: none; background: var(--edge); }
+      :root { color-scheme: light dark; }
+      html, body {
+        margin: 0; height: 100%; overflow: hidden; overscroll-behavior: none; background: #e8e6e1;
+        -webkit-user-select: none; user-select: none; -webkit-touch-callout: none;
+      }
+      @media (prefers-color-scheme: dark) { html, body { background: #0c0c0c; } }
       /* Clear of the notch and of the home bar. */
       #app {
         position: fixed; left: 0; top: 0; width: 100%; height: 100%; box-sizing: border-box;

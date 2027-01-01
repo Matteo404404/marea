@@ -11,6 +11,7 @@ use crate::i18n::{in_sentence, plural, tr, trf};
 use crate::model::{Course, LANGS, Level, Stage, lang_color, lang_name};
 use crate::session::{ReviewState, Seq, Session};
 use crate::store::{self, Saved, day_key, today};
+#[cfg_attr(target_arch = "wasm32", allow(unused_imports))]
 use crate::theme::{
     self, ACCENT, ACCENT_SOFT, BAD, GOOD, GOOD_SOFT, INK, LINE, MUTED, NAV, NAV_MUTED, NAV_TEXT, WARN, WARN_SOFT, bold,
     caps, medium, muted,
@@ -2121,6 +2122,7 @@ impl App {
                     )
                     .changed();
             });
+            #[cfg(not(target_arch = "wasm32"))]
             row(ui, tr("Recordings vs voice"), "", &mut |ui| {
                 changed |= ui
                     .checkbox(

@@ -213,11 +213,14 @@ impl App {
             ui.horizontal_wrapped(|ui| {
                 for l in LANGS.iter().filter(|l| self.courses.iter().any(|c| c.lang == l.code)) {
                     let name = lang_name(l.code, &base);
-                    if self.voices.ready(l.code) {
-                        theme::pill(ui, &name, GOOD(), GOOD_SOFT());
+                    let (text, fg, bg) = if self.voices.ready(l.code) {
+                        (name, GOOD(), GOOD_SOFT())
                     } else {
-                        theme::pill(ui, &trf("{0}: no voice", &[&name]), BAD(), theme::soft(BAD()));
-                    }
+                        (trf("{0}: no voice", &[&name]), BAD(), theme::soft(BAD()))
+                    };
+                    let wide = theme::text_width(ui, text.as_str());
+                    crate::script::room(ui, wide + 24.0);
+                    theme::pill(ui, &text, fg, bg);
                 }
             });
         });
@@ -239,13 +242,21 @@ impl App {
                     let ctx = ui.ctx().clone();
                     spawn_local(async move {
                         if let Ok(text) = choose().await {
-                            let read = Saved::parse(&text.as_string().unwrap_or_default());
-                            state(|s| s.chosen = Some(read.map(Box::new).map_err(|e| e.to_string())));
+                            let text = text.as_string().unwrap_or_default();
+                            // Any other JSON would read as an empty progress: only ours has lessons.
+                            let read = match Saved::parse(&text) {
+                                Ok(_) if !text.contains("\"lessons\"") => Err("lessons?".to_string()),
+                                read => read.map(Box::new).map_err(|e| e.to_string()),
+                            };
+                            state(|s| s.chosen = Some(read));
                             ctx.request_repaint();
                         }
                     });
                 }
             });
+            for p in &self.problems {
+                crate::script::label(ui, egui::RichText::new(p).color(BAD()));
+            }
             let Some(chosen) = state(|s| s.chosen.take()) else { return };
             match chosen {
                 Err(e) => self.say(trf("This is not a progress file ({0}).", &[&e])),

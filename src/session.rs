@@ -1358,7 +1358,7 @@ impl App {
         lit: Option<usize>,
     ) -> Option<(usize, bool)> {
         let base = self.base();
-        if !lesson.dialogue.is_empty() && refs.iter().any(|r| !r.is_empty()) {
+        if !theme::phone() && !lesson.dialogue.is_empty() && refs.iter().any(|r| !r.is_empty()) {
             crate::script::label(ui, muted(tr("Point at a note to light up its line in the dialogue; click to keep it lit.")).size(13.5));
         }
         if recap {

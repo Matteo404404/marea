@@ -206,7 +206,10 @@ pub fn field(
     } else {
         build(text).id(id).show(ui)
     };
-    if out.response.changed() && matches!(lang, "ru" | "ar") {
+    // A phone's keyboard may hold a word open while it is typed, and changes it
+    // itself until it gives it: converted only then, or when the field is left.
+    let held = ui.input(|i| i.events.iter().any(|e| matches!(e, egui::Event::Ime(egui::ImeEvent::Preedit { text, .. }) if !text.is_empty())));
+    if (out.response.changed() && !held || out.response.lost_focus()) && matches!(lang, "ru" | "ar") {
         // Convert what is left of the cursor, so the cursor stays after it.
         let len = text.chars().count();
         let at = out.cursor_range.map_or(len, |r| r.primary.index.0.min(len));
@@ -330,13 +333,20 @@ pub fn bar(ui: &mut egui::Ui, lang: &str) {
         return;
     }
     let ctx = ui.ctx().clone();
+    // A phone has a keyboard on screen already, and another over it would leave no room.
+    let phone = crate::theme::phone();
+    if phone && let (Some(hint), "ru" | "ar") = (layout_hint(lang), lang) {
+        crate::script::label(ui, crate::theme::muted(tr("With your usual keyboard, write the sounds: they become the letters of the language. Or add its keyboard in the phone's settings.")).size(13.0));
+        crate::script::label(ui, crate::theme::muted(hint).size(13.0));
+        return;
+    }
     if system_lang() == Some(lang) {
         crate::script::label(ui, crate::theme::muted(tr("Your keyboard is set to this language: type directly.")).size(13.0));
         return;
     }
     // Open by itself for another script; a click on its key keeps the choice.
     let open_id = egui::Id::new(("keyboard-open", lang));
-    let mut open = ctx.data(|d| d.get_temp::<bool>(open_id)).unwrap_or(matches!(lang, "ru" | "ar"));
+    let mut open = ctx.data(|d| d.get_temp::<bool>(open_id)).unwrap_or(!phone && matches!(lang, "ru" | "ar"));
     let shift_id = egui::Id::new("keyboard-shift");
     let shift = ctx.data(|d| d.get_temp::<bool>(shift_id).unwrap_or(false)) || ui.input(|i| i.modifiers.shift);
     let case = |s: &str| if shift { s.to_uppercase() } else { s.to_string() };
@@ -349,6 +359,9 @@ pub fn bar(ui: &mut egui::Ui, lang: &str) {
                 type_key(&ctx, case(k));
                 typed = true;
             }
+        }
+        if phone {
+            return;
         }
         ui.add_space(8.0);
         let label = if open { tr("Hide the keyboard") } else { tr("Keyboard on screen") };

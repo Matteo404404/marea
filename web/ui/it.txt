@@ -1,4 +1,4 @@
-# The phone version's texts in Italian, as in content/ui/it.txt (src/web.rs, src/web_audio.rs).
+# The phone version's texts in Italian, as in content/ui/it.txt (src/web.rs, src/web_audio.rs, the phone in src/keyboard.rs).
 
 Fetching the lessons…
 Scarico le lezioni…
@@ -44,3 +44,6 @@ Questo telefono non ha una voce per {0}: aggiungila nelle impostazioni, poi riap
 
 The phone's voice did not speak ({0}).
 La voce del telefono non ha parlato ({0}).
+
+With your usual keyboard, write the sounds: they become the letters of the language. Or add its keyboard in the phone's settings.
+Con la tua tastiera di sempre, scrivi i suoni: diventano le lettere della lingua. Oppure aggiungi la sua tastiera nelle impostazioni del telefono.

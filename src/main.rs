@@ -1,6 +1,9 @@
 // No console window behind the app on Windows (debug builds keep it for messages).
 #![cfg_attr(all(windows, not(debug_assertions)), windows_subsystem = "windows")]
 
+// The phone version leaves out what only a computer does (the checks of `--check`, recordings).
+#![cfg_attr(target_arch = "wasm32", allow(dead_code))]
+
 mod app;
 mod appendix;
 mod arabic;
