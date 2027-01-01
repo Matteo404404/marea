@@ -119,9 +119,11 @@ characters or in pinyin. Modern standard Arabic for Italian speakers has
 Foundation complete since v1.22.1 (100 lessons from A1 to B2, every inner vowel
 written, the transliteration of every sentence, translations and notes in
 Italian, an introduction, and an appendix with the grammar, an index, the words
-and the expressions) and, since v1.22.2, Perfectionnement complete (70 lessons
+and the expressions), since v1.22.2 Perfectionnement complete (70 lessons
 from B2 to C1, eight of them read out with every ending, and an appendix with
-the grammar, an index and the expressions); an answer may be typed in Arabic
+the grammar, an index and the expressions) and, since v1.23.0, Mastery complete
+(100 lessons from C1 to C2 with open tasks, and an appendix with style and
+grammar, an index and the expressions); an answer may be typed in Arabic
 letters or with Latin keys. French of
 France for Spanish speakers has Foundation complete (100 lessons with
 translations and notes in Spanish, figured pronunciation respelled for Spanish

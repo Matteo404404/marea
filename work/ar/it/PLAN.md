@@ -87,3 +87,9 @@ The 100 lessons are done, read and corrected by the coordinator, and merged (202
 ## Perfectionnement (to v1.22.2)
 
 Setup C (Opus): work/ar/it/setup-c-prompt.md. Then the weeks by the guard (stage `ar-it perfectionnement`), read by the coordinator like Foundation's; merge, Italian book, release.
+
+Done and released 2026-12-31 (v1.22.2).
+
+## Mastery (to v1.23.0)
+
+Setup, weeks, reading, merge and book as above (plan work/ar/it/mastery.md; prompt of the book work/ar/it/book-prompt-mastery.md), then the cohesion audit of the three courses (work/ar/it/cohesion-prompt.md, result work/ar/it/cohesion-audit.md). Done and released 2027-01-01 (v1.23.0).

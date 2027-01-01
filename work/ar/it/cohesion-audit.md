@@ -1,6 +1,6 @@
 # Audit di coerenza dei tre corsi di arabo (2027-01-01)
 
-**Stato: nessuna correzione è stata applicata.** L'auto mode ha bloccato lo script che modificava lezioni e libro ("Unauthorized Access"). Le righe sotto sono proposte: ogni "vecchio" è testo letto nel file.
+**Stato: applicato il 2027-01-01 dal coordinatore, con il sì dell'utente**, tranne il plurale di «مَوْعِد» (mawāʿid è corretto anche lui) e Giufà/Giuha. Tre differenze: in M/037 «بِشَرْطِ أَنْ» rimanda a Perfezionamento 50, che lo spiega, invece di perdere la parentesi; "forma breve" sostituisce anche "presente accorciato" nelle altre lezioni di Fondamenti (33, 35, 51, 53, 70, 71, 72, 81, 86, 87, 94, 95); "fine" è diventata "desinenza" anche in F/016, e al-Shafi'i e Riad sono corretti anche nel libro della Padronanza.
 
 Percorsi: F = work/ar/it/foundation, P = work/ar/it/perfectionnement, M = work/ar/it/mastery, libro F = content/ar/appendix-foundation.it.txt.
 

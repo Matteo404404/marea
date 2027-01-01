@@ -6,7 +6,15 @@ index (MEMORY.md is loaded automatically) and only the files named below.
 ## Where things stand
 
 - Repo: /home/plugga404/Documents/VS_files/personal/projects/marea (GitHub Matteo404404/marea, branch main).
-- Last release: **v1.22.3** (2026-12-31), the app only, asked by the user: a button in a row of words goes whole to the next line ("Try
+- Last release: **v1.23.0** (2027-01-01): Italian→Arabic complete. Mastery, 100 lessons written from scratch (plan
+  work/ar/it/mastery.md by Opus, Haiku per week, Sonnet review, every lesson read and corrected by the coordinator, the facts looked up),
+  the Italian book content/ar/appendix-mastery.it.txt by Opus (29 grammar chapters, 984 table rows, 241 index topics, 435 expressions, every
+  example checked by script against its lesson, read by the coordinator), and the Sonnet cohesion audit of the three courses
+  (work/ar/it/cohesion-audit.md), applied by the coordinator with the user's yes. Terms fixed by it: "forma breve" (never "accorciata"),
+  "desinenza", "possessivo" and "pronome attaccato" (never "suffisso"), «» for Arabic only; names Riad, Khartum, AlUla. Left as they are: the
+  plural mawāʿid of «مَوْعِد», Giufà/Giuha. Not compared: the present vowel of each verb across the lessons, tu/Lei. No native reader has
+  seen the Arabic, and nobody has checked its one voice by ear.
+- v1.22.3 (2026-12-31), the app only, asked by the user: a button in a row of words goes whole to the next line ("Try
   again" under a long sentence was one letter a line; root in Btn, src/theme.rs); every screen checked at five widths by the new test
   `every_screen_fits` (src/layout.rs), which found and now guards cut titles, answers, tables and overlapping controls; the first words are
   no longer lost (the sound device is woken and kept open, src/audio.rs; "Speak now" only when the microphone delivers, src/speech.rs).
@@ -47,14 +55,8 @@ index (MEMORY.md is loaded automatically) and only the files named below.
   script), and the Sonnet cohesion audit of the three courses (450 changes, work/de/it/cohesion-audit.md, with what is left open).
   Terms fixed by the audit: "prima / seconda posizione", "frase secondaria", "nome debole", "piuccheperfetto", names of tenses in «» in the
   notes, polite "Lei" with the capital only as a stand-alone pronoun. No native reader has seen the regional sentences of Mastery 50–54.
-- **Running: Italian→Arabic** (user, 2026-12-30: full auto to v1.23.0, then STOP). Plan, decisions and commands: work/ar/it/PLAN.md; setup in 3g.
-  Done: Foundation (v1.22.1), Perfectionnement (v1.22.2), and on main since 2027-01-01, not released yet: Mastery, 100 lessons written, read
-  and corrected, merged into content/ar/mastery-c1.txt and mastery-c2.txt, with its Italian book (29 chapters, 241 topics, 435 phrases), read
-  and corrected too; all tests pass. The runner is off (the guard timer is disabled and its stage file empty).
-  Open: the cohesion audit (work/ar/it/cohesion-audit.md) only proposes its corrections: auto mode blocked the auditor's edits, and the user
-  was asked for a yes on 2027-01-01. Without it nothing of that list is applied. Two proposals are to be left out (the plural of «مَوْعِد»,
-  Giufà/Giuha). After the yes: apply them, merge the three stages again, run work/tools checks and the tests, then the steps of a release to
-  v1.23.0 (README, this file, PLAN.md, tag).
+- **Nothing runs** (guard stage empty, marea-guard.timer disabled). STOP: a new pair only on the user's word.
+  Plan, decisions and commands of Italian→Arabic: work/ar/it/PLAN.md; setup in 3g. Of Italian→Chinese: work/zh/it/PLAN.md; setup in 3f.
 - v1.20.3 (2026-12-23): Italian→German Perfectionnement, 70 lessons and the Italian book (54 grammar chapters, 686 table rows, 153 index
   topics, 222 expressions).
 - v1.20.2 (2026-12-23): Italian→German Foundation, 100 lessons and the Italian book (41 grammar sections, 146 index topics, 1172 words,
@@ -63,7 +65,7 @@ index (MEMORY.md is loaded automatically) and only the files named below.
 - v1.20.1 (2026-12-22): LanguageTool on every published course (en, es, fr, nl, pt and the Italian, Spanish and English
   sides; it has no Vietnamese): about 25 faults corrected, among them the Dutch diminutive «rekeningetje», taught as «rekeninkje» in
   Foundation 47 and 49 (checked on woordenlijst.org). Before it, v1.20.0 (same day): Italian→Russian complete (see 3d).
-  Done pairs, 14 of 24: it→en, es→vi, it→nl, en→es, it→pt, es→fr, it→fr, it→es, en→fr, en→nl, en→vi, it→ru, it→de, it→zh.
+  Done pairs, 15 of 24 (the 24 were counted before Russian and Arabic): it→en, es→vi, it→nl, en→es, it→pt, es→fr, it→fr, it→es, en→fr, en→nl, en→vi, it→ru, it→de, it→zh, it→ar.
   Italian→German ran in marea-guard.service (guard stage "de-it <stage>" in ~/.config/marea-guard-stage). To run a stage: write it
   there, `systemctl --user enable --now marea-guard.timer`, `systemctl --user start --no-block marea-guard.service`; to pause:
   `systemctl --user disable --now marea-guard.timer`, `systemctl --user stop marea-guard.service` and an empty stage file. Notes on the two German Assimil books are
