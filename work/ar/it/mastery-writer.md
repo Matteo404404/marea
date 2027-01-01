@@ -338,3 +338,10 @@ Tick each one before you finish a lesson.
 - "Mai", "sempre", "è vietato" in a note need a check against the classics: «لَيْسَ» with a verb is good Arabic («لَسْتُ أَدْرِي») (078).
 - Endings in full belong to the verses and to the lessons printed in full; the prose around a verse keeps the course's rule, and so do the exercises (079–084, ten stray -u).
 - The sections of a revision are "1. Title (lezioni …)." with the full stop after the number, and the headers of its tables are in small letters (084).
+
+## Rules added after week 13
+
+- Follow every possessive to its owner when somebody speaks of himself as "your father": «أَقَلَّ صَبْرًا مِنْ أَبِيكَ» is "meno paziente di Suo padre", not "di Lei"; an order stays an order («أَرْسِلْ مَالًا» is "manda dei soldi", not "servono dei soldi") (086).
+- The Italian never gives back what the joke takes away: people without heads have no "visi" on which pain does not show (085).
+- The "today" column of a table of old formulas holds what one says today, never a second old formula or a word that only means "then" (091: «أَدَامَ» given as today's «أَطَالَ», «ثُمَّ» as today's «أَمَّا بَعْدُ»).
+- A grammar claim about a verb is read on that verb: «حَتَّى لَا» takes the form in -a, not the short one; «سَلَّمَ» and «رَدَّ» are two verbs; «كَنَبَ» of a dictionary joke is invented, «جَلَسَ» is the real one (085, 087).
