@@ -345,3 +345,6 @@ Tick each one before you finish a lesson.
 - The Italian never gives back what the joke takes away: people without heads have no "visi" on which pain does not show (085).
 - The "today" column of a table of old formulas holds what one says today, never a second old formula or a word that only means "then" (091: «أَدَامَ» given as today's «أَطَالَ», «ثُمَّ» as today's «أَمَّا بَعْدُ»).
 - A grammar claim about a verb is read on that verb: «حَتَّى لَا» takes the form in -a, not the short one; «سَلَّمَ» and «رَدَّ» are two verbs; «كَنَبَ» of a dictionary joke is invented, «جَلَسَ» is the real one (085, 087).
+- A table of verb forms gives for each sense a real verb that has that sense: «اسْتَيْقَظَ» (svegliarsi) is no example of "chiedere", nor «تَكَلَّمَ» of "diventare a poco a poco" (087, 091).
+- Names in Italian text are plain, without the signs of the transliteration: al-Jahiz, Ibn Battuta (088).
+- «صَدَقَ» is telling the truth, «صَدَّقَ» believing: read the verb of a maxim with its preposition before translating it (090).
