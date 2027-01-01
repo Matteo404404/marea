@@ -356,3 +356,6 @@ Tick each one before you finish a lesson.
 - A note that says who proposes, refuses or serves is checked against the line: the officer offered «سَفَر», the mother-in-law (not the wife) beamed and served (092, 095).
 - An ex2 bracket never stands round part of a word («لِ[سَمَر]», «بِ[طَرَب]»), and no sentence of an exercise is reused in the exercises of another lesson (092, 095).
 - An "as printed" note stands in every lesson whose block has the field: four of six lessons had none (093, 094, 096, 097).
+- A false friend works only if the Italian word fits the scene: a neighbour says "sana" of his daughter, never of his son (095).
+- A person is called by name in the notes only if the dialogue names them; otherwise "l'amica", "il narratore" (093).
+- A table of formulas gives the answer itself, not a description of it ("un augurio di salute"); words of a European language are in that language's own spelling: "bieb", "ħobż", not their sound (098).
