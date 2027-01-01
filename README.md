@@ -295,7 +295,10 @@ every lesson goes:
    a note lights the line it is about, found from the line it cites
    ("(sentence 3)") or the words it opens with; a click keeps it lit.
 6. Exercise 1: translate. Exercise 2: fill in the missing words (one dot per
-   letter; checked, accents forgiven with a warning). Mastery adds open tasks.
+   letter; checked word by word, accents forgiven with a warning). In the
+   Spanish courses a whole phrase is missing, as in the books: two or three
+   words in the first lessons, most of the sentence later; the other languages
+   still miss a word or two. Mastery adds open tasks.
    Above every answer field a row of the language's letters (é, ñ, ß…; shift for
    capitals; Vietnamese tone marks go on the vowel before the cursor) types what
    a plain keyboard lacks, and "Keyboard on screen" opens the country's whole

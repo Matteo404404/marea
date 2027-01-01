@@ -134,9 +134,13 @@ Order of introduction, as models (adapt to the language and the learner):
   Built from the dialogue's words in new combinations and from the previous
   two or three lessons.
 - Exercise 2: five items (four in lessons 1–2): the learner's sentence and
-  the target sentence with 1–3 blanks of one or two words, one dot per
-  letter. The blanks test the lesson's notes (a form just explained) and
-  sometimes one older point.
+  the target sentence, of which only a few words are printed; the rest is
+  one dot per letter. Measured on 2027-01-01 from the printed corrections
+  (the given words are dashes there): Lo Spagnolo leaves out a median of 2
+  words a sentence in its first third, 3 in the second, 5 in the last, and
+  the whole sentence in one of four. The phrase left out holds the lesson's
+  notes (a form just explained) and sometimes one older point. How ours are
+  made: work/tools/ex2-prompt.md.
 
 ### Cultural note
 
@@ -225,6 +229,9 @@ with work/tools/audit.py; the user was asked on 2026-12-02 whether to lengthen t
 - Grammar: no new basics; 1–3 constructions a lesson that the learner knows
   but uses badly, one explained in depth, the same point returning in 3–5
   notes with back references.
+- Exercise 2 leaves out a median of 6 words a sentence, about 89% of it, and
+  two sentences of three whole (Espagnol perfectionnement, 35 lessons, 167
+  sentences, measured on 2027-01-01).
 - Exercises: 5 + 5 (translate; fill in), 5–20 words a sentence; every seventh
   lesson or so a vocabulary review list of the last lessons instead.
 - Revision lessons: grammar only, two to five sections with tables and

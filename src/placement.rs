@@ -418,15 +418,15 @@ fn clean(tr: &str) -> String {
 
 /// Each missing word right, or right but for an accent (half), over the words.
 fn blank_score(item: &Item, typed: &[String]) -> f32 {
-    let blanks = item.blanks();
-    let sum: f32 = (0..blanks.len())
-        .map(|k| match compare_blank(typed.get(k).map_or("", String::as_str), item, k).verdict {
-            Verdict::Right => 1.0,
-            Verdict::Accents => 0.5,
-            Verdict::Wrong => 0.0,
-        })
-        .sum();
-    sum / blanks.len().max(1) as f32
+    let (mut got, mut all) = (0.0, 0);
+    for k in 0..item.blanks().len() {
+        let c = compare_blank(typed.get(k).map_or("", String::as_str), item, k);
+        let (right, words) = c.score();
+        let accents = c.words.iter().filter(|(_, w)| *w == Word::Accent).count();
+        got += (right as f32 - 0.5 * accents as f32).max(0.0);
+        all += words;
+    }
+    got / all.max(1) as f32
 }
 
 /// What to do more of when `skill` is the weakest.
@@ -873,7 +873,7 @@ impl App {
                                 continue;
                             }
                             let dots = crate::practice::dots(&text);
-                            let width = (length(&text) as f32 * 12.0 + 34.0).max(70.0);
+                            let width = crate::practice::field_width(ui, &text);
                             crate::script::room(ui, width + 16.0);
                             crate::keyboard::field(ui, &lang, &mut st.typed[b], ("blank", b), |t| {
                                 egui::TextEdit::singleline(t)
@@ -1321,6 +1321,9 @@ mod tests {
         assert_eq!(s(" Aquí ", "mismo."), 1.0);
         assert_eq!(s("aqui", "mismo"), 0.75, "a missing accent is half right");
         assert_eq!(s("alli", ""), 0.0);
+        let phrase = Item { text: "[Está aquí mismo], Ana.".into(), ..Default::default() };
+        let p = |typed: &str| blank_score(&phrase, &[typed.to_string()]);
+        assert_eq!((p("está aquí mismo"), p("esta aquí mismo"), p("está aquí"), p("está allí mismo")), (1.0, 2.5 / 3.0, 2.0 / 3.0, 2.0 / 3.0), "by the word");
         let d = |typed: &str| dictation_score(typed, &Item { text: "Está aquí mismo.".into(), ..Default::default() });
         assert_eq!((d("está aquí mismo"), d("Esta aqui mismo."), d("Está aquí")), (1.0, 0.5, 0.5 * 2.0 / 3.0));
         assert_eq!(clean("Ecco a lei (qui lei è). Una [bella] tazza ."), "Ecco a lei. Una bella tazza.");

@@ -1477,6 +1477,7 @@ impl App {
                         ui.vertical(|ui| {
                             ui.spacing_mut().item_spacing.y = 4.0;
                             crate::script::label(ui, muted(it.tr(&base)).size(15.0));
+                            let mut phrases = Vec::new();
                             crate::script::wrapped(ui, crate::script::rtl(&it.plain()), |ui| {
                                 let mut k = 0;
                                 for (text, blank) in it.parts() {
@@ -1485,7 +1486,7 @@ impl App {
                                         continue;
                                     }
                                     let answer = &mut s.answers[i][k];
-                                    let width = (crate::practice::length(&text) as f32 * 12.0 + 34.0).max(70.0);
+                                    let width = crate::practice::field_width(ui, &text);
                                     crate::script::room(ui, width + 16.0);
                                     let dots = crate::practice::dots(&text);
                                     ui.add_enabled_ui(!s.checked, |ui| {
@@ -1498,16 +1499,25 @@ impl App {
                                         })
                                     });
                                     if s.checked {
-                                        match compare_blank(answer, it, k).verdict {
+                                        let c = compare_blank(answer, it, k);
+                                        // A phrase is compared word by word under the sentence.
+                                        let right = if c.words.len() > 1 { "" } else { &text };
+                                        match c.verdict {
                                             Verdict::Right => theme::icon_label(ui, theme::Icon::Check, medium(""), 16.0, GOOD()),
-                                            Verdict::Accents => theme::icon_label(ui, theme::Icon::Check, medium(&text), 16.0, WARN())
+                                            Verdict::Accents => theme::icon_label(ui, theme::Icon::Check, medium(right), 16.0, WARN())
                                                 .on_hover_text(tr("Almost: check the accents")),
-                                            Verdict::Wrong => theme::icon_label(ui, theme::Icon::Close, medium(&text), 16.0, BAD()),
+                                            Verdict::Wrong => theme::icon_label(ui, theme::Icon::Close, medium(right), 16.0, BAD()),
                                         };
+                                        if c.words.len() > 1 && c.verdict != Verdict::Right {
+                                            phrases.push(c);
+                                        }
                                     }
                                     k += 1;
                                 }
                             });
+                            for c in &phrases {
+                                crate::practice::show_comparison(ui, c);
+                            }
                             if s.checked {
                                 ui.horizontal_top(|ui| {
                                     if can_play && theme::icon_ghost(ui, theme::Icon::Play, tr("Listen")).clicked() {
@@ -1531,8 +1541,9 @@ impl App {
                     for (i, it) in lesson.ex2.iter().enumerate() {
                         let typed = |k: usize| s.answers[i].get(k).map(|a| a.as_str()).unwrap_or("");
                         for k in 0..it.blanks().len() {
-                            total += 1;
-                            right += (compare_blank(typed(k), it, k).verdict != Verdict::Wrong) as u32;
+                            let (r, t) = compare_blank(typed(k), it, k).score();
+                            right += r;
+                            total += t;
                         }
                     }
                     s.score = (right, total);
@@ -2294,7 +2305,7 @@ mod tests {
         // their marks, accents and capitals.
         assert_eq!(
             lines_of("core-es", 1, "en"),
-            vec![vec![0, 1, 2], vec![1], vec![2], vec![2], vec![3], vec![5], vec![6], vec![8]]
+            vec![vec![0, 1, 2], vec![1], vec![2], vec![3], vec![5], vec![6], vec![8]]
         );
         // Dutch for Italians, lesson 2: "Hallo, hoi" names two lines; the
         // whole of "Ja, graag" (lesson 1) one; Alstublieft is in two.
