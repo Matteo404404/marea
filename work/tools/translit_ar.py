@@ -61,7 +61,7 @@ def is_name(d, word, near=("", "")):
         return True  # عَبْدُ الكَرِيم
     if any(re.fullmatch("بْن[\u064e-\u0650]?", x or "") for x in near):
         return True  # سَعْدُ بْنُ مَسْعُود, not بُنٌّ يَفُورُ
-    if ar.bare(word) == "كريم" and re.fullmatch("[وف]?الرجل|“", ar.bare(near[0]) or near[0] or ""):
+    if ar.bare(word) == "كريم" and re.fullmatch("[وف]?الرجل|مضيف|“", ar.bare(near[0]) or near[0] or ""):
         return False  # فَالرَّجُل كَرِيم: generous, not the Karīm of Fondamenti
     if ar.bare(word).endswith(("الكريم", "الأيمن", "السيف", "سندويتش", "سندويتشات", "كاتشب", "غيروس", "شاورما", "غرام", "غرامات", "فاكس", "أوكي", "زيرو", "تشيفرا", "بورو")):
         return False  # loans that a dictionary has as names; and يَا سَيِّدِي الكَرِيم: with the article it is «generous», not the man of Fondamenti 6
@@ -70,6 +70,8 @@ def is_name(d, word, near=("", "")):
         return any(re.fullmatch(pattern, ar.bare(x) or x) for pattern, x in (("" if m[1] else TITLES, near[0]), (beside, near[0]), (beside, near[1])) if pattern and x)
     if ar.bare(word) == "المغرب" and SUNSET.fullmatch(ar.bare(near[0])):
         return False
+    if re.fullmatch("([وفبل][َِ])?مِصْرَ?", word) or word.endswith("\u064bا") and not re.search("(سعيد|كريم)ا$", ar.bare(word)) and any(a.source == "course" and a.pos == "noun_prop" for a in d.fitting(word[:-2])):
+        return True  # فِي مِصْرَ, وَسَمِيرًا: NAMES has them without the ending
     found = d.fitting(word)
     called = d.fitting(re.sub("[\u064b-\u0650]$", "", word)) if re.fullmatch(TITLES, ar.bare(near[0])) else []  # يَا سَمِيرُ: NAMES has it without the ending
     if any(a.source == "course" and a.pos == "noun_prop" for a in found + called):
@@ -378,6 +380,10 @@ CASES["نَجْمَة وَاحِدَة. فِي نَجْمَة، يَا نَجْ�
 CASES["إِذَنْ “نَبِيل”: رَجُل نَبِيل."] = "Iḏan “Nabīl”: rajul nabīl."
 CASES["يَا وَلَدَيَّ، لَدَيَّ شَيْء وَلَدَيَّ وَقْت."] = "Yā waladayya, ladayya šay' wa ladayya waqt."
 CASES["سَعْدُ بْنُ مَسْعُودٍ قَالَ"] = "Saʿdu bnu Masʿūdin qāla"
+CASES["مُضِيف كَرِيم"] = "Muḍīf karīm"
+CASES["فِي مِصْرَ"] = "Fī Miṣra"
+CASES["أَنَا وَسَمِيرًا"] = "Anā wa Samīran"
+CASES["بِسِقْطِ اللِّوَى بَيْنَ الدَّخُولِ فَحَوْمَلِ"] = "Bi siqṭi l-Liwā bayna d-Daẖūli fa Ḥawmali"
 CASES["فَاعْصِرُوهُ"] = "Fa ʿṣirūhu"
 CASES["بُنٌّ يَفُورُ"] = "Bunnun yafūru"
 CASES["فَالرَّجُل كَرِيم"] = "Fa r-rajul karīm"

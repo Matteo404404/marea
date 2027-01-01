@@ -334,3 +334,7 @@ Tick each one before you finish a lesson.
 - Patterns, counts and rules of a craft are copied from the block's Grammar field, then checked against it: mustafʿilun is — — ᴗ —, metres count feet per half-line, ة in pause is still read -a (079, 080, 084).
 - "To check with a source" never appears in a note: it is a remark for the coordinator (082, 083).
 - A blank that any verb would fill is no blank on the step: «طَبَخَتِ», «يَقْرَأُ», «تَحْمِلُ» practise nothing (078, 079, 080, 081).
+- A model in verse is scanned foot by foot before it is kept: «لَا يَغْضَبُ» left the last foot of 081 a syllable short, and «لَيْسَ يَغْضَبُ» fills it.
+- "Mai", "sempre", "è vietato" in a note need a check against the classics: «لَيْسَ» with a verb is good Arabic («لَسْتُ أَدْرِي») (078).
+- Endings in full belong to the verses and to the lessons printed in full; the prose around a verse keeps the course's rule, and so do the exercises (079–084, ten stray -u).
+- The sections of a revision are "1. Title (lezioni …)." with the full stop after the number, and the headers of its tables are in small letters (084).
