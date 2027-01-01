@@ -18,6 +18,10 @@ computer's browser, the developer tools show it at a phone's size. A phone needs
 it on an `https` address: browsers give a plain `http` one neither the offline
 copy nor the installation.
 
+An Android phone on a USB cable, with USB debugging on, can try it all without
+publishing it: `adb reverse tcp:8787 tcp:8787`, then http://localhost:8787 in
+its Chrome.
+
 ## What is different from the computer's app
 
 | | Computer | Phone |
