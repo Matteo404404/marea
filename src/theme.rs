@@ -62,6 +62,30 @@ palette! {
     PENDING = (196, 192, 184), (90, 90, 90);
 }
 
+// A phone: one column, bars above and below in the place of the sidebar,
+// narrower margins. Set each frame from the page's width; a computer's window
+// keeps the sidebar however narrow it is.
+static PHONE: AtomicBool = AtomicBool::new(false);
+
+pub fn phone() -> bool {
+    PHONE.load(Ordering::Relaxed)
+}
+
+pub fn set_phone(width: f32) {
+    PHONE.store(cfg!(any(target_arch = "wasm32", test)) && width < 560.0, Ordering::Relaxed);
+}
+
+/// Controls a finger can hit: in the phone version, at every width.
+#[cfg(any(target_arch = "wasm32", test))]
+pub fn touch(ctx: &egui::Context) {
+    ctx.all_styles_mut(|style| {
+        // Not `interact_size`: it would also push apart rows of plain text.
+        style.spacing.button_padding.y = 11.0;
+        style.spacing.icon_width = 24.0;
+        style.spacing.icon_width_inner = 14.0;
+    });
+}
+
 /// Switches the palette; returns true when it changed (visuals must follow).
 pub fn set_dark(on: bool) -> bool {
     DARK.swap(on, Ordering::Relaxed) != on
@@ -384,7 +408,7 @@ pub fn card() -> egui::Frame {
         .fill(CARD())
         .stroke(Stroke::new(1.0, LINE()))
         .corner_radius(6)
-        .inner_margin(Margin::same(20))
+        .inner_margin(Margin::same(if phone() { 14 } else { 20 }))
 }
 
 pub fn tinted(fill: Color32) -> egui::Frame {
@@ -397,6 +421,13 @@ const GUTTER: f32 = 22.0;
 /// Lays out a screen's content as a centred column at most `max` wide.
 pub fn page<R>(ui: &mut Ui, max: f32, add: impl FnOnce(&mut Ui) -> R) -> R {
     let width = ui.available_width();
+    if phone() {
+        return ui.vertical(|ui| {
+            ui.set_width(width);
+            add(ui)
+        })
+        .inner;
+    }
     let content = (width - 2.0 * GUTTER).min(max).max(width.min(320.0));
     let pad = ((width - content) / 2.0 - ui.spacing().item_spacing.x).max(0.0);
     ui.horizontal_top(|ui| {
@@ -408,6 +439,26 @@ pub fn page<R>(ui: &mut Ui, max: f32, add: impl FnOnce(&mut Ui) -> R) -> R {
         .inner
     })
     .inner
+}
+
+/// A row of controls; on a phone, which has no room for one, a column.
+pub fn row<R>(ui: &mut Ui, add: impl FnOnce(&mut Ui) -> R) -> R {
+    if phone() { ui.vertical(add).inner } else { ui.horizontal(add).inner }
+}
+
+/// A sentence's number and its ▶, side by side; on a phone one under the
+/// other, so the sentence keeps the width. True when ▶ was clicked.
+pub fn sentence_lead(ui: &mut Ui, n: usize, active: bool, can_play: bool) -> bool {
+    let add = |ui: &mut Ui| {
+        number(ui, n, active);
+        can_play && icon_ghost(ui, Icon::Play, crate::i18n::tr("Listen")).clicked()
+    };
+    if phone() { ui.vertical(add).inner } else { add(ui) }
+}
+
+/// A row that goes on below when a phone has no room for it.
+pub fn flow<R>(ui: &mut Ui, add: impl FnOnce(&mut Ui) -> R) -> R {
+    if phone() { ui.horizontal_wrapped(add).inner } else { ui.horizontal(add).inner }
 }
 
 // --------------------------------------------------------------- widgets
@@ -535,6 +586,11 @@ pub fn on_line(text: impl Into<String>, fg: Color32) -> Btn {
 /// A quiet action inside running copy: underlined text that gains a soft
 /// surface under the pointer (painted beneath it, so the text stays sharp).
 pub fn text_link(ui: &mut Ui, text: impl Into<String>, size: f32) -> Response {
+    if phone() {
+        // A finger needs more height than a line of text has.
+        let text = RichText::new(text.into()).size(size).color(MUTED()).underline();
+        return ui.add(egui::Button::new(text).frame(false).wrap().min_size(vec2(0.0, 40.0)));
+    }
     let under = ui.painter().add(egui::Shape::Noop);
     let r = ui.add(egui::Label::new(RichText::new(text.into()).size(size).color(MUTED()).underline()).sense(Sense::click()));
     if r.hovered() || r.has_focus() {
@@ -572,14 +628,14 @@ pub fn icon_circle(ui: &mut Ui, icon: Icon, fg: Color32, bg: Color32, size: f32)
 /// A quiet square button holding one drawn icon (play a sentence, next,
 /// remove); `hint` is its tooltip and its name for screen readers.
 pub fn icon_ghost(ui: &mut Ui, icon: Icon, hint: &str) -> Response {
-    let side = ui.spacing().interact_size.y.min(28.0);
+    let side = if phone() { 40.0 } else { ui.spacing().interact_size.y.min(28.0) };
     let (rect, resp) = ui.allocate_exact_size(vec2(side, side), Sense::click());
     let hot = resp.hovered() || resp.has_focus();
     if hot {
         ui.painter().rect_filled(rect, 4, HOVER());
     }
     // Pressed: the icon sinks, as the other buttons do.
-    let s = if resp.is_pointer_button_down_on() { 12.0 } else { 13.0 };
+    let s = if resp.is_pointer_button_down_on() { 12.0 } else { 13.0 } * if phone() { 1.3 } else { 1.0 };
     icon.paint(ui.painter(), egui::Rect::from_center_size(rect.center(), vec2(s, s)), if hot { INK() } else { MUTED() });
     focus_ring(ui, &resp, rect, 4.0);
     let label = hint.to_string();
@@ -897,6 +953,14 @@ pub fn segmented(ui: &mut Ui, options: &[String], selected: usize, min_width: f3
     egui::Frame::new().fill(TRACK()).corner_radius(6).inner_margin(4).show(ui, |ui| {
         ui.horizontal(|ui| {
             ui.spacing_mut().item_spacing.x = 4.0;
+            let mut min_width = min_width;
+            if phone() {
+                // Equal parts of the width, or each its own text's when one needs more.
+                ui.spacing_mut().button_padding.x = 6.0;
+                let part = (ui.available_width() - 4.0 * options.len() as f32) / options.len().max(1) as f32;
+                let fits = options.iter().all(|o| text_width(ui, medium(o)) + 12.0 <= part);
+                min_width = if fits { part.min(min_width) } else { 0.0 };
+            }
             // Painted under the labels once their places are known.
             let (hover_slot, chip_slot) = (ui.painter().add(egui::Shape::Noop), ui.painter().add(egui::Shape::Noop));
             let mut rects = Vec::new();
@@ -1146,7 +1210,11 @@ pub fn key_markdown(ui: &mut Ui, text: &str, lead: &str) {
     }
     for (i, part) in parts.enumerate() {
         let (title, body) = part.split_once('\n').unwrap_or((part, ""));
-        fold(display(title.trim()).size(16.0))
+        // A fold's title never wraps: a long one is a little smaller on a phone.
+        let title = display(title.trim());
+        let wide = text_width(ui, title.clone().size(16.0));
+        let size = if phone() { 16.0 * ((ui.available_width() - 34.0) / wide).min(1.0) } else { 16.0 };
+        fold(title.size(size))
             .id_salt(("key-section", i))
             .show(ui, |ui| markdown(ui, body));
     }
@@ -1231,6 +1299,10 @@ pub fn markdown(ui: &mut Ui, text: &str) {
                 // Too many columns for this window: smaller letters, then a table that
                 // slides sideways, never words cut in two or a page wider than the window.
                 let small = (room / least.max(1.0)).clamp(0.7, 1.0);
+                if phone() && room < least {
+                    stacked(ui, rows);
+                    continue;
+                }
                 let widths = column_widths(&need.iter().map(|n| (n.0 * small, n.1 * small)).collect::<Vec<_>>(), room.max(least * small));
                 ui.scope(|ui| {
                     if small < 1.0 {
@@ -1260,6 +1332,25 @@ pub fn markdown(ui: &mut Ui, text: &str) {
             }
         }
     }
+}
+
+/// A table too wide for a phone, one row under the other: the first cell,
+/// then each of the others after its column's name.
+fn stacked(ui: &mut Ui, rows: &[Vec<String>]) {
+    let Some((names, rows)) = rows.split_first() else { return };
+    for row in rows {
+        ui.separator();
+        for (i, cell) in row.iter().enumerate().filter(|(_, c)| !c.is_empty()) {
+            match names.get(i).filter(|n| i > 0 && !n.is_empty()) {
+                Some(name) => {
+                    crate::script::label(ui, caps(name));
+                    note_label(ui, cell, false);
+                }
+                None => note_label(ui, cell, i == 0),
+            }
+        }
+    }
+    ui.add_space(6.0);
 }
 
 pub fn lerp(a: Color32, b: Color32, t: f32) -> Color32 {

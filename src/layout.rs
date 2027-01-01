@@ -17,8 +17,9 @@ use crate::placement::{Kind, Question, Skill};
 use crate::practice::is_cjk;
 use crate::speech;
 
-/// A window below the size the app opens at: a tile of half a screen, a third.
-const PARTS: [&str; 9] = ["it:640", "it:760", "it:900", "it:1280", "it:1920", "es:640", "es:1280", "en:640", "en:1280"];
+/// A phone (the web version), then a window below the size the app opens at: a
+/// tile of half a screen, a third.
+const PARTS: [&str; 13] = ["it:360", "it:390", "es:360", "en:360", "it:640", "it:760", "it:900", "it:1280", "it:1920", "es:640", "es:1280", "en:640", "en:1280"];
 
 struct Text {
     clip: Rect,
@@ -229,6 +230,9 @@ fn part() {
     let Some((base, width)) = std::env::var("MAREA_LAYOUT").ok().and_then(|v| v.split_once(':').map(|(b, w)| (b.to_string(), w.parse().unwrap()))) else { return };
     let ctx = egui::Context::default();
     crate::theme::setup(&ctx);
+    if width < 560.0 {
+        crate::theme::touch(&ctx);
+    }
     let mut app = App::new(&ctx, None, Some("courses".into()));
     app.saved.base = base.clone();
     app.voices = crate::audio::pretend_voices(&ctx);

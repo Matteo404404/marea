@@ -4,6 +4,10 @@
 mod app;
 mod appendix;
 mod arabic;
+#[cfg(not(target_arch = "wasm32"))]
+mod audio;
+#[cfg(target_arch = "wasm32")]
+#[path = "web_audio.rs"]
 mod audio;
 mod editor;
 mod format;
@@ -16,18 +20,34 @@ mod placement;
 mod script;
 mod practice;
 mod session;
+#[cfg(not(target_arch = "wasm32"))]
+mod speech;
+#[cfg(target_arch = "wasm32")]
+#[path = "web_speech.rs"]
 mod speech;
 mod store;
 mod theme;
+#[cfg(not(target_arch = "wasm32"))]
 mod update;
+#[cfg(target_arch = "wasm32")]
+mod web;
 
+// A browser has no clock in `std`: the phone version reads it from the page.
+#[cfg(not(target_arch = "wasm32"))]
+use std::time;
+#[cfg(target_arch = "wasm32")]
+use web_time as time;
+
+#[cfg(not(target_arch = "wasm32"))]
 use std::path::PathBuf;
 
+#[cfg(not(target_arch = "wasm32"))]
 use eframe::egui;
 
 /// `--check <file>...`: parse lesson files and list what is wrong in a
 /// built-in lesson (`format::builtin_problems`) and what it still lacks
 /// (`format::builtin_gaps`, lines with "gap:"). Exit code 1 when anything is listed.
+#[cfg(not(target_arch = "wasm32"))]
 fn check(files: &[String]) -> i32 {
     let mut code = 0;
     for f in files {
@@ -53,6 +73,13 @@ fn check(files: &[String]) -> i32 {
     code
 }
 
+/// The phone version, in a browser page (web/README.md).
+#[cfg(target_arch = "wasm32")]
+fn main() {
+    web::start();
+}
+
+#[cfg(not(target_arch = "wasm32"))]
 fn main() -> eframe::Result {
     let args: Vec<String> = std::env::args().collect();
     if let Some(i) = args.iter().position(|a| a == "--check") {

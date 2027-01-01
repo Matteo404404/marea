@@ -9,9 +9,25 @@ use serde::{Deserialize, Serialize};
 
 use crate::format::{parse_course, write_course};
 use crate::model::{Course, Level, Stage};
+// The phone version keeps the same files, by the same names, in the browser's storage.
+#[cfg(target_arch = "wasm32")]
+use crate::web::fs;
+#[cfg(not(target_arch = "wasm32"))]
+use std::fs;
 
 /// The layout of the progress file; older files are converted on load.
 const PROGRESS_VERSION: u32 = 1;
+
+/// A lesson file's text: built into the desktop app, fetched by the phone
+/// version when its language is studied (web.rs).
+#[cfg(not(target_arch = "wasm32"))]
+macro_rules! text {
+    ($($path:tt)*) => { include_str!($($path)*) };
+}
+#[cfg(target_arch = "wasm32")]
+macro_rules! text {
+    ($($path:tt)*) => { "" };
+}
 
 /// `content/<lang>/<stage>-<level>.txt` for each language: the three
 /// courses (Foundation, Perfectionnement, Mastery), each split by level.
@@ -29,7 +45,7 @@ macro_rules! files {
         )*]
     };
     (@one $lang:literal, $file:literal) => {
-        (concat!($lang, "/", $file, ".txt"), include_str!(concat!("../content/", $lang, "/", $file, ".txt")))
+        (concat!($lang, "/", $file, ".txt"), text!(concat!("../content/", $lang, "/", $file, ".txt")))
     };
 }
 
@@ -59,9 +75,16 @@ pub fn pronunciation_key(lang: &str) -> Option<&'static str> {
 /// The built-in courses, three per language, merged from their files, and
 /// what went wrong reading them.
 pub fn builtin_courses() -> (Vec<Course>, Vec<String>) {
+    #[cfg(target_arch = "wasm32")]
+    return merge_courses(&crate::web::index());
+    #[cfg(not(target_arch = "wasm32"))]
+    merge_courses(BUILTIN)
+}
+
+pub fn merge_courses<S: AsRef<str>>(files: &[(S, S)]) -> (Vec<Course>, Vec<String>) {
     let mut out: Vec<Course> = Vec::new();
     let mut problems = Vec::new();
-    for (file, src) in BUILTIN {
+    for (file, src) in files.iter().map(|(f, s)| (f.as_ref(), s.as_ref())) {
         let c = match parse_course(src, "") {
             Ok(c) => c,
             Err(e) => {
@@ -101,6 +124,9 @@ pub fn builtin_courses() -> (Vec<Course>, Vec<String>) {
 /// The data folder: progress, own courses, voices, the speech engine.
 /// `MAREA_HOME` overrides it.
 pub fn data_dir() -> PathBuf {
+    if cfg!(target_arch = "wasm32") {
+        return PathBuf::from("marea");
+    }
     static DIR: std::sync::OnceLock<PathBuf> = std::sync::OnceLock::new();
     if let Some(p) = std::env::var_os("MAREA_HOME") {
         return PathBuf::from(p);
@@ -165,19 +191,22 @@ pub fn courses_dir() -> PathBuf {
 
 /// Write via a temporary file so a crash never leaves half a file.
 pub fn write_atomic(path: &Path, text: &str) -> std::io::Result<()> {
+    if cfg!(target_arch = "wasm32") {
+        return fs::write(path, text); // the browser's storage writes all or nothing
+    }
     if let Some(dir) = path.parent() {
-        std::fs::create_dir_all(dir)?;
+        fs::create_dir_all(dir)?;
     }
     let tmp = path.with_extension("tmp");
-    std::fs::write(&tmp, text)?;
-    std::fs::rename(&tmp, path)
+    fs::write(&tmp, text)?;
+    fs::rename(&tmp, path)
 }
 
 /// Built-in courses first, then the person's own (each file in courses/).
 /// Returns the courses and the files that could not be read.
 pub fn load_courses() -> (Vec<Course>, Vec<String>) {
     let (mut out, mut problems) = builtin_courses();
-    let mut files: Vec<PathBuf> = std::fs::read_dir(courses_dir())
+    let mut files: Vec<PathBuf> = fs::read_dir(courses_dir())
         .map(|rd| {
             rd.flatten()
                 .map(|e| e.path())
@@ -188,7 +217,7 @@ pub fn load_courses() -> (Vec<Course>, Vec<String>) {
     files.sort();
     for path in files {
         let id = path.file_stem().unwrap_or_default().to_string_lossy().to_string();
-        let parsed = std::fs::read_to_string(&path)
+        let parsed = fs::read_to_string(&path)
             .map_err(|e| e.to_string())
             .and_then(|s| parse_course(&s, &id));
         match parsed {
@@ -424,23 +453,18 @@ impl Saved {
     /// A file that cannot be read is set aside, never overwritten, and a
     /// copy of the last good file is kept next to it.
     fn load_from(path: &Path) -> Saved {
-        let Ok(text) = std::fs::read_to_string(path) else {
+        let Ok(text) = fs::read_to_string(path) else {
             return Saved::default();
         };
-        match serde_json::from_str::<Saved>(&text) {
-            Ok(mut s) => {
-                let _ = std::fs::copy(path, path.with_extension("backup.json"));
-                // A file from before the first-screen question: that learner already uses the app in their language.
-                if !text.contains("\"language_chosen\"") {
-                    s.language_chosen = true;
-                }
-                s.migrate();
+        match Saved::parse(&text) {
+            Ok(s) => {
+                let _ = fs::copy(path, path.with_extension("backup.json"));
                 s
             }
             Err(e) => {
                 let stamp = Local::now().format("%Y%m%d-%H%M%S");
                 let aside = path.with_extension(format!("unreadable-{stamp}.json"));
-                let _ = std::fs::rename(path, &aside);
+                let _ = fs::rename(path, &aside);
                 Saved {
                     notice: Some(crate::i18n::trf(
                         "Your progress file could not be read ({0}). It is kept as {1} and a new one was started.",
@@ -450,6 +474,17 @@ impl Saved {
                 }
             }
         }
+    }
+
+    /// A progress file's text, whatever version wrote it.
+    pub fn parse(text: &str) -> Result<Saved, serde_json::Error> {
+        let mut s: Saved = serde_json::from_str(text)?;
+        // A file from before the first-screen question: that learner already uses the app in their language.
+        if !text.contains("\"language_chosen\"") {
+            s.language_chosen = true;
+        }
+        s.migrate();
+        Ok(s)
     }
 
     /// Converts a file written by an older version.

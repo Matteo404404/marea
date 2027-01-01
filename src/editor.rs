@@ -2,7 +2,9 @@
 
 use eframe::egui::{self, RichText};
 
-use crate::app::{App, Screen, open_path};
+#[cfg(not(target_arch = "wasm32"))]
+use crate::app::open_path;
+use crate::app::{App, Screen};
 use crate::i18n::{in_sentence, plural, tr, trf};
 use crate::model::{Item, Lesson, Level, lang_name};
 use crate::store;
@@ -130,6 +132,7 @@ impl App {
         // On their own row: beside the course menu they folded into a column
         // on a narrow window.
         ui.horizontal(|ui| {
+            #[cfg(not(target_arch = "wasm32"))]
             if ui.add(theme::secondary(tr("Open the lesson files"))).clicked() {
                 let dir = store::courses_dir();
                 let _ = std::fs::create_dir_all(&dir);
@@ -234,6 +237,7 @@ impl App {
                             .desired_width(320.0)
                             .hint_text(tr("found automatically in the course's recordings folder")),
                     );
+                    #[cfg(not(target_arch = "wasm32"))]
                     if ui.button(tr("Choose…")).clicked() {
                         if let Some(f) = rfd::FileDialog::new()
                             .add_filter("Audio", &["mp3", "ogg", "opus", "m4a", "wav", "flac"])

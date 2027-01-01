@@ -223,6 +223,14 @@ pub fn field(
     if rtl {
         crate::script::finish_field(ui, &out, id, text, &moves);
     }
+    // A phone's keyboard has just taken half of the screen: the field stays in sight.
+    if crate::theme::phone() && out.response.has_focus() {
+        let (seen, now) = (egui::Id::new("keyboard-field-in-sight"), (id, ctx.content_rect().height() as i32));
+        if ctx.data(|d| d.get_temp(seen)) != Some(now) {
+            ctx.data_mut(|d| d.insert_temp(seen, now));
+            out.response.scroll_to_me(Some(egui::Align::Center));
+        }
+    }
     // The letters go to the field used last while it is on screen, else to the
     // first field of the screen (a search box is never their target).
     if !letters(lang).is_empty() {
@@ -405,7 +413,7 @@ pub fn bar(ui: &mut egui::Ui, lang: &str) {
 /// drawing thread.
 pub fn system_lang() -> Option<&'static str> {
     use std::sync::Mutex;
-    use std::time::{Duration, Instant};
+    use crate::time::{Duration, Instant};
     static NOW: Mutex<(Option<Instant>, Option<&'static str>, bool)> = Mutex::new((None, None, false));
     let mut now = NOW.lock().unwrap_or_else(|e| e.into_inner());
     if now.0.is_none_or(|t| t.elapsed() > Duration::from_secs(2)) && !now.2 {

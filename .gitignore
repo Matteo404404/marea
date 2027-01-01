@@ -1,4 +1,5 @@
 /target
+/web/dist
 # work/ is the authoring workspace and is published; only builds, caches, run logs
 # and the scratch copies of the lengthening and pass runs stay local.
 /work/tools/lo-bin*

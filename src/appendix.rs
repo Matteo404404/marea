@@ -121,7 +121,8 @@ pub fn parse(src: &str) -> Result<Appendix, String> {
     Ok(a)
 }
 
-/// Every built-in appendix.
+/// Every built-in appendix; the phone version fetches them with their language (web.rs).
+#[cfg(not(target_arch = "wasm32"))]
 const BUILTIN: &[&str] = &[
     include_str!("../content/en/appendix-foundation.it.txt"),
     include_str!("../content/en/appendix-perfectionnement.it.txt"),
@@ -171,6 +172,9 @@ const BUILTIN: &[&str] = &[
 ];
 
 pub fn builtin() -> Vec<Appendix> {
+    #[cfg(target_arch = "wasm32")]
+    return Vec::new();
+    #[cfg(not(target_arch = "wasm32"))]
     BUILTIN.iter().filter_map(|s| parse(s).ok()).collect()
 }
 
@@ -518,7 +522,7 @@ impl App {
                             let t = if reachable { t } else { t.color(MUTED()) };
                             let translated = muted(Some(l.title_in(&base)).filter(|t| *t != l.title).unwrap_or_default()).size(14.0);
                             // Two long titles: one under the other.
-                            let long = theme::text_width(ui, t.clone()) + theme::text_width(ui, translated.clone()) + 20.0 > ui.available_width();
+                            let long = theme::phone() || theme::text_width(ui, t.clone()) + theme::text_width(ui, translated.clone()) + 20.0 > ui.available_width();
                             let titles = |ui: &mut egui::Ui| {
                                 crate::script::label(ui, t);
                                 if !translated.is_empty() {

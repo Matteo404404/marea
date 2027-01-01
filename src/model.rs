@@ -511,6 +511,10 @@ pub fn lang(code: &str) -> Option<&'static LangInfo> {
 /// The voice a dialogue line is spoken in: "fr+", the language's second
 /// voice, when the speaker has its gender; else the language's own.
 pub fn voice_code(code: &str, gender: Option<char>) -> String {
+    // A phone has voices of its own: it is told who speaks ("fr+f") and picks one (web/marea.js).
+    if cfg!(target_arch = "wasm32") {
+        return gender.map_or(code.to_string(), |g| format!("{code}+{g}"));
+    }
     match (lang(code).and_then(|l| l.other), gender) {
         (Some((_, _, g)), Some(want)) if g == want => format!("{code}+"),
         _ => code.to_string(),

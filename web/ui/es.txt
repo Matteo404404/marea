@@ -1,0 +1,46 @@
+# The phone version's texts in Spanish, as in content/ui/es.txt (src/web.rs, src/web_audio.rs).
+
+Fetching the lessons…
+Descargando las lecciones…
+
+The lessons could not be fetched. The first time you open a language, the phone must be online; then it works offline.
+No se han podido descargar las lecciones. La primera vez que abres un idioma el teléfono debe tener conexión; después funciona sin ella.
+
+The phone's own voices read the lessons: nothing to download here. An iPhone has one for every language of the courses. On Android, a language read with an English accent is still without its voice: download it in the phone's settings, Text-to-speech.
+Las voces del teléfono leen las lecciones: aquí no hay nada que descargar. Un iPhone tiene una para cada idioma de los cursos. En Android, un idioma leído con acento inglés todavía no tiene su voz: descárgala en los ajustes del teléfono, en Síntesis de voz.
+
+{0}: no voice
+{0}: sin voz
+
+Your progress
+Tu progreso
+
+It is kept on this phone only. Export it to keep a copy or to go on elsewhere: on a computer it is the file progress.json in Marea's folder (Settings, Open the folder), the same one you can import here.
+Se guarda solo en este teléfono. Expórtalo para tener una copia o para seguir en otro sitio: en un ordenador es el archivo progress.json de la carpeta de Marea (Ajustes, Abrir la carpeta), el mismo que puedes importar aquí.
+
+Export
+Exportar
+
+Import
+Importar
+
+This is not a progress file ({0}).
+Esto no es un archivo de progreso ({0}).
+
+The file has {0} finished lessons, this phone {1}. The file takes the place of what is on this phone.
+El archivo tiene {0} lecciones terminadas, este teléfono {1}. El archivo sustituye lo que hay en este teléfono.
+
+Replace
+Sustituir
+
+Cancel
+Cancelar
+
+Progress imported.
+Progreso importado.
+
+This phone has no voice for {0}: add one in its settings, then open Marea again. Meanwhile, read the sentences aloud yourself.
+Este teléfono no tiene voz para {0}: añádela en los ajustes y vuelve a abrir Marea. Mientras tanto, lee tú las frases en voz alta.
+
+The phone's voice did not speak ({0}).
+La voz del teléfono no ha hablado ({0}).

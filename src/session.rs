@@ -4,7 +4,7 @@
 
 use std::collections::HashSet;
 use std::path::PathBuf;
-use std::time::{Duration, Instant};
+use crate::time::{Duration, Instant};
 
 use eframe::egui::{self, Color32, RichText};
 
@@ -221,6 +221,12 @@ fn previous_dialogues(c: &crate::model::Course, li: usize) -> Vec<usize> {
 impl App {
     pub fn start_session(&mut self, ci: usize, li: usize) {
         self.stop_audio();
+        // A lesson whose text is still on its way opens from Home, once it is here.
+        #[cfg(target_arch = "wasm32")]
+        if self.courses.get(ci).is_some_and(|c| c.builtin && !crate::web::here(&c.lang, &self.base())) {
+            self.screen = Screen::Home;
+            return;
+        }
         let Some(lesson) = self.courses.get(ci).and_then(|c| c.lessons.get(li)).cloned() else {
             return;
         };
@@ -416,7 +422,8 @@ impl App {
             repeat,
             single,
             asked: usize::MAX,
-            whole: stride == 1 && !single && !repeat,
+            // A browser's voice gives no sound file to join: sentence by sentence there.
+            whole: stride == 1 && !single && !repeat && !cfg!(target_arch = "wasm32"),
             first: from,
             starts: Vec::new(),
         });
@@ -505,7 +512,7 @@ impl App {
                     } else if !self.voices.ready(&lang) {
                         seq.phase = Phase::Stopped;
                     } else if let Some(file) = self.voices.speech_file(&lang, &text) {
-                        if file.is_file() {
+                        if cfg!(target_arch = "wasm32") || file.is_file() {
                             match self.player.play(&file, 1.0) {
                                 Ok(()) => seq.phase = Phase::Play(now),
                                 Err(e) => {
@@ -692,7 +699,7 @@ impl App {
                                         theme::icon_label(ui, theme::Icon::Dot, medium(tr("repeat aloud now")), 15.0, WARN());
                                         let left =
                                             until.saturating_duration_since(Instant::now()).as_secs_f32() / len.as_secs_f32().max(0.01);
-                                        theme::bar_on(ui, left, 120.0, WARN(), CARD());
+                                        theme::bar_on(ui, left, ui.available_width().min(120.0), WARN(), CARD());
                                     }
                                     _ => {}
                                 });
@@ -718,7 +725,9 @@ impl App {
                         ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| self.listen_controls(ui, tag, lang, items, playing, pausable));
                     }
                 });
-                if narrow {
+                if theme::phone() {
+                    ui.horizontal_wrapped(|ui| self.listen_controls(ui, tag, lang, items, playing, pausable));
+                } else if narrow {
                     ui.horizontal(|ui| {
                         ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| self.listen_controls(ui, tag, lang, items, playing, pausable));
                     });
@@ -731,7 +740,9 @@ impl App {
                     ui.spacing_mut().item_spacing.y = 4.0;
                     crate::script::label(ui, medium(tr("No audio for this lesson yet")));
                     self.get_voice(ui, lang);
+                    #[cfg(not(target_arch = "wasm32"))]
                     crate::script::label(ui, muted(tr("Or link your own recordings in Courses. Meanwhile, read the sentences aloud yourself.")).size(13.5));
+                    #[cfg(not(target_arch = "wasm32"))]
                     if ui.add(theme::secondary(tr("Link my recordings of this course…"))).clicked() {
                         let ci = self.active();
                         self.pick_audio_folder(ci);
@@ -750,14 +761,19 @@ impl App {
             if pausable && ui.add(theme::ghost(tr("Stop"))).clicked() {
                 self.stop_audio();
             }
-            if theme::icon_ghost(ui, theme::Icon::SkipNext, tr("Next sentence")).clicked() {
-                self.play_items(tag, lang, items, idx + 1, false);
+            // From the right edge inwards, except on a phone, where the row starts at the left.
+            let mut skips = [
+                (theme::Icon::SkipNext, tr("Next sentence"), idx + 1),
+                (theme::Icon::Review, tr("Repeat this sentence"), idx),
+                (theme::Icon::SkipBack, tr("Previous sentence"), idx.saturating_sub(1)),
+            ];
+            if theme::phone() {
+                skips.reverse();
             }
-            if theme::icon_ghost(ui, theme::Icon::Review, tr("Repeat this sentence")).clicked() {
-                self.play_items(tag, lang, items, idx, false);
-            }
-            if theme::icon_ghost(ui, theme::Icon::SkipBack, tr("Previous sentence")).clicked() {
-                self.play_items(tag, lang, items, idx.saturating_sub(1), false);
+            for (icon, hint, to) in skips {
+                if theme::icon_ghost(ui, icon, hint).clicked() {
+                    self.play_items(tag, lang, items, to, false);
+                }
             }
         }
         // The speed, here as well as in Settings: the learner finds the voice too fast or slow while listening.
@@ -793,7 +809,14 @@ impl App {
         }
     }
 
+    /// A phone's voices are its own: none to download.
+    #[cfg(target_arch = "wasm32")]
+    pub(crate) fn get_voice(&mut self, ui: &mut egui::Ui, lang: &str) {
+        self.no_voice(ui, lang);
+    }
+
     /// The voice's download button, or how far the download is.
+    #[cfg(not(target_arch = "wasm32"))]
     pub(crate) fn get_voice(&mut self, ui: &mut egui::Ui, lang: &str) {
         let status = self.voices.status_of(lang);
         ui.horizontal_wrapped(|ui| {
@@ -862,10 +885,7 @@ impl App {
             .show(ui, |ui| {
                 ui.set_width(ui.available_width());
                 ui.horizontal_top(|ui| {
-                    theme::number(ui, n, highlight);
-                    if can_play {
-                        clicked = theme::icon_ghost(ui, theme::Icon::Play, tr("Listen")).clicked();
-                    }
+                    clicked = theme::sentence_lead(ui, n, highlight, can_play);
                     ui.vertical(|ui| {
                         ui.spacing_mut().item_spacing.y = 3.0;
                         let size = if big { 21.0 } else { 19.0 };
@@ -1057,9 +1077,15 @@ impl App {
         let base = self.base();
         let step = steps[step_i];
 
+        // While a phone's keyboard is open, what is left of the screen is for the exercise.
+        let typing = theme::phone() && ui.ctx().egui_wants_keyboard_input() && ui.available_height() < 600.0;
+
         // Header and step bar, in the same column as the content.
         ui.add_space(6.0);
         let jump = theme::page(ui, STUDY_W, |ui| {
+            if typing {
+                return None;
+            }
             // A long title has a line of its own under the row.
             let (title, name) = (theme::display(&lesson.title).size(22.0), lang_name(&lang, &base));
             let mut fits = true;
@@ -1073,14 +1099,14 @@ impl App {
                 }
                 ui.add_space(4.0);
                 theme::badge(ui, lesson.level.name(), lesson.level.color());
-                if lesson.numeral.is_empty() {
+                if lesson.numeral.is_empty() || theme::phone() {
                     crate::script::label(ui, muted(trf("Lesson {0}", &[&lesson.number])).size(15.0));
                 } else {
                     let label = crate::script::label(ui, muted(format!("{} · {}", trf("Lesson {0}", &[&lesson.number]), lesson.numeral)).size(15.0));
                     let pron = lesson.numeral_pron.get(&base).map(String::as_str).unwrap_or("");
                     label.on_hover_text(format!("{} {}", trf("Lesson {0}", &[&lesson.number]), pron.replace('*', "")));
                 }
-                fits = theme::text_width(ui, title.clone()) + theme::text_width(ui, name.as_str()) + 50.0 <= ui.available_width();
+                fits = !theme::phone() && theme::text_width(ui, title.clone()) + theme::text_width(ui, name.as_str()) + 50.0 <= ui.available_width();
                 if fits {
                     crate::script::label(ui, title.clone());
                 }
@@ -1111,14 +1137,15 @@ impl App {
         let last = step_i + 1 == steps.len();
         let mut next = false;
         let mut back = false;
-        egui::Panel::bottom("study_footer")
+        let footer = egui::Panel::bottom("study_footer")
             .frame(egui::Frame::new().inner_margin(egui::Margin {
                 left: 0,
                 right: 0,
                 top: 12,
                 bottom: 6,
-            }))
-            .show(ui, |ui| {
+            }));
+        if !typing {
+            footer.show(ui, |ui| {
                 theme::page(ui, STUDY_W, |ui| {
                     ui.horizontal(|ui| {
                         if step_i > 0 && theme::icon_button(ui, theme::secondary(theme::icon_room(tr("Back"), false)).min_size(egui::vec2(100.0, 48.0)), theme::Icon::Back, INK(), false).clicked() {
@@ -1134,11 +1161,14 @@ impl App {
                             if theme::icon_button(ui, button, icon, theme::ON_FILL(), !last).clicked() {
                                 next = true;
                             }
-                            crate::script::label(ui, muted(trf("Step {0} of {1}", &[&(step_i + 1), &steps.len()])));
+                            if !theme::phone() {
+                                crate::script::label(ui, muted(trf("Step {0} of {1}", &[&(step_i + 1), &steps.len()])));
+                            }
                         });
                     });
                 });
             });
+        }
         if back {
             self.set_step(step_i - 1);
             return;
@@ -1148,10 +1178,14 @@ impl App {
             return;
         }
 
-        egui::ScrollArea::vertical().auto_shrink([false; 2]).show(ui, |ui| {
+        let mut scroll = egui::ScrollArea::vertical();
+        if theme::phone() {
+            scroll = scroll.id_salt((ci, li, step_i)); // long steps: each opens at its top
+        }
+        scroll.auto_shrink([false; 2]).show(ui, |ui| {
             theme::page(ui, STUDY_W, |ui| {
                 ui.add_space(12.0);
-                crate::script::label(ui, theme::display(step.title()).size(28.0));
+                crate::script::label(ui, theme::display(step.title()).size(if theme::phone() { 23.0 } else { 28.0 }));
                 crate::script::label(ui, muted(step.how()).size(15.0));
                 ui.add_space(8.0);
                 let rec = self.recording(ci, li);
@@ -1396,8 +1430,7 @@ impl App {
                 egui::Frame::new().inner_margin(egui::Margin::symmetric(10, 8)).show(ui, |ui| {
                     ui.set_width(ui.available_width());
                     ui.horizontal_top(|ui| {
-                        theme::number(ui, i + 1, false);
-                        if can_play && theme::icon_ghost(ui, theme::Icon::Play, tr("Listen")).clicked() {
+                        if theme::sentence_lead(ui, i + 1, false, can_play) {
                             play = Some(i);
                         }
                         ui.vertical(|ui| {

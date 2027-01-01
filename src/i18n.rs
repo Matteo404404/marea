@@ -10,8 +10,12 @@ use chrono::{Datelike, NaiveDate};
 
 type Table = HashMap<String, String>;
 
-/// The tables built into the app, by base language.
-const TABLES: &[(&str, &str)] = &[("it", include_str!("../content/ui/it.txt")), ("es", include_str!("../content/ui/es.txt"))];
+/// The tables built into the app, by base language; the phone version's own
+/// texts are in `web/ui`.
+const TABLES: &[(&str, &str)] = &[
+    ("it", concat!(include_str!("../content/ui/it.txt"), "\n", include_str!("../web/ui/it.txt"))),
+    ("es", concat!(include_str!("../content/ui/es.txt"), "\n", include_str!("../web/ui/es.txt"))),
+];
 
 // One language for the whole interface, set from the learner's choice each
 // frame, so drawing code and background messages need not carry it.
@@ -118,6 +122,8 @@ mod tests {
         ("store.rs", include_str!("store.rs")),
         ("theme.rs", include_str!("theme.rs")),
         ("update.rs", include_str!("update.rs")),
+        ("web.rs", include_str!("web.rs")),
+        ("web_audio.rs", include_str!("web_audio.rs")),
     ];
 
     /// The string literals passed straight to `tr(`, `trf(` and `plural(`

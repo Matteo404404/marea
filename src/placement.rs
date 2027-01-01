@@ -5,7 +5,7 @@
 //! marked as placed (passed by, not studied).
 
 use std::collections::HashSet;
-use std::time::{SystemTime, UNIX_EPOCH};
+use crate::time::{SystemTime, UNIX_EPOCH};
 
 use eframe::egui::{self, RichText};
 
@@ -757,14 +757,14 @@ impl App {
         }
 
         ui.horizontal(|ui| {
-            crate::script::label(ui, theme::display(tr("Find your level")).size(24.0));
+            crate::script::label(ui, theme::display(tr("Find your level")).size(if theme::phone() { 19.0 } else { 24.0 }));
             ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
                 if ui.add(theme::ghost(tr("Stop the test"))).clicked() {
                     act = Act::Stop;
                 }
             });
         });
-        ui.horizontal(|ui| {
+        theme::flow(ui, |ui| {
             for (i, l) in levels.iter().enumerate() {
                 let color = match results[i] {
                     Some(true) => GOOD(),
@@ -936,7 +936,7 @@ impl App {
         theme::card().inner_margin(22).show(ui, |ui| {
             ui.set_width(ui.available_width());
             crate::script::label(ui, caps(tr("Your level")));
-            ui.horizontal(|ui| match level {
+            theme::flow(ui, |ui| match level {
                 Some(l) => {
                     theme::badge(ui, l.name(), l.color());
                     crate::script::label(ui, theme::display(l.describe()).size(24.0));
@@ -964,7 +964,7 @@ impl App {
             if let Some((ci, li)) = start {
                 let l = &self.courses[ci].lessons[li];
                 crate::script::label(ui, caps(tr("You start at")));
-                ui.horizontal(|ui| {
+                theme::flow(ui, |ui| {
                     theme::badge(ui, l.level.name(), l.level.color());
                     crate::script::label(ui, theme::display(format!("{} · {}", self.course_label(ci), trf("Lesson {0}", &[&l.number]))).size(18.0));
                 });

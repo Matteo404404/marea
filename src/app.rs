@@ -1,6 +1,6 @@
 use std::collections::{BTreeMap, HashMap};
 use std::path::PathBuf;
-use std::time::{Duration, Instant};
+use crate::time::{Duration, Instant};
 
 use chrono::{Datelike, Duration as Days};
 use eframe::egui::{self, Color32, RichText};
@@ -40,6 +40,8 @@ pub struct App {
     pub problems: Vec<String>,
     pub saved: Saved,
     pub dirty: bool,
+    /// Something more than study time changed since the last save.
+    marked: bool,
     last_save: Instant,
     pub screen: Screen,
     pub player: Player,
@@ -65,7 +67,9 @@ pub struct App {
     /// The back of each built-in course: grammar, indexes, words.
     pub appendices: Vec<crate::appendix::Appendix>,
     pub appendix_ui: crate::appendix::AppendixState,
+    #[cfg(not(target_arch = "wasm32"))]
     pub updater: crate::update::Updater,
+    #[cfg(not(target_arch = "wasm32"))]
     restarting: bool,
     /// The first screen of a new learner: which language the app speaks.
     pub(crate) welcome: bool,
@@ -112,6 +116,7 @@ impl App {
             problems,
             saved,
             dirty: false,
+            marked: false,
             last_save: Instant::now(),
             screen: Screen::Home,
             player: Player::default(),
@@ -135,15 +140,20 @@ impl App {
             key_lang: None,
             appendices: crate::appendix::builtin(),
             appendix_ui: Default::default(),
+            #[cfg(not(target_arch = "wasm32"))]
             updater: Default::default(),
+            #[cfg(not(target_arch = "wasm32"))]
             restarting: false,
             welcome: false,
             placement: None,
             spot: None,
         };
-        crate::update::clean_up();
-        if app.shot.is_none() {
-            app.updater.check(ctx);
+        #[cfg(not(target_arch = "wasm32"))]
+        {
+            crate::update::clean_up();
+            if app.shot.is_none() {
+                app.updater.check(ctx);
+            }
         }
         if let Some(n) = app.saved.notice.take() {
             app.say(n);
@@ -489,6 +499,7 @@ impl App {
 
     pub fn mark_dirty(&mut self) {
         self.dirty = true;
+        self.marked = true;
     }
 
     fn save_now(&mut self) {
@@ -498,7 +509,7 @@ impl App {
         if let Err(e) = self.saved.save() {
             self.say(trf("Could not save progress: {0}", &[&e]));
         }
-        self.dirty = false;
+        (self.dirty, self.marked) = (false, false);
         self.last_save = Instant::now();
     }
 
@@ -512,6 +523,7 @@ impl App {
         self.player.stop();
     }
 
+    #[cfg(not(target_arch = "wasm32"))]
     pub(crate) fn pick_audio_folder(&mut self, ci: usize) {
         if let Some(dir) = rfd::FileDialog::new()
             .set_title(tr("Choose the folder with this course's recordings"))
@@ -546,11 +558,7 @@ impl App {
         let ci = self.active();
         let pick = self.course_switcher(ui, compact);
         ui.add_space(14.0);
-        if let Some(i) = pick.filter(|&i| i != ci) {
-            self.saved.active_course = self.courses[i].id.clone();
-            self.session = None;
-            self.mark_dirty();
-        }
+        self.pick_course(pick);
 
         let due = self.cards_due() + self.wave2_pending(ci).len();
         let items = [
@@ -564,9 +572,73 @@ impl App {
         ];
         ui.spacing_mut().item_spacing.y = 2.0;
         for (screen, icon, label, count) in items {
+            if cfg!(target_arch = "wasm32") && screen == Screen::Editor {
+                continue; // lessons of one's own are written on a computer
+            }
             if nav_item(ui, icon, label, self.screen == screen, count, compact).clicked() {
                 self.go(screen);
             }
+        }
+    }
+
+    /// A phone's sidebar, above the page: the course studied, and the settings.
+    fn phone_top(&mut self, ui: &mut egui::Ui) {
+        ui.horizontal(|ui| {
+            let room = egui::vec2(ui.available_width() - 56.0, 58.0);
+            let pick = ui.allocate_ui(room, |ui| self.course_switcher(ui, false)).inner;
+            self.pick_course(pick);
+            let (rect, resp) = ui.allocate_exact_size(egui::vec2(48.0, 58.0), egui::Sense::click());
+            let on = self.screen == Screen::Settings;
+            if on {
+                ui.painter().rect_filled(rect, 6, theme::FILL());
+            }
+            let icon = egui::Rect::from_center_size(rect.center(), egui::vec2(22.0, 22.0));
+            theme::Icon::Sliders.paint(ui.painter(), icon, if on { theme::ON_FILL() } else { NAV_TEXT() });
+            if resp.on_hover_text(tr("Settings & voices")).clicked() {
+                self.go(Screen::Settings);
+            }
+        });
+    }
+
+    /// A phone's sidebar, below the page: the screens, an icon and a word each.
+    fn phone_tabs(&mut self, ui: &mut egui::Ui) {
+        let due = self.cards_due() + self.wave2_pending(self.active()).len();
+        let items = [
+            (Screen::Home, theme::Icon::Home, tr("Home")),
+            (Screen::Study, theme::Icon::Play, tr("Today")),
+            (Screen::Review, theme::Icon::Review, tr("Review")),
+            (Screen::Courses, theme::Icon::Lines, tr("Courses")),
+            (Screen::Appendix, theme::Icon::Book, tr("The book")),
+        ];
+        ui.spacing_mut().item_spacing.x = 0.0;
+        let size = egui::vec2(ui.available_width() / items.len() as f32, 56.0);
+        ui.horizontal(|ui| {
+            for (screen, icon, label) in items {
+                let (rect, resp) = ui.allocate_exact_size(size, egui::Sense::click());
+                let on = self.screen == screen;
+                let color = if on { ACCENT() } else { NAV_MUTED() };
+                let p = ui.painter();
+                if on {
+                    p.rect_filled(egui::Rect::from_min_size(rect.min, egui::vec2(rect.width(), 3.0)), 0, theme::FILL());
+                }
+                let at = egui::pos2(rect.center().x, rect.top() + 21.0);
+                icon.paint(p, egui::Rect::from_center_size(at, egui::vec2(20.0, 20.0)), color);
+                p.text(egui::pos2(at.x, rect.top() + 43.0), egui::Align2::CENTER_CENTER, label, egui::FontId::new(12.0, theme::medium_family()), color);
+                if screen == Screen::Review && due > 0 {
+                    p.circle_filled(at + egui::vec2(14.0, -8.0), 4.5, WARN());
+                }
+                if resp.clicked() {
+                    self.go(screen);
+                }
+            }
+        });
+    }
+
+    fn pick_course(&mut self, pick: Option<usize>) {
+        if let Some(i) = pick.filter(|&i| i != self.active()) {
+            self.saved.active_course = self.courses[i].id.clone();
+            self.session = None;
+            self.mark_dirty();
         }
     }
 
@@ -668,6 +740,12 @@ impl App {
     }
 
     pub fn go(&mut self, screen: Screen) {
+        // Today's lesson waits at Home for its texts (`texts_screen`).
+        #[cfg(target_arch = "wasm32")]
+        if screen == Screen::Study && self.courses.get(self.active()).is_some_and(|c| c.builtin && !crate::web::here(&c.lang, &self.base())) {
+            self.screen = Screen::Home;
+            return;
+        }
         if screen == Screen::Study && self.session.is_none() {
             let ci = self.active();
             // A new language starts with a choice: its first lesson, or the level test.
@@ -745,7 +823,10 @@ impl App {
                 let planned = c.stage.filter(|_| c.builtin).map_or(c.lessons.len() as u32, |st| st.size());
                 label = format!("{label} · {}", trf("Lesson {0} of {1}", &[&l.number, &planned]));
             }
-            let end = p.text(egui::pos2(x, rect.center().y), egui::Align2::LEFT_CENTER, label, egui::FontId::new(17.0, theme::sign_family()), fg).right();
+            // Too long for a phone: smaller letters, never past the band's end.
+            let wide = p.layout_no_wrap(label.clone(), egui::FontId::new(17.0, theme::sign_family()), fg).size().x;
+            let size = if theme::phone() { 17.0 * ((rect.right() - 12.0 - x) / wide).min(1.0) } else { 17.0 };
+            let end = p.text(egui::pos2(x, rect.center().y), egui::Align2::LEFT_CENTER, label, egui::FontId::new(size, theme::sign_family()), fg).right();
             // The date gives way to the line's name in a narrow window.
             let date = p.layout_no_wrap(crate::i18n::long_date(t), egui::FontId::new(14.0, theme::medium_family()), fg);
             let at = rect.right() - 16.0 - date.size().x;
@@ -777,13 +858,13 @@ impl App {
         let base = self.base();
         let light = MUTED();
         let panel = theme::card()
-            .inner_margin(egui::Margin { left: 28, right: 28, top: 36, bottom: 24 })
+            .inner_margin(if theme::phone() { egui::Margin { left: 16, right: 16, top: 26, bottom: 16 } } else { egui::Margin { left: 28, right: 28, top: 36, bottom: 24 } })
             .show(ui, |ui| {
                 ui.set_width(ui.available_width());
                 match self.next_lesson(ci) {
                     Some(li) => {
                         let l = &c.lessons[li];
-                        crate::script::label(ui, theme::display(&l.title).size(52.0).color(INK()));
+                        crate::script::label(ui, theme::display(&l.title).size(if theme::phone() { 32.0 } else { 52.0 }).color(INK()));
                         crate::script::label(ui, RichText::new(l.title_in(&base)).size(19.0).color(light));
                         ui.add_space(12.0);
                         if studied_today {
@@ -841,7 +922,7 @@ impl App {
                             }
                         });
                         ui.add_space(8.0);
-                        ui.horizontal(|ui| {
+                        theme::row(ui, |ui| {
                             let resumable = self
                                 .saved
                                 .progress(&c.lesson_key(l.number))
@@ -1160,11 +1241,14 @@ impl App {
         theme::card().show(ui, |ui| {
             ui.set_width(ui.available_width());
             let weeks = (((ui.available_width() - 22.0) / 17.0).floor() as usize).clamp(8, 30);
-            ui.horizontal(|ui| {
+            let span = muted(format!("{} · {}", days(self.saved.streak()), trf("last {0} weeks", &[&weeks]))).size(13.0);
+            theme::row(ui, |ui| {
                 crate::script::label(ui, theme::display(tr("Study calendar")).size(18.0));
-                ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
-                    crate::script::label(ui, muted(format!("{} · {}", days(self.saved.streak()), trf("last {0} weeks", &[&weeks]))).size(13.0));
-                });
+                if theme::phone() {
+                    crate::script::label(ui, span);
+                } else {
+                    ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| crate::script::label(ui, span));
+                }
             });
             self.heatmap(ui, weeks);
         });
@@ -1348,8 +1432,7 @@ impl App {
                 p.text(egui::pos2(tile.right() + 14.0, head.center().y + 12.0), egui::Align2::LEFT_CENTER, native, egui::FontId::proportional(13.5), theme::lerp(fg, color, 0.3));
                 // The language's own actions, on the sign's head.
                 let actions = egui::Rect::from_min_max(egui::pos2(head.center().x, head.top()), egui::pos2(head.right() - 12.0, head.bottom()));
-                ui.scope_builder(egui::UiBuilder::new().max_rect(actions).layout(egui::Layout::right_to_left(egui::Align::Center)), |ui| {
-                    let action = |t: &str| theme::on_line(t, fg);
+                let mut buttons = |ui: &mut egui::Ui, action: &dyn Fn(&str) -> theme::Btn| {
                     // Opens that language's guide without switching the course being studied.
                     if store::pronunciation_key(lang).is_some() && ui.add(action(tr("Pronunciation"))).clicked() {
                         guide = Some(lang.clone());
@@ -1357,25 +1440,40 @@ impl App {
                     if !self.level_bands(lang).is_empty() && ui.add(action(tr("Find your level"))).clicked() {
                         find_level = Some(lang.clone());
                     }
-                });
+                };
+                if theme::phone() {
+                    // No room on the head: under it.
+                    egui::Frame::new().inner_margin(egui::Margin { left: 12, right: 12, top: 10, bottom: 0 }).show(ui, |ui| {
+                        ui.horizontal_wrapped(|ui| buttons(ui, &|t| theme::secondary(t)));
+                    });
+                } else {
+                    ui.scope_builder(egui::UiBuilder::new().max_rect(actions).layout(egui::Layout::right_to_left(egui::Align::Center)), |ui| {
+                        buttons(ui, &|t| theme::on_line(t, fg));
+                    });
+                }
                 let body = egui::Frame::new().inner_margin(egui::Margin::same(16)).show(ui, |ui| {
                     ui.set_width(ui.available_width());
+                    let mut tile = |ui: &mut egui::Ui, i: usize| match self.course_tile(ui, i, i == active) {
+                        Tile::Choose => choose = Some(i),
+                        Tile::Study => go_study = true,
+                        Tile::Link => link = Some(i),
+                        Tile::Copy => copy = Some(i),
+                        Tile::FromRecordings => from_rec = Some(i),
+                        Tile::None => {}
+                    };
+                    if theme::phone() {
+                        ids.iter().for_each(|&i| tile(ui, i));
+                        return;
+                    }
                     ui.columns(ids.len().max(1), |cols| {
                         for (col, &i) in cols.iter_mut().zip(&ids) {
-                            match self.course_tile(col, i, i == active) {
-                                Tile::Choose => choose = Some(i),
-                                Tile::Study => go_study = true,
-                                Tile::Link => link = Some(i),
-                                Tile::Copy => copy = Some(i),
-                                Tile::FromRecordings => from_rec = Some(i),
-                                Tile::None => {}
-                            }
+                            tile(col, i);
                         }
                     });
                 });
                 // Rules between the courses.
                 let r = body.response.rect;
-                let n = ids.len().max(1);
+                let n = if theme::phone() { 1 } else { ids.len().max(1) };
                 for k in 1..n {
                     let x = r.left() + 16.0 + (r.width() - 32.0) * k as f32 / n as f32;
                     ui.painter().vline(x, (r.top() + 12.0)..=(r.bottom() - 12.0), egui::Stroke::new(1.0, LINE()));
@@ -1384,16 +1482,20 @@ impl App {
             ui.add_space(8.0);
         }
 
-        // The learner's own courses, and a new one.
-        ui.add_space(6.0);
-        ui.horizontal(|ui| {
-            theme::section(ui, tr("Your own courses"));
-            ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
-                new_course |= ui.add(theme::secondary(tr("New course"))).clicked();
+        // The learner's own courses, and a new one; they are written on a computer.
+        let phone = theme::phone() || cfg!(target_arch = "wasm32");
+        if !phone {
+            ui.add_space(6.0);
+            ui.horizontal(|ui| {
+                theme::section(ui, tr("Your own courses"));
+                ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
+                    new_course |= ui.add(theme::secondary(tr("New course"))).clicked();
+                });
             });
-        });
+        }
         let own: Vec<usize> = (0..self.courses.len()).filter(|&i| !self.courses[i].builtin).collect();
-        if own.is_empty() {
+        if phone {
+        } else if own.is_empty() {
             crate::script::label(ui, muted(tr("Lessons you write or paste yourself, with your own recordings if you have them.")));
         } else {
             let per_row = if ui.available_width() >= 760.0 { 3 } else { 2 };
@@ -1416,7 +1518,7 @@ impl App {
         if new_course {
             self.new_course_open = !self.new_course_open;
         }
-        if self.new_course_open {
+        if self.new_course_open && !phone {
             ui.add_space(4.0);
             theme::tinted(ACCENT_SOFT()).show(ui, |ui| {
                 ui.set_width(ui.available_width());
@@ -1455,9 +1557,12 @@ impl App {
             self.open_placement(&lang);
             return;
         }
+        #[cfg(not(target_arch = "wasm32"))]
         if let Some(i) = link {
             self.pick_audio_folder(i);
         }
+        #[cfg(target_arch = "wasm32")]
+        let _ = link;
         if let Some(i) = copy {
             self.copy_course(i);
         }
@@ -1536,6 +1641,9 @@ impl App {
                         out = Tile::Choose;
                     }
                 });
+                if theme::phone() || cfg!(target_arch = "wasm32") {
+                    return; // recordings and own courses: on a computer
+                }
                 // Labelled, on its own line, not a bare "…": recordings and copying are useful and were missed behind it.
                 ui.horizontal(|ui| {
                     ui.menu_button(muted(tr("More actions")).size(13.0), |ui| {
@@ -1612,8 +1720,11 @@ impl App {
                                             egui::vec2(30.0, 22.0),
                                             egui::Label::new(medium(l.number.to_string()).color(MUTED()).size(13.5)),
                                         );
-                                        crate::script::label(ui, medium(&l.title));
-                                        ui.add(egui::Label::new(muted(l.title_in(&base)).size(14.0)).truncate());
+                                        let translated = muted(l.title_in(&base)).size(14.0);
+                                        if !theme::phone() {
+                                            crate::script::label(ui, medium(&l.title));
+                                            ui.add(egui::Label::new(translated.clone()).truncate());
+                                        }
                                         ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
                                             // A built-in course goes in order, as the book does: done
                                             // lessons can be reread, the next one studied, the rest wait.
@@ -1626,20 +1737,34 @@ impl App {
                                             if !c.builtin && theme::icon_ghost(ui, theme::Icon::Pencil, tr("Edit this lesson")).clicked() {
                                                 edit = Some(li);
                                             }
-                                            if p.wave2.is_some() {
-                                                theme::pill(ui, tr("active"), GOOD(), GOOD_SOFT());
-                                            } else if wave.contains(&li) {
-                                                theme::pill(ui, tr("active wave due"), WARN(), WARN_SOFT());
+                                            let marks = |ui: &mut egui::Ui| {
+                                                if p.wave2.is_some() {
+                                                    theme::pill(ui, tr("active"), GOOD(), GOOD_SOFT());
+                                                } else if wave.contains(&li) {
+                                                    theme::pill(ui, tr("active wave due"), WARN(), WARN_SOFT());
+                                                }
+                                                if p.again {
+                                                    theme::pill(ui, tr("again tomorrow"), ACCENT(), ACCENT_SOFT());
+                                                }
+                                                if l.revision {
+                                                    theme::pill(ui, tr("revision"), MUTED(), theme::soft(MUTED()));
+                                                }
+                                                if p.score.1 > 0 {
+                                                    crate::script::label(ui, muted(trf("ex. {0}/{1}", &[&p.score.0, &p.score.1])).size(12.5));
+                                                }
+                                            };
+                                            if !theme::phone() {
+                                                marks(ui);
+                                                return;
                                             }
-                                            if p.again {
-                                                theme::pill(ui, tr("again tomorrow"), ACCENT(), ACCENT_SOFT());
-                                            }
-                                            if l.revision {
-                                                theme::pill(ui, tr("revision"), MUTED(), theme::soft(MUTED()));
-                                            }
-                                            if p.score.1 > 0 {
-                                                crate::script::label(ui, muted(trf("ex. {0}/{1}", &[&p.score.0, &p.score.1])).size(12.5));
-                                            }
+                                            // On a phone the titles and the marks go one under the other, beside the button.
+                                            ui.with_layout(egui::Layout::top_down(egui::Align::Min), |ui| {
+                                                crate::script::label(ui, medium(&l.title));
+                                                crate::script::label(ui, translated);
+                                                if p.wave2.is_some() || wave.contains(&li) || p.again || l.revision || p.score.1 > 0 {
+                                                    ui.horizontal_wrapped(marks);
+                                                }
+                                            });
                                         });
                                     });
                                 });
@@ -1863,6 +1988,16 @@ impl App {
         let mut changed = false;
         let label_w = 210.0;
         let row = |ui: &mut egui::Ui, title: &str, hint: &str, add: &mut dyn FnMut(&mut egui::Ui)| {
+            if theme::phone() {
+                crate::script::label(ui, medium(title));
+                if !hint.is_empty() {
+                    crate::script::label(ui, muted(hint).size(12.5));
+                }
+                ui.spacing_mut().slider_width = (ui.available_width() - 130.0).min(220.0);
+                add(ui);
+                ui.add_space(8.0);
+                return;
+            }
             // Top-aligned, the title on the first line of its control (32 high).
             ui.horizontal_top(|ui| {
                 ui.allocate_ui_with_layout(egui::vec2(label_w, 0.0), egui::Layout::top_down(egui::Align::Min), |ui| {
@@ -1994,6 +2129,7 @@ impl App {
                     )
                     .changed();
             });
+            #[cfg(not(target_arch = "wasm32"))]
             row(ui, tr("Audio player"), "", &mut |ui| {
                 if crate::audio::find_program("mpv").is_some() {
                     theme::pill(ui, "mpv", GOOD(), GOOD_SOFT());
@@ -2007,6 +2143,21 @@ impl App {
         });
         ui.add_space(4.0);
 
+        #[cfg(target_arch = "wasm32")]
+        self.phone_cards(ui);
+        #[cfg(not(target_arch = "wasm32"))]
+        self.computer_cards(ui);
+
+        if changed {
+            self.mark_dirty();
+        }
+    }
+
+    /// Settings: the voices to download, this version, the folder with the files.
+    #[cfg(not(target_arch = "wasm32"))]
+    fn computer_cards(&mut self, ui: &mut egui::Ui) {
+        let base = self.base();
+        let label_w = 210.0;
         theme::card().show(ui, |ui| {
             ui.set_width(ui.available_width());
             crate::script::label(ui, theme::display(tr("Voices")).size(18.0));
@@ -2055,10 +2206,6 @@ impl App {
                 crate::script::label(ui, RichText::new(format!("{p}")).color(BAD()));
             }
         });
-
-        if changed {
-            self.mark_dirty();
-        }
     }
 }
 
@@ -2123,15 +2270,17 @@ impl App {
         };
         let base = self.base();
         let mut open = self.key_open;
-        // A sign-sized title: the page's own heading follows inside.
-        let title = RichText::new(trf("How to read the pronunciation · {0}", &[&lang_name(&lang, &base)]))
-            .family(theme::sign_family())
-            .size(17.0);
+        // A sign-sized title: the page's own heading follows inside. A phone has room for its end.
+        let name = lang_name(&lang, &base);
+        let title = if theme::phone() { format!("{} · {name}", tr("Pronunciation")) } else { trf("How to read the pronunciation · {0}", &[&name]) };
+        let title = RichText::new(title).family(theme::sign_family()).size(17.0);
+        let (side, width) = if theme::phone() { (10, ctx.content_rect().width() - 32.0) } else { (20, 680.0) };
         egui::Window::new(title)
-            .frame(egui::Frame::window(&ctx.global_style()).inner_margin(egui::Margin::symmetric(20, 12)))
+            .frame(egui::Frame::window(&ctx.global_style()).inner_margin(egui::Margin::symmetric(side, 12)))
             .open(&mut open)
-            .default_width(680.0)
-            .max_width(680.0)
+            .default_width(width)
+            .max_width(width)
+            .resizable(!theme::phone())
             .pivot(egui::Align2::CENTER_CENTER)
             .default_pos(ctx.content_rect().center())
             .collapsible(false)
@@ -2171,6 +2320,7 @@ pub fn reader_part(key: &str, base: &str) -> String {
 
 impl App {
     /// "A new version is available", above every screen but a lesson.
+    #[cfg(not(target_arch = "wasm32"))]
     fn update_banner(&mut self, ui: &mut egui::Ui) {
         use crate::update::State;
         let state = self.updater.state();
@@ -2215,6 +2365,7 @@ impl App {
     }
 
     /// Settings: this version, and a check on request.
+    #[cfg(not(target_arch = "wasm32"))]
     fn updates_card(&mut self, ui: &mut egui::Ui) {
         use crate::update::{State, current};
         theme::card().show(ui, |ui| {
@@ -2246,6 +2397,7 @@ impl App {
     }
 }
 
+#[cfg(not(target_arch = "wasm32"))]
 pub fn open_path(p: &std::path::Path) {
     let prog = if cfg!(windows) {
         "explorer"
@@ -2286,7 +2438,19 @@ impl eframe::App for App {
 
         // A tiled or small window gets an icon-only navigation.
         let compact = ui.available_width() < 820.0;
-        if !self.welcome {
+        theme::set_phone(ui.available_width());
+        #[cfg(target_arch = "wasm32")]
+        let here = self.texts_here(&ctx) || matches!(self.screen, Screen::Courses | Screen::Settings);
+        #[cfg(not(target_arch = "wasm32"))]
+        let here = true;
+        if theme::phone() {
+            // A lesson has the whole screen: its own header closes it.
+            if !self.welcome && !(here && self.screen == Screen::Study) {
+                let bar = egui::Frame::new().fill(NAV()).stroke(egui::Stroke::new(1.0, theme::LINE()));
+                egui::Panel::top("phone-top").resizable(false).frame(bar.inner_margin(egui::Margin::symmetric(8, 6))).show(ui, |ui| self.phone_top(ui));
+                egui::Panel::bottom("phone-tabs").resizable(false).frame(bar).show(ui, |ui| self.phone_tabs(ui));
+            }
+        } else if !self.welcome {
             egui::Panel::left("nav")
                 .exact_size(if compact { 72.0 } else { 232.0 })
                 .resizable(false)
@@ -2297,7 +2461,7 @@ impl eframe::App for App {
         if let Some((msg, at)) = self.toast.clone() {
             if at.elapsed() < Duration::from_secs(5) {
                 egui::Area::new(egui::Id::new("toast"))
-                    .anchor(egui::Align2::CENTER_BOTTOM, egui::vec2(if compact { 36.0 } else { 116.0 }, -90.0))
+                    .anchor(egui::Align2::CENTER_BOTTOM, egui::vec2(if theme::phone() { 0.0 } else if compact { 36.0 } else { 116.0 }, -90.0))
                     .order(egui::Order::Foreground)
                     .interactable(false)
                     .show(&ctx, |ui| {
@@ -2312,7 +2476,7 @@ impl eframe::App for App {
                                 color: Color32::from_black_alpha(50),
                             })
                             .show(ui, |ui| {
-                                ui.set_max_width(560.0);
+                                ui.set_max_width((ctx.content_rect().width() - 60.0).min(560.0));
                                 // The inverse of the page: ground-coloured text on ink, readable in both themes.
                                 crate::script::label(ui, RichText::new(msg).color(theme::BG()));
                             });
@@ -2327,13 +2491,21 @@ impl eframe::App for App {
             egui::CentralPanel::default_margins().show(ui, |ui| {
                 egui::ScrollArea::vertical().auto_shrink([false; 2]).show(ui, |ui| self.welcome_screen(ui));
             });
+        } else if !here {
+            #[cfg(target_arch = "wasm32")]
+            egui::CentralPanel::default_margins().show(ui, |ui| self.texts_screen(ui));
         } else {
         egui::CentralPanel::default_margins().show(ui, |ui| match self.screen {
             Screen::Study => self.study_screen(ui),
             screen => {
-                egui::ScrollArea::vertical().auto_shrink([false; 2]).show(ui, |ui| {
+                let mut scroll = egui::ScrollArea::vertical();
+                if theme::phone() {
+                    scroll = scroll.id_salt(screen as u8); // long pages: each keeps its own place
+                }
+                scroll.auto_shrink([false; 2]).show(ui, |ui| {
                     ui.add_space(10.0);
                     theme::page(ui, PAGE, |ui| {
+                        #[cfg(not(target_arch = "wasm32"))]
                         self.update_banner(ui);
                         match screen {
                             Screen::Home => self.home(ui),
@@ -2356,11 +2528,14 @@ impl eframe::App for App {
             self.key_window(&ctx);
         }
 
-        if self.dirty && self.last_save.elapsed() > Duration::from_secs(5) {
+        // A phone may close the page at any moment, without a word: no waiting there.
+        let now = cfg!(target_arch = "wasm32") && self.marked;
+        if now || self.dirty && self.last_save.elapsed() > Duration::from_secs(5) {
             self.save_now();
         }
 
         // The new build is in place: save, start it, close this one.
+        #[cfg(not(target_arch = "wasm32"))]
         if matches!(self.updater.state(), crate::update::State::Ready(_)) && !self.restarting {
             self.restarting = true;
             self.stop_audio();
@@ -2392,6 +2567,7 @@ impl eframe::App for App {
         }
     }
 
+    #[cfg(not(target_arch = "wasm32"))]
     fn on_exit(&mut self) {
         self.stop_audio();
         if self.dirty {
