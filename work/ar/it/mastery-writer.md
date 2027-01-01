@@ -366,3 +366,5 @@ Tick each one before you finish a lesson.
 - A claim about letters is read on their shapes: «د» and «ض» do not differ by a dot («دَلَّ», «ضَلَّ», 99).
 - The answer after a prohibition holds only if "se non ..." makes sense: «لَا تُسْرِعْ فِي المَطْبَخ، تَكْسِرِ الفِنْجَان» says the opposite (100); and every second verb joined to the first takes its mood («تَجِدِ … وَتَرْجِعْ», «فَتَفْهَمَ … وَتَحْفَظَهُ»).
 - Every subject of Notes and Culture is ticked in the last week too: the Spanish "l", the cost of the sentence and the shape of the essay had no note (99, 100).
+- Between two «» of an Italian line the comma is the Italian one, never «،»; the hamza of the transliteration is ', never ʾ (099, 100).
+- The same letter is not "la" and "lui" in one line of Italian (099).
