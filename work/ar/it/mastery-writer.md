@@ -322,3 +322,7 @@ Tick each one before you finish a lesson.
 - A revision's table is built from the block's Sections line, column by column, and each row is read as a claim: «نَجْمَةُ البَقَرَة» is "la stella della mucca", not "Najma is the cow", and «لَا حَفِظَكَ اللّٰه» is a curse, not a plainer answer (077, four tables of six).
 - The exercises of a step are not one frame ten times: 071 had ten "my X, I V-it" and no object with -a or -an, 074 had none that held its word for the end, 076 five «نَحْنُ، X، V» without a second half.
 - A lesson whose step is an order of words needs it visible in the Italian, and every lesson needs its literal bracket: 072–074 and 077 had none.
+- The plan's Scene line (the city, the trade, who is who) is for you, not for the learner: a revision's opening names only what its six lessons say. Cities that no lesson named were in six revisions (014 to 063) and in 077.
+- «يَنْتَظِرُ الجَمِيع» with no subject named is "aspetta tutti", not "tutti aspettano": with a verb in "he" and a noun after it, ask who does it before writing the Italian (074).
+- The Italian of an object put at the head keeps the experiment visible when the text is about the order: «الكَعْكَةَ أَكَلْتُ» is "la torta ho mangiato", without "io" (072).
+- «هُمْ» is for three or more, «هُمَا» for two (072). Count the words when a note counts them: «مَنْ يَسْأَل؟» is two (074).
