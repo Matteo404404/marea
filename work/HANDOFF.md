@@ -48,11 +48,13 @@ index (MEMORY.md is loaded automatically) and only the files named below.
   Terms fixed by the audit: "prima / seconda posizione", "frase secondaria", "nome debole", "piuccheperfetto", names of tenses in «» in the
   notes, polite "Lei" with the capital only as a stand-alone pronoun. No native reader has seen the regional sentences of Mastery 50–54.
 - **Running: Italian→Arabic** (user, 2026-12-30: full auto to v1.23.0, then STOP). Plan, decisions and commands: work/ar/it/PLAN.md; setup in 3g.
-  Done: Foundation (v1.22.1), Perfectionnement (v1.22.2). Now: Mastery. Its plan of 100 lessons is complete and read (work/ar/it/mastery.md,
-  with mastery-writer.md and mastery-review.md). The weeks run by the guard (stage `ar-it mastery`, from 2026-12-31), and the coordinator
-  reads and corrects each one; then the Italian book, the cohesion audit, v1.23.0. The introductions of the two Arabic books say that
-  Padronanza is on its way: change both at v1.23.0.
-  Plan, decisions and commands of Italian→Chinese: work/zh/it/PLAN.md; setup in 3f.
+  Done: Foundation (v1.22.1), Perfectionnement (v1.22.2), and on main since 2027-01-01, not released yet: Mastery, 100 lessons written, read
+  and corrected, merged into content/ar/mastery-c1.txt and mastery-c2.txt, with its Italian book (29 chapters, 241 topics, 435 phrases), read
+  and corrected too; all tests pass. The runner is off (the guard timer is disabled and its stage file empty).
+  Open: the cohesion audit (work/ar/it/cohesion-audit.md) only proposes its corrections: auto mode blocked the auditor's edits, and the user
+  was asked for a yes on 2027-01-01. Without it nothing of that list is applied. Two proposals are to be left out (the plural of «مَوْعِد»,
+  Giufà/Giuha). After the yes: apply them, merge the three stages again, run work/tools checks and the tests, then the steps of a release to
+  v1.23.0 (README, this file, PLAN.md, tag).
 - v1.20.3 (2026-12-23): Italian→German Perfectionnement, 70 lessons and the Italian book (54 grammar chapters, 686 table rows, 153 index
   topics, 222 expressions).
 - v1.20.2 (2026-12-23): Italian→German Foundation, 100 lessons and the Italian book (41 grammar sections, 146 index topics, 1172 words,
