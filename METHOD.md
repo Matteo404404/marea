@@ -79,8 +79,8 @@ layout, lesson lengths, notes, exercises, revision lessons and second wave.
    ("Good morning! A lesson. Please."), then whole new sentences made of the
    lesson's words and earlier ones. Its correction is the translation.
 7. **Exercise 2 · Fill in the missing words**: a sentence in your language,
-   the same in the target language with words missing, one dot for each
-   missing letter. Its correction is the full sentence.
+   the same in the target language with a phrase missing (two words at first,
+   most of the sentence later), one dot for each missing letter. Its correction is the full sentence.
 8. **Cultural note** (at the end of many lessons): a paragraph about life,
    customs, places, history or the language, linked to the scene.
 
@@ -195,7 +195,8 @@ already has the basics:
   sentences, at a natural pace. No continuing story.
 - **Translation** beside the text; no figured pronunciation (word stress is
   marked in the notes where it is irregular).
-- **Notes**, ten to fifteen, that explain and also widen: idioms and set
+- **Notes**, about eight (more when the text is about one word and its
+  idioms), that explain and also widen: idioms and set
   phrases with their literal sense, related words, register, the
   subjunctive and the irregular verbs in depth, prepositional and
   conjunctive phrases, culture (cinema, painting, history, humour,
@@ -229,7 +230,8 @@ register and effect.
   collocations, precision of word choice, rhetoric and style.
 - **Exercise 1 · Translate**: demanding passages into your language, where
   the exact nuance matters.
-- **Exercise 2 · Fill in**: collocations, idioms and connectors in context.
+- **Exercise 2 · Fill in**: collocations, idioms and connectors in context,
+  a whole clause at a time.
 - **Open tasks**: one or two a lesson: summarise, paraphrase, change the
   register, answer the argument, write the letter, give the talk. There is no
   single right answer: you write or say yours, then compare it with a model

@@ -154,7 +154,8 @@ culture.it:
   From lesson 50 the learner rebuilds them from the Italian, so the Italian
   must point to one natural target sentence.
 - `ex2:` five sentences (four in lessons 1–2) with the missing words in
-  `[brackets]`, one to three blanks of one or two words; the Italian is the
+  `[brackets]`: a phrase, 2–3 words up to lesson 20, 3–4 up to 60, then 4–6
+  (work/tools/ex2-prompt.md); the Italian is the
   prompt. Each blank has one correct answer given the Italian. The blanks
   test this lesson's notes, sometimes one older point.
 - `culture.it:` a paragraph on customs, places, history or the language,
@@ -241,14 +242,14 @@ ex2:
   undoing the premise. Real places, people and history: only
   well-established facts; quote only titles or a few words of public-domain
   works.
-- `notes.it:` 8–15 notes; in a "word" lesson 15–30, nearly all idioms, and the
+- `notes.it:` 7–9 notes, only on what an Italian would miss or get wrong; in a "word" lesson 12–15, nearly all idioms, and the
   last note is the expression list: each idiom with the sentence and note
   numbers ("take a break (frase 3, nota 2)"). Each note: the headword, its
   meaning, its literal sense if it is an idiom, one to three short examples
   with translation, a family of related words or senses when useful,
   "ricordate" back references to earlier lessons or to Foundation.
-- `ex1:` five sentences of 5–20 words to translate; `ex2:` five with blanks
-  (one to three of one or two words). The corrections need not be the only
+- `ex1:` five sentences of 5–20 words to translate; `ex2:` five with most
+  of the sentence left out, 5–8 words (work/tools/ex2-prompt.md). The corrections need not be the only
   good answers, but the blanks must be.
 - Revision lessons (7, 14 ... 70): `kind: revision`, no `dialogue:`;
   `notes.it:` a few lines, then three to five numbered sections on the
@@ -272,7 +273,7 @@ English). The learner is C1 and becoming C2.
   irony, cultural and historical references, idioms and collocations, the
   precise word against its near-synonyms, rhetoric; contrasts with Italian.
 - `ex1:` five demanding sentences or short passages to translate, where the
-  nuance matters. `ex2:` five collocations, idioms or connectors in context.
+  nuance matters. `ex2:` five collocations, idioms or connectors in context, the whole clause left out (6–10 words).
 - `tasks:` the plan's one or two tasks. Each item: the model answer as the
   item's text (in English, of the length the task asks), `task.it:` the
   instruction, `rubric.it:` four or five self-check points separated by `;`

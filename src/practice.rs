@@ -90,9 +90,16 @@ pub fn length(s: &str) -> usize {
     s.chars().filter(|&c| !is_vowel_sign(c)).map(|c| if is_cjk(c) { 3 } else { 1 }).sum()
 }
 
-/// For a blank, as in the books: one dot for each missing letter.
+/// For a blank, as in the books: one dot for each missing letter, the words apart and their commas and apostrophes in place.
 pub fn dots(text: &str) -> String {
-    "·".repeat(text.chars().filter(|&c| c.is_alphanumeric() && !is_vowel_sign(c)).count())
+    let dot = |c: char| if c.is_alphanumeric() { "·".into() } else if c == ' ' { "   ".into() } else { c.to_string() };
+    text.chars().filter(|&c| !is_mark(c)).map(dot).collect()
+}
+
+/// The width of the field for a blank: room for its letters, never more than
+/// the row (a whole sentence then scrolls inside its field).
+pub fn field_width(ui: &egui::Ui, text: &str) -> f32 {
+    (length(text) as f32 * 12.0 + 34.0).max(70.0).min(ui.max_rect().width() - 20.0)
 }
 
 /// A sign over or under an Arabic letter: a short vowel, sukūn, šadda, a small alif.
@@ -184,6 +191,15 @@ pub fn compare(answer: &str, model: &str) -> Comparison {
         Verdict::Right
     };
     Comparison { verdict, words, extra }
+}
+
+impl Comparison {
+    /// The words right, out of how many: a word written for another costs one.
+    pub fn score(&self) -> (u32, u32) {
+        let missing = self.words.iter().filter(|(_, w)| *w == Word::Missing).count();
+        let all = self.words.len();
+        (all.saturating_sub(missing.max(self.extra.len())) as u32, all as u32)
+    }
 }
 
 /// An answer in Latin letters to Chinese that has its pinyin.
@@ -605,6 +621,12 @@ mod tests {
     use super::*;
 
     #[test]
+    fn dots_keep_the_words_apart() {
+        assert_eq!(dots("yo, no"), "··,   ··");
+        assert_eq!(dots("l'été зна\u{301}ю"), "·'···   ····");
+    }
+
+    #[test]
     fn russian_stress_marks_are_not_typed() {
         // A typed answer, and an exercise 2 blank, without the marks are right.
         assert_eq!(compare("я не знаю", "Я не зна\u{301}ю.").verdict, Verdict::Right);
@@ -628,6 +650,10 @@ mod tests {
         let c = compare("je suis très très content", "Je suis très content.");
         assert_eq!(c.extra, ["très"]);
         assert_eq!(compare("", "Bien.").verdict, Verdict::Wrong);
+        // An exercise 2 phrase counts by the word, an accent apart, a wrong word once.
+        let score = |typed: &str| compare(typed, "echa de menos a sus").score();
+        assert_eq!((score("echa de menos á sus"), score("echa de mas a sus"), score("echa a sus")), ((5, 5), (4, 5), (3, 5)));
+        assert_eq!((score(""), score("echa muy de menos a sus")), ((0, 5), (4, 5)));
         assert_eq!(compare("Strasse", "Straße").verdict, Verdict::Accents);
         assert_eq!(compare("Fuer Muetter, schoene Gruesse", "Für Mütter, schöne Grüße.").verdict, Verdict::Accents);
         assert_eq!(compare("fur", "für").verdict, Verdict::Accents);
