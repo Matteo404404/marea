@@ -314,3 +314,11 @@ Tick each one before you finish a lesson.
 - The «X، وَلَا Y» of preference is always "meglio X che Y" in Italian, in the task's model too (069).
 - An adjective that is also a name (كَرِيم, سَعِيد) has no capital when it is the adjective; the man of a proverb has one («عُرْقُوب ʿUrqūb», «سِنِمَّار Sinimmār») (065, 066).
 - Count before writing "altrettanti": five ages of a date have four delays between them (066).
+
+## Rules added after week 11
+
+- An object put at the head is still the object: its Italian keeps who does what with "l'ha" («كَلْبًا عَضَّ رَجُل» is "un cane l'ha morso un uomo", never "un cane ha morso un uomo") (071, three lines and a note).
+- Before a note says who says or does something, count the line and read `voices:`: 072 gave Nabil's reply on the onions to the sister and Salma's question to "the father"; 074 spoke of a suitcase "of the first line" that is not there; 076 read «تَبْدَأُ» (the lines) as "cominciate".
+- A revision's table is built from the block's Sections line, column by column, and each row is read as a claim: «نَجْمَةُ البَقَرَة» is "la stella della mucca", not "Najma is the cow", and «لَا حَفِظَكَ اللّٰه» is a curse, not a plainer answer (077, four tables of six).
+- The exercises of a step are not one frame ten times: 071 had ten "my X, I V-it" and no object with -a or -an, 074 had none that held its word for the end, 076 five «نَحْنُ، X، V» without a second half.
+- A lesson whose step is an order of words needs it visible in the Italian, and every lesson needs its literal bracket: 072–074 and 077 had none.
