@@ -359,3 +359,10 @@ Tick each one before you finish a lesson.
 - A false friend works only if the Italian word fits the scene: a neighbour says "sana" of his daughter, never of his son (095).
 - A person is called by name in the notes only if the dialogue names them; otherwise "l'amica", "il narratore" (093).
 - A table of formulas gives the answer itself, not a description of it ("un augurio di salute"); words of a European language are in that language's own spelling: "bieb", "ħobż", not their sound (098).
+
+## Rules added after week 15
+
+- A count of letters is made word by word over the whole line, the small words too: line 5 of lesson 99 has nine ḍād, not eight («أَيْضًا»).
+- A claim about letters is read on their shapes: «د» and «ض» do not differ by a dot («دَلَّ», «ضَلَّ», 99).
+- The answer after a prohibition holds only if "se non ..." makes sense: «لَا تُسْرِعْ فِي المَطْبَخ، تَكْسِرِ الفِنْجَان» says the opposite (100); and every second verb joined to the first takes its mood («تَجِدِ … وَتَرْجِعْ», «فَتَفْهَمَ … وَتَحْفَظَهُ»).
+- Every subject of Notes and Culture is ticked in the last week too: the Spanish "l", the cost of the sentence and the shape of the essay had no note (99, 100).
