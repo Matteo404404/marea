@@ -91,9 +91,21 @@ pub fn length(s: &str) -> usize {
 }
 
 /// For a blank, as in the books: one dot for each missing letter, the words apart and their commas and apostrophes in place.
+/// Arabic words follow each other from the right, and egui lays a hint out from the left.
 pub fn dots(text: &str) -> String {
     let dot = |c: char| if c.is_alphanumeric() { "·".into() } else if c == ' ' { "   ".into() } else { c.to_string() };
-    text.chars().filter(|&c| !is_mark(c)).map(dot).collect()
+    let dots = text.chars().filter(|&c| !is_mark(c)).map(dot);
+    if crate::script::rtl(text) { dots.rev().collect() } else { dots.collect() }
+}
+
+/// The field for a blank, its dots where the writing starts.
+pub fn blank_field<'a>(typed: &'a mut String, text: &str, width: f32) -> egui::TextEdit<'a> {
+    egui::TextEdit::singleline(typed)
+        .hint_text(dots(text))
+        .horizontal_align(if crate::script::rtl(text) { egui::Align::Max } else { egui::Align::Min })
+        .desired_width(width)
+        .font(egui::FontId::proportional(18.0))
+        .margin(egui::Margin::symmetric(8, 4))
 }
 
 /// The width of the field for a blank: room for its letters, never more than
@@ -297,7 +309,8 @@ fn blank_pinyin(item: &Item, k: usize) -> Option<String> {
 }
 
 pub fn show_comparison(ui: &mut egui::Ui, c: &Comparison) {
-    ui.horizontal_wrapped(|ui| {
+    let rtl = c.words.iter().any(|(w, _)| crate::script::rtl(w));
+    let row = |ui: &mut egui::Ui| {
         ui.spacing_mut().item_spacing.x = 5.0;
         match c.verdict {
             Verdict::Right => {
@@ -321,9 +334,8 @@ pub fn show_comparison(ui: &mut egui::Ui, c: &Comparison) {
                 crate::script::label(ui, RichText::new(w).color(BAD()).strikethrough());
             }
         }
-    })
-    .response
-    .on_hover_text(tr("Green: right · orange: accents differ · red underlined: missing or different · struck: not in the original"));
+    };
+    ui.scope(|ui| crate::script::wrapped(ui, rtl, row)).response.on_hover_text(tr("Green: right · orange: accents differ · red underlined: missing or different · struck: not in the original"));
 }
 
 // --------------------------------------------------------------- state
@@ -624,6 +636,7 @@ mod tests {
     fn dots_keep_the_words_apart() {
         assert_eq!(dots("yo, no"), "··,   ··");
         assert_eq!(dots("l'été зна\u{301}ю"), "·'···   ····");
+        assert_eq!(dots("أَنَا، نَعَمْ"), "···   ،···");
     }
 
     #[test]

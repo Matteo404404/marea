@@ -6,7 +6,20 @@ index (MEMORY.md is loaded automatically) and only the files named below.
 ## Where things stand
 
 - Repo: /home/plugga404/Documents/VS_files/personal/projects/marea (GitHub Matteo404404/marea, branch main).
-- Last release: **v1.23.1** (2027-01-01), asked by the user after doing Spanish Perfectionnement lesson 1 (exercise 2 too easy, notes on
+- Last release: **v1.23.2** (2027-01-01): the same work as v1.23.1 in the other nine languages, asked by the user.
+  Exercise 2 leaves out phrases everywhere; median words a sentence in Foundation, Perfectionnement, Mastery: en 4, 7, 8; fr and nl and pt 4,
+  6, 7; de 4, 6, 7; ru 3, 5, 6; vi 4, 5, 7 syllables; zh 3, 6, 7 characters; ar 2, 4, 5; es 4, 6, 8. The scales are `aim()` in
+  work/tools/ex2_widen.py: close to Spanish where the book leaves out less (French 3–4, Dutch 3, Portuguese 2–3), lighter for another
+  alphabet; the Chinese book leaves out one word and the Arabic book has no exercise 2, so theirs are our choice. Notes of Perfectionnement
+  cut to 8–9 a lesson in fr, nl, pt, ru, vi (2702 fewer); in English rewritten (577 short ones instead of about 900 of 740 characters, each
+  with the line it is about), and every pointer to a note renumbered. About 50 false or garbled notes corrected on the way. Mastery keeps
+  its 13–17 notes on longer texts (not asked). In the app, Arabic only: the dots stand from the right, the comparison word by word runs from
+  the right, and a word ending in ق or ف no longer touches what follows (egui measures from its dot; `label` in src/script.rs).
+  Checked: `--check` on every file, numbering and pointers of all notes by script, LanguageTool on every new text, all tests. No native
+  reader has seen the changes. **Next:** nothing queued; the phone version is another session's work (branch claude/mobile-web-f60f3e).
+  Way of working for exercise 2: ex2_widen.py proposes, one Sonnet reader per language corrects (work/tools/ex2-read.md), the coordinator
+  reads the corrections, ex2_edits.py applies them; notes to cut: work/tools/notes-cut.md.
+- v1.23.1 (2027-01-01), asked by the user after doing Spanish Perfectionnement lesson 1 (exercise 2 too easy, notes on
   nearly every sentence). Measured on the books: exercise 2 leaves out a median of 6 words in Espagnol perfectionnement, 2 → 5 through Lo
   Spagnolo; ours left out 1, because work/PATTERNS.md and work/BRIEF.md said so (corrected, with METHOD.md). Spanish, both bases, all three
   courses: median words to write now 4 in Foundation (2 → 6), 6 in Perfectionnement, 8 in Mastery; notes that only repeated the translation or
@@ -14,11 +27,6 @@ index (MEMORY.md is loaded automatically) and only the files named below.
   as one story; `a todo tirar` (lesson 53) had a false meaning, now "at the very most" (RAE); "anche se" + present subjunctive removed from
   the Italian. In the app a long answer is compared word by word (src/practice.rs, src/session.rs, src/placement.rs).
   Exercise 2 shows one dot a letter with the words apart, as in the books.
-  **Next: the other languages.** The books do not all do the same: German with ease leaves out 2–4 words in one to three places, the Chinese
-  book one word, the Arabic book has no exercise 2. So each language follows its own book (work/analysis/, last sections). Way of working:
-  work/tools/ex2_widen.py proposes the wider blanks without an agent, one Sonnet reader per language corrects them and the translations that
-  do not say what is missing (work/tools/ex2-prompt.md), the coordinator reads them, work/tools/ex2_edits.py applies them (it knows only the
-  it and en bases so far). Notes are too many only in Perfectionnement of en, fr, nl, pt, ru, vi (13–15). Releases as patches.
 - v1.23.0 (2027-01-01): Italian→Arabic complete. Mastery, 100 lessons written from scratch (plan
   work/ar/it/mastery.md by Opus, Haiku per week, Sonnet review, every lesson read and corrected by the coordinator, the facts looked up),
   the Italian book content/ar/appendix-mastery.it.txt by Opus (29 grammar chapters, 984 table rows, 241 index topics, 435 expressions, every

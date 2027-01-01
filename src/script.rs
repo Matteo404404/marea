@@ -100,7 +100,8 @@ pub fn label(ui: &mut Ui, text: impl Into<WidgetText>) -> egui::Response {
         let mut out: Option<egui::Response> = None;
         for line in lines {
             let row = Arc::new(drawn(&mut line.from.iter().copied().zip(line.text.chars())));
-            let r = ui.add(egui::Label::new(WidgetText::LayoutJob(row)).wrap_mode(TextWrapMode::Extend));
+            // The room is exactly the row's. Centred or flush right, egui measures from the first glyph, which in «ق» is a dot over the middle.
+            let r = ui.add(egui::Label::new(WidgetText::LayoutJob(row)).wrap_mode(TextWrapMode::Extend).halign(Align::LEFT));
             out = Some(match out {
                 Some(o) => o.union(r),
                 None => r,
@@ -525,6 +526,20 @@ mod tests {
     fn visual(s: &str) -> String {
         let chars: Vec<char> = s.chars().collect();
         order(&chars, 0..chars.len(), rtl(s)).into_iter().map(|(i, _)| chars[i]).collect()
+    }
+
+    #[test]
+    fn a_word_is_drawn_inside_its_room() {
+        let ctx = egui::Context::default();
+        crate::theme::setup(&ctx);
+        let _ = ctx.run_ui(Default::default(), |_| {});
+        for word in ["يَلْقَ", "الهَاتِف", "كِتَاب"] {
+            let mut room = egui::Rect::NOTHING;
+            let out = ctx.run_ui(Default::default(), |ui| room = wrapped(ui, true, |ui| label(ui, word)).rect);
+            let egui::Shape::Text(t) = &out.shapes.last().unwrap().shape else { panic!("no text") };
+            let ink = t.galley.mesh_bounds.translate(t.pos.to_vec2());
+            assert!(ink.left() > room.left() - 2.0 && ink.right() < room.right() + 2.0, "{word}: {ink:?} in {room:?}");
+        }
     }
 
     #[test]
