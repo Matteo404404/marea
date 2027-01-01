@@ -166,7 +166,7 @@ def split(d, word):
     pre = [p for p in a.pre if p != "أَ"] if a else []  # أَتَظُنّ ataẓunn: one word
     if not a and (m := re.match("([وف]َ)?([بك][َِ])?(?=ال[^َُِْ])", ar.spell(us))):
         pre = [p for p in m.groups() if p]
-    if not a and re.match("[وف]َا[^لَُِْ]ْ", ar.spell(us)):  # فَاعْصِرُوهُ, a verb that the dictionaries lack
+    if not a and re.match("[وف]َا[^لَُِْ]ْ|[وف]َلَ.+ن[\u064e\u0651]{2}", ar.spell(us)):  # فَاعْصِرُوهُ, وَلَآكُلَنَّ: verbs that the dictionaries lack
         pre = [ar.spell(us[:1])]
     if and_apart(d, a, us):
         pre = [ar.spell(us[:1])]
@@ -386,6 +386,7 @@ CASES["كَنَب وَكَنَبَات"] = "Kanab wa kanabāt"
 CASES["وَاكْنَبَّ"] = "Wa knabba"
 CASES["وَالكَنُوبُ مِنْهُمْ"] = "Wa l-kanūbu minhum"
 CASES["لِينَا بِنْتُ أَمِين، وَهِيَ"] = "Līnā bintu Amīn, wa hiya"
+CASES["وَلَآكُلَنَّ الكَعْكَة، وَلَأُعِيدَنَّ المَال!"] = "Wa la'ākulanna l-kaʿka, wa la'uʿīdanna l-māl!"
 CASES["مُضِيف كَرِيم"] = "Muḍīf karīm"
 CASES["فِي مِصْرَ"] = "Fī Miṣra"
 CASES["أَنَا وَسَمِيرًا"] = "Anā wa Samīran"

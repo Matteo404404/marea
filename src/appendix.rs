@@ -167,6 +167,7 @@ const BUILTIN: &[&str] = &[
     include_str!("../content/zh/appendix-mastery.it.txt"),
     include_str!("../content/ar/appendix-foundation.it.txt"),
     include_str!("../content/ar/appendix-perfectionnement.it.txt"),
+    include_str!("../content/ar/appendix-mastery.it.txt"),
 ];
 
 pub fn builtin() -> Vec<Appendix> {
